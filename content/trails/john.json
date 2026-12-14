@@ -1,0 +1,26 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown.",
+  "status": "draft",
+  "stops": {
+    "2": "At a wedding in Cana Jesus turns water into wine; He clears the temple, talks with Nicodemus and a Samaritan woman, and heals an official’s son.",
+    "5": "At a feast in Jerusalem Jesus heals a man by the pool of Bethesda on the Sabbath, and the leaders begin to seek His death.",
+    "6": "Jesus feeds five thousand, walks on the sea, and in Capernaum’s synagogue calls Himself the bread of life; many disciples leave.",
+    "7": "Jesus stays in Galilee, then goes up in secret to the Feast of Tabernacles and teaches in the temple courts.",
+    "9": "Jesus heals a man born blind, who washes in the Pool of Siloam and is questioned and thrown out by the Pharisees.",
+    "11": "Lazarus dies at Bethany, and Jesus weeps with Martha and Mary, then calls him out of the tomb alive.",
+    "12": "Jesus rides into Jerusalem, washes His disciples’ feet at supper, and is arrested, tried before Pilate, and crucified."
+  },
+  "moves": {
+    "5": "Jesus goes up from Galilee to Jerusalem for a feast.",
+    "6": "Jesus crosses back over the Sea of Galilee, and a great crowd follows Him.",
+    "7": "The leaders in Judea want Jesus dead, so He keeps to Galilee until the feast.",
+    "9": "Still in Jerusalem after the feast, Jesus sees a man blind from birth.",
+    "11": "Jesus is across the Jordan when word comes that Lazarus, near Jerusalem, is sick.",
+    "12": "Six days before Passover Jesus comes back to Bethany, and the next day the crowds meet Him on the road into the city."
+  },
+  "skip": {
+    "1": "Nazareth is named only as Jesus’ home town; John is baptizing at Bethany beyond the Jordan.",
+    "18": "Nazareth is named only in “Jesus of Nazareth”; the arrest and trials are in Jerusalem.",
+    "20": "Magdalene is Mary Magdalene’s name, not a place; the empty tomb and appearances are in Jerusalem."
+  }
+}

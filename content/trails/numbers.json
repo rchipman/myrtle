@@ -1,0 +1,31 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second kept stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown. Stops in skip are places only mentioned there, not where the story is; their chapters fold into the stop before.",
+  "status": "draft",
+  "stops": {
+    "3": "In the Wilderness of Sinai the Levites are counted and set apart, the tabernacle is dedicated, and the cloud leads the camp out.",
+    "13": "Twelve spies scout Canaan; ten say it cannot be taken, and the people who refuse to go in are told they will wander forty years.",
+    "20": "Moses strikes the rock at Meribah, the king of Edom refuses Israel passage, and Aaron dies on Mount Hor.",
+    "21": "Israel defeats Sihon and Og and camps on the plains of Moab, where King Balak hires Balaam to curse them, and Balaam blesses instead.",
+    "31": "Israel’s army goes to war with Midian and kills its kings and men; Moses then orders most of the captives killed.",
+    "32": "Reuben and Gad ask for the grazing land of Gilead east of the Jordan, and promise to cross and fight first.",
+    "35": "On the plains of Moab by the Jordan, God sets aside towns for the Levites and six cities of refuge."
+  },
+  "moves": {
+    "13": "The cloud lifts, the camp moves north into the Wilderness of Paran, and Moses sends spies ahead into Canaan.",
+    "20": "After the years in the wilderness the people come back to Kadesh, on Edom’s border, and ask to pass through.",
+    "21": "Turned away by Edom, Israel goes around its land and comes north to the border of Moab.",
+    "31": "Because the Midianites drew Israel into worshipping Baal at Peor, the LORD sends Moses to take vengeance on them.",
+    "32": "With Sihon’s and Og’s lands taken, two tribes with large herds want to stay east of the Jordan.",
+    "35": "Camped by the Jordan across from Jericho, Israel is told how to settle the land once they cross."
+  },
+  "skip": {
+    "1": "Dan here is a tribe being counted, not a place; the census is taken in the Wilderness of Sinai.",
+    "11": "Egypt is only remembered: the people crave the fish they ate there while camped in the wilderness.",
+    "14": "Egypt is only wished for: at Kadesh the people want to go back there rather than enter Canaan.",
+    "24": "Assyria appears only in Balaam’s last oracles; he is still in Moab, blessing Israel.",
+    "25": "Midian is the people of the woman Phinehas kills; the camp is at Shittim in Moab.",
+    "26": "Egypt is named in the second census, taken on the plains of Moab.",
+    "33": "Egypt is where the list of Israel’s journeys begins; the people are on the plains of Moab.",
+    "34": "Azmon is a point on the southern border God draws for Canaan; the people are still in Moab."
+  }
+}

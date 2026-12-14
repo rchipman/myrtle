@@ -1,0 +1,26 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second kept stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown. Stops in skip are places only mentioned there, not where the story is; their chapters fold into the stop before.",
+  "status": "draft",
+  "stops": {
+    "1": "East of the Jordan, Moses recalls how the people sent spies from Kadesh-barnea, then refused to go into the land.",
+    "2": "Moses recalls the years around Seir, passing Moab and Ammon in peace, and defeating Sihon king of Heshbon.",
+    "3": "Moses recalls defeating Og king of Bashan and sharing out the land east of the Jordan, which he himself may not cross.",
+    "4": "By the Jordan Moses urges the people to keep God’s laws, then repeats the Ten Commandments and sets out the laws, blessings and curses.",
+    "31": "Moses, a hundred and twenty years old, hands leadership to Joshua, writes down the law, sings his song, and blesses the tribes.",
+    "34": "From Mount Nebo, facing Jericho, Moses sees the whole land, then dies in Moab."
+  },
+  "moves": {
+    "2": "Moses’ retelling goes on: after Kadesh the people turn back into the wilderness and come at last to Moab.",
+    "3": "His account goes north up the road to Bashan, where Og comes out to fight.",
+    "4": "Moses ends the story of the journey and turns to the people waiting to cross the Jordan.",
+    "31": "The laws given, Moses speaks his last words to the people still waiting by the river.",
+    "34": "His words finished, Moses climbs Mount Nebo to see the land he will not enter."
+  },
+  "skip": {
+    "5": "Egypt is remembered all through the laws (“you were slaves in Egypt”); Moses is speaking by the Jordan.",
+    "25": "Amalek is only remembered, in a command to blot out its memory; Moses is still speaking in Moab.",
+    "26": "Egypt is named in the words to say with the firstfruits; the people are still in Moab.",
+    "27": "The Jordan here is the crossing still to come, when stones are to be set up on Mount Ebal.",
+    "28": "Egypt appears in the curses and in Moses’ recalling; the covenant is made in Moab."
+  }
+}

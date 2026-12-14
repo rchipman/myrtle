@@ -1,0 +1,28 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown.",
+  "status": "draft",
+  "stops": {
+    "1": "Gabriel tells the priest Zechariah that he will have a son, then tells Mary in Nazareth she will bear Jesus; Mary visits Elizabeth in Judea’s hills.",
+    "2": "Jesus is born in Bethlehem and presented at the temple in Jerusalem, where Simeon and Anna know Him; at twelve He stays behind there.",
+    "4": "After His baptism and testing, Jesus preaches in Galilee, is driven out of Nazareth, heals at Capernaum, and calls His first disciples.",
+    "8": "Jesus crosses the lake to the region of the Gerasenes and frees a man from many demons, and the people ask Him to leave.",
+    "17": "Passing between Samaria and Galilee on His way, Jesus heals ten lepers, and only one, a Samaritan, comes back to thank Him.",
+    "19": "Jesus meets Zacchaeus in Jericho, rides into Jerusalem, and weeps over it; after the Last Supper He is arrested, tried, and crucified.",
+    "24": "The women find the tomb empty; Jesus walks with two disciples to Emmaus, appears to the Eleven in Jerusalem, and is carried up to heaven."
+  },
+  "moves": {
+    "2": "A census sends Joseph and Mary from Nazareth to Bethlehem, a short way from Jerusalem’s temple.",
+    "4": "John baptizes at the Jordan, and Jesus, tested in the wilderness, returns to Galilee in the Spirit’s power.",
+    "8": "Teaching from town to town in Galilee, Jesus gets into a boat with His disciples to cross the lake.",
+    "17": "Jesus sets out resolutely for Jerusalem and teaches in the towns and villages along the way.",
+    "19": "The road to Jerusalem runs through Jericho and up to the Mount of Olives.",
+    "24": "On the first day of the week the women come back to the tomb with spices."
+  },
+  "skip": {
+    "9": "Jerusalem is the goal Jesus sets out for at the chapter’s end; He is still in Galilee and then Samaria.",
+    "10": "Tyre and Sidon are named only in Jesus’ woes on Galilee’s towns; He is on the road with the seventy-two.",
+    "11": "Nineveh is named only in the sign of Jonah; Jesus is teaching on His way.",
+    "13": "Jerusalem is still ahead: Jesus laments over it while traveling through towns and villages toward it.",
+    "23": "Galilee is named only as where Jesus began and where the women came from; the trial and crucifixion are in Jerusalem."
+  }
+}

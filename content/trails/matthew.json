@@ -1,0 +1,24 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown.",
+  "status": "draft",
+  "stops": {
+    "2": "Magi from the east find the child Jesus in Bethlehem; Joseph flees with Him to Egypt, and Herod has the town’s small boys killed.",
+    "3": "John baptizes crowds in the Jordan River, and Jesus comes from Galilee to be baptized by him.",
+    "4": "Jesus calls fishermen by the Sea of Galilee, teaches on the mountain, heals the sick, and sends out the Twelve.",
+    "20": "On the road up to Jerusalem Jesus foretells His death, then rides into the city and drives the traders from the temple.",
+    "27": "Pilate hands Jesus over to be crucified; Judas takes his own life, and his silver buys a potter’s field, the Field of Blood.",
+    "28": "The women find the tomb empty, and the risen Jesus meets the eleven on a mountain in Galilee and sends them to all nations."
+  },
+  "moves": {
+    "3": "Herod dies and the family settles in Nazareth; years later John appears in the wilderness of Judea.",
+    "4": "After forty days in the wilderness, Jesus hears that John is in prison and withdraws to Galilee.",
+    "20": "Jesus leaves Galilee for Judea beyond the Jordan and sets out with the Twelve for Jerusalem.",
+    "27": "After the Last Supper, Jesus is arrested in Gethsemane and tried at night before the Sanhedrin.",
+    "28": "On the first day of the week an angel tells the women that Jesus has risen and is going ahead of them to Galilee."
+  },
+  "skip": {
+    "1": "Babylon is named only in the genealogy’s count of generations; the chapter ends with Jesus’ birth.",
+    "11": "Tyre and Sidon are named only in a comparison, in Jesus’ woes on Galilee’s towns; He is still in Galilee.",
+    "26": "Galilee is named only in Jesus’ promise to go ahead of them after rising; the chapter is in Bethany and Jerusalem."
+  }
+}

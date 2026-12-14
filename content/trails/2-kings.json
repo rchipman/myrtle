@@ -1,0 +1,36 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second kept stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown. Stops in skip are places only mentioned there, not where the story is; their chapters fold into the stop before.",
+  "status": "draft",
+  "stops": {
+    "1": "Injured in Samaria, King Ahaziah sends to ask Baal-zebub, the god of Ekron, if he will live; Elijah turns his messengers back.",
+    "2": "Elijah is taken up in a whirlwind beyond the Jordan, and Elisha, with Elijah’s cloak, heals the spring at Jericho.",
+    "3": "Israel, Judah and Edom march against Mesha of Moab; Moab is beaten back until Mesha sacrifices his son on the city wall.",
+    "5": "Naaman, commander of Aram’s army, is healed in the Jordan; Aram besieges Samaria, then flees, and Hazael seizes Aram’s throne.",
+    "9": "Jehu is anointed king, drives to Jezreel, and kills King Joram, King Ahaziah of Judah and Jezebel.",
+    "10": "Jehu has Ahab’s seventy sons killed, then gathers the servants of Baal in Samaria and kills them all.",
+    "12": "Joash, crowned as a boy, has the temple repaired, buys off Hazael with its gold, and is killed by his own servants.",
+    "13": "Aram presses Israel hard; the dying Elisha tells King Jehoash he will strike Aram three times.",
+    "14": "Amaziah of Judah beats Edom, then challenges Jehoash of Israel, who captures him and breaks down Jerusalem’s wall.",
+    "15": "Five kings rule Israel from Samaria in quick succession, most by murder, as Assyria begins taking its land.",
+    "16": "Ahaz becomes Assyria’s vassal, Assyria takes Samaria and carries Israel into exile, and Jerusalem is spared when Sennacherib’s army is struck.",
+    "21": "Manasseh fills Jerusalem with idols; his grandson Josiah finds the Book of the Law, renews the covenant, and dies at Megiddo.",
+    "24": "Nebuchadnezzar takes Jerusalem, burns the temple, and carries its people to Babylon, where King Jehoiachin is at last released from prison."
+  },
+  "moves": {
+    "2": "Ahaziah dies as Elijah said, and the LORD is about to take Elijah up.",
+    "3": "After Ahab’s death, Mesha king of Moab stops paying tribute to Israel.",
+    "5": "Elisha’s fame spreads, even to Aram, whose army commander has leprosy.",
+    "9": "Joram of Israel is recovering at Jezreel from wounds taken fighting Hazael, and Elisha sends a prophet to anoint Jehu.",
+    "10": "Ahab’s sons and the royal court are still in Samaria, the capital.",
+    "12": "In Jerusalem Athaliah has seized Judah’s throne, but the priest Jehoiada hides the boy Joash and crowns him.",
+    "13": "The story turns north, where Jehu’s son and grandson are pressed hard by Aram.",
+    "14": "Back in Judah, Joash’s son Amaziah becomes king in Jerusalem.",
+    "15": "After Jeroboam II, Israel’s throne in Samaria starts changing hands fast.",
+    "16": "Attacked by Aram and Israel, Ahaz of Judah sends to Tiglath-pileser of Assyria for help.",
+    "21": "Hezekiah dies, and his son Manasseh begins a fifty-five-year reign in Jerusalem.",
+    "24": "Josiah’s sons reign under Egypt and then Babylon, and Jehoiakim rebels against Nebuchadnezzar."
+  },
+  "skip": {
+    "20": "Babylon only sends envoys and is foretold as Judah’s future; Hezekiah is in Jerusalem."
+  }
+}

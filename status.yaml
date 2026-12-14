@@ -138,7 +138,8 @@ items:
       tokens), mounted at /tfl in each app; one status.yaml per repo. Folded into tfl-kit-port."
   - id: trails-all-books
     title: Where the story moves for every book with a trail, as Genesis has it
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: content
     milestone: release-2
     size: l
@@ -171,13 +172,25 @@ items:
     detail: 71532493. The word columns and refrain ticks are now one dot strip; a word's dot grows with its count.
   - id: chart-tooltips
     title: Every mark in the book-page graphs gets a real tooltip, portaled and kept on screen, in place of the browser's
-    state: doing
+    state: done
+    done: 2026-12-13
     stream: design
     milestone: release-2
     size: m
     owner: claude
     asked: 2026-12-13
     quote: "Graphs on there, each piece should have a real tooltip portaged and edge aware instead of just a browser tooltip"
+    detail: 7f40f003. ChartTips on the book, Bible and tone graphs; specimen on /tfl/design-system.
+  - id: place-matcher-false-hits
+    title: The place counter mistakes names for places (Mary Magdalene, Roman, Jesus of Nazareth)
+    state: todo
+    stream: content
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-13
+    detail: >-
+      Found while writing trail lines. "Magdalene" counts as Magdala, "Roman" as Rome, and "Jesus of Nazareth" as Nazareth, so trails and mention counts pick them up. The trail files skip those stops for now; fix the counting, then re-key the trail files whose stops move.
   - id: static-map-stills
     title: Embedded maps show a static still until opened full screen
     state: todo

@@ -1,0 +1,51 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second kept stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown. Stops in skip are places only mentioned there, not where the story is; their chapters fold into the stop before.",
+  "status": "draft",
+  "stops": {
+    "1": "At Shiloh Hannah prays for a son and gives Samuel to the LORD, who calls him by night while Eli’s sons do evil.",
+    "5": "In Ashdod the Philistine god Dagon falls before the ark, and plague follows the ark from city to city.",
+    "6": "Two cows pull the ark straight to Beth-shemesh, where the people rejoice; when some look into it, many die.",
+    "7": "At Mizpah Israel confesses and Samuel prays; the LORD thunders, the Philistines are routed, and Samuel sets up the Ebenezer stone.",
+    "10": "Saul prophesies with the prophets at Gibeah, then is chosen by lot at Mizpah and hailed as king.",
+    "11": "Saul rallies Israel and rescues Jabesh-gilead from Nahash, and the people confirm him as king at Gilgal.",
+    "13": "Saul offers the sacrifice without waiting for Samuel; Jonathan and his armour-bearer climb to a Philistine outpost and rout the camp.",
+    "15": "Saul defeats the Amalekites but spares King Agag and the best livestock, and Samuel tells him the LORD has rejected him.",
+    "16": "In Bethlehem Samuel anoints Jesse’s youngest son, David, who then plays the harp for the troubled Saul.",
+    "17": "In the Valley of Elah David kills Goliath; Jonathan loves him, Saul grows jealous, and David marries Saul’s daughter Michal.",
+    "19": "Saul tries to kill David; Michal helps him escape to Samuel at Ramah, and Jonathan warns him to flee for good.",
+    "21": "David gets bread and Goliath’s sword from the priest at Nob, then in Gath pretends to be mad to escape King Achish.",
+    "23": "David rescues Keilah from the Philistines, slips away from Saul in the wilderness, and spares Saul’s life in a cave at En-gedi.",
+    "25": "Samuel dies; Nabal insults David, Abigail stops David’s revenge, and after Nabal dies she marries David.",
+    "26": "By night David creeps into Saul’s camp, takes his spear and water jug, and again spares his life.",
+    "27": "Achish of Gath gives David the town of Ziklag; David raids other peoples, leaves no one alive, and tells Achish he raided Judah.",
+    "28": "With the Philistines camped at Shunem, Saul consults a medium at Endor, and the Philistine leaders send David home.",
+    "30": "David finds Ziklag burned and the families taken by the Amalekites, pursues them, and brings everyone back.",
+    "31": "On Mount Gilboa the Philistines overwhelm Israel; Saul and his sons die, and the men of Jabesh-gilead rescue their bodies."
+  },
+  "moves": {
+    "5": "The Philistines beat Israel at Ebenezer, capture the ark of God, and take it to Ashdod.",
+    "6": "After seven months of plague the Philistines send the ark home on a cart.",
+    "7": "The ark rests at Kiriath-jearim for twenty years, and Samuel calls Israel to gather and turn back to the LORD.",
+    "10": "The people ask for a king like the nations have, and Samuel anoints Saul, who heads home toward Gibeah.",
+    "11": "Nahash the Ammonite besieges Jabesh-gilead, and its people send for help.",
+    "13": "Saul’s son Jonathan attacks a Philistine outpost, and the Philistines gather to fight.",
+    "15": "Samuel sends Saul against Amalek for attacking Israel on the way up from Egypt.",
+    "16": "With Saul rejected, the LORD sends Samuel to Jesse in Bethlehem to anoint a new king.",
+    "17": "The Philistines gather for war near Socoh, and David brings food to his brothers in Saul’s army.",
+    "19": "Saul’s jealousy turns into open attempts on David’s life.",
+    "21": "Sure now that Saul means to kill him, David flees, first to Nob, then to the Philistine city of Gath.",
+    "23": "After hiding in the cave of Adullam, David hears the Philistines are looting Keilah.",
+    "25": "Still on the run, David asks the rich Nabal of Carmel for food for his men.",
+    "26": "The Ziphites tell Saul that David is hiding on the hill of Hachilah.",
+    "27": "Sure that Saul will catch him one day, David crosses over to the Philistines.",
+    "28": "The Philistines go to war with Israel, and Achish takes David and his men along.",
+    "30": "Sent back from the Philistine army, David reaches Ziklag on the third day.",
+    "31": "Meanwhile the Philistines fight Israel on Mount Gilboa."
+  },
+  "skip": {
+    "4": "Philistia here is the enemy, not the place; the battle is at Ebenezer, and the news reaches Eli at Shiloh.",
+    "12": "Egypt is in Samuel’s farewell retelling of Israel’s story, given at Gilgal.",
+    "20": "Bethlehem is only David’s excuse for missing Saul’s feast; the scene is Saul’s table and the field where Jonathan warns him.",
+    "22": "Edom is only Doeg’s homeland; the scenes are the cave of Adullam and Nob, where Doeg kills the priests."
+  }
+}

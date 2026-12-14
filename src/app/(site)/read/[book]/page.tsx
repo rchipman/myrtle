@@ -445,7 +445,7 @@ export default async function BookOverviewPage({
         )}
       </div>
 
-      {mapPlaces.length > 0 && (
+      {(mapPlaces.length > 0 || walk) && (
         <section
           id="map"
           aria-labelledby="map-title"

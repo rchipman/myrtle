@@ -1,0 +1,23 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second kept stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown. Stops in skip are places only mentioned there, not where the story is; their chapters fold into the stop before.",
+  "status": "draft",
+  "stops": {
+    "1": "Pharaoh forces the Israelites into slave labour; after ten plagues and the first Passover, Moses leads them out.",
+    "15": "Moses and Miriam sing of Pharaoh’s army drowned in the Red Sea; in the desert beyond, God gives water, manna and quail.",
+    "17": "At Rephidim water flows from the rock, and Joshua fights the Amalekites while Moses holds up his hands.",
+    "19": "At Mount Sinai the LORD comes down in fire, gives the Ten Commandments and the laws, and shows Moses the plan for the tabernacle.",
+    "34": "Moses carves new tablets and meets the LORD on Sinai again; the tabernacle is built, and God’s glory fills it."
+  },
+  "moves": {
+    "15": "Pharaoh changes his mind and chases the people, and they cross the sea on dry ground.",
+    "17": "The people move on from the Desert of Sin and camp at Rephidim, where Amalek attacks them.",
+    "19": "Three months out of Egypt, the people leave Rephidim and camp before the mountain.",
+    "34": "While Moses is on the mountain the people make a golden calf, and he must go back up to renew the covenant."
+  },
+  "skip": {
+    "16": "Egypt is only remembered: in the Desert of Sin the hungry people wish they had died there.",
+    "18": "Egypt is only told about: Jethro visits Moses in the wilderness and praises God for the rescue.",
+    "23": "Canaan is the land promised ahead; the people are still at Sinai, hearing the laws.",
+    "32": "Egypt is named in the claim made for the golden calf; the story is at Sinai."
+  }
+}

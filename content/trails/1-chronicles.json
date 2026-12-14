@@ -1,0 +1,36 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second kept stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown. Stops in skip are places only mentioned there, not where the story is; their chapters fold into the stop before.",
+  "status": "draft",
+  "stops": {
+    "2": "From Adam the lists narrow to Israel’s sons and Judah’s clans, among them Caleb’s family, whose sons founded towns like Kiriath-jearim.",
+    "3": "David’s sons are listed, six born at Hebron and the rest in Jerusalem, then his royal line down past the exile.",
+    "4": "More of Judah’s families are listed, founders of towns like Bethlehem, and Jabez prays to be blessed.",
+    "5": "Reuben, Gad and half of Manasseh are listed in their lands east of the Jordan, as far as Bashan, until Assyria carries them off.",
+    "6": "The priests and Levites, the other tribes and Saul’s family are listed, ending with those who resettled Jerusalem after the exile.",
+    "10": "The Philistines kill Saul and his sons on Mount Gilboa; David is anointed king of all Israel and takes Jerusalem.",
+    "12": "Warriors from every tribe come to David, first at Ziklag, then at Hebron, to make him king over all Israel.",
+    "13": "David sets out to bring the ark of God from Kiriath-jearim, but Uzzah dies touching it, and it is left with Obed-edom.",
+    "14": "David beats the Philistines twice, brings the ark into Jerusalem with music, and God promises him a lasting house.",
+    "18": "David defeats the Philistines, Moab, Zobah and Aram, and Abishai strikes down the Edomites in the Valley of Salt.",
+    "19": "The Ammonites shame David’s envoys and hire Aramean armies, and Joab and Abishai defeat them.",
+    "20": "Joab captures Rabbah, and David’s men kill giants of Gath in battles with the Philistines.",
+    "21": "Satan incites David to count Israel; a plague follows, and David builds an altar on Ornan’s threshing floor, where the temple will stand."
+  },
+  "moves": {
+    "3": "The lists move from Judah’s clans to the family of its greatest king, David.",
+    "4": "The lists go back to Judah’s other clans.",
+    "5": "The lists cross the Jordan to the tribes who settled east of it.",
+    "6": "The lists turn to the Levites, who served at the temple in Jerusalem.",
+    "10": "The lists end, and the story begins with King Saul’s last battle.",
+    "12": "The story steps back to name the fighters who joined David before he was king.",
+    "13": "Made king, David consults all Israel and goes to bring the ark home.",
+    "14": "While the ark waits, the Philistines hear David is king and come looking for him.",
+    "18": "Promised a lasting house, David extends his kingdom by war on every side.",
+    "19": "When Nahash of Ammon dies, David sends envoys to comfort his son Hanun.",
+    "20": "In the spring the war against Ammon resumes, and then the fighting turns to the Philistines.",
+    "21": "At peace from his enemies, David orders Joab to count Israel."
+  },
+  "skip": {
+    "27": "Netophathite is only the clan name of two army captains in a list; David is in Jerusalem, preparing for the temple."
+  }
+}

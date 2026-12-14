@@ -205,6 +205,8 @@ export function trailNotes(bookId: string):
       moves?: Record<string, string>;
       /** Stops (by first chapter) that only mention a place, with why. */
       skip?: Record<string, string>;
+      /** Why this book has no trail: its places are figures, not a road. */
+      hide?: string;
     }
   | undefined {
   const file = join(process.cwd(), "content", "trails", `${bookId}.json`);
@@ -214,6 +216,7 @@ export function trailNotes(bookId: string):
 
 function withNotes(trail: BookTally["trail"], bookId: string) {
   const notes = trailNotes(bookId);
+  if (notes?.hide) return [];
   if (notes?.skip) {
     // A skipped stop's chapters fold into the run before it, and two runs
     // of one place then joined by the skip become one.
@@ -225,7 +228,8 @@ function withNotes(trail: BookTally["trail"], bookId: string) {
       } else if (last && last.key === t.key) last.to = t.to;
       else kept.push({ ...t });
     }
-    trail = kept;
+    // one stop left is a place, not a road
+    trail = kept.length > 1 ? kept : [];
   }
   return notes
     ? trail.map((t) => ({
