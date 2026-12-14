@@ -152,8 +152,14 @@ off here as they ship.
         every byte fetched before it on a slow line: 272 KB of fonts and
         about 450 KB of scripts come first. Measured in the browser, the
         picture paints at about 0.1 s on this machine.
-      - Still to do: the chapter page's hidden second
-        translation and the JavaScript sizes.
+      - Still to do: the chapter page's hidden second translation, which
+        waits for Rob. Every chapter's HTML carries the KJV as well as the
+        BSB, hidden, so the switch is instant: about 11 KB of 67 KB
+        compressed on Genesis 1 and 32 KB of 130 KB on Psalm 119. Fetching
+        the KJV only when a reader picks it would save that on every
+        chapter, but a KJV reader would wait a moment on each new chapter
+        (or the choice could be remembered so their pages come with the KJV
+        instead). A visible change, so it is Rob's call.
       - 2026-12-14: the scripture reference parser (about 150 KB of
         JavaScript) no longer goes to the browser. It went to every page
         only because the "Go to Genesis" verse link used it; that link now
