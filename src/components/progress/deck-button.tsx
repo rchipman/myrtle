@@ -17,8 +17,8 @@ import { Spread } from "./deck-shelf";
 const W = 22;
 /** The size the back is drawn at before it is scaled down to W. */
 const DRAWN = 120;
-/** The donut round the button. */
-const R = 20;
+/** The donut badge on the deck's corner. */
+const R = 5;
 const RING = 2 * Math.PI * R;
 
 /**
@@ -56,34 +56,6 @@ export function DeckButton({ book }: { book: string }) {
         title={`Your deck: ${got} of ${all}`}
         className="group relative grid size-11 shrink-0 place-items-center rounded-full hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
-        {/* how much of the deck is collected: a donut round the button, to
-          save room (Rob, 2026-12-13) */}
-        <svg
-          aria-hidden
-          viewBox="0 0 44 44"
-          className="pointer-events-none absolute inset-0 size-11 -rotate-90"
-        >
-          <circle
-            cx="22"
-            cy="22"
-            r={R}
-            fill="none"
-            strokeWidth="2"
-            className="stroke-rule"
-          />
-          {got > 0 && (
-            <circle
-              cx="22"
-              cy="22"
-              r={R}
-              fill="none"
-              strokeWidth="2"
-              strokeLinecap="round"
-              className="stroke-gilt transition-[stroke-dasharray] duration-700 ease-out motion-reduce:transition-none"
-              strokeDasharray={`${(got / all) * RING} ${RING}`}
-            />
-          )}
-        </svg>
         <span
           key={landed}
           aria-hidden
@@ -114,6 +86,34 @@ export function DeckButton({ book }: { book: string }) {
               <CardBack back={deck.back} width={DRAWN} simple />
             </span>
           </span>
+        </span>
+        {/* how much of the deck is collected: a little donut badge on the
+          deck's corner, as the gold plus on My Journey (Rob, 2026-12-13) */}
+        <span
+          aria-hidden
+          className="pointer-events-none absolute right-0.5 bottom-1 grid size-4 place-items-center rounded-full bg-surface-raised shadow-[0_1px_3px_rgb(40_25_10_/_0.45)] ring-2 ring-surface-raised"
+        >
+          <svg viewBox="0 0 16 16" className="size-4 -rotate-90">
+            <circle
+              cx="8"
+              cy="8"
+              r={R}
+              fill="none"
+              strokeWidth="3"
+              className="stroke-rule"
+            />
+            {got > 0 && (
+              <circle
+                cx="8"
+                cy="8"
+                r={R}
+                fill="none"
+                strokeWidth="3"
+                className="stroke-gilt transition-[stroke-dasharray] duration-700 ease-out motion-reduce:transition-none"
+                strokeDasharray={`${(got / all) * RING} ${RING}`}
+              />
+            )}
+          </svg>
         </span>
       </button>
       {open && mine.length > 0 && (
