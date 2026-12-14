@@ -271,6 +271,21 @@ items:
     state: done
     done: 2026-12-13
     quote: "links here should be closer to the number"
+  - id: echoes-band-sticky
+    title: On the echoes page the summary and chapter jumps stay at the top, with a way back up
+    stream: design
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+    quote: "this should be sticky on the ehcoes page so they can navigate easily and get back to the top of the page"
+  - id: echoes-medallions-thin
+    title: The echoes page's small story medallions get a thinner ring and less padding, showing more picture
+    stream: design
+    size: s
+    owner: claude
+    state: doing
+    quote: "these can use a thinner medallion border and padding so more of the image can be seen"
   - id: key-idea-images-review
     title: "Review every book's key ideas and make sure each has a picture"
     stream: art

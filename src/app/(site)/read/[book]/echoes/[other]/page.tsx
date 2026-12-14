@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import Image from "next/image";
-import { ArrowLeft, ArrowLeftRight } from "lucide-react";
+import { ArrowLeft, ArrowLeftRight, ArrowUp } from "lucide-react";
 import { BookCover } from "@/components/myrtle/book-cover";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
 import { RoundPic } from "@/components/myrtle/round-pic";
@@ -402,8 +402,9 @@ export default async function EchoesPage({
           }
         />
       </div>
-      {/* what the page holds, where it comes from, and where to jump: one band before the echoes (Rob, 2026-12-13) */}
-      <div className="mt-(--space-6) border-y border-rule py-(--space-4) md:px-(--space-5)">
+      {/* what the page holds, where it comes from, and where to jump: one band before the echoes (Rob, 2026-12-13),
+          held at the top while reading so the chapters and the way back up are always to hand */}
+      <div className="sticky top-0 z-20 mt-(--space-6) border-y border-rule bg-page/95 py-(--space-3) backdrop-blur-sm md:px-(--space-5)">
         <div className="flex flex-wrap items-baseline justify-between gap-x-(--space-6) gap-y-(--space-2)">
           <p className="font-read text-read-1 leading-read-tight text-pretty text-ink">
             {rows.length} {rows.length === 1 ? "verse" : "verses"} of{" "}
@@ -417,17 +418,27 @@ export default async function EchoesPage({
               *
             </a>
           </p>
-          {chapters.length > 1 && (
-            <ChapterJumps
-              label={`${book.title} chapters`}
-              chapters={chapters}
-            />
-          )}
+          <div className="flex min-w-0 items-center gap-2">
+            {chapters.length > 1 && (
+              <ChapterJumps
+                label={`${book.title} chapters`}
+                chapters={chapters}
+              />
+            )}
+            <a
+              href="#"
+              data-tip="Back to the top"
+              className="grid size-7 shrink-0 place-items-center rounded-full border border-rule bg-surface-raised text-ink hover:border-gilt focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            >
+              <ArrowUp aria-hidden className="size-3.5" />
+              <span className="sr-only">Back to the top</span>
+            </a>
+          </div>
         </div>
       </div>
 
       {chapters.map((c) => (
-        <section key={c} id={`ch-${c}`} className="mt-(--space-6) scroll-mt-24">
+        <section key={c} id={`ch-${c}`} className="mt-(--space-6) scroll-mt-40">
           <div className="flex flex-wrap items-center gap-x-(--space-4) gap-y-2 border-b border-rule pb-(--space-2)">
             <h2 className="font-read text-read-1 leading-tight font-medium text-ink">
               {book.title} {c}
