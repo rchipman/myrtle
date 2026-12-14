@@ -889,7 +889,7 @@ items:
     ask:
       Duet's brief merged into docs/plans/mvp.md (2026-12-14). /support, a short note, one Ko-fi
       button, footer link, a kofi_click count named on the privacy page. Rob to confirm the Ko-fi page
-      exists at ko-fi.com/myrtlebible, whether the note is signed with his name, and whether the one
+      goal wording, whether the note is signed with his name, and whether the one
       gentle mention after finishing a book stays. Cost-beside-income and sponsors come later.
   - id: design-backlog
     title: Work off the design-system backlog (components not yet on /tfl/design-system)
@@ -942,13 +942,13 @@ items:
     ref: /generated-art
   - id: donation-account
     title: The donation account (Ko-fi or GitHub Sponsors)
-    state: todo
+    state: done
+    done: 2026-12-14
     stream: release
     milestone: launch
     size: s
     owner: rob
-    waitingOn: rob
-    ask: Ko-fi chosen (Duet's brief, 2026-12-14). Confirm ko-fi.com/myrtlebible is set up. Holds up the Keep Myrtle free page.
+    detail: ko-fi.com/myrtlebible is live (Rob, 2026-12-14), with a first goal of $500 for a year.
   - id: privacy-terms
     title: Privacy and Terms pages
     state: review
