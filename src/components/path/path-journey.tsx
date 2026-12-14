@@ -893,7 +893,8 @@ function StopScene({
 }
 
 /** Above the stop: a way off the road to each side stop after it, as a
- * medallion on paper so it is hard to miss (Rob, 2026-12-13). */
+ * medallion on an ink pill with an arrow, so it is hard to miss (Rob,
+ * 2026-12-13). */
 function SideLinks({
   side,
   done,
@@ -909,8 +910,7 @@ function SideLinks({
           <li key={x.id}>
             <Link
               href={`/path/${x.id}`}
-              className="group flex items-center gap-2.5 rounded-full border border-rule bg-(--paper) py-1 pr-4 pl-1 shadow-raised transition-colors hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-              style={{ "--paper": PAPER } as React.CSSProperties}
+              className="group flex items-center gap-2.5 rounded-full bg-ink py-1 pr-3.5 pl-1 text-on-ink shadow-raised transition-colors hover:bg-ink/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
             >
               <span className="relative grid size-11 shrink-0 place-items-center overflow-hidden rounded-full border-2 border-surface-raised bg-surface ring-1 ring-rule-strong">
                 {x.image ? (
@@ -934,13 +934,17 @@ function SideLinks({
                 )}
               </span>
               <span className="flex flex-col text-left leading-tight">
-                <span className="type-kicker text-ink-muted">
+                <span className="type-kicker text-on-ink/70">
                   Side path · {x.minutes} min
                 </span>
-                <span className="font-read text-base font-medium text-ink group-hover:underline">
+                <span className="font-read text-base font-medium">
                   {x.title}
                 </span>
               </span>
+              <ArrowRight
+                aria-hidden
+                className="size-4 shrink-0 transition-transform group-hover:translate-x-0.5"
+              />
               {got && <span className="sr-only">, done</span>}
             </Link>
           </li>
