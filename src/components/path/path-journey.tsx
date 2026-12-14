@@ -1083,7 +1083,7 @@ function Controls({
         title={s.title}
         className={cn(
           "grid shrink-0 place-items-center rounded-full border transition-all",
-          narrow ? "size-5" : "size-7",
+          narrow ? "size-6" : "size-7",
           i === sel
             ? "mx-1 scale-125 border-ink bg-ink text-on-ink"
             : st.mastered
@@ -1096,9 +1096,15 @@ function Controls({
         {st.mastered ? (
           <Check className={narrow ? "size-3" : "size-3.5"} strokeWidth={3} />
         ) : (
-          !narrow && (
-            <span className="font-ui text-[0.6875rem] tabular-nums">{s.n}</span>
-          )
+          // numbered on phones too, so a step's change shows (Rob, 2026-12-13)
+          <span
+            className={cn(
+              "font-ui tabular-nums",
+              narrow ? "text-[0.625rem]" : "text-[0.6875rem]",
+            )}
+          >
+            {s.n}
+          </span>
         )}
       </button>
     );

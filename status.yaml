@@ -224,6 +224,13 @@ items:
     owner: claude
     state: done
     done: 2026-12-13
+  - id: path-dots-numbered-phone
+    title: "Path map stop dots carry their numbers on phones too, so a change of step shows"
+    stream: paths
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
   - id: shared-tooltip
     title: "One shared tooltip: Tip for one thing, Tips for many marks (the graph tooltip, generalized); on /tfl/design-system"
     stream: design
