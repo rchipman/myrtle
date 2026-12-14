@@ -958,17 +958,22 @@ items:
       warranty, text and art licences, donations not tax-deductible unless registered); Rob reads
       them, ideally with a lawyer or a checked template, before launch.
   - id: reader-analytics
-    title: Anonymous reader counts (translation, listen or watch, mode, chapter finished)
+    title: Anonymous reader counts, Vercel Analytics custom events
     state: todo
     stream: release
     milestone: launch
-    size: s
+    size: m
     owner: claude
     waitingOn: rob
     ask:
-      Rob 2026-12-14, is tracking reader behaviour worth it. Proposed, a few Vercel Analytics custom
-      events as bare counts with no reader ID and none of the reader's own writing, described on the
-      privacy page. Waits on Rob's yes. Decides the hidden-KJV change (speed step 6).
+      Rob 2026-12-14, yes to custom events. Bare counts with fixed labels, no reader ID, none of the
+      reader's own writing, rare moments only. Rob to settle the list; the privacy page names it.
+    detail:
+      Proposed, most useful first. 1 chapter finished (read or listened, BSB or KJV, mode). 2 listen
+      started (book section). 3 sound bed turned off. 4 progress exported or imported. 5 path step
+      done (path, step). 6 translation switched. 7 Atlas Watch started. 8 echo saved. 9 book test
+      taken (passed or not). 10 donate clicked. Top five if fewer. Decides the hidden-KJV change
+      (speed step 6), narration order, sound beds, accounts demand, path tuning.
   - id: vercel-team
     title: A Myrtle team on Vercel Pro, with the project and domains moved into it
     state: todo
