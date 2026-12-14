@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/myrtle/link";
+import { SideSketch } from "@/components/myrtle/side-sketch";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { SourcesBrowser } from "@/components/myrtle/sources-browser";
@@ -76,120 +77,127 @@ export default function Page() {
   const { entries, wheres } = sourceEntries();
   return (
     <div className="space-y-14 py-6 pb-16">
-      <article className="max-w-3xl space-y-14">
-        <header>
-          <h1 className="font-reading text-4xl font-medium">Our sources</h1>
-          <p className="mt-4 font-reading text-xl text-ink-muted">
-            You should always be able to tell what the Bible says, what
-            historians broadly agree on, what is still debated, what comes from
-            later tradition, and what is a reconstruction, and you should be
-            able to check where each piece comes from.
-          </p>
-          <p className="mt-4 font-ui text-sm text-ink-muted">
-            <a href="#all" className="text-ink link-underline">
-              Every source we cite
-            </a>
-            , {entries.length} of them, is listed at the end of this page. Pick
-            a book there to see everything behind it.
-          </p>
-        </header>
+      <SideSketch
+        src="/art/covers/sketch/wisdom.webp"
+        alt="A sketch of scrolls and a lamp on a stone wall above terraced vineyards at sunrise."
+      >
+        <article className="max-w-3xl space-y-14">
+          <header>
+            <h1 className="font-reading text-4xl font-medium">Our sources</h1>
+            <p className="mt-4 font-reading text-xl text-ink-muted">
+              You should always be able to tell what the Bible says, what
+              historians broadly agree on, what is still debated, what comes
+              from later tradition, and what is a reconstruction, and you should
+              be able to check where each piece comes from.
+            </p>
+            <p className="mt-4 font-ui text-sm text-ink-muted">
+              <a href="#all" className="text-ink link-underline">
+                Every source we cite
+              </a>
+              , {entries.length} of them, is listed at the end of this page.
+              Pick a book there to see everything behind it.
+            </p>
+          </header>
 
-        <section aria-labelledby="levels">
-          <SectionHeading id="levels" title="Five labels" />
-          <p className="mt-3 max-w-prose font-ui text-ink-muted">
-            Every factual statement that isn&rsquo;t a quotation carries one of
-            these badges. Each has its own icon and border, so you can tell them
-            apart without color.
-          </p>
-          <dl className="mt-6 divide-y divide-rule border-y border-rule">
-            {CERTAINTY_LEVELS.map((level) => (
-              <div
-                key={level}
-                className="grid grid-cols-1 gap-x-6 gap-y-2 py-5 sm:grid-cols-[11rem_1fr]"
-              >
-                <dt>
-                  <CertaintyBadge level={level} />
-                </dt>
-                <dd className="space-y-2 font-ui text-sm leading-relaxed">
-                  <p>{CERTAINTY[level].description}</p>
-                  <p className="font-reading text-base text-ink-muted italic">
-                    &ldquo;{EXAMPLES[level]}&rdquo;
-                  </p>
-                  <p className="text-ink-muted">
-                    <span className="font-medium text-ink">We require:</span>{" "}
-                    {REQUIRES[level]}.
-                  </p>
-                </dd>
-              </div>
-            ))}
-          </dl>
-          <p className="mt-4 max-w-prose font-ui text-sm text-ink-muted">
-            &ldquo;Scripture says&rdquo; describes the text. It is not a verdict
-            on history, in either direction. On maps the same idea shows in the
-            lines: solid for well established, dashed for probable or debated,
-            dotted for speculative.
-          </p>
-        </section>
+          <section aria-labelledby="levels">
+            <SectionHeading id="levels" title="Five labels" />
+            <p className="mt-3 max-w-prose font-ui text-ink-muted">
+              Every factual statement that isn&rsquo;t a quotation carries one
+              of these badges. Each has its own icon and border, so you can tell
+              them apart without color.
+            </p>
+            <dl className="mt-6 divide-y divide-rule border-y border-rule">
+              {CERTAINTY_LEVELS.map((level) => (
+                <div
+                  key={level}
+                  className="grid grid-cols-1 gap-x-6 gap-y-2 py-5 sm:grid-cols-[11rem_1fr]"
+                >
+                  <dt>
+                    <CertaintyBadge level={level} />
+                  </dt>
+                  <dd className="space-y-2 font-ui text-sm leading-relaxed">
+                    <p>{CERTAINTY[level].description}</p>
+                    <p className="font-reading text-base text-ink-muted italic">
+                      &ldquo;{EXAMPLES[level]}&rdquo;
+                    </p>
+                    <p className="text-ink-muted">
+                      <span className="font-medium text-ink">We require:</span>{" "}
+                      {REQUIRES[level]}.
+                    </p>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-4 max-w-prose font-ui text-sm text-ink-muted">
+              &ldquo;Scripture says&rdquo; describes the text. It is not a
+              verdict on history, in either direction. On maps the same idea
+              shows in the lines: solid for well established, dashed for
+              probable or debated, dotted for speculative.
+            </p>
+          </section>
 
-        <section aria-labelledby="how" className="space-y-4">
-          <SectionHeading id="how" title="&ldquo;How do we know?&rdquo;" />
-          <p className="max-w-prose font-ui text-ink-muted">
-            Each card has an expander that lists the claims behind it and where
-            they come from. Here is what one looks like:
-          </p>
-          <div className={cn(PANEL_RAISED, "space-y-4 p-5")}>
-            <ClaimLine claim={EXAMPLE_CLAIM} />
-            <SourcesList sources={exampleSources} heading="Sources" />
-          </div>
-        </section>
+          <section aria-labelledby="how" className="space-y-4">
+            <SectionHeading id="how" title="&ldquo;How do we know?&rdquo;" />
+            <p className="max-w-prose font-ui text-ink-muted">
+              Each card has an expander that lists the claims behind it and
+              where they come from. Here is what one looks like:
+            </p>
+            <div className={cn(PANEL_RAISED, "space-y-4 p-5")}>
+              <ClaimLine claim={EXAMPLE_CLAIM} />
+              <SourcesList sources={exampleSources} heading="Sources" />
+            </div>
+          </section>
 
-        <section
-          aria-labelledby="what"
-          className="max-w-prose space-y-3 font-ui leading-relaxed"
-        >
-          <SectionHeading id="what" title="What we cite" />
-          <p>
-            We prefer primary sources and careful scholarship: museum collection
-            pages, excavation reports, academic publishers, peer-reviewed
-            articles and university resources. After those come major
-            encyclopedias and reputable reference works. We avoid unsourced
-            blogs.
-          </p>
-          <p>
-            We read every page we cite and record the date we checked it. Links
-            are tested regularly, and broken ones are fixed or replaced.
-          </p>
-          <p>
-            Where religious traditions see something differently, we describe
-            each view as its own followers would, and we don&rsquo;t take sides.
-          </p>
-        </section>
+          <section
+            aria-labelledby="what"
+            className="max-w-prose space-y-3 font-ui leading-relaxed"
+          >
+            <SectionHeading id="what" title="What we cite" />
+            <p>
+              We prefer primary sources and careful scholarship: museum
+              collection pages, excavation reports, academic publishers,
+              peer-reviewed articles and university resources. After those come
+              major encyclopedias and reputable reference works. We avoid
+              unsourced blogs.
+            </p>
+            <p>
+              We read every page we cite and record the date we checked it.
+              Links are tested regularly, and broken ones are fixed or replaced.
+            </p>
+            <p>
+              Where religious traditions see something differently, we describe
+              each view as its own followers would, and we don&rsquo;t take
+              sides.
+            </p>
+          </section>
 
-        <section aria-labelledby="bible" className="space-y-4">
-          <SectionHeading id="bible" title="The Bible text" />
-          <p className="max-w-prose font-ui leading-relaxed">
-            Quotations come from two translations that anyone may use freely:
-            the Berean Standard Bible (the default) and the King James Version.
-            Every quotation is checked word for word against the published text
-            before it can appear on the site, and it always shows its reference.
-          </p>
-          <SourcesList sources={bibleSources} heading={null} />
-        </section>
+          <section aria-labelledby="bible" className="space-y-4">
+            <SectionHeading id="bible" title="The Bible text" />
+            <p className="max-w-prose font-ui leading-relaxed">
+              Quotations come from two translations that anyone may use freely:
+              the Berean Standard Bible (the default) and the King James
+              Version. Every quotation is checked word for word against the
+              published text before it can appear on the site, and it always
+              shows its reference.
+            </p>
+            <SourcesList sources={bibleSources} heading={null} />
+          </section>
 
-        <section
-          aria-labelledby="wrong"
-          className="max-w-prose font-ui leading-relaxed"
-        >
-          <SectionHeading id="wrong" title="Spotted a mistake?" />
-          <p className="mt-3">
-            Please{" "}
-            <Link href="/report" className="underline underline-offset-4">
-              tell us
-            </Link>
-            . Corrections are welcome, especially with a source.
-          </p>
-        </section>
-      </article>
+          <section
+            aria-labelledby="wrong"
+            className="max-w-prose font-ui leading-relaxed"
+          >
+            <SectionHeading id="wrong" title="Spotted a mistake?" />
+            <p className="mt-3">
+              Please{" "}
+              <Link href="/report" className="underline underline-offset-4">
+                tell us
+              </Link>
+              . Corrections are welcome, especially with a source.
+            </p>
+          </section>
+        </article>
+      </SideSketch>
 
       <section aria-labelledby="all" className="scroll-mt-24 space-y-4">
         <SectionHeading id="all" title="Every source we cite" />

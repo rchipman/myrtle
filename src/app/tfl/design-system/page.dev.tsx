@@ -31,6 +31,7 @@ import {
 } from "@/lib/ui";
 import { SectionHeading } from "@/components/myrtle/section-heading";
 import { CloseButton } from "@/components/myrtle/close-button";
+import { SideSketch } from "@/components/myrtle/side-sketch";
 import { KofiButton } from "@/components/myrtle/kofi-button";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { Loading } from "@/components/myrtle/loading";
@@ -1030,6 +1031,23 @@ export default function DesignPage() {
                 </div>
               </div>
             </Both>
+          </Section>
+
+          <Section
+            id="side-sketch"
+            title="Side sketch"
+            note="SideSketch: a quiet footer page beside a tall sketch (848 by 1264). The page keeps the left column, so its first action stays high; the sketch sits on the right on wide screens, stays in view as the page scrolls, and is hidden on phones. Keep Myrtle free, How we built this, Our sources, Roadmap and Report a problem use it. Not on busy pages such as Generated art."
+            height={360}
+          >
+            <SideSketch src="/art/covers/sketch/hill-town.webp" alt="">
+              <h3 className="font-reading text-3xl font-medium">
+                A footer page
+              </h3>
+              <p className="mt-3 max-w-prose font-reading text-lg text-ink-muted">
+                The page reads on the left. On a wide screen the sketch sits on
+                the right; on a phone it is gone.
+              </p>
+            </SideSketch>
           </Section>
 
           <Section

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
+import { SideSketch } from "@/components/myrtle/side-sketch";
 import { Check } from "lucide-react";
 import { SectionHeading } from "@/components/myrtle/section-heading";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
@@ -113,41 +114,46 @@ const AFTER: Item[] = [
 export default function RoadmapPage() {
   const done = FIRST.filter((i) => i.done).length;
   return (
-    <article className="max-w-3xl space-y-14 py-6">
-      <header>
-        <DraftBadge />
-        <h1 className="mt-1 font-reading text-4xl font-medium">Roadmap</h1>
-        <p className="mt-4 font-reading text-xl text-ink-muted">
-          Myrtle is free, and it will stay free. Here is what we are working on
-          now, and what comes after. Only the first full release has a target
-          date. Everything after it comes when it is ready.
+    <SideSketch
+      src="/art/covers/sketch/wilderness.webp"
+      alt="A sketch of black tents pitched in a desert valley below a great rock mountain."
+    >
+      <article className="max-w-3xl space-y-14 py-6">
+        <header>
+          <DraftBadge />
+          <h1 className="mt-1 font-reading text-4xl font-medium">Roadmap</h1>
+          <p className="mt-4 font-reading text-xl text-ink-muted">
+            Myrtle is free, and it will stay free. Here is what we are working
+            on now, and what comes after. Only the first full release has a
+            target date. Everything after it comes when it is ready.
+          </p>
+        </header>
+
+        <section aria-labelledby="first" className="space-y-4">
+          <SectionHeading id="first" title="The first full release" />
+          <p className="font-ui text-ink-muted">
+            Target: early 2027. {done} of {FIRST.length} done.
+          </p>
+          <List items={FIRST} />
+        </section>
+
+        <section aria-labelledby="after" className="space-y-4">
+          <SectionHeading id="after" title="After that" />
+          <p className="font-ui text-ink-muted">In no fixed order.</p>
+          <List items={AFTER} />
+        </section>
+
+        <p className="font-ui text-sm text-ink-muted">
+          This page is a draft, like much of Myrtle: we would rather share it
+          now and hear from you. Something missing, or something you would like
+          to see first?{" "}
+          <Link href="/report" className="underline underline-offset-2">
+            Tell us
+          </Link>
+          .
         </p>
-      </header>
-
-      <section aria-labelledby="first" className="space-y-4">
-        <SectionHeading id="first" title="The first full release" />
-        <p className="font-ui text-ink-muted">
-          Target: early 2027. {done} of {FIRST.length} done.
-        </p>
-        <List items={FIRST} />
-      </section>
-
-      <section aria-labelledby="after" className="space-y-4">
-        <SectionHeading id="after" title="After that" />
-        <p className="font-ui text-ink-muted">In no fixed order.</p>
-        <List items={AFTER} />
-      </section>
-
-      <p className="font-ui text-sm text-ink-muted">
-        This page is a draft, like much of Myrtle: we would rather share it now
-        and hear from you. Something missing, or something you would like to see
-        first?{" "}
-        <Link href="/report" className="underline underline-offset-2">
-          Tell us
-        </Link>
-        .
-      </p>
-    </article>
+      </article>
+    </SideSketch>
   );
 }
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
+import { SideSketch } from "@/components/myrtle/side-sketch";
 import type { ReactNode } from "react";
 import {
   SOURCE_KINDS,
@@ -179,215 +180,230 @@ const P = "max-w-prose font-ui text-ink-muted";
 export default function Page() {
   const { entries } = sourceEntries();
   return (
-    <article className="max-w-3xl space-y-14 py-6">
-      <header>
-        <h1 className="font-reading text-4xl font-medium">How we built this</h1>
-        <p className="mt-4 font-reading text-xl text-ink-muted">
-          Myrtle is made by Rob Chipman, working with AI models. It is an
-          experiment: here is who does what, how hard the machines were asked to
-          think, how every page is checked, and where everything comes from.
-        </p>
-        <p className="mt-4 font-ui text-sm leading-relaxed text-ink-muted">
-          <span className="font-medium text-ink">Why Myrtle?</span> The myrtle
-          is a small evergreen of the Bible lands: Queen Esther&rsquo;s Hebrew
-          name means myrtle, and Isaiah grows it in his picture of a world made
-          new. A small plant that stays green and lasts seemed a good thing for
-          a site like this to be.{" "}
-          <Link href="/#about" className="underline underline-offset-2">
-            More on the name
-          </Link>
-          .
-        </p>
-      </header>
+    <SideSketch
+      src="/art/covers/sketch/letters.webp"
+      alt="A sketch of a writing table by a window: a scroll, a pen, an inkpot and an oil lamp, with a town and road beyond."
+    >
+      <article className="max-w-3xl space-y-14 py-6">
+        <header>
+          <h1 className="font-reading text-4xl font-medium">
+            How we built this
+          </h1>
+          <p className="mt-4 font-reading text-xl text-ink-muted">
+            Myrtle is made by Rob Chipman, working with AI models. It is an
+            experiment: here is who does what, how hard the machines were asked
+            to think, how every page is checked, and where everything comes
+            from.
+          </p>
+          <p className="mt-4 font-ui text-sm leading-relaxed text-ink-muted">
+            <span className="font-medium text-ink">Why Myrtle?</span> The myrtle
+            is a small evergreen of the Bible lands: Queen Esther&rsquo;s Hebrew
+            name means myrtle, and Isaiah grows it in his picture of a world
+            made new. A small plant that stays green and lasts seemed a good
+            thing for a site like this to be.{" "}
+            <Link href="/#about" className="underline underline-offset-2">
+              More on the name
+            </Link>
+            .
+          </p>
+        </header>
 
-      <Section id="people" title="People decide; models help">
-        <p className={P}>
-          People set the direction: what Myrtle is for, what it covers, how it
-          sounds, and every judgement call. Models do much of the drafting and
-          building, quickly and at a scale a small team could not. We are not
-          Bible scholars, so rather than wait for a sign-off we can&rsquo;t
-          give, we publish the drafts with their sources and ask readers like
-          you to tell us what is wrong. Corrections are made as they come in.
-        </p>
-        <p className={P}>
-          We use AI the way a careful editor uses a fast research assistant:
-          useful, often right, never the last word. Where the stakes are a
-          verse, a date or a doctrine, the checks below come first.
-        </p>
-      </Section>
+        <Section id="people" title="People decide; models help">
+          <p className={P}>
+            People set the direction: what Myrtle is for, what it covers, how it
+            sounds, and every judgement call. Models do much of the drafting and
+            building, quickly and at a scale a small team could not. We are not
+            Bible scholars, so rather than wait for a sign-off we can&rsquo;t
+            give, we publish the drafts with their sources and ask readers like
+            you to tell us what is wrong. Corrections are made as they come in.
+          </p>
+          <p className={P}>
+            We use AI the way a careful editor uses a fast research assistant:
+            useful, often right, never the last word. Where the stakes are a
+            verse, a date or a doctrine, the checks below come first.
+          </p>
+        </Section>
 
-      <Section id="models" title="The models, and their effort">
-        <p className={P}>
-          Effort is how long a model is asked to think before it answers. More
-          effort is slower and costs more; we raise it where accuracy matters
-          most.
-        </p>
-        <dl className="divide-y divide-rule border-y border-rule">
-          {MODELS.map((m) => (
-            <div
-              key={m.name}
-              className="grid grid-cols-1 gap-x-6 gap-y-2 py-5 sm:grid-cols-[13rem_1fr]"
+        <Section id="models" title="The models, and their effort">
+          <p className={P}>
+            Effort is how long a model is asked to think before it answers. More
+            effort is slower and costs more; we raise it where accuracy matters
+            most.
+          </p>
+          <dl className="divide-y divide-rule border-y border-rule">
+            {MODELS.map((m) => (
+              <div
+                key={m.name}
+                className="grid grid-cols-1 gap-x-6 gap-y-2 py-5 sm:grid-cols-[13rem_1fr]"
+              >
+                <dt className="font-ui">
+                  <span className="font-medium text-ink">{m.name}</span>
+                  <span className="block text-sm text-ink-muted">
+                    {m.maker}
+                  </span>
+                </dt>
+                <dd className="space-y-2 font-ui text-sm leading-relaxed">
+                  <p>{m.did}</p>
+                  <p className="text-ink-muted">
+                    <span className="font-medium text-ink">Effort:</span>{" "}
+                    {m.effort}
+                  </p>
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <p className={`${P} text-sm`}>
+            Every change to Myrtle&rsquo;s code and writing is recorded with the
+            model that helped make it. As of {AS_OF}, of 591 recorded changes,
+            582 were made with Claude Opus 5.5 and 7 with Claude Sonnet 5.5.
+            Generated pictures are labelled &ldquo;illustration&rdquo; wherever
+            they appear, and are never presented as likenesses: no one knows
+            what Abraham looked like. Each one, with the model that made it, is
+            on{" "}
+            <Link
+              href="/generated-art"
+              className="underline underline-offset-4"
             >
-              <dt className="font-ui">
-                <span className="font-medium text-ink">{m.name}</span>
-                <span className="block text-sm text-ink-muted">{m.maker}</span>
-              </dt>
-              <dd className="space-y-2 font-ui text-sm leading-relaxed">
-                <p>{m.did}</p>
-                <p className="text-ink-muted">
-                  <span className="font-medium text-ink">Effort:</span>{" "}
-                  {m.effort}
-                </p>
-              </dd>
-            </div>
-          ))}
-        </dl>
-        <p className={`${P} text-sm`}>
-          Every change to Myrtle&rsquo;s code and writing is recorded with the
-          model that helped make it. As of {AS_OF}, of 591 recorded changes, 582
-          were made with Claude Opus 5.5 and 7 with Claude Sonnet 5.5. Generated
-          pictures are labelled &ldquo;illustration&rdquo; wherever they appear,
-          and are never presented as likenesses: no one knows what Abraham
-          looked like. Each one, with the model that made it, is on{" "}
-          <Link href="/generated-art" className="underline underline-offset-4">
-            Generated art
-          </Link>
-          . Historical art is credited to its artist and collection.
-        </p>
-      </Section>
+              Generated art
+            </Link>
+            . Historical art is credited to its artist and collection.
+          </p>
+        </Section>
 
-      <Section id="checks" title="How every page is checked">
-        <ul className={`${P} list-disc space-y-2 pl-5`}>
-          <li>
-            <span className="text-ink">Every quotation, word for word.</span>{" "}
-            Each Bible quote is compared with the translation&rsquo;s own text
-            by a program before it can be published. A misquoted verse stops the
-            build.
-          </li>
-          <li>
-            <span className="text-ink">Every claim, labelled.</span> A statement
-            of fact carries one of five labels (Scripture, consensus, debated,
-            tradition, reconstruction) and the sources it needs; see{" "}
-            <Link href="/sources" className="text-ink link-underline">
+        <Section id="checks" title="How every page is checked">
+          <ul className={`${P} list-disc space-y-2 pl-5`}>
+            <li>
+              <span className="text-ink">Every quotation, word for word.</span>{" "}
+              Each Bible quote is compared with the translation&rsquo;s own text
+              by a program before it can be published. A misquoted verse stops
+              the build.
+            </li>
+            <li>
+              <span className="text-ink">Every claim, labelled.</span> A
+              statement of fact carries one of five labels (Scripture,
+              consensus, debated, tradition, reconstruction) and the sources it
+              needs; see{" "}
+              <Link href="/sources" className="text-ink link-underline">
+                Our sources
+              </Link>
+              . Where Christians disagree, the main views sit side by side.
+            </li>
+            <li>
+              <span className="text-ink">Every link, resolved.</span> Every
+              person, place, passage and source a page points to must exist, or
+              the build fails.
+            </li>
+            <li>
+              <span className="text-ink">Every quiz answer, traceable.</span>{" "}
+              Each cites the passage that settles it.
+            </li>
+            <li>
+              <span className="text-ink">Our own words.</span> Notes are written
+              fresh from the text and from sources we cite, never copied from a
+              commercial study Bible.
+            </li>
+            <li>
+              <span className="text-ink">Then readers check it.</span> No
+              scholar has reviewed Myrtle yet. If you find a mistake, a missing
+              source or a view left out,{" "}
+              <Link href="/report" className="text-ink link-underline">
+                please tell us
+              </Link>
+              .
+            </li>
+            <li>
+              <span className="text-ink">And the code is tested.</span> Type
+              checks, hundreds of automated tests, a licence check on every
+              package and dataset, and a scan that keeps passwords and keys out
+              of the code.
+            </li>
+          </ul>
+        </Section>
+
+        <Section id="data" title="Texts and data">
+          <p className={P}>
+            Everything here is public domain or openly licensed, and credited
+            where it is used.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full border-y border-rule font-ui text-sm">
+              <thead className="text-left text-ink-muted">
+                <tr>
+                  <th scope="col" className="py-2 pr-4 font-medium">
+                    What
+                  </th>
+                  <th scope="col" className="py-2 pr-4 font-medium">
+                    From
+                  </th>
+                  <th scope="col" className="py-2 pr-4 font-medium">
+                    Licence
+                  </th>
+                  <th scope="col" className="py-2 font-medium">
+                    What we use it for
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-rule">
+                {DATA.map((d) => (
+                  <tr key={d.what} className="align-top">
+                    <th
+                      scope="row"
+                      className="py-2 pr-4 text-left font-medium text-ink"
+                    >
+                      {d.what}
+                    </th>
+                    <td className="py-2 pr-4 text-ink-muted">{d.who}</td>
+                    <td className="py-2 pr-4 text-ink-muted">{d.licence}</td>
+                    <td className="py-2 text-ink-muted">{d.use}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className={`${P} text-sm`}>
+            Typefaces: EB Garamond, IM Fell English and IM FELL French Canon,
+            Geist, and Atkinson Hyperlegible Next, all under the SIL Open Font
+            License. The site is built with Next.js and React; the Atlas map
+            with MapLibre.
+          </p>
+        </Section>
+
+        <Section id="cited" title="Works cited in our writing">
+          <p className={P}>
+            Our writing cites {entries.length.toLocaleString("en-US")} sources.
+            Every one is listed on{" "}
+            <Link href="/sources" className="underline underline-offset-4">
               Our sources
             </Link>
-            . Where Christians disagree, the main views sit side by side.
-          </li>
-          <li>
-            <span className="text-ink">Every link, resolved.</span> Every
-            person, place, passage and source a page points to must exist, or
-            the build fails.
-          </li>
-          <li>
-            <span className="text-ink">Every quiz answer, traceable.</span> Each
-            cites the passage that settles it.
-          </li>
-          <li>
-            <span className="text-ink">Our own words.</span> Notes are written
-            fresh from the text and from sources we cite, never copied from a
-            commercial study Bible.
-          </li>
-          <li>
-            <span className="text-ink">Then readers check it.</span> No scholar
-            has reviewed Myrtle yet. If you find a mistake, a missing source or
-            a view left out,{" "}
+            , with the pages that cite it, where you can search them or pick a
+            book:
+          </p>
+          <ul className={`${P} list-disc space-y-1 pl-5 text-sm`}>
+            {SOURCE_KINDS.filter((k) => entries.some((e) => e.type === k)).map(
+              (k) => (
+                <li key={k}>
+                  <span className="text-ink">{SOURCE_KIND_LABEL[k]}</span>:{" "}
+                  {entries
+                    .filter((e) => e.type === k)
+                    .length.toLocaleString("en-US")}
+                </li>
+              ),
+            )}
+          </ul>
+        </Section>
+
+        <Section id="open" title="Open by design">
+          <p className={P}>
+            Myrtle&rsquo;s code is MIT licensed and its original writing is CC
+            BY 4.0, so others can learn from it and build on it. If you find a
+            mistake, in a verse, a date, a map or a judgement,{" "}
             <Link href="/report" className="text-ink link-underline">
               please tell us
             </Link>
             .
-          </li>
-          <li>
-            <span className="text-ink">And the code is tested.</span> Type
-            checks, hundreds of automated tests, a licence check on every
-            package and dataset, and a scan that keeps passwords and keys out of
-            the code.
-          </li>
-        </ul>
-      </Section>
-
-      <Section id="data" title="Texts and data">
-        <p className={P}>
-          Everything here is public domain or openly licensed, and credited
-          where it is used.
-        </p>
-        <div className="overflow-x-auto">
-          <table className="w-full border-y border-rule font-ui text-sm">
-            <thead className="text-left text-ink-muted">
-              <tr>
-                <th scope="col" className="py-2 pr-4 font-medium">
-                  What
-                </th>
-                <th scope="col" className="py-2 pr-4 font-medium">
-                  From
-                </th>
-                <th scope="col" className="py-2 pr-4 font-medium">
-                  Licence
-                </th>
-                <th scope="col" className="py-2 font-medium">
-                  What we use it for
-                </th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-rule">
-              {DATA.map((d) => (
-                <tr key={d.what} className="align-top">
-                  <th
-                    scope="row"
-                    className="py-2 pr-4 text-left font-medium text-ink"
-                  >
-                    {d.what}
-                  </th>
-                  <td className="py-2 pr-4 text-ink-muted">{d.who}</td>
-                  <td className="py-2 pr-4 text-ink-muted">{d.licence}</td>
-                  <td className="py-2 text-ink-muted">{d.use}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className={`${P} text-sm`}>
-          Typefaces: EB Garamond, IM Fell English and IM FELL French Canon,
-          Geist, and Atkinson Hyperlegible Next, all under the SIL Open Font
-          License. The site is built with Next.js and React; the Atlas map with
-          MapLibre.
-        </p>
-      </Section>
-
-      <Section id="cited" title="Works cited in our writing">
-        <p className={P}>
-          Our writing cites {entries.length.toLocaleString("en-US")} sources.
-          Every one is listed on{" "}
-          <Link href="/sources" className="underline underline-offset-4">
-            Our sources
-          </Link>
-          , with the pages that cite it, where you can search them or pick a
-          book:
-        </p>
-        <ul className={`${P} list-disc space-y-1 pl-5 text-sm`}>
-          {SOURCE_KINDS.filter((k) => entries.some((e) => e.type === k)).map(
-            (k) => (
-              <li key={k}>
-                <span className="text-ink">{SOURCE_KIND_LABEL[k]}</span>:{" "}
-                {entries
-                  .filter((e) => e.type === k)
-                  .length.toLocaleString("en-US")}
-              </li>
-            ),
-          )}
-        </ul>
-      </Section>
-
-      <Section id="open" title="Open by design">
-        <p className={P}>
-          Myrtle&rsquo;s code is MIT licensed and its original writing is CC BY
-          4.0, so others can learn from it and build on it. If you find a
-          mistake, in a verse, a date, a map or a judgement,{" "}
-          <Link href="/report" className="text-ink link-underline">
-            please tell us
-          </Link>
-          .
-        </p>
-      </Section>
-    </article>
+          </p>
+        </Section>
+      </article>
+    </SideSketch>
   );
 }

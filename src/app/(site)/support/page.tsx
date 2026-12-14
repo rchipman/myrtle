@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import type { LucideIcon } from "lucide-react";
 import {
   AudioLines,
@@ -11,6 +10,7 @@ import {
 } from "lucide-react";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
+import { SideSketch } from "@/components/myrtle/side-sketch";
 import { KofiButton } from "@/components/myrtle/kofi-button";
 import { GrowingSprig } from "@/components/myrtle/growing-sprig";
 import { SectionHeading } from "@/components/myrtle/section-heading";
@@ -86,7 +86,10 @@ function Ring({ icon: Icon }: { icon: LucideIcon }) {
 export default function Page() {
   return (
     <article className="space-y-14 py-6">
-      <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_21rem]">
+      <SideSketch
+        src="/art/covers/sketch/creation.webp"
+        alt="A sketch of a river winding between orchards toward a lake and hills, birds in the evening sky."
+      >
         <div className="space-y-8">
           <header>
             <h1 className="font-reading text-4xl font-medium">
@@ -138,16 +141,7 @@ export default function Page() {
             </ul>
           </section>
         </div>
-        <Image
-          src="/art/covers/sketch/creation.webp"
-          alt="A sketch of a river winding between orchards toward a lake and hills, birds in the evening sky."
-          width={848}
-          height={1264}
-          priority
-          sizes="(min-width: 1280px) 21rem, 18rem"
-          className="hidden h-auto w-full rounded-md mix-blend-multiply lg:block dark:opacity-80 dark:mix-blend-normal"
-        />
-      </div>
+      </SideSketch>
 
       <section aria-labelledby="help" className="space-y-6">
         <SectionHeading id="help" title="Other ways to help" />
