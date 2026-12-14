@@ -186,8 +186,16 @@ off here as they ship.
         reader's saved progress in a smaller build (old and new schemas
         compared on over a thousand good and broken records, same results).
         Another 51 KB off every page: home 1,190 KB (345 KB compressed), a
-        chapter 1,308 KB (383 KB). Still sent: the whole portraits manifest
-        (175 KB, a third of it notes and sources the browser never shows).
+        chapter 1,308 KB (383 KB). Then the big celebrations (a book's stamp or
+        seal, a full deck, a walked path's passport) began loading only when
+        one is due: the check for one moved to progress/lifts.ts and
+        celebration.tsx loads AwardLift with next/dynamic. The glossary and
+        the Atlas each drop 106 KB, a book page 32 KB, home and a chapter
+        about 18 KB (home 1,171 KB, a chapter 1,290 KB, the glossary 1,066
+        KB). Still sent: the portraits manifest (168 KB raw, 18 KB
+        compressed; notes and sources are 78 KB of it, but trimming them
+        needs a generated slim copy, so it waits) and the passport code on
+        home and chapter pages, through journey-row and chapter-finish.
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute
