@@ -2618,15 +2618,27 @@ html[data-ai-art="off"] .read-scene {
     transition: none;
   }
 }
-/* The Path map's scene (path-journey.tsx): no fade; the old scene sinks out
- * below the map and the next rises in once the stop has settled. */
+/* The Path map's scene (path-journey.tsx): the whole painting at the foot of
+ * the map on solid paper, the paper and the painting fading into the map
+ * toward the top. No crossfade: the old scene sinks out below the map and the
+ * next rises in once the stop has settled. */
 .path-scene {
   overflow: clip;
-  height: min(26rem, 46%);
+  height: min(32rem, 62%);
+}
+.path-scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    var(--surface-sunken) 40%,
+    transparent 92%
+  );
 }
 .read-scene.path-scene img {
-  opacity: 0.85;
-  mask-image: linear-gradient(to top, #000 60%, transparent);
+  opacity: 1;
+  mask-image: linear-gradient(to top, #000 55%, transparent 95%);
   translate: 0 105%;
   transition: translate 0.7s cubic-bezier(0.55, 0, 0.85, 0.35);
 }
