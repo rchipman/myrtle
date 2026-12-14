@@ -31,6 +31,7 @@ import {
 } from "@/lib/content/site-content";
 import {
   echoNotes,
+  echoProphecies,
   echoStrengths,
   isLoose,
   STRENGTH_LABEL,
@@ -111,6 +112,18 @@ function StrengthBadge({ strength }: { strength?: EchoStrength }) {
   );
 }
 
+/** A link read as a prophecy of Jesus: named, not argued (Rob, 2026-12-13). */
+function ProphecyBadge() {
+  return (
+    <span
+      title="Read as a prophecy of Jesus"
+      className="inline-flex items-center rounded-full border border-gilt bg-gilt/15 px-1.5 py-px font-sans text-[10px] font-semibold tracking-[0.08em] text-ink uppercase"
+    >
+      Prophecy
+    </span>
+  );
+}
+
 const REF =
   "font-sans text-xs font-semibold text-ink-muted underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-ink";
 
@@ -163,10 +176,12 @@ function Passage({
   p,
   idea,
   strength,
+  prophecy,
 }: {
   p: EchoPassage;
   idea?: ChapterIdea;
   strength?: EchoStrength;
+  prophecy?: boolean;
 }) {
   return (
     <div>
@@ -175,6 +190,7 @@ function Passage({
           {p.label}
         </Link>
         <StrengthBadge strength={strength} />
+        {prophecy && <ProphecyBadge />}
         <StoryTag idea={idea} size={24} />
       </div>
       <Verses label={p.label} verses={p.verses} />
@@ -338,10 +354,14 @@ export default async function EchoesPage({
   const theirs = chapterIdeas(other.osis);
   const notes = otherId ? echoNotes(book.id, otherId) : {};
   const rated = otherId ? echoStrengths(book.id, otherId) : {};
+  const foretold = otherId ? echoProphecies(book.id, otherId) : new Set();
   /* each link with its rating, real calls first so a row's dividers fall right whichever view is on */
   const rows = found.rows.map((r) => {
     const links = r.links
-      .map((l) => ({ ...l, strength: rated[`${r.from.label} > ${l.label}`] }))
+      .map((l) => {
+        const key = `${r.from.label} > ${l.label}`;
+        return { ...l, strength: rated[key], prophecy: foretold.has(key) };
+      })
       .sort(
         (a, b) => Number(isLoose(a.strength)) - Number(isLoose(b.strength)),
       );
@@ -611,6 +631,7 @@ export default async function EchoesPage({
                           p={l}
                           idea={theirs.get(l.verses[0]?.chapter ?? 0)}
                           strength={l.strength}
+                          prophecy={l.prophecy}
                         />
                       </div>
                     ))}
@@ -629,7 +650,9 @@ export default async function EchoesPage({
         where readers voted them useful, each then read and rated. Quotes and
         allusions, where one book calls on the other, show with a note on how
         they connect; links that only share a topic or a word wait behind All
-        links, bare, for you to judge. {speechLegend()}
+        links, bare, for you to judge. Prophecy marks a passage the New
+        Testament, or long Christian reading, takes as pointing to Jesus.{" "}
+        {speechLegend()}
       </p>
     </div>
   );

@@ -45,6 +45,25 @@ export function echoStrengths(
   );
 }
 
+/**
+ * Links where an Old Testament passage is read as a prophecy of Jesus (Rob,
+ * 2026-12-13: "a prophecy tag as well for prophecy's related to Jesus"), in
+ * the same files' "prophecy" list: the New Testament reads it as fulfilled in
+ * Him, or Christians have long read it so.
+ */
+export function echoProphecies(book: string, other: string): Set<string> {
+  const file = join(
+    process.cwd(),
+    "content/echo-notes",
+    `${book}-${other}.json`,
+  );
+  if (!existsSync(file)) return new Set();
+  return new Set(
+    (JSON.parse(readFileSync(file, "utf8")) as { prophecy?: string[] })
+      .prophecy ?? [],
+  );
+}
+
 /** A link that only shares a topic or a word. */
 export const isLoose = (s?: EchoStrength) => s === "theme" || s === "word";
 

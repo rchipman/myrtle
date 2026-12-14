@@ -181,6 +181,16 @@ items:
     quote: "Have the writers also maybe rate how strong the connection is? Sharing a word isn't a connection in my mind but I don't know how the data looks"
     detail: >-
       OpenBible votes can't tell them apart: every link has 10 or more (median 17). Ratings go in a "strength" map beside "notes" in content/echo-notes. The 2,198 notes already written need a rating-only pass. Rob decided (2026-12-13): show only meaningful calls between books, "direct references, allusions, metaphors, reimagined parables - not that they both talk about the same town". Weighty shared phrases count too ("Shared phrases like 'son of man' are true echoes as well"): a title or set phrase taken up across books is "direct". So is a phrase naming a concept or quality of God in its own words ("That's a concept or quality of God"), e.g. “slow to anger”, “the LORD is my rock”; the same idea in different words stays "theme". So only "quote" and "direct" links are shown; "theme" and "word" are hidden, keep only their rating, and get no reader note. Rob then (2026-12-13), asked if the ratings were for filters and a badge: "Yea and I hiding the default just won't have connection notes for now so the reader can decide". So the echoes page badges each link (Quote / Allusion), hides theme and word links by default, and a filter in the sticky band lets the reader show them too, with no note. Counts, panels and the pair picker count the shown links (a pair left with none drops out).
+  - id: echo-prophecy-tag
+    title: Tag echo links where an Old Testament passage is read as a prophecy of Jesus, with a Prophecy badge on the echoes page
+    stream: content
+    size: m
+    owner: claude
+    state: doing
+    asked: 2026-12-13
+    quote: "Can you do a prophecy tag as well for prophecy's related to Jesus"
+    detail: >-
+      A tag beside the strength, not a fifth strength: content/echo-notes files get a "prophecy" list of link keys. Tagged when one side is Old Testament, the other New Testament about Jesus, and either the New Testament presents the passage as fulfilled in or pointing to Him (Matt 1:23 > Isa 7:14, Heb 1:5 > Ps 2:7) or Christian reading has long taken it so and the other side tells of Him (Isa 53 > the passion). Not tagged when the Old Testament is only quoted for teaching (Deut 8:3 in the temptation). Badge reads "Prophecy", titled "Read as a prophecy of Jesus", so it names the reading without arguing it. New batches tag as they go (brief.md); a backfill pass covers the ~960 shown Old–New links already written. A Prophecy filter may follow.
   - id: echo-save-to-journal
     title: Let the reader save an echo they like to their journal and add their own note on how the two passages connect
     stream: design
