@@ -46,7 +46,8 @@
     "test:e2e:live": "BASE_URL=https://myrtlebible.org playwright test",
     "check:speed": "node scripts/tfl-kit/check-speed.mjs",
     "check:pages": "node scripts/tfl-kit/check-pages.mjs",
-    "check:deps": "node scripts/tfl-kit/check-deps.mjs"
+    "check:deps": "node scripts/tfl-kit/check-deps.mjs",
+    "check:tests": "node scripts/tfl-kit/check-tests.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
@@ -69,6 +70,7 @@
     "@types/node": "^22.20.7",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
     "prettier": "^3.10.2",

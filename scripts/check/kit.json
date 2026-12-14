@@ -50,6 +50,14 @@
       "log": "docs/plans/deps-log.jsonl"
     },
     {
+      "id": "tests",
+      "name": "Tests",
+      "item": "tfl-kit-tests",
+      "does": "Runs every vitest test with line coverage over the app's source and counts the pyramid (unit, integration, end-to-end); coverage against Google's bands (60, 75, 90%) and the pyramid's shape are reported only. Lines: every test passes, and line coverage never falls below the last release's mark.",
+      "command": "npm run check:tests",
+      "log": "docs/plans/tests-log.jsonl"
+    },
+    {
       "id": "db",
       "name": "Database",
       "item": "tfl-kit-db",

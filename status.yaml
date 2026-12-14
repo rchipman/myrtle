@@ -792,16 +792,16 @@ items:
     quote: yes to all three
     detail: "check:pages found 1,508 small targets on book, era, glossary, glossary entry, atlas and narrators. Fixed 2026-12-14, check:pages passes: the numbers graphs' bars and dots open their chapter on a click but are no longer links of their own (chart-mark.tsx; the chapter grid and book list are the same links at full size, which 2.5.8 accepts); atlas pins pad their dot out to a 24 px tap area, the dot unchanged; the contents links are 24 px tall; the continue pill rests in its gutter at the page's end until the reader scrolls, then floats, so on arrival it covers nothing. Before and after shown to Rob."
   - id: tfl-kit-tests
-    title: "Does the TFL kit want a test check (the test pyramid and a coverage floor)?"
-    state: doing
+    title: "The TFL kit gets a test check (the test pyramid and a coverage floor), built and passed in Myrtle first"
+    state: done
     stream: tooling
     milestone: release-2
     size: m
-    owner: rob
+    owner: claude
     asked: 2026-12-14
-    waitingOn: rob
+    done: 2026-12-14
     quote: do we need a tfl-kit-test-coverage/pyramid
-    ask: "My view: yes, as check:tests. Lines: every test passes, and coverage never falls from its last release. Reported: line coverage against Google's published bands (60% acceptable, 75% commendable, 90% exemplary) and the pyramid's shape (unit, then integration, then a few end-to-end). Build it in Myrtle first (vitest plus Playwright)?"
+    detail: "Rob said yes 2026-12-14. ~/Projects/tfl/studio/kit/check-tests.mjs, vendored into scripts/tfl-kit by install.mjs (any repo with vitest), run by build:main as npm run check:tests. Lines: every test passes, and line coverage never falls below the last release's mark (scripts/check/tests-baseline.json; --update only raises it). Reported: coverage against Google's bands and the pyramid's shape; --e2e also runs Playwright. Myrtle today: 536 unit, 0 integration, 28 end-to-end (counted, not run), line coverage 18.1% of src, below Google's acceptable band; most of the gap is UI components with no tests."
   - id: myrtle-api
     title: "Does Myrtle want a public API or MCP server? (an idea to weigh, not a plan)"
     state: todo

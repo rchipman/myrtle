@@ -14,6 +14,7 @@ if git diff --quiet origin/main "$sha" -- status.yaml; then
 fi
 # No known high or critical holes, no new copyleft or unknown licence.
 npm run -s check:deps
+npm run -s check:tests
 start=$(date +%s)
 npm run build --silent
 # Keep it fast: no page kind much slower than its baseline (speed plan step 8).
