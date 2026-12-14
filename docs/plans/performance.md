@@ -170,6 +170,12 @@ off here as they ship.
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute
       timeout.
+      - 2026-12-14: every book page and every book's first chapter (132
+        pages) are now built ahead of time (prerenderPopular in
+        src/lib/prerender.ts), and the 10-minute page timeout is gone. A
+        local production build makes 372 pages in 60 s with 9 workers (80 s
+        in all). Era front doors and paths were already built ahead. Check
+        the Vercel build time on the next deploy before adding more kinds.
 - [ ] **8. Keep it fast.** Note the build time and the slowest page in each
       deploy, and add a check that fails if a page kind gets much slower.
 

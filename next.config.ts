@@ -11,9 +11,6 @@ const config = (phase: string): NextConfig => ({
       : ["tsx", "ts", "jsx", "js"],
   /* config options here */
   cacheComponents: true,
-  // Vercel's free build has one worker, and our pages are heavy to make,
-  // so give each one longer than the 60-second default (2026-12-10).
-  staticPageGenerationTimeout: 600,
   // Leave out of the server functions what no server code reads: art and
   // audio are served from the CDN (2026-12-10). The reads that traced the
   // whole project are scoped now (2026-12-14: a glossary function went from

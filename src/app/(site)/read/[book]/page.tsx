@@ -53,7 +53,7 @@ import { ERAS, type EraId } from "@/lib/story";
 import { elsewhereForBook } from "@/lib/content/elsewhere";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { buttonClass } from "@/components/myrtle/button";
-import { prerenderFew } from "@/lib/prerender";
+import { prerenderPopular } from "@/lib/prerender";
 import { FourGospelsLink } from "@/components/gospels/four-gospels-link";
 import { fourGospelsTeaser } from "@/lib/content/four-gospels";
 import { PANEL_RAISED, KICKER, PANEL_HEADING } from "@/lib/ui";
@@ -63,7 +63,7 @@ import { SectionHeading } from "@/components/myrtle/section-heading";
 export function generateStaticParams() {
   const books = visibleBooks();
   return books.length > 0
-    ? prerenderFew(books.map((b) => ({ book: b.id })))
+    ? prerenderPopular(books.map((b) => ({ book: b.id })))
     : [{ book: "__none__" }];
 }
 

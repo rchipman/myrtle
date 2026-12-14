@@ -53,7 +53,7 @@ import { ChapterFinish } from "@/components/bible/chapter-finish";
 import { ChapterJump } from "@/components/bible/chapter-jump";
 import { chapterWords } from "@/lib/content/bible-chapter";
 import { buttonClass } from "@/components/myrtle/button";
-import { prerenderFew } from "@/lib/prerender";
+import { prerenderPopular } from "@/lib/prerender";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -64,7 +64,7 @@ const TRANSLATIONS: Array<{ id: Translation; credit: string }> = [
 
 /** The first chapter of every book is built ahead; the rest on first visit. */
 export function generateStaticParams() {
-  return prerenderFew(
+  return prerenderPopular(
     BOOKS.map((b) => ({ book: b.osis.toLowerCase(), chapter: "1" })),
   );
 }
