@@ -335,7 +335,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         <>
           {/* The stop's sketch; its openly licensed twin shows when the
               reader has AI art off (globals.css, "AI art off"). */}
-          <figure data-ai-art-main data-bleed>
+          <figure data-ai-art-main data-bleed data-tone={sketch.tone}>
             {/* the card's full width, running up under the top controls
                 (globals.css, "Bleeding lead"), a band at most 25rem (or 45%
                 of the card) tall, kept on the sketch's focus, thinning into

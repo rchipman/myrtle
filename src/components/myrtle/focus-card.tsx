@@ -77,9 +77,7 @@ export function FocusCard({
     typeof picture === "string"
       ? picture
       : picture &&
-        ((ai && picture.ai) ||
-          (hideNudity && picture.swap) ||
-          picture.src);
+        ((ai && picture.ai) || (hideNudity && picture.swap) || picture.src);
   // The last two pictures, so the new one fades in over the old.
   const [layers, setLayers] = useState<string[]>(backdrop ? [backdrop] : []);
   if (backdrop && layers.at(-1) !== backdrop)

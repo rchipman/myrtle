@@ -706,7 +706,9 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 [data-theme="parchment"] .card-art[data-kind="portrait"] img.card-art-painted {
   display: none;
 }
-[data-theme="parchment"] .card-art[data-kind="portrait"]:has(.card-art-painted) img:not(.card-art-painted) {
+[data-theme="parchment"]
+  .card-art[data-kind="portrait"]:has(.card-art-painted)
+  img:not(.card-art-painted) {
   display: block;
 }
 @media (width >= 48rem) {
@@ -1309,34 +1311,60 @@ html[data-ai-art="off"] [data-ai-art-main] {
 
 /* ---------- Bleeding lead ----------
    A FocusCard lead picture marked data-bleed (a Path stop's sketch) runs up
-   under the card's top controls: they float over it on a soft wash of the
-   card's ground, which turns solid once the reader scrolls. With AI art off
-   the sketch is gone and the controls sit in the flow again. */
-html:not([data-ai-art="off"]) .focus-card:has([data-bleed]) {
-  --bleed-ground: var(--page);
-}
-@media (min-width: 48rem) {
-  html:not([data-ai-art="off"]) .focus-card:has([data-bleed]) {
-    --bleed-ground: var(--surface-raised);
-  }
-}
+   under the card's top controls. They float over the sketch on a soft wash,
+   in colours set by the sketch rather than the theme: ink on a light top,
+   light on one marked data-tone="dark" (npm run art:tones measures it), so
+   the progress bar and caption keep their contrast. Once the reader scrolls
+   they take the card's own ground and theme back. With AI art off the
+   sketch is gone and the controls sit in the flow again. */
 html:not([data-ai-art="off"]) .focus-card:has([data-bleed]) > .focus-card-head {
   position: absolute;
   inset-inline: 0;
   top: 0;
   z-index: 10;
+  padding-bottom: 1rem;
+  --wash: 251 248 241;
+  --ink: #2e2219;
+  --ink-muted: rgb(46 34 25 / 0.78);
+  --rule: rgb(46 34 25 / 0.22);
+  --rule-strong: rgb(46 34 25 / 0.45);
+  --surface-raised: #fbf8f1;
   background: linear-gradient(
     to bottom,
-    color-mix(in srgb, var(--bleed-ground) 88%, transparent) 0%,
-    color-mix(in srgb, var(--bleed-ground) 55%, transparent) 70%,
+    rgb(var(--wash) / 0.8) 0%,
+    rgb(var(--wash) / 0.45) 70%,
     transparent
   );
-  padding-bottom: 1rem;
 }
-html:not([data-ai-art="off"]) .focus-card[data-scrolled]:has([data-bleed]) > .focus-card-head {
-  background: var(--bleed-ground);
+html:not([data-ai-art="off"])
+  .focus-card:has([data-bleed][data-tone="dark"])
+  > .focus-card-head {
+  --wash: 30 22 16;
+  --ink: #fbf8f1;
+  --ink-muted: rgb(251 248 241 / 0.85);
+  --rule: rgb(251 248 241 / 0.3);
+  --rule-strong: rgb(251 248 241 / 0.6);
+  --surface-raised: #2e2219;
+}
+html:not([data-ai-art="off"])
+  .focus-card[data-scrolled]:has([data-bleed])
+  > .focus-card-head {
+  --wash: initial;
+  --ink: inherit;
+  --ink-muted: inherit;
+  --rule: inherit;
+  --rule-strong: inherit;
+  --surface-raised: inherit;
+  background: var(--page);
   padding-bottom: 0.5rem;
   box-shadow: 0 1px 0 var(--rule);
+}
+@media (min-width: 48rem) {
+  html:not([data-ai-art="off"])
+    .focus-card[data-scrolled]:has([data-bleed])
+    > .focus-card-head {
+    background: var(--surface-raised);
+  }
 }
 
 /* ---------- Hide artworks with nudity ----------

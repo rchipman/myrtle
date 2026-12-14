@@ -1258,6 +1258,9 @@ export const Session = z.object({
       focus: z
         .tuple([z.number().min(0).max(1), z.number().min(0).max(1)])
         .optional(),
+      /** "dark" where the top of the band runs dark, so the top controls
+       * floating over it turn light (npm run art:tones writes it). */
+      tone: z.literal("dark").optional(),
     })
     .optional(),
   /**
