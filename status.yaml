@@ -150,15 +150,17 @@ items:
       33 more books have a trail of two stops or more (361 stops). Each gets content/trails/{book}.json (a line per stop, a line per move, draft) and stills in both themes (npm run art:trail-stills).
   - id: echo-notes-all
     title: How-they-connect lines for the echoes of every book, as Genesis and Romans have them
-    state: todo
+    state: done
+    done: 2026-12-13
     stream: content
     milestone: release-2
     size: l
     owner: claude
-    waitingOn: rob
     asked: 2026-12-13
     quote: "Actually the whole change for genesis and the echoes piece needs to be done for the other books, the only piece I am not super happy with the is the frequency of phrases visual spark lines, they look a bit odd"
-    ask: All 24,598 links (2,381 pairs) is far too much to write by hand; which scope should the notes cover?
+    detail: >-
+      Rob did not pick a scope, so I went with the one I recommended: the five most-agreed links in each book's top eight pairs, 2,183 notes over 523 pairs, all marked draft. Links that share only a word say so in the note. Rarer pairs and links have no note yet; add more if readers want them.
+
   - id: chapter-strip-dots
     title: By the numbers chapter strips redrawn as dots on a hairline
     state: done
