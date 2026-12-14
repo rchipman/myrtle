@@ -32,6 +32,7 @@ import {
 import { SectionHeading } from "@/components/myrtle/section-heading";
 import { CloseButton } from "@/components/myrtle/close-button";
 import { SideSketch } from "@/components/myrtle/side-sketch";
+import { BackToTop } from "@/components/shell/back-to-top";
 import { KofiButton } from "@/components/myrtle/kofi-button";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { Loading } from "@/components/myrtle/loading";
@@ -1048,6 +1049,17 @@ export default function DesignPage() {
                 the right; on a phone it is gone.
               </p>
             </SideSketch>
+          </Section>
+
+          <Section
+            id="back-to-top"
+            title="Back to top"
+            note="BackToTop: one for the whole site, in the site layout. It shows on a long page (at least 4 screens tall) once the reader is 1.5 screens down, at the foot of the screen, right, opposite the Continue pill. BACK_TO_TOP_OFF in back-to-top.tsx lists pages it stays off, each with why. The chapter reader has its own layout and never gets it."
+            height={100}
+          >
+            <Both>
+              <BackToTop demo />
+            </Both>
           </Section>
 
           <Section

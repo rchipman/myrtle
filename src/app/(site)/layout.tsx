@@ -2,6 +2,7 @@ import { ContinuePill } from "@/components/path/continue-pill";
 import { DepthDefaults } from "@/components/path/depth-defaults";
 import { PathProvider } from "@/components/path/path-context";
 import { Celebrations } from "@/components/progress/celebration";
+import { BackToTop } from "@/components/shell/back-to-top";
 import { SiteFooter } from "@/components/shell/site-footer";
 import { SiteHeader } from "@/components/shell/site-header";
 import { pathIndex } from "@/lib/content/paths";
@@ -29,6 +30,7 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
           <ContinuePill />
         </div>
         <SiteFooter />
+        <BackToTop />
       </div>
       <DepthDefaults />
       <Celebrations />
