@@ -92,7 +92,11 @@ export default async function Page() {
           last looked; and your asks still open. Leave a note on any /tfl page
           with the button at the bottom right: it lands in{" "}
           <code>status.yaml</code> in your words, and Claude picks it up the
-          next time it works.
+          next time it works. Every product at once:{" "}
+          <a href="http://localhost:4400" className="underline">
+            the studio hub
+          </a>{" "}
+          (<code>npm run hub</code> in ~/Projects/tfl/studio).
         </p>
       </header>
 
