@@ -946,17 +946,18 @@ items:
     ask: Pick and set up Ko-fi or GitHub Sponsors. Holds up the Keep Myrtle free page.
   - id: privacy-terms
     title: Privacy and Terms pages
-    state: todo
+    state: review
     stream: release
     milestone: launch
     size: s
     owner: claude
     waitingOn: rob
     ask:
-      Rob 2026-12-14, we probably need privacy and terms pages. Claude drafts both in plain words
-      (what stays on the device, what Vercel and the donation service see, support email, no
-      warranty, text and art licences, donations not tax-deductible unless registered); Rob reads
-      them, ideally with a lawyer or a checked template, before launch.
+      Drafts live at /privacy and /terms, linked in the footer, marked draft. Rob reads them, ideally
+      with a lawyer or a checked template, before launch. Privacy adds the reader counts when they
+      ship, and the donation service when it goes live. Terms has no governing-law clause yet (Rob's
+      jurisdiction).
+    ref: /privacy
   - id: reader-analytics
     title: Anonymous reader counts, Vercel Analytics custom events
     state: todo

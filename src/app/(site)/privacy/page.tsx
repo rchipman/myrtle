@@ -1,0 +1,86 @@
+import type { Metadata } from "next";
+import Link from "@/components/myrtle/link";
+import { FEEDBACK_EMAIL } from "@/lib/feedback";
+import { LEGAL_LINK, LegalPage, type LegalSection } from "../legal-page";
+
+export const metadata: Metadata = {
+  title: "Privacy",
+  description:
+    "What Myrtle keeps, where it keeps it, and who else sees anything: in short, your reading stays on your device.",
+};
+
+const MAIL = (
+  <a href={`mailto:${FEEDBACK_EMAIL}`} className={LEGAL_LINK}>
+    {FEEDBACK_EMAIL}
+  </a>
+);
+
+const SECTIONS: LegalSection[] = [
+  {
+    heading: "Your reading stays on your device",
+    body: [
+      "Myrtle has no accounts. Your progress, highlights, notes, reflections, saved echoes, awards and settings are kept in your browser's own storage on your device. They are never sent to us, and we cannot see them.",
+      "Because they live only in your browser, clearing your browser data removes them, and they do not move between devices on their own. You can save them to a file and load them elsewhere from your Journey page.",
+    ],
+  },
+  {
+    heading: "What our host sees",
+    body: [
+      "Myrtle is hosted by Vercel. Like any website host, Vercel's servers receive your IP address and basic browser details when your browser asks for a page, and keep them briefly in server logs to run and protect the service.",
+      "We use Vercel Web Analytics and Speed Insights to count page visits and see how fast pages load. They set no cookies and do not follow you across other websites. We see totals, such as how many people opened a page, never who you are.",
+    ],
+  },
+  {
+    heading: "Other services your browser may contact",
+    body: [
+      "The Atlas map draws its map tiles from OpenFreeMap and its hill shading from a public elevation dataset on Amazon Web Services. Those services receive your IP address when the map loads, as any website you visit would.",
+      "Links that leave Myrtle, such as Google Maps views of a place or the GitHub forms on the Report a problem page, take you to those sites, and their own privacy policies apply there.",
+    ],
+  },
+  {
+    heading: "When you write to us",
+    body: [
+      <>
+        If you email {MAIL} or open a report on GitHub, we receive what you
+        send, including your email address or GitHub name. We use it only to
+        answer you and fix what you reported, and we do not add you to any list.
+      </>,
+    ],
+  },
+  {
+    heading: "What we never do",
+    body: [
+      "No advertising, no selling or sharing your data, no tracking cookies and no profiles of readers. We never collect your notes, highlights or anything else you write in Myrtle.",
+      "Myrtle does not knowingly collect personal information from anyone, children included, so families can use it freely.",
+    ],
+  },
+  {
+    heading: "Your choices and questions",
+    body: [
+      <>
+        You can delete everything Myrtle keeps at any time by clearing this
+        site&rsquo;s data in your browser. For any question about privacy, or to
+        ask about something you sent us, write to {MAIL}.
+      </>,
+      <>
+        If this page changes, the date above changes with it. See also the{" "}
+        <Link href="/terms" className={LEGAL_LINK}>
+          Terms
+        </Link>
+        .
+      </>,
+    ],
+  },
+];
+
+/** Privacy (Rob, 2026-12-14). Only what Myrtle does today; new counts land here first. */
+export default function Page() {
+  return (
+    <LegalPage
+      title="Privacy"
+      intro="Myrtle is built to know as little about you as possible. Your reading stays on your device; we only see how many people visit."
+      updated="14 December 2026"
+      sections={SECTIONS}
+    />
+  );
+}
