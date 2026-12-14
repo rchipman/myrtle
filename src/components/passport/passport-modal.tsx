@@ -1,5 +1,6 @@
 "use client";
 
+import { LIFT_FADE, liftFrom } from "@/lib/lift-events";
 import { cn } from "@/lib/cn";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
@@ -186,6 +187,12 @@ export function LiftBook({
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const show = () => {
+    // the badge on the little one fades first (lib/lift-events)
+    liftFrom(btn.current, true);
+    if (reduce()) rise();
+    else later(LIFT_FADE, rise);
+  };
+  const rise = () => {
     setTurn(0);
     setAt({ t: from(), ease: false });
     setPhase("up");
@@ -215,6 +222,7 @@ export function LiftBook({
     later(wait + 480, () => {
       setPhase("closed");
       setLanding(false);
+      liftFrom(btn.current, false);
     });
   };
 

@@ -216,6 +216,35 @@ items:
     quote: "this should be a page, it should be an animation that brings the new card up, shows it, celebrates, and when the user closes it it should drop on to the deck and the deck can slide away - the user should be able to access their deck of cards (use the fan modal from my jouney) from any path stepper page or key idea page, where should we put it?"
     detail: >-
       The checkpoint's "Earn the card" no longer shows the card inline: the card rises, turns face up and is celebrated full screen; closing it drops the card onto its deck, which slides away into a deck button in the top controls beside My Journey. That button opens the book's deck in the My Journey fan modal, on every path step and key idea page.
+  - id: badge-fades-on-lift
+    title: The little donut on the tiny passport and the little deck fades before either lifts and comes back once it lands, so nothing seems to rise through it
+    state: done
+    stream: design
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-13
+    done: 2026-12-13
+    quote: "maybe have hte progress donut fade before the passport lifts, and bring it back after it lands so it doesnt look liek its lifting through it ... same with the deck"
+  - id: step-stamp-moment
+    title: Finishing a path step lifts the tiny passport, presses that step's stamp (and its arc's visa when it completes the arc), then closes on its own
+    state: done
+    stream: paths
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-13
+    done: 2026-12-13
+    quote: "there should be a per stamp celebration as well, it just stamps and closes"
+  - id: path-stop-progress-stamp
+    title: The Path map's stop shows card counts and mastered (In the beginning says 8 of 8 cards); a path step earns a stamp, not cards. Work out what a stop shows
+    state: todo
+    stream: paths
+    milestone: release-2
+    size: m
+    owner: rob
+    asked: 2026-12-13
+    quote: "the 'in the beginning' step progress is wrong in any case, there are not 8 cards, and it should earn a stamp not cards, so we will have to think about what to do there"
   - id: passport-on-path-steps
     title: On a path step the top controls carry the path's tiny passport with its gilt donut, not the book's deck
     state: done

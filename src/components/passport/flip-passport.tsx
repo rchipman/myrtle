@@ -2142,4 +2142,69 @@ export function PassportFinish({
   );
 }
 
+/**
+ * A path's passport at one step's stamp (Rob, 2026-12-13: "a per stamp
+ * celebration as well, it just stamps and closes"): its pages as the reader
+ * has them, open at `open`, with `fresh` (a stop or an arc's visa) being
+ * pressed in now. The stamps already got are inked, as in the reader's own.
+ */
+export function PassportStep({
+  title,
+  look,
+  arcs,
+  open: openTo,
+  cover,
+  fresh,
+  visas,
+}: {
+  title: string;
+  look: string;
+  arcs: Arc[];
+  open: number;
+  cover: ReactNode;
+  fresh: string | null;
+  /** The arcs (by n) whose visa is stamped. */
+  visas: Set<string>;
+}) {
+  const L = arcs.length;
+  const doneSide = (L + 3) % 2 === 0 ? "right" : "left";
+  const pages: ReactNode[] = [
+    cover,
+    <InsideCover key="inside" arcs={arcs} />,
+    ...arcs.map((a, i) => (
+      <ArcPage
+        key={a.n}
+        arc={a}
+        index={i}
+        side={i % 2 === 0 ? "right" : "left"}
+        fresh={fresh}
+        visa={visas.has(a.n)}
+      />
+    )),
+    <Endpaper key="notes" side={doneSide === "right" ? "left" : "right"}>
+      <p
+        className="text-[0.95rem]"
+        style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
+      >
+        The story goes on.
+      </p>
+    </Endpaper>,
+    <DonePage key="done" side={doneSide} done={false} fresh={null} />,
+    <BackCover key="back" />,
+  ];
+  const leaves: [ReactNode, ReactNode][] = [];
+  for (let i = 0; i < pages.length; i += 2)
+    leaves.push([pages[i], pages[i + 1]]);
+  const { open, moving, go } = useLeaves(leaves.length, 0, openTo, false);
+  return (
+    <PathOf.Provider value={{ name: title, ink: arcs[0]?.ink ?? INK.green }}>
+      <ToneOf.Provider value={TONES[look] ?? TONES["whole-story"]}>
+        <div className="pointer-events-none">
+          <Leaves leaves={leaves} open={open} moving={moving} go={go} bare />
+        </div>
+      </ToneOf.Provider>
+    </PathOf.Provider>
+  );
+}
+
 export { Paper, W as LEAF_W, H as LEAF_H };

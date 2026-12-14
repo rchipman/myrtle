@@ -1,5 +1,6 @@
 "use client";
 
+import { liftFrom } from "@/lib/lift-events";
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { CardBack } from "@/components/myrtle/card-back";
@@ -40,6 +41,11 @@ function deckButton() {
 
 /** Tells the deck button a card has landed, so it can answer. */
 export const CARD_LANDED = "myrtle:card-landed";
+/** The card is home: the deck bounces and its badge comes back. */
+function landed() {
+  window.dispatchEvent(new Event(CARD_LANDED));
+  liftFrom(deckButton(), false);
+}
 
 /**
  * The moment a card is earned (Rob, 2026-12-13): the card rises out of the
@@ -87,6 +93,12 @@ export function CardCelebration({
   /** Where the deck slides away to, from the deck's own middle. */
   const [away, setAway] = useState("translateY(60vh)");
 
+  // the little deck's badge fades while its card is out (lib/lift-events)
+  useEffect(() => {
+    const deck = deckButton();
+    liftFrom(deck, true);
+    return () => liftFrom(deck, false);
+  }, []);
   useEffect(() => {
     if (reduce) return;
     const timers = (Object.keys(T) as (keyof typeof T)[]).map((k) =>
@@ -102,7 +114,7 @@ export function CardCelebration({
   const close = () => {
     if (out) return;
     if (reduce) {
-      window.dispatchEvent(new Event(CARD_LANDED));
+      landed();
       onClose();
       return;
     }
@@ -112,7 +124,7 @@ export function CardCelebration({
       const timers = [
         setTimeout(cardTap, 560),
         setTimeout(() => {
-          window.dispatchEvent(new Event(CARD_LANDED));
+          landed();
           onClose();
         }, 650),
       ];
@@ -131,7 +143,7 @@ export function CardCelebration({
       setTimeout(cardTap, OUT.drop + 380),
       setTimeout(() => setOut("away"), OUT.away),
       setTimeout(() => {
-        window.dispatchEvent(new Event(CARD_LANDED));
+        landed();
         onClose();
       }, OUT.done),
     ];

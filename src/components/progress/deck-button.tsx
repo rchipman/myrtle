@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { cn } from "@/lib/cn";
+import { LIFT, type LiftDetail } from "@/lib/lift-events";
 import {
   useFetchedJson,
   useJourney,
@@ -26,10 +27,27 @@ const RING = 2 * Math.PI * R;
  * thing in the top controls: the book's deck, or a path's passport.
  */
 export function DonutBadge({ got, of }: { got: number; of: number }) {
+  const me = useRef<HTMLSpanElement>(null);
+  // faded while what it sits on is lifted away (lib/lift-events)
+  const [away, setAway] = useState(false);
+  useEffect(() => {
+    const on = (e: Event) => {
+      const { from, up } = (e as CustomEvent<LiftDetail>).detail;
+      const host = me.current?.parentElement;
+      if (host && (host === from || host.contains(from) || from.contains(host)))
+        setAway(up);
+    };
+    window.addEventListener(LIFT, on);
+    return () => window.removeEventListener(LIFT, on);
+  }, []);
   return (
     <span
+      ref={me}
       aria-hidden
-      className="pointer-events-none absolute right-0.5 bottom-1 z-10 grid size-4 place-items-center rounded-full bg-surface-raised shadow-[0_1px_3px_rgb(40_25_10_/_0.45)] ring-2 ring-surface-raised"
+      className={cn(
+        "pointer-events-none absolute right-0.5 bottom-1 z-10 grid size-4 place-items-center rounded-full bg-surface-raised shadow-[0_1px_3px_rgb(40_25_10_/_0.45)] ring-2 ring-surface-raised transition-opacity duration-[180ms] motion-reduce:transition-none",
+        away && "opacity-0",
+      )}
     >
       <svg viewBox="0 0 16 16" className="size-4 -rotate-90">
         <circle

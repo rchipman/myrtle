@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { LIFT_FADE, liftFrom } from "@/lib/lift-events";
 import { ModalClose, ModalDim, useFollow } from "./modal-chrome";
 
 /**
@@ -21,6 +22,7 @@ export function LiftShell({
   captionShown,
   closeLabel,
   onClose,
+  closeAt,
   children,
 }: {
   /** The small one on the page it is lifted from and set back on; else it rises in the middle. */
@@ -34,6 +36,8 @@ export function LiftShell({
   caption: { title: string; line: string };
   captionShown: boolean;
   onClose: () => void;
+  /** Sets itself back down on its own this many ms after it lifts. */
+  closeAt?: number;
   /** Names the X for screen readers, e.g. "Back to my decks". */
   closeLabel: string;
   /** The stage, at its own size, centred on the screen. */
@@ -58,20 +62,46 @@ export function LiftShell({
     if (leaving) return;
     setLeaving(true);
     setPos({ t: home(), ease: true });
-    setTimeout(onClose, reduce ? 0 : 500);
+    setTimeout(
+      () => {
+        liftFrom(origin, false);
+        onClose();
+      },
+      reduce ? 0 : 500,
+    );
   };
   useEffect(() => {
-    const raf = requestAnimationFrame(() =>
-      requestAnimationFrame(() => {
-        setShown(true);
-        setPos({
-          t: `translate(0px, 0px) rotate(0deg) scale(${fit})`,
-          ease: true,
-        });
-      }),
+    // the badge on the small one fades first, then the stage rises
+    liftFrom(origin, true);
+    let raf = 0;
+    const t = setTimeout(
+      () => {
+        raf = requestAnimationFrame(() =>
+          requestAnimationFrame(() => {
+            setShown(true);
+            setPos({
+              t: `translate(0px, 0px) rotate(0deg) scale(${fit})`,
+              ease: true,
+            });
+          }),
+        );
+      },
+      origin && !reduce ? LIFT_FADE : 0,
     );
-    return () => cancelAnimationFrame(raf);
-  }, [fit]);
+    return () => {
+      clearTimeout(t);
+      cancelAnimationFrame(raf);
+    };
+  }, [fit, origin, reduce]);
+  // set down for good however it goes (a page change mid-lift)
+  useEffect(() => () => liftFrom(origin, false), [origin]);
+  useEffect(() => {
+    if (closeAt === undefined) return;
+    const t = setTimeout(close, closeAt);
+    return () => clearTimeout(t);
+    // once, from the lift
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
     window.addEventListener("keydown", onKey);
