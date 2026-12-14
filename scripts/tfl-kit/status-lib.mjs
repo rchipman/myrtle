@@ -12,6 +12,9 @@
  *                                        notes pinned to spots on its pictures
  *   reply(file, id, by, text)            one message in an item's thread, from
  *                                        rob or claude; returns the entry
+ *   settle(file, id, action, text)       Rob dealing with anything waiting on
+ *                                        him: approve, changes, cancel or a
+ *                                        question back to Claude
  *   waitingOnClaude(status)              items whose thread ends with Rob
  *
  * Writes touch one item's lines and the updated: line only, so the
@@ -94,6 +97,16 @@ export function validate(s, { requestsDir } = {}) {
       p.push(`${at}: waiting on ${i.waitingOn}, so it needs an ask`);
     if (i.asked !== undefined && !DATE.test(String(i.asked)))
       p.push(`${at}: asked must be YYYY-MM-DD`);
+    if (i.need !== undefined && !NEEDS.includes(i.need))
+      p.push(`${at}: need must be one of ${NEEDS.join(", ")}`);
+    if (i.waitingOn === "rob" && i.state !== "done" && !i.need)
+      p.push(
+        `${at}: waits on rob, so say what it needs from him (need: ${NEEDS.join(", ")})`,
+      );
+    if (i.need === "together" && !String(i.prompt ?? "").trim())
+      p.push(
+        `${at}: done together, so it needs a prompt Rob can start the session with`,
+      );
     if (i.state === "review" && !i.waitingOn)
       p.push(`${at}: in review, so say who it waits on (waitingOn)`);
     // The request loop: every ask carries Rob's words, every answered ask
@@ -337,8 +350,80 @@ export function reply(file, id, by, text, opts = {}) {
     if (item.state === "review") item.state = "todo";
     delete item.waitingOn;
   }
+  // Claude answering a question Rob sent back (settle's "question") puts the
+  // item in his queue again.
+  if (by === "claude" && item.waitingOn === "claude") item.waitingOn = "rob";
   write(item, opts);
   return entry;
+}
+
+/**
+ * What an item waiting on Rob needs from him (Rob, 2026-12-14: "we should
+ * label the tasks"). The hub's queue shows it and picks the buttons by it.
+ *   together  a session with Claude; prompt holds the words to start it with
+ *   review    Claude built or wrote something: look, then yes or changes
+ *   decide    a yes or no, or a pick between options
+ *   answer    Claude needs his words (a fact, a sentence, a list) to go on
+ *   do        something only he can do, outside the studio (a click, a login)
+ */
+export const NEEDS = ["together", "review", "decide", "answer", "do"];
+
+export const SETTLE = ["approve", "changes", "cancel", "question", "done"];
+
+/**
+ * Rob dealing with an item waiting on him, one at a time from the hub's
+ * queue (Rob, 2026-12-14: "approve them, cancel them, ask a question").
+ * Unlike decide it takes any item waiting on him, a question as much as a
+ * proposal:
+ *   approve   yes: back to Claude to do, his words kept as the reply
+ *   changes   not like this: back to Claude with what to change (words needed)
+ *   cancel    no: done, nothing built
+ *   done      he did it (need: do) or it was done together: closed
+ *   question  his question goes in the thread and the item waits on Claude;
+ *             Claude's answer puts it back in his queue
+ */
+export function settle(file, id, action, text = "", opts = {}) {
+  if (!SETTLE.includes(action)) throw new Error("unknown action");
+  const words = String(text ?? "")
+    .trim()
+    .replace(/[ \t]+/g, " ")
+    .replace(/\n{3,}/g, "\n\n");
+  if (words.length > 2000) throw new Error("at most 2000 characters");
+  if ((action === "changes" || action === "question") && !words)
+    throw new Error(
+      action === "changes" ? "say what to change" : "write the question",
+    );
+  const { item, write } = openItem(file, id);
+  if (item.waitingOn !== "rob") throw new Error(`${id} is not waiting on Rob`);
+  if (action === "approve" && item.need === "answer" && !words)
+    throw new Error("write your answer");
+  if (action === "question") {
+    item.thread = [
+      ...(item.thread ?? []),
+      { by: "rob", at: stamp(), text: words },
+    ];
+    item.waitingOn = "claude";
+    write(item, opts);
+    return;
+  }
+  delete item.waitingOn;
+  delete item.need;
+  item.decision = {
+    approve: "approved",
+    changes: "changes",
+    cancel: "declined",
+    done: "approved",
+  }[action];
+  item.decided = today();
+  if (words) item.reply = words.replace(/\s+/g, " ");
+  if (action === "cancel" || action === "done") {
+    item.state = "done";
+    item.done = today();
+  } else {
+    item.state = "todo";
+    item.owner = "claude";
+  }
+  write(item, opts);
 }
 
 /** Open or recent items whose thread ends with Rob: Claude owes him an answer. */
