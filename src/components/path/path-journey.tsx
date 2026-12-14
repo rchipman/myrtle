@@ -219,6 +219,10 @@ export function PathJourney({
   };
   // The camera has arrived: the stop grows into the medallion, the cloud fans.
   const isFanned = fanned === -1 || fanned === sel;
+  // The caption keeps the last stop arrived at while it sinks away.
+  const [capAt, setCapAt] = useState(sel);
+  if (isFanned && capAt !== sel) setCapAt(sel);
+  const shown = stops[capAt] ?? stops[sel];
 
   // Geometry, in stage pixels.
   const H = Math.max(400, height);
@@ -227,6 +231,7 @@ export function PathJourney({
   // (and its side stop row, on a path that has any).
   const hasSide = stops.some((s) => s.side?.length);
   const cy = Math.round(Math.min(H * 0.44, H - M / 2 - (hasSide ? 168 : 128)));
+  const capTop = cy + M / 2 + 18;
   const S = Math.max(260, Math.min(620, width * 0.6));
   const A = Math.round(Math.min(narrow ? 70 : 110, H * 0.17));
   const x = (i: number) => (i + 1) * S;
@@ -399,7 +404,18 @@ export function PathJourney({
         {/* What sits under the medallion: where, what, and its stamp. */}
         <div
           className="absolute inset-x-0 px-4 text-center"
-          style={{ top: cy + M / 2 + 18 }}
+          style={{
+            top: capTop,
+            // Off the road it sinks below the map, and rises again with the
+            // next stop's words once the road has settled (Rob, 2026-12-13:
+            // "that card can also slide out and in ... but faster").
+            translate: isFanned ? "0 0" : `0 ${H - capTop + 24}px`,
+            transition: reduced
+              ? "none"
+              : isFanned
+                ? "translate 380ms cubic-bezier(.2,.8,.3,1)"
+                : "translate 220ms cubic-bezier(.55,0,.85,.35)",
+          }}
           aria-live="polite"
         >
           {/* On paper, so it reads over the painted scene. */}
@@ -408,20 +424,20 @@ export function PathJourney({
             style={{ "--paper": PAPER } as React.CSSProperties}
           >
             <p className="type-kicker text-ink">
-              Stop {stop.n} of {stops.length} · {stop.eraLabel}
-              {stop.linkLabel && ` · ${stop.linkLabel}`}
+              Stop {shown.n} of {stops.length} · {shown.eraLabel}
+              {shown.linkLabel && ` · ${shown.linkLabel}`}
             </p>
             <h2 className="mt-1 font-read text-2xl leading-tight font-medium text-ink sm:text-3xl">
-              {stop.title}
+              {shown.title}
             </h2>
             <StepStamp
-              step={stop.id}
+              step={shown.id}
               size={56}
               count={false}
               className="mx-auto mt-2 w-fit border-t border-rule pt-2 text-left"
             />
           </div>
-          {stop.side && <SideLinks side={stop.side} done={sideDone} />}
+          {shown.side && <SideLinks side={shown.side} done={sideDone} />}
         </div>
       </div>
 
