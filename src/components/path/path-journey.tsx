@@ -7,8 +7,8 @@
  * is a camera move: the old medallion shrinks back to a token, the view
  * zooms out (further for a longer trip), pans along the road and zooms back
  * in, and only once it arrives does the new stop grow into the medallion. Opening a stop takes 80% of the one before; collecting
- * every card masters it (an ink ring; Rob, 2026-12-13: not the gold ring
- * and flower, which belong to awards).
+ * every card masters it (shown by the checked dot, not the ring; Rob,
+ * 2026-12-13).
  *
  * It fills the screen under the focus bar, like a game board. The chart is a
  * panorama that slides a step along behind the road at each stop (parallax), and the cloud
@@ -564,9 +564,10 @@ function StopToken({
       <span
         className={cn(
           "absolute inset-0 overflow-hidden rounded-full bg-surface-raised shadow-raised",
-          // one ring colour as it grows and shrinks, ink once stamped
-          // (Rob, 2026-12-13: no gold ring and flower for a finished step)
-          state.mastered ? "border-ink" : "border-surface-raised",
+          // one cream ring as it grows and shrinks, stamped or not; the
+          // coloured picture and the checked dot carry the status (Rob,
+          // 2026-12-13: the ink ring was a bit much)
+          "border-surface-raised",
         )}
         style={{
           borderWidth: grown ? 7 : 7 * (size / small) * 0.35,
@@ -1096,8 +1097,12 @@ function Controls({
           <span
             aria-hidden
             className={cn(
-              "absolute -top-1 -right-1 grid place-items-center rounded-full border border-surface-raised",
-              i === sel ? "bg-surface text-ink" : "bg-ink text-on-ink",
+              "absolute -top-1 -right-1 grid place-items-center rounded-full border",
+              // on the ink current dot an ink-outlined light badge, so it
+              // never reads as a notch (Rob, 2026-12-13)
+              i === sel
+                ? "border-ink bg-surface-raised text-ink"
+                : "border-surface-raised bg-ink text-on-ink",
               narrow ? "size-3" : "size-3.5",
             )}
           >
