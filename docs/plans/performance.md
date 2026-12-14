@@ -181,9 +181,13 @@ off here as they ship.
         validate and the server, so the browser now reads them as they are,
         and the lists live in src/lib/content/enums.ts. About 25 KB less on
         every page (home 1,241 KB, a chapter 1,359 KB before compression).
-        Still sent: zod itself (113 KB, for checking the reader's saved
-        progress) and the whole portraits manifest (175 KB, a third of it
-        notes and sources the browser never shows).
+        Then the progress model (src/lib/progress/model.ts), the only
+        browser code using zod, moved to zod/mini: the same checks on the
+        reader's saved progress in a smaller build (old and new schemas
+        compared on over a thousand good and broken records, same results).
+        Another 51 KB off every page: home 1,190 KB (345 KB compressed), a
+        chapter 1,308 KB (383 KB). Still sent: the whole portraits manifest
+        (175 KB, a third of it notes and sources the browser never shows).
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute

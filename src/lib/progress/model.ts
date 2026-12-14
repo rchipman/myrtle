@@ -8,7 +8,7 @@
  * Records are append-only and keyed, so two copies (this browser and a future
  * cloud copy, or an imported file) merge by union: see `mergeProgress`.
  */
-import { z } from "zod";
+import { z } from "zod/mini";
 import { DAY_RE } from "./dates";
 
 export const PROGRESS_KEY = "myrtle-progress";
@@ -16,16 +16,18 @@ export const PROGRESS_VERSION = 1;
 /** The `kind` written into exported files, so an import can recognise one. */
 export const EXPORT_KIND = "myrtle-progress";
 
-const Slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
-const Day = z.string().regex(DAY_RE);
-const At = z.number().int().nonnegative();
+const Slug = z.string().check(z.regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/));
+const Day = z.string().check(z.regex(DAY_RE));
+const At = z.int().check(z.nonnegative());
+const Count = At;
+const opt = z.optional;
 
 /** An idea read with enough time on the card to earn credit. At most one per idea per day. */
 export const ReadRecord = z.object({
   idea: Slug,
   book: Slug,
   /** Read inside a Path session: counts for that session, not for the book. */
-  session: Slug.optional(),
+  session: opt(Slug),
   at: At,
   day: Day,
 });
@@ -37,13 +39,13 @@ export const AnswerRecord = z.object({
   /** Question id, unique within its quiz. */
   q: Slug,
   /** The book, for a book's quizzes; a deep dive's questions have `dive` instead. */
-  book: Slug.optional(),
-  idea: Slug.optional(),
-  dive: Slug.optional(),
+  book: opt(Slug),
+  idea: opt(Slug),
+  dive: opt(Slug),
   /** Answered inside a Path session: counts for that session, not for the
    * book's quizzes (the card and reviews count either way). */
-  session: Slug.optional(),
-  choice: z.number().int().nonnegative(),
+  session: opt(Slug),
+  choice: Count,
   correct: z.boolean(),
   at: At,
   day: Day,
@@ -53,9 +55,9 @@ export type AnswerRecord = z.infer<typeof AnswerRecord>;
 /** The last thing the reader opened, for the Continue pill. Only site-internal links. */
 export const ViewRecord = z.object({
   kind: z.enum(["idea", "book", "page"]),
-  id: z.string().min(1).max(120),
-  title: z.string().min(1).max(200),
-  href: z.string().regex(/^\/(?!\/)[^\s]*$/, "must be a site path"),
+  id: z.string().check(z.minLength(1), z.maxLength(120)),
+  title: z.string().check(z.minLength(1), z.maxLength(200)),
+  href: z.string().check(z.regex(/^\/(?!\/)[^\s]*$/, "must be a site path")),
   at: At,
 });
 export type ViewRecord = z.infer<typeof ViewRecord>;
@@ -66,16 +68,13 @@ export type ViewRecord = z.infer<typeof ViewRecord>;
  * and `shown`/`missed` drive each card's strength and "practice" mark.
  */
 export const MilestoneRecord = z.object({
-  milestone: z
-    .string()
-    .regex(/^[a-z]+:[a-z0-9-]+$/)
-    .max(80),
-  right: z.number().int().nonnegative(),
-  total: z.number().int().positive(),
+  milestone: z.string().check(z.regex(/^[a-z]+:[a-z0-9-]+$/), z.maxLength(80)),
+  right: Count,
+  total: z.int().check(z.positive()),
   /** Ideas whose cards were in this sitting. */
-  shown: z.array(Slug).max(40),
+  shown: z.array(Slug).check(z.maxLength(40)),
   /** Ideas with at least one item answered wrong. */
-  missed: z.array(Slug).max(40),
+  missed: z.array(Slug).check(z.maxLength(40)),
   at: At,
   day: Day,
 });
@@ -89,11 +88,11 @@ export type MilestoneRecord = z.infer<typeof MilestoneRecord>;
  */
 export const ReflectionRecord = z.object({
   session: Slug,
-  text: z.string().max(2000),
+  text: z.string().check(z.maxLength(2000)),
   at: At,
   day: Day,
   /** The question as it was asked, for the Journal (guided reflections). */
-  prompt: z.string().max(500).optional(),
+  prompt: opt(z.string().check(z.maxLength(500))),
 });
 export type ReflectionRecord = z.infer<typeof ReflectionRecord>;
 
@@ -105,15 +104,12 @@ export type ReflectionRecord = z.infer<typeof ReflectionRecord>;
 export const ChapterRecord = z.object({
   /** The book's slug: "genesis", "1-samuel", "song-of-songs". */
   book: Slug,
-  chapter: z.number().int().min(1).max(150),
+  chapter: z.int().check(z.minimum(1), z.maximum(150)),
   read: z.boolean(),
   /** How it was finished, when Myrtle saw it through rather than a tap:
    * the reading heard to the end, or the text read through (the chapter's
    * awards; Rob, 2026-12-07). */
-  how: z
-    .array(z.enum(["listened", "read"]))
-    .max(2)
-    .optional(),
+  how: opt(z.array(z.enum(["listened", "read"])).check(z.maxLength(2))),
   at: At,
   day: Day,
 });
@@ -144,19 +140,19 @@ export type MarkTone = (typeof MARK_TONES)[number];
  */
 export const MarkRecord = z
   .object({
-    id: z.string().regex(/^[a-z0-9]{6,24}$/),
+    id: z.string().check(z.regex(/^[a-z0-9]{6,24}$/)),
     /** The book's slug: "genesis", "1-samuel". */
     book: Slug,
-    chapter: z.number().int().min(1).max(150),
-    from: z.number().int().min(1).max(200),
-    to: z.number().int().min(1).max(200),
-    tone: z.enum(MARK_TONES).optional(),
-    note: z.string().max(4000).optional(),
-    gone: z.literal(true).optional(),
+    chapter: z.int().check(z.minimum(1), z.maximum(150)),
+    from: z.int().check(z.minimum(1), z.maximum(200)),
+    to: z.int().check(z.minimum(1), z.maximum(200)),
+    tone: opt(z.enum(MARK_TONES)),
+    note: opt(z.string().check(z.maxLength(4000))),
+    gone: opt(z.literal(true)),
     at: At,
     day: Day,
   })
-  .refine((m) => m.to >= m.from, "to before from");
+  .check(z.refine((m) => m.to >= m.from, "to before from"));
 export type MarkRecord = z.infer<typeof MarkRecord>;
 
 /**
@@ -170,11 +166,11 @@ export const EchoRecord = z.object({
   /** The page's own book and the other book: "genesis", "romans". */
   book: Slug,
   other: Slug,
-  link: z.string().min(3).max(120),
+  link: z.string().check(z.minLength(3), z.maxLength(120)),
   /** The chapter of `book` the link starts in, for the page's anchor. */
-  chapter: z.number().int().min(1).max(150),
-  note: z.string().max(4000).optional(),
-  gone: z.literal(true).optional(),
+  chapter: z.int().check(z.minimum(1), z.maximum(150)),
+  note: opt(z.string().check(z.maxLength(4000))),
+  gone: opt(z.literal(true)),
   at: At,
   day: Day,
 });
@@ -203,43 +199,45 @@ export type OpenUse = (typeof OPEN_USES)[number];
 export const UseRecord = z.union([
   z.object({
     kind: z.enum(TIME_USES),
-    secs: z.number().int().min(0).max(86_400),
+    secs: z.int().check(z.minimum(0), z.maximum(86_400)),
     at: At,
     day: Day,
   }),
   z.object({
     kind: z.enum(OPEN_USES),
     /** The glossary key ("person-abraham") or the place's id. */
-    key: z.string().regex(/^[a-z0-9][a-z0-9-]{0,80}$/),
+    key: z.string().check(z.regex(/^[a-z0-9][a-z0-9-]{0,80}$/)),
     at: At,
     day: Day,
   }),
 ]);
 export type UseRecord = z.infer<typeof UseRecord>;
 
+const Seen = z.record(z.string().check(z.maxLength(80)), At);
+
 export const ProgressState = z.object({
   v: z.literal(PROGRESS_VERSION),
   reads: z.array(ReadRecord),
   answers: z.array(AnswerRecord),
   /** Added after v1 shipped as drafts; optional so earlier files still read. */
-  milestones: z.array(MilestoneRecord).default([]),
+  milestones: z._default(z.array(MilestoneRecord), []),
   /** Added with the Path engine; optional so earlier files still read. */
-  reflections: z.array(ReflectionRecord).default([]),
+  reflections: z._default(z.array(ReflectionRecord), []),
   /** Added with book awards; optional so earlier files still read. */
-  chapters: z.array(ChapterRecord).default([]),
+  chapters: z._default(z.array(ChapterRecord), []),
   /** Added with highlights and notes; optional so earlier files still read. */
-  marks: z.array(MarkRecord).default([]),
+  marks: z._default(z.array(MarkRecord), []),
   /** Added with Explorer cards; optional so earlier files still read. */
-  takes: z.array(TakeRecord).default([]),
+  takes: z._default(z.array(TakeRecord), []),
   /** Added with saved echoes; optional so earlier files still read. */
-  echoes: z.array(EchoRecord).default([]),
+  echoes: z._default(z.array(EchoRecord), []),
   /** Added with the usage awards; optional so earlier files still read. */
-  uses: z.array(UseRecord).default([]),
-  lastViewed: ViewRecord.nullable(),
+  uses: z._default(z.array(UseRecord), []),
+  lastViewed: z.nullable(ViewRecord),
   /** Added with Explorer and Scholar; optional so earlier files still read. */
-  mode: ModeRecord.nullable().default(null),
+  mode: z._default(z.nullable(ModeRecord), null),
   /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
-  seen: z.record(z.string().max(80), At),
+  seen: Seen,
 });
 export type ProgressState = z.infer<typeof ProgressState>;
 
@@ -298,7 +296,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
 const isObject = (v: unknown): v is Record<string, unknown> =>
   typeof v === "object" && v !== null && !Array.isArray(v);
 
-function keepValid<T>(schema: z.ZodType<T>, list: unknown): T[] {
+function keepValid<T>(schema: z.ZodMiniType<T>, list: unknown): T[] {
   if (!Array.isArray(list)) return [];
   return list.flatMap((item) => {
     const r = schema.safeParse(item);
@@ -325,7 +323,7 @@ export function parseStored(raw: string | null | undefined): {
   if (!isObject(v) || v.v !== PROGRESS_VERSION)
     return { state: EMPTY_PROGRESS, corrupt: true };
   const lastViewed = ViewRecord.safeParse(v.lastViewed);
-  const seen = z.record(z.string().max(80), At).safeParse(v.seen);
+  const seen = Seen.safeParse(v.seen);
   const mode = ModeRecord.safeParse(v.mode);
   return {
     state: normalize({
