@@ -17,3 +17,41 @@ export function echoNotes(book: string, other: string): Record<string, string> {
     JSON.parse(readFileSync(file, "utf8")) as { notes: Record<string, string> }
   ).notes;
 }
+
+export type EchoStrength = "quote" | "direct" | "theme" | "word";
+
+/**
+ * How strong each link is (Rob, 2026-12-13), in the same files: "quote" and
+ * "direct" are real calls between books and show by default; "theme" and
+ * "word" only share a topic or a word, so they wait behind the page's filter,
+ * with no note. A link not yet rated shows.
+ */
+export function echoStrengths(
+  book: string,
+  other: string,
+): Record<string, EchoStrength> {
+  const file = join(
+    process.cwd(),
+    "content/echo-notes",
+    `${book}-${other}.json`,
+  );
+  if (!existsSync(file)) return {};
+  return (
+    (
+      JSON.parse(readFileSync(file, "utf8")) as {
+        strength?: Record<string, EchoStrength>;
+      }
+    ).strength ?? {}
+  );
+}
+
+/** A link that only shares a topic or a word. */
+export const isLoose = (s?: EchoStrength) => s === "theme" || s === "word";
+
+/** The badge each kind of link wears. */
+export const STRENGTH_LABEL: Record<EchoStrength, string> = {
+  quote: "Quote",
+  direct: "Allusion",
+  theme: "Same theme",
+  word: "Shared word",
+};

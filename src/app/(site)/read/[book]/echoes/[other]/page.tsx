@@ -29,7 +29,14 @@ import {
   visibleBook,
   visibleBooks,
 } from "@/lib/content/site-content";
-import { echoNotes } from "@/lib/content/echo-notes";
+import {
+  echoNotes,
+  echoStrengths,
+  isLoose,
+  STRENGTH_LABEL,
+  type EchoStrength,
+} from "@/lib/content/echo-notes";
+import { EchoReach } from "@/components/bible/echo-reach";
 import { SwapBook, type SwapPick } from "@/components/bible/swap-book";
 import { ChapterJumps } from "@/components/bible/chapter-jumps";
 import { prerenderFew } from "@/lib/prerender";
@@ -69,6 +76,40 @@ export async function generateMetadata({
 
 /** Lets notFound() return a real 404, as on the book pages. */
 export const instant = false;
+
+/*
+ * Links that only share a topic or a word wait behind the band's "All links"
+ * (Rob, 2026-12-13): hidden until <html> carries data-echo-loose.
+ */
+const LOOSE = "hidden [html[data-echo-loose]_&]:block";
+const LOOSE_GRID = "hidden [html[data-echo-loose]_&]:grid";
+
+/** A count as the default view has it, and as "All links" has it. */
+function Two({ shown, all }: { shown: React.ReactNode; all: React.ReactNode }) {
+  if (shown === all) return <>{shown}</>;
+  return (
+    <>
+      <span className="[html[data-echo-loose]_&]:hidden">{shown}</span>
+      <span className="hidden [html[data-echo-loose]_&]:inline">{all}</span>
+    </>
+  );
+}
+
+/** What kind of link this is, beside its reference. */
+function StrengthBadge({ strength }: { strength?: EchoStrength }) {
+  if (!strength) return null;
+  return (
+    <span
+      className={`inline-flex items-center rounded-full border px-1.5 py-px font-sans text-[10px] font-semibold tracking-[0.08em] uppercase ${
+        isLoose(strength)
+          ? "border-dashed border-rule text-ink-muted"
+          : "border-gilt/70 text-ink"
+      }`}
+    >
+      {STRENGTH_LABEL[strength]}
+    </span>
+  );
+}
 
 const REF =
   "font-sans text-xs font-semibold text-ink-muted underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-ink";
@@ -118,13 +159,22 @@ function StoryTag({ idea, size }: { idea?: ChapterIdea; size: number }) {
   );
 }
 
-function Passage({ p, idea }: { p: EchoPassage; idea?: ChapterIdea }) {
+function Passage({
+  p,
+  idea,
+  strength,
+}: {
+  p: EchoPassage;
+  idea?: ChapterIdea;
+  strength?: EchoStrength;
+}) {
   return (
     <div>
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <Link href={p.href} className={REF}>
           {p.label}
         </Link>
+        <StrengthBadge strength={strength} />
         <StoryTag idea={idea} size={24} />
       </div>
       <Verses label={p.label} verses={p.verses} />
@@ -183,7 +233,7 @@ function BookSide({
   tilt?: number;
   badge?: React.ReactNode;
   name: string;
-  count: string;
+  count: React.ReactNode;
 }) {
   const cover = id ? coverOf(id) : undefined;
   const era = getContent().books.find((b) => b.osis === osis)?.storyPlace as
@@ -283,11 +333,34 @@ export default async function EchoesPage({
   const p = await params;
   const found = find(p.book, p.other);
   if (!found) notFound();
-  const { book, other, otherId, rows } = found;
+  const { book, other, otherId } = found;
   const mine = chapterIdeas(book.osis);
   const theirs = chapterIdeas(other.osis);
   const notes = otherId ? echoNotes(book.id, otherId) : {};
+  const rated = otherId ? echoStrengths(book.id, otherId) : {};
+  /* each link with its rating, real calls first so a row's dividers fall right whichever view is on */
+  const rows = found.rows.map((r) => {
+    const links = r.links
+      .map((l) => ({ ...l, strength: rated[`${r.from.label} > ${l.label}`] }))
+      .sort(
+        (a, b) => Number(isLoose(a.strength)) - Number(isLoose(b.strength)),
+      );
+    return { ...r, links, loose: links.every((l) => isLoose(l.strength)) };
+  });
+  const shownRows = rows.filter((r) => !r.loose);
   const links = rows.reduce((a, r) => a + r.links.length, 0);
+  const shownLinks = rows.reduce(
+    (a, r) => a + r.links.filter((l) => !isLoose(l.strength)).length,
+    0,
+  );
+  const passages = (all: boolean) =>
+    new Set(
+      rows.flatMap((r) =>
+        r.links.filter((l) => all || !isLoose(l.strength)).map((l) => l.label),
+      ),
+    ).size;
+  const plural = (n: number, one: string, many: string) =>
+    `${n} ${n === 1 ? one : many}`;
   const info = (osis: string) => BOOKS.find((b) => b.osis === osis);
   const mineOut = echoCounts(book.osis);
   const leftPicks: SwapPick[] = visibleBooks()
@@ -315,6 +388,7 @@ export default async function EchoesPage({
       ? `/read/${otherId}/echoes/${bookSlug(self)}`
       : undefined;
   const chapters = [...new Set(rows.map((r) => r.from.chapter))];
+  const shownChapters = new Set(shownRows.map((r) => r.from.chapter));
   /*
    * On phones the two books' verses stack, so each wears a wash of its own
    * leather, as on its cover up top (Rob, 2026-12-13); two books bound alike
@@ -367,7 +441,12 @@ export default async function EchoesPage({
           id={book.id}
           osis={book.osis}
           name={book.title}
-          count={`${rows.length} ${rows.length === 1 ? "verse" : "verses"}`}
+          count={
+            <Two
+              shown={plural(shownRows.length, "verse", "verses")}
+              all={plural(rows.length, "verse", "verses")}
+            />
+          }
           tilt={-4}
           swap={
             <SwapBook current={book.osis} side={book.title} picks={leftPicks} />
@@ -377,10 +456,13 @@ export default async function EchoesPage({
               <span className="absolute top-1/2 right-0 z-10 grid size-14 translate-x-[calc(50%+var(--space-4)/2)] -translate-y-1/2 place-items-center rounded-full border-2 border-gilt bg-surface-raised text-center shadow-raised ring-4 ring-surface-raised/60 sm:size-20 max-sm:ring-2 md:translate-x-[calc(50%+var(--space-6)/2)]">
                 <span className="leading-none">
                   <span className="block font-read text-lg font-medium text-ink tabular-nums sm:text-read-2">
-                    {links}
+                    <Two shown={shownLinks} all={links} />
                   </span>
                   <span className="-mt-0.5 block font-sans text-[8px] tracking-[0.12em] sm:-mt-1.5 text-ink-muted uppercase sm:text-[10px]">
-                    {links === 1 ? "link" : "links"}
+                    <Two
+                      shown={shownLinks === 1 ? "link" : "links"}
+                      all={links === 1 ? "link" : "links"}
+                    />
                   </span>
                 </span>
               </span>
@@ -401,7 +483,12 @@ export default async function EchoesPage({
           id={otherId}
           osis={other.osis}
           name={other.name}
-          count={`${new Set(rows.flatMap((r) => r.links.map((l) => l.label))).size} passages`}
+          count={
+            <Two
+              shown={plural(passages(false), "passage", "passages")}
+              all={plural(passages(true), "passage", "passages")}
+            />
+          }
           tilt={-4}
           swap={
             <SwapBook
@@ -417,9 +504,16 @@ export default async function EchoesPage({
       <div className="sticky top-0 z-20 mt-(--space-6) border-y border-rule bg-page/95 py-(--space-3) backdrop-blur-sm md:px-(--space-5)">
         <div className="flex flex-wrap items-baseline justify-between gap-x-(--space-6) gap-y-(--space-2)">
           <p className="font-read text-read-1 leading-read-tight text-pretty text-ink">
-            {rows.length} {rows.length === 1 ? "verse" : "verses"} of{" "}
-            {book.title}, {links} {links === 1 ? "link" : "links"} into{" "}
-            {other.name}.
+            <Two
+              shown={plural(shownRows.length, "verse", "verses")}
+              all={plural(rows.length, "verse", "verses")}
+            />{" "}
+            of {book.title},{" "}
+            <Two
+              shown={plural(shownLinks, "link", "links")}
+              all={plural(links, "link", "links")}
+            />{" "}
+            into {other.name}.
             <a
               href="#source"
               aria-label="Where the links come from"
@@ -432,7 +526,11 @@ export default async function EchoesPage({
             {chapters.length > 1 && (
               <ChapterJumps
                 label={`${book.title} chapters`}
-                chapters={chapters}
+                chapters={
+                  shownChapters.size > 0
+                    ? chapters.filter((c) => shownChapters.has(c))
+                    : chapters
+                }
               />
             )}
             <a
@@ -443,17 +541,28 @@ export default async function EchoesPage({
               <ArrowUp aria-hidden className="size-3.5" />
               <span className="sr-only">Back to the top</span>
             </a>
+            <EchoReach className="ml-auto shrink-0" />
             <SiteTranslationSwitch
               small
               label="Bible text for every passage"
-              className="ml-auto shrink-0"
+              className="shrink-0"
             />
           </div>
         </div>
       </div>
 
+      {shownRows.length === 0 && (
+        <p className="mt-(--space-6) max-w-prose font-read text-read-0 leading-read text-pretty text-ink-muted italic [html[data-echo-loose]_&]:hidden md:px-(--space-5)">
+          {book.title} and {other.name} share no quotes or allusions, only
+          topics and words. Choose All links above to see them.
+        </p>
+      )}
       {chapters.map((c) => (
-        <section key={c} id={`ch-${c}`} className="mt-(--space-6) scroll-mt-40">
+        <section
+          key={c}
+          id={`ch-${c}`}
+          className={`mt-(--space-6) scroll-mt-40 ${shownChapters.has(c) ? "" : LOOSE}`}
+        >
           <div className="flex flex-wrap items-center gap-x-(--space-4) gap-y-2 border-b border-rule pb-(--space-2)">
             <h2 className="font-read text-read-1 leading-tight font-medium text-ink">
               {book.title} {c}
@@ -466,14 +575,19 @@ export default async function EchoesPage({
               .map((r) => (
                 <li
                   key={r.from.verse}
-                  className={`${PANEL_RAISED} grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-3) p-(--space-3) md:grid-cols-2 md:gap-y-(--space-4) md:p-(--space-5)`}
+                  className={`${PANEL_RAISED} ${r.loose ? LOOSE_GRID : "grid"} grid-cols-1 gap-x-(--space-6) gap-y-(--space-3) p-(--space-3) md:grid-cols-2 md:gap-y-(--space-4) md:p-(--space-5)`}
                 >
                   <ConnectNotes
                     notes={r.links.flatMap((l) => {
                       const n = notes[`${r.from.label} > ${l.label}`];
-                      return n ? [{ label: l.label, text: n }] : [];
+                      /* a loose link stands bare, for the reader to judge */
+                      return n && !isLoose(l.strength)
+                        ? [{ label: l.label, text: n }]
+                        : [];
                     })}
-                    many={r.links.length > 1}
+                    many={
+                      r.links.filter((l) => !isLoose(l.strength)).length > 1
+                    }
                   />
                   <div
                     className={`${WASH} max-md:border-(--wash-a) max-md:bg-[color-mix(in_oklab,var(--wash-a)_10%,transparent)]`}
@@ -488,11 +602,15 @@ export default async function EchoesPage({
                   >
                     {/* distinct passages parted as in a QuoteStack (Rob, 2026-12-13) */}
                     {r.links.map((l, i) => (
-                      <div key={l.label}>
+                      <div
+                        key={l.label}
+                        className={isLoose(l.strength) ? LOOSE : undefined}
+                      >
                         {i > 0 && <QuoteDivider />}
                         <Passage
                           p={l}
                           idea={theirs.get(l.verses[0]?.chapter ?? 0)}
+                          strength={l.strength}
                         />
                       </div>
                     ))}
@@ -508,9 +626,10 @@ export default async function EchoesPage({
         className="mt-(--space-7) max-w-prose scroll-mt-24 border-t border-rule pt-(--space-3) type-ui-caption text-ink-muted md:px-(--space-5)"
       >
         <span aria-hidden>* </span>Cross-references from OpenBible.info, kept
-        where readers voted them useful. They link by theme and wording, so most
-        are echoes rather than quotations; the most voted link comes first.{" "}
-        {speechLegend()}
+        where readers voted them useful, each then read and rated. Quotes and
+        allusions, where one book calls on the other, show with a note on how
+        they connect; links that only share a topic or a word wait behind All
+        links, bare, for you to judge. {speechLegend()}
       </p>
     </div>
   );
