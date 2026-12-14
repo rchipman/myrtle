@@ -105,12 +105,22 @@ off here as they ship.
       so mark the content loaders with `"use cache"` and a long cache life
       (Next's Cache Components), and keep each page's static shell as large
       as possible.
-- [ ] **5. Stop tracing the whole project.** Four file reads built from
+- [x] **5. Stop tracing the whole project.** Four file reads built from
       `process.cwd()` (status-index.ts, mvp-status.ts, text-core.ts,
       load.ts) make Vercel copy the whole project into every server
       function; next.config.ts works around it with
       outputFileTracingExcludes. Point those reads at fixed folders so
       functions are small and start fast, then drop the workaround.
+      - 2026-12-14: the build named three reads that traced the whole
+        project (the speech files in text-core.ts, joined after an `&&`,
+        and the entity folders in load.ts, joined from a variable). With
+        their folders written out, the build gives no such warning, and the
+        server code of a function on Vercel (files in git) fell from about
+        98 MB to 48 MB for a glossary or book index page; a chapter page is
+        87 MB, 38 MB of it the narration timings it reads. The exclude list
+        in next.config.ts stays: without it the build still copies docs/art
+        and public/art (about 490 MB) into every function. Left: the map
+        stills' existence checks copy public/maps/books (5 MB).
 - [ ] **6. Lighten what the reader downloads.** Check the JavaScript sent with
       the chapter reader and the home page, load the Atlas map, audio and
       quizzes only when opened, and check image sizes (image resizing is

@@ -154,17 +154,16 @@ function taggedQuoteRanges(
     const key = `${verse.book} ${verse.chapter}`;
     if (!files.has(key)) {
       const info = BOOK_BY_OSIS.get(verse.book);
-      const file =
-        info &&
-        join(
-          process.cwd(),
-          "content/speech",
-          bookSlug(info),
-          `${verse.chapter}.json`,
-        );
+      // The folder is written out so the build copies only content/speech.
+      const file = join(
+        process.cwd(),
+        "content/speech",
+        info ? bookSlug(info) : "-",
+        `${verse.chapter}.json`,
+      );
       files.set(
         key,
-        file && existsSync(file)
+        info && existsSync(file)
           ? (JSON.parse(readFileSync(file, "utf8")) as SpeechFile)
           : null,
       );

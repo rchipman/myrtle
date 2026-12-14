@@ -138,12 +138,18 @@ export type Content = {
   awards: Located<Award>[];
 };
 
-const ENTITY_DIRS = {
-  people: "person",
-  places: "place",
-  objects: "object",
-  themes: "theme",
-} as const;
+/**
+ * Each entity folder and the kind its files hold. The folders are written out
+ * in full so the build can see which ones the server reads; a folder name from
+ * a variable makes it copy the whole project into every server function.
+ */
+const entityDirs = (root: string) =>
+  [
+    [join(root, "people"), "person"],
+    [join(root, "places"), "place"],
+    [join(root, "objects"), "object"],
+    [join(root, "themes"), "theme"],
+  ] as const;
 
 export function loadContent(root = join(process.cwd(), "content")): {
   content: Content;
@@ -406,8 +412,8 @@ export function loadContent(root = join(process.cwd(), "content")): {
       file: rel(awardsFile),
     }));
 
-  for (const [dir, kind] of Object.entries(ENTITY_DIRS)) {
-    for (const file of jsonFiles(join(root, dir))) {
+  for (const [dir, kind] of entityDirs(root)) {
+    for (const file of jsonFiles(dir)) {
       const e = read(file, Entity);
       if (!e) continue;
       if (e.kind !== kind)

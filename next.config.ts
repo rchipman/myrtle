@@ -14,9 +14,11 @@ const config = (phase: string): NextConfig => ({
   // Vercel's free build has one worker, and our pages are heavy to make,
   // so give each one longer than the 60-second default (2026-12-10).
   staticPageGenerationTimeout: 600,
-  // The server reads content/ and data/ with paths built at run time, so the
-  // build traces the whole project into every function. Leave out what no
-  // server code needs: art and audio are served from the CDN (2026-12-10).
+  // Leave out of the server functions what no server code reads: art and
+  // audio are served from the CDN (2026-12-10). The reads that traced the
+  // whole project are scoped now (2026-12-14: a glossary function went from
+  // about 98 MB to 48 MB), but without this list the build still copies
+  // docs/art and public/art (about 490 MB) into every function.
   outputFileTracingExcludes: {
     "*": [
       "public/art/**",
