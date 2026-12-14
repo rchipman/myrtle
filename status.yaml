@@ -185,7 +185,7 @@ items:
     detail: 7f40f003. ChartTips on the book, Bible and tone graphs; specimen on /tfl/design-system.
   - id: path-board-scene
     title: Path board, a painted scene along the foot under each stop, with weather
-    state: todo
+    state: doing
     approved: 2026-12-13
     stream: paths
     milestone: release-2
@@ -194,6 +194,24 @@ items:
     asked: 2026-12-13
     detail: >-
       As on Read and Watch: the stop's place scene (public/art/atlas/band-*.webp, chosen by sceneKind from the stop's main place and era) faint along the bottom of /path and /paths/<id>, fading from stop to stop as the reader moves along the road. Weather from the same CSS overlays (storm, underwater, waves, crowd), set per stop by what happens there (the sea crossing waves, Jonah storm and deep, Pentecost crowd), with nothing playing. Same switches as Read: art off hides the painting, the weather switch turns weather off.
+  - id: path-board-sound
+    title: Path board, a soundscape and music per step that cross-fade as the reader moves, with audio controls
+    state: todo
+    approved: 2026-12-13
+    stream: paths
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-13
+  - id: path-board-passport
+    title: Path board, the tiny passport with its donut in the top controls, in the same place as on a step
+    state: todo
+    approved: 2026-12-13
+    stream: paths
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-13
   - id: path-sketch-gaps
     title: Sketches for the 22 path steps that have none yet
     state: doing

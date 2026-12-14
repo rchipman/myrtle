@@ -2618,6 +2618,26 @@ html[data-ai-art="off"] .read-scene {
     transition: none;
   }
 }
+/* The Path map's scene (path-journey.tsx): no fade; the old scene sinks out
+ * below the map and the next rises in once the stop has settled. */
+.path-scene {
+  overflow: clip;
+}
+.path-scene img {
+  opacity: 0.42;
+  translate: 0 105%;
+  transition: translate 0.7s cubic-bezier(0.55, 0, 0.85, 0.35);
+}
+.path-scene img[data-on] {
+  translate: 0 0;
+  transition: translate 1.1s cubic-bezier(0.2, 0.8, 0.3, 1)
+    calc(var(--settle, 900ms) * 0.8);
+}
+@media (prefers-reduced-motion: reduce) {
+  .path-scene img {
+    transition: none;
+  }
+}
 
 /* The player sits in the chapter's footer bar while painted scenes run along
    the page (read-along.tsx): the chapter arrows and "In this chapter" keep

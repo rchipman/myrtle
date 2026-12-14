@@ -58,6 +58,7 @@ import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
 import { StepStamp } from "./step-stamp";
+import { useSceneLook } from "@/lib/scene-look";
 import { buttonClass } from "@/components/myrtle/button";
 
 const KIND_ICON: Record<CloudKind, typeof MapPin> = {
@@ -297,6 +298,7 @@ export function PathJourney({
       </div>
 
       <div ref={stageRef} className="relative min-h-0 flex-1">
+        <StopScene stops={stops} sel={sel} settleMs={travelMs} />
         {/* The road and every stop on it, panned so the chosen stop is centred,
             inside the camera's zoom (about the medallion's spot). */}
         <div
@@ -737,6 +739,76 @@ function SideSpur({
         );
       })}
     </g>
+  );
+}
+
+/** The weathers there are (globals.css, .atlas-scene-*). */
+const WEATHERS = ["storm", "underwater", "waves", "crowd"] as const;
+
+/**
+ * The chosen stop's painted place, faint along the foot of the map, and its
+ * weather over the map, as on Read and the Atlas's watch mode (Rob,
+ * 2026-12-13: "a scene bottom and weather on the whole path stepper"). Moving
+ * along the road, the scene sinks out below the map and the next one rises
+ * in as the stop settles (globals.css, .path-scene; "slide out and in as the
+ * step settles instead of a fade"). The waves menu's switches
+ * turn either off, and the art switch off hides the painting
+ * (lib/scene-look.ts, .read-scene). The paintings load as the reader nears
+ * them: the chosen stop's and its neighbours'.
+ */
+function StopScene({
+  stops,
+  sel,
+  settleMs,
+}: {
+  stops: PathStop[];
+  sel: number;
+  /** How long the road takes to bring the stop to the centre. */
+  settleMs: number;
+}) {
+  const look = useSceneLook();
+  const now = stops[sel]?.scene;
+  const near = [
+    ...new Set(
+      stops
+        .slice(Math.max(0, sel - 1), sel + 2)
+        .flatMap((s) => (s.scene ? [s.scene.band] : [])),
+    ),
+  ];
+  const [seen, setSeen] = useState<string[]>(near);
+  const all = [...new Set([...seen, ...near])];
+  if (all.length !== seen.length) setSeen(all);
+  return (
+    <div aria-hidden className="pointer-events-none absolute inset-0">
+      {look.weather && (
+        <div className="read-weather atlas-scene absolute inset-0">
+          {WEATHERS.map((k) => (
+            <div
+              key={k}
+              className={`atlas-scene-${k}`}
+              data-on={now?.weather === k || undefined}
+            />
+          ))}
+        </div>
+      )}
+      {look.scenes && (
+        <div
+          className="read-scene path-scene"
+          style={{ "--settle": `${settleMs}ms` } as React.CSSProperties}
+        >
+          {all.map((k) => (
+            <Image
+              key={k}
+              src={`/art/atlas/band-${k}.webp`}
+              alt=""
+              fill
+              sizes="max(100vw, min(42.5rem, 81vh))"
+              data-on={k === now?.band || undefined}
+            />
+          ))}
+        </div>
+      )}
+    </div>
   );
 }
 

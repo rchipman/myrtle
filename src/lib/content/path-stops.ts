@@ -11,6 +11,7 @@ import { getPortrait, portraitSrc } from "@/lib/art";
 import { stopCards } from "@/lib/progress/stops";
 import { eraSceneId, sceneSrc } from "@/lib/scenes";
 import { ERAS } from "@/lib/story";
+import pathScenes from "../../../content/path-scenes.json";
 import { visiblePath } from "./paths";
 import type { Tags } from "./schema";
 import { cardFaces, getContent } from "./site-content";
@@ -63,7 +64,19 @@ export type PathStop = {
   cloud: CloudItem[];
   /** Side stops branching off the road after this stop, in order. */
   side?: SideStopCard[];
+  /** The painted scene along the foot of the map, and its weather
+   * (content/path-scenes.json). */
+  scene?: PathScene;
 };
+
+export type PathScene = {
+  band: string;
+  weather?: "storm" | "underwater" | "waves" | "crowd";
+};
+const SCENES = pathScenes as unknown as Record<
+  string,
+  Record<string, PathScene>
+>;
 
 const TAG_KINDS: Array<[keyof Tags, CloudKind]> = [
   ["people", "person"],
@@ -207,6 +220,7 @@ export function pathStops(pathId?: string): PathStop[] {
       ideas: s.ideas,
       cloud,
       ...(side.length > 0 && { side }),
+      ...(SCENES[path.id]?.[s.id] && { scene: SCENES[path.id][s.id] }),
     };
   });
 }
