@@ -39,6 +39,8 @@ export type SideStopCard = {
   /** questionKey for every question in its checks. */
   cards: string[];
   ideas: string[];
+  /** Its medallion: the first of its ideas' card art, if any has some. */
+  image?: { src: string; alt: string; kind: "tile" | "portrait" };
 };
 
 export type PathStop = {
@@ -119,7 +121,15 @@ export function pathStops(pathId?: string): PathStop[] {
         minutes: x.minutes,
         cards: stopCards(x.quizzes.flatMap((q) => quizzes.get(q) ?? [])),
         ideas: x.ideas,
+        ...withImage(x.ideas.map((id) => faces.get(id)?.image).find(Boolean)),
       }));
+  function withImage(img?: {
+    src: string;
+    alt: string;
+    kind: "tile" | "portrait";
+  }) {
+    return img ? { image: { src: img.src, alt: img.alt, kind: img.kind } } : {};
+  }
 
   return path.sessions.map((s, i) => {
     const qs = s.quizzes.flatMap((id) => quizzes.get(id) ?? []);

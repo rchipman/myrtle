@@ -229,6 +229,10 @@ export function PathJourney({
   const [capAt, setCapAt] = useState(sel);
   if (isFanned && capAt !== sel) setCapAt(sel);
   const shown = stops[capAt] ?? stops[sel];
+  // The side stop strip stays mounted, keeping the last side stops while it
+  // is out of sight, so it slides in as well as out.
+  const [sideKept, setSideKept] = useState(shown.side);
+  if (shown.side && shown.side !== sideKept) setSideKept(shown.side);
 
   // Geometry, in stage pixels.
   const H = Math.max(400, height);
@@ -463,11 +467,12 @@ export function PathJourney({
         {/* Side stops: a strip that slides down from the top of the map once
             the road settles, above the stop (Rob, 2026-12-13: "slide down
             from the top above the step"); the cloud keeps clear of it. */}
-        {shown.side && (
+        {sideKept && (
           <div
             className="absolute inset-x-0 top-0 px-4 pt-3"
+            inert={!(isFanned && shown.side)}
             style={{
-              translate: isFanned ? "0 0" : "0 -110%",
+              translate: isFanned && shown.side ? "0 0" : "0 -110%",
               transition: reduced
                 ? "none"
                 : isFanned
@@ -475,7 +480,7 @@ export function PathJourney({
                   : "translate 220ms cubic-bezier(.55,0,.85,.35)",
             }}
           >
-            <SideLinks side={shown.side} done={sideDone} />
+            <SideLinks side={sideKept} done={sideDone} />
           </div>
         )}
       </div>
@@ -615,7 +620,7 @@ function StopToken({
 }
 
 /** The side stop strip's height at the top of the map, kept clear. */
-const SIDE_STRIP = 60;
+const SIDE_STRIP = 72;
 
 /** Where cloud item k of n sits: around the medallion, clear of the caption below. */
 function placement(
@@ -887,7 +892,8 @@ function StopScene({
   );
 }
 
-/** Under the stop: a small way off the road to each side stop after it. */
+/** Above the stop: a way off the road to each side stop after it, as a
+ * medallion on paper so it is hard to miss (Rob, 2026-12-13). */
 function SideLinks({
   side,
   done,
@@ -896,28 +902,45 @@ function SideLinks({
   done: Set<string>;
 }) {
   return (
-    <ul
-      aria-label="Side stops"
-      className="mt-3 flex flex-wrap justify-center gap-2"
-    >
+    <ul aria-label="Side stops" className="flex flex-wrap justify-center gap-2">
       {side.map((x) => {
         const got = done.has(x.id);
         return (
           <li key={x.id}>
             <Link
               href={`/path/${x.id}`}
-              className={`${buttonClass("secondary", "sm")} bg-surface-raised/85`}
+              className="group flex items-center gap-2.5 rounded-full border border-rule bg-(--paper) py-1 pr-4 pl-1 shadow-raised transition-colors hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+              style={{ "--paper": PAPER } as React.CSSProperties}
             >
-              <span
-                aria-hidden
-                className={cn(
-                  "block size-2 shrink-0 rotate-45 border border-ink-muted",
-                  got ? "bg-ink" : "bg-surface-raised",
+              <span className="relative grid size-11 shrink-0 place-items-center overflow-hidden rounded-full border-2 border-surface-raised bg-surface ring-1 ring-rule-strong">
+                {x.image ? (
+                  <Image
+                    src={x.image.src}
+                    alt=""
+                    width={44}
+                    height={44}
+                    className="size-full object-cover"
+                  />
+                ) : (
+                  <span
+                    aria-hidden
+                    className="block size-2.5 rotate-45 border border-ink-muted bg-surface-raised"
+                  />
                 )}
-              />
-              <span className="max-sm:sr-only">Step off the road ·</span>
-              <span className="font-medium text-ink">{x.title}</span>
-              <span>· {x.minutes} min</span>
+                {got && (
+                  <span className="absolute inset-0 grid place-items-center bg-ink/45 text-on-ink">
+                    <Check aria-hidden className="size-4" strokeWidth={3} />
+                  </span>
+                )}
+              </span>
+              <span className="flex flex-col text-left leading-tight">
+                <span className="type-kicker text-ink-muted">
+                  Side path · {x.minutes} min
+                </span>
+                <span className="font-read text-base font-medium text-ink group-hover:underline">
+                  {x.title}
+                </span>
+              </span>
               {got && <span className="sr-only">, done</span>}
             </Link>
           </li>
