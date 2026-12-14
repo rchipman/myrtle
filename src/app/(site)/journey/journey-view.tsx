@@ -69,6 +69,7 @@ import {
   type ProgressState,
 } from "@/lib/progress/model";
 import { AllMarks } from "@/components/progress/all-marks";
+import { SavedEchoes } from "@/components/progress/saved-echoes";
 import {
   questionKey,
   reachedKeys,
@@ -220,6 +221,15 @@ export function JourneyView({
               <span className={JOURNAL_SUB}>Notes, highlights and saves</span>
             </h2>
             <AllMarks progress={j.progress} />
+          </section>
+          <section aria-labelledby="journal-echoes">
+            <h2 id="journal-echoes" className={JOURNAL_H2}>
+              Echoes
+              <span className={JOURNAL_SUB}>
+                Links you kept, with your notes
+              </span>
+            </h2>
+            <SavedEchoes progress={j.progress} />
           </section>
           <section aria-labelledby="journal-reflections">
             <h2 id="journal-reflections" className={JOURNAL_H2}>

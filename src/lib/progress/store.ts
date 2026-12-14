@@ -23,6 +23,7 @@ import {
   type AnswerRecord,
   type ChapterRecord,
   type ChapterWay,
+  type EchoRecord,
   type MarkRecord,
   type MilestoneRecord,
   type ProgressState,
@@ -291,6 +292,41 @@ export function removeMark(id: string, at: number = Date.now()) {
     day: localDay(at),
   };
   update((p) => normalize({ ...p, marks: [...p.marks, record] }));
+}
+
+/** Keeps an echo, or edits its note (an empty note is left out). */
+export function saveEcho(
+  echo: Omit<EchoRecord, "at" | "day" | "gone">,
+  at: number = Date.now(),
+) {
+  const note = echo.note?.trim().slice(0, 4000);
+  const record: EchoRecord = {
+    book: echo.book,
+    other: echo.other,
+    link: echo.link,
+    chapter: echo.chapter,
+    ...(note && { note }),
+    at,
+    day: localDay(at),
+  };
+  update((p) => normalize({ ...p, echoes: [...(p.echoes ?? []), record] }));
+}
+
+/** Lets an echo go (kept as removed, so a merge can't bring it back). */
+export function removeEcho(
+  echo: Pick<EchoRecord, "book" | "other" | "link" | "chapter">,
+  at: number = Date.now(),
+) {
+  const record: EchoRecord = {
+    book: echo.book,
+    other: echo.other,
+    link: echo.link,
+    chapter: echo.chapter,
+    gone: true,
+    at,
+    day: localDay(at),
+  };
+  update((p) => normalize({ ...p, echoes: [...(p.echoes ?? []), record] }));
 }
 
 /** Remembers the page the reader opened last, for "Continue where you left off". */

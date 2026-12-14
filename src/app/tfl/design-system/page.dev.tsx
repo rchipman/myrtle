@@ -1382,7 +1382,7 @@ export default function DesignPage() {
           <Section
             id="echoes"
             title="Echoes"
-            note="Where one book echoes in another, each pair side by side, with the swap to turn the pair round (SwapBook). Live; here Ruth and Genesis."
+            note="Where one book echoes in another, each pair side by side, with the swap to turn the pair round (SwapBook) and a bookmark on each passage to save it to the journal with a note (SaveEchoButton, EchoNote). Live; here Ruth and Genesis."
             height={120}
           >
             <ScreenSpecimen
@@ -1782,7 +1782,7 @@ export default function DesignPage() {
           <Section
             id="journey-page"
             title="My Journey page"
-            note="The journey: where you are, the passports on their shelf, your marks, the journal's questions and reflections, and what you have used (PassportShelf, AllMarks, LookItUp, JournalQuestions, JournalReflections, UsageAwards). Live, from this browser's own progress."
+            note="The journey: where you are, the passports on their shelf, your marks, your saved echoes (SavedEchoes), the journal's questions and reflections, and what you have used (PassportShelf, AllMarks, LookItUp, JournalQuestions, JournalReflections, UsageAwards). Live, from this browser's own progress."
             height={120}
           >
             <ScreenSpecimen

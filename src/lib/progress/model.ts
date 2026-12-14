@@ -160,6 +160,29 @@ export const MarkRecord = z
 export type MarkRecord = z.infer<typeof MarkRecord>;
 
 /**
+ * An echo the reader kept (Rob, 2026-12-13: "allow the reader to save a
+ * connection they like in their journal maybe and add their own connection
+ * note"): one link on a pair's echoes page, named by its two references
+ * ("Genesis 3:15 > Romans 16:20"), so it holds in any translation. Latest
+ * edit counts and a removed one is kept as `gone`, as marks are.
+ */
+export const EchoRecord = z.object({
+  /** The page's own book and the other book: "genesis", "romans". */
+  book: Slug,
+  other: Slug,
+  link: z.string().min(3).max(120),
+  /** The chapter of `book` the link starts in, for the page's anchor. */
+  chapter: z.number().int().min(1).max(150),
+  note: z.string().max(4000).optional(),
+  gone: z.literal(true).optional(),
+  at: At,
+  day: Day,
+});
+export type EchoRecord = z.infer<typeof EchoRecord>;
+export const echoId = (e: Pick<EchoRecord, "book" | "other" | "link">) =>
+  `${e.book}|${e.other}|${e.link}`;
+
+/**
  * An Explorer card (Rob, 2026-12-12): a card an Explorer took without its
  * questions, once the idea was read. Only the first take of an idea counts;
  * answering every question later turns it into an answered card.
@@ -208,6 +231,8 @@ export const ProgressState = z.object({
   marks: z.array(MarkRecord).default([]),
   /** Added with Explorer cards; optional so earlier files still read. */
   takes: z.array(TakeRecord).default([]),
+  /** Added with saved echoes; optional so earlier files still read. */
+  echoes: z.array(EchoRecord).default([]),
   /** Added with the usage awards; optional so earlier files still read. */
   uses: z.array(UseRecord).default([]),
   lastViewed: ViewRecord.nullable(),
@@ -238,6 +263,10 @@ export const liveMarks = (s: ProgressState) =>
     .filter((m) => !m.gone)
     .sort((a, b) => a.chapter - b.chapter || a.from - b.from || a.to - b.to);
 
+/** The echoes the reader still keeps, newest first. */
+export const liveEchoes = (s: ProgressState) =>
+  (s.echoes ?? []).filter((e) => !e.gone).sort((a, b) => b.at - a.at);
+
 /** Only what was done inside Path sessions (or inside one, if named). */
 export const sessionSide = (
   s: ProgressState,
@@ -259,6 +288,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   chapters: [],
   marks: [],
   takes: [],
+  echoes: [],
   uses: [],
   lastViewed: null,
   mode: null,
@@ -307,6 +337,7 @@ export function parseStored(raw: string | null | undefined): {
       chapters: keepValid(ChapterRecord, v.chapters),
       marks: keepValid(MarkRecord, v.marks),
       takes: keepValid(TakeRecord, v.takes),
+      echoes: keepValid(EchoRecord, v.echoes),
       uses: keepValid(UseRecord, v.uses),
       lastViewed: lastViewed.success ? lastViewed.data : null,
       mode: mode.success ? mode.data : null,
@@ -377,6 +408,18 @@ export function normalize(s: ProgressState): ProgressState {
     const prev = marks.get(m.id);
     if (!prev || later(m, prev)) marks.set(m.id, m);
   }
+  // The latest edit per echo, by the same rules as marks.
+  const echoes = new Map<string, EchoRecord>();
+  const laterEcho = (e: EchoRecord, p: EchoRecord) =>
+    e.at !== p.at
+      ? e.at > p.at
+      : !!e.gone !== !!p.gone
+        ? !!e.gone
+        : JSON.stringify(e) > JSON.stringify(p);
+  for (const e of s.echoes ?? []) {
+    const prev = echoes.get(echoId(e));
+    if (!prev || laterEcho(e, prev)) echoes.set(echoId(e), e);
+  }
   // The first take of each idea.
   const takes = new Map<string, TakeRecord>();
   for (const t of s.takes ?? []) {
@@ -406,6 +449,7 @@ export function normalize(s: ProgressState): ProgressState {
     chapters: [...chapters.values()].sort(byTime),
     marks: [...marks.values()].sort(byTime),
     takes: [...takes.values()].sort(byTime),
+    echoes: [...echoes.values()].sort(byTime),
     uses: [...uses.values()].sort(byTime),
     lastViewed: s.lastViewed,
     mode: s.mode ?? null,
@@ -439,6 +483,7 @@ export function mergeProgress(
     chapters: [...a.chapters, ...b.chapters],
     marks: [...a.marks, ...b.marks],
     takes: [...a.takes, ...b.takes],
+    echoes: [...(a.echoes ?? []), ...(b.echoes ?? [])],
     uses: [...(a.uses ?? []), ...(b.uses ?? [])],
     lastViewed,
     mode,
@@ -507,6 +552,7 @@ export function parseImportFile(text: string): ImportResult {
     (Array.isArray(p.reflections) && p.reflections.length > MAX_RECORDS) ||
     (Array.isArray(p.chapters) && p.chapters.length > MAX_RECORDS) ||
     (Array.isArray(p.marks) && p.marks.length > MAX_RECORDS) ||
+    (Array.isArray(p.echoes) && p.echoes.length > MAX_RECORDS) ||
     (Array.isArray(p.uses) && p.uses.length > MAX_RECORDS)
   )
     return { ok: false, error: "This file has too many records." };

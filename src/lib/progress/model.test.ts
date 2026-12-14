@@ -8,6 +8,8 @@ import {
   serialize,
   toExportFile,
   liveMarks,
+  liveEchoes,
+  normalize,
   type ProgressState,
 } from "./model";
 import {
@@ -47,6 +49,15 @@ const CHAPTER = {
   at: 2600,
   day: "2026-12-01",
 };
+const ECHO = {
+  book: "genesis",
+  other: "romans",
+  link: "Genesis 3:15 > Romans 16:20",
+  chapter: 3,
+  note: "The serpent crushed",
+  at: 2700,
+  day: "2026-12-01",
+};
 const GOOD: ProgressState = {
   v: 1,
   reads: [READ],
@@ -56,6 +67,7 @@ const GOOD: ProgressState = {
   chapters: [CHAPTER],
   marks: [],
   takes: [],
+  echoes: [ECHO],
   uses: [],
   lastViewed: {
     kind: "idea",
@@ -422,5 +434,28 @@ describe("store", () => {
     recordQuizAnswer({ ...ANSWER, at: 5000 });
     expect(data.get(CORRUPT_BACKUP_KEY)).toBe("{broken");
     expect(getProgress().answers).toHaveLength(1);
+  });
+});
+
+describe("saved echoes", () => {
+  it("keeps the latest edit of an echo, and a removal wins a tie", () => {
+    const edited = { ...ECHO, note: "Later thought", at: 2800 };
+    const gone = { ...ECHO, note: undefined, gone: true as const, at: 2800 };
+    const a = { ...GOOD, echoes: [ECHO, edited] };
+    expect(normalize(a).echoes).toEqual([edited]);
+    const b = mergeProgress(
+      { ...GOOD, echoes: [edited] },
+      { ...GOOD, echoes: [gone] },
+    );
+    expect(b.echoes).toHaveLength(1);
+    expect(b.echoes[0].gone).toBe(true);
+    expect(liveEchoes(b)).toEqual([]);
+  });
+
+  it("reads a file from before saved echoes", () => {
+    const { echoes: _gone, ...old } = GOOD;
+    const got = parseStored(JSON.stringify(old));
+    expect(got.corrupt).toBe(false);
+    expect(got.state.echoes).toEqual([]);
   });
 });

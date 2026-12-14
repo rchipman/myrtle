@@ -209,13 +209,15 @@ items:
     stream: content
     size: m
     owner: claude
-    state: doing
+    state: done
     asked: 2026-12-13
+    done: 2026-12-13
     quote: "Foreshadowing, same story, and reversal seem like great tags to add"
     detail: >-
       Three more badges beside Prophecy, Promise and Law, read from each pair's
       foreshadow, same and reversal lists. New batches tag as they go; a
-      backfill pass covers the pages written before.
+      backfill pass covered the pages written before (about 660 links, done
+      2026-12-13).
   - id: echo-promise-law-tags
     title: Tag echo links where God keeps a promise or carries out a warning, and where a law of Moses is kept or broken
     stream: content
@@ -231,11 +233,14 @@ items:
     stream: design
     size: m
     owner: claude
-    state: todo
+    state: done
     asked: 2026-12-13
+    done: 2026-12-13
     quote: "We should allow the reader to save a connection they like in their journal maybe and add their own connection note?"
+    order: 'Rob (2026-12-13, night): "You can do it in whatever order you like" (beside the key-idea pictures).'
     detail: >-
       Fits beside the verse marks (MarkRecord, journal's Marks section): a new "links" record in progress state, keyed by both references (from and to, book/chapter/verses, translation-free), with an optional note up to 4000 chars and the gone/latest-wins rules marks use, so export and merge keep working. On the echoes page each passage gets a small save (bookmark) control; saved, it opens a note field under the "How they connect" line. The journal lists saved echoes with both passages, Myrtle's note if any, and the reader's own. Works for loose links too, so a reader can keep one Myrtle rated "Same theme". Accounts wait for demand, so it lives in the browser like marks.
+      Built 2026-12-13: an echoes record in progress (book, other book, the link's two references, chapter, note; latest edit wins, removal kept), a bookmark beside each passage on the echoes pages with a note field once saved, and an Echoes list in the journal between Verses and Reflections. The journal shows the reader's note only, not Myrtle's.
   - id: key-idea-images-review
     title: "Review every book's key ideas and make sure each has a picture"
     stream: art
@@ -637,7 +642,7 @@ items:
     detail:
       Extend scripts/trail-stills.ts (Genesis trail only so far) to the era atlas on era and book
       pages, the book trail map and the glossary sheet atlas, parchment and ink each. Reading mode's
-      chapter map in the context panel stays live. Rob (2026-12-13), “You can do static maps on those pages as you do the build out”, so drawn maps (no image files) that open the Atlas there, made as each book is built out.
+      chapter map in the context panel stays live. Rob (2026-12-13), “You can do static maps on those pages as you do the build out”, so drawn maps (no image files) that open the Atlas there, made as each book is built out. Rob (2026-12-13, night), “Make sure you capture the static map images for the fast pages work”, so the stills are part of fast pages, made in this run.
   - id: design-review-together
     title: Review the design system together and decide how to consolidate
     state: todo

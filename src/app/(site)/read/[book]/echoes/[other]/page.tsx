@@ -39,6 +39,11 @@ import {
   type LinkTags,
 } from "@/lib/content/echo-notes";
 import { StrengthBadge, TagBadges } from "@/components/bible/echo-badges";
+import {
+  EchoNote,
+  SaveEchoButton,
+  type EchoRef,
+} from "@/components/bible/save-echo";
 import { EchoReach } from "@/components/bible/echo-reach";
 import { SwapBook, type SwapPick } from "@/components/bible/swap-book";
 import { ChapterJumps } from "@/components/bible/chapter-jumps";
@@ -151,11 +156,13 @@ function Passage({
   idea,
   strength,
   tags,
+  save,
 }: {
   p: EchoPassage;
   idea?: ChapterIdea;
   strength?: EchoStrength;
   tags: LinkTags;
+  save: EchoRef;
 }) {
   return (
     <div>
@@ -166,8 +173,12 @@ function Passage({
         <StrengthBadge strength={strength} />
         <TagBadges tags={tags} />
         <StoryTag idea={idea} size={24} />
+        <span className="ml-auto">
+          <SaveEchoButton {...save} />
+        </span>
       </div>
       <Verses label={p.label} verses={p.verses} />
+      <EchoNote {...save} />
     </div>
   );
 }
@@ -607,6 +618,12 @@ export default async function EchoesPage({
                           idea={theirs.get(l.verses[0]?.chapter ?? 0)}
                           strength={l.strength}
                           tags={l.tags}
+                          save={{
+                            book: p.book,
+                            other: p.other,
+                            link: `${r.from.label} > ${l.label}`,
+                            chapter: r.from.chapter,
+                          }}
                         />
                       </div>
                     ))}
