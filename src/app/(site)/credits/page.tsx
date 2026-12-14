@@ -6,5 +6,5 @@ import { redirect } from "next/navigation";
  * the credits link in the footer?" No: this old address just goes there.
  */
 export default function Page() {
-  redirect("/about/how-we-built-this");
+  redirect("/how-we-built-this");
 }

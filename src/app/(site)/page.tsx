@@ -189,7 +189,7 @@ export default function Home() {
               </Link>
               .{" "}
               <Link
-                href="/about/how-we-built-this"
+                href="/how-we-built-this"
                 className="text-ink link-underline"
               >
                 How we built this site

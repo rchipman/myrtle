@@ -4,22 +4,23 @@ import { cn } from "@/lib/cn";
 import { CONTAINER } from "@/lib/ui";
 
 /**
- * Two rows (Rob, 2026-12-14: "some are more important than others, two
- * rows?"). The first row is what a reader may want from Myrtle as a whole:
- * keeping it free, telling us something is wrong, how it is made and where
- * it is going. The second is reference and the legal pages, quieter, with the
- * licence line.
+ * Two rows, in order of use to a reader (Rob, 2026-12-14: "some are more
+ * important than others, two rows?", then "rethink the footer order based on
+ * importance to the reader"). First what helps while reading or checking:
+ * the Glossary, where facts come from, how to report a mistake, how Myrtle is
+ * made, and keeping it free. Below, quieter: what is coming, the credits
+ * pages for sounds and pictures, and the legal pages.
  */
 const MAIN = [
-  { href: "/support", label: "Keep Myrtle free" },
-  { href: "/report", label: "Report a problem" },
-  { href: "/about/how-we-built-this", label: "How we built this" },
+  { href: "/glossary", label: "Glossary" },
   { href: "/sources", label: "Our sources" },
-  { href: "/roadmap", label: "Roadmap" },
+  { href: "/report", label: "Report a problem" },
+  { href: "/how-we-built-this", label: "How we built this" },
+  { href: "/support", label: "Keep Myrtle free" },
 ];
 
 const MORE = [
-  { href: "/glossary", label: "Glossary" },
+  { href: "/roadmap", label: "Roadmap" },
   { href: "/sounds", label: "Sounds and music" },
   { href: "/generated-art", label: "Generated art" },
   { href: "/privacy", label: "Privacy" },

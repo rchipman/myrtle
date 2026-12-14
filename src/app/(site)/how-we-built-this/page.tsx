@@ -12,7 +12,7 @@ import { SectionHeading } from "@/components/myrtle/section-heading";
 
 export const metadata: Metadata = {
   title: "How we built this",
-  ...canonical("/about/how-we-built-this"),
+  ...canonical("/how-we-built-this"),
   description:
     "How Myrtle is made: who does what, the AI models that help and how hard they were asked to think, how every page is checked, and where the texts, art, sound and sources come from.",
 };

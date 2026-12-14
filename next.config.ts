@@ -64,6 +64,12 @@ const config = (phase: string): NextConfig => ({
       { source: "/threads", destination: "/paths", permanent: true },
       // One sources page (Rob, 2026-12-08).
       { source: "/about/sources", destination: "/sources", permanent: true },
+      // How we built this is top level (Rob, 2026-12-14).
+      {
+        source: "/about/how-we-built-this",
+        destination: "/how-we-built-this",
+        permanent: true,
+      },
     ];
   },
   // Standard safety headers on every response (2026-12-10). HSTS comes

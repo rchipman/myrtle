@@ -158,7 +158,7 @@ export default function Page() {
       <p className={cn(P, "border-t border-rule pt-6 text-sm")}>
         Myrtle is made by one person, not a charity or a church, so tips are
         gifts to a person and are not tax-deductible. It is made with AI models;{" "}
-        <Link href="/about/how-we-built-this" className={LEGAL_LINK}>
+        <Link href="/how-we-built-this" className={LEGAL_LINK}>
           How we built this
         </Link>{" "}
         says who does what and how every page is checked.
