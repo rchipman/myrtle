@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: "Atlas",
   description:
     "Where the stories happened: the places in the books so far on a map, through the eras of the story.",
+  // Every ?book=&chapter=&at= link is the same map in another state: one page
+  // for search engines, not thousands (Search Console, 2026-12-14).
+  alternates: { canonical: "/atlas" },
 };
 
 /**
