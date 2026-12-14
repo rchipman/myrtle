@@ -1,4 +1,5 @@
 "use client";
+import { modalOpen } from "@/lib/modal-open";
 import Image from "next/image";
 import Link from "@/components/myrtle/link";
 import { X } from "lucide-react";
@@ -116,7 +117,10 @@ export function FocusCard({
       )
         return;
       const t = e.target as HTMLElement | null;
-      if (t?.closest("input, textarea, select, [contenteditable], dialog"))
+      if (
+        t?.closest("input, textarea, select, [contenteditable], dialog") ||
+        modalOpen()
+      )
         return;
       const act =
         e.key === "ArrowRight"

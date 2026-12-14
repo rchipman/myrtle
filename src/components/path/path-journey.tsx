@@ -22,6 +22,7 @@
  * (lib/content/path-stops.ts). Under reduced motion everything still moves
  * between states, just without travel, float or parallax.
  */
+import { modalOpen } from "@/lib/modal-open";
 import Image from "next/image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import {
@@ -291,7 +292,7 @@ export function PathJourney({
     if (
       e.defaultPrevented ||
       !e.currentTarget.contains(e.target as Node) ||
-      document.querySelector('[role="dialog"][aria-modal="true"]')
+      modalOpen()
     )
       return;
     if (e.key === "ArrowRight") go(sel + 1);

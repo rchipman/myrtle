@@ -1,3 +1,4 @@
+import { modalOpen } from "@/lib/modal-open";
 import { useEffect, useRef, type RefObject } from "react";
 
 /**
@@ -23,7 +24,10 @@ export function useChoiceKeys(
       const el = root.current;
       if (!el || el.closest("[hidden]")) return;
       const t = e.target as HTMLElement | null;
-      if (t?.closest("input, textarea, select, [contenteditable], dialog"))
+      if (
+        t?.closest("input, textarea, select, [contenteditable], dialog") ||
+        modalOpen()
+      )
         return;
       const k = e.key.toLowerCase();
       const i = /^[1-9]$/.test(k)

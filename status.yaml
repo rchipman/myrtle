@@ -224,6 +224,23 @@ items:
     owner: claude
     state: done
     done: 2026-12-13
+  - id: path-step-keys-modal
+    title: "Step pages: arrow and answer keys stay with the passport while it is open, not the step behind it"
+    stream: paths
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+  - id: side-stop-open-when
+    title: "Side stops open at any time: keep, or open once the stop they branch from is stamped?"
+    stream: paths
+    size: s
+    owner: claude
+    state: review
+    waitingOn: rob
+    asked: 2026-12-13
+    quote: side paths are open at any time it seems, are we ok with that?
+    ask: Keep side stops open at any time, or open each once the stop it branches from is stamped (my pick)?
   - id: path-board-passport
     title: Path board, the tiny passport with its donut in the top controls, in the same place as on a step
     state: done
