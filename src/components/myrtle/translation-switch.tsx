@@ -1,6 +1,7 @@
 "use client";
 import { useSyncExternalStore } from "react";
 import {
+  applyTranslation,
   readTranslation,
   subscribeTranslation,
   type BibleTranslation,
@@ -18,6 +19,22 @@ export function useTranslation(): BibleTranslation {
     subscribeTranslation,
     readTranslation,
     () => "BSB",
+  );
+}
+
+/**
+ * The switch bound to the reader's site-wide choice, for a page that sets
+ * every passage at once, like the echoes page's band (Rob, 2026-12-13).
+ */
+export function SiteTranslationSwitch(
+  props: Omit<Parameters<typeof TranslationSwitch>[0], "value" | "onChange">,
+) {
+  return (
+    <TranslationSwitch
+      {...props}
+      value={useTranslation()}
+      onChange={applyTranslation}
+    />
   );
 }
 

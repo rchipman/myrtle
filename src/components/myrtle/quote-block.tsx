@@ -73,7 +73,8 @@ export function QuoteBlock({
    * No rule, book mark or reference: the words and their controls alone, for
    * a page that frames and names each passage itself, like the echoes page
    * (Rob, 2026-12-13: "a borderless version of the quote component"). The
-   * key to the coloured words is left to the page, said once (speechLegend).
+   * key to the coloured words and the BSB/KJV switch are left to the page, set
+   * once for every passage (speechLegend, SiteTranslationSwitch).
    */
   bare?: boolean;
   className?: string;
@@ -202,7 +203,7 @@ function Passage({
         {listen && (
           <ListenButton key={shown} listen={listen} label={quote.ref} />
         )}
-        {alt && (
+        {alt && !bare && (
           <TranslationSwitch
             small
             label={`Translation for ${quote.ref}`}

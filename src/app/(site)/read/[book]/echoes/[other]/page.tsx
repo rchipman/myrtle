@@ -15,6 +15,7 @@ import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { QuoteBlock, QuoteDivider } from "@/components/myrtle/quote-block";
 import { speechLegend } from "@/components/myrtle/speech-text";
+import { SiteTranslationSwitch } from "@/components/myrtle/translation-switch";
 import { passageQuote } from "@/lib/content/quote-listen";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import {
@@ -427,7 +428,7 @@ export default async function EchoesPage({
               *
             </a>
           </p>
-          <div className="flex min-w-0 items-center gap-2">
+          <div className="flex w-full min-w-0 items-center gap-2">
             {chapters.length > 1 && (
               <ChapterJumps
                 label={`${book.title} chapters`}
@@ -442,6 +443,11 @@ export default async function EchoesPage({
               <ArrowUp aria-hidden className="size-3.5" />
               <span className="sr-only">Back to the top</span>
             </a>
+            <SiteTranslationSwitch
+              small
+              label="Bible text for every passage"
+              className="ml-auto shrink-0"
+            />
           </div>
         </div>
       </div>

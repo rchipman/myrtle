@@ -320,6 +320,21 @@ items:
     state: done
     done: 2026-12-13
     quote: "lets keep the inetween diamond line border between distinct verses per echo"
+  - id: echoes-one-switch
+    title: On the echoes page one BSB/KJV switch in the sticky band sets every passage at once, in place of a switch per verse
+    stream: design
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+    quote: "Maybe we move the kjv bsb switch to the top sticky nav so it's not on every verse and have it control all of them at once?"
+  - id: echoes-compare-both
+    title: "Ponder: let a reader see BSB and KJV side by side on the echoes page, to compare"
+    stream: design
+    size: s
+    owner: rob
+    state: todo
+    quote: "Not sure if the reader will want to see both and compare"
   - id: key-idea-images-review
     title: "Review every book's key ideas and make sure each has a picture"
     stream: art
