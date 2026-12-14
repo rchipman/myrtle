@@ -1,4 +1,4 @@
-import { ChartTips } from "@/components/myrtle/chart-tips";
+import { Tips } from "@/components/myrtle/tip";
 import Link from "@/components/myrtle/link";
 import {
   BarList,
@@ -156,7 +156,7 @@ export function BibleNumbers({
             is {nameOf(s.shortest.osis)} ({n(s.shortest.words)}).
           </span>
         </figcaption>
-        <ChartTips
+        <Tips
           as="ol"
           className="mt-(--space-3) flex h-32 items-end gap-[2px] border-b border-rule"
         >
@@ -186,7 +186,7 @@ export function BibleNumbers({
               </li>
             );
           })}
-        </ChartTips>
+        </Tips>
         <div className="mt-1 flex font-sans text-xs text-ink-muted">
           <span style={{ width: `${(ot / s.books.length) * 100}%` }}>
             Genesis, the Old Testament
@@ -204,7 +204,7 @@ export function BibleNumbers({
               words.
             </span>
           </figcaption>
-          <ChartTips className="mt-(--space-3) space-y-1.5">
+          <Tips className="mt-(--space-3) space-y-1.5">
             {t.voices.map((v) => (
               <div key={v.key} className="flex items-center gap-2.5">
                 <Face face={v} size={28} />
@@ -236,7 +236,7 @@ export function BibleNumbers({
                 </ol>
               </div>
             ))}
-          </ChartTips>
+          </Tips>
         </figure>
       )}
 

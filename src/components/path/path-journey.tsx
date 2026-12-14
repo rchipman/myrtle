@@ -58,6 +58,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
+import { Tip } from "@/components/myrtle/tip";
 import { StepStamp } from "./step-stamp";
 import { usePathProgress } from "./path-context";
 import { PAPER } from "@/components/passport/stamp";
@@ -1005,15 +1006,16 @@ function SideLinks({
                 />
               ) : (
                 // the why on hover, not in the pill (Rob, 2026-12-13)
-                <span
-                  title={`Finish “${from}” and stamp it to open this side path`}
-                  className="grid size-6 shrink-0 cursor-help place-items-center"
+                <Tip
+                  focusable
+                  text={`Finish “${from}” and stamp it to open this side path`}
+                  className="shrink-0"
                 >
                   <Lock aria-hidden className="size-4" />
                   <span className="sr-only">
                     Locked: finish “{from}” and stamp it to open this side path
                   </span>
-                </span>
+                </Tip>
               )}
               {got && <span className="sr-only">, done</span>}
             </SideWay>

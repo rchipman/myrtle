@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
+import { Lock } from "lucide-react";
 import { Lockup, MyrtleMarkSmall } from "@/components/myrtle/brand";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import {
@@ -19,7 +20,7 @@ import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { Button } from "@/components/myrtle/button";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
-import { ChartTips } from "@/components/myrtle/chart-tips";
+import { Tip, Tips } from "@/components/myrtle/tip";
 import { cn } from "@/lib/cn";
 import {
   KICKER,
@@ -940,13 +941,20 @@ export default function DesignPage() {
           </Section>
 
           <Section
-            id="chart-tips"
-            title="Chart tooltips"
-            note="ChartTips: the one tooltip for a graph's marks, in place of the browser's title. Wrap the graph and give each mark data-tip (and data-tip-note for the quieter second line); the tip is portaled to <body>, sits above the mark (below at the top of the screen) and stays inside the screen at the sides. Hover or focus a bar."
+            id="tooltips"
+            title="Tooltips"
+            note="Myrtle's one tooltip, in place of the browser's title. Tip wraps one thing (focusable for a bare icon); Tips wraps many marks, as in a graph, each with data-tip (and data-tip-note for the quieter second line). The tip is portaled to <body>, sits above (below at the top of the screen) and stays inside the screen at the sides. Hover or focus the lock or a bar."
             height={140}
           >
             <Both>
-              <ChartTips
+              <Tip
+                focusable
+                text="Finish “The door opens” and stamp it to open this side path"
+                className="mb-3 text-ink-muted"
+              >
+                <Lock aria-hidden className="size-4" />
+              </Tip>
+              <Tips
                 as="ol"
                 className="flex h-16 max-w-80 items-end gap-[2px] border-b border-rule"
               >
@@ -961,7 +969,7 @@ export default function DesignPage() {
                     />
                   </li>
                 ))}
-              </ChartTips>
+              </Tips>
             </Both>
           </Section>
 

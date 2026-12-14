@@ -1,4 +1,4 @@
-import { ChartTips } from "@/components/myrtle/chart-tips";
+import { Tips } from "@/components/myrtle/tip";
 import Link from "@/components/myrtle/link";
 import { GodMark } from "@/components/myrtle/god-mark";
 import { BookEmblem, type CoverBook } from "@/components/progress/journey-row";
@@ -250,7 +250,7 @@ export function BookNumbers({
               is chapter {s.shortest.n} ({n(s.shortest.words)}).
             </span>
           </figcaption>
-          <ChartTips
+          <Tips
             as="ol"
             className="book-bars mt-(--space-3) flex h-28 items-end gap-[2px] border-b border-rule"
           >
@@ -266,7 +266,7 @@ export function BookNumbers({
                 />
               </li>
             ))}
-          </ChartTips>
+          </Tips>
           <div className="mt-1 flex justify-between font-sans text-xs text-ink-muted tabular-nums">
             <span>1</span>
             <span>{s.chapters.length}</span>
@@ -282,7 +282,7 @@ export function BookNumbers({
               One square per chapter; the darker, the more words.
             </span>
           </figcaption>
-          <ChartTips className="mt-(--space-3) space-y-1.5">
+          <Tips className="mt-(--space-3) space-y-1.5">
             {voices.map((v) => (
               <div key={v.key} className="flex items-center gap-2.5">
                 <Face face={v} size={28} />
@@ -313,7 +313,7 @@ export function BookNumbers({
                 </ol>
               </div>
             ))}
-          </ChartTips>
+          </Tips>
         </figure>
       )}
 
@@ -476,7 +476,7 @@ function ChapterStrip({
 }) {
   const top = Math.max(1, ...counts);
   return (
-    <ChartTips className="relative mt-1 flex h-3 items-center">
+    <Tips className="relative mt-1 flex h-3 items-center">
       <span aria-hidden className="absolute inset-x-0 h-px bg-rule" />
       {counts.map((c, i) => {
         const d = ticks ? 5 : 3 + Math.round(Math.sqrt(c / top) * 4);
@@ -500,7 +500,7 @@ function ChapterStrip({
           </Link>
         );
       })}
-    </ChartTips>
+    </Tips>
   );
 }
 

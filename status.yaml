@@ -224,6 +224,21 @@ items:
     owner: claude
     state: done
     done: 2026-12-13
+  - id: shared-tooltip
+    title: "One shared tooltip: Tip for one thing, Tips for many marks (the graph tooltip, generalized); on /tfl/design-system"
+    stream: design
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+  - id: tooltips-everywhere
+    title: "Swap the browser's own title tooltips (about 34 on icons, buttons and links) for Tip"
+    stream: design
+    size: m
+    owner: claude
+    state: todo
+    asked: 2026-12-13
+    quote: we have tons of tooltips, so we should make a shared tooltip component probably
   - id: path-board-ring-steady
     title: "Path map medallions keep one ring colour as they grow and shrink (cream, gold once stamped); the ring width eases with the size"
     stream: paths

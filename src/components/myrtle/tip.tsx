@@ -11,15 +11,17 @@ const EDGE = 8;
 type Tip = { text: string; note?: string; rect: DOMRect };
 
 /**
- * The tooltip for a graph's marks, in place of the browser's own (Rob,
- * 2026-12-13: "each piece should have a real tooltip"). Wrap a graph in it
+ * Myrtle's one tooltip, in place of the browser's own title (Rob,
+ * 2026-12-13: "each piece should have a real tooltip"; "we have tons of
+ * tooltips, so we should make a shared tooltip component"). For one thing,
+ * wrap it in <Tip>. For many marks, as in a graph, wrap them in it
  * and give each mark `data-tip` (and, for a second quieter line,
  * `data-tip-note`); server-rendered marks need nothing else. One tip per
  * graph, shown while a mark is hovered or keyboard-focused, portaled to
  * <body> so no overflow or transform clips it, set above the mark (below if
  * there is no room) and kept inside the screen at the sides.
  */
-export function ChartTips({
+export function Tips({
   children,
   className,
   style,
@@ -28,7 +30,7 @@ export function ChartTips({
   children: ReactNode;
   className?: string;
   style?: React.CSSProperties;
-  as?: "div" | "figure" | "ol" | "ul";
+  as?: "div" | "figure" | "ol" | "ul" | "span";
 }) {
   const box = useRef<HTMLElement>(null);
   const tipEl = useRef<HTMLSpanElement>(null);
@@ -118,5 +120,37 @@ export function ChartTips({
           document.body,
         )}
     </Box>
+  );
+}
+
+/**
+ * A tooltip on one thing: an icon, a button, a word. The thing keeps its
+ * own focus; something that cannot take focus (a bare icon) gets
+ * `focusable` so the keyboard reaches the tip too.
+ */
+export function Tip({
+  text,
+  note,
+  focusable,
+  className,
+  children,
+}: {
+  text: string;
+  note?: string;
+  focusable?: boolean;
+  className?: string;
+  children: ReactNode;
+}) {
+  return (
+    <Tips as="span" className={cn("inline-flex", className)}>
+      <span
+        data-tip={text}
+        data-tip-note={note}
+        tabIndex={focusable ? 0 : undefined}
+        className="inline-flex rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+      >
+        {children}
+      </span>
+    </Tips>
   );
 }
