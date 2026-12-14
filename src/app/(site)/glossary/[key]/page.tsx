@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import { ArrowRight, BookOpen, MapPin } from "lucide-react";
 import { SheetRail, type RailGroup } from "@/components/myrtle/sheet-rail";
-import { verseHref } from "@/lib/bible/bible-href";
+import { verseLink } from "@/lib/bible/verse-link";
 import { ideaPageArt } from "@/lib/idea-art";
 import { sheetTypeOf } from "@/lib/one-sheet";
 import { ClaimLine } from "@/components/myrtle/claim-line";
@@ -677,7 +677,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
               {e.tags.passages.length > 0 && (
                 <ul className="flex flex-wrap gap-2 font-sans text-sm">
                   {e.tags.passages.map((r) => {
-                    const to = isValidRef(r) ? verseHref(r) : undefined;
+                    const to = isValidRef(r) ? verseLink(r) : undefined;
                     const label = isValidRef(r) ? formatRef(r) : r;
                     const pill =
                       "inline-flex items-center gap-1.5 rounded-full border border-rule bg-surface-raised px-3 py-1 text-ink";

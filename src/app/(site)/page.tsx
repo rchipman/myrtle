@@ -22,7 +22,7 @@ import {
 } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
-import { verseHref } from "@/lib/bible/bible-href";
+import { verseLink } from "@/lib/bible/verse-link";
 import { passageText } from "@/lib/bible/text-core";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { QuoteBlock, type QuoteView } from "@/components/myrtle/quote-block";
@@ -52,7 +52,7 @@ function myrtleVerse(): QuoteView {
 function VerseLink({ r, children }: { r: string; children: string }) {
   return (
     <Link
-      href={verseHref(r)?.href ?? "/bible"}
+      href={verseLink(r)?.href ?? "/bible"}
       className="whitespace-nowrap text-ink link-underline"
     >
       {children}

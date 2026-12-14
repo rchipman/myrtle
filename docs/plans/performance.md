@@ -152,9 +152,16 @@ off here as they ship.
         every byte fetched before it on a slow line: 272 KB of fonts and
         about 450 KB of scripts come first. Measured in the browser, the
         picture paints at about 0.1 s on this machine.
-      - Still to do: the reference parser in the browser (see step 2), the home page facts, the chapter page's hidden second
+      - Still to do: the home page facts, the chapter page's hidden second
         translation, the font files (six, 272 KB, all preloaded), and the
         JavaScript sizes.
+      - 2026-12-14: the scripture reference parser (about 150 KB of
+        JavaScript) no longer goes to the browser. It went to every page
+        only because the "Go to Genesis" verse link used it; that link now
+        looks the book up by name (lib/bible/verse-link.ts), and a test
+        holds it to the parser over all 8,102 quote references in content/.
+        Pages still load about 1.3 MB of JavaScript before compression
+        (home 1,266 KB, a chapter 1,385 KB), so the rest of this step stays.
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute

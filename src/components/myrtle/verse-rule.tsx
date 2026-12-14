@@ -9,7 +9,7 @@ import {
   UserRound,
   type LucideIcon,
 } from "lucide-react";
-import { verseHref } from "@/lib/bible/bible-href";
+import { verseLink } from "@/lib/bible/verse-link";
 import { cn } from "@/lib/cn";
 import { Portrait } from "./portrait";
 
@@ -103,7 +103,7 @@ export function VerseLink({
   reference: string;
   className?: string;
 }) {
-  const to = verseHref(reference);
+  const to = verseLink(reference);
   if (!to) return null;
   return (
     <Link

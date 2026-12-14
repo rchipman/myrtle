@@ -22,7 +22,7 @@ import type { DidYouKnowView } from "@/components/home/did-you-know-card";
 import { formatRef, isValidRef, parseRef } from "@/lib/bible/reference";
 import { nameChapters, nameIsShared, nameLinks } from "@/lib/bible/names";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
-import { verseHref } from "@/lib/bible/bible-href";
+import { verseLink } from "@/lib/bible/verse-link";
 import type { VerseView } from "@/components/home/did-you-know-card";
 import { siteTarget } from "./targets";
 import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
@@ -471,7 +471,7 @@ function factBooks(f: DidYouKnow): string[] {
 /** The Did you know card's verses, for readers who have not started anything. */
 export function verseViews(): VerseView[] {
   return (getContent().verses?.list ?? []).flatMap((v) => {
-    const to = verseHref(v.ref);
+    const to = verseLink(v.ref);
     const ch = parseRef(v.ref)?.ranges[0]?.start.chapter;
     return to && ch
       ? [

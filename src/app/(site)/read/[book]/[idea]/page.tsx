@@ -12,7 +12,7 @@ import { IdeaStart } from "@/components/progress/idea-start";
 import { ViewRecorder } from "@/components/progress/reading";
 import { ArrowLeft } from "lucide-react";
 import { BookJump } from "@/components/myrtle/book-jump";
-import { verseHref } from "@/lib/bible/bible-href";
+import { verseLink } from "@/lib/bible/verse-link";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { ideaCardArt } from "@/lib/card-art";
@@ -244,7 +244,7 @@ export default async function Page({
               </h2>
               <ul className="mt-(--space-2) flex flex-wrap gap-2 font-ui text-sm">
                 {idea.whereToRead.map((ref) => {
-                  const to = verseHref(ref);
+                  const to = verseLink(ref);
                   const label = isValidRef(ref) ? formatRef(ref) : ref;
                   return (
                     <li key={ref}>
