@@ -1,21 +1,32 @@
 import Image from "next/image";
+import { cn } from "@/lib/cn";
 
-/** A story's medallion: its card picture in a gilt ring, else its number. */
+/**
+ * A story's medallion: its card picture in a gilt ring, else its number.
+ * `thin`: a 1px ring with no gap, for small ones where the picture must show
+ * (Rob, 2026-12-13, the echoes page).
+ */
 export function RoundPic({
   src,
   focus,
   n,
   size,
+  thin,
 }: {
   src?: string;
   focus?: [number, number];
   n?: number;
   size: number;
+  thin?: boolean;
 }) {
   return (
     <span
       aria-hidden
-      className="relative grid shrink-0 place-items-center overflow-hidden rounded-full border-2 border-gilt bg-surface-sunken font-read text-read-0 text-ink-muted tabular-nums"
+      className={cn(
+        "relative grid shrink-0 place-items-center overflow-hidden rounded-full border-gilt bg-surface-sunken font-read text-read-0 text-ink-muted tabular-nums",
+        thin ? "border" : "border-2",
+      )}
+
       style={{ width: size, height: size }}
     >
       {src ? (
@@ -29,7 +40,7 @@ export function RoundPic({
               objectPosition: `${focus[0] * 100}% ${focus[1] * 100}%`,
             }
           }
-          className="rounded-full object-cover p-[3px]"
+          className={cn("rounded-full object-cover", !thin && "p-[3px]")}
         />
       ) : (
         n

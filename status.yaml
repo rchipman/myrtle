@@ -284,8 +284,23 @@ items:
     stream: design
     size: s
     owner: claude
-    state: doing
+    state: done
+    done: 2026-12-13
     quote: "these can use a thinner medallion border and padding so more of the image can be seen"
+  - id: echoes-verse-style
+    title: The echoes page's verses look like the other BSB verses, with dialogue in bold and God's and Jesus's words in their divinity style
+    stream: design
+    size: s
+    owner: claude
+    state: todo
+    quote: "the echoes page should follow the other BSB verses, where dialogue is bold and god and juses use their divinity style (both gold currently)"
+  - id: echoes-translation-swap
+    title: The echoes page can swap between the BSB and the KJV
+    stream: design
+    size: m
+    owner: claude
+    state: todo
+    quote: "also we should give then the option of swapping between BSB and KJV as well"
   - id: key-idea-images-review
     title: "Review every book's key ideas and make sure each has a picture"
     stream: art

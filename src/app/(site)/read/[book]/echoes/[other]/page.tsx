@@ -100,7 +100,7 @@ function StoryTag({ idea, size }: { idea?: ChapterIdea; size: number }) {
       href={idea.href}
       className="group inline-flex max-w-full items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
     >
-      <RoundPic src={idea.pic?.src} focus={idea.pic?.focus} size={size} />
+      <RoundPic src={idea.pic?.src} focus={idea.pic?.focus} size={size} thin />
       <span className="min-w-0 truncate font-read text-read--1 text-ink-muted italic group-hover:text-ink group-hover:underline group-hover:decoration-rule group-hover:underline-offset-4">
         {idea.title}
       </span>
