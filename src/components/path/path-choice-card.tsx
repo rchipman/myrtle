@@ -3,6 +3,7 @@ import { ArtSwap } from "@/components/myrtle/art-swap";
 import Link from "@/components/myrtle/link";
 import { ImageIcon } from "lucide-react";
 import { SceneVignette } from "@/components/myrtle/scene";
+import { PathCardPassport } from "@/components/path/path-card-passport";
 import { PathChoiceProgress } from "@/components/path/path-choice-progress";
 import { pathIndex, type VisiblePath } from "@/lib/content/paths";
 import type { Award } from "@/lib/content/schema";
@@ -33,11 +34,12 @@ export function PathChoiceCard({
   const scene = path.scene && getScene(path.scene) ? path.scene : undefined;
   const plain = pathPlain(path.id);
   return (
-    <Link
-      href={pathHref(path.id)}
+    // The title's link stretches over the whole card, so the passport can
+    // be a button of its own inside it (a button may not sit in a link).
+    <div
       className={cn(
         CARD,
-        "group flex h-full flex-col gap-(--space-3) hover:border-rule-strong focus-visible:outline-2 focus-visible:outline-focus",
+        "group relative flex h-full flex-col gap-(--space-3) hover:border-rule-strong has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-focus",
       )}
     >
       {scene ? (
@@ -79,18 +81,27 @@ export function PathChoiceCard({
         {Math.round(minutes / 5) * 5} minutes in all
       </p>
       <H className="font-reading text-2xl font-medium group-hover:underline">
-        {path.title}
+        <Link
+          href={pathHref(path.id)}
+          className="outline-none after:absolute after:inset-0 after:z-1 after:content-['']"
+        >
+          {path.title}
+        </Link>
       </H>
       <p className="type-ui-body text-ink-muted">{path.summary}</p>
-      {award && (
-        <p className="type-ui-caption text-ink-muted">
-          Walk it all to earn <span className="text-ink">{award.title}</span>
-        </p>
-      )}
-      <div className="mt-auto">
-        {info && <PathChoiceProgress path={info} />}
+      <div className="mt-auto flex items-end gap-(--space-4)">
+        <div className="min-w-0 flex-1 space-y-(--space-3)">
+          {award && (
+            <p className="type-ui-caption text-ink-muted">
+              Walk it all to earn{" "}
+              <span className="text-ink">{award.title}</span>
+            </p>
+          )}
+          {info && <PathChoiceProgress path={info} />}
+        </div>
+        {info && <PathCardPassport path={info} />}
       </div>
-    </Link>
+    </div>
   );
 }
 
