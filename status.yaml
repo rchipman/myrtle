@@ -706,7 +706,7 @@ items:
     size: l
     owner: claude
     ref: docs/plans/next-release.md
-    detail: "Done on dev: steps 1, 2 and 5; step 3 (first chapter after a start 2.6 to 0.65 s, 2026-12-14); step 7 built (132 book and first-chapter pages ahead). Left: a cache only if still needed (4), the passport code and second translation in the download (6), the Vercel build time (7), a slowness check (8)."
+    detail: "Done on dev: steps 1, 2 and 5; step 3 (first chapter after a start 2.6 to 0.65 s, 2026-12-14); step 7 built (132 book and first-chapter pages ahead). Left: a cache only if still needed (4), the second translation and the JavaScript size in the download (6; passport code off chapter and book pages), the Vercel build time (7), a slowness check (8)."
   - id: atlas-pin-sizes
     title: Atlas pin sizes on the book, era and place maps
     state: todo

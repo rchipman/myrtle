@@ -1,6 +1,6 @@
 import Link from "@/components/myrtle/link";
 import { GodMark } from "@/components/myrtle/god-mark";
-import { BookEmblem, type CoverBook } from "@/components/progress/journey-row";
+import { BookEmblem, type CoverBook } from "@/components/progress/marks";
 import { Portrait } from "@/components/myrtle/portrait";
 import { ThemeMedallion } from "@/components/myrtle/theme-medallion";
 import { bibleHref } from "@/lib/bible/bible-href";

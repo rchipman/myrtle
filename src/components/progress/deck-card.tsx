@@ -10,7 +10,7 @@ import { cn } from "@/lib/cn";
 import type { DeckView } from "@/lib/content/card-deck";
 import { MAX_STRENGTH } from "@/lib/progress/milestones";
 import { FixedFace } from "./card-face";
-import { CardMark } from "./journey-row";
+import { CardMark } from "./marks";
 
 /** Each book's deck, fetched once per tab (/api/cards/[book]). */
 const decks = new Map<string, DeckView | null>();

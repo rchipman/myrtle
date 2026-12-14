@@ -8,7 +8,7 @@
  * Feedback tone (docs/STYLE_GUIDE.md): count what is done, never what is
  * missing as a fault; nothing earned is taken away; nothing is locked.
  */
-import { CardCelebration } from "@/components/progress/card-celebration";
+import dynamic from "next/dynamic";
 import { useDeck } from "@/components/progress/deck-card";
 import Link from "@/components/myrtle/link";
 import {
@@ -37,6 +37,14 @@ import { recordView, saveReflection } from "@/lib/progress/store";
 import { usePath, usePathProgress } from "./path-context";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+
+/** The card's moment, loaded only when one is due, so the cards and the
+ * passport code it draws on stay off the chapter and session pages. */
+const CardCelebration = dynamic(() =>
+  import("@/components/progress/card-celebration").then(
+    (m) => m.CardCelebration,
+  ),
+);
 
 /** "two questions", "one idea": small counts in words, as the copy reads. */
 const SMALL = [

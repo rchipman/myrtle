@@ -7,7 +7,7 @@ import { CardBack } from "@/components/myrtle/card-back";
 import type { CardBackView } from "@/lib/content/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { FixedFace } from "./card-face";
-import { CardMark } from "./journey-row";
+import { CardMark } from "./marks";
 import { cardFlick, cardTap } from "./card-sound";
 import { ModalClose, ModalDim } from "./modal-chrome";
 

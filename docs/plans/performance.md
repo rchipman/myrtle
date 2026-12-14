@@ -243,6 +243,15 @@ off here as they ship.
         compressed; notes and sources are 78 KB of it, but trimming them
         needs a generated slim copy, so it waits) and the passport code on
         home and chapter pages, through journey-row and chapter-finish.
+      - 2026-12-14, the passport code: chapter and book pages carried it
+        (a 73 KB chunk) only because the deck card and the book numbers
+        took two small marks from journey-row, which draws the passport
+        covers, and the guided reflection imported the card's celebration.
+        The marks (CardMark, BookEmblem) now live in progress/marks.tsx and
+        the card's celebration loads when one is due. A chapter page sends
+        1,251 KB of JavaScript (was 1,322 KB); book pages no longer load the
+        chunk either. Home keeps it: its path card draws the passport, and a
+        path step keeps it for the passport button.
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute
