@@ -1,33 +1,39 @@
 {
   "status": "draft",
   "notes": {
-    "Genesis 2:17 > Romans 6:23": "God's first warning ties disobedience to death. Paul states the same rule as a wage, then sets a gift beside it.",
-    "Genesis 2:24 > Romans 7:2": "Genesis makes marriage a bond for life. Paul uses that lifelong bond as a picture: death ends it, as dying with Christ frees a person from the law.",
     "Genesis 3:6 > Romans 5:12–19": "The moment the first couple eat is the starting point of Paul's argument. One man's act let sin and death in; one man's obedience, Christ's, undoes it.",
     "Genesis 3:15 > Romans 16:20": "God promises that the woman's offspring will crush the serpent's head. Paul's \"crush Satan under your feet\" seems to borrow the picture; Christians have long read the promise as the first hint of the gospel.",
     "Genesis 3:17 > Romans 8:20–22": "The ground is cursed because of Adam. Paul says the whole creation was put under that futility and now groans, waiting to be set free with God's children.",
-    "Genesis 4:7 > Romans 2:6–10": "God tells Cain that doing right is accepted. Paul says the same of everyone: God repays each person by what they do.",
-    "Genesis 4:7 > Romans 6:16": "Sin crouches at Cain's door wanting to rule him. Paul says whatever you obey becomes your master, sin or righteousness.",
-    "Genesis 4:7 > Romans 12:1": "Cain's offering was not accepted. Paul names the offering God does accept: the whole self, given as a living sacrifice.",
-    "Genesis 4:7 > Romans 7:8–9": "Both picture sin as something alive that seizes its chance. For Cain it waits at the door; for Paul it springs to life when the commandment comes.",
-    "Genesis 6:5 > Romans 1:28–31": "Before the flood every thought of the human heart is evil. Paul draws the same picture of people who turned from God, with a long list of what follows.",
-    "Genesis 9:3 > Romans 14:14": "After the flood God gives Noah every living thing for food. Paul, writing about Jewish food laws, says nothing is unclean in itself.",
     "Genesis 15:5 > Romans 4:18": "Paul quotes God's words to Abram under the stars, \"So shall your offspring be,\" as the promise Abraham kept hoping in.",
     "Genesis 15:6 > Romans 4:9": "Paul quotes this verse to ask when Abraham was counted righteous: before he was circumcised, so the blessing is for the uncircumcised too.",
-    "Genesis 15:6 > Romans 4:20–25": "Paul ends his reading of the verse by saying \"credited to him\" was written for us as well, who trust the God who raised Jesus.",
     "Genesis 15:6 > Romans 4:3–6": "This is the verse Paul builds Romans 4 on. Abraham was counted righteous by trusting God, not by work done, so righteousness is a gift.",
-    "Genesis 15:6 > Romans 4:11": "Abraham was counted righteous in chapter 15; circumcision comes in chapter 17. Paul reads it as a seal of the faith he already had, making him father of all who believe.",
-    "Genesis 17:7 > Romans 9:7–9": "God binds the covenant to Abraham's descendants. Paul asks which descendants, and answers from Genesis itself: the line runs through Isaac, the child of the promise.",
-    "Genesis 22:2 > Romans 8:32": "God asks Abraham for his only son, whom he loves. Paul's \"did not spare His own Son\" seems to echo the story, with God now the one who gives.",
     "Genesis 22:12 > Romans 8:32": "Abraham did not withhold his son, and Isaac was spared. Paul says God did not spare His Son, and draws the hope that He will give everything else too.",
-    "Genesis 25:21 > Romans 9:10–12": "Rebekah's twins come in answer to Isaac's prayer. Paul points to them to show God choosing before either child had done anything.",
-    "Genesis 25:23 > Romans 9:10–13": "Paul quotes the word to Rebekah, \"the older will serve the younger,\" with a line from Malachi. He uses it to say God's choice rests on His call, not on merit.",
-    "Genesis 50:20 > Romans 8:28": "Joseph tells his brothers God meant their evil for good. Paul makes it a promise for all who love God: He works all things together for good."
+    "Genesis 25:23 > Romans 9:10–13": "Paul quotes the word to Rebekah, \"the older will serve the younger,\" with a line from Malachi. He uses it to say God's choice rests on His call, not on merit."
   },
-  "foreshadow": [
-    "Genesis 3:6 > Romans 5:12–19",
-    "Genesis 22:2 > Romans 8:32",
-    "Genesis 22:12 > Romans 8:32"
-  ],
-  "reversal": ["Genesis 3:6 > Romans 5:12–19"]
+  "foreshadow": ["Genesis 3:6 > Romans 5:12–19", "Genesis 22:12 > Romans 8:32"],
+  "reversal": ["Genesis 3:6 > Romans 5:12–19"],
+  "strength": {
+    "Genesis 2:17 > Romans 6:23": "theme",
+    "Genesis 2:24 > Romans 7:2": "theme",
+    "Genesis 3:6 > Romans 5:12–19": "direct",
+    "Genesis 3:15 > Romans 16:20": "direct",
+    "Genesis 3:17 > Romans 8:20–22": "direct",
+    "Genesis 4:7 > Romans 2:6–10": "theme",
+    "Genesis 4:7 > Romans 6:16": "theme",
+    "Genesis 4:7 > Romans 12:1": "theme",
+    "Genesis 4:7 > Romans 7:8–9": "theme",
+    "Genesis 6:5 > Romans 1:28–31": "theme",
+    "Genesis 9:3 > Romans 14:14": "theme",
+    "Genesis 15:5 > Romans 4:18": "quote",
+    "Genesis 15:6 > Romans 4:9": "direct",
+    "Genesis 15:6 > Romans 4:20–25": "theme",
+    "Genesis 15:6 > Romans 4:3–6": "quote",
+    "Genesis 15:6 > Romans 4:11": "theme",
+    "Genesis 17:7 > Romans 9:7–9": "theme",
+    "Genesis 22:2 > Romans 8:32": "theme",
+    "Genesis 22:12 > Romans 8:32": "direct",
+    "Genesis 25:21 > Romans 9:10–12": "theme",
+    "Genesis 25:23 > Romans 9:10–13": "quote",
+    "Genesis 50:20 > Romans 8:28": "theme"
+  }
 }
