@@ -1,17 +1,19 @@
 /**
  * tfl-kit status-lib: the status.yaml format every TFL product keeps, and the
  * request loop's writes to it (Rob, 2026-12-14). Read and written by the
- * studio hub (studio/hub); the format comes from Myrtle (docs/status-format.md
- * there).
+ * studio hub (studio/hub), which keeps each product's file at
+ * products/<id>/status.yaml; the format is products/status-format.md.
  *
  *   loadStatus(file)                     the parsed file
  *   validate(status, { requestsDir })    the rules every product keeps
  *   logFeedback(file, text, page)        Rob's note, as an inbox item
- *   decide(file, id, decision, reply)    Rob's answer to a proposal
+ *   decide(file, id, decision, reply, { marks })
+ *                                        Rob's answer to a proposal, with
+ *                                        notes pinned to spots on its pictures
  *
  * Writes touch one item's lines and the updated: line only, so the
  * hand-kept file keeps its shape, and a write that breaks a rule is refused.
- * Source of truth: ~/Projects/tfl/studio/kit. Vendored per repo; don't edit the copy. Needs yaml.
+ * Source of truth: ~/Projects/tfl/studio/kit. Needs the yaml package.
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -94,8 +96,26 @@ export function validate(s, { requestsDir } = {}) {
       p.push(`${at}: a decision and its decided date go together`);
     if (i.decided !== undefined && !DATE.test(String(i.decided)))
       p.push(`${at}: decided must be YYYY-MM-DD`);
-    if (i.decision === "changes" && !i.reply)
-      p.push(`${at}: asked for changes, so keep Rob's reply`);
+    if (i.decision === "changes" && !i.reply && !i.marks?.length)
+      p.push(
+        `${at}: asked for changes, so keep Rob's reply or his pinned notes`,
+      );
+    for (const key of ["marks", "pins"]) {
+      const list = i[key];
+      if (list === undefined) continue;
+      if (!Array.isArray(list)) p.push(`${at}: ${key} is a list`);
+      else
+        for (const m of list)
+          if (
+            !m ||
+            (m.pic !== i.before && m.pic !== i.after) ||
+            !(m.x >= 0 && m.x <= 1 && m.y >= 0 && m.y <= 1) ||
+            !String(m.note ?? "").trim()
+          )
+            p.push(
+              `${at}: each of ${key} has pic (the before or after), x and y from 0 to 1, and a note`,
+            );
+    }
     if (i.proposal && i.state !== "done" && !i.waitingOn && !i.decision)
       p.push(`${at}: a proposal waits on rob (state: review, waitingOn: rob)`);
     if ((i.before || i.after) && !i.proposal && i.state !== "done")
@@ -107,7 +127,7 @@ export function validate(s, { requestsDir } = {}) {
           !/^[\w.-]+$/.test(v) ||
           (requestsDir && !existsSync(join(requestsDir, v)))
         )
-          p.push(`${at}: ${k} ${v} is not a file in docs/requests`);
+          p.push(`${at}: ${k} ${v} is not a file in the requests folder`);
     }
     if (
       String(i.asked ?? "") >= LOOP_FROM ||
@@ -194,12 +214,44 @@ export function logFeedback(file, text, page, opts = {}) {
  * Rob's answer to a proposal. Approved or changes: back to Claude as to do,
  * the reply kept. Declined: done, nothing built. Either way it stops waiting.
  */
+/**
+ * Notes pinned to a spot on a proposal's picture: Rob's answer writes them as
+ * marks, and Claude may add its own as pins when it proposes, to point at
+ * what changed. Each says which picture, where
+ * (x and y as a share of its width and height from the top left, 0 to 1,
+ * three places), and what he said there. Written as the item's marks.
+ */
+export function cleanMarks(list) {
+  if (list == null) return [];
+  if (!Array.isArray(list) || list.length > 30)
+    throw new Error("marks must be a list of at most 30");
+  const at = (v) => {
+    const n = Number(v);
+    if (!Number.isFinite(n) || n < 0 || n > 1)
+      throw new Error("a mark's x and y run from 0 to 1");
+    return Math.round(n * 1000) / 1000;
+  };
+  return list.map((m) => {
+    const note = String(m?.note ?? "")
+      .trim()
+      .replace(/\s+/g, " ");
+    if (!note) throw new Error("every pin needs a note");
+    if (note.length > 500)
+      throw new Error("a pin's note is at most 500 characters");
+    if (!/^[\w.-]+$/.test(String(m?.pic ?? "")))
+      throw new Error("a mark names one of the item's pictures");
+    return { pic: m.pic, x: at(m.x), y: at(m.y), note };
+  });
+}
+
 export function decide(file, id, decision, reply = "", opts = {}) {
   if (!DECISIONS.includes(decision)) throw new Error("unknown decision");
   const words = String(reply ?? "")
     .trim()
     .replace(/\s+/g, " ");
-  if (decision === "changes" && !words) throw new Error("say what to change");
+  const marks = cleanMarks(opts.marks);
+  if (decision === "changes" && !words && !marks.length)
+    throw new Error("say what to change, in words or pinned notes");
   const text = readFileSync(file, "utf8");
   const b = findBlock(text, id);
   if (!b) throw new Error(`no item ${id}`);
@@ -215,6 +267,10 @@ export function decide(file, id, decision, reply = "", opts = {}) {
   item.decision = decision;
   item.decided = today();
   if (words) item.reply = words;
+  for (const m of marks)
+    if (m.pic !== item.before && m.pic !== item.after)
+      throw new Error(`${m.pic} is not one of ${id}'s pictures`);
+  if (marks.length) item.marks = marks;
   if (decision === "declined") {
     item.state = "done";
     item.done = today();

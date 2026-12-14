@@ -1,12 +1,12 @@
 {
-  "$comment": "The TFL kit's checks (scripts/tfl-kit, from ~/Projects/tfl/studio/kit) as Myrtle runs them, read by the studio hub (~/Projects/tfl/studio/hub, products.json kit). item = the status.yaml item; log = one JSON line a run. by = who decides: script (a program decides, the same code gets the same verdict, and its line can't be argued with) or agent (Claude judges against a written rubric). when = commit for the pre-commit hook; otherwise run by hand or by build:main. chart = what the studio hub draws from the log, one small chart per series: path (a number in each run) or sum (+ prefix or except) over an object; baseline and limit are numbers or {file, path|count} in the repo; drift {times, plus, note} = the fail level above the baseline; better = lower (default) or higher.",
+  "$comment": "The TFL kit's checks (scripts/tfl-kit, from ~/Projects/tfl/studio/kit) as Myrtle runs them, read by the studio hub (~/Projects/tfl/studio/hub, products.json kit). item = the status.yaml item; log = its log file, one JSON line a run, in the studio (.tfl-kit.json checks.logs). by = who decides: script (a program decides, the same code gets the same verdict, and its line can't be argued with) or agent (Claude judges against a written rubric). when = commit for the pre-commit hook; otherwise run by hand or by build:main. chart = what the studio hub draws from the log, one small chart per series: path (a number in each run) or sum (+ prefix or except) over an object; baseline and limit are numbers or {file, path|count} in the repo; drift {times, plus, note} = the fail level above the baseline; better = lower (default) or higher.",
   "checks": [
     {
       "id": "speed",
       "name": "Speed",
       "item": "tfl-kit-speed",
       "command": "npm run check:speed",
-      "log": "docs/plans/speed-log.jsonl",
+      "log": "speed-log.jsonl",
       "does": "Opens one unopened page of each kind on a fresh production server; fails when one is 1.5x slower than its baseline, and refuses a run that came from a cache. Line: 200 and an answer within 1.8 s (web.dev TTFB).",
       "by": "script",
       "chart": [
@@ -102,7 +102,7 @@
       "name": "Accessibility (WCAG 2.2 AA)",
       "item": "tfl-kit-wcag",
       "command": "npm run check:pages",
-      "log": "docs/plans/pages-log.jsonl",
+      "log": "pages-log.jsonl",
       "does": "Runs axe on every page kind in light and dark. Line: no WCAG 2.2 A or AA violation, whatever the baseline says.",
       "by": "script",
       "chart": [
@@ -128,7 +128,7 @@
       "name": "Security",
       "item": "tfl-kit-security",
       "command": "npm run check:pages",
-      "log": "docs/plans/pages-log.jsonl",
+      "log": "pages-log.jsonl",
       "does": "In the same pass. Lines: the OWASP Secure Headers on every page kind, no content-security-policy report, no script error, 200 on every kind.",
       "by": "script",
       "chart": [
@@ -147,7 +147,7 @@
       "item": "tfl-kit-seo",
       "does": "In the same pass, each page kind: a unique title, a description of 50 to 160 characters, a canonical URL, a share card, lang and one h1; the sitemap lists every indexable page and nothing noindex or under /tfl; robots.txt points at it. Lines: robots.txt does not block the site, no noindex or private page in the sitemap, lang and a title on every page.",
       "command": "npm run check:pages",
-      "log": "docs/plans/pages-log.jsonl",
+      "log": "pages-log.jsonl",
       "by": "script",
       "chart": [
         {
@@ -164,7 +164,7 @@
       "item": "tfl-kit-privacy",
       "does": "Lists every host a page talks to and every cookie it sets, in the same pass; fails on a host not on the allow list in pages.json. Lines: no cookie (ePrivacy) and no known tracker host.",
       "command": "npm run check:pages",
-      "log": "docs/plans/pages-log.jsonl",
+      "log": "pages-log.jsonl",
       "by": "script",
       "chart": [
         {
@@ -182,7 +182,7 @@
       "item": "tfl-kit-deps",
       "does": "Known holes, licences of every shipped package, packages a major behind (reported only). Lines: no high or critical hole (CVSS 7+), no strong copyleft or source-available licence.",
       "command": "npm run check:deps",
-      "log": "docs/plans/deps-log.jsonl",
+      "log": "deps-log.jsonl",
       "by": "script",
       "chart": [
         {
@@ -212,7 +212,7 @@
       "item": "tfl-kit-tests",
       "does": "Runs every vitest test with line coverage over the app's source and counts the pyramid (unit, integration, end-to-end); coverage against Google's bands (60, 75, 90%) and the pyramid's shape are reported only. Lines: every test passes, and line coverage never falls below the last release's mark.",
       "command": "npm run check:tests",
-      "log": "docs/plans/tests-log.jsonl",
+      "log": "tests-log.jsonl",
       "by": "script",
       "chart": [
         {

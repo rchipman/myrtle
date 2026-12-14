@@ -8,6 +8,7 @@ gitleaks git --staged --no-banner --redact --exit-code 1 || exit 1
 # /tfl/design-system is the full inventory (Rob, 2026-12-13): every component in
 # src/components shows there, or the commit stops. See scripts/check/design-inventory.ts.
 npx tsx scripts/check/design-inventory.ts || exit 1
-# status.yaml is the one list of work (Rob, 2026-12-13): it must parse and follow
-# its rules, and every /tfl mock and idea is tied to an open item.
+# status.yaml is the one list of work (Rob, 2026-12-13), kept in the studio repo
+# (products/myrtle): it must parse and follow its rules, and every /tfl mock and
+# idea is tied to an open item.
 node scripts/check/status.mjs || exit 1

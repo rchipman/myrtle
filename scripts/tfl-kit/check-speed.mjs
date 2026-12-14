@@ -30,6 +30,7 @@ import {
   readFileSync,
   writeFileSync,
 } from "node:fs";
+import { homedir } from "node:os";
 
 /**
  * Where this repo keeps the check's files: .tfl-kit.json -> checks
@@ -39,7 +40,8 @@ const KIT = existsSync(".tfl-kit.json")
   ? (JSON.parse(readFileSync(".tfl-kit.json", "utf8")).checks ?? {})
   : {};
 const DIR = KIT.config ?? "scripts/tfl-kit";
-const LOGS = KIT.logs ?? "docs/tfl-kit";
+// Logs may live outside the repo, in the studio (products/<id>/logs): ~ is home.
+const LOGS = (KIT.logs ?? "docs/tfl-kit").replace(/^~(?=\/)/, homedir());
 mkdirSync(LOGS, { recursive: true });
 const CONFIG = `${DIR}/speed.json`;
 const BASELINE = `${DIR}/speed-baseline.json`;

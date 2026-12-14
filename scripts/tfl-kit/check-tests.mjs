@@ -36,7 +36,7 @@ import {
   rmSync,
   writeFileSync,
 } from "node:fs";
-import { tmpdir } from "node:os";
+import { homedir, tmpdir } from "node:os";
 import { join, relative } from "node:path";
 
 /**
@@ -47,7 +47,8 @@ const KIT = existsSync(".tfl-kit.json")
   ? (JSON.parse(readFileSync(".tfl-kit.json", "utf8")).checks ?? {})
   : {};
 const DIR = KIT.config ?? "scripts/tfl-kit";
-const LOGS = KIT.logs ?? "docs/tfl-kit";
+// Logs may live outside the repo, in the studio (products/<id>/logs): ~ is home.
+const LOGS = (KIT.logs ?? "docs/tfl-kit").replace(/^~(?=\/)/, homedir());
 mkdirSync(LOGS, { recursive: true });
 const CONFIG = `${DIR}/tests.json`;
 const BASELINE = `${DIR}/tests-baseline.json`;

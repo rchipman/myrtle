@@ -56,6 +56,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { createRequire } from "node:module";
+import { homedir } from "node:os";
 import { chromium } from "playwright";
 
 const require = createRequire(import.meta.url);
@@ -68,7 +69,8 @@ const KIT = existsSync(".tfl-kit.json")
   ? (JSON.parse(readFileSync(".tfl-kit.json", "utf8")).checks ?? {})
   : {};
 const DIR = KIT.config ?? "scripts/tfl-kit";
-const LOGS = KIT.logs ?? "docs/tfl-kit";
+// Logs may live outside the repo, in the studio (products/<id>/logs): ~ is home.
+const LOGS = (KIT.logs ?? "docs/tfl-kit").replace(/^~(?=\/)/, homedir());
 mkdirSync(LOGS, { recursive: true });
 const CONFIG = `${DIR}/pages.json`;
 const BASELINE = `${DIR}/pages-baseline.json`;

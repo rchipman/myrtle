@@ -3,13 +3,16 @@
 # On success it records the commit, so the hook lets main go to it.
 set -e
 sha=$(git rev-parse HEAD)
-# /tfl/status must move with each release: mark what shipped, list what's next
-# (Rob, 2026-12-13). Fails if status.yaml is unchanged
-# since main.
+# The status must move with each release: mark what shipped, list what's next
+# (Rob, 2026-12-13). It lives in the studio repo now (Rob, 2026-12-14), so the
+# release stops unless status.yaml there was committed after main's last commit.
 git fetch --quiet origin main || true
-if git diff --quiet origin/main "$sha" -- status.yaml; then
-  echo "build:main stopped: /tfl/status is unchanged since main." >&2
-  echo "In status.yaml, mark what shipped (state: done, done: date) and what is next, then commit and run this again." >&2
+STATUS_DIR="$HOME/Projects/tfl/studio/products/myrtle"
+main_at=$(git log -1 --format=%ct origin/main 2>/dev/null || echo 0)
+status_at=$(git -C "$STATUS_DIR" log -1 --format=%ct -- status.yaml 2>/dev/null || echo 0)
+if [ "${status_at:-0}" -le "$main_at" ]; then
+  echo "build:main stopped: Myrtle's status is unchanged since main." >&2
+  echo "In $STATUS_DIR/status.yaml, mark what shipped (state: done, done: date) and what is next, commit it in the studio repo, then run this again." >&2
   exit 1
 fi
 # No known high or critical holes, no new copyleft or unknown licence.

@@ -1,15 +1,19 @@
 /**
- * npm run check:status: status.yaml parses and follows the format's rules
+ * npm run check:status: Myrtle's status.yaml, kept in the studio repo
+ * (products/myrtle, .tfl-kit.json statusDir), parses and follows the format's rules
  * (scripts/tfl-kit/status-lib.mjs, from the TFL kit), and every mock and idea
  * under /tfl is tied to an open item until it is retired into the design
  * system (Rob, 2026-12-13), Myrtle's own rule. Run by the pre-commit hook and
  * npm run check.
  */
-import { existsSync, readdirSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { homedir } from "node:os";
 import { join } from "node:path";
 import { isOpen, loadStatus, validate } from "../tfl-kit/status-lib.mjs";
 
 const ROOT = process.cwd();
+const KIT = JSON.parse(readFileSync(join(ROOT, ".tfl-kit.json"), "utf8"));
+const DIR = KIT.statusDir.replace(/^~(?=\/)/, homedir());
 const TRIALS = ["mocks", "ideas"];
 const refersTo = (i, href) => i.ref === href || !!i.ref?.startsWith(href + "#");
 
@@ -43,13 +47,13 @@ function trials(s) {
 let s;
 let problems;
 try {
-  s = loadStatus(join(ROOT, "status.yaml"));
+  s = loadStatus(join(DIR, "status.yaml"));
   problems = [
-    ...validate(s, { requestsDir: join(ROOT, "docs/requests") }),
+    ...validate(s, { requestsDir: join(DIR, "requests") }),
     ...trials(s),
   ];
 } catch (e) {
-  problems = [`status.yaml does not parse: ${e.message}`];
+  problems = [`${join(DIR, "status.yaml")} does not parse: ${e.message}`];
 }
 if (problems.length) {
   console.error(`status: ${problems.length} problem(s)`);
