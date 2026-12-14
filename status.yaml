@@ -191,6 +191,16 @@ items:
     quote: "Can you do a prophecy tag as well for prophecy's related to Jesus"
     detail: >-
       A tag beside the strength, not a fifth strength: content/echo-notes files get a "prophecy" list of link keys. Tagged when one side is Old Testament, the other New Testament about Jesus, and either the New Testament presents the passage as fulfilled in or pointing to Him (Matt 1:23 > Isa 7:14, Heb 1:5 > Ps 2:7) or Christian reading has long taken it so and the other side tells of Him (Isa 53 > the passion). Not tagged when the Old Testament is only quoted for teaching (Deut 8:3 in the temptation). Badge reads "Prophecy", titled "Read as a prophecy of Jesus", so it names the reading without arguing it. New batches tag as they go (brief.md); a backfill pass covers the ~960 shown Old–New links already written. A Prophecy filter may follow.
+  - id: echo-promise-law-tags
+    title: Tag echo links where God keeps a promise or carries out a warning, and where a law of Moses is kept or broken
+    stream: content
+    size: m
+    owner: claude
+    state: doing
+    asked: 2026-12-13
+    quote: "And a promises tag for god fulfilling his promises (Good or bad promise). What about laws being followed or broken in OT and NT from the penteteuch laws? Maybe we limit to OT to NT or older OT to newer OT, but no NT to NT? Not sure"
+    detail: >-
+      Tags beside strength, like Prophecy, judged by which passage was written first, whatever the page's book order. Promise ("promise": {key: blessing|judgment}): God promises or warns in the earlier passage and the later one shows it done (Gen 15 land > Josh 21:45; Deut 28 exile > 2 Kings 17). Old–Old and Old–New; New–New only for a promise kept in a later book (John 14 Spirit > Acts 2). Can sit with Prophecy (2 Sam 7). Law ("law": {key: kept|broken}): a law in Exodus–Deuteronomy and a later passage where someone keeps or breaks it (Lev 19:9 > Ruth 2; Ex 20:8 > the Sabbath disputes); not a law only quoted to teach; never New–New. Badges "Promise" and "Law", with hover lines saying blessing or warning, kept or broken. New batches tag as they go; a backfill pass covers pages written before.
   - id: echo-save-to-journal
     title: Let the reader save an echo they like to their journal and add their own note on how the two passages connect
     stream: design

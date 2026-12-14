@@ -31,11 +31,12 @@ import {
 } from "@/lib/content/site-content";
 import {
   echoNotes,
-  echoProphecies,
+  echoTags,
   echoStrengths,
   isLoose,
   STRENGTH_LABEL,
   type EchoStrength,
+  type EchoTags,
 } from "@/lib/content/echo-notes";
 import { EchoReach } from "@/components/bible/echo-reach";
 import { SwapBook, type SwapPick } from "@/components/bible/swap-book";
@@ -112,14 +113,29 @@ function StrengthBadge({ strength }: { strength?: EchoStrength }) {
   );
 }
 
-/** A link read as a prophecy of Jesus: named, not argued (Rob, 2026-12-13). */
-function ProphecyBadge() {
+/** What a link's tags say on hover (Rob, 2026-12-13): named, not argued. */
+const TAG_TIP = {
+  prophecy: "Read as a prophecy of Jesus",
+  blessing: "God keeps a promise",
+  judgment: "God carries out a warning",
+  kept: "A law of Moses kept",
+  broken: "A law of Moses broken",
+} as const;
+
+/** A tag beside the strength: Prophecy, Promise or Law. */
+function TagBadge({
+  label,
+  tip,
+}: {
+  label: string;
+  tip: (typeof TAG_TIP)[keyof typeof TAG_TIP];
+}) {
   return (
     <span
-      data-tip="Read as a prophecy of Jesus"
+      data-tip={tip}
       className="inline-flex items-center rounded-full border border-gilt bg-gilt/15 px-1.5 py-px font-sans text-[10px] font-semibold tracking-[0.08em] text-ink uppercase"
     >
-      Prophecy
+      {label}
     </span>
   );
 }
@@ -172,16 +188,22 @@ function StoryTag({ idea, size }: { idea?: ChapterIdea; size: number }) {
   );
 }
 
+type LinkTags = {
+  prophecy: boolean;
+  promise?: EchoTags["promise"][string];
+  law?: EchoTags["law"][string];
+};
+
 function Passage({
   p,
   idea,
   strength,
-  prophecy,
+  tags,
 }: {
   p: EchoPassage;
   idea?: ChapterIdea;
   strength?: EchoStrength;
-  prophecy?: boolean;
+  tags: LinkTags;
 }) {
   return (
     <div>
@@ -190,7 +212,11 @@ function Passage({
           {p.label}
         </Link>
         <StrengthBadge strength={strength} />
-        {prophecy && <ProphecyBadge />}
+        {tags.prophecy && <TagBadge label="Prophecy" tip={TAG_TIP.prophecy} />}
+        {tags.promise && (
+          <TagBadge label="Promise" tip={TAG_TIP[tags.promise]} />
+        )}
+        {tags.law && <TagBadge label="Law" tip={TAG_TIP[tags.law]} />}
         <StoryTag idea={idea} size={24} />
       </div>
       <Verses label={p.label} verses={p.verses} />
@@ -354,13 +380,18 @@ export default async function EchoesPage({
   const theirs = chapterIdeas(other.osis);
   const notes = otherId ? echoNotes(book.id, otherId) : {};
   const rated = otherId ? echoStrengths(book.id, otherId) : {};
-  const foretold = otherId ? echoProphecies(book.id, otherId) : new Set();
+  const tagged = otherId ? echoTags(book.id, otherId) : null;
   /* each link with its rating, real calls first so a row's dividers fall right whichever view is on */
   const rows = found.rows.map((r) => {
     const links = r.links
       .map((l) => {
         const key = `${r.from.label} > ${l.label}`;
-        return { ...l, strength: rated[key], prophecy: foretold.has(key) };
+        const tags: LinkTags = {
+          prophecy: !!tagged?.prophecy.has(key),
+          promise: tagged?.promise[key],
+          law: tagged?.law[key],
+        };
+        return { ...l, strength: rated[key], tags };
       })
       .sort(
         (a, b) => Number(isLoose(a.strength)) - Number(isLoose(b.strength)),
@@ -631,7 +662,7 @@ export default async function EchoesPage({
                           p={l}
                           idea={theirs.get(l.verses[0]?.chapter ?? 0)}
                           strength={l.strength}
-                          prophecy={l.prophecy}
+                          tags={l.tags}
                         />
                       </div>
                     ))}
@@ -651,8 +682,9 @@ export default async function EchoesPage({
         allusions, where one book calls on the other, show with a note on how
         they connect; links that only share a topic or a word wait behind All
         links, bare, for you to judge. Prophecy marks a passage the New
-        Testament, or long Christian reading, takes as pointing to Jesus.{" "}
-        {speechLegend()}
+        Testament, or long Christian reading, takes as pointing to Jesus;
+        Promise, God keeping His word, for good or ill; Law, a law of Moses kept
+        or broken. {speechLegend()}
       </p>
     </div>
   );

@@ -46,22 +46,36 @@ export function echoStrengths(
 }
 
 /**
- * Links where an Old Testament passage is read as a prophecy of Jesus (Rob,
- * 2026-12-13: "a prophecy tag as well for prophecy's related to Jesus"), in
- * the same files' "prophecy" list: the New Testament reads it as fulfilled in
- * Him, or Christians have long read it so.
+ * What else a link is (Rob, 2026-12-13), in the same files, judged by which
+ * passage was written first: an Old Testament passage read as a prophecy of
+ * Jesus ("prophecy", a list of keys); God keeping a promise or carrying out a
+ * warning ("promise": key > blessing | judgment); a law of Moses kept or
+ * broken ("law": key > kept | broken).
  */
-export function echoProphecies(book: string, other: string): Set<string> {
+export type EchoTags = {
+  prophecy: Set<string>;
+  promise: Record<string, "blessing" | "judgment">;
+  law: Record<string, "kept" | "broken">;
+};
+
+export function echoTags(book: string, other: string): EchoTags {
   const file = join(
     process.cwd(),
     "content/echo-notes",
     `${book}-${other}.json`,
   );
-  if (!existsSync(file)) return new Set();
-  return new Set(
-    (JSON.parse(readFileSync(file, "utf8")) as { prophecy?: string[] })
-      .prophecy ?? [],
-  );
+  const doc = existsSync(file)
+    ? (JSON.parse(readFileSync(file, "utf8")) as Partial<{
+        prophecy: string[];
+        promise: EchoTags["promise"];
+        law: EchoTags["law"];
+      }>)
+    : {};
+  return {
+    prophecy: new Set(doc.prophecy ?? []),
+    promise: doc.promise ?? {},
+    law: doc.law ?? {},
+  };
 }
 
 /** A link that only shares a topic or a word. */
