@@ -14,7 +14,7 @@ import Link from "@/components/myrtle/link";
 import { KofiButton } from "@/components/myrtle/kofi-button";
 import { GrowingSprig } from "@/components/myrtle/growing-sprig";
 import { SectionHeading } from "@/components/myrtle/section-heading";
-import { CARD, PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
+import { PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { LEGAL_LINK } from "../legal-page";
 
@@ -74,73 +74,80 @@ function Ring({ icon: Icon }: { icon: LucideIcon }) {
 
 /**
  * Keep Myrtle free (Rob, 2026-12-14, keep-free-page; brief in
- * docs/plans/mvp.md; "lets make it a bit more visual"): the Creation sketch
- * that also tops the Ko-fi page, a short note, where a tip goes, one Ko-fi
- * button beside a sprig in flower, and other ways to help. No popups,
+ * docs/plans/mvp.md; "lets make it a bit more visual", then "a side column
+ * image, ideally the tip button is above the fold"): the note and the one
+ * Ko-fi button beside a sprig, with the tall Creation sketch in a side
+ * column on wide screens (hidden on phones, so the button stays high), then
+ * where a tip goes beside it, then other ways to help. No popups,
  * banners or nags in the reader. Not signed: Myrtle keeps Rob's name to the
  * byline on How we built this. The monthly cost beside what came in, and
  * sponsors, come later.
  */
 export default function Page() {
   return (
-    <article className="max-w-4xl space-y-14 py-6">
-      <header className="space-y-6">
-        <div className="relative overflow-hidden rounded-md">
-          <Image
-            src="/art/covers/sketch/era/creation.webp"
-            alt="A sketch of a river winding through a green land, with the ark at rest on a hillside under a rainbow."
-            width={1584}
-            height={672}
-            priority
-            sizes="(min-width: 1024px) 56rem, 100vw"
-            className="h-44 w-full object-cover object-[50%_60%] sm:h-60 mix-blend-multiply dark:opacity-80 dark:mix-blend-normal"
-          />
+    <article className="space-y-14 py-6">
+      <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_21rem]">
+        <div className="space-y-8">
+          <header>
+            <h1 className="font-reading text-4xl font-medium">
+              Keep Myrtle free
+            </h1>
+            <p className="mt-4 max-w-prose font-reading text-xl text-ink-muted">
+              Myrtle is free for everyone, with no ads and no paywall, and it
+              will stay that way. If it has helped you read the Bible, a tip
+              helps keep it growing.
+            </p>
+            <p className="mt-3 font-ui text-xs text-ink-muted">Draft</p>
+          </header>
+          <section
+            aria-label="Leave a tip"
+            className={cn(
+              PANEL_INSET,
+              "flex max-w-2xl items-center gap-6 p-(--space-5)",
+            )}
+          >
+            <GrowingSprig
+              grown={1}
+              bloom
+              size={88}
+              className="hidden sm:block"
+            />
+            <div className="space-y-4">
+              <KofiButton />
+              <p className="font-ui text-sm text-ink-muted">
+                Tips are optional: every part of Myrtle stays free whether you
+                leave one or not. Ko-fi handles the payment; Myrtle never sees
+                your card details.
+              </p>
+            </div>
+          </section>
+          <section aria-labelledby="goes" className="space-y-5">
+            <SectionHeading id="goes" title="Where a tip goes" />
+            <ul className="max-w-2xl space-y-5">
+              {GOES.map((g) => (
+                <li key={g.title} className="flex gap-4">
+                  <Ring icon={g.icon} />
+                  <div>
+                    <h3 className={PANEL_HEADING}>{g.title}</h3>
+                    <p className="mt-1 font-ui text-sm text-ink-muted">
+                      {g.body}
+                    </p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
         </div>
-        <div>
-          <h1 className="font-reading text-4xl font-medium">
-            Keep Myrtle free
-          </h1>
-          <p className="mt-4 max-w-prose font-reading text-xl text-ink-muted">
-            Myrtle is free for everyone, with no ads and no paywall, and it will
-            stay that way. If it has helped you read the Bible, a tip helps keep
-            it growing.
-          </p>
-          <p className="mt-3 font-ui text-xs text-ink-muted">Draft</p>
-        </div>
-      </header>
-
-      <section aria-labelledby="goes" className="space-y-6">
-        <SectionHeading id="goes" title="Where a tip goes" />
-        <ul className="grid gap-4 sm:grid-cols-3">
-          {GOES.map((g) => (
-            <li key={g.title} className={cn(CARD, "space-y-3")}>
-              <Ring icon={g.icon} />
-              <h3 className={PANEL_HEADING}>{g.title}</h3>
-              <p className="font-ui text-sm text-ink-muted">{g.body}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section
-        aria-label="Leave a tip"
-        className={cn(
-          PANEL_INSET,
-          "flex flex-col items-center gap-6 p-(--space-6) text-center sm:flex-row sm:text-left",
-        )}
-      >
-        <GrowingSprig grown={1} bloom size={96} />
-        <div className="space-y-4">
-          <p className="max-w-prose font-reading text-lg text-ink">
-            Tips are optional. Every part of Myrtle stays free whether you leave
-            one or not, and nothing is locked behind them.
-          </p>
-          <KofiButton />
-          <p className="font-ui text-sm text-ink-muted">
-            Ko-fi handles the payment; Myrtle never sees your card details.
-          </p>
-        </div>
-      </section>
+        <Image
+          src="/art/covers/sketch/creation.webp"
+          alt="A sketch of a river winding between orchards toward a lake and hills, birds in the evening sky."
+          width={848}
+          height={1264}
+          priority
+          sizes="(min-width: 1280px) 21rem, 18rem"
+          className="hidden h-auto w-full rounded-md mix-blend-multiply lg:block dark:opacity-80 dark:mix-blend-normal"
+        />
+      </div>
 
       <section aria-labelledby="help" className="space-y-6">
         <SectionHeading id="help" title="Other ways to help" />
