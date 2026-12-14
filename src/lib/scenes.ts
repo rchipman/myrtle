@@ -1,8 +1,9 @@
 import manifest from "../../content/art/scenes.json";
-import { SceneManifest, type SceneAsset } from "./content/schema";
+import type { SceneAsset, SceneManifest } from "./content/schema";
 import type { EraId } from "./story";
 
-const parsed = SceneManifest.parse(manifest);
+// Checked by the content loader (npm run validate); no zod in the browser.
+const parsed = manifest as SceneManifest;
 /**
  * Only reviewed scenes are ever shown, and none retired: since 2026-12-09
  * that is all of them (the Pro paintings went; Rob: one sketch style). Each

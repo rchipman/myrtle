@@ -1,7 +1,8 @@
 import Image from "next/image";
 import { createElement } from "react";
 import { getPortrait, portraitSrc, speakingPose, standIn } from "@/lib/art";
-import { PLACEHOLDER_KINDS, type PlaceholderKind } from "@/lib/content/schema";
+import { PLACEHOLDER_KINDS } from "@/lib/content/enums";
+import type { PlaceholderKind } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import {
   DIVINE_IDS,

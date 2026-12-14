@@ -1,12 +1,13 @@
 import manifest from "../../content/art/books.json";
-import {
+import type {
+  BookArtImage,
   BookArtManifest,
-  type BookArtImage,
-  type BookArtSlotKey,
+  BookArtSlotKey,
 } from "./content/schema";
 import { SHOW_DRAFTS } from "./drafts";
 
-const parsed = BookArtManifest.parse(manifest);
+// Checked by the content loader (npm run validate); no zod in the browser.
+const parsed = manifest as unknown as BookArtManifest;
 
 /** Drafts show while SHOW_DRAFTS is on, as for content (see `isVisible`). */
 const visible = (status: "draft" | "approved") =>

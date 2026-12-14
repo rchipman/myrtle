@@ -4,7 +4,8 @@
  */
 import { bookIndex } from "@/lib/bible/books";
 import { stripEmphasis } from "@/lib/emphasis";
-import { GENRES, type Book, type Claim, type KeyIdea } from "./schema";
+import { GENRES } from "./enums";
+import type { Book, Claim, KeyIdea } from "./schema";
 
 export type Genre = (typeof GENRES)[number];
 

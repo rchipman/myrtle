@@ -173,6 +173,17 @@ off here as they ship.
         other four are used in first screens (Garamond italic on chapters
         and book pages), so they stay. Left in this step: the hidden second
         translation and the JavaScript sizes.
+      - 2026-12-14, JavaScript: the content schema (every zod schema for
+        content/) went to every page, because three picture modules
+        (art.ts, scenes.ts, book-art.ts) checked their manifests with it in
+        the browser, and two lists (GENRES, PLACEHOLDER_KINDS) were imported
+        from it. The content loader already checks those manifests for
+        validate and the server, so the browser now reads them as they are,
+        and the lists live in src/lib/content/enums.ts. About 25 KB less on
+        every page (home 1,241 KB, a chapter 1,359 KB before compression).
+        Still sent: zod itself (113 KB, for checking the reader's saved
+        progress) and the whole portraits manifest (175 KB, a third of it
+        notes and sources the browser never shows).
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute

@@ -1,5 +1,5 @@
 import manifest from "../../content/art/portraits.json";
-import { PortraitAsset, type PlaceholderKind } from "./content/schema";
+import type { PlaceholderKind, PortraitAsset } from "./content/schema";
 import { SHOW_DRAFTS } from "./drafts";
 import {
   LABEL_SKETCHES,
@@ -13,7 +13,8 @@ import { GOD_LABEL } from "./speech-tags";
 
 const portraits = new Map(
   manifest.portraits.map((p) => {
-    const asset = PortraitAsset.parse(p);
+    // Checked by the content loader (npm run validate); no zod in the browser.
+    const asset = p as PortraitAsset;
     return [asset.id, asset] as const;
   }),
 );

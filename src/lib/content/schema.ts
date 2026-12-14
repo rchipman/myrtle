@@ -8,7 +8,10 @@
 import { SHEET_TYPES } from "../one-sheet";
 import { ERAS, type EraId } from "../story";
 import { z } from "zod";
+import { GENRES, PLACEHOLDER_KINDS } from "./enums";
 import { SPEAKERS } from "../speech";
+
+export { GENRES, PLACEHOLDER_KINDS };
 
 export const Id = z
   .string()
@@ -185,146 +188,6 @@ export const OriginalName = z.object({
 });
 export type OriginalName = z.infer<typeof OriginalName>;
 
-/**
- * Unfinished, faceless stand-in medallions (content/art/portraits.json,
- * ids "placeholder-<kind>"), shown until an entity has its own portrait.
- * Objects default to artifact and themes to concept; people and places say
- * which one they want.
- */
-export const PLACEHOLDER_KINDS = [
-  "man",
-  "woman",
-  "boy",
-  "girl",
-  "man-patriarchs",
-  "woman-patriarchs",
-  "boy-patriarchs",
-  "girl-patriarchs",
-  "man-first-century",
-  // his own sketch (Rob, 2026-12-08: "We need a Jesus sketch")
-  "jesus",
-  "woman-first-century",
-  "boy-first-century",
-  "girl-first-century",
-  "egyptian",
-  "babylonian",
-  "roman",
-  // beings and callings (Rob, 2026-12-09: sketches for heavenly messengers,
-  // angels and devils, and professions for variety)
-  "angel",
-  "adversary",
-  "idol-canaanite",
-  "idol-greco-roman",
-  "priest",
-  "priest-first-century",
-  "king",
-  "queen",
-  "soldier",
-  "soldier-roman",
-  "official",
-  "prophet",
-  // more faces for variety (Rob, 2026-12-09: no repeated face in a book's key players)
-  "fisherman",
-  "disciple-old",
-  "disciple-young",
-  "pharisee",
-  "greek",
-  "tax-collector",
-  "king-old",
-  "king-young",
-  "king-foreign",
-  "woman-old",
-  "woman-young",
-  "prophetess",
-  "woman-wealthy",
-  "elder",
-  "young-man",
-  "farmer",
-  "commander",
-  "champion-foreign",
-  // speakers named only by a label (Rob, 2026-12-09: groups that speak, crowds)
-  "crowd",
-  "crowd-first-century",
-  "shepherds",
-  "unclean-spirit",
-  "heavenly-creature",
-  "elders",
-  "sanhedrin",
-  "city-woman",
-  "wisdom",
-  "serpent",
-  "donkey",
-  "voice",
-  "beggar",
-  "artifact",
-  "artifact-coins",
-  "artifact-measure",
-  "artifact-scroll",
-  "artifact-altar",
-  "artifact-harvest",
-  "concept",
-  "fire",
-  "place-patriarchs",
-  "place-israel",
-  "place-exile",
-  "place-roman",
-  "group-israelite",
-  "group-canaanite",
-  "group-egyptian",
-  "group-mesopotamian",
-  "group-sea-peoples",
-  "group-desert",
-  "group-first-century",
-  "group-greco-roman",
-  "place-mountain",
-  "place-plain",
-  "place-river",
-  "place-water",
-  "place-desert",
-  "place-camp",
-  "place-spring",
-  "place-levant-small",
-  "place-levant-medium",
-  "place-levant-large",
-  "place-mesopotamian-small",
-  "place-mesopotamian-medium",
-  "place-mesopotamian-large",
-  "place-egyptian-small",
-  "place-egyptian-medium",
-  "place-egyptian-large",
-  "place-greco-roman-small",
-  "place-greco-roman-medium",
-  "place-greco-roman-large",
-  // stand-ins added where none we had fitted (2026-12-12)
-  "high-priest-old",
-  "king-philistine",
-  "desert-chief",
-  "seer-foreign",
-  "cushite",
-  "woman-egyptian",
-  "pharaoh",
-  "king-herodian",
-  "priest-king-canaanite",
-  "nazirite-strongman",
-  "woman-persian",
-  "elder-revelation",
-  "temple-guard",
-  "talking-tree",
-  "group-israelite-men",
-  "group-foreign-men",
-  "group-patriarchs-men",
-  "group-first-century-men",
-  "group-officials",
-  "group-priests",
-  "group-prophets",
-  "group-pharisees",
-  "group-court-men",
-  "group-roman-soldiers",
-  "group-israelite-women",
-  "group-first-century-women",
-  "group-children",
-  "group-nations",
-] as const;
 export type PlaceholderKind = (typeof PLACEHOLDER_KINDS)[number];
 
 const entityBase = {
@@ -469,16 +332,6 @@ export type Place = z.infer<typeof Place>;
 export type LocationConfidence = z.infer<typeof LocationConfidence>;
 
 // ---------- Books, arcs, ideas, quizzes ----------
-
-export const GENRES = [
-  "law",
-  "history",
-  "wisdom",
-  "prophets",
-  "gospels-acts",
-  "letters",
-  "apocalypse",
-] as const;
 
 export const Book = z.object({
   id: Id, // e.g. "ruth"
