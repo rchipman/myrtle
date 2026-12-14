@@ -15,6 +15,11 @@ import { Spread } from "./deck-shelf";
 
 /** The little deck's width in the top controls. */
 const W = 22;
+/** The size the back is drawn at before it is scaled down to W. */
+const DRAWN = 120;
+/** The donut round the button. */
+const R = 20;
+const RING = 2 * Math.PI * R;
 
 /**
  * The book's deck, small beside My Journey in the top controls of every path
@@ -36,6 +41,9 @@ export function DeckButton({ book }: { book: string }) {
     return () => window.removeEventListener(CARD_LANDED, on);
   }, []);
   if (!deck) return null;
+  const all = deck.ideas.length;
+  const ideas = new Set(deck.ideas);
+  const got = (j?.cards ?? []).filter((c) => ideas.has(c.idea)).length;
   const mine = faces?.filter((f) => f.book === book) ?? [];
   const standing = new Map((j?.cards ?? []).map((c) => [c.idea, c]));
   return (
@@ -44,10 +52,38 @@ export function DeckButton({ book }: { book: string }) {
         type="button"
         data-deck-button
         onClick={() => setOpen(true)}
-        aria-label="Open this book's deck of cards"
-        title="Your deck"
-        className="group grid size-11 shrink-0 place-items-center rounded-full hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        aria-label={`Open this book's deck of cards: ${got} of ${all} collected`}
+        title={`Your deck: ${got} of ${all}`}
+        className="group relative grid size-11 shrink-0 place-items-center rounded-full hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
+        {/* how much of the deck is collected: a donut round the button, to
+          save room (Rob, 2026-12-13) */}
+        <svg
+          aria-hidden
+          viewBox="0 0 44 44"
+          className="pointer-events-none absolute inset-0 size-11 -rotate-90"
+        >
+          <circle
+            cx="22"
+            cy="22"
+            r={R}
+            fill="none"
+            strokeWidth="2"
+            className="stroke-rule"
+          />
+          {got > 0 && (
+            <circle
+              cx="22"
+              cy="22"
+              r={R}
+              fill="none"
+              strokeWidth="2"
+              strokeLinecap="round"
+              className="stroke-gilt transition-[stroke-dasharray] duration-700 ease-out motion-reduce:transition-none"
+              strokeDasharray={`${(got / all) * RING} ${RING}`}
+            />
+          )}
+        </svg>
         <span
           key={landed}
           aria-hidden
@@ -57,9 +93,26 @@ export function DeckButton({ book }: { book: string }) {
           )}
           style={{ width: W, height: (W * 7) / 5 }}
         >
-          <span className="absolute inset-0 translate-x-[2px] translate-y-[2px] rounded-[3px] border border-rule bg-surface-sunken" />
-          <span className="absolute inset-0 overflow-hidden rounded-[3px] shadow-sm [&>*]:!rounded-[3px]">
-            <CardBack back={deck.back} width={W} simple className="border-0" />
+          {/* a little fan behind, as the Journey's deck shelf, so it reads
+            as more than one card (Rob, 2026-12-13) */}
+          {[2, 1].map((n) => (
+            <span
+              key={n}
+              className="absolute inset-0 rounded-[2px] border border-ink/25 bg-surface-sunken shadow-sm"
+              style={{
+                transform: `translate(${n * 2.5}px, ${n * -1.5}px) rotate(${n * 8}deg)`,
+              }}
+            />
+          ))}
+          {/* the back drawn at a card's size and scaled down whole, so its
+            frame and medallion keep their proportions */}
+          <span className="absolute inset-0 overflow-hidden rounded-[2px] bg-surface-raised shadow-sm">
+            <span
+              className="absolute top-0 left-0 block origin-top-left"
+              style={{ transform: `scale(${W / DRAWN})` }}
+            >
+              <CardBack back={deck.back} width={DRAWN} simple />
+            </span>
           </span>
         </span>
       </button>

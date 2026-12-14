@@ -16,6 +16,8 @@ const CH = (CW * 7) / 5;
 /** The book's deck it is dropped on when closed. */
 const DW = 96;
 const DH = (DW * 7) / 5;
+/** The little deck in the top controls (DeckButton's W). */
+const HOME_W = 22;
 
 /** When each beat starts, in ms from the dim. */
 const T = { rise: 60, flip: 850, pulse: 1350, caption: 1900 };
@@ -40,10 +42,13 @@ function deckButton() {
 export const CARD_LANDED = "myrtle:card-landed";
 
 /**
- * The moment a card is earned (Rob, 2026-12-13): the card flies up from the
- * foot of the screen back side up, flips to its face, swells as a pulse
- * rings out from behind it, and the words come in below. Closed, the book's
- * deck rises at the foot, the card drops onto it, and the deck slides away
+ * The moment a card is earned (Rob, 2026-12-13): the card rises out of the
+ * book's little deck in the top controls back side up ("the card can fly up
+ * from the deck since we have a deck on the screen"), or from the foot of the
+ * screen where there is none, flips to its face, swells as a pulse
+ * rings out from behind it, and the words come in below. Closed, it turns
+ * back over and goes home into that little deck; with no deck on screen the
+ * book's deck rises at the foot, the card drops onto it, and the deck slides away
  * to the deck button in the top controls (or off the foot of the screen).
  * The same dim, X and caption as the passport, book and deck celebrations.
  */
@@ -71,7 +76,14 @@ export function CardCelebration({
   const [beat, setBeat] = useState<keyof typeof T | "start" | "done">(
     reduce ? "done" : "start",
   );
-  const [out, setOut] = useState<keyof typeof OUT | null>(null);
+  const [out, setOut] = useState<keyof typeof OUT | "home" | null>(null);
+  /** The little deck in the top controls, from the middle of the screen:
+   * the card leaves it and goes back into it. */
+  const [home] = useState(() => {
+    const b = deckButton()?.getBoundingClientRect();
+    if (!b || b.width === 0) return null;
+    return `translate(${b.left + b.width / 2 - window.innerWidth / 2}px, ${b.top + b.height / 2 - window.innerHeight / 2}px) rotate(0deg) scale(${HOME_W / CW})`;
+  });
   /** Where the deck slides away to, from the deck's own middle. */
   const [away, setAway] = useState("translateY(60vh)");
 
@@ -94,7 +106,19 @@ export function CardCelebration({
       onClose();
       return;
     }
-    // the deck sits at the foot; it slides to the deck button
+    if (home) {
+      // back over, and home into the little deck it came from
+      setOut("home");
+      const timers = [
+        setTimeout(cardTap, 560),
+        setTimeout(() => {
+          window.dispatchEvent(new Event(CARD_LANDED));
+          onClose();
+        }, 650),
+      ];
+      return () => timers.forEach(clearTimeout);
+    }
+    // the deck sits at the foot; it slides off the foot of the screen
     const deckY = window.innerHeight - 40 - DH / 2;
     const b = deckButton()?.getBoundingClientRect();
     if (b && b.width > 0)
@@ -124,12 +148,14 @@ export function CardCelebration({
   const deckY =
     typeof window === "undefined" ? 0 : window.innerHeight / 2 - 40 - DH / 2;
   const dropped = out === "drop" || out === "away";
-  // the card: from below the screen, to the middle, onto the deck
-  const cardT = !past("rise")
-    ? `translateY(${window.innerHeight / 2 + CH * fit}px) rotate(-10deg) scale(${fit})`
-    : dropped
-      ? `translateY(${deckY}px) rotate(0deg) scale(${DW / CW})`
-      : `translateY(0px) rotate(0deg) scale(${fit})`;
+  // the card: from its deck (or below the screen), to the middle, and back
+  const cardT =
+    !past("rise") || out === "home"
+      ? (home ??
+        `translateY(${window.innerHeight / 2 + CH * fit}px) rotate(-10deg) scale(${fit})`)
+      : dropped
+        ? `translateY(${deckY}px) rotate(0deg) scale(${DW / CW})`
+        : `translateY(0px) rotate(0deg) scale(${fit})`;
 
   return createPortal(
     <div
@@ -140,7 +166,7 @@ export function CardCelebration({
     >
       <style>{KEYFRAMES}</style>
       <ModalDim
-        shown={past("rise") && out !== "away"}
+        shown={past("rise") && out !== "away" && out !== "home"}
         label="Close"
         onClose={close}
       />
@@ -182,9 +208,12 @@ export function CardCelebration({
             width: CW,
             height: CH,
             transform: cardT,
-            transition: past("rise")
-              ? "transform .7s cubic-bezier(.2,.75,.25,1)"
-              : "none",
+            transition:
+              out === "home"
+                ? "transform .6s cubic-bezier(.5,0,.3,1)"
+                : past("rise")
+                  ? "transform .7s cubic-bezier(.2,.75,.25,1)"
+                  : "none",
           }}
         >
           {/* the pulse rings out from behind the card as it swells */}
@@ -218,7 +247,8 @@ export function CardCelebration({
               className="relative h-full w-full"
               style={{
                 transformStyle: "preserve-3d",
-                transform: past("flip") ? "rotateY(180deg)" : "none",
+                transform:
+                  past("flip") && out !== "home" ? "rotateY(180deg)" : "none",
                 transition: "transform .55s cubic-bezier(.4,.1,.3,1)",
               }}
             >

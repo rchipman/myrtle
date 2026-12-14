@@ -99,13 +99,22 @@ export function IdeaFurther({
   sources,
   idPrefix = idea.id,
   nested = false,
-}: Pick<IdeaCardsProps, "idea" | "chips" | "sources" | "idPrefix" | "nested">) {
+  open = false,
+}: Pick<
+  IdeaCardsProps,
+  "idea" | "chips" | "sources" | "idPrefix" | "nested"
+> & {
+  /** One open sheet, nothing folded away, under the page's own "Go
+   * further" heading (the Path's checkpoint once the card is earned). */
+  open?: boolean;
+}) {
   if (!hasFurther(idea)) return null;
   return (
     <GoFurther
       idea={idea}
       idPrefix={idPrefix}
       nested={nested}
+      open={open}
       deeper={(i) =>
         chips?.deeper[i] ?? <ProseText segments={idea.deeper[i]} />
       }
@@ -301,10 +310,13 @@ function GoFurther({
   deeper,
   sources,
   legend,
+  open = false,
 }: {
   idea: IdeaCardsProps["idea"];
   idPrefix: string;
   nested: boolean;
+  /** One open sheet: the sections laid out, no disclosures, no own title. */
+  open?: boolean;
   deeper: (i: number) => ReactNode;
   sources: Source[];
   /** Show the key to the gold: a passage has words of Jesus. */
@@ -313,6 +325,57 @@ function GoFurther({
   const h = (s: string) => `${idPrefix}-${s}`;
   const H = nested ? "h4" : "h2";
   const Sub = nested ? "h5" : "h3";
+  if (open) {
+    const head = "mb-3 type-ui-heading text-ink";
+    return (
+      <div className="space-y-(--space-7)">
+        {idea.whereToRead.length > 0 && (
+          <section aria-labelledby={h("where-to-read")}>
+            <h3 id={h("where-to-read")} className={head}>
+              Where to read
+            </h3>
+            <PassageReader refs={idea.whereToRead} open />
+            {legend && (
+              <p className="mt-2 font-ui text-xs text-ink-muted">
+                {speechLegend(["jesus"])}
+              </p>
+            )}
+          </section>
+        )}
+        {idea.deeper.length > 0 && (
+          <section aria-labelledby={h("deeper")}>
+            <h3 id={h("deeper")} className={head}>
+              Go deeper
+            </h3>
+            <div className="prose-myrtle">
+              {idea.deeper.map((_, i) => (
+                <p key={i}>{deeper(i)}</p>
+              ))}
+            </div>
+          </section>
+        )}
+        {idea.claims.length > 0 && (
+          <section aria-labelledby={h("evidence")}>
+            <h3 id={h("evidence")} className={head}>
+              Evidence
+            </h3>
+            <ul className="divide-y divide-rule">
+              {idea.claims.map((c) => (
+                <li key={c.text} className="py-4 first:pt-0 last:pb-0">
+                  <ClaimLine claim={c} />
+                </li>
+              ))}
+            </ul>
+            {sources.length > 0 && (
+              <div className="mt-5 border-t border-rule pt-4">
+                <SourcesList sources={sources} />
+              </div>
+            )}
+          </section>
+        )}
+      </div>
+    );
+  }
   return (
     <div>
       <H

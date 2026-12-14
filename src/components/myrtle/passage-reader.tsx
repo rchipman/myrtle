@@ -61,13 +61,17 @@ function Passage({ blocks }: { blocks: PassageBlock[] }) {
  */
 export function PassageReader({
   refs,
+  open = false,
 }: {
   refs: string[];
   /** Kept for callers; no longer needed now the switch is site-wide. */
   idPrefix?: string;
+  /** Laid out open, each passage under its reference, not folded away
+   * (the Path's Go further sheet, Rob 2026-12-13). */
+  open?: boolean;
 }) {
   return (
-    <ul className="space-y-2">
+    <ul className={open ? "space-y-6" : "space-y-2"}>
       {refs.map((ref) => {
         if (!isValidRef(ref))
           return (
@@ -76,6 +80,40 @@ export function PassageReader({
             </li>
           );
         const label = formatRef(ref);
+        const text = (
+          <div className="tr-pair">
+            {TRANSLATIONS.map((t) => (
+              <div
+                key={t.id}
+                data-tr={t.id}
+                lang="en"
+                className="read-scripture text-read-0 leading-read"
+              >
+                <Passage
+                  blocks={buildPassageBlocks(ref, (book, ch) =>
+                    getChapter(t.id, book, ch),
+                  )}
+                />
+                <p className="mt-4 font-sans text-xs text-ink-muted">
+                  {t.credit} ({t.id})
+                </p>
+              </div>
+            ))}
+          </div>
+        );
+        if (open)
+          return (
+            <li
+              key={ref}
+              className="border-t border-rule pt-4 first:border-0 first:pt-0"
+            >
+              <p className="mb-3 inline-flex items-center gap-2 font-sans text-sm font-medium text-ink-muted">
+                <BookOpen aria-hidden className="size-4" />
+                {label}
+              </p>
+              {text}
+            </li>
+          );
         return (
           <li key={ref}>
             <Disclosure
@@ -87,25 +125,7 @@ export function PassageReader({
               }
               hint={label}
             >
-              <div className="tr-pair">
-                {TRANSLATIONS.map((t) => (
-                  <div
-                    key={t.id}
-                    data-tr={t.id}
-                    lang="en"
-                    className="read-scripture text-read-0 leading-read"
-                  >
-                    <Passage
-                      blocks={buildPassageBlocks(ref, (book, ch) =>
-                        getChapter(t.id, book, ch),
-                      )}
-                    />
-                    <p className="mt-4 font-sans text-xs text-ink-muted">
-                      {t.credit} ({t.id})
-                    </p>
-                  </div>
-                ))}
-              </div>
+              {text}
             </Disclosure>
           </li>
         );

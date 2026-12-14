@@ -208,7 +208,7 @@ function CheckpointDone({
           {earned ? (
             <p className="font-reading text-lg leading-relaxed">
               {right === total ? `Every one right: ${right} of ${total}. ` : ""}
-              This card is yours. It&rsquo;s in your deck in My Journey.
+              The card is in your deck. Here&rsquo;s where to go further.
             </p>
           ) : (
             <p className="font-reading text-lg leading-relaxed">
@@ -229,13 +229,30 @@ function CheckpointDone({
             </a>
           </div>
         )}
-        {face && (
-          <CollectibleCard face={face} collected={earned} heading="h4" />
+        {/* Earned, the card is in the deck in the top controls and the step
+          is the idea's Go further, one open sheet (Rob, 2026-12-13) */}
+        {face && !earned && (
+          <CollectibleCard face={face} collected={false} heading="h4" />
         )}
         {earned && further && <div className={CARD}>{further}</div>}
       </div>
     </>
   );
+}
+
+/**
+ * A checkpoint step's heading: "Earn the card" until it is earned, then the
+ * idea's "Go further", which the step has become (Rob, 2026-12-13).
+ */
+export function CheckpointTitle({
+  session,
+  idea,
+}: {
+  session: string;
+  idea: string;
+}) {
+  const s = stepOf(usePathProgress(), session);
+  return s?.collected.includes(idea) ? "Go further" : "Earn the card";
 }
 
 const CELEBRATED = "myrtle:cards-celebrated";

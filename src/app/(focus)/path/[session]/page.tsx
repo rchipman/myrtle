@@ -14,6 +14,7 @@ import { ideaProse } from "@/components/myrtle/idea-prose";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadMark, ReadTracker } from "@/components/progress/reading";
 import {
+  CheckpointTitle,
   IdeaCheckpoint,
   NextStep,
   Reflection,
@@ -259,7 +260,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         book: k.book,
         label: ideas.length > 1 ? `Check ${i + 1}` : "Check",
         quiz: true,
-        title: "Earn the card",
+        // Once the card is earned the step is the idea's Go further
+        // (Rob, 2026-12-13).
+        title: <CheckpointTitle session={session.id} idea={k.id} />,
         crumb: `Idea ${i + 1} of ${ideas.length} · Checkpoint`,
         content: (
           <IdeaCheckpoint
@@ -275,6 +278,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 chips={ideaProse(k, `${prefix}-further`)}
                 sources={sourcesById(claimSourceIds(k.claims))}
                 nested
+                open
               />
             }
           />

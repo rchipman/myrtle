@@ -16,7 +16,7 @@ export type SessionStep = {
   /** Short name for the progress bar and the Continue button. */
   label: string;
   /** The step's heading. */
-  title: string;
+  title: ReactNode;
   /** Where the step sits, after the session's name at the top of the card,
    * like a breadcrumb: "Idea 1 of 2 · Genesis". Defaults to the label. */
   crumb?: string;

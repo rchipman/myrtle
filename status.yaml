@@ -216,6 +216,18 @@ items:
     quote: "this should be a page, it should be an animation that brings the new card up, shows it, celebrates, and when the user closes it it should drop on to the deck and the deck can slide away - the user should be able to access their deck of cards (use the fan modal from my jouney) from any path stepper page or key idea page, where should we put it?"
     detail: >-
       The checkpoint's "Earn the card" no longer shows the card inline: the card rises, turns face up and is celebrated full screen; closing it drops the card onto its deck, which slides away into a deck button in the top controls beside My Journey. That button opens the book's deck in the My Journey fan modal, on every path step and key idea page.
+  - id: checkpoint-becomes-go-further
+    title: Once the card is earned, the checkpoint page becomes Go further, one open sheet
+    state: done
+    done: 2026-12-13
+    stream: paths
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-13
+    quote: "that means the earn the card page becomes a go further, and we can just lay it out light a one sheet instead of accordions"
+    detail: >-
+      With the card's own moment carrying the win, the checkpoint after it drops the inline card and turns into the idea's Go further: where to read, go deeper and evidence laid out open on one sheet, no accordions.
   - id: place-matcher-false-hits
     title: The place counter mistakes names for places (Mary Magdalene, Roman, Jesus of Nazareth)
     state: todo

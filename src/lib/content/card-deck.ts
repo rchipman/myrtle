@@ -14,6 +14,8 @@ export type DeckView = {
   back: CardBackView;
   /** By idea id. */
   extras: Record<string, FaceExtras>;
+  /** Every card's idea id, in order: the deck's size. */
+  ideas: string[];
 };
 
 /** Every book (or Beyond era) that has cards. */
@@ -38,5 +40,5 @@ export function deckView(book: string): DeckView | undefined {
         ...(x.alt && { alt: x.alt }),
       };
   }
-  return { back: cardBack(book), extras };
+  return { back: cardBack(book), extras, ideas: faces.map((f) => f.idea) };
 }
