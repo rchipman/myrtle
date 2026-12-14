@@ -4,13 +4,11 @@ import Image from "next/image";
 import Link from "@/components/myrtle/link";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { ButtonLink } from "@/components/myrtle/button";
-import { Flower } from "@/components/myrtle/brand";
-import { MetaBar } from "@/components/myrtle/meta-bar";
-import { CardBack } from "@/components/myrtle/card-back";
-import type { PathDeckCard } from "@/lib/content/card-back";
 
 import { usePath, usePathProgress } from "@/components/path/path-context";
-import type { CSSProperties } from "react";
+import { PathCardPassport } from "@/components/path/path-card-passport";
+import { PathStamp } from "@/components/passport/awards";
+import { StepStamp } from "@/components/path/step-stamp";
 import type { BookArtImage } from "@/lib/content/schema";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -20,19 +18,11 @@ import { cn } from "@/lib/cn";
  * their reading and collected cards (so exploring counts too). Before the
  * browser's progress is in, it shows the start.
  */
-const DEEP = {
-  "--flower-line": "#3a2a14",
-  "--flower-heart": "#3a2a14",
-} as CSSProperties;
-
 export function PathCard({
   painting,
-  deck = {},
   award,
 }: {
   painting?: BookArtImage;
-  /** Each session's cards, by session id (lib/content/card-back.ts pathDeck). */
-  deck?: Record<string, PathDeckCard[]>;
   /** The path-complete award's title, when the path has one. */
   award?: string;
 }) {
@@ -68,12 +58,6 @@ export function PathCard({
             ? `${p!.percent}% of the path`
             : `about ${session.minutes} minutes`,
         ].join(" · ");
-  // this step's cards: face up once earned, face down and faded until then
-  // (Rob, 2026-12-10)
-  const cards = session ? (deck[session.id] ?? []) : [];
-  const earned = new Set(
-    p?.sessions.find((s) => s.id === session?.id)?.collected ?? [],
-  );
   const href = !path ? "/read" : session ? `/path/${session.id}` : "/path";
 
   return (
@@ -117,61 +101,28 @@ export function PathCard({
           {caption}
         </p>
       )}
-      {cards.length > 0 && (
-        <>
-          <p className="mt-(--space-4) type-ui-caption text-ink-muted tabular-nums">
-            Cards on this step ·{" "}
-            {cards.filter((c) => earned.has(c.idea)).length} of {cards.length}
-          </p>
-          <MetaBar
-            value={cards.filter((c) => earned.has(c.idea)).length}
-            max={cards.length}
-          />
-          <ul className="mt-(--space-2) flex gap-(--space-3) overflow-x-auto pb-1">
-            {cards.map((c) => (
-              <li key={c.idea} className="shrink-0">
-                {earned.has(c.idea) ? (
-                  <span className="flex aspect-[5/7] w-28 flex-col overflow-hidden rounded-md border border-gilt/70 bg-surface-raised p-1.5 shadow-raised">
-                    {c.image && (
-                      // w-28 less the p-1.5 either side
-                      <Image
-                        src={c.image}
-                        alt=""
-                        width={100}
-                        height={100}
-                        className="aspect-square w-full rounded-sm object-cover"
-                      />
-                    )}
-                    <span className="mt-1 line-clamp-3 font-reading text-[0.7rem] leading-tight">
-                      {c.title}
-                    </span>
-                  </span>
-                ) : (
-                  <span title="Not earned yet">
-                    <CardBack back={c.back} width={112} faded />
-                    <span className="sr-only">
-                      A card from {c.back.name}, not earned yet
-                    </span>
-                  </span>
-                )}
-              </li>
-            ))}
-          </ul>
-        </>
+      {/* the path's passport and the stamp this step gives, in place of
+          the step's cards (Rob, 2026-12-13: mock C, "a small passport that
+          opens"); the cards stay on My Journey and the Cards page */}
+      {path && !p?.finished && (
+        <div className="mt-(--space-4) flex items-center gap-(--space-4)">
+          <PathCardPassport path={path} tilt={-2} />
+          <StepStamp step={session?.id} />
+        </div>
       )}
       {award && path && !p?.finished && (
         <div className="mt-(--space-4) flex items-center gap-(--space-3) border-t border-rule pt-(--space-3)">
-          <span
-            aria-hidden
-            className="grid size-11 shrink-0 place-items-center rounded-full border border-dashed border-rule-strong opacity-60 grayscale"
-          >
-            <svg viewBox="-26 -26 52 52" className="size-6" style={DEEP}>
-              <Flower detail={false} />
-            </svg>
+          <span aria-hidden className="shrink-0 opacity-60">
+            <PathStamp
+              id="home-path-award"
+              name={path.title}
+              ink="#a59d8c"
+              size={72}
+            />
           </span>
           <p className="type-ui-caption text-ink-muted">
-            Walk all {total} steps to earn{" "}
-            <span className="text-ink">{award}</span>
+            Walk all {total} steps to stamp the back page:{" "}
+            <span className="text-ink">{path.title}, path complete</span>
           </p>
         </div>
       )}

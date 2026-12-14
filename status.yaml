@@ -236,8 +236,27 @@ items:
     asked: 2026-12-13
     done: 2026-12-13
     quote: "there should be a per stamp celebration as well, it just stamps and closes"
+  - id: home-card-for-latest-read
+    title: "The home continue card is for the path; a reader's latest thing may instead be a key idea or a book they were reading, which may want a card of its own"
+    state: todo
+    stream: design
+    milestone: release-2
+    size: m
+    owner: rob
+    asked: 2026-12-13
+    quote: "we might need a different card for a key idea or a read continue though since all three are possible most recent things for a reader"
+  - id: step-stamp-shows
+    title: The home path card and each stop on the Path map show the step's stamp, grey with "finish this step to stamp it", pressed once earned, in place of the step's cards; the home card carries the path's passport (mock C)
+    state: done
+    stream: paths
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-13
+    done: 2026-12-13
+    quote: "lets then update the path continue to be the same, earn the stamp to continue, and have the stamp there if they've already earned it ... path stepper i mean, this page instead of 7 cards collected"
   - id: path-stop-progress-stamp
-    title: The Path map's stop shows card counts and mastered (In the beginning says 8 of 8 cards); a path step earns a stamp, not cards. Work out what a stop shows
+    title: 'The Path map: the caption under a stop is now its stamp; still on cards: the gold "mastered" ring and flower on a stop''s medallion, and the next stop opening at 80% of a stop''s cards. Make both follow the stamp?'
     state: todo
     stream: paths
     milestone: release-2
@@ -656,18 +675,14 @@ items:
       border; started ones open to flip through, the rest lie dim. A: a shelf on the hub; B: larger,
       on their own page"
   - id: mock-home-path
-    title: Home path card as a passport
-    state: review
+    title: "Home path card as a passport: C chosen and built; mock retired"
+    state: done
     stream: design
     milestone: mvp
     size: s
-    owner: rob
-    waitingOn: rob
-    ask: Approve, change or drop this mock.
-    ref: /tfl/mocks/home-path
-    detail:
-      "C, the lead: a small plain passport beside the next stamp, that grows out of the card and
-      opens to flip through; A and B were the first tries"
+    owner: claude
+    done: 2026-12-13
+    quote: "i choose C for the home card path continue"
   - id: mock-world
     title: "Elsewhere in the world: approved; move into the design system, then retire the mock"
     state: todo

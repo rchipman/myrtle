@@ -323,3 +323,22 @@ export const PATH_ARCS: Record<string, Arc[]> = {
   christmas: reached(CHRISTMAS, 13),
   "the-exodus": reached(EXODUS, 5),
 };
+
+/**
+ * The stop a step stamps, with its arc: the stop of the step's own id, else
+ * (the Whole Story, whose stops have their own names) the stop at the step's
+ * place on the road.
+ */
+export function stepStop(
+  arcs: Arc[] | null | undefined,
+  steps: { id: string }[],
+  step: string | undefined,
+) {
+  if (!arcs || !step) return null;
+  const flat = arcs.flatMap((arc) => arc.stops.map((stop) => ({ arc, stop })));
+  return (
+    flat.find((x) => x.stop.id === step) ??
+    flat[steps.findIndex((s) => s.id === step)] ??
+    null
+  );
+}

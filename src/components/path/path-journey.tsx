@@ -57,6 +57,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
+import { StepStamp } from "./step-stamp";
 import { buttonClass } from "@/components/myrtle/button";
 
 const KIND_ICON: Record<CloudKind, typeof MapPin> = {
@@ -392,7 +393,7 @@ export function PathJourney({
           ))}
         </ul>
 
-        {/* What sits under the medallion: where, what, and the cards. */}
+        {/* What sits under the medallion: where, what, and its stamp. */}
         <div
           className="absolute inset-x-0 px-4 text-center"
           style={{ top: cy + M / 2 + 18 }}
@@ -405,7 +406,13 @@ export function PathJourney({
           <h2 className="mt-1 font-read text-2xl leading-tight font-medium text-ink sm:text-3xl">
             {stop.title}
           </h2>
-          <CardPips state={state} />
+          <StepStamp
+            step={stop.id}
+            size={56}
+            count={false}
+            slip
+            className="mx-auto mt-2 w-fit text-left"
+          />
           {stop.side && <SideLinks side={stop.side} done={sideDone} />}
         </div>
       </div>
@@ -770,31 +777,6 @@ function SideLinks({
         );
       })}
     </ul>
-  );
-}
-
-/** The stop's cards as a row of small card shapes, filled when collected. */
-function CardPips({ state }: { state: StopState }) {
-  return (
-    <div className="mt-2 flex flex-col items-center gap-1.5">
-      <span aria-hidden className="flex gap-1">
-        {Array.from({ length: state.total }, (_, i) => (
-          <span
-            key={i}
-            className={cn(
-              "h-4 w-3 rounded-[3px] border",
-              i < state.collected
-                ? "border-ink bg-ink"
-                : "border-rule-strong bg-surface-raised",
-            )}
-          />
-        ))}
-      </span>
-      <span className="type-ui-label text-ink">
-        {state.collected} of {state.total} cards collected
-        {state.mastered && " · mastered"}
-      </span>
-    </div>
   );
 }
 

@@ -9,7 +9,11 @@
 import { useParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { MiniPassport } from "@/components/passport/passport-modal";
-import { openingSpread, passportArcs } from "@/components/passport/path-arcs";
+import {
+  openingSpread,
+  passportArcs,
+  stepStop,
+} from "@/components/passport/path-arcs";
 import { DonutBadge } from "@/components/progress/deck-button";
 import { StepStampCelebration } from "@/components/progress/step-stamp-celebration";
 import { passportWon } from "@/components/progress/won";
@@ -83,11 +87,7 @@ export function PathPassportButton() {
     })),
   );
   const got = p?.completed ?? 0;
-  // the step's stop: its own id, else (the Whole Story) its place in the road
-  const flat = (arcs ?? []).flatMap((a) => a.stops);
-  const stop =
-    flat.find((x) => x.id === session)?.id ??
-    flat[p?.sessions.findIndex((s) => s.id === session) ?? -1]?.id;
+  const stop = stepStop(arcs, p?.sessions ?? path.sessions, session)?.stop.id;
   const of = p?.total ?? path.sessions.length;
   return (
     <span

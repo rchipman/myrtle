@@ -7,7 +7,6 @@ import { Hero } from "@/components/home/hero";
 import { PathCard } from "@/components/home/path-card";
 import { pathPlain } from "@/lib/path-art";
 import { pathAward } from "@/components/path/path-choice-card";
-import { pathDeck } from "@/lib/content/card-back";
 import { pathIndex } from "@/lib/content/paths";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
@@ -66,9 +65,8 @@ export default function Home() {
   const facts = visibleFacts().map(factView);
   const verses = verseViews();
   const card = facts.length > 0 || verses.length > 0;
-  // the path's cards, face up once earned and face down until then, and its award
+  // the path's award, for the home card's last line
   const path = pathIndex();
-  const deck = path ? pathDeck(path.sessions) : {};
   const award = path ? pathAward(journeyAwards(), path.id)?.title : undefined;
   return (
     <>
@@ -114,11 +112,7 @@ export default function Home() {
             card && "lg:grid-cols-2",
           )}
         >
-          <PathCard
-            painting={pathPlain("whole-story")}
-            deck={deck}
-            award={award}
-          />
+          <PathCard painting={pathPlain("whole-story")} award={award} />
           {card && <DidYouKnowCard facts={facts} verses={verses} />}
         </div>
 
