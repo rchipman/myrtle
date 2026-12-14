@@ -58,6 +58,7 @@ import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
 import { StepStamp } from "./step-stamp";
+import { PAPER } from "@/components/passport/stamp";
 import { useSceneLook } from "@/lib/scene-look";
 import { buttonClass } from "@/components/myrtle/button";
 
@@ -401,20 +402,25 @@ export function PathJourney({
           style={{ top: cy + M / 2 + 18 }}
           aria-live="polite"
         >
-          <p className="type-kicker text-ink">
-            Stop {stop.n} of {stops.length} · {stop.eraLabel}
-            {stop.linkLabel && ` · ${stop.linkLabel}`}
-          </p>
-          <h2 className="mt-1 font-read text-2xl leading-tight font-medium text-ink sm:text-3xl">
-            {stop.title}
-          </h2>
-          <StepStamp
-            step={stop.id}
-            size={56}
-            count={false}
-            slip
-            className="mx-auto mt-2 w-fit text-left"
-          />
+          {/* On paper, so it reads over the painted scene. */}
+          <div
+            className="mx-auto w-fit rounded-md border border-rule bg-(--paper) px-5 pt-2.5 pb-2 shadow-raised"
+            style={{ "--paper": PAPER } as React.CSSProperties}
+          >
+            <p className="type-kicker text-ink">
+              Stop {stop.n} of {stops.length} · {stop.eraLabel}
+              {stop.linkLabel && ` · ${stop.linkLabel}`}
+            </p>
+            <h2 className="mt-1 font-read text-2xl leading-tight font-medium text-ink sm:text-3xl">
+              {stop.title}
+            </h2>
+            <StepStamp
+              step={stop.id}
+              size={56}
+              count={false}
+              className="mx-auto mt-2 w-fit border-t border-rule pt-2 text-left"
+            />
+          </div>
           {stop.side && <SideLinks side={stop.side} done={sideDone} />}
         </div>
       </div>
