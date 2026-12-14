@@ -7,7 +7,13 @@
  */
 import "server-only";
 import { BOOKS, bookSlug, type BookInfo } from "@/lib/bible/books";
-import { chapterNames, nameEntry, nameLinks } from "@/lib/bible/names";
+import {
+  chapterNames,
+  nameEntry,
+  nameLinks,
+  nameVerseCount,
+} from "@/lib/bible/names";
+import { pinSize, placeSizes } from "@/lib/atlas";
 import { formatRef, parseRef } from "@/lib/bible/reference";
 import { getChapter } from "@/lib/bible/text";
 import { isVisible } from "@/lib/content/load";
@@ -85,6 +91,10 @@ export function atlasBook(id: string): AtlasBook | null {
             ...(e.brief && { brief: e.brief }),
             ...(ours.has(nid) && { ours: ours.get(nid) }),
             verses: {},
+            // our places as the Atlas sizes them; the rest by their verses
+            size:
+              (ours.has(nid) && placeSizes().get(ours.get(nid)!)) ||
+              pinSize(nameVerseCount(nid), 0),
           };
           places.set(nid, p);
         }

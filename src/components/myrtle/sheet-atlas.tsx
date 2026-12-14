@@ -34,6 +34,8 @@ export type SheetAtlasPlace = {
   lon: number;
   /** Its sheet, for the places around it. */
   href?: string;
+  /** Its pin's size, 1 to 3, as on the Atlas (pinSize). */
+  size?: 1 | 2 | 3;
 };
 
 export type SheetAtlasEra = { era: EraId; label: string; text: string };
@@ -64,13 +66,18 @@ const points = (
     ...near.map((p, i) => ({
       type: "Feature" as const,
       id: i + 1,
-      properties: { name: p.name, href: p.href ?? "", here: false },
+      properties: {
+        name: p.name,
+        href: p.href ?? "",
+        here: false,
+        size: p.size ?? 1,
+      },
       geometry: { type: "Point" as const, coordinates: [p.lon, p.lat] },
     })),
     {
       type: "Feature" as const,
       id: 0,
-      properties: { name: here.name, href: "", here: true },
+      properties: { name: here.name, href: "", here: true, size: 3 },
       geometry: { type: "Point" as const, coordinates: [here.lon, here.lat] },
     },
   ],
@@ -138,7 +145,13 @@ export function SheetAtlas({
         type: "circle",
         source: "sheet-places",
         paint: {
-          "circle-radius": ["case", ["get", "here"], 7, 3.5],
+          // the place itself; its neighbours in the Atlas's three sizes
+          "circle-radius": [
+            "case",
+            ["get", "here"],
+            7,
+            ["match", ["get", "size"], 3, 5.5, 2, 4.5, 3.5],
+          ],
           "circle-color": c.ink,
           "circle-stroke-color": c.land,
           "circle-stroke-width": ["case", ["get", "here"], 2.5, 1.5],
@@ -159,6 +172,9 @@ export function SheetAtlas({
             "text-offset": [0, here ? 0.9 : 0.7],
             "text-anchor": "top",
             "text-padding": 3,
+            ...(!here && {
+              "symbol-sort-key": ["-", 0, ["get", "size"]],
+            }),
             "text-allow-overlap": here,
             "text-ignore-placement": here,
           },

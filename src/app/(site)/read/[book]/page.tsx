@@ -150,6 +150,7 @@ export default async function BookOverviewPage({
             lat: p.at.lat,
             lon: p.at.lon,
             weight: here,
+            size: p.size,
             href: `/glossary/${glossaryKey("place", p.id)}`,
           },
         ]
@@ -480,7 +481,7 @@ export default async function BookOverviewPage({
                 year={BORDER_YEARS[eraId]}
                 // no count here: the facts' Places counts the key ideas' places,
                 // the map every place the book names, and two numbers jar
-                note={`The places ${book.title} names; the larger, the more often.`}
+                note={`The places ${book.title} names; the larger, the more the Bible names it.`}
                 still={atlasStill("books", book.id)}
               />
             </div>

@@ -187,6 +187,8 @@ export type AtlasBookPlace = {
   ours?: string;
   /** The verses that name it, by chapter. */
   verses: Record<number, number[]>;
+  /** Its pin's size, 1 to 3, as on the Atlas (pinSize). */
+  size: 1 | 2 | 3;
 };
 
 /** A key event in a book, pinned where it happened. */

@@ -181,6 +181,7 @@ export function eraDoor(era: EraId) {
       lat: p.at!.lat,
       lon: p.at!.lon,
       weight: p.appears.filter((a) => a.era === era).length,
+      size: p.size,
       href: `/glossary/${glossaryKey("place", p.id)}`,
     }));
 

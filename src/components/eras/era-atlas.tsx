@@ -29,6 +29,8 @@ export type EraAtlasPlace = {
   lon: number;
   /** How many of the era's ideas name it: the bigger, the more it matters. */
   weight: number;
+  /** Its pin's size, 1 to 3, as on the Atlas (pinSize). */
+  size: 1 | 2 | 3;
   href: string;
 };
 
@@ -102,7 +104,12 @@ export function EraAtlas({
       features: places.map((p, i) => ({
         type: "Feature",
         id: i,
-        properties: { name: p.name, href: p.href, weight: p.weight },
+        properties: {
+          name: p.name,
+          href: p.href,
+          weight: p.weight,
+          size: p.size,
+        },
         geometry: { type: "Point", coordinates: [p.lon, p.lat] },
       })),
     };
@@ -115,15 +122,8 @@ export function EraAtlas({
         type: "circle",
         source: "era-places",
         paint: {
-          "circle-radius": [
-            "interpolate",
-            ["linear"],
-            ["get", "weight"],
-            1,
-            3.5,
-            8,
-            8,
-          ],
+          // the Atlas's three sizes, so a place weighs the same everywhere
+          "circle-radius": ["match", ["get", "size"], 3, 7, 2, 5, 3.5],
           "circle-color": c.ink,
           "circle-stroke-color": c.land,
           "circle-stroke-width": 1.5,
@@ -135,20 +135,21 @@ export function EraAtlas({
         type: "symbol",
         source: "era-places",
         // the places named once stay dots, so the hill country can breathe
-        filter: [">=", ["get", "weight"], 2],
+        filter: [
+          "any",
+          [">=", ["get", "size"], 2],
+          [">=", ["get", "weight"], 2],
+        ],
         layout: {
           "text-field": ["get", "name"],
           "text-font": ["Noto Sans Regular"],
-          "text-size": [
-            "interpolate",
-            ["linear"],
-            ["get", "weight"],
-            1,
-            11,
-            8,
-            14,
+          "text-size": ["match", ["get", "size"], 3, 14, 2, 12, 11],
+          // the big names win a collision, then the era's own
+          "symbol-sort-key": [
+            "-",
+            0,
+            ["+", ["*", 100, ["get", "size"]], ["get", "weight"]],
           ],
-          "symbol-sort-key": ["-", 0, ["get", "weight"]],
           "text-offset": [0, 0.8],
           "text-anchor": "top",
           "text-padding": 3,
@@ -252,7 +253,7 @@ export function EraAtlas({
     <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-1.5 border-t border-rule px-4 py-2.5 font-sans text-sm">
       <span className="text-ink-muted">
         {note ??
-          `${places.length} places this era’s stories name; the larger, the more often.`}
+          `${places.length} places this era’s stories name; the larger, the more the Bible names it.`}
       </span>
       <Link
         href={href ?? `/atlas?era=${era}`}

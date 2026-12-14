@@ -24,7 +24,7 @@ import { citedIds, numberNotes } from "@/lib/content/footnotes";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { CountOpen } from "@/components/progress/count-open";
 import { getPortrait } from "@/lib/art";
-import { atlasPowers } from "@/lib/atlas";
+import { atlasPowers, placeSizes } from "@/lib/atlas";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { isVisible } from "@/lib/content/load";
 import { eraLines, sheetView } from "@/lib/content/one-sheet-view";
@@ -433,6 +433,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                 lat: x.location.lat,
                 lon: x.location.lon,
                 href: `/glossary/${glossaryKey("place", x.id)}`,
+                size: placeSizes().get(x.id) ?? 1,
               },
             ]
           : [],

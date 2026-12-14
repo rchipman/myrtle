@@ -34,6 +34,7 @@ function geo(book: AtlasBook) {
             name: p.name,
             // ",1,4," so a filter can ask "named in chapter 4?"
             ch: `,${chs.join(",")},`,
+            size: p.size,
             first: Math.min(...chs),
           },
           geometry: { type: "Point" as const, coordinates: [p.lon, p.lat] },
@@ -74,7 +75,7 @@ export function addBookLayers(m: MlMap, book: AtlasBook, chapter: number) {
     type: "circle",
     source: "book-places",
     paint: {
-      "circle-radius": 3,
+      "circle-radius": ["match", ["get", "size"], 3, 3.5, 2, 3, 2.5],
       "circle-color": c.faint(0.45),
       "circle-stroke-width": 1,
       "circle-stroke-color": page,
@@ -85,11 +86,11 @@ export function addBookLayers(m: MlMap, book: AtlasBook, chapter: number) {
     type: "circle",
     source: "book-places",
     paint: {
+      // the Atlas's three sizes, a step larger when focused
       "circle-radius": [
-        "case",
-        ["boolean", ["feature-state", "focus"], false],
-        7,
-        5,
+        "+",
+        ["match", ["get", "size"], 3, 6, 2, 5, 4],
+        ["case", ["boolean", ["feature-state", "focus"], false], 2, 0],
       ],
       "circle-color": c.ink,
       "circle-stroke-width": 2,
@@ -123,7 +124,12 @@ export function addBookLayers(m: MlMap, book: AtlasBook, chapter: number) {
     id: "book-now-label",
     type: "symbol",
     source: "book-places",
-    layout: { ...label, "text-field": ["get", "name"] },
+    layout: {
+      ...label,
+      "text-field": ["get", "name"],
+      // the big names win a collision
+      "symbol-sort-key": ["-", 0, ["get", "size"]],
+    },
     paint: {
       "text-color": c.ink,
       "text-halo-color": page,

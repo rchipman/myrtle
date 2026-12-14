@@ -61,6 +61,7 @@ import type {
 } from "@/components/atlas/types";
 import { standIn } from "@/lib/art";
 import { nameLinks, nameVerseCount } from "@/lib/bible/names";
+import { once } from "@/lib/content/site-content";
 
 /**
  * A pin's size on the Atlas: how many verses name the place, with each key
@@ -124,6 +125,18 @@ export function atlasPlaces(): AtlasPlace[] {
       size: pinSize(nameVerseCount(nameLinks()[p.id] ?? ""), p.appears.length),
     }))
     .sort((a, b) => a.name.localeCompare(b.name, "en"));
+}
+
+/**
+ * Each written place's pin size, by its id, as the Atlas draws it, so the
+ * era, book and place maps size a place the same way (Rob, 2026-12-14:
+ * "lets do pins next").
+ */
+export function placeSizes(): ReadonlyMap<string, 1 | 2 | 3> {
+  return once(
+    "place-sizes",
+    () => new Map(atlasPlaces().map((p) => [p.id, p.size] as const)),
+  );
 }
 
 /** The places as the Atlas page first sends them: no card-only fields. */
