@@ -184,7 +184,13 @@
       },
       "quizzes": ["no-room-quiz"],
       "reflect": "Is there a place in your life where there is “no room” for him right now?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/no-room.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of Mary with her newborn son by the manger in Bethlehem.",
+        "status": "draft"
+      }
     },
     {
       "id": "shepherds-and-angels",

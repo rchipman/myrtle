@@ -506,7 +506,13 @@
           "section": "world"
         }
       ],
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/let-it-be.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Gabriel's visit to Mary in Nazareth.",
+        "status": "draft"
+      }
     },
     {
       "id": "the-woman-at-the-well",
@@ -639,7 +645,13 @@
           "section": "world"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/the-stone-rolled-away.webp",
+        "focus": [0.5, 0.55],
+        "alt": "A sketch of the empty tomb on Easter morning.",
+        "status": "draft"
+      }
     },
     {
       "id": "lydia-opens-her-home",
@@ -706,7 +718,13 @@
           "refs": ["Acts 16:14-15"]
         }
       ],
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/come-over-to-macedonia.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of Lydia by the river at Philippi.",
+        "status": "draft"
+      }
     },
     {
       "id": "priscilla-teaches",
@@ -773,7 +791,13 @@
           "refs": ["Acts 18:12"]
         }
       ],
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/eighteen-months-in-corinth.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of the tentmakers of Corinth.",
+        "status": "draft"
+      }
     }
   ],
   "status": "draft"

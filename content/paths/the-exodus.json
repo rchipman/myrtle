@@ -72,7 +72,13 @@
       },
       "quizzes": ["let-my-people-go-quiz", "passover-lamb-quiz"],
       "reflect": "Jews still keep the Passover as if they themselves came out of Egypt. What story of rescue do you return to?",
-      "minutes": 16
+      "minutes": 16,
+      "sketch": {
+        "src": "/art/paths/sketch/the-passover-lamb.webp",
+        "focus": [0.5, 0.65],
+        "alt": "A sketch of the night of the first Passover.",
+        "status": "draft"
+      }
     },
     {
       "id": "through-the-sea",
@@ -95,7 +101,13 @@
         "jethros-advice-quiz"
       ],
       "reflect": "Free at last, the people soon miss Egypt. Why is freedom sometimes harder than it looks?",
-      "minutes": 20
+      "minutes": 20,
+      "sketch": {
+        "src": "/art/paths/sketch/through-the-sea.webp",
+        "focus": [0.5, 0.45],
+        "alt": "A sketch of Israel crossing the sea on dry ground.",
+        "status": "draft"
+      }
     },
     {
       "id": "at-the-mountain",
@@ -214,7 +226,13 @@
         "day-of-atonement-quiz"
       ],
       "reflect": "What would it feel like to hear that every wrong you had done was carried far away?",
-      "minutes": 20
+      "minutes": 20,
+      "sketch": {
+        "src": "/art/paths/sketch/the-day-of-atonement.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of the Day of Atonement.",
+        "status": "draft"
+      }
     },
     {
       "id": "be-holy",
@@ -347,7 +365,13 @@
         "the-bronze-snake-quiz"
       ],
       "reflect": "Jesus said he would be lifted up like the bronze snake. What do you think he meant?",
-      "minutes": 20
+      "minutes": 20,
+      "sketch": {
+        "src": "/art/paths/sketch/in-the-wilderness.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of the bronze serpent in the wilderness.",
+        "status": "draft"
+      }
     },
     {
       "id": "the-seer-and-the-star",

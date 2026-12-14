@@ -301,7 +301,13 @@
       },
       "quizzes": ["sign-of-immanuel-quiz"],
       "reflect": "Isaiah's sign came to a king who refused to ask for one. Where do you need to hear “God with us” right now?",
-      "minutes": 11
+      "minutes": 11,
+      "sketch": {
+        "src": "/art/paths/sketch/immanuel-and-bethlehem.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Isaiah offering King Ahaz the sign of Immanuel.",
+        "status": "draft"
+      }
     },
     {
       "id": "the-suffering-servant",
@@ -447,7 +453,13 @@
       },
       "quizzes": ["king-on-a-donkey-quiz"],
       "reflect": "Jesus came humble, not as a warrior. What does that tell you about the kind of king he is?",
-      "minutes": 11
+      "minutes": 11,
+      "sketch": {
+        "src": "/art/paths/sketch/hosanna.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Jesus riding into Jerusalem.",
+        "status": "draft"
+      }
     },
     {
       "id": "beginning-with-moses-and-the-prophets",
@@ -475,7 +487,13 @@
       },
       "quizzes": ["beginning-with-moses-quiz"],
       "reflect": "Of all the stops on this road, which one made your heart burn, and why?",
-      "minutes": 12
+      "minutes": 12,
+      "sketch": {
+        "src": "/art/paths/sketch/the-road-to-emmaus.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of the road to Emmaus.",
+        "status": "draft"
+      }
     }
   ]
 }

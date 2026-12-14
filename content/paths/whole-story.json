@@ -481,7 +481,13 @@
           "section": "reflect"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/the-burning-bush.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of the bush that did not burn.",
+        "status": "draft"
+      }
     },
     {
       "id": "a-road-through-the-sea",
@@ -555,7 +561,13 @@
           "section": "reflect"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/through-the-sea.webp",
+        "focus": [0.5, 0.45],
+        "alt": "A sketch of Israel crossing the sea on dry ground.",
+        "status": "draft"
+      }
     },
     {
       "id": "at-sinai",
@@ -624,7 +636,13 @@
           "section": "reflect"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/at-the-mountain.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Israel at Mount Sinai.",
+        "status": "draft"
+      }
     },
     {
       "id": "forty-years-wandering",
@@ -706,7 +724,13 @@
           "section": "reflect"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/in-the-wilderness.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of the bronze serpent in the wilderness.",
+        "status": "draft"
+      }
     },
     {
       "id": "into-the-land",
@@ -986,6 +1010,12 @@
         "place": "JERUSALEM"
       },
       "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/king-after-gods-heart.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of David dancing before the ark on the road to Jerusalem.",
+        "status": "draft"
+      },
       "claims": [
         {
           "text": "Common chronologies place David's reign at roughly 1010 to 970 BC.",
@@ -1505,7 +1535,13 @@
           "section": "world"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "sketch": {
+        "src": "/art/paths/sketch/read-and-explained.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of Ezra reading the Law at the Water Gate.",
+        "status": "draft"
+      }
     },
     {
       "id": "word-became-flesh",
@@ -1628,7 +1664,14 @@
           "section": "world"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "sketch": {
+        "src": "/art/paths/sketch/the-word-became-flesh.webp",
+        "focus": [0.5, 0.5],
+        "tone": "dark",
+        "alt": "A sketch of the Word come to live among us.",
+        "status": "draft"
+      }
     },
     {
       "id": "follow-me",
@@ -1915,7 +1958,13 @@
           "section": "world"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "sketch": {
+        "src": "/art/paths/sketch/the-place-of-the-skull.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of the crucifixion seen from far off, named and not shown up close.",
+        "status": "draft"
+      }
     },
     {
       "id": "he-is-risen",
@@ -1997,7 +2046,13 @@
           "section": "world"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "sketch": {
+        "src": "/art/paths/sketch/the-stone-rolled-away.webp",
+        "focus": [0.5, 0.55],
+        "alt": "A sketch of the empty tomb on Easter morning.",
+        "status": "draft"
+      }
     },
     {
       "id": "the-spirit-comes",
@@ -2272,7 +2327,13 @@
           "section": "world"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "sketch": {
+        "src": "/art/paths/sketch/rome-at-last.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Paul under guard in Rome.",
+        "status": "draft"
+      }
     },
     {
       "id": "the-lamb-on-the-throne",
