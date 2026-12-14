@@ -802,6 +802,17 @@ items:
     done: 2026-12-14
     quote: do we need a tfl-kit-test-coverage/pyramid
     detail: "Rob said yes 2026-12-14. ~/Projects/tfl/studio/kit/check-tests.mjs, vendored into scripts/tfl-kit by install.mjs (any repo with vitest), run by build:main as npm run check:tests. Lines: every test passes, and line coverage never falls below the last release's mark (scripts/check/tests-baseline.json; --update only raises it). Reported: coverage against Google's bands and the pyramid's shape; --e2e also runs Playwright. Myrtle today: 536 unit, 0 integration, 28 end-to-end (counted, not run), line coverage 18.1% of src, below Google's acceptable band; most of the gap is UI components with no tests."
+  - id: myrtle-integration-tests
+    title: "Integration tests: the progress store and the API routes against the real content"
+    state: done
+    stream: tooling
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    done: 2026-12-14
+    quote: yes, add the integration tests
+    detail: "src/integration: a reader walks the Whole Story's first session through the real store (reads, wins both cards, the path moves on; session reads stay apart from the book's; an export restores into a fresh browser), and the verses, cards, journey and journey/tests routes answer against the real content, with a won card counted by the journey summary. 10 tests; the pyramid is now 536 unit, 10 integration, 28 end-to-end; the coverage mark rose from 18.1% to 19%."
   - id: myrtle-api
     title: "Does Myrtle want a public API or MCP server? (an idea to weigh, not a plan)"
     state: todo
