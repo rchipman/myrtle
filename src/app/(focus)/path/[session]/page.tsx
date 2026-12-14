@@ -289,9 +289,17 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // picture to reflect, and a glimpse of the next session's first idea.
   const ideaArt = (k: { book: string; id: string }) =>
     backdropOf(ideaPageArt(k.book, k.id).find((a) => a.image)?.image);
-  const opening = backdropOf(session.picture) ?? sceneArt;
   const sketch =
     session.sketch && isVisible(session.sketch) ? session.sketch : undefined;
+  // with AI art on, the step's sketch is behind the card too (Rob,
+  // 2026-12-13); the openly licensed picture or the era scene otherwise
+  const plain = backdropOf(session.picture) ?? sceneArt;
+  const opening =
+    sketch && plain
+      ? typeof plain === "string"
+        ? { src: plain, ai: sketch.src }
+        : { ...plain, ai: sketch.src }
+      : (plain ?? (sketch && { src: sketch.src }));
   const plainLead = (
     <>
       {session.picture ? (
@@ -327,22 +335,36 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         <>
           {/* The stop's sketch; its openly licensed twin shows when the
               reader has AI art off (globals.css, "AI art off"). */}
-          <figure data-ai-art-main>
-            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-md">
+          <figure data-ai-art-main data-bleed>
+            {/* the card's full width, running up under the top controls
+                (globals.css, "Bleeding lead"), a band at most 25rem (or 45%
+                of the card) tall, kept on the sketch's focus, thinning into
+                the card at its foot */}
+            <div className="relative aspect-[16/9] max-h-[min(25rem,45cqh)] w-full overflow-hidden mask-b-from-70%">
               <Image
                 src={sketch.src}
                 alt={sketch.alt}
                 fill
                 preload
-                sizes="(min-width: 42rem) 42rem, 100vw"
+                sizes="(min-width: 54rem) 54rem, 100vw"
                 className="object-cover"
+                style={{
+                  objectPosition: `${(sketch.focus?.[0] ?? 0.5) * 100}% ${(sketch.focus?.[1] ?? 0.5) * 100}%`,
+                }}
               />
             </div>
           </figure>
-          <div data-ai-art-alt>{plainLead}</div>
+          <div
+            data-ai-art-alt
+            className="mx-auto max-w-2xl px-5 pt-(--space-3) sm:px-7 md:px-0"
+          >
+            {plainLead}
+          </div>
         </>
       ) : (
-        plainLead
+        <div className="mx-auto max-w-2xl px-5 pt-(--space-3) sm:px-7 md:px-0">
+          {plainLead}
+        </div>
       ),
       content: (
         <>
@@ -396,6 +418,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   k.id,
                   taggedEntities(k.tags),
                   k.card?.portrait,
+                  k.verses?.[0],
                 )}
                 sources={sourcesById(claimSourceIds(k.claims))}
                 nested

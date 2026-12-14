@@ -231,54 +231,59 @@ export function SessionSteps({
       }
     >
       {/* Centred in the card when the step is shorter than the card. */}
-      <div className="mx-auto flex min-h-full max-w-2xl flex-col justify-center px-5 pb-10 sm:px-7 md:px-0">
+      <div className="flex min-h-full flex-col">
+        {/* The first step's lead runs the card's full width from under the
+          progress bar (Rob, 2026-12-13: "bleed it into the top of the step
+          and be full width with a max height"). */}
         {index === 0 && steps[0].lead && (
-          <div className="pt-(--space-3)">{steps[0].lead}</div>
+          <div className="shrink-0">{steps[0].lead}</div>
         )}
-        <header className="pt-(--space-3)">
-          <h1
-            className={cn(
-              "text-balance",
-              index === 0 ? "text-center type-headline-m" : "sr-only",
-            )}
-          >
-            {title}
-          </h1>
-        </header>
-
-        {steps.map((s, i) => (
-          <section
-            key={s.id}
-            ref={(el) => {
-              sections.current[i] = el;
-            }}
-            id={s.id}
-            data-step
-            hidden={i !== index}
-            aria-labelledby={`${s.id}-h`}
-            className={cn("step-in", index === 0 && "pt-(--space-4)")}
-          >
-            <h2
-              id={`${s.id}-h`}
-              ref={(el) => {
-                headings.current[i] = el;
-              }}
-              tabIndex={-1}
+        <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-5 pb-10 sm:px-7 md:px-0">
+          <header className="pt-(--space-3)">
+            <h1
               className={cn(
-                "type-headline-m text-balance outline-none",
-                s.quietTitle && "sr-only",
+                "text-balance",
+                index === 0 ? "text-center type-headline-m" : "sr-only",
               )}
             >
-              {s.title}
-            </h2>
-            <div className={s.quietTitle ? undefined : "mt-(--space-5)"}>
-              {s.content}
-            </div>
-          </section>
-        ))}
-        <p aria-live="polite" className="sr-only">
-          Part {index + 1} of {total}: {here.label}
-        </p>
+              {title}
+            </h1>
+          </header>
+
+          {steps.map((s, i) => (
+            <section
+              key={s.id}
+              ref={(el) => {
+                sections.current[i] = el;
+              }}
+              id={s.id}
+              data-step
+              hidden={i !== index}
+              aria-labelledby={`${s.id}-h`}
+              className={cn("step-in", index === 0 && "pt-(--space-4)")}
+            >
+              <h2
+                id={`${s.id}-h`}
+                ref={(el) => {
+                  headings.current[i] = el;
+                }}
+                tabIndex={-1}
+                className={cn(
+                  "type-headline-m text-balance outline-none",
+                  s.quietTitle && "sr-only",
+                )}
+              >
+                {s.title}
+              </h2>
+              <div className={s.quietTitle ? undefined : "mt-(--space-5)"}>
+                {s.content}
+              </div>
+            </section>
+          ))}
+          <p aria-live="polite" className="sr-only">
+            Part {index + 1} of {total}: {here.label}
+          </p>
+        </div>
       </div>
     </FocusCard>
   );

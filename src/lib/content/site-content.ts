@@ -776,6 +776,7 @@ export function cardFaces(): CardFaceView[] {
                 idea.id,
                 taggedEntities(idea.tags),
                 idea.card.portrait,
+                idea.verses?.[0],
               )
             : undefined,
         });

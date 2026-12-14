@@ -1,5 +1,5 @@
 import manifest from "../../content/art/cards.json";
-import { getPortrait, portraitSrc } from "./art";
+import { getPortrait, portraitSrc, stagePortrait } from "./art";
 import { CardArtManifest } from "./content/schema";
 import type { CardImage, IdeaArt } from "./idea-cards";
 import { SHOW_DRAFTS } from "./drafts";
@@ -34,13 +34,27 @@ export function ownPortrait(
   };
 }
 
-/** The portrait of the first tagged person or place that has an approved one. */
+/** The portrait of the first tagged person or place that has an approved one.
+ * Given the card's verse ("Gen 1:31"), a person takes the life stage they are
+ * at there (Adam in Eden on the first chapters, Rob 2026-12-13), not their
+ * default. */
 export function fallbackPortrait(
-  entities: ReadonlyArray<{ kind: string; name: string; portrait?: string }>,
+  entities: ReadonlyArray<{
+    id?: string;
+    kind: string;
+    name: string;
+    portrait?: string;
+  }>,
+  verse?: string,
 ): CardImage | undefined {
+  const at = verse?.match(/^(\S+) (\d+):(\d+)/);
   for (const e of entities) {
     if (e.kind !== "person" && e.kind !== "place") continue;
-    const asset = getPortrait(e.portrait);
+    const stage =
+      at && e.id
+        ? stagePortrait(`${e.kind}:${e.id}`, at[1], +at[2], +at[3])
+        : undefined;
+    const asset = getPortrait(stage ?? e.portrait);
     if (!asset || !(asset.review === "approved" || SHOW_DRAFTS)) continue;
     return {
       src: portraitSrc(asset.id, "medallion"),
@@ -55,11 +69,13 @@ export function fallbackPortrait(
 export function ideaCardArt(
   book: string,
   idea: string,
-  entities: ReadonlyArray<{ kind: string; name: string; portrait?: string }>,
+  entities: Parameters<typeof fallbackPortrait>[0],
   own?: { id: string; alt: string },
+  /** The card's first verse, for a life-stage portrait. */
+  verse?: string,
 ): IdeaArt {
   return {
     tiles: cardTiles(book, idea),
-    portrait: ownPortrait(own) ?? fallbackPortrait(entities),
+    portrait: ownPortrait(own) ?? fallbackPortrait(entities, verse),
   };
 }

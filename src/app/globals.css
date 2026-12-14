@@ -688,6 +688,27 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 [data-theme="parchment"] .card-art img.card-art-painted {
   display: block;
 }
+/* A person's or place's portrait never fades out: a whole medallion on its
+ * cream canvas, ringed, as everywhere else portraits show (Rob, 2026-12-13:
+ * "never use the gradient fade for the portraits ... always use a border"). */
+.card-art[data-kind="portrait"] {
+  border-radius: 9999px;
+  border: calc(var(--card-art-size) * var(--read-scale, 1) * 0.035) solid
+    var(--medallion-canvas);
+  box-shadow: 0 0 0 1px var(--rule-strong);
+  background: var(--medallion-canvas);
+}
+.card-art[data-kind="portrait"] img {
+  border-radius: 9999px;
+  mask-image: none;
+}
+.card-art[data-kind="portrait"] .card-art-painted,
+[data-theme="parchment"] .card-art[data-kind="portrait"] img.card-art-painted {
+  display: none;
+}
+[data-theme="parchment"] .card-art[data-kind="portrait"]:has(.card-art-painted) img:not(.card-art-painted) {
+  display: block;
+}
 @media (width >= 48rem) {
   .card-art {
     --card-art-size: 10rem;
@@ -1284,6 +1305,38 @@ html:not([data-ai-art="off"]) [data-ai-art-alt] {
 }
 html[data-ai-art="off"] [data-ai-art-main] {
   display: none !important;
+}
+
+/* ---------- Bleeding lead ----------
+   A FocusCard lead picture marked data-bleed (a Path stop's sketch) runs up
+   under the card's top controls: they float over it on a soft wash of the
+   card's ground, which turns solid once the reader scrolls. With AI art off
+   the sketch is gone and the controls sit in the flow again. */
+html:not([data-ai-art="off"]) .focus-card:has([data-bleed]) {
+  --bleed-ground: var(--page);
+}
+@media (min-width: 48rem) {
+  html:not([data-ai-art="off"]) .focus-card:has([data-bleed]) {
+    --bleed-ground: var(--surface-raised);
+  }
+}
+html:not([data-ai-art="off"]) .focus-card:has([data-bleed]) > .focus-card-head {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--bleed-ground) 88%, transparent) 0%,
+    color-mix(in srgb, var(--bleed-ground) 55%, transparent) 70%,
+    transparent
+  );
+  padding-bottom: 1rem;
+}
+html:not([data-ai-art="off"]) .focus-card[data-scrolled]:has([data-bleed]) > .focus-card-head {
+  background: var(--bleed-ground);
+  padding-bottom: 0.5rem;
+  box-shadow: 0 1px 0 var(--rule);
 }
 
 /* ---------- Hide artworks with nudity ----------

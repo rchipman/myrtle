@@ -1253,6 +1253,11 @@ export const Session = z.object({
         ),
       alt: z.string().trim().min(1),
       status: Status,
+      /** Where what matters sits, [x, y] from 0 to 1: the sketch is cropped
+       * to a wide band at the head of the step, kept on this point. */
+      focus: z
+        .tuple([z.number().min(0).max(1), z.number().min(0).max(1)])
+        .optional(),
     })
     .optional(),
   /**

@@ -5,7 +5,7 @@ import { X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode, type Ref } from "react";
 import { cn } from "@/lib/cn";
 import type { Backdrop } from "./art-swap";
-import { useHideNudity } from "@/lib/prefs";
+import { useAiArt, useHideNudity } from "@/lib/prefs";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 
 export type FocusProgress = {
@@ -72,14 +72,22 @@ export function FocusCard({
   children: ReactNode;
 }) {
   const hideNudity = useHideNudity();
+  const ai = useAiArt() !== "off";
   const backdrop =
     typeof picture === "string"
       ? picture
-      : picture && (hideNudity ? picture.swap : picture.src);
+      : picture &&
+        ((ai && picture.ai) ||
+          (hideNudity && picture.swap) ||
+          picture.src);
   // The last two pictures, so the new one fades in over the old.
   const [layers, setLayers] = useState<string[]>(backdrop ? [backdrop] : []);
   if (backdrop && layers.at(-1) !== backdrop)
     setLayers([...layers.slice(-1), backdrop]);
+
+  // Off the top of the scroll: a lead picture that runs under the top
+  // controls (globals.css, "Bleeding lead") gives them their ground back.
+  const [scrolled, setScrolled] = useState(false);
 
   // Empty on arrival, so the bar fills in once the card is up.
   const [arrived, setArrived] = useState(false);
@@ -216,9 +224,10 @@ export function FocusCard({
       )}
       <section
         aria-label={label}
-        className="flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(88dvh,50rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised"
+        data-scrolled={scrolled || undefined}
+        className="focus-card relative flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(88dvh,50rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised"
       >
-        <header className="shrink-0 px-4 pt-2 pb-2">
+        <header className="focus-card-head shrink-0 px-4 pt-2 pb-2">
           <div className="flex items-center gap-2">
             <Link
               href={leave.href}
@@ -291,6 +300,7 @@ export function FocusCard({
 
         <div
           ref={scroller}
+          onScroll={(e) => setScrolled(e.currentTarget.scrollTop > 8)}
           className="min-h-0 flex-1 overflow-y-auto overscroll-contain [container:idea-card/size]"
         >
           {children}

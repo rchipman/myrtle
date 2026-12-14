@@ -81,7 +81,9 @@ export function swapPart(img: { nudity?: true; swap?: SwapFields }): {
  * A picture faint behind a focus card (focus-card.tsx): a src, or an
  * artwork with nudity and its swap's src, picked by the reader's setting.
  */
-export type Backdrop = string | { src: string; swap: string };
+/** A backdrop: a picture, or one with its nudity swap and/or the AI sketch
+ * shown in its place while AI art is on (a step's sketch; Rob, 2026-12-13). */
+export type Backdrop = string | { src: string; swap?: string; ai?: string };
 
 export function backdropOf(
   img: { src: string; swap?: { src: string } } | undefined,

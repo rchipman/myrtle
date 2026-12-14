@@ -183,6 +183,26 @@ items:
     asked: 2026-12-13
     quote: "Graphs on there, each piece should have a real tooltip portaged and edge aware instead of just a browser tooltip"
     detail: 7f40f003. ChartTips on the book, Bible and tone graphs; specimen on /tfl/design-system.
+  - id: path-board-scene
+    title: Path board, a painted scene along the foot under each stop, with weather
+    state: todo
+    stream: paths
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-13
+    detail: >-
+      As on Read and Watch: the stop's place scene (public/art/atlas/band-*.webp, chosen by sceneKind from the stop's main place and era) faint along the bottom of /path and /paths/<id>, fading from stop to stop as the reader moves along the road. Weather from the same CSS overlays (storm, underwater, waves, crowd), set per stop by what happens there (the sea crossing waves, Jonah storm and deep, Pentecost crowd), with nothing playing. Same switches as Read: art off hides the painting, the weather switch turns weather off.
+  - id: path-sketch-gaps
+    title: Sketches for the 22 path steps that have none yet
+    state: todo
+    stream: art
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-13
+    detail: >-
+      111 of 133 steps have a sketch at the head of their first card (not the background; that is the era scene or the idea paintings). Missing, the Exodus 4, Whole Story 10, Women of the Bible 4, Jesus in the OT 3, Christmas 1. About 6 can reuse a sketch another path already has (burning bush, Word became flesh, Rome at last, let it be, Immanuel and Bethlehem, road to Emmaus); the rest need new Flash sketches by Batch (spend asked first).
   - id: place-matcher-false-hits
     title: The place counter mistakes names for places (Mary Magdalene, Roman, Jesus of Nazareth)
     state: todo
