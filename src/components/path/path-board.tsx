@@ -6,6 +6,7 @@
  * nothing read is locked away. The Whole Story's is /path; every other
  * path's is /paths/<id>.
  */
+import { PathPassportButton } from "./path-passport-button";
 import { AntiqueChart } from "@/components/myrtle/antique-chart";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { chartFor } from "@/lib/chart/chart";
@@ -29,6 +30,8 @@ export function PathBoard({ path }: { path: VisiblePath }) {
         leaveHref={main ? "/" : "/paths"}
         leaveLabel={main ? "Leave the Path: back home" : "Back to every path"}
         wide
+        // the path's tiny passport, where a step keeps it (Rob, 2026-12-13)
+        corner={<PathPassportButton />}
       >
         <div className="flex items-center gap-3">
           <div className="flex min-w-0 items-baseline gap-3">

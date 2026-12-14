@@ -14,6 +14,7 @@ export function FocusBar({
   children,
   wide = false,
   measure = false,
+  corner,
 }: {
   leaveHref: string;
   /** Read out for the X, e.g. "Leave the session: back to The Whole Story". */
@@ -24,6 +25,9 @@ export function FocusBar({
   /** Match the reader's line length (Reading Settings), so the X and the
    * badge line up with the text's edges (Rob, 2026-12-07). */
   measure?: boolean;
+  /** Beside the My Journey menu, as on a step (FocusCard's corner): a path's
+   * tiny passport. */
+  corner?: ReactNode;
 }) {
   // the measure is counted in the reading font at the reading size, as the
   // text's own column is; the bar's contents set their own type
@@ -45,6 +49,7 @@ export function FocusBar({
           <X aria-hidden className="size-5" />
         </Link>
         <div className="min-w-0 flex-1">{children}</div>
+        {corner}
         <FocusJourneyBadge />
       </div>
     </div>
