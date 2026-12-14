@@ -120,6 +120,9 @@ const TAG_TIP = {
   judgment: "God carries out a warning",
   kept: "A law of Moses kept",
   broken: "A law of Moses broken",
+  foreshadow: "Read as a picture of Jesus",
+  same: "The same event, told twice",
+  reversal: "The later passage turns the earlier around",
 } as const;
 
 /** A tag beside the strength: Prophecy, Promise or Law. */
@@ -192,6 +195,9 @@ type LinkTags = {
   prophecy: boolean;
   promise?: EchoTags["promise"][string];
   law?: EchoTags["law"][string];
+  foreshadow: boolean;
+  same: boolean;
+  reversal: boolean;
 };
 
 function Passage({
@@ -217,6 +223,11 @@ function Passage({
           <TagBadge label="Promise" tip={TAG_TIP[tags.promise]} />
         )}
         {tags.law && <TagBadge label="Law" tip={TAG_TIP[tags.law]} />}
+        {tags.foreshadow && (
+          <TagBadge label="Foreshadowing" tip={TAG_TIP.foreshadow} />
+        )}
+        {tags.same && <TagBadge label="Same story" tip={TAG_TIP.same} />}
+        {tags.reversal && <TagBadge label="Reversal" tip={TAG_TIP.reversal} />}
         <StoryTag idea={idea} size={24} />
       </div>
       <Verses label={p.label} verses={p.verses} />
@@ -390,6 +401,9 @@ export default async function EchoesPage({
           prophecy: !!tagged?.prophecy.has(key),
           promise: tagged?.promise[key],
           law: tagged?.law[key],
+          foreshadow: !!tagged?.foreshadow.has(key),
+          same: !!tagged?.same.has(key),
+          reversal: !!tagged?.reversal.has(key),
         };
         return { ...l, strength: rated[key], tags };
       })
@@ -684,7 +698,10 @@ export default async function EchoesPage({
         links, bare, for you to judge. Prophecy marks a passage the New
         Testament, or long Christian reading, takes as pointing to Jesus;
         Promise, God keeping His word, for good or ill; Law, a law of Moses kept
-        or broken. {speechLegend()}
+        or broken; Foreshadowing, something the New Testament or long Christian
+        reading takes as a picture of Jesus; Same story, one event told twice;
+        Reversal, a later passage turning an earlier one around.{" "}
+        {speechLegend()}
       </p>
     </div>
   );

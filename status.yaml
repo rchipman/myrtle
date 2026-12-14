@@ -191,6 +191,18 @@ items:
     quote: "Can you do a prophecy tag as well for prophecy's related to Jesus"
     detail: >-
       A tag beside the strength, not a fifth strength: content/echo-notes files get a "prophecy" list of link keys. Tagged when one side is Old Testament, the other New Testament about Jesus, and either the New Testament presents the passage as fulfilled in or pointing to Him (Matt 1:23 > Isa 7:14, Heb 1:5 > Ps 2:7) or Christian reading has long taken it so and the other side tells of Him (Isa 53 > the passion). Not tagged when the Old Testament is only quoted for teaching (Deut 8:3 in the temptation). Badge reads "Prophecy", titled "Read as a prophecy of Jesus", so it names the reading without arguing it. New batches tag as they go (brief.md); a backfill pass covers the ~960 shown Old–New links already written. A Prophecy filter may follow.
+  - id: echo-type-story-reversal-tags
+    title: Tag echo links that foreshadow Jesus, tell the same story twice, or turn an earlier passage around
+    stream: content
+    size: m
+    owner: claude
+    state: doing
+    asked: 2026-12-13
+    quote: "Foreshadowing, same story, and reversal seem like great tags to add"
+    detail: >-
+      Three more badges beside Prophecy, Promise and Law, read from each pair's
+      foreshadow, same and reversal lists. New batches tag as they go; a
+      backfill pass covers the pages written before.
   - id: echo-promise-law-tags
     title: Tag echo links where God keeps a promise or carries out a warning, and where a law of Moses is kept or broken
     stream: content

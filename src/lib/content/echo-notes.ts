@@ -50,12 +50,17 @@ export function echoStrengths(
  * passage was written first: an Old Testament passage read as a prophecy of
  * Jesus ("prophecy", a list of keys); God keeping a promise or carrying out a
  * warning ("promise": key > blessing | judgment); a law of Moses kept or
- * broken ("law": key > kept | broken).
+ * broken ("law": key > kept | broken); a picture of Jesus ("foreshadow"); the
+ * same event told twice ("same"); a later passage turning an earlier one
+ * around ("reversal").
  */
 export type EchoTags = {
   prophecy: Set<string>;
   promise: Record<string, "blessing" | "judgment">;
   law: Record<string, "kept" | "broken">;
+  foreshadow: Set<string>;
+  same: Set<string>;
+  reversal: Set<string>;
 };
 
 export function echoTags(book: string, other: string): EchoTags {
@@ -69,12 +74,18 @@ export function echoTags(book: string, other: string): EchoTags {
         prophecy: string[];
         promise: EchoTags["promise"];
         law: EchoTags["law"];
+        foreshadow: string[];
+        same: string[];
+        reversal: string[];
       }>)
     : {};
   return {
     prophecy: new Set(doc.prophecy ?? []),
     promise: doc.promise ?? {},
     law: doc.law ?? {},
+    foreshadow: new Set(doc.foreshadow ?? []),
+    same: new Set(doc.same ?? []),
+    reversal: new Set(doc.reversal ?? []),
   };
 }
 
