@@ -234,6 +234,14 @@ export function PathJourney({
   // is out of sight, so it slides in as well as out.
   const [sideKept, setSideKept] = useState(shown.side);
   if (shown.side && shown.side !== sideKept) setSideKept(shown.side);
+  // A side stop opens once the stop it branches from is stamped (Rob,
+  // 2026-12-13: "agreed"), never required to walk on.
+  const sideFrom = shown.side ? shown : undefined;
+  const [sideFromKept, setSideFromKept] = useState(sideFrom);
+  if (sideFrom && sideFrom !== sideFromKept) setSideFromKept(sideFrom);
+  const sideOpen = sideFromKept
+    ? !!states[stops.indexOf(sideFromKept)]?.mastered
+    : false;
 
   // Geometry, in stage pixels.
   const H = Math.max(400, height);
@@ -481,7 +489,12 @@ export function PathJourney({
                   : "translate 220ms cubic-bezier(.55,0,.85,.35)",
             }}
           >
-            <SideLinks side={sideKept} done={sideDone} />
+            <SideLinks
+              side={sideKept}
+              done={sideDone}
+              open={sideOpen}
+              from={sideFromKept?.title ?? ""}
+            />
           </div>
         )}
       </div>
@@ -621,7 +634,7 @@ function StopToken({
 }
 
 /** The side stop strip's height at the top of the map, kept clear. */
-const SIDE_STRIP = 72;
+const SIDE_STRIP = 88;
 
 /** Where cloud item k of n sits: around the medallion, clear of the caption below. */
 function placement(
@@ -893,15 +906,40 @@ function StopScene({
   );
 }
 
+/** A link when the side stop is open, else the same pill, not a link. */
+function SideWay({
+  href,
+  className,
+  children,
+}: {
+  href?: string;
+  className: string;
+  children: React.ReactNode;
+}) {
+  return href ? (
+    <Link href={href} className={className}>
+      {children}
+    </Link>
+  ) : (
+    <div className={className}>{children}</div>
+  );
+}
+
 /** Above the stop: a way off the road to each side stop after it, as a
  * medallion on an ink pill with an arrow, so it is hard to miss (Rob,
  * 2026-12-13). */
 function SideLinks({
   side,
   done,
+  open,
+  from,
 }: {
   side: SideStopCard[];
   done: Set<string>;
+  /** Whether the stop it branches from is stamped. */
+  open: boolean;
+  /** That stop's title, for the lock line. */
+  from: string;
 }) {
   return (
     <ul aria-label="Side stops" className="flex flex-wrap justify-center gap-2">
@@ -909,9 +947,14 @@ function SideLinks({
         const got = done.has(x.id);
         return (
           <li key={x.id}>
-            <Link
-              href={`/path/${x.id}`}
-              className="group flex items-center gap-2.5 rounded-full bg-ink py-1 pr-3.5 pl-1 text-on-ink shadow-raised transition-colors hover:bg-ink/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+            <SideWay
+              href={open ? `/path/${x.id}` : undefined}
+              className={cn(
+                "group flex items-center gap-2.5 rounded-full py-1 pr-3.5 pl-1 shadow-raised",
+                open
+                  ? "bg-ink text-on-ink transition-colors hover:bg-ink/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                  : "border border-dashed border-rule-strong bg-surface-raised/90 text-ink-muted",
+              )}
             >
               <span className="relative grid size-11 shrink-0 place-items-center overflow-hidden rounded-full border-2 border-surface-raised bg-surface ring-1 ring-rule-strong">
                 {x.image ? (
@@ -935,19 +978,38 @@ function SideLinks({
                 )}
               </span>
               <span className="flex flex-col text-left leading-tight">
-                <span className="type-kicker text-on-ink/70">
+                <span
+                  className={cn(
+                    "type-kicker",
+                    open ? "text-on-ink/70" : "text-ink-muted",
+                  )}
+                >
                   Side path · {x.minutes} min
                 </span>
-                <span className="font-read text-base font-medium">
+                <span
+                  className={cn(
+                    "font-read text-base font-medium",
+                    !open && "text-ink",
+                  )}
+                >
                   {x.title}
                 </span>
+                {!open && (
+                  <span className="font-ui text-xs">
+                    Finish “{from}” and stamp it to open this side path
+                  </span>
+                )}
               </span>
-              <ArrowRight
-                aria-hidden
-                className="size-4 shrink-0 transition-transform group-hover:translate-x-0.5"
-              />
+              {open ? (
+                <ArrowRight
+                  aria-hidden
+                  className="size-4 shrink-0 transition-transform group-hover:translate-x-0.5"
+                />
+              ) : (
+                <Lock aria-hidden className="size-4 shrink-0" />
+              )}
               {got && <span className="sr-only">, done</span>}
-            </Link>
+            </SideWay>
           </li>
         );
       })}
