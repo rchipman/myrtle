@@ -1,5 +1,5 @@
 {
-  "$comment": "The TFL kit's checks (scripts/tfl-kit, from ~/Projects/tfl/studio/kit) as Myrtle runs them, read by the studio hub (~/Projects/tfl/studio/hub, products.json kit). item = the status.yaml item; log = one JSON line a run.",
+  "$comment": "The TFL kit's checks (scripts/tfl-kit, from ~/Projects/tfl/studio/kit) as Myrtle runs them, read by the studio hub (~/Projects/tfl/studio/hub, products.json kit). item = the status.yaml item; log = one JSON line a run. by = who decides: script (a program decides, the same code gets the same verdict, and its line can't be argued with) or agent (Claude judges against a written rubric). when = commit for the pre-commit hook; otherwise run by hand or by build:main.",
   "checks": [
     {
       "id": "speed",
@@ -7,7 +7,8 @@
       "item": "tfl-kit-speed",
       "command": "npm run check:speed",
       "log": "docs/plans/speed-log.jsonl",
-      "does": "Opens one unopened page of each kind on a fresh production server; fails when one is 1.5x slower than its baseline, and refuses a run that came from a cache. Line: 200 and an answer within 1.8 s (web.dev TTFB)."
+      "does": "Opens one unopened page of each kind on a fresh production server; fails when one is 1.5x slower than its baseline, and refuses a run that came from a cache. Line: 200 and an answer within 1.8 s (web.dev TTFB).",
+      "by": "script"
     },
     {
       "id": "wcag",
@@ -15,7 +16,8 @@
       "item": "tfl-kit-wcag",
       "command": "npm run check:pages",
       "log": "docs/plans/pages-log.jsonl",
-      "does": "Runs axe on every page kind in light and dark. Line: no WCAG 2.2 A or AA violation, whatever the baseline says."
+      "does": "Runs axe on every page kind in light and dark. Line: no WCAG 2.2 A or AA violation, whatever the baseline says.",
+      "by": "script"
     },
     {
       "id": "security",
@@ -23,7 +25,8 @@
       "item": "tfl-kit-security",
       "command": "npm run check:pages",
       "log": "docs/plans/pages-log.jsonl",
-      "does": "In the same pass. Lines: the OWASP Secure Headers on every page kind, no content-security-policy report, no script error, 200 on every kind."
+      "does": "In the same pass. Lines: the OWASP Secure Headers on every page kind, no content-security-policy report, no script error, 200 on every kind.",
+      "by": "script"
     },
     {
       "id": "seo",
@@ -31,7 +34,8 @@
       "item": "tfl-kit-seo",
       "does": "In the same pass, each page kind: a unique title, a description of 50 to 160 characters, a canonical URL, a share card, lang and one h1; the sitemap lists every indexable page and nothing noindex or under /tfl; robots.txt points at it. Lines: robots.txt does not block the site, no noindex or private page in the sitemap, lang and a title on every page.",
       "command": "npm run check:pages",
-      "log": "docs/plans/pages-log.jsonl"
+      "log": "docs/plans/pages-log.jsonl",
+      "by": "script"
     },
     {
       "id": "privacy",
@@ -39,7 +43,8 @@
       "item": "tfl-kit-privacy",
       "does": "Lists every host a page talks to and every cookie it sets, in the same pass; fails on a host not on the allow list in pages.json. Lines: no cookie (ePrivacy) and no known tracker host.",
       "command": "npm run check:pages",
-      "log": "docs/plans/pages-log.jsonl"
+      "log": "docs/plans/pages-log.jsonl",
+      "by": "script"
     },
     {
       "id": "deps",
@@ -47,7 +52,8 @@
       "item": "tfl-kit-deps",
       "does": "Known holes, licences of every shipped package, packages a major behind (reported only). Lines: no high or critical hole (CVSS 7+), no strong copyleft or source-available licence.",
       "command": "npm run check:deps",
-      "log": "docs/plans/deps-log.jsonl"
+      "log": "docs/plans/deps-log.jsonl",
+      "by": "script"
     },
     {
       "id": "tests",
@@ -55,13 +61,39 @@
       "item": "tfl-kit-tests",
       "does": "Runs every vitest test with line coverage over the app's source and counts the pyramid (unit, integration, end-to-end); coverage against Google's bands (60, 75, 90%) and the pyramid's shape are reported only. Lines: every test passes, and line coverage never falls below the last release's mark.",
       "command": "npm run check:tests",
-      "log": "docs/plans/tests-log.jsonl"
+      "log": "docs/plans/tests-log.jsonl",
+      "by": "script"
     },
     {
       "id": "db",
       "name": "Database",
       "item": "tfl-kit-db",
-      "does": "Planned with account sync (docs/plans/supabase-check.md): a reader sees only their own rows, Supabase's advisors clean, the app's queries fast against a seeded baseline, the live schema matches the migrations. Attic deferred."
+      "does": "Planned with account sync (docs/plans/supabase-check.md): a reader sees only their own rows, Supabase's advisors clean, the app's queries fast against a seeded baseline, the live schema matches the migrations. Attic deferred.",
+      "by": "script"
+    },
+    {
+      "id": "secrets",
+      "name": "Secrets",
+      "by": "script",
+      "when": "commit",
+      "command": "gitleaks git --staged",
+      "does": "Scans every staged change for keys, tokens and passwords before a commit. Line: no secret in a commit."
+    },
+    {
+      "id": "design",
+      "name": "Design inventory",
+      "by": "script",
+      "when": "commit",
+      "command": "npm run check:design",
+      "does": "Every component in src/components shows on /tfl/design-system (Rob, 2026-12-13). Line: none missing, and the backlog only shrinks."
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "by": "script",
+      "when": "commit",
+      "command": "npm run check:status",
+      "does": "status.yaml parses and follows the TFL format's rules (scripts/tfl-kit/status-lib.mjs), and every mock and idea under /tfl has an open item. Line: no problem."
     }
   ]
 }

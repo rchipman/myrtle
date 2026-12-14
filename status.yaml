@@ -1842,3 +1842,14 @@ items:
     asked: 2026-12-14
     quote: "i like this becuase it keeps work artifacts out of the project repos - for myrtle, being open source, that means our entire work pipline doesnt get exposed... not that i care about that in particular but its messy"
     ask: "The pages moved, but the work data still sits in Myrtle's repo: status.yaml, docs/requests pictures, docs/plans check logs. Move them to ~/Projects/tfl/studio/products/myrtle (the hub would be their only writer, which also fixes two agents editing at once)?"
+  - id: checks-script-or-agent
+    title: Mark each check as decided by a script or judged by an agent, and keep everything that can be a script one
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    quote: "for the checks can you mark what is detereministic (script driven) vs reasoned by an agent ... ideally everything that can be deterministic is"
+    ref: scripts/check/kit.json
+    detail: "Every check in scripts/check/kit.json now says by script or by agent, and the studio hub's checks page shows a badge and the tally. All 11 of Myrtle's checks are scripts. The 3 commit-time checks (secrets, design inventory, status) were added to the list, marked to run at every commit. No check is agent-judged today. The rule is in the hub README and the studio memory."
