@@ -696,7 +696,7 @@ items:
     size: l
     owner: claude
     ref: docs/plans/next-release.md
-    detail: "Steps 1 and 2 of 8 done on dev: unopened pages 3 to 4 times faster. Step 5 done 2026-12-14: server functions no longer carry the whole project (a glossary page's from about 98 MB to 48 MB)."
+    detail: "Done on dev: steps 1, 2 and 5; step 3 first half (first chapter after a start 2.6 to 0.9 s, 2026-12-14); step 7 built (132 book and first-chapter pages ahead). Left: content load at start (step 3), a cache only if still needed (4), the passport code and second translation in the download (6), the Vercel build time (7), a slowness check (8)."
   - id: atlas-pin-sizes
     title: Atlas pin sizes on the book, era and place maps
     state: todo
