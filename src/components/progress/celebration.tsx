@@ -1,5 +1,6 @@
 "use client";
 import Link from "@/components/myrtle/link";
+import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
 import { Award, MonitorSmartphone, UserRound } from "lucide-react";
 import {
@@ -34,8 +35,14 @@ import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { Segmented } from "@/components/myrtle/segmented";
 import { nextMoment, type Moment } from "./moments";
-import { AwardLift, nextLift } from "./award-lifts";
+import { nextLift } from "./lifts";
 import { CloseButton } from "@/components/myrtle/close-button";
+
+/** The big celebrations, loaded only when one is due (most visits have
+ * none), so their code stays off every page. */
+const AwardLift = dynamic(() =>
+  import("./award-lifts").then((m) => m.AwardLift),
+);
 
 /**
  * A short, quiet note when the reader reaches a new station, collects a card,
