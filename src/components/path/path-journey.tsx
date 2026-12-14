@@ -563,13 +563,16 @@ function StopToken({
       <span
         className={cn(
           "absolute inset-0 overflow-hidden rounded-full bg-surface-raised shadow-raised",
-          state.mastered
-            ? "border-gilt"
-            : grown
-              ? "border-surface-raised"
-              : "border-rule-strong",
+          // one ring colour as it grows and shrinks, gold once stamped
+          // (Rob, 2026-12-13: it jumped between gold and cream)
+          state.mastered ? "border-gilt" : "border-surface-raised",
         )}
-        style={{ borderWidth: grown ? 7 : 7 * (size / small) * 0.35 }}
+        style={{
+          borderWidth: grown ? 7 : 7 * (size / small) * 0.35,
+          transition: reduced
+            ? "none"
+            : "border-width 700ms cubic-bezier(.65,0,.35,1)",
+        }}
       >
         {stop.image.src && (
           <ArtSwap img={stop.image}>
@@ -634,7 +637,7 @@ function StopToken({
 }
 
 /** The side stop strip's height at the top of the map, kept clear. */
-const SIDE_STRIP = 88;
+const SIDE_STRIP = 76;
 
 /** Where cloud item k of n sits: around the medallion, clear of the caption below. */
 function placement(
@@ -994,11 +997,6 @@ function SideLinks({
                 >
                   {x.title}
                 </span>
-                {!open && (
-                  <span className="font-ui text-xs">
-                    Finish “{from}” and stamp it to open this side path
-                  </span>
-                )}
               </span>
               {open ? (
                 <ArrowRight
@@ -1006,7 +1004,16 @@ function SideLinks({
                   className="size-4 shrink-0 transition-transform group-hover:translate-x-0.5"
                 />
               ) : (
-                <Lock aria-hidden className="size-4 shrink-0" />
+                // the why on hover, not in the pill (Rob, 2026-12-13)
+                <span
+                  title={`Finish “${from}” and stamp it to open this side path`}
+                  className="grid size-6 shrink-0 cursor-help place-items-center"
+                >
+                  <Lock aria-hidden className="size-4" />
+                  <span className="sr-only">
+                    Locked: finish “{from}” and stamp it to open this side path
+                  </span>
+                </span>
               )}
               {got && <span className="sr-only">, done</span>}
             </SideWay>
