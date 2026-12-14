@@ -478,3 +478,31 @@ export const THEN_NOW_KIND_LABEL: Record<ThenNow["kind"], string> = {
 export function rangeSentence(range: string): string {
   return `Estimates range from ${range}${range.endsWith(".") ? "" : "."}`;
 }
+
+/**
+ * A chip takes the possessive that follows it, so "Noah’s" is underlined
+ * whole and the chip's glyph comes after the "’s", not between (Rob,
+ * 2026-12-13). A bare apostrophe joins only after a name ending in s
+ * ("Moses’"), never as a closing quote after any other name.
+ */
+export function withPossessives(list: readonly Segment[]): Segment[] {
+  const out: Segment[] = [];
+  for (let i = 0; i < list.length; i++) {
+    const s = list[i];
+    const next = list[i + 1];
+    if (typeof s !== "string" && typeof next === "string") {
+      const m =
+        next.match(/^['’]s(?![\p{L}\p{N}])/u) ??
+        (/s$/i.test(s.text) ? next.match(/^['’](?![\p{L}\p{N}])/u) : null);
+      if (m) {
+        out.push({ ...s, text: s.text + m[0] });
+        const rest = next.slice(m[0].length);
+        if (rest) out.push(rest);
+        i++;
+        continue;
+      }
+    }
+    out.push(s);
+  }
+  return out;
+}

@@ -1,6 +1,12 @@
 import type { ReactNode } from "react";
 import { emphasise, markDialogue } from "@/lib/emphasis";
-import { isDate, isMention, mentionKey, type Segment } from "@/lib/then-now";
+import {
+  isDate,
+  isMention,
+  mentionKey,
+  withPossessives,
+  type Segment,
+} from "@/lib/then-now";
 import { DateChip } from "./date-chip";
 import { GlossChip } from "./gloss-chip";
 import { MentionChip, type MentionView } from "./mention-chip";
@@ -29,7 +35,8 @@ export function ProseText({
   /** How a plain run of text shows: a one sheet's turns its `[^id]` citations into footnotes. */
   text?: (t: string, key: number) => ReactNode;
 }) {
-  const list = typeof segments === "string" ? [segments] : segments;
+  const list =
+    typeof segments === "string" ? [segments] : withPossessives(segments);
   const runs = plain
     ? list.map((part) => ({ part, strong: false, dialogue: false }))
     : markDialogue(emphasise(list), (s) => s.text);
