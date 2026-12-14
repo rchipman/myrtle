@@ -10,6 +10,9 @@
  *   decide(file, id, decision, reply, { marks })
  *                                        Rob's answer to a proposal, with
  *                                        notes pinned to spots on its pictures
+ *   reply(file, id, by, text)            one message in an item's thread, from
+ *                                        rob or claude; returns the entry
+ *   waitingOnClaude(status)              items whose thread ends with Rob
  *
  * Writes touch one item's lines and the updated: line only, so the
  * hand-kept file keeps its shape, and a write that breaks a rule is refused.
@@ -23,6 +26,11 @@ export const STATES = ["todo", "doing", "review", "blocked", "done"];
 export const SIZES = { s: 1, m: 2, l: 3 };
 export const DECISIONS = ["approved", "changes", "declined"];
 /** The request loop's rules hold for asks logged from this day on. */
+/** Who writes in a thread, and when (UTC, to the minute). */
+export const WHO = ["rob", "claude"];
+const STAMP = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}Z$/;
+export const stamp = (d = new Date()) => d.toISOString().slice(0, 16) + "Z";
+
 export const LOOP_FROM = "2026-12-14";
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const ID = /^[a-z0-9][a-z0-9-]*$/;
@@ -114,6 +122,20 @@ export function validate(s, { requestsDir } = {}) {
           )
             p.push(
               `${at}: each of ${key} has pic (the before or after), x and y from 0 to 1, and a note`,
+            );
+    }
+    if (i.thread !== undefined) {
+      if (!Array.isArray(i.thread)) p.push(`${at}: thread is a list`);
+      else
+        for (const m of i.thread)
+          if (
+            !m ||
+            !WHO.includes(m.by) ||
+            !STAMP.test(String(m.at ?? "")) ||
+            !String(m.text ?? "").trim()
+          )
+            p.push(
+              `${at}: each thread entry has by (rob or claude), at (YYYY-MM-DDTHH:MMZ) and text`,
             );
     }
     if (i.proposal && i.state !== "done" && !i.waitingOn && !i.decision)
@@ -252,16 +274,8 @@ export function decide(file, id, decision, reply = "", opts = {}) {
   const marks = cleanMarks(opts.marks);
   if (decision === "changes" && !words && !marks.length)
     throw new Error("say what to change, in words or pinned notes");
-  const text = readFileSync(file, "utf8");
-  const b = findBlock(text, id);
-  if (!b) throw new Error(`no item ${id}`);
-  const item = YAML.parse(
-    b.lines
-      .slice(b.start, b.end)
-      .map((l) => l.slice(2))
-      .join("\n"),
-  )[0];
-  if (!item || item.state !== "review" || item.waitingOn !== "rob")
+  const { item, write } = openItem(file, id);
+  if (item.state !== "review" || item.waitingOn !== "rob")
     throw new Error(`${id} is not waiting on Rob`);
   delete item.waitingOn;
   item.decision = decision;
@@ -278,6 +292,55 @@ export function decide(file, id, decision, reply = "", opts = {}) {
     item.state = "todo";
     item.owner = "claude";
   }
-  b.lines.splice(b.start, b.end - b.start, ...toBlock(item));
-  save(file, b.lines.join("\n"), opts);
+  write(item, opts);
 }
+
+/** One item of the file to change, and how to write it back in its place. */
+function openItem(file, id) {
+  const b = findBlock(readFileSync(file, "utf8"), id);
+  if (!b) throw new Error(`no item ${id}`);
+  const item = YAML.parse(
+    b.lines
+      .slice(b.start, b.end)
+      .map((l) => l.slice(2))
+      .join("\n"),
+  )[0];
+  if (!item) throw new Error(`no item ${id}`);
+  return {
+    item,
+    write(next, opts) {
+      b.lines.splice(b.start, b.end - b.start, ...toBlock(next));
+      save(file, b.lines.join("\n"), opts);
+    },
+  };
+}
+
+/**
+ * A message in an item's thread: Rob and Claude talking about it (its pins,
+ * its question, anything) between sessions. The thread waits on whoever did
+ * not write last. Rob answering a question Claude asked (waitingOn: rob)
+ * hands the item back: it stops waiting on him.
+ */
+export function reply(file, id, by, text, opts = {}) {
+  if (!WHO.includes(by)) throw new Error("a reply is from rob or claude");
+  const words = String(text ?? "")
+    .trim()
+    .replace(/[ \t]+/g, " ")
+    .replace(/\n{3,}/g, "\n\n");
+  if (!words) throw new Error("empty reply");
+  if (words.length > 2000)
+    throw new Error("a reply is at most 2000 characters");
+  const { item, write } = openItem(file, id);
+  const entry = { by, at: stamp(), text: words };
+  item.thread = [...(item.thread ?? []), entry];
+  if (by === "rob" && item.waitingOn === "rob" && !item.proposal) {
+    if (item.state === "review") item.state = "todo";
+    delete item.waitingOn;
+  }
+  write(item, opts);
+  return entry;
+}
+
+/** Open or recent items whose thread ends with Rob: Claude owes him an answer. */
+export const waitingOnClaude = (s) =>
+  (s.items ?? []).filter((i) => i.thread?.at(-1)?.by === "rob");
