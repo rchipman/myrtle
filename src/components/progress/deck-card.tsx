@@ -1,5 +1,6 @@
 "use client";
 
+import { TIP_TONES } from "@/components/myrtle/tip";
 import Link from "@/components/myrtle/link";
 import { useEffect, useState, type CSSProperties } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
@@ -136,7 +137,11 @@ export function DeckCard({
           </div>
           <span
             role="tooltip"
-            className="pointer-events-none absolute inset-x-3 bottom-3 rounded-md bg-ink px-3 py-2 text-left font-ui text-xs leading-snug text-on-ink opacity-0 shadow-raised transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100"
+            // the shared tooltip's ink look, set in the card (Rob, 2026-12-13)
+            className={cn(
+              TIP_TONES.ink,
+              "pointer-events-none absolute inset-x-3 bottom-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100",
+            )}
           >
             <span className="block font-reading text-sm">{face.title}</span>
             <span className="mt-0.5 block opacity-80">

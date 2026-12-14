@@ -272,7 +272,7 @@ export function AtlasTimeline({
                   aria-disabled={empty || undefined}
                   tabIndex={on ? 0 : -1}
                   onClick={() => !empty && onEra(s.id)}
-                  title={
+                  data-tip={
                     empty
                       ? "No places from the books so far"
                       : `${s.count} ${s.count === 1 ? "place" : "places"}`

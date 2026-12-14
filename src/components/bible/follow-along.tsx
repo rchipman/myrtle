@@ -117,7 +117,7 @@ export function FollowAlong({
               key={label}
               role="tab"
               type="button"
-              title={title}
+              data-tip={title}
               aria-selected={following === on}
               onClick={() => {
                 setChapter(!on);
@@ -296,7 +296,7 @@ function Following({
         // Mesopotamia › Third Dynasty of Ur"); each name stays whole
         <span
           className="flex min-w-0 flex-wrap type-ui-caption text-ink-muted"
-          title={`${within.join(" › ")}. The last is who ruled there then, roughly.`}
+          data-tip={`${within.join(" › ")}. The last is who ruled there then, roughly.`}
         >
           <span className="sr-only">In </span>
           {within.map((n, i) => (
@@ -632,7 +632,7 @@ function AlsoHere({ god, people }: { god?: boolean; people: FollowName[] }) {
   return (
     <p
       className="follow-in mt-2 type-ui-caption text-ink-muted"
-      title={more > 0 ? names.join(", ") : undefined}
+      data-tip={more > 0 ? names.join(", ") : undefined}
     >
       Also here: <span className="text-ink">{list}</span>
     </p>

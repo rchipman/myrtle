@@ -722,7 +722,7 @@ function StreakBadge({ j }: { j: Journey }) {
               <li
                 key={d}
                 aria-hidden
-                title={d}
+                data-tip={d}
                 className="relative flex flex-col items-center gap-1"
               >
                 {on[i] && i > 0 && on[i - 1] && (

@@ -56,7 +56,7 @@ export function DiveArtFigure({
       <figure className={className}>
         <div
           className={cn(frame, "art-placeholder grid place-items-center")}
-          title={`Picture to come: ${art.brief}`}
+          data-tip={`Picture to come: ${art.brief}`}
         >
           <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
         </div>

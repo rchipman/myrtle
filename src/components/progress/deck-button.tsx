@@ -106,7 +106,7 @@ export function DeckButton({ book }: { book: string }) {
         data-deck-button
         onClick={() => setOpen(true)}
         aria-label={`Open this book's deck of cards: ${got} of ${all} collected`}
-        title={`Your deck: ${got} of ${all}`}
+        data-tip={`Your deck: ${got} of ${all}`}
         className="group relative grid size-11 shrink-0 place-items-center rounded-full hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
         <span

@@ -293,7 +293,7 @@ function Leveller({ clip }: { clip?: BoardClip }) {
           if (Number.isFinite(v)) change(v);
         }}
         aria-label={`Level of ${clip.title} in dB`}
-        title={
+        data-tip={
           moved ? `Was ${toDb(clip.gain)} dB` : "dB against the levelled file"
         }
         className="w-12 [appearance:textfield] bg-transparent py-1 text-center text-ink focus:outline-none [&::-webkit-inner-spin-button]:appearance-none"
@@ -750,7 +750,7 @@ function SceneRows({
                           ? "border-rule-strong font-medium"
                           : "border-rule text-ink-muted",
                       )}
-                      title={
+                      data-tip={
                         sc.hand
                           ? "Picked by hand: worth a look"
                           : "From the place the verses name"

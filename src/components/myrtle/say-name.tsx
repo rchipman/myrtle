@@ -84,7 +84,7 @@ export function SpeakButton({
   return (
     <button
       type="button"
-      title={heard ? `As the narrator says it (${heard.ref})` : undefined}
+      data-tip={heard ? `As the narrator says it (${heard.ref})` : undefined}
       onClick={(e) => {
         e.stopPropagation();
         if (heard) playClip(heard, voice);

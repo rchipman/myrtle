@@ -46,7 +46,7 @@ export function Changed({
   uncommitted: boolean;
 }) {
   return (
-    <span className="text-xs text-ink-muted tabular-nums" title={at}>
+    <span className="text-xs text-ink-muted tabular-nums" data-tip={at}>
       {ago(at)}
       {uncommitted && " · uncommitted"}
     </span>

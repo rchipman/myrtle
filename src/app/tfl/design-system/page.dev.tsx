@@ -20,7 +20,7 @@ import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { Button } from "@/components/myrtle/button";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
-import { Tip, Tips } from "@/components/myrtle/tip";
+import { Tip } from "@/components/myrtle/tip";
 import { cn } from "@/lib/cn";
 import {
   KICKER,
@@ -943,7 +943,7 @@ export default function DesignPage() {
           <Section
             id="tooltips"
             title="Tooltips"
-            note="Myrtle's one tooltip, in place of the browser's title. Tip wraps one thing (focusable for a bare icon); Tips wraps many marks, as in a graph, each with data-tip (and data-tip-note for the quieter second line). The tip is portaled to <body>, sits above (below at the top of the screen) and stays inside the screen at the sides. Hover or focus the lock or a bar."
+            note="Myrtle's one tooltip, in place of the browser's title: TipLayer, mounted once in the root layout, shows it for anything with data-tip (data-tip-note for a quieter second line). Two looks, kept from the tooltips it replaced: panel (default), the light card the graphs used; ink (data-tip-tone=&quot;ink&quot;), the dark label an uncollected card shows. Tip wraps a bare icon. Portaled to <body>, above (below at the top of the screen), inside the screen at the sides. Hover or focus the lock, the ink word or a bar. Entity chips keep their own rich preview card."
             height={140}
           >
             <Both>
@@ -954,10 +954,16 @@ export default function DesignPage() {
               >
                 <Lock aria-hidden className="size-4" />
               </Tip>
-              <Tips
-                as="ol"
-                className="flex h-16 max-w-80 items-end gap-[2px] border-b border-rule"
+              <Tip
+                focusable
+                tone="ink"
+                text="The Letters"
+                note="Not collected yet. Read this key idea and answer its questions to collect the card."
+                className="mb-3 ml-4 font-ui text-sm text-ink"
               >
+                Ink
+              </Tip>
+              <ol className="flex h-16 max-w-80 items-end gap-[2px] border-b border-rule">
                 {[3, 7, 5, 9, 2, 6, 8, 4, 1, 5, 7, 3].map((w, i) => (
                   <li key={i} className="flex h-full min-w-0 flex-1 items-end">
                     <span
@@ -969,7 +975,7 @@ export default function DesignPage() {
                     />
                   </li>
                 ))}
-              </Tips>
+              </ol>
             </Both>
           </Section>
 

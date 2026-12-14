@@ -372,7 +372,7 @@ export function VerseMenu({
                 type="button"
                 aria-pressed={mark?.tone === t}
                 aria-label={`Highlight in ${TONE_NAMES[t].toLowerCase()}`}
-                title={TONE_NAMES[t]}
+                data-tip={TONE_NAMES[t]}
                 onClick={() => keep({ tone: mark?.tone === t ? undefined : t })}
                 className="grid size-8 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus"
               >

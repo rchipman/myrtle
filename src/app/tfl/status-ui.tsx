@@ -93,7 +93,7 @@ export function StateBar({
       {BAR_ORDER.filter((s) => by[s]).map((s) => (
         <span
           key={s}
-          title={`${STATE_LABEL[s]}: ${by[s]} points`}
+          data-tip={`${STATE_LABEL[s]}: ${by[s]} points`}
           className={cn("h-full", STATE_FILL[s])}
           style={{ width: `${(by[s] / total) * 100}%` }}
         />

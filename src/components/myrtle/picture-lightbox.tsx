@@ -49,7 +49,7 @@ export function PictureLightbox({
         tabIndex={tabIndex}
         onClick={() => box.current?.showModal()}
         aria-label={`Expand ${name}`}
-        title="Expand"
+        data-tip="Expand"
         className={cn(
           "absolute top-2 right-2 z-10 grid size-9 place-items-center rounded-full bg-black/45 text-white backdrop-blur-sm transition-colors hover:bg-black/65 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
           className,

@@ -31,7 +31,7 @@ export function CertaintyBadge({
   const Icon = ICONS[level];
   return (
     <span
-      title={meta.description}
+      data-tip={meta.description}
       className={cn(
         "inline-flex items-center gap-1 rounded-full border-ink-muted bg-surface-raised align-middle font-ui font-medium whitespace-nowrap text-ink",
         level === "scripture" ? "border-[3px]" : "border",

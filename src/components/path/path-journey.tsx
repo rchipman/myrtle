@@ -1069,7 +1069,7 @@ function Controls({
         onClick={() => go(i)}
         aria-label={`Stop ${s.n}: ${s.title}${st.mastered ? ", stamped" : ""}`}
         aria-current={i === sel ? "step" : undefined}
-        title={s.title}
+        data-tip={s.title}
         className={cn(
           "relative grid shrink-0 place-items-center rounded-full border transition-all",
           narrow ? "size-6" : "size-7",

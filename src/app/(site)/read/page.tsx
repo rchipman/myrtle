@@ -250,7 +250,7 @@ export default function Page() {
                             {b.name}
                           </Link>
                           {DEBATED.has(bookSlug(b)) && (
-                            <sup title="Date debated">*</sup>
+                            <sup data-tip="Date debated">*</sup>
                           )}
                         </span>
                       );

@@ -4,6 +4,7 @@ import {
   hardNotesBootScript,
   nudityBootScript,
 } from "@/lib/ai-art";
+import { TipLayer } from "@/components/myrtle/tip";
 import { translationBootScript } from "@/lib/translation";
 import type { Metadata, Viewport } from "next";
 import { fontVariables } from "@/lib/fonts";
@@ -66,6 +67,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CameFromRecorder />
         {children}
         <MiniReader />
+        <TipLayer />
         <ListenTour />
         {/* Cookieless page counts, free tier (Rob, 2026-12-10). */}
         <Analytics />

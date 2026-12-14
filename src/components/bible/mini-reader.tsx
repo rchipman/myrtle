@@ -818,7 +818,7 @@ export function MiniReader() {
                   <button
                     type="button"
                     onClick={() => void skipOn()}
-                    title={`Go on to ${chapter.next.label}`}
+                    data-tip={`Go on to ${chapter.next.label}`}
                     className={buttonClass("secondary", "sm")}
                   >
                     Skip to the next chapter
@@ -923,7 +923,7 @@ function MiniButton({
       type="button"
       onClick={onClick}
       aria-label={label}
-      title={label}
+      data-tip={label}
       className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
     >
       {children}
@@ -945,7 +945,7 @@ function CinemaButton({
       type="button"
       onClick={onClick}
       aria-label={label}
-      title={label}
+      data-tip={label}
       className="grid size-9 shrink-0 place-items-center rounded-full text-white/60 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-white"
     >
       {children}

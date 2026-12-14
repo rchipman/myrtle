@@ -151,7 +151,7 @@ function Passage({ quote }: { quote: QuoteView }) {
         </cite>
         {/* With a switch, the switch names the translation. */}
         {!alt && (
-          <span title={CREDIT[quote.translation]}>{quote.translation}</span>
+          <span data-tip={CREDIT[quote.translation]}>{quote.translation}</span>
         )}
         {current?.note && (
           <TextNoteMark
@@ -269,7 +269,7 @@ export function ListenButton({
       onClick={() => (playing ? stop() : play())}
       aria-pressed={playing}
       aria-label={`${playing ? "Stop" : "Listen to"} ${label}`}
-      title={`Read by ${listen.narrator}`}
+      data-tip={`Read by ${listen.narrator}`}
       className={cn(
         "inline-flex items-center gap-1 rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
         compact ? "p-[0.3em]" : "px-1.5 py-0.5",

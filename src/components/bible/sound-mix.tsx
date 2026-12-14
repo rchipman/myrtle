@@ -92,7 +92,7 @@ export function SoundMix({
         popoverTarget={id}
         style={{ anchorName: `--${id}` } as React.CSSProperties}
         aria-haspopup="dialog"
-        title="Sound: the narrator, music and the sound of the scene"
+        data-tip="Sound: the narrator, music and the sound of the scene"
         className={cn(
           "grid size-9 shrink-0 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
           on

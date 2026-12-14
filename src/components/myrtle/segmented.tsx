@@ -83,7 +83,7 @@ export function Segmented<T extends string | number>({
           aria-checked={value === o.value}
           tabIndex={value === o.value ? 0 : -1}
           data-value={o.value}
-          title={o.title}
+          data-tip={o.title}
           style={o.style}
           onClick={() => onChange(o.value)}
           className={cn(

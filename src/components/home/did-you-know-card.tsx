@@ -243,7 +243,7 @@ export function DidYouKnowCard({
                   href={pic.sourceUrl}
                   rel="noopener noreferrer"
                   target="_blank"
-                  title={pic.title}
+                  data-tip={pic.title}
                   className="min-w-0 truncate underline decoration-rule underline-offset-2 hover:decoration-ink"
                 >
                   {pic.title}

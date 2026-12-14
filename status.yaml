@@ -184,8 +184,9 @@ items:
     quote: "Graphs on there, each piece should have a real tooltip portaged and edge aware instead of just a browser tooltip"
     detail: 7f40f003. ChartTips on the book, Bible and tone graphs; specimen on /tfl/design-system.
   - id: path-board-scene
-    title: Path board, a painted scene along the foot under each stop, with weather
-    state: doing
+    title: Path board, a painted scene along the foot under each stop
+    state: done
+    done: 2026-12-13
     approved: 2026-12-13
     stream: paths
     milestone: release-2
@@ -194,15 +195,6 @@ items:
     asked: 2026-12-13
     detail: >-
       As on Read and Watch: the stop's place scene (public/art/atlas/band-*.webp, chosen by sceneKind from the stop's main place and era) faint along the bottom of /path and /paths/<id>, fading from stop to stop as the reader moves along the road. Weather from the same CSS overlays (storm, underwater, waves, crowd), set per stop by what happens there (the sea crossing waves, Jonah storm and deep, Pentecost crowd), with nothing playing. Same switches as Read: art off hides the painting, the weather switch turns weather off.
-  - id: path-board-sound
-    title: Path board, a soundscape and music per step that cross-fade as the reader moves, with audio controls
-    state: todo
-    approved: 2026-12-13
-    stream: paths
-    milestone: release-2
-    size: m
-    owner: claude
-    asked: 2026-12-13
   - id: path-board-keys
     title: "Path map: arrow keys turning the passport's pages no longer move the road"
     stream: paths
@@ -253,13 +245,23 @@ items:
     state: done
     done: 2026-12-13
   - id: tooltips-everywhere
-    title: "Swap the browser's own title tooltips (about 34 on icons, buttons and links) for Tip"
+    title: "Swap the browser's own title tooltips (43 on icons, buttons and links) for the shared tooltip"
     stream: design
+    size: m
+    owner: claude
+    state: done
+    done: 2026-12-13
+    asked: 2026-12-13
+    quote: we have tons of tooltips, so we should make a shared tooltip component probably
+    detail: TipLayer in the root layout shows data-tip for anything on any page; two looks kept from before (panel, ink); a lint rule stops new title tooltips. Entity chips keep their rich preview card.
+  - id: key-idea-images-review
+    title: "Review every book's key ideas and make sure each has a picture"
+    stream: art
     size: m
     owner: claude
     state: todo
     asked: 2026-12-13
-    quote: we have tons of tooltips, so we should make a shared tooltip component probably
+    quote: then probably reviewing and making sure the key ideas for each book have images
   - id: path-board-ring-steady
     title: "Path map medallions keep one ring colour as they grow and shrink (cream, gold once stamped); the ring width eases with the size"
     stream: paths
@@ -1256,3 +1258,22 @@ items:
     owner: claude
     done: 2026-12-11
     detail: The /report page gives the address Rob set up on the new domain.
+  - id: path-board-sound
+    title: Path board, a soundscape and music per step that cross-fade as the reader moves, with audio controls
+    state: todo
+    approved: 2026-12-13
+    stream: paths
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-13
+    deferred: "Rob, 2026-12-13: we can defer soundscapes and weather for the paths"
+  - id: path-board-weather
+    title: Path board weather overlays per stop (storm, waves, deep, crowd), from the same CSS as Read
+    state: todo
+    stream: paths
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-13
+    deferred: "Rob, 2026-12-13: we can defer soundscapes and weather for the paths"

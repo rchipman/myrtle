@@ -224,21 +224,21 @@ function GanttRow({
         <span
           className="absolute inset-y-0 z-10 w-0.5 bg-cite/70"
           style={{ left: x(now) }}
-          title={`Today, ${now}`}
+          data-tip={`Today, ${now}`}
         />
         {/* Plan: the thin outlined bar on top. */}
         {r.start && r.planned && r.planned !== r.target && (
           <span
             className="absolute top-2.5 h-2.5 rounded-sm border border-dashed border-ink-muted"
             style={{ left: x(r.start), width: w(r.start, r.planned) }}
-            title={`First plan: ${r.start} to ${r.planned}`}
+            data-tip={`First plan: ${r.start} to ${r.planned}`}
           />
         )}
         {r.start && r.target && (
           <span
             className="absolute top-2.5 h-2.5 rounded-sm border border-ink-muted bg-surface-raised"
             style={{ left: x(r.start), width: w(r.start, r.target) }}
-            title={`Plan: ${r.start} to ${r.target}`}
+            data-tip={`Plan: ${r.start} to ${r.target}`}
           />
         )}
         {/* Reality: the solid bar below, red past the target. */}
@@ -246,14 +246,14 @@ function GanttRow({
           <span
             className="absolute top-7 h-3.5 rounded-sm bg-ink"
             style={{ left: x(r.start), width: w(r.start, late ?? real) }}
-            title={`${r.end ? "Landed" : "So far"}: ${r.start} to ${real}`}
+            data-tip={`${r.end ? "Landed" : "So far"}: ${r.start} to ${real}`}
           />
         )}
         {late && real && (
           <span
             className="absolute top-7 h-3.5 rounded-r-sm bg-cite"
             style={{ left: x(late), width: w(late, real) }}
-            title={`Past the target: ${late} to ${real}`}
+            data-tip={`Past the target: ${late} to ${real}`}
           />
         )}
         {r.forecast && (
@@ -268,7 +268,7 @@ function GanttRow({
               left: x([now, r.start ?? now].sort().at(-1)!),
               width: w([now, r.start ?? now].sort().at(-1)!, r.forecast),
             }}
-            title={`Forecast: lands about ${r.forecast}`}
+            data-tip={`Forecast: lands about ${r.forecast}`}
           />
         )}
         {[...new Set(r.ticks)].map((d) => (
@@ -276,7 +276,7 @@ function GanttRow({
             key={d}
             className="absolute top-[2.6rem] h-1.5 w-0.5 bg-gilt"
             style={{ left: x(d) }}
-            title={`${r.ticks.filter((t) => t === d).length} done on ${d}`}
+            data-tip={`${r.ticks.filter((t) => t === d).length} done on ${d}`}
           />
         ))}
       </div>

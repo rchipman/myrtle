@@ -126,7 +126,7 @@ export default function PathCardMock() {
           </p>
           <ul className="mt-2 flex gap-4 overflow-x-auto pb-1">
             {cards.map((f, i) => (
-              <li key={f.idea} className="shrink-0" title={f.title}>
+              <li key={f.idea} className="shrink-0" data-tip={f.title}>
                 {i === 0 ? (
                   <span className="relative flex aspect-[5/7] w-28 flex-col overflow-hidden rounded-md border border-gilt/70 bg-surface-raised p-1.5 shadow-raised">
                     {f.image && (

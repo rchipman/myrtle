@@ -134,7 +134,7 @@ export function BooksView() {
                 {COLUMNS.map((c, i) => (
                   <th
                     key={c.id}
-                    title={c.hint}
+                    data-tip={c.hint}
                     className={`max-w-24 p-2 text-left align-bottom font-medium ${
                       i === 0 || COLUMNS[i - 1].group !== c.group
                         ? "border-l border-rule"

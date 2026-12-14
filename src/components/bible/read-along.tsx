@@ -1081,7 +1081,7 @@ export function ReadAlong({
                     aria-valuemax={100}
                     aria-valuenow={Math.round(done * 100)}
                     aria-valuetext={`${clock(at)} of ${clock(audio.duration)}`}
-                    title={`${clock(at)} of ${clock(audio.duration)}`}
+                    data-tip={`${clock(at)} of ${clock(audio.duration)}`}
                   >
                     <svg
                       aria-hidden
@@ -1147,7 +1147,7 @@ export function ReadAlong({
                     popoverTarget="read-more"
                     style={{ anchorName: "--read-more" } as CSSProperties}
                     aria-haspopup="dialog"
-                    title="More: the panel, focus, autoplay and speed"
+                    data-tip="More: the panel, focus, autoplay and speed"
                     className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
                   >
                     <Ellipsis aria-hidden className="size-4" />
@@ -1453,7 +1453,7 @@ function Countdown({
         type="button"
         onClick={onPause}
         aria-label={`${label} starts in ${left}. Pause`}
-        title={`Stay here: don't play ${label}`}
+        data-tip={`Stay here: don't play ${label}`}
         className="grid size-full place-items-center rounded-full text-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
       >
         <svg
@@ -1552,7 +1552,7 @@ function IconButton({
     <button
       type="button"
       aria-label={label}
-      title={label}
+      data-tip={label}
       onClick={onClick}
       className={cn(
         "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
@@ -1620,7 +1620,7 @@ function HardHold({
           <button
             type="button"
             onClick={onSkip}
-            title={`Go on to ${next}`}
+            data-tip={`Go on to ${next}`}
             className={buttonClass("secondary", "sm")}
           >
             Skip to the next chapter

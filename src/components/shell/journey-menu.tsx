@@ -260,7 +260,7 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
                   onNavigate();
                 }}
                 aria-label={`Listen to ${r.title}`}
-                title="Listen in the mini player"
+                data-tip="Listen in the mini player"
                 className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
               >
                 <Headphones aria-hidden className="size-4" />

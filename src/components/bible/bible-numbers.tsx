@@ -1,4 +1,3 @@
-import { Tips } from "@/components/myrtle/tip";
 import Link from "@/components/myrtle/link";
 import {
   BarList,
@@ -156,10 +155,7 @@ export function BibleNumbers({
             is {nameOf(s.shortest.osis)} ({n(s.shortest.words)}).
           </span>
         </figcaption>
-        <Tips
-          as="ol"
-          className="mt-(--space-3) flex h-32 items-end gap-[2px] border-b border-rule"
-        >
+        <ol className="mt-(--space-3) flex h-32 items-end gap-[2px] border-b border-rule">
           {s.books.map((b) => {
             const book = byOsis.get(b.osis);
             const style = { height: `${Math.max(2, (b.words / max) * 100)}%` };
@@ -186,7 +182,7 @@ export function BibleNumbers({
               </li>
             );
           })}
-        </Tips>
+        </ol>
         <div className="mt-1 flex font-sans text-xs text-ink-muted">
           <span style={{ width: `${(ot / s.books.length) * 100}%` }}>
             Genesis, the Old Testament
@@ -204,7 +200,7 @@ export function BibleNumbers({
               words.
             </span>
           </figcaption>
-          <Tips className="mt-(--space-3) space-y-1.5">
+          <div className="mt-(--space-3) space-y-1.5">
             {t.voices.map((v) => (
               <div key={v.key} className="flex items-center gap-2.5">
                 <Face face={v} size={28} />
@@ -236,7 +232,7 @@ export function BibleNumbers({
                 </ol>
               </div>
             ))}
-          </Tips>
+          </div>
         </figure>
       )}
 

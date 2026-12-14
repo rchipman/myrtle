@@ -154,7 +154,7 @@ export function PagePicture({
     <figure className={className}>
       <div
         className={cn(frame, "art-placeholder grid place-items-center")}
-        title={`Picture to come: ${slot.brief}`}
+        data-tip={`Picture to come: ${slot.brief}`}
       >
         <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
       </div>
