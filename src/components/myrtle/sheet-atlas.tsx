@@ -10,6 +10,7 @@ import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import {
   addPatterns,
   mapStyle,
+  withoutRelief,
   POWER_TINTS,
   themeIsDark,
   NO_ROUTE,
@@ -174,7 +175,7 @@ export function SheetAtlas({
       if (!alive || !box.current) return;
       m = new ml.Map({
         container: box.current,
-        style: mapStyle(NO_ROUTE, drawn.current),
+        style: withoutRelief(mapStyle(NO_ROUTE, drawn.current)),
         center: [here.lon, here.lat],
         zoom: 8,
         minZoom: 3,
@@ -234,7 +235,7 @@ export function SheetAtlas({
           ?.classList.remove("maplibregl-compact-show"),
       );
       theme = new MutationObserver(() =>
-        m?.setStyle(mapStyle(NO_ROUTE, drawn.current)),
+        m?.setStyle(withoutRelief(mapStyle(NO_ROUTE, drawn.current))),
       );
       theme.observe(document.documentElement, {
         attributes: true,
@@ -259,7 +260,7 @@ export function SheetAtlas({
       if (!alive) return;
       drawn.current = fc;
       setRulers(rulersAt(fc.features as BorderFeature[], [here.lon, here.lat]));
-      map.current?.setStyle(mapStyle(NO_ROUTE, fc));
+      map.current?.setStyle(withoutRelief(mapStyle(NO_ROUTE, fc)));
     };
     if (era && BORDER_YEARS[era] !== undefined)
       loadRealms(era).then(draw, () => draw(NO_ROUTE));
@@ -271,7 +272,13 @@ export function SheetAtlas({
 
   return (
     <div className={cn(PANEL_RAISED, "overflow-hidden")}>
-      <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_16rem]">
+      <div
+        className={cn(
+          "grid grid-cols-1",
+          // the eras' column only when there are eras to hang in it
+          eras.length > 0 && "md:grid-cols-[minmax(0,1fr)_16rem]",
+        )}
+      >
         <div className="relative aspect-[4/3] bg-map-land md:aspect-auto md:min-h-96">
           {/* MapLibre makes its container position: relative, so it fills a box */}
           <div className="absolute inset-0">

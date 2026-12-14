@@ -647,7 +647,7 @@ items:
       Extend scripts/trail-stills.ts (Genesis trail only so far) to the era atlas on era and book
       pages, the book trail map and the glossary sheet atlas, parchment and ink each. Reading mode's
       chapter map in the context panel stays live. Rob (2026-12-13), “You can do static maps on those pages as you do the build out”, so drawn maps (no image files) that open the Atlas there, made as each book is built out. Rob (2026-12-13, night), “Make sure you capture the static map images for the fast pages work”, so the stills are part of fast pages, made in this run.
-      Done 2026-12-13 (night), stills for all 10 era maps with places and the 26 book maps without a walked trail (parchment and ink, public/maps/eras and books, npm run art:atlas-stills), beside the 32 trail stills; each opens the live map full screen, and a page with no still file keeps the live map. Left, the glossary sheet atlas, still live.
+      Done 2026-12-13 (night), stills for all 10 era maps with places and the 26 book maps without a walked trail (parchment and ink, public/maps/eras and books, npm run art:atlas-stills), beside the 32 trail stills; each opens the live map full screen, and a page with no still file keeps the live map. The glossary sheet atlas stays live, by Rob's call (2026-12-14, “Ok, that makes sense”), as it sits below the fold, loads only when scrolled near, and switches eras, so a still saved little; instead it drops the hill shading, which cut a place map's tiles from about 900 KB to about 260 KB, and its eras column now appears only when there are eras (no blank strip).
   - id: design-review-together
     title: Review the design system together and decide how to consolidate
     state: todo

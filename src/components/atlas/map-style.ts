@@ -451,3 +451,18 @@ export function routeOf(
   });
   return { type: "FeatureCollection", features: legs };
 }
+
+/**
+ * The style without hill shading, for small maps low on a page (the glossary's
+ * place maps): the relief tiles are about half of what such a map downloads.
+ * Full-screen maps and the Atlas keep it.
+ */
+export function withoutRelief(style: StyleSpecification): StyleSpecification {
+  const { relief: _relief, ...sources } = style.sources;
+  void _relief;
+  return {
+    ...style,
+    sources,
+    layers: style.layers.filter((l) => l.id !== "relief"),
+  };
+}
