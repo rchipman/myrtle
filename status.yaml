@@ -216,6 +216,16 @@ items:
     quote: "this should be a page, it should be an animation that brings the new card up, shows it, celebrates, and when the user closes it it should drop on to the deck and the deck can slide away - the user should be able to access their deck of cards (use the fan modal from my jouney) from any path stepper page or key idea page, where should we put it?"
     detail: >-
       The checkpoint's "Earn the card" no longer shows the card inline: the card rises, turns face up and is celebrated full screen; closing it drops the card onto its deck, which slides away into a deck button in the top controls beside My Journey. That button opens the book's deck in the My Journey fan modal, on every path step and key idea page.
+  - id: earned-skips-quiz
+    title: A card already earned skips its checkpoint quiz and opens on Go further
+    state: done
+    done: 2026-12-13
+    stream: paths
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-13
+    quote: "if ive already earned the card for a step ... jump to the go further page with a button to retake the review if they want ... it should not make them re-take the test by default"
   - id: checkpoint-becomes-go-further
     title: Once the card is earned, the checkpoint page becomes Go further, one open sheet
     state: done

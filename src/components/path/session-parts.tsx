@@ -34,7 +34,7 @@ import {
 } from "@/lib/progress/hooks";
 import { dueReviewsFor, questionKey } from "@/lib/progress/rules";
 import { recordView, saveReflection } from "@/lib/progress/store";
-import { usePathProgress } from "./path-context";
+import { usePath, usePathProgress } from "./path-context";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -135,6 +135,31 @@ export function IdeaCheckpoint({
   further?: ReactNode;
 }) {
   const [fixed] = useState(items);
+  // A card earned on an earlier visit skips the quiz: the step opens on Go
+  // further, with the quiz a tap away (Rob, 2026-12-13). Decided once, when
+  // the reader's records are in, so earning it here still plays the moment.
+  const path = usePath();
+  const p = usePathProgress();
+  const [returning, setReturning] = useState<boolean | null>(
+    path ? null : false,
+  );
+  if (returning === null && p)
+    setReturning(!!stepOf(p, session)?.collected.includes(idea));
+  if (returning === null) return null;
+  if (returning)
+    return (
+      <CheckpointDone
+        session={session}
+        idea={idea}
+        face={face}
+        right={0}
+        total={fixed.length}
+        restart={() => setReturning(false)}
+        ideaHref={ideaHref}
+        further={further}
+        returning
+      />
+    );
   return (
     <CheckRunner
       items={fixed}
@@ -166,6 +191,7 @@ function CheckpointDone({
   restart,
   ideaHref,
   further,
+  returning = false,
 }: {
   session: string;
   idea: string;
@@ -175,6 +201,8 @@ function CheckpointDone({
   restart: () => void;
   ideaHref: string;
   further?: ReactNode;
+  /** The card was earned on an earlier visit: no score, the quiz on offer. */
+  returning?: boolean;
 }) {
   const p = usePathProgress();
   const s = stepOf(p, session);
@@ -208,7 +236,9 @@ function CheckpointDone({
           {earned ? (
             <p className="font-reading text-lg leading-relaxed">
               {right === total ? `Every one right: ${right} of ${total}. ` : ""}
-              The card is in your deck. Here&rsquo;s where to go further.
+              {returning
+                ? "You earned this card already. Here\u2019s where to go further."
+                : "The card is in your deck. Here\u2019s where to go further."}
             </p>
           ) : (
             <p className="font-reading text-lg leading-relaxed">
@@ -217,6 +247,14 @@ function CheckpointDone({
             </p>
           )}
         </div>
+        {returning && (
+          <div>
+            <button type="button" onClick={restart} className={QUIET}>
+              <RotateCcw aria-hidden className="size-4" />
+              Take the quiz again
+            </button>
+          </div>
+        )}
         {!earned && (
           <div className="flex flex-wrap gap-(--space-2)">
             <button type="button" onClick={restart} className={QUIET}>
