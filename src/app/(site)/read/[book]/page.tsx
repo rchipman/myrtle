@@ -18,7 +18,7 @@ import { BookJump } from "@/components/myrtle/book-jump";
 import { EraAtlas } from "@/components/eras/era-atlas";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { TrailMap } from "@/components/bible/trail-map";
-import { trailStill } from "@/lib/trail-stills";
+import { atlasStill, trailStill } from "@/lib/trail-stills";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { atlasPlaces } from "@/lib/atlas";
 import { BORDER_YEARS } from "@/lib/borders";
@@ -479,6 +479,7 @@ export default async function BookOverviewPage({
                 // no count here: the facts' Places counts the key ideas' places,
                 // the map every place the book names, and two numbers jar
                 note={`The places ${book.title} names; the larger, the more often.`}
+                still={atlasStill("books", book.id)}
               />
             </div>
           )}

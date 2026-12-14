@@ -34,6 +34,7 @@
     "art:world": "tsx scripts/assets/chart-world.ts",
     "art:borders": "tsx scripts/assets/borders.ts",
     "art:trail-stills": "tsx scripts/assets/trail-stills.ts",
+    "art:atlas-stills": "tsx scripts/assets/atlas-stills.ts",
     "speech:extract": "tsx scripts/speech/extract-quotes.ts",
     "speech:kjv": "tsx scripts/speech/carry-to-kjv.ts",
     "audio:name-clips": "tsx scripts/audio/name-clips.ts",

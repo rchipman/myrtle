@@ -4,9 +4,10 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import type { Map as MlMap } from "maplibre-gl";
 import Link from "@/components/myrtle/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useNearView } from "@/lib/use-near-view";
-import { MapPin } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, MapPin, Maximize2, X } from "lucide-react";
 import {
   addPatterns,
   mapStyle,
@@ -19,6 +20,8 @@ import { bordersUrl } from "@/lib/borders";
 import type { EraId } from "@/lib/story";
 import { PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+
+const noSub = () => () => {};
 
 export type EraAtlasPlace = {
   name: string;
@@ -40,6 +43,7 @@ export function EraAtlas({
   year,
   note,
   href,
+  still,
 }: {
   era: EraId;
   places: EraAtlasPlace[];
@@ -49,17 +53,46 @@ export function EraAtlas({
   href?: string;
   /** The year its borders are drawn for, for the corner label. */
   year?: number;
+  /**
+   * The still of this map, made from our own map ahead of time
+   * (scripts/assets/atlas-stills.ts), without "-parchment.webp" /
+   * "-ink.webp". Given, the page shows it and the live map loads only in
+   * full screen (Rob, 2026-12-13).
+   */
+  still?: string;
 }) {
   const router = useRouter();
   const box = useRef<HTMLDivElement>(null);
   const near = useNearView(box);
+  const [full, setFull] = useState(false);
+  // ?atlas-still, used by the stills script, draws the live map in place so
+  // it can be photographed
+  const capture = useSyncExternalStore(
+    noSub,
+    () => location.search.includes("atlas-still"),
+    () => false,
+  );
+  const stilled = !!still && !capture;
+  const live = capture || (stilled ? full : near);
   const [failed, setFailed] = useState(false);
   const [legend, setLegend] = useState<
     { name: string; tone: number; dark: boolean }[]
   >([]);
 
   useEffect(() => {
-    if (!near) return;
+    if (!full) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setFull(false);
+    window.addEventListener("keydown", onKey);
+    const was = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = was;
+    };
+  }, [full]);
+
+  useEffect(() => {
+    if (!live) return;
     let alive = true;
     let m: MlMap | undefined;
     let theme: MutationObserver | undefined;
@@ -144,7 +177,7 @@ export function EraAtlas({
         dragRotate: false,
         pitchWithRotate: false,
         renderWorldCopies: false,
-        cooperativeGestures: true,
+        cooperativeGestures: !full,
       });
       m.touchZoomRotate.disableRotation();
       addPatterns(m);
@@ -211,13 +244,95 @@ export function EraAtlas({
       theme?.disconnect();
       m?.remove();
     };
-    // made once per era
+    // made once per era, and again on opening full screen
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [era, near]);
+  }, [era, live]);
+
+  const footer = (
+    <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-1.5 border-t border-rule px-4 py-2.5 font-sans text-sm">
+      <span className="text-ink-muted">
+        {note ??
+          `${places.length} places this era’s stories name; the larger, the more often.`}
+      </span>
+      <Link
+        href={href ?? `/atlas?era=${era}`}
+        className="inline-flex items-center gap-1 font-medium text-ink link-underline"
+      >
+        <MapPin aria-hidden className="size-3.5" />
+        Open in the Atlas
+      </Link>
+    </div>
+  );
+
+  if (stilled && !full)
+    return (
+      <div className={cn(PANEL_RAISED, "overflow-hidden")}>
+        <button
+          type="button"
+          onClick={() => setFull(true)}
+          aria-label={`Explore the map, ${places.length} places`}
+          className="group relative block aspect-[4/3] w-full bg-map-land focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus sm:aspect-[16/9]"
+        >
+          <Image
+            src={`${still}-parchment.webp`}
+            alt=""
+            fill
+            sizes="(min-width: 1024px) 60rem, 100vw"
+            className="object-cover ink:hidden"
+          />
+          <Image
+            src={`${still}-ink.webp`}
+            alt=""
+            fill
+            sizes="(min-width: 1024px) 60rem, 100vw"
+            className="hidden object-cover ink:block"
+          />
+          <span
+            aria-hidden
+            className="absolute top-2 right-2 grid size-9 place-items-center rounded-full bg-surface-raised/90 text-ink shadow-raised group-hover:bg-surface-raised"
+          >
+            <Maximize2 className="size-4" />
+          </span>
+          <span
+            aria-hidden
+            className="absolute bottom-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-ink px-4 py-2 font-sans text-sm font-medium whitespace-nowrap text-page shadow-raised group-hover:opacity-90"
+          >
+            Explore the map
+            <ArrowRight className="size-4" />
+          </span>
+        </button>
+        {footer}
+      </div>
+    );
 
   return (
-    <div className={cn(PANEL_RAISED, "overflow-hidden")}>
-      <div className="relative aspect-[4/3] bg-map-land sm:aspect-[16/9]">
+    <div
+      {...(full
+        ? { role: "dialog", "aria-modal": true, "aria-label": "The map" }
+        : {})}
+      className={cn(
+        full
+          ? "fixed inset-0 z-[70] flex flex-col bg-surface-raised"
+          : cn(PANEL_RAISED, "overflow-hidden"),
+      )}
+    >
+      <div
+        data-era-atlas
+        className={cn(
+          "relative bg-map-land",
+          full ? "min-h-0 flex-1" : "aspect-[4/3] sm:aspect-[16/9]",
+        )}
+      >
+        {full && (
+          <button
+            type="button"
+            onClick={() => setFull(false)}
+            aria-label="Close the map"
+            className="absolute top-2 right-12 z-20 grid size-9 place-items-center rounded-full bg-surface-raised/90 text-ink shadow-raised hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            <X className="size-4" />
+          </button>
+        )}
         <div className="absolute inset-0">
           <div ref={box} className="size-full" />
         </div>
@@ -254,19 +369,7 @@ export function EraAtlas({
           </p>
         )}
       </div>
-      <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-1.5 border-t border-rule px-4 py-2.5 font-sans text-sm">
-        <span className="text-ink-muted">
-          {note ??
-            `${places.length} places this era’s stories name; the larger, the more often.`}
-        </span>
-        <Link
-          href={href ?? `/atlas?era=${era}`}
-          className="inline-flex items-center gap-1 font-medium text-ink link-underline"
-        >
-          <MapPin aria-hidden className="size-3.5" />
-          Open in the Atlas
-        </Link>
-      </div>
+      {footer}
     </div>
   );
 }

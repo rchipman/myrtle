@@ -630,7 +630,7 @@ items:
       Found while writing trail lines. "Magdalene" counts as Magdala, "Roman" as Rome, and "Jesus of Nazareth" as Nazareth, so trails and mention counts pick them up. The trail files skip those stops for now; fix the counting, then re-key the trail files whose stops move.
   - id: static-map-stills
     title: Embedded maps show a static still until opened full screen
-    state: todo
+    state: doing
     stream: speed
     milestone: release-2
     size: m
@@ -643,6 +643,7 @@ items:
       Extend scripts/trail-stills.ts (Genesis trail only so far) to the era atlas on era and book
       pages, the book trail map and the glossary sheet atlas, parchment and ink each. Reading mode's
       chapter map in the context panel stays live. Rob (2026-12-13), “You can do static maps on those pages as you do the build out”, so drawn maps (no image files) that open the Atlas there, made as each book is built out. Rob (2026-12-13, night), “Make sure you capture the static map images for the fast pages work”, so the stills are part of fast pages, made in this run.
+      Done 2026-12-13 (night), stills for all 10 era maps with places and the 26 book maps without a walked trail (parchment and ink, public/maps/eras and books, npm run art:atlas-stills), beside the 32 trail stills; each opens the live map full screen, and a page with no still file keeps the live map. Left, the glossary sheet atlas, still live.
   - id: design-review-together
     title: Review the design system together and decide how to consolidate
     state: todo
@@ -1440,3 +1441,21 @@ items:
     owner: claude
     asked: 2026-12-13
     deferred: "Rob, 2026-12-13: we can defer soundscapes and weather for the paths"
+  - id: tech-design-docs
+    title: "TFL kit: a docs/tech section in every repo for tech design (data schemas, state management and the like), Myrtle first"
+    state: todo
+    stream: tooling
+    size: m
+    owner: claude
+    asked: 2026-12-13
+    quote: add to the roadmap to add a docs section in the repo that has tech design documentation, such as db schemas and state management and the like. Should be part of the tfl-kit
+    detail: >-
+      Part of the TFL kit (with tfl-kit-port), not a Myrtle-only page. The
+      kit's installer lays down docs/tech/ with a starting set of pages (data
+      and schemas, state and storage, build and checks), and a kit check
+      keeps them current the way check:design keeps /tfl/design-system: a
+      change to a schema or store file without a docs/tech change fails
+      unless the commit says why. Myrtle first: the progress store
+      (localStorage records, latest-wins and gone rules, export and import),
+      the content files and their zod schemas, settings, the Atlas data. Then
+      the five other repos in the kit's worktrees. Not yet in a milestone.
