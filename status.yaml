@@ -1005,6 +1005,21 @@ items:
     milestone: launch
     size: s
     owner: claude
+  - id: account-sync
+    title: Account sync (Supabase), built after MVP and shipped switched off
+    state: todo
+    stream: release
+    milestone: launch
+    size: l
+    owner: claude
+    asked: 2026-12-14
+    quote: im thinking we build the supabase account sync but keep it toggled off after we finish MVP
+    detail:
+      After MVP and the launch items. Sync the existing progress export, merged as import does;
+      email-link sign-in; delete account; a flag hides every entry point while off. Privacy and terms
+      text written alongside, live only with the switch. Supabase free tier while off, Pro when on.
+      Open for Rob, whether notes and reflections are encrypted on the device (a lost passphrase loses
+      them) or not synced at all.
   - id: tier-metals
     title: "Tier metal colours: the award metals disagree between files"
     state: review
