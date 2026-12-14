@@ -100,7 +100,6 @@ export default function Page() {
               will stay that way. If it has helped you read the Bible, a tip
               helps keep it growing.
             </p>
-            <p className="mt-3 font-ui text-xs text-ink-muted">Draft</p>
           </header>
           <section
             aria-label="Leave a tip"
