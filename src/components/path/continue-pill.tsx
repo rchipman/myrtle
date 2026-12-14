@@ -26,6 +26,18 @@ import { clearReturn, returnHref, useReturn } from "@/lib/path-return";
 const HIDDEN_KEY = "myrtle-pill-hidden";
 const HIDDEN_EVENT = "myrtle-pill-hidden-change";
 
+/**
+ * Whether the page has been scrolled. Until it is, the pill rests in its own
+ * gutter at the page's end instead of floating at the foot of the screen, so
+ * on arrival it covers nothing the reader might tap (WCAG 2.2, 2.5.8; Rob,
+ * 2026-12-14). It floats again from the first scroll.
+ */
+function subscribeScroll(onChange: () => void) {
+  window.addEventListener("scroll", onChange, { passive: true });
+  return () => window.removeEventListener("scroll", onChange);
+}
+const getScrolled = () => window.scrollY > 0;
+
 function subscribeHidden(onChange: () => void) {
   window.addEventListener(HIDDEN_EVENT, onChange);
   return () => window.removeEventListener(HIDDEN_EVENT, onChange);
@@ -60,10 +72,20 @@ export function ContinuePill() {
   const path = usePath();
   const along = usePathProgress();
   const hidden = useSyncExternalStore(subscribeHidden, getHidden, () => false);
+  const scrolled = useSyncExternalStore(
+    subscribeScroll,
+    getScrolled,
+    () => false,
+  );
+  const resting = scrolled ? undefined : true;
 
   if (back && pathname !== `/path/${back.session}`)
     return (
-      <nav aria-label="Back to your step on the path" className={PILL}>
+      <nav
+        aria-label="Back to your step on the path"
+        className={PILL}
+        data-resting={resting}
+      >
         <Link href={returnHref(back)} className={LINK}>
           <ArrowLeft aria-hidden className="size-4 shrink-0" />
           <span className="truncate">Return to Step {back.n}</span>
@@ -105,7 +127,7 @@ export function ContinuePill() {
   if (!label || !href) return null;
 
   return (
-    <nav aria-label="Continue" className={PILL}>
+    <nav aria-label="Continue" className={PILL} data-resting={resting}>
       {/* The close sits on the left here, away from the arrow (Rob). */}
       <button
         type="button"

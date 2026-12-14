@@ -114,6 +114,11 @@ type Pinned = AtlasPlaceLite & { at: NonNullable<AtlasPlaceLite["at"]> };
 type Spot = { at: { lat: number; lon: number } };
 /** A pin's dot, by its size (docs/plans/atlas-pins.md): three steps. */
 const DOT = { 1: 12, 2: 16, 3: 20 } as const;
+/**
+ * A pin's least tap area, the WCAG 2.2 target size (2.5.8): the button pads
+ * its dot out to this, so the dot looks the same and stays where it was.
+ */
+const PIN_TAP = 24;
 /** The zoom at which the smallest pins come back. */
 const SMALL_PINS_FROM = 6;
 
@@ -1027,7 +1032,9 @@ export function AtlasMap({
           new ml.Marker({
             element: el,
             anchor: "left",
-            offset: [n * d - d / 2, 0],
+            // the pin's left edge: half its 24 px tap area left of the dot's
+            // centre (the button pads the dot out to 24 px; WCAG 2.5.8)
+            offset: [n * d - PIN_TAP / 2, 0],
           })
             .setLngLat([place.at.lon, place.at.lat])
             .addTo(m),
@@ -1975,7 +1982,7 @@ function Pin({
         tabIndex={gone ? -1 : undefined}
         aria-hidden={gone || undefined}
         className={cn(
-          "atlas-pin group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+          "atlas-pin group flex items-center gap-1.5 rounded-full p-[calc((24px-var(--dot))/2)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
           "transition-opacity duration-500",
           faded && !hovered && !named && !chosen && "opacity-30",
           away && !hovered && "opacity-20",

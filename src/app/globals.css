@@ -1985,6 +1985,11 @@ html[data-atlas-cinema] .cinema-show {
    Continue pill below would show over it: it steps aside (trail-map.tsx). */
 html[data-trail-still] [data-trail-ui],
 html[data-trail-still] .maplibregl-ctrl-attrib,
+/* Until the page is scrolled, the continue pill rests in its gutter and
+   doesn't float over the page (continue-pill.tsx). */
+.continue-dock:has(> [data-resting]) {
+  position: static;
+}
 html[data-trail-full] .continue-dock {
   display: none;
 }

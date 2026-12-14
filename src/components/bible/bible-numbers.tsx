@@ -1,4 +1,3 @@
-import Link from "@/components/myrtle/link";
 import {
   BarList,
   Face,
@@ -12,6 +11,7 @@ import {
 } from "@/components/bible/book-numbers";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ToneNumbers } from "@/components/bible/tone-numbers";
+import { ChartMark } from "@/components/bible/chart-mark";
 import {
   BibleEchoes,
   GodSpeaksTo,
@@ -163,12 +163,12 @@ export function BibleNumbers({
             return (
               <li key={b.osis} className="flex h-full min-w-0 flex-1 items-end">
                 {book ? (
-                  <Link
+                  <ChartMark
                     href={`/read/${book.id}#numbers`}
-                    data-tip={nameOf(b.osis)}
-                    data-tip-note={`${n(b.words)} words`}
-                    aria-label={label}
-                    className="block w-full rounded-t-[3px] bg-ink-muted/45 transition-colors hover:bg-ink focus-visible:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                    tip={nameOf(b.osis)}
+                    note={`${n(b.words)} words`}
+                    label={label}
+                    className="block w-full rounded-t-[3px] bg-ink-muted/45 transition-colors hover:bg-ink"
                     style={style}
                   />
                 ) : (

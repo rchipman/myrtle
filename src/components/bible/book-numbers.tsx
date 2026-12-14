@@ -5,6 +5,7 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { ThemeMedallion } from "@/components/myrtle/theme-medallion";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ToneNumbers } from "./tone-numbers";
+import { ChartMark } from "./chart-mark";
 import {
   BookEchoes,
   GodSpeaksTo,
@@ -252,12 +253,12 @@ export function BookNumbers({
           <ol className="book-bars mt-(--space-3) flex h-28 items-end gap-[2px] border-b border-rule">
             {s.chapters.map((c) => (
               <li key={c.n} className="flex h-full min-w-0 flex-1 items-end">
-                <Link
+                <ChartMark
                   href={bibleHref(osis, c.n)}
-                  data-tip={`Chapter ${c.n}`}
-                  data-tip-note={`${n(c.words)} words`}
-                  aria-label={`Chapter ${c.n}, ${n(c.words)} words`}
-                  className="block w-full rounded-t-[4px] bg-ink-muted/45 transition-colors hover:bg-ink focus-visible:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                  tip={`Chapter ${c.n}`}
+                  note={`${n(c.words)} words`}
+                  label={`Chapter ${c.n}, ${n(c.words)} words`}
+                  className="block w-full rounded-t-[4px] bg-ink-muted/45 transition-colors hover:bg-ink"
                   style={{ height: `${Math.max(2, (c.words / max) * 100)}%` }}
                 />
               </li>
@@ -477,14 +478,12 @@ function ChapterStrip({
       {counts.map((c, i) => {
         const d = ticks ? 5 : 3 + Math.round(Math.sqrt(c / top) * 4);
         return (
-          <Link
+          <ChartMark
             key={i}
             href={bibleHref(osis, i + 1)}
-            aria-label={`Chapter ${i + 1}: ${c}`}
-            data-tip={`Chapter ${i + 1}`}
-            data-tip-note={
-              c === 1 ? "Once" : c ? `${c} times` : "Not in this chapter"
-            }
+            label={`Chapter ${i + 1}: ${c}`}
+            tip={`Chapter ${i + 1}`}
+            note={c === 1 ? "Once" : c ? `${c} times` : "Not in this chapter"}
             className="relative flex h-full min-w-0 flex-1 items-center justify-center rounded-sm hover:bg-rule/30"
           >
             {c > 0 && (
@@ -493,7 +492,7 @@ function ChapterStrip({
                 style={{ width: d, height: d }}
               />
             )}
-          </Link>
+          </ChartMark>
         );
       })}
     </div>

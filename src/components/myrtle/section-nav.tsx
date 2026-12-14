@@ -81,7 +81,8 @@ export function SectionNav({
               href={`#${id}`}
               aria-current={current === id ? "location" : undefined}
               className={cn(
-                "contents-link whitespace-nowrap",
+                // 24 px tall to tap (WCAG 2.5.8), the row's height unchanged
+                "contents-link -my-0.5 inline-block py-0.5 whitespace-nowrap",
                 current === id &&
                   "font-medium decoration-gilt! decoration-2 underline-offset-[0.35em]",
               )}

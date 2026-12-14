@@ -782,19 +782,18 @@ items:
     detail: "Fixed in the kit's scripts, the same in every repo, and listed in each header. Accessibility: every WCAG 2.2 A/AA violation axe finds. Security: the OWASP Secure Headers (nosniff, Referrer-Policy, frame protection, no X-Powered-By), no CSP report, no page error, 200 on each kind. Privacy: no cookie (ePrivacy art. 5(3); there is no consent banner) and no known tracker host. Search: robots.txt does not block the site, no noindex or private page in the sitemap, lang and a title on every page (Google Search Essentials, sitemaps.org). Speed: 200 and an answer within 1.8 s, opened cold (web.dev TTFB). Dependencies: no high or critical hole (CVSS 7+), no strong copyleft or source-available licence on a shipped package. House rules below the lines can still be baselined."
   - id: myrtle-target-size
     title: "Touch targets under 24 px on six page kinds block the release (WCAG 2.2 AA 2.5.8)"
-    state: todo
+    state: done
     stream: tooling
     milestone: release-2
     size: m
-    owner: rob
+    owner: claude
     asked: 2026-12-14
-    waitingOn: rob
-    quote: kits should define lines in the sand for each caegory that cant be reasoned against
-    detail: "check:pages finds 1,508 small targets on book, era, glossary, glossary entry, atlas and narrators (inline links and pins packed close together). They were baselined; under tfl-kit-lines they no longer can be, so build:main fails until they are fixed. Fixing them changes how those pages look."
-    ask: "Shall I fix the touch targets (more space or padding around inline links and pins), and show you before and after on the six page kinds?"
+    done: 2026-12-14
+    quote: yes to all three
+    detail: "check:pages found 1,508 small targets on book, era, glossary, glossary entry, atlas and narrators. Fixed 2026-12-14, check:pages passes: the numbers graphs' bars and dots open their chapter on a click but are no longer links of their own (chart-mark.tsx; the chapter grid and book list are the same links at full size, which 2.5.8 accepts); atlas pins pad their dot out to a 24 px tap area, the dot unchanged; the contents links are 24 px tall; the continue pill rests in its gutter at the page's end until the reader scrolls, then floats, so on arrival it covers nothing. Before and after shown to Rob."
   - id: tfl-kit-tests
     title: "Does the TFL kit want a test check (the test pyramid and a coverage floor)?"
-    state: todo
+    state: doing
     stream: tooling
     milestone: release-2
     size: m
