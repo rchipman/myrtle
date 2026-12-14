@@ -13,7 +13,7 @@ import type { EraId } from "@/lib/story";
 import { BookCover as LeatherBook } from "@/components/progress/journey-row";
 import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
-import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { QuoteBlock, QuoteDivider } from "@/components/myrtle/quote-block";
 import { speechLegend } from "@/components/myrtle/speech-text";
 import { passageQuote } from "@/lib/content/quote-listen";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
@@ -478,14 +478,17 @@ export default async function EchoesPage({
                     <Verses label={r.from.label} verses={[r.from]} />
                   </div>
                   <div
-                    className={`${WASH} space-y-(--space-4) max-md:border-(--wash-b) max-md:bg-[color-mix(in_oklab,var(--wash-b)_10%,transparent)] md:relative md:before:absolute md:before:inset-y-0 md:before:left-[calc(var(--space-6)/-2)] md:before:w-px md:before:bg-rule`}
+                    className={`${WASH} max-md:border-(--wash-b) max-md:bg-[color-mix(in_oklab,var(--wash-b)_10%,transparent)] md:relative md:before:absolute md:before:inset-y-0 md:before:left-[calc(var(--space-6)/-2)] md:before:w-px md:before:bg-rule`}
                   >
-                    {r.links.map((l) => (
-                      <Passage
-                        key={l.label}
-                        p={l}
-                        idea={theirs.get(l.verses[0]?.chapter ?? 0)}
-                      />
+                    {/* distinct passages parted as in a QuoteStack (Rob, 2026-12-13) */}
+                    {r.links.map((l, i) => (
+                      <div key={l.label}>
+                        {i > 0 && <QuoteDivider />}
+                        <Passage
+                          p={l}
+                          idea={theirs.get(l.verses[0]?.chapter ?? 0)}
+                        />
+                      </div>
                     ))}
                   </div>
                 </li>

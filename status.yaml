@@ -312,6 +312,14 @@ items:
     state: done
     done: 2026-12-13
     quote: "when its a passage, it needs verse numbers added ... you can drop the 'words of god are in gold' to the bottom footnote"
+  - id: echoes-passage-divider
+    title: On the echoes page the distinct passages of one echo are parted by the gilt diamond line, as in a quote stack
+    stream: design
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+    quote: "lets keep the inetween diamond line border between distinct verses per echo"
   - id: key-idea-images-review
     title: "Review every book's key ideas and make sure each has a picture"
     stream: art

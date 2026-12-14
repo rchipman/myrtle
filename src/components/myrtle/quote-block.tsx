@@ -117,20 +117,28 @@ export function QuoteStack({
       <VerseRule />
       {quotes.map((q, i) => (
         <div key={q.ref + i}>
-          {i > 0 && (
-            <span
-              aria-hidden
-              className="my-(--space-4) flex items-center gap-2 text-gilt"
-            >
-              <span className="h-px w-6 bg-rule-strong" />
-              <span className="size-1.5 rotate-45 rounded-[1px] bg-gilt" />
-              <span className="h-px w-6 bg-rule-strong" />
-            </span>
-          )}
+          {i > 0 && <QuoteDivider />}
           <Passage quote={q} />
         </div>
       ))}
     </figure>
+  );
+}
+
+/** The short gilt mark between passages read one after another. */
+export function QuoteDivider({ className }: { className?: string }) {
+  return (
+    <span
+      aria-hidden
+      className={cn(
+        "my-(--space-4) flex items-center gap-2 text-gilt",
+        className,
+      )}
+    >
+      <span className="h-px w-6 bg-rule-strong" />
+      <span className="size-1.5 rotate-45 rounded-[1px] bg-gilt" />
+      <span className="h-px w-6 bg-rule-strong" />
+    </span>
   );
 }
 
