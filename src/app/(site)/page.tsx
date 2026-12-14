@@ -15,7 +15,6 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { RuledHeading, SprigDivider } from "@/components/myrtle/ornament";
 import { shelfGroups } from "@/lib/content/shelf";
 import {
-  factView,
   journeyAwards,
   verseViews,
   visibleFacts,
@@ -62,9 +61,8 @@ function VerseLink({ r, children }: { r: string; children: string }) {
 
 export default function Home() {
   // One card at a time: a fact tied to what the reader is in, or a verse.
-  const facts = visibleFacts().map(factView);
-  const verses = verseViews();
-  const card = facts.length > 0 || verses.length > 0;
+  // The card fetches its facts and verses (/api/home-cards) after it loads.
+  const card = visibleFacts().length > 0 || verseViews().length > 0;
   // the path's award, for the home card's last line
   const path = pathIndex();
   const award = path ? pathAward(journeyAwards(), path.id)?.title : undefined;
@@ -113,7 +111,7 @@ export default function Home() {
           )}
         >
           <PathCard painting={pathPlain("whole-story")} award={award} />
-          {card && <DidYouKnowCard facts={facts} verses={verses} />}
+          {card && <DidYouKnowCard />}
         </div>
 
         <section

@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import Link from "@/components/myrtle/link";
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -46,6 +46,33 @@ export type DidYouKnowView = {
   /** The books it is about, as slugs ("ruth"). */
   books: string[];
 };
+
+/** What /api/home-cards serves: the home page's facts and verses. */
+export type HomeCards = { facts: DidYouKnowView[]; verses: VerseView[] };
+
+// Fetched once per tab, the first time a home card mounts.
+let homeLoad: Promise<HomeCards> | undefined;
+function useHomeCards(on: boolean) {
+  const [data, setData] = useState<HomeCards | null>(null);
+  useEffect(() => {
+    if (!on) return;
+    let live = true;
+    homeLoad ??= fetch("/api/home-cards").then((r) => {
+      if (!r.ok) throw new Error(`home cards: ${r.status}`);
+      return r.json() as Promise<HomeCards>;
+    });
+    homeLoad.then(
+      (d) => live && setData(d),
+      () => {
+        homeLoad = undefined;
+      },
+    );
+    return () => {
+      live = false;
+    };
+  }, [on]);
+  return data;
+}
 
 /** A verse for readers who have not started anything yet. */
 export type VerseView = {
@@ -95,22 +122,28 @@ const started = (p: ProgressState) =>
  * the card keeps its space but stays invisible, so nothing flashes.
  */
 export function DidYouKnowCard({
-  facts,
-  verses,
+  facts: given,
+  verses: givenVerses,
   className,
 }: {
-  facts: DidYouKnowView[];
+  /** The facts to show. Left out (the home page), every fact and the
+   * well-known verses are fetched from /api/home-cards after it loads. */
+  facts?: DidYouKnowView[];
   /** Well-known verses to mix in. Left out (an idea page), only facts. */
   verses?: VerseView[];
   className?: string;
 }) {
+  const loaded = useHomeCards(!given);
+  const facts = given ?? loaded?.facts ?? [];
+  const verses = given ? givenVerses : loaded?.verses;
   const progress = useProgress();
   const [step, setStep] = useState(0);
   // Where the facts start: a new place each visit, so the card is not the
   // same every time (Rob, 2026-12-10). Only used once progress is known,
   // after hydration, so server and client never disagree.
   const seed = useSyncExternalStore(noop, clientSeed, () => 0);
-  const pending = progress === null;
+  // Until progress (and, on the home page, the facts) are known.
+  const pending = progress === null || (!given && !loaded);
   // A turn of a list: the same order, started at a different place each visit.
   const rotate = <T,>(list: T[]) =>
     list.map((_, i) => list[(i + seed) % list.length]);
