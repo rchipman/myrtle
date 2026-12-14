@@ -161,6 +161,36 @@ items:
     detail: >-
       Rob did not pick a scope, so I went with the one I recommended: the five most-agreed links in each book's top eight pairs, 2,183 notes over 523 pairs, all marked draft. Links that share only a word say so in the note. Rarer pairs and links have no note yet; add more if readers want them.
 
+  - id: echo-notes-every-link
+    title: A how-they-connect line for every echo link, 24,598 in all (2,198 written; 22,400 to go)
+    stream: content
+    size: l
+    owner: claude
+    state: doing
+    asked: 2026-12-13
+    quote: "For tonight start the work to write the lead in to the connections, how many are there in total?"
+    detail: >-
+      47 batches of about 450, two Opus writers at a time, all marked draft. First the 11,289 missing links on the 524 pages that already have some notes (batches 1–23), then the 11,111 on the other 1,857 pages, most links first.
+  - id: echo-link-strength
+    title: Rate every echo link's strength (quote, direct, theme, word) as its note is written, so links that only share a word can be set apart
+    stream: content
+    size: m
+    owner: claude
+    state: doing
+    asked: 2026-12-13
+    quote: "Have the writers also maybe rate how strong the connection is? Sharing a word isn't a connection in my mind but I don't know how the data looks"
+    detail: >-
+      OpenBible votes can't tell them apart: every link has 10 or more (median 17). Ratings go in a "strength" map beside "notes" in content/echo-notes. The 2,198 notes already written need a rating-only pass. Rob decided (2026-12-13): show only meaningful calls between books, "direct references, allusions, metaphors, reimagined parables - not that they both talk about the same town". Weighty shared phrases count too ("Shared phrases like 'son of man' are true echoes as well"): a title or set phrase taken up across books is "direct". So is a phrase naming a concept or quality of God in its own words ("That's a concept or quality of God"), e.g. “slow to anger”, “the LORD is my rock”; the same idea in different words stays "theme". So only "quote" and "direct" links are shown; "theme" and "word" are hidden, keep only their rating, and get no reader note. Page work once ratings land: hide them on the echoes page, and count only shown links in the echo counts, panels and pair picker (a pair left with none drops out).
+  - id: key-idea-images-review
+    title: "Review every book's key ideas and make sure each has a picture"
+    stream: art
+    size: m
+    owner: claude
+    state: todo
+    asked: 2026-12-13
+    quote: then probably reviewing and making sure the key ideas for each book have images
+    detail: Survey 2026-12-13, of 748 key ideas, 202 have no picture of their own in content/art/ideas.json (some still show a portrait); most in Luke and Matthew (21 each), Romans and John (16), Isaiah (13), Ezekiel (11), Jeremiah (10). Fill from Commons art first, Flash sketches only after asking.
+    next: "After the echo notes, then back to the MVP list (Rob, 2026-12-13: \"If you finish that, start on adding image to the key ideas deck, then back to the mvp list I guess\")"
   - id: chapter-strip-dots
     title: By the numbers chapter strips redrawn as dots on a hairline
     state: done
@@ -335,14 +365,6 @@ items:
     owner: rob
     state: todo
     quote: "Not sure if the reader will want to see both and compare"
-  - id: key-idea-images-review
-    title: "Review every book's key ideas and make sure each has a picture"
-    stream: art
-    size: m
-    owner: claude
-    state: todo
-    asked: 2026-12-13
-    quote: then probably reviewing and making sure the key ideas for each book have images
   - id: path-board-ring-steady
     title: "Path map medallions keep one ring colour as they grow and shrink (cream, gold once stamped); the ring width eases with the size"
     stream: paths
