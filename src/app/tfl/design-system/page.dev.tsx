@@ -1503,11 +1503,36 @@ export default function DesignPage() {
             <Both>
               <p className="mb-3 font-reading text-lg">Where was Ruth from?</p>
               <div className="max-w-md space-y-2">
-                <QuizChoice letter="A" label="Bethlehem" state="idle" />
-                <QuizChoice letter="B" label="Moab" state="selected" />
-                <QuizChoice letter="C" label="Egypt" state="incorrect" />
-                <QuizChoice letter="D" label="Moab" state="revealed" />
-                <QuizChoice letter="E" label="Moab" state="correct" />
+                <QuizChoice
+                  letter="A"
+                  label="Bethlehem"
+                  state="idle"
+                  lively={false}
+                />
+                <QuizChoice
+                  letter="B"
+                  label="Moab"
+                  state="selected"
+                  lively={false}
+                />
+                <QuizChoice
+                  letter="C"
+                  label="Egypt"
+                  state="incorrect"
+                  lively={false}
+                />
+                <QuizChoice
+                  letter="D"
+                  label="Moab"
+                  state="revealed"
+                  lively={false}
+                />
+                <QuizChoice
+                  letter="E"
+                  label="Moab"
+                  state="correct"
+                  lively={false}
+                />
               </div>
             </Both>
           </Section>

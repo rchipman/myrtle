@@ -13,12 +13,13 @@ export function QuizChoice({
   label,
   state,
   letter,
-  lively = false,
+  lively = true,
 }: {
   label: string;
   state: ChoiceState;
   letter: string;
-  /** A small, quick motion as the answer is marked (the tests). */
+  /** A small, quick motion as the answer is marked: on for every multiple-choice
+   * question (Rob, 2026-12-13); off only for static specimens. */
   lively?: boolean;
 }) {
   const icon = {

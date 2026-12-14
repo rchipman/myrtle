@@ -148,7 +148,6 @@ export function BookTest({
         <QuestionCard
           key={phase.index}
           className="mt-2"
-          lively
           keys
           quiz={item.quiz}
           question={item.q}

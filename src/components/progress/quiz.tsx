@@ -47,7 +47,7 @@ export function QuestionCard({
   onAnswer,
   keys = false,
   bare = false,
-  lively = false,
+  lively = true,
   className,
 }: {
   quiz: Pick<QuizView, "id" | "book" | "idea" | "dive" | "session">;
@@ -61,7 +61,8 @@ export function QuestionCard({
   /** No frame of its own, the question in the reading face: for a question
    * that already sits on a card (a Path session). */
   bare?: boolean;
-  /** A small, quick motion as the answer is marked (the tests). */
+  /** A small, quick motion as the answer is marked (on by default, Rob,
+   * 2026-12-13: every multiple-choice question). */
   lively?: boolean;
   className?: string;
 }) {
