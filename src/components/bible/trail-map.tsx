@@ -608,7 +608,7 @@ export function TrailMap({
           <button
             type="button"
             onClick={open}
-            aria-label={`Walk the trail on the map, ${stops.length} stops`}
+            aria-label={`Walk the trail, ${stops.length} stops, on the map`}
             className="group relative block aspect-[16/9] w-full bg-map-land focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
           >
             {still && (

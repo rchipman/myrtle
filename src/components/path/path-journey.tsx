@@ -453,8 +453,11 @@ export function PathJourney({
           }}
           aria-live="polite"
         >
-          {/* On paper, so it reads over the painted scene. */}
+          {/* On paper, so it reads over the painted scene. The paper is
+              light in both themes, so its words take the parchment colours
+              (in the ink theme they were near-white on paper). */}
           <div
+            data-theme="parchment"
             className="mx-auto w-fit rounded-md border border-rule bg-(--paper) px-5 pt-2.5 pb-2 shadow-raised"
             style={{ "--paper": PAPER } as React.CSSProperties}
           >

@@ -698,6 +698,84 @@ items:
     asked: 2026-12-14
     quote: can the results of fast pages be added to the tfl-kit?
     detail: "Guide (kit templates): how to profile a production build, keep shared lists once per content load, keep per-request work in React cache, and keep file reads from tracing the whole project. Check: step 8 of the speed plan, built in Myrtle as a script that takes the app's own page list, then moved into the kit. Myrtle's code fixes themselves stay in Myrtle."
+  - id: tfl-kit-wcag
+    title: "The TFL kit gets an accessibility check (WCAG 2.2 AA), built and passed in Myrtle first"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    quote: lets also check and add tfl-kit-wcag, and tfl-kit-security, starting with myrtle
+    detail: "Myrtle first: an automated WCAG 2.2 AA scan of a sample of every page kind (axe in the browser, light and dark), fix what it finds, then a check that fails on new problems. Then into the kit at ~/Projects/tfl/studio/kit with the app's own page list. Automated scans catch about a third of WCAG; keyboard and screen-reader passes stay manual."
+  - id: tfl-kit-security
+    title: "The TFL kit gets a security check, built and passed in Myrtle first"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    quote: lets also check and add tfl-kit-wcag, and tfl-kit-security, starting with myrtle
+    detail: "Myrtle first: dependency advisories (npm audit), response headers (CSP, HSTS, frame, referrer, content type), no secrets in the client bundle or repo (gitleaks already runs in pre-commit), API routes checked for input limits, then a check that fails on new problems. Then into the kit with the app's own settings."
+  - id: tfl-kit-seo
+    title: "The TFL kit gets a search check (SEO), built and passed in Myrtle first"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    quote: maybe tfl-kit-seo as well?
+    detail: "Myrtle first: every page kind has a unique title and description, a canonical URL, Open Graph and share image, one h1, lang, and structured data where it fits; sitemap.xml and robots.txt cover every public page and leave out /tfl; no broken internal links (check:links exists). Added to the same browser pass as the WCAG and security checks (npm run check:pages), then into the kit."
+  - id: tfl-kit-db
+    title: "The TFL kit gets a database check (slow queries, missing indexes), built in Attic first"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    waitingOn: rob
+    quote: do we need a tfl-kit-db-performance?
+    ask: "Myrtle has no database (accounts stay off), so this cannot be proven here. Build it in Attic first (Supabase - query timings, missing indexes, row-level security on every table via the Supabase advisors), then loam's SQLite index if it is ever slow. Start it in Attic?"
+    detail: "Same shape as check:speed: a baseline per query kind, fail when one gets much slower. Supabase's own performance and security advisors cover indexes and RLS; the kit only needs to run them and keep a baseline."
+  - id: tfl-kit-privacy
+    title: "The TFL kit checks that pages call no one they should not (no trackers, no surprise hosts, no cookies)"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    waitingOn: rob
+    quote: or other kit items you recommend?
+    ask: "Recommended: the browser pass records every host a page talks to and every cookie it sets, and fails on anything not on the allow list. Myrtle is free and tracks no one; this keeps that true as it grows. Add it?"
+    detail: "Small: check:pages already opens every page kind; it would also list network hosts and cookies against an allow list (the same hosts as the CSP). Goes into the kit with the WCAG, security and SEO checks."
+  - id: tfl-kit-deps
+    title: "The TFL kit checks dependencies (known holes, licences, stale majors) before each release"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    waitingOn: rob
+    quote: or other kit items you recommend?
+    ask: "Recommended: npm audit (0 today), a licence list that fails on anything copyleft or unknown, and a note of dependencies a major version behind. Run in build:main beside check:speed. Add it?"
+    detail: "Part of security in spirit; kept apart so each product's release script can run it without a browser."
+  - id: myrtle-api
+    title: "Does Myrtle want a public API or MCP server? (an idea to weigh, not a plan)"
+    state: todo
+    stream: tooling
+    milestone: launch
+    size: m
+    owner: rob
+    asked: 2026-12-14
+    waitingOn: rob
+    quote: do you think myrtle would benefit from an MCP or API? im not sure what people would use it for....
+    ask: "My view: not before release. If ever, a small read-only MCP (passage + context, glossary, places, people, timelines) so a reader asking an AI about a passage gets Myrtle's context, credited and linked. Revisit when readers or other builders ask for it?"
+    detail: "Myrtle's data is mostly public text (BSB, KJV) plus our own context layer. An MCP would let AI assistants quote that layer with a link back; an API would serve church and app builders. Both cost upkeep and a stable data shape; nothing needs it yet."
   - id: kjv-on-demand
     title: "Chapter pages stop carrying the hidden KJV; it loads when a reader picks it"
     state: todo

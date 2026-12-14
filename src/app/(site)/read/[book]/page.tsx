@@ -603,12 +603,14 @@ function AboutBook({
                 key={c.label}
                 className="border-t border-gilt/50 pt-(--space-3)"
               >
-                {c.art?.image && (
-                  <div className="float-right mb-2 ml-(--space-4) w-24 sm:w-28">
-                    <FactPicture slot={c.art} />
-                  </div>
-                )}
+                {/* The picture floats from inside the term: a dl group
+                    holds only dt and dd. */}
                 <dt>
+                  {c.art?.image && (
+                    <div className="float-right mb-2 ml-(--space-4) w-24 sm:w-28">
+                      <FactPicture slot={c.art} />
+                    </div>
+                  )}
                   <Label c={c} />
                 </dt>
                 <dd className="mt-(--space-2) font-read text-read-0 leading-read text-pretty text-ink">

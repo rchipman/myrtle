@@ -1,6 +1,28 @@
 import type { NextConfig } from "next";
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 
+/**
+ * What a page may load. Scripts and styles allow inline because Next.js
+ * writes its start-up data inline and nonces would make every page dynamic;
+ * the policy still stops outside scripts, plugins, framing and form posts.
+ * Map tiles come from OpenFreeMap and the elevation tiles from AWS.
+ */
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob:",
+  "font-src 'self' data:",
+  // Narration: Bob Souer's BSB from openbible.com, the KJV from archive.org.
+  "media-src 'self' blob: https://openbible.com https://archive.org https://*.archive.org",
+  "connect-src 'self' https://tiles.openfreemap.org https://elevation-tiles-prod.s3.amazonaws.com",
+  "worker-src 'self' blob:",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'self'",
+].join("; ");
+
 const config = (phase: string): NextConfig => ({
   // /tfl/* (status, design system, mocks, ideas) is for the team, never the
   // live site (Rob, 2026-12-13): its pages are named page.dev.tsx and
@@ -45,7 +67,10 @@ const config = (phase: string): NextConfig => ({
     ];
   },
   // Standard safety headers on every response (2026-12-10). HSTS comes
-  // from Vercel already; a full Content Security Policy can come later.
+  // from Vercel already. The Content Security Policy (2026-12-14) reports
+  // only until a browser pass of every page kind shows nothing it would
+  // block (npm run check:pages); then it is enforced.
+  poweredByHeader: false,
   headers() {
     return [
       {
@@ -54,6 +79,15 @@ const config = (phase: string): NextConfig => ({
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          {
+            key: "Permissions-Policy",
+            value:
+              "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+          },
+          // Not in dev: React's dev build needs eval.
+          ...(phase === PHASE_DEVELOPMENT_SERVER
+            ? []
+            : [{ key: "Content-Security-Policy-Report-Only", value: CSP }]),
         ],
       },
     ];

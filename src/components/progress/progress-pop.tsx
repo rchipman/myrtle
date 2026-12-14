@@ -59,7 +59,6 @@ export function Poppable({
         type="button"
         aria-expanded={open}
         aria-controls={open ? id : undefined}
-        aria-label={`${info.title}: progress`}
         onClick={(e) => {
           const el = e.currentTarget;
           setAnchor((a) => (a ? null : el));
@@ -72,6 +71,8 @@ export function Poppable({
         )}
       >
         {children}
+        {/* Named by what it shows (WCAG 2.5.3, label in name), then this. */}
+        <span className="sr-only">, progress</span>
       </button>
       {anchor && (
         <PopCard id={id} info={info} anchor={anchor} onClose={close} />

@@ -25,7 +25,7 @@ export function SiteHeader() {
         <Link
           href="/"
           prefetch="auto"
-          aria-label="Myrtle — home"
+          aria-label="Myrtle: Explore God’s Word in context. Home"
           className="rounded-md"
         >
           {/* On phones the mark alone, which leaves room for My Journey. */}

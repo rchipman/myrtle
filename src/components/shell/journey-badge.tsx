@@ -158,7 +158,7 @@ export function JourneyBadge({
           <span aria-hidden className="flex flex-col items-start leading-none">
             <span className="max-w-32 truncate type-ui-label">
               {name ?? s.traveler}
-            </span>
+            </span>{" "}
             <span className="mt-0.5 font-ui text-[0.6875rem] text-ink-muted tabular-nums">
               {name ? `${s.traveler} · ` : ""}Level {s.order}
             </span>

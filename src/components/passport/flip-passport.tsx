@@ -474,9 +474,9 @@ export function Cover({
                 className={split[1].length > 6 ? "block text-[0.8em]" : "block"}
               >
                 {split[1]}
-              </span>
+              </span>{" "}
               {/* "in the" small between rules (Rob, 2026-12-12) */}
-              <Small>{split[2]}</Small>
+              <Small>{split[2]}</Small>{" "}
               <span
                 className={split[3].length > 6 ? "block text-[0.8em]" : "block"}
               >
@@ -485,8 +485,7 @@ export function Cover({
             </>
           ) : lead ? (
             <>
-              <Small>{lead[1]}</Small>
-              {lead[2]}
+              <Small>{lead[1]}</Small> {lead[2]}
             </>
           ) : (
             title

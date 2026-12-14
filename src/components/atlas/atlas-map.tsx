@@ -1047,6 +1047,15 @@ export function AtlasMap({
         }),
       );
       for (const { place, el } of made) pinEls.current.set(place.id, el);
+      // MapLibre makes each marker's box a focusable "Map marker"; the pin
+      // inside is the real button, so keyboard users would stop twice and
+      // hear a control nested in a control (WCAG 4.1.2).
+      for (const mk of markers) {
+        const box = mk.getElement();
+        box.removeAttribute("tabindex");
+        box.removeAttribute("role");
+        box.removeAttribute("aria-label");
+      }
       m.on("move", () => labelsRef.current());
       const small = () => setSmallOn(m.getZoom() >= SMALL_PINS_FROM);
       m.on("zoom", small);

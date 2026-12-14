@@ -229,7 +229,7 @@ export function Letterhead({ className }: { className?: string }) {
     <span className={cn("inline-flex flex-col leading-none", className)}>
       <span className="font-reading text-[1.35rem] font-medium tracking-[0.24em] uppercase">
         Myrtle
-      </span>
+      </span>{" "}
       <span className="mt-[0.45em] font-reading text-[0.62rem] tracking-[0.22em] text-ink-muted uppercase">
         Explore God’s Word in context
       </span>

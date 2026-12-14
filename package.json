@@ -44,7 +44,8 @@
     "art:card-glass": "tsx --conditions=react-server scripts/art/card-back-glass.ts",
     "test:e2e": "playwright test",
     "test:e2e:live": "BASE_URL=https://myrtlebible.org playwright test",
-    "check:speed": "node scripts/check/speed.mjs"
+    "check:speed": "node scripts/check/speed.mjs",
+    "check:pages": "node scripts/check/pages.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
