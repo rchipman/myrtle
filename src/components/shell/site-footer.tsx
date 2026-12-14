@@ -3,15 +3,25 @@ import { MyrtleMarkSmall } from "@/components/myrtle/brand";
 import { cn } from "@/lib/cn";
 import { CONTAINER } from "@/lib/ui";
 
-const LINKS = [
-  { href: "/glossary", label: "Glossary" },
+/**
+ * Two rows (Rob, 2026-12-14: "some are more important than others, two
+ * rows?"). The first row is what a reader may want from Myrtle as a whole:
+ * keeping it free, telling us something is wrong, how it is made and where
+ * it is going. The second is reference and the legal pages, quieter, with the
+ * licence line.
+ */
+const MAIN = [
+  { href: "/support", label: "Keep Myrtle free" },
+  { href: "/report", label: "Report a problem" },
+  { href: "/about/how-we-built-this", label: "How we built this" },
   { href: "/sources", label: "Our sources" },
+  { href: "/roadmap", label: "Roadmap" },
+];
+
+const MORE = [
+  { href: "/glossary", label: "Glossary" },
   { href: "/sounds", label: "Sounds and music" },
   { href: "/generated-art", label: "Generated art" },
-  { href: "/about/how-we-built-this", label: "How we built this" },
-  { href: "/roadmap", label: "Roadmap" },
-  { href: "/report", label: "Report a problem" },
-  { href: "/support", label: "Keep Myrtle free" },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms" },
 ];
@@ -19,15 +29,36 @@ const LINKS = [
 export function SiteFooter() {
   return (
     <footer className="mt-(--space-7) border-t border-rule lg:mt-(--space-8)">
-      <div
-        className={cn(
-          CONTAINER,
-          "flex flex-wrap items-center justify-between gap-6 py-8 type-ui-caption text-ink-muted",
-        )}
-      >
-        <div className="flex items-center gap-3">
+      <div className={cn(CONTAINER, "space-y-5 py-8")}>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <MyrtleMarkSmall size={24} />
-          <span>
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 font-ui text-sm text-ink">
+            {MAIN.map((l) => (
+              <li key={l.href}>
+                <Link
+                  href={l.href}
+                  className="underline-offset-4 hover:underline"
+                >
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-3 type-ui-caption text-ink-muted">
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {MORE.map((l) => (
+              <li key={l.href}>
+                <Link
+                  href={l.href}
+                  className="underline-offset-4 hover:text-ink hover:underline"
+                >
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p>
             Myrtle, free for everyone. Code MIT; original writing{" "}
             <a
               className="underline underline-offset-2 hover:text-ink"
@@ -37,20 +68,8 @@ export function SiteFooter() {
               CC BY 4.0
             </a>
             . Scripture: Berean Standard Bible (public domain).
-          </span>
+          </p>
         </div>
-        <ul className="flex flex-wrap gap-x-5 gap-y-2">
-          {LINKS.map((l) => (
-            <li key={l.href}>
-              <Link
-                href={l.href}
-                className="underline-offset-4 hover:text-ink hover:underline"
-              >
-                {l.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
       </div>
     </footer>
   );
