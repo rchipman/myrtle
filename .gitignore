@@ -22,3 +22,6 @@ scratchpad-cards/
 
 # Python caches
 __pycache__/
+
+# Checked content for the production server (npm run content:snapshot)
+/.snapshot/

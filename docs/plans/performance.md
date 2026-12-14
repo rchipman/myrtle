@@ -130,6 +130,18 @@ off here as they ship.
           server code. A combined, already-checked content file written
           at build would cut the first part. `npm run validate` already
           checks every file before a commit.
+      - 2026-12-14, second half: the content is now read and checked once,
+        before the build (`npm run content:snapshot`, the prebuild step,
+        which stops the build on any content error), and written to
+        .snapshot/content.json (10.9 MB, ignored by git, shipped with every
+        server function). A production server reads that one file, about 25
+        ms, instead of every file in content/ with its checks, about 0.3 s;
+        dev and tests still load live, and a server without the file falls
+        back to loading live. Checked: the content comes back from the file
+        deep-equal to a live load. Result, first chapter after a server
+        start, chapters nobody had opened, five each: 0.57 to 0.73 s (was
+        0.82 to 0.91). To check on Vercel: the build log should show
+        "content snapshot" before the Next build.
 - [ ] **4. Cache what doesn't change.** Content changes only when we deploy,
       so mark the content loaders with `"use cache"` and a long cache life
       (Next's Cache Components), and keep each page's static shell as large

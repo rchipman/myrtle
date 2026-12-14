@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npm run -s content:snapshot",
+    "content:snapshot": "tsx scripts/content/snapshot.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",

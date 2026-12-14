@@ -585,6 +585,20 @@ function fillPlaceholders(content: Content, faces: Map<string, string>) {
   }
 }
 
+/**
+ * The checked content as one file, written before each production build by
+ * `npm run content:snapshot` (the prebuild step). A server start reads this
+ * in about 25 ms instead of reading and checking every file in content/
+ * (about 0.3 s). The build's own pages read it too, so a build and its
+ * server always agree. Only production uses it; dev and tests load live.
+ */
+export const CONTENT_SNAPSHOT = join(process.cwd(), ".snapshot/content.json");
+
+export function readContentSnapshot(): Content | undefined {
+  if (!existsSync(CONTENT_SNAPSHOT)) return;
+  return JSON.parse(readFileSync(CONTENT_SNAPSHOT, "utf8")) as Content;
+}
+
 export function loadContentOrThrow(root?: string): Content {
   const { content, issues } = loadContent(root);
   const errors = issues.filter((i) => i.level === "error");

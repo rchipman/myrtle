@@ -688,6 +688,16 @@ items:
     detail:
       Kit at ~/Projects/tfl/studio/kit; worktrees at ~/Dev/wt/<repo>-tfl-kit (woodshed,
       tinyforestlabs.com, decider, project-codex, attic), uncommitted on tfl-kit.
+  - id: tfl-kit-speed
+    title: "The TFL kit gets what fast pages learned: a speed guide and a check that fails when a page gets slower"
+    state: todo
+    stream: tooling
+    milestone: release-2
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    quote: can the results of fast pages be added to the tfl-kit?
+    detail: "Guide (kit templates): how to profile a production build, keep shared lists once per content load, keep per-request work in React cache, and keep file reads from tracing the whole project. Check: step 8 of the speed plan, built in Myrtle as a script that takes the app's own page list, then moved into the kit. Myrtle's code fixes themselves stay in Myrtle."
   - id: fast-pages
     title: "Fast pages: every page made in under 2 s, popular pages made ahead of time (steps 3 to 8)"
     state: doing
@@ -696,7 +706,7 @@ items:
     size: l
     owner: claude
     ref: docs/plans/next-release.md
-    detail: "Done on dev: steps 1, 2 and 5; step 3 first half (first chapter after a start 2.6 to 0.9 s, 2026-12-14); step 7 built (132 book and first-chapter pages ahead). Left: content load at start (step 3), a cache only if still needed (4), the passport code and second translation in the download (6), the Vercel build time (7), a slowness check (8)."
+    detail: "Done on dev: steps 1, 2 and 5; step 3 (first chapter after a start 2.6 to 0.65 s, 2026-12-14); step 7 built (132 book and first-chapter pages ahead). Left: a cache only if still needed (4), the passport code and second translation in the download (6), the Vercel build time (7), a slowness check (8)."
   - id: atlas-pin-sizes
     title: Atlas pin sizes on the book, era and place maps
     state: todo

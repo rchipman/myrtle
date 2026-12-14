@@ -28,7 +28,7 @@ import { siteTarget } from "./targets";
 import { quoteAlternate, quoteSegments } from "@/lib/bible/text-core";
 import { textNoteFor } from "@/lib/bible/text-notes";
 import { describeModern, entryCertainty, type Mention } from "@/lib/then-now";
-import { isVisible, loadContentOrThrow } from "./load";
+import { isVisible, loadContentOrThrow, readContentSnapshot } from "./load";
 import { arcsWithIdeas, canonicalOrder, ideasInReadingOrder } from "./read";
 import type { QuizView } from "@/components/progress/quiz";
 import { visibleSessions } from "@/lib/progress/path";
@@ -58,7 +58,9 @@ let loaded: ReturnType<typeof withClips> | undefined;
 const DEV_KEEP_MS = 5000;
 export const getContent = cache(() => {
   if (process.env.NODE_ENV === "production")
-    return (loaded ??= withClips(loadContentOrThrow()));
+    return (loaded ??= withClips(
+      readContentSnapshot() ?? loadContentOrThrow(),
+    ));
   if (!loaded) {
     loaded = withClips(loadContentOrThrow());
     // a timer, not Date.now(), which Cache Components flags in a prerender
