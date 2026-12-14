@@ -56,10 +56,7 @@ export default function Page() {
         <p className="max-w-prose font-ui text-sm text-ink-muted">
           Either way, it helps to say which page, quote the words, and name a
           source if you have one. See{" "}
-          <Link
-            href="/how-we-built-this"
-            className="text-ink link-underline"
-          >
+          <Link href="/how-we-built-this" className="text-ink link-underline">
             how we built this site
           </Link>
           .
