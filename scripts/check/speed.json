@@ -1,0 +1,16 @@
+{
+  "port": 3107,
+  "limitMs": 2000,
+  "slowerBy": 1.5,
+  "graceMs": 250,
+  "first": "/bible/isa/40",
+  "kinds": {
+    "chapter": ["/bible/rom/9", "/bible/ps/23"],
+    "key idea": [
+      "/read/romans/adam-and-christ",
+      "/read/genesis/abraham-believed"
+    ],
+    "glossary": ["/glossary/person-gaius-3john-1-1", "/glossary/person-aaron"],
+    "reference": ["/reference/abyss", "/reference/abba"]
+  }
+}

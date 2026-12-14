@@ -698,6 +698,17 @@ items:
     asked: 2026-12-14
     quote: can the results of fast pages be added to the tfl-kit?
     detail: "Guide (kit templates): how to profile a production build, keep shared lists once per content load, keep per-request work in React cache, and keep file reads from tracing the whole project. Check: step 8 of the speed plan, built in Myrtle as a script that takes the app's own page list, then moved into the kit. Myrtle's code fixes themselves stay in Myrtle."
+  - id: kjv-on-demand
+    title: "Chapter pages stop carrying the hidden KJV; it loads when a reader picks it"
+    state: todo
+    stream: speed
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    waitingOn: rob
+    ask: "Every chapter sends the KJV hidden so the BSB/KJV switch is instant (11 to 32 KB compressed a chapter). OK to load it only for readers who pick KJV, fetched as the page opens once they have, so the switch waits a moment the first time?"
+    detail: "Speed plan step 6 (docs/plans/performance.md). BSB readers save the bytes on every chapter; a KJV reader's choice is remembered and the KJV is fetched as the chapter opens, so only the very first switch waits."
   - id: fast-pages
     title: "Fast pages: every page made in under 2 s, popular pages made ahead of time (steps 3 to 8)"
     state: doing
@@ -706,7 +717,7 @@ items:
     size: l
     owner: claude
     ref: docs/plans/next-release.md
-    detail: "Done on dev: steps 1, 2 and 5; step 3 (first chapter after a start 2.6 to 0.65 s, 2026-12-14); step 7 built (132 book and first-chapter pages ahead). Left: a cache only if still needed (4), the second translation and the JavaScript size in the download (6; passport code off chapter and book pages), the Vercel build time (7), a slowness check (8)."
+    detail: "Done on dev: steps 1, 2 and 5; step 3 (first chapter after a start 2.6 to 0.65 s, 2026-12-14); step 7 built (132 book and first-chapter pages ahead). Left: a cache only if still needed (4), the second translation and the JavaScript size in the download (6; passport code off chapter and book pages), the Vercel build time (7). Step 8 done 2026-12-14: npm run check:speed runs in build:main."
   - id: atlas-pin-sizes
     title: Atlas pin sizes on the book, era and place maps
     state: todo

@@ -270,3 +270,18 @@ off here as they ship.
 - Moving to Vercel Pro. Done 2026-12-10, with a $40 spend alert. It raises
   the limits but doesn't make pages faster, and on Pro slow pages and long
   builds cost money instead of hitting a wall, so this plan still matters.
+
+## Step 8 done, 2026-12-14: keep it fast
+
+`npm run check:speed` (scripts/check/speed.mjs) starts the production server
+after a build and opens one page nobody has opened for each kind: the first
+chapter after a start, a chapter, a key idea, a glossary entry, a reference
+entry (pages in scripts/check/speed.json). It fails when a kind takes more
+than half again its baseline (and at least 250 ms more), or over 2 s, and
+refuses a run where a page came from the cache, since that says nothing.
+Every good run, with the build time, goes into docs/plans/speed-log.jsonl.
+`build:main` runs it after the release build. First baseline on this
+machine: first chapter after start 768 ms, chapter 312, key idea 124,
+glossary 569, reference 412. Accept a change on purpose with
+`npm run check:speed -- --update`. Plain Node with no project imports, so
+the TFL kit can carry it (status tfl-kit-speed).
