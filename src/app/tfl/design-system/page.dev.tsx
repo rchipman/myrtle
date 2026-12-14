@@ -1036,7 +1036,7 @@ export default function DesignPage() {
           <Section
             id="side-sketch"
             title="Side sketch"
-            note="SideSketch: a quiet footer page beside a tall sketch (848 by 1264). The page keeps the left column, so its first action stays high; the sketch sits on the right on wide screens, stays in view as the page scrolls, and is hidden on phones. Keep Myrtle free, How we built this, Our sources, Roadmap and Report a problem use it. Not on busy pages such as Generated art."
+            note="SideSketch: a quiet footer page beside a tall sketch (848 by 1264). The page keeps the left column, so its first action stays high; the sketch sits on the right on wide screens and is hidden on phones. Keep Myrtle free, How we built this, Our sources, Roadmap and Report a problem use it. Not on busy pages such as Generated art."
             height={360}
           >
             <SideSketch src="/art/covers/sketch/hill-town.webp" alt="">
