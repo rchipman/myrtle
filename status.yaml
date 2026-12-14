@@ -216,6 +216,17 @@ items:
     quote: "this should be a page, it should be an animation that brings the new card up, shows it, celebrates, and when the user closes it it should drop on to the deck and the deck can slide away - the user should be able to access their deck of cards (use the fan modal from my jouney) from any path stepper page or key idea page, where should we put it?"
     detail: >-
       The checkpoint's "Earn the card" no longer shows the card inline: the card rises, turns face up and is celebrated full screen; closing it drops the card onto its deck, which slides away into a deck button in the top controls beside My Journey. That button opens the book's deck in the My Journey fan modal, on every path step and key idea page.
+  - id: idea-art-gaps
+    title: Every key idea gets its own pictures. 234 of 748 ideas have none (Genesis first-promise among them), 381 have one. Source openly licensed paintings book by book, aim two per idea
+    state: doing
+    stream: art
+    milestone: release-2
+    size: l
+    owner: claude
+    asked: 2026-12-13
+    quote: "you need to check the key ideas for each book, genesis' first key idea doesn't have any images at all"
+    detail: >-
+      Until each idea has its own, no idea page opens bare: it borrows the outside picture of a chapter in its own book that it sends the reader to, else the book's opening picture (first-promise now opens on Thomas Cole's Garden of Eden). Sourcing runs book by book, Genesis to 1 Samuel first.
   - id: go-further-opened-up
     title: The Path's Go further sheet opens up, with no boxes inside the card, the idea's paintings between sections, and more room
     state: done

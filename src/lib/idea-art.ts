@@ -1,5 +1,7 @@
 import manifest from "../../content/art/ideas.json";
-import type { ArtSlot } from "./book-art";
+import { bookArt, type ArtSlot } from "./book-art";
+import { parseRef } from "./bible/reference";
+import { chapterArt } from "./chapter-art";
 import { IdeaArtManifest } from "./content/schema";
 import { SHOW_DRAFTS } from "./drafts";
 
@@ -18,4 +20,34 @@ export function ideaPageArt(book: string, idea: string): ArtSlot[] {
     brief: s.brief,
     image: s.image && visible(s.image.status) ? s.image : undefined,
   }));
+}
+
+/**
+ * An idea's pictures, never none (Rob, 2026-12-13: an idea with no art of
+ * its own opened on a bare page): its own, else the outside picture of a
+ * chapter in its own book that it sends the reader to (another book's can
+ * miss the point: Gal 4's is Hagar), else its book's opening picture.
+ */
+export function ideaPictures(
+  book: string,
+  idea: string,
+  whereToRead: string[] = [],
+): ArtSlot[] {
+  const own = ideaPageArt(book, idea);
+  if (own.some((s) => s.image)) return own;
+  const osis = parseRef(whereToRead[0] ?? "")?.ranges[0]?.start.book;
+  const seen = new Set<string>();
+  const chapters: ArtSlot[] = [];
+  for (const ref of whereToRead) {
+    for (const r of parseRef(ref)?.ranges ?? []) {
+      const key = `${r.start.book} ${r.start.chapter}`;
+      if (r.start.book !== osis || seen.has(key)) continue;
+      seen.add(key);
+      const image = chapterArt(r.start.book, r.start.chapter);
+      if (image) chapters.push({ brief: key, image });
+    }
+  }
+  if (chapters.length) return chapters;
+  const hero = bookArt(book, "hero");
+  return hero?.image ? [hero] : own;
 }

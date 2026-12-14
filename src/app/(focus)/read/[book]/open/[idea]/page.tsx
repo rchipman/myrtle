@@ -24,7 +24,7 @@ import {
   visibleIdeas,
 } from "@/lib/content/site-content";
 import { stripEmphasis } from "@/lib/emphasis";
-import { ideaPageArt } from "@/lib/idea-art";
+import { ideaPictures } from "@/lib/idea-art";
 import { backdropOf } from "@/components/myrtle/art-swap";
 import { quoteSlot } from "@/lib/idea-cards";
 import { prerenderFew } from "@/lib/prerender";
@@ -85,7 +85,7 @@ export default async function Page({
   const at = ideas.findIndex((i) => i.id === idea.id) + 1;
 
   const prose = ideaProse(idea, idea.id);
-  const slots = ideaPageArt(book.id, idea.id);
+  const slots = ideaPictures(book.id, idea.id, idea.whereToRead);
   const tiles = ideaCardArt(book.id, idea.id, taggedEntities(idea.tags)).tiles;
   const picture = (n: number, preload = false, wide = false) => {
     const slot = slots[n];

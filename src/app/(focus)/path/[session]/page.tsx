@@ -61,7 +61,7 @@ import {
 } from "@/lib/content/site-content";
 import { questionKey } from "@/lib/progress/rules";
 import { eraSceneId, sceneSrc } from "@/lib/scenes";
-import { ideaPageArt } from "@/lib/idea-art";
+import { ideaPictures } from "@/lib/idea-art";
 import { ERAS } from "@/lib/story";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -279,8 +279,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 sources={sourcesById(claimSourceIds(k.claims))}
                 nested
                 open
-                pictures={ideaPageArt(k.book, k.id).flatMap((a) =>
-                  a.image ? [a.image] : [],
+                pictures={ideaPictures(k.book, k.id, k.whereToRead).flatMap(
+                  (a) => (a.image ? [a.image] : []),
                 )}
               />
             }
@@ -295,8 +295,10 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // Behind the card, the picture changes as the session goes: the era, each
   // idea's painting (its checkpoint keeps it), the place, back to the opening
   // picture to reflect, and a glimpse of the next session's first idea.
-  const ideaArt = (k: { book: string; id: string }) =>
-    backdropOf(ideaPageArt(k.book, k.id).find((a) => a.image)?.image);
+  const ideaArt = (k: { book: string; id: string; whereToRead?: string[] }) =>
+    backdropOf(
+      ideaPictures(k.book, k.id, k.whereToRead).find((a) => a.image)?.image,
+    );
   const sketch =
     session.sketch && isVisible(session.sketch) ? session.sketch : undefined;
   // with AI art on, the step's sketch is behind the card too (Rob,
