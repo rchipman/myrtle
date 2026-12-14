@@ -2,7 +2,7 @@
 # Checked on every commit by npm run check:status; build:main refuses a release
 # unless this file changed since main. Schema: docs/status-format.md.
 project: Myrtle
-updated: 2026-12-13
+updated: 2026-12-14
 milestones:
   - id: release-1
     name: Release 1
@@ -944,6 +944,31 @@ items:
     owner: rob
     waitingOn: rob
     ask: Pick and set up Ko-fi or GitHub Sponsors. Holds up the Keep Myrtle free page.
+  - id: privacy-terms
+    title: Privacy and Terms pages
+    state: todo
+    stream: release
+    milestone: launch
+    size: s
+    owner: claude
+    waitingOn: rob
+    ask:
+      Rob 2026-12-14, we probably need privacy and terms pages. Claude drafts both in plain words
+      (what stays on the device, what Vercel and the donation service see, support email, no
+      warranty, text and art licences, donations not tax-deductible unless registered); Rob reads
+      them, ideally with a lawyer or a checked template, before launch.
+  - id: reader-analytics
+    title: Anonymous reader counts (translation, listen or watch, mode, chapter finished)
+    state: todo
+    stream: release
+    milestone: launch
+    size: s
+    owner: claude
+    waitingOn: rob
+    ask:
+      Rob 2026-12-14, is tracking reader behaviour worth it. Proposed, a few Vercel Analytics custom
+      events as bare counts with no reader ID and none of the reader's own writing, described on the
+      privacy page. Waits on Rob's yes. Decides the hidden-KJV change (speed step 6).
   - id: vercel-team
     title: A Myrtle team on Vercel Pro, with the project and domains moved into it
     state: todo
