@@ -14,7 +14,11 @@ import { DeckCard as DeckCover } from "./journey-row";
 import { deckWon } from "./won";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
 
-export type Standing = { strength?: number; practice?: boolean; explorer?: true };
+export type Standing = {
+  strength?: number;
+  practice?: boolean;
+  explorer?: true;
+};
 
 export type Deck = {
   id: string;
