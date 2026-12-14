@@ -771,13 +771,109 @@ items:
     detail: Once, when Parts A and B are both done.
   - id: mvp-breakdown
     title: Break the MVP goals (docs/plans/mvp.md) into status.yaml items, in working order
-    state: todo
+    state: done
+    done: 2026-12-14
     stream: tooling
     milestone: mvp
     size: m
     owner: claude
     asked: 2026-12-13
-    detail: So "continue toward MVP" always has a backlog. The counted goals stay on the Roadmap tab.
+    detail:
+      So "continue toward MVP" always has a backlog. The counted goals stay on the Roadmap tab.
+      Done 2026-12-14, the open goals on the Roadmap tab (MVP goals, counted) each have an item below,
+      in working order; goals already covered by Release 2 items (fast pages, the 10th path, CC art
+      at stops, the missing names, the first 5 entity paths, more Elsewhere sheets) keep those.
+  - id: entity-paths-rest
+    title: "The other 20 entity paths (goal 1: 10 people, 5 places, 5 concepts, 5 artifacts)"
+    state: todo
+    stream: paths
+    milestone: mvp
+    size: l
+    owner: claude
+    asked: 2026-12-14
+    ref: docs/plans/mvp.md
+    detail: After the first 5 in Release 2 and what entity paths mean is settled. Picks suggested in docs/plans/mvp.md.
+  - id: deep-dives-top-10
+    title: Deep dives for the other 9 of the top 10 (goal 12)
+    state: blocked
+    stream: content
+    milestone: mvp
+    size: l
+    owner: claude
+    why: "The format is set with Rob first (deep-dive-format); no new dives in the thin shape."
+    asked: 2026-12-14
+    ref: docs/plans/deep-dives.md
+    detail: Waits on the format set together (deep-dive-format); Abraham is the only one, in the old thin shape.
+  - id: full-sheets
+    title: Full one sheets for the entries that need them (goal 7, 25 of 418)
+    state: todo
+    stream: content
+    milestone: mvp
+    size: l
+    owner: claude
+    asked: 2026-12-14
+    ref: docs/plans/one-sheets.md
+    detail: Every entry named in 10 or more key ideas, or used by a deep dive, path or journey; the rest keep a short sheet. Batches by type, Opus writing, marked draft.
+  - id: elsewhere-sheets-rest
+    title: "Elsewhere in the world: every event and power shown has its sheet (goal 17, 35 of 192)"
+    state: todo
+    stream: content
+    milestone: mvp
+    size: l
+    owner: claude
+    asked: 2026-12-14
+    ref: docs/plans/mvp.md
+    detail: Continues the Release 2 batch (elsewhere-sheets) to all 192.
+  - id: real-faces
+    title: Real faces where we know them (goal 14, 0 of 19)
+    state: todo
+    stream: art
+    milestone: mvp
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    ref: docs/plans/likenesses.md
+    detail: Verify each likeness source first (docs/plans/likenesses.md), then Flash sketches by Batch with the source in the prompt and named in the caption; spend asked first.
+  - id: worlds-three-eras
+    title: "Worlds: daily life in three eras (goal 13, 0 of 3)"
+    state: todo
+    stream: content
+    milestone: mvp
+    size: l
+    owner: claude
+    asked: 2026-12-14
+    ref: docs/plans/worlds.md
+    detail: "About 12 to 16 rooms each: Jesus and the Apostles, Daniel and Esther, Moses. Starts from the World mock (mock-world) once approved."
+  - id: beyond-plan
+    title: "Plan Beyond together: its 5 to 8 paths and Where scholars disagree (goals 5 and 11)"
+    state: todo
+    stream: content
+    milestone: mvp
+    size: s
+    owner: rob
+    asked: 2026-12-14
+    ref: docs/plans/beyond.md
+    detail: "Rob's call: Beyond is planned with him after the rest of the MVP. Then the debates (0 of 10, outline in docs/plans/debates.md) and the remaining Beyond paths (3 of 5) become items."
+  - id: rigor-pass
+    title: Scholarly rigor pass over all 810 entries (goal 16), last
+    state: todo
+    stream: content
+    milestone: mvp
+    size: l
+    owner: claude
+    asked: 2026-12-14
+    ref: docs/plans/mvp.md
+    detail: "Runs at the end (Rob, 2026-12-12): an agent with no other context checks each entry and sheet against its own sources, fixes what is wrong or overstated, adds sources where thin; then the era and book pages and Beyond."
+  - id: keep-free-page
+    title: "Keep Myrtle free page (goal 3): gifts, monthly cost beside what came in, the sponsor section"
+    state: todo
+    stream: release
+    milestone: launch
+    size: m
+    owner: claude
+    asked: 2026-12-14
+    ref: docs/plans/seo-and-launch.md
+    detail: Waits on the donation account (donation-account). One gentle mention after finishing a book.
   - id: design-backlog
     title: Work off the design-system backlog (components not yet on /tfl/design-system)
     state: done
