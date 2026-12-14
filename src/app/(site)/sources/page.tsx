@@ -20,6 +20,8 @@ export const metadata: Metadata = {
   title: "Our sources",
   description:
     "How Myrtle labels what the Bible says, what historians agree on, what is debated, what comes from tradition, and what is a reconstruction, and every source we cite, with the pages that cite it.",
+  // ?in=Genesis only filters the list: one page for search engines.
+  alternates: { canonical: "/sources" },
 };
 
 const SOURCES = Source.array().parse(allSources);

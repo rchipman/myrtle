@@ -780,7 +780,7 @@ items:
     asked: 2026-12-14
     detail:
       Rob's Search Console export (16 URLs, all /atlas?book=&chapter=&at=). The Atlas had no canonical, so every
-      link state looked like its own page. Done 2026-12-14, the Atlas names /atlas as its canonical page.
+      link state looked like its own page. Done 2026-12-14, the Atlas names /atlas as its canonical page. Swept the rest, and only the Atlas and /sources (?in= filter) take query strings; /sources names itself too; the journey's ?m= links are already kept out by robots.txt.
   - id: mvp-breakdown
     title: Break the MVP goals (docs/plans/mvp.md) into status.yaml items, in working order
     state: done
