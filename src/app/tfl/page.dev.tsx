@@ -12,6 +12,8 @@ import {
   STATUS_FILE,
   tflPages,
 } from "@/lib/tfl/status";
+import { loadKit } from "@/lib/tfl/kit";
+import { RunResult } from "./kit-ui";
 import { Changed, itemFor, pageTitle } from "./directory";
 import {
   MilestoneHeader,
@@ -33,6 +35,7 @@ const SECTIONS = [
     "Project",
     (h: string) => h === "/tfl/status" || h.startsWith("/tfl/status/"),
   ],
+  ["Kit", (h: string) => h.startsWith("/tfl/kit")],
   ["Design system", (h: string) => h.startsWith("/tfl/design-system")],
   ["Mocks", (h: string) => h.startsWith("/tfl/mocks")],
   ["Ideas", (h: string) => h.startsWith("/tfl/ideas")],
@@ -47,6 +50,7 @@ export default async function Page() {
   const s = loadStatus();
   const pages = tflPages().filter((p) => p.href !== "/tfl");
   const status = lastChanged(STATUS_FILE);
+  const kit = loadKit(s);
   const open = s.items.filter(isOpen);
   const inbox = s.items.filter(isInbox);
   const rest = pages.filter((p) => !SECTIONS.some(([, test]) => test(p.href)));
@@ -106,6 +110,48 @@ export default async function Page() {
           {open.length} open items
           {inbox.length > 0 && `, ${inbox.length} in the inbox not yet placed`}.
         </p>
+      </section>
+
+      <section className="space-y-3">
+        <SectionTitle
+          note={
+            <>
+              The studio&rsquo;s checks, proven here first, then moved into the
+              TFL kit. Every run is logged:{" "}
+              <Link href="/tfl/kit" prefetch={false} className="underline">
+                run logs
+              </Link>
+              .
+            </>
+          }
+        >
+          Kit ({kit.length})
+        </SectionTitle>
+        <Rows>
+          {kit.map((c) => (
+            <li key={c.id} className="space-y-1 px-4 py-2.5">
+              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                <span className="min-w-0">
+                  <Link
+                    href={`/tfl/kit#${c.id}`}
+                    prefetch={false}
+                    className="font-medium underline"
+                  >
+                    {c.name}
+                  </Link>{" "}
+                  {c.command && (
+                    <code className="text-xs text-ink-muted">{c.command}</code>
+                  )}
+                </span>
+                <span className="flex items-center gap-3">
+                  {c.status && <StateChip state={c.status.state} />}
+                  <RunResult run={c.last} />
+                </span>
+              </div>
+              <p className="max-w-3xl text-xs text-ink-muted">{c.does}</p>
+            </li>
+          ))}
+        </Rows>
       </section>
 
       {groups.map((g) => (

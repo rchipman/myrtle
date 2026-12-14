@@ -130,6 +130,7 @@ appendFileSync(
       ? Number(process.env.BUILD_SECONDS)
       : undefined,
     ms: today,
+    ok: problems.length === 0,
   }) + "\n",
 );
 

@@ -1,0 +1,53 @@
+{
+  "$comment": "The TFL kit's checks as Myrtle runs them, read by /tfl and /tfl/kit. item = the status.yaml item; log = one JSON line a run.",
+  "checks": [
+    {
+      "id": "speed",
+      "name": "Speed",
+      "item": "tfl-kit-speed",
+      "command": "npm run check:speed",
+      "log": "docs/plans/speed-log.jsonl",
+      "does": "Opens one unopened page of each kind on a fresh production server; fails when one is 1.5x slower than its baseline or over 2 s, and refuses a run that came from a cache."
+    },
+    {
+      "id": "wcag",
+      "name": "Accessibility (WCAG 2.2 AA)",
+      "item": "tfl-kit-wcag",
+      "command": "npm run check:pages",
+      "log": "docs/plans/pages-log.jsonl",
+      "does": "Runs axe on every page kind in light and dark: names, contrast, structure, keyboard, target size. Fails on anything not in the baseline."
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "item": "tfl-kit-security",
+      "command": "npm run check:pages",
+      "log": "docs/plans/pages-log.jsonl",
+      "does": "Watches every page for content-security-policy violations and script errors in the same pass; headers set in next.config.ts (CSP report-only, Permissions-Policy, no X-Powered-By)."
+    },
+    {
+      "id": "seo",
+      "name": "Search (SEO)",
+      "item": "tfl-kit-seo",
+      "does": "Planned: each page kind has a title, description, canonical, share card, one h1 and lang; sitemap and robots cover the public pages."
+    },
+    {
+      "id": "privacy",
+      "name": "Privacy",
+      "item": "tfl-kit-privacy",
+      "does": "Proposed: lists every host a page talks to and every cookie it sets, and fails on anything not on the allow list."
+    },
+    {
+      "id": "deps",
+      "name": "Dependencies",
+      "item": "tfl-kit-deps",
+      "does": "Proposed: known holes (npm audit), licences that are copyleft or unknown, and packages a major version behind."
+    },
+    {
+      "id": "db",
+      "name": "Database",
+      "item": "tfl-kit-db",
+      "does": "Proposed, Attic first: slow queries against a baseline, missing indexes and row-level security via the Supabase advisors. Myrtle has no database."
+    }
+  ]
+}

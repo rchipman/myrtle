@@ -17,7 +17,13 @@
  * kit can carry it with the app's own page list.
  */
 import { spawn } from "node:child_process";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { execSync } from "node:child_process";
+import {
+  appendFileSync,
+  existsSync,
+  readFileSync,
+  writeFileSync,
+} from "node:fs";
 import { createRequire } from "node:module";
 import { chromium } from "playwright";
 
@@ -25,6 +31,8 @@ const require = createRequire(import.meta.url);
 const AXE = readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
 const CONFIG = "scripts/check/pages.json";
 const BASELINE = "scripts/check/pages-baseline.json";
+/** One line a run, read by /tfl/kit. */
+const LOG = "docs/plans/pages-log.jsonl";
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 
 const cfg = JSON.parse(readFileSync(CONFIG, "utf8"));
@@ -150,6 +158,24 @@ for (const [rule, r] of byRule)
   console.log(
     `  ${rule} [${r.impact}] ${r.nodes}x: ${r.text}\n    on ${[...r.kinds].join(", ")}`,
   );
+
+let commit = "";
+try {
+  commit = execSync("git rev-parse --short HEAD").toString().trim();
+} catch {}
+appendFileSync(
+  LOG,
+  JSON.stringify({
+    date: new Date().toISOString().slice(0, 10),
+    commit,
+    kinds: Object.keys(cfg.pages).length,
+    known: findings.length - fresh.length,
+    new: update ? 0 : fresh.length,
+    rules: Object.fromEntries([...byRule].map(([rule, r]) => [rule, r.nodes])),
+    baselined: update || undefined,
+    ok: update || fresh.length === 0,
+  }) + "\n",
+);
 
 if (update) {
   writeFileSync(

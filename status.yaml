@@ -690,7 +690,7 @@ items:
       tinyforestlabs.com, decider, project-codex, attic), uncommitted on tfl-kit.
   - id: tfl-kit-speed
     title: "The TFL kit gets what fast pages learned: a speed guide and a check that fails when a page gets slower"
-    state: todo
+    state: doing
     stream: tooling
     milestone: release-2
     size: m
@@ -698,9 +698,20 @@ items:
     asked: 2026-12-14
     quote: can the results of fast pages be added to the tfl-kit?
     detail: "Guide (kit templates): how to profile a production build, keep shared lists once per content load, keep per-request work in React cache, and keep file reads from tracing the whole project. Check: step 8 of the speed plan, built in Myrtle as a script that takes the app's own page list, then moved into the kit. Myrtle's code fixes themselves stay in Myrtle."
+  - id: tfl-kit-page
+    title: "/tfl lists the kit's checks with status and what each does; run logs on /tfl/kit"
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    milestone: release-2
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    quote: the /tfl page should list kit statuses and a brief description of what each does and run logs in a sub page
+    detail: "The list is scripts/check/kit.json; check:speed and check:pages each add a line a run to docs/plans/*-log.jsonl, which /tfl/kit shows newest first."
   - id: tfl-kit-wcag
     title: "The TFL kit gets an accessibility check (WCAG 2.2 AA), built and passed in Myrtle first"
-    state: todo
+    state: doing
     stream: tooling
     milestone: release-2
     size: m
@@ -710,7 +721,7 @@ items:
     detail: "Myrtle first: an automated WCAG 2.2 AA scan of a sample of every page kind (axe in the browser, light and dark), fix what it finds, then a check that fails on new problems. Then into the kit at ~/Projects/tfl/studio/kit with the app's own page list. Automated scans catch about a third of WCAG; keyboard and screen-reader passes stay manual."
   - id: tfl-kit-security
     title: "The TFL kit gets a security check, built and passed in Myrtle first"
-    state: todo
+    state: doing
     stream: tooling
     milestone: release-2
     size: m
