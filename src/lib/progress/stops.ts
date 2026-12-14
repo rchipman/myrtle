@@ -41,6 +41,10 @@ export function stopStates(
   stops: StopKeys[],
   latest: Map<string, Pick<AnswerRecord, "correct">>,
   read: Set<string>,
+  /** Steps stamped (finished, lib/progress/path.ts). Given, a stop opens once
+   * the stop before it is stamped and is mastered once it is stamped itself,
+   * in place of counting cards (Rob, 2026-12-13). */
+  stamped?: Set<string>,
 ): { stops: StopState[]; current: number } {
   const out: StopState[] = [];
   stops.forEach((s, i) => {
@@ -54,14 +58,17 @@ export function stopStates(
     const open =
       i === 0 ||
       touched ||
-      (prev !== undefined && prev.collected >= cardsToPass(prev.total));
+      (prev !== undefined &&
+        (stamped
+          ? stamped.has(prev.id)
+          : prev.collected >= cardsToPass(prev.total)));
     out.push({
       id: s.id,
       collected,
       total,
       toOpenNext: Math.max(0, cardsToPass(total) - collected),
       open,
-      mastered: total > 0 && collected === total,
+      mastered: stamped ? stamped.has(s.id) : total > 0 && collected === total,
     });
   });
   const first = out.findIndex((s) => s.open && !s.mastered);

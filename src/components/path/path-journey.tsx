@@ -58,6 +58,7 @@ import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
 import { StepStamp } from "./step-stamp";
+import { usePathProgress } from "./path-context";
 import { PAPER } from "@/components/passport/stamp";
 import { useSceneLook } from "@/lib/scene-look";
 import { buttonClass } from "@/components/myrtle/button";
@@ -154,6 +155,7 @@ export function PathJourney({
   chart: ReactNode;
 }) {
   const progress = useProgress();
+  const walked = usePathProgress();
   const reduced = useReducedMotion();
   const [stageRef, { w: width, h: height }] = useSize();
   const narrow = width < 640;
@@ -174,8 +176,12 @@ export function PathJourney({
         .filter((x) => sideStopDone(x, latest, read))
         .map((x) => x.id),
     );
-    return { ...stopStates(stops, latest, read), sideDone };
-  }, [progress, stops]);
+    // A stop opens, and shows mastered, by the stamp: its step finished.
+    const stamped = walked
+      ? new Set(walked.sessions.filter((x) => x.complete).map((x) => x.id))
+      : undefined;
+    return { ...stopStates(stops, latest, read, stamped), sideDone };
+  }, [progress, stops, walked]);
 
   // null follows the reader's current stop until they choose one.
   const [chosen, setChosen] = useState<number | null>(null);
@@ -987,7 +993,7 @@ function Controls({
           <p className="inline-flex items-center gap-2 rounded-full border border-dashed border-rule-strong px-5 py-3 text-center font-ui text-sm text-ink-muted">
             <Lock className="size-4 shrink-0" />
             {prev
-              ? `Collect ${prev.toOpenNext} more ${prev.toOpenNext === 1 ? "card" : "cards"} at “${stops[sel - 1].title}” to open this stop.`
+              ? `Finish “${stops[sel - 1].title}” and stamp it to open this stop.`
               : "Not open yet."}
           </p>
         )}
