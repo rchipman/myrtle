@@ -7,7 +7,8 @@
  * is a camera move: the old medallion shrinks back to a token, the view
  * zooms out (further for a longer trip), pans along the road and zooms back
  * in, and only once it arrives does the new stop grow into the medallion. Opening a stop takes 80% of the one before; collecting
- * every card masters it (a gold ring crowned with a gold flower).
+ * every card masters it (an ink ring; Rob, 2026-12-13: not the gold ring
+ * and flower, which belong to awards).
  *
  * It fills the screen under the focus bar, like a game board. The chart is a
  * panorama that slides a step along behind the road at each stop (parallax), and the cloud
@@ -47,7 +48,6 @@ import {
   MapPin,
   UserRound,
 } from "lucide-react";
-import { Flower } from "@/components/myrtle/brand";
 import type {
   CloudItem,
   CloudKind,
@@ -564,9 +564,9 @@ function StopToken({
       <span
         className={cn(
           "absolute inset-0 overflow-hidden rounded-full bg-surface-raised shadow-raised",
-          // one ring colour as it grows and shrinks, gold once stamped
-          // (Rob, 2026-12-13: it jumped between gold and cream)
-          state.mastered ? "border-gilt" : "border-surface-raised",
+          // one ring colour as it grows and shrinks, ink once stamped
+          // (Rob, 2026-12-13: no gold ring and flower for a finished step)
+          state.mastered ? "border-ink" : "border-surface-raised",
         )}
         style={{
           borderWidth: grown ? 7 : 7 * (size / small) * 0.35,
@@ -599,18 +599,6 @@ function StopToken({
           </ArtSwap>
         )}
       </span>
-      {state.mastered && grown && (
-        // The medallion's own 400-unit box: a gold flower crowning the ring.
-        <svg
-          aria-hidden
-          viewBox="0 0 400 400"
-          className="pointer-events-none absolute inset-0 size-full overflow-visible drop-shadow-sm"
-        >
-          <g transform="translate(200 8) scale(1.35)">
-            <Flower />
-          </g>
-        </svg>
-      )}
       <span
         aria-hidden
         className="transition-opacity duration-300"
