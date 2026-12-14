@@ -254,6 +254,15 @@ items:
     asked: 2026-12-13
     quote: we have tons of tooltips, so we should make a shared tooltip component probably
     detail: TipLayer in the root layout shows data-tip for anything on any page; two looks kept from before (panel, ink); a lint rule stops new title tooltips. Entity chips keep their rich preview card.
+  - id: echoes-panel-links
+    title: The Between the Testaments and Echoes in other books panels link to the echoes page
+    stream: design
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+    quote: "this component should have a link tot he echoes page ... for this one too"
+    detail: A line under each summary opens the strongest pair; each Bible-wide row opens that book with its strongest partner across the testaments.
   - id: key-idea-images-review
     title: "Review every book's key ideas and make sure each has a picture"
     stream: art

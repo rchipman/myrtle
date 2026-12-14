@@ -9,6 +9,7 @@ import { canonGenre } from "@/lib/content/read";
 import { getContent } from "@/lib/content/site-content";
 import type { EraId } from "@/lib/story";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
+import { echoCounts } from "@/lib/bible/xrefs";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { ACTS, type Act } from "@/lib/bible/tone-core";
 import type { Acts } from "@/lib/bible/stats-core";
@@ -247,6 +248,8 @@ export function BookEchoes({
       ? `/read/${bookSlug(from)}/echoes/${bookSlug(b)}`
       : undefined;
   };
+  const most = e.books[0];
+  const mostPage = most && pairPage(most.osis);
   return (
     <div className="mt-(--space-7)">
       <Heading>Echoes in other books</Heading>
@@ -258,6 +261,14 @@ export function BookEchoes({
           {pct((e.total - same) / e.total)} to the {nt ? "Old" : "New"}
         </span>
       </p>
+      {from && most && mostPage && (
+        <p className="mt-(--space-2) font-sans text-sm">
+          <Link href={mostPage} className="link-underline text-ink">
+            See the echoes between {from.name} and {bookName(most.osis)}
+          </Link>
+          <span className="text-ink-muted">, or any book below</span>
+        </p>
+      )}
       <div className="mt-(--space-4)">
         <BarList
           list={{
@@ -271,7 +282,35 @@ export function BookEchoes({
   );
 }
 
+/**
+ * The echoes page for a book and its strongest partner across the testaments
+ * (Rob, 2026-12-13: "this component should have a link to the echoes page").
+ */
+function acrossPair(osis: string) {
+  const from = BOOK_BY_OSIS.get(osis);
+  if (!from) return undefined;
+  let best: string | undefined;
+  let most = 0;
+  for (const [to, count] of Object.entries(echoCounts(osis))) {
+    const b = BOOK_BY_OSIS.get(to);
+    if (b && b.testament !== from.testament && count > most) {
+      best = to;
+      most = count;
+    }
+  }
+  const to = best && BOOK_BY_OSIS.get(best);
+  return to
+    ? {
+        href: `/read/${bookSlug(from)}/echoes/${bookSlug(to)}`,
+        names: `${from.name} and ${to.name}`,
+      }
+    : undefined;
+}
+const acrossPage = (osis: string) => acrossPair(osis)?.href;
+
 export function BibleEchoes({ echoes: e }: { echoes: BibleTally["echoes"] }) {
+  const first = e.otDrawnOn[0];
+  const top = first && acrossPair(first.osis);
   return (
     <div className="mt-(--space-7)">
       <Heading>Between the Testaments</Heading>
@@ -283,17 +322,25 @@ export function BibleEchoes({ echoes: e }: { echoes: BibleTally["echoes"] }) {
           from the Old forward to the New
         </span>
       </p>
+      {top && (
+        <p className="mt-(--space-2) font-sans text-sm">
+          <Link href={top.href} className="link-underline text-ink">
+            See the echoes between {top.names}
+          </Link>
+          <span className="text-ink-muted">, or any book below</span>
+        </p>
+      )}
       <div className="mt-(--space-4) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-7) sm:grid-cols-2">
         <BarList
           list={{
             title: "The Old Testament books the New draws on",
-            rows: bookRows(e.otDrawnOn),
+            rows: bookRows(e.otDrawnOn, acrossPage),
           }}
         />
         <BarList
           list={{
             title: "The New Testament books that lean back most",
-            rows: bookRows(e.ntLeaning),
+            rows: bookRows(e.ntLeaning, acrossPage),
           }}
         />
       </div>
