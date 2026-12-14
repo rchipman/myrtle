@@ -1853,3 +1853,25 @@ items:
     quote: "for the checks can you mark what is detereministic (script driven) vs reasoned by an agent ... ideally everything that can be deterministic is"
     ref: scripts/check/kit.json
     detail: "Every check in scripts/check/kit.json now says by script or by agent, and the studio hub's checks page shows a badge and the tally. All 11 of Myrtle's checks are scripts. The 3 commit-time checks (secrets, design inventory, status) were added to the list, marked to run at every commit. No check is agent-judged today. The rule is in the hub README and the studio memory."
+  - id: checks-charts
+    title: Show each check's numbers over time against its baseline and line in the studio hub
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    quote: "can you make the checks baselines a visual graph when possible and log the projects results over time on htat graph?"
+    ref: scripts/check/kit.json
+    detail: "Each check in scripts/check/kit.json has a chart list naming which numbers in its log to plot, its baseline (from the repo's baseline file) and its line. The hub's checks page shows one table per check, one row per measure, with the current value, a trend line across every logged run with the baseline dashed and failed runs ringed in red, and the baseline, the fails-above level and the line in aligned columns. A first version drew a chart per measure; Rob found it messy and floaty, so it became the table. Coverage's 60% band is reported, not a line, so it is not drawn as one."
+  - id: kit-explained
+    title: A studio page explaining each kit check in detail, with the source for every number
+    state: done
+    done: 2026-12-14
+    stream: tooling
+    size: s
+    owner: claude
+    asked: 2026-12-14
+    quote: "add a page to the studio app explaining the kit items in detail and sources for the values chosen"
+    ref: studio.localhost:4400/kit
+    detail: "The hub's /kit page covers all 11 checks. For each it says what it does, lists every line with its value and why, marks each value as a published standard (with a link) or a house rule, and says where the baseline lives and how it moves. Each check on the checks page links there. While writing it, the kit's WCAG note was corrected. The ADA Title II rule and EN 301 549 name WCAG 2.1 AA, and Section 508 names 2.0 AA. 2.2 AA still meets all of them."

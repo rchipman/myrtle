@@ -1,5 +1,5 @@
 {
-  "$comment": "The TFL kit's checks (scripts/tfl-kit, from ~/Projects/tfl/studio/kit) as Myrtle runs them, read by the studio hub (~/Projects/tfl/studio/hub, products.json kit). item = the status.yaml item; log = one JSON line a run. by = who decides: script (a program decides, the same code gets the same verdict, and its line can't be argued with) or agent (Claude judges against a written rubric). when = commit for the pre-commit hook; otherwise run by hand or by build:main.",
+  "$comment": "The TFL kit's checks (scripts/tfl-kit, from ~/Projects/tfl/studio/kit) as Myrtle runs them, read by the studio hub (~/Projects/tfl/studio/hub, products.json kit). item = the status.yaml item; log = one JSON line a run. by = who decides: script (a program decides, the same code gets the same verdict, and its line can't be argued with) or agent (Claude judges against a written rubric). when = commit for the pre-commit hook; otherwise run by hand or by build:main. chart = what the studio hub draws from the log, one small chart per series: path (a number in each run) or sum (+ prefix or except) over an object; baseline and limit are numbers or {file, path|count} in the repo; drift {times, plus, note} = the fail level above the baseline; better = lower (default) or higher.",
   "checks": [
     {
       "id": "speed",
@@ -8,7 +8,94 @@
       "command": "npm run check:speed",
       "log": "docs/plans/speed-log.jsonl",
       "does": "Opens one unopened page of each kind on a fresh production server; fails when one is 1.5x slower than its baseline, and refuses a run that came from a cache. Line: 200 and an answer within 1.8 s (web.dev TTFB).",
-      "by": "script"
+      "by": "script",
+      "chart": [
+        {
+          "label": "first after start",
+          "path": "ms.first after start",
+          "unit": "ms",
+          "baseline": {
+            "file": "scripts/check/speed-baseline.json",
+            "path": "first after start"
+          },
+          "baselineNote": "speed-baseline.json",
+          "limit": 1800,
+          "limitNote": "web.dev TTFB poor",
+          "drift": {
+            "times": 1.5,
+            "plus": 250,
+            "note": "1.5x the baseline, and 250 ms over"
+          }
+        },
+        {
+          "label": "chapter",
+          "path": "ms.chapter",
+          "unit": "ms",
+          "baseline": {
+            "file": "scripts/check/speed-baseline.json",
+            "path": "chapter"
+          },
+          "baselineNote": "speed-baseline.json",
+          "limit": 1800,
+          "limitNote": "web.dev TTFB poor",
+          "drift": {
+            "times": 1.5,
+            "plus": 250,
+            "note": "1.5x the baseline, and 250 ms over"
+          }
+        },
+        {
+          "label": "key idea",
+          "path": "ms.key idea",
+          "unit": "ms",
+          "baseline": {
+            "file": "scripts/check/speed-baseline.json",
+            "path": "key idea"
+          },
+          "baselineNote": "speed-baseline.json",
+          "limit": 1800,
+          "limitNote": "web.dev TTFB poor",
+          "drift": {
+            "times": 1.5,
+            "plus": 250,
+            "note": "1.5x the baseline, and 250 ms over"
+          }
+        },
+        {
+          "label": "glossary",
+          "path": "ms.glossary",
+          "unit": "ms",
+          "baseline": {
+            "file": "scripts/check/speed-baseline.json",
+            "path": "glossary"
+          },
+          "baselineNote": "speed-baseline.json",
+          "limit": 1800,
+          "limitNote": "web.dev TTFB poor",
+          "drift": {
+            "times": 1.5,
+            "plus": 250,
+            "note": "1.5x the baseline, and 250 ms over"
+          }
+        },
+        {
+          "label": "reference",
+          "path": "ms.reference",
+          "unit": "ms",
+          "baseline": {
+            "file": "scripts/check/speed-baseline.json",
+            "path": "reference"
+          },
+          "baselineNote": "speed-baseline.json",
+          "limit": 1800,
+          "limitNote": "web.dev TTFB poor",
+          "drift": {
+            "times": 1.5,
+            "plus": 250,
+            "note": "1.5x the baseline, and 250 ms over"
+          }
+        }
+      ]
     },
     {
       "id": "wcag",
@@ -17,7 +104,24 @@
       "command": "npm run check:pages",
       "log": "docs/plans/pages-log.jsonl",
       "does": "Runs axe on every page kind in light and dark. Line: no WCAG 2.2 A or AA violation, whatever the baseline says.",
-      "by": "script"
+      "by": "script",
+      "chart": [
+        {
+          "label": "WCAG A/AA findings (elements)",
+          "sum": "rules",
+          "except": [
+            "seo-",
+            "security",
+            "csp",
+            "page-error",
+            "status",
+            "privacy-"
+          ],
+          "unit": "",
+          "limit": 0,
+          "limitNote": "WCAG 2.2 AA"
+        }
+      ]
     },
     {
       "id": "security",
@@ -26,7 +130,16 @@
       "command": "npm run check:pages",
       "log": "docs/plans/pages-log.jsonl",
       "does": "In the same pass. Lines: the OWASP Secure Headers on every page kind, no content-security-policy report, no script error, 200 on every kind.",
-      "by": "script"
+      "by": "script",
+      "chart": [
+        {
+          "label": "Security findings",
+          "sum": "rules",
+          "prefix": ["security", "csp", "page-error", "status"],
+          "limit": 0,
+          "limitNote": "OWASP Secure Headers"
+        }
+      ]
     },
     {
       "id": "seo",
@@ -35,7 +148,15 @@
       "does": "In the same pass, each page kind: a unique title, a description of 50 to 160 characters, a canonical URL, a share card, lang and one h1; the sitemap lists every indexable page and nothing noindex or under /tfl; robots.txt points at it. Lines: robots.txt does not block the site, no noindex or private page in the sitemap, lang and a title on every page.",
       "command": "npm run check:pages",
       "log": "docs/plans/pages-log.jsonl",
-      "by": "script"
+      "by": "script",
+      "chart": [
+        {
+          "label": "Search findings",
+          "sum": "rules",
+          "prefix": ["seo-"],
+          "limit": 0
+        }
+      ]
     },
     {
       "id": "privacy",
@@ -44,7 +165,16 @@
       "does": "Lists every host a page talks to and every cookie it sets, in the same pass; fails on a host not on the allow list in pages.json. Lines: no cookie (ePrivacy) and no known tracker host.",
       "command": "npm run check:pages",
       "log": "docs/plans/pages-log.jsonl",
-      "by": "script"
+      "by": "script",
+      "chart": [
+        {
+          "label": "Privacy findings",
+          "sum": "rules",
+          "prefix": ["privacy-"],
+          "limit": 0,
+          "limitNote": "ePrivacy 5(3), GDPR"
+        }
+      ]
     },
     {
       "id": "deps",
@@ -53,7 +183,28 @@
       "does": "Known holes, licences of every shipped package, packages a major behind (reported only). Lines: no high or critical hole (CVSS 7+), no strong copyleft or source-available licence.",
       "command": "npm run check:deps",
       "log": "docs/plans/deps-log.jsonl",
-      "by": "script"
+      "by": "script",
+      "chart": [
+        {
+          "label": "Known holes, high or critical",
+          "path": "serious",
+          "limit": 0,
+          "limitNote": "CVSS 7.0+"
+        },
+        {
+          "label": "Licences to watch",
+          "path": "licences",
+          "baseline": {
+            "file": "scripts/check/deps-baseline.json",
+            "count": true
+          },
+          "baselineNote": "accepted"
+        },
+        {
+          "label": "Packages a major behind",
+          "path": "behind"
+        }
+      ]
     },
     {
       "id": "tests",
@@ -62,7 +213,30 @@
       "does": "Runs every vitest test with line coverage over the app's source and counts the pyramid (unit, integration, end-to-end); coverage against Google's bands (60, 75, 90%) and the pyramid's shape are reported only. Lines: every test passes, and line coverage never falls below the last release's mark.",
       "command": "npm run check:tests",
       "log": "docs/plans/tests-log.jsonl",
-      "by": "script"
+      "by": "script",
+      "chart": [
+        {
+          "label": "Line coverage",
+          "path": "lines",
+          "unit": "%",
+          "better": "higher",
+          "baseline": {
+            "file": "scripts/check/tests-baseline.json",
+            "path": "lines"
+          },
+          "baselineNote": "last release; may not fall"
+        },
+        {
+          "label": "Tests",
+          "path": "tests",
+          "better": "higher"
+        },
+        {
+          "label": "Failed tests",
+          "path": "failed",
+          "limit": 0
+        }
+      ]
     },
     {
       "id": "db",

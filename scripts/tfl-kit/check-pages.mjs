@@ -26,9 +26,11 @@
  * baseline, config or --update accepts them, and no reason argues them
  * away. Fix it, or the release waits. Changing one is a change to this
  * file, by Rob.
- *   - accessibility, WCAG 2.2 Level AA (the level the ADA, Section 508 and
- *     EN 301 549 point to): every axe violation of a WCAG 2.0/2.1/2.2 A or
- *     AA rule. axe runs only those rules, so nothing it finds is optional.
+ *   - accessibility, WCAG 2.2 Level AA (a superset of what the laws name:
+ *     ADA Title II and EN 301 549 name 2.1 AA, Section 508 names 2.0 AA;
+ *     only the retired 4.1.1 is missing from 2.2): every axe violation of
+ *     a WCAG 2.0/2.1/2.2 A or AA rule. axe runs only those rules, so
+ *     nothing it finds is optional.
  *   - security, OWASP Secure Headers Project: each page sends
  *     X-Content-Type-Options nosniff, a Referrer-Policy, frame protection
  *     (X-Frame-Options or CSP frame-ancestors) and no X-Powered-By; plus
