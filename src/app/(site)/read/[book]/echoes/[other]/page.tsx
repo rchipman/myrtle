@@ -116,7 +116,7 @@ function StrengthBadge({ strength }: { strength?: EchoStrength }) {
 function ProphecyBadge() {
   return (
     <span
-      title="Read as a prophecy of Jesus"
+      data-tip="Read as a prophecy of Jesus"
       className="inline-flex items-center rounded-full border border-gilt bg-gilt/15 px-1.5 py-px font-sans text-[10px] font-semibold tracking-[0.08em] text-ink uppercase"
     >
       Prophecy
