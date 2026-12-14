@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
+import {} from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { ArrowUpRight } from "lucide-react";
 import { FEEDBACK_EMAIL, feedbackMailto, issueUrl } from "@/lib/feedback";
 import { buttonClass } from "@/components/myrtle/button";
 
-export const metadata: Metadata = { title: "Report a problem" };
+export const metadata: Metadata = {
+  title: "Report a problem",
+  robots: { index: false },
+};
 
 const BUTTON = buttonClass("secondary");
 

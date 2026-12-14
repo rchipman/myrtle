@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { DiveArtFigure } from "@/components/deep-dive/dive-art";
 import { Portrait } from "@/components/myrtle/portrait";
@@ -14,6 +15,7 @@ import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
   title: "Deep dives",
+  ...canonical("/deep-dives"),
   description:
     "Long looks at the Bible's main people, places, objects and ideas: in Scripture, in history, on the map and in the world since.",
 };

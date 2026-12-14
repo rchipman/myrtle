@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { BOOKS, type Testament } from "@/lib/bible/books";
 import { bibleHref } from "@/lib/bible/bible-href";
@@ -6,6 +7,7 @@ import { ChapterGrid } from "@/components/bible/chapter-grid";
 
 export const metadata: Metadata = {
   title: "The Bible",
+  ...canonical("/bible"),
   description:
     "Read the whole Bible chapter by chapter, with every person and place named in the text explained.",
 };

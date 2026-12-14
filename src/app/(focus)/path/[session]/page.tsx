@@ -1,5 +1,6 @@
 import { glossed } from "@/components/myrtle/glossed";
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import Image from "next/image";
 import { SourcesSheet } from "@/components/myrtle/sources-sheet";
@@ -89,7 +90,8 @@ export async function generateMetadata({
         title: found.side
           ? `Side stop: ${found.session.title} · ${found.path.title}`
           : `Step ${found.n}: ${found.session.title} · ${found.path.title}`,
-        description: found.session.recap.slice(0, 180),
+        description: describe(found.session.recap),
+        ...canonical(`/path/${found.session.id}`),
       }
     : {};
 }

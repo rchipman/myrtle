@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import {
@@ -95,7 +96,8 @@ export async function generateMetadata({
   return found
     ? {
         title: `${found.subject.name} · Deep dive`,
-        description: found.dive.dek,
+        description: describe(found.dive.dek),
+        ...canonical(`/deep-dives/${found.dive.id}`),
       }
     : {};
 }

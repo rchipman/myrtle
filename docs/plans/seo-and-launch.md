@@ -42,11 +42,11 @@ early 2027. Myrtle is free, has no ads and needs no account
 
 ## Before launch: the foundations (do now, cheap)
 
-- [ ] `src/app/sitemap.ts`: every public page. Leave out /status, /narrators,
+- [x] `src/app/sitemap.ts`: every public page. Leave out /status, /narrators,
       /journey/\* and anything else marked `robots: { index: false }`.
-- [ ] `src/app/robots.ts`: allow everything, point at the sitemap, disallow
+- [x] `src/app/robots.ts`: allow everything, point at the sitemap, disallow
       /status and /journey.
-- [ ] `metadataBase` in the root layout, read from one constant for the site
+- [x] `metadataBase` in the root layout, read from one constant for the site
       URL, so the domain move is a one-line change. The same constant
       replaces the myrtle.tinyforestlabs.com links in book-art.ts and
       era-door.ts.
@@ -57,8 +57,9 @@ early 2027. Myrtle is free, has no ads and needs no account
   - books and chapters use the book's painting;
   - people and places use their medallion or picture;
   - eras use the era sketch.
-- [ ] Canonical URLs on pages that can be reached two ways (chapter pages
-      with query strings, glossary keys).
+- [x] Canonical URLs (2026-12-14): every indexable page names its own
+      address through src/lib/seo.ts; the open-book test points at its idea
+      page. npm run check:pages checks it on every page kind.
 - [ ] Check every page type for a unique, specific title and a description
       under 160 characters that answers the searcher's question. For
       example, a person's description says who they were in one line, not

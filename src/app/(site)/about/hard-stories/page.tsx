@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { bibleHref } from "@/lib/bible/bible-href";
@@ -11,6 +12,7 @@ import { SectionHeading } from "@/components/myrtle/section-heading";
 
 export const metadata: Metadata = {
   title: "Why the Bible tells hard stories",
+  ...canonical("/about/hard-stories"),
   description:
     "Some chapters of the Bible tell of war, abuse and grief. Why the Bible tells them, and how Myrtle's notes on these chapters work.",
 };

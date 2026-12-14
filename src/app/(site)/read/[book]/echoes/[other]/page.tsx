@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import Image from "next/image";
@@ -77,7 +78,10 @@ export async function generateMetadata({
   return found
     ? {
         title: `${found.book.title} and ${found.other.name}`,
-        description: `The verses of ${found.book.title} that readers linked to ${found.other.name}, side by side.`,
+        description: describe(
+          `The verses of ${found.book.title} that readers linked to ${found.other.name}, side by side.`,
+        ),
+        ...canonical(`/read/${p.book}/echoes/${p.other}`),
       }
     : {};
 }

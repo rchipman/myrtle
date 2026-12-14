@@ -46,6 +46,7 @@ export const metadata: Metadata = {
   title: "Generated art",
   description:
     "Every picture on Myrtle made with an AI image model, sorted by the model that made it, with the pages where each one shows.",
+  robots: { index: false },
 };
 
 /** What each scene shows, in a few words. */

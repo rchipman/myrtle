@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import { shareCard } from "@/lib/share";
 import { bookArt } from "@/lib/book-art";
 import Link from "@/components/myrtle/link";
@@ -88,6 +89,7 @@ export async function generateMetadata({
   if (!at) return {};
   return {
     title: `${at[0].name} ${at[1]}`,
+    ...canonical(bibleHref(at[0].osis, at[1])),
     ...shareCard(bookArt(bookSlug(at[0]), "hero")?.image),
   };
 }

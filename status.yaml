@@ -731,14 +731,14 @@ items:
     detail: "Myrtle first: dependency advisories (npm audit), response headers (CSP, HSTS, frame, referrer, content type), no secrets in the client bundle or repo (gitleaks already runs in pre-commit), API routes checked for input limits, then a check that fails on new problems. Then into the kit with the app's own settings."
   - id: tfl-kit-seo
     title: "The TFL kit gets a search check (SEO), built and passed in Myrtle first"
-    state: todo
+    state: doing
     stream: tooling
     milestone: release-2
     size: m
     owner: claude
     asked: 2026-12-14
     quote: maybe tfl-kit-seo as well?
-    detail: "Myrtle first: every page kind has a unique title and description, a canonical URL, Open Graph and share image, one h1, lang, and structured data where it fits; sitemap.xml and robots.txt cover every public page and leave out /tfl; no broken internal links (check:links exists). Added to the same browser pass as the WCAG and security checks (npm run check:pages), then into the kit."
+    detail: "Rob said start 2026-12-14. Built in Myrtle inside npm run check:pages (light pass): unique title, 50 to 160 character description, canonical, share card, lang and one h1 per page kind; sitemap covers every indexable page and leaves out noindex and /tfl; robots.txt points at it. First run found 23, all fixed with no visible change: every indexable page now names its canonical (src/lib/seo.ts), long descriptions are cut at a word, My Journey, report and generated-art are noindex, and path steps are in the sitemap. Left: chapters share the site description (1,189 pages want their own line), structured data, then into the kit."
   - id: tfl-kit-db
     title: "The TFL kit gets a database check, planned for Myrtle's Supabase (Attic deferred)"
     state: todo

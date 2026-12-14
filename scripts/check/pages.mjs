@@ -9,6 +9,10 @@
  *     plus page errors (status item tfl-kit-security).
  *   - privacy: any host a page talks to that is not on the allow list in
  *     pages.json, and any cookie it sets (status item tfl-kit-privacy).
+ *   - search (light theme only): a unique title, a description of 50 to 160
+ *     characters, a canonical URL, a share card, lang and one h1 on each page
+ *     kind; the sitemap lists every indexable kind and nothing marked
+ *     noindex or under /tfl; robots.txt points at it (status item tfl-kit-seo).
  * Fails on any problem not accepted in scripts/check/pages-baseline.json.
  *
  *   npm run check:pages               after `npm run build`
@@ -81,6 +85,34 @@ const allowed = (host) =>
     h.startsWith("*.") ? host.endsWith(h.slice(1)) : host === h,
   );
 const hostsSeen = new Set();
+/** Search: what each page kind says about itself, read in the light pass. */
+const seo = {};
+let siteFiles = { robots: "", sitemap: "" };
+const readSeo = () => {
+  const meta = (sel) =>
+    document.querySelector(sel)?.getAttribute("content") ?? "";
+  return {
+    title: document.title.trim(),
+    description: meta('meta[name="description"]').trim(),
+    canonical: document.querySelector('link[rel="canonical"]')?.href ?? "",
+    ogTitle: meta('meta[property="og:title"]'),
+    ogImage: meta('meta[property="og:image"]'),
+    card: meta('meta[name="twitter:card"]'),
+    lang: document.documentElement.lang,
+    h1: document.querySelectorAll("h1").length,
+    noindex: /noindex/i.test(meta('meta[name="robots"]')),
+    jsonLd: [
+      ...document.querySelectorAll('script[type="application/ld+json"]'),
+    ].flatMap((s) => {
+      try {
+        const j = JSON.parse(s.textContent);
+        return [j["@graph"] ?? j].flat().map((x) => x["@type"]);
+      } catch {
+        return ["invalid"];
+      }
+    }),
+  };
+};
 
 const browser = await chromium.launch();
 try {
@@ -151,6 +183,8 @@ try {
           text: `sets cookies ${cookies.map((c) => `${c.name} (${c.domain})`).join(", ")}`,
         });
       await context.clearCookies();
+      if (theme === "light")
+        seo[kind] = { path, ...(await page.evaluate(readSeo)) };
       await page.addScriptTag({ content: AXE });
       const result = await page.evaluate(
         (tags) =>
@@ -172,11 +206,83 @@ try {
     }
     await context.close();
   }
+  siteFiles = {
+    robots: await fetch(`${base}/robots.txt`).then((r) =>
+      r.ok ? r.text() : "",
+    ),
+    sitemap: await fetch(`${base}/sitemap.xml`).then((r) =>
+      r.ok ? r.text() : "",
+    ),
+  };
 } finally {
   await browser.close();
   stop();
 }
 
+// Search: per page kind, then the sitemap and robots.txt.
+const seoAdd = (kind, rule, text) =>
+  add({ kind, theme: "light", rule, impact: "search", text });
+const titles = new Map();
+for (const [kind, s] of Object.entries(seo)) {
+  const dupe = titles.get(s.title);
+  titles.set(s.title, kind);
+  if (!s.lang) seoAdd(kind, "seo-lang", "no lang on <html>");
+  if (s.h1 !== 1) seoAdd(kind, "seo-h1", `${s.h1} h1 elements, want 1`);
+  if (s.noindex) continue; // private pages need no search fields
+  if (!s.title) seoAdd(kind, "seo-title", "no title");
+  else if (dupe)
+    seoAdd(kind, "seo-title", `same title as ${dupe}: "${s.title}"`);
+  const d = s.description.length;
+  if (d < 50 || d > 160)
+    seoAdd(
+      kind,
+      "seo-description",
+      d ? `description is ${d} characters, want 50 to 160` : "no description",
+    );
+  if (!s.canonical) seoAdd(kind, "seo-canonical", "no canonical URL");
+  if (!s.ogTitle || !s.ogImage || !s.card)
+    seoAdd(
+      kind,
+      "seo-share",
+      `share card missing ${[!s.ogTitle && "og:title", !s.ogImage && "og:image", !s.card && "twitter:card"].filter(Boolean).join(", ")}`,
+    );
+  if (s.jsonLd.includes("invalid"))
+    seoAdd(kind, "seo-structured", "JSON-LD that does not parse");
+}
+{
+  const { robots, sitemap } = siteFiles;
+  if (!robots) seoAdd("site", "seo-robots", "no /robots.txt");
+  else {
+    if (!/^sitemap:/im.test(robots))
+      seoAdd("site", "seo-robots", "robots.txt does not point at the sitemap");
+    if (/^disallow:\s*\/\s*$/im.test(robots))
+      seoAdd("site", "seo-robots", "robots.txt disallows the whole site");
+  }
+  if (!sitemap) seoAdd("site", "seo-sitemap", "no /sitemap.xml");
+  else {
+    const paths = new Set(
+      [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(
+        (m) => new URL(m[1].trim()).pathname.replace(/\/$/, "") || "/",
+      ),
+    );
+    const leaks = [...paths].filter((p) => p.startsWith("/tfl"));
+    if (leaks.length)
+      seoAdd(
+        "site",
+        "seo-sitemap",
+        `sitemap lists ${leaks.length} /tfl page(s)`,
+      );
+    for (const [kind, s] of Object.entries(seo)) {
+      // a page whose canonical is another page is covered by that one
+      const own = s.canonical ? new URL(s.canonical).pathname : s.path;
+      const listed = paths.has(own);
+      if (s.noindex && paths.has(s.path))
+        seoAdd(kind, "seo-sitemap", `${s.path} is noindex but in the sitemap`);
+      if (!s.noindex && !listed)
+        seoAdd(kind, "seo-sitemap", `${own} is not in the sitemap`);
+    }
+  }
+}
 const fresh = findings.filter((f) => !known.has(f.key));
 if (jsonOut) writeFileSync(jsonOut, JSON.stringify(findings, null, 2));
 const byRule = new Map();

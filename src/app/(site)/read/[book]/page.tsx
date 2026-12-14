@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
 import Image from "next/image";
@@ -76,7 +77,8 @@ export async function generateMetadata({
   if (!book) return {};
   return {
     title: book.title,
-    description: book.bigIdea,
+    description: describe(book.bigIdea),
+    ...canonical(`/read/${book.id}`),
     ...shareCard(bookArt(book.id, "hero")?.image),
   };
 }

@@ -7,7 +7,7 @@ import {
   visibleFourGospels,
 } from "@/lib/content/four-gospels";
 import { isVisible } from "@/lib/content/load";
-import { visiblePaths } from "@/lib/content/paths";
+import { sessionIds, visiblePaths } from "@/lib/content/paths";
 import {
   getContent,
   visibleBooks,
@@ -56,5 +56,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const e of getContent().entities.filter(isVisible))
     paths.push(`/glossary/${glossaryKey(e.kind, e.id)}`);
   for (const p of visiblePaths()) paths.push(pathHref(p.id));
+  for (const s of sessionIds()) paths.push(`/path/${s}`);
   return [...new Set(paths)].map((p) => ({ url: `${SITE_URL}${p}` }));
 }

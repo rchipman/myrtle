@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { FEEDBACK_EMAIL } from "@/lib/feedback";
 import { LEGAL_LINK, LegalPage, type LegalSection } from "../legal-page";
 
 export const metadata: Metadata = {
   title: "Privacy",
+  ...canonical("/privacy"),
   description:
     "What Myrtle keeps, where it keeps it, and who else sees anything: in short, your reading stays on your device.",
 };

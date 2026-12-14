@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { PathChoiceCard, pathAward } from "@/components/path/path-choice-card";
 import { visiblePaths } from "@/lib/content/paths";
@@ -6,6 +7,7 @@ import { journeyAwards } from "@/lib/content/site-content";
 
 export const metadata: Metadata = {
   title: "Paths",
+  ...canonical("/paths"),
   description:
     "Guided paths through the Bible: the whole story, and shorter paths on one theme, each with its own award.",
 };

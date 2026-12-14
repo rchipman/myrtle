@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
@@ -55,7 +56,9 @@ export async function generateMetadata({
   return found
     ? {
         title: `${found.idea.title} · ${found.book.title}`,
-        description: stripEmphasis(found.idea.body[0]).slice(0, 180),
+        description: describe(stripEmphasis(found.idea.body[0])),
+        // the open-book test shows the same idea: the idea page is the one
+        ...canonical(`/read/${found.book.id}/${found.idea.id}`),
       }
     : {};
 }

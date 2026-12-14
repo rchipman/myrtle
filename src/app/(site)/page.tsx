@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Image from "next/image";
 import Link from "@/components/myrtle/link";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
@@ -58,6 +60,9 @@ function VerseLink({ r, children }: { r: string; children: string }) {
     </Link>
   );
 }
+
+/** The home page's own address; title and description come from the root layout. */
+export const metadata: Metadata = canonical("/");
 
 export default function Home() {
   // One card at a time: a fact tied to what the reader is in, or a verse.

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import { glossed } from "@/components/myrtle/glossed";
 import { notFound } from "next/navigation";
 import { ClaimLine } from "@/components/myrtle/claim-line";
@@ -32,7 +33,11 @@ export async function generateMetadata({
 }: PageProps<"/reference/[id]">): Promise<Metadata> {
   const entry = visibleReferenceEntry((await params).id);
   return entry
-    ? { title: `${entry.term} · Then & Now`, description: entry.summary }
+    ? {
+        title: `${entry.term} · Then & Now`,
+        description: describe(entry.summary),
+        ...canonical(`/reference/${entry.id}`),
+      }
     : {};
 }
 

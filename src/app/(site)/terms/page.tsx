@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { FEEDBACK_EMAIL } from "@/lib/feedback";
 import { LEGAL_LINK, LegalPage, type LegalSection } from "../legal-page";
 
 export const metadata: Metadata = {
   title: "Terms",
+  ...canonical("/terms"),
   description:
     "The plain terms for using Myrtle: free to use, what you may reuse, and what Myrtle does not promise.",
 };

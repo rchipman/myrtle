@@ -1,5 +1,6 @@
 import { bibleHref } from "@/lib/bible/bible-href";
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import {
   SoundLibrary,
   type LibraryClip,
@@ -9,6 +10,7 @@ import { allBeds } from "@/lib/content/sound-beds";
 
 export const metadata: Metadata = {
   title: "Sounds and music",
+  ...canonical("/sounds"),
   description:
     "The music and the sounds of the scene that play under Myrtle's readings, each with its composer or recordist and license, to hear on its own.",
 };

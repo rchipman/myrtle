@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { PathBoard } from "@/components/path/path-board";
 import { PathProvider } from "@/components/path/path-context";
 import { pathIndex, visiblePath, visiblePaths } from "@/lib/content/paths";
-import { MAIN_PATH } from "@/lib/path-href";
+import { MAIN_PATH, pathHref } from "@/lib/path-href";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -18,7 +19,11 @@ export async function generateMetadata({
 }: PageProps<"/paths/[path]">): Promise<Metadata> {
   const path = visiblePath((await params).path);
   return path
-    ? { title: `${path.title} · The Path`, description: path.summary }
+    ? {
+        title: `${path.title} · The Path`,
+        description: describe(path.summary),
+        ...canonical(pathHref(path.id)),
+      }
     : {};
 }
 

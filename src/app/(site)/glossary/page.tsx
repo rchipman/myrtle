@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import { GlossaryBrowser } from "@/components/myrtle/glossary-browser";
 import {
   GLOSSARY_GROUPS,
@@ -8,6 +9,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Glossary",
+  ...canonical("/glossary"),
   description:
     "Every person, place, object and idea in Myrtle, and the old measures, money, times and customs, from A to Z.",
 };

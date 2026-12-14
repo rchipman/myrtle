@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { Fragment } from "react";
 import { EraArt } from "@/components/atlas/atlas-timeline";
@@ -72,8 +73,15 @@ export function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: PageProps<"/glossary/[key]">): Promise<Metadata> {
-  const e = byKey((await params).key);
-  return e ? { title: e.name, description: e.summary } : {};
+  const key = (await params).key;
+  const e = byKey(key);
+  return e
+    ? {
+        title: e.name,
+        description: describe(e.summary),
+        ...canonical(`/glossary/${key}`),
+      }
+    : {};
 }
 
 /** The page depends wholly on the URL; opting out lets `notFound()` return a real 404. */

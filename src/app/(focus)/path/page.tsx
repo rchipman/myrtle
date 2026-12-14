@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { FocusBar } from "@/components/shell/focus-bar";
 import { visiblePath } from "@/lib/content/paths";
 import { PathBoard } from "@/components/path/path-board";
 
-export const metadata: Metadata = { title: "The Path" };
+export const metadata: Metadata = {
+  title: "The Path",
+  ...canonical("/path"),
+};
 
 /**
  * The guided path's front door, full screen like a game board: every session

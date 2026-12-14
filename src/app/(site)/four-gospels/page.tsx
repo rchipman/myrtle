@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { ClaimLine } from "@/components/myrtle/claim-line";
@@ -12,7 +13,10 @@ import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { formatRef } from "@/lib/bible/reference";
-import { visibleFourGospels } from "@/lib/content/four-gospels";
+import {
+  FOUR_GOSPELS_HREF,
+  visibleFourGospels,
+} from "@/lib/content/four-gospels";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { claimSourceIds } from "@/lib/content/read";
 import {
@@ -30,7 +34,13 @@ import { cn } from "@/lib/cn";
 
 export async function generateMetadata(): Promise<Metadata> {
   const page = visibleFourGospels();
-  return page ? { title: page.title, description: page.dek } : {};
+  return page
+    ? {
+        title: page.title,
+        description: describe(page.dek),
+        ...canonical(FOUR_GOSPELS_HREF),
+      }
+    : {};
 }
 
 const GOSPEL_NAME: Record<GospelId, string> = {

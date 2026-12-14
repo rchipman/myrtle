@@ -29,7 +29,9 @@
       "id": "seo",
       "name": "Search (SEO)",
       "item": "tfl-kit-seo",
-      "does": "Planned: each page kind has a title, description, canonical, share card, one h1 and lang; sitemap and robots cover the public pages."
+      "does": "In the same pass, each page kind: a unique title, a description of 50 to 160 characters, a canonical URL, a share card, lang and one h1; the sitemap lists every indexable page and nothing noindex or under /tfl; robots.txt points at it.",
+      "command": "npm run check:pages",
+      "log": "docs/plans/pages-log.jsonl"
     },
     {
       "id": "privacy",

@@ -14,6 +14,7 @@ import {
 import { glossed } from "@/components/myrtle/glossed";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import Image from "next/image";
 import { CoverFan } from "@/components/myrtle/cover-fan";
@@ -42,6 +43,7 @@ import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 export const metadata: Metadata = {
   title: "Read",
+  ...canonical("/read"),
   description:
     "Every book of the Bible, its arcs and its big ideas, boiled down.",
 };

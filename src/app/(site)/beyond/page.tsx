@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { ArrowRight } from "lucide-react";
 import { pathHref } from "@/lib/path-href";
@@ -6,6 +7,7 @@ import { CARD } from "@/lib/ui";
 
 export const metadata: Metadata = {
   title: "Beyond",
+  ...canonical("/beyond"),
   description:
     "What's coming to Myrtle beyond the 66 books: the books left out, where scholars disagree, the original languages, and the world around the Bible.",
 };
