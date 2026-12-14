@@ -304,6 +304,14 @@ items:
     done: 2026-12-13
     quote: "also we should give then the option of swapping between BSB and KJV as well"
     detail: Built on QuoteBlock in a new bare (borderless) look, so speech, the BSB/KJV switch and Listen come with it; passages of several verses read as one quote. Rob also asked for the audio option, so it is familiar.
+  - id: echoes-passage-numbers
+    title: On the echoes page a passage of several verses carries its verse numbers, and the gold-words key is said once in the footnote
+    stream: design
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+    quote: "when its a passage, it needs verse numbers added ... you can drop the 'words of god are in gold' to the bottom footnote"
   - id: key-idea-images-review
     title: "Review every book's key ideas and make sure each has a picture"
     stream: art

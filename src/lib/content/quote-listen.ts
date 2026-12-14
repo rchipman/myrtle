@@ -10,6 +10,7 @@ import "server-only";
 import type { Bed } from "@/components/bible/sound-bed";
 import { parseRef } from "@/lib/bible/reference";
 import {
+  getPassage,
   passageText,
   quoteAlternate,
   quoteSegments,
@@ -93,5 +94,29 @@ export function passageQuote(ref: string) {
   const text = parsed ? passageText("BSB", parsed) : "";
   if (!text) return undefined;
   const q = { ref, translation: "BSB" as const, text };
-  return { ...q, ...quoteExtras(q) };
+  const extras = quoteExtras(q);
+  return {
+    ...q,
+    ...extras,
+    numbers: verseNumbers("BSB", ref),
+    alt: extras.alt && {
+      ...extras.alt,
+      numbers: verseNumbers(extras.alt.translation, ref),
+    },
+  };
+}
+
+/**
+ * Where each verse of a passage starts in passageText's joined text, for its
+ * numbers; none for a single verse.
+ */
+function verseNumbers(translation: Translation, ref: string) {
+  const verses = getPassage(translation, ref).filter((v) => !v.omitted);
+  if (verses.length < 2) return undefined;
+  let at = 0;
+  return verses.map((v) => {
+    const mark = { at, n: v.verse };
+    at += v.text.length + 1;
+    return mark;
+  });
 }

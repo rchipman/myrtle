@@ -8,10 +8,14 @@ import { SPEAKERS, type Speaker, type SpeechSegment } from "@/lib/speech";
 export function SpeechText({
   text,
   segments,
+  numbers,
 }: {
   text: string;
   segments?: readonly SpeechSegment[];
+  /** Where each verse starts in `text`, to number a passage (VerseNumber). */
+  numbers?: readonly VerseNumber[];
 }) {
+  if (numbers?.length) return numbered(text, segments, numbers);
   if (!segments) return text;
   return segments.map((s, i) =>
     s.who ? (
@@ -27,6 +31,57 @@ export function SpeechText({
       s.text
     ),
   );
+}
+
+/** A verse's number and the offset in the passage's text where it starts. */
+export type VerseNumber = { at: number; n: number };
+
+const Num = ({ n }: { n: number }) => (
+  <sup className="mr-0.5 font-sans text-[0.65em] text-ink-muted not-italic tabular-nums">
+    {n}
+  </sup>
+);
+
+/**
+ * The passage with its verse numbers set in (Rob, 2026-12-13: "when its a
+ * passage, it needs verse numbers"): each run is cut where a verse starts,
+ * keeping its speaker or dialogue style on both sides of the number.
+ */
+function numbered(
+  text: string,
+  segments: readonly SpeechSegment[] | undefined,
+  numbers: readonly VerseNumber[],
+) {
+  const runs = segments ?? [{ text }];
+  const out: React.ReactNode[] = [];
+  let at = 0;
+  let k = 0;
+  const wrap = (s: SpeechSegment, t: string, key: number) =>
+    s.who ? (
+      <span key={key} className="speech-divine" data-who={s.who}>
+        {t}
+      </span>
+    ) : s.said ? (
+      <span key={key} className="dialogue">
+        {t}
+      </span>
+    ) : (
+      <span key={key}>{t}</span>
+    );
+  for (const s of runs) {
+    const end = at + s.text.length;
+    let from = at;
+    for (const m of numbers)
+      if (m.at >= at && m.at < end) {
+        if (m.at > from)
+          out.push(wrap(s, s.text.slice(from - at, m.at - at), k++));
+        out.push(<Num key={k++} n={m.n} />);
+        from = m.at;
+      }
+    if (from < end) out.push(wrap(s, s.text.slice(from - at), k++));
+    at = end;
+  }
+  return out;
 }
 
 /**

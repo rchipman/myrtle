@@ -7,7 +7,7 @@ import { readMix, type Mix } from "@/components/bible/sound-mix";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { hasDivine, type SpeechSegment } from "@/lib/speech";
-import { speechLegend, SpeechText } from "./speech-text";
+import { speechLegend, SpeechText, type VerseNumber } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
 import { TranslationSwitch, useTranslation } from "./translation-switch";
 import { TextNoteMark } from "./text-note";
@@ -22,6 +22,8 @@ export type QuoteView = {
   listen?: Listen;
   /** A "Did you know?" note on a debated passage (textNoteFor, server-side). */
   note?: string;
+  /** Where each verse starts, to number a passage of several. */
+  numbers?: VerseNumber[];
   /**
    * The same verses in the other translation (quoteAlternate, server-side),
    * shown instead when the reader has chosen it in the My Journey menu.
@@ -32,6 +34,7 @@ export type QuoteView = {
     segments?: SpeechSegment[];
     listen?: Listen;
     note?: string;
+    numbers?: VerseNumber[];
   };
 };
 
@@ -69,7 +72,8 @@ export function QuoteBlock({
   /**
    * No rule, book mark or reference: the words and their controls alone, for
    * a page that frames and names each passage itself, like the echoes page
-   * (Rob, 2026-12-13: "a borderless version of the quote component").
+   * (Rob, 2026-12-13: "a borderless version of the quote component"). The
+   * key to the coloured words is left to the page, said once (speechLegend).
    */
   bare?: boolean;
   className?: string;
@@ -160,7 +164,11 @@ function Passage({
           className="read-scripture text-read-0 leading-read text-ink italic"
         >
           <p>
-            <SpeechText text={v.text} segments={v.segments} />
+            <SpeechText
+              text={v.text}
+              segments={v.segments}
+              numbers={v.numbers}
+            />
           </p>
         </blockquote>
       ))}
@@ -195,7 +203,7 @@ function Passage({
             className="ml-auto"
           />
         )}
-        {versions.some((v) => hasDivine(v.segments)) && (
+        {!bare && versions.some((v) => hasDivine(v.segments)) && (
           <span className="basis-full">
             {speechLegend(
               versions.flatMap((v) => v.segments ?? []).map((s) => s.who),

@@ -14,6 +14,7 @@ import { BookCover as LeatherBook } from "@/components/progress/journey-row";
 import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { speechLegend } from "@/components/myrtle/speech-text";
 import { passageQuote } from "@/lib/content/quote-listen";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import {
@@ -499,7 +500,8 @@ export default async function EchoesPage({
       >
         <span aria-hidden>* </span>Cross-references from OpenBible.info, kept
         where readers voted them useful. They link by theme and wording, so most
-        are echoes rather than quotations; the most voted link comes first.
+        are echoes rather than quotations; the most voted link comes first.{" "}
+        {speechLegend()}
       </p>
     </div>
   );
