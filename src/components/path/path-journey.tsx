@@ -276,6 +276,15 @@ export function PathJourney({
     : `transform ${travelMs}ms cubic-bezier(.65,0,.35,1)`;
 
   const onKey = (e: KeyboardEvent) => {
+    // Keys meant for something open over the map (the passport turning its
+    // pages) leave the road where it is, including ones bubbling up through
+    // a portal from outside the map.
+    if (
+      e.defaultPrevented ||
+      !e.currentTarget.contains(e.target as Node) ||
+      document.querySelector('[role="dialog"][aria-modal="true"]')
+    )
+      return;
     if (e.key === "ArrowRight") go(sel + 1);
     else if (e.key === "ArrowLeft") go(sel - 1);
     else return;
@@ -896,24 +905,72 @@ function Controls({
   const stop = stops[sel];
   const state = states[sel];
   const prev = states[sel - 1];
-  // On a phone the dots can outrun the strip (Rob, 2026-12-10: the first
-  // was cut off): "safe center" starts it at the left when it overflows,
-  // and the chosen dot is scrolled into view within the strip.
-  const strip = useRef<HTMLOListElement>(null);
-  useEffect(() => {
-    const ol = strip.current;
-    const dot = ol?.children[sel] as HTMLElement | undefined;
-    if (!ol || !dot) return;
-    ol.scrollTo({
-      left: dot.offsetLeft - ol.clientWidth / 2 + dot.offsetWidth / 2,
-      behavior: "smooth",
-    });
-  }, [sel]);
+  // Only the stops near the chosen one, with the first and the last at the
+  // ends and a gap mark for the stops between (Rob, 2026-12-13: "doesnt need
+  // to show every single step"); the chosen stop always in the middle, the
+  // ones before it filling leftward and the ones after rightward ("the
+  // current step should always be in the center").
+  const span = narrow ? 2 : 4;
+  const last = stops.length - 1;
+  const lo = Math.max(0, sel - span);
+  const hi = Math.min(last, sel + span);
+  type Slot = number | "gap";
+  const before: Slot[] = [
+    ...(lo > 0 ? [0, ...(lo > 1 ? (["gap"] as const) : [])] : []),
+    ...Array.from({ length: sel - lo }, (_, k) => lo + k),
+  ];
+  const after: Slot[] = [
+    ...Array.from({ length: hi - sel }, (_, k) => sel + 1 + k),
+    ...(hi < last ? [...(hi < last - 1 ? (["gap"] as const) : []), last] : []),
+  ];
+  const dot = (i: Slot, k: number) => {
+    if (i === "gap")
+      return (
+        <span
+          key={`gap-${k}`}
+          aria-hidden
+          className="px-0.5 font-ui text-xs text-ink-muted"
+        >
+          …
+        </span>
+      );
+    const s = stops[i];
+    const st = states[i];
+    return (
+      <button
+        key={s.id}
+        type="button"
+        onClick={() => go(i)}
+        aria-label={`Stop ${s.n}: ${s.title}`}
+        aria-current={i === sel ? "step" : undefined}
+        title={s.title}
+        className={cn(
+          "grid shrink-0 place-items-center rounded-full border transition-all",
+          narrow ? "size-5" : "size-7",
+          i === sel
+            ? "mx-1 scale-125 border-ink bg-ink text-on-ink"
+            : st.mastered
+              ? "border-ink bg-surface text-ink"
+              : st.open
+                ? "border-ink-muted bg-surface-raised text-ink-muted"
+                : "border-dashed border-rule-strong bg-transparent text-ink-muted",
+        )}
+      >
+        {st.mastered ? (
+          <Check className={narrow ? "size-3" : "size-3.5"} strokeWidth={3} />
+        ) : (
+          !narrow && (
+            <span className="font-ui text-[0.6875rem] tabular-nums">{s.n}</span>
+          )
+        )}
+      </button>
+    );
+  };
   const arrow =
     "grid size-10 shrink-0 place-items-center rounded-full border border-rule-strong bg-surface-raised text-ink transition-colors hover:border-ink disabled:opacity-40 disabled:hover:border-rule-strong";
   return (
     <div className="relative border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6">
-      <div className="flex items-center gap-3">
+      <div className="mx-auto flex max-w-3xl items-center gap-3">
         <button
           type="button"
           className={arrow}
@@ -923,48 +980,14 @@ function Controls({
         >
           <ChevronLeft className="size-5" />
         </button>
-        <ol
-          ref={strip}
-          className="relative flex min-w-0 flex-1 items-center justify-[safe_center] gap-1 overflow-x-auto px-1.5 py-1.5 [scrollbar-width:none] sm:gap-1.5"
-        >
-          {stops.map((s, i) => {
-            const st = states[i];
-            return (
-              <li key={s.id}>
-                <button
-                  type="button"
-                  onClick={() => go(i)}
-                  aria-label={`Stop ${s.n}: ${s.title}`}
-                  aria-current={i === sel ? "step" : undefined}
-                  title={s.title}
-                  className={cn(
-                    "grid place-items-center rounded-full border transition-all",
-                    narrow ? "size-5" : "size-7",
-                    i === sel
-                      ? "scale-125 border-ink bg-ink text-on-ink"
-                      : st.mastered
-                        ? "border-ink bg-surface text-ink"
-                        : st.open
-                          ? "border-ink-muted bg-surface-raised text-ink-muted"
-                          : "border-dashed border-rule-strong bg-transparent text-ink-muted",
-                  )}
-                >
-                  {st.mastered ? (
-                    <Check
-                      className={narrow ? "size-3" : "size-3.5"}
-                      strokeWidth={3}
-                    />
-                  ) : (
-                    !narrow && (
-                      <span className="font-ui text-[0.6875rem] tabular-nums">
-                        {s.n}
-                      </span>
-                    )
-                  )}
-                </button>
-              </li>
-            );
-          })}
+        <ol className="grid min-w-0 flex-1 grid-cols-[1fr_auto_1fr] items-center gap-1 py-1.5 sm:gap-1.5">
+          <li className="flex items-center justify-end gap-1 sm:gap-1.5">
+            {before.map(dot)}
+          </li>
+          <li>{dot(sel, -1)}</li>
+          <li className="flex items-center justify-start gap-1 sm:gap-1.5">
+            {after.map(dot)}
+          </li>
         </ol>
         <button
           type="button"

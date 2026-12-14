@@ -203,6 +203,20 @@ items:
     size: m
     owner: claude
     asked: 2026-12-13
+  - id: path-board-keys
+    title: "Path map: arrow keys turning the passport's pages no longer move the road"
+    stream: paths
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+  - id: path-board-dots
+    title: "Path map: the stop dots centred, the current stop always in the middle, only nearby stops plus first and last"
+    stream: paths
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
   - id: path-board-passport
     title: Path board, the tiny passport with its donut in the top controls, in the same place as on a step
     state: done
