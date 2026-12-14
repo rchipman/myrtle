@@ -1066,11 +1066,11 @@ function Controls({
         key={s.id}
         type="button"
         onClick={() => go(i)}
-        aria-label={`Stop ${s.n}: ${s.title}`}
+        aria-label={`Stop ${s.n}: ${s.title}${st.mastered ? ", stamped" : ""}`}
         aria-current={i === sel ? "step" : undefined}
         title={s.title}
         className={cn(
-          "grid shrink-0 place-items-center rounded-full border transition-all",
+          "relative grid shrink-0 place-items-center rounded-full border transition-all",
           narrow ? "size-6" : "size-7",
           i === sel
             ? "mx-1 scale-125 border-ink bg-ink text-on-ink"
@@ -1081,17 +1081,27 @@ function Controls({
                 : "border-dashed border-rule-strong bg-transparent text-ink-muted",
         )}
       >
-        {st.mastered ? (
-          <Check className={narrow ? "size-3" : "size-3.5"} strokeWidth={3} />
-        ) : (
-          // numbered on phones too, so a step's change shows (Rob, 2026-12-13)
+        {/* Every dot keeps its number, stamped or not, so where you are
+            reads at a glance however many are done; a stamped one adds a
+            small check badge (Rob, 2026-12-13). */}
+        <span
+          className={cn(
+            "font-ui tabular-nums",
+            narrow ? "text-[0.625rem]" : "text-[0.6875rem]",
+          )}
+        >
+          {s.n}
+        </span>
+        {st.mastered && (
           <span
+            aria-hidden
             className={cn(
-              "font-ui tabular-nums",
-              narrow ? "text-[0.625rem]" : "text-[0.6875rem]",
+              "absolute -top-1 -right-1 grid place-items-center rounded-full border border-surface-raised",
+              i === sel ? "bg-surface text-ink" : "bg-ink text-on-ink",
+              narrow ? "size-3" : "size-3.5",
             )}
           >
-            {s.n}
+            <Check className="size-2" strokeWidth={4} />
           </span>
         )}
       </button>

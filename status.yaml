@@ -224,6 +224,13 @@ items:
     owner: claude
     state: done
     done: 2026-12-13
+  - id: path-dots-keep-numbers
+    title: "Path map stop dots keep their number when stamped, with a small check badge, so where you are reads however many are done"
+    stream: paths
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
   - id: path-stamped-ink-ring
     title: "Path map: a stamped stop's medallion wears an ink ring, no gold ring or flower (those are for awards)"
     stream: paths
