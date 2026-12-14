@@ -369,7 +369,7 @@ export default async function EchoesPage({
                   <span className="block font-read text-lg font-medium text-ink tabular-nums sm:text-read-2">
                     {links}
                   </span>
-                  <span className="mt-0.5 block font-sans text-[8px] tracking-[0.12em] text-ink-muted uppercase sm:text-[10px]">
+                  <span className="-mt-0.5 block font-sans text-[8px] tracking-[0.12em] sm:-mt-1.5 text-ink-muted uppercase sm:text-[10px]">
                     {links === 1 ? "link" : "links"}
                   </span>
                 </span>

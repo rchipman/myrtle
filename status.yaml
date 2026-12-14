@@ -263,6 +263,14 @@ items:
     done: 2026-12-13
     quote: "this component should have a link tot he echoes page ... for this one too"
     detail: A line under each summary opens the strongest pair; each Bible-wide row opens that book with its strongest partner across the testaments.
+  - id: echoes-badge-tight
+    title: On the echoes page the LINKS label sits close under its number
+    stream: design
+    size: s
+    owner: claude
+    state: done
+    done: 2026-12-13
+    quote: "links here should be closer to the number"
   - id: key-idea-images-review
     title: "Review every book's key ideas and make sure each has a picture"
     stream: art
