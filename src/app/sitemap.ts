@@ -37,6 +37,7 @@ const STATIC = [
   "/sources",
   "/beyond",
   "/roadmap",
+  "/support",
   "/about/how-we-built-this",
   "/about/hard-stories",
 ];

@@ -31,6 +31,7 @@ import {
 } from "@/lib/ui";
 import { SectionHeading } from "@/components/myrtle/section-heading";
 import { CloseButton } from "@/components/myrtle/close-button";
+import { KofiButton } from "@/components/myrtle/kofi-button";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { Loading } from "@/components/myrtle/loading";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
@@ -1028,6 +1029,17 @@ export default function DesignPage() {
                   <span className="font-ui text-xs text-ink-muted">md</span>
                 </div>
               </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="kofi"
+            title="Ko-fi button"
+            note="KofiButton: the one way to tip, on Keep Myrtle free (/support). Primary lg, opens ko-fi.com/myrtlebible in a new tab and counts one kofi_click. Never in the reader."
+            height={120}
+          >
+            <Both>
+              <KofiButton />
             </Both>
           </Section>
 

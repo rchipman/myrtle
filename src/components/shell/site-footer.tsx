@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/about/how-we-built-this", label: "How we built this" },
   { href: "/roadmap", label: "Roadmap" },
   { href: "/report", label: "Report a problem" },
+  { href: "/support", label: "Keep Myrtle free" },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms" },
 ];

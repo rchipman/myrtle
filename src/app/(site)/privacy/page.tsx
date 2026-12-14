@@ -37,6 +37,16 @@ const SECTIONS: LegalSection[] = [
     body: [
       "The Atlas map draws its map tiles from OpenFreeMap and its hill shading from a public elevation dataset on Amazon Web Services. Those services receive your IP address when the map loads, as any website you visit would.",
       "Links that leave Myrtle, such as Google Maps views of a place or the GitHub forms on the Report a problem page, take you to those sites, and their own privacy policies apply there.",
+      <>
+        When you press the Ko-fi button on the{" "}
+        <Link href="/support" className={LEGAL_LINK}>
+          Keep Myrtle free
+        </Link>{" "}
+        page, Web Analytics counts one click, named kofi_click, with nothing
+        about you attached. If you leave a tip, Ko-fi and its payment providers
+        handle it under their own privacy policy; we see only what Ko-fi shows
+        us, such as the name and message you choose to give.
+      </>,
     ],
   },
   {
