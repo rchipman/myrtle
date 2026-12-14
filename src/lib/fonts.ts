@@ -31,9 +31,22 @@ export const garamond = EB_Garamond({
 export const imFell = IM_Fell_English({
   subsets: ["latin"],
   weight: "400",
-  style: ["normal", "italic"],
+  style: ["normal"],
   variable: "--font-im-fell",
   display: "swap",
+});
+/**
+ * The italic of the same face, not preloaded: no page sets it in its first
+ * screen (2026-12-14). It declares the same family, "IM Fell English", so
+ * `var(--font-im-fell)` in italic still finds it; it is fetched when used.
+ */
+export const imFellItalic = IM_Fell_English({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["italic"],
+  variable: "--font-im-fell-italic",
+  display: "swap",
+  preload: false,
 });
 export const imFellCanon = IM_Fell_French_Canon({
   subsets: ["latin"],
@@ -59,6 +72,7 @@ export const fontVariables = [
   geistMono,
   garamond,
   imFell,
+  imFellItalic,
   imFellCanon,
   legible,
 ]

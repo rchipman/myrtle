@@ -153,8 +153,7 @@ off here as they ship.
         about 450 KB of scripts come first. Measured in the browser, the
         picture paints at about 0.1 s on this machine.
       - Still to do: the chapter page's hidden second
-        translation, the font files (six, 272 KB, all preloaded), and the
-        JavaScript sizes.
+        translation and the JavaScript sizes.
       - 2026-12-14: the scripture reference parser (about 150 KB of
         JavaScript) no longer goes to the browser. It went to every page
         only because the "Go to Genesis" verse link used it; that link now
@@ -166,6 +165,14 @@ off here as they ship.
         moved out of its HTML into /api/home-cards, prerendered and fetched
         once the card loads (it already waited, invisible, for the reader's
         progress). The home page's HTML went from 568 KB to 363 KB.
+      - 2026-12-14, fonts: every page preloaded five files (239 KB). In the
+        first screen of the home page, a chapter, a book, a key idea and the
+        glossary, IM Fell English italic was never used, so it is its own
+        face now, not preloaded (58 KB less before the first picture); it
+        shares the family name, so italic Fell text still gets it. The
+        other four are used in first screens (Garamond italic on chapters
+        and book pages), so they stay. Left in this step: the hidden second
+        translation and the JavaScript sizes.
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute
