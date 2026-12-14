@@ -80,7 +80,14 @@ export function DonutBadge({ got, of }: { got: number; of: number }) {
  * same fan as My Journey's. An earned card is dropped onto it, and it gives a
  * small bounce as the card lands.
  */
-export function DeckButton({ book }: { book: string }) {
+export function DeckButton({
+  book,
+  width = W,
+}: {
+  book: string;
+  /** The deck's width: small in the top controls, larger on a home card. */
+  width?: number;
+}) {
   const deck = useDeck(book);
   const [open, setOpen] = useState(false);
   const [landed, setLanded] = useState(0);
@@ -107,7 +114,12 @@ export function DeckButton({ book }: { book: string }) {
         onClick={() => setOpen(true)}
         aria-label={`Open this book's deck of cards: ${got} of ${all} collected`}
         data-tip={`Your deck: ${got} of ${all}`}
-        className="group relative grid size-11 shrink-0 place-items-center rounded-full hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        className={cn(
+          "group relative grid shrink-0 place-items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+          width === W
+            ? "size-11 rounded-full hover:bg-ink/5"
+            : "rounded-sm p-(--space-2)",
+        )}
       >
         <span
           key={landed}
@@ -116,7 +128,7 @@ export function DeckButton({ book }: { book: string }) {
             "relative block transition-transform group-hover:-translate-y-0.5",
             landed > 0 && "motion-safe:animate-[deck-land_.45s_ease-out]",
           )}
-          style={{ width: W, height: (W * 7) / 5 }}
+          style={{ width, height: (width * 7) / 5 }}
         >
           {/* a little fan behind, as the Journey's deck shelf, so it reads
             as more than one card (Rob, 2026-12-13) */}
@@ -125,7 +137,7 @@ export function DeckButton({ book }: { book: string }) {
               key={n}
               className="absolute inset-0 rounded-[2px] border border-ink/25 bg-surface-sunken shadow-sm"
               style={{
-                transform: `translate(${n * 2.5}px, ${n * -1.5}px) rotate(${n * 8}deg)`,
+                transform: `translate(${(n * 2.5 * width) / W}px, ${(n * -1.5 * width) / W}px) rotate(${n * 8}deg)`,
               }}
             />
           ))}
@@ -134,9 +146,13 @@ export function DeckButton({ book }: { book: string }) {
           <span className="absolute inset-0 overflow-hidden rounded-[2px] bg-surface-raised shadow-sm">
             <span
               className="absolute top-0 left-0 block origin-top-left"
-              style={{ transform: `scale(${W / DRAWN})` }}
+              style={{ transform: `scale(${width / Math.max(DRAWN, width)})` }}
             >
-              <CardBack back={deck.back} width={DRAWN} simple />
+              <CardBack
+                back={deck.back}
+                width={Math.max(DRAWN, width)}
+                simple={width <= DRAWN}
+              />
             </span>
           </span>
         </span>

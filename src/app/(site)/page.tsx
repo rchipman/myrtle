@@ -7,6 +7,7 @@ import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { DoorCards } from "@/components/home/door-cards";
 import { Hero } from "@/components/home/hero";
 import { PathCard } from "@/components/home/path-card";
+import { HomeCards } from "@/components/home/continue-card";
 import { pathPlain } from "@/lib/path-art";
 import { pathAward } from "@/components/path/path-choice-card";
 import { pathIndex } from "@/lib/content/paths";
@@ -22,7 +23,6 @@ import {
   visibleFacts,
 } from "@/lib/content/site-content";
 import { JOURNEY } from "@/lib/story";
-import { cn } from "@/lib/cn";
 import { verseLink } from "@/lib/bible/verse-link";
 import { passageText } from "@/lib/bible/text-core";
 import { quoteExtras } from "@/lib/content/quote-listen";
@@ -109,15 +109,10 @@ export default function Home() {
       <div className="space-y-(--space-7) lg:space-y-(--space-8)">
         <Hero />
 
-        <div
-          className={cn(
-            "grid grid-cols-1 gap-(--space-5)",
-            card && "lg:grid-cols-2",
-          )}
-        >
-          <PathCard painting={pathPlain("whole-story")} award={award} />
-          {card && <DidYouKnowCard />}
-        </div>
+        <HomeCards
+          path={<PathCard painting={pathPlain("whole-story")} award={award} />}
+          extra={card ? <DidYouKnowCard /> : undefined}
+        />
 
         <section
           id="about"
