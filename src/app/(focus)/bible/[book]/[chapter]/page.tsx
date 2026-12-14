@@ -34,6 +34,7 @@ import { chapterMedals, chapterScenes } from "@/lib/content/chapter-scenes";
 import { ReadingScene } from "@/components/bible/reading-scene";
 import { VerseMenu } from "@/components/bible/verse-menu";
 import { chapterLinks } from "@/lib/content/chapter-links";
+import { chapterEchoes } from "@/lib/content/echo-notes";
 import { bookReflectionSets } from "@/lib/content/reflection-sets";
 import { passageCards } from "@/lib/content/passage-cards";
 import type { Translation } from "@/lib/content/schema";
@@ -259,6 +260,7 @@ export default async function Page({
           links={links}
           at={{ book: id, osis: book.osis, chapter }}
           cards={cards}
+          echoes={chapterEchoes(id, chapter)}
         />
       }
       dock={

@@ -191,6 +191,19 @@ items:
     quote: "Can you do a prophecy tag as well for prophecy's related to Jesus"
     detail: >-
       A tag beside the strength, not a fifth strength: content/echo-notes files get a "prophecy" list of link keys. Tagged when one side is Old Testament, the other New Testament about Jesus, and either the New Testament presents the passage as fulfilled in or pointing to Him (Matt 1:23 > Isa 7:14, Heb 1:5 > Ps 2:7) or Christian reading has long taken it so and the other side tells of Him (Isa 53 > the passion). Not tagged when the Old Testament is only quoted for teaching (Deut 8:3 in the temptation). Badge reads "Prophecy", titled "Read as a prophecy of Jesus", so it names the reading without arguing it. New batches tag as they go (brief.md); a backfill pass covers the ~960 shown Old–New links already written. A Prophecy filter may follow.
+  - id: echo-links-in-reader
+    title: Show each chapter's echo links, with notes and tags, in the Bible reader
+    stream: design
+    size: s
+    owner: claude
+    state: done
+    asked: 2026-12-13
+    done: 2026-12-13
+    quote: "We can add these to the bible text as tooltips as well once we have the DB built up, or as a new echoes card. You can add them now"
+    detail: >-
+      Echoes in Scripture card in the chapter panel: the chapter's quote and
+      allusion links, tagged first, eight shown, each opening its echoes page.
+      Verse tooltips wait for the full set of notes.
   - id: echo-type-story-reversal-tags
     title: Tag echo links that foreshadow Jesus, tell the same story twice, or turn an earlier passage around
     stream: content

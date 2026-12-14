@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 /**
@@ -99,3 +99,84 @@ export const STRENGTH_LABEL: Record<EchoStrength, string> = {
   theme: "Same theme",
   word: "Shared word",
 };
+
+/** One link's tags, as a badge row reads them. */
+export type LinkTags = {
+  prophecy: boolean;
+  promise?: "blessing" | "judgment";
+  law?: "kept" | "broken";
+  foreshadow: boolean;
+  same: boolean;
+  reversal: boolean;
+};
+
+export function linkTags(tagged: EchoTags | null, key: string): LinkTags {
+  return {
+    prophecy: !!tagged?.prophecy.has(key),
+    promise: tagged?.promise[key],
+    law: tagged?.law[key],
+    foreshadow: !!tagged?.foreshadow.has(key),
+    same: !!tagged?.same.has(key),
+    reversal: !!tagged?.reversal.has(key),
+  };
+}
+
+const tagCount = (t: LinkTags) =>
+  [t.prophecy, t.promise, t.law, t.foreshadow, t.same, t.reversal].filter(
+    Boolean,
+  ).length;
+
+/** A link from one chapter to another book, with its note and tags. */
+export type ChapterEcho = {
+  verse: number;
+  from: string;
+  to: string;
+  /** The other book's id, for its echoes page. */
+  other: string;
+  note: string;
+  strength?: EchoStrength;
+  tags: LinkTags;
+};
+
+/**
+ * The chapter's real calls to other books (Rob, 2026-12-13): every quote or
+ * direct link with a note, from each of the book's pair files; tagged links
+ * first, then quotes, then by verse. Loose links stay on the echoes pages.
+ */
+export function chapterEchoes(book: string, chapter: number): ChapterEcho[] {
+  const dir = join(process.cwd(), "content/echo-notes");
+  const books = new Set(readdirSync(join(process.cwd(), "content/books")));
+  const out: ChapterEcho[] = [];
+  for (const f of readdirSync(dir)) {
+    if (!f.startsWith(`${book}-`) || !f.endsWith(".json")) continue;
+    const other = f.slice(book.length + 1, -5);
+    if (!books.has(other)) continue;
+    const doc = JSON.parse(readFileSync(join(dir, f), "utf8")) as {
+      notes: Record<string, string>;
+      strength?: Record<string, EchoStrength>;
+    };
+    const tagged = echoTags(book, other);
+    for (const [key, note] of Object.entries(doc.notes)) {
+      const strength = doc.strength?.[key];
+      if (isLoose(strength)) continue;
+      const [from, to] = key.split(" > ");
+      const m = /\s(\d+):(\d+)/.exec(from);
+      if (!m || Number(m[1]) !== chapter) continue;
+      out.push({
+        verse: Number(m[2]),
+        from,
+        to,
+        other,
+        note,
+        strength,
+        tags: linkTags(tagged, key),
+      });
+    }
+  }
+  return out.sort(
+    (a, b) =>
+      tagCount(b.tags) - tagCount(a.tags) ||
+      Number(b.strength === "quote") - Number(a.strength === "quote") ||
+      a.verse - b.verse,
+  );
+}

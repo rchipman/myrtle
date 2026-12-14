@@ -34,10 +34,11 @@ import {
   echoTags,
   echoStrengths,
   isLoose,
-  STRENGTH_LABEL,
+  linkTags,
   type EchoStrength,
-  type EchoTags,
+  type LinkTags,
 } from "@/lib/content/echo-notes";
+import { StrengthBadge, TagBadges } from "@/components/bible/echo-badges";
 import { EchoReach } from "@/components/bible/echo-reach";
 import { SwapBook, type SwapPick } from "@/components/bible/swap-book";
 import { ChapterJumps } from "@/components/bible/chapter-jumps";
@@ -97,52 +98,6 @@ function Two({ shown, all }: { shown: React.ReactNode; all: React.ReactNode }) {
   );
 }
 
-/** What kind of link this is, beside its reference. */
-function StrengthBadge({ strength }: { strength?: EchoStrength }) {
-  if (!strength) return null;
-  return (
-    <span
-      className={`inline-flex items-center rounded-full border px-1.5 py-px font-sans text-[10px] font-semibold tracking-[0.08em] uppercase ${
-        isLoose(strength)
-          ? "border-dashed border-rule text-ink-muted"
-          : "border-gilt/70 text-ink"
-      }`}
-    >
-      {STRENGTH_LABEL[strength]}
-    </span>
-  );
-}
-
-/** What a link's tags say on hover (Rob, 2026-12-13): named, not argued. */
-const TAG_TIP = {
-  prophecy: "Read as a prophecy of Jesus",
-  blessing: "God keeps a promise",
-  judgment: "God carries out a warning",
-  kept: "A law of Moses kept",
-  broken: "A law of Moses broken",
-  foreshadow: "Read as a picture of Jesus",
-  same: "The same event, told twice",
-  reversal: "The later passage turns the earlier around",
-} as const;
-
-/** A tag beside the strength: Prophecy, Promise or Law. */
-function TagBadge({
-  label,
-  tip,
-}: {
-  label: string;
-  tip: (typeof TAG_TIP)[keyof typeof TAG_TIP];
-}) {
-  return (
-    <span
-      data-tip={tip}
-      className="inline-flex items-center rounded-full border border-gilt bg-gilt/15 px-1.5 py-px font-sans text-[10px] font-semibold tracking-[0.08em] text-ink uppercase"
-    >
-      {label}
-    </span>
-  );
-}
-
 const REF =
   "font-sans text-xs font-semibold text-ink-muted underline decoration-rule underline-offset-4 hover:text-ink hover:decoration-ink";
 
@@ -191,15 +146,6 @@ function StoryTag({ idea, size }: { idea?: ChapterIdea; size: number }) {
   );
 }
 
-type LinkTags = {
-  prophecy: boolean;
-  promise?: EchoTags["promise"][string];
-  law?: EchoTags["law"][string];
-  foreshadow: boolean;
-  same: boolean;
-  reversal: boolean;
-};
-
 function Passage({
   p,
   idea,
@@ -218,16 +164,7 @@ function Passage({
           {p.label}
         </Link>
         <StrengthBadge strength={strength} />
-        {tags.prophecy && <TagBadge label="Prophecy" tip={TAG_TIP.prophecy} />}
-        {tags.promise && (
-          <TagBadge label="Promise" tip={TAG_TIP[tags.promise]} />
-        )}
-        {tags.law && <TagBadge label="Law" tip={TAG_TIP[tags.law]} />}
-        {tags.foreshadow && (
-          <TagBadge label="Foreshadowing" tip={TAG_TIP.foreshadow} />
-        )}
-        {tags.same && <TagBadge label="Same story" tip={TAG_TIP.same} />}
-        {tags.reversal && <TagBadge label="Reversal" tip={TAG_TIP.reversal} />}
+        <TagBadges tags={tags} />
         <StoryTag idea={idea} size={24} />
       </div>
       <Verses label={p.label} verses={p.verses} />
@@ -397,14 +334,7 @@ export default async function EchoesPage({
     const links = r.links
       .map((l) => {
         const key = `${r.from.label} > ${l.label}`;
-        const tags: LinkTags = {
-          prophecy: !!tagged?.prophecy.has(key),
-          promise: tagged?.promise[key],
-          law: tagged?.law[key],
-          foreshadow: !!tagged?.foreshadow.has(key),
-          same: !!tagged?.same.has(key),
-          reversal: !!tagged?.reversal.has(key),
-        };
+        const tags = linkTags(tagged, key);
         return { ...l, strength: rated[key], tags };
       })
       .sort(

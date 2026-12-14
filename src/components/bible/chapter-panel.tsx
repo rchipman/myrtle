@@ -20,6 +20,8 @@ import type {
 } from "@/lib/content/chapter-links";
 import type { ChapterThing } from "@/lib/content/chapter-cues";
 import type { CrossRef } from "@/lib/bible/xrefs";
+import type { ChapterEcho } from "@/lib/content/echo-notes";
+import { StrengthBadge, TagBadges } from "@/components/bible/echo-badges";
 import {
   KeyIdeasHere,
   type KeyIdeaHere,
@@ -159,6 +161,60 @@ function Words({ words }: { words: ChapterWord[] }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+/** How many echoes the panel lists before pointing to the echoes pages. */
+const ECHOES_SHOWN = 8;
+
+/**
+ * The chapter's echoes in other books (Rob, 2026-12-13): quotes and allusions
+ * with Myrtle's note on how they connect and their tags (Prophecy, Promise,
+ * Law, Foreshadowing, Same story, Reversal), tagged ones first. Each opens
+ * its pair's echoes page.
+ */
+function ScriptureEchoes({
+  book,
+  echoes,
+}: {
+  book: string;
+  echoes: ChapterEcho[];
+}) {
+  const shown = echoes.slice(0, ECHOES_SHOWN);
+  const more = echoes.length - shown.length;
+  return (
+    <>
+      <ul className="space-y-3">
+        {shown.map((e) => (
+          <li
+            key={`${e.from} > ${e.to}`}
+            className="now-verse"
+            data-verses={e.verse}
+          >
+            <Link
+              href={`/read/${book}/echoes/${e.other}`}
+              className="-mx-2 block rounded-md px-2 py-1.5 hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              <span className="flex flex-wrap items-center gap-1.5">
+                <span className="type-ui-body text-ink link-underline">
+                  {e.from} → {e.to}
+                </span>
+                <StrengthBadge strength={e.strength} />
+                <TagBadges tags={e.tags} />
+              </span>
+              <span className="mt-0.5 block font-reading text-sm leading-snug text-ink-muted">
+                {e.note}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {more > 0 && (
+        <p className="mt-2 type-ui-caption text-ink-muted">
+          {more} more on the echoes pages, one for each pair of books.
+        </p>
+      )}
+    </>
   );
 }
 
@@ -360,8 +416,11 @@ export function ChapterPanel({
   links,
   at,
   cards,
+  echoes = [],
 }: {
   links: ChapterLinks;
+  /** The chapter's quotes and allusions in other books, with notes and tags. */
+  echoes?: ChapterEcho[];
   /** The chapter, for the reader's own notes and highlights. */
   at: { book: string; osis: string; chapter: number };
   /** The book's key ideas with a card that cover this chapter, to collect
@@ -446,6 +505,11 @@ export function ChapterPanel({
       {myrtle.length > 0 && (
         <Section title="Read more">
           <Links links={myrtle} />
+        </Section>
+      )}
+      {echoes.length > 0 && (
+        <Section title="Echoes in Scripture">
+          <ScriptureEchoes book={links.bookId} echoes={echoes} />
         </Section>
       )}
       {links.sessions.length > 0 && (
