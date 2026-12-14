@@ -3,6 +3,8 @@
 import { ArrowLeft, ArrowRight, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { FocusCard } from "@/components/myrtle/focus-card";
+import { usePath } from "./path-context";
+import { PathPassportButton } from "./path-passport-button";
 import { cn } from "@/lib/cn";
 import type { Backdrop } from "@/components/myrtle/art-swap";
 import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
@@ -67,6 +69,7 @@ export function SessionSteps({
    * so the card itself reads like the opening of a story book. */
   overline: ReactNode;
 }) {
+  const path = usePath();
   const [index, setIndex] = useState(0);
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);
   const scroller = useRef<HTMLDivElement>(null);
@@ -140,6 +143,9 @@ export function SessionSteps({
   return (
     <FocusCard
       className="session-focus"
+      // on a path the passport is the award, not a book's deck (Rob,
+      // 2026-12-13); a session outside a path keeps the deck
+      corner={path ? <PathPassportButton /> : undefined}
       deck={here.book ?? steps.find((st) => st.book)?.book}
       label={title}
       caption={

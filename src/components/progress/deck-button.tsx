@@ -17,9 +17,44 @@ import { Spread } from "./deck-shelf";
 const W = 22;
 /** The size the back is drawn at before it is scaled down to W. */
 const DRAWN = 120;
-/** The donut badge on the deck's corner. */
+/** The donut badge on the corner of the little deck or passport. */
 const R = 5;
 const RING = 2 * Math.PI * R;
+
+/**
+ * How much is collected, as a little gilt donut on the corner of a small
+ * thing in the top controls: the book's deck, or a path's passport.
+ */
+export function DonutBadge({ got, of }: { got: number; of: number }) {
+  return (
+    <span
+      aria-hidden
+      className="pointer-events-none absolute right-0.5 bottom-1 z-10 grid size-4 place-items-center rounded-full bg-surface-raised shadow-[0_1px_3px_rgb(40_25_10_/_0.45)] ring-2 ring-surface-raised"
+    >
+      <svg viewBox="0 0 16 16" className="size-4 -rotate-90">
+        <circle
+          cx="8"
+          cy="8"
+          r={R}
+          fill="none"
+          strokeWidth="3"
+          className="stroke-rule"
+        />
+        {got > 0 && of > 0 && (
+          <circle
+            cx="8"
+            cy="8"
+            r={R}
+            fill="none"
+            strokeWidth="3"
+            className="stroke-gilt transition-[stroke-dasharray] duration-700 ease-out motion-reduce:transition-none"
+            strokeDasharray={`${(got / of) * RING} ${RING}`}
+          />
+        )}
+      </svg>
+    </span>
+  );
+}
 
 /**
  * The book's deck, small beside My Journey in the top controls of every path
@@ -89,32 +124,7 @@ export function DeckButton({ book }: { book: string }) {
         </span>
         {/* how much of the deck is collected: a little donut badge on the
           deck's corner, as the gold plus on My Journey (Rob, 2026-12-13) */}
-        <span
-          aria-hidden
-          className="pointer-events-none absolute right-0.5 bottom-1 grid size-4 place-items-center rounded-full bg-surface-raised shadow-[0_1px_3px_rgb(40_25_10_/_0.45)] ring-2 ring-surface-raised"
-        >
-          <svg viewBox="0 0 16 16" className="size-4 -rotate-90">
-            <circle
-              cx="8"
-              cy="8"
-              r={R}
-              fill="none"
-              strokeWidth="3"
-              className="stroke-rule"
-            />
-            {got > 0 && (
-              <circle
-                cx="8"
-                cy="8"
-                r={R}
-                fill="none"
-                strokeWidth="3"
-                className="stroke-gilt transition-[stroke-dasharray] duration-700 ease-out motion-reduce:transition-none"
-                strokeDasharray={`${(got / all) * RING} ${RING}`}
-              />
-            )}
-          </svg>
-        </span>
+        <DonutBadge got={got} of={all} />
       </button>
       {open && mine.length > 0 && (
         <Spread

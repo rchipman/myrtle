@@ -44,6 +44,7 @@ export function FocusCard({
   status,
   tools,
   deck,
+  corner,
   leave,
   progress,
   backdrop: picture,
@@ -64,6 +65,8 @@ export function FocusCard({
   tools?: ReactNode;
   /** The book whose deck sits small beside My Journey, a tap from its fan. */
   deck?: string;
+  /** In the deck's place: a path's own little passport (PathPassportButton). */
+  corner?: ReactNode;
   leave: { href: string; label: string };
   progress: FocusProgress;
   /** The picture faint behind the card: the swap shows when the reader hides nudity. */
@@ -248,7 +251,7 @@ export function FocusCard({
             >
               {status}
             </p>
-            {deck && <DeckButton book={deck} />}
+            {corner ?? (deck && <DeckButton book={deck} />)}
             <FocusJourneyBadge />
           </div>
           {select ? (
