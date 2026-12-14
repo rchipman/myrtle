@@ -21,6 +21,8 @@ import { CardDeck } from "./card-deck";
 import { ClaimLine } from "./claim-line";
 import { Disclosure } from "./disclosure";
 import { DropCapParagraph, splitDropCap } from "./drop-cap";
+import type { BookArtImage } from "@/lib/content/schema";
+import { OutsidePicture } from "./outside-picture";
 import { PassageReader } from "./passage-reader";
 import { ProseText } from "./prose-text";
 import { QuoteBlock, QuoteStack } from "./quote-block";
@@ -100,6 +102,7 @@ export function IdeaFurther({
   idPrefix = idea.id,
   nested = false,
   open = false,
+  pictures = [],
 }: Pick<
   IdeaCardsProps,
   "idea" | "chips" | "sources" | "idPrefix" | "nested"
@@ -107,6 +110,8 @@ export function IdeaFurther({
   /** One open sheet, nothing folded away, under the page's own "Go
    * further" heading (the Path's checkpoint once the card is earned). */
   open?: boolean;
+  /** The idea's paintings, set between the open sheet's sections. */
+  pictures?: BookArtImage[];
 }) {
   if (!hasFurther(idea)) return null;
   return (
@@ -115,6 +120,7 @@ export function IdeaFurther({
       idPrefix={idPrefix}
       nested={nested}
       open={open}
+      pictures={pictures}
       deeper={(i) =>
         chips?.deeper[i] ?? <ProseText segments={idea.deeper[i]} />
       }
@@ -311,8 +317,10 @@ function GoFurther({
   sources,
   legend,
   open = false,
+  pictures = [],
 }: {
   idea: IdeaCardsProps["idea"];
+  pictures?: BookArtImage[];
   idPrefix: string;
   nested: boolean;
   /** One open sheet: the sections laid out, no disclosures, no own title. */
@@ -326,9 +334,21 @@ function GoFurther({
   const H = nested ? "h4" : "h2";
   const Sub = nested ? "h5" : "h3";
   if (open) {
-    const head = "mb-3 type-ui-heading text-ink";
+    // Laid open on the step, no boxes within the card: the idea's paintings
+    // between the sections, and room to breathe (Rob, 2026-12-13).
+    const head = "mb-(--space-5) type-headline-s text-ink";
+    const picture = (img: BookArtImage | undefined, preload = false) =>
+      img && (
+        <OutsidePicture
+          img={img}
+          aspect="aspect-[3/2]"
+          preload={preload}
+          sizes="(min-width: 42rem) 38rem, 100vw"
+        />
+      );
     return (
-      <div className="space-y-(--space-7)">
+      <div className="space-y-(--space-8)">
+        {picture(pictures[0], true)}
         {idea.whereToRead.length > 0 && (
           <section aria-labelledby={h("where-to-read")}>
             <h3 id={h("where-to-read")} className={head}>
@@ -336,7 +356,7 @@ function GoFurther({
             </h3>
             <PassageReader refs={idea.whereToRead} open />
             {legend && (
-              <p className="mt-2 font-ui text-xs text-ink-muted">
+              <p className="mt-3 font-ui text-xs text-ink-muted">
                 {speechLegend(["jesus"])}
               </p>
             )}
@@ -354,20 +374,21 @@ function GoFurther({
             </div>
           </section>
         )}
+        {picture(pictures[1])}
         {idea.claims.length > 0 && (
           <section aria-labelledby={h("evidence")}>
             <h3 id={h("evidence")} className={head}>
               Evidence
             </h3>
-            <ul className="divide-y divide-rule">
+            <ul className="space-y-(--space-5)">
               {idea.claims.map((c) => (
-                <li key={c.text} className="py-4 first:pt-0 last:pb-0">
+                <li key={c.text}>
                   <ClaimLine claim={c} />
                 </li>
               ))}
             </ul>
             {sources.length > 0 && (
-              <div className="mt-5 border-t border-rule pt-4">
+              <div className="mt-(--space-6) border-t border-rule pt-(--space-5)">
                 <SourcesList sources={sources} />
               </div>
             )}

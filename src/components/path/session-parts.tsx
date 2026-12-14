@@ -272,7 +272,7 @@ function CheckpointDone({
         {face && !earned && (
           <CollectibleCard face={face} collected={false} heading="h4" />
         )}
-        {earned && further && <div className={CARD}>{further}</div>}
+        {earned && further && <div className="pt-(--space-4)">{further}</div>}
       </div>
     </>
   );

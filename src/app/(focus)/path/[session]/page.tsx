@@ -279,6 +279,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 sources={sourcesById(claimSourceIds(k.claims))}
                 nested
                 open
+                pictures={ideaPageArt(k.book, k.id).flatMap((a) =>
+                  a.image ? [a.image] : [],
+                )}
               />
             }
           />
