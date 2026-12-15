@@ -4,8 +4,8 @@
  * Usage: npm run check:licenses
  */
 import { execFileSync } from "node:child_process";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import { readFileSync, realpathSync } from "node:fs";
+import { dirname, join } from "node:path";
 
 const ALLOWED = [
   "MIT",
@@ -33,9 +33,13 @@ type Node = {
   path?: string;
   dependencies?: Record<string, Node>;
 };
+// In a worktree node_modules is a link to the main checkout's, and npm ls
+// run here calls every package in it "extraneous" and fails. The installed
+// tree is the main checkout's either way, so ask npm there.
+const INSTALL = dirname(realpathSync(join(ROOT, "node_modules")));
 const tree: Node = JSON.parse(
   execFileSync("npm", ["ls", "--omit=dev", "--all", "--json", "--long"], {
-    cwd: ROOT,
+    cwd: INSTALL,
     encoding: "utf8",
     maxBuffer: 64 << 20,
   }),
