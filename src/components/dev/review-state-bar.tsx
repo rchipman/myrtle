@@ -6,14 +6,15 @@ import {
   REVIEW_ACTIVE_KEY,
   REVIEW_CHANGE_EVENT,
   restoreOwnReading,
-} from "@/lib/dev/review-state";
-import { PANEL_FLOATING } from "@/lib/ui";
+} from "@/lib/dev/review-storage";
 
 /**
  * On every page while a review state is applied (/tfl/state): which state
  * the page is showing, and the way back to the reader's own reading, put
  * back exactly as it was. Dev and review builds only (the root layout
- * renders it under the same test as the /tfl pages).
+ * renders it under the same test as the /tfl pages). A strip at the top of
+ * the page, in the flow, so it covers nothing; its action is quiet, so the
+ * page's own filled button stays the one primary.
  */
 function subscribe(on: () => void) {
   window.addEventListener("storage", on);
@@ -47,25 +48,25 @@ export function ReviewStateBar() {
 export function ReviewStateBarView({
   names,
   onBack,
-  inline = false,
 }: {
   names: string[];
   /** Left out in a specimen, where the button does nothing. */
   onBack?: () => void;
-  /** A specimen in place, not fixed to the corner (the design system). */
-  inline?: boolean;
 }) {
   return (
     <div
       role="status"
-      className={`${PANEL_FLOATING} ${inline ? "inline-flex" : "fixed bottom-3 left-3 z-50 flex"} max-w-[calc(100vw-1.5rem)] items-center gap-3 py-2 pr-2 pl-4 font-ui print:hidden`}
+      className="border-b border-rule bg-surface-sunken px-4 py-1 font-ui print:hidden md:px-12"
     >
-      <span className="type-ui-label-s text-ink">
-        Review state: <code>{names.join(", ") || "unnamed"}</code>
-      </span>
-      <Button size="sm" onClick={onBack}>
-        Back to my own reading
-      </Button>
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-(--space-3)">
+        <span className="type-ui-label-s text-ink-muted">
+          Review state:{" "}
+          <span className="text-ink">{names.join(", ") || "unnamed"}</span>
+        </span>
+        <Button variant="quiet" size="sm" onClick={onBack}>
+          Back to my own reading
+        </Button>
+      </div>
     </div>
   );
 }

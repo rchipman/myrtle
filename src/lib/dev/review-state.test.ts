@@ -21,9 +21,9 @@ import {
   applyPresets,
   buildRecipe,
   restoreOwnReading,
-  safeTarget,
   type RecipeContent,
 } from "./review-state";
+import { safeTarget } from "./review-presets";
 
 const NOW = new Date(2026, 11, 15, 9, 30).getTime();
 

@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Lockup } from "@/components/myrtle/brand";
+import Link from "@/components/myrtle/link";
 import { pathIndex } from "@/lib/content/paths";
-import { presetPathIds, reviewPreset } from "@/lib/dev/review-presets";
-import { safeTarget } from "@/lib/dev/review-state";
+import {
+  presetPathIds,
+  reviewPreset,
+  safeTarget,
+} from "@/lib/dev/review-presets";
 import type { PathInfo } from "@/lib/progress/path";
 import { ApplyReviewState } from "./apply";
 import { PresetList } from "./preset-list";
@@ -53,19 +58,31 @@ export default async function Page({
     );
   }
   return (
-    <main className="mx-auto max-w-3xl space-y-(--space-4) px-4 py-10">
-      <h1 className="type-headline-l">Review states</h1>
+    <main className="mx-auto max-w-3xl px-5 py-10 sm:px-8">
+      <header className="mb-8 border-b border-rule pb-8">
+        <Lockup />
+        <h1 className="mt-6 font-reading text-4xl font-medium">
+          Review states
+        </h1>
+        <p className="mt-2 max-w-prose font-ui text-sm text-ink-muted">
+          Each opens its page as that reader. Your own reading is set aside and
+          comes back with Back to my own reading. Join names with commas to
+          layer them in order.
+        </p>
+        <p className="mt-2 font-ui text-sm">
+          <Link
+            href="/tfl/design-system#review-states"
+            className="text-ink-muted underline underline-offset-4 hover:text-ink"
+          >
+            ← Design system
+          </Link>
+        </p>
+      </header>
       {missing.length > 0 && (
-        <p className="font-ui text-ink">
-          Not in content/dev/review-states.json:{" "}
-          <code>{missing.join(", ")}</code>
+        <p role="alert" className="mb-(--space-4) font-ui text-ink">
+          Not in content/dev/review-states.json: {missing.join(", ")}
         </p>
       )}
-      <p className="max-w-prose font-ui text-ink-muted">
-        Each opens its page as that reader. Your own reading is set aside and
-        comes back with Back to my own reading. Join names with commas to layer
-        them in order.
-      </p>
       <PresetList />
     </main>
   );

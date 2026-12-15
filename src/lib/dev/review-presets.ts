@@ -16,6 +16,10 @@ export const reviewPreset = (name: string) =>
 export const reviewStateHref = (names: string[], path = "/") =>
   `/tfl/state?preset=${names.map(encodeURIComponent).join(",")}&to=${encodeURIComponent(path)}`;
 
+/** A site path to land on, never another host. */
+export const safeTarget = (to: string | undefined) =>
+  to && /^\/(?!\/)[^\s\\]*$/.test(to) ? to : "/";
+
 /** The path ids the presets walk, for the route to hand their steps over. */
 export function presetPathIds(list: ReviewPreset[]): string[] {
   const ids = new Set<string>();

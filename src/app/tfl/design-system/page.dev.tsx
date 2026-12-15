@@ -1121,14 +1121,11 @@ export default function DesignPage() {
           <Section
             id="review-states"
             title="Review states"
-            note="Each link opens its page as that reader (content/dev/review-states.json, applied by /tfl/state?preset=<name>&to=<path>; join names with commas to layer them). Your own progress and settings are set aside first; the bar below then sits on every page until Back to my own reading puts them back exactly. Dev and review builds only."
+            note="Each link opens its page as that reader (content/dev/review-states.json, applied by /tfl/state?preset=<name>&to=<path>; join names with commas to layer them). Your own progress and settings are set aside first; the strip below then heads every page until Back to my own reading puts them back exactly. Dev and review builds only."
             height={560}
           >
             <div className="space-y-(--space-4)">
-              <ReviewStateBarView
-                inline
-                names={["passport-half", "nudity-off"]}
-              />
+              <ReviewStateBarView names={["passport-half", "nudity-off"]} />
               <PresetList />
             </div>
           </Section>

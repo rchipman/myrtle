@@ -23,6 +23,7 @@
  */
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { bookTestId } from "@/lib/progress/chapters";
+import { nextLift, type Journey } from "@/components/progress/lifts";
 import { localDay } from "@/lib/progress/dates";
 import { journeySummary } from "@/lib/progress/milestones";
 import {
@@ -45,6 +46,13 @@ import type { Award, Station } from "@/lib/content/schema";
 import type { Tier } from "@/lib/tiers";
 import { PREFS_KEY } from "@/lib/ai-art";
 import type { Prefs } from "@/lib/prefs";
+import {
+  REVIEW_ACTIVE_KEY,
+  REVIEW_SAVED_KEY,
+  clearReader,
+  isReaderKey,
+  readerKeys,
+} from "./review-storage";
 
 /** How many of a book's (or path's) things: the first n, or all of them. */
 export type Amount = number | "all";
@@ -97,12 +105,16 @@ export type RecipeContent = {
   awards?: Award[];
 };
 
-export const REVIEW_SAVED_KEY = "tfl-review:saved";
-export const REVIEW_ACTIVE_KEY = "tfl-review:active";
-export const REVIEW_CHANGE_EVENT = "tfl-review-change";
-
-/** The reader's own keys: everything Myrtle stores starts "myrtle". */
-export const isReaderKey = (k: string) => k.startsWith("myrtle");
+export {
+  REVIEW_ACTIVE_KEY,
+  REVIEW_CHANGE_EVENT,
+  REVIEW_SAVED_KEY,
+  activeReview,
+  isReaderKey,
+  readerKeys,
+  restoreOwnReading,
+  type ActiveReview,
+} from "./review-storage";
 
 const DAY_MS = 86_400_000;
 /** A test's size, for the milestone record; the tier is its share right. */
@@ -268,16 +280,26 @@ export function reachedSeen(
   now: number,
 ): Record<string, number> {
   if (!content.stations || !content.awards) return {};
+  const today = localDay(now);
   const sum = journeySummary(
     state,
     content.catalog,
     content.stations,
     content.awards,
-    localDay(now),
+    today,
   );
-  return Object.fromEntries(
+  const seen: Record<string, number> = Object.fromEntries(
     reachedKeys(sum, content.stations).map((k) => [k, now]),
   );
+  // The big lifts (a book's stamp and seals, a deck, a passport) keep keys
+  // of their own: take each one due as played until none is left.
+  const j = { progress: state, today, ...sum } as Journey;
+  for (let i = 0; i < 1000; i++) {
+    const lift = nextLift(j, content, seen);
+    if (!lift) break;
+    for (const k of lift.keys) seen[k] = now;
+  }
+  return seen;
 }
 
 /** One preset's progress: its blob, its recipe, both merged, or nothing. */
@@ -290,32 +312,6 @@ export function presetProgress(
   const given = p.progress ? normalize(p.progress) : null;
   if (built && given) return mergeProgress(given, built);
   return built ?? given;
-}
-
-/** Every reader key and its stored value, as they stand. */
-export function readerKeys(storage: Storage): Record<string, string> {
-  const out: Record<string, string> = {};
-  for (let i = 0; i < storage.length; i++) {
-    const k = storage.key(i);
-    if (k && isReaderKey(k)) out[k] = storage.getItem(k) ?? "";
-  }
-  return out;
-}
-
-function clearReader(storage: Storage) {
-  for (const k of Object.keys(readerKeys(storage))) storage.removeItem(k);
-}
-
-export type ActiveReview = { presets: string[]; at: number };
-
-/** The review state in force, or null when the reader is on their own reading. */
-export function activeReview(storage: Storage): ActiveReview | null {
-  try {
-    const v = JSON.parse(storage.getItem(REVIEW_ACTIVE_KEY) ?? "null");
-    return v && Array.isArray(v.presets) ? (v as ActiveReview) : null;
-  } catch {
-    return null;
-  }
 }
 
 /**
@@ -370,22 +366,3 @@ export function applyPresets(
     JSON.stringify({ presets: presets.map((p) => p.name), at: now }),
   );
 }
-
-/** Back to my own reading: exactly the keys set aside, nothing else. */
-export function restoreOwnReading(storage: Storage): boolean {
-  const raw = storage.getItem(REVIEW_SAVED_KEY);
-  if (raw === null) {
-    storage.removeItem(REVIEW_ACTIVE_KEY);
-    return false;
-  }
-  const saved = JSON.parse(raw) as { keys: Record<string, string> };
-  clearReader(storage);
-  for (const [k, v] of Object.entries(saved.keys)) storage.setItem(k, v);
-  storage.removeItem(REVIEW_SAVED_KEY);
-  storage.removeItem(REVIEW_ACTIVE_KEY);
-  return true;
-}
-
-/** A site path to land on, never another host. */
-export const safeTarget = (to: string | undefined) =>
-  to && /^\/(?!\/)[^\s\\]*$/.test(to) ? to : "/";

@@ -15,7 +15,15 @@ import {
   presetPathIds,
   reviewPreset,
 } from "@/lib/dev/review-presets";
-import { buildRecipe, type RecipeContent } from "@/lib/dev/review-state";
+import {
+  buildRecipe,
+  reachedSeen,
+  type RecipeContent,
+} from "@/lib/dev/review-state";
+import { nextLift, type Journey } from "@/components/progress/lifts";
+import { localDay } from "@/lib/progress/dates";
+import { journeySummary } from "@/lib/progress/milestones";
+import { reachedKeys } from "@/lib/progress/rules";
 import { bookTestStanding } from "@/lib/progress/chapters";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import { pathTestStanding } from "@/lib/progress/path-test";
@@ -68,5 +76,29 @@ describe("review presets", () => {
     expect(pathProgress(build("passport-half"), whole).completed).toBe(14);
     expect(pathProgress(build("passport-full"), whole).finished).toBe(true);
     expect(pathTestStanding(build("passport-sealed"), whole).tier).toBe("gold");
+  });
+
+  it("land with nothing left to celebrate, unless they ask for it", () => {
+    const today = localDay(NOW);
+    const due = (name: string) => {
+      const s = build(name);
+      const seen = reachedSeen(s, content, NOW);
+      const sum = journeySummary(
+        s,
+        content.catalog,
+        content.stations!,
+        content.awards!,
+        today,
+      );
+      const j = { progress: s, today, ...sum } as Journey;
+      return {
+        lift: nextLift(j, content, seen),
+        stations: reachedKeys(sum, content.stations!).filter(
+          (k) => !(k in seen),
+        ),
+      };
+    };
+    for (const name of ["torah-seals", "genesis-deck", "passport-sealed"])
+      expect(due(name)).toEqual({ lift: null, stations: [] });
   });
 });

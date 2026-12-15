@@ -66,13 +66,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="min-h-dvh">
         <CameFromRecorder />
+        {/* The review state in force (/tfl/state); never on the live site. */}
+        {(process.env.NODE_ENV !== "production" ||
+          process.env.TFL_REVIEW_BUILD === "1") && <ReviewStateBar />}
         {children}
         <MiniReader />
         <TipLayer />
         <ListenTour />
-        {/* The review state in force (/tfl/state); never on the live site. */}
-        {(process.env.NODE_ENV !== "production" ||
-          process.env.TFL_REVIEW_BUILD === "1") && <ReviewStateBar />}
         {/* Cookieless page counts, free tier (Rob, 2026-12-10). */}
         <Analytics />
         <SpeedInsights />

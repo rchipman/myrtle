@@ -1,27 +1,34 @@
 import Link from "@/components/myrtle/link";
+import { ChevronRight } from "lucide-react";
+import { cn } from "@/lib/cn";
 import { REVIEW_PRESETS, reviewStateHref } from "@/lib/dev/review-presets";
+import { CARD } from "@/lib/ui";
 
-/** Every review preset, each a link that opens its page in that state. */
+/**
+ * Every review preset as a row, like Ready for you on /journey: the name,
+ * what it shows and the page it opens, the whole row a link that opens that
+ * page in the state.
+ */
 export function PresetList() {
   return (
-    <ul className="space-y-(--space-2) font-ui">
+    <ul className={cn(CARD, "divide-y divide-rule p-0")}>
       {REVIEW_PRESETS.map((p) => (
         <li key={p.name}>
           <Link
             href={reviewStateHref([p.name], p.path)}
-            className="font-medium hover:underline"
+            className="flex min-h-16 items-center gap-4 px-5 py-4 transition-colors hover:bg-surface-sunken focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus sm:px-6"
           >
-            {p.name}
-          </Link>{" "}
-          <span className="text-ink-muted">
-            {p.shows}
-            {p.path && (
-              <>
-                {" "}
-                (opens <code>{p.path}</code>)
-              </>
-            )}
-          </span>
+            <span className="min-w-0 flex-1">
+              <span className="block type-ui-label text-ink">{p.name}</span>
+              <span className="mt-0.5 block type-ui-caption text-ink-muted">
+                {p.shows}. Opens {p.path ?? "/"}
+              </span>
+            </span>
+            <ChevronRight
+              aria-hidden
+              className="size-5 shrink-0 text-ink-muted"
+            />
+          </Link>
         </li>
       ))}
     </ul>
