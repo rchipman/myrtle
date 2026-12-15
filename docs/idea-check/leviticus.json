@@ -145,7 +145,13 @@
               "action": "stale",
               "note": "deeper[0] already says scapegoat comes from Tyndale's 1530 translation, the goat that escapes; it no longer ties the word to the lots.",
               "by": "opus",
-              "at": "2026-12-15T18:07:12.457Z"
+              "at": "2026-12-15T18:07:12.457Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Current deeper[0] says scapegoat comes from Tyndale's 1530 translation (goat that escapes), no link to the lots. Stale is right.",
+                "at": "2026-12-15T18:25:52.198Z"
+              }
             }
           }
         },
@@ -366,7 +372,13 @@
               "action": "fixed",
               "note": "deeper[1] now says qadosh 'carries the sense of set apart', not that it 'first meant' it; the word's origin is uncertain.",
               "by": "opus",
-              "at": "2026-12-15T18:10:58.884Z"
+              "at": "2026-12-15T18:10:58.884Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'First meant set apart' changed to 'carries the sense of set apart'; no longer a claim about the original etymology.",
+                "at": "2026-12-15T18:25:08.901Z"
+              }
             }
           }
         }

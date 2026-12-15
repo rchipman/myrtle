@@ -75,7 +75,13 @@
               "action": "fixed",
               "note": "deeper[0] now gives the same-standard theme as one reading of the book ('One reading of the book sees this as its heart'), not as the book's central idea.",
               "by": "opus",
-              "at": "2026-12-15T18:02:41.395Z"
+              "at": "2026-12-15T18:02:41.395Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Same-standard theme now 'One reading of the book sees this as its heart' instead of the book's central idea.",
+                "at": "2026-12-15T18:24:44.567Z"
+              }
             }
           }
         },
@@ -122,7 +128,13 @@
               "action": "fixed",
               "note": "claims[5]: dropped the verse range (the oracles run 1:3-2:16; the Wikipedia Book of Amos page gives Coogan's range as 1:3-2:6, which I could not check in his book). Now 'Michael Coogan's outline of the book opens with the oracles against the nations.' Source unchanged, so pass 3 stays open.",
               "by": "opus",
-              "at": "2026-12-15T18:00:47.695Z"
+              "at": "2026-12-15T18:00:47.695Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wrong verse range removed; remaining claim 'Coogan's outline opens with the oracles against the nations' is true and carries no bad range. Qwen's no (source still Wikipedia, Coogan unchecked) concerns sourcing not the flagged error.",
+                "at": "2026-12-15T18:25:34.807Z"
+              }
             }
           }
         },
@@ -184,7 +196,13 @@
               "action": "fixed",
               "note": "claims[4] is now debated with two positions (an older hymn Amos used; added later), and deeper[0] adds one clause for the second view. The added-later position cites G. A. Smith, Book of the Twelve Prophets (opened, CCEL: 'the only passages suspected as interpolations are... the three famous outbreaks in praise'), new source smith-twelve-prophets-amos.",
               "by": "opus",
-              "at": "2026-12-15T18:02:20.899Z"
+              "at": "2026-12-15T18:02:20.899Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim now debated with two positions; G. A. Smith CCEL page opened: 'only passages suspected as interpolations are ... the three famous outbreaks in praise' (iv.13; v.8,9; ix.5,6); supports 'added later'.",
+                "at": "2026-12-15T18:24:45.165Z"
+              }
             }
           }
         },
@@ -411,7 +429,13 @@
               "action": "fixed",
               "note": "deeper[2] and claims[4]: 'Dimes' -> 'Dines' (Jennifer M. Dines, Amos in The Oxford Bible Commentary, 2001, p. 587, as the reference list of wikipedia-amos-7 gives it). claims[4] now also carries the Jerusalem Bible point (footnote at Amos 7:1, cited on the same page).",
               "by": "opus",
-              "at": "2026-12-15T18:00:48.240Z"
+              "at": "2026-12-15T18:00:48.240Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wikipedia Amos 7 reference list: 'Dines, J. M., Amos, in Barton & Muddiman (2001) Oxford Bible Commentary p.587', body text typo 'Dimes'; Dines is right, and the Jerusalem Bible footnote is cited on same page. Qwen wrong.",
+                "at": "2026-12-15T18:25:35.446Z"
+              }
             }
           }
         }
@@ -495,7 +519,13 @@
               "action": "fixed",
               "note": "deeper[3] and claims[5] now state the gashing of sycomore figs as attested (wikipedia-ficus-sycomorus, opened: Egyptian finds bear gashing marks, per Zohary and Hopf) and relabel it consensus; only the link to Amos's word stays hedged ('may refer to this').",
               "by": "opus",
-              "at": "2026-12-15T18:02:42.186Z"
+              "at": "2026-12-15T18:02:42.186Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Gashing of sycomore figs in Egypt stated as attested (consensus) and only the link to Amos's word hedged ('may refer'); fits the finding. Mixed claim but hedge is in the text.",
+                "at": "2026-12-15T18:24:36.815Z"
+              }
             }
           }
         }
@@ -664,7 +694,13 @@
               "action": "fixed",
               "note": "deeper[2] now gives the dating as one side (many link it with Amos; others note other causes), matching debated claims[4]. Opened the BAS article: it names Hazor, Gezer, Tel Agol and Tell es-Safi and says mid-eighth century, not Lachish or 760 BC, so both deeper[2] and claims[4].positions[0] now say 'Hazor, Gezer and other sites' and 'mid-700s / mid-eighth century BC'.",
               "by": "opus",
-              "at": "2026-12-15T18:03:01.792Z"
+              "at": "2026-12-15T18:03:01.792Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Dating now 'mid-700s' at Hazor, Gezer and other sites, 'many link it' with Amos, 'others note other causes'; matches debated claim 4 and drops the unsupported Lachish/760 BC.",
+                "at": "2026-12-15T18:24:45.758Z"
+              }
             }
           }
         },

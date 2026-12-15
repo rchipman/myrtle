@@ -318,7 +318,13 @@
               "action": "fixed",
               "note": "claims[5] is now debated with two positions (betrothal type-scene; Dorothy Lee's giver-of-water reading), keeping the Photini tradition as the claim's opening line; deeper[1] already attributes both views.",
               "by": "opus",
-              "at": "2026-12-15T18:10:12.875Z"
+              "at": "2026-12-15T18:10:12.875Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim relabelled debated with two positions (betrothal type-scene; Dorothy Lee / giver of water), Photini tradition named separately in text.",
+                "at": "2026-12-15T18:25:05.147Z"
+              }
             }
           }
         }
@@ -372,7 +378,13 @@
               "action": "fixed",
               "note": "The count of seven is a reader's convention, so claims[3] (scripture, with refs) now lists the sayings without counting them, and deeper[0] says they are 'usually counted as seven'.",
               "by": "opus",
-              "at": "2026-12-15T18:10:13.751Z"
+              "at": "2026-12-15T18:10:13.751Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Count of seven is now 'usually counted as seven' (a reader's convention); the scripture claim just lists the sayings with their John refs. Source for the convention is pass 3/5.",
+                "at": "2026-12-15T18:25:05.757Z"
+              }
             }
           }
         },
@@ -826,7 +838,13 @@
               "action": "fixed",
               "note": "deeper[0] and claims[3] now say the title was widespread by the 1100s rather than that writers began using it then (the cited article also gives Bock's 10th-century date and an earlier sermon).",
               "by": "opus",
-              "at": "2026-12-15T18:10:01.326Z"
+              "at": "2026-12-15T18:10:01.326Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Widespread by the 1100s' replaces 'began', matching the source's earlier-date caveats; consensus fits.",
+                "at": "2026-12-15T18:25:06.401Z"
+              }
             }
           }
         },
@@ -862,7 +880,13 @@
               "action": "fixed",
               "note": "claims[4] attributes the translation to D. A. Carson, so it is relabelled consensus (a sourced report of his view), not tradition; deeper[1] already gives it as 'Some modern commentators, such as D. A. Carson'.",
               "by": "opus",
-              "at": "2026-12-15T18:10:03.070Z"
+              "at": "2026-12-15T18:10:03.070Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "MARGINAL: claim now reads 'D. A. Carson prefers Stop clinging to me' with certainty consensus; this is one named commentator under a 'Historical consensus' badge while deeper says 'Some modern commentators'. Accepted because the finding itself proposed consensus (attributed), the claim is a plain report of what Carson prefers, and NIV/ESV/NRSV also moved off 'Touch me not'. Cleaner fix if wanted: name modern translations or make it debated with two positions.",
+                "at": "2026-12-15T18:25:07.022Z"
+              }
             }
           }
         }

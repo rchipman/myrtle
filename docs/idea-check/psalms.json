@@ -182,7 +182,13 @@
               "action": "fixed",
               "note": "body[2] and claims[3] now say Psalm 104 follows Genesis 1 'roughly', not in 'the same order'.",
               "by": "opus",
-              "at": "2026-12-15T18:12:42.003Z"
+              "at": "2026-12-15T18:12:42.003Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Roughly' follows Genesis 1 in both body[2] and claim 3.",
+                "at": "2026-12-15T18:25:16.364Z"
+              }
             }
           }
         },
@@ -291,7 +297,13 @@
               "action": "fixed",
               "note": "body[0]: in the Hebrew the heading is its own verse, so Hebrew numbers often run one ahead; the BSB prints it at the start of verse 1 (checked Ps 3:1). Unsourced still, so passes 2 and 5 stay open.",
               "by": "opus",
-              "at": "2026-12-15T18:08:15.143Z"
+              "at": "2026-12-15T18:08:15.143Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Hebrew counts the heading as its own verse (Ps 3:1 Heb = Eng heading), BSB prints it with v1; new text accurate.",
+                "at": "2026-12-15T18:26:01.706Z"
+              }
             }
           }
         },
@@ -349,7 +361,13 @@
               "action": "fixed",
               "note": "claims[1]: 'David and nine other elders' -> 'David wrote the Psalms by means of ten elders' (Bava Batra 14b on Sefaria).",
               "by": "opus",
-              "at": "2026-12-15T18:08:15.791Z"
+              "at": "2026-12-15T18:08:15.791Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Bava Batra 14b: David wrote Psalms through ten elders (Adam, Melchizedek, Abraham, Moses, Heman, Jeduthun, Asaph, three sons of Korah = ten), so old 'David and nine others' was wrong and new wording is right; matches deeper[0]. Qwen wrong.",
+                "at": "2026-12-15T18:26:02.347Z"
+              }
             }
           }
         },
@@ -789,7 +807,13 @@
               "action": "kept",
               "note": "Checked: Wikipedia, Psalm 88 (wikipedia-psalm-88) says 'Psalm 88 is recited on Hoshana Rabbah', citing the ArtScroll Tehillim p. 329, and lists it among the Orthodox Six Psalms (3, 38, 63, 88, 103, 143). The statement is a liturgical fact, not a mislabel; the Psalm 27 Elul custom is a different one. Attaching the source is left to pass 5.",
               "by": "opus",
-              "at": "2026-12-15T18:13:06.959Z"
+              "at": "2026-12-15T18:13:06.959Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Kept: Wikipedia Psalm 88 (opened) says 'recited on Hoshana Rabbah' (ArtScroll Tehillim p. 329) and lists it among the Six Psalms; liturgical fact, not a label error.",
+                "at": "2026-12-15T18:25:16.987Z"
+              }
             }
           }
         }
@@ -862,7 +886,13 @@
               "action": "kept",
               "note": "Checked: Wikipedia, Psalm 73 says 'This was the favourite psalm of Martin Buber', citing J. Clinton McCann Jr., A Theological Introduction to the Book of Psalms (Abingdon, 2011), p. 144; Brueggemann's 'centre theologically as well as canonically' is from Message of the Psalms (1984). Both are reported views, fairly worded; attaching the source is left to pass 5.",
               "by": "opus",
-              "at": "2026-12-15T18:13:18.228Z"
+              "at": "2026-12-15T18:13:18.228Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Kept: Wikipedia Psalm 73 (opened) says 'the favourite psalm of Martin Buber' (McCann 2011 p. 144) and quotes Brueggemann on its theological centrality; attributed views, fair.",
+                "at": "2026-12-15T18:25:17.613Z"
+              }
             }
           }
         },
@@ -1042,7 +1072,13 @@
               "action": "fixed",
               "note": "body[1]: 'the plagues, the sea' -> 'the plagues, the wilderness'; Ps 105 has no sea crossing (that is Ps 106:7-11).",
               "by": "opus",
-              "at": "2026-12-15T18:08:16.341Z"
+              "at": "2026-12-15T18:08:16.341Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Ps 105 runs Abraham, Joseph, plagues (26-36), exodus, cloud, quail, manna, rock (37-41), no sea crossing (that is Ps 106:7-11); 'wilderness' is right.",
+                "at": "2026-12-15T18:26:03.042Z"
+              }
             }
           }
         }
@@ -1125,7 +1161,13 @@
               "action": "fixed",
               "note": "body[0] now says 'Many read Psalm 118 ... as a king's thanksgiving', since others read it as the community's festal thanksgiving.",
               "by": "opus",
-              "at": "2026-12-15T18:13:21.132Z"
+              "at": "2026-12-15T18:13:21.132Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Many read Psalm 118 ... as a king's thanksgiving' hedges the scholarly reading.",
+                "at": "2026-12-15T18:25:18.232Z"
+              }
             }
           }
         },
@@ -1159,9 +1201,15 @@
           "resolved": {
             "2": {
               "action": "fixed",
-              "note": "card.summary now says 'By most counts, no book is quoted in the New Testament more', matching deeper[2] (counts differ; Isaiah rivals it). claims[4] already gives the 116 of 263 figure as 'one count'. body[2] has the same flat line but lies outside this finding's field; it needs its own fix.",
+              "note": "card already hedged; body[2] now opens 'By most counts, no book of the Old Testament is quoted more...', matching deeper[2] (counts differ, Isaiah near the top). claims[4] already attributes its figure to 'one count'.",
               "by": "opus",
-              "at": "2026-12-15T18:13:29.279Z"
+              "at": "2026-12-15T18:26:26.550Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "card, body[2], deeper[2] agree (by most counts; Isaiah near the top); claims[4] attributes its figure to one count.",
+                "at": "2026-12-15T18:28:22.791Z"
+              }
             }
           }
         },

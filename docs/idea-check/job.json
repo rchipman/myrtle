@@ -91,7 +91,13 @@
               "action": "fixed",
               "note": "deeper[1]: 'a grandson of Esau' -> 'a descendant of Esau, fifth from Abraham' (LXX appendix: son of Zare, 'one of the sons of Esau', 'fifth from Abraam', as Brenton gives it on biblehub.com/sep/job/42.htm). Not sourced in a claim, so passes 2 and 5 stay open.",
               "by": "opus",
-              "at": "2026-12-15T18:06:04.633Z"
+              "at": "2026-12-15T18:06:04.633Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Brenton LXX Job 42:17b-d (biblehub fetched): 'son of his father Zare, one of the sons of Esau... fifth from Abraam', reigned in Edom, Jobab called Job. 'Descendant of Esau, fifth from Abraham' is exact. Qwen wrong.",
+                "at": "2026-12-15T18:25:45.953Z"
+              }
             }
           }
         },
@@ -205,7 +211,13 @@
               "action": "fixed",
               "note": "deeper[1] and claims[3].positions[2]: the Talmud (Resh Lakish, Bava Batra 16a) makes the satan, the evil inclination and the angel of death one; Maimonides quotes it and calls the prologue a parable (Guide 3:22, opened on Sefaria). Dropped 'rather than a real being'. Position and claim now cite maimonides-guide-3-22.",
               "by": "opus",
-              "at": "2026-12-15T18:06:05.217Z"
+              "at": "2026-12-15T18:06:05.217Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Bava Batra 16a (Resh Lakish): satan, evil inclination, angel of death are one; Maimonides Guide 3:22 quotes it and treats Job as parable (writer opened Sefaria; I could not extract text from Sefaria myself). Unsupported 'not a real being' for the Talmud removed; sources added. Qwen wrong.",
+                "at": "2026-12-15T18:25:46.602Z"
+              }
             },
             "3": {
               "action": "fixed",
@@ -429,7 +441,13 @@
               "action": "fixed",
               "note": "body[2]: God does challenge Job (38:2) but never condemns him as the friends do, and at the end says he spoke rightly (42:7).",
               "by": "opus",
-              "at": "2026-12-15T18:06:05.806Z"
+              "at": "2026-12-15T18:06:05.806Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Job 38:2 'Who is this who obscures My counsel' is a challenge; 42:7 God says Job spoke rightly; 'never condemns him as they do' is fair.",
+                "at": "2026-12-15T18:25:47.258Z"
+              }
             }
           }
         },
@@ -953,7 +971,13 @@
               "action": "fixed",
               "note": "deeper[1] drops 'around the time of the patriarchs' and gives the disc's date as 'dated by most to about 1800-1600 BC' (Wikipedia, Nebra sky disc: 'dated by archaeologists to c. 1800-1600 BC'; Gebhard and Krause 2020 proposed an Iron Age date, rejected by Pernicka et al.).",
               "by": "opus",
-              "at": "2026-12-15T18:09:22.249Z"
+              "at": "2026-12-15T18:09:22.249Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Time of the patriarchs' dropped; disc 'dated by most to about 1800-1600 BC' with Pleiades link hedged ('may also be'); fits Wikipedia's c. 1800-1600 BC with the 2020 Iron Age proposal a minority view.",
+                "at": "2026-12-15T18:25:03.207Z"
+              }
             }
           }
         }
@@ -1003,7 +1027,13 @@
               "action": "fixed",
               "note": "claims[5].positions[0]: dropped 'since the 1800s'. Now says the hippopotamus reading was already widespread before the 1800s, as wikipedia-behemoth says. Bochart's 1663 Hierozoicon could not be confirmed as the origin, so not named.",
               "by": "opus",
-              "at": "2026-12-15T18:06:06.362Z"
+              "at": "2026-12-15T18:06:06.362Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wikipedia Behemoth (fetched): 'even before the decipherment of Egyptian in the early 19th c. there was widespread identification with the hippopotamus'; new text matches, wrong 1800s date removed.",
+                "at": "2026-12-15T18:25:47.875Z"
+              }
             }
           }
         },
@@ -1213,7 +1243,13 @@
               "action": "fixed",
               "note": "deeper[1]: the afterlife reading is now 'many Christian readers' (Keil and Delitzsch; Gill reports it). Added that Jewish tradition often gives Job fourteen sons (je-job; Gill cites the Targum and Rashi). No claim added, so passes 2 and 5 stay open.",
               "by": "opus",
-              "at": "2026-12-15T18:06:06.913Z"
+              "at": "2026-12-15T18:06:06.913Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Jewish Encyclopedia Job (fetched): God gave 'twice as much... even fourteen sons'; afterlife reading is now labelled Christian. Fine.",
+                "at": "2026-12-15T18:25:48.493Z"
+              }
             }
           }
         }

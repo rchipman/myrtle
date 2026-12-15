@@ -358,7 +358,13 @@
               "action": "fixed",
               "note": "body[3] and claims[3]: Poole moved out of the 'kept safe' view into 'living out her calling' (his main reading is faithful duty; he mentions physical safety in passing). Ellicott moved out of body[3]; claims[3].positions[0] now says he took motherhood as the plain sense and the birth of Christ as a deeper one. Body now names Gill and Matthew Henry for the birth of Christ and John Locke (quoted in Benson) for safety in childbirth. All checked on the cited biblehub-commentaries-1-timothy-2-15 page.",
               "by": "opus",
-              "at": "2026-12-15T17:58:39.243Z"
+              "at": "2026-12-15T17:58:39.243Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Checked biblehub 1 Tim 2:15 page: Ellicott = motherhood plain sense, Incarnation 'another and deeper reference' (matches); Poole = faithful duty amid childbirth (also notes temporal safety); Locke in Benson = safe delivery; Gill rejects temporal safety. Fix accurate; Qwen wrong. Minor: Gill's lead reading is 'saved notwithstanding the pain of childbearing', birth of Immanuel is his alternative; not part of this finding.",
+                "at": "2026-12-15T18:25:29.208Z"
+              }
             }
           }
         },

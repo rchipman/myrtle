@@ -225,7 +225,13 @@
               "action": "fixed",
               "note": "claims[5] now says 'often read' instead of 'most often read', matching deeper[2]; the consensus label stays for the rededication date.",
               "by": "opus",
-              "at": "2026-12-15T18:03:56.586Z"
+              "at": "2026-12-15T18:03:56.586Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim now says 'often read' (not 'most often'), matching the body; consensus label rests on the 164 BC rededication.",
+                "at": "2026-12-15T18:24:46.355Z"
+              }
             }
           }
         },
@@ -836,7 +842,13 @@
               "action": "fixed",
               "note": "claims[3] is now debated with two positions (not everyone; a multitude, perhaps all), and deeper[0] adds one clause for the second. The second cites Barnes' Notes on Dan 12:2 (opened: 'Not a few interpreters... have understood this in the sense of all'), new source barnes-daniel-12.",
               "by": "opus",
-              "at": "2026-12-15T18:03:55.416Z"
+              "at": "2026-12-15T18:03:55.416Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim now debated with two positions; Barnes on Dan 12:2 opened: 'Not a few interpreters, therefore, have understood this in the sense of all'.",
+                "at": "2026-12-15T18:24:46.952Z"
+              }
             }
           }
         },

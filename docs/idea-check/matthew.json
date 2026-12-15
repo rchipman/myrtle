@@ -1130,7 +1130,13 @@
               "action": "fixed",
               "note": "deeper[0] and claims[5]: Lapide is gone. Burying the dead, from Tobit, was added in the Middle Ages, as wikipedia-works-of-mercy says ('not added to the list until the Middle Ages'). That page is a new source, cited in claims[5].",
               "by": "opus",
-              "at": "2026-12-15T18:07:14.770Z"
+              "at": "2026-12-15T18:07:14.770Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lapide removed; Wikipedia Works of mercy (fetched): seventh work from Tobit 'not added to the list until the Middle Ages'. Matches. (Earlier patristic mentions of burial exist but the claim is about the list.)",
+                "at": "2026-12-15T18:25:55.415Z"
+              }
             }
           }
         },

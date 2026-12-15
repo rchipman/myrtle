@@ -443,7 +443,13 @@
               "action": "fixed",
               "note": "body[0]: 'Two mothers come to the king' -> 'A mother cries out to the king' (2 Kgs 6:26-29: one woman cries out and tells of the other).",
               "by": "opus",
-              "at": "2026-12-15T18:00:43.562Z"
+              "at": "2026-12-15T18:00:43.562Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Kgs 6:26-31 BSB: one woman cries out and tells of the other; 'A mother cries out to the king' accurate; king tears clothes (6:30), swears (6:31). Qwen wrong.",
+                "at": "2026-12-15T18:25:30.467Z"
+              }
             }
           }
         }
@@ -642,7 +648,13 @@
               "action": "fixed",
               "note": "deeper[2]: the tension is now inside 2 Kings: it says Jehoram married a daughter of Ahab (8:18) but calls Athaliah a daughter of Omri (8:26), which can mean granddaughter, as the BSB takes it. Dropped 'Ancient sources disagree'.",
               "by": "opus",
-              "at": "2026-12-15T18:00:44.198Z"
+              "at": "2026-12-15T18:00:44.198Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Kgs 8:18 married daughter of Ahab; 8:26 bat-Omri (BSB granddaughter); new text states that tension within 2 Kings.",
+                "at": "2026-12-15T18:25:31.116Z"
+              }
             }
           }
         },
@@ -801,7 +813,13 @@
               "action": "fixed",
               "note": "body[1]: cut the 'about twenty-five years' span (standard dates give about 30, the Bible's reign lengths over 40). Now 'Six kings follow him before the end, and four of them are murdered' (2 Kgs 15:8-30; 17: Zechariah, Shallum, Pekahiah, Pekah killed).",
               "by": "opus",
-              "at": "2026-12-15T18:00:44.767Z"
+              "at": "2026-12-15T18:00:44.767Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "After Jeroboam II: Zechariah, Shallum, Menahem, Pekahiah, Pekah, Hoshea = six; Zechariah, Shallum, Pekahiah, Pekah murdered = four (2 Kgs 15:10,14,25,30). Span removed. Qwen wrong.",
+                "at": "2026-12-15T18:25:31.733Z"
+              }
             }
           }
         },
@@ -914,7 +932,13 @@
               "action": "fixed",
               "note": "body[2] no longer says the northerners became a mixed people (2 Kgs 17:24-41 speaks of imported settlers who mixed their worship); it now says who later descended from whom is argued, which deeper[0] sets out (Josephus' Cutheans, the Samaritans' own account).",
               "by": "opus",
-              "at": "2026-12-15T18:00:42.406Z"
+              "at": "2026-12-15T18:00:42.406Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Became a mixed people' removed; now 'who later descended from whom is argued', consistent with 2 Kgs 17:24-41 and deeper[0].",
+                "at": "2026-12-15T18:24:39.968Z"
+              }
             }
           }
         },
@@ -1006,7 +1030,13 @@
               "action": "fixed",
               "note": "claims[4] relabelled speculative: it is one scholarly estimate, already attributed to Finkelstein and Silberman in deeper[2] and the claim text, not a consensus.",
               "by": "opus",
-              "at": "2026-12-15T18:00:43.162Z"
+              "at": "2026-12-15T18:00:43.162Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "One attributed scholarly estimate relabelled speculative (informed estimate per certainty.ts), no longer consensus; text names Finkelstein and Silberman.",
+                "at": "2026-12-15T18:24:40.615Z"
+              }
             }
           }
         }

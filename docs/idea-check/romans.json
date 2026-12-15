@@ -517,7 +517,13 @@
               "action": "fixed",
               "note": "claims[3] no longer reads as if Romans was written in AD 54: 'Nero became Roman emperor in AD 54; Romans is usually dated a few years later' (c. 56-58); body[0] matches. Replacing Wikipedia with a commentary for the date is left to pass 3.",
               "by": "opus",
-              "at": "2026-12-15T18:13:37.681Z"
+              "at": "2026-12-15T18:13:37.681Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim now 'Nero became emperor in AD 54; Romans is usually dated a few years later'; body says 'On the usual dating ... a few years after'.",
+                "at": "2026-12-15T18:25:19.518Z"
+              }
             }
           }
         },

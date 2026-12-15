@@ -46,7 +46,13 @@
               "action": "stale",
               "note": "body[0] already says 'Some years earlier' (changed in d50d1f4e, the path source review), not 'ten years'; claims[3] gives only the AD 49-50 founding, which is not in question.",
               "by": "opus",
-              "at": "2026-12-15T18:12:28.041Z"
+              "at": "2026-12-15T18:12:28.041Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale is right: body[0] already says 'Some years earlier', no 'ten years'; claim 3 only gives the AD 49-50 founding.",
+                "at": "2026-12-15T18:25:13.279Z"
+              }
             }
           }
         },
@@ -130,7 +136,13 @@
               "action": "fixed",
               "note": "deeper[0]: 'translates the Latin word praetorium' -> 'translates praitorion, a Greek form of the Latin word praetorium'.",
               "by": "opus",
-              "at": "2026-12-15T18:08:13.292Z"
+              "at": "2026-12-15T18:08:13.292Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Phil 1:13 praitorion is Greek, a loanword from Latin praetorium; new wording accurate.",
+                "at": "2026-12-15T18:25:59.789Z"
+              }
             }
           }
         },
@@ -308,7 +320,13 @@
               "action": "fixed",
               "note": "body[2]: 'At Greek and Jewish altars, wine was poured over a sacrifice' -> 'At Greek altars wine was poured over a sacrifice, and in Israel drink offerings went with the sacrifices'; last line now 'a drink offering added to their offering to God'.",
               "by": "opus",
-              "at": "2026-12-15T18:08:13.941Z"
+              "at": "2026-12-15T18:08:13.941Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Greek libation over the sacrifice; Israelite drink offerings accompanied sacrifices (Num 15, 28); new text does not overclaim.",
+                "at": "2026-12-15T18:26:00.420Z"
+              }
             }
           }
         },
@@ -542,7 +560,13 @@
               "action": "fixed",
               "note": "claims[2].positions[1]: 'Alexander Stewart' -> 'Alistair Stewart', as wikipedia-euodia-and-syntyche gives it.",
               "by": "opus",
-              "at": "2026-12-15T18:08:14.551Z"
+              "at": "2026-12-15T18:08:14.551Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Alistair Stewart is the co-author named on the Wikipedia Euodia and Syntyche page; view unchanged.",
+                "at": "2026-12-15T18:26:01.068Z"
+              }
             }
           }
         },
@@ -665,7 +689,13 @@
               "action": "fixed",
               "note": "deeper[0] now dates Seneca's letters to 'the early 60s' rather than 'these same years', which assumed the Rome dating of Philippians.",
               "by": "opus",
-              "at": "2026-12-15T18:12:20.762Z"
+              "at": "2026-12-15T18:12:20.762Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'In these same years' changed to 'in the early 60s', independent of the Philippians dating.",
+                "at": "2026-12-15T18:25:13.894Z"
+              }
             }
           }
         }

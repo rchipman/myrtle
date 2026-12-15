@@ -41,7 +41,13 @@
               "action": "fixed",
               "note": "claims[0]: now quotes Deut 5:3, 'not with their fathers but with all of us who are alive here today', so the point is the hearers in Moab, not those alive at Horeb.",
               "by": "opus",
-              "at": "2026-12-15T18:02:12.391Z"
+              "at": "2026-12-15T18:02:12.391Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Deut 5:3 'not with our fathers... but with all of us who are alive here today' - claim now matches.",
+                "at": "2026-12-15T18:25:36.705Z"
+              }
             }
           }
         },
@@ -100,13 +106,25 @@
               "action": "fixed",
               "note": "deeper[0]: Augustine used Deuteronomy's order (wife first); Luther used the Exodus order. New claims[6] (consensus) cites wikipedia-ten-commandments, which says Augustine follows Deut 5:21 and Luther's Large Catechism Exod 20:17.",
               "by": "opus",
-              "at": "2026-12-15T18:02:13.126Z"
+              "at": "2026-12-15T18:02:13.126Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Augustine's split follows Deut 5:21 wife-first; Luther (Small and Large Catechism) follows Exod 20:17 house-first; new text and claims[6] (wikipedia-ten-commandments) say exactly this.",
+                "at": "2026-12-15T18:25:37.307Z"
+              }
             },
             "2": {
               "action": "fixed",
               "note": "deeper[0]: Augustine used Deuteronomy's order (wife first); Luther used the Exodus order. New claims[6] (consensus) cites wikipedia-ten-commandments, which says Augustine follows Deut 5:21 and Luther's Large Catechism Exod 20:17.",
               "by": "opus",
-              "at": "2026-12-15T18:02:13.127Z"
+              "at": "2026-12-15T18:02:13.127Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Now says Augustine used Deuteronomy's order and Luther the Exodus order, so Lutherans are no longer wrongly tied to Deut order.",
+                "at": "2026-12-15T18:24:47.551Z"
+              }
             },
             "5": {
               "action": "fixed",
@@ -508,7 +526,13 @@
               "action": "fixed",
               "note": "body[1]: 'gives the reason in two ways': the LORD angry with Moses on the people's account (Deut 1:37; 3:26; 4:21), and later the waters of Meribah (32:51). claims[1] left as is (not named by the finding).",
               "by": "opus",
-              "at": "2026-12-15T18:02:13.659Z"
+              "at": "2026-12-15T18:02:13.659Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Deut 1:37, 3:26, 4:21 'on your account' anger; Meribah only at 32:51; 'two ways' is accurate.",
+                "at": "2026-12-15T18:25:37.912Z"
+              }
             }
           }
         }

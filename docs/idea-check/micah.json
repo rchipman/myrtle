@@ -532,7 +532,13 @@
               "action": "fixed",
               "note": "claims[7] is now debated: 'not widely held' (wikipedia-matthew-2-6) and 'held by some', citing John 7:42 and Targum Jonathan on Micah 5:1 (opened on Sefaria: 'minnakh qodamay yippoq meshiha', from you the Messiah will come forth before me). New source targum-jonathan-micah-5-1. deeper[2] already attributes the view to 'some scholars'.",
               "by": "opus",
-              "at": "2026-12-15T18:11:52.444Z"
+              "at": "2026-12-15T18:11:52.444Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim now debated with two positions; Sefaria API checked Targum Jonathan on Micah 5:1: 'from you the Messiah will come forth' (Aramaic text), plus John 7:42.",
+                "at": "2026-12-15T18:25:10.791Z"
+              }
             },
             "3": {
               "action": "fixed",
@@ -582,7 +588,13 @@
               "action": "fixed",
               "note": "body[2]: dropped 'the poor' and 'a poor bride'; now burying the dead and bringing a bride to her wedding, as Makkot 24a and claims[4] have it.",
               "by": "opus",
-              "at": "2026-12-15T18:08:07.282Z"
+              "at": "2026-12-15T18:08:07.282Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Makkot 24a: burying the dead and bringing a bride to the canopy; 'poor' dropped. Haftarah range shown in BSB numbering (Heb 5:6 = Eng 5:7).",
+                "at": "2026-12-15T18:25:56.593Z"
+              }
             }
           }
         },
@@ -623,7 +635,13 @@
               "action": "fixed",
               "note": "deeper[0] and claims[7]: Micah 5:7 to 6:8 in the BSB's numbering, with 5:6 to 6:8 in Hebrew Bibles given alongside.",
               "by": "opus",
-              "at": "2026-12-15T18:08:08.886Z"
+              "at": "2026-12-15T18:08:08.886Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Haftarah Balak: Mic 5:6-6:8 Hebrew = 5:7-6:8 English; text gives both. Correct.",
+                "at": "2026-12-15T18:25:57.255Z"
+              }
             }
           }
         }

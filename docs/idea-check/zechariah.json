@@ -576,7 +576,13 @@
               "action": "fixed",
               "note": "claims[7] no longer pins Zechariah 9-14 to one century: most scholars date it later than chapters 1-8, with proposals from the late Persian to the early Greek (Ptolemaic) period, as wikipedia-book-of-zechariah itself puts it.",
               "by": "opus",
-              "at": "2026-12-15T18:13:49.005Z"
+              "at": "2026-12-15T18:13:49.005Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Single-century claim replaced by 'later than chapters 1-8, proposals from late Persian to early Greek'; matches the source's own range.",
+                "at": "2026-12-15T18:25:20.137Z"
+              }
             }
           }
         }

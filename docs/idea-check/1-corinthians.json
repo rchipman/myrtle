@@ -460,7 +460,13 @@
               "action": "fixed",
               "note": "body[0] now says 'Part of the meat' instead of 'Much of the meat', since how much market meat came from sacrifices is debated.",
               "by": "opus",
-              "at": "2026-12-15T17:56:56.364Z"
+              "at": "2026-12-15T17:56:56.364Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Much of the meat' softened to 'Part of the meat', no longer asserting a debated proportion; the Gooch source is a pass 3/5 matter.",
+                "at": "2026-12-15T18:24:33.721Z"
+              }
             }
           }
         },
@@ -801,7 +807,13 @@
               "action": "fixed",
               "note": "claims[2].positions[0]: separated the reading from the conclusion. Calvin and Carson read 'the perfect' as the end; continuationists conclude gifts go on until then, though Calvin, like some cessationists (Gaffin), held they had ceased. Checked against wikipedia-cessationism-versus-continuationism (Calvin places it at death/the end and founded cessationism; Gaffin agrees on the reading). deeper[1] already gives only the reading, so left as is.",
               "by": "opus",
-              "at": "2026-12-15T17:58:35.101Z"
+              "at": "2026-12-15T17:58:35.101Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Reading (Calvin, Carson: the perfect = end/Christ's return) now separated from the continuationist conclusion; Calvin noted as holding gifts ceased, per the cited cessationism source.",
+                "at": "2026-12-15T18:25:24.882Z"
+              }
             }
           }
         },

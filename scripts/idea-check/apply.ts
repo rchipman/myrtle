@@ -364,6 +364,10 @@ async function mech() {
     const allowed = new Set<string>();
     for (const f of resolved) {
       allowed.add(topOf(f.where));
+      // A note may name other fields with the same problem ("body[2] says it too").
+      const text = "kind" in f ? f.issue : ((f as Outside).note ?? "");
+      for (const m of text.matchAll(/\b(body|deeper|claims)\[\d+\]|\bcard\b/g))
+        allowed.add(m[0]);
       const o = f as Outside;
       if (typeof o.claim === "number") allowed.add(`claims[${o.claim}]`);
     }

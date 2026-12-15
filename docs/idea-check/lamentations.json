@@ -132,7 +132,13 @@
               "action": "fixed",
               "note": "deeper[1]: the poet mostly says 'she' in 1-11, though the city breaks in at 1:9 and 1:11; from 12 she speaks as I, apart from 1:17 (checked in the BSB).",
               "by": "opus",
-              "at": "2026-12-15T18:07:10.649Z"
+              "at": "2026-12-15T18:07:10.649Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "BSB Lam 1: 'I/my' voice at 1:9 and 1:11 within 1-11; first-person from 1:12 on, third person at 1:17 only. New text exact.",
+                "at": "2026-12-15T18:25:50.334Z"
+              }
             }
           }
         }
@@ -296,7 +302,13 @@
               "action": "fixed",
               "note": "body[0]: 'English Bibles cannot show any of this' -> 'Most English Bibles do not show any of this' (Douay-Rheims prints the letter names). No source needed or added.",
               "by": "opus",
-              "at": "2026-12-15T18:07:11.381Z"
+              "at": "2026-12-15T18:07:11.381Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Most English Bibles do not show any of this' is hedged and true (Douay prints letter names, most do not); Robertson on acrostic psalms confirmed on Wikipedia Acrostic (acrostic psalms as teaching and memory devices); jerome claim replaced.",
+                "at": "2026-12-15T18:25:50.968Z"
+              }
             }
           }
         },
@@ -332,7 +344,13 @@
               "action": "fixed",
               "note": "body[1] and claims[1].positions[1]: the 'early editor of Jerome' (really the 1893 NPNF translator's footnote) is gone. Now 'some scholars' see alphabet poems as aids to teaching and memory, citing wikipedia-acrostic, which names O. Palmer Robertson on the alphabet psalms. jerome-preface-samuel-kings swapped out of the claim's sources.",
               "by": "opus",
-              "at": "2026-12-15T18:07:11.926Z"
+              "at": "2026-12-15T18:07:11.926Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Misattributed 'early editor of Jerome' removed; 'Some scholars' backed by Robertson in Wikipedia Acrostic (fetched).",
+                "at": "2026-12-15T18:25:51.580Z"
+              }
             },
             "3": {
               "action": "fixed",
@@ -769,7 +787,13 @@
               "action": "fixed",
               "note": "deeper[1] no longer says the Lament for Ur ends with the temple rebuilt; it now says such laments plead with the gods to return so the temples can be restored (opened Wikipedia, Lament for Ur: the speakers ask 'for the gods to be appeased so the temples can be restored').",
               "by": "opus",
-              "at": "2026-12-15T18:10:58.055Z"
+              "at": "2026-12-15T18:10:58.055Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'End with the temple rebuilt' replaced by 'plead with the gods to return so the temples can be restored', matching the Lament for Ur.",
+                "at": "2026-12-15T18:25:08.289Z"
+              }
             }
           }
         },

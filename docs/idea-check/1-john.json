@@ -223,7 +223,13 @@
               "action": "fixed",
               "note": "claims[1]: 'before the 1400s' -> 'before the 1300s'. Wikipedia Johannine Comma (cited) says the earliest Greek manuscript with it is from the 14th century (629, Codex Ottobonianus).",
               "by": "opus",
-              "at": "2026-12-15T17:58:35.624Z"
+              "at": "2026-12-15T17:58:35.624Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Earliest Greek ms with the Comma is 14th c. (629), so 'before the 1300s' matches the cited Wikipedia page.",
+                "at": "2026-12-15T18:25:25.506Z"
+              }
             }
           }
         },

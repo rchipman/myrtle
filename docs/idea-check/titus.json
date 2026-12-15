@@ -218,7 +218,13 @@
               "action": "fixed",
               "note": "claims[3].positions[2]: Gombis dropped; the cited Household code page gives the apologetic reading through Balch, while Gombis argues the code subverts social order.",
               "by": "opus",
-              "at": "2026-12-15T18:10:04.018Z"
+              "at": "2026-12-15T18:10:04.018Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Gombis dropped from the apologetic-reading position; Balch alone remains, which the Household code page supports.",
+                "at": "2026-12-15T18:26:05.559Z"
+              }
             }
           }
         },
@@ -482,7 +488,13 @@
               "action": "fixed",
               "note": "deeper[2]: skull 'taken to Venice in the Ottoman period', as wikipedia-saint-titus says (Ottoman Crete 1667-1898), not the Middle Ages.",
               "by": "opus",
-              "at": "2026-12-15T18:10:04.942Z"
+              "at": "2026-12-15T18:10:04.942Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Skull carried to Venice in the Ottoman period (Venetians removed it as Candia fell, 1669), returned 1966; matches wikipedia-saint-titus; 'Middle Ages' removed.",
+                "at": "2026-12-15T18:26:06.179Z"
+              }
             }
           }
         }

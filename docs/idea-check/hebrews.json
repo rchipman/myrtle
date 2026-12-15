@@ -376,7 +376,13 @@
               "action": "fixed",
               "note": "deeper[1]: 'the first known text to tie hope to an anchor' (Greek writers already did) -> 'the only place in the New Testament that calls hope an anchor'. No outside claim left, so no source added.",
               "by": "opus",
-              "at": "2026-12-15T18:03:15.223Z"
+              "at": "2026-12-15T18:03:15.223Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Overstated 'first known text' removed; 'only place in the NT that calls hope an anchor' is true (Heb 6:19; Acts 27 anchors are literal). Qwen wrong.",
+                "at": "2026-12-15T18:25:42.236Z"
+              }
             }
           }
         }
@@ -427,7 +433,13 @@
               "action": "fixed",
               "note": "deeper[0] now says 'Most interpreters' read 9:16-17 as a will and adds that some read covenant throughout; claims[3] is debated with both positions. Opened Ellicott on Heb 9 ('By most, however, it is held that a new thought is introduced'; he renders 'the death of the covenanter'); new source ellicott-hebrews-9 alongside wikipedia-hebrews-9.",
               "by": "opus",
-              "at": "2026-12-15T18:08:10.289Z"
+              "at": "2026-12-15T18:08:10.289Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim now debated; Ellicott on Heb 9 opened: 'By most, however, it is held that a new thought is introduced' and he himself reads 'covenanter' throughout; positions match.",
+                "at": "2026-12-15T18:24:59.975Z"
+              }
             },
             "3": {
               "action": "fixed",

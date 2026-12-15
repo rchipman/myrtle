@@ -571,9 +571,15 @@
           "resolved": {
             "1": {
               "action": "fixed",
-              "note": "deeper[0]: 'four kings of Israel in a row were killed' -> 'four of the five kings after him were killed' (Menahem died in peace, 2 Kgs 15:22).",
+              "note": "Verifier: six kings follow Jeroboam II. Now 'four of the next five kings were killed by the men who took their thrones (2 Kings 15)': Zechariah, Shallum, Pekahiah, Pekah killed; Menahem died; Hoshea, the sixth, fell to Assyria (2 Kgs 17).",
               "by": "opus",
-              "at": "2026-12-15T18:03:15.803Z"
+              "at": "2026-12-15T18:26:26.017Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Four of the next five (Zechariah, Shallum, Pekahiah, Pekah killed; Menahem died, 2 Kgs 15:22) matches BSB 2 Kgs 15.",
+                "at": "2026-12-15T18:28:21.692Z"
+              }
             }
           }
         }
@@ -651,7 +657,13 @@
               "action": "fixed",
               "note": "deeper[2]: 'largest tribe' -> 'leading tribe' (Num 26 counts Ephraim smaller than several tribes). Unsourced still, so passes 2 and 5 stay open.",
               "by": "opus",
-              "at": "2026-12-15T18:03:16.345Z"
+              "at": "2026-12-15T18:03:16.345Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Ephraim 'leading tribe' is safe (Num 26 has Judah, Dan, Manasseh etc. larger than Ephraim's 32,500).",
+                "at": "2026-12-15T18:25:43.489Z"
+              }
             }
           }
         }
@@ -809,7 +821,13 @@
               "action": "fixed",
               "note": "claims[11] is now debated: the Baal reading (wikipedia-book-of-hosea) and the LORD/pedestal reading, sourced to wikipedia-golden-calf (opened: 'many interpreters associate the calves with the worship of Yahweh'; 'a pedestal or mount for an otherwise invisible deity').",
               "by": "opus",
-              "at": "2026-12-15T18:08:33.932Z"
+              "at": "2026-12-15T18:08:33.932Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim now debated: Baal reading attributed to 'one summary of the book' vs many interpreters linking Jeroboam's calves with worship of the LORD.",
+                "at": "2026-12-15T18:25:00.647Z"
+              }
             },
             "3": {
               "action": "fixed",

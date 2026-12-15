@@ -228,7 +228,13 @@
               "action": "stale",
               "note": "deeper[0] no longer gives the 1,200 ft and 2,200 ft figures; it says only that the road drops to Jericho, about 850 feet below sea level, which claims[5] sources to wikipedia-jericho (258 m).",
               "by": "opus",
-              "at": "2026-12-15T18:07:12.999Z"
+              "at": "2026-12-15T18:07:12.999Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Current text has no 1,200/2,200 ft figures; Jericho 'about 850 feet below sea level' matches claim (258 m = 846 ft).",
+                "at": "2026-12-15T18:25:52.813Z"
+              }
             }
           }
         },
@@ -548,7 +554,13 @@
               "action": "fixed",
               "note": "claims[5] is now debated for Luke 24:12 (added later vs original), with the two-men and Jerusalem points kept as its opening line; deeper[0] adds that modern editions print the verse. Opened Wikipedia, Western non-interpolations: 24:12 omitted by D and some Old Latin; since 1968 included in the main text following P75. New source wikipedia-western-non-interpolations.",
               "by": "opus",
-              "at": "2026-12-15T18:11:20.888Z"
+              "at": "2026-12-15T18:11:20.888Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim now debated with two positions (added later vs original per P75/modern editions); text keeps 'Some scholars think' and notes editions print it.",
+                "at": "2026-12-15T18:25:09.511Z"
+              }
             },
             "3": {
               "action": "fixed",
@@ -837,7 +849,13 @@
               "action": "fixed",
               "note": "deeper[0] drops the flat 'chain of contractors' for Roman Judea (direct taxes there were not farmed after AD 6): Gospel tax collectors mostly gathered tolls and customs, and what a chief tax collector did is uncertain. claims[4] is hedged to match and relabelled speculative.",
               "by": "opus",
-              "at": "2026-12-15T18:11:32.402Z"
+              "at": "2026-12-15T18:11:32.402Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Flat tax-farming chain dropped; now 'mostly tolls and customs', role 'not certain', 'probably', claim relabelled speculative.",
+                "at": "2026-12-15T18:25:10.180Z"
+              }
             }
           }
         },

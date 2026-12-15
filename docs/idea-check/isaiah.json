@@ -88,7 +88,13 @@
               "action": "fixed",
               "note": "claims[6]: dropped 'first mentioned' (Origen and 4th-century art link the ox and ass to the manger earlier). Now says only that Pseudo-Matthew tells of them worshiping and quotes Isa 1:3, which wikipedia-isaiah-1 shows word for word.",
               "by": "opus",
-              "at": "2026-12-15T18:06:02.616Z"
+              "at": "2026-12-15T18:06:02.616Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Pseudo-Matthew has the ox and ass worshiping and quotes Isa 1:3 (and Hab 3:2); 'first mentioned' claim dropped, so Origen/art no longer contradict.",
+                "at": "2026-12-15T18:25:44.097Z"
+              }
             },
             "3": {
               "action": "fixed",
@@ -463,7 +469,13 @@
               "action": "fixed",
               "note": "body[2]: Lucifer became a name for the devil through Latin church tradition; the KJV only kept it in Isa 14:12 (wikipedia-lucifer: already in Wycliffe; Origen's identification), matching claims[3].",
               "by": "opus",
-              "at": "2026-12-15T18:06:03.349Z"
+              "at": "2026-12-15T18:06:03.349Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Latin church tradition (Origen link, Vulgate) made Lucifer the devil's name, KJV kept the Vulgate word at Isa 14:12; 'largely set aside' for rabbinic fallen-angel stories is hedged. Accurate.",
+                "at": "2026-12-15T18:25:44.706Z"
+              }
             }
           }
         },
@@ -499,7 +511,13 @@
               "action": "fixed",
               "note": "deeper[0] and claims[4].positions[0] soften the flat statement: Rabbinic Judaism 'largely set aside' fallen-angel stories and 'most Jewish readers' kept to the king, leaving room for midrashic works such as Pirkei de-Rabbi Eliezer.",
               "by": "opus",
-              "at": "2026-12-15T18:08:46.671Z"
+              "at": "2026-12-15T18:08:46.671Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Largely set aside' and 'most Jewish readers' replace the flat statement; leaves room for Pirkei de-Rabbi Eliezer.",
+                "at": "2026-12-15T18:25:01.287Z"
+              }
             }
           }
         },
@@ -811,7 +829,13 @@
               "action": "fixed",
               "note": "deeper[1] and claims[7].positions[0] now say Jewish interpreters have read the servant of Isa 42 as Israel, Cyrus, the prophet or the Messiah. Opened on Sefaria: Targum Jonathan 42:1 ('Behold, my servant, the Messiah') and Ibn Ezra 42:1 ('Most of the commentators refer this expression to the pious Israelites; the Gaon to Cyrus; I to the prophet'). New sources targum-jonathan-isaiah-42-1, ibn-ezra-isaiah-42-1.",
               "by": "opus",
-              "at": "2026-12-15T18:09:06.270Z"
+              "at": "2026-12-15T18:09:06.270Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Now lists Israel, Cyrus, prophet, Messiah; Sefaria API checked: Targum Jonathan 42:1 'my servant, the Messiah'; Ibn Ezra 42:1 'most ... pious Israelites; the Gaon Cyrus; I the prophet'.",
+                "at": "2026-12-15T18:25:01.909Z"
+              }
             },
             "3": {
               "action": "fixed",
@@ -1123,7 +1147,13 @@
               "action": "fixed",
               "note": "body[0] now attributes the after-the-exile setting ('Many scholars set this chapter after the exile') instead of stating it as fact.",
               "by": "opus",
-              "at": "2026-12-15T18:09:11.923Z"
+              "at": "2026-12-15T18:09:11.923Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Many scholars set this chapter after the exile' attributes the Third Isaiah dating.",
+                "at": "2026-12-15T18:25:02.559Z"
+              }
             }
           }
         },

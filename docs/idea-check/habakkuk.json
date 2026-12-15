@@ -54,7 +54,13 @@
               "action": "fixed",
               "note": "body[2] and claims[3] now attribute the line to George Adam Smith, as the Jewish Encyclopedia does (opened: 'Habakkuk voices doubts to God, though not against God (G. A. Smith, The Twelve Prophets, ii. 130)'); claims[3] is relabelled consensus as a sourced statement of his reading, not tradition.",
               "by": "opus",
-              "at": "2026-12-15T18:07:27.132Z"
+              "at": "2026-12-15T18:07:27.132Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Attributed to G. A. Smith as quoted in Jewish Encyclopedia; claim reads as 'Smith says' and is relabelled consensus as the finding suggested. Marginal: one named scholar under 'consensus', but the claim text attributes it and the reading (doubt to God, not against) is mainstream.",
+                "at": "2026-12-15T18:24:58.714Z"
+              }
             }
           }
         },
@@ -76,7 +82,13 @@
               "action": "fixed",
               "note": "deeper[0] drops 'only' and 'no speeches at all' (2:6-20 is a taunt against the oppressor): Habakkuk is now 'unusual among the prophets', as the Jewish Encyclopedia says ('The author departs from the usual method of the Prophets').",
               "by": "opus",
-              "at": "2026-12-15T18:07:27.746Z"
+              "at": "2026-12-15T18:07:27.746Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Only prophet ... no speeches at all' softened to 'unusual among the prophets: most of his book is a conversation with God'; no absolute left.",
+                "at": "2026-12-15T18:24:59.342Z"
+              }
             }
           }
         },
@@ -197,7 +209,13 @@
               "action": "fixed",
               "note": "deeper[1] and claims[4].positions[1]: EB1911 says Giesebrecht and Wellhausen regarded the Chaldean passage as 'a misplaced earlier prophecy', because they read 1:2-4 as about Chaldean oppression. Dropped the muddled 'once came before the complaint in 12 to 17'.",
               "by": "opus",
-              "at": "2026-12-15T18:03:14.683Z"
+              "at": "2026-12-15T18:03:14.683Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "EB1911 Habakkuk (fetched): Giesebrecht/Wellhausen refer 1:2-4 to Chaldean oppression, so 1:5-11 'a misplaced earlier prophecy'; new text matches, muddled 'before 12-17' dropped.",
+                "at": "2026-12-15T18:25:41.621Z"
+              }
             }
           }
         },
