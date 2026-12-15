@@ -176,11 +176,12 @@ export function JourneyBadge({
         onToggle={(e) => setOpen(e.newState === "open")}
         className={cn(
           PANEL_FLOATING,
-          // top, right and width are where place() puts it on a usual header;
-          // they hold when the page's script hasn't run yet (a slow first
+          // top, right and width are near where place() puts it: under the
+          // header, at the page container's right edge (CONTAINER's gutters).
+          // They hold when the page's script hasn't run yet (a slow first
           // load, or a dev server whose scripts were refused), since the
           // popover still opens without it. Seen in Safari, 2026-12-14.
-          "fixed inset-auto top-17 right-2 m-0 w-[min(23rem,calc(100vw-1rem))] max-h-[calc(100dvh-5rem)] overflow-y-auto whitespace-normal p-0 text-ink",
+          "fixed inset-auto top-17 right-2 md:right-12 lg:right-[max(5rem,calc((100vw-var(--container-container-max))/2))] m-0 w-[min(23rem,calc(100vw-1rem))] max-h-[calc(100dvh-5rem)] overflow-y-auto whitespace-normal p-0 text-ink",
         )}
       >
         <JourneyMenuPanel
