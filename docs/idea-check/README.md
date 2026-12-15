@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 42 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
+**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 14 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -93,11 +93,11 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Colossians](colossians.md) | done | 8 | 0 / 2 | 37 | 15 | 0 | 0 | 0 |
 | [1 Thessalonians](1-thessalonians.md) | done | 8 | 0 / 0 | 33 | 7 | 0 | 0 | 0 |
 | [2 Thessalonians](2-thessalonians.md) | done | 6 | 0 / 0 | 34 | 4 | 0 | 0 | 0 |
-| [1 Timothy](1-timothy.md) | done | 8 | 0 / 3 | 45 | 16 | 0 | 0 | 9 |
-| [2 Timothy](2-timothy.md) | done | 6 | 0 / 3 | 24 | 8 | 0 | 0 | 9 |
-| [Titus](titus.md) | done | 6 | 0 / 2 | 23 | 5 | 0 | 0 | 3 |
-| [Philemon](philemon.md) | done | 4 | 0 / 0 | 17 | 6 | 0 | 0 | 2 |
-| [Hebrews](hebrews.md) | done | 12 | 0 / 1 | 39 | 15 | 0 | 0 | 5 |
+| [1 Timothy](1-timothy.md) | done | 8 | 0 / 3 | 45 | 16 | 0 | 0 | 0 |
+| [2 Timothy](2-timothy.md) | done | 6 | 0 / 3 | 24 | 8 | 0 | 0 | 0 |
+| [Titus](titus.md) | done | 6 | 0 / 2 | 23 | 5 | 0 | 0 | 0 |
+| [Philemon](philemon.md) | done | 4 | 0 / 0 | 17 | 6 | 0 | 0 | 0 |
+| [Hebrews](hebrews.md) | done | 12 | 0 / 1 | 39 | 15 | 0 | 0 | 0 |
 | [James](james.md) | done | 8 | 0 / 0 | 22 | 8 | 0 | 0 | 2 |
 | [1 Peter](1-peter.md) | done | 8 | 0 / 0 | 24 | 8 | 0 | 0 | 3 |
 | [2 Peter](2-peter.md) | done | 5 | 0 / 1 | 22 | 8 | 0 | 0 | 3 |
