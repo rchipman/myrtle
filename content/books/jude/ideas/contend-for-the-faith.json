@@ -44,22 +44,30 @@
     {
       "text": "Scholars disagree about who the intruders in Jude were.",
       "certainty": "debated",
-      "sources": ["wikipedia-epistle-of-jude"],
+      "sources": [
+        "wikipedia-epistle-of-jude",
+        "usccb-nabre-jude-intro",
+        "meyer-jude-1"
+      ],
       "positions": [
         {
           "label": "Early Gnostics",
           "text": "Some later readers took them as Gnostics, teachers of a secret knowledge, which would put the letter well into the 100s.",
-          "sources": ["wikipedia-epistle-of-jude"]
+          "sources": [
+            "wikipedia-epistle-of-jude",
+            "usccb-nabre-jude-intro",
+            "benson-jude-1"
+          ]
         },
         {
           "label": "Misusers of grace",
           "text": "Others see believers who turned the message of grace into freedom to sin and who rejected authority, a danger the church faced from the start.",
-          "sources": ["wikipedia-epistle-of-jude"]
+          "sources": ["wikipedia-epistle-of-jude", "barnes-jude-1"]
         },
         {
           "label": "Unknown",
           "text": "Richard Bauckham notes that the letter would be a poor attack on Gnosticism, and many conclude that its vague charges leave the opponents' identity unknown.",
-          "sources": ["wikipedia-epistle-of-jude"]
+          "sources": ["wikipedia-epistle-of-jude", "meyer-jude-1"]
         }
       ]
     }

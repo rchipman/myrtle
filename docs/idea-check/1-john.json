@@ -369,7 +369,15 @@
             "publisher": "Doubleday",
             "year": 1982
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added net-bible-1-john-2-2 (NET note on 1 John 2:2: rendering difficult and even controversial; expiation, propitiation and atonement all suggested; Morris sees turning away divine wrath as integral) and nicole-christianity-today-propitiation (Roger Nicole, Christianity Today 1957: Dodd proposed expiate in his 1931 JTS article; KJV propitiation at 1 John 2:2 and 4:10) to the claim and positions. Dated Dodd 'in the 1930s' in deeper and the Expiation position, since Nicole gives 1931 and Wikipedia 1935.",
+              "by": "opus",
+              "at": "2026-12-15T23:42:28.786Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-paraclete", "wikipedia-propitiation"]
@@ -462,7 +470,15 @@
             "publisher": "Catholic University of America Press",
             "year": 2010
           },
-          "suggestedSourceExistingId": "wikipedia-jerome"
+          "suggestedSourceExistingId": "wikipedia-jerome",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Replaced the Fr. Z blog with schaff-history-john-traditions (Schaff, History of the Christian Church vol. 1 ch. VII on CCEL: § 43 Jerome pictures John in extreme old age carried to the meeting-place on his disciples' arms, repeating Little children, love one another, citing Jerome Ad Gal. 6:10; § 42 Ephesus his residence in his latter years) and catholic-encyclopedia-st-john-evangelist (Fonck, Catholic Encyclopedia 1910 on New Advent: his constantly repeated words at the end of his life, citing Jerome on Gal. 6:10). Text now says carried by his disciples and said again and again, as Schaff does; no openable page of Jerome's own Galatians commentary was found (not on New Advent or CCEL).",
+              "by": "opus",
+              "at": "2026-12-15T23:42:29.368Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["jerome-galatians-love-one-another"]

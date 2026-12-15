@@ -54,17 +54,27 @@
     {
       "text": "Who the twenty-four elders stand for is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-book-of-revelation"],
+      "sources": [
+        "meyer-revelation-4",
+        "jfb-revelation-4",
+        "egt-revelation-4",
+        "benson-revelation-4"
+      ],
       "positions": [
         {
           "label": "God's whole people",
           "text": "Twelve for the tribes of Israel and twelve for the apostles, the people of God in both covenants.",
-          "sources": ["wikipedia-book-of-revelation"]
+          "sources": ["meyer-revelation-4", "jfb-revelation-4"]
         },
         {
           "label": "Heavenly beings",
           "text": "A council of angels or heavenly rulers around the throne.",
-          "sources": ["wikipedia-book-of-revelation"]
+          "sources": ["egt-revelation-4"]
+        },
+        {
+          "label": "The priestly courses",
+          "text": "Some older commentators link the number to the twenty-four courses of priests in 1 Chronicles 24. Benson cites Bishop Newton for this, and Jamieson, Fausset and Brown see those priests as a pattern for the elders.",
+          "sources": ["benson-revelation-4", "jfb-revelation-4"]
         }
       ]
     }
