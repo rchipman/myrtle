@@ -24,5 +24,7 @@ npm run build --silent
 BUILD_SECONDS=$(($(date +%s) - start)) npm run -s check:speed
 # Accessibility, security and privacy on every page kind, light and dark.
 npm run -s check:pages
+# No sideways scroll on a 390px phone (design rules; contrast is in check:pages).
+npm run -s check:design-pages
 echo "$sha" > "$(git rev-parse --git-dir)/myrtle-built"
 echo "build passed for $(git log -1 --format='%h %s' "$sha")"

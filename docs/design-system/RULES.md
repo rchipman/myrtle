@@ -36,15 +36,15 @@ Until Rob decides, builders follow the line marked *meanwhile*.
 
 ## Colour and type
 
-- Colours, spacing, radii and shadows come from the tokens only (docs/design-system/tokens.json, generated into design-tokens.css); no raw hex in components. *Why:* two themes and high contrast from one set. *From:* README, DECISIONS 12-05. **Held by:** check (`tokens.test.ts` keeps the CSS in step); review for raw values until design-checks-strict
+- Colours, spacing, radii and shadows come from the tokens only (docs/design-system/tokens.json, generated into design-tokens.css); no raw hex in components. *Why:* two themes and high contrast from one set. *From:* README, DECISIONS 12-05. **Held by:** check (`tokens.test.ts` keeps the CSS in step; `check:design` (design-rules.ts, pre-commit) fails on a new raw colour, radius or spacing; older ones are listed in design-rules-baseline.json, which only shrinks)
 - Cards and panels are `surface-raised`, never pure white. *From:* README. **Held by:** review
 - No semantic red or green: right, wrong, success and error use icons, shape and weight. *Why:* colour is never the only signal; colour-blind readers. *From:* README. **Held by:** review
-- Text 4.5:1 and controls 3:1 in all four themes; high-contrast themes 7:1. `ink-faint`, `gilt` and `rule-strong` are decorative, never text. *From:* DECISIONS 12-05. **Held by:** check (`src/styles/tokens.test.ts`)
+- Text 4.5:1 and controls 3:1 in all four themes; high-contrast themes 7:1. `ink-faint`, `gilt` and `rule-strong` are decorative, never text. *From:* DECISIONS 12-05. **Held by:** check (`src/styles/tokens.test.ts` for the token pairs; `check:pages` runs axe colour-contrast on every page kind in light and dark)
 - Gilt is decorative: never text, never the only signal on a control. *Why:* 2.96:1 on Parchment. *From:* DECISIONS 12-05. **Held by:** check (contrast test skips it as text); review
 - Words of God and Jesus: weight 600 plus their speech gold (`--speech-god`, `--speech-jesus`), never colour alone; the key names only who speaks in that passage. Gold vs a muted red waits until speech tagging is done. *From:* DECISIONS 12-05, memory speech-colour-later. **Held by:** check (speech pairs in tokens.test.ts); review
 - Key phrases: one per idea, 8 words or fewer, weight 600, no colour. Dialogue in idea prose is bold only at 4+ words, or ending in ! or ?. *From:* DECISIONS 12-05 (Rob). **Held by:** review
 - Three families, one job each: IM Fell for the mark, drop caps and ceremony; EB Garamond for headlines and reading; Geist for UI. Atkinson Hyperlegible Next is the legible reading choice. *From:* README, DECISIONS. **Held by:** review
-- Type only from the scale's `type-*` styles; reading text never wider than `measure-reading`. *Why:* Reading Settings must reach every word. *From:* README. **Held by:** review (check planned in design-checks-strict)
+- Type only from the scale's `type-*` styles; reading text never wider than `measure-reading`. *Why:* Reading Settings must reach every word. *From:* README. **Held by:** check (`check:design` fails on a new raw font size; older ones listed in its baseline); review for the measure
 - Sentence case for headings, counts and badges; small-caps kickers, larger, heavier and full ink, icons centred; icons instead of chip labels; italic headings inside Bible text; all-caps tracked labels only on internal pages. *Why:* Rob's eyebrow picks (12-14). *From:* status eyebrow-labels-picked-and-applied. **Held by:** review
 - Header: the letterhead (plain upright serif capitals, wide tracking) from tablet up, the mark alone on phones; never the italic wordmark. *Why:* Rob, 12-06: it "doesn't look right". *From:* memory header-letterhead, LOGOS.md. **Held by:** review
 - The logo flower is only ever the theme's gilt; never on a painting, never framed or outlined, clear space of a flower's width. *From:* LOGOS.md. **Held by:** review
@@ -55,7 +55,7 @@ Until Rob decides, builders follow the line marked *meanwhile*.
 
 - Container `container-max` (1200px); gutters 24 / 48 / 80px; 64px between sections on desktop, 48 on mobile. *From:* README. **Held by:** review
 - Never a lopsided half-empty row: centre a narrow block or pair it. *From:* README. **Held by:** review
-- No sideways scroll on a phone (390px). Every grid that sets columns from a breakpoint up also sets `grid-cols-1`. *Why:* phones stretched to the widest content (Rob, 12-10). *From:* DECISIONS. **Held by:** review (check planned in design-checks-strict)
+- No sideways scroll on a phone (390px). Every grid that sets columns from a breakpoint up also sets `grid-cols-1`. *Why:* phones stretched to the widest content (Rob, 12-10). *From:* DECISIONS. **Held by:** check (`check:design-pages` opens every page kind at 390px after the main build)
 - Rows that outrun a phone (filter pills, A to Z, stop dots) are one row that swipes sideways, 40px targets, the current item scrolled into view. *From:* DECISIONS (Rob). **Held by:** review
 - Text never sits on a painting inside a box: put it beside or below, on the page. *From:* README. **Held by:** review
 - Focus pages (path steps, reviews, Atlas, Bible reader, idea cards) have no site header, ribbon or footer; every focus top bar shows the same My Journey badge. *From:* DECISIONS (Rob). **Held by:** review
@@ -69,9 +69,9 @@ Until Rob decides, builders follow the line marked *meanwhile*.
 
 ## Buttons and controls
 
-- A lone or leading action is the filled ink pill. The outlined pill only sits beside a filled one; a list of equal chips may stay outlined. One primary per view. *Why:* Rob, 12-13, on a lone outlined "Back to The Exodus". *From:* memory primary-button-filled, README. **Held by:** review (check planned in design-checks-strict)
+- A lone or leading action is the filled ink pill. The outlined pill only sits beside a filled one; a list of equal chips may stay outlined. One primary per view. *Why:* Rob, 12-13, on a lone outlined "Back to The Exodus". *From:* memory primary-button-filled, README. **Held by:** check (`check:design` fails on an outlined button with no filled one in its row; it cannot judge a component root, so review still looks)
 - Buttons are pills, 44px tall at least, `ui-label`; never a grey or taupe fill. *Why:* grey reads as disabled. *From:* README. **Held by:** review
-- Tooltips: the one shared `data-tip` tooltip (src/components/myrtle/tip.tsx), in a portal on body, flipping and clamped inside the window. Never `title`, CSS `::after` or Pico tooltips. *Why:* Rob, 12-14, "a mandatory ux requirement": clipped tips hide their text. *From:* memory tooltips-portal-edge-aware. **Held by:** review (check planned in design-checks-strict)
+- Tooltips: the one shared `data-tip` tooltip (src/components/myrtle/tip.tsx), in a portal on body, flipping and clamped inside the window. Never `title`, CSS `::after` or Pico tooltips. *Why:* Rob, 12-14, "a mandatory ux requirement": clipped tips hide their text. *From:* memory tooltips-portal-edge-aware. **Held by:** check (`check:design` fails on `title` on an element or a pass-through like Link); review for CSS tooltips
 - Hover cards and popovers are portaled, placed in script, 8px inside the screen; they stay open while the pointer is on them; a tap opens a bottom sheet. *From:* DECISIONS (Rob). **Held by:** review
 - A card that looks clickable has a visible action (path cards say Start, Continue or Walk it again); clickable cards end with "Open →". *From:* DECISIONS (Rob), README. **Held by:** review
 - Questions can't be skipped: no Continue until answered; number keys answer. *From:* DECISIONS (Rob). **Held by:** review
@@ -83,7 +83,7 @@ Until Rob decides, builders follow the line marked *meanwhile*.
 
 ## Art and portraits
 
-- Portrait medallions always wear a solid ring; never the radial fade used for other card art. *Why:* Rob, 12-13: "always use a border". *From:* memory portrait-ring-not-fade. **Held by:** review (check planned in design-checks-strict)
+- Portrait medallions always wear a solid ring; never the radial fade used for other card art. *Why:* Rob, 12-13: "always use a border". *From:* memory portrait-ring-not-fade. **Held by:** check (`check:design` fails on `ring={false}` without `accentRing`)
 - Outside media (museum art, photos, others' maps) get plain rounded corners and a credit with licence and source link under them; Myrtle's own art uses the medallion or the painted hero rectangle. *Why:* the frame says whose picture it is (Rob, 12-06). *From:* memory imagery-frames. **Held by:** review
 - AI art is one style: faceless, unfinished Flash sketches. No Pro paintings. Generation is Flash, by Batch. *Why:* consistency (Rob, 12-09). *From:* memory sketches-only-art. **Held by:** eye
 - Faces come only from a surviving likeness from life (coins, busts, portraits), named in the caption; otherwise a faceless stand-in by kind. *From:* DECISIONS (Rob). **Held by:** review

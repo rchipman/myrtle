@@ -1,0 +1,631 @@
+{
+  "allowed": {
+    "src/app/(site)/page.tsx | portrait-no-ring": "the first-visit card's art is a theme sketch (a tent under the stars), not a person's portrait",
+    "src/app/layout.tsx | raw-colour": "the theme-color meta takes literal colours, not CSS variables; they match the Parchment and Ink page tokens",
+    "src/app/manifest.ts | raw-colour": "the web app manifest takes literal colours, not CSS variables; they match the page tokens",
+    "src/components/atlas/map-style.ts | raw-colour": "MapLibre paints its style on a canvas and takes literal colours; they mirror the theme tokens",
+    "src/components/shell/journey-badge.tsx | portrait-no-ring": "the XP ring around the reader's portrait is its ring"
+  },
+  "backlog": {
+    "src/app/(focus)/journey/review/review-flow.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/app/(focus)/read/[book]/test/book-test.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/app/(site)/deep-dives/page.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/app/(site)/eras/[era]/page.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/app/(site)/four-gospels/page.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/app/(site)/journey/journey-view.tsx | raw-colour": {
+      "count": 1,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/app/(site)/journey/journey-view.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/app/(site)/journey/journey-view.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/app/(site)/journey/journey-view.tsx | title-tooltip": {
+      "count": 2,
+      "why": "from before the rule; swap title for data-tip"
+    },
+    "src/app/(site)/read/[book]/[idea]/page.tsx | raw-radius": {
+      "count": 1,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/app/(site)/read/[book]/echoes/[other]/page.tsx | raw-colour": {
+      "count": 3,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/app/(site)/read/[book]/echoes/[other]/page.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/app/(site)/read/[book]/echoes/[other]/page.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/app/(site)/read/[book]/echoes/[other]/page.tsx | title-tooltip": {
+      "count": 1,
+      "why": "from before the rule; swap title for data-tip"
+    },
+    "src/app/(site)/report/page.tsx | lone-outlined-button": {
+      "count": 2,
+      "why": "two equal report links, both outlined: equal chips may stay outlined, or one is filled; a visible change, for the review with Rob"
+    },
+    "src/app/globals.css | raw-colour": {
+      "count": 66,
+      "why": "rules written before the tokens covered them (masks aside); move it to a colour token"
+    },
+    "src/app/globals.css | raw-font-size": {
+      "count": 3,
+      "why": "rules written before the tokens covered them (masks aside); move it to a type-* step"
+    },
+    "src/app/globals.css | raw-radius": {
+      "count": 16,
+      "why": "rules written before the tokens covered them (masks aside); move it to rounded-sm/md/lg/pill"
+    },
+    "src/app/globals.css | raw-spacing": {
+      "count": 13,
+      "why": "rules written before the tokens covered them (masks aside); move it to the --space scale"
+    },
+    "src/app/tfl/design-system/journey-specimens.tsx | lone-outlined-button": {
+      "count": 3,
+      "why": "specimen controls on /tfl/design-system (Earn a card, Explorer or tested), internal"
+    },
+    "src/app/tfl/design-system/journey-specimens.tsx | raw-colour": {
+      "count": 2,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a colour token"
+    },
+    "src/app/tfl/design-system/kit.tsx | raw-font-size": {
+      "count": 1,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a type-* step"
+    },
+    "src/app/tfl/design-system/page.dev.tsx | portrait-no-ring": {
+      "count": 2,
+      "why": "the 20px specimen shows a portrait without its ring, and the toast demo's theme sketch; the 20px one should go"
+    },
+    "src/app/tfl/design-system/page.dev.tsx | raw-colour": {
+      "count": 2,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a colour token"
+    },
+    "src/app/tfl/design-system/page.dev.tsx | raw-font-size": {
+      "count": 5,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a type-* step"
+    },
+    "src/app/tfl/design-system/page.dev.tsx | raw-radius": {
+      "count": 1,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/app/tfl/design-system/page.dev.tsx | raw-spacing": {
+      "count": 1,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to the --space scale"
+    },
+    "src/app/tfl/design-system/skeleton-samples.tsx | raw-font-size": {
+      "count": 1,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a type-* step"
+    },
+    "src/app/tfl/ideas/journey-rethink/rethink-mock.tsx | raw-colour": {
+      "count": 17,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a colour token"
+    },
+    "src/app/tfl/ideas/journey-rethink/rethink-mock.tsx | raw-font-size": {
+      "count": 3,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a type-* step"
+    },
+    "src/app/tfl/mocks/glance/glance-mock.tsx | raw-font-size": {
+      "count": 4,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a type-* step"
+    },
+    "src/app/tfl/mocks/journey-passports/page.dev.tsx | raw-radius": {
+      "count": 1,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/app/tfl/mocks/quiz-and-sources/page.dev.tsx | raw-font-size": {
+      "count": 1,
+      "why": "internal /tfl page (design system, mocks, ideas), from before the rule; move it to a type-* step"
+    },
+    "src/components/atlas/atlas-map.tsx | raw-colour": {
+      "count": 9,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a colour token"
+    },
+    "src/components/atlas/atlas-map.tsx | raw-font-size": {
+      "count": 2,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a type-* step"
+    },
+    "src/components/atlas/atlas-panel.tsx | raw-font-size": {
+      "count": 13,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a type-* step"
+    },
+    "src/components/atlas/atlas-timeline.tsx | raw-font-size": {
+      "count": 3,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a type-* step"
+    },
+    "src/components/atlas/atlas-timeline.tsx | raw-spacing": {
+      "count": 1,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to the --space scale"
+    },
+    "src/components/atlas/book-layers.ts | raw-colour": {
+      "count": 1,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a colour token"
+    },
+    "src/components/bible/bible-numbers.tsx | raw-radius": {
+      "count": 4,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/bible/bible-numbers.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/bible/book-numbers.tsx | raw-radius": {
+      "count": 3,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/bible/book-numbers.tsx | raw-spacing": {
+      "count": 2,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/bible/chapter-done.tsx | title-tooltip": {
+      "count": 1,
+      "why": "from before the rule; swap title for data-tip"
+    },
+    "src/components/bible/chapter-grid.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/bible/chapter-grid.tsx | raw-radius": {
+      "count": 2,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/bible/chapter-map.tsx | raw-colour": {
+      "count": 3,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a colour token"
+    },
+    "src/components/bible/chapter-map.tsx | raw-radius": {
+      "count": 1,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/bible/chapter-map.tsx | raw-spacing": {
+      "count": 1,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to the --space scale"
+    },
+    "src/components/bible/echo-badges.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/bible/mini-context.tsx | title-tooltip": {
+      "count": 1,
+      "why": "from before the rule; swap title for data-tip"
+    },
+    "src/components/bible/mini-reader.tsx | raw-colour": {
+      "count": 4,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/bible/mini-reader.tsx | raw-font-size": {
+      "count": 3,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/bible/mini-reader.tsx | title-tooltip": {
+      "count": 1,
+      "why": "from before the rule; swap title for data-tip"
+    },
+    "src/components/bible/reader-shell.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/bible/swap-book.tsx | raw-colour": {
+      "count": 1,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/bible/tone-numbers.tsx | raw-colour": {
+      "count": 2,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/bible/tone-numbers.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/bible/trail-map.tsx | raw-spacing": {
+      "count": 1,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to the --space scale"
+    },
+    "src/components/deep-dive/dive-progress.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/deep-dive/dive-timeline.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/deep-dive/dive-views.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/eras/era-atlas.tsx | raw-radius": {
+      "count": 1,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/eras/era-atlas.tsx | raw-spacing": {
+      "count": 1,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to the --space scale"
+    },
+    "src/components/home/hero-paintings.tsx | raw-colour": {
+      "count": 2,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/home/hero.tsx | raw-radius": {
+      "count": 1,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/home/path-card.tsx | raw-colour": {
+      "count": 1,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/myrtle/antique-chart.tsx | raw-colour": {
+      "count": 3,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a colour token"
+    },
+    "src/components/myrtle/book-stamp.tsx | raw-colour": {
+      "count": 10,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/myrtle/brand.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/brand.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/myrtle/card-back.tsx | raw-colour": {
+      "count": 6,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/myrtle/card-back.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/certainty-badge.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/chapter-text.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/claim-line.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/disclosure.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/divine-seal.tsx | raw-colour": {
+      "count": 1,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/myrtle/entity-chip.tsx | raw-font-size": {
+      "count": 3,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/focus-card.tsx | raw-radius": {
+      "count": 1,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/myrtle/footnote.tsx | raw-font-size": {
+      "count": 3,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/glossary-browser.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/idea-card-flow.tsx | raw-font-size": {
+      "count": 4,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/ornament.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/myrtle/passage-reader.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/picture-lightbox.tsx | raw-colour": {
+      "count": 6,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/myrtle/place-map.tsx | raw-colour": {
+      "count": 4,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a colour token"
+    },
+    "src/components/myrtle/place-map.tsx | raw-font-size": {
+      "count": 3,
+      "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/progress-bar.tsx | raw-colour": {
+      "count": 2,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/myrtle/quiz-choice.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/quote-block.tsx | raw-radius": {
+      "count": 1,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/myrtle/quote-block.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/myrtle/reading-settings.tsx | raw-colour": {
+      "count": 1,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/myrtle/reading-settings.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/rolodex.tsx | raw-font-size": {
+      "count": 3,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/rolodex.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/myrtle/rolodex.tsx | title-tooltip": {
+      "count": 1,
+      "why": "from before the rule; swap title for data-tip"
+    },
+    "src/components/myrtle/round-pic.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/myrtle/scene-preview.tsx | raw-colour": {
+      "count": 1,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/myrtle/section-nav.tsx | raw-radius": {
+      "count": 1,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/myrtle/segmented.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/segmented.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/myrtle/sheet-atlas.tsx | raw-radius": {
+      "count": 1,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/myrtle/sheet-atlas.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/myrtle/sheet-extras.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/myrtle/sources-browser.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/sources-list.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/sources-sheet.tsx | raw-colour": {
+      "count": 1,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/myrtle/speech-text.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/myrtle/verse-rule.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/passport/awards.tsx | raw-colour": {
+      "count": 38,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/passport/flip-passport.tsx | raw-colour": {
+      "count": 55,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/passport/flip-passport.tsx | raw-font-size": {
+      "count": 25,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/passport/flip-passport.tsx | raw-radius": {
+      "count": 7,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/passport/flip-passport.tsx | raw-spacing": {
+      "count": 3,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/passport/passport-modal.tsx | raw-colour": {
+      "count": 2,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/passport/passport-modal.tsx | raw-radius": {
+      "count": 1,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/passport/stamp.tsx | raw-colour": {
+      "count": 11,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/passport/stamp.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/path/check-runner.tsx | lone-outlined-button": {
+      "count": 3,
+      "why": "three equal ways to put a miss right, all outlined: equal chips may stay outlined, but the leading one may want filling; a visible change, for the review with Rob"
+    },
+    "src/components/path/check-runner.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/path/path-journey.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/path/path-test.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/path/session-parts.tsx | lone-outlined-button": {
+      "count": 3,
+      "why": "Take the quiz again and Back to the idea, all outlined; the leading one should be filled: a visible change, for the review with Rob"
+    },
+    "src/components/path/session-parts.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/progress/all-marks.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/progress/award-badge.tsx | raw-colour": {
+      "count": 11,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/book-celebration.tsx | raw-colour": {
+      "count": 2,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/book-open.tsx | raw-colour": {
+      "count": 5,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/book-open.tsx | raw-font-size": {
+      "count": 10,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/progress/book-open.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/progress/card-celebration.tsx | raw-spacing": {
+      "count": 2,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/progress/card-face.tsx | raw-colour": {
+      "count": 1,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/card-face.tsx | raw-font-size": {
+      "count": 5,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/progress/card-face.tsx | raw-spacing": {
+      "count": 8,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/progress/celebration.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/progress/chapter-check.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/progress/deck-button.tsx | raw-radius": {
+      "count": 2,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/progress/foil-sheen.tsx | raw-colour": {
+      "count": 2,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/journey-row.tsx | raw-colour": {
+      "count": 14,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/journey-row.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/progress/journey-row.tsx | raw-radius": {
+      "count": 4,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/progress/lift-shell.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/components/progress/look-it-up.tsx | raw-colour": {
+      "count": 1,
+      "why": "from before the rule; move it to a colour token"
+    },
+    "src/components/progress/look-it-up.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/progress/marks.tsx | raw-colour": {
+      "count": 4,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/passport-celebration.tsx | raw-colour": {
+      "count": 1,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/quiz.tsx | raw-font-size": {
+      "count": 3,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/progress/step-stamp-celebration.tsx | raw-colour": {
+      "count": 1,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/progress/usage-awards.tsx | raw-colour": {
+      "count": 10,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    },
+    "src/components/shell/journey-badge.tsx | raw-font-size": {
+      "count": 1,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/shell/story-ribbon.tsx | raw-radius": {
+      "count": 1,
+      "why": "from before the rule; move it to rounded-sm/md/lg/pill"
+    },
+    "src/components/world/elsewhere-map.tsx | raw-font-size": {
+      "count": 2,
+      "why": "from before the rule; move it to a type-* step"
+    },
+    "src/components/world/elsewhere-map.tsx | raw-spacing": {
+      "count": 1,
+      "why": "from before the rule; move it to the --space scale"
+    },
+    "src/lib/spine-sketch.ts | raw-colour": {
+      "count": 3,
+      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
+    }
+  }
+}
