@@ -140,14 +140,14 @@
   {
     "name": "nudity-off",
     "group": "Settings",
-    "shows": "Nudity in art hidden (Settings), the swaps showing; add after another preset",
+    "shows": "Clothed swaps in place of art with nudity; joins any other state",
     "path": "/read/genesis",
     "prefs": { "hideNudity": true }
   },
   {
     "name": "ai-art-off",
     "group": "Settings",
-    "shows": "AI art off: openly licensed twins or kind icons in its place",
+    "shows": "Openly licensed twins or kind icons where AI art would be",
     "path": "/read/genesis",
     "prefs": { "aiArt": "off" }
   },
