@@ -302,7 +302,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "The cited article says these writers thought Matthew's naming of Jeremiah was an error, perhaps prompted by memory of Jer 18:2, with Zech 11:12-13 the real source, and Calvin himself says Jeremiah's name was put down by mistake. Reword as: 'Calvin, Keil and Meyer thought the name Jeremiah may have slipped in by mistake, perhaps through a memory of the potter in Jer 18.'",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1] and claims[7]: Calvin, Keil and Meyer thought 'Jeremiah' in Matt 27:9 may be a slip prompted by a memory of Jer 18:2, Zech 11:12-13 being the closer match, as wikipedia-jeremiah-18 says.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:03.960Z"
+            }
+          }
         }
       ],
       "sourcesCited": [

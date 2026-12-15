@@ -13,7 +13,7 @@
   "verses": ["Job 1:6-11", "Job 2:3-6", "Job 1:12"],
   "deeper": [
     "The Septuagint, the Greek translation made before Jesus, rendered ha-satan in Job as diabolos, “slanderer,” the word behind the English “devil.” In the New Testament, Satan and the devil are the same figure.",
-    "Many rabbis, following the Talmud and Maimonides, read the satan of the prologue as a picture of the evil inclination rather than a real being. One midrash says Satan envied Job’s success and spoke against him in heaven.",
+    "The Talmud says the satan, the evil inclination and the angel of death are one and the same. Maimonides took up that saying and read the opening of Job as a parable. One midrash says Satan envied Job’s success and spoke against him in heaven.",
     "In 2:3 God says Satan incited him to ruin Job “without cause.” The same Hebrew word, hinnam, is Satan’s in 1:9, “for nothing.” Job is righteous for nothing, and he suffers for nothing."
   ],
   "quotes": [
@@ -66,7 +66,12 @@
       "text": "Who is the satan in Job?",
       "certainty": "debated",
       "refs": ["Job 1:6-12"],
-      "sources": ["wikipedia-satan", "wikipedia-book-of-job", "je-job"],
+      "sources": [
+        "wikipedia-satan",
+        "wikipedia-book-of-job",
+        "je-job",
+        "maimonides-guide-3-22"
+      ],
       "positions": [
         {
           "label": "An accuser in God's court",
@@ -80,8 +85,8 @@
         },
         {
           "label": "A picture of the evil inclination",
-          "text": "Rabbinic tradition, following the Talmud and Maimonides, often read the satan of the prologue as a figure for the yetzer hara, the urge to do wrong, rather than a real being.",
-          "sources": ["wikipedia-satan"]
+          "text": "The Talmud says the satan, the evil inclination (yetzer hara) and the angel of death are one. Maimonides took up that saying and read the prologue of Job as a parable, not a report of events.",
+          "sources": ["maimonides-guide-3-22", "wikipedia-satan"]
         }
       ]
     }

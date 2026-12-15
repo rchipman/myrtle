@@ -82,7 +82,21 @@
             "publisher": "Doubleday",
             "year": 1993
           },
-          "suggestedSourceExistingId": "wikipedia-messiah"
+          "suggestedSourceExistingId": "wikipedia-messiah",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "claims[6]: dropped 'first mentioned' (Origen and 4th-century art link the ox and ass to the manger earlier). Now says only that Pseudo-Matthew tells of them worshiping and quotes Isa 1:3, which wikipedia-isaiah-1 shows word for word.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:02.616Z"
+            },
+            "3": {
+              "action": "fixed",
+              "note": "claims[6]: dropped 'first mentioned' (Origen and 4th-century art link the ox and ass to the manger earlier). Now says only that Pseudo-Matthew tells of them worshiping and quotes Isa 1:3, which wikipedia-isaiah-1 shows word for word.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:02.617Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-haftarah", "wikipedia-isaiah-1"]
@@ -443,7 +457,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Lucifer was a name for the devil through Latin church tradition, and in English well before 1611 (e.g. Chaucer); the KJV only kept the Vulgate word in Isa 14:12, as claims[3] correctly says. Suggested body wording: 'Through the Latin Bible and church tradition Lucifer became a name for the devil, and the King James Version kept it in this verse.'",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[2]: Lucifer became a name for the devil through Latin church tradition; the KJV only kept it in Isa 14:12 (wikipedia-lucifer: already in Wycliffe; Origen's identification), matching claims[3].",
+              "by": "opus",
+              "at": "2026-12-15T18:06:03.349Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

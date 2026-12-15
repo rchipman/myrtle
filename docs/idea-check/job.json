@@ -85,7 +85,15 @@
             "publisher": "Oxford University Press",
             "year": 2007
           },
-          "suggestedSourceExistingId": "wikipedia-septuagint"
+          "suggestedSourceExistingId": "wikipedia-septuagint",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1]: 'a grandson of Esau' -> 'a descendant of Esau, fifth from Abraham' (LXX appendix: son of Zare, 'one of the sons of Esau', 'fifth from Abraam', as Brenton gives it on biblehub.com/sep/job/42.htm). Not sourced in a claim, so passes 2 and 5 stay open.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:04.633Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -191,7 +199,21 @@
           "suggestedSource": {
             "existing": "maimonides-guide-3-22"
           },
-          "suggestedSourceExistingId": "maimonides-guide-3-22"
+          "suggestedSourceExistingId": "maimonides-guide-3-22",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1] and claims[3].positions[2]: the Talmud (Resh Lakish, Bava Batra 16a) makes the satan, the evil inclination and the angel of death one; Maimonides quotes it and calls the prologue a parable (Guide 3:22, opened on Sefaria). Dropped 'rather than a real being'. Position and claim now cite maimonides-guide-3-22.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:05.217Z"
+            },
+            "3": {
+              "action": "fixed",
+              "note": "deeper[1] and claims[3].positions[2]: the Talmud (Resh Lakish, Bava Batra 16a) makes the satan, the evil inclination and the angel of death one; Maimonides quotes it and calls the prologue a parable (Guide 3:22, opened on Sefaria). Dropped 'rather than a real being'. Position and claim now cite maimonides-guide-3-22.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:05.218Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -401,7 +423,15 @@
           "where": "body[2]",
           "text": "but God never does",
           "issue": "God does challenge Job's words: 'Who is this who obscures My counsel by words without knowledge?' (38:2; cf. 40:2, 40:8). He never condemns Job as the friends do, and commends him in 42:7, but 'never' overstates.",
-          "suggestedFix": "The friends will soon scold Job for words like these. God later challenges him (38:2), but never condemns him as they do, and at the end says Job spoke rightly about him."
+          "suggestedFix": "The friends will soon scold Job for words like these. God later challenges him (38:2), but never condemns him as they do, and at the end says Job spoke rightly about him.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[2]: God does challenge Job (38:2) but never condemns him as the friends do, and at the end says he spoke rightly (42:7).",
+              "by": "opus",
+              "at": "2026-12-15T18:06:05.806Z"
+            }
+          }
         },
         {
           "kind": "small",
@@ -959,7 +989,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "The identification goes back at least to Samuel Bochart's Hierozoicon (1663); say 'since the 1600s'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "claims[5].positions[0]: dropped 'since the 1800s'. Now says the hippopotamus reading was already widespread before the 1800s, as wikipedia-behemoth says. Bochart's 1663 Hierozoicon could not be confirmed as the origin, so not named.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:06.362Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1161,7 +1199,15 @@
           "suggestedSource": {
             "existing": "je-job"
           },
-          "suggestedSourceExistingId": "je-job"
+          "suggestedSourceExistingId": "je-job",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1]: the afterlife reading is now 'many Christian readers' (Keil and Delitzsch; Gill reports it). Added that Jewish tradition often gives Job fourteen sons (je-job; Gill cites the Targum and Rashi). No claim added, so passes 2 and 5 stay open.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:06.913Z"
+            }
+          }
         }
       ],
       "sourcesCited": [

@@ -106,7 +106,15 @@
           "where": "deeper[1]",
           "text": "Balaam took a fee to curse Israel (Numbers 22 to 24)",
           "issue": "In Numbers he is offered fees (22:7, 17) but refuses to go beyond God's word, blesses Israel, and Balak says 'the LORD has denied your reward' (24:11). The greed charge comes from later tradition (2 Pet 2:15; Jude 11).",
-          "suggestedFix": "Balaam was hired to curse Israel (Numbers 22 to 24; Deuteronomy 23:4), and later writers remembered him as greedy for reward."
+          "suggestedFix": "Balaam was hired to curse Israel (Numbers 22 to 24; Deuteronomy 23:4), and later writers remembered him as greedy for reward.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1]: 'took a fee to curse Israel' -> 'was hired to curse Israel ... and later writers remembered him as greedy for reward' (Num 24:11 reward denied; Deut 23:4 hired; 2 Pet 2:15; Jude 11).",
+              "by": "opus",
+              "at": "2026-12-15T18:06:08.013Z"
+            }
+          }
         }
       ],
       "outside": [
