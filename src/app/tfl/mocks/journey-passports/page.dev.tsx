@@ -146,7 +146,11 @@ function Passports({
 }
 
 export default function JourneyPassportsMock() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   return (
     <main className="mx-auto max-w-3xl px-4 py-10">
       <p className="type-kicker text-ink-muted">Design mock · draft</p>

@@ -727,7 +727,11 @@ const GROUPS: Group[] = [
 ];
 
 export default function ConsolidationPage() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   return (
     <main
       data-theme="parchment"

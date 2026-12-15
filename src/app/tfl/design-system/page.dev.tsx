@@ -488,7 +488,11 @@ function designIdea(book: string, id: string) {
 }
 
 export default function DesignPage() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   const portraits = allPortraits();
   const scenes = allScenes();
   const eraLabel = (id: string) => ERAS.find((e) => e.id === id)?.label ?? id;

@@ -15,7 +15,11 @@ const VERSES = verseIndex.chapters as Record<string, number[]>;
 const memo = new Map<string, Record<string, BoardScene[]>>();
 
 export function GET(request: Request) {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   const osis = new URL(request.url).searchParams.get("book") ?? "";
   if (!BOOKS.some((b) => b.osis === osis)) notFound();
   let out = memo.get(osis);

@@ -29,7 +29,11 @@ export default async function Page({
 }: {
   searchParams: Promise<{ view?: string }>;
 }) {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   const q = await searchParams;
   const v = VIEWS.some(([id]) => id === q.view) ? q.view : "goals";
   return (

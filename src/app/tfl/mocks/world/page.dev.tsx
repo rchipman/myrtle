@@ -32,7 +32,11 @@ export default async function Page({
 }: {
   searchParams: Promise<{ era?: string }>;
 }) {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   const { era: asked } = await searchParams;
   const era = (SAMPLE as string[]).includes(asked ?? "")
     ? (asked as EraId)

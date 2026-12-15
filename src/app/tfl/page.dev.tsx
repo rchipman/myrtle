@@ -8,6 +8,10 @@ import { notFound, redirect } from "next/navigation";
  * components.
  */
 export default function Page() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   redirect("http://studio.localhost:4400/p/myrtle");
 }

@@ -8,7 +8,11 @@ import { ReflectionStates } from "./reflection-states";
  * blank page. Dev only.
  */
 export default function ReflectionsMock() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   const sets = bookReflectionSets("ruth", "Ruth");
   const arc = sets.arcs.find((a) => a.from === 2);
   if (!arc) notFound();

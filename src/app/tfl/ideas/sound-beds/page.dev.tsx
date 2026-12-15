@@ -174,7 +174,11 @@ function sceneKinds(): BoardSceneKind[] {
 }
 
 export default function SoundBedsPage() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   const { clips, moods, books, sceneKinds } = load();
   const placed = books.reduce(
     (n, b) => n + b.chapters.filter((c) => c.stretches.length > 0).length,

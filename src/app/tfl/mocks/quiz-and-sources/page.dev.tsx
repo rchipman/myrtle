@@ -134,7 +134,11 @@ function Sheet({ sources }: { sources: ReturnType<typeof sourcesById> }) {
 }
 
 export default function QuizAndSourcesMock() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   const idea = visibleIdeas("genesis").find((i) => i.id === "good-world");
   const sources = idea ? sourcesById(claimSourceIds(idea.claims)) : [];
   const n = sources.length;

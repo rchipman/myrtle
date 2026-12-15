@@ -26,9 +26,11 @@ const CSP = [
 const config = (phase: string): NextConfig => ({
   // /tfl/* (status, design system, mocks, ideas) is for the team, never the
   // live site (Rob, 2026-12-13): its pages are named page.dev.tsx and
-  // route.dev.ts, which only the dev server treats as routes.
+  // route.dev.ts, which only the dev server treats as routes. The studio
+  // hub's review copy (a production build Rob reviews on, hub-review-builds)
+  // keeps them too: it builds with TFL_REVIEW_BUILD=1, never on Vercel.
   pageExtensions:
-    phase === PHASE_DEVELOPMENT_SERVER
+    phase === PHASE_DEVELOPMENT_SERVER || process.env.TFL_REVIEW_BUILD === "1"
       ? ["dev.tsx", "dev.ts", "tsx", "ts", "jsx", "js"]
       : ["tsx", "ts", "jsx", "js"],
   /* config options here */

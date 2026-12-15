@@ -24,7 +24,11 @@ const BOOKS: [string, string, number, number][] = [
  * ways to mark a finished deck. Dev only; nothing here is wired in.
  */
 export default function Page() {
-  if (process.env.NODE_ENV === "production") notFound();
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.TFL_REVIEW_BUILD !== "1"
+  )
+    notFound();
   const books: MockBook[] = BOOKS.map(([id, name, total, read]) => {
     const img = bookArt(id, "hero")?.image;
     return {
