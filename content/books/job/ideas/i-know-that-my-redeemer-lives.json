@@ -82,17 +82,22 @@
       "text": "Does Job 19:26 speak of resurrection?",
       "certainty": "debated",
       "refs": ["Job 19:26"],
-      "sources": ["wikipedia-job-19", "wikipedia-book-of-job"],
+      "sources": [
+        "cambridge-bible-job-19",
+        "je-job-the-book-of",
+        "wikipedia-job-19",
+        "wikipedia-book-of-job"
+      ],
       "positions": [
         {
           "label": "Yes, seeing God after death",
           "text": "Christians have long read \"after my skin has been destroyed, yet in my flesh I will see God\" as hope in bodily resurrection. The Greek Septuagint version of Job also adds a line that Job will rise again.",
-          "sources": ["wikipedia-job-19", "wikipedia-book-of-job"]
+          "sources": ["wikipedia-job-19", "brenton-septuagint-job-42"]
         },
         {
-          "label": "No, vindication in this life",
-          "text": "Many scholars say the Hebrew is hard and that Job most likely hopes to see God clear his name while still alive, which is what happens in chapter 42.",
-          "sources": ["wikipedia-job-19"]
+          "label": "No, God will clear his name",
+          "text": "Others say the Hebrew is hard and that so brief a phrase is unlikely to mean the raising of the body. Job's main hope is that God will appear and clear his name. A. B. Davidson thought this would come after Job's death; others think while he is still alive, as happens in chapter 42.",
+          "sources": ["cambridge-bible-job-19", "je-job-the-book-of"]
         }
       ]
     }

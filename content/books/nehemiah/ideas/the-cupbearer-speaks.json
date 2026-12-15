@@ -18,7 +18,7 @@
   "verses": ["Neh 2:1-2", "Neh 2:3-5", "Neh 2:6-8", "Neh 2:9-10"],
   "deeper": [
     "Ezra had made the same journey without soldiers, because he was ashamed to ask the king for them after saying God would protect them (Ezra 8:22). Nehemiah came with army officers and cavalry. The Bible does not judge between them.",
-    "Most scholars date this scene to about 445 BC, the twentieth year of Artaxerxes I. Sanballat seems to have been governor of Samaria, and Tobiah an official over Ammon, so a strong Jerusalem next door was a threat to them both.",
+    "Most scholars date this scene to about 445 BC, the twentieth year of Artaxerxes I. Sanballat seems to have been governor of Samaria, and Tobiah may have held a post over the Ammonites, so a strong Jerusalem next door was a threat to them both.",
     "The same king had once ordered the rebuilding of Jerusalem to stop (Ezra 4:21). That order left room for a later decree, and now the king himself sends a man to rebuild."
   ],
   "quotes": [
@@ -66,13 +66,14 @@
       "sources": ["wikipedia-nehemiah", "wikipedia-artaxerxes-i"]
     },
     {
-      "text": "Letters from Elephantine of about 407 BC call Sanballat the governor of Samaria, and Tobiah may have governed Ammon for Persia.",
+      "text": "Letters from Elephantine of about 407 BC call Sanballat the governor of Samaria.",
       "certainty": "consensus",
-      "sources": [
-        "wikipedia-sanballat",
-        "wikipedia-tobiah",
-        "wikipedia-elephantine-papyri"
-      ]
+      "sources": ["wikipedia-sanballat", "wikipedia-elephantine-papyri"]
+    },
+    {
+      "text": "Tobiah may have held a post under Persia, perhaps over the Ammonites, though what his title meant is not clear.",
+      "certainty": "speculative",
+      "sources": ["cambridge-bible-nehemiah-2", "wikipedia-tobiah"]
     }
   ],
   "tags": {

@@ -48,28 +48,41 @@
     {
       "text": "Many scholars read Psalm 1 as a prologue that sets the agenda for the whole Psalter, and the Talmud treats Psalms 1 and 2 as a single psalm.",
       "certainty": "consensus",
-      "sources": ["wikipedia-psalm-1", "wikipedia-psalm-2"]
+      "sources": [
+        "wikipedia-psalm-1",
+        "wikipedia-psalm-2",
+        "talmud-berakhot-9b",
+        "talmud-berakhot-10a",
+        "cambridge-bible-psalms-2"
+      ]
     },
     {
       "text": "Whether Psalm 2 is about a king of Judah, the Messiah, or both is debated.",
       "certainty": "debated",
       "refs": ["Ps 2:7", "Acts 13:33"],
-      "sources": ["wikipedia-psalm-2", "wikipedia-royal-psalms"],
+      "sources": [
+        "wikipedia-psalm-2",
+        "wikipedia-royal-psalms",
+        "cambridge-bible-psalms-2"
+      ],
       "positions": [
         {
           "label": "A king’s crowning",
-          "text": "Many scholars, following Hermann Gunkel, read it as a song for the crowning of a king in Jerusalem, when God adopted the new king as his son.",
-          "sources": ["wikipedia-psalm-2", "wikipedia-royal-psalms"]
+          "text": "Many interpreters, noting “today I have begotten you,” think it began as a rite for installing a king in Jerusalem, when God named the new king his son. Hermann Gunkel counted it among the royal psalms.",
+          "sources": [
+            "lemon-working-preacher-psalm-2",
+            "wikipedia-royal-psalms"
+          ]
         },
         {
           "label": "The Messiah",
           "text": "Jewish sages read verse 8 of the King Messiah, and the New Testament applies the psalm to Jesus.",
-          "sources": ["wikipedia-psalm-2"]
+          "sources": ["talmud-sukkah-52a", "wikipedia-psalm-2"]
         },
         {
           "label": "Both",
-          "text": "Others hold that it was first sung for David’s kings and, placed at the head of the book after the kings were gone, came to point to a king still to come.",
-          "sources": ["wikipedia-royal-psalms"]
+          "text": "Others hold that it was first sung for a king of David’s line, perhaps Solomon at his crowning, and that it also points ahead to a greater king. A. F. Kirkpatrick took this view, reading it as a picture and a prophecy of the kingdom of Christ.",
+          "sources": ["cambridge-bible-psalms-2", "wikipedia-royal-psalms"]
         }
       ]
     }
