@@ -318,6 +318,12 @@ export function openingSpread(arcs: Arc[]): number {
   return Math.floor((i + 1) / 2) + 1;
 }
 
+/** On a phone, one page at a time: the reader's arc's own page (the cover is 0, the summary 1, the first arc 2), or the last page once every stop is stamped. */
+export function openingPage(arcs: Arc[]): number {
+  const at = arcs.findIndex((a) => a.stops.some((x) => !x.got));
+  return (at === -1 ? arcs.length : at) + 2;
+}
+
 /** A reader done with Christmas and five steps into the Exodus. */
 export const PATH_ARCS: Record<string, Arc[]> = {
   christmas: reached(CHRISTMAS, 13),

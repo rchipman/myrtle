@@ -1,21 +1,37 @@
 "use client";
 
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { LIFT_FADE, liftFrom } from "@/lib/lift-events";
 import { cn } from "@/lib/cn";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+  type ComponentProps,
+  type ReactNode,
+} from "react";
 import { createPortal } from "react-dom";
 import {
+  MODAL_CLOSE,
   ModalClose,
   ModalDim,
   useFollow,
 } from "@/components/progress/modal-chrome";
 import { FlipPassport, PlainCover } from "./flip-passport";
-import type { Arc } from "./arcs";
+import { ARCS, type Arc } from "./arcs";
+import { openingPage } from "./path-arcs";
 import type { SealTier } from "./awards";
 import { PassportCard, type BookWon } from "@/components/progress/journey-row";
 
 /** The small cover's width, in px; its height keeps the passport's 260 by 370. */
 const MINI = 84;
+
+/** Below this width the open book shows one page at a time (passport-fits-phone). */
+const SINGLE_BELOW = 700;
+/** The room the page arrows take below the book, in px at scale 1. */
+const NAV = 64;
 
 /**
  * Mock (Rob, 2026-12-12): a small, plain passport cover on the home card, the
@@ -27,6 +43,7 @@ export function MiniPassport({
   got,
   of,
   openAt,
+  openPage,
   look,
   tilt = -2,
   width = MINI,
@@ -45,6 +62,8 @@ export function MiniPassport({
   of: number;
   /** The spread the modal opens at: the reader's arc. */
   openAt: number;
+  /** On a phone, the page it opens at: the reader's arc's (2 is the first arc). */
+  openPage?: number;
   /** The path's look (leather, emblem, border), for the shelf on My Journey. */
   look?: string;
   /** How crooked it lies where it was set down, in degrees. */
@@ -57,6 +76,10 @@ export function MiniPassport({
       label={`Open your ${name} passport: ${got} of ${of} stamps`}
       title={`Your ${name} passport`}
       openAt={openAt}
+      // cover, inside cover, a page per arc, the last page, the endpaper and
+      // the back cover
+      pages={(arcs ?? ARCS).length + 5}
+      openPage={openPage ?? (arcs ? openingPage(arcs) : 2 * openAt)}
       tilt={tilt}
       width={width}
       cover={
@@ -76,12 +99,13 @@ export function MiniPassport({
           />
         )
       }
-      book={(turn) => (
-        <FlipPassport
+      book={(turn, _settled, single) => (
+        <PagedPassport
           arcs={arcs}
           seal={seal}
           bare
-          openTo={turn}
+          openTo={single ? undefined : turn}
+          page={single ? turn : undefined}
           title={name}
           look={look}
           fraction={look ? got / of : undefined}
@@ -108,7 +132,15 @@ export function LiftBook({
   book,
   under,
   below = under ? 72 : 0,
+  pages,
+  openPage,
 }: {
+  /** Its page count, cover to back cover: given, a phone shows one page at
+   * a time (below 700px wide), turned by arrows, swipe or the arrow keys,
+   * and the book is drawn a page at a time (passport-fits-phone). */
+  pages?: number;
+  /** One page at a time, the page to open at (the right page of openAt's spread when left out). */
+  openPage?: number;
   /** The small book's label, as a button. */
   label: string;
   /** The open book's, as a dialog. */
@@ -123,8 +155,10 @@ export function LiftBook({
   h?: number;
   /** The full cover, w by h; the small book is it scaled down. */
   cover: ReactNode;
-  /** The open book, turned to the leaf given; settled once it has landed and opened. */
-  book: (turn: number, settled: boolean) => ReactNode;
+  /** The open book, turned to the leaf given; settled once it has landed and
+   * opened. One page at a time (single), turn is the page shown, the cover
+   * 0, and a PagedPassport inside turns to another. */
+  book: (turn: number, settled: boolean, single?: boolean) => ReactNode;
   /** Shown under the open book (a link to read on, say). */
   under?: ReactNode;
   /** How far the controls hang below the book, in px: room is kept for them.
@@ -147,6 +181,12 @@ export function LiftBook({
   /** On its way back down: it follows its place if the page is scrolled meanwhile. */
   const [landing, setLanding] = useState(false);
   const [home, setHome] = useState<HTMLElement | null>(null);
+  /** One page at a time: decided as it is picked up, from the screen's width. */
+  const [single, setSingle] = useState(false);
+  const singleRef = useRef(false);
+  /** The open book's scale, to hang the page arrows just below it. */
+  const [scale, setScale] = useState(1);
+  const last = (pages ?? 1) - 1;
   const follow = useFollow(home, landing);
   /** Leaf by leaf through the pages between, not all at once (Rob, 2026-12-12); returns the time it takes. */
   const riffle = (to: number, start = 0) => {
@@ -178,11 +218,19 @@ export function LiftBook({
     return `translate(${dx}px, ${dy}px) rotate(${tilt}deg) scale(${bw / w})`;
   };
   const fit = () =>
-    Math.min(
-      1,
-      (window.innerWidth - 24) / (w * 2),
-      (window.innerHeight - 48 - 2 * below) / h,
-    );
+    singleRef.current
+      ? // a page at the screen's width, a little bigger than at rest, with
+        // room kept for the arrows hung below and the X above
+        Math.min(
+          1.4,
+          (window.innerWidth - 32) / w,
+          (window.innerHeight - 72 - 2 * NAV) / h,
+        )
+      : Math.min(
+          1,
+          (window.innerWidth - 24) / (w * 2),
+          (window.innerHeight - 48 - 2 * below) / h,
+        );
   const reduce = () =>
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -193,20 +241,30 @@ export function LiftBook({
     else later(LIFT_FADE, rise);
   };
   const rise = () => {
+    const one =
+      pages !== undefined &&
+      window.matchMedia(`(max-width: ${SINGLE_BELOW - 1}px)`).matches;
+    singleRef.current = one;
+    setSingle(one);
     setTurn(0);
     setAt({ t: from(), ease: false });
     setPhase("up");
+    const k = fit();
+    setScale(k);
     requestAnimationFrame(() =>
       requestAnimationFrame(() =>
         setAt({
-          t: `translate(0px, 0px) rotate(0deg) scale(${fit()})`,
+          t: `translate(0px, 0px) rotate(0deg) scale(${k})`,
           ease: true,
         }),
       ),
     );
     turnRef.current = 0;
     const start = reduce() ? 0 : 560;
-    const t = riffle(openAt, start);
+    const t = riffle(
+      one ? Math.min(last, openPage ?? Math.max(0, openAt * 2)) : openAt,
+      start,
+    );
     later(Math.max(reduce() ? 0 : 480, start + t), () => setSettled(true));
   };
   const hide = () => {
@@ -226,9 +284,22 @@ export function LiftBook({
     });
   };
 
+  /** One page at a time: turn to a page, through the ones between. */
+  const goPage = (to: number) => {
+    if (phase !== "up") return;
+    riffle(Math.max(0, Math.min(last, to))); // the same page: no turn
+  };
+  /** Where a swipe began. */
+  const swipe = useRef<{ x: number; y: number } | null>(null);
+
   useEffect(() => {
     if (phase !== "up") return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && hide();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") hide();
+      if (!singleRef.current || !settled) return;
+      if (e.key === "ArrowRight") goPage(turnRef.current + 1);
+      if (e.key === "ArrowLeft") goPage(turnRef.current - 1);
+    };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   });
@@ -267,14 +338,29 @@ export function LiftBook({
             role="dialog"
             aria-modal="true"
             aria-label={title}
-            className="fixed inset-0 z-50 grid place-items-center"
+            // flex, not grid: a book wider than the screen stays centred
+            // instead of hanging off its right edge (passport-fits-phone)
+            className="fixed inset-0 z-50 flex items-center justify-center overflow-hidden"
           >
             <ModalDim shown={lifted} label="Close" onClose={hide} />
             <div style={{ transform: follow }}>
               <div
                 className="relative"
+                onPointerDown={(e) => {
+                  if (single) swipe.current = { x: e.clientX, y: e.clientY };
+                }}
+                onPointerUp={(e) => {
+                  const s = swipe.current;
+                  swipe.current = null;
+                  if (!s || !settled) return;
+                  const dx = e.clientX - s.x;
+                  const dy = e.clientY - s.y;
+                  if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy))
+                    goPage(turnRef.current + (dx < 0 ? 1 : -1));
+                }}
                 style={{
-                  width: w * 2,
+                  width: single ? w : w * 2,
+                  touchAction: single ? "pan-y" : undefined,
                   transform: at.t,
                   // the shadow deepens as it is picked up and settles as it
                   // is set down; it scales with the book, so the resting
@@ -287,7 +373,9 @@ export function LiftBook({
                     : "none",
                 }}
               >
-                {book(turn, settled)}
+                <TurnTo.Provider value={single ? goPage : null}>
+                  {book(turn, settled, single)}
+                </TurnTo.Provider>
                 {under && (
                   <div
                     className={cn(
@@ -301,10 +389,83 @@ export function LiftBook({
                 )}
               </div>
             </div>
+            {single && (
+              <PageNav
+                at={turn}
+                last={last}
+                go={goPage}
+                shown={settled}
+                top={(h * scale) / 2 + 20}
+              />
+            )}
             <ModalClose shown={lifted} label="Close" onClose={hide} />
           </div>,
           document.body,
         )}
     </>
   );
+}
+
+/**
+ * One page at a time, under the book: back and on, round like the X, with
+ * where it is open between (Rob, 2026-12-14: "Passport is cut off on mobile").
+ * It sits outside the book's box, so the book alone is centred and the
+ * buttons keep their 44px whatever the book's scale.
+ */
+function PageNav({
+  at,
+  last,
+  go,
+  shown,
+  top,
+}: {
+  at: number;
+  last: number;
+  go: (page: number) => void;
+  shown: boolean;
+  /** How far below the screen's middle, in px: just under the book. */
+  top: number;
+}) {
+  const where =
+    at === 0 ? "Cover" : at === last ? "Back cover" : `${at} of ${last - 1}`;
+  return (
+    <div
+      className={cn(
+        "absolute inset-x-0 flex items-center justify-center gap-5 type-ui-label text-on-ink transition-opacity duration-300",
+        !shown && "pointer-events-none",
+      )}
+      style={{ opacity: shown ? 1 : 0, top: `calc(50% + ${top}px)` }}
+    >
+      <button
+        type="button"
+        onClick={() => go(at - 1)}
+        disabled={at === 0}
+        aria-label="Previous page"
+        className={cn(MODAL_CLOSE, "disabled:opacity-35")}
+      >
+        <ArrowLeft aria-hidden className="size-5" />
+      </button>
+      <span aria-live="polite" className="min-w-20 text-center tabular-nums">
+        {where}
+      </span>
+      <button
+        type="button"
+        onClick={() => go(at + 1)}
+        disabled={at === last}
+        aria-label="Next page"
+        className={cn(MODAL_CLOSE, "disabled:opacity-35")}
+      >
+        <ArrowRight aria-hidden className="size-5" />
+      </button>
+    </div>
+  );
+}
+
+/** One page at a time, the page the lifted book turns to (passport-fits-phone). */
+const TurnTo = createContext<((page: number) => void) | null>(null);
+
+/** The passport in a lifted book: on a phone, its summary rows turn the page. */
+function PagedPassport(props: ComponentProps<typeof FlipPassport>) {
+  const go = useContext(TurnTo);
+  return <FlipPassport {...props} onPage={go ?? undefined} />;
 }

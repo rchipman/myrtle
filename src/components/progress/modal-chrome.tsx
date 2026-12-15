@@ -14,7 +14,7 @@ export const MODAL_DIM = "bg-ink/80 backdrop-blur-sm";
 
 /** The X's look, for a modal that sets it in a header of its own. */
 export const MODAL_CLOSE =
-  "grid size-10 place-items-center rounded-full border border-on-ink/40 text-on-ink hover:bg-on-ink/10 focus-visible:outline-2 focus-visible:outline-focus";
+  "grid size-11 place-items-center rounded-full border border-on-ink/40 text-on-ink hover:bg-on-ink/10 focus-visible:outline-2 focus-visible:outline-focus";
 
 /** The dim behind a lifted modal; a click on it closes. */
 export function ModalDim({
@@ -41,7 +41,7 @@ export function ModalDim({
   );
 }
 
-/** The X, in the top corner of a lifted modal. */
+/** The X, in the top corner of a lifted modal, 44px and inside the phone's safe areas (passport-fits-phone). */
 export function ModalClose({
   shown,
   label,
@@ -57,7 +57,7 @@ export function ModalClose({
       onClick={onClose}
       aria-label={label}
       className={cn(
-        "absolute top-4 right-4 transition-opacity duration-500",
+        "absolute top-[max(1rem,env(safe-area-inset-top))] right-[max(1rem,env(safe-area-inset-right))] transition-opacity duration-500",
         MODAL_CLOSE,
       )}
       style={{ opacity: shown ? 1 : 0 }}

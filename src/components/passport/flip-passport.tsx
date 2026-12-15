@@ -545,56 +545,71 @@ export function Cover({
   );
 }
 
+/** On a phone's single pages, opens an arc's page from its row on the summary (passport-fits-phone). */
+const ToArc = createContext<((arc: number) => void) | null>(null);
+
 /** One row per arc, a pip per stop, a small diamond per side stop: on the full cover, or inside the plain one (Rob, 2026-12-12). */
 function Tracker({ arcs, ink }: { arcs: Arc[]; ink: string }) {
+  const toArc = useContext(ToArc);
   return (
     <>
       {/* The tracker: one row per arc, a pip per stop, a small diamond per side stop. */}
       <ul className="mt-5 w-full space-y-[7px]">
-        {arcs.map((a) => {
+        {arcs.map((a, i) => {
           const c = count(a);
+          const Row = toArc ? "button" : "span";
           return (
-            <li
-              key={a.n}
-              className="grid grid-cols-[1.6rem_1fr_auto] items-center gap-2 text-left"
-            >
-              <span
-                className="text-right text-[0.7rem]"
-                style={{
-                  fontFamily: "var(--font-im-fell), Georgia, serif",
-                  opacity: c.got ? 1 : 0.6,
-                }}
+            <li key={a.n}>
+              <Row
+                {...(toArc && {
+                  type: "button" as const,
+                  onClick: () => toArc(i),
+                  "aria-label": `Arc ${a.n}, ${a.title}: ${c.got} of ${c.main} stamps`,
+                })}
+                className={cn(
+                  "grid w-full grid-cols-[1.6rem_1fr_auto] items-center gap-2 text-left",
+                  toArc &&
+                    "-my-0.5 rounded-sm py-0.5 hover:bg-on-ink/10 focus-visible:outline-1 focus-visible:outline-current",
+                )}
               >
-                {a.n}
-              </span>
-              <span className="flex items-center gap-[5px]">
-                {a.stops.map((x) => (
-                  <span key={x.id} className="flex items-center gap-[3px]">
-                    <span
-                      className="block size-[9px] rounded-full border"
-                      style={{
-                        borderColor: ink,
-                        background: x.got ? ink : "transparent",
-                        opacity: x.got ? 1 : 0.55,
-                      }}
-                    />
-                    {(x.side ?? []).map((y) => (
+                <span
+                  className="text-right text-[0.7rem]"
+                  style={{
+                    fontFamily: "var(--font-im-fell), Georgia, serif",
+                    opacity: c.got ? 1 : 0.6,
+                  }}
+                >
+                  {a.n}
+                </span>
+                <span className="flex items-center gap-[5px]">
+                  {a.stops.map((x) => (
+                    <span key={x.id} className="flex items-center gap-[3px]">
                       <span
-                        key={y.id}
-                        className="block size-[6px] rotate-45 border"
+                        className="block size-[9px] rounded-full border"
                         style={{
                           borderColor: ink,
-                          background: y.got ? ink : "transparent",
-                          opacity: y.got ? 1 : 0.55,
+                          background: x.got ? ink : "transparent",
+                          opacity: x.got ? 1 : 0.55,
                         }}
                       />
-                    ))}
-                  </span>
-                ))}
-              </span>
-              <span className="font-ui text-[0.58rem] tabular-nums opacity-75">
-                {c.all ? "✓" : `${c.got}/${c.main}`}
-              </span>
+                      {(x.side ?? []).map((y) => (
+                        <span
+                          key={y.id}
+                          className="block size-[6px] rotate-45 border"
+                          style={{
+                            borderColor: ink,
+                            background: y.got ? ink : "transparent",
+                            opacity: y.got ? 1 : 0.55,
+                          }}
+                        />
+                      ))}
+                    </span>
+                  ))}
+                </span>
+                <span className="font-ui text-[0.58rem] tabular-nums opacity-75">
+                  {c.all ? "✓" : `${c.got}/${c.main}`}
+                </span>
+              </Row>
             </li>
           );
         })}
@@ -781,7 +796,9 @@ function ArcPage({
             {c.got} of {c.main} stops
             {c.sides ? ` · ${c.sidesGot} of ${c.sides} side` : ""}
           </span>
-          <span>{index + 1}</span>
+          {/* the page's number: the summary inside the cover is page 1, as
+              the page count under the book says (passport-fits-phone) */}
+          <span>{index + 2}</span>
         </div>
       </div>
     </Paper>
@@ -1544,7 +1561,13 @@ export function FlipPassport({
   fraction,
   arcs: given,
   seal,
+  page,
+  onPage,
 }: {
+  /** One page at a time (a phone): the page shown, the cover being 0. */
+  page?: number;
+  /** On one page at a time, turn to a page (a row on the summary opens its arc's). */
+  onPage?: (page: number) => void;
   /** A Scholar seal already earned, set on the last page (the shelf's examples). */
   seal?: SealTier;
   /** Another path's passport: its name, look (leather, emblem, border) and share on the cover. */
@@ -1672,7 +1695,14 @@ export function FlipPassport({
     leaves.push([pages[i], pages[i + 1]]);
   const n = leaves.length;
 
-  const { open, moving, go } = useLeaves(n, openAt, openTo);
+  // one page at a time, the lift turns it (arrows, swipe and keys) and the
+  // leaves follow
+  const { open, moving, go } = useLeaves(
+    n,
+    openAt,
+    page === undefined ? openTo : Math.ceil(page / 2),
+    page === undefined,
+  );
 
   // Finish the next step: open to its arc's page (arc i is page i + 2), let
   // the page settle, then stamp it. If that was the arc's last stop, its visa
@@ -1824,13 +1854,18 @@ export function FlipPassport({
           )}
           <div ref={stage} className="relative">
             {hit && <HandStamp {...hit} />}
-            <Leaves
-              leaves={leaves}
-              open={open}
-              moving={moving}
-              go={go}
-              bare={bare}
-            />
+            <ToArc.Provider
+              value={onPage ? (i: number) => onPage(i + 2) : null}
+            >
+              <Leaves
+                leaves={leaves}
+                open={open}
+                moving={moving}
+                go={go}
+                bare={bare}
+                page={page}
+              />
+            </ToArc.Provider>
           </div>
           {!bare && <LeafNav open={open} n={n} go={go} />}
         </div>
@@ -1892,6 +1927,7 @@ export function Leaves({
   bare = false,
   w = W,
   h = H,
+  page,
 }: {
   leaves: [ReactNode, ReactNode][];
   open: number;
@@ -1900,16 +1936,40 @@ export function Leaves({
   bare?: boolean;
   w?: number;
   h?: number;
+  /** One page at a time, on a phone (passport-fits-phone): the page to
+   * show, counted from the cover as 0. The spread is the same; a window one
+   * page wide slides over it, and the leaves are not buttons (the reader
+   * turns by swipe and arrows). */
+  page?: number;
 }) {
   const n = leaves.length;
   // Closed, the cover sits centred; open, the spread; at the end, the back cover centred.
   const shift = open === 0 ? -w / 2 : open === n ? w / 2 : 0;
+  const single = page !== undefined;
+  // the window over the spread: the left page, the right one, or a cover
+  // already centred by the shift
+  const view = !single
+    ? 0
+    : open === 0 || open === n
+      ? -w / 2
+      : page % 2 === 1
+        ? 0
+        : -w;
   return (
     <>
       {/* a turning leaf leans out past the page's height: the scroller
             would clip it, so the home card's passport has none, and the
             mock's leaves it room above and below (Rob, 2026-12-12) */}
-      <div className={bare ? "" : "-my-10 overflow-x-auto py-10"}>
+      <div
+        className={
+          single
+            ? "overflow-hidden rounded-sm"
+            : bare
+              ? ""
+              : "-my-10 overflow-x-auto py-10"
+        }
+        style={single ? { width: w, height: h } : undefined}
+      >
         <div
           style={{ width: w * 2, height: h, perspective: 2000 }}
           className="relative"
@@ -1917,7 +1977,7 @@ export function Leaves({
           <div
             className="absolute inset-0"
             style={{
-              transform: `translateX(${shift}px)`,
+              transform: `translateX(${shift + view}px)`,
               transition: "transform .7s ease",
               transformStyle: "preserve-3d",
             }}
@@ -1939,13 +1999,17 @@ export function Leaves({
                     zIndex: moving === i ? 100 : turned ? i + 1 : n - i,
                   }}
                 >
-                  <button
-                    type="button"
-                    aria-label="Turn the page"
+                  <Face
+                    single={single}
+                    label="Turn the page"
                     onClick={() => go(i + 1)}
-                    className="absolute inset-0 cursor-pointer text-left"
                     style={{
                       backfaceVisibility: "hidden",
+                      visibility: turned ? "hidden" : "visible",
+                      // WebKit stops culling back faces under the phone's
+                      // clipping window, so each face also hides once it has
+                      // turned away: halfway through the turn, edge-on
+                      transition: "visibility 0s linear .35s",
                     }}
                   >
                     {front}
@@ -1960,15 +2024,16 @@ export function Leaves({
                         transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
                       }}
                     />
-                  </button>
-                  <button
-                    type="button"
-                    aria-label="Turn back"
+                  </Face>
+                  <Face
+                    single={single}
+                    label="Turn back"
                     onClick={() => go(i)}
-                    className="absolute inset-0 cursor-pointer text-left"
                     style={{
                       backfaceVisibility: "hidden",
                       transform: "rotateY(180deg)",
+                      visibility: turned ? "visible" : "hidden",
+                      transition: "visibility 0s linear .35s",
                     }}
                   >
                     {back}
@@ -1983,7 +2048,7 @@ export function Leaves({
                         transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
                       }}
                     />
-                  </button>
+                  </Face>
                 </div>
               );
             })}
@@ -1991,6 +2056,39 @@ export function Leaves({
         </div>
       </div>
     </>
+  );
+}
+
+/** One face of a leaf: a button that turns it, or on a phone's single page a plain page (turned by swipe and arrows instead). */
+function Face({
+  single,
+  label,
+  onClick,
+  style,
+  children,
+}: {
+  single: boolean;
+  label: string;
+  onClick: () => void;
+  style: CSSProperties;
+  children: ReactNode;
+}) {
+  if (single)
+    return (
+      <div className="absolute inset-0 text-left" style={style}>
+        {children}
+      </div>
+    );
+  return (
+    <button
+      type="button"
+      aria-label={label}
+      onClick={onClick}
+      className="absolute inset-0 cursor-pointer text-left"
+      style={style}
+    >
+      {children}
+    </button>
   );
 }
 
