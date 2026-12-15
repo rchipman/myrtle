@@ -9,6 +9,7 @@
  * Once won, a set wears its award: the metal, the diamonds on its bar and,
  * in gold, the sheen (won.ts).
  */
+import { CardBack } from "@/components/myrtle/card-back";
 import type { ReactNode } from "react";
 import { FixedFace } from "@/components/progress/card-face";
 import {
@@ -25,7 +26,6 @@ import { BOOKS, bookSlug } from "@/lib/bible/books";
 import type { CardBackView } from "@/lib/content/card-back";
 import { canonGenre } from "@/lib/content/read";
 import type { CardFaceDisplay } from "@/lib/card-faces";
-import { cn } from "@/lib/cn";
 import type { useJourney } from "@/lib/progress/hooks";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import { bookWon, deckWon, passportWon } from "@/components/progress/won";
@@ -143,19 +143,24 @@ export function Collections({
             const el = (
               <span
                 inert
-                className={cn(
-                  "block overflow-hidden rounded-md shadow-raised [&_.animate-bounce]:hidden",
-                  /* not yet collected: faded, but opaque, so nothing shows through */
-                  !got.has(f.idea) &&
-                    "grayscale-[.6] contrast-[.55] brightness-[1.2]",
-                )}
+                className="block overflow-hidden rounded-md shadow-raised [&_.animate-bounce]:hidden"
               >
-                <FixedFace
-                  face={f}
-                  width={112}
-                  scene={false}
-                  className="rounded-md border-0 shadow-none"
-                />
+                {/* not yet collected: face down (Rob, 2026-12-15) */}
+                {!got.has(f.idea) && backs[f.book] ? (
+                  <CardBack
+                    back={backs[f.book]!}
+                    width={112}
+                    simple
+                    className="border-0 shadow-none"
+                  />
+                ) : (
+                  <FixedFace
+                    face={f}
+                    width={112}
+                    scene={false}
+                    className="rounded-md border-0 shadow-none"
+                  />
+                )}
               </span>
             );
             const info = deckPop(f.book);

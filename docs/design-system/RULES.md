@@ -10,15 +10,14 @@ The design review agent reads this file and nothing else, so it carries the READ
 
 Until Rob decides, builders follow the line marked *meanwhile*.
 
-1. **Uncollected cards.** DECISIONS: an uncollected card shows its back, never a greyed face. The hub fan and home path card show uncollected ones muted or faded. Memory card-backs: grey faces were recommended, not decided. *Meanwhile:* backs in decks and shelves, muted only in the small fans.
-2. **Imagery on Ink.** README: pictures read as small parchment cards on Ink. DECISIONS: Ink keeps the transparent brushed fade; Parchment idea-card portraits show the whole painting without a fade. *Meanwhile:* DECISIONS.
-3. **Parchment grain.** README says 3% or less; DECISIONS tuned it to 6% by eye (12-05). *Meanwhile:* 6%.
-4. **Portrait style.** README describes painterly portraits and hero scenes. Rob retired the Pro paintings (12-09): AI art is one Flash sketch style. *Meanwhile:* sketches; the README's painterly lines are out of date.
-5. **Home page.** README's home pattern (Guide me / Let me explore, Abraham and Sermon scenes) is out of date. Rob called the current hero prime (12-09): Cole's Garden of Eden slider, "Step into the world of the Bible.", Start The Whole Story and Look around. *Meanwhile:* the current hero, untouched.
-6. **Seal on a passport cover.** Memory path-passports (12-11): Scholar paths get a wax seal on a ribbon on the cover's corner. Rob (12-13): "There are no seals anymore" on covers, for books, passports and decks alike; the seal lives inside. *Meanwhile:* no seal on any cover.
-7. **Frosted glass on a painting.** README's don'ts forbid frosted boxes over paintings; Rob chose the card back's frosted-glass diamond (12-10). *Meanwhile:* the diamond is the only frosted shape on a painting, and never holds text.
-8. **Wrong answers.** DECISIONS has three versions: show the explanation and verse; give the answer and why; idea cards never show the answer. *Meanwhile:* "Not quite", then the way back to the passage; the answer is shown in quizzes and reviews, not on idea cards.
-9. **Chapter awards.** One entry gives chapters "Listened / Read through" awards, a later one says finishing a chapter is a plain acknowledgement with no award. *Meanwhile:* no chapter award.
+1. **Imagery on Ink.** README: pictures read as small parchment cards on Ink. DECISIONS: Ink keeps the transparent brushed fade; Parchment idea-card portraits show the whole painting without a fade. *Meanwhile:* DECISIONS.
+2. **Parchment grain.** README says 3% or less; DECISIONS tuned it to 6% by eye (12-05). *Meanwhile:* 6%.
+3. **Portrait style.** README describes painterly portraits and hero scenes. Rob retired the Pro paintings (12-09): AI art is one Flash sketch style. *Meanwhile:* sketches; the README's painterly lines are out of date.
+4. **Home page.** README's home pattern (Guide me / Let me explore, Abraham and Sermon scenes) is out of date. Rob called the current hero prime (12-09): Cole's Garden of Eden slider, "Step into the world of the Bible.", Start The Whole Story and Look around. *Meanwhile:* the current hero, untouched.
+5. **Seal on a passport cover.** Memory path-passports (12-11): Scholar paths get a wax seal on a ribbon on the cover's corner. Rob (12-13): "There are no seals anymore" on covers, for books, passports and decks alike; the seal lives inside. *Meanwhile:* no seal on any cover.
+6. **Frosted glass on a painting.** README's don'ts forbid frosted boxes over paintings; Rob chose the card back's frosted-glass diamond (12-10). *Meanwhile:* the diamond is the only frosted shape on a painting, and never holds text.
+7. **Wrong answers.** DECISIONS has three versions: show the explanation and verse; give the answer and why; idea cards never show the answer. *Meanwhile:* "Not quite", then the way back to the passage; the answer is shown in quizzes and reviews, not on idea cards.
+8. **Chapter awards.** One entry gives chapters "Listened / Read through" awards, a later one says finishing a chapter is a plain acknowledgement with no award. *Meanwhile:* no chapter award.
 
 ## Principles
 
@@ -113,7 +112,7 @@ Until Rob decides, builders follow the line marked *meanwhile*.
 - Stamp: muted green globe with the myrtle sprig, on a cream disc, tilted. Seals: bronze dashed ring, silver solid, gold solid and dashed in red wax; only gold gets wax. Names in IM Fell. *From:* memory book-award-visual-parked. **Held by:** eye
 - A finished book on the shelf turns its own painted lines set-in gold, about 70% strength, no glow; the name bright gold over a rule broken by a 3.5px diamond. No badge. *Why:* a badge looked tacked on (Rob, 12-12). *From:* memory finished-book-gilt. **Held by:** eye
 - Every path is a passport, every step a stamp: frames from the award family, never the same frame within three in a row, each leaning 3 to 14 degrees; place, date (numbers in Geist, ranges with a dash) and a line drawing. *From:* memory path-passports (Rob, 12-11). **Held by:** review
-- Uncollected cards are face down, collected face up. Count what the reader has done, never what is left. *From:* memory card-backs, STYLE_GUIDE. **Held by:** review
+- Uncollected cards are face down, collected face up, everywhere: decks, the open deck's hand, the My Journey fan, path steps. Never a greyed or faded face. Count what the reader has done, never what is left. *Why:* Rob 12-15, "it's cleaner", settling open question Uncollected cards. *From:* memory card-backs, STYLE_GUIDE. **Held by:** review
 - "Bookmark" means saving a page, never an award; never write "bookmark" or "ribbon" for an award. *From:* memory bookmark-means-saved-page. **Held by:** review
 - On a path, the little deck beside My Journey is the passport; its donut fades before anything lifts from it and comes back once it lands. *From:* status badge-fades-on-lift. **Held by:** review
 - Celebrations are a quiet note, never a dialog; they never take focus. Toasts last 6 seconds with a timer bar and pause on hover. *From:* DECISIONS (Rob). **Held by:** review

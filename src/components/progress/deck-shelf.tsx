@@ -273,14 +273,13 @@ export function Spread({
                     onClick={() => go(i)}
                     className="block origin-top scale-[.86] cursor-pointer rounded-md bg-surface-raised"
                   >
-                    <span
-                      inert
-                      className={cn(
-                        "block [&_.animate-bounce]:hidden",
-                        !c && "opacity-75 grayscale",
+                    <span inert className="block [&_.animate-bounce]:hidden">
+                      {/* not collected: face down (Rob, 2026-12-15) */}
+                      {!c && deck.back ? (
+                        <CardBack back={deck.back} width={CARD} />
+                      ) : (
+                        <FixedFace face={f} width={CARD} scene={false} />
                       )}
-                    >
-                      <FixedFace face={f} width={CARD} scene={false} />
                     </span>
                   </button>
                 )}

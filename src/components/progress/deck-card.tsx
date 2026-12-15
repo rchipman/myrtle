@@ -85,7 +85,7 @@ function BlankBack({ width }: { width: number }) {
  *
  * Collected, it lies face up (the face: FixedFace, its gilt edge growing with
  * each review) and a tap lifts and turns it to its book's back and again.
- * Not collected, it shows its face grey and faded, linking to the idea; a
+ * Not collected, it lies face down (its book's back), linking to the idea; a
  * hover or focus says what it is and how to collect it.
  * The back and the verse's audio and other translation come per book from
  * /api/cards/[book].
@@ -119,8 +119,8 @@ export function DeckCard({
     <BlankBack width={width} />
   );
 
-  // Not collected: the face, grey and faded, its controls asleep; a hover
-  // or focus says what it is and how to collect it (Rob, 2026-12-11).
+  // Not collected: face down, its book's back (Rob, 2026-12-15: never a
+  // greyed face); a hover or focus says what it is and how to collect it.
   if (!collected)
     return (
       <article className={cn("relative", className)} style={{ width }}>
@@ -128,12 +128,8 @@ export function DeckCard({
           href={`/read/${face.book}/open/${face.idea}`}
           className="group relative block rounded-md bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
         >
-          <div
-            inert
-            aria-hidden
-            className="opacity-45 grayscale transition-opacity duration-200 group-hover:opacity-60 group-focus-visible:opacity-60"
-          >
-            <FixedFace face={face} width={width} heading={heading} />
+          <div inert aria-hidden>
+            {back}
           </div>
           <span
             role="tooltip"
