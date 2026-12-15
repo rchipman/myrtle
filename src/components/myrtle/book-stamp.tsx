@@ -15,9 +15,21 @@ import { cn } from "@/lib/cn";
 const METAL = {
   /** The Explorer stamp: a muted green, not a metal (Rob, 2026-12-10). */
   green: { ink: "#5d7458", petal: "#b5c7aa", line: "#3d5239" },
-  bronze: { ink: "#7c4f2c", petal: "#c08a5a", line: "#5a3418" },
-  silver: { ink: "#6c737c", petal: "#c3c8ce", line: "#4a5058" },
-  gold: { ink: "#8a6a2c", petal: "#c9a24f", line: "#5a4220" },
+  bronze: {
+    ink: TIER_METAL.bronze.ink,
+    petal: TIER_METAL.bronze.metal,
+    line: "#5a3418",
+  },
+  silver: {
+    ink: TIER_METAL.silver.ink,
+    petal: TIER_METAL.silver.metal,
+    line: "#4a5058",
+  },
+  gold: {
+    ink: TIER_METAL.gold.ink,
+    petal: TIER_METAL.gold.metal,
+    line: "#5a4220",
+  },
 } as const;
 
 /** A hand-pressed look: each book's stamp sits 15 to 25 degrees off true, always the same for that book. */
@@ -289,7 +301,7 @@ function Globe({
 /** The gold design's colours pressed into the red wax. */
 const PRESSED = { ink: "#d8b35e", petal: "#d8b35e", line: "#7a5a22" };
 
-import type { Tier } from "@/lib/tiers";
+import { METAL as TIER_METAL, type Tier } from "@/lib/tiers";
 export type SealTier = Tier;
 
 /**

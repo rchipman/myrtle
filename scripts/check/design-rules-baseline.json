@@ -4,7 +4,8 @@
     "src/app/layout.tsx | raw-colour": "the theme-color meta takes literal colours, not CSS variables; they match the Parchment and Ink page tokens",
     "src/app/manifest.ts | raw-colour": "the web app manifest takes literal colours, not CSS variables; they match the page tokens",
     "src/components/atlas/map-style.ts | raw-colour": "MapLibre paints its style on a canvas and takes literal colours; they mirror the theme tokens",
-    "src/components/shell/journey-badge.tsx | portrait-no-ring": "the XP ring around the reader's portrait is its ring"
+    "src/components/shell/journey-badge.tsx | portrait-no-ring": "the XP ring around the reader's portrait is its ring",
+    "src/lib/tiers.ts | raw-colour": "the award metals' one table (tier-metals, Rob 2026-12-15): the stamps' and seals' SVG fills take literal colours, and every award reads them from here"
   },
   "backlog": {
     "src/app/(focus)/journey/review/review-flow.tsx | raw-font-size": {
@@ -440,7 +441,7 @@
       "why": "from before the rule; move it to the --space scale"
     },
     "src/components/passport/awards.tsx | raw-colour": {
-      "count": 38,
+      "count": 35,
       "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
     },
     "src/components/passport/flip-passport.tsx | raw-colour": {
@@ -468,7 +469,7 @@
       "why": "from before the rule; move it to rounded-sm/md/lg/pill"
     },
     "src/components/passport/stamp.tsx | raw-colour": {
-      "count": 11,
+      "count": 8,
       "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
     },
     "src/components/passport/stamp.tsx | raw-font-size": {

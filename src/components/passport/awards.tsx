@@ -196,7 +196,7 @@ function blob(r: number, seed: number) {
  * rim, the path's name round the ring and the Myrtle flower raised in the
  * middle. Empty, a dashed circle waiting for it.
  */
-import type { Tier } from "@/lib/tiers";
+import { METAL, type Tier } from "@/lib/tiers";
 export type SealTier = Tier;
 
 /**
@@ -205,9 +205,9 @@ export type SealTier = Tier;
  * gold a solid ring inside a dashed one.
  */
 const GILD: Record<SealTier, { metal: string; deep: string }> = {
-  bronze: { metal: "#c08a5a", deep: "#7c4f2c" },
-  silver: { metal: "#d3d7dc", deep: "#7d848c" },
-  gold: { metal: "#e0bd66", deep: "#8a6a2c" },
+  bronze: { metal: METAL.bronze.metal, deep: METAL.bronze.ink },
+  silver: { metal: METAL.silver.metal, deep: METAL.silver.ink },
+  gold: { metal: METAL.gold.metal, deep: METAL.gold.ink },
 };
 
 export function PassportSeal({
