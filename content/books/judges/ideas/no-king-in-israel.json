@@ -68,12 +68,16 @@
     {
       "text": "Scholars read the story of Micah's idol as a critique, but of whom is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-micahs-idol", "wikipedia-book-of-judges"],
+      "sources": [
+        "wikipedia-micahs-idol",
+        "wikipedia-book-of-judges",
+        "je-micah"
+      ],
       "positions": [
         {
           "label": "A slur on Dan",
           "text": "Many textual scholars think the story was meant to discredit the later shrine at Dan.",
-          "sources": ["wikipedia-micahs-idol"]
+          "sources": ["wikipedia-micahs-idol", "je-micah"]
         },
         {
           "label": "A case for a king",

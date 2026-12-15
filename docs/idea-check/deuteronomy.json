@@ -233,7 +233,15 @@
             "publisher": "Biblical Archaeology Review 11:1",
             "year": 1985
           },
-          "suggestedSourceExistingId": "wikipedia-joshua"
+          "suggestedSourceExistingId": "wikipedia-joshua",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added bas-maeir-mt-ebal-review (Aren Maeir's 2013 BAS review: Zertal argued the site can be equated with Joshua's altar; most scholars have not accepted that, but a majority accept an early Israelite cult site) and bas-mt-ebal-site-sidebar (BAS Library: found by Adam Zertal in a 1980 survey, may be an independent altar). Reworded 'a number dispute' to 'most scholars have not accepted' in deeper[0] and the position, as Maeir says.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:33.492Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -687,7 +695,15 @@
             "publisher": "Doubleday",
             "year": 1991
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added mjl-miano-deuteronomic-history (David Miano, My Jewish Learning: the scroll 'has been positively identified as the law code now found in the book of Deuteronomy'; for Josiah's Judahites the author was Moses). No open source gave chapters 12 to 26, so deeper[1] and the position now say 'the law code now found in Deuteronomy'.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:34.161Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-book-of-deuteronomy"]

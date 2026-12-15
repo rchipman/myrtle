@@ -69,12 +69,15 @@
     {
       "text": "Who destroyed Late Bronze Age Hazor in the 13th century BC is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-tel-hazor"],
+      "sources": ["wikipedia-tel-hazor", "archaeology-burning-of-hazor-1998"],
       "positions": [
         {
           "label": "Israel",
           "text": "Amnon Ben-Tor holds that the violent burning of the palace fits the account in Joshua 11.",
-          "sources": ["wikipedia-tel-hazor"]
+          "sources": [
+            "wikipedia-tel-hazor",
+            "archaeology-burning-of-hazor-1998"
+          ]
         },
         {
           "label": "Internal strife",

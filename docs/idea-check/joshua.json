@@ -94,7 +94,15 @@
             "publisher": "JSOT Press",
             "year": 1981
           },
-          "suggestedSourceExistingId": "wikipedia-deuteronomist"
+          "suggestedSourceExistingId": "wikipedia-deuteronomist",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added gass-joshua-1-2023 (Erasmus Gass, 'Joshua 1 as a Beginning or Continuation?', 2023, author copy at Augsburg): 'the Dtr character of Josh 1 is obvious'; after Noth 'Josh 1 was mainly regarded as the Dtr introduction to the book of Joshua within the literary complex of DtrH.'",
+              "by": "opus",
+              "at": "2026-12-15T18:53:34.636Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-deuteronomist", "wikipedia-joshua-1"]
@@ -170,7 +178,15 @@
             "publisher": "Biblical Archaeology Society",
             "year": 1990
           },
-          "suggestedSourceExistingId": "wikipedia-israelites"
+          "suggestedSourceExistingId": "wikipedia-israelites",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added wood-jericho-bar-1990 (Bryant Wood, BAR 1990, on ABR's site): Garstang dug 1930 to 1936 and dated City IV's end to about 1400 BCE; Wood argues City IV was destroyed about 1400 BCE. Added to the 'About 1400 BC' position.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:35.126Z"
+            }
+          }
         },
         {
           "where": "body[1]",
@@ -187,7 +203,15 @@
             "publisher": "Ernest Benn",
             "year": 1957
           },
-          "suggestedSourceExistingId": "wikipedia-jericho"
+          "suggestedSourceExistingId": "wikipedia-jericho",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added wood-jericho-bar-1990 (Kenyon dug 1952 to 1958, dated the destruction to the end of the Middle Bronze Age, about 1550 BCE) and bruins-van-der-plicht-jericho-1995 (Radiocarbon 37, abstract: the final destruction of MBA Jericho occurred in the late 17th or the 16th century BC). The radiocarbon wording now says 'the late 1600s or the 1500s BC' to match.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:35.614Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -202,7 +226,15 @@
             "title": "",
             "note": "no confident source; check a published report of the Italian-Palestinian expedition to Tell es-Sultan (Nigro)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added nigro-tell-es-sultan-2016 (Lorenzo Nigro, NEA 79:1, 2016): the site was occupied in the Late Bronze Age, though its scanty remains were almost fully removed by later settlement and digging; biblical authors exploited Jericho's ruins to validate their narration. body[2] and the position now say that, in place of 'upper layers cut away' and 'warns against looking for the story'.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:36.104Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -219,7 +251,15 @@
             "publisher": "Free Press",
             "year": 2001
           },
-          "suggestedSourceExistingId": "wikipedia-the-bible-unearthed"
+          "suggestedSourceExistingId": "wikipedia-the-bible-unearthed",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added kennedy-jericho-religions-2023 (Titus Kennedy, Religions 14:796, 2023, open access): the view that the Jericho conquest is a later literary invention is widely held in academia, while many other scholars argue it was historical and supported by the data. Added to claims[4] and both positions.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:36.596Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -383,7 +423,15 @@
             "publisher": "Eerdmans",
             "year": 2003
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added august-lough-achan-themelios-2025 (Themelios 50:3): reports Kitchen on the 'upbeat, rhetorical element' as a persistent feature of ancient Near Eastern war reports, and Walton that such accounts exaggerate the scale of the slaughter. Added to the 'Stylized war language' position.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:37.075Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -422,7 +470,15 @@
             "publisher": "Catholic University of America Press",
             "year": 2002
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added magree-origen-joshua-2023 (Michael Magree, Theological Studies 84:3, 2023): quotes Origen's Homilies on Joshua, 'Within us are the Canaanites', the vices; says whether Origen thought the wars really happened must stay open. Dropped 'though he did not deny they happened' from the position; it now says Origen read the wars as the fight against the sins within each person.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:37.563Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -439,7 +495,15 @@
             "publisher": "HarperOne",
             "year": 2011
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added npr-jenkins-bible-violence-2010 (NPR, Barbara Bradley Hagerty, 2010, on KPBS): Philip Jenkins says the Bible lays down 'a specific kind of warfare' 'which we can only call genocide'. The position now says Jenkins calls this kind of warfare genocide; dropped 'question what they say about God', which the page does not put that way.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:38.074Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -456,7 +520,15 @@
             "publisher": "Sefaria",
             "year": 0
           },
-          "suggestedSourceExistingId": "wikipedia-talmud-dating"
+          "suggestedSourceExistingId": "wikipedia-talmud-dating",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added sefaria-yerushalmi-sheviit-6-1 (Jerusalem Talmud Sheviit 6:1 on Sefaria): Joshua sent three orders before entering the land, to leave, make peace or fight; the Girgashites left. Added to the 'Peace offered first' position, which carries the Talmud clause.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:38.566Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -615,7 +687,15 @@
             "title": "",
             "note": "no confident source; check a critical Joshua commentary (e.g. Old Testament Library or Anchor Yale) on Josh 7:26"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added ej-achan (Encyclopaedia Judaica 'Achan' on Encyclopedia.com): the story is widely regarded as an etiological narrative explaining the name of the valley of Achor and the big pile of stones there. Added to claims[6] and the 'Place-name story' position.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:39.064Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-achan", "wikipedia-achor"]
@@ -733,7 +813,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added ej-ai (Michael Avi-Yonah, Encyclopaedia Judaica 'Ai'): most scholars identify Ai with et-Tell; destroyed not later than the 24th century BCE; in ruins until a small Israelite village in the 13th or 12th century; in Joshua's time a waste. Added to claims[4] and the et-Tell position.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:39.593Z"
+            }
+          }
         },
         {
           "where": "body[1]",
@@ -750,7 +838,15 @@
             "publisher": "Eisenbrauns",
             "year": 2008
           },
-          "suggestedSourceExistingId": "wikipedia-joshua"
+          "suggestedSourceExistingId": "wikipedia-joshua",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added wood-khirbet-el-maqatir-2012 (Bryant Wood, ABR, 2012): a small Late Bronze I fortress at Kh. el-Maqatir, destroyed about 1400 BC; et-Tell 1 km to the east; he argues it meets the requirements for Ai. Added to claims[4] and the Khirbet el-Maqatir position.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:40.108Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -784,7 +880,15 @@
             "publisher": "Biblical Archaeology Society",
             "year": 1985
           },
-          "suggestedSourceExistingId": "wikipedia-joshua"
+          "suggestedSourceExistingId": "wikipedia-joshua",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added bas-maeir-mt-ebal-review (Maeir: Zertal argued the site was an Israelite cult site equal to Joshua's altar; debate continues) and bas-mt-ebal-site-sidebar (BAS Library: found by Zertal in 1980; Kempinski believes a house was filled in as the base of a watchtower). Burnt-bone detail stays on wikipedia-mount-ebal-site, which is kept.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:40.615Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -840,7 +944,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": "wikipedia-gilgal"
+          "suggestedSourceExistingId": "wikipedia-gilgal",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added ej-gilgal (Avi-Yonah, Encyclopaedia Judaica: Khirbat al-Mafjar or Khirbet al-Athala suggested; the Bible names several places called Gilgal after their stone circles) and bas-where-is-gilgal (Nathan Steinmeyer, Bible History Daily, 2024: Na'aman holds Gilgal was a single cult site a few miles from Jericho; others see multiple Gilgals; the soundings at all proposed sites proved them wrong).",
+              "by": "opus",
+              "at": "2026-12-15T18:53:41.122Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -999,7 +1111,15 @@
             "title": "",
             "note": "no confident source; check a critical Joshua commentary on Josh 10:12-14"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added kad-joshua-10 (Keil and Delitzsch on Joshua 10, Bible Hub): the Jashar passage 'is extracted from a song' and its poetical form leaves no doubt; compares Deborah's 'the stars in their courses fought', which no one reads literally. Added to the 'Poetry' position; Wikipedia kept.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:41.620Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -1117,7 +1237,15 @@
             "publisher": "Israel Exploration Society",
             "year": 2016
           },
-          "suggestedSourceExistingId": "wikipedia-canaan"
+          "suggestedSourceExistingId": "wikipedia-canaan",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added archaeology-burning-of-hazor-1998 (Rabinovich and Silberman, Archaeology magazine, 1998): Ben-Tor rules out Egyptians, Canaanite rivals and Sea Peoples, 'That leaves the Israelites.' Added to claims[5] and the 'Israel' position. No open page found for Zuckerman (her 2007 JMA paper is paywalled) or Finkelstein, so those stay on wikipedia-tel-hazor.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:42.154Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
