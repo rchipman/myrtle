@@ -787,7 +787,15 @@
             "publisher": "Baker Books",
             "year": 1987
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "claims[2].positions[0]: separated the reading from the conclusion. Calvin and Carson read 'the perfect' as the end; continuationists conclude gifts go on until then, though Calvin, like some cessationists (Gaffin), held they had ceased. Checked against wikipedia-cessationism-versus-continuationism (Calvin places it at death/the end and founded cessationism; Gaffin agrees on the reading). deeper[1] already gives only the reading, so left as is.",
+              "by": "opus",
+              "at": "2026-12-15T17:58:35.101Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

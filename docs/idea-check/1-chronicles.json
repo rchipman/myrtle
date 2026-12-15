@@ -1081,7 +1081,15 @@
           "labelOk": false,
           "sourceFit": "none",
           "note": "On usual dates (David c. 1000-970 BC, Luke 1 c. 6 BC) the gap is just under or about a thousand years; say 'About a thousand years later'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[1]: 'More than a thousand years later' -> 'About a thousand years later' (David c. 1000 BC, Luke 1 c. 6 BC).",
+              "by": "opus",
+              "at": "2026-12-15T17:58:34.384Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

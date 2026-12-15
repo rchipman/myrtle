@@ -651,7 +651,15 @@
           "where": "deeper[0]",
           "text": "almost the same as Aaron's at the golden calf",
           "issue": "In Exod 32:4 Aaron makes the calf but 'they said, These, O Israel, are your gods'; the words are the people's, not Aaron's.",
-          "suggestedFix": "are almost the same as the people's cry at Aaron's golden calf in Exodus 32:4."
+          "suggestedFix": "are almost the same as the people's cry at Aaron's golden calf in Exodus 32:4.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0]: 'the same as Aaron's' -> 'the same as the people's cry at Aaron's golden calf' (Exod 32:4: 'And they said, These, O Israel, are your gods').",
+              "by": "opus",
+              "at": "2026-12-15T17:58:36.150Z"
+            }
+          }
         }
       ],
       "outside": [

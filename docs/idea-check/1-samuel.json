@@ -615,7 +615,15 @@
           "where": "body[1]",
           "text": "the next morning he pours oil on his head. Saul is amazed. Am I not from the smallest tribe?",
           "issue": "Saul says 'Am I not a Benjamite from the smallest tribe' in 1 Sam 9:21, when Samuel first hints at his destiny, before the feast (9:22-24) and before the anointing (10:1). The body puts it after the anointing.",
-          "suggestedFix": "Move it earlier: 'Samuel hints that all Israel's hopes rest on him. Am I not from the smallest tribe? Saul asks. Samuel seats him at the head of a feast, and the next morning he pours oil on his head.'"
+          "suggestedFix": "Move it earlier: 'Samuel hints that all Israel's hopes rest on him. Am I not from the smallest tribe? Saul asks. Samuel seats him at the head of a feast, and the next morning he pours oil on his head.'",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[1]: moved Saul's 'Am I not from the smallest tribe?' before the feast and anointing, after Samuel says all Israel's hopes rest on him (1 Sam 9:20-21, then 9:22-24, 10:1).",
+              "by": "opus",
+              "at": "2026-12-15T17:58:37.248Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -807,7 +815,15 @@
           "where": "deeper[3]",
           "text": "the first person in the book to say out loud that David will rule over Israel",
           "issue": "Jonathan already told David 'you will be king over Israel' (1 Sam 23:17) and Saul said 'you will be king' (24:20), both before chapter 25. What is new in Abigail's speech is the 'lasting dynasty' (25:28).",
-          "suggestedFix": "'Abigail is the first to say that the LORD will make David a lasting house (25:28), a promise God makes in 2 Samuel 7. Jonathan and Saul had already said he would be king (23:17; 24:20).'"
+          "suggestedFix": "'Abigail is the first to say that the LORD will make David a lasting house (25:28), a promise God makes in 2 Samuel 7. Jonathan and Saul had already said he would be king (23:17; 24:20).'",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[3]: Abigail is now the first to say the LORD will make David a lasting house (25:28); added that Jonathan and Saul had already said he would be king (23:17; 24:20).",
+              "by": "opus",
+              "at": "2026-12-15T17:58:37.854Z"
+            }
+          }
         },
         {
           "kind": "small",
@@ -1227,7 +1243,21 @@
             "publisher": "Doubleday",
             "year": 1980
           },
-          "suggestedSourceExistingId": "wikipedia-samuel"
+          "suggestedSourceExistingId": "wikipedia-samuel",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[2]: seventy follows a few Hebrew copies; most Hebrew copies and the ancient translations read 50,070. New claims[7] cites new source net-bible-1-samuel-6-19 (NET note on 1 Sam 6:19, opened on biblia.com: 50,070 has almost unanimous support; only a few medieval Hebrew manuscripts read 70), so the statement is no longer unsourced.",
+              "by": "opus",
+              "at": "2026-12-15T17:58:51.932Z"
+            },
+            "5": {
+              "action": "fixed",
+              "note": "deeper[2]: seventy follows a few Hebrew copies; most Hebrew copies and the ancient translations read 50,070. New claims[7] cites new source net-bible-1-samuel-6-19 (NET note on 1 Sam 6:19, opened on biblia.com: 50,070 has almost unanimous support; only a few medieval Hebrew manuscripts read 70), so the statement is no longer unsourced.",
+              "by": "opus",
+              "at": "2026-12-15T17:58:51.933Z"
+            }
+          }
         },
         {
           "where": "claims[6]",

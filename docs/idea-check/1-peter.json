@@ -35,7 +35,15 @@
           "where": "deeper[0]",
           "text": "Both letters also compare trials to a fire",
           "issue": "James speaks of the testing of faith producing perseverance (Jas 1:2-4, 12) but never uses fire or refining imagery; only 1 Pet 1:7 (and 4:12) does.",
-          "suggestedFix": "Both letters also speak of trials as a test that proves what faith is made of (Jas 1:2-4; 1 Pet 1:6-7)."
+          "suggestedFix": "Both letters also speak of trials as a test that proves what faith is made of (Jas 1:2-4; 1 Pet 1:6-7).",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0]: 'Both letters also compare trials to a fire' -> 'speak of trials as a test that proves what faith is made of (James 1:2-4; 1 Peter 1:6-7)'. James has testing, not fire.",
+              "by": "opus",
+              "at": "2026-12-15T17:58:36.712Z"
+            }
+          }
         }
       ],
       "outside": [],

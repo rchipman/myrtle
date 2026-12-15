@@ -352,7 +352,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "The cited Bible Hub page shows Poole's main reading is faithful duty amid childbirth (he only mentions physical safety in passing), and Ellicott's surface reading is the calling of motherhood with the Incarnation as a 'deeper reference'; drop Poole from the 'kept safe' view and soften Ellicott.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[3] and claims[3]: Poole moved out of the 'kept safe' view into 'living out her calling' (his main reading is faithful duty; he mentions physical safety in passing). Ellicott moved out of body[3]; claims[3].positions[0] now says he took motherhood as the plain sense and the birth of Christ as a deeper one. Body now names Gill and Matthew Henry for the birth of Christ and John Locke (quoted in Benson) for safety in childbirth. All checked on the cited biblehub-commentaries-1-timothy-2-15 page.",
+              "by": "opus",
+              "at": "2026-12-15T17:58:39.243Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
