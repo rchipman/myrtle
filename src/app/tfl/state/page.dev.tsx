@@ -60,7 +60,7 @@ export default async function Page({
   return (
     <main className="mx-auto max-w-3xl px-5 py-10 sm:px-8">
       <header className="mb-8 border-b border-rule pb-8">
-        <Lockup />
+        <Lockup letterheadClassName="max-md:hidden" />
         <h1 className="mt-6 font-reading text-4xl font-medium">
           Review states
         </h1>

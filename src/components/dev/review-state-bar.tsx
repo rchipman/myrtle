@@ -1,7 +1,6 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { Button } from "@/components/myrtle/button";
 import {
   REVIEW_ACTIVE_KEY,
   REVIEW_CHANGE_EVENT,
@@ -14,8 +13,8 @@ import { presetTitle } from "@/lib/dev/review-names";
  * the page is showing, and the way back to the reader's own reading, put
  * back exactly as it was. Dev and review builds only (the root layout
  * renders it under the same test as the /tfl pages). A strip at the top of
- * the page, in the flow, so it covers nothing; its action is quiet, so the
- * page's own filled button stays the one primary.
+ * the page, in the flow, so it covers nothing; its action is an underlined text
+ * link, so the page's own filled button stays the one primary.
  */
 function subscribe(on: () => void) {
   window.addEventListener("storage", on);
@@ -67,15 +66,15 @@ export function ReviewStateBarView({
           Review state:{" "}
           <span className="text-ink">{names.join(", ") || "unnamed"}</span>
         </span>
-        {/* 44px to tap on a phone; the compact 32px from md up. */}
-        <Button
-          variant="quiet"
-          size="md"
-          className="-ml-3 px-3 md:ml-0 md:min-h-8 md:type-ui-label-s"
+        {/* The tertiary text link (underlined, like "Keep my portrait"), so
+            it reads as the bar's one action; 44px to tap at every width. */}
+        <button
+          type="button"
+          className="inline-flex min-h-11 items-center font-ui type-ui-label text-ink underline underline-offset-4 hover:text-ink-muted focus-visible:outline-2 focus-visible:outline-focus md:type-ui-label-s"
           onClick={onBack}
         >
           Back to my own reading
-        </Button>
+        </button>
       </div>
     </div>
   );
