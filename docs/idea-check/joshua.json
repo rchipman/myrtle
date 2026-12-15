@@ -1333,7 +1333,13 @@
               "action": "fixed",
               "note": "Zuckerman's view now cites her own article, 'Anatomy of a Destruction' (Journal of Mediterranean Archaeology 20.1, 2007), whose abstract stresses 'internal socio-economic and ideological factors rather than external agents'; body and position reworded to that. Finkelstein's view is dropped from body[2] and the 'A later memory' position: no openable page states it, only Wikipedia. Ben-Tor stays on the 1998 Archaeology article.",
               "by": "opus",
-              "at": "2026-12-15T19:01:18.236Z"
+              "at": "2026-12-15T19:01:18.236Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Downloaded the Zuckerman 2007 PDF and read page 1 with pdftotext: the abstract gives the fall of Canaanite Hazor as a result of social, political, cultural and ideological circumstances, 'stressing the role of internal socio-economic and ideological factors rather than external agents', which matches body[2] and the Internal strife position; Finkelstein no longer appears anywhere in the idea, and Ben-Tor in body[2] also rests on the 1998 Archaeology article, not Wikipedia alone.",
+                "at": "2026-12-15T19:02:18.675Z"
+              }
             }
           }
         },

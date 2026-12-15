@@ -823,7 +823,13 @@
               "action": "fixed",
               "note": "Wikipedia's Books of Samuel page never calls 1 Sam 24 and 26 one story, so the 'One story told twice' position now cites the Cambridge Bible on 1 Samuel 26, whose note on 26:1 names 'the theory that this is only another account of the incidents related in 1 Samuel 23:19' to 24:22 (and rejects it); the position text now says 'Some read chapter 26 as another account...' to match. Keil and Delitzsch stay on 'Two events'.",
               "by": "opus",
-              "at": "2026-12-15T18:41:53.686Z"
+              "at": "2026-12-15T18:41:53.686Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Opened the Cambridge Bible page; its note on 26:1 reads 'On the theory that this is only another account of the incidents related in [1 Sam 23:19 to 24:22]' and then rejects it ('different events'), so the page names the theory; the position 'Some read chapter 26 as another account...' is fair, and the Two events position is separately sourced to Keil and Delitzsch.",
+                "at": "2026-12-15T19:02:18.006Z"
+              }
             }
           }
         }

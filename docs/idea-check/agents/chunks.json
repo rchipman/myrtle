@@ -1,1 +1,54 @@
-[{"books":["genesis","leviticus","numbers"],"n":26},{"books":["deuteronomy","joshua","judges"],"n":31},{"books":["ruth","1-samuel","2-samuel","1-kings"],"n":35},{"books":["2-kings","1-chronicles","2-chronicles","ezra"],"n":24},{"books":["nehemiah","esther","job","psalms"],"n":32},{"books":["proverbs","ecclesiastes","song-of-songs","isaiah"],"n":27},{"books":["jeremiah","lamentations","ezekiel"],"n":24},{"books":["daniel","hosea"],"n":26},{"books":["joel","amos","obadiah","micah","nahum","haggai","zechariah","malachi"],"n":26},{"books":["matthew","mark","luke","john","acts"],"n":31},{"books":["romans","1-corinthians","2-corinthians","galatians"],"n":24},{"books":["ephesians","philippians","colossians","1-thessalonians","2-thessalonians"],"n":26},{"books":["1-timothy","2-timothy","titus","philemon","hebrews"],"n":28},{"books":["james","1-peter","2-peter","1-john","2-john","jude","revelation"],"n":14}]
+[
+  { "books": ["genesis", "leviticus", "numbers"], "n": 26 },
+  { "books": ["deuteronomy", "joshua", "judges"], "n": 31 },
+  { "books": ["ruth", "1-samuel", "2-samuel", "1-kings"], "n": 35 },
+  { "books": ["2-kings", "1-chronicles", "2-chronicles", "ezra"], "n": 24 },
+  { "books": ["nehemiah", "esther", "job", "psalms"], "n": 32 },
+  { "books": ["proverbs", "ecclesiastes", "song-of-songs", "isaiah"], "n": 27 },
+  { "books": ["jeremiah", "lamentations", "ezekiel"], "n": 24 },
+  { "books": ["daniel", "hosea"], "n": 26 },
+  {
+    "books": [
+      "joel",
+      "amos",
+      "obadiah",
+      "micah",
+      "nahum",
+      "haggai",
+      "zechariah",
+      "malachi"
+    ],
+    "n": 26
+  },
+  { "books": ["matthew", "mark", "luke", "john", "acts"], "n": 31 },
+  {
+    "books": ["romans", "1-corinthians", "2-corinthians", "galatians"],
+    "n": 24
+  },
+  {
+    "books": [
+      "ephesians",
+      "philippians",
+      "colossians",
+      "1-thessalonians",
+      "2-thessalonians"
+    ],
+    "n": 26
+  },
+  {
+    "books": ["1-timothy", "2-timothy", "titus", "philemon", "hebrews"],
+    "n": 28
+  },
+  {
+    "books": [
+      "james",
+      "1-peter",
+      "2-peter",
+      "1-john",
+      "2-john",
+      "jude",
+      "revelation"
+    ],
+    "n": 14
+  }
+]
