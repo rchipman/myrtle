@@ -7,7 +7,7 @@
  *   npm run idea-check -- list --pass 1 [--book exodus]     open findings, with the text as it is now
  *   npm run idea-check -- mark <book>/<idea>#<key> --pass 1 --action fixed|kept|stale --note "..."
  *   npm run idea-check -- verify <book>/<idea>#<key> --pass 1 --ok|--fail --by sonnet --note "..."
- *   npm run idea-check -- mech --base <rev> [--no-qwen]      checks every idea changed since rev
+ *   npm run idea-check -- mech --base <rev> [--no-qwen] [--pass n] checks every idea changed since rev
  *   npm run idea-check -- totals                             rewrites the README totals with what is still open
  *
  * Passes (the item's order): 1 scripture fixes and inaccurate statements,
@@ -384,6 +384,8 @@ async function mech() {
       const passes = Object.entries(f.resolved ?? {})
         .filter(([, r]) => r.action === "fixed" && !r.verified)
         .map(([p]) => p);
+      const only = arg("pass")?.split(",");
+      if (only && !passes.some((p) => only.includes(p))) continue;
       if (!passes.length) continue;
       const o = f as Outside;
       const fields = new Set([topOf(f.where)]);
