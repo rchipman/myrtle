@@ -150,7 +150,6 @@ export function Collections({
                   <CardBack
                     back={backs[f.book]!}
                     width={112}
-                    simple
                     className="border-0 shadow-none"
                   />
                 ) : (

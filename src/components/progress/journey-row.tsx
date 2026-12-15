@@ -994,7 +994,7 @@ export function DeckCard({
         has === 0 && "grayscale-[.6] contrast-[.55] brightness-[1.2]",
       )}
     >
-      <CardBack back={back} width={width} simple className="border-0" />
+      <CardBack back={back} width={width} className="border-0" />
       {/* how far through, as on the books and passports */}
       {has > 0 && !bare && (
         <span

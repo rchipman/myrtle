@@ -73,12 +73,13 @@ function Frame({ style: f }: { style: FrameStyle }) {
 /**
  * A key-idea card seen from the back (Rob, 2026-12-10, mock at
  * /tfl/mocks/card-backs): the book's painting full-bleed, a thin gilt frame
- * inset, the era's mark in a glass diamond, the book's cast medallions and
- * name along the foot, and the myrtle sprig breaking the frame's bottom line. Uncollected cards lie face down
+ * inset, the era's mark in a glass diamond, and the myrtle sprig breaking the
+ * frame's bottom line. No cast or name at any size (Rob, 2026-12-15: it looks
+ * better small, no reason to change it large). Uncollected cards lie face down
  * on it; `faded` greys it, for a card still to earn.
  *
  * Everything is sized in em off the card's width, so one back serves a shelf
- * card and a thumbnail; below 140px the foot (cast and name) drops away.
+ * card and a thumbnail.
  */
 export function CardBack({
   back,
@@ -86,7 +87,6 @@ export function CardBack({
   faded = false,
   mark = "era",
   glass: glassProp,
-  simple = false,
   className,
 }: {
   back: CardBackView;
@@ -96,11 +96,8 @@ export function CardBack({
   mark?: "era" | "flower";
   /** Overrides the book's picked glass (dark smoke with gilt lines, or frost with brown). */
   glass?: "smoke" | "frost";
-  /** The simple back at any size: no cast or name at the foot, as below 140px. */
-  simple?: boolean;
   className?: string;
 }) {
-  const foot = width >= 140 && !simple;
   const frame = eraFrame(mark === "era" ? back.era : undefined);
   const glass = glassProp ?? back.glass;
   const pane = GLASS[glass];
@@ -130,7 +127,7 @@ export function CardBack({
       <Frame style={frame} />
       <span
         className="absolute left-1/2 -translate-x-1/2 -translate-y-1/2"
-        style={{ top: foot ? "42%" : "50%" }}
+        style={{ top: "50%" }}
       >
         <span
           className="flex rotate-45 items-center justify-center"
@@ -173,58 +170,6 @@ export function CardBack({
       >
         <Sprig className="h-[1.3em] w-[3.6em] text-gilt" />
       </span>
-      {foot && (
-        <span
-          className="absolute inset-x-0 flex flex-col items-center"
-          style={{ bottom: "2.1em", gap: "0.5em" }}
-        >
-          {back.cast.length > 0 && (
-            <span className="flex" style={{ gap: 0 }}>
-              {back.cast.map((c, i) => (
-                <Image
-                  key={c.src}
-                  src={c.src}
-                  alt=""
-                  width={Math.ceil((width / 16) * 2.1)}
-                  height={Math.ceil((width / 16) * 2.1)}
-                  className="rounded-full object-cover ring-2 ring-surface-raised"
-                  style={{
-                    width: "2.1em",
-                    height: "2.1em",
-                    marginLeft: i ? "-0.5em" : 0,
-                    outline: "1px solid var(--gilt)",
-                    outlineOffset: 2,
-                  }}
-                />
-              ))}
-            </span>
-          )}
-          <span
-            className="relative font-display text-on-ink uppercase"
-            style={{
-              // a touch lower and softer, so it sits on the card
-              top: "0.4em",
-              opacity: 0.92,
-              fontSize: "0.95em",
-              letterSpacing: "0.12em",
-              lineHeight: 1.1,
-              textShadow: "0 1px 3px rgb(0 0 0 / 0.6)",
-            }}
-          >
-            {/* IM Fell's figures are old-style (x-height); lift a leading
-                number to cap height so "1 Chronicles" reads in caps */}
-            {back.name.split(/(\d+)/).map((part, i) =>
-              /^\d+$/.test(part) ? (
-                <span key={i} style={{ fontSize: "1.4em", lineHeight: 0 }}>
-                  {part}
-                </span>
-              ) : (
-                part
-              ),
-            )}
-          </span>
-        </span>
-      )}
     </span>
   );
 }

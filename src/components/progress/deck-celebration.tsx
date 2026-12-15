@@ -152,12 +152,7 @@ export function DeckCelebration({
                     className="absolute inset-0 rounded-md shadow-raised"
                     style={{ backfaceVisibility: "hidden" }}
                   >
-                    <CardBack
-                      back={back}
-                      width={CW}
-                      simple
-                      className="border-0"
-                    />
+                    <CardBack back={back} width={CW} className="border-0" />
                   </div>
                   <div
                     inert

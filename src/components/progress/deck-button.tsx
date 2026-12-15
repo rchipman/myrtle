@@ -148,11 +148,7 @@ export function DeckButton({
               className="absolute top-0 left-0 block origin-top-left"
               style={{ transform: `scale(${width / Math.max(DRAWN, width)})` }}
             >
-              <CardBack
-                back={deck.back}
-                width={Math.max(DRAWN, width)}
-                simple={width <= DRAWN}
-              />
+              <CardBack back={deck.back} width={Math.max(DRAWN, width)} />
             </span>
           </span>
         </span>

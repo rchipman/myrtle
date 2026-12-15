@@ -24,7 +24,6 @@ export default function Page() {
         src: eraSketchSrc(era.story as EraId),
         focus: [50, 50],
       },
-      cast: [],
     };
   return (
     <JourneyView {...journeyProps()} cardBacks={cardBacks} section="cards" />

@@ -209,7 +209,7 @@ export function CardCelebration({
               className="absolute inset-0 translate-x-1 translate-y-1 rounded-md border border-rule bg-surface-sunken"
             />
             <div className="relative overflow-hidden rounded-md shadow-raised">
-              <CardBack back={back} width={DW} simple className="border-0" />
+              <CardBack back={back} width={DW} className="border-0" />
             </div>
           </div>
         </div>
@@ -268,7 +268,7 @@ export function CardCelebration({
                 className="absolute inset-0 overflow-hidden rounded-md shadow-raised"
                 style={{ backfaceVisibility: "hidden" }}
               >
-                <CardBack back={back} width={CW} simple className="border-0" />
+                <CardBack back={back} width={CW} className="border-0" />
               </div>
               <div
                 inert

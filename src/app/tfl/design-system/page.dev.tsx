@@ -1903,7 +1903,7 @@ export default function DesignPage() {
           <Section
             id="decks"
             title="Decks"
-            note="DeckShelf: each book's cards bundled behind its card back (the book's painting with its cast), set on its era's shelf. Uncollected cards lie face down, collected ones face up; tap a deck to fan it. A sample: Ruth's deck."
+            note="DeckShelf: each book's cards bundled behind its card back (the book's painting), set on its era's shelf. Uncollected cards lie face down, collected ones face up; tap a deck to fan it. A sample: Ruth's deck."
             height={520}
           >
             <DeckSpecimen faces={ruthFaces} back={ruthBack} />
