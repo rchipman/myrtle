@@ -12,9 +12,9 @@
   "heads": ["No Savior besides Me", "O Death"],
   "verses": ["Hos 12:2-6", "Hos 13:1-16", "Hos 13:14"],
   "deeper": [
-    "The Greek Septuagint, which Paul follows, has where is your sting. The Hebrew can be read as a promise of rescue or as a threat, so English Bibles differ a great deal on this verse.",
+    "The Greek Septuagint has where is your sting. Paul's wording is close to it but follows neither the Greek nor the Hebrew exactly. The Hebrew can be read as a promise of rescue or as a threat, so readers and translations differ on this verse.",
     "Hosea's picture of Jacob wrestling and weeping is told in Genesis 32. Hosea adds that he wept and sought favor, which Genesis does not say.",
-    "Two of the Dead Sea Scrolls are pesharim on Hosea, commentaries that quote the book phrase by phrase and explain each piece."
+    "Two of the Dead Sea Scrolls are pesharim on Hosea, commentaries that quote the book a passage at a time and explain each piece."
   ],
   "quotes": [
     {
@@ -75,24 +75,24 @@
     {
       "text": "Is Hosea 13:14 a promise or a threat?",
       "certainty": "debated",
-      "sources": ["wikipedia-hosea-13"],
+      "sources": ["pulpit-hosea-13", "wikipedia-hosea-13"],
       "positions": [
         {
           "label": "A promise of rescue",
           "text": "Read without a question word, the verse means God will ransom them from Sheol, and this is how Paul uses it in 1 Corinthians 15:55.",
-          "sources": ["wikipedia-hosea-13"]
+          "sources": ["pulpit-hosea-13", "wikipedia-hosea-13"]
         },
         {
           "label": "A threat",
           "text": "Some translations, such as the New Living Translation, read the first lines as questions: should I ransom them? Then the verse calls on death to bring its plagues.",
-          "sources": ["wikipedia-hosea-13"]
+          "sources": ["nlt-hosea-13", "pulpit-hosea-13", "wikipedia-hosea-13"]
         }
       ]
     },
     {
-      "text": "The Septuagint renders the line as where is your sting?",
+      "text": "The Septuagint renders the line as where is your sting?, and Paul's wording follows neither the Septuagint nor the Hebrew exactly.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hosea-13"]
+      "sources": ["brenton-hosea-13", "cambridge-bible-1-corinthians-15"]
     },
     {
       "text": "In Handel's Messiah (1741), O death, where is thy sting? is sung as a duet for alto and tenor.",
@@ -100,9 +100,9 @@
       "sources": ["wikipedia-messiah-part-iii", "wikipedia-1-corinthians-15"]
     },
     {
-      "text": "Two scrolls from Qumran, 4Q166 and 4Q167, are continuous commentaries on Hosea.",
+      "text": "Two scrolls from Qumran, 4Q166 and 4Q167, are commentaries (pesharim) on Hosea.",
       "certainty": "consensus",
-      "sources": ["wikipedia-pesher"]
+      "sources": ["loc-dead-sea-scrolls-hosea-commentary", "wikipedia-pesher"]
     }
   ],
   "tags": {

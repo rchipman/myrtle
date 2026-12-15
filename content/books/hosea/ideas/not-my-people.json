@@ -17,7 +17,7 @@
   ],
   "verses": ["Hos 1:4-5", "Hos 1:6-9", "Hos 1:10-2:1", "Rom 9:25-26"],
   "deeper": [
-    "The text says Gomer bore the first son to Hosea, but does not say him about the other two. Some readers take that as a hint that they were not his. James Mays, a modern commentator, calls it hardly an implication of adultery.",
+    "The text says Gomer bore the first son to Hosea, but does not say him about the other two. Some readers take that as a hint that they were not his. Others, such as the commentators Keil and Delitzsch, hold that all three were Hosea's own children.",
     "Jehu's bloody revolt at Jezreel is told in 2 Kings 9-10. There a prophet praises Jehu for it, so Hosea's word against the house of Jehu is striking. Some read it as judgment on the violence itself.",
     "Hosea 2:22-23 plays on the name Jezreel, which sounds like the Hebrew for God sows. The earth will respond to Jezreel, and God says, I will sow her as My own in the land."
   ],
@@ -88,19 +88,41 @@
       "refs": ["2Kgs 10:30"]
     },
     {
-      "text": "Lo-ruhamah means not loved or unpitied, and Lo-ammi means Not My People.",
+      "text": "Lo-ruhamah means not pitied, or without compassion, and Lo-ammi means not my people.",
       "certainty": "consensus",
-      "sources": ["wikipedia-minor-hebrew-bible-figures-l-z"]
+      "sources": [
+        "strongs-hebrew-3819",
+        "strongs-hebrew-3818",
+        "cambridge-bible-hosea-1",
+        "wikipedia-minor-hebrew-bible-figures-l-z"
+      ]
     },
     {
-      "text": "James Mays says that the second and third children not being called Hosea's is hardly an implication of adultery.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-gomer-wife-of-hosea"]
+      "text": "Were Gomer's second and third children Hosea's?",
+      "certainty": "debated",
+      "sources": ["anderson-religions-hosea-1-3", "keil-delitzsch-hosea-1"],
+      "positions": [
+        {
+          "label": "Perhaps not his",
+          "text": "Because only the first son is said to be born to Hosea, some readers infer that the second and third children came from Gomer's unfaithfulness.",
+          "sources": ["anderson-religions-hosea-1-3"]
+        },
+        {
+          "label": "All his own",
+          "text": "Keil and Delitzsch hold that all three were the prophet's own children, and that saying otherwise does not fit 1:3, where she bore him a son.",
+          "sources": ["keil-delitzsch-hosea-1"]
+        }
+      ]
     },
     {
-      "text": "Jezreel, Hosea's son, is named after the valley of Jezreel.",
+      "text": "Jezreel, Hosea's son, is named after the valley of Jezreel, recalling the bloodshed there.",
       "certainty": "consensus",
-      "sources": ["wikipedia-gomer-wife-of-hosea"]
+      "sources": [
+        "keil-delitzsch-hosea-1",
+        "strongs-hebrew-3157",
+        "cambridge-bible-hosea-1",
+        "wikipedia-gomer-wife-of-hosea"
+      ]
     }
   ],
   "tags": {

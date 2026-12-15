@@ -197,7 +197,15 @@
             "publisher": "Baker Book House",
             "year": 1958
           },
-          "suggestedSourceExistingId": "wikipedia-jerome"
+          "suggestedSourceExistingId": "wikipedia-jerome",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New jerome-commentary-daniel (Archer 1958 translation, tertullian.org): on Dan 11:24 Antiochus 'is to be regarded as a type of the Antichrist'; on Dan 9 'most of our commentators' and 'those of our school' read it so. wikipedia-jerome dropped; deeper[0] 'and others after him' became 'like other Christian commentators of his day'.",
+              "by": "opus",
+              "at": "2026-12-15T21:15:13.702Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
