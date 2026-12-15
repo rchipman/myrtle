@@ -12,7 +12,7 @@
   "heads": ["Shamed before the nations", "Remember Thebes"],
   "verses": ["Nah 3:1-2", "Nah 3:5-7", "Nah 3:8-11"],
   "deeper": [
-    "Assyria's army under Ashurbanipal took Thebes in about 663 BC. Assyrian records boast of a great sack, but archaeologists have found little sign of damage, and Thebes' officials stayed in office.",
+    "Assyria's army under Ashurbanipal took Thebes in about 663 BC. Assyrian records boast of a great sack. Yet Montuemhat, the mayor of Thebes, remained the greatest man in Upper Egypt into the next dynasty, and some scholars say digs show little sign of damage.",
     "The Hebrew calls Thebes No-Amon, the city of the god Amon. Calvin thought it meant Alexandria, but that city was not built until three centuries after Nahum.",
     "Isaiah, Jeremiah and Ezekiel use the picture of a shamed woman for Babylon, Jerusalem and Samaria as well."
   ],
@@ -64,17 +64,24 @@
     {
       "text": "How badly Thebes was damaged is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-sack-of-thebes"],
+      "sources": [
+        "cojs-ashurbanipal-thebes",
+        "global-egyptian-museum-montuemhat",
+        "wikipedia-sack-of-thebes"
+      ],
       "positions": [
         {
           "label": "A great sack",
           "text": "Assyrian texts say the city was thoroughly sacked, its people deported and two large obelisks carried off.",
-          "sources": ["wikipedia-sack-of-thebes"]
+          "sources": ["cojs-ashurbanipal-thebes", "wikipedia-sack-of-thebes"]
         },
         {
           "label": "Little damage",
-          "text": "Digs at Thebes show no clear signs of destruction, and the same officials held office before and after.",
-          "sources": ["wikipedia-sack-of-thebes"]
+          "text": "Montuemhat, mayor of Thebes, was the greatest man in Upper Egypt both before and after the sack. Some scholars add that digs at Thebes show no clear signs of destruction.",
+          "sources": [
+            "global-egyptian-museum-montuemhat",
+            "wikipedia-sack-of-thebes"
+          ]
         }
       ]
     },
@@ -83,8 +90,9 @@
       "certainty": "debated",
       "refs": ["Nah 3:4-6", "Jer 13:22-26"],
       "sources": [
-        "wikipedia-rape-in-the-hebrew-bible",
-        "calvin-jonah-micah-nahum"
+        "obrien-nahum-2009",
+        "calvin-jonah-micah-nahum",
+        "wikipedia-rape-in-the-hebrew-bible"
       ],
       "positions": [
         {
@@ -94,8 +102,8 @@
         },
         {
           "label": "A harmful image",
-          "text": "Many modern scholars point out that the prophets often pictured cities as women punished with sexual violence, and they argue the image harms real women.",
-          "sources": ["wikipedia-rape-in-the-hebrew-bible"]
+          "text": "Feminist scholars point out that the prophets often pictured cities as women punished with sexual violence, and they tie the image to real violence against women.",
+          "sources": ["obrien-nahum-2009", "wikipedia-rape-in-the-hebrew-bible"]
         }
       ]
     },

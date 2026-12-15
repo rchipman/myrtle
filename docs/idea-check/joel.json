@@ -230,7 +230,15 @@
             "publisher": "Fortress Press",
             "year": 1977
           },
-          "suggestedSourceExistingId": "jewish-encyclopedia-joel"
+          "suggestedSourceExistingId": "jewish-encyclopedia-joel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added jewish-encyclopedia-day-of-the-lord (Hirsch 1906: Amos, Nahum, Zephaniah expect judgment in history, e.g. on Assyria and Jerusalem; later apocalyptic makes it a world judgment) to positions 1-2, and cambridge-bible-joel-1 (BibleHub, on 1:15: the plague is 'the harbinger of a far sorer calamity to come, even of the great Day of Jehovah itself') to 'Both'. Wikipedia kept alongside.",
+              "by": "opus",
+              "at": "2026-12-15T21:27:24.141Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -450,7 +458,15 @@
             "publisher": "Doubleday",
             "year": 1998
           },
-          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added barnes-acts-2 (on 2:16 'This is the fulfillment of that'; on 2:20 Pentecost 'the beginning of' the wonders, the great day 'yet to come') to positions 1-2, and ellicott-acts-2 (on 2:20 the signs are 'preludes of His Advent', still future) to 'Begun, not finished'. Rashi stays for the Jewish reading.",
+              "by": "opus",
+              "at": "2026-12-15T21:27:24.772Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -548,7 +564,15 @@
             "title": "",
             "note": "no confident source; check the Jewish Encyclopedia entry on the Valley of Jehoshaphat or Sefaria for the midrash"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Opened Rashi on Joel 4:2 on Sefaria: 'I will descend with them to the depth of justice', so Rashi stands. Named the midrash: added jewish-encyclopedia-valley-of-jehoshaphat (Hirsch and Pick 1906: 'According to the Midrash Tehillim (viii.) no valley called Jehoshaphat exists'; also Pilgrim of Bordeaux 333 and the Kidron). Text now says 'the Midrash on Psalms says'.",
+              "by": "opus",
+              "at": "2026-12-15T21:27:25.231Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -604,6 +628,12 @@
                 "note": "Card now 'Joel's words are Isaiah's turned around', direction-neutral and matching debated claim 5; body already says 'Isaiah and Micah have the same words turned around'. Residual: deeper[1] 'Joel's turned-around line' leans toward Joel reversing (minor, not the flagged field).",
                 "at": "2026-12-15T18:25:04.505Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "Card already reads 'Joel's words are Isaiah's turned around' (no settled direction). Backed claims[5] beyond Wikipedia: texts-in-conversation-joel-3-10 (intertextual.bible: Joel 3:10 reverses Micah 4:3 and Isaiah 2:4; Joel probably after the Exile, citing the Cambridge Dictionary of Judaism) for 'Joel reverses', pulpit-joel-3 (BibleHub: 'Isaiah and Micah reverse the expression', Joel perhaps in part contemporary with Uzziah) for 'Isaiah and Micah reverse Joel'.",
+              "by": "opus",
+              "at": "2026-12-15T21:27:25.697Z"
             }
           }
         },

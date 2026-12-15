@@ -73,12 +73,18 @@
     {
       "text": "Whether Joel turned around Isaiah and Micah's words, or they turned around his, is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-book-of-joel", "wikipedia-swords-to-ploughshares"],
+      "sources": [
+        "texts-in-conversation-joel-3-10",
+        "pulpit-joel-3",
+        "wikipedia-book-of-joel",
+        "wikipedia-swords-to-ploughshares"
+      ],
       "positions": [
         {
           "label": "Joel reverses Isaiah and Micah",
           "text": "Many scholars date Joel late and see his line as a deliberate reversal of the older promise, part of his habit of reusing earlier prophets.",
           "sources": [
+            "texts-in-conversation-joel-3-10",
             "wikipedia-book-of-joel",
             "wikipedia-swords-to-ploughshares"
           ]
@@ -86,7 +92,7 @@
         {
           "label": "Isaiah and Micah reverse Joel",
           "text": "Readers who date Joel early, before Isaiah and Micah, think the later prophets turned his call to war into a promise of peace.",
-          "sources": ["wikipedia-book-of-joel"]
+          "sources": ["pulpit-joel-3", "wikipedia-book-of-joel"]
         },
         {
           "label": "A saying all three used",
