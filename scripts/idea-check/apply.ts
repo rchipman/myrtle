@@ -380,36 +380,54 @@ async function mech() {
     }
     if (flag("no-qwen")) continue;
     for (const f of resolved) {
-      for (const [p, r] of Object.entries(f.resolved ?? {})) {
-        if (r.action !== "fixed" || r.verified) continue;
-        const what =
-          "kind" in f
-            ? `${f.issue}${f.suggestedFix ? ` Suggested: ${f.suggestedFix}` : ""}`
-            : `${f.statement} Problem: ${f.note ?? ""}`;
-        const prompt = `You check an edit to a Bible-study text. Answer YES or NO on the first line, then one short line why.\n\nThe finding: ${what}\n\nThe text before: ${JSON.stringify(at(before, topOf(f.where)))}\n\nThe text after: ${JSON.stringify(at(after, topOf(f.where)))}\n\nDoes the text after address the finding?`;
-        let answer = "";
-        try {
-          answer = await qwen(prompt);
-        } catch (e) {
-          problems.push(
-            `Qwen is not answering (${(e as Error).message}); run with --no-qwen and say so`,
-          );
-          break;
-        }
-        asked++;
-        const yes = /^\W*yes/i.test(answer);
-        record({
-          item: "idea-check-apply",
-          job: `pass ${p} ${ref}#${f.key}`,
-          model: "qwen3.5:9b",
-          answer: yes ? "yes" : "no",
-          note: answer.slice(0, 200),
-        });
-        if (!yes)
-          problems.push(
-            `${ref}#${f.key} (pass ${p}): Qwen says the edit may not answer the finding: ${answer.replace(/\s+/g, " ").slice(0, 200)}`,
-          );
+      // One question per finding, covering every pass a fix still awaits.
+      const passes = Object.entries(f.resolved ?? {})
+        .filter(([, r]) => r.action === "fixed" && !r.verified)
+        .map(([p]) => p);
+      if (!passes.length) continue;
+      const o = f as Outside;
+      const fields = new Set([topOf(f.where)]);
+      if (typeof o.claim === "number") fields.add(`claims[${o.claim}]`);
+      const changed = changedFields(before, after);
+      for (const c of changed) {
+        const m = c.match(/^claims\[(\d+)\]$/);
+        if (m && Number(m[1]) >= beforeClaims) fields.add(c);
       }
+      const shown = [...fields].filter((c) => changed.includes(c));
+      if (!shown.length) shown.push(topOf(f.where));
+      const what =
+        "kind" in f
+          ? `${f.issue}${f.suggestedFix ? ` Suggested: ${f.suggestedFix}` : ""}`
+          : `${f.statement} Problem: ${f.note ?? ""}`;
+      const texts = shown
+        .map(
+          (c) =>
+            `${c} before: ${JSON.stringify(at(before, c)) ?? "(none)"}\n${c} after: ${JSON.stringify(at(after, c))}`,
+        )
+        .join("\n\n");
+      const prompt = `You check an edit to a Bible-study text. Answer YES or NO on the first line, then one short line why.\n\nThe finding: ${what}\n\nThe fields the edit changed:\n\n${texts}\n\nDoes the edit address the finding?`;
+      let answer = "";
+      try {
+        answer = await qwen(prompt);
+      } catch (e) {
+        problems.push(
+          `Qwen is not answering (${(e as Error).message}); run with --no-qwen and say so`,
+        );
+        break;
+      }
+      asked++;
+      const yes = /^\W*yes/i.test(answer);
+      record({
+        item: "idea-check-apply",
+        job: `pass ${passes.join(",")} ${ref}#${f.key}`,
+        model: "qwen3.5:9b",
+        answer: yes ? "yes" : "no",
+        note: answer.slice(0, 200),
+      });
+      if (!yes)
+        problems.push(
+          `${ref}#${f.key} (pass ${passes.join(",")}): Qwen says the edit may not answer the finding: ${answer.replace(/\s+/g, " ").slice(0, 200)}`,
+        );
     }
   }
   console.log(
