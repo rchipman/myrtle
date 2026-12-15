@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 123 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
+**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 92 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -79,11 +79,11 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Haggai](haggai.md) | done | 5 | 0 / 4 | 26 | 8 | 0 | 0 | 0 |
 | [Zechariah](zechariah.md) | done | 13 | 0 / 4 | 29 | 3 | 0 | 0 | 0 |
 | [Malachi](malachi.md) | done | 6 | 0 / 2 | 40 | 17 | 0 | 0 | 0 |
-| [Matthew](matthew.md) | done | 16 | 0 / 2 | 61 | 17 | 0 | 0 | 5 |
-| [Mark](mark.md) | done | 16 | 0 / 4 | 50 | 21 | 0 | 0 | 11 |
-| [Luke](luke.md) | done | 16 | 0 / 5 | 56 | 12 | 0 | 0 | 5 |
-| [John](john.md) | done | 16 | 0 / 4 | 53 | 6 | 0 | 0 | 2 |
-| [Acts](acts.md) | done | 17 | 0 / 10 | 66 | 33 | 0 | 0 | 8 |
+| [Matthew](matthew.md) | done | 16 | 0 / 2 | 61 | 17 | 0 | 0 | 0 |
+| [Mark](mark.md) | done | 16 | 0 / 4 | 50 | 21 | 0 | 0 | 0 |
+| [Luke](luke.md) | done | 16 | 0 / 5 | 56 | 12 | 0 | 0 | 0 |
+| [John](john.md) | done | 16 | 0 / 4 | 53 | 6 | 0 | 0 | 0 |
+| [Acts](acts.md) | done | 17 | 0 / 10 | 66 | 33 | 0 | 0 | 0 |
 | [Romans](romans.md) | done | 16 | 0 / 4 | 81 | 22 | 0 | 0 | 9 |
 | [1 Corinthians](1-corinthians.md) | done | 15 | 0 / 7 | 52 | 21 | 0 | 0 | 3 |
 | [2 Corinthians](2-corinthians.md) | done | 14 | 0 / 6 | 69 | 35 | 0 | 0 | 8 |

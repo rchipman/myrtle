@@ -74,7 +74,13 @@
               "action": "fixed",
               "note": "Added net-note-luke-23-34 (Biblia NET note on Luke 23:34: P75, Aleph1, B, D*, W, Theta and others omit 34a; calls the decision difficult; the Acts 7:60 parallel may have prompted scribes to insert it) to the claim and positions.",
               "by": "opus",
-              "at": "2026-12-15T21:32:39.807Z"
+              "at": "2026-12-15T21:32:39.807Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "NET note on Luke 23:34 opened: omitted by P75, Aleph1, B, D*, W, Theta etc.; decision 'difficult'; Acts 7:60 'may well have prompted early scribes to insert'; text matches.",
+                "at": "2026-12-15T21:51:48.273Z"
+              }
             }
           }
         },
@@ -99,7 +105,13 @@
               "action": "fixed",
               "note": "Positions rebuilt: 'Added later' (burk-father-forgive-them-2011: UBS and Nestle-Aland double-bracket it as a later addition, Metzger's reasons; net-note-luke-23-34 on Acts 7:60 prompting insertion) and 'Left out on purpose' (Burk quotes Ehrman: some scribes 'might very well have been motivated by an anti-semitic bias to drop the reading'). Dropped the fact-as-position and the unsupported 'second century'. Deeper now gives both views.",
               "by": "opus",
-              "at": "2026-12-15T21:32:40.358Z"
+              "at": "2026-12-15T21:32:40.358Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Burk post opened: UBS and NA double-bracket the prayer as a later addition (Metzger's reasons), and quotes Ehrman that scribes 'might very well have been motivated by an anti-semitic bias to drop the reading'; positions now give both views, no 'second century'.",
+                "at": "2026-12-15T21:51:48.884Z"
+              }
             }
           }
         },
@@ -268,7 +280,13 @@
               "action": "stale",
               "note": "The 1,200 ft / 2,200 ft figures are gone; deeper[0] now gives only Jericho at about 850 ft below sea level, which is its own claim (5) on the Jericho article's data.",
               "by": "opus",
-              "at": "2026-12-15T21:32:40.884Z"
+              "at": "2026-12-15T21:32:40.884Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale confirmed: no 1,200 or 2,200 ft figures remain in the-good-samaritan.json; deeper[0] gives only Jericho about 850 ft below sea level, which is correct.",
+                "at": "2026-12-15T21:51:49.507Z"
+              }
             }
           }
         },
@@ -631,7 +649,13 @@
               "action": "fixed",
               "note": "Dropped Allison, Dunn and Vermes (only Wikipedia). Wright now cites wright-resurrection-historical-problem-1998 (NTWrightPage, Sewanee 1998: those who hold the body remained in the tomb 'have a formidable task'); Ehrman cites ehrman-fresh-air-2014 (NPR Fresh Air via NHPR: 'I don't think Jesus was given a decent burial', 'probably thrown into a common grave'; the tomb produced confusion, not belief); the women-witness argument cites craig-women-empty-tomb-2020 (Biola Good Book Blog: most scholars think the women's discovery probably historical since women were not regarded as credible witnesses). Wikipedia kept.",
               "by": "opus",
-              "at": "2026-12-15T21:32:42.098Z"
+              "at": "2026-12-15T21:32:42.098Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wright (ntwrightpage) 'have a formidable task'; Ehrman on NHPR 'I don't think Jesus was given a decent burial', 'common grave', empty tomb gives 'confusion but it doesn't lead to belief'; Craig says most scholars think the women's discovery probably historical since women were not credible witnesses. All opened and match.",
+                "at": "2026-12-15T21:51:50.135Z"
+              }
             }
           }
         }
@@ -909,7 +933,13 @@
               "action": "fixed",
               "note": "Text was already hedged (tolls and customs, role not certain, speculative). Added ellicott-luke-19 (Ellicott on Luke 19:2: farming system 'probably gave Zacchaeus the status of a middle-man or sub-contractor' between the Roman capitalists and the collectors) and cambridge-luke-19 (Cambridge on 19:2: chief tax-gatherer; publicans at Jericho regulated the balsam duties and the exports and imports with Antipas' domain).",
               "by": "opus",
-              "at": "2026-12-15T21:32:41.508Z"
+              "at": "2026-12-15T21:32:41.508Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Ellicott on Luke 19:2 says the farming system 'probably gave Zacchaeus the status of a middle-man or sub-contractor'; Cambridge Bible notes publicans at Jericho handled balsam duties and exports/imports; text is hedged ('probably', 'uncertain') and certainty is speculative.",
+                "at": "2026-12-15T21:51:50.764Z"
+              }
             }
           }
         },

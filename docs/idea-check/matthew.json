@@ -206,7 +206,13 @@
               "action": "fixed",
               "note": "Added barnes-matthew-1 (Barnes on Matt 1: the lines differ; reports the legal-heir/levirate view, which he calls most satisfactory, and that most interpreters take Luke as Mary's line), eusebius-church-history-1-7 (New Advent, Eusebius HE 1.7: Africanus, one reckons by nature, the other by law) on the legal/natural position, gill-luke-3 (Gill on Luke 3:23: Joseph son of Eli by marrying his daughter Mary) on the Mary's-line position. Wikipedia kept.",
               "by": "opus",
-              "at": "2026-12-15T21:26:22.556Z"
+              "at": "2026-12-15T21:26:22.556Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Barnes (levirate view 'most satisfactory', Luke as Mary's line plausible but unproven), Eusebius/Africanus (one by nature, one by law) and Gill (Joseph son of Eli by marrying Mary, daughter of Eli) all opened and say what the two positions say.",
+                "at": "2026-12-15T21:51:38.309Z"
+              }
             }
           }
         }
@@ -368,7 +374,13 @@
               "action": "fixed",
               "note": "Claim now cites talmud-shabbat-31a (Sefaria, Shabbat 31a: Hillel tells the would-be convert 'That which is hateful to you do not do to another; that is the entire Torah'); dropped the Sermon on the Mount article; 'to your neighbor' now 'to another' as the Sefaria text reads.",
               "by": "opus",
-              "at": "2026-12-15T21:26:23.210Z"
+              "at": "2026-12-15T21:26:23.210Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Sefaria page did not render for WebFetch, but Sefaria's own text API for Shabbat 31a returns Hillel's 'That which is hateful to you do not do to another; that is the entire Torah'; text matches.",
+                "at": "2026-12-15T21:51:38.958Z"
+              }
             }
           }
         }
@@ -568,7 +580,13 @@
               "action": "fixed",
               "note": "Dropped Nolland (his NIGTC cannot be opened). Claim now cites net-note-matthew-28-20 (Biblia, NET note on Matt 28:20: the Gospel begins with Emmanuel, God with us, ends with the promise to be with the disciples, and so forms an inclusio); text says many readers see the frame, as the NET notes say.",
               "by": "opus",
-              "at": "2026-12-15T21:26:23.685Z"
+              "at": "2026-12-15T21:26:23.685Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "NET note on Matt 28:20 opened: ties Emmanuel (1:23) to the closing promise and says the Gospel 'forms an inclusio'; text is attributed to 'many readers' and the NET notes.",
+                "at": "2026-12-15T21:51:39.585Z"
+              }
             }
           }
         },
@@ -913,7 +931,13 @@
               "action": "fixed",
               "note": "Replaced the wrong Wikipedia source with artchive-aivazovsky-walking-on-water (Artchive: 'Jesus walks on water', Ivan Aivazovsky, 1888, oil on canvas) and azbyka-aivazovsky-walking-on-water (Azbuka Very art page: Aivazovsky, Walking on Water, painted 1888 in Naples).",
               "by": "opus",
-              "at": "2026-12-15T21:26:24.148Z"
+              "at": "2026-12-15T21:26:24.148Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Artchive page gives Aivazovsky, 'Jesus walks on water', 1888, oil on canvas; Azbuka Very page gives 1888, Naples; both open and agree.",
+                "at": "2026-12-15T21:51:40.217Z"
+              }
             }
           }
         }
@@ -994,7 +1018,13 @@
               "action": "fixed",
               "note": "Dropped Blomberg, Carson and Cullmann (their books cannot be opened). Deeper now says some Protestant scholars read the rock as Peter himself while denying succession, naming Heinrich Meyer; added meyer-matthew-16 (Meyer on Matt 16:18: the rock 'can only point to the apostle himself'; Peter's successors 'are not for a moment thought of by Jesus') to the Protestant position.",
               "by": "opus",
-              "at": "2026-12-15T21:26:24.613Z"
+              "at": "2026-12-15T21:26:24.613Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Meyer on Matt 16:18 opened: rock 'can only point to the apostle himself' and 'Peter's successors are not for a moment thought of by Jesus'; text now names Meyer only, no unverified scholars.",
+                "at": "2026-12-15T21:51:40.851Z"
+              }
             }
           }
         }

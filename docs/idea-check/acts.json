@@ -69,7 +69,13 @@
               "action": "fixed",
               "note": "Dunn dropped; the compressed-Gospel reading cites the Cambridge Bible and NET notes on Luke 24; added Henk Jan de Jonge (NTS 2013), who puts the ascension on Easter day in both books; deeper no longer says flatly that Acts places it forty days later.",
               "by": "opus",
-              "at": "2026-12-15T21:43:55.556Z"
+              "at": "2026-12-15T21:43:55.556Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Cambridge Bible on Luke 24:50 says 'at the end of the forty days'; NET note says Luke may have 'telescoped' what Acts tells in detail; de Jonge abstract says both books place the ascension at the end of Easter day and the forty days are not linked to it; Wikipedia states the Gospel-vs-Acts timing contradiction. Text is attributed and matches.",
+                "at": "2026-12-15T21:51:52.688Z"
+              }
             }
           }
         },
@@ -251,7 +257,13 @@
               "action": "fixed",
               "note": "Dates now from Josephus Ant. 20.5 (Theudas under Fadus) and the Cambridge Bible (AD 45 or 46); 'different Theudas' cites Cambridge and Barnes; 'slip' names Meyer (blames Acts) and the Pulpit Commentary (blames Josephus) from BibleHub's Acts 5:36 page.",
               "by": "opus",
-              "at": "2026-12-15T21:43:56.863Z"
+              "at": "2026-12-15T21:43:56.863Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Josephus Ant. 20.5.1 (Theudas under Fadus), Cambridge Bible (AD 45 or 46, name not uncommon, different Theudas), Barnes (different man), Meyer (a mistake in Gamaliel's speech by Luke or his source) and Pulpit (Josephus misplaced it) all opened and match the text.",
+                "at": "2026-12-15T21:51:53.331Z"
+              }
             }
           }
         }
@@ -588,9 +600,15 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Fit view cites the Catholic Encyclopedia (Arabia in the 'many days') and the Cambridge Bible on Galatians 1; contradiction view names Hilgenfeld and Wendt from the Catholic Encyclopedia.",
+              "note": "Redo after a failed check: the 'accounts differ' position now says only that Hilgenfeld and Wendt see a contradiction because Acts omits Arabia (Catholic Encyclopedia, Acts) and that scholars generally prefer Paul's account where Acts and his letters differ (Wikipedia, Historicity of Acts: 'scholars generally prefer Paul's account over that in Acts'). The Barnabas and unknown-by-face points and the two Wikipedia pages that did not say them are gone.",
               "by": "opus",
-              "at": "2026-12-15T21:43:57.491Z"
+              "at": "2026-12-15T21:53:17.591Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Catholic Encyclopedia (Acts) says Hilgenfeld, Wendt and others allege a contradiction with Paul and that Acts mentions no journey into Arabia; Wikipedia (Historicity of Acts, via redirect) says scholars generally prefer Paul's account over Acts; the position now says only that.",
+                "at": "2026-12-15T21:55:35.442Z"
+              }
             }
           }
         }
@@ -999,7 +1017,13 @@
               "action": "fixed",
               "note": "Unsupported '8 percent' figure dropped.",
               "by": "opus",
-              "at": "2026-12-15T21:43:58.037Z"
+              "at": "2026-12-15T21:43:58.037Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "The unsupported '8 percent' figure is gone (no percent anywhere in the idea file); remaining text states the shorter-text view without a number.",
+                "at": "2026-12-15T21:51:55.280Z"
+              }
             }
           }
         },
@@ -1022,9 +1046,15 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Two-edition view now cites the Catholic Encyclopedia (Blass: a first draft preserved in D and E, rejected by most); 'Friedrich' and the exact 1890s claim softened to 'since the 1890s, beginning with Blass'.",
+              "note": "Redo after a failed check: 'A few scholars since the 1890s, beginning with Blass' is now 'A few scholars, such as Blass', which the Catholic Encyclopedia (Acts) supports; no date or first-ness claimed.",
               "by": "opus",
-              "at": "2026-12-15T21:43:58.575Z"
+              "at": "2026-12-15T21:53:18.432Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Catholic Encyclopedia (Acts) says Blass held Luke wrote a rough draft preserved in codices D and E and revised it into the received text, and that the theory is rejected by the greater number; 'a few scholars, such as Blass' with 'most have rejected' matches it.",
+                "at": "2026-12-15T21:55:36.377Z"
+              }
             }
           }
         },
@@ -1047,9 +1077,15 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Bruce dropped; same-meeting view cites the Cambridge Bible on Galatians 2; famine-visit view cites Ramsay's St. Paul the Traveller (CCEL) and Cambridge on Calvin.",
+              "note": "Redo after a failed check: Ramsay's position now says only that he (and Calvin) match Galatians 2 with the famine visit of Acts 11:30; 'Paul wrote Galatians before the council' is cut, since Ramsay dates Galatians after it. The 'later ruling' position is removed: its Wikipedia sources did not say it and no openable source was found.",
               "by": "opus",
-              "at": "2026-12-15T21:43:59.115Z"
+              "at": "2026-12-15T21:53:19.073Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Ramsay's own St. Paul the Traveller (ccel) advocates identifying the Acts XI visit with Gal. II 1-10, Cambridge Bible Galatians 2 says 'Calvin, however, and others identify the visit of this verse with that of Acts 11:30', and Wikipedia's Epistle to the Galatians describes Gal 2:1-10 as the Acts 11:30 visit; unsupported later-ruling position and the Ramsay dating clause are gone.",
+                "at": "2026-12-15T21:55:37.043Z"
+              }
             }
           }
         }
@@ -1463,9 +1499,15 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Ramsay now cited from his own book (began with the Tübingen theory, came to rank Luke among historians of the first rank); Hemer's name dropped; Baur cited from the Catholic Encyclopedia and the second-century dating from Ramsay.",
+              "note": "Redo after a failed check: the second position now says only what Wikipedia's Historicity of Acts says, verbatim in sense: Baur 'viewed it as unreliable, and mostly an effort to reconcile Gentile and Jewish forms of Christianity'; 'scholars generally prefer Paul's account over that in Acts, though recent scholarship has challenged the idea that the Paul of Acts and the letters share little resemblance'. The second-century date, the Peter-Paul smoothing and the speeches-in-Luke's-style clause are cut, and the Tübingen, Ramsay and Catholic Encyclopedia ids that did not say them are dropped from the position.",
               "by": "opus",
-              "at": "2026-12-15T21:43:59.665Z"
+              "at": "2026-12-15T21:53:19.711Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wikipedia 'Historicity of the Acts of the Apostles' (the redirect target) says Baur 'viewed it as unreliable, and mostly an effort to reconcile Gentile and Jewish forms of Christianity' and that scholars generally prefer Paul's account over Acts though recent scholarship has challenged the idea that the two Pauls share little resemblance; the position now says only that (slight generalisation from 'in terms of biographies of Paul', not misleading).",
+                "at": "2026-12-15T21:55:37.704Z"
+              }
             }
           }
         },
@@ -1514,9 +1556,15 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Written-early view cites the Catholic Encyclopedia (about 64) and Ellicott on Acts 28; deliberate-ending view cites the Cambridge Bible on Acts 28:31.",
+              "note": "Redo after a failed check: the 'A story already known' position is removed; neither cited Wikipedia page said it and no openable source was found. The other two positions stand on the Catholic Encyclopedia, Ellicott and the Cambridge Bible, already verified.",
               "by": "opus",
-              "at": "2026-12-15T21:44:00.217Z"
+              "at": "2026-12-15T21:53:20.355Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Unsupported 'already known' position removed; remaining positions hold: Catholic Encyclopedia gives about 64 and an unrecorded vicissitude, Ellicott suggests unknown events kept Luke from finishing, Cambridge Bible says Luke's purpose ended with Paul in Rome and the release did not concern his record, Wikipedia notes the Jerusalem-to-Rome movement and theological readings of the open ending.",
+                "at": "2026-12-15T21:55:38.371Z"
+              }
             }
           }
         }
