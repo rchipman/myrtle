@@ -410,7 +410,13 @@
               "action": "fixed",
               "note": "Covenant position now cites Elazar's own essay, elazar-brit-hesed (opened on dje.jcpa.org: HaBrit V'HaHesed says hesed 'can be summarized as loving covenant obligation'), kept wikipedia-chesed; Elazar described as a scholar of Jewish political thought. Glueck's book is not online, so not cited.",
               "by": "opus",
-              "at": "2026-12-15T19:10:29.188Z"
+              "at": "2026-12-15T19:10:29.188Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Opened Elazar's essay (says hesed 'can be summarized as loving covenant obligation', ties it to brit) and Wikipedia Chesed (calls him a political theorist, same quote); text attributes only that phrase to him, so Elazar standing in for Glueck is fair as worded.",
+                "at": "2026-12-15T19:42:00.914Z"
+              }
             }
           }
         }
@@ -479,9 +485,9 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Position[0] now says 'Some scholars' to match deeper[0]. Added fsb-ruth-3 (opened on Biblia: Faithlife Study Bible says the possible sexual subtext of the scene is widely debated and turns on uncovering the feet; sees no sign anything sexual happened) and asbury-ruth-3 (opened on Bible Gateway: Asbury Bible Commentary lists 'feet' as a euphemism for sexual organs among possible readings, meaning unclear).",
+              "note": "After the Sonnet fail: dropped 'with Ruth taking the lead/initiative' from deeper and position 0; Asbury says Naomi takes the initiative and no cited page says Ruth leads. The 'feet' euphemism reading stays (Asbury, Wikipedia).",
               "by": "opus",
-              "at": "2026-12-15T19:10:29.924Z"
+              "at": "2026-12-15T19:42:29.713Z"
             }
           }
         },
@@ -613,7 +619,13 @@
               "action": "fixed",
               "note": "Claim now cites je-goel (opened: Jewish Encyclopedia 'Go'el' calls the Ruth case an extension of the principle of levirate marriage, halizah done as if he were her brother-in-law) and ej-levirate-halizah (opened on Encyclopedia.com: Encyclopaedia Judaica says the go'el's duty to marry Ruth was incidental to land redemption, hence its variation from the levirate laws), beside wikipedia-book-of-ruth.",
               "by": "opus",
-              "at": "2026-12-15T19:10:30.458Z"
+              "at": "2026-12-15T19:10:30.458Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Jewish Encyclopedia says the go'el's duty 'would seem to be an extension of the principle of the Levirate Marriage' with halizah done as for a brother-in-law; Encyclopaedia Judaica says the duty to marry Ruth was incidental to land redemption, varying from levirate rules; both back 'levirate-like'.",
+                "at": "2026-12-15T19:42:02.105Z"
+              }
             }
           }
         },
@@ -767,7 +779,13 @@
               "action": "fixed",
               "note": "Debated claim now cites public-domain commentaries opened on Bible Hub: gill-matthew-1 (Tamar named because Christ came to save Gentiles as well as Jews), egt-matthew-1 (evangelist alert to the unusual as prelude to the virgin birth), cambridge-bible-matthew-1 (two foreigners, three stained with sin), pulpit-matthew-1. Position[0] drops the second-hand NIV Cultural Backgrounds Study Bible mention for Gill. Deeper text unchanged.",
               "by": "opus",
-              "at": "2026-12-15T19:10:31.005Z"
+              "at": "2026-12-15T19:10:31.005Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Gill (Tamar named because Christ came to save Gentiles as well as Jews), Expositor's Greek Testament (evangelist alert to the unusual as prelude to the virgin birth), Pulpit and Cambridge all open and say what the positions attribute; Guthrie backs both main views.",
+                "at": "2026-12-15T19:42:02.704Z"
+              }
             }
           }
         },
@@ -792,7 +810,13 @@
               "action": "fixed",
               "note": "Nolland (not online) dropped; position[2] now gives the Pulpit Commentary's like view, pulpit-matthew-1 (opened on Bible Hub: 'probably wiser not to put so deep a meaning' on the names; the women are named because their circumstances differed from the ordinary steps of the genealogy, else they would be unnamed).",
               "by": "opus",
-              "at": "2026-12-15T19:10:31.572Z"
+              "at": "2026-12-15T19:10:31.572Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Nolland dropped; the new third position cites only the Pulpit Commentary, which says it is 'probably wiser not to put so deep a meaning' on the names and that they were named because circumstances differed from the ordinary steps, else unnamed, as text states.",
+                "at": "2026-12-15T19:42:03.306Z"
+              }
             }
           }
         },
