@@ -1,0 +1,72 @@
+/**
+ * Every review preset in content/dev/review-states.json applies against the
+ * real content, and the award ones reach what they say they show.
+ */
+import { describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
+import { pathIndex } from "@/lib/content/paths";
+import {
+  journeyAwards,
+  journeyCatalog,
+  journeyStations,
+} from "@/lib/content/site-content";
+import {
+  REVIEW_PRESETS,
+  presetPathIds,
+  reviewPreset,
+} from "@/lib/dev/review-presets";
+import { buildRecipe, type RecipeContent } from "@/lib/dev/review-state";
+import { bookTestStanding } from "@/lib/progress/chapters";
+import { pathProgress, type PathInfo } from "@/lib/progress/path";
+import { pathTestStanding } from "@/lib/progress/path-test";
+import { bibleBookProgress } from "@/lib/progress/rules";
+
+const NOW = new Date(2026, 11, 15, 9, 30).getTime();
+const content: RecipeContent = {
+  catalog: journeyCatalog(),
+  paths: presetPathIds(REVIEW_PRESETS)
+    .map((id) => pathIndex(id))
+    .filter((p): p is PathInfo => p !== null),
+  stations: journeyStations(),
+  awards: journeyAwards(),
+};
+const build = (name: string) =>
+  buildRecipe(reviewPreset(name)!.recipe!, content, NOW);
+
+describe("review presets", () => {
+  it("are named once each, say what they show, and build", () => {
+    const names = REVIEW_PRESETS.map((p) => p.name);
+    expect(new Set(names).size).toBe(names.length);
+    for (const p of REVIEW_PRESETS) {
+      expect(p.name).toMatch(/^[a-z0-9-]+$/);
+      expect(p.shows.length).toBeGreaterThan(10);
+      if (p.recipe)
+        expect(() => buildRecipe(p.recipe!, content, NOW)).not.toThrow();
+    }
+  });
+
+  it("stamp Genesis, seal the Torah and stamp the passport as they say", () => {
+    const done = (s: ReturnType<typeof build>, id: string) =>
+      bibleBookProgress(s).find((b) => b.id === id)?.complete;
+    expect(done(build("genesis-stamp"), "genesis")).toBe(true);
+    expect(done(build("mid-genesis"), "genesis")).toBe(false);
+
+    const seals = build("torah-seals");
+    const chapters = (id: string) =>
+      content.catalog.books.find((b) => b.id === id)!.chapters ?? [];
+    expect(bookTestStanding(seals, "genesis", chapters("genesis")).tier).toBe(
+      "gold",
+    );
+    expect(bookTestStanding(seals, "exodus", chapters("exodus")).tier).toBe(
+      "silver",
+    );
+    expect(
+      bookTestStanding(seals, "leviticus", chapters("leviticus")).tier,
+    ).toBe("bronze");
+
+    const whole = content.paths.find((p) => p.id === "whole-story")!;
+    expect(pathProgress(build("passport-half"), whole).completed).toBe(14);
+    expect(pathProgress(build("passport-full"), whole).finished).toBe(true);
+    expect(pathTestStanding(build("passport-sealed"), whole).tier).toBe("gold");
+  });
+});

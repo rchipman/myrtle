@@ -1,0 +1,151 @@
+[
+  {
+    "name": "new-reader",
+    "shows": "A first visit: nothing read, the welcome still to come",
+    "path": "/",
+    "welcome": true
+  },
+  {
+    "name": "returning-reader",
+    "shows": "The welcome answered, nothing read yet",
+    "path": "/"
+  },
+  {
+    "name": "mid-genesis",
+    "shows": "Halfway through Genesis: 25 of 50 chapters, 6 key ideas, 3 cards, over 3 days",
+    "path": "/read/genesis",
+    "recipe": {
+      "days": 3,
+      "chapters": { "genesis": 25 },
+      "ideas": { "genesis": 6 },
+      "cards": { "genesis": 3 }
+    }
+  },
+  {
+    "name": "genesis-stamp",
+    "shows": "An Explorer who has read every chapter of Genesis: the book's stamp",
+    "path": "/journey",
+    "recipe": {
+      "mode": "explorer",
+      "days": 7,
+      "chapters": { "genesis": "all" },
+      "ideas": { "genesis": "all" }
+    }
+  },
+  {
+    "name": "genesis-reflected",
+    "shows": "Genesis stamped and reflected on: the small diamond inside the open one",
+    "path": "/journey",
+    "recipe": {
+      "mode": "explorer",
+      "days": 7,
+      "chapters": { "genesis": "all" },
+      "reflect": ["genesis"]
+    }
+  },
+  {
+    "name": "genesis-celebration",
+    "shows": "Genesis just finished, its celebration still to play",
+    "path": "/bible/genesis/50",
+    "recipe": {
+      "mode": "explorer",
+      "chapters": { "genesis": "all" },
+      "celebrate": true
+    }
+  },
+  {
+    "name": "torah-seals",
+    "shows": "A Scholar with three seals: Genesis gold, Exodus silver, Leviticus bronze",
+    "path": "/journey",
+    "recipe": {
+      "mode": "scholar",
+      "days": 10,
+      "bookTest": {
+        "genesis": "gold",
+        "exodus": "silver",
+        "leviticus": "bronze"
+      }
+    }
+  },
+  {
+    "name": "genesis-deck",
+    "shows": "Every Genesis card collected by answering: a gold deck",
+    "path": "/journey",
+    "recipe": {
+      "mode": "scholar",
+      "days": 2,
+      "ideas": { "genesis": "all" },
+      "cards": { "genesis": "all" }
+    }
+  },
+  {
+    "name": "explorer-deck",
+    "shows": "Every Genesis card taken as an Explorer: the deck's open diamond",
+    "path": "/journey",
+    "recipe": {
+      "mode": "explorer",
+      "ideas": { "genesis": "all" },
+      "takes": { "genesis": "all" }
+    }
+  },
+  {
+    "name": "passport-half",
+    "shows": "The Whole Story's passport half stamped: 14 of its steps done",
+    "path": "/path",
+    "recipe": { "mode": "explorer", "days": 5, "paths": { "whole-story": 14 } }
+  },
+  {
+    "name": "passport-full",
+    "shows": "The Whole Story finished as an Explorer: every step stamped",
+    "path": "/path",
+    "recipe": {
+      "mode": "explorer",
+      "days": 14,
+      "paths": { "whole-story": "all" }
+    }
+  },
+  {
+    "name": "passport-sealed",
+    "shows": "The Whole Story finished by a Scholar with the path test passed: the gold seal",
+    "path": "/path",
+    "recipe": {
+      "mode": "scholar",
+      "days": 14,
+      "pathTest": { "whole-story": "gold" }
+    }
+  },
+  {
+    "name": "week-streak",
+    "shows": "Seven days in a row: a little of Genesis and Exodus each day",
+    "path": "/journey",
+    "recipe": {
+      "days": 7,
+      "chapters": { "genesis": 14, "exodus": 7 },
+      "ideas": { "genesis": 8, "exodus": 4 }
+    }
+  },
+  {
+    "name": "nudity-off",
+    "shows": "Nudity in art hidden (Settings), the swaps showing; add after another preset",
+    "path": "/read/genesis",
+    "prefs": { "hideNudity": true }
+  },
+  {
+    "name": "ai-art-off",
+    "shows": "AI art off: openly licensed twins or kind icons in its place",
+    "path": "/read/genesis",
+    "prefs": { "aiArt": "off" }
+  },
+  {
+    "name": "kjv",
+    "shows": "The King James Version as the reader's Bible text",
+    "path": "/bible/genesis/1",
+    "storage": { "myrtle-translation": "KJV" }
+  },
+  {
+    "name": "ink",
+    "shows": "The Ink theme, whatever the device prefers",
+    "path": "/",
+    "storage": { "myrtle-theme": "ink" }
+  }
+]

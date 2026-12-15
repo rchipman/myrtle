@@ -17,6 +17,7 @@ import { SITE_URL } from "@/lib/site";
 import { CameFromRecorder } from "@/components/shell/came-from";
 import { ListenTour } from "@/components/bible/listen-tour";
 import { MiniReader } from "@/components/bible/mini-reader";
+import { ReviewStateBar } from "@/components/dev/review-state-bar";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -69,6 +70,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <MiniReader />
         <TipLayer />
         <ListenTour />
+        {/* The review state in force (/tfl/state); never on the live site. */}
+        {(process.env.NODE_ENV !== "production" ||
+          process.env.TFL_REVIEW_BUILD === "1") && <ReviewStateBar />}
         {/* Cookieless page counts, free tier (Rob, 2026-12-10). */}
         <Analytics />
         <SpeedInsights />

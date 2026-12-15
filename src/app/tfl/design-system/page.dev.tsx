@@ -61,6 +61,8 @@ import { Swatches } from "./swatches";
 import { FilterSample, Lazy, States, SwitchSample } from "./kit";
 import { SkeletonSamples } from "./skeleton-samples";
 import { ToastDemo } from "./toast-demo";
+import { ReviewStateBarView } from "@/components/dev/review-state-bar";
+import { PresetList } from "../state/preset-list";
 import { cardBack } from "@/lib/content/card-back";
 import { Rolodex } from "@/components/myrtle/rolodex";
 import { SiteHeader } from "@/components/shell/site-header";
@@ -353,6 +355,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Every floating notice wears PANEL_FLOATING, every inline note PANEL_INSET, and the X is one CloseButton.",
   ],
   [
+    "review-states",
+    "Review states",
+    "keep",
+    "Dev only: open any page as a given reader, then back to your own reading.",
+  ],
+  [
     "library",
     "The library",
     "keep",
@@ -419,6 +427,7 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
       "close",
       "panels",
       "toasts",
+      "review-states",
     ],
   ],
   [
@@ -1107,6 +1116,21 @@ export default function DesignPage() {
             note="Each button fires the real card in this page's corner, with its rise, timer and fade out. Pick an era to see the sketch an award earned there wears."
           >
             <ToastSpecimens />
+          </Section>
+
+          <Section
+            id="review-states"
+            title="Review states"
+            note="Each link opens its page as that reader (content/dev/review-states.json, applied by /tfl/state?preset=<name>&to=<path>; join names with commas to layer them). Your own progress and settings are set aside first; the bar below then sits on every page until Back to my own reading puts them back exactly. Dev and review builds only."
+            height={560}
+          >
+            <div className="space-y-(--space-4)">
+              <ReviewStateBarView
+                inline
+                names={["passport-half", "nudity-off"]}
+              />
+              <PresetList />
+            </div>
           </Section>
 
           <h2
