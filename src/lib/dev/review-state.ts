@@ -45,6 +45,7 @@ import {
 import type { Award, Station } from "@/lib/content/schema";
 import type { Tier } from "@/lib/tiers";
 import { PREFS_KEY } from "@/lib/ai-art";
+import { presetTitle } from "./review-names";
 import type { Prefs } from "@/lib/prefs";
 import {
   REVIEW_ACTIVE_KEY,
@@ -84,6 +85,8 @@ export type Recipe = {
 
 export type ReviewPreset = {
   name: string;
+  /** How the name reads in a list or the bar, when the name's own words won't do (presetTitle). */
+  title?: string;
   /** One line: what the state shows. */
   shows: string;
   /** Where it is best looked at, for the list on /tfl/design-system. */
@@ -363,6 +366,10 @@ export function applyPresets(
   }
   storage.setItem(
     REVIEW_ACTIVE_KEY,
-    JSON.stringify({ presets: presets.map((p) => p.name), at: now }),
+    JSON.stringify({
+      presets: presets.map((p) => p.name),
+      titles: presets.map(presetTitle),
+      at: now,
+    }),
   );
 }

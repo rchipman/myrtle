@@ -1125,7 +1125,7 @@ export default function DesignPage() {
             height={560}
           >
             <div className="space-y-(--space-4)">
-              <ReviewStateBarView names={["passport-half", "nudity-off"]} />
+              <ReviewStateBarView names={["Passport half", "Nudity off"]} />
               <PresetList />
             </div>
           </Section>

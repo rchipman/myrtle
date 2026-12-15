@@ -2,6 +2,7 @@ import Link from "@/components/myrtle/link";
 import { ChevronRight } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { REVIEW_PRESETS, reviewStateHref } from "@/lib/dev/review-presets";
+import { pageName, presetTitle } from "@/lib/dev/review-names";
 import { CARD } from "@/lib/ui";
 
 /**
@@ -19,9 +20,14 @@ export function PresetList() {
             className="flex min-h-16 items-center gap-4 px-5 py-4 transition-colors hover:bg-surface-sunken focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus sm:px-6"
           >
             <span className="min-w-0 flex-1">
-              <span className="block type-ui-label text-ink">{p.name}</span>
+              <span className="block type-ui-label text-ink">
+                {presetTitle(p)}
+                <span className="ml-2 type-ui-caption text-ink-muted">
+                  {p.name}
+                </span>
+              </span>
               <span className="mt-0.5 block type-ui-caption text-ink-muted">
-                {p.shows}. Opens {p.path ?? "/"}
+                {p.shows}. Opens {pageName(p.path)}.
               </span>
             </span>
             <ChevronRight

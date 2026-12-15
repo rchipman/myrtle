@@ -7,6 +7,7 @@ import {
   REVIEW_CHANGE_EVENT,
   restoreOwnReading,
 } from "@/lib/dev/review-storage";
+import { presetTitle } from "@/lib/dev/review-names";
 
 /**
  * On every page while a review state is applied (/tfl/state): which state
@@ -30,7 +31,10 @@ export function ReviewStateBar() {
   const raw = useSyncExternalStore(subscribe, read, () => null);
   let names: string[] = [];
   try {
-    names = raw ? (JSON.parse(raw).presets ?? []) : [];
+    const active = raw ? JSON.parse(raw) : {};
+    names =
+      active.titles ??
+      (active.presets ?? []).map((name: string) => presetTitle({ name }));
   } catch {}
   if (!raw) return null;
   return (
@@ -59,11 +63,17 @@ export function ReviewStateBarView({
       className="border-b border-rule bg-surface-sunken px-4 py-1 font-ui print:hidden md:px-12"
     >
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-(--space-3)">
-        <span className="type-ui-label-s text-ink-muted">
+        <span className="type-ui-label text-ink-muted md:type-ui-label-s">
           Review state:{" "}
           <span className="text-ink">{names.join(", ") || "unnamed"}</span>
         </span>
-        <Button variant="quiet" size="sm" onClick={onBack}>
+        {/* 44px to tap on a phone; the compact 32px from md up. */}
+        <Button
+          variant="quiet"
+          size="md"
+          className="-ml-3 px-3 md:ml-0 md:min-h-8 md:type-ui-label-s"
+          onClick={onBack}
+        >
           Back to my own reading
         </Button>
       </div>

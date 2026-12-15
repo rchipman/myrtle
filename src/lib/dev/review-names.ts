@@ -1,0 +1,42 @@
+/**
+ * Review presets in words, for the list on /tfl/state and the bar on every
+ * page (which loads nothing else of the presets).
+ */
+
+const PROPER: Record<string, string> = {
+  genesis: "Genesis",
+  exodus: "Exodus",
+  torah: "Torah",
+  kjv: "KJV",
+  ai: "AI",
+};
+
+/** A preset as a reader sees it: its title, or its name in sentence case (torah-seals → Torah seals). */
+export function presetTitle(p: { name: string; title?: string }) {
+  if (p.title) return p.title;
+  const text = p.name
+    .split("-")
+    .map((w) => PROPER[w] ?? w)
+    .join(" ");
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
+const bookName = (slug: string) =>
+  slug
+    .split("-")
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+
+/** The page a path opens, in words: /journey → My Journey, /bible/genesis/50 → Genesis 50. */
+export function pageName(path = "/") {
+  const p = path.split(/[?#]/)[0].replace(/\/$/, "") || "/";
+  if (p === "/") return "Home";
+  if (p === "/journey") return "My Journey";
+  if (p === "/path") return "the path you're on";
+  if (p === "/read") return "Read";
+  let m = p.match(/^\/bible\/([a-z0-9-]+)\/(\d+)$/);
+  if (m) return `${bookName(m[1])} ${m[2]}`;
+  m = p.match(/^\/(?:read|bible)\/([a-z0-9-]+)$/);
+  if (m) return bookName(m[1]);
+  return p;
+}
