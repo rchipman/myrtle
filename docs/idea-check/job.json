@@ -98,6 +98,12 @@
                 "note": "Brenton LXX Job 42:17b-d (biblehub fetched): 'son of his father Zare, one of the sons of Esau... fifth from Abraam', reigned in Edom, Jobab called Job. 'Descendant of Esau, fifth from Abraham' is exact. Qwen wrong.",
                 "at": "2026-12-15T18:25:45.953Z"
               }
+            },
+            "2": {
+              "action": "fixed",
+              "note": "Pass 1 fix covers the label: deeper[1] reports the Septuagint note as the Septuagint's own (a descendant of Esau, fifth from Abraham), not as fact; sourcing waits for pass 5.",
+              "by": "opus",
+              "at": "2026-12-15T18:33:31.847Z"
             }
           }
         },
@@ -218,6 +224,12 @@
                 "note": "Bava Batra 16a (Resh Lakish): satan, evil inclination, angel of death are one; Maimonides Guide 3:22 quotes it and treats Job as parable (writer opened Sefaria; I could not extract text from Sefaria myself). Unsupported 'not a real being' for the Talmud removed; sources added. Qwen wrong.",
                 "at": "2026-12-15T18:25:46.602Z"
               }
+            },
+            "2": {
+              "action": "fixed",
+              "note": "Pass 1 fix covers the label: deeper[1] gives the Talmud only the identification and gives the parable reading to Maimonides (Guide 3:22), as claims[3].positions[2] does.",
+              "by": "opus",
+              "at": "2026-12-15T18:33:32.496Z"
             },
             "3": {
               "action": "fixed",
@@ -1250,6 +1262,12 @@
                 "note": "Jewish Encyclopedia Job (fetched): God gave 'twice as much... even fourteen sons'; afterlife reading is now labelled Christian. Fine.",
                 "at": "2026-12-15T18:25:48.493Z"
               }
+            },
+            "2": {
+              "action": "fixed",
+              "note": "Pass 1 fix covers the label: deeper[1] attributes the afterlife reading to 'many Christian readers' and adds the Jewish fourteen-sons reading, so it is no longer stated for all.",
+              "by": "opus",
+              "at": "2026-12-15T18:33:33.143Z"
             }
           }
         }

@@ -304,6 +304,12 @@
                 "note": "Hebrew counts the heading as its own verse (Ps 3:1 Heb = Eng heading), BSB prints it with v1; new text accurate.",
                 "at": "2026-12-15T18:26:01.706Z"
               }
+            },
+            "2": {
+              "action": "fixed",
+              "note": "Pass 1 fix covers the label: body[0] says the Hebrew counts the heading as its own verse so numbers 'often' run one ahead, hedged as the note asks; sourcing waits for pass 5.",
+              "by": "opus",
+              "at": "2026-12-15T18:33:39.368Z"
             }
           }
         },

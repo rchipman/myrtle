@@ -245,6 +245,12 @@
                 "note": "Telford's name dropped, so no misattribution remains; 'Some scholars take Mark as historical' is safe.",
                 "at": "2026-12-15T18:25:54.542Z"
               }
+            },
+            "2": {
+              "action": "fixed",
+              "note": "Pass 1 fix covers the label: claims[2].positions[1] no longer names Telford as holding the historical view; it says 'some scholars', inside a debated claim.",
+              "by": "opus",
+              "at": "2026-12-15T18:33:36.521Z"
             }
           }
         },

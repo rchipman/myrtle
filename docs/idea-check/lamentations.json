@@ -309,6 +309,12 @@
                 "note": "'Most English Bibles do not show any of this' is hedged and true (Douay prints letter names, most do not); Robertson on acrostic psalms confirmed on Wikipedia Acrostic (acrostic psalms as teaching and memory devices); jerome claim replaced.",
                 "at": "2026-12-15T18:25:50.968Z"
               }
+            },
+            "2": {
+              "action": "fixed",
+              "note": "Pass 1 fix covers the label: body[0] says most English Bibles do not show the acrostic, not that none can.",
+              "by": "opus",
+              "at": "2026-12-15T18:33:33.791Z"
             }
           }
         },
@@ -351,6 +357,12 @@
                 "note": "Misattributed 'early editor of Jerome' removed; 'Some scholars' backed by Robertson in Wikipedia Acrostic (fetched).",
                 "at": "2026-12-15T18:25:51.580Z"
               }
+            },
+            "2": {
+              "action": "fixed",
+              "note": "Pass 1 fix covers the label: body[1] and claims[1] give the memory reading to 'some scholars' (Robertson, via wikipedia-acrostic) inside a debated claim, not to an editor of Jerome.",
+              "by": "opus",
+              "at": "2026-12-15T18:33:34.436Z"
             },
             "3": {
               "action": "fixed",

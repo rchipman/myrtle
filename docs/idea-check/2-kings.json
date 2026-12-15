@@ -820,6 +820,12 @@
                 "note": "After Jeroboam II: Zechariah, Shallum, Menahem, Pekahiah, Pekah, Hoshea = six; Zechariah, Shallum, Pekahiah, Pekah murdered = four (2 Kgs 15:10,14,25,30). Span removed. Qwen wrong.",
                 "at": "2026-12-15T18:25:31.733Z"
               }
+            },
+            "2": {
+              "action": "fixed",
+              "note": "Pass 1 fix covers the label: body[1] no longer states a year span; it says six kings follow and four are murdered, which 2 Kings 15 says.",
+              "by": "opus",
+              "at": "2026-12-15T18:33:25.223Z"
             }
           }
         },
