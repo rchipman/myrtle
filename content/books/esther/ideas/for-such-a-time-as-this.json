@@ -54,7 +54,11 @@
     {
       "text": "What is the 'other place' relief would come from?",
       "certainty": "debated",
-      "sources": ["talmud-chullin-139b", "wikipedia-book-of-esther"],
+      "sources": [
+        "talmud-chullin-139b",
+        "hayes-yale-lecture-24",
+        "wikipedia-book-of-esther"
+      ],
       "positions": [
         {
           "label": "A hidden God",
@@ -63,8 +67,8 @@
         },
         {
           "label": "Human action",
-          "text": "Others note that the book never names God and solves the crisis through what people do. Christine Hayes contrasts it with Daniel, where God steps in.",
-          "sources": ["wikipedia-book-of-esther"]
+          "text": "Others note that the book never names God and solves the crisis through what people do. Christine Hayes says the Jews here are saved not by God stepping in but by their own efforts.",
+          "sources": ["hayes-yale-lecture-24"]
         }
       ]
     },

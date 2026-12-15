@@ -156,7 +156,15 @@
             "publisher": "Doubleday",
             "year": 1965
           },
-          "suggestedSourceExistingId": "je-job"
+          "suggestedSourceExistingId": "je-job",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Modern-scholarship half now cites JE 'Job, the Book of' (critical view: the author incorporated an older folk book). Wording now 'a later Israelite poet built the book around an older folk tale'.",
+              "by": "opus",
+              "at": "2026-12-15T19:51:39.494Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -673,7 +681,15 @@
             "publisher": "Word Books",
             "year": 1989
           },
-          "suggestedSourceExistingId": "je-job"
+          "suggestedSourceExistingId": "je-job",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 5 now cites A. B. Davidson's Cambridge Bible on Job 19 (Hebrew hard; brief phrase unlikely to mean bodily resurrection; main hope is God vindicating him, after death on Davidson's view, still in life on others') and JE 'Job, the Book of' (God the avenger of his innocence). The 'no' position is reworded to what Davidson says.",
+              "by": "opus",
+              "at": "2026-12-15T19:51:40.199Z"
+            }
+          }
         },
         {
           "where": "claims[5].position[0]",
@@ -690,7 +706,15 @@
             "publisher": "Oxford University Press",
             "year": 2007
           },
-          "suggestedSourceExistingId": "wikipedia-septuagint"
+          "suggestedSourceExistingId": "wikipedia-septuagint",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Septuagint 42:17a now cited to Brenton's 1851 translation on eBible ('it is written that he will rise again with those whom the Lord raises up').",
+              "by": "opus",
+              "at": "2026-12-15T19:51:40.732Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1171,7 +1195,15 @@
             "publisher": "Thomas Nelson",
             "year": 2011
           },
-          "suggestedSourceExistingId": "je-job"
+          "suggestedSourceExistingId": "je-job",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "No opened commentary gives 'I retract and am comforted'. Body and position now say what opened pages say: 'myself' not in the Hebrew (Reyburn, UBS Handbook; Hamori), the verb can mean 'I retract' (Davidson, Cambridge Bible), 'al means concerning not in (Hamori), nacham can mean be sorry or be comforted (BDB); Greenstein reads 'sorry concerning dust and ashes' (via Hamori). The unsourced 'laying down his grief' sentence is dropped.",
+              "by": "opus",
+              "at": "2026-12-15T19:51:41.594Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -1236,7 +1268,15 @@
             "publisher": "Scholars Press",
             "year": 1989
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Aquinas position now cites his Literal Exposition on Job itself (prologue, trans. Mulladay, isidore.co): 'to show that human affairs are ruled by divine providence'. The magazine essay stays as a second source.",
+              "by": "opus",
+              "at": "2026-12-15T19:52:10.898Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

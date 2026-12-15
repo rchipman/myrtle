@@ -59,7 +59,11 @@
     {
       "text": "How did Purim begin?",
       "certainty": "debated",
-      "sources": ["wikipedia-book-of-esther"],
+      "sources": [
+        "ej-scroll-of-esther",
+        "schaff-herzog-esther",
+        "wikipedia-book-of-esther"
+      ],
       "positions": [
         {
           "label": "As Esther tells",
@@ -68,8 +72,8 @@
         },
         {
           "label": "An older feast retold",
-          "text": "Some scholars see the gods Marduk and Ishtar behind the names Mordecai and Esther and link Purim's noise and masks to older rites.",
-          "sources": ["wikipedia-book-of-esther"]
+          "text": "Some scholars see the Babylonian gods Marduk and Ishtar behind the names Mordecai and Esther and trace Purim to an older feast, such as a Babylonian or Persian festival.",
+          "sources": ["ej-scroll-of-esther", "schaff-herzog-esther"]
         }
       ]
     }

@@ -60,17 +60,28 @@
     {
       "text": "Could a Jewish woman have been queen of Persia?",
       "certainty": "debated",
-      "sources": ["wikipedia-esther", "wikipedia-book-of-esther"],
+      "sources": [
+        "ej-scroll-of-esther",
+        "biblegateway-encyclopedia-esther",
+        "wikipedia-esther"
+      ],
       "positions": [
         {
           "label": "Unlikely",
-          "text": "Persian kings are reported to have married only within the seven noble families, and Herodotus names Xerxes' queen as Amestris, so many historians find a Jewish queen unlikely.",
-          "sources": ["wikipedia-esther", "wikipedia-vashti"]
+          "text": "Herodotus reports that Persian kings could take a wife only from the seven noble families, and he names Xerxes' queen as Amestris, so some historians find a Jewish queen unlikely.",
+          "sources": [
+            "herodotus-histories-3-84",
+            "ej-scroll-of-esther",
+            "schaff-herzog-esther"
+          ]
         },
         {
           "label": "Possible",
-          "text": "Scholars such as Tremper Longman, Raymond Dillard and Karen Jobes think its historical problems can be answered, and Joyce Baldwin reads it as accurate history.",
-          "sources": ["wikipedia-book-of-esther"]
+          "text": "Others think the problems can be answered. Herodotus does not make clear that the seven-family rule was lasting, and a number of older scholars granted the story a historical core.",
+          "sources": [
+            "biblegateway-encyclopedia-esther",
+            "schaff-herzog-esther"
+          ]
         }
       ]
     }

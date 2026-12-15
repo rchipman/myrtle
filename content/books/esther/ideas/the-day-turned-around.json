@@ -58,7 +58,11 @@
     {
       "text": "How should chapter 9's fighting be read?",
       "certainty": "debated",
-      "sources": ["lehrhaus-sinensky-2025", "wikipedia-book-of-esther"],
+      "sources": [
+        "lehrhaus-sinensky-2025",
+        "ej-scroll-of-esther",
+        "wikipedia-book-of-esther"
+      ],
       "positions": [
         {
           "label": "Self-defense",
@@ -71,9 +75,9 @@
           "sources": ["lehrhaus-sinensky-2025"]
         },
         {
-          "label": "A story's numbers",
-          "text": "Scholars who read Esther as a novella count the large numbers among its signs of storytelling rather than record.",
-          "sources": ["wikipedia-book-of-esther"]
+          "label": "A story, not a record",
+          "text": "Others read Esther as a story rather than a record. The Encyclopaedia Judaica finds the whole plot full of improbabilities and notes that the Jews seem to lose no one at all.",
+          "sources": ["ej-scroll-of-esther"]
         }
       ]
     }

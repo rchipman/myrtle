@@ -65,6 +65,7 @@
       "certainty": "debated",
       "refs": ["Job 42:1-17"],
       "sources": [
+        "aquinas-literal-exposition-job",
         "wikipedia-book-of-job",
         "je-job-the-book-of",
         "livingbulwark-aquinas-job"
@@ -73,7 +74,10 @@
         {
           "label": "Yes: trust God's providence",
           "text": "Thomas Aquinas wrote that the book's aim is to show that human affairs are ruled by God's providence. Job's restoration and his meeting with God show that God is just and good, even when reasons are hidden.",
-          "sources": ["livingbulwark-aquinas-job"]
+          "sources": [
+            "aquinas-literal-exposition-job",
+            "livingbulwark-aquinas-job"
+          ]
         },
         {
           "label": "No neat answer, on purpose",
