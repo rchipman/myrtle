@@ -232,7 +232,15 @@
             "title": "",
             "note": "no confident source; drop Telford's name or cite a Mark commentary that itself defends the historical reading"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "claims[2].positions[1]: dropped W. R. Telford's name; the cited page names him only in a footnote, and he is a redaction critic. Now 'Some scholars take Mark as historical'.",
+              "by": "opus",
+              "at": "2026-12-15T18:07:14.126Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

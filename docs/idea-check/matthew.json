@@ -1124,7 +1124,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Burying the dead (from Tobit) was counted as the seventh work long before Lapide (d. 1637), e.g. in Lactantius and medieval lists; Lapide only repeats it, so say 'Later tradition added burying the dead, from Tobit'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[5]: Lapide is gone. Burying the dead, from Tobit, was added in the Middle Ages, as wikipedia-works-of-mercy says ('not added to the list until the Middle Ages'). That page is a new source, cited in claims[5].",
+              "by": "opus",
+              "at": "2026-12-15T18:07:14.770Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

@@ -251,7 +251,15 @@
           "where": "body[3]",
           "text": "But all of them read it as a warning",
           "issue": "claims[3].position[2] and deeper[0] themselves report readings of 2:16 ('if you hate her, send her away': Rabbi Yehuda, Douay-Rheims) that permit divorce rather than warn against it.",
-          "suggestedFix": "Most modern translations read it as a warning that a husband who abandons his wife wrongs her before God, though some older readings took it as permission to divorce."
+          "suggestedFix": "Most modern translations read it as a warning that a husband who abandons his wife wrongs her before God, though some older readings took it as permission to divorce.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[3]: 'all of them read it as a warning' -> 'Most modern translations read it as a warning ..., though some older readings took it as permission to divorce' (Rabbi Yehuda and Douay-Rheims, as deeper[0] and claims[3] already say).",
+              "by": "opus",
+              "at": "2026-12-15T18:07:13.595Z"
+            }
+          }
         },
         {
           "kind": "small",

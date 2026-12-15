@@ -126,7 +126,15 @@
           "where": "deeper[1]",
           "text": "In verses 12 to 22 the city speaks as I. Before that the poet describes her as she.",
           "issue": "The city already speaks as 'I' in 1:9c ('Look, O LORD, on my affliction') and 1:11c, as the previous idea itself says; and 1:17 inside 12-22 is third person ('Zion stretches out her hands').",
-          "suggestedFix": "In verses 1 to 11 the poet mostly describes the city as she, though she breaks in twice (1:9, 1:11). From verse 12 she takes over and speaks as I, apart from verse 17."
+          "suggestedFix": "In verses 1 to 11 the poet mostly describes the city as she, though she breaks in twice (1:9, 1:11). From verse 12 she takes over and speaks as I, apart from verse 17.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1]: the poet mostly says 'she' in 1-11, though the city breaks in at 1:9 and 1:11; from 12 she speaks as I, apart from 1:17 (checked in the BSB).",
+              "by": "opus",
+              "at": "2026-12-15T18:07:10.649Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -282,7 +290,15 @@
             "title": "",
             "note": "no confident source needed; soften the wording"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[0]: 'English Bibles cannot show any of this' -> 'Most English Bibles do not show any of this' (Douay-Rheims prints the letter names). No source needed or added.",
+              "by": "opus",
+              "at": "2026-12-15T18:07:11.381Z"
+            }
+          }
         },
         {
           "where": "body[1]",
@@ -310,7 +326,27 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": "je-lamentations"
+          "suggestedSourceExistingId": "je-lamentations",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[1] and claims[1].positions[1]: the 'early editor of Jerome' (really the 1893 NPNF translator's footnote) is gone. Now 'some scholars' see alphabet poems as aids to teaching and memory, citing wikipedia-acrostic, which names O. Palmer Robertson on the alphabet psalms. jerome-preface-samuel-kings swapped out of the claim's sources.",
+              "by": "opus",
+              "at": "2026-12-15T18:07:11.926Z"
+            },
+            "3": {
+              "action": "fixed",
+              "note": "body[1] and claims[1].positions[1]: the 'early editor of Jerome' (really the 1893 NPNF translator's footnote) is gone. Now 'some scholars' see alphabet poems as aids to teaching and memory, citing wikipedia-acrostic, which names O. Palmer Robertson on the alphabet psalms. jerome-preface-samuel-kings swapped out of the claim's sources.",
+              "by": "opus",
+              "at": "2026-12-15T18:07:11.927Z"
+            },
+            "5": {
+              "action": "fixed",
+              "note": "body[1] and claims[1].positions[1]: the 'early editor of Jerome' (really the 1893 NPNF translator's footnote) is gone. Now 'some scholars' see alphabet poems as aids to teaching and memory, citing wikipedia-acrostic, which names O. Palmer Robertson on the alphabet psalms. jerome-preface-samuel-kings swapped out of the claim's sources.",
+              "by": "opus",
+              "at": "2026-12-15T18:07:11.927Z"
+            }
+          }
         },
         {
           "where": "body[1]",
