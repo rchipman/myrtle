@@ -436,7 +436,13 @@
               "action": "fixed",
               "note": "Claim and both positions now cite goswell-fate-of-zerubbabel-2010 beside Wikipedia (Goswell p. 81 gives the general royal reading and Rose's and his own no-kingship reading); the Governor position now names Rose and Goswell. Deeper[0] unchanged; Goswell supports it.",
               "by": "opus",
-              "at": "2026-12-15T21:37:21.918Z"
+              "at": "2026-12-15T21:37:21.918Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Goswell p. 81 covers both the generally-royal reading and the Rose/Goswell no-royal-identity reading, and Wikipedia Zerubbabel covers both sides; 'Many read...' and 'Others, such as Wolter Rose and Greg Goswell' match the sources.",
+                "at": "2026-12-15T21:47:21.107Z"
+              }
             }
           }
         },
@@ -556,7 +562,13 @@
               "action": "fixed",
               "note": "Added cambridge-bible-matthew-27 ('probably due to the citation being made from memory') and ellicott-matthew-27 (prefers Matthew recalling Jeremiah's potter chapters, Jer 18 and 19, and blending them with Zechariah). Jer 32 is replaced by Jer 18 and 19, 'Many scholars' by 'Some', and each position names its commentary.",
               "by": "opus",
-              "at": "2026-12-15T21:37:22.435Z"
+              "at": "2026-12-15T21:37:22.435Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Cambridge Bible on Matt 27:9 says the discrepancy is 'probably due to the citation being made from memory' and the Jeremiah ascription 'may be assigned to the same cause' (slightly more tentative than 'thinks ... named the wrong prophet', also offers a Lightfoot alternative); Ellicott calls the potter-chapters (Jer 18, 19) hypothesis 'the most natural' and does not mention Jer 32, matching the text.",
+                "at": "2026-12-15T21:47:21.722Z"
+              }
             }
           }
         },
@@ -604,7 +616,13 @@
               "action": "stale",
               "note": "claims[7] already says 'later than chapters 1 to 8, with proposals running from the late Persian period to the early Greek one', which is the range the finding asked for; no single century is claimed.",
               "by": "opus",
-              "at": "2026-12-15T21:37:23.039Z"
+              "at": "2026-12-15T21:37:23.039Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale is right: claims[7] reads 'later than chapters 1 to 8, with proposals running from the late Persian period to the early Greek one' and deeper[1] says only a later writer; Wikipedia Book of Zechariah dates 9-14 later than 1-8 'during the late Persian or early Ptolemaic period', so no single century is claimed.",
+                "at": "2026-12-15T21:47:22.313Z"
+              }
             }
           }
         }

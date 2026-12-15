@@ -417,7 +417,13 @@
               "action": "fixed",
               "note": "Kitchen cannot be opened; Gestermann PDF and ResearchGate blocked. Added cojs-ashurbanipal-thebes (COJS: Ashurbanipal's boast of silver, gold and two great obelisks) to 'A great sack' and global-egyptian-museum-montuemhat (bust JE 31884: Montuemhat, Mayor of Thebes, 'the greatest man in Upper Egypt during the Twenty-Fifth Dynasty and at the beginning of the Twenty-Sixth') to 'Little damage'. The no-damage dig point is now 'some scholars say' on Wikipedia in deeper[0] and the position.",
               "by": "opus",
-              "at": "2026-12-15T21:34:37.714Z"
+              "at": "2026-12-15T21:34:37.714Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wikipedia Sack of Thebes does say the archaeological evidence 'shows no signs of destruction, plunder or major changes' and cites Eigner/Budka, so the hedged 'some scholars say/digs show no clear signs' is accurate; COJS backs the Assyrian boast (silver, gold, obelisks, deportation) and the Global Egyptian Museum page says Montuemhat 'was the greatest man in Upper Egypt during the Twenty-Fifth Dynasty and at the beginning of the Twenty-Sixth'. Dig point is still Wikipedia-only but honestly softened.",
+                "at": "2026-12-15T21:47:18.099Z"
+              }
             }
           }
         },
@@ -442,7 +448,13 @@
               "action": "fixed",
               "note": "Added obrien-nahum-2009 (Julia M. O'Brien, Nahum, Sheffield Phoenix 2009, free PDF on sbl-site.org: feminist responses treat Nahum 3 'as a variation on the theme of violence against women that runs throughout the prophetic corpus' and draw 'the important connection between biblical metaphor and real-life violence against women'). Position reworded to 'Feminist scholars point out...'.",
               "by": "opus",
-              "at": "2026-12-15T21:34:38.253Z"
+              "at": "2026-12-15T21:34:38.253Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Extracted O'Brien's SBL PDF with pdftotext: feminist responses treat Nahum 3 as 'a variation on the theme of violence against women that runs throughout the prophetic corpus' and draw 'the important connection between biblical metaphor and real-life violence against women'; the 'Feminist scholars point out...' wording matches.",
+                "at": "2026-12-15T21:47:18.690Z"
+              }
             }
           }
         },
