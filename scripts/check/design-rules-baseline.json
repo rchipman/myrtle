@@ -197,10 +197,6 @@
       "count": 1,
       "why": "map art drawn in SVG or on the map canvas, from before the rule; move it to the --space scale"
     },
-    "src/components/bible/echo-badges.tsx | raw-font-size": {
-      "count": 1,
-      "why": "from before the rule; move it to a type-* step"
-    },
     "src/components/bible/mini-context.tsx | title-tooltip": {
       "count": 1,
       "why": "from before the rule; swap title for data-tip"

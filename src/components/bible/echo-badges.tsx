@@ -4,16 +4,14 @@ import {
   type EchoStrength,
   type LinkTags,
 } from "@/lib/content/echo-notes";
-
-const PILL =
-  "inline-flex items-center rounded-full border px-1.5 py-px font-sans text-[10px] font-semibold tracking-[0.08em] uppercase";
+import { BADGE } from "@/lib/ui";
 
 /** What kind of link this is, beside its reference. */
 export function StrengthBadge({ strength }: { strength?: EchoStrength }) {
   if (!strength) return null;
   return (
     <span
-      className={`${PILL} ${
+      className={`${BADGE} ${
         isLoose(strength)
           ? "border-dashed border-rule text-ink-muted"
           : "border-gilt/70 text-ink"
@@ -44,7 +42,7 @@ function Tag({
   tip: (typeof TAG_TIP)[keyof typeof TAG_TIP];
 }) {
   return (
-    <span data-tip={tip} className={`${PILL} border-gilt bg-gilt/15 text-ink`}>
+    <span data-tip={tip} className={`${BADGE} border-gilt bg-gilt/15 text-ink`}>
       {label}
     </span>
   );

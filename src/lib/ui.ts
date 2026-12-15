@@ -31,6 +31,14 @@ export const SHEET =
 export const SHEET_SIDE =
   "sm:inset-y-0 sm:right-0 sm:left-auto sm:h-dvh sm:max-h-none sm:w-[30rem] sm:rounded-none sm:rounded-l-2xl";
 
+/**
+ * A small pill beside a title or a reference: Draft, an echo's strength and
+ * tags. Sentence case, never tracked capitals on a reader page (design
+ * review, Rob 2026-12-15); the passport's small capitals are its own look.
+ */
+export const BADGE =
+  "inline-flex items-center rounded-full border px-2 py-0.5 align-middle font-ui text-xs leading-none font-normal tracking-normal normal-case not-italic";
+
 /** Card: a raised panel with space-5 padding. */
 export const CARD = `${PANEL_RAISED} p-(--space-5)`;
 

@@ -1,4 +1,5 @@
 import { cn } from "@/lib/cn";
+import { BADGE } from "@/lib/ui";
 
 /**
  * The one mark for work that ships as a draft (a page, a sound, a reading):
@@ -7,12 +8,7 @@ import { cn } from "@/lib/cn";
  */
 export function DraftBadge({ className }: { className?: string }) {
   return (
-    <span
-      className={cn(
-        "inline-block rounded-full border border-rule px-2 py-0.5 align-middle font-ui text-xs leading-none font-normal tracking-normal text-ink-muted normal-case not-italic",
-        className,
-      )}
-    >
+    <span className={cn(BADGE, "border-rule text-ink-muted", className)}>
       Draft
     </span>
   );
