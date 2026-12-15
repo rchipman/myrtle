@@ -60,22 +60,26 @@
     {
       "text": "Phoebe may have carried the letter to Rome. The text itself does not say so.",
       "certainty": "speculative",
-      "sources": ["bas-who-was-phoebe", "wikipedia-phoebe"]
+      "sources": [
+        "ellicott-romans-16",
+        "bas-who-was-phoebe",
+        "wikipedia-phoebe"
+      ]
     },
     {
       "text": "Whether Romans 16 was written to Rome or to Ephesus is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-epistle-to-the-romans"],
+      "sources": ["meyer-romans-16", "wikipedia-epistle-to-the-romans"],
       "positions": [
         {
           "label": "Written to Rome",
-          "text": "The 16-chapter form is likely the earliest, and chapter 16 belongs with the rest of the letter, which Harry Gamble argues.",
-          "sources": ["wikipedia-epistle-to-the-romans"]
+          "text": "The 16-chapter form is likely the earliest, and chapter 16 belongs with the rest of the letter, which Harry Gamble argues. Older commentators such as Heinrich Meyer also rejected the Ephesus theory.",
+          "sources": ["wikipedia-epistle-to-the-romans", "meyer-romans-16"]
         },
         {
           "label": "A separate note, perhaps to Ephesus",
-          "text": "Some scholars think chapter 16 was a separate letter, because the peace benediction at 15:33 sounds like a closing and Paul greets many people he seems to know.",
-          "sources": ["wikipedia-epistle-to-the-romans"]
+          "text": "Some scholars think chapter 16 was a separate letter, because the peace benediction at 15:33 sounds like a closing and Paul greets many people he seems to know. Heinrich Ewald, for one, took 16:3-20 as part of a letter to the Ephesians.",
+          "sources": ["meyer-romans-16", "wikipedia-epistle-to-the-romans"]
         }
       ]
     },

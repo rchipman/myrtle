@@ -42,12 +42,13 @@
     {
       "text": "Who the “super-apostles” were is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-2-corinthians-11"],
+      "sources": ["meyer-2-corinthians-11", "wikipedia-2-corinthians-11"],
       "positions": [
         {
           "label": "The Jerusalem apostles",
           "text": "Chrysostom, Theodoret, Bengel and Baur took them to be the leading apostles, Peter, James and John.",
           "sources": [
+            "meyer-2-corinthians-11",
             "wikipedia-2-corinthians-11",
             "wikipedia-ferdinand-christian-baur"
           ]
@@ -55,24 +56,40 @@
         {
           "label": "Rival Jewish Christian teachers",
           "text": "Beza, Meyer and many others took them to be the same as the “false apostles,” teachers who opposed Paul's gospel for Gentiles.",
-          "sources": ["wikipedia-2-corinthians-11", "wikipedia-judaizers"]
+          "sources": [
+            "meyer-2-corinthians-11",
+            "wikipedia-2-corinthians-11",
+            "wikipedia-judaizers"
+          ]
         }
       ]
     },
     {
       "text": "Whether chapters 10-13 were first a separate letter is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-second-epistle-to-the-corinthians"],
+      "sources": [
+        "welborn-2-cor-10-13-letter-of-tears",
+        "berkhof-nt-intro-2-corinthians",
+        "meyer-2-corinthians-10",
+        "wikipedia-second-epistle-to-the-corinthians"
+      ],
       "positions": [
         {
           "label": "Part of the tearful letter",
-          "text": "The sudden harsh tone suggests these chapters belong to the “letter of tears” and were later joined to chapters 1-9.",
-          "sources": ["wikipedia-second-epistle-to-the-corinthians"]
+          "text": "The sudden harsh tone suggests these chapters belong to the “letter of tears” and were later joined to chapters 1-9. Adolf Hausrath and James Kennedy argued this.",
+          "sources": [
+            "welborn-2-cor-10-13-letter-of-tears",
+            "berkhof-nt-intro-2-corinthians",
+            "wikipedia-second-epistle-to-the-corinthians"
+          ]
         },
         {
           "label": "A later letter",
-          "text": "The tearful letter is lost, and chapters 10-13 come from a later letter sent after new trouble.",
-          "sources": ["wikipedia-second-epistle-to-the-corinthians"]
+          "text": "The tearful letter is lost, and chapters 10-13 come from a later letter sent after new trouble. Hans Windisch proposed this, and scholars such as Barrett, Bruce and Furnish followed.",
+          "sources": [
+            "welborn-2-cor-10-13-letter-of-tears",
+            "wikipedia-second-epistle-to-the-corinthians"
+          ]
         }
       ]
     }
