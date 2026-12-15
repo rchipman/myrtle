@@ -36,7 +36,7 @@ These are choices the spec leaves open. Each entry gives the decision, the alter
 - **Shared layout classes live in `src/lib/ui.ts`** (`CONTAINER`, `CARD`, `CARD_LINK`), and buttons in `components/myrtle/button.tsx`, so the container, card and button rules are written once.
 - **Finding: Parchment `rule-strong` (`#C4B497`) is 1.73:1 on page, not the 3:1 the token's note claims.** Outline buttons still pass because their ink label carries the contrast. Before M2 adds form inputs, either darken `rule-strong` in tokens.json or give inputs an ink border. Flagged for Rob.
 - **Imagery on Ink keeps the transparent brushed fade** rather than a "parchment card", which the README suggests. The fade already reads well on Ink, and a card would bring back a box around the painting.
-- **Exceptions Rob asked for:** My Journey in the main nav is a filled ink pill (the README allows one primary per view; the nav CTA is the agreed second), and the home page has a fading map background (the Don'ts list says no gradients).
+- **Exceptions Rob asked for:** My Journey in the main nav was a filled ink pill (superseded 2026-12-15: the journey badge is a light, theme-following pill, Rob: "the light pill is calmer"), and the home page has a fading map background (the Don'ts list says no gradients).
 - **The home intro uses a plain drop cap**, not an illuminated one, to keep gilt to the story ribbon marker and the logo flower.
 - **Left-border accents are removed** from Quote Block and Claim Line (hairlines above and below instead), per the Don'ts list.
 - ~~The map band behind the top of the site is a placeholder.~~ Superseded 2026-12-05: the map band is removed; a hand-drawn map is for the Atlas, not background decoration.
