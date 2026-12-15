@@ -351,7 +351,15 @@
             "publisher": "Westminster John Knox",
             "year": 1993
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] now gives the harmonising reading as what some readers think, and adds in one clause that others think the Chronicler recast Abijah, instead of stating the harmony as fact.",
+              "by": "opus",
+              "at": "2026-12-15T17:58:52.058Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",

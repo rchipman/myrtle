@@ -454,7 +454,15 @@
             "publisher": "Wilfrid Laurier University Press",
             "year": 1993
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[0] now says 'Part of the meat' instead of 'Much of the meat', since how much market meat came from sacrifices is debated.",
+              "by": "opus",
+              "at": "2026-12-15T17:56:56.364Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

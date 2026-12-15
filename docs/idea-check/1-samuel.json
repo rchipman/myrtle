@@ -708,7 +708,15 @@
             "publisher": "Israel Exploration Society",
             "year": 2006
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[1] and claims[7] keep the Egyptian base as what excavation shows, and now give Philistine control in Saul's day as what 1 Sam 31:10 says, not as an archaeological finding.",
+              "by": "opus",
+              "at": "2026-12-15T17:57:20.597Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -777,7 +785,21 @@
             "publisher": "Doubleday",
             "year": 1980
           },
-          "suggestedSourceExistingId": "wikipedia-samuel"
+          "suggestedSourceExistingId": "wikipedia-samuel",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[6] is now debated with two positions (one story told twice; two events), matching deeper[2], instead of speculative with one side. The two-events position cites Keil and Delitzsch on 1 Sam 26 (opened: 'not the same as the similar one mentioned in 1 Samuel 23 and 24'), added as keil-delitzsch-1-samuel-26.",
+              "by": "opus",
+              "at": "2026-12-15T18:00:03.732Z"
+            },
+            "3": {
+              "action": "fixed",
+              "note": "claims[6] is now debated with two positions (one story told twice; two events), matching deeper[2], instead of speculative with one side. The two-events position cites Keil and Delitzsch on 1 Sam 26 (opened: 'not the same as the similar one mentioned in 1 Samuel 23 and 24'), added as keil-delitzsch-1-samuel-26.",
+              "by": "opus",
+              "at": "2026-12-15T18:00:03.733Z"
+            }
+          }
         }
       ],
       "sourcesCited": [

@@ -925,7 +925,15 @@
             "publisher": "Funk and Wagnalls",
             "year": 1906
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[3] now says Abraham was sent to the land of Moriah (Gen 22:2) and that Jewish tradition holds it is the same place as the temple's Mount Moriah, instead of stating it as fact.",
+              "by": "opus",
+              "at": "2026-12-15T17:56:37.978Z"
+            }
+          }
         },
         {
           "where": "body[3]",
