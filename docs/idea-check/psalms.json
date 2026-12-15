@@ -277,7 +277,15 @@
             "publisher": "Deutsche Bibelgesellschaft",
             "year": 1977
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[0]: in the Hebrew the heading is its own verse, so Hebrew numbers often run one ahead; the BSB prints it at the start of verse 1 (checked Ps 3:1). Unsourced still, so passes 2 and 5 stay open.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:15.143Z"
+            }
+          }
         },
         {
           "where": "body[0]",
@@ -327,7 +335,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "Bava Batra 14b says David wrote the Psalms 'by the hand of ten elders' and lists ten besides David (the deeper paragraph's list is right); claims[1] 'David and nine other elders' is wrong: make it 'David with ten elders'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "claims[1]: 'David and nine other elders' -> 'David wrote the Psalms by means of ten elders' (Bava Batra 14b on Sefaria).",
+              "by": "opus",
+              "at": "2026-12-15T18:08:15.791Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -996,7 +1012,15 @@
           "where": "body[1]",
           "text": "Abraham, Joseph, the plagues, the sea",
           "issue": "Ps 105 goes from the plagues (105:26-36) to the exodus, cloud, quail, manna and water from the rock (105:37-41); it never mentions the sea crossing. The Red Sea is in Ps 106:7-11.",
-          "suggestedFix": "'Psalm 105 tells the story as God's faithfulness: Abraham, Joseph, the plagues, the wilderness.'"
+          "suggestedFix": "'Psalm 105 tells the story as God's faithfulness: Abraham, Joseph, the plagues, the wilderness.'",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[1]: 'the plagues, the sea' -> 'the plagues, the wilderness'; Ps 105 has no sea crossing (that is Ps 106:7-11).",
+              "by": "opus",
+              "at": "2026-12-15T18:08:16.341Z"
+            }
+          }
         }
       ],
       "outside": [

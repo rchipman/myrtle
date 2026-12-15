@@ -186,7 +186,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "Misleading as worded: pe'ah ('edge') and leket ('gleanings') are the Hebrew words of Lev 19:9 itself; later Jewish law (Mishnah Pe'ah) made them technical terms. Suggest: 'The Hebrew of Leviticus calls these pe'ah and leket, and later Jewish law worked them out in detail.'",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0]: pe'ah and leket are now the Hebrew words of Leviticus itself, which later Jewish law treated as the poor's due.",
+              "by": "opus",
+              "at": "2026-12-15T18:10:00.429Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -529,7 +537,15 @@
             "title": "",
             "note": "no confident source; check a Hebrew lexicon or Bible pronunciation guide"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[0]: 'say GO-ale' -> 'say go-AYL', stress on the second syllable. Unsourced still, so pass 5 stays open.",
+              "by": "opus",
+              "at": "2026-12-15T18:10:02.226Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

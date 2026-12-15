@@ -562,7 +562,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "Makkot 24a (and Sukkah 49b) speak of taking out the dead for burial and bringing a bride to the canopy, not specifically the poor, so drop 'the poor' and 'a poor bride' as claims[4] already does.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[2]: dropped 'the poor' and 'a poor bride'; now burying the dead and bringing a bride to her wedding, as Makkot 24a and claims[4] have it.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:07.282Z"
+            }
+          }
         },
         {
           "where": "body[3]",
@@ -595,7 +603,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "Right in Hebrew numbering, but in the app's English (BSB) numbering the haftarah starts at Mic 5:7, so write 'Micah 5:7-6:8 (5:6-6:8 in Hebrew Bibles)'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[7]: Micah 5:7 to 6:8 in the BSB's numbering, with 5:6 to 6:8 in Hebrew Bibles given alongside.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:08.886Z"
+            }
+          }
         }
       ],
       "sourcesCited": [

@@ -212,7 +212,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Balch is right, but the cited Wikipedia page names T. R. (Timothy) Gombis, who only reports that apologetic view and argues the Ephesians code subverts social structures; drop Gombis from position[2].",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "claims[3].positions[2]: Gombis dropped; the cited Household code page gives the apologetic reading through Balch, while Gombis argues the code subverts social order.",
+              "by": "opus",
+              "at": "2026-12-15T18:10:04.018Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -468,7 +476,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "The cited Saint Titus page says the skull was removed to Venice during the Ottoman period (the Venetians took it when Candia fell in 1669), not in the Middle Ages.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[2]: skull 'taken to Venice in the Ottoman period', as wikipedia-saint-titus says (Ottoman Crete 1667-1898), not the Middle Ages.",
+              "by": "opus",
+              "at": "2026-12-15T18:10:04.942Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-nicopolis", "wikipedia-saint-titus"]

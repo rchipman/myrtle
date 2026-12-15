@@ -269,7 +269,15 @@
           "suggestedSource": {
             "existing": "wikipedia-ketef-hinnom"
           },
-          "suggestedSourceExistingId": "wikipedia-ketef-hinnom"
+          "suggestedSourceExistingId": "wikipedia-ketef-hinnom",
+          "resolved": {
+            "1": {
+              "action": "stale",
+              "note": "deeper[2] no longer mentions rifles or the Ottoman period; it says only that a ceiling collapse kept one chamber safe.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:10.142Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-ketef-hinnom", "wikipedia-priestly-blessing"]
@@ -336,7 +344,15 @@
           "suggestedSource": {
             "existing": "wikipedia-cities-of-refuge"
           },
-          "suggestedSourceExistingId": "wikipedia-cities-of-refuge"
+          "suggestedSourceExistingId": "wikipedia-cities-of-refuge",
+          "resolved": {
+            "1": {
+              "action": "stale",
+              "note": "deeper[1] already says the Septuagint of Joshua 20 leaves out the high priest's death, though Numbers 35 names it.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:11.304Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-cities-of-refuge"]

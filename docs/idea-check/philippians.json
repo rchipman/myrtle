@@ -116,7 +116,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "The letter is Greek: Phil 1:13 has praitorion, a Greek loanword from Latin praetorium. Write 'translates praitorion, a Greek form of the Latin word praetorium'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0]: 'translates the Latin word praetorium' -> 'translates praitorion, a Greek form of the Latin word praetorium'.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:13.292Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -286,7 +294,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "Pouring wine on the burning sacrifice fits Greek practice, but Israel's drink offerings accompanied the sacrifice and were poured at the base of the altar (Sir 50:15; Josephus, Ant. 3.234); write 'At Greek altars wine was poured over a sacrifice, and in Israel drink offerings went with sacrifices.'",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[2]: 'At Greek and Jewish altars, wine was poured over a sacrifice' -> 'At Greek altars wine was poured over a sacrifice, and in Israel drink offerings went with the sacrifices'; last line now 'a drink offering added to their offering to God'.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:13.941Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -512,7 +528,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "The co-author is Alistair Stewart (as the cited Wikipedia page gives it), not Alexander; the view itself is reported correctly.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "claims[2].positions[1]: 'Alexander Stewart' -> 'Alistair Stewart', as wikipedia-euodia-and-syntyche gives it.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:14.551Z"
+            }
+          }
         },
         {
           "where": "body[1]",

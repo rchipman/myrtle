@@ -306,7 +306,15 @@
           "where": "body[2]",
           "text": "Exiles come home from as far as Zarephath on the coast and Sepharad",
           "issue": "Obad 1:20: Israel's exiles 'will possess the land of the Canaanites as far as Zarephath'; Zarephath is the northern limit of the land taken, not a place exiles return from. Only Sepharad is named as where exiles are.",
-          "suggestedFix": "Exiles take the coast as far north as Zarephath, and exiles from Jerusalem who are in Sepharad, a far place no one is sure of, take the towns of the Negev."
+          "suggestedFix": "Exiles take the coast as far north as Zarephath, and exiles from Jerusalem who are in Sepharad, a far place no one is sure of, take the towns of the Negev.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[2]: Zarephath is now the northern limit of the coast the exiles take, and the exiles in Sepharad take the towns of the Negev (Obad 1:20).",
+              "by": "opus",
+              "at": "2026-12-15T18:08:12.402Z"
+            }
+          }
         },
         {
           "kind": "small",
