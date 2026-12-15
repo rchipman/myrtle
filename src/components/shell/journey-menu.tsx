@@ -13,7 +13,7 @@ import {
   ChevronRight,
   Footprints,
   Headphones,
-  Image as ImageIcon,
+  Settings2,
   ScrollText,
   History,
 } from "lucide-react";
@@ -26,11 +26,14 @@ import { useLastChapter } from "@/lib/last-chapter";
 import { listenTo } from "@/lib/mini-reader";
 import { useProgress, type useJourney } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
-import { setMode } from "@/lib/progress/store";
-import { READER_MODES } from "@/lib/progress/model";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
 import { Segmented } from "@/components/myrtle/segmented";
+import { TextSizeStepper } from "@/components/myrtle/reading-settings";
+import { useTranslation } from "@/components/myrtle/translation-switch";
+import { applyTranslation, type BibleTranslation } from "@/lib/translation";
+import { updateSettings } from "@/lib/reading-settings";
+import { useReadingSettings } from "@/lib/use-reading-settings";
 
 type Journey = ReturnType<typeof useJourney>;
 
@@ -40,14 +43,13 @@ const ROW =
 export function JourneyMenuPanel({
   journey: j,
   onNavigate,
-  onReadingSettings,
-  onArtSettings,
+  onSettings,
 }: {
   journey: Journey;
   /** Closes the menu when a link inside is followed. */
   onNavigate: () => void;
-  onReadingSettings: () => void;
-  onArtSettings: () => void;
+  /** Opens the one Settings sheet (reading, art, mode). */
+  onSettings: () => void;
 }) {
   const lv = j ? levelStanding(j.xp.total) : null;
   const portrait = usePortrait(lv?.level ?? 1);
@@ -114,22 +116,16 @@ export function JourneyMenuPanel({
         <Setting label="Theme">
           <ThemeToggle />
         </Setting>
-        <Setting label="Mode">
-          <ModeToggle />
+        <Setting label="Text size">
+          <TextSize />
+        </Setting>
+        <Setting label="Bible text">
+          <TranslationToggle />
         </Setting>
         <Drill
-          label="Reading settings"
-          icon={
-            <span className="font-serif text-lg leading-none">
-              A<span className="text-xs">a</span>
-            </span>
-          }
-          onClick={onReadingSettings}
-        />
-        <Drill
-          label="Art settings"
-          icon={<ImageIcon className="size-4.5" strokeWidth={1.75} />}
-          onClick={onArtSettings}
+          label="Settings"
+          icon={<Settings2 className="size-4.5" strokeWidth={1.75} />}
+          onClick={onSettings}
         />
       </div>
     </div>
@@ -277,25 +273,30 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
   );
 }
 
-/** BSB or KJV for every Bible text that has both (src/lib/translation.ts). */
-/** Explorer (questions optional) or Scholar (questions pass a chapter). */
-
-function ModeToggle() {
-  const progress = useProgress();
-  const mode = progress ? readerMode(progress) : "explorer";
+/** The reading text size, the same stepper as the Settings sheet's. */
+function TextSize() {
+  const { size } = useReadingSettings();
   return (
-    <Segmented
-      label="Mode"
-      value={mode}
-      onChange={setMode}
-      options={READER_MODES.map((m) => ({
-        value: m,
-        label: m === "explorer" ? "Explorer" : "Scholar",
-        title:
-          m === "explorer"
-            ? "Explorer: read and listen freely; questions are optional"
-            : "Scholar: answer a chapter's questions to pass it",
-      }))}
+    <TextSizeStepper
+      size={size}
+      onChange={(n) => updateSettings({ size: n })}
+      label="Text size"
+    />
+  );
+}
+
+/** BSB or KJV for every Bible text that has both (src/lib/translation.ts). */
+function TranslationToggle() {
+  const bible = useTranslation();
+  return (
+    <Segmented<BibleTranslation>
+      label="Bible text"
+      value={bible}
+      onChange={applyTranslation}
+      options={[
+        { value: "BSB", label: "BSB", title: "Berean Standard Bible" },
+        { value: "KJV", label: "KJV", title: "King James Version, 1611" },
+      ]}
     />
   );
 }

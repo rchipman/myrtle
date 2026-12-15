@@ -157,6 +157,25 @@ function SizeControl({
   onChange: (n: ReadingSettings["size"]) => void;
 }) {
   const id = useId();
+  return (
+    <Row id={id} label="Text size">
+      <TextSizeStepper size={size} onChange={onChange} labelledBy={`${id}-l`} />
+    </Row>
+  );
+}
+
+/** Smaller and larger, with a dot for each size: the sheet's row and the My Journey menu's. */
+export function TextSizeStepper({
+  size,
+  onChange,
+  labelledBy,
+  label,
+}: {
+  size: ReadingSettings["size"];
+  onChange: (n: ReadingSettings["size"]) => void;
+  labelledBy?: string;
+  label?: string;
+}) {
   const min = SIZES[0];
   const max = SIZES[SIZES.length - 1];
   const step = (d: number) =>
@@ -164,50 +183,49 @@ function SizeControl({
   const btn =
     "inline-flex size-8 shrink-0 items-center justify-center rounded-full text-ink-muted hover:bg-surface-sunken hover:text-ink disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent focus-visible:outline-2 focus-visible:outline-focus";
   return (
-    <Row id={id} label="Text size">
-      <div
-        role="group"
-        aria-labelledby={`${id}-l`}
-        className="inline-flex shrink-0 items-center gap-1.5 rounded-pill border border-rule bg-surface-raised p-0.5"
+    <div
+      role="group"
+      aria-labelledby={labelledBy}
+      aria-label={label}
+      className="inline-flex shrink-0 items-center gap-1.5 rounded-pill border border-rule bg-surface-raised p-0.5"
+    >
+      <button
+        type="button"
+        className={btn}
+        disabled={size <= min}
+        onClick={() => step(-1)}
+        aria-label="Smaller text"
       >
-        <button
-          type="button"
-          className={btn}
-          disabled={size <= min}
-          onClick={() => step(-1)}
-          aria-label="Smaller text"
-        >
-          <Minus aria-hidden className="size-4" />
-        </button>
-        <span aria-hidden className="flex items-center gap-1.5">
-          {SIZES.map((n) => (
-            <span
-              key={n}
-              className={cn(
-                "rounded-full",
-                n === size
-                  ? "size-2.5 bg-ink"
-                  : n < size
-                    ? "size-1.5 bg-ink-muted"
-                    : "size-1.5 bg-rule-strong",
-              )}
-            />
-          ))}
-        </span>
-        <span aria-live="polite" className="sr-only">
-          {size} of {max}
-        </span>
-        <button
-          type="button"
-          className={btn}
-          disabled={size >= max}
-          onClick={() => step(1)}
-          aria-label="Larger text"
-        >
-          <Plus aria-hidden className="size-4" />
-        </button>
-      </div>
-    </Row>
+        <Minus aria-hidden className="size-4" />
+      </button>
+      <span aria-hidden className="flex items-center gap-1.5">
+        {SIZES.map((n) => (
+          <span
+            key={n}
+            className={cn(
+              "rounded-full",
+              n === size
+                ? "size-2.5 bg-ink"
+                : n < size
+                  ? "size-1.5 bg-ink-muted"
+                  : "size-1.5 bg-rule-strong",
+            )}
+          />
+        ))}
+      </span>
+      <span aria-live="polite" className="sr-only">
+        {size} of {max}
+      </span>
+      <button
+        type="button"
+        className={btn}
+        disabled={size >= max}
+        onClick={() => step(1)}
+        aria-label="Larger text"
+      >
+        <Plus aria-hidden className="size-4" />
+      </button>
+    </div>
   );
 }
 
@@ -379,7 +397,7 @@ export function ReadingSettingsControls() {
   );
 }
 
-function resetAll() {
+export function resetAll() {
   resetSettings();
   applyPreference("system");
   applyTranslation("BSB");
@@ -388,7 +406,7 @@ function resetAll() {
 }
 
 /** Live sample in the current settings, so changes are visible even when the sheet covers the page. */
-function Preview() {
+export function Preview() {
   return (
     <ReadingSurface className="max-h-[5.5rem] overflow-hidden rounded-xl border border-rule bg-surface px-3 py-2">
       <p aria-hidden className="prose-myrtle">

@@ -13,11 +13,8 @@ import { usePathname } from "next/navigation";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { levelStanding } from "@/lib/progress/levels";
 import { usePortrait } from "@/lib/progress/use-portrait";
-import {
-  ReadingSettingsSheet,
-  showReadingSheet,
-} from "@/components/myrtle/reading-settings";
-import { ArtSettingsSheet } from "@/components/myrtle/art-settings";
+import { showReadingSheet } from "@/components/myrtle/reading-settings";
+import { AllSettingsSheet } from "@/components/myrtle/all-settings";
 import { JourneyMenuPanel } from "./journey-menu";
 import {
   useJourney,
@@ -33,8 +30,8 @@ import { PANEL_FLOATING } from "@/lib/ui";
  * My Journey on every top bar: the reader's station medallion, traveler title
  * and level, with XP to the next level as a ring (Rob, 2026-12-06). It opens
  * a menu (JourneyMenuPanel) with the way into My Journey, links back to what
- * you were doing, and the theme, BSB/KJV and reading settings, which used to
- * be buttons of their own. Until progress has loaded from the browser it
+ * you were doing, the theme, text size and BSB/KJV, and one Settings sheet
+ * for the rest (Rob, 2026-12-15). Until progress has loaded from the browser it
  * shows the plain "My Journey" label at the same height.
  */
 export function JourneyBadge({
@@ -55,7 +52,6 @@ export function JourneyBadge({
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
   const sheetRef = useRef<HTMLDialogElement>(null);
-  const artRef = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const here = path === JOURNEY.href || path.startsWith(`${JOURNEY.href}/`);
   // the levels and the chosen portrait (Rob, 2026-12-12), as on the hub
@@ -183,12 +179,10 @@ export function JourneyBadge({
         <JourneyMenuPanel
           journey={j}
           onNavigate={() => menuRef.current?.hidePopover()}
-          onReadingSettings={() => drill(sheetRef.current)}
-          onArtSettings={() => drill(artRef.current)}
+          onSettings={() => drill(sheetRef.current)}
         />
       </div>
-      <ReadingSettingsSheet ref={sheetRef} onBack={backToMenu} />
-      <ArtSettingsSheet ref={artRef} onBack={backToMenu} />
+      <AllSettingsSheet ref={sheetRef} onBack={backToMenu} />
     </>
   );
 }
