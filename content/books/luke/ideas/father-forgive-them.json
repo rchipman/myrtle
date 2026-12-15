@@ -13,7 +13,7 @@
   "verses": ["Luke 23:33-34", "Luke 23:39-43", "Luke 23:44-49"],
   "deeper": [
     "Christians count seven sayings of Jesus on the cross, gathered from the four Gospels. Three are found only in Luke: the prayer for forgiveness, the promise to the criminal, and the last words, which come from Psalm 31:5. Since the 1500s the seven sayings have often been the theme of Good Friday sermons.",
-    "Some early manuscripts of Luke do not have the prayer “Father, forgive them.” Why is debated. Bart Ehrman, for one, argues that some scribes left it out on purpose.",
+    "Some early manuscripts of Luke do not have the prayer “Father, forgive them.” Why is debated. Many editors think scribes added it, perhaps prompted by Stephen's like prayer in Acts 7:60. Others, such as Bart Ehrman, think some scribes may have left it out on purpose, out of bias against Jews.",
     "In Mark and Matthew both men crucified with Jesus mock him. Only Luke tells of one who asks to be remembered. Later tradition named him Dismas. A prayer said before Communion in Orthodox churches ends with his words: remember me, O Lord, in your kingdom."
   ],
   "quotes": [
@@ -66,19 +66,25 @@
       "sources": ["wikipedia-sayings-of-jesus-on-the-cross"]
     },
     {
-      "text": "Some early manuscripts do not include “Father, forgive them” in Luke 23:34; Bart Ehrman argues some scribes removed it.",
+      "text": "Some early manuscripts do not include “Father, forgive them” in Luke 23:34, and why is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-sayings-of-jesus-on-the-cross"],
+      "sources": [
+        "net-note-luke-23-34",
+        "wikipedia-sayings-of-jesus-on-the-cross"
+      ],
       "positions": [
         {
-          "label": "Missing in some early copies",
-          "text": "Some early manuscripts of Luke do not include the sentence.",
-          "sources": ["wikipedia-sayings-of-jesus-on-the-cross"]
+          "label": "Added later",
+          "text": "The standard Greek editions bracket the prayer as a later addition, and some think Stephen's prayer in Acts 7:60 prompted scribes to add it to Luke.",
+          "sources": ["burk-father-forgive-them-2011", "net-note-luke-23-34"]
         },
         {
-          "label": "Removed by scribes",
-          "text": "Bart Ehrman argues that some scribes removed it in the second century.",
-          "sources": ["wikipedia-sayings-of-jesus-on-the-cross"]
+          "label": "Left out on purpose",
+          "text": "Bart Ehrman argues that some scribes may have dropped it out of bias against Jews.",
+          "sources": [
+            "burk-father-forgive-them-2011",
+            "wikipedia-sayings-of-jesus-on-the-cross"
+          ]
         }
       ]
     },

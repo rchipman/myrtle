@@ -46,17 +46,25 @@
     {
       "text": "Matthew and Luke give different family lines for Jesus.",
       "certainty": "debated",
-      "sources": ["wikipedia-genealogy-of-jesus"],
+      "sources": ["wikipedia-genealogy-of-jesus", "barnes-matthew-1"],
       "positions": [
         {
           "label": "Both Joseph's",
           "text": "Both trace Joseph's line, one by legal descent and one by natural descent, as in levirate marriage.",
-          "sources": ["wikipedia-genealogy-of-jesus"]
+          "sources": [
+            "wikipedia-genealogy-of-jesus",
+            "eusebius-church-history-1-7",
+            "barnes-matthew-1"
+          ]
         },
         {
           "label": "Luke gives Mary's",
           "text": "Luke's line is Mary's family, with Joseph named as son-in-law of Heli.",
-          "sources": ["wikipedia-genealogy-of-jesus"]
+          "sources": [
+            "wikipedia-genealogy-of-jesus",
+            "gill-luke-3",
+            "barnes-matthew-1"
+          ]
         }
       ]
     }

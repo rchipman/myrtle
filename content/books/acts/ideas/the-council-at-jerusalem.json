@@ -51,20 +51,28 @@
       "sources": [
         "wikipedia-council-of-jerusalem",
         "wikipedia-apostolic-decree",
-        "wikipedia-galatians-2"
+        "wikipedia-galatians-2",
+        "cambridge-galatians-2",
+        "ramsay-st-paul-the-traveller"
       ],
       "positions": [
         {
           "label": "The same meeting",
-          "text": "Many scholars think Galatians 2 and Acts 15 describe the same visit, told from two angles. Some note a tension: Paul says the leaders added nothing to him except to remember the poor, and he never mentions the decree.",
-          "sources": ["wikipedia-council-of-jerusalem", "wikipedia-galatians-2"]
+          "text": "Many scholars think Galatians 2 and Acts 15 describe the same visit, told from two angles: the Cambridge Bible says Luke records the council's public business and Paul his private talks with the leaders. Some note a tension: Paul says the leaders added nothing to him except to remember the poor, and he never mentions the decree.",
+          "sources": [
+            "wikipedia-council-of-jerusalem",
+            "wikipedia-galatians-2",
+            "cambridge-galatians-2"
+          ]
         },
         {
           "label": "An earlier visit",
-          "text": "Others, such as William Ramsay and F. F. Bruce, match Galatians 2 with the famine visit in Acts 11:30. On this view Paul wrote Galatians before the council took place, which explains why he does not cite its ruling.",
+          "text": "Others, such as William Ramsay, and Calvin before him, match Galatians 2 with the famine visit in Acts 11:30. On this view Paul wrote Galatians before the council took place, which explains why he does not cite its ruling.",
           "sources": [
             "wikipedia-galatians-2",
-            "wikipedia-epistle-to-the-galatians"
+            "wikipedia-epistle-to-the-galatians",
+            "ramsay-st-paul-the-traveller",
+            "cambridge-galatians-2"
           ]
         },
         {
@@ -83,18 +91,19 @@
       "sources": [
         "wikipedia-western-text-type",
         "wikipedia-codex-bezae",
-        "wikipedia-apostolic-decree"
+        "wikipedia-apostolic-decree",
+        "catholic-encyclopedia-acts"
       ],
       "positions": [
         {
           "label": "The shorter text",
-          "text": "Most textual scholars follow the shorter text found in the oldest papyri and in Sinaiticus and Vaticanus. They see the Western additions, about 8 percent more, as later explanations by copyists.",
+          "text": "Most textual scholars follow the shorter text found in the oldest papyri and in Sinaiticus and Vaticanus. They see the Western additions as later explanations by copyists.",
           "sources": ["wikipedia-western-text-type", "wikipedia-codex-bezae"]
         },
         {
           "label": "Two editions",
-          "text": "A few scholars, from Friedrich Blass in the 1890s onward, have argued that Luke himself may have produced two versions of Acts, and that some Western readings are early.",
-          "sources": ["wikipedia-western-text-type"]
+          "text": "A few scholars since the 1890s, beginning with Blass, have argued that Luke himself may have produced two versions of Acts, and that the Western text preserves one of them. Most have rejected the theory.",
+          "sources": ["catholic-encyclopedia-acts"]
         }
       ]
     }

@@ -52,17 +52,27 @@
     {
       "text": "The year of the crucifixion is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-crucifixion-of-jesus"],
+      "sources": [
+        "wikipedia-crucifixion-of-jesus",
+        "bond-dating-death-of-jesus-2013"
+      ],
       "positions": [
         {
           "label": "AD 30",
-          "text": "Some scholars, for example Rainer Riesner, favour Friday 7 April AD 30.",
-          "sources": ["wikipedia-crucifixion-of-jesus"]
+          "text": "Many modern scholars favour Friday 7 April AD 30.",
+          "sources": [
+            "bond-dating-death-of-jesus-2013",
+            "wikipedia-crucifixion-of-jesus"
+          ]
         },
         {
           "label": "AD 33",
-          "text": "Others prefer Friday 3 April AD 33.",
-          "sources": ["wikipedia-crucifixion-of-jesus"]
+          "text": "A sizeable minority prefer Friday 3 April AD 33. In 1983 Colin Humphreys and Graeme Waddington argued for this date from the Jewish calendar and a lunar eclipse.",
+          "sources": [
+            "bond-dating-death-of-jesus-2013",
+            "cambridge-penultimate-supper-2011",
+            "upi-crucifixion-date-1983"
+          ]
         }
       ]
     },

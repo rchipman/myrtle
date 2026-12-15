@@ -68,7 +68,15 @@
             "publisher": "Deutsche Bibelgesellschaft / United Bible Societies",
             "year": 1994
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added net-note-luke-23-34 (Biblia NET note on Luke 23:34: P75, Aleph1, B, D*, W, Theta and others omit 34a; calls the decision difficult; the Acts 7:60 parallel may have prompted scribes to insert it) to the claim and positions.",
+              "by": "opus",
+              "at": "2026-12-15T21:32:39.807Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -85,7 +93,15 @@
             "publisher": "HarperSanFrancisco",
             "year": 2005
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Positions rebuilt: 'Added later' (burk-father-forgive-them-2011: UBS and Nestle-Aland double-bracket it as a later addition, Metzger's reasons; net-note-luke-23-34 on Acts 7:60 prompting insertion) and 'Left out on purpose' (Burk quotes Ehrman: some scribes 'might very well have been motivated by an anti-semitic bias to drop the reading'). Dropped the fact-as-position and the unsupported 'second century'. Deeper now gives both views.",
+              "by": "opus",
+              "at": "2026-12-15T21:32:40.358Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -247,6 +263,12 @@
                 "note": "deeper[0] now gives only Jericho about 850 feet below sea level, which claims[5] sources to Wikipedia Jericho (258 m, 846 ft); the King speech figures are gone.",
                 "at": "2026-12-15T18:41:43.049Z"
               }
+            },
+            "3": {
+              "action": "stale",
+              "note": "The 1,200 ft / 2,200 ft figures are gone; deeper[0] now gives only Jericho at about 850 ft below sea level, which is its own claim (5) on the Jericho article's data.",
+              "by": "opus",
+              "at": "2026-12-15T21:32:40.884Z"
             }
           }
         },
@@ -603,7 +625,15 @@
             "publisher": "T&T Clark",
             "year": 2005
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Dropped Allison, Dunn and Vermes (only Wikipedia). Wright now cites wright-resurrection-historical-problem-1998 (NTWrightPage, Sewanee 1998: those who hold the body remained in the tomb 'have a formidable task'); Ehrman cites ehrman-fresh-air-2014 (NPR Fresh Air via NHPR: 'I don't think Jesus was given a decent burial', 'probably thrown into a common grave'; the tomb produced confusion, not belief); the women-witness argument cites craig-women-empty-tomb-2020 (Biola Good Book Blog: most scholars think the women's discovery probably historical since women were not regarded as credible witnesses). Wikipedia kept.",
+              "by": "opus",
+              "at": "2026-12-15T21:32:42.098Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-empty-tomb"]
@@ -874,6 +904,12 @@
                 "note": "Flat tax-farming chain dropped; now 'mostly tolls and customs', role 'not certain', 'probably', claim relabelled speculative.",
                 "at": "2026-12-15T18:25:10.180Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "Text was already hedged (tolls and customs, role not certain, speculative). Added ellicott-luke-19 (Ellicott on Luke 19:2: farming system 'probably gave Zacchaeus the status of a middle-man or sub-contractor' between the Roman capitalists and the collectors) and cambridge-luke-19 (Cambridge on 19:2: chief tax-gatherer; publicans at Jericho regulated the balsam duties and the exports and imports with Antipas' domain).",
+              "by": "opus",
+              "at": "2026-12-15T21:32:41.508Z"
             }
           }
         },

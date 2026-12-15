@@ -42,7 +42,11 @@
     {
       "text": "Whether John's Gospel agrees with the other three that the last supper was a Passover meal is debated. Mark, Matthew and Luke describe it as one; John places Jesus' death before the Passover meal.",
       "certainty": "debated",
-      "sources": ["wikipedia-last-supper"],
+      "sources": [
+        "wikipedia-last-supper",
+        "barnes-john-18",
+        "cambridge-john-18"
+      ],
       "positions": [
         {
           "label": "A Passover meal",
@@ -51,8 +55,8 @@
         },
         {
           "label": "Reconciling John",
-          "text": "Some scholars, such as Brant Pitre, try to harmonize John with the Synoptics. Others, such as Stéphane Saulnier, hold that the accounts disagree.",
-          "sources": ["wikipedia-last-supper"]
+          "text": "Some, such as the commentator Albert Barnes, harmonize John with the other three, reading “eat the Passover” in John 18:28 as the feast that followed. Others, such as the Cambridge Bible, hold that John does not treat the supper as a Passover meal.",
+          "sources": ["barnes-john-18", "cambridge-john-18"]
         }
       ]
     },

@@ -144,7 +144,15 @@
             "publisher": "Eerdmans",
             "year": 2015
           },
-          "suggestedSourceExistingId": "wikipedia-last-supper"
+          "suggestedSourceExistingId": "wikipedia-last-supper",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Pitre and Saulnier dropped; harmonizing view now cites Barnes on John 18:28, the disagreeing view the Cambridge Bible on John 18.",
+              "by": "opus",
+              "at": "2026-12-15T21:39:34.070Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -217,7 +225,15 @@
             "publisher": "James Clarke",
             "year": 1971
           },
-          "suggestedSourceExistingId": "wikipedia-messianic-secret"
+          "suggestedSourceExistingId": "wikipedia-messianic-secret",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Wrede no longer said to claim Mark invented it: the secret is a doctrinal theme, not a memory of Jesus' life; most scholars rejected his solution (Boobyer, NTS 1960).",
+              "by": "opus",
+              "at": "2026-12-15T21:39:34.765Z"
+            }
+          }
         },
         {
           "where": "claims[2].position[1]",
@@ -257,6 +273,12 @@
                 "note": "claims[2].positions[1] no longer names Telford; 'Some scholars take Mark as historical' inside a debated claim is a fair, safe label.",
                 "at": "2026-12-15T18:41:44.253Z"
               }
+            },
+            "3": {
+              "action": "stale",
+              "note": "Telford's name is already gone from claims[2].position[1].",
+              "by": "opus",
+              "at": "2026-12-15T21:39:35.284Z"
             }
           }
         },
@@ -338,7 +360,15 @@
             "publisher": "Biblical Archaeology Society",
             "year": 1982
           },
-          "suggestedSourceExistingId": "wikipedia-capernaum"
+          "suggestedSourceExistingId": "wikipedia-capernaum",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Biblical Archaeology Society article on the house of Peter added to the claim and both positions (possibly early gathering place; no definitive proof; Peter graffiti readings disputed).",
+              "by": "opus",
+              "at": "2026-12-15T21:39:35.803Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-capernaum"]
@@ -443,7 +473,15 @@
             "publisher": "Eerdmans",
             "year": 2001
           },
-          "suggestedSourceExistingId": "wikipedia-gospel"
+          "suggestedSourceExistingId": "wikipedia-gospel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Witherington and Keener dropped; cleansing and judgment readings cite the Cambridge Bible on Mark 11 (fraud; fig tree as parable of the nation). Crossan's view corrected from protest against sacrifice to protest against cooperation with Rome (quoted from God and Empire on Patheos).",
+              "by": "opus",
+              "at": "2026-12-15T21:39:36.316Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -620,7 +658,15 @@
             "publisher": "Nature",
             "year": 1983
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Riesner dropped; AD 30 as the majority and AD 33 as a sizeable minority cite Helen Bond (NTS 2013); Humphreys and Waddington's 1983 case for AD 33 cites Cambridge University and UPI.",
+              "by": "opus",
+              "at": "2026-12-15T21:39:36.842Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -737,7 +783,15 @@
             "publisher": "Cambridge University Press",
             "year": 1999
           },
-          "suggestedSourceExistingId": "wikipedia-son-of-man"
+          "suggestedSourceExistingId": "wikipedia-son-of-man",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Bultmann and Moule dropped; Daniel 7 link cites the Cambridge Bible on Mark 2:10; new position from the Jewish Encyclopedia that Jesus may not have used it as a messianic title, the phrase often standing for 'I'.",
+              "by": "opus",
+              "at": "2026-12-15T21:39:37.354Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-son-of-man"]
@@ -864,7 +918,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Catholic Encyclopedia (Transfiguration) added: Origen, Cyril of Jerusalem and Jerome name Tabor; the Hermon objection is noted.",
+              "by": "opus",
+              "at": "2026-12-15T21:39:37.865Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-mount-of-transfiguration"]
@@ -948,7 +1010,15 @@
             "publisher": "Eerdmans",
             "year": 1993
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Burridge, Turner and Gundry dropped; deliberate ending and lost or unfinished ending now cite the NET Bible note on Mark 16:9-20.",
+              "by": "opus",
+              "at": "2026-12-15T21:39:38.375Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -1076,7 +1146,15 @@
             "title": "",
             "note": "no confident source; check a major commentary on Mark 13 with a history-of-interpretation section"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Four-school scheme (from Revelation studies) replaced by preterist, futurist and both, citing Logos on Mark Strauss and the Cambridge Bible on Mark 13; historicist and idealist dropped.",
+              "by": "opus",
+              "at": "2026-12-15T21:39:38.911Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1141,7 +1219,15 @@
             "publisher": "Eerdmans",
             "year": 2008
           },
-          "suggestedSourceExistingId": "wikipedia-parables-of-jesus"
+          "suggestedSourceExistingId": "wikipedia-parables-of-jesus",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Stephen Harris dropped; judgment reading cites Ellicott on Mark 4; teaching-method reading cites the Cambridge Bible ('instruments of education').",
+              "by": "opus",
+              "at": "2026-12-15T21:39:39.440Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

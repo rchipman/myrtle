@@ -13,7 +13,7 @@
   "verses": ["Acts 1:3-5", "Acts 1:6-8", "Acts 1:9-26"],
   "deeper": [
     "Acts opens by speaking to Theophilus, the same reader named at the start of Luke's Gospel, and calls Luke the first book. That is why the two are often read together as Luke-Acts.",
-    "Luke's Gospel seems to tell the ascension on Easter evening, while Acts places it forty days later. Readers have offered several ways to fit the two together. Churches mark the Feast of the Ascension on the fortieth day of Easter, always a Thursday.",
+    "Luke's Gospel seems to tell the ascension on Easter evening, while Acts speaks first of forty days of appearances. Readers have offered several ways to fit the two together. Churches mark the Feast of the Ascension on the fortieth day of Easter, always a Thursday.",
     "Casting lots was an old way of leaving a choice to God, used for the land in Joshua and for the priests' duties in the temple. Acts never shows the apostles casting lots again after the Spirit comes."
   ],
   "quotes": [
@@ -53,17 +53,30 @@
     {
       "text": "Luke's Gospel and Acts seem to give the ascension different timings, and how to fit them together is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-ascension-of-jesus"],
+      "sources": [
+        "wikipedia-ascension-of-jesus",
+        "net-note-luke-24-51",
+        "de-jonge-ascension-chronology-2013"
+      ],
       "positions": [
         {
           "label": "One event, told twice",
-          "text": "Luke 24 compresses the story into a short summary, and Acts gives the fuller timeline of forty days, so the two do not clash.",
-          "sources": ["wikipedia-ascension-of-jesus"]
+          "text": "Luke 24 tells the story in brief, and Acts gives the fuller timeline of forty days, so the two do not clash. The Cambridge Bible places the scene at Bethany “at the end of the forty days”, and the NET Bible's notes say Luke may have telescoped here what he tells more fully in Acts.",
+          "sources": [
+            "wikipedia-ascension-of-jesus",
+            "cambridge-luke-24",
+            "net-note-luke-24-51"
+          ]
         },
         {
           "label": "Two different timings",
-          "text": "Some critical readers, such as James Dunn, think the Gospel places the ascension on Easter day and Acts moves it to forty days later on purpose, to mark the end of the appearances.",
+          "text": "Some critical readers think the Gospel places the ascension on Easter day and Acts moves it to forty days later.",
           "sources": ["wikipedia-ascension-of-jesus"]
+        },
+        {
+          "label": "Easter day in both",
+          "text": "Henk Jan de Jonge argues that both books place the ascension at the end of Easter day, and that the forty days in Acts are not tied to the ascension at all.",
+          "sources": ["de-jonge-ascension-chronology-2013"]
         }
       ]
     },

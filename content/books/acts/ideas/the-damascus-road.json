@@ -58,19 +58,29 @@
     {
       "text": "How well Acts fits Paul's own account in Galatians 1 is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-conversion-of-paul", "wikipedia-pauline-epistles"],
+      "sources": [
+        "wikipedia-conversion-of-paul",
+        "wikipedia-pauline-epistles",
+        "catholic-encyclopedia-acts",
+        "cambridge-galatians-1"
+      ],
       "positions": [
         {
           "label": "The accounts fit",
           "text": "Many readers fit the two together: Paul went to Arabia and back to Damascus, as Galatians says, in the many days Acts 9:23 passes over, then visited Jerusalem briefly.",
-          "sources": ["wikipedia-conversion-of-paul"]
+          "sources": [
+            "wikipedia-conversion-of-paul",
+            "catholic-encyclopedia-acts",
+            "cambridge-galatians-1"
+          ]
         },
         {
           "label": "The accounts differ",
-          "text": "Other scholars note that Galatians insists Paul consulted no one and was unknown by face to the churches of Judea, while Acts has Barnabas bring him to the apostles. They trust Paul's letter where the two differ.",
+          "text": "Other scholars, such as Hilgenfeld and Wendt, see a contradiction. Acts does not mention Arabia or the three years, and Galatians says Paul was unknown by face to the churches of Judea, while Acts has Barnabas bring him to the apostles. They trust Paul's letter where the two differ.",
           "sources": [
             "wikipedia-conversion-of-paul",
-            "wikipedia-pauline-epistles"
+            "wikipedia-pauline-epistles",
+            "catholic-encyclopedia-acts"
           ]
         }
       ]

@@ -57,19 +57,31 @@
       "refs": ["Acts 5:34-39"]
     },
     {
-      "text": "Gamaliel's speech names Theudas before Judas the Galilean, while Josephus places Judas about the year 6 and Theudas about forty years later. How to explain this is debated.",
+      "text": "Gamaliel's speech names Theudas before Judas the Galilean, while Josephus places Judas at the census under Quirinius and a rebel named Theudas under the governor Fadus, about AD 45 or 46. How to explain this is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-historical-reliability-of-acts"],
+      "sources": [
+        "josephus-antiquities-20",
+        "cambridge-acts-5",
+        "biblehub-commentaries-acts-5-36",
+        "wikipedia-historical-reliability-of-acts"
+      ],
       "positions": [
         {
           "label": "A different Theudas",
-          "text": "Theudas was a common name, and Gamaliel may mean an earlier rebel whom Josephus does not mention, so Acts and Josephus need not clash.",
-          "sources": ["wikipedia-historical-reliability-of-acts"]
+          "text": "Theudas was a common name, and Gamaliel may mean an earlier rebel whom Josephus does not name, so Acts and Josephus need not clash. The Cambridge Bible and Barnes take this view.",
+          "sources": [
+            "cambridge-acts-5",
+            "biblehub-commentaries-acts-5-36",
+            "wikipedia-historical-reliability-of-acts"
+          ]
         },
         {
           "label": "A slip in Acts",
-          "text": "Others think one of the two writers mixed up the dates. Some blame Acts, and some think it is Josephus who has them confused.",
-          "sources": ["wikipedia-historical-reliability-of-acts"]
+          "text": "Others think one of the two writers mixed up the dates. Meyer's commentary blames Acts, while the Pulpit Commentary thinks Josephus misplaced Theudas.",
+          "sources": [
+            "biblehub-commentaries-acts-5-36",
+            "wikipedia-historical-reliability-of-acts"
+          ]
         }
       ]
     },
