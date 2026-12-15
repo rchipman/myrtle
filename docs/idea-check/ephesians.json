@@ -124,7 +124,15 @@
             "publisher": "Zondervan",
             "year": 1990
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Klein position reworded to what is sourced: Christians chosen because Christ is chosen, sharing it on joining his people; adds crawford-ephesians-1-3-4 (TMSJ 11/1, 2000), whose page sets out Klein's corporate reading of Eph 1:3-4.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:24.899Z"
+            }
+          }
         },
         {
           "where": "claims[4].position[3]",
@@ -433,7 +441,15 @@
             "publisher": "Word Books",
             "year": 1990
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Deeper no longer says tradition places the prison in Rome; it says the prison has long been debated, Rome or Caesarea. New consensus claim cites catholic-encyclopedia-ephesians (Ladeuze 1909), which weighs Caesarea against Rome as the place of writing.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:25.613Z"
+            }
+          }
         },
         {
           "where": "claims[4]",
@@ -641,7 +657,15 @@
             "title": "",
             "note": "no confident source; cite Karl L. Armstrong's own journal article on hypotasso in Eph 5:21-33"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Unverified Karl Armstrong cut. Adds vasser-mutual-submission (Christianity Today 2024): Vasser argues the verb in 5:21 is used of submission to neighbors and brothers, not only authorities, and early Christians read it as submission to all.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:26.138Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -680,7 +704,15 @@
             "publisher": "Word Books",
             "year": 1990
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Position rewritten to the debate the source sets out: fitting in with a suspicious Roman world vs life in the new creation where masters and slaves are both slaves to God. Adds montanaro-household-code-2025 (Religions 16(2) 258, CC BY), which surveys both readings.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:26.650Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

@@ -93,6 +93,12 @@
                 "note": "deeper[0] gives Athanasius his own argument (firstborn through the Son coming down to creation, C. Ar. 2.62-64) and 'not first created' to Chrysostom, matching claims[3]; accurate (minor: the position label 'Heir and ruler' no longer matches its text exactly, a style nit).",
                 "at": "2026-12-15T18:41:30.404Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "Deeper now says Athanasius held 'firstborn' does not make the Son one of the creatures, as athanasius-against-arians-2 (New Advent 28162, sections 62-64) says. Claim cites it too.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:30.213Z"
             }
           }
         },
@@ -109,7 +115,15 @@
             "title": "",
             "note": "no confident source; check a patristics study of Ulfilas's creed (Auxentius of Durostorum)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Unsourced Ulfilas sentence cut.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:30.724Z"
+            }
+          }
         },
         {
           "where": "claims[3].position[1]",
@@ -126,7 +140,15 @@
             "publisher": "Word Books",
             "year": 1982
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "'Most churches today' replaced by the Nicene Creed's 'begotten, not made', shared by Catholic, Eastern and most Protestant churches; adds catholic-encyclopedia-nicene-creed (Wilhelm 1911), which gives the creed text and its use.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:31.231Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -278,7 +300,15 @@
             "publisher": "University of Chicago Press",
             "year": 2000
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim that Col 2:8 is the only NT use of philosophia now cites biblehub-strongs-5385 (philosophia, one occurrence, Col 2:8).",
+              "by": "opus",
+              "at": "2026-12-15T22:17:31.750Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -342,7 +372,15 @@
             "publisher": "Cambridge University Press",
             "year": 1973
           },
-          "suggestedSourceExistingId": "wikipedia-colossae"
+          "suggestedSourceExistingId": "wikipedia-colossae",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "DeWitt cut: the page found shows only his 1954 book on Paul and Epicurus, not that he called the Colossian teaching Epicurean. Hooker 1973 now given as kok-colossian-heresy-2010 states it: she doubted there were false teachers at all, citing the praise in 1:3-8 and the letter's reading in Laodicea.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:32.259Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -385,7 +423,15 @@
             "publisher": "University of Chicago Press",
             "year": 2000
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Cheirographon claim now cites biblehub-strongs-5498 (a handwriting, a bond) and lightfoot-colossians-1875 (Gutenberg 50857: a note of hand, bond or obligation bearing the debtor's sign-manual); wording follows Lightfoot.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:32.863Z"
+            }
+          }
         },
         {
           "where": "body[1]",
@@ -653,7 +699,15 @@
             "publisher": "Liturgical Press",
             "year": 2000
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Keener and Felix Just cut. Positions now name MacDonald and Lincoln (codes match Roman household ideals, making the church less conspicuous) and Gombis and Gorman (counter-cultural, new creation), all as surveyed in montanaro-household-code-2025.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:33.380Z"
+            }
+          }
         }
       ],
       "sourcesCited": [

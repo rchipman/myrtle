@@ -161,7 +161,15 @@
             "publisher": "Word Books",
             "year": 1983
           },
-          "suggestedSourceExistingId": "wikipedia-philippi"
+          "suggestedSourceExistingId": "wikipedia-philippi",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Dates and weights now follow nab-intro-philippians (USCCB NABRE intro): Rome about 59-63 traditionally, Ephesus about 55 favored by much recent scholarship, Caesarea 57-58 as a modern suggestion; deeper changed to match.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:27.165Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -219,7 +227,15 @@
             "publisher": "InterVarsity Press",
             "year": 1997
           },
-          "suggestedSourceExistingId": "wikipedia-philippi"
+          "suggestedSourceExistingId": "wikipedia-philippi",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Ehrman and Barton dates cut. Hymn view cites fletcher-louis-philippians-2-6 (JTS 2020), which says since Lohmeyer 1928 most read it as a pre-Pauline or Pauline hymn; prose view cites fee-philippians-2-hymn-or-prose (BBR 2, 1992), Fee doubting it is a hymn for lack of rhythm and parallelism and its fit with the context.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:27.667Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -411,7 +427,15 @@
             "publisher": "Eerdmans",
             "year": 1995
           },
-          "suggestedSourceExistingId": "wikipedia-philippi"
+          "suggestedSourceExistingId": "wikipedia-philippi",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Leitourgos claim now cites biblehub-strongs-3011 (leitourgos: a public servant, one who performs public service at own cost) and biblehub-strongs-3009 (leitourgia: public service, priestly service).",
+              "by": "opus",
+              "at": "2026-12-15T22:17:28.171Z"
+            }
+          }
         },
         {
           "where": "claims[3].position[0]",
@@ -428,7 +452,15 @@
             "publisher": "Cambridge University Press",
             "year": 1994
           },
-          "suggestedSourceExistingId": "wikipedia-philippi"
+          "suggestedSourceExistingId": "wikipedia-philippi",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Sellew name cut. Position now says some take 4:10-20 as a thank-you note, one of three letters later joined into one; cites nab-intro-philippians, which describes that three-letter theory.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:28.682Z"
+            }
+          }
         },
         {
           "where": "claims[3].position[1]",
@@ -543,7 +575,15 @@
             "title": "",
             "note": "no confident source; check Joseph Benson's own commentary on Phil 4:3"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Barclay cut. Benson (Silas) cites benson-philippians-4; Epaphroditus as likeliest, and Luke named by others, cites ellicott-philippians-4. Both BibleHub pages opened.",
+              "by": "opus",
+              "at": "2026-12-15T22:17:29.196Z"
+            }
+          }
         },
         {
           "where": "claims[2].position[1]",
@@ -666,7 +706,15 @@
             "publisher": "Eerdmans",
             "year": 1995
           },
-          "suggestedSourceExistingId": "wikipedia-philippi"
+          "suggestedSourceExistingId": "wikipedia-philippi",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Unverified 'early 60s' dropped. Autarkes claim cites biblehub-strongs-842 (self-sufficient, independent of circumstances), ellicott-philippians-4 (Stoic ideal of the wise man) and seneca-letter-9 (Wikisource, tr. Gummere: the wise man is self-sufficient).",
+              "by": "opus",
+              "at": "2026-12-15T22:17:29.705Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
