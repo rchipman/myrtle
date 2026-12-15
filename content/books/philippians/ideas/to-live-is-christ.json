@@ -12,7 +12,7 @@
   "heads": ["To live or to die", "Worthy of the gospel"],
   "verses": ["Phil 1:12-18", "Phil 1:19-22", "Phil 1:23-27"],
   "deeper": [
-    "Where Paul was held when he wrote this is one of the letter's open questions. “The whole palace guard” translates praitorion, a Greek form of the Latin word praetorium, which could mean the emperor's guard in Rome or a governor's headquarters anywhere in the empire. Tradition says Rome, in the early 60s. Others prefer Ephesus in the mid-50s, and some Caesarea. The letter itself does not say."
+    "Where Paul was held when he wrote this is one of the letter's open questions. “The whole palace guard” translates praitorion, a Greek form of the Latin word praetorium, which could mean the emperor's guard in Rome or a governor's headquarters anywhere in the empire. Tradition says Rome, around 60. Much recent scholarship prefers Ephesus in the mid-50s, and some suggest Caesarea. The letter itself does not say."
   ],
   "quotes": [
     {
@@ -46,27 +46,35 @@
     {
       "text": "Where Paul was imprisoned when he wrote Philippians is not stated in the letter.",
       "certainty": "debated",
-      "sources": ["wikipedia-epistle-to-the-philippians"],
+      "sources": [
+        "wikipedia-epistle-to-the-philippians",
+        "nab-intro-philippians"
+      ],
       "positions": [
         {
           "label": "Rome",
-          "text": "The traditional view places the letter in Rome about AD 60 to 62, during the house arrest at the end of Acts, and reads the palace guard and Caesar's household as the emperor's.",
+          "text": "The traditional view places the letter in Rome between about 59 and 63, during Paul's confinement at the end of Acts, and reads the palace guard as the emperor's guard in Rome.",
           "sources": [
             "wikipedia-epistle-to-the-philippians",
-            "wikipedia-praetorian-guard"
+            "wikipedia-praetorian-guard",
+            "nab-intro-philippians"
           ]
         },
         {
           "label": "Ephesus",
-          "text": "Some scholars suggest an otherwise unrecorded prison in Ephesus about 52 to 55, closer to Philippi for the trips back and forth the letter describes.",
-          "sources": ["wikipedia-epistle-to-the-philippians"]
+          "text": "Much recent scholarship favors a prison in Ephesus around 55. Ephesus is near Philippi, which makes the letter's several trips back and forth easier to explain.",
+          "sources": [
+            "nab-intro-philippians",
+            "wikipedia-epistle-to-the-philippians"
+          ]
         },
         {
           "label": "Caesarea",
-          "text": "Others suggest Caesarea about 57 to 59, where Acts says Paul was kept for two years in Herod's praetorium.",
+          "text": "One modern view suggests Caesarea about 57 or 58, where Acts says Paul was kept for two years in Herod's praetorium.",
           "sources": [
             "wikipedia-epistle-to-the-philippians",
-            "wikipedia-praetorium"
+            "wikipedia-praetorium",
+            "nab-intro-philippians"
           ]
         }
       ]

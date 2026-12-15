@@ -36,17 +36,26 @@
     {
       "text": "Whether 1 Thessalonians 5:1-11 is Paul's own is debated by a few scholars.",
       "certainty": "debated",
-      "sources": ["wikipedia-first-thessalonians"],
+      "sources": [
+        "wikipedia-first-thessalonians",
+        "howard-1-thessalonians-4-13-5-11"
+      ],
       "positions": [
         {
           "label": "Paul's own",
-          "text": "Most scholars hold the whole letter to be Paul's, matching his other letters in style and content.",
-          "sources": ["wikipedia-first-thessalonians"]
+          "text": "Most scholars hold the whole letter to be Paul's, matching his other letters in style and content. Tracy Howard argues that 4:13-5:11 is one unit of thought, so there is no reason to treat 5:1-11 as an insertion.",
+          "sources": [
+            "wikipedia-first-thessalonians",
+            "howard-1-thessalonians-4-13-5-11"
+          ]
         },
         {
           "label": "A later insertion",
-          "text": "Some suggest these verses were added after Paul, with language like Luke's, to correct his hope in 4:13-18 that the Lord would come very soon.",
-          "sources": ["wikipedia-first-thessalonians"]
+          "text": "Gerhard Friedrich judged these verses a later insertion by someone other than Paul, since they seemed out of step with 4:13-18 just before them.",
+          "sources": [
+            "howard-1-thessalonians-4-13-5-11",
+            "wikipedia-first-thessalonians"
+          ]
         }
       ]
     },
