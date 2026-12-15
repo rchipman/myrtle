@@ -1,6 +1,6 @@
 # Myrtle
 
-The Bible's big ideas, people, places and themes — told clearly, with the evidence shown. A Tiny Forest Labs project. This is Myrtle's design system: read it before building or changing any screen.
+The Bible's big ideas, people, places and themes — told clearly, with the evidence shown. A Tiny Forest Labs project. This is Myrtle's design system: read it before building or changing any screen. The rules themselves, with every later call Rob has made, are in [RULES.md](RULES.md); where this page and RULES.md differ, RULES.md wins.
 
 ## Principles
 

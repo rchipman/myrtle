@@ -1,0 +1,138 @@
+# Myrtle design rules
+
+Draft (design-rule-book, 2026-12-15). Every design call Rob has made, in one place, so that design quality holds while builders work alone. Read this before any UI work. When Rob gives a design verdict, add or change its rule here in the same commit as the work.
+
+Each line: the rule. *Why* it holds. *From:* where it came from (DECISIONS = docs/DECISIONS.md, README = this folder's README.md, memory = Claude's notes for this repo, status = the item in status.yaml). **Held by:** `check` (a machine test fails when it breaks, named), `review` (the design review agent looks for it in the pictures) or `eye` (only Rob can judge).
+
+The design review agent reads this file and nothing else, so it carries the README's principles too. Where a rule here and an older doc differ, this file wins; the open disagreements are listed first.
+
+## Open: sources disagree, Rob to settle
+
+Until Rob decides, builders follow the line marked *meanwhile*.
+
+1. **My Journey in the header.** DECISIONS (12-05) made it a filled ink pill, the agreed second primary. Memory header-letterhead (Rob, 12-06) says header controls, My Journey included, are light theme-following pills, not solid ink. *Meanwhile:* the light pill, as built.
+2. **How much gold.** README: gilt at most once or twice a screen, decorative only. Since then Rob added gold to the words of God and Jesus, the XP ring, the review plus mark, God and Jesus medallion rings, earned toasts, award metals and the bar diamonds. *Meanwhile:* gold only in those named places, never as new decoration.
+3. **Award metal colours** (status tier-metals, waiting on Rob): stamps and awards use different silver and gold. *Meanwhile:* don't add a third set; reuse the stamp's.
+4. **Uncollected cards.** DECISIONS: an uncollected card shows its back, never a greyed face. The hub fan and home path card show uncollected ones muted or faded. Memory card-backs: grey faces were recommended, not decided. *Meanwhile:* backs in decks and shelves, muted only in the small fans.
+5. **Imagery on Ink.** README: pictures read as small parchment cards on Ink. DECISIONS: Ink keeps the transparent brushed fade; Parchment idea-card portraits show the whole painting without a fade. *Meanwhile:* DECISIONS.
+6. **Parchment grain.** README says 3% or less; DECISIONS tuned it to 6% by eye (12-05). *Meanwhile:* 6%.
+7. **Portrait style.** README describes painterly portraits and hero scenes. Rob retired the Pro paintings (12-09): AI art is one Flash sketch style. *Meanwhile:* sketches; the README's painterly lines are out of date.
+8. **Home page.** README's home pattern (Guide me / Let me explore, Abraham and Sermon scenes) is out of date. Rob called the current hero prime (12-09): Cole's Garden of Eden slider, "Step into the world of the Bible.", Start The Whole Story and Look around. *Meanwhile:* the current hero, untouched.
+9. **Seal on a passport cover.** Memory path-passports (12-11): Scholar paths get a wax seal on a ribbon on the cover's corner. Rob (12-13): "There are no seals anymore" on covers, for books, passports and decks alike; the seal lives inside. *Meanwhile:* no seal on any cover.
+10. **Frosted glass on a painting.** README's don'ts forbid frosted boxes over paintings; Rob chose the card back's frosted-glass diamond (12-10). *Meanwhile:* the diamond is the only frosted shape on a painting, and never holds text.
+11. **Wrong answers.** DECISIONS has three versions: show the explanation and verse; give the answer and why; idea cards never show the answer. *Meanwhile:* "Not quite", then the way back to the passage; the answer is shown in quizzes and reviews, not on idea cards.
+12. **Chapter awards.** One entry gives chapters "Listened / Read through" awards, a later one says finishing a chapter is a plain acknowledgement with no award. *Meanwhile:* no chapter award.
+
+## Principles
+
+- The story is the colour: the interface is monochrome (creams and browns on Parchment, blacks and greys on Ink); full colour is for pictures of people, places and scenes. *Why:* the story's subjects draw the eye. *From:* README. **Held by:** review
+- A book, not a dashboard: generous margins, a calm reading measure, serif headlines, hairlines instead of heavy boxes. *Why:* it should feel like a well-set page. *From:* README. **Held by:** review
+- Composed, not assembled: one focal point and one primary action per screen, a deliberate rhythm. *Why:* stacked components in a column aren't a layout. *From:* README. **Held by:** review
+- Show the evidence: certainty and sources are first-class UI, never fine print. *From:* README. **Held by:** review
+- Reverent but alive: warmth and a little delight, never cartoonish or gamey chrome. *From:* README. **Held by:** eye
+- Every panel, list and card has imagery or a reserved spot for it. *Why:* text-only panels read flat (Rob, 12-06). *From:* memory imagery-frames. **Held by:** review
+- Every component is on /tfl/design-system, with a state switcher where its look changes by stage; sections load lazily and show samples, not galleries. *Why:* it is the one place Rob reviews and consolidates the UI (12-13). *From:* memory design-full-inventory, design-page-states. **Held by:** check (`check:design`, pre-commit) for presence; review for the switcher
+- Use the shared recipes, not hand-made copies: CONTAINER, PANEL_RAISED / PANEL_INSET / PANEL_FLOATING, CARD, CARD_LINK, KICKER, PANEL_HEADING (src/lib/ui.ts), Button, CloseButton, the one switch, filter pill, progress bar and draft badge. *Why:* one recipe each (design-review-last-pass, 12-14). *From:* status. **Held by:** review
+
+## Colour and type
+
+- Colours, spacing, radii and shadows come from the tokens only (docs/design-system/tokens.json, generated into design-tokens.css); no raw hex in components. *Why:* two themes and high contrast from one set. *From:* README, DECISIONS 12-05. **Held by:** check (`tokens.test.ts` keeps the CSS in step); review for raw values until design-checks-strict
+- Cards and panels are `surface-raised`, never pure white. *From:* README. **Held by:** review
+- No semantic red or green: right, wrong, success and error use icons, shape and weight. *Why:* colour is never the only signal; colour-blind readers. *From:* README. **Held by:** review
+- Text 4.5:1 and controls 3:1 in all four themes; high-contrast themes 7:1. `ink-faint`, `gilt` and `rule-strong` are decorative, never text. *From:* DECISIONS 12-05. **Held by:** check (`src/styles/tokens.test.ts`)
+- Gilt is decorative: never text, never the only signal on a control. *Why:* 2.96:1 on Parchment. *From:* DECISIONS 12-05. **Held by:** check (contrast test skips it as text); review
+- Words of God and Jesus: weight 600 plus their speech gold (`--speech-god`, `--speech-jesus`), never colour alone; the key names only who speaks in that passage. Gold vs a muted red waits until speech tagging is done. *From:* DECISIONS 12-05, memory speech-colour-later. **Held by:** check (speech pairs in tokens.test.ts); review
+- Key phrases: one per idea, 8 words or fewer, weight 600, no colour. Dialogue in idea prose is bold only at 4+ words, or ending in ! or ?. *From:* DECISIONS 12-05 (Rob). **Held by:** review
+- Three families, one job each: IM Fell for the mark, drop caps and ceremony; EB Garamond for headlines and reading; Geist for UI. Atkinson Hyperlegible Next is the legible reading choice. *From:* README, DECISIONS. **Held by:** review
+- Type only from the scale's `type-*` styles; reading text never wider than `measure-reading`. *Why:* Reading Settings must reach every word. *From:* README. **Held by:** review (check planned in design-checks-strict)
+- Sentence case for headings, counts and badges; small-caps kickers, larger, heavier and full ink, icons centred; icons instead of chip labels; italic headings inside Bible text; all-caps tracked labels only on internal pages. *Why:* Rob's eyebrow picks (12-14). *From:* status eyebrow-labels-picked-and-applied. **Held by:** review
+- Header: the letterhead (plain upright serif capitals, wide tracking) from tablet up, the mark alone on phones; never the italic wordmark. *Why:* Rob, 12-06: it "doesn't look right". *From:* memory header-letterhead, LOGOS.md. **Held by:** review
+- The logo flower is only ever the theme's gilt; never on a painting, never framed or outlined, clear space of a flower's width. *From:* LOGOS.md. **Held by:** review
+- Drop caps: plain (3-line IM Fell, ink) for ideas and long pages; illuminated (sprig, gilt flower) only for chapter-level openings. The sprig is one size, two slants; each letter sets only its sideways shift. *From:* README, DECISIONS (Rob). **Held by:** review
+- Era powers on maps are tinted by tone (ochre, sage, madder, slate), lighter on Ink, never inked; the Atlas itself is monochrome from theme tokens. *From:* DECISIONS (Rob). **Held by:** review
+
+## Layout and spacing
+
+- Container `container-max` (1200px); gutters 24 / 48 / 80px; 64px between sections on desktop, 48 on mobile. *From:* README. **Held by:** review
+- Never a lopsided half-empty row: centre a narrow block or pair it. *From:* README. **Held by:** review
+- No sideways scroll on a phone (390px). Every grid that sets columns from a breakpoint up also sets `grid-cols-1`. *Why:* phones stretched to the widest content (Rob, 12-10). *From:* DECISIONS. **Held by:** review (check planned in design-checks-strict)
+- Rows that outrun a phone (filter pills, A to Z, stop dots) are one row that swipes sideways, 40px targets, the current item scrolled into view. *From:* DECISIONS (Rob). **Held by:** review
+- Text never sits on a painting inside a box: put it beside or below, on the page. *From:* README. **Held by:** review
+- Focus pages (path steps, reviews, Atlas, Bible reader, idea cards) have no site header, ribbon or footer; every focus top bar shows the same My Journey badge. *From:* DECISIONS (Rob). **Held by:** review
+- Reader panels: a right slide-out from 64rem, a bottom sheet on phones. Wide panels run full height, heading level with the top bar. *From:* DECISIONS. **Held by:** review
+- An idea page is a front page: summary, highlights, key verse, and a sticky card on the right with picture, four numbers, progress and one big button, above the fold. *From:* DECISIONS 12-08 (Rob). **Held by:** review
+- Idea cards: words first; the picture never pushes the idea below the fold. *From:* DECISIONS. **Held by:** review
+- My Journey cards sit 24px apart everywhere. *From:* DECISIONS (Rob). **Held by:** review
+- A ring on anything inside a scrolling nav sits inside the pill, not outside it. *Why:* phones clip the overflow. *From:* DECISIONS (Rob). **Held by:** review
+- The Continue pill sits in its own gutter above the footer and never covers the last lines or blocks clicks; its close button is at its left end. *From:* DECISIONS (Rob). **Held by:** review
+- Maps keep their own layer so overlays never cover the mini reader; the mini reader docks bottom right (full width on phones). *From:* DECISIONS. **Held by:** review
+
+## Buttons and controls
+
+- A lone or leading action is the filled ink pill. The outlined pill only sits beside a filled one; a list of equal chips may stay outlined. One primary per view. *Why:* Rob, 12-13, on a lone outlined "Back to The Exodus". *From:* memory primary-button-filled, README. **Held by:** review (check planned in design-checks-strict)
+- Buttons are pills, 44px tall at least, `ui-label`; never a grey or taupe fill. *Why:* grey reads as disabled. *From:* README. **Held by:** review
+- Tooltips: the one shared `data-tip` tooltip (src/components/myrtle/tip.tsx), in a portal on body, flipping and clamped inside the window. Never `title`, CSS `::after` or Pico tooltips. *Why:* Rob, 12-14, "a mandatory ux requirement": clipped tips hide their text. *From:* memory tooltips-portal-edge-aware. **Held by:** review (check planned in design-checks-strict)
+- Hover cards and popovers are portaled, placed in script, 8px inside the screen; they stay open while the pointer is on them; a tap opens a bottom sheet. *From:* DECISIONS (Rob). **Held by:** review
+- A card that looks clickable has a visible action (path cards say Start, Continue or Walk it again); clickable cards end with "Open →". *From:* DECISIONS (Rob), README. **Held by:** review
+- Questions can't be skipped: no Continue until answered; number keys answer. *From:* DECISIONS (Rob). **Held by:** review
+- Arrow keys do what the visible back and forward do. *From:* DECISIONS. **Held by:** review
+- Every outside picture has a round expand button opening a lightbox with its credit; never inside a link card. *From:* DECISIONS (Rob). **Held by:** review
+- Reading settings, theme, Scholar or Explorer, Bible text and name live in the My Journey badge menu; no separate Aa or theme buttons on top bars. *From:* DECISIONS (Rob). **Held by:** review
+- Verse selection: the whole verse is the target; a highlighted run is one wash, rounded only at its ends. *From:* DECISIONS (Rob). **Held by:** review
+- A glossary name chip takes its possessive: the underline runs under "Noah's" whole, the icon after it. *From:* status possessive-in-chip. **Held by:** review
+
+## Art and portraits
+
+- Portrait medallions always wear a solid ring; never the radial fade used for other card art. *Why:* Rob, 12-13: "always use a border". *From:* memory portrait-ring-not-fade. **Held by:** review (check planned in design-checks-strict)
+- Outside media (museum art, photos, others' maps) get plain rounded corners and a credit with licence and source link under them; Myrtle's own art uses the medallion or the painted hero rectangle. *Why:* the frame says whose picture it is (Rob, 12-06). *From:* memory imagery-frames. **Held by:** review
+- AI art is one style: faceless, unfinished Flash sketches. No Pro paintings. Generation is Flash, by Batch. *Why:* consistency (Rob, 12-09). *From:* memory sketches-only-art. **Held by:** eye
+- Faces come only from a surviving likeness from life (coins, busts, portraits), named in the caption; otherwise a faceless stand-in by kind. *From:* DECISIONS (Rob). **Held by:** review
+- God: historical art may show God, captioned as the artist's picture; AI art shows only the hand, light, cloud or symbols, never a face or figure. *From:* memory depicting-god. **Held by:** eye
+- God and Jesus medallions always wear the gold ring and the small gilt flower at the top. *From:* DECISIONS 12-08 (Rob). **Held by:** review
+- Nudity in historical art shows by default, without a disclaimer, and is tagged `nudity: true` with a swap for readers who hide it. No gore; AI art never has nudity. *From:* memory nudity-in-art. **Held by:** check (`npm run validate` for the tag and swap); eye for the picks
+- The illuminated alphabet is for drop caps only, never in medallions; a letter is the last fallback. *From:* DECISIONS (Rob). **Held by:** review
+- No two of a book's first 8 people or 6 places share a stand-in take. *From:* DECISIONS (Rob). **Held by:** review (the take is picked by id hash; no test yet)
+- Book and era sketches are pale daylight landscapes without people, one of its own for each. Era covers are wide. *From:* DECISIONS, memory era-covers-wide. **Held by:** eye
+- Card backs: the book's painting full-bleed, a thin gilt frame, cast medallions and the book name along the foot, the flower in a frosted-glass diamond. *From:* memory card-backs (Rob, 12-10). **Held by:** eye
+- Where no picture exists yet, a hatched placeholder holds the place. With AI art off, an openly licensed twin or the plain kind icon takes its place. *From:* DECISIONS (Rob). **Held by:** review
+- Every AI art change updates /generated-art. *From:* memory generated-art-page-current. **Held by:** check (`npm run validate`, for portraits); review for the rest
+- Decoration never implies a real place or route unless it is geographically accurate; no map art behind headlines, text, cards or the footer. *From:* README, DECISIONS. **Held by:** review
+- Place confidence: solid certain, dashed likely, dotted uncertain; journeys are dashed and say they are reconstructions. *From:* DECISIONS. **Held by:** review
+
+## Awards
+
+- A book's awards: the Explorer stamp (every chapter read; a reflection adds a small solid diamond inside the open one) and the Scholar seal in bronze, silver or gold (80, 90, 100% on the test). *From:* memory book-award-visual-parked (Rob, 12-13). **Held by:** eye
+- The diamonds on the progress bar are the only tier mark on any cover, for books, passports and decks; the stamp or seal lives inside (a book's first page, a passport's last). No seal or ribbon on a cover. *From:* memory book-award-visual-parked (Rob, 12-13). **Held by:** review
+- Stamp: muted green globe with the myrtle sprig, on a cream disc, tilted. Seals: bronze dashed ring, silver solid, gold solid and dashed in red wax; only gold gets wax. Names in IM Fell. *From:* memory book-award-visual-parked. **Held by:** eye
+- A finished book on the shelf turns its own painted lines set-in gold, about 70% strength, no glow; the name bright gold over a rule broken by a 3.5px diamond. No badge. *Why:* a badge looked tacked on (Rob, 12-12). *From:* memory finished-book-gilt. **Held by:** eye
+- Every path is a passport, every step a stamp: frames from the award family, never the same frame within three in a row, each leaning 3 to 14 degrees; place, date (numbers in Geist, ranges with a dash) and a line drawing. *From:* memory path-passports (Rob, 12-11). **Held by:** review
+- Uncollected cards are face down, collected face up. Count what the reader has done, never what is left. *From:* memory card-backs, STYLE_GUIDE. **Held by:** review
+- "Bookmark" means saving a page, never an award; never write "bookmark" or "ribbon" for an award. *From:* memory bookmark-means-saved-page. **Held by:** review
+- On a path, the little deck beside My Journey is the passport; its donut fades before anything lifts from it and comes back once it lands. *From:* status badge-fades-on-lift. **Held by:** review
+- Celebrations are a quiet note, never a dialog; they never take focus. Toasts last 6 seconds with a timer bar and pause on hover. *From:* DECISIONS (Rob). **Held by:** review
+- Book-award visuals are Rob's call: don't iterate on them unprompted. *From:* memory book-award-visual-parked. **Held by:** eye
+
+## Motion
+
+- Motion is purposeful only: 150 to 250ms transitions, bloom on unlock under 1.2s and skippable. *From:* README. **Held by:** review
+- Respect reduced motion: jump instead of smooth scroll, fade instead of slide, no travel or parallax, a still hero. *From:* README, DECISIONS. **Held by:** review
+- Anything that moves for more than 5 seconds has a Pause button and stops when the tab is hidden. *Why:* WCAG 2.2.2. *From:* DECISIONS. **Held by:** review
+- The home hero: slow push toward the focus and a crossfade every 9 seconds; don't restyle it. *From:* DECISIONS, memory homepage-hero-prime. **Held by:** eye
+- Progress fills left to right over 500ms; nothing pops. *From:* DECISIONS. **Held by:** review
+- Chapter changes feel instant (the next and previous are prefetched). *From:* DECISIONS (Rob). **Held by:** check (`check:speed`)
+
+## Words on screen
+
+- Writing rules are in docs/STYLE_GUIDE.md; these are the ones that show in the interface.
+- Warm, plain, sentence case; no hype, no exclamation marks in UI, no emoji. *From:* README. **Held by:** review
+- Never scold: "Not quite", never "Wrong", "Failed" or "Incorrect"; a broken streak is "Welcome back". *From:* STYLE_GUIDE. **Held by:** review
+- Dates are BC and AD, never BCE or CE. *From:* STYLE_GUIDE. **Held by:** check (`npm run validate`, in content)
+- A path's parts are "steps" ("Step 3 of 16"), not sessions. *From:* DECISIONS (Rob). **Held by:** review
+- Era overview pages are "era front doors", never "deep dive". *From:* memory era-front-doors. **Held by:** review
+- Hard chapters get one plain line above the text, never "trigger warning" and never advice to skip. *From:* DECISIONS, memory hard-passages. **Held by:** review
+- AI voices are labelled "AI voice" wherever they are picked. *From:* DECISIONS (Rob). **Held by:** review
+- Book page buttons name the idea: "First idea: <title>", "Next idea: <title>". *From:* DECISIONS. **Held by:** review
+
+## Sources read
+
+docs/design-system/README.md, tokens.json, LOGOS.md; docs/STYLE_GUIDE.md; docs/DECISIONS.md (all of it); src/lib/ui.ts; status.yaml's design items (approved mocks and ideas: deck, rolodex, home path card, book states, journey rethink, world, eyebrows, design-review-last-pass, tier-metals and the echoes and tooltip asks); Claude's memory for this repo (primary-button-filled, portrait-ring-not-fade, tooltips-portal-edge-aware, header-letterhead, finished-book-gilt, card-backs, book-award-visual-parked, bookmark-means-saved-page, path-passports, design-page-states, design-full-inventory, depicting-god, nudity-in-art, sketches-only-art, era-covers-wide, era-front-doors, hard-passages, speech-colour-later, homepage-hero-prime, world-section-rework, generated-art-page-current); the studio memory myrtle/feedback-imagery-frames.

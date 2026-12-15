@@ -1,6 +1,6 @@
 # Myrtle writing style guide
 
-Everyone who writes for Myrtle follows this guide, whether a person or a model. `npm run validate` enforces the rules marked **(lint)**. A review checks the rest.
+Everyone who writes for Myrtle follows this guide, whether a person or a model. It covers writing; design rules (colour, layout, controls, art, awards, motion and words on screen) are in [design-system/RULES.md](design-system/RULES.md). `npm run validate` enforces the rules marked **(lint)**. A review checks the rest.
 
 ## Voice
 
