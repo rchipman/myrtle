@@ -12,7 +12,7 @@
   "heads": ["Hooks in his jaws", "I will pour out My Spirit"],
   "verses": ["Ezek 38:2-16", "Ezek 38:18-39:16", "Ezek 39:21-29"],
   "deeper": [
-    "No one knows for sure who Gog was. Some scholars link the name to Gyges, a king of Lydia in what is now Turkey in the 600s BC, though many doubt it. Some think Magog may be a code name for Babylon. Others read Gog as a symbol of every power that sets itself against God.",
+    "No one knows for sure who Gog was. Some scholars link the name to Gyges, a king of Lydia in what is now Turkey in the 600s BC, but many doubt Gog was any real person. Some think Magog may be a code name for Babylon. Others, such as Daniel Block, read Gog as a symbol of the archetypal enemy who rises against God and his people.",
     "Jewish tradition came to expect a final war of Gog and Magog before the age of the Messiah. Revelation 20:8 names Gog and Magog as nations Satan gathers for a last battle, and the Qur'an speaks of Yajuj and Majuj, held back behind a wall until the last days.",
     "In modern times, especially during the Cold War, some Christian prophecy teachers linked Gog with Russia, partly because some translations read the chief prince as the prince of Rosh. Most scholars do not accept that reading, and the BSB translates the word as chief."
   ],
@@ -81,17 +81,21 @@
     {
       "text": "Who is Gog of the land of Magog?",
       "certainty": "debated",
-      "sources": ["wikipedia-gog-and-magog"],
+      "sources": ["wikipedia-gog-and-magog", "cambridge-bible-ezekiel-38"],
       "positions": [
         {
           "label": "A real king or nation",
-          "text": "Some scholars link Gog with Gyges, a king of Lydia in the 600s BC, though many doubt it. Others suggest Magog may be a code name for Babylon.",
-          "sources": ["wikipedia-gog-and-magog"]
+          "text": "Some scholars, following Schrader, link Gog with Gyges, a king of Lydia in the 600s BC. Many doubt it, and the Jewish Encyclopedia calls the name a free invention drawn from Magog. Others suggest Magog may be a code name for Babylon.",
+          "sources": [
+            "cambridge-bible-ezekiel-38",
+            "wikipedia-gog-and-magog",
+            "je-magog"
+          ]
         },
         {
           "label": "A symbol of every enemy",
-          "text": "Many readers take Gog as a larger than life figure standing for all the nations that rise against God's people, defeated by God alone.",
-          "sources": ["wikipedia-gog-and-magog"]
+          "text": "Daniel Block reads Gog and his allies as symbols of the archetypal enemy, rising against God and his people. Keil and Delitzsch, quoting Kueper, say the general prophecies against the enemies of God's people are here applied to Gog.",
+          "sources": ["wikipedia-gog-and-magog", "keil-delitzsch-ezekiel-38"]
         },
         {
           "label": "A final battle still to come",

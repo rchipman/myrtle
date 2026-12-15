@@ -12,7 +12,7 @@
   "heads": ["Coming from the east", "Where I will dwell"],
   "verses": ["Ezek 40:1-4", "Ezek 43:1-5", "Ezek 43:6-7"],
   "deeper": [
-    "The temple's measurements are given in long cubits, about 20.5 inches each. The plan has square courts, matching gates, and a strong line between holy and common. The Temple Scroll found among the Dead Sea Scrolls draws on Ezekiel's plan.",
+    "The temple's measurements are given in long cubits, about 20.5 inches each. The plan has square courts, matching gates, and a strong line between holy and common. The Temple Scroll found among the Dead Sea Scrolls draws on Ezekiel's plan, along with Numbers: its temple is square too, with gates named for the twelve sons of Israel, three on each side.",
     "The Golden Gate, on the east side of Jerusalem's Old City, was walled up by the Ottoman sultan Suleiman in 1541, most likely for defense. Jewish tradition links Ezekiel 44:1-3 to the Messiah's coming by that gate, and Christian tradition to Jesus entering Jerusalem on Palm Sunday. Some scholars note Ezekiel speaks of a temple gate, not a city gate.",
     "Jews, Christians and scholars read these chapters differently, as the claim below explains. The returning exiles did not build the Second Temple to this plan."
   ],
@@ -73,29 +73,39 @@
       "sources": ["wikipedia-golden-gate-jerusalem"]
     },
     {
-      "text": "The Temple Scroll from Qumran was influenced by Ezekiel's temple plans.",
+      "text": "The Temple Scroll from Qumran draws on Ezekiel 40-48 as well as Numbers; like Ezekiel's, its temple is square, with gates named for the twelve sons of Israel, three per side.",
       "certainty": "consensus",
-      "sources": ["wikipedia-book-of-ezekiel"]
+      "sources": [
+        "spoelstra-sanctuary-schematics-2022",
+        "wikipedia-temple-scroll"
+      ]
     },
     {
       "text": "What is the temple of Ezekiel 40 to 48?",
       "certainty": "debated",
-      "sources": ["wikipedia-third-temple", "wikipedia-book-of-ezekiel"],
+      "sources": ["wikipedia-third-temple", "wikipedia-ezekiels-temple"],
       "positions": [
         {
           "label": "A temple still to be built",
-          "text": "Jewish tradition hopes for a Third Temple, and Maimonides taught that sacrifices would be offered there again. Rabbis differ on whether the Messiah will build it or it will come down from heaven.",
-          "sources": ["wikipedia-third-temple"]
+          "text": "Jewish tradition hopes for a Third Temple. Maimonides taught that the Messiah will build the Temple and that sacrifices will be offered there again. Rabbis differ on whether the Messiah will build it or it will come down from heaven.",
+          "sources": [
+            "maimonides-kings-and-wars-11-1",
+            "wikipedia-third-temple"
+          ]
         },
         {
           "label": "A literal temple in a future kingdom",
           "text": "Dispensationalist Christians read the chapters as a real temple that will stand during a future thousand-year reign of Christ.",
-          "sources": ["wikipedia-third-temple"]
+          "sources": ["wikipedia-third-temple", "wikipedia-ezekiels-temple"]
         },
         {
-          "label": "A picture fulfilled in Christ",
-          "text": "Most Catholic, Orthodox and mainline Protestant readers take the vision as a symbol, fulfilled in Christ and his people, the church, where God now dwells.",
-          "sources": ["wikipedia-third-temple"]
+          "label": "A picture of the church",
+          "text": "Many Christian commentators, from Ephrem, Theodoret and Jerome to Keil and Delitzsch, take the vision as a picture rather than a building plan: of God's kingdom, or of the church where God now dwells.",
+          "sources": [
+            "ellicott-ezekiel-40",
+            "keil-delitzsch-ezekiel-40",
+            "wikipedia-ezekiels-temple"
+          ]
         }
       ]
     }

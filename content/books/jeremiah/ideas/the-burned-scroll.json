@@ -8,7 +8,7 @@
     "In the fourth year of King Jehoiakim, about 605 BC, God told Jeremiah to write down every word he had spoken since the days of Josiah. Jeremiah dictated, and Baruch son of Neriah wrote on a scroll. Jeremiah was barred from the temple, so Baruch went and read it aloud to the crowds on a fast day.",
     "Officials took the scroll to the king. It was winter, and Jehoiakim sat by a fire. Each time three or four columns were read, he cut them off with a scribe's knife and threw them into the fire, until the whole scroll was gone. He ordered Baruch and Jeremiah seized, but the LORD had hidden them.",
     "God told Jeremiah to write it all again. Baruch wrote a new scroll, and many similar words were added. The book of Jeremiah kept growing. Its old Greek translation is shorter than the standard Hebrew text, by between an eighth and a fifth. Copies of both forms were found among the **Dead Sea Scrolls**.",
-    "In the 1970s a clay seal impression naming Berechyahu son of Neriyahu the scribe appeared on the antiquities market. A second copy carried a fingerprint, and the editor Hershel Shanks suggested it might be Baruch's own. But according to van der Toorn, most scholars consider these seals forgeries."
+    "In the 1970s two clay seal impressions naming Berekhyahu son of Neriyahu the scribe surfaced on the Jerusalem antiquities market. Fingerprints mark their edges, and the editor Hershel Shanks wrote an article called Fingerprint of Jeremiah's Scribe. In 2014 two scholars, Yuval Goren and Eran Arie, argued that both are modern forgeries. Others replied that their case does not hold up, and the question is still open."
   ],
   "heads": ["Into the fire", "A second scroll", "Baruch's seal?"],
   "verses": ["Jer 36:1-10", "Jer 36:20-26", "Jer 36:27-32", "Jer 36:4"],
@@ -113,17 +113,23 @@
     {
       "text": "Are the Baruch seal impressions genuine?",
       "certainty": "debated",
-      "sources": ["wikipedia-baruch-ben-neriah"],
+      "sources": [
+        "vanderveen-berekhyahu-bullae-2016",
+        "wikipedia-baruch-ben-neriah"
+      ],
       "positions": [
         {
           "label": "Possibly genuine",
-          "text": "Hershel Shanks, among others, suggested that the fingerprint on the second seal impression might be Baruch's own.",
-          "sources": ["wikipedia-baruch-ben-neriah"]
+          "text": "Hershel Shanks titled his 1996 article Fingerprint of Jeremiah's Scribe. Van der Veen, Deutsch and Barkay argue that the case for forgery does not stand up, though they say this does not prove the seals genuine.",
+          "sources": [
+            "shanks-fingerprint-jeremiahs-scribe",
+            "vanderveen-berekhyahu-bullae-2016"
+          ]
         },
         {
           "label": "Forgeries",
-          "text": "Citing van der Toorn, the seal impressions are considered forgeries by most scholars.",
-          "sources": ["wikipedia-baruch-ben-neriah"]
+          "text": "Yuval Goren and Eran Arie argued in 2014 that both seal impressions are modern creations, pointing to technical errors and anachronisms.",
+          "sources": ["vanderveen-berekhyahu-bullae-2016"]
         }
       ]
     },
