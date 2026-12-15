@@ -553,7 +553,13 @@
               "action": "stale",
               "note": "Already softened before this pass: deeper[0] and position 0 now say Rabbinic Judaism 'largely set aside' fallen-angel stories and 'most Jewish readers' kept to the king, as the finding asked.",
               "by": "opus",
-              "at": "2026-12-15T20:42:22.662Z"
+              "at": "2026-12-15T20:42:22.662Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale is right: deeper[0] now reads 'Rabbinic Judaism largely set aside stories of fallen angels, and most Jewish readers kept to the king', as the finding asked. Wikipedia Lucifer (opened) says rabbinic Judaism rejected fallen angels, notes Pirkei de-Rabbi Eliezer's accounts, and puts the devil association 'outside of mainstream Rabbinic Judaism', so the softened wording is backed (though still Wikipedia-only).",
+                "at": "2026-12-15T20:54:38.038Z"
+              }
             }
           }
         },
@@ -578,7 +584,13 @@
               "action": "fixed",
               "note": "'Older myth' position now cites Laura Quick, Vetus Testamentum 68 (2018, ORA accepted manuscript), who surveys the Ugaritic Athtar parallel (Wyatt, Heiser) and Sweeney's reading of the poem as satire on Sargon II's death; Athtar and Sweeney named in the text.",
               "by": "opus",
-              "at": "2026-12-15T20:42:23.427Z"
+              "at": "2026-12-15T20:42:23.427Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Laura Quick, VT 68 (2018): the ORA record page is only the abstract, but its linked accepted-manuscript PDF (opened) discusses Wyatt/Heiser on the Ugaritic Athtar parallel and Sweeney depicting the passage as satire on the death of Sargon II; Wikipedia Isaiah 14 supplies 'Sargon II... never buried' and the Canaanite Helel/Shahar myth. Text and position match; Quick's own thesis differs but she is cited only as surveying these views.",
+                "at": "2026-12-15T20:54:38.708Z"
+              }
             }
           }
         }
@@ -735,7 +747,13 @@
               "action": "fixed",
               "note": "Now cites Rashi on 2 Kings 20:7 ('a miracle within a miracle') and its source, Mekhilta DeRabbi Yishmael, Vayassa 1:17 (R. Shimon b. Gamliel on Isa 38:21), both on Sefaria; text names Rashi.",
               "by": "opus",
-              "at": "2026-12-15T20:42:23.950Z"
+              "at": "2026-12-15T20:42:23.950Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Rashi on 2 Kings 20:7 (Sefaria, opened) 'This was a miracle within a miracle... a cake of pressed figs upon [healthy flesh] decays'; Mekhilta Vayassa 1:17 (opened) has R. Shimon b. Gamliel on Isa 38:21 'He places something damaging into something that has been damaged so that a miracle be wrought'. The phrase 'drawing on an older midrash' is the writer's link (Rashi does not name the Mekhilta) but the match is close and the claim is tradition-labelled.",
+                "at": "2026-12-15T20:54:39.351Z"
+              }
             }
           }
         },
@@ -922,7 +940,13 @@
               "action": "fixed",
               "note": "Dropped Goldingay (no page opened), Barton and Muddiman (OBC editors). The community-of-Israel view now names John Skinner (Cambridge Bible, Isa 42 and 49:3) and Ralph Marcus (HTR 1937, 'the first Servant-poem describes the people of Israel').",
               "by": "opus",
-              "at": "2026-12-15T20:42:24.468Z"
+              "at": "2026-12-15T20:42:24.468Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Goldingay, Barton and Muddiman are gone. Skinner's Cambridge Bible Isa 42 (opened) 'A portrait of Israel as the Lord's Servant' and Isa 49 'the most probable view that Israel is here spoken of'; Ralph Marcus, HTR 30 (1937), abstract (opened): 'the first Servant-poem describes the people of Israel, as do chs. 40-55 generally'. Ibn Ezra, Targum Jonathan and Wikipedia back the Jewish-readings sentence. Skinner/1898 is right but the author is not shown on the biblehub page.",
+                "at": "2026-12-15T20:54:40.003Z"
+              }
             }
           }
         },

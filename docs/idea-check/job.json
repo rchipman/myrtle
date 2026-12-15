@@ -1219,7 +1219,13 @@
               "action": "fixed",
               "note": "After the Sonnet fail: dropped 'or comforted' from body[2] and the third position; BDB files Job 42:6 under 'repent', and no opened page renders it 'comforted'. 'Sorry concerning dust and ashes' stays (Greenstein via Hamori).",
               "by": "opus",
-              "at": "2026-12-15T20:16:59.598Z"
+              "at": "2026-12-15T20:16:59.598Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Comforted' is gone from body[2] and the third position. BSB Job 42:6 quote checked with npm verse. Hamori at Working Preacher (opened): 'al means upon/concerning, the verb means regret/be sorry, Greenstein reads Job 'sorry' concerning dust and ashes, 'myself' is not in the text; Reyburn's UBS Handbook (opened): myself not in Hebrew, Pope 'recant', Habel 'I retract'; Maimonides Guide 3:23 (opened) 'repent because of dust and ashes'; Cambridge Bible 'retracts his past words'. All remaining clauses backed. Davidson/1884 not shown on page.",
+                "at": "2026-12-15T20:54:40.696Z"
+              }
             }
           }
         },

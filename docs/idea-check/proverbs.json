@@ -318,7 +318,13 @@
               "action": "fixed",
               "note": "Position 3 reworded: dropped the unsourced 'Jewish readers did not read it as the Messiah'; now 'The rabbis read Wisdom here as the Torah' with new bereshit-rabbah-1-1 (opened on Sefaria: Bereshit Rabbah 1:1 has the Torah say 'I was the tool of craft of the Holy One' and reads reshit as the Torah, citing Prov 8:22). Rashi kept (opened: 'before the creation of the world').",
               "by": "opus",
-              "at": "2026-12-15T20:26:48.754Z"
+              "at": "2026-12-15T20:26:48.754Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Opened Bereshit Rabbah 1:1 (Sefaria API: Torah as craftsman's tool, reshit = Torah citing Prov 8:22) and Rashi 8:22 ('before the creation of the world'); the 'Jewish readers not Messiah' generalization is gone and position 3 now says rabbis read Wisdom as Torah, backed by both pages; body[3] only states Rashi's reading.",
+                "at": "2026-12-15T20:54:11.368Z"
+              }
             }
           }
         },
@@ -695,7 +701,13 @@
               "action": "fixed",
               "note": "Added poole-proverbs-22 (BibleHub, opened: proverbs 'not to be understood as if they were universally and necessarily true... but because it is so for the most part') and gill-proverbs-22 (opened: 'there are exceptions to this observation'). Body[1] names them; dropped unsourced 'for a time'. GotQuestions kept alongside.",
               "by": "opus",
-              "at": "2026-12-15T20:26:31.263Z"
+              "at": "2026-12-15T20:26:31.263Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Poole (Prov 22:6 'not universally and necessarily true... for the most part'), Gill ('there are exceptions to this observation') and GotQuestions ('not direct promises... general observations') all say what the text says; body names Poole and Gill rather than overclaiming; Rashi 'good or bad' matches.",
+                "at": "2026-12-15T20:54:12.628Z"
+              }
             }
           }
         },
@@ -859,7 +871,13 @@
               "action": "fixed",
               "note": "Body[2] now 'Many scholars think...perhaps from copies that reached Jerusalem'; dropped the unsourced Hezekiah clause. New lexham-amenemope (Lexham Bible Dictionary on Biblia, opened: Amenemope c. 1200 BC predates Solomon; 'often conjectured that copies had reached Jerusalem, where they were adapted') and dbts-dunham-amenemope (Kyle Dunham 2024, opened: after Erman 'a majority of critical scholars assumed literary dependence', consensus later unravelled).",
               "by": "opus",
-              "at": "2026-12-15T20:26:31.798Z"
+              "at": "2026-12-15T20:26:31.798Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lexham Bible Dictionary (opened via Biblia: 'often conjectured that copies had reached Jerusalem, where they were adapted'; Amenemope c. 1200 BC predates Solomon) and Dunham/DBTS (opened: after Erman 'a majority of critical scholars assumed literary dependence', consensus later unravelled) support 'Many scholars think...perhaps from copies that reached Jerusalem'.",
+                "at": "2026-12-15T20:54:13.375Z"
+              }
             }
           }
         },
@@ -899,7 +917,13 @@
               "action": "fixed",
               "note": "Minority clause reworded to what opened pages say: 'Others have asked which text came first, or whether both drew on a shared older source, and some see no borrowing at all.' lexham-amenemope (opened: scholars 'weighed in on which text preceded the other and whether there was another source that both shared'; some deny any interaction) and dbts-dunham-amenemope (opened: G. E. Bryce held both rest on a common earlier text; Ruffle dismissed dependence). Position 2 reworded to match.",
               "by": "opus",
-              "at": "2026-12-15T20:26:32.338Z"
+              "at": "2026-12-15T20:26:32.338Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lexham says scholars weighed in on which text came first and on a shared source, and some deny any interaction (Ruffle, Longman, Whybray); Dunham names Bryce's common earlier text and Ruffle dismissing dependence; the body's reworded 'others have asked which came first, shared older source, some see no borrowing' matches both and the 'Semitic source' overclaim is gone.",
+                "at": "2026-12-15T20:54:14.039Z"
+              }
             }
           }
         },
@@ -1163,7 +1187,13 @@
               "action": "fixed",
               "note": "Added ellicott-proverbs-30 (BibleHub, opened: reads 'Agur the son of Jakeh the Massan', a descendant of the Massa of Gen 25:14, son of Ishmael, which 'would place his home probably in North Arabia') to the Massa position and the claim.",
               "by": "opus",
-              "at": "2026-12-15T20:26:32.890Z"
+              "at": "2026-12-15T20:26:32.890Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Ellicott on Prov 30 (opened) proposes 'Agur the son of Jakeh the Massan', a descendant of Massa son of Ishmael (Gen 25:14), home 'probably in North Arabia'; Rashi (opened) reads Agur as Solomon; claim is labelled debated with both positions sourced, so the Massa reading is no longer Wikipedia-only.",
+                "at": "2026-12-15T20:54:14.744Z"
+              }
             }
           }
         },
@@ -1253,7 +1283,13 @@
               "action": "fixed",
               "note": "Text already says 'about a dozen' (claim: 'counts vary'). Added isbe-acrostic (ISBE 1915 on BibleHub, opened: 'twelve clear instances in the Old Testament', with Ps 9-10 and Nahum 1 only possible) as the main source; Wikipedia kept alongside.",
               "by": "opus",
-              "at": "2026-12-15T20:26:33.651Z"
+              "at": "2026-12-15T20:26:33.651Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "ISBE 'Acrostic' (opened on BibleHub) says 'twelve clear instances in the Old Testament', with Pss 9-10 'probably' and Nahum 1 'possibly' extra, so 'about a dozen... counts vary' is backed; the '13' is gone.",
+                "at": "2026-12-15T20:54:16.965Z"
+              }
             }
           }
         },
@@ -1306,7 +1342,13 @@
               "action": "fixed",
               "note": "Added pulpit-proverbs-31 (opened: 'The representation is that of an ideal woman - the perfect housewife') to the ideal-wife position, and workingpreacher-proverbs-31 (Megan Fullerton Strollo 2024, opened: 'this woman is Woman Wisdom') and theology-of-work-proverbs-31 (opened: Lady Wisdom 'reappears in street clothes' in the last 22 verses) to the Wisdom position.",
               "by": "opus",
-              "at": "2026-12-15T20:26:34.246Z"
+              "at": "2026-12-15T20:26:34.246Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Pulpit Commentary (opened) says 'ideal woman - the perfect housewife'; Strollo at Working Preacher (opened, 2024) says 'This Wonder Woman is none other than Woman Wisdom'; Theology of Work says Lady Wisdom 'reappears in street clothes' (a looser fit but not needed). Body[2] now just says readers differ, which both sides support.",
+                "at": "2026-12-15T20:54:19.319Z"
+              }
             }
           }
         },
