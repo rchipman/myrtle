@@ -176,7 +176,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "True only broadly; 'same order' overstates it (see scripture flag).",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[2] and claims[3] now say Psalm 104 follows Genesis 1 'roughly', not in 'the same order'.",
+              "by": "opus",
+              "at": "2026-12-15T18:12:42.003Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -759,7 +767,15 @@
             "title": "",
             "note": "no confident source; check a siddur or Encyclopaedia Judaica on Psalm 88's liturgical use"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "kept",
+              "note": "Checked: Wikipedia, Psalm 88 (wikipedia-psalm-88) says 'Psalm 88 is recited on Hoshana Rabbah', citing the ArtScroll Tehillim p. 329, and lists it among the Orthodox Six Psalms (3, 38, 63, 88, 103, 143). The statement is a liturgical fact, not a mislabel; the Psalm 27 Elul custom is a different one. Attaching the source is left to pass 5.",
+              "by": "opus",
+              "at": "2026-12-15T18:13:06.959Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["psalms-wikipedia-hermann-gunkel", "wikipedia-psalms"]
@@ -824,7 +840,15 @@
             "title": "",
             "note": "no confident source; check Buber's essay 'The Heart Determines: Psalm 73' in On the Bible"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "kept",
+              "note": "Checked: Wikipedia, Psalm 73 says 'This was the favourite psalm of Martin Buber', citing J. Clinton McCann Jr., A Theological Introduction to the Book of Psalms (Abingdon, 2011), p. 144; Brueggemann's 'centre theologically as well as canonically' is from Message of the Psalms (1984). Both are reported views, fairly worded; attaching the source is left to pass 5.",
+              "by": "opus",
+              "at": "2026-12-15T18:13:18.228Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -1071,7 +1095,15 @@
             "publisher": "Word Books",
             "year": 1983
           },
-          "suggestedSourceExistingId": "je-psalms"
+          "suggestedSourceExistingId": "je-psalms",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[0] now says 'Many read Psalm 118 ... as a king's thanksgiving', since others read it as the community's festal thanksgiving.",
+              "by": "opus",
+              "at": "2026-12-15T18:13:21.132Z"
+            }
+          }
         },
         {
           "where": "body[1]",
@@ -1099,7 +1131,15 @@
             "publisher": "Moody Press",
             "year": 1983
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "card.summary now says 'By most counts, no book is quoted in the New Testament more', matching deeper[2] (counts differ; Isaiah rivals it). claims[4] already gives the 116 of 263 figure as 'one count'. body[2] has the same flat line but lies outside this finding's field; it needs its own fix.",
+              "by": "opus",
+              "at": "2026-12-15T18:13:29.279Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

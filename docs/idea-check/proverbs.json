@@ -478,7 +478,15 @@
             "title": "",
             "note": "no confident source; check a Proverbs commentary introduction on its themes"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "card.summary now says 'Few subjects come up more often in Proverbs than speech' instead of the unsourced 'No subject comes up more'.",
+              "by": "opus",
+              "at": "2026-12-15T18:12:28.912Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -987,7 +995,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": "wikipedia-hezekiah"
+          "suggestedSourceExistingId": "wikipedia-hezekiah",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[2] keeps about 716-687 BC and adds that some date Hezekiah's reign a little earlier (chronologies differ, e.g. c. 727-698 BC).",
+              "by": "opus",
+              "at": "2026-12-15T18:12:34.205Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["talmud-shabbat-30b", "wikipedia-proverbs-26"]
@@ -1167,7 +1183,15 @@
             "title": "",
             "note": "no confident source; check a Bible dictionary entry on acrostics"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[3] now say 'one of about a dozen' acrostics, since counts vary (whether Ps 9-10 is one poem, whether Nahum 1 counts).",
+              "by": "opus",
+              "at": "2026-12-15T18:12:34.909Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

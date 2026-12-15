@@ -40,7 +40,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Claim 3 supports the c. AD 49-50 founding, but 'ten years' assumes a Rome imprisonment; on the Ephesus dating (mid-50s) it is about five years. Write 'Some years earlier'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "stale",
+              "note": "body[0] already says 'Some years earlier' (changed in d50d1f4e, the path source review), not 'ten years'; claims[3] gives only the AD 49-50 founding, which is not in question.",
+              "by": "opus",
+              "at": "2026-12-15T18:12:28.041Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -627,7 +635,15 @@
             "publisher": "Harvard University Press",
             "year": 1917
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] now dates Seneca's letters to 'the early 60s' rather than 'these same years', which assumed the Rome dating of Philippians.",
+              "by": "opus",
+              "at": "2026-12-15T18:12:20.762Z"
+            }
+          }
         }
       ],
       "sourcesCited": [

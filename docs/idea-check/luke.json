@@ -534,7 +534,21 @@
             "publisher": "Deutsche Bibelgesellschaft / United Bible Societies",
             "year": 1994
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[5] is now debated for Luke 24:12 (added later vs original), with the two-men and Jerusalem points kept as its opening line; deeper[0] adds that modern editions print the verse. Opened Wikipedia, Western non-interpolations: 24:12 omitted by D and some Old Latin; since 1968 included in the main text following P75. New source wikipedia-western-non-interpolations.",
+              "by": "opus",
+              "at": "2026-12-15T18:11:20.888Z"
+            },
+            "3": {
+              "action": "fixed",
+              "note": "claims[5] is now debated for Luke 24:12 (added later vs original), with the two-men and Jerusalem points kept as its opening line; deeper[0] adds that modern editions print the verse. Opened Wikipedia, Western non-interpolations: 24:12 omitted by D and some Old Latin; since 1968 included in the main text following P75. New source wikipedia-western-non-interpolations.",
+              "by": "opus",
+              "at": "2026-12-15T18:11:20.889Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -809,7 +823,15 @@
             "publisher": "Catholic Biblical Association",
             "year": 1971
           },
-          "suggestedSourceExistingId": "wikipedia-tax-collector"
+          "suggestedSourceExistingId": "wikipedia-tax-collector",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] drops the flat 'chain of contractors' for Roman Judea (direct taxes there were not farmed after AD 6): Gospel tax collectors mostly gathered tolls and customs, and what a chief tax collector did is uncertain. claims[4] is hedged to match and relabelled speculative.",
+              "by": "opus",
+              "at": "2026-12-15T18:11:32.402Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

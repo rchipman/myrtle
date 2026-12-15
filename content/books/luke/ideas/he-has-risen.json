@@ -12,7 +12,7 @@
   "heads": ["Why look among the dead?", "Nonsense to them"],
   "verses": ["Luke 24:1-3", "Luke 24:4-7", "Luke 24:8-12"],
   "deeper": [
-    "Mark has one young man in a white robe at the tomb, and Luke has two men. Mark's messenger points ahead to Galilee, but Luke keeps all the risen Jesus' appearances in and near Jerusalem. Some scholars think the verse about Peter running to the tomb may have been added later, drawing on John's account.",
+    "Mark has one young man in a white robe at the tomb, and Luke has two men. Mark's messenger points ahead to Galilee, but Luke keeps all the risen Jesus' appearances in and near Jerusalem. Some scholars think the verse about Peter running to the tomb was added later from John's account; modern editions print it, following the oldest copy of Luke.",
     "Whether the tomb was really found empty is debated by historians. N. T. Wright and Dale Allison argue that it was. Géza Vermes saw it as an early tradition but did not read it literally, and Bart Ehrman rejects it. Allison and James Dunn both point to the women as first witnesses as a sign that the story was not invented."
   ],
   "quotes": [
@@ -55,9 +55,27 @@
       "refs": ["Mark 16:5-7"]
     },
     {
-      "text": "Luke has two men at the tomb where Mark has one, and sets the appearances in Jerusalem; the verse about Peter running to the tomb may be an addition drawn from John.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-empty-tomb"]
+      "text": "Luke has two men at the tomb where Mark has one, and sets the appearances in Jerusalem. Was the verse about Peter running to the tomb (24:12) part of Luke from the start?",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-empty-tomb",
+        "wikipedia-western-non-interpolations"
+      ],
+      "positions": [
+        {
+          "label": "Added later",
+          "text": "Some scholars think the verse is an addition drawn from John; Codex Bezae and some Old Latin copies leave it out.",
+          "sources": [
+            "wikipedia-empty-tomb",
+            "wikipedia-western-non-interpolations"
+          ]
+        },
+        {
+          "label": "Original to Luke",
+          "text": "Modern editions print it in the main text, following the early papyrus P75.",
+          "sources": ["wikipedia-western-non-interpolations"]
+        }
+      ]
     },
     {
       "text": "Whether the tomb was found empty is debated.",
