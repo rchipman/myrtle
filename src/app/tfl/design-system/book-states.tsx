@@ -1,5 +1,8 @@
 "use client";
 
+// Ruth's states on the shelf, for the design system's journey specimens
+// (approved from the book-states mock, 2026-12-14).
+
 import { useRef, useState } from "react";
 import { BookAward, type SealTier } from "@/components/myrtle/book-stamp";
 import { BookCelebration } from "@/components/progress/book-celebration";
@@ -67,17 +70,6 @@ export const STATES: State[] = [
     tier: "gold",
     scholar: true,
   },
-];
-
-const LONG = [
-  "Ruth",
-  "Genesis",
-  "Deuteronomy",
-  "Lamentations",
-  "Ecclesiastes",
-  "Song of Songs",
-  "1 Thessalonians",
-  "2 Thessalonians",
 ];
 
 export function Book({ st, i }: { st: State; i: number }) {
@@ -248,56 +240,5 @@ export function Celebrate({
         />
       )}
     </li>
-  );
-}
-
-export function BookStates() {
-  return (
-    <main className="mx-auto max-w-6xl px-6 py-12">
-      <h1 className="font-display text-3xl">
-        A book on the shelf, state by state
-      </h1>
-      <p className="mt-3 max-w-2xl font-reading text-ink-muted">
-        Ruth in each state. Read every chapter to stamp a book, in Explorer or
-        Scholar; reflecting is optional, and an answer on the book of 20 words,
-        or 75 across its answers, sets a small diamond inside the open one
-        (Explorer plus). In Scholar the book test adds a wax seal on top:
-        bronze, silver or gold by the score. The cover shows it in diamonds on
-        the bar (an open one for the stamp, one solid for bronze, two for
-        silver, three for gold), in pewter for the stamp and bronze, silver or
-        gold for a seal; the stamp or seal itself is inside the front cover. Tap
-        a cover to open it.
-      </p>
-      <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-12">
-        {STATES.map((st, i) => (
-          <Book key={st.label} st={st} i={i} />
-        ))}
-      </ul>
-      <h2 className="mt-16 font-display text-2xl">Celebrations</h2>
-      <p className="mt-2 max-w-2xl font-reading text-ink-muted">
-        When a book is won it is lifted off the page and opens to the inside
-        cover. The stamp or seal is pressed on, and it closes as the cover takes
-        its new metal, the bar draws in and the diamonds are drawn. Close it and
-        it is set back down, won. Hover the gold book above for its foil.
-      </p>
-      <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-10">
-        {STEPS.map((st, i) => (
-          <Celebrate key={st.label} st={st} i={i} />
-        ))}
-      </ul>
-      <h2 className="mt-16 font-display text-2xl">Long names</h2>
-
-      <p className="mt-2 max-w-2xl font-reading text-ink-muted">
-        The Explorer stamp on the longest names, where the words run up the
-        sides and meet the stem.
-      </p>
-      <ul className="mt-6 flex flex-wrap gap-8">
-        {LONG.map((name) => (
-          <li key={name} className="flex flex-col items-center gap-2">
-            <BookAward book={name} earned size={170} tilt={0} />
-          </li>
-        ))}
-      </ul>
-    </main>
   );
 }
