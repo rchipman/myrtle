@@ -1,0 +1,1206 @@
+{
+  "book": "judges",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 9,
+    "outside": 52,
+    "unsourced": 28,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 13,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "thorns-in-your-sides",
+      "title": "Thorns in your sides",
+      "fingerprint": "d93f6a83504c",
+      "summary": "Accurate to Judges 1-2; one too-narrow ref; historicity debate rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[1]",
+          "text": "Othniel captured Debir",
+          "issue": "Judg 1:12-13 name the city Kiriath-sepher; the identification with Debir is in Judg 1:11.",
+          "suggestedFix": "Change refs to Judg 1:11-13."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The name Bochim means 'weepers'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers take Joshua as a summary and Judges 1 as a closer look at what was left undone.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; it is fairly attributed to 'many readers', but critical scholars often see two different traditions instead.",
+          "suggestedSource": {
+            "title": "The Book of Judges (NICOT)",
+            "author": "Barry G. Webb",
+            "publisher": "Eerdmans",
+            "year": 2012
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-judges"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Dever finds Judges historically plausible; Grabbe (and Finkelstein) find it too problematic, allowing a historical core.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The Wikipedia page does quote Dever ('ring of truth') and Grabbe, but it is the only source for named scholars' views.",
+          "suggestedSource": {
+            "title": "Ancient Israel: What Do We Know and How Do We Know It?",
+            "author": "Lester L. Grabbe",
+            "publisher": "T&T Clark",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-judges"]
+    },
+    {
+      "id": "the-cycle-of-the-judges",
+      "title": "The cycle of the judges",
+      "fingerprint": "1cb09c230126",
+      "summary": "Accurate; the Alter attribution and a geography gloss are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Cushan-rishathaim was a king from far to the north (text: Aram-naharaim, upper Mesopotamia).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text (Judg 3:8 says Aram-naharaim) with no source; naming Aram-naharaim would be clearer.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary (entry 'Aram-Naharaim')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew shophet means more than a courtroom judge; the judges were mostly military and tribal leaders.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Robert Alter: a judge's authority comes through the Spirit of God, not dynasty, election or appointment.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Named scholar's view with no claim; the Wikipedia Book of Judges page cites Alter 2013 for this.",
+          "suggestedSource": {
+            "title": "Ancient Israel: The Former Prophets: Joshua, Judges, Samuel, and Kings",
+            "author": "Robert Alter",
+            "publisher": "W. W. Norton",
+            "year": 2013
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many scholars see the cycle break down as the book goes on.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-biblical-judges", "wikipedia-book-of-judges"]
+    },
+    {
+      "id": "ehud-the-left-handed",
+      "title": "Ehud the left-handed",
+      "fingerprint": "88b1ace311b4",
+      "summary": "Mostly accurate; 'yearly' tribute and 'near Jericho' slightly off; scholar views lightly sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "brings the yearly tribute",
+          "issue": "Judg 3:15-18 say only that Ehud brought tribute; nothing says it was yearly.",
+          "suggestedFix": "Ehud brings Israel's tribute to the king."
+        },
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "the City of Palms near Jericho",
+          "issue": "The City of Palms is Jericho itself (Deut 34:3), not a place near it.",
+          "suggestedFix": "Eglon has taken the City of Palms, that is, Jericho."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Benjamin means 'son of the right hand', so a left-handed Benjamite is a joke in Hebrew.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Susan Niditch: left-handedness gave Ehud an edge and marks him as an outsider.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Named scholar's view with no claim or source.",
+          "suggestedSource": {
+            "title": "Judges: A Commentary (Old Testament Library)",
+            "author": "Susan Niditch",
+            "publisher": "Westminster John Knox",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Josephus retold the story; in his version Ehud wins Eglon's trust with gifts over time.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate to Antiquities 5.4 but there is no claim or source.",
+          "suggestedSource": {
+            "title": "Antiquities of the Jews, Book 5",
+            "author": "Flavius Josephus (tr. William Whiston)",
+            "publisher": "",
+            "year": 1737
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-antiquities-of-the-jews"
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Coogan reads Ehud as a local folk tale; Webb as an unlikely hero used by God.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars' views are sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Book of Judges (NICOT)",
+            "author": "Barry G. Webb",
+            "publisher": "Eerdmans",
+            "year": 2012
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-judges"
+        }
+      ],
+      "sourcesCited": ["wikipedia-ehud"]
+    },
+    {
+      "id": "deborah-and-barak",
+      "title": "Deborah and Barak",
+      "fingerprint": "95c0d1f045de",
+      "summary": "Accurate; 1Sam 12:11 'Barak' rests on the Greek reading, and Lappidoth note is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "Samuel remembers him as one of the rescuers",
+          "issue": "The Hebrew (MT) of 1Sam 12:11 reads 'Bedan'; BSB's 'Barak' follows the Septuagint and Syriac.",
+          "suggestedFix": "Add: '(in the Greek text; the Hebrew reads Bedan)', or cite only Heb 11:32."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "'Woman of Lappidoth' may name her husband, or mean 'fiery woman' since lappid means torch.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Both readings are fairly presented but there is no claim or source.",
+          "suggestedSource": {
+            "title": "Judges: A Commentary (Old Testament Library)",
+            "author": "Susan Niditch",
+            "publisher": "Westminster John Knox",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Jael as heroine (medieval art, type of Mary, per Wolfthal) or as a survivor (Newsom and Ringe).",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars' views are sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Women's Bible Commentary",
+            "author": "Carol A. Newsom and Sharon H. Ringe (eds.)",
+            "publisher": "Westminster John Knox",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-jael"]
+    },
+    {
+      "id": "the-song-of-deborah",
+      "title": "The Song of Deborah",
+      "fingerprint": "6e3f06d14e74",
+      "summary": "Accurate; body leaves out Machir, so it lists five of the six fighting groups that deeper[0] counts.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Ephraim, Benjamin, Zebulun, Naphtali and Issachar came down",
+          "issue": "Judg 5:14 also names Machir, which is why deeper[0] counts six; as written the body lists five.",
+          "suggestedFix": "Ephraim, Benjamin, Machir, Zebulun, Issachar and Naphtali came down to fight."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Susan Niditch notes that the song celebrates Deborah and Jael and sets them beside Sisera's mother.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Named scholar's view with no claim or source.",
+          "suggestedSource": {
+            "title": "Judges: A Commentary (Old Testament Library)",
+            "author": "Susan Niditch",
+            "publisher": "Westminster John Knox",
+            "year": 2008
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The stars and flooding Kishon may picture a storm that bogged down the chariots.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A common scholarly reading, fairly hedged with 'may', but unsourced.",
+          "suggestedSource": {
+            "title": "Judges, Ruth (New American Commentary)",
+            "author": "Daniel I. Block",
+            "publisher": "Broadman & Holman",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Date of the Song debated: 12th century BC (Coogan), early monarchy (Hendel, Joosten), 10th c. (Finkelstein), 700-450 BC (Frolov).",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested dating question with named scholars is sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "How Old Is the Hebrew Bible? A Linguistic, Textual, and Historical Study",
+            "author": "Ronald Hendel and Jan Joosten",
+            "publisher": "Yale University Press",
+            "year": 2018
+          },
+          "suggestedSourceExistingId": "wikipedia-tanakh"
+        }
+      ],
+      "sourcesCited": ["wikipedia-deborah", "wikipedia-song-of-deborah"]
+    },
+    {
+      "id": "gideon-in-the-winepress",
+      "title": "Gideon in the winepress",
+      "fingerprint": "adc8ba3be133",
+      "summary": "Accurate apart from where the fire came from; the separate-stories remark is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "When fire from the angel's staff burns up his offering",
+          "issue": "Judg 6:21: the angel touched the offering with the tip of his staff, and fire flared from the rock.",
+          "suggestedFix": "When the angel touches the offering with his staff and fire flares from the rock to burn it up, ..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Threshing was usually done on open windy hilltops; a winepress was a pit cut in rock.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on ancient farming with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on threshing and winepresses (e.g. Anchor Bible Dictionary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Grabbe calls the Bible's explanation of Jerubbaal unlikely; the name may mean 'let Baal be great'.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The Wikipedia page does report Grabbe 2007, but it is the only source for a contested etymology.",
+          "suggestedSource": {
+            "title": "Ancient Israel: What Do We Know and How Do We Know It?",
+            "author": "Lester L. Grabbe",
+            "publisher": "T&T Clark",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some scholars think Gideon and Jerubbaal were once heroes of separate stories.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this; the Wikipedia Gideon page attributes it to Amit, Smith and De Vries.",
+          "suggestedSource": {
+            "existing": "wikipedia-gideon"
+          },
+          "suggestedSourceExistingId": "wikipedia-gideon"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A jug fragment of about 3,100 years ago, published in 2021, bears an inscription that appears to read Jerubbaal.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-gideon"]
+    },
+    {
+      "id": "the-fleece",
+      "title": "The fleece",
+      "fingerprint": "f8fea379be98",
+      "summary": "Accurate to the text; the cited source does not mention the book of hours.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers see the fleece as weak faith; others see God's patience.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This reading is fairly attributed to readers but has no claim or source.",
+          "suggestedSource": {
+            "title": "Judges, Ruth (New American Commentary)",
+            "author": "Daniel I. Block",
+            "publisher": "Broadman & Holman",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Put out a fleece' is an English phrase for asking God for a sign before deciding.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A Netherlandish book of hours of about 1500 uses Gideon's fleece as a picture of the Virgin Mary.",
+          "claim": 4,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "wrong",
+          "note": "Fleece-as-Mary typology is well known, but the cited Wikipedia Gideon page does not mention this manuscript, so the specific item is unverified.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; cite the holding library's or museum's own catalogue page for the manuscript"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-gideon"]
+    },
+    {
+      "id": "gideons-three-hundred",
+      "title": "Gideon's three hundred",
+      "fingerprint": "5ebe8d7893d7",
+      "summary": "Accurate; the one outside claim is sourced and checks out.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Gideons International, founded in 1899, uses a two-handled pitcher and torch as its emblem.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-gideon"]
+    },
+    {
+      "id": "the-lord-will-rule-over-you",
+      "title": "The LORD will rule over you",
+      "fingerprint": "c48be6661d8b",
+      "summary": "Accurate; the 'lives like a king' reading and the name meaning are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Gideon lives like a king; his son's name Abimelech means 'my father is king'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common reading, softly put ('the story suggests'), but unsourced; some take 'my father' to be God and Gideon's refusal as sincere.",
+          "suggestedSource": {
+            "title": "Judges, Ruth (New American Commentary)",
+            "author": "Daniel I. Block",
+            "publisher": "Broadman & Holman",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "An ephod was a high priest's garment, but here it seems to be an object of worship.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ephod"]
+    },
+    {
+      "id": "the-thornbush-king",
+      "title": "The thornbush king",
+      "fingerprint": "e0dfe9ba9fab",
+      "summary": "Accurate; fable genre, plant lore and name meaning are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "A thornbush gives no real shade and burns easily.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on the plant with no claim or source.",
+          "suggestedSource": {
+            "title": "Judges, Ruth (New American Commentary)",
+            "author": "Daniel I. Block",
+            "publisher": "Broadman & Holman",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jotham's fable is one of very few Hebrew Bible stories where plants or animals speak.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A genre judgment with no claim or source.",
+          "suggestedSource": {
+            "existing": "wikipedia-jothams-parable"
+          },
+          "suggestedSourceExistingId": "wikipedia-jothams-parable"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Abimelech's name means 'my father is king'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew name meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Buber: most forceful anti-monarchical text; Diffey: a curse on Abimelech, not on kingship.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars' views are sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Kingship of God",
+            "author": "Martin Buber",
+            "publisher": "Harper & Row",
+            "year": 1967
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-jothams-parable"]
+    },
+    {
+      "id": "jephthahs-vow",
+      "title": "Jephthah's vow",
+      "fingerprint": "b951509acb79",
+      "summary": "Accurate; the rabbinic and Handel notes are correct but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud: Jephthah asked improperly; Rashi: he should have gone to the high priest to be released.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Rabbinic tradition, correctly attributed, but with no claim or source.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Taanit 4a; Rashi on Judges 11",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-rashi"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Phyllis Trible's Texts of Terror (1984) includes Jephthah's daughter among four stories of suffering women.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Handel's last oratorio, Jephtha (1751), follows an older play and has an angel stop the sacrifice.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception history with no claim or source.",
+          "suggestedSource": {
+            "title": "Handel's Dramatic Oratorios and Masques",
+            "author": "Winton Dean",
+            "publisher": "Oxford University Press",
+            "year": 1959
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Chrysostom: she was sacrificed, as a warning against rash vows; Kimhi and Gersonides: she was kept apart unmarried.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Tradition views are sourced only to Wikipedia; the primary commentaries are readily available.",
+          "suggestedSource": {
+            "title": "Radak on Judges 11",
+            "author": "David Kimhi",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["trible-texts-of-terror", "wikipedia-jephthah"]
+    },
+    {
+      "id": "shibboleth",
+      "title": "Say Shibboleth",
+      "fingerprint": "ee81f6a02c8b",
+      "summary": "Accurate; the pronunciation debate rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Shibboleth is Hebrew for an ear of grain, or sometimes a stream.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word meaning is not covered by a claim; claim 4 covers only the English sense.",
+          "suggestedSource": {
+            "existing": "wikipedia-shibboleth"
+          },
+          "suggestedSourceExistingId": "wikipedia-shibboleth"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In English a shibboleth is a word or custom that marks who belongs.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Speiser: a sound Ephraimites could not say; Hendel: they heard the sound as s and copied it.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A technical linguistic debate is sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Sibilants and shibbolet (Judges 12:6)",
+            "author": "Ronald S. Hendel",
+            "publisher": "Bulletin of the American Schools of Oriental Research 301",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-shibboleth"]
+    },
+    {
+      "id": "a-nazirite-from-the-womb",
+      "title": "A Nazirite from the womb",
+      "fingerprint": "f62d87fdadb7",
+      "summary": "Mostly accurate; Samuel is not called a Nazirite in 1Sam 1:11, and Judg 14:4 is applied loosely.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "for life, like Samuel's (Num 6:1-8; 1Sam 1:11)",
+          "issue": "1Sam 1:11 has the lifelong no-razor vow but does not use the word Nazirite (only the Septuagint and a Qumran copy add it).",
+          "suggestedFix": "Samson's was for life, and Hannah makes a similar lifelong no-razor vow for Samuel (1Sam 1:11)."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "and yet the text says the LORD was seeking an occasion",
+          "issue": "Judg 14:4 refers to Samson's demand for a Philistine wife, not to the honey or the feast.",
+          "suggestedFix": "...and yet, of his wish to marry a Philistine, the text says the LORD was seeking an occasion against the Philistines (Judg 14:4)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Most Nazirite vows were for a set time.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Implied by Num 6:13 and spelled out in later Jewish law, but there is no claim or source.",
+          "suggestedSource": {
+            "title": "Mishnah Nazir 1:3",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-mishnah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A 2012 seal from Beth Shemesh, 11th-12th century BC, shows a man beside a lion-like animal.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Samson as sun myth (now out of favor) or as a Near Eastern folk hero; Sasson calls him a comic hero.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia only; it says the folk-hero view is 'far more popular among current scholars', not 'most scholars', so the position slightly overstates it.",
+          "suggestedSource": {
+            "title": "Samson: A Secret Betrayed, a Vow Ignored",
+            "author": "James L. Crenshaw",
+            "publisher": "John Knox Press",
+            "year": 1978
+          },
+          "suggestedSourceExistingId": "wikipedia-samson"
+        }
+      ],
+      "sourcesCited": ["wikipedia-samson"]
+    },
+    {
+      "id": "samson-and-delilah",
+      "title": "Samson and Delilah",
+      "fingerprint": "044a1f059c5f",
+      "summary": "Accurate; the Exum attribution and arts list are unsourced; Mariottini rests on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "J. Cheryl Exum calls the arguments about Delilah's people inconclusive.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The text indeed never names her people, but the Exum attribution has no claim or source and the Wikipedia Samson page does not mention it.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Exum's own published work on Samson's women for this remark"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Milton's Samson Agonistes, Handel's Samson and Saint-Saens's Samson et Dalila (1877).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception history with no claim or source.",
+          "suggestedSource": {
+            "existing": "wikipedia-samson"
+          },
+          "suggestedSourceExistingId": "wikipedia-samson"
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Augustine: the Spirit secretly told Samson to do it; Mariottini: it was personal revenge.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Augustine is well sourced (City of God 1.21), but Mariottini rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; cite Mariottini's own published piece or a commentary that discusses Samson's death as revenge"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["augustine-city-of-god-1", "wikipedia-samson"]
+    },
+    {
+      "id": "no-king-in-israel",
+      "title": "No king in Israel",
+      "fingerprint": "b6dbeec2850a",
+      "summary": "Accurate; dating gloss and Tel Dan Stele unsourced; scholarly debate on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Captivity of the land' usually means the Assyrian conquest of 733/732 BC; a few read it as the ark's capture.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating and a textual-emendation view with no claim or source.",
+          "suggestedSource": {
+            "title": "Judges, Ruth (New American Commentary)",
+            "author": "Daniel I. Block",
+            "publisher": "Broadman & Holman",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Tel Dan has a city gate from about 1750 BC.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Tel Dan Stele, found there, mentions the House of David.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the stele; claim 5 covers only the gate.",
+          "suggestedSource": {
+            "existing": "wikipedia-tel-dan"
+          },
+          "suggestedSourceExistingId": "wikipedia-tel-dan"
+        },
+        {
+          "where": "claims[6]",
+          "statement": "The Micah story critiques the later shrine at Dan, or argues for kingship.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Book of Judges",
+            "author": "Marc Zvi Brettler",
+            "publisher": "Routledge",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-judges"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-judges",
+        "wikipedia-micahs-idol",
+        "wikipedia-tel-dan"
+      ]
+    },
+    {
+      "id": "the-levite-and-his-concubine",
+      "title": "The crime at Gibeah",
+      "fingerprint": "6bc0f0609969",
+      "summary": "Accurate except that it states when the woman died as fact; the pilegesh definition is rabbinic.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "At dawn she collapses at the door and dies.",
+          "issue": "Judg 19:26-28 leave it unclear when she died ('there was no response'); only the Levite's later account (20:5) says she died, and the Greek text adds that she was dead.",
+          "suggestedFix": "At dawn she collapses at the door. When the Levite tells her to get up, there is no answer."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "A concubine (pilegesh) was a wife of lower rank, without a full wife's marriage contract.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "The marriage-contract distinction is the Talmud's definition (Sanhedrin 21a), so claim 6 should attribute it to rabbinic tradition rather than label it consensus about the biblical period.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Phyllis Trible counts the concubine among her texts of terror.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The story deliberately echoes Sodom in Genesis 19.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A scholarly judgment that the echo is deliberate, with no claim or source.",
+          "suggestedSource": {
+            "title": "Judges, Ruth (New American Commentary)",
+            "author": "Daniel I. Block",
+            "publisher": "Broadman & Holman",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jewish tradition links the Shiloh dances to Tu B'Av, now a romantic holiday in Israel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate tradition with no claim or source.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Taanit 30b-31a; Mishnah Taanit 4:8",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-mishnah"
+        },
+        {
+          "where": "claims[7]",
+          "statement": "These chapters are read as an appendix arguing for a king, or as a late, anti-Benjamin (anti-Saul) story (Amit).",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars' views are sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Hidden Polemics in Biblical Narrative",
+            "author": "Yairah Amit",
+            "publisher": "Brill",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "trible-texts-of-terror",
+        "wikipedia-battle-of-gibeah",
+        "wikipedia-book-of-judges",
+        "wikipedia-pilegesh"
+      ]
+    }
+  ]
+}

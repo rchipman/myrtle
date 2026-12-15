@@ -1,0 +1,1110 @@
+{
+  "book": "luke",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 5,
+    "outside": 56,
+    "unsourced": 12,
+    "inaccurate": 1,
+    "labelIssues": 3,
+    "weakSources": 6,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "father-forgive-them",
+      "title": "Father, forgive them",
+      "fingerprint": "7a0c950b8d29",
+      "summary": "Accurate to Luke 23; textual note on 23:34 gives only Ehrman's side of a two-sided debate and leans on one encyclopedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Christians count seven sayings from the cross; three are found only in Luke.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Since the 1500s the seven sayings have often been the theme of Good Friday sermons.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some early manuscripts of Luke lack 'Father, forgive them'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A textual-criticism point resting only on Wikipedia; a standard textual commentary would serve better.",
+          "suggestedSource": {
+            "title": "A Textual Commentary on the Greek New Testament (2nd ed.)",
+            "author": "Bruce M. Metzger",
+            "publisher": "Deutsche Bibelgesellschaft / United Bible Societies",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Bart Ehrman argues scribes deliberately removed the prayer (second century).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed and labelled debated, but the positions omit the main alternative view that the prayer was a later addition (Metzger's committee bracketed it); position[0] is a fact, not a position.",
+          "suggestedSource": {
+            "title": "Misquoting Jesus",
+            "author": "Bart D. Ehrman",
+            "publisher": "HarperSanFrancisco",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Later tradition named the penitent thief Dismas (Acts of Pilate / Gospel of Nicodemus).",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "An Orthodox prayer before Communion ends with 'Remember me, O Lord, in your kingdom'.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-penitent-thief",
+        "wikipedia-sayings-of-jesus-on-the-cross"
+      ]
+    },
+    {
+      "id": "good-news-to-the-poor",
+      "title": "Good news to the poor",
+      "fingerprint": "b4ec5ed82662",
+      "summary": "Sound; jubilee summary overstates who went free.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "slaves were to go free",
+          "issue": "Lev 25:39-41 releases Israelites who had sold themselves into service; Lev 25:44-46 says foreign slaves could be kept for life. The jubilee did not free all slaves.",
+          "suggestedFix": "Every fiftieth year, Israelites who had sold themselves into service were to go free and land was to return to its families."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Luke moves the Nazareth rejection to the start of Jesus' Galilean ministry; Mark and Matthew place it later.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Mark Allan Powell reads the scene as Luke's introduction to the whole Gospel.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The jubilee came every fiftieth year: servants freed, some debts forgiven, land returned.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Claim 6's 'some debts were forgiven' is explicit only for the seventh-year release (Deut 15:1-2); Lev 25 implies it through land return, so wording could be tightened.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "No cliff drops from Nazareth itself; local tradition points to Mount Precipice.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-jubilee-biblical",
+        "wikipedia-rejection-of-jesus"
+      ]
+    },
+    {
+      "id": "the-good-samaritan",
+      "title": "The good Samaritan",
+      "fingerprint": "c008aecb680f",
+      "summary": "Scripture accurate; the Jerusalem-Jericho elevation figures are wrong (taken from an MLK speech quoted on Wikipedia).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The road drops from about 1,200 ft above sea level to about 2,200 ft below.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "The figures come from Martin Luther King Jr.'s speech as quoted in the Wikipedia article, not from the article's own data; Jerusalem is about 2,500 ft (c. 750 m) above sea level and Jericho about 850 ft (c. 260 m) below, a drop of roughly 3,300 ft.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary (entries 'Jericho' and 'Jerusalem')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-jericho"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Jerusalem-Jericho road was known as dangerous.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Jews and Samaritans of the time were generally hostile to each other.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Priest and Levite may have avoided a seemingly dead man to stay ritually clean.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Origen and Augustine read the parable as allegory: wounded man Adam, Samaritan Christ.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Good Samaritan laws protect people who help the injured or ill.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-parable-of-the-good-samaritan"]
+    },
+    {
+      "id": "zechariah-in-the-temple",
+      "title": "A priest struck silent",
+      "fingerprint": "3fca4e1da675",
+      "summary": "Accurate; one canon-order nuance and three unsourced background statements.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "The last book of the Old Testament",
+          "issue": "Malachi (Mal 4:5-6) is last in the Christian Old Testament order; in the Hebrew Bible's order Chronicles comes last.",
+          "suggestedFix": "The last book of the Old Testament, in Christian Bibles, ends with a promise..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Because there were many priests, the honour of burning incense was given by lot.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on temple practice (cf. Mishnah Tamid 5:2) with no covering claim or source; Luke 1:9 itself only says lots were the custom.",
+          "suggestedSource": {
+            "title": "The Gospel According to Luke I-IX (Anchor Bible 28)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1981
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Childlessness was often felt as shame at that time.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced social-history statement, though Luke 1:25 supports it.",
+          "suggestedSource": {
+            "title": "The Gospel According to Luke I-IX (Anchor Bible 28)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1981
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Luke tells Elizabeth's story in the line of Sarah, Rachel and Hannah.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Literary reading stated without a claim or source.",
+          "suggestedSource": {
+            "title": "The Birth of the Messiah",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "deep-water",
+      "title": "Put out into deep water",
+      "fingerprint": "6b82e6feb30f",
+      "summary": "Accurate; boat find well sourced; two minor unsourced background points.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Lake of Gennesaret is another name for the Sea of Galilee.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geographic identification with no claim; uncontroversial.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary (entry 'Galilee, Sea of')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Luke adds the great catch to Mark's shorter call story.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Assumes Luke reworked Mark (Markan priority), a mainstream but scholarly view, with no claim.",
+          "suggestedSource": {
+            "title": "The Gospel According to Luke I-IX (Anchor Bible 28)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1981
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The catch in John 21 seems to echo the first catch in Luke 5.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "1986 Galilee boat, about 27 ft, dated c. 50 BC to mid-1st century AD, not tied to Jesus.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-miraculous-catch-of-fish",
+        "wikipedia-sea-of-galilee-boat"
+      ]
+    },
+    {
+      "id": "gabriel-and-mary",
+      "title": "Gabriel comes to Mary",
+      "fingerprint": "cf23af87df4c",
+      "summary": "Accurate; Latin etymology and 'small town' unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Nazareth was a small town.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Archaeological characterization with no claim; Luke 1:26 only says 'a town'.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary (entry 'Nazareth')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-nazareth"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Annunciation' comes from the Latin for 'announcement'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Etymology not covered by claim 3.",
+          "suggestedSource": {
+            "existing": "wikipedia-annunciation"
+          },
+          "suggestedSourceExistingId": "wikipedia-annunciation"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many churches keep the Annunciation on 25 March, nine months before Christmas.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-annunciation"]
+    },
+    {
+      "id": "he-has-risen",
+      "title": "He is not here; he has risen",
+      "fingerprint": "4dd3cd510ae7",
+      "summary": "Scripture accurate; claim 5 labels a minority textual view on Luke 24:12 as consensus.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Some scholars think Luke 24:12 (Peter at the tomb) was added later from John.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Claim 5 bundles this into a 'consensus' claim; most modern textual critics accept 24:12 as original (it is in P75 and the major uncials), so it is a minority view and should be labelled debated, as the body's 'some scholars' already implies.",
+          "suggestedSource": {
+            "title": "A Textual Commentary on the Greek New Testament (2nd ed.)",
+            "author": "Bruce M. Metzger",
+            "publisher": "Deutsche Bibelgesellschaft / United Bible Societies",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Historicity of the empty tomb debated: Wright, Allison, Dunn for; Vermes non-literal; Ehrman against.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars' positions rest only on a general encyclopedia; cite their own works.",
+          "suggestedSource": {
+            "title": "Resurrecting Jesus",
+            "author": "Dale C. Allison Jr.",
+            "publisher": "T&T Clark",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": ["wikipedia-empty-tomb"]
+    },
+    {
+      "id": "lost-and-found",
+      "title": "Lost and found",
+      "fingerprint": "4feb7916fb4a",
+      "summary": "Accurate; liturgical and reception claims all sourced and correct.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The prodigal son is the third parable in a set with the lost sheep and lost coin.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Orthodox Sunday of the Prodigal Son before Lent; Catholic and RCL read it on Lent 4, Year C.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Pesikta Rabbati: a king tells his son to return as far as he can and he will come the rest.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rembrandt painted the son's return in the 1660s, near the end of his life.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-parable-of-the-prodigal-son"]
+    },
+    {
+      "id": "beginning-with-moses",
+      "title": "Beginning with Moses",
+      "fingerprint": "690d42edc283",
+      "summary": "Accurate; claim 3 is plain scripture mislabelled consensus; two light unsourced remarks.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "Luke names one of the two disciples, Cleopas",
+          "issue": "This is stated in the text itself (Luke 24:18), yet it is labelled consensus with no ref.",
+          "suggestedFix": "Label it scripture with ref Luke 24:18."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many guesses have been made about the unnamed second disciple.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history remark not covered by claim 3.",
+          "suggestedSource": {
+            "existing": "wikipedia-road-to-emmaus-appearance"
+          },
+          "suggestedSourceExistingId": "wikipedia-road-to-emmaus-appearance"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Law, Prophets and Psalms name the Scriptures of Jesus' day in three parts.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Canon-history statement with no claim; scholars debate how settled the third division was in the 1st century.",
+          "suggestedSource": {
+            "title": "The Biblical Canon: Its Origin, Transmission, and Authority",
+            "author": "Lee Martin McDonald",
+            "publisher": "Hendrickson",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-road-to-emmaus-appearance"]
+    },
+    {
+      "id": "blessed-are-you-who-are-poor",
+      "title": "Blessed are you who are poor",
+      "fingerprint": "4c9ac540de52",
+      "summary": "Accurate and well labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Called the Sermon on the Plain; much matches Matthew's Sermon on the Mount (Matt 5-7).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Matthew's Beatitudes are usually counted as eight.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Matthew's 'poor in spirit' read as inner state; Luke's as material poverty.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-beatitudes", "wikipedia-sermon-on-the-plain"]
+    },
+    {
+      "id": "marys-song",
+      "title": "Two mothers and a song",
+      "fingerprint": "1d6b98f71217",
+      "summary": "Accurate; Latin name of the Magnificat unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The song is called the Magnificat from its first Latin word.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Etymology not covered by claim 3.",
+          "suggestedSource": {
+            "existing": "wikipedia-magnificat"
+          },
+          "suggestedSourceExistingId": "wikipedia-magnificat"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many churches have sung it every evening for centuries at Vespers or Evensong.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-magnificat"]
+    },
+    {
+      "id": "zacchaeus",
+      "title": "Zacchaeus comes down",
+      "fingerprint": "00da104feace",
+      "summary": "Scripture accurate; tax-farming background is oversimplified and labelled consensus.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Taxes in Roman Judea were collected by a chain of contractors; Zacchaeus profited from those below.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "After AD 6 Judea's direct taxes were not farmed out; tax collectors in the Gospels were mostly toll and customs contractors, and what 'chief tax collector' meant is uncertain, so this should be hedged rather than stated as consensus.",
+          "suggestedSource": {
+            "title": "Tax Collectors and Sinners: An Attempt at Identification (Catholic Biblical Quarterly 33)",
+            "author": "John R. Donahue",
+            "publisher": "Catholic Biblical Association",
+            "year": 1971
+          },
+          "suggestedSourceExistingId": "wikipedia-tax-collector"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jericho was the center of a rich balsam trade, so a customs post there brought wealth.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Apostolic Constitutions (300s) name Zacchaeus first bishop of Caesarea.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Orthodox churches read the Zacchaeus story on a pre-Lenten Sunday.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-zacchaeus"]
+    },
+    {
+      "id": "his-name-is-john",
+      "title": "His name is John",
+      "fingerprint": "59467cb1c151",
+      "summary": "Accurate; Latin name of the Benedictus unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The song is called the Benedictus from its first Latin word, 'Blessed'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Etymology not covered by claim 3.",
+          "suggestedSource": {
+            "existing": "wikipedia-benedictus"
+          },
+          "suggestedSourceExistingId": "wikipedia-benedictus"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many churches say or sing it every morning.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-benedictus"]
+    },
+    {
+      "id": "no-room",
+      "title": "No room",
+      "fingerprint": "cb0e5649b840",
+      "summary": "Careful and well labelled; 'among the animals' goes beyond the text, and the 25 December wording is loose.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "a borrowed corner among the animals",
+          "issue": "Luke 2:7 mentions only a manger; no animals are named, and deeper[2] itself notes the ox and donkey are later tradition.",
+          "suggestedFix": "The king of David's line begins life laid in a feeding trough."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Kataluma is the same word Luke uses for the guest room in Luke 22:11.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many scholars now picture a crowded family house, not an inn turning them away.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus dates Quirinius' census to AD 6, a decade after Herod; no agreed reconciliation.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Jesus' birth year is uncertain: most say 6-4 BC; some say 3-2 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Ox and donkey came into Christmas scenes later, from Isaiah 1:3.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "25 December comes from the 4th century; the Gospels give no date.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Claim 5's wording (celebration first recorded in 4th-century Rome) is exact; deeper[2]'s 'comes from the 4th century' is loose, since 25 December was proposed as the date earlier (e.g. 3rd-century writers).",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-census-of-quirinius",
+        "wikipedia-christmas",
+        "wikipedia-date-of-birth-of-jesus",
+        "wikipedia-nativity-of-jesus"
+      ]
+    },
+    {
+      "id": "shepherds-and-angels",
+      "title": "Shepherds and angels",
+      "fingerprint": "db07535f1fb0",
+      "summary": "Accurate; the 'Luke contrasts Augustus' reading is labelled but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Augustus hailed as saviour bringing peace; Priene inscription (c. 9 BC) calls his birthday the beginning of good news.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers think Luke sets the true Saviour and peace against the emperor's.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly reading, properly attributed but with no claim or source.",
+          "suggestedSource": {
+            "title": "The Gospel of Luke (NICNT)",
+            "author": "Joel B. Green",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel-of-luke"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Gloria in excelsis Deo opens one of the oldest Christian hymns, still sung.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-gloria-in-excelsis",
+        "wikipedia-priene-calendar-inscription"
+      ]
+    },
+    {
+      "id": "simeon-and-anna",
+      "title": "Simeon and Anna",
+      "fingerprint": "4fcd2e67b405",
+      "summary": "Accurate except that Simeon's old age is inferred, not stated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "An old man named Simeon",
+          "issue": "Luke 2:25-29 calls Simeon righteous and devout but never gives his age; old age is inferred from 2:26 and 2:29. The same goes for 'old Simeon' (card) and 'Two faithful old people' (body[2]). Anna's age is stated (2:36-37).",
+          "suggestedFix": "A devout man named Simeon, who had been promised he would not die before seeing the Lord's Christ, was waiting there. (Card: 'devout Simeon'.)"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Simeon's song is the Nunc dimittis ('Now you dismiss'), said or sung at the close of day.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many churches keep the Presentation, or Candlemas, on 2 February, forty days after Christmas.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-nunc-dimittis",
+        "wikipedia-presentation-of-jesus"
+      ]
+    }
+  ]
+}

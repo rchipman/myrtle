@@ -1,0 +1,881 @@
+{
+  "book": "1-timothy",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 0,
+    "scriptureSmall": 3,
+    "outside": 45,
+    "unsourced": 16,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 9,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "myths-and-endless-genealogies",
+      "title": "Myths and endless genealogies",
+      "fingerprint": "4fec4687ca2d",
+      "summary": "Accurate to 1 Tim 1:1-11; arsenokoitai debate labelled but Wikipedia-only; first-attestation and slavery-debate remarks unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Mary Hinkle Shore notes most of the vice list in 1:9-10 follows the Ten Commandments.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "andrapodistes meant a slave dealer or kidnapper; KJV 'menstealers', NASB 'kidnappers'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom saw Jewish ancestor lists used to seem learned; Calvin compared Greek scholars tracing Achilles' and Ajax's ancestry.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "1:10 and 6:1-2 were later weighed in Christian arguments about slavery.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but no claim in this idea covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-christian-views-on-slavery"
+          },
+          "suggestedSourceExistingId": "wikipedia-christian-views-on-slavery"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "arsenokoitai is first attested in Paul (here and 1 Cor 6:9); KJV rendered it 'them that defile themselves with mankind'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Not stated in any claim; claim 5 covers only the debate over meaning.",
+          "suggestedSource": {
+            "existing": "wikipedia-arsenokoites"
+          },
+          "suggestedSourceExistingId": "wikipedia-arsenokoites"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Meaning of arsenokoitai debated: Scroggs (and Luther) pederasty, Martin 'no one knows', Scobie and Via same-sex acts generally.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but a contested scholarly question backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Sex and the Single Savior: Gender and Sexuality in Biblical Interpretation",
+            "author": "Dale B. Martin",
+            "publisher": "Westminster John Knox Press",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "biblehub-strongs-405",
+        "calvin-commentary-timothy",
+        "chrysostom-homily-1-1-timothy",
+        "enterthebible-1-timothy",
+        "wikipedia-arsenokoites",
+        "wikipedia-homosexuality-and-christianity"
+      ]
+    },
+    {
+      "id": "the-worst-of-sinners",
+      "title": "The worst of sinners",
+      "fingerprint": "7534b23dd09a",
+      "summary": "Accurate to 1 Tim 1:12-20 apart from 'mercy anyway' wording; Edwards and Satan-handing points rest on Wikipedia; 'known by heart' view unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "God showed him mercy anyway",
+          "issue": "1 Tim 1:13 links the mercy to his ignorance ('yet because I had acted in ignorance and unbelief, I was shown mercy'); 'anyway' reads as if mercy came despite the ignorance.",
+          "suggestedFix": "Paul says he acted in ignorance and unbelief, and because of that he was shown mercy."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The 'trustworthy saying' formula marks sayings the early church already knew by heart.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed ('Many readers think') but no claim or source covers it; claim 1 covers only the count.",
+          "suggestedSource": {
+            "title": "The Faithful Sayings in the Pastoral Letters",
+            "author": "George W. Knight III",
+            "publisher": "J. H. Kok",
+            "year": 1968
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Reading 1 Tim 1:17 gave the young Jonathan Edwards 'a sense of the glory of the Divine Being'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate (Edwards's Personal Narrative), but cited only to a general Wikipedia article on the letter.",
+          "suggestedSource": {
+            "title": "Letters and Personal Writings (The Works of Jonathan Edwards, vol. 16), containing the Personal Narrative",
+            "author": "Jonathan Edwards, ed. George S. Claghorn",
+            "publisher": "Yale University Press",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Handing over to Satan read as excommunication by many, as bodily suffering by others.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but an exegetical debate backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Letters to Timothy and Titus (NICNT)",
+            "author": "Philip H. Towner",
+            "publisher": "Eerdmans",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-first-epistle-to-timothy",
+        "wikipedia-hymenaeus"
+      ]
+    },
+    {
+      "id": "one-mediator",
+      "title": "One God, one mediator",
+      "fingerprint": "f02334f83d08",
+      "summary": "Accurate to 1 Tim 2:1-7; Polycarp, Chrysostom and Calvin well sourced from primary texts; persecution remark unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The rulers of the day were not believers and some would soon turn on the church.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical background with no claim or source.",
+          "suggestedSource": {
+            "title": "Martyrdom and Persecution in the Early Church",
+            "author": "W. H. C. Frend",
+            "publisher": "Blackwell",
+            "year": 1965
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Polycarp, early in the 100s, told the Philippians to pray for kings, potentates, princes and persecutors.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom (c. 400) read 2:4 as God willing all to be saved and urged prayer for all, even heretics, not persecution.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin (1548) read 'all' as classes of people, not individuals; the two readings still divide Christians.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-timothy",
+        "chrysostom-homily-7-1-timothy",
+        "polycarp-to-the-philippians"
+      ]
+    },
+    {
+      "id": "women-in-worship",
+      "title": "Women in worship",
+      "fingerprint": "7bccd14eaca0",
+      "summary": "Scripture accurate and the debates are labelled; but Matthew Poole is misassigned to the 'safe in childbirth' view, the authentein debate is unsourced, and most debates rest on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 8,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "In wealthy Ephesus, showy dress could divide rich from poor.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background interpretation with no claim or source.",
+          "suggestedSource": {
+            "title": "The Letters to Timothy and Titus (NICNT)",
+            "author": "Philip H. Towner",
+            "publisher": "Eerdmans",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Complementarians (Knight, Schreiner) see a lasting rule; egalitarians (Bilezikian, Spencer) a local rule for untaught women in Ephesus.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but a major contested question backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Two Views on Women in Ministry (Counterpoints)",
+            "author": "James R. Beck (ed.)",
+            "publisher": "Zondervan",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "The Catholic and Orthodox churches cite the passage in reserving the priesthood to men.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Church teaching cited only via Wikipedia; the Ignatius Study Bible aside in claims[1].position[2] is unclear and unsupported by a cited Catholic document.",
+          "suggestedSource": {
+            "title": "Inter Insigniores: Declaration on the Question of the Admission of Women to the Ministerial Priesthood",
+            "author": "Congregation for the Doctrine of the Faith",
+            "publisher": "Holy See",
+            "year": 1976
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "'Saved through childbearing': Ellicott and Gill read birth of Christ; Matthew Poole safe delivery; Bengel and Meyer living out a woman's calling.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "The cited Bible Hub page shows Poole's main reading is faithful duty amid childbirth (he only mentions physical safety in passing), and Ellicott's surface reading is the calling of motherhood with the Incarnation as a 'deeper reference'; drop Poole from the 'kept safe' view and soften Ellicott.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Kroegers (1992) proposed an Artemis-linked local error; Marshall, Strelan and Schreiner said such a teaching cannot be shown.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but a contested scholarly question backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Pastoral Epistles (ICC)",
+            "author": "I. Howard Marshall",
+            "publisher": "T&T Clark",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-pastoral-epistles"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "authentein debated: Knight (1984) 'have authority'; Kostenberger (1995) both verbs positive; Wilshire 'instigate violence' or domineer.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Presented as a debate, but no claim or source covers this paragraph.",
+          "suggestedSource": {
+            "title": "Women in the Church: A Fresh Analysis of 1 Timothy 2:9-15",
+            "author": "Andreas J. Kostenberger, Thomas R. Schreiner and H. Scott Baldwin (eds.)",
+            "publisher": "Baker",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Chrysostom: 'The woman taught once, and ruined all', yet childrearing gives women another opportunity of salvation.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Calvin read the childbearing line broadly, as enduring the distresses of a mother's calling.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "biblehub-commentaries-1-timothy-2-15",
+        "calvin-commentary-timothy",
+        "chrysostom-homily-9-1-timothy",
+        "wikipedia-1-timothy-2-12",
+        "wikipedia-christian-egalitarianism",
+        "wikipedia-complementarianism",
+        "wikipedia-first-epistle-to-timothy",
+        "wikipedia-ordination-of-women"
+      ]
+    },
+    {
+      "id": "overseers-and-deacons",
+      "title": "Overseers and deacons",
+      "fingerprint": "696a323c37c8",
+      "summary": "Mostly accurate; Phoebe called 'a deacon' as fact though BSB has 'servant'; etymologies, Didache/1 Clement, Pliny, monepiscopacy and women-deacon history unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 10,
+        "unsourced": 6,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Paul calls Phoebe a deacon of the church",
+          "issue": "Rom 16:1 uses diakonos, which the BSB (shown in whereToRead) renders 'servant'; whether it names an office is part of the very debate the paragraph describes.",
+          "suggestedFix": "In Romans 16:1 Paul calls Phoebe a diakonos, 'servant' or 'deacon', of the church at Cenchreae."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "In the NT 'overseer' and 'elder' name the same leaders; Jerome: 'a presbyter is the same as a bishop'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "In time one bishop led each city's church.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical development not covered by any claim.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "body[3]",
+          "statement": "Churches build leadership on these verses in three ways: bishops, elders, or congregation.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "'The women' in 3:11 may be deacons' wives or women deacons; Clement of Alexandria read women deacons.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but an exegetical debate backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Letters to Timothy and Titus (NICNT)",
+            "author": "Philip H. Towner",
+            "publisher": "Eerdmans",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "episkopos gives 'bishop', presbyteros 'priest', diakonos 'deacon'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word-history claim with no claim or source.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Didache and 1 Clement still speak of overseers or presbyters and deacons.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Didache 15; 1 Clement 42-44) but unsourced.",
+          "suggestedSource": {
+            "title": "The Apostolic Fathers: Greek Texts and English Translations",
+            "author": "Michael W. Holmes",
+            "publisher": "Baker Academic",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chrysostom: 'husband of one wife' forbids more than one wife, does not require marriage.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some churches read the phrase as barring remarried men, others as calling for marital faithfulness.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Presented as differing readings, but no claim or source covers them.",
+          "suggestedSource": {
+            "title": "Pastoral Epistles (Word Biblical Commentary 46)",
+            "author": "William D. Mounce",
+            "publisher": "Thomas Nelson",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-pastoral-epistles"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Pliny the Younger, early in the 100s, wrote of two maid-servants the Christians called deacons (ministrae).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Letters 10.96, c. 112) but unsourced.",
+          "suggestedSource": {
+            "title": "Letters, Volume II: Books 8-10. Panegyricus (Loeb Classical Library 59)",
+            "author": "Pliny the Younger, trans. Betty Radice",
+            "publisher": "Harvard University Press",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Women deacons served in the Eastern churches for centuries; churches still debate what that means today.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Not covered by claim 2, which is about 3:11 only.",
+          "suggestedSource": {
+            "existing": "wikipedia-deaconess"
+          },
+          "suggestedSourceExistingId": "wikipedia-deaconess"
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-homily-10-1-timothy",
+        "wikipedia-deaconess",
+        "wikipedia-ecclesiastical-polity",
+        "wikipedia-presbyter"
+      ]
+    },
+    {
+      "id": "train-yourself-for-godliness",
+      "title": "Train yourself for godliness",
+      "fingerprint": "d8cc2a8c573c",
+      "summary": "Accurate to 1 Tim 3:14-4:16; textual-variant account sound but Wikipedia-only; Presbyterorum Ordinis citation confirmed (para. 13).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "3:16 looks like an early Christian hymn.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged ('looks like') but no claim or source; claim 0 only calls it a confession.",
+          "suggestedSource": {
+            "title": "The Letters to Timothy and Titus (NICNT)",
+            "author": "Philip H. Towner",
+            "publisher": "Eerdmans",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Early manuscripts (Sinaiticus, Alexandrinus) read 'He who'; later copies and KJV 'God'; most modern Bibles follow 'He who'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate, though Alexandrinus's reading is itself contested; textual claim backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "A Textual Commentary on the Greek New Testament (2nd ed.)",
+            "author": "Bruce M. Metzger",
+            "publisher": "Deutsche Bibelgesellschaft / United Bible Societies",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Newton (published 1754) called 'God' a corruption; Burgon and KJV defenders still argue for 'God'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Vatican II's Presbyterorum Ordinis (1965) quotes 1 Tim 4:15-16.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Confirmed in the decree's para. 13, but cited only via Wikipedia rather than the Vatican's own text.",
+          "suggestedSource": {
+            "title": "Presbyterorum Ordinis: Decree on the Ministry and Life of Priests",
+            "author": "Second Vatican Council",
+            "publisher": "Holy See",
+            "year": 1965
+          },
+          "suggestedSourceExistingId": "wikipedia-presbyter"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many churches still mark ordination with the laying on of hands.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common knowledge but unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-first-epistle-to-timothy",
+        "wikipedia-god-manifested-in-the-flesh"
+      ]
+    },
+    {
+      "id": "widows-and-elders",
+      "title": "Widows and elders",
+      "fingerprint": "2edd46e078b8",
+      "summary": "Accurate to 1 Tim 5; 'both sayings are Scripture' stated as plain fact though debated; widows' economic background unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "Paul calls both sayings in 5:18 'the Scripture.'",
+          "issue": "1 Tim 5:18 introduces the first quotation with 'the Scripture says' and adds the second with 'and'; whether 'Scripture' governs the Luke 10:7 saying too is debated (some take it as a proverb). Same in claims[1], labelled scripture.",
+          "suggestedFix": "Paul introduces both sayings with 'the Scripture says'; many readers take him to call both Scripture, though some think the second is a common proverb."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Widows had no pension and often no income.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Social-historical background with no claim or source.",
+          "suggestedSource": {
+            "title": "Roman Wives, Roman Widows: The Appearance of New Women and the Pauline Communities",
+            "author": "Bruce W. Winter",
+            "publisher": "Eerdmans",
+            "year": 2003
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom saw Paul citing the Law and the words of Christ in 5:18; 'double honor' as double or liberal support.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chrysostom read 'honor widows' as 'support' them, and said age sixty alone was not enough.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-homily-13-1-timothy",
+        "chrysostom-homily-14-1-timothy",
+        "chrysostom-homily-15-1-timothy"
+      ]
+    },
+    {
+      "id": "the-love-of-money",
+      "title": "The love of money",
+      "fingerprint": "ee13f2f7b2b2",
+      "summary": "Accurate to 1 Tim 6; reception notes correct (Chrysostom quote confirmed) but Chaucer date slightly early and Chrysostom line unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Polycarp, early in the 100s, echoed 6:10 and 6:7.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Irenaeus (c. 180) took his book's title 'Refutation and Overthrow of Knowledge Falsely So-called' from 6:20.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In the 1380s Chaucer gave his greedy Pardoner a sermon on 'Radix malorum est cupiditas'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Date slightly early: the Canterbury Tales were written c. 1387-1400; 'late 1300s' is safer.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "John Monsell wrote the hymn 'Fight the Good Fight' on 6:12 in 1863.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chrysostom warned that nothing breeds 'pride and arrogance' like wealth.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Homily 18 on 1 Timothy, on 6:17) but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Homilies on Timothy (Nicene and Post-Nicene Fathers, Series 1, vol. 13), Homily 18",
+            "author": "John Chrysostom",
+            "publisher": "Christian Literature Publishing Co.",
+            "year": 1889
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "6:1-2 was used by some to defend slavery and set by others against 1:10's condemnation of slave traders.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "polycarp-to-the-philippians",
+        "wikipedia-against-heresies",
+        "wikipedia-christian-views-on-slavery",
+        "wikipedia-fight-the-good-fight",
+        "wikipedia-first-epistle-to-timothy",
+        "wikipedia-the-bible-and-slavery",
+        "wikipedia-the-pardoners-tale"
+      ]
+    }
+  ]
+}

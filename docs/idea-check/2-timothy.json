@@ -1,0 +1,529 @@
+{
+  "book": "2-timothy",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 6,
+    "scriptureFix": 0,
+    "scriptureSmall": 3,
+    "outside": 24,
+    "unsourced": 8,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 9,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "sincere-faith",
+      "title": "A sincere faith",
+      "fingerprint": "448332bd4bce",
+      "summary": "Accurate to 2 Tim 1:1-7 except Timothy's location stated as fact; kinship speculation labelled consensus; Barnes and the 1648 painting unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "who is far away in Ephesus",
+          "issue": "2 Timothy never says where Timothy is; Ephesus is inferred from 1:18 and 4:19, while 4:12 ('Tychicus I have sent to Ephesus') is sometimes read the other way.",
+          "suggestedFix": "who is far away, probably still in Ephesus."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Lois and Eunice are named only here; some suggest the family were relatives of Paul.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "The kinship idea is a speculation (Wikipedia says only 'it has been suggested'), yet the claim is labelled consensus; label it speculative.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on Lois or Timothy (e.g. Anchor Yale Bible Dictionary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom praised Timothy as coming 'of a family that served Christ from the first'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Albert Barnes thought Eunice saw teaching her son God's word as her religious duty.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed view with no claim or source.",
+          "suggestedSource": {
+            "title": "Notes on the New Testament: Thessalonians, Timothy, Titus, Philemon",
+            "author": "Albert Barnes",
+            "publisher": "Blackie & Son",
+            "year": 1850
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A 1648 painting of Lois teaching Timothy, long credited to Rembrandt, is now thought to be by Willem Drost.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim or source; neither the Wikipedia Drost nor Lois article mentions this painting, so the date and attribution need checking.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check the holding museum's page or the RKD (Netherlands Institute for Art History) record"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christian writers often hold up Lois and Eunice as examples of faith handed down in a family.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "General reception remark, unsourced.",
+          "suggestedSource": {
+            "existing": "chrysostom-homily-1-2-timothy"
+          },
+          "suggestedSourceExistingId": "chrysostom-homily-1-2-timothy"
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-homily-1-2-timothy",
+        "wikipedia-eunice-biblical-figure",
+        "wikipedia-lois-biblical-figure"
+      ]
+    },
+    {
+      "id": "guard-the-treasure",
+      "title": "Guard the treasure",
+      "fingerprint": "5be52650d179",
+      "summary": "Accurate to 2 Tim 1:8-18; 'both ways' reading of 1:12 stated as fact; Onesiphorus debate labelled but Wikipedia-only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "God guards what Paul has trusted to him",
+          "issue": "In 2 Tim 1:12 'my deposit' is ambiguous: what Paul entrusted to God (BSB) or what God entrusted to Paul, the gospel (as in 1:14). Translations and commentators divide.",
+          "suggestedFix": "In 1:12 Paul's 'deposit' may be what he has entrusted to God or what God entrusted to him; in 1:14 it is clearly what has been trusted to Timothy."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Being the friend of a prisoner was risky in Rome.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical background with no claim or source.",
+          "suggestedSource": {
+            "title": "The Book of Acts and Paul in Roman Custody (The Book of Acts in Its First Century Setting, vol. 3)",
+            "author": "Brian Rapske",
+            "publisher": "Eerdmans",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "paratheke means a deposit left in safekeeping; the same word is in 1 Tim 6:20.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some scholars think Onesiphorus had died; Catholics cite 1:16-18 with 2 Macc 12 for prayer for the dead; some Protestants reject this.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Letters to Timothy and Titus (NICNT)",
+            "author": "Philip H. Towner",
+            "publisher": "Eerdmans",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["biblehub-strongs-3866", "wikipedia-onesiphorus"]
+    },
+    {
+      "id": "a-good-soldier",
+      "title": "A good soldier",
+      "fingerprint": "bfc0c05844e2",
+      "summary": "Accurate to 2 Tim 2:1-13; Olympic wreath note slightly overreaches; hymn view backed only by Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom: 'how great a dignity is this, to be a soldier of Jesus Christ!'",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The crown in 2:5 was not gold; Olympic winners got an olive wreath (kotinos), not medals.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The Olympic fact is right, but 2:5 names no particular games and other games gave other wreaths (pine, laurel), so 'the crown in verse 5 was not made of gold' overstates; say 'athletes' crowns were usually wreaths of leaves'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many scholars call 2:11-13 a hymn about Christ, perhaps one the churches already used.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Scholarly view backed only by a general Wikipedia article; claims[3] also calls it 'one of Paul's hymns', which clashes with the body's 'perhaps one the churches already sang'.",
+          "suggestedSource": {
+            "title": "Pastoral Epistles (Word Biblical Commentary 46)",
+            "author": "William D. Mounce",
+            "publisher": "Thomas Nelson",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-pastoral-epistles"
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-homily-4-2-timothy",
+        "wikipedia-olive-wreath",
+        "wikipedia-second-epistle-to-timothy"
+      ]
+    },
+    {
+      "id": "an-unashamed-workman",
+      "title": "An unashamed workman",
+      "fingerprint": "345baa807975",
+      "summary": "Accurate to 2 Tim 2:14-26 and Num 16; no claims beyond the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "all-scripture-is-god-breathed",
+      "title": "All Scripture is God-breathed",
+      "fingerprint": "71f017cf5fd6",
+      "summary": "Accurate to 2 Tim 3 apart from 'people' for 'women' in 3:6; Jannes/Jambres, grammar and inerrancy debates labelled; Vulgate and Calvin lines unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "mislead people weighed down by sin",
+          "issue": "2 Tim 3:6 says they 'captivate vulnerable women who are weighed down with sins'; the paraphrase drops who is targeted.",
+          "suggestedFix": "Some will worm their way into homes and mislead vulnerable women weighed down by sin."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jannes and Jambres's names come from Jewish tradition; the Dead Sea Scrolls mention one; Origen said a book lay behind Paul's words and some rejected 2 Timothy for it.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate (Damascus Document V; Origen on Matthew), but backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Old Testament Pseudepigrapha, vol. 2 ('Jannes and Jambres', trans. A. Pietersma and R. T. Lutz)",
+            "author": "James H. Charlesworth (ed.)",
+            "publisher": "Doubleday",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "wikipedia-jannes-and-jambres"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Greek is theopneustos; Jerome's Vulgate has 'divinitus inspirata'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but no claim covers the Vulgate rendering.",
+          "suggestedSource": {
+            "existing": "wikipedia-biblical-inspiration"
+          },
+          "suggestedSourceExistingId": "wikipedia-biblical-inspiration"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The grammar is disputed: KJV/BSB 'All Scripture is inspired and profitable' vs RV 1881 and Dodd 'Every inspired Scripture is also useful'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but backed by Wikipedia plus a Chrysostom homily that does not address the RV or Dodd.",
+          "suggestedSource": {
+            "title": "Pastoral Epistles (Word Biblical Commentary 46)",
+            "author": "William D. Mounce",
+            "publisher": "Thomas Nelson",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-pastoral-epistles"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Calvin: 'we owe to the Scripture the same reverence which we owe to God.'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate quotation from Calvin on 2 Tim 3:16, but claim 4 cites Augustine instead and no claim covers Calvin.",
+          "suggestedSource": {
+            "existing": "calvin-commentary-timothy"
+          },
+          "suggestedSourceExistingId": "calvin-commentary-timothy"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Chicago Statement (1978, 200+ evangelical signers) holds the original texts free of error.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Vatican II (Dei Verbum, 1965) quoted 3:16-17 and spoke of truth written 'for the sake of salvation'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Critics answer that the verse calls Scripture useful, not free of error.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but a theological debate backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Authority of the Bible",
+            "author": "C. H. Dodd",
+            "publisher": "Nisbet",
+            "year": 1928
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-homily-9-2-timothy",
+        "vatican-dei-verbum",
+        "wikipedia-biblical-inerrancy",
+        "wikipedia-biblical-inspiration",
+        "wikipedia-chicago-statement-on-biblical-inerrancy",
+        "wikipedia-jannes-and-jambres",
+        "wikipedia-second-epistle-to-timothy"
+      ]
+    },
+    {
+      "id": "i-have-finished-the-race",
+      "title": "I have finished the race",
+      "fingerprint": "caba3a7cc314",
+      "summary": "Accurate to 2 Tim 4; second-imprisonment and authorship debate labelled but Wikipedia-only; Calvin's 'we do not know' and the basilica remark unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom: the word may mean a garment or a book bag, and Paul wanted books for the faithful; Calvin leaned to a book chest and noted Paul still read.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "1 Clement (c. 90) says Paul reached 'the farthest bounds of the West'; Jerome read 2 Timothy as a second imprisonment after release.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate, though 1 Clement is usually dated c. 95-96; patristic evidence cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "The Apostolic Fathers: Greek Texts and English Translations",
+            "author": "Michael W. Holmes",
+            "publisher": "Baker Academic",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars think there was one Roman imprisonment and a follower who knew Paul's last days wrote 2 Timothy.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly attributed, but an authorship question backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "An Introduction to the New Testament",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin admitted about the imprisonment question, 'we do not know.'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Quoted words not covered by any claim and could not be checked here.",
+          "suggestedSource": {
+            "existing": "calvin-commentary-timothy"
+          },
+          "suggestedSourceExistingId": "calvin-commentary-timothy"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Tradition: Paul executed in Rome under Nero c. 64-67 and buried on the Ostian Way; Gaius (c. 198) mentions the apostles' trophies.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly framed as tradition, but cited only via Wikipedia rather than Eusebius.",
+          "suggestedSource": {
+            "title": "Ecclesiastical History, Book 2 ch. 25 (Loeb Classical Library 153)",
+            "author": "Eusebius, trans. Kirsopp Lake",
+            "publisher": "Harvard University Press",
+            "year": 1926
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Saint Paul Outside the Walls stands over the traditional site of his tomb.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but not covered by claim 4.",
+          "suggestedSource": {
+            "existing": "wikipedia-paul-the-apostle"
+          },
+          "suggestedSourceExistingId": "wikipedia-paul-the-apostle"
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-timothy",
+        "chrysostom-homily-10-2-timothy",
+        "wikipedia-paul-the-apostle",
+        "wikipedia-second-epistle-to-timothy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "book": "jude",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 4,
+    "scriptureFix": 1,
+    "scriptureSmall": 0,
+    "outside": 14,
+    "unsourced": 6,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 1,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "contend-for-the-faith",
+      "title": "Contend for the faith",
+      "fingerprint": "f6c44fe48659",
+      "summary": "Accurate to Jude 1-4; the opponents debate is fairly labelled but rests on Wikipedia; word and kinship notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jude may be Jesus' brother; James, leader of the Jerusalem church, likewise calls himself only a servant in his letter.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Traditional identifications (hedged for Jude, plain for James) with no claim or source.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Greek word for 'contend' was used of athletes and wrestlers straining to win.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek word background with no claim or source; accurate.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Later readers saw Gnostics; others misusers of Paul's grace; Bauckham and many say the opponents cannot be known.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Scholarly debate cited only to a general encyclopedia.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-epistle-of-jude"]
+    },
+    {
+      "id": "remember-the-warnings",
+      "title": "Remember the warnings",
+      "fingerprint": "ced5b6390022",
+      "summary": "Mostly accurate to Jude 5-13; one slip: Numbers says Balaam was denied his reward, not that he took a fee; background on bywords and tense unsourced.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "deeper[1]",
+          "text": "Balaam took a fee to curse Israel (Numbers 22 to 24)",
+          "issue": "In Numbers he is offered fees (22:7, 17) but refuses to go beyond God's word, blesses Israel, and Balak says 'the LORD has denied your reward' (24:11). The greed charge comes from later tradition (2 Pet 2:15; Jude 11).",
+          "suggestedFix": "Balaam was hired to curse Israel (Numbers 22 to 24; Deuteronomy 23:4), and later writers remembered him as greedy for reward."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Cain, Balaam and Korah were bywords for wickedness in Jewish tradition.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Jewish-tradition background with no claim or source.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jude puts the three verbs in the past (aorist) tense, as if the intruders' end were already sure.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek grammar point with no claim or source.",
+          "suggestedSource": {
+            "title": "Jude, 2 Peter (Word Biblical Commentary 50)",
+            "author": "Richard J. Bauckham",
+            "publisher": "Word Books",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The love feasts were shared church meals, like the Corinthian meal Paul rebuked.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Church-history background with no claim or source.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church ('Agape')",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jude and 2 Peter share a long passage; most think 2 Peter reworked Jude; some argue the reverse or a common source.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "The angels of v. 6 are widely read in light of 1 Enoch's Watchers, bound in darkness until judgment.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-enoch",
+        "wikipedia-epistle-of-jude",
+        "wikipedia-second-epistle-of-peter"
+      ]
+    },
+    {
+      "id": "michael-and-enoch",
+      "title": "Michael and Enoch",
+      "fingerprint": "90f942fb475b",
+      "summary": "Accurate to Jude 8-16, Deuteronomy 34 and Genesis 5; Assumption of Moses, 1 Enoch and canon debate well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Early Christian writers traced the Michael story to the Assumption of Moses, whose ending is lost.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jude's quote matches the opening of 1 Enoch, a pre-Christian Jewish work; Aramaic pieces were found among the Dead Sea Scrolls.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "1 Enoch is in the Bible of the Ethiopian and Eritrean Orthodox and Beta Israel and survives whole only in Ge'ez.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Tertullian (c. 200) defended Enoch via Jude; Jerome (392) said many rejected Jude for quoting Enoch.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "jerome-lives-4-jude",
+        "tertullian-apparel-of-women-1",
+        "wikipedia-assumption-of-moses",
+        "wikipedia-book-of-enoch",
+        "wikipedia-epistle-of-jude"
+      ]
+    },
+    {
+      "id": "keep-yourselves-in-gods-love",
+      "title": "Keep yourselves in God's love",
+      "fingerprint": "ee7b6dea94e5",
+      "summary": "Accurate to Jude 17-25; Davids's praise of the doxology sourced; its liturgical use unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Jude's doxology is still said at the end of many church services.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Liturgical-use claim with no claim or source; accurate in general.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a liturgical reference or major Jude commentary"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Peter H. Davids counts Jude's doxology among the finest in the Bible.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-epistle-of-jude"]
+    }
+  ]
+}

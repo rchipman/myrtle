@@ -1,0 +1,389 @@
+{
+  "book": "obadiah",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 5,
+    "scriptureFix": 1,
+    "scriptureSmall": 2,
+    "outside": 19,
+    "unsourced": 4,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 2,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "who-can-bring-me-down",
+      "title": "Who can bring me down?",
+      "fingerprint": "54c620fe94a9",
+      "summary": "Accurate to Obad 1-4; one small overstatement (heights vs pride deceiving); two unsourced outside points and a weak eagle source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "The heights they trusted were the very thing that deceived them.",
+          "issue": "Obad 1:3 says 'the pride of your heart has deceived you'; the heights are where Edom lives and the ground of its boast, not the deceiver. The sentence before already says it right.",
+          "suggestedFix": "Their pride, fed by the heights they trusted, is what deceived them."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Obadiah is 21 verses, the shortest book in the Old Testament / Hebrew Bible.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Edom lay in rugged mountains south and east of the Dead Sea, with towns and forts on red sandstone cliffs.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text with no claim; accurate as a gloss but unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-edom"
+          },
+          "suggestedSourceExistingId": "wikipedia-edom"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Golden eagles still nest on the cliffs of Edom's country.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The body speaks of Edom (southern Jordan) but claims[3] and its general Wikipedia source speak of Israel's rocky slopes and wadis; tie the claim to the region the body names or say 'in this region'.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a regional breeding-bird atlas or BirdLife International range data for Jordan"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Obadiah 1-6 parallels Jeremiah 49; who borrowed from whom, or whether both used an older oracle, is debated.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Sela means 'rock', and Obad 1:3 uses the same Hebrew word for Edom's 'clefts of the rock'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word meaning with no covering claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-sela-edom"
+          },
+          "suggestedSourceExistingId": "wikipedia-sela-edom"
+        }
+      ],
+      "sourcesCited": [
+        "jewish-encyclopedia-obadiah",
+        "wikipedia-book-of-obadiah",
+        "wikipedia-golden-eagle"
+      ]
+    },
+    {
+      "id": "not-even-gleanings",
+      "title": "Not even gleanings",
+      "fingerprint": "932e56990ad5",
+      "summary": "Accurate to Obad 5-9, Jer 49:7-10, Job 2:11 and Lev 19:10; the one outside point (Horvat Uza, Qos) is sourced and checks out.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Edomite ostraca were found at Horvat Uza, a Judean fort on the road to Edom, and one names the Edomite god Qos.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-horvat-uza"]
+    },
+    {
+      "id": "your-brothers-day",
+      "title": "Your brother's day",
+      "fingerprint": "8b93478612dc",
+      "summary": "Accurate to Obad 10-14 and the cross-references; Edom's role in 586 and the Edom=Rome reasons are well labelled, but the date of Obadiah's 'day' is stated without a source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The day in Obad 11-14 is Jerusalem's fall to Babylon.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Obadiah names no event; most scholars link verses 11-14 to 586 BC, but a minority dates them earlier (e.g. 2 Kgs 8:20-22, 2 Chr 21:16-17), so a source or a 'most think' would help.",
+          "suggestedSource": {
+            "existing": "jewish-encyclopedia-obadiah"
+          },
+          "suggestedSourceExistingId": "jewish-encyclopedia-obadiah"
+        },
+        {
+          "where": "body[3]",
+          "statement": "How much Edom actually did in 586 BC is debated; 1 Esdras 4:45 says the Edomites burned the temple.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Edomites later settled in southern Judah around Hebron (Idumea); Herod the Great was of Idumean descent.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6]",
+          "statement": "The rabbis used Edom as a name for Rome and read Edom/Esau passages as about Rome.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6].position[0]",
+          "statement": "Why Edom meant Rome: Herod's Idumean family ruling under Rome, or Edom as destroyer of the first temple passing to Rome.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The Jewish Encyclopedia article records the usage but, on a check, does not give these two reasons; they rest on Wikipedia at most.",
+          "suggestedSource": {
+            "title": "Esau as Symbol in Early Medieval Thought (in Jewish Medieval and Renaissance Studies, ed. A. Altmann)",
+            "author": "Gerson D. Cohen",
+            "publisher": "Harvard University Press",
+            "year": 1967
+          },
+          "suggestedSourceExistingId": "wikipedia-esau"
+        },
+        {
+          "where": "claims[6].position[2]",
+          "statement": "Medieval Jewish writers extended Edom to Christian Rome and Europe, and censors often struck the word Edom.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "jewish-encyclopedia-edom",
+        "wikipedia-book-of-obadiah",
+        "wikipedia-edom",
+        "wikipedia-psalm-137",
+        "wikisource-kjv-1-esdras"
+      ]
+    },
+    {
+      "id": "as-you-have-done",
+      "title": "As you have done",
+      "fingerprint": "b6361572878d",
+      "summary": "Accurate to Obad 15-16, Jer 25, Lam 4 and the NT cross-references; both historical points are sourced and mainstream.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Babylon destroyed the kingdom of Edom in the 500s BC and its people moved into southern Judah (Idumea).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Nabonidus, last king of Babylon, left a relief and inscription on the cliff at Sela in Edom.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-edom", "wikipedia-sela-edom"]
+    },
+    {
+      "id": "the-kingdom-will-be-the-lords",
+      "title": "The kingdom will be the LORD's",
+      "fingerprint": "454026ed5ff2",
+      "summary": "One fix: body[2] has exiles coming home 'from' Zarephath, but Obad 20 makes Zarephath the limit of land they possess; claims[2] is loose too. Outside points are sourced.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "body[2]",
+          "text": "Exiles come home from as far as Zarephath on the coast and Sepharad",
+          "issue": "Obad 1:20: Israel's exiles 'will possess the land of the Canaanites as far as Zarephath'; Zarephath is the northern limit of the land taken, not a place exiles return from. Only Sepharad is named as where exiles are.",
+          "suggestedFix": "Exiles take the coast as far north as Zarephath, and exiles from Jerusalem who are in Sepharad, a far place no one is sure of, take the towns of the Negev."
+        },
+        {
+          "kind": "small",
+          "where": "claims[2]",
+          "text": "from the Negev to Zarephath, including exiles from Jerusalem who are in Sepharad",
+          "issue": "Obad 1:20 has two groups: Israel's exiles possess Canaanite land as far as Zarephath; Jerusalem's exiles in Sepharad possess the cities of the Negev.",
+          "suggestedFix": "The exiles of Israel will possess the land as far as Zarephath, and the exiles from Jerusalem in Sepharad will possess the cities of the Negev."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Where Sepharad was is unknown or debated; the Targum and later Jews read it as Spain; others suggest Sardis; the Vulgate has Bosphorus.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Obadiah is the shortest book in the Old Testament.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim in this idea covers it; the first idea's claims[2] does.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-obadiah"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-obadiah"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Sephardic Jews, in Spain and Portugal until the expulsions from 1492, take their name from Sepharad in verse 20.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Augustine read verses 17 and 21 as fulfilled in Christ and the apostles saving even Mount Esau through the gospel.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rashi said the kingdom will be complete only when God exacts payment from Amalek.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-18",
+        "openbible-geocoding",
+        "rashi-obadiah-1-20",
+        "rashi-obadiah-1-21",
+        "targum-jonathan-obadiah-1-20",
+        "wikipedia-sepharad"
+      ]
+    }
+  ]
+}

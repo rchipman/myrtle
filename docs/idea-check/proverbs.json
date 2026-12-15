@@ -1,0 +1,1249 @@
+{
+  "book": "proverbs",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 15,
+    "scriptureFix": 0,
+    "scriptureSmall": 5,
+    "outside": 63,
+    "unsourced": 27,
+    "inaccurate": 0,
+    "labelIssues": 3,
+    "weakSources": 7,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "the-beginning-of-knowledge",
+      "title": "The beginning of knowledge",
+      "fingerprint": "2609aad58c1f",
+      "summary": "Accurate to the text; a few unsourced but mainstream word and title notes.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Hebrew mashal covers comparisons, riddles, parables and sayings, wider than English 'proverb'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The 'fear of the LORD' means reverent respect, not terror.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream reading of yir'at YHWH but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Proverbs 1-9 (Anchor Bible 18A)",
+            "author": "Michael V. Fox",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-proverbs-1"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew title Mishlei comes from the first word; LXX Paroimiai; English 'Proverbs' from Latin.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-proverbs"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-proverbs"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'The simple' (Hebrew peti) are naive young people open to any influence.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word-meaning point with no source.",
+          "suggestedSource": {
+            "title": "Proverbs 1-9 (Anchor Bible 18A)",
+            "author": "Michael V. Fox",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-proverbs-1"
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-proverbs"]
+    },
+    {
+      "id": "listen-my-son",
+      "title": "Listen, my son",
+      "fingerprint": "2068f1e25910",
+      "summary": "Sound; two small tightenings (mother's words in ch. 31; Job 5:17 is Eliphaz) and two unsourced Hebrew notes.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "the book ends with a mother's words in chapter 31",
+          "issue": "Prov 31:1-9 is credited to Lemuel's mother (31:1), but the closing poem 31:10-31 is not explicitly hers, so the book does not clearly end with her words.",
+          "suggestedFix": "Proverbs gives the mother a teaching voice, and chapter 31 opens with a mother's teaching to her son, King Lemuel."
+        },
+        {
+          "kind": "small",
+          "where": "claims[4]",
+          "text": "a passage Wikipedia links with Job's teaching on suffering",
+          "issue": "The parallel (Job 5:17, 'do not despise the discipline of the Almighty') is spoken by Eliphaz, not Job; the claim also repeats claims[3] and names Wikipedia in the claim text.",
+          "suggestedFix": "Proverbs 3:11-12 has a close parallel in Job 5:17, where Eliphaz tells Job not to despise the discipline of the Almighty. (add ref Job 5:17)"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "In Hebrew the heart is the seat of thought and choice, not only feeling.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word meaning with no source.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The mother's 'teaching' in 1:8 is torah, the word used for the Law of Moses.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Proverbs 3:11-12 is linked with Job's teaching on suffering.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The parallel is Eliphaz's line in Job 5:17; reword so the claim states the link, not what Wikipedia says.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-proverbs-3"]
+    },
+    {
+      "id": "the-forbidden-woman",
+      "title": "The forbidden woman",
+      "fingerprint": "bfeff5489313",
+      "summary": "Accurate to the text; outside points sourced except the Hebrew 'stranger' note.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "Many readers take the warnings as plain advice against adultery.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Rashi read the good woman as the Torah and the harlot as idolatry.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Proverbs 5, 6:20-35 and 7 are three poems on the forbidden woman.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Reader-facing text attributes this to 'Wikipedia's summary'; better attributed to scholars (body[0] also counts chapter 2).",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Hebrew calls her a 'stranger', someone outside family and community bounds.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning (zarah / nokhriyah) unsourced; scholars differ on whether it means a foreigner or simply another man's wife.",
+          "suggestedSource": {
+            "title": "Proverbs 1-9 (Anchor Bible 18A)",
+            "author": "Michael V. Fox",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-proverbs-1"
+        }
+      ],
+      "sourcesCited": [
+        "rashi-on-proverbs-1-1",
+        "wikipedia-proverbs-5",
+        "wikipedia-proverbs-7"
+      ]
+    },
+    {
+      "id": "wisdom-calls-out",
+      "title": "Wisdom calls out",
+      "fingerprint": "bfdcd8d83acb",
+      "summary": "Accurate; the 8:22 debate is well sourced; three reception notes lack sources.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "Hebrew qanah in 8:22 can mean create, acquire or possess, and was fought over since Arius.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Arians read Wisdom as Christ and took 8:22 to show the Son was created.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Athanasius said 'created' refers to the Word's human body; Nicene Creed: 'begotten, not made'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Rashi: Wisdom was there before the creation of the world; Jewish readers did not read it as the Messiah.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The generalization about 'Jewish readers' (claims[4].position[2]) rests on Rashi alone; a classic midrash reading Wisdom as Torah would support it better.",
+          "suggestedSource": {
+            "title": "Bereshit Rabbah 1:1",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many Christians hear Proverbs 8 behind 1 Cor 1:24, Col 1:15-20 and John 1:1-3.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception claim with no source.",
+          "suggestedSource": {
+            "existing": "wikipedia-sophia-wisdom"
+          },
+          "suggestedSourceExistingId": "wikipedia-sophia-wisdom"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition often read Wisdom as the Torah (Rashi).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Sirach and the Wisdom of Solomon developed the figure of Wisdom further.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-sophia-wisdom"
+          },
+          "suggestedSourceExistingId": "wikipedia-sophia-wisdom"
+        }
+      ],
+      "sourcesCited": [
+        "athanasius-against-arians-2",
+        "rashi-on-proverbs-1-1",
+        "rashi-on-proverbs-8-22",
+        "wikipedia-arianism",
+        "wikipedia-book-of-proverbs",
+        "wikipedia-proverbs-8"
+      ]
+    },
+    {
+      "id": "wisdom-and-folly-set-their-tables",
+      "title": "Two invitations",
+      "fingerprint": "4d3644c5eee5",
+      "summary": "Accurate; the seven-pillars readings are sourced, the 'plain house' and Lord's Supper notes are not.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Rashi: seven pillars are the seven days of creation, or seven books of the Torah.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "A Russian Orthodox icon type reads 9:1 as the incarnation, with Mary as the house.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Others see the seven pillars simply as a fine, large house.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Third reading not covered by claims[3]'s positions.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a commentary on Prov 9:1 such as Fox, Proverbs 1-9 (Anchor Bible)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some Christians connect Wisdom's bread and wine with the Lord's Supper.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Patristic reading, unsourced.",
+          "suggestedSource": {
+            "title": "The City of God, Book XVII, chapter 20",
+            "author": "Augustine of Hippo",
+            "publisher": "New Advent",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-the-city-of-god"
+        }
+      ],
+      "sourcesCited": ["rashi-on-proverbs-9-1", "wikipedia-sophia-wisdom"]
+    },
+    {
+      "id": "a-gentle-answer",
+      "title": "A gentle answer",
+      "fingerprint": "550ada3fb250",
+      "summary": "Text accurate; 'no subject comes up more than speech' and the Wikipedia-attributed chapter note are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Proverbs 10:1-22:16 holds 375 sayings.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "card",
+          "statement": "No subject comes up more in Proverbs than speech.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Speech is often called one of the most frequent topics, but 'no subject more' is stated as fact with no source; soften to 'Few subjects come up more often than speech'.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Proverbs commentary introduction on its themes"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Sayings in 10:1-22:16 set opposites side by side; Wikipedia says chs 15-22 focus on speech.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Antithetic parallelism (mainly chs 10-15) is mainstream, but the chs 15-22 speech remark is uncited and attributed to Wikipedia in reader-facing text.",
+          "suggestedSource": {
+            "title": "Proverbs 10-31 (Anchor Yale Bible 18B)",
+            "author": "Michael V. Fox",
+            "publisher": "Yale University Press",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": "wikipedia-proverbs-1"
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-proverbs"]
+    },
+    {
+      "id": "go-to-the-ant",
+      "title": "Learn from the ant",
+      "fingerprint": "3cd98ce4745b",
+      "summary": "Accurate; the Aesop note is sourced and Wikipedia does say it.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Most retellings of Aesop's Ant and Grasshopper side with the ant, influenced by Proverbs.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ant-and-the-grasshopper"]
+    },
+    {
+      "id": "the-rich-and-the-poor",
+      "title": "The rich and the poor",
+      "fingerprint": "69648c38bb30",
+      "summary": "Accurate; one unsourced reception note.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many Christians hear these sayings behind Jesus' words in Matthew 25:40.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception claim, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a commentary on Prov 19:17 or Matt 25:40"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "pride-goes-before-destruction",
+      "title": "Pride goes before destruction",
+      "fingerprint": "15c92c0634bd",
+      "summary": "Accurate; three small unsourced background notes (idiom, Septuagint form, lots).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "English 'pride comes before a fall' is a shortening of Proverbs 16:18.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of English Proverbs",
+            "author": "F. P. Wilson (ed.)",
+            "publisher": "Oxford University Press",
+            "year": 1970
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "James and 1 Peter quote Proverbs 3:34 in its Greek (Septuagint) form.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "claims[3] covers only what James and 1 Peter say, not the Septuagint point.",
+          "suggestedSource": {
+            "title": "The Letter of James (Pillar New Testament Commentary)",
+            "author": "Douglas J. Moo",
+            "publisher": "Eerdmans",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Casting lots was a common way to make decisions in Israel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical claim, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on lots"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "train-up-a-child",
+      "title": "Train up a child",
+      "fingerprint": "c4840e6c92c5",
+      "summary": "Good, balanced treatment; GotQuestions is a weak source and the Hebrew note is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 8,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Many Christian teachers say proverbs are general observations, not promises.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only a popular Q&A site supports this.",
+          "suggestedSource": {
+            "title": "How to Read Proverbs",
+            "author": "Tremper Longman III",
+            "publisher": "InterVarsity Press",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Rashi read 22:6 as true for good or bad training alike.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "'Spare the rod and spoil the child' is not biblical; first appears in Butler's Hudibras (1663).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The line is in Part II, whose title page is dated 1664; '1663-64' or 'the 1660s' is safer.",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Some take the rod literally, others as loving correction; spanking is debated today.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "In 1979 Sweden was the first nation to ban all physical punishment of children.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Pope Francis approved non-demeaning physical punishment; a Vatican commission criticized this.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some Swedish critics said the 1979 ban went against the Christian faith.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Hebrew root behind 'train up' (hanak) also means dedicate, as of a house or the temple.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning, unsourced.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "gotquestions-godly-parenting",
+        "rashi-on-proverbs-22-6",
+        "wikipedia-corporal-punishment-in-the-home",
+        "wikipedia-hudibras",
+        "wikipedia-spare-the-rod"
+      ]
+    },
+    {
+      "id": "thirty-sayings",
+      "title": "Thirty sayings",
+      "fingerprint": "ef4716d1e796",
+      "summary": "Accurate and well hedged; 'thirty' rests on an emendation but is labelled scripture; debate cited only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 8,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[0]",
+          "text": "has written thirty sayings about counsel and knowledge",
+          "issue": "Labelled 'scripture', but 'thirty' in 22:20 is a scholarly emendation of an uncertain Hebrew word (KJV 'excellent things'), as body[1] and deeper[0] explain.",
+          "suggestedFix": "In the BSB and most modern translations, the teacher says he has written 'thirty sayings' (the Hebrew word is uncertain)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The British Museum acquired Amenemope in 1888; Budge published it 1922-24.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "In 1924 Erman emended a word in 22:20 to 'thirty', matching Amenemope's thirty chapters.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Most scholars think Proverbs 22:17ff reworked the older Egyptian text.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly point cited only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Proverbs 10-31 (Anchor Yale Bible 18B)",
+            "author": "Michael V. Fox",
+            "publisher": "Yale University Press",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": "wikipedia-proverbs-1"
+        },
+        {
+          "where": "body[2]",
+          "statement": "The borrowing may date to Hezekiah's time, when Egypt's influence on Judah was strong.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged with 'perhaps', but no claim or source covers the dating; proposals range from Solomon's time onward.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Fox, Proverbs 10-31 (Anchor Yale) on the Amenemope dating"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "A minority think the borrowing went the other way or both used a lost Semitic source.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cited only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Proverbs 10-31 (Anchor Yale Bible 18B)",
+            "author": "Michael V. Fox",
+            "publisher": "Yale University Press",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": "wikipedia-proverbs-1"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Most modern Bibles print 'thirty sayings' in 22:20; the KJV reads 'excellent things'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-instruction-of-amenemope"
+          },
+          "suggestedSourceExistingId": "wikipedia-instruction-of-amenemope"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Amenemope dates to the Ramesside period, c. 1300-1075 BC; BM copy is EA 10474.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but no claim covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-instruction-of-amenemope"
+          },
+          "suggestedSourceExistingId": "wikipedia-instruction-of-amenemope"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Whybray changed his mind in the 1990s; Ruffle judged the link 'not proven'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-instruction-of-amenemope",
+        "wikipedia-proverbs-22"
+      ]
+    },
+    {
+      "id": "answer-a-fool",
+      "title": "Answer a fool, or don’t",
+      "fingerprint": "948b9bde493b",
+      "summary": "Accurate; Hezekiah's dates are given as settled, and the Rashi and Ecclesiastes notes lack a covering claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Talmud Shabbat 30b: sages sought to hide Proverbs; 26:4-5 resolved as Torah vs ordinary matters.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Rashi explains 26:4 as: do not answer a fool with words of quarrel.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Not covered by any claim and not checked; cite and verify Rashi's comment.",
+          "suggestedSource": {
+            "title": "Rashi on Proverbs 26:4",
+            "author": "Rashi",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-rashi"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Proverbs 26:1-12 (except v. 2) is sometimes called the Book of Fools.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The body attaches the name to 'the same chapter'; the claim applies it to verses 1-12, so say 'Its first twelve verses...'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Talmud tells of a move to hide Ecclesiastes for the same reason.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (same passage) but no claim covers it.",
+          "suggestedSource": {
+            "existing": "talmud-shabbat-30b"
+          },
+          "suggestedSourceExistingId": "talmud-shabbat-30b"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hezekiah reigned in Judah from about 716 to 687 BC.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Chronologies differ (c. 715-686 vs c. 727-698 BC); give a hedge such as 'around 715 to 686 BC (some date him earlier)'.",
+          "suggestedSource": {
+            "title": "The Anchor Yale Bible Dictionary (entry 'Hezekiah')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-hezekiah"
+        }
+      ],
+      "sourcesCited": ["talmud-shabbat-30b", "wikipedia-proverbs-26"]
+    },
+    {
+      "id": "iron-sharpens-iron",
+      "title": "Iron sharpens iron",
+      "fingerprint": "22dc55d1ad16",
+      "summary": "Accurate; the 'burning coals' note is fairly hedged but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Meaning of 'burning coals' is uncertain; many take it as shame that leads the enemy to change.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged correctly but unsourced.",
+          "suggestedSource": {
+            "title": "The Epistle to the Romans (New International Commentary on the New Testament)",
+            "author": "Douglas J. Moo",
+            "publisher": "Eerdmans",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-romans"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "give-me-neither-poverty-nor-riches",
+      "title": "Neither poverty nor riches",
+      "fingerprint": "8500786d2d1b",
+      "summary": "Accurate; one small overstatement (Rom 10 quotes Deuteronomy, not Agur); the Massa reading is cited only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "Romans 10:6-7 ... echo Agur's questions",
+          "issue": "Rom 10:6-7 quotes Deut 30:12-13 directly; the link to Prov 30:4 is a reader's connection, not something Paul draws.",
+          "suggestedFix": "Paul's words in Romans 10:6-7 quote Deuteronomy 30:12-13, which asks a question much like Agur's 'Who has ascended to heaven?'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The rock badger is the hyrax, still found in Israel; early English Bibles called it the coney.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Septuagint splits Agur's sayings after verse 14; readers differ where his words end.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced.",
+          "suggestedSource": {
+            "title": "Proverbs 10-31 (Anchor Yale Bible 18B)",
+            "author": "Michael V. Fox",
+            "publisher": "Yale University Press",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": "wikipedia-proverbs-1"
+        },
+        {
+          "where": "claims[4]",
+          "statement": "'Burden' may be Massa, an Ishmaelite tribe, making Agur a non-Israelite sage.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A scholarly proposal cited only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Proverbs 10-31 (Anchor Yale Bible 18B)",
+            "author": "Michael V. Fox",
+            "publisher": "Yale University Press",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": "wikipedia-proverbs-1"
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The rabbis and Rashi read Agur ('gatherer') as a name for Solomon.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "rashi-on-proverbs-30-1",
+        "wikipedia-agur",
+        "wikipedia-proverbs-30",
+        "wikipedia-rock-hyrax"
+      ]
+    },
+    {
+      "id": "a-woman-of-strength",
+      "title": "A woman of strength",
+      "fingerprint": "c376b597e708",
+      "summary": "Accurate; small tightening on 'ends with a mother's voice'; the '13 acrostics' count varies; some notes are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "The book that began with a father's voice ends with a mother's.",
+          "issue": "Prov 31:1 credits verses 1-9 to Lemuel's mother; the closing acrostic (31:10-31) is not explicitly hers.",
+          "suggestedFix": "Near its close, the book that began with a father's voice gives a mother's."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Proverbs 31:10-31 is a 22-line Hebrew alphabetic acrostic.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "It is one of 13 alphabet acrostics in the Bible.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Wikipedia says thirteen, but counts vary (e.g. whether Ps 9-10 is one poem and whether partial Nahum 1 counts); say 'one of about a dozen'.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on acrostics"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Hebrew chayil means strength, ability or valor and is used of mighty warriors.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning, unsourced.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Jewish families sing Eshet Chayil at the Friday Shabbat table.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Readers see her as a real ideal wife or as Wisdom herself.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Debated scholarly reading cited only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Wisdom and the Feminine in the Book of Proverbs",
+            "author": "Claudia V. Camp",
+            "publisher": "Almond Press",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-proverbs"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Christian 'Proverbs 31 woman' books, and critics warning against a checklist.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rashi and the rabbis read Lemuel as Solomon, rebuked by his mother Bathsheba.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate rabbinic tradition, unsourced.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Sanhedrin 70b",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        }
+      ],
+      "sourcesCited": ["wikipedia-proverbs-31"]
+    }
+  ]
+}

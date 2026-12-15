@@ -1,0 +1,399 @@
+{
+  "book": "zephaniah",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 6,
+    "scriptureFix": 0,
+    "scriptureSmall": 3,
+    "outside": 16,
+    "unsourced": 8,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 0,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "a-day-of-wrath",
+      "title": "A day of wrath",
+      "fingerprint": "f36656edfb39",
+      "summary": "Accurate to Zeph 1; Dies irae and dating debate sourced; creation-reversal reading, Amos-before note and the 'lees' Hebrew note are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The list man, beast, birds, fish runs the creation story backward, undoing the world.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A mainstream scholarly reading but an interpretation, stated as fact and with no claim or source; consider 'Many readers see...'.",
+          "suggestedSource": {
+            "title": "Zephaniah I 2-3: The 'Sweeping' of Creation",
+            "author": "Michael DeRoche",
+            "publisher": "Vetus Testamentum (Brill)",
+            "year": 1980
+          },
+          "suggestedSourceExistingId": "eb1911-zephaniah"
+        },
+        {
+          "where": "body[2]",
+          "statement": "The medieval hymn Dies irae takes its opening words from the Vulgate of Zephaniah 1:15.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Day of the LORD was already an old idea by Zephaniah's time; Amos had used it earlier.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Rests on dating Amos (8th c.) before Zephaniah; unsourced. Joel's date is disputed and may be later than Zephaniah, so it should not be read as earlier.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-zephaniah"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-zephaniah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Hebrew pictures the complacent as thickening on their lees, like wine left on its sediment.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate Hebrew note but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Cambridge Bible for Schools and Colleges on Zephaniah 1",
+            "author": "A. B. Davidson",
+            "publisher": "Cambridge University Press",
+            "year": 1896
+          },
+          "suggestedSourceExistingId": "eb1911-zephaniah"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Whether the Baal and star-worship warnings come before or after Josiah's reform (c. 622 BC) is debated.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "catholic-encyclopedia-dies-irae",
+        "eb1911-zephaniah",
+        "jewish-encyclopedia-zephaniah",
+        "wikipedia-book-of-zephaniah",
+        "wikipedia-dies-irae"
+      ]
+    },
+    {
+      "id": "seek-humility",
+      "title": "Seek the LORD, seek humility",
+      "fingerprint": "996d393c6e88",
+      "summary": "Accurate to Zeph 2:1-3; name meaning sourced; deeper[1] gives Jonah's captain's 'perhaps' to the sailors.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "Jonah's sailors and the king of Nineveh say the same",
+          "issue": "In Jonah 1:6 it is the ship's captain, not the sailors, who says 'Perhaps this God will consider us'; the king's 'Who knows?' is Jonah 3:9.",
+          "suggestedFix": "Jonah's ship captain (Jonah 1:6) and the king of Nineveh (Jonah 3:9) say the same."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Zephaniah's name means something like 'the LORD hides' or 'the LORD treasures'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Some readers hear an echo of the prophet's name in the promise that the humble may be 'sheltered' (2:3).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed fairly, but unsourced, and the verb in 2:3 (satar) is a different Hebrew root from the name (tsafan), so it is an echo of meaning, not of the word.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on Zeph 2:3"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["catholic-encyclopedia-sophonias", "eb1911-zephaniah"]
+    },
+    {
+      "id": "from-gaza-to-nineveh",
+      "title": "From Gaza to Nineveh",
+      "fingerprint": "cf302d9881ff",
+      "summary": "Accurate to Zeph 2:4-15; Philistia history and Scythian debate sourced; Nineveh's fall date and the LXX 'Cretans' note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Nineveh fell in about 612 BC.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Correct but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Nineveh'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-nineveh"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Greek Bible renders Cherethites as Cretans, fitting an old tradition that the Philistines came from Crete.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced.",
+          "suggestedSource": {
+            "title": "Sophonias 2, The Septuagint in English",
+            "author": "Lancelot C. L. Brenton",
+            "publisher": "eBible.org",
+            "year": 1844
+          },
+          "suggestedSourceExistingId": "wikipedia-septuagint"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Babylon took Philistia c. 604 BC, destroyed Ashkelon and Ekron; the Philistines then fade from history.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Whether the foe was the Scythians of the 620s BC, or the sayings were reshaped for Babylon and the exile, is debated.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "eb1911-zephaniah",
+        "jewish-encyclopedia-zephaniah",
+        "wikipedia-philistia"
+      ]
+    },
+    {
+      "id": "the-city-that-would-not-listen",
+      "title": "The city that would not listen",
+      "fingerprint": "2b6880913852",
+      "summary": "Accurate to Zeph 3:1-8; no claims beyond the Bible; two small wording/ref points.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "So he tells the faithful to wait for him",
+          "issue": "Zeph 3:8 does not name 'the faithful'; who is told to wait, and whether it is threat or promise, is read both ways (as deeper[2] itself says).",
+          "suggestedFix": "So he says, Wait for me, words the faithful can hold on to."
+        },
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "Ezekiel 22:25-28 repeats Zephaniah's list",
+          "issue": "Refs give only Ezekiel; the comparison needs Zeph 3:3-4 too, and 'repeats' implies borrowing, which is a scholarly inference rather than what the text says.",
+          "suggestedFix": "refs: Ezek 22:25-28, Zeph 3:3-4; 'Ezekiel 22:25-28 gives a very similar list of failed princes, priests and prophets.'"
+        }
+      ],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "pure-lips-for-the-peoples",
+      "title": "Pure lips for the peoples",
+      "fingerprint": "3bf1b877b8d2",
+      "summary": "Accurate to Zeph 3:9-13; Babel debate and Maimonides well sourced (Cambridge Bible position checked and confirmed).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Cush was the far south of the known world.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common geographical gloss, unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Cush'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew safah means lip and language, as at Babel; whether 3:9 reverses Babel is debated.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Maimonides used Zeph 3:9 to describe the days of the Messiah.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-haggai",
+        "cambridge-bible-zephaniah-3",
+        "maimonides-kings-11-4",
+        "pulpit-commentary-zephaniah-3",
+        "wikipedia-maimonides",
+        "wikipedia-tower-of-babel"
+      ]
+    },
+    {
+      "id": "he-will-rejoice-over-you",
+      "title": "He will rejoice over you with singing",
+      "fingerprint": "5c236c969cb3",
+      "summary": "Accurate to Zeph 3:14-20; authorship debate sourced and labelled; Christian reception note unsourced but attributed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "claims[3]",
+          "statement": "Whether the hopeful ending is Zephaniah's own or added after 586 BC is debated.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many Christians hear Zephaniah's call echoed in Zech 9:9 and the crowds welcoming Jesus.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reception note, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Christian commentary on Zeph 3:14"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "catholic-encyclopedia-sophonias",
+        "eb1911-zephaniah",
+        "jewish-encyclopedia-zephaniah",
+        "wikipedia-book-of-zephaniah"
+      ]
+    }
+  ]
+}

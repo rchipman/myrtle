@@ -1,0 +1,645 @@
+{
+  "book": "galatians",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 9,
+    "scriptureFix": 0,
+    "scriptureSmall": 2,
+    "outside": 29,
+    "unsourced": 9,
+    "inaccurate": 0,
+    "labelIssues": 2,
+    "weakSources": 4,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "no-other-gospel",
+      "title": "No other gospel",
+      "fingerprint": "8a742e2b32bf",
+      "summary": "Accurate to Gal 1; Arabia and opponents debates properly labelled, opponents backed only by Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Arabia' probably means the Nabataean kingdom south and east of Damascus.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Why Paul went to Arabia: to preach (explaining Aretas's hostility) or to reflect, perhaps at Sinai.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Opponents were most likely Jewish believers, perhaps from Jerusalem; others suggest local Gentile converts or synagogue Jews.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but a contested scholarly question backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Galatians (Anchor Bible 33A)",
+            "author": "J. Louis Martyn",
+            "publisher": "Doubleday",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-galatia"
+        }
+      ],
+      "sourcesCited": [
+        "bar-paul-in-arabia",
+        "wikipedia-aretas-iv",
+        "wikipedia-epistle-to-the-galatians",
+        "wikipedia-galatians-4",
+        "wikipedia-judaizers"
+      ]
+    },
+    {
+      "id": "right-hand-of-fellowship",
+      "title": "The right hand of fellowship",
+      "fingerprint": "ed15a8d4eadb",
+      "summary": "Accurate to Gal 2:1-10; Acts 15 vs Acts 11 debate labelled; chronology remarks unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Gal 2:1-10 is the Acts 15 council (many) or the Acts 11:30 famine visit, implying a pre-council date.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but a contested scholarly question backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Epistle to the Galatians (NIGTC)",
+            "author": "F. F. Bruce",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-galatians"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The fourteen years may count from Paul's conversion or from his first Jerusalem visit.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed as a possibility, but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Galatians (Word Biblical Commentary 41)",
+            "author": "Richard N. Longenecker",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "wikipedia-galatia"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ancient writers often counted part of a year as a whole one (inclusive reckoning).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Standard chronological point, unsourced.",
+          "suggestedSource": {
+            "title": "Galatians (Word Biblical Commentary 41)",
+            "author": "Richard N. Longenecker",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "wikipedia-galatia"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-council-of-jerusalem",
+        "wikipedia-epistle-to-the-galatians"
+      ]
+    },
+    {
+      "id": "to-his-face",
+      "title": "To his face",
+      "fingerprint": "a0a78b6ae0bd",
+      "summary": "Accurate to Gal 2:11-14; Antioch outcome and patristic debate well attributed; patristic side well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Who won at Antioch: Paul lost and left (some scholars) vs. Peter accepted the rebuke (others, Catholic tradition).",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but backed only by Wikipedia; also the Acts 15 argument depends on placing the incident before the council, which many do not.",
+          "suggestedSource": {
+            "title": "The Incident at Antioch (Gal. 2:11-18)",
+            "author": "James D. G. Dunn",
+            "publisher": "Journal for the Study of the New Testament 18",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": "wikipedia-antioch"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Peter and Paul are later honored side by side.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate church tradition (joint feast of 29 June), not covered by a cited source.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church (s.v. 'Peter and Paul, Feast of Sts')",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chrysostom and Jerome treated the clash as staged; Augustine objected in letters to Jerome that Scripture would then lie.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-letter-40",
+        "chrysostom-commentary-galatians-2",
+        "myers-jerome-augustine-antioch",
+        "wikipedia-incident-at-antioch"
+      ]
+    },
+    {
+      "id": "crucified-with-christ",
+      "title": "Crucified with Christ",
+      "fingerprint": "9670c9d46f99",
+      "summary": "Accurate to Gal 2:15-21; 'works of the law' and pistis Christou debates well labelled and well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Works of the law': Luther and many Protestants vs. New Perspective (Sanders, Dunn, Wright) identity markers vs. wider readings.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Pistis Christou can mean faith in Christ or Christ's faithfulness; Hays argued the latter.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Many Christians take 2:20 as a picture of their own faith: old self died, new life begun.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "General reception remark, unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reception-history commentary on Galatians"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "crossway-pistis-christou",
+        "grasso-pistis-christou",
+        "luther-galatians-gutenberg",
+        "wikipedia-new-perspective-on-paul",
+        "wikipedia-pistis-christou",
+        "wikipedia-richard-b-hays",
+        "wright-new-perspectives"
+      ]
+    },
+    {
+      "id": "abraham-and-the-curse",
+      "title": "Abraham and the curse",
+      "fingerprint": "d37ac7bdd20b",
+      "summary": "Accurate to Gal 3:1-14; body[2] states a contested reading of Paul's intent as fact; deeper quotes Phil 3:6 in non-BSB wording.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "calls himself 'blameless' in the law",
+          "issue": "Phil 3:6 in the BSB reads 'as to righteousness in the law, faultless'; 'blameless' is other translations' wording.",
+          "suggestedFix": "...Paul elsewhere calls himself 'faultless' as to righteousness in the law (Philippians 3:6)..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Christians later used Paul's curse language against Jews; since the Holocaust many churches reject that reading.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Paul was arguing about Gentiles with fellow believers, not condemning his own people.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Stated as settled fact in body, though readers differ on how far 3:10 ('all who rely on works of the law') applies to Judaism; attribute it ('Many scholars now read...').",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Whether Paul thought no one could keep the law: many say yes; others read it as about which age God's people live in.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed fairly, but no claim or source covers this debate.",
+          "suggestedSource": {
+            "title": "The Epistle to the Galatians (Black's New Testament Commentaries)",
+            "author": "James D. G. Dunn",
+            "publisher": "Hendrickson / A&C Black",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-galatians"
+        }
+      ],
+      "sourcesCited": [
+        "nostra-aetate",
+        "wikipedia-galatians-3",
+        "wikipedia-supersessionism"
+      ]
+    },
+    {
+      "id": "one-in-christ",
+      "title": "One in Christ",
+      "fingerprint": "17051a529de5",
+      "summary": "Accurate to Gal 3:15-4:7; abolition, medallion and gender-role points well labelled and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The 'guardian' (paidagogos) was a slave who watched over a boy until he grew up.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate Greco-Roman background, unsourced.",
+          "suggestedSource": {
+            "title": "Galatians (Word Biblical Commentary 41)",
+            "author": "Richard N. Longenecker",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "wikipedia-galatia"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Abolitionists quoted Gal 3:28; seed against slavery vs. about standing before God.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "'Am I not a man and a brother?' medallion: seal of the 1787 abolition society, made by Wedgwood.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Egalitarians read Gal 3:28 as equality in every role; complementarians as about salvation.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Slaves stayed slaves in the early church.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-am-i-not-a-man-and-a-brother",
+        "wikipedia-galatians-3-28",
+        "wikipedia-ordination-of-women",
+        "wikipedia-paul-the-apostle-and-women"
+      ]
+    },
+    {
+      "id": "hagar-and-sarah",
+      "title": "Hagar and Sarah",
+      "fingerprint": "71a096a028e9",
+      "summary": "Accurate retelling of Gal 4; body[2] states as fact that Paul passes no judgment on Israel, though 4:25 speaks of the present Jerusalem in slavery.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "not passing judgment on Israel",
+          "issue": "Stated as plain fact, but Gal 4:25 says the present Jerusalem 'is in slavery with her children', and readers disagree how far this applies beyond the agitators; claims[2] itself marks the point as debated.",
+          "suggestedFix": "Many scholars now read it as a warning to Gentile believers being pressed to take up the law, rather than a judgment on Israel."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Christians long used this passage against Jews; many now read it as about Gentile believers and the law.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Paul's illness may have been eye trouble (4:15, 6:11) or linked to the thorn in the flesh.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Fairly hedged ('Any answer is a guess'), but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Galatians (Word Biblical Commentary 41)",
+            "author": "Richard N. Longenecker",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "wikipedia-galatia"
+        }
+      ],
+      "sourcesCited": [
+        "nostra-aetate",
+        "wikipedia-galatians-4",
+        "wikipedia-supersessionism"
+      ]
+    },
+    {
+      "id": "fruit-of-the-spirit",
+      "title": "The fruit of the Spirit",
+      "fingerprint": "7188392c50b5",
+      "summary": "Accurate to Gal 5; Vulgate twelve fruits and Catechism point check out; Greek singular unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Paul's Greek word for fruit (karpos) is singular.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate Greek point, unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-fruit-of-the-holy-spirit"
+          },
+          "suggestedSourceExistingId": "wikipedia-fruit-of-the-holy-spirit"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Vulgate lists twelve fruits (adding modesty, chastity, a second patience); Aquinas defended them; the Catechism keeps twelve.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Vice and virtue lists were a common Greco-Roman teaching form.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-fruit-of-the-holy-spirit",
+        "wikipedia-galatians-5"
+      ]
+    },
+    {
+      "id": "a-new-creation",
+      "title": "A new creation",
+      "fingerprint": "7fd7c8b8aa6c",
+      "summary": "Accurate to Gal 6; 'Israel of God' debate well labelled, but the 'no writer before 160' line is stated as fact.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Israel of God': whole church, Jewish believers, or the Jewish people.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "No Christian writer is known to call the church 'Israel' before about 160.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "This is Peter Richardson's argument (cited by Johnson, who holds the ethnic-Israel view); stated as plain fact in a debated passage it tips the scales, so attribute it.",
+          "suggestedSource": {
+            "existing": "johnson-israel-of-god"
+          },
+          "suggestedSourceExistingId": "johnson-israel-of-god"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Paul usually used a scribe and added a closing line himself.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Large letters: for emphasis, poor eyesight, or an unpractised hand.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Galatians (Word Biblical Commentary 41)",
+            "author": "Richard N. Longenecker",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": "wikipedia-galatia"
+        }
+      ],
+      "sourcesCited": [
+        "johnson-israel-of-god",
+        "wikipedia-epistle-to-the-galatians",
+        "wikipedia-galatians-6"
+      ]
+    }
+  ]
+}

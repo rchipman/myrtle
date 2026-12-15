@@ -1,0 +1,847 @@
+{
+  "book": "ezra",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 10,
+    "scriptureFix": 0,
+    "scriptureSmall": 10,
+    "outside": 41,
+    "unsourced": 17,
+    "inaccurate": 0,
+    "labelIssues": 4,
+    "weakSources": 4,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "the-lord-stirred-cyrus",
+      "title": "The LORD stirred Cyrus",
+      "fingerprint": "794681799891",
+      "summary": "Sound; two small wording points on Isaiah 44:28 and the Chronicles parallel; dates unsourced; Book of Ezra Wikipedia page does not discuss the cylinder.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "the one who will say of Jerusalem, Let it be rebuilt",
+          "issue": "In Isa 44:28 (BSB) it is the LORD who 'says of Jerusalem, She will be rebuilt'; Cyrus is the shepherd who fulfils God's desire. Some translations allow Cyrus as speaker, but as written it does not match the BSB the app quotes.",
+          "suggestedFix": "Isaiah 44:28 and 45:1 call Cyrus the LORD's shepherd and his anointed, and in the same breath God says of Jerusalem, Let it be rebuilt."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "repeat the start of this decree word for word",
+          "issue": "2Chr 36:22-23 is nearly identical to Ezra 1:1-3a but not exact ('may the LORD his God be with him' vs 'may his God be with him') and breaks off at 'and may he go up'.",
+          "suggestedFix": "The last two verses of 2 Chronicles repeat the start of this decree almost word for word, breaking off mid-sentence, so Chronicles ends where Ezra begins."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The decree dates to about 538 BC, soon after Persia took Babylon (539 BC).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date is unsourced; no claim covers it.",
+          "suggestedSource": {
+            "existing": "ezra-rec-wikipedia-book-of-ezra"
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra"
+        },
+        {
+          "where": "body[2]",
+          "statement": "The same Hebrew verb ('stirred') is used for Cyrus (1:1) and for the returning families (1:5).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate observation on the Hebrew (he'ir) but unsourced.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Cyrus Cylinder found at Babylon in 1879, now in the British Museum; says Cyrus returned peoples home; names only Mesopotamian places.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Readers differ on how far the Cyrus Cylinder backs up Ezra 1 (Kuhrt and Becking say it says nothing of Judah).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The Book of Ezra Wikipedia page cited does not mention the cylinder, and the Becking attribution could not be confirmed from the cited pages; Kuhrt's own article is the standard source.",
+          "suggestedSource": {
+            "title": "The Cyrus Cylinder and Achaemenid Imperial Policy (Journal for the Study of the Old Testament 25)",
+            "author": "Amelie Kuhrt",
+            "publisher": "JSOT",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Shah promoted the cylinder as the first charter of human rights in the 1960s-70s; historians call this anachronistic.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ezra-rec-wikipedia-book-of-ezra",
+        "wikipedia-cyrus-cylinder"
+      ]
+    },
+    {
+      "id": "the-vessels-come-home",
+      "title": "The vessels come home",
+      "fingerprint": "48eaef05a21f",
+      "summary": "Accurate; card links the 42,360 to carrying the vessels more tightly than the text, and claims[3] cites Neh 7:67, which gives 245 singers.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "card",
+          "text": "over forty thousand people carry them home",
+          "issue": "Ezra 1:11 says Sheshbazzar brought the vessels; the list of 42,360 in Ezra 2 (led by Zerubbabel and others, 2:2) is not said to be the same party, and many read it as covering several waves.",
+          "suggestedFix": "Cyrus hands back the 5,400 gold and silver vessels Nebuchadnezzar took, and Sheshbazzar carries them home as the exiles return to Jerusalem."
+        },
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "besides 7,337 servants and 200 singers",
+          "issue": "The claim cites Neh 7:66-67, but Neh 7:67 gives 245 singers, not 200; only Ezra 2:65 says 200.",
+          "suggestedFix": "Cite Ezra 2:64-65 alone, or add: Nehemiah 7:66-67 gives the same total with 245 singers."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Scholars debate whether Sheshbazzar and Zerubbabel were one man, uncle and nephew (via Shenazzar), or successive leaders.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A general encyclopedia entry on Zerubbabel is thin support for a scholarly debate; a standard commentary would be better.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "claims[5].position[2]",
+          "statement": "Sheshbazzar was governor under Cyrus in about 538 BC.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Such lists defined who belonged to the community and who could serve as priest.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly reading of the list's function, unsourced.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jewish and Christian readers have seen the vessels' return as a sign that the story of God's house was not over.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception statement with no source; low priority.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Ezra commentary's discussion of continuity with the first temple"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-zerubbabel"]
+    },
+    {
+      "id": "weeping-and-shouting",
+      "title": "Weeping and shouting",
+      "fingerprint": "505f584ee7e7",
+      "summary": "Accurate to Ezra 3; 'smaller' for the Second Temple is looser than the claim's 'more modest'; the fifty-year figure is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The first temple was burned about fifty years before the new foundation was laid.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date arithmetic (586 to c. 536 BC) is unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-second-temple"
+          },
+          "suggestedSourceExistingId": "wikipedia-second-temple"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Second Temple was smaller than Solomon's.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Its relative size is uncertain (Ezra 6:3 gives 60 by 60 cubits, wider than Solomon's 20, 1Kgs 6:2); the usual point is that it was less splendid, which claims[5] says as 'more modest'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition remembers the Second Temple as lacking the ark of the covenant.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Claim labels this consensus but it is rabbinic tradition; the primary text is Talmud Yoma 21b.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Yoma 21b",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "talmud-yoma-21b"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Herod rebuilt it from about 20 BC; the Romans destroyed it in the Jewish revolt (AD 70).",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-second-temple"]
+    },
+    {
+      "id": "letters-to-the-king",
+      "title": "Letters to the king",
+      "fingerprint": "a09c337d51a1",
+      "summary": "Good; body[0] softens the text's 'enemies' into helpers and states the builders' 'alone' reasoning as fact; scholarly points well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "they came to help",
+          "issue": "Ezra 4:1 calls them 'the enemies of Judah and Benjamin'; they offered to build (4:2), and the book frames the offer as hostile.",
+          "suggestedFix": "When the enemies of Judah and Benjamin, as the book calls them, heard about the building, they offered to help."
+        },
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Cyrus had told them alone to build",
+          "issue": "'We alone must build it ... as Cyrus has commanded us' is the leaders' own argument (4:3); the decree in 1:3 is addressed to God's people without excluding others.",
+          "suggestedFix": "We alone must build it, they said, as Cyrus commanded us."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Aramaic was the language Persian officials wrote in, the shared language of the empire from Egypt to Afghanistan.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "The work resumed in the second year of Darius, about 520 BC.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date is unsourced.",
+          "suggestedSource": {
+            "existing": "ezra-rec-wikipedia-book-of-ezra"
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra"
+        },
+        {
+          "where": "body[3]",
+          "statement": "Many scholars think the writer grouped the opposition out of time order to show how long it lasted.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers link the neighbors of Ezra 4 with the settlers of 2 Kings 17 and centuries of Jerusalem-Samaria tension.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception and history claim with no source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on the Samaritans (e.g. Anchor Yale Bible Dictionary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ezra 4:8-6:18 and 7:12-26 are in Aramaic.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Steiner and Williamson hold the Aramaic letters authentic; Grabbe thinks them later and probably forged.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["ezra-rec-wikipedia-book-of-ezra"]
+    },
+    {
+      "id": "who-authorized-you",
+      "title": "Who authorized you?",
+      "fingerprint": "d40ab8e66674",
+      "summary": "Accurate and well sourced; only the 520 BC date lacks a source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Haggai and Zechariah began prophesying in about 520 BC.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date is unsourced (Hag 1:1 gives Darius's second year).",
+          "suggestedSource": {
+            "existing": "ezra-rec-wikipedia-book-of-ezra"
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A Babylonian tablet of 502 BC names a servant of Tattannu, governor of Across-the-River.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Ecbatana is modern Hamadan, the Median capital and a Persian royal summer residence.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Cyrus decree appears twice, a Hebrew version in Ezra 1 and an Aramaic record in Ezra 6.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ezra-rec-wikipedia-book-of-ezra",
+        "wikipedia-ecbatana",
+        "wikipedia-tattenai"
+      ]
+    },
+    {
+      "id": "the-temple-finished",
+      "title": "The temple finished",
+      "fingerprint": "2a14f18c6598",
+      "summary": "Accurate; one small overstatement comparing joy with Solomon's dedication; 'king of Assyria' explanation is hedged and unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "the book says the people's joy was the same",
+          "issue": "Ezra 6:16, 22 stress joy but make no comparison with Solomon's dedication (1Kgs 8:66).",
+          "suggestedFix": "The smaller numbers fit a small, poor community, yet the book stresses that they celebrated with joy, as Israel had in Solomon's day (1 Kings 8:66)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The temple was finished in about 516 BC, some twenty years after the first return.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Second Temple stood nearly 600 years, was rebuilt by Herod, was the temple Jesus knew, and was destroyed by Rome in AD 70.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Darius is called king of Assyria perhaps because he ruled Assyria's former lands.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged scholarly explanation with no source.",
+          "suggestedSource": {
+            "title": "Ezra, Nehemiah (Word Biblical Commentary 16)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Word Books",
+            "year": 1985
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+        }
+      ],
+      "sourcesCited": ["wikipedia-second-temple"]
+    },
+    {
+      "id": "ezra-set-his-heart",
+      "title": "Ezra set his heart",
+      "fingerprint": "7a87ee00bd82",
+      "summary": "Accurate; 'nearly sixty years' assumes the debated 458 BC date; the synagogue-origin line overlooks earlier public readings; Wikipedia is thin support for the rabbinic traditions.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "the start of reading and teaching Scripture in public",
+          "issue": "Scripture records earlier public readings of the Law (Deut 31:11; Josh 8:34-35; 2Kgs 23:2), so 'the start' overstates even as a reported view.",
+          "suggestedFix": "Many see that scene, with the Levites explaining the text, as a model for reading and teaching Scripture in public in the synagogue and the church."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Chapter 7 jumps ahead nearly sixty years (to about 458 BC).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "This assumes the Artaxerxes I dating, which claims[6] calls debated; under the Artaxerxes II view the gap is about 120 years.",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Artaxerxes's letter (7:12-26) is written in Aramaic.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Language of the text is unsourced in this idea.",
+          "suggestedSource": {
+            "existing": "ezra-rec-wikipedia-book-of-ezra"
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud Sanhedrin 21b: Ezra worthy to receive the Torah had Moses not come first; Torah given again in his day in Assyrian (square) script.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Tradition links Ezra with the Great Assembly and with Monday and Thursday Torah reading.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia is cited for rabbinic tradition; the Jewish Encyclopedia article cited elsewhere in this book covers both (Great Synagogue; reading on the second and fifth days), and the primary text is Bava Kamma 82a.",
+          "suggestedSource": {
+            "existing": "je-ezra-the-scribe"
+          },
+          "suggestedSourceExistingId": "je-ezra-the-scribe"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many see Nehemiah 8 as the start of public Scripture reading, the pattern of synagogue and church.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Synagogue origins are debated, and the statement is unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on the synagogue (e.g. Anchor Yale Bible Dictionary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Catholic Church honors Ezra as a saint on July 13.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Ezra came about 458 BC under Artaxerxes I (most accepted) or about 398 BC under Artaxerxes II.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ezra-rec-wikipedia-book-of-ezra",
+        "talmud-sanhedrin-21b",
+        "wikipedia-artaxerxes-i",
+        "wikipedia-ezra"
+      ]
+    },
+    {
+      "id": "the-hand-of-our-god",
+      "title": "The hand of our God",
+      "fingerprint": "e72f85fd5cd1",
+      "summary": "Accurate; body leaves out the Levites who received the treasure with the priests; distance and weight figures are fine but unsourced; 'some years later' assumes the 458 BC dating.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "weighed out the gifts to twelve leading priests",
+          "issue": "Ezra 8:24 (BSB) names twelve leading priests together with Sherebiah, Hashabiah and ten of their brothers (Levites), and 8:30 says the priests and Levites took charge.",
+          "suggestedFix": "Ezra weighed out the gifts to twelve leading priests and twelve Levites:"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Babylon is about 870 km from Jerusalem as the crow flies; the road ran north up the Euphrates and south through Syria.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but unsourced geography.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible atlas (e.g. Oxford Bible Atlas)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "On the usual measure of a talent, 650 talents of silver is over 20 metric tons.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "True if a talent is about 34 kg (about 19.5 t at 30 kg); unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Weights and Measures'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Nehemiah came some years after Ezra.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "This order holds only on the 458 BC dating; on the 398 BC view Nehemiah came first, so it needs 'on the usual dating'.",
+          "suggestedSource": {
+            "existing": "ezra-rec-wikipedia-book-of-ezra"
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "ezras-prayer",
+      "title": "Ezra's prayer",
+      "fingerprint": "1ea75f11264d",
+      "summary": "Accurate and fairly framed; the 'holy seed' debate is attributed and sourced; the penitential-prayer grouping is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Ezra 9, Nehemiah 9 and Daniel 9 form a group of great confession prayers from this period, used by Jews and Christians as models.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly grouping ('penitential prayer') and reception claim, unsourced; Daniel's date of writing is itself debated.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check scholarship on Second Temple penitential prayer (e.g. Mark Boda)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christine Hayes reads 'holy seed' as inherited holiness of all Israel, not a modern idea of race; Southwood reads it as minority identity-keeping.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["ezra-rec-wikipedia-ezra-nehemiah"]
+    },
+    {
+      "id": "the-wives-sent-away",
+      "title": "The wives sent away",
+      "fingerprint": "8b4a3024147c",
+      "summary": "Handled with care; small point on the ambiguous verse 10:15; Ruth/Jonah statement slightly overstates the Jewish Encyclopedia and has no covering claim; 'a generation later' assumes the 458 BC dating.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Four men opposed the plan",
+          "issue": "Ezra 10:15 (BSB) has two men opposing, supported by two others; the Hebrew is ambiguous and some translations (e.g. KJV) read it as the men overseeing the matter rather than opposing it.",
+          "suggestedFix": "Two men opposed the plan, backed by two others, the book notes without saying why (some translations read the verse differently)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The problem returns a generation later in Nehemiah 13.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Holds on the 458 BC dating (about 25 years); on the 398 BC view Nehemiah's reforms came before Ezra's.",
+          "suggestedSource": {
+            "existing": "ezra-rec-wikipedia-book-of-ezra"
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The 1906 Jewish Encyclopedia suggested Ruth and Jonah were written partly in answer to Ezra and Nehemiah's strictness.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The JE article cited in claims[6] says only that opposition to Ezra's views 'is indicated in the books of Ruth and Jonah', so 'written partly in answer to' stretches it, and no claim covers this.",
+          "suggestedSource": {
+            "existing": "je-ezra-the-scribe"
+          },
+          "suggestedSourceExistingId": "je-ezra-the-scribe"
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Hayes (holy seed), Southwood (minority identity), Heger (fear of drift) and Venter (women as symbol of impurity, possibly non-exiled Judeans) explain the expulsion.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["ezra-rec-wikipedia-ezra-nehemiah", "je-ezra-the-scribe"]
+    }
+  ]
+}

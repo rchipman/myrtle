@@ -1,0 +1,838 @@
+{
+  "book": "exodus",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 15,
+    "scriptureFix": 1,
+    "scriptureSmall": 7,
+    "outside": 33,
+    "unsourced": 17,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 0,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "a-new-king",
+      "title": "A new king, and two brave midwives",
+      "fingerprint": "5db92a0dd87b",
+      "summary": "Accurate to Exod 1; the Ramesses II dating note is fairly hedged but unsourced; the Talmud identification is sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "No extra-biblical record names this Pharaoh; Ramesses II is the commonest guess (Exod 1:11 'Rameses'), but the question is open.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged correctly but no claim or source covers the dating discussion.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Exodus, Date of the')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition honours the midwives; Talmud Sotah 11b identifies Shiphrah with Jochebed and Puah with Miriam.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Sotah 11b also records a second opinion (Jochebed and her daughter-in-law Elisheba); 'one view in the Talmud' would be more exact.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-shiphrah-and-puah"]
+    },
+    {
+      "id": "eagles-wings",
+      "title": "On eagles' wings",
+      "fingerprint": "e6ceb233ee7f",
+      "summary": "Accurate apart from 'three months after' for 'in the third month'; Shavuot/Pentecost note unsourced; Sinai location properly marked debated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Three months after leaving Egypt",
+          "issue": "Exod 19:1 says Israel arrived 'in the third month' (on the same/first day of it), i.e. about six or seven weeks after leaving on the 15th of the first month (Exod 12), not three months; claims[0] has it right.",
+          "suggestedFix": "In the third month after leaving Egypt, Israel camps before Mount Sinai."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish tradition counts fifty days from Passover to the giving of the law and marks it at Shavuot; Pentecost is the Greek name, and Christians celebrate the Spirit's coming.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; note the 50-day count itself is biblical (Lev 23:15-16) while linking Shavuot to the giving of the Torah is rabbinic tradition.",
+          "suggestedSource": {
+            "title": "Jewish Encyclopedia (entry 'Pentecost')",
+            "author": "Isidore Singer (ed.)",
+            "publisher": "Funk and Wagnalls",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": "wikipedia-pentecost"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christian tradition identifies Sinai with Jebel Musa, where St Catherine's Monastery was built in the 6th century; it is one of several candidates.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-mount-sinai"]
+    },
+    {
+      "id": "in-the-wilderness",
+      "title": "Bread, water and a serpent on a pole",
+      "fingerprint": "c6d955cbaed7",
+      "summary": "Body accurate, but the card says Jesus claims all three pictures when the rock-as-Christ is Paul's; typology claim slightly misdates its origin.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "card",
+          "text": "Jesus says he is all three",
+          "issue": "Jesus calls himself the bread of life (John 6:35) and compares himself to the lifted serpent (John 3:14-15), but it is Paul, not Jesus, who says the rock was Christ (1 Cor 10:4); body[2] itself attributes the rock to Paul.",
+          "suggestedFix": "Bread from heaven, water from the rock and a serpent lifted up kept Israel alive. The New Testament reads all three as pointing to Jesus."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Christians call this way of reading OT events as patterns pointing to Christ 'typology'; it began in the early church.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "claims[7] says typology 'began in the early church', while deeper[1] rightly traces it to the NT writers (Paul even uses 'typos', 1 Cor 10:6); reword the claim to 'goes back to the New Testament and was developed by the early church'.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-typology-theology"]
+    },
+    {
+      "id": "drawn-from-the-water",
+      "title": "Drawn from the water",
+      "fingerprint": "04575dc8f3cc",
+      "summary": "Accurate to Exod 2; the two Hebrew/Egyptian word notes (tevah, Moses' name) are sound but have no claim or source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The basket is tevah, the word for Noah's ark, used only in those two stories, each a pitch-coated box carrying life through water.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word point with no claim or source.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament (entry tebah)",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Exodus links Mosheh to Hebrew 'draw out'; many scholars also see Egyptian ms 'son/born of' as in Thutmose and Ramesses.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Etymology point with no claim or source.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Moses')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-moses"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "jethros-advice",
+      "title": "Too heavy for one",
+      "fingerprint": "c76fa823fbd3",
+      "summary": "Accurate to Exod 18; Druze note sourced; the Yitro Torah-portion note is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish tradition honours Jethro; the weekly Torah portion containing the Ten Commandments is named Yitro after him.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Torah-portion fact.",
+          "suggestedSource": {
+            "existing": "wikipedia-jethro"
+          },
+          "suggestedSourceExistingId": "wikipedia-jethro"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Druze identify Jethro with the prophet Shuaib and honour him as their most important prophet.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-jethro"]
+    },
+    {
+      "id": "ten-words",
+      "title": "The Ten Commandments",
+      "fingerprint": "fa81f230df73",
+      "summary": "Accurate and the numbering debate is well handled, but the card states the four/six split as fact though it is one tradition's division.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "card",
+          "text": "four about loving him, six about loving neighbors",
+          "issue": "The 4/6 split follows the Orthodox/Reformed numbering; Jewish tradition divides 5/5 and Catholic/Lutheran 3/7, as deeper[0] and claims[3] themselves explain. Exod 20 gives no division into tables.",
+          "suggestedFix": "God gives Israel ten words from Sinai: first about him, then about neighbors. They start with 'I brought you out of Egypt.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Traditions number the commandments differently: Jewish (Talmud), Catholic/Lutheran (Augustine), Orthodox/Reformed (Septuagint/Calvin).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ten-commandments"]
+    },
+    {
+      "id": "book-of-the-covenant",
+      "title": "The Book of the Covenant",
+      "fingerprint": "727be8435c61",
+      "summary": "Accurate to Exod 21-24; Hammurabi comparison sourced; the eye-for-eye reading and its Jewish monetary interpretation are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Exodus 20:22-23:33 is often called the Book of the Covenant (Covenant Code).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Eye for eye' set a limit on revenge: punishment no greater than the harm.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Standard scholarly reading of lex talionis, but no claim or source.",
+          "suggestedSource": {
+            "title": "The JPS Torah Commentary: Exodus",
+            "author": "Nahum M. Sarna",
+            "publisher": "Jewish Publication Society",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish tradition read 'eye for eye' as fair monetary compensation.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Rabbinic interpretation (Bava Kamma 83b-84a) with no claim or source.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Bava Kamma 83b-84a",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The laws resemble older Near Eastern codes such as Hammurabi's but, unlike them, mix worship with civil law.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-covenant-code"]
+    },
+    {
+      "id": "burning-bush",
+      "title": "The bush that did not burn up",
+      "fingerprint": "d12f58c8a238",
+      "summary": "Accurate overall; body ties the 'remembered forever' line to I AM WHO I AM rather than to the LORD (3:15); Adonai/LORD and John 8:58 readings unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "This is the name to be remembered from generation to generation",
+          "issue": "In Exod 3:15 the name 'forever... in every generation' is 'The LORD (YHWH), the God of your fathers', not the phrase 'I AM WHO I AM' of 3:14, though the two are linked.",
+          "suggestedFix": "God answers, 'I AM WHO I AM,' and then gives his name, the LORD, the God of their fathers: this is his name forever, to be remembered in every generation."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The divine name YHWH is linked to the verb 'to be'; 'ehyeh can mean 'I am' or 'I will be'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish readers say Adonai instead of pronouncing YHWH, and English Bibles print LORD in small capitals.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Adonai/LORD convention.",
+          "suggestedSource": {
+            "title": "Jewish Encyclopedia (entry 'Names of God')",
+            "author": "Isidore Singer (ed.)",
+            "publisher": "Funk and Wagnalls",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many Christians read Jesus' 'before Abraham was born, I am' (John 8:58) as an echo of Exod 3:14.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading, but unsourced.",
+          "suggestedSource": {
+            "title": "The Gospel According to John I-XII (Anchor Bible 29)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1966
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Early Church Fathers and Orthodox tradition see the unconsumed bush as a picture of Mary bearing God.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-burning-bush", "wikipedia-i-am-that-i-am"]
+    },
+    {
+      "id": "dwelling-among-them",
+      "title": "A tent for God to dwell in",
+      "fingerprint": "62e2c262abdd",
+      "summary": "Accurate to Exod 25-31; mishkan sourced; the Greek 'tabernacled' in John 1:14 is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Hebrew word for the tabernacle, mishkan, means 'dwelling place'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "John 1:14's Greek verb means the Word 'tabernacled' or pitched his tent among us.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek word meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "The Gospel According to John I-XII (Anchor Bible 29)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1966
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        }
+      ],
+      "sourcesCited": ["wikipedia-tabernacle"]
+    },
+    {
+      "id": "let-my-people-go",
+      "title": "Let my people go",
+      "fingerprint": "1e5c76b0dd04",
+      "summary": "Mostly accurate; 'each time Pharaoh bends' overstates the plague cycle; hardening and plagues-as-judgment readings are attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Each time Pharaoh bends, then hardens his heart again",
+          "issue": "Pharaoh gives way only after frogs, flies, hail, locusts and darkness (8:8, 8:28, 9:27, 10:16-17, 10:24); after blood, gnats, livestock and boils he does not bend at all (7:22-23, 8:19, 9:7, 9:12).",
+          "suggestedFix": "Several times Pharaoh bends, then hardens his heart again."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Some traditions say Pharaoh hardened himself first and God confirmed it; others, after Romans 9, stress God's freedom.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed interpretive traditions, unsourced.",
+          "suggestedSource": {
+            "title": "Rashi on Exodus 7:3",
+            "author": "Rashi",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-rashi"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers see the earlier plagues as attacks on Egyptian gods (Nile, land, sun).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Popular reading, attributed to 'many readers', but scholars question a plague-by-god mapping; unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a critical Exodus commentary's discussion of the plagues and Egyptian religion"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'Let my people go' became a song of hope for enslaved Africans in America ('Go Down, Moses') and the civil rights movement.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception history, unsourced.",
+          "suggestedSource": {
+            "title": "Slave Religion: The 'Invisible Institution' in the Antebellum South",
+            "author": "Albert J. Raboteau",
+            "publisher": "Oxford University Press",
+            "year": 1978
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The Ipuwer Papyrus has been offered as confirmation of the plagues, but it contradicts Exodus; its 'river is blood' is likely poetic.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-plagues-of-egypt"]
+    },
+    {
+      "id": "golden-calf",
+      "title": "The golden calf",
+      "fingerprint": "500f77f7ddf8",
+      "summary": "Accurate to Exod 32 and 1 Kgs 12; Jewish-tradition remark unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jeroboam's golden calves at Bethel and Dan echo Aaron's calf.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition calls the golden calf Israel's great sin, a cautionary tale told against itself.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the Jewish-tradition statement.",
+          "suggestedSource": {
+            "existing": "wikipedia-golden-calf"
+          },
+          "suggestedSourceExistingId": "wikipedia-golden-calf"
+        }
+      ],
+      "sourcesCited": ["wikipedia-golden-calf"]
+    },
+    {
+      "id": "passover-lamb",
+      "title": "The Passover lamb",
+      "fingerprint": "c33b7c74a6ab",
+      "summary": "Accurate to Exod 12 and the NT texts; 'picture rather than a prediction' sits awkwardly with John 19:36; lamb-slaughter timing unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "This is a picture rather than a prediction",
+          "issue": "John 19:36 itself frames the unbroken bones as Scripture 'fulfilled', and many traditions read the Passover as a divinely intended type; the flat 'rather than a prediction' states one reading as fact.",
+          "suggestedFix": "Exodus itself tells of a night in Egypt; the New Testament writers saw in it a pattern that pointed to Jesus, and John speaks of it as fulfilled."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "John places Jesus' death on the day of Preparation, when the Passover lambs were slaughtered.",
+          "claim": 4,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "claims[4] covers the textual dating but nothing sources the lamb-slaughter timing.",
+          "suggestedSource": {
+            "title": "The Death of the Messiah",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        },
+        {
+          "where": "claims[5]",
+          "statement": "The Passover lamb was roasted whole and no bone might be broken in cooking or eating it.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-passover-sacrifice"]
+    },
+    {
+      "id": "goodness-passes-by",
+      "title": "The LORD passes by",
+      "fingerprint": "79dae421c8ff",
+      "summary": "Accurate; veil reason slightly overstated; Thirteen Attributes sourced; Vulgate 'horned' note unsourced and misplaces the ambiguity.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "so bright that he covers it with a veil",
+          "issue": "Exod 34:29-35 says the people were afraid and Moses veiled his face after speaking to them; it gives no reason, and Paul offers a different one (2 Cor 3:13).",
+          "suggestedFix": "Moses comes down with his face shining; the people are afraid, and afterward he covers it with a veil."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition counts thirteen attributes of mercy in Exod 34:6-7 and recites them on fast days and at Yom Kippur.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Vulgate rendered 'shining' with a word that also means horned, hence Michelangelo's horned Moses.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "The ambiguity is in the Hebrew verb qaran (from qeren, horn); the Vulgate's 'cornuta' simply means horned. Reword: 'The Hebrew for shining is related to the word for horn, and the Latin Vulgate rendered it horned...'",
+          "suggestedSource": {
+            "title": "The Horned Moses in Medieval Art and Thought",
+            "author": "Ruth Mellinkoff",
+            "publisher": "University of California Press",
+            "year": 1970
+          },
+          "suggestedSourceExistingId": "wikipedia-moses"
+        }
+      ],
+      "sourcesCited": ["wikipedia-thirteen-attributes-of-mercy"]
+    },
+    {
+      "id": "through-the-sea",
+      "title": "Through the sea",
+      "fingerprint": "8f90e0bc1294",
+      "summary": "Accurate to Exod 14-15; Yam Suph and dating debate sourced; liturgical-use note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Yam Suph: suph means reeds (as in Exod 2), so 'Sea of Reeds'; the Septuagint said Red Sea and most English Bibles follow.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jews read the Song of the Sea in daily morning prayer; Shabbat Shirah; it has a special brick-like layout in the Torah scroll.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the liturgical and scribal facts.",
+          "suggestedSource": {
+            "existing": "wikipedia-song-of-the-sea"
+          },
+          "suggestedSourceExistingId": "wikipedia-song-of-the-sea"
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Scholars debate whether the Song of the Sea is very old (pre-monarchic) or later archaising.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-crossing-the-red-sea",
+        "wikipedia-song-of-the-sea"
+      ]
+    },
+    {
+      "id": "glory-fills-the-tent",
+      "title": "Glory fills the tent",
+      "fingerprint": "bc4dca6ebad2",
+      "summary": "Accurate to Exod 35-40; one imprecision: Ezekiel's vision came during the exile, before the temple fell.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "Ezekiel later sees it leave the temple before the exile",
+          "issue": "Ezekiel was already among the exiles (Ezek 1:1-3) and sees the glory leave in the sixth year of that exile (Ezek 8:1; 10:18-19; 11:23), before Jerusalem's fall, not before the exile.",
+          "suggestedFix": "Ezekiel later sees it leave the temple before Jerusalem falls (Ezek 10-11)."
+        }
+      ],
+      "outside": [],
+      "sourcesCited": []
+    }
+  ]
+}

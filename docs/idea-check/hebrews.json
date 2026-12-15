@@ -1,0 +1,843 @@
+{
+  "book": "hebrews",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 12,
+    "scriptureFix": 0,
+    "scriptureSmall": 1,
+    "outside": 39,
+    "unsourced": 15,
+    "inaccurate": 1,
+    "labelIssues": 2,
+    "weakSources": 6,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "a-better-covenant",
+      "title": "A better covenant",
+      "fingerprint": "045fbcdbd558",
+      "summary": "Accurate to Heb 8 and Jer 31; covenant and Plato debates fairly labelled; 'argument inside Judaism' view backed only by Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Jeremiah 31 quotation in Heb 8 is one of the longest Old Testament quotations in the New Testament.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (it is usually called the longest), but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "The Epistle to the Hebrews (Hermeneia)",
+            "author": "Harold W. Attridge",
+            "publisher": "Fortress Press",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-hebrews"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Heb 8:13 has deeply shaped and divided Christian views of Judaism; for centuries read as God being finished with the Jews.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Nostra aetate (1965) said Jews must not be presented as rejected or accursed; John Paul II (1980) and Francis on the irrevocable covenant.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Amy-Jill Levine urges Christians to admit Hebrews' replacement language and address its harm.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[1]",
+          "statement": "Some read Hebrews as an intra-Jewish debate about Jeremiah's promise, written for Jewish believers.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but a contested scholarly reading backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Hebrews (Anchor Yale Bible 36)",
+            "author": "Craig R. Koester",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Copy and shadow' may echo Plato via Philo (Johnson), or reflect Jewish forward-looking eschatology (Gundry, O'Brien).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "gundry-to-plato-or-not",
+        "levine-supersessionism-2022",
+        "nostra-aetate",
+        "wikipedia-epistle-to-the-hebrews",
+        "wikipedia-philo",
+        "wikipedia-supersessionism"
+      ]
+    },
+    {
+      "id": "a-high-priest-who-sympathizes",
+      "title": "A high priest who sympathizes",
+      "fingerprint": "c96515c0bd86",
+      "summary": "Accurate to Heb 4:14-5:10 and Exod 28; one unsourced but clearly attributed typological reading.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Christians have often seen the high priest bearing the tribes' names as a picture of Jesus carrying his people before God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed as a Christian reading, but no claim or source covers the typology (claims[2] covers only Exodus).",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a typology-focused Exodus or Hebrews commentary"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "by-faith",
+      "title": "By faith",
+      "fingerprint": "7fbca00c02fa",
+      "summary": "Accurate to Heb 11; Sirach and 2 Maccabees parallels sourced and mainstream.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Heb 11 resembles the praise of ancestors in Sirach 44-50 (Greek OT); 11:35 often linked to the martyrs of 2 Maccabees 7.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-hebrews-11"]
+    },
+    {
+      "id": "god-has-spoken-by-his-son",
+      "title": "God has spoken by his Son",
+      "fingerprint": "7e571706586a",
+      "summary": "Accurate to Heb 1 (seven quotations, five from Psalms); claims[1] refs too narrow; several Greek-word and reception notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[1]",
+          "text": "quotes the Psalms, 2 Samuel and Deuteronomy",
+          "issue": "Refs give only Ps 2:7, 2Sam 7:14 and Ps 110:1; Deuteronomy (via Deut 32:43) and the other psalms quoted (Ps 104:4, 45:6-7, 102:25-27) are not referenced.",
+          "suggestedFix": "Add Deut 32:43, Ps 104:4, Ps 45:6-7 and Ps 102:25-27 to refs."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many Jews of the time believed angels helped deliver the law at Sinai.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate and backed by Acts 7:53 and Gal 3:19, but the claim about wider Jewish belief is unsourced.",
+          "suggestedSource": {
+            "title": "The Epistle to the Hebrews (Hermeneia)",
+            "author": "Harold W. Attridge",
+            "publisher": "Fortress Press",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-hebrews"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Radiance' is light shining out; 'exact representation' is a Greek word for a seal's impression in wax.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate word meanings, but unsourced.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Walter Bauer, rev. Frederick W. Danker",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Heb 1:3 echoes Wisdom of Solomon 7, which calls wisdom a reflection of eternal light.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Heb 1 was used in Christological debates; the Nicene Creed's 'light from light' echoes verse 3.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reasonable reception claim, but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check the reception-history section of a major Hebrews commentary such as Koester (Anchor Yale)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "1 Clement, written from Rome near the end of the first century, borrows Heb 1: the earliest known use of Hebrews.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "'Let all God's angels worship Him' (1:6) matches the Septuagint and a Dead Sea Scrolls copy of Deut 32:43, not the Masoretic text.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "clement-1-clement-36",
+        "wikipedia-first-epistle-of-clement",
+        "wikipedia-hebrews-1"
+      ]
+    },
+    {
+      "id": "an-anchor-for-the-soul",
+      "title": "An anchor for the soul",
+      "fingerprint": "17e1c32d0070",
+      "summary": "Accurate to Heb 5:11-6:20; apostasy debate well labelled but backed by popular sources; 'first known text' for anchor-hope overstated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Views of 6:4-6: real apostasy (Arminian, Wesleyan, Orthodox, McKnight), never saved (Calvin, Reformed), loss of reward, or means of perseverance (Caneday).",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but the sources are Wikipedia, a Precept Austin page and a short TGC article for a major scholarly debate.",
+          "suggestedSource": {
+            "title": "Four Views on the Warning Passages in Hebrews",
+            "author": "Herbert W. Bateman IV (ed.)",
+            "publisher": "Kregel",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Harold Attridge takes the 'two unchangeable things' of 6:18 to be God's promise and oath.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Anchor as early Christian sign of hope: Domitilla catacomb fragment perhaps late first century, common on graves of the 200s.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Hebrews 6:19 is the first known text to tie hope to an anchor.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Overstated: Greek literature already pairs the anchor with hope (e.g. Euripides, Helen 277-78); at most it is the first Christian text to do so. Suggest 'Hebrews 6:19 is the first Christian text to call hope an anchor'.",
+          "suggestedSource": {
+            "title": "Hebrews (Anchor Yale Bible 36)",
+            "author": "Craig R. Koester",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "caneday-tgc-hebrews-6",
+        "preceptaustin-hebrews-6",
+        "wikipedia-christian-symbolism",
+        "wikipedia-conditional-preservation",
+        "wikipedia-hebrews-6"
+      ]
+    },
+    {
+      "id": "once-for-all",
+      "title": "Once for all",
+      "fingerprint": "494d4f260c07",
+      "summary": "Accurate to Heb 9:1-10:18; diathēkē 'will' reading labelled consensus though contested; atonement debate well labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Diathēkē can mean covenant or will, and Heb 9:16-17 uses the sense of a will.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "The word's double meaning is standard, but whether 9:16-17 switches to 'will' is contested (Westcott, Lane, Hahn read 'covenant' with the death of the covenant victim); the claim should be debated or say 'most interpreters'.",
+          "suggestedSource": {
+            "title": "Hebrews 9-13 (Word Biblical Commentary 47B)",
+            "author": "William L. Lane",
+            "publisher": "Word Books",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-hebrews-9"
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The mercy seat is called hilastērion in the Greek OT, the word Paul uses in Rom 3:25.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Atonement readings of Hebrews: penal substitution, cleansing and Christus Victor, and Moffitt's heavenly-offering view.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Day of Atonement of Lev 16 is still kept by Jews as Yom Kippur.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate common knowledge, but unsourced.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica, 2nd ed. ('Day of Atonement')",
+            "author": "Fred Skolnik and Michael Berenbaum (eds.)",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "kibbe-review-moffitt",
+        "wikipedia-atonement-in-christianity",
+        "wikipedia-hebrews-9",
+        "wikipedia-mercy-seat"
+      ]
+    },
+    {
+      "id": "run-the-race",
+      "title": "Run the race",
+      "fingerprint": "b3a7ba5ab677",
+      "summary": "Accurate to Heb 12:1-17; no evidence-layer claims for its Greek-word and athletic background notes.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The witnesses may be spectators, or people whose lives testify to faith, or both.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Options are fairly presented, but no claim or source covers them.",
+          "suggestedSource": {
+            "title": "Hebrews 9-13 (Word Biblical Commentary 47B)",
+            "author": "William L. Lane",
+            "publisher": "Word Books",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-hebrews-9"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Greek martys (witness) later gave English the word martyr.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate, but unsourced.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Walter Bauer, rev. Frederick W. Danker",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Races were common in the Greco-Roman world and runners stripped off everything that slowed them.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate background, but unsourced.",
+          "suggestedSource": {
+            "title": "Hebrews (Anchor Yale Bible 36)",
+            "author": "Craig R. Koester",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "such-a-great-salvation",
+      "title": "Such a great salvation",
+      "fingerprint": "1dd812a26f52",
+      "summary": "Accurate to Heb 2; Greek-word notes on 'author' and 'perfect' are mainstream but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Greek word for 'author' (2:10, 12:2) can mean pioneer or leader who opens the way.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate, but unsourced.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Walter Bauer, rev. Frederick W. Danker",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In Hebrews 'made perfect' means made complete or fully fitted for a task, not fixing faults.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream reading, but unsourced.",
+          "suggestedSource": {
+            "title": "Hebrews and Perfection (SNTS Monograph Series 47)",
+            "author": "David G. Peterson",
+            "publisher": "Cambridge University Press",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "a-priest-like-melchizedek",
+      "title": "A priest like Melchizedek",
+      "fingerprint": "f1be819faed8",
+      "summary": "Accurate to Gen 14, Ps 110 and Heb 7; identity, Qumran and Eucharist points sourced (Wikipedia checked); Philo point weakly sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Melchizedek seen as a Canaanite king (Josephus), a type of Christ, a Christophany, or Shem (rabbis).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Qumran scroll 11Q13 (about 100 BC) pictures Melchizedek as heavenly leader bringing release and atonement, even calling him elohim.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Philo of Alexandria linked Melchizedek with the divine Word (Logos).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate, but the cited sources are general Wikipedia pages; the primary text is more direct.",
+          "suggestedSource": {
+            "title": "Allegorical Interpretation (Legum Allegoriae) 3.79-82, in Philo vol. 1 (Loeb Classical Library)",
+            "author": "Philo of Alexandria, tr. F. H. Colson and G. H. Whitaker",
+            "publisher": "Harvard University Press",
+            "year": 1929
+          },
+          "suggestedSourceExistingId": "wikipedia-philo"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Salem has long been read as Jerusalem (Ps 76:2; Genesis Rabbah).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christians saw Melchizedek's bread and wine as a picture of the Lord's Supper; the Roman Canon names his offering.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-11q13",
+        "wikipedia-melchizedek",
+        "wikipedia-philo"
+      ]
+    },
+    {
+      "id": "draw-near-and-hold-fast",
+      "title": "Draw near and hold fast",
+      "fingerprint": "d160732b3ffb",
+      "summary": "Accurate to Heb 10:19-39; warning debate labelled but popular sources; Habakkuk-in-Greek note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The 10:26-31 warning is read as real apostasy, as about non-believers, or as a means God uses to keep believers.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but backed only by Wikipedia, a Precept Austin page and a short TGC article.",
+          "suggestedSource": {
+            "title": "Four Views on the Warning Passages in Hebrews",
+            "author": "Herbert W. Bateman IV (ed.)",
+            "publisher": "Kregel",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Heb 10:38 quotes Hab 2:4 in its Greek (Septuagint) form and uses it for endurance, unlike Paul's use for justification.",
+          "claim": 4,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate, but the Septuagint point is outside the Bible's text and has no source.",
+          "suggestedSource": {
+            "title": "Commentary on the New Testament Use of the Old Testament",
+            "author": "G. K. Beale and D. A. Carson (eds.)",
+            "publisher": "Baker Academic",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "caneday-tgc-hebrews-6",
+        "preceptaustin-hebrews-6",
+        "wikipedia-conditional-preservation"
+      ]
+    },
+    {
+      "id": "mount-zion-and-the-city-to-come",
+      "title": "Mount Zion and the city to come",
+      "fingerprint": "55b11278aaeb",
+      "summary": "Accurate to Heb 12:18-13:25; Schmalz sculpture fact correct but only indirectly sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Timothy Schmalz's sculpture Angels Unawares, of migrants on a boat, has stood in St. Peter's Square since 2019.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate, but a Wikipedia chapter page is an indirect source for a 2019 news fact.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Vatican News coverage of the September 2019 unveiling"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The closing blessing 'Now may the God of peace' is one of the best known in Christian worship.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reasonable reception claim, but unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a liturgical reference or Hebrews commentary"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The Greek word for 'released' in 13:23 can mean freed from prison or released from a duty.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-hebrews-13"]
+    },
+    {
+      "id": "today-if-you-hear-his-voice",
+      "title": "Today, if you hear his voice",
+      "fingerprint": "7a1e939a0710",
+      "summary": "Accurate to Heb 3:1-4:13 and Ps 95; Venite sourced; readings of 'rest' labelled but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Psalm 95 is sung as the Venite (Latin 'O come') at morning prayer in many churches.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The rest is read as heaven, as peace with God now, or as both, begun now and finished at the end.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Views fairly attributed, but no claim or source covers them.",
+          "suggestedSource": {
+            "title": "Hebrews 1-8 (Word Biblical Commentary 47A)",
+            "author": "William L. Lane",
+            "publisher": "Word Books",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-hebrews-1"
+        }
+      ],
+      "sourcesCited": ["wikipedia-psalm-95"]
+    }
+  ]
+}

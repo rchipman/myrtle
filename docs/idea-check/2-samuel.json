@@ -1,0 +1,637 @@
+{
+  "book": "2-samuel",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 15,
+    "scriptureFix": 1,
+    "scriptureSmall": 4,
+    "outside": 22,
+    "unsourced": 3,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 6,
+    "cleanIdeas": 10
+  },
+  "ideas": [
+    {
+      "id": "david-and-bathsheba",
+      "title": "David and Bathsheba",
+      "fingerprint": "2e7580ea95b9",
+      "summary": "Accurate to 2 Sam 11, 23:39, 1 Kgs 15:5 and Matt 1:6; no statements rest on sources outside the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "how-the-mighty-have-fallen",
+      "title": "How the mighty have fallen",
+      "fingerprint": "b43367f09860",
+      "summary": "Accurate retelling of 2 Sam 1 with sound cross-references; nothing outside the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "king-in-hebron",
+      "title": "King in Hebron, then king of all Israel",
+      "fingerprint": "6dfbced38fb1",
+      "summary": "One factual slip: David's age (30) is for when he first became king, not when all Israel anointed him. Ish-bosheth 'mourned' slightly overstated. Tel Dan point fairly labelled; Wikipedia is a weak source for it.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "body[2]",
+          "text": "they anoint him king over all Israel. He is thirty years old.",
+          "issue": "2 Sam 5:4 says David was thirty when he became king, and 5:5 counts 7.5 years in Hebron over Judah first. As written, the body puts his age at 30 when all Israel anointed him, which would make him about 37.",
+          "suggestedFix": "'...they anoint him king over all Israel. He had become king at thirty, and he will reign forty years in all.'"
+        },
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "David mourns each of them",
+          "issue": "David publicly mourns Abner (2 Sam 3:31-35). For Ish-bosheth he executes the murderers and buries the head in Abner's tomb (4:9-12), but the text records no mourning.",
+          "suggestedFix": "'David mourns Abner and punishes Ish-bosheth's killers...'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Tel Dan inscription (found 1993-94, Aramaic, 9th c. BC) names the 'House of David'; most scholars accept this, a few do not.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correct and fairly hedged, but a general encyclopedia is the only source for an archaeological reading that some scholars dispute.",
+          "suggestedSource": {
+            "title": "An Aramaic Stele Fragment from Tel Dan",
+            "author": "Avraham Biran and Joseph Naveh",
+            "publisher": "Israel Exploration Journal 43",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-tel-dan-stele"]
+    },
+    {
+      "id": "you-are-that-man",
+      "title": "You are that man",
+      "fingerprint": "e8e57c3dc4a3",
+      "summary": "Accurate to 2 Sam 12 and Ps 51. Liturgical-use statements check out against the cited Psalm 51 page.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Psalm 51 is called the Miserere, used by Catholics on Ash Wednesday and read several times daily in Orthodox services.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jews recite parts of Psalm 51 in prayers around Yom Kippur.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Gregorio Allegri wrote a famous setting of the psalm in the 1600s.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-psalm-51"]
+    },
+    {
+      "id": "city-of-david",
+      "title": "David takes Jerusalem",
+      "fingerprint": "f1c286b24d6d",
+      "summary": "Accurate to 2 Sam 5 and 1 Chr 11. Archaeology is fairly hedged, but both contested points rest only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Many readers think David's men entered through a water tunnel leading to the city's spring.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "This is an interpretation of an obscure Hebrew word (tsinnor). It is properly attributed, but the only source is an encyclopedia.",
+          "suggestedSource": {
+            "title": "II Samuel (Anchor Bible 9)",
+            "author": "P. Kyle McCarter Jr.",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Charles Warren found a natural shaft by the Gihon Spring in 1867; its link to the story is uncertain.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The facts are correct and the claim is labelled speculative. A commentary would better support the identification question.",
+          "suggestedSource": {
+            "title": "II Samuel (Anchor Bible 9)",
+            "author": "P. Kyle McCarter Jr.",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Eilat Mazar's 2005 Large Stone Structure, proposed as David's palace, is disputed by Finkelstein and others.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled debated, but both positions cite only Wikipedia rather than the scholars' own publications.",
+          "suggestedSource": {
+            "title": "Has King David's Palace in Jerusalem Been Found?",
+            "author": "Israel Finkelstein, Ze'ev Herzog, Lily Singer-Avitz, David Ussishkin",
+            "publisher": "Tel Aviv (journal) 34",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-large-stone-structure",
+        "wikipedia-warrens-shaft"
+      ]
+    },
+    {
+      "id": "the-sword-in-davids-house",
+      "title": "The sword in David's house",
+      "fingerprint": "f443d9cf5d07",
+      "summary": "Accurate to 2 Sam 13-14 and 3:3; nothing outside the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "absaloms-revolt",
+      "title": "Absalom steals the hearts of Israel",
+      "fingerprint": "124eaaed6aa9",
+      "summary": "Accurate to 2 Sam 15-17, Ps 3 and the Gospel cross-references; nothing outside the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-ark-comes-home",
+      "title": "The ark comes to Jerusalem",
+      "fingerprint": "902d9a00467e",
+      "summary": "Accurate to 2 Sam 6, Num 4:15, 1 Chr 15 and Ps 132; nothing outside the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "davids-son",
+      "title": "David's son on David's throne",
+      "fingerprint": "dcc856ad900f",
+      "summary": "Accurate to 2 Sam 7, Luke 1 and Acts 2. Jewish messianic hope is fairly stated; the Jewish-Christian difference has no claim of its own.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish messianic hope looks for a future king from David's line who gathers his people and rules in peace.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jews and Christians share this hope but differ on whether it has begun in Jesus.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but no claim covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-messiah-in-judaism"
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah-in-judaism"
+        }
+      ],
+      "sourcesCited": ["wikipedia-messiah-in-judaism"]
+    },
+    {
+      "id": "o-my-son-absalom",
+      "title": "O my son Absalom",
+      "fingerprint": "333f9d40a6b4",
+      "summary": "Accurate to 2 Sam 18-19. Tomb of Absalom facts are correct and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The roughly 20 m 'Tomb of Absalom' in the Kidron Valley dates to the 1st century AD.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "For centuries passersby threw stones at the monument.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-tomb-of-absalom"]
+    },
+    {
+      "id": "a-seat-at-the-kings-table",
+      "title": "A seat at the king's table",
+      "fingerprint": "f247d40852de",
+      "summary": "Accurate to 2 Sam 9, 16, 19 and 1 Sam 20. The hesed explanation is sound and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew hesed, translated kindness, mercy or steadfast love, means loyal love.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "One writer (Daniel Elazar) rendered hesed as 'loving covenant obligation'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-chesed"]
+    },
+    {
+      "id": "rizpah-keeps-watch",
+      "title": "Rizpah keeps watch",
+      "fingerprint": "5c4196d8e05f",
+      "summary": "Mostly accurate. The text does not say the seven were buried in Kish's tomb; the card's 'his broken oath' is loose. The 1864 Stanhope painting is not supported by the cited source and could not be confirmed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 3,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "buries them in the family tomb",
+          "issue": "2 Sam 21:13 says the bones of the seven were gathered, but 21:14 names only Saul and Jonathan as buried in Kish's tomb at Zela. The burial place of the seven is not stated in the Hebrew text.",
+          "suggestedFix": "'He gathers the bones of the seven, and buries Saul and Jonathan in the family tomb of Kish.'"
+        },
+        {
+          "kind": "small",
+          "where": "claims[4]",
+          "text": "David buried the bones of Saul, Jonathan and the seven",
+          "issue": "Same issue: 21:13-14 has the seven gathered, not explicitly buried with Saul and Jonathan.",
+          "suggestedFix": "'David gathered the bones of the seven and buried Saul and Jonathan in Kish's tomb; then God answered prayers for the land.'"
+        },
+        {
+          "kind": "small",
+          "where": "card",
+          "text": "die for his broken oath",
+          "issue": "The oath was sworn by Israel's leaders in Joshua's day (Josh 9:15; 2 Sam 21:2). Saul broke it; he did not swear it.",
+          "suggestedFix": "'die because Saul broke Israel's oath to the Gibeonites'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "A concubine was a wife of lower rank.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A standard gloss, but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Concubine'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rizpah's vigil is often reckoned at about five months.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rabbi Jonathan Magonet reads Rizpah as every mother who loses sons to state violence.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Attributed correctly in the text; the claim's 'tradition' label fits a modern reading poorly ('consensus' with attribution would be better).",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "John Roddam Spencer Stanhope painted Rizpah's vigil in 1864.",
+          "claim": 6,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": false,
+          "sourceFit": "wrong",
+          "note": "The cited Rizpah page does not mention any painting, and Stanhope's own Wikipedia page lists The Wine Press for 1864 and no Rizpah. The attribution could not be confirmed and may be a mix-up; verify or remove.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a museum catalogue or Stanhope catalogue raisonne"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-rizpah"]
+    },
+    {
+      "id": "the-lord-is-my-rock",
+      "title": "The LORD is my rock",
+      "fingerprint": "47f17ddf15fd",
+      "summary": "Accurate to 2 Sam 22, Ps 18 and Rom 15:9. The mashiach and grace-after-meals points are correct.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Hebrew mashiach means anointed and is the source of 'Messiah'; 'Christ' comes from the Greek equivalent.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The song's last verse closes Jewish grace after meals: Psalm 18 wording on most days, 2 Samuel 22 wording on others.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Correct (weekdays 'magdil' from Ps 18, Shabbat/festivals 'migdol' from 2 Sam 22), though the verse comes near the end of the grace and 'Oseh shalom' follows it, so 'closes' is slightly loose.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-messiah", "wikipedia-psalm-18"]
+    },
+    {
+      "id": "water-from-bethlehem",
+      "title": "Water from the well of Bethlehem",
+      "fingerprint": "20b1151cc179",
+      "summary": "Accurate to 2 Sam 23, 21:17 and 1 Chr 11; nothing outside the Bible.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-threshing-floor",
+      "title": "The threshing floor of Araunah",
+      "fingerprint": "ec416464fec2",
+      "summary": "Accurate to 2 Sam 24, 1 Chr 21 and 2 Chr 3:1. Moriah identification is fairly labelled debated but rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition has identified Moriah with the binding of Isaac since at least the 1st century AD; many modern scholars treat them as separate.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly presented as debated, but only a general encyclopedia supports a contested identification.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary, 'Moriah'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Temple Mount is Judaism's holiest site and Islam's third holiest.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Dome of the Rock was completed in the late 7th century AD (691-692).",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-temple-mount"]
+    }
+  ]
+}

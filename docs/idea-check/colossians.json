@@ -1,0 +1,724 @@
+{
+  "book": "colossians",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 8,
+    "scriptureFix": 0,
+    "scriptureSmall": 2,
+    "outside": 37,
+    "unsourced": 15,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 7,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "the-image-of-the-invisible-god",
+      "title": "The image of the invisible God",
+      "fingerprint": "8b6d2d36b829",
+      "summary": "Accurate to Col 1; deeper[0] gives Athanasius words and arguments that are not his, and the cited Athanasius page lacks the passage.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Col 1:15-20 reads like a hymn, in a style some scholars find unlike Paul's other letters.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In the 300s followers of Arius read 'firstborn' as the Son being the first thing God made.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Athanasius answered that Paul did not say 'first created', and that 'firstborn' means the heir's rank, as with David in Psalm 89.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "'Said not first created, but firstborn' is Chrysostom's line (as claims[3].position[1] says). Athanasius (C. Ar. 2.62-64) ties 'firstborn' to the Son's coming down to creation. The Ps 89 heir argument is a modern commentators' point, not his. The cited New Advent page 28162 covers only sections 1-37 of Discourse 2, not 2.62-64 (checked).",
+          "suggestedSource": {
+            "title": "Colossians, Philemon (Word Biblical Commentary 44)",
+            "author": "Peter T. O'Brien",
+            "publisher": "Word Books",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "The Gothic Arian bishop Ulfilas cited Col 1:15.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia's Arianism article names Col 1:15 only in a footnote on Ulfilas's creed as Auxentius reports it. In the main text his proof text is 1 Cor 8:5-6 (checked). Drop the line, or source it to a study of Auxentius's letter.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a patristics study of Ulfilas's creed (Auxentius of Durostorum)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Reading 'firstborn' as rank, not createdness, is the view of most churches today.",
+          "claim": 3,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The ancient sources cited cannot support a claim about churches today, though the claim is mainstream.",
+          "suggestedSource": {
+            "title": "Colossians, Philemon (Word Biblical Commentary 44)",
+            "author": "Peter T. O'Brien",
+            "publisher": "Word Books",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "athanasius-against-arians-2",
+        "chrysostom-homily-3-colossians",
+        "wikipedia-arianism",
+        "wikipedia-athanasius",
+        "wikipedia-epistle-to-the-colossians"
+      ]
+    },
+    {
+      "id": "filling-up-what-is-lacking",
+      "title": "Filling up what is lacking",
+      "fingerprint": "d5a174475b8f",
+      "summary": "Accurate to Col 1:24-29; the deeper paragraph's lexical and 'messianic woes' points are unsourced, and the claim positions cover different readings.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Colossae was a small town in the province of Asia.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced geography, though mainstream.",
+          "suggestedSource": {
+            "existing": "lightfoot-colossians-1875"
+          },
+          "suggestedSourceExistingId": "lightfoot-colossians-1875"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Paul never uses the word 'afflictions' (thlipsis) for Christ's cross.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced claim about Greek word use, though standard in commentaries.",
+          "suggestedSource": {
+            "existing": "lightfoot-colossians-1875"
+          },
+          "suggestedSourceExistingId": "lightfoot-colossians-1875"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many read it as the troubles of Christ's people, which Christ shares as their head; all agree the cross is not deficient.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Others link it to a Jewish idea of a set measure of suffering before the end.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced. Neither claim position covers the 'messianic woes' reading.",
+          "suggestedSource": {
+            "title": "Colossians, Philemon (Word Biblical Commentary 44)",
+            "author": "Peter T. O'Brien",
+            "publisher": "Word Books",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[2].position[0]",
+          "statement": "Calvin: Christ suffers daily in his members; this verse does not support indulgences.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[1]",
+          "statement": "John Paul II (1984): redemption is complete, yet believers can share in Christ's saving suffering.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "calvin-commentary-colossians-1",
+        "john-paul-ii-salvifici-doloris"
+      ]
+    },
+    {
+      "id": "hollow-and-deceptive-philosophy",
+      "title": "Hollow and deceptive philosophy",
+      "fingerprint": "912192365efe",
+      "summary": "Sound overall. One small over-statement that Paul 'has heard' of false teaching. The philosophy-word claim and the Hooker/DeWitt claims lean on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "Paul has heard that someone in Colossae is offering more than Christ",
+          "issue": "Col 2:4 and 2:8 only warn ('so that no one will deceive you', 'see to it that no one takes you captive'). The text does not say Paul has had a report of a teacher, and claims[3].position[2] (Hooker) doubts there was one.",
+          "suggestedFix": "Paul warns them not to let anyone offer them more than Christ."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Col 2:8 is the only use of the word 'philosophy' in the New Testament.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "True of the noun philosophia (Acts 17:18 has 'philosophers'). A lexicon or concordance is the right source, not a general encyclopedia article.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Walter Bauer, Frederick W. Danker",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Stoicheia can mean the physical elements, basic principles, or spirits of the stars and elements, and translations differ.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced Greek word meaning, though standard.",
+          "suggestedSource": {
+            "existing": "lightfoot-colossians-1875"
+          },
+          "suggestedSourceExistingId": "lightfoot-colossians-1875"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "No one knows exactly what the Colossian teaching was, and scholars propose many answers.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "Lightfoot (1875): a Gnostic, Essene-like Judaism. Francis (1962): Jewish mystics joining the angels' worship.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Clinton Arnold (1995): a blend of Phrygian folk belief, Jewish practice and Christianity, with angels invoked for protection.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[2]",
+          "statement": "DeWitt saw Epicureanism. Hooker (1973) argued there were no false teachers.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Specific scholars' views rest on Wikipedia and an article about angel worship. Cite Hooker's essay directly.",
+          "suggestedSource": {
+            "title": "Were There False Teachers in Colossae? (in Christ and Spirit in the New Testament, ed. B. Lindars and S. S. Smalley)",
+            "author": "Morna D. Hooker",
+            "publisher": "Cambridge University Press",
+            "year": 1973
+          },
+          "suggestedSourceExistingId": "wikipedia-colossae"
+        }
+      ],
+      "sourcesCited": [
+        "arnold-colossian-syncretism",
+        "kok-colossian-heresy-2010",
+        "lightfoot-colossians-1875",
+        "wikipedia-angelolatry",
+        "wikipedia-epistle-to-the-colossians"
+      ]
+    },
+    {
+      "id": "nailed-to-the-cross",
+      "title": "Nailed to the cross",
+      "fingerprint": "2a90f7c8dd93",
+      "summary": "Accurate to Col 2:13-15. The titulus and Roman-triumph pictures are unsourced, and the word meaning rests only on Chrysostom.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Cheirographon means a handwritten note, such as an IOU signed by the debtor.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Chrysostom calls it a bond, but a lexicon is the right source for the word's meaning and use in papyri.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (BDAG), 3rd ed.",
+            "author": "Walter Bauer, Frederick W. Danker",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "body[1]",
+          "statement": "The charge against a crucified man was posted above him, and nailing up the debt echoes this.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced Roman practice and commentators' link to Col 2:14. The Gospels show it for Jesus (Mark 15:26; John 19:19).",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Colossians commentary on 2:14 (titulus)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Col 2:15 pictures a Roman triumph, where a general paraded captives in chains.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced historical background, though mainstream.",
+          "suggestedSource": {
+            "title": "The Roman Triumph",
+            "author": "Mary Beard",
+            "publisher": "Harvard University Press",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-roman-triumph"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom, preaching about 400, said Christ tore the bond by nailing it to the cross.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom said the bond might be Israel's promise to keep the law, the obedience owed to God, or Adam's sentence.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers Chrysostom's three options, though the homily already cited does.",
+          "suggestedSource": {
+            "existing": "chrysostom-homily-6-colossians"
+          },
+          "suggestedSourceExistingId": "chrysostom-homily-6-colossians"
+        }
+      ],
+      "sourcesCited": ["chrysostom-homily-6-colossians"]
+    },
+    {
+      "id": "a-shadow-of-things-to-come",
+      "title": "A shadow of things to come",
+      "fingerprint": "9b2440f04af1",
+      "summary": "Accurate to Col 2:16-23. The Laodicea canon is well sourced, the Chonae shrine and Lycus valley geography are not, and the Sabbath debate is fairly labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Council of Laodicea (c. 360s), about 300 years later, banned leaving church to invoke angels as covert idolatry.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Laodicea lies just down the road from Colossae in the Lycus valley.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced geography, though accurate.",
+          "suggestedSource": {
+            "existing": "lightfoot-colossians-1875"
+          },
+          "suggestedSourceExistingId": "lightfoot-colossians-1875"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Colossae later became famous for a shrine of the archangel Michael at nearby Chonae.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced later history, though accurate.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of Byzantium (entry 'Chonai')",
+            "author": "Alexander P. Kazhdan (ed.)",
+            "publisher": "Oxford University Press",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-byzantium"
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "Most Christian traditions read Col 2:16 as including the weekly Sabbath, fulfilled in Christ.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Seventh-day Adventists read these as yearly ceremonial sabbaths (du Preez, praised by Rodriguez).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ministry-judging-the-sabbath",
+        "synod-of-laodicea-canons",
+        "wikipedia-council-of-laodicea",
+        "wikipedia-sabbath-in-christianity",
+        "wikipedia-seventh-day-adventist-theology"
+      ]
+    },
+    {
+      "id": "set-your-minds-on-things-above",
+      "title": "Set your minds on things above",
+      "fingerprint": "0c6ebed82aa5",
+      "summary": "Accurate to Col 3:1-17; the Scythian background is sourced and mainstream.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Scythians were nomads north of the Black Sea and to Greeks the wildest of barbarians.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-scythians"]
+    },
+    {
+      "id": "the-household-code",
+      "title": "Rules for the household",
+      "fingerprint": "15f01a7fdd14",
+      "summary": "Accurate to Col 3:18-4:1. The background is mainstream, but the named scholars' views rest only on Wikipedia and two context lines are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Slaves made up a large share of many households.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced social history, though mainstream.",
+          "suggestedSource": {
+            "title": "Slavery and Society at Rome",
+            "author": "Keith Bradley",
+            "publisher": "Cambridge University Press",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Household duty lists go back to Aristotle; Colossians has the earliest NT code, which Ephesians expands.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Defenders of slavery in Britain and America quoted these codes, and opponents answered with Col 3:11 and Philemon.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Today the churches reject slavery and read these verses in that light.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though plainly true.",
+          "suggestedSource": {
+            "existing": "wikipedia-christian-views-on-slavery"
+          },
+          "suggestedSourceExistingId": "wikipedia-christian-views-on-slavery"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Scholars debate whether the codes mainly fit in with Roman values (MacDonald, Keener) or quietly challenged them (Just, Gombis).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars' views are cited only through Wikipedia. Cite a scholar directly.",
+          "suggestedSource": {
+            "title": "Colossians and Ephesians (Sacra Pagina 17)",
+            "author": "Margaret Y. MacDonald",
+            "publisher": "Liturgical Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-christian-views-on-slavery",
+        "wikipedia-household-code",
+        "wikipedia-the-bible-and-slavery"
+      ]
+    },
+    {
+      "id": "greetings-from-prison",
+      "title": "Greetings from prison",
+      "fingerprint": "f72be758aa0a",
+      "summary": "Accurate to Col 4. One small over-reading about Mark. The Trent wording on the Latin Laodiceans is loose and unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "is welcome again after once leaving Paul",
+          "issue": "Col 4:10 tells the Colossians to welcome Mark if he comes. It says nothing of his being welcomed 'again' by Paul. The leaving is from Acts 15:38, not Colossians.",
+          "suggestedFix": "Mark, cousin of Barnabas, who once left Paul (Acts 15:38), is with him now, and the Colossians are told to welcome him."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The Onesimus of Colossians is the slave from Colossae in Philemon.",
+          "claim": 2,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The two Onesimuses are identified by inference, a mainstream one, and the claim has no source.",
+          "suggestedSource": {
+            "existing": "lightfoot-colossians-1875"
+          },
+          "suggestedSourceExistingId": "lightfoot-colossians-1875"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The 'letter from Laodicea' may be lost, or may be Ephesians, which Marcion called Laodiceans.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "A short Latin 'Laodiceans', pieced mostly from Philippians, sat in many Western Bibles for centuries.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though the already cited article covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-epistle-to-the-laodiceans"
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-laodiceans"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Reformers and the Council of Trent agreed Latin Laodiceans was not Paul's; it is in no Bible today.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced and loose. Trent fixed a canon list that left it out rather than ruling on who wrote it. 'Not in any church's canon today' is safer.",
+          "suggestedSource": {
+            "existing": "wikipedia-epistle-to-the-laodiceans"
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-laodiceans"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-epistle-to-the-ephesians",
+        "wikipedia-epistle-to-the-laodiceans"
+      ]
+    }
+  ]
+}

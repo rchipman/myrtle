@@ -1,0 +1,1385 @@
+{
+  "book": "jeremiah",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 3,
+    "outside": 79,
+    "unsourced": 2,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 15,
+    "cleanIdeas": 4
+  },
+  "ideas": [
+    {
+      "id": "before-i-formed-you",
+      "title": "Called before birth",
+      "fingerprint": "1b0b8251c1d8",
+      "summary": "Accurate; one small wording slip about 'the next vision' and a couple of thinly sourced Rashi/Anathoth details.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "Rashi reads the next vision",
+          "issue": "Jer 1:15 (kings setting thrones at the gates) is the explanation of the boiling-pot vision (1:13-16), not a further vision.",
+          "suggestedFix": "Rashi reads the boiling pot's explanation, of kings setting their thrones at Jerusalem's gates (1:15), as fulfilled..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Anathoth lay just northeast of Jerusalem",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text with no claim or source.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, s.v. 'Anathoth'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[0]",
+          "statement": "Josiah's thirteenth year was about 627 BC",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Hebrew wordplay: shaqed (almond) and shoqed (watching)",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi: God showed Adam every generation and its prophets; Jeremiah, like Moses, prophesied forty years",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The Adam teaching fits Rashi on 1:5, but I could not confirm that the forty-years comparison with Moses is in that same comment; check Sefaria and adjust the ref if it is in Rashi on 1:2 or 1:6.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Jerusalem Bible reads 'set apart' as chosen for a task, not inward sanctification",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Anathoth is modern Anata, still known for almond trees",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Many locate ancient Anathoth at nearby Ras el-Kharrubeh with the name kept in Anata, and the almond detail rests on one older reference cited via Wikipedia; the claim states it as consensus fact.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, s.v. 'Anathoth'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rashi saw the thrones of 1:15 fulfilled in Jer 39:3",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A Rashi view is cited only via Wikipedia, not Rashi's own comment.",
+          "suggestedSource": {
+            "title": "Rashi on Jeremiah 1:15",
+            "author": "Rashi",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-rashi"
+        }
+      ],
+      "sourcesCited": [
+        "rashi-jeremiah-1-5",
+        "wikipedia-book-of-jeremiah",
+        "wikipedia-jeremiah-1"
+      ]
+    },
+    {
+      "id": "broken-cisterns",
+      "title": "Broken cisterns",
+      "fingerprint": "1e414d5d2297",
+      "summary": "Accurate to the text; spiritual's history well sourced; cistern definition unsourced but uncontroversial.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "A cistern is a pit for storing rainwater",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background realia with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on cisterns (e.g. Anchor Yale Bible Dictionary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "There Is a Balm in Gilead is a traditional African American spiritual from at least the 1800s, answering Jer 8:22",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Refrain first in Washington Glass hymn c.1854, drawing on John Newton 1779; recorded by Robeson, Simone, Norman",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-there-is-a-balm-in-gilead"]
+    },
+    {
+      "id": "the-temple-sermon",
+      "title": "The temple sermon",
+      "fingerprint": "e5fdc7636907",
+      "summary": "Accurate; dating debate is labelled but rests only on Wikipedia for named scholars.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Dating of Jer 7: Streane early Jehoiakim vs Wellhausen and Marti just after Josiah's death",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars' positions are cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "The Book of the Prophet Jeremiah together with the Lamentations (Cambridge Bible for Schools and Colleges)",
+            "author": "A. W. Streane",
+            "publisher": "Cambridge University Press",
+            "year": 1913
+          },
+          "suggestedSourceExistingId": "wikipedia-jeremiah"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Valley of Hinnom later gave its name to Gehenna",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-jeremiah-7"]
+    },
+    {
+      "id": "the-potters-house",
+      "title": "At the potter's house",
+      "fingerprint": "3ae12a5ab3e8",
+      "summary": "Text summary fine, but the Calvin/Keil/Meyer point is misrepresented and Zechariah 11 is left out.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "fulfilled words spoken through Jeremiah",
+          "issue": "Matt 27:9-10's wording (thirty pieces of silver thrown to the potter) is closest to Zech 11:12-13, which the idea never mentions, so readers may think the quote comes from Jer 18.",
+          "suggestedFix": "Add: 'though the words quoted are closest to Zechariah 11:12-13'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The potter image shows God's complete control",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Have Thine Own Way, Lord: Adelaide Pollard c.1902, tune by George Stebbins, based on Jer 18",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Calvin, Keil and Meyer suggest Matthew had in mind Jeremiah's visit to the potter",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "The cited article says these writers thought Matthew's naming of Jeremiah was an error, perhaps prompted by memory of Jer 18:2, with Zech 11:12-13 the real source, and Calvin himself says Jeremiah's name was put down by mistake. Reword as: 'Calvin, Keil and Meyer thought the name Jeremiah may have slipped in by mistake, perhaps through a memory of the potter in Jer 18.'",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-have-thine-own-way-lord",
+        "wikipedia-jeremiah-18"
+      ]
+    },
+    {
+      "id": "the-confessions",
+      "title": "Jeremiah's complaints",
+      "fingerprint": "78a2cad9c7c5",
+      "summary": "Accurate to the text; the Baruch detail on Lamentations is not in the cited Talmud passage; scholarly attributions are thinly sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Since Ewald, five passages are called Jeremiah's confessions; Diamond counts more",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Scholarly attributions (Ewald, Diamond) are cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "The Confessions of Jeremiah in Context: Scenes of Prophetic Drama",
+            "author": "A. R. Diamond",
+            "publisher": "JSOT Press (JSOT Supplement Series 45)",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": "wikipedia-jeremiah"
+        },
+        {
+          "where": "body[2]",
+          "statement": "'Weeping prophet' is a later readers' title",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Jewish tradition says Jeremiah wrote Lamentations",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition adds that Baruch helped write Lamentations",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Bava Batra 15a names Jeremiah alone as writer of Lamentations; the Baruch detail comes from Wikipedia, not the cited Talmud passage. Drop it or find a Jewish source for it.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Encyclopaedia Judaica 'Lamentations, Book of' for any tradition crediting Baruch"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Others see Lamentations as laments by other poets written during the exile",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Critical view cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "Lamentations (Old Testament Library)",
+            "author": "Adele Berlin",
+            "publisher": "Westminster John Knox",
+            "year": 2002
+          },
+          "suggestedSourceExistingId": "je-lamentations"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Magor-missabib means 'terror on every side'",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "talmud-bava-batra-14b-15a",
+        "wikipedia-book-of-jeremiah",
+        "wikipedia-jeremiah",
+        "wikipedia-jeremiah-20"
+      ]
+    },
+    {
+      "id": "seventy-years",
+      "title": "Seventy years",
+      "fingerprint": "48fe8d5427ec",
+      "summary": "Accurate; debates fairly labelled, though named-scholar positions rest on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Jehoiakim's fourth year, the year of Carchemish, was about 605 BC",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "NKJV notes count the seventy years from about 605 to about 536 BC",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A study Bible's notes are cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; cite the NKJV study notes directly or a standard commentary on Jer 25:11"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Seventy years may stand for a lifetime, as in Psalm 90:10",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Critical scholars (Grabbe, Segal) read Dan 9 as reworking the seventy years; Bergsma and Waters see a separate prophecy",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Named scholars' positions are cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "Daniel (Hermeneia)",
+            "author": "John J. Collins",
+            "publisher": "Fortress Press",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Sheshach is Babylon written in the Atbash cipher",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Septuagint omits 25:14 and puts the oracles against the nations after 25:13",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "terblanche-jeremiah-50-51",
+        "wikipedia-battle-of-carchemish",
+        "wikipedia-jeremiah-25",
+        "wikipedia-jeremiah-29",
+        "wikipedia-prophecy-of-seventy-weeks"
+      ]
+    },
+    {
+      "id": "the-yoke",
+      "title": "Jeremiah's yoke",
+      "fingerprint": "8466731443f8",
+      "summary": "Accurate and well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Hananiah's prophecy dates to about 594/593 BC",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Talmud Sanhedrin 89a: Hananiah reasoned from the Elam prophecy to Babylon",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Since Gibeon was a priestly city, Hananiah was probably a priest",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["talmud-sanhedrin-89a", "wikipedia-jeremiah-28"]
+    },
+    {
+      "id": "letter-to-the-exiles",
+      "title": "Letter to the exiles",
+      "fingerprint": "c5f95b43a204",
+      "summary": "Accurate and well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Jehoiachin and leaders were deported about 597 BC",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Jer 29:11 is used as a personal promise, e.g. on graduation cards",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "The 'you' of Jer 29:11 is plural, a promise to a people in exile",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Mishnah (Avot 3:2): Rabbi Hanina, deputy high priest, taught to pray for the government",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Calvin: exiles should pray for Babylon, since resisting the exile was resisting God",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "avot-3-2",
+        "calvin-jeremiah-29-7",
+        "turner-jeremiah-29-11",
+        "wikipedia-babylonian-captivity",
+        "wikipedia-jeremiah-29"
+      ]
+    },
+    {
+      "id": "rachel-weeping",
+      "title": "Rachel weeping",
+      "fingerprint": "a057408af243",
+      "summary": "Accurate to the text; the list of pleaders in Rashi's midrash needs checking; Ramban and Gundry rest on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Rashi links the voice in Ramah with Nebuzaradan releasing Jeremiah there",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi's midrash: Abraham, Isaac, Jacob and Moses plead unanswered, then Rachel is heard",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Rashi's version is usually given as 'the Patriarchs and Matriarchs'; Moses belongs to the fuller Lamentations Rabbah version (Petichta 24), so check the list against Rashi's text.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition: Rachel weeps as the exiles pass her tomb near Bethlehem",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ramban read Jeremiah's Ramah figuratively",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A medieval commentator's view is cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "Ramban on Genesis 35:16",
+            "author": "Nachmanides",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Gundry: in Jeremiah and Matthew God turns lament into joy",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A named scholar's view is cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "Matthew: A Commentary on His Literary and Theological Art",
+            "author": "Robert H. Gundry",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "rashi-jeremiah-31-15",
+        "wikipedia-jeremiah-31",
+        "wikipedia-rachels-tomb"
+      ]
+    },
+    {
+      "id": "new-covenant",
+      "title": "A new covenant",
+      "fingerprint": "0e891c5b803a",
+      "summary": "Accurate; Jewish and Christian readings both presented and attributed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish readers see the new covenant as a renewal, like those under Hezekiah and Josiah, not a replacement",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians date the new covenant to Jesus; many Protestants to his death; NAB pictures Christ as testator",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-hebrews-8",
+        "wikipedia-jeremiah-31",
+        "wikipedia-new-covenant"
+      ]
+    },
+    {
+      "id": "buying-the-field",
+      "title": "A field in Anathoth",
+      "fingerprint": "7b88df22a20e",
+      "summary": "Accurate and adequately sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Zedekiah's tenth year was about 588 BC",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers see the purchase as a sign of faith in future restoration",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-jeremiah-32"]
+    },
+    {
+      "id": "the-burned-scroll",
+      "title": "The burned scroll",
+      "fingerprint": "b156450aff7e",
+      "summary": "Accurate apart from one small slip about how the scroll reached the king; textual history well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Officials took the scroll to the king.",
+          "issue": "Jer 36:20-21: the officials left the scroll in Elishama's chamber and reported to the king, who sent Jehudi to fetch it.",
+          "suggestedFix": "Officials told the king, and he sent for the scroll."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The events of Jer 36 date to about 605/604 BC",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "The Greek Jeremiah is shorter than the Hebrew by an eighth to a fifth",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Both the shorter and longer forms are among the Dead Sea Scrolls",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Berechyahu son of Neriyahu bullae: Shanks floated Baruch's fingerprint; most scholars think them forgeries (van der Toorn)",
+          "claim": 11,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Authenticity debate is cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "Scribal Culture and the Making of the Hebrew Bible",
+            "author": "Karel van der Toorn",
+            "publisher": "Harvard University Press",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Tov: Greek reflects an earlier, shorter Hebrew text (4QJer-b); Gesundheit: Greek abridges",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Oracles against the nations: chs 46-51 in Hebrew, after 25:13 in Greek",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "A bulla of Gemariah son of Shaphan was found in the City of David about 1983",
+          "claim": 12,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "terblanche-jeremiah-50-51",
+        "tov-jeremiah-work-in-progress",
+        "wikipedia-baruch-ben-neriah",
+        "wikipedia-book-of-jeremiah",
+        "wikipedia-jeremiah-36"
+      ]
+    },
+    {
+      "id": "in-the-cistern",
+      "title": "Down in the cistern",
+      "fingerprint": "b71866e661d5",
+      "summary": "Accurate to the text; Ebed-melech details are fairly attributed, with one point resting only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Ebed-melech means servant of the king; scholars disagree whether it is a name or a title",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew calls him a court official; per Tov the Greek does not call him a eunuch",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Tov's point is cited only via Wikipedia, and the wording hides that the Hebrew word (saris) can mean eunuch.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a critical commentary on Jer 38:7 (e.g. Hermeneia, Holladay) for the saris/Septuagint point"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Some readers link him with the Ethiopian official of Acts 8",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus retells the pit of mire and the Ethiopian servant",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Bullae of Jucal son of Shelemiah (2005) and Gedaliah son of Pashhur (2008) found in Jerusalem",
+          "claim": 11,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "josephus-antiquities-10",
+        "wikipedia-ebed-melech",
+        "wikipedia-jeremiah-38"
+      ]
+    },
+    {
+      "id": "the-city-falls",
+      "title": "Jerusalem falls",
+      "fingerprint": "c069c7c6fec9",
+      "summary": "Accurate and well sourced; the Talmud detail rests on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 8,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Historians debate 587 vs 586 BC for the fall",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Burned houses and arrowheads in the City of David come from the Babylonian destruction",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Tisha B'Av mourns the destruction; Lamentations is read",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud Ta'anit 29a: fire set late on the ninth, burned into the tenth",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A Talmud passage is cited only via Wikipedia's Tisha B'Av article.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Ta'anit 29a",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Babylonian Chronicle records the 597 capture; no Babylonian record of the later siege",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Lachish letters, about 590 BC; one officer cannot see Azekah",
+          "claim": 11,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Josephus on Jeremiah vs Ezekiel: Zedekiah taken to Babylon but blind",
+          "claim": 12,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Babylonian ration tablets name Jehoiachin, king of Judah",
+          "claim": 13,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "josephus-antiquities-10",
+        "wikipedia-babylonian-captivity",
+        "wikipedia-jehoiachins-rations-tablets",
+        "wikipedia-lachish-letters",
+        "wikipedia-siege-of-jerusalem-587-bc",
+        "wikipedia-tisha-bav"
+      ]
+    },
+    {
+      "id": "flight-to-egypt",
+      "title": "The flight to Egypt",
+      "fingerprint": "cbc8f2447ce6",
+      "summary": "Accurate and well sourced; Jerome's Baruch tradition rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 9,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Tahpanhes was a border fortress town on Egypt's east",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Petrie (1886) tentatively linked a brick platform at Tahpanhes to Jer 43",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Queen of Heaven proposed as Astarte, Ishtar, Anat or Asherah",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "No reliable record of Jeremiah's death survives",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Fast of Gedaliah the day after Rosh Hashanah, linked to Zechariah's seventh-month fast",
+          "claim": 11,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus: Johanan took Jeremiah and Baruch to Egypt; Babylon later attacked Egypt",
+          "claim": 12,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Nebuchadnezzar fought Amasis about 568 BC",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A tradition recorded by Jerome says Baruch died soon after reaching Egypt",
+          "claim": 13,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A patristic tradition is cited only via Wikipedia.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Jerome's own text (Commentary on Isaiah) or a reference work entry on Baruch"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Leclere and Spencer (2014) found the site more Egyptian than Petrie thought",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "josephus-antiquities-10",
+        "wikipedia-baruch-ben-neriah",
+        "wikipedia-fast-of-gedaliah",
+        "wikipedia-jeremiah",
+        "wikipedia-jeremiah-43",
+        "wikipedia-queen-of-heaven-antiquity",
+        "wikipedia-tahpanhes"
+      ]
+    },
+    {
+      "id": "babylon-will-fall",
+      "title": "Babylon will fall",
+      "fingerprint": "00042f400b68",
+      "summary": "Accurate to the text; the 'forty quotations, mostly in Revelation 18' count is doubtful.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Carchemish, about 605 BC: Nebuchadnezzar defeats Necho II",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Babylon fell to the Persians about 539 BC without being destroyed",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "About forty NT quotations or echoes of Jeremiah, most in Revelation 18",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia says this, but Rev 18 holds allusions rather than direct quotations and counts vary widely with method; 'most in Revelation 18' looks doubtful.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check the index of Old Testament quotations and allusions in the UBS Greek New Testament or Nestle-Aland 28"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Terblanche: Jer 50-51 helped make Babylon a symbol of oppressive empire",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Leb-kamai and Sheshach in Jer 51 are Atbash codes for Chaldea and Babylon",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Chapter 52 is a historical appendix retelling 2 Kings",
+          "claim": 11,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "terblanche-jeremiah-50-51",
+        "wikipedia-battle-of-carchemish",
+        "wikipedia-book-of-jeremiah",
+        "wikipedia-fall-of-babylon",
+        "wikipedia-jeremiah",
+        "wikipedia-jeremiah-51"
+      ]
+    }
+  ]
+}

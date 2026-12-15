@@ -1,0 +1,803 @@
+{
+  "book": "ephesians",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 9,
+    "scriptureFix": 0,
+    "scriptureSmall": 2,
+    "outside": 42,
+    "unsourced": 11,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 4,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "every-spiritual-blessing",
+      "title": "Every spiritual blessing",
+      "fingerprint": "907db29a7f47",
+      "summary": "Accurate to Eph 1:3-14; election debate fairly laid out and sourced; a few background notes (seal, pledge, Trinitarian pattern) unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 9,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "In Greek, Eph 1:3-14 can be read as one long sentence, one of the longest in the NT.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "A seal marked something as owned and protected.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on ancient sealing is unsourced, though accurate.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The 'pledge' of the Spirit is like a down payment promising the rest.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning (arrabon) given without a source; accurate.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Christians have argued for centuries over 'chose' and 'predestined' in Eph 1:4-5.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[0]",
+          "statement": "Reformed view (Westminster Confession): God freely chooses particular people, not for foreseen faith.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[1]",
+          "statement": "Arminian/Wesleyan view: God chooses those he foreknows will believe; grace can be resisted; Wesley preached against Reformed view.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[2]",
+          "statement": "William Klein reads election as corporate; Eph 1:4 is 'the main verse' for this view.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia cited for a named scholar's view; 'the main verse' is a little strong, since Rom 9-11 is equally central to corporate-election arguments.",
+          "suggestedSource": {
+            "title": "The New Chosen People: A Corporate View of Election",
+            "author": "William W. Klein",
+            "publisher": "Zondervan",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4].position[3]",
+          "statement": "Catholic teaching: God's plan includes each person's free response; God predestines no one to hell.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Some readers see a Father (vv3-6), Son (vv7-12), Spirit (vv13-14) pattern in the passage.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed to 'some readers' but unsourced; body[1] also states the Father-Son-Spirit pattern.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "ccc-hell",
+        "ccc-predestination",
+        "naselli-election",
+        "wcf-ch-3",
+        "wesley-sermon-predestination",
+        "wikipedia-corporate-election",
+        "wikipedia-ephesians-1",
+        "wikipedia-predestination",
+        "wikipedia-unconditional-election"
+      ]
+    },
+    {
+      "id": "the-eyes-of-your-heart",
+      "title": "The eyes of your heart",
+      "fingerprint": "63b4882dbe5f",
+      "summary": "Accurate to Eph 1:15-23; but body[2] states as settled that the first readers lived in Ephesus, which is disputed (the words 'in Ephesus' are missing from the earliest manuscripts).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The letter's first readers lived in Ephesus.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "'In Ephesus' (1:1) is absent from P46, Sinaiticus and Vaticanus and many scholars think Ephesians was a circular letter; say 'Its first readers probably included the church in Ephesus' or similar.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Ephesus was home to the great temple of Artemis, one of the Seven Wonders.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Ephesians' language of powers spoke to readers in a city of Artemis worship and magic.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A scholarly reading (associated with Clinton Arnold) given without a source.",
+          "suggestedSource": {
+            "title": "Ephesians: Power and Magic",
+            "author": "Clinton E. Arnold",
+            "publisher": "Cambridge University Press",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Early Christians often read Psalms 8 and 110 as pointing to Jesus.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception claim unsourced; accurate (cf. Heb 1:13; 2:6-9; Acts 2:34-35).",
+          "suggestedSource": {
+            "title": "Glory at the Right Hand: Psalm 110 in Early Christianity",
+            "author": "David M. Hay",
+            "publisher": "Abingdon Press",
+            "year": 1973
+          },
+          "suggestedSourceExistingId": "gospel-coalition-psalm-110"
+        }
+      ],
+      "sourcesCited": ["wikipedia-ephesus", "wikipedia-temple-of-artemis"]
+    },
+    {
+      "id": "saved-by-grace",
+      "title": "Saved by grace",
+      "fingerprint": "b1027ff60c7b",
+      "summary": "Accurate to Eph 2:1-10; Joint Declaration well sourced; the Reformation 'grace alone, faith alone' note is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "claims[2]",
+          "statement": "Eph 2:8 stresses salvation is wholly God's gift; v9 rules out human effort as its cause.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "These verses became a Reformation rallying cry: 'by grace alone, through faith alone'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history statement with no covering claim.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In 1999 the Catholic Church and Lutheran World Federation signed a Joint Declaration on justification.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-ephesians-2",
+        "wikipedia-joint-declaration-on-the-doctrine-of-justification"
+      ]
+    },
+    {
+      "id": "the-dividing-wall",
+      "title": "The dividing wall",
+      "fingerprint": "4843caf8f1b3",
+      "summary": "Accurate to Eph 2:11-22 and Acts 21; temple warning inscription details correct and sourced; the allusion is fairly attributed to 'many readers'.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "A low stone barrier in the Jerusalem temple warned Gentiles not to pass, on pain of death.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Many readers think Paul had the temple barrier in mind in 2:14.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Fairly attributed, but no source; others take the 'wall' as the Torah itself or a cosmic barrier.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Two warning stones found; complete one found 1871, now in Istanbul Archaeology Museums; Greek text warns of death.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-temple-warning-inscription"]
+    },
+    {
+      "id": "length-and-width-and-height-and-depth",
+      "title": "Length and width and height and depth",
+      "fingerprint": "8c28213c9c05",
+      "summary": "Accurate to Eph 3 and Acts; place of imprisonment fairly framed as tradition vs other suggestions, with thin sourcing.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Prisoner of Christ Jesus' can mean belonging to Christ and in chains because of Christ.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek genitive point given without a source.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Tradition places the imprisonment in Rome; others suggest Caesarea.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only a Wikipedia article on Tychicus supports the place of writing; the idea also leaves aside the wide scholarly view that Ephesians was written by a later follower of Paul.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Ephesians 3 concerns Paul's stewardship of the mystery; its author writes as a captive.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "barnes-ephesians-3",
+        "wikipedia-ephesians-3",
+        "wikipedia-tychicus"
+      ]
+    },
+    {
+      "id": "one-body-and-many-gifts",
+      "title": "One body and many gifts",
+      "fingerprint": "43647aaa5289",
+      "summary": "Accurate to Eph 4:1-16; descent and apostles/prophets debates well laid out and sourced; one odd phrase ('a list of sevens').",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "a list of sevens",
+          "issue": "Eph 4:4-6 is one list of seven 'ones' (body, Spirit, hope, Lord, faith, baptism, God and Father), not a list of sevens.",
+          "suggestedFix": "Write: 'Then comes a list of seven 'ones': one body, one Spirit, ...'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Three main readings of 'descended to the lower parts of the earth': realm of the dead, incarnation, Pentecost.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many early writers (and the Creed's 'descended into hell') read it as descent to the dead; Ellicott called this the ancient view.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Albert Barnes read the descent as the incarnation.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "W. Hall Harris: the 'gave gifts' change follows Jewish readings of Ps 68 about Moses; descent is Christ at Pentecost.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Cessationists vs continuationists (e.g. Grudem) on apostles and prophets today; NAR's Wagner claimed offices restored c. 2000-2001.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "barnes-ephesians-4",
+        "ellicott-ephesians-4",
+        "harris-descent-of-christ",
+        "wikipedia-cessationism-versus-continuationism",
+        "wikipedia-ephesians-4",
+        "wikipedia-harrowing-of-hell",
+        "wikipedia-new-apostolic-reformation"
+      ]
+    },
+    {
+      "id": "put-off-the-old-self",
+      "title": "Put off the old self",
+      "fingerprint": "5be73029bc65",
+      "summary": "Accurate to Eph 4:17-5:20; one interpretive line on anger stated as fact; the hymn origin of 5:14 is fairly hedged.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Anger is not always wrong",
+          "issue": "An interpretation of 4:26 presented as plain fact; 4:31 tells readers to get rid of 'all bitterness, rage and anger', and commentators differ on whether 4:26 permits anger or only concedes it.",
+          "suggestedFix": "Write: 'Many readers take this to mean anger is not always wrong, though 4:31 says to put away all rage and anger.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Eph 5:14 is probably a line from an early Christian song, echoing Isa 60:1.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Some suggest the song was sung at baptism.",
+          "claim": 4,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Claim 4 covers the hymn but not the baptismal setting.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-ephesians-5"]
+    },
+    {
+      "id": "submit-to-one-another",
+      "title": "Wives and husbands, children and slaves",
+      "fingerprint": "11309ebf1234",
+      "summary": "Accurate to Eph 5:21-6:9; contested readings are attributed and mostly well sourced (Chrysostom and Armstrong checked); Armstrong rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 9,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Complementarians read servant headship; egalitarians read 5:21 as mutual submission over the passage.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[6].position[1]",
+          "statement": "Karl Armstrong argues the Greek verb in 5:21 with 'one another' means willing, mutual submission.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia's 'Household code' does report Karl L. Armstrong's linguistic study (checked), but a named scholar's argument should cite his own work.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; cite Karl L. Armstrong's own journal article on hypotasso in Eph 5:21-33"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "American defenders of slavery, e.g. Thornton Stringfellow, cited Eph 6:5-9.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Albert Barnes argued the passage treats slaves as persons and does not approve slavery.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[7].position[2]",
+          "statement": "Many scholars read the household code as limiting the household head's power in Roman households.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A scholarly reading attributed to 'many scholars' rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Ephesians (Word Biblical Commentary 42)",
+            "author": "Andrew T. Lincoln",
+            "publisher": "Word Books",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Aristotle described the household as three ruler-ruled pairs; household codes echo this, but Ephesians addresses all six parties.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "1807 London-printed Slave Bible for the British West Indies omitted Gal 3:28, kept Eph 6:5; three copies known.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Chrysostom told husbands to love wives even to death and never raise a hand against them.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Catholic teaching: marriage between baptized Christians is a sacrament, citing Eph 5:25-32.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "barnes-ephesians-6",
+        "ccc-marriage",
+        "chrysostom-homily-20-ephesians",
+        "stringfellow-scriptural-views",
+        "wikipedia-christian-egalitarianism",
+        "wikipedia-complementarianism",
+        "wikipedia-household-code",
+        "wikipedia-paul-the-apostle-and-women",
+        "wikipedia-slave-bible",
+        "wikipedia-the-bible-and-slavery",
+        "wikipedia-thornton-stringfellow"
+      ]
+    },
+    {
+      "id": "the-armor-of-god",
+      "title": "The full armor of God",
+      "fingerprint": "e23275a5e6bf",
+      "summary": "Accurate to Eph 6:10-24 and Isaiah; powers debate and Duffield hymn sourced; the soldier-guard origin of the image is hedged but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Many read the powers as evil spirits; Walter Wink read them as the spiritual side of real systems.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5].position[0]",
+          "statement": "Tradition reads them as fallen angels; later writers listed principalities among angelic orders.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The armor picture may come from the soldier guarding Paul.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged with 'may', but unsourced; many commentators stress the Isaiah background instead.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on Eph 6:10-20"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "George Duffield wrote 'Stand Up, Stand Up for Jesus' in 1858 after preaching on Eph 6:14.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-principality-angel",
+        "wikipedia-stand-up-stand-up-for-jesus",
+        "wikipedia-walter-wink"
+      ]
+    }
+  ]
+}

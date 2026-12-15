@@ -1,0 +1,1004 @@
+{
+  "book": "2-chronicles",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 15,
+    "scriptureFix": 1,
+    "scriptureSmall": 7,
+    "outside": 43,
+    "unsourced": 15,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 4,
+    "cleanIdeas": 2
+  },
+  "ideas": [
+    {
+      "id": "a-house-on-moriah",
+      "title": "A house on Mount Moriah",
+      "fingerprint": "6e4b22fa34ac",
+      "summary": "Accurate; one small overstatement about timing at Gibeon. Outside claims mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "on Solomon's first night as king",
+          "issue": "2Chr 1:7 says only 'That night', the night after the sacrifices at Gibeon (1:3-6); the text does not say it was his first night as king (1:1 says he had already established himself).",
+          "suggestedFix": "At Gibeon, the night after Solomon offered a thousand burnt offerings, God said to him..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Jewish tradition has identified the temple hill with Isaac's Moriah since at least the 1st century AD; many modern scholars see two places.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Sea's figures give a ratio of 3; the 2nd-century Rabbi Nehemiah explained the gap by how the rim was measured.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-binding-of-isaac",
+        "wikipedia-molten-sea",
+        "wikipedia-temple-mount"
+      ]
+    },
+    {
+      "id": "the-cloud-fills-the-temple",
+      "title": "The cloud fills the temple",
+      "fingerprint": "f97b89abf880",
+      "summary": "Accurate to the text; one unsourced interpretive point about the Chronicler's purpose.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "For the Chronicler, tabernacle, David's altar and temple form one line of worship approved by God (fire from heaven).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly reading of the Chronicler's intent with no claim or source.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "hear-and-forgive",
+      "title": "Solomon's prayer",
+      "fingerprint": "9553d5b1d652",
+      "summary": "Accurate; the second Psalm 132 quote is not actually in Psalm 132. Two unsourced outside points.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "\"Remember Your loving devotion to Your servant David.\"",
+          "issue": "Presented as words from Psalm 132, but Ps 132:8-10 has no such line; 2Chr 6:42b echoes Ps 132:1, 10 and Isa 55:3 ('My loving devotion promised to David') rather than quoting Ps 132.",
+          "suggestedFix": "In Chronicles it ends with words from Psalm 132, 'arise, O LORD God, and enter Your resting place' (Ps 132:8), and a plea to remember God's loving devotion to David (compare Ps 132:1, 10; Isa 55:3)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "Chronicles' first readers were post-exilic; some exiles had come home.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating of Chronicles to after the exile is unsourced.",
+          "suggestedSource": {
+            "existing": "je-chronicles-books-of"
+          },
+          "suggestedSourceExistingId": "je-chronicles-books-of"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish prayer is still said facing Jerusalem.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced statement about Jewish practice.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Berakhot 30a",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "if-my-people",
+      "title": "If my people humble themselves",
+      "fingerprint": "fdb7fad7ea6a",
+      "summary": "Accurate; 'after the feast' blurs 7:11's timing. Reception history well sourced (Marty verified); vocabulary point unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "After the feast, the LORD appeared",
+          "issue": "2Chr 7:11-12 places the appearance after Solomon finished both the temple and the royal palace, not simply after the dedication feast (compare 1Kgs 9:1-2; 7:1 gives the palace 13 years).",
+          "suggestedFix": "When Solomon had finished the temple and his palace, the LORD appeared to him by night."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Chronicler reuses the same Hebrew words for humbling and seeking throughout the following reigns.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew vocabulary observation with no claim or source.",
+          "suggestedSource": {
+            "existing": "dillard-immediate-retribution"
+          },
+          "suggestedSourceExistingId": "dillard-immediate-retribution"
+        },
+        {
+          "where": "body[2]",
+          "statement": "The first readers (post-exilic) had seen the temple destroyed.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating of Chronicles' audience is unsourced.",
+          "suggestedSource": {
+            "existing": "je-chronicles-books-of"
+          },
+          "suggestedSourceExistingId": "je-chronicles-books-of"
+        },
+        {
+          "where": "body[3]",
+          "statement": "2 Chr 7:14 is popular today: posters, national prayer days, presidential inaugural Bibles; readers differ on applying it to any nation.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Matthew Henry read 7:14 broadly: 'Pardoning mercy makes way for healing mercy.'",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Eisenhower (1953) and Reagan (1981, 1985) had inaugural Bibles opened to 2 Chr 7:14.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Martin Marty in 2001 noted the verse's use on the political right and called applying it to other nations 'a bit more chancy'.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "marty-presidential-scriptures",
+        "matthew-henry-2-chronicles-7",
+        "senate-inaugural-1953",
+        "wikipedia-2-chronicles-7"
+      ]
+    },
+    {
+      "id": "rehoboam-humbles-himself",
+      "title": "Rehoboam humbles himself",
+      "fingerprint": "d1d4878167e6",
+      "summary": "Accurate to the text; Shishak/Shoshenq point mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Shishak is Shoshenq I, founder of the 22nd dynasty, whose Bubastite Portal at Karnak lists towns from a Canaan campaign c. 925 BC.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-bubastite-portal"]
+    },
+    {
+      "id": "abijah-on-mount-zemaraim",
+      "title": "Abijah on Mount Zemaraim",
+      "fingerprint": "0e3180482107",
+      "summary": "Accurate except 'in a day' added to the casualty figure; one harmonising interpretation stated as fact.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "leaves 500,000 dead in a day",
+          "issue": "2Chr 13:17 gives 500,000 slain but does not say 'in a day' (contrast 28:6, which does).",
+          "suggestedFix": "Abijah's battle alone leaves 500,000 dead."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "'Covenant of salt' means a lasting covenant (salt preserves); salt was shared at meals sealing agreements in the ancient Near East.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Kings and Chronicles differ on Abijah because they look at different things: his heart versus which side kept temple worship.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "A harmonising reading stated as fact; many scholars see the Chronicler as reshaping Abijah's portrait, so it should be attributed.",
+          "suggestedSource": {
+            "title": "I & II Chronicles: A Commentary (Old Testament Library)",
+            "author": "Sara Japhet",
+            "publisher": "Westminster John Knox",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Chronicles' huge numbers: taken as written, or 'elef as a military unit, or copyists' changes.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "adair-census-numbers",
+        "catholic-encyclopedia-paralipomenon",
+        "wikipedia-abijah-of-judah",
+        "wikipedia-covenant-of-salt"
+      ]
+    },
+    {
+      "id": "if-you-seek-him",
+      "title": "If you seek him",
+      "fingerprint": "e7bbac7a3d5a",
+      "summary": "Accurate to the text; Dillard point well sourced; Zerah history rests only on Wikipedia; 'seek' word point unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Seek' is one of the Chronicler's favorite words, meaning turning the whole life to God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Vocabulary claim with no claim or source.",
+          "suggestedSource": {
+            "existing": "dillard-immediate-retribution"
+          },
+          "suggestedSourceExistingId": "dillard-immediate-retribution"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Raymond Dillard called Chronicles' pattern of quick reward and punishment 'immediate retribution'; critics since Wellhausen call it a scheme imposed on history.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Zerah is unattested outside the Bible; proposed as Osorkon I, a Cushite general or a Negev raider; most scholars doubt a million-man battle.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested historical point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Third Intermediate Period in Egypt (1100-650 BC)",
+            "author": "K. A. Kitchen",
+            "publisher": "Aris & Phillips",
+            "year": 1973
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "dillard-immediate-retribution",
+        "wellhausen-prolegomena",
+        "wikipedia-zerah"
+      ]
+    },
+    {
+      "id": "the-battle-is-gods",
+      "title": "The battle is God's",
+      "fingerprint": "e60120ea68d9",
+      "summary": "Accurate to the text; Hebrew name meanings and wordplay unsourced but correct; Kidron point sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "Beracah means 'blessing'; Jehoshaphat means 'the LORD judges' (deeper[2]).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew name meanings are unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary, article 'Jehoshaphat'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-jehoshaphat"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In Hebrew 2 Chr 20:20 and Isa 7:9 both play on the same verb (believe / be made firm).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew wordplay claim is unsourced.",
+          "suggestedSource": {
+            "title": "I & II Chronicles: A Commentary (Old Testament Library)",
+            "author": "Sara Japhet",
+            "publisher": "Westminster John Knox",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Since the 4th century the Valley of Jehoshaphat (Joel 3) has been identified with the Kidron Valley.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-kidron-valley"]
+    },
+    {
+      "id": "the-hidden-king",
+      "title": "The hidden king",
+      "fingerprint": "66503634915c",
+      "summary": "Accurate to the text; Matt 23:35 debate labelled but sourced only to Wikipedia; Elijah-letter views unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Some think Elijah wrote the letter ahead of time; others that Kings' order of events is not strict.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed views but no claim or source.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers identify Jesus' 'Zechariah son of Berechiah' with Zechariah son of Jehoiada; Origen suggested John the Baptist's father.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Debated exegetical point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Gospel According to Saint Matthew, vol. 3 (ICC)",
+            "author": "W. D. Davies and Dale C. Allison",
+            "publisher": "T&T Clark",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-zechariah-ben-jehoiada",
+        "wikipedia-zechariah-nt"
+      ]
+    },
+    {
+      "id": "when-he-became-powerful",
+      "title": "When he became powerful",
+      "fingerprint": "56bbfc019cdc",
+      "summary": "Accurate to the text; Uzziah tablet and tzaraath points mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "An Aramaic tablet found in Jerusalem in 1931 records the reburial of Uzziah's bones, from the Second Temple period.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[7]",
+          "statement": "Biblical 'leprosy' covers a range of skin diseases, not only modern leprosy.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-tzaraath", "wikipedia-uzziah"]
+    },
+    {
+      "id": "clothing-the-captives",
+      "title": "Clothing the captives",
+      "fingerprint": "52e78c528774",
+      "summary": "Accurate; small attribution slip on 'your kinsmen'. Good Samaritan link rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "and they call the captives \"your kinsmen.\"",
+          "issue": "Only the prophet Oded says 'your kinsmen' (28:11); the Ephraimite leaders' words (28:13) do not.",
+          "suggestedFix": "Here, though, a northern prophet and northern leaders obey God when Judah's king will not, and Oded calls the captives 'your kinsmen.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers hear 2 Chr 28:15 behind the parable of the Good Samaritan; Samaritans were northerners Judeans looked down on.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A specific scholarly proposal supported only by a Wikipedia chapter article.",
+          "suggestedSource": {
+            "title": "2 Chronicles 28:5-15 and the Parable of the Good Samaritan",
+            "author": "F. Scott Spencer",
+            "publisher": "Westminster Theological Journal 46",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": "wikipedia-2-chronicles-28"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chronicles says almost nothing kind about the northern kingdom.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly generalisation with no source; some scholars stress the Chronicler's openness to the north.",
+          "suggestedSource": {
+            "title": "Israel in the Books of Chronicles",
+            "author": "H. G. M. Williamson",
+            "publisher": "Cambridge University Press",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": "wikipedia-books-of-chronicles"
+        }
+      ],
+      "sourcesCited": ["wikipedia-2-chronicles-28"]
+    },
+    {
+      "id": "hezekiah-opens-the-doors",
+      "title": "Hezekiah opens the doors",
+      "fingerprint": "b33defd83810",
+      "summary": "Mostly accurate; wrong chapter counts for the invasion in Kings/Isaiah and Beersheba placed in the north. Archaeology sourced.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "all through the north, from Beersheba to Dan",
+          "issue": "Beersheba is in the far south; 30:5-6 sends the proclamation 'throughout Israel, from Beersheba to Dan' and through 'Israel and Judah', not only the north.",
+          "suggestedFix": "He sent letters through all Israel and Judah, from Beersheba to Dan, and to Ephraim and Manasseh in the north..."
+        },
+        {
+          "kind": "fix",
+          "where": "deeper[0]",
+          "text": "which fills three chapters of 2 Kings and four of Isaiah",
+          "issue": "Sennacherib's invasion fills about two chapters in each (2Kgs 18:13-19:37; Isa 36-37); the three/four chapters (2Kgs 18-20; Isa 36-39) are Hezekiah's whole story, including his illness and the Babylonian envoys.",
+          "suggestedFix": "...only one to Sennacherib's invasion, which fills two chapters in 2 Kings (18-19) and in Isaiah (36-37)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "For the Chronicler, Hezekiah is above all a second Solomon who reunites all Israel around the temple.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly reading with no claim or source.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A tunnel about 533 m long under the City of David, with an inscription found in 1880 describing its digging, is linked to Hezekiah.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[8]",
+          "statement": "Sennacherib's annals say he shut Hezekiah up 'like a bird in a cage' but do not claim to take Jerusalem.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-sennacheribs-annals",
+        "wikipedia-siloam-inscription",
+        "wikipedia-siloam-tunnel",
+        "wikipedia-taylor-prism"
+      ]
+    },
+    {
+      "id": "manasseh-humbles-himself",
+      "title": "Manasseh humbles himself",
+      "fingerprint": "bfd1c26207f6",
+      "summary": "Accurate to the text; rabbinic and Prayer of Manasseh points sourced; Josephus and Henry quotes unsourced (Josephus wording unverified).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Greek Prayer of Manasseh, probably 2nd-1st c. BC, is scripture in Orthodox churches, a Vulgate appendix, and Apocrypha for Protestants.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Mishnah Sanhedrin 10:2 denies Manasseh a share in the world to come; Rabbi Judah disagrees, citing 33:13.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus wrote that after his return Manasseh was counted 'a happy man, and a pattern for imitation.'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim or source; the gist matches Antiquities 10.3.2 but the exact quoted wording could not be checked.",
+          "suggestedSource": {
+            "title": "Antiquities of the Jews, Book 10, chapter 3",
+            "author": "Flavius Josephus (trans. William Whiston)",
+            "publisher": "Project Gutenberg",
+            "year": 1737
+          },
+          "suggestedSourceExistingId": "josephus-antiquities-10"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Matthew Henry (1708): 'Let not great sinners despair, when Manasseh himself, upon his repentance, found favour with God.'",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Quote has no claim or source; the cited Henry source in this book is for chapter 7, not 33.",
+          "suggestedSource": {
+            "title": "Commentary on the Whole Bible, 2 Chronicles 33",
+            "author": "Matthew Henry",
+            "publisher": "Christian Classics Ethereal Library",
+            "year": 1708
+          },
+          "suggestedSourceExistingId": "matthew-henry-2-chronicles-33"
+        },
+        {
+          "where": "claims[6]",
+          "statement": "Assyrian records list Manasseh as a vassal; some think a capture and release possible, others see the Chronicler's lesson.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Debated historical point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": [
+        "apostolic-constitutions-2",
+        "mishnah-sanhedrin-10-2",
+        "talmud-sanhedrin-103a",
+        "thirty-nine-articles",
+        "wikipedia-2-chronicles-33",
+        "wikipedia-manasseh-of-judah",
+        "wikipedia-prayer-of-manasseh"
+      ]
+    },
+    {
+      "id": "josiah-finds-the-book",
+      "title": "Josiah finds the book",
+      "fingerprint": "8f62d64c2269",
+      "summary": "Accurate to the text; dating and Deuteronomy points sourced; 1 Esdras point unsourced but correct.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "Josiah died at Megiddo about 609 BC as Neco II marched to help Assyria against Babylon (Babylonian Chronicles).",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Four years later Nebuchadnezzar beat Neco at Carchemish.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many scholars think the book found was some form of Deuteronomy.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "1 Esdras, a later retelling, says the warning came through Jeremiah.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Correct (1 Esd 1:28) but no claim or source.",
+          "suggestedSource": {
+            "title": "The New Oxford Annotated Bible with the Apocrypha (1 Esdras 1:28)",
+            "author": "Michael D. Coogan (ed.)",
+            "publisher": "Oxford University Press",
+            "year": 2010
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-1-esdras"
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-battle-of-megiddo-609-bc",
+        "wikipedia-book-of-deuteronomy",
+        "wikipedia-hilkiah",
+        "wikipedia-necho-ii"
+      ]
+    },
+    {
+      "id": "let-him-go-up",
+      "title": "Let him go up",
+      "fingerprint": "fe3470577f67",
+      "summary": "Accurate except 'the land lay empty'; Cyrus, Cylinder and canon-order points sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "The land lay empty",
+          "issue": "2Chr 36:21 says the land lay 'desolate'; other texts say the poorest were left to tend vineyards and fields (2Kgs 25:12; Jer 40-41), so 'empty' overstates.",
+          "suggestedFix": "The land lay desolate and 'enjoyed its Sabbath rest' until seventy years were completed, as Jeremiah had said."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Cyrus took Babylon about 539 BC.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Cyrus Cylinder (found 1879) says he returned peoples and restored shrines, naming only Mesopotamian ones and not the Jews.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[8]",
+          "statement": "Chronicles is last in most Jewish Bibles (Talmud's order), but first among the Writings in the Aleppo and Leningrad codices.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Chronicles ends 'with the door open': a hopeful message to returnees, or verses added to link with Ezra.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "je-chronicles-books-of",
+        "talmud-bava-batra-14b-15a",
+        "wikipedia-2-chronicles-36",
+        "wikipedia-aleppo-codex",
+        "wikipedia-cyrus-cylinder",
+        "wikipedia-cyrus-the-great",
+        "wikipedia-hebrew-bible-canon",
+        "wikipedia-leningrad-codex"
+      ]
+    }
+  ]
+}

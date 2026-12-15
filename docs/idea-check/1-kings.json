@@ -1,0 +1,1335 @@
+{
+  "book": "1-kings",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 17,
+    "scriptureFix": 1,
+    "scriptureSmall": 3,
+    "outside": 65,
+    "unsourced": 20,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 12,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "an-understanding-heart",
+      "title": "An understanding heart",
+      "fingerprint": "126c3c5fd994",
+      "summary": "Accurate to 1 Kgs 3; outside material is well attributed; Henry date doubtful, Hebrew gloss unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi reads 'who is able to judge' as fear of judging so many cases unjustly.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Puritan commentator Matthew Henry (1706) reads 'little child' as humble sense of lack, contrasting 1 Kgs 2:9.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The reading fits Henry, but the 1706 date is doubtful: the Exposition volume on the historical books is usually dated 1708; consider dropping the year or saying 'early 1700s'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hebrew lev shomea means literally a listening/hearing heart.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate Hebrew gloss but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["matthew-henry-1-kings-3", "rashi-1-kings-3-9"]
+    },
+    {
+      "id": "elijah-and-the-widow",
+      "title": "Elijah and the widow",
+      "fingerprint": "1f908ca311f1",
+      "summary": "Accurate retelling of 1 Kgs 17; Baal-as-storm-god background is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Baal was worshiped as god of storm and rain, so the drought challenges Baal.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream background but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary (entry 'Baal')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-baal"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Talmud Sanhedrin 113a: Ahab mocked Moses' warning; Elijah's oath answered; ravens brought meat from Ahab's kitchen.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Zarephath is identified with Sarafand, Lebanon, where a Phoenician town was excavated.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["talmud-sanhedrin-113a", "wikipedia-sarepta"]
+    },
+    {
+      "id": "long-live-king-solomon",
+      "title": "Long live King Solomon",
+      "fingerprint": "3e1ccc6401a3",
+      "summary": "Accurate to 1 Kgs 1; several background notes unsourced and the Klein debate rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Abishag is called sokenet, a word whose masculine means steward; readers differ on her role.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word point with no claim or source.",
+          "suggestedSource": {
+            "title": "1 Kings (Anchor Yale Bible 10)",
+            "author": "Mordechai Cogan",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Lillian Klein doubts David had clearly promised the throne; others point to 1 Chronicles 22.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled debated, but only Wikipedia is cited; Wikipedia's own reference for Klein is Brenner's Feminist Companion volume (and it cites 1 Chr 29, not 22).",
+          "suggestedSource": {
+            "title": "A Feminist Companion to Samuel and Kings",
+            "author": "Athalya Brenner (ed.)",
+            "publisher": "Sheffield Academic Press",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Gihon was Jerusalem's main spring in the Kidron Valley; intermittent flow may explain the name 'gushing'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "'Below the old city' is ambiguous: the spring lies below the City of David, not today's walled Old City; say 'below the ancient City of David'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Some count Adonijah as the fourth son David lost, matching the fourfold payment of 2 Sam 12:6.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed ('some readers') but unsourced; Jewish tradition (reportedly Talmud Yoma 22b) counts the child, Amnon, Tamar and Absalom instead, so this is one reading among others.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Christian commentary on 2 Samuel 12:6 (e.g. Matthew Henry) and Talmud Yoma 22b on Sefaria"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["bsb", "wikipedia-adonijah", "wikipedia-gihon-spring"]
+    },
+    {
+      "id": "solomons-heart-turns",
+      "title": "Solomon's heart turns",
+      "fingerprint": "2dbda1d50716",
+      "summary": "Accurate to 1 Kgs 11; rabbinic and patristic material sourced; Deut 17 link unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud Shabbat 56b: Rabbi Yonatan says Solomon did not sin himself but failed to stop his wives; others read 'did evil' plainly.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "'Records two views' slightly overstates: in Shabbat 56b the plain reading of 11:6 appears as an objection the Gemara answers, not a separate named opinion; consider 'Rabbi Yonatan argues... the text's own words, Solomon did evil, point the other way'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Talmud Sanhedrin 21b: Solomon thought he could multiply wives and horses without harm; why Torah hides its reasons.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Augustine (c. 420) said the promise to David was fulfilled not in Solomon but in Christ.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Matthew Henry: the glory of Solomon's piety was stained in his last days.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Modern readers see chs 10-11 as the narrator's verdict, tying wives, horses and gold to Deuteronomy 17.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream scholarly reading but unsourced.",
+          "suggestedSource": {
+            "title": "1 and 2 Kings (New International Biblical Commentary)",
+            "author": "Iain W. Provan",
+            "publisher": "Hendrickson",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-17",
+        "matthew-henry-1-kings-11",
+        "talmud-sanhedrin-21b",
+        "talmud-shabbat-56b"
+      ]
+    },
+    {
+      "id": "a-kingdom-made-secure",
+      "title": "A kingdom made secure",
+      "fingerprint": "75bd0245680d",
+      "summary": "Accurate to 1 Kgs 2; body states the Abishag motive as fact while the claim calls it speculative; Shimei tradition cited via Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "since taking a king's woman could signal a claim to his crown",
+          "issue": "1 Kgs 2:22 has Solomon link the request to the kingdom but gives no reason; the royal-harem explanation is interpretation (claims[5], deeper[2]) presented here as plain fact.",
+          "suggestedFix": "Solomon hears the request as a grab for the throne; many readers think this is because taking a king's woman could signal a claim to his crown."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud Shabbat 30b: David died on a Sabbath; Solomon asked the sages about his body and the hungry dogs.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Commentators are divided: just punishment of Joab and Shimei, or a new king removing rivals.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Fair summary of commentary but unsourced.",
+          "suggestedSource": {
+            "title": "1 and 2 Kings (New International Biblical Commentary)",
+            "author": "Iain W. Provan",
+            "publisher": "Hendrickson",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Taking a king's concubine signalled a claim to the throne, which explains Solomon's reaction (also deeper[2]).",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "This is the mainstream reading, yet claims[5] labels it 'speculative' while body[1] states it as fact; label it consensus (or debated) and attribute it in the body.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Jewish tradition: Shimei was Solomon's teacher; Solomon did not marry Pharaoh's daughter while he lived (Berakhot 8a).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate, but cited only via Wikipedia and the reader-facing text even says 'as reported by Wikipedia'; cite the Talmud directly and drop that phrase.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Berakhot 8a (William Davidson Edition)",
+            "author": "Babylonian Talmud",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        }
+      ],
+      "sourcesCited": [
+        "talmud-shabbat-30b",
+        "wikipedia-abishag",
+        "wikipedia-shimei"
+      ]
+    },
+    {
+      "id": "fire-on-mount-carmel",
+      "title": "Fire on Mount Carmel",
+      "fingerprint": "5bfa320d048e",
+      "summary": "Accurate to 1 Kgs 18; Baal identity correctly shown as debated but Wikipedia-only; Elijah-name note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi: 'two opinions' means two thoughts, as the people could not decide who is God.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Matthew Henry, quoting Bishop Joseph Hall, says there is no neutral ground between God and Baal.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Jezebel's Baal was Melqart of Tyre per many scholars; Avi-Yonah and others argue Hadad, Lord of Heaven.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled debated (Wikipedia confirms both views), but a scholarly dispute rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Mount Carmel and the God of Baalbek",
+            "author": "Michael Avi-Yonah",
+            "publisher": "Israel Exploration Journal 2",
+            "year": 1952
+          },
+          "suggestedSourceExistingId": "wikipedia-mount-carmel"
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Mount Carmel still bears Elijah's name in Hebrew tradition.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the best-known Elijah name is the Arabic Jabal Mar Elyas (Mount St Elijah) - Wikipedia gives that and a less common Hebrew name; consider 'In Arabic it is called Mount St Elijah'.",
+          "suggestedSource": {
+            "existing": "wikipedia-mount-carmel"
+          },
+          "suggestedSourceExistingId": "wikipedia-mount-carmel"
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "The Carmelite order, founded by hermits on Carmel in the 12th century, looks to Elijah as spiritual father.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "matthew-henry-1-kings-18",
+        "rashi-1-kings-18-21",
+        "wikipedia-elijah",
+        "wikipedia-mount-carmel"
+      ]
+    },
+    {
+      "id": "the-judgment-of-solomon",
+      "title": "The judgment of Solomon",
+      "fingerprint": "38d8cd40b861",
+      "summary": "Accurate to 1 Kgs 3:16-28; folklore and Josephus notes sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Two-mothers judgment is tale type 926; Gressmann cited Indian versions; a Pompeii painting seems to show it.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus (late 1st century AD) retells it: the court was blind to the riddle until the king solved it.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "josephus-antiquities-8",
+        "wikipedia-judgment-of-solomon"
+      ]
+    },
+    {
+      "id": "to-your-tents-o-israel",
+      "title": "To your tents, O Israel",
+      "fingerprint": "63e08cf1d66e",
+      "summary": "Accurate to 1 Kgs 12:1-24; united-monarchy debate fairly labelled but sourced only to Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "Augustine saw the division as a result of Solomon's sin, lasting until the exile to Babylon.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Historians debate whether a united monarchy existed (Finkelstein) or did, though smaller (Dever, Mazar).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled debated, but sourced only to Wikipedia biographies; 'Many historians think... separate from the start' also slightly frames the minority view as the majority.",
+          "suggestedSource": {
+            "title": "The Bible Unearthed",
+            "author": "Israel Finkelstein and Neil Asher Silberman",
+            "publisher": "Free Press",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": "wikipedia-the-bible-unearthed"
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-17",
+        "wikipedia-israel-finkelstein",
+        "wikipedia-united-monarchy",
+        "wikipedia-william-g-dever"
+      ]
+    },
+    {
+      "id": "a-still-small-voice",
+      "title": "A still, small voice",
+      "fingerprint": "440311e8f116",
+      "summary": "Accurate to 1 Kgs 19; the Rashi/Targum wording could not be confirmed; translation note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew qol demamah daqqah is hard to translate: 'gentle whisper', 'sound of sheer silence'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (NIV and NRSV renderings) but unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; cite the NIV and NRSV renderings directly or a Hebrew lexicon entry on demamah"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi, following the Aramaic Targum, speaks of a voice coming out of the silence.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Could not confirm the wording: the Sefaria page excerpt shows Rashi citing Targum Yonatan on the fire (angels), and the Targum's rendering of the 'voice' is usually given as the sound of those praising quietly; check Rashi's exact words before keeping 'voice out of the silence'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Matthew Henry: Elijah must persuade with a still small voice, not only shake people with signs.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["matthew-henry-1-kings-19", "rashi-1-kings-19-12"]
+    },
+    {
+      "id": "golden-calves",
+      "title": "Golden calves",
+      "fingerprint": "fc4773776cef",
+      "summary": "One speaker slip (Exod 32:4 words are the people's, not Aaron's); scholarly notes mostly unsourced.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "deeper[0]",
+          "text": "almost the same as Aaron's at the golden calf",
+          "issue": "In Exod 32:4 Aaron makes the calf but 'they said, These, O Israel, are your gods'; the words are the people's, not Aaron's.",
+          "suggestedFix": "are almost the same as the people's cry at Aaron's golden calf in Exodus 32:4."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Some scholars (Aberbach and Smolar) argue the Exodus calf story was told partly as a rebuke of Jeroboam.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed and labelled speculative, but only Wikipedia is cited; check that the named article actually argues this direction of polemic.",
+          "suggestedSource": {
+            "title": "Aaron, Jeroboam, and the Golden Calves",
+            "author": "Moses Aberbach and Leivy Smolar",
+            "publisher": "Journal of Biblical Literature 86",
+            "year": 1967
+          },
+          "suggestedSourceExistingId": "wikipedia-jeroboam"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many historians think the calves were pedestals for an unseen God, like the cherubim.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common scholarly view, attributed, but no claim or source.",
+          "suggestedSource": {
+            "title": "1 Kings (Anchor Yale Bible 10)",
+            "author": "Mordechai Cogan",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Talmud Sanhedrin 101b puns on Jeroboam's name (strife with the Father in heaven); he has no share in the world to come.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Josiah fulfils the prophecy about three hundred years later.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Dating (late 10th c. to 622 BC) is standard but unsourced.",
+          "suggestedSource": {
+            "title": "1 Kings (Anchor Yale Bible 10)",
+            "author": "Mordechai Cogan",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Critical scholars take the naming of Josiah as a sign the story was written in or after his day.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed to critical scholars but no claim or source.",
+          "suggestedSource": {
+            "title": "1 Kings (Anchor Yale Bible 10)",
+            "author": "Mordechai Cogan",
+            "publisher": "Doubleday",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["talmud-sanhedrin-101b", "wikipedia-jeroboam"]
+    },
+    {
+      "id": "solomons-kingdom",
+      "title": "Solomon's kingdom",
+      "fingerprint": "d9fbe743c325",
+      "summary": "Largely accurate; two small wording points (Adoram's name, 'tribute'); archaeology debate fair but Wikipedia-only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Tribute pours in: 666 talents of gold a year",
+          "issue": "1 Kgs 10:14-15 gives 666 talents as the yearly gold income, not as tribute, and adds trade revenue on top.",
+          "suggestedFix": "Gold pours in: 666 talents a year, besides trade and tribute."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[3]",
+          "text": "Adoniram, the man over the labor, is stoned",
+          "issue": "1 Kgs 12:18 names the stoned official Adoram; equating him with Adoniram of 1 Kgs 4:6 and 5:14 is likely but is an identification.",
+          "suggestedFix": "and Adoram (probably the same Adoniram), the man over the labor, is stoned to death (1 Kings 12:18)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Six-chambered gates have been excavated at Hazor, Megiddo and Gezer.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Yadin dated the gates to Solomon; Finkelstein's low chronology to the Omrides; Mazar and Dever defend a 10th-century date.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Fairly presented as open, but a live archaeological debate rests only on Wikipedia pages.",
+          "suggestedSource": {
+            "title": "Archaeology of the Land of the Bible, 10,000-586 B.C.E.",
+            "author": "Amihai Mazar",
+            "publisher": "Doubleday",
+            "year": 1990
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers see 1 Kings 10-11 as a quiet checklist of the Deut 17 king law.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Mainstream reading but unsourced.",
+          "suggestedSource": {
+            "title": "1 and 2 Kings (New International Biblical Commentary)",
+            "author": "Iain W. Provan",
+            "publisher": "Hendrickson",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Most commentators treat the 666 / Revelation 13:18 link as numerical coincidence.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Plausible but unsourced claim about what most commentators think.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard commentary on 1 Kings 10:14 or Revelation 13:18"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-amihai-mazar",
+        "wikipedia-gezer",
+        "wikipedia-israel-finkelstein",
+        "wikipedia-low-chronology",
+        "wikipedia-tel-megiddo",
+        "wikipedia-united-monarchy",
+        "wikipedia-william-g-dever"
+      ]
+    },
+    {
+      "id": "building-the-temple",
+      "title": "Building the Temple",
+      "fingerprint": "f2d5b1bcf99e",
+      "summary": "Accurate to 1 Kgs 5-7; archaeology and Josephus sourced; rabbinic iron note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "No remains of Solomon's Temple identified; no recent excavations on the Temple Mount.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Plan parallels Ain Dara, Tell Tayinat and Tel Motza temples; Dever finds parallels for every feature.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The rabbis say iron, used for weapons, does not belong at an altar of peace.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate rabbinic teaching (e.g. Mishnah Middot 3:4) but unsourced.",
+          "suggestedSource": {
+            "title": "Mishnah Middot 3:4",
+            "author": "Mishnah",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": "wikipedia-mishnah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Josephus says Solomon-Hiram letters were kept in Tyre's records; historians are cautious.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Augustine (c. 420) saw the Temple as a shadow of Christ and his people, living stones.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-17",
+        "josephus-antiquities-8",
+        "wikipedia-solomons-temple"
+      ]
+    },
+    {
+      "id": "kings-after-the-split",
+      "title": "Kings after the split",
+      "fingerprint": "681cec9764cd",
+      "summary": "Accurate to 1 Kgs 14-16; extra-biblical evidence well summarised; Samaria/Omride-state notes unsourced, Shishak debate Wikipedia-only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Shoshenq I (22nd dynasty) listed Canaan towns on the Bubastite Portal; Megiddo stele fragment; = Shishak, c. 925 BC; Jerusalem absent.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Kitchen: Rehoboam paid tribute so Jerusalem was spared; Finkelstein calls the looting a theological construct.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled debated but sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Third Intermediate Period in Egypt (1100-650 BC)",
+            "author": "Kenneth A. Kitchen",
+            "publisher": "Aris and Phillips",
+            "year": 1973
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Assyrian kings called Israel the House of Omri for over a century.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Mesha Stele (c. 840 BC) says Omri humbled Moab many days.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Excavated Samaria yielded carved ivories like those behind Ahab's 'ivory palace'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; the Samaria ivories are often dated 9th-8th century, so 'of the kind' is the right hedge.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary (entry 'Samaria')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some historians think Omri's kingdom was the first true state, larger and richer than Judah.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed ('some modern historians') but no claim or source.",
+          "suggestedSource": {
+            "title": "The Forgotten Kingdom: The Archaeology and History of Northern Israel",
+            "author": "Israel Finkelstein",
+            "publisher": "Society of Biblical Literature",
+            "year": 2013
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-bubastite-portal",
+        "wikipedia-mesha-stele",
+        "wikipedia-omri",
+        "wikipedia-shishak",
+        "wikipedia-shoshenq-i"
+      ]
+    },
+    {
+      "id": "naboths-vineyard",
+      "title": "Naboth's vineyard",
+      "fingerprint": "8b79912663db",
+      "summary": "Accurate to 1 Kgs 21; rabbinic note cited via Wikipedia with 'as Wikipedia reports' in reader text; seal note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Matthew Henry notes some saw Naboth's field as a pledge of his share in God's promise.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rabbinic tradition: Naboth's soul became the lying spirit that lured Ahab to death.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate (Talmud Sanhedrin 89a, Shabbat 149b) but cited only via Wikipedia, and the reader-facing text says 'as Wikipedia reports it'; cite the Talmud and drop the phrase.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Sanhedrin 89a (William Davidson Edition)",
+            "author": "Babylonian Talmud",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": "talmud-sanhedrin-89a"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Scholars like Janet Howe Gaines see hostility to a foreign queen in Jezebel's portrait; others note Phoenician royal women's power.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled debated, but only Wikipedia is cited for a named scholar's view.",
+          "suggestedSource": {
+            "title": "Music in the Old Bones: Jezebel through the Ages",
+            "author": "Janet Howe Gaines",
+            "publisher": "Southern Illinois University Press",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "wikipedia-jezebel"
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "A seal inscribed YZBL, known since the 1960s, is linked by some to Jezebel; disputed.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; also the seal was acquired and published (1964) without known findspot, so 'found' is loose - say 'a seal that came to light in the 1960s'.",
+          "suggestedSource": {
+            "existing": "wikipedia-jezebel"
+          },
+          "suggestedSourceExistingId": "wikipedia-jezebel"
+        }
+      ],
+      "sourcesCited": [
+        "matthew-henry-1-kings-21",
+        "wikipedia-jezebel",
+        "wikipedia-naboth"
+      ]
+    },
+    {
+      "id": "ahabs-last-battle",
+      "title": "Ahab's last battle",
+      "fingerprint": "13518b026ddc",
+      "summary": "Accurate to 1 Kgs 20, 22; inscriptions summarised well; debates rest on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Kurkh Monolith: at Qarqar (c. 853 BC) Ahab the Israelite fielded 2,000 chariots and 10,000 soldiers among twelve kings.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Na'aman suspects 2,000 is a scribal error for 200; others see real power or allied troops.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled debated but only Wikipedia is cited.",
+          "suggestedSource": {
+            "title": "Two Notes on the Monolith Inscription of Shalmaneser III from Kurkh",
+            "author": "Nadav Na'aman",
+            "publisher": "Tel Aviv 3",
+            "year": 1976
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Tel Dan Stele (c. 840 BC): Hazael boasts of killing a son of Ahab and a king of the House of David; Lemche disputes the reading.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Majority view correctly given; note the kings' names are restored in a broken text, and the cited source is only Wikipedia.",
+          "suggestedSource": {
+            "title": "The Tel Dan Inscription: A New Fragment",
+            "author": "Avraham Biran and Joseph Naveh",
+            "publisher": "Israel Exploration Journal 45",
+            "year": 1995
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-battle-of-qarqar",
+        "wikipedia-kurkh-monoliths",
+        "wikipedia-tel-dan-stele"
+      ]
+    },
+    {
+      "id": "solomons-prayer",
+      "title": "Solomon's prayer",
+      "fingerprint": "d3c8e910ebc8",
+      "summary": "Accurate to 1 Kgs 8-9; exile-dating debate labelled; prayer-direction and Christian readings unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many scholars think the captivity section was shaped in the Babylonian exile (Noth); tradition credits Jeremiah with Kings.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled debated; the critical side rests only on Wikipedia (the Bava Batra source is good).",
+          "suggestedSource": {
+            "title": "The Deuteronomistic History",
+            "author": "Martin Noth",
+            "publisher": "JSOT Press",
+            "year": 1981
+          },
+          "suggestedSourceExistingId": "wikipedia-deuteronomist"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jews have long prayed facing Jerusalem, a practice linked to this chapter.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Talmud Berakhot 30a derives it from 1 Kgs 8) but unsourced.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Berakhot 30a (William Davidson Edition)",
+            "author": "Babylonian Talmud",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Christian readers connect 1 Kgs 8:27 with John 1:14 and the incarnation.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception point, attributed, but unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Christian commentary on 1 Kings 8:27 such as Matthew Henry (already used in this book)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "talmud-bava-batra-14b-15a",
+        "wikipedia-books-of-kings",
+        "wikipedia-deuteronomist"
+      ]
+    },
+    {
+      "id": "the-queen-of-sheba",
+      "title": "The queen of Sheba",
+      "fingerprint": "c196bc57f1fd",
+      "summary": "Accurate to 1 Kgs 10:1-13; traditions sourced except the Quran/Bilqis note.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Sheba was most likely Saba in Yemen, rich from incense; some link it to Ethiopia.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Kebra Nagast (c. 1322) names her Makeda, mother of Menelik I; Ethiopia's royal line claimed descent.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Quran tells of Solomon and the queen; later Islamic writers call her Bilqis.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Surah 27) but no claim covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-queen-of-sheba"
+          },
+          "suggestedSourceExistingId": "wikipedia-queen-of-sheba"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Josephus calls her queen of Egypt and Ethiopia and says she brought the balsam plant.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "josephus-antiquities-8",
+        "wikipedia-queen-of-sheba",
+        "wikipedia-sheba"
+      ]
+    }
+  ]
+}

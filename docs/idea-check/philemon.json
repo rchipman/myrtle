@@ -1,0 +1,352 @@
+{
+  "book": "philemon",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 4,
+    "scriptureFix": 0,
+    "scriptureSmall": 0,
+    "outside": 17,
+    "unsourced": 6,
+    "inaccurate": 0,
+    "labelIssues": 0,
+    "weakSources": 2,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "you-refresh-the-hearts-of-the-saints",
+      "title": "“You have refreshed the hearts of the saints”",
+      "fingerprint": "4cd744c20bac",
+      "summary": "Accurate to Phlm 1-7; Winter point well sourced; house-church history and splanchna note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The first Christians had no church buildings and met in homes.",
+          "claim": 2,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Claim 2 cites only the Bible verses for other house churches; the general historical point has no source.",
+          "suggestedSource": {
+            "title": "Paul's Idea of Community (rev. ed.)",
+            "author": "Robert Banks",
+            "publisher": "Hendrickson",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Sara Winter: Paul writes to a member of a house church, so the church will know the outcome.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "splanchna means the inner parts, seat of deep feeling; older English Bibles say 'bowels'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate word note with no claim or source.",
+          "suggestedSource": {
+            "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (3rd ed.)",
+            "author": "Frederick W. Danker (ed.)",
+            "publisher": "University of Chicago Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": ["williams-onesimus-our-brother-ch1"]
+    },
+    {
+      "id": "i-appeal-on-the-basis-of-love",
+      "title": "“I appeal on the basis of love”",
+      "fingerprint": "31aaebdea7e0",
+      "summary": "Accurate to Phlm 8-14; Onesimus-situation debate well labelled and sourced to scholarly work; name meaning unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The name Onesimus means 'useful'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek name meaning not covered by any claim (claim 1 cites only the verses).",
+          "suggestedSource": {
+            "title": "The Letter to Philemon (Anchor Bible 34C)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom (c. 400) said Onesimus stole and ran away; this was the usual reading for centuries; many scholars now doubt it.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Roman law (Proculus): a slave seeking his master's friend was not a runaway; Lampe (1985) applied this to Onesimus.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "About fifty years later Pliny asked Sabinianus to forgive a freedman; Grotius compared the letters.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-argument-philemon",
+        "pliny-letters-melmoth-gutenberg",
+        "tolmie-amicus-domini-litnet",
+        "wikipedia-epistle-to-philemon",
+        "williams-onesimus-our-brother-ch1"
+      ]
+    },
+    {
+      "id": "no-longer-as-a-slave",
+      "title": "“No longer as a slave”",
+      "fingerprint": "f17a1160f1cf",
+      "summary": "Accurate to Phlm 15-21; what Paul asked is labelled as debated; Wedgwood medallion and divine-passive reading unsourced, Benedict XVI via Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Many readers see a hint of God's hand in the passive 'was separated'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed interpretation with no claim or source.",
+          "suggestedSource": {
+            "title": "The Letter to Philemon (Anchor Bible 34C)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Readers have argued about what Paul asked: freedom, release to Paul, or welcome as a brother.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In 1787 Wedgwood made the 'Am I Not a Man and a Brother?' anti-slave-trade medallion.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but no claim or source.",
+          "suggestedSource": {
+            "title": "Bury the Chains: Prophets and Rebels in the Fight to Free an Empire's Slaves",
+            "author": "Adam Hochschild",
+            "publisher": "Houghton Mifflin",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "After the 1850 Fugitive Slave Act, N. S. Wheaton preached in Hartford that Philemon showed Christians' duty under the law; abolitionists answered with verse 16.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Benedict XVI (Spe Salvi, 2007): early Christians did not overturn slavery but brotherhood 'changed society from within'.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate (Spe Salvi 4), but cited via Wikipedia rather than the encyclical.",
+          "suggestedSource": {
+            "title": "Spe Salvi (Encyclical Letter on Christian Hope)",
+            "author": "Pope Benedict XVI",
+            "publisher": "Holy See",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-argument-philemon",
+        "wheaton-1850-philemon-discourse",
+        "wikipedia-christian-views-on-slavery",
+        "wikipedia-epistle-to-philemon",
+        "wikipedia-fugitive-slave-act-of-1850",
+        "williams-onesimus-our-brother-ch1"
+      ]
+    },
+    {
+      "id": "charge-it-to-me",
+      "title": "“Charge it to my account”",
+      "fingerprint": "ecb2bcf63c58",
+      "summary": "Accurate to Phlm 17-25; Luther and Ignatius points sound; IOU and name-pun notes unsourced; feast date given only in its Eastern form.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Paul's own-hand line resembles signing a note of debt; 'benefit' (onaimen) puns on Onesimus's name.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Legal-form and Greek wordplay points with no claim or source.",
+          "suggestedSource": {
+            "title": "The Letter to Philemon (Anchor Bible 34C)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Colossians names the same companions; most scholars think the two letters went to Colossae together.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Luther's preface: Paul does for Onesimus what Christ does for us; 'we are all his Onesimi, if we believe it'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Ignatius (c. 110) praised Bishop Onesimus of Ephesus; some identify him with Philemon's Onesimus, others doubt it.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled; the identification debate (Fitzmyer named) rests on Wikipedia beside the primary text.",
+          "suggestedSource": {
+            "title": "The Letter to Philemon (Anchor Bible 34C)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Later legends make Onesimus bishop of Beroea or a martyr; churches remember him on 15 February.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Labelled tradition correctly; 15 February is the Eastern date, while the Roman Martyrology lists him on 16 February.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ignatius-to-the-ephesians",
+        "wikipedia-epistle-to-philemon",
+        "wikipedia-epistle-to-the-colossians",
+        "wikipedia-onesimus",
+        "williams-onesimus-our-brother-ch1"
+      ]
+    }
+  ]
+}

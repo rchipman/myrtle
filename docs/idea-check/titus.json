@@ -1,0 +1,477 @@
+{
+  "book": "titus",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 6,
+    "scriptureFix": 0,
+    "scriptureSmall": 2,
+    "outside": 23,
+    "unsourced": 5,
+    "inaccurate": 2,
+    "labelIssues": 2,
+    "weakSources": 3,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "appoint-elders-in-every-town",
+      "title": "Appoint elders in every town",
+      "fingerprint": "64900760bf6b",
+      "summary": "Accurate to Titus 1:1-9; 'one wife' readings well attributed; Eusebius point accurate but its cited Wikipedia page does not mention Eusebius.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom: Paul did not want the whole island entrusted to one man; each elder should have his own charge.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Husband of one wife' read four ways: not polygamous, married once, faithful, or must be married; churches differ.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "By tradition Titus was first bishop of Crete; Eusebius calls him that.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate (Eusebius, Church History 3.4), but the cited Wikipedia 'Saint Titus' page does not mention Eusebius.",
+          "suggestedSource": {
+            "title": "Ecclesiastical History, Book 3 ch. 4 (Loeb Classical Library 153)",
+            "author": "Eusebius, trans. Kirsopp Lake",
+            "publisher": "Harvard University Press",
+            "year": 1926
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Ruins of a 500s church of Saint Titus stand at Gortyn, the old Roman capital of Crete.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "biblehub-commentaries-1-timothy-3-2",
+        "biblehub-commentaries-titus-1-6",
+        "chrysostom-homily-2-titus",
+        "wikipedia-gortyn",
+        "wikipedia-saint-titus"
+      ]
+    },
+    {
+      "id": "cretans-are-always-liars",
+      "title": "“Cretans are always liars”",
+      "fingerprint": "e50591fed32e",
+      "summary": "Accurate to Titus 1:10-16; Epimenides, Chrysostom and Russell points sound; Callimachus repeats only the opening words.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Early Christian writers (Clement of Alexandria, Chrysostom) named the poet as Epimenides, a Cretan seer some six centuries before Paul.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chrysostom admired shaming opponents with 'testimonies ... from their own writers'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Chrysostom explained the line by the Cretans' tomb of Zeus; Callimachus repeats the same line in his Hymn to Zeus.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Callimachus (Hymn 1.8) repeats only 'Cretans are always liars', not the whole line; say 'repeats its opening words'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Bertrand Russell (1908) called the Epimenides paradox the oldest contradiction of its kind.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "chrysostom-homily-3-titus",
+        "wikipedia-epimenides",
+        "wikipedia-epimenides-paradox"
+      ]
+    },
+    {
+      "id": "sound-teaching-for-every-household",
+      "title": "Sound teaching for every household",
+      "fingerprint": "b63558ff6a63",
+      "summary": "Accurate to Titus 2:1-10; but claims[3] names 'James Gombis' (it is T. R. Gombis) and assigns him the apologetic view he argues against.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Slaves made up a large part of many Roman households.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Social-historical background with no claim or source.",
+          "suggestedSource": {
+            "title": "Slavery in the Roman World",
+            "author": "Sandra R. Joshel",
+            "publisher": "Cambridge University Press",
+            "year": 2010
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Duty lists for household members were common in Greek and Roman writing; scholars call NT examples household codes.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "David Balch (and in claims[3] 'James Gombis') read the codes as showing outsiders Christians respected Roman order.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Balch is right, but the cited Wikipedia page names T. R. (Timothy) Gombis, who only reports that apologetic view and argues the Ephesians code subverts social structures; drop Gombis from position[2].",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians today read Titus 2 as a lasting pattern, as fitted to its time, or as a guard against scandal (Talbert: 'not a model for modern marriage').",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but backed only by Wikipedia articles.",
+          "suggestedSource": {
+            "title": "Ephesians and Colossians (Paideia Commentaries on the New Testament)",
+            "author": "Charles H. Talbert",
+            "publisher": "Baker Academic",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "In the 1800s American defenders of slavery quoted these verses; abolitionists answered from the Bible's wider message; today Christians reject slavery.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-christian-egalitarianism",
+        "wikipedia-christian-views-on-slavery",
+        "wikipedia-complementarianism",
+        "wikipedia-household-code"
+      ]
+    },
+    {
+      "id": "the-grace-of-god-has-appeared",
+      "title": "The grace of God has appeared",
+      "fingerprint": "aa3b13ea98fc",
+      "summary": "Mostly accurate, but calls Titus 'young' though only Timothy's youth is mentioned; Granville Sharp debate labelled with partisan sources.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "backing his young co-worker",
+          "issue": "Titus 2:15 says only 'Let no one despise you'; unlike 1 Tim 4:12 it says nothing about youth, and the NT never gives Titus's age (he was already with Paul in Gal 2:1-3).",
+          "suggestedFix": "Paul ends the chapter by backing his co-worker ... The authority does not come from Titus himself, but from the message of grace."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Granville Sharp, anti-slavery campaigner, set out a Greek rule in 1798 making Jesus both God and Savior in 2:13; others say it is not decisive.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Properly labelled, but the grammar debate rests on Wikipedia, a Catholic Answers article and a Watchtower article rather than a scholarly treatment.",
+          "suggestedSource": {
+            "title": "Jesus as God: The New Testament Use of Theos in Reference to Jesus",
+            "author": "Murray J. Harris",
+            "publisher": "Baker",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many churches read Titus 2:11 on Christmas Eve; 'grace appeared' read as Christ's birth, 'glorious appearance' as his return.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Titus 2:11-14 is a Christmas Eve/Midnight reading) but no claim or source.",
+          "suggestedSource": {
+            "title": "The Revised Common Lectionary",
+            "author": "Consultation on Common Texts",
+            "publisher": "Abingdon Press",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "john-wikipedia-lectionary"
+        }
+      ],
+      "sourcesCited": [
+        "horn-grammar-christs-divinity",
+        "watchtower-1981-titus-2-13",
+        "wikipedia-granville-sharp"
+      ]
+    },
+    {
+      "id": "the-washing-of-new-birth",
+      "title": "The washing of new birth",
+      "fingerprint": "4f2f5f2ab346",
+      "summary": "Accurate to Titus 3:1-8 apart from 'respect' for 'submit'; baptism views labelled and well sourced; Trinity remark unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "to respect those in authority",
+          "issue": "Titus 3:1 says 'submit to rulers and authorities, to be obedient'; 'respect' softens the verse.",
+          "suggestedFix": "to submit to rulers and authorities and be obedient"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many Christian readers point to passages like Titus 3:4-6 when speaking of God as Trinity.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reception remark, but no claim or source.",
+          "suggestedSource": {
+            "title": "Pastoral Epistles (Word Biblical Commentary 46)",
+            "author": "William D. Mounce",
+            "publisher": "Thomas Nelson",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-pastoral-epistles"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "palingenesia appears in the NT only here and Matthew 19:28.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Luther's Small Catechism quotes Titus 3:5 to explain baptism.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Catholic, Orthodox, Lutheran: baptism is the washing; Reformed: sign and seal; many Baptists: the Spirit's inner work.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "biblehub-commentaries-titus-3-5",
+        "small-catechism-baptism",
+        "wikipedia-baptismal-regeneration",
+        "wikipedia-regeneration-theology"
+      ]
+    },
+    {
+      "id": "devote-yourselves-to-good-works",
+      "title": "Devote yourselves to good works",
+      "fingerprint": "5840f1e0050f",
+      "summary": "Accurate to Titus 3:8-15; but the skull of Titus went to Venice in the Ottoman period (1669), not the Middle Ages; winter-sailing and Seventy tradition unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Nicopolis ('City of Victory') on Greece's west coast, founded by Octavian after Actium (31 BC); Epictetus later taught there.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ships rarely crossed the open Mediterranean in winter, so travelers wintered in one place.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background on ancient sailing with no claim or source.",
+          "suggestedSource": {
+            "title": "Ships and Seamanship in the Ancient World",
+            "author": "Lionel Casson",
+            "publisher": "Princeton University Press",
+            "year": 1971
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Later tradition counts Zenas and Artemas among the Seventy and makes them bishops.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Labelled tradition but no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check an Orthodox synaxarion or a Bible dictionary entry on Zenas and Artemas"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Titus died at Gortyn; his skull was carried to Venice in the Middle Ages and returned to Heraklion in 1966.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "The cited Saint Titus page says the skull was removed to Venice during the Ottoman period (the Venetians took it when Candia fell in 1669), not in the Middle Ages.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-nicopolis", "wikipedia-saint-titus"]
+    }
+  ]
+}

@@ -1,0 +1,1251 @@
+{
+  "book": "genesis",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 17,
+    "scriptureFix": 0,
+    "scriptureSmall": 5,
+    "outside": 57,
+    "unsourced": 21,
+    "inaccurate": 1,
+    "labelIssues": 1,
+    "weakSources": 17,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "birthright-and-blessing",
+      "title": "Two sons, a birthright and a stolen blessing",
+      "fingerprint": "5de6d9097bd1",
+      "summary": "Accurate to Gen 25, 27, 36 and 48; one too-narrow ref for the Edomites; two unsourced literary observations.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "traces the Edomites to him",
+          "issue": "Gen 36:1 only says 'Esau (that is, Edom)'; the verses that make Esau father of the Edomites are Gen 36:9 and 36:43.",
+          "suggestedFix": "Change refs to ['Gen 25:30', 'Gen 36:1', 'Gen 36:9', 'Gen 36:43']."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Isaac has a smaller role than Abraham or Jacob and serves mainly as a link between them.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Literary observation from commentators, with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Genesis commentary (e.g. Wenham, Genesis 16-50, WBC) on the Isaac cycle"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Genesis repeatedly favours the younger son, which readers take to show the promise rests on God's choice, not custom.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading; claims[4] only covers the Ephraim scene, not the pattern or its meaning.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Genesis commentary or Bible dictionary entry on 'firstborn' / primogeniture"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "coat-and-the-pit",
+      "title": "The favorite son and the pit",
+      "fingerprint": "858ecd4eb85f",
+      "summary": "Accurate to Gen 37; the composition debate rests only on Wikipedia, and position[0] mixes a pre-exilic date into 'in or after the exile'.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 4
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Joseph story is told in a different style, as one long carefully shaped tale (a novella).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only a general encyclopedia supports this literary judgment.",
+          "suggestedSource": {
+            "title": "A Study of the Biblical Story of Joseph (Genesis 37-50)",
+            "author": "Donald B. Redford",
+            "publisher": "Brill (Supplements to Vetus Testamentum 20)",
+            "year": 1970
+          },
+          "suggestedSourceExistingId": "wikipedia-joseph-genesis"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "When the Joseph story was written is debated; some see it as a story for Jews living outside the land.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly labelled debated, but a contested scholarly point rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "A Study of the Biblical Story of Joseph (Genesis 37-50)",
+            "author": "Donald B. Redford",
+            "publisher": "Brill (Supplements to Vetus Testamentum 20)",
+            "year": 1970
+          },
+          "suggestedSourceExistingId": "wikipedia-joseph-genesis"
+        },
+        {
+          "where": "claims[3].position[0]",
+          "statement": "A diaspora novella 'written in or after the exile', with proposals from the seventh century BC to the Persian period.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Self-contradictory: a seventh-century date is before the exile (Redford dates it 7th-5th c.); the diaspora-novella view is specifically Persian-period. Reword as 'proposals range from the seventh century BC (Redford) to the Persian period, when some read it as a diaspora novella'.",
+          "suggestedSource": {
+            "title": "A Study of the Biblical Story of Joseph (Genesis 37-50)",
+            "author": "Donald B. Redford",
+            "publisher": "Brill (Supplements to Vetus Testamentum 20)",
+            "year": 1970
+          },
+          "suggestedSourceExistingId": "wikipedia-joseph-genesis"
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Some scholars argue the core goes back to a second-millennium BC setting.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Minority position sourced only to Wikipedia; name a scholar who holds it.",
+          "suggestedSource": {
+            "title": "On the Reliability of the Old Testament",
+            "author": "K. A. Kitchen",
+            "publisher": "Eerdmans",
+            "year": 2003
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-joseph-genesis"]
+    },
+    {
+      "id": "good-world",
+      "title": "A good world, and people made in God's image",
+      "fingerprint": "5f5a5891858c",
+      "summary": "Accurate to Gen 1-2 and fairly balanced; Walton is cited via a review rather than his own book, and two comparative remarks are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 8,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Unlike in other ancient myths, humans are not made as servants of the gods.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Implicit contrast with Mesopotamian texts (e.g. Atrahasis) that no claim covers.",
+          "suggestedSource": {
+            "title": "Atra-hasis: The Babylonian Story of the Flood",
+            "author": "W. G. Lambert and A. R. Millard",
+            "publisher": "Clarendon Press",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The six days are read as ordinary days, long ages, or a literary framework (Answers in Genesis, Reasons to Believe, Poythress).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "John Walton reads Genesis 1 as God ordering the cosmos as his temple.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Cited only through Leithart's First Things review, not Walton's own work.",
+          "suggestedSource": {
+            "title": "The Lost World of Genesis One",
+            "author": "John H. Walton",
+            "publisher": "IVP Academic",
+            "year": 2009
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Catholic Catechism calls the six days a symbolic presentation.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi says Gen 1:1 does not intend to teach the order of creation.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Hebrew name Bereshit ('In the beginning'); English Genesis from Greek for 'origin'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers see Genesis 2 as a second account giving another angle on one story.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; also the common scholarly view that the two accounts come from different sources is not mentioned.",
+          "suggestedSource": {
+            "existing": "wikipedia-genesis-creation-narrative"
+          },
+          "suggestedSourceExistingId": "wikipedia-genesis-creation-narrative"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Babylonian texts like Enuma Elish also start with order from chaos but involve many gods and a divine battle.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "aig-six-literal-days",
+        "ccc-creation-days",
+        "gospel-coalition-genesis-1-2",
+        "leithart-walton-genesis-1",
+        "rashi-genesis-1-1",
+        "rtb-days-of-creation",
+        "wikipedia-book-of-genesis",
+        "wikipedia-genesis-creation-narrative"
+      ]
+    },
+    {
+      "id": "leave-your-country",
+      "title": "Leave your country: the call of Abram",
+      "fingerprint": "f2fe2ecd4ac7",
+      "summary": "Accurate to Gen 11:27-12:9, Rom 4 and Gal 3; the historicity debate is fairly labelled but rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Abraham is honoured in Judaism (Avraham Avinu), Christianity and Islam (prophet, Friend of God).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Whether Abraham was historical and when the patriarchs lived is debated: second millennium vs later literary creation.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point sourced only to Wikipedia; cite the named scholars' own works.",
+          "suggestedSource": {
+            "title": "The Historicity of the Patriarchal Narratives",
+            "author": "Thomas L. Thompson",
+            "publisher": "Walter de Gruyter",
+            "year": 1974
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4].position[0]",
+          "statement": "Bright and Kitchen place the patriarchs in the early second millennium BC as real people.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Attributed to named scholars but sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "On the Reliability of the Old Testament",
+            "author": "K. A. Kitchen",
+            "publisher": "Eerdmans",
+            "year": 2003
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-abraham", "wikipedia-patriarchal-age"]
+    },
+    {
+      "id": "counted-as-righteous",
+      "title": "Stars, trust and a covenant",
+      "fingerprint": "cd789f719c8b",
+      "summary": "Accurate to Gen 15 and 17; Paul's 'before circumcision' point is blurred into 'before the law'; Hebrew root and ritual remarks unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "counted righteous by trust, before the law of Moses",
+          "issue": "Paul's argument from Gen 15:6 in Rom 4:9-12 is that Abraham was counted righteous before he was circumcised; the 'before the law' point is Gal 3:17 (and Rom 4:13).",
+          "suggestedFix": "'...to say that Abraham was counted righteous by trust, before he was circumcised and long before the law of Moses (Rom 4:10; Gal 3:17).'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The cut-animal ceremony is a very old kind of covenant ritual.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Claim about ancient practice with no claim or source; deeper[2] links it to Jer 34.",
+          "suggestedSource": {
+            "title": "Genesis 1-15 (Word Biblical Commentary 1)",
+            "author": "Gordon J. Wenham",
+            "publisher": "Word Books",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Lutheran/Reformed stress faith alone; Catholic and Orthodox link faith and works more closely.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Hebrew verb for 'believed' shares a root with emunah, trust or faithfulness.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew word claim not covered by any claim or source.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "F. Brown, S. R. Driver and C. A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi: God counted Abram's trust as merit; Ramban: Abram counted the promise as God's righteousness.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some readers take the torch and firepot passing alone as God alone binding himself.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no claim or source.",
+          "suggestedSource": {
+            "title": "Genesis 1-15 (Word Biblical Commentary 1)",
+            "author": "Gordon J. Wenham",
+            "publisher": "Word Books",
+            "year": 1987
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "augsburg-confession-4",
+        "ccc-justification",
+        "ccc-merit",
+        "ramban-genesis-15-6",
+        "rashi-genesis-15-6",
+        "wikipedia-justification-theology"
+      ]
+    },
+    {
+      "id": "garden-and-the-choice",
+      "title": "The garden, the choice and the exit",
+      "fingerprint": "344e22739f23",
+      "summary": "Accurate to Gen 2-3; tradition positions fairly stated, but Orthodox and Protestant positions rest on wikis only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Many Christians read the story as raising the question the rest of the Bible answers: how people return to God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no claim covering it.",
+          "suggestedSource": {
+            "existing": "vatican-catechism-fall"
+          },
+          "suggestedSourceExistingId": "vatican-catechism-fall"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Jewish tradition reads the story less as a single fall, more as a lesson in choice and responsibility.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Catechism: figurative language, a real primeval event, inherited wounded nature not personal guilt.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Orthodox ancestral sin: inherited death and damaged nature, not Adam's guilt.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "OrthodoxWiki is a community wiki; a standard Orthodox account would be stronger.",
+          "suggestedSource": {
+            "title": "The Orthodox Church",
+            "author": "Timothy Ware (Kallistos Ware)",
+            "publisher": "Penguin",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Lutheran and Reformed teach stronger inherited sinfulness, Reformed including inherited guilt.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia; a confessional text would be better.",
+          "suggestedSource": {
+            "title": "Westminster Confession of Faith, chapter VI (Of the Fall of Man, of Sin, and of the Punishment thereof)",
+            "author": "Westminster Assembly",
+            "publisher": "Westminster Assembly",
+            "year": 1646
+          },
+          "suggestedSourceExistingId": "wikipedia-man-of-sin"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Judaism has no original sin; it speaks of an evil inclination to be channelled.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "mjl-jewish-view-of-sin",
+        "orthodoxwiki-original-sin",
+        "vatican-catechism-fall",
+        "wikipedia-original-sin"
+      ]
+    },
+    {
+      "id": "jacobs-ladder",
+      "title": "A dream at Bethel",
+      "fingerprint": "e453388eba88",
+      "summary": "Accurate to Gen 28:10-22 and John 1:51; only the meaning of 'Bethel' and one reader remark lack a source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The name Bethel means 'house of God'.",
+          "claim": 1,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew name meaning; claims[1] gives the naming but no source (the text implies it in 28:17).",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Bethel')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-bethel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Readers have long noted that the trickster Jacob here begins to depend on God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Genesis commentary on 28:20-22"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "prison-to-palace",
+      "title": "From prison to palace: God was with Joseph",
+      "fingerprint": "57adddd139c4",
+      "summary": "Accurate to Gen 39-41; the one outside remark (dating, unnamed Pharaoh) is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Scholars date the Joseph story in different ways (the Pharaoh is unnamed).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly dating remark with no claim; coat-and-the-pit covers it.",
+          "suggestedSource": {
+            "existing": "wikipedia-joseph-genesis"
+          },
+          "suggestedSourceExistingId": "wikipedia-joseph-genesis"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "first-promise",
+      "title": "The first promise",
+      "fingerprint": "ee6f2f76dcb1",
+      "summary": "Accurate to Gen 3:14-24; Paul's 'echo' is stated as fact, and the claim that early Christians followed an older Targum reading is presented as settled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "but Paul echoes it",
+          "issue": "Rom 16:20 is widely heard as an allusion to Gen 3:15, but reading Gal 4:4 'born of a woman' as an echo of it is an interpretation; neither verse cites Genesis.",
+          "suggestedFix": "'...but many readers hear echoes of it in Paul: God sent his Son, \"born of a woman\" (Gal 4:4), and \"the God of peace will soon crush Satan under your feet\" (Rom 16:20).'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Christians have long called Gen 3:15 the first gospel (protevangelium), from Greek 'first gospel'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Reading the verse about Jesus goes back at least to Irenaeus in the second century.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Fine as stated, but a primary or patristic reference would be better than Wikipedia (Against Heresies 3.23.7, 5.21.1).",
+          "suggestedSource": {
+            "title": "Ancient Christian Commentary on Scripture, Old Testament I: Genesis 1-11",
+            "author": "Andrew Louth (ed.)",
+            "publisher": "InterVarsity Press",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Early Christians kept up an older Jewish (Targum) messianic reading of the verse.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Stated as fact, but the extant Targums (Neofiti, Pseudo-Jonathan) are hard to date and may be later than or contemporary with early Christian readings, so 'older' and 'following them' are disputed.",
+          "suggestedSource": {
+            "title": "Genesis 1-11: A Commentary",
+            "author": "Claus Westermann",
+            "publisher": "Augsburg",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Aramaic Targums read it messianically: resisting the serpent by keeping the law, final victory in the Messiah's days.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Content is accurate; cite the Targum text itself rather than Wikipedia.",
+          "suggestedSource": {
+            "title": "Targum Jonathan on Genesis 3:15",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-targum"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Other Jewish interpreters take 'seed' as all humankind, with no single figure.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-seed-of-the-woman"]
+    },
+    {
+      "id": "judah-steps-forward",
+      "title": "Brothers tested: Judah steps forward",
+      "fingerprint": "78207218f95f",
+      "summary": "Accurate to Gen 42-45, 49 and Matt 1; two reception-history remarks are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers find it fitting that the royal and messianic line runs through the brother who offered himself.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading; claims[3] covers only the biblical facts.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Genesis commentary on Gen 44:18-34 (e.g. Wenham, WBC; Sarna, JPS Torah Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish and Christian readers have seen the scene as a picture of repentance and forgiveness.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history claim with no source.",
+          "suggestedSource": {
+            "title": "The JPS Torah Commentary: Genesis",
+            "author": "Nahum M. Sarna",
+            "publisher": "Jewish Publication Society",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "laban-leah-rachel",
+      "title": "The deceiver deceived: Laban, Leah and Rachel",
+      "fingerprint": "ebb1309a4c9b",
+      "summary": "Accurate to Gen 29-30 and 35; small imprecision about whom the Ruth 4:11 blessing addresses. No outside claims.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "when the elders bless Ruth",
+          "issue": "In Ruth 4:11 the elders and people speak to Boaz, praying that 'the woman entering your home' be like Rachel and Leah; they bless Boaz's marriage, not Ruth directly. claims[4] has the same wording.",
+          "suggestedFix": "'...when the elders bless Boaz's marriage to Ruth, they pray that she will be like Rachel and Leah...' and adjust claims[4] to match."
+        }
+      ],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "laughter-in-the-tent",
+      "title": "A promised son, and a laugh in the tent",
+      "fingerprint": "4326fd54b1fa",
+      "summary": "Accurate to Gen 16, 18, 21, 23 and 25; Hagar's naming of God is placed as if in the ch 21 wilderness scene; Isaac's name meaning unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "In the wilderness Hagar gives God a name",
+          "issue": "Following body[2] (the ch 21 expulsion), this reads as if it happened then; Hagar names 'the God who sees me' in Gen 16:7-13, when she first fled while pregnant.",
+          "suggestedFix": "'Earlier, when Hagar first fled into the wilderness while pregnant, she gives God a name (Gen 16:13)...'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Isaac's name sounds like the Hebrew word for laughter.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew name meaning with no claim or source.",
+          "suggestedSource": {
+            "title": "The JPS Torah Commentary: Genesis",
+            "author": "Nahum M. Sarna",
+            "publisher": "Jewish Publication Society",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many readers note that the promise depends on God more than on human planning.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Genesis commentary on Gen 16 and 21"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "binding-of-isaac",
+      "title": "The test on Mount Moriah",
+      "fingerprint": "8e35491899ec",
+      "summary": "Accurate to Gen 22 and Heb 11; tradition claims sourced; the style remark, the Sodom contrast and the vague Qur'an wording need attention.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The story is told in a plain, spare style.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Famous literary judgment with no source.",
+          "suggestedSource": {
+            "title": "Mimesis: The Representation of Reality in Western Literature (ch. 1, 'Odysseus' Scar')",
+            "author": "Erich Auerbach",
+            "publisher": "Princeton University Press",
+            "year": 1953
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jews call it the Akedah; read on the second day of Rosh Hashanah; the shofar recalls the ram.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish readers often note Abraham argued over Sodom but is silent here.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception claim with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Jewish commentary on Gen 22 (e.g. Sarna, JPS Torah Commentary: Genesis)"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Early Christian writers saw Isaac as a picture (type) of Christ.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In the Qur'an no binding takes place in the same way; most Muslims identify the son as Ishmael.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "'No binding takes place in the same way' is vague: in Qur'an 37:102-107 the son is unnamed and is laid down before being ransomed; say that instead.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["mjl-binding-of-isaac", "wikipedia-binding-of-isaac"]
+    },
+    {
+      "id": "flood-and-covenant",
+      "title": "Noah, the flood and a promise to all creation",
+      "fingerprint": "031cee5673c6",
+      "summary": "Accurate to Gen 6-9 and 1 Pet 3; the reading positions are fairly labelled but rest only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The flood is read as global, regional, or as a literary-theological story.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested point sourced only to two Wikipedia articles.",
+          "suggestedSource": {
+            "title": "The Lost World of the Flood",
+            "author": "Tremper Longman III and John H. Walton",
+            "publisher": "IVP Academic",
+            "year": 2018
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[2].position[1]",
+          "statement": "A real local flood, e.g. in the Black Sea or Persian Gulf region, lies behind the account.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Specific hypotheses sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Noah's Flood: The New Scientific Discoveries About the Event That Changed History",
+            "author": "William Ryan and Walter Pitman",
+            "publisher": "Simon & Schuster",
+            "year": 1998
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Older Mesopotamian flood stories (Gilgamesh, Atrahasis, Ziusudra) survive and are compared with Genesis.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-genesis-flood-narrative",
+        "wikipedia-noahs-ark"
+      ]
+    },
+    {
+      "id": "meant-for-good",
+      "title": "What you meant for evil: Genesis ends in Egypt",
+      "fingerprint": "54f0bc4ec4a9",
+      "summary": "Accurate to Gen 46, 50, Exod 13 and Josh 24; the tradition claims rest only on Wikipedia and simplify Jewish views.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers see in Joseph's words a picture of providence working through bad human choices.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed theological reading with no source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Genesis commentary on Gen 50:20 or a theological dictionary entry on providence"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jewish tradition treats the sale of Joseph as part of God's plan; Christians read Joseph as a type of Christ.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia, and the Jewish side is simplified: midrash also holds the brothers guilty for the sale.",
+          "suggestedSource": {
+            "title": "The Legends of the Jews",
+            "author": "Louis Ginzberg",
+            "publisher": "Jewish Publication Society",
+            "year": 1909
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-joseph-genesis"]
+    },
+    {
+      "id": "wrestling-at-the-jabbok",
+      "title": "Wrestling in the dark: Jacob becomes Israel",
+      "fingerprint": "1db5bae0e65b",
+      "summary": "Accurate to Gen 32-33, 35 and Hos 12; the Peniel name meaning and the reader views are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Peniel means 'face of God'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew name meaning (implied by 32:30) with no claim or source.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Penuel')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers see a physical struggle, a night of prayer, or a turning point in Jacob's character.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Range of readings with no claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Genesis commentary on 32:22-32 (e.g. Sarna, JPS Torah Commentary)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "babel",
+      "title": "Babel: a city, a tower and many languages",
+      "fingerprint": "23b6811d7d2a",
+      "summary": "Accurate to Gen 10-11; the Etemenanki and Josephus/Augustine claims rest only on Wikipedia, and 'different sins' mismatches Augustine's point.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Chapter 11 circles back to explain the scattering listed in chapter 10.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Literary-structure claim with no source; mild.",
+          "suggestedSource": {
+            "existing": "wikipedia-tower-of-babel"
+          },
+          "suggestedSourceExistingId": "wikipedia-tower-of-babel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Babel is the Hebrew form of Babylon; the text puns on a verb for 'confuse'; Akkadian Bab-ilim can mean 'gate of God'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many scholars think the story was shaped with Babylon's ziggurat Etemenanki in mind.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Scholarly proposal sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Babel, Tower of')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Josephus blamed the tyrant Nimrod; Augustine read the story as the origin of many languages.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "'Traditions name different sins' does not fit Augustine's point as given (origin of languages); Augustine names pride (City of God 16.4). Cite the primary texts.",
+          "suggestedSource": {
+            "title": "Antiquities of the Jews, Book 1, ch. 4 (trans. William Whiston)",
+            "author": "Flavius Josephus",
+            "publisher": "",
+            "year": 1737
+          },
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-antiquities-of-the-jews"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians link Babel with Pentecost; Gregory of Nazianzus contrasts the two.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "gregory-nazianzen-oration-41",
+        "wikipedia-tower-of-babel"
+      ]
+    }
+  ]
+}

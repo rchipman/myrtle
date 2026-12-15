@@ -1,0 +1,1488 @@
+{
+  "book": "romans",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 4,
+    "outside": 81,
+    "unsourced": 22,
+    "inaccurate": 0,
+    "labelIssues": 1,
+    "weakSources": 9,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "living-sacrifice",
+      "title": "A living sacrifice and a renewed mind",
+      "fingerprint": "14a0d03a834f",
+      "summary": "Accurate to Romans 12 and Prov 25; tradition statements are attributed and well sourced (Breck column checked).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Romans moves from teaching (chs 1-11) to practical 'therefore' instruction (chs 12-16).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced structural claim about the letter, though mainstream.",
+          "suggestedSource": {
+            "title": "The Epistle to the Romans (NICNT)",
+            "author": "Douglas J. Moo",
+            "publisher": "Eerdmans",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-romans"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Joint Declaration: Lutherans and Catholics confess that faith is active in love.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Catholic teaching speaks of merit that comes from God's grace.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Fr John Breck (OCA): good works are a response to salvation, not a means to it.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["breck-gods-righteousness", "ccc-merit", "jddj-1999"]
+    },
+    {
+      "id": "not-ashamed",
+      "title": "Not ashamed of the gospel",
+      "fingerprint": "ac14c74a3270",
+      "summary": "Accurate; one small overstatement that the whole letter is about Jew-Gentile belonging; a few word/background notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 8,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "the whole letter is about how they belong together",
+          "issue": "Jew-Gentile unity is a major theme (Rom 1:16; 3:29-30; 15:7-12), but calling it what 'the whole letter is about' is one reading; many readers take justification by faith as the main theme.",
+          "suggestedFix": "Write: 'and how they belong together is a theme the letter returns to again and again.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "'Gospel' (Greek euangelion) means 'good news'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning stated without a source; accurate.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "In Paul's day 'Greek' often meant any non-Jew.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced background claim; accurate.",
+          "suggestedSource": {
+            "title": "Romans: A New Translation with Introduction and Commentary (Anchor Yale Bible 33)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The church in Rome included both Jewish and Gentile believers.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though partly inferable from Rom 11:13 and 16:7,11; mainstream.",
+          "suggestedSource": {
+            "title": "Romans: A New Translation with Introduction and Commentary (Anchor Yale Bible 33)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Lutheran confessions take 'righteousness of God' as the right standing God gives to those who trust Christ.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Catholic teaching adds that God's gift makes people inwardly just.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "N. T. Wright reads it mainly as God's covenant faithfulness.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[2]",
+          "statement": "Fr John Breck: the Greek Fathers read God's righteousness as an expression of love and mercy.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Romans is unusual since Paul did not found the Roman church; the letter works partly as an introduction to his message.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly view on the letter's purpose, unsourced; mainstream when hedged with 'partly'.",
+          "suggestedSource": {
+            "title": "The Romans Debate (revised and expanded edition)",
+            "author": "Karl P. Donfried (ed.)",
+            "publisher": "Hendrickson",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "augsburg-confession-4",
+        "breck-gods-righteousness",
+        "ccc-justification",
+        "wright-new-perspectives"
+      ]
+    },
+    {
+      "id": "paul-grieves",
+      "title": "Paul's grief for his own people",
+      "fingerprint": "6f1f9283f3d0",
+      "summary": "Accurate to Rom 9:1-5; church statements correctly described and sourced; one reception-history line unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Romans 9-11 has sometimes been used to justify contempt for Jews.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history claim with no covering claim or source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reference work on the history of Christian anti-Judaism and the reception of Romans 9-11"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Nostra aetate (1965) quotes Rom 9:4-5 and says Jews should not be presented as rejected or accursed by God.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "ELCA 1994 declaration repudiated Luther's anti-Jewish writings, 'with love and respect for the Jewish people'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Dabru Emet (2000) was signed by more than 200 Jewish scholars and rabbis.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["dabru-emet", "elca-1994-declaration", "nostra-aetate"]
+    },
+    {
+      "id": "peace-with-god",
+      "title": "Peace with God, and hope in hard times",
+      "fingerprint": "87afb04699bc",
+      "summary": "Accurate to Rom 5; tradition statements sourced (Breck column does mention theosis via baptism); hope definition unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "In the Bible hope means confident expectation based on a promise, not wishful thinking.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word-study generalisation with no source.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Catholic teaching speaks of grace that grows and merit that comes from God's grace.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Orthodox writers speak of a path toward union with God, called theosis.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Luther's Small Catechism: the old Adam is drowned daily through contrition and repentance.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "breck-gods-righteousness",
+        "ccc-merit",
+        "small-catechism-baptism"
+      ]
+    },
+    {
+      "id": "adam-and-christ",
+      "title": "One man and one man: Adam and Christ",
+      "fingerprint": "606a8f762f7a",
+      "summary": "Accurate; confessional positions correctly stated and sourced; the Latin 'in whom' note and the Genesis remark are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Catechism: original sin is 'contracted' not 'committed'; nature wounded; baptism erases it, effects remain.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Augsburg Confession: inborn 'vice of origin' is truly sin; Westminster: Adam's guilt imputed with corrupted nature.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Orthodox prefer 'ancestral sin': all bear the consequences, chiefly death, but only Adam and Eve the guilt.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "An old Latin rendering of 5:12 ('in whom all sinned') shaped Western thought; the Greek is read 'because all sinned'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate (Vulgate 'in quo', Greek eph' ho) but no claim or source covers it.",
+          "suggestedSource": {
+            "title": "Romans: A New Translation with Introduction and Commentary (Anchor Yale Bible 33)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Christians read Genesis 1-11 in different ways.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "General statement with no source.",
+          "suggestedSource": {
+            "title": "Four Views on the Historical Adam",
+            "author": "Matthew Barrett and Ardel B. Caneday (eds.)",
+            "publisher": "Zondervan",
+            "year": 2013
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": [
+        "augsburg-confession-2",
+        "ccc-original-sin",
+        "oca-original-sin",
+        "pemptousia-ancestral-sin",
+        "wcf-ch-6"
+      ]
+    },
+    {
+      "id": "love-and-authorities",
+      "title": "Authorities, love and the coming day",
+      "fingerprint": "9f5249203a49",
+      "summary": "Accurate to Rom 13 and Acts 5; church teaching well sourced; claims[3] wording implies Romans was written in AD 54.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Romans 13:1-7 has been argued over for centuries.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history claim with no source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a major Romans commentary's history of interpretation of 13:1-7"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[0]",
+          "statement": "Romans was written in the mid-50s, when Nero was emperor (from AD 54).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "claims[3] reads as if Romans was written in AD 54; most date it c. 56-58, so reword to 'Nero became emperor in AD 54; Romans is usually dated a few years later', and use a commentary rather than Wikipedia for the date.",
+          "suggestedSource": {
+            "title": "Romans: A New Translation with Introduction and Commentary (Anchor Yale Bible 33)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Catechism quotes Rom 13:1-2 on authority and says citizens must not follow directives contrary to the moral order (Acts 5:29).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Augsburg Confession XVI: obey rulers except when commanded to sin; then obey God rather than men.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augsburg-confession-16",
+        "ccc-authority",
+        "ccc-civil-authority",
+        "wikipedia-epistle-to-the-romans"
+      ]
+    },
+    {
+      "id": "mercy-and-choice",
+      "title": "God's mercy and God's choice",
+      "fingerprint": "6deff7bc5381",
+      "summary": "Accurate to Rom 9; four traditions fairly stated and well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Westminster Confession: some chosen for life without foresight of faith or works; others foreordained to death.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In the Reformed view, foreknowledge means God's loving commitment to particular people.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Wesley: God's knowing does not cause; people are as free in believing as if he did not know; election of foreseen believers.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Catechism: God predestines no one to hell; his plan includes each person's free response to grace.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Chrysostom on Romans 9: election according to foreknowledge; the potter image does not do away with free will.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Chrysostom, a fourth-century bishop honoured in the Orthodox Church, preached homilies on Romans.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ccc-hell",
+        "ccc-predestination",
+        "chrysostom-romans-16",
+        "naselli-election",
+        "wcf-ch-3",
+        "wesley-sermon-predestination"
+      ]
+    },
+    {
+      "id": "no-excuse",
+      "title": "Everyone is accountable",
+      "fingerprint": "3af58b7605dc",
+      "summary": "Accurate to Rom 1-3; interpretive notes are clearly attributed but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Christians read the 'repay according to deeds' verses of 2:6-16 in different ways.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Labelled as differing readings but no source given.",
+          "suggestedSource": {
+            "title": "The Epistle to the Romans (NICNT)",
+            "author": "Douglas J. Moo",
+            "publisher": "Eerdmans",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-romans"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Readers differ on whether the 'you' of 2:1 is a Jewish reader or any moral judge.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed disagreement, unsourced.",
+          "suggestedSource": {
+            "title": "The Epistle to the Romans (NICNT)",
+            "author": "Douglas J. Moo",
+            "publisher": "Eerdmans",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-romans"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "dead-to-sin",
+      "title": "Dead to sin, alive to God",
+      "fingerprint": "012a2dd248af",
+      "summary": "Accurate to Rom 6; church teachings on baptism correctly stated and sourced (Breck checked).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Many readers connect Paul's burial image with baptism by immersion.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed interpretive note with no source.",
+          "suggestedSource": {
+            "title": "Romans: A New Translation with Introduction and Commentary (Anchor Yale Bible 33)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Catholic Catechism: justification is conferred in baptism.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Luther's Small Catechism cites Romans 6 for the daily drowning of the old Adam.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Fr John Breck: through baptism into Christ's death and resurrection we are saved from death.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Westminster Confession baptizes believers' infants and allows pouring or sprinkling.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Baptist confessions such as 1689 baptize only professing believers and require immersion.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "breck-gods-righteousness",
+        "ccc-justification",
+        "lbc-1689-ch-29",
+        "lifeway-bfm-article-7",
+        "small-catechism-baptism",
+        "wcf-ch-28"
+      ]
+    },
+    {
+      "id": "righteousness-through-faith",
+      "title": "A righteousness that comes through faith",
+      "fingerprint": "dc1f31c015fb",
+      "summary": "Accurate; justification positions fair and sourced; word-picture glosses and the Catechism 'expiation' note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[1]",
+          "text": "The BSB renders Romans 3:25 as",
+          "issue": "A statement about how English translations render the verse is not something Rom 3:25 itself says; the KJV rendering cannot be checked from the BSB ref.",
+          "suggestedFix": "Relabel as consensus (or keep scripture but limit it to the BSB wording) and cite the KJV and the Catechism for the other renderings."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "'Justified' is a law-court word; 'redemption' means buying freedom; 'atoning sacrifice' recalls Israel's sacrifices.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word-meaning glosses with no source; accurate.",
+          "suggestedSource": {
+            "title": "Romans: A New Translation with Introduction and Commentary (Anchor Yale Bible 33)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Protestants usually read justification as declared right; Catholics as made right as well as declared.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Lutheran confessions: freely justified for Christ's sake through faith; Catechism: conferred in baptism, makes inwardly just.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Orthodox writers speak of healing and union; Breck: Greek Fathers saw righteousness as love and mercy, not justice to be satisfied.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[3]",
+          "statement": "N. T. Wright: justification is God's present declaration of covenant-family membership, ahead of the final verdict.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "1999 Joint Declaration: accepted by God by grace alone in faith; 16th-century condemnations do not apply to its teaching.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "KJV has 'propitiation' and the Catechism's quotation of 3:25 has 'expiation'.",
+          "claim": 1,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but the claim cites no source; Catechism 1992 quotes Rom 3:21-26 with 'expiation'.",
+          "suggestedSource": {
+            "existing": "ccc-justification"
+          },
+          "suggestedSourceExistingId": "ccc-justification"
+        }
+      ],
+      "sourcesCited": [
+        "augsburg-confession-4",
+        "breck-gods-righteousness",
+        "ccc-justification",
+        "jddj-1999",
+        "wright-new-perspectives"
+      ]
+    },
+    {
+      "id": "welcome-one-another",
+      "title": "Welcome one another: the strong and the weak",
+      "fingerprint": "c5cfcfe54502",
+      "summary": "Accurate to Rom 14-15; small overstatement about 'the goal of the whole letter'; weak/strong debate and Luther rest only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "the goal of the whole letter",
+          "issue": "Rom 15:7-12 is a climax of the Jew-Gentile theme, but calling it 'the goal of the whole letter' states one reading as fact.",
+          "suggestedFix": "Write: 'with words that gather up a major aim of the letter'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The weak/strong dispute may reflect Jewish-Gentile tension in Rome; others say the groups cannot be identified.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly point supported only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Romans Debate (revised and expanded edition)",
+            "author": "Karl P. Donfried (ed.)",
+            "publisher": "Hendrickson",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Luther took Romans 14 to mean caring for weak consciences and using freedom to help them.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate (Luther's 1522 Preface to Romans) but sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Preface to the Epistle of St. Paul to the Romans (1522), in Luther's Works vol. 35",
+            "author": "Martin Luther",
+            "publisher": "Fortress Press",
+            "year": 1960
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Across traditions, shared faith in Christ comes before disagreements about customs.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Broad generalisation with no source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check an ecumenical or commentary source on Romans 14"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-epistle-to-the-romans", "wikipedia-romans-14"]
+    },
+    {
+      "id": "word-is-near",
+      "title": "The word is near: a message for everyone who calls",
+      "fingerprint": "b3c7a6e682a3",
+      "summary": "Accurate; small imprecision in saying Paul 'quotes Moses' for the word-is-near text; telos debate well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Paul quotes Moses to say that the message is not far away",
+          "issue": "In Rom 10:5 Paul says 'Moses writes' (Lev 18:5), but he puts the Deut 30 words in the mouth of 'the righteousness that is by faith' (10:6-8), setting the two side by side. claims[1] repeats this.",
+          "suggestedFix": "Write: 'Paul takes words from Deuteronomy 30 to say that the message is not far away' and adjust claims[1] the same way."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Readers differ on what Paul means by Israel seeking to establish 'their own' righteousness.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed disagreement with no source.",
+          "suggestedSource": {
+            "existing": "schreiner-romans-10-4"
+          },
+          "suggestedSourceExistingId": "schreiner-romans-10-4"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Telos in 10:4 can mean end, goal or outcome; Schreiner calls end vs goal the most notable difference.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[0]",
+          "statement": "'End' reading: the law is abolished; a dominant view, especially among Lutherans.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[1]",
+          "statement": "'Goal' reading, with Chrysostom in the 300s saying this was the end the law looked to.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["chrysostom-romans-17", "schreiner-romans-10-4"]
+    },
+    {
+      "id": "abraham-believed",
+      "title": "Abraham: faith counted as righteousness",
+      "fingerprint": "11a2fa3aeabb",
+      "summary": "Accurate to Rom 4, Gen 15 and Jas 2; New Perspective debate fairly presented, but several scholarly claims rest only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 3
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "'Credited' is an accounting word.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning with no source.",
+          "suggestedSource": {
+            "title": "The Epistle to the Romans (NICNT)",
+            "author": "Douglas J. Moo",
+            "publisher": "Eerdmans",
+            "year": 1996
+          },
+          "suggestedSourceExistingId": "wikipedia-epistle-to-the-romans"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Christians have always read Paul alongside James.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history generalisation with no source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a commentary on James 2 with history of interpretation"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Joint Declaration: faith is active in love; Christians cannot remain without works.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "'Works of the law': traditional reading (earning favor) vs New Perspective (boundary markers), linked to Sanders, Dunn, Wright.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Critics of the New Perspective include Douglas Moo and Thomas Schreiner.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate, but sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "Perspectives Old and New on Paul: The 'Lutheran' Paul and His Critics",
+            "author": "Stephen Westerholm",
+            "publisher": "Eerdmans",
+            "year": 2004
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many Catholic and Orthodox scholars have welcomed the New Perspective as close to their traditions.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Wikipedia does say this, but it is a broad generalisation with no named scholars; hard to verify.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a survey of Catholic and Orthodox responses to the New Perspective"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Sanders (1977): Judaism was not legalistic; covenant came first; this led scholars to rethink portrayals of Judaism.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Accurate, but sourced only to Wikipedia rather than Sanders' own book.",
+          "suggestedSource": {
+            "title": "Paul and Palestinian Judaism",
+            "author": "E. P. Sanders",
+            "publisher": "Fortress Press",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "augsburg-confession-4",
+        "jddj-1999",
+        "wikipedia-new-perspective-on-paul",
+        "wright-new-perspectives"
+      ]
+    },
+    {
+      "id": "names-in-rome",
+      "title": "Phoebe, Priscilla and Tertius: the names in Romans 16",
+      "fingerprint": "b1f9d5b53a96",
+      "summary": "Accurate to Rom 16 and Acts 18; Suetonius well sourced; Phoebe and Rom 16 destination claims lean on Wikipedia and popular sources.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Cenchrea was a port near Corinth.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Geography beyond the text, unsourced; accurate.",
+          "suggestedSource": {
+            "title": "Anchor Bible Dictionary",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Readers have long thought Phoebe carried the letter to Rome.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Labelled speculative, which fits; sources are Wikipedia and a popular article.",
+          "suggestedSource": {
+            "title": "Romans: A New Translation with Introduction and Commentary (Anchor Yale Bible 33)",
+            "author": "Joseph A. Fitzmyer",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[2]",
+          "statement": "Suetonius reports Claudius expelled Jews from Rome after disturbances at the instigation of 'Chrestus'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Phoebe is called diakonos and prostatis; some read this as wealth and leadership.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Catholic and Orthodox churches (and the Episcopal Church) commemorate Phoebe on September 3.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some scholars think Rom 16 was a separate note to Ephesus; others (Gamble) that the 16-chapter form was for Rome; early copies end differently.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested text-critical point sourced only to Wikipedia.",
+          "suggestedSource": {
+            "title": "The Textual History of the Letter to the Romans",
+            "author": "Harry Gamble Jr.",
+            "publisher": "Eerdmans",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "bas-who-was-phoebe",
+        "suetonius-claudius",
+        "wikipedia-epistle-to-the-romans",
+        "wikipedia-phoebe"
+      ]
+    },
+    {
+      "id": "olive-tree",
+      "title": "The olive tree: has God rejected Israel?",
+      "fingerprint": "85a520d4ca1c",
+      "summary": "Accurate to Rom 11; 'all Israel' readings and Catholic/Jewish statements well sourced; Sonderweg sources partly off-target.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 8,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Yarbrough's two readings of 'all Israel'; Chrysostom places it at the second coming; Catechism 'full inclusion'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[2].position[2]",
+          "statement": "A minority (Gaston, Gager) read a separate path (Sonderweg) for Israel without faith in Christ.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "One cited source is a study of Galatians 3; a work by the view's own proponents would fit better.",
+          "suggestedSource": {
+            "title": "Reinventing Paul",
+            "author": "John G. Gager",
+            "publisher": "Oxford University Press",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Nostra aetate: the Church draws sustenance from the olive tree's root; God does not repent of his gifts.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Catechism quotes Romans 9:4 and 11:29.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "2015 Holy See reflection: covenant irrevocable; 'unfathomable divine mystery'; no institutional mission to Jews; not official teaching.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Dabru Emet: same God, respect differing readings, Christian worship not an option for Jews.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "ELCA in 1994 rejected Christian contempt for Jews.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "Protestant churches speak in more than one voice on Romans 11.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Generalisation with no source.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a survey of Protestant church statements on Christian-Jewish relations"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "ccc-jewish-people",
+        "ccc-kingdom-and-return",
+        "chrysostom-romans-19",
+        "dabru-emet",
+        "elca-1994-declaration",
+        "nanos-paul-why-bother",
+        "nostra-aetate",
+        "smiles-curse-of-the-law",
+        "vanhouwelingen-all-israel",
+        "vatican-gifts-calling-2015",
+        "yarbrough-all-israel"
+      ]
+    },
+    {
+      "id": "spirit-and-love",
+      "title": "From the struggle within to life in the Spirit",
+      "fingerprint": "26eb4449a871",
+      "summary": "Accurate to Rom 7-8; Romans 7 'I' debate fairly attributed and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Augustine (later), Luther and Calvin read Romans 7 as a believer's ongoing struggle.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Origen heard another person's voice; others hear Adam, Israel under the law, or one lacking the Spirit.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Romans 8:28-30 has shaped the discussion of predestination.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception-history claim with no source.",
+          "suggestedSource": {
+            "existing": "naselli-election"
+          },
+          "suggestedSourceExistingId": "naselli-election"
+        }
+      ],
+      "sourcesCited": ["chrysostom-romans-13", "logos-romans-7"]
+    }
+  ]
+}

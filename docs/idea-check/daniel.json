@@ -1,0 +1,842 @@
+{
+  "book": "daniel",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 13,
+    "scriptureFix": 0,
+    "scriptureSmall": 7,
+    "outside": 44,
+    "unsourced": 1,
+    "inaccurate": 0,
+    "labelIssues": 2,
+    "weakSources": 1,
+    "cleanIdeas": 6
+  },
+  "ideas": [
+    {
+      "id": "not-with-the-kings-food",
+      "title": "Not with the king's food",
+      "fingerprint": "98c76af1108e",
+      "summary": "Accurate; one small overstatement about Daniel staying in royal service; outside claims sourced and mainstream.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Daniel stays in royal service until the first year of King Cyrus",
+          "issue": "Dan 1:21 says only that Daniel 'remained there' until the first year of Cyrus; it does not say he stayed in royal service throughout (Dan 5:11-13 suggests he was out of view under Belshazzar), and Dan 10:1 still has him active in Cyrus's third year.",
+          "suggestedFix": "Daniel remains in Babylon until the first year of King Cyrus, through the whole of the exile."
+        }
+      ],
+      "outside": [
+        {
+          "where": "claims[4]",
+          "statement": "The book dates the siege to Jehoiakim's third year (about 606 BC); Babylonian chronicles record no attack on Jerusalem before about 597 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Why the food defiled Daniel is read either as Torah food laws or as food first offered to Babylonian gods.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Hananiah means 'Yah is gracious', Azariah 'Yah has helped'; Abednego is usually read as 'servant of Nabu'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-daniel-1",
+        "wikipedia-shadrach-meshach-and-abednego"
+      ]
+    },
+    {
+      "id": "one-like-a-son-of-man",
+      "title": "One like a son of man",
+      "fingerprint": "d80371edd90b",
+      "summary": "Accurate and fairly balanced; the 'usual scholarly view' wording for the collective reading slightly overstates.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Many scholars read the son of man as a symbol for God's faithful people, the holy ones.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Claim is labelled debated, but position[0] calls this 'the usual scholarly view'; many critical scholars (e.g. J. J. Collins) favour the angelic reading, so 'a common scholarly view' is safer.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Others see an angelic leader, Michael.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Christians read the figure as the Messiah, Jesus, who took the title Son of Man.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Daniel's visions were written during Antiochus IV's persecution, 167-164 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-daniel",
+        "wikipedia-daniel-7",
+        "wikipedia-son-of-man-christianity"
+      ]
+    },
+    {
+      "id": "the-ram-and-the-goat",
+      "title": "The ram and the goat",
+      "fingerprint": "16fdf21933ea",
+      "summary": "Mostly accurate; one small timing slip on Dan 8:23; the 1,150-day reading is labelled consensus but is debated; Jerome source weak.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "After four kingdoms, a fierce king",
+          "issue": "Dan 8:23 places the king 'in the latter part of their reign', i.e. during the four kingdoms, not after them.",
+          "suggestedFix": "Late in the time of those four kingdoms, a fierce king skilled in intrigue will rise..."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The goat's first horn is Alexander, the four horns his successors' kingdoms, the little horn Antiochus IV who stopped the sacrifices in the 160s BC.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jerome treated Antiochus as a type of a final enemy (Antichrist).",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A general biography of Jerome is a weak source for a point from his Commentary on Daniel.",
+          "suggestedSource": {
+            "title": "Jerome's Commentary on Daniel",
+            "author": "Jerome; trans. Gleason L. Archer Jr.",
+            "publisher": "Baker Book House",
+            "year": 1958
+          },
+          "suggestedSourceExistingId": "wikipedia-jerome"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Daniel is the only book of the Hebrew Bible that names angels.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The 2,300 evenings and mornings are read as 1,150 days, counting evening and morning offerings separately.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Many commentators read 2,300 full days (and some traditions years); deeper[2]'s 'often read' is fine, but claims[5] says 'most often' under a consensus label; relabel debated or say 'often'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Judas Maccabeus rededicated the temple in about 164 BC.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-daniel-8", "wikipedia-jerome"]
+    },
+    {
+      "id": "the-stone-and-the-statue",
+      "title": "The stone and the statue",
+      "fingerprint": "7ba24192c5f6",
+      "summary": "Accurate; outside claims mainstream, sourced and properly labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The book switches to Aramaic, the empire's common language, at Dan 2:4 and stays in it through chapter 7; no fully convincing reason is known.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "The four metals are read as Babylon, Medo-Persia, Greece, Rome (traditional) or Babylon, Media, Persia, Greece (most modern scholars).",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-daniel", "wikipedia-daniel-2"]
+    },
+    {
+      "id": "daniels-prayer",
+      "title": "Daniel's prayer",
+      "fingerprint": "e3dae7bec3ef",
+      "summary": "Accurate; one small citation tightening for Jeremiah's homecoming promise; Tachanun claim checked and correct.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "the exiles would come home after seventy years (Jer 25:11-12; 29:10)",
+          "issue": "Jer 25:11-12 speaks of seventy years of serving Babylon and then Babylon's punishment, not of a homecoming; only Jer 29:10 promises the return.",
+          "suggestedFix": "...it leans on Jeremiah's seventy years (Jer 25:11-12) and his promise that the exiles would come home after them (Jer 29:10)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The prayer is full of the language of Deuteronomy.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Tachanun traces its roots partly to Dan 9:3, and the Italian rite includes verses from Daniel's prayer.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-daniel-9", "wikipedia-tachanun"]
+    },
+    {
+      "id": "even-if-he-does-not",
+      "title": "Even if he does not",
+      "fingerprint": "e15442793438",
+      "summary": "Accurate; outside claims about Greek additions, liturgy and the Talmud are mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Greek versions add the Prayer of Azariah and Song of the Three; most Protestant Bibles leave them out.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Benedicite is still sung in Catholic morning prayer (Lauds) and Orthodox matins.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Talmud explains Daniel's absence from the furnace story by saying he was away from Babylon.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-book-of-daniel",
+        "wikipedia-shadrach-meshach-and-abednego"
+      ]
+    },
+    {
+      "id": "seventy-weeks",
+      "title": "Seventy weeks",
+      "fingerprint": "c1e7f98e58ff",
+      "summary": "Good balance of readings; body[1] uses the BSB's 'the Messiah' and verse division as plain text in a disputed passage.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Then the Messiah, the anointed one, will be cut off",
+          "issue": "Dan 9:26 has Hebrew mashiach without the article ('an anointed one'); capitalised 'the Messiah' presents the Christian reading as the plain text, while body[2] and deeper[0] say the identity is disputed (e.g. Onias III).",
+          "suggestedFix": "Then an anointed one will be cut off."
+        },
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "until an anointed prince will be seven weeks and sixty-two weeks",
+          "issue": "Dan 9:25: the Hebrew accents place the anointed prince after seven weeks, with the sixty-two weeks belonging to the rebuilding (so RSV/NRSV/NJPS); the BSB/KJV run them together. The body presents one reading as the text.",
+          "suggestedFix": "Add: 'Translations divide this verse differently: some put the anointed prince after seven weeks, others after sixty-nine.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The seventy weeks are usually read as weeks of years, 490 years, reworking Jeremiah's seventy years; much argued over.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Christians have long read the anointed one cut off as Jesus, often placing the crucifixion in the middle of the seventieth week.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Modern scholars read it against the 160s BC: Onias III killed about 171 BC, Antiochus IV banning offerings about 167 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Saadia Gaon read the prince to come as Titus, who destroyed the temple in AD 70.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some count from Artaxerxes' decree about 458 BC; Julius Africanus counted from Nehemiah's commission to Christ's death.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-prophecy-of-seventy-weeks"]
+    },
+    {
+      "id": "the-most-high-rules",
+      "title": "The Most High rules",
+      "fingerprint": "1374bfd4a5c6",
+      "summary": "Accurate; Nabonidus and watcher claims mainstream and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Qumran Prayer of Nabonidus tells of Babylon's last king ill seven years at Tayma; many scholars think Daniel 4 grew from such a story.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The 'watcher' appears nowhere else in the Hebrew Bible.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-daniel-4"]
+    },
+    {
+      "id": "the-prince-of-persia",
+      "title": "The prince of Persia",
+      "fingerprint": "f584a9376a19",
+      "summary": "Accurate; Michael traditions and feast days correct and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Rabbinic tradition made Michael Israel's advocate in heaven.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians honour Michael as an archangel, feast 29 September in the West and 8 November in the Orthodox calendar.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-michael-archangel"]
+    },
+    {
+      "id": "the-writing-on-the-wall",
+      "title": "The writing on the wall",
+      "fingerprint": "38165dfabbcd",
+      "summary": "Accurate; history claims mainstream and sourced; the English idiom note lacks a claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Mene, tekel and parsin name weights or coins: a mina, a shekel and half-pieces.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The saying 'the writing on the wall' passed into English from this story.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; no claim covers the idiom.",
+          "suggestedSource": {
+            "existing": "wikipedia-belshazzars-feast"
+          },
+          "suggestedSourceExistingId": "wikipedia-belshazzars-feast"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Belshazzar was Nabonidus's son and ruled for him but never held the title of king.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Babylon fell to Cyrus in about 539 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Darius the Mede is not known from any other ancient record.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-belshazzars-feast",
+        "wikipedia-book-of-daniel"
+      ]
+    },
+    {
+      "id": "the-king-of-the-north",
+      "title": "The king of the north",
+      "fingerprint": "0ab76c2580d5",
+      "summary": "Accurate on the text; body[0] frames the chapter as literal history foretold, and the dating range sits awkwardly with Antiochus's death.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "tells history before it happens, in close detail",
+          "issue": "States the predictive reading as fact, while deeper[1] reports the mainstream view that the book was finished in the 160s BC (so vv. 2-39 look back on events) and that vv. 40-45 do not match history.",
+          "suggestedFix": "The messenger now lays out, in close detail, a long run of kings and wars to come."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The chapter matches Alexander, the Ptolemy-Seleucid wars, and Antiochus IV (vv. 21-39).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "About 168 BC Roman envoys forced Antiochus out of Egypt, read as the ships of Kittim (v. 30).",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Vv. 40-45 do not match history: no third Egyptian war, and Antiochus died in the east, not in Israel.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars date the book's completion to about 167-163 BC, before Antiochus's death.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Range ending 163 BC sits awkwardly with 'before his death', which claims[3] puts in about 164 BC; say 'about 167-164 BC'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some Christians read vv. 36-45 as a final enemy (Antichrist) still to come.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-abomination-of-desolation",
+        "wikipedia-daniel-11"
+      ]
+    },
+    {
+      "id": "the-lions-den",
+      "title": "Daniel in the lions' den",
+      "fingerprint": "9027a9f2c741",
+      "summary": "Accurate; legend and art claims checked against the cited source.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The book pairs this story with the fiery furnace of chapter 3.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Daniel in the lions' den was a favourite scene of early Christian art.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A midrash puts an angel in lion form on the den's stone; another story has the lions greet Daniel like faithful dogs.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-daniel-in-the-lions-den"]
+    },
+    {
+      "id": "those-who-sleep-in-the-dust",
+      "title": "Those who sleep in the dust",
+      "fingerprint": "017713035bb2",
+      "summary": "Accurate; the 'many, not all' claim is labelled consensus but is debated; one small wording fix on the day counts.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "1,290 days and then 1,335 days, follow one after the other",
+          "issue": "Can be read as two successive periods; Dan 12:11-12 gives two figures in consecutive verses, apparently counted from the same starting point.",
+          "suggestedFix": "The chapter ends with two numbers in a row, 1,290 days and 1,335 days."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Dan 12:2 is where the Hebrew Bible speaks plainly of the dead rising.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Many', not 'all', means not everyone will rise.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "deeper[0] attributes it to many scholars, but claims[3] states it flatly under a consensus label; others read 'many' inclusively (cf. John 5:28-29 cited in deeper[2]); relabel debated.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars think the later day count was added after the earlier date passed.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-daniel-12"]
+    }
+  ]
+}

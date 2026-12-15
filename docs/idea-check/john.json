@@ -1,0 +1,1003 @@
+{
+  "book": "john",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 4,
+    "outside": 53,
+    "unsourced": 6,
+    "inaccurate": 0,
+    "labelIssues": 4,
+    "weakSources": 2,
+    "cleanIdeas": 7
+  },
+  "ideas": [
+    {
+      "id": "the-word-became-flesh",
+      "title": "The Word became flesh",
+      "fingerprint": "82febef61bb2",
+      "summary": "Accurate; one small wording issue (manger attributed to John); tent/tabernacle note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "The child in the manger, John says,",
+          "issue": "John has no manger or birth story (the idea itself says so in body[0]); John 1:14 speaks of the Word becoming flesh, not of a child in a manger. As worded, the manger is put in John's mouth.",
+          "suggestedFix": "The child in Luke's manger is, for John, God's own Word come to live among us, full of grace and truth."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Greek for 'made His dwelling' is related to 'tent'; many hear an echo of the tabernacle",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Greek word meaning and tabernacle reading are not covered by any claim or source.",
+          "suggestedSource": {
+            "title": "The Gospel According to John I-XII (Anchor Bible 29)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1966
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Logos meant 'word/reason' ordering the world in Greek thought; Jewish writers spoke of God's Word and Wisdom in creation",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-logos-christianity"]
+    },
+    {
+      "id": "come-and-see",
+      "title": "Come and see",
+      "fingerprint": "20235f56dac1",
+      "summary": "Accurate to John 1:19-51; outside points sourced and fairly attributed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Lamb of God has been read alongside the Passover lamb of Exodus 12",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Agnus Dei prayer to the Lamb of God is sung or said at Mass in several churches",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-lamb-of-god"]
+    },
+    {
+      "id": "water-into-wine",
+      "title": "Water into wine",
+      "fingerprint": "3acd78d83250",
+      "summary": "Accurate; Cana location and traditions correctly sourced and labelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Only John tells of the wedding at Cana",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Site of Cana uncertain: Kafr Kanna (since at least the 700s) vs Khirbet Qana (name closer)",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Checked: the cited article gives the 8th-century date and the Khirbet Qana etymology; correctly labelled debated.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christians see Jesus honoring marriage; Catholic writers see a picture of Mary's intercession",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-marriage-at-cana"]
+    },
+    {
+      "id": "born-from-above",
+      "title": "Born from above",
+      "fingerprint": "82d840d0c4d6",
+      "summary": "Accurate to John 3; BibleGateway statistic unsourced in claims, sports-signs point weakly sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Greek anothen can mean 'again' or 'from above'; hence two Bible renderings",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Nicodemus appears only in John; honored as a saint by Catholic and Orthodox Christians",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "John 3:16 called 'the gospel in a nutshell'; Luther called it 'the gospel in miniature'",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "In 2014 John 3:16 was among the ten most searched verses on BibleGateway",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this; the cited John 3:16 article does state it, so add it to claims[5].",
+          "suggestedSource": {
+            "existing": "wikipedia-john-3-16"
+          },
+          "suggestedSourceExistingId": "wikipedia-john-3-16"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Fans hold up John 3:16 on signs at televised games",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The cited article speaks of billboards or banners at national televised events and Tebow's eye black, not plainly of fan signs at games.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a news or reference article on John 3:16 signs at sporting events (e.g. Rollen Stewart)"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-john-3-16", "wikipedia-nicodemus"]
+    },
+    {
+      "id": "living-water",
+      "title": "Living water",
+      "fingerprint": "44c1ccaa900b",
+      "summary": "Accurate to John 4; betrothal type-scene debate is labelled 'tradition' though it is a scholarly dispute.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The 'sixth hour' (John 4:6) means about midday",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Time-reckoning conversion is unsourced; most commentators read it as noon, a minority as 6 p.m.",
+          "suggestedSource": {
+            "title": "The Gospel According to John I-XII (Anchor Bible 29)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1966
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jacob's Well shown at Balata near Nablus in a Greek Orthodox church crypt; 41 m deep in 1935; Christians and Samaritans say Jacob dug it",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Eastern Orthodox honor the woman as Saint Photini, who spread the news and died a martyr",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many critics read the scene as a betrothal type-scene; others such as Dorothy Lee disagree",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "The text attributes both views fairly, but claims[5] labels this scholarly disagreement 'tradition'; it should be a 'debated' claim with two positions (or split from the Photini tradition).",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-jacobs-well",
+        "wikipedia-samaritan-woman-at-the-well"
+      ]
+    },
+    {
+      "id": "bread-of-life",
+      "title": "The bread of life",
+      "fingerprint": "875b1fc4ef1b",
+      "summary": "Accurate to John 6; the 'seven I am sayings' count is a scholarly convention labelled as scripture.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[3]",
+          "text": "John records seven 'I am' sayings with pictures",
+          "issue": "Each saying is in the cited verses, but grouping them as exactly seven is an interpreters' convention, not something John states (John also has absolute 'I am' sayings, e.g. 8:58, and repeats some images, e.g. 9:5, 10:7). Labelled 'scripture'.",
+          "suggestedFix": "Split: keep a scripture claim that Jesus says 'I am' the bread, light, gate, good shepherd, resurrection, way and vine (same refs); add a 'consensus' claim that interpreters commonly group these as seven 'I am' sayings, and in deeper[0] write 'the first of what are often counted as seven sayings'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The 'I am' sayings with images are counted as seven",
+          "claim": 3,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Claim is labelled scripture with no source, but the count of seven is an interpretive convention.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Johannine commentary or Bible dictionary entry on the 'I am' sayings"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Augustine and Chrysostom tied the flesh-and-blood words to the Lord's Supper; Chrysostom urged a literal reading",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Catholic writers read the passage as a promise kept at the Last Supper; some modern scholars read it as metaphor",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Correctly presented as a debate.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-bread-of-life-discourse"]
+    },
+    {
+      "id": "blind-but-now-i-see",
+      "title": "Blind, but now I see",
+      "fingerprint": "e6667d4750b2",
+      "summary": "Accurate to John 9; archaeology and interpretive echoes sourced and attributed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Pool of Siloam rediscovered in 2004 during sewer work; fed from the Gihon Spring via the Siloam tunnel",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Readers link the mud to Adam formed from dust and the washing to Naaman",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-healing-the-man-blind-from-birth",
+        "wikipedia-pool-of-siloam"
+      ]
+    },
+    {
+      "id": "the-good-shepherd",
+      "title": "The good shepherd",
+      "fingerprint": "ddc164283cb0",
+      "summary": "Accurate to John 10, Ps 23 and Ezek 34; catacomb art point sourced and hedged.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Good Shepherd is the most common image of Christ in the Roman catacombs, adapted from the pagan ram-bearer",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "At first the figure may not have been meant as a portrait of Jesus",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Scholars differ; the text appropriately hedges with 'may'.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-good-shepherd"]
+    },
+    {
+      "id": "lazarus-come-out",
+      "title": "Lazarus, come out",
+      "fingerprint": "ac57cc45aab0",
+      "summary": "Accurate to John 11; outside points sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Only John tells the raising of Lazarus",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Bethany is today al-Eizariya, 'place of Lazarus', with a tomb visited by pilgrims",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Orthodox and Byzantine Catholics keep Lazarus Saturday before Palm Sunday",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-raising-of-lazarus"]
+    },
+    {
+      "id": "he-washed-their-feet",
+      "title": "He washed their feet",
+      "fingerprint": "089d8f538ce1",
+      "summary": "Accurate to John 13; church-practice points sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Maundy' comes from Latin mandatum, 'commandment'",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Foot washing on Maundy Thursday in Catholic, Orthodox, Anglican, Lutheran, Methodist, Presbyterian churches",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Brethren, Amish and most Mennonites wash feet regularly; most Adventists before quarterly Communion",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-maundy-thursday", "wikipedia-washing-of-feet"]
+    },
+    {
+      "id": "the-way-the-truth-and-the-life",
+      "title": "The way, the truth and the life",
+      "fingerprint": "7fb7ec194ddd",
+      "summary": "Accurate to John 14-17; one small wording issue about who identified the Advocate.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "The early church identified the Advocate as the Holy Spirit",
+          "issue": "John 14:26 itself says 'the Advocate, the Holy Spirit'; presenting the identification as a later church move understates the text.",
+          "suggestedFix": "John 14:26 names the Advocate as the Holy Spirit, and 1 John 2:1 uses the same word for Jesus himself."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Parakletos means 'one called alongside', used for a helper in a law court; rendered Advocate, Counselor, Helper, Comforter",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The early church identified the Paraclete as the Holy Spirit; 1 John 2:1 uses the same Greek word of Jesus",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-paraclete"]
+    },
+    {
+      "id": "what-is-truth",
+      "title": "What is truth?",
+      "fingerprint": "644bce49953e",
+      "summary": "Accurate to John 18-19; small simplification of the Annas/Caiaphas hearing.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "take him to the high priest",
+          "issue": "John 18:13 says they took Jesus first to Annas, father-in-law of Caiaphas, 'the high priest that year'; Annas then sends him to Caiaphas (18:24). Saying simply 'the high priest' blurs this.",
+          "suggestedFix": "They bind Jesus and take him first to Annas, father-in-law of the high priest Caiaphas."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Pilate's question in Latin is Quid est veritas?",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Pilate's question read as mockery or as musing that truth is hard to pin down",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Bacon's essay Of Truth opens with 'jesting Pilate'; Nikolai Ge painted the scene in 1890",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "P52, held in Manchester, preserves John 18:31-33 and 37-38 and is one of the oldest scraps of John",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "P52 usually dated to the first half of the 2nd century; some recent research nearer 200",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Dating is debated; the text attributes both views.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-quid-est-veritas", "wikipedia-rylands-p52"]
+    },
+    {
+      "id": "it-is-finished",
+      "title": "It is finished",
+      "fingerprint": "e21c372e6a67",
+      "summary": "Accurate to John 19; outside points sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'It is finished' is one Greek word, tetelestai, also rendered 'It is consummated'",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Three of the seven sayings from the cross appear only in John",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The seven sayings have been a favorite Good Friday sermon theme since the 1500s",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many Christians connect the unbroken bones with the Lamb of God",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-lamb-of-god",
+        "wikipedia-sayings-of-jesus-on-the-cross"
+      ]
+    },
+    {
+      "id": "i-have-seen-the-lord",
+      "title": "I have seen the Lord",
+      "fingerprint": "8f06c88a2114",
+      "summary": "Accurate to John 20:1-18; date for 'apostle to the apostles' stated too firmly, Carson claim mislabelled.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 2,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Writers in the 1100s began calling Mary Magdalene 'the apostle to the apostles'",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Checked: the cited article gives Jansen's 12th-century date but also Bock's 10th-century date and an earlier sermon calling the women 'apostles'; write 'by the 1100s the title was widespread' rather than 'began'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Gregory I in 591 linked her with the sinful woman of Luke 7; in 1969 the Catholic calendar dropped this",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Older Bibles read 'Touch me not'; D. A. Carson prefers 'Stop clinging to me'",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Checked: the article does report Carson's view, but claims[4] labels one commentator's translation choice 'tradition'; it fits 'consensus' (attributed) or 'debated', and Carson's own commentary is the better source.",
+          "suggestedSource": {
+            "title": "The Gospel According to John (Pillar New Testament Commentary)",
+            "author": "D. A. Carson",
+            "publisher": "Eerdmans",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        }
+      ],
+      "sourcesCited": ["wikipedia-mary-magdalene"]
+    },
+    {
+      "id": "my-lord-and-my-god",
+      "title": "My Lord and my God",
+      "fingerprint": "7f05aa41c2cd",
+      "summary": "Accurate to John 20:19-31; Thomas tradition properly labelled; one reception point unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Thomas' (Aramaic) and 'Didymus' (Greek) both mean 'twin'",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "A 'doubting Thomas' is someone who will not believe without seeing",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many readers count 'My Lord and my God' among the fullest Gospel statements of who Jesus is",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception/scholarly judgment not covered by any claim.",
+          "suggestedSource": {
+            "title": "The Gospel According to John XIII-XXI (Anchor Bible 29A)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1970
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Saint Thomas Christians hold he landed in Kerala c. 52 and was martyred at Mylapore c. 72; historians dispute it",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Correctly labelled tradition and noted as disputed.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-thomas-the-apostle"]
+    },
+    {
+      "id": "feed-my-sheep",
+      "title": "Feed my sheep",
+      "fingerprint": "53a5a0601105",
+      "summary": "Accurate to John 21; restoration-of-Peter reading unsourced, otherwise sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The chapter is often read as Jesus restoring Peter after his three denials",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Interpretive reading not covered by a claim (claims[2] only gives the textual facts).",
+          "suggestedSource": {
+            "title": "The Gospel According to John XIII-XXI (Anchor Bible 29A)",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1970
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Early tradition: Peter crucified in Rome under Nero after the fire of 64",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some read 'stretch out your hands' (John 21:18) as a hint of crucifixion",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Origen, quoted by Eusebius, said Peter was crucified head down",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Augustine: 153 is the sum of 1 to 17, read as Ten Commandments plus seven gifts of the Spirit",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some scholars think chapter 21 is a later epilogue; no surviving manuscript omits it",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-john-21", "wikipedia-saint-peter"]
+    }
+  ]
+}

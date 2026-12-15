@@ -1,0 +1,1174 @@
+{
+  "book": "1-chronicles",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 7,
+    "outside": 52,
+    "unsourced": 33,
+    "inaccurate": 1,
+    "labelIssues": 2,
+    "weakSources": 5,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "from-adam",
+      "title": "From Adam to the exile",
+      "fingerprint": "843a631ed86f",
+      "summary": "Accurate to the text; outside claims mainstream and mostly sourced (Wikipedia, Jewish Encyclopedia, Talmud).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "First readers were a small post-exilic community rebuilding Jerusalem under Persian rule; lists tied them to the past.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The genealogies narrow step by step from all humanity to Jacob's family, setting Israel among all peoples.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4].position[2]",
+          "statement": "Talmudic rabbis held Chronicles was for homiletic interpretation (Leviticus Rabbah 1:3) and drew teaching from names like Jabez.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Differences from Genesis, Numbers, Samuel lists explained by copyists' slips, different sources and purposes.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced scholarly summary; no claim covers it.",
+          "suggestedSource": {
+            "existing": "catholic-encyclopedia-paralipomenon"
+          },
+          "suggestedSourceExistingId": "catholic-encyclopedia-paralipomenon"
+        }
+      ],
+      "sourcesCited": [
+        "je-chronicles-books-of",
+        "talmud-temurah-16a",
+        "wikipedia-1-chronicles-1",
+        "wikipedia-books-of-chronicles"
+      ]
+    },
+    {
+      "id": "the-prayer-of-jabez",
+      "title": "The prayer of Jabez",
+      "fingerprint": "90f4bbbbf3e9",
+      "summary": "Accurate; name-meaning point is unsourced, reception and Talmud points well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The name Jabez sounds like the Hebrew word for pain and may mean 'he causes pain' / 'he makes sorrowful'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew wordplay (transposed letters of 'otseb') is not covered by any claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-jabez"
+          },
+          "suggestedSourceExistingId": "wikipedia-jabez"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Bruce Wilkinson's The Prayer of Jabez (2000) sold millions and was the top nonfiction bestseller of 2001.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Readers said the book renewed their prayer; critics (e.g. Christian Century) called it a formula close to prosperity gospel.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "The Talmud (Temurah 16a) identifies Jabez with Othniel and reads his wider territory as more Torah students.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "talmud-temurah-16a",
+        "wikipedia-jabez",
+        "wikipedia-the-prayer-of-jabez"
+      ]
+    },
+    {
+      "id": "the-singers",
+      "title": "The singers David appointed",
+      "fingerprint": "2303a59e6b26",
+      "summary": "Accurate; one ambiguous phrase in a debated position; Levite-author and Ben Sira points unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[5].position[0]",
+          "text": "the grandson of Samuel whom Chronicles calls \"the king's seer\" (25:5)",
+          "issue": "The 'whom' can be read as referring to Samuel; 1Chr 25:5 calls Heman, not Samuel, 'the king's seer'.",
+          "suggestedFix": "Heman the Ezrahite may be the Levite singer, Samuel's grandson, whom Chronicles itself calls 'the king's seer' (25:5)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "Whether Asaph, Heman and Jeduthun wrote the psalms bearing their names, or the singer guilds did, is open.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Authorship is a contested scholarly point backed only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Asaph'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ben Sira, writing about 180 BC, says David set singers before the altar (Sirach 47:9).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Date and deuterocanonical quotation are unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Ben Sira, Wisdom of'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars think the Chronicler was a Levite from Jerusalem.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed correctly but unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-books-of-chronicles"
+          },
+          "suggestedSourceExistingId": "wikipedia-books-of-chronicles"
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Whether Heman the Ezrahite of Psalm 88 is the Levite singer or a Judahite of Zerah ('Ezrahite' = 'of Zerah').",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested identification supported only by Wikipedia.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Heman'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-asaph",
+        "wikipedia-heman",
+        "wikipedia-jeduthun"
+      ]
+    },
+    {
+      "id": "those-who-came-back",
+      "title": "The first to come back",
+      "fingerprint": "f53b6d756065",
+      "summary": "Accurate to 1 Chr 9; one sourced consensus claim on Levite roles.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "After the exile Levites served as singers, gatekeepers and treasurers, while Aaronic priests offered sacrifices.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers compare 1 Chr 9 with Nehemiah 11 to see how Chronicles used its sources.",
+          "claim": 3,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The source-use comparison is scholarly; claim 3 only covers the overlap as scripture.",
+          "suggestedSource": {
+            "existing": "je-chronicles-books-of"
+          },
+          "suggestedSourceExistingId": "je-chronicles-books-of"
+        }
+      ],
+      "sourcesCited": ["wikipedia-levite"]
+    },
+    {
+      "id": "saul-was-unfaithful",
+      "title": "Saul died for his unfaithfulness",
+      "fingerprint": "565c26086a56",
+      "summary": "Accurate; 'next story' slip for 13:3; 'unfaithfulness' key-word point unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[3]",
+          "text": "In the next story David says",
+          "issue": "The quoted line is 1 Chr 13:3, the ark story; chapters 11-12 (Hebron, mighty men) come first.",
+          "suggestedFix": "When David moves to bring back the ark, he says, 'we did not inquire of Him in the days of Saul' (13:3)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "'Unfaithfulness' (Hebrew ma'al) is a key word in Chronicles, the same word used for the exile in 9:1; Saul's end is a lesson for exiles.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word-study and audience claim are unsourced; no claim covers them.",
+          "suggestedSource": {
+            "title": "I and II Chronicles: A Commentary (Old Testament Library)",
+            "author": "Sara Japhet",
+            "publisher": "Westminster John Knox",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "all-israel-at-hebron",
+      "title": "All Israel at Hebron",
+      "fingerprint": "1f9d218d72d5",
+      "summary": "Accurate except that 2 Samuel places the water story near the end of the book, not of David's life.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "tells the water from Bethlehem near the end of David's life",
+          "issue": "2 Sam 23:13-17 sits in the appendix near the end of the book, but the event itself (cave of Adullam, Philistines at Bethlehem) belongs to David's early years.",
+          "suggestedFix": "Second Samuel puts the water from Bethlehem in an appendix near the end of the book (2 Samuel 23:13-17)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[2]",
+          "statement": "'Men who understood the times' (12:32) has become a common saying for leaders who read their moment.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception claim is unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reference on modern use of the phrase, or soften/drop"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "uzzah-and-the-ark",
+      "title": "Uzzah and the new cart",
+      "fingerprint": "d8b124f1431b",
+      "summary": "Accurate; Hebrew name meaning and Gittite note unsourced; rabbinic view rests on Wikipedia only.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Perez-uzzah means 'outburst against Uzzah'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew meaning is unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-uzzah"
+          },
+          "suggestedSourceExistingId": "wikipedia-uzzah"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'Gittite' may mean from Philistine Gath or from the Levite town Gath-rimmon.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged correctly but unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Obed-Edom'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-obed-edom"
+        },
+        {
+          "where": "claims[4].position[1]",
+          "statement": "Rabbinic tradition: the ark carried its carriers, so steadying it showed lack of trust.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A rabbinic text is cited only through Wikipedia.",
+          "suggestedSource": {
+            "title": "Sotah 35a",
+            "author": "Babylonian Talmud (William Davidson translation)",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[4].position[2]",
+          "statement": "Readers set Uzzah beside Nadab and Abihu as a warning about God's holiness.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-uzzah"]
+    },
+    {
+      "id": "the-levites-carry-the-ark",
+      "title": "On the Levites' shoulders",
+      "fingerprint": "10e9d9ad5c97",
+      "summary": "Accurate; only outside point (lost musical terms) is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Alamoth and Sheminith are musical terms whose exact meanings are lost.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though uncontroversial.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Music and Musical Instruments'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "give-thanks-to-the-lord",
+      "title": "Give thanks to the LORD",
+      "fingerprint": "e1e3fbc3684f",
+      "summary": "Accurate apart from 'Psalm 96' being slightly more than the song uses; all outside points unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "Psalm 105:1-15, Psalm 96, and the opening",
+          "issue": "1 Chr 16:23-33 follows most, not all, of Psalm 96 (it lacks 'a new song' in 96:1 and the last line of 96:13).",
+          "suggestedFix": "Psalm 105:1-15, most of Psalm 96, and the opening and closing lines of Psalm 106."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The Chronicler built David's song from existing psalms (105, 96, 106).",
+          "claim": 2,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Direction of borrowing is a scholarly judgment; the claim gives only scripture refs.",
+          "suggestedSource": {
+            "title": "I and II Chronicles: A Commentary (Old Testament Library)",
+            "author": "Sara Japhet",
+            "publisher": "Westminster John Knox",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Hebrew behind 'loving devotion' is hesed, God's steady covenant love.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Word meaning is unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Kindness'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some scholars think the psalm lines were chosen for post-exilic readers (16:35 'gather us from the nations').",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed but unsourced.",
+          "suggestedSource": {
+            "title": "I and II Chronicles: A Commentary (Old Testament Library)",
+            "author": "Sara Japhet",
+            "publisher": "Westminster John Knox",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Most readers think the psalms were sung by Levite choirs with the people answering 'Amen'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "'Most readers' is an unsupported generalization; 16:36 only says the people said Amen.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a commentary on 1 Chr 16 or soften to 'Many readers picture'"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "a-house-for-david",
+      "title": "A house for David",
+      "fingerprint": "e478962e9d29",
+      "summary": "Accurate comparison with 2 Samuel 7; interpretive outside points are hedged but unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Chronicles copies the promise from 2 Samuel 7 with deliberate changes.",
+          "claim": 2,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Literary dependence on Samuel is a scholarly judgment with no source.",
+          "suggestedSource": {
+            "existing": "je-chronicles-books-of"
+          },
+          "suggestedSourceExistingId": "je-chronicles-books-of"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Many Christians read the forever-throne promise as pointing to the Messiah from David's line.",
+          "claim": 4,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrews 1:5 supports the NT use; the wider Christian reading is unsourced.",
+          "suggestedSource": {
+            "title": "The Oxford Dictionary of the Christian Church, 'Messiah'",
+            "author": "F. L. Cross and E. A. Livingstone (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Listing David's line past the exile kept the promise alive for post-exilic readers.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed ('many readers') but unsourced.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Chronicles probably drops 'when he does wrong' because its Solomon does no great wrong.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged interpretation, unsourced.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "what-chronicles-leaves-out",
+      "title": "What Chronicles leaves out",
+      "fingerprint": "5b62c51ef3de",
+      "summary": "Accurate and well sourced; Greek-title and Bathshua notes lack a covering claim.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "The Chronicler knew Samuel well and copied much of it.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly judgment with no covering claim.",
+          "suggestedSource": {
+            "existing": "je-chronicles-books-of"
+          },
+          "suggestedSourceExistingId": "je-chronicles-books-of"
+        },
+        {
+          "where": "body[3]",
+          "statement": "Why Bathsheba is omitted: to edify, a partial not false picture, or an idealizing rewrite (Wellhausen).",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "Chronicles omits the adultery, Tamar, Amnon's murder and Absalom's revolt, and stresses temple worship.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Greek title Paraleipomena means 'things left out'; the Vulgate kept Paralipomenon.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers the title history.",
+          "suggestedSource": {
+            "existing": "catholic-encyclopedia-paralipomenon"
+          },
+          "suggestedSourceExistingId": "catholic-encyclopedia-paralipomenon"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Hebrew of 1 Chr 3:5 spells her name Bathshua.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew spelling point is unsourced.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Bathsheba'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-sheba"
+        }
+      ],
+      "sourcesCited": [
+        "catholic-encyclopedia-paralipomenon",
+        "je-chronicles-books-of",
+        "wellhausen-prolegomena"
+      ]
+    },
+    {
+      "id": "satan-stood-against-israel",
+      "title": "Satan rose up against Israel",
+      "fingerprint": "454b904809f0",
+      "summary": "Accurate; debates fairly labelled; Wikipedia-only support for contested points and two unsourced deeper notes.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Who moved David: a heavenly adversary under God, a later theological change, or any (human) adversary.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested scholarly question supported only by Wikipedia.",
+          "suggestedSource": {
+            "title": "I and II Chronicles: A Commentary (Old Testament Library)",
+            "author": "Sara Japhet",
+            "publisher": "Westminster John Knox",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Satan here lacks the article, unlike 'the satan' of Job 1-2 and Zechariah 3.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Why the census numbers differ from 2 Samuel: different groups counted, copyists' errors, or Chronicler's large numbers.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "Chronicles keeps the census because it leads to the temple site.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Authorial-motive claim stated plainly and unsourced.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Three views on why the census was wrong: only God counts, pride, or fear of taxes and labor.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Text names Wikipedia but no claim cites it.",
+          "suggestedSource": {
+            "existing": "wikipedia-1-chronicles-21"
+          },
+          "suggestedSourceExistingId": "wikipedia-1-chronicles-21"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hebrew 2 Sam 24:13 has seven years of famine; the Greek reads three, as do many English Bibles.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Text-critical point is unsourced.",
+          "suggestedSource": {
+            "title": "II Samuel (Anchor Bible 9)",
+            "author": "P. Kyle McCarter Jr.",
+            "publisher": "Doubleday",
+            "year": 1984
+          },
+          "suggestedSourceExistingId": "wikipedia-samuel"
+        }
+      ],
+      "sourcesCited": [
+        "catholic-encyclopedia-paralipomenon",
+        "je-chronicles-books-of",
+        "wikipedia-1-chronicles-21",
+        "wikipedia-satan"
+      ]
+    },
+    {
+      "id": "the-place-for-the-temple",
+      "title": "Ornan's threshing floor",
+      "fingerprint": "2eb743f5b3f1",
+      "summary": "Accurate except that Moriah = Abraham's site is a traditional identification stated as fact.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 4,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[3]",
+          "text": "Moriah is also where Abraham was sent to offer Isaac.",
+          "issue": "Gen 22:2 sends Abraham to 'the land of Moriah', 'one of the mountains'; equating it with Mount Moriah of 2 Chr 3:1 is a traditional identification, not stated in the text.",
+          "suggestedFix": "Genesis sends Abraham to 'the land of Moriah' to offer Isaac (Genesis 22:2), and Jewish and Christian tradition identify the two places."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "The temple's Mount Moriah is the place of Isaac's binding.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Tradition presented as fact and unsourced.",
+          "suggestedSource": {
+            "title": "Moriah",
+            "author": "The Jewish Encyclopedia",
+            "publisher": "Funk and Wagnalls",
+            "year": 1906
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[3]",
+          "statement": "The site is today called the Temple Mount.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced, though uncontroversial.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary, 'Temple, Jerusalem'",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Araunah may be a Hurrian title 'the lord', perhaps the local Jebusite ruler.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed to 'some scholars' but no claim cites a source.",
+          "suggestedSource": {
+            "existing": "wikipedia-araunah"
+          },
+          "suggestedSourceExistingId": "wikipedia-araunah"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Threshing floors were flat, open places on high ground where wind carried off chaff.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Background fact unsourced.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Bible dictionary entry on threshing floors"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Price difference: different purchases, or a price modeled on Genesis 23 that honors the site (Mathys).",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A named scholar's view is cited only through Wikipedia.",
+          "suggestedSource": {
+            "title": "The Oxford Bible Commentary (H.-P. Mathys, '1 and 2 Chronicles')",
+            "author": "John Barton and John Muddiman (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-1-chronicles-21", "wikipedia-araunah"]
+    },
+    {
+      "id": "a-man-of-peace",
+      "title": "A man of rest",
+      "fingerprint": "cbbc3e4340ec",
+      "summary": "Accurate; two outside points (Solomon/shalom, Moses-Joshua pattern) unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The name Solomon sounds like shalom, peace.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hebrew wordplay is unsourced.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Chronicles models the David-Solomon handover on Moses and Joshua.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Scholarly literary reading stated without source.",
+          "suggestedSource": {
+            "title": "1 and 2 Chronicles (New Century Bible Commentary)",
+            "author": "H. G. M. Williamson",
+            "publisher": "Eerdmans",
+            "year": 1982
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-divisions",
+      "title": "Priests, singers and gatekeepers",
+      "fingerprint": "e543e27271cc",
+      "summary": "Accurate; Luke claim ref too narrow; 'more than a thousand years' slightly overstated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[2]",
+          "text": "Zechariah, father of John the Baptist",
+          "issue": "Luke 1:5 and 1:9 do not say Zechariah is John's father; that comes at Luke 1:13 and 1:57-63.",
+          "suggestedFix": "Add Luke 1:13 (or 1:57-63) to the refs."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Zechariah served more than a thousand years after David.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "On usual dates (David c. 1000-970 BC, Luke 1 c. 6 BC) the gap is just under or about a thousand years; say 'About a thousand years later'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Josephus, a first-century priest, said David's priestly courses lasted to his day.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["josephus-antiquities-7"]
+    },
+    {
+      "id": "yours-o-lord",
+      "title": "Yours, O LORD",
+      "fingerprint": "65e2dc9db735",
+      "summary": "Accurate apart from the ambiguous 'a thousand bulls, rams and lambs'; deeper[0] lacks a full stop.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[3]",
+          "text": "offered a thousand bulls, rams and lambs",
+          "issue": "1 Chr 29:21 gives a thousand of each kind; the wording reads as a thousand in total.",
+          "suggestedFix": "offered a thousand bulls, a thousand rams and a thousand lambs"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Lord's Prayer doxology, in some manuscripts, echoes 1 Chr 29:11.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced; also missing a period after '(Matthew 6:13 in the King James Version)'.",
+          "suggestedSource": {
+            "title": "A Textual Commentary on the Greek New Testament",
+            "author": "Bruce M. Metzger",
+            "publisher": "United Bible Societies",
+            "year": 1994
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish morning prayer recites David's blessing (29:10-13) daily.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Liturgical fact is unsourced.",
+          "suggestedSource": {
+            "title": "Siddur Ashkenaz, Weekday Shacharit, Pesukei Dezimra (Vayevarech David)",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 0
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'All things come of thee, O Lord' (KJV 29:14) is used as an offertory sentence and hymn.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["hymnary-all-things-come-of-thee"]
+    }
+  ]
+}

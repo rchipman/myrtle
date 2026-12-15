@@ -1,0 +1,745 @@
+{
+  "book": "amos",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 9,
+    "scriptureFix": 0,
+    "scriptureSmall": 6,
+    "outside": 36,
+    "unsourced": 8,
+    "inaccurate": 2,
+    "labelIssues": 4,
+    "weakSources": 5,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "for-three-transgressions",
+      "title": "For three transgressions, even four",
+      "fingerprint": "bc4833d66ae1",
+      "summary": "Accurate retelling; Coogan outline range given as 1:3-2:6 (should run to 2:16) and the Wikipedia 'same standard' line sits awkwardly with the text.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 6,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[5]",
+          "text": "oracles against the nations, 1:3 to 2:6",
+          "issue": "The series of oracles runs 1:3-2:16; the Israel oracle itself is 2:6-16, and body[2] rightly counts Israel as the last and longest. The range copies a slip on the Wikipedia page.",
+          "suggestedFix": "Change to '1:3 to 2:16'."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "God holding his people to the same standard as the nations",
+          "issue": "Sits awkwardly with the sentence before it (only Judah and Israel are judged by the Law, 2:4) and with 3:2, where Israel's election means it is held more strictly to account. Quoting 'the Wikipedia article' in reader prose is also odd.",
+          "suggestedFix": "Rewrite: 'The nations are judged by a common standard of humanity; Judah and Israel are judged by the Law they were given, and Israel is held to account all the more (3:2).' Drop the Wikipedia mention."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Amos was active about 760 BC (760-755 BC).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The book's central idea is that God holds his people to the same standard as the nations (per Wikipedia).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "One summary of the book's theme, stated as the book's central idea and attributed only to Wikipedia; it is not covered by any claim.",
+          "suggestedSource": {
+            "existing": "wikipedia-book-of-amos"
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-amos"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Hebrew word noqed in 1:1 is the same rare word used of Mesha in 2 Kgs 3:4.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi links the word with Mesha and cites the Targum's 'owner of livestock'.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Michael Coogan outlines the book as opening with oracles against the nations, 1:3 to 2:6.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The verse range is wrong (the oracles run to 2:16). The Wikipedia page the claim relies on has the slip, so check Coogan's own book.",
+          "suggestedSource": {
+            "title": "The Old Testament: A Historical and Literary Introduction to the Hebrew Scriptures",
+            "author": "Michael D. Coogan",
+            "publisher": "Oxford University Press",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Fragments of Amos 1 are among the Dead Sea Scrolls (4Q78, 4Q82, 5Q4); the Murabba'at Twelve scroll preserves the whole chapter.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "I could not confirm that Mur88 preserves all of Amos 1 and not only part of it; check the extant verses listed for Mur88.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "rashi-amos-1-1",
+        "wikipedia-amos-1",
+        "wikipedia-amos-prophet",
+        "wikipedia-book-of-amos",
+        "wikipedia-dead-sea-scrolls"
+      ]
+    },
+    {
+      "id": "prepare-to-meet-your-god",
+      "title": "Prepare to meet your God",
+      "fingerprint": "f8833a1df584",
+      "summary": "Accurate to the text; the hymn-fragment view is fair but contested, so the 'consensus' label overstates it.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "4:13, 5:8-9 (8:8) and 9:5-6 are hymn fragments; many scholars think Amos drew on an older hymn.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Most scholars see these lines as hymn fragments, but whether Amos used them or later editors added them is debated. The claim is labelled consensus and cites only Wikipedia.",
+          "suggestedSource": {
+            "title": "Joel and Amos (Hermeneia)",
+            "author": "Hans Walter Wolff",
+            "publisher": "Fortress Press",
+            "year": 1977
+          },
+          "suggestedSourceExistingId": "jewish-encyclopedia-joel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Bashan, east of the Sea of Galilee, was famous for rich pasture and strong cattle.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The geography note has no claim or source.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (art. 'Bashan')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": "wikipedia-bashan"
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-amos"]
+    },
+    {
+      "id": "let-justice-roll-down",
+      "title": "Let justice roll down",
+      "fingerprint": "9c0621f8243c",
+      "summary": "Accurate; MLK, Talmud, Stephen and Damascus Document notes check out. The note that Stephen follows the Greek wording is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[3]",
+          "statement": "MLK echoed Amos 5:24 at the March on Washington, 28 Aug 1963, about 2,700 years after Amos.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Talmud Makkot 24a: Amos based the 613 commandments on one, Seek Me and live; a rabbi objects and offers Hab 2:4.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Stephen's quotation of Amos 5:25-27 follows the Greek (Septuagint) wording.",
+          "claim": 4,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Claim 4 covers only the quotation, not that it follows the Greek text.",
+          "suggestedSource": {
+            "existing": "wikipedia-amos-5"
+          },
+          "suggestedSourceExistingId": "wikipedia-amos-5"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Amos 5:26-27 plays an important part in the Damascus Document from the Dead Sea Scrolls.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Amos 5:18-20 is among the earliest uses of 'Day of the LORD'; it was probably already a popular hope of victory.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "talmud-makkot-24a",
+        "wikipedia-amos-5",
+        "wikipedia-amos-prophet",
+        "wikipedia-book-of-amos",
+        "wikipedia-damascus-document",
+        "wikipedia-day-of-the-lord",
+        "wikipedia-i-have-a-dream"
+      ]
+    },
+    {
+      "id": "at-ease-in-zion",
+      "title": "At ease in Zion",
+      "fingerprint": "4dcd6193dfe9",
+      "summary": "Accurate; the notes on the Samaria ivories and Augustine are sound.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "About 500 carved ivory pieces were found in the Samaria palace, with exotic, mythic and foreign-god motifs; some scholars link them to Ahab.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Augustine used Amos 6 as an example of true eloquence in On Christian Doctrine 4, calling Amos a rustic prophet and admiring his place names.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-christian-doctrine-4",
+        "wikipedia-samaria-ancient-city"
+      ]
+    },
+    {
+      "id": "the-plumb-line",
+      "title": "The plumb line",
+      "fingerprint": "821715e87650",
+      "summary": "Mostly accurate. The commentator's name is misspelled ('Dimes' for Jennifer Dines), and the 'crooked wall' is an inference not in the text.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "The wall has gone crooked",
+          "issue": "7:7 says the Lord stands by a wall 'true to plumb'; the text never says the wall is crooked. The card's 'crooked wall of Israel' is an interpretation. Many scholars also think the rare word 'anakh means 'tin', not 'plumb line', which the idea does not mention.",
+          "suggestedFix": "'God is measuring his people against a true line, and Israel does not measure up; this time there is no reprieve.' Change the card the same way, and add a deeper note that the Hebrew word may mean 'tin'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "A plumb line is a weighted cord that builders have used since ancient times to check that walls are vertical.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This is general knowledge with no claim; a source is optional.",
+          "suggestedSource": {
+            "title": "",
+            "note": "general; any Bible dictionary entry on 'plumb line' or building tools"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Talmud Makkot 24a counts Amos among prophets who softened Moses's words, citing 7:5.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'King's mowings' literally; Jennifer 'Dimes' suggests a tax; the Jerusalem Bible says it was the first crop, taken for the king's horses.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The commentator is Jennifer M. Dines (Oxford Bible Commentary), not 'Dimes'; the misspelling comes from Wikipedia. The Jerusalem Bible point is in the deeper paragraph but not in claim 4.",
+          "suggestedSource": {
+            "title": "The Oxford Bible Commentary (Amos, by Jennifer M. Dines)",
+            "author": "John Barton and John Muddiman (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2001
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["talmud-makkot-24a", "wikipedia-amos-7"]
+    },
+    {
+      "id": "i-am-not-a-prophet",
+      "title": "I was not a prophet",
+      "fingerprint": "d2b0a445948e",
+      "summary": "Accurate retelling. The 'call narratives' note is unsourced speculation; the sycamore-gashing note is undersold as only a theory; the debate over 'was' versus 'am' goes unmentioned.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "he was not a prophet, nor the son of a prophet",
+          "issue": "7:14 has no verb in Hebrew. Translations and readers divide between 'I am not a prophet' (Amos rejects the title) and 'I was not' (before his call). The idea follows the BSB but presents one reading as plain fact, and the title depends on it.",
+          "suggestedFix": "Add a deeper line: 'Hebrew has no verb here, so some translate I am not a prophet, a refusal of the professional title rather than a statement about his past.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Michael Coogan notes that the Bethel story interrupts the five visions.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Lives of the Prophets says Amaziah tortured Amos and Amaziah's son killed him.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some see Amos's answer as a turning point; later prophets tell their call stories, perhaps to show they were not professional prophets.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "This is a speculative reception claim with no claim or source, and it is hedged only by 'some writers'. Either source it or drop it.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Amos commentary (e.g. Wolff, Hermeneia) on 7:14"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[3]",
+          "statement": "The sycamore fig differs from the American sycamore; growers in Israel and Egypt cut each fruit to ripen it.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "The gashing of sycomore figs is well attested in antiquity. Only its link to Amos's Hebrew word boles is uncertain, so 'speculative' and 'one idea' undersell it.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-amos-7",
+        "wikipedia-amos-prophet",
+        "wikipedia-book-of-amos",
+        "wikipedia-ficus-sycomorus",
+        "wikipedia-lives-of-the-prophets"
+      ]
+    },
+    {
+      "id": "a-basket-of-summer-fruit",
+      "title": "A basket of summer fruit",
+      "fingerprint": "bee8355cc8cb",
+      "summary": "Accurate. The eclipse is properly labelled debated; the Driver paraphrase reverses the pun's direction and is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "the word for end brings to the prophet's mind the basket",
+          "issue": "In 8:1-2 the sight comes first: the basket of summer fruit (qayits) suggests the word 'end' (qets). The paraphrase reverses this.",
+          "suggestedFix": "'the sight of summer fruit, qayits, brings to the prophet's mind the word qets, end.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Hebrew wordplay: qayits (summer fruit) and qets (end).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "S. R. Driver's explanation of the pun, and the matching sound-play in Jeremiah's almond-branch vision.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim or source covers Driver or the Jeremiah shaqed/shoqed wordplay.",
+          "suggestedSource": {
+            "title": "The Books of Joel and Amos (Cambridge Bible for Schools and Colleges)",
+            "author": "S. R. Driver",
+            "publisher": "Cambridge University Press",
+            "year": 1897
+          },
+          "suggestedSourceExistingId": "jewish-encyclopedia-joel"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A total solar eclipse was seen in Assyria on 15 June 763 BC; some think 8:9 alludes to it.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Gezer calendar, a 10th-century BC limestone tablet listing farming seasons, possibly a school exercise.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-amos-8",
+        "wikipedia-assyrian-eclipse",
+        "wikipedia-book-of-amos",
+        "wikipedia-day-of-the-lord",
+        "wikipedia-gezer-calendar"
+      ]
+    },
+    {
+      "id": "two-years-before-the-earthquake",
+      "title": "Two years before the earthquake",
+      "fingerprint": "d17cb8df1844",
+      "summary": "Good, with an honest debate. Two small fixes: 9:7 is framed as hope, and the flat 760 BC dating of Gezer, Hazor and Lachish rests on weak sources.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[3]",
+          "text": "even this vision ends with a thread of hope. Are you not like the Cushites",
+          "issue": "9:7 is usually read as a warning: Israel's exodus gives it no more claim than the Cushites, Philistines or Arameans. The hope begins in 9:8b ('Yet I will not utterly destroy'). The vision itself is 9:1-4; 9:7-10 is a separate oracle.",
+          "suggestedFix": "'Then God levels Israel with the nations: Are you not like the Cushites to Me? ... Yet a thread of hope remains: he will shake Israel like grain in a sieve, but he will not utterly destroy the house of Jacob.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Zechariah wrote centuries after Amos.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The dating of Zechariah (late 6th century BC or later for ch. 14) is unsourced; it is minor.",
+          "suggestedSource": {
+            "title": "",
+            "note": "check any Bible dictionary entry on Zechariah"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "8th-century BC quake damage at Hazor, Gezer and Lachish; a 2021 IAA find of a collapse layer in the City of David with no fire; others urge caution.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Excavators at Gezer, Hazor and Lachish dated their earthquake layers to about 760 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "This is stated as plain fact, though claim 4 treats it as one side of a debate. The BAS article gives only 'mid-eighth century' and does not name Lachish.",
+          "suggestedSource": {
+            "title": "Amos's Earthquake: An Extraordinary Middle East Seismic Event of 750 B.C.",
+            "author": "Steven A. Austin, Gordon W. Franz, Eric G. Frost",
+            "publisher": "International Geology Review 42",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Josephus says the quake struck when Uzziah tried to burn incense; the temple split and sunlight struck his face.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rashi ties the earthquake to the day Uzziah was struck with leprosy, citing Isa 6:4.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "bas-jerusalem-earthquake-2021",
+        "josephus-antiquities-9",
+        "rashi-amos-1-1",
+        "wikipedia-uzziah",
+        "williams-hazor-stratum-vi"
+      ]
+    },
+    {
+      "id": "the-fallen-tent-of-david",
+      "title": "The fallen tent of David",
+      "fingerprint": "68e410f8b610",
+      "summary": "Accurate. The authorship debate is fairly presented; the Talmud and Murabba'at notes need better sources.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "James quotes Amos 9:11-12 mostly from the Greek, which reads 'mankind' (adam) where the Hebrew has Edom.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Whether 9:11-15 is from Amos or a later addition (more than a century later).",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Calvin reads the passage as a messianic promise; a tent is a humble shelter, showing David's house brought low.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "In the Talmud the Messiah is called 'son of the fallen' (bar nafli), drawn from Amos 9:11.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The point is correct (Sanhedrin 96b), but it is sourced only to Wikipedia; cite the Talmud text itself.",
+          "suggestedSource": {
+            "title": "Sanhedrin 96b",
+            "author": "Babylonian Talmud (William Davidson edition)",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Murabba'at Twelve Prophets scroll, copied about 75-100 AD, preserves all fifteen verses of Amos 9.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim covers this, and I could not confirm that every verse of Amos 9 survives in Mur88.",
+          "suggestedSource": {
+            "existing": "wikipedia-amos-9"
+          },
+          "suggestedSourceExistingId": "wikipedia-amos-9"
+        }
+      ],
+      "sourcesCited": [
+        "asbury-amos-9",
+        "calvin-joel-amos-obadiah",
+        "wikipedia-amos-9",
+        "wikipedia-book-of-amos",
+        "wikipedia-council-of-jerusalem"
+      ]
+    }
+  ]
+}

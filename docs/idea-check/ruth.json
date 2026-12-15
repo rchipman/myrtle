@@ -1,0 +1,756 @@
+{
+  "book": "ruth",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 10,
+    "scriptureFix": 0,
+    "scriptureSmall": 5,
+    "outside": 35,
+    "unsourced": 12,
+    "inaccurate": 2,
+    "labelIssues": 0,
+    "weakSources": 5,
+    "cleanIdeas": 0
+  },
+  "ideas": [
+    {
+      "id": "where-you-go",
+      "title": "Loyalty in a foreign land",
+      "fingerprint": "9bb6050490e7",
+      "summary": "Accurate to Ruth 1 and Deut 23:3; two unsourced outside points (route across the Jordan, hesed in 1:8 and 3:10).",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "The family travelled from Bethlehem across the Jordan to reach Moab.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced geography: Ruth 1:1 names no route, and Moab lay east of the Dead Sea; fine as a gloss but either source it or drop 'across the Jordan'.",
+          "suggestedSource": {
+            "title": "Anchor Yale Bible Dictionary (entry 'Moab')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Hebrew word hesed (loyal love beyond duty) is used in Naomi's blessing (1:8) and Boaz's praise (3:10).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "No claim in this idea covers the Hebrew word; the hesed idea's claims[0] does.",
+          "suggestedSource": {
+            "existing": "sefaria-ruth-hebrew"
+          },
+          "suggestedSourceExistingId": "sefaria-ruth-hebrew"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Jewish tradition honours Ruth as the model convert who chooses to join Israel.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[1]",
+          "statement": "Jews read the book of Ruth at Shavuot, at harvest time.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The Talmud reads the Deut 23:3 ban as applying to Moabite men, not women.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "jvl-ruth",
+        "mjl-ruth-shavuot",
+        "talmud-yevamot-76b",
+        "wikipedia-book-of-ruth"
+      ]
+    },
+    {
+      "id": "call-me-mara",
+      "title": "Call me Mara: a grief that says what it feels",
+      "fingerprint": "160355fe3164",
+      "summary": "Accurate; name meanings and the shared Hebrew word 'empty' are sourced; the Psalms-lament comparison is unsourced but attributed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Naomi means 'pleasing/pleasant' and Mara means 'bitter'.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Hebrew word for 'empty' in Ruth 1:21 is the same as 'empty-handed' in 3:17.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Some readers compare Naomi's words to the laments of the Psalms.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no claim or source behind it.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a standard Ruth commentary (e.g. NICOT or Interpretation series) on Ruth 1:20-21"
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": ["sefaria-ruth-hebrew", "wikipedia-book-of-ruth"]
+    },
+    {
+      "id": "edges-of-the-field",
+      "title": "Gleaning: the law that left the edges for the poor",
+      "fingerprint": "e66c5ef071e2",
+      "summary": "Scripture accurate; 'later Jewish law named' pe'ah and leket is misleading, since both words are already in the Hebrew of Lev 19:9.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Later Jewish law named the uncut edge pe'ah and the dropped stalks leket.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "Misleading as worded: pe'ah ('edge') and leket ('gleanings') are the Hebrew words of Lev 19:9 itself; later Jewish law (Mishnah Pe'ah) made them technical terms. Suggest: 'The Hebrew of Leviticus calls these pe'ah and leket, and later Jewish law worked them out in detail.'",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Noam Zion says these portions are the poor's legal rights, not acts of generosity.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Ruth is often read as showing how the gleaning law worked in practice.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception claim with no claim or source.",
+          "suggestedSource": {
+            "title": "The Book of Ruth (New International Commentary on the Old Testament)",
+            "author": "Robert L. Hubbard Jr.",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        }
+      ],
+      "sourcesCited": ["hartman-zion-hesed", "mjl-peah"]
+    },
+    {
+      "id": "boaz-notices",
+      "title": "Boaz's kindness: more than the law asked",
+      "fingerprint": "7f8d00d3d7ca",
+      "summary": "Mostly accurate; body[2] puts Ruth's 'why me?' question after the meal and extra stalks, but in Ruth 2 it comes first.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "When Ruth asked why a foreigner like her",
+          "issue": "Order of events: Ruth's question and Boaz's answer (Ruth 2:10-12) come right after his first instructions (2:8-9), before the meal (2:14) and the order to pull out stalks (2:15-16). Following 'Then he went further', the sentence reads as if she asked afterwards.",
+          "suggestedFix": "Move it earlier: 'When Ruth asked why a foreigner like her was treated so well, he said he had heard everything she had done for Naomi. Later he went further...' or start with 'Earlier, when Ruth asked...'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Zion calls freely given kindness hesed and sets it apart from the poor's legal rights; Boaz goes beyond the law.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The same Hebrew word means 'wings' in 2:12 and 'corner of your garment' in 3:9.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["hartman-zion-hesed", "sefaria-ruth-hebrew"]
+    },
+    {
+      "id": "hesed",
+      "title": "Hesed: love that goes beyond duty",
+      "fingerprint": "e5990b7fdba0",
+      "summary": "Sound; one dangling phrase implies Naomi met Boaz; the covenant-loyalty view rests only on Wikipedia; the pronunciation drops the guttural.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 7,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "After meeting Boaz, she says God",
+          "issue": "Reads as if Naomi met Boaz. It was Ruth who met him; Naomi speaks after Ruth tells her about him (Ruth 2:19-20). Also, the Hebrew of 2:20 is ambiguous: the kindness may be the LORD's or Boaz's. The BSB takes it as God's.",
+          "suggestedFix": "'After Ruth meets Boaz, Naomi blesses him by the LORD, \"who has not withdrawn His kindness from the living or the dead\".'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Readers often see hesed as the heart of the book of Ruth.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Reception claim with no claim or source.",
+          "suggestedSource": {
+            "title": "Ruth (Interpretation: A Bible Commentary for Teaching and Preaching)",
+            "author": "Katharine Doob Sakenfeld",
+            "publisher": "John Knox Press",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "body[0]",
+          "statement": "hesed is pronounced HEH-sed.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced. The first letter is a guttural het, so guides usually give 'KHEH-sed'; consider '(say KHEH-sed, with a throaty h)'.",
+          "suggestedSource": {
+            "existing": "wikipedia-chesed"
+          },
+          "suggestedSourceExistingId": "wikipedia-chesed"
+        },
+        {
+          "where": "body[0]",
+          "statement": "hesed means loyal love that keeps faith and goes beyond what could be demanded; English versions translate it variously.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The Hebrew hesed stands behind 'loving devotion' (1:8) and 'kindness' (2:20; 3:10), three times in Ruth.",
+          "claim": 0,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The same word hesed is used of God in Exod 34:6 ('abounding in loving devotion').",
+          "claim": 2,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A Hebrew word identity with no source; the Sefaria source cited covers Ruth only.",
+          "suggestedSource": {
+            "title": "A Hebrew and English Lexicon of the Old Testament",
+            "author": "Francis Brown, S. R. Driver, Charles A. Briggs",
+            "publisher": "Clarendon Press",
+            "year": 1907
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Zion argues hesed is a free gift beyond duty, so Ruth and Boaz picture it.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[1].position[1]",
+          "statement": "Others tie hesed to covenant: Daniel Elazar's 'loving covenant obligation'.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Only Wikipedia supports this, and a political theorist stands in for a view whose classic statement is Glueck's.",
+          "suggestedSource": {
+            "title": "Hesed in the Bible",
+            "author": "Nelson Glueck (trans. Alfred Gottschalk)",
+            "publisher": "Hebrew Union College Press",
+            "year": 1967
+          },
+          "suggestedSourceExistingId": null
+        }
+      ],
+      "sourcesCited": [
+        "hartman-zion-hesed",
+        "sefaria-ruth-hebrew",
+        "wikipedia-chesed"
+      ]
+    },
+    {
+      "id": "night-at-the-threshing-floor",
+      "title": "A night at the threshing floor",
+      "fingerprint": "7bfd6359be67",
+      "summary": "Accurate and fairly balanced (Ruth Rabbah positions checked on Sefaria); 'usual scholarly reading' rests on Wikipedia alone and clashes with 'some scholars' in deeper[0].",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "A threshing floor was a flattened outdoor surface for threshing and winnowing grain.",
+          "claim": 0,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Most readers take Ruth's request as asking Boaz to marry her and act as redeemer.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Uncover', 'feet' and 'lie down' can carry a sexual sense; some scholars read the scene as suggestive, others as an honourable proposal.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Position[0] calls this 'the usual scholarly reading' but deeper[0] says 'some scholars', and its only source is Wikipedia; align the wording and cite a commentary.",
+          "suggestedSource": {
+            "title": "Ruth (Anchor Bible 7)",
+            "author": "Edward F. Campbell Jr.",
+            "publisher": "Doubleday",
+            "year": 1975
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ruth Rabbah praises Ruth's modesty and says Boaz mastered his impulse with an oath.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "crossway-ruth-3-hannah",
+        "ruth-rabbah-6",
+        "wikipedia-book-of-ruth",
+        "wikipedia-threshing-floor"
+      ]
+    },
+    {
+      "id": "kinsman-redeemer",
+      "title": "The kinsman-redeemer: a relative who steps in",
+      "fingerprint": "e8b77359fe7c",
+      "summary": "Accurate on Lev 25 and Deut 25; 'Later writers' wrongly puts Exodus after Ruth; the go'el pronunciation stress is wrong; the go'el definition is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 5,
+        "unsourced": 3,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[1]",
+          "text": "Later writers also used redeemer language for God. In Exodus",
+          "issue": "Exodus (Exod 6:6) is set before the judges period of Ruth and comes earlier in the canon, so 'later' does not fit; claims[4] repeats 'Later biblical writers' with the Exod 6:6 ref.",
+          "suggestedFix": "'Other biblical writers also use redeemer language for God...' and in claims[4]: 'Elsewhere the Bible describes God as Israel's redeemer.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "A go'el was a close male relative whose duty was to protect a family member in trouble.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The general definition of go'el has no claim or source (claims[0] covers only Lev 25:25).",
+          "suggestedSource": {
+            "title": "The Book of Ruth (New International Commentary on the Old Testament)",
+            "author": "Robert L. Hubbard Jr.",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "body[0]",
+          "statement": "go'el is pronounced GO-ale.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "The Hebrew stress falls on the second syllable (go-AYL; Strong's-style guides write go-ale'); capitalising GO puts the stress on the wrong syllable.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a Hebrew lexicon or Bible pronunciation guide"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "'Levirate' comes from the Latin levir, brother-in-law.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Correct but unsourced etymology.",
+          "suggestedSource": {
+            "title": "Oxford English Dictionary (entry 'levirate')",
+            "author": "",
+            "publisher": "Oxford University Press",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Boaz was not a brother, so scholars call Ruth's case levirate-like.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A scholarly judgment supported only by Wikipedia.",
+          "suggestedSource": {
+            "title": "The Book of Ruth (New International Commentary on the Old Testament)",
+            "author": "Robert L. Hubbard Jr.",
+            "publisher": "Eerdmans",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many Christians read Boaz as a picture (type) of Christ the Redeemer; a later reading.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "chase-greater-boaz",
+        "crossway-guthrie-ruth-christ",
+        "wikipedia-book-of-ruth"
+      ]
+    },
+    {
+      "id": "sandal-at-the-gate",
+      "title": "The sandal at the town gate",
+      "fingerprint": "f8b4b390f1ee",
+      "summary": "Accurate to Ruth 4 and Deut 25; one unsourced inference that the custom had lapsed by the time of writing.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "'Former times' suggests the sandal custom had lapsed when the story was written down.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "An inference about the date of writing with no claim or source (claims[1] covers only the narrator's words).",
+          "suggestedSource": {
+            "title": "Ruth (Anchor Bible 7)",
+            "author": "Edward F. Campbell Jr.",
+            "publisher": "Doubleday",
+            "year": 1975
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Little is known about what the sandal meant; it confirmed the deal legally.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["reformation-study-bible-ruth-4-7"]
+    },
+    {
+      "id": "a-son-for-naomi",
+      "title": "A son for Naomi: the empty hands filled",
+      "fingerprint": "7841b69c3b69",
+      "summary": "Accurate; one imprecision: 'the town' did bless Boaz at the gate (4:11-12); it is the women who praise God.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 0,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "The town does not praise Boaz first.",
+          "issue": "At the gate the elders and all the people did bless Boaz first (Ruth 4:11-12). It is the women of 4:14-15 who praise the LORD and Ruth's love rather than Boaz.",
+          "suggestedFix": "'The women do not praise Boaz. They praise God and speak of Ruth's love for Naomi.'"
+        }
+      ],
+      "outside": [],
+      "sourcesCited": []
+    },
+    {
+      "id": "line-to-david",
+      "title": "From Ruth to David, and to Matthew's family tree",
+      "fingerprint": "0a12610a1fda",
+      "summary": "Genealogy accurate (ten names, Perez to David); 'five women Matthew names' is loose (Bathsheba is unnamed, and the debate is about four); scholarly positions rest on Wikipedia; post-exilic dating unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Ruth is one of five women Matthew names.",
+          "issue": "Matthew mentions five women but names four; Bathsheba appears only as 'Uriah's wife' (Matt 1:6). claims[1] says 'names five women'. deeper[0] asks why Matthew 'names five women', but its second view treats four of them as preparing for Mary, the fifth, so the debate really concerns the four before Mary.",
+          "suggestedFix": "body[2]: 'Ruth is one of five women Matthew mentions (Bathsheba only as Uriah's wife).' deeper[0]: 'Readers differ on why Matthew includes four women before Mary.' claims[1]: 'mentions five women'."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "In the Talmud, Doeg questions David's Moabite descent; the ban is read as covering Moabite men only.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Readers differ on why Matthew includes the women: outsiders/Gentiles, or irregular unions preparing for Mary.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A contested scholarly question backed only by a popular Crossway article and Wikipedia; the NIV Cultural Backgrounds Study Bible is cited second-hand through Wikipedia.",
+          "suggestedSource": {
+            "title": "A Critical and Exegetical Commentary on the Gospel according to Saint Matthew, Vol. 1 (ICC)",
+            "author": "W. D. Davies and Dale C. Allison",
+            "publisher": "T&T Clark",
+            "year": 1988
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel"
+        },
+        {
+          "where": "claims[2].position[2]",
+          "statement": "John Nolland: these were simply the women known to be attached to David's line.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Nolland's view is cited only through Wikipedia; cite Nolland directly.",
+          "suggestedSource": {
+            "title": "The Gospel of Matthew (New International Greek Testament Commentary)",
+            "author": "John Nolland",
+            "publisher": "Eerdmans",
+            "year": 2005
+          },
+          "suggestedSourceExistingId": "wikipedia-gospel-of-matthew"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many scholars date the book after the exile, so its welcome to Ruth speaks to debates of that time.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Hedged ('as many scholars think'), but the dating is genuinely split between monarchic and post-exilic, and nothing covers it; consider adding a debated claim.",
+          "suggestedSource": {
+            "title": "Ruth (Interpretation: A Bible Commentary for Teaching and Preaching)",
+            "author": "Katharine Doob Sakenfeld",
+            "publisher": "John Knox Press",
+            "year": 1999
+          },
+          "suggestedSourceExistingId": "jvl-ruth"
+        }
+      ],
+      "sourcesCited": [
+        "crossway-guthrie-family-history",
+        "talmud-yevamot-76b",
+        "wikipedia-genealogy-of-jesus"
+      ]
+    }
+  ]
+}

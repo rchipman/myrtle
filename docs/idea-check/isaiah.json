@@ -1,0 +1,1235 @@
+{
+  "book": "isaiah",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 0,
+    "scriptureSmall": 8,
+    "outside": 66,
+    "unsourced": 6,
+    "inaccurate": 2,
+    "labelIssues": 5,
+    "weakSources": 6,
+    "cleanIdeas": 6
+  },
+  "ideas": [
+    {
+      "id": "come-let-us-reason",
+      "title": "Come, let us reason together",
+      "fingerprint": "e5d4b9c890b2",
+      "summary": "Accurate; one small Micah ref slip; claim[6] overstates Pseudo-Matthew as the first mention of the ox and donkey.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "The same words appear in Micah 4:1-4",
+          "issue": "Isa 2:2-4 parallels Mic 4:1-3; Mic 4:4 (vine and fig tree) has no counterpart in Isaiah 2. claims[7] correctly says Mic 4:1-3.",
+          "suggestedFix": "The same words appear in Micah 4:1-3."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Isaiah 1 is shaped like a courtroom (covenant lawsuit) scene.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Common scholarly genre reading (the 'rib' or covenant lawsuit), presented as framing; unsourced.",
+          "suggestedSource": {
+            "title": "Isaiah 1-39 (Anchor Yale Bible)",
+            "author": "Joseph Blenkinsopp",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-isaiah"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Isaiah 1 (1:1-27) is the haftarah for Shabbat Hazon, the Sabbath before Tisha B'Av, which mourns the temple's fall.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The ox and donkey at the manger come from Isa 1:3; Pseudo-Matthew tells of them and quotes the verse.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "The deeper wording is fine, but claims[6] says they are 'first mentioned' in Pseudo-Matthew (c. 7th c.); Origen already linked Isa 1:3 to the manger and the ox and ass appear in 4th-century Christian art.",
+          "suggestedSource": {
+            "title": "The Birth of the Messiah",
+            "author": "Raymond E. Brown",
+            "publisher": "Doubleday",
+            "year": 1993
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        }
+      ],
+      "sourcesCited": ["wikipedia-haftarah", "wikipedia-isaiah-1"]
+    },
+    {
+      "id": "here-am-i",
+      "title": "Here am I, send me",
+      "fingerprint": "dee27d42d9e1",
+      "summary": "Accurate to Isaiah 6; outside claims well attributed; Rashi on 6:1 could not be confirmed.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "claims[2]",
+          "statement": "Uzziah died about 740 BC.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Seraph comes from a Hebrew root meaning to burn; seraphim may be 'burning ones'.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi: the seraphim covered their faces so as not to look toward the Shechinah.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Maimonides counted ten ranks of angels including seraphim; Pseudo-Dionysius put seraphim in the highest choir.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Isa 6:3 is said daily in the Kedushah of the Amidah.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Eucharistic Sanctus uses Isa 6:3 and was in the Roman prayer by the first half of the 400s.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Rashi pictures God's throne in heaven with the hem of his robe in the temple below.",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The Sefaria page for Rashi on Isa 6:1 did not load, so the heaven/temple split could not be confirmed; worth a quick check of the cited text.",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "rashi-isaiah-6-1",
+        "rashi-isaiah-6-2",
+        "wikipedia-isaiah-6",
+        "wikipedia-sanctus",
+        "wikipedia-seraph",
+        "wikipedia-uzziah"
+      ]
+    },
+    {
+      "id": "sign-of-immanuel",
+      "title": "A sign called Immanuel",
+      "fingerprint": "4fe2ead2b350",
+      "summary": "Mostly sound and fairly balanced; two small wording issues and claim[0] should cite 2 Kings 16.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[1]",
+          "text": "he had already decided to trust Assyria instead",
+          "issue": "Isaiah 7 does not say this; Ahaz's appeal to Assyria is told in 2 Kgs 16:7-9, and that he had 'already' decided before meeting Isaiah is an inference.",
+          "suggestedFix": "Ahaz refused, piously; 2 Kings 16:7 shows him turning to Assyria for help instead."
+        },
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "now speaks of God himself coming to his people",
+          "issue": "Christian reading stated as plain fact; claims[5] marks the meaning of the sign as debated.",
+          "suggestedFix": "For Matthew and for Christians, a sign once given to a frightened king now speaks of God himself coming to his people."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "About 735 BC Rezin and Pekah moved against Ahaz, and Ahaz turned to Assyria.",
+          "claim": 0,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The appeal to Assyria is also in 2 Kgs 16:5-9; the claim could add that ref.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Hebrew almah means a young woman; the pre-Christian Septuagint has parthenos, which Matthew quotes.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Christians read the sign of Jesus; Jewish interpreters read it of a child in Ahaz's day.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-immanuel",
+        "wikipedia-isaiah-7-14",
+        "wikipedia-syro-ephraimite-war"
+      ]
+    },
+    {
+      "id": "unto-us-a-child",
+      "title": "Unto us a child is born",
+      "fingerprint": "9ba256f18c85",
+      "summary": "Accurate; the Assyrian background and the Handel note are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Zebulun and Naphtali were the first lands to suffer when Assyria invaded.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Historical background (Tiglath-pileser III, c. 733-732 BC; compare 2 Kgs 15:29) with no claim or source.",
+          "suggestedSource": {
+            "existing": "wikipedia-isaiah-9"
+          },
+          "suggestedSourceExistingId": "wikipedia-isaiah-9"
+        },
+        {
+          "where": "claims[3]",
+          "statement": "Christians read the child as Jesus; many Jewish interpreters and some scholars read Hezekiah or a royal heir.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Handel's Messiah, first performed in Dublin in 1742, set 'For unto us a child is born'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Accurate but no claim or source.",
+          "suggestedSource": {
+            "title": "Handel: Messiah (Cambridge Music Handbooks)",
+            "author": "Donald Burrows",
+            "publisher": "Cambridge University Press",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-messiah"
+        }
+      ],
+      "sourcesCited": ["wikipedia-davidic-line", "wikipedia-isaiah-9"]
+    },
+    {
+      "id": "shoot-of-jesse",
+      "title": "A shoot from the stump of Jesse",
+      "fingerprint": "a025bd94c0d6",
+      "summary": "Accurate; claims[6] is a scripture cross-reference mislabelled as consensus; one Christian reading is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "claims[6]",
+          "text": "Isaiah 65:25 repeats the picture of the wolf and lamb",
+          "issue": "This is a plain cross-reference that the text itself shows (Isa 65:25 with Isa 11:6-9), labelled consensus with only a Wikipedia source.",
+          "suggestedFix": "Label it scripture with refs Isa 65:25 and Isa 11:6-9."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "The Aramaic Targum reads the king of Isaiah 11 as the Messiah.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Christians often read the Branch as Jesus, the son of David.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Attributed reading with no claim or source.",
+          "suggestedSource": {
+            "existing": "wikipedia-isaiah-11"
+          },
+          "suggestedSourceExistingId": "wikipedia-isaiah-11"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Maimonides took the animal peace as a metaphor; Irenaeus held it will also be true of real animals.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Quaker Edward Hicks painted the Peaceable Kingdom many times in the early 1800s; one count gives 62.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "irenaeus-against-heresies-5-33",
+        "maimonides-kings-12-1",
+        "wikipedia-isaiah-11",
+        "wikipedia-isaiah-65",
+        "wikipedia-peaceable-kingdom"
+      ]
+    },
+    {
+      "id": "morning-star",
+      "title": "How you have fallen, O day star",
+      "fingerprint": "33512702c502",
+      "summary": "Text accurate; body[2] wrongly credits the KJV with making Lucifer a name for the devil; Jewish fallen-angel line overstated.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 1,
+        "labelIssues": 2,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Helel means shining one (the morning star); the Septuagint has Heosphoros, the Vulgate Lucifer.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Through the King James Version, Lucifer became a name for the devil in English.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "good",
+          "note": "Lucifer was a name for the devil through Latin church tradition, and in English well before 1611 (e.g. Chaucer); the KJV only kept the Vulgate word in Isa 14:12, as claims[3] correctly says. Suggested body wording: 'Through the Latin Bible and church tradition Lucifer became a name for the devil, and the King James Version kept it in this verse.'",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Origen (200s) read the fall as the devil's, shaping later Christian imagination.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rabbinic Judaism did not take up the story of fallen angels; Jewish readers kept to the king.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Overstated as flat fact: mainstream rabbinic reading kept to the king, but midrashic works such as Pirkei de-Rabbi Eliezer do tell of fallen angels; soften to 'largely set aside'.",
+          "suggestedSource": {
+            "title": "Encyclopaedia Judaica, 2nd ed., article 'Angels and Angelology'",
+            "author": "",
+            "publisher": "Macmillan Reference USA",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Some scholars see a Canaanite myth of Helel son of Shahar behind the poem; others think of Sargon II, who died in battle unburied.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Correctly attributed, but a contested scholarly point rests only on Wikipedia.",
+          "suggestedSource": {
+            "title": "Isaiah 1-39 (Anchor Yale Bible)",
+            "author": "Joseph Blenkinsopp",
+            "publisher": "Doubleday",
+            "year": 2000
+          },
+          "suggestedSourceExistingId": "wikipedia-isaiah"
+        }
+      ],
+      "sourcesCited": ["wikipedia-isaiah-14", "wikipedia-lucifer"]
+    },
+    {
+      "id": "the-assyrian-came-down",
+      "title": "The Assyrian came down",
+      "fingerprint": "e4ea1fc41a6a",
+      "summary": "Accurate to Isaiah and 2 Kings; historical claims well sourced and the debate fairly set out.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The repeated meeting place sets Hezekiah's trust against Ahaz's reliance on Assyria.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5]",
+          "statement": "Sennacherib's campaign against Judah is dated to about 701 BC from his annals.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Sennacherib's annals claim 46 walled towns and Hezekiah shut in 'like a bird in a cage'.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Herodotus says field mice ate the bows and quivers of Sennacherib's army near Egypt.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[8]",
+          "statement": "Some historians suggest disease or a tribute deal ended the siege.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Byron's 'The Destruction of Sennacherib' (1815) retells the night.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "herodotus-histories-2",
+        "wikipedia-isaiah-36",
+        "wikipedia-sennacheribs-campaign-in-the-levant",
+        "wikipedia-taylor-prism",
+        "wikipedia-the-destruction-of-sennacherib"
+      ]
+    },
+    {
+      "id": "hezekiahs-fifteen-years",
+      "title": "Hezekiah's song and the envoys from Babylon",
+      "fingerprint": "bddf6d259630",
+      "summary": "Accurate; small wording slip on the fig cake, and 'first half of the book' is loose and unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 4,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "deeper[0]",
+          "text": "In Isaiah, the prophet tells the court to put a cake of figs",
+          "issue": "Reads as if only Isaiah has this; 2 Kgs 20:7 also has the fig poultice. What Isaiah lacks is the choice of signs; it places the fig cake at the end (Isa 38:21).",
+          "suggestedFix": "Both accounts have Isaiah order a cake of figs for the king's boil (Isa 38:21; 2 Kgs 20:7)."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Chapter 39 ends the first half of the book; chapter 40 opens a new part.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "A structural (and largely scholarly) division with no claim; chapters 1-39 are more than half of 66, so 'first part' is more exact.",
+          "suggestedSource": {
+            "existing": "wikipedia-deutero-isaiah"
+          },
+          "suggestedSourceExistingId": "wikipedia-deutero-isaiah"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "A rabbinic reading calls the fig cake a miracle within a miracle, since figs would worsen a sore.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A rabbinic tradition cited only from Wikipedia; the primary text would be better.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Sefaria for the Mekhilta de-Rabbi Yishmael on Exod 15:25, which is likely the origin"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Berakhot 10a: Hezekiah cites a tradition from David's house to keep praying even with a sword at one's neck.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Canticle of Ezechias was sung in the Roman Breviary at Tuesday Lauds and in the Office of the Dead.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["talmud-berakhot-10a", "wikipedia-isaiah-38"]
+    },
+    {
+      "id": "comfort-my-people",
+      "title": "Comfort, comfort my people",
+      "fingerprint": "cb668cc6837b",
+      "summary": "Accurate; outside claims (haftarah, Handel, Deutero-Isaiah) correctly stated and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Isaiah 40 is the haftarah of Shabbat Nachamu, the first of seven of consolation.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Handel's Messiah begins with 'Comfort ye' in the KJV wording of Isa 40.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Many modern scholars see ch. 40 as the start of a later section written to exiles; others hold single authorship.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-deutero-isaiah",
+        "wikipedia-haftarah",
+        "wikipedia-isaiah-40",
+        "wikipedia-shabbat-nachamu",
+        "wikipedia-structure-of-handels-messiah"
+      ]
+    },
+    {
+      "id": "light-to-the-nations",
+      "title": "A light to the nations",
+      "fingerprint": "3da31b5a0cce",
+      "summary": "Text accurate; the summary of Jewish readings is oversimplified and the named scholars look like Wikipedia citation artifacts.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "There are four Servant Songs, first set apart by Bernhard Duhm in 1892.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Synoptic baptism accounts echo Isa 42:1.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Rabbinic tradition holds the servant of ch. 42 is Israel or Cyrus.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Oversimplified: the Targum ('my servant the Messiah') and Radak read Isa 42:1 messianically, and Ibn Ezra considers the prophet; say Jewish interpreters have read it as Israel, the prophet, Cyrus or the Messiah.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check Sefaria for the Targum Jonathan and Radak on Isaiah 42:1"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "John Goldingay, John Barton and John Muddiman read the servant as the community of Israel.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Barton and Muddiman are the editors of the Oxford Bible Commentary (which Wikipedia cites), not authors known for this view; naming them as holders looks like a citation artifact.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check the Isaiah 40-66 section author in the Oxford Bible Commentary (Barton and Muddiman, eds., OUP 2001) and Goldingay's Isaiah commentary"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christian tradition reads the songs as speaking of Jesus.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-isaiah-42", "wikipedia-servant-songs"]
+    },
+    {
+      "id": "cyrus-my-anointed",
+      "title": "Cyrus, my anointed",
+      "fingerprint": "534920ae0dea",
+      "summary": "Accurate and balanced; historical, authorship and commentary claims are well attributed and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 9,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Hebrew mashiach (anointed) gives us the word Messiah.",
+          "claim": 1,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "Cyrus founded the Persian Empire and took Babylon about 539 BC.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[1]",
+          "statement": "The Cyrus Cylinder, found at Babylon in 1879, tells of returning gods and peoples; its link to the Jews is debated.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "Many modern scholars assign chs. 40-55 to a later exilic prophet; others hold it is prophecy by Isaiah.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi: every title of greatness is anointing; he cites the Talmud on God speaking to the Messiah about Cyrus.",
+          "claim": 8,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ibn Ezra allowed the anointed one might be the prophet or Cyrus.",
+          "claim": 9,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Septuagint also calls Cyrus 'my anointed'.",
+          "claim": 10,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Josephus says Cyrus read Isaiah's prophecies; the Pontifical Biblical Commission in 1908 rejected multiple authorship arguments.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Doederlein proposed a second prophet about 1775; Duhm made three parts in 1892; recent study stresses the book's unity.",
+          "claim": 7,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "catholic-encyclopedia-isaias",
+        "ibn-ezra-isaiah-45-1",
+        "josephus-antiquities-11-1",
+        "rashi-isaiah-45-1",
+        "wikipedia-achaemenid-empire",
+        "wikipedia-cyrus-cylinder",
+        "wikipedia-cyrus-the-great",
+        "wikipedia-deutero-isaiah",
+        "wikipedia-isaiah-45",
+        "wikipedia-messiah",
+        "wikipedia-servant-songs"
+      ]
+    },
+    {
+      "id": "suffering-servant",
+      "title": "The suffering servant",
+      "fingerprint": "1b9b7ec2759d",
+      "summary": "Accurate; Jewish and Christian readings and the Qumran 'light' reading correctly stated and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Isaiah contains four servant songs, the last and longest being 52:13-53:12.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The servant-as-Israel reading was known in Origen's time and has been the main Jewish view since Rashi.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "At 53:11 the Great Isaiah Scroll and the Septuagint read 'light', missing from the Masoretic Text.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "wikipedia-great-isaiah-scroll",
+        "wikipedia-isaiah-53",
+        "wikipedia-servant-songs"
+      ]
+    },
+    {
+      "id": "come-to-the-waters",
+      "title": "Come to the waters",
+      "fingerprint": "73ac63e8a9dd",
+      "summary": "Accurate; liturgical and literary claims fine.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Isaiah 55:6-56:8 is the haftarah read on fast days.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Isa 55:11 and 40:8 frame chapters 40-55 like bookends.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-haftarah", "wikipedia-isaiah-55"]
+    },
+    {
+      "id": "the-fast-i-choose",
+      "title": "The fast that I choose",
+      "fingerprint": "8c95e9a2383b",
+      "summary": "Accurate on the text; body[0] states a post-exilic setting as fact.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[0]",
+          "text": "The people have come home, but something is still wrong.",
+          "issue": "Isaiah 58 does not say the people have returned from exile; the post-exilic setting is a scholarly dating of chs. 56-66, and traditional readers place it in Isaiah's own day.",
+          "suggestedFix": "Many scholars read this chapter as spoken to exiles who have come home, but something is still wrong."
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[0]",
+          "statement": "Chapter 58 is addressed to exiles who have returned home.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "A post-exilic (Third Isaiah) dating presented as plain fact and unsourced.",
+          "suggestedSource": {
+            "existing": "wikipedia-deutero-isaiah"
+          },
+          "suggestedSourceExistingId": "wikipedia-deutero-isaiah"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Isaiah 57:14-58:14 is the haftarah for the morning of Yom Kippur.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["wikipedia-haftarah"]
+    },
+    {
+      "id": "the-year-of-the-lords-favor",
+      "title": "The year of the LORD's favor",
+      "fingerprint": "7a873b426d26",
+      "summary": "Accurate; Jubilee link, commentators and haftarah all well sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "The year of the LORD's favor recalls the Jubilee of Leviticus 25.",
+          "claim": 2,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ibn Ezra says the speaker is the prophet; Rashi takes anointing as greatness; Luke presents Jesus as the anointed one.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Isaiah 61:10-63:9 is the last of the seven haftarot of consolation before Rosh Hashanah.",
+          "claim": 6,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "ibn-ezra-isaiah-61-1",
+        "rashi-isaiah-61-1",
+        "wikipedia-haftarah",
+        "wikipedia-isaiah-61"
+      ]
+    },
+    {
+      "id": "new-heavens-new-earth",
+      "title": "New heavens and a new earth",
+      "fingerprint": "a753ec5b3b97",
+      "summary": "Accurate overall; body[2] glosses over the grim final verse and slightly misreads who is comforted.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 2,
+        "outside": 4,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "The book closes with the whole world coming to worship.",
+          "issue": "The book's last verse is Isa 66:24 (corpses of the rebels); deeper[1] itself notes the grim ending.",
+          "suggestedFix": "Near its close the book pictures the whole world coming to worship (Isa 66:23), before a last stern word about the rebels."
+        },
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "God will comfort Jerusalem",
+          "issue": "Isa 66:13 says God will comfort 'you' (his people), who will be consoled over (or in) Jerusalem.",
+          "suggestedFix": "As a mother comforts her child, God will comfort his people in Jerusalem."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Rashi gives a figurative reading, then says some hold the new heavens will be literal and that this is correct (Isa 66:22).",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Ibn Ezra reports some read it as if God were creating anew.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Augustine: the world will pass away by being changed, not destroyed.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Isaiah 66 is the haftarah when a Sabbath falls on the New Moon, with verse 23 repeated at the end.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": [
+        "augustine-city-of-god-20",
+        "ibn-ezra-isaiah-65-17",
+        "rashi-isaiah-65-17",
+        "wikipedia-haftarah"
+      ]
+    }
+  ]
+}

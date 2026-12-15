@@ -1,0 +1,1174 @@
+{
+  "book": "job",
+  "checked": "2026-12-11",
+  "commit": "f07283b",
+  "totals": {
+    "ideas": 16,
+    "scriptureFix": 1,
+    "scriptureSmall": 3,
+    "outside": 53,
+    "unsourced": 31,
+    "inaccurate": 4,
+    "labelIssues": 4,
+    "weakSources": 6,
+    "cleanIdeas": 1
+  },
+  "ideas": [
+    {
+      "id": "a-man-in-uz",
+      "title": "A man in the land of Uz",
+      "fingerprint": "7af1b06be904",
+      "summary": "Accurate to Job 1 and Ezek 14; one slip on the Septuagint genealogy (great-grandson, not grandson, of Esau) and several unsourced rabbinic details.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 4,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The Talmud debates whether Job lived (parable vs real) and in which era, from Abraham to the return from exile.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "In Bava Batra 15a Rava links Uz to the spies' question about trees (eitz).",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. The Talmud source cited in claims[3] covers it.",
+          "suggestedSource": {
+            "existing": "talmud-bava-batra-14b-15a"
+          },
+          "suggestedSourceExistingId": "talmud-bava-batra-14b-15a"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Maimonides read the name Uz as an imperative, 'take counsel'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. The Guide 3:22 source cited in claims[3] covers it.",
+          "suggestedSource": {
+            "existing": "maimonides-guide-3-22"
+          },
+          "suggestedSourceExistingId": "maimonides-guide-3-22"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Septuagint's closing note makes Job a grandson of Esau and king of Edom, the Jobab of Gen 36:33.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "The LXX appendix makes Job son of Zerah (Zare), a grandson of Esau, so Job is Esau's great-grandson ('fifth from Abraham'); Gen 36:13,33 agree. Unsourced.",
+          "suggestedSource": {
+            "title": "A New English Translation of the Septuagint (NETS), Iob",
+            "author": "Albert Pietersma and Benjamin G. Wright (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-septuagint"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many Christians and Jews have set Job in the patriarchal age because of his long life, flocks and family sacrifices.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Ezekiel's mention shows Job's story was known before about 590 BC.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. The date of Ezekiel 14 (c. 592-591 BC) needs a source.",
+          "suggestedSource": {
+            "title": "The Book of Ezekiel, Chapters 1-24 (NICOT)",
+            "author": "Daniel I. Block",
+            "publisher": "Eerdmans",
+            "year": 1997
+          },
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+        },
+        {
+          "where": "claims[3].position[1]",
+          "statement": "Maimonides called Job a parable; many modern scholars think an Israelite poet built the book on an old legend.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The modern-scholarship half rests only on Wikipedia; add a standard commentary.",
+          "suggestedSource": {
+            "title": "Job (Anchor Bible 15)",
+            "author": "Marvin H. Pope",
+            "publisher": "Doubleday",
+            "year": 1965
+          },
+          "suggestedSourceExistingId": "je-job"
+        }
+      ],
+      "sourcesCited": [
+        "je-job",
+        "maimonides-guide-3-22",
+        "talmud-bava-batra-14b-15a",
+        "wikipedia-book-of-job"
+      ]
+    },
+    {
+      "id": "does-job-fear-god-for-nothing",
+      "title": "Does Job fear God for nothing?",
+      "fingerprint": "3fa6992d45de",
+      "summary": "Accurate to Job 1-2; the rabbinic 'evil inclination, not a real being' reading is over-attributed to the Talmud and rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 5,
+        "unsourced": 2,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Hebrew ha-satan, with the article, means 'the adversary/accuser', a prosecutor in God's court.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The Septuagint rendered ha-satan as diabolos, source of 'devil'; later readers saw the devil in him.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Many rabbis, following the Talmud and Maimonides, read the satan as the evil inclination rather than a real being.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "weak",
+          "note": "Bava Batra 16a identifies Satan with the evil inclination and the angel of death but still portrays an active being; the 'not a real being' reading is Maimonides' (Guide 3:22), not the Talmud's; position[2] cites only Wikipedia.",
+          "suggestedSource": {
+            "existing": "maimonides-guide-3-22"
+          },
+          "suggestedSourceExistingId": "maimonides-guide-3-22"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A midrash says Satan envied Job's success and spoke against him in heaven.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. The Jewish Encyclopedia 'Job' article (already cited) reports this.",
+          "suggestedSource": {
+            "existing": "je-job"
+          },
+          "suggestedSourceExistingId": "je-job"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The same Hebrew word, hinnam, is used in 1:9 ('for nothing') and 2:3 ('without cause').",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Job 1-20 (Word Biblical Commentary 17)",
+            "author": "David J. A. Clines",
+            "publisher": "Word Books",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "je-job"
+        }
+      ],
+      "sourcesCited": ["je-job", "wikipedia-book-of-job", "wikipedia-satan"]
+    },
+    {
+      "id": "the-lord-gave",
+      "title": "The LORD gave, and the LORD has taken away",
+      "fingerprint": "c7193be3874d",
+      "summary": "Accurate to Job 1:13-2:10; reception and Hebrew notes in deeper are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "Job 1:21 is read at Jewish funerals and in the Book of Common Prayer burial service.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "The Jewish Way in Death and Mourning",
+            "author": "Maurice Lamm",
+            "publisher": "Jonathan David",
+            "year": 1969
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Septuagint gives Job's wife a longer speech; the Testament of Job says she sold her hair for bread; older commentators were hard on her.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. claims[4] covers the Testament of Job only for its patience theme.",
+          "suggestedSource": {
+            "title": "Testament of Job (trans. R. P. Spittler), in The Old Testament Pseudepigrapha, vol. 1",
+            "author": "James H. Charlesworth (ed.)",
+            "publisher": "Doubleday",
+            "year": 1983
+          },
+          "suggestedSourceExistingId": "wikipedia-testament-of-job"
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The Testament of Job (c. 1st century BC/AD) makes patience its theme; Satan fails because Job is patient.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "'Curse' in 1:11 and 2:9 is the Hebrew word 'bless', used as a euphemism.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Job 1-20 (Word Biblical Commentary 17)",
+            "author": "David J. A. Clines",
+            "publisher": "Word Books",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "je-job"
+        }
+      ],
+      "sourcesCited": ["wikipedia-testament-of-job"]
+    },
+    {
+      "id": "seven-days-of-silence",
+      "title": "Seven days of silence",
+      "fingerprint": "ae41a847daee",
+      "summary": "Accurate to Job 2:11-13; shiva custom, mourning customs and Naamah's location are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Jewish shiva custom has visitors wait for the mourner to speak first, a rule traced to Job's friends.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. The rule is in b. Moed Katan 28b, derived from Job 3:1.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Moed Katan 28b (William Davidson Edition)",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The location of Naamah (Zophar's home) is unknown.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "The Anchor Bible Dictionary (entries 'Naamathite', 'Zophar')",
+            "author": "David Noel Freedman (ed.)",
+            "publisher": "Doubleday",
+            "year": 1992
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Tearing robes, throwing dust and sitting on the ground were usual mourning signs in the ancient Near East.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "A Time to Mourn, a Time to Dance: The Expression of Grief and Joy in Israelite Religion",
+            "author": "Gary A. Anderson",
+            "publisher": "Pennsylvania State University Press",
+            "year": 1991
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "may-the-day-perish",
+      "title": "May the day of my birth perish",
+      "fingerprint": "534d6311f740",
+      "summary": "Mostly accurate; body[2] says God never scolds Job's words, but 38:2 and 40:2,8 do rebuke him; 3:8 is slightly misread.",
+      "counts": {
+        "scriptureFix": 1,
+        "scriptureSmall": 2,
+        "outside": 1,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "fix",
+          "where": "body[2]",
+          "text": "but God never does",
+          "issue": "God does challenge Job's words: 'Who is this who obscures My counsel by words without knowledge?' (38:2; cf. 40:2, 40:8). He never condemns Job as the friends do, and commends him in 42:7, but 'never' overstates.",
+          "suggestedFix": "The friends will soon scold Job for words like these. God later challenges him (38:2), but never condemns him as they do, and at the end says Job spoke rightly about him."
+        },
+        {
+          "kind": "small",
+          "where": "deeper[2]",
+          "text": "Job asks those who curse days to rouse Leviathan",
+          "issue": "In 3:8 Job asks that those who curse the day (who are 'prepared to rouse Leviathan') curse that night; he does not ask them to rouse Leviathan.",
+          "suggestedFix": "Job calls on 'those who curse the day, those prepared to rouse Leviathan' to curse his birth night (3:8)."
+        },
+        {
+          "kind": "small",
+          "where": "card",
+          "text": "asks God why light is given to the miserable",
+          "issue": "In Job 3 Job speaks about God in the third person (3:20, 3:23); he does not address God until later speeches (e.g. 7:17-21, 10:2).",
+          "suggestedFix": "...and asks why light is given to the miserable."
+        }
+      ],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "About a third of the Psalms are laments.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Praise and Lament in the Psalms",
+            "author": "Claus Westermann",
+            "publisher": "John Knox Press",
+            "year": 1981
+          },
+          "suggestedSourceExistingId": "je-psalms"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "the-friends-neat-answer",
+      "title": "The friends' neat answer",
+      "fingerprint": "063926b09c8c",
+      "summary": "Accurate to the friends' speeches and 42:7; Maimonides reading is correctly sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": true,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Maimonides matched Eliphaz, Bildad and Zophar with distinct views of providence.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["maimonides-guide-3-23"]
+    },
+    {
+      "id": "a-mediator-between-us",
+      "title": "If only there were a mediator",
+      "fingerprint": "b32e8f79cf6d",
+      "summary": "Accurate to Job 9, 13, 16 and 33; no outside point is sourced, and the 'Jewish readers' attribution is uncertain.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 3,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Christians hear a longing for Christ; Jewish readers have often heard a heavenly advocate or Job's own cry before God.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "unsure",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced reception claim; medieval Jewish commentators mostly took the witness of 16:19 to be God, while 'Job's own cry' as witness is mainly a modern scholarly reading.",
+          "suggestedSource": {
+            "title": "Job 1-20 (Word Biblical Commentary 17)",
+            "author": "David J. A. Clines",
+            "publisher": "Word Books",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "je-job"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "The KJV renders 9:33 'daysman', an umpire who named the day for a hearing.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Oxford English Dictionary, 2nd ed. (entry 'daysman')",
+            "author": "",
+            "publisher": "Oxford University Press",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Job 13:15 has a written/read (ketiv/qere) variant: 'I have no hope' vs 'I will hope in Him'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Job 1-20 (Word Biblical Commentary 17)",
+            "author": "David J. A. Clines",
+            "publisher": "Word Books",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "je-job"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "i-know-that-my-redeemer-lives",
+      "title": "I know that my Redeemer lives",
+      "fingerprint": "7a6635e904c1",
+      "summary": "Accurate and fairly balanced on 19:25-26; the contested readings lean on Wikipedia, and two deeper notes are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 7,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 2
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Hebrew goel: the kinsman who bought back land, freed a relative or took up a wronged person's cause.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[4]",
+          "statement": "The goel is read as God, a heavenly advocate, or Christ.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "body[2]",
+          "statement": "19:26 is read as resurrection hope or as vindication in this life; the Hebrew is hard.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Both positions of claims[5] cite only Wikipedia for a contested philological point; add a standard commentary.",
+          "suggestedSource": {
+            "title": "Job 1-20 (Word Biblical Commentary 17)",
+            "author": "David J. A. Clines",
+            "publisher": "Word Books",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "je-job"
+        },
+        {
+          "where": "claims[5].position[0]",
+          "statement": "The Septuagint adds a line (42:17a) that Job will rise again.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "A text-critical fact cited only to Wikipedia; cite the LXX itself.",
+          "suggestedSource": {
+            "title": "A New English Translation of the Septuagint (NETS), Iob",
+            "author": "Albert Pietersma and Benjamin G. Wright (eds.)",
+            "publisher": "Oxford University Press",
+            "year": 2007
+          },
+          "suggestedSourceExistingId": "wikipedia-septuagint"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Handel's Messiah opens Part III with 'I know that my Redeemer liveth', setting Job 19:25-26 with 1 Cor 15.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The line is carved on many gravestones.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "",
+            "note": "no confident source; check a reference on funerary inscriptions or drop"
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some think 19:24 means letters cut in rock and filled with lead.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Job (Anchor Bible 15)",
+            "author": "Marvin H. Pope",
+            "publisher": "Doubleday",
+            "year": 1965
+          },
+          "suggestedSourceExistingId": "je-job"
+        }
+      ],
+      "sourcesCited": [
+        "je-goel",
+        "je-job-the-book-of",
+        "wikipedia-book-of-job",
+        "wikipedia-job-19",
+        "wikipedia-messiah-part-iii"
+      ]
+    },
+    {
+      "id": "why-do-the-wicked-live-on",
+      "title": "Why do the wicked live on?",
+      "fingerprint": "53dad19055d2",
+      "summary": "Accurate to Job 21, 24 and 27; Bildad's last speech is five verses (chapter of six); third-cycle debate is fairly labelled and sourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 1,
+        "outside": 1,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [
+        {
+          "kind": "small",
+          "where": "body[2]",
+          "text": "Bildad says only six verses",
+          "issue": "Job 25 has six verses, but 25:1 is the narrator's heading; Bildad speaks five (25:2-6). claims[2] has the same slip.",
+          "suggestedFix": "Bildad's last speech is only five verses (Job 25:2-6). Also claims[2]: 'Bildad's third speech fills only six verses, chapter 25.'"
+        }
+      ],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Some scholars think chapters 24-27 were disordered; others think the friends run out of words; some give 26 to Bildad and 27:13-23 to Zophar.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["je-job-the-book-of", "wikipedia-book-of-job"]
+    },
+    {
+      "id": "where-wisdom-is-found",
+      "title": "Where can wisdom be found?",
+      "fingerprint": "d7a13319152c",
+      "summary": "Accurate to Job 28; speaker debate labelled and sourced; mining archaeology is unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Job 28 (the 'Hymn to Wisdom') is a separate poem; scholars debate whether Job or the narrator speaks.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Copper was mined in the Arabah at Timna and Faynan, in lands tied to Edom.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "New Insights into the Iron Age Archaeology of Edom, Southern Jordan",
+            "author": "Thomas E. Levy, Mohammad Najjar and Erez Ben-Yosef (eds.)",
+            "publisher": "Cotsen Institute of Archaeology Press, UCLA",
+            "year": 2014
+          },
+          "suggestedSourceExistingId": "wikipedia-edom"
+        }
+      ],
+      "sourcesCited": ["wikipedia-book-of-job"]
+    },
+    {
+      "id": "here-is-my-signature",
+      "title": "Here is my signature",
+      "fingerprint": "fafe5e07970e",
+      "summary": "Accurate to Job 29-31; the taw note and Egyptian comparison are unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[1]",
+          "statement": "Job's 'signature' in 31:35 is Hebrew taw, the last letter, once written like an X.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Job 21-37 (Word Biblical Commentary 18A)",
+            "author": "David J. A. Clines",
+            "publisher": "Thomas Nelson",
+            "year": 2006
+          },
+          "suggestedSourceExistingId": "je-job"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Egyptian 'negative confessions' listed wrongs the dead had not done; Job 31 resembles them.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. These are Book of the Dead ch. 125, usually on papyri placed in tombs.",
+          "suggestedSource": {
+            "title": "Journey through the Afterlife: Ancient Egyptian Book of the Dead",
+            "author": "John H. Taylor (ed.)",
+            "publisher": "British Museum Press",
+            "year": 2010
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "elihu-speaks-up",
+      "title": "Elihu speaks up",
+      "fingerprint": "d880f4070420",
+      "summary": "Accurate to Job 32-37; authorship debate and Maimonides well sourced; Testament of Job note unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 3,
+        "unsourced": 1,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Many scholars think Elihu's speeches were added later; others (e.g. Budde) think they belong to the author's plan.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Maimonides held Elihu added the interceding angel and was younger but wiser.",
+          "claim": 3,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "The Testament of Job treats Elihu as inspired by Satan.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "existing": "wikipedia-testament-of-job"
+          },
+          "suggestedSourceExistingId": "wikipedia-testament-of-job"
+        }
+      ],
+      "sourcesCited": [
+        "je-job-the-book-of",
+        "maimonides-guide-3-23",
+        "wikipedia-book-of-job",
+        "wikipedia-elihu-job"
+      ]
+    },
+    {
+      "id": "out-of-the-whirlwind",
+      "title": "Out of the whirlwind",
+      "fingerprint": "1c33f81803b9",
+      "summary": "Accurate to Job 38-39; the Nebra sky disc aside rests on a contested date and an unsourced link.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 2,
+        "inaccurate": 0,
+        "labelIssues": 1,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "deeper[0]",
+          "statement": "William Blake made 'the morning stars sang together' one of his famous Job engravings.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Blake's Job: William Blake's Illustrations of the Book of Job",
+            "author": "S. Foster Damon",
+            "publisher": "Brown University Press",
+            "year": 1966
+          },
+          "suggestedSourceExistingId": "wikipedia-blake-job"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Pleiades may be the seven-star group on the Nebra sky disc, made in Germany around the time of the patriarchs.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "disputed",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "Unsourced; the disc's Early Bronze Age date (c. 1800-1600 BC) has been challenged, and 'the time of the patriarchs' assumes a contested chronology; say 'dated by most to about 1600 BC'.",
+          "suggestedSource": {
+            "title": "Nebra Sky Disc (museum collection page)",
+            "author": "",
+            "publisher": "Landesmuseum fuer Vorgeschichte Halle (State Museum of Prehistory)",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-nebra-sky-disc"
+        }
+      ],
+      "sourcesCited": []
+    },
+    {
+      "id": "behemoth-and-leviathan",
+      "title": "Behemoth and Leviathan",
+      "fingerprint": "e1c1ba628fa3",
+      "summary": "Accurate to Job 40-41; the hippo/crocodile view dates from the 1600s (Bochart), not the 1800s; deeper reception notes unsourced.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 6,
+        "unsourced": 4,
+        "inaccurate": 1,
+        "labelIssues": 0,
+        "weakSources": 0
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "Behemoth and Leviathan are read as hippopotamus and crocodile, or as chaos monsters like Ugaritic Lotan.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        },
+        {
+          "where": "claims[5].position[0]",
+          "statement": "Many scholars since the 1800s identify Behemoth with the hippopotamus and Leviathan with the crocodile.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "inaccurate",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "The identification goes back at least to Samuel Bochart's Hierozoicon (1663); say 'since the 1600s'.",
+          "suggestedSource": null
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "The Talmud says the righteous will feast on Leviathan at the end of days.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Babylonian Talmud, Bava Batra 74b-75a (William Davidson Edition)",
+            "author": "",
+            "publisher": "Sefaria",
+            "year": 2017
+          },
+          "suggestedSourceExistingId": "wikipedia-babylon"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "Christian writers often made Leviathan a figure of the devil.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Moralia in Job (Morals on the Book of Job)",
+            "author": "Gregory the Great",
+            "publisher": "",
+            "year": null
+          },
+          "suggestedSourceExistingId": "wikipedia-moralia-in-job"
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Hobbes named Leviathan (1651) after the creature 'king over all the proud'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. Hobbes cites Job 41 in Leviathan ch. 28.",
+          "suggestedSource": {
+            "title": "Leviathan (ch. 28)",
+            "author": "Thomas Hobbes",
+            "publisher": "Andrew Crooke",
+            "year": 1651
+          },
+          "suggestedSourceExistingId": null
+        },
+        {
+          "where": "deeper[2]",
+          "statement": "Some creationists say Behemoth was a dinosaur; most scholars reject this.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "existing": "wikipedia-behemoth"
+          },
+          "suggestedSourceExistingId": "wikipedia-behemoth"
+        }
+      ],
+      "sourcesCited": [
+        "je-job-the-book-of",
+        "wikipedia-behemoth",
+        "wikipedia-leviathan"
+      ]
+    },
+    {
+      "id": "now-my-eyes-have-seen-you",
+      "title": "Now my eyes have seen You",
+      "fingerprint": "efc8ce6f667b",
+      "summary": "Accurate to Job 42:1-6; 42:6 readings are fairly labelled but the philology rests only on Wikipedia.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 2,
+        "unsourced": 0,
+        "inaccurate": 0,
+        "labelIssues": 0,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[2]",
+          "statement": "The Hebrew of 42:6 is hard: 'despise' has no object, and nicham can mean 'I am comforted' about dust and ashes.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "Contested philology cited only to Wikipedia, whose article does not give the 'comforted' rendering; cite a commentary.",
+          "suggestedSource": {
+            "title": "Job 38-42 (Word Biblical Commentary 18B)",
+            "author": "David J. A. Clines",
+            "publisher": "Thomas Nelson",
+            "year": 2011
+          },
+          "suggestedSourceExistingId": "je-job"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Maimonides read 42:5-6 as Job passing from knowledge by tradition to true knowledge of God.",
+          "claim": 4,
+          "sourced": true,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "good",
+          "note": "",
+          "suggestedSource": null
+        }
+      ],
+      "sourcesCited": ["maimonides-guide-3-23", "wikipedia-book-of-job"]
+    },
+    {
+      "id": "my-servant-job-will-pray",
+      "title": "My servant Job will pray for you",
+      "fingerprint": "0530ab4eb2a3",
+      "summary": "Accurate to Job 42:7-17 and Jas 5:11; the 'Jewish reading' of the children is misattributed, and the Aquinas source is a popular essay.",
+      "counts": {
+        "scriptureFix": 0,
+        "scriptureSmall": 0,
+        "outside": 4,
+        "unsourced": 3,
+        "inaccurate": 1,
+        "labelIssues": 1,
+        "weakSources": 1
+      },
+      "clean": false,
+      "scripture": [],
+      "outside": [
+        {
+          "where": "body[1]",
+          "statement": "Daughters inheriting alongside brothers was rare.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point. (contrast Num 27:8, where daughters inherit only without sons).",
+          "suggestedSource": {
+            "title": "Job 38-42 (Word Biblical Commentary 18B)",
+            "author": "David J. A. Clines",
+            "publisher": "Thomas Nelson",
+            "year": 2011
+          },
+          "suggestedSourceExistingId": "je-job"
+        },
+        {
+          "where": "body[2]",
+          "statement": "Aquinas held the book shows human affairs ruled by providence; many scholars say it refuses a neat formula.",
+          "claim": 5,
+          "sourced": true,
+          "assessment": "disputed",
+          "labelOk": true,
+          "sourceFit": "weak",
+          "note": "The Aquinas position cites only a popular magazine essay; cite his commentary itself.",
+          "suggestedSource": {
+            "title": "The Literal Exposition on Job: A Scriptural Commentary Concerning Providence",
+            "author": "Thomas Aquinas, trans. Anthony Damico",
+            "publisher": "Scholars Press",
+            "year": 1989
+          },
+          "suggestedSourceExistingId": "wikipedia-ur"
+        },
+        {
+          "where": "deeper[0]",
+          "statement": "Jemimah means 'dove', Keziah 'cassia', Keren-happuch 'horn of eye paint'.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "widely-held",
+          "labelOk": true,
+          "sourceFit": "none",
+          "note": "Unsourced: no claim covers this outside point.",
+          "suggestedSource": {
+            "title": "Job 38-42 (Word Biblical Commentary 18B)",
+            "author": "David J. A. Clines",
+            "publisher": "Thomas Nelson",
+            "year": 2011
+          },
+          "suggestedSourceExistingId": "je-job"
+        },
+        {
+          "where": "deeper[1]",
+          "statement": "A common Jewish and Christian reading: the first children were not lost forever, so Job's children were doubled too.",
+          "claim": null,
+          "sourced": false,
+          "assessment": "inaccurate",
+          "labelOk": false,
+          "sourceFit": "none",
+          "note": "The afterlife reading is a Christian one; Jewish tradition (Targum, Rashi on 42:13 'shivanah') more often reads fourteen sons, and the Jewish Encyclopedia reports the doubled sons; reword as 'many Christian readers'.",
+          "suggestedSource": {
+            "existing": "je-job"
+          },
+          "suggestedSourceExistingId": "je-job"
+        }
+      ],
+      "sourcesCited": [
+        "je-job-the-book-of",
+        "livingbulwark-aquinas-job",
+        "wikipedia-book-of-job"
+      ]
+    }
+  ]
+}

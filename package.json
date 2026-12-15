@@ -22,6 +22,7 @@
     "import:bible": "tsx scripts/import-bible.ts",
     "import:names": "tsx scripts/import-names.ts",
     "validate": "tsx scripts/validate/validate.ts",
+    "idea-check": "tsx scripts/idea-check/apply.ts",
     "validate:quizzes": "tsx scripts/validate/quiz-llm.ts",
     "quiz:decide": "tsx scripts/validate/quiz-decide.ts",
     "check:licenses": "tsx scripts/check/licenses.ts",
