@@ -519,7 +519,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "The date is right, but Esther's three-day fast fell in Nisan (3:12; 4:16), and traditions differ on whether the 13 Adar fast recalls it or the Jews' fast before the fighting (9:31); say 'traditionally linked to'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[2] keeps the date but now says tradition links the fast with Esther's, rather than that it is kept in memory of it (her three-day fast fell in Nisan, Esth 3:12; 4:16).",
+              "by": "opus",
+              "at": "2026-12-15T18:04:06.304Z"
+            }
+          }
         }
       ],
       "sourcesCited": [

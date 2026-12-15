@@ -219,7 +219,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Many commentators read 2,300 full days (and some traditions years); deeper[2]'s 'often read' is fine, but claims[5] says 'most often' under a consensus label; relabel debated or say 'often'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[5] now says 'often read' instead of 'most often read', matching deeper[2]; the consensus label stays for the rededication date.",
+              "by": "opus",
+              "at": "2026-12-15T18:03:56.586Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -822,7 +830,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "deeper[0] attributes it to many scholars, but claims[3] states it flatly under a consensus label; others read 'many' inclusively (cf. John 5:28-29 cited in deeper[2]); relabel debated.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[3] is now debated with two positions (not everyone; a multitude, perhaps all), and deeper[0] adds one clause for the second. The second cites Barnes' Notes on Dan 12:2 (opened: 'Not a few interpreters... have understood this in the sense of all'), new source barnes-daniel-12.",
+              "by": "opus",
+              "at": "2026-12-15T18:03:55.416Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

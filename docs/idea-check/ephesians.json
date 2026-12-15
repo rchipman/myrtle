@@ -199,7 +199,15 @@
             "publisher": "Word Books",
             "year": 1990
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[2] now says the first readers 'probably included the church in Ephesus' ('in Ephesus' at 1:1 is missing from P46, Sinaiticus and Vaticanus, and many take it as a circular letter).",
+              "by": "opus",
+              "at": "2026-12-15T18:05:25.594Z"
+            }
+          }
         },
         {
           "where": "body[2]",
