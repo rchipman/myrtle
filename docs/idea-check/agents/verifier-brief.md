@@ -27,6 +27,10 @@ and do not commit. Your only output file is the verdicts file the prompt names.
      instead, is the new text accurate and supported by the sources it cites? If the action is
      `kept`, does the cited source really say it? If `stale`, is the statement really gone or
      already fixed?
+   - Pass 4 (small scripture notes): read the passage with `npm run -s verse -- "<ref>"`.
+     Does the text now tell it right (order of events, who speaks, the reference covers
+     what it says)? If the action is `kept`, is the writer right that the note was wrong?
+     Did the fix change anything beyond what the note needed?
    - Any pass: did the fix introduce a new error, an invented citation, or a quote that is not
      the BSB word for word (check with `npm run -s verse -- "<ref>"` if a Bible quote changed)?
 4. A page that will not load is not a pass: say so and fail it, unless another cited source
