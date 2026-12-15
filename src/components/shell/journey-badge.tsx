@@ -18,7 +18,7 @@ import {
   showReadingSheet,
 } from "@/components/myrtle/reading-settings";
 import { ArtSettingsSheet } from "@/components/myrtle/art-settings";
-import { JourneyMenuPanel, ReviewPip } from "./journey-menu";
+import { JourneyMenuPanel } from "./journey-menu";
 import {
   useJourney,
   useJourneyData,
@@ -68,7 +68,6 @@ export function JourneyBadge({
   };
   const along = lv?.along ?? 0;
   const next = lv?.next;
-  const reviewReady = !!(s && j?.canReview && j.pending.length > 0);
   // Equal 2px bands inside the 42px pill (Rob, 2026-12-06): margin from the
   // pill's edge, the ring, the gap to the medallion. Phones the same.
   const band = 2;
@@ -114,7 +113,7 @@ export function JourneyBadge({
         aria-expanded={open}
         aria-label={
           s
-            ? `${JOURNEY.label}: ${name ? `${name}, ` : ""}${s.traveler}, level ${s.order}, ${j!.xp.total} XP${next ? `, ${lv!.toNext} XP to the next level` : ""}${reviewReady ? ", a review is ready" : ""}. Menu`
+            ? `${JOURNEY.label}: ${name ? `${name}, ` : ""}${s.traveler}, level ${s.order}, ${j!.xp.total} XP${next ? `, ${lv!.toNext} XP to the next level` : ""}. Menu`
             : `${JOURNEY.label} menu`
         }
         className={cn(
@@ -150,9 +149,6 @@ export function JourneyBadge({
               />
             )}
           </span>
-          {reviewReady ? (
-            <ReviewPip className="absolute top-0 right-0" />
-          ) : null}
         </span>
         {compact ? null : s ? (
           <span aria-hidden className="flex flex-col items-start leading-none">

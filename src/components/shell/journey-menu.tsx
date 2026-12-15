@@ -15,7 +15,7 @@ import {
   Headphones,
   Image as ImageIcon,
   ScrollText,
-  Plus,
+  History,
 } from "lucide-react";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { levelStanding } from "@/lib/progress/levels";
@@ -53,6 +53,8 @@ export function JourneyMenuPanel({
   const portrait = usePortrait(lv?.level ?? 1);
   const s = lv && { traveler: lv.here.title, order: lv.level, portrait };
   const next = lv?.next;
+  const progress = useProgress();
+  const scholar = !!progress && readerMode(progress) === "scholar";
   return (
     <div className="flex flex-col gap-1 p-2 font-ui text-sm text-ink">
       <Link
@@ -82,15 +84,19 @@ export function JourneyMenuPanel({
           </span>
         </span>
       </Link>
-      {s && j && j.canReview && j.pending.length > 0 ? (
+      {/* Scholar only, and quiet: in Explorer a review waits on My Journey
+          and at path steps (Rob, 2026-12-15) */}
+      {s && j && scholar && j.canReview && j.pending.length > 0 ? (
         <Link
           href="/journey/review"
           onClick={onNavigate}
-          className={cn(ROW, "border border-gilt/60 py-2")}
+          className={cn(ROW, "py-2")}
         >
-          <span className="grid size-6 shrink-0 place-items-center">
-            <ReviewPip size="md" />
-          </span>
+          <History
+            aria-hidden
+            className="size-4.5 shrink-0 text-ink-muted"
+            strokeWidth={1.75}
+          />
           <span className="flex min-w-0 flex-1 flex-col">
             <span>A review is ready</span>
             <span className="text-xs text-ink-muted">
@@ -291,34 +297,5 @@ function ModeToggle() {
             : "Scholar: answer a chapter's questions to pass it",
       }))}
     />
-  );
-}
-
-/**
- * The "something to spend" mark from role-playing games, a gold circle with a
- * plus (Rob, 2026-12-07): on the My Journey badge's medallion and its menu
- * row whenever a review is ready.
- */
-export function ReviewPip({
-  size = "sm",
-  className,
-}: {
-  size?: "sm" | "md" | "lg";
-  className?: string;
-}) {
-  return (
-    <span
-      aria-hidden
-      className={cn(
-        "grid place-items-center rounded-full bg-gilt text-surface-raised shadow-[0_1px_3px_rgb(40_25_10_/_0.45)] ring-2 ring-surface-raised",
-        { sm: "size-3.5", md: "size-5", lg: "size-6" }[size],
-        className,
-      )}
-    >
-      <Plus
-        strokeWidth={3.5}
-        className={{ sm: "size-2", md: "size-3", lg: "size-3.5" }[size]}
-      />
-    </span>
   );
 }

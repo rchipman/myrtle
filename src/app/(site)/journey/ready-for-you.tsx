@@ -62,13 +62,13 @@ export function ReadyForYou({
             ? `${bookName(m.of)} deck review`
             : m.kind === "cards"
               ? `Review of your ${m.of} cards`
-              : "Your next stop's review",
+              : "A look back at your cards",
         detail:
           m.kind === "book"
             ? "Every card in the book collected: a short review of them"
             : m.kind === "cards"
               ? "A short review of the cards you've collected"
-              : "A short review opens the way to your next stop",
+              : "You reached a new stop: a short review of your cards",
       });
 
   for (const b of books ?? []) {

@@ -5,7 +5,7 @@
  * and how far to the next; and once, after a level up, its new portraits.
  */
 import { Lock, Pencil } from "lucide-react";
-import { type ReactNode, useCallback, useId, useState } from "react";
+import { useCallback, useId, useState } from "react";
 import { Portrait } from "@/components/myrtle/portrait";
 import { Popover } from "@/components/progress/progress-pop";
 import { cn } from "@/lib/cn";
@@ -17,14 +17,7 @@ import { PANEL_RAISED } from "@/lib/ui";
 import { NameSetting } from "@/components/myrtle/name-setting";
 
 /** The reader's portrait; pressed, their name and the picker of every portrait their levels open. */
-export function PortraitPicker({
-  level,
-  children,
-}: {
-  level: number;
-  /** Laid over the portrait (the review pip). */
-  children?: ReactNode;
-}) {
+export function PortraitPicker({ level }: { level: number }) {
   const picked = usePortrait(level);
   const [anchor, setAnchor] = useState<HTMLElement | null>(null);
   const id = useId();
@@ -47,7 +40,6 @@ export function PortraitPicker({
           <Pencil className="size-3.5" aria-hidden />
         </span>
       </button>
-      {children}
       {anchor && (
         <Popover
           id={id}

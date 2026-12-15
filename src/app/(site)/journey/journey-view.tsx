@@ -21,7 +21,6 @@ import { OpeningBook } from "@/components/progress/book-open";
 import { TIER_LABEL } from "@/lib/progress/chapters";
 import type { DeckArt } from "@/components/myrtle/deck";
 import { Button, ButtonLink } from "@/components/myrtle/button";
-import { ReviewPip } from "@/components/shell/journey-menu";
 import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { ArtSettingsControls } from "@/components/myrtle/art-settings";
 import { PassportShelf } from "@/components/path/passport-shelf";
@@ -310,13 +309,11 @@ function Hub({
       ? {
           href: cardsWaiting ? "/journey/review" : "/journey/due",
           count: due,
-          detail: j.waiting
-            ? "Your next stop is ready: a short review opens the way"
-            : cardsWaiting
-              ? "A short review of your cards is ready"
-              : due === 1
-                ? "1 question is ready"
-                : `${due} questions are ready`,
+          detail: cardsWaiting
+            ? "A short review of your cards is ready"
+            : due === 1
+              ? "1 question is ready"
+              : `${due} questions are ready`,
         }
       : undefined;
   // the awards page shows the usage awards alone now
@@ -331,18 +328,7 @@ function Hub({
         aria-labelledby="who"
         className="-mt-2 flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left"
       >
-        <PortraitPicker level={levelStanding(j.xp.total).level}>
-          {j.canReview && j.pending.length > 0 && (
-            <Link
-              href="/journey/review"
-              aria-label="A review is ready"
-              title="A review is ready"
-              className="absolute top-0 right-0 rounded-full transition-transform hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none"
-            >
-              <ReviewPip size="lg" className="ring-3 ring-page" />
-            </Link>
-          )}
-        </PortraitPicker>
+        <PortraitPicker level={levelStanding(j.xp.total).level} />
         <div className="min-w-0 flex-1">
           <h1 id="who" className="type-headline-l">
             {title}
