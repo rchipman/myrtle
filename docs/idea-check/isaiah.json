@@ -100,13 +100,25 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: claims[6] no longer says the ox and donkey are first mentioned in Pseudo-Matthew; it only reports what that book says, as tradition.",
               "by": "opus",
-              "at": "2026-12-15T18:33:29.824Z"
+              "at": "2026-12-15T18:33:29.824Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "claims[6] no longer says the ox and donkey are first mentioned in Pseudo-Matthew; it only reports that book as tradition, and deeper[1] says 'an early medieval book says' which is accurate.",
+                "at": "2026-12-15T18:41:34.580Z"
+              }
             },
             "3": {
               "action": "fixed",
               "note": "claims[6]: dropped 'first mentioned' (Origen and 4th-century art link the ox and ass to the manger earlier). Now says only that Pseudo-Matthew tells of them worshiping and quotes Isa 1:3, which wikipedia-isaiah-1 shows word for word.",
               "by": "opus",
-              "at": "2026-12-15T18:06:02.617Z"
+              "at": "2026-12-15T18:06:02.617Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wikipedia Isaiah 1 shows Pseudo-Matthew with 'an ox and an ass worshipped him' and quotes Isaiah 1:3; the new claims[6] states just that, labelled tradition, and drops the 'first mentioned' overreach.",
+                "at": "2026-12-15T18:41:35.174Z"
+              }
             }
           }
         }
@@ -487,7 +499,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: body[2] says Lucifer became a name for the devil through Latin church tradition and the KJV only kept it in this verse, as claims[3] says.",
               "by": "opus",
-              "at": "2026-12-15T18:33:30.507Z"
+              "at": "2026-12-15T18:33:30.507Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "body[2] now says Lucifer became a devil name through Latin church tradition and the KJV only kept it in Isa 14:12, matching claims[3] and the Wycliffe-era history; accurate.",
+                "at": "2026-12-15T18:41:35.770Z"
+              }
             }
           }
         },
@@ -853,7 +871,13 @@
               "action": "fixed",
               "note": "deeper[1] and claims[7].positions[0] now say Jewish interpreters have read the servant of Isa 42 as Israel, Cyrus, the prophet or the Messiah. Opened on Sefaria: Targum Jonathan 42:1 ('Behold, my servant, the Messiah') and Ibn Ezra 42:1 ('Most of the commentators refer this expression to the pious Israelites; the Gaon to Cyrus; I to the prophet'). New sources targum-jonathan-isaiah-42-1, ibn-ezra-isaiah-42-1.",
               "by": "opus",
-              "at": "2026-12-15T18:09:06.271Z"
+              "at": "2026-12-15T18:09:06.271Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Sefaria API: Ibn Ezra on Isa 42:1 says most commentators say pious Israelites, the Gaon Cyrus, himself the prophet; Targum Jonathan reads 'my servant, the Messiah'; Wikipedia Isaiah 42 has the Israel/Cyrus and Goldingay, Barton, Muddiman points; deeper[1] and claims[7] match.",
+                "at": "2026-12-15T18:41:36.370Z"
+              }
             }
           }
         },

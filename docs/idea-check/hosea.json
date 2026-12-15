@@ -669,7 +669,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[2] says Ephraim was Israel's leading tribe, not its largest, so it no longer states a disputed size as fact.",
               "by": "opus",
-              "at": "2026-12-15T18:33:29.095Z"
+              "at": "2026-12-15T18:33:29.095Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[2] now says 'leading tribe' instead of largest, which is safe (Num 26 has larger tribes than Ephraim); the other deeper line (four of the next five kings killed) is also correct.",
+                "at": "2026-12-15T18:41:33.392Z"
+              }
             }
           }
         }
@@ -839,7 +845,13 @@
               "action": "fixed",
               "note": "claims[11] is now debated: the Baal reading (wikipedia-book-of-hosea) and the LORD/pedestal reading, sourced to wikipedia-golden-calf (opened: 'many interpreters associate the calves with the worship of Yahweh'; 'a pedestal or mount for an otherwise invisible deity').",
               "by": "opus",
-              "at": "2026-12-15T18:08:33.933Z"
+              "at": "2026-12-15T18:08:33.933Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wikipedia Book of Hosea says by Hosea's time the Bethel bull 'was being worshipped as an image of Baal'; Wikipedia Golden calf says many interpreters associate the calves with worship of Yahweh, perhaps a pedestal for an invisible deity; claims[11] is debated with both.",
+                "at": "2026-12-15T18:41:33.982Z"
+              }
             }
           }
         }

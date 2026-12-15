@@ -314,7 +314,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: body[0] says most English Bibles do not show the acrostic, not that none can.",
               "by": "opus",
-              "at": "2026-12-15T18:33:33.791Z"
+              "at": "2026-12-15T18:33:33.791Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "body[0] now says 'Most English Bibles do not show any of this', a true hedge (Douay prints the letter names).",
+                "at": "2026-12-15T18:41:40.648Z"
+              }
             }
           }
         },
@@ -362,13 +368,25 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: body[1] and claims[1] give the memory reading to 'some scholars' (Robertson, via wikipedia-acrostic) inside a debated claim, not to an editor of Jerome.",
               "by": "opus",
-              "at": "2026-12-15T18:33:34.436Z"
+              "at": "2026-12-15T18:33:34.436Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "body[1] says 'Some scholars think alphabet poems were a help to teaching and memory' and claims[1] is debated with that as one position; the 'early editor of Jerome' error is gone.",
+                "at": "2026-12-15T18:41:41.239Z"
+              }
             },
             "3": {
               "action": "fixed",
               "note": "body[1] and claims[1].positions[1]: the 'early editor of Jerome' (really the 1893 NPNF translator's footnote) is gone. Now 'some scholars' see alphabet poems as aids to teaching and memory, citing wikipedia-acrostic, which names O. Palmer Robertson on the alphabet psalms. jerome-preface-samuel-kings swapped out of the claim's sources.",
               "by": "opus",
-              "at": "2026-12-15T18:07:11.927Z"
+              "at": "2026-12-15T18:07:11.927Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wikipedia Acrostic (fetched): 'Some, like O Palmer Robertson, see the acrostic Psalms ... as teaching and memory devices'; the position cites it for the alphabet psalms, and the text says 'some scholars', which it supports.",
+                "at": "2026-12-15T18:41:41.846Z"
+              }
             },
             "5": {
               "action": "fixed",

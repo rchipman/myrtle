@@ -103,7 +103,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[1] reports the Septuagint note as the Septuagint's own (a descendant of Esau, fifth from Abraham), not as fact; sourcing waits for pass 5.",
               "by": "opus",
-              "at": "2026-12-15T18:33:31.847Z"
+              "at": "2026-12-15T18:33:31.847Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[1] reports the Septuagint note as 'a descendant of Esau, fifth from Abraham' and a king of Edom, the Jobab of Gen 36:33, which matches the LXX appendix to Job 42; attributed to the Septuagint, not stated as fact.",
+                "at": "2026-12-15T18:41:37.617Z"
+              }
             }
           }
         },
@@ -229,13 +235,25 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[1] gives the Talmud only the identification and gives the parable reading to Maimonides (Guide 3:22), as claims[3].positions[2] does.",
               "by": "opus",
-              "at": "2026-12-15T18:33:32.496Z"
+              "at": "2026-12-15T18:33:32.496Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[1] gives the Talmud only the identification of satan, evil inclination and angel of death and gives the parable reading to Maimonides, matching claims[3].positions[2].",
+                "at": "2026-12-15T18:41:38.220Z"
+              }
             },
             "3": {
               "action": "fixed",
               "note": "deeper[1] and claims[3].positions[2]: the Talmud (Resh Lakish, Bava Batra 16a) makes the satan, the evil inclination and the angel of death one; Maimonides quotes it and calls the prologue a parable (Guide 3:22, opened on Sefaria). Dropped 'rather than a real being'. Position and claim now cite maimonides-guide-3-22.",
               "by": "opus",
-              "at": "2026-12-15T18:06:05.218Z"
+              "at": "2026-12-15T18:06:05.218Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Sefaria API for Guide 3:22: quotes R. Simeon ben Lakish 'the adversary (satan), evil inclination, and the angel of death are one and the same' and calls the prologue (the adversary scene) a fiction; the text now says exactly that and cites it.",
+                "at": "2026-12-15T18:41:38.822Z"
+              }
             }
           }
         },
@@ -1267,7 +1285,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[1] attributes the afterlife reading to 'many Christian readers' and adds the Jewish fourteen-sons reading, so it is no longer stated for all.",
               "by": "opus",
-              "at": "2026-12-15T18:33:33.143Z"
+              "at": "2026-12-15T18:33:33.143Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[1] now attributes the afterlife reading to 'many Christian readers' and adds that Jewish tradition often gives Job fourteen sons, which the Jewish Encyclopedia supports.",
+                "at": "2026-12-15T18:41:39.439Z"
+              }
             }
           }
         }

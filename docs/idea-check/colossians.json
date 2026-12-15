@@ -86,7 +86,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[0] and claims[3] give Athanasius his own argument (Against the Arians 2.62-64) and 'not first created' to Chrysostom; the Ps 89 heir point is gone.",
               "by": "opus",
-              "at": "2026-12-15T18:33:27.614Z"
+              "at": "2026-12-15T18:33:27.614Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[0] gives Athanasius his own argument (firstborn through the Son coming down to creation, C. Ar. 2.62-64) and 'not first created' to Chrysostom, matching claims[3]; accurate (minor: the position label 'Heir and ruler' no longer matches its text exactly, a style nit).",
+                "at": "2026-12-15T18:41:30.404Z"
+              }
             }
           }
         },

@@ -36,73 +36,73 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 28 are labelled wrongly and 390 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
+**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 375 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
-| [Genesis](genesis.md) | done | 17 | 0 / 5 | 57 | 21 | 0 | 0 | 17 |
+| [Genesis](genesis.md) | done | 17 | 0 / 5 | 57 | 21 | 0 | 0 | 16 |
 | [Exodus](exodus.md) | done | 15 | 0 / 7 | 33 | 17 | 0 | 0 | 0 |
-| [Leviticus](leviticus.md) | done | 13 | 0 / 7 | 33 | 15 | 0 | 1 | 6 |
-| [Numbers](numbers.md) | done | 15 | 0 / 4 | 28 | 10 | 0 | 2 | 4 |
+| [Leviticus](leviticus.md) | done | 13 | 0 / 7 | 33 | 15 | 0 | 0 | 6 |
+| [Numbers](numbers.md) | done | 15 | 0 / 4 | 28 | 10 | 0 | 0 | 4 |
 | [Deuteronomy](deuteronomy.md) | done | 15 | 0 / 5 | 28 | 6 | 0 | 0 | 2 |
-| [Joshua](joshua.md) | done | 16 | 0 / 9 | 50 | 13 | 0 | 0 | 17 |
+| [Joshua](joshua.md) | done | 16 | 0 / 9 | 50 | 13 | 0 | 0 | 16 |
 | [Judges](judges.md) | done | 16 | 0 / 9 | 52 | 28 | 0 | 0 | 13 |
 | [Ruth](ruth.md) | done | 10 | 0 / 5 | 35 | 12 | 0 | 0 | 5 |
-| [1 Samuel](1-samuel.md) | done | 17 | 0 / 7 | 55 | 18 | 0 | 1 | 14 |
-| [2 Samuel](2-samuel.md) | done | 15 | 0 / 4 | 22 | 3 | 0 | 0 | 6 |
+| [1 Samuel](1-samuel.md) | done | 17 | 0 / 7 | 55 | 18 | 0 | 0 | 14 |
+| [2 Samuel](2-samuel.md) | done | 15 | 0 / 4 | 22 | 3 | 0 | 0 | 5 |
 | [1 Kings](1-kings.md) | done | 17 | 0 / 3 | 65 | 20 | 0 | 0 | 12 |
-| [2 Kings](2-kings.md) | done | 17 | 0 / 3 | 74 | 26 | 0 | 1 | 11 |
-| [1 Chronicles](1-chronicles.md) | done | 16 | 0 / 7 | 52 | 33 | 0 | 1 | 5 |
+| [2 Kings](2-kings.md) | done | 17 | 0 / 3 | 74 | 26 | 0 | 0 | 11 |
+| [1 Chronicles](1-chronicles.md) | done | 16 | 0 / 7 | 52 | 33 | 0 | 0 | 5 |
 | [2 Chronicles](2-chronicles.md) | done | 15 | 0 / 7 | 43 | 15 | 0 | 0 | 4 |
 | [Ezra](ezra.md) | done | 10 | 0 / 10 | 41 | 17 | 0 | 0 | 4 |
 | [Nehemiah](nehemiah.md) | done | 11 | 0 / 3 | 27 | 15 | 0 | 0 | 6 |
 | [Esther](esther.md) | done | 11 | 0 / 1 | 43 | 15 | 0 | 0 | 7 |
-| [Job](job.md) | done | 16 | 0 / 3 | 53 | 31 | 0 | 3 | 6 |
-| [Psalms](psalms.md) | done | 17 | 0 / 6 | 79 | 38 | 0 | 1 | 14 |
+| [Job](job.md) | done | 16 | 0 / 3 | 53 | 31 | 0 | 0 | 5 |
+| [Psalms](psalms.md) | done | 17 | 0 / 6 | 79 | 38 | 0 | 0 | 14 |
 | [Proverbs](proverbs.md) | done | 15 | 0 / 5 | 63 | 27 | 0 | 0 | 7 |
 | [Ecclesiastes](ecclesiastes.md) | done | 13 | 0 / 5 | 54 | 20 | 0 | 0 | 12 |
 | [Song of Songs](song-of-songs.md) | done | 9 | 0 / 6 | 33 | 11 | 0 | 0 | 4 |
-| [Isaiah](isaiah.md) | done | 16 | 0 / 8 | 66 | 6 | 0 | 2 | 6 |
-| [Jeremiah](jeremiah.md) | done | 16 | 0 / 3 | 79 | 2 | 0 | 1 | 15 |
-| [Lamentations](lamentations.md) | done | 8 | 0 / 4 | 39 | 15 | 0 | 2 | 4 |
-| [Ezekiel](ezekiel.md) | done | 16 | 0 / 9 | 60 | 38 | 0 | 0 | 7 |
+| [Isaiah](isaiah.md) | done | 16 | 0 / 8 | 66 | 6 | 0 | 0 | 4 |
+| [Jeremiah](jeremiah.md) | done | 16 | 0 / 3 | 79 | 2 | 0 | 0 | 15 |
+| [Lamentations](lamentations.md) | done | 8 | 0 / 4 | 39 | 15 | 0 | 0 | 3 |
+| [Ezekiel](ezekiel.md) | done | 16 | 0 / 9 | 60 | 38 | 0 | 0 | 6 |
 | [Daniel](daniel.md) | done | 13 | 0 / 7 | 44 | 1 | 0 | 0 | 1 |
-| [Hosea](hosea.md) | done | 10 | 0 / 10 | 49 | 10 | 0 | 1 | 26 |
+| [Hosea](hosea.md) | done | 10 | 0 / 10 | 49 | 10 | 0 | 0 | 25 |
 | [Joel](joel.md) | done | 8 | 0 / 4 | 30 | 8 | 0 | 0 | 4 |
 | [Amos](amos.md) | done | 9 | 0 / 6 | 36 | 8 | 0 | 0 | 5 |
 | [Obadiah](obadiah.md) | done | 5 | 0 / 2 | 19 | 4 | 0 | 0 | 2 |
 | [Jonah](jonah.md) | done | 5 | 0 / 1 | 13 | 2 | 0 | 0 | 0 |
-| [Micah](micah.md) | done | 8 | 0 / 3 | 38 | 8 | 0 | 0 | 2 |
+| [Micah](micah.md) | done | 8 | 0 / 3 | 38 | 8 | 0 | 0 | 1 |
 | [Nahum](nahum.md) | done | 6 | 0 / 2 | 24 | 7 | 0 | 0 | 2 |
 | [Habakkuk](habakkuk.md) | done | 7 | 0 / 3 | 30 | 15 | 0 | 0 | 0 |
 | [Zephaniah](zephaniah.md) | done | 6 | 0 / 3 | 16 | 8 | 0 | 0 | 0 |
 | [Haggai](haggai.md) | done | 5 | 0 / 4 | 26 | 8 | 0 | 0 | 3 |
 | [Zechariah](zechariah.md) | done | 13 | 0 / 4 | 29 | 3 | 0 | 0 | 3 |
 | [Malachi](malachi.md) | done | 6 | 0 / 2 | 40 | 17 | 0 | 0 | 6 |
-| [Matthew](matthew.md) | done | 16 | 0 / 2 | 61 | 17 | 0 | 1 | 5 |
-| [Mark](mark.md) | done | 16 | 0 / 4 | 50 | 21 | 0 | 1 | 11 |
-| [Luke](luke.md) | done | 16 | 0 / 5 | 56 | 12 | 0 | 1 | 6 |
+| [Matthew](matthew.md) | done | 16 | 0 / 2 | 61 | 17 | 0 | 0 | 5 |
+| [Mark](mark.md) | done | 16 | 0 / 4 | 50 | 21 | 0 | 0 | 11 |
+| [Luke](luke.md) | done | 16 | 0 / 5 | 56 | 12 | 0 | 0 | 5 |
 | [John](john.md) | done | 16 | 0 / 4 | 53 | 6 | 0 | 0 | 2 |
 | [Acts](acts.md) | done | 17 | 0 / 10 | 66 | 33 | 0 | 0 | 8 |
 | [Romans](romans.md) | done | 16 | 0 / 4 | 81 | 22 | 0 | 0 | 9 |
-| [1 Corinthians](1-corinthians.md) | done | 15 | 0 / 7 | 52 | 21 | 0 | 1 | 3 |
-| [2 Corinthians](2-corinthians.md) | done | 14 | 0 / 6 | 69 | 35 | 0 | 0 | 9 |
+| [1 Corinthians](1-corinthians.md) | done | 15 | 0 / 7 | 52 | 21 | 0 | 0 | 3 |
+| [2 Corinthians](2-corinthians.md) | done | 14 | 0 / 6 | 69 | 35 | 0 | 0 | 8 |
 | [Galatians](galatians.md) | done | 9 | 0 / 2 | 29 | 9 | 0 | 0 | 4 |
 | [Ephesians](ephesians.md) | done | 9 | 0 / 2 | 42 | 11 | 0 | 0 | 4 |
 | [Philippians](philippians.md) | done | 8 | 0 / 1 | 31 | 8 | 0 | 0 | 6 |
-| [Colossians](colossians.md) | done | 8 | 0 / 2 | 37 | 15 | 0 | 1 | 7 |
-| [1 Thessalonians](1-thessalonians.md) | done | 8 | 0 / 0 | 33 | 7 | 0 | 0 | 5 |
-| [2 Thessalonians](2-thessalonians.md) | done | 6 | 0 / 0 | 34 | 4 | 0 | 1 | 5 |
-| [1 Timothy](1-timothy.md) | done | 8 | 0 / 3 | 45 | 16 | 0 | 1 | 9 |
+| [Colossians](colossians.md) | done | 8 | 0 / 2 | 37 | 15 | 0 | 0 | 7 |
+| [1 Thessalonians](1-thessalonians.md) | done | 8 | 0 / 0 | 33 | 7 | 0 | 0 | 4 |
+| [2 Thessalonians](2-thessalonians.md) | done | 6 | 0 / 0 | 34 | 4 | 0 | 0 | 5 |
+| [1 Timothy](1-timothy.md) | done | 8 | 0 / 3 | 45 | 16 | 0 | 0 | 9 |
 | [2 Timothy](2-timothy.md) | done | 6 | 0 / 3 | 24 | 8 | 0 | 0 | 9 |
-| [Titus](titus.md) | done | 6 | 0 / 2 | 23 | 5 | 0 | 2 | 3 |
+| [Titus](titus.md) | done | 6 | 0 / 2 | 23 | 5 | 0 | 0 | 3 |
 | [Philemon](philemon.md) | done | 4 | 0 / 0 | 17 | 6 | 0 | 0 | 2 |
-| [Hebrews](hebrews.md) | done | 12 | 0 / 1 | 39 | 15 | 0 | 1 | 6 |
+| [Hebrews](hebrews.md) | done | 12 | 0 / 1 | 39 | 15 | 0 | 0 | 5 |
 | [James](james.md) | done | 8 | 0 / 0 | 22 | 8 | 0 | 0 | 2 |
 | [1 Peter](1-peter.md) | done | 8 | 0 / 0 | 24 | 8 | 0 | 0 | 3 |
-| [2 Peter](2-peter.md) | done | 5 | 0 / 1 | 22 | 8 | 0 | 1 | 3 |
+| [2 Peter](2-peter.md) | done | 5 | 0 / 1 | 22 | 8 | 0 | 0 | 3 |
 | [1 John](1-john.md) | done | 8 | 0 / 2 | 19 | 6 | 0 | 0 | 2 |
 | [2 John](2-john.md) | done | 3 | 0 / 1 | 10 | 4 | 0 | 0 | 1 |
 | [3 John](3-john.md) | done | 3 | 0 / 0 | 10 | 3 | 0 | 0 | 0 |
 | [Jude](jude.md) | done | 4 | 0 / 0 | 14 | 6 | 0 | 0 | 1 |
-| [Revelation](revelation.md) | done | 14 | 0 / 10 | 72 | 28 | 0 | 1 | 3 |
+| [Revelation](revelation.md) | done | 14 | 0 / 10 | 72 | 28 | 0 | 0 | 2 |

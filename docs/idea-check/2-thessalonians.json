@@ -194,7 +194,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[0] says 'two of the oldest copies' rather than the oldest complete copies; the readings, labelled consensus, are right.",
               "by": "opus",
-              "at": "2026-12-15T18:33:26.538Z"
+              "at": "2026-12-15T18:33:26.538Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[0] now says 'two of the oldest copies' rather than the oldest complete copies, correct since Vaticanus is incomplete; readings man of sin versus lawlessness stay right.",
+                "at": "2026-12-15T18:41:29.823Z"
+              }
             }
           }
         },

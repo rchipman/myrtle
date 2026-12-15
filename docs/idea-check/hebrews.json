@@ -388,7 +388,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[1] no longer calls Hebrews the first text to tie hope to an anchor; it says the only place in the New Testament, which is scripture and needs no outside label.",
               "by": "opus",
-              "at": "2026-12-15T18:33:28.401Z"
+              "at": "2026-12-15T18:33:28.401Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[1] no longer claims Hebrews is the first text to tie hope to an anchor; 'the only place in the New Testament that calls hope an anchor' is true (Heb 6:19).",
+                "at": "2026-12-15T18:41:32.191Z"
+              }
             }
           }
         }
@@ -451,7 +457,13 @@
               "action": "fixed",
               "note": "deeper[0] now says 'Most interpreters' read 9:16-17 as a will and adds that some read covenant throughout; claims[3] is debated with both positions. Opened Ellicott on Heb 9 ('By most, however, it is held that a new thought is introduced'; he renders 'the death of the covenanter'); new source ellicott-hebrews-9 alongside wikipedia-hebrews-9.",
               "by": "opus",
-              "at": "2026-12-15T18:08:10.290Z"
+              "at": "2026-12-15T18:08:10.290Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Ellicott on Heb 9 (fetched): 'By most, however, it is held that a new thought is introduced' and he reads 'the death of the covenanter'; Wikipedia Hebrews 9 gives diathēkē's range of meaning; claims[3] is debated with a will position and a covenant position and deeper[0] says 'Most interpreters'.",
+                "at": "2026-12-15T18:41:32.802Z"
+              }
             }
           }
         },

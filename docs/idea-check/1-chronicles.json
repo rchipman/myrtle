@@ -1113,7 +1113,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: body[1] now says 'About a thousand years later', a plain approximate span, no longer overstated as more than a thousand.",
               "by": "opus",
-              "at": "2026-12-15T18:33:18.840Z"
+              "at": "2026-12-15T18:33:18.840Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "body[1] now says 'About a thousand years later' (David c.1000 BC to Luke 1 c.6 BC), a fair plain approximation; no new error.",
+                "at": "2026-12-15T18:41:23.754Z"
+              }
             }
           }
         },

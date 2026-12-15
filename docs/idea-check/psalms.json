@@ -309,7 +309,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: body[0] says the Hebrew counts the heading as its own verse so numbers 'often' run one ahead, hedged as the note asks; sourcing waits for pass 5.",
               "by": "opus",
-              "at": "2026-12-15T18:33:39.368Z"
+              "at": "2026-12-15T18:33:39.368Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "body[0] says in the Hebrew the heading is its own verse so numbers there often run one ahead and the BSB prints it at the start of verse 1; accurate and hedged.",
+                "at": "2026-12-15T18:41:47.284Z"
+              }
             }
           }
         },

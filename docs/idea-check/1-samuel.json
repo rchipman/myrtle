@@ -821,9 +821,9 @@
             },
             "3": {
               "action": "fixed",
-              "note": "claims[6] is now debated with two positions (one story told twice; two events), matching deeper[2], instead of speculative with one side. The two-events position cites Keil and Delitzsch on 1 Sam 26 (opened: 'not the same as the similar one mentioned in 1 Samuel 23 and 24'), added as keil-delitzsch-1-samuel-26.",
+              "note": "Wikipedia's Books of Samuel page never calls 1 Sam 24 and 26 one story, so the 'One story told twice' position now cites the Cambridge Bible on 1 Samuel 26, whose note on 26:1 names 'the theory that this is only another account of the incidents related in 1 Samuel 23:19' to 24:22 (and rejects it); the position text now says 'Some read chapter 26 as another account...' to match. Keil and Delitzsch stay on 'Two events'.",
               "by": "opus",
-              "at": "2026-12-15T18:00:03.733Z"
+              "at": "2026-12-15T18:41:53.686Z"
             }
           }
         }
@@ -1307,7 +1307,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[2] now says seventy follows a few Hebrew copies and most read 50,070, matching the NET note cited in claims[7].",
               "by": "opus",
-              "at": "2026-12-15T18:33:20.222Z"
+              "at": "2026-12-15T18:33:20.222Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[2] says seventy follows a few Hebrew copies and most read 50,070, matching the NET note cited in claims[7]; accurate.",
+                "at": "2026-12-15T18:41:25.574Z"
+              }
             },
             "5": {
               "action": "fixed",

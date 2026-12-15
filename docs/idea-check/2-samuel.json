@@ -540,7 +540,13 @@
               "action": "fixed",
               "note": "Checked: the painting is real. The Victorian Web (opened) lists Stanhope's 'Rispah, the daughter of Aiah', 1864, oil on canvas, shown at the Royal Academy in 1864. deeper[1] is accurate as written; claims[6] now also cites it as victorianweb-stanhope-rispah, so the statement is no longer unsupported.",
               "by": "opus",
-              "at": "2026-12-15T18:01:03.864Z"
+              "at": "2026-12-15T18:01:03.864Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Fetched Victorian Web: Stanhope's 'Rispah, the daughter of Aiah', 1864, oil, shown at the Royal Academy in 1864, showing Rispah guarding the bodies; claims[6] (tradition) now cites it and the Wikipedia Rizpah page.",
+                "at": "2026-12-15T18:41:29.240Z"
+              }
             }
           }
         }

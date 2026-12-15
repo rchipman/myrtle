@@ -825,7 +825,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: body[1] no longer states a year span; it says six kings follow and four are murdered, which 2 Kings 15 says.",
               "by": "opus",
-              "at": "2026-12-15T18:33:25.223Z"
+              "at": "2026-12-15T18:33:25.223Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "body[1] now says six kings follow Jeroboam II and four are murdered (Zechariah, Shallum, Pekahiah, Pekah; Menahem and Hoshea were not), true to 2 Kings 15; the disputed year span is gone.",
+                "at": "2026-12-15T18:41:28.013Z"
+              }
             }
           }
         },

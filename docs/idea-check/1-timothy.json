@@ -370,7 +370,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: body[3] names Gill and Henry, Locke, Bengel and Meyer for the three readings as claims[3] (debated) does; Poole and Ellicott sit where their own words put them.",
               "by": "opus",
-              "at": "2026-12-15T18:33:24.241Z"
+              "at": "2026-12-15T18:33:24.241Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Checked the cited Bible Hub page: Henry/Gill/Vincent birth of Christ, Locke (in Benson) safe delivery, Bengel/Meyer/Poole/Cambridge Bible calling, Ellicott motherhood plain with Incarnation deeper; body[3] and claims[3] label these as a debated three-way split correctly.",
+                "at": "2026-12-15T18:41:26.799Z"
+              }
             }
           }
         },

@@ -240,7 +240,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[0] drops the speech's figures and keeps only Jericho's height below sea level, which claims[5] sources.",
               "by": "opus",
-              "at": "2026-12-15T18:33:35.719Z"
+              "at": "2026-12-15T18:33:35.719Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[0] now gives only Jericho about 850 feet below sea level, which claims[5] sources to Wikipedia Jericho (258 m, 846 ft); the King speech figures are gone.",
+                "at": "2026-12-15T18:41:43.049Z"
+              }
             }
           }
         },
@@ -572,7 +578,13 @@
               "action": "fixed",
               "note": "claims[5] is now debated for Luke 24:12 (added later vs original), with the two-men and Jerusalem points kept as its opening line; deeper[0] adds that modern editions print the verse. Opened Wikipedia, Western non-interpolations: 24:12 omitted by D and some Old Latin; since 1968 included in the main text following P75. New source wikipedia-western-non-interpolations.",
               "by": "opus",
-              "at": "2026-12-15T18:11:20.889Z"
+              "at": "2026-12-15T18:11:20.889Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Wikipedia Empty tomb says Luke 24:12 'may be an addition ... taken from John'; Wikipedia Western non-interpolations lists it as omitted by D and Old Latin and included in the main text (bracketed) since 1968 following P75; claims[5] is debated with both.",
+                "at": "2026-12-15T18:41:43.653Z"
+              }
             }
           }
         },

@@ -157,7 +157,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: deeper[0] gives the word scapegoat to Tyndale's 1530 rendering and calls azazel's meaning uncertain; it no longer ties the word to the lots.",
               "by": "opus",
-              "at": "2026-12-15T18:33:35.091Z"
+              "at": "2026-12-15T18:33:35.091Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "deeper[0] says the word scapegoat comes from Tyndale's 1530 translation (the goat that escapes) and that azazel's meaning is uncertain; it no longer ties the word to the lots.",
+                "at": "2026-12-15T18:41:42.447Z"
+              }
             }
           }
         },

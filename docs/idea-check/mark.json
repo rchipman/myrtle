@@ -250,7 +250,13 @@
               "action": "fixed",
               "note": "Pass 1 fix covers the label: claims[2].positions[1] no longer names Telford as holding the historical view; it says 'some scholars', inside a debated claim.",
               "by": "opus",
-              "at": "2026-12-15T18:33:36.521Z"
+              "at": "2026-12-15T18:33:36.521Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "claims[2].positions[1] no longer names Telford; 'Some scholars take Mark as historical' inside a debated claim is a fair, safe label.",
+                "at": "2026-12-15T18:41:44.253Z"
+              }
             }
           }
         },
