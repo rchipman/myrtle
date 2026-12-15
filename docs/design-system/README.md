@@ -32,7 +32,7 @@ Two themes from one set of tokens: **Parchment** (light, default by OS) and **In
 Rules:
 - **No semantic red/green.** Correct/incorrect, success/error use icons, shape and weight (check vs. cross, filled vs. outlined). Text 4.5:1, controls 3:1, in both themes.
 - Gold has three jobs only: holy words, earned things, and small marks of place (see RULES.md, Rob 2026-12-15).
-- Imagery keeps its cream canvas in both themes; on Ink it reads as small parchment cards.
+- On Ink, scene art fades into the page (brushed fade), never a parchment card; see RULES.md (Rob 2026-12-15).
 
 ## Typography
 
