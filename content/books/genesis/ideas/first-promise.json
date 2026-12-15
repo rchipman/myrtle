@@ -45,17 +45,27 @@
     {
       "text": "Christians call Genesis 3:15 the protevangelium, the first gospel; reading it about Jesus goes back at least to Irenaeus.",
       "certainty": "tradition",
-      "sources": ["wikipedia-seed-of-the-woman"]
+      "sources": [
+        "wikipedia-seed-of-the-woman",
+        "irenaeus-against-heresies-5-21"
+      ]
     },
     {
       "text": "Who the woman's “seed” is has been read in different ways.",
       "certainty": "debated",
-      "sources": ["wikipedia-seed-of-the-woman"],
+      "sources": [
+        "wikipedia-seed-of-the-woman",
+        "targum-jonathan-genesis-3-15"
+      ],
       "positions": [
         {
           "label": "One deliverer",
           "text": "The Aramaic Targums read the verse as messianic, and early Christians see one offspring who defeats the serpent: Jesus.",
-          "sources": ["wikipedia-seed-of-the-woman"]
+          "sources": [
+            "targum-jonathan-genesis-3-15",
+            "irenaeus-against-heresies-5-21",
+            "wikipedia-seed-of-the-woman"
+          ]
         },
         {
           "label": "All humankind",

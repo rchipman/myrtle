@@ -13,7 +13,7 @@
   "verses": ["Lev 11:3", "Lev 11:44-45", "Lev 15:5"],
   "deeper": [
     "These laws are the root of kashrut, the Jewish food laws, which rabbis later spelled out in detail. Jews who keep kosher still follow them.",
-    "Why these animals and not others has been explained in different ways. Some Jewish teachers say no reason is needed: God commanded it. The Letter of Aristeas read the animals as symbols of virtues and vices. Maimonides suggested health, but most scholars today reject that view.",
+    "Why these animals and not others has been explained in different ways. Some Jewish teachers say no reason is needed: God commanded it. The Letter of Aristeas read the animals as symbols of virtues and vices. Maimonides suggested health, but critics from the Middle Ages on have rejected that view.",
     "The New Testament turns a corner here. Mark says Jesus declared all foods clean, and in Acts 10 Peter sees a vision of unclean animals just before he is sent to a Gentile's house."
   ],
   "quotes": [
@@ -65,22 +65,36 @@
     {
       "text": "Why these animals and not others has been explained in different ways.",
       "certainty": "debated",
-      "sources": ["wikipedia-kashrut"],
+      "sources": [
+        "wikipedia-kashrut",
+        "je-clean-and-unclean-animals",
+        "jacobs-why-keep-kosher",
+        "rashi-leviticus-20-26"
+      ],
       "positions": [
         {
           "label": "A decree to obey",
           "text": "Some Jewish scholars treat the food laws as commands without a stated reason, given to show God's authority.",
-          "sources": ["wikipedia-kashrut"]
+          "sources": [
+            "wikipedia-kashrut",
+            "rashi-leviticus-20-26",
+            "jacobs-why-keep-kosher",
+            "je-clean-and-unclean-animals"
+          ]
         },
         {
           "label": "Symbols",
           "text": "Others read them as symbols: the Letter of Aristeas says they were given to awaken pious thoughts and form character.",
-          "sources": ["wikipedia-kashrut"]
+          "sources": ["wikipedia-kashrut", "je-clean-and-unclean-animals"]
         },
         {
           "label": "Health",
           "text": "Maimonides suggested health benefits, but the scholar Lester Grabbe calls the hygiene explanation almost universally rejected today.",
-          "sources": ["wikipedia-kashrut"]
+          "sources": [
+            "wikipedia-kashrut",
+            "jacobs-why-keep-kosher",
+            "je-clean-and-unclean-animals"
+          ]
         }
       ]
     }

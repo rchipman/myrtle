@@ -57,7 +57,15 @@
             "publisher": "Eerdmans",
             "year": 1993
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-numbers"
+          "suggestedSourceExistingId": "wikipedia-book-of-numbers",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[4] now cites existing adair-census-numbers (Aaron Adair, HIPHIL Novum 10.1, 2025, opened as PDF: 603,550 implies over 2.4 million; elep can mean clan, and Petrie, Mendenhall and Humphreys read it as a small military unit, while the natural reading is a thousand) on the Clans or units position, and new enduring-word-numbers-1 (David Guzik, Enduring Word: 2 to 2.5 million people, best to trust the simple record) on the As written position.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:40.816Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-book-of-numbers"]
@@ -560,6 +568,12 @@
                 "note": "Claim now scripture with refs: Num 17:10 BSB 'back in front of the Testimony' and Heb 9:4 BSB 'Inside the ark were ... Aaron's staff that had budded'; both stated accurately, and the mislabelled 'Jewish tradition kept in the ark' is gone.",
                 "at": "2026-12-15T18:25:12.044Z"
               }
+            },
+            "3": {
+              "action": "stale",
+              "note": "claims[6] no longer says Jewish tradition puts the staff inside the ark. It is now a scripture claim: kept in front of the Testimony (Num 17:10), and Hebrews 9:4 places it inside the ark, both with refs.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:41.313Z"
             }
           }
         }
@@ -606,7 +620,15 @@
             "publisher": "Jewish Publication Society",
             "year": 1990
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[5] now cites a classic source for each reading: rashi-numbers-20-12 (Rashi: had you spoken to the rock and it given water, I would have been sanctified before the congregation) on Striking the rock, and maimonides-eight-chapters-4 (Maimonides, Eight Chapters 4, Gorfinkle tr.: Moses' sin was only that he left patience for anger, shown in 'Hear now, you rebels') on Rash words.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:41.833Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-massah-and-meribah"]
@@ -785,6 +807,12 @@
                 "note": "'Often said to be the only' and 'spoken by' (Balaam's speech) replace the flat 'only ... written by a non-Jew'.",
                 "at": "2026-12-15T18:25:12.674Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "Superlative dropped from deeper[0] and claims[5]: no page beyond Wikipedia says 'the only prayer'. Now ends: the words of a seer hired to curse Israel became part of its (daily) prayers. Cites kimelman-instructed-to-curse (Reuven Kimelman, MJL: opening words of a prayer said on entering a synagogue; the paradox of the wicked Balaam's intended curse in Israel's prayers), citrin-opening-prayer-jweekly (Balaam's words became the opening prayer of every morning service) and ej-mah-tovu (recited by Ashkenazim on entering the synagogue, Num 24:5).",
+              "by": "opus",
+              "at": "2026-12-15T18:53:42.351Z"
             }
           }
         }

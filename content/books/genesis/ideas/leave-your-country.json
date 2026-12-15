@@ -64,17 +64,30 @@
     {
       "text": "When the patriarchs lived, and whether Abraham was a historical person, is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-abraham", "wikipedia-patriarchal-age"],
+      "sources": [
+        "wikipedia-abraham",
+        "wikipedia-patriarchal-age",
+        "kitchen-patriarchal-age-cojs",
+        "kitchen-saves-the-patriarchs-bas"
+      ],
       "positions": [
         {
           "label": "Second-millennium setting",
-          "text": "The Bible's own chronology and some scholars, such as John Bright and Kenneth Kitchen, place the patriarchs in the early second millennium BC and hold that the stories record real people.",
-          "sources": ["wikipedia-patriarchal-age"]
+          "text": "The Bible's own chronology places the patriarchs in the early second millennium BC. Earlier scholars such as William Albright set them around 1800 BC, and Kenneth Kitchen argued that details in the stories fit only that time, against critics who called them fiction.",
+          "sources": [
+            "kitchen-patriarchal-age-cojs",
+            "kitchen-saves-the-patriarchs-bas",
+            "wikipedia-patriarchal-age"
+          ]
         },
         {
           "label": "Later literary construction",
           "text": "Thomas Thompson and John Van Seters argued from the 1970s that the stories fit first-millennium conditions, and many archaeologists now say the stories cannot be tied to a datable context.",
-          "sources": ["wikipedia-patriarchal-age", "wikipedia-abraham"]
+          "sources": [
+            "wikipedia-patriarchal-age",
+            "wikipedia-abraham",
+            "kitchen-patriarchal-age-cojs"
+          ]
         }
       ]
     }

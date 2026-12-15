@@ -58,17 +58,21 @@
     {
       "text": "How to read the census totals is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-book-of-numbers"],
+      "sources": [
+        "wikipedia-book-of-numbers",
+        "adair-census-numbers",
+        "enduring-word-numbers-1"
+      ],
       "positions": [
         {
           "label": "As written",
           "text": "Many readers take the figure of 603,550 men as a literal count.",
-          "sources": ["wikipedia-book-of-numbers"]
+          "sources": ["wikipedia-book-of-numbers", "enduring-word-numbers-1"]
         },
         {
           "label": "Clans or units",
           "text": "Some scholars suggest the Hebrew word for a thousand here means a group or clan, which would make the numbers much smaller.",
-          "sources": ["wikipedia-book-of-numbers"]
+          "sources": ["wikipedia-book-of-numbers", "adair-census-numbers"]
         }
       ]
     }

@@ -104,7 +104,15 @@
             "publisher": "Brill (Supplements to Vetus Testamentum 20)",
             "year": 1970
           },
-          "suggestedSourceExistingId": "wikipedia-joseph-genesis"
+          "suggestedSourceExistingId": "wikipedia-joseph-genesis",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[3] now also cites ej-joseph-sarna (Encyclopaedia Judaica 'Joseph', Bible section by Nahum Sarna, on Encyclopedia.com): it calls the Joseph story not isolated incidents but a continuous biography, novelistic, the artistic creation of a consummate storyteller.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:10.807Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -121,7 +129,15 @@
             "publisher": "Brill (Supplements to Vetus Testamentum 20)",
             "year": 1970
           },
-          "suggestedSourceExistingId": "wikipedia-joseph-genesis"
+          "suggestedSourceExistingId": "wikipedia-joseph-genesis",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[3] now also cites shupak-joseph-story-egyptological (Nili Shupak, JAOS 145.2, 2025, abstract page): it says most scholars today regard the Joseph story as an exilic novella written in Egypt in the Persian or Hellenistic period to encourage exiles, and gives her own earlier dating, so both the date debate and the outside-the-land reading are on the page.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:11.493Z"
+            }
+          }
         },
         {
           "where": "claims[3].position[0]",
@@ -181,7 +197,15 @@
             "publisher": "Eerdmans",
             "year": 2003
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[3].positions[1] now names Nili Shupak and cites shupak-joseph-story-egyptological: her abstract argues the story began as an oral story in the mid or late second millennium BCE, was written down in the early first millennium and added to later. Text now says just that; wikipedia-joseph-genesis kept on the claim.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:11.986Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-joseph-genesis"]
@@ -246,7 +270,15 @@
             "publisher": "IVP Academic",
             "year": 2009
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Cosmic temple position and claims[3] now also cite becker-review-lost-world-genesis-one (Douglas Becker's Themelios 34.3 review of Walton, The Lost World of Genesis One): it says Walton reads Genesis 1 as about establishing functions, not material creation, with the seventh-day rest as God taking up residence in his cosmic temple. Walton's own pages would not load (IVP 403, BioLogos 429), so the review stands in; leithart-walton-genesis-1 kept.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:12.478Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -361,7 +393,15 @@
             "publisher": "Walter de Gruyter",
             "year": 1974
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[4] now cites kitchen-patriarchal-age-cojs (Kitchen, BAR 21:2, 1995, opening on COJS: Albright and Gordon set the patriarchs in the Middle Bronze Age, roughly 1800 BC; Thompson, Van Seters and Redford regard the stories as fiction from the Exile or later) and kitchen-saves-the-patriarchs-bas (BAS sidebar: Kitchen showed elements of the stories found only in the early second millennium BCE). Both views in deeper[1] are now on opened pages.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:12.974Z"
+            }
+          }
         },
         {
           "where": "claims[4].position[0]",
@@ -378,7 +418,15 @@
             "publisher": "Eerdmans",
             "year": 2003
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[4].positions[0] reworded: John Bright dropped (no openable page says it); now Albright set them around 1800 BC and Kitchen argued details fit only that time, against critics who called them fiction. Cites kitchen-patriarchal-age-cojs and kitchen-saves-the-patriarchs-bas, which say exactly that, plus wikipedia-patriarchal-age.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:13.462Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-abraham", "wikipedia-patriarchal-age"]
@@ -559,7 +607,15 @@
             "publisher": "Penguin",
             "year": 1993
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Eastern Orthodox position and claims[4] now also cite oca-original-sin (OCA Q&A: everyone bears the consequences of the first sin, foremost death; only Adam and Eve are guilty of that sin) and new oca-orthodox-faith-sin (OCA, The Orthodox Faith vol. 1, 'Sin': sin brings corruption and death, and all Adam's children share this fate). orthodoxwiki-original-sin kept for the term ancestral sin.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:13.963Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -576,7 +632,15 @@
             "publisher": "Westminster Assembly",
             "year": 1646
           },
-          "suggestedSourceExistingId": "wikipedia-man-of-sin"
+          "suggestedSourceExistingId": "wikipedia-man-of-sin",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Protestant position and claims[4] now cite augsburg-confession-2 (Augsburg Confession art. II: all born the natural way are born with sin, truly sin, condemning) and wcf-ch-6 (Westminster Confession 6.3: the guilt of this sin was imputed to all posterity), so the Lutheran and Reformed inherited guilt line rests on the confessions themselves. wikipedia-original-sin kept for the Adventist line.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:14.464Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -734,7 +798,15 @@
             "publisher": "InterVarsity Press",
             "year": 2001
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[3] now also cites irenaeus-against-heresies-5-21 (New Advent, Against Heresies 5.21): Irenaeus applies Genesis 3:15 to Christ, born of a woman, who keeps watch for the serpent's head.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:14.957Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -764,6 +836,12 @@
                 "note": "'Older' and 'following' removed; now 'Targums also read it as messianic'; Wikipedia Seed of the woman (opened) says the Targums reflect a messianic reading. Slightly general (not every Targum, e.g. Onkelos), but not a label error.",
                 "at": "2026-12-15T18:24:58.057Z"
               }
+            },
+            "3": {
+              "action": "stale",
+              "note": "deeper[0] no longer says early Christians kept up an older Targum reading; it now says only that Irenaeus read it of Jesus and that the Targums also read it as messianic, both sourced (irenaeus-against-heresies-5-21, targum-jonathan-genesis-3-15).",
+              "by": "opus",
+              "at": "2026-12-15T18:52:15.453Z"
             }
           }
         },
@@ -782,7 +860,15 @@
             "publisher": "Sefaria",
             "year": 0
           },
-          "suggestedSourceExistingId": "wikipedia-targum"
+          "suggestedSourceExistingId": "wikipedia-targum",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[4] and the One deliverer position now cite targum-jonathan-genesis-3-15 (Sefaria, Etheridge tr.): when the woman's sons keep the commandments of the law they strike the serpent's head, there is a remedy for the heel, in the days of the King Meshiha. Matches deeper[1].",
+              "by": "opus",
+              "at": "2026-12-15T18:52:15.949Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1054,7 +1140,15 @@
             "publisher": "IVP Academic",
             "year": 2018
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[2] now cites a page for each reading: aig-mortenson-global-flood (Answers in Genesis: a unique, historical, global flood), rtb-ross-flood-universal-not-global and rtb-ross-flood-high-mountains (Hugh Ross, Reasons to Believe: universal to people but not global, the whole earth as seen from Noah's view), ness-review-lost-world-flood (Spectrum review: Longman and Walton read the universal language as hyperbole, literary devices for the theological teaching).",
+              "by": "opus",
+              "at": "2026-12-15T18:52:16.445Z"
+            }
+          }
         },
         {
           "where": "claims[2].position[1]",
@@ -1071,7 +1165,15 @@
             "publisher": "Simon & Schuster",
             "year": 1998
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Regional flood position reworded: Persian Gulf dropped (no opened page ties it to Noah). Now names Hugh Ross (rtb-ross-flood-universal-not-global, rtb-ross-flood-high-mountains: flood covered the region of human habitation, not the planet) and Ryan and Pitman's Black Sea proposal (mit-pitman-ryan-black-sea-1998: MIT seminar summary of their abrupt drowning of the Black Sea shelf, linked to their book Noah's Flood).",
+              "by": "opus",
+              "at": "2026-12-15T18:52:16.944Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1137,7 +1239,15 @@
             "publisher": "Jewish Publication Society",
             "year": 1909
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[4] now also cites rashi-genesis-37-14 (Rashi on Gen 37:14, Sefaria: Joseph was sent to fulfil the deep counsel told to Abraham, that his seed would be strangers, Gen 15:13) and mhc-genesis-45 (Matthew Henry on Gen 45, BibleHub: Christ makes himself known to his people as Joseph did, 'Christ, our Joseph').",
+              "by": "opus",
+              "at": "2026-12-15T18:52:17.449Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-joseph-genesis"]
@@ -1251,7 +1361,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "claims[2] now also cites natgeo-tower-of-babel (National Geographic, Erin Blakemore): historians think the tower was inspired by the ziggurat Etemenanki, quoting Assyriologist Andrew George, while we may never know they were one and the same.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:17.955Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -1268,7 +1386,15 @@
             "publisher": "",
             "year": 1737
           },
-          "suggestedSourceExistingId": "ezra-rec-wikipedia-antiquities-of-the-jews"
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-antiquities-of-the-jews",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Augustine wording fixed in deeper[0] and claims[3]: he saw the builders' pride, punished by the confusion of tongues (augustine-city-of-god-16, City of God 16.4, New Advent). Josephus now cites josephus-antiquities-1 (Whiston tr.): Nimrod stirred them to contempt of God and turned the government into tyranny.",
+              "by": "opus",
+              "at": "2026-12-15T18:52:18.453Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

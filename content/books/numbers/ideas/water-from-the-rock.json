@@ -74,17 +74,24 @@
     {
       "text": "Exactly why Moses was punished is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-massah-and-meribah"],
+      "sources": [
+        "wikipedia-massah-and-meribah",
+        "rashi-numbers-20-12",
+        "maimonides-eight-chapters-4"
+      ],
       "positions": [
         {
           "label": "Striking the rock",
           "text": "One reading is that Moses struck the rock twice instead of speaking to it as he was told.",
-          "sources": ["wikipedia-massah-and-meribah"]
+          "sources": ["wikipedia-massah-and-meribah", "rashi-numbers-20-12"]
         },
         {
           "label": "Rash words",
           "text": "Another is that he spoke rashly when he called the people rebels.",
-          "sources": ["wikipedia-massah-and-meribah"]
+          "sources": [
+            "wikipedia-massah-and-meribah",
+            "maimonides-eight-chapters-4"
+          ]
         }
       ]
     },

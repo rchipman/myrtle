@@ -73,7 +73,11 @@
         "mjl-jewish-view-of-sin",
         "orthodoxwiki-original-sin",
         "vatican-catechism-fall",
-        "wikipedia-original-sin"
+        "wikipedia-original-sin",
+        "oca-original-sin",
+        "oca-orthodox-faith-sin",
+        "augsburg-confession-2",
+        "wcf-ch-6"
       ],
       "positions": [
         {
@@ -84,12 +88,20 @@
         {
           "label": "Eastern Orthodox",
           "text": "Ancestral sin brings inherited death and corruption, but not inherited guilt for Adam's personal sin.",
-          "sources": ["orthodoxwiki-original-sin"]
+          "sources": [
+            "orthodoxwiki-original-sin",
+            "oca-original-sin",
+            "oca-orthodox-faith-sin"
+          ]
         },
         {
           "label": "Protestant",
           "text": "Lutheran and Reformed traditions teach that people are born in sin and need rescue, with Reformed teaching also speaking of inherited guilt. Some groups, such as Adventists, teach inherited weakness and mortality only.",
-          "sources": ["wikipedia-original-sin"]
+          "sources": [
+            "augsburg-confession-2",
+            "wcf-ch-6",
+            "wikipedia-original-sin"
+          ]
         },
         {
           "label": "Jewish",
