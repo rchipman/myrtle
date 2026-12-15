@@ -56,7 +56,13 @@ const config = (phase: string): NextConfig => ({
   },
   // Rob opens the dev server at 127.0.0.1 too; without this its client
   // scripts are refused there and nothing hydrates (menus, theme, maps).
-  allowedDevOrigins: ["127.0.0.1"],
+  // On his phone it comes over the tailnet through `tailscale serve`: the
+  // studio hub passes the Mac's tailnet name in DEV_TAILNET_HOST when it
+  // starts the dev server, so the name is never written into the repo.
+  allowedDevOrigins: [
+    "127.0.0.1",
+    ...(process.env.DEV_TAILNET_HOST ? [process.env.DEV_TAILNET_HOST] : []),
+  ],
   // Threads became Paths (Rob, 2026-12-06): one theme, person or place
   // through the Bible, walked step by step.
   redirects() {
