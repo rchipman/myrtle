@@ -294,7 +294,15 @@
             "publisher": "Abingdon Press",
             "year": 2001
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Corrected an error: the Wright in this debate is the historian David F. Wright, not N. T. Wright. New wright-df-homosexuality-relevance (D. F. Wright, Evangelical Quarterly 61.4, 1989: arsenokoitai is not attested before 1 Corinthians; it is fashioned on Greek Lev 18:22/20:13 and speaks of males sleeping with males; reports Scroggs' exploitative-pederasty and Boswell's male-prostitute readings). New walker-westar-nt-homosexuality (Walker, The Fourth R 2008: Dale Martin reads it as exploiting others by sex). Gagnon dropped from the text: no openable page of his found.",
+              "by": "opus",
+              "at": "2026-12-15T22:00:09.849Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -826,6 +834,12 @@
                 "note": "claims[2] is debated and positions[0] gives Calvin and Carson only the 'end of the age' reading, separating it from the continuationist conclusion and noting Calvin held gifts had ceased; deeper[1] matches.",
                 "at": "2026-12-15T18:41:24.365Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "Separated the reading from the conclusion in claims[1].position[0]. New calvin-1-corinthians-13 (Calvin: perfection fully shown at the day of judgment; wrong to apply it to the intermediate time), calvin-institutes-4-19 (Institutes IV.19.18-19: the gift of healing was temporary and ceased with the other miraculous powers) and compton-1-cor-13-cessation (Compton, DBSJ 9, 2004: Carson takes the perfect as the state brought by the parousia; lists Walvoord and Reymond for the canon view and Thomas under the maturity view). Moved Robert Thomas from the canon to the maturity position to match Compton.",
+              "by": "opus",
+              "at": "2026-12-15T22:00:10.382Z"
             }
           }
         },
@@ -900,7 +914,15 @@
             "publisher": "Eerdmans",
             "year": 1987
           },
-          "suggestedSourceExistingId": "wikipedia-first-corinthians"
+          "suggestedSourceExistingId": "wikipedia-first-corinthians",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New payne-why-interpolation (Philip B. Payne, Zondervan Academic blog, 2009: all Western-text manuscripts put 14:34-35 after verse 40; such divergent positioning is a hallmark of interpolations; Gordon Fee and many others argue a scribe is highly unlikely to have moved them). Added to the later-addition position and the manuscript claim.",
+              "by": "opus",
+              "at": "2026-12-15T22:00:10.906Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",

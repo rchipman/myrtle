@@ -11,7 +11,7 @@
   "heads": ["Hypocrisy"],
   "verses": ["Gal 2:11-13", "Gal 2:14"],
   "deeper": [
-    "Who won at Antioch? Paul never says how Peter answered. Some scholars think Paul lost this argument: the church of Antioch sided with Peter and Barnabas, and Paul soon set out on his own. Others think Peter accepted the rebuke, since Acts 15 has him defending the Gentiles, and the two apostles are later honored side by side.",
+    "Who won at Antioch? Paul never says how Peter answered. Some scholars think Paul lost this argument: the church of Antioch sided with Peter and Barnabas, and Paul soon set out on his own. Others think Peter accepted the rebuke. If the clash came before the council of Acts 15, his defence of the Gentiles there fits this, though many place it after. The two apostles are later honored side by side.",
     "Early Christians were troubled by the clash. John Chrysostom and Jerome suggested it was staged, with Peter and Paul acting out a quarrel to teach the church. Augustine strongly disagreed in letters to Jerome: if Paul wrote that Peter was wrong when he was not, then Scripture would be telling a lie."
   ],
   "quotes": [
@@ -36,17 +36,29 @@
     {
       "text": "Who won the argument at Antioch is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-incident-at-antioch"],
+      "sources": [
+        "marina-peter-paul-who-won",
+        "barnes-galatians-2",
+        "ellicott-galatians-2",
+        "wikipedia-incident-at-antioch"
+      ],
       "positions": [
         {
           "label": "Paul lost the argument",
           "text": "Some historians think the Antioch church sided with Peter and Barnabas, and Paul left to work on his own; one called it a failure of political bravado.",
-          "sources": ["wikipedia-incident-at-antioch"]
+          "sources": [
+            "marina-peter-paul-who-won",
+            "wikipedia-incident-at-antioch"
+          ]
         },
         {
           "label": "Peter accepted the rebuke",
-          "text": "Others, including Catholic tradition, hold that Peter saw the justice of Paul's words, as his later stand in Acts 15 suggests.",
-          "sources": ["wikipedia-incident-at-antioch"]
+          "text": "Others, including Catholic tradition, hold that Peter saw the justice of Paul's words. His stand in Acts 15 would fit this if the clash came before the council, though many, such as Ellicott's commentary, place it after.",
+          "sources": [
+            "barnes-galatians-2",
+            "ellicott-galatians-2",
+            "wikipedia-incident-at-antioch"
+          ]
         }
       ]
     },

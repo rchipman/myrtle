@@ -64,20 +64,30 @@
     {
       "text": "Who Paul's opponents in Galatia were is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-epistle-to-the-galatians", "wikipedia-judaizers"],
+      "sources": [
+        "meyer-galatians-6",
+        "nanos-galatian-influencers-post",
+        "wikipedia-epistle-to-the-galatians",
+        "wikipedia-judaizers"
+      ],
       "positions": [
         {
           "label": "Jewish believers from outside",
-          "text": "Most think they were Jewish Christians, perhaps linked to Jerusalem, who taught that Gentile believers must be circumcised and keep the law.",
+          "text": "Most think they were Jewish Christians, perhaps linked to Jerusalem, who taught that Gentile believers must be circumcised and keep the law. Heinrich Meyer, for one, took them to be Jewish Christians.",
           "sources": [
+            "meyer-galatians-6",
             "wikipedia-epistle-to-the-galatians",
             "wikipedia-judaizers"
           ]
         },
         {
           "label": "Others close to home",
-          "text": "Some scholars suggest Gentile converts who had taken up the law, or local Jews outside the church, pressing the Galatians to be circumcised.",
-          "sources": ["wikipedia-epistle-to-the-galatians"]
+          "text": "Some scholars suggest Gentile converts who had taken up the law, or local Jews outside the church, pressing the Galatians to be circumcised. The older commentator de Wette took them to be former Gentiles. Mark Nanos argues they were local Jews who did not believe in Jesus.",
+          "sources": [
+            "meyer-galatians-6",
+            "nanos-galatian-influencers-post",
+            "wikipedia-epistle-to-the-galatians"
+          ]
         }
       ]
     }

@@ -68,17 +68,31 @@
     {
       "text": "Why Paul wrote in large letters is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-epistle-to-the-galatians"],
+      "sources": [
+        "ellicott-galatians-6",
+        "cambridge-galatians-6",
+        "meyer-galatians-6",
+        "wikipedia-epistle-to-the-galatians"
+      ],
       "positions": [
         {
           "label": "For emphasis",
-          "text": "Paul took the pen from his scribe and wrote large to underline his main point.",
-          "sources": ["wikipedia-epistle-to-the-galatians"]
+          "text": "Paul took the pen from his scribe and wrote large to underline his main point. Ellicott's commentary and the Cambridge Bible both favour this.",
+          "sources": [
+            "ellicott-galatians-6",
+            "cambridge-galatians-6",
+            "wikipedia-epistle-to-the-galatians"
+          ]
         },
         {
           "label": "Poor eyesight or an unpractised hand",
-          "text": "Paul may have had weak eyes, or wrote large because he did not usually write the letters himself.",
-          "sources": ["wikipedia-epistle-to-the-galatians"]
+          "text": "Paul may have had weak eyes, or wrote large because he did not usually write the letters himself. John Chrysostom took it as a hand not used to writing Greek.",
+          "sources": [
+            "cambridge-galatians-6",
+            "meyer-galatians-6",
+            "ellicott-galatians-6",
+            "wikipedia-epistle-to-the-galatians"
+          ]
         }
       ]
     }
