@@ -63,22 +63,26 @@
     {
       "text": "Who was Sheshbazzar?",
       "certainty": "debated",
-      "sources": ["wikipedia-zerubbabel"],
+      "sources": ["wikipedia-zerubbabel", "je-zerubbabel", "ellicott-ezra-1"],
       "positions": [
         {
           "label": "Another name for Zerubbabel",
           "text": "Some identify the two men, since both are said to lay the temple's foundation (Ezra 3:8-10; 5:16).",
-          "sources": ["wikipedia-zerubbabel"]
+          "sources": [
+            "wikipedia-zerubbabel",
+            "je-zerubbabel",
+            "ellicott-ezra-1"
+          ]
         },
         {
           "label": "Zerubbabel's uncle",
           "text": "Some link Sheshbazzar with Shenazzar, a son of King Jehoiachin (1 Chronicles 3:18), which would make him Zerubbabel's uncle.",
-          "sources": ["wikipedia-zerubbabel"]
+          "sources": ["wikipedia-zerubbabel", "je-zerubbabel"]
         },
         {
           "label": "The first leader",
           "text": "Others think Sheshbazzar, governor under Cyrus in about 538 BC, began the work and Zerubbabel later finished it.",
-          "sources": ["wikipedia-zerubbabel"]
+          "sources": ["wikipedia-zerubbabel", "je-zerubbabel"]
         }
       ]
     }

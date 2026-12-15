@@ -103,7 +103,15 @@
             "publisher": "JSOT",
             "year": 1983
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Dropped Kuhrt and Becking (no openable source); the cylinder naming only Mesopotamian cities now cites the Livius translation.",
+              "by": "opus",
+              "at": "2026-12-15T19:24:43.903Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -169,7 +177,15 @@
             "publisher": "Word Books",
             "year": 1985
           },
-          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah"
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-ezra-nehemiah",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added Jewish Encyclopedia Zerubbabel (all three views) and Ellicott on Ezra 1 (Sheshbazzar = Zerubbabel's Chaldee name).",
+              "by": "opus",
+              "at": "2026-12-15T19:24:44.454Z"
+            }
+          }
         },
         {
           "where": "claims[5].position[2]",
@@ -288,7 +304,15 @@
             "publisher": "Sefaria",
             "year": 0
           },
-          "suggestedSourceExistingId": "talmud-yoma-21b"
+          "suggestedSourceExistingId": "talmud-yoma-21b",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Ark removed from the consensus claim; new tradition claim on the five things the Second Temple lacked cites Yoma 21b (opened via Sefaria).",
+              "by": "opus",
+              "at": "2026-12-15T19:24:44.983Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -637,7 +661,15 @@
           "suggestedSource": {
             "existing": "je-ezra-the-scribe"
           },
-          "suggestedSourceExistingId": "je-ezra-the-scribe"
+          "suggestedSourceExistingId": "je-ezra-the-scribe",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added Jewish Encyclopedia Ezra the Scribe (Great Synagogue, Monday and Thursday reading) and Bava Kamma 82a (ten ordinances), both opened.",
+              "by": "opus",
+              "at": "2026-12-15T19:24:45.535Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

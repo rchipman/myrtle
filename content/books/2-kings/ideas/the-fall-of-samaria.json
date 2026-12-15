@@ -14,7 +14,7 @@
   "deeper": [
     "Josephus calls the new settlers Cutheans, after Cuthah, and links them to the Samaritans of his own day. The Samaritans themselves say they descend from Israelites of the tribes of Ephraim, Manasseh and Levi who stayed in the land. A small Samaritan community still lives near Mount Gerizim.",
     "Matthew Henry, an English Christian commentator, notes that Israel was taxed before it was taken captive. If that smaller judgment had humbled them, he says, the greater might have been prevented.",
-    "The ten northern tribes who were carried away became known as the Ten Lost Tribes. Many groups since then have claimed to descend from them. Israel Finkelstein and Neil Asher Silberman estimate that only about a fifth of the north's people, around 40,000, were actually moved out."
+    "The ten northern tribes who were carried away became known as the Ten Lost Tribes. Many groups since then have claimed to descend from them. Not everyone was taken. Sargon's inscriptions count about 27,000 people led away from Samaria. Historians debate what share of the north that was, but the Assyrians seem to have moved mainly skilled workers and leading families."
   ],
   "quotes": [
     {
@@ -56,31 +56,38 @@
       "sources": [
         "wikipedia-shalmaneser-v",
         "wikipedia-sargon-ii",
-        "josephus-antiquities-9"
+        "josephus-antiquities-9",
+        "livius-abc-1",
+        "posen-sargon-khorsabad",
+        "ej-shalmaneser-v"
       ],
       "positions": [
         {
           "label": "Shalmaneser V",
           "text": "The Bible and the Babylonian Chronicle credit the conquest to Shalmaneser, and Josephus says the same.",
-          "sources": ["wikipedia-shalmaneser-v", "josephus-antiquities-9"]
+          "sources": [
+            "wikipedia-shalmaneser-v",
+            "josephus-antiquities-9",
+            "livius-abc-1",
+            "ej-shalmaneser-v"
+          ]
         },
         {
           "label": "Sargon II",
           "text": "Sargon II claims in his inscriptions that he conquered Samaria and carried off 27,290 people. Some think he finished a siege Shalmaneser began.",
           "sources": [
             "wikipedia-sargon-ii",
-            "wikipedia-assyrian-captivity-of-israel"
+            "wikipedia-assyrian-captivity-of-israel",
+            "posen-sargon-khorsabad",
+            "ej-shalmaneser-v"
           ]
         }
       ]
     },
     {
-      "text": "Israel Finkelstein and Neil Asher Silberman estimate that only about a fifth of the northern kingdom's people, about 40,000, were deported.",
+      "text": "Not everyone in the north was deported. Sargon's inscriptions count about 27,000 people taken from Samaria. Historians debate what share of the population that was, but the Assyrians seem to have moved mainly skilled workers and leading families.",
       "certainty": "speculative",
-      "sources": [
-        "wikipedia-kingdom-of-israel-samaria",
-        "wikipedia-ten-lost-tribes"
-      ]
+      "sources": ["radner-lost-tribes", "posen-sargon-khorsabad"]
     },
     {
       "text": "Samaritans trace their descent to the tribes of Ephraim, Manasseh and Levi.",

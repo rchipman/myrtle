@@ -90,17 +90,21 @@
       "text": "Jesus spoke of the blood of Zechariah, killed between the temple and the altar.",
       "certainty": "debated",
       "refs": ["Matt 23:35"],
-      "sources": ["wikipedia-zechariah-ben-jehoiada", "wikipedia-zechariah-nt"],
+      "sources": [
+        "wikipedia-zechariah-ben-jehoiada",
+        "wikipedia-zechariah-nt",
+        "meyer-matthew-23"
+      ],
       "positions": [
         {
           "label": "Zechariah son of Jehoiada",
           "text": "Many readers think Jesus meant this Zechariah, killed in the temple court, and that \"son of Berechiah\" came in from the prophet Zechariah's name (Zechariah 1:1).",
-          "sources": ["wikipedia-zechariah-ben-jehoiada"]
+          "sources": ["wikipedia-zechariah-ben-jehoiada", "meyer-matthew-23"]
         },
         {
           "label": "Another Zechariah",
-          "text": "Others have looked elsewhere. Origen suggested Jesus meant Zechariah the father of John the Baptist, and some take the words to mean the prophet Zechariah son of Berechiah.",
-          "sources": ["wikipedia-zechariah-nt"]
+          "text": "Others have looked elsewhere. Origen, Basil and others thought Jesus meant Zechariah the father of John the Baptist, and some take the words to mean the prophet Zechariah son of Berechiah.",
+          "sources": ["wikipedia-zechariah-nt", "meyer-matthew-23"]
         }
       ]
     }

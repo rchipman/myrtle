@@ -60,7 +60,7 @@
       "certainty": "debated",
       "sources": [
         "wikipedia-cyrus-cylinder",
-        "ezra-rec-wikipedia-book-of-ezra"
+        "livius-cyrus-cylinder-translation"
       ],
       "positions": [
         {
@@ -70,8 +70,11 @@
         },
         {
           "label": "It does not mention the Jews",
-          "text": "Historians such as Amélie Kuhrt and Bob Becking point out that the cylinder speaks only of Babylon and nearby Mesopotamian cities, so it says nothing directly about Judah or the temple.",
-          "sources": ["wikipedia-cyrus-cylinder"]
+          "text": "Others point out that the cylinder names only Babylon and other cities in and near Mesopotamia, so it says nothing directly about Judah or the temple.",
+          "sources": [
+            "livius-cyrus-cylinder-translation",
+            "wikipedia-cyrus-cylinder"
+          ]
         }
       ]
     },

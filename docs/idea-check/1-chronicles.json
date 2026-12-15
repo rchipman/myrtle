@@ -197,7 +197,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added cambridge-bible-psalms-73 (Kirkpatrick: twelve psalms entitled of Asaph, 50 and 73-83; some belong to the Exile or later; the title most likely means a collection kept by the sons of Asaph, the guild) and cambridge-bible-psalms-50 (Delitzsch held Psalm 50 to be by David's musician Asaph). New debated claim backs the body's open question with both views.",
+              "by": "opus",
+              "at": "2026-12-15T19:21:22.592Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -245,7 +253,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added cambridge-bible-psalms-88 (Kirkpatrick on the title: Heman the Ezrahite is most likely the Levite musician, wrongly identified with the sage; Ezrahite most plausibly means of the family of Zerah, a Judahite; ways of making Levites Ezrahites are precarious). Cited on both positions.",
+              "by": "opus",
+              "at": "2026-12-15T19:21:23.291Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -450,7 +466,15 @@
             "publisher": "Sefaria",
             "year": 2017
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added talmud-sotah-35a (Sefaria: Uzzah was punished for not taking proper care of the Ark; God tells him the Ark carried its bearers across the Jordan, so it can surely carry itself). Position text now follows the Talmud's wording rather than 'did not trust God'.",
+              "by": "opus",
+              "at": "2026-12-15T19:21:23.813Z"
+            }
+          }
         },
         {
           "where": "claims[4].position[2]",
@@ -805,7 +829,15 @@
             "publisher": "Westminster John Knox",
             "year": 1993
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added je-satan (Jacobs and Blau: satan means adversary, also an enemy in war, 1 Sam 29:4; the Chronicler makes Satan the one who provokes David where the older source has God; in Job Satan needs God's permission), cambridge-bible-1-chronicles-21 (Barnes: some hostile spiritual being) and ellicott-1-chronicles-21 (renders 'an adversary arose'). Softened the first two positions to what these say.",
+              "by": "opus",
+              "at": "2026-12-15T19:21:24.329Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1002,7 +1034,15 @@
             "publisher": "Oxford University Press",
             "year": 2001
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Mathys's Oxford Bible Commentary is not openable, so his name and the 'worth more than Sarah's burial place' reading are dropped. Added ellicott-1-chronicles-21 (full price may echo Genesis 23; 600 gold far too high beside Abraham's 400 silver; tradition varied) and cambridge-bible-1-chronicles-21 (Barnes: full price cites Gen 23:9; the floor seems to have included the Temple Mount). Second position now 'a story retold with Abraham in mind'.",
+              "by": "opus",
+              "at": "2026-12-15T19:21:24.848Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-1-chronicles-21", "wikipedia-araunah"]

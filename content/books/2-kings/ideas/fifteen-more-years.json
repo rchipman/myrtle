@@ -12,7 +12,7 @@
   "heads": ["Visitors from Babylon", "A tunnel under the city"],
   "verses": ["2Kgs 20:1-11", "2Kgs 20:12-19", "2Kgs 20:20-21"],
   "deeper": [
-    "Hezekiah's Tunnel, also called the Siloam Tunnel, runs about 533 meters through the rock under the City of David, carrying water from the Gihon Spring to the Pool of Siloam. Most link it to Hezekiah, though in 2011 some excavators argued it was begun earlier.",
+    "Hezekiah's Tunnel, also called the Siloam Tunnel, runs about 533 meters through the rock under the City of David, carrying water from the Gihon Spring to the Pool of Siloam. Most link it to Hezekiah, though the excavators Ronny Reich and Eli Shukron have argued it was dug under an earlier king.",
     "In 1880 a teenage student exploring the tunnel found the Siloam Inscription carved into its wall. It tells how two teams of diggers cut toward each other and met in the middle. It is now in the Istanbul Archaeology Museum.",
     "The Talmud tells that when Isaiah announced his death, Hezekiah answered with a teaching handed down from David: even with a sharp sword at your neck, do not stop praying for mercy (Berakhot 10a).",
     "Merodach-baladan is known from Babylonian and Assyrian records as a Chaldean who seized Babylon's throne and fought Assyria for years."
@@ -80,17 +80,21 @@
     {
       "text": "When was the Siloam Tunnel dug?",
       "certainty": "debated",
-      "sources": ["wikipedia-siloam-tunnel"],
+      "sources": [
+        "wikipedia-siloam-tunnel",
+        "physicsworld-siloam-dating",
+        "bas-hezekiahs-tunnel-reexamined"
+      ],
       "positions": [
         {
           "label": "In Hezekiah's reign",
-          "text": "The most common view, supported by radiocarbon and other dating of the plaster, links it to Hezekiah.",
-          "sources": ["wikipedia-siloam-tunnel"]
+          "text": "The most common view, supported by radiocarbon dating of the plaster, links it to Hezekiah.",
+          "sources": ["wikipedia-siloam-tunnel", "physicsworld-siloam-dating"]
         },
         {
           "label": "Begun earlier",
-          "text": "Excavations in 2011 suggested the work may have started earlier.",
-          "sources": ["wikipedia-siloam-tunnel"]
+          "text": "The excavators Ronny Reich and Eli Shukron argue that one of Hezekiah's predecessors built it.",
+          "sources": ["bas-hezekiahs-tunnel-reexamined"]
         }
       ]
     },
