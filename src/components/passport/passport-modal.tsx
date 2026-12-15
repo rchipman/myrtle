@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { LIFT_FADE, liftFrom } from "@/lib/lift-events";
 import { cn } from "@/lib/cn";
 import {
@@ -14,7 +14,6 @@ import {
 } from "react";
 import { createPortal } from "react-dom";
 import {
-  MODAL_CLOSE,
   ModalClose,
   ModalDim,
   useFollow,
@@ -108,6 +107,7 @@ export function MiniPassport({
           arcs={arcs}
           seal={seal}
           bare
+          openAt={single ? Math.ceil(turn / 2) : turn}
           openTo={single ? undefined : turn}
           page={single ? turn : undefined}
           title={name}
@@ -261,6 +261,18 @@ export function LiftBook({
     setPhase("up");
     const k = fit();
     setScale(k);
+    const to = one
+      ? Math.min(last, openPage ?? Math.max(0, openAt * 2))
+      : openAt;
+    if (quick.current) {
+      // by the address's hash: already up and open at the page, nothing moves
+      quick.current = false;
+      setAt({ t: `translate(0px, 0px) rotate(0deg) scale(${k})`, ease: true });
+      setTurn(to);
+      turnRef.current = to;
+      setSettled(true);
+      return;
+    }
     requestAnimationFrame(() =>
       requestAnimationFrame(() =>
         setAt({
@@ -271,12 +283,8 @@ export function LiftBook({
     );
     turnRef.current = 0;
     const start = reduce() ? 0 : 560;
-    const t = riffle(
-      one ? Math.min(last, openPage ?? Math.max(0, openAt * 2)) : openAt,
-      start,
-    );
+    const t = riffle(to, start);
     later(Math.max(reduce() ? 0 : 480, start + t), () => setSettled(true));
-    quick.current = false;
   };
   const hide = () => {
     if (phase !== "up") return;
@@ -437,6 +445,10 @@ export function LiftBook({
  * It sits outside the book's box, so the book alone is centred and the
  * buttons keep their 44px whatever the book's scale.
  */
+/** The path pager's arrow (path-journey), at 44px to tap. */
+const PAGE_ARROW =
+  "grid size-11 shrink-0 place-items-center rounded-full border border-rule-strong bg-surface-raised text-ink transition-colors hover:border-ink disabled:opacity-40 disabled:hover:border-rule-strong";
+
 function PageNav({
   at,
   last,
@@ -466,9 +478,9 @@ function PageNav({
         onClick={() => go(at - 1)}
         disabled={at === 0}
         aria-label="Previous page"
-        className={cn(MODAL_CLOSE, "disabled:opacity-35")}
+        className={PAGE_ARROW}
       >
-        <ArrowLeft aria-hidden className="size-5" />
+        <ChevronLeft aria-hidden className="size-5" />
       </button>
       <span aria-live="polite" className="min-w-20 text-center tabular-nums">
         {where}
@@ -478,9 +490,9 @@ function PageNav({
         onClick={() => go(at + 1)}
         disabled={at === last}
         aria-label="Next page"
-        className={cn(MODAL_CLOSE, "disabled:opacity-35")}
+        className={PAGE_ARROW}
       >
-        <ArrowRight aria-hidden className="size-5" />
+        <ChevronRight aria-hidden className="size-5" />
       </button>
     </div>
   );
