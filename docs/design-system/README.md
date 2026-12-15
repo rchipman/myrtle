@@ -58,14 +58,14 @@ Scale: `headline-xl` 56/60 (hero only, one per page) → `headline-l` 40/46 → 
 
 ### Page patterns
 
-- **Home:** (1) Hero — two columns: left, `headline-xl` tagline + one `lead` line + primary "Guide me" + secondary "Let me explore"; right, the rotating hero scene (rectangular brushed vignette, ~60% width, fades into the page). The header already carries the wordmark — don't repeat it in the hero. (2) Directly below: the **Path card** ("Start the story" / "Continue: Session N") beside one **Did you know?** card. (3) A short drop-cap intro in a centered column. (4) The four doors (Read, Atlas, Threads, Beyond) as **preview cards** showing a real glimpse of each (book spines, sepia map fragment, a thread line, a gallery crop) — not generic portraits.
+- **Home:** the hero as of 2026-12-09 (Cole's Garden of Eden slider, "Step into the world of the Bible.", Start The Whole Story and Look around) stays; Rob called it prime. Below the slider is still being worked; see RULES.md.
 - **Reading view:** story ribbon on top; centered column; plain drop cap; idea cards in sequence; side rail with entity chips, Then & Now, sources.
 - **Atlas:** full-bleed map, timeline scrubber along the bottom, side panel on the right (bottom sheet on mobile).
 
 ## Imagery
 
-- **Portraits** (people, places as vignettes): painterly, simplified planes, warm palette, one accent color per figure, inside a **round brushed medallion** on a cream canvas. In UI they're cropped to clean circles: chips 32px, list rows 48px, cards 96px, profile headers 160px+.
-- **Hero scenes:** the same style, 16:9, in a **rectangular brushed vignette** that fades into the page. Used for the home hero (2–3 rotating, slow Ken Burns pan/zoom + crossfade, paused for reduced motion, caption "Illustration · <scene>" with a Pause control), era headers, Path and journey headers.
+- **Portraits** (people, places as vignettes): AI art is one Flash sketch style (Rob retired the painterly Pro art, 2026-12-09), inside a portrait ring. In UI they're cropped to clean circles: chips 32px, list rows 48px, cards 96px, profile headers 160px+.
+- **Hero scenes:** openly licensed paintings or the sketch style, in a rectangular brushed vignette that fades into the page, for era headers and Path and journey headers.
 - **Historical art and photos:** always captioned (artist, title, date, institution, license); never cropped so tightly the work is unrecognizable.
 - **Locked / undiscovered** items show in `sepia-veil` (sepia on Parchment, grey on Ink) and bloom to full color when unlocked.
 - Every image is labeled as illustration, historical art, or photo; AI-assisted illustrations are credited as such.
@@ -84,7 +84,7 @@ Scale: `headline-xl` 56/60 (hero only, one per page) → `headline-l` 40/46 → 
 ## Decorative texture
 
 Flair should make the page feel like a page, never compete with content or misstate facts.
-- **Allowed:** very faint parchment grain (≤3% strength, CSS/SVG noise); manuscript ruling hairlines; a small myrtle-sprig ornament as a section divider; topographic contour lines (non-specific).
+- **Allowed:** faint parchment grain (6%, tuned by eye, CSS/SVG noise); manuscript ruling hairlines; a small myrtle-sprig ornament as a section divider; topographic contour lines (non-specific).
 - **Antique-chart flourish (hero only):** built from **accurate** coastline data (Natural Earth, public domain), engraved style (thin hatched coast, small compass rose, a few rhumb lines, one IM Fell italic label), in `rule` at low strength, masked with soft fades at the hero image's outer edge.
 - **Never:** hand-drawn or invented coastlines, made-up routes, map art behind headlines, body text, cards, or the footer. Anything that looks like a real place must be geographically correct.
 
@@ -98,7 +98,7 @@ Warm, plain, precise. 8th–10th grade reading level for content. Describe what 
 
 ## Don'ts (seen in reviews)
 
-- Frosted boxes laid over paintings.
+- Frosted boxes laid over paintings (the card back's glass diamond is the one exception, and it never holds text).
 - A muted grey/taupe primary button.
 - Repeating the wordmark in the hero under a header that already shows it.
 - Generic portrait circles as decoration on navigation cards.

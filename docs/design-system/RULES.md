@@ -8,15 +8,7 @@ The design review agent reads this file and nothing else, so it carries the READ
 
 ## Open: sources disagree, Rob to settle
 
-Until Rob decides, builders follow the line marked *meanwhile*.
-
-1. **Parchment grain.** README says 3% or less; DECISIONS tuned it to 6% by eye (12-05). *Meanwhile:* 6%.
-2. **Portrait style.** README describes painterly portraits and hero scenes. Rob retired the Pro paintings (12-09): AI art is one Flash sketch style. *Meanwhile:* sketches; the README's painterly lines are out of date.
-3. **Home page.** README's home pattern (Guide me / Let me explore, Abraham and Sermon scenes) is out of date. Rob called the current hero prime (12-09): Cole's Garden of Eden slider, "Step into the world of the Bible.", Start The Whole Story and Look around. *Meanwhile:* the current hero, untouched.
-4. **Seal on a passport cover.** Memory path-passports (12-11): Scholar paths get a wax seal on a ribbon on the cover's corner. Rob (12-13): "There are no seals anymore" on covers, for books, passports and decks alike; the seal lives inside. *Meanwhile:* no seal on any cover.
-5. **Frosted glass on a painting.** README's don'ts forbid frosted boxes over paintings; Rob chose the card back's frosted-glass diamond (12-10). *Meanwhile:* the diamond is the only frosted shape on a painting, and never holds text.
-6. **Wrong answers.** DECISIONS has three versions: show the explanation and verse; give the answer and why; idea cards never show the answer. *Meanwhile:* "Not quite", then the way back to the passage; the answer is shown in quizzes and reviews, not on idea cards.
-7. **Chapter awards.** One entry gives chapters "Listened / Read through" awards, a later one says finishing a chapter is a plain acknowledgement with no award. *Meanwhile:* no chapter award.
+None open. Rob settled the last of them on 2026-12-15; a new disagreement goes here with a *meanwhile* line until he decides.
 
 ## Principles
 
@@ -36,6 +28,13 @@ Until Rob decides, builders follow the line marked *meanwhile*.
 - No semantic red or green: right, wrong, success and error use icons, shape and weight. *Why:* colour is never the only signal; colour-blind readers. *From:* README. **Held by:** review
 - Text 4.5:1 and controls 3:1 in all four themes; high-contrast themes 7:1. `ink-faint`, `gilt` and `rule-strong` are decorative, never text. *From:* DECISIONS 12-05. **Held by:** check (`src/styles/tokens.test.ts` for the token pairs; `check:pages` runs axe colour-contrast on every page kind in light and dark)
 - On Ink, scene art keeps its transparent brushed fade into the page, never a parchment frame or card; on Parchment, idea-card portraits show the whole painting without a fade. Portrait medallions keep their ring in both. *Why:* Rob 12-15, settling open question Imagery on Ink. *From:* DECISIONS. **Held by:** eye
+- Parchment grain is 6%, tuned by eye. *Why:* Rob 12-15, design review, settling an open question. **Held by:** eye
+- AI art is one Flash sketch style; no painterly AI portraits or scenes. *Why:* Rob 12-15, design review, settling an open question. *From:* memory sketches-only-art. **Held by:** review
+- The home hero stays as it is (Cole's slider, "Step into the world of the Bible.", Start The Whole Story, Look around); work below it waits for the audit. *Why:* Rob 12-15, design review, settling an open question. *From:* memory homepage-hero-prime. **Held by:** review
+- No seal on any cover (books, passports, decks); the seal lives inside. *Why:* Rob 12-15, design review, settling an open question. *From:* Rob 12-13. **Held by:** review
+- The card back's glass diamond is the only frosted shape on a painting, and it never holds text. *Why:* Rob 12-15, design review, settling an open question. **Held by:** review
+- A wrong answer on an idea card says "Not quite" and points back to the passage, never the answer; quizzes and reviews show the answer and why. *Why:* Rob 12-15, design review, settling an open question. **Held by:** review
+- Finishing a chapter is a plain acknowledgement, never an award. *Why:* Rob 12-15, design review, settling an open question. **Held by:** review
 - Gold has three jobs and no others: holy (the words of God and Jesus, their medallion rings); earned (award metals, XP and level progress, finished-book gilt, earned toasts, today's streak ring, a saved echo); small marks of place (the flower, diamonds, hairline rules and timeline spines, the current-section underline), at hairline or small-diamond size. Never a button or control fill, never label or body text (holy words aside), never a large surface; a pale gilt tint behind a badge is the most. Replaces the README's "once or twice a screen". *Why:* Rob, 12-15, settling open question "How much gold". *From:* status design-review-together. **Held by:** review
 - Gilt is decorative: never text, never the only signal on a control. *Why:* 2.96:1 on Parchment. *From:* DECISIONS 12-05. **Held by:** check (contrast test skips it as text); review
 - Words of God and Jesus: weight 600 plus their speech gold (`--speech-god`, `--speech-jesus`), never colour alone; the key names only who speaks in that passage. Gold vs a muted red waits until speech tagging is done. *From:* DECISIONS 12-05, memory speech-colour-later. **Held by:** check (speech pairs in tokens.test.ts); review
