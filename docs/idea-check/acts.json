@@ -362,7 +362,15 @@
             "publisher": "Doubleday",
             "year": 1998
           },
-          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] now gives the inference from the Greek names as what many readers think, and notes Greek names were common among Judean Jews too, instead of stating it as fact.",
+              "by": "opus",
+              "at": "2026-12-15T18:01:17.154Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -899,7 +907,15 @@
             "publisher": "Doubleday",
             "year": 1998
           },
-          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles"
+          "suggestedSourceExistingId": "wikipedia-acts-of-the-apostles",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] had already been reworded to 'Many scholars see'; its second sentence now also hangs on that reading ('On that reading, the rules let...') so the shared-meals point is not stated as settled.",
+              "by": "opus",
+              "at": "2026-12-15T18:01:17.739Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

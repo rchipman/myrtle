@@ -884,7 +884,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[2] no longer says the northerners became a mixed people (2 Kgs 17:24-41 speaks of imported settlers who mixed their worship); it now says who later descended from whom is argued, which deeper[0] sets out (Josephus' Cutheans, the Samaritans' own account).",
+              "by": "opus",
+              "at": "2026-12-15T18:00:42.406Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -968,7 +976,15 @@
             "publisher": "Free Press",
             "year": 2001
           },
-          "suggestedSourceExistingId": "wikipedia-the-bible-unearthed"
+          "suggestedSourceExistingId": "wikipedia-the-bible-unearthed",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[4] relabelled speculative: it is one scholarly estimate, already attributed to Finkelstein and Silberman in deeper[2] and the claim text, not a consensus.",
+              "by": "opus",
+              "at": "2026-12-15T18:00:43.162Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
