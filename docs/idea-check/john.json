@@ -242,7 +242,15 @@
             "title": "",
             "note": "no confident source; check a news or reference article on John 3:16 signs at sporting events (e.g. Rollen Stewart)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added adair-rock-n-rollen-1984 (Christianity Today, 18 May 1984, James R. Adair: Rollen Stewart 'can be seen on camera at sporting events with a sign that reads merely John 3:16', at golf, basketball and bowl games). Text now 'fans have held it up on signs at televised games'; Wikipedia kept for the nutshell/Luther lines.",
+              "by": "opus",
+              "at": "2026-12-15T21:27:34.684Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-john-3-16", "wikipedia-nicodemus"]
@@ -887,6 +895,12 @@
                 "note": "MARGINAL: claim now reads 'D. A. Carson prefers Stop clinging to me' with certainty consensus; this is one named commentator under a 'Historical consensus' badge while deeper says 'Some modern commentators'. Accepted because the finding itself proposed consensus (attributed), the claim is a plain report of what Carson prefers, and NIV/ESV/NRSV also moved off 'Touch me not'. Cleaner fix if wanted: name modern translations or make it debated with two positions.",
                 "at": "2026-12-15T18:25:07.022Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "Dropped Carson (Pillar commentary cannot be opened) and the Mary Magdalene article. Now cites cambridge-john-20 (Cambridge Bible on John 20:17: 'touch Me not' is inadequate; the verb means hold on to, cling to; present imperative, so 'Do not continue holding Me'). Text and claim attribute the reading to the Cambridge Bible.",
+              "by": "opus",
+              "at": "2026-12-15T21:27:35.143Z"
             }
           }
         }

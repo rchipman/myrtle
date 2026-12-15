@@ -12,7 +12,7 @@
   "heads": ["Wars, and a warning", "Stay alert"],
   "verses": ["Mark 13:2", "Mark 13:5", "Mark 13:32-33"],
   "deeper": [
-    "Readers have taken this chapter in four main ways. Preterist readers think much of it was fulfilled in the Roman destruction of Jerusalem in the year 70. Futurist readers expect it largely in a time still to come. Historicist readers see it unfolding across church history. Idealist readers see a pattern that repeats through the whole age until the end.",
+    "Readers have taken this chapter in three main ways. Preterist readers think it was fulfilled in the Roman destruction of Jerusalem in the year 70. Futurist readers expect it in a time still to come. Others, such as the Cambridge Bible and the New Testament scholar Mark Strauss, read it both ways: the fall of Jerusalem near at hand, and the end of the age further off.",
     "The chapter also bears on the date of Mark. Rome destroyed the temple in the year 70, during a revolt that began in 66. Some think Mark was written just before and some just after. Either way, Mark's first readers were likely living through war. Whether Jesus foresaw the fall of the temple, or the chapter was shaped by it, is part of that debate."
   ],
   "quotes": [
@@ -42,27 +42,26 @@
     {
       "text": "How to read Mark 13 is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-olivet-discourse"],
+      "sources": [
+        "wikipedia-olivet-discourse",
+        "logos-strauss-olivet-2025",
+        "cambridge-mark-13"
+      ],
       "positions": [
         {
           "label": "Preterist",
-          "text": "Most of it was fulfilled in the Roman siege and destruction of Jerusalem in AD 70.",
-          "sources": ["wikipedia-olivet-discourse"]
+          "text": "It was fulfilled in the first century, in the Roman siege and destruction of Jerusalem in AD 70.",
+          "sources": ["logos-strauss-olivet-2025", "wikipedia-olivet-discourse"]
         },
         {
           "label": "Futurist",
-          "text": "It describes events still to come before the end of the age.",
-          "sources": ["wikipedia-olivet-discourse"]
+          "text": "It describes events still to come, before the end of the age.",
+          "sources": ["logos-strauss-olivet-2025", "wikipedia-olivet-discourse"]
         },
         {
-          "label": "Historicist",
-          "text": "Most of it unfolds during the present age of the church. This was the chief Protestant view from the Reformation to the mid-19th century.",
-          "sources": ["wikipedia-olivet-discourse"]
-        },
-        {
-          "label": "Idealist",
-          "text": "It describes the whole span of time between Jesus' first and final coming, and the fall of the temple points to that larger pattern.",
-          "sources": ["wikipedia-olivet-discourse"]
+          "label": "Both",
+          "text": "It overlaps the fall of Jerusalem in AD 70 and the events of Jesus' return. Mark Strauss calls this a mixed or telescoping reading, and the Cambridge Bible sees two horizons, one near and one far off.",
+          "sources": ["logos-strauss-olivet-2025", "cambridge-mark-13"]
         }
       ]
     }

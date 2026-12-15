@@ -12,7 +12,7 @@
   "heads": ["The sower and the soils", "The mustard seed"],
   "verses": ["Mark 1:15", "Mark 4:20", "Mark 4:31-32"],
   "deeper": [
-    "Mark gives a puzzling reason for parables. Jesus says the mystery of the kingdom has been given to the disciples, while to those outside everything comes in parables. Readers take this in different ways. Some hear a judgment on people who refuse to listen. Others see a teaching method that makes hearers think and ask for more.",
+    "Mark gives a puzzling reason for parables. Jesus says the mystery of the kingdom has been given to the disciples, while to those outside everything comes in parables. Readers take this in different ways. Some hear a judgment on people who refuse to listen. Others see a teaching method that helps willing hearers learn. Some older commentaries, such as the Cambridge Bible, see both.",
     "Christian traditions also describe the kingdom differently. Catholic teaching ties it closely to Christ and the church. Orthodox Christians speak of it as present in the church's life. Protestant views vary, from equating it with the church to seeing it as a future event. Mark does not settle the question."
   ],
   "quotes": [
@@ -42,17 +42,21 @@
     {
       "text": "Why Jesus spoke in parables is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-parables-of-jesus"],
+      "sources": [
+        "wikipedia-parables-of-jesus",
+        "ellicott-mark-4",
+        "cambridge-mark-4"
+      ],
       "positions": [
         {
           "label": "Revealing and concealing",
-          "text": "Parables reveal the kingdom's secrets to insiders and hide them from outsiders, as Mark 4:11-12 suggests.",
-          "sources": ["wikipedia-parables-of-jesus"]
+          "text": "Parables reveal the kingdom's secrets to insiders and hide them from outsiders, as Mark 4:11-12 suggests. Ellicott's commentary reads the hiding as the result of the hearers' own wilful blindness.",
+          "sources": ["wikipedia-parables-of-jesus", "ellicott-mark-4"]
         },
         {
           "label": "A teaching method",
-          "text": "Some modern scholars, such as Stephen Harris, read parables mainly as a way of teaching, not a way of hiding.",
-          "sources": ["wikipedia-parables-of-jesus"]
+          "text": "Others read parables mainly as a way of teaching. The Cambridge Bible calls them “instruments of education” that help the teachable learn, while hiding the truth from those who refuse it.",
+          "sources": ["cambridge-mark-4", "wikipedia-parables-of-jesus"]
         }
       ]
     },

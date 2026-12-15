@@ -12,7 +12,7 @@
   "heads": ["A house of prayer for all nations", "The withered fig tree"],
   "verses": ["Mark 11:15", "Mark 11:17", "Mark 11:20"],
   "deeper": [
-    "People disagree about what Jesus meant. Some call it a cleansing, a protest against cheating or exploitation. Others, such as Ben Witherington and Craig Keener, read it as a short, symbolic act that points to judgment. John Dominic Crossan sees a protest against animal sacrifice itself. Most agree that Jesus did something dramatic in the temple.",
+    "People disagree about what Jesus meant. Some call it a cleansing, a protest against cheating or exploitation. Others read it, with the withered fig tree on either side, as a short, symbolic act that points to judgment. John Dominic Crossan sees a protest against the temple leaders' cooperation with Roman rule. Most agree that Jesus did something dramatic in the temple.",
     "The temple Jesus entered was Herod's rebuilding of the Second Temple, a huge project that continued for decades. A few chapters later Jesus says it will be torn down. The Romans destroyed the temple in the year 70. If Mark wrote after that, his first readers knew it had fallen. If he wrote just before, during the war with Rome, they may have feared it would. Either way, the scene held extra weight for them."
   ],
   "quotes": [
@@ -47,22 +47,26 @@
     {
       "text": "What Jesus meant by his action in the temple is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-cleansing-of-the-temple"],
+      "sources": [
+        "wikipedia-cleansing-of-the-temple",
+        "cambridge-mark-11",
+        "gregg-occupy-church-2014"
+      ],
       "positions": [
         {
           "label": "Cleansing or protest",
-          "text": "Jesus objected to cheating or the exploitation of the poor in the temple system.",
-          "sources": ["wikipedia-cleansing-of-the-temple"]
+          "text": "Jesus objected to cheating or the exploitation of the poor in the temple system. The Cambridge Bible notes that the money-changing gave easy openings for fraud.",
+          "sources": ["wikipedia-cleansing-of-the-temple", "cambridge-mark-11"]
         },
         {
           "label": "A symbolic sign of judgment",
-          "text": "Ben Witherington and Craig Keener read it as a brief, symbolic act pointing to judgment on the temple.",
-          "sources": ["wikipedia-cleansing-of-the-temple"]
+          "text": "Others read it, framed by the fig tree that bears no fruit and withers, as a brief, symbolic act pointing to judgment. The Cambridge Bible calls the fig tree “a very parable of the nation”.",
+          "sources": ["wikipedia-cleansing-of-the-temple", "cambridge-mark-11"]
         },
         {
-          "label": "A protest against sacrifice",
-          "text": "John Dominic Crossan reads it as a radical protest against animal sacrifice itself, not a call to purify it.",
-          "sources": ["wikipedia-cleansing-of-the-temple"]
+          "label": "A protest against collusion with Rome",
+          "text": "John Dominic Crossan reads it as a symbolic protest against Jewish religious cooperation with Roman rule, not against the temple as such.",
+          "sources": ["gregg-occupy-church-2014"]
         }
       ]
     }
