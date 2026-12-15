@@ -63,7 +63,11 @@
     {
       "text": "Readers disagree about how to see Samson's death.",
       "certainty": "debated",
-      "sources": ["wikipedia-samson", "augustine-city-of-god-1"],
+      "sources": [
+        "wikipedia-samson",
+        "augustine-city-of-god-1",
+        "mariottini-samsons-suicide"
+      ],
       "positions": [
         {
           "label": "Faith",
@@ -73,7 +77,7 @@
         {
           "label": "Vengeance",
           "text": "Claude Mariottini argues it was an act of personal revenge.",
-          "sources": ["wikipedia-samson"]
+          "sources": ["wikipedia-samson", "mariottini-samsons-suicide"]
         }
       ]
     }

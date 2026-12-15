@@ -7,7 +7,7 @@
   "body": [
     "Jericho is shut up tight. God gives Joshua a strange plan. For six days the army marches once around the city in silence. Seven priests carry seven **rams' horns** ahead of the ark. On the seventh day they circle seven times, the horns sound, and the people give a great shout. The wall collapses, and they charge straight in.",
     "Did it happen like this? At Tell es-Sultan, the mound of ancient Jericho, John Garstang dug in the 1930s. He found fallen walls and dated them to about 1400 BC. In the 1950s Kathleen Kenyon dated the same destruction to the end of the Middle Bronze Age, about 1550 BC, and found little from Joshua's time.",
-    "The debate goes on. Bryant Wood has argued for Garstang's date. Lorenzo Nigro's team has found a small Late Bronze town whose upper layers were later cut away, but he warns against looking for the Bible story in the ground. Many scholars read the account as theology, not a battle report."
+    "The debate goes on. Bryant Wood has argued for Garstang's date. Lorenzo Nigro's team says people still lived there in the Late Bronze Age, but later building removed almost every trace. He thinks the Bible's writers used Jericho's famous ruins to make their story ring true. Many scholars read the account as theology, not a battle report."
   ],
   "heads": ["What the ground says", "A debate still open"],
   "verses": ["Josh 6:1-20", "Josh 6:20-21", "Josh 6:26-27"],
@@ -59,7 +59,11 @@
     {
       "text": "When the walls of Jericho fell, and whether the story matches what is in the ground, is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-tell-es-sultan", "wikipedia-fall-of-jericho"],
+      "sources": [
+        "wikipedia-tell-es-sultan",
+        "wikipedia-fall-of-jericho",
+        "nigro-tell-es-sultan-2016"
+      ],
       "positions": [
         {
           "label": "About 1400 BC",
@@ -67,35 +71,50 @@
           "sources": [
             "wikipedia-john-garstang",
             "wikipedia-bryant-wood",
-            "wikipedia-fall-of-jericho"
+            "wikipedia-fall-of-jericho",
+            "wood-jericho-bar-1990"
           ]
         },
         {
           "label": "Much earlier",
-          "text": "Kathleen Kenyon, digging in 1952 to 1958, dated the destruction to the end of the Middle Bronze Age; radiocarbon dates for it fall about 1617 to 1530 BC.",
-          "sources": ["wikipedia-kathleen-kenyon", "wikipedia-tell-es-sultan"]
+          "text": "Kathleen Kenyon, digging in 1952 to 1958, dated the destruction to the end of the Middle Bronze Age; radiocarbon dates put it in the late 1600s or the 1500s BC.",
+          "sources": [
+            "wikipedia-kathleen-kenyon",
+            "wikipedia-tell-es-sultan",
+            "wood-jericho-bar-1990",
+            "bruins-van-der-plicht-jericho-1995"
+          ]
         },
         {
           "label": "A small later town",
-          "text": "Lorenzo Nigro's team reports a Late Bronze settlement whose top layers were cut away in the Iron Age, but he says the Bible account should not be expected to match the ground literally.",
-          "sources": ["wikipedia-fall-of-jericho"]
+          "text": "Lorenzo Nigro's team reports that the site was lived in during the Late Bronze Age, though later building removed almost all of it, and he holds that the Bible's writers used Jericho's ruins to support their story.",
+          "sources": ["wikipedia-fall-of-jericho", "nigro-tell-es-sultan-2016"]
         }
       ]
     },
     {
       "text": "Most scholars read the Jericho story mainly as theology written long after the events, though a minority treat it as history.",
       "certainty": "debated",
-      "sources": ["wikipedia-fall-of-jericho"],
+      "sources": [
+        "wikipedia-fall-of-jericho",
+        "kennedy-jericho-religions-2023"
+      ],
       "positions": [
         {
           "label": "Theology first",
           "text": "Many scholars think the book was written centuries later to teach obedience to the covenant, and hold that it has little value as history.",
-          "sources": ["wikipedia-fall-of-jericho"]
+          "sources": [
+            "wikipedia-fall-of-jericho",
+            "kennedy-jericho-religions-2023"
+          ]
         },
         {
           "label": "A real conquest",
           "text": "A minority of scholars hold that an Israelite conquest of Jericho may have taken place, often dated to the 13th century BC.",
-          "sources": ["wikipedia-fall-of-jericho"]
+          "sources": [
+            "wikipedia-fall-of-jericho",
+            "kennedy-jericho-religions-2023"
+          ]
         }
       ]
     }

@@ -12,7 +12,7 @@
   "heads": ["Blessed in the city", "Scattered among the nations"],
   "verses": ["Deut 27:11-13", "Deut 28:1-6", "Deut 28:64-68"],
   "deeper": [
-    "Joshua carries the ceremony out after crossing the Jordan (Josh 8:30-35). The two mountains face each other across the valley where the city of Nablus now lies. In 1980 the archaeologist Adam Zertal found a stone structure on Mount Ebal and suggested it might be Joshua's altar. A number of archaeologists dispute that.",
+    "Joshua carries the ceremony out after crossing the Jordan (Josh 8:30-35). The two mountains face each other across the valley where the city of Nablus now lies. In 1980 the archaeologist Adam Zertal found a stone structure on Mount Ebal and suggested it might be Joshua's altar. Most scholars have not accepted that.",
     "The Samaritans hold that Mount Gerizim, not Jerusalem, is the place God chose, and they still go up it three times a year. Their Torah names Gerizim, not Ebal, as the place of the altar in Deut 27:4. This is the mountain the Samaritan woman points to when she speaks with Jesus (John 4:20).",
     "Paul quotes the last curse of chapter 27 to say that all who rely on the law are under a curse. He then writes that Christ redeemed us from that curse by becoming a curse for us (Gal 3:10-13)."
   ],
@@ -83,17 +83,21 @@
     {
       "text": "Whether the stone structure found on Mount Ebal in 1980 is the altar of Joshua 8 is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-mount-ebal"],
+      "sources": ["wikipedia-mount-ebal", "bas-maeir-mt-ebal-review"],
       "positions": [
         {
           "label": "Joshua's altar",
           "text": "Adam Zertal, who found and excavated the structure, suggested it was possibly the altar described in the book of Joshua.",
-          "sources": ["wikipedia-mount-ebal"]
+          "sources": [
+            "wikipedia-mount-ebal",
+            "bas-maeir-mt-ebal-review",
+            "bas-mt-ebal-site-sidebar"
+          ]
         },
         {
           "label": "Not shown",
-          "text": "A number of archaeologists dispute that identification, though most accept that the site was used for early Israelite worship.",
-          "sources": ["wikipedia-mount-ebal"]
+          "text": "Most scholars have not accepted that identification, but a majority accept that the site was an early Israelite place of worship.",
+          "sources": ["wikipedia-mount-ebal", "bas-maeir-mt-ebal-review"]
         }
       ]
     }

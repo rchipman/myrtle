@@ -88,7 +88,15 @@
             "publisher": "T&T Clark",
             "year": 2007
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "kept",
+              "note": "Wikipedia reports Dever and Grabbe accurately. Their books (Dever, Grabbe's Ancient Israel 2007) are not openable online and searches found no open page with these views, so the wording and source stay.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:46.110Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-book-of-judges"]
@@ -267,7 +275,15 @@
             "publisher": "Eerdmans",
             "year": 2012
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-judges"
+          "suggestedSourceExistingId": "wikipedia-book-of-judges",
+          "resolved": {
+            "3": {
+              "action": "kept",
+              "note": "Wikipedia reports Coogan and Webb accurately. Coogan's introduction and Webb's NICOT commentary are not openable online; no open page found, so the wording and source stay.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:46.595Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-ehud"]
@@ -329,7 +345,15 @@
             "publisher": "Westminster John Knox",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "kept",
+              "note": "Wikipedia reports Wolfthal and Newsom and Ringe. Their books are not openable online; the Warburg iconographic database shows Jael as a type of Mary in the Speculum humanae salvationis but does not name Wolfthal. Wording and source stay.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:47.077Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-jael"]
@@ -408,7 +432,15 @@
             "publisher": "Yale University Press",
             "year": 2018
           },
-          "suggestedSourceExistingId": "wikipedia-tanakh"
+          "suggestedSourceExistingId": "wikipedia-tanakh",
+          "resolved": {
+            "3": {
+              "action": "kept",
+              "note": "Tried Frolov's TheTorah.com 'Dating Deborah' (would not load) and Bible Odyssey (403). Hendel and Joosten's book is not openable online. Wikipedia reports the four views; wording and source stay.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:47.623Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-deborah", "wikipedia-song-of-deborah"]
@@ -468,7 +500,15 @@
             "publisher": "T&T Clark",
             "year": 2007
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "kept",
+              "note": "Grabbe's Ancient Israel (2007) is not openable online and no open page with his Jerubbaal etymology was found. Wikipedia reports it; wording and source stay.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:48.112Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -556,7 +596,15 @@
             "title": "",
             "note": "no confident source; cite the holding library's or museum's own catalogue page for the manuscript"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Pass 3 only. No catalogue page found for a Netherlandish book of hours. Replaced it with morgan-ms-h5-gideon-fleece (Morgan Library MS H.5, fol. 32r, Paris, about 1500): Gideon kneels before the fleece with rain falling, under an Annunciation, and the caption says Christ came into Mary's womb by the Holy Spirit. deeper[2] and claims[4] rewritten to say that; wikipedia-gideon dropped from that claim.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:42.656Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-gideon"]
@@ -720,7 +768,15 @@
             "publisher": "Harper & Row",
             "year": 1967
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added seidel-jothams-fable-2026 (Johannes Seidel, HeBAI 15:2, 2026, abstract): the fable is regarded as 'the strongest anti-monarchical piece in world literature' (Buber), which Seidel then questions. Added to claims[5] and the 'Against kings' position. No open page for Diffey; that stays on Wikipedia.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:43.149Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-jothams-parable"]
@@ -802,7 +858,15 @@
             "publisher": "Sefaria",
             "year": null
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added chrysostom-statues-14 (New Advent, Homilies on the Statues 14: God did not prevent that sacrifice, so as to stop such vows in future) to 'She was sacrificed', and radak-judges-11-31 (Sefaria: Radak reads the vow as either/or; she was not put to death but stayed separate and unmarried, dedicated to God) to 'She was set apart'. Gersonides has no English on Sefaria; Wikipedia kept.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:43.629Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["trible-texts-of-terror", "wikipedia-jephthah"]
@@ -864,7 +928,15 @@
             "publisher": "Bulletin of the American Schools of Oriental Research 301",
             "year": 1996
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added ehll-shibboleth (Gary Rendsburg, Encyclopedia of Hebrew Language and Linguistics, 2013, author copy at Rutgers): follows Speiser (1942) that the Gileadites kept the old th sound; notes Faber, Hendel (1996) and Woodhouse proposed other sibilant explanations; scholars do not agree on the details. Added to claims[5] and the Speiser position; Hendel's detail stays on Wikipedia.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:44.103Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-shibboleth"]
@@ -944,7 +1016,15 @@
             "publisher": "John Knox Press",
             "year": 1978
           },
-          "suggestedSourceExistingId": "wikipedia-samson"
+          "suggestedSourceExistingId": "wikipedia-samson",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added bible-gateway-samson (Encyclopedia of the Bible on Bible Gateway: the name derives from shemesh, sun; some read the story as a solar myth, but 'this interpretation cannot be sustained'; comparisons with Hercules and Gilgamesh, long hair like Enkidu's). Changed 'Most scholars today' to 'Many scholars today' as the finding asked. Sasson stays on Wikipedia.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:44.583Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-samson"]
@@ -1008,7 +1088,15 @@
             "title": "",
             "note": "no confident source; cite Mariottini's own published piece or a commentary that discusses Samson's death as revenge"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added mariottini-samsons-suicide (Claude Mariottini, 'Samson's Suicide', 2014): Samson prays for strength for 'one act of revenge' for his two eyes; cites Yael Shemesh that this is the only biblical suicide with an overt motive of revenge; says it was not a heroic act. Added to the 'Vengeance' position.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:45.111Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["augustine-city-of-god-1", "wikipedia-samson"]
@@ -1087,7 +1175,15 @@
             "publisher": "Routledge",
             "year": 2002
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-judges"
+          "suggestedSourceExistingId": "wikipedia-book-of-judges",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added existing je-micah (Jewish Encyclopedia 'Micah'): the narrative was apparently written to show the origin of the temple of Dan; Kuenen reads it as meant to throw contempt on the idol cult of Dan. Added to claims[6] and the 'A slur on Dan' position.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:45.603Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -1206,7 +1302,15 @@
             "publisher": "Brill",
             "year": 2000
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "kept",
+              "note": "Amit's Hidden Polemics (Brill 2000) is not openable online and no open page with her dating was found. Wikipedia reports it; wording and source stay.",
+              "by": "opus",
+              "at": "2026-12-15T18:53:48.580Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
