@@ -1,8 +1,8 @@
 "use client";
 
-import type { CSSProperties } from "react";
 import { Lightbulb } from "lucide-react";
 import { ChipHoverCard } from "./chip-hover-card";
+import { useEdgeAware } from "./edge-aware";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -36,13 +36,12 @@ export function TextNoteMark({
   verse?: number;
   className?: string;
 }) {
-  const anchor = `--${id}`;
+  useEdgeAware([id], { align: "center" });
   return (
     <sup className={className ?? "ml-0.5 leading-none"}>
       <button
         type="button"
         popoverTarget={id}
-        style={{ anchorName: anchor } as CSSProperties}
         aria-label={
           verse ? `Did you know? A note on verse ${verse}` : "Did you know?"
         }
@@ -54,16 +53,9 @@ export function TextNoteMark({
         id={id}
         popover="auto"
         role="note"
-        style={
-          {
-            positionAnchor: anchor,
-            left: "anchor(center)",
-            top: "anchor(bottom)",
-          } as CSSProperties
-        }
         className={cn(
           PANEL_FLOATING,
-          "inset-auto mt-1 w-72 max-w-[calc(100vw-1rem)] -translate-x-1/2 p-3 text-left",
+          "fixed inset-auto m-0 w-72 max-w-[calc(100vw-1rem)] p-3 text-left",
         )}
       >
         <NoteBody text={text} />

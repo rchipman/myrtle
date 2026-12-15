@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { EdgeAware } from "@/components/myrtle/edge-aware";
 import { canonical } from "@/lib/seo";
 import { shareCard } from "@/lib/share";
 import { bookArt } from "@/lib/book-art";
@@ -299,7 +300,7 @@ export default async function Page({
               type="button"
               popoverTarget="reading-hint"
               aria-label="How to read this page"
-              className="reading-hint-button grid size-8 translate-y-0.75 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+              className="grid size-8 translate-y-0.75 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
             >
               <Info aria-hidden className="size-4" />
             </button>
@@ -308,12 +309,13 @@ export default async function Page({
               popover="auto"
               className={cn(
                 PANEL_FLOATING,
-                "reading-hint m-0 max-w-72 px-3 py-2 type-ui-caption text-ink",
+                "fixed inset-auto m-0 max-w-72 px-3 py-2 type-ui-caption text-ink",
               )}
             >
               {speechLegend(speaks)} Point at what someone says to see who says
               it. Tap an underlined name to see who or where it is.
             </p>
+            <EdgeAware ids={["reading-hint"]} />
             <ChapterJump osis={book.osis} chapter={chapter} name={book.name} />
           </div>
         </header>

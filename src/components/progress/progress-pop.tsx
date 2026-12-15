@@ -11,6 +11,7 @@ import {
 } from "react";
 import { createPortal } from "react-dom";
 import { Jump, Meter } from "@/components/myrtle/book-progress";
+import { placeBeside } from "@/components/myrtle/edge-aware";
 import { cn } from "@/lib/cn";
 import { PANEL_FLOATING } from "@/lib/ui";
 
@@ -151,29 +152,17 @@ export function Popover({
   useLayoutEffect(() => {
     const el = card.current;
     if (!el) return;
-    const r = anchor.getBoundingClientRect();
-    const w = el.offsetWidth;
     const h = el.offsetHeight;
-    const vw = document.documentElement.clientWidth;
-    const vh = window.innerHeight;
-    const above = r.top - GAP - h;
-    const below = r.bottom + GAP;
-    const fitsAbove = above >= EDGE;
-    const fitsBelow = below + h <= vh - EDGE;
-    let top =
-      side === "above"
-        ? fitsAbove || !fitsBelow
-          ? above
-          : below
-        : fitsBelow || !fitsAbove
-          ? below
-          : above;
-    top = Math.min(Math.max(top, EDGE), Math.max(EDGE, vh - EDGE - h));
-    const left = Math.min(
-      Math.max(r.left + r.width / 2 - w / 2, EDGE),
-      Math.max(EDGE, vw - EDGE - w),
-    );
-    setAt({ left, top });
+    const p = placeBeside(anchor.getBoundingClientRect(), el.offsetWidth, h, {
+      side,
+      align: "center",
+      gap: GAP,
+    });
+    // no inner scroll: a card taller than the room is kept on the screen
+    setAt({
+      left: p.left,
+      top: Math.max(EDGE, Math.min(p.top, innerHeight - EDGE - h)),
+    });
   }, [anchor, side, children]);
   useEffect(() => {
     const key = (e: KeyboardEvent) => {

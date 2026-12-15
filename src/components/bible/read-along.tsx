@@ -69,6 +69,7 @@ import {
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { useEdgeAware } from "@/components/myrtle/edge-aware";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -305,6 +306,7 @@ export function ReadAlong({
    * at one height and the other verses fade back. Kept per device. */
   const [focusOn, setFocusOn] = useState(false);
   const focus = useRef(false);
+  useEdgeAware(["read-more"], { side: "above", align: "center" });
   useEffect(() => {
     const on = localStorage.getItem(FOCUS_KEY) === "on";
     focus.current = on;
@@ -1145,7 +1147,6 @@ export function ReadAlong({
                   <button
                     type="button"
                     popoverTarget="read-more"
-                    style={{ anchorName: "--read-more" } as CSSProperties}
                     aria-haspopup="dialog"
                     data-tip="More: the panel, focus, autoplay and speed"
                     className="grid size-9 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
@@ -1155,18 +1156,12 @@ export function ReadAlong({
                   </button>
                   <div
                     id="read-more"
-                    style={
-                      {
-                        positionAnchor: "--read-more",
-                        left: "anchor(center)",
-                      } as CSSProperties
-                    }
                     popover="auto"
                     role="dialog"
                     aria-label="More for the reading"
                     className={cn(
                       PANEL_FLOATING,
-                      "inset-auto mb-2 w-72 translate-x-[-50%] p-2 font-ui text-ink [bottom:anchor(top)]",
+                      "fixed inset-auto m-0 w-72 overflow-y-auto p-2 font-ui text-ink",
                     )}
                   >
                     <MoreRow

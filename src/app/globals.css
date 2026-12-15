@@ -2228,19 +2228,6 @@ html[data-ai-art="off"] .atlas-sketches {
   border-radius: 0.15em;
 }
 
-/* the Bible reader's hint, opened from the (i) by the chapter title */
-.reading-hint-button {
-  anchor-name: --reading-hint;
-}
-.reading-hint {
-  position-anchor: --reading-hint;
-  inset: auto;
-  top: anchor(bottom);
-  left: anchor(left);
-  margin-top: 0.25rem;
-  position-try-fallbacks: flip-inline;
-}
-
 /* The Bible reader's bar names the chapter only once its big title has
    scrolled away (Rob: "lots of repetition"). Where scroll-driven animation
    isn't supported the bar keeps it. */

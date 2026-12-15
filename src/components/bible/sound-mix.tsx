@@ -14,6 +14,7 @@ import { setAiArt, useAiArt } from "@/lib/prefs";
 import { saveLook, useSceneLook, type SceneLook } from "@/lib/scene-look";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { useEdgeAware } from "@/components/myrtle/edge-aware";
 
 export type Mix = { voice: number; music: number; sound: number };
 const DEFAULT: Mix = { voice: 1, music: 0.7, sound: 1 };
@@ -77,6 +78,7 @@ export function SoundMix({
 }) {
   // where each layer was before it was turned off
   const was = useRef<Mix>({ ...DEFAULT });
+  useEdgeAware([id], { side: "above", align: end ? "end" : "center" });
   const on = (music && mix.music > 0) || (sound && mix.sound > 0);
   const shown = useSceneLook();
   const switches = LOOKS.filter(([k]) => look?.[k]);
@@ -90,7 +92,6 @@ export function SoundMix({
       <button
         type="button"
         popoverTarget={id}
-        style={{ anchorName: `--${id}` } as React.CSSProperties}
         aria-haspopup="dialog"
         data-tip="Sound: the narrator, music and the sound of the scene"
         className={cn(
@@ -106,21 +107,12 @@ export function SoundMix({
       </button>
       <div
         id={id}
-        style={
-          {
-            positionAnchor: `--${id}`,
-            ...(end ? { right: "anchor(right)" } : { left: "anchor(center)" }),
-          } as React.CSSProperties
-        }
         popover="auto"
         role="dialog"
         aria-label="Sound and scene"
         className={cn(
-          cn(
-            PANEL_FLOATING,
-            "inset-auto mb-2 w-72 p-4 font-ui text-ink [bottom:anchor(top)]",
-          ),
-          !end && "translate-x-[-50%]",
+          PANEL_FLOATING,
+          "fixed inset-auto m-0 w-72 overflow-y-auto p-4 font-ui text-ink",
         )}
       >
         <p className="type-ui-heading text-ink">
