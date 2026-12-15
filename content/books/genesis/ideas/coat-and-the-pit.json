@@ -52,7 +52,11 @@
     {
       "text": "When and how the Joseph story was composed is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-joseph-genesis"],
+      "sources": [
+        "wikipedia-joseph-genesis",
+        "ej-joseph-sarna",
+        "shupak-joseph-story-egyptological"
+      ],
       "positions": [
         {
           "label": "Later composition",
@@ -61,8 +65,11 @@
         },
         {
           "label": "Earlier roots",
-          "text": "Some scholars argue that the core may go back to a setting in the second millennium BC.",
-          "sources": ["wikipedia-joseph-genesis"]
+          "text": "Some scholars argue that the core goes back further. The Egyptologist Nili Shupak thinks it began as a spoken story in the middle or late second millennium BC, and was written down and added to later.",
+          "sources": [
+            "wikipedia-joseph-genesis",
+            "shupak-joseph-story-egyptological"
+          ]
         }
       ]
     }

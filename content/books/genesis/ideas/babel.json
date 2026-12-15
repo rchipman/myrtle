@@ -12,7 +12,7 @@
   "heads": ["A name for themselves", "From all nations to one man"],
   "verses": ["Gen 11:1", "Gen 11:4", "Gen 11:9"],
   "deeper": [
-    "Babel is the Hebrew form of Babylon. The text plays on a Hebrew word meaning to confuse. Many scholars think the story was shaped with Babylon's great temple tower in mind, a ziggurat called Etemenanki. The text does not name it. Traditions name different sins: the first-century Jewish historian Josephus blamed a tyrant named Nimrod, and Augustine read the story as the origin of many languages.",
+    "Babel is the Hebrew form of Babylon. The text plays on a Hebrew word meaning to confuse. Many scholars think the story was shaped with Babylon's great temple tower in mind, a ziggurat called Etemenanki. The text does not name it. Traditions name different sins: the first-century Jewish historian Josephus blamed a tyrant named Nimrod, and Augustine saw the builders' pride, punished by the many languages.",
     "Many Christians connect Babel with Pentecost in Acts 2, where people from many nations each hear the message in their own language. That link is a Christian reading, and Genesis does not draw it."
   ],
   "quotes": [
@@ -47,12 +47,16 @@
     {
       "text": "Etemenanki, a ziggurat dedicated to Marduk in Babylon, is often proposed as the structure behind the story. The text itself names no such tower.",
       "certainty": "speculative",
-      "sources": ["wikipedia-tower-of-babel"]
+      "sources": ["wikipedia-tower-of-babel", "natgeo-tower-of-babel"]
     },
     {
-      "text": "The first-century Jewish historian Josephus blamed Nimrod for the tower, and Augustine read the story as how one common language became many.",
+      "text": "The first-century Jewish historian Josephus blamed Nimrod for the tower, and Augustine saw the builders' pride, punished by the confusion of languages.",
       "certainty": "tradition",
-      "sources": ["wikipedia-tower-of-babel"]
+      "sources": [
+        "wikipedia-tower-of-babel",
+        "josephus-antiquities-1",
+        "augustine-city-of-god-16"
+      ]
     },
     {
       "text": "Christian writers have linked Babel with Pentecost. Gregory of Nazianzus contrasted the tongues of Pentecost with the old confusion of tongues at the tower.",

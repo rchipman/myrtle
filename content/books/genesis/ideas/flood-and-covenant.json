@@ -59,28 +59,40 @@
     {
       "text": "How to read the flood narrative is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-genesis-flood-narrative", "wikipedia-noahs-ark"],
+      "sources": [
+        "wikipedia-genesis-flood-narrative",
+        "wikipedia-noahs-ark",
+        "aig-mortenson-global-flood",
+        "rtb-ross-flood-universal-not-global",
+        "rtb-ross-flood-high-mountains",
+        "mit-pitman-ryan-black-sea-1998",
+        "ness-review-lost-world-flood"
+      ],
       "positions": [
         {
           "label": "Global flood",
           "text": "Readers who take the account as straightforward history hold that the flood and the ark were historical, and early Jewish and Christian writers such as Josephus took the story that way.",
           "sources": [
+            "aig-mortenson-global-flood",
             "wikipedia-noahs-ark",
             "wikipedia-genesis-flood-narrative"
           ]
         },
         {
           "label": "Regional flood",
-          "text": "Some readers propose a real but local flood, such as one in the Black Sea or Persian Gulf region, behind the account.",
+          "text": "Some readers propose a real but regional flood behind the account. Hugh Ross of Reasons to Believe holds that it covered the region where people then lived, not the whole planet. The geologists William Ryan and Walter Pitman proposed a sudden flooding of the Black Sea basin.",
           "sources": [
-            "wikipedia-genesis-flood-narrative",
-            "wikipedia-noahs-ark"
+            "rtb-ross-flood-universal-not-global",
+            "rtb-ross-flood-high-mountains",
+            "mit-pitman-ryan-black-sea-1998",
+            "wikipedia-genesis-flood-narrative"
           ]
         },
         {
           "label": "Literary or symbolic",
           "text": "Others read the account as allegory or as a literary composition with a theological purpose. Christian writers from early on gave the ark symbolic meaning, as 1 Peter does with baptism.",
           "sources": [
+            "ness-review-lost-world-flood",
             "wikipedia-genesis-flood-narrative",
             "wikipedia-noahs-ark"
           ]
