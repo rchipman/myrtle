@@ -221,9 +221,15 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Bruce, van der Horst, Luckensmeyer, Green, Best and Downey cut. Deeper now gives the NAB reading from nab-1-thessalonians-2 (USCCB notes on 2:14-16): opposition by Judean Jews about twenty years after the crucifixion, in apocalyptic terms, no grounds for antisemitism, Paul proud of his Jewish background.",
+              "note": "Redo after a failed check: the 'Anti-Jewish polemic' position no longer names Bruce or van der Horst, whom only Wikipedia reported; it now says some scholars read the passage as sweeping anti-Jewish polemic echoing Greek and Roman attitudes and count it as antisemitic, which the Wikipedia article on antisemitism and the New Testament says.",
               "by": "opus",
-              "at": "2026-12-15T22:17:33.897Z"
+              "at": "2026-12-15T22:24:00.994Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Names are cut; the Wikipedia 'Antisemitism and the New Testament' page does say Bruce called the passage 'indiscriminate anti-Jewish polemic' mirroring Graeco-Roman pagan attitudes and van der Horst calls it antisemitic, so the unnamed 'some scholars' clause is supported by the cited source and the fix addresses the weak-source finding.",
+                "at": "2026-12-15T22:25:20.118Z"
+              }
             }
           }
         },
@@ -246,9 +252,15 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Same rewrite as o2; the 'scholars differ' claim adds nab-1-thessalonians-2.",
+              "note": "Second redo: the 'A quarrel within Judaism' position names no scholars (Wikipedia on antisemitism and the New Testament gives the reading: inside the Jewish world, Old Testament themes, the debating style of the time, not meant to condemn all Jews, though it did have an antisemitic effect). The NAB clause no longer says 'anger': the note reads the passage as Paul speaking of opposition by Jews in Judea, pictured in apocalyptic terms (USCCB NABRE note on 1 Thess 2:14-16). The Deeper paragraph drops 'anger' the same way.",
               "by": "opus",
-              "at": "2026-12-15T22:17:34.407Z"
+              "at": "2026-12-15T22:25:21.514Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "The NAB note on 2:15-16 (fetched earlier this session) says Paul speaks of historical opposition by Palestinian Jews about twenty years after the crucifixion, depicted typologically in apocalyptic terms, with no grounds for anti-Semitism and Paul proud of his background, so the position clause and deeper[0] match it with 'anger' gone; the Wikipedia page supports the OT-themes, shared argumentative style, not-meant-to-condemn-all-Jews and 'did have an antisemitic effect' clauses.",
+                "at": "2026-12-15T22:25:40.405Z"
+              }
             }
           }
         },
@@ -480,7 +492,13 @@
               "action": "fixed",
               "note": "Unsourced Richard Hays sentence cut.",
               "by": "opus",
-              "at": "2026-12-15T22:17:34.914Z"
+              "at": "2026-12-15T22:17:34.914Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "The Richard Hays sentence is removed from the position and no Hays mention remains in the idea file, which resolves the unsourced attribution.",
+                "at": "2026-12-15T22:23:39.847Z"
+              }
             }
           }
         },
@@ -586,7 +604,13 @@
               "action": "fixed",
               "note": "Lukan-language reason cut (not on the cited page). Insertion view names Gerhard Friedrich, who judged 5:1-11 non-Pauline for its incongruity with 4:13-18; unity view adds Tracy Howard; both from howard-1-thessalonians-4-13-5-11 (GTJ 9.2, 1988).",
               "by": "opus",
-              "at": "2026-12-15T22:17:35.419Z"
+              "at": "2026-12-15T22:17:35.419Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Howard (GTJ 9.2, 1988) says Friedrich 'sees such incongruity between 5:1-11 and the preceding passage, 4:13-18, that he concludes that 1 Thessalonians 5:1-11 is inauthentic, a non-Pauline interpolation' and concludes 'there is no reason to regard 5:1-11 as a non-Pauline interpolation' and that the passage is a single literary unit; the unsupported Lukan-language reason is gone.",
+                "at": "2026-12-15T22:23:40.477Z"
+              }
             }
           }
         },

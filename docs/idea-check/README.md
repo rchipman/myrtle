@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 68 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
+**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 42 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -88,11 +88,11 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [1 Corinthians](1-corinthians.md) | done | 15 | 0 / 7 | 52 | 21 | 0 | 0 | 0 |
 | [2 Corinthians](2-corinthians.md) | done | 14 | 0 / 6 | 69 | 35 | 0 | 0 | 0 |
 | [Galatians](galatians.md) | done | 9 | 0 / 2 | 29 | 9 | 0 | 0 | 0 |
-| [Ephesians](ephesians.md) | done | 9 | 0 / 2 | 42 | 11 | 0 | 0 | 4 |
-| [Philippians](philippians.md) | done | 8 | 0 / 1 | 31 | 8 | 0 | 0 | 6 |
-| [Colossians](colossians.md) | done | 8 | 0 / 2 | 37 | 15 | 0 | 0 | 7 |
-| [1 Thessalonians](1-thessalonians.md) | done | 8 | 0 / 0 | 33 | 7 | 0 | 0 | 4 |
-| [2 Thessalonians](2-thessalonians.md) | done | 6 | 0 / 0 | 34 | 4 | 0 | 0 | 5 |
+| [Ephesians](ephesians.md) | done | 9 | 0 / 2 | 42 | 11 | 0 | 0 | 0 |
+| [Philippians](philippians.md) | done | 8 | 0 / 1 | 31 | 8 | 0 | 0 | 0 |
+| [Colossians](colossians.md) | done | 8 | 0 / 2 | 37 | 15 | 0 | 0 | 0 |
+| [1 Thessalonians](1-thessalonians.md) | done | 8 | 0 / 0 | 33 | 7 | 0 | 0 | 0 |
+| [2 Thessalonians](2-thessalonians.md) | done | 6 | 0 / 0 | 34 | 4 | 0 | 0 | 0 |
 | [1 Timothy](1-timothy.md) | done | 8 | 0 / 3 | 45 | 16 | 0 | 0 | 9 |
 | [2 Timothy](2-timothy.md) | done | 6 | 0 / 3 | 24 | 8 | 0 | 0 | 9 |
 | [Titus](titus.md) | done | 6 | 0 / 2 | 23 | 5 | 0 | 0 | 3 |
