@@ -36,17 +36,17 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 375 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
+**Totals (still open):** 736 ideas checked; scripture 0 fix and 268 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 319 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
-| [Genesis](genesis.md) | done | 17 | 0 / 5 | 57 | 21 | 0 | 0 | 16 |
+| [Genesis](genesis.md) | done | 17 | 0 / 5 | 57 | 21 | 0 | 0 | 0 |
 | [Exodus](exodus.md) | done | 15 | 0 / 7 | 33 | 17 | 0 | 0 | 0 |
-| [Leviticus](leviticus.md) | done | 13 | 0 / 7 | 33 | 15 | 0 | 0 | 6 |
-| [Numbers](numbers.md) | done | 15 | 0 / 4 | 28 | 10 | 0 | 0 | 4 |
-| [Deuteronomy](deuteronomy.md) | done | 15 | 0 / 5 | 28 | 6 | 0 | 0 | 2 |
-| [Joshua](joshua.md) | done | 16 | 0 / 9 | 50 | 13 | 0 | 0 | 16 |
-| [Judges](judges.md) | done | 16 | 0 / 9 | 52 | 28 | 0 | 0 | 13 |
+| [Leviticus](leviticus.md) | done | 13 | 0 / 7 | 33 | 15 | 0 | 0 | 0 |
+| [Numbers](numbers.md) | done | 15 | 0 / 4 | 28 | 10 | 0 | 0 | 0 |
+| [Deuteronomy](deuteronomy.md) | done | 15 | 0 / 5 | 28 | 6 | 0 | 0 | 0 |
+| [Joshua](joshua.md) | done | 16 | 0 / 9 | 50 | 13 | 0 | 0 | 1 |
+| [Judges](judges.md) | done | 16 | 0 / 9 | 52 | 28 | 0 | 0 | 0 |
 | [Ruth](ruth.md) | done | 10 | 0 / 5 | 35 | 12 | 0 | 0 | 5 |
 | [1 Samuel](1-samuel.md) | done | 17 | 0 / 7 | 55 | 18 | 0 | 0 | 14 |
 | [2 Samuel](2-samuel.md) | done | 15 | 0 / 4 | 22 | 3 | 0 | 0 | 5 |

@@ -7,7 +7,7 @@
   "body": [
     "In the north, Jabin king of Hazor gathers a great alliance, with horses and chariots as many as the sand on the seashore. They camp at the waters of Merom. Do not be afraid, God tells Joshua. Hamstring their horses and burn their chariots. Joshua attacks suddenly and wins.",
     "**Hazor** was the head of all those kingdoms, the book says. It is the only city on its mound that Joshua burns. Chapter 12 then lists thirty-one defeated kings, and the land has rest from war.",
-    "Hazor is real and huge, the largest fortified city in the region in the Bronze Age. Its excavators found a palace burned in the 13th century BC. Amnon Ben-Tor sees Israel's attack. Sharon Zuckerman thinks Hazor's own factions burned it. Israel Finkelstein points to wider unrest at the end of the Late Bronze Age."
+    "Hazor is real and huge, the largest fortified city in the region in the Bronze Age. Its excavators found a palace burned in the 13th century BC. Amnon Ben-Tor sees Israel's attack. Sharon Zuckerman thinks troubles inside Hazor, not outside attackers, brought it down."
   ],
   "heads": ["Thirty-one kings", "Who burned Hazor?"],
   "verses": ["Josh 11:1-9", "Josh 11:10-15", "Josh 11:10-13"],
@@ -69,7 +69,11 @@
     {
       "text": "Who destroyed Late Bronze Age Hazor in the 13th century BC is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-tel-hazor", "archaeology-burning-of-hazor-1998"],
+      "sources": [
+        "archaeology-burning-of-hazor-1998",
+        "zuckerman-hazor-destruction-2007",
+        "wikipedia-tel-hazor"
+      ],
       "positions": [
         {
           "label": "Israel",
@@ -81,12 +85,12 @@
         },
         {
           "label": "Internal strife",
-          "text": "Sharon Zuckerman argues that the city's own factions turned on each other and burned it.",
-          "sources": ["wikipedia-tel-hazor"]
+          "text": "Sharon Zuckerman argues that the city fell to its own social, economic and ideological troubles, not to outside attackers.",
+          "sources": ["zuckerman-hazor-destruction-2007"]
         },
         {
           "label": "A later memory",
-          "text": "Israel Finkelstein rejects a conquest, and Norman Gottwald held that Joshua had nothing to do with it: Hazor was destroyed by part of a group later counted as the tribe of Naphtali.",
+          "text": "Norman Gottwald held that Joshua had nothing to do with it: Hazor was destroyed by part of a group later counted as the tribe of Naphtali.",
           "sources": ["wikipedia-tel-hazor", "wikipedia-jabin"]
         }
       ]
