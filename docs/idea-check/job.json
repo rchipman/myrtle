@@ -162,7 +162,13 @@
               "action": "fixed",
               "note": "Modern-scholarship half now cites JE 'Job, the Book of' (critical view: the author incorporated an older folk book). Wording now 'a later Israelite poet built the book around an older folk tale'.",
               "by": "opus",
-              "at": "2026-12-15T19:51:39.494Z"
+              "at": "2026-12-15T19:51:39.494Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Jewish Encyclopedia 'Job, the Book of' says the poet incorporated an older folk book, with Israelite-period dates 7th to 5th c. BCE; Maimonides Guide 3.22 (Sefaria) calls Job's story a poetic fiction and says some sages held he never existed.",
+                "at": "2026-12-15T20:16:38.482Z"
+              }
             }
           }
         }
@@ -687,7 +693,13 @@
               "action": "fixed",
               "note": "Claim 5 now cites A. B. Davidson's Cambridge Bible on Job 19 (Hebrew hard; brief phrase unlikely to mean bodily resurrection; main hope is God vindicating him, after death on Davidson's view, still in life on others') and JE 'Job, the Book of' (God the avenger of his innocence). The 'no' position is reworded to what Davidson says.",
               "by": "opus",
-              "at": "2026-12-15T19:51:40.199Z"
+              "at": "2026-12-15T19:51:40.199Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Cambridge Bible (Davidson) says the sense is clear except in 19:25-26, calls bodily resurrection 'highly improbable' in so brief a reference, has God as Job's goel vindicating him, and sets the after-death view ('the more natural') against the in-life view; JE says God is the avenger of his innocence.",
+                "at": "2026-12-15T20:16:39.131Z"
+              }
             }
           }
         },
@@ -712,7 +724,13 @@
               "action": "fixed",
               "note": "Septuagint 42:17a now cited to Brenton's 1851 translation on eBible ('it is written that he will rise again with those whom the Lord raises up').",
               "by": "opus",
-              "at": "2026-12-15T19:51:40.732Z"
+              "at": "2026-12-15T19:51:40.732Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Brenton's Septuagint Job 42 on eBible reads 'and it is written that he will rise again with those whom the Lord raises up' in v. 17a, as the position says.",
+                "at": "2026-12-15T20:16:39.764Z"
+              }
             }
           }
         },
@@ -1199,9 +1217,9 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "No opened commentary gives 'I retract and am comforted'. Body and position now say what opened pages say: 'myself' not in the Hebrew (Reyburn, UBS Handbook; Hamori), the verb can mean 'I retract' (Davidson, Cambridge Bible), 'al means concerning not in (Hamori), nacham can mean be sorry or be comforted (BDB); Greenstein reads 'sorry concerning dust and ashes' (via Hamori). The unsourced 'laying down his grief' sentence is dropped.",
+              "note": "After the Sonnet fail: dropped 'or comforted' from body[2] and the third position; BDB files Job 42:6 under 'repent', and no opened page renders it 'comforted'. 'Sorry concerning dust and ashes' stays (Greenstein via Hamori).",
               "by": "opus",
-              "at": "2026-12-15T19:51:41.594Z"
+              "at": "2026-12-15T20:16:59.598Z"
             }
           }
         },
@@ -1274,7 +1292,13 @@
               "action": "fixed",
               "note": "Aquinas position now cites his Literal Exposition on Job itself (prologue, trans. Mulladay, isidore.co): 'to show that human affairs are ruled by divine providence'. The magazine essay stays as a second source.",
               "by": "opus",
-              "at": "2026-12-15T19:52:10.898Z"
+              "at": "2026-12-15T19:52:10.898Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Aquinas's Prologue (isidore.co) says 'the whole intention of this book is... to show that human affairs are ruled by divine providence', and his chapter 42 commentary has God restoring Job to greater prosperity; the Living Bulwark essay is a fair second source.",
+                "at": "2026-12-15T20:16:41.030Z"
+              }
             }
           }
         },
