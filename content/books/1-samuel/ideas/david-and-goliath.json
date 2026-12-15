@@ -93,22 +93,33 @@
     {
       "text": "Whether the 10th century BC kingdom of Saul and David was large or small is debated, and the fortress at Khirbet Qeiyafa above the Valley of Elah is part of that debate.",
       "certainty": "debated",
-      "sources": ["wikipedia-khirbet-qeiyafa", "wikipedia-saul"],
+      "sources": [
+        "qeiyafa-huji-site",
+        "dicken-2020-qeiyafa",
+        "dever-2021-jjar-solomon",
+        "shanks-bar-2017-saul-david-solomon",
+        "finkelstein-silberman-bibleinterp-2001",
+        "wikipedia-khirbet-qeiyafa"
+      ],
       "positions": [
         {
           "label": "A Judean fortress",
           "text": "The excavator Yosef Garfinkel dates Qeiyafa to about 1000 BC, identifies it with Shaaraim of 1 Samuel 17:52 and sees it as a Judean town from the time of David.",
-          "sources": ["wikipedia-khirbet-qeiyafa"]
+          "sources": ["qeiyafa-huji-site", "wikipedia-khirbet-qeiyafa"]
         },
         {
           "label": "Not clearly Judean",
-          "text": "Nadav Naaman and others think it was Canaanite, and Israel Finkelstein suggests it may belong to an early northern Israelite kingdom.",
-          "sources": ["wikipedia-khirbet-qeiyafa"]
+          "text": "Nadav Naaman has suggested it was Philistine and later Canaanite, and Israel Finkelstein links it to an early northern Israelite kingdom.",
+          "sources": ["dicken-2020-qeiyafa", "wikipedia-khirbet-qeiyafa"]
         },
         {
           "label": "A real but small kingdom",
-          "text": "William Dever and Amihai Mazar argue the reigns of Saul and David are reasonably well attested, while Finkelstein sees the united kingdom as largely a later idea.",
-          "sources": ["wikipedia-saul"]
+          "text": "William Dever and Amihai Mazar argue that Saul, David and Solomon were real kings of a real kingdom, though smaller than the Bible's picture, while Finkelstein doubts the Bible's great united kingdom.",
+          "sources": [
+            "dever-2021-jjar-solomon",
+            "shanks-bar-2017-saul-david-solomon",
+            "finkelstein-silberman-bibleinterp-2001"
+          ]
         }
       ]
     }

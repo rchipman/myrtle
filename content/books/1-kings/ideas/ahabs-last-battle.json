@@ -12,8 +12,8 @@
   "heads": ["One true prophet", "A random arrow"],
   "verses": ["1Kgs 20:1-43", "1Kgs 22:1-28", "1Kgs 22:29-53"],
   "deeper": [
-    "An Assyrian record names Ahab. The Kurkh Monolith of Shalmaneser III describes the battle of Qarqar in Syria, about 853 BC, where twelve kings stood against Assyria. Among them is A-ha-ab-bu Sir-ila-a-a, Ahab the Israelite, with 2,000 chariots and 10,000 soldiers. The Bible does not mention the battle. Some scholars, such as Nadav Na'aman, suspect a scribal error and suggest 200 chariots. Others think the number includes allies, or that stables at Megiddo show Israel really was a major military power.",
-    "The Tel Dan Stele, an Aramaic inscription from about 840 BC, has a king of Aram, most likely Hazael, boast of killing a son of Ahab and a king of the House of David. Most scholars accept the reading House of David, the oldest outside mention of David's line. A few, such as Niels Peter Lemche, have proposed other readings.",
+    "An Assyrian record names Ahab. The Kurkh Monolith of Shalmaneser III describes the battle of Qarqar in Syria, about 853 BC, where twelve kings stood against Assyria. Among them is A-ha-ab-bu Sir-ila-a-a, Ahab the Israelite, with 2,000 chariots and 10,000 soldiers. The Bible does not mention the battle. Many scholars think the number is inflated, and Nadav Na'aman suggests a scribal error for 200 chariots. Others think the number includes allies, or that large stables at Megiddo show Israel really was a major military power.",
+    "The Tel Dan Stele, an Aramaic inscription from about 840 BC, has a king of Aram, most likely Hazael, boast of killing a son of Ahab and a king of the House of David. The stone is broken, and the kings' names are partly restored. Most scholars accept the reading House of David, the oldest outside mention of David's line. A few, such as Niels Peter Lemche, have proposed other readings.",
     "Micaiah's vision of God's council, with a lying spirit sent to Ahab's prophets, troubles many readers. Some read it as God giving Ahab over to the lies he preferred. Others note the vision itself warns Ahab, giving him a last chance."
   ],
   "quotes": [
@@ -63,34 +63,38 @@
     {
       "text": "The size of Ahab's force on the Kurkh Monolith is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-battle-of-qarqar"],
+      "sources": ["steinmeyer-bhd-2022-kurkh", "wikipedia-battle-of-qarqar"],
       "positions": [
         {
-          "label": "A scribal error",
-          "text": "Nadav Na'aman suggests the 2,000 chariots is a mistake for 200.",
-          "sources": ["wikipedia-kurkh-monoliths", "wikipedia-battle-of-qarqar"]
+          "label": "Inflated or miscopied",
+          "text": "Many scholars think the figure is inflated, since it is as many chariots as Assyria itself fielded. Nadav Na'aman suggests the 2,000 chariots is a mistake for 200.",
+          "sources": [
+            "steinmeyer-bhd-2022-kurkh",
+            "eames-2020-ahab-chariots",
+            "wikipedia-kurkh-monoliths"
+          ]
         },
         {
           "label": "A real power",
-          "text": "Others take the size to show Israel was a major military power in the 9th century BC, pointing to large stables found at Megiddo, or count allied troops under Ahab.",
-          "sources": ["wikipedia-battle-of-qarqar"]
+          "text": "Others take the size to show Israel was a major military power in the 9th century BC, pointing to large stables found at Megiddo. Some count allied troops under Ahab.",
+          "sources": ["eames-2020-ahab-chariots", "wikipedia-battle-of-qarqar"]
         }
       ]
     },
     {
       "text": "Most scholars read 'House of David' on the Tel Dan Stele, but some dispute the reading.",
       "certainty": "debated",
-      "sources": ["wikipedia-tel-dan-stele"],
+      "sources": ["hagelia-2009-dan-debate", "wikipedia-tel-dan-stele"],
       "positions": [
         {
           "label": "House of David",
-          "text": "The majority, following Biran and Naveh, read bytdwd as the House of David, meaning the kingdom of Judah.",
-          "sources": ["wikipedia-tel-dan-stele"]
+          "text": "The majority, following Biran and Naveh, read bytdwd as the House of David, meaning the kingdom of Judah. The names of the two kings killed are partly restored in the broken text.",
+          "sources": ["hagelia-2009-dan-debate", "wikipedia-tel-dan-stele"]
         },
         {
           "label": "Another meaning",
-          "text": "Scholars of the Copenhagen school, such as Niels Peter Lemche, have suggested it could be a place name or another word.",
-          "sources": ["wikipedia-tel-dan-stele"]
+          "text": "Scholars of the Copenhagen school, such as Niels Peter Lemche and Thomas Thompson, have suggested that, since no word divider separates the letters, it could be a place name like Bethel.",
+          "sources": ["hagelia-2009-dan-debate", "wikipedia-tel-dan-stele"]
         }
       ]
     }

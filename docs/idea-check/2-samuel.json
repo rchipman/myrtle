@@ -113,7 +113,15 @@
             "publisher": "Israel Exploration Journal 43",
             "year": 1993
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added hagelia-2009-dan-debate (Hagelia, The Dan Debate, Sheffield Phoenix 2009, SBL PDF: fragments found 1993 and 1994, dated to the latter part of the 9th century BCE, 'a preponderance' of scholars read bytdwd as House of David; Lemche and Thompson, citing the missing word divider, read it as a place name of the type Bethel) and reused dever-2021-jjar-solomon (David named on the Tel Dan stele). Other-reading position now says 'a place name, like Bethel'; Wikipedia kept only at claim level.",
+              "by": "opus",
+              "at": "2026-12-15T19:27:00.626Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-tel-dan-stele"]
@@ -203,7 +211,15 @@
             "publisher": "Doubleday",
             "year": 1984
           },
-          "suggestedSourceExistingId": "wikipedia-samuel"
+          "suggestedSourceExistingId": "wikipedia-samuel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "body now 'some readers think'. Added cambridge-bible-2-samuel-5 (5:8 'obscure and probably corrupt'; gives a water-worn gully or a subterranean channel to the water as readings), keil-delitzsch-2-samuel-5 (tsinnor rare, meaning uncertain) and jvl-jerusalem-water-systems (Israel MFA: proposed on discovery to be the tsinnor; 'not accepted by most modern archeologists').",
+              "by": "opus",
+              "at": "2026-12-15T19:27:01.132Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -220,7 +236,15 @@
             "publisher": "Doubleday",
             "year": 1984
           },
-          "suggestedSourceExistingId": "wikipedia-samuel"
+          "suggestedSourceExistingId": "wikipedia-samuel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "deeper[0] rewritten: dropped 'natural', now 'It was once proposed as the water shaft of the story, but most archaeologists came to doubt it.' Sources jvl-jerusalem-water-systems (Israel MFA: discovered by C. Warren in 1867, identification with tsinnor not accepted by most modern archeologists), cambridge-bible-2-samuel-5 and keil-delitzsch-2-samuel-5 (word obscure, meaning uncertain).",
+              "by": "opus",
+              "at": "2026-12-15T19:27:01.639Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -237,7 +261,15 @@
             "publisher": "Tel Aviv (journal) 34",
             "year": 2007
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added finkelstein-2007-david-palace (Finkelstein, Herzog, Singer-Avitz, Ussishkin, Tel Aviv 34, 2007, TAU PDF via archive.org: abstract gives Mazar's ca. 1000 BCE palace of David view and argues the walls are not a single building and the elaborate walls are possibly Hellenistic) and emek-shaveh-2020-david-palace (lays out both views). Mazar position now 'about 1000 BC'; deeper names 'Finkelstein and three colleagues' in 2007 and 'may be much later'.",
+              "by": "opus",
+              "at": "2026-12-15T19:27:02.150Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -646,7 +678,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Reused josephus-antiquities-1 (Ant. 1.13.2: 'It was that mountain upon which King David afterwards built the temple'). Added smith-bible-dictionary-moriah (tradition first definite in Josephus, widely accepted; Smith, Stanley and Grove doubt it) and isbe-moriah (W. Ewing, ISBE 1915: Gen 22:2 indicates no special mountain, Chronicles is late, question left open). Softened 'many modern scholars treat them as separate places' to 'some scholars doubt it, since Genesis names no particular mountain'; Two places position is now 'Perhaps not'.",
+              "by": "opus",
+              "at": "2026-12-15T19:27:02.665Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

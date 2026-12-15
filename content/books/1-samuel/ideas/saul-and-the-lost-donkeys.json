@@ -12,7 +12,7 @@
   "heads": ["Anointed in secret", "The rescue of Jabesh"],
   "verses": ["1Sam 9:1-27", "1Sam 10:1-27", "1Sam 11:1-12:25"],
   "deeper": [
-    "The book tells three stories of how Saul became king: the private anointing (chapters 9 and 10), the lots at Mizpah (chapter 10) and the victory at Jabesh (chapter 11). André Lemaire thinks the third is probably the oldest tradition. Others read them as steps in one process, a private choice followed by public ones.",
+    "The book tells three stories of how Saul became king: the private anointing (chapters 9 and 10), the lots at Mizpah (chapter 10) and the victory at Jabesh (chapter 11). Many critical scholars read them as separate traditions joined later, and some think the Jabesh story belongs to the oldest layer. Others read them as steps in one process, a private choice followed by public ones.",
     "One Dead Sea Scroll of Samuel, 4QSam-a, has an extra paragraph before chapter 11 explaining that Nahash had already been gouging out the right eyes of Israelites east of the Jordan.",
     "Saul's servant pays the seer with a quarter shekel of silver (1 Sam 9:8), a reminder that prophets in this period could be consulted for a fee.",
     "The people of Jabesh never forget what Saul did for them. They will risk their lives for him at the end of the book (1 Sam 31:11-13)."
@@ -69,17 +69,27 @@
     {
       "text": "1 Samuel gives three accounts of how Saul became king, and scholars differ on how they fit together.",
       "certainty": "debated",
-      "sources": ["wikipedia-saul"],
+      "sources": [
+        "cook-britannica-1911-saul",
+        "jewish-encyclopedia-saul",
+        "pulpit-1-samuel-10",
+        "pulpit-1-samuel-11",
+        "wikipedia-saul"
+      ],
       "positions": [
         {
           "label": "Separate traditions",
-          "text": "André Lemaire finds the third account, the victory at Jabesh, probably the most reliable tradition.",
-          "sources": ["wikipedia-saul"]
+          "text": "Many critical scholars see separate traditions joined later. The Jewish Encyclopedia puts the anointing and the victory at Jabesh in the older layer and the lots at Mizpah in a later one.",
+          "sources": [
+            "jewish-encyclopedia-saul",
+            "cook-britannica-1911-saul",
+            "wikipedia-saul"
+          ]
         },
         {
           "label": "One process",
-          "text": "Others, such as the Pulpit Commentary, read the stories as a private selection followed by a public one.",
-          "sources": ["wikipedia-saul"]
+          "text": "Others, such as the Pulpit Commentary, read the stories as a private anointing followed by a public choice and then a confirmation by the whole nation at Gilgal.",
+          "sources": ["pulpit-1-samuel-10", "pulpit-1-samuel-11"]
         }
       ]
     },

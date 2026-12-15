@@ -404,7 +404,15 @@
             "publisher": "Hebrew Union College Press",
             "year": 1967
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Covenant position now cites Elazar's own essay, elazar-brit-hesed (opened on dje.jcpa.org: HaBrit V'HaHesed says hesed 'can be summarized as loving covenant obligation'), kept wikipedia-chesed; Elazar described as a scholar of Jewish political thought. Glueck's book is not online, so not cited.",
+              "by": "opus",
+              "at": "2026-12-15T19:10:29.188Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -467,7 +475,15 @@
             "publisher": "Doubleday",
             "year": 1975
           },
-          "suggestedSourceExistingId": "jvl-ruth"
+          "suggestedSourceExistingId": "jvl-ruth",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Position[0] now says 'Some scholars' to match deeper[0]. Added fsb-ruth-3 (opened on Biblia: Faithlife Study Bible says the possible sexual subtext of the scene is widely debated and turns on uncovering the feet; sees no sign anything sexual happened) and asbury-ruth-3 (opened on Bible Gateway: Asbury Bible Commentary lists 'feet' as a euphemism for sexual organs among possible readings, meaning unclear).",
+              "by": "opus",
+              "at": "2026-12-15T19:10:29.924Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -591,7 +607,15 @@
             "publisher": "Eerdmans",
             "year": 1988
           },
-          "suggestedSourceExistingId": "jvl-ruth"
+          "suggestedSourceExistingId": "jvl-ruth",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim now cites je-goel (opened: Jewish Encyclopedia 'Go'el' calls the Ruth case an extension of the principle of levirate marriage, halizah done as if he were her brother-in-law) and ej-levirate-halizah (opened on Encyclopedia.com: Encyclopaedia Judaica says the go'el's duty to marry Ruth was incidental to land redemption, hence its variation from the levirate laws), beside wikipedia-book-of-ruth.",
+              "by": "opus",
+              "at": "2026-12-15T19:10:30.458Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -737,7 +761,15 @@
             "publisher": "T&T Clark",
             "year": 1988
           },
-          "suggestedSourceExistingId": "wikipedia-gospel"
+          "suggestedSourceExistingId": "wikipedia-gospel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Debated claim now cites public-domain commentaries opened on Bible Hub: gill-matthew-1 (Tamar named because Christ came to save Gentiles as well as Jews), egt-matthew-1 (evangelist alert to the unusual as prelude to the virgin birth), cambridge-bible-matthew-1 (two foreigners, three stained with sin), pulpit-matthew-1. Position[0] drops the second-hand NIV Cultural Backgrounds Study Bible mention for Gill. Deeper text unchanged.",
+              "by": "opus",
+              "at": "2026-12-15T19:10:31.005Z"
+            }
+          }
         },
         {
           "where": "claims[2].position[2]",
@@ -754,7 +786,15 @@
             "publisher": "Eerdmans",
             "year": 2005
           },
-          "suggestedSourceExistingId": "wikipedia-gospel-of-matthew"
+          "suggestedSourceExistingId": "wikipedia-gospel-of-matthew",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Nolland (not online) dropped; position[2] now gives the Pulpit Commentary's like view, pulpit-matthew-1 (opened on Bible Hub: 'probably wiser not to put so deep a meaning' on the names; the women are named because their circumstances differed from the ordinary steps of the genealogy, else they would be unnamed).",
+              "by": "opus",
+              "at": "2026-12-15T19:10:31.572Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

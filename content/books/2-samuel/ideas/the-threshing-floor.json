@@ -13,7 +13,7 @@
   "verses": ["2Sam 24:10", "2Sam 24:14-17", "2Sam 24:24-25"],
   "deeper": [
     "Chronicles says Solomon built the temple on this very threshing floor, and calls the place Mount Moriah (2 Chr 3:1). So the book that began with David's rise ends at the spot where the temple will stand.",
-    "Jewish tradition has linked Moriah with the mountain where Abraham bound Isaac since at least the 1st century AD, though many modern scholars treat them as separate places. The site, the Temple Mount, is the holiest place in Judaism. The Dome of the Rock, completed in the late 7th century AD, stands there today, and the site is the third holiest in Islam.",
+    "Jewish tradition has linked Moriah with the mountain where Abraham bound Isaac since at least the 1st century AD, though some scholars doubt it, since Genesis names no particular mountain. The site, the Temple Mount, is the holiest place in Judaism. The Dome of the Rock, completed in the late 7th century AD, stands there today, and the site is the third holiest in Islam.",
     "Samuel says the LORD's anger stirred David to take the census. Chronicles, telling the same story, says Satan incited him (1 Chr 21:1). Samuel's price is fifty shekels of silver for the floor and oxen; Chronicles gives six hundred shekels of gold for the site."
   ],
   "quotes": [
@@ -74,17 +74,21 @@
     {
       "text": "Mount Moriah of Chronicles is the same place as the Moriah where Abraham bound Isaac.",
       "certainty": "debated",
-      "sources": ["wikipedia-temple-mount"],
+      "sources": [
+        "josephus-antiquities-1",
+        "smith-bible-dictionary-moriah",
+        "isbe-moriah"
+      ],
       "positions": [
         {
           "label": "One place",
-          "text": "Jewish tradition has identified the two since at least the 1st century AD.",
-          "sources": ["wikipedia-temple-mount"]
+          "text": "Jewish tradition has identified the two since at least the 1st century AD, when Josephus wrote that Abraham's mountain was the one where the temple was later built.",
+          "sources": ["josephus-antiquities-1", "smith-bible-dictionary-moriah"]
         },
         {
-          "label": "Two places",
-          "text": "Modern scholarship generally treats them as distinct.",
-          "sources": ["wikipedia-temple-mount"]
+          "label": "Perhaps not",
+          "text": "Some scholars doubt it: Genesis names a land, not a particular mountain, and Chronicles was written long after.",
+          "sources": ["isbe-moriah", "smith-bible-dictionary-moriah"]
         }
       ]
     },

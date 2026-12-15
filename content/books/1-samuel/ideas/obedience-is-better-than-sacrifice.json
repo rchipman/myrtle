@@ -75,27 +75,47 @@
     {
       "text": "Readers have answered the command against Amalek in very different ways.",
       "certainty": "debated",
-      "sources": ["wikipedia-amalek", "wikipedia-herem"],
+      "sources": [
+        "maimonides-kings-and-wars-6-4",
+        "hirsch-exodus-17-14",
+        "yanklowitz-mjl-genocide-torah",
+        "augustine-contra-faustum-22",
+        "calvin-joshua-6",
+        "copan-flannagan-crj-genocide",
+        "brettler-duke-2024-amalek",
+        "wikipedia-amalek",
+        "wikipedia-herem"
+      ],
       "positions": [
         {
           "label": "Jewish readings",
-          "text": "Maimonides limited the command to a king or a community, not individuals. Samson Raphael Hirsch read it as blotting out the memory of Amalek, and the Zohar as fighting the evil within each person. Most rabbis today say Amalek no longer exists as a people.",
-          "sources": ["wikipedia-amalek"]
+          "text": "Maimonides taught that even the war against Amalek had to begin with an offer of peace. Samson Raphael Hirsch read the command as blotting out the glorified memory of Amalek's violence, and many Hasidic teachers read it as a spiritual war. Since the Talmud holds that the nations were long ago mixed together, many rabbis say no people today can be named as Amalek.",
+          "sources": [
+            "maimonides-kings-and-wars-6-4",
+            "hirsch-exodus-17-14",
+            "yanklowitz-mjl-genocide-torah",
+            "brettler-duke-2024-amalek"
+          ]
         },
         {
           "label": "Christian readings",
-          "text": "According to Christian Hofreiter, almost all Christian authorities, including Augustine, Thomas Aquinas and John Calvin, read the passage literally and defended it as a just judgment.",
-          "sources": ["wikipedia-amalek"]
+          "text": "Many Christian authorities read such commands literally and defended them as just. Augustine called wars waged at God's command righteous, Thomas Aquinas held that God may justly order any death, and John Calvin said the nations of Canaan perished justly.",
+          "sources": [
+            "augustine-contra-faustum-22",
+            "aquinas-summa-1-2-94",
+            "calvin-joshua-6",
+            "wikipedia-amalek"
+          ]
         },
         {
           "label": "Exaggerated war language",
-          "text": "Paul Copan, John Walton and Kenneth Kitchen argue that total destruction was a standard way of boasting about war in the ancient Near East, not a literal report.",
-          "sources": ["wikipedia-amalek"]
+          "text": "Paul Copan and Matthew Flannagan argue that total destruction was a standard way of boasting about war in the ancient Near East, as Kenneth Kitchen and K. Lawson Younger have noted. They point out that the Amalekites are still around later in 1 Samuel.",
+          "sources": ["copan-flannagan-crj-genocide"]
         },
         {
           "label": "A troubling text",
-          "text": "Others, such as the genocide scholar Norman Naimark, describe the command as genocidal, and Gili Kugler argues that calling it exaggeration still normalizes mass violence.",
-          "sources": ["wikipedia-amalek"]
+          "text": "Others call the command genocide. Marc Zvi Brettler calls killing even the youngest children morally abhorrent, and Gili Kugler names the ban a sacred genocide.",
+          "sources": ["brettler-duke-2024-amalek", "wikipedia-amalek"]
         }
       ]
     }
