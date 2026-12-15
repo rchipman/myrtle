@@ -725,7 +725,15 @@
             "publisher": "Augsburg",
             "year": 1984
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[4].positions[0] no longer call the Targum reading 'older' or say Christians were 'following' it, since the surviving Targums are hard to date; both now say the Targums also read the verse as messianic.",
+              "by": "opus",
+              "at": "2026-12-15T18:07:13.044Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

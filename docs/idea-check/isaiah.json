@@ -471,7 +471,15 @@
             "publisher": "Macmillan Reference USA",
             "year": 2007
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[4].positions[0] soften the flat statement: Rabbinic Judaism 'largely set aside' fallen-angel stories and 'most Jewish readers' kept to the king, leaving room for midrashic works such as Pirkei de-Rabbi Eliezer.",
+              "by": "opus",
+              "at": "2026-12-15T18:08:46.671Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -775,7 +783,21 @@
             "title": "",
             "note": "no confident source; check Sefaria for the Targum Jonathan and Radak on Isaiah 42:1"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[1] and claims[7].positions[0] now say Jewish interpreters have read the servant of Isa 42 as Israel, Cyrus, the prophet or the Messiah. Opened on Sefaria: Targum Jonathan 42:1 ('Behold, my servant, the Messiah') and Ibn Ezra 42:1 ('Most of the commentators refer this expression to the pious Israelites; the Gaon to Cyrus; I to the prophet'). New sources targum-jonathan-isaiah-42-1, ibn-ezra-isaiah-42-1.",
+              "by": "opus",
+              "at": "2026-12-15T18:09:06.270Z"
+            },
+            "3": {
+              "action": "fixed",
+              "note": "deeper[1] and claims[7].positions[0] now say Jewish interpreters have read the servant of Isa 42 as Israel, Cyrus, the prophet or the Messiah. Opened on Sefaria: Targum Jonathan 42:1 ('Behold, my servant, the Messiah') and Ibn Ezra 42:1 ('Most of the commentators refer this expression to the pious Israelites; the Gaon to Cyrus; I to the prophet'). New sources targum-jonathan-isaiah-42-1, ibn-ezra-isaiah-42-1.",
+              "by": "opus",
+              "at": "2026-12-15T18:09:06.271Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1073,7 +1095,15 @@
           "suggestedSource": {
             "existing": "wikipedia-deutero-isaiah"
           },
-          "suggestedSourceExistingId": "wikipedia-deutero-isaiah"
+          "suggestedSourceExistingId": "wikipedia-deutero-isaiah",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[0] now attributes the after-the-exile setting ('Many scholars set this chapter after the exile') instead of stating it as fact.",
+              "by": "opus",
+              "at": "2026-12-15T18:09:11.923Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

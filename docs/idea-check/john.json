@@ -312,7 +312,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "The text attributes both views fairly, but claims[5] labels this scholarly disagreement 'tradition'; it should be a 'debated' claim with two positions (or split from the Photini tradition).",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[5] is now debated with two positions (betrothal type-scene; Dorothy Lee's giver-of-water reading), keeping the Photini tradition as the claim's opening line; deeper[1] already attributes both views.",
+              "by": "opus",
+              "at": "2026-12-15T18:10:12.875Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -358,7 +366,15 @@
             "title": "",
             "note": "no confident source; check a standard Johannine commentary or Bible dictionary entry on the 'I am' sayings"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "The count of seven is a reader's convention, so claims[3] (scripture, with refs) now lists the sayings without counting them, and deeper[0] says they are 'usually counted as seven'.",
+              "by": "opus",
+              "at": "2026-12-15T18:10:13.751Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -804,7 +820,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Checked: the cited article gives Jansen's 12th-century date but also Bock's 10th-century date and an earlier sermon calling the women 'apostles'; write 'by the 1100s the title was widespread' rather than 'began'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[3] now say the title was widespread by the 1100s rather than that writers began using it then (the cited article also gives Bock's 10th-century date and an earlier sermon).",
+              "by": "opus",
+              "at": "2026-12-15T18:10:01.326Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -832,7 +856,15 @@
             "publisher": "Eerdmans",
             "year": 1991
           },
-          "suggestedSourceExistingId": "wikipedia-gospel"
+          "suggestedSourceExistingId": "wikipedia-gospel",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[4] attributes the translation to D. A. Carson, so it is relabelled consensus (a sourced report of his view), not tradition; deeper[1] already gives it as 'Some modern commentators, such as D. A. Carson'.",
+              "by": "opus",
+              "at": "2026-12-15T18:10:03.070Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-mary-magdalene"]

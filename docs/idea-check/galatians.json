@@ -333,7 +333,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Stated as settled fact in body, though readers differ on how far 3:10 ('all who rely on works of the law') applies to Judaism; attribute it ('Many scholars now read...').",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[2] now attributes the reading: 'Many scholars now read Paul, a Jew, as arguing with fellow believers about Gentiles', instead of stating it as settled.",
+              "by": "opus",
+              "at": "2026-12-15T18:06:45.823Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -604,7 +612,15 @@
           "suggestedSource": {
             "existing": "johnson-israel-of-god"
           },
-          "suggestedSourceExistingId": "johnson-israel-of-god"
+          "suggestedSourceExistingId": "johnson-israel-of-god",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0]'s last sentence is now attributed to Peter Richardson (opened Johnson, TMSJ, johnson-israel-of-god: 'Peter Richardson has pointed out that no ... A.D. 160').",
+              "by": "opus",
+              "at": "2026-12-15T18:06:45.111Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
