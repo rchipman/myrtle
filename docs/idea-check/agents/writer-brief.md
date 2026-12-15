@@ -75,6 +75,11 @@ paths. Never touch another worktree or the main checkout. Commit in your worktre
 
 - Never quote the Bible from memory. Every quote comes from `npm run -s verse -- "Gen 12:1-3"`
   (BSB) and must match word for word. You will rarely need one here.
+- A source on a debated claim's position must back that position. Read which side the
+  commentator takes before you put it there (Kirkpatrick on Psalm 88 says the singers were
+  wrongly identified with the sages, so he backs "a different Heman", not "the same man").
+- When you soften or reword, every clause left must be said by a page you opened. Drop a
+  clause no cited page says ("led a raid from the Negev").
 - Content keeps `"status": "draft"`. Never change it.
 - Change only what the finding needs. Do not rewrite other paragraphs or other ideas.
 - No em dashes in reader text. Plain words.
