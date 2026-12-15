@@ -203,7 +203,13 @@
               "action": "fixed",
               "note": "Added cambridge-bible-psalms-73 (Kirkpatrick: twelve psalms entitled of Asaph, 50 and 73-83; some belong to the Exile or later; the title most likely means a collection kept by the sons of Asaph, the guild) and cambridge-bible-psalms-50 (Delitzsch held Psalm 50 to be by David's musician Asaph). New debated claim backs the body's open question with both views.",
               "by": "opus",
-              "at": "2026-12-15T19:21:22.592Z"
+              "at": "2026-12-15T19:21:22.592Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Cambridge Bible Ps 73 says twelve Asaph psalms (50 and 73-83), that some belong to the Exile so not all by David's musician, and that the title probably marks a collection kept by the guild of Asaph; Ps 50 page records Delitzsch's view; body text keeps it as an open question.",
+                "at": "2026-12-15T19:30:03.509Z"
+              }
             }
           }
         },
@@ -257,9 +263,9 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Added cambridge-bible-psalms-88 (Kirkpatrick on the title: Heman the Ezrahite is most likely the Levite musician, wrongly identified with the sage; Ezrahite most plausibly means of the family of Zerah, a Judahite; ways of making Levites Ezrahites are precarious). Cited on both positions.",
+              "note": "After the Sonnet fail: Kirkpatrick (cambridge-bible-psalms-88, opened on BibleHub) says the musicians Heman and Ethan were 'wrongly identified' with the sages, so his view now sits on 'A different Heman'; 'The same man' cites only wikipedia-heman.",
               "by": "opus",
-              "at": "2026-12-15T19:21:23.291Z"
+              "at": "2026-12-15T19:30:41.682Z"
             }
           }
         }
@@ -472,7 +478,13 @@
               "action": "fixed",
               "note": "Added talmud-sotah-35a (Sefaria: Uzzah was punished for not taking proper care of the Ark; God tells him the Ark carried its bearers across the Jordan, so it can surely carry itself). Position text now follows the Talmud's wording rather than 'did not trust God'.",
               "by": "opus",
-              "at": "2026-12-15T19:21:23.813Z"
+              "at": "2026-12-15T19:21:23.813Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Sefaria Sotah 35a (API text) says Uzzah was punished for not taking proper care of the Ark and God told him the Ark carried its bearers across the Jordan so it can surely carry itself; position text follows it.",
+                "at": "2026-12-15T19:30:04.839Z"
+              }
             }
           }
         },
@@ -835,7 +847,13 @@
               "action": "fixed",
               "note": "Added je-satan (Jacobs and Blau: satan means adversary, also an enemy in war, 1 Sam 29:4; the Chronicler makes Satan the one who provokes David where the older source has God; in Job Satan needs God's permission), cambridge-bible-1-chronicles-21 (Barnes: some hostile spiritual being) and ellicott-1-chronicles-21 (renders 'an adversary arose'). Softened the first two positions to what these say.",
               "by": "opus",
-              "at": "2026-12-15T19:21:24.329Z"
+              "at": "2026-12-15T19:21:24.329Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Jewish Encyclopedia Satan (adversary incl. 1 Sam 29:4, Chronicler's Satan provokes David where 2 Sam 24:1 has God, Job's Satan needs permission), Cambridge Bible ('some hostile spiritual being'; anger of the Lord gave Satan opportunity) and Ellicott ('an adversary', no article) all support the three positions.",
+                "at": "2026-12-15T19:30:05.479Z"
+              }
             }
           }
         },
@@ -1040,7 +1058,13 @@
               "action": "fixed",
               "note": "Mathys's Oxford Bible Commentary is not openable, so his name and the 'worth more than Sarah's burial place' reading are dropped. Added ellicott-1-chronicles-21 (full price may echo Genesis 23; 600 gold far too high beside Abraham's 400 silver; tradition varied) and cambridge-bible-1-chronicles-21 (Barnes: full price cites Gen 23:9; the floor seems to have included the Temple Mount). Second position now 'a story retold with Abraham in mind'.",
               "by": "opus",
-              "at": "2026-12-15T19:21:24.848Z"
+              "at": "2026-12-15T19:21:24.848Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Ellicott says 'full price' is absent in Samuel and echoes Genesis 23:9, 600 gold seems far too high against Abraham's 400 silver, and mentions the two-different-purchases suggestion; Cambridge says the floor seems to include the Temple Mount; text matches and Mathys is no longer named.",
+                "at": "2026-12-15T19:30:06.118Z"
+              }
             }
           }
         }

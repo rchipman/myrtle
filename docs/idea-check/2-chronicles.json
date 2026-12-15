@@ -447,9 +447,9 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Zerah views now follow Ellicott (Osorkon II) and the Cambridge Bible (Arabian chief; million = too many to count); both opened.",
+              "note": "After the Sonnet fail: dropped 'led a raid from the Negev' (no cited page says it); now 'a commander serving under Osorkon I', which the Wikipedia Zerah page states (opened, citing Pierce 2022). Osorkon I or II stays: Wikipedia names both as the traditional view, Ellicott names Osorkon II.",
               "by": "opus",
-              "at": "2026-12-15T19:24:41.604Z"
+              "at": "2026-12-15T19:30:42.308Z"
             }
           }
         }
@@ -580,7 +580,13 @@
               "action": "fixed",
               "note": "Meyer on Matthew 23 opened and added to both positions; Origen view widened to Origen, Basil and others as Meyer records.",
               "by": "opus",
-              "at": "2026-12-15T19:24:42.244Z"
+              "at": "2026-12-15T19:24:42.244Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Meyer on Matthew 23:35 (BibleHub) says the reference is to Zechariah son of Jehoiada in 2 Chr 24:20, with 'Barachias' likely a confusion with the prophet Zechariah, and that Origen, Basil, Gregory of Nyssa and others took it as the Baptist's father; text matches.",
+                "at": "2026-12-15T19:30:07.408Z"
+              }
             }
           }
         }
@@ -678,7 +684,13 @@
               "action": "fixed",
               "note": "Made debated: Scheffler 2013 (HTS, opened) reports most Luke commentaries and Coggins see the link, while NT scholars like Klein and Wolter doubt it.",
               "by": "opus",
-              "at": "2026-12-15T19:24:42.807Z"
+              "at": "2026-12-15T19:24:42.807Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Scheffler 2013 (HTS, PDF opened) says nearly all major Luke commentaries refer to 2 Chr 28:15, Coggins concludes the parable 'is surely based' on it, Klein asks if Luke knew Chronicles so closely and Wolter sees no connection; the debated claim and cautious deeper text match.",
+                "at": "2026-12-15T19:30:08.039Z"
+              }
             }
           }
         },
@@ -889,7 +901,13 @@
               "action": "fixed",
               "note": "Rooted-in-history position cites Ellicott and Cambridge on 2 Chr 33 (vassal lists, no capture record); lesson position cites Enter the Bible (55-year reign) and now says prayer and repentance.",
               "by": "opus",
-              "at": "2026-12-15T19:24:43.355Z"
+              "at": "2026-12-15T19:24:43.355Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Ellicott and Cambridge both note vassal lists naming Manasseh with no record of his capture, and Ellicott explains the summons of suspected vassals; Enter the Bible (Luther Seminary, no named author) says the reversal is usually explained as accounting for the 55-year reign and highlights prayer and repentance, matching the reworded position, so the unnamed author is acceptable.",
+                "at": "2026-12-15T19:30:08.938Z"
+              }
             }
           }
         }
