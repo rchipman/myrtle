@@ -12,7 +12,7 @@
   "heads": ["The cost", "Gold and horses"],
   "verses": ["1Kgs 4:20-34", "1Kgs 5:13-18; 9:15-23", "1Kgs 9:26-28; 10:14-29"],
   "deeper": [
-    "Archaeologists have found large gates with six chambers at Hazor, Megiddo and Gezer. Yigael Yadin dated them to Solomon in the 1950s, linking them to 1 Kings 9:15. Israel Finkelstein's low chronology dates them about a century later, to the time of Omri and Ahab. Amihai Mazar and William Dever defend a 10th-century date for at least some of the work, though Dever thinks the Bible's picture of Solomon's wealth is exaggerated. The debate is still open.",
+    "Archaeologists have found large gates with six chambers at Hazor, Megiddo and Gezer. Yigael Yadin dated them to Solomon in the 1950s, linking them to 1 Kings 9:15. Israel Finkelstein's low chronology dates them about a century later, to the time of Omri and Ahab. Amihai Mazar and William Dever defend a 10th-century date for at least some of the work, though Dever thinks the Bible's larger-than-life picture of Solomon is exaggerated. The debate is still open.",
     "Deuteronomy 17:16-17 says Israel's king must not gather many horses, return people to Egypt, take many wives or pile up silver and gold. Many readers see 1 Kings 10 and 11 as a quiet checklist of each one.",
     "The number 666 talents of gold has caught readers' eyes because of Revelation 13:18. Most commentators treat the link as a coincidence of numbers, not a hidden message.",
     "The forced labor will matter later. When Solomon dies, the northern tribes ask his son to lighten their heavy yoke, and Adoniram, the man over the labor, is stoned to death."
@@ -68,26 +68,31 @@
     {
       "text": "Archaeologists disagree on whether the six-chambered gates were built under Solomon.",
       "certainty": "debated",
-      "sources": ["wikipedia-united-monarchy", "wikipedia-tel-megiddo"],
+      "sources": [
+        "dever-2021-jjar-solomon",
+        "mazar-2021-jjar-beth-shean",
+        "finkelstein-silberman-bibleinterp-2001",
+        "wikipedia-tel-megiddo"
+      ],
       "positions": [
         {
           "label": "Low chronology",
-          "text": "Israel Finkelstein dates the gates and palaces to the Omride kings of the 9th century BC, and sees Solomon's Jerusalem as a small hill-country center.",
+          "text": "Israel Finkelstein's low chronology moves these layers into the 9th century BC, so that the gates at Megiddo and Hazor may have nothing to do with Solomon and belong to the Omride kings. He sees Solomon's Jerusalem as a small hill-country center.",
           "sources": [
-            "wikipedia-israel-finkelstein",
-            "wikipedia-low-chronology",
-            "wikipedia-tel-megiddo"
+            "finkelstein-silberman-bibleinterp-2001",
+            "mazar-2021-jjar-beth-shean",
+            "wikipedia-low-chronology"
           ]
         },
         {
           "label": "Modified conventional chronology",
-          "text": "Amihai Mazar dates the relevant layers from the early 10th to the mid 9th century BC, leaving room for building under Solomon, and called the low chronology premature.",
-          "sources": ["wikipedia-amihai-mazar", "wikipedia-united-monarchy"]
+          "text": "Amihai Mazar dates the relevant layers from deep in the 10th century into the 9th century BC, leaving room for building under Solomon.",
+          "sources": ["mazar-2021-jjar-beth-shean", "wikipedia-amihai-mazar"]
         },
         {
           "label": "A real but smaller kingdom",
-          "text": "William Dever holds that Solomon ruled and built, and accepts the gates as 10th-century, but thinks the Bible's descriptions of his wealth and reach are strongly exaggerated.",
-          "sources": ["wikipedia-william-g-dever", "wikipedia-united-monarchy"]
+          "text": "William Dever holds that Solomon ruled and built, and dates the Gezer gate to the 10th century, but thinks the Bible's larger-than-life portrait of him is exaggerated.",
+          "sources": ["dever-2021-jjar-solomon"]
         }
       ]
     }

@@ -69,17 +69,22 @@
     {
       "text": "Some critical scholars note that the wordplay around Samuel's name fits the name Saul better.",
       "certainty": "debated",
-      "sources": ["wikipedia-hannah"],
+      "sources": [
+        "cook-britannica-1911-samuel",
+        "keil-delitzsch-1-samuel-1",
+        "cambridge-bible-1-samuel-1",
+        "wikipedia-hannah"
+      ],
       "positions": [
         {
           "label": "Once about Saul",
-          "text": "Because the verb ask (shaal) sounds like the name Saul, some critics suggest the birth story first belonged to Saul.",
-          "sources": ["wikipedia-hannah"]
+          "text": "Because the verb ask (shaal) sounds like the name Saul, some critics suggest the birth story first belonged to Saul. Stanley Cook wrote that the explanation of the name is really only fitting for Saul.",
+          "sources": ["cook-britannica-1911-samuel", "wikipedia-hannah"]
         },
         {
-          "label": "About Shiloh",
-          "text": "Nadav Na'aman argues that the wordplay points instead to Shiloh, where Samuel was born to serve.",
-          "sources": ["wikipedia-hannah"]
+          "label": "A play on words",
+          "text": "Others read Hannah's words as a play on the name, not a definition of it. Keil and Delitzsch, and the Cambridge Bible, take Samuel to mean something like heard of God.",
+          "sources": ["keil-delitzsch-1-samuel-1", "cambridge-bible-1-samuel-1"]
         }
       ]
     }

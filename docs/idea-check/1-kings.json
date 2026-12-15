@@ -181,7 +181,15 @@
             "publisher": "Sheffield Academic Press",
             "year": 1994
           },
-          "suggestedSourceExistingId": "wikipedia-samuel"
+          "suggestedSourceExistingId": "wikipedia-samuel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added cambridge-bible-1-kings-1 (Lumby, Cambridge Bible on 1 Kings 1:13: 'We have no record of the oath to which Bath-sheba alludes'). Deeper and the second position now say the oath is recorded nowhere earlier; the first position quotes the commentary's view that David had told Bathsheba of God's promise. 1 Chronicles 22 now 'the son God chose' (bsb). Klein's book is not online, so her view stays attributed via wikipedia-adonijah.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:24.332Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -391,7 +399,15 @@
             "publisher": "Sefaria",
             "year": 2017
           },
-          "suggestedSourceExistingId": "wikipedia-babylon"
+          "suggestedSourceExistingId": "wikipedia-babylon",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added talmud-berakhot-8a (Sefaria, William Davidson ed.: 'as long as Shimi ben Gera was alive, Solomon did not marry Pharaoh's daughter'; Steinsaltz gloss calls Shimei Solomon's teacher). Dropped 'as reported by Wikipedia'; claim now cites the Talmud page first.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:27.172Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -454,7 +470,15 @@
             "publisher": "Israel Exploration Journal 2",
             "year": 1952
           },
-          "suggestedSourceExistingId": "wikipedia-mount-carmel"
+          "suggestedSourceExistingId": "wikipedia-mount-carmel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added bonnet-2005-melqart (Corinne Bonnet, Encyclopedia of Religion: 'various scholars hold' Ahab and Jezebel's Baal was Melqart; Carmel story alludes to a god who sleeps and travels; Baal Shamin, Lord of Heaven, 'another good possibility') and ej-carmel (Encyclopaedia Judaica, Avi-Yonah et al.: Hadad, the Baal of Carmel, from a Roman inscription). 'Many scholars' is now 'various scholars'; the second position separates Baal Shamin from Hadad instead of equating them.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:28.366Z"
+            }
+          }
         },
         {
           "where": "deeper[3]",
@@ -577,7 +601,15 @@
             "publisher": "Free Press",
             "year": 2001
           },
-          "suggestedSourceExistingId": "wikipedia-the-bible-unearthed"
+          "suggestedSourceExistingId": "wikipedia-the-bible-unearthed",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added mazar-2021-jjar-beth-shean (Amihai Mazar, JJAR 1, 2021: some scholars maintain the kingdom's historicity (Dever), others negate it or make it small (Finkelstein), others seek middle ground; his own view: a memory of a political reality, perhaps a short-lived tribal alliance under David). Reused dever-2021-jjar-solomon (a 10th-century state likely ruled by Solomon, larger-than-life portrait exaggerated) and finkelstein-silberman-bibleinterp-2001 (distinct histories of Israel and Judah; no vast kingdom of David and Solomon). 'Many historians' is now 'Historians are divided', with each view named.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:29.068Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -698,7 +730,15 @@
             "publisher": "Journal of Biblical Literature 86",
             "year": 1967
           },
-          "suggestedSourceExistingId": "wikipedia-jeroboam"
+          "suggestedSourceExistingId": "wikipedia-jeroboam",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added cambridge-bible-exodus-32 (S. R. Driver, Cambridge Bible 1911, on Exodus 32: the narrator used the plural 'for the purpose of introducing a covert polemic against the calf-worship of the N. kingdom'). Aberbach and Smolar, whose article is not online, are replaced by Driver as the named example.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:30.301Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -823,7 +863,15 @@
             "publisher": "Doubleday",
             "year": 1990
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Positions now cite opened sources: finkelstein-silberman-bibleinterp-2001 (the 'Solomonic' gates of Megiddo and Hazor may have nothing to do with Solomon; Omride dynasty), mazar-2021-jjar-beth-shean (modified chronology, Iron IIA from deep in the 10th century; low chronology moves it to the 9th), dever-2021-jjar-solomon (Gezer gate test case, Solomon's state real, larger-than-life portrait exaggerated). Mazar's 'premature' quote dropped; Dever's view reworded to what his article says.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:31.150Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -996,7 +1044,15 @@
             "publisher": "Aris and Phillips",
             "year": 1973
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added steinmeyer-bhd-2022-shishak (Nathan Steinmeyer, Bible History Daily 2022: Jerusalem not among the cities Shishak claims; citing Lavin, Rehoboam saved the city by paying tribute). Kitchen's book is not online, so the tribute view is 'some scholars'. Finkelstein's 'theological construct' could not be found in an open source and is dropped; his position now rests on finkelstein-silberman-bibleinterp-2001 and mazar-2021-jjar-beth-shean (small 10th-century Jerusalem, no vast kingdom).",
+              "by": "opus",
+              "at": "2026-12-15T19:33:31.930Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1106,7 +1162,15 @@
             "publisher": "Sefaria",
             "year": 2017
           },
-          "suggestedSourceExistingId": "talmud-sanhedrin-89a"
+          "suggestedSourceExistingId": "talmud-sanhedrin-89a",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added talmud-shabbat-149b (Sefaria: 'This is the spirit of Naboth the Jezreelite') and reused talmud-sanhedrin-89a ('It was the spirit of Naboth the Jezreelite, who was eager to take revenge upon Ahab'). Dropped 'as Wikipedia reports it'; the claim now cites both Talmud pages.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:32.569Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -1123,7 +1187,15 @@
             "publisher": "Southern Illinois University Press",
             "year": 1999
           },
-          "suggestedSourceExistingId": "wikipedia-jezebel"
+          "suggestedSourceExistingId": "wikipedia-jezebel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added gaines-2000-how-bad-was-jezebel (Janet Howe Gaines, Bible Review 2000, Bible History Daily: the Naboth story 'stretches the reader's credulity'; the compiler may use Jezebel as a scapegoat; the writer's antagonism stems mainly from her religion; in Phoenicia 'a monarch's whim is often tantamount to law'; 'astonishing power'). Deeper and position now match her words.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:33.230Z"
+            }
+          }
         },
         {
           "where": "deeper[3]",
@@ -1189,7 +1261,15 @@
             "publisher": "Tel Aviv 3",
             "year": 1976
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added steinmeyer-bhd-2022-kurkh (Bible History Daily 2022: Ahab's 2,000 chariots 'astonishingly large', as many as Assyria; 'many scholars' think the numbers heavily inflated, citing Na'aman 1976) and eames-2020-ahab-chariots (Armstrong Institute: Na'aman's extra zero, so 200; Megiddo stables argue for a strong Israel). The allies point stays as 'some' on wikipedia-battle-of-qarqar.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:33.990Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1206,7 +1286,15 @@
             "publisher": "Israel Exploration Journal 45",
             "year": 1995
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Reused hagelia-2009-dan-debate (Hagelia, The Dan Debate, 2009: names restored in brackets, '[Ahaz]iah son of [Jehoram ki]ng'; Hazael's reign; 'as long as the text is fragmented, absolute certainty can never be attained'; most read House of David, Lemche and Thompson a place name like Bethel). Deeper and the first position now say the kings' names are partly restored; claim and both positions cite Hagelia.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:34.845Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -1247,7 +1335,15 @@
             "publisher": "JSOT Press",
             "year": 1981
           },
-          "suggestedSourceExistingId": "wikipedia-deuteronomist"
+          "suggestedSourceExistingId": "wikipedia-deuteronomist",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added cook-britannica-1911-kings (Stanley A. Cook, Britannica 1911, 'Kings, First and Second Books of', Wikisource: 1 Kings 8:14-61 is Deuteronomic expansion, 'vv. 44-51 presuppose the exile', Kings 'did not reach its present form until a very late date'). The position no longer rests only on Noth (whose book is not online): it now cites Cook for the exilic reading and names Noth as the later, fuller argument.",
+              "by": "opus",
+              "at": "2026-12-15T19:33:36.037Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

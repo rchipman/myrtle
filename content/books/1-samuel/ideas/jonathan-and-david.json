@@ -13,7 +13,7 @@
   "verses": ["1Sam 18:1-5", "1Sam 18:6-19:24", "1Sam 20:1-42"],
   "deeper": [
     "The Mishnah calls the love of David and Jonathan the model of love that does not depend on getting something in return. It contrasts it with Amnon's love for Tamar, which ended as soon as he got what he wanted (Avot 5:16).",
-    "Christian tradition has usually read the friendship as deep comradeship between two young soldiers. Since the late Middle Ages, some writers and scholars have seen a romantic or sexual side to it. The text itself does not say.",
+    "Most interpreters have read the friendship as a deep bond with no sexual side, full of political and religious meaning: Jonathan accepts God's choice of David as king. Some writers and scholars have seen a romantic or sexual side to it, and Anthony Heacock finds hints of this as early as Peter Abelard's twelfth-century lament for Jonathan. The text itself does not say.",
     "Jonathan's covenant reaches past his death. As king, David brings Jonathan's son Mephibosheth to eat at his table (2 Sam 9)."
   ],
   "quotes": [
@@ -63,22 +63,32 @@
     {
       "text": "Readers have understood the bond between David and Jonathan in different ways.",
       "certainty": "debated",
-      "sources": ["wikipedia-david-and-jonathan"],
+      "sources": [
+        "avot-5-16",
+        "heacock-2011-jonathan-loved-david",
+        "wikipedia-david-and-jonathan"
+      ],
       "positions": [
         {
           "label": "Selfless love",
           "text": "The Mishnah (Avot 5:16) holds it up as love that does not depend on a selfish end.",
-          "sources": ["wikipedia-david-and-jonathan"]
+          "sources": ["avot-5-16"]
         },
         {
           "label": "Comradeship",
-          "text": "Traditional Christian readers see the intimate friendship of two young soldiers with no sexual side.",
-          "sources": ["wikipedia-david-and-jonathan"]
+          "text": "Most interpreters read a deep bond with no sexual side, in which Jonathan accepts God's choice of David as king.",
+          "sources": [
+            "heacock-2011-jonathan-loved-david",
+            "wikipedia-david-and-jonathan"
+          ]
         },
         {
           "label": "More than friends",
-          "text": "Some scholars and writers, from the late Middle Ages on, see romantic or homoerotic elements in the story.",
-          "sources": ["wikipedia-david-and-jonathan"]
+          "text": "Some scholars and writers see romantic or homoerotic elements in the story, a strand Anthony Heacock traces back to Peter Abelard in the twelfth century.",
+          "sources": [
+            "heacock-2011-jonathan-loved-david",
+            "wikipedia-david-and-jonathan"
+          ]
         }
       ]
     }

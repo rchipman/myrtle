@@ -12,7 +12,7 @@
   "heads": ["Kings come and go", "Omri and Ahab"],
   "verses": ["1Kgs 14:1-31", "1Kgs 15:1-16:20", "1Kgs 16:21-34"],
   "deeper": [
-    "Egyptian records tell of the same pharaoh. Shoshenq I, founder of Egypt's 22nd dynasty, carved a list of towns he took in Canaan on the Bubastite Portal at Karnak, and a fragment of his victory stele was found at Megiddo. Most scholars identify him with the Bible's Shishak, about 925 BC. Jerusalem is not on the surviving list. Kenneth Kitchen and others think Rehoboam paid tribute and so the city was spared. Israel Finkelstein doubts the looting story and calls it a theological construct.",
+    "Egyptian records tell of the same pharaoh. Shoshenq I, founder of Egypt's 22nd dynasty, carved a list of towns he took in Canaan on the Bubastite Portal at Karnak, and a fragment of his victory stele was found at Megiddo. Most scholars identify him with the Bible's Shishak, about 925 BC. Jerusalem is not on the surviving list. Some scholars think Rehoboam paid tribute and so the city was spared. Others, like Israel Finkelstein, doubt that Jerusalem was then the rich capital the Bible describes.",
     "Omri gets six verses in the Bible, but other nations remembered him. Assyrian kings called Israel the House of Omri for more than a century. The Mesha Stele, a Moabite inscription from about 840 BC, says Omri humbled Moab for many days, matching 2 Kings 3, which tells of Moab's revolt.",
     "Archaeologists found the remains of Omri's Samaria, including carved ivory pieces of the kind 1 Kings 22:39 means by Ahab's ivory palace. Some modern historians think Omri's kingdom was the first true state in the land, larger and richer than Judah at the time.",
     "The writer judges each king by faithfulness, not by power. That is why a strong king like Omri gets so little space."
@@ -64,17 +64,21 @@
     {
       "text": "Scholars disagree on how Shishak's campaign relates to the Bible's account of Jerusalem.",
       "certainty": "debated",
-      "sources": ["wikipedia-shishak"],
+      "sources": ["steinmeyer-bhd-2022-shishak", "wikipedia-shishak"],
       "positions": [
         {
           "label": "Tribute spared the city",
-          "text": "Kenneth Kitchen and others think Rehoboam paid Shishak off, which is why Jerusalem is missing from the Karnak list while the Bible says the treasures were taken.",
-          "sources": ["wikipedia-shishak", "wikipedia-shoshenq-i"]
+          "text": "Some scholars think Rehoboam paid Shishak off, which would explain why Jerusalem is missing from the Karnak list while the Bible says the treasures were taken.",
+          "sources": ["steinmeyer-bhd-2022-shishak", "wikipedia-shishak"]
         },
         {
-          "label": "A later theological story",
-          "text": "Israel Finkelstein argues Jerusalem was a small place in the 10th century BC and that the looting story is a theological construct rather than a historical report.",
-          "sources": ["wikipedia-shishak"]
+          "label": "A smaller Jerusalem",
+          "text": "Israel Finkelstein and others see 10th-century Jerusalem as a small place, with no vast kingdom of David and Solomon. On that view, the great temple treasures the Bible says Shishak took are hard to place.",
+          "sources": [
+            "finkelstein-silberman-bibleinterp-2001",
+            "mazar-2021-jjar-beth-shean",
+            "wikipedia-shishak"
+          ]
         }
       ]
     },

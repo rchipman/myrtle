@@ -6,14 +6,14 @@
   "title": "David takes Jerusalem",
   "body": [
     "David now marches on Jerusalem. It is a hill fortress held by the Jebusites, one of the peoples of Canaan, and Israel had never driven them out. The Jebusites are sure of their walls. You will never get in here, they call down. Even the blind and the lame could keep you out.",
-    "David takes it anyway. He tells his men to go by the water shaft, and many readers think they got in through a tunnel that led to the city's spring. David moves into the fortress and names it the City of David. This is the first place the Bible uses the name **Zion**.",
+    "David takes it anyway. He tells his men to go by the water shaft, and some readers think they got in through a tunnel that led to the city's spring. David moves into the fortress and names it the City of David. This is the first place the Bible uses the name **Zion**.",
     "Hiram, king of Tyre on the coast, sends cedar logs, carpenters and stonemasons to build David a palace. David becomes greater and greater, and the writer gives the reason: the LORD God of Hosts was with him. David sees that God has made him king for the sake of his people Israel."
   ],
   "heads": ["The fortress of Zion", "For the sake of his people"],
   "verses": ["2Sam 5:6", "2Sam 5:7-9", "2Sam 5:10-12"],
   "deeper": [
-    "In 1867 the British engineer Charles Warren found a steep natural shaft beside the Gihon Spring, Jerusalem's main water source in ancient times. Some have guessed that this is the water shaft of the story. The Hebrew word has several possible meanings, so the link is not certain.",
-    "In 2005 the archaeologist Eilat Mazar uncovered the remains of a large stone building in the oldest part of Jerusalem and proposed that it might be David's palace. Israel Finkelstein and others have argued that the walls are not one building and that parts are much later. The discussion continues.",
+    "In 1867 the British engineer Charles Warren found a steep shaft beside the Gihon Spring, Jerusalem's main water source in ancient times. It was once proposed as the water shaft of the story, but most archaeologists came to doubt it. The Hebrew word is rare and its meaning uncertain, so the link is not certain.",
+    "In 2005 the archaeologist Eilat Mazar uncovered the remains of a large stone building in the oldest part of Jerusalem and proposed that it might be David's palace. In 2007 Israel Finkelstein and three colleagues argued that the walls are not one building and that parts may be much later. The discussion continues.",
     "Chronicles adds that Joab went up first against the Jebusites and so became David's chief commander (1 Chr 11:6)."
   ],
   "quotes": [
@@ -63,22 +63,37 @@
     {
       "text": "Warren's Shaft, found beside the Gihon Spring in 1867, has been suggested as the water shaft of 2 Samuel 5:8, but the meaning of the Hebrew word is uncertain.",
       "certainty": "speculative",
-      "sources": ["wikipedia-warrens-shaft"]
+      "sources": [
+        "jvl-jerusalem-water-systems",
+        "cambridge-bible-2-samuel-5",
+        "keil-delitzsch-2-samuel-5",
+        "wikipedia-warrens-shaft"
+      ]
     },
     {
       "text": "A large stone building excavated in the City of David in 2005 may or may not be David's palace.",
       "certainty": "debated",
-      "sources": ["wikipedia-large-stone-structure"],
+      "sources": [
+        "finkelstein-2007-david-palace",
+        "emek-shaveh-2020-david-palace",
+        "wikipedia-large-stone-structure"
+      ],
       "positions": [
         {
           "label": "A palace of David's time",
-          "text": "Eilat Mazar, who excavated it, proposed that it was one large public building from about the 10th century BC, possibly David's palace.",
-          "sources": ["wikipedia-large-stone-structure"]
+          "text": "Eilat Mazar, who excavated it, proposed that it was one large public building from about 1000 BC, possibly David's palace.",
+          "sources": [
+            "emek-shaveh-2020-david-palace",
+            "finkelstein-2007-david-palace"
+          ]
         },
         {
           "label": "Later, and not one building",
-          "text": "Israel Finkelstein and several colleagues argued that the walls do not belong to a single building and that parts of it are much later.",
-          "sources": ["wikipedia-large-stone-structure"]
+          "text": "Israel Finkelstein and three colleagues argued that the walls do not belong to a single building and that parts of it may be much later, from the Hellenistic period.",
+          "sources": [
+            "finkelstein-2007-david-palace",
+            "emek-shaveh-2020-david-palace"
+          ]
         }
       ]
     }

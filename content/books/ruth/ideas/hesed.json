@@ -46,7 +46,11 @@
     {
       "text": "Writers describe hesed in different ways: as kindness given freely beyond duty, or as loyal love within a covenant bond.",
       "certainty": "debated",
-      "sources": ["hartman-zion-hesed", "wikipedia-chesed"],
+      "sources": [
+        "hartman-zion-hesed",
+        "wikipedia-chesed",
+        "elazar-brit-hesed"
+      ],
       "positions": [
         {
           "label": "Freely given",
@@ -55,8 +59,8 @@
         },
         {
           "label": "Covenant loyalty",
-          "text": "Others stress its link to covenant. The political theorist Daniel Elazar said it means something like “loving covenant obligation”.",
-          "sources": ["wikipedia-chesed"]
+          "text": "Others stress its link to covenant. Daniel Elazar, a scholar of Jewish political thought, summed it up as “loving covenant obligation”.",
+          "sources": ["elazar-brit-hesed", "wikipedia-chesed"]
         }
       ]
     },

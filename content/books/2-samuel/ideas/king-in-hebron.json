@@ -13,7 +13,7 @@
   "verses": ["2Sam 2:1-4", "2Sam 3:1", "2Sam 5:1-5"],
   "deeper": [
     "Shepherd became a lasting picture of a good king. Ezekiel later promises one shepherd, “My servant David”, to feed God's people (Ezek 34:23). In John's Gospel Jesus says, “I am the good shepherd” (John 10:11).",
-    "In 1993 and 1994, archaeologists digging at Tel Dan in northern Israel found pieces of a stone inscription in Aramaic, usually dated to the 9th century BC. One line is read by most scholars as “House of David”. It is widely accepted as the earliest mention of David outside the Bible. A few scholars have read the letters differently."
+    "In 1993 and 1994, archaeologists digging at Tel Dan in northern Israel found pieces of a stone inscription in Aramaic, usually dated to the 9th century BC. One line is read by most scholars as “House of David”. It is widely accepted as the earliest mention of David outside the Bible. A few scholars have read the letters differently, as a place name."
   ],
   "quotes": [
     {
@@ -68,17 +68,21 @@
     {
       "text": "An Aramaic inscription found at Tel Dan, usually dated to the 9th century BC, has a line that names the “House of David”.",
       "certainty": "debated",
-      "sources": ["wikipedia-tel-dan-stele"],
+      "sources": [
+        "hagelia-2009-dan-debate",
+        "dever-2021-jjar-solomon",
+        "wikipedia-tel-dan-stele"
+      ],
       "positions": [
         {
           "label": "House of David",
           "text": "Most scholars read the letters as “House of David”, the earliest widely accepted mention of David outside the Bible.",
-          "sources": ["wikipedia-tel-dan-stele"]
+          "sources": ["hagelia-2009-dan-debate", "dever-2021-jjar-solomon"]
         },
         {
           "label": "Another reading",
-          "text": "Because no word divider separates the letters, some scholars have read them as a place name or as another word.",
-          "sources": ["wikipedia-tel-dan-stele"]
+          "text": "Because no word divider separates the letters, a few scholars have read them as a place name, like Bethel, or as another word.",
+          "sources": ["hagelia-2009-dan-debate"]
         }
       ]
     }
