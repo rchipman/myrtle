@@ -218,7 +218,15 @@
             "publisher": "Eerdmans",
             "year": 1997
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 4 now says 'more than ninety times' (not 93) and cites the Cambridge Bible on Ezekiel 2 (opened: 'The phrase is used over ninety times', stressing the prophet as one of mankind against God's majesty). Body already said more than 90.",
+              "by": "opus",
+              "at": "2026-12-15T20:43:41.364Z"
+            }
+          }
         },
         {
           "where": "body[0]",
@@ -806,7 +814,15 @@
             "publisher": "T&T Clark",
             "year": 2007
           },
-          "suggestedSourceExistingId": "je-ezekiel"
+          "suggestedSourceExistingId": "je-ezekiel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Joyce and Clements dropped (not opened). Human-king position now cites the Cambridge Bible on Ezek 28 (opened: the ruler of Tyre; prophet has the Paradise story of Gen 2-3 in mind; no fall of a cherub hinted in the OT) and Wikipedia Ithobaal III (opened: reigning 591/0-573/2 BC, subject of Ezekiel's cherub). Spelling Ittobaal -> Ithobaal. Other position now cites Tertullian, Against Marcion 2.10 (the devil, in the person of the prince of Tyre) and Origen, De Principiis 1.5.4 (an angel governing the Tyrians, an adverse power); label now 'A fallen angel behind the king'. deeper[2] reworded to match; 'Many modern scholars' and 'Many Christian readers' removed.",
+              "by": "opus",
+              "at": "2026-12-15T20:43:41.928Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -1027,7 +1043,15 @@
             "publisher": "Clarendon Press",
             "year": 1906
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 5 now cites Strong's/BDB 7307 on BibleHub (opened: breath, wind, spirit; BDB lists Ezek 37:5-14 under breath, 37:9 under wind, 37:1 under spirit), and says BDB lists verses of Ezekiel 37 under all three.",
+              "by": "opus",
+              "at": "2026-12-15T20:43:42.494Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-ezekiel-37"]
@@ -1152,7 +1176,15 @@
             "publisher": "Eerdmans",
             "year": 1998
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Gyges view now cites the Cambridge Bible on Ezek 38 (opened: Schrader links Gog to Gyges/Gu-gu) and the Jewish Encyclopedia 'Magog' by Hirsch (opened: identified with Gyges but 'evidently a free invention, from Magog'); 'many doubt' rests on Wikipedia Gog and Magog (opened: many scholars do not tie Gog to any historical person; Magog may be code for Babylon, citing Lust). Symbol position now names Daniel Block as quoted on Wikipedia ('perfect symbols of the archetypal enemy') and adds Keil-Delitzsch on Ezek 38 (opened: quoting Kueper, general prophecies against the church's enemies applied to Gog). deeper[0] reworded to match; 'defeated by God alone' and 'many readers' dropped.",
+              "by": "opus",
+              "at": "2026-12-15T20:43:43.052Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1256,7 +1288,15 @@
             "publisher": "Israel Exploration Society",
             "year": 1983
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 5 and deeper[0] now cite Spoelstra 2022, HTS Teologiese Studies 78(4) (opened: the scrolls draw from both Ezekiel 40-48 and Numbers; temple square like Ezek 48; gates named for the 12 sons of Israel, three per side) and Wikipedia Temple Scroll (opened: four equal sides find an earlier model in Ezekiel 40-47). Text now adds 'as well as Numbers' and names the square plan and tribal gates.",
+              "by": "opus",
+              "at": "2026-12-15T20:43:43.608Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1284,7 +1324,15 @@
             "publisher": "Eerdmans",
             "year": 1998
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Jewish position now also cites Maimonides, Mishneh Torah Kings and Wars 11:1 (read via Sefaria API: the Messiah will build the Temple; sacrifices resume); 'rabbis differ' rests on Wikipedia Third Temple (opened). Dispensationalist position cites Wikipedia Third Temple (dispensationalists; 'the Millennial temple') and Wikipedia Ezekiel's Temple (opened: 'a literal temple to be rebuilt during the millennial reign of Christ'). Symbolic position: 'Most Catholic, Orthodox and mainline Protestant readers' replaced with 'Many Christian commentators, from Ephrem, Theodoret and Jerome to Keil and Delitzsch', citing Ellicott on Ezek 40 (opened: names Ephrem Syrus, Theodoret, Jerome; literal readers 'the few'), Keil-Delitzsch on Ezek 40 (opened: 'a picture of the new form assumed by the whole of the kingdom of God') and Wikipedia Ezekiel's Temple; label now 'A picture of the church'.",
+              "by": "opus",
+              "at": "2026-12-15T20:43:44.141Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",

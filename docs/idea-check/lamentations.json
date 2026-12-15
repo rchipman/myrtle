@@ -433,7 +433,15 @@
             "publisher": "Sefaria",
             "year": 0
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Primary source added and wording matched to it. body[2] and claim 3 now say the Talmud ties the pe-before-ayin order to the spies, who said with their mouths what their eyes had not seen. New talmud-sanhedrin-104b (Sefaria, checked via API: 'Since peh means mouth and ayin means eye, it is for the spies who said with their mouths what they did not see with their eyes'), with je-lamentations kept.",
+              "by": "opus",
+              "at": "2026-12-15T20:37:51.026Z"
+            }
+          }
         },
         {
           "where": "body[3]",
@@ -706,7 +714,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": "je-lamentations"
+          "suggestedSourceExistingId": "je-lamentations",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Rashi on 4:20 (Sefaria API, Metsudah tr.) does give both answers: Josiah, 'Alternatively ... Tzidkiyahu king of Yehudah who was blinded and carried off to Bavel in chains', so Rashi stays. The unsourced 'many readers think of him' now reads 'Several later commentators, among them Albert Barnes and the Cambridge Bible, take it as Zedekiah'. New barnes-lamentations-4 (BibleHub: identifies the anointed as Zedekiah, 'hunted like a wild animal, and driven into the pitfall') and cambridge-bible-lamentations-4 (BibleHub: 'its application to Zedekiah individually') added to the Zedekiah position.",
+              "by": "opus",
+              "at": "2026-12-15T20:37:51.745Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -783,7 +799,15 @@
             "title": "",
             "note": "no confident source; check a Jewish liturgical reference (Encyclopaedia Judaica 'Lamentations' or a halakhic work on reading the last verse)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Liturgical source added. New keil-delitzsch-ecclesiastes-12 (BibleHub): 'The synagogal lesson repeats the 13th verse after the 14th, to gain thereby a conclusion of a pleasing sound', and gives the Masoretic siman for the four books that do this: Isaiah, the Twelve Prophets, Koheleth and Lamentations. body[2] and claim 5 now say 'the Twelve Prophets, which close with Malachi' instead of Malachi alone, and 'a better note' for the reason.",
+              "by": "opus",
+              "at": "2026-12-15T20:37:52.277Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

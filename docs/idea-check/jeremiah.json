@@ -115,7 +115,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Almond claim dropped (no opened page says it). deeper[2] and claim 7 now say Anathoth's name lives on in Anata a few miles north of Jerusalem, with some placing the ancient town at Ras el-Harrubeh. New eob-anathoth (Encyclopedia of the Bible: 'The name lives on in the modern Anata, a town three m. N of Jerusalem'; 'Some, however, identify Ras el-Harrubeh, near the village of Anata, as the site') and catholic-encyclopedia-anathoth (Arbez 1907: 'identified with Anata, about two and a half miles north-east of Jerusalem').",
+              "by": "opus",
+              "at": "2026-12-15T20:35:30.061Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -132,7 +140,15 @@
             "publisher": "Sefaria",
             "year": null
           },
-          "suggestedSourceExistingId": "wikipedia-rashi"
+          "suggestedSourceExistingId": "wikipedia-rashi",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 10 now cites new rashi-jeremiah-39-3 (Sefaria): Rashi says that here 'the above prophecy, And they will come and place, each one his throne at the entrance of the gates of Jerusalem (1:15) was fulfilled.' Rashi has no comment on 1:15 itself.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:31.003Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -230,7 +246,15 @@
             "publisher": "Cambridge University Press",
             "year": 1913
           },
-          "suggestedSourceExistingId": "wikipedia-jeremiah"
+          "suggestedSourceExistingId": "wikipedia-jeremiah",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 9 and both positions now cite new cambridge-bible-jeremiah-7 (Streane 1913, BibleHub), which dates the sermon to the beginning of Jehoiakim's reign following ch. 26, and reports Wellhausen and Marti dating it to the crisis after Josiah's death at Megiddo (608 BC). Second position reworded to 'as Streane reports'.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:31.549Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -368,7 +392,15 @@
             "publisher": "JSOT Press (JSOT Supplement Series 45)",
             "year": 1987
           },
-          "suggestedSourceExistingId": "wikipedia-jeremiah"
+          "suggestedSourceExistingId": "wikipedia-jeremiah",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Ewald and Diamond dropped (no opened page names them). body[0] now says readers often call these passages his confessions, within 11:18-12:6, 15:10-21, 17:14-18, 18:18-23, 20:7-18; deeper[2] says scholars count them differently and Fretheim counts eight and calls them laments. New fretheim-jeremiah-11-18-20 (Working Preacher: 'conventionally called confessions', lists eight, 'neither confessions of sin nor confessions of faith') and asbury-jeremiah-structure (Asbury Bible Commentary lists the confessions in chs 11-20: 11:18-12:4, 15:10-21, 17:14-18, 18:18-23, 20:7-13, 14-18).",
+              "by": "opus",
+              "at": "2026-12-15T20:35:32.096Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -405,7 +437,15 @@
             "title": "",
             "note": "no confident source; check Encyclopaedia Judaica 'Lamentations, Book of' for any tradition crediting Baruch"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "'With help from Baruch' dropped from deeper[1] and position 1 (no opened page says it). Position now cites talmud-bava-batra-14b-15a (Bava Batra 15a: 'Jeremiah wrote his own book, and the book of Kings, and Lamentations', checked via Sefaria API) and je-lamentations (rabbis hold Jeremiah wrote it, B. B. 15a).",
+              "by": "opus",
+              "at": "2026-12-15T20:35:32.651Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -422,7 +462,15 @@
             "publisher": "Westminster John Knox",
             "year": 2002
           },
-          "suggestedSourceExistingId": "je-lamentations"
+          "suggestedSourceExistingId": "je-lamentations",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Other view reworded to 'a collection of laments by several poets, written over the years after Jerusalem fell' and now cites je-lamentations, which says it is 'highly improbable that Lamentations was composed by any one man' and dates chs ii and iv about a decade after the destruction, i and v toward the end of the Exile, iii later.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:33.194Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -484,7 +532,15 @@
             "title": "",
             "note": "no confident source; cite the NKJV study notes directly or a standard commentary on Jer 25:11"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "NKJV notes dropped. body[1] and position 1 now give Keil and Delitzsch's count, from Jehoiakim's fourth year (606 BC) to the first year of Cyrus's sole rule over Babylon (536 BC), 'not a so-called round number'. New keil-delitzsch-jeremiah-25 (BibleHub). Lifetime position unchanged.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:33.743Z"
+            }
+          }
         },
         {
           "where": "body[1]",
@@ -512,7 +568,15 @@
             "publisher": "Fortress Press",
             "year": 1993
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Grabbe, Segal, Bergsma and Waters dropped (not openable). body[2] now 'Some scholars think'; deeper[0] and claim 7 positions rewritten. New cambridge-bible-daniel-9 (S. R. Driver 1900: 'not 70 years, but 70 weeks of years (i.e. 490 years)', 'to postpone the fulfilment of the promises given by Jeremiah') backs the reworking side; new keil-delitzsch-daniel-9 (the seventy years 'almost expired', the angel 'distinguishes the seventy weeks as distinctly as possible from Jeremiah's seventy years') backs the separate-prophecy side.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:34.306Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -744,7 +808,15 @@
             "publisher": "Sefaria",
             "year": null
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 7 now also cites new ramban-genesis-35-16 (Sefaria, tr. Chavel): Ramban says Rachel's grave 'is not in Ramah nor near it' and that 'A voice is heard in Ramah' 'is a metaphor, in the manner of rhetorical expression'. deeper[1] and claim text now say this.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:34.868Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -761,7 +833,15 @@
             "publisher": "Eerdmans",
             "year": 1982
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Gundry dropped (not openable). deeper[2] and claim 8 now give Craig Keener's reading, new keener-ivp-matthew-2-16-18 (IVP NT Commentary, Bible Gateway): 'the context in Jeremiah 31 also implies future hope', 'Rachel weeps for her children, but God comforts her, promising the restoration of his people.'",
+              "by": "opus",
+              "at": "2026-12-15T20:35:35.422Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -931,7 +1011,15 @@
             "publisher": "Harvard University Press",
             "year": 2007
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "van der Toorn and 'most scholars' dropped. body[3] and claim 11 rewritten: two bullae of Berekhyahu son of Neriyahu surfaced on the Jerusalem market in the 1970s, fingerprints on their edges; Goren and Arie (2014) called them modern; van der Veen, Deutsch and Barkay reply the case does not hold, question open. New vanderveen-berekhyahu-bullae-2016 (Antiguo Oriente 14, UCA repository PDF: 1970s market, fingerprints around edges, quotes Goren and Arie 'modern creations, reflecting ... anachronisms, and technological errors', says their arguments 'do not stand up to scrutiny', 'this does not prove the authenticity', 'the last word has not been spoken') and shanks-fingerprint-jeremiahs-scribe (BAS Library, BAR 1996, title and byline).",
+              "by": "opus",
+              "at": "2026-12-15T20:35:35.967Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -1016,7 +1104,15 @@
             "title": "",
             "note": "no confident source; check a critical commentary on Jer 38:7 (e.g. Hermeneia, Holladay) for the saris/Septuagint point"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Tov dropped (his opened article does not mention Ebed-melech). deeper[0] and claim 8 now say the Hebrew calls him a saris, which can mean eunuch or court official, and the Greek says only that he was in the king's household. New strongs-hebrew-5631 (BibleHub: 'Eunuch, officer, court official'; BDB lists Jer 38:7) and brenton-jeremiah-38 (Brenton LXX, BibleHub, v.7: 'now he was in the king's household', no eunuch).",
+              "by": "opus",
+              "at": "2026-12-15T20:35:36.519Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -1123,7 +1219,15 @@
             "publisher": "Sefaria",
             "year": null
           },
-          "suggestedSourceExistingId": "wikipedia-babylon"
+          "suggestedSourceExistingId": "wikipedia-babylon",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 10 now also cites new talmud-taanit-29a (Sefaria, checked via API): 'on the ninth, adjacent to nightfall, they set fire to it, and it continuously burned the entire day' of the tenth.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:50.126Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1286,7 +1390,15 @@
             "title": "",
             "note": "no confident source; check Jerome's own text (Commentary on Isaiah) or a reference work entry on Baruch"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim 13 now cites new je-baruch (Jewish Encyclopedia 1902: 'carried with Jeremiah to Egypt, where, according to a tradition preserved by Jerome (on Isa. xxx. 6, 7), he soon died') and catholic-encyclopedia-baruch (Gigot 1907: Hebrew tradition from Jerome on Isaiah 30:6-7 that Baruch and Jeremiah died before Nebuchadnezzar invaded Egypt).",
+              "by": "opus",
+              "at": "2026-12-15T20:35:37.626Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -1362,7 +1474,15 @@
             "title": "",
             "note": "no confident source; check the index of Old Testament quotations and allusions in the UBS Greek New Testament or Nestle-Aland 28"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "'About forty NT quotations, most in Revelation 18' dropped (no opened page gives the count). deeper[0] and claim 8 now say Revelation 17-18 echoes Jeremiah 50-51, e.g. Rev 18:4 and Jer 50:8, 51:6, 9, 45, citing terblanche-jeremiah-50-51 (opened: 'the allusions in Rev 17-18 to Jer 50-51'; footnote 2 gives Rev 18:4 to Jer 50:8; 51:6, 9, 45).",
+              "by": "opus",
+              "at": "2026-12-15T20:35:38.182Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
