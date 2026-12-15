@@ -7,7 +7,7 @@
  */
 import Link from "@/components/myrtle/link";
 import { usePathname } from "next/navigation";
-import { useId, useState, type ReactNode } from "react";
+import { type ReactNode } from "react";
 import {
   BookOpen,
   ChevronRight,
@@ -29,7 +29,6 @@ import { readerMode } from "@/lib/progress/rules";
 import { setMode } from "@/lib/progress/store";
 import { READER_MODES } from "@/lib/progress/model";
 import { JOURNEY } from "@/lib/story";
-import { NAME_MAX, setName, useReaderName } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
 import { Segmented } from "@/components/myrtle/segmented";
 
@@ -112,7 +111,6 @@ export function JourneyMenuPanel({
         <Setting label="Mode">
           <ModeToggle />
         </Setting>
-        <NameSetting />
         <Drill
           label="Reading settings"
           icon={
@@ -274,39 +272,6 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
 }
 
 /** BSB or KJV for every Bible text that has both (src/lib/translation.ts). */
-/**
- * What Myrtle calls the reader (optional, kept on this device; prefs.ts).
- * Saved when the field loses focus or on Enter; empty clears it.
- */
-function NameSetting() {
-  const saved = useReaderName();
-  const [draft, setDraft] = useState<string | null>(null);
-  const id = useId();
-  const save = () => {
-    if (draft !== null) setName(draft);
-    setDraft(null);
-  };
-  return (
-    <div className="flex min-h-11 items-center justify-between gap-3 px-2">
-      <label htmlFor={id}>Your name</label>
-      <input
-        id={id}
-        type="text"
-        value={draft ?? saved ?? ""}
-        placeholder="Optional"
-        maxLength={NAME_MAX}
-        autoComplete="given-name"
-        onChange={(e) => setDraft(e.target.value)}
-        onBlur={save}
-        onKeyDown={(e) => {
-          if (e.key === "Enter") e.currentTarget.blur();
-        }}
-        className="h-8 w-36 rounded-pill border border-rule bg-surface-raised px-3 text-base text-ink placeholder:text-ink-muted focus-visible:outline-2 focus-visible:outline-focus sm:text-xs"
-      />
-    </div>
-  );
-}
-
 /** Explorer (questions optional) or Scholar (questions pass a chapter). */
 
 function ModeToggle() {

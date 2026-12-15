@@ -14,8 +14,9 @@ import { LEVELS, levelStanding } from "@/lib/progress/levels";
 import { usePortrait } from "@/lib/progress/use-portrait";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
 import { PANEL_RAISED } from "@/lib/ui";
+import { NameSetting } from "@/components/myrtle/name-setting";
 
-/** The reader's portrait; pressed, the picker of every portrait their levels open. */
+/** The reader's portrait; pressed, their name and the picker of every portrait their levels open. */
 export function PortraitPicker({
   level,
   children,
@@ -36,7 +37,7 @@ export function PortraitPicker({
           const el = e.currentTarget;
           setAnchor((a) => (a ? null : el));
         }}
-        aria-label="Choose your portrait"
+        aria-label="Edit your name and portrait"
         aria-expanded={anchor !== null}
         aria-controls={anchor ? id : undefined}
         className="group relative flex size-24 rounded-full ring-2 ring-ink ring-offset-4 ring-offset-page focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-focus"
@@ -52,12 +53,14 @@ export function PortraitPicker({
           id={id}
           anchor={anchor}
           onClose={close}
-          label="Your portrait"
+          label="Your name and portrait"
           side="below"
-          className="flex max-h-[min(22rem,calc(100dvh-1rem))] w-[min(25rem,calc(100vw-1rem))] flex-col"
+          className="flex max-h-[min(26rem,calc(100dvh-1rem))] w-[min(25rem,calc(100vw-1rem))] flex-col"
         >
           <div className="flex shrink-0 items-baseline justify-between gap-3 border-b border-rule px-4 pt-3.5 pb-2.5">
-            <p className="font-ui text-sm font-medium">Your portrait</p>
+            <p className="font-ui text-sm font-medium">
+              Your name and portrait
+            </p>
             <button
               type="button"
               onClick={() => {
@@ -71,6 +74,8 @@ export function PortraitPicker({
           </div>
           {/* the levels reached, then the next one locked; the rest summed up */}
           <div className="min-h-0 overflow-y-auto overscroll-contain px-4 pt-3 pb-4">
+            <NameSetting />
+            <p className="mt-3 mb-2 type-kicker text-ink-muted">Portrait</p>
             <ol className="flex flex-wrap gap-x-5 gap-y-3">
               {LEVELS.slice(0, level + 1).map((lv, i) => {
                 const open = i < level;
