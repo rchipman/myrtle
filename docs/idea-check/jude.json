@@ -84,9 +84,15 @@
           "resolved": {
             "3": {
               "action": "fixed",
-              "note": "Gnostics: usccb-nabre-jude-intro (NABRE: the errors seem to reflect an early form of gnosticism, opposed to law) and benson-jude-1 (Benson: Nicolaitans, perhaps the Gnostics and Carpocratians). Misusers of grace: barnes-jude-1 (Barnes on Jude 4: grace taken as freedom from law, as Antinomians have often done). Unknown: meyer-jude-1 (Meyer: Jude never reproaches them with a definite erroneous doctrine). Wikipedia kept for Bauckham. Text unchanged.",
+              "note": "Verifier failed meyer-jude-1 on Unknown: Meyer calls the opponents Antinomians. Moved it to Misusers of grace, where it fits (opened biblehub Meyer Jude 1: they 'converted the χάρις ... into ἀσέλγεια' and 'fancied themselves exempt by χάρις from the duty of obedience'). Unknown keeps Wikipedia for Bauckham; NABRE, Benson, Barnes unchanged.",
               "by": "opus",
-              "at": "2026-12-15T23:42:30.281Z"
+              "at": "2026-12-15T23:47:34.021Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Opened all five sources: Meyer (Antinomians; grace converted into lasciviousness) and Barnes (abusing grace) now back Misusers of grace, Wikipedia carries Bauckham and the unknowable identity, and the Gnostic position is backed by Wikipedia (about 150 AD), the NABRE introduction (early gnosticism) and Benson (tentative Gnostics).",
+                "at": "2026-12-15T23:48:16.209Z"
+              }
             }
           }
         }

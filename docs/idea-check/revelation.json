@@ -136,7 +136,13 @@
               "action": "fixed",
               "note": "Opened New Advent Eusebius HE III: ch. 18 John condemned to dwell on Patmos under Domitian; ch. 20 after Nerva succeeded, the Senate voted that the unjustly banished return, and John returned from the island to Ephesus; ch. 23 again. Retitled eusebius-church-history-3 (mark.json) to name chapters 18, 20 and 23, accessed 2026-12-15. Claim corrected: the Senate, not Nerva, recalled the exiles.",
               "by": "opus",
-              "at": "2026-12-15T23:42:30.730Z"
+              "at": "2026-12-15T23:42:30.730Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "New Advent Eusebius III has Patmos under Domitian in ch 18, the Senate under Nerva letting the unjustly banished return in ch 20 (John back at Ephesus), and the return from Patmos again in ch 23; the source title in mark.json now names chapters 18, 20, 23 and 39, so the chapter label is correct and the text rightly credits the Senate.",
+                "at": "2026-12-15T23:46:59.867Z"
+              }
             }
           }
         },
@@ -420,7 +426,13 @@
               "action": "fixed",
               "note": "Wikipedia Book of Revelation does not identify the elders; dropped it. God's whole people: meyer-revelation-4 (patriarchs and apostles comprised together) and jfb-revelation-4 (Twelve Patriarchs and Twelve Apostles, not angels). Heavenly beings: egt-revelation-4 (heavenly beings, angelic figures like the thrones of Col 1:16). Added a third position, The priestly courses, for the deeper text's 1 Chronicles 24 reading: benson-revelation-4 (Bishop Newton: allusion to the princes of the 24 courses of priests) and jfb-revelation-4 (elders typified by the chiefs of the 24 courses).",
               "by": "opus",
-              "at": "2026-12-15T23:42:31.198Z"
+              "at": "2026-12-15T23:42:31.198Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Meyer and JFB give patriarchs plus apostles (not angels), EGT gives heavenly court/angelic beings, Benson (Bishop Newton) and JFB give the 24 priestly courses of 1 Chronicles 24; the new third position matches deeper[2] (nit: Meyer says patriarchs rather than 'tribes').",
+                "at": "2026-12-15T23:47:00.507Z"
+              }
             }
           }
         },

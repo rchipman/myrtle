@@ -91,7 +91,13 @@
               "action": "fixed",
               "note": "Disappointment: added usccb-nabre-2-peter-intro (NABRE intro: wide agreement the letter is pseudonymous, first or second quarter of the 2nd century; scoffers reason from the delay of the parousia, scarcely an issue in Peter's lifetime; the fathers are a previous generation now dead). Every age: added gill-2-peter-3 (Gill on 3:3: the last days are the gospel dispensation between the first and second coming) and reworded to say so. Both on the claim too.",
               "by": "opus",
-              "at": "2026-12-15T23:41:43.131Z"
+              "at": "2026-12-15T23:41:43.131Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "NABRE intro says scoffers reasoned from the delay of the parousia, scarcely an issue in Peter's lifetime, and that the fathers are a previous generation now dead; Gill on 2 Pet 3:3 gives 'the Gospel dispensation, the times between the first and second coming' as a reading of the last days; both match the positions.",
+                "at": "2026-12-15T23:46:54.358Z"
+              }
             }
           }
         }
@@ -297,7 +303,13 @@
               "action": "fixed",
               "note": "Added welch-schmidt-2-peter-farewell (Welch and Schmidt, BYU Religious Studies Center 2014: Bauckham proposed 2 Peter belongs to the testament genre; Deuteronomy 31-33 is Moses' last testament; both sides on authorship face problems) to the claim and the farewell position. Reicke 1964 stays on wikipedia-bo-reicke, which the page names.",
               "by": "opus",
-              "at": "2026-12-15T23:41:43.586Z"
+              "at": "2026-12-15T23:41:43.586Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Welch and Schmidt (BYU RSC) say Bauckham proposed in 1983 that 2 Peter belongs to the testamentary genre and discuss Moses' last testament, which fits the farewell-testament position; Reicke stays on Wikipedia.",
+                "at": "2026-12-15T23:46:55.257Z"
+              }
             }
           }
         },
@@ -475,7 +487,13 @@
               "action": "fixed",
               "note": "Deeper text already attributes the point (Many historians think...). Added harnack-origin-of-the-new-testament (Harnack, Origin of the New Testament, 1925 translation on CCEL: the antagonism to which the Church was aroused by Marcionism; the Church was in a sense forced to take this step) to claim 2, whose text now adds that Harnack argued the church's answer to Marcion pushed it to form its own New Testament. Wikipedia kept (Marcionism a catalyst for the canon).",
               "by": "opus",
-              "at": "2026-12-15T23:41:44.044Z"
+              "at": "2026-12-15T23:41:44.044Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Deeper[1] already reads 'Many historians think other churches then began to settle their own lists partly in reply', which is the qualification Qwen wanted; Harnack on CCEL does say the antagonism aroused by Marcionism was a stronger influence and that the church was 'in a sense forced to take this step', so the attributed sentence is supported (only nit: it sits inside a consensus-labelled claim).",
+                "at": "2026-12-15T23:46:56.203Z"
+              }
             }
           }
         },
