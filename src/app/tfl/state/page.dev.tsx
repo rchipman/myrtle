@@ -65,9 +65,9 @@ export default async function Page({
           Review states
         </h1>
         <p className="mt-2 max-w-prose font-ui text-sm text-ink-muted">
-          Each opens its page as that reader. Your own reading is set aside and
-          comes back with Back to my own reading. Join names with commas to
-          layer them in order.
+          Each opens its page as that reader. Your own reading is set aside
+          until you tap “Back to my own reading” in the bar at the top. Join
+          names with commas to layer them in order.
         </p>
         <p className="mt-2 font-ui text-sm">
           <Link

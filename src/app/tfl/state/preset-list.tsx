@@ -20,9 +20,9 @@ export function PresetList() {
             className="flex min-h-16 items-center gap-4 px-5 py-4 transition-colors hover:bg-surface-sunken focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus sm:px-6"
           >
             <span className="min-w-0 flex-1">
-              <span className="block type-ui-label text-ink">
+              <span className="block font-reading text-xl leading-tight text-ink">
                 {presetTitle(p)}
-                <span className="ml-2 type-ui-caption text-ink-muted">
+                <span className="ml-2 font-ui type-ui-caption text-ink-muted">
                   {p.name}
                 </span>
               </span>

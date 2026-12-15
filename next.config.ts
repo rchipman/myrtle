@@ -116,6 +116,10 @@ const config = (phase: string): NextConfig => ({
     qualities: [75],
   },
   turbopack: {
+    // A builder's worktree links node_modules to the main checkout's, which
+    // Turbopack won't follow past the worktree. TURBOPACK_ROOT=<main checkout>
+    // widens the root for that dev server; unset everywhere else.
+    ...(process.env.TURBOPACK_ROOT ? { root: process.env.TURBOPACK_ROOT } : {}),
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
