@@ -1,44 +1,13 @@
 "use client";
 
-import type { Ref } from "react";
-import {
-  DEFAULT_PREFS,
-  setAiArt,
-  setHideNudity,
-  useAiArt,
-  useHideNudity,
-} from "@/lib/prefs";
-import { SettingsSheet, Switch } from "./reading-settings";
+import { setAiArt, setHideNudity, useAiArt, useHideNudity } from "@/lib/prefs";
+import { Switch } from "./reading-settings";
 
 /**
- * The art settings drill-down from the My Journey menu (Rob, 2026-12-08):
- * whether the AI sketches show (on or off since 2026-12-09, when the
- * finished AI paintings were retired), and whether artworks with nudity are
- * swapped.
- * The same frame and controls as Reading settings.
+ * The art settings, on the Settings page (Rob, 2026-12-15): whether the AI
+ * sketches show (on or off since 2026-12-09, when the finished AI paintings
+ * were retired), and whether artworks with nudity are swapped.
  */
-export function ArtSettingsSheet({
-  ref,
-  onBack,
-}: {
-  ref: Ref<HTMLDialogElement>;
-  onBack?: () => void;
-}) {
-  return (
-    <SettingsSheet
-      ref={ref}
-      onBack={onBack}
-      title="Art settings"
-      onReset={() => {
-        setAiArt(DEFAULT_PREFS.aiArt);
-        setHideNudity(DEFAULT_PREFS.hideNudity);
-      }}
-    >
-      <ArtSettingsControls />
-    </SettingsSheet>
-  );
-}
-
 export function ArtSettingsControls() {
   const ai = useAiArt();
   const hide = useHideNudity();

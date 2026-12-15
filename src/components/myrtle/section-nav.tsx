@@ -19,29 +19,8 @@ export function SectionNav({
   sections: Array<[id: string, label: string]>;
   className?: string;
 }) {
-  const [current, setCurrent] = useState<string | null>(null);
+  const current = useCurrentSection(sections.map(([id]) => id));
   const list = useRef<HTMLOListElement>(null);
-  const ids = sections.map(([id]) => id).join(" ");
-
-  useEffect(() => {
-    // the section whose top has passed just under the bar, latest first;
-    // two side by side (the overview's stories and cast) go to the first
-    const pick = () => {
-      let at: string | null = null;
-      let best = -Infinity;
-      for (const id of ids.split(" ")) {
-        const top = document.getElementById(id)?.getBoundingClientRect().top;
-        if (top !== undefined && top <= 140 && top > best + 1) {
-          at = id;
-          best = top;
-        }
-      }
-      setCurrent(at);
-    };
-    pick();
-    addEventListener("scroll", pick, { passive: true });
-    return () => removeEventListener("scroll", pick);
-  }, [ids]);
 
   useEffect(() => {
     if (!current) return;
@@ -94,4 +73,39 @@ export function SectionNav({
       </ol>
     </nav>
   );
+}
+
+/**
+ * The section whose top has passed just under a sticky bar, latest first;
+ * two side by side (the overview's stories and cast) go to the first. Shared
+ * by this bar and the Settings page's side nav.
+ */
+export function useCurrentSection(
+  sectionIds: string[],
+  /** At the very bottom, the last section, even when it is too short to reach the bar. */
+  lastAtBottom = false,
+): string | null {
+  const [current, setCurrent] = useState<string | null>(null);
+  const ids = sectionIds.join(" ");
+  useEffect(() => {
+    const pick = () => {
+      let at: string | null = null;
+      let best = -Infinity;
+      for (const id of ids.split(" ")) {
+        const top = document.getElementById(id)?.getBoundingClientRect().top;
+        if (top !== undefined && top <= 140 && top > best + 1) {
+          at = id;
+          best = top;
+        }
+      }
+      const bottom =
+        lastAtBottom &&
+        innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+      setCurrent(bottom ? ids.split(" ").at(-1)! : at);
+    };
+    pick();
+    addEventListener("scroll", pick, { passive: true });
+    return () => removeEventListener("scroll", pick);
+  }, [ids, lastAtBottom]);
+  return current;
 }

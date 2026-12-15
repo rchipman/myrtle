@@ -43,13 +43,10 @@ const ROW =
 export function JourneyMenuPanel({
   journey: j,
   onNavigate,
-  onSettings,
 }: {
   journey: Journey;
   /** Closes the menu when a link inside is followed. */
   onNavigate: () => void;
-  /** Opens the one Settings sheet (reading, art, mode). */
-  onSettings: () => void;
 }) {
   const lv = j ? levelStanding(j.xp.total) : null;
   const portrait = usePortrait(lv?.level ?? 1);
@@ -122,42 +119,22 @@ export function JourneyMenuPanel({
         <Setting label="Bible text">
           <TranslationToggle />
         </Setting>
-        <Drill
-          label="Settings"
-          icon={<Settings2 className="size-4.5" strokeWidth={1.75} />}
-          onClick={onSettings}
-        />
+        <Link
+          href="/journey/settings"
+          onClick={onNavigate}
+          className={cn(ROW, "w-full")}
+        >
+          <span
+            aria-hidden
+            className="grid w-6 shrink-0 place-items-center text-ink"
+          >
+            <Settings2 className="size-4.5" strokeWidth={1.75} />
+          </span>
+          <span className="flex-1">Settings</span>
+          <ChevronRight aria-hidden className="size-4 text-ink-muted" />
+        </Link>
       </div>
     </div>
-  );
-}
-
-/** A row that opens a settings sheet: icon, label, chevron. */
-function Drill({
-  label,
-  icon,
-  onClick,
-}: {
-  label: string;
-  icon: ReactNode;
-  onClick: () => void;
-}) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      aria-haspopup="dialog"
-      className={cn(ROW, "w-full")}
-    >
-      <span
-        aria-hidden
-        className="grid w-6 shrink-0 place-items-center text-ink"
-      >
-        {icon}
-      </span>
-      <span className="flex-1">{label}</span>
-      <ChevronRight aria-hidden className="size-4 text-ink-muted" />
-    </button>
   );
 }
 

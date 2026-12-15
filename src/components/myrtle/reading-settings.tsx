@@ -240,7 +240,14 @@ function useThemePreference(): ThemePreference {
 }
 
 /** The panel's contents. Exported so the /tfl/design-system page can show it inline. */
-export function ReadingSettingsControls() {
+/**
+ * The reading controls. Whole in the sheet and on the design page; the
+ * Settings page shows them in two parts, how the page looks and what it
+ * shows (Rob, 2026-12-15: a page with a left nav, not one long scroll).
+ */
+type Part = "look" | "text";
+export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
+  const show = (p: Part) => !part || part === p;
   const s = useReadingSettings();
   const theme = useThemePreference();
   const bible = useTranslation();
@@ -249,150 +256,180 @@ export function ReadingSettingsControls() {
   const set = updateSettings;
   return (
     <div className="divide-y divide-rule/60">
-      <ChoiceRow<ThemePreference>
-        label="Theme"
-        value={theme}
-        valueLabel={cap(theme === "system" ? "match device" : theme)}
-        onChange={applyPreference}
-        options={[
-          { value: "parchment", label: "Parchment" },
-          { value: "ink", label: "Ink" },
-          { value: "system", label: "Auto" },
-        ]}
-      />
-      <Switch
-        label="High contrast"
-        checked={s.contrast}
-        onChange={(contrast) => set({ contrast })}
-      />
+      {show("look") && (
+        <ChoiceRow<ThemePreference>
+          label="Theme"
+          value={theme}
+          valueLabel={cap(theme === "system" ? "match device" : theme)}
+          onChange={applyPreference}
+          options={[
+            { value: "parchment", label: "Parchment" },
+            { value: "ink", label: "Ink" },
+            { value: "system", label: "Auto" },
+          ]}
+        />
+      )}
+      {show("look") && (
+        <Switch
+          label="High contrast"
+          checked={s.contrast}
+          onChange={(contrast) => set({ contrast })}
+        />
+      )}
       {/* moved here from the My Journey menu with Glossary words (Rob,
           2026-12-08) */}
-      <ChoiceRow<BibleTranslation>
-        label="Bible text"
-        hint="The Berean Standard Bible, or the King James Version of 1611."
-        value={bible}
-        onChange={applyTranslation}
-        options={[
-          { value: "BSB", label: "BSB" },
-          { value: "KJV", label: "KJV" },
-        ]}
-      />
-      <ChoiceRow
-        label="Typeface"
-        value={s.face}
-        valueLabel={cap(s.face)}
-        onChange={(face) => set({ face })}
-        options={[
-          {
-            value: "serif",
-            label: "Serif",
-            style: {
-              fontFamily: "var(--font-garamond), Georgia, serif",
-              fontSize: "1.0625rem",
+      {show("text") && (
+        <ChoiceRow<BibleTranslation>
+          label="Bible text"
+          hint="The Berean Standard Bible, or the King James Version of 1611."
+          value={bible}
+          onChange={applyTranslation}
+          options={[
+            { value: "BSB", label: "BSB" },
+            { value: "KJV", label: "KJV" },
+          ]}
+        />
+      )}
+      {show("look") && (
+        <ChoiceRow
+          label="Typeface"
+          value={s.face}
+          valueLabel={cap(s.face)}
+          onChange={(face) => set({ face })}
+          options={[
+            {
+              value: "serif",
+              label: "Serif",
+              style: {
+                fontFamily: "var(--font-garamond), Georgia, serif",
+                fontSize: "1.0625rem",
+              },
             },
-          },
-          {
-            value: "sans",
-            label: "Sans",
-            style: { fontFamily: "var(--font-geist), system-ui, sans-serif" },
-          },
-          {
-            value: "legible",
-            label: "Legible",
-            style: { fontFamily: "var(--font-legible), system-ui, sans-serif" },
-          },
-        ]}
-      />
-      <SizeControl size={s.size} onChange={(size) => set({ size })} />
-      <ChoiceRow
-        label="Line spacing"
-        value={s.leading}
-        valueLabel={cap(s.leading)}
-        onChange={(leading) => set({ leading })}
-        options={[
-          { value: "compact", label: "Compact" },
-          { value: "normal", label: "Normal" },
-          { value: "relaxed", label: "Relaxed" },
-        ]}
-      />
-      <ChoiceRow
-        label="Line length"
-        value={s.measure}
-        valueLabel={cap(s.measure)}
-        onChange={(measure) => set({ measure })}
-        options={[
-          { value: "narrow", label: "Narrow" },
-          { value: "medium", label: "Medium" },
-          { value: "wide", label: "Wide" },
-        ]}
-      />
-      <ChoiceRow
-        label="Alignment"
-        value={s.align}
-        valueLabel={s.align === "left" ? "Left" : "Justified"}
-        onChange={(align) => set({ align })}
-        options={[
-          { value: "left", label: "Left" },
-          { value: "justify", label: "Justified" },
-        ]}
-      />
-      <ChoiceRow
-        label="Dialogue"
-        hint={`How what people say is set. ${speechLegend()}`}
-        value={s.dialogue}
-        valueLabel={cap(s.dialogue)}
-        onChange={(dialogue) => set({ dialogue })}
-        options={[
-          { value: "normal", label: "Normal" },
-          { value: "bold", label: "Bold" },
-          { value: "italic", label: "Italic" },
-        ]}
-      />
-      <ChoiceRow<Marks>
-        label="Glossary words"
-        hint="How people, places and old words with a card are marked: not at all, underlined, or underlined with a small icon for what each is."
-        value={marks}
-        onChange={setMarks}
-        options={[
-          { value: "none", label: "None" },
-          { value: "underline", label: "Underline" },
-          { value: "icons", label: "+ Icons" },
-        ]}
-      />
+            {
+              value: "sans",
+              label: "Sans",
+              style: { fontFamily: "var(--font-geist), system-ui, sans-serif" },
+            },
+            {
+              value: "legible",
+              label: "Legible",
+              style: {
+                fontFamily: "var(--font-legible), system-ui, sans-serif",
+              },
+            },
+          ]}
+        />
+      )}
+      {show("look") && (
+        <SizeControl size={s.size} onChange={(size) => set({ size })} />
+      )}
+      {show("look") && (
+        <ChoiceRow
+          label="Line spacing"
+          value={s.leading}
+          valueLabel={cap(s.leading)}
+          onChange={(leading) => set({ leading })}
+          options={[
+            { value: "compact", label: "Compact" },
+            { value: "normal", label: "Normal" },
+            { value: "relaxed", label: "Relaxed" },
+          ]}
+        />
+      )}
+      {show("look") && (
+        <ChoiceRow
+          label="Line length"
+          value={s.measure}
+          valueLabel={cap(s.measure)}
+          onChange={(measure) => set({ measure })}
+          options={[
+            { value: "narrow", label: "Narrow" },
+            { value: "medium", label: "Medium" },
+            { value: "wide", label: "Wide" },
+          ]}
+        />
+      )}
+      {show("look") && (
+        <ChoiceRow
+          label="Alignment"
+          value={s.align}
+          valueLabel={s.align === "left" ? "Left" : "Justified"}
+          onChange={(align) => set({ align })}
+          options={[
+            { value: "left", label: "Left" },
+            { value: "justify", label: "Justified" },
+          ]}
+        />
+      )}
+      {show("text") && (
+        <ChoiceRow
+          label="Dialogue"
+          hint={`How what people say is set. ${speechLegend()}`}
+          value={s.dialogue}
+          valueLabel={cap(s.dialogue)}
+          onChange={(dialogue) => set({ dialogue })}
+          options={[
+            { value: "normal", label: "Normal" },
+            { value: "bold", label: "Bold" },
+            { value: "italic", label: "Italic" },
+          ]}
+        />
+      )}
+      {show("text") && (
+        <ChoiceRow<Marks>
+          label="Glossary words"
+          hint="How people, places and old words with a card are marked: not at all, underlined, or underlined with a small icon for what each is."
+          value={marks}
+          onChange={setMarks}
+          options={[
+            { value: "none", label: "None" },
+            { value: "underline", label: "Underline" },
+            { value: "icons", label: "+ Icons" },
+          ]}
+        />
+      )}
       {/* MVP goal 13 (Rob, 2026-12-09): on by default */}
-      <Switch
-        label="Notes on hard chapters"
-        hint="A line above chapters that tell of war, abuse or grief, saying what happens and why the Bible tells it. When the Bible is read aloud, autoplay waits at these chapters."
-        checked={hardNotes}
-        onChange={setHardNotes}
-      />
-      <Switch
-        label="Drop caps"
-        checked={s.dropcaps}
-        onChange={(dropcaps) => set({ dropcaps })}
-      />
-      <ChoiceRow
-        label="Layout"
-        hint="Paged shows idea cards one at a time. Small screens always page."
-        value={s.layout}
-        valueLabel={cap(s.layout)}
-        onChange={(layout) => set({ layout })}
-        options={[
-          { value: "scroll", label: "Scroll" },
-          { value: "paged", label: "Paged" },
-        ]}
-      />
-      <ChoiceRow
-        label="Units"
-        hint="For Then & Now: miles and kilograms, or cubits and shekels."
-        value={s.units}
-        valueLabel={cap(s.units)}
-        onChange={(units) => set({ units })}
-        options={[
-          { value: "modern", label: "Modern" },
-          { value: "ancient", label: "Ancient" },
-        ]}
-      />
+      {show("text") && (
+        <Switch
+          label="Notes on hard chapters"
+          hint="A line above chapters that tell of war, abuse or grief, saying what happens and why the Bible tells it. When the Bible is read aloud, autoplay waits at these chapters."
+          checked={hardNotes}
+          onChange={setHardNotes}
+        />
+      )}
+      {show("look") && (
+        <Switch
+          label="Drop caps"
+          checked={s.dropcaps}
+          onChange={(dropcaps) => set({ dropcaps })}
+        />
+      )}
+      {show("text") && (
+        <ChoiceRow
+          label="Layout"
+          hint="Paged shows idea cards one at a time. Small screens always page."
+          value={s.layout}
+          valueLabel={cap(s.layout)}
+          onChange={(layout) => set({ layout })}
+          options={[
+            { value: "scroll", label: "Scroll" },
+            { value: "paged", label: "Paged" },
+          ]}
+        />
+      )}
+      {show("text") && (
+        <ChoiceRow
+          label="Units"
+          hint="For Then & Now: miles and kilograms, or cubits and shekels."
+          value={s.units}
+          valueLabel={cap(s.units)}
+          onChange={(units) => set({ units })}
+          options={[
+            { value: "modern", label: "Modern" },
+            { value: "ancient", label: "Ancient" },
+          ]}
+        />
+      )}
     </div>
   );
 }

@@ -21,7 +21,12 @@ import { OpeningBook } from "@/components/progress/book-open";
 import { TIER_LABEL } from "@/lib/progress/chapters";
 import type { DeckArt } from "@/components/myrtle/deck";
 import { Button, ButtonLink } from "@/components/myrtle/button";
-import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
+import {
+  Preview,
+  ReadingSettingsControls,
+} from "@/components/myrtle/reading-settings";
+import { ModeSetting } from "@/components/myrtle/mode-setting";
+import { SettingsNav } from "@/components/myrtle/settings-nav";
 import { ArtSettingsControls } from "@/components/myrtle/art-settings";
 import { PassportShelf } from "@/components/path/passport-shelf";
 import type { PathInfo } from "@/lib/progress/path";
@@ -244,16 +249,26 @@ export function JourneyView({
           </section>
         </div>
       ) : section === "settings" ? (
-        /* Rob, 2026-12-12: the settings as panels, the same switches and
-           pills as the menu's sheets: reading on the left, art and the
-           progress file on the right, one column on phones */
-        <div className="mt-8 grid items-start gap-(--space-5) lg:grid-cols-2">
-          <SettingsPanel id="reading-settings" title="Reading">
-            <ReadingSettingsControls />
-          </SettingsPanel>
-          <div className="grid gap-(--space-5)">
-            <SettingsPanel id="art-settings" title="Art">
+        /* Rob, 2026-12-15: one Settings page, reached from the badge menu,
+           with a left nav to jump between short sections (one sticky line
+           on phones) instead of one long scroll */
+        <div className="mt-8 grid items-start gap-(--space-5) lg:grid-cols-[11rem_minmax(0,1fr)]">
+          <SettingsNav sections={SETTINGS_SECTIONS} />
+          <div className="grid max-w-2xl gap-(--space-5)">
+            <SettingsPanel id="appearance" title="Appearance">
+              <div className="mb-(--space-2)">
+                <Preview />
+              </div>
+              <ReadingSettingsControls part="look" />
+            </SettingsPanel>
+            <SettingsPanel id="reading" title="Reading">
+              <ReadingSettingsControls part="text" />
+            </SettingsPanel>
+            <SettingsPanel id="art" title="Art">
               <ArtSettingsControls />
+            </SettingsPanel>
+            <SettingsPanel id="questions" title="Questions">
+              <ModeSetting />
             </SettingsPanel>
             <YourData data={data!} />
           </div>
@@ -992,6 +1007,14 @@ function downloadProgress() {
 }
 
 /** One group of settings on the Settings page, as a card. */
+const SETTINGS_SECTIONS: Array<[string, string]> = [
+  ["appearance", "Appearance"],
+  ["reading", "Reading"],
+  ["art", "Art"],
+  ["questions", "Questions"],
+  ["your-data", "Your progress file"],
+];
+
 function SettingsPanel({
   id,
   title,
@@ -1002,8 +1025,12 @@ function SettingsPanel({
   children: ReactNode;
 }) {
   return (
-    <section aria-labelledby={id} className={cn(CARD, "py-(--space-4)")}>
-      <h2 id={id} className="type-ui-heading text-ink">
+    <section
+      id={id}
+      aria-labelledby={`${id}-h`}
+      className={cn(CARD, "scroll-mt-(--space-6) py-(--space-4)")}
+    >
+      <h2 id={`${id}-h`} className="type-ui-heading text-ink">
         {title}
       </h2>
       <div className="mt-(--space-2)">{children}</div>
@@ -1065,8 +1092,12 @@ function YourData({ data }: { data: JourneyData }) {
     `${n} ${n === 1 ? one : many}`;
 
   return (
-    <section aria-labelledby="your-data" className={cn(CARD, "py-(--space-4)")}>
-      <h2 id="your-data" className="type-ui-heading text-ink">
+    <section
+      id="your-data"
+      aria-labelledby="your-data-h"
+      className={cn(CARD, "scroll-mt-(--space-6) py-(--space-4)")}
+    >
+      <h2 id="your-data-h" className="type-ui-heading text-ink">
         Your progress file
       </h2>
       <div className="mt-(--space-3) font-ui">

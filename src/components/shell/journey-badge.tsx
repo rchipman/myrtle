@@ -13,8 +13,6 @@ import { usePathname } from "next/navigation";
 import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { levelStanding } from "@/lib/progress/levels";
 import { usePortrait } from "@/lib/progress/use-portrait";
-import { showReadingSheet } from "@/components/myrtle/reading-settings";
-import { AllSettingsSheet } from "@/components/myrtle/all-settings";
 import { JourneyMenuPanel } from "./journey-menu";
 import {
   useJourney,
@@ -30,8 +28,8 @@ import { PANEL_FLOATING } from "@/lib/ui";
  * My Journey on every top bar: the reader's station medallion, traveler title
  * and level, with XP to the next level as a ring (Rob, 2026-12-06). It opens
  * a menu (JourneyMenuPanel) with the way into My Journey, links back to what
- * you were doing, the theme, text size and BSB/KJV, and one Settings sheet
- * for the rest (Rob, 2026-12-15). Until progress has loaded from the browser it
+ * you were doing, the theme, text size and BSB/KJV, and a Settings link
+ * to the page that holds the rest (Rob, 2026-12-15). Until progress has loaded from the browser it
  * shows the plain "My Journey" label at the same height.
  */
 export function JourneyBadge({
@@ -51,7 +49,6 @@ export function JourneyBadge({
   const menuId = useId();
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
-  const sheetRef = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const here = path === JOURNEY.href || path.startsWith(`${JOURNEY.href}/`);
   // the levels and the chosen portrait (Rob, 2026-12-12), as on the hub
@@ -85,18 +82,6 @@ export function JourneyBadge({
     menu.style.width = `${w}px`;
     menu.style.top = `${Math.round(r.bottom + 8)}px`;
     menu.style.left = `${Math.round(Math.min(Math.max(8, r.right - w), vw - w - 8))}px`;
-  }
-
-  // A settings sheet opens in the menu's place; its "Menu" link brings the
-  // menu back (Rob, 2026-12-08)
-  function drill(sheet: HTMLDialogElement | null) {
-    menuRef.current?.hidePopover();
-    const btn = buttonRef.current;
-    if (sheet && btn) showReadingSheet(sheet, btn.getBoundingClientRect());
-  }
-  function backToMenu() {
-    place();
-    menuRef.current?.showPopover();
   }
 
   return (
@@ -179,10 +164,8 @@ export function JourneyBadge({
         <JourneyMenuPanel
           journey={j}
           onNavigate={() => menuRef.current?.hidePopover()}
-          onSettings={() => drill(sheetRef.current)}
         />
       </div>
-      <AllSettingsSheet ref={sheetRef} onBack={backToMenu} />
     </>
   );
 }
