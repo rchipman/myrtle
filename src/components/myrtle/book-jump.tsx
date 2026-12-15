@@ -2,14 +2,18 @@
 /**
  * A book overview's two ways to jump in, at the top of its cover (Rob,
  * 2026-12-08: "a chapter and key ideas navigator (dropdowns, chapters can
- * borrow the bible navigator) above the fold"). Chapters opens the Bible
- * reader's chapter squares (ChapterGrid, as in ChapterJump); Key ideas opens
+ * borrow the bible navigator) above the fold"). Chapters is the Bible
+ * reader's own sheet (ChapterSheet), book switcher and all; Key ideas opens
  * the book's ideas in story order under their parts, the ones read ticked.
  */
 import Link from "@/components/myrtle/link";
-import { useEffect, useRef } from "react";
 import { Check, ChevronDown } from "lucide-react";
-import { ChapterGrid } from "@/components/bible/chapter-grid";
+import { ChapterSheet } from "@/components/bible/chapter-jump";
+import {
+  JUMP_PILL,
+  JUMP_SHEET,
+  useEdgeAware,
+} from "@/components/myrtle/edge-aware";
 import { useProgress } from "@/lib/progress/hooks";
 import { cn } from "@/lib/cn";
 import { PANEL_FLOATING } from "@/lib/ui";
@@ -19,12 +23,7 @@ export type BookJumpPart = {
   ideas: Array<{ id: string; title: string; href: string }>;
 };
 
-const PILL =
-  "inline-flex h-8 shrink-0 items-center gap-1 rounded-full border border-rule bg-surface-raised/70 px-3 type-ui-label text-ink-muted hover:border-ink hover:text-ink focus-visible:outline-2 focus-visible:outline-focus";
-const SHEET = cn(
-  PANEL_FLOATING,
-  "fixed inset-auto m-0 max-h-[min(32rem,calc(100dvh-6rem))] overflow-y-auto p-4",
-);
+const SHEET = cn(PANEL_FLOATING, JUMP_SHEET);
 
 export function BookJump({
   book,
@@ -44,30 +43,15 @@ export function BookJump({
 }) {
   const chaptersId = `book-chapters${scope}`;
   const ideasId = `book-ideas${scope}`;
-  const chapters = useRef<HTMLDivElement>(null);
   const progress = useProgress();
   const read = (id: string) =>
     !!progress?.reads.some((r) => r.book === book && r.idea === id);
   let n = 0;
-  useEdgeAware([chaptersId, ideasId]);
+  useEdgeAware([ideasId]);
 
   return (
     <div className={cn("flex flex-wrap items-center gap-2", className)}>
-      <Sheet id={chaptersId} label="Chapters" aria={`Chapters of ${name}`}>
-        <div
-          ref={chapters}
-          id={chaptersId}
-          popover="auto"
-          className={cn(SHEET, "w-[min(22rem,calc(100vw-2rem))]")}
-        >
-          <p className="mb-3 type-headline-s text-ink">{name}</p>
-          <ChapterGrid
-            osis={osis}
-            summary
-            onPick={() => chapters.current?.hidePopover()}
-          />
-        </div>
-      </Sheet>
+      <ChapterSheet osis={osis} name={name} id={chaptersId} />
       {parts.length > 0 && (
         <Sheet id={ideasId} label="Key ideas" aria={`Key ideas in ${name}`}>
           <div
@@ -117,55 +101,6 @@ export function BookJump({
   );
 }
 
-/**
- * Sets a sheet under its pill, kept inside the screen: slid left when it
- * would run off the right edge, opened upward when there is no room below
- * (Rob, 2026-12-10: "edge aware"). Done here, not with CSS anchors, which
- * older iPhones lack and which could only flip a sheet to one side of a
- * pill in the middle of a phone's row.
- */
-function useEdgeAware(ids: string[]) {
-  const key = ids.join(" ");
-  useEffect(() => {
-    const undo = key.split(" ").map((id) => {
-      const pop = document.getElementById(id);
-      const btn = document.querySelector<HTMLElement>(
-        `[popovertarget="${id}"]`,
-      );
-      if (!pop || !btn) return () => {};
-      const fit = () => {
-        const b = btn.getBoundingClientRect();
-        const M = 8;
-        pop.style.maxHeight = "";
-        const w = pop.offsetWidth;
-        const h = pop.offsetHeight;
-        const below = innerHeight - b.bottom - 4 - M;
-        const above = b.top - 4 - M;
-        const down = h <= below || below >= above;
-        pop.style.left = `${Math.max(M, Math.min(b.left, innerWidth - w - M))}px`;
-        pop.style.maxHeight = `${Math.min(h, down ? below : above)}px`;
-        pop.style.top = down
-          ? `${b.bottom + 4}px`
-          : `${b.top - 4 - Math.min(h, above)}px`;
-      };
-      const onToggle = (e: Event) => {
-        const open = (e as ToggleEvent).newState === "open";
-        if (open) fit();
-        const act = open ? addEventListener : removeEventListener;
-        act("resize", fit);
-        act("scroll", fit, true);
-      };
-      pop.addEventListener("toggle", onToggle);
-      return () => {
-        pop.removeEventListener("toggle", onToggle);
-        removeEventListener("resize", fit);
-        removeEventListener("scroll", fit, true);
-      };
-    });
-    return () => undo.forEach((f) => f());
-  }, [key]);
-}
-
 function Sheet({
   id,
   label,
@@ -183,7 +118,7 @@ function Sheet({
         type="button"
         popoverTarget={id}
         aria-label={aria}
-        className={PILL}
+        className={JUMP_PILL}
       >
         {label}
         <ChevronDown aria-hidden className="size-3.5" />

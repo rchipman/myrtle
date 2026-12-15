@@ -4,7 +4,7 @@ import { useCallback, useId, useLayoutEffect, useRef, useState } from "react";
 import { Popover } from "@/components/progress/progress-pop";
 
 const PILL =
-  "grid h-7 min-w-7 shrink-0 place-items-center rounded-full border border-rule bg-surface-raised px-1.5 font-sans text-xs text-ink tabular-nums hover:border-gilt focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
+  "grid h-7 min-w-7 shrink-0 place-items-center rounded-full border border-rule bg-surface-raised px-1.5 font-sans text-xs text-ink tabular-nums hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus";
 
 /**
  * Chapter jumps on one line (Rob, 2026-12-13): as many pills as fit, then a
@@ -94,7 +94,7 @@ export function ChapterJumps({
               const el = e.currentTarget;
               setAnchor((a) => (a ? null : el));
             }}
-            className={`${PILL} cursor-pointer px-2.5 font-medium aria-expanded:border-gilt`}
+            className={`${PILL} cursor-pointer px-2.5 font-medium aria-expanded:border-ink`}
           >
             +{rest.length} more
           </button>

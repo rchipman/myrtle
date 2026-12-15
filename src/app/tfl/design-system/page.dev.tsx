@@ -333,8 +333,8 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
   [
     "jumps",
     "Jump menus",
-    "to consolidate",
-    "Three popovers for one job; Rob's open question: one shared dropdown button.",
+    "one recipe",
+    "One Chapters sheet for book pages and the reader, book switcher in both (Rob, 2026-12-15); ChapterJumps stays for in-page chapters.",
   ],
   [
     "story-moves",
@@ -1505,7 +1505,7 @@ export default function DesignPage() {
           <Section
             id="jumps"
             title="Jump menus"
-            note="The popover navs. BookJump: a book page's Chapters and Key ideas menus. ChapterJump: reading mode's book and chapter jump. Open Chapters, then tap the book's name at the top to turn the menu into every book, Old and New Testament, and jump to another book's chapters. ChapterJumps: a row of chapter pills that folds what won't fit into More."
+            note="The popover navs, one pill (JUMP_PILL) and one placement (useEdgeAware, edge-aware.ts). ChapterSheet: the Chapters pill and sheet, on a book page (BookJump) and in the reader (ChapterJump, after BSB/KJV). Open Chapters, then tap the book's name at the top to turn the menu into every book, Old and New Testament, and jump to another book's chapters. BookJump adds Key ideas. ChapterJumps: in-page chapter links (the Echoes page), a row of pills that folds what won't fit into More."
             height={240}
           >
             <Both>

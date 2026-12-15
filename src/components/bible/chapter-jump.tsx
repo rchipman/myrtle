@@ -5,6 +5,10 @@
  * reader gets through them (ChapterGrid), this one marked, each a link. The
  * book's name at the top opens the other books ("a way to jump to a
  * different book as well"): choosing one shows its chapters.
+ *
+ * ChapterSheet is the pill and its sheet, shared with a book page's
+ * BookJump, so both switch books the same way (design review, 2026-12-15:
+ * "makes it an affordance they will get used to quickly").
  */
 import { useTranslation } from "@/components/myrtle/translation-switch";
 import { applyTranslation } from "@/lib/translation";
@@ -15,6 +19,11 @@ import { cn } from "@/lib/cn";
 import { ChapterGrid } from "./chapter-grid";
 import { Segmented } from "@/components/myrtle/segmented";
 import { PANEL_FLOATING } from "@/lib/ui";
+import {
+  JUMP_PILL,
+  JUMP_SHEET,
+  useEdgeAware,
+} from "@/components/myrtle/edge-aware";
 
 const TESTAMENTS = [
   { id: "OT", title: "Old Testament" },
@@ -34,15 +43,7 @@ export function ChapterJump({
   /** Sets its sheet's id apart where two show on one page (/tfl/design-system's themes). */
   scope?: string;
 }) {
-  const pop = useRef<HTMLDivElement>(null);
-  // the book shown, and whether the list of books is open in its place
-  const [shown, setShown] = useState(osis);
-  const [books, setBooks] = useState(false);
   const bible = useTranslation();
-  const book = BOOK_BY_OSIS.get(shown)!;
-  // a page left stays mounted, hidden: its sheet needs its own name
-  const id = `chapters-${osis.toLowerCase()}-${chapter}${scope}`;
-  const anchor = `--${id}`;
   return (
     <>
       {/* BSB or KJV, left of Chapters in the same pill (Rob, 2026-12-08) */}
@@ -57,12 +58,47 @@ export function ChapterJump({
           { value: "KJV", label: "KJV", title: "King James Version" },
         ]}
       />
+      <ChapterSheet
+        osis={osis}
+        chapter={chapter}
+        name={name}
+        // a page left stays mounted, hidden: its sheet needs its own name
+        id={`chapters-${osis.toLowerCase()}-${chapter}${scope}`}
+        className="translate-y-0.75"
+      />
+    </>
+  );
+}
+
+/** The Chapters pill and its sheet: this book's chapters, or every book. */
+export function ChapterSheet({
+  osis,
+  chapter,
+  name,
+  id,
+  className,
+}: {
+  osis: string;
+  /** The chapter being read, marked in the grid. */
+  chapter?: number;
+  name: string;
+  /** The sheet's id, unique on the page. */
+  id: string;
+  className?: string;
+}) {
+  const pop = useRef<HTMLDivElement>(null);
+  // the book shown, and whether the list of books is open in its place
+  const [shown, setShown] = useState(osis);
+  const [books, setBooks] = useState(false);
+  const book = BOOK_BY_OSIS.get(shown)!;
+  useEdgeAware([id]);
+  return (
+    <>
       <button
         type="button"
         popoverTarget={id}
         aria-label={`Chapters of ${name}`}
-        style={{ anchorName: anchor } as React.CSSProperties}
-        className="inline-flex h-8 shrink-0 translate-y-0.75 items-center gap-1 rounded-full border border-rule px-3 type-ui-label text-ink-muted hover:border-ink hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+        className={cn(JUMP_PILL, className)}
       >
         Chapters
         <ChevronDown aria-hidden className="size-3.5" />
@@ -71,14 +107,6 @@ export function ChapterJump({
         ref={pop}
         id={id}
         popover="auto"
-        style={
-          {
-            positionAnchor: anchor,
-            inset: "auto",
-            top: "anchor(bottom)",
-            right: "anchor(right)",
-          } as React.CSSProperties
-        }
         // opened again: back to this book
         onToggle={(e) => {
           if (e.newState !== "open") return;
@@ -87,7 +115,8 @@ export function ChapterJump({
         }}
         className={cn(
           PANEL_FLOATING,
-          "m-0 mt-1 max-h-[min(32rem,calc(100dvh-6rem))] w-[min(22rem,calc(100vw-2rem))] overflow-y-auto p-4",
+          JUMP_SHEET,
+          "w-[min(22rem,calc(100vw-2rem))] p-4",
         )}
       >
         <button
