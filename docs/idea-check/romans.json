@@ -511,7 +511,15 @@
             "publisher": "Doubleday",
             "year": 1993
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[3] no longer reads as if Romans was written in AD 54: 'Nero became Roman emperor in AD 54; Romans is usually dated a few years later' (c. 56-58); body[0] matches. Replacing Wikipedia with a commentary for the date is left to pass 3.",
+              "by": "opus",
+              "at": "2026-12-15T18:13:37.681Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

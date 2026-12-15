@@ -13,7 +13,7 @@
   "heads": ["The lion has roared", "Cows of Bashan", "Yet you did not return"],
   "verses": ["Amos 3:1-2", "Amos 3:3-8", "Amos 4:1-5", "Amos 4:6-13"],
   "deeper": [
-    "Amos 4:13 is one of several short hymns in the book, with 5:8-9 and 9:5-6, that praise the LORD who forms the mountains and turns dawn to darkness. Many scholars think Amos drew on an older hymn here, one that praises God's power to judge.",
+    "Amos 4:13 is one of several short hymns in the book, with 5:8-9 and 9:5-6, that praise the LORD who forms the mountains and turns dawn to darkness. Many scholars think Amos drew on an older hymn here, one that praises God's power to judge. Others think the lines were added to the book later.",
     "Bashan, east of the Sea of Galilee, was famous for rich pasture and strong cattle. A psalm speaks of the strong bulls of Bashan (Ps 22:12).",
     "Amos 3:14 warns that the horns of the altar at Bethel will be cut off. Bethel was the royal shrine where Jeroboam I had set up one of his golden calves (1 Kgs 12:29)."
   ],
@@ -69,9 +69,21 @@
       "refs": ["Amos 4:6-11"]
     },
     {
-      "text": "Verses at 4:13, 5:8-9, 8:8 and 9:5-6 are often seen as pieces of an ancient hymn that Amos used.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-book-of-amos"]
+      "text": "Where do the hymn lines at 4:13, 5:8-9, 8:8 and 9:5-6 come from?",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-amos", "smith-twelve-prophets-amos"],
+      "positions": [
+        {
+          "label": "An older hymn Amos used",
+          "text": "Many scholars see the verses as pieces of an ancient hymn that Amos drew on, one that praises God for his judgment.",
+          "sources": ["wikipedia-book-of-amos"]
+        },
+        {
+          "label": "Added later",
+          "text": "Others have suspected the lines were added to the book after Amos.",
+          "sources": ["smith-twelve-prophets-amos"]
+        }
+      ]
     }
   ],
   "tags": {

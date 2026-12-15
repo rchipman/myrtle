@@ -511,7 +511,15 @@
             "publisher": "Sefaria",
             "year": null
           },
-          "suggestedSourceExistingId": "wikipedia-babylon"
+          "suggestedSourceExistingId": "wikipedia-babylon",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[6] no longer gives 'kept in the ark' as Jewish tradition: it now says Num 17:10 puts the staff in front of the Testimony and Heb 9:4 places it inside the ark, labelled scripture with those refs (1 Kgs 8:9 has only the tablets in the ark).",
+              "by": "opus",
+              "at": "2026-12-15T18:12:03.476Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-aarons-rod"]
@@ -722,7 +730,15 @@
             "title": "",
             "note": "no confident source; check a siddur commentary (e.g. on Ma Tovu)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[5] now give the superlative as 'often said', and say the line was 'spoken by' a non-Jew (Balaam's speech as the Torah records it), not 'written by'.",
+              "by": "opus",
+              "at": "2026-12-15T18:12:20.014Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-ma-tovu", "wikipedia-star-prophecy"]

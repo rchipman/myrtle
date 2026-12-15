@@ -52,7 +52,15 @@
             "title": "",
             "note": "no confident source; check a Bible dictionary entry on Lois or Timothy (e.g. Anchor Yale Bible Dictionary)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[3] relabelled speculative: the kinship with Paul is only a suggestion ('it has been suggested'), as deeper[0] already says ('Some have suggested').",
+              "by": "opus",
+              "at": "2026-12-15T18:01:16.604Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

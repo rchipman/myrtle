@@ -86,7 +86,15 @@
             "publisher": "Eerdmans",
             "year": 1997
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel"
+          "suggestedSourceExistingId": "wikipedia-book-of-ezekiel",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[0] drops 'young': the text gives no age, and reading the 'thirtieth year' (1:1) as his age is one view among several.",
+              "by": "opus",
+              "at": "2026-12-15T18:04:28.196Z"
+            }
+          }
         },
         {
           "where": "body[0]",
@@ -232,7 +240,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[2] no longer says Tel-abib 'means mound of the barley ear': it gives the Hebrew sense (hill of spring) and says many scholars trace it to Akkadian 'mound of the flood' (opened Wikipedia 'Tel Abib': 'the hill of Spring'; Akkadian Tel Abubi, 'The Tel of the flood').",
+              "by": "opus",
+              "at": "2026-12-15T18:04:27.465Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -518,7 +534,21 @@
             "publisher": "Scholars Press",
             "year": 1990
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[1] no longer names Ellen Davis (Wikipedia cites only her review of Matties): 'Some think Ezekiel breaks with that older belief'; the other side is now Keil and Delitzsch (opened BibleHub KD on Ezek 18: the commandment concerns children 'who also walk in the footsteps of their fathers' sins'). claims[5] is debated with both positions; new source keil-delitzsch-ezekiel-18.",
+              "by": "opus",
+              "at": "2026-12-15T18:05:20.422Z"
+            },
+            "3": {
+              "action": "fixed",
+              "note": "deeper[1] no longer names Ellen Davis (Wikipedia cites only her review of Matties): 'Some think Ezekiel breaks with that older belief'; the other side is now Keil and Delitzsch (opened BibleHub KD on Ezek 18: the commandment concerns children 'who also walk in the footsteps of their fathers' sins'). claims[5] is debated with both positions; new source keil-delitzsch-ezekiel-18.",
+              "by": "opus",
+              "at": "2026-12-15T18:05:20.425Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-ezekiel-18"]

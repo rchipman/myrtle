@@ -78,9 +78,22 @@
       "sources": ["wikipedia-matthew-2-6"]
     },
     {
-      "text": "One summary of the scholarship says that at the time it was not widely held that the Messiah must be born in Bethlehem.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-matthew-2-6"]
+      "text": "How widely did people in Jesus' day expect the Messiah to be born in Bethlehem?",
+      "certainty": "debated",
+      "refs": ["John 7:42", "Matt 2:4-6"],
+      "sources": ["wikipedia-matthew-2-6", "targum-jonathan-micah-5-1"],
+      "positions": [
+        {
+          "label": "Not widely held",
+          "text": "One summary of the scholarship says that at the time it was not widely held that the Messiah must be born in Bethlehem.",
+          "sources": ["wikipedia-matthew-2-6"]
+        },
+        {
+          "label": "Held by some",
+          "text": "The Aramaic Targum reads Micah 5:2 of the Messiah, and John 7:42 shows some people held the belief.",
+          "sources": ["targum-jonathan-micah-5-1"]
+        }
+      ]
     },
     {
       "text": "Justin Martyr cited Micah's prophecy for Jesus' birth and said Bethlehem was thirty-five stadia from Jerusalem.",

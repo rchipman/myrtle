@@ -97,9 +97,21 @@
       "sources": ["wikipedia-book-of-hosea", "wikipedia-hosea-10"]
     },
     {
-      "text": "The bull image at Bethel was by Hosea's time worshiped as an image of Baal, according to one summary of the book.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-book-of-hosea"]
+      "text": "What did the bull image at Bethel stand for by Hosea's time?",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-hosea", "wikipedia-golden-calf"],
+      "positions": [
+        {
+          "label": "Baal",
+          "text": "One summary of the book says that by Hosea's time the bull image at Bethel was worshiped as an image of Baal.",
+          "sources": ["wikipedia-book-of-hosea"]
+        },
+        {
+          "label": "The LORD",
+          "text": "Many interpreters link Jeroboam's calves with the worship of the LORD, perhaps as a pedestal for an unseen God.",
+          "sources": ["wikipedia-golden-calf"]
+        }
+      ]
     },
     {
       "text": "Hosea 8 condemns the calf of Samaria, which was broken to pieces.",

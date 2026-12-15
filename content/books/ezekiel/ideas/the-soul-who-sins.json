@@ -13,7 +13,7 @@
   "verses": ["Ezek 18:1-3", "Ezek 18:5-20", "Ezek 18:21-32"],
   "deeper": [
     "Jeremiah quotes the same sour grapes proverb (Jeremiah 31:29-30) and also says it will end. The idea was not new, since Deuteronomy 24:16 says children are not to be put to death for their parents' sins, but Ezekiel applies it to the whole nation in exile.",
-    "Scholars weigh how this fits with the commandments, which speak of sin's effects reaching the third and fourth generation (Exodus 20:5). Ellen Davis argues Ezekiel is breaking with that older pattern; others say he is speaking to a different question, whether a person can still turn to God.",
+    "Scholars weigh how this fits with the commandments, which speak of sin's effects reaching the third and fourth generation (Exodus 20:5). Some think Ezekiel breaks with that older belief. Others, like Keil and Delitzsch, say the commandment meant children who keep up their parents' sins, so the two agree.",
     "Here Ezekiel tells people to make themselves a new heart. In chapter 36 God promises to give them one. Readers have long noted the pairing: the call to change and the gift of change belong together."
   ],
   "quotes": [
@@ -79,9 +79,22 @@
       "refs": ["Jer 31:29-30"]
     },
     {
-      "text": "Ellen Davis reads Ezekiel 18 as a break with the idea of punishment passed down through generations.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-ezekiel-18"]
+      "text": "Does Ezekiel 18 break with the idea of punishment passed down through generations (Exodus 20:5)?",
+      "certainty": "debated",
+      "refs": ["Ezek 18:2-4", "Exod 20:5"],
+      "sources": ["wikipedia-ezekiel-18", "keil-delitzsch-ezekiel-18"],
+      "positions": [
+        {
+          "label": "A break with the old belief",
+          "text": "Some scholars think Ezekiel departs from the older belief that sin's consequences pass down the generations, and stresses each generation's own responsibility.",
+          "sources": ["wikipedia-ezekiel-18"]
+        },
+        {
+          "label": "No conflict",
+          "text": "Keil and Delitzsch read the commandment as speaking of children who walk in their fathers' sins; the proverb wrongly claimed children suffered for no fault of their own.",
+          "sources": ["keil-delitzsch-ezekiel-18"]
+        }
+      ]
     }
   ],
   "tags": {

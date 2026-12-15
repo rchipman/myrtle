@@ -205,7 +205,21 @@
             "publisher": "Doubleday",
             "year": 1984
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[2] is now debated with both positions (the man of 1 Cor 5; someone who opposed Paul), matching deeper[1]. The second position cites the USCCB NABRE note on 2 Cor 2:5-11 (opened: 'some believe an individual at Corinth rejected Paul's authority'), added as usccb-nabre-2-corinthians-2.",
+              "by": "opus",
+              "at": "2026-12-15T17:58:46.391Z"
+            },
+            "3": {
+              "action": "fixed",
+              "note": "claims[2] is now debated with both positions (the man of 1 Cor 5; someone who opposed Paul), matching deeper[1]. The second position cites the USCCB NABRE note on 2 Cor 2:5-11 (opened: 'some believe an individual at Corinth rejected Paul's authority'), added as usccb-nabre-2-corinthians-2.",
+              "by": "opus",
+              "at": "2026-12-15T17:58:46.392Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -363,7 +377,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Dual-covenant theology is one minority view; the Catholic Church affirms the covenant with Israel is unrevoked (CCC 121) without holding dual covenants, so the position should not equate the two.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[2].positions[1] no longer equates the unrevoked-covenant view with dual-covenant theology: it says many churches hold the covenant was never revoked (John Paul II, Francis, mainline statements per wikipedia-supersessionism, opened), and names dual-covenant theology separately as a narrower view.",
+              "by": "opus",
+              "at": "2026-12-15T17:59:09.295Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -575,7 +597,15 @@
             "publisher": "T&T Clark",
             "year": 1994
           },
-          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians"
+          "suggestedSourceExistingId": "wikipedia-second-epistle-to-the-corinthians",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[1] drops 'Plato called the body an earthly tabernacle' (Plato's word in Phaedo is 'earthy'; 'earthly tent' is Wisdom 9:15) and names the Wisdom of Solomon instead: opened Wisdom 9:15 (RSV, Bible Gateway): 'this earthy tent burdens the thoughtful mind'.",
+              "by": "opus",
+              "at": "2026-12-15T17:59:29.914Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

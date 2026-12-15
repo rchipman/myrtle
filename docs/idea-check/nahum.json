@@ -58,7 +58,15 @@
             "title": "",
             "note": "no confident source; check a Hebrew lexicon or Anchor Yale Bible Dictionary entry on 'oracle' (massa)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[0] drops 'a heavy message' as the meaning of massa and now says 'a burden, or oracle', the two common renderings.",
+              "by": "opus",
+              "at": "2026-12-15T18:12:04.614Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

@@ -65,9 +65,21 @@
       "sources": ["wikipedia-jacobs-well"]
     },
     {
-      "text": "Eastern Orthodox tradition venerates the woman as Saint Photini. Many literary critics read the scene as a betrothal type-scene; others, such as Dorothy Lee, dispute this.",
-      "certainty": "tradition",
-      "sources": ["wikipedia-samaritan-woman-at-the-well"]
+      "text": "Eastern Orthodox tradition venerates the woman as Saint Photini. Whether the scene is shaped as a betrothal at a well is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-samaritan-woman-at-the-well"],
+      "positions": [
+        {
+          "label": "A betrothal scene",
+          "text": "Many literary critics read it as a betrothal type-scene, like Jacob meeting Rachel at a well.",
+          "sources": ["wikipedia-samaritan-woman-at-the-well"]
+        },
+        {
+          "label": "The giver of water",
+          "text": "Others, such as Dorothy Lee, dispute this. Some see John showing Jesus as the giver of water, not a bridegroom.",
+          "sources": ["wikipedia-samaritan-woman-at-the-well"]
+        }
+      ]
     }
   ],
   "tags": {

@@ -360,7 +360,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "This is the mainstream reading, yet claims[5] labels it 'speculative' while body[1] states it as fact; label it consensus (or debated) and attribute it in the body.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[5] relabelled consensus ('many readers think', matching deeper[2]); body[1] already hedges it ('could signal'), and Solomon's own words in 1 Kgs 2:22 ('request the kingdom for him as well') support the reading.",
+              "by": "opus",
+              "at": "2026-12-15T17:56:50.465Z"
+            }
+          }
         },
         {
           "where": "deeper[3]",

@@ -198,7 +198,15 @@
             "title": "",
             "note": "no confident source; check a scholarly introduction to Ecclesiastes' reception in Second Temple literature"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[6].positions[0] now attributes the idea that Wisdom of Solomon and Sirach push back against Ecclesiastes ('Some scholars think') instead of stating it as fact.",
+              "by": "opus",
+              "at": "2026-12-15T18:04:05.487Z"
+            }
+          }
         },
         {
           "where": "claims[6].position[1]",

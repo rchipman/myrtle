@@ -1130,7 +1130,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "The marriage-contract distinction is the Talmud's definition (Sanhedrin 21a), so claim 6 should attribute it to rabbinic tradition rather than label it consensus about the biblical period.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[6] now attributes the marriage-contract distinction to the Talmud (Sanhedrin 21a), as wikipedia-pilegesh does (opened), and is relabelled tradition; body[0] keeps only 'a wife of lower rank'.",
+              "by": "opus",
+              "at": "2026-12-15T18:09:58.692Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

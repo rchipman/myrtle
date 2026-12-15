@@ -12,7 +12,7 @@
   "heads": ["Many will awake", "Seal the book"],
   "verses": ["Dan 12:1", "Dan 12:2-3", "Dan 12:4-13"],
   "deeper": [
-    "The verse says many will awake, not all. Many scholars take this to mean that not everyone will rise.",
+    "The verse says many will awake, not all. Many scholars take this to mean that not everyone will rise. Others read many as a great multitude, perhaps all.",
     "The numbers at the end, 1,290 days and then 1,335 days, follow one after the other. Many scholars think the later number was added after the first date had passed.",
     "Jesus echoed this chapter when he said the righteous will shine like the sun (Matt 13:43) and that all who are in their graves will come out, some to life and some to judgment (John 5:28-29)."
   ],
@@ -51,9 +51,21 @@
       "refs": ["Dan 12:4", "Dan 12:9", "Dan 12:13"]
     },
     {
-      "text": "Daniel 12:2-3 speaks of a resurrection, and its word many implies that not everyone will rise.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-daniel-12"]
+      "text": "Daniel 12:2-3 speaks of a resurrection. Does its word many mean that not everyone will rise?",
+      "certainty": "debated",
+      "sources": ["wikipedia-daniel-12", "barnes-daniel-12"],
+      "positions": [
+        {
+          "label": "Not everyone",
+          "text": "Many scholars take many, not all, to mean that not everyone will rise.",
+          "sources": ["wikipedia-daniel-12"]
+        },
+        {
+          "label": "A multitude, perhaps all",
+          "text": "Other interpreters read many as a great multitude, which may mean everyone.",
+          "sources": ["barnes-daniel-12"]
+        }
+      ]
     },
     {
       "text": "The figures of 1,290 and 1,335 days are likely later revisions made when an earlier date passed.",

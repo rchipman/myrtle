@@ -257,7 +257,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Its relative size is uncertain (Ezra 6:3 gives 60 by 60 cubits, wider than Solomon's 20, 1Kgs 6:2); the usual point is that it was less splendid, which claims[5] says as 'more modest'.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[1] now says the Second Temple was 'less splendid' than Solomon's, not 'smaller' (Ezra 6:3 gives 60 cubits wide against Solomon's 20, 1 Kgs 6:2); this matches claims[5]'s 'more modest'.",
+              "by": "opus",
+              "at": "2026-12-15T18:05:51.962Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -570,7 +578,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "This assumes the Artaxerxes I dating, which claims[6] calls debated; under the Artaxerxes II view the gap is about 120 years.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[0] now gives the sixty-year gap 'on the usual dating' (Artaxerxes I), since claims[6] marks the king's identity as debated.",
+              "by": "opus",
+              "at": "2026-12-15T18:05:52.745Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -725,7 +741,15 @@
           "suggestedSource": {
             "existing": "ezra-rec-wikipedia-book-of-ezra"
           },
-          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra"
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[1] now puts Nehemiah's journey 'some years later' only 'on the usual dating' (458 BC for Ezra); on the 398 BC view Nehemiah came first.",
+              "by": "opus",
+              "at": "2026-12-15T18:05:53.310Z"
+            }
+          }
         }
       ],
       "sourcesCited": []
@@ -813,7 +837,15 @@
           "suggestedSource": {
             "existing": "ezra-rec-wikipedia-book-of-ezra"
           },
-          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra"
+          "suggestedSourceExistingId": "ezra-rec-wikipedia-book-of-ezra",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] now places Nehemiah 13 'a generation later on the usual dating'; on the 398 BC view for Ezra, Nehemiah's reforms came first.",
+              "by": "opus",
+              "at": "2026-12-15T18:05:53.871Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

@@ -69,7 +69,15 @@
           "suggestedSource": {
             "existing": "wikipedia-book-of-amos"
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-amos"
+          "suggestedSourceExistingId": "wikipedia-book-of-amos",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] now gives the same-standard theme as one reading of the book ('One reading of the book sees this as its heart'), not as the book's central idea.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:41.395Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -170,7 +178,15 @@
             "publisher": "Fortress Press",
             "year": 1977
           },
-          "suggestedSourceExistingId": "jewish-encyclopedia-joel"
+          "suggestedSourceExistingId": "jewish-encyclopedia-joel",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "claims[4] is now debated with two positions (an older hymn Amos used; added later), and deeper[0] adds one clause for the second view. The added-later position cites G. A. Smith, Book of the Twelve Prophets (opened, CCEL: 'the only passages suspected as interpolations are... the three famous outbreaks in praise'), new source smith-twelve-prophets-amos.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:20.899Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -473,7 +489,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "The gashing of sycomore figs is well attested in antiquity. Only its link to Amos's Hebrew word boles is uncertain, so 'speculative' and 'one idea' undersell it.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[3] and claims[5] now state the gashing of sycomore figs as attested (wikipedia-ficus-sycomorus, opened: Egyptian finds bear gashing marks, per Zohary and Hopf) and relabel it consensus; only the link to Amos's word stays hedged ('may refer to this').",
+              "by": "opus",
+              "at": "2026-12-15T18:02:42.186Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -634,7 +658,15 @@
             "publisher": "International Geology Review 42",
             "year": 2000
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[2] now gives the dating as one side (many link it with Amos; others note other causes), matching debated claims[4]. Opened the BAS article: it names Hazor, Gezer, Tel Agol and Tell es-Safi and says mid-eighth century, not Lachish or 760 BC, so both deeper[2] and claims[4].positions[0] now say 'Hazor, Gezer and other sites' and 'mid-700s / mid-eighth century BC'.",
+              "by": "opus",
+              "at": "2026-12-15T18:03:01.792Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

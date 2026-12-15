@@ -12,7 +12,7 @@
   "heads": ["His own blood", "One sacrifice"],
   "verses": ["Heb 9:2-8", "Heb 9:11-14", "Heb 10:11-14"],
   "deeper": [
-    "Chapter 9 plays on a Greek word, diathēkē, which can mean a covenant or a will. A will takes effect only when the one who made it dies, the writer notes, so the new covenant came into force through Christ's death.",
+    "Chapter 9 plays on a Greek word, diathēkē, which can mean a covenant or a will. Most interpreters think verses 16-17 use the sense of a will: a will takes effect only when the one who made it dies, so the new covenant came into force through Christ's death. Some read covenant throughout, sealed by a death.",
     "Christians explain how Christ's death saves in several ways, and all of them use Hebrews. Some stress that he took the penalty for sin in our place. Others stress that his blood cleanses and heals, or that he defeated death. David Moffitt argues that in Hebrews atonement happens when the risen Jesus presents himself in heaven.",
     "The chapter pairs with Leviticus 16, the Day of Atonement, which Jews still keep as Yom Kippur. Hebrews reads that great day, with the high priest going behind the curtain, as a picture of what Christ did."
   ],
@@ -57,9 +57,22 @@
       "refs": ["Heb 10:11-14"]
     },
     {
-      "text": "The Greek word diathēkē can mean a covenant or a will, and Hebrews 9:16-17 uses its legal sense.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-hebrews-9"]
+      "text": "The Greek word diathēkē can mean a covenant or a will. Does Hebrews 9:16-17 use its sense of a will?",
+      "certainty": "debated",
+      "refs": ["Heb 9:15-17"],
+      "sources": ["wikipedia-hebrews-9", "ellicott-hebrews-9"],
+      "positions": [
+        {
+          "label": "A will",
+          "text": "Most interpreters think the writer turns to the legal sense of a will, which takes effect at the death of the one who made it.",
+          "sources": ["wikipedia-hebrews-9", "ellicott-hebrews-9"]
+        },
+        {
+          "label": "A covenant",
+          "text": "Ellicott and others read covenant throughout: a covenant was sealed by the death of a sacrifice.",
+          "sources": ["ellicott-hebrews-9"]
+        }
+      ]
     },
     {
       "text": "The mercy seat was the gold cover of the ark. The Greek Old Testament calls it hilastērion, a word Paul also uses in Romans 3:25.",

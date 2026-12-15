@@ -48,7 +48,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "The Jewish Encyclopedia does say this, crediting G. A. Smith; it is a modern scholar's reading, so claims[3] should be labelled consensus (or attributed), not tradition.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "body[2] and claims[3] now attribute the line to George Adam Smith, as the Jewish Encyclopedia does (opened: 'Habakkuk voices doubts to God, though not against God (G. A. Smith, The Twelve Prophets, ii. 130)'); claims[3] is relabelled consensus as a sourced statement of his reading, not tradition.",
+              "by": "opus",
+              "at": "2026-12-15T18:07:27.132Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -62,7 +70,15 @@
           "suggestedSource": {
             "existing": "wikipedia-book-of-habakkuk"
           },
-          "suggestedSourceExistingId": "wikipedia-book-of-habakkuk"
+          "suggestedSourceExistingId": "wikipedia-book-of-habakkuk",
+          "resolved": {
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0] drops 'only' and 'no speeches at all' (2:6-20 is a taunt against the oppressor): Habakkuk is now 'unusual among the prophets', as the Jewish Encyclopedia says ('The author departs from the usual method of the Prophets').",
+              "by": "opus",
+              "at": "2026-12-15T18:07:27.746Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
