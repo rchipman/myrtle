@@ -80,6 +80,10 @@ paths. Never touch another worktree or the main checkout. Commit in your worktre
   wrongly identified with the sages, so he backs "a different Heman", not "the same man").
 - When you soften or reword, every clause left must be said by a page you opened. Drop a
   clause no cited page says ("led a raid from the Negev").
+- A source entry's `author` and `year` come from the page you opened. If the page names no
+  author (many biblehub Cambridge Bible and Ellicott pages don't), use the series name.
+- A claim's `certainty` matches what its sources say: a reading they offer only as possible is
+  `speculative` (or `debated`, with positions), never `consensus`.
 - Content keeps `"status": "draft"`. Never change it.
 - Change only what the finding needs. Do not rewrite other paragraphs or other ideas.
 - No em dashes in reader text. Plain words.
