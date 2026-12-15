@@ -139,7 +139,15 @@
           "where": "card",
           "text": "Jesus says he is all three",
           "issue": "Jesus calls himself the bread of life (John 6:35) and compares himself to the lifted serpent (John 3:14-15), but it is Paul, not Jesus, who says the rock was Christ (1 Cor 10:4); body[2] itself attributes the rock to Paul.",
-          "suggestedFix": "Bread from heaven, water from the rock and a serpent lifted up kept Israel alive. The New Testament reads all three as pointing to Jesus."
+          "suggestedFix": "Bread from heaven, water from the rock and a serpent lifted up kept Israel alive. The New Testament reads all three as pointing to Jesus.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "card.summary: 'Jesus says he is all three' -> 'The New Testament reads all three as pointing to Jesus' (the rock is Paul's, 1 Cor 10:4).",
+              "by": "opus",
+              "at": "2026-12-15T18:02:14.194Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -743,7 +751,27 @@
             "publisher": "University of California Press",
             "year": 1970
           },
-          "suggestedSourceExistingId": "wikipedia-moses"
+          "suggestedSourceExistingId": "wikipedia-moses",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[2]: the horn link is in the Hebrew verb (qaran, from qeren); the Vulgate's cornuta simply means horned; Michelangelo now 'among' the artists who gave Moses horns. New claims[5] (consensus) cites wikipedia-horns-of-moses.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:14.718Z"
+            },
+            "2": {
+              "action": "fixed",
+              "note": "deeper[2]: the horn link is in the Hebrew verb (qaran, from qeren); the Vulgate's cornuta simply means horned; Michelangelo now 'among' the artists who gave Moses horns. New claims[5] (consensus) cites wikipedia-horns-of-moses.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:14.718Z"
+            },
+            "5": {
+              "action": "fixed",
+              "note": "deeper[2]: the horn link is in the Hebrew verb (qaran, from qeren); the Vulgate's cornuta simply means horned; Michelangelo now 'among' the artists who gave Moses horns. New claims[5] (consensus) cites wikipedia-horns-of-moses.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:14.718Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-thirteen-attributes-of-mercy"]

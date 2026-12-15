@@ -175,7 +175,15 @@
           "labelOk": true,
           "sourceFit": "good",
           "note": "EB1911 says they regarded 1:5-11 as a 'misplaced earlier prophecy'; position[1]'s 'once came before the complaint in verses 12 to 17' is muddled, since 1:5-11 already stand before 1:12-17.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1] and claims[4].positions[1]: EB1911 says Giesebrecht and Wellhausen regarded the Chaldean passage as 'a misplaced earlier prophecy', because they read 1:2-4 as about Chaldean oppression. Dropped the muddled 'once came before the complaint in 12 to 17'.",
+              "by": "opus",
+              "at": "2026-12-15T18:03:14.683Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",

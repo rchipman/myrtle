@@ -567,7 +567,15 @@
           "where": "deeper[0]",
           "text": "four kings of Israel in a row were killed",
           "issue": "They were not in a row: Menahem, between Shallum and Pekahiah, died in peace (2 Kgs 15:22). Zechariah, Shallum, Pekahiah and Pekah were killed.",
-          "suggestedFix": "...when four of the five kings after him were killed by the men who took their thrones (2 Kings 15)."
+          "suggestedFix": "...when four of the five kings after him were killed by the men who took their thrones (2 Kings 15).",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0]: 'four kings of Israel in a row were killed' -> 'four of the five kings after him were killed' (Menahem died in peace, 2 Kgs 15:22).",
+              "by": "opus",
+              "at": "2026-12-15T18:03:15.803Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -637,7 +645,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[2]: 'largest tribe' -> 'leading tribe' (Num 26 counts Ephraim smaller than several tribes). Unsourced still, so passes 2 and 5 stay open.",
+              "by": "opus",
+              "at": "2026-12-15T18:03:16.345Z"
+            }
+          }
         }
       ],
       "sourcesCited": [

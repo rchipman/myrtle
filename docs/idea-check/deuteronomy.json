@@ -35,7 +35,15 @@
           "where": "claims[0]",
           "text": "with those alive that day, not with their fathers",
           "issue": "Deut 5:3 says the covenant was made 'with all of us who are alive here today', meaning the hearers on the plains of Moab. 'Alive that day' reads as the day at Horeb, when the fathers were alive, so the claim turns the point around.",
-          "suggestedFix": "Moses said the covenant made at Horeb was made not with their fathers only but with all of us who are alive here today."
+          "suggestedFix": "Moses said the covenant made at Horeb was made not with their fathers only but with all of us who are alive here today.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "claims[0]: now quotes Deut 5:3, 'not with their fathers but with all of us who are alive here today', so the point is the hearers in Moab, not those alive at Horeb.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:12.391Z"
+            }
+          }
         },
         {
           "kind": "small",
@@ -86,7 +94,27 @@
             "publisher": "Libreria Editrice Vaticana",
             "year": 1997
           },
-          "suggestedSourceExistingId": "ccc-1854"
+          "suggestedSourceExistingId": "ccc-1854",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0]: Augustine used Deuteronomy's order (wife first); Luther used the Exodus order. New claims[6] (consensus) cites wikipedia-ten-commandments, which says Augustine follows Deut 5:21 and Luther's Large Catechism Exod 20:17.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:13.126Z"
+            },
+            "2": {
+              "action": "fixed",
+              "note": "deeper[0]: Augustine used Deuteronomy's order (wife first); Luther used the Exodus order. New claims[6] (consensus) cites wikipedia-ten-commandments, which says Augustine follows Deut 5:21 and Luther's Large Catechism Exod 20:17.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:13.127Z"
+            },
+            "5": {
+              "action": "fixed",
+              "note": "deeper[0]: Augustine used Deuteronomy's order (wife first); Luther used the Exodus order. New claims[6] (consensus) cites wikipedia-ten-commandments, which says Augustine follows Deut 5:21 and Luther's Large Catechism Exod 20:17.",
+              "by": "opus",
+              "at": "2026-12-15T18:02:13.127Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -474,7 +502,15 @@
           "where": "body[1]",
           "text": "Deuteronomy gives the reason more than once. At the waters of Meribah",
           "issue": "Deuteronomy names Meribah only once (Deut 32:51). Its repeated reason is different: the LORD was angry with Moses 'on your account' (Deut 1:37; 3:26; 4:21). As written, readers will think Deuteronomy repeatedly cites Meribah.",
-          "suggestedFix": "Deuteronomy gives the reason in two ways. Moses tells the people that God was angry with him because of them (Deut 1:37; 3:26; 4:21). Later God names the waters of Meribah, where Moses and Aaron broke faith and did not treat him as holy (Deut 32:51). Add Deut 1:37 and 4:21 to claims[1] or a new claim."
+          "suggestedFix": "Deuteronomy gives the reason in two ways. Moses tells the people that God was angry with him because of them (Deut 1:37; 3:26; 4:21). Later God names the waters of Meribah, where Moses and Aaron broke faith and did not treat him as holy (Deut 32:51). Add Deut 1:37 and 4:21 to claims[1] or a new claim.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[1]: 'gives the reason in two ways': the LORD angry with Moses on the people's account (Deut 1:37; 3:26; 4:21), and later the waters of Meribah (32:51). claims[1] left as is (not named by the finding).",
+              "by": "opus",
+              "at": "2026-12-15T18:02:13.659Z"
+            }
+          }
         }
       ],
       "outside": [

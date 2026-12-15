@@ -35,7 +35,15 @@
           "where": "deeper[1]",
           "text": "with the same four faces",
           "issue": "In Rev 4:7 each of the four creatures resembles one thing (lion, calf, man, eagle) and has six wings (4:8); they do not each have the four faces of Ezek 1:10.",
-          "suggestedFix": "Revelation 4 shows four living creatures around God's throne, one like a lion, one like a calf, one like a man and one like an eagle."
+          "suggestedFix": "Revelation 4 shows four living creatures around God's throne, one like a lion, one like a calf, one like a man and one like an eagle.",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1]: Revelation's creatures are now one like a lion, one like a calf, one with a face like a man, one like an eagle (Rev 4:7), not each with the same four faces.",
+              "by": "opus",
+              "at": "2026-12-15T18:03:12.843Z"
+            }
+          }
         },
         {
           "kind": "small",
@@ -1282,7 +1290,27 @@
             "publisher": "Encyclopaedia Britannica",
             "year": null
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[1]: 'the saltiest lake on earth' -> 'one of the saltiest lakes on earth'. New claims[6] (consensus) cites the new source wikipedia-dead-sea ('one of the world's saltiest bodies of water', 9.6 times as salty as the ocean).",
+              "by": "opus",
+              "at": "2026-12-15T18:03:13.582Z"
+            },
+            "2": {
+              "action": "fixed",
+              "note": "body[1]: 'the saltiest lake on earth' -> 'one of the saltiest lakes on earth'. New claims[6] (consensus) cites the new source wikipedia-dead-sea ('one of the world's saltiest bodies of water', 9.6 times as salty as the ocean).",
+              "by": "opus",
+              "at": "2026-12-15T18:03:13.583Z"
+            },
+            "5": {
+              "action": "fixed",
+              "note": "body[1]: 'the saltiest lake on earth' -> 'one of the saltiest lakes on earth'. New claims[6] (consensus) cites the new source wikipedia-dead-sea ('one of the world's saltiest bodies of water', 9.6 times as salty as the ocean).",
+              "by": "opus",
+              "at": "2026-12-15T18:03:13.583Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
