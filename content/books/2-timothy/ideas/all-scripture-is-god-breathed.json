@@ -12,9 +12,9 @@
   "heads": ["Antioch, Iconium and Lystra", "God-breathed"],
   "verses": ["2Tim 3:5", "2Tim 3:11", "2Tim 3:16"],
   "deeper": [
-    "Exodus never names Pharaoh's magicians, who copied Moses' signs with their staffs (Exodus 7:11-12). The names Jannes and Jambres come from Jewish tradition; the Dead Sea Scrolls already mention one of them. Origen said a book about the two lay behind Paul's words, and he reported that some Christians rejected 2 Timothy for that reason.",
-    "The Greek word is theopneustos, “God-breathed.” Jerome's Latin Bible put it divinitus inspirata, “divinely breathed into.” Readers also disagree about the grammar. The King James Version reads “All scripture is given by inspiration of God, and is profitable.” The Revised Version of 1881 gave “Every scripture inspired of God is also profitable,” and C. H. Dodd preferred “Every inspired Scripture is also useful.”",
-    "What the verse means for the Bible's truth is also debated. John Calvin said “we owe to the Scripture the same reverence which we owe to God.” In 1978 more than 200 evangelical leaders signed the Chicago Statement, which holds the original texts free of error. In 1965 the Second Vatican Council quoted these verses and spoke of truth written “for the sake of salvation.” Critics answer that the verse calls Scripture useful, not free of error."
+    "Exodus never names Pharaoh's magicians, who copied Moses' signs with their staffs (Exodus 7:11-12). The names Jannes and Jambres come from Jewish tradition, and the Damascus Document, an ancient Jewish text, speaks of “Jannes and his brother.” Origen thought Paul took the names from a book about the two.",
+    "The Greek word is theopneustos, “God-breathed.” Jerome's Latin Bible put it divinitus inspirata, “divinely breathed into.” Readers also disagree about the grammar. The King James Version reads “All scripture is given by inspiration of God, and is profitable.” The English Revised Version gives “Every scripture inspired of God is also profitable,” and Ellicott's Commentary called that “the more strictly accurate translation.”",
+    "What the verse means for the Bible's truth is also debated. John Calvin said “we owe to the Scripture the same reverence which we owe to God.” In 1978 more than 200 evangelical leaders signed the Chicago Statement, which holds the original texts free of error. In 1965 the Second Vatican Council quoted these verses and spoke of truth written “for the sake of salvation.” The scholar Geoffrey Smith answers that the Bible never claims to be free of error; this verse only comes closest."
   ],
   "quotes": [
     {
@@ -51,32 +51,35 @@
       "refs": ["2Tim 3:8", "Exod 7:11-12"]
     },
     {
-      "text": "The names Jannes and Jambres come from Jewish tradition outside the Hebrew Bible. Origen said Paul drew on a book about them, and reported that some rejected 2 Timothy for it.",
+      "text": "The names Jannes and Jambres come from Jewish tradition outside the Hebrew Bible. Origen thought Paul drew on a book about them.",
       "certainty": "consensus",
       "sources": [
-        "wikipedia-jannes-and-jambres",
-        "wikipedia-second-epistle-to-timothy"
+        "jewish-encyclopedia-jannes-and-jambres",
+        "encyclopaedia-judaica-jannes-and-jambres",
+        "meyer-2-timothy-3",
+        "wikipedia-jannes-and-jambres"
       ]
     },
     {
       "text": "The Greek of 3:16 can be read “All Scripture is God-breathed and useful” or “Every inspired Scripture is also useful.”",
       "certainty": "debated",
       "sources": [
-        "wikipedia-biblical-inspiration",
-        "chrysostom-homily-9-2-timothy"
+        "biblehub-parallel-2-timothy-3-16",
+        "ellicott-2-timothy-3",
+        "wikipedia-biblical-inspiration"
       ],
       "positions": [
         {
           "label": "All Scripture is inspired and useful",
-          "text": "The King James Version, the BSB and most translations read the verse as saying that all Scripture is inspired by God and also useful. Daniel B. Wallace argues for this reading.",
-          "sources": ["wikipedia-biblical-inspiration"]
+          "text": "The King James Version, the BSB and most translations read the verse as saying that all Scripture is inspired by God and also useful.",
+          "sources": ["biblehub-parallel-2-timothy-3-16"]
         },
         {
           "label": "Every inspired Scripture is also useful",
-          "text": "The Revised Version of 1881 gave “Every Scripture inspired of God is also profitable,” and C. H. Dodd thought the verse was “probably to be rendered” this way.",
+          "text": "The English Revised Version and the American Standard Version give “Every scripture inspired of God is also profitable,” and Ellicott's Commentary called this “the more strictly accurate translation.”",
           "sources": [
-            "wikipedia-biblical-inspiration",
-            "chrysostom-homily-9-2-timothy"
+            "biblehub-parallel-2-timothy-3-16",
+            "ellicott-2-timothy-3"
           ]
         }
       ]
@@ -87,7 +90,8 @@
       "sources": [
         "wikipedia-biblical-inerrancy",
         "wikipedia-chicago-statement-on-biblical-inerrancy",
-        "vatican-dei-verbum"
+        "vatican-dei-verbum",
+        "smith-utexas-biblical-inerrancy"
       ],
       "positions": [
         {
@@ -104,9 +108,9 @@
           "sources": ["vatican-dei-verbum", "wikipedia-biblical-inerrancy"]
         },
         {
-          "label": "Inspired and useful, not a claim of inerrancy",
-          "text": "Critics of inerrancy, such as C. H. Dodd, argue that the verse says Scripture is useful and makes no direct claim that it is free of error.",
-          "sources": ["wikipedia-biblical-inerrancy"]
+          "label": "Not a claim of inerrancy",
+          "text": "The New Testament scholar Geoffrey Smith writes that the Bible itself does not claim to be inerrant, and that this verse, which calls Scripture inspired and useful, is only the closest it comes.",
+          "sources": ["smith-utexas-biblical-inerrancy"]
         }
       ]
     }

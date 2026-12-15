@@ -12,8 +12,8 @@
   "heads": ["I am the worst", "Shipwrecked faith"],
   "verses": ["1Tim 1:13", "1Tim 1:15", "1Tim 1:19"],
   "deeper": [
-    "The phrase “This is a trustworthy saying” appears five times in the New Testament, all in the letters to Timothy and Titus. Many readers think it marks sayings the early church already knew by heart. Verse 17 had a deep effect on Jonathan Edwards, the American preacher. Reading it as a young man, he said, gave him “a sense of the glory of the Divine Being.”",
-    "Paul says he handed Hymenaeus and Alexander over to Satan “to be taught not to blaspheme.” Many readers take this as putting them out of the church, so that outside its care they might come to their senses. Others think it meant bodily suffering sent as discipline. Paul uses a similar phrase in 1 Corinthians 5:5. In 2 Timothy, Hymenaeus is still teaching that the resurrection has already come."
+    "The phrase “This is a trustworthy saying” appears five times in the New Testament, all in the letters to Timothy and Titus. Many readers think it marks sayings the early church already knew by heart. Verse 17 had a deep effect on Jonathan Edwards. Reading it as a young man, he said, gave him “a sense of the glory of the Divine Being.”",
+    "Paul says he handed Hymenaeus and Alexander over to Satan “to be taught not to blaspheme.” Some readers, John Calvin among them, take this as putting them out of the church, so that outside its care they might come back to Christ. Others think it also brought bodily suffering, sent as discipline to win them back. Paul uses a similar phrase in 1 Corinthians 5:5. In 2 Timothy, Hymenaeus is still teaching that the resurrection has already come."
   ],
   "quotes": [
     {
@@ -40,24 +40,28 @@
       "refs": ["1Tim 1:15", "1Tim 3:1", "1Tim 4:9", "2Tim 2:11", "Titus 3:8"]
     },
     {
-      "text": "Jonathan Edwards described reading 1 Timothy 1:17 as a turning point that gave him a sense of the glory of the Divine Being.",
+      "text": "Jonathan Edwards wrote that reading 1 Timothy 1:17 brought into his soul “a sense of the glory of the Divine Being,” the first such delight in God he remembered.",
       "certainty": "consensus",
-      "sources": ["wikipedia-first-epistle-to-timothy"]
+      "sources": ["edwards-personal-narrative"]
     },
     {
       "text": "Readers differ on what it meant to hand Hymenaeus and Alexander over to Satan.",
       "certainty": "debated",
-      "sources": ["wikipedia-hymenaeus"],
+      "sources": [
+        "calvin-1-timothy-1-18",
+        "ellicott-1-timothy-1",
+        "barnes-1-timothy-1"
+      ],
       "positions": [
         {
           "label": "Put out of the church",
-          "text": "Many read it as excommunication, leaving the men outside the church's care in the hope that they would learn and return.",
-          "sources": ["wikipedia-hymenaeus"]
+          "text": "John Calvin read it as excommunication: outside the church the men were left under Satan's rule until they returned to Christ.",
+          "sources": ["calvin-1-timothy-1-18"]
         },
         {
-          "label": "Bodily suffering",
-          "text": "Others read it as handing them over to illness or other suffering as a discipline, comparing 1 Corinthians 5:5.",
-          "sources": ["wikipedia-hymenaeus"]
+          "label": "Put out, with bodily suffering",
+          "text": "Albert Barnes and the Ellicott commentary read it as putting them out of the church together with bodily illness, sent so that the men might be reformed and recovered. Barnes points to 1 Corinthians 5:5 for the meaning.",
+          "sources": ["ellicott-1-timothy-1", "barnes-1-timothy-1"]
         }
       ]
     }

@@ -60,19 +60,27 @@
       "sources": ["williams-onesimus-our-brother-ch1"]
     },
     {
-      "text": "Scholars differ on whether the Onesimus whom Ignatius names as bishop of Ephesus, about 110, is the Onesimus of this letter.",
+      "text": "Readers differ on whether the Onesimus whom Ignatius names as bishop of Ephesus, about 110, is the Onesimus of this letter.",
       "certainty": "debated",
-      "sources": ["ignatius-to-the-ephesians", "wikipedia-onesimus"],
+      "sources": [
+        "ignatius-to-the-ephesians",
+        "biblehub-commentaries-philemon-1-10",
+        "wikipedia-onesimus"
+      ],
       "positions": [
         {
           "label": "The same man",
-          "text": "Christian tradition has long identified the two, and some scholars think it possible: a young man in about 60 could have been an old bishop by 110.",
-          "sources": ["wikipedia-onesimus", "ignatius-to-the-ephesians"]
+          "text": "Christian tradition has long identified the Onesimus of this letter with the Onesimus, bishop of Ephesus, whom Ignatius praises.",
+          "sources": [
+            "biblehub-commentaries-philemon-1-10",
+            "ignatius-to-the-ephesians",
+            "wikipedia-onesimus"
+          ]
         },
         {
-          "label": "Probably not",
-          "text": "Others, such as Joseph Fitzmyer, doubt it, since Onesimus was a common name, often given to slaves.",
-          "sources": ["wikipedia-onesimus"]
+          "label": "Not proven",
+          "text": "Ellicott's Commentary says that beyond this letter and Colossians 4:9 “we know absolutely nothing” of Onesimus, and that the name was a common one, especially among slaves.",
+          "sources": ["biblehub-commentaries-philemon-1-10"]
         }
       ]
     },

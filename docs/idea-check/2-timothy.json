@@ -65,6 +65,12 @@
                 "note": "Kinship with Paul relabelled speculative ('it has been suggested'), matching 'Some have suggested' in the text.",
                 "at": "2026-12-15T18:24:42.751Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "Cut the unsourced kinship sentence from deeper[0]; claim now says only that Lois and Eunice are each named only in 2 Timothy 1:5 (consensus), as both opened Wikipedia pages state.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:51.840Z"
             }
           }
         },
@@ -200,7 +206,15 @@
             "publisher": "Eerdmans",
             "year": 2006
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New ellicott-2-timothy-1 (Spence: 'little doubt' Onesiphorus had died; passage 'generally quoted' for prayer for the dead), barnes-2-timothy-1 (Onesiphorus 'then alive'; 4:19 shows only he was absent), armstrong-ncregister-onesiphorus (Catholic writer: Paul prayed for a dead man). 2 Maccabees and the unsourced 'some Protestants' framing cut; positions now cite these.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:52.651Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["biblehub-strongs-3866", "wikipedia-onesiphorus"]
@@ -259,7 +273,15 @@
             "publisher": "Thomas Nelson",
             "year": 2000
           },
-          "suggestedSourceExistingId": "wikipedia-pastoral-epistles"
+          "suggestedSourceExistingId": "wikipedia-pastoral-epistles",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New ellicott-2-timothy-2 (many have supposed the lines come from early Christian hymns; hymn most likely, or a liturgy) and cambridge-2-timothy-2 ('earliest of hymns', 'perhaps liturgical'). Claim no longer says 'Paul's hymns'; deeper says 'many readers' and drops 'about Christ'.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:53.214Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -327,7 +349,15 @@
             "publisher": "Doubleday",
             "year": 1985
           },
-          "suggestedSourceExistingId": "wikipedia-jannes-and-jambres"
+          "suggestedSourceExistingId": "wikipedia-jannes-and-jambres",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New jewish-encyclopedia-jannes-and-jambres (Kohler: rabbinic tradition and Targum; Origen refers to the book), encyclopaedia-judaica-jannes-and-jambres (Damascus Document: 'Jannes and his brother'), meyer-2-timothy-3 (Origen thinks the apostle took them from a liber secretus). Unconfirmed report that some rejected 2 Timothy for it cut; 'Dead Sea Scrolls' became 'the Damascus Document'.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:53.752Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -358,7 +388,15 @@
             "publisher": "Thomas Nelson",
             "year": 2000
           },
-          "suggestedSourceExistingId": "wikipedia-pastoral-epistles"
+          "suggestedSourceExistingId": "wikipedia-pastoral-epistles",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New biblehub-parallel-2-timothy-3-16 (KJV/BSB 'All scripture is...'; ERV/ASV 'Every scripture inspired of God is also profitable'; most translations the first) and ellicott-2-timothy-3 (calls 'Every scripture inspired...' 'the more strictly accurate translation'). Dodd, Wallace and the Chrysostom homily cut from this claim.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:54.299Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -411,7 +449,15 @@
             "publisher": "Nisbet",
             "year": 1928
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New smith-utexas-biblical-inerrancy (Geoffrey Smith: 'The Bible itself does not claim to be inerrant'; 3:16 'perhaps the closest'). Dodd cut; the third position and deeper[2] now say only that.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:55.186Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -467,7 +513,15 @@
             "publisher": "Baker Academic",
             "year": 2007
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New clement-1-clement-5 ('come to the extreme limit of the west'); reused eusebius-church-history-2 (ch. 22: sent again to preach, wrote 2 Timothy in a second imprisonment) and jerome-lives-of-illustrious-men (ch. 5: dismissed by Nero to preach in the West). Undated 'about 96', 'Spain', '64 to 67' and the unfound Calvin quote cut.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:56.109Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -484,7 +538,15 @@
             "publisher": "Doubleday",
             "year": 1997
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "New hultgren-enterthebible-2-timothy (more likely written in Paul's name by an anonymous writer after his death) and smith-utexas-biblical-inerrancy (scholars suggest Paul probably did not write 2 Timothy). Raymond Brown, 'one imprisonment' and 'farewell testament' cut.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:57.074Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -515,7 +577,15 @@
             "publisher": "Harvard University Press",
             "year": 1926
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Reused eusebius-church-history-2 (ch. 25: Paul beheaded in Rome under Nero; Gaius under Zephyrinus on trophies at the Vatican and Ostian way) and jerome-lives-of-illustrious-men (beheaded in Nero's fourteenth year, buried on the Ostian way). Unsupported dates 64-67 and 'about 198' cut.",
+              "by": "opus",
+              "at": "2026-12-15T22:51:57.877Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",

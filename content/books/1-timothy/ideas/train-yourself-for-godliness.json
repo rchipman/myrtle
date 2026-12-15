@@ -12,7 +12,7 @@
   "heads": ["Everything God made is good", "Let no one despise your youth"],
   "verses": ["1Tim 3:16", "1Tim 4:4", "1Tim 4:12"],
   "deeper": [
-    "Verse 3:16 has a famous difference between manuscripts. Later Greek copies and the King James Version read “God was manifest in the flesh.” Codex Sinaiticus, Codex Alexandrinus and other early witnesses read “He who appeared,” which most modern Bibles follow. Isaac Newton argued in a work published in 1754 that the change was a corruption. Defenders of the King James text, such as Dean Burgon, still argue for “God.”",
+    "Verse 3:16 has a famous difference between manuscripts. Later Greek copies and the King James Version read “God was manifest in the flesh.” Codex Sinaiticus, Codex Alexandrinus and other early witnesses read “He who appeared,” which most modern Bibles follow. Isaac Newton wrote on the verse, in letters published in 1754, that its wording had been altered in the 300s or 400s. John William Burgon defended “God” as the traditional reading, and some Bibles, such as the New King James Version, still print it.",
     "The Roman Catholic Church quoted 4:15-16 in its 1965 decree on priests, Presbyterorum Ordinis. Many churches still mark the laying on of hands at ordination, as the elders did for Timothy."
   ],
   "quotes": [
@@ -46,37 +46,47 @@
       "refs": ["1Tim 3:16", "1Tim 4:1-5", "1Tim 4:12"]
     },
     {
-      "text": "Early manuscripts read “He who” in 1 Timothy 3:16, while later manuscripts and the Textus Receptus read “God”; since Westcott and Hort most translations have followed the earlier reading.",
+      "text": "The oldest manuscripts, among them Codex Sinaiticus and Codex Alexandrinus, read “who” in 1 Timothy 3:16, while later manuscripts read “God”; most modern translations follow the older reading.",
       "certainty": "consensus",
-      "sources": ["wikipedia-god-manifested-in-the-flesh"]
+      "sources": [
+        "cambridge-1-timothy-3",
+        "ellicott-1-timothy-3",
+        "biblehub-parallel-1-timothy-3-16"
+      ]
     },
     {
       "text": "Readers differ over which reading of 1 Timothy 3:16 is original.",
       "certainty": "debated",
       "sources": [
-        "wikipedia-god-manifested-in-the-flesh",
-        "wikipedia-first-epistle-to-timothy"
+        "cambridge-1-timothy-3",
+        "ellicott-1-timothy-3",
+        "burgon-revision-revised"
       ],
       "positions": [
         {
           "label": "“He who” is original",
-          "text": "Most textual critics since the 1700s, including Wettstein, Griesbach, Tischendorf and Westcott and Hort, follow the early manuscripts. Isaac Newton argued in a work published in 1754 that “God” was a later change.",
-          "sources": [
-            "wikipedia-god-manifested-in-the-flesh",
-            "wikipedia-first-epistle-to-timothy"
-          ]
+          "text": "The Ellicott commentary and the Cambridge Bible judge “who” the original reading, found in the oldest manuscripts, and Westcott and Hort's Greek text follows it. Ellicott thinks “God” was probably a well-meant correction by early scribes.",
+          "sources": ["ellicott-1-timothy-3", "cambridge-1-timothy-3"]
         },
         {
           "label": "“God” is original",
-          "text": "Dean Burgon defended the Textus Receptus reading at length, and supporters of the King James Version still hold that “God was manifest in the flesh” is the true text.",
-          "sources": ["wikipedia-god-manifested-in-the-flesh"]
+          "text": "John William Burgon defended “God” as the traditional reading at length, and some Bibles, such as the New King James Version, still print it.",
+          "sources": [
+            "burgon-revision-revised",
+            "biblehub-parallel-1-timothy-3-16"
+          ]
         }
       ]
     },
     {
+      "text": "Isaac Newton wrote to John Locke in 1690 about 1 Timothy 3:16, concluding that its wording had been altered in the fourth or fifth century; the work was published in 1754.",
+      "certainty": "consensus",
+      "sources": ["newton-project-two-corruptions"]
+    },
+    {
       "text": "The Second Vatican Council's decree Presbyterorum Ordinis (1965) quotes 1 Timothy 4:15-16.",
       "certainty": "consensus",
-      "sources": ["wikipedia-first-epistle-to-timothy"]
+      "sources": ["vatican-presbyterorum-ordinis"]
     }
   ],
   "tags": {
