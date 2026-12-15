@@ -61,6 +61,8 @@ import { Swatches } from "./swatches";
 import { FilterSample, Lazy, States, SwitchSample } from "./kit";
 import { SkeletonSamples } from "./skeleton-samples";
 import { ToastDemo } from "./toast-demo";
+import { ReflectionStates } from "./reflection-states";
+import { bookReflectionSets } from "@/lib/content/reflection-sets";
 import { ReviewStateBarView } from "@/components/dev/review-state-bar";
 import { PresetList } from "../state/preset-list";
 import { cardBack } from "@/lib/content/card-back";
@@ -292,6 +294,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
   ],
   ["idea-cards", "Idea cards", "keep", "The live idea pages use this deck."],
   ["quiz", "Quiz states", "keep", "Right and wrong without green or red."],
+  [
+    "reflection",
+    "Guided reflection",
+    "keep",
+    "Approved from the reflections mock (2026-12-15).",
+  ],
   ["cards", "Collectible cards", "keep", "Step through its states."],
   [
     "pins",
@@ -453,6 +461,7 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
       "jumps",
       "story-moves",
       "quiz",
+      "reflection",
     ],
   ],
   ["Reading mode", ["reading-mode", "aa"]],
@@ -1618,6 +1627,15 @@ export default function DesignPage() {
             </Both>
           </Section>
 
+          <Section
+            id="reflection"
+            title="Guided reflection"
+            note="At the end of an arc (5 questions) or a book (8), then Any other thoughts?. The reader can switch to a blank page. Every box is optional; answers are dated, and a later read stacks a new answer over the old one. Saving here does nothing."
+            height={900}
+          >
+            <RuthReflection />
+          </Section>
+
           <h2
             id="group-3"
             className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
@@ -2176,4 +2194,10 @@ function CardSpecimens() {
       ]}
     />
   );
+}
+
+/** Ruth 2's arc reflection, in each of its states. */
+function RuthReflection() {
+  const arc = bookReflectionSets("ruth", "Ruth").arcs.find((a) => a.from === 2);
+  return arc ? <ReflectionStates set={arc.set} /> : null;
 }
