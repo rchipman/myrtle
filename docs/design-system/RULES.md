@@ -59,6 +59,7 @@ Until Rob decides, builders follow the line marked *meanwhile*.
 - Text never sits on a painting inside a box: put it beside or below, on the page. *From:* README. **Held by:** review
 - Focus pages (path steps, reviews, Atlas, Bible reader, idea cards) have no site header, ribbon or footer; every focus top bar shows the same My Journey badge. *From:* DECISIONS (Rob). **Held by:** review
 - Reader panels: a right slide-out from 64rem, a bottom sheet on phones. Wide panels run full height, heading level with the top bar. *From:* DECISIONS. **Held by:** review
+- Sheets are one recipe: `SHEET` (src/lib/ui.ts), a bottom sheet up to 85% of a phone's screen, with `SHEET_SIDE` for the right slide-out on wider screens; Sources and Look it up both slide out, Reading settings keeps its anchored desktop shape. Full-screen overlays (deck shelf, scene preview, picture lightbox) share one dim, `MODAL_BACKDROP`, the journey modals' ink 80% with a soft blur. *Why:* Rob, 12-15, agreed both merges. *From:* status design-review-together. **Held by:** review
 - An idea page is a front page: summary, highlights, key verse, and a sticky card on the right with picture, four numbers, progress and one big button, above the fold. *From:* DECISIONS 12-08 (Rob). **Held by:** review
 - Idea cards: words first; the picture never pushes the idea below the fold. *From:* DECISIONS. **Held by:** review
 - My Journey cards sit 24px apart everywhere. *From:* DECISIONS (Rob). **Held by:** review

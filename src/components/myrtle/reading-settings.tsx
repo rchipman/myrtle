@@ -11,6 +11,7 @@ import {
 } from "react";
 import { ChevronLeft, Minus, Plus } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { SHEET } from "@/lib/ui";
 import { Segmented } from "@/components/myrtle/segmented";
 import {
   SIZES,
@@ -481,7 +482,8 @@ export function SettingsSheet({
         if (e.target === e.currentTarget) e.currentTarget.close();
       }}
       className={cn(
-        "fixed inset-x-0 top-auto bottom-0 m-0 max-h-[88dvh] whitespace-normal w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 font-ui text-sm text-ink shadow-card open:flex backdrop:bg-black/20",
+        SHEET,
+        "font-ui text-sm",
         "sm:inset-auto sm:top-(--aa-top) sm:left-(--aa-left) sm:max-h-[calc(100dvh-var(--aa-top)-1rem)] sm:w-[26rem] sm:max-w-[calc(100vw-1rem)] sm:rounded-2xl sm:backdrop:bg-transparent",
       )}
     >

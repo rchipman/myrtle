@@ -13,6 +13,7 @@ import { useRef } from "react";
 import Image from "next/image";
 import { Maximize2, X } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { MODAL_BACKDROP } from "@/components/progress/modal-chrome";
 import { sourceName } from "@/lib/source-name";
 import { useHideNudity } from "@/lib/prefs";
 import { shownPicture, type SwapFields } from "@/components/myrtle/art-swap";
@@ -65,7 +66,10 @@ export function PictureLightbox({
           // the space around it is the picture element too
           if (!(e.target as Element).closest("a")) box.current?.close();
         }}
-        className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none flex-col bg-black/95 p-0 text-white open:flex backdrop:bg-black/70 backdrop:backdrop-blur-sm"
+        className={cn(
+          "fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none flex-col bg-black/95 p-0 text-white open:flex",
+          MODAL_BACKDROP,
+        )}
       >
         <div className="relative min-h-0 flex-1 cursor-zoom-out">
           <Image

@@ -1,7 +1,7 @@
 "use client";
 
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
-import { MODAL_CLOSE } from "./modal-chrome";
+import { MODAL_BACKDROP, MODAL_CLOSE } from "./modal-chrome";
 import { useEffect, useRef, useState } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
@@ -182,7 +182,10 @@ export function Spread({
         if (e.key === "ArrowLeft") go(at - 1);
         else if (e.key === "ArrowRight") go(at + 1);
       }}
-      className="m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-transparent p-0 backdrop:bg-ink/80 backdrop:backdrop-blur-sm" /* as MODAL_DIM, on the native backdrop */
+      className={cn(
+        "m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-transparent p-0",
+        MODAL_BACKDROP,
+      )}
     >
       <div className="pointer-events-none flex h-full flex-col items-center justify-center gap-4 overflow-hidden px-4">
         <div className="pointer-events-auto flex w-full max-w-3xl items-center justify-between text-on-ink">

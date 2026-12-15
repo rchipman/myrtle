@@ -5,6 +5,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { AllMarks } from "@/components/progress/all-marks";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
+import { SHEET, SHEET_SIDE } from "@/lib/ui";
 import { useProgress } from "@/lib/progress/hooks";
 import { readTranslation } from "@/lib/translation";
 import { buttonClass } from "@/components/myrtle/button";
@@ -50,10 +51,7 @@ export function LookItUp({
         onClick={(e) => {
           if (e.target === e.currentTarget) e.currentTarget.close();
         }}
-        className={cn(
-          "fixed inset-x-0 top-auto bottom-0 m-0 h-[85dvh] w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 text-left text-ink shadow-card open:flex backdrop:bg-black/25",
-          "sm:inset-y-0 sm:right-0 sm:left-auto sm:h-dvh sm:max-h-none sm:w-[30rem] sm:rounded-none sm:rounded-l-2xl",
-        )}
+        className={cn(SHEET, "h-[85dvh]", SHEET_SIDE)}
       >
         <div className="flex shrink-0 items-center gap-2 border-b border-rule py-1 pr-2 pl-5">
           <h2 id={titleId} className="flex-1 type-ui-heading">

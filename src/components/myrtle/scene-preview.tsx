@@ -13,6 +13,7 @@ import Image from "next/image";
 import { useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { MODAL_BACKDROP } from "@/components/progress/modal-chrome";
 import { CloseButton } from "@/components/myrtle/close-button";
 
 export function ScenePreview({
@@ -93,7 +94,10 @@ export function ScenePreview({
           if (e.key === "ArrowRight") step(1);
           if (e.key === "ArrowLeft") step(-1);
         }}
-        className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none flex-col bg-page p-0 text-ink open:flex backdrop:bg-black/60 backdrop:backdrop-blur-sm"
+        className={cn(
+          "fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none flex-col bg-page p-0 text-ink open:flex",
+          MODAL_BACKDROP,
+        )}
       >
         <div className="relative flex min-h-0 flex-1 cursor-zoom-out items-center justify-center p-4 sm:p-10">
           {open && (

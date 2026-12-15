@@ -5,7 +5,8 @@
     "src/app/manifest.ts | raw-colour": "the web app manifest takes literal colours, not CSS variables; they match the page tokens",
     "src/components/atlas/map-style.ts | raw-colour": "MapLibre paints its style on a canvas and takes literal colours; they mirror the theme tokens",
     "src/components/shell/journey-badge.tsx | portrait-no-ring": "the XP ring around the reader's portrait is its ring",
-    "src/lib/tiers.ts | raw-colour": "the award metals' one table (tier-metals, Rob 2026-12-15): the stamps' and seals' SVG fills take literal colours, and every award reads them from here"
+    "src/lib/tiers.ts | raw-colour": "the award metals' one table (tier-metals, Rob 2026-12-15): the stamps' and seals' SVG fills take literal colours, and every award reads them from here",
+    "src/lib/ui.ts | raw-colour": "SHEET's black 25% backdrop, the one copy of the dim four reader sheets each carried (design review, Rob 2026-12-15); a neutral black in both themes, where ink turns light on Ink"
   },
   "backlog": {
     "src/app/(focus)/journey/review/review-flow.tsx | raw-font-size": {
@@ -368,10 +369,6 @@
       "count": 1,
       "why": "from before the rule; move it to the --space scale"
     },
-    "src/components/myrtle/reading-settings.tsx | raw-colour": {
-      "count": 1,
-      "why": "from before the rule; move it to a colour token"
-    },
     "src/components/myrtle/reading-settings.tsx | raw-font-size": {
       "count": 1,
       "why": "from before the rule; move it to a type-* step"
@@ -391,10 +388,6 @@
     "src/components/myrtle/round-pic.tsx | raw-spacing": {
       "count": 1,
       "why": "from before the rule; move it to the --space scale"
-    },
-    "src/components/myrtle/scene-preview.tsx | raw-colour": {
-      "count": 1,
-      "why": "from before the rule; move it to a colour token"
     },
     "src/components/myrtle/section-nav.tsx | raw-radius": {
       "count": 1,
@@ -427,10 +420,6 @@
     "src/components/myrtle/sources-list.tsx | raw-font-size": {
       "count": 1,
       "why": "from before the rule; move it to a type-* step"
-    },
-    "src/components/myrtle/sources-sheet.tsx | raw-colour": {
-      "count": 1,
-      "why": "from before the rule; move it to a colour token"
     },
     "src/components/myrtle/speech-text.tsx | raw-font-size": {
       "count": 1,
@@ -571,10 +560,6 @@
     "src/components/progress/lift-shell.tsx | raw-spacing": {
       "count": 1,
       "why": "from before the rule; move it to the --space scale"
-    },
-    "src/components/progress/look-it-up.tsx | raw-colour": {
-      "count": 1,
-      "why": "from before the rule; move it to a colour token"
     },
     "src/components/progress/look-it-up.tsx | raw-font-size": {
       "count": 1,

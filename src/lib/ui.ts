@@ -20,6 +20,17 @@ export const PANEL_INSET = "rounded-md border border-rule bg-surface-sunken";
 export const PANEL_FLOATING =
   "rounded-2xl border border-rule bg-surface-raised shadow-lift";
 
+/**
+ * The reader's panels as one sheet (design review, Rob 2026-12-15): on a
+ * phone a bottom sheet up to 85% of the screen; on wider screens SHEET_SIDE
+ * slides it out from the right. Reading settings keeps its anchored desktop
+ * shape over SHEET. For a <dialog> opened with showModal().
+ */
+export const SHEET =
+  "fixed inset-x-0 top-auto bottom-0 m-0 max-h-[85dvh] w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 text-left whitespace-normal text-ink shadow-card open:flex backdrop:bg-black/25";
+export const SHEET_SIDE =
+  "sm:inset-y-0 sm:right-0 sm:left-auto sm:h-dvh sm:max-h-none sm:w-[30rem] sm:rounded-none sm:rounded-l-2xl";
+
 /** Card: a raised panel with space-5 padding. */
 export const CARD = `${PANEL_RAISED} p-(--space-5)`;
 

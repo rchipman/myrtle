@@ -12,6 +12,10 @@ import { cn } from "@/lib/cn";
  */
 export const MODAL_DIM = "bg-ink/80 backdrop-blur-sm";
 
+/** MODAL_DIM behind a full-screen <dialog>: the deck shelf, the scene
+ * preview and the picture lightbox share it (design review, Rob 2026-12-15). */
+export const MODAL_BACKDROP = "backdrop:bg-ink/80 backdrop:backdrop-blur-sm";
+
 /** The X's look, for a modal that sets it in a header of its own. */
 export const MODAL_CLOSE =
   "grid size-11 place-items-center rounded-full border border-on-ink/40 text-on-ink hover:bg-on-ink/10 focus-visible:outline-2 focus-visible:outline-focus";

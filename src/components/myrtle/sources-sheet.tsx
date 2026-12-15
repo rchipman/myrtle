@@ -4,6 +4,7 @@ import { Library } from "lucide-react";
 import { useId, useRef } from "react";
 import type { Source } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
+import { SHEET, SHEET_SIDE } from "@/lib/ui";
 import { SourcesList } from "./sources-list";
 import { CloseButton } from "@/components/myrtle/close-button";
 
@@ -62,10 +63,7 @@ export function SourcesSheet({
           // A click on the dialog element itself is a click on the backdrop.
           if (e.target === e.currentTarget) e.currentTarget.close();
         }}
-        className={cn(
-          "fixed inset-x-0 top-auto bottom-0 m-0 max-h-[80dvh] w-full max-w-none flex-col overflow-hidden rounded-t-2xl border border-rule bg-surface-raised p-0 text-left whitespace-normal text-ink shadow-card open:flex backdrop:bg-black/25",
-          "sm:inset-0 sm:m-auto sm:h-fit sm:w-[34rem] sm:max-w-[calc(100vw-2rem)] sm:rounded-2xl",
-        )}
+        className={cn(SHEET, SHEET_SIDE)}
       >
         <div className="flex shrink-0 items-center gap-2 border-b border-rule py-1 pr-2 pl-5">
           <Library aria-hidden className="size-4 text-ink-muted" />
