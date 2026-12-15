@@ -692,7 +692,15 @@
           "where": "deeper[0]",
           "text": "which fills three chapters of 2 Kings and four of Isaiah",
           "issue": "Sennacherib's invasion fills about two chapters in each (2Kgs 18:13-19:37; Isa 36-37); the three/four chapters (2Kgs 18-20; Isa 36-39) are Hezekiah's whole story, including his illness and the Babylonian envoys.",
-          "suggestedFix": "...only one to Sennacherib's invasion, which fills two chapters in 2 Kings (18-19) and in Isaiah (36-37)."
+          "suggestedFix": "...only one to Sennacherib's invasion, which fills two chapters in 2 Kings (18-19) and in Isaiah (36-37).",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0]: the invasion 'fills about two chapters each in 2 Kings and Isaiah' (2 Kgs 18:13-19:37; Isa 36-37), not three and four.",
+              "by": "opus",
+              "at": "2026-12-15T18:00:42.973Z"
+            }
+          }
         }
       ],
       "outside": [

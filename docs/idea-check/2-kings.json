@@ -437,7 +437,15 @@
           "where": "body[0]",
           "text": "Two mothers come to the king",
           "issue": "In 2 Kgs 6:26-29 one woman cries out to the king and tells him about the other woman, who hid her son. Only one comes to him.",
-          "suggestedFix": "A mother cries out to the king with a story so terrible he tears his clothes..."
+          "suggestedFix": "A mother cries out to the king with a story so terrible he tears his clothes...",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[0]: 'Two mothers come to the king' -> 'A mother cries out to the king' (2 Kgs 6:26-29: one woman cries out and tells of the other).",
+              "by": "opus",
+              "at": "2026-12-15T18:00:43.562Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -628,7 +636,15 @@
           "where": "deeper[2]",
           "text": "2 Kings calls her a daughter of Omri",
           "issue": "2 Kgs 8:18 says Jehoram 'married a daughter of Ahab', and 8:26 calls Athaliah bat-Omri (BSB 'granddaughter of Omri'). The tension is inside 2 Kings (and 2 Chr 21:6; 22:2), not between ancient sources.",
-          "suggestedFix": "2 Kings itself points both ways: 8:18 says Jehoram married a daughter of Ahab, while 8:26 calls Athaliah 'daughter of Omri', a phrase that can mean granddaughter (as the BSB takes it)."
+          "suggestedFix": "2 Kings itself points both ways: 8:18 says Jehoram married a daughter of Ahab, while 8:26 calls Athaliah 'daughter of Omri', a phrase that can mean granddaughter (as the BSB takes it).",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[2]: the tension is now inside 2 Kings: it says Jehoram married a daughter of Ahab (8:18) but calls Athaliah a daughter of Omri (8:26), which can mean granddaughter, as the BSB takes it. Dropped 'Ancient sources disagree'.",
+              "by": "opus",
+              "at": "2026-12-15T18:00:44.198Z"
+            }
+          }
         },
         {
           "kind": "small",
@@ -779,7 +795,15 @@
             "publisher": "Doubleday",
             "year": 1988
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[1]: cut the 'about twenty-five years' span (standard dates give about 30, the Bible's reign lengths over 40). Now 'Six kings follow him before the end, and four of them are murdered' (2 Kgs 15:8-30; 17: Zechariah, Shallum, Pekahiah, Pekah killed).",
+              "by": "opus",
+              "at": "2026-12-15T18:00:44.767Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",

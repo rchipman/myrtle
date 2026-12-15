@@ -758,7 +758,15 @@
           "where": "deeper[1]",
           "text": "the only one of the Twelve whose death the New Testament records",
           "issue": "The New Testament also records the death of Judas (Matt 27:5; Acts 1:18), in this same book.",
-          "suggestedFix": "the only one of the Twelve whose martyrdom the New Testament records"
+          "suggestedFix": "the only one of the Twelve whose martyrdom the New Testament records",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[1]: 'whose death the New Testament records' -> 'whose martyrdom the New Testament records' (Judas's death is in Matt 27:5; Acts 1:18).",
+              "by": "opus",
+              "at": "2026-12-15T18:00:47.102Z"
+            }
+          }
         }
       ],
       "outside": [

@@ -68,7 +68,15 @@
             "publisher": "Word Books",
             "year": 1982
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[3].positions[1]: Athanasius now says what Against the Arians 2.62-64 says (opened on New Advent 28162, which does reach those sections): firstborn does not make the Son merely the first creature in time; he is firstborn by coming down to creation, among many brethren (Rom 8:29). 'Not first created' is now given to Chrysostom. Dropped the Psalm 89 heir argument, which was not Athanasius's.",
+              "by": "opus",
+              "at": "2026-12-15T18:00:48.786Z"
+            }
+          }
         },
         {
           "where": "claims[3].position[0]",

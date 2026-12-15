@@ -176,7 +176,15 @@
           "labelOk": false,
           "sourceFit": "good",
           "note": "Vaticanus is not complete: it lacks the end of Hebrews, the Pastorals, Philemon and Revelation. Say 'the two oldest major codices'. The readings themselves are right.",
-          "suggestedSource": null
+          "suggestedSource": null,
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "deeper[0]: 'the two oldest complete copies' -> 'two of the oldest copies' (Vaticanus lacks the end of Hebrews onward). Readings unchanged.",
+              "by": "opus",
+              "at": "2026-12-15T18:00:46.538Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

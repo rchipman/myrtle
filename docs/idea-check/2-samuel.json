@@ -73,7 +73,15 @@
           "where": "body[2]",
           "text": "they anoint him king over all Israel. He is thirty years old.",
           "issue": "2 Sam 5:4 says David was thirty when he became king, and 5:5 counts 7.5 years in Hebron over Judah first. As written, the body puts his age at 30 when all Israel anointed him, which would make him about 37.",
-          "suggestedFix": "'...they anoint him king over all Israel. He had become king at thirty, and he will reign forty years in all.'"
+          "suggestedFix": "'...they anoint him king over all Israel. He had become king at thirty, and he will reign forty years in all.'",
+          "resolved": {
+            "1": {
+              "action": "fixed",
+              "note": "body[2]: 'He is thirty years old' -> 'He had become king at thirty, and he will reign forty years in all' (2 Sam 5:4-5: thirty when he became king, 7.5 years in Hebron first).",
+              "by": "opus",
+              "at": "2026-12-15T18:00:45.968Z"
+            }
+          }
         },
         {
           "kind": "small",
