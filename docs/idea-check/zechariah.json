@@ -430,7 +430,15 @@
             "publisher": "Doubleday",
             "year": 1987
           },
-          "suggestedSourceExistingId": "je-haggai"
+          "suggestedSourceExistingId": "je-haggai",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Claim and both positions now cite goswell-fate-of-zerubbabel-2010 beside Wikipedia (Goswell p. 81 gives the general royal reading and Rose's and his own no-kingship reading); the Governor position now names Rose and Goswell. Deeper[0] unchanged; Goswell supports it.",
+              "by": "opus",
+              "at": "2026-12-15T21:37:21.918Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -542,7 +550,15 @@
             "publisher": "T&T Clark",
             "year": 1997
           },
-          "suggestedSourceExistingId": "wikipedia-gospel"
+          "suggestedSourceExistingId": "wikipedia-gospel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added cambridge-bible-matthew-27 ('probably due to the citation being made from memory') and ellicott-matthew-27 (prefers Matthew recalling Jeremiah's potter chapters, Jer 18 and 19, and blending them with Zechariah). Jer 32 is replaced by Jer 18 and 19, 'Many scholars' by 'Some', and each position names its commentary.",
+              "by": "opus",
+              "at": "2026-12-15T21:37:22.435Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -583,6 +599,12 @@
                 "note": "Single-century claim replaced by 'later than chapters 1-8, proposals from late Persian to early Greek'; matches the source's own range.",
                 "at": "2026-12-15T18:25:20.137Z"
               }
+            },
+            "3": {
+              "action": "stale",
+              "note": "claims[7] already says 'later than chapters 1 to 8, with proposals running from the late Persian period to the early Greek one', which is the range the finding asked for; no single century is claimed.",
+              "by": "opus",
+              "at": "2026-12-15T21:37:23.039Z"
             }
           }
         }

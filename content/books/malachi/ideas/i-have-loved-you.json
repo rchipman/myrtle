@@ -6,7 +6,7 @@
   "title": "I have loved you",
   "body": [
     "Malachi's book opens with a short sentence from God: \"I have loved you.\" The people answer with a question: \"How have You loved us?\" This is the pattern of the whole book. God makes a claim, the people push back, and God answers. Readers usually count six of these arguments, and each time the people's doubts are quoted.",
-    "God points back to two brothers, Jacob and Esau, the twin sons of Isaac. Jacob became Israel, and Esau became Edom, the nation to the southeast. \"Yet Jacob I have loved, but Esau I have hated,\" God says. Many readers note that in the Bible \"love\" and \"hate\" can mean choosing one over another, as when Jacob loved Rachel more than Leah (Genesis 29:30-31).",
+    "God points back to two brothers, Jacob and Esau, the twin sons of Isaac. Jacob became Israel, and Esau became Edom, the nation to the southeast. \"Yet Jacob I have loved, but Esau I have hated,\" God says. Albert Barnes notes that in the Bible \"love\" and \"hate\" can mean preferring one over another, as when Jacob loved Rachel more than Leah (Genesis 29:30-31).",
     "Edom's land had been laid waste, its hills left to desert jackals. The Babylonians had ended Edom's kingdom in the 500s BC, and many Edomites moved west into southern Judah. Edom vowed to rebuild, but God said, \"They may build, but I will demolish.\"",
     "Israel would see it with their own eyes and say that the LORD is great even beyond Israel's borders. The point was not Edom's ruin but God's faithfulness. The love that had chosen Jacob was still at work, and it reached past their small Persian province."
   ],
@@ -65,15 +65,24 @@
       "refs": ["Mal 1:4"]
     },
     {
-      "text": "The kingdom of Edom was destroyed by the Babylonians in the 500s BC, and Edomites moved west into the southern hills of Judah, the region later called Idumea.",
+      "text": "The kingdom of Edom was most likely brought to an end by the Babylonian king Nabonidus, who campaigned through Edom around 550 BC, and Edomites moved west into the southern hills of Judah, the region later called Idumea.",
       "certainty": "consensus",
-      "sources": ["wikipedia-edom"]
+      "sources": [
+        "crowell-end-of-edom-2007",
+        "jewish-encyclopedia-edom",
+        "wikipedia-edom"
+      ]
     },
     {
       "text": "What does God mean by loving Jacob and hating Esau?",
       "certainty": "debated",
       "refs": ["Mal 1:2-3", "Rom 9:10-13", "Gen 29:30-31"],
-      "sources": ["rashi-on-malachi", "calvin-malachi-1-2", "wikipedia-esau"],
+      "sources": [
+        "rashi-on-malachi",
+        "calvin-malachi-1-2",
+        "wikipedia-esau",
+        "barnes-romans-9"
+      ],
       "positions": [
         {
           "label": "Two nations and their lands",
@@ -83,7 +92,7 @@
         {
           "label": "God's free choice",
           "text": "Paul uses the verse in Romans 9 to show that God chose Jacob before the twins had done anything. Calvin followed him, reading it as a choice made by grace, not because Israel deserved it.",
-          "sources": ["calvin-malachi-1-2", "wikipedia-esau"]
+          "sources": ["calvin-malachi-1-2", "barnes-romans-9", "wikipedia-esau"]
         }
       ]
     }

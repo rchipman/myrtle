@@ -77,7 +77,15 @@
             "title": "",
             "note": "no confident source; check a regional breeding-bird atlas or BirdLife International range data for Jordan"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "No openable range source for eagles nesting in Edom itself. body[2] now says only 'Eagles build their nests on high cliffs, far out of reach', and claims[3] drops the Israel-specific clause: 'Golden eagles build large nests on cliffs and high places' (wikipedia-golden-eagle).",
+              "by": "opus",
+              "at": "2026-12-15T21:34:36.108Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -221,7 +229,15 @@
             "publisher": "Harvard University Press",
             "year": 1967
           },
-          "suggestedSourceExistingId": "wikipedia-esau"
+          "suggestedSourceExistingId": "wikipedia-esau",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Opened jewish-encyclopedia-edom (Gottheil and Seligsohn): it records Talmudists using Edom for Rome, medieval poets using Seir for Rome and Christianity, and censors expunging Edom, but gives no reason for the choice. TheTorah.com (Simkovich) would not load and the Cohen essay cannot be opened, so the two reason positions (Herod's family, the second destroyer) are dropped; claims[6] is now a plain consensus claim of what the JE says.",
+              "by": "opus",
+              "at": "2026-12-15T21:34:36.653Z"
+            }
+          }
         },
         {
           "where": "claims[6].position[2]",

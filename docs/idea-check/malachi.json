@@ -80,7 +80,15 @@
             "publisher": "Doubleday",
             "year": 1998
           },
-          "suggestedSourceExistingId": "wikipedia-malachi"
+          "suggestedSourceExistingId": "wikipedia-malachi",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added barnes-romans-9 (Barnes on Rom 9:13: 'It was common among the Hebrews to use the terms love and hatred in this comparative sense', hatred being 'a less love'; he cites Gen 29:30-31). body[1] now attributes the point to Albert Barnes and says 'preferring' (his word); source added to the claim and the Paul/Calvin position.",
+              "by": "opus",
+              "at": "2026-12-15T21:41:15.188Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -97,7 +105,15 @@
             "publisher": "Sheffield Academic Press",
             "year": 1989
           },
-          "suggestedSourceExistingId": "wikipedia-edom"
+          "suggestedSourceExistingId": "wikipedia-edom",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added crowell-end-of-edom-2007 (Bradley Crowell, BASOR 348, 2007, PDF opened: the collapse of Edom 'is often attributed to the western campaign of the Babylonian king Nabonidus', dated 553 or 551 BC; Edomites had 'expanded west of the Arabah into previously held Judaean territory'), plus jewish-encyclopedia-edom (Edomites settled in southern Palestine after the Babylonian conquest; Greeks and Romans called it Idumea). Claim now says 'most likely' by Nabonidus around 550 BC.",
+              "by": "opus",
+              "at": "2026-12-15T21:41:15.875Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -546,7 +562,15 @@
             "author": "National Association of Free Will Baptists",
             "publisher": "Randall House"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added nafwb-treatise (the 2026 Treatise PDF, opened and extracted: chapter XVI, 'Both the Old and New Scriptures teach tithing as God's financial plan for the support of His work'). The quote is now cited to the denomination's own text; the Nazarene and LDS points stay on Wikipedia, which (reopened) states both.",
+              "by": "opus",
+              "at": "2026-12-15T21:41:16.386Z"
+            }
+          }
         },
         {
           "where": "claims[4].position[1]",
@@ -561,7 +585,15 @@
             "title": "",
             "note": "no confident source; check the Greek Orthodox Archdiocese of America's own stewardship pages"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "kept",
+              "note": "Reopened wikipedia-tithe: it does state that the Greek Orthodox Archdiocese of America teaches 'proportionate giving and tithing as normal practices of Christian giving', and that the LCMS encourages 'proportionate (including but not limited to tithing)' giving. goarch.org pages return 403, so no primary page could be added. Text kept as is.",
+              "by": "opus",
+              "at": "2026-12-15T21:41:16.900Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -578,7 +610,15 @@
             "publisher": "Macmillan Reference USA",
             "year": 2007
           },
-          "suggestedSourceExistingId": "wikipedia-tithe"
+          "suggestedSourceExistingId": "wikipedia-tithe",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added aish-tzedakah-basics ('a Jew today is obligated to give 10% of income to charity. This is known as ma'aser kesafim'); Wikipedia (reopened) says many Jews practice giving about a tenth. 'Orthodox Jews today commonly practice' became 'Many observant Jews today practice' in deeper[2] and the claim, which now cites both.",
+              "by": "opus",
+              "at": "2026-12-15T21:41:17.411Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -660,7 +700,15 @@
             "publisher": "Macmillan Reference USA",
             "year": 2007
           },
-          "suggestedSourceExistingId": "wikipedia-elijah"
+          "suggestedSourceExistingId": "wikipedia-elijah",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added chabad-opening-the-door-for-elijah (David Chester: 'we pour Elijah's cup of wine', and at that time 'we expect the Prophet Elijah to arrive' and the one who opens the door welcomes him) and jewish-virtual-library-passover (Encyclopaedia Judaica: 'a full cup of wine known as Elijah's cup'; the front door is opened toward the end of the seder). Both added to the claim's own sources; Chabad also to the Elijah-to-come position.",
+              "by": "opus",
+              "at": "2026-12-15T21:41:17.920Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
