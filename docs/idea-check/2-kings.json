@@ -719,7 +719,15 @@
           "where": "claims[5].position[1]",
           "text": "2 Kings 8:26 calls her a daughter of Omri",
           "issue": "The BSB renders 8:26 'granddaughter of Omri', and 8:18 (a daughter of Ahab) supports position[0]. The positions should cite both verses.",
-          "suggestedFix": "Add refs 2Kgs 8:18 to position[0] and 2Kgs 8:26 to position[1], and note that bat-Omri can mean granddaughter."
+          "suggestedFix": "Add refs 2Kgs 8:18 to position[0] and 2Kgs 8:26 to position[1], and note that bat-Omri can mean granddaughter.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claim changed since check but position[1] still said '2 Kings 8:26 calls her a daughter of Omri'; now 'In Hebrew ... a daughter of Omri, which can also mean granddaughter, as the BSB has it'; position[0] cites 2 Kings 8:18 in text (positions carry no refs field); 2Kgs 8:18, 8:26 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:47.961Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -955,7 +963,15 @@
           "where": "claims[3].position[0]",
           "text": "The Bible ... credit the conquest to Shalmaneser",
           "issue": "2 Kgs 17:3 and 18:9 name Shalmaneser for the attack and the siege, but 17:6 says only 'the king of Assyria' and 18:10 'the Assyrians' captured Samaria.",
-          "suggestedFix": "The Bible names Shalmaneser as the king who besieged Samaria (17:3; 18:9), the Babylonian Chronicle credits him with taking it, and Josephus says the same."
+          "suggestedFix": "The Bible names Shalmaneser as the king who besieged Samaria (17:3; 18:9), the Babylonian Chronicle credits him with taking it, and Josephus says the same.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claim changed since check but position[0] still credited the conquest to Shalmaneser in the Bible; now 'The Bible names Shalmaneser as the king who besieged Samaria (2 Kings 17:3; 18:9), the Babylonian Chronicle credits him with taking it'; 2Kgs 17:3-6, 18:9-11 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:48.435Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1471,7 +1487,15 @@
           "where": "card",
           "text": "Workers fixing the temple find a lost book",
           "issue": "2 Kgs 22:8 says Hilkiah the high priest found the book during the repairs, not the workers.",
-          "suggestedFix": "During temple repairs the high priest finds a lost book of the law..."
+          "suggestedFix": "During temple repairs the high priest finds a lost book of the law...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card now 'During temple repairs the high priest finds a lost book of the law.'; 2Kgs 22:8 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:48.906Z"
+            }
+          }
         }
       ],
       "outside": [

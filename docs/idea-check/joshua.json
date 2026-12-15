@@ -165,7 +165,15 @@
           "where": "body[0]",
           "text": "marches once around the city in silence",
           "issue": "Only the people were silent (Josh 6:10); the priests blew the horns throughout each circuit (Josh 6:8-9, 13).",
-          "suggestedFix": "For six days the army marches once around the city without a word, while the priests keep blowing the horns."
+          "suggestedFix": "For six days the army marches once around the city without a word, while the priests keep blowing the horns.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'in silence' now 'without a word', and the priests now blow the horns as they go; Josh 6:8-10, 6:13 read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:24.761Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -409,7 +417,15 @@
           "where": "deeper[0]",
           "text": "including child sacrifice ... (Deut 7:2-4; 20:16-18)",
           "issue": "Neither Deut 7:2-4 nor 20:16-18 mentions child sacrifice; Deut 20:18 speaks only of 'detestable things they do for their gods'. Child sacrifice is named in Deut 12:31 and 18:10. Herem is also not only Deuteronomic (Exod 22:20; Num 21:2-3).",
-          "suggestedFix": "Add the refs: (Deut 7:2-4; 12:29-31; 20:16-18), and say 'The command to devote Canaan's cities comes in Deuteronomy'."
+          "suggestedFix": "Add the refs: (Deut 7:2-4; 12:29-31; 20:16-18), and say 'The command to devote Canaan's cities comes in Deuteronomy'.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'The law of herem comes from Deuteronomy' now 'The command to devote Canaan's peoples to destruction comes in Deuteronomy'; added Deut 12:29-31 (child sacrifice) to the refs; Deut 7:2-4, 12:29-31, 20:16-18 read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:25.390Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -614,7 +630,15 @@
           "where": "card",
           "text": "At Shiloh the land is mapped and shared by lot, and five sisters claim",
           "issue": "The daughters of Zelophehad make their claim in Josh 17:3-4, before the gathering at Shiloh in Josh 18:1; the card reads as if it happened at Shiloh.",
-          "suggestedFix": "The land is shared out by lot, finished at Shiloh, and five sisters claim the inheritance Moses promised them."
+          "suggestedFix": "The land is shared out by lot, finished at Shiloh, and five sisters claim the inheritance Moses promised them.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card no longer puts the sisters' claim at Shiloh: 'The land is shared by lot, the last of it mapped at Shiloh, and five sisters claim...'; Josh 17:3-4, 18:1 read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:25.859Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -781,7 +805,15 @@
           "where": "claims[5]",
           "text": "The Levitical cities numbered 48, six of which were also cities of refuge.",
           "issue": "This is stated by the text itself (Num 35:6-7; Josh 21:41), so a 'consensus' label citing Wikipedia undersells it.",
-          "suggestedFix": "Relabel as scripture with refs Num 35:6-7 and Josh 21:41, or drop it as a duplicate of claims[2]."
+          "suggestedFix": "Relabel as scripture with refs Num 35:6-7 and Josh 21:41, or drop it as a duplicate of claims[2].",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[5] relabeled scripture with refs Num 35:6-7 and Josh 21:41; its two sources kept (brief: no source changes in pass 4); both passages read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:26.323Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -843,7 +875,15 @@
           "where": "body[2]",
           "text": "Then Joshua leads Israel north to Shechem",
           "issue": "Josh 8:30-35 names only Mount Ebal (and Gerizim) and records no march; Shechem is not mentioned here.",
-          "suggestedFix": "Then, as Moses had ordered, Joshua builds an altar of uncut stones on Mount Ebal, the mountain above Shechem."
+          "suggestedFix": "Then, as Moses had ordered, Joshua builds an altar of uncut stones on Mount Ebal, the mountain above Shechem.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "dropped the march north to Shechem: 'Then, as Moses had ordered, Joshua builds an altar... on Mount Ebal'; Josh 8:30-35 read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:26.788Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1092,7 +1132,15 @@
           "where": "body[0]",
           "text": "live only a day's walk away",
           "issue": "The text gives no distance; Josh 9:17 says Israel reached their cities on the third day, and 10:9 an all-night march from Gilgal.",
-          "suggestedFix": "The people of Gibeon live close by, in the hill country near Israel's camp."
+          "suggestedFix": "The people of Gibeon live close by, in the hill country near Israel's camp.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'only a day's walk away' now 'close by'; Josh 9:16-17, 10:9 read (no distance given)",
+              "by": "opus",
+              "at": "2026-12-15T23:53:27.255Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1131,7 +1179,15 @@
           "where": "body[1]",
           "text": "There has been no day like it, it says",
           "issue": "'It' reads as the Book of Jashar, but Josh 10:14 is the narrator's own comment after the Jashar quotation in 10:13.",
-          "suggestedFix": "Then the book adds: there has been no day like it, when the LORD listened to the voice of a man."
+          "suggestedFix": "Then the book adds: there has been no day like it, when the LORD listened to the voice of a man.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'it says' (read as Jashar) now 'Then the writer adds:'; Josh 10:13-14 read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:27.717Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1276,14 +1332,30 @@
           "where": "body[0]",
           "text": "horses and chariots as many as the sand on the seashore",
           "issue": "In Josh 11:4 the sand simile describes the troops; the horses and chariots are simply 'a great number'.",
-          "suggestedFix": "an army as many as the sand on the seashore, with a great number of horses and chariots."
+          "suggestedFix": "an army as many as the sand on the seashore, with a great number of horses and chariots.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "the sand simile now describes the army, with 'a great number of horses and chariots'; Josh 11:4 read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:28.185Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[1]",
           "text": "It is the only city on its mound that Joshua burns.",
           "issue": "Josh 11:13 limits this to the northern cities; Jericho (6:24) and Ai (8:28) were also burned. Claims[2] repeats it.",
-          "suggestedFix": "Of the northern cities on their mounds, it is the only one Joshua burns."
+          "suggestedFix": "Of the northern cities on their mounds, it is the only one Joshua burns.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'Of the northern cities on their mounds, it is the only one Joshua burns', in body[1] and claims[2]; Josh 11:10-13 read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:28.653Z"
+            }
+          }
         }
       ],
       "outside": [

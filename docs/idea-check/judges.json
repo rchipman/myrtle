@@ -35,7 +35,15 @@
           "where": "claims[1]",
           "text": "Othniel captured Debir",
           "issue": "Judg 1:12-13 name the city Kiriath-sepher; the identification with Debir is in Judg 1:11.",
-          "suggestedFix": "Change refs to Judg 1:11-13."
+          "suggestedFix": "Change refs to Judg 1:11-13.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[1] refs now Judg 1:11-13 (1:11 names Kiriath-sepher as Debir); read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:58.992Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -204,14 +212,30 @@
           "where": "body[1]",
           "text": "brings the yearly tribute",
           "issue": "Judg 3:15-18 say only that Ehud brought tribute; nothing says it was yearly.",
-          "suggestedFix": "Ehud brings Israel's tribute to the king."
+          "suggestedFix": "Ehud brings Israel's tribute to the king.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'the yearly tribute' now 'Israel's tribute'; Judg 3:15-18 read",
+              "by": "opus",
+              "at": "2026-12-15T23:53:59.681Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[0]",
           "text": "the City of Palms near Jericho",
           "issue": "The City of Palms is Jericho itself (Deut 34:3), not a place near it.",
-          "suggestedFix": "Eglon has taken the City of Palms, that is, Jericho."
+          "suggestedFix": "Eglon has taken the City of Palms, that is, Jericho.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'the City of Palms near Jericho' now 'the City of Palms, that is, Jericho'; Judg 3:13, Deut 34:3 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:00.186Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -321,7 +345,15 @@
           "where": "deeper[2]",
           "text": "Samuel remembers him as one of the rescuers",
           "issue": "The Hebrew (MT) of 1Sam 12:11 reads 'Bedan'; BSB's 'Barak' follows the Septuagint and Syriac.",
-          "suggestedFix": "Add: '(in the Greek text; the Hebrew reads Bedan)', or cite only Heb 11:32."
+          "suggestedFix": "Add: '(in the Greek text; the Hebrew reads Bedan)', or cite only Heb 11:32.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "deeper[2] already adds: in 1 Samuel the Hebrew text reads Bedan; the BSB follows Greek copies that read Barak; 1Sam 12:11 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:00.700Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -397,7 +429,15 @@
           "where": "body[1]",
           "text": "Ephraim, Benjamin, Zebulun, Naphtali and Issachar came down",
           "issue": "Judg 5:14 also names Machir, which is why deeper[0] counts six; as written the body lists five.",
-          "suggestedFix": "Ephraim, Benjamin, Machir, Zebulun, Issachar and Naphtali came down to fight."
+          "suggestedFix": "Ephraim, Benjamin, Machir, Zebulun, Issachar and Naphtali came down to fight.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "body[1] already lists Machir: Ephraim, Benjamin, Machir, Zebulun, Naphtali and Issachar; Judg 5:14-15 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:01.200Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -490,7 +530,15 @@
           "where": "body[1]",
           "text": "When fire from the angel's staff burns up his offering",
           "issue": "Judg 6:21: the angel touched the offering with the tip of his staff, and fire flared from the rock.",
-          "suggestedFix": "When the angel touches the offering with his staff and fire flares from the rock to burn it up, ..."
+          "suggestedFix": "When the angel touches the offering with his staff and fire flares from the rock to burn it up, ...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now the angel touches the offering with his staff and fire flares from the rock; Judg 6:21 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:01.665Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1016,14 +1064,30 @@
           "where": "deeper[0]",
           "text": "for life, like Samuel's (Num 6:1-8; 1Sam 1:11)",
           "issue": "1Sam 1:11 has the lifelong no-razor vow but does not use the word Nazirite (only the Septuagint and a Qumran copy add it).",
-          "suggestedFix": "Samson's was for life, and Hannah makes a similar lifelong no-razor vow for Samuel (1Sam 1:11)."
+          "suggestedFix": "Samson's was for life, and Hannah makes a similar lifelong no-razor vow for Samuel (1Sam 1:11).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Samuel no longer called a Nazirite: 'Hannah makes a similar lifelong no-razor vow for Samuel (1Sam 1:11)'; 1Sam 1:11 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:02.137Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[1]",
           "text": "and yet the text says the LORD was seeking an occasion",
           "issue": "Judg 14:4 refers to Samson's demand for a Philistine wife, not to the honey or the feast.",
-          "suggestedFix": "...and yet, of his wish to marry a Philistine, the text says the LORD was seeking an occasion against the Philistines (Judg 14:4)."
+          "suggestedFix": "...and yet, of his wish to marry a Philistine, the text says the LORD was seeking an occasion against the Philistines (Judg 14:4).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Judg 14:4 now tied to his wish to marry a Philistine, not the honey or feast; Judg 14:1-4 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:02.611Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1285,7 +1349,15 @@
           "where": "body[1]",
           "text": "At dawn she collapses at the door and dies.",
           "issue": "Judg 19:26-28 leave it unclear when she died ('there was no response'); only the Levite's later account (20:5) says she died, and the Greek text adds that she was dead.",
-          "suggestedFix": "At dawn she collapses at the door. When the Levite tells her to get up, there is no answer."
+          "suggestedFix": "At dawn she collapses at the door. When the Levite tells her to get up, there is no answer.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'collapses at the door and dies' now 'collapses at the door. When the Levite tells her to get up, there is no answer.'; claims[1] keeps 'she died' on Judg 20:5; Judg 19:26-28, 20:5 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:03.081Z"
+            }
+          }
         }
       ],
       "outside": [

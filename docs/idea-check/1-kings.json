@@ -333,7 +333,15 @@
           "where": "body[1]",
           "text": "since taking a king's woman could signal a claim to his crown",
           "issue": "1 Kgs 2:22 has Solomon link the request to the kingdom but gives no reason; the royal-harem explanation is interpretation (claims[5], deeper[2]) presented here as plain fact.",
-          "suggestedFix": "Solomon hears the request as a grab for the throne; many readers think this is because taking a king's woman could signal a claim to his crown."
+          "suggestedFix": "Solomon hears the request as a grab for the throne; many readers think this is because taking a king's woman could signal a claim to his crown.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'Solomon hears the request as a grab for the throne. Many readers think this is because taking a king's woman could signal a claim to his crown.'; 1Kgs 2:13-25 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:46.546Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -856,14 +864,30 @@
           "where": "body[2]",
           "text": "Tribute pours in: 666 talents of gold a year",
           "issue": "1 Kgs 10:14-15 gives 666 talents as the yearly gold income, not as tribute, and adds trade revenue on top.",
-          "suggestedFix": "Gold pours in: 666 talents a year, besides trade and tribute."
+          "suggestedFix": "Gold pours in: 666 talents a year, besides trade and tribute.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'Gold pours in: 666 talents a year, besides trade and tribute.'; 1Kgs 10:14-15 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:47.026Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[3]",
           "text": "Adoniram, the man over the labor, is stoned",
           "issue": "1 Kgs 12:18 names the stoned official Adoram; equating him with Adoniram of 1 Kgs 4:6 and 5:14 is likely but is an identification.",
-          "suggestedFix": "and Adoram (probably the same Adoniram), the man over the labor, is stoned to death (1 Kings 12:18)."
+          "suggestedFix": "and Adoram (probably the same Adoniram), the man over the labor, is stoned to death (1 Kings 12:18).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[3] now 'Adoram (probably Adoniram), the man over the labor, is stoned to death (1 Kings 12:18)'; 1Kgs 4:6, 5:14, 12:18 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:47.493Z"
+            }
+          }
         }
       ],
       "outside": [

@@ -56,7 +56,15 @@
           "where": "deeper[0]",
           "text": "The Bible's own name for the ten is the ten words (Deut 4:13)",
           "issue": "The BSB at Deut 4:13 reads 'the Ten Commandments'. 'Ten words' is the Hebrew wording, not what an English reader will find at the ref. claims[3] also says 'The Bible calls them the Ten Commandments', which contradicts deeper[0].",
-          "suggestedFix": "In Hebrew the Bible calls them the ten words (Deut 4:13; 10:4). Align claims[3]: 'Deuteronomy calls them the ten words, usually translated Ten Commandments, written on two tablets of stone.'"
+          "suggestedFix": "In Hebrew the Bible calls them the ten words (Deut 4:13; 10:4). Align claims[3]: 'Deuteronomy calls them the ten words, usually translated Ten Commandments, written on two tablets of stone.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[0] now 'In Hebrew the Bible calls them the ten words (Deut 4:13; 10:4), which English Bibles usually translate as the Ten Commandments'; claims[3] aligned and Deut 10:4 added; Deut 4:13, 10:4 read (BSB: Ten Commandments)",
+              "by": "opus",
+              "at": "2026-12-15T23:52:23.276Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -478,7 +486,15 @@
           "where": "body[2]",
           "text": "The Gospels say Jesus fasted forty days in the wilderness and was tempted by the devil three times",
           "issue": "Only Matthew (4:1-11) and Luke (4:1-13) give the three temptations and Jesus' answers; Mark 1:12-13 mentions the forty days of temptation without them, and John has no account.",
-          "suggestedFix": "Matthew and Luke say Jesus fasted forty days in the wilderness and was tempted by the devil three times."
+          "suggestedFix": "Matthew and Luke say Jesus fasted forty days in the wilderness and was tempted by the devil three times.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'The Gospels say' now 'Matthew and Luke say'; Mark 1:12-13 read (forty days, no three temptations)",
+              "by": "opus",
+              "at": "2026-12-15T23:52:23.913Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -644,14 +660,30 @@
           "where": "card",
           "text": "Every seventh year debts were canceled and servants freed",
           "issue": "Debt release falls in the fixed seventh year (Deut 15:1-2), but a Hebrew servant goes free after six years of his own service (Deut 15:12), not in a common seventh year for all.",
-          "suggestedFix": "Every seventh year debts were canceled, and Hebrew servants went free after six years of service."
+          "suggestedFix": "Every seventh year debts were canceled, and Hebrew servants went free after six years of service.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card now: debts canceled every seventh year, and Hebrew servants went free after six years of service; Deut 15:1-2, 15:12 read",
+              "by": "opus",
+              "at": "2026-12-15T23:52:24.380Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[0]",
           "text": "Hebrew servants go free in the seventh year too",
           "issue": "Deut 15:12 counts from the start of each servant's service ('serves you six years, then in the seventh year'), so this is not the same year as the debt release in 15:1.",
-          "suggestedFix": "A Hebrew servant goes free too, in the seventh year of service, and not with empty hands."
+          "suggestedFix": "A Hebrew servant goes free too, in the seventh year of service, and not with empty hands.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[0] now 'go free in their seventh year of service' (dropped 'too'); claims[2] says 'seventh year of service'; Deut 15:12-14 read",
+              "by": "opus",
+              "at": "2026-12-15T23:52:24.834Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -778,7 +810,15 @@
           "where": "body[2]",
           "text": "The gift ends in a meal.",
           "issue": "Deut 26:11 commands rejoicing with the Levite and the foreigner in all the good things God has given; it does not mention a meal or feast (the card's 'shares the feast' has the same issue). A feast is a reasonable inference from Deut 12:7 and 14:26, not what 26:11 says.",
-          "suggestedFix": "The gift ends in rejoicing. The farmer is to rejoice in every good thing God has given... Card: 'then rejoices with the Levite and the foreigner.'"
+          "suggestedFix": "The gift ends in rejoicing. The farmer is to rejoice in every good thing God has given... Card: 'then rejoices with the Levite and the foreigner.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[2] 'ends in a meal' now 'ends in joy'; card 'shares the feast' now 'rejoices with the Levite and the foreigner'; Deut 26:11 read",
+              "by": "opus",
+              "at": "2026-12-15T23:52:25.301Z"
+            }
+          }
         }
       ],
       "outside": [

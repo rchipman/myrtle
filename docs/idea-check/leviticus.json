@@ -306,21 +306,45 @@
           "where": "card",
           "text": "or a handful of flour",
           "issue": "Lev 5:11 has the worshiper bring a tenth of an ephah of fine flour; only a handful is burned by the priest (Lev 5:12).",
-          "suggestedFix": "'or a little fine flour'"
+          "suggestedFix": "'or a little fine flour'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card 'a handful of flour' now 'a little fine flour', matching body[2]; Lev 5:11-12 read (a tenth of an ephah brought, a handful burned)",
+              "by": "opus",
+              "at": "2026-12-15T23:51:26.837Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[1]",
           "text": "The offering stands in his place before God.",
           "issue": "Lev 1:4 says the animal is accepted on his behalf; whether hand-laying means substitution (rather than ownership or identification) is debated among interpreters.",
-          "suggestedFix": "'Many readers take this to mean the offering stands in his place before God.'"
+          "suggestedFix": "'Many readers take this to mean the offering stands in his place before God.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "substitution now 'Many readers take this to mean...'; Lev 1:4 read (accepted on his behalf)",
+              "by": "opus",
+              "at": "2026-12-15T23:51:27.293Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[1]",
           "text": "That is the offering Leviticus allows for a family that cannot afford a lamb.",
           "issue": "Luke 2:22-24 is the purification offering after childbirth, which is Lev 12:8, not the Lev 5:7 sin-offering provision quoted in this idea; the reader may link it to the wrong law.",
-          "suggestedFix": "'That is the offering Leviticus 12:8 allows a mother who cannot afford a lamb.' and add Lev 12:6-8 to whereToRead."
+          "suggestedFix": "'That is the offering Leviticus 12:8 allows a mother who cannot afford a lamb.' and add Lev 12:6-8 to whereToRead.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Luke's offering now tied to Leviticus 12, a mother who cannot afford a lamb; Lev 12:6-8 added to whereToRead; Lev 12:6-8, 5:7, Luke 2:22-24 read",
+              "by": "opus",
+              "at": "2026-12-15T23:51:27.753Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -511,14 +535,30 @@
           "where": "body[2]",
           "text": "After washing, shaving and waiting a week, the healed person comes back to the camp",
           "issue": "Lev 14:8-10: after the first washing and shaving he enters the camp, stays outside his tent seven days, shaves again on day 7, and brings offerings on day 8.",
-          "suggestedFix": "'After washing and shaving he may enter the camp, but stays outside his tent for a week; on the eighth day he brings his offerings.'"
+          "suggestedFix": "'After washing and shaving he may enter the camp, but stays outside his tent for a week; on the eighth day he brings his offerings.'",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "body[2] already reads: enters the camp, stays outside the tent a week, offerings on the eighth day; Lev 14:8-10 read, it matches",
+              "by": "opus",
+              "at": "2026-12-15T23:51:28.209Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[1]",
           "text": "which the law would make unclean",
           "issue": "Lev 13-14 do not say outright that touching a person with skin disease defiles; this is inferred from general rules like Lev 5:3 and later practice.",
-          "suggestedFix": "'which many readers understand the law to make unclean (compare Lev 5:3)'"
+          "suggestedFix": "'which many readers understand the law to make unclean (compare Lev 5:3)'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'which many readers understand the law to make unclean (compare Lev 5:3)'; Lev 5:3, Mark 1:41 read",
+              "by": "opus",
+              "at": "2026-12-15T23:51:28.662Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -592,7 +632,15 @@
           "where": "deeper[0]",
           "text": "the lawyer asks Jesus a follow-up",
           "issue": "In Luke 10:25-29 it is a separate scene: the lawyer asks about eternal life, he himself recites the two commands, then asks who his neighbor is. 'Follow-up' implies the scribe of Mark 12:28.",
-          "suggestedFix": "'In Luke, a lawyer who quotes these same two commands asks: who is my neighbor?'"
+          "suggestedFix": "'In Luke, a lawyer who quotes these same two commands asks: who is my neighbor?'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "no longer a follow-up: 'a lawyer who quotes these same two commands asks Jesus: who is my neighbor?'; Luke 10:25-29 read",
+              "by": "opus",
+              "at": "2026-12-15T23:51:29.115Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -648,7 +696,15 @@
           "where": "claims[3]",
           "text": "on the day of Pentecost, the Feast of Weeks",
           "issue": "Acts 2:1-4 names Pentecost only; identifying it with the Feast of Weeks comes from outside Acts (the fiftieth day of Lev 23:16 and later Jewish usage).",
-          "suggestedFix": "Add Lev 23:15-16 to the refs, or relabel 'consensus' with a source."
+          "suggestedFix": "Add Lev 23:15-16 to the refs, or relabel 'consensus' with a source.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "added Lev 23:15-16 (the fifty days to the offering of new grain) to claims[3] refs beside Acts 2:1-4; both read",
+              "by": "opus",
+              "at": "2026-12-15T23:51:29.563Z"
+            }
+          }
         }
       ],
       "outside": [

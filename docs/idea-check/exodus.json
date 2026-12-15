@@ -83,7 +83,15 @@
           "where": "body[0]",
           "text": "Three months after leaving Egypt",
           "issue": "Exod 19:1 says Israel arrived 'in the third month' (on the same/first day of it), i.e. about six or seven weeks after leaving on the 15th of the first month (Exod 12), not three months; claims[0] has it right.",
-          "suggestedFix": "In the third month after leaving Egypt, Israel camps before Mount Sinai."
+          "suggestedFix": "In the third month after leaving Egypt, Israel camps before Mount Sinai.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Three months after' now 'In the third month after', matching claims[0]; Exod 19:1 read",
+              "by": "opus",
+              "at": "2026-12-15T23:50:57.270Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -291,7 +299,15 @@
           "where": "card",
           "text": "four about loving him, six about loving neighbors",
           "issue": "The 4/6 split follows the Orthodox/Reformed numbering; Jewish tradition divides 5/5 and Catholic/Lutheran 3/7, as deeper[0] and claims[3] themselves explain. Exod 20 gives no division into tables.",
-          "suggestedFix": "God gives Israel ten words from Sinai: first about him, then about neighbors. They start with 'I brought you out of Egypt.'"
+          "suggestedFix": "God gives Israel ten words from Sinai: first about him, then about neighbors. They start with 'I brought you out of Egypt.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card drops the 4/6 split: 'first about loving him, then about loving neighbors'; Exod 20:1-17 and deeper[0] numbering read",
+              "by": "opus",
+              "at": "2026-12-15T23:50:57.981Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -406,7 +422,15 @@
           "where": "body[1]",
           "text": "This is the name to be remembered from generation to generation",
           "issue": "In Exod 3:15 the name 'forever... in every generation' is 'The LORD (YHWH), the God of your fathers', not the phrase 'I AM WHO I AM' of 3:14, though the two are linked.",
-          "suggestedFix": "God answers, 'I AM WHO I AM,' and then gives his name, the LORD, the God of their fathers: this is his name forever, to be remembered in every generation."
+          "suggestedFix": "God answers, 'I AM WHO I AM,' and then gives his name, the LORD, the God of their fathers: this is his name forever, to be remembered in every generation.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "the name 'forever... in every generation' is now the LORD, the God of their fathers, given after I AM WHO I AM; Exod 3:13-15 read",
+              "by": "opus",
+              "at": "2026-12-15T23:50:58.468Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -538,7 +562,15 @@
           "where": "body[1]",
           "text": "Each time Pharaoh bends, then hardens his heart again",
           "issue": "Pharaoh gives way only after frogs, flies, hail, locusts and darkness (8:8, 8:28, 9:27, 10:16-17, 10:24); after blood, gnats, livestock and boils he does not bend at all (7:22-23, 8:19, 9:7, 9:12).",
-          "suggestedFix": "Several times Pharaoh bends, then hardens his heart again."
+          "suggestedFix": "Several times Pharaoh bends, then hardens his heart again.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Each time' now 'Several times'; Exod 7:22-23, 8:8, 8:15, 8:19, 8:28, 9:7, 9:12, 9:27-28, 10:16-17, 10:24 read",
+              "by": "opus",
+              "at": "2026-12-15T23:50:58.981Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -671,7 +703,15 @@
           "where": "deeper[1]",
           "text": "This is a picture rather than a prediction",
           "issue": "John 19:36 itself frames the unbroken bones as Scripture 'fulfilled', and many traditions read the Passover as a divinely intended type; the flat 'rather than a prediction' states one reading as fact.",
-          "suggestedFix": "Exodus itself tells of a night in Egypt; the New Testament writers saw in it a pattern that pointed to Jesus, and John speaks of it as fulfilled."
+          "suggestedFix": "Exodus itself tells of a night in Egypt; the New Testament writers saw in it a pattern that pointed to Jesus, and John speaks of it as fulfilled.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "dropped 'a picture rather than a prediction'; now adds that John speaks of it as Scripture fulfilled; John 19:36 read",
+              "by": "opus",
+              "at": "2026-12-15T23:50:59.484Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -727,7 +767,15 @@
           "where": "body[2]",
           "text": "so bright that he covers it with a veil",
           "issue": "Exod 34:29-35 says the people were afraid and Moses veiled his face after speaking to them; it gives no reason, and Paul offers a different one (2 Cor 3:13).",
-          "suggestedFix": "Moses comes down with his face shining; the people are afraid, and afterward he covers it with a veil."
+          "suggestedFix": "Moses comes down with his face shining; the people are afraid, and afterward he covers it with a veil.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "veil no longer explained by brightness: the people are afraid, and after speaking to them he veils his face; Exod 34:29-35, 2Cor 3:13 read",
+              "by": "opus",
+              "at": "2026-12-15T23:50:59.996Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -874,7 +922,15 @@
           "where": "deeper[1]",
           "text": "Ezekiel later sees it leave the temple before the exile",
           "issue": "Ezekiel was already among the exiles (Ezek 1:1-3) and sees the glory leave in the sixth year of that exile (Ezek 8:1; 10:18-19; 11:23), before Jerusalem's fall, not before the exile.",
-          "suggestedFix": "Ezekiel later sees it leave the temple before Jerusalem falls (Ezek 10-11)."
+          "suggestedFix": "Ezekiel later sees it leave the temple before Jerusalem falls (Ezek 10-11).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'before the exile' now 'before Jerusalem falls'; Ezek 1:1-3, 8:1, 10:18-19, 11:23 read",
+              "by": "opus",
+              "at": "2026-12-15T23:51:00.496Z"
+            }
+          }
         }
       ],
       "outside": [],

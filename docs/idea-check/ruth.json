@@ -254,7 +254,15 @@
           "where": "body[2]",
           "text": "When Ruth asked why a foreigner like her",
           "issue": "Order of events: Ruth's question and Boaz's answer (Ruth 2:10-12) come right after his first instructions (2:8-9), before the meal (2:14) and the order to pull out stalks (2:15-16). Following 'Then he went further', the sentence reads as if she asked afterwards.",
-          "suggestedFix": "Move it earlier: 'When Ruth asked why a foreigner like her was treated so well, he said he had heard everything she had done for Naomi. Later he went further...' or start with 'Earlier, when Ruth asked...'"
+          "suggestedFix": "Move it earlier: 'When Ruth asked why a foreigner like her was treated so well, he said he had heard everything she had done for Naomi. Later he went further...' or start with 'Earlier, when Ruth asked...'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "question now placed earlier: 'Earlier, when Ruth asked why... he had said...'; Ruth 2:8-16 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:32.486Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -304,7 +312,15 @@
           "where": "body[1]",
           "text": "After meeting Boaz, she says God",
           "issue": "Reads as if Naomi met Boaz. It was Ruth who met him; Naomi speaks after Ruth tells her about him (Ruth 2:19-20). Also, the Hebrew of 2:20 is ambiguous: the kindness may be the LORD's or Boaz's. The BSB takes it as God's.",
-          "suggestedFix": "'After Ruth meets Boaz, Naomi blesses him by the LORD, \"who has not withdrawn His kindness from the living or the dead\".'"
+          "suggestedFix": "'After Ruth meets Boaz, Naomi blesses him by the LORD, \"who has not withdrawn His kindness from the living or the dead\".'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'After Ruth meets Boaz, Naomi blesses him by the LORD, who has not withdrawn His kindness...' (BSB reading kept); Ruth 2:19-20 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:32.951Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -537,7 +553,15 @@
           "where": "deeper[1]",
           "text": "Later writers also used redeemer language for God. In Exodus",
           "issue": "Exodus (Exod 6:6) is set before the judges period of Ruth and comes earlier in the canon, so 'later' does not fit; claims[4] repeats 'Later biblical writers' with the Exod 6:6 ref.",
-          "suggestedFix": "'Other biblical writers also use redeemer language for God...' and in claims[4]: 'Elsewhere the Bible describes God as Israel's redeemer.'"
+          "suggestedFix": "'Other biblical writers also use redeemer language for God...' and in claims[4]: 'Elsewhere the Bible describes God as Israel's redeemer.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Later writers also used' now 'Other biblical writers also use'; claims[4] now 'Elsewhere the Bible describes God as Israel's redeemer'; Exod 6:6 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:33.410Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -722,7 +746,15 @@
           "where": "deeper[0]",
           "text": "The town does not praise Boaz first.",
           "issue": "At the gate the elders and all the people did bless Boaz first (Ruth 4:11-12). It is the women of 4:14-15 who praise the LORD and Ruth's love rather than Boaz.",
-          "suggestedFix": "'The women do not praise Boaz. They praise God and speak of Ruth's love for Naomi.'"
+          "suggestedFix": "'The women do not praise Boaz. They praise God and speak of Ruth's love for Naomi.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'The town does not praise Boaz first' now 'The women do not praise Boaz'; Ruth 4:11-15 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:33.869Z"
+            }
+          }
         }
       ],
       "outside": [],
@@ -749,7 +781,15 @@
           "where": "body[2]",
           "text": "Ruth is one of five women Matthew names.",
           "issue": "Matthew mentions five women but names four; Bathsheba appears only as 'Uriah's wife' (Matt 1:6). claims[1] says 'names five women'. deeper[0] asks why Matthew 'names five women', but its second view treats four of them as preparing for Mary, the fifth, so the debate really concerns the four before Mary.",
-          "suggestedFix": "body[2]: 'Ruth is one of five women Matthew mentions (Bathsheba only as Uriah's wife).' deeper[0]: 'Readers differ on why Matthew includes four women before Mary.' claims[1]: 'mentions five women'."
+          "suggestedFix": "body[2]: 'Ruth is one of five women Matthew mentions (Bathsheba only as Uriah's wife).' deeper[0]: 'Readers differ on why Matthew includes four women before Mary.' claims[1]: 'mentions five women'.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[2] now 'five women Matthew mentions', Bathsheba unnamed as Uriah's wife; deeper[0] 'four women before Mary'; claims[1] 'mentions five women'; Matt 1:3-6, 1:16 read",
+              "by": "opus",
+              "at": "2026-12-15T23:54:34.325Z"
+            }
+          }
         }
       ],
       "outside": [

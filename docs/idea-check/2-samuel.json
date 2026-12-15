@@ -94,7 +94,15 @@
           "where": "body[1]",
           "text": "David mourns each of them",
           "issue": "David publicly mourns Abner (2 Sam 3:31-35). For Ish-bosheth he executes the murderers and buries the head in Abner's tomb (4:9-12), but the text records no mourning.",
-          "suggestedFix": "'David mourns Abner and punishes Ish-bosheth's killers...'"
+          "suggestedFix": "'David mourns Abner and punishes Ish-bosheth's killers...'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'David mourns Abner and punishes Ish-bosheth's killers'; 2Sam 3:31-39 and 4:9-12 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:03.748Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -508,21 +516,45 @@
           "where": "body[2]",
           "text": "buries them in the family tomb",
           "issue": "2 Sam 21:13 says the bones of the seven were gathered, but 21:14 names only Saul and Jonathan as buried in Kish's tomb at Zela. The burial place of the seven is not stated in the Hebrew text.",
-          "suggestedFix": "'He gathers the bones of the seven, and buries Saul and Jonathan in the family tomb of Kish.'"
+          "suggestedFix": "'He gathers the bones of the seven, and buries Saul and Jonathan in the family tomb of Kish.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[2] now 'gathers the bones of Saul, Jonathan and the seven, and buries Saul and Jonathan in the family tomb of Kish'; card's 'until David buries them' now 'until David gathers their bones'; 2Sam 21:12-14 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:04.414Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "claims[4]",
           "text": "David buried the bones of Saul, Jonathan and the seven",
           "issue": "Same issue: 21:13-14 has the seven gathered, not explicitly buried with Saul and Jonathan.",
-          "suggestedFix": "'David gathered the bones of the seven and buried Saul and Jonathan in Kish's tomb; then God answered prayers for the land.'"
+          "suggestedFix": "'David gathered the bones of the seven and buried Saul and Jonathan in Kish's tomb; then God answered prayers for the land.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[4] now 'David gathered the bones of Saul, Jonathan and the seven, and buried Saul and Jonathan in Kish's tomb. After that God answered...'; 2Sam 21:13-14 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:04.881Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "card",
           "text": "die for his broken oath",
           "issue": "The oath was sworn by Israel's leaders in Joshua's day (Josh 9:15; 2 Sam 21:2). Saul broke it; he did not swear it.",
-          "suggestedFix": "'die because Saul broke Israel's oath to the Gibeonites'"
+          "suggestedFix": "'die because Saul broke Israel's oath to the Gibeonites'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card now 'die because Saul broke Israel's oath'; 2Sam 21:2 read",
+              "by": "opus",
+              "at": "2026-12-15T23:56:05.346Z"
+            }
+          }
         }
       ],
       "outside": [

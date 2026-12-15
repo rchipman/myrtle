@@ -35,7 +35,15 @@
           "where": "claims[7]",
           "text": "twelve loaves replaced every Sabbath and normally eaten only by priests",
           "issue": "Labelled consensus and sourced to Wikipedia, but Lev 24:5-9 states all of it directly (twelve loaves v5, every Sabbath v8, belongs to Aaron and his sons v9); deeper[1] even cites Lev 24:5-9.",
-          "suggestedFix": "Relabel as scripture with refs ['Lev 24:5-9'] and drop the Wikipedia source."
+          "suggestedFix": "Relabel as scripture with refs ['Lev 24:5-9'] and drop the Wikipedia source.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "relabeled scripture with refs Lev 24:5-9 (twelve loaves v5, every Sabbath v8, Aaron and sons v9 read); wikipedia-showbread kept since the brief says not to remove sources",
+              "by": "opus",
+              "at": "2026-12-15T23:55:39.405Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -154,7 +162,15 @@
           "where": "claims[6].position[1]",
           "text": "Shiloh, where Samuel was born to serve",
           "issue": "Reads as if Samuel was born at Shiloh; 1 Sam 1:19-20 has Hannah conceive after the family returns home to Ramah, and she brings him to Shiloh only after weaning (1:24).",
-          "suggestedFix": "'...points instead to Shiloh, where Samuel was dedicated to serve.'"
+          "suggestedFix": "'...points instead to Shiloh, where Samuel was dedicated to serve.'",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "claims[6] positions no longer mention Shiloh or 'born to serve'; nothing to fix",
+              "by": "opus",
+              "at": "2026-12-15T23:55:39.872Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -406,14 +422,30 @@
           "where": "body[1]",
           "text": "Saul's armor is too heavy",
           "issue": "1 Sam 17:39 says David could not walk in it because he was not used to it; weight is not mentioned.",
-          "suggestedFix": "'David is not used to Saul's armor and cannot walk in it, so he takes it off.'"
+          "suggestedFix": "'David is not used to Saul's armor and cannot walk in it, so he takes it off.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'David is not used to Saul's armor and cannot walk in it, so he takes it off.'; 1Sam 17:38-39 read",
+              "by": "opus",
+              "at": "2026-12-15T23:55:40.338Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "claims[5]",
           "text": "2 Samuel 21:19, says Goliath of Gath was killed by Elhanan",
           "issue": "The BSB the app shows reads 'killed the brother of Goliath' in 2 Sam 21:19; only the Hebrew Masoretic text lacks 'the brother of'. As written the claim contradicts the verse the reader will open.",
-          "suggestedFix": "'In the Hebrew text, 2 Samuel 21:19 says Elhanan of Bethlehem killed Goliath the Gittite (the BSB adds the brother of, following 1 Chr 20:5)...'"
+          "suggestedFix": "'In the Hebrew text, 2 Samuel 21:19 says Elhanan of Bethlehem killed Goliath the Gittite (the BSB adds the brother of, following 1 Chr 20:5)...'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claim now 'In the Hebrew text, 2 Samuel 21:19 says Goliath of Gath was killed by Elhanan'; BSB 2Sam 21:19 reads 'the brother of Goliath', and position 1 already says the BSB follows 1 Chr 20:5",
+              "by": "opus",
+              "at": "2026-12-15T23:55:40.808Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -569,7 +601,15 @@
           "where": "body[2]",
           "text": "They grab the best meat before it is offered to God",
           "issue": "1 Sam 2:13-16 says their servant took whatever the fork brought up and demanded raw meat before the fat was burned; 'best meat' is not in the text.",
-          "suggestedFix": "'They seize meat for themselves, even before the fat has been burned to God, and treat the offering with contempt.'"
+          "suggestedFix": "'They seize meat for themselves, even before the fat has been burned to God, and treat the offering with contempt.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'They take meat for themselves, even before the fat is burned to God'; 1Sam 2:13-17 read",
+              "by": "opus",
+              "at": "2026-12-15T23:55:41.268Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -950,7 +990,15 @@
           "where": "claims[7]",
           "text": "Chileab in 2 Samuel and Daniel in 1 Chronicles",
           "issue": "Labelled consensus and sourced to Wikipedia, but it is stated directly in 2 Sam 3:3 and 1 Chr 3:1.",
-          "suggestedFix": "Relabel as scripture with refs ['2Sam 3:3', '1Chr 3:1']."
+          "suggestedFix": "Relabel as scripture with refs ['2Sam 3:3', '1Chr 3:1'].",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "relabeled scripture with refs 2Sam 3:3, 1Chr 3:1 (both read); wikipedia-abigail kept",
+              "by": "opus",
+              "at": "2026-12-15T23:55:41.730Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1431,7 +1479,15 @@
           "where": "deeper[1]",
           "text": "The battle in chapter 4 was fought near the same place, Ebenezer",
           "issue": "The text gives the same name, but the ch 4 camp is opposite the Philistines at Aphek (4:1) while Samuel's stone stands between Mizpah and Shen (7:12); most readers take them as different places linked by the name (claims[6] itself says the site is uncertain).",
-          "suggestedFix": "'The Israelite camp before the defeat in chapter 4 was also called Ebenezer (1 Sam 4:1). The name turns a memory of defeat into a memory of help.'"
+          "suggestedFix": "'The Israelite camp before the defeat in chapter 4 was also called Ebenezer (1 Sam 4:1). The name turns a memory of defeat into a memory of help.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'The Israelite camp before the defeat in chapter 4 was also called Ebenezer (1 Sam 4:1). The name turns a memory of defeat into a memory of help.' Neutral on whether it is the same site; 1Sam 4:1, 7:12 read",
+              "by": "opus",
+              "at": "2026-12-15T23:55:42.198Z"
+            }
+          }
         }
       ],
       "outside": [
