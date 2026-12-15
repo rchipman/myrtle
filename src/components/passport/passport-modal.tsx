@@ -44,6 +44,7 @@ export function MiniPassport({
   of,
   openAt,
   openPage,
+  openOnHash,
   look,
   tilt = -2,
   width = MINI,
@@ -64,6 +65,8 @@ export function MiniPassport({
   openAt: number;
   /** On a phone, the page it opens at: the reader's arc's (2 is the first arc). */
   openPage?: number;
+  /** Opens by itself when the address ends in this hash (#passport), so a review or a link lands on it open. */
+  openOnHash?: string;
   /** The path's look (leather, emblem, border), for the shelf on My Journey. */
   look?: string;
   /** How crooked it lies where it was set down, in degrees. */
@@ -80,6 +83,7 @@ export function MiniPassport({
       // the back cover
       pages={(arcs ?? ARCS).length + 5}
       openPage={openPage ?? (arcs ? openingPage(arcs) : 2 * openAt)}
+      openOnHash={openOnHash}
       tilt={tilt}
       width={width}
       cover={
@@ -134,7 +138,10 @@ export function LiftBook({
   below = under ? 72 : 0,
   pages,
   openPage,
+  openOnHash,
 }: {
+  /** Opens by itself when the address ends in this hash. */
+  openOnHash?: string;
   /** Its page count, cover to back cover: given, a phone shows one page at
    * a time (below 700px wide), turned by arrows, swipe or the arrow keys,
    * and the book is drawn a page at a time (passport-fits-phone). */
@@ -231,7 +238,10 @@ export function LiftBook({
           (window.innerWidth - 24) / (w * 2),
           (window.innerHeight - 48 - 2 * below) / h,
         );
+  // opened by the address's hash: straight to the page, no lift or riffle
+  const quick = useRef(false);
   const reduce = () =>
+    quick.current ||
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const show = () => {
@@ -266,6 +276,7 @@ export function LiftBook({
       start,
     );
     later(Math.max(reduce() ? 0 : 480, start + t), () => setSettled(true));
+    quick.current = false;
   };
   const hide = () => {
     if (phase !== "up") return;
@@ -289,6 +300,20 @@ export function LiftBook({
     if (phase !== "up") return;
     riffle(Math.max(0, Math.min(last, to))); // the same page: no turn
   };
+  // a link or a review with the hash lands on the book already open, once
+  // the reader's progress has loaded (so the latest show, with their page)
+  const showNow = useRef(show);
+  useEffect(() => {
+    showNow.current = show;
+  });
+  useEffect(() => {
+    if (!openOnHash || location.hash !== `#${openOnHash}`) return;
+    const t = setTimeout(() => {
+      quick.current = true;
+      showNow.current();
+    }, 300);
+    return () => clearTimeout(t);
+  }, [openOnHash]);
   /** Where a swipe began. */
   const swipe = useRef<{ x: number; y: number } | null>(null);
 

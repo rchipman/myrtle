@@ -102,6 +102,7 @@ export function PathPassportButton() {
         of={of}
         arcs={arcs ?? undefined}
         openAt={arcs ? openingSpread(arcs) : 1}
+        openOnHash="passport"
         tilt={0}
         width={W}
         won={passportWon(!!p?.finished, tier)}
