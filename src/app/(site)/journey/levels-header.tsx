@@ -168,7 +168,7 @@ export function LevelUp({ xp }: { xp: number }) {
         "mt-6 flex flex-col items-center gap-4 px-6 py-6 text-center",
       )}
     >
-      <p className="type-kicker text-gilt">Level {level}</p>
+      <p className="type-kicker text-ink-muted">Level {level}</p>
       <p className="type-headline-m">{here.place}</p>
       <p className="font-ui text-sm text-ink-muted">
         New portraits to choose from
