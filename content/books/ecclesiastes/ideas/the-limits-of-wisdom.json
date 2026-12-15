@@ -65,17 +65,26 @@
       "text": "What does “do not be overly righteous” mean?",
       "certainty": "debated",
       "refs": ["Eccl 7:16-18"],
-      "sources": ["wikipedia-ecclesiastes-7"],
+      "sources": [
+        "wikipedia-ecclesiastes-7",
+        "keil-delitzsch-ecclesiastes-7",
+        "cambridge-bible-ecclesiastes-7",
+        "gill-ecclesiastes-7"
+      ],
       "positions": [
         {
           "label": "A middle way",
-          "text": "Some read it as advice to avoid both extremes, neither too wise and righteous nor too foolish and wicked, and the one who fears God will escape the harm of both.",
-          "sources": ["wikipedia-ecclesiastes-7"]
+          "text": "Some read it as advice to avoid both extremes, neither too wise and righteous nor too foolish and wicked, and the one who fears God will escape the harm of both. Franz Delitzsch read it as a warning against extremes on the side of good as well as evil, and the Cambridge Bible likens it to the Greek maxim “nothing in excess.”",
+          "sources": [
+            "keil-delitzsch-ecclesiastes-7",
+            "cambridge-bible-ecclesiastes-7",
+            "wikipedia-ecclesiastes-7"
+          ]
         },
         {
           "label": "A warning against showy piety",
-          "text": "Others read it as a warning against self-righteousness, trying to look holier or wiser than anyone can be, since no one on earth does good and never sins (7:20).",
-          "sources": ["wikipedia-ecclesiastes-7"]
+          "text": "Others, like John Gill, read it as a warning against a show of righteousness, wanting to be thought holier than others, since no one on earth does good and never sins (7:20).",
+          "sources": ["gill-ecclesiastes-7", "wikipedia-ecclesiastes-7"]
         }
       ]
     },
@@ -83,17 +92,24 @@
       "text": "How does the Teacher fit with Proverbs?",
       "certainty": "debated",
       "refs": ["Eccl 7:15", "Prov 10:27"],
-      "sources": ["wikipedia-ecclesiastes"],
+      "sources": [
+        "wikipedia-ecclesiastes",
+        "cambridge-bible-ecclesiastes-7",
+        "pulpit-ecclesiastes-7"
+      ],
       "positions": [
         {
           "label": "Pushing back",
-          "text": "Many modern scholars see Ecclesiastes, like Job, pushing against the neat promise that the righteous prosper. It is the wisdom book most doubtful of wisdom itself.",
-          "sources": ["wikipedia-ecclesiastes"]
+          "text": "Many modern scholars see Ecclesiastes, like Job, pushing against the neat promise that the righteous prosper. It is the wisdom book most doubtful of wisdom itself. The Cambridge Bible sees in 7:15 an apparent turning upside down of the right sharing of good and evil, the same problem the Book of Job takes up.",
+          "sources": [
+            "wikipedia-ecclesiastes",
+            "cambridge-bible-ecclesiastes-7"
+          ]
         },
         {
           "label": "Two sides of one wisdom",
-          "text": "Others note that the Teacher still says wisdom beats folly (2:13) and that it goes well with those who fear God (8:12). On this reading he tests the proverbs against life without throwing them out, with a firm belief in God’s justice.",
-          "sources": ["wikipedia-ecclesiastes"]
+          "text": "Others note that the Teacher still says wisdom beats folly (2:13) and that it goes well with those who fear God (8:12). On this reading he tests the proverbs against life without throwing them out. The Pulpit Commentary held that 7:15 does not show he doubted that God rewards and punishes in this life; he only records what he had seen.",
+          "sources": ["pulpit-ecclesiastes-7", "wikipedia-ecclesiastes"]
         }
       ]
     }

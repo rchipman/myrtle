@@ -548,6 +548,12 @@
                 "note": "'Largely set aside' and 'most Jewish readers' replace the flat statement; leaves room for Pirkei de-Rabbi Eliezer.",
                 "at": "2026-12-15T18:25:01.287Z"
               }
+            },
+            "3": {
+              "action": "stale",
+              "note": "Already softened before this pass: deeper[0] and position 0 now say Rabbinic Judaism 'largely set aside' fallen-angel stories and 'most Jewish readers' kept to the king, as the finding asked.",
+              "by": "opus",
+              "at": "2026-12-15T20:42:22.662Z"
             }
           }
         },
@@ -566,7 +572,15 @@
             "publisher": "Doubleday",
             "year": 2000
           },
-          "suggestedSourceExistingId": "wikipedia-isaiah"
+          "suggestedSourceExistingId": "wikipedia-isaiah",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "'Older myth' position now cites Laura Quick, Vetus Testamentum 68 (2018, ORA accepted manuscript), who surveys the Ugaritic Athtar parallel (Wyatt, Heiser) and Sweeney's reading of the poem as satire on Sargon II's death; Athtar and Sweeney named in the text.",
+              "by": "opus",
+              "at": "2026-12-15T20:42:23.427Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-isaiah-14", "wikipedia-lucifer"]
@@ -715,7 +729,15 @@
             "title": "",
             "note": "no confident source; check Sefaria for the Mekhilta de-Rabbi Yishmael on Exod 15:25, which is likely the origin"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Now cites Rashi on 2 Kings 20:7 ('a miracle within a miracle') and its source, Mekhilta DeRabbi Yishmael, Vayassa 1:17 (R. Shimon b. Gamliel on Isa 38:21), both on Sefaria; text names Rashi.",
+              "by": "opus",
+              "at": "2026-12-15T20:42:23.950Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -894,7 +916,15 @@
             "title": "",
             "note": "no confident source; check the Isaiah 40-66 section author in the Oxford Bible Commentary (Barton and Muddiman, eds., OUP 2001) and Goldingay's Isaiah commentary"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Dropped Goldingay (no page opened), Barton and Muddiman (OBC editors). The community-of-Israel view now names John Skinner (Cambridge Bible, Isa 42 and 49:3) and Ralph Marcus (HTR 1937, 'the first Servant-poem describes the people of Israel').",
+              "by": "opus",
+              "at": "2026-12-15T20:42:24.468Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",

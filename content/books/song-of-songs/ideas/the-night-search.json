@@ -53,17 +53,27 @@
       "text": "Are the night searches real or dreams?",
       "certainty": "debated",
       "refs": ["Song 3:1", "Song 5:2"],
-      "sources": ["wikipedia-song-of-songs"],
+      "sources": [
+        "wikipedia-song-of-songs",
+        "cambridge-bible-song-of-songs-3",
+        "clarke-song-of-songs-3"
+      ],
       "positions": [
         {
           "label": "Dreams",
-          "text": "Both searches begin in bed at night, and 5:2 says “I sleep, but my heart is awake,” so many read them as dreams of longing and fear of loss.",
-          "sources": ["wikipedia-song-of-songs", "wikipedia-song-of-songs-3"]
+          "text": "Both searches begin in bed at night, and 5:2 says “I sleep, but my heart is awake,” so many read them as dreams of longing. The Cambridge Bible and Franz Delitzsch read both that way.",
+          "sources": [
+            "cambridge-bible-song-of-songs-3",
+            "cambridge-bible-song-of-songs-5",
+            "keil-delitzsch-song-of-songs-3",
+            "keil-delitzsch-song-of-songs-5",
+            "wikipedia-song-of-songs-3"
+          ]
         },
         {
           "label": "Real nights",
-          "text": "Others read them as real nights in the city: she really refused, changed her mind, and went out looking. The poem leaves it open.",
-          "sources": ["wikipedia-song-of-songs-5"]
+          "text": "Others read them as real nights in the city. Adam Clarke took the first that way: she rose, asked the city guards, and kept looking until she found him. The poem leaves it open.",
+          "sources": ["clarke-song-of-songs-3", "wikipedia-song-of-songs-5"]
         }
       ]
     }

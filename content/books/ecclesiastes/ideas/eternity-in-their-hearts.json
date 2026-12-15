@@ -57,18 +57,30 @@
       "sources": [
         "wikipedia-ecclesiastes",
         "wikipedia-ecclesiastes-3",
-        "wikipedia-ecclesiastes-12"
+        "wikipedia-ecclesiastes-12",
+        "cambridge-bible-ecclesiastes-3",
+        "ellicott-ecclesiastes-3",
+        "poole-ecclesiastes-3",
+        "ellicott-ecclesiastes-12"
       ],
       "positions": [
         {
           "label": "No one can know",
-          "text": "Many modern readers take “Who knows?” as an honest doubt: from under the sun, people and beasts look alike in death, and no one can see beyond it.",
-          "sources": ["wikipedia-ecclesiastes", "wikipedia-ecclesiastes-3"]
+          "text": "Many readers take “Who knows?” as an honest doubt: from under the sun, people and beasts look alike in death, and no one can see beyond it. The Cambridge Bible calls the question strictly sceptical, neither denying nor affirming that the spirit rises.",
+          "sources": [
+            "cambridge-bible-ecclesiastes-3",
+            "ellicott-ecclesiastes-3",
+            "wikipedia-ecclesiastes-3"
+          ]
         },
         {
           "label": "The spirit returns to God",
-          "text": "Others read 3:21 beside 12:7, where the dust returns to the ground and the spirit returns to God who gave it. On this reading the Teacher’s question is answered by the end of the book.",
-          "sources": ["wikipedia-ecclesiastes-12"]
+          "text": "Others read 3:21 beside 12:7, where the dust returns to the ground and the spirit returns to God who gave it. Matthew Poole said the Teacher knew the answer and states it there, and Ellicott’s commentary says that by 12:7 he has risen above the doubts of 3:21.",
+          "sources": [
+            "poole-ecclesiastes-3",
+            "ellicott-ecclesiastes-12",
+            "wikipedia-ecclesiastes-12"
+          ]
         }
       ]
     }

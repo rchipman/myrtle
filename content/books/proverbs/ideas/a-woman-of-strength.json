@@ -53,7 +53,7 @@
     {
       "text": "Proverbs 31:10-31 is an alphabetic acrostic, one of about a dozen in the Bible; counts vary.",
       "certainty": "consensus",
-      "sources": ["wikipedia-proverbs-31"]
+      "sources": ["isbe-acrostic", "wikipedia-proverbs-31"]
     },
     {
       "text": "In Jewish tradition Eshet Chayil is sung at the Shabbat dinner, after Shalom Aleichem and before Kiddush.",
@@ -64,17 +64,25 @@
       "text": "Who the woman of strength is, and how to use the poem, is read in different ways.",
       "certainty": "debated",
       "refs": ["Prov 31:10-31"],
-      "sources": ["wikipedia-proverbs-31"],
+      "sources": [
+        "pulpit-proverbs-31",
+        "workingpreacher-proverbs-31",
+        "wikipedia-proverbs-31"
+      ],
       "positions": [
         {
           "label": "An ideal wife",
-          "text": "Many read her as a portrait of the ideal wife; Kenneth Aitken notes it is fitting that a book warning against the adulteress ends by pointing young men to the ideal wife.",
-          "sources": ["wikipedia-proverbs-31"]
+          "text": "Many read her as a portrait of the ideal wife; the Pulpit Commentary calls her “an ideal woman” and “the perfect housewife,” and Kenneth Aitken notes it is fitting that a book warning against the adulteress ends by pointing young men to the ideal wife.",
+          "sources": ["pulpit-proverbs-31", "wikipedia-proverbs-31"]
         },
         {
           "label": "Wisdom personified",
           "text": "Some read her as Wisdom herself, or as a picture of a class of women in Israel, Persia or the Greek world.",
-          "sources": ["wikipedia-proverbs-31"]
+          "sources": [
+            "workingpreacher-proverbs-31",
+            "theology-of-work-proverbs-31",
+            "wikipedia-proverbs-31"
+          ]
         },
         {
           "label": "A model, or a burden?",

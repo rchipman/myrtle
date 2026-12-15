@@ -59,22 +59,36 @@
       "text": "Who is the Shulammite?",
       "certainty": "debated",
       "refs": ["Song 6:13"],
-      "sources": ["wikipedia-shulammite", "wikipedia-song-of-songs-6"],
+      "sources": [
+        "wikipedia-shulammite",
+        "wikipedia-song-of-songs-6",
+        "ubs-handbook-song-of-songs-6-13",
+        "biblegateway-encyclopedia-shulammite"
+      ],
       "positions": [
         {
           "label": "A woman from Shunem",
-          "text": "Many scholars take Shulammite as another form of Shunammite, a woman from Shunem, a village north of Jezreel.",
-          "sources": ["wikipedia-shulammite"]
+          "text": "Many scholars take Shulammite as another form of Shunammite, a woman from Shunem, a village north of Jezreel. The Cambridge Bible and the Pulpit Commentary both read it so, and the old Greek translation already has “the Shunammite.”",
+          "sources": [
+            "cambridge-bible-song-of-songs-6",
+            "pulpit-song-of-songs-6",
+            "biblegateway-encyclopedia-shulammite",
+            "wikipedia-shulammite"
+          ]
         },
         {
           "label": "A woman from Jerusalem",
           "text": "Some link Shulem with Salem, an old name for Jerusalem.",
-          "sources": ["wikipedia-shulammite"]
+          "sources": ["wikipedia-shulammite", "gotquestions-shulammite"]
         },
         {
           "label": "A bride’s name",
-          "text": "Others hear it as a feminine of Solomon, both from the word for peace, so it may be a title for the bride: “Mrs. Solomon” or “the peaceful one.”",
-          "sources": ["wikipedia-shulammite"]
+          "text": "Others hear it as a feminine of Solomon, a title for the bride. The Encyclopedia of the Bible notes it could be read Shelomith, “Solomoness” or “princess,” and Franz Delitzsch thought the poet shaped her name to match Solomon’s.",
+          "sources": [
+            "biblegateway-encyclopedia-shulammite",
+            "keil-delitzsch-song-of-songs-6",
+            "wikipedia-shulammite"
+          ]
         }
       ]
     }

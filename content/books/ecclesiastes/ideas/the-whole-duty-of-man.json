@@ -8,7 +8,7 @@
     "The Teacher’s words end where they began: “Futility of futilities,” says the Teacher. “Everything is futile!” Then a new voice speaks about him. The Teacher was wise, it says, and taught the people knowledge. He weighed, searched out and arranged many proverbs, and looked for delightful sayings and true words.",
     "The words of the wise are like goads, the sharp sticks used to drive oxen, and like nails driven firmly in, given by one Shepherd. And, my son, be warned: there is no end to the making of many books, and much study wearies the body.",
     "When all has been heard, the conclusion is this: Fear God and keep His commandments, for this is the whole duty of man. God will bring every deed into judgment, with every hidden thing, whether good or evil.",
-    "Readers differ on these last verses. Since Samuel ibn Tibbon in the 1200s, many have heard a second voice, a narrator framing the Teacher’s words. Most modern commentators think a later scribe added 12:9-14. Others think the author wrote the frame himself, and that it states what the book was teaching all along."
+    "Readers differ on these last verses. Since Samuel ibn Tibbon in the 1200s, many have heard a second voice, a narrator framing the Teacher’s words. Many modern commentators think a later hand added 12:9-14, as a word of witness like the close of John’s Gospel (John 21:24). Others think the author wrote the frame himself, and that it states what the book was teaching all along."
   ],
   "heads": ["Goads and nails", "Fear God", "Who wrote the ending?"],
   "verses": ["Eccl 12:9", "Eccl 12:11", "Eccl 12:13", "Eccl 12:12"],
@@ -65,17 +65,24 @@
       "text": "Who wrote the epilogue, 12:9-14?",
       "certainty": "debated",
       "refs": ["Eccl 12:9-14"],
-      "sources": ["wikipedia-ecclesiastes"],
+      "sources": [
+        "wikipedia-ecclesiastes",
+        "cambridge-bible-ecclesiastes-12",
+        "ellicott-ecclesiastes-12"
+      ],
       "positions": [
         {
           "label": "A later hand",
-          "text": "Most, though not all, modern commentators see the epilogue as added by a later scribe, some think to make the book safer and more orthodox. Samuel ibn Tibbon (died 1230) first proposed that it was added.",
-          "sources": ["wikipedia-ecclesiastes"]
+          "text": "Most, though not all, modern commentators see the epilogue as added by a later scribe, some think to make the book safer and more orthodox. E. H. Plumptre in the Cambridge Bible read it as a later word of approval, like John 21:24. Samuel ibn Tibbon (died 1230) first proposed that it was added.",
+          "sources": [
+            "wikipedia-ecclesiastes",
+            "cambridge-bible-ecclesiastes-12"
+          ]
         },
         {
           "label": "The author’s own frame",
-          "text": "Others think the original author wrote it, framing the Teacher’s words with a narrator’s voice from 1:1 to 12:14, and that fearing God is what the book has taught all along (3:14, 5:7, 8:12).",
-          "sources": ["wikipedia-ecclesiastes"]
+          "text": "Others think the original author wrote it, framing the Teacher’s words with a narrator’s voice from 1:1 to 12:14, and that fearing God is what the book has taught all along (3:14, 5:7, 8:12). Ellicott’s commentary takes the epilogue as part of the book, the writer now speaking in his own name.",
+          "sources": ["wikipedia-ecclesiastes", "ellicott-ecclesiastes-12"]
         }
       ]
     }

@@ -55,17 +55,22 @@
       "text": "What is the poem of times saying?",
       "certainty": "debated",
       "refs": ["Eccl 3:1-8"],
-      "sources": ["wikipedia-ecclesiastes-3", "wikipedia-ecclesiastes"],
+      "sources": [
+        "wikipedia-ecclesiastes-3",
+        "wikipedia-ecclesiastes",
+        "gill-ecclesiastes-3",
+        "pulpit-ecclesiastes-3"
+      ],
       "positions": [
         {
           "label": "God’s good order",
-          "text": "Some read it as comfort: every event comes in its time under God’s care, and the poem affirms the beauty of the life God has given. The next lines say He has made everything beautiful in its time (3:11).",
-          "sources": ["wikipedia-ecclesiastes-3"]
+          "text": "Some read it as comfort: every event comes in its time under God’s care, and the poem affirms the beauty of the life God has given. John Gill took every time as foreordained by God, and the next lines say He has made everything beautiful in its time (3:11).",
+          "sources": ["gill-ecclesiastes-3", "wikipedia-ecclesiastes-3"]
         },
         {
           "label": "Times no one chooses",
-          "text": "Others hear a sober note: no one controls when they are born or die, and people cannot see the deeper purpose behind the times. The question that follows, what the worker gains (3:9), points that way.",
-          "sources": ["wikipedia-ecclesiastes-3"]
+          "text": "Others hear a sober note: no one controls when they are born or die, and people cannot see the deeper purpose behind the times. The question that follows, what the worker gains (3:9), points that way; the Pulpit Commentary answers it “None.”",
+          "sources": ["pulpit-ecclesiastes-3", "wikipedia-ecclesiastes-3"]
         }
       ]
     }

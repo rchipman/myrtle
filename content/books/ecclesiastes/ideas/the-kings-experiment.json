@@ -78,12 +78,21 @@
       "text": "Is Ecclesiastes a book of despair or of joy?",
       "certainty": "debated",
       "refs": ["Eccl 2:17", "Eccl 2:24"],
-      "sources": ["wikipedia-ecclesiastes", "hinlicky-luther-ecclesiastes"],
+      "sources": [
+        "wikipedia-ecclesiastes",
+        "hinlicky-luther-ecclesiastes",
+        "biblegateway-encyclopedia-wisdom-of-solomon",
+        "ellicott-ecclesiastes-1"
+      ],
       "positions": [
         {
           "label": "A book of despair",
-          "text": "Some readers find it deeply pessimistic: the Teacher hates life and praises the dead. Herman Melville called it “the fine hammered steel of woe.” Some scholars think the later Jewish books Wisdom of Solomon and Sirach push back against its sense of futility.",
-          "sources": ["wikipedia-ecclesiastes", "gutenberg-moby-dick"]
+          "text": "Some readers find it deeply pessimistic: the Teacher hates life and praises the dead. Herman Melville called it “the fine hammered steel of woe.” Some scholars think the later Jewish book the Wisdom of Solomon was written partly to answer its despair.",
+          "sources": [
+            "wikipedia-ecclesiastes",
+            "gutenberg-moby-dick",
+            "biblegateway-encyclopedia-wisdom-of-solomon"
+          ]
         },
         {
           "label": "A preacher of joy",
@@ -92,8 +101,8 @@
         },
         {
           "label": "A search still under way",
-          "text": "Another reading treats its clashing verdicts as steps in a search, sayings meant to provoke thought rather than settle it, with the verdict coming only at the end.",
-          "sources": ["wikipedia-ecclesiastes"]
+          "text": "Another reading treats its clashing verdicts as the record of a search: Ellicott’s commentary traces them to a conflict between the writer’s faith and his experience, with the verdict to fear God coming only at the end.",
+          "sources": ["ellicott-ecclesiastes-1", "wikipedia-ecclesiastes"]
         }
       ]
     }

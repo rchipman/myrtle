@@ -57,7 +57,15 @@
             "publisher": "Almond Press (JSOT Supplement Series 71)",
             "year": 1989
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Fox's 'absurd' after Camus now cites Bible Odyssey (Lisa M. Wolfe, 'Vanity of Vanities'), which states it and that scholars still debate it; the uncheckable '(1989)' date dropped.",
+              "by": "opus",
+              "at": "2026-12-15T20:34:56.693Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -211,6 +219,12 @@
                 "note": "'Some scholars think' now attributes the Wisdom/Sirach push-back idea inside a debated claim.",
                 "at": "2026-12-15T18:24:48.149Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "Sirach dropped; position now says some scholars think the Wisdom of Solomon was written partly to answer its despair, citing the Bible Gateway Encyclopedia of the Bible ('He counters the despair of the canonical Ecclesiastes').",
+              "by": "opus",
+              "at": "2026-12-15T20:34:59.010Z"
             }
           }
         },
@@ -238,7 +252,15 @@
             "title": "",
             "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Search reading reworded to Ellicott's introduction (contradictions spring from the conflict between the writer's faith and his experience, reaching 'fear God' at the end); 'sayings meant to provoke thought' dropped; cites ellicott-ecclesiastes-1.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:00.476Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -334,7 +356,15 @@
             "publisher": "Eerdmans",
             "year": 1999
           },
-          "suggestedSourceExistingId": "wikipedia-ecclesiastes"
+          "suggestedSourceExistingId": "wikipedia-ecclesiastes",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Comfort side cites Gill on 3:1 (every time foreordained by God); sober side cites the Pulpit Commentary on 3:1-9 (birth and death beyond man's control; the answer to 3:9 is 'None').",
+              "by": "opus",
+              "at": "2026-12-15T20:35:02.026Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -399,7 +429,15 @@
             "title": "",
             "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Doubt side cites the Cambridge Bible ('strictly sceptical') and Ellicott ('The sceptical thought is') on 3:21; answered side cites Poole on 3:21 (he 'positively affirms it, Ecclesiastes 12:7') and Ellicott on 12:7 ('risen above the doubts of Ecclesiastes 3:21').",
+              "by": "opus",
+              "at": "2026-12-15T20:35:02.640Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -591,7 +629,15 @@
             "title": "",
             "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Middle way cites Delitzsch ('warns against extremes, on the side of good as well as on that of evil') and the Cambridge Bible ('nothing in excess'); showy piety cites Gill ('a show and ostentation of righteousness'); wording narrowed to what Gill says.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:03.288Z"
+            }
+          }
         },
         {
           "where": "claims[6]",
@@ -606,7 +652,15 @@
             "title": "",
             "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Pushing back adds the Cambridge Bible on 7:15 ('apparent inversion of the right apportionment of good and evil', the problem of Job); two-sides adds the Pulpit Commentary on 7:15 (cannot argue he disbelieved temporal rewards); unsourced 'firm belief in God's justice' dropped.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:03.923Z"
+            }
+          }
         }
       ],
       "sourcesCited": ["wikipedia-ecclesiastes", "wikipedia-ecclesiastes-7"]
@@ -697,7 +751,15 @@
             "title": "",
             "note": "no confident source; check a standard commentary on the passage, e.g. Seow (Anchor Yale Bible) or Fox (JPS Bible Commentary)"
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Position now also cites Delitzsch on 9:5-6 (the state after death 'more comfortless than anywhere else'), with that clause added.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:04.654Z"
+            }
+          }
         },
         {
           "where": "claims[5].position[1]",
@@ -714,7 +776,15 @@
             "publisher": "Liturgical Press",
             "year": 1991
           },
-          "suggestedSourceExistingId": "wikipedia-targum"
+          "suggestedSourceExistingId": "wikipedia-targum",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Wrong Rashi 11:1 source removed from claim and position; now cites Poole on 9:5 ('of the actions and events in this world'), Rashi on 9:5 (no more reward after death) and the Aramaic Targum on 9:5-6 on Sefaria ('a good portion with the righteous in the world to come').",
+              "by": "opus",
+              "at": "2026-12-15T20:35:06.207Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -782,7 +852,15 @@
             "publisher": "Biblica 96",
             "year": 2015
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Now cites Nili Samet, Biblica 96 (2015), opened: Meissner published the fragment in 1902 and Hubert Grimme saw the parallel, so the body no longer credits Meissner with the theory; Samet holds direct dependence and notes others saw a common theme in world literature. George stays on Wikipedia's Siduri page, which states it.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:08.142Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
@@ -957,7 +1035,15 @@
           "suggestedSource": {
             "existing": "dunham-ecclesiastes-12-1-7"
           },
-          "suggestedSourceExistingId": "dunham-ecclesiastes-12-1-7"
+          "suggestedSourceExistingId": "dunham-ecclesiastes-12-1-7",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Dropped the sentence naming Wikipedia's own summary as a position, and its wikipedia-ecclesiastes-12 source; the funeral and Seow readings stay on Dunham.",
+              "by": "opus",
+              "at": "2026-12-15T20:35:08.798Z"
+            }
+          }
         },
         {
           "where": "body[3]",
@@ -1062,7 +1148,15 @@
             "publisher": "Hebrew Union College Annual 48",
             "year": 1977
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Body 'Most' softened to 'Many'; later-hand side adds the Cambridge Bible (Plumptre) on 12:9, who likens the epilogue to John 21:24; author's-frame side adds Ellicott on 12:9 ('the epilogue ... is an integral part of the book').",
+              "by": "opus",
+              "at": "2026-12-15T20:35:09.373Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
