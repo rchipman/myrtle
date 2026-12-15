@@ -25,4 +25,8 @@ describe("review presets in words", () => {
       expect(presetTitle(p)).not.toContain("-");
     }
   });
+
+  it("gives every preset a group, so /tfl/state has no Other", () => {
+    for (const p of REVIEW_PRESETS) expect(p.group, p.name).toBeTruthy();
+  });
 });

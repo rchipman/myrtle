@@ -87,6 +87,8 @@ export type ReviewPreset = {
   name: string;
   /** How the name reads in a list or the bar, when the name's own words won't do (presetTitle). */
   title?: string;
+  /** The heading it sits under on /tfl/state (Reader stages, Book awards…); none goes under Other. */
+  group?: string;
   /** One line: what the state shows. */
   shows: string;
   /** Where it is best looked at, for the list on /tfl/design-system. */

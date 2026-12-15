@@ -1,17 +1,20 @@
 [
   {
     "name": "new-reader",
+    "group": "Reader stages",
     "shows": "A first visit: nothing read, the welcome still to come",
     "path": "/",
     "welcome": true
   },
   {
     "name": "returning-reader",
+    "group": "Reader stages",
     "shows": "The welcome answered, nothing read yet",
     "path": "/"
   },
   {
     "name": "mid-genesis",
+    "group": "Reader stages",
     "shows": "Halfway through Genesis: 25 of 50 chapters, 6 key ideas, 3 cards, over 3 days",
     "path": "/read/genesis",
     "recipe": {
@@ -23,6 +26,7 @@
   },
   {
     "name": "genesis-stamp",
+    "group": "Book awards",
     "shows": "An Explorer who has read every chapter of Genesis: the book's stamp",
     "path": "/journey",
     "recipe": {
@@ -34,6 +38,7 @@
   },
   {
     "name": "genesis-reflected",
+    "group": "Book awards",
     "shows": "Genesis stamped and reflected on: the small diamond inside the open one",
     "path": "/journey",
     "recipe": {
@@ -45,6 +50,7 @@
   },
   {
     "name": "genesis-celebration",
+    "group": "Book awards",
     "shows": "Genesis just finished, its celebration still to play",
     "path": "/bible/genesis/50",
     "recipe": {
@@ -55,6 +61,7 @@
   },
   {
     "name": "torah-seals",
+    "group": "Book awards",
     "shows": "A Scholar with three seals: Genesis gold, Exodus silver, Leviticus bronze",
     "path": "/journey",
     "recipe": {
@@ -69,6 +76,7 @@
   },
   {
     "name": "genesis-deck",
+    "group": "Decks",
     "shows": "Every Genesis card collected by answering: a gold deck",
     "path": "/journey",
     "recipe": {
@@ -80,6 +88,7 @@
   },
   {
     "name": "explorer-deck",
+    "group": "Decks",
     "shows": "Every Genesis card taken as an Explorer: the deck's open diamond",
     "path": "/journey",
     "recipe": {
@@ -90,12 +99,14 @@
   },
   {
     "name": "passport-half",
+    "group": "Passports",
     "shows": "The Whole Story's passport half stamped: 14 of its steps done",
     "path": "/path",
     "recipe": { "mode": "explorer", "days": 5, "paths": { "whole-story": 14 } }
   },
   {
     "name": "passport-full",
+    "group": "Passports",
     "shows": "The Whole Story finished as an Explorer: every step stamped",
     "path": "/path",
     "recipe": {
@@ -106,6 +117,7 @@
   },
   {
     "name": "passport-sealed",
+    "group": "Passports",
     "shows": "The Whole Story finished by a Scholar with the path test passed: the gold seal",
     "path": "/path",
     "recipe": {
@@ -116,6 +128,7 @@
   },
   {
     "name": "week-streak",
+    "group": "Reader stages",
     "shows": "Seven days in a row: a little of Genesis and Exodus each day",
     "path": "/journey",
     "recipe": {
@@ -126,24 +139,28 @@
   },
   {
     "name": "nudity-off",
+    "group": "Settings",
     "shows": "Nudity in art hidden (Settings), the swaps showing; add after another preset",
     "path": "/read/genesis",
     "prefs": { "hideNudity": true }
   },
   {
     "name": "ai-art-off",
+    "group": "Settings",
     "shows": "AI art off: openly licensed twins or kind icons in its place",
     "path": "/read/genesis",
     "prefs": { "aiArt": "off" }
   },
   {
     "name": "kjv",
+    "group": "Settings",
     "shows": "The King James Version as the reader's Bible text",
     "path": "/bible/genesis/1",
     "storage": { "myrtle-translation": "KJV" }
   },
   {
     "name": "ink",
+    "group": "Settings",
     "shows": "The Ink theme, whatever the device prefers",
     "path": "/",
     "storage": { "myrtle-theme": "ink" }
