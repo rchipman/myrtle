@@ -16,7 +16,7 @@
     "Rashi, the medieval Jewish commentator, says the scroll had been hidden under stones in the days of Ahaz, when Ahaz tried to burn the Torah.",
     "The Talmud calls Huldah a prophetess. It asks why she was consulted when Jeremiah was alive, and answers that she was his relative and he did not object (Megillah 14b).",
     "Matthew Henry, an English Christian commentator, thinks the people had been living by short summaries of the law, so the full book had been forgotten until it was found.",
-    "In 1805 the German scholar Wilhelm de Wette argued that the book found was an early form of Deuteronomy, written not long before. This became the leading view for many scholars. Some date it to Hezekiah's time or later, and others think the story of the finding was mostly written later."
+    "In 1805 the German scholar Wilhelm de Wette argued that the book found was an early form of Deuteronomy, written not long before. His view became a cornerstone of modern scholarship. Some think the core of Deuteronomy is older, from Hezekiah's time or before, and some doubt that a chance find really set off the reform."
   ],
   "quotes": [
     {
@@ -74,7 +74,9 @@
         "wikipedia-book-of-deuteronomy",
         "wikipedia-josiah",
         "wikipedia-wilhelm-de-wette",
-        "matthew-henry-2-kings-22"
+        "matthew-henry-2-kings-22",
+        "ej-de-wette",
+        "ej-josiah"
       ],
       "positions": [
         {
@@ -84,16 +86,20 @@
         },
         {
           "label": "Early Deuteronomy, newly written",
-          "text": "Since de Wette in 1805, many scholars have held that it was an early form of Deuteronomy written in the 600s BC.",
+          "text": "Since de Wette in 1805, many scholars have held that it was an early form of Deuteronomy written in the 600s BC. Some think its core is older, from Hezekiah's time or before.",
           "sources": [
             "wikipedia-book-of-deuteronomy",
-            "wikipedia-wilhelm-de-wette"
+            "wikipedia-wilhelm-de-wette",
+            "ej-de-wette",
+            "schaff-herzog-josiah",
+            "mjl-miano-deuteronomic-history",
+            "thetorah-cogan-hezekiah-reform"
           ]
         },
         {
-          "label": "A story told later",
-          "text": "Some recent scholars think the account of the finding was mostly written later, during the long making of Deuteronomy, rather than as a record of the event.",
-          "sources": ["wikipedia-josiah"]
+          "label": "A story shaped by its tellers",
+          "text": "Some scholars doubt that a chance find set off the reform. They read the account as shaped by the writers of Kings to stress the book's importance.",
+          "sources": ["ej-josiah", "wikipedia-josiah"]
         }
       ]
     },

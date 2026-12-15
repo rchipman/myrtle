@@ -69,22 +69,36 @@
       "text": "Who moved David to take the census: Satan or the LORD?",
       "certainty": "debated",
       "refs": ["1Chr 21:1", "2Sam 24:1"],
-      "sources": ["wikipedia-1-chronicles-21", "wikipedia-satan"],
+      "sources": [
+        "wikipedia-1-chronicles-21",
+        "wikipedia-satan",
+        "je-satan",
+        "cambridge-bible-1-chronicles-21",
+        "ellicott-1-chronicles-21"
+      ],
       "positions": [
         {
           "label": "God allowed an adversary to act",
-          "text": "Read alongside Job 1, the Chronicler shows a heavenly adversary acting against Israel within what God permits. Samuel names the final cause, God; Chronicles names the one who carried it out.",
-          "sources": ["wikipedia-1-chronicles-21"]
+          "text": "Read alongside Job 1, where Satan acts only with God's permission, the Chronicler shows a hostile spiritual being acting against Israel within what God allows.",
+          "sources": [
+            "wikipedia-1-chronicles-21",
+            "je-satan",
+            "cambridge-bible-1-chronicles-21"
+          ]
         },
         {
           "label": "A later writer's change",
-          "text": "Many scholars see a shift in thought between the two books. The later writer was unwilling to say God stirred David up to sin, and named an adversary instead.",
-          "sources": ["wikipedia-satan", "wikipedia-1-chronicles-21"]
+          "text": "Many scholars see a shift in thought between the two books. The older Samuel has God move David; the later Chronicler names an adversary instead.",
+          "sources": [
+            "wikipedia-satan",
+            "wikipedia-1-chronicles-21",
+            "je-satan"
+          ]
         },
         {
           "label": "Any adversary, perhaps human",
           "text": "Without the article, satan can mean any accuser or adversary, and in older books it is used of human enemies (1 Samuel 29:4). Some read 21:1 as \"an adversary,\" not as a personal name.",
-          "sources": ["wikipedia-satan"]
+          "sources": ["wikipedia-satan", "je-satan", "ellicott-1-chronicles-21"]
         }
       ]
     },

@@ -69,17 +69,25 @@
       "text": "Why does the price differ from 2 Samuel?",
       "certainty": "debated",
       "refs": ["1Chr 21:25", "2Sam 24:24"],
-      "sources": ["wikipedia-araunah", "wikipedia-1-chronicles-21"],
+      "sources": [
+        "wikipedia-araunah",
+        "wikipedia-1-chronicles-21",
+        "cambridge-bible-1-chronicles-21",
+        "ellicott-1-chronicles-21"
+      ],
       "positions": [
         {
           "label": "Different things were bought",
-          "text": "Samuel's fifty shekels of silver paid for the threshing floor and the oxen. Chronicles' six hundred shekels of gold paid for the whole site, the larger area where the temple would stand.",
-          "sources": ["wikipedia-araunah"]
+          "text": "Samuel's fifty shekels of silver paid for the threshing floor and the oxen. Chronicles' six hundred shekels of gold paid for the whole site, which seems to have taken in the hill where the temple would stand.",
+          "sources": ["wikipedia-araunah", "cambridge-bible-1-chronicles-21"]
         },
         {
-          "label": "A price that honors the site",
-          "text": "Hans-Peter Mathys notes the story is modeled on Abraham buying the cave of Machpelah (Genesis 23), down to the phrase \"full price.\" The higher price marks the temple site as worth more even than Sarah's burial place.",
-          "sources": ["wikipedia-araunah", "wikipedia-1-chronicles-21"]
+          "label": "A story retold with Abraham in mind",
+          "text": "Others think the tradition changed in the retelling. Chronicles adds the phrase \"full price,\" which echoes Abraham buying the cave of Machpelah (Genesis 23:9), and its sum is far above the four hundred shekels Abraham paid.",
+          "sources": [
+            "ellicott-1-chronicles-21",
+            "cambridge-bible-1-chronicles-21"
+          ]
         }
       ]
     }

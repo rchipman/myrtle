@@ -14,7 +14,7 @@
   "deeper": [
     "Josephus, the Jewish historian of the first century AD, says Athaliah wanted to wipe out the house of David so that no king could ever come from it again. In the story, one hidden baby keeps God's promise to David alive.",
     "Matthew Henry, an English Christian commentator, describes the moment as David's promised lamp almost put out, yet wonderfully kept burning.",
-    "Her family is unclear. 2 Kings says Jehoram married a daughter of Ahab (8:18) but calls Athaliah a daughter of Omri (8:26), a phrase that can mean granddaughter, as the BSB takes it. Many think she was the daughter of Ahab and Jezebel, while some scholars suggest she was Omri's daughter raised at Ahab's court. She is the only woman in the Bible's lists of kings to rule Judah or Israel in her own right.",
+    "Her family is unclear. 2 Kings says Jehoram married a daughter of Ahab (8:18) but calls Athaliah a daughter of Omri (8:26), a phrase that can mean granddaughter, as the BSB takes it. Many think she was the daughter of Ahab and Jezebel, while some think she may have been Omri's own daughter. She is the only woman in the Bible's lists of kings to rule Judah or Israel in her own right.",
     "Her story inspired Jean Racine's French play Athalie (1691)."
   ],
   "quotes": [
@@ -64,17 +64,27 @@
     {
       "text": "Was Athaliah the daughter of Omri or of Ahab?",
       "certainty": "debated",
-      "sources": ["wikipedia-athaliah"],
+      "sources": [
+        "wikipedia-athaliah",
+        "je-athaliah",
+        "cambridge-bible-2-kings-8",
+        "ej-athaliah"
+      ],
       "positions": [
         {
           "label": "Daughter of Ahab",
           "text": "Many identify her as the daughter of Ahab and Jezebel.",
-          "sources": ["wikipedia-athaliah"]
+          "sources": [
+            "wikipedia-athaliah",
+            "je-athaliah",
+            "cambridge-bible-2-kings-8",
+            "ej-athaliah"
+          ]
         },
         {
           "label": "Daughter of Omri",
-          "text": "2 Kings 8:26 calls her a daughter of Omri, and some scholars think she was Omri's daughter raised at Ahab's court.",
-          "sources": ["wikipedia-athaliah"]
+          "text": "2 Kings 8:26 calls her a daughter of Omri, and some think she may have been Omri's own daughter.",
+          "sources": ["wikipedia-athaliah", "ej-athaliah"]
         }
       ]
     },

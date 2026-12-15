@@ -46,7 +46,15 @@
             "publisher": "Doubleday",
             "year": 1992
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added je-baal-zebub (Jastrow and McCurdy: the name as it stands means Baal of flies; notes the proposed Zebul, lord of the high house) and je-beelzebub (Kohler: chief of demons in the NT, a variant of Baal-zebub of Ekron). Text now names the proposed older form Baal-zebul.",
+              "by": "opus",
+              "at": "2026-12-15T19:19:03.528Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -198,7 +206,15 @@
           "suggestedSource": {
             "existing": "talmud-sotah-47a"
           },
-          "suggestedSourceExistingId": "talmud-sotah-47a"
+          "suggestedSourceExistingId": "talmud-sotah-47a",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Checked Rashi on 2 Kings 2:23 on Sefaria: Rashi's own words have no punishment, only the Metsudah footnote; no Rashi on 13:14 exists there. Dropped 'and Rashi too' and rashi-2-kings-2-23 from the position; talmud-sotah-47a (Elisha fell ill three times, once for the bears) stays.",
+              "by": "opus",
+              "at": "2026-12-15T19:19:04.307Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -496,7 +512,15 @@
             "publisher": "Israel Exploration Society",
             "year": 1995
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added wesolowski-jehu-or-hazael (BPTh 2026: Biran and Naveh's view that Hazael wrote the stele is now widely accepted; some question it) and snl-tel-dan-stele (Store norske leksikon: most likely Hazael). Biran and Naveh's IEJ article is not openable.",
+              "by": "opus",
+              "at": "2026-12-15T19:19:04.848Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -610,7 +634,15 @@
             "publisher": "Israel Exploration Society",
             "year": 1995
           },
-          "suggestedSourceExistingId": "wikipedia-ur"
+          "suggestedSourceExistingId": "wikipedia-ur",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added jewish-museum-tel-dan-stele (translation: [I killed Jeho]ram son of [Ahab] king of Israel and [Ahaz]iahu of the House of David), wesolowski-jehu-or-hazael (Hazael as author widely accepted; Jehu as Hazael's ally the most widely accepted theory; authenticity questioned by some) and snl-tel-dan-stele (Jehu perhaps Hazael's helper).",
+              "by": "opus",
+              "at": "2026-12-15T19:19:05.400Z"
+            }
+          }
         }
       ],
       "sourcesCited": [
@@ -710,7 +742,15 @@
             "publisher": "Doubleday",
             "year": 1988
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added je-athaliah (daughter of Ahab, presumably of Jezebel; also called daughter of Omri), cambridge-bible-2-kings-8 (on 8:26: daughter of Ahab and Jezebel, granddaughter of Omri) and ej-athaliah (Reviv: daughter of Ahab and Jezebel, or perhaps a daughter of Omri). No open source says 'raised at Ahab's court', so that is softened to 'may have been Omri's own daughter'.",
+              "by": "opus",
+              "at": "2026-12-15T19:19:05.958Z"
+            }
+          }
         },
         {
           "where": "deeper[2]",
@@ -921,7 +961,15 @@
             "publisher": "Doubleday",
             "year": 1988
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added livius-abc-1 (Babylonian Chronicle i.27-28: Shalmaneser ravaged Samaria), posen-sargon-khorsabad (Sargon: I besieged and captured Samaria, took 27,290 people) and ej-shalmaneser-v (Chronicle credits Shalmaneser; final capture probably by Sargon II in 722/21).",
+              "by": "opus",
+              "at": "2026-12-15T19:19:06.509Z"
+            }
+          }
         },
         {
           "where": "body[2]",
@@ -1049,6 +1097,12 @@
                 "note": "One attributed scholarly estimate relabelled speculative (informed estimate per certainty.ts), no longer consensus; text names Finkelstein and Silberman.",
                 "at": "2026-12-15T18:24:40.615Z"
               }
+            },
+            "3": {
+              "action": "fixed",
+              "note": "The Bible Unearthed is not openable, so the Finkelstein and Silberman figure is dropped. Text now gives Sargon's count of about 27,000 and says the share is debated, with the Assyrians moving mainly skilled people and elites. Added radner-lost-tribes (Radner 2018, BZAW 511: 27,280 deportees; proportions debated and moot to quantify; specialists and elites targeted, a relatively small percentage) and posen-sargon-khorsabad. Claim stays speculative.",
+              "by": "opus",
+              "at": "2026-12-15T19:19:07.062Z"
             }
           }
         }
@@ -1156,7 +1210,15 @@
             "publisher": "Doubleday",
             "year": 1988
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added fordham-sennacherib-prism (Sennacherib's prism: Hezekiah shut up like a bird in a cage; tribute of 30 talents of gold and 800 of silver sent to Nineveh; no defeat) and je-sennacherib (Hirsch and Gray: Hezekiah besieged until he paid a ransom; the conqueror then withdrew to Nineveh).",
+              "by": "opus",
+              "at": "2026-12-15T19:19:07.615Z"
+            }
+          }
         },
         {
           "where": "deeper[3]",
@@ -1241,7 +1303,15 @@
             "publisher": "Nature",
             "year": 2003
           },
-          "suggestedSourceExistingId": "wikipedia-siloam-tunnel"
+          "suggestedSourceExistingId": "wikipedia-siloam-tunnel",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added physicsworld-siloam-dating (Dumé 2003: plaster radiocarbon dates fit Hezekiah's reign, Nature 425) and bas-hezekiahs-tunnel-reexamined (Reich and Shukron argue one of Hezekiah's predecessors built it). No open source gave 2011, so the text now names Reich and Shukron without a year.",
+              "by": "opus",
+              "at": "2026-12-15T19:19:08.160Z"
+            }
+          }
         },
         {
           "where": "deeper[1]",
@@ -1399,7 +1469,15 @@
             "publisher": "T&T Clark",
             "year": 2005
           },
-          "suggestedSourceExistingId": "wikipedia-deuteronomist"
+          "suggestedSourceExistingId": "wikipedia-deuteronomist",
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added ej-de-wette (EJ on JVL: de Wette linked Deuteronomy to Josiah's reform; his conclusions became cornerstones of modern scholarship), schaff-herzog-josiah (Kautzsch: practically identical with Deuteronomy), thetorah-cogan-hezekiah-reform (Cogan 2024: Weinfeld held Deuteronomy's main layout reflects Hezekiah's time), mjl-miano-deuteronomic-history (core older than Josiah) and ej-josiah (it strains credibility that a chance find inspired the reform; Kings stresses the book). No open source states that the finding story was written later, so that view is now: some doubt a chance find set off the reform.",
+              "by": "opus",
+              "at": "2026-12-15T19:19:08.723Z"
+            }
+          }
         },
         {
           "where": "body[3]",
@@ -1472,7 +1550,15 @@
             "publisher": "Doubleday",
             "year": 1988
           },
-          "suggestedSourceExistingId": null
+          "suggestedSourceExistingId": null,
+          "resolved": {
+            "3": {
+              "action": "fixed",
+              "note": "Added young-when-did-jerusalem-fall (Young, JETS 47.1, 2004, galaxie preview: scholars are divided between 586 and 587; Hughes counted eleven on each side; Thiele 586, Wiseman and Kitchen 587).",
+              "by": "opus",
+              "at": "2026-12-15T19:19:09.290Z"
+            }
+          }
         },
         {
           "where": "deeper[0]",
