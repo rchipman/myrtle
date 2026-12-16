@@ -37,6 +37,19 @@
   }
 }
 
+/* A source row a cite number reached (cite-numbers-not-blue, mock A): the
+   sunken surface with an ink rule down its left, like the Evidence positions,
+   its number in full ink. Monochrome, so it reads lit in all four themes. */
+.lit-row:target,
+.lit-row[data-current] {
+  background: var(--color-surface-sunken);
+  box-shadow: inset 3px 0 0 var(--color-ink);
+}
+.lit-row:target > :first-child,
+.lit-row[data-current] > :first-child {
+  color: var(--color-ink);
+}
+
 @layer base {
   html {
     background: var(--page);
@@ -269,7 +282,6 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
    it (map-style.ts mixes the same 10%). Pins and labels sit on it. */
 @theme inline {
   --color-map-land: var(--map-land, var(--page));
-  --color-cite: var(--cite);
 }
 .atlas-full {
   --map-land: var(--page);

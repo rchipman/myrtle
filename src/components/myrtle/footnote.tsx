@@ -34,7 +34,7 @@ const SUP = "ml-px font-ui text-[0.7em] leading-none";
 // The number stays small, but a tap lands on a 24px-tall area around it
 // (design review of inline-sources-phone-fixes: tap targets 24px at least).
 const LINK =
-  "relative px-px font-semibold text-cite no-underline hover:underline before:absolute before:-inset-x-1 before:-inset-y-2 before:content-['']";
+  "relative px-px font-semibold text-ink no-underline hover:underline before:absolute before:-inset-x-1 before:-inset-y-2 before:content-['']";
 
 /**
  * One superscript number, or one for a run of three or more (7-12), linked
@@ -132,7 +132,7 @@ export function Footnotes({ ids, notes }: { ids: string[]; notes: Notes }) {
       {citeRuns(ids, notes).map((run, i) => (
         <span key={run[0]}>
           {/* two sources side by side read "1,3", not "13" */}
-          {i > 0 && <sup className="font-ui text-[0.7em] text-cite">,</sup>}
+          {i > 0 && <sup className="font-ui text-[0.7em] text-ink">,</sup>}
           <Cite ids={run} notes={notes} />
         </span>
       ))}

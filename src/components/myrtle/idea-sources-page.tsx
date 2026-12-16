@@ -11,7 +11,7 @@ const SHOWN = 7;
 
 /**
  * The card reader's closing page before the questions (idea-inline-sources,
- * mock A): the idea's sources, numbered as its pages' blue superscripts
+ * mock A): the idea's sources, numbered as its pages' superscripts
  * are, each with pills back to the pages that cite it ("On page 4") or, when
  * only the Evidence cites it, "In the Evidence". Words only, like the other
  * reading pages.
@@ -44,8 +44,8 @@ export function IdeaSourcesPage({
       <p className="mt-2 max-w-(--read-measure) font-ui text-sm leading-relaxed text-ink-muted">
         {inProse ? (
           <>
-            The small blue numbers in the pages
-            <sup className="ml-px font-semibold text-cite">1</sup> point here.
+            The small numbers in the pages
+            <sup className="ml-px font-semibold text-ink">1</sup> point here.
           </>
         ) : (
           "What this idea says beyond the Bible rests on these."

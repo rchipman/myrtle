@@ -67,7 +67,7 @@ describe("idea footnotes", () => {
     ).toEqual(["a", "b", "c", "d", "e"]);
   });
 
-  it("puts sourced claims first, so Evidence opens on the blue numbers", () => {
+  it("puts sourced claims first, so Evidence opens on the cite numbers", () => {
     const bare = { sources: [], positions: [] };
     const own = { sources: ["x"], positions: [] };
     const viaPosition = { sources: [], positions: [{ sources: ["y"] }] };

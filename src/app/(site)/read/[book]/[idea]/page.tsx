@@ -401,7 +401,7 @@ export default async function Page({
                 </span>
               </div>
               <p className="mt-1 type-ui-caption text-ink-muted">
-                Each claim says how sure we can be. The blue numbers are its
+                Each claim says how sure we can be. The small numbers are its
                 sources, listed below, and match the numbers in the idea’s own
                 pages.
               </p>

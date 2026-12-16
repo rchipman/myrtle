@@ -48,7 +48,7 @@ const TYPE_LABEL: Record<Source["type"], string> = {
  * anchor, for a page whose text cites its sources by number.
  *
  * Given `notes` (a key idea's, from `ideaSources`), each row carries the
- * idea's own number for it in the footnote blue and the footnotes' anchor;
+ * idea's own number for it in cite ink and the footnotes' anchor;
  * its title opens the source's entry on Our sources and the outside site
  * is a separate Website link (idea-inline-sources). `extra` adds to a row's
  * links (the card reader's "On page 4"), `brief` leaves out the accessed
@@ -115,7 +115,7 @@ export function SourcesList({
             id={numbered ? noteAnchor(s.id) : undefined}
             className={
               numbered
-                ? "grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0 target:bg-ink/5 data-current:bg-ink/5"
+                ? "grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0 lit-row"
                 : "grid grid-cols-[1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0"
             }
           >
@@ -170,9 +170,9 @@ function NoteRow({
   return (
     <li
       id={anchorOf(s.id, notes)}
-      className="grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 py-3 target:bg-ink/5 data-current:bg-ink/5"
+      className="grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 py-3 lit-row"
     >
-      <span className="text-right font-semibold text-cite tabular-nums">
+      <span className="text-right font-semibold text-ink tabular-nums">
         {notes[s.id]?.n}
       </span>
       <span className="min-w-0">

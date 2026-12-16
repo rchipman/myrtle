@@ -164,7 +164,7 @@ export const anchorOf = (id: string, notes: Notes) =>
 
 /**
  * An idea's claims in the order its Evidence shows them: the ones that name
- * sources (their own or a debated position's) first, so the blue numbers
+ * sources (their own or a debated position's) first, so the cite numbers
  * are in view before "Show N more claims", then the rest; each group keeps
  * its written order (idea-inline-sources design review).
  */
