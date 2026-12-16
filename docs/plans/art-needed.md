@@ -442,8 +442,10 @@ stretch or a repeat, each named in its book's commit. Three still have none:
 | joshua/the-altar-of-witness | The eastern tribes' great altar by the Jordan, and the delegation sent to them (Josh 22) |
 | judges/shibboleth | The Gileadites at the Jordan fords testing the Ephraimites' speech (Judg 12:5-6) |
 
-198 have one. To list them: for each key in content/art/ideas.json, count
-the slots with an image; ideas with no key there have none.
+198 have one. To list them: for each book idea
+(content/books/<book>/ideas/<idea>.json), count the slots with an image
+under its `<book>/<idea>` key in content/art/ideas.json; an idea with no key
+there has none. Beyond ideas share that file but are not counted here.
 
 ## Done
 
