@@ -1578,7 +1578,7 @@ export default function DesignPage() {
                 era={genesis.storyPlace as EraId}
                 year={BORDER_YEARS[genesis.storyPlace as EraId]}
                 atlasHref={`/atlas?era=${genesis.storyPlace}`}
-                still={trailStill(genesis.id)}
+                still={trailStill(genesis.id, walk)}
               />
             ) : (
               <p className="font-ui text-sm">No trail written yet.</p>

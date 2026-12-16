@@ -68,6 +68,7 @@ export function BackToTop({ demo = false }: { demo?: boolean }) {
       tabIndex={visible ? 0 : -1}
       aria-hidden={!visible}
       data-tip="Back to top"
+      data-back-to-top
       className={cn(
         "z-40 inline-flex size-11 items-center justify-center rounded-full border border-rule-strong bg-surface-raised text-ink shadow-lift transition-opacity hover:border-ink focus-visible:outline-2 focus-visible:outline-focus print:hidden",
         !demo && "fixed right-(--space-4) bottom-(--space-4)",

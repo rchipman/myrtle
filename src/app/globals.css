@@ -1982,16 +1982,19 @@ html[data-atlas-cinema] .cinema-show {
   }
 }
 /* The trail map in full screen sits inside the page's isolated layer, so the
-   Continue pill below would show over it: it steps aside (trail-map.tsx). */
+   Continue pill and Back to top would show over it: they step aside
+   (trail-map.tsx). A still (html[data-trail-still], trail-stills.ts) shows
+   the bare map. */
 html[data-trail-still] [data-trail-ui],
 html[data-trail-still] .maplibregl-ctrl-attrib,
+html[data-trail-full] .continue-dock,
+html[data-trail-full] [data-back-to-top] {
+  display: none;
+}
 /* Until the page is scrolled, the continue pill rests in its gutter and
    doesn't float over the page (continue-pill.tsx). */
 .continue-dock:has(> [data-resting]) {
   position: static;
-}
-html[data-trail-full] .continue-dock {
-  display: none;
 }
 /* The trail map's landing medallion and name (trail-map.tsx), with the
    Atlas pin's own grow-in. */
