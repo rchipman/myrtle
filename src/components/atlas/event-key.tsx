@@ -40,7 +40,7 @@ export function EventKey({
       aria-label="Kinds of event"
       className={cn(
         PANEL_FLOATING,
-        "sm:w-60 sm:p-3 max-sm:rounded-none max-sm:border-0 max-sm:bg-transparent max-sm:shadow-none",
+        "sm:w-max sm:p-3 max-sm:rounded-none max-sm:border-0 max-sm:bg-transparent max-sm:shadow-none",
         className,
       )}
     >
@@ -66,7 +66,7 @@ export function EventKey({
               className="pl-1 max-sm:bg-surface-raised max-sm:shadow-raised max-sm:aria-pressed:bg-ink sm:w-full sm:border-transparent sm:aria-pressed:border-ink"
             >
               <EventMark type={t} size="xs" chosen={on.includes(t)} />
-              <span className="sm:mr-auto">{EVENT_TYPE_LABEL[t]}</span>
+              {EVENT_TYPE_LABEL[t]}
             </FilterPill>
           </li>
         ))}

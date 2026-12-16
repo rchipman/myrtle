@@ -129,6 +129,12 @@ const spotOf = (e: AtlasWorldEventLite): Spot => ({
   at: { lat: e.lat, lon: e.lon },
 });
 
+/** How near (px) two event marks may stand before they gather under one. */
+const HUDDLE_PX = 36;
+/** Whether a group of events stands at more than one spot. */
+const spread = (g?: AtlasWorldEventLite[]) =>
+  !!g && g.some((e) => e.lat !== g[0].lat || e.lon !== g[0].lon);
+
 /** World events inside an era's years (all of them with no era chosen). */
 function eventsIn(events: AtlasWorldEventLite[], era: EraId | null) {
   const span = era ? ERA_YEARS[era] : undefined;
@@ -1433,16 +1439,51 @@ export function AtlasMap({
         : eraEvents,
     [eraEvents, kinds],
   );
-  /** How many shown events stand at each spot, for a pin's count. */
-  const atSpot = useMemo(() => {
-    const n = new Map<string, number>();
-    for (const e of shownEvents)
-      n.set(`${e.lat},${e.lon}`, (n.get(`${e.lat},${e.lon}`) ?? 0) + 1);
-    return n;
-  }, [shownEvents]);
   const happening = chosen
     ? null
     : (shownEvents.find((e) => e.id === eventId) ?? null);
+  const openId = happening?.id;
+  /**
+   * Marks that would overlap on screen gather under one, which shows their
+   * count (design review, atlas-event-icons): the ids gathered under a
+   * lead, and each lead's group. Regrouped when the map settles; the open
+   * event always stands alone.
+   */
+  const [huddles, setHuddles] = useState<{
+    under: Set<string>;
+    groups: Map<string, AtlasWorldEventLite[]>;
+  }>(() => ({ under: new Set(), groups: new Map() }));
+  useEffect(() => {
+    const m = map.current;
+    if (!m || !ready || !world) return;
+    const regroup = () => {
+      const pts = shownEvents.map((e) => ({ e, p: m.project([e.lon, e.lat]) }));
+      const under = new Set<string>();
+      const groups = new Map<string, AtlasWorldEventLite[]>();
+      const taken = (id: string) => under.has(id) || groups.has(id);
+      for (const a of pts) {
+        if (taken(a.e.id)) continue;
+        const g = [a.e];
+        groups.set(a.e.id, g);
+        if (a.e.id === openId) continue;
+        for (const b of pts)
+          if (
+            !taken(b.e.id) &&
+            b.e.id !== openId &&
+            Math.hypot(a.p.x - b.p.x, a.p.y - b.p.y) < HUDDLE_PX
+          ) {
+            g.push(b.e);
+            under.add(b.e.id);
+          }
+      }
+      setHuddles({ under, groups });
+    };
+    regroup();
+    m.on("moveend", regroup);
+    return () => {
+      m.off("moveend", regroup);
+    };
+  }, [ready, world, shownEvents, openId]);
   const opened = powerName ? (powers[powerName] ?? null) : null;
   const detail = Boolean(opened || chosen || trip || beat || happening);
   // a card opened before the page went idle fetches its data straight away
@@ -1680,10 +1721,16 @@ export function AtlasMap({
             event={event}
             image={details?.events[event.id]?.image}
             host={el}
-            shown={shownEvents.includes(event)}
-            count={atSpot.get(`${event.lat},${event.lon}`)}
+            shown={shownEvents.includes(event) && !huddles.under.has(event.id)}
+            count={huddles.groups.get(event.id)?.length}
+            zooms={spread(huddles.groups.get(event.id))}
             chosen={event.id === happening?.id}
-            onChoose={() => chooseEvent(event.id)}
+            onChoose={() => {
+              const g = huddles.groups.get(event.id);
+              // a group over several spots opens closer, to part them
+              if (g && spread(g)) frame(g.map(spotOf));
+              else chooseEvent(event.id);
+            }}
             realms={realmsOf?.events[event.id]}
             onPoint={(on) =>
               setPointed((p) => (on ? event.id : p === event.id ? null : p))
@@ -1746,7 +1793,7 @@ export function AtlasMap({
             const open = eventId && events.find((e) => e.id === eventId);
             if (open && next.length && !next.includes(open.type)) closeDetail();
           }}
-          className="cinema-hide absolute top-16 z-20 max-sm:inset-x-0 sm:left-3"
+          className="cinema-hide absolute top-16 z-20 max-sm:right-10 max-sm:left-0 sm:left-3"
         />
       )}
       {/* top right: My Journey and its menu (Rob, 2026-12-06) */}
@@ -2184,6 +2231,7 @@ function EventPin({
   host,
   shown,
   count,
+  zooms,
   chosen,
   onChoose,
   realms,
@@ -2196,8 +2244,10 @@ function EventPin({
   /** Its map marker, raised above its neighbours while pointed at, as the places' are. */
   host: HTMLElement;
   shown: boolean;
-  /** How many shown events share its spot: a badge when more than one. */
+  /** How many shown events it stands for (those near it gather under it): a badge when more than one. */
   count?: number;
+  /** Its group stands at several spots: choosing it shows them closer. */
+  zooms?: boolean;
   chosen: boolean;
   onChoose: () => void;
   /** The powers it names, outlined on the map while it is pointed at. */
@@ -2207,8 +2257,9 @@ function EventPin({
 }) {
   const [hovered, setHovered] = useState(false);
   useEffect(() => {
-    raise(host, hovered ? "30" : chosen ? "20" : "");
-  }, [host, hovered, chosen]);
+    // a mark with a count rides above single ones, so no number is hidden
+    raise(host, hovered ? "30" : chosen ? "20" : (count ?? 0) > 1 ? "10" : "");
+  }, [host, hovered, chosen, count]);
   /** Where the card opens, as for a place: below near the top, leftward near the right. */
   const [at, setAt] = useState({ below: false, left: false });
   if (!shown) return null;
@@ -2261,6 +2312,9 @@ function EventPin({
           <span className="sr-only">
             , {EVENT_TYPE_LABEL[event.type]}, {event.when}, elsewhere in the
             world
+            {zooms &&
+              count &&
+              `, and ${count - 1} more near it: shows them closer`}
           </span>
         </span>
       </button>
