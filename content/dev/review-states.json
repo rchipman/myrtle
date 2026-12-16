@@ -138,6 +138,30 @@
     }
   },
   {
+    "name": "review-ready",
+    "group": "Reader stages",
+    "shows": "A review ready: two Exodus questions missed earlier in the week, due today, and a milestone waiting on six Genesis cards",
+    "path": "/journey/review",
+    "recipe": {
+      "days": 4,
+      "chapters": { "genesis": 20 },
+      "ideas": { "genesis": 8, "exodus": 2 },
+      "cards": { "genesis": 6 },
+      "misses": { "exodus": 2 }
+    }
+  },
+  {
+    "name": "questions-due",
+    "group": "Reader stages",
+    "shows": "Two Exodus questions due today and no milestone waiting: the review of the due questions alone",
+    "path": "/journey/review",
+    "recipe": {
+      "days": 3,
+      "ideas": { "exodus": 2 },
+      "misses": { "exodus": 2 }
+    }
+  },
+  {
     "name": "nudity-off",
     "group": "Settings",
     "shows": "Clothed swaps in place of art with nudity; joins any other state",

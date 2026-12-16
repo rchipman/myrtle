@@ -10,7 +10,7 @@ import {
 import { MilestoneReview } from "./review-flow";
 
 export const metadata: Metadata = {
-  title: "Review your cards",
+  title: "Review",
   robots: { index: false },
 };
 
@@ -25,9 +25,7 @@ export default function Page() {
         leaveHref="/journey"
         leaveLabel="Leave the review: back to My Journey"
       >
-        <p className="truncate type-ui-caption text-ink-muted">
-          Review your cards
-        </p>
+        <p className="truncate type-ui-caption text-ink-muted">Review</p>
       </FocusBar>
       <div className="mx-auto max-w-2xl">
         <MilestoneReview

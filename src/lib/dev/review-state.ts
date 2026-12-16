@@ -69,6 +69,12 @@ export type Recipe = {
   ideas?: Record<string, Amount>;
   /** Cards collected by answering every question right, in reading order, by book. */
   cards?: Record<string, Amount>;
+  /**
+   * Questions missed first of all, so they are due for review today (with
+   * days of 2 or more): the first question of each of the first n cards, by
+   * book. Keep them off the books `cards` collects, or those answers move them on.
+   */
+  misses?: Record<string, Amount>;
   /** Cards taken as an Explorer without their questions, by book. */
   takes?: Record<string, Amount>;
   /** Books reflected on (an answer long enough to count). */
@@ -265,6 +271,23 @@ export function buildRecipe(
         ...t,
       }),
     );
+
+  // Misses go first, on the oldest day, so they fall due by today.
+  const missed: typeof events = [];
+  for (const [id, n] of Object.entries(recipe.misses ?? {}))
+    for (const c of firstN(book(id).cards ?? [], n))
+      missed.push((t) =>
+        s.answers.push({
+          quiz: c.quiz,
+          q: c.questions[0],
+          book: id,
+          idea: c.idea,
+          choice: 0,
+          correct: false,
+          ...t,
+        }),
+      );
+  events.unshift(...missed);
 
   // Spread the records over the days, oldest first, the last one a minute ago.
   const perDay = Math.ceil(events.length / days);

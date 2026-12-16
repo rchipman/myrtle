@@ -1,8 +1,16 @@
 "use client";
 import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
 import Link from "@/components/myrtle/link";
+import Image from "next/image";
+import {
+  ChartNoAxesColumn,
+  Clock,
+  Layers,
+  type LucideIcon,
+} from "lucide-react";
 import {
   useEffect,
+  useMemo,
   useRef,
   useState,
   useSyncExternalStore,
@@ -11,7 +19,8 @@ import {
 
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { LookItUp } from "@/components/progress/look-it-up";
-import { PANEL_RAISED } from "@/lib/ui";
+import { CARD, PANEL_RAISED } from "@/lib/ui";
+import type { ReviewQuestion } from "@/app/(site)/journey/journey-view";
 
 const noSubscribe = () => () => {};
 import { Button, ButtonLink } from "@/components/myrtle/button";
@@ -22,11 +31,16 @@ import { CollectibleCard } from "@/components/progress/collectible-card";
 import { milestoneReason } from "@/components/progress/moments";
 import { displayFace, type CardFaceView } from "@/lib/card-faces";
 import type { Station } from "@/lib/content/schema";
-import { localDay } from "@/lib/progress/dates";
-import { useJourney, type JourneyData } from "@/lib/progress/hooks";
+import { daysBetween, localDay, type Day } from "@/lib/progress/dates";
+import {
+  useFetchedJson,
+  useJourney,
+  type JourneyData,
+} from "@/lib/progress/hooks";
 import {
   buildReview,
   sittingResult,
+  type DueQuestion,
   type ReviewItem,
 } from "@/lib/progress/milestone-review";
 import {
@@ -34,7 +48,8 @@ import {
   MIN_CARDS_FOR_REVIEW,
   type OpenMilestone,
 } from "@/lib/progress/milestones";
-import { isPass } from "@/lib/progress/rules";
+import { dueReviewsFor, isPass, questionKey } from "@/lib/progress/rules";
+import type { ProgressState } from "@/lib/progress/model";
 import {
   getProgress,
   markSeen,
@@ -47,7 +62,8 @@ import { FlowSkeleton } from "@/components/myrtle/skeletons";
 
 const LETTERS = "ABCDE";
 
-type Sitting = { milestone: OpenMilestone; items: ReviewItem[] };
+/** No milestone: a sitting of the questions due today alone. */
+type Sitting = { milestone: OpenMilestone | null; items: ReviewItem[] };
 
 type Result = ReturnType<typeof sittingResult> & {
   passed: boolean;
@@ -69,23 +85,56 @@ type Phase =
     }
   | { name: "result"; sitting: Sitting; result: Result };
 
-/** The summary from the store right now (handlers run after a record, before React re-renders). */
-function freshSummary(data: JourneyData) {
+/** What a review row and a question name: the card's title, book and art. */
+type About = { title: string; bookTitle: string; src?: string };
+
+const NUMBER = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven"];
+const numberWord = (n: number) => NUMBER[n] ?? String(n);
+
+/** The progress and day to plan from: the store's now, in a handler. */
+type Now = { progress: ProgressState; today: Day };
+const storeNow = (): Now => ({
+  progress: getProgress(),
+  today: localDay(Date.now()),
+});
+
+/** The summary for a moment (handlers run after a record, before React re-renders). */
+function summaryAt(data: JourneyData, { progress, today }: Now) {
   return journeySummary(
-    getProgress(),
+    progress,
     data.catalog,
     data.stations,
     data.awards,
-    localDay(Date.now()),
+    today,
   );
 }
 
+/** The summary from the store right now. */
+const freshSummary = (data: JourneyData) => summaryAt(data, storeNow());
+
+/** "yesterday", "on Sunday" within the week, else "on 3 December". */
+function onDay(day: Day, today: Day): string {
+  const n = daysBetween(day, today);
+  if (n <= 0) return "today";
+  if (n === 1) return "yesterday";
+  const d = new Date(`${day}T12:00:00Z`);
+  return `on ${d.toLocaleDateString(
+    "en-GB",
+    n < 7
+      ? { weekday: "long", timeZone: "UTC" }
+      : { day: "numeric", month: "long", timeZone: "UTC" },
+  )}`;
+}
+
 /**
- * The milestone review: the first waiting milestone and why it opened, then
- * one item at a time, then the result. Passing (80% or more) celebrates and
- * names what opened. Otherwise "Let's go over these once more": the cards
- * behind the missed items, then a fresh seeded set at once. No limit, no
- * cooldown, no penalty (docs/STYLE_GUIDE.md, "Feedback tone").
+ * The one review (review-merge, Rob's mock A, 2026-12-15): what is ready and
+ * why, row by row (the questions due today first, then the weakest cards),
+ * then one item at a time, then the result. A milestone that is waiting names
+ * the sitting; with none, the questions due today make it alone. Passing a
+ * milestone's review (80% or more) celebrates and names what opened.
+ * Otherwise "Let's go over these once more": the cards behind the missed
+ * items, then a fresh seeded set at once. No limit, no cooldown, no penalty
+ * (docs/STYLE_GUIDE.md, "Feedback tone").
  */
 export function MilestoneReview({
   faces,
@@ -102,43 +151,105 @@ export function MilestoneReview({
     () => new URLSearchParams(location.search).get("m"),
     () => null,
   );
+  // each card's questions by key, so a due question finds its card
+  const byKey = useMemo(() => {
+    const m = new Map<string, { face: CardFaceView; i: number }>();
+    for (const face of faces)
+      face.questions.forEach((q, i) =>
+        m.set(questionKey(q.quiz, q.id), { face, i }),
+      );
+    return m;
+  }, [faces]);
+  // a due question with no card (a book's own quiz) needs the full list
+  const unmatched =
+    !!j && j.due.some((c) => !byKey.has(questionKey(c.quiz, c.q)));
+  const review = useFetchedJson<Record<string, ReviewQuestion>>(
+    unmatched ? "/api/journey/review" : null,
+  );
 
-  function start(milestone: OpenMilestone) {
-    const sum = freshSummary(data);
+  function dueAt(now: Now): DueQuestion[] {
+    return dueReviewsFor(now.progress, now.today).flatMap(
+      (c): DueQuestion[] => {
+        const k = questionKey(c.quiz, c.q);
+        const hit = byKey.get(k);
+        if (hit)
+          return [
+            {
+              quiz: c.quiz,
+              book: hit.face.book,
+              idea: hit.face.idea,
+              question: hit.face.questions[hit.i],
+            },
+          ];
+        const r = review?.[k];
+        return r
+          ? [
+              {
+                quiz: r.quiz.id,
+                book: r.quiz.book,
+                idea: r.quiz.idea,
+                question: r.question,
+              },
+            ]
+          : [];
+      },
+    );
+  }
+
+  function about(item: ReviewItem): About {
+    const face = faces.find((f) => f.idea === item.idea);
+    if (face)
+      return {
+        title: face.title,
+        bookTitle: face.bookTitle,
+        src: face.image?.src,
+      };
+    const r = item.quiz && review?.[questionKey(item.quiz.quiz, item.quiz.q)];
+    return { title: r ? r.where.title : "", bookTitle: r ? r.bookTitle : "" };
+  }
+
+  /** The sitting as it stands now: the same until something is answered. */
+  function plan(
+    milestone: OpenMilestone | null,
+    now: Now = storeNow(),
+  ): Sitting | null {
+    const sum = summaryAt(data, now);
     const mine = new Set(sum.cards.map((c) => c.idea));
-    const before = getProgress().milestones.filter(
-      (m) => m.milestone === milestone.id,
-    ).length;
+    const { progress } = now;
+    const before = milestone
+      ? progress.milestones.filter((m) => m.milestone === milestone.id).length
+      : progress.answers.length;
     const items = buildReview({
-      collected: faces.filter((f) => mine.has(f.idea)),
+      collected: milestone ? faces.filter((f) => mine.has(f.idea)) : [],
       all: faces,
       weakness: new Map(sum.cards.map((c) => [c.idea, c.weakness])),
-      seed: `${milestone.id}#${before}`,
+      seed: `${milestone?.id ?? "due"}#${before}`,
+      due: dueAt(now),
     });
-    if (items.length === 0) return;
-    setPhase({
-      name: "item",
-      sitting: { milestone, items },
-      index: 0,
-      picked: {},
-    });
+    return items.length ? { milestone, items } : null;
+  }
+
+  function start(sitting: Sitting | null) {
+    if (!sitting) return;
+    setPhase({ name: "item", sitting, index: 0, picked: {} });
   }
 
   function finish(sitting: Sitting, picked: Record<string, number>) {
     const before = freshSummary(data);
     const res = sittingResult(sitting.items, picked);
-    recordMilestoneReview({
-      milestone: sitting.milestone.id,
-      right: res.right,
-      total: res.total,
-      shown: res.shown,
-      missed: res.missed,
-    });
+    if (sitting.milestone)
+      recordMilestoneReview({
+        milestone: sitting.milestone.id,
+        right: res.right,
+        total: res.total,
+        shown: res.shown,
+        missed: res.missed,
+      });
     const after = freshSummary(data);
     const passed = isPass(res);
     const at = after.station?.index ?? 0;
     const moved = at > (before.station?.index ?? 0);
-    if (passed) {
+    if (passed && sitting.milestone) {
       // This screen is the celebration: don't repeat it as a note.
       markSeen([
         `milestone:${sitting.milestone.id}`,
@@ -146,10 +257,10 @@ export function MilestoneReview({
       ]);
     }
     const reviewed = data.stations.findIndex(
-      (s) => s.id === sitting.milestone.of,
+      (s) => s.id === sitting.milestone?.of,
     );
     const following =
-      sitting.milestone.kind === "station"
+      sitting.milestone?.kind === "station"
         ? (data.stations[reviewed + 1] ?? null)
         : null;
     setPhase({
@@ -163,34 +274,36 @@ export function MilestoneReview({
           passed && !moved && following && after.station?.next === following
             ? { station: following, toNext: after.station.toNext }
             : null,
-        next: after.pending[0] ?? null,
+        next: after.canReview ? (after.pending[0] ?? null) : null,
       },
     });
   }
 
-  if (!j)
+  if (!j || (unmatched && !review))
     return (
       <div className="mt-10 min-h-dvh">
         <FlowSkeleton label="your cards" />
       </div>
     );
 
-  if (phase.name === "item")
+  const kicker = (s: Sitting) =>
+    s.milestone ? milestoneReason(s.milestone, data) : "Questions due today";
+
+  if (phase.name === "item") {
+    const item = phase.sitting.items[phase.index];
     return (
       <ItemStep
         key={`${phase.sitting.items[0].key}#${phase.index}`}
-        reason={milestoneReason(phase.sitting.milestone, data)}
-        item={phase.sitting.items[phase.index]}
+        reason={kicker(phase.sitting)}
+        item={item}
+        about={about(item)}
         number={phase.index + 1}
         total={phase.sitting.items.length}
-        bookOf={(idea) => faces.find((f) => f.idea === idea)?.book}
+        bookOf={(it) => it.book ?? faces.find((f) => f.idea === it.idea)?.book}
         onAnswer={(choice) =>
           setPhase({
             ...phase,
-            picked: {
-              ...phase.picked,
-              [phase.sitting.items[phase.index].key]: choice,
-            },
+            picked: { ...phase.picked, [item.key]: choice },
           })
         }
         onNext={() =>
@@ -200,29 +313,115 @@ export function MilestoneReview({
         }
       />
     );
+  }
 
   if (phase.name === "result")
     return (
       <ResultStep
-        key={`${phase.sitting.milestone.id}#${phase.result.total}#${phase.sitting.items[0].key}`}
+        key={`${phase.sitting.milestone?.id}#${phase.result.total}#${phase.sitting.items[0].key}`}
         data={data}
+        reason={kicker(phase.sitting)}
         sitting={phase.sitting}
         result={phase.result}
         faces={faces}
         standing={new Map(j.cards.map((c) => [c.idea, c]))}
-        onRetry={() => start(phase.sitting.milestone)}
-        onNext={(m) => start(m)}
+        onRetry={() => start(plan(phase.sitting.milestone))}
+        onNext={(m) => start(plan(m))}
       />
     );
 
-  const milestone = j.pending.find((m) => m.id === wanted) ?? j.pending[0];
-  if (!milestone)
+  const milestone = j.canReview
+    ? (j.pending.find((m) => m.id === wanted) ?? j.pending[0] ?? null)
+    : null;
+  const sitting = plan(milestone, { progress: j.progress, today: j.today });
+
+  if (sitting) {
+    const due = sitting.items.filter((i) => i.why === "due");
+    const weak = sitting.items.filter((i) => i.why !== "due");
+    const n = sitting.items.length;
+    const what = `${numberWord(n)} ${n === 1 ? "question" : "questions"} you've answered before`;
     return (
-      <Intro overline="Milestone review" title="No review is waiting">
+      <Intro
+        overline="Ready for you"
+        title={
+          milestone
+            ? milestoneReason(milestone, data)
+            : `${numberWord(n)} ${n === 1 ? "question is" : "questions are"} due`
+        }
+      >
         <p>
-          A review opens when you reach a new station on the road, for every ten
-          cards you collect, and when you collect every card in a book. Keep
-          reading and the next one will come along.
+          {due.length && weak.length
+            ? `${what}: the ones due today first, then your weakest cards.`
+            : due.length
+              ? `${what}, back on the day they're due.`
+              : `${what}, from your weakest cards.`}
+        </p>
+        {due.length > 0 && (
+          <ReviewList
+            icon={Clock}
+            heading="Due today"
+            start={1}
+            rows={due.map((item) => {
+              const a = about(item);
+              const last = item.quiz
+                ? j.progress.answers
+                    .filter(
+                      (x) => x.quiz === item.quiz!.quiz && x.q === item.quiz!.q,
+                    )
+                    .at(-1)
+                : undefined;
+              return {
+                key: item.key,
+                ...a,
+                detail: last
+                  ? `${a.bookTitle} · ${last.correct ? "remembered" : "not quite"} ${onDay(last.day, j.today)}`
+                  : a.bookTitle,
+              };
+            })}
+          />
+        )}
+        {weak.length > 0 && (
+          <ReviewList
+            icon={ChartNoAxesColumn}
+            heading="Your weakest cards"
+            start={due.length + 1}
+            rows={weak.map((item) => {
+              const a = about(item);
+              return { key: item.key, ...a, detail: a.bookTitle };
+            })}
+          />
+        )}
+        <p className="mt-6 text-ink-muted">
+          Nothing rides on it: your level is yours already. Each answer shows
+          why, and the ones that don&apos;t come to mind yet come back another
+          day.
+        </p>
+        <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <Button onClick={() => start(sitting)}>Begin the review</Button>
+          <Link
+            href="/journey"
+            className="font-ui text-sm underline underline-offset-4"
+          >
+            Back to My Journey
+          </Link>
+        </div>
+      </Intro>
+    );
+  }
+
+  const pending = j.pending.find((m) => m.id === wanted) ?? j.pending[0];
+  if (!pending || j.canReview)
+    return (
+      <Intro
+        overline="Review"
+        title="No review is waiting"
+        art={<PortraitPlaceholder size={96} kind="place" variant="medallion" />}
+      >
+        <p>
+          A review is ready when a question you missed comes round again, when
+          you reach a new station on the road, for every ten cards you collect,
+          and when you collect every card in a book. Keep reading and the next
+          one will come along.
         </p>
         <ButtonLink href="/journey" className="mt-6">
           Back to My Journey
@@ -230,68 +429,48 @@ export function MilestoneReview({
       </Intro>
     );
 
-  const reason = milestoneReason(milestone, data);
-  if (!j.canReview) {
-    const have = new Set(j.cards.map((c) => c.idea));
-    const read = new Set(j.progress.reads.map((r) => r.idea));
-    const waiting = faces
-      .filter((f) => read.has(f.idea) && !have.has(f.idea))
-      .slice(0, 6);
-    return (
-      <Intro overline="Milestone review" title={reason}>
-        <p>
-          A review draws on the cards you&apos;ve collected, so it opens once
-          you have {MIN_CARDS_FOR_REVIEW}.{" "}
-          {j.collectedCount === 0
-            ? "You collect a card by answering the questions at the end of its key idea."
-            : j.collectedCount === 1
-              ? "You have your first already."
-              : `You have ${j.collectedCount} already.`}
-        </p>
-        {waiting.length > 0 ? (
-          <>
-            <p className="mt-4">
-              These ideas you&apos;ve read have cards ready to collect:
-            </p>
-            <ul className="mt-3 space-y-2">
-              {waiting.map((f) => (
-                <li key={f.idea}>
-                  <Link
-                    href={f.href}
-                    className="font-reading text-lg underline underline-offset-4"
-                  >
-                    {f.title}
-                  </Link>{" "}
-                  <span className="font-ui text-sm text-ink-muted">
-                    {f.bookTitle}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </>
-        ) : (
-          <ButtonLink href="/read" className="mt-6">
-            Find an idea to read
-          </ButtonLink>
-        )}
-      </Intro>
-    );
-  }
-
+  const have = new Set(j.cards.map((c) => c.idea));
+  const read = new Set(j.progress.reads.map((r) => r.idea));
+  const waiting = faces
+    .filter((f) => read.has(f.idea) && !have.has(f.idea))
+    .slice(0, 6);
   return (
-    <Intro overline="Milestone review" title={reason}>
+    <Intro overline="Review" title={milestoneReason(pending, data)}>
       <p>
-        A few questions you&apos;ve answered before, asked again, from the ideas
-        behind your cards.
+        A review draws on the cards you&apos;ve collected, so it opens once you
+        have {MIN_CARDS_FOR_REVIEW}.{" "}
+        {j.collectedCount === 0
+          ? "You collect a card by answering the questions at the end of its key idea."
+          : j.collectedCount === 1
+            ? "You have your first already."
+            : `You have ${j.collectedCount} already.`}
       </p>
-      <p className="mt-3 text-ink-muted">
-        Nothing rides on it: your level is yours already. If some don&apos;t
-        come to mind yet, you&apos;ll look over those cards together and can try
-        a fresh set straight away, as often as you like.
-      </p>
-      <Button className="mt-6" onClick={() => start(milestone)}>
-        Begin the review
-      </Button>
+      {waiting.length > 0 ? (
+        <>
+          <p className="mt-4">
+            These ideas you&apos;ve read have cards ready to collect:
+          </p>
+          <ul className="mt-3 space-y-2">
+            {waiting.map((f) => (
+              <li key={f.idea}>
+                <Link
+                  href={f.href}
+                  className="font-reading text-lg underline underline-offset-4"
+                >
+                  {f.title}
+                </Link>{" "}
+                <span className="font-ui text-sm text-ink-muted">
+                  {f.bookTitle}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <ButtonLink href="/read" className="mt-6">
+          Find an idea to read
+        </ButtonLink>
+      )}
     </Intro>
   );
 }
@@ -299,19 +478,82 @@ export function MilestoneReview({
 function Intro({
   overline,
   title,
+  art,
   children,
 }: {
   overline: string;
   title: string;
+  /** A picture above the kicker, for a page that is otherwise words alone. */
+  art?: ReactNode;
   children: ReactNode;
 }) {
   return (
     <section aria-labelledby="review-title" className="mt-8 max-w-2xl">
+      {art && <div className="mb-5">{art}</div>}
       <p className="type-kicker text-ink">{overline}</p>
       <h1 id="review-title" className="mt-1 type-headline-l">
         {title}
       </h1>
       <div className="mt-4 font-ui text-base leading-relaxed">{children}</div>
+    </section>
+  );
+}
+
+/** A card's art in a small round frame, or a quiet stand-in without one. */
+function Medallion({ src }: { src?: string }) {
+  return (
+    <span
+      aria-hidden
+      className="relative flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-full border border-rule-strong bg-surface text-ink-muted"
+    >
+      {src ? (
+        <Image src={src} alt="" fill sizes="44px" className="object-cover" />
+      ) : (
+        <Layers className="size-5" strokeWidth={1.5} />
+      )}
+    </span>
+  );
+}
+
+/** One group of the sitting's rows: numbered, each with its card and why. */
+function ReviewList({
+  icon: Icon,
+  heading,
+  start,
+  rows,
+}: {
+  icon: LucideIcon;
+  heading: string;
+  start: number;
+  rows: Array<About & { key: string; detail: string }>;
+}) {
+  return (
+    <section className="mt-6">
+      <h2 className="flex items-center gap-2 type-kicker text-ink">
+        <Icon aria-hidden className="size-4" strokeWidth={1.75} />
+        {heading}
+      </h2>
+      <ol start={start} className={cn(CARD, "mt-2 divide-y divide-rule p-0")}>
+        {rows.map((r, i) => (
+          <li
+            key={r.key}
+            className="flex min-h-16 items-center gap-4 px-5 py-3 sm:px-6"
+          >
+            <span className="w-4 shrink-0 text-right font-ui text-sm text-ink-muted tabular-nums">
+              {start + i}
+            </span>
+            <Medallion src={r.src} />
+            <span className="min-w-0 flex-1">
+              <span className="block font-reading text-lg leading-tight">
+                {r.title}
+              </span>
+              <span className="mt-0.5 block font-ui text-sm text-ink-muted">
+                {r.detail}
+              </span>
+            </span>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
@@ -338,6 +580,7 @@ function lookupAt(item: ReviewItem, book: string | undefined) {
 function ItemStep({
   reason,
   item,
+  about,
   number,
   total,
   bookOf,
@@ -346,9 +589,10 @@ function ItemStep({
 }: {
   reason: string;
   item: ReviewItem;
+  about: About;
   number: number;
   total: number;
-  bookOf: (idea: string) => string | undefined;
+  bookOf: (item: ReviewItem) => string | undefined;
   onAnswer: (choice: number) => void;
   onNext: () => void;
 }) {
@@ -368,13 +612,13 @@ function ItemStep({
     if (answered) return;
     setPicked(i);
     onAnswer(i);
-    const book = bookOf(item.idea);
+    const book = bookOf(item);
     if (item.quiz && book)
       recordQuizAnswer({
         quiz: item.quiz.quiz,
         q: item.quiz.q,
         book,
-        idea: item.idea,
+        ...(item.idea && { idea: item.idea }),
         choice: i,
         correct: i === item.answer,
       });
@@ -401,8 +645,15 @@ function ItemStep({
         className="mt-2"
       />
 
-      <div className="mt-4 flex justify-end">
-        <LookItUp {...lookupAt(item, bookOf(item.idea))} />
+      <div className="mt-4 flex items-center gap-3">
+        <Medallion src={about.src} />
+        <p className="min-w-0 flex-1 font-ui text-sm text-ink-muted">
+          {item.why === "due"
+            ? "Due today, from "
+            : "From your weakest cards: "}
+          <span className="font-reading text-base text-ink">{about.title}</span>
+        </p>
+        <LookItUp {...lookupAt(item, bookOf(item))} />
       </div>
 
       <div className={cn(PANEL_RAISED, "mt-2 p-5 sm:p-6")}>
@@ -478,6 +729,11 @@ function ItemStep({
               <p className="mt-1 text-[0.9375rem] leading-relaxed">
                 {item.explanation}
               </p>
+              {!correct && item.quiz && (
+                <p className="mt-2 text-sm text-ink-muted">
+                  This one comes back tomorrow.
+                </p>
+              )}
             </div>
           )}
         </div>
@@ -498,6 +754,7 @@ function ItemStep({
 
 function ResultStep({
   data,
+  reason,
   sitting,
   result,
   faces,
@@ -506,6 +763,7 @@ function ResultStep({
   onNext,
 }: {
   data: JourneyData;
+  reason: string;
   sitting: Sitting;
   result: Result;
   faces: CardFaceView[];
@@ -524,10 +782,10 @@ function ResultStep({
     return () => cancelAnimationFrame(raf);
   }, []);
 
-  const reason = milestoneReason(sitting.milestone, data);
   const score = `You got ${result.right} of ${result.total}.`;
 
-  if (!result.passed) {
+  // the questions due today alone: nothing to pass, the misses come back
+  if (!result.passed && sitting.milestone) {
     const missed = result.missed
       .map((id) => faces.find((f) => f.idea === id))
       .filter((f): f is CardFaceView => !!f);
@@ -617,9 +875,15 @@ function ResultStep({
               {score}{" "}
               {result.right === result.total
                 ? "Every one right."
-                : "Well remembered."}
+                : result.passed
+                  ? "Well remembered."
+                  : ""}
             </p>
-            <p className="mt-2">Your cards are stronger for it.</p>
+            <p className="mt-2">
+              {result.right < result.total
+                ? "The ones that didn't come to mind yet come back tomorrow."
+                : "Your cards are stronger for it."}
+            </p>
           </div>
         </div>
       </div>

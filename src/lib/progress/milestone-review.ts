@@ -3,6 +3,10 @@
  * weighted to the weakest. Pure and seeded: the same seed gives the same
  * sitting, and each retake uses a new seed for a fresh draw.
  *
+ * Questions due for spaced review come first (review-merge, Rob's mock A,
+ * 2026-12-15: one review, "the ones due today first, then your weakest
+ * cards"), then the weakest cards fill the sitting.
+ *
  * Three item shapes, all from existing content:
  *  - verse:    the card's verse; which idea is it from?
  *  - summary:  the card's summary; which verse goes with it?
@@ -52,7 +56,40 @@ export type ReviewItem = {
   explanation: string;
   /** Set for "question" items, so the answer also feeds spaced review. */
   quiz?: { quiz: string; q: string };
+  /** Why it is asked: due for spaced review today, or from a weak card. */
+  why?: "due" | "weak";
+  /** The book, when the item has no card to say it (a book's own quiz). */
+  book?: string;
 };
+
+/** A question due for spaced review, as the review needs it. */
+export type DueQuestion = {
+  quiz: string;
+  book?: string;
+  /** The key idea it belongs to; a book's own quiz has none. */
+  idea?: string;
+  question: Pick<
+    CardFace["questions"][number],
+    "id" | "prompt" | "choices" | "answer" | "explanation" | "refLabel"
+  >;
+};
+
+/** A due question as a review item. */
+export function dueItem(d: DueQuestion): ReviewItem {
+  const q = d.question;
+  return {
+    key: `${d.idea ?? d.quiz}|q|${q.id}`,
+    idea: d.idea ?? "",
+    kind: "question",
+    prompt: q.prompt,
+    choices: q.choices,
+    answer: q.answer,
+    explanation: `${q.explanation} See ${q.refLabel}.`,
+    quiz: { quiz: d.quiz, q: q.id },
+    why: "due",
+    ...(d.book && { book: d.book }),
+  };
+}
 
 export const REVIEW_MIN_ITEMS = 5;
 export const REVIEW_MAX_ITEMS = 8;
@@ -123,24 +160,30 @@ function withChoices(
 
 /**
  * One sitting: between REVIEW_MIN_ITEMS and REVIEW_MAX_ITEMS items (fewer only
- * when the cards can't make that many different items). `weakness` maps idea
- * to weight (from cardStandings); `all` supplies wrong choices.
+ * when the cards can't make that many different items). The `due` questions
+ * come first, in the order given; with no cards the sitting is those alone.
+ * `weakness` maps idea to weight (from cardStandings); `all` supplies wrong
+ * choices.
  */
 export function buildReview({
   collected,
   all,
   weakness,
   seed,
+  due = [],
 }: {
   collected: CardFace[];
   all: CardFace[];
   weakness: Map<string, number>;
   seed: string;
+  due?: DueQuestion[];
 }): ReviewItem[] {
   const rand = seeded(seed);
   const size = Math.min(
     REVIEW_MAX_ITEMS,
-    Math.max(REVIEW_MIN_ITEMS, collected.length),
+    collected.length === 0
+      ? due.length
+      : Math.max(REVIEW_MIN_ITEMS, collected.length),
   );
   const order = weightedOrder(
     collected,
@@ -167,6 +210,7 @@ export function buildReview({
         answer: q.answer,
         explanation: `${q.explanation} See ${q.refLabel}.`,
         quiz: { quiz: q.quiz, q: q.id },
+        why: "weak",
       };
     }
     const key = `${card.idea}|${kind}`;
@@ -205,6 +249,13 @@ export function buildReview({
   // 2026-12-06: recycle answered questions rather than quiz the cards
   // themselves). One per card a round, weakest cards first, until the
   // sitting is full or the questions run out.
+  for (const d of due) {
+    if (items.length >= size) break;
+    const item = dueItem(d);
+    if (used.has(item.key)) continue;
+    used.add(item.key);
+    items.push(item);
+  }
   const most = Math.max(0, ...collected.map((c) => c.questions.length));
   for (let round = 0; round < most && items.length < size; round++) {
     for (const card of order) {
@@ -223,10 +274,14 @@ export function sittingResult(
   items: ReviewItem[],
   picked: Record<string, number>,
 ) {
-  const shown = [...new Set(items.map((i) => i.idea))];
+  // a book's own quiz has no card to record
+  const shown = [...new Set(items.map((i) => i.idea).filter(Boolean))];
   const missed = [
     ...new Set(
-      items.filter((i) => picked[i.key] !== i.answer).map((i) => i.idea),
+      items
+        .filter((i) => picked[i.key] !== i.answer)
+        .map((i) => i.idea)
+        .filter(Boolean),
     ),
   ];
   const right = items.filter((i) => picked[i.key] === i.answer).length;

@@ -32,6 +32,7 @@ export function pageName(path = "/") {
   const p = path.split(/[?#]/)[0].replace(/\/$/, "") || "/";
   if (p === "/") return "Home";
   if (p === "/journey") return "My Journey";
+  if (p === "/journey/review") return "the review";
   if (p === "/path") return "the path you're on";
   if (p === "/read") return "Read";
   let m = p.match(/^\/bible\/([a-z0-9-]+)\/(\d+)$/);

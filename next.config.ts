@@ -78,6 +78,12 @@ const config = (phase: string): NextConfig => ({
         destination: "/how-we-built-this",
         permanent: true,
       },
+      // Review now joined the review page (review-merge, Rob's mock A, 2026-12-15).
+      {
+        source: "/journey/due",
+        destination: "/journey/review",
+        permanent: true,
+      },
     ];
   },
   // Standard safety headers on every response (2026-12-10). HSTS comes

@@ -31,11 +31,7 @@ import { ArtSettingsControls } from "@/components/myrtle/art-settings";
 import { PassportShelf } from "@/components/path/passport-shelf";
 import type { PathInfo } from "@/lib/progress/path";
 import { RuledHeading } from "@/components/myrtle/ornament";
-import {
-  QuestionCard,
-  type QuestionView,
-  type QuizView,
-} from "@/components/progress/quiz";
+import type { QuestionView, QuizView } from "@/components/progress/quiz";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { canonGenre, GENRE_LABEL } from "@/lib/content/read";
@@ -46,7 +42,6 @@ import type { CardBackView } from "@/lib/content/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { Collections } from "./collections";
 import { ReadyForYou } from "./ready-for-you";
-import { LookItUp } from "@/components/progress/look-it-up";
 import {
   USAGE_AWARDS,
   UsageAwards,
@@ -106,14 +101,13 @@ type Journey = NonNullable<ReturnType<typeof useJourney>>;
 
 /** The parts of My Journey that have their own page (Rob, 2026-12-07). */
 export type JourneySection =
-  "due" | "cards" | "books" | "marks" | "awards" | "settings";
+  "cards" | "books" | "marks" | "awards" | "settings";
 
 const JOURNAL_H2 =
   "mb-6 flex flex-wrap items-baseline gap-x-3 border-b border-rule pb-2 font-reading text-3xl";
 const JOURNAL_SUB = "font-ui text-sm text-ink-muted";
 
 const SECTION_TITLE: Record<JourneySection, string> = {
-  due: "Review now",
   cards: "Cards",
   books: "Books of the Bible",
   marks: "My journal",
@@ -142,15 +136,14 @@ export function JourneyView({
   // fetched once per tab (/api/journey/…), each only where it is used
   const data = useJourneyData();
   const review = useFetchedJson<Record<string, ReviewQuestion>>(
-    !section || section === "due" ? "/api/journey/review" : null,
+    !section ? "/api/journey/review" : null,
   );
   const faces = useFetchedJson<CardFaceDisplay[]>(
     !section || section === "cards" ? "/api/journey/faces" : null,
   );
   const journey = useJourney(data);
   const extrasIn =
-    (review || !(!section || section === "due")) &&
-    (faces || !(!section || section === "cards"));
+    (review || !!section) && (faces || !(!section || section === "cards"));
   const j = extrasIn ? journey : null;
   const name = useReaderName();
   const ready = !!j;
@@ -204,10 +197,6 @@ export function JourneyView({
                       : "road"
             }
           />
-        </div>
-      ) : section === "due" ? (
-        <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
-          <ReviewNow j={j} review={review!} />
         </div>
       ) : section === "cards" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
@@ -322,7 +311,7 @@ function Hub({
   const reviewLink =
     cardsWaiting || due > 0
       ? {
-          href: cardsWaiting ? "/journey/review" : "/journey/due",
+          href: "/journey/review",
           count: due,
           detail: cardsWaiting
             ? "A short review of your cards is ready"
@@ -573,72 +562,6 @@ function FaceThumb({ src }: { src: string }) {
 /* ---------- where you are ---------- */
 
 /* ---------- the road ---------- */
-
-/* ---------- review ---------- */
-
-function ReviewNow({
-  j,
-  review,
-}: {
-  j: Journey;
-  review: Record<string, ReviewQuestion>;
-}) {
-  // The set is fixed when the section mounts, so a question answered right
-  // (and so no longer due) stays on screen with its feedback.
-  const [keys] = useState(() =>
-    j.due
-      .map((c) => questionKey(c.quiz, c.q))
-      .filter((k) => k in review)
-      .slice(0, 10),
-  );
-  const waiting = j.due.filter(
-    (c) => questionKey(c.quiz, c.q) in review,
-  ).length;
-  return (
-    <section aria-labelledby="review">
-      <RuledHeading id="review">Review now</RuledHeading>
-      {keys.length === 0 ? (
-        <p className="mt-6 max-w-2xl font-ui text-ink-muted">
-          Nothing to review today. Questions you miss in a quiz come back here
-          the next day, then again after longer gaps.
-        </p>
-      ) : (
-        <>
-          <p className="mt-6 max-w-2xl font-ui">
-            {keys.length === 1
-              ? "One question is ready for review."
-              : `${keys.length} questions are ready for review.`}{" "}
-            {waiting > keys.length && (
-              <span className="text-ink-muted">
-                {waiting - keys.length} more after these.
-              </span>
-            )}
-          </p>
-          <LookItUp className="mt-4" book={review[keys[0]].quiz.book} />
-          <ol className="mt-4 max-w-3xl space-y-4">
-            {keys.map((k) => {
-              const r = review[k];
-              return (
-                <li key={k}>
-                  <p className="mb-1.5 font-ui text-xs text-ink-muted">
-                    {r.bookTitle} ·{" "}
-                    <a
-                      href={r.where.href}
-                      className="underline underline-offset-4"
-                    >
-                      {r.where.title}
-                    </a>
-                  </p>
-                  <QuestionCard quiz={r.quiz} question={r.question} />
-                </li>
-              );
-            })}
-          </ol>
-        </>
-      )}
-    </section>
-  );
-}
 
 /* ---------- cards ---------- */
 

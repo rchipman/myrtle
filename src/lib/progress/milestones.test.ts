@@ -424,6 +424,52 @@ describe("building a review", () => {
     expect(weakShown).toBeGreaterThanOrEqual(36);
   });
 
+  it("puts the questions due today first, then fills from the weakest cards", () => {
+    const q = (c: CardFace) => ({
+      quiz: c.questions[0].quiz,
+      question: c.questions[0],
+    });
+    const due = [
+      { ...q(all[9]), book: "ruth", idea: all[9].idea },
+      // a book's own quiz: no card behind it
+      { ...q(all[10]), book: "ruth" },
+    ];
+    const items = buildReview({
+      collected: all.slice(0, 6),
+      all,
+      weakness: new Map(),
+      seed: "due",
+      due,
+    });
+    expect(items.slice(0, 2).map((i) => i.why)).toEqual(["due", "due"]);
+    expect(items[0].idea).toBe(all[9].idea);
+    expect(items[1].idea).toBe("");
+    expect(items[1].book).toBe("ruth");
+    expect(items.slice(2).every((i) => i.why === "weak")).toBe(true);
+    expect(items.length).toBe(6);
+    // a due question from a collected card is not asked twice
+    const twice = buildReview({
+      collected: all.slice(0, 6),
+      all,
+      weakness: new Map(),
+      seed: "due",
+      due: [{ ...q(all[0]), idea: all[0].idea }],
+    });
+    expect(new Set(twice.map((i) => i.key)).size).toBe(twice.length);
+    // no cards: the due questions alone
+    const alone = buildReview({
+      collected: [],
+      all,
+      weakness: new Map(),
+      seed: "d",
+      due,
+    });
+    expect(alone.length).toBe(2);
+    // a missed book question records no card
+    const r = sittingResult(alone, {});
+    expect(r.missed).toEqual([all[9].idea]);
+  });
+
   it("scores a sitting and lists the cards shown and missed", () => {
     const items = buildReview({
       collected: all.slice(0, 5),
