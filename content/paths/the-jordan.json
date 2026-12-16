@@ -1,0 +1,644 @@
+{
+  "id": "the-jordan",
+  "title": "The Jordan: crossing over",
+  "summary": "One river, eight crossings: Lot's green plain, Jacob alone at the Jabbok, Israel on dry ground, a deadly password, a king coming home, Elijah's cloak, Naaman's seven dips and the baptism of Jesus.",
+  "kind": "entity",
+  "scene": "scene-red-sea",
+  "sessions": [
+    {
+      "id": "lot-sees-the-plain",
+      "title": "Lot sees the well-watered plain",
+      "era": "patriarchs",
+      "when": "About 2000 BC (debated)",
+      "recap": "This path follows one river, the Jordan, from its first mention in the Bible to the day Jesus came up out of its water. People keep crossing it to begin again. It first appears as a view. Abram and his nephew Lot stand in the hills near Bethel with more flocks than one land can feed. Abram gives Lot first choice. Lot looks down on the plain of the Jordan, well watered like the garden of the LORD, and takes it, pitching his tent toward Sodom.",
+      "world": "The river's name is often linked to a Hebrew word meaning to go down, and it does go down: it ends at the Dead Sea, more than 400 metres below sea level. Near its mouth the valley opens into a wide, watered plain the Hebrew calls the kikkar, the disk. Where on that plain Sodom stood is debated. Some place it north of the Dead Sea, at Tall el-Hammam; others look to the sea's southern end. Abram and Lot were herders who moved their tents with their flocks.",
+      "ideas": ["lot-chooses-the-plain"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "Gen 13:3-10",
+        "caption": "The hills between Bethel and Ai, where Lot looked east and saw the whole plain of the Jordan."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "jordan-river"
+      },
+      "quizzes": ["lot-chooses-the-plain-quiz"],
+      "reflect": "Lot chose what looked best to him. When you face a choice, what do you look at first?",
+      "stamp": {
+        "place": "PLAIN OF THE JORDAN"
+      },
+      "claims": [
+        {
+          "text": "Abram and Lot came to the place between Bethel and Ai; the land could not support both of them, and Abram offered Lot the first choice.",
+          "certainty": "scripture",
+          "refs": ["Gen 13:3-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Lot saw that the whole plain of the Jordan was well watered like the garden of the LORD, chose it, and pitched his tent toward Sodom.",
+          "certainty": "scripture",
+          "refs": ["Gen 13:10-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus was baptized by John in the Jordan and came up out of the water.",
+          "certainty": "scripture",
+          "refs": ["Mark 1:9-10"],
+          "section": "recap"
+        },
+        {
+          "text": "When Abraham lived, if he can be dated at all, is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-patriarchal-age"],
+          "positions": [
+            {
+              "label": "Early second millennium BC",
+              "text": "The Bible's own numbers place the patriarchs in the first half of the second millennium BC.",
+              "sources": ["wikipedia-patriarchal-age"]
+            },
+            {
+              "label": "Cannot be dated",
+              "text": "Many hold that the patriarchs' history can be neither proven nor disproven, and some see the stories as written much later.",
+              "sources": ["wikipedia-patriarchal-age"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "One explanation of the name Jordan derives it from a Hebrew root meaning to descend or flow down; the river runs through the Sea of Galilee and ends in the Dead Sea, about 420 metres below sea level.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jordan-river"],
+          "section": "world"
+        },
+        {
+          "text": "The Hebrew word for the plain, kikkar, means the disk: a well-watered, disk-shaped plain just north of the Dead Sea.",
+          "certainty": "consensus",
+          "sources": ["bas-where-is-sodom"],
+          "section": "world"
+        },
+        {
+          "text": "Where Sodom stood is debated, and the archaeological evidence is inconclusive.",
+          "certainty": "debated",
+          "sources": ["wikipedia-sodom-and-gomorrah", "bas-where-is-sodom"],
+          "positions": [
+            {
+              "label": "North of the Dead Sea",
+              "text": "Steven Collins, drawing on the geography of Genesis 13 and his digs at Tall el-Hammam, places Sodom on the plain northeast of the Dead Sea, east of Bethel and Ai.",
+              "sources": ["bas-where-is-sodom"]
+            },
+            {
+              "label": "South of the Dead Sea",
+              "text": "Others look to the southern end of the sea: the flooded southern basin, or the Early Bronze Age sites of Bab edh-Dhra and Numeira.",
+              "sources": ["wikipedia-sodom-and-gomorrah"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Abram and Lot both had flocks, herds and tents, and their herdsmen quarrelled over the land.",
+          "certainty": "scripture",
+          "refs": ["Gen 13:5-7"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "jacob-crosses-with-a-staff",
+      "title": "Jacob crosses with only a staff",
+      "era": "patriarchs",
+      "when": "Two generations after Abraham",
+      "recap": "Lot went down to the river's plain. Two generations later Abraham's grandson Jacob comes back to it. Twenty years before, he fled east from his angry brother and crossed the Jordan with only a staff. Now he returns with wives, eleven sons and great flocks, and Esau is coming with four hundred men. Jacob prays, remembering that first crossing. That night, at the ford of the Jabbok, a stream running into the Jordan, he is left alone, and a man wrestles with him until daybreak.",
+      "world": "The Jabbok is usually identified with the Zarqa River, the second largest stream to join the lower Jordan, after the Yarmouk. It comes in from the east, between the Sea of Galilee and the Dead Sea, and in the Bible it marks a border between the tribes of Reuben and Gad and the land of Ammon. A ford is a shallow place where people and animals can wade across. Jacob looks back: with only my staff I came across the Jordan, but now I have become two camps.",
+      "ideas": ["wrestling-at-the-jabbok"],
+      "seeIt": {
+        "place": "mahanaim",
+        "ref": "Gen 32:1-2",
+        "caption": "Mahanaim, near the Jabbok, where the angels of God met Jacob on his way home."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jacob"
+      },
+      "quizzes": ["wrestling-at-the-jabbok-quiz"],
+      "reflect": "Jacob once crossed with nothing but a staff. Looking back, what have you been given since your own first crossing?",
+      "stamp": {
+        "place": "THE JABBOK"
+      },
+      "claims": [
+        {
+          "text": "Jacob fled from Esau to his uncle Laban in Haran and served there twenty years.",
+          "certainty": "scripture",
+          "refs": ["Gen 27:41-43", "Gen 31:38"],
+          "section": "recap"
+        },
+        {
+          "text": "Esau was coming to meet Jacob with four hundred men, and Jacob prayed, remembering that he had crossed the Jordan with only his staff.",
+          "certainty": "scripture",
+          "refs": ["Gen 32:6-12"],
+          "section": "recap"
+        },
+        {
+          "text": "At night Jacob took his two wives, two maidservants and eleven sons across the ford of the Jabbok and was left alone, and a man wrestled with him until daybreak.",
+          "certainty": "scripture",
+          "refs": ["Gen 32:22-24"],
+          "section": "recap"
+        },
+        {
+          "text": "The Jabbok is identified with the Zarqa River, the second largest tributary of the lower Jordan after the Yarmouk, which flows into the Jordan between the Sea of Galilee and the Dead Sea.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-zarqa-river", "jewish-encyclopedia-jabbok"],
+          "section": "world"
+        },
+        {
+          "text": "The Jabbok was the boundary between the territory of Reuben and Gad and that of Ammon.",
+          "certainty": "consensus",
+          "sources": ["jewish-encyclopedia-jabbok"],
+          "section": "world"
+        },
+        {
+          "text": "Jacob prayed, “with only my staff I came across the Jordan, but now I have become two camps.”",
+          "certainty": "scripture",
+          "refs": ["Gen 32:10"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-waters-stand-in-a-heap",
+      "title": "The waters stand in a heap",
+      "era": "conquest-judges",
+      "when": "1400s or 1200s BC (debated)",
+      "recap": "Centuries later Jacob's family, now the nation of Israel, camps on the river's east bank. Moses has died within sight of the land he would not enter. It is harvest, and the Jordan is over its banks. The priests carry the ark into the river, and as their feet touch the edge the flow stops. Far upstream, at a town called Adam, the water stands up in a heap. The whole nation crosses on dry ground, and twelve stones come up from the riverbed.",
+      "world": "The town of Adam is often linked to Damiya, whose name sounds like it. There the river's high banks have collapsed more than once and dammed the flow: in 1927 an earthquake set off a landslide that stopped the Jordan for about 22 hours, and a medieval writer reports the same in 1266. Some suggest God worked through such an event; whether one came at Joshua's time cannot be known. Joshua gives his own reason: so all peoples may know the LORD's hand is mighty.",
+      "ideas": ["stones-from-the-jordan"],
+      "seeIt": {
+        "place": "jordan-river",
+        "ref": "Josh 3:16",
+        "caption": "The Jordan opposite Jericho, where the river stood still and backed up as far as the town of Adam."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "joshua"
+      },
+      "quizzes": ["stones-from-the-jordan-quiz"],
+      "reflect": "The stones were set up so children would ask what they meant. What reminds you of a time you were carried across?",
+      "stamp": {
+        "place": "OPPOSITE JERICHO"
+      },
+      "claims": [
+        {
+          "text": "The LORD showed Moses the land from Mount Nebo and told him he would not cross into it, and Moses died there in Moab.",
+          "certainty": "scripture",
+          "refs": ["Deut 34:1-5"],
+          "section": "recap"
+        },
+        {
+          "text": "The Jordan overflowed its banks at harvest; when the priests' feet touched the water, it stood still and backed up as far as Adam, the water toward the Salt Sea was cut off, and the people crossed opposite Jericho on dry ground.",
+          "certainty": "scripture",
+          "refs": ["Josh 3:14-17"],
+          "section": "recap"
+        },
+        {
+          "text": "Twelve men each took a stone from the middle of the Jordan, and Joshua set them up at Gilgal.",
+          "certainty": "scripture",
+          "refs": ["Josh 4:1-8", "Josh 4:20"],
+          "section": "recap"
+        },
+        {
+          "text": "The date of the Exodus, and so of the crossing a generation later, is debated.",
+          "certainty": "debated",
+          "sources": [
+            "bas-dating-the-exodus",
+            "wikipedia-israelite-conquest-of-canaan"
+          ],
+          "positions": [
+            {
+              "label": "Early date, 1400s BC",
+              "text": "Counting back from 1 Kings 6:1 puts the Exodus about 1446 BC, and the crossing forty years later.",
+              "sources": ["bas-dating-the-exodus"]
+            },
+            {
+              "label": "Late date, 1200s BC",
+              "text": "Many who see a real event behind the story place the Exodus in the 1200s BC, under Ramesses II; many archaeologists doubt a single conquest at all.",
+              "sources": [
+                "bas-dating-the-exodus",
+                "wikipedia-israelite-conquest-of-canaan"
+              ]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Damieh, whose name seems related to Adam, lies upstream where collapses of the Jordan's steep banks have dammed the river: in 1927 a landslide in the Jericho earthquake stopped it for about 22.5 hours, and al-Nuwayri reports a damming near Damieh in AD 1266.",
+          "certainty": "consensus",
+          "sources": ["williams-geology-of-the-exodus"],
+          "section": "world"
+        },
+        {
+          "text": "Some link the stopping of the Jordan in Joshua 3 to such a landslide, though whether one happened at the time Joshua reports cannot be known without dating landslide deposits from that period.",
+          "certainty": "speculative",
+          "sources": ["williams-geology-of-the-exodus"],
+          "section": "world"
+        },
+        {
+          "text": "Joshua said the LORD dried up the Jordan so that all the peoples of the earth may know that his hand is mighty.",
+          "certainty": "scripture",
+          "refs": ["Josh 4:23-24"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "shibboleth-at-the-fords",
+      "title": "Shibboleth at the fords",
+      "era": "conquest-judges",
+      "when": "About 1200 to 1050 BC (debated)",
+      "recap": "The river that opened for all Israel becomes a line between Israelites. In the days of the judges, Jephthah of Gilead, east of the Jordan, beats the Ammonites. The men of Ephraim, west of the river, are furious they were not called, and the quarrel turns into war. Gilead wins and seizes the fords. Every man who asks to cross must say one word: Shibboleth. Those who say Sibboleth are killed there at the river. The crossing Joshua's people made together has become a trap.",
+      "world": "The Jordan split Israel in two. Reuben, Gad and half of Manasseh lived on the east bank, and the western tribes could treat them as outsiders: the Ephraimites mock the Gileadites as fugitives from Ephraim. The river had a number of fords, shallow places where it could be waded, so whoever held them held the way home. The tribes spoke Hebrew with their own accents, and on the simplest reading an Ephraimite's accent gave him away.",
+      "ideas": ["shibboleth"],
+      "seeIt": {
+        "place": "gilead",
+        "ref": "Judg 12:4-5",
+        "caption": "Gilead, on the Jordan's east bank, whose men held the fords against Ephraim."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jephthah"
+      },
+      "quizzes": ["shibboleth-quiz"],
+      "reflect": "One word decided who belonged. Are there lines you draw that leave people on the far bank?",
+      "stamp": {
+        "place": "FORDS OF THE JORDAN"
+      },
+      "claims": [
+        {
+          "text": "Jephthah of Gilead defeated the Ammonites.",
+          "certainty": "scripture",
+          "refs": ["Judg 11:1", "Judg 11:32-33"],
+          "section": "recap"
+        },
+        {
+          "text": "The men of Ephraim complained that Jephthah had fought Ammon without calling them, and Gilead fought and defeated Ephraim.",
+          "certainty": "scripture",
+          "refs": ["Judg 12:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "The Gileadites captured the fords of the Jordan, made each fugitive say Shibboleth, and killed those who said Sibboleth.",
+          "certainty": "scripture",
+          "refs": ["Judg 12:5-6"],
+          "section": "recap"
+        },
+        {
+          "text": "Many Israelite villages appeared in the central hill country in the 1100s BC, the setting the book of Judges describes.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-israelites", "wikipedia-biblical-judges"],
+          "section": "when"
+        },
+        {
+          "text": "Moses gave land east of the Jordan to Reuben, Gad and half the tribe of Manasseh.",
+          "certainty": "scripture",
+          "refs": ["Num 32:33", "Josh 13:8"],
+          "section": "world"
+        },
+        {
+          "text": "The Ephraimites had said, “You Gileadites are fugitives in Ephraim.”",
+          "certainty": "scripture",
+          "refs": ["Judg 12:4"],
+          "section": "world"
+        },
+        {
+          "text": "The Jordan has a number of fords, one of them known as the place of the Shibboleth killings.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jordan-river"],
+          "section": "world"
+        },
+        {
+          "text": "On the simplest reading, the Ephraimites were betrayed by their dialect, though scholars differ on exactly how the test worked.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shibboleth", "ehll-shibboleth"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "david-crosses-back",
+      "title": "David crosses back as king",
+      "era": "kingdom",
+      "when": "Late in David's reign",
+      "recap": "Later the river marks a king's lowest point. When his son Absalom rebels, David flees Jerusalem and crosses the Jordan by night. At Mahanaim, where Jacob once met the angels, an old man of Gilead named Barzillai feeds the king's hungry people. Now Absalom is dead and David comes back to the river. The men of Judah meet him at Gilgal, Joshua's first camp, and his household is carried over the ford. Before he crosses, David spares an enemy and says goodbye to a friend.",
+      "world": "Mahanaim lay east of the Jordan, near the Jabbok, a safe distance from Jerusalem. Its exact site is uncertain; one proposal is Tell edh-Dhahab el-Gharbi. Barzillai and two other men brought beds, basins and food for a tired army: wheat, barley, flour, roasted grain, beans, lentils, honey, curds, sheep and cheese. Barzillai is eighty, and what he asks is to die in his own city, near his father and mother's tomb, as Jacob and Joseph once asked to be buried with their own.",
+      "ideas": ["the-king-crosses-back"],
+      "seeIt": {
+        "place": "gilgal",
+        "ref": "2Sam 19:15",
+        "caption": "Gilgal by the Jordan, where the men of Judah came to bring their king back across the river."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "david"
+      },
+      "quizzes": ["the-king-crosses-back-quiz"],
+      "reflect": "David spared the man who cursed him on the very day he came home. Is there someone you could let off today?",
+      "stamp": {
+        "place": "GILGAL"
+      },
+      "claims": [
+        {
+          "text": "When Absalom rebelled, David fled Jerusalem; he and his people crossed the Jordan, and by daybreak no one was left who had not crossed.",
+          "certainty": "scripture",
+          "refs": ["2Sam 15:13-14", "2Sam 17:22"],
+          "section": "recap"
+        },
+        {
+          "text": "Angels of God met Jacob at the place he named Mahanaim.",
+          "certainty": "scripture",
+          "refs": ["Gen 32:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "At Mahanaim Barzillai the Gileadite and others brought food for David and his hungry people.",
+          "certainty": "scripture",
+          "refs": ["2Sam 17:27-29"],
+          "section": "recap"
+        },
+        {
+          "text": "The men of Judah came to Gilgal to escort the king across the Jordan, and the king's household was carried over at the ford.",
+          "certainty": "scripture",
+          "refs": ["2Sam 19:15-18"],
+          "section": "recap"
+        },
+        {
+          "text": "Israel's first camp across the Jordan was at Gilgal.",
+          "certainty": "scripture",
+          "refs": ["Josh 4:19"],
+          "section": "recap"
+        },
+        {
+          "text": "Common chronologies place David's reign at roughly 1010 to 970 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-united-monarchy"],
+          "section": "when"
+        },
+        {
+          "text": "Mahanaim was near the Jabbok, but its precise location is uncertain; Tell edh-Dhahab el-Gharbi is one proposed site.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mahanaim"],
+          "section": "world"
+        },
+        {
+          "text": "Shobi, Machir and Barzillai brought beds, basins, earthen vessels, wheat, barley, flour, roasted grain, beans, lentils, honey, curds, sheep and cheese.",
+          "certainty": "scripture",
+          "refs": ["2Sam 17:27-29"],
+          "section": "world"
+        },
+        {
+          "text": "Barzillai, eighty years old, asked to die in his own city near the tomb of his father and mother.",
+          "certainty": "scripture",
+          "refs": ["2Sam 19:35-37"],
+          "section": "world"
+        },
+        {
+          "text": "Jacob asked to be buried with his fathers, and Joseph asked that his bones be carried up from Egypt.",
+          "certainty": "scripture",
+          "refs": ["Gen 49:29", "Gen 50:25"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-cloak-strikes-the-water",
+      "title": "The cloak strikes the water",
+      "era": "divided-kingdom",
+      "when": "About 850 BC",
+      "recap": "More than a century after David, the river parts again, this time for two men. The prophet Elijah walks to the Jordan with Elisha, who will follow him, while fifty prophets watch from a distance. Elijah rolls up his cloak and strikes the water. It divides, and the two cross on dry ground. On the far side Elijah is taken up. Elisha picks up the fallen cloak and strikes the river himself: Where now is the LORD, the God of Elijah? The water parts, and he crosses back alone.",
+      "world": "A prophet's cloak, or mantle, was a sign of his calling. When Elijah first chose Elisha, he threw his cloak around him as he ploughed. So the cloak that falls by the Jordan says the work passes on. The crossing happens near Jericho, close to where Joshua's people crossed into the land. Christian tradition later marked the hill where Elijah went up on the east bank, near the place remembered for Jesus' baptism.",
+      "ideas": ["chariot-of-fire"],
+      "seeIt": {
+        "place": "jordan-river",
+        "ref": "2Kgs 2:13-14",
+        "caption": "The bank of the Jordan, where Elisha stood with Elijah's cloak and struck the water."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "elisha"
+      },
+      "quizzes": ["chariot-of-fire-quiz"],
+      "reflect": "Elisha asked, Where now is the God of Elijah? Whose faith have you been handed to carry on?",
+      "stamp": {
+        "place": "THE FAR BANK"
+      },
+      "claims": [
+        {
+          "text": "Fifty of the sons of the prophets stood at a distance as Elijah and Elisha stood by the Jordan; Elijah struck the water with his rolled-up cloak, it parted, and they crossed on dry ground.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 2:7-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Elijah went up in a whirlwind, and Elisha took up his fallen cloak, struck the water asking where the LORD, the God of Elijah, was, and crossed over.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 2:11-14"],
+          "section": "recap"
+        },
+        {
+          "text": "Elijah and Elisha were active in the northern kingdom of Israel in the 800s BC, in the time of Ahab and the kings after him.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-elisha", "wikipedia-ahab"],
+          "section": "when"
+        },
+        {
+          "text": "Elijah's mantle was a garment linked to a prophet's authority.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-elisha"],
+          "section": "world"
+        },
+        {
+          "text": "Elijah found Elisha plowing and threw his cloak around him.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 19:19"],
+          "section": "world"
+        },
+        {
+          "text": "Elijah and Elisha came to the Jordan from Jericho, and Israel had crossed the Jordan opposite Jericho.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 2:4-6", "Josh 3:16"],
+          "section": "world"
+        },
+        {
+          "text": "Early Christian tradition linked Tell el-Kharrar, called Elijah's Hill, on the east bank near the Bethany beyond the Jordan baptism site, to Elijah's ascent.",
+          "certainty": "tradition",
+          "sources": [
+            "bas-bethany-beyond-the-jordan-unesco",
+            "wikipedia-al-maghtas"
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 8
+    },
+    {
+      "id": "naaman-dips-seven-times",
+      "title": "Naaman dips seven times",
+      "era": "divided-kingdom",
+      "when": "The 800s BC",
+      "recap": "Elisha now carries Elijah's cloak, and the river becomes a place of healing. Naaman, commander of the army of Aram, Israel's enemy to the north, has a skin disease. A captured Israelite girl sends him to the prophet in Samaria. Elisha does not even come out. He sends word: wash seven times in the Jordan. Naaman storms off; the rivers of Damascus are better. His servants talk him round, and he dips seven times. His skin becomes like a little child's, and an enemy general goes home clean.",
+      "world": "Naaman had reason to boast. The Abana, today's Barada, rises in the Anti-Lebanon mountains and runs through Damascus, its branches watering the green oasis around the city. The text puts the cure not in the water but in doing what the prophet said: he dipped according to the word of the man of God. A chapter later the river is a work site. The prophets cut beams on its bank, a borrowed axe head flies into the water, and Elisha makes the iron float.",
+      "ideas": ["naaman-is-healed"],
+      "seeIt": {
+        "place": "damascus",
+        "ref": "2Kgs 5:12",
+        "caption": "Damascus, whose rivers Abanah and Pharpar Naaman thought better than all the waters of Israel."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "naaman"
+      },
+      "quizzes": ["naaman-is-healed-quiz"],
+      "reflect": "Naaman wanted something grand and was asked to do something plain. Is there a plain step you have been putting off?",
+      "stamp": {
+        "place": "THE JORDAN"
+      },
+      "claims": [
+        {
+          "text": "Naaman, commander of the army of the king of Aram, had leprosy, and a young girl captured from Israel told his wife about the prophet in Samaria.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 5:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Elisha sent a messenger telling Naaman to wash seven times in the Jordan; Naaman went away angry, saying the rivers of Damascus were better.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 5:10-12"],
+          "section": "recap"
+        },
+        {
+          "text": "His servants persuaded him, and he dipped seven times in the Jordan, and his flesh became like that of a little child.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 5:13-14"],
+          "section": "recap"
+        },
+        {
+          "text": "Elisha's work is placed in the 800s BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-elisha"],
+          "section": "when"
+        },
+        {
+          "text": "The Abana of 2 Kings 5:12 is identified with the Barada, which rises in the Anti-Lebanon mountains, flows through Damascus and waters the Ghouta oasis around the city.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-barada", "jewish-encyclopedia-abana"],
+          "section": "world"
+        },
+        {
+          "text": "Naaman dipped himself in the Jordan seven times, according to the word of the man of God.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 5:14"],
+          "section": "world"
+        },
+        {
+          "text": "The sons of the prophets went to the Jordan to cut beams; a borrowed axe head fell into the water, and Elisha made the iron float.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 6:1-7"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "jesus-baptized-in-the-jordan",
+      "title": "Jesus is baptized in the Jordan",
+      "era": "jesus",
+      "when": "About AD 28",
+      "recap": "Almost nine hundred years after Naaman, crowds walk down to the river again. John the Baptist is calling Israel to turn back to God and baptizing people in the Jordan. Jesus comes from Nazareth and is baptized too. As he comes up out of the water, the heavens break open, the Spirit comes down like a dove, and a voice says, You are My beloved Son. The river Lot chose with his eyes, Jacob crossed with a staff and Israel crossed behind the ark is where Jesus begins his work.",
+      "world": "Where Bethany beyond the Jordan was is not certain. Al-Maghtas, on the east bank about seven miles north of the Dead Sea, has remains of Byzantine churches and pools, and UNESCO named it the baptism site in 2015. Another tradition places the baptism on the west bank, and some archaeologists say no site can be proven. John, the Gospel says, first tried to stop Jesus: I need to be baptized by you. Later Jesus went back across the Jordan to the place where John had first baptized, and stayed there.",
+      "ideas": ["baptized-and-named"],
+      "seeIt": {
+        "place": "jordan-river",
+        "ref": "Mark 1:9-10",
+        "caption": "The Jordan, where Jesus was baptized by John and came up out of the water."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "john-the-baptist"
+      },
+      "quizzes": ["baptized-and-named-quiz"],
+      "reflect": "People came to the Jordan to begin again. Where would you go, or what would you do, to make a fresh start?",
+      "stamp": {
+        "place": "BETHANY BEYOND JORDAN"
+      },
+      "claims": [
+        {
+          "text": "John baptized in the wilderness, calling people to repent, and baptized at Bethany beyond the Jordan.",
+          "certainty": "scripture",
+          "refs": ["Mark 1:4-5", "John 1:28"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus came from Nazareth and was baptized by John in the Jordan; as he came up, the heavens opened, the Spirit descended like a dove, and a voice said, “You are My beloved Son.”",
+          "certainty": "scripture",
+          "refs": ["Mark 1:9-11"],
+          "section": "recap"
+        },
+        {
+          "text": "Most scholars date the start of Jesus' ministry to around AD 27 to 29.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-chronology-of-jesus"],
+          "section": "when"
+        },
+        {
+          "text": "Al-Maghtas, about seven miles north of the Dead Sea on the east bank, has a Byzantine church complex, chapels and plastered pools, and was added to UNESCO's World Heritage List in 2015 as Baptism Site “Bethany beyond the Jordan”.",
+          "certainty": "consensus",
+          "sources": [
+            "bas-bethany-beyond-the-jordan-unesco",
+            "wikipedia-al-maghtas"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Where Jesus was baptized is debated.",
+          "certainty": "debated",
+          "sources": [
+            "bas-bethany-beyond-the-jordan-unesco",
+            "wikipedia-al-maghtas"
+          ],
+          "positions": [
+            {
+              "label": "East bank",
+              "text": "Excavations, early pilgrims and many churches support Al-Maghtas in Jordan as Bethany beyond the Jordan.",
+              "sources": [
+                "wikipedia-al-maghtas",
+                "bas-bethany-beyond-the-jordan-unesco"
+              ]
+            },
+            {
+              "label": "West bank, or unknown",
+              "text": "Another tradition places the baptism on the west bank, and some archaeologists, such as Jodi Magness, say the site cannot be identified from the evidence.",
+              "sources": ["bas-bethany-beyond-the-jordan-unesco"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "John tried to prevent Jesus, saying he needed to be baptized by him.",
+          "certainty": "scripture",
+          "refs": ["Matt 3:13-15"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus went back across the Jordan to the place where John had first been baptizing, and stayed there.",
+          "certainty": "scripture",
+          "refs": ["John 10:40"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    }
+  ],
+  "status": "draft"
+}

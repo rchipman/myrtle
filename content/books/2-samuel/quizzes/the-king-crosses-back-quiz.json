@@ -1,0 +1,59 @@
+{
+  "id": "the-king-crosses-back-quiz",
+  "idea": "the-king-crosses-back",
+  "book": "2-samuel",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which tribe did David ask not to be the last to bring him back?",
+      "choices": ["Benjamin", "Ephraim", "Gad", "Judah, his own tribe"],
+      "answer": 3,
+      "explanation": "David sent word to the elders of Judah: “You are my brothers, my own flesh and blood. So why should you be the last to restore the king?”",
+      "ref": "2Sam 19:11-12",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did David do when Shimei, who had cursed him, fell down before him at the Jordan?",
+      "choices": [
+        "He had him put to death",
+        "He swore that Shimei would not die",
+        "He sent him into exile",
+        "He made him carry the ark"
+      ],
+      "answer": 1,
+      "explanation": "“Should any man be put to death in Israel today?” David asked, and he swore to Shimei, “You shall not die.”",
+      "ref": "2Sam 19:22-23",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Barzillai turn down the king's offer to live with him in Jerusalem?",
+      "choices": [
+        "He was eighty and wanted to die in his own city near his parents' tomb",
+        "He did not trust David",
+        "He was going to fight Sheba",
+        "He had been made king of Gilead"
+      ],
+      "answer": 0,
+      "explanation": "“I am now eighty years old… Please let your servant return, that I may die in my own city near the tomb of my father and mother.”",
+      "ref": "2Sam 19:35-37",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "What does this crossing show about David on his way home?",
+      "choices": [
+        "He punished everyone who had followed Absalom",
+        "He crossed alone and left his household behind",
+        "He showed mercy to an enemy and honoured an old friend",
+        "He forgot the people who had helped him"
+      ],
+      "answer": 2,
+      "explanation": "He spared Shimei, and he kissed and blessed Barzillai, who had provided for him at Mahanaim.",
+      "ref": "2Sam 19:23-39",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
