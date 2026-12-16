@@ -73,8 +73,8 @@ export default function Page() {
               <SectionHeading id="stories" title="Stories and themes" />
             </div>
             <p className="max-w-2xl font-reading text-lg text-ink-muted">
-              The whole Bible in order, or one story or theme carried across
-              many of its books.
+              The Bible’s story in order, or one theme carried across many of
+              its books.
             </p>
             {grid(stories)}
           </section>

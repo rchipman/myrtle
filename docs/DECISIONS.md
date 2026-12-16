@@ -849,3 +849,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-16 entity-paths: the Jordan (follows place) wired in, the fifth entity path: eight crossings, award All Israel crossed over (Josh 3:17), passport in three parts; the axe-head stop dropped as thin; the ark's copy of wikipedia-jordan-river removed as a duplicate. Painting candidates for all five paths are in docs/plans/art-needed.md.
 - 2026-12-16 entity-paths: /paths section titles take a KICKER (the path count) over SectionHeading, and the entity intro sits in the reading serif like the page intro (design review).
 - 2026-12-16 entity-paths: on /paths a lone last card is centred rather than left half a row, and both sections carry a one-line lede (design review round 2).
+- 2026-12-16 entity-paths: the Stories and themes lede says The Bible's story in order, not the whole Bible, since The Whole Story is 29 chosen steps (Codex).
