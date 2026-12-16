@@ -47,7 +47,7 @@ const SEALS = ["bronze", "silver", "gold"] as const;
 export function JourneyHeaderSpecimen() {
   const at = (xp: number) => (
     <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
-      <PortraitPicker level={levelFor(xp)} />
+      <PortraitPicker level={levelFor(xp)} preview />
       <div className="min-w-0 flex-1">
         <p className="type-headline-l">Your journey</p>
         <LevelLine xp={xp} />

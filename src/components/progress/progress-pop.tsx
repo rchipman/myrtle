@@ -200,6 +200,11 @@ export function Popover({
       id={id}
       role="dialog"
       aria-label={label}
+      // portaled out of any themed panel (the design system's Both), so it
+      // wears the theme of the thing that opened it
+      data-theme={
+        anchor.closest("[data-theme]")?.getAttribute("data-theme") ?? undefined
+      }
       className={cn(
         cn(PANEL_FLOATING, "fixed z-50 font-ui text-sm text-ink"),
         className,

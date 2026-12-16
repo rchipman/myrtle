@@ -16,9 +16,22 @@ import { ProgressBar } from "@/components/myrtle/progress-bar";
 import { PANEL_RAISED } from "@/lib/ui";
 import { NameSetting } from "@/components/myrtle/name-setting";
 
-/** The reader's portrait; pressed, their name and the picker of every portrait their levels open. */
-export function PortraitPicker({ level }: { level: number }) {
-  const picked = usePortrait(level);
+/**
+ * The reader's portrait; pressed, their name and the picker of every portrait
+ * their levels open. A preview (the design system) picks in its own state and
+ * leaves the name out, so trying it never changes the reader's saved profile.
+ */
+export function PortraitPicker({
+  level,
+  preview = false,
+}: {
+  level: number;
+  preview?: boolean;
+}) {
+  const saved = usePortrait(level);
+  const [tried, setTried] = useState<string | null>(null);
+  const picked = preview ? (tried ?? saved) : saved;
+  const pick = preview ? setTried : setPortrait;
   const [anchor, setAnchor] = useState<HTMLElement | null>(null);
   const id = useId();
   const close = useCallback(() => setAnchor(null), []);
@@ -66,7 +79,7 @@ export function PortraitPicker({ level }: { level: number }) {
           </div>
           {/* the levels reached, then the next one locked; the rest summed up */}
           <div className="min-h-0 overflow-y-auto overscroll-contain px-4 pt-3 pb-4">
-            <NameSetting />
+            {!preview && <NameSetting />}
             <p className="mt-3 mb-2 type-kicker text-ink-muted">Portrait</p>
             <ol className="flex flex-wrap gap-x-5 gap-y-3">
               {LEVELS.slice(0, level + 1).map((lv, i) => {
@@ -88,7 +101,7 @@ export function PortraitPicker({ level }: { level: number }) {
                           key={p}
                           type="button"
                           disabled={!open}
-                          onClick={() => setPortrait(p)}
+                          onClick={() => pick(p)}
                           aria-label={open ? "Use this portrait" : "Locked"}
                           aria-pressed={picked === p}
                           className={cn(
