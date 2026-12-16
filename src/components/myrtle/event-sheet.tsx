@@ -8,7 +8,13 @@ import { Cited } from "@/components/myrtle/footnote";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SourcesList } from "@/components/myrtle/sources-list";
-import { SheetAtlas } from "@/components/myrtle/sheet-atlas";
+import {
+  SheetAtlas,
+  type SheetAtlasPlace,
+} from "@/components/myrtle/sheet-atlas";
+import { MapPin } from "lucide-react";
+import type { ReactNode } from "react";
+import { atlasPlaces } from "@/lib/atlas";
 import { SheetRail, type RailGroup } from "@/components/myrtle/sheet-rail";
 import { todayLinks } from "@/components/myrtle/mention-entry";
 import { Thumb } from "@/components/world/elsewhere-map";
@@ -30,23 +36,51 @@ import { cn } from "@/lib/cn";
  * A world event's one sheet (elsewhere-sheets, mock A, 2026-12-16): the
  * "Read more" behind an event on an era's "Elsewhere in the world", built from
  * the Kingdom or empire sheet's own pieces so the two read as one family.
- * When, where, who and its place in the Bible's story lead, in the sheet's
- * cards, the date with how sure it is; then the telling, the map, the power's
- * other events, why it matters, and the sources. /glossary/event-<id>.
+ * The five Ws lead in one row (what, when with how sure, where, who, why),
+ * then In short, why it matters, the map where the place is known, the
+ * telling, the date, the power's other events and the sources (Rob's
+ * changes of 2026-12-16). /glossary/event-<id>.
  */
 
 const HEADING = `mb-3 ${PANEL_HEADING}`;
-const LINK = "font-medium text-ink link-underline";
 
 /** How many of its power's other events the sheet lists. */
 const NEAREST = 6;
 
+/** In page order, so footnotes number reading down. */
 const SECTIONS = [
   { key: "short", title: "In short" },
+  { key: "matters", title: "Why it matters for the Bible's story" },
   { key: "happened", title: "What happened" },
   { key: "when", title: "When, and how sure" },
-  { key: "matters", title: "Why it matters for the Bible's story" },
 ] as const;
+
+/** How far round an event the map names the Bible's places, in degrees. */
+const AROUND = 4;
+/** How many of them, the biggest pins first. */
+const CITIES = 8;
+
+/** The Bible's places near an event, sized as the Atlas sizes them. */
+function citiesAround(lat: number, lon: number): SheetAtlasPlace[] {
+  return atlasPlaces()
+    .flatMap((p) =>
+      p.at &&
+      Math.abs(p.at.lat - lat) < AROUND &&
+      Math.abs(p.at.lon - lon) < AROUND
+        ? [
+            {
+              name: p.name,
+              lat: p.at.lat,
+              lon: p.at.lon,
+              href: p.sheet.href,
+              size: p.size,
+            },
+          ]
+        : [],
+    )
+    .sort((a, b) => b.size - a.size)
+    .slice(0, CITIES);
+}
 
 export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
   const found = eventSheetByKey(sheetKey);
@@ -101,35 +135,67 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
     </div>
   );
 
-  const cards = [
+  // the five Ws, each said once (Rob 2026-12-16: "improve the top 5Ws
+  // piece"): no line under the title repeats them
+  const ws: { label: string; value: ReactNode; extra?: ReactNode }[] = [
+    { label: "What", value: sheet.what },
     {
       label: "When",
       value: when,
-      badge: <CertaintyBadge level={event.year.certainty} compact />,
+      extra: <CertaintyBadge level={event.year.certainty} compact />,
     },
-    { label: "Where", value: spot.place, note: sheet.where },
-    { label: "Who", value: sheet.who },
-    ...(story
-      ? [
-          {
-            label: "In the Bible's story",
-            value: story.label,
-            href: story.href,
-            note: story.dek,
-          },
-        ]
-      : []),
+    {
+      label: "Where",
+      value: (
+        <span className="inline-flex items-start gap-1">
+          {spot.confidence === "certain" && (
+            <MapPin aria-hidden className="mt-1 size-3.5 shrink-0" />
+          )}
+          {spot.place}
+        </span>
+      ),
+    },
+    {
+      label: "Who",
+      value: power ? (
+        <span className="inline-flex items-start gap-2">
+          <Portrait
+            id={getPortrait(power.portrait) ? power.portrait! : ""}
+            alt=""
+            kind="place"
+            size={24}
+          />
+          {sheet.who}
+        </span>
+      ) : (
+        sheet.who
+      ),
+    },
+    {
+      label: "Why",
+      value: sheet.why,
+      extra: story?.href && (
+        <Link href={story.href} className="type-ui-caption link-underline">
+          {story.label} era
+        </Link>
+      ),
+    },
   ];
+  // the map only where the place is known (Rob 2026-12-16: "only if we
+  // know where it was should we show the map"), framed wide enough to name
+  // the Bible's places around it
+  const located = spot.confidence === "certain";
+  const cities = located ? citiesAround(spot.lat, spot.lon) : [];
 
   const toc = [
     { id: "short", title: "In short" },
+    { id: "s-matters", title: "Why it matters" },
+    { id: "where", title: "Where" },
     { id: "s-happened", title: "What happened" },
     { id: "s-when", title: "When, and how sure" },
-    { id: "where", title: "Where" },
     ...(others.length > 0 && power
       ? [{ id: "its-events", title: `More from ${power.name}` }]
       : []),
-    { id: "s-matters", title: "Why it matters" },
     ...(sources.length > 0 ? [{ id: "sources", title: "Sources" }] : []),
   ];
   const related: RailGroup[] = [
@@ -214,44 +280,27 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
                 <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
                   {event.title}
                 </h1>
-                <p className="mt-2 font-sans text-sm text-ink-muted tabular-nums">
-                  {when} · {spot.place}
-                  {power && (
-                    <>
-                      {" · Part of "}
-                      <Link href={powerHref} className={LINK}>
-                        {power.name}
-                      </Link>
-                    </>
-                  )}
-                </p>
               </div>
             </header>
 
-            <dl className="mt-6 grid grid-cols-2 gap-3">
-              {cards.map((c) => (
+            {/* one row of five on a wide screen; a list of label and answer
+                on a phone */}
+            <dl
+              className={cn(
+                PANEL_RAISED,
+                "mt-6 grid divide-y divide-rule md:grid-cols-5 md:divide-x md:divide-y-0",
+              )}
+            >
+              {ws.map((w) => (
                 <div
-                  key={c.label}
-                  className={cn(PANEL_RAISED, "flex flex-col px-3 py-2.5")}
+                  key={w.label}
+                  className="grid grid-cols-[4rem_minmax(0,1fr)] gap-x-3 px-4 py-3 md:block md:px-3"
                 >
-                  <dt className="mt-1 flex flex-wrap items-center gap-2 font-sans text-xs leading-snug text-ink-muted">
-                    {c.label}
-                    {"badge" in c && c.badge}
-                  </dt>
-                  <dd className="order-first font-read text-read-1 leading-snug font-medium text-balance text-ink tabular-nums">
-                    {"href" in c && c.href ? (
-                      <Link href={c.href} className={LINK}>
-                        {c.value}
-                      </Link>
-                    ) : (
-                      c.value
-                    )}
+                  <dt className="type-ui-label-s text-ink-muted">{w.label}</dt>
+                  <dd className="font-read text-read--1 leading-snug font-medium text-pretty text-ink tabular-nums md:mt-1">
+                    {w.value}
+                    {w.extra && <span className="mt-1.5 block">{w.extra}</span>}
                   </dd>
-                  {"note" in c && c.note && (
-                    <dd className="mt-1 font-sans text-xs leading-snug text-ink-muted">
-                      {c.note}
-                    </dd>
-                  )}
                 </div>
               ))}
             </dl>
@@ -261,6 +310,38 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
                 In short
               </h2>
               {paras("short")}
+            </section>
+
+            <section aria-labelledby="s-matters" className="mt-8">
+              <h2 id="s-matters" className={HEADING}>
+                Why it matters for the Bible&apos;s story
+              </h2>
+              {paras("matters")}
+            </section>
+
+            <section aria-labelledby="where" className="mt-8">
+              <h2 id="where" className={`${HEADING} scroll-mt-24`}>
+                Where
+              </h2>
+              <p className="mb-3 font-sans text-sm text-ink-muted">
+                {sheet.where}
+              </p>
+              {located && (
+                <SheetAtlas
+                  here={{ name: spot.place, lat: spot.lat, lon: spot.lon }}
+                  near={cities}
+                  eras={during.map((x) => ({
+                    era: x.id,
+                    label: x.label,
+                    text: x.span,
+                  }))}
+                  eraColumn={during.length > 1}
+                  zoom={5.5}
+                  powers={atlasPowerLinks()}
+                  atlasHref={atlas}
+                  today={todayLinks(spot.lat, spot.lon)}
+                />
+              )}
             </section>
 
             <section aria-labelledby="s-happened" className="mt-8">
@@ -283,33 +364,6 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
                 When, and how sure
               </h2>
               {paras("when")}
-            </section>
-
-            <section aria-labelledby="where" className="mt-8">
-              <h2 id="where" className={`${HEADING} scroll-mt-24`}>
-                Where
-              </h2>
-              <SheetAtlas
-                here={{ name: spot.place, lat: spot.lat, lon: spot.lon }}
-                near={others.map((x) => ({
-                  name: x.title,
-                  lat: x.lat,
-                  lon: x.lon,
-                  href: x.href,
-                }))}
-                eras={during.map((x) => ({
-                  era: x.id,
-                  label: x.label,
-                  text: x.span,
-                }))}
-                powers={atlasPowerLinks()}
-                atlasHref={atlas}
-                today={
-                  spot.confidence === "certain"
-                    ? todayLinks(spot.lat, spot.lon)
-                    : []
-                }
-              />
             </section>
 
             {others.length > 0 && power && (
@@ -342,13 +396,6 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
                 </ol>
               </section>
             )}
-
-            <section aria-labelledby="s-matters" className="mt-8">
-              <h2 id="s-matters" className={HEADING}>
-                Why it matters for the Bible&apos;s story
-              </h2>
-              {paras("matters")}
-            </section>
           </ReadingSurface>
 
           {related.length > 0 && (

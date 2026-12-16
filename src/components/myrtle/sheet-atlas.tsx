@@ -97,6 +97,8 @@ export function SheetAtlas({
   powers,
   atlasHref,
   today,
+  zoom = 8,
+  eraColumn = true,
 }: {
   here: SheetAtlasPlace;
   near: SheetAtlasPlace[];
@@ -106,7 +108,15 @@ export function SheetAtlas({
   atlasHref?: string;
   /** Satellite and Street View, when the spot is sure enough. */
   today: { label: string; href: string }[];
+  /** How close it starts: 8 for a place, wider for an event among its cities. */
+  zoom?: number;
+  /**
+   * The Through the story column. Off where one era would leave it mostly
+   * empty (an event sheet): its borders are still drawn.
+   */
+  eraColumn?: boolean;
 }) {
+  const column = eraColumn && eras.length > 0;
   const router = useRouter();
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<MlMap | null>(null);
@@ -193,7 +203,7 @@ export function SheetAtlas({
         container: box.current,
         style: withoutRelief(mapStyle(NO_ROUTE, drawn.current)),
         center: [here.lon, here.lat],
-        zoom: 8,
+        zoom,
         minZoom: 3,
         maxZoom: 13,
         attributionControl: false,
@@ -292,7 +302,7 @@ export function SheetAtlas({
         className={cn(
           "grid grid-cols-1",
           // the eras' column only when there are eras to hang in it
-          eras.length > 0 && "md:grid-cols-[minmax(0,1fr)_16rem]",
+          column && "md:grid-cols-[minmax(0,1fr)_16rem]",
         )}
       >
         <div className="relative aspect-[4/3] bg-map-land md:aspect-auto md:min-h-96">
@@ -382,7 +392,7 @@ export function SheetAtlas({
             </p>
           )}
         </div>
-        {eras.length > 0 && (
+        {column && (
           <div className="border-t border-rule md:border-t-0 md:border-l">
             <h3 className="px-4 pt-3 pb-1 type-ui-heading text-ink">
               Through the story

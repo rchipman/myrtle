@@ -69,6 +69,8 @@ None open. Rob settled the last of them on 2026-12-15; a new disagreement goes h
 - A ring on anything inside a scrolling nav sits inside the pill, not outside it. *Why:* phones clip the overflow. *From:* DECISIONS (Rob). **Held by:** review
 - The Continue pill sits in its own gutter above the footer and never covers the last lines or blocks clicks; its close button is at its left end. *From:* DECISIONS (Rob). **Held by:** review
 - Maps keep their own layer so overlays never cover the mini reader; the mini reader docks bottom right (full width on phones). *From:* DECISIONS. **Held by:** review
+- A glossary sheet says each fact once above the fold: a world event's sheet leads with one row of five Ws (What, When with its certainty, Where, Who, Why with its era), a stacked list on a phone, and no line under the title repeats them; Why it matters follows In short. *Why:* Rob, 12-16: "I think this could be laid out better", then "improve the top 5Ws piece". *From:* status elsewhere-sheets. **Held by:** review
+- A sheet shows a map only where the place is known (a located site); with no known place, the Where section is its line of words, never an empty box. An event's map opens wide enough to draw its era's powers and name the Bible's places around it. *Why:* Rob, 12-16: "only if we know where it was should we show the map"; the close map read as blank. *From:* status elsewhere-sheets. **Held by:** review
 
 ## Buttons and controls
 

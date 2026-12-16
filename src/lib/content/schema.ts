@@ -815,10 +815,17 @@ export const EventSheet = z.object({
   $comment: z.string().optional(),
   /** The world event's id (content/world-events.json). */
   id: Id,
-  /** The "where" card: the place in words, "A coastal plain 40 km northeast of Athens". */
+  /**
+   * The five Ws row's What (Rob 2026-12-16, "the top 5Ws piece"): the kind
+   * of thing that happened, in a few words: "A battle that ended an invasion".
+   */
+  what: z.string().min(5).max(60),
+  /** The place in words, under the Where heading: "A coastal plain 40 km northeast of Athens". */
   where: z.string().min(5).max(80),
-  /** The "who" card: "Athens and Plataea, against Persia". */
+  /** The five Ws row's Who: "Athens and Plataea, against Persia". */
   who: z.string().min(3).max(80),
+  /** The five Ws row's Why, the Bible link in a line: "The empire that paid for the Temple". */
+  why: z.string().min(5).max(80),
   sections: z.object({
     /** In short: what happened, in a sentence or two. */
     short: SheetParas(2),
