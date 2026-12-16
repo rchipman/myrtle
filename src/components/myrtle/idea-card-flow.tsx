@@ -19,6 +19,7 @@ import type { Backdrop } from "./art-swap";
 import { BookStamp } from "./book-stamp";
 import { GrowingSprig } from "./growing-sprig";
 import { SourcesSheet } from "./sources-sheet";
+import { CardPagesContext } from "./card-pages";
 import { QuizChoice, type ChoiceState } from "./quiz-choice";
 
 type Step = { href: string; title: string };
@@ -53,6 +54,7 @@ export function IdeaCardFlow({
   finish,
   readMore,
   sources = [],
+  sourcesPage,
   backdrops = [],
 }: {
   idea: string;
@@ -77,6 +79,9 @@ export function IdeaCardFlow({
   readMore: string;
   /** The idea's sources, behind a quiet link in the top bar. */
   sources?: Source[];
+  /** Which of `pages` (counted from 1) lists the sources, for footnotes to
+   * turn to (idea-inline-sources). */
+  sourcesPage?: number;
   /**
    * The painting or photo behind each page (opening first), shown faintly
    * across the screen behind the card on a wider screen.
@@ -90,6 +95,8 @@ export function IdeaCardFlow({
   const DONE = P + 1 + Q;
   const [step, setStep] = useState(0);
   const [dir, setDir] = useState<"up" | "down">("up");
+  // A footnote turned to the Sources page: the row to show there.
+  const [row, setRow] = useState<string | null>(null);
   const [answers, setAnswers] = useState<Answer[]>(() =>
     questions.map(() => ({ picked: null, tried: [], solved: false })),
   );
@@ -121,10 +128,17 @@ export function IdeaCardFlow({
     }
     scroller.current?.scrollTo({ top: 0 });
     heading.current?.focus({ preventScroll: true });
-  }, [step]);
+    if (row) {
+      // the row's own highlight, as a jump in a page's list gets (:target)
+      const el = document.getElementById(row);
+      el?.scrollIntoView({ block: "center" });
+      el?.setAttribute("data-current", "");
+    }
+  }, [step, row]);
 
-  const go = (to: number) => {
+  const go = (to: number, anchor?: string) => {
     setDir(to >= step ? "up" : "down");
+    setRow(anchor ?? null);
     setStep(to);
   };
 
@@ -360,16 +374,18 @@ export function IdeaCardFlow({
       }
     >
       <ReadTracker idea={idea} book={book}>
-        <div
-          key={step}
-          data-dir={dir}
-          className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
-        >
-          <h2 ref={heading} tabIndex={-1} className="sr-only">
-            {label}
-          </h2>
-          {content}
-        </div>
+        <CardPagesContext value={{ go, sources: sourcesPage }}>
+          <div
+            key={step}
+            data-dir={dir}
+            className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
+          >
+            <h2 ref={heading} tabIndex={-1} className="sr-only">
+              {label}
+            </h2>
+            {content}
+          </div>
+        </CardPagesContext>
       </ReadTracker>
     </FocusCard>
   );

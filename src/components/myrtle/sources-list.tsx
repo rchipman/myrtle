@@ -142,7 +142,7 @@ function NoteRow({
   return (
     <li
       id={anchorOf(s.id, notes)}
-      className="grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 py-3 target:bg-ink/5"
+      className="grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 py-3 target:bg-ink/5 data-current:bg-ink/5"
     >
       <span className="text-right font-semibold text-cite tabular-nums">
         {notes[s.id]?.n}

@@ -602,6 +602,12 @@ export function validate(
     if (k.deeper.length) prose(k.file, "deeper", k.deeper);
     emphasis(k.file, "body", k.body);
     emphasis(k.file, "deeper", k.deeper);
+    // [^source-id] footnotes in the prose cite real sources (idea-inline-sources)
+    (["body", "deeper"] as const).forEach((part) =>
+      k.cited?.[part].forEach((p, i) =>
+        citedIds(p).forEach((id) => source(k.file, `${part}.${i}`, id)),
+      ),
+    );
     if (k.body[0]?.trimStart().startsWith("**"))
       err(k.file, "body.0", "don't bold the drop-cap opening; bold later");
     if ([...k.body, ...k.deeper].flatMap(emphasisPhrases).length > 1)
@@ -670,6 +676,12 @@ export function validate(
     if (k.deeper.length) prose(k.file, "deeper", k.deeper);
     emphasis(k.file, "body", k.body);
     emphasis(k.file, "deeper", k.deeper);
+    // [^source-id] footnotes in the prose cite real sources (idea-inline-sources)
+    (["body", "deeper"] as const).forEach((part) =>
+      k.cited?.[part].forEach((p, i) =>
+        citedIds(p).forEach((id) => source(k.file, `${part}.${i}`, id)),
+      ),
+    );
     if (k.card) {
       const q = k.quotes[k.card.quote];
       if (!q)

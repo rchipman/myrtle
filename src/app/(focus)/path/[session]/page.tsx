@@ -44,7 +44,7 @@ import {
 } from "@/lib/content/paths";
 import { linkLabel } from "@/lib/content/path-stops";
 import { pathHref } from "@/lib/path-href";
-import { claimSourceIds } from "@/lib/content/read";
+import { ideaSources } from "@/lib/content/idea-sources";
 import {
   cardFaces,
   factView,
@@ -54,7 +54,6 @@ import {
   journeyStations,
   quizForIdea,
   quizView,
-  sourcesById,
   taggedEntities,
   thenNowViews,
   visibleFacts,
@@ -256,6 +255,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     const items = ideaCheckItems(k.book, k);
     if (items.length === 0) return [];
     const prefix = `${session.id}-${k.id}`;
+    const { notes, sources } = ideaSources(k, prefix);
     return [
       {
         id: `check-${i + 1}`,
@@ -277,8 +277,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               <IdeaFurther
                 idea={k}
                 idPrefix={prefix}
-                chips={ideaProse(k, `${prefix}-further`)}
-                sources={sourcesById(claimSourceIds(k.claims))}
+                chips={ideaProse(k, `${prefix}-further`, notes)}
+                sources={sources}
+                notes={notes}
                 nested
                 open
                 pictures={ideaPictures(k.book, k.id, k.whereToRead).flatMap(
@@ -411,10 +412,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 </span>
               </Link>
             )}
-            <SourcesSheet
-              sources={sourcesById(claimSourceIds(k.claims))}
-              count
-            />
+            <SourcesSheet sources={ideaSources(k).sources} count />
           </span>
         ),
         content: (
@@ -425,7 +423,11 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 credits={credits}
                 portraits={portraits}
                 idPrefix={`${session.id}-${k.id}`}
-                chips={ideaProse(k, `${session.id}-${k.id}`)}
+                chips={ideaProse(
+                  k,
+                  `${session.id}-${k.id}`,
+                  ideaSources(k, `${session.id}-${k.id}`).notes,
+                )}
                 art={ideaCardArt(
                   k.book,
                   k.id,
@@ -433,7 +435,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   k.card?.portrait,
                   k.verses?.[0],
                 )}
-                sources={sourcesById(claimSourceIds(k.claims))}
+                sources={[]}
                 nested
                 withFurther={false}
                 paired

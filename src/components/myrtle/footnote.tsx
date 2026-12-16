@@ -1,6 +1,7 @@
 "use client";
 
 import { useId } from "react";
+import { useCardPages } from "./card-pages";
 import { ChipHoverCard } from "./chip-hover-card";
 import { anchorOf, citeParts, type Notes } from "@/lib/content/footnotes";
 
@@ -8,17 +9,29 @@ import { anchorOf, citeParts, type Notes } from "@/lib/content/footnotes";
  * One superscript number, linked to its row in the Sources list. With a
  * pointer, hovering it (or focusing it from the keyboard) shows the source
  * in a hover card (Rob, 2026-12-08: "lets put the source as a hovercard on
- * the superscript link as well"); pressing it still jumps to the list.
+ * the superscript link as well"); pressing it still jumps to the list. In
+ * the card reader, where the list is a page of its own, it turns to that
+ * page.
  */
 export function Footnote({ id, notes }: { id: string; notes: Notes }) {
   const card = useId();
+  const pages = useCardPages();
   const note = notes[id];
   if (!note) return null;
   const s = note.source;
+  const anchor = anchorOf(id, notes);
   return (
     <sup className="ml-px font-ui text-[0.7em] leading-none">
       <a
-        href={`#${anchorOf(id, notes)}`}
+        href={`#${anchor}`}
+        onClick={
+          pages?.sources !== undefined
+            ? (e) => {
+                e.preventDefault();
+                pages.go(pages.sources!, anchor);
+              }
+            : undefined
+        }
         data-hover-card={card}
         aria-label={s ? `Source ${note.n}: ${s.title}` : `Source ${note.n}`}
         className="px-px font-semibold text-cite no-underline hover:underline"

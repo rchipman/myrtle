@@ -29,6 +29,7 @@ import { QuoteBlock, QuoteStack } from "./quote-block";
 import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
 import { SourcesList } from "./sources-list";
+import type { Notes } from "@/lib/content/footnotes";
 import { speechLegend } from "./speech-text";
 
 export type IdeaCardsProps = {
@@ -58,6 +59,12 @@ export type IdeaCardsProps = {
   art: IdeaArt;
   /** Sources cited by the idea's claims, for "Evidence". */
   sources: Source[];
+  /**
+   * The idea's numbered notes (`ideaSources`): each claim ends with its
+   * sources' superscripts and the Sources list is numbered to match
+   * (idea-inline-sources). `sources` should then be `ideaSources`' too.
+   */
+  notes?: Notes;
   /** Makes ids unique when one page shows the same idea twice. */
   idPrefix?: string;
   /** Inside a page section (a Path step): "Go further" is an h4, not an h2. */
@@ -99,13 +106,14 @@ export function IdeaFurther({
   idea,
   chips,
   sources,
+  notes,
   idPrefix = idea.id,
   nested = false,
   open = false,
   pictures = [],
 }: Pick<
   IdeaCardsProps,
-  "idea" | "chips" | "sources" | "idPrefix" | "nested"
+  "idea" | "chips" | "sources" | "notes" | "idPrefix" | "nested"
 > & {
   /** One open sheet, nothing folded away, under the page's own "Go
    * further" heading (the Path's checkpoint once the card is earned). */
@@ -125,6 +133,7 @@ export function IdeaFurther({
         chips?.deeper[i] ?? <ProseText segments={idea.deeper[i]} />
       }
       sources={sources}
+      notes={notes}
       legend={speaks(idea)}
     />
   );
@@ -137,6 +146,7 @@ export function IdeaCards({
   chips,
   art,
   sources,
+  notes,
   idPrefix = idea.id,
   preloadFirst = false,
   nested = false,
@@ -254,6 +264,7 @@ export function IdeaCards({
             nested={nested}
             deeper={deeper}
             sources={sources}
+            notes={notes}
             legend={passagesSpeak}
           />
         );
@@ -315,6 +326,7 @@ function GoFurther({
   nested,
   deeper,
   sources,
+  notes,
   legend,
   open = false,
   pictures = [],
@@ -327,6 +339,7 @@ function GoFurther({
   open?: boolean;
   deeper: (i: number) => ReactNode;
   sources: Source[];
+  notes?: Notes;
   /** Show the key to the gold: a passage has words of Jesus. */
   legend: boolean;
 }) {
@@ -383,13 +396,13 @@ function GoFurther({
             <ul className="space-y-(--space-5)">
               {idea.claims.map((c) => (
                 <li key={c.text}>
-                  <ClaimLine claim={c} />
+                  <ClaimLine claim={c} notes={notes} />
                 </li>
               ))}
             </ul>
             {sources.length > 0 && (
               <div className="mt-(--space-6) border-t border-rule pt-(--space-5)">
-                <SourcesList sources={sources} />
+                <SourcesList sources={sources} notes={notes} />
               </div>
             )}
           </section>
@@ -440,13 +453,13 @@ function GoFurther({
               <ul className="divide-y divide-rule">
                 {idea.claims.map((c) => (
                   <li key={c.text} className="py-4 first:pt-0 last:pb-0">
-                    <ClaimLine claim={c} />
+                    <ClaimLine claim={c} notes={notes} />
                   </li>
                 ))}
               </ul>
               {sources.length > 0 && (
                 <div className="mt-5 border-t border-rule pt-4">
-                  <SourcesList sources={sources} />
+                  <SourcesList sources={sources} notes={notes} />
                 </div>
               )}
             </Disclosure>

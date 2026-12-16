@@ -6,6 +6,7 @@ import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { IdeaCardFlow } from "@/components/myrtle/idea-card-flow";
 import { IdeaPage, PagePicture } from "@/components/myrtle/idea-page-parts";
 import { ideaProse } from "@/components/myrtle/idea-prose";
+import { IdeaSourcesPage } from "@/components/myrtle/idea-sources-page";
 import { QuoteStack } from "@/components/myrtle/quote-block";
 import { ViewRecorder } from "@/components/progress/reading";
 import { EscapeTo } from "@/components/shell/escape-to";
@@ -13,11 +14,11 @@ import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { displayFace } from "@/lib/card-faces";
 import { ideaCardArt } from "@/lib/card-art";
-import { claimSourceIds, neighbours } from "@/lib/content/read";
+import { citedPages, ideaSources } from "@/lib/content/idea-sources";
+import { neighbours } from "@/lib/content/read";
 import {
   cardFaces,
   ideaQuiz,
-  sourcesById,
   quizView,
   taggedEntities,
   visibleBook,
@@ -70,8 +71,8 @@ export const instant = false;
  * One key idea read as a card, a page at a time (IdeaCardFlow): the opening
  * page, a page for each paragraph of the body and of "Go deeper", each with
  * its picture (content/art/ideas.json, else the idea's illustrated tiles,
- * else a placeholder) and the passages quoted beside it, then the idea's
- * questions and the card to collect. X or Escape goes back to the book.
+ * else a placeholder) and the passages quoted beside it, a page of its
+ * sources, then the idea's questions and the card to collect. X or Escape goes back to the book.
  */
 export default async function Page({
   params,
@@ -87,7 +88,8 @@ export default async function Page({
   const leave = `/read/${book.id}/${idea.id}`;
   const at = ideas.findIndex((i) => i.id === idea.id) + 1;
 
-  const prose = ideaProse(idea, idea.id);
+  const { notes, sources } = ideaSources(idea);
+  const prose = ideaProse(idea, idea.id, notes);
   const slots = ideaPictures(book.id, idea.id, idea.whereToRead);
   const tiles = ideaCardArt(book.id, idea.id, taggedEntities(idea.tags)).tiles;
   const picture = (n: number, preload = false, wide = false) => {
@@ -138,6 +140,18 @@ export default async function Page({
       </IdeaPage>
     )),
   ];
+  // after the reading, before the questions (idea-inline-sources)
+  const sourcesPage = sources.length > 0 ? pages.length + 1 : undefined;
+  if (sourcesPage)
+    pages.push(
+      <IdeaSourcesPage
+        key="sources"
+        sources={sources}
+        notes={notes}
+        pages={citedPages(idea)}
+        ideaHref={leave}
+      />,
+    );
 
   const quiz = ideaQuiz(book.id, idea.id);
   const face = cardFaces().find(
@@ -186,9 +200,11 @@ export default async function Page({
           title: `Back to ${book.title}`,
         }}
         readMore={`/read/${book.id}/${idea.id}`}
-        sources={sourcesById(claimSourceIds(idea.claims))}
+        sources={sources}
+        sourcesPage={sourcesPage}
         backdrops={Array.from({ length: pages.length + 1 }, (_, n) =>
-          backdropOf(slots[n]?.image),
+          // the Sources page keeps the last reading page's picture
+          backdropOf(slots[n === sourcesPage ? n - 1 : n]?.image),
         )}
       />
     </>

@@ -6,12 +6,14 @@ import { notFound } from "next/navigation";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";
 import { EntityRow } from "@/components/myrtle/entity-chip";
 import { PagePicture } from "@/components/myrtle/idea-page-parts";
-import { ideaProse } from "@/components/myrtle/idea-prose";
+import { ClaimLine } from "@/components/myrtle/claim-line";
+import { SourcesList } from "@/components/myrtle/sources-list";
+import { ideaSources } from "@/lib/content/idea-sources";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { PathBridge } from "@/components/path/path-bridge";
 import { IdeaStart } from "@/components/progress/idea-start";
 import { ViewRecorder } from "@/components/progress/reading";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ChevronDown, Library } from "lucide-react";
 import { BookJump } from "@/components/myrtle/book-jump";
 import { verseLink } from "@/lib/bible/verse-link";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
@@ -45,6 +47,10 @@ const GROUPS = [
   ["object", "Objects"],
   ["theme", "Key concepts"],
 ] as const;
+
+/** Claims shown before "Show N more claims", and sources before theirs. */
+const CLAIMS_SHOWN = 3;
+const SOURCES_SHOWN = 5;
 
 /** Rough reading pace for "about N minutes". */
 const WORDS_PER_MINUTE = 200;
@@ -106,9 +112,12 @@ export default async function Page({
   const at = ideas.findIndex((i) => i.id === idea.id) + 1;
   const arc = book.arcs.find((a) => a.id === idea.arc);
 
-  // what the focus reading holds: a page per paragraph, then the questions
-  const prose = ideaProse(idea, idea.id);
-  const pages = prose.body.length + prose.deeper.length;
+  // what the focus reading holds: a page per paragraph, a page of its
+  // sources, then the questions
+  const { notes, sources } = ideaSources(idea);
+  const claims = idea.claims;
+  const pages =
+    idea.body.length + idea.deeper.length + (sources.length > 0 ? 1 : 0);
   const words = [...idea.body, ...idea.deeper].join(" ").split(/\s+/).length;
   const minutes = Math.max(2, Math.round(words / WORDS_PER_MINUTE));
   const quiz = ideaQuiz(book.id, idea.id);
@@ -312,6 +321,26 @@ export default async function Page({
                   }
                 />
               </div>
+              {(claims.length > 0 || sources.length > 0) && (
+                <p className="mt-2 text-center">
+                  <a
+                    href={claims.length > 0 ? "#evidence" : "#sources"}
+                    className="inline-flex min-h-9 items-center gap-1.5 type-ui-caption text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                  >
+                    <Library aria-hidden className="size-3.5" />
+                    <span className="link-underline">
+                      {[
+                        claims.length > 0 &&
+                          count(claims.length, "claim", "claims"),
+                        sources.length > 0 &&
+                          count(sources.length, "source", "sources"),
+                      ]
+                        .filter(Boolean)
+                        .join(", ")}
+                    </span>
+                  </a>
+                </p>
+              )}
             </div>
           </aside>
         </div>
@@ -342,6 +371,73 @@ export default async function Page({
                   );
                 })}
               </div>
+            </section>
+          )}
+
+          {claims.length > 0 && (
+            <section aria-labelledby="evidence" className="scroll-mt-24">
+              <div className="flex items-baseline justify-between gap-4">
+                <h2 id="evidence" className="type-ui-heading text-ink">
+                  Evidence
+                </h2>
+                <span className="type-ui-caption text-ink-muted">
+                  {count(claims.length, "claim", "claims")}
+                </span>
+              </div>
+              <p className="mt-1 type-ui-caption text-ink-muted">
+                Each claim says how sure we can be. The blue numbers are its
+                sources, listed below, and match the numbers in the idea’s own
+                pages.
+              </p>
+              <ul className="mt-(--space-3) divide-y divide-rule">
+                {claims.slice(0, CLAIMS_SHOWN).map((c) => (
+                  <li key={c.text} className="py-4 first:pt-0">
+                    <ClaimLine claim={c} notes={notes} />
+                  </li>
+                ))}
+              </ul>
+              {claims.length > CLAIMS_SHOWN && (
+                <details className="group border-t border-rule">
+                  <summary className="inline-flex min-h-9 cursor-pointer list-none items-center gap-1 type-ui-label text-ink-muted hover:text-ink group-open:hidden">
+                    Show {claims.length - CLAIMS_SHOWN} more{" "}
+                    {claims.length - CLAIMS_SHOWN === 1 ? "claim" : "claims"}
+                    <ChevronDown aria-hidden className="size-4" />
+                  </summary>
+                  <ul className="divide-y divide-rule">
+                    {claims.slice(CLAIMS_SHOWN).map((c) => (
+                      <li key={c.text} className="py-4">
+                        <ClaimLine claim={c} notes={notes} />
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
+            </section>
+          )}
+
+          {sources.length > 0 && (
+            <section
+              id="sources"
+              aria-labelledby="sources-heading"
+              className="scroll-mt-24 border-t border-rule pt-(--space-5)"
+            >
+              <div className="mb-2 flex items-baseline justify-between gap-4">
+                <h2 id="sources-heading" className="type-ui-heading text-ink">
+                  Sources
+                </h2>
+                <Link
+                  href="/sources"
+                  className="type-ui-caption text-ink-muted link-underline hover:text-ink"
+                >
+                  How we choose them
+                </Link>
+              </div>
+              <SourcesList
+                sources={sources}
+                notes={notes}
+                heading={null}
+                limit={SOURCES_SHOWN}
+              />
             </section>
           )}
 
@@ -388,6 +484,9 @@ export default async function Page({
     </div>
   );
 }
+
+const count = (n: number, one: string, many: string) =>
+  `${n} ${n === 1 ? one : many}`;
 
 function Stat({ n, label }: { n: number; label: string }) {
   return (
