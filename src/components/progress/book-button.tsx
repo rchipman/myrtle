@@ -41,9 +41,19 @@ export function BookButton({ book }: { book: string }) {
   if (!b) return null;
   const { got, of } = bookMarks(b.pages.chapters);
   return (
+    // the whole 44px round opens the book, not only the little cover: a tap
+    // beside it passes to the cover's own button, which keeps the focus
     <span
       data-book-button
-      className="relative grid size-11 shrink-0 place-items-center rounded-full transition-colors hover:bg-ink/5"
+      onClick={(e) => {
+        // (the open book is portalled: its clicks bubble here through React)
+        const at = e.target as Node;
+        const cover = e.currentTarget.querySelector("button");
+        if (!cover || !e.currentTarget.contains(at) || cover.contains(at))
+          return;
+        cover.click();
+      }}
+      className="relative grid size-11 shrink-0 cursor-pointer place-items-center rounded-full transition-colors hover:bg-ink/5"
     >
       <JourneyBook j={j} data={data} book={book} width={W} />
       <DonutBadge got={got} of={of} />
