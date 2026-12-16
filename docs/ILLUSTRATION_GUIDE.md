@@ -2,6 +2,17 @@
 
 Status: style direction chosen from Gemini experiments (Dec 2026). Stretch goal — v1 ships with historical art + SVG tokens; this guide defines the future portrait/token style.
 
+## Rules in force (read first)
+
+The painted-portrait style below is retired (2026-12-09, Rob: "take out the high fidelity hero images and medallions"). What holds now, with the look's own rules in [design-system/RULES.md](design-system/RULES.md) under Art and portraits:
+
+- **One sketch style.** AI art is faceless, unfinished Flash sketches; no Nano Banana Pro paintings. Generate with `scripts/art/batch.mjs` (Gemini Batch, about half price); both art scripts refuse Pro models. The immediate full-price path only when Rob asks for a quick turnaround in that conversation (Rob, 2026-12-09: "lets always batch from now on unless i direct otherwise").
+- **God.** Historical, openly licensed art may show God, captioned as the artist's picture. AI art shows God only as the hand (the existing sketch), light, cloud or symbols, never a face or figure (Rob, 2026-12-08). Keep the "Never depict God as a figure" lines in `scripts/art/prompts.json`. A blanket "never depicted" rule made book agents skip good Commons paintings (Tissot, Holbein, Isaiah 6), so briefs carry this rule instead.
+- **Nudity** is fine in historical art, tagged `nudity: true` with a swap (docs/plans/hydrate-book.md says how); AI art never has it. No gore.
+- **Reuse before generating** (Rob, 2026-12-08: "you can crop out various details for other medallions potentially for more variety"). When a batch lands, ask what else it can feed: medallions, stand-ins, cards, era front doors. Place stand-ins can be square details cropped from the busy lower third of the atlas bands (`public/art/atlas/band-*-{1,2,3}.webp`), run through the sizes in `scripts/assets/crop-portraits.ts` and varied per place, steady by place id, the way `bandOf()` in `src/lib/scene-kind.ts` picks a painting. Keep the style the same as the existing medallions.
+- **Stand-in faces are Claude's call**, pins included: when `npm run art:stand-ins` moves a pin or a face looks off, fix it and mention it as a note (Rob, 2026-12-12). No shared face among named people in one book or one chapter.
+- **Every AI art change updates /generated-art** in the same commit; `npm run validate` fails on a portrait no section shows.
+
 ## Reference
 - Canonical style reference: `docs/art/reference/jesus-v3.jpeg (add moses-v1.jpg as a second reference)` (circular brushed-medallion portrait). Attach it to every new portrait prompt.
 
@@ -18,7 +29,7 @@ Status: style direction chosen from Gemini experiments (Dec 2026). Stretch goal 
 
 ## Accuracy notes
 - Tassels (tzitzit) belong at the four corners of the outer garment/mantle — not along sleeves or hems.
-- Moses: no horns. God the Father: never depicted as a figure. The Prophet Muhammad: never depicted.
+- Moses: no horns. God the Father: never depicted as a figure in AI art (historical art may; see Rules in force). The Prophet Muhammad: never depicted.
 
 ## Base prompt (swap the subject paragraph)
 ```
@@ -62,7 +73,7 @@ Each brief in `scripts/art/prompts.json` = who/era/age; distinct face & build; e
 
 **Sensitivity notes for specific figures**
 - Adam & Eve: modest clothing of skins (Gen 3:21), never nude; Eden as garden, no serpent-with-apple cliché unless intended.
-- God the Father: never depicted as a figure (light, cloud, fire, text instead). Burning bush = fire in a bush, no face.
+- God the Father: never depicted as a figure in AI art (the hand, light, cloud, fire, text instead). Burning bush = fire in a bush, no face.
 - Mary Magdalene: a woman of means and faithful witness (Luke 8:2–3, John 20); not the later "penitent prostitute" conflation; no skull/jar tropes.
 - Judas, Pharisees, priests, Jewish crowds: never caricatured (no antisemitic tropes in features, gold, or color); depict as ordinary first-century Jewish people.
 - Enemies and foreign figures (Pharaoh, Goliath, Nebuchadnezzar, Pilate): historically grounded, not demonized or exoticized.

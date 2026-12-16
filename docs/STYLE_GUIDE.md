@@ -16,6 +16,20 @@ Everyone who writes for Myrtle follows this guide, whether a person or a model. 
 - Where the major traditions differ in a way that matters, give each view briefly and fairly, without taking sides. The traditions are Catholic, Orthodox and Protestant, plus Jewish where relevant.
 - No denominational advocacy, no politics, and no modern culture-war framing. Theme threads such as justice and equality stay grounded in the passages.
 - Overstating is wrong in both directions. Don't present faith claims as disproven, and don't present debated history as proven.
+- **Debated passages say so, and the reader decides** (Rob, 2026-12-09: "it's worth adding what is debated and let the reader decide"). Where scholars debate a passage, such as a section many early manuscripts lack (Mark 16:9-20, John 7:53-8:11), add one plain, neutral clause in summaries, notes and briefs ("Many early manuscripts lack this story."). Don't omit the passage and don't argue it. Every such passage gets the note.
+
+## Hard passages: name it, don't show it
+
+The Bible has harsh and horrible things in it. Myrtle doesn't dwell on them and doesn't sweep them under the rug (Rob, 2026-12-09). Every brief for reader copy (summaries, ideas, quizzes) carries these rules.
+
+1. Say what happened in plain words, once (killed, beaten, enslaved, mothers ate their children). No vague cover phrases ("met rough treatment", "suffered").
+2. No sensory or physical detail: one clause, then why it matters in the story.
+3. Where the text itself judges the event (Judges 19's "no king" frame, Lamentations as grief), say so.
+4. Numbers only when they carry the story.
+5. Never "rape" or "raped". Write "forced himself on her" in a story about one person (Dinah, Tamar, Judges 19) and "violated" in lists and oracles (Lamentations 5, Zechariah 14). "Sexual assault" read clinically and was dropped.
+6. David and Bathsheba is abuse of power, not debated consent (Rob: "he was her king, it was abuse of power for sure").
+
+Blurring reads as hiding; graphic detail reads as dwelling.
 
 ## Certainty and evidence
 
