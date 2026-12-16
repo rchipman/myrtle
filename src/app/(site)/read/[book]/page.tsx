@@ -19,7 +19,12 @@ import { BookJump } from "@/components/myrtle/book-jump";
 import { EraAtlas } from "@/components/eras/era-atlas";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { TrailMap } from "@/components/bible/trail-map";
-import { atlasStill, trailKey, trailStill } from "@/lib/trail-stills";
+import {
+  atlasStill,
+  placesKey,
+  trailKey,
+  trailStill,
+} from "@/lib/trail-stills";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { atlasPlaces } from "@/lib/atlas";
 import { BORDER_YEARS } from "@/lib/borders";
@@ -454,6 +459,8 @@ export default async function BookOverviewPage({
           aria-labelledby="map-title"
           // the trail's key, read by scripts/assets/trail-stills.ts for keys.json
           data-trail-key={walk ? trailKey(walk) : undefined}
+          // the era map's key when there's no trail, read by atlas-stills.ts
+          data-atlas-key={walk ? undefined : placesKey(mapPlaces)}
           className="mt-(--space-8) scroll-mt-28"
         >
           <SectionHeading id="map-title" title="The map" />
@@ -484,7 +491,7 @@ export default async function BookOverviewPage({
                 // no count here: the facts' Places counts the key ideas' places,
                 // the map every place the book names, and two numbers jar
                 note={`The places ${book.title} names; the larger, the more the Bible names it.`}
-                still={atlasStill("books", book.id)}
+                still={atlasStill("books", book.id, mapPlaces)}
               />
             </div>
           )}

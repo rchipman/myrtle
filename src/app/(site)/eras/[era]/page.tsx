@@ -8,7 +8,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Crown, MapPin } from "lucide-react";
 import { Medallion } from "@/components/myrtle/theme-medallion";
 import { EraAtlas } from "@/components/eras/era-atlas";
-import { atlasStill } from "@/lib/trail-stills";
+import { atlasStill, placesKey } from "@/lib/trail-stills";
 import { Rolodex } from "@/components/myrtle/rolodex";
 import { rolodexEras } from "@/lib/content/rolodex";
 import Image from "next/image";
@@ -274,6 +274,8 @@ export default async function EraDoorPage({
         <section
           id="map"
           aria-labelledby="map-title"
+          // the map still's key, read by scripts/assets/atlas-stills.ts
+          data-atlas-key={placesKey(door.mapPlaces)}
           className="mt-(--space-8) scroll-mt-28"
         >
           <SectionHeading id="map-title" title="The map" />
@@ -282,7 +284,7 @@ export default async function EraDoorPage({
               era={door.era}
               places={door.mapPlaces}
               year={door.borderYear}
-              still={atlasStill("eras", door.era)}
+              still={atlasStill("eras", door.era, door.mapPlaces)}
             />
           </div>
         </section>
