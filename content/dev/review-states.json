@@ -162,6 +162,17 @@
     }
   },
   {
+    "name": "many-questions-due",
+    "group": "Reader stages",
+    "shows": "Eleven Exodus questions due today and no milestone: a sitting holds eight, and the other three come after",
+    "path": "/journey/review",
+    "recipe": {
+      "days": 3,
+      "ideas": { "exodus": 11 },
+      "misses": { "exodus": 11 }
+    }
+  },
+  {
     "name": "nudity-off",
     "group": "Settings",
     "shows": "Clothed swaps in place of art with nudity; joins any other state",

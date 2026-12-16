@@ -73,6 +73,8 @@ type Result = ReturnType<typeof sittingResult> & {
   ahead: { station: Station; toNext: number } | null;
   /** Another review still waiting after this one. */
   next: OpenMilestone | null;
+  /** Questions still due once this sitting is done (a sitting holds eight at most). */
+  moreDue: number;
 };
 
 type Phase =
@@ -88,7 +90,18 @@ type Phase =
 /** What a review row and a question name: the card's title, book and art. */
 type About = { title: string; bookTitle: string; src?: string };
 
-const NUMBER = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven"];
+const NUMBER = [
+  "No",
+  "One",
+  "Two",
+  "Three",
+  "Four",
+  "Five",
+  "Six",
+  "Seven",
+  "Eight",
+  "Nine",
+];
 const numberWord = (n: number) => NUMBER[n] ?? String(n);
 
 /** The progress and day to plan from: the store's now, in a handler. */
@@ -160,9 +173,15 @@ export function MilestoneReview({
       );
     return m;
   }, [faces]);
-  // a due question with no card (a book's own quiz) needs the full list
+  // a due question with no card (a book's own quiz) needs the full list, and
+  // keeps it while its sitting runs (answering it takes it off j.due)
   const unmatched =
-    !!j && j.due.some((c) => !byKey.has(questionKey(c.quiz, c.q)));
+    !!j &&
+    (j.due.some((c) => !byKey.has(questionKey(c.quiz, c.q))) ||
+      (phase.name !== "intro" &&
+        phase.sitting.items.some(
+          (i) => i.quiz && !byKey.has(questionKey(i.quiz.quiz, i.quiz.q)),
+        )));
   const review = useFetchedJson<Record<string, ReviewQuestion>>(
     unmatched ? "/api/journey/review" : null,
   );
@@ -275,6 +294,7 @@ export function MilestoneReview({
             ? { station: following, toNext: after.station.toNext }
             : null,
         next: after.canReview ? (after.pending[0] ?? null) : null,
+        moreDue: dueAt(storeNow()).length,
       },
     });
   }
@@ -327,6 +347,7 @@ export function MilestoneReview({
         standing={new Map(j.cards.map((c) => [c.idea, c]))}
         onRetry={() => start(plan(phase.sitting.milestone))}
         onNext={(m) => start(plan(m))}
+        onMore={() => start(plan(null))}
       />
     );
 
@@ -340,13 +361,16 @@ export function MilestoneReview({
     const weak = sitting.items.filter((i) => i.why !== "due");
     const n = sitting.items.length;
     const what = `${numberWord(n)} ${n === 1 ? "question" : "questions"} you've answered before`;
+    // a sitting holds eight at most; the rest wait for the next one
+    const allDue = dueAt({ progress: j.progress, today: j.today }).length;
+    const later = allDue - due.length;
     return (
       <Intro
         overline="Ready for you"
         title={
           milestone
             ? milestoneReason(milestone, data)
-            : `${numberWord(n)} ${n === 1 ? "question is" : "questions are"} due`
+            : `${numberWord(allDue)} ${allDue === 1 ? "question is" : "questions are"} due`
         }
       >
         <p>
@@ -355,6 +379,8 @@ export function MilestoneReview({
             : due.length
               ? `${what}, back on the day they're due.`
               : `${what}, from your weakest cards.`}
+          {later > 0 &&
+            ` The other ${later === 1 ? "one comes" : `${numberWord(later).toLowerCase()} come`} after these.`}
         </p>
         {due.length > 0 && (
           <ReviewList
@@ -761,6 +787,7 @@ function ResultStep({
   standing,
   onRetry,
   onNext,
+  onMore,
 }: {
   data: JourneyData;
   reason: string;
@@ -770,6 +797,7 @@ function ResultStep({
   standing: Map<string, { strength: number; practice: boolean }>;
   onRetry: () => void;
   onNext: (m: OpenMilestone) => void;
+  onMore: () => void;
 }) {
   const heading = useRef<HTMLHeadingElement>(null);
   const [revealed, setRevealed] = useState(false);
@@ -789,6 +817,8 @@ function ResultStep({
     const missed = result.missed
       .map((id) => faces.find((f) => f.idea === id))
       .filter((f): f is CardFaceView => !!f);
+    const bookMissed = result.missedBook;
+    const all = missed.length + bookMissed.length;
     return (
       <section aria-labelledby="result-title" className="mt-8">
         <div className="max-w-2xl">
@@ -802,28 +832,44 @@ function ResultStep({
             Let&apos;s go over these once more
           </h1>
           <p className="mt-4 font-ui text-base leading-relaxed" role="status">
-            {score} Here {missed.length === 1 ? "is the card" : "are the cards"}{" "}
-            behind the ones that didn&apos;t come to mind yet. Read{" "}
-            {missed.length === 1 ? "it" : "them"} over, then try a fresh set
-            whenever you&apos;re ready.
+            {score} Here is what&apos;s behind the {all === 1 ? "one" : "ones"}{" "}
+            that didn&apos;t come to mind yet. Read {all === 1 ? "it" : "them"}{" "}
+            over, then try a fresh set whenever you&apos;re ready.
           </p>
         </div>
-        <ul className="mt-6 grid grid-cols-[repeat(auto-fill,240px)] justify-center gap-x-6 gap-y-8 sm:justify-start">
-          {missed.map((f) => {
-            const c = standing.get(f.idea);
-            return (
-              <li key={f.idea}>
-                <CollectibleCard
-                  face={displayFace(f)}
-                  collected
-                  strength={c?.strength}
-                  practice={c?.practice}
-                  heading="h2"
-                />
+        {missed.length > 0 && (
+          <ul className="mt-6 grid grid-cols-[repeat(auto-fill,240px)] justify-center gap-x-6 gap-y-8 sm:justify-start">
+            {missed.map((f) => {
+              const c = standing.get(f.idea);
+              return (
+                <li key={f.idea}>
+                  <CollectibleCard
+                    face={displayFace(f)}
+                    collected={!!c}
+                    strength={c?.strength}
+                    practice={c?.practice}
+                    heading="h2"
+                  />
+                </li>
+              );
+            })}
+          </ul>
+        )}
+        {bookMissed.length > 0 && (
+          <ul className="mt-6 max-w-2xl space-y-3">
+            {bookMissed.map((i) => (
+              <li key={i.key} className={cn(PANEL_RAISED, "p-4 font-ui")}>
+                <p className="text-sm font-medium">{i.prompt}</p>
+                <p className="mt-1 text-sm">
+                  The answer: {i.choices[i.answer]}
+                </p>
+                <p className="mt-1 text-sm leading-relaxed text-ink-muted">
+                  {i.explanation}
+                </p>
               </li>
-            );
-          })}
-        </ul>
+            ))}
+          </ul>
+        )}
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <Button onClick={onRetry}>Try a fresh set</Button>
           <Link
@@ -895,6 +941,23 @@ function ResultStep({
             </p>
             <Button onClick={() => onNext(result.next!)}>
               Start the next review
+            </Button>
+            <Link
+              href="/journey"
+              className="font-ui text-sm underline underline-offset-4"
+            >
+              Back to My Journey
+            </Link>
+          </>
+        ) : result.moreDue > 0 ? (
+          <>
+            <p className="w-full font-ui text-sm text-ink-muted">
+              {numberWord(result.moreDue)}{" "}
+              {result.moreDue === 1 ? "more question is" : "more questions are"}{" "}
+              due today.
+            </p>
+            <Button onClick={onMore}>
+              {result.moreDue === 1 ? "Answer it" : "Answer the next ones"}
             </Button>
             <Link
               href="/journey"

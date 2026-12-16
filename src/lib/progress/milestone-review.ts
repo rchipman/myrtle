@@ -285,5 +285,7 @@ export function sittingResult(
     ),
   ];
   const right = items.filter((i) => picked[i.key] === i.answer).length;
-  return { shown, missed, right, total: items.length };
+  // a book's own questions missed: no card to show, so their answers stand in
+  const missedBook = items.filter((i) => !i.idea && picked[i.key] !== i.answer);
+  return { shown, missed, missedBook, right, total: items.length };
 }

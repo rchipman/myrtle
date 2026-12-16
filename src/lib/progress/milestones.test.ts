@@ -468,6 +468,10 @@ describe("building a review", () => {
     // a missed book question records no card
     const r = sittingResult(alone, {});
     expect(r.missed).toEqual([all[9].idea]);
+    // but the retry screen still gets it, to show its answer
+    expect(r.missedBook.map((i) => i.key)).toEqual([alone[1].key]);
+    const right = sittingResult(alone, { [alone[1].key]: alone[1].answer });
+    expect(right.missedBook).toEqual([]);
   });
 
   it("scores a sitting and lists the cards shown and missed", () => {
