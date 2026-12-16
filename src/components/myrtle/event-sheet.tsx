@@ -75,6 +75,7 @@ function placesAround(
   lon: number,
 ): SheetAtlasPlace[] {
   const seen = new Set<string>();
+  const kept: { lat: number; lon: number }[] = [];
   return (getContent().worldEvents?.list ?? [])
     .filter(
       (e) =>
@@ -93,9 +94,13 @@ function placesAround(
     }))
     .sort((a, b) => a.d - b.d)
     .filter((p) => {
-      // one name per site, and none on top of the event's own
-      if (seen.has(p.name) || p.d < 0.2) return false;
+      // one pin per site (Athens and the Acropolis share one), by name or
+      // by spot, and none on top of the event's own
+      const onTop = (q: { lat: number; lon: number }) =>
+        Math.hypot(q.lat - p.lat, q.lon - p.lon) < 0.2;
+      if (seen.has(p.name) || p.d < 0.2 || kept.some(onTop)) return false;
       seen.add(p.name);
+      kept.push(p);
       return true;
     })
     .slice(0, CITIES)
@@ -310,7 +315,7 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
             <dl
               className={cn(
                 PANEL_RAISED,
-                "mt-6 grid divide-y divide-rule md:grid-cols-5 md:divide-x md:divide-y-0",
+                "mt-6 grid grid-cols-1 divide-y divide-rule md:grid-cols-5 md:divide-x md:divide-y-0",
               )}
             >
               {ws.map((w) => (
