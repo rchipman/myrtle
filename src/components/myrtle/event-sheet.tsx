@@ -117,7 +117,7 @@ function placesAround(
 const WIDE = 1.6;
 /** And this many pixels across at least, so it stays sharp at 48rem. */
 const SHARP = 1200;
-/** The medallion crop's size, the most a sheet without a hero blows it up. */
+/** The medallion crop's longest side, the most a sheet without a hero shows it at. */
 const THUMB = 320;
 
 /**
@@ -145,7 +145,8 @@ function EventHero({
         </figcaption>
       </figure>
     );
-  const hero = sheet.hero;
+  // a hero made from a picture since replaced would wear the new one's credit
+  const hero = sheet.hero?.from === image.sourceUrl ? sheet.hero : undefined;
   const band =
     hero !== undefined &&
     hero.width / hero.height >= WIDE &&
@@ -162,7 +163,7 @@ function EventHero({
           : {
               max: hero
                 ? { width: hero.width / 2, height: hero.height / 2 }
-                : { height: THUMB },
+                : { width: THUMB, height: THUMB },
             }
       }
     />

@@ -847,6 +847,11 @@ export const EventSheet = z.object({
       src: z.string().startsWith("/art/world/large/"),
       width: z.number().int().positive(),
       height: z.number().int().positive(),
+      /**
+       * The event image's sourceUrl it was made from: a hero whose event
+       * picture has since changed is not shown (its credit would be wrong).
+       */
+      from: z.string().url(),
     })
     .optional(),
   sections: z.object({

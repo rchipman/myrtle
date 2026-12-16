@@ -76,10 +76,14 @@ for (const file of files) {
   if (only.length > 0 && !only.includes(id)) continue;
   const sheetPath = path.join(sheetDir, file);
   const sheet = JSON.parse(readFileSync(sheetPath, "utf8")) as {
-    hero?: unknown;
+    hero?: { from?: string };
   };
-  if (sheet.hero && !force && only.length === 0) continue;
   const image = events.get(id)?.image;
+  // a hero made from the event's current picture is kept; one made from a
+  // picture since replaced is fetched again, so it never wears the new
+  // picture's credit
+  const current = sheet.hero?.from === image?.sourceUrl;
+  if (sheet.hero && current && !force && only.length === 0) continue;
   if (!image) {
     console.log(`${id}: no picture, skipped`);
     continue;
@@ -110,6 +114,7 @@ for (const file of files) {
       src: `/art/world/large/${id}.webp`,
       width: info.width,
       height: info.height,
+      from: image.sourceUrl,
     },
     sections,
   };
