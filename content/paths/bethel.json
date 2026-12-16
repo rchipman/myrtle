@@ -1,0 +1,581 @@
+{
+  "id": "bethel",
+  "title": "Bethel: the house of God",
+  "summary": "One hill town through the Bible: where Abram built an altar and Jacob dreamed of heaven's stairway, where Israel wept and Samuel judged, where a king set up a golden calf, until Josiah tore its altar down.",
+  "kind": "topic",
+  "scene": "scene-abraham",
+  "sessions": [
+    {
+      "id": "a-dream-at-bethel",
+      "title": "A dream at Bethel",
+      "era": "patriarchs",
+      "when": "About 2000 BC (debated)",
+      "recap": "This path follows one place: Bethel, a hill town north of Jerusalem whose name means house of God. Long before Jacob gives it that name, Abram camps nearby, between Bethel and Ai, builds an altar and calls on the LORD, and later he comes back to the same altar. Two generations on, his grandson Jacob is running from his brother Esau. He sleeps in the open with a stone for a pillow and dreams of a stairway to heaven. He wakes afraid and says this is the house of God.",
+      "world": "The town was called Luz before Jacob named the place. Most scholars place Bethel at Beitin, a village a few kilometres northeast of Ramallah; a few, such as David Livingston, argue for nearby el-Bireh. Digs at Beitin found a walled town from about 1750 BC, which many take to be Luz. In the morning Jacob sets his stone up as a pillar and pours oil on it. A standing stone like this, a massebah, marked a holy place. Later Israel's law forbade setting them up.",
+      "ideas": ["jacobs-ladder"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "Gen 28:19",
+        "caption": "Bethel, on the hills north of Jerusalem, where Abram built an altar and Jacob dreamed of a stairway to heaven."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "bethel"
+      },
+      "quizzes": ["jacobs-ladder-quiz"],
+      "reflect": "Jacob found God in a place he was only passing through. Where have you met God where you did not expect to?",
+      "stamp": {
+        "place": "BETHEL"
+      },
+      "claims": [
+        {
+          "text": "Abram pitched his tent east of Bethel, with Ai to the east, built an altar and called on the name of the LORD; he later returned to the place of that altar.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:8", "Gen 13:3-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Jacob left Beersheba for Haran, slept with a stone under his head and dreamed of a ladder reaching to heaven.",
+          "certainty": "scripture",
+          "refs": ["Gen 28:10-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Jacob woke afraid and said the place was none other than the house of God.",
+          "certainty": "scripture",
+          "refs": ["Gen 28:16-17"],
+          "section": "recap"
+        },
+        {
+          "text": "When Abraham lived, if he can be dated at all, is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-patriarchal-age"],
+          "positions": [
+            {
+              "label": "Early second millennium BC",
+              "text": "The Bible's own numbers place the patriarchs in the first half of the second millennium BC.",
+              "sources": ["wikipedia-patriarchal-age"]
+            },
+            {
+              "label": "Cannot be dated",
+              "text": "Many hold that the patriarchs' history can be neither proven nor disproven, and some see the stories as written much later.",
+              "sources": ["wikipedia-patriarchal-age"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Jacob called the place Bethel; the city had been named Luz before.",
+          "certainty": "scripture",
+          "refs": ["Gen 28:19"],
+          "section": "world"
+        },
+        {
+          "text": "Where Bethel lay is debated, though most scholars place it at Beitin.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-bethel",
+            "je-beth-el",
+            "livingston-bethel-ai-1970"
+          ],
+          "positions": [
+            {
+              "label": "Beitin",
+              "text": "Edward Robinson identified Bethel with the village of Beitin, about 5 km northeast of Ramallah, in the 1830s, and most scholars, with the excavators Albright and Kelso, have followed him.",
+              "sources": [
+                "wikipedia-bethel",
+                "je-beth-el",
+                "livingston-bethel-ai-1970"
+              ]
+            },
+            {
+              "label": "El-Bireh",
+              "text": "David Livingston and John Bimson argue that Bethel was at el-Bireh, nearer the twelfth Roman mile from Jerusalem where Eusebius placed it; others have rejected the proposal.",
+              "sources": ["livingston-bethel-ai-1970", "wikipedia-bethel"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Excavations at Beitin found that the village became a fortified town about 1750 BC, which is believed to be the Luz of the Bible.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-bethel"],
+          "section": "world"
+        },
+        {
+          "text": "Jacob set up his stone as a pillar and poured oil on top of it.",
+          "certainty": "scripture",
+          "refs": ["Gen 28:18"],
+          "section": "world"
+        },
+        {
+          "text": "A massebah was a sacred standing stone; Jacob's pillar at Bethel is one, and Deuteronomy forbids setting them up.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-massebah", "cambridge-bible-genesis-35"],
+          "section": "world"
+        },
+        {
+          "text": "Israel's law forbids setting up a sacred pillar.",
+          "certainty": "scripture",
+          "refs": ["Deut 16:22"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "israel-at-bethel",
+      "title": "A new name at Bethel",
+      "era": "patriarchs",
+      "when": "Twenty years later",
+      "recap": "Jacob left Bethel with a vow: if God brought him home safely, the LORD would be his God. Twenty years later he is back in Canaan with wives, children and flocks, and with a limp from a night of wrestling at the Jabbok. After his sons kill the men of Shechem, God sends him up to Bethel. His household gives up its idols, and at the place of the dream Jacob builds an altar. God meets him there again, names him Israel and repeats the promise made to Abraham.",
+      "world": "Jacob's household had brought foreign gods with them from Haran: Rachel took her father's household idols when they left. Older commentators think the earrings they handed over were charms worn for other gods. The oak at Shechem where Jacob buried them comes back later, when Joshua sets up a stone under an oak there as Israel renews its covenant. Jacob marks Bethel with a stone pillar a second time, now with a drink offering as well as oil.",
+      "ideas": ["back-to-bethel"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "Gen 35:15",
+        "caption": "Bethel again, where Jacob built an altar to the God who answered him and heard his new name, Israel."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jacob"
+      },
+      "quizzes": ["back-to-bethel-quiz"],
+      "reflect": "Before going back to Bethel, Jacob's household buried what they had been holding on to. Is there something you would need to put down to start again with God?",
+      "stamp": {
+        "place": "EL-BETHEL"
+      },
+      "claims": [
+        {
+          "text": "Jacob vowed at Bethel that if God brought him back safely to his father's house, the LORD would be his God.",
+          "certainty": "scripture",
+          "refs": ["Gen 28:20-21"],
+          "section": "recap"
+        },
+        {
+          "text": "Jacob served in Laban's household for twenty years.",
+          "certainty": "scripture",
+          "refs": ["Gen 31:41"],
+          "section": "when"
+        },
+        {
+          "text": "Jacob wrestled at the Jabbok, was struck on the hip and limped as he left.",
+          "certainty": "scripture",
+          "refs": ["Gen 32:24-31"],
+          "section": "recap"
+        },
+        {
+          "text": "Simeon and Levi killed the men of Shechem; then God told Jacob to go up to Bethel and build an altar.",
+          "certainty": "scripture",
+          "refs": ["Gen 34:25-26", "Gen 35:1"],
+          "section": "recap"
+        },
+        {
+          "text": "Jacob's household gave up their foreign gods, Jacob built an altar at Bethel, and God appeared to him, named him Israel and gave him the land promised to Abraham and Isaac.",
+          "certainty": "scripture",
+          "refs": ["Gen 35:2-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Rachel stole her father's household idols when Jacob left Laban.",
+          "certainty": "scripture",
+          "refs": ["Gen 31:19"],
+          "section": "world"
+        },
+        {
+          "text": "Older commentators took the earrings Jacob buried to be charms or amulets tied to other gods.",
+          "certainty": "tradition",
+          "sources": [
+            "cambridge-bible-genesis-35",
+            "keil-delitzsch-genesis-35"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Jacob buried the gods under the oak near Shechem; at Shechem Joshua later set up a large stone under the oak near the sanctuary of the LORD.",
+          "certainty": "scripture",
+          "refs": ["Gen 35:4", "Josh 24:25-26"],
+          "section": "world"
+        },
+        {
+          "text": "Jacob set up a pillar where God had spoken with him, poured out a drink offering and anointed it with oil.",
+          "certainty": "scripture",
+          "refs": ["Gen 35:14"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "weeping-at-bethel",
+      "title": "The tribes weep at Bethel",
+      "era": "conquest-judges",
+      "when": "In the days of the judges",
+      "recap": "Jacob's twelve sons have become the tribes of Israel, settled in the land, and Bethel sits on the border between Benjamin and Ephraim. When men of Gibeah, a town of Benjamin, force themselves on a travelling Levite's concubine and she dies, the other tribes go to war against Benjamin. First they go up to Bethel to ask God who should lead. Twice they are beaten. Then all the people come back to Bethel, sit weeping before the LORD, fast until evening and offer sacrifices.",
+      "world": "The text adds that the ark of the covenant was there in those days, with Phinehas, Aaron's grandson, serving before it. Elsewhere in this age the tent of meeting stands at Shiloh, so this note is read in more than one way. The King James Version, following the Latin Vulgate, translates the name here as the house of God, and the Vulgate takes it to mean Shiloh. The Cambridge Bible reads Bethel as the town and the note about the ark as a later addition.",
+      "ideas": ["the-levite-and-his-concubine"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "Judg 20:26",
+        "caption": "Bethel, where all Israel sat weeping before the LORD and fasted before the last battle with Benjamin."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "phinehas"
+      },
+      "quizzes": ["the-levite-and-his-concubine-quiz"],
+      "reflect": "When things fell apart, Israel came to Bethel to weep before God. Where do you take your grief?",
+      "stamp": {
+        "place": "BETHEL AND GIBEAH"
+      },
+      "claims": [
+        {
+          "text": "The story is set in the days when there was no king in Israel.",
+          "certainty": "scripture",
+          "refs": ["Judg 19:1"],
+          "section": "when"
+        },
+        {
+          "text": "The border of Benjamin ran by the southern slope of Luz, that is, Bethel; the house of Joseph took Bethel.",
+          "certainty": "scripture",
+          "refs": ["Josh 18:13", "Judg 1:22-23"],
+          "section": "recap"
+        },
+        {
+          "text": "Bethel lay on the boundary between Ephraim and Judea, in land assigned to Benjamin.",
+          "certainty": "consensus",
+          "sources": ["je-beth-el", "wikipedia-bethel"],
+          "section": "recap"
+        },
+        {
+          "text": "The men of Gibeah forced themselves on the Levite's concubine and she died, and the tribes went to war against Benjamin.",
+          "certainty": "scripture",
+          "refs": ["Judg 20:4-14"],
+          "section": "recap"
+        },
+        {
+          "text": "The Israelites went up to Bethel to ask who should go first, lost two battles, then came back to Bethel to weep, fast until evening and offer burnt offerings and peace offerings.",
+          "certainty": "scripture",
+          "refs": ["Judg 20:18-26"],
+          "section": "recap"
+        },
+        {
+          "text": "The ark of the covenant was there in those days, with Phinehas son of Eleazar serving before it.",
+          "certainty": "scripture",
+          "refs": ["Judg 20:27-28"],
+          "section": "world"
+        },
+        {
+          "text": "Israel set up the Tent of Meeting at Shiloh.",
+          "certainty": "scripture",
+          "refs": ["Josh 18:1"],
+          "section": "world"
+        },
+        {
+          "text": "Whether the ark was at the town of Bethel is read in more than one way.",
+          "certainty": "debated",
+          "sources": ["cambridge-bible-judges-20", "wikipedia-bethel"],
+          "positions": [
+            {
+              "label": "The house of God",
+              "text": "The King James Version translates Beth-El in Judges 20 as the house of God, and the Latin Vulgate takes it as Shiloh.",
+              "sources": ["wikipedia-bethel", "cambridge-bible-judges-20"]
+            },
+            {
+              "label": "The town, with a later note",
+              "text": "The Cambridge Bible takes Bethel as the town, treats the words about the ark and Phinehas as a later addition, and says the ark must have been moved from Shiloh for a time.",
+              "sources": ["cambridge-bible-judges-20"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "samuels-circuit",
+      "title": "Samuel's circuit",
+      "era": "conquest-judges",
+      "when": "In Samuel's lifetime",
+      "recap": "The ark has come home from the Philistines, and Samuel calls Israel to put away foreign gods and serve the LORD only. At Mizpah he sets up a stone and names it Ebenezer, stone of help. For the rest of his life he judges Israel. Every year he goes on a circuit from Bethel to Gilgal to Mizpah, then home to Ramah, where he builds an altar. Bethel, where the tribes once wept, is now a regular stop for Israel's last judge.",
+      "world": "Ramah, Samuel's home, is usually placed at al-Ram, about 8 km north of Jerusalem, near Mizpah. People still went up to God at Bethel in these years. When Samuel anoints Saul, he tells him he will meet three men going up to God at Bethel, one with three young goats, one with three loaves and one with a skin of wine.",
+      "ideas": ["ebenezer"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "1 Sam 7:16",
+        "caption": "Bethel, the first town on Samuel's yearly circuit to Gilgal and Mizpah before he went home to Ramah."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "samuel"
+      },
+      "quizzes": ["ebenezer-quiz"],
+      "reflect": "Samuel walked the same circuit year after year. What small, faithful habit keeps you close to God?",
+      "stamp": {
+        "place": "BETHEL TO RAMAH"
+      },
+      "claims": [
+        {
+          "text": "Samuel judged Israel all the days of his life.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 7:15"],
+          "section": "when"
+        },
+        {
+          "text": "Samuel told Israel to put away foreign gods and serve the LORD only, set up a stone and named it Ebenezer.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 7:3-4", "1 Sam 7:12"],
+          "section": "recap"
+        },
+        {
+          "text": "Every year Samuel went on a circuit from Bethel to Gilgal to Mizpah, then returned to Ramah, where he built an altar.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 7:16-17"],
+          "section": "recap"
+        },
+        {
+          "text": "Ramah has commonly been identified with al-Ram, about 8 km north of Jerusalem, near Mizpah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ramah-in-benjamin"],
+          "section": "world"
+        },
+        {
+          "text": "Samuel told Saul he would meet three men going up to God at Bethel, carrying three young goats, three loaves of bread and a skin of wine.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 10:1-3"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "calves-at-bethel",
+      "title": "Jeroboam's golden calf",
+      "era": "divided-kingdom",
+      "when": "About 930 BC",
+      "recap": "After Solomon the kingdom splits. Jeroboam rules the northern tribes, but the temple is in Jerusalem, in Judah. Afraid his people's hearts will turn back to David's house, he makes two golden calves and sets one at Bethel and one at Dan. He builds an altar at Bethel, appoints priests who are not Levites and sets a feast day of his own. The house of God where Jacob met the LORD becomes the king's shrine.",
+      "world": "Bethel lay on the northern kingdom's southern border, and Dan at its far north, so the two shrines stood at either end of Jeroboam's land. Early Christian writers put Bethel about twelve Roman miles north of Jerusalem, so a pilgrim could stop there before reaching the temple. Judah kept the Feast of Tabernacles from the fifteenth day of the seventh month. Jeroboam held his feast on the fifteenth day of the eighth month, a month of his own choosing.",
+      "ideas": ["golden-calves"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "1 Kgs 12:29",
+        "caption": "Bethel, at the southern edge of the northern kingdom, where Jeroboam set up one of his two golden calves."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jeroboam"
+      },
+      "quizzes": ["golden-calves-quiz"],
+      "reflect": "Jeroboam chose what was easy and safe for himself over what God asked. Where are you tempted to do the same?",
+      "stamp": {
+        "place": "BETHEL AND DAN"
+      },
+      "claims": [
+        {
+          "text": "Jeroboam's reign is dated to 931 to 910 BC by Edwin Thiele and 922 to 901 BC by William Albright.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jeroboam"],
+          "section": "when"
+        },
+        {
+          "text": "Jeroboam feared that if the people went to sacrifice in Jerusalem their hearts would turn back to Rehoboam, so he made two golden calves and set one in Bethel and the other in Dan.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 12:26-29"],
+          "section": "recap"
+        },
+        {
+          "text": "Jeroboam appointed priests who were not Levites, ordained a feast and offered sacrifices on the altar he set up in Bethel.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 12:31-33"],
+          "section": "recap"
+        },
+        {
+          "text": "Bethel lay on Israel's southern border, and Jeroboam made it his chief shrine.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jeroboam", "je-beth-el"],
+          "section": "world"
+        },
+        {
+          "text": "Eusebius and Jerome placed Bethel about twelve Roman miles north of Jerusalem.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-bethel", "livingston-bethel-ai-1970"],
+          "section": "world"
+        },
+        {
+          "text": "The Feast of Tabernacles began on the fifteenth day of the seventh month; Jeroboam's feast was on the fifteenth day of the eighth month, a month of his own choosing.",
+          "certainty": "scripture",
+          "refs": ["Lev 23:34", "1 Kgs 12:32-33"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "amos-at-bethel",
+      "title": "Amos is sent home",
+      "era": "divided-kingdom",
+      "when": "About 760 BC",
+      "recap": "Under another Jeroboam, the second king of that name, Bethel's altars are busy. A herdsman named Amos comes north from Tekoa with a hard word: God will cut off the horns of Bethel's altars, and Israel will go into exile. Amaziah, the priest of Bethel, reports him to the king and tells him to go home to Judah and never prophesy at Bethel again, for it is the king's sanctuary. Amos answers that the LORD took him from the flock. In the same years Hosea calls Bethel Beth-aven.",
+      "world": "Jeroboam II's long reign was the north's richest age, and archaeology finds a crowded land trading in olive oil and wine. Amos speaks to people who bring sacrifices and tithes to Bethel while they crush the needy. Beth-aven means house of wickedness. Nearly all scholars read it in Hosea as a mocking name for Bethel, house of God. Joshua also names a real Beth-aven near Ai, east of Bethel.",
+      "ideas": ["i-am-not-a-prophet", "lack-of-knowledge"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "Amos 7:13",
+        "caption": "Bethel, the king's sanctuary, where the priest Amaziah told Amos never to prophesy again."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "amos"
+      },
+      "quizzes": ["i-am-not-a-prophet-quiz", "lack-of-knowledge-quiz"],
+      "reflect": "Amaziah wanted Bethel kept comfortable for the king. When has a hard word from God been one you wanted to send away?",
+      "stamp": {
+        "place": "BETH-AVEN"
+      },
+      "claims": [
+        {
+          "text": "Amos was active about 760 to 755 BC, in the reign of Jeroboam II of Israel and Uzziah of Judah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-amos-prophet", "wikipedia-jeroboam-ii"],
+          "section": "when"
+        },
+        {
+          "text": "Amos, a sheepherder of Tekoa, spoke in the days of Uzziah king of Judah and Jeroboam son of Jehoash king of Israel.",
+          "certainty": "scripture",
+          "refs": ["Amos 1:1"],
+          "section": "recap"
+        },
+        {
+          "text": "Amos said God would destroy the altars of Bethel and cut off the horns of the altar, and that Israel would go into exile.",
+          "certainty": "scripture",
+          "refs": ["Amos 3:14", "Amos 7:11"],
+          "section": "recap"
+        },
+        {
+          "text": "Amaziah the priest of Bethel reported Amos to Jeroboam and told him to flee to Judah and never prophesy at Bethel again, because it was the king's sanctuary; Amos answered that the LORD took him from following the flock.",
+          "certainty": "scripture",
+          "refs": ["Amos 7:10-15"],
+          "section": "recap"
+        },
+        {
+          "text": "Hosea, who prophesied in the days of Jeroboam son of Jehoash, told Israel not to go up to Beth-aven.",
+          "certainty": "scripture",
+          "refs": ["Hos 1:1", "Hos 4:15"],
+          "section": "recap"
+        },
+        {
+          "text": "Jeroboam II's reign was the most prosperous the northern kingdom had known; its wealth rested on trade in olive oil and wine, and by the late 8th century BC Israel was the most densely settled area in the Levant.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jeroboam-ii", "wikipedia-amos-prophet"],
+          "section": "world"
+        },
+        {
+          "text": "Amos speaks to those who oppress the poor and crush the needy, and mocks those who bring sacrifices and tithes to Bethel.",
+          "certainty": "scripture",
+          "refs": ["Amos 4:1", "Amos 4:4"],
+          "section": "world"
+        },
+        {
+          "text": "Most read Hosea's Beth-aven as a mocking name for Bethel, though Joshua names a separate Beth-aven near Ai.",
+          "certainty": "debated",
+          "sources": ["je-beth-el", "wood-beth-aven-1999"],
+          "positions": [
+            {
+              "label": "A mocking name",
+              "text": "Nearly all scholars take Beth-aven in Hosea as a sarcastic name for Bethel.",
+              "sources": ["je-beth-el", "wood-beth-aven-1999"]
+            },
+            {
+              "label": "A real town nearby",
+              "text": "Joshua 7:2 places a town called Beth-aven near Ai, east of Bethel, and Bryant Wood argues it was a separate settlement, though he grants Hosea gives no clue to its location.",
+              "sources": ["wood-beth-aven-1999"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Ai is near Beth-aven, east of Bethel.",
+          "certainty": "scripture",
+          "refs": ["Josh 7:2"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    },
+    {
+      "id": "josiah-at-bethel",
+      "title": "Josiah breaks the altar",
+      "era": "divided-kingdom",
+      "when": "About 622 BC",
+      "recap": "Amos's warning comes true, and Assyria carries Israel into exile. A century later Josiah, king of Judah, finds the book of the law and turns his land back to God. He goes north to Bethel, pulls down Jeroboam's altar and burns bones on it, as a man of God from Judah had foretold. He spares one tomb, that prophet's own. The house of God that a king made his own shrine is broken. Yet after the exile, men of Bethel come home again.",
+      "world": "By Josiah's day Assyria was in decline, and Judah could reach into the old northern lands, now the Assyrian province of Samaria. After Samaria fell, the king of Assyria sent one of the exiled priests back to live at Bethel and teach the new settlers how to worship the LORD. Generations later, Ezra's list of those who returned from Babylon counts 223 men of Bethel and Ai.",
+      "ideas": ["the-book-of-the-law"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "2 Kgs 23:15",
+        "caption": "Bethel, where Josiah pulled down Jeroboam's altar and spared the tomb of the man of God from Judah."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "josiah"
+      },
+      "quizzes": ["the-book-of-the-law-quiz"],
+      "reflect": "Bethel began as the place where God met a runaway and ended with its altar torn down. What would it look like to keep God's house in you a true one?",
+      "stamp": {
+        "place": "THE ALTAR AT BETHEL"
+      },
+      "claims": [
+        {
+          "text": "Josiah reigned from 640 to 609 BC, and Kings places the finding of the book in 622 BC, his eighteenth year.",
+          "certainty": "consensus",
+          "sources": ["ej-josiah", "wikipedia-josiah"],
+          "section": "when"
+        },
+        {
+          "text": "The king of Assyria captured Samaria and carried Israel away to Assyria.",
+          "certainty": "scripture",
+          "refs": ["2 Kgs 17:6"],
+          "section": "recap"
+        },
+        {
+          "text": "In the eighteenth year of Josiah the book of the law was found in the house of the LORD.",
+          "certainty": "scripture",
+          "refs": ["2 Kgs 22:3-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Josiah pulled down the altar at Bethel set up by Jeroboam and burned bones on it, as the man of God from Judah had foretold, but left that man's tomb undisturbed.",
+          "certainty": "scripture",
+          "refs": ["2 Kgs 23:15-18", "1 Kgs 13:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Among those who returned from exile were the men of Bethel and Ai, 223 of them.",
+          "certainty": "scripture",
+          "refs": ["Ezra 2:28"],
+          "section": "recap"
+        },
+        {
+          "text": "The decline of the Assyrian Empire loosened its hold, and Josiah's rule reached into the former Assyrian province of Samaria, including Bethel.",
+          "certainty": "consensus",
+          "sources": ["ej-josiah", "je-beth-el", "wikipedia-josiah"],
+          "section": "world"
+        },
+        {
+          "text": "The king of Assyria sent one of the exiled priests to live in Bethel and teach the people how to worship the LORD.",
+          "certainty": "scripture",
+          "refs": ["2 Kgs 17:27-28"],
+          "section": "world"
+        },
+        {
+          "text": "Ezra's list of returning exiles counts 223 men of Bethel and Ai.",
+          "certainty": "scripture",
+          "refs": ["Ezra 2:1", "Ezra 2:28"],
+          "section": "world"
+        }
+      ],
+      "minutes": 12
+    }
+  ],
+  "status": "draft"
+}

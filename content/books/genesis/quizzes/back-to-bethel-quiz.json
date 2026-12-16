@@ -1,0 +1,64 @@
+{
+  "id": "back-to-bethel-quiz",
+  "idea": "back-to-bethel",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God tell Jacob to do at Bethel?",
+      "choices": [
+        "Dig a well and settle his flocks",
+        "Build an altar to the God who appeared to him when he fled from Esau",
+        "Wait there for Esau",
+        "Bury his father Isaac"
+      ],
+      "answer": 1,
+      "explanation": "God said, “Arise, go up to Bethel, and settle there. Build an altar there to the God who appeared to you when you fled from your brother Esau.”",
+      "ref": "Gen 35:1",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jacob's household do before they set out?",
+      "choices": [
+        "They sold their flocks at Shechem",
+        "They sent gifts ahead to Bethel",
+        "They fasted for seven days",
+        "They gave up their foreign gods and earrings, and Jacob buried them"
+      ],
+      "answer": 3,
+      "explanation": "They gave Jacob their foreign gods and earrings, and he buried them under the oak near Shechem.",
+      "ref": "Gen 35:2-4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jacob say God had done for him?",
+      "choices": [
+        "Answered him in his day of distress and been with him wherever he went",
+        "Made him richer than Laban",
+        "Given him victory over Esau",
+        "Shown him the land from a mountain"
+      ],
+      "answer": 0,
+      "explanation": "He spoke of “God, who answered me in my day of distress. He has been with me wherever I have gone.”",
+      "ref": "Gen 35:3",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did God say to Jacob when he appeared to him again at Bethel?",
+      "choices": [
+        "That his sons would serve Esau",
+        "That he must return to Haran",
+        "That his name would be Israel, and nations and kings would come from him",
+        "That he would never see the land again"
+      ],
+      "answer": 2,
+      "explanation": "God said, “Your name will be Israel,” and promised that a company of nations and kings would come from him.",
+      "ref": "Gen 35:10-11",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
