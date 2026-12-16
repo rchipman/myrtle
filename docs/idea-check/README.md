@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**Totals (still open):** 736 ideas checked; scripture 0 fix and 132 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 0 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
+**Totals (still open):** 736 ideas checked; scripture 0 fix and 61 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 0 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -65,23 +65,23 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Isaiah](isaiah.md) | done | 16 | 0 / 0 | 66 | 6 | 0 | 0 | 0 |
 | [Jeremiah](jeremiah.md) | done | 16 | 0 / 0 | 79 | 2 | 0 | 0 | 0 |
 | [Lamentations](lamentations.md) | done | 8 | 0 / 0 | 39 | 15 | 0 | 0 | 0 |
-| [Ezekiel](ezekiel.md) | done | 16 | 0 / 9 | 60 | 38 | 0 | 0 | 0 |
-| [Daniel](daniel.md) | done | 13 | 0 / 7 | 44 | 1 | 0 | 0 | 0 |
-| [Hosea](hosea.md) | done | 10 | 0 / 10 | 49 | 10 | 0 | 0 | 0 |
-| [Joel](joel.md) | done | 8 | 0 / 4 | 30 | 8 | 0 | 0 | 0 |
-| [Amos](amos.md) | done | 9 | 0 / 6 | 36 | 8 | 0 | 0 | 0 |
-| [Obadiah](obadiah.md) | done | 5 | 0 / 2 | 19 | 4 | 0 | 0 | 0 |
-| [Jonah](jonah.md) | done | 5 | 0 / 1 | 13 | 2 | 0 | 0 | 0 |
-| [Micah](micah.md) | done | 8 | 0 / 3 | 38 | 8 | 0 | 0 | 0 |
-| [Nahum](nahum.md) | done | 6 | 0 / 2 | 24 | 7 | 0 | 0 | 0 |
-| [Habakkuk](habakkuk.md) | done | 7 | 0 / 3 | 30 | 15 | 0 | 0 | 0 |
-| [Zephaniah](zephaniah.md) | done | 6 | 0 / 3 | 16 | 8 | 0 | 0 | 0 |
-| [Haggai](haggai.md) | done | 5 | 0 / 4 | 26 | 8 | 0 | 0 | 0 |
-| [Zechariah](zechariah.md) | done | 13 | 0 / 4 | 29 | 3 | 0 | 0 | 0 |
-| [Malachi](malachi.md) | done | 6 | 0 / 2 | 40 | 17 | 0 | 0 | 0 |
-| [Matthew](matthew.md) | done | 16 | 0 / 2 | 61 | 17 | 0 | 0 | 0 |
-| [Mark](mark.md) | done | 16 | 0 / 4 | 50 | 21 | 0 | 0 | 0 |
-| [Luke](luke.md) | done | 16 | 0 / 5 | 56 | 12 | 0 | 0 | 0 |
+| [Ezekiel](ezekiel.md) | done | 16 | 0 / 0 | 60 | 38 | 0 | 0 | 0 |
+| [Daniel](daniel.md) | done | 13 | 0 / 0 | 44 | 1 | 0 | 0 | 0 |
+| [Hosea](hosea.md) | done | 10 | 0 / 0 | 49 | 10 | 0 | 0 | 0 |
+| [Joel](joel.md) | done | 8 | 0 / 0 | 30 | 8 | 0 | 0 | 0 |
+| [Amos](amos.md) | done | 9 | 0 / 0 | 36 | 8 | 0 | 0 | 0 |
+| [Obadiah](obadiah.md) | done | 5 | 0 / 0 | 19 | 4 | 0 | 0 | 0 |
+| [Jonah](jonah.md) | done | 5 | 0 / 0 | 13 | 2 | 0 | 0 | 0 |
+| [Micah](micah.md) | done | 8 | 0 / 0 | 38 | 8 | 0 | 0 | 0 |
+| [Nahum](nahum.md) | done | 6 | 0 / 0 | 24 | 7 | 0 | 0 | 0 |
+| [Habakkuk](habakkuk.md) | done | 7 | 0 / 0 | 30 | 15 | 0 | 0 | 0 |
+| [Zephaniah](zephaniah.md) | done | 6 | 0 / 0 | 16 | 8 | 0 | 0 | 0 |
+| [Haggai](haggai.md) | done | 5 | 0 / 0 | 26 | 8 | 0 | 0 | 0 |
+| [Zechariah](zechariah.md) | done | 13 | 0 / 0 | 29 | 3 | 0 | 0 | 0 |
+| [Malachi](malachi.md) | done | 6 | 0 / 0 | 40 | 17 | 0 | 0 | 0 |
+| [Matthew](matthew.md) | done | 16 | 0 / 0 | 61 | 17 | 0 | 0 | 0 |
+| [Mark](mark.md) | done | 16 | 0 / 0 | 50 | 21 | 0 | 0 | 0 |
+| [Luke](luke.md) | done | 16 | 0 / 0 | 56 | 12 | 0 | 0 | 0 |
 | [John](john.md) | done | 16 | 0 / 4 | 53 | 6 | 0 | 0 | 0 |
 | [Acts](acts.md) | done | 17 | 0 / 10 | 66 | 33 | 0 | 0 | 0 |
 | [Romans](romans.md) | done | 16 | 0 / 4 | 81 | 22 | 0 | 0 | 0 |

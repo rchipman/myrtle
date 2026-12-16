@@ -41,7 +41,13 @@
               "action": "fixed",
               "note": "Now says Hoshea, the Hebrew form of Hosea's name, was Joshua's first name; Num 13:16 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:37.214Z"
+              "at": "2026-12-16T00:21:37.214Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Num 13:16 'Hoshea'; text now says Hoshea is the Hebrew form of Hosea's name, accurate.",
+                "at": "2026-12-16T00:30:45.454Z"
+              }
             }
           }
         }
@@ -241,7 +247,13 @@
               "action": "stale",
               "note": "deeper[0] already reads cleanly: Gomer bore the first son to Hosea, not said of the other two; Hos 1:3, 6, 8 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:37.758Z"
+              "at": "2026-12-16T00:21:37.758Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale confirmed: deeper[0] reads 'bore the first son to Hosea, but does not say so about the other two', matching Hos 1:3, 6, 8.",
+                "at": "2026-12-16T00:30:46.087Z"
+              }
             }
           }
         },
@@ -256,7 +268,13 @@
               "action": "fixed",
               "note": "Now a prophet sends Jehu to do it and the LORD commends him; 2 Kgs 9:6-10, 10:30 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:38.298Z"
+              "at": "2026-12-16T00:21:38.298Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Kgs 9:6-10 a young prophet commissions Jehu, 10:30 the LORD commends him; new wording ('a prophet sends Jehu to do it, and the LORD commends him') is faithful.",
+                "at": "2026-12-16T00:30:46.705Z"
+              }
             }
           }
         }
@@ -588,7 +606,13 @@
               "action": "fixed",
               "note": "'bought her back' became 'bought her' plus one clause that most take her to be Gomer though ch. 3 does not name her; card and heads[0] drop 'back' too; Hos 3:1-3 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:38.833Z"
+              "at": "2026-12-16T00:21:38.833Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Hos 3:2 'I bought her'; 'back' dropped in body, card and heads, plus one clause that most take her to be Gomer, consistent with the debated claim.",
+                "at": "2026-12-16T00:30:47.337Z"
+              }
             }
           }
         },
@@ -603,7 +627,13 @@
               "action": "stale",
               "note": "deeper[0] now attributes the comparison to Ellicott and no longer calls Jeremiah's cakes raisin cakes; Jer 7:18 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:39.369Z"
+              "at": "2026-12-16T00:21:39.369Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale confirmed: deeper[0] now attributes the comparison to Ellicott and cites Jer 7:18 (cakes for the Queen of Heaven) without calling them raisin cakes.",
+                "at": "2026-12-16T00:30:47.963Z"
+              }
             }
           }
         }
@@ -1060,7 +1090,13 @@
               "action": "fixed",
               "note": "claims[12] now scripture, Hos 8:5-6: the calf of Samaria will be broken to pieces (future); both read",
               "by": "opus",
-              "at": "2026-12-16T00:21:39.895Z"
+              "at": "2026-12-16T00:21:39.895Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Claim relabelled scripture with Hos 8:5-6 and reworded 'will be broken to pieces' (future); BSB 8:6 says exactly that, so the scripture label is right.",
+                "at": "2026-12-16T00:30:48.595Z"
+              }
             }
           }
         },
@@ -1075,7 +1111,13 @@
               "action": "fixed",
               "note": "'In Samaria a golden calf was worshiped' became 'God rejects the calf of Samaria, probably the calf at Bethel'; Hos 8:5-6, 10:5 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:40.439Z"
+              "at": "2026-12-16T00:21:40.439Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'God rejects the calf of Samaria, probably the calf at Bethel' matches Hos 8:5 and the hedge is fair given Hos 10:5.",
+                "at": "2026-12-16T00:30:49.230Z"
+              }
             }
           }
         }
@@ -1310,7 +1352,13 @@
               "action": "fixed",
               "note": "Weeping now goes with the wrestling, then he found God at Bethel; Hos 12:3-4, Gen 32:26 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:40.980Z"
+              "at": "2026-12-16T00:21:40.980Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Hos 12:3-4: wrestled, wept and sought his favor, found him at Bethel; body now follows that order.",
+                "at": "2026-12-16T00:30:49.885Z"
+              }
             }
           }
         },
@@ -1325,7 +1373,13 @@
               "action": "fixed",
               "note": "'Israel should be like him' became 'Hosea uses Jacob's story to call Israel back'; Hos 12:2-6 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:41.545Z"
+              "at": "2026-12-16T00:21:41.545Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'Israel should be like him' replaced by 'Hosea uses Jacob's story to call Israel back', matching 12:6 without asserting model vs warning.",
+                "at": "2026-12-16T00:30:50.511Z"
+              }
             }
           }
         },
@@ -1340,7 +1394,13 @@
               "action": "fixed",
               "note": "Now only the weeping is new in Hosea; Gen 32:26, Hos 12:4 read",
               "by": "opus",
-              "at": "2026-12-16T00:21:42.082Z"
+              "at": "2026-12-16T00:21:42.082Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Now only the weeping is new in Hosea; Gen 32:26 has the blessing demand, Genesis does not mention weeping. (Leftover first sentence 'wrestling and weeping is told in Genesis 32' is slightly loose but a nit.)",
+                "at": "2026-12-16T00:30:51.150Z"
+              }
             }
           }
         }

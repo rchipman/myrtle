@@ -41,7 +41,13 @@
               "action": "fixed",
               "note": "'That evening' became 'On the evening of the Passover'; Matt 26:2, 26:17-21 read",
               "by": "opus",
-              "at": "2026-12-16T00:25:36.635Z"
+              "at": "2026-12-16T00:25:36.635Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Matt 26:17-20 puts the meal on the evening of the Passover meal after Judas's deal two days before; 'On the evening of the Passover' is right.",
+                "at": "2026-12-16T00:31:14.553Z"
+              }
             }
           }
         }
@@ -254,7 +260,13 @@
               "action": "fixed",
               "note": "claims[5] given refs Matt 4:1-11 and Luke 4:1-13; Luke 4:1-13 read, order confirmed reversed",
               "by": "opus",
-              "at": "2026-12-16T00:25:37.149Z"
+              "at": "2026-12-16T00:25:37.149Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Refs Matt 4:1-11 and Luke 4:1-13 added; Luke does reverse the second and third temptations (kingdoms, then temple).",
+                "at": "2026-12-16T00:31:15.209Z"
+              }
             }
           }
         }

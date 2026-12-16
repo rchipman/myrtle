@@ -170,7 +170,13 @@
               "action": "fixed",
               "note": "deeper[1] 'slaves' became 'Israelites who had sold themselves into service'; Lev 25:10, 25:39-46 read",
               "by": "opus",
-              "at": "2026-12-16T00:25:43.920Z"
+              "at": "2026-12-16T00:25:43.920Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lev 25:39-41 releases Israelites who sold themselves; 25:44-46 foreign slaves kept; 'Israelites who had sold themselves into service' is right.",
+                "at": "2026-12-16T00:31:18.409Z"
+              }
             }
           }
         }
@@ -383,7 +389,13 @@
               "action": "fixed",
               "note": "Added 'In Christian Bibles' before 'the last book of the Old Testament'; Mal 4:5-6 read",
               "by": "opus",
-              "at": "2026-12-16T00:25:44.984Z"
+              "at": "2026-12-16T00:25:44.984Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "'In Christian Bibles, the last book of the Old Testament' correctly scopes Malachi's position.",
+                "at": "2026-12-16T00:31:19.033Z"
+              }
             }
           }
         }
@@ -769,7 +781,13 @@
               "action": "fixed",
               "note": "claims[3] relabelled scripture with ref Luke 24:18; source kept; Luke 24:18 read",
               "by": "opus",
-              "at": "2026-12-16T00:25:46.133Z"
+              "at": "2026-12-16T00:25:46.133Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Luke 24:18 names Cleopas directly, so scripture label with ref Luke 24:18 is right; 'the other is unnamed' is also true of 24:13-18.",
+                "at": "2026-12-16T00:31:19.649Z"
+              }
             }
           }
         }
@@ -1075,7 +1093,13 @@
               "action": "fixed",
               "note": "'a borrowed corner among the animals' became 'laid in a feeding trough'; Luke 2:7 read",
               "by": "opus",
-              "at": "2026-12-16T00:25:46.767Z"
+              "at": "2026-12-16T00:25:46.767Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Luke 2:7 mentions only a manger; 'laid in a feeding trough' is exact and the animals are covered as later tradition in deeper[2].",
+                "at": "2026-12-16T00:31:20.276Z"
+              }
             }
           }
         }
@@ -1244,7 +1268,13 @@
               "action": "stale",
               "note": "Already fixed: body[1] says 'A devout man named Simeon', body[2] 'Two faithful people', card has no 'old'; Luke 2:25-29 read",
               "by": "opus",
-              "at": "2026-12-16T00:25:47.439Z"
+              "at": "2026-12-16T00:25:47.439Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale confirmed: body[1] 'A devout man named Simeon', body[2] 'Two faithful people', card has no 'old'; Luke 2:25-29 gives no age.",
+                "at": "2026-12-16T00:31:20.934Z"
+              }
             }
           }
         }
