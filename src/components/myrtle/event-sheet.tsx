@@ -12,7 +12,7 @@ import {
   SheetAtlas,
   type SheetAtlasPlace,
 } from "@/components/myrtle/sheet-atlas";
-import { MapPin } from "lucide-react";
+import { ImageIcon, MapPin } from "lucide-react";
 import type { ReactNode } from "react";
 import { SheetRail, type RailGroup } from "@/components/myrtle/sheet-rail";
 import { todayLinks } from "@/components/myrtle/mention-entry";
@@ -107,6 +107,66 @@ function placesAround(
     })
     .slice(0, CITIES)
     .map(({ name, lat, lon }) => ({ name, lat, lon }));
+}
+
+/**
+ * A picture this wide for its height or wider fills the band; a 4:3 photo
+ * cropped to 16:9 lost the top of Miltiades' helmet, so squarer ones sit
+ * whole on the mat.
+ */
+const WIDE = 1.6;
+/** And this many pixels across at least, so it stays sharp at 48rem. */
+const SHARP = 1200;
+/** The medallion crop's size, the most a sheet without a hero blows it up. */
+const THUMB = 320;
+
+/**
+ * The event's picture heading its sheet (Rob 2026-12-16: "lets move the big
+ * image to the top instead of a medallion, medallion looks weak on phones";
+ * event sheets only, person and place sheets keep their medallions). Outside
+ * media, so rounded and credited, as the path step's lead picture. A wide,
+ * sharp picture fills a 16:9 band; a tall or small one sits whole on a mat
+ * in the same band, never cropped through a face or blown up. With no
+ * picture, a hatched slot holds the place.
+ */
+function EventHero({
+  sheet,
+  event,
+}: NonNullable<ReturnType<typeof eventSheetByKey>>) {
+  const image = event.image;
+  if (!image)
+    return (
+      <figure>
+        <div className="art-placeholder grid aspect-[4/1] place-items-center rounded-md">
+          <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
+        </div>
+        <figcaption className="pt-2 type-ui-caption text-ink-muted">
+          A picture of this event is to come.
+        </figcaption>
+      </figure>
+    );
+  const hero = sheet.hero;
+  const band =
+    hero !== undefined &&
+    hero.width / hero.height >= WIDE &&
+    hero.width >= SHARP;
+  return (
+    <OutsidePicture
+      img={hero ? { ...image, src: hero.src } : image}
+      aspect="aspect-[16/9]"
+      preload
+      sizes="(min-width: 48rem) 48rem, 100vw"
+      mat={
+        band
+          ? undefined
+          : {
+              max: hero
+                ? { width: hero.width / 2, height: hero.height / 2 }
+                : { height: THUMB },
+            }
+      }
+    />
+  );
 }
 
 export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
@@ -297,9 +357,9 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
       <div className="mt-6 xl:grid xl:grid-cols-[minmax(0,48rem)_14rem] xl:gap-16">
         <article className="min-w-0 max-w-3xl">
           <ReadingSurface>
-            <header className="flex items-start gap-5">
-              <Thumb e={event} large />
-              <div className="min-w-0 flex-1">
+            <header>
+              <EventHero sheet={sheet} event={event} />
+              <div className="mt-6">
                 <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
                   <span className="inline-flex items-center gap-1.5">
                     <EventMark
@@ -390,9 +450,9 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
                 What happened
               </h2>
               {paras("happened")}
-              {(sheet.figure ?? event.image) && (
+              {sheet.figure && (
                 <OutsidePicture
-                  img={(sheet.figure ?? event.image)!}
+                  img={sheet.figure}
                   sizes="(min-width: 768px) 21rem, 100vw"
                   aspect="aspect-[4/3]"
                   className="mt-6 sm:max-w-sm"

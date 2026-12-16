@@ -13,6 +13,7 @@
     "art:stand-ins": "tsx --conditions=react-server scripts/art/assign-stand-ins.ts",
     "art:painted": "tsx scripts/assets/painted-portraits.ts",
     "art:scenes": "tsx scripts/assets/process-scenes.ts",
+    "art:event-heroes": "tsx scripts/assets/event-heroes.ts",
     "art:tones": "tsx scripts/art/sketch-tones.ts",
     "art:slim": "tsx scripts/art/slim-portraits.ts",
     "tokens": "tsx scripts/design/gen-tokens.ts",

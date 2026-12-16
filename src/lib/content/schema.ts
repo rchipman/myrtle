@@ -835,6 +835,20 @@ export const EventSheet = z.object({
   who: z.string().min(3).max(80),
   /** The five Ws row's Why, the Bible link in a line: "The empire that paid for the Temple". */
   why: z.string().min(5).max(80),
+  /**
+   * The event's picture at full size, heading the sheet (Rob 2026-12-16:
+   * "lets move the big image to the top instead of a medallion"): the
+   * world event's own image fetched whole from Commons by
+   * `npm run art:event-heroes`, with its size, so the page knows whether it
+   * runs as a wide band or sits whole on a mat. Its credit is the event's.
+   */
+  hero: z
+    .object({
+      src: z.string().startsWith("/art/world/large/"),
+      width: z.number().int().positive(),
+      height: z.number().int().positive(),
+    })
+    .optional(),
   sections: z.object({
     /** In short: what happened, in a sentence or two. */
     short: SheetParas(2),
@@ -845,7 +859,7 @@ export const EventSheet = z.object({
     /** Why it matters for the Bible's story, or what it set going there. */
     matters: SheetParas(3),
   }),
-  /** A second picture, under What happened (the event's own is the round one). */
+  /** A second picture, under What happened (the event's own heads the sheet). */
   figure: z.lazy(() => BookArtImage).optional(),
   /** People with glossary entries it names (person ids), for the side rail. */
   people: z.array(Id).default([]),
