@@ -14,7 +14,7 @@ import {
 import { cn } from "@/lib/cn";
 
 /**
- * The picks on /tfl/ideas/sound-beds: swaps per stretch, chapters heard and
+ * The picks on /tfl/design-system/sound-beds: swaps per stretch, chapters heard and
  * kept, notes, mood moves and requests, saved on this device and exported
  * as JSON to hand back (the pattern the eyebrows review used, 2026-12-11).
  */
@@ -640,7 +640,9 @@ function useScenes(osis: string) {
   }>({ osis: "", scenes: null });
   useEffect(() => {
     let live = true;
-    fetch(`/tfl/ideas/sound-beds/scenes?book=${encodeURIComponent(osis)}`)
+    fetch(
+      `/tfl/design-system/sound-beds/scenes?book=${encodeURIComponent(osis)}`,
+    )
       .then((r) => (r.ok ? r.json() : null))
       .then((scenes: Record<string, BoardScene[]> | null) => {
         if (live) setGot({ osis, scenes: scenes ?? {} });
@@ -927,7 +929,7 @@ function exportJson(
     return c ? [{ clip, from: toDb(c.gain), to: db, gain: toGain(db) }] : [];
   });
   return {
-    page: "/tfl/ideas/sound-beds",
+    page: "/tfl/design-system/sound-beds",
     exported: new Date().toISOString(),
     changes,
     heard,

@@ -115,7 +115,7 @@ export function SourcesList({
             id={numbered ? noteAnchor(s.id) : undefined}
             className={
               numbered
-                ? "grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0 target:bg-ink/5"
+                ? "grid scroll-mt-24 grid-cols-[1.5rem_1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0 target:bg-ink/5 data-current:bg-ink/5"
                 : "grid grid-cols-[1fr_auto] gap-x-3 border-t border-rule pt-2 first:border-t-0 first:pt-0"
             }
           >

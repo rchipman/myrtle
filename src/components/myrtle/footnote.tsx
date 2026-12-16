@@ -21,7 +21,12 @@ let marked: Element[] = [];
 export function markRows(ids: string[]): Element | null {
   for (const el of marked) el.removeAttribute("data-current");
   marked = ids.flatMap((id) => document.getElementById(id) ?? []);
-  for (const el of marked) el.setAttribute("data-current", "");
+  for (const el of marked) {
+    el.setAttribute("data-current", "");
+    // a row folded away under "Show N more sources" opens to be seen
+    const fold = el.closest("details");
+    if (fold) fold.open = true;
+  }
   return marked[0] ?? null;
 }
 
@@ -59,9 +64,7 @@ function Cite({ ids, notes }: { ids: string[]; notes: Notes }) {
                 e.preventDefault();
                 pages.go(pages.sources!, run ? anchors : anchors[0]);
               }
-            : run
-              ? () => markRows(anchors)
-              : undefined
+            : () => markRows(anchors)
         }
         data-hover-card={card}
         aria-label={

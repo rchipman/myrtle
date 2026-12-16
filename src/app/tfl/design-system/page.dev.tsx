@@ -611,7 +611,7 @@ export default function DesignPage() {
           </p>
           <p className="mt-2 font-ui text-sm">
             <Link
-              href="/tfl/ideas/sound-beds"
+              href="/tfl/design-system/sound-beds"
               className="text-ink-muted underline underline-offset-4 hover:text-ink"
             >
               Sound beds: hear, swap and sort →
