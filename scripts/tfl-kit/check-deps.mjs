@@ -86,6 +86,9 @@ const npmJson = (cmd) => {
 
 // 1. Known holes
 const audit = npmJson("npm audit --json");
+// No metadata means the audit didn't run (offline, registry error): that is
+// a failure, never "no holes".
+const audited = Boolean(audit.metadata?.vulnerabilities);
 const holes = audit.metadata?.vulnerabilities ?? {};
 const serious = (holes.high ?? 0) + (holes.critical ?? 0);
 
@@ -164,10 +167,14 @@ const behind = Object.entries(outdated)
 
 console.log(
   `  known holes: ${
+    audited
+      ? ""
+      : "npm audit did not run (offline or a registry error), so unknown"
+  }${
     Object.entries(holes)
       .filter(([k, n]) => k !== "total" && n)
       .map(([k, n]) => `${n} ${k}`)
-      .join(", ") || "none"
+      .join(", ") || (audited ? "none" : "")
   }`,
 );
 console.log(
@@ -184,7 +191,10 @@ try {
   commit = execSync("git rev-parse --short HEAD").toString().trim();
 } catch {}
 const ok =
-  serious === 0 && forbidden.length === 0 && (update || freshOdd.length === 0);
+  audited &&
+  serious === 0 &&
+  forbidden.length === 0 &&
+  (update || freshOdd.length === 0);
 appendFileSync(
   LOG,
   JSON.stringify({
@@ -196,9 +206,18 @@ appendFileSync(
     licences: odd.length,
     behind: behind.length,
     baselined: update || undefined,
+    audited: audited || undefined,
     ok,
   }) + "\n",
 );
+
+if (!audited) {
+  console.error(
+    "check:deps failed: npm audit did not run, so the known holes are unknown; run it again online",
+  );
+  if (update) console.error("Nothing written to the baseline.");
+  process.exit(1);
+}
 
 if (serious || forbidden.length) {
   if (serious)
