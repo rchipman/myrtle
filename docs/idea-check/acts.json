@@ -377,7 +377,13 @@
               "action": "stale",
               "note": "deeper[0] already hedges: 'Readers often take this to mean...', and notes Greek names were common among Judean Jews; Acts 6:3-6 read (the apostles do assign the work, 6:3).",
               "by": "opus",
-              "at": "2026-12-16T00:33:50.726Z"
+              "at": "2026-12-16T00:33:50.726Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale confirmed: deeper[0] already says 'Readers often take this to mean' and notes Greek names were common among Judean Jews; Acts 6:3 has the apostles appoint.",
+                "at": "2026-12-16T00:43:54.086Z"
+              }
             }
           }
         }
@@ -591,7 +597,13 @@
               "action": "stale",
               "note": "claims[4] positions were rewritten; 'Galatians insists Paul consulted no one' is gone. Gal 1:16-19 and Acts 9:26-28 read.",
               "by": "opus",
-              "at": "2026-12-16T00:33:51.522Z"
+              "at": "2026-12-16T00:33:51.522Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale confirmed: the 'consulted no one' line is gone and the positions now fit Gal 1 and Acts 9 without that claim.",
+                "at": "2026-12-16T00:43:55.008Z"
+              }
             }
           }
         }
@@ -661,7 +673,13 @@
               "action": "fixed",
               "note": "Sheet now 'full of all kinds of animals, reptiles and birds, some of them unclean under the law'; Acts 10:11-15 read.",
               "by": "opus",
-              "at": "2026-12-16T00:33:56.851Z"
+              "at": "2026-12-16T00:33:56.851Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Acts 10:12 lists all kinds of animals, reptiles and birds; 'some of them unclean under the law' is fair given 10:14-15.",
+                "at": "2026-12-16T00:43:55.973Z"
+              }
             }
           }
         }
@@ -837,7 +855,13 @@
               "action": "fixed",
               "note": "Judas died earlier: now 'the first of the Twelve to be killed for his faith'; Acts 12:1-4 and Acts 1:18 checked.",
               "by": "opus",
-              "at": "2026-12-16T00:34:03.475Z"
+              "at": "2026-12-16T00:34:03.475Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Acts 12:2 James killed by the sword; 'first of the Twelve to be killed for his faith' is true and avoids Judas.",
+                "at": "2026-12-16T00:43:57.364Z"
+              }
             }
           }
         },
@@ -981,7 +1005,13 @@
               "action": "fixed",
               "note": "Now 'a yoke on the Gentiles that neither we nor our fathers could bear'; Acts 15:10 read.",
               "by": "opus",
-              "at": "2026-12-16T00:34:10.382Z"
+              "at": "2026-12-16T00:34:10.382Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Acts 15:10 BSB 'neither we nor our fathers have been able to bear'; the revised line matches.",
+                "at": "2026-12-16T00:43:58.288Z"
+              }
             }
           }
         },
@@ -996,7 +1026,13 @@
               "action": "stale",
               "note": "deeper[0] was rewritten to 'Many scholars see in the four rules...', so it is no longer stated as fact; Acts 15:19-20 read.",
               "by": "opus",
-              "at": "2026-12-16T00:34:11.055Z"
+              "at": "2026-12-16T00:34:11.055Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale confirmed: deeper[0] now reads 'Many scholars see in the four rules...', a hedged scholarly reading; Acts 15:19-20 lists the four rules.",
+                "at": "2026-12-16T00:43:58.937Z"
+              }
             }
           }
         }
@@ -1318,7 +1354,13 @@
               "action": "fixed",
               "note": "Kneeling on the beach is Tyre (21:5); now 'He kneels and prays with them, and they weep... then walk him to the ship'; Acts 20:36-38 read.",
               "by": "opus",
-              "at": "2026-12-16T00:34:17.175Z"
+              "at": "2026-12-16T00:34:17.175Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Acts 20:36-38: Paul kneels and prays with them, they weep and accompany him to the ship; kneeling on the beach (21:5) is removed.",
+                "at": "2026-12-16T00:43:59.605Z"
+              }
             }
           }
         }
@@ -1413,7 +1455,13 @@
               "action": "fixed",
               "note": "The Lord's visit now follows the council hearing: 'After a stormy hearing before the council, the Lord stands by him that night'; Acts 22:25-30 and 23:10-11 read.",
               "by": "opus",
-              "at": "2026-12-16T00:34:26.001Z"
+              "at": "2026-12-16T00:34:26.001Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Acts 22:30 council hearing the next day, then 23:11 'the following night' the Lord stands by Paul; order now right.",
+                "at": "2026-12-16T00:44:00.301Z"
+              }
             }
           }
         },
@@ -1428,7 +1476,13 @@
               "action": "fixed",
               "note": "Scripture claim now says 'King Agrippa', as Acts 26:1-29 does; the Agrippa II identification stays in deeper[0].",
               "by": "opus",
-              "at": "2026-12-16T00:34:26.702Z"
+              "at": "2026-12-16T00:34:26.702Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Acts 26 says 'Agrippa' only; claim now says King Agrippa and 'Agrippa II' is still in the idea (deeper[1], not deeper[0] as the writer's note says, a harmless slip).",
+                "at": "2026-12-16T00:44:01.013Z"
+              }
             }
           }
         }
@@ -1526,7 +1580,13 @@
               "action": "fixed",
               "note": "Now 'the centurion listens to the pilot and the ship's owner, and they sail on'; Acts 27:9-12 read.",
               "by": "opus",
-              "at": "2026-12-16T00:34:30.556Z"
+              "at": "2026-12-16T00:34:30.556Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Acts 27:11-12 has the centurion persuaded by the pilot and the owner, and the majority sail on; the text now matches.",
+                "at": "2026-12-16T00:44:01.711Z"
+              }
             }
           }
         }

@@ -41,7 +41,13 @@
               "action": "fixed",
               "note": "John has no manger: now 'The child in Luke's manger is, for John, God's own Word...'; John 1:14 read.",
               "by": "opus",
-              "at": "2026-12-16T00:33:18.194Z"
+              "at": "2026-12-16T00:33:18.194Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "John 1:14 has no manger; text now says Luke's manger, so the note is met and nothing else changed.",
+                "at": "2026-12-16T00:43:51.471Z"
+              }
             }
           }
         }
@@ -383,7 +389,13 @@
               "action": "stale",
               "note": "Claim no longer says seven, and deeper[0] already reads 'usually counted as seven'; John 6:35 etc. checked.",
               "by": "opus",
-              "at": "2026-12-16T00:33:19.010Z"
+              "at": "2026-12-16T00:33:19.010Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Stale confirmed: claim now lists the pictures without saying seven, and deeper[0] reads 'usually counted as seven'.",
+                "at": "2026-12-16T00:43:52.160Z"
+              }
             }
           }
         }
@@ -663,7 +675,13 @@
               "action": "fixed",
               "note": "deeper[0] now says 'John 14:26 names the Advocate as the Holy Spirit, and 1 John 2:1 uses the same word for Jesus'; John 14:26 and 1 John 2:1 read. The sourced consensus claim about the early church is left as it is.",
               "by": "opus",
-              "at": "2026-12-16T00:39:22.228Z"
+              "at": "2026-12-16T00:39:22.228Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "John 14:26 reads 'the Advocate, the Holy Spirit' and 1 John 2:1 calls Jesus an advocate, so deeper[0] now tells it right.",
+                "at": "2026-12-16T00:43:52.807Z"
+              }
             }
           }
         }
@@ -721,7 +739,13 @@
               "action": "fixed",
               "note": "Now 'take him first to Annas, father-in-law of the high priest Caiaphas'; John 18:12-14 and 18:24 read.",
               "by": "opus",
-              "at": "2026-12-16T00:33:35.017Z"
+              "at": "2026-12-16T00:33:35.017Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "John 18:13 and 18:24 confirm Annas first, father-in-law of Caiaphas; the new wording is accurate and minimal.",
+                "at": "2026-12-16T00:43:53.450Z"
+              }
             }
           }
         }

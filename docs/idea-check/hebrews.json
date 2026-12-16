@@ -226,7 +226,13 @@
               "action": "fixed",
               "note": "Added Deut 32:43, Ps 104:4, Ps 45:6-7 and Ps 102:25-27 to the claim's refs; Heb 1:5-13 read against each.",
               "by": "opus",
-              "at": "2026-12-16T00:37:43.246Z"
+              "at": "2026-12-16T00:37:43.246Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Heb 1:6 (Deut 32:43), 1:7 (Ps 104:4), 1:8-9 (Ps 45:6-7), 1:10-12 (Ps 102:25-27) are all quoted in Heb 1, so the added refs are right.",
+                "at": "2026-12-16T00:44:23.873Z"
+              }
             }
           }
         }

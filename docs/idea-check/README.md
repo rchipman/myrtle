@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**Totals (still open):** 736 ideas checked; scripture 0 fix and 61 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 0 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
+**Totals (still open):** 736 ideas checked; scripture 0 fix and 0 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 0 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -82,27 +82,27 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [Matthew](matthew.md) | done | 16 | 0 / 0 | 61 | 17 | 0 | 0 | 0 |
 | [Mark](mark.md) | done | 16 | 0 / 0 | 50 | 21 | 0 | 0 | 0 |
 | [Luke](luke.md) | done | 16 | 0 / 0 | 56 | 12 | 0 | 0 | 0 |
-| [John](john.md) | done | 16 | 0 / 4 | 53 | 6 | 0 | 0 | 0 |
-| [Acts](acts.md) | done | 17 | 0 / 10 | 66 | 33 | 0 | 0 | 0 |
-| [Romans](romans.md) | done | 16 | 0 / 4 | 81 | 22 | 0 | 0 | 0 |
-| [1 Corinthians](1-corinthians.md) | done | 15 | 0 / 7 | 52 | 21 | 0 | 0 | 0 |
-| [2 Corinthians](2-corinthians.md) | done | 14 | 0 / 6 | 69 | 35 | 0 | 0 | 0 |
-| [Galatians](galatians.md) | done | 9 | 0 / 2 | 29 | 9 | 0 | 0 | 0 |
-| [Ephesians](ephesians.md) | done | 9 | 0 / 2 | 42 | 11 | 0 | 0 | 0 |
-| [Philippians](philippians.md) | done | 8 | 0 / 1 | 31 | 8 | 0 | 0 | 0 |
-| [Colossians](colossians.md) | done | 8 | 0 / 2 | 37 | 15 | 0 | 0 | 0 |
+| [John](john.md) | done | 16 | 0 / 0 | 53 | 6 | 0 | 0 | 0 |
+| [Acts](acts.md) | done | 17 | 0 / 0 | 66 | 33 | 0 | 0 | 0 |
+| [Romans](romans.md) | done | 16 | 0 / 0 | 81 | 22 | 0 | 0 | 0 |
+| [1 Corinthians](1-corinthians.md) | done | 15 | 0 / 0 | 52 | 21 | 0 | 0 | 0 |
+| [2 Corinthians](2-corinthians.md) | done | 14 | 0 / 0 | 69 | 35 | 0 | 0 | 0 |
+| [Galatians](galatians.md) | done | 9 | 0 / 0 | 29 | 9 | 0 | 0 | 0 |
+| [Ephesians](ephesians.md) | done | 9 | 0 / 0 | 42 | 11 | 0 | 0 | 0 |
+| [Philippians](philippians.md) | done | 8 | 0 / 0 | 31 | 8 | 0 | 0 | 0 |
+| [Colossians](colossians.md) | done | 8 | 0 / 0 | 37 | 15 | 0 | 0 | 0 |
 | [1 Thessalonians](1-thessalonians.md) | done | 8 | 0 / 0 | 33 | 7 | 0 | 0 | 0 |
 | [2 Thessalonians](2-thessalonians.md) | done | 6 | 0 / 0 | 34 | 4 | 0 | 0 | 0 |
-| [1 Timothy](1-timothy.md) | done | 8 | 0 / 3 | 45 | 16 | 0 | 0 | 0 |
-| [2 Timothy](2-timothy.md) | done | 6 | 0 / 3 | 24 | 8 | 0 | 0 | 0 |
-| [Titus](titus.md) | done | 6 | 0 / 2 | 23 | 5 | 0 | 0 | 0 |
+| [1 Timothy](1-timothy.md) | done | 8 | 0 / 0 | 45 | 16 | 0 | 0 | 0 |
+| [2 Timothy](2-timothy.md) | done | 6 | 0 / 0 | 24 | 8 | 0 | 0 | 0 |
+| [Titus](titus.md) | done | 6 | 0 / 0 | 23 | 5 | 0 | 0 | 0 |
 | [Philemon](philemon.md) | done | 4 | 0 / 0 | 17 | 6 | 0 | 0 | 0 |
-| [Hebrews](hebrews.md) | done | 12 | 0 / 1 | 39 | 15 | 0 | 0 | 0 |
+| [Hebrews](hebrews.md) | done | 12 | 0 / 0 | 39 | 15 | 0 | 0 | 0 |
 | [James](james.md) | done | 8 | 0 / 0 | 22 | 8 | 0 | 0 | 0 |
 | [1 Peter](1-peter.md) | done | 8 | 0 / 0 | 24 | 8 | 0 | 0 | 0 |
-| [2 Peter](2-peter.md) | done | 5 | 0 / 1 | 22 | 8 | 0 | 0 | 0 |
-| [1 John](1-john.md) | done | 8 | 0 / 2 | 19 | 6 | 0 | 0 | 0 |
-| [2 John](2-john.md) | done | 3 | 0 / 1 | 10 | 4 | 0 | 0 | 0 |
+| [2 Peter](2-peter.md) | done | 5 | 0 / 0 | 22 | 8 | 0 | 0 | 0 |
+| [1 John](1-john.md) | done | 8 | 0 / 0 | 19 | 6 | 0 | 0 | 0 |
+| [2 John](2-john.md) | done | 3 | 0 / 0 | 10 | 4 | 0 | 0 | 0 |
 | [3 John](3-john.md) | done | 3 | 0 / 0 | 10 | 3 | 0 | 0 | 0 |
 | [Jude](jude.md) | done | 4 | 0 / 0 | 14 | 6 | 0 | 0 | 0 |
-| [Revelation](revelation.md) | done | 14 | 0 / 10 | 72 | 28 | 0 | 0 | 0 |
+| [Revelation](revelation.md) | done | 14 | 0 / 0 | 72 | 28 | 0 | 0 | 0 |
