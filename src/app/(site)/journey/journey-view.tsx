@@ -16,8 +16,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { BookAward } from "@/components/myrtle/book-stamp";
-import { OpeningBook } from "@/components/progress/book-open";
+import { JourneyBook } from "@/components/progress/journey-book";
 import { TIER_LABEL } from "@/lib/progress/chapters";
 import type { DeckArt } from "@/components/myrtle/deck";
 import { Button, ButtonLink } from "@/components/myrtle/button";
@@ -32,7 +31,6 @@ import { PassportShelf } from "@/components/path/passport-shelf";
 import type { PathInfo } from "@/lib/progress/path";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import type { QuestionView, QuizView } from "@/components/progress/quiz";
-import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { canonGenre, GENRE_LABEL } from "@/lib/content/read";
 import type { Award } from "@/lib/content/schema";
@@ -72,7 +70,6 @@ import { SavedEchoes } from "@/components/progress/saved-echoes";
 import {
   questionKey,
   reachedKeys,
-  readerMode,
   type BibleBookProgress,
 } from "@/lib/progress/rules";
 import {
@@ -85,8 +82,6 @@ import {
 import { useReaderName } from "@/lib/prefs";
 import { CARD, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
-import { bookWon } from "@/components/progress/won";
-import { bookPages } from "@/components/progress/book-pages";
 import { useSkeletonDone } from "@/components/myrtle/skeleton";
 import { JourneySkeleton } from "@/components/myrtle/skeletons";
 
@@ -852,54 +847,14 @@ function ShelfBook({
   const { award, book, info } = s;
   const gotMark = !!award && earned.has(award.id);
   const test = j.facts.bookTests?.get(book.id);
-  // What a book holds out to earn: the seal for a Scholar, else the stamp
-  const scholar = readerMode(j.progress) === "scholar";
-  const read = j.facts.chapters.get(book.id);
-  const next =
-    Array.from({ length: info.chapters }, (_, i) => i + 1).find(
-      (c) => !read?.has(c),
-    ) ?? 1;
-  const pages = bookPages(j.progress, data, book.id, read)!;
-  const { chapters, parts } = pages;
-  const begun = book.chaptersRead > 0;
-  const stamp = (size: number) => (
-    <BookAward
-      book={info.name}
-      earned={gotMark}
-      tier={test?.tier}
-      tested={scholar && !!test}
-      size={size}
-    />
-  );
-  const cover = pages.cover;
   return (
     <li className="relative flex w-[104px] flex-col items-center text-center">
-      <OpeningBook
-        s={cover}
-        read={book.chaptersRead}
-        of={book.chaptersTotal || 1}
-        title={award?.title}
-        chapters={chapters}
-        parts={parts}
-        award={stamp(90)}
-        won={bookWon(j.progress, j.earned, book.id, test)}
-        reflected={book.reflected}
-        tilt={lean(info.osis)}
-        next={next}
+      <JourneyBook
+        j={j}
+        data={data}
+        book={book.id}
         width={98}
-        under={
-          <Link
-            href={bibleHref(info.osis, next)}
-            prefetch="auto"
-            className="rounded-full bg-[#f6eedd] px-4 py-1.5 font-ui text-sm text-[#2f2a20] shadow"
-          >
-            {book.chaptersRead >= book.chaptersTotal
-              ? `Read ${info.name} again`
-              : begun
-                ? `Read on at chapter ${next}`
-                : `Start ${info.name}`}
-          </Link>
-        }
+        tilt={lean(info.osis)}
       />
       <p className="mt-3 font-reading text-sm leading-tight">{info.name}</p>
       <p className="mt-0.5 font-ui text-xs text-ink-muted tabular-nums">

@@ -20,6 +20,7 @@ import { PanelToggle, ReaderShell } from "@/components/bible/reader-shell";
 import { ChapterMentions, ChapterText } from "@/components/myrtle/chapter-text";
 import { EscapeTo } from "@/components/shell/escape-to";
 import { FocusBar } from "@/components/shell/focus-bar";
+import { BookButton } from "@/components/progress/book-button";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { speechLegend } from "@/components/myrtle/speech-text";
 import {
@@ -314,6 +315,7 @@ export default async function Page({
           measure
           leaveHref={back}
           leaveLabel={`Close ${title}: back to the books of the Bible`}
+          corner={<BookButton book={id} />}
         >
           {/* shown once the page title has scrolled away (globals.css) */}
           <p className="chapter-bar-title truncate type-ui-label text-ink">

@@ -77,7 +77,12 @@ export type Recipe = {
   misses?: Record<string, Amount>;
   /** Cards taken as an Explorer without their questions, by book. */
   takes?: Record<string, Amount>;
-  /** Books reflected on (an answer long enough to count). */
+  /** Chapter quizzes taken, from chapter 1, by book: every question
+   * answered, the first missed on every second chapter, so passed and
+   * missed both show. */
+  chapterQuizzes?: Record<string, Amount>;
+  /** Books reflected on (an answer long enough to count); "genesis-12" is
+   * the arc starting at Genesis 12 (arcReflectionKey). */
   reflect?: string[];
   /** The book test passed at this tier: every chapter read and its questions right (the Scholar seal). */
   bookTest?: Record<string, Tier>;
@@ -206,6 +211,10 @@ export function buildRecipe(
   for (const [id, n] of Object.entries(recipe.takes ?? {}))
     for (const c of firstN(book(id).cards ?? [], n))
       events.push((t) => s.takes.push({ idea: c.idea, ...t }));
+  for (const [id, n] of Object.entries(recipe.chapterQuizzes ?? {}))
+    for (const [i, c] of firstN(book(id).chapters ?? [], n).entries())
+      for (const [k, q] of c.questions.entries())
+        answer({ quiz: c.quiz, q, book: id, correct: i % 2 === 0 || k > 0 });
   for (const id of recipe.reflect ?? [])
     events.push((t) =>
       s.reflections.push({

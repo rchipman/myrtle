@@ -18,6 +18,7 @@ import { PassportCelebration } from "@/components/progress/passport-celebration"
 import { DeckCelebration } from "@/components/progress/deck-celebration";
 import { CardCelebration } from "@/components/progress/card-celebration";
 import { DeckButton } from "@/components/progress/deck-button";
+import { BookButton } from "@/components/progress/book-button";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import { AwardBadge, TIER_NAMES } from "@/components/progress/award-badge";
 import { USAGE_AWARDS } from "@/components/progress/usage-awards";
@@ -386,6 +387,12 @@ function CardPlay({
       <span className="flex items-center gap-1 type-ui-caption text-ink-muted">
         The deck in the top controls
         <DeckButton book={face.book} />
+      </span>
+      {/* the Bible reader's: the book itself, its donut counting each
+        chapter's read, quiz and reflected marks; a tap opens OpeningBook */}
+      <span className="flex items-center gap-1 type-ui-caption text-ink-muted">
+        The book in the Bible reader
+        <BookButton book={face.book} />
       </span>
       {on && (
         <CardCelebration

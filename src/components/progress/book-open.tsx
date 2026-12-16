@@ -1,7 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { Check } from "lucide-react";
+import { Check, Feather } from "lucide-react";
 import { LiftBook } from "@/components/passport/passport-modal";
 import {
   LeafNav,
@@ -21,6 +21,8 @@ export type ChapterLine = {
   quiz?: Array<boolean | null>;
   /** Every question right at once (the card rule), so the quiz is passed. */
   passed?: boolean;
+  /** Its arc's reflection, or the book's, is written (chaptersReflected). */
+  reflected?: boolean;
 };
 
 /** A part of the book (its arcs), set as a heading over its chapters. */
@@ -155,7 +157,7 @@ function ChapterPage({
                 ) : (
                   <span />
                 )}
-                <span className="flex w-10 items-center justify-end gap-1 font-ui text-[0.6rem]">
+                <span className="flex w-[4.5rem] items-center justify-end gap-1 font-ui text-[0.6rem]">
                   {l.line.passed && (
                     <span
                       className="rounded-sm px-1 uppercase tracking-wider"
@@ -167,10 +169,18 @@ function ChapterPage({
                       Quiz
                     </span>
                   )}
+                  {l.line.reflected && (
+                    <Feather
+                      aria-label="reflected on"
+                      className="size-3.5 shrink-0"
+                      strokeWidth={2}
+                      style={{ color: SOFT }}
+                    />
+                  )}
                   {l.line.read ? (
                     <Check
                       aria-label="read"
-                      className="size-3.5"
+                      className="size-3.5 shrink-0"
                       strokeWidth={2.5}
                       style={{ color: INK }}
                     />
@@ -199,6 +209,7 @@ function InsideCover({
   read,
   of,
   quizzes,
+  reflected,
   award,
 }: {
   name: string;
@@ -206,6 +217,8 @@ function InsideCover({
   read: number;
   of: number;
   quizzes?: { passed: number; of: number };
+  /** Chapters reflected on (their arc's or the book's reflection written). */
+  reflected?: number;
   award?: ReactNode;
 }) {
   return (
@@ -237,6 +250,11 @@ function InsideCover({
             {quizzes.passed} of {quizzes.of} chapter quizzes passed
           </p>
         )}
+        {reflected !== undefined && (
+          <p className="mt-1 font-ui text-xs tabular-nums">
+            {reflected} of {of} chapters reflected on
+          </p>
+        )}
         {quizzes && quizzes.of > 0 && (
           <p
             className="mt-auto flex flex-wrap items-center justify-center gap-x-3 gap-y-1 font-ui text-[0.6rem]"
@@ -262,6 +280,10 @@ function InsideCover({
                 style={{ boxShadow: `inset 0 0 0 1px ${SOFT}88` }}
               />
               not yet
+            </span>
+            <span className="flex items-center gap-1">
+              <Feather aria-hidden className="size-2.5" strokeWidth={2} />
+              reflected
             </span>
           </p>
         )}
@@ -344,6 +366,7 @@ export function OpenBook({
         passed: quizzes.filter((c) => c.passed).length,
         of: quizzes.length,
       }}
+      reflected={chapters.filter((c) => c.reflected).length}
       award={award}
     />,
     ...paginate(chapters, parts).map((lines, i) => (

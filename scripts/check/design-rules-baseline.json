@@ -29,9 +29,9 @@
       "count": 1,
       "why": "from before the rule; move it to a type-* step"
     },
-    "src/app/(site)/journey/journey-view.tsx | raw-colour": {
+    "src/components/progress/journey-book.tsx | raw-colour": {
       "count": 1,
-      "why": "from before the rule; move it to a colour token"
+      "why": "from before the rule (moved from journey-view's shelf book); move it to a colour token"
     },
     "src/app/(site)/journey/journey-view.tsx | raw-font-size": {
       "count": 1,

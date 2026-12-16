@@ -49,6 +49,19 @@
     }
   },
   {
+    "name": "genesis-book-marks",
+    "group": "Book awards",
+    "shows": "A Scholar 25 chapters into Genesis: 8 chapter quizzes taken (some missed), the Genesis 1–11 arc reflected on; the reader's book button shows all three marks",
+    "path": "/bible/gen/12",
+    "recipe": {
+      "mode": "scholar",
+      "days": 3,
+      "chapters": { "genesis": 25 },
+      "chapterQuizzes": { "genesis": 8 },
+      "reflect": ["genesis-1"]
+    }
+  },
+  {
     "name": "genesis-celebration",
     "group": "Book awards",
     "shows": "Genesis just finished, its celebration still to play",
