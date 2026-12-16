@@ -500,14 +500,30 @@
           "where": "deeper[2]",
           "text": "Job asks those who curse days to rouse Leviathan",
           "issue": "In 3:8 Job asks that those who curse the day (who are 'prepared to rouse Leviathan') curse that night; he does not ask them to rouse Leviathan.",
-          "suggestedFix": "Job calls on 'those who curse the day, those prepared to rouse Leviathan' to curse his birth night (3:8)."
+          "suggestedFix": "Job calls on 'those who curse the day, those prepared to rouse Leviathan' to curse his birth night (3:8).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Job calls on those who curse the day, those prepared to rouse Leviathan, to curse that night; Job 3:6-8 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:35.399Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "card",
           "text": "asks God why light is given to the miserable",
           "issue": "In Job 3 Job speaks about God in the third person (3:20, 3:23); he does not address God until later speeches (e.g. 7:17-21, 10:2).",
-          "suggestedFix": "...and asks why light is given to the miserable."
+          "suggestedFix": "...and asks why light is given to the miserable.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card: 'asks God why' became 'asks why' (Job speaks of God in the third person); Job 3:20-23 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:35.870Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -807,7 +823,15 @@
           "where": "body[2]",
           "text": "Bildad says only six verses",
           "issue": "Job 25 has six verses, but 25:1 is the narrator's heading; Bildad speaks five (25:2-6). claims[2] has the same slip.",
-          "suggestedFix": "Bildad's last speech is only five verses (Job 25:2-6). Also claims[2]: 'Bildad's third speech fills only six verses, chapter 25.'"
+          "suggestedFix": "Bildad's last speech is only five verses (Job 25:2-6). Also claims[2]: 'Bildad's third speech fills only six verses, chapter 25.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "six verses became five in body and claim, claim ref now Job 25:2-6; Job 25:1-6 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:36.338Z"
+            }
+          }
         }
       ],
       "outside": [

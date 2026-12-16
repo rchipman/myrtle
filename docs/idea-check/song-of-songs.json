@@ -35,7 +35,15 @@
           "where": "body[1]",
           "text": "we hear from watchmen and the woman's brothers",
           "issue": "The watchmen never speak in the Song; in 3:3 and 5:7 the woman reports what they did, and the question in 3:3 is hers. Only the brothers (8:8-9, by the usual reading) get lines.",
-          "suggestedFix": "'...answer like a chorus, the woman's brothers have a few lines, and watchmen appear in her story.'"
+          "suggestedFix": "'...answer like a chorus, the woman's brothers have a few lines, and watchmen appear in her story.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "watchmen no longer speak: 'the woman's brothers have a few lines, and watchmen appear in her story'; Song 3:3, 5:7, 8:8-9 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:56.136Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -177,14 +185,30 @@
           "where": "body[0]",
           "text": "Both are dark, and both are fine to look at.",
           "issue": "1:5 does not say Solomon's curtains are dark; many read the line as a pairing: dark like Kedar's tents, lovely like Solomon's curtains.",
-          "suggestedFix": "'The tents of Kedar were dark; the curtains of Solomon were fine. She is both.'"
+          "suggestedFix": "'The tents of Kedar were dark; the curtains of Solomon were fine. She is both.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "pairing now: Kedar's tents dark, Solomon's curtains fine, she is both; Song 1:5 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:57.157Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[2]",
           "text": "the man she loves calls her 'fairest of women.'",
           "issue": "1:8 has no named speaker. The same Hebrew phrase is used by the daughters of Jerusalem in 5:9 and 6:1, and several translations give 1:8 to the friends, not the man.",
-          "suggestedFix": "'...she is called \"fairest of women\" (by him, or by her friends; the text does not say). Then she asks where he grazes his flock at noon, and the answer is to follow the tracks of the flock.'"
+          "suggestedFix": "'...she is called \"fairest of women\" (by him, or by her friends; the text does not say). Then she asks where he grazes his flock at noon, and the answer is to follow the tracks of the flock.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'fairest of women' now comes in the answer to her question, speaker left open (him or her friends), 'tracks of the flock' per BSB; Song 1:7-8, 5:9 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:57.660Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -268,7 +292,15 @@
           "where": "body[2]",
           "text": "The point is plain",
           "issue": "The sense of the refrain is debated: the Hebrew 'until it pleases' is read by some as 'do not wake love too soon' and by others as 'do not disturb our love until it is done'. The idea states one reading as plain.",
-          "suggestedFix": "'Many readers take the point this way: love is powerful, and it has its right time...'"
+          "suggestedFix": "'Many readers take the point this way: love is powerful, and it has its right time...'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'The point is plain' became 'Many readers take the point this way'; Song 2:7 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:58.152Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -533,7 +565,15 @@
           "where": "body[2]",
           "text": "the wedding night told in gentle pictures",
           "issue": "4:16-5:1 do not mention a wedding night, and whether the Song follows a story (procession, then wedding night) is itself debated (see claims[4] of the opening idea). This is a common reading stated as fact.",
-          "suggestedFix": "'Many readers see here the wedding night, told in gentle pictures, not in detail.'"
+          "suggestedFix": "'Many readers see here the wedding night, told in gentle pictures, not in detail.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "wedding night now framed as 'Many readers see here'; Song 4:16-5:1 context",
+              "by": "opus",
+              "at": "2026-12-16T00:09:58.662Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -642,7 +682,15 @@
           "where": "body[2]",
           "text": "It is the only place she has a name, or a title, in the whole book.",
           "issue": "'Shulammite' is the only name-like word, but she is given titles elsewhere: 'O daughter of the prince' (7:1), 'my bride' (4:8-5:1).",
-          "suggestedFix": "'It is the only place she is given anything like a name in the whole book.'"
+          "suggestedFix": "'It is the only place she is given anything like a name in the whole book.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "now 'the only place she is given anything like a name' (she has titles elsewhere); Song 6:13, 7:1 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:59.190Z"
+            }
+          }
         }
       ],
       "outside": [

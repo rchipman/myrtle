@@ -114,14 +114,30 @@
           "where": "deeper[0]",
           "text": "the book ends with a mother's words in chapter 31",
           "issue": "Prov 31:1-9 is credited to Lemuel's mother (31:1), but the closing poem 31:10-31 is not explicitly hers, so the book does not clearly end with her words.",
-          "suggestedFix": "Proverbs gives the mother a teaching voice, and chapter 31 opens with a mother's teaching to her son, King Lemuel."
+          "suggestedFix": "Proverbs gives the mother a teaching voice, and chapter 31 opens with a mother's teaching to her son, King Lemuel.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'the book ends with a mother's words' became 'chapter 31 opens with a mother's teaching to her son, King Lemuel'; Prov 31:1 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:25.441Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "claims[4]",
           "text": "a passage Wikipedia links with Job's teaching on suffering",
           "issue": "The parallel (Job 5:17, 'do not despise the discipline of the Almighty') is spoken by Eliphaz, not Job; the claim also repeats claims[3] and names Wikipedia in the claim text.",
-          "suggestedFix": "Proverbs 3:11-12 has a close parallel in Job 5:17, where Eliphaz tells Job not to despise the discipline of the Almighty. (add ref Job 5:17)"
+          "suggestedFix": "Proverbs 3:11-12 has a close parallel in Job 5:17, where Eliphaz tells Job not to despise the discipline of the Almighty. (add ref Job 5:17)",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claim now names the Job 5:17 parallel as Eliphaz's words, no Wikipedia in the text, refs Prov 3:11-12 and Job 5:17 added; those verses and Heb 12:5-6 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:26.079Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -824,7 +840,15 @@
           "where": "claims[0]",
           "text": "has written thirty sayings about counsel and knowledge",
           "issue": "Labelled 'scripture', but 'thirty' in 22:20 is a scholarly emendation of an uncertain Hebrew word (KJV 'excellent things'), as body[1] and deeper[0] explain.",
-          "suggestedFix": "In the BSB and most modern translations, the teacher says he has written 'thirty sayings' (the Hebrew word is uncertain)."
+          "suggestedFix": "In the BSB and most modern translations, the teacher says he has written 'thirty sayings' (the Hebrew word is uncertain).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claim now says BSB and most modern translations read 'thirty sayings' and the Hebrew word is uncertain; Prov 22:20 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:26.547Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1134,7 +1158,15 @@
           "where": "deeper[0]",
           "text": "Romans 10:6-7 ... echo Agur's questions",
           "issue": "Rom 10:6-7 quotes Deut 30:12-13 directly; the link to Prov 30:4 is a reader's connection, not something Paul draws.",
-          "suggestedFix": "Paul's words in Romans 10:6-7 quote Deuteronomy 30:12-13, which asks a question much like Agur's 'Who has ascended to heaven?'"
+          "suggestedFix": "Paul's words in Romans 10:6-7 quote Deuteronomy 30:12-13, which asks a question much like Agur's 'Who has ascended to heaven?'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Romans 10:6-7 now quotes Deut 30:12-13, which asks a question like Agur's; Rom 10:6-7, Deut 30:12-13, Prov 30:4 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:27.010Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1237,7 +1269,15 @@
           "where": "body[0]",
           "text": "The book that began with a father's voice ends with a mother's.",
           "issue": "Prov 31:1 credits verses 1-9 to Lemuel's mother; the closing acrostic (31:10-31) is not explicitly hers.",
-          "suggestedFix": "Near its close, the book that began with a father's voice gives a mother's."
+          "suggestedFix": "Near its close, the book that began with a father's voice gives a mother's.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'ends with a mother's' became 'Near its close ... gives a mother's'; Prov 31:1 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:27.477Z"
+            }
+          }
         }
       ],
       "outside": [

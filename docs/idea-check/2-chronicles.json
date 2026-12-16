@@ -35,7 +35,15 @@
           "where": "body[0]",
           "text": "on Solomon's first night as king",
           "issue": "2Chr 1:7 says only 'That night', the night after the sacrifices at Gibeon (1:3-6); the text does not say it was his first night as king (1:1 says he had already established himself).",
-          "suggestedFix": "At Gibeon, the night after Solomon offered a thousand burnt offerings, God said to him..."
+          "suggestedFix": "At Gibeon, the night after Solomon offered a thousand burnt offerings, God said to him...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'on Solomon's first night as king' became 'the night after Solomon offered a thousand burnt offerings'; 2 Chr 1:1-7 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:17.018Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -126,7 +134,15 @@
           "where": "deeper[0]",
           "text": "\"Remember Your loving devotion to Your servant David.\"",
           "issue": "Presented as words from Psalm 132, but Ps 132:8-10 has no such line; 2Chr 6:42b echoes Ps 132:1, 10 and Isa 55:3 ('My loving devotion promised to David') rather than quoting Ps 132.",
-          "suggestedFix": "In Chronicles it ends with words from Psalm 132, 'arise, O LORD God, and enter Your resting place' (Ps 132:8), and a plea to remember God's loving devotion to David (compare Ps 132:1, 10; Isa 55:3)."
+          "suggestedFix": "In Chronicles it ends with words from Psalm 132, 'arise, O LORD God, and enter Your resting place' (Ps 132:8), and a plea to remember God's loving devotion to David (compare Ps 132:1, 10; Isa 55:3).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "the David line is now 'a last plea', not presented as Psalm 132; 2 Chr 6:41-42, Ps 132:1, 8-10 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:17.493Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -185,7 +201,15 @@
           "where": "body[0]",
           "text": "After the feast, the LORD appeared",
           "issue": "2Chr 7:11-12 places the appearance after Solomon finished both the temple and the royal palace, not simply after the dedication feast (compare 1Kgs 9:1-2; 7:1 gives the palace 13 years).",
-          "suggestedFix": "When Solomon had finished the temple and his palace, the LORD appeared to him by night."
+          "suggestedFix": "When Solomon had finished the temple and his palace, the LORD appeared to him by night.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'After the feast' became 'When Solomon had finished the temple and his palace'; 2 Chr 7:11-12 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:17.963Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -321,7 +345,15 @@
           "where": "deeper[2]",
           "text": "leaves 500,000 dead in a day",
           "issue": "2Chr 13:17 gives 500,000 slain but does not say 'in a day' (contrast 28:6, which does).",
-          "suggestedFix": "Abijah's battle alone leaves 500,000 dead."
+          "suggestedFix": "Abijah's battle alone leaves 500,000 dead.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "dropped 'in a day'; 2 Chr 13:17 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:18.449Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -665,7 +697,15 @@
           "where": "deeper[1]",
           "text": "and they call the captives \"your kinsmen.\"",
           "issue": "Only the prophet Oded says 'your kinsmen' (28:11); the Ephraimite leaders' words (28:13) do not.",
-          "suggestedFix": "Here, though, a northern prophet and northern leaders obey God when Judah's king will not, and Oded calls the captives 'your kinsmen.'"
+          "suggestedFix": "Here, though, a northern prophet and northern leaders obey God when Judah's king will not, and Oded calls the captives 'your kinsmen.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'they call' became 'Oded calls'; 2 Chr 28:9-13 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:18.915Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -741,7 +781,15 @@
           "where": "body[1]",
           "text": "all through the north, from Beersheba to Dan",
           "issue": "Beersheba is in the far south; 30:5-6 sends the proclamation 'throughout Israel, from Beersheba to Dan' and through 'Israel and Judah', not only the north.",
-          "suggestedFix": "He sent letters through all Israel and Judah, from Beersheba to Dan, and to Ephraim and Manasseh in the north..."
+          "suggestedFix": "He sent letters through all Israel and Judah, from Beersheba to Dan, and to Ephraim and Manasseh in the north...",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "body now says letters to Ephraim and Manasseh and word 'all through Israel, from Beersheba to Dan'; 2 Chr 30:1-6 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:19.380Z"
+            }
+          }
         },
         {
           "kind": "fix",
@@ -1024,7 +1072,15 @@
           "where": "body[2]",
           "text": "The land lay empty",
           "issue": "2Chr 36:21 says the land lay 'desolate'; other texts say the poorest were left to tend vineyards and fields (2Kgs 25:12; Jer 40-41), so 'empty' overstates.",
-          "suggestedFix": "The land lay desolate and 'enjoyed its Sabbath rest' until seventy years were completed, as Jeremiah had said."
+          "suggestedFix": "The land lay desolate and 'enjoyed its Sabbath rest' until seventy years were completed, as Jeremiah had said.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'empty' became 'desolate'; 2 Chr 36:20-21 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:19.842Z"
+            }
+          }
         }
       ],
       "outside": [

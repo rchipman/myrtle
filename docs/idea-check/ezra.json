@@ -35,14 +35,30 @@
           "where": "deeper[0]",
           "text": "the one who will say of Jerusalem, Let it be rebuilt",
           "issue": "In Isa 44:28 (BSB) it is the LORD who 'says of Jerusalem, She will be rebuilt'; Cyrus is the shepherd who fulfils God's desire. Some translations allow Cyrus as speaker, but as written it does not match the BSB the app quotes.",
-          "suggestedFix": "Isaiah 44:28 and 45:1 call Cyrus the LORD's shepherd and his anointed, and in the same breath God says of Jerusalem, Let it be rebuilt."
+          "suggestedFix": "Isaiah 44:28 and 45:1 call Cyrus the LORD's shepherd and his anointed, and in the same breath God says of Jerusalem, Let it be rebuilt.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "God, not Cyrus, says of Jerusalem 'She will be rebuilt'; Isa 44:28, 45:1 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:59.061Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[0]",
           "text": "repeat the start of this decree word for word",
           "issue": "2Chr 36:22-23 is nearly identical to Ezra 1:1-3a but not exact ('may the LORD his God be with him' vs 'may his God be with him') and breaks off at 'and may he go up'.",
-          "suggestedFix": "The last two verses of 2 Chronicles repeat the start of this decree almost word for word, breaking off mid-sentence, so Chronicles ends where Ezra begins."
+          "suggestedFix": "The last two verses of 2 Chronicles repeat the start of this decree almost word for word, breaking off mid-sentence, so Chronicles ends where Ezra begins.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'word for word' became 'almost word for word, breaking off mid-sentence'; 2 Chr 36:22-23 and Ezra 1:1-3 read",
+              "by": "opus",
+              "at": "2026-12-16T00:06:59.737Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -157,14 +173,30 @@
           "where": "card",
           "text": "over forty thousand people carry them home",
           "issue": "Ezra 1:11 says Sheshbazzar brought the vessels; the list of 42,360 in Ezra 2 (led by Zerubbabel and others, 2:2) is not said to be the same party, and many read it as covering several waves.",
-          "suggestedFix": "Cyrus hands back the 5,400 gold and silver vessels Nebuchadnezzar took, and Sheshbazzar carries them home as the exiles return to Jerusalem."
+          "suggestedFix": "Cyrus hands back the 5,400 gold and silver vessels Nebuchadnezzar took, and Sheshbazzar carries them home as the exiles return to Jerusalem.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card now has Sheshbazzar carry the vessels as the exiles go up; Ezra 1:8-11, 2:1-2 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:00.231Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "claims[3]",
           "text": "besides 7,337 servants and 200 singers",
           "issue": "The claim cites Neh 7:66-67, but Neh 7:67 gives 245 singers, not 200; only Ezra 2:65 says 200.",
-          "suggestedFix": "Cite Ezra 2:64-65 alone, or add: Nehemiah 7:66-67 gives the same total with 245 singers."
+          "suggestedFix": "Cite Ezra 2:64-65 alone, or add: Nehemiah 7:66-67 gives the same total with 245 singers.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claim adds that Nehemiah gives the same total with 245 singers; Ezra 2:64-65, Neh 7:66-67 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:00.847Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -367,14 +399,30 @@
           "where": "body[0]",
           "text": "they came to help",
           "issue": "Ezra 4:1 calls them 'the enemies of Judah and Benjamin'; they offered to build (4:2), and the book frames the offer as hostile.",
-          "suggestedFix": "When the enemies of Judah and Benjamin, as the book calls them, heard about the building, they offered to help."
+          "suggestedFix": "When the enemies of Judah and Benjamin, as the book calls them, heard about the building, they offered to help.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'their neighbors ... came to help' became 'the enemies of Judah and Benjamin, as the book calls them ... offered to help'; Ezra 4:1-5 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:01.350Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[0]",
           "text": "Cyrus had told them alone to build",
           "issue": "'We alone must build it ... as Cyrus has commanded us' is the leaders' own argument (4:3); the decree in 1:3 is addressed to God's people without excluding others.",
-          "suggestedFix": "We alone must build it, they said, as Cyrus commanded us."
+          "suggestedFix": "We alone must build it, they said, as Cyrus commanded us.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Cyrus line is now the leaders' own words: 'We alone must build it, as Cyrus commanded us'; Ezra 4:3, 1:3 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:01.835Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -546,7 +594,15 @@
           "where": "deeper[0]",
           "text": "the book says the people's joy was the same",
           "issue": "Ezra 6:16, 22 stress joy but make no comparison with Solomon's dedication (1Kgs 8:66).",
-          "suggestedFix": "The smaller numbers fit a small, poor community, yet the book stresses that they celebrated with joy, as Israel had in Solomon's day (1 Kings 8:66)."
+          "suggestedFix": "The smaller numbers fit a small, poor community, yet the book stresses that they celebrated with joy, as Israel had in Solomon's day (1 Kings 8:66).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "dropped the comparison: 'the book stresses that the people celebrated with joy'; Ezra 6:16-22, 1 Kgs 8:63-66 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:02.318Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -613,7 +669,15 @@
           "where": "deeper[1]",
           "text": "the start of reading and teaching Scripture in public",
           "issue": "Scripture records earlier public readings of the Law (Deut 31:11; Josh 8:34-35; 2Kgs 23:2), so 'the start' overstates even as a reported view.",
-          "suggestedFix": "Many see that scene, with the Levites explaining the text, as a model for reading and teaching Scripture in public in the synagogue and the church."
+          "suggestedFix": "Many see that scene, with the Levites explaining the text, as a model for reading and teaching Scripture in public in the synagogue and the church.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'the start of' became 'a model for'; earlier public readings in Deut 31, Josh 8, 2 Kgs 23 noted",
+              "by": "opus",
+              "at": "2026-12-16T00:07:02.802Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -761,7 +825,15 @@
           "where": "body[2]",
           "text": "weighed out the gifts to twelve leading priests",
           "issue": "Ezra 8:24 (BSB) names twelve leading priests together with Sherebiah, Hashabiah and ten of their brothers (Levites), and 8:30 says the priests and Levites took charge.",
-          "suggestedFix": "Ezra weighed out the gifts to twelve leading priests and twelve Levites:"
+          "suggestedFix": "Ezra weighed out the gifts to twelve leading priests and twelve Levites:",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "added 'and twelve Levites' (Sherebiah, Hashabiah and ten brothers); Ezra 8:18-19, 24-30 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:03.270Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -895,7 +967,15 @@
           "where": "body[2]",
           "text": "Four men opposed the plan",
           "issue": "Ezra 10:15 (BSB) has two men opposing, supported by two others; the Hebrew is ambiguous and some translations (e.g. KJV) read it as the men overseeing the matter rather than opposing it.",
-          "suggestedFix": "Two men opposed the plan, backed by two others, the book notes without saying why (some translations read the verse differently)."
+          "suggestedFix": "Two men opposed the plan, backed by two others, the book notes without saying why (some translations read the verse differently).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Four men opposed' became 'Two men opposed the plan, backed by two others'; Ezra 10:15 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:03.741Z"
+            }
+          }
         }
       ],
       "outside": [

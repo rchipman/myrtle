@@ -151,7 +151,15 @@
           "where": "body[0]",
           "text": "He grows wiser than anyone before him",
           "issue": "1:16 says 'beyond all those before me who were over Jerusalem', a narrower claim than 'anyone'.",
-          "suggestedFix": "He grows wiser than all who ruled in Jerusalem before him."
+          "suggestedFix": "He grows wiser than all who ruled in Jerusalem before him.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'than anyone before him' became 'than all who ruled in Jerusalem before him'; Eccl 1:16 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:27.947Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -497,7 +505,15 @@
           "where": "body[2]",
           "text": "Even a king, he adds, is no better off alone",
           "issue": "4:13-16 is about an old, foolish king who no longer takes a warning being replaced by a poor wise youth, and the youth's fame fading in turn; it says nothing about the king being alone.",
-          "suggestedFix": "Even a king does not last: better a poor but wise youth than an old, foolish king who will no longer take advice, though the youth too will be forgotten."
+          "suggestedFix": "Even a king does not last: better a poor but wise youth than an old, foolish king who will no longer take advice, though the youth too will be forgotten.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "king line now follows 4:13-16: a poor wise youth replaces an old foolish king, and the youth too is later not celebrated; Eccl 4:13-16 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:28.412Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -627,7 +643,15 @@
           "where": "deeper[1]",
           "text": "Paul quotes the thought of 7:20 in Romans 3",
           "issue": "Rom 3:10-12 is usually traced mainly to Ps 14:1-3 (53:1-3); 7:20 is at most an echo in Rom 3:10, so 'quotes' overstates it.",
-          "suggestedFix": "Paul's words in Romans 3:10, 'There is no one righteous, not even one', echo the same thought (compare Ps 14:1-3)."
+          "suggestedFix": "Paul's words in Romans 3:10, 'There is no one righteous, not even one', echo the same thought (compare Ps 14:1-3).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Paul quotes' became Romans 3:10 'echo the same thought', compare Ps 14:1-3; Eccl 7:20, Rom 3:10-12, Ps 14:1-3 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:28.876Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -990,14 +1014,30 @@
           "where": "body[1]",
           "text": "Do not curse the king even in your bedroom",
           "issue": "10:20 says do not curse the king even in your thoughts, and do not curse the rich even in your bedroom.",
-          "suggestedFix": "Do not curse the king even in your thoughts, or the rich even in your bedroom, for a bird of the air may carry your words."
+          "suggestedFix": "Do not curse the king even in your thoughts, or the rich even in your bedroom, for a bird of the air may carry your words.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "king in your thoughts, the rich in your bedroom; Eccl 10:20 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:29.341Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[1]",
           "text": "as in Deuteronomy 8:3",
           "issue": "Deut 8:3 uses bread for food or sustenance, not goods or trade, so it does not illustrate the trade reading.",
-          "suggestedFix": "Drop the Deut 8:3 reference, or use Prov 31:14 (merchant ships bringing food from afar) for the trade sense."
+          "suggestedFix": "Drop the Deut 8:3 reference, or use Prov 31:14 (merchant ships bringing food from afar) for the trade sense.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "dropped the Deut 8:3 reference (and its passages tag); BSB Prov 31:14 has 'food', so no swap; Deut 8:3, Eccl 11:1-2 read",
+              "by": "opus",
+              "at": "2026-12-16T00:09:29.804Z"
+            }
+          }
         }
       ],
       "outside": [

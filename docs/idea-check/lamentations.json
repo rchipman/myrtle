@@ -119,7 +119,15 @@
           "where": "body[0]",
           "text": "trampled her young warriors like grapes in a winepress",
           "issue": "In 1:15 the army crushes the young warriors; what the Lord treads like grapes in the winepress is 'the Virgin Daughter of Judah' as a whole.",
-          "suggestedFix": "summoned an army to crush her young warriors, and trampled the Virgin Daughter of Judah like grapes in a winepress"
+          "suggestedFix": "summoned an army to crush her young warriors, and trampled the Virgin Daughter of Judah like grapes in a winepress",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "army crushes the young warriors, the Lord treads the Virgin Daughter of Judah in the winepress; Lam 1:13-15 read",
+              "by": "opus",
+              "at": "2026-12-16T00:10:49.953Z"
+            }
+          }
         },
         {
           "kind": "fix",
@@ -237,7 +245,15 @@
           "where": "body[2]",
           "text": "ask their mothers for bread and wine",
           "issue": "Lam 2:12 has 'grain and wine' (as claims[4] correctly says).",
-          "suggestedFix": "ask their mothers for grain and wine"
+          "suggestedFix": "ask their mothers for grain and wine",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'bread and wine' became 'grain and wine'; Lam 2:12 read",
+              "by": "opus",
+              "at": "2026-12-16T00:10:50.428Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -628,7 +644,15 @@
           "where": "body[2]",
           "text": "These four words are the only words of God",
           "issue": "Four words only in English; the Hebrew of 3:57 ('al tira') is two words. The 'only words of God quoted' point is right.",
-          "suggestedFix": "These words are the only words of God quoted in the whole book."
+          "suggestedFix": "These words are the only words of God quoted in the whole book.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "dropped 'four' (two words in Hebrew); Lam 3:57 read",
+              "by": "opus",
+              "at": "2026-12-16T00:10:50.896Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -794,7 +818,15 @@
           "where": "body[2]",
           "text": "the book's last line leaves the question open: unless",
           "issue": "The Hebrew 'ki im' of 5:22 is read in several ways ('unless', 'but instead', 'even if'); KJV has 'But thou hast utterly rejected us', which closes rather than opens the question.",
-          "suggestedFix": "Add: 'In the BSB and many translations the last line leaves the question open; others read it as a flat statement that God has rejected them.'"
+          "suggestedFix": "Add: 'In the BSB and many translations the last line leaves the question open; others read it as a flat statement that God has rejected them.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "last line open in the BSB; added that the KJV makes it a flat statement; Lam 5:21-22 BSB and KJV read",
+              "by": "opus",
+              "at": "2026-12-16T00:11:11.011Z"
+            }
+          }
         }
       ],
       "outside": [

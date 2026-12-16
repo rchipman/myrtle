@@ -35,7 +35,15 @@
           "where": "card",
           "text": "Torah and king run through all 150 psalms",
           "issue": "Stated as a fact of the text; it is an editorial/scholarly reading of Ps 1-2 as the Psalter's gateway (claims[2] itself says 'many scholars read'). Many psalms mention neither torah nor the king.",
-          "suggestedFix": "'Many readers see torah and king as two threads that run through the Psalms.' (and soften body[2] the same way)"
+          "suggestedFix": "'Many readers see torah and king as two threads that run through the Psalms.' (and soften body[2] the same way)",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "card and body[2] now say many readers trace torah and king through the whole book, not 'all 150 psalms'; Ps 1-2 read",
+              "by": "opus",
+              "at": "2026-12-16T00:08:22.587Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -174,7 +182,15 @@
           "where": "body[2]",
           "text": "in the same order as Genesis 1",
           "issue": "Ps 104 echoes Gen 1 but not in its order: sun and moon (104:19) come after animals drinking and crops (104:10-15), and the sea and its creatures come last (104:25-26), while Gen 1 puts sea creatures (day 5) before land animals (day 6). The listed sequence is not Genesis's. claims[3] says the same.",
-          "suggestedFix": "'Psalm 104 walks through creation, loosely following Genesis 1: light, sky, waters, land, plants, sun and moon, animals, the sea.' Change claims[3] to 'broadly follows'."
+          "suggestedFix": "'Psalm 104 walks through creation, loosely following Genesis 1: light, sky, waters, land, plants, sun and moon, animals, the sea.' Change claims[3] to 'broadly follows'.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'roughly the order' became 'loosely following Genesis 1' with the psalm's own order (sky, sun and moon added), claim to 'loosely follows'; Ps 104:1-26 read",
+              "by": "opus",
+              "at": "2026-12-16T00:08:23.231Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -745,7 +761,15 @@
           "where": "claims[2]",
           "text": "Psalms 42-49, 84-85 and 87-88 are headed",
           "issue": "Psalm 43 has no heading (Ps 43:1 begins 'Vindicate me, O God'); the Korah headings are 42, 44-49, 84, 85, 87, 88 (11 psalms, as a-psalm-of-david says).",
-          "suggestedFix": "'Psalms 42, 44-49, 84-85 and 87-88 are headed \"of the sons of Korah\" (Psalm 43 is usually read with 42).'"
+          "suggestedFix": "'Psalms 42, 44-49, 84-85 and 87-88 are headed \"of the sons of Korah\" (Psalm 43 is usually read with 42).'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claim now lists 42, 44-49, 84-85, 87-88 and says 43 is read with 42 (no heading); Ps 42:1, 43:1, 44:1 read",
+              "by": "opus",
+              "at": "2026-12-16T00:08:23.706Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -937,7 +961,15 @@
           "where": "body[2]",
           "text": "Most psalms picture the dead going down to Sheol",
           "issue": "Most psalms do not speak of death at all; claims[2] says 'usually'. The cited verses (Ps 6:5, 88:10-12) show the psalms that do.",
-          "suggestedFix": "'When the psalms speak of death, they usually picture the dead going down to Sheol...'"
+          "suggestedFix": "'When the psalms speak of death, they usually picture the dead going down to Sheol...'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Most psalms picture' became 'When the psalms speak of death, they usually picture'; Ps 6:5, 16:10, 49:15 context",
+              "by": "opus",
+              "at": "2026-12-16T00:08:24.184Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1835,14 +1867,30 @@
           "where": "body[1]",
           "text": "In Israel kings came from Judah",
           "issue": "Saul was a Benjamite (1 Sam 9:1-2) and the northern kings came from other tribes; only David's line in Judah was from Judah.",
-          "suggestedFix": "'In Judah, kings came from David's line and priests from Levi; here one figure is both.'"
+          "suggestedFix": "'In Judah, kings came from David's line and priests from Levi; here one figure is both.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'In Israel kings came from Judah' became 'In Judah, kings came from David's line'; Ps 110:4 read",
+              "by": "opus",
+              "at": "2026-12-16T00:08:24.662Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "claims[6]",
           "text": "Hebrews presents Jesus as high priest forever",
           "issue": "Labelled consensus with a Wikipedia source, but it is the plain text of Hebrews.",
-          "suggestedFix": "Label it scripture with refs Heb 5:6, Heb 6:20, Heb 7:15-17."
+          "suggestedFix": "Label it scripture with refs Heb 5:6, Heb 6:20, Heb 7:15-17.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claim relabelled scripture with refs Heb 5:6, 6:20, 7:15-17 (source kept); those verses read",
+              "by": "opus",
+              "at": "2026-12-16T00:08:25.135Z"
+            }
+          }
         }
       ],
       "outside": [

@@ -196,7 +196,15 @@
           "where": "deeper[0]",
           "text": "Nehemiah 7:4 agrees that the city was large",
           "issue": "The paragraph says archaeologists think the city was small, then says Neh 7:4 'agrees' while quoting it as calling the city large. Neh 7:4 only matches on the low population; on size it is in tension with the archaeology.",
-          "suggestedFix": "Nehemiah 7:4 also says there were few people in it, though it calls the city 'large and spacious.'"
+          "suggestedFix": "Nehemiah 7:4 also says there were few people in it, though it calls the city 'large and spacious.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "no longer says 7:4 'agrees': it matches on few people while calling the city 'large and spacious'; Neh 7:4 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:33.407Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -527,7 +535,15 @@
           "where": "deeper[1]",
           "text": "Within a few years",
           "issue": "The covenant is in Artaxerxes' 20th year (Neh 8-10 follow the wall). Neh 13:6-7 puts the lapses during Nehemiah's absence after the 32nd year, so at least twelve years later. The text never says 'a few years'.",
-          "suggestedFix": "By the time Nehemiah came back, more than twelve years later, ..."
+          "suggestedFix": "By the time Nehemiah came back, more than twelve years later, ...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Within a few years' became 'By the time Nehemiah came back, twelve or more years later'; Neh 2:1, 13:6-7 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:33.991Z"
+            }
+          }
         }
       ],
       "outside": [],
@@ -654,7 +670,15 @@
           "where": "body[1]",
           "text": "not to marry their children to foreigners",
           "issue": "The oath in Neh 13:25 also covers the men themselves: 'or take their daughters as wives for your sons or for yourselves'.",
-          "suggestedFix": "made them swear before God that neither they nor their children would marry foreigners."
+          "suggestedFix": "made them swear before God that neither they nor their children would marry foreigners.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "oath now covers the men themselves and their children; Neh 13:25 read",
+              "by": "opus",
+              "at": "2026-12-16T00:07:34.447Z"
+            }
+          }
         }
       ],
       "outside": [

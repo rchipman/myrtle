@@ -178,7 +178,15 @@
           "where": "claims[5].position[0]",
           "text": "the grandson of Samuel whom Chronicles calls \"the king's seer\" (25:5)",
           "issue": "The 'whom' can be read as referring to Samuel; 1Chr 25:5 calls Heman, not Samuel, 'the king's seer'.",
-          "suggestedFix": "Heman the Ezrahite may be the Levite singer, Samuel's grandson, whom Chronicles itself calls 'the king's seer' (25:5)."
+          "suggestedFix": "Heman the Ezrahite may be the Levite singer, Samuel's grandson, whom Chronicles itself calls 'the king's seer' (25:5).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "split the clause so 'the king's seer' names Heman, not Samuel; 1 Chr 25:5, 6:33 read",
+              "by": "opus",
+              "at": "2026-12-16T00:05:43.291Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -348,7 +356,15 @@
           "where": "body[3]",
           "text": "In the next story David says",
           "issue": "The quoted line is 1 Chr 13:3, the ark story; chapters 11-12 (Hebron, mighty men) come first.",
-          "suggestedFix": "When David moves to bring back the ark, he says, 'we did not inquire of Him in the days of Saul' (13:3)."
+          "suggestedFix": "When David moves to bring back the ark, he says, 'we did not inquire of Him in the days of Saul' (13:3).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'In the next story' became 'When David moves to bring back the ark' (chapters 11-12 come first); 1 Chr 13:3 read",
+              "by": "opus",
+              "at": "2026-12-16T00:05:43.980Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -393,7 +409,15 @@
           "where": "deeper[1]",
           "text": "tells the water from Bethlehem near the end of David's life",
           "issue": "2 Sam 23:13-17 sits in the appendix near the end of the book, but the event itself (cave of Adullam, Philistines at Bethlehem) belongs to David's early years.",
-          "suggestedFix": "Second Samuel puts the water from Bethlehem in an appendix near the end of the book (2 Samuel 23:13-17)."
+          "suggestedFix": "Second Samuel puts the water from Bethlehem in an appendix near the end of the book (2 Samuel 23:13-17).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Samuel tells it in a list near the end of the book, though it happened at the cave of Adullam; 2 Sam 23:13-14 read",
+              "by": "opus",
+              "at": "2026-12-16T00:05:44.501Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -566,7 +590,15 @@
           "where": "body[1]",
           "text": "Psalm 105:1-15, Psalm 96, and the opening",
           "issue": "1 Chr 16:23-33 follows most, not all, of Psalm 96 (it lacks 'a new song' in 96:1 and the last line of 96:13).",
-          "suggestedFix": "Psalm 105:1-15, most of Psalm 96, and the opening and closing lines of Psalm 106."
+          "suggestedFix": "Psalm 105:1-15, most of Psalm 96, and the opening and closing lines of Psalm 106.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Psalm 96' became 'most of Psalm 96'; 1 Chr 16:23-33 and Ps 96:1-2, 13 read",
+              "by": "opus",
+              "at": "2026-12-16T00:05:45.033Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -962,7 +994,15 @@
           "where": "body[3]",
           "text": "Moriah is also where Abraham was sent to offer Isaac.",
           "issue": "Gen 22:2 sends Abraham to 'the land of Moriah', 'one of the mountains'; equating it with Mount Moriah of 2 Chr 3:1 is a traditional identification, not stated in the text.",
-          "suggestedFix": "Genesis sends Abraham to 'the land of Moriah' to offer Isaac (Genesis 22:2), and Jewish and Christian tradition identify the two places."
+          "suggestedFix": "Genesis sends Abraham to 'the land of Moriah' to offer Isaac (Genesis 22:2), and Jewish and Christian tradition identify the two places.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "body already says 'in the land of Moriah, and Jewish tradition holds it is the same place'; Gen 22:2, 2 Chr 3:1 read",
+              "by": "opus",
+              "at": "2026-12-16T00:05:45.547Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1152,7 +1192,15 @@
           "where": "claims[2]",
           "text": "Zechariah, father of John the Baptist",
           "issue": "Luke 1:5 and 1:9 do not say Zechariah is John's father; that comes at Luke 1:13 and 1:57-63.",
-          "suggestedFix": "Add Luke 1:13 (or 1:57-63) to the refs."
+          "suggestedFix": "Add Luke 1:13 (or 1:57-63) to the refs.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "added Luke 1:13 (the son to be named John) to the claim's refs; Luke 1:13 read",
+              "by": "opus",
+              "at": "2026-12-16T00:05:46.069Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1228,7 +1276,15 @@
           "where": "body[3]",
           "text": "offered a thousand bulls, rams and lambs",
           "issue": "1 Chr 29:21 gives a thousand of each kind; the wording reads as a thousand in total.",
-          "suggestedFix": "offered a thousand bulls, a thousand rams and a thousand lambs"
+          "suggestedFix": "offered a thousand bulls, a thousand rams and a thousand lambs",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "a thousand of each kind; 1 Chr 29:21-22 read",
+              "by": "opus",
+              "at": "2026-12-16T00:05:46.588Z"
+            }
+          }
         }
       ],
       "outside": [
