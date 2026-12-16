@@ -35,6 +35,9 @@
  *     X-Content-Type-Options nosniff, a Referrer-Policy, frame protection
  *     (X-Frame-Options or CSP frame-ancestors) and no X-Powered-By; plus
  *     no Content Security Policy report, no page error, and 200 on each kind.
+ *     No secret in the client bundle (.next/static): a provider key
+ *     shape (Google, Anthropic, OpenAI, GitHub, AWS, Stripe live, Supabase
+ *     service role) or a private key block.
  *   - privacy, ePrivacy Directive art. 5(3) and GDPR: no cookie set without
  *     consent (the kit has no consent banner, so no cookie at all), and no
  *     request to a known tracker or ad host (EasyPrivacy's big names).
@@ -53,6 +56,7 @@ import {
   existsSync,
   mkdirSync,
   readFileSync,
+  readdirSync,
   writeFileSync,
 } from "node:fs";
 import { createRequire } from "node:module";
@@ -355,8 +359,39 @@ for (const [kind, s] of Object.entries(seo)) {
     }
   }
 }
+/**
+ * Security: no secret in what the browser downloads (.next/static). Each
+ * pattern is a provider's key shape or a private key block; a NEXT_PUBLIC_
+ * value is in the bundle on purpose, so only these shapes count.
+ */
+const SECRETS = [
+  ["Google API key", /AIza[0-9A-Za-z_-]{35}/],
+  ["Anthropic key", /sk-ant-[A-Za-z0-9_-]{20,}/],
+  ["OpenAI-style key", /\bsk-(?:proj-)?[A-Za-z0-9]{32,}/],
+  ["GitHub token", /\bgh[pousr]_[A-Za-z0-9]{36,}/],
+  ["AWS access key", /\bAKIA[0-9A-Z]{16}\b/],
+  ["Stripe secret key", /\b[sr]k_live_[0-9A-Za-z]{20,}/],
+  ["Supabase service role", /"role"\s*:\s*"service_role"|service_role_key/i],
+  ["private key", /-----BEGIN [A-Z ]*PRIVATE KEY-----/],
+];
+if (existsSync(".next/static"))
+  for (const f of readdirSync(".next/static", { recursive: true })) {
+    const p = `.next/static/${f}`;
+    if (!/\.(js|css|json|map|txt|html)$/.test(p)) continue;
+    const text = readFileSync(p, "utf8");
+    for (const [name, re] of SECRETS)
+      if (re.test(text))
+        add({
+          kind: "site",
+          theme: "light",
+          rule: "secret-in-bundle",
+          impact: "security",
+          text: `${name} in ${p}`,
+        });
+  }
 /** Lines in the sand: see the header. Never accepted by the baseline. */
 const LINE_RULES = new Set([
+  "secret-in-bundle",
   "csp",
   "page-error",
   "status",

@@ -30,9 +30,10 @@ import {
   existsSync,
   mkdirSync,
   readFileSync,
+  realpathSync,
   writeFileSync,
 } from "node:fs";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import { homedir } from "node:os";
 
 /**
@@ -72,7 +73,12 @@ const known = new Set(
 /** npm exits non-zero when it finds something; the JSON is still there. */
 const npmJson = (cmd) => {
   try {
-    return JSON.parse(execSync(cmd, { stdio: ["ignore", "pipe", "ignore"] }));
+    return JSON.parse(
+      execSync(cmd, {
+        stdio: ["ignore", "pipe", "ignore"],
+        maxBuffer: 1 << 28,
+      }),
+    );
   } catch (e) {
     return JSON.parse(e.stdout?.toString() || "{}");
   }
@@ -91,12 +97,39 @@ const licenceOk = (raw) => {
   if (/ AND /i.test(expr)) return expr.split(/ AND /i).every(licenceOk);
   return ALLOWED.has(expr);
 };
-const paths = execSync("npm ls --omit=dev --all --parseable", {
-  stdio: ["ignore", "pipe", "ignore"],
-})
-  .toString()
-  .split("\n")
-  .filter((p) => p && p !== process.cwd());
+/**
+ * The shipped tree: production and optional dependencies, all the way down,
+ * found the way Node finds them (node_modules here, then each folder up).
+ * Installed peers count too, as npm ls counts them. Not npm ls: in a worktree whose node_modules is a link to the main
+ * checkout's, npm calls every dev package extraneous and every nested one
+ * missing, so its list is wrong both ways.
+ */
+const paths = [];
+const seen = new Set();
+const find = (name, from) => {
+  for (let dir = from; ; dir = dirname(dir)) {
+    const p = join(dir, "node_modules", name);
+    if (existsSync(join(p, "package.json"))) return p;
+    if (dir === dirname(dir)) return null;
+  }
+};
+const walk = (dir) => {
+  const pkg = JSON.parse(readFileSync(join(dir, "package.json"), "utf8"));
+  for (const name of Object.keys({
+    ...pkg.dependencies,
+    ...pkg.optionalDependencies,
+    ...pkg.peerDependencies,
+  })) {
+    const p = find(name, dir);
+    if (!p) continue; // optional or a peer, and not installed
+    const real = realpathSync(p);
+    if (seen.has(real)) continue;
+    seen.add(real);
+    paths.push(real);
+    walk(real);
+  }
+};
+walk(process.cwd());
 const shipped = new Map();
 for (const p of paths) {
   const f = join(p, "package.json");
