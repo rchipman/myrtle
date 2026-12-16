@@ -75,9 +75,16 @@ try {
     const page = await browser.newPage();
     ids = [];
     for (const id of all) {
-      await page.goto(`${BASE}${url(id)}`, { waitUntil: "domcontentloaded" });
+      const res = await page.goto(`${BASE}${url(id)}`, {
+        waitUntil: "domcontentloaded",
+      });
+      if (!res?.ok())
+        throw new Error(`${url(id)} answered ${res?.status()}: is dev up?`);
       const key = await keyOn(page);
-      if (key && keys[id] !== key) ids.push(id);
+      const both = ["parchment", "ink"].every((t) =>
+        existsSync(join(OUT, `${id}-${t}.webp`)),
+      );
+      if (key && (keys[id] !== key || !both)) ids.push(id);
     }
     await page.close();
     console.log(ids.length ? `out of date: ${ids.join(", ")}` : "all current");
@@ -119,7 +126,9 @@ try {
       const png = await box.screenshot();
       const file = join(OUT, `${id}-${theme}.webp`);
       await sharp(png).resize(1920).webp({ quality: 80 }).toFile(file);
-      made[id] = { key, n: (made[id]?.n ?? 0) + 1 };
+      // both themes must be drawn from the same places to count
+      const same = !made[id] || made[id].key === key;
+      made[id] = { key, n: same ? (made[id]?.n ?? 0) + 1 : 0 };
       console.log("wrote", file);
     }
     await ctx.close();
