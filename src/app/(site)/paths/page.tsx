@@ -3,6 +3,7 @@ import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { PathChoiceCard, pathAward } from "@/components/path/path-choice-card";
 import { SectionHeading } from "@/components/myrtle/section-heading";
+import { KICKER } from "@/lib/ui";
 import { visiblePaths, type VisiblePath } from "@/lib/content/paths";
 import { journeyAwards } from "@/lib/content/site-content";
 
@@ -25,6 +26,8 @@ export default function Page() {
   const awards = journeyAwards();
   const stories = paths.filter((p) => p.kind !== "entity");
   const entities = paths.filter((p) => p.kind === "entity");
+  const count = (list: VisiblePath[]) =>
+    `${list.length} ${list.length === 1 ? "path" : "paths"}`;
   const grid = (list: VisiblePath[]) => (
     <ul className="grid grid-cols-1 gap-(--space-5) md:grid-cols-2">
       {list.map((p) => (
@@ -57,18 +60,24 @@ export default function Page() {
       ) : (
         <>
           <section aria-labelledby="stories" className="space-y-(--space-4)">
-            <SectionHeading id="stories" title="Stories and themes" />
+            <div>
+              <p className={KICKER}>{count(stories)}</p>
+              <SectionHeading id="stories" title="Stories and themes" />
+            </div>
             {grid(stories)}
           </section>
           <section
             aria-labelledby="follow-one"
             className="space-y-(--space-4) pt-(--space-4)"
           >
-            <SectionHeading
-              id="follow-one"
-              title="Follow one person, place or thing"
-            />
-            <p className="max-w-2xl font-ui text-ink-muted">
+            <div>
+              <p className={KICKER}>{count(entities)}</p>
+              <SectionHeading
+                id="follow-one"
+                title="Follow one person, place or thing"
+              />
+            </div>
+            <p className="max-w-2xl font-reading text-lg text-ink-muted">
               A prophet, a river, a gold-covered chest: each path follows one of
               them from its first page in the Bible to its last.
             </p>
