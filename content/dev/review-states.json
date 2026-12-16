@@ -212,5 +212,14 @@
     "shows": "The Ink theme, whatever the device prefers",
     "path": "/",
     "storage": { "myrtle-theme": "ink" }
+  },
+  {
+    "name": "atlas-tidied",
+    "group": "Atlas",
+    "shows": "An Atlas tidied in the Show panel: Elsewhere on, journeys and battles hidden",
+    "path": "/atlas?era=early-church",
+    "storage": {
+      "myrtle:atlas-show": "{\"places\":true,\"journeys\":false,\"powers\":true,\"world\":true,\"hidden\":[\"war\"]}"
+    }
   }
 ]

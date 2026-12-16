@@ -35,6 +35,7 @@ export function pageName(path = "/") {
   if (p === "/journey/review") return "the review";
   if (p === "/path") return "the path you're on";
   if (p === "/read") return "Read";
+  if (p === "/atlas") return "the Atlas";
   let m = p.match(/^\/bible\/([a-z0-9-]+)\/(\d+)$/);
   if (m) return `${bookName(m[1])} ${m[2]}`;
   m = p.match(/^\/(?:read|bible)\/([a-z0-9-]+)$/);
