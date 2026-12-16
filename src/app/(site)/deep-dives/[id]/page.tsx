@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonical, describe } from "@/lib/seo";
+import { article, breadcrumbs, canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import {
@@ -155,6 +155,20 @@ export default async function Page({ params }: PageProps<"/deep-dives/[id]">) {
 
   return (
     <div className="pb-16">
+      <script
+        {...article({
+          headline: `${subject.name} · Deep dive`,
+          description: describe(dive.dek),
+          path: `/deep-dives/${dive.id}`,
+          image: dive.hero?.image,
+        })}
+      />
+      <script
+        {...breadcrumbs([
+          ["Deep dives", "/deep-dives"],
+          [subject.name, `/deep-dives/${dive.id}`],
+        ])}
+      />
       <Breadcrumb
         items={[
           { label: "Deep dives", href: "/deep-dives" },

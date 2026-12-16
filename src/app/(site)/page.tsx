@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { canonical } from "@/lib/seo";
+import { canonical, jsonLd, WEBSITE } from "@/lib/seo";
+import { SITE_DESCRIPTION } from "@/lib/site";
 import Image from "next/image";
 import Link from "@/components/myrtle/link";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
@@ -73,6 +74,13 @@ export default function Home() {
   const award = path ? pathAward(journeyAwards(), path.id)?.title : undefined;
   return (
     <>
+      <script
+        {...jsonLd({
+          ...WEBSITE,
+          description: SITE_DESCRIPTION,
+          inLanguage: "en",
+        })}
+      />
       {/* fixed in the corner, so it sits outside the stacked spacing */}
       <FirstVisit
         art={{

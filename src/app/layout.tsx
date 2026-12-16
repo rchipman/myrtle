@@ -13,7 +13,7 @@ import { themeBootScript } from "@/lib/theme";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
 import { CameFromRecorder } from "@/components/shell/came-from";
 import { ListenTour } from "@/components/bible/listen-tour";
 import { MiniReader } from "@/components/bible/mini-reader";
@@ -22,8 +22,7 @@ import { ReviewStateBar } from "@/components/dev/review-state-bar";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: "Myrtle", template: "%s · Myrtle" },
-  description:
-    "Step into the world of the Bible: the text itself, read aloud and set among its people, places, maps, art and history, with every claim showing its sources.",
+  description: SITE_DESCRIPTION,
   // Share cards: the default image is opengraph-image.jpg beside this file.
   twitter: { card: "summary_large_image" },
   // Share cards: the default image is opengraph-image.jpg beside this file.

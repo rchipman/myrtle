@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonical, describe } from "@/lib/seo";
+import { article, breadcrumbs, canonical, describe } from "@/lib/seo";
 import Image from "next/image";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
@@ -144,6 +144,21 @@ export default async function Page({
 
   return (
     <div className="relative isolate pb-16">
+      <script
+        {...article({
+          headline: `${idea.title} · ${book.title}`,
+          description: describe(stripEmphasis(idea.body[0])),
+          path: `${base}/${idea.id}`,
+          image: neighbourArt(book.id, idea.id),
+        })}
+      />
+      <script
+        {...breadcrumbs([
+          ["Books", "/read"],
+          [book.title, base],
+          [idea.title, `${base}/${idea.id}`],
+        ])}
+      />
       {/* the book's sketch across the whole width from under the era bar,
           faint, fading out before the highlights; gone with AI art off */}
       <div
