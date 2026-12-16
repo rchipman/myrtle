@@ -430,6 +430,21 @@ one. Until then each shows its sketch or era scene.
 | Eighteen months in Corinth | Paul's Journeys, eighteen-months-in-corinth | its pick, the Aquila and Priscilla tentmaking print, is already on women-of-the-bible/priscilla-teaches |
 | Root and Offspring of David | The Line of David, the-root-of-david | its pick, van Eyck's Lamb, is already on whole-story/the-lamb-on-the-throne |
 
+## Key ideas still short of two pictures
+
+idea-art-gaps (2026-12-16) gave 547 of 748 key ideas two or more pictures
+from Commons. The rest had no openly licensed picture that fits without a
+stretch or a repeat, each named in its book's commit. Three still have none:
+
+| Idea | Moment wanted |
+| --- | --- |
+| jeremiah/flight-to-egypt | Jeremiah taken down to Tahpanhes with the remnant, hiding stones in the brickwork (Jer 43) |
+| joshua/the-altar-of-witness | The eastern tribes' great altar by the Jordan, and the delegation sent to them (Josh 22) |
+| judges/shibboleth | The Gileadites at the Jordan fords testing the Ephraimites' speech (Judg 12:5-6) |
+
+198 have one. To list them: for each key in content/art/ideas.json, count
+the slots with an image; ideas with no key there have none.
+
 ## Done
 
 | Picture | File |
