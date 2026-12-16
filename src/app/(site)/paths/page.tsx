@@ -30,8 +30,16 @@ export default function Page() {
     `${list.length} ${list.length === 1 ? "path" : "paths"}`;
   const grid = (list: VisiblePath[]) => (
     <ul className="grid grid-cols-1 gap-(--space-5) md:grid-cols-2">
-      {list.map((p) => (
-        <li key={p.id}>
+      {list.map((p, i) => (
+        <li
+          key={p.id}
+          className={
+            // a lone last card is centred, never left half a row
+            list.length % 2 === 1 && i === list.length - 1
+              ? "md:col-span-2 md:mx-auto md:w-[calc(50%-var(--space-5)/2)]"
+              : undefined
+          }
+        >
           <PathChoiceCard path={p} award={pathAward(awards, p.id)} />
         </li>
       ))}
@@ -64,6 +72,10 @@ export default function Page() {
               <p className={KICKER}>{count(stories)}</p>
               <SectionHeading id="stories" title="Stories and themes" />
             </div>
+            <p className="max-w-2xl font-reading text-lg text-ink-muted">
+              The whole Bible in order, or one story or theme carried across
+              many of its books.
+            </p>
             {grid(stories)}
           </section>
           <section
