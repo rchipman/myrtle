@@ -53,7 +53,9 @@ import {
   visibleBook,
   visibleIdeas,
 } from "@/lib/content/site-content";
-import { ERAS } from "@/lib/story";
+import { ERA_YEARS, ERAS } from "@/lib/story";
+import { ElsewhereMap } from "@/components/world/elsewhere-map";
+import { elsewhere } from "@/lib/content/elsewhere";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
 import { CARD_TILES, ENTITIES, IDEA, SOURCES, SPEECH_QUOTES } from "./fixtures";
 import { ReadingPreview } from "./reading-preview";
@@ -310,6 +312,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Three sizes by importance (docs/plans/atlas-pins.md); the small ones wait for zoom 6.",
   ],
   [
+    "elsewhere",
+    "Elsewhere in the world",
+    "keep",
+    "Approved from the world mock (2026-12-12); live on era and book pages.",
+  ],
+  [
     "journey-header",
     "Portrait & levels",
     "keep",
@@ -481,7 +489,7 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
   ["Reading mode", ["reading-mode", "aa"]],
   ["Key idea", ["idea-page", "key-ideas"]],
   ["Path", ["path-board", "path-step", "path-test"]],
-  ["Atlas", ["atlas-mode", "atlas-watch", "pins"]],
+  ["Atlas", ["atlas-mode", "atlas-watch", "pins", "elsewhere"]],
   [
     "My Journey",
     [
@@ -1897,6 +1905,17 @@ export default function DesignPage() {
                 ))}
               </div>
             </Both>
+          </Section>
+
+          <Section
+            id="elsewhere"
+            title="Elsewhere in the world"
+            note="ElsewhereMap, on era and book pages: numbered dots on a small world map with the Bible's lands ringed, the events listed below by number. Numbers that would overlap merge into one plain dot whose card lists them. Events in the Bible's own lands are left out, and no place shows more than two. Tried first: leader lines to cards round the map (too busy), bare dots with hover cards (nothing to scan). Here the Kingdom era."
+          >
+            <ElsewhereMap
+              events={elsewhere(ERA_YEARS.kingdom)}
+              atlasHref="/atlas?era=kingdom&world=1"
+            />
           </Section>
 
           <h2
