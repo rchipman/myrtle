@@ -18,8 +18,14 @@ export function EscapeTo({
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Escape" || e.defaultPrevented) return;
-      // An open popover or dialog takes Escape for itself.
-      if (document.querySelector(":popover-open, dialog[open]")) return;
+      // An open popover or dialog takes Escape for itself, a lifted book's
+      // modal div too (book-progress-button).
+      if (
+        document.querySelector(
+          ':popover-open, dialog[open], [role="dialog"][aria-modal="true"]',
+        )
+      )
+        return;
       router.push(href);
     };
     window.addEventListener("keydown", onKey);
