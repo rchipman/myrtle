@@ -8,7 +8,8 @@ import { createContext, useContext } from "react";
  * row, since the pages are not all on screen at once for a link to reach.
  */
 export type CardPages = {
-  go: (page: number, anchor?: string) => void;
+  /** `anchor`: the Sources rows to show, one or a run of them. */
+  go: (page: number, anchor?: string | string[]) => void;
   /** The Sources page, when the idea has one. */
   sources?: number;
 };

@@ -44,7 +44,8 @@ import {
 } from "@/lib/content/paths";
 import { linkLabel } from "@/lib/content/path-stops";
 import { pathHref } from "@/lib/path-href";
-import { ideaSources } from "@/lib/content/idea-sources";
+import { bodySources, ideaSources } from "@/lib/content/idea-sources";
+import { SourcesList } from "@/components/myrtle/sources-list";
 import {
   cardFaces,
   factView,
@@ -337,6 +338,11 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     </>
   );
   const nextIdea = nextSession?.ideaViews[0];
+  // A read step's own Sources: the ones its cards cite, numbered as its
+  // checkpoint numbers them, with rows of their own (`-read`), so a
+  // superscript lands on the same screen (inline-sources-phone-fixes).
+  const read = (k: (typeof ideas)[number]) =>
+    bodySources(k, `${session.id}-${k.id}-read`);
   const steps: SessionStep[] = [
     {
       id: "where",
@@ -423,11 +429,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 credits={credits}
                 portraits={portraits}
                 idPrefix={`${session.id}-${k.id}`}
-                chips={ideaProse(
-                  k,
-                  `${session.id}-${k.id}`,
-                  ideaSources(k, `${session.id}-${k.id}`).notes,
-                )}
+                chips={ideaProse(k, `${session.id}-${k.id}`, read(k).notes)}
                 art={ideaCardArt(
                   k.book,
                   k.id,
@@ -441,6 +443,15 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 paired
               />
             </ReadTracker>
+            {read(k).sources.length > 0 && (
+              <div className="mx-auto mt-(--space-6) max-w-(--read-measure) border-t border-rule pt-(--space-5)">
+                <SourcesList
+                  sources={read(k).sources}
+                  notes={read(k).notes}
+                  brief
+                />
+              </div>
+            )}
           </>
         ),
       },

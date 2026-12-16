@@ -42,3 +42,18 @@ export function citedPages(idea: Cited): Map<string, number[]> {
   });
   return pages;
 }
+
+/**
+ * The sources an idea's body cites, numbered as the whole idea numbers them
+ * (so a Path read step's 3 is its checkpoint's 3), for a page that shows the
+ * body alone: a Path read step lists these under its cards, so its
+ * superscripts land on the same screen (inline-sources-phone-fixes).
+ */
+export function bodySources(
+  idea: Cited,
+  prefix?: string,
+): { notes: Notes; sources: Source[] } {
+  const { notes, sources } = ideaSources(idea, prefix);
+  const cited = new Set((idea.cited?.body ?? []).flatMap(citedIds));
+  return { notes, sources: sources.filter((s) => cited.has(s.id)) };
+}

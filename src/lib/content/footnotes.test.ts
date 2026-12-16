@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import {
   citeOffsets,
+  citeRuns,
   evidenceOrder,
+  numberNotes,
   ideaSourceIds,
   liftCites,
   restoreCites,
@@ -82,5 +84,22 @@ describe("idea footnotes", () => {
         claims: [{ sources: [], positions: [] }, own, viaPosition],
       }),
     ).toEqual(["x", "y"]);
+  });
+});
+
+describe("cite runs", () => {
+  const notes = numberNotes(["a", "b", "c", "d", "e", "f", "g"]);
+  it("folds three or more numbers in a row into one run", () => {
+    expect(citeRuns(["c", "a", "b", "d", "f"], notes)).toEqual([
+      ["a", "b", "c", "d"],
+      ["f"],
+    ]);
+  });
+  it("keeps two in a row apart, and drops repeats and unknown ids", () => {
+    expect(citeRuns(["a", "b", "b", "x", "e"], notes)).toEqual([
+      ["a"],
+      ["b"],
+      ["e"],
+    ]);
   });
 });

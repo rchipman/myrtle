@@ -20,6 +20,7 @@ import { BookStamp } from "./book-stamp";
 import { GrowingSprig } from "./growing-sprig";
 import { SourcesSheet } from "./sources-sheet";
 import { CardPagesContext } from "./card-pages";
+import { markRows } from "./footnote";
 import { QuizChoice, type ChoiceState } from "./quiz-choice";
 
 type Step = { href: string; title: string };
@@ -95,8 +96,9 @@ export function IdeaCardFlow({
   const DONE = P + 1 + Q;
   const [step, setStep] = useState(0);
   const [dir, setDir] = useState<"up" | "down">("up");
-  // A footnote turned to the Sources page: the row to show there.
-  const [row, setRow] = useState<string | null>(null);
+  // A footnote turned to the Sources page: the rows to show there (a run
+  // of cites, 7-12, shows all of them).
+  const [row, setRow] = useState<string[] | null>(null);
   const [answers, setAnswers] = useState<Answer[]>(() =>
     questions.map(() => ({ picked: null, tried: [], solved: false })),
   );
@@ -128,17 +130,13 @@ export function IdeaCardFlow({
     }
     scroller.current?.scrollTo({ top: 0 });
     heading.current?.focus({ preventScroll: true });
-    if (row) {
-      // the row's own highlight, as a jump in a page's list gets (:target)
-      const el = document.getElementById(row);
-      el?.scrollIntoView({ block: "center" });
-      el?.setAttribute("data-current", "");
-    }
+    // the rows' own highlight, as a jump in a page's list gets (:target)
+    if (row) markRows(row)?.scrollIntoView({ block: "center" });
   }, [step, row]);
 
-  const go = (to: number, anchor?: string) => {
+  const go = (to: number, anchor?: string | string[]) => {
     setDir(to >= step ? "up" : "down");
-    setRow(anchor ?? null);
+    setRow(anchor === undefined ? null : [anchor].flat());
     setStep(to);
   };
 
@@ -198,10 +196,19 @@ export function IdeaCardFlow({
     setTaken(true);
     go(DONE);
   };
-  const takeButton = (
-    <button type="button" onClick={take} className={buttonClass("quiet")}>
-      Take the card
-    </button>
+  // Beside the way forward on wider screens; on a phone it sits on its own
+  // line under it, so neither wraps (inline-sources-phone-fixes, Rob's pick).
+  const withTake = (forward: ReactNode) => (
+    <div className="ml-auto flex min-w-0 flex-col-reverse items-end gap-1 sm:flex-row sm:items-center">
+      <button
+        type="button"
+        onClick={take}
+        className={`${buttonClass("quiet")} whitespace-nowrap`}
+      >
+        Take the card
+      </button>
+      {forward}
+    </div>
   );
 
   const review = (q: number, page: number) => {
@@ -256,13 +263,7 @@ export function IdeaCardFlow({
           : Q > 0
             ? primary("Check your understanding", () => go(P + 1))
             : primary("Finish", () => go(DONE));
-    if (step === P && canTake && face)
-      forward = (
-        <div className="ml-auto flex min-w-0 items-center gap-1">
-          {takeButton}
-          {forward}
-        </div>
-      );
+    if (step === P && canTake && face) forward = withTake(forward);
   } else if (!done) {
     back = quiet(qi === 0 ? "Back to the pages" : "Previous question", () =>
       go(step - 1),
@@ -273,13 +274,7 @@ export function IdeaCardFlow({
         () => go(step + 1),
       );
     // the card is still to be won here: an Explorer may simply take it
-    if (canTake && face && solved < Q)
-      forward = (
-        <div className="ml-auto flex min-w-0 items-center gap-1">
-          {takeButton}
-          {forward}
-        </div>
-      );
+    if (canTake && face && solved < Q) forward = withTake(forward);
   } else {
     const to = next ?? finish;
     onForward = () => router.push(to.href);

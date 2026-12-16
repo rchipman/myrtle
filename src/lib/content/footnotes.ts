@@ -135,6 +135,26 @@ export function numberNotes(
   return notes;
 }
 
+/**
+ * Cites that sit side by side, as their superscripts show them: known ones
+ * only, each once, in number order, and a run of three or more numbers in a
+ * row (7, 8, 9 ... 12) as one group, so a phone gets one tappable "7-12"
+ * rather than six tiny targets (inline-sources-phone-fixes). Shorter runs
+ * stay one per group.
+ */
+export function citeRuns(ids: string[], notes: Notes): string[][] {
+  const sorted = [...new Set(ids)]
+    .filter((id) => notes[id])
+    .sort((a, b) => notes[a].n - notes[b].n);
+  const runs: string[][] = [];
+  for (const id of sorted) {
+    const last = runs.at(-1);
+    if (last && notes[last.at(-1)!].n + 1 === notes[id].n) last.push(id);
+    else runs.push([id]);
+  }
+  return runs.flatMap((r) => (r.length >= 3 ? [r] : r.map((id) => [id])));
+}
+
 /** The id that names a source's row in the list, the footnotes' target. */
 export const noteAnchor = (id: string) => `source-${id}`;
 
