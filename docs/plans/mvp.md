@@ -223,4 +223,4 @@ with feedback asked for, since Rob can't review everything.
   quiz checker isn't needed.)
 - Whether item 3 means what I took it to mean.
 
-Progress is tracked at the top of docs/PROGRESS.md.
+Progress is tracked in the studio's status.yaml (the hub's Myrtle page).

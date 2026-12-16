@@ -8,7 +8,7 @@ tries, so budget about $0.30 a keeper.
 
 Until then every slot shows the feathered empty frame, so nothing is broken
 while it waits. The look, accuracy notes and respect rules are in
-docs/ILLUSTRATION_GUIDE.md and docs/art/ART_RUN.md (never God the Father as a
+docs/ILLUSTRATION_GUIDE.md (never God the Father as a
 figure, no halos, no gore).
 
 Two kinds:

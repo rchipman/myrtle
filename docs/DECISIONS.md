@@ -2,13 +2,16 @@
 
 These are choices the spec leaves open. Each entry gives the decision, the alternatives and the reason. Newest entries go at the bottom of each section.
 
+**Index.** The first sections ([Project and licensing](#project-and-licensing), [Design system](#design-system), [App structure](#app-structure), [Bible text](#bible-text), [Content](#content)) hold the founding choices. The 2026-12-05 sections cover cards and reviews, the Path engine and steps, words of God and Jesus, and the Read shelf. From 2026-12-06 on, each decision is one dated line, oldest first (under the Read shelf heading): search for the date or a keyword. Rules Rob set for the look are in `docs/design-system/RULES.md`; where each kind of doc lives is in `~/Dev/studio/docs/where-docs-live.md`.
+
 ## Project and licensing
 
 - **Licenses: MIT for code and CC BY 4.0 for original content.** The spec sets these. The footer states them. Rob will add the LICENSE files at release. Third-party texts, fonts and packages are listed in `THIRD_PARTY_LICENSES.md`.
 - **`"type": "module"` in package.json.** All scripts (`tsx`) and configs are ESM. The alternative was CommonJS with `.mjs` files. ESM is simpler, and the reference parser ships ESM.
-- **Reference art and brand drafts are committed** (`docs/art/reference/`, `docs/brand/`). The alternative was Git LFS or external storage. These files are small, few and reviewed, and LFS would need an account step. Generated candidates (`docs/art/candidates/`) are gitignored.
+- ~~**Reference art and brand drafts are committed** (`docs/art/reference/`, `docs/brand/`).~~ (Superseded 2026-12-15, below: art leaves git.) The alternative was Git LFS or external storage. These files were small, few and reviewed, and LFS would need an account step. Generated candidates (`docs/art/candidates/`) are gitignored.
 - **License check with reviewed exceptions.** `npm run check:licenses` allows permissive licenses only. It makes two named exceptions, both pulled in by Next: caniuse-lite (CC BY 4.0 data) and sharp's libvips binaries (LGPL-3.0, a separate dynamically loaded library). Widening the allowlist would let new copyleft packages through unnoticed.
 - **Secrets: a gitleaks pre-commit hook plus gitleaks over the full history in CI.** The hook is in `.githooks/`; enable it with `npm run hooks`. CI downloads a pinned gitleaks release and verifies its checksum, rather than relying on a third-party Action.
+- 2026-12-15: **Art leaves git from now on** (Rob approved the docs-split move plan, question A). Reference art had grown to 416 MB (436 files) plus 12 MB of scenes, so it is no longer "small, few". New reference, scene and candidate images go to the data root with a manifest in git (`docs/art/sketch-batch-manifest.json` is the start); the art scripts move their paths there (a Myrtle item). What is already in history stays; nothing is rewritten. `docs/brand/` stays: it is the mark, small and reviewed.
 
 ## Design system
 

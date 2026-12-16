@@ -19,3 +19,16 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 ## Design rules
 
 Read docs/design-system/RULES.md before any UI work: every design call Rob has made, one line each, with why and how it is held. When Rob gives a design verdict, add or change its rule there in the same commit.
+
+## Working here
+
+- Commit and push to `dev`. `main` is live: only after `npm run build:main`
+  passes locally, and only with Rob's go-ahead. Never force-push or skip hooks.
+- Before each commit: prettier, `npm run -s validate` (0 errors), tsc and eslint
+  for code, a line in `docs/DECISIONS.md`, and every runtime dependency in
+  `THIRD_PARTY_LICENSES.md`.
+- Don't edit ILLUSTRATION_GUIDE, docs/design-system, docs/brand or the art
+  guides without Rob. `scripts/art/prompts.json` takes additions only.
+- The plan is the studio's `products/myrtle/status.yaml` (the hub's Myrtle
+  page); there is no progress page here. Where each kind of doc lives:
+  `~/Dev/studio/docs/where-docs-live.md`. Finished docs go to `docs/archive/`.
