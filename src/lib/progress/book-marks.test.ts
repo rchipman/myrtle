@@ -50,9 +50,7 @@ describe("bookMarks", () => {
         ans(2, "q1", true),
         ans(2, "q2", true),
       ],
-      reflections: [
-        { session: "book-ruth-1", text: "A note.", at: ++t, day },
-      ],
+      reflections: [{ session: "book-ruth-1", text: "A note.", at: ++t, day }],
     });
     const m = bookMarks(s, "ruth", 4, quizzes, [{ from: 1, to: 2 }]);
     expect(m.chapters[0]).toMatchObject({
@@ -66,7 +64,10 @@ describe("bookMarks", () => {
       reflected: true,
     });
     // chapter 3 sits in no arc: the book's own note counts, and there is none
-    expect(m.chapters[2]).toMatchObject({ quiz: { answered: 0 }, reflected: false });
+    expect(m.chapters[2]).toMatchObject({
+      quiz: { answered: 0 },
+      reflected: false,
+    });
     // chapter 4 has no quiz
     expect(m.chapters[3].quiz).toBeNull();
     expect(m).toMatchObject({ read: 1, quizzes: 3, quizzed: 1, reflected: 2 });
@@ -77,7 +78,12 @@ describe("bookMarks", () => {
       reflections: [{ session: "book-ruth-q2", text: "Yes.", at: ++t, day }],
     });
     const m = bookMarks(s, "ruth", 4, [], [{ from: 1, to: 2 }]);
-    expect(m.chapters.map((c) => c.reflected)).toEqual([false, false, true, true]);
+    expect(m.chapters.map((c) => c.reflected)).toEqual([
+      false,
+      false,
+      true,
+      true,
+    ]);
   });
 
   it("ignores a cleared note", () => {
