@@ -651,14 +651,6 @@ export default function DesignPage() {
               </ol>
             </div>
           ))}
-          <p className="mt-4 hidden font-ui text-xs lg:block lg:px-2">
-            <Link
-              href="/tfl/ideas/consolidation"
-              className="text-ink-muted underline underline-offset-4 hover:text-ink"
-            >
-              The review, side by side →
-            </Link>
-          </p>
         </nav>
 
         <div className="space-y-16">
