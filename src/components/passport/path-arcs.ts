@@ -351,7 +351,25 @@ const ARK = [
   ]),
 ];
 
+const JORDAN = [
+  part("I", "The River of the Fathers", "Genesis", INK.green, [
+    ["lot-sees-the-plain", "THE PLAIN", "About 2000 BC", "moriah"],
+    ["jacob-crosses-with-a-staff", "THE JABBOK", "Jacob's day", "peniel"],
+  ]),
+  part("II", "Crossing into the Land", "Joshua to 2 Samuel", INK.blue, [
+    ["the-waters-stand-in-a-heap", "OPPOSITE JERICHO", "On dry ground", "sea"],
+    ["shibboleth-at-the-fords", "THE FORDS", "The judges", "jericho"],
+    ["david-crosses-back", "GILGAL", "About 980 BC", "davidcity"],
+  ]),
+  part("III", "Prophets and the Son", "2 Kings, Mark", INK.gold, [
+    ["the-cloak-strikes-the-water", "THE FAR BANK", "About 850 BC", "carmel"],
+    ["naaman-dips-seven-times", "THE JORDAN", "The 800s BC", "samaria"],
+    ["jesus-baptized-in-the-jordan", "BETHANY", "About AD 28", "lily"],
+  ]),
+];
+
 const PARTS: Record<string, Arc[]> = {
+  "the-jordan": reached(JORDAN, 0),
   elijah: reached(ELIJAH, 0),
   peter: reached(PETER, 0),
   bethel: reached(BETHEL, 0),

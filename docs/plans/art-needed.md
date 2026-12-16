@@ -430,6 +430,62 @@ one. Until then each shows its sketch or era scene.
 | Eighteen months in Corinth | Paul's Journeys, eighteen-months-in-corinth | its pick, the Aquila and Priscilla tentmaking print, is already on women-of-the-bible/priscilla-teaches |
 | Root and Offspring of David | The Line of David, the-root-of-david | its pick, van Eyck's Lamb, is already on whole-story/the-lamb-on-the-throne |
 
+## Entity paths: scenes, stamps and stop pictures
+
+The five entity paths (entity-paths, 2026-12-16) shipped with borrowed scenes
+and stamp drawings. Their writers named a public-domain painting per stop;
+none is wired in yet. These are candidates only: check each on Commons before
+use.
+
+Wanted:
+
+- **Scenes**: Elijah on Carmel (now scene-door-paths), the ark carried on poles (now scene-david-goliath), Bethel's stone and stairway (now scene-abraham), Peter's boat (now scene-sermon-mount), the Jordan crossing.
+- **Stamp drawings** (stamp.tsx): an ark, a standing stone or stairway for Bethel, a cockerel for Peter's denial. Each passport borrows near fits until then.
+
+| Path | Stop | Painting to look for |
+| --- | --- | --- |
+| Elijah | ravens-and-a-widows-jar | Washington Allston or Guercino, Elijah fed by ravens |
+| Elijah | elijah-on-carmel | Domenico Fetti or Doré, the sacrifice on Carmel |
+| Elijah | a-whisper-at-horeb | Dieric Bouts, Elijah in the desert |
+| Elijah | the-vineyard-at-jezreel | Frank Dicksee or Thomas Matthews Rooke, Naboth's vineyard |
+| Elijah | elijah-and-the-god-of-ekron | Doré, Ahaziah's messengers |
+| Elijah | elijah-taken-up | Giuseppe Angeli or Doré, the chariot of fire |
+| Elijah | elijah-comes-back | Raphael or Bellini, the Transfiguration |
+| Peter | put-out-into-deep-water | Raphael cartoon, the Miraculous Draught of Fishes |
+| Peter | peter-walks-on-the-water | Aivazovsky, Walking on Water |
+| Peter | you-are-the-rock | Perugino, Delivery of the Keys |
+| Peter | three-shelters-on-the-mountain | Raphael, the Transfiguration |
+| Peter | the-lord-looked-at-peter | Rembrandt, the Denial of St Peter |
+| Peter | do-you-love-me | Raphael cartoon, Christ's Charge to Peter |
+| Peter | peter-preaches-at-pentecost | none named yet |
+| Peter | at-the-beautiful-gate | Raphael cartoon, the Healing of the Lame Man |
+| Peter | the-sheet-from-heaven | Domenico Fetti, the Vision of St Peter |
+| Peter | out-of-herods-prison | Raphael, the Liberation of St Peter |
+| Bethel | a-dream-at-bethel | Ribera, Jacob's Dream (Prado) |
+| Bethel | israel-at-bethel | Sébastien Bourdon, Jacob Burying Laban's Idols |
+| Bethel | weeping-at-bethel | Doré, the Benjamites and the daughters of Shiloh (Judg 21, near fit) |
+| Bethel | samuels-circuit | none fits; sketch old Samuel on a hill road |
+| Bethel | calves-at-bethel | Doré, Jeroboam offering sacrifice for the idol |
+| Bethel | amos-at-bethel | Doré, the Prophet Amos |
+| Bethel | josiah-at-bethel | Doré, Josiah destroys the altars (plate unchecked) |
+| The ark | make-an-ark | Tissot, the Ark of the Covenant |
+| The ark | the-jordan-stops | Benjamin West, Joshua Passing the River Jordan (1800) |
+| The ark | around-jericho | Tissot, the Seven Trumpets of Jericho |
+| The ark | the-ark-is-captured | Tissot, the Ark is Taken |
+| The ark | dagon-on-his-face | Poussin, the Plague of Ashdod (1630) |
+| The ark | uzzah-and-the-cart | Tissot, Uzzah is Struck Dead |
+| The ark | david-dances | Tissot, David Dances Before the Ark |
+| The ark | into-the-holy-of-holies | Tissot, the Dedication of the Temple |
+| The ark | the-ark-disappears | none fits; sketch the empty inner room |
+| The Jordan | lot-sees-the-plain | Wenceslaus Hollar, Abraham and Lot Separating |
+| The Jordan | jacob-crosses-with-a-staff | Rembrandt, Jacob Wrestling with the Angel (1659) |
+| The Jordan | the-waters-stand-in-a-heap | Benjamin West, Joshua Passing the River Jordan (shared with the ark) |
+| The Jordan | shibboleth-at-the-fords | none fits; sketch two men at a shallow ford |
+| The Jordan | david-crosses-back | Doré, David's return |
+| The Jordan | the-cloak-strikes-the-water | Giuseppe Angeli, Elijah Taken Up |
+| The Jordan | naaman-dips-seven-times | Pieter de Grebber, Naaman Healed in the Jordan |
+| The Jordan | jesus-baptized-in-the-jordan | Verrocchio and Leonardo, the Baptism of Christ |
+
 ## Key ideas still short of two pictures
 
 idea-art-gaps (2026-12-16) gave 547 of 748 key ideas two or more pictures
