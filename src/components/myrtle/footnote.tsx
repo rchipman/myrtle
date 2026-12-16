@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 import { ChipHoverCard } from "./chip-hover-card";
-import { citeParts, noteAnchor, type Notes } from "@/lib/content/footnotes";
+import { anchorOf, citeParts, type Notes } from "@/lib/content/footnotes";
 
 /**
  * One superscript number, linked to its row in the Sources list. With a
@@ -18,7 +18,7 @@ export function Footnote({ id, notes }: { id: string; notes: Notes }) {
   return (
     <sup className="ml-px font-ui text-[0.7em] leading-none">
       <a
-        href={`#${noteAnchor(id)}`}
+        href={`#${anchorOf(id, notes)}`}
         data-hover-card={card}
         aria-label={s ? `Source ${note.n}: ${s.title}` : `Source ${note.n}`}
         className="px-px font-semibold text-cite no-underline hover:underline"
