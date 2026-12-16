@@ -384,6 +384,13 @@ export const IdeaCard = z.object({
 });
 export type IdeaCard = z.infer<typeof IdeaCard>;
 
+/** An idea's prose with its inline footnotes, kept by the loader. */
+export const IdeaCites = z.object({
+  body: z.array(z.string()),
+  deeper: z.array(z.string()),
+});
+export type IdeaCites = z.infer<typeof IdeaCites>;
+
 export const KeyIdea = z.object({
   id: Id,
   book: Id,
@@ -407,6 +414,11 @@ export const KeyIdea = z.object({
   /** Collectible card face. Optional for now; the validator warns when an approved idea lacks one. */
   card: IdeaCard.optional(),
   status: Status,
+  /** Set by the loader, never in a file: `body` and `deeper` as written,
+   * with their `[^source-id]` footnotes, when any paragraph has one. The
+   * loader strips the footnotes from `body` and `deeper` themselves, so every
+   * other reader of an idea sees plain prose (idea-inline-sources). */
+  cited: IdeaCites.optional(),
 });
 export type KeyIdea = z.infer<typeof KeyIdea>;
 
@@ -522,6 +534,8 @@ export const BeyondIdea = z.object({
   tags: Tags,
   card: IdeaCard.optional(),
   status: Status,
+  /** As a book idea's: set by the loader, never in a file. */
+  cited: IdeaCites.optional(),
 });
 export type BeyondIdea = z.infer<typeof BeyondIdea>;
 

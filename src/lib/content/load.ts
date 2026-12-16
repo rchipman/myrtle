@@ -80,6 +80,7 @@ import {
   ThenNow,
 } from "./schema";
 import { SHOW_DRAFTS } from "../drafts";
+import { liftCites } from "./footnotes";
 
 export type Located<T> = T & { file: string };
 export type Issue = {
@@ -481,7 +482,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
         const k = read(file, KeyIdea);
         if (!k) continue;
         idMatchesFile(file, k.id);
-        content.ideas.push({ ...k, file: rel(file) });
+        content.ideas.push({ ...liftCites(k), file: rel(file) });
       }
       for (const sub of ["quizzes", "chapters"])
         for (const file of jsonFiles(join(booksDir, dir, sub))) {
@@ -522,7 +523,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
         const k = read(file, BeyondIdea);
         if (!k) continue;
         idMatchesFile(file, k.id);
-        content.beyondIdeas.push({ ...k, file: rel(file) });
+        content.beyondIdeas.push({ ...liftCites(k), file: rel(file) });
       }
       for (const file of jsonFiles(join(beyondDir, dir, "quizzes"))) {
         const q = read(file, BeyondQuiz);
