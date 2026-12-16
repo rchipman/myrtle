@@ -2,7 +2,8 @@
   "id": "bethel",
   "title": "Bethel: the house of God",
   "summary": "One hill town through the Bible: where Abram built an altar and Jacob dreamed of heaven's stairway, where Israel wept and Samuel judged, where a king set up a golden calf, until Josiah tore its altar down.",
-  "kind": "topic",
+  "kind": "entity",
+  "follows": "place",
   "scene": "scene-abraham",
   "sessions": [
     {

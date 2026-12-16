@@ -2,7 +2,8 @@
   "id": "the-ark",
   "title": "The ark of the covenant",
   "summary": "Follow the gold-covered chest from Sinai through the Jordan, into Philistine hands and up to Jerusalem, then to the day it vanishes from the story: what the Bible says, and what no one knows.",
-  "kind": "topic",
+  "kind": "entity",
+  "follows": "thing",
   "scene": "scene-david-goliath",
   "sessions": [
     {

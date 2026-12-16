@@ -298,8 +298,64 @@ const ELIJAH = [
   ),
 ];
 
+const PETER = [
+  part("I", "The Fisherman", "Luke 5, Matthew 14 and 16, Mark 9", INK.blue, [
+    ["put-out-into-deep-water", "GENNESARET", "About AD 28", "fish"],
+    ["peter-walks-on-the-water", "GALILEE SEA", "Fourth watch", "sea"],
+    ["you-are-the-rock", "CAESAREA", "About AD 29", "keys"],
+    ["three-shelters-on-the-mountain", "HIGH MOUNTAIN", "Six days on", "mount"],
+  ]),
+  part("II", "Fallen and Restored", "Luke 22, John 21, Acts 2", INK.red, [
+    ["the-lord-looked-at-peter", "HIGH PRIEST", "Before dawn", "flames"],
+    ["do-you-love-me", "TIBERIAS", "After Easter", "fish"],
+    ["peter-preaches-at-pentecost", "JERUSALEM", "Pentecost", "flames"],
+  ]),
+  part("III", "To the Nations", "Acts 3, 10, 12, 1 Peter", INK.gold, [
+    ["at-the-beautiful-gate", "THE TEMPLE", "Early 30s", "arch"],
+    ["the-sheet-from-heaven", "JOPPA", "Early days", "joppa"],
+    ["out-of-herods-prison", "IRON GATE", "About AD 44", "letter"],
+  ]),
+];
+
+const BETHEL = [
+  part("I", "The House of God", "Genesis", INK.green, [
+    ["a-dream-at-bethel", "BETHEL", "Jacob's day", "peniel"],
+    ["israel-at-bethel", "EL-BETHEL", "Twenty years on", "moriah"],
+  ]),
+  part("II", "Judges and Prophet", "Judges, 1 Samuel", INK.bronze, [
+    ["weeping-at-bethel", "BETHEL", "The judges", "flames"],
+    ["samuels-circuit", "RAMAH", "Samuel's day", "songbook"],
+  ]),
+  part("III", "The King's Shrine", "1 Kings, Amos, Hosea, 2 Kings", INK.red, [
+    ["calves-at-bethel", "BETHEL", "About 930 BC", "samaria"],
+    ["amos-at-bethel", "BETH-AVEN", "About 760 BC", "tekoa"],
+    ["josiah-at-bethel", "BETHEL", "About 622 BC", "keys"],
+  ]),
+];
+
+const ARK = [
+  part("I", "The Ark on the Move", "Exodus, Joshua", INK.gold, [
+    ["make-an-ark", "SINAI", "At the mountain", "sinai"],
+    ["the-jordan-stops", "JORDAN", "Forty years on", "sea"],
+    ["around-jericho", "JERICHO", "Seven days", "jericho"],
+  ]),
+  part("II", "Lost and Sent Back", "1 and 2 Samuel", INK.red, [
+    ["the-ark-is-captured", "SHILOH", "About 1050 BC", "flames"],
+    ["dagon-on-his-face", "ASHDOD", "Seven months", "helmet"],
+    ["uzzah-and-the-cart", "KIRIATH-JEARIM", "About 1000 BC", "ophrah"],
+  ]),
+  part("III", "A Home, Then Gone", "2 Samuel to Revelation", INK.violet, [
+    ["david-dances", "CITY OF DAVID", "David's reign", "davidcity"],
+    ["into-the-holy-of-holies", "THE TEMPLE", "About 960 BC", "menorah"],
+    ["the-ark-disappears", "JERUSALEM", "587 or 586 BC", "babylon"],
+  ]),
+];
+
 const PARTS: Record<string, Arc[]> = {
   elijah: reached(ELIJAH, 0),
+  peter: reached(PETER, 0),
+  bethel: reached(BETHEL, 0),
+  "the-ark": reached(ARK, 0),
   christmas: reached(CHRISTMAS, 0),
   "the-exodus": reached(EXODUS, 0),
   "jesus-in-the-old-testament": reached(JESUS_OT, 0),
