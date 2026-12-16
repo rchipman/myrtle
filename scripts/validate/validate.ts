@@ -608,6 +608,31 @@ export function validate(
         citedIds(p).forEach((id) => source(k.file, `${part}.${i}`, id)),
       ),
     );
+    // A paragraph that reads like a fact from outside the Bible needs a
+    // [^source-id] cite, or a sourced claim that says the same thing
+    // (idea-inline-sources; idea-check-apply pass 5 adds the cites).
+    const backing = k.claims
+      .filter(
+        (c) =>
+          c.sources.length > 0 || c.positions.some((p) => p.sources.length > 0),
+      )
+      .flatMap((c) => [c.text, ...c.positions.map((p) => p.text)])
+      .join(" ")
+      .toLowerCase();
+    (["body", "deeper"] as const).forEach((part) =>
+      (k.cited?.[part] ?? k[part]).forEach((p, i) => {
+        if (citedIds(p).length > 0) return;
+        const open = outsideBibleHints(p).filter(
+          (h) => !backing.includes(h.toLowerCase()),
+        );
+        if (open.length > 0)
+          warn(
+            k.file,
+            `${part}.${i}`,
+            `reads like a fact from outside the Bible (${open.map((h) => `“${h}”`).join(", ")}): cite it with [^source-id] or back it with a sourced claim`,
+          );
+      }),
+    );
     if (k.body[0]?.trimStart().startsWith("**"))
       err(k.file, "body.0", "don't bold the drop-cap opening; bold later");
     if ([...k.body, ...k.deeper].flatMap(emphasisPhrases).length > 1)

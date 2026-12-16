@@ -1225,6 +1225,26 @@ describe("content validator", () => {
     expect(warned).toMatch(/sideStops\.0\.when: .*“1100 BC”/);
     expect(warned).toMatch(/sideStops\.0\.world: .*“Archaeologists”/);
   });
+  it("warns on an idea's uncited outside fact, not a cited or backed one", () => {
+    const idea = (over: object) => ({
+      "books/ruth/ideas/loyal.json": { ...IDEA, ...over },
+    });
+    const dated = "Ruth's town was settled around 1200 BC.";
+    expect(warnings(idea({ body: [dated] })).join()).toMatch(
+      /body\.0: reads like a fact from outside the Bible \(“1200 BC”\)/,
+    );
+    expect(warnings(idea({ deeper: [`${dated}[^src-a]`] })).join()).not.toMatch(
+      /outside the Bible/,
+    );
+    const claim = {
+      text: "The town dates to about 1200 BC.",
+      certainty: "consensus",
+      sources: ["src-a"],
+    };
+    expect(
+      warnings(idea({ body: [dated], claims: [claim] })).join(),
+    ).not.toMatch(/outside the Bible/);
+  });
   it("warns about ideas on no path, once there is a path", () => {
     expect(warnings()).toEqual([]);
     const PATH = {
