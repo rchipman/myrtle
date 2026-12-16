@@ -40,6 +40,9 @@ export type SheetAtlasPlace = {
 
 export type SheetAtlasEra = { era: EraId; label: string; text: string };
 
+/** The room a fitted frame leaves round its places, in map pixels. */
+const FIT_EDGE = 48;
+
 /** Each era's borders, fetched once. */
 const realms = new Map<EraId, Promise<GeoJSON.FeatureCollection>>();
 function loadRealms(era: EraId) {
@@ -97,7 +100,8 @@ export function SheetAtlas({
   powers,
   atlasHref,
   today,
-  zoom = 8,
+  fit = false,
+  tall = false,
   eraColumn = true,
 }: {
   here: SheetAtlasPlace;
@@ -108,8 +112,13 @@ export function SheetAtlas({
   atlasHref?: string;
   /** Satellite and Street View, when the spot is sure enough. */
   today: { label: string; href: string }[];
-  /** How close it starts: 8 for a place, wider for an event among its cities. */
-  zoom?: number;
+  /**
+   * Open framing the place and all its neighbours (an event among the sites
+   * of its time), not close on the place alone.
+   */
+  fit?: boolean;
+  /** Square on a phone, so a wide frame's names aren't cut off. */
+  tall?: boolean;
   /**
    * The Through the story column. Off where one era would leave it mostly
    * empty (an event sheet): its borders are still drawn.
@@ -202,8 +211,21 @@ export function SheetAtlas({
       m = new ml.Map({
         container: box.current,
         style: withoutRelief(mapStyle(NO_ROUTE, drawn.current)),
-        center: [here.lon, here.lat],
-        zoom,
+        ...(fit && near.length > 0
+          ? {
+              bounds: [
+                [
+                  Math.min(here.lon, ...near.map((p) => p.lon)),
+                  Math.min(here.lat, ...near.map((p) => p.lat)),
+                ],
+                [
+                  Math.max(here.lon, ...near.map((p) => p.lon)),
+                  Math.max(here.lat, ...near.map((p) => p.lat)),
+                ],
+              ] as [[number, number], [number, number]],
+              fitBoundsOptions: { padding: FIT_EDGE, maxZoom: 7 },
+            }
+          : { center: [here.lon, here.lat] as [number, number], zoom: 8 }),
         minZoom: 3,
         maxZoom: 13,
         attributionControl: false,
@@ -305,7 +327,12 @@ export function SheetAtlas({
           column && "md:grid-cols-[minmax(0,1fr)_16rem]",
         )}
       >
-        <div className="relative aspect-[4/3] bg-map-land md:aspect-auto md:min-h-96">
+        <div
+          className={cn(
+            "relative bg-map-land md:aspect-auto md:min-h-96",
+            tall ? "aspect-square" : "aspect-[4/3]",
+          )}
+        >
           {/* MapLibre makes its container position: relative, so it fills a box */}
           <div className="absolute inset-0">
             <div ref={box} className="size-full" />

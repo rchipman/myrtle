@@ -14,7 +14,6 @@ import {
 } from "@/components/myrtle/sheet-atlas";
 import { MapPin } from "lucide-react";
 import type { ReactNode } from "react";
-import { atlasPlaces } from "@/lib/atlas";
 import { SheetRail, type RailGroup } from "@/components/myrtle/sheet-rail";
 import { todayLinks } from "@/components/myrtle/mention-entry";
 import { Thumb } from "@/components/world/elsewhere-map";
@@ -55,31 +54,52 @@ const SECTIONS = [
   { key: "when", title: "When, and how sure" },
 ] as const;
 
-/** How far round an event the map names the Bible's places, in degrees. */
-const AROUND = 4;
-/** How many of them, the biggest pins first. */
+/** How far round an event the map names places, in degrees. */
+const AROUND = 8;
+/** How near in time their events are, in years. */
+const AROUND_YEARS = 200;
+/** How many places, the nearest first. */
 const CITIES = 8;
+/** A place's short name: "Hattusa" for "Hattusa, near Boğazkale, Turkey". */
+const short = (place: string) => place.split(",")[0].trim();
 
-/** The Bible's places near an event, sized as the Atlas sizes them. */
-function citiesAround(lat: number, lon: number): SheetAtlasPlace[] {
-  return atlasPlaces()
-    .flatMap((p) =>
-      p.at &&
-      Math.abs(p.at.lat - lat) < AROUND &&
-      Math.abs(p.at.lon - lon) < AROUND
-        ? [
-            {
-              name: p.name,
-              lat: p.at.lat,
-              lon: p.at.lon,
-              href: p.sheet.href,
-              size: p.size,
-            },
-          ]
-        : [],
+/**
+ * The places around an event named as they were then (design review
+ * 12-16: Galatia and Bithynia are Roman names on a 1300 BC map): the sites
+ * of the world's other events within two hundred years, nearest first.
+ */
+function placesAround(
+  id: string,
+  year: number,
+  lat: number,
+  lon: number,
+): SheetAtlasPlace[] {
+  const seen = new Set<string>();
+  return (getContent().worldEvents?.list ?? [])
+    .filter(
+      (e) =>
+        e.id !== id &&
+        isVisible(e) &&
+        e.location.confidence === "certain" &&
+        Math.abs(e.year.from - year) <= AROUND_YEARS &&
+        Math.abs(e.location.lat - lat) < AROUND &&
+        Math.abs(e.location.lon - lon) < AROUND,
     )
-    .sort((a, b) => b.size - a.size)
-    .slice(0, CITIES);
+    .map((e) => ({
+      name: short(e.location.place),
+      lat: e.location.lat,
+      lon: e.location.lon,
+      d: Math.hypot(e.location.lat - lat, e.location.lon - lon),
+    }))
+    .sort((a, b) => a.d - b.d)
+    .filter((p) => {
+      // one name per site, and none on top of the event's own
+      if (seen.has(p.name) || p.d < 0.2) return false;
+      seen.add(p.name);
+      return true;
+    })
+    .slice(0, CITIES)
+    .map(({ name, lat, lon }) => ({ name, lat, lon }));
 }
 
 export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
@@ -185,7 +205,9 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
   // know where it was should we show the map"), framed wide enough to name
   // the Bible's places around it
   const located = spot.confidence === "certain";
-  const cities = located ? citiesAround(spot.lat, spot.lon) : [];
+  const cities = located
+    ? placesAround(event.id, event.year.from, spot.lat, spot.lon)
+    : [];
 
   const toc = [
     { id: "short", title: "In short" },
@@ -328,15 +350,20 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
               </p>
               {located && (
                 <SheetAtlas
-                  here={{ name: spot.place, lat: spot.lat, lon: spot.lon }}
+                  here={{
+                    name: short(spot.place),
+                    lat: spot.lat,
+                    lon: spot.lon,
+                  }}
                   near={cities}
+                  fit
+                  tall
                   eras={during.map((x) => ({
                     era: x.id,
                     label: x.label,
                     text: x.span,
                   }))}
                   eraColumn={during.length > 1}
-                  zoom={5.5}
                   powers={atlasPowerLinks()}
                   atlasHref={atlas}
                   today={todayLinks(spot.lat, spot.lon)}
