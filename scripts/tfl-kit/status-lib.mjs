@@ -28,6 +28,17 @@ import YAML from "yaml";
 export const STATES = ["todo", "doing", "review", "blocked", "done"];
 export const SIZES = { s: 1, m: 2, l: 3 };
 export const DECISIONS = ["approved", "changes", "declined"];
+/** Yes or No, Rob's answer to a confirm ask (the studio kit's ANSWERS). */
+export const ANSWERS = ["yes", "no"];
+/**
+ * A decision the studio kit accepts: approved, changes, declined, yes, no, or
+ * the id of one of the item's options (choose asks, decide-card-options).
+ */
+export const isDecision = (i, d) =>
+  DECISIONS.includes(d) ||
+  ANSWERS.includes(d) ||
+  (Array.isArray(i.options) &&
+    i.options.some((o) => String(o.id) === String(d)));
 /** The request loop's rules hold for asks logged from this day on. */
 /** Who writes in a thread, and when (UTC, to the minute). */
 export const WHO = ["rob", "claude"];
@@ -111,8 +122,10 @@ export function validate(s, { requestsDir } = {}) {
       p.push(`${at}: in review, so say who it waits on (waitingOn)`);
     // The request loop: every ask carries Rob's words, every answered ask
     // says what was done, and a proposal shows itself.
-    if (i.decision !== undefined && !DECISIONS.includes(i.decision))
-      p.push(`${at}: decision must be one of ${DECISIONS.join(", ")}`);
+    if (i.decision !== undefined && !isDecision(i, i.decision))
+      p.push(
+        `${at}: decision must be one of ${DECISIONS.join(", ")}, yes, no or one of its options`,
+      );
     if (!!i.decision !== (i.decided !== undefined))
       p.push(`${at}: a decision and its decided date go together`);
     if (i.decided !== undefined && !DATE.test(String(i.decided)))

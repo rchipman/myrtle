@@ -69,9 +69,10 @@ early 2027. Myrtle is free, has no ads and needs no account
   - `Article` on deep dives and era front doors;
   - `Place` with coordinates on Atlas places.
   - No FAQ markup unless a page really is questions and answers.
-- [ ] A crawl check: every sitemap URL returns 200, has one h1 and has no
-      broken internal links. The audit's "full link and console crawl" item
-      can do both.
+- [x] A crawl check: every sitemap URL returns 200, has one h1 and has no
+      broken internal links, and logs no console or page error
+      (`npm run check:crawl` on a `next start`; 2026-12-16: 3,031 pages and
+      8,146 more links, no problems, 40 minutes).
 - [ ] Speed on phones: once on Pro, turn image resizing back on
       (memory: image-resizing-off). The 24 MB of book paintings is the
       biggest win.
