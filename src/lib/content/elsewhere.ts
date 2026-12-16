@@ -8,6 +8,7 @@ import { glossaryKey } from "@/lib/glossary";
 import { isVisible } from "@/lib/content/load";
 import { sheetTypeOf } from "@/lib/one-sheet";
 import { formatYears } from "@/lib/world-events";
+import { eventSheetHref, eventSheetIds } from "@/lib/content/event-sheet";
 import type { AtlasWorldEvent } from "@/components/atlas/types";
 import {
   getContent,
@@ -39,8 +40,8 @@ export type ElsewhereEvent = AtlasWorldEvent & {
   /** A kingdom or empire of the time, not one event (its glossary sheet). */
   power?: true;
   /**
-   * Its own sheet, once written ("Read more" on the card and the row). None
-   * yet: the event one sheets are an MVP row on /tfl/progress.
+   * Its own sheet, once written ("Read more" on the card and the row):
+   * a power's glossary sheet, or the event's (content/event-sheets).
    */
   href?: string;
   /** The power it belongs to, linked to that power's sheet. */
@@ -104,7 +105,17 @@ export function powerEvents(powerId: string): ElsewhereEvent[] {
       e.power === powerId ? [e.id] : [],
     ),
   );
-  return atlasWorldEvents().filter((w) => ids.has(w.id));
+  return withSheets(atlasWorldEvents().filter((w) => ids.has(w.id)));
+}
+
+/** Each event with a link to its own sheet, when one is written. */
+function withSheets<T extends AtlasWorldEvent>(
+  list: T[],
+): (T & ElsewhereEvent)[] {
+  const written = eventSheetIds();
+  return list.map((w) =>
+    written.has(w.id) ? { ...w, href: eventSheetHref(w.id) } : w,
+  );
 }
 
 /** Each event with the power it belongs to, when it names one. */
@@ -115,7 +126,7 @@ function withPowers(list: AtlasWorldEvent[]): ElsewhereEvent[] {
     ),
   );
   const powers = new Map(worldPowers().map((p) => [p.id, p]));
-  return list.map((w) => {
+  return withSheets(list).map((w) => {
     const p = powers.get(`power-${of.get(w.id)}`);
     return p
       ? { ...w, partOf: { id: of.get(w.id)!, name: p.title, href: p.href! } }

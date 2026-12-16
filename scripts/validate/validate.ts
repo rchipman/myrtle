@@ -859,6 +859,60 @@ export function validate(
     });
   }
 
+  // ---- world event sheets (elsewhere-sheets): on a real event, every
+  // paragraph footnoted to real sources, and not Wikipedia alone
+  {
+    const events = new Set(content.worldEvents?.list.map((e) => e.id) ?? []);
+    const people = new Set(
+      content.entities.flatMap((x) => (x.kind === "person" ? [x.id] : [])),
+    );
+    const wiki = new Set(
+      content.sources.flatMap((s) =>
+        /wikipedia\.org/.test(s.url ?? "") ? [s.id] : [],
+      ),
+    );
+    for (const s of content.eventSheets) {
+      if (!events.has(s.id))
+        err(s.file, "id", `"${s.id}" is not a world event`);
+      const cited = new Set<string>();
+      for (const [key, paras] of Object.entries(s.sections)) {
+        prose(s.file, `sections.${key}`, paras.map(stripCites));
+        paras.forEach((p, i) => {
+          const ids = citedIds(p);
+          if (ids.length === 0)
+            err(
+              s.file,
+              `sections.${key}.${i}`,
+              "each paragraph cites its source with [^source-id]",
+            );
+          ids.forEach((id) => {
+            cited.add(id);
+            source(s.file, `sections.${key}.${i}`, id);
+          });
+        });
+      }
+      if (cited.size > 0 && [...cited].every((id) => wiki.has(id)))
+        err(
+          s.file,
+          "sections",
+          "cite at least one source beyond Wikipedia (an ancient writer, the excavators, a historian)",
+        );
+      if (s.figure) {
+        if (!fileExists(s.figure.src))
+          err(
+            s.file,
+            "figure.src",
+            `image "${s.figure.src}" not found under public/`,
+          );
+        picture(s.file, "figure", s.figure);
+      }
+      s.people.forEach((id, i) => {
+        if (!people.has(id))
+          err(s.file, `people.${i}`, `"${id}" is not a person entry`);
+      });
+    }
+  }
+
   // ---- the Atlas's powers: one card each, sourced, outside scripture, and
   // every power a world event names has one
   if (content.powers) {

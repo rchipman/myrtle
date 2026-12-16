@@ -20,11 +20,12 @@ import { SourcesList } from "@/components/myrtle/sources-list";
 import { Cited } from "@/components/myrtle/footnote";
 import { SheetCallout, SheetStats } from "@/components/myrtle/sheet-extras";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
-import { citedIds, numberNotes } from "@/lib/content/footnotes";
+import { citedIds, numberNotes, stripCites } from "@/lib/content/footnotes";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { CountOpen } from "@/components/progress/count-open";
 import { getPortrait } from "@/lib/art";
 import { atlasPowers, placeSizes } from "@/lib/atlas";
+import { atlasPowerLinks } from "@/lib/content/power-links";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { isVisible } from "@/lib/content/load";
 import { eraLines, sheetView } from "@/lib/content/one-sheet-view";
@@ -51,6 +52,8 @@ import { prerenderFew } from "@/lib/prerender";
 import { PANEL_RAISED, PANEL_HEADING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { EventSheetPage } from "@/components/myrtle/event-sheet";
+import { eventSheetByKey, eventSheetKeys } from "@/lib/content/event-sheet";
 
 /**
  * An entry's one sheet (docs/plans/one-sheets.md, Rob, 2026-12-08: "a glossary
@@ -66,7 +69,10 @@ const byKey = (key: string) =>
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
-  const params = visible().map((e) => ({ key: glossaryKey(e.kind, e.id) }));
+  const params = [
+    ...visible().map((e) => ({ key: glossaryKey(e.kind, e.id) })),
+    ...eventSheetKeys().map((key) => ({ key })),
+  ];
   return params.length > 0 ? prerenderFew(params) : [{ key: "__none__" }];
 }
 
@@ -74,6 +80,13 @@ export async function generateMetadata({
   params,
 }: PageProps<"/glossary/[key]">): Promise<Metadata> {
   const key = (await params).key;
+  const ev = eventSheetByKey(key);
+  if (ev)
+    return {
+      title: ev.event.title,
+      description: describe(stripCites(ev.sheet.sections.short[0])),
+      ...canonical(`/glossary/${key}`),
+    };
   const e = byKey(key);
   return e
     ? {
@@ -276,7 +289,10 @@ function readIn(e: Entity) {
 }
 
 export default async function Page({ params }: PageProps<"/glossary/[key]">) {
-  const e = byKey((await params).key);
+  const key = (await params).key;
+  // a world event's sheet (elsewhere-sheets) sits beside the entries
+  if (eventSheetByKey(key)) return <EventSheetPage sheetKey={key} />;
+  const e = byKey(key);
   if (!e) notFound();
 
   const sheet = sheetView(e);
@@ -378,6 +394,14 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                 <p className="font-read text-read--1 leading-snug font-medium text-ink">
                   {v.title}
                 </p>
+                {v.href && (
+                  <Link
+                    href={v.href}
+                    className="mt-1 inline-block type-ui-caption text-ink link-underline"
+                  >
+                    Read more
+                  </Link>
+                )}
               </div>
             </li>
           ))}
@@ -400,25 +424,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   // the powers its map can name, each opening its sheet, else its card on
   // the Atlas (Rob, 2026-12-08: "put the power for the era so the user can
   // link to it")
-  const powerLinks = spot
-    ? Object.fromEntries(
-        Object.values(atlasPowers()).map((p) => {
-          const name = p.name.toLowerCase();
-          const own = visible().find((x) =>
-            [x.name, ...x.aliases].some((n) => n.toLowerCase() === name),
-          );
-          return [
-            p.name,
-            {
-              href: own
-                ? `/glossary/${glossaryKey(own.kind, own.id)}`
-                : `/atlas?power=${encodeURIComponent(p.name)}`,
-              when: p.when,
-            },
-          ];
-        }),
-      )
-    : {};
+  const powerLinks = spot ? atlasPowerLinks() : {};
   // the written places around it, marked on its map
   const near = spot
     ? visible().flatMap((x) =>

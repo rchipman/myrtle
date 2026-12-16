@@ -799,6 +799,44 @@ export const WorldEventList = z.object({
   events: z.array(WorldEvent).min(1),
 });
 
+/** A sheet's paragraphs: 1 to `max`, each citing its sources with [^source-id]. */
+const SheetParas = (max: number) =>
+  z.array(z.string().min(20).max(900)).min(1).max(max);
+
+/**
+ * A world event's one sheet (content/event-sheets/<event id>.json,
+ * elsewhere-sheets, mock A, 2026-12-16): the "Read more" behind an event on an
+ * era's "Elsewhere in the world". Built like a power's sheet: the year, place,
+ * picture and power come from the event itself; this holds what it adds.
+ * Sources go beyond Wikipedia: an ancient writer or the site's excavators,
+ * and a modern historian, with Wikipedia last if at all.
+ */
+export const EventSheet = z.object({
+  $comment: z.string().optional(),
+  /** The world event's id (content/world-events.json). */
+  id: Id,
+  /** The "where" card: the place in words, "A coastal plain 40 km northeast of Athens". */
+  where: z.string().min(5).max(80),
+  /** The "who" card: "Athens and Plataea, against Persia". */
+  who: z.string().min(3).max(80),
+  sections: z.object({
+    /** In short: what happened, in a sentence or two. */
+    short: SheetParas(2),
+    /** What happened, told plainly. */
+    happened: SheetParas(4),
+    /** When, and how sure: how the date is known and what is argued over. */
+    when: SheetParas(3),
+    /** Why it matters for the Bible's story, or what it set going there. */
+    matters: SheetParas(3),
+  }),
+  /** A second picture, under What happened (the event's own is the round one). */
+  figure: z.lazy(() => BookArtImage).optional(),
+  /** People with glossary entries it names (person ids), for the side rail. */
+  people: z.array(Id).default([]),
+  status: Status,
+});
+export type EventSheet = z.infer<typeof EventSheet>;
+
 /**
  * Hard chapters (content/hard-chapters.json; MVP goal 13, Rob 2026-12-09):
  * a one-line note above a chapter that tells of war, abuse or grief, saying

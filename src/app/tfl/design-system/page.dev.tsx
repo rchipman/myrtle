@@ -1946,7 +1946,7 @@ export default function DesignPage() {
           <Section
             id="glossary-pages"
             title="Glossary"
-            note="The glossary: every person, place and thing, filtered and searched, and one entry's sheet with its rail, stats, callouts, atlas and its place in the wider world (GlossaryBrowser, SheetRail, SheetStats, SheetCallout, SheetAtlas). Live; here Bethlehem."
+            note="The glossary: every person, place and thing, filtered and searched, and one entry's sheet with its rail, stats, callouts, atlas and its place in the wider world (GlossaryBrowser, SheetRail, SheetStats, SheetCallout, SheetAtlas), and a world event's sheet behind an era map's Read more (EventSheetPage). Live; here Bethlehem and the Egypt and Hittite treaty."
             height={120}
           >
             <ScreenSpecimen
@@ -1957,6 +1957,11 @@ export default function DesignPage() {
                   id: "bethlehem",
                   label: "Bethlehem",
                   src: "/glossary/place-bethlehem",
+                },
+                {
+                  id: "event",
+                  label: "World event",
+                  src: "/glossary/event-egyptian-hittite-peace-treaty",
                 },
               ]}
             />

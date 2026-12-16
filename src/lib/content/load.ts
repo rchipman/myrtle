@@ -22,6 +22,7 @@
  *   content/did-you-know/<id>.json       DidYouKnow
  *   content/verses.json                  VerseList (verses for the Did you know card)
  *   content/world-events.json            WorldEventList (the date card's "Around the same time")
+ *   content/event-sheets/<id>.json       EventSheet (a world event's one sheet)
  *   content/hard-chapters.json           HardChapterList (notes above hard chapters, and their page)
  *   content/four-gospels.json            FourGospels (where and why the Gospels differ)
  *   content/powers.json                  PowerList (the Atlas's powers, by Cliopatria name)
@@ -57,6 +58,7 @@ import {
   type VerseOfTheDay,
   WorldEventList,
   type WorldEvent,
+  EventSheet,
   HardChapterList,
   type HardChapter,
   type HardStoriesPage,
@@ -117,6 +119,7 @@ export type Content = {
   /** Verses for the Did you know card, and the source they were picked from. */
   verses: { source: string; list: VerseOfTheDay[]; file: string } | null;
   worldEvents: { list: WorldEvent[]; file: string } | null;
+  eventSheets: Located<EventSheet>[];
   /** Notes above hard chapters, and the page on why the Bible tells them. */
   hardChapters: {
     list: HardChapter[];
@@ -176,6 +179,7 @@ export function loadContent(root = join(process.cwd(), "content")): {
     facts: [],
     verses: null,
     worldEvents: null,
+    eventSheets: [],
     hardChapters: null,
     powers: null,
     bookMaps: [],
@@ -347,6 +351,13 @@ export function loadContent(root = join(process.cwd(), "content")): {
   if (existsSync(eventsFile)) {
     const w = read(eventsFile, WorldEventList);
     if (w) content.worldEvents = { list: w.events, file: rel(eventsFile) };
+  }
+
+  for (const file of jsonFiles(join(root, "event-sheets"))) {
+    const f = read(file, EventSheet);
+    if (!f) continue;
+    idMatchesFile(file, f.id);
+    content.eventSheets.push({ ...f, file: rel(file) });
   }
 
   const hardFile = join(root, "hard-chapters.json");
