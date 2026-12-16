@@ -853,19 +853,32 @@ export function AtlasMap({
   useEffect(() => {
     const m = map.current;
     if (!ready || !m) return;
-    const see = (on: boolean) => (on ? "visible" : "none");
     const set = (id: string, on: boolean) => {
-      if (m.getLayer(id)) m.setLayoutProperty(id, "visibility", see(on));
+      const see = on ? "visible" : "none";
+      // only on a change: setting it again would fire styledata again
+      if (
+        m.getLayer(id) &&
+        (m.getLayoutProperty(id, "visibility") ?? "visible") !== see
+      )
+        m.setLayoutProperty(id, "visibility", see);
     };
-    set("route", layers.journeys);
-    for (const id of [
-      "empires",
-      "empire-lines",
-      "empire-names",
-      "realms",
-      "realm-lines",
-    ])
-      set(id, layers.powers);
+    const apply = () => {
+      set("route", layers.journeys);
+      for (const id of [
+        "empires",
+        "empire-lines",
+        "empire-names",
+        "realms",
+        "realm-lines",
+      ])
+        set(id, layers.powers);
+    };
+    apply();
+    // a theme change swaps the style, which draws every layer again
+    m.on("styledata", apply);
+    return () => {
+      m.off("styledata", apply);
+    };
   }, [ready, layers.journeys, layers.powers]);
 
   // An era's borders: fetched once each, drawn while the era is chosen.
@@ -1136,8 +1149,17 @@ export function AtlasMap({
       const q = new URLSearchParams(location.search);
       // the reader's own layers, kept on this device; a link's world=1
       // turns Elsewhere on whatever they last chose
-      const kept = storedLayers();
+      let kept = storedLayers();
+      // a link to a journey, or to an event of a kind switched off, shows
+      // it whatever the reader last switched off
+      const asked = events.find((x) => x.id === q.get("event"));
+      if (asked && kept.hidden.includes(asked.type))
+        kept = { ...kept, hidden: kept.hidden.filter((k) => k !== asked.type) };
+      if (q.get("journey") && !kept.journeys)
+        kept = { ...kept, journeys: true };
+      storeLayers(kept);
       setLayers(kept);
+      const worldOn = q.get("world") === "1" || kept.world;
       if (kept.world && !q.get("world")) {
         setWorld(true);
         const url = new URL(location.href);
@@ -1164,9 +1186,7 @@ export function AtlasMap({
         frame(
           [
             ...pinned.filter((p) => erasOf.get(p.id)?.has(known.id)),
-            ...(q.get("world") === "1"
-              ? eventsIn(events, known.id).map(spotOf)
-              : []),
+            ...(worldOn ? eventsIn(events, known.id).map(spotOf) : []),
           ],
           true,
         );
@@ -1609,13 +1629,18 @@ export function AtlasMap({
     setListOpen(!listOpen);
   };
   const openShow = (on: boolean) => {
-    cover.current.show = on;
     setShowOpen(on);
     if (on) {
       setListOpen(false);
       if (!wide() && detail) closeDetail();
     }
   };
+  // a phone has room for one sheet: a place, event or power opened from
+  // the map stands in for the Show sheet until it closes
+  const showing = showOpen && !listOpen && (!detail || wideNow());
+  useEffect(() => {
+    cover.current.show = showing;
+  }, [showing]);
   const tidied =
     !layers.places ||
     !layers.journeys ||
@@ -1865,7 +1890,7 @@ export function AtlasMap({
         )}
       </div>
       <ShowPanel
-        open={showOpen && !listOpen}
+        open={showing}
         layers={{ ...layers, world }}
         counts={{
           places: era ? (counts.get(era) ?? 0) : pinned.length,
