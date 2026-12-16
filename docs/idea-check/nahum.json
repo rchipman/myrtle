@@ -137,7 +137,15 @@
           "where": "body[0]",
           "text": "To Nineveh God says",
           "issue": "In Hebrew, Nah 1:9-14 does not name Nineveh or Judah; BSB supplies 'O Nineveh' (1:11, 1:14) and 'O Judah' (1:12). Only 1:1 and 1:15 name them, so who is addressed is interpretation (claims[4] says scholars discuss this).",
-          "suggestedFix": "Most translations and readers take some lines as spoken to Nineveh and others to Judah. To Nineveh, it seems, God says..."
+          "suggestedFix": "Most translations and readers take some lines as spoken to Nineveh and others to Judah. To Nineveh, it seems, God says...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Added that the Hebrew does not name the two listeners here and most translations take them as Nineveh and Judah; Nah 1:9-15 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:02.569Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -210,7 +218,15 @@
           "where": "body[0]",
           "text": "Inside, Nineveh's nobles stumble as they hurry to the wall",
           "issue": "Nah 2:5 does not say whose nobles these are; many readers take them as the attacker's officers storming the wall, with the 'protective shield' as a siege covering.",
-          "suggestedFix": "Nobles are summoned and stumble as they race to the wall (whether defenders or attackers, the verse does not say)."
+          "suggestedFix": "Nobles are summoned and stumble as they race to the wall (whether defenders or attackers, the verse does not say).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Nobles no longer Nineveh's; now 'the verse does not say whether they are defenders or attackers'; Nah 2:5 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:03.092Z"
+            }
+          }
         }
       ],
       "outside": [

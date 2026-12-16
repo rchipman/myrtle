@@ -114,7 +114,15 @@
           "where": "claims[1]",
           "text": "After Moses sealed the covenant at Sinai he sprinkled",
           "issue": "In Exod 24:6-8 the splattering of blood with the words 'the blood of the covenant' is itself the covenant-sealing act, not something done after it.",
-          "suggestedFix": "At Sinai Moses sealed the covenant by splattering the people with blood and calling it 'the blood of the covenant'."
+          "suggestedFix": "At Sinai Moses sealed the covenant by splattering the people with blood and calling it 'the blood of the covenant'.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[1] now 'At Sinai Moses sealed the covenant by splattering the people with blood', refs Exod 24:6-8; read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:37.722Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -342,7 +350,15 @@
           "where": "deeper[1]",
           "text": "the fishing village where Mark sets these scenes",
           "issue": "The calls in Mark 1:16-20 are set 'beside the Sea of Galilee'; Mark names Capernaum only from 1:21, for the synagogue and the house of Simon and Andrew (1:21-31).",
-          "suggestedFix": "Capernaum, the lakeside town where Mark sets the next scenes, including the home of Simon and Andrew (Mark 1:21-31), has been excavated."
+          "suggestedFix": "Capernaum, the lakeside town where Mark sets the next scenes, including the home of Simon and Andrew (Mark 1:21-31), has been excavated.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[1] now 'the lakeside town where Mark sets the next scenes, including the home of Simon and Andrew (Mark 1:21-31)'; Mark 1:16-21, 1:29 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:39.512Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -630,7 +646,15 @@
           "where": "deeper[2]",
           "text": "Mark names a small group, the chief priests and the council, not a whole people",
           "issue": "Mark also has a crowd, stirred up by the chief priests, shout 'Crucify Him!' (Mark 15:11-14), so the line leaves out part of the account.",
-          "suggestedFix": "Mark names the chief priests and the council, who stir up a crowd, and a Roman governor who orders the execution, not a whole people."
+          "suggestedFix": "Mark names the chief priests and the council, who stir up a crowd, and a Roman governor who orders the execution, not a whole people.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[2] now 'the chief priests and the council, who stir up a crowd'; Mark 15:11-15 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:41.016Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -859,7 +883,15 @@
           "where": "body[1]",
           "text": "with its call to love God with heart, soul, mind and strength",
           "issue": "Deut 6:5 lists heart, soul and strength; 'mind' appears in Jesus' quotation in Mark 12:30, not in the Shema itself.",
-          "suggestedFix": "The first is the Shema, 'Hear, O Israel...,' with its call to love God with all your heart, soul and strength; Mark's Jesus adds 'mind'."
+          "suggestedFix": "The first is the Shema, 'Hear, O Israel...,' with its call to love God with all your heart, soul and strength; Mark's Jesus adds 'mind'.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[1] Shema now heart, soul and strength, then 'Jesus adds a fourth, mind'; Deut 6:4-5, Mark 12:29-30 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:42.603Z"
+            }
+          }
         }
       ],
       "outside": [

@@ -35,7 +35,15 @@
           "where": "body[2]",
           "text": "Daniel stays in royal service until the first year of King Cyrus",
           "issue": "Dan 1:21 says only that Daniel 'remained there' until the first year of Cyrus; it does not say he stayed in royal service throughout (Dan 5:11-13 suggests he was out of view under Belshazzar), and Dan 10:1 still has him active in Cyrus's third year.",
-          "suggestedFix": "Daniel remains in Babylon until the first year of King Cyrus, through the whole of the exile."
+          "suggestedFix": "Daniel remains in Babylon until the first year of King Cyrus, through the whole of the exile.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'remains in Babylon until the first year of King Cyrus', not royal service; Dan 1:21, 5:11-13, 10:1 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:47.591Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -167,7 +175,15 @@
           "where": "body[2]",
           "text": "After four kingdoms, a fierce king",
           "issue": "Dan 8:23 places the king 'in the latter part of their reign', i.e. during the four kingdoms, not after them.",
-          "suggestedFix": "Late in the time of those four kingdoms, a fierce king skilled in intrigue will rise..."
+          "suggestedFix": "Late in the time of those four kingdoms, a fierce king skilled in intrigue will rise...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'late in the reign of those four kingdoms'; Dan 8:22-25 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:48.306Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -326,7 +342,15 @@
           "where": "deeper[0]",
           "text": "the exiles would come home after seventy years (Jer 25:11-12; 29:10)",
           "issue": "Jer 25:11-12 speaks of seventy years of serving Babylon and then Babylon's punishment, not of a homecoming; only Jer 29:10 promises the return.",
-          "suggestedFix": "...it leans on Jeremiah's seventy years (Jer 25:11-12) and his promise that the exiles would come home after them (Jer 29:10)."
+          "suggestedFix": "...it leans on Jeremiah's seventy years (Jer 25:11-12) and his promise that the exiles would come home after them (Jer 29:10).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Seventy years tied to Jer 25:11-12, the homecoming to Jer 29:10; both read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:48.841Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -432,14 +456,30 @@
           "where": "body[1]",
           "text": "Then the Messiah, the anointed one, will be cut off",
           "issue": "Dan 9:26 has Hebrew mashiach without the article ('an anointed one'); capitalised 'the Messiah' presents the Christian reading as the plain text, while body[2] and deeper[0] say the identity is disputed (e.g. Onias III).",
-          "suggestedFix": "Then an anointed one will be cut off."
+          "suggestedFix": "Then an anointed one will be cut off.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'the Messiah, the anointed one' became 'an anointed one' in body[1] and claims[2], matching the card and the debate; Dan 9:24-27 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:49.350Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[1]",
           "text": "until an anointed prince will be seven weeks and sixty-two weeks",
           "issue": "Dan 9:25: the Hebrew accents place the anointed prince after seven weeks, with the sixty-two weeks belonging to the rebuilding (so RSV/NRSV/NJPS); the BSB/KJV run them together. The body presents one reading as the text.",
-          "suggestedFix": "Add: 'Translations divide this verse differently: some put the anointed prince after seven weeks, others after sixty-nine.'"
+          "suggestedFix": "Add: 'Translations divide this verse differently: some put the anointed prince after seven weeks, others after sixty-nine.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Added one sentence: translations divide 9:25, some putting the anointed prince after seven weeks, others after sixty-nine; Dan 9:25 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:49.838Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -687,7 +727,15 @@
           "where": "body[0]",
           "text": "tells history before it happens, in close detail",
           "issue": "States the predictive reading as fact, while deeper[1] reports the mainstream view that the book was finished in the 160s BC (so vv. 2-39 look back on events) and that vv. 40-45 do not match history.",
-          "suggestedFix": "The messenger now lays out, in close detail, a long run of kings and wars to come."
+          "suggestedFix": "The messenger now lays out, in close detail, a long run of kings and wars to come.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Opening now 'lays out, in close detail, a long run of kings and wars to come', not stating prediction as fact; Dan 11:2-4 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:50.356Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -826,7 +874,15 @@
           "where": "deeper[1]",
           "text": "1,290 days and then 1,335 days, follow one after the other",
           "issue": "Can be read as two successive periods; Dan 12:11-12 gives two figures in consecutive verses, apparently counted from the same starting point.",
-          "suggestedFix": "The chapter ends with two numbers in a row, 1,290 days and 1,335 days."
+          "suggestedFix": "The chapter ends with two numbers in a row, 1,290 days and 1,335 days.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'two numbers in a row', not successive periods; Dan 12:11-12 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:50.914Z"
+            }
+          }
         }
       ],
       "outside": [

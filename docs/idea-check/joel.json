@@ -332,7 +332,15 @@
           "where": "body[3]",
           "text": "He cannot give back the lost time",
           "issue": "Joel 2:25 says only 'I will repay you for the years'; saying God 'cannot' give back time is the writer's theology, not the text.",
-          "suggestedFix": "The lost years cannot be lived again, but God promises to fill the years ahead."
+          "suggestedFix": "The lost years cannot be lived again, but God promises to fill the years ahead.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'He cannot give back the lost time' became 'The lost years cannot be lived again, but he promises plenty in the years ahead'; Joel 2:25-27 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:59.557Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -416,14 +424,30 @@
           "where": "body[1]",
           "text": "for young and old, rich and poor",
           "issue": "Joel 2:28-29 names sons and daughters, old and young, and male and female servants; it does not speak of rich and poor.",
-          "suggestedFix": "for young and old, free and servant."
+          "suggestedFix": "for young and old, free and servant.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'rich and poor' became 'men and women, even servants'; Joel 2:28-29 read",
+              "by": "opus",
+              "at": "2026-12-16T00:22:00.099Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[2]",
           "text": "signs in the sky: blood, fire and smoke",
           "issue": "Joel 2:30 puts the wonders 'in the heavens and on the earth'; blood, fire and smoke are not only in the sky.",
-          "suggestedFix": "There will be wonders in the heavens and on the earth: blood, fire and smoke, a dark sun..."
+          "suggestedFix": "There will be wonders in the heavens and on the earth: blood, fire and smoke, a dark sun...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'signs in the sky' became 'wonders in the heavens and on the earth'; Joel 2:30-31 read",
+              "by": "opus",
+              "at": "2026-12-16T00:22:00.645Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -509,7 +533,15 @@
           "where": "body[1]",
           "text": "traded children for wine",
           "issue": "Joel 3:3 says they bartered a boy for a prostitute and sold a girl for wine; only the girl was sold for wine.",
-          "suggestedFix": "traded a boy for a prostitute and sold a girl for wine."
+          "suggestedFix": "traded a boy for a prostitute and sold a girl for wine.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now a boy traded for a prostitute and a girl sold for wine; Joel 3:3 read",
+              "by": "opus",
+              "at": "2026-12-16T00:22:01.185Z"
+            }
+          }
         }
       ],
       "outside": [

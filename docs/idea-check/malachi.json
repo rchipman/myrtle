@@ -300,14 +300,30 @@
           "where": "body[2]",
           "text": "God made the two one, Malachi says, because he seeks godly children.",
           "issue": "Mal 2:15 is one of the most obscure verses in the book and translations differ widely; the BSB's reading is given as plain fact while only 2:16 is flagged as hard.",
-          "suggestedFix": "In the BSB's reading of a difficult verse, God made the two one because he seeks godly children (2:15)."
+          "suggestedFix": "In the BSB's reading of a difficult verse, God made the two one because he seeks godly children (2:15).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[2] now 'In the BSB's reading of a hard verse, God made the two one because he seeks godly children (2:15)'; Mal 2:15 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:53.638Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[2]",
           "text": "Older and newer English Bibles part ways",
           "issue": "The split is not old versus new: the BSB and NASB are recent and side with the KJV, while the ESV and NIV take the other reading.",
-          "suggestedFix": "English Bibles part ways on verse 16."
+          "suggestedFix": "English Bibles part ways on verse 16.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Older and newer English Bibles' became 'English Bibles part ways'; Mal 2:16 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:54.171Z"
+            }
+          }
         }
       ],
       "outside": [

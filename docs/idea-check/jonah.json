@@ -252,7 +252,15 @@
           "where": "deeper[0]",
           "text": "The prophet Joel says the same in praise.",
           "issue": "Joel 2:13 is not a praise setting: it gives the formula as the reason to 'rend your hearts... and return to the LORD'. It is also the only one of the two that, like Jonah 4:2, adds 'He relents from sending disaster'.",
-          "suggestedFix": "The prophet Joel uses the same words, relenting included, to call Israel to return (Joel 2:13)."
+          "suggestedFix": "The prophet Joel uses the same words, relenting included, to call Israel to return (Joel 2:13).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Joel now 'uses the same words, relenting included, to call Israel to return (Joel 2:13)'; Joel 2:13, Jonah 4:2, Exod 34:6 read",
+              "by": "opus",
+              "at": "2026-12-16T00:23:06.008Z"
+            }
+          }
         }
       ],
       "outside": [

@@ -35,7 +35,15 @@
           "where": "body[1]",
           "text": "In the end even the fathers admitted it",
           "issue": "Zech 1:6b says only 'They repented and said...'; whether 'they' are the fathers (in exile) or Zechariah's own hearers responding to his call is read both ways by commentators. claims[3] repeats the same reading.",
-          "suggestedFix": "In the end they admitted it: God had done just what He said He would. (Or add: 'Readers differ on whether this means the fathers or Zechariah's own hearers.')"
+          "suggestedFix": "In the end they admitted it: God had done just what He said He would. (Or add: 'Readers differ on whether this means the fathers or Zechariah's own hearers.')",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[1] now 'they admitted it' plus a line that readers differ on fathers or hearers; claims[3] reworded to keep the same ambiguity; Zech 1:4-6 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:51.585Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -280,7 +288,15 @@
           "where": "deeper[0]",
           "text": "He drops out of the record after the temple work",
           "issue": "Ezra 6:14-18 describes the temple's completion and dedication without naming Zerubbabel, so he disappears before the work is finished, not after it (claims[5] has the same wording).",
-          "suggestedFix": "He drops out of the record before the temple is finished; Ezra's account of its completion does not name him."
+          "suggestedFix": "He drops out of the record before the temple is finished; Ezra's account of its completion does not name him.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[5] now say he drops out before the temple is finished; Ezra 6:14-16 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:52.085Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -404,14 +420,30 @@
           "where": "body[1]",
           "text": "a task to do in daylight",
           "issue": "Zech 6:9-10 gives a word of the LORD and says 'go that same day'; daylight is never mentioned.",
-          "suggestedFix": "Then Zechariah is given a task to do that same day."
+          "suggestedFix": "Then Zechariah is given a task to do that same day.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'in daylight' became 'that same day'; Zech 6:9-10 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:52.590Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[2]",
           "text": "He will be a priest on his throne, with peaceful counsel between the two",
           "issue": "Zech 6:13 can also be read 'there will be a priest on (or by) his throne' (the Greek has 'at his right hand'), and 'between the two' suggests two figures; many scholars take the Branch who builds the temple to be Zerubbabel (cf. Zech 4:9) beside Joshua the priest. The card and body present the one priest-king reading as plain fact.",
-          "suggestedFix": "Keep the BSB wording, and add to deeper: 'The Hebrew can also mean a priest will sit beside his throne, and many readers see two figures here, a royal Branch (perhaps Zerubbabel) and a priest, in harmony.'"
+          "suggestedFix": "Keep the BSB wording, and add to deeper: 'The Hebrew can also mean a priest will sit beside his throne, and many readers see two figures here, a royal Branch (perhaps Zerubbabel) and a priest, in harmony.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "BSB wording kept; appended deeper[2] on the Hebrew 'beside his throne', the Greek 'at his right hand', and the two-figure reading (Branch perhaps Zerubbabel, 4:9); Zech 6:12-13 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:53.111Z"
+            }
+          }
         }
       ],
       "outside": [

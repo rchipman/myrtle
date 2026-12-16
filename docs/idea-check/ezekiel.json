@@ -56,7 +56,15 @@
           "where": "body[1]",
           "text": "moves in every direction at once",
           "issue": "Ezek 1:17 says they could go in any of the four directions without turning, not in every direction at once.",
-          "suggestedFix": "The whole vision can move in any of the four directions without turning."
+          "suggestedFix": "The whole vision can move in any of the four directions without turning.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Dropped 'every direction at once'; now they go straight ahead in any of the four directions, never turning; Ezek 1:12-21 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:16.205Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -199,7 +207,15 @@
           "where": "body[0]",
           "text": "even if they are like briers and scorpions",
           "issue": "Ezek 2:6 says briers and thorns surround him and he dwells among scorpions; it does not liken their words to briers and scorpions.",
-          "suggestedFix": "warns him not to be afraid of them or their words, though he lives among briers, thorns and scorpions."
+          "suggestedFix": "warns him not to be afraid of them or their words, though he lives among briers, thorns and scorpions.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Briers, thorns and scorpions now surround him, not liken their words; Ezek 2:6 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:17.224Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -317,7 +333,15 @@
           "where": "claims[3]",
           "text": "was unable to speak until the evening before",
           "issue": "Ezek 3:27 (and 24:27) make an exception: he speaks when God opens his mouth, and he delivers oracles throughout chs 4-32. As worded the claim says he could not speak at all.",
-          "suggestedFix": "Ezekiel was mute except when God gave him a word, until the evening before a fugitive brought news that Jerusalem had been taken. Add ref Ezek 24:27."
+          "suggestedFix": "Ezekiel was mute except when God gave him a word, until the evening before a fugitive brought news that Jerusalem had been taken. Add ref Ezek 24:27.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Claim now says mute except when God opened his mouth, ref Ezek 24:27 added; Ezek 3:26-27, 24:27, 33:21-22 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:17.855Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -377,7 +401,15 @@
           "where": "deeper[2]",
           "text": "fled by night through a gap in the wall",
           "issue": "2 Kgs 25:4 (also Jer 39:4, 52:7) says the city was breached and they fled by night by the gate between the two walls near the king's garden. claims[4] repeats 'through a gap in the wall'.",
-          "suggestedFix": "fled by night through the gate between the two walls, was caught, and was blinded (same change in claims[4])."
+          "suggestedFix": "fled by night through the gate between the two walls, was caught, and was blinded (same change in claims[4]).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Gap in the wall became the gate between the two walls, in deeper[2] and claims[4]; 2 Kgs 25:4-7, Jer 39:4 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:18.472Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -689,21 +721,45 @@
           "where": "card",
           "text": "The day the siege begins, God tells Ezekiel his wife will die",
           "issue": "Ezek 24:15 introduces a separate word ('Then the word of the LORD came'); the text does not say it came on the day of 24:1-2.",
-          "suggestedFix": "As the siege begins, God tells Ezekiel his wife will die..."
+          "suggestedFix": "As the siege begins, God tells Ezekiel his wife will die...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Card now says 'As the siege begins', since 24:15 is a separate word; Ezek 24:1-2, 15-18 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:19.067Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[1]",
           "text": "He does not tear his clothes, uncover his head",
           "issue": "Ezek 24:17, 22-23 mention keeping turban and sandals on, not covering the lips and not eating the bread of mourners; tearing clothes is not mentioned, and 'that neighbors brought' is interpretation.",
-          "suggestedFix": "He keeps his turban and sandals on, does not cover his lips, and does not eat the bread of mourners."
+          "suggestedFix": "He keeps his turban and sandals on, does not cover his lips, and does not eat the bread of mourners.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now turban and sandals on, lips uncovered, no bread of mourners; torn clothes and neighbors' meal dropped; Ezek 24:17, 22-23 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:19.614Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[2]",
           "text": "God does not forbid his grief, only public mourning",
           "issue": "Ezek 24:16 forbids mourning, weeping and tears; only quiet groaning is allowed (24:17).",
-          "suggestedFix": "Many note that God still lets him groan quietly; what is forbidden is weeping and the outward rites of mourning."
+          "suggestedFix": "Many note that God still lets him groan quietly; what is forbidden is weeping and the outward rites of mourning.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now says he may groan quietly but weeping and mourning rites are forbidden; Ezek 24:16-17 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:20.143Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -864,7 +920,15 @@
           "where": "body[2]",
           "text": "Pharaoh is a mighty cedar of Lebanon that is cut down",
           "issue": "In Ezek 31:3 the cedar is Assyria, held up as a warning to Pharaoh; only 31:18 applies it to him (the idea's own quote names Assyria).",
-          "suggestedFix": "Pharaoh is compared to Assyria, a mighty cedar of Lebanon that was cut down..."
+          "suggestedFix": "Pharaoh is compared to Assyria, a mighty cedar of Lebanon that was cut down...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Pharaoh is told to look at Assyria, the cedar cut down; lion and sea monster kept; Ezek 31:2-3, 31:18, 32:2-3 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:20.690Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1415,7 +1479,15 @@
           "where": "deeper[2]",
           "text": "The book that began with God's glory leaving Jerusalem",
           "issue": "The book begins with the glory appearing to the exiles in Babylon (Ezek 1); it leaves Jerusalem in chs 10-11.",
-          "suggestedFix": "The book that showed God's glory leaving Jerusalem (chapters 10-11) ends by naming the whole city for his presence."
+          "suggestedFix": "The book that showed God's glory leaving Jerusalem (chapters 10-11) ends by naming the whole city for his presence.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'the book that saw God's glory leave Jerusalem (chapters 10-11)'; Ezek 1, 10:18-19, 11:22-23 read",
+              "by": "opus",
+              "at": "2026-12-16T00:20:21.238Z"
+            }
+          }
         }
       ],
       "outside": [

@@ -35,7 +35,15 @@
           "where": "body[0]",
           "text": "That evening Jesus reclined",
           "issue": "Follows Judas's deal 'two days before Passover' (26:2-16), so 'That evening' implies the same day; the meal is on the first day of Unleavened Bread (26:17-20).",
-          "suggestedFix": "On the evening of the Passover, Jesus reclined at the table with the Twelve..."
+          "suggestedFix": "On the evening of the Passover, Jesus reclined at the table with the Twelve...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'That evening' became 'On the evening of the Passover'; Matt 26:2, 26:17-21 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:36.635Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -240,7 +248,15 @@
           "where": "claims[5]",
           "text": "Luke gives the second and third temptations in the reverse order",
           "issue": "Plain fact of the text but given no refs; readers cannot check it.",
-          "suggestedFix": "Add refs Luke 4:1-13 (and Matt 4:1-11)."
+          "suggestedFix": "Add refs Luke 4:1-13 (and Matt 4:1-11).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[5] given refs Matt 4:1-11 and Luke 4:1-13; Luke 4:1-13 read, order confirmed reversed",
+              "by": "opus",
+              "at": "2026-12-16T00:25:37.149Z"
+            }
+          }
         }
       ],
       "outside": [

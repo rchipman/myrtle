@@ -35,14 +35,30 @@
           "where": "claims[5]",
           "text": "oracles against the nations, 1:3 to 2:6",
           "issue": "The series of oracles runs 1:3-2:16; the Israel oracle itself is 2:6-16, and body[2] rightly counts Israel as the last and longest. The range copies a slip on the Wikipedia page.",
-          "suggestedFix": "Change to '1:3 to 2:16'."
+          "suggestedFix": "Change to '1:3 to 2:16'.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "claims[5] already reads 1:3 to 2:16 with ref Amos 1:3-2:16",
+              "by": "opus",
+              "at": "2026-12-16T00:23:02.020Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[0]",
           "text": "God holding his people to the same standard as the nations",
           "issue": "Sits awkwardly with the sentence before it (only Judah and Israel are judged by the Law, 2:4) and with 3:2, where Israel's election means it is held more strictly to account. Quoting 'the Wikipedia article' in reader prose is also odd.",
-          "suggestedFix": "Rewrite: 'The nations are judged by a common standard of humanity; Judah and Israel are judged by the Law they were given, and Israel is held to account all the more (3:2).' Drop the Wikipedia mention."
+          "suggestedFix": "Rewrite: 'The nations are judged by a common standard of humanity; Judah and Israel are judged by the Law they were given, and Israel is held to account all the more (3:2).' Drop the Wikipedia mention.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Wikipedia mention already gone; 'same standard as the nations' became 'to account all the more because he has known them (3:2)'; Amos 2:4, 3:2 read",
+              "by": "opus",
+              "at": "2026-12-16T00:23:02.518Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -402,7 +418,15 @@
           "where": "body[2]",
           "text": "The wall has gone crooked",
           "issue": "7:7 says the Lord stands by a wall 'true to plumb'; the text never says the wall is crooked. The card's 'crooked wall of Israel' is an interpretation. Many scholars also think the rare word 'anakh means 'tin', not 'plumb line', which the idea does not mention.",
-          "suggestedFix": "'God is measuring his people against a true line, and Israel does not measure up; this time there is no reprieve.' Change the card the same way, and add a deeper note that the Hebrew word may mean 'tin'."
+          "suggestedFix": "'God is measuring his people against a true line, and Israel does not measure up; this time there is no reprieve.' Change the card the same way, and add a deeper note that the Hebrew word may mean 'tin'.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'The wall has gone crooked' became 'He is measuring them against a true line'; card drops the crooked wall; deeper line appended that anakh may mean tin (unsourced, for pass 5); Amos 7:7-9 read",
+              "by": "opus",
+              "at": "2026-12-16T00:23:03.019Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -499,7 +523,15 @@
           "where": "body[2]",
           "text": "he was not a prophet, nor the son of a prophet",
           "issue": "7:14 has no verb in Hebrew. Translations and readers divide between 'I am not a prophet' (Amos rejects the title) and 'I was not' (before his call). The idea follows the BSB but presents one reading as plain fact, and the title depends on it.",
-          "suggestedFix": "Add a deeper line: 'Hebrew has no verb here, so some translate I am not a prophet, a refusal of the professional title rather than a statement about his past.'"
+          "suggestedFix": "Add a deeper line: 'Hebrew has no verb here, so some translate I am not a prophet, a refusal of the professional title rather than a statement about his past.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Appended a deeper line: Hebrew has no verb in 7:14, so it can be read I am not a prophet (unsourced, for pass 5); Amos 7:14-15 read",
+              "by": "opus",
+              "at": "2026-12-16T00:23:03.518Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -595,7 +627,15 @@
           "where": "deeper[0]",
           "text": "the word for end brings to the prophet's mind the basket",
           "issue": "In 8:1-2 the sight comes first: the basket of summer fruit (qayits) suggests the word 'end' (qets). The paraphrase reverses this.",
-          "suggestedFix": "'the sight of summer fruit, qayits, brings to the prophet's mind the word qets, end.'"
+          "suggestedFix": "'the sight of summer fruit, qayits, brings to the prophet's mind the word qets, end.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Order put right: the sight of summer fruit, qayits, brings the word qets, end, to mind; Amos 8:1-2 read",
+              "by": "opus",
+              "at": "2026-12-16T00:23:04.021Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -679,7 +719,15 @@
           "where": "body[3]",
           "text": "even this vision ends with a thread of hope. Are you not like the Cushites",
           "issue": "9:7 is usually read as a warning: Israel's exodus gives it no more claim than the Cushites, Philistines or Arameans. The hope begins in 9:8b ('Yet I will not utterly destroy'). The vision itself is 9:1-4; 9:7-10 is a separate oracle.",
-          "suggestedFix": "'Then God levels Israel with the nations: Are you not like the Cushites to Me? ... Yet a thread of hope remains: he will shake Israel like grain in a sieve, but he will not utterly destroy the house of Jacob.'"
+          "suggestedFix": "'Then God levels Israel with the nations: Are you not like the Cushites to Me? ... Yet a thread of hope remains: he will shake Israel like grain in a sieve, but he will not utterly destroy the house of Jacob.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Cushites line now God setting Israel beside the nations after the vision; the hope starts at the sieve; Amos 9:1-10 read",
+              "by": "opus",
+              "at": "2026-12-16T00:23:04.522Z"
+            }
+          }
         }
       ],
       "outside": [

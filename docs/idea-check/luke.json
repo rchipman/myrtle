@@ -164,7 +164,15 @@
           "where": "deeper[1]",
           "text": "slaves were to go free",
           "issue": "Lev 25:39-41 releases Israelites who had sold themselves into service; Lev 25:44-46 says foreign slaves could be kept for life. The jubilee did not free all slaves.",
-          "suggestedFix": "Every fiftieth year, Israelites who had sold themselves into service were to go free and land was to return to its families."
+          "suggestedFix": "Every fiftieth year, Israelites who had sold themselves into service were to go free and land was to return to its families.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[1] 'slaves' became 'Israelites who had sold themselves into service'; Lev 25:10, 25:39-46 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:43.920Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -369,7 +377,15 @@
           "where": "body[2]",
           "text": "The last book of the Old Testament",
           "issue": "Malachi (Mal 4:5-6) is last in the Christian Old Testament order; in the Hebrew Bible's order Chronicles comes last.",
-          "suggestedFix": "The last book of the Old Testament, in Christian Bibles, ends with a promise..."
+          "suggestedFix": "The last book of the Old Testament, in Christian Bibles, ends with a promise...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Added 'In Christian Bibles' before 'the last book of the Old Testament'; Mal 4:5-6 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:44.984Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -747,7 +763,15 @@
           "where": "claims[3]",
           "text": "Luke names one of the two disciples, Cleopas",
           "issue": "This is stated in the text itself (Luke 24:18), yet it is labelled consensus with no ref.",
-          "suggestedFix": "Label it scripture with ref Luke 24:18."
+          "suggestedFix": "Label it scripture with ref Luke 24:18.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[3] relabelled scripture with ref Luke 24:18; source kept; Luke 24:18 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:46.133Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1045,7 +1069,15 @@
           "where": "body[2]",
           "text": "a borrowed corner among the animals",
           "issue": "Luke 2:7 mentions only a manger; no animals are named, and deeper[2] itself notes the ox and donkey are later tradition.",
-          "suggestedFix": "The king of David's line begins life laid in a feeding trough."
+          "suggestedFix": "The king of David's line begins life laid in a feeding trough.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'a borrowed corner among the animals' became 'laid in a feeding trough'; Luke 2:7 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:46.767Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1206,7 +1238,15 @@
           "where": "body[1]",
           "text": "An old man named Simeon",
           "issue": "Luke 2:25-29 calls Simeon righteous and devout but never gives his age; old age is inferred from 2:26 and 2:29. The same goes for 'old Simeon' (card) and 'Two faithful old people' (body[2]). Anna's age is stated (2:36-37).",
-          "suggestedFix": "A devout man named Simeon, who had been promised he would not die before seeing the Lord's Christ, was waiting there. (Card: 'devout Simeon'.)"
+          "suggestedFix": "A devout man named Simeon, who had been promised he would not die before seeing the Lord's Christ, was waiting there. (Card: 'devout Simeon'.)",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "Already fixed: body[1] says 'A devout man named Simeon', body[2] 'Two faithful people', card has no 'old'; Luke 2:25-29 read",
+              "by": "opus",
+              "at": "2026-12-16T00:25:47.439Z"
+            }
+          }
         }
       ],
       "outside": [

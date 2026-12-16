@@ -35,7 +35,15 @@
           "where": "body[0]",
           "text": "Everywhere he looks in Judah",
           "issue": "Hab 1:2-4 never names Judah; that the violence is inside Judah is the majority reading, but deeper[1] and claims[2] say it is debated (some took it as a foreign oppressor).",
-          "suggestedFix": "Everywhere he looks he sees violence, quarrels and fighting (most readers think he means Judah itself)."
+          "suggestedFix": "Everywhere he looks he sees violence, quarrels and fighting (most readers think he means Judah itself).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'in Judah' moved to 'Most readers think he means Judah itself'; Hab 1:2-4 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:03.621Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -145,7 +153,15 @@
           "where": "claims[3]",
           "text": "Paul quotes Habakkuk 1:5 at Pisidian Antioch",
           "issue": "Ref Acts 13:41 has the quote but not the place; Pisidian Antioch and the synagogue are in Acts 13:14-16.",
-          "suggestedFix": "refs: Acts 13:14-16, Acts 13:40-41, Hab 1:5"
+          "suggestedFix": "refs: Acts 13:14-16, Acts 13:40-41, Hab 1:5",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[3] refs now Acts 13:14-16, Acts 13:40-41, Hab 1:5; all read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:04.163Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -265,7 +281,15 @@
           "where": "claims[3]",
           "text": "Hebrews 10:37 echoes Habakkuk 2:3",
           "issue": "Refs list only Heb 10:37; the claim is a comparison, so the Habakkuk verse belongs in refs too.",
-          "suggestedFix": "refs: Heb 10:37, Hab 2:3"
+          "suggestedFix": "refs: Heb 10:37, Hab 2:3",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[3] refs now Heb 10:37 and Hab 2:3; both read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:04.696Z"
+            }
+          }
         }
       ],
       "outside": [

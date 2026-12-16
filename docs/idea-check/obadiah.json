@@ -35,7 +35,15 @@
           "where": "body[1]",
           "text": "The heights they trusted were the very thing that deceived them.",
           "issue": "Obad 1:3 says 'the pride of your heart has deceived you'; the heights are where Edom lives and the ground of its boast, not the deceiver. The sentence before already says it right.",
-          "suggestedFix": "Their pride, fed by the heights they trusted, is what deceived them."
+          "suggestedFix": "Their pride, fed by the heights they trusted, is what deceived them.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Pride is the deceiver; the heights 'only fed that pride'; Obad 1:3 read",
+              "by": "opus",
+              "at": "2026-12-16T00:23:05.029Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -355,7 +363,15 @@
           "where": "claims[2]",
           "text": "from the Negev to Zarephath, including exiles from Jerusalem who are in Sepharad",
           "issue": "Obad 1:20 has two groups: Israel's exiles possess Canaanite land as far as Zarephath; Jerusalem's exiles in Sepharad possess the cities of the Negev.",
-          "suggestedFix": "The exiles of Israel will possess the land as far as Zarephath, and the exiles from Jerusalem in Sepharad will possess the cities of the Negev."
+          "suggestedFix": "The exiles of Israel will possess the land as far as Zarephath, and the exiles from Jerusalem in Sepharad will possess the cities of the Negev.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[2] now splits the two groups: Israel's exiles to Zarephath, Jerusalem's exiles in Sepharad the Negev cities, as body[2] already had; Obad 1:19-20 read",
+              "by": "opus",
+              "at": "2026-12-16T00:23:05.516Z"
+            }
+          }
         }
       ],
       "outside": [

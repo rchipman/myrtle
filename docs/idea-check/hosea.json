@@ -35,7 +35,15 @@
           "where": "deeper[1]",
           "text": "Hosea was also the first name of Joshua",
           "issue": "Num 13:16 names him 'Hoshea'; the point is that the Hebrew name is the same, which the English spellings hide.",
-          "suggestedFix": "Hosea's Hebrew name, Hoshea, was also the first name of Joshua son of Nun (Num 13:16), before Moses called him Joshua."
+          "suggestedFix": "Hosea's Hebrew name, Hoshea, was also the first name of Joshua son of Nun (Num 13:16), before Moses called him Joshua.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now says Hoshea, the Hebrew form of Hosea's name, was Joshua's first name; Num 13:16 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:37.214Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -227,14 +235,30 @@
           "where": "deeper[0]",
           "text": "does not say him about the other two",
           "issue": "Garbled sentence. Hos 1:3 says she 'bore him a son'; 1:6 and 1:8 say only that she gave birth.",
-          "suggestedFix": "The text says Gomer bore the first son 'to him' (Hos 1:3) but does not say that of the other two (1:6, 1:8)."
+          "suggestedFix": "The text says Gomer bore the first son 'to him' (Hos 1:3) but does not say that of the other two (1:6, 1:8).",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "deeper[0] already reads cleanly: Gomer bore the first son to Hosea, not said of the other two; Hos 1:3, 6, 8 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:37.758Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[1]",
           "text": "There a prophet praises Jehu for it",
           "issue": "In 2 Kgs 9:6-10 a young prophet commissions the purge; the commendation in 2 Kgs 10:30 is spoken by the LORD, with no prophet named.",
-          "suggestedFix": "There a prophet commissions it (2 Kgs 9:6-10) and the LORD commends Jehu for it (2 Kgs 10:30)."
+          "suggestedFix": "There a prophet commissions it (2 Kgs 9:6-10) and the LORD commends Jehu for it (2 Kgs 10:30).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now a prophet sends Jehu to do it and the LORD commends him; 2 Kgs 9:6-10, 10:30 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:38.298Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -558,14 +582,30 @@
           "where": "body[1]",
           "text": "So Hosea bought her back",
           "issue": "Hos 3:2 says 'I bought her'; 'back' (also in the card) assumes the unnamed woman is Gomer, which claims[4] marks as debated but the body does not mention.",
-          "suggestedFix": "So Hosea bought her. Most readers take her to be Gomer, though chapter 3 does not name her. (Also drop 'back' in the card.)"
+          "suggestedFix": "So Hosea bought her. Most readers take her to be Gomer, though chapter 3 does not name her. (Also drop 'back' in the card.)",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'bought her back' became 'bought her' plus one clause that most take her to be Gomer though ch. 3 does not name her; card and heads[0] drop 'back' too; Hos 3:1-3 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:38.833Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[0]",
           "text": "Jeremiah describes families baking cakes for the Queen of Heaven",
           "issue": "Jer 7:18 and 44:19 speak of cakes for the Queen of Heaven but never call them raisin cakes, so they do not show raisin cakes 'in other places'.",
-          "suggestedFix": "Cakes also appear as offerings to other gods: Jeremiah describes families baking cakes for the Queen of Heaven (Jer 7:18; 44:19), though they are not called raisin cakes there."
+          "suggestedFix": "Cakes also appear as offerings to other gods: Jeremiah describes families baking cakes for the Queen of Heaven (Jer 7:18; 44:19), though they are not called raisin cakes there.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "deeper[0] now attributes the comparison to Ellicott and no longer calls Jeremiah's cakes raisin cakes; Jer 7:18 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:39.369Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1014,14 +1054,30 @@
           "where": "claims[12]",
           "text": "which was broken to pieces",
           "issue": "Hos 8:6 predicts the calf 'will be broken to pieces'; it does not report it. The claim is also plain text, so 'consensus' with only a Wikipedia source is the wrong layer.",
-          "suggestedFix": "Relabel as scripture with refs Hos 8:5-6: 'Hosea says the calf of Samaria will be broken to pieces.'"
+          "suggestedFix": "Relabel as scripture with refs Hos 8:5-6: 'Hosea says the calf of Samaria will be broken to pieces.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[12] now scripture, Hos 8:5-6: the calf of Samaria will be broken to pieces (future); both read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:39.895Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[0]",
           "text": "In Samaria a golden calf was worshiped",
           "issue": "Hos 8:5-6 speaks of 'your calf, O Samaria'; Samaria likely names the kingdom and the calf is usually taken as Bethel's (cf. 10:5), and 'golden' is not said in Hosea 8.",
-          "suggestedFix": "Hosea condemns 'the calf of Samaria' (Hos 8:5-6), probably the calf at Bethel."
+          "suggestedFix": "Hosea condemns 'the calf of Samaria' (Hos 8:5-6), probably the calf at Bethel.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'In Samaria a golden calf was worshiped' became 'God rejects the calf of Samaria, probably the calf at Bethel'; Hos 8:5-6, 10:5 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:40.439Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1248,21 +1304,45 @@
           "where": "body[0]",
           "text": "wept for his blessing at Bethel",
           "issue": "Hos 12:4 links the weeping to the wrestling with the angel (Peniel, Gen 32) and then says he found God at Bethel; the body merges them.",
-          "suggestedFix": "...he wrestled with the angel, wept and sought his favor, and found God at Bethel."
+          "suggestedFix": "...he wrestled with the angel, wept and sought his favor, and found God at Bethel.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Weeping now goes with the wrestling, then he found God at Bethel; Hos 12:3-4, Gen 32:26 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:40.980Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[0]",
           "text": "Israel should be like him",
           "issue": "Hos 12:2 opens with a charge to punish Jacob according to his ways; whether Jacob is a model or a warning is read differently. The call in 12:6 does not say 'be like him'.",
-          "suggestedFix": "Hosea uses Jacob's story to call Israel back: return to your God, maintain love and justice..."
+          "suggestedFix": "Hosea uses Jacob's story to call Israel back: return to your God, maintain love and justice...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'Israel should be like him' became 'Hosea uses Jacob's story to call Israel back'; Hos 12:2-6 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:41.545Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[1]",
           "text": "which Genesis does not say",
           "issue": "Gen 32:26 does have Jacob demanding a blessing; only the weeping is new in Hosea.",
-          "suggestedFix": "Hosea adds that he wept, which Genesis does not mention."
+          "suggestedFix": "Hosea adds that he wept, which Genesis does not mention.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now only the weeping is new in Hosea; Gen 32:26, Hos 12:4 read",
+              "by": "opus",
+              "at": "2026-12-16T00:21:42.082Z"
+            }
+          }
         }
       ],
       "outside": [

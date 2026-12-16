@@ -131,7 +131,15 @@
           "where": "deeper[1]",
           "text": "Jonah's sailors and the king of Nineveh say the same",
           "issue": "In Jonah 1:6 it is the ship's captain, not the sailors, who says 'Perhaps this God will consider us'; the king's 'Who knows?' is Jonah 3:9.",
-          "suggestedFix": "Jonah's ship captain (Jonah 1:6) and the king of Nineveh (Jonah 3:9) say the same."
+          "suggestedFix": "Jonah's ship captain (Jonah 1:6) and the king of Nineveh (Jonah 3:9) say the same.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Sailors became the ship captain (Jonah 1:6), king at Jonah 3:9; both read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:05.239Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -265,14 +273,30 @@
           "where": "body[2]",
           "text": "So he tells the faithful to wait for him",
           "issue": "Zeph 3:8 does not name 'the faithful'; who is told to wait, and whether it is threat or promise, is read both ways (as deeper[2] itself says).",
-          "suggestedFix": "So he says, Wait for me, words the faithful can hold on to."
+          "suggestedFix": "So he says, Wait for me, words the faithful can hold on to.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'tells the faithful to wait for him' became 'So he says, Wait for me'; deeper[2] keeps the threat-or-promise reading; Zeph 3:5-8 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:05.764Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "claims[3]",
           "text": "Ezekiel 22:25-28 repeats Zephaniah's list",
           "issue": "Refs give only Ezekiel; the comparison needs Zeph 3:3-4 too, and 'repeats' implies borrowing, which is a scholarly inference rather than what the text says.",
-          "suggestedFix": "refs: Ezek 22:25-28, Zeph 3:3-4; 'Ezekiel 22:25-28 gives a very similar list of failed princes, priests and prophets.'"
+          "suggestedFix": "refs: Ezek 22:25-28, Zeph 3:3-4; 'Ezekiel 22:25-28 gives a very similar list of failed princes, priests and prophets.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[3] now 'gives a very similar list', refs Ezek 22:25-28 and Zeph 3:3-4; both read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:06.268Z"
+            }
+          }
         }
       ],
       "outside": [],

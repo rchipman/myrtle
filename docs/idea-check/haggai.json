@@ -35,7 +35,15 @@
           "where": "claims[3].position[0]",
           "text": "wrote to the Persian court, so the work stopped",
           "issue": "The refs (Ezra 4:4-5, 4:24) speak of discouragement and hired counselors; the letters in Ezra 4:6-23 are addressed to Xerxes and Artaxerxes, later kings, and concern the city walls. deeper[0] ('wrote to the Persian king') has the same looseness.",
-          "suggestedFix": "Ezra 4 says the people of the land discouraged the builders and hired counselors against them, so the work stopped until the second year of Darius (Ezra 4:4-5, 24)."
+          "suggestedFix": "Ezra 4 says the people of the land discouraged the builders and hired counselors against them, so the work stopped until the second year of Darius (Ezra 4:4-5, 24).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[3] position and deeper[0] now say the people of the land discouraged the builders and hired counselors, not that they wrote to the court; Ezra 4:4-6, 4:24 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:49.380Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -166,7 +174,15 @@
           "where": "deeper[2]",
           "text": "After, the book calls them \"the remnant,\"",
           "issue": "True of 1:12, 1:14 and 2:2, but Hag 2:14 again says 'this people and this nation', so the book does not drop the phrase after the people obey.",
-          "suggestedFix": "After they obey, Haggai calls them 'the remnant of the people' (1:12, 14; 2:2), the word the earlier prophets used for the faithful few who would survive and return."
+          "suggestedFix": "After they obey, Haggai calls them 'the remnant of the people' (1:12, 14; 2:2), the word the earlier prophets used for the faithful few who would survive and return.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[2] now 'After they obey, Haggai calls them the remnant of the people (1:12, 14; 2:2)', no claim the phrase is dropped; Hag 1:12-14, 2:2, 2:14 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:49.950Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -326,7 +342,15 @@
           "where": "body[1]",
           "text": "Living beside the holy place had not made them holy.",
           "issue": "Hag 2:14 speaks of what they offer 'there' (their sacrifices), not of living near the holy place; the temple still lay in ruins. One reading among several, stated as the lesson.",
-          "suggestedFix": "Many readers take it to mean that offering sacrifices at the altar had not made them holy while God's house lay neglected."
+          "suggestedFix": "Many readers take it to mean that offering sacrifices at the altar had not made them holy while God's house lay neglected.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Last sentence of body[1] now hedged: many readers take it that their offerings had not made them holy while God's house lay in ruins; Hag 2:14 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:50.463Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -407,7 +431,15 @@
           "where": "deeper[0]",
           "text": "After the temple work he disappears from the record",
           "issue": "Zerubbabel is not named when the temple is finished and dedicated (Ezra 6:14-16), though Zech 4:9 promised his hands would complete it; he vanishes before the work ends.",
-          "suggestedFix": "He is not mentioned when the temple is finished (Ezra 6:14-15), and no one knows what became of him."
+          "suggestedFix": "He is not mentioned when the temple is finished (Ezra 6:14-15), and no one knows what became of him.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[0] now 'He is not named when the temple is finished (Ezra 6:14-15)'; Ezra 6:14-16 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:51.032Z"
+            }
+          }
         }
       ],
       "outside": [

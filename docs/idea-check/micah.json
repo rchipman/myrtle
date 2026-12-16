@@ -130,7 +130,15 @@
           "where": "body[0]",
           "text": "a string of small towns",
           "issue": "Lachish (Mic 1:13) was a major fortified city of Judah, where Sennacherib himself camped (2 Kgs 18:14; cf. 2 Chr 11:5-9), not a small town.",
-          "suggestedFix": "a string of towns in the Shephelah, from villages to the fortress city of Lachish"
+          "suggestedFix": "a string of towns in the Shephelah, from villages to the fortress city of Lachish",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'small towns' became 'towns', and Lachish is now 'the fortress city of Lachish'; Mic 1:13, 2 Kgs 18:14 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:00.968Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -267,7 +275,15 @@
           "where": "claims[6]",
           "text": "Jeremiah 26 takes place at the beginning of the reign of Jehoiakim",
           "issue": "Labelled consensus with a Wikipedia source, but Jer 26:1 states this directly.",
-          "suggestedFix": "Relabel as scripture with refs ['Jer 26:1'] and drop the Wikipedia source."
+          "suggestedFix": "Relabel as scripture with refs ['Jer 26:1'] and drop the Wikipedia source.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[6] relabelled scripture with ref Jer 26:1; the Wikipedia source kept on the claim since the brief bars removing sources; Jer 26:1 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:01.500Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -320,7 +336,15 @@
           "where": "body[1]",
           "text": "a line found only in Micah",
           "issue": "Mic 4:4 is absent from Isaiah 2, but the image of each man under his own vine and fig tree also appears in 1 Kgs 4:25 and Zech 3:10.",
-          "suggestedFix": "Then comes a line that Isaiah's version lacks: each man will sit under his own vine and fig tree..."
+          "suggestedFix": "Then comes a line that Isaiah's version lacks: each man will sit under his own vine and fig tree...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'a line found only in Micah' became 'a line that Isaiah's version lacks'; Mic 4:3-4, Isa 2:4-5, 1 Kgs 4:25 read",
+              "by": "opus",
+              "at": "2026-12-16T00:24:02.035Z"
+            }
+          }
         }
       ],
       "outside": [
