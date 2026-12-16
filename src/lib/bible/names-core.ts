@@ -94,6 +94,38 @@ export function markNames(
 }
 
 /**
+ * Whether a verse names a place as a place, for counting where a book's
+ * story stands (place-matcher-false-hits). The index tags a place by its
+ * Greek or Hebrew word, so a person's by-name tags it too: "Mary
+ * Magdalene" as Magadan, "a Roman citizen" as Rome, "Jesus of Nazareth"
+ * as Nazareth. Those say who someone is, not where the story is. A
+ * people's name ("the Egyptians", "the Philistines") still counts, and so
+ * does a place said on its own beside a by-name.
+ */
+const BY_NAMES: Record<string, readonly string[]> = {
+  arimathea: ["Joseph of Arimathea"],
+  magadan: ["Magdalene"],
+  nazareth: ["Jesus of Nazareth", "Jesus the Nazarene", "Nazarene"],
+  rome: ["Roman"],
+};
+
+const wholeWord = (form: string) =>
+  new RegExp(`(?<![\\p{L}\\p{N}])${escape(form)}(?![\\p{L}\\p{N}])`, "gu");
+
+export function namesPlace(
+  text: string,
+  placeId: string,
+  placeForms: readonly string[],
+): boolean {
+  const byNames = BY_NAMES[placeId];
+  if (!byNames) return true;
+  const rest = byNames.reduce((t, n) => t.replace(wholeWord(n), " "), text);
+  // No by-name here: the tag stands as the index has it.
+  if (rest === text) return true;
+  return placeForms.some((f) => wholeWord(f).test(rest));
+}
+
+/**
  * Who and what a chapter only speaks of (Rob, 2026-12-07: "a distinction
  * between who is actually present in the story and who they are talking
  * about"). For each entry, the verses where it is named only inside quoted

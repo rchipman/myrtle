@@ -15,6 +15,7 @@ import {
 } from "@/lib/bible/names";
 import { getPortrait, namePortrait, speakerPortrait } from "@/lib/art";
 import { getChapter } from "@/lib/bible/text";
+import { namesPlace } from "@/lib/bible/names-core";
 import { GOD_LABEL } from "@/lib/speech-tags";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import {
@@ -410,11 +411,15 @@ function counted(bookId: string, osis: string, chapters: number) {
   for (let c = 1; c <= chapters; c++) {
     const here = new Map<string, number>();
     placeChapters.push(here);
-    for (const ids of Object.values(chapterNames(osis, c)))
+    const verses = getChapter("BSB", osis, c).verses;
+    for (const [v, ids] of Object.entries(chapterNames(osis, c)))
       for (const id of new Set(ids)) {
         const e = nameEntry(id);
         if (e?.kind === "person") add(people, id, 1);
-        else if (e?.kind === "place") {
+        else if (
+          e?.kind === "place" &&
+          namesPlace(verses[Number(v) - 1]?.text ?? "", id, nameForms(id))
+        ) {
           add(places, id, 1);
           add(here, id, 1);
         }
@@ -485,6 +490,10 @@ export function bookTally(
     trail: withNotes(trailOf(placeChapters, osis), bookId),
   };
 }
+
+/** A book's trail before its notes and skips, for checking trail files. */
+export const rawTrail = (bookId: string, osis: string, chapters: number) =>
+  trailOf(counted(bookId, osis, chapters).placeChapters, osis);
 
 export type BibleTally = Omit<BookTally, "voices" | "echoes" | "trail"> & {
   /** The Old Testament books the New points back to most, and the reverse. */

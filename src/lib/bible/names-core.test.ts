@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { markNames, namesOf, spokenOf } from "./names-core";
+import { markNames, namesOf, namesPlace, spokenOf } from "./names-core";
 
 const FORMS: Record<string, string[]> = {
   isaac: ["Isaac"],
@@ -157,5 +157,42 @@ describe("spokenOf, those spoken to after 'you,'", () => {
       forms,
     );
     expect(out.get("abraham")).toEqual(new Set([58]));
+  });
+});
+
+describe("namesPlace", () => {
+  const p = (text: string, id: string, form: string) =>
+    namesPlace(text, id, [form]);
+  it("drops a person's by-name", () => {
+    expect(p("Is it lawful to flog a Roman citizen?", "rome", "Rome")).toBe(
+      false,
+    );
+    expect(
+      p("Among them were Mary Magdalene and Mary.", "magadan", "Magadan"),
+    ).toBe(false);
+    expect(
+      p(
+        "Jesus of Nazareth was a man accredited by God",
+        "nazareth",
+        "Nazareth",
+      ),
+    ).toBe(false);
+    expect(
+      p("Joseph of Arimathea asked for the body", "arimathea", "Arimathea"),
+    ).toBe(false);
+  });
+  it("keeps the place said on its own, and a people's name", () => {
+    expect(p("When we came to Rome, Paul was allowed", "rome", "Rome")).toBe(
+      true,
+    );
+    expect(
+      p("Jesus of Nazareth went down to Nazareth", "nazareth", "Nazareth"),
+    ).toBe(true);
+    expect(p("The Egyptians worked them ruthlessly.", "egypt", "Egypt")).toBe(
+      true,
+    );
+    expect(
+      p("the field of Joshua of Beth-shemesh", "beth-shemesh", "Beth-shemesh"),
+    ).toBe(true);
   });
 });
