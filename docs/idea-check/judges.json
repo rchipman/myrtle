@@ -41,7 +41,13 @@
               "action": "fixed",
               "note": "claims[1] refs now Judg 1:11-13 (1:11 names Kiriath-sepher as Debir); read",
               "by": "opus",
-              "at": "2026-12-15T23:53:58.992Z"
+              "at": "2026-12-15T23:53:58.992Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Judg 1:11 names Debir (formerly Kiriath-sepher) and 1:12-13 the city; refs 1:11-13 right.",
+                "at": "2026-12-16T00:03:04.361Z"
+              }
             }
           }
         }
@@ -218,7 +224,13 @@
               "action": "fixed",
               "note": "'the yearly tribute' now 'Israel's tribute'; Judg 3:15-18 read",
               "by": "opus",
-              "at": "2026-12-15T23:53:59.681Z"
+              "at": "2026-12-15T23:53:59.681Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Judg 3:15-18 gives no 'yearly'; 'Israel's tribute' is accurate.",
+                "at": "2026-12-16T00:03:04.920Z"
+              }
             }
           }
         },
@@ -233,7 +245,13 @@
               "action": "fixed",
               "note": "'the City of Palms near Jericho' now 'the City of Palms, that is, Jericho'; Judg 3:13, Deut 34:3 read",
               "by": "opus",
-              "at": "2026-12-15T23:54:00.186Z"
+              "at": "2026-12-15T23:54:00.186Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Judg 3:13 and Deut 34:3 (Jericho, the City of Palms) support 'that is, Jericho'.",
+                "at": "2026-12-16T00:03:05.501Z"
+              }
             }
           }
         }
@@ -351,7 +369,13 @@
               "action": "stale",
               "note": "deeper[2] already adds: in 1 Samuel the Hebrew text reads Bedan; the BSB follows Greek copies that read Barak; 1Sam 12:11 read",
               "by": "opus",
-              "at": "2026-12-15T23:54:00.700Z"
+              "at": "2026-12-15T23:54:00.700Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "stale confirmed: deeper[2] already says the Hebrew of 1 Sam 12:11 reads Bedan and the BSB follows Greek copies that read Barak.",
+                "at": "2026-12-16T00:03:06.055Z"
+              }
             }
           }
         }
@@ -435,7 +459,13 @@
               "action": "stale",
               "note": "body[1] already lists Machir: Ephraim, Benjamin, Machir, Zebulun, Naphtali and Issachar; Judg 5:14-15 read",
               "by": "opus",
-              "at": "2026-12-15T23:54:01.200Z"
+              "at": "2026-12-15T23:54:01.200Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "stale confirmed: body[1] already lists Ephraim, Benjamin, Machir, Zebulun, Naphtali, Issachar (Judg 5:14-15).",
+                "at": "2026-12-16T00:03:06.616Z"
+              }
             }
           }
         }
@@ -536,7 +566,13 @@
               "action": "fixed",
               "note": "now the angel touches the offering with his staff and fire flares from the rock; Judg 6:21 read",
               "by": "opus",
-              "at": "2026-12-15T23:54:01.665Z"
+              "at": "2026-12-15T23:54:01.665Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Judg 6:21: the angel touched the offering with his staff and fire flared from the rock; new text says exactly that (Qwen's 'rock omitted' is wrong).",
+                "at": "2026-12-16T00:03:07.178Z"
+              }
             }
           }
         }
@@ -1070,7 +1106,13 @@
               "action": "fixed",
               "note": "Samuel no longer called a Nazirite: 'Hannah makes a similar lifelong no-razor vow for Samuel (1Sam 1:11)'; 1Sam 1:11 read",
               "by": "opus",
-              "at": "2026-12-15T23:54:02.137Z"
+              "at": "2026-12-15T23:54:02.137Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "1 Sam 1:11 has the lifelong no-razor vow without the word Nazirite; text now says so; Num 6:1-8 kept for Samson.",
+                "at": "2026-12-16T00:03:07.749Z"
+              }
             }
           }
         },
@@ -1085,7 +1127,13 @@
               "action": "fixed",
               "note": "Judg 14:4 now tied to his wish to marry a Philistine, not the honey or feast; Judg 14:1-4 read",
               "by": "opus",
-              "at": "2026-12-15T23:54:02.611Z"
+              "at": "2026-12-15T23:54:02.611Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Judg 14:1-4: verse 4 refers to Samson's wish for a Philistine wife; text now ties it so (Qwen misread the finding).",
+                "at": "2026-12-16T00:03:08.296Z"
+              }
             }
           }
         }
@@ -1355,7 +1403,13 @@
               "action": "fixed",
               "note": "'collapses at the door and dies' now 'collapses at the door. When the Levite tells her to get up, there is no answer.'; claims[1] keeps 'she died' on Judg 20:5; Judg 19:26-28, 20:5 read",
               "by": "opus",
-              "at": "2026-12-15T23:54:03.081Z"
+              "at": "2026-12-15T23:54:03.081Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Judg 19:26-28: collapsed, 'no response'; claim keeps 'she died' on Judg 20:5; new text is accurate.",
+                "at": "2026-12-16T00:03:08.871Z"
+              }
             }
           }
         }

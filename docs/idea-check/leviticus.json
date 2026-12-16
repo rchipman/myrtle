@@ -312,7 +312,13 @@
               "action": "fixed",
               "note": "card 'a handful of flour' now 'a little fine flour', matching body[2]; Lev 5:11-12 read (a tenth of an ephah brought, a handful burned)",
               "by": "opus",
-              "at": "2026-12-15T23:51:26.837Z"
+              "at": "2026-12-15T23:51:26.837Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lev 5:11-12: a tenth of an ephah of fine flour is brought; 'a little fine flour' on the card matches body.",
+                "at": "2026-12-16T00:02:48.533Z"
+              }
             }
           }
         },
@@ -327,7 +333,13 @@
               "action": "fixed",
               "note": "substitution now 'Many readers take this to mean...'; Lev 1:4 read (accepted on his behalf)",
               "by": "opus",
-              "at": "2026-12-15T23:51:27.293Z"
+              "at": "2026-12-15T23:51:27.293Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lev 1:4 says accepted on his behalf; substitution is hedged as 'Many readers take this to mean', fair.",
+                "at": "2026-12-16T00:02:49.071Z"
+              }
             }
           }
         },
@@ -342,7 +354,13 @@
               "action": "fixed",
               "note": "Luke's offering now tied to Leviticus 12, a mother who cannot afford a lamb; Lev 12:6-8 added to whereToRead; Lev 12:6-8, 5:7, Luke 2:22-24 read",
               "by": "opus",
-              "at": "2026-12-15T23:51:27.753Z"
+              "at": "2026-12-15T23:51:27.753Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Luke 2:24 is the Lev 12:8 provision for a mother who cannot afford a lamb; text and whereToRead (Lev 12:6-8 inserted, Luke shifted to [2]) are correct, so the two mechanical whereToRead flags are the same point.",
+                "at": "2026-12-16T00:02:49.609Z"
+              }
             }
           }
         }
@@ -541,7 +559,13 @@
               "action": "stale",
               "note": "body[2] already reads: enters the camp, stays outside the tent a week, offerings on the eighth day; Lev 14:8-10 read, it matches",
               "by": "opus",
-              "at": "2026-12-15T23:51:28.209Z"
+              "at": "2026-12-15T23:51:28.209Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "stale confirmed: Lev 14:8-10 (enter camp, outside tent seven days, offerings on the eighth) matches the existing body[1].",
+                "at": "2026-12-16T00:02:50.179Z"
+              }
             }
           }
         },
@@ -556,7 +580,13 @@
               "action": "fixed",
               "note": "now 'which many readers understand the law to make unclean (compare Lev 5:3)'; Lev 5:3, Mark 1:41 read",
               "by": "opus",
-              "at": "2026-12-15T23:51:28.662Z"
+              "at": "2026-12-15T23:51:28.662Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lev 5:3 supports 'compare Lev 5:3'; hedge 'many readers understand the law to make unclean' is fair.",
+                "at": "2026-12-16T00:02:50.722Z"
+              }
             }
           }
         }
@@ -638,7 +668,13 @@
               "action": "fixed",
               "note": "no longer a follow-up: 'a lawyer who quotes these same two commands asks Jesus: who is my neighbor?'; Luke 10:25-29 read",
               "by": "opus",
-              "at": "2026-12-15T23:51:29.115Z"
+              "at": "2026-12-15T23:51:29.115Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Luke 10:25-29: the lawyer quotes the two commands and then asks who is his neighbor; 'a follow-up' is gone.",
+                "at": "2026-12-16T00:02:51.267Z"
+              }
             }
           }
         }
@@ -702,7 +738,13 @@
               "action": "fixed",
               "note": "added Lev 23:15-16 (the fifty days to the offering of new grain) to claims[3] refs beside Acts 2:1-4; both read",
               "by": "opus",
-              "at": "2026-12-15T23:51:29.563Z"
+              "at": "2026-12-15T23:51:29.563Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lev 23:15-16 counts the fifty days to the new-grain offering, supporting Weeks = Pentecost; ref added correctly.",
+                "at": "2026-12-16T00:02:51.801Z"
+              }
             }
           }
         }

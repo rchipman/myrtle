@@ -100,7 +100,13 @@
               "action": "fixed",
               "note": "now 'David mourns Abner and punishes Ish-bosheth's killers'; 2Sam 3:31-39 and 4:9-12 read",
               "by": "opus",
-              "at": "2026-12-15T23:56:03.748Z"
+              "at": "2026-12-15T23:56:03.748Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Sam 3:31-35 David mourns Abner; 4:9-12 David has Ish-bosheth's killers executed (Qwen wrong: the text says they were killed); no mourning for Ish-bosheth claimed.",
+                "at": "2026-12-16T00:03:16.078Z"
+              }
             }
           }
         }
@@ -522,7 +528,13 @@
               "action": "fixed",
               "note": "body[2] now 'gathers the bones of Saul, Jonathan and the seven, and buries Saul and Jonathan in the family tomb of Kish'; card's 'until David buries them' now 'until David gathers their bones'; 2Sam 21:12-14 read",
               "by": "opus",
-              "at": "2026-12-15T23:56:04.414Z"
+              "at": "2026-12-15T23:56:04.414Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Sam 21:13-14: bones of the seven gathered, only Saul and Jonathan buried in Kish's tomb; body, claims and card all aligned.",
+                "at": "2026-12-16T00:03:16.646Z"
+              }
             }
           }
         },
@@ -537,7 +549,13 @@
               "action": "fixed",
               "note": "claims[4] now 'David gathered the bones of Saul, Jonathan and the seven, and buried Saul and Jonathan in Kish's tomb. After that God answered...'; 2Sam 21:13-14 read",
               "by": "opus",
-              "at": "2026-12-15T23:56:04.881Z"
+              "at": "2026-12-15T23:56:04.881Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Same 2 Sam 21:13-14 point; claims[4] now says gathered and buried Saul and Jonathan, accurate.",
+                "at": "2026-12-16T00:03:17.175Z"
+              }
             }
           }
         },
@@ -552,7 +570,13 @@
               "action": "fixed",
               "note": "card now 'die because Saul broke Israel's oath'; 2Sam 21:2 read",
               "by": "opus",
-              "at": "2026-12-15T23:56:05.346Z"
+              "at": "2026-12-15T23:56:05.346Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Sam 21:2: Israel's oath to the Gibeonites, broken by Saul; card 'Saul broke Israel's oath' is right.",
+                "at": "2026-12-16T00:03:17.708Z"
+              }
             }
           }
         }

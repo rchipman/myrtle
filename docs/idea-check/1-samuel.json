@@ -41,7 +41,13 @@
               "action": "fixed",
               "note": "relabeled scripture with refs Lev 24:5-9 (twelve loaves v5, every Sabbath v8, Aaron and sons v9 read); wikipedia-showbread kept since the brief says not to remove sources",
               "by": "opus",
-              "at": "2026-12-15T23:55:39.405Z"
+              "at": "2026-12-15T23:55:39.405Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Lev 24:5-9 states twelve loaves, every Sabbath, Aaron and sons; scripture label correct (Wikipedia kept per brief, harmless).",
+                "at": "2026-12-16T00:03:12.134Z"
+              }
             }
           }
         }
@@ -168,7 +174,13 @@
               "action": "stale",
               "note": "claims[6] positions no longer mention Shiloh or 'born to serve'; nothing to fix",
               "by": "opus",
-              "at": "2026-12-15T23:55:39.872Z"
+              "at": "2026-12-15T23:55:39.872Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "stale confirmed: claims[6] positions no longer mention Shiloh or 'born to serve'; Shiloh only appears correctly in the body.",
+                "at": "2026-12-16T00:03:12.711Z"
+              }
             }
           }
         }
@@ -428,7 +440,13 @@
               "action": "fixed",
               "note": "now 'David is not used to Saul's armor and cannot walk in it, so he takes it off.'; 1Sam 17:38-39 read",
               "by": "opus",
-              "at": "2026-12-15T23:55:40.338Z"
+              "at": "2026-12-15T23:55:40.338Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "1 Sam 17:39: David was not accustomed to the armor; text matches; claim 'In the Hebrew text' is correct for 2 Sam 21:19.",
+                "at": "2026-12-16T00:03:13.259Z"
+              }
             }
           }
         },
@@ -443,7 +461,13 @@
               "action": "fixed",
               "note": "claim now 'In the Hebrew text, 2 Samuel 21:19 says Goliath of Gath was killed by Elhanan'; BSB 2Sam 21:19 reads 'the brother of Goliath', and position 1 already says the BSB follows 1 Chr 20:5",
               "by": "opus",
-              "at": "2026-12-15T23:55:40.808Z"
+              "at": "2026-12-15T23:55:40.808Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "BSB 2 Sam 21:19 says 'brother of Goliath'; claim now says 'In the Hebrew text' and position[0] already says the BSB follows 1 Chr 20:5 (Qwen's miss is already covered).",
+                "at": "2026-12-16T00:03:13.822Z"
+              }
             }
           }
         }
@@ -607,7 +631,13 @@
               "action": "fixed",
               "note": "now 'They take meat for themselves, even before the fat is burned to God'; 1Sam 2:13-17 read",
               "by": "opus",
-              "at": "2026-12-15T23:55:41.268Z"
+              "at": "2026-12-15T23:55:41.268Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "1 Sam 2:15 'Even before the fat was burned' and 2:14 the fork; 'best meat' removed, nothing wrong remains (Qwen's fork point is not an error: the BSB has the meat fork).",
+                "at": "2026-12-16T00:03:14.395Z"
+              }
             }
           }
         }
@@ -996,7 +1026,13 @@
               "action": "fixed",
               "note": "relabeled scripture with refs 2Sam 3:3, 1Chr 3:1 (both read); wikipedia-abigail kept",
               "by": "opus",
-              "at": "2026-12-15T23:55:41.730Z"
+              "at": "2026-12-15T23:55:41.730Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Sam 3:3 and 1 Chr 3:1 both give Abigail's son (Chileab / Daniel); scripture label with refs correct.",
+                "at": "2026-12-16T00:03:14.969Z"
+              }
             }
           }
         }
@@ -1485,7 +1521,13 @@
               "action": "fixed",
               "note": "now 'The Israelite camp before the defeat in chapter 4 was also called Ebenezer (1 Sam 4:1). The name turns a memory of defeat into a memory of help.' Neutral on whether it is the same site; 1Sam 4:1, 7:12 read",
               "by": "opus",
-              "at": "2026-12-15T23:55:42.198Z"
+              "at": "2026-12-15T23:55:42.198Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "1 Sam 4:1 has Israel camped at Ebenezer; text no longer asserts it is the same site as 7:12; claims[6] already says site uncertain.",
+                "at": "2026-12-16T00:03:15.522Z"
+              }
             }
           }
         }

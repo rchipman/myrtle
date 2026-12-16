@@ -725,7 +725,13 @@
               "action": "fixed",
               "note": "claim changed since check but position[1] still said '2 Kings 8:26 calls her a daughter of Omri'; now 'In Hebrew ... a daughter of Omri, which can also mean granddaughter, as the BSB has it'; position[0] cites 2 Kings 8:18 in text (positions carry no refs field); 2Kgs 8:18, 8:26 read",
               "by": "opus",
-              "at": "2026-12-15T23:56:47.961Z"
+              "at": "2026-12-15T23:56:47.961Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Kgs 8:18 Ahab's daughter; 8:26 Hebrew 'daughter of Omri', BSB 'granddaughter'; text now says so correctly.",
+                "at": "2026-12-16T00:03:19.917Z"
+              }
             }
           }
         }
@@ -969,7 +975,13 @@
               "action": "fixed",
               "note": "claim changed since check but position[0] still credited the conquest to Shalmaneser in the Bible; now 'The Bible names Shalmaneser as the king who besieged Samaria (2 Kings 17:3; 18:9), the Babylonian Chronicle credits him with taking it'; 2Kgs 17:3-6, 18:9-11 read",
               "by": "opus",
-              "at": "2026-12-15T23:56:48.435Z"
+              "at": "2026-12-15T23:56:48.435Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Kgs 17:3 and 18:9 name Shalmaneser for the attack and siege; text no longer says the Bible credits him with the capture (17:6, 18:10 say only 'the king of Assyria').",
+                "at": "2026-12-16T00:03:20.497Z"
+              }
             }
           }
         }
@@ -1493,7 +1505,13 @@
               "action": "fixed",
               "note": "card now 'During temple repairs the high priest finds a lost book of the law.'; 2Kgs 22:8 read",
               "by": "opus",
-              "at": "2026-12-15T23:56:48.906Z"
+              "at": "2026-12-15T23:56:48.906Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "2 Kgs 22:8: Hilkiah the high priest finds the book; card now says the high priest; body already did.",
+                "at": "2026-12-16T00:03:21.077Z"
+              }
             }
           }
         }

@@ -62,7 +62,13 @@
               "action": "fixed",
               "note": "deeper[0] now 'In Hebrew the Bible calls them the ten words (Deut 4:13; 10:4), which English Bibles usually translate as the Ten Commandments'; claims[3] aligned and Deut 10:4 added; Deut 4:13, 10:4 read (BSB: Ten Commandments)",
               "by": "opus",
-              "at": "2026-12-15T23:52:23.276Z"
+              "at": "2026-12-15T23:52:23.276Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "BSB Deut 4:13 and 10:4 read Ten Commandments; text now says 'In Hebrew... ten words', claims[3] aligned with Deut 10:4 added.",
+                "at": "2026-12-16T00:02:54.583Z"
+              }
             }
           }
         }
@@ -492,7 +498,13 @@
               "action": "fixed",
               "note": "'The Gospels say' now 'Matthew and Luke say'; Mark 1:12-13 read (forty days, no three temptations)",
               "by": "opus",
-              "at": "2026-12-15T23:52:23.913Z"
+              "at": "2026-12-15T23:52:23.913Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Only Matthew and Luke give the three temptations (Mark 1:12-13 has none); 'Matthew and Luke say' is right, nothing else in the idea says 'Gospels'.",
+                "at": "2026-12-16T00:02:55.533Z"
+              }
             }
           }
         }
@@ -666,7 +678,13 @@
               "action": "fixed",
               "note": "card now: debts canceled every seventh year, and Hebrew servants went free after six years of service; Deut 15:1-2, 15:12 read",
               "by": "opus",
-              "at": "2026-12-15T23:52:24.380Z"
+              "at": "2026-12-15T23:52:24.380Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Deut 15:12: servant freed in the seventh year of service; card says six years of service. claims[2] edit is the same point and correct.",
+                "at": "2026-12-16T00:02:56.562Z"
+              }
             }
           }
         },
@@ -681,7 +699,13 @@
               "action": "fixed",
               "note": "body[0] now 'go free in their seventh year of service' (dropped 'too'); claims[2] says 'seventh year of service'; Deut 15:12-14 read",
               "by": "opus",
-              "at": "2026-12-15T23:52:24.834Z"
+              "at": "2026-12-15T23:52:24.834Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Deut 15:12-14: 'their seventh year of service' in body[0]; claims[2] 'seventh year of service' and summary are the same point and correct.",
+                "at": "2026-12-16T00:02:57.459Z"
+              }
             }
           }
         }
@@ -816,7 +840,13 @@
               "action": "fixed",
               "note": "body[2] 'ends in a meal' now 'ends in joy'; card 'shares the feast' now 'rejoices with the Levite and the foreigner'; Deut 26:11 read",
               "by": "opus",
-              "at": "2026-12-15T23:52:25.301Z"
+              "at": "2026-12-15T23:52:25.301Z",
+              "verified": {
+                "ok": true,
+                "by": "sonnet",
+                "note": "Deut 26:11 commands rejoicing, not a meal; 'ends in joy' and 'rejoices with the Levite and the foreigner' match.",
+                "at": "2026-12-16T00:02:58.311Z"
+              }
             }
           }
         }
