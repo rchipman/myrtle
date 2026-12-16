@@ -12,6 +12,7 @@ import {
   journeyCatalog,
   journeyStations,
 } from "@/lib/content/site-content";
+import { guidedArcRanges } from "@/lib/content/reflection-sets";
 import type { JourneyData } from "@/lib/progress/hooks";
 
 export async function GET() {
@@ -21,6 +22,7 @@ export async function GET() {
     awards: journeyAwards(),
     bookEras: journeyBookEras(),
     cardTitles: cardTitles(),
+    reflectArcs: guidedArcRanges(),
   };
   return Response.json(data);
 }

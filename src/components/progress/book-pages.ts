@@ -13,7 +13,6 @@ import {
   arcReflectionKey,
   bookReflectionKey,
   latestAnswers,
-  parseReflectionKey,
   questionKey,
   reflectedSessions,
   wroteUnder,
@@ -26,7 +25,7 @@ const INFO = new Map(BOOKS.map((b) => [bookSlug(b), b]));
 
 export function bookPages(
   state: ProgressState,
-  data: Pick<JourneyData, "catalog" | "awards" | "bookEras">,
+  data: Pick<JourneyData, "catalog" | "awards" | "bookEras" | "reflectArcs">,
   book: string,
   read: Set<number> | undefined,
 ): {
@@ -49,7 +48,12 @@ export function bookPages(
       ? [{ title: a.title, from: a.rule.from, to: a.rule.to }]
       : [],
   );
-  const reflectedOn = chaptersReflected(state, book, info.chapters, parts);
+  const reflectedOn = chaptersReflected(
+    state,
+    book,
+    parts,
+    data.reflectArcs?.[book],
+  );
   const chapters = Array.from(
     { length: info.chapters },
     (_, i): ChapterLine => {
@@ -84,31 +88,26 @@ export function bookPages(
 /**
  * Whether a chapter has been reflected on (book-progress-button, Rob
  * 2026-12-16). Reflections are written per arc ("book-genesis-12") or for
- * the whole book ("book-ruth"), never per chapter, so a chapter takes its
- * arc's: the arc starting at or before it, from the book's parts and from
- * the arcs the reader has written under (guided sets can start arcs no part
- * names). A chapter past a part's end, or in a book with no arcs, takes the
- * book's own closing reflection.
+ * the whole book ("book-ruth"), never per chapter, so a chapter takes the
+ * reflection of the arc it is in, keyed as the chapter reader keys it: the
+ * book's parts (its arc awards), and guided arcs, which join the part that
+ * ends on the same chapter. A chapter in no arc takes the book's own
+ * closing reflection.
  */
 export function chaptersReflected(
   state: ProgressState,
   book: string,
-  chapters: number,
-  parts: BookPart[],
+  parts: Array<{ from: number; to: number }>,
+  guided: Array<{ from: number; to: number }> = [],
 ): (chapter: number) => boolean {
   const notes = reflectedSessions(state);
-  const ends = new Map(parts.map((p) => [p.from, p.to]));
-  const starts = new Set(parts.map((p) => p.from));
-  for (const key of notes) {
-    const r = parseReflectionKey(key);
-    if (r?.book === book && r.from) starts.add(r.from);
-  }
-  const sorted = [...starts].filter((f) => f <= chapters).sort((a, b) => b - a);
+  const arcs = [
+    ...parts,
+    ...guided.filter((g) => !parts.some((p) => p.to === g.to)),
+  ].sort((a, b) => b.from - a.from);
   const whole = wroteUnder(notes, bookReflectionKey(book));
   return (c) => {
-    const from = sorted.find((f) => f <= c);
-    const to = from === undefined ? undefined : ends.get(from);
-    if (from === undefined || (to !== undefined && c > to)) return whole;
-    return wroteUnder(notes, arcReflectionKey(book, from));
+    const arc = arcs.find((a) => a.from <= c && c <= a.to);
+    return arc ? wroteUnder(notes, arcReflectionKey(book, arc.from)) : whole;
   };
 }

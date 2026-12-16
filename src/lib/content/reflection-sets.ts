@@ -54,6 +54,23 @@ function readSet(file: string): GuidedSet {
 }
 
 /** A book's guided sets: the closing one, and one per arc that has a file. */
+/**
+ * Every book's guided arcs, as chapter ranges by book slug: where the reader
+ * reflects, for the chapters' reflected marks (book-progress-button).
+ */
+export function guidedArcRanges(): Record<
+  string,
+  Array<{ from: number; to: number }>
+> {
+  const out: Record<string, Array<{ from: number; to: number }>> = {};
+  if (!existsSync(DIR)) return out;
+  for (const b of getContent().books) {
+    const arcs = bookReflectionSets(b.id, b.osis).arcs;
+    if (arcs.length) out[b.id] = arcs.map(({ from, to }) => ({ from, to }));
+  }
+  return out;
+}
+
 export function bookReflectionSets(
   book: string,
   osis: string,

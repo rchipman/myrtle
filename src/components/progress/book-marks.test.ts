@@ -22,45 +22,46 @@ const parts = [
 
 describe("a chapter's reflected mark", () => {
   it("comes from its arc's reflection", () => {
-    const on = chaptersReflected(
-      wrote("book-genesis-12"),
-      "genesis",
-      50,
-      parts,
-    );
+    const on = chaptersReflected(wrote("book-genesis-12"), "genesis", parts);
     expect(on(11)).toBe(false);
     expect(on(12)).toBe(true);
     expect(on(25)).toBe(true);
     expect(on(26)).toBe(false);
   });
   it("counts a guided question under the arc", () => {
-    const on = chaptersReflected(
-      wrote("book-genesis-1-q2"),
-      "genesis",
-      50,
-      parts,
-    );
+    const on = chaptersReflected(wrote("book-genesis-1-q2"), "genesis", parts);
     expect(on(5)).toBe(true);
   });
   it("takes the book's own reflection outside every arc", () => {
-    const on = chaptersReflected(wrote("book-genesis"), "genesis", 50, parts);
+    const on = chaptersReflected(wrote("book-genesis"), "genesis", parts);
     expect(on(30)).toBe(true);
     expect(on(5)).toBe(false);
   });
   it("in a book with no arcs, is the book's reflection", () => {
-    const on = chaptersReflected(wrote("book-ruth"), "ruth", 4, []);
+    const on = chaptersReflected(wrote("book-ruth"), "ruth", []);
     expect([1, 2, 3, 4].map(on)).toEqual([true, true, true, true]);
   });
-  it("finds arcs only a guided set starts", () => {
-    const on = chaptersReflected(wrote("book-ruth-3"), "ruth", 4, []);
-    expect([1, 2, 3, 4].map(on)).toEqual([false, false, true, true]);
+  it("keeps guided arcs to their own chapters (Ruth's four)", () => {
+    const ruth = [1, 2, 3, 4].map((c) => ({ from: c, to: c }));
+    const on = chaptersReflected(wrote("book-ruth-1"), "ruth", [], ruth);
+    expect([1, 2, 3, 4].map(on)).toEqual([true, false, false, false]);
+  });
+  it("joins a guided arc to the part ending on the same chapter", () => {
+    const guided = [{ from: 3, to: 11 }];
+    const on = chaptersReflected(
+      wrote("book-genesis-1"),
+      "genesis",
+      parts,
+      guided,
+    );
+    expect(on(5)).toBe(true);
   });
   it("ignores another book and empty notes", () => {
     const s = {
       ...wrote("book-exodus-1"),
       reflections: [note("book-exodus-1"), note("book-genesis-1", "  ")],
     } as ProgressState;
-    expect(chaptersReflected(s, "genesis", 50, parts)(1)).toBe(false);
+    expect(chaptersReflected(s, "genesis", parts)(1)).toBe(false);
   });
 });
 

@@ -59,6 +59,8 @@ export type JourneyData = {
   cardTitles?: Record<string, string>;
   /** Each book's era by id and lowercase OSIS, for the awards' sketches. */
   bookEras?: Record<string, string>;
+  /** Each book's guided reflection arcs, as chapter ranges by book slug. */
+  reflectArcs?: Record<string, Array<{ from: number; to: number }>>;
 };
 
 /**
