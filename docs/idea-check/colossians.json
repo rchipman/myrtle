@@ -299,7 +299,15 @@
           "where": "body[0]",
           "text": "Paul has heard that someone in Colossae is offering more than Christ",
           "issue": "Col 2:4 and 2:8 only warn ('so that no one will deceive you', 'see to it that no one takes you captive'). The text does not say Paul has had a report of a teacher, and claims[3].position[2] (Hooker) doubts there was one.",
-          "suggestedFix": "Paul warns them not to let anyone offer them more than Christ."
+          "suggestedFix": "Paul warns them not to let anyone offer them more than Christ.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Dropped the report of a teacher: now 'Paul does not want anyone to offer them more than Christ'; Col 2:4 and 2:8 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:38.974Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -779,7 +787,15 @@
           "where": "body[1]",
           "text": "is welcome again after once leaving Paul",
           "issue": "Col 4:10 tells the Colossians to welcome Mark if he comes. It says nothing of his being welcomed 'again' by Paul. The leaving is from Acts 15:38, not Colossians.",
-          "suggestedFix": "Mark, cousin of Barnabas, who once left Paul (Acts 15:38), is with him now, and the Colossians are told to welcome him."
+          "suggestedFix": "Mark, cousin of Barnabas, who once left Paul (Acts 15:38), is with him now, and the Colossians are told to welcome him.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'Mark, cousin of Barnabas, who once left Paul, is with him now, and the Colossians are to welcome him if he comes'; Col 4:10 read, Acts 15:38 for the leaving.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:39.480Z"
+            }
+          }
         }
       ],
       "outside": [

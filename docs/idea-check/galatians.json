@@ -351,7 +351,15 @@
           "where": "deeper[0]",
           "text": "calls himself 'blameless' in the law",
           "issue": "Phil 3:6 in the BSB reads 'as to righteousness in the law, faultless'; 'blameless' is other translations' wording.",
-          "suggestedFix": "...Paul elsewhere calls himself 'faultless' as to righteousness in the law (Philippians 3:6)..."
+          "suggestedFix": "...Paul elsewhere calls himself 'faultless' as to righteousness in the law (Philippians 3:6)...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now BSB 'faultless' as to righteousness in the law; Phil 3:6 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:07.843Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -522,7 +530,15 @@
           "where": "body[2]",
           "text": "not passing judgment on Israel",
           "issue": "Stated as plain fact, but Gal 4:25 says the present Jerusalem 'is in slavery with her children', and readers disagree how far this applies beyond the agitators; claims[2] itself marks the point as debated.",
-          "suggestedFix": "Many scholars now read it as a warning to Gentile believers being pressed to take up the law, rather than a judgment on Israel."
+          "suggestedFix": "Many scholars now read it as a warning to Gentile believers being pressed to take up the law, rather than a judgment on Israel.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'many scholars now read it as a warning to Gentile believers... rather than a judgment on Israel', matching claims[2]; Gal 4:24-26 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:08.344Z"
+            }
+          }
         }
       ],
       "outside": [

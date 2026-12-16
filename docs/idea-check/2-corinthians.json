@@ -357,7 +357,15 @@
           "where": "body[0]",
           "text": "could not look at it (Exodus 34)",
           "issue": "Exod 34:30 says the Israelites 'were afraid to approach him'; it does not say they could not look at his face. 'Could not gaze' is Paul's own wording in 2 Cor 3:7.",
-          "suggestedFix": "...his face shone so that the Israelites were afraid to come near him (Exodus 34:30). Paul says they could not gaze at it (2 Corinthians 3:7)."
+          "suggestedFix": "...his face shone so that the Israelites were afraid to come near him (Exodus 34:30). Paul says they could not gaze at it (2 Corinthians 3:7).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'the Israelites were afraid to come near him (Exodus 34). Paul says they could not gaze at it'; Exod 34:29-30 and 2 Cor 3:7 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:04.603Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -585,7 +593,15 @@
           "where": "body[1]",
           "text": "in seven words",
           "issue": "The quoted line 'For we walk by faith, not by sight' (2 Cor 5:7) is eight words in the BSB as quoted.",
-          "suggestedFix": "He sums up the Christian life in one short line: 'For we walk by faith, not by sight.'"
+          "suggestedFix": "He sums up the Christian life in one short line: 'For we walk by faith, not by sight.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'in seven words' (it is eight) now 'in one short line'; 2 Cor 5:7 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:05.293Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1005,7 +1021,15 @@
           "where": "deeper[0]",
           "text": "and in Galatians 2:10",
           "issue": "Gal 2:10 records the Jerusalem leaders' request to 'remember the poor'; it does not mention the collection itself, and whether it refers to it is debated.",
-          "suggestedFix": "He mentions it in 1 Corinthians 16 and Romans 15, and many link it to Galatians 2:10, where the leaders in Jerusalem asked him to 'remember the poor.'"
+          "suggestedFix": "He mentions it in 1 Corinthians 16 and Romans 15, and many link it to Galatians 2:10, where the leaders in Jerusalem asked him to 'remember the poor.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'He mentions it in 1 Corinthians 16 and Romans 15, and many link it to Galatians 2:10'; Gal 2:10 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:05.796Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1089,7 +1113,15 @@
           "where": "body[2]",
           "text": "Paul calls them, with irony, 'super-apostles.'",
           "issue": "Body treats the newcomers, the 'super-apostles' (11:5) and the 'false apostles' (11:13) as one group, but deeper[0] and claims[1] note that some identify the super-apostles with the Jerusalem apostles.",
-          "suggestedFix": "Paul says he is not inferior to 'those super-apostles' (11:5). The newcomers he calls false apostles..."
+          "suggestedFix": "Paul says he is not inferior to 'those super-apostles' (11:5). The newcomers he calls false apostles...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[2] and card now 'not inferior to those super-apostles' (11:5), with the newcomers called false apostles (11:13) kept apart; 2 Cor 11:5 and 11:13 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:06.304Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1325,7 +1357,15 @@
           "where": "body[1]",
           "text": "not the healing he asked for",
           "issue": "2 Cor 12:8 says Paul asked the Lord to 'take it away'; 'healing' assumes the thorn was an illness, which deeper[1] rightly says is only one view.",
-          "suggestedFix": "The answer was not the removal he asked for."
+          "suggestedFix": "The answer was not the removal he asked for.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'The answer was not the one he asked for', no longer assuming illness; 2 Cor 12:8 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:06.824Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1469,7 +1509,15 @@
           "where": "deeper[0]",
           "text": "names Father, Son and Spirit side by side",
           "issue": "2 Cor 13:14 names 'the Lord Jesus Christ', 'God' and 'the Holy Spirit'; it does not use the word Father.",
-          "suggestedFix": "...one of the clearest places where the New Testament names God, the Lord Jesus Christ and the Holy Spirit side by side..."
+          "suggestedFix": "...one of the clearest places where the New Testament names God, the Lord Jesus Christ and the Holy Spirit side by side...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'names God, the Lord Jesus Christ and the Holy Spirit side by side'; 2 Cor 13:14 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:07.332Z"
+            }
+          }
         }
       ],
       "outside": [

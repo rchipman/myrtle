@@ -255,14 +255,30 @@
           "where": "body[0]",
           "text": "says 'I know your deeds,' praises what is good, warns about what is wrong",
           "issue": "Not every message has all these parts: Smyrna is told 'I know your affliction' (2:9) and Pergamum 'I know where you live' (2:13); Smyrna and Philadelphia get no rebuke, and Laodicea gets no praise (3:15-17).",
-          "suggestedFix": "Most of the messages follow a pattern: Jesus names himself with a detail from John's vision, says what he knows of the church, usually praises and warns, and makes a promise to 'the one who overcomes.'"
+          "suggestedFix": "Most of the messages follow a pattern: Jesus names himself with a detail from John's vision, says what he knows of the church, usually praises and warns, and makes a promise to 'the one who overcomes.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[0] now 'Most follow a pattern... says what he knows of the church, usually praises... and warns', and the card drops 'for each'; Rev 2:9, 2:13, 3:15-17 in view.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:24.340Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "claims[0]",
           "text": "each ending, 'He who has an ear",
           "issue": "In the first three messages the 'ear' call comes before the overcomer promise, not at the end (2:7, 2:11, 2:17); the cited 2:7 itself shows this. body[3] ('Every message ends by calling') has the same slip.",
-          "suggestedFix": "Change to 'each including' / 'Every message calls whoever has an ear...'."
+          "suggestedFix": "Change to 'each including' / 'Every message calls whoever has an ear...'.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "claims[0] now 'each including' and body[3] 'Every message calls whoever has an ear'; Rev 2:7, 2:11, 2:17, 2:29, 3:6 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:25.020Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -390,7 +406,15 @@
           "where": "body[1]",
           "text": "and spread out like a sea of glass, clear as crystal",
           "issue": "The sentence has no subject; 4:6 says that before the throne was something like a sea of glass. 'Spread out' is not in the text.",
-          "suggestedFix": "Before it burn seven torches, and before the throne is something like a sea of glass, clear as crystal."
+          "suggestedFix": "Before it burn seven torches, and before the throne is something like a sea of glass, clear as crystal.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'before the throne is something like a sea of glass, clear as crystal'; Rev 4:5-6 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:25.529Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -480,7 +504,15 @@
           "where": "body[1]",
           "text": "John turns to see a lion, and sees a Lamb instead",
           "issue": "5:5-6 says only that the elder spoke of the Lion and 'Then I saw a Lamb'; the text does not say John turned or looked for a lion.",
-          "suggestedFix": "John hears of a lion, but what he sees is a Lamb, standing, yet looking as if it had been slain."
+          "suggestedFix": "John hears of a lion, but what he sees is a Lamb, standing, yet looking as if it had been slain.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'John hears of a lion, but what he sees is a Lamb'; Rev 5:5-6 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:26.032Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -774,14 +806,30 @@
           "where": "deeper[0]",
           "text": "The two olive trees and two lampstands come from Zechariah 4",
           "issue": "Zechariah 4:2-3 has one golden lampstand with two olive trees; the two lampstands are Revelation's own (11:4). The text calls the olive trees 'the two anointed ones' (4:14); naming them as leaders is interpretation.",
-          "suggestedFix": "The two olive trees come from Zechariah 4, where they stand beside a single golden lampstand and are called 'the two anointed ones' (4:14), usually taken as Zerubbabel and Joshua."
+          "suggestedFix": "The two olive trees come from Zechariah 4, where they stand beside a single golden lampstand and are called 'the two anointed ones' (4:14), usually taken as Zerubbabel and Joshua.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now the olive trees stand beside a single golden lampstand and are called 'the two anointed ones', often taken as the leaders of the returned exiles; Zech 4:2-3, 4:14 and Rev 11:4 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:26.528Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "body[3]",
           "text": "of His Christ.'.",
           "issue": "Stray double punctuation after the quotation.",
-          "suggestedFix": "...the kingdom 'of our Lord and of His Christ.' God's temple..."
+          "suggestedFix": "...the kingdom 'of our Lord and of His Christ.' God's temple...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Removed the stray full stop after the quotation; Rev 11:15 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:27.027Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -865,7 +913,15 @@
           "where": "deeper[2]",
           "text": "is given three ways",
           "issue": "Only two forms are listed (1,260 days in 12:6 and 'a time, and times, and half a time' in 12:14).",
-          "suggestedFix": "The time in the wilderness is given two ways: 1,260 days, and 'a time, and times, and half a time'..."
+          "suggestedFix": "The time in the wilderness is given two ways: 1,260 days, and 'a time, and times, and half a time'...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'three ways' now 'two ways'; Rev 12:6 and 12:14 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:27.526Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1033,14 +1089,30 @@
           "where": "body[1]",
           "text": "Sores, blood and scorching heat come, as in the plagues of Egypt",
           "issue": "Sores and blood echo Egypt, but scorching heat (16:8-9) has no Egyptian counterpart; the closer echoes are darkness (16:10), frogs (16:13) and hail (16:21).",
-          "suggestedFix": "Sores, blood, scorching heat and darkness come, several of them echoing the plagues of Egypt."
+          "suggestedFix": "Sores, blood, scorching heat and darkness come, several of them echoing the plagues of Egypt.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'Sores, blood, scorching heat and darkness come, several of them echoing the plagues of Egypt'; Rev 16:2-10 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:28.030Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[3]",
           "text": "one like the Son of Man reaps the grain",
           "issue": "14:15-16 speaks of 'the crop of the earth' and says 'the earth was harvested'; 'grain' is a common reading, not the text.",
-          "suggestedFix": "one like the Son of Man reaps the harvest of the earth"
+          "suggestedFix": "one like the Son of Man reaps the harvest of the earth",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'reaps the harvest of the earth'; Rev 14:15-16 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:28.529Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1150,7 +1222,15 @@
           "where": "deeper[2]",
           "text": "Revelation is the only other book that gives Jesus the name the Word of God",
           "issue": "John 1:1 calls Jesus 'the Word', not 'the Word of God', and 1 John 1:1 also speaks of 'the Word of life'; only Rev 19:13 has the full title.",
-          "suggestedFix": "John's Gospel opens, 'In the beginning was the Word' (John 1:1), and 1 John 1:1 speaks of 'the Word of life.' Only Revelation gives Jesus the full name 'the Word of God' (19:13)."
+          "suggestedFix": "John's Gospel opens, 'In the beginning was the Word' (John 1:1), and 1 John 1:1 speaks of 'the Word of life.' Only Revelation gives Jesus the full name 'the Word of God' (19:13).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now adds 1 John 1:1 'the Word of life' and says only Revelation gives the full name the Word of God; John 1:1, 1 John 1:1, Rev 19:13 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:38:29.030Z"
+            }
+          }
         }
       ],
       "outside": [

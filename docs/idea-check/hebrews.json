@@ -220,7 +220,15 @@
           "where": "claims[1]",
           "text": "quotes the Psalms, 2 Samuel and Deuteronomy",
           "issue": "Refs give only Ps 2:7, 2Sam 7:14 and Ps 110:1; Deuteronomy (via Deut 32:43) and the other psalms quoted (Ps 104:4, 45:6-7, 102:25-27) are not referenced.",
-          "suggestedFix": "Add Deut 32:43, Ps 104:4, Ps 45:6-7 and Ps 102:25-27 to refs."
+          "suggestedFix": "Add Deut 32:43, Ps 104:4, Ps 45:6-7 and Ps 102:25-27 to refs.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Added Deut 32:43, Ps 104:4, Ps 45:6-7 and Ps 102:25-27 to the claim's refs; Heb 1:5-13 read against each.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:43.246Z"
+            }
+          }
         }
       ],
       "outside": [

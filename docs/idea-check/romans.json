@@ -105,7 +105,15 @@
           "where": "body[1]",
           "text": "the whole letter is about how they belong together",
           "issue": "Jew-Gentile unity is a major theme (Rom 1:16; 3:29-30; 15:7-12), but calling it what 'the whole letter is about' is one reading; many readers take justification by faith as the main theme.",
-          "suggestedFix": "Write: 'and how they belong together is a theme the letter returns to again and again.'"
+          "suggestedFix": "Write: 'and how they belong together is a theme the letter returns to again and again.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'how they belong together is a theme the letter returns to again and again'; Rom 1:16, 3:29-30, 15:7-12 in view.",
+              "by": "opus",
+              "at": "2026-12-16T00:34:51.689Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -836,7 +844,15 @@
           "where": "claims[1]",
           "text": "The BSB renders Romans 3:25 as",
           "issue": "A statement about how English translations render the verse is not something Rom 3:25 itself says; the KJV rendering cannot be checked from the BSB ref.",
-          "suggestedFix": "Relabel as consensus (or keep scripture but limit it to the BSB wording) and cite the KJV and the Catechism for the other renderings."
+          "suggestedFix": "Relabel as consensus (or keep scripture but limit it to the BSB wording) and cite the KJV and the Catechism for the other renderings.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Claim now says what the verse says in each Bible: 'Romans 3:25 calls Christ an atoning sacrifice in the BSB and a propitiation in the KJV'; Rom 3:25 read in BSB and KJV. Kept scripture (no sources added in pass 4); the Catechism wording stays in deeper[3].",
+              "by": "opus",
+              "at": "2026-12-16T00:34:52.435Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -956,7 +972,15 @@
           "where": "body[2]",
           "text": "the goal of the whole letter",
           "issue": "Rom 15:7-12 is a climax of the Jew-Gentile theme, but calling it 'the goal of the whole letter' states one reading as fact.",
-          "suggestedFix": "Write: 'with words that gather up a major aim of the letter'."
+          "suggestedFix": "Write: 'with words that gather up a major aim of the letter'.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'words that gather up a major aim of the letter'; Rom 15:7-12 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:34:52.967Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1061,7 +1085,15 @@
           "where": "body[1]",
           "text": "Paul quotes Moses to say that the message is not far away",
           "issue": "In Rom 10:5 Paul says 'Moses writes' (Lev 18:5), but he puts the Deut 30 words in the mouth of 'the righteousness that is by faith' (10:6-8), setting the two side by side. claims[1] repeats this.",
-          "suggestedFix": "Write: 'Paul takes words from Deuteronomy 30 to say that the message is not far away' and adjust claims[1] the same way."
+          "suggestedFix": "Write: 'Paul takes words from Deuteronomy 30 to say that the message is not far away' and adjust claims[1] the same way.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[1] and claims[1] now 'Paul takes words from Deuteronomy 30'; Rom 10:5-9 read (Moses named only for Lev 18:5 in 10:5; the Deut words are spoken by the righteousness of faith).",
+              "by": "opus",
+              "at": "2026-12-16T00:34:59.025Z"
+            }
+          }
         }
       ],
       "outside": [

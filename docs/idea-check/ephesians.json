@@ -502,7 +502,15 @@
           "where": "body[0]",
           "text": "a list of sevens",
           "issue": "Eph 4:4-6 is one list of seven 'ones' (body, Spirit, hope, Lord, faith, baptism, God and Father), not a list of sevens.",
-          "suggestedFix": "Write: 'Then comes a list of seven 'ones': one body, one Spirit, ...'"
+          "suggestedFix": "Write: 'Then comes a list of seven 'ones': one body, one Spirit, ...'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'a list of sevens' now 'a list of seven' (seven ones); Eph 4:4-6 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:37.473Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -593,7 +601,15 @@
           "where": "body[1]",
           "text": "Anger is not always wrong",
           "issue": "An interpretation of 4:26 presented as plain fact; 4:31 tells readers to get rid of 'all bitterness, rage and anger', and commentators differ on whether 4:26 permits anger or only concedes it.",
-          "suggestedFix": "Write: 'Many readers take this to mean anger is not always wrong, though 4:31 says to put away all rage and anger.'"
+          "suggestedFix": "Write: 'Many readers take this to mean anger is not always wrong, though 4:31 says to put away all rage and anger.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'Many take this to mean anger is not always wrong, though Paul soon says to get rid of all anger. Either way...'; Eph 4:26 and 4:31 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:36:37.984Z"
+            }
+          }
         }
       ],
       "outside": [

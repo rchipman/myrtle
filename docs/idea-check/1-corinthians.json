@@ -100,7 +100,15 @@
           "where": "deeper[1]",
           "text": "\"What no eye has seen,\"",
           "issue": "Quoted as if from the text, but this is NIV wording. BSB 1Cor 2:9 reads 'No eye has seen'.",
-          "suggestedFix": "Verse 2:9, 'No eye has seen, no ear has heard,' is often read..."
+          "suggestedFix": "Verse 2:9, 'No eye has seen, no ear has heard,' is often read...",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Quote now BSB 'No eye has seen, no ear has heard'; 1 Cor 2:9 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:35:28.689Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -171,7 +179,15 @@
           "where": "body[0]",
           "text": "the church is proud of how tolerant it is",
           "issue": "1Cor 5:2 and 5:6 say only that they are proud or boasting. Whether they were proud because of the case (as tolerance) or proud in spite of it is an interpretation.",
-          "suggestedFix": "Worse, the church is proud instead of grieved (5:2)."
+          "suggestedFix": "Worse, the church is proud instead of grieved (5:2).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'the church is proud instead of grieved', as 5:2 says; 1 Cor 5:1-2 and 5:6 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:35:29.339Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -230,7 +246,15 @@
           "where": "deeper[1]",
           "text": "Paul's own point in the passage is that God washes and welcomes people from every kind of past",
           "issue": "This reduces the passage to one side. 6:9-10 warns that such people will not inherit the kingdom, and 6:11 says some were washed. Paul's point holds both together.",
-          "suggestedFix": "Paul's own point holds a warning (6:9-10) together with the news that God washed people with every kind of past (6:11)."
+          "suggestedFix": "Paul's own point holds a warning (6:9-10) together with the news that God washed people with every kind of past (6:11).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now holds the warning and the washing together: 'such people will not inherit the kingdom, yet some of the Corinthians had been just that, and God washed them'; 1 Cor 6:9-11 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:35:29.851Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -348,7 +372,15 @@
           "where": "body[2]",
           "text": "he calls both marriage and singleness gifts from God",
           "issue": "1Cor 7:7 says 'each man has his own gift from God; one has this gift, another has that.' It does not name marriage as a gift, and readers differ on whether 'that' gift is marriage. The card repeats this.",
-          "suggestedFix": "But he says each person has their own gift from God (7:7), and that getting married is no sin."
+          "suggestedFix": "But he says each person has their own gift from God (7:7), and that getting married is no sin.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "body[2] and card now 'each person has their own gift from God'; 1 Cor 7:7 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:35:30.354Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -449,7 +481,15 @@
           "where": "body[2]",
           "text": "or served at a friend's house, is fine",
           "issue": "1Cor 10:27-29 speaks of an unbeliever's invitation and adds an exception: if someone says the food was offered to idols, do not eat it, for that person's conscience.",
-          "suggestedFix": "But meat bought in the market, or served at an unbeliever's table, is fine, unless someone points out it was offered to an idol (10:25-29)."
+          "suggestedFix": "But meat bought in the market, or served at an unbeliever's table, is fine, unless someone points out it was offered to an idol (10:25-29).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'served at an unbeliever's table, is fine, unless someone says it was offered to an idol'; 1 Cor 10:25-29 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:35:30.860Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -768,7 +808,15 @@
           "where": "body[0]",
           "text": "\"a more excellent way.\"",
           "issue": "Quoted as text, but BSB 1Cor 12:31 reads 'the most excellent way' ('a more excellent way' is the KJV).",
-          "suggestedFix": "Paul stops to show 'the most excellent way.'"
+          "suggestedFix": "Paul stops to show 'the most excellent way.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Quote now BSB 'the most excellent way'; 1 Cor 12:31 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:35:31.378Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1131,7 +1179,15 @@
           "where": "deeper[0]",
           "text": "written \"with many tears.\"",
           "issue": "Quoted as text, but BSB 2Cor 2:4 reads 'through many tears'.",
-          "suggestedFix": "a painful letter written 'through many tears.'"
+          "suggestedFix": "a painful letter written 'through many tears.'",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Quote now BSB 'through many tears'; 2 Cor 2:4 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:35:31.884Z"
+            }
+          }
         }
       ],
       "outside": [

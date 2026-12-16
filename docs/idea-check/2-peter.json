@@ -133,7 +133,15 @@
           "where": "deeper[1]",
           "text": "Other Christians read the verse more carefully.",
           "issue": "Implies the Orthodox reading of 2 Pet 1:4 is careless; claims[2] rightly treats this as a debate among traditions.",
-          "suggestedFix": "Other Christians read the verse differently."
+          "suggestedFix": "Other Christians read the verse differently.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "'read the verse more carefully' now 'read the verse differently'.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:43.973Z"
+            }
+          }
         }
       ],
       "outside": [

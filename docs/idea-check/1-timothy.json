@@ -154,7 +154,15 @@
           "where": "body[0]",
           "text": "God showed him mercy anyway",
           "issue": "1 Tim 1:13 links the mercy to his ignorance ('yet because I had acted in ignorance and unbelief, I was shown mercy'); 'anyway' reads as if mercy came despite the ignorance.",
-          "suggestedFix": "Paul says he acted in ignorance and unbelief, and because of that he was shown mercy."
+          "suggestedFix": "Paul says he acted in ignorance and unbelief, and because of that he was shown mercy.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'he acted in ignorance and unbelief, and so he was shown mercy'; 1 Tim 1:13 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:14.667Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -553,7 +561,15 @@
           "where": "body[2]",
           "text": "Paul calls Phoebe a deacon of the church",
           "issue": "Rom 16:1 uses diakonos, which the BSB (shown in whereToRead) renders 'servant'; whether it names an office is part of the very debate the paragraph describes.",
-          "suggestedFix": "In Romans 16:1 Paul calls Phoebe a diakonos, 'servant' or 'deacon', of the church at Cenchreae."
+          "suggestedFix": "In Romans 16:1 Paul calls Phoebe a diakonos, 'servant' or 'deacon', of the church at Cenchreae.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'Paul calls Phoebe a diakonos of the church at Cenchreae, a word Bibles render servant or deacon'; Rom 16:1 read (BSB 'servant').",
+              "by": "opus",
+              "at": "2026-12-16T00:37:15.346Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -879,7 +895,15 @@
           "where": "deeper[0]",
           "text": "Paul calls both sayings in 5:18 'the Scripture.'",
           "issue": "1 Tim 5:18 introduces the first quotation with 'the Scripture says' and adds the second with 'and'; whether 'Scripture' governs the Luke 10:7 saying too is debated (some take it as a proverb). Same in claims[1], labelled scripture.",
-          "suggestedFix": "Paul introduces both sayings with 'the Scripture says'; many readers take him to call both Scripture, though some think the second is a common proverb."
+          "suggestedFix": "Paul introduces both sayings with 'the Scripture says'; many readers take him to call both Scripture, though some think the second is a common proverb.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[0] and claims[1] now say Paul introduces both sayings with 'the Scripture says', and deeper notes some take the second as a proverb; 1 Tim 5:18 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:15.848Z"
+            }
+          }
         }
       ],
       "outside": [

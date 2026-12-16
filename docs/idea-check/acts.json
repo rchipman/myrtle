@@ -371,7 +371,15 @@
           "where": "deeper[0]",
           "text": "The apostles gave the work to people from the group that had felt left out.",
           "issue": "Acts 6:5 says the whole group chose the seven, and it never says they were Grecian Jews; that is inferred from their Greek names, which Judean Jews also bore (the apostles Andrew and Philip).",
-          "suggestedFix": "All seven have Greek names, so many readers think the church chose men from the group that had felt left out."
+          "suggestedFix": "All seven have Greek names, so many readers think the church chose men from the group that had felt left out.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "deeper[0] already hedges: 'Readers often take this to mean...', and notes Greek names were common among Judean Jews; Acts 6:3-6 read (the apostles do assign the work, 6:3).",
+              "by": "opus",
+              "at": "2026-12-16T00:33:50.726Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -577,7 +585,15 @@
           "where": "claims[4].position[1]",
           "text": "Galatians insists Paul consulted no one",
           "issue": "Gal 1:16-17 says he did not consult anyone at first, but Gal 1:18-19 says he went up to confer with Cephas and saw James.",
-          "suggestedFix": "Galatians says he did not go up to Jerusalem for three years, then saw only Cephas and James, and stayed unknown by face to the churches of Judea, while Acts 9:27-28 has Barnabas bring him to the apostles and has him move freely in Jerusalem."
+          "suggestedFix": "Galatians says he did not go up to Jerusalem for three years, then saw only Cephas and James, and stayed unknown by face to the churches of Judea, while Acts 9:27-28 has Barnabas bring him to the apostles and has him move freely in Jerusalem.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "claims[4] positions were rewritten; 'Galatians insists Paul consulted no one' is gone. Gal 1:16-19 and Acts 9:26-28 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:33:51.522Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -639,7 +655,15 @@
           "where": "body[1]",
           "text": "full of animals the law calls unclean",
           "issue": "Acts 10:12 says the sheet held 'all kinds of' animals, reptiles and birds; only Peter's reply (10:14) brings in impurity, and many readers think clean and unclean were mixed.",
-          "suggestedFix": "full of all kinds of animals, reptiles and birds, among them ones the law calls unclean"
+          "suggestedFix": "full of all kinds of animals, reptiles and birds, among them ones the law calls unclean",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Sheet now 'full of all kinds of animals, reptiles and birds, some of them unclean under the law'; Acts 10:11-15 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:33:56.851Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -807,7 +831,15 @@
           "where": "body[0]",
           "text": "the first of the Twelve to die",
           "issue": "Judas, one of the Twelve, died earlier (Matt 27:5; Acts 1:18).",
-          "suggestedFix": "the first of the Twelve to be killed for his faith"
+          "suggestedFix": "the first of the Twelve to be killed for his faith",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Judas died earlier: now 'the first of the Twelve to be killed for his faith'; Acts 12:1-4 and Acts 1:18 checked.",
+              "by": "opus",
+              "at": "2026-12-16T00:34:03.475Z"
+            }
+          }
         },
         {
           "kind": "fix",
@@ -943,14 +975,30 @@
           "where": "body[1]",
           "text": "a yoke on the Gentiles that their own fathers could not carry",
           "issue": "In Acts 15:10 Peter speaks of a yoke 'that neither we nor our fathers have been able to bear', meaning the Jews' fathers, not the Gentiles'.",
-          "suggestedFix": "Why put on the Gentiles a yoke that neither we nor our fathers could bear?"
+          "suggestedFix": "Why put on the Gentiles a yoke that neither we nor our fathers could bear?",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'a yoke on the Gentiles that neither we nor our fathers could bear'; Acts 15:10 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:34:10.382Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "deeper[0]",
           "text": "The four rules match what the law of Moses asked of foreigners",
           "issue": "This link to Lev 17:8-16 and 18:26 is a scholarly reading, not something Acts says; others tie the list to Noahide laws or to pagan temple practice, and Lev 17 does not name strangled meat.",
-          "suggestedFix": "Many scholars connect the four rules with what Leviticus 17 and 18 asked of foreigners living among Israel; others see in them a ban on pagan temple practices."
+          "suggestedFix": "Many scholars connect the four rules with what Leviticus 17 and 18 asked of foreigners living among Israel; others see in them a ban on pagan temple practices.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "deeper[0] was rewritten to 'Many scholars see in the four rules...', so it is no longer stated as fact; Acts 15:19-20 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:34:11.055Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1264,7 +1312,15 @@
           "where": "body[2]",
           "text": "They weep and kneel on the beach to pray with him",
           "issue": "At Miletus Paul knelt and prayed with the elders and they took him to the ship (Acts 20:36-38); kneeling on the beach happens at Tyre (Acts 21:5).",
-          "suggestedFix": "They kneel and pray with him, weep, and walk him to the ship"
+          "suggestedFix": "They kneel and pray with him, weep, and walk him to the ship",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Kneeling on the beach is Tyre (21:5); now 'He kneels and prays with them, and they weep... then walk him to the ship'; Acts 20:36-38 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:34:17.175Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1351,14 +1407,30 @@
           "where": "body[1]",
           "text": "That night the Lord stands by him",
           "issue": "The flogging scene is Acts 22:25-29; the council hearing follows the next day (22:30), and the Lord appears 'the following night' (23:11).",
-          "suggestedFix": "After a stormy hearing before the council, the Lord stands by him at night"
+          "suggestedFix": "After a stormy hearing before the council, the Lord stands by him at night",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "The Lord's visit now follows the council hearing: 'After a stormy hearing before the council, the Lord stands by him that night'; Acts 22:25-30 and 23:10-11 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:34:26.001Z"
+            }
+          }
         },
         {
           "kind": "small",
           "where": "claims[2]",
           "text": "King Agrippa II",
           "issue": "Acts 26 says only 'King Agrippa'; identifying him as Agrippa II is historical, not in the refs.",
-          "suggestedFix": "Paul told his story to King Agrippa at Caesarea (or move the Agrippa II identification to a consensus claim)."
+          "suggestedFix": "Paul told his story to King Agrippa at Caesarea (or move the Agrippa II identification to a consensus claim).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Scripture claim now says 'King Agrippa', as Acts 26:1-29 does; the Agrippa II identification stays in deeper[0].",
+              "by": "opus",
+              "at": "2026-12-16T00:34:26.702Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -1448,7 +1520,15 @@
           "where": "body[0]",
           "text": "but the captain sails on",
           "issue": "Acts 27:11-12: the centurion, persuaded by the pilot and the ship's owner, and the majority decided to sail on.",
-          "suggestedFix": "but the centurion listens to the pilot and the owner, and they sail on"
+          "suggestedFix": "but the centurion listens to the pilot and the owner, and they sail on",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'the centurion listens to the pilot and the ship's owner, and they sail on'; Acts 27:9-12 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:34:30.556Z"
+            }
+          }
         }
       ],
       "outside": [

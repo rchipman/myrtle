@@ -325,7 +325,15 @@
           "where": "body[2]",
           "text": "backing his young co-worker",
           "issue": "Titus 2:15 says only 'Let no one despise you'; unlike 1 Tim 4:12 it says nothing about youth, and the NT never gives Titus's age (he was already with Paul in Gal 2:1-3).",
-          "suggestedFix": "Paul ends the chapter by backing his co-worker ... The authority does not come from Titus himself, but from the message of grace."
+          "suggestedFix": "Paul ends the chapter by backing his co-worker ... The authority does not come from Titus himself, but from the message of grace.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Dropped 'young' and 'age or rank': 'backing his co-worker... does not come from Titus himself'; Titus 2:15 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:17.823Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -405,7 +413,15 @@
           "where": "body[0]",
           "text": "to respect those in authority",
           "issue": "Titus 3:1 says 'submit to rulers and authorities, to be obedient'; 'respect' softens the verse.",
-          "suggestedFix": "to submit to rulers and authorities and be obedient"
+          "suggestedFix": "to submit to rulers and authorities and be obedient",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'submit to rulers and authorities, to be obedient and ready for every good work'; Titus 3:1 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:18.320Z"
+            }
+          }
         }
       ],
       "outside": [

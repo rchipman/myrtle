@@ -83,7 +83,15 @@
           "where": "deeper[0]",
           "text": "not one figure at the end of time",
           "issue": "1 John 2:18 itself says the readers 'have heard that the antichrist is coming'; the letter applies the word to present people without denying a coming figure.",
-          "suggestedFix": "Here it names people already present, though the readers had also heard of one who was coming (2:18)."
+          "suggestedFix": "Here it names people already present, though the readers had also heard of one who was coming (2:18).",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'it names people already present, though the readers had also heard that the antichrist is coming'; 1 John 2:18 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:44.479Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -409,7 +417,15 @@
           "where": "deeper[0]",
           "text": "a turn the Gospel leaves to the reader",
           "issue": "John's Gospel itself draws the same line from Jesus' love to mutual love (John 13:34; 15:12), though not at 3:16.",
-          "suggestedFix": "Where John 3:16 stops at God's gift, the letter adds the turn the Gospel makes later (John 13:34): if God loved like that, we must love one another."
+          "suggestedFix": "Where John 3:16 stops at God's gift, the letter adds the turn the Gospel makes later (John 13:34): if God loved like that, we must love one another.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'Where John 3:16 stops at God's gift, the letter adds the turn Jesus makes later in John 13:34'; 1 John 4:9-11 and John 13:34 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:44.981Z"
+            }
+          }
         }
       ],
       "outside": [

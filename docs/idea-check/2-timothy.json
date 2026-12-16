@@ -35,7 +35,15 @@
           "where": "body[0]",
           "text": "who is far away in Ephesus",
           "issue": "2 Timothy never says where Timothy is; Ephesus is inferred from 1:18 and 4:19, while 4:12 ('Tychicus I have sent to Ephesus') is sometimes read the other way.",
-          "suggestedFix": "who is far away, probably still in Ephesus."
+          "suggestedFix": "who is far away, probably still in Ephesus.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'far away, probably still in Ephesus'; 2 Tim 1:18, 4:12, 4:19 in view.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:16.350Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -165,7 +173,15 @@
           "where": "deeper[0]",
           "text": "God guards what Paul has trusted to him",
           "issue": "In 2 Tim 1:12 'my deposit' is ambiguous: what Paul entrusted to God (BSB) or what God entrusted to Paul, the gospel (as in 1:14). Translations and commentators divide.",
-          "suggestedFix": "In 1:12 Paul's 'deposit' may be what he has entrusted to God or what God entrusted to him; in 1:14 it is clearly what has been trusted to Timothy."
+          "suggestedFix": "In 1:12 Paul's 'deposit' may be what he has entrusted to God or what God entrusted to him; in 1:14 it is clearly what has been trusted to Timothy.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[0] now gives both readings of 1:12 (what Paul entrusted to God, as the BSB has it, or what God entrusted to Paul) and keeps 1:14 for Timothy; 2 Tim 1:12-14 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:16.841Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -348,7 +364,15 @@
           "where": "body[0]",
           "text": "mislead people weighed down by sin",
           "issue": "2 Tim 3:6 says they 'captivate vulnerable women who are weighed down with sins'; the paraphrase drops who is targeted.",
-          "suggestedFix": "Some will worm their way into homes and mislead vulnerable women weighed down by sin."
+          "suggestedFix": "Some will worm their way into homes and mislead vulnerable women weighed down by sin.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'mislead vulnerable women weighed down by sin'; 2 Tim 3:6 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:37:17.335Z"
+            }
+          }
         }
       ],
       "outside": [

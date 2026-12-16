@@ -35,7 +35,15 @@
           "where": "body[2]",
           "text": "The child in the manger, John says,",
           "issue": "John has no manger or birth story (the idea itself says so in body[0]); John 1:14 speaks of the Word becoming flesh, not of a child in a manger. As worded, the manger is put in John's mouth.",
-          "suggestedFix": "The child in Luke's manger is, for John, God's own Word come to live among us, full of grace and truth."
+          "suggestedFix": "The child in Luke's manger is, for John, God's own Word come to live among us, full of grace and truth.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "John has no manger: now 'The child in Luke's manger is, for John, God's own Word...'; John 1:14 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:33:18.194Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -369,7 +377,15 @@
           "where": "claims[3]",
           "text": "John records seven 'I am' sayings with pictures",
           "issue": "Each saying is in the cited verses, but grouping them as exactly seven is an interpreters' convention, not something John states (John also has absolute 'I am' sayings, e.g. 8:58, and repeats some images, e.g. 9:5, 10:7). Labelled 'scripture'.",
-          "suggestedFix": "Split: keep a scripture claim that Jesus says 'I am' the bread, light, gate, good shepherd, resurrection, way and vine (same refs); add a 'consensus' claim that interpreters commonly group these as seven 'I am' sayings, and in deeper[0] write 'the first of what are often counted as seven sayings'."
+          "suggestedFix": "Split: keep a scripture claim that Jesus says 'I am' the bread, light, gate, good shepherd, resurrection, way and vine (same refs); add a 'consensus' claim that interpreters commonly group these as seven 'I am' sayings, and in deeper[0] write 'the first of what are often counted as seven sayings'.",
+          "resolved": {
+            "4": {
+              "action": "stale",
+              "note": "Claim no longer says seven, and deeper[0] already reads 'usually counted as seven'; John 6:35 etc. checked.",
+              "by": "opus",
+              "at": "2026-12-16T00:33:19.010Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -641,7 +657,15 @@
           "where": "deeper[0]",
           "text": "The early church identified the Advocate as the Holy Spirit",
           "issue": "John 14:26 itself says 'the Advocate, the Holy Spirit'; presenting the identification as a later church move understates the text.",
-          "suggestedFix": "John 14:26 names the Advocate as the Holy Spirit, and 1 John 2:1 uses the same word for Jesus himself."
+          "suggestedFix": "John 14:26 names the Advocate as the Holy Spirit, and 1 John 2:1 uses the same word for Jesus himself.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "deeper[0] now says 'John 14:26 names the Advocate as the Holy Spirit, and 1 John 2:1 uses the same word for Jesus'; John 14:26 and 1 John 2:1 read. The sourced consensus claim about the early church is left as it is.",
+              "by": "opus",
+              "at": "2026-12-16T00:39:22.228Z"
+            }
+          }
         }
       ],
       "outside": [
@@ -691,7 +715,15 @@
           "where": "body[0]",
           "text": "take him to the high priest",
           "issue": "John 18:13 says they took Jesus first to Annas, father-in-law of Caiaphas, 'the high priest that year'; Annas then sends him to Caiaphas (18:24). Saying simply 'the high priest' blurs this.",
-          "suggestedFix": "They bind Jesus and take him first to Annas, father-in-law of the high priest Caiaphas."
+          "suggestedFix": "They bind Jesus and take him first to Annas, father-in-law of the high priest Caiaphas.",
+          "resolved": {
+            "4": {
+              "action": "fixed",
+              "note": "Now 'take him first to Annas, father-in-law of the high priest Caiaphas'; John 18:12-14 and 18:24 read.",
+              "by": "opus",
+              "at": "2026-12-16T00:33:35.017Z"
+            }
+          }
         }
       ],
       "outside": [
