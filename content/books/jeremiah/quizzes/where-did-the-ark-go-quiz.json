@@ -1,0 +1,64 @@
+{
+  "id": "where-did-the-ark-go-quiz",
+  "idea": "where-did-the-ark-go",
+  "book": "jeremiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Jeremiah say will happen to the ark in the days to come?",
+      "choices": [
+        "It will be carried at the head of a new army",
+        "A larger one will be made for a new temple",
+        "No one will remember it or miss it",
+        "It will be sent to Egypt for safekeeping"
+      ],
+      "answer": 2,
+      "explanation": "The people “will no longer discuss the ark of the covenant of the LORD… no one will remember it or miss it, nor will another one be made.”",
+      "ref": "Jer 3:16",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did the Chaldeans break up and carry to Babylon from the house of the LORD?",
+      "choices": [
+        "The bronze pillars, the stands and the bronze Sea",
+        "The ark and its cherubim",
+        "The scrolls of the law",
+        "The stone altar of the courtyard"
+      ],
+      "answer": 0,
+      "explanation": "They “broke up the bronze pillars and stands and the bronze Sea in the house of the LORD, and they carried the bronze to Babylon.” The list does not name the ark.",
+      "ref": "2Kgs 25:13",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "According to Hebrews, what was inside the ark?",
+      "choices": [
+        "Gold images sent by the Philistines",
+        "The scroll of Moses and a crown",
+        "Coins from the temple treasury",
+        "The jar of manna, Aaron's staff and the tablets of the covenant"
+      ],
+      "answer": 3,
+      "explanation": "“Inside the ark were the gold jar of manna, Aaron’s staff that had budded, and the stone tablets of the covenant.”",
+      "ref": "Heb 9:4",
+      "page": 3
+    },
+    {
+      "id": "q4",
+      "prompt": "Where does John see the ark of the covenant in Revelation?",
+      "choices": [
+        "In a cave on a mountain",
+        "In God's temple in heaven",
+        "In the treasury of Babylon",
+        "On a cart drawn by two cows"
+      ],
+      "answer": 1,
+      "explanation": "“The temple of God in heaven was opened, and the ark of His covenant appeared in His temple.”",
+      "ref": "Rev 11:19",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

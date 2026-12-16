@@ -1,0 +1,688 @@
+{
+  "id": "the-ark",
+  "title": "The ark of the covenant",
+  "summary": "Follow the gold-covered chest from Sinai through the Jordan, into Philistine hands and up to Jerusalem, then to the day it vanishes from the story: what the Bible says, and what no one knows.",
+  "kind": "topic",
+  "scene": "scene-david-goliath",
+  "sessions": [
+    {
+      "id": "make-an-ark",
+      "title": "Make an ark",
+      "era": "exodus",
+      "when": "1400s or 1200s BC (debated)",
+      "recap": "This path follows one thing through the Bible: a wooden chest covered in gold. At Mount Sinai, God tells Moses to build a sanctuary so that he may dwell among his people. At its heart is the ark, a chest of acacia wood with gold rings and poles for carrying. Its lid, the mercy seat, has two gold cherubim facing each other with wings spread. There, God says, I will meet with you. Inside go the tablets of the law.",
+      "world": "The ark was not large: two and a half cubits long and a cubit and a half wide and high. A cubit was about a forearm's length, so the chest was a little over a metre long and under a metre high. Its poles were never to be taken out, because it was made to travel, and when Israel set out from Sinai the ark went ahead of them. Egypt carried its gods in procession in shrines borne on poles, and scholars see parallels between those and the ark.",
+      "ideas": ["dwelling-among-them"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 25:10-22",
+        "caption": "Mount Sinai, where Moses heard the plan for the ark: acacia wood, pure gold, two cherubim and a lid where God would meet him."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "mount-sinai"
+      },
+      "quizzes": ["dwelling-among-them-quiz"],
+      "reflect": "God chose to meet his people above a chest they carried with them. Where do you most expect to meet God?",
+      "stamp": {
+        "place": "MOUNT SINAI"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "God told Moses to have a sanctuary made so that he might dwell among the people, with an ark of acacia wood overlaid with gold, carried on poles, and a mercy seat with two cherubim where he would meet with Moses.",
+          "certainty": "scripture",
+          "refs": ["Exod 25:8-22"],
+          "section": "recap"
+        },
+        {
+          "text": "Moses placed the Testimony, the tablets of the law, inside the ark.",
+          "certainty": "scripture",
+          "refs": ["Exod 25:16", "Exod 40:20"],
+          "section": "recap"
+        },
+        {
+          "text": "The date of the Exodus is debated.",
+          "certainty": "debated",
+          "sources": ["bas-dating-the-exodus", "wikipedia-the-exodus"],
+          "positions": [
+            {
+              "label": "Early date, 1400s BC",
+              "text": "Counting back from 1 Kings 6:1 puts the Exodus about 1446 BC, in the reign of Thutmose III.",
+              "sources": ["bas-dating-the-exodus"]
+            },
+            {
+              "label": "Late date, 1200s BC",
+              "text": "Many who see a real event behind the story place it in the 1200s BC, under Ramesses II.",
+              "sources": ["bas-dating-the-exodus", "wikipedia-the-exodus"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "The ark measured two and a half cubits by a cubit and a half by a cubit and a half, and its poles were not to be removed.",
+          "certainty": "scripture",
+          "refs": ["Exod 25:10", "Exod 25:15"],
+          "section": "world"
+        },
+        {
+          "text": "Cubits ranged from about 44 to 53 centimetres, which makes the ark roughly 131 by 79 by 79 centimetres.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cubit", "wikipedia-ark-of-the-covenant"],
+          "section": "world"
+        },
+        {
+          "text": "When Israel set out from the mountain of the LORD, the ark of the covenant went ahead of them.",
+          "certainty": "scripture",
+          "refs": ["Num 10:33"],
+          "section": "world"
+        },
+        {
+          "text": "Scholars compare the ark with portable sacred objects of New Kingdom Egypt, such as the god's barque carried on poles in procession.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ark-of-the-covenant"],
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "id": "the-jordan-stops",
+      "title": "The Jordan stops",
+      "era": "conquest-judges",
+      "when": "Forty years after Sinai",
+      "recap": "For forty years the ark goes with Israel through the wilderness. Now the people stand at the Jordan, and the river is in flood. Joshua tells them to watch for the ark and follow it, keeping about two thousand cubits back. As soon as the priests carrying it touch the water, the river stops, backed up far upstream at a town called Adam. The priests stand in the riverbed holding the ark until the whole nation has crossed.",
+      "world": "The Jordan winds about 250 kilometres down a deep valley from the Sea of Galilee to the Dead Sea, the lowest land on earth. At harvest time it overflowed its banks. Two thousand cubits is close to a kilometre, so the whole crowd could see the ark ahead: it kept them back from something holy and showed them a road they had never taken. A bridge still crosses the river near Damiya, the old site of Adam, halfway between Jericho and Beth-shean.",
+      "ideas": ["stones-from-the-jordan"],
+      "seeIt": {
+        "place": "jordan-river",
+        "ref": "Josh 3:15-17",
+        "caption": "The Jordan opposite Jericho, where the priests stood in the riverbed with the ark while Israel crossed on dry ground."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "jordan-river"
+      },
+      "quizzes": ["stones-from-the-jordan-quiz"],
+      "reflect": "The people followed the ark on a road they had never travelled. What new road are you on, and what helps you see the way?",
+      "stamp": {
+        "place": "THE JORDAN"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Israel wandered in the wilderness forty years before entering the land.",
+          "certainty": "scripture",
+          "refs": ["Josh 5:6"],
+          "section": "when"
+        },
+        {
+          "text": "The people were to follow the ark at a distance of about two thousand cubits so they could see the way.",
+          "certainty": "scripture",
+          "refs": ["Josh 3:3-4"],
+          "section": "recap"
+        },
+        {
+          "text": "When the priests' feet touched the water, the Jordan stood still, backed up as far as Adam, and all Israel crossed while the priests stood with the ark in the riverbed.",
+          "certainty": "scripture",
+          "refs": ["Josh 3:15-17"],
+          "section": "recap"
+        },
+        {
+          "text": "The Jordan is about 251 kilometres long and flows from the Sea of Galilee to the Dead Sea, which lies more than 400 metres below sea level.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jordan-river"],
+          "section": "world"
+        },
+        {
+          "text": "The Jordan overflows its banks throughout the harvest season.",
+          "certainty": "scripture",
+          "refs": ["Josh 3:15"],
+          "section": "world"
+        },
+        {
+          "text": "A cubit was about 44 to 53 centimetres, so two thousand cubits is roughly 900 metres to a kilometre.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cubit"],
+          "section": "world"
+        },
+        {
+          "text": "The Damiya or Adam Bridge crosses the Jordan halfway between Jericho and Beit She'an.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jordan-river"],
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "id": "around-jericho",
+      "title": "Around Jericho",
+      "era": "conquest-judges",
+      "when": "Days after the crossing",
+      "recap": "A few days after the river parts, the ark leads the way again. Jericho has shut its gates. For six days Israel's soldiers march once around the city, seven priests blowing rams' horns ahead of the ark and the ark carried behind them. On the seventh day they circle seven times. The horns sound, the people shout, and the wall falls. As at the Jordan, the ark sits at the center of the march: the LORD goes first, and his people follow.",
+      "world": "Jericho sits beside a strong spring in the Jordan Valley, about 258 metres below sea level, and Deuteronomy calls it the City of Palms. People had lived by that spring for thousands of years before Joshua. The ram's horn, the shofar, called people together and called men to war. Jews still sound it at the new year, Rosh Hashanah, and at the close of Yom Kippur. Whether the walls fell as Joshua tells it is debated, and the key idea sets out what the digs found.",
+      "ideas": ["the-walls-of-jericho"],
+      "seeIt": {
+        "place": "jericho",
+        "ref": "Josh 6:11",
+        "caption": "Jericho, the oasis city the ark was carried around once a day for six days, and seven times on the seventh."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "jericho"
+      },
+      "quizzes": ["the-walls-of-jericho-quiz"],
+      "reflect": "For six days Israel marched in silence before anything happened. What are you waiting on God for right now?",
+      "stamp": {
+        "place": "JERICHO"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Israel crossed the Jordan on the tenth day of the first month and camped at Gilgal, and Jericho was shut up tight.",
+          "certainty": "scripture",
+          "refs": ["Josh 4:19", "Josh 6:1"],
+          "section": "when"
+        },
+        {
+          "text": "Seven priests with seven rams' horns went before the ark; it was carried around the city once a day for six days and seven times on the seventh, and at the shout the wall collapsed.",
+          "certainty": "scripture",
+          "refs": ["Josh 6:6-8", "Josh 6:11", "Josh 6:15-16", "Josh 6:20"],
+          "section": "recap"
+        },
+        {
+          "text": "Jericho grew up around the spring of Ein es-Sultan, first settled about 9000 BC, and lies about 258 metres below sea level.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jericho"],
+          "section": "world"
+        },
+        {
+          "text": "Deuteronomy calls the Valley of Jericho the City of Palms, and Ehud blew the ram's horn to call Israel out to fight.",
+          "certainty": "scripture",
+          "refs": ["Deut 34:3", "Judg 3:27"],
+          "section": "world"
+        },
+        {
+          "text": "The shofar, usually a ram's horn, is sounded on Rosh Hashanah and at the close of Yom Kippur.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shofar"],
+          "section": "world"
+        },
+        {
+          "text": "When the walls of Jericho fell, and whether the story matches what is in the ground, is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-tell-es-sultan",
+            "wikipedia-fall-of-jericho",
+            "nigro-tell-es-sultan-2016"
+          ],
+          "positions": [
+            {
+              "label": "About 1400 BC",
+              "text": "John Garstang, digging in 1930 to 1936, dated fallen walls to about 1400 BC. Bryant Wood has defended a date near that.",
+              "sources": [
+                "wikipedia-john-garstang",
+                "wikipedia-bryant-wood",
+                "wikipedia-fall-of-jericho",
+                "wood-jericho-bar-1990"
+              ]
+            },
+            {
+              "label": "Much earlier",
+              "text": "Kathleen Kenyon, digging in 1952 to 1958, dated the destruction to the end of the Middle Bronze Age; radiocarbon dates put it in the late 1600s or the 1500s BC.",
+              "sources": [
+                "wikipedia-kathleen-kenyon",
+                "wikipedia-tell-es-sultan",
+                "wood-jericho-bar-1990",
+                "bruins-van-der-plicht-jericho-1995"
+              ]
+            },
+            {
+              "label": "A small later town",
+              "text": "Lorenzo Nigro's team reports that the site was lived in during the Late Bronze Age, though later building removed almost all of it, and he holds that the Bible's writers used Jericho's ruins to support their story.",
+              "sources": [
+                "wikipedia-fall-of-jericho",
+                "nigro-tell-es-sultan-2016"
+              ]
+            }
+          ],
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "id": "the-ark-is-captured",
+      "title": "The ark is captured",
+      "era": "conquest-judges",
+      "when": "About 1050 BC",
+      "recap": "Generations pass. The ark rests at Shiloh, in the hills of Ephraim, where the old priest Eli serves and the boy Samuel sleeps near it. Then the Philistines beat Israel in battle. The elders send for the ark, sure it will save them. The camp roars when it arrives, but Israel is crushed, the ark is captured, and Eli's sons are killed. When Eli hears, he falls and dies. The ark that stopped the Jordan cannot be carried out like a charm.",
+      "world": "Shiloh stood on a hill about 30 kilometres north of Jerusalem, at the site now called Khirbet Seilun. Excavations found that its Iron Age town was destroyed in the second half of the 11th century BC, and some link that ruin to this Philistine victory. The Bible remembers Shiloh as a warning. A psalm says God abandoned the tent there and let his strength go into captivity, and centuries later Jeremiah tells Jerusalem to go to Shiloh and see what God did to it.",
+      "ideas": ["the-glory-has-departed"],
+      "seeIt": {
+        "place": "shiloh",
+        "ref": "1Sam 4:3-4",
+        "caption": "Shiloh, where the ark had rested for generations until the elders took it out to the battlefield."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "shiloh"
+      },
+      "quizzes": ["the-glory-has-departed-quiz"],
+      "reflect": "Israel treated the ark like a lucky charm. Is there anything you lean on to make God do what you want?",
+      "stamp": {
+        "place": "SHILOH"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Radiocarbon tests date the destruction of Iron Age Shiloh to the second half of the 11th century BC, around 1050 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shiloh"],
+          "section": "when"
+        },
+        {
+          "text": "Samuel lay in the temple of the LORD at Shiloh, where the ark of God was.",
+          "certainty": "scripture",
+          "refs": ["1Sam 3:3"],
+          "section": "recap"
+        },
+        {
+          "text": "The elders brought the ark from Shiloh so that it might save them; the Philistines defeated Israel, captured the ark and killed Hophni and Phinehas, and Eli fell and died when he heard.",
+          "certainty": "scripture",
+          "refs": ["1Sam 4:3-4", "1Sam 4:10-11", "1Sam 4:18"],
+          "section": "recap"
+        },
+        {
+          "text": "Shiloh is identified with Khirbet Seilun, about 31 kilometres north of Jerusalem; its destruction may have followed the Philistine victory at Eben-ezer, a view first proposed by W. F. Albright and still disputed.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shiloh"],
+          "section": "world"
+        },
+        {
+          "text": "A psalm says God abandoned the tabernacle of Shiloh and gave his strength to captivity, and Jeremiah tells Jerusalem to go to Shiloh and see what God did to it.",
+          "certainty": "scripture",
+          "refs": ["Ps 78:60-61", "Jer 7:12"],
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "id": "dagon-on-his-face",
+      "title": "Dagon falls on his face",
+      "era": "conquest-judges",
+      "when": "Seven months in Philistia",
+      "recap": "The Philistines carry the captured ark to Ashdod and set it beside the statue of their god Dagon. Next morning Dagon lies face down before it. The morning after, he is down again, broken. Sickness follows the ark from Ashdod to Gath to Ekron, until the Philistines send it back on a new cart pulled by two cows. The ark Israel lost in battle has not been beaten. It comes to rest at Kiriath-jearim, in a house on a hill, for twenty years.",
+      "world": "Ashdod was one of five Philistine cities, with Gaza, Ashkelon, Gath and Ekron. Its ancient mound, Tel Ashdod, lies about six kilometres southeast of the modern city on the coast. Dagon, or Dagan, was worshipped long before the Philistines, in Syrian cities such as Ebla and Mari, where kings saw him as the source of their power. His temple at Ashdod is still named in 1 Maccabees, many centuries later. The Philistines sent the ark home with gold models of tumors and rats as a guilt offering.",
+      "ideas": ["ebenezer"],
+      "seeIt": {
+        "place": "ashdod",
+        "ref": "1Sam 5:1-4",
+        "caption": "Ashdod, where the ark was set beside Dagon's statue and the statue was found face down before it two mornings running."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "ashdod"
+      },
+      "quizzes": ["ebenezer-quiz"],
+      "reflect": "The Philistines thought they had captured Israel's God. When has God turned out to be bigger than a defeat you faced?",
+      "stamp": {
+        "place": "ASHDOD"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "The ark was in the land of the Philistines seven months.",
+          "certainty": "scripture",
+          "refs": ["1Sam 6:1"],
+          "section": "when"
+        },
+        {
+          "text": "The Philistines took the ark to Ashdod and set it beside Dagon, who was found fallen on his face before it two mornings, the second time with his head and hands broken off.",
+          "certainty": "scripture",
+          "refs": ["1Sam 5:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "The ark was moved from Ashdod to Gath and Ekron, then sent back on a new cart pulled by two cows, and it stayed at Kiriath-jearim twenty years.",
+          "certainty": "scripture",
+          "refs": ["1Sam 5:8-10", "1Sam 6:7-12", "1Sam 7:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "The Philistines sent a gold tumor for each of their five cities, Ashdod, Gaza, Ashkelon, Gath and Ekron, with gold rats, as a guilt offering.",
+          "certainty": "scripture",
+          "refs": ["1Sam 6:4", "1Sam 6:11", "1Sam 6:17"],
+          "section": "world"
+        },
+        {
+          "text": "Ashdod was one of the five Philistine city-states; Tel Ashdod lies about 6 kilometres southeast of the centre of the modern town.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ashdod"],
+          "section": "world"
+        },
+        {
+          "text": "Dagan was worshipped at Ebla and Mari, where kings saw him as the source of their authority, and his temple at Ashdod is mentioned again in 1 Maccabees 10:83.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-dagon"],
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "id": "uzzah-and-the-cart",
+      "title": "Uzzah and the new cart",
+      "era": "kingdom",
+      "when": "About 1000 BC",
+      "recap": "Twenty years and more go by, and Saul's reign comes and goes while the ark sits on its hill at Kiriath-jearim. Now David is king in Jerusalem, and he wants the ark beside him. They set it on a new cart, as the Philistines once sent it home, and all Israel celebrates with songs and instruments. When the oxen stumble, Uzzah reaches out and takes hold of the ark, and he dies there. David is angry and afraid, and the ark goes to Obed-edom's house.",
+      "world": "The law said the ark was to be carried on poles by Levites of the Kohath clan, and that even they must not touch the holy things, or they would die. A threshing floor was a flat, open place where grain was beaten and winnowed. Kiriath-jearim is placed on a hill near Abu Ghosh, west of Jerusalem, where the Deir el-Azar monastery stands today. A team from Tel Aviv University and the Collège de France began digging there in 2017.",
+      "ideas": ["uzzah-and-the-ark"],
+      "seeIt": {
+        "place": "kiriath-jearim",
+        "ref": "2Sam 6:3",
+        "caption": "Kiriath-jearim, where the ark was brought out of Abinadab's house on the hill and set on a new cart."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "uzzah"
+      },
+      "quizzes": ["uzzah-and-the-ark-quiz"],
+      "reflect": "David meant well but did not ask how God wanted the ark moved. Is there something good you are doing in your own way without asking?",
+      "stamp": {
+        "place": "KIRIATH-JEARIM"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Common chronologies place David's reign at roughly 1010 to 970 BC; how large his kingdom was is debated.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-united-monarchy"],
+          "section": "when"
+        },
+        {
+          "text": "The ark remained at Kiriath-jearim twenty years.",
+          "certainty": "scripture",
+          "refs": ["1Sam 7:2"],
+          "section": "recap"
+        },
+        {
+          "text": "David said, Let us bring back the ark, for we did not inquire of Him in the days of Saul.",
+          "certainty": "scripture",
+          "refs": ["1Chr 13:3"],
+          "section": "recap"
+        },
+        {
+          "text": "They set the ark on a new cart, as the Philistines had sent it back on a new cart, and David and all Israel celebrated with instruments.",
+          "certainty": "scripture",
+          "refs": ["2Sam 6:3-5", "1Sam 6:7"],
+          "section": "recap"
+        },
+        {
+          "text": "When the oxen stumbled, Uzzah took hold of the ark and died; David was angry and afraid, and the ark stayed at the house of Obed-edom.",
+          "certainty": "scripture",
+          "refs": ["2Sam 6:6-11"],
+          "section": "recap"
+        },
+        {
+          "text": "The Kohathites were to carry the holy objects but must not touch them, or they would die; the ark was carried with poles in its rings.",
+          "certainty": "scripture",
+          "refs": ["Num 4:15", "Exod 25:14"],
+          "section": "world"
+        },
+        {
+          "text": "Boaz winnowed barley on the threshing floor.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:2"],
+          "section": "world"
+        },
+        {
+          "text": "Kiriath-jearim is placed near Abu Ghosh, where the Deir el-Azar monastery stands, and a team from Tel Aviv University and the Collège de France began excavating there in 2017.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-kiriath-jearim"],
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "id": "david-dances",
+      "title": "David dances it home",
+      "era": "kingdom",
+      "when": "About 1000 BC",
+      "recap": "Three months later David hears that God has blessed Obed-edom's household because of the ark, and he tries again. This time he asks how it should be done. Levites carry the ark on their shoulders with the poles, as Moses commanded. David, in a linen ephod, dances with all his might as it comes up into the City of David with shouting and rams' horns. It rests in a tent David pitched. The chest that led Israel through the wilderness is in Jerusalem.",
+      "world": "The City of David was a narrow ridge on the southeast side of Jerusalem, a fortress David had taken from the Jebusites. The hill where the temple would stand rose just to its north. An ephod was a priest's garment, a kind of apron, so the king came up dressed for worship, not for a throne. The ark still has no house: David pitches a tent for it, as Moses once did. Psalm 132 remembers David's vow not to rest until he found a place for the LORD.",
+      "ideas": ["the-ark-comes-home", "the-levites-carry-the-ark"],
+      "seeIt": {
+        "place": "zion",
+        "ref": "2Sam 6:12-17",
+        "caption": "The City of David, the old fortress of Zion, where David danced before the ark and set it in a tent."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "david"
+      },
+      "quizzes": ["the-ark-comes-home-quiz", "the-levites-carry-the-ark-quiz"],
+      "reflect": "David danced with all his might and did not mind looking foolish. What would it look like for you to worship with all your heart?",
+      "stamp": {
+        "place": "CITY OF DAVID"
+      },
+      "minutes": 12,
+      "claims": [
+        {
+          "text": "Common chronologies place David's reign at roughly 1010 to 970 BC; how large his kingdom was is debated.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-united-monarchy"],
+          "section": "when"
+        },
+        {
+          "text": "David heard that the LORD had blessed the house of Obed-edom because of the ark and brought it up into the City of David with rejoicing, dancing in a linen ephod.",
+          "certainty": "scripture",
+          "refs": ["2Sam 6:12-16"],
+          "section": "recap"
+        },
+        {
+          "text": "The Levites carried the ark of God on their shoulders with the poles, as Moses had commanded.",
+          "certainty": "scripture",
+          "refs": ["1Chr 15:2", "1Chr 15:15"],
+          "section": "recap"
+        },
+        {
+          "text": "They set the ark in its place inside the tent David had pitched for it.",
+          "certainty": "scripture",
+          "refs": ["2Sam 6:17"],
+          "section": "recap"
+        },
+        {
+          "text": "David captured the fortress of Zion from the Jebusites, and it became the City of David.",
+          "certainty": "scripture",
+          "refs": ["2Sam 5:6-7"],
+          "section": "world"
+        },
+        {
+          "text": "The original City of David was on Jerusalem's southeastern hill.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-zion"],
+          "section": "world"
+        },
+        {
+          "text": "The ephod was an apron-like priestly garment, and David wore a linen ephod as he danced before the ark.",
+          "certainty": "consensus",
+          "refs": ["2Sam 6:14"],
+          "sources": ["wikipedia-ephod"],
+          "section": "world"
+        },
+        {
+          "text": "Psalm 132 remembers David's vow to find a place for the LORD, and calls on him to arise to his resting place with the ark.",
+          "certainty": "scripture",
+          "refs": ["Ps 132:5", "Ps 132:8"],
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "id": "into-the-holy-of-holies",
+      "title": "Into the holy of holies",
+      "era": "kingdom",
+      "when": "About 960 BC",
+      "recap": "David's son Solomon builds the temple his father dreamed of. The elders gather, and the priests carry the ark up from the City of David into the inner room, the Most Holy Place, under the wings of two great cherubim. Nothing is inside it but the two stone tablets Moses placed there at Horeb. When the priests come out, a cloud fills the house, and they cannot stand to serve, for the glory of the LORD fills it. The ark's travels are over.",
+      "world": "The inner room was a cube, twenty cubits each way, lined with gold and without windows. Only the high priest went in, once a year on the Day of Atonement, to sprinkle blood before the mercy seat. The ark's poles stayed in place, long enough to be seen from the room outside. No remains of Solomon's temple have been found, and the Temple Mount has not been excavated, but a temple at Ain Dara in Syria has a similar age, size and plan.",
+      "ideas": ["the-cloud-fills-the-temple"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "1Kgs 8:6-11",
+        "caption": "Jerusalem, where the priests set the ark in the Most Holy Place of Solomon's temple and the cloud filled the house."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "solomon"
+      },
+      "quizzes": ["the-cloud-fills-the-temple-quiz"],
+      "reflect": "The ark that had travelled so far finally came to rest. Where in your life do you need God to settle and stay?",
+      "stamp": {
+        "place": "THE TEMPLE"
+      },
+      "minutes": 10,
+      "claims": [
+        {
+          "text": "Solomon began building in the fourth year of his reign; common chronologies place his reign at roughly 970 to 931 BC.",
+          "certainty": "consensus",
+          "refs": ["1Kgs 6:1"],
+          "sources": ["wikipedia-united-monarchy", "wikipedia-solomons-temple"],
+          "section": "when"
+        },
+        {
+          "text": "Solomon assembled the elders to bring the ark up from Zion, the City of David, and the priests set it in the Most Holy Place beneath the wings of the cherubim.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:1", "1Kgs 8:6"],
+          "section": "recap"
+        },
+        {
+          "text": "There was nothing in the ark but the two stone tablets Moses placed in it at Horeb; a cloud filled the house so the priests could not stand to minister.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:9-11"],
+          "section": "recap"
+        },
+        {
+          "text": "The inner sanctuary was twenty cubits long, wide and high, overlaid with gold, and the ark's poles could be seen from the Holy Place.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 6:20", "1Kgs 8:8"],
+          "section": "world"
+        },
+        {
+          "text": "Only the high priest entered the inner room, once a year, and sprinkled blood before the mercy seat.",
+          "certainty": "scripture",
+          "refs": ["Lev 16:2", "Lev 16:14", "Heb 9:7"],
+          "section": "world"
+        },
+        {
+          "text": "The holy of holies was a windowless inner room; no positively identified remains of Solomon's temple have been found, no recent excavations have been made on the Temple Mount, and the Ain Dara temple in Syria has a similar age, size and plan.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-solomons-temple"],
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "id": "the-ark-disappears",
+      "title": "Where did the ark go?",
+      "era": "exile",
+      "when": "587 or 586 BC (debated)",
+      "recap": "The ark sits in the dark of the temple for centuries. The last time the history books name it, King Josiah tells the Levites to set it in the temple and carry it no more. In his days Jeremiah says that one day no one will remember the ark or miss it. Then Babylon burns the temple, and the ark drops out of the story. The chest that crossed the Jordan and circled Jericho appears once more, in Revelation, in God's temple in heaven.",
+      "world": "No Babylonian record of the siege has been found, and the Bible's lists of plunder do not name the ark. Josephus says the inmost room of the temple in his day held nothing at all. Second Maccabees, written about a century before Jesus, says Jeremiah hid it in a cave. Rabbis in the Talmud said either that Babylon took it or that Josiah hid it. The Ethiopian Orthodox Church says it is in a chapel at Aksum, seen only by one guardian monk. No trace of it has been found.",
+      "ideas": ["where-did-the-ark-go"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2Kgs 25:9-15",
+        "caption": "Jerusalem, where Babylon's army burned the temple and carried off its treasures, and the ark vanished from the record."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "five-things-the-second-temple-lacked"
+      },
+      "quizzes": ["where-did-the-ark-go-quiz"],
+      "reflect": "Jeremiah said a day would come when no one would miss the ark. What would it mean for you to need God more than any sign of him?",
+      "stamp": {
+        "place": "JERUSALEM"
+      },
+      "minutes": 12,
+      "claims": [
+        {
+          "text": "Did Jerusalem fall in 587 or 586 BC?",
+          "certainty": "debated",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+          "positions": [
+            {
+              "label": "587 BC",
+              "text": "William F. Albright, and later Rodger Young, chose 587 BC.",
+              "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+            },
+            {
+              "label": "586 BC",
+              "text": "Edwin R. Thiele chose 586 BC.",
+              "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Josiah told the Levites to put the holy ark in the temple Solomon built and carry it on their shoulders no more.",
+          "certainty": "scripture",
+          "refs": ["2Chr 35:3"],
+          "section": "recap"
+        },
+        {
+          "text": "In the days of Josiah, Jeremiah said the ark would not be remembered or missed.",
+          "certainty": "scripture",
+          "refs": ["Jer 3:6", "Jer 3:16"],
+          "section": "recap"
+        },
+        {
+          "text": "Babylon's army burned the house of the LORD and carried its bronze, gold and silver to Babylon; the ark is not named.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 25:9", "2Kgs 25:13-15"],
+          "section": "recap"
+        },
+        {
+          "text": "John saw the temple of God in heaven opened and the ark of his covenant in it.",
+          "certainty": "scripture",
+          "refs": ["Rev 11:19"],
+          "section": "recap"
+        },
+        {
+          "text": "The only known records of the siege that ended in the temple's burning are in the Hebrew Bible.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+          "section": "world"
+        },
+        {
+          "text": "Josephus says the inmost part of the temple had nothing at all in it.",
+          "certainty": "consensus",
+          "sources": ["josephus-jewish-war-5"],
+          "section": "world"
+        },
+        {
+          "text": "Second Maccabees, written probably between 150 and 100 BC, says Jeremiah hid the ark in a cave on the mountain Moses climbed.",
+          "certainty": "tradition",
+          "sources": [
+            "nehemiah-rec-wikisource-kjv-2-maccabees",
+            "nehemiah-rec-wikipedia-2-maccabees"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "The Talmud records rabbis who said the ark was taken to Babylon and others who said Josiah buried it.",
+          "certainty": "tradition",
+          "sources": ["talmud-yoma-52b", "talmud-yoma-53b"],
+          "section": "world"
+        },
+        {
+          "text": "The Ethiopian Orthodox Tewahedo Church says the ark is kept at Aksum, near the Church of Our Lady Mary of Zion, and only its guardian monk may see it.",
+          "certainty": "tradition",
+          "sources": [
+            "wikipedia-church-of-our-lady-mary-of-zion",
+            "pbs-grierson-ark-aksum"
+          ],
+          "section": "world"
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}
