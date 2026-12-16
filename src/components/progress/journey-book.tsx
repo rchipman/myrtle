@@ -42,12 +42,15 @@ export function JourneyBook({
   book,
   width,
   tilt = 0,
+  openOnHash,
 }: {
   j: Journey;
   data: JourneyData;
   book: string;
   width: number;
   tilt?: number;
+  /** Opens itself when the address ends with this hash (#book). */
+  openOnHash?: string;
 }) {
   const b = journeyBook(j, data, book);
   if (!b) return null;
@@ -75,6 +78,7 @@ export function JourneyBook({
       won={bookWon(j.progress, j.earned, book, test)}
       reflected={progress.reflected}
       tilt={tilt}
+      openOnHash={openOnHash}
       next={next}
       width={width}
       under={

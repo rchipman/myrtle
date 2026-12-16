@@ -55,7 +55,7 @@ export function BookButton({ book }: { book: string }) {
       }}
       className="relative grid size-11 shrink-0 cursor-pointer place-items-center rounded-full transition-colors hover:bg-ink/5"
     >
-      <JourneyBook j={j} data={data} book={book} width={W} />
+      <JourneyBook j={j} data={data} book={book} width={W} openOnHash="book" />
       <DonutBadge got={got} of={of} />
     </span>
   );

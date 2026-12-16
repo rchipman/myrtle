@@ -436,6 +436,7 @@ export function OpeningBook({
   next,
   width = 112,
   under,
+  openOnHash,
 }: {
   s: CoverBook;
   read: number;
@@ -456,6 +457,8 @@ export function OpeningBook({
   next: number;
   width?: number;
   under?: ReactNode;
+  /** Opens itself when the address ends with this hash. */
+  openOnHash?: string;
 }) {
   // the page that chapter is on (the cover and inside cover come first)
   const pages = paginate(chapters, parts);
@@ -468,6 +471,7 @@ export function OpeningBook({
       label={`Open ${s.name}: ${read} of ${of} chapters read`}
       title={s.name}
       openAt={openAt}
+      openOnHash={openOnHash}
       tilt={tilt}
       width={width}
       w={W}
