@@ -1,3 +1,4 @@
+import type { EventType } from "@/lib/event-types";
 import type { EntityView } from "@/components/myrtle/entity-chip";
 import type { SwapFields } from "@/components/myrtle/art-swap";
 import type { LocationConfidence } from "@/lib/content/schema";
@@ -83,6 +84,8 @@ export type AtlasMoment = {
 export type AtlasWorldEvent = {
   id: string;
   title: string;
+  /** What kind of event: its icon on every surface. */
+  type: EventType;
   text: string;
   detail?: string;
   /** Its picture, for the hover card. */

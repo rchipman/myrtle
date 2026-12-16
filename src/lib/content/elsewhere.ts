@@ -164,6 +164,8 @@ function worldPowers(): ElsewhereEvent[] {
           id: `power-${e.id}`,
           power: true as const,
           title: e.name,
+          // a kingdom or empire: the crown, as its mark-glyph is
+          type: "ruler" as const,
           text: e.summary,
           image: {
             src: fig.src,

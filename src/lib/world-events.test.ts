@@ -5,6 +5,7 @@ import { eventsAround, formatYears } from "./world-events";
 const ev = (id: string, from: number, to = from) => ({
   id,
   title: `Event ${id}`,
+  type: "war" as const,
   year: { from, to },
   about: true,
   region: "Greece",

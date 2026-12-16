@@ -7,11 +7,14 @@
  */
 import data from "../../content/world-events.json";
 import { SHOW_DRAFTS } from "./drafts";
+import type { EventType } from "./event-types";
 import { dateSpan } from "./then-now";
 
 export type WorldEventView = {
   id: string;
   title: string;
+  /** What kind of event: its icon. */
+  type: EventType;
   text: string;
   region: string;
   /** Ready to show: "About 2560 BC", "490 BC", "AD 79", "4 BC to AD 30". */
@@ -21,6 +24,7 @@ export type WorldEventView = {
 type Raw = {
   id: string;
   title: string;
+  type: EventType;
   year: { from: number; to: number };
   about: boolean;
   region: string;
@@ -82,6 +86,7 @@ export function eventsAround(
   return [...near.slice(start), ...near.slice(0, start)].map((e) => ({
     id: e.id,
     title: e.title,
+    type: e.type,
     text: e.claim.text,
     region: e.region,
     when: formatYears(e.year.from, e.year.to, e.about),

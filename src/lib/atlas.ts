@@ -246,6 +246,7 @@ export function atlasWorldEvents(): AtlasWorldEvent[] {
     .map((e) => ({
       id: e.id,
       title: e.title,
+      type: e.type,
       text: e.claim.text,
       ...(e.detail && { detail: e.detail }),
       ...(e.image && {
