@@ -15,7 +15,8 @@ import {
 } from "@/lib/bible/names";
 import { getPortrait, namePortrait, speakerPortrait } from "@/lib/art";
 import { getChapter } from "@/lib/bible/text";
-import { namesPlace } from "@/lib/bible/names-core";
+import { namesPlace, spokenOf } from "@/lib/bible/names-core";
+import { staysAt } from "@/lib/content/trail-core";
 import { GOD_LABEL } from "@/lib/speech-tags";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import {
@@ -241,17 +242,32 @@ function withNotes(trail: BookTally["trail"], bookId: string) {
     : trail;
 }
 
-function trailOf(perChapter: Array<Map<string, number>>, osis: string) {
+const locate = (id: string) => nameEntry(id)?.location;
+
+function trailOf(
+  perChapter: Array<Map<string, number>>,
+  told: Array<Set<string>>,
+  osis: string,
+) {
   const out: BookTally["trail"] = [];
+  // Whether chapters with no stop of their own still stand at the last one.
+  let carrying = false;
   perChapter.forEach((m, i) => {
     // On the map, and named in two verses or more: a passing "out of Egypt"
     // or the tabernacle's Holy Place is not where the story stands.
     const best = [...m]
       .filter(([id, c]) => c >= 2 && nameEntry(id)?.location)
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
-    if (!best) return;
     const last = out.at(-1);
-    // Chapters naming no place do not break a run.
+    if (!best) {
+      if (!last || !carrying) return;
+      const here = new Set(m.keys());
+      carrying = staysAt(last.key, here, told[i], locate);
+      if (carrying) last.to = i + 1;
+      return;
+    }
+    // Each psalm is its own poem: one set in Jerusalem says nothing of the next.
+    carrying = osis !== "Ps";
     if (last && last.key === best[0]) last.to = i + 1;
     else {
       const text = getChapter("BSB", osis, i + 1)
@@ -408,11 +424,18 @@ function counted(bookId: string, osis: string, chapters: number) {
   const people = new Map<string, number>();
   const places = new Map<string, number>();
   const placeChapters: Array<Map<string, number>> = [];
+  // the places each chapter names outside speech
+  const placeTold: Array<Set<string>> = [];
+  const isPlace = (id: string) => nameEntry(id)?.kind === "place";
   for (let c = 1; c <= chapters; c++) {
     const here = new Map<string, number>();
+    const told = new Set<string>();
     placeChapters.push(here);
+    placeTold.push(told);
     const verses = getChapter("BSB", osis, c).verses;
-    for (const [v, ids] of Object.entries(chapterNames(osis, c)))
+    const named = chapterNames(osis, c);
+    const spoken = spokenOf(verses, named, nameForms, isPlace);
+    for (const [v, ids] of Object.entries(named))
       for (const id of new Set(ids)) {
         const e = nameEntry(id);
         if (e?.kind === "person") add(people, id, 1);
@@ -422,6 +445,7 @@ function counted(bookId: string, osis: string, chapters: number) {
         ) {
           add(places, id, 1);
           add(here, id, 1);
+          if (!spoken.get(id)?.has(Number(v))) told.add(id);
         }
       }
   }
@@ -442,6 +466,7 @@ function counted(bookId: string, osis: string, chapters: number) {
     said,
     listeners,
     placeChapters,
+    placeTold,
   };
 }
 
@@ -472,6 +497,7 @@ export function bookTally(
     said,
     listeners,
     placeChapters,
+    placeTold,
   } = counted(bookId, osis, chapters);
   const conceptsUsed = rankConcepts(said, n);
   const speaking = top(speakers, n, osis, true);
@@ -487,13 +513,15 @@ export function bookTally(
     concepts: conceptsUsed,
     listeners: heard(listeners, n),
     echoes: echoes(echoCounts(osis), n),
-    trail: withNotes(trailOf(placeChapters, osis), bookId),
+    trail: withNotes(trailOf(placeChapters, placeTold, osis), bookId),
   };
 }
 
 /** A book's trail before its notes and skips, for checking trail files. */
-export const rawTrail = (bookId: string, osis: string, chapters: number) =>
-  trailOf(counted(bookId, osis, chapters).placeChapters, osis);
+export function rawTrail(bookId: string, osis: string, chapters: number) {
+  const { placeChapters, placeTold } = counted(bookId, osis, chapters);
+  return trailOf(placeChapters, placeTold, osis);
+}
 
 export type BibleTally = Omit<BookTally, "voices" | "echoes" | "trail"> & {
   /** The Old Testament books the New points back to most, and the reverse. */

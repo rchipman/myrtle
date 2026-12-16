@@ -103,14 +103,23 @@ export function markNames(
  * does a place said on its own beside a by-name.
  */
 const BY_NAMES: Record<string, readonly string[]> = {
-  arimathea: ["Joseph of Arimathea"],
+  cyrene: ["Simon of Cyrene", "Lucius of Cyrene", "man from Cyrene"],
   magadan: ["Magdalene"],
-  nazareth: ["Jesus of Nazareth", "Jesus the Nazarene", "Nazarene"],
+  // the index files Arimathea under Ramathaim (Mizpah); the New Testament
+  // names it only as Joseph's home
+  mizpah: ["Arimathea"],
+  nazareth: [
+    "Jesus Christ of Nazareth",
+    "Jesus of Nazareth",
+    "Jesus the Nazarene",
+    "Nazarene",
+  ],
   rome: ["Roman"],
 };
 
+// case aside: the cross's notice is written "JESUS OF NAZARETH"
 const wholeWord = (form: string) =>
-  new RegExp(`(?<![\\p{L}\\p{N}])${escape(form)}(?![\\p{L}\\p{N}])`, "gu");
+  new RegExp(`(?<![\\p{L}\\p{N}])${escape(form)}(?![\\p{L}\\p{N}])`, "giu");
 
 export function namesPlace(
   text: string,

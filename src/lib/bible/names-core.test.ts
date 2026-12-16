@@ -178,7 +178,19 @@ describe("namesPlace", () => {
       ),
     ).toBe(false);
     expect(
-      p("Joseph of Arimathea asked for the body", "arimathea", "Arimathea"),
+      p("Joseph of Arimathea asked for the body", "mizpah", "Arimathea"),
+    ).toBe(false);
+    expect(
+      p("Now Simon of Cyrene, the father of Alexander", "cyrene", "Cyrene"),
+    ).toBe(false);
+  });
+  it("reads a by-name in capitals", () => {
+    expect(
+      p(
+        "It read: JESUS OF NAZARETH, THE KING OF THE JEWS.",
+        "nazareth",
+        "Nazareth",
+      ),
     ).toBe(false);
   });
   it("keeps the place said on its own, and a people's name", () => {
