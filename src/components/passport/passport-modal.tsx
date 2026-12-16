@@ -379,6 +379,11 @@ export function LiftBook({
             <div style={{ transform: follow }}>
               <div
                 className="relative"
+                // a link in or under the book closes it: one to the page it
+                // is open on (Start Genesis on Genesis 1) navigates nowhere
+                onClick={(e) => {
+                  if ((e.target as Element).closest("a")) hide();
+                }}
                 onPointerDown={(e) => {
                   if (single) swipe.current = { x: e.clientX, y: e.clientY };
                 }}
