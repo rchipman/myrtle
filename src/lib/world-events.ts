@@ -15,6 +15,8 @@ export type WorldEventView = {
   title: string;
   /** What kind of event: its icon. */
   type: EventType;
+  /** Where the Bible names it: its mark is a circle. */
+  bible?: string;
   text: string;
   region: string;
   /** Ready to show: "About 2560 BC", "490 BC", "AD 79", "4 BC to AD 30". */
@@ -25,6 +27,7 @@ type Raw = {
   id: string;
   title: string;
   type: EventType;
+  bible?: string;
   year: { from: number; to: number };
   about: boolean;
   region: string;
@@ -87,6 +90,7 @@ export function eventsAround(
     id: e.id,
     title: e.title,
     type: e.type,
+    ...(e.bible && { bible: e.bible }),
     text: e.claim.text,
     region: e.region,
     when: formatYears(e.year.from, e.year.to, e.about),

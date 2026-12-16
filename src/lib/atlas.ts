@@ -247,6 +247,7 @@ export function atlasWorldEvents(): AtlasWorldEvent[] {
       id: e.id,
       title: e.title,
       type: e.type,
+      ...(e.bible && { bible: e.bible }),
       text: e.claim.text,
       ...(e.detail && { detail: e.detail }),
       ...(e.image && {

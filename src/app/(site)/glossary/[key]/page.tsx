@@ -31,6 +31,8 @@ import { isVisible } from "@/lib/content/load";
 import { eraLines, sheetView } from "@/lib/content/one-sheet-view";
 import { erasDuring } from "@/lib/content/era-door";
 import { formatYears } from "@/lib/world-events";
+import { EventMark } from "@/components/myrtle/event-type-icon";
+import { EVENT_TYPE_LABEL } from "@/lib/event-types";
 import { powerEvents } from "@/lib/content/elsewhere";
 import { Thumb } from "@/components/world/elsewhere-map";
 import { claimSourceIds } from "@/lib/content/read";
@@ -386,6 +388,13 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
         <ol className="mt-4 grid gap-x-6 gap-y-4 sm:grid-cols-2">
           {own.map((v) => (
             <li key={v.id} className="flex items-start gap-3">
+              <EventMark
+                type={v.type}
+                bible={v.bible}
+                size="md"
+                label={EVENT_TYPE_LABEL[v.type]}
+                className="mt-1.5"
+              />
               <Thumb e={v} small />
               <div className="min-w-0">
                 <p className="type-kicker text-ink-muted tabular-nums">

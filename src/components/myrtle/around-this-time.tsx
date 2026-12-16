@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Globe2 } from "lucide-react";
+import { EventMark } from "@/components/myrtle/event-type-icon";
+import { EVENT_TYPE_LABEL } from "@/lib/event-types";
 import type { WorldEventView } from "@/lib/world-events";
 
 /**
@@ -22,12 +23,10 @@ export function AroundThisTime({
   if (!e) return null;
   return (
     <span className="mt-3 flex items-start gap-1.5 border-t border-rule pt-3">
-      <Globe2
-        aria-hidden
-        className="mt-0.5 size-4 shrink-0 text-ink-muted"
-        strokeWidth={1.75}
-      />
-      <span className="sr-only">Around the same time: </span>
+      <EventMark type={e.type} bible={e.bible} size="xs" className="-mt-0.5" />
+      <span className="sr-only">
+        Around the same time, {EVENT_TYPE_LABEL[e.type]}:{" "}
+      </span>
       <span aria-live="polite" className="block min-w-0 flex-1">
         <span className="block font-reading text-base leading-snug font-medium text-ink">
           {e.title}

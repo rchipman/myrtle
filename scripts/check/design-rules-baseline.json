@@ -573,10 +573,6 @@
       "count": 1,
       "why": "from before the rule; move it to rounded-sm/md/lg/pill"
     },
-    "src/components/world/elsewhere-map.tsx | raw-font-size": {
-      "count": 2,
-      "why": "from before the rule; move it to a type-* step"
-    },
     "src/components/world/elsewhere-map.tsx | raw-spacing": {
       "count": 1,
       "why": "from before the rule; move it to the --space scale"

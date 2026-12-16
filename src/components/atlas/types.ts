@@ -86,6 +86,8 @@ export type AtlasWorldEvent = {
   title: string;
   /** What kind of event: its icon on every surface. */
   type: EventType;
+  /** Where the Bible names it: its mark is a circle, not a diamond. */
+  bible?: string;
   text: string;
   detail?: string;
   /** Its picture, for the hover card. */

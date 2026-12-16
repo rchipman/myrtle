@@ -2,18 +2,22 @@ import Image from "next/image";
 import Link from "@/components/myrtle/link";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { useId } from "react";
 import { ArtSwap } from "@/components/myrtle/art-swap";
+import { EventMark } from "@/components/myrtle/event-type-icon";
+import { ElsewhereKey, type ElsewhereKind } from "./elsewhere-key";
 import { cn } from "@/lib/cn";
 import type { ElsewhereEvent } from "@/lib/content/elsewhere";
 import { PANEL_RAISED, PANEL_FLOATING } from "@/lib/ui";
 
 /**
- * "Elsewhere in the world" (Rob, 2026-12-12): the events as numbered dots on
- * a small world map, the Bible's lands ringed, and listed below by number,
- * on every screen. Numbers that would overlap merge into one plain dot whose
- * card lists them. On a laptop, pointing at a number opens its card and marks
- * its row; pointing at a row grows its number. On a phone a tap jumps to the
- * row. Drawn on the server from Natural Earth's land (public domain); no map
+ * "Elsewhere in the world" (Rob, 2026-12-12): the events as pins on a small
+ * world map, the Bible's lands ringed, and listed below, on every screen.
+ * Each pin and row is the event's type mark (EventMark; atlas-event-icons,
+ * Rob's mock B, 2026-12-16), taught by the key above the map, which also
+ * filters. Pins that would overlap merge into one with a count, whose card
+ * lists them. On a laptop, pointing at a pin opens its card and marks its
+ * row; pointing at a row grows its pin. On a phone a tap jumps to the row. Drawn on the server from Natural Earth's land (public domain); no map
  * engine. Approved from the world mock (2026-12-12); its specimen is on
  * /tfl/design-system, Atlas, Elsewhere in the world.
  */
@@ -83,16 +87,42 @@ function cluster(events: Ev[], r: number): Marker[] {
   }
 }
 
-/** "3 to 8" for a run, "3, 5 and 9" otherwise. */
-function numbers(evs: Ev[]) {
-  const ns = evs.map((e) => e.n);
-  if (ns.every((n, k) => k === 0 || n === ns[k - 1] + 1))
-    return `${ns[0]} to ${ns.at(-1)}`;
-  return `${ns.slice(0, -1).join(", ")} and ${ns.at(-1)}`;
-}
-
 /** Where an event happened; for a power, what it was. */
 const where = (e: ElsewhereEvent) => (e.power ? "Kingdom or empire" : e.place);
+
+/** Its kind for the key's filter: its type, or "power". */
+const kindOf = (e: ElsewhereEvent): ElsewhereKind =>
+  e.power ? "power" : e.type;
+
+/** The short name of where a marker stands: "Punjab", "Anyang". */
+const spot = (evs: ElsewhereEvent[]) =>
+  evs
+    .map((v) => v.place.split(",").at(-1)!.trim())
+    .sort((a, b) => a.length - b.length)[0];
+
+/** An event's mark: its type in a diamond, a circle when the Bible names it, a power plain. */
+function Mark({
+  e,
+  count,
+  size = "sm",
+  className,
+}: {
+  e: ElsewhereEvent;
+  count?: number;
+  size?: "xs" | "sm" | "md";
+  className?: string;
+}) {
+  return (
+    <EventMark
+      type={e.type}
+      bible={e.bible}
+      power={e.power}
+      count={count}
+      size={size}
+      className={className}
+    />
+  );
+}
 
 export function ElsewhereMap({
   events: given,
@@ -102,8 +132,9 @@ export function ElsewhereMap({
   /** The Atlas's world layer for these years. */
   atlasHref: string;
 }) {
-  // numbered west to east, the order the eye reads the map; events within
-  // 3° share a slot so their numbers run together
+  const scope = `elsewhere-${useId().replace(/[^\w-]/g, "")}`;
+  // listed west to east, the order the eye reads the map; events within
+  // 3° share a slot so their rows run together
   const events: Ev[] = [...given]
     .sort(
       (a, b) => Math.round(a.lon / 3) - Math.round(b.lon / 3) || b.lat - a.lat,
@@ -145,6 +176,7 @@ export function ElsewhereMap({
       <li
         key={e.id}
         data-ev={evs.map((v) => v.id).join(" ")}
+        data-kinds={[...new Set(evs.map(kindOf))].join(" ")}
         className="group absolute focus-within:z-20 hover:z-20"
         style={{ left: `${left}%`, top: `${top}%` }}
       >
@@ -152,12 +184,24 @@ export function ElsewhereMap({
           href={`#ev-${e.id}`}
           aria-label={
             many
-              ? `${numbers(evs)}, ${evs.length} events near ${e.place.split(",").at(-1)!.trim()}`
-              : `${e.n}. ${e.when}, ${where(e)}: ${e.title}`
+              ? `${evs.length} events near ${spot(evs)}`
+              : `${e.when}, ${where(e)}: ${e.title}`
           }
-          className="badge -mt-3 -ml-3 grid size-6 place-items-center rounded-full bg-ink font-ui text-xs font-bold text-page tabular-nums ring-2 ring-page transition-[scale] group-hover:scale-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink max-lg:-mt-[11px] max-lg:-ml-[11px] max-lg:size-[22px] max-lg:text-[0.6875rem]"
+          className="badge relative -mt-[13px] -ml-[13px] block rounded-full transition-[scale] group-hover:scale-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
         >
-          {many ? <span className="block size-2 rounded-full bg-page" /> : e.n}
+          <Mark e={e} count={evs.length} className="grid" />
+          {/* its place, beside it on a wide map (on its left near the edge) */}
+          {withCard && (
+            <span
+              aria-hidden
+              className={cn(
+                "absolute top-1/2 -translate-y-1/2 rounded-sm bg-map-land/85 px-1 font-ui text-xs leading-5 whitespace-nowrap text-ink-muted",
+                left > 85 ? "right-full mr-1" : "left-full ml-1",
+              )}
+            >
+              {e.power ? e.title : spot(evs)}
+            </span>
+          )}
         </a>
         {withCard && (
           <div
@@ -177,19 +221,12 @@ export function ElsewhereMap({
             {many ? (
               <>
                 <p className="type-kicker text-ink tabular-nums">
-                  {numbers(evs)} &middot;{" "}
-                  {
-                    evs
-                      .map((v) => v.place.split(",").at(-1)!.trim())
-                      .sort((a, b) => a.length - b.length)[0]
-                  }
+                  {evs.length} events &middot; {spot(evs)}
                 </p>
                 <ol className="mt-2 space-y-2">
                   {evs.map((v) => (
                     <li key={v.id} className="flex items-center gap-2.5">
-                      <span className="grid size-5 shrink-0 place-items-center rounded-full bg-ink font-ui text-[0.6875rem] font-bold text-page tabular-nums">
-                        {v.n}
-                      </span>
+                      <Mark e={v} size="xs" />
                       <Thumb e={v} small />
                       <div className="min-w-0">
                         <p className="type-kicker text-ink-muted tabular-nums">
@@ -233,9 +270,22 @@ export function ElsewhereMap({
     );
   };
 
+  // the key: each kind on this map with its count, most first, powers last
+  const counts = new Map<ElsewhereKind, number>();
+  for (const e of events)
+    counts.set(kindOf(e), (counts.get(kindOf(e)) ?? 0) + 1);
+  const kinds = [...counts]
+    .map(([kind, count]) => ({ kind, count }))
+    .sort(
+      (a, b) =>
+        Number(a.kind === "power") - Number(b.kind === "power") ||
+        b.count - a.count,
+    );
+
   return (
-    <div className="elsewhere">
+    <div className="elsewhere" id={scope}>
       <style>{link}</style>
+      <ElsewhereKey scope={scope} kinds={kinds} />
       <div
         className={cn(PANEL_RAISED, "relative mt-4")}
         style={{ aspectRatio: `${cw} / ${ch}` }}
@@ -299,11 +349,10 @@ export function ElsewhereMap({
             key={e.id}
             id={`ev-${e.id}`}
             data-row={e.id}
+            data-kinds={kindOf(e)}
             className="flex scroll-mt-28 items-center gap-3 rounded-md p-2 transition-colors"
           >
-            <span className="grid size-6 shrink-0 place-items-center rounded-full bg-ink font-ui text-xs font-bold text-page tabular-nums">
-              {e.n}
-            </span>
+            <Mark e={e} size="md" />
             <Thumb e={e} />
             <div className="min-w-0">
               <p className="type-kicker text-ink tabular-nums">{e.when}</p>

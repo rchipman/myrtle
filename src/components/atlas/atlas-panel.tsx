@@ -32,6 +32,8 @@ import {
 } from "./types";
 import { ERAS, type EraId } from "@/lib/story";
 import { PANEL_INSET } from "@/lib/ui";
+import { EventMark } from "@/components/myrtle/event-type-icon";
+import { EVENT_TYPE_LABEL } from "@/lib/event-types";
 
 const RING: Record<LocationConfidence, string> = {
   certain: "border-solid",
@@ -785,7 +787,10 @@ export function EventDetail({
           </figcaption>
         </figure>
       )}
-      <p className="type-kicker text-ink">Elsewhere in the world</p>
+      <p className="flex items-center gap-1.5 type-kicker text-ink">
+        <EventMark type={e.type} bible={e.bible} size="xs" />
+        World event · {EVENT_TYPE_LABEL[e.type]}
+      </p>
       <h2
         ref={heading}
         tabIndex={-1}

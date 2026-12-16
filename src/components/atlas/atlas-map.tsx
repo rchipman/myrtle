@@ -86,6 +86,9 @@ import { fullEvent, fullPlace, loadDetails } from "./load-details";
 import { Portrait } from "@/components/myrtle/portrait";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { FilterPill } from "@/components/myrtle/filter-pill";
+import { EventMark } from "@/components/myrtle/event-type-icon";
+import { EVENT_TYPE_LABEL, type EventType } from "@/lib/event-types";
+import { EventKey } from "./event-key";
 import { cn } from "@/lib/cn";
 import {
   MINI_ERA,
@@ -355,15 +358,18 @@ export function AtlasMap({
         right: side,
       };
     }
+    // the Kinds of event key (EventKey) shows with the world layer: a
+    // panel down the left on a wide screen, a row of pills on a phone
+    const key = new URLSearchParams(location.search).get("world") === "1";
     return wide()
       ? {
           top: 80,
           bottom: Math.max(c.dock + 40, land),
-          left: c.list ? 400 : 48,
+          left: c.list ? 400 : key ? 280 : 48,
           right: c.detail ? 440 : 64,
         }
       : {
-          top: 80,
+          top: key ? 128 : 80,
           bottom:
             c.detail || c.list ? Math.round(innerHeight * 0.55) : c.dock + 24,
           left: 24,
@@ -1398,10 +1404,31 @@ export function AtlasMap({
     window.dispatchEvent(new CustomEvent(MINI_POP, { detail }));
   }, [chosen, ruledKey, ruledYear, powers]);
 
-  const shownEvents = useMemo(
+  const eraEvents = useMemo(
     () => (world ? eventsIn(events, era) : []),
     [world, events, era],
   );
+  /** The kinds of event the key has on: none shows them all. */
+  const [kinds, setKinds] = useState<EventType[]>([]);
+  const shownEvents = useMemo(
+    () =>
+      kinds.length
+        ? eraEvents.filter((e) => kinds.includes(e.type))
+        : eraEvents,
+    [eraEvents, kinds],
+  );
+  const kindCounts = useMemo(() => {
+    const n: Partial<Record<EventType, number>> = {};
+    for (const e of eraEvents) n[e.type] = (n[e.type] ?? 0) + 1;
+    return n;
+  }, [eraEvents]);
+  /** How many shown events stand at each spot, for a pin's count. */
+  const atSpot = useMemo(() => {
+    const n = new Map<string, number>();
+    for (const e of shownEvents)
+      n.set(`${e.lat},${e.lon}`, (n.get(`${e.lat},${e.lon}`) ?? 0) + 1);
+    return n;
+  }, [shownEvents]);
   const happening = chosen
     ? null
     : (shownEvents.find((e) => e.id === eventId) ?? null);
@@ -1643,6 +1670,7 @@ export function AtlasMap({
             image={details?.events[event.id]?.image}
             host={el}
             shown={shownEvents.includes(event)}
+            count={atSpot.get(`${event.lat},${event.lon}`)}
             chosen={event.id === happening?.id}
             onChoose={() => chooseEvent(event.id)}
             realms={realmsOf?.events[event.id]}
@@ -1697,6 +1725,14 @@ export function AtlasMap({
           </button>
         )}
       </div>
+      {world && !listOpen && (
+        <EventKey
+          counts={kindCounts}
+          on={kinds}
+          onChange={setKinds}
+          className="cinema-hide absolute top-16 z-20 max-sm:inset-x-0 sm:left-3"
+        />
+      )}
       {/* top right: My Journey and its menu (Rob, 2026-12-06) */}
       <div className="cinema-hide absolute top-3 right-3 z-30 flex items-center gap-2">
         <FocusJourneyBadge className="shadow-raised" />
@@ -2126,11 +2162,12 @@ function raise(el: HTMLElement, z: string) {
   el.style.zIndex = z;
 }
 
-/** A world event's pin: a gilt diamond, apart from the places' rings. */
+/** A world event's pin: its type's mark (EventMark), apart from the places' rings. */
 function EventPin({
   event,
   host,
   shown,
+  count,
   chosen,
   onChoose,
   realms,
@@ -2143,6 +2180,8 @@ function EventPin({
   /** Its map marker, raised above its neighbours while pointed at, as the places' are. */
   host: HTMLElement;
   shown: boolean;
+  /** How many shown events share its spot: a badge when more than one. */
+  count?: number;
   chosen: boolean;
   onChoose: () => void;
   /** The powers it names, outlined on the map while it is pointed at. */
@@ -2184,12 +2223,15 @@ function EventPin({
         aria-pressed={chosen}
         className="group flex items-center gap-1.5 rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
-        <span
-          aria-hidden
+        <EventMark
+          type={event.type}
+          bible={event.bible}
+          chosen={chosen}
+          count={count}
+          size="md"
           className={cn(
-            "block size-3 shrink-0 rotate-45 border-2 border-ink transition-transform",
+            "transition-transform motion-reduce:transition-none",
             hovered && "scale-125",
-            chosen ? "bg-ink" : "bg-gilt",
           )}
         />
         {/* the title only when chosen: a world of labels would crowd the story's own, and the hover card names it */}
@@ -2201,7 +2243,8 @@ function EventPin({
         >
           {event.title}
           <span className="sr-only">
-            , {event.when}, elsewhere in the world
+            , {EVENT_TYPE_LABEL[event.type]}, {event.when}, elsewhere in the
+            world
           </span>
         </span>
       </button>

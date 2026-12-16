@@ -30,6 +30,8 @@ import { isVisible } from "@/lib/content/load";
 import { getContent, sourcesById } from "@/lib/content/site-content";
 import { PANEL_HEADING, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { EventMark } from "@/components/myrtle/event-type-icon";
+import { EVENT_TYPE_LABEL } from "@/lib/event-types";
 
 /**
  * A world event's one sheet (elsewhere-sheets, mock A, 2026-12-16): the
@@ -299,7 +301,14 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
               <Thumb e={event} large />
               <div className="min-w-0 flex-1">
                 <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
-                  <span>World event</span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <EventMark
+                      type={event.type}
+                      bible={event.bible}
+                      size="xs"
+                    />
+                    World event · {EVENT_TYPE_LABEL[event.type]}
+                  </span>
                   {(sheet.status === "draft" || event.status === "draft") && (
                     <DraftBadge />
                   )}
@@ -406,6 +415,13 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
                 <ol className="mt-4 grid gap-x-6 gap-y-4 sm:grid-cols-2">
                   {others.map((v) => (
                     <li key={v.id} className="flex items-start gap-3">
+                      <EventMark
+                        type={v.type}
+                        bible={v.bible}
+                        size="md"
+                        label={EVENT_TYPE_LABEL[v.type]}
+                        className="mt-1.5"
+                      />
                       <Thumb e={v} small />
                       <div className="min-w-0">
                         <p className="type-kicker text-ink-muted tabular-nums">

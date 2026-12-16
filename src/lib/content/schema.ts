@@ -761,6 +761,12 @@ export const WorldEvent = z.object({
   title: z.string().min(5).max(70),
   /** What kind of event: its icon on every surface (lib/event-types.ts). */
   type: z.enum(EVENT_TYPES),
+  /**
+   * Where the Bible itself names it, its ruler or its building ("1 Kings
+   * 14:25" for Shishak): its mark is a circle, like a place pin, in place of
+   * the Elsewhere diamond (atlas-event-icons, Rob's look A).
+   */
+  bible: z.string().min(5).max(40).optional(),
   year: TimeRange,
   /** The date is approximate: shown as "About 2560 BC". */
   about: z.boolean(),

@@ -71,6 +71,7 @@ None open. Rob settled the last of them on 2026-12-15; a new disagreement goes h
 - Maps keep their own layer so overlays never cover the mini reader; the mini reader docks bottom right (full width on phones). *From:* DECISIONS. **Held by:** review
 - A glossary sheet says each fact once above the fold: a world event's sheet leads with one row of five Ws (What, When with its certainty, Where, Who, Why with its era), a stacked list on a phone, and no line under the title repeats them; Why it matters follows In short. *Why:* Rob, 12-16: "I think this could be laid out better", then "improve the top 5Ws piece". *From:* status elsewhere-sheets. **Held by:** review
 - A sheet shows a map only where the place is known (a located site); with no known place, the Where section is its line of words, never an empty box. An event's map opens wide enough to draw its era's powers and name the Bible's places around it. *Why:* Rob, 12-16: "only if we know where it was should we show the map"; the close map read as blank. *From:* status elsewhere-sheets. **Held by:** review
+- A world event is drawn as its type's mark (EventMark), the same on the Atlas, era maps, sheets and date cards: the type's icon in a diamond; a circle when the Bible names the event; a plain ink diamond for a power. Pins at one spot show a count. Where marks are mapped, a Kinds of event key with counts teaches them and filters the map. *Why:* Rob, 12-16, picked mock B for atlas-event-icons: the type reads at a glance. *From:* status atlas-event-icons. **Held by:** review
 
 ## Buttons and controls
 

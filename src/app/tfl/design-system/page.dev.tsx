@@ -55,7 +55,7 @@ import {
 } from "@/lib/content/site-content";
 import { ERA_YEARS, ERAS } from "@/lib/story";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
-import { EventTypeIcon } from "@/components/myrtle/event-type-icon";
+import { EventMark } from "@/components/myrtle/event-type-icon";
 import { EVENT_TYPES, EVENT_TYPE_LABEL } from "@/lib/event-types";
 import { elsewhere } from "@/lib/content/elsewhere";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
@@ -1904,23 +1904,31 @@ export default function DesignPage() {
           <Section
             id="elsewhere"
             title="Elsewhere in the world"
-            note="ElsewhereMap, on era and book pages: numbered dots on a small world map with the Bible's lands ringed, the events listed below by number. Numbers that would overlap merge into one plain dot whose card lists them. Events in the Bible's own lands are left out, and no place shows more than two. Tried first: leader lines to cards round the map (too busy), bare dots with hover cards (nothing to scan). Here the Kingdom era."
+            note="ElsewhereMap, on era and book pages: each event's type mark on a small world map with the Bible's lands ringed, the events listed below with the same marks, and a Kinds of event key above that filters both. Pins that would overlap merge into one with a count, whose card lists them. Events in the Bible's own lands are left out, and no place shows more than two. Tried first: leader lines to cards round the map (too busy), bare dots with hover cards (nothing to scan). Here the Kingdom era."
           >
             <ElsewhereMap
               events={elsewhere(ERA_YEARS.kingdom)}
               atlasHref="/atlas?era=kingdom&world=1"
             />
             <p className="mt-6 font-ui text-xs text-ink-muted">
-              Event types: one icon each, the same on every surface
-              (EventTypeIcon).
+              Event types: one mark each, the same on every surface (EventMark):
+              its icon in a diamond; a circle when the Bible names the event; a
+              plain ink diamond for a power.
             </p>
             <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 font-ui text-sm">
               {EVENT_TYPES.map((t) => (
                 <li key={t} className="flex items-center gap-1.5">
-                  <EventTypeIcon type={t} decorative className="size-4" />
+                  <EventMark type={t} size="xs" />
                   {EVENT_TYPE_LABEL[t]}
                 </li>
               ))}
+              <li className="flex items-center gap-1.5">
+                <EventMark type="ruler" bible="Luke 2:1" size="xs" />
+                Named in the Bible
+              </li>
+              <li className="flex items-center gap-1.5">
+                <EventMark type="ruler" power size="xs" />A power
+              </li>
             </ul>
           </Section>
 
