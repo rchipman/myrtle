@@ -18,6 +18,7 @@ import { Flower } from "@/components/myrtle/brand";
 import { INK, PAPER, Stamp } from "./stamp";
 import { PathStamp, RibbonSeal, Visa, type SealTier } from "./awards";
 import { ARCS, FRAME_OF, type Arc, type Stop } from "./arcs";
+import { METAL } from "@/lib/tiers";
 
 /**
  * Mock (Rob, 2026-12-11): the passport as a little book you can flip
@@ -87,6 +88,11 @@ function Paper({
   );
 }
 
+/** A colour mixed toward black, keeping `percent` of it. */
+function darker(colour: string, percent: number) {
+  return `color-mix(in srgb, ${colour} ${percent}%, black)`;
+}
+
 /** Each path's passport has its own leather, as countries' passports do (Rob, 2026-12-12): light, body and shade. */
 export type Tone = [string, string, string];
 export const TONES: Record<string, Tone> = {
@@ -99,6 +105,12 @@ export const TONES: Record<string, Tone> = {
   "pauls-journeys": ["#2f5d5f", "#22484a", "#163233"],
   "the-parables": ["#5d5f2e", "#47491f", "#2f3014"],
   "women-of-the-bible": ["#6e3a4a", "#552b39", "#3a1c26"],
+  // the gold of the award metals, darkened to leather: a royal ochre
+  "line-of-david": [
+    darker(METAL.gold.ink, 80),
+    darker(METAL.gold.ink, 62),
+    darker(METAL.gold.ink, 42),
+  ],
 };
 
 /** A passport's look, as each deck has its own back (Rob, 2026-12-12): leather, foil emblem and border. */
@@ -221,6 +233,23 @@ const EMBLEM: Record<string, ReactNode> = {
       <path d="M-4 -19 V-12 C-14 -8 -15 6 -8 16 H8 C15 6 14 -8 4 -12 V-19" />
       <path d="M-5 -10 C-14 -12 -14 -2 -9 -2 M5 -10 C14 -12 14 -2 9 -2" />
       <path d="M-11 3 H11" opacity=".6" />
+    </g>
+  ),
+  // a crown, for David's throne
+  "line-of-david": (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-17 9 L-19 -10 L-9 -1 L0 -16 L9 -1 L19 -10 L17 9 Z" />
+      <path d="M-17 15 H17 M-17 9 V15 M17 9 V15" />
+      <circle cx="-19" cy="-12.5" r="1.6" fill="currentColor" />
+      <circle cy="-18.5" r="1.6" fill="currentColor" />
+      <circle cx="19" cy="-12.5" r="1.6" fill="currentColor" />
+      <path d="M0 2 L3 5 L0 8 L-3 5 Z" opacity=".7" />
     </g>
   ),
 };

@@ -343,6 +343,11 @@ today.
 | The night search | Song of Songs, "The night search", "Do not stir up love" | A walled city at night under a moon, a young woman hurrying through an empty square while two watchmen with lamps walk the wall (Song 3:1-3, 5:7); a door left open with no one outside (Song 5:6). No violence shown. **Commons** in place: Moore, The Shulamite. No night picture yet |
 | A garden locked | Song of Songs, "A garden locked", "Arise, my love" | A walled Israelite garden with pomegranate trees, spice beds and a spring flowing out under the wall (Song 4:12-15); spring blossom on the vines, turtledoves, a small fox at the edge of the vineyard (Song 2:11-15). **Commons** in place: the Little Garden of Paradise, Burne-Jones's Sponsa de Libano, a turtle dove photo |
 | Love as strong as death | Song of Songs, "Love is strong as death" | A carved stone seal on a cord resting over a heart (Song 8:6); a great river in flood around a small steady flame (Song 8:7); a hillside vineyard at evening (Song 8:12). **Commons** in place: the Shema seal replica |
+| Naomi holds Obed | The Line of David, stop 1 "A son born to Naomi" | Stop sketch, prompt path-sketch-obed-is-born in scripts/art/prompts.json; not generated (needs Rob's go, Flash Batch) |
+| Samuel anoints David | The Line of David, stop 2 "The youngest son" | Stop sketch, prompt path-sketch-jesses-youngest; not generated |
+| The tribes turn away at Shechem | The Line of David, stop 6 "A lamp in Jerusalem" | Stop sketch, prompt path-sketch-a-lamp-in-jerusalem; not generated |
+| Joash crowned in the temple | The Line of David, stop 7 "One child left" | Stop sketch, prompt path-sketch-joash-hidden-in-the-temple; not generated |
+| Zerubbabel, God's signet ring | The Line of David, stop 10 "My signet ring" | Stop sketch, prompt path-sketch-zerubbabel-the-signet; not generated |
 
 The Commons paintings are drafts, cited where they show; a Myrtle painting can still replace any of them. A stop's `picture` heads its session and fills its medallion unless the spotlight has a real portrait (a stand-in gives way to the painting).
 

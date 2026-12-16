@@ -170,6 +170,28 @@ const WOMEN = [
   ]),
 ];
 
+const LINE = [
+  part("I", "A King from Bethlehem", "Ruth, 1 and 2 Samuel", INK.gold, [
+    ["obed-is-born", "BETHLEHEM", "The judges", "bethlehem"],
+    ["jesses-youngest", "BETHLEHEM", "Saul's day", "songbook"],
+    ["king-of-all-israel", "HEBRON", "David crowned", "davidcity"],
+    ["a-house-forever", "JERUSALEM", "David's reign", "elah"],
+  ]),
+  part("II", "A Lamp in Jerusalem", "Kings, Chronicles, Isaiah", INK.red, [
+    ["solomon-on-the-throne", "GIHON", "Solomon crowned", "gibeon"],
+    ["a-lamp-in-jerusalem", "SHECHEM", "The split", "samaria"],
+    ["joash-hidden-in-the-temple", "THE TEMPLE", "Six years hidden", "menorah"],
+    ["a-shoot-from-the-stump", "ZION", "Isaiah's day", "lily"],
+    ["the-lamp-burns-low", "BABYLON", "The exile", "babylon"],
+  ]),
+  part("III", "The Son of David", "Haggai, Gospels, Revelation", INK.violet, [
+    ["zerubbabel-the-signet", "SECOND TEMPLE", "The return", "watergate"],
+    ["son-of-david-born", "BETHLEHEM", "Herod's day", "manger"],
+    ["hosanna-to-the-son-of-david", "JERUSALEM", "Passover week", "davidcity"],
+    ["the-root-of-david", "PATMOS", "John's vision", "patmos"],
+  ]),
+];
+
 const PARABLES = [
   part("I", "By the Lake", "Mark 4, Matthew 13", INK.green, [
     ["the-sower", "THE LAKESHORE", "In Galilee", "tekoa"],
@@ -257,6 +279,7 @@ const PARTS: Record<string, Arc[]> = {
   "the-parables": reached(PARABLES, 0),
   "easter-week": reached(EASTER, 0),
   "pauls-journeys": reached(PAUL, 0),
+  "line-of-david": reached(LINE, 0),
 };
 
 /**
