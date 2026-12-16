@@ -26,7 +26,10 @@ export function markRows(ids: string[]): Element | null {
 }
 
 const SUP = "ml-px font-ui text-[0.7em] leading-none";
-const LINK = "px-px font-semibold text-cite no-underline hover:underline";
+// The number stays small, but a tap lands on a 24px-tall area around it
+// (design review of inline-sources-phone-fixes: tap targets 24px at least).
+const LINK =
+  "relative px-px font-semibold text-cite no-underline hover:underline before:absolute before:-inset-x-1 before:-inset-y-2 before:content-['']";
 
 /**
  * One superscript number, or one for a run of three or more (7-12), linked
