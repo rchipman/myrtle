@@ -1261,6 +1261,8 @@ export const Path = z.object({
    * section of their own.
    */
   kind: z.enum(["whole-story", "book-by-book", "short", "topic", "entity"]),
+  /** On an entity path, what it follows; its card says "One life", "One place" or "One thing". */
+  follows: z.enum(["person", "place", "thing"]).optional(),
   /** A painted scene (content/art/scenes.json) for the path's card. */
   scene: Id.optional(),
   sessions: z.array(Session).min(1),

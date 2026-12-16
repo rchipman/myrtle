@@ -13,6 +13,13 @@ import { pathPlain } from "@/lib/path-art";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
+/** The kicker of an entity path's card, by what it follows. */
+const FOLLOWS = {
+  person: "One life",
+  place: "One place",
+  thing: "One thing",
+} as const;
+
 /**
  * One path to walk: its painting (or a slot for one), how long it is, what
  * walking it earns, and the reader's progress. Used on /paths and My Journey.
@@ -77,8 +84,12 @@ export function PathChoiceCard({
         </div>
       )}
       <p className="type-kicker text-ink">
-        {path.id === "whole-story" ? "The whole Bible" : "One thread"} · about{" "}
-        {Math.round(minutes / 5) * 5} minutes in all
+        {path.id === "whole-story"
+          ? "The whole Bible"
+          : path.follows
+            ? FOLLOWS[path.follows]
+            : "One thread"}{" "}
+        · about {Math.round(minutes / 5) * 5} minutes in all
       </p>
       <H className="font-reading text-2xl font-medium group-hover:underline">
         <Link

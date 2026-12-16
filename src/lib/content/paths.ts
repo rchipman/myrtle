@@ -100,6 +100,7 @@ function buildVisiblePath(id: string): VisiblePath | null {
     title: path.title,
     summary: path.summary,
     kind: path.kind,
+    ...(path.follows && { follows: path.follows }),
     status: path.status,
     ...(path.scene && { scene: path.scene }),
     arcs: path.arcs,

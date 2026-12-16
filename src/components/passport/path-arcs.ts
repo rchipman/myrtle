@@ -270,7 +270,36 @@ const PAUL = [
   ]),
 ];
 
+const ELIJAH = [
+  part("I", "The Drought", "1 Kings 17 and 18", INK.red, [
+    ["ravens-and-a-widows-jar", "ZAREPHATH", "About 860 BC", "sea"],
+    ["elijah-on-carmel", "CARMEL", "Third year", "carmel"],
+  ]),
+  part(
+    "II",
+    "The Run and the Reckoning",
+    "1 Kings 19 and 21, 2 Kings 1",
+    INK.bronze,
+    [
+      ["a-whisper-at-horeb", "HOREB", "Forty days", "horeb"],
+      ["the-vineyard-at-jezreel", "JEZREEL", "Ahab's day", "keys"],
+      ["elijah-and-the-god-of-ekron", "SAMARIA", "About 852 BC", "samaria"],
+    ],
+  ),
+  part(
+    "III",
+    "The Chariot and the Return",
+    "2 Kings 2, Malachi, Mark, James",
+    INK.gold,
+    [
+      ["elijah-taken-up", "JERICHO", "About 850 BC", "flames"],
+      ["elijah-comes-back", "THE MOUNTAIN", "Jesus' day", "mount"],
+    ],
+  ),
+];
+
 const PARTS: Record<string, Arc[]> = {
+  elijah: reached(ELIJAH, 0),
   christmas: reached(CHRISTMAS, 0),
   "the-exodus": reached(EXODUS, 0),
   "jesus-in-the-old-testament": reached(JESUS_OT, 0),

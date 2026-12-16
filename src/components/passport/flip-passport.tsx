@@ -88,6 +88,11 @@ function Paper({
   );
 }
 
+/** A stamp ink darkened to a leather's light, body and shade. */
+function leather(ink: string): Tone {
+  return [darker(ink, 80), darker(ink, 62), darker(ink, 42)];
+}
+
 /** A colour mixed toward black, keeping `percent` of it. */
 function darker(colour: string, percent: number) {
   return `color-mix(in srgb, ${colour} ${percent}%, black)`;
@@ -105,6 +110,13 @@ export const TONES: Record<string, Tone> = {
   "pauls-journeys": ["#2f5d5f", "#22484a", "#163233"],
   "the-parables": ["#5d5f2e", "#47491f", "#2f3014"],
   "women-of-the-bible": ["#6e3a4a", "#552b39", "#3a1c26"],
+  // the five entity paths (Rob, 2026-12-16), each a stamp ink darkened to
+  // leather: fire, the sea, the ark's violet, grey stone, the river
+  elijah: leather(INK.red),
+  peter: leather(INK.blue),
+  "the-ark": leather(INK.violet),
+  bethel: leather(INK.silver),
+  "the-jordan": leather(INK.green),
   // the gold of the award metals, darkened to leather: a royal ochre
   "line-of-david": [
     darker(METAL.gold.ink, 80),
@@ -250,6 +262,87 @@ const EMBLEM: Record<string, ReactNode> = {
       <circle cy="-18.5" r="1.6" fill="currentColor" />
       <circle cx="19" cy="-12.5" r="1.6" fill="currentColor" />
       <path d="M0 2 L3 5 L0 8 L-3 5 Z" opacity=".7" />
+    </g>
+  ),
+  // a flame, for the fire on Carmel and the chariot
+  elijah: (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M0 20 C-12 20 -16 10 -11 0 C-9 5 -6 6 -5 4 C-7 -6 -2 -14 4 -21 C4 -12 15 -6 14 6 C13 15 8 20 0 20 Z" />
+      <path
+        d="M0 16 C-5 16 -7 11 -4 6 C-2 9 0 8 0 6 C1 9 6 10 5 13 C4 15 2 16 0 16 Z"
+        opacity=".7"
+      />
+    </g>
+  ),
+  // a key, for the keys of the kingdom
+  peter: (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <circle cx="0" cy="-12" r="7" />
+      <circle cx="0" cy="-12" r="2.5" opacity=".7" />
+      <path d="M0 -5 V20" />
+      <path d="M0 11 H7 M0 16 H5" />
+    </g>
+  ),
+  // the ark: a chest on its poles, two wings over the lid
+  "the-ark": (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-14 -2 H14 V16 H-14 Z" />
+      <path d="M-21 7 H21" />
+      <path d="M-14 -2 C-12 -10 -6 -15 -1 -17 C-3 -11 -3 -6 -2 -2" />
+      <path d="M14 -2 C12 -10 6 -15 1 -17 C3 -11 3 -6 2 -2" />
+      <path d="M-10 12 H10" opacity=".6" />
+    </g>
+  ),
+  // the ladder of Jacob's dream
+  bethel: (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-9 20 L-4 -20 M9 20 L4 -20" />
+      <path d="M-8.3 14 H8.3 M-7.5 7 H7.5 M-6.6 0 H6.6 M-5.8 -7 H5.8 M-5 -14 H5" />
+      <path
+        d="M-16 -16 l2 2 M16 -16 l-2 2 M-18 -6 h3 M18 -6 h-3"
+        opacity=".6"
+      />
+    </g>
+  ),
+  // stones piled by the river
+  "the-jordan": (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-12 6 C-13 1 -8 -1 -3 0 C1 1 2 6 -2 7 Z" />
+      <path d="M2 7 C1 2 6 0 11 1 C14 2 14 6 11 7 Z" />
+      <path d="M-6 -1 C-7 -7 -2 -9 3 -8 C7 -7 7 -2 4 0" />
+      <path d="M-3 -9 C-4 -14 0 -16 3 -15 C6 -14 5 -10 3 -9" />
+      <path d="M-20 13 q5 -3 10 0 t10 0 t10 0 t10 0" />
+      <path d="M-20 19 q5 -3 10 0 t10 0 t10 0 t10 0" opacity=".6" />
     </g>
   ),
 };
