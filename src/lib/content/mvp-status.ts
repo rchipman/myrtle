@@ -675,15 +675,18 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       // data/names/clips.json: content id → the narrator's span (scripts/audio/name-clips.ts)
       const clips =
         json<Record<string, unknown>>("data/names/clips.json") ?? {};
+      // data/names/voiced.json: the rest, in the Whole Story voice
+      const voiced =
+        json<Record<string, unknown>>("data/names/voiced.json") ?? {};
       const said = glossary.filter((e) => e.say);
       return {
         id: "names-heard",
         title: "Every name said in the narrator's voice",
-        done: "Each glossary entry with a pronunciation plays the narrator saying it (BSB, or the KJV reading where the BSB has no clean clip), not the browser's voice.",
-        n: said.filter((e) => e.id && e.id in clips).length,
+        done: "Each glossary entry with a pronunciation plays a recorded voice saying it (the narrator, BSB or KJV; else the Whole Story voice), not the browser's voice.",
+        n: said.filter((e) => e.id && (e.id in clips || e.id in voiced)).length,
         of: said.length,
         detail:
-          "Rerun 2026-12-12 over all 66 timed books, with the KJV narrator as fallback (Rob, 2026-12-09). The rest are names the narrators never say cleanly in a timed verse",
+          "Rerun 2026-12-12 over all 66 timed books, with the KJV narrator as fallback (Rob, 2026-12-09). The names neither narrator says cleanly are voiced in the Whole Story voice (Gemini TTS, Sulafat): data/names/voiced.json",
       };
     })(),
     (() => {

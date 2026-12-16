@@ -5,7 +5,8 @@
  * `SayName`: the respelling ("AY-bruh-ham", stressed syllable in capitals)
  * and a speaker button. Where the narrator says the name (`say.heard`), it
  * plays that moment of Bob Souer's public-domain reading, streamed from
- * openbible.com like the read-along; otherwise the browser's own voice reads
+ * openbible.com like the read-along (or, for a name he never says cleanly,
+ * a clip in the Whole Story voice from public/audio/names); otherwise the browser's own voice reads
  * it (Web Speech API), and the button only appears where the browser can
  * speak.
  *
@@ -84,7 +85,13 @@ export function SpeakButton({
   return (
     <button
       type="button"
-      data-tip={heard ? `As the narrator says it (${heard.ref})` : undefined}
+      data-tip={
+        heard
+          ? heard.src.startsWith("/")
+            ? "As the Whole Story voice says it"
+            : `As the narrator says it (${heard.ref})`
+          : undefined
+      }
       onClick={(e) => {
         e.stopPropagation();
         if (heard) playClip(heard, voice);

@@ -99,12 +99,15 @@ export function frozen<T>(xs: T[]): T[] {
  * back to the browser's only where he never says the name.
  */
 function withClips(c: ReturnType<typeof loadContentOrThrow>) {
-  const file = join(process.cwd(), "data/names/clips.json");
-  if (!existsSync(file)) return c;
-  const clips = JSON.parse(readFileSync(file, "utf8")) as Record<
-    string,
-    NonNullable<NonNullable<Entity["say"]>["heard"]>
-  >;
+  type Clip = NonNullable<NonNullable<Entity["say"]>["heard"]>;
+  const read = (name: string) => {
+    const file = join(process.cwd(), "data/names", name);
+    return existsSync(file)
+      ? (JSON.parse(readFileSync(file, "utf8")) as Record<string, Clip>)
+      : {};
+  };
+  // the narrator where he says the name; else the Whole Story voice's own take
+  const clips = { ...read("voiced.json"), ...read("clips.json") };
   return {
     ...c,
     entities: c.entities.map((e) =>

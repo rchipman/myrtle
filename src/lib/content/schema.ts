@@ -169,7 +169,8 @@ export const Say = z.object({
    */
   heard: z
     .object({
-      src: z.string().url(),
+      // a URL (the narrator) or a /path (a voiced name, data/names/voiced.json)
+      src: z.string().min(1),
       start: z.number().int().nonnegative(),
       end: z.number().int().positive(),
       ref: z.string(),
