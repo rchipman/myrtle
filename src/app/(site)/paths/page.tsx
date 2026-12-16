@@ -2,24 +2,38 @@ import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { PathChoiceCard, pathAward } from "@/components/path/path-choice-card";
-import { visiblePaths } from "@/lib/content/paths";
+import { SectionHeading } from "@/components/myrtle/section-heading";
+import { visiblePaths, type VisiblePath } from "@/lib/content/paths";
 import { journeyAwards } from "@/lib/content/site-content";
 
 export const metadata: Metadata = {
   title: "Paths",
   ...canonical("/paths"),
   description:
-    "Guided paths through the Bible: the whole story, and shorter paths on one theme, each with its own award.",
+    "Guided paths through the Bible: the whole story, shorter paths on one theme, and paths that follow one person, place or thing, each with its own award.",
 };
 
 /**
  * Every path to walk: The Whole Story first, then the shorter paths on one
- * theme. Each card leads with its painting (or a slot for one), says how long
- * it is and what walking it earns, and shows the reader's progress.
+ * theme, then (in a section of their own) the paths that follow one person,
+ * place or thing through the Bible. Each card leads with its painting (or a
+ * slot for one), says how long it is and what walking it earns, and shows the
+ * reader's progress.
  */
 export default function Page() {
   const paths = visiblePaths();
   const awards = journeyAwards();
+  const stories = paths.filter((p) => p.kind !== "entity");
+  const entities = paths.filter((p) => p.kind === "entity");
+  const grid = (list: VisiblePath[]) => (
+    <ul className="grid grid-cols-1 gap-(--space-5) md:grid-cols-2">
+      {list.map((p) => (
+        <li key={p.id}>
+          <PathChoiceCard path={p} award={pathAward(awards, p.id)} />
+        </li>
+      ))}
+    </ul>
+  );
   return (
     <div className="max-w-5xl space-y-(--space-6) py-6">
       <header className="max-w-2xl">
@@ -38,14 +52,29 @@ export default function Page() {
           </Link>
           .
         </p>
+      ) : entities.length === 0 ? (
+        grid(stories)
       ) : (
-        <ul className="grid grid-cols-1 gap-(--space-5) md:grid-cols-2">
-          {paths.map((p) => (
-            <li key={p.id}>
-              <PathChoiceCard path={p} award={pathAward(awards, p.id)} />
-            </li>
-          ))}
-        </ul>
+        <>
+          <section aria-labelledby="stories" className="space-y-(--space-4)">
+            <SectionHeading id="stories" title="Stories and themes" />
+            {grid(stories)}
+          </section>
+          <section
+            aria-labelledby="follow-one"
+            className="space-y-(--space-4) pt-(--space-4)"
+          >
+            <SectionHeading
+              id="follow-one"
+              title="Follow one person, place or thing"
+            />
+            <p className="max-w-2xl font-ui text-ink-muted">
+              A prophet, a river, a gold-covered chest: each path follows one of
+              them from its first page in the Bible to its last.
+            </p>
+            {grid(entities)}
+          </section>
+        </>
       )}
     </div>
   );

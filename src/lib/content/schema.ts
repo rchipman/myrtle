@@ -1255,7 +1255,12 @@ export const Path = z.object({
   id: Id,
   title: z.string().min(3),
   summary: z.string().min(10).max(240),
-  kind: z.enum(["whole-story", "book-by-book", "short", "topic"]),
+  /**
+   * "entity": a path that follows one person, place or thing through the
+   * Bible (Elijah, Bethel, the ark; Rob, 2026-12-16). /paths lists those in a
+   * section of their own.
+   */
+  kind: z.enum(["whole-story", "book-by-book", "short", "topic", "entity"]),
   /** A painted scene (content/art/scenes.json) for the path's card. */
   scene: Id.optional(),
   sessions: z.array(Session).min(1),
