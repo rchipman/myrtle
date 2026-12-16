@@ -1,6 +1,6 @@
 "use client";
 /**
- * The hub's row (Rob, 2026-12-12, from /tfl/ideas/journey-rethink): three
+ * The hub's row (Rob, 2026-12-12, the journey rethink): three
  * collections, each counting the small things until the reader finishes a
  * whole set, then the sets, with the small count beneath: cards until a deck
  * is complete, then decks; chapters until a book is read, then books; stamps

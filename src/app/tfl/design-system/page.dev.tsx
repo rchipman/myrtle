@@ -82,7 +82,7 @@ import { bookTally } from "@/lib/content/book-tally";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BORDER_YEARS } from "@/lib/borders";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
-import { openBook } from "@/lib/content/shelf";
+import { openBook, shelfGroups } from "@/lib/content/shelf";
 import { glossed } from "@/components/myrtle/glossed";
 import { DatedText } from "@/components/myrtle/date-chip";
 import type { EraId } from "@/lib/story";
@@ -90,7 +90,9 @@ import {
   AwardSpecimen,
   BookSpecimen,
   CelebrationSpecimen,
+  CoverKindsSpecimen,
   DeckSpecimen,
+  JourneyHeaderSpecimen,
   PassportSpecimen,
   ScreenSpecimen,
 } from "./journey-specimens";
@@ -307,7 +309,19 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "keep",
     "Three sizes by importance (docs/plans/atlas-pins.md); the small ones wait for zoom 6.",
   ],
+  [
+    "journey-header",
+    "Portrait & levels",
+    "keep",
+    "From the journey rethink (2026-12-12): pick a portrait, levels kept.",
+  ],
   ["books", "Books", "keep", "The one book: shelf, journey and celebration."],
+  [
+    "book-covers",
+    "Book covers",
+    "keep",
+    "From the journey rethink: a framing and words for each kind of book.",
+  ],
   [
     "passports",
     "Passports",
@@ -472,7 +486,9 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
     "My Journey",
     [
       "journey-page",
+      "journey-header",
       "books",
+      "book-covers",
       "passports",
       "decks",
       "cards",
@@ -505,6 +521,18 @@ function designIdea(book: string, id: string) {
   };
 }
 
+/** A book of each kind for the covers section; Acts and 1 Corinthians for their own words. */
+const COVER_SAMPLES = [
+  "Gen",
+  "Ruth",
+  "Ps",
+  "Isa",
+  "John",
+  "Acts",
+  "1Cor",
+  "Rev",
+];
+
 export default function DesignPage() {
   if (
     process.env.NODE_ENV === "production" &&
@@ -519,6 +547,20 @@ export default function DesignPage() {
     .map(displayFace)
     .filter((f) => f.book === "ruth");
   const ruthBack = cardBack("ruth");
+  // One book cover of each kind: their framings and small words differ.
+  const coverKinds = shelfGroups().flatMap((g) =>
+    g.books
+      .filter((b) => COVER_SAMPLES.includes(b.osis))
+      .map((b) => ({
+        book: {
+          osis: b.osis,
+          name: b.name,
+          genre: g.genre,
+          era: b.id ? cardBack(b.id).era : undefined,
+        },
+        kind: g.label,
+      })),
+  );
   // The navs and the trail, from the pages that use them.
   const books = rolodexBooks();
   const eras = rolodexEras();
@@ -1879,6 +1921,17 @@ export default function DesignPage() {
           </Section>
 
           <Section
+            id="journey-header"
+            title="Portrait & levels"
+            note="PortraitPicker and LevelLine, the top of My Journey: the reader's portrait (press it for their name and every portrait their levels open), their level and place, and the XP to the next. Seventeen levels named for the road's places, each gap 15 XP more than the one before; two or three new portraits a level, named people from level 10, never Jesus or God. After a level up, LevelUp offers its new portraits once."
+            height={520}
+          >
+            <Both>
+              <JourneyHeaderSpecimen />
+            </Both>
+          </Section>
+
+          <Section
             id="books"
             title="Books"
             note="OpeningBook: the one book, on My Journey's shelf and in its row. Leather by the book's spine; read chapters fill the bar. Stamped (Explorer) gives the cover pewter and an open diamond; a Scholar seal gives it bronze, silver or gold and one to three solid diamonds, the stamp or seal itself inside the front cover. Tap the cover to open it."
@@ -1886,6 +1939,17 @@ export default function DesignPage() {
           >
             <Both>
               <BookSpecimen />
+            </Both>
+          </Section>
+
+          <Section
+            id="book-covers"
+            title="Book covers"
+            note="BookCover: every book a hardback for the row's fan, the latest on top. Its name in foil with small words for its kind ('the gospel of', 'a letter to the'), a framing for each kind (Law a double rule, History corner diamonds, Wisdom an arch, Prophets bands, Gospels and Acts a cut-corner panel, Letters a stitched edge, Revelation rays) and the era mark from its deck, in the leather of its spine. Being read, the ribbon hangs below; finished, the page edges and foil turn to the metal it won."
+            height={420}
+          >
+            <Both>
+              <CoverKindsSpecimen books={coverKinds} />
             </Both>
           </Section>
 

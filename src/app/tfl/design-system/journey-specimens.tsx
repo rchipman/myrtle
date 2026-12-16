@@ -21,7 +21,13 @@ import { DeckButton } from "@/components/progress/deck-button";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import { AwardBadge, TIER_NAMES } from "@/components/progress/award-badge";
 import { USAGE_AWARDS } from "@/components/progress/usage-awards";
-import type { BookWon } from "@/components/progress/journey-row";
+import {
+  BookCover,
+  type BookWon,
+  type CoverBook,
+} from "@/components/progress/journey-row";
+import { LevelLine, PortraitPicker } from "@/app/(site)/journey/levels-header";
+import { LEVELS, XP_AT, levelFor } from "@/lib/progress/levels";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { CardBackView } from "@/lib/content/card-back";
 import { Button } from "@/components/myrtle/button";
@@ -32,6 +38,90 @@ import { States } from "./kit";
 const CAPTION = "mt-2 font-ui text-xs text-ink-muted";
 const STOPS = ARCS.reduce((n, a) => n + a.stops.length, 0);
 const SEALS = ["bronze", "silver", "gold"] as const;
+
+/**
+ * My Journey's header: the reader's portrait (pressed, their name and every
+ * portrait their levels open) and their level, place and the way to the next.
+ * Seventeen levels named for the road's places, each gap 15 XP more than the last.
+ */
+export function JourneyHeaderSpecimen() {
+  const at = (xp: number) => (
+    <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
+      <PortraitPicker level={levelFor(xp)} />
+      <div className="min-w-0 flex-1">
+        <p className="type-headline-l">Your journey</p>
+        <LevelLine xp={xp} />
+      </div>
+    </div>
+  );
+  return (
+    <div>
+      <States
+        label="Level"
+        initial="mid"
+        states={[
+          { id: "new", label: "Just begun", node: at(0) },
+          { id: "mid", label: "Level 4", node: at(229) },
+          { id: "named", label: "Level 10", node: at(XP_AT[9] + 40) },
+          { id: "last", label: "Last level", node: at(XP_AT[16] + 10) },
+        ]}
+      />
+      <ol className="mt-6 grid grid-cols-1 gap-x-6 gap-y-1 font-ui text-sm sm:grid-cols-2">
+        {LEVELS.map((lv, i) => (
+          <li
+            key={XP_AT[i]}
+            className="flex justify-between gap-3 border-b border-rule py-1.5"
+          >
+            <span>
+              {i + 1}. {lv.place}
+            </span>
+            <span className="text-ink-muted tabular-nums">
+              {XP_AT[i]} XP · {lv.portraits.length}
+            </span>
+          </li>
+        ))}
+      </ol>
+      <p className={CAPTION}>
+        The second number is how many portraits each level opens. Named people
+        from level 10; never Jesus or God.
+      </p>
+    </div>
+  );
+}
+
+/**
+ * BookCover, one book of each kind: the hardback in its spine's leather, its
+ * name in foil with the kind's small words ("the gospel of", "a letter to
+ * the") and the kind's framing, the era mark inside it.
+ */
+export function CoverKindsSpecimen({
+  books,
+}: {
+  books: Array<{ book: CoverBook; kind: string }>;
+}) {
+  const row = (read: number, won?: BookWon) => (
+    <ul className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4">
+      {books.map(({ book, kind }) => (
+        <li key={book.osis} className="flex flex-col items-center">
+          <BookCover s={book} read={read} of={10} width={96} won={won} />
+          <span className={CAPTION}>{kind}</span>
+        </li>
+      ))}
+    </ul>
+  );
+  return (
+    <States
+      label="Book covers"
+      initial="reading"
+      states={[
+        { id: "new", label: "Not begun", node: row(0) },
+        { id: "reading", label: "Being read", node: row(4) },
+        { id: "done", label: "Finished", node: row(10, "stamp") },
+        { id: "gold", label: "Gold seal", node: row(10, "gold") },
+      ]}
+    />
+  );
+}
 
 /** A book on the shelf, from unread to a gold seal. */
 export function BookSpecimen() {
