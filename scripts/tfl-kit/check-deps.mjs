@@ -205,8 +205,8 @@ appendFileSync(
     shipped: shipped.size,
     licences: odd.length,
     behind: behind.length,
-    baselined: update || undefined,
-    audited: audited || undefined,
+    baselined: (update && ok) || undefined,
+    audited,
     ok,
   }) + "\n",
 );
