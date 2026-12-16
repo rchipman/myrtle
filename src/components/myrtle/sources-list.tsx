@@ -1,12 +1,39 @@
-import { ExternalLink } from "lucide-react";
+import { ChevronDown, ExternalLink } from "lucide-react";
 import type { ReactNode } from "react";
 import Link from "@/components/myrtle/link";
 import { anchorOf, noteAnchor, type Notes } from "@/lib/content/footnotes";
 import type { Source } from "@/lib/content/schema";
+import { cn } from "@/lib/cn";
+import { BADGE } from "@/lib/ui";
 
-/** The source-kind badge beside a row. */
-const BADGE =
-  "self-start rounded-sm border border-rule px-1.5 py-px text-[0.6875rem] text-ink-muted";
+/** The source-kind badge beside a row: the shared pill. */
+const KIND = cn(
+  BADGE,
+  "self-start whitespace-nowrap border-rule text-ink-muted",
+);
+
+/** "accessed 8 December 2026", kept on one line. */
+const MONTHS = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+export function accessedOn(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return y && m && d ? `${d} ${MONTHS[m - 1]} ${y}` : iso;
+}
+const Accessed = ({ on }: { on: string }) => (
+  <span className="whitespace-nowrap">accessed {accessedOn(on)}</span>
+);
 
 const TYPE_LABEL: Record<Source["type"], string> = {
   primary: "Primary source",
@@ -66,8 +93,9 @@ export function SourcesList({
         </ol>
         {shown < sources.length && (
           <details className="group">
-            <summary className="cursor-pointer py-2 type-ui-label text-ink-muted hover:text-ink group-open:hidden">
+            <summary className="inline-flex min-h-9 cursor-pointer list-none items-center gap-1 py-2 type-ui-label text-ink-muted hover:text-ink group-open:hidden [&::-webkit-details-marker]:hidden">
               Show {sources.length - shown} more sources
+              <ChevronDown aria-hidden className="size-4" />
             </summary>
             <ol className="divide-y divide-rule border-t border-rule">
               {sources.slice(shown).map(row)}
@@ -111,10 +139,10 @@ export function SourcesList({
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
               <span className="block text-ink-muted">
-                {byline(s)} · accessed {s.accessed}
+                {byline(s)} · <Accessed on={s.accessed} />
               </span>
             </span>
-            <span className={BADGE}>{TYPE_LABEL[s.type]}</span>
+            <span className={KIND}>{TYPE_LABEL[s.type]}</span>
           </li>
         ))}
       </ol>
@@ -156,7 +184,12 @@ function NoteRow({
         </Link>
         <span className="mt-0.5 block text-ink-muted">
           {byline(s)}
-          {!brief && ` · accessed ${s.accessed}`}
+          {!brief && (
+            <>
+              {" · "}
+              <Accessed on={s.accessed} />
+            </>
+          )}
         </span>
         <span className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-ink-muted">
           {extra}
@@ -172,7 +205,7 @@ function NoteRow({
           </a>
         </span>
       </span>
-      {!brief && <span className={BADGE}>{TYPE_LABEL[s.type]}</span>}
+      {!brief && <span className={KIND}>{TYPE_LABEL[s.type]}</span>}
     </li>
   );
 }

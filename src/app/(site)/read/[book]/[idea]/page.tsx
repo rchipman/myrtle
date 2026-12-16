@@ -9,6 +9,7 @@ import { PagePicture } from "@/components/myrtle/idea-page-parts";
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ideaSources } from "@/lib/content/idea-sources";
+import { evidenceOrder } from "@/lib/content/footnotes";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { PathBridge } from "@/components/path/path-bridge";
 import { IdeaStart } from "@/components/progress/idea-start";
@@ -115,7 +116,7 @@ export default async function Page({
   // what the focus reading holds: a page per paragraph, a page of its
   // sources, then the questions
   const { notes, sources } = ideaSources(idea);
-  const claims = idea.claims;
+  const claims = evidenceOrder(idea.claims);
   const pages =
     idea.body.length + idea.deeper.length + (sources.length > 0 ? 1 : 0);
   const words = [...idea.body, ...idea.deeper].join(" ").split(/\s+/).length;

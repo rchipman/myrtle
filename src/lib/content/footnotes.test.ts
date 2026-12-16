@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   citeOffsets,
+  evidenceOrder,
   ideaSourceIds,
   liftCites,
   restoreCites,
@@ -62,5 +63,24 @@ describe("idea footnotes", () => {
         claims: [{ sources: ["d", "a"], positions: [{ sources: ["e"] }] }],
       }),
     ).toEqual(["a", "b", "c", "d", "e"]);
+  });
+
+  it("puts sourced claims first, so Evidence opens on the blue numbers", () => {
+    const bare = { sources: [], positions: [] };
+    const own = { sources: ["x"], positions: [] };
+    const viaPosition = { sources: [], positions: [{ sources: ["y"] }] };
+    expect(evidenceOrder([bare, own, bare, viaPosition])).toEqual([
+      own,
+      viaPosition,
+      bare,
+      bare,
+    ]);
+    expect(
+      ideaSourceIds({
+        body: [],
+        deeper: [],
+        claims: [{ sources: [], positions: [] }, own, viaPosition],
+      }),
+    ).toEqual(["x", "y"]);
   });
 });

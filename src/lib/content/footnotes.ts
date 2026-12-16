@@ -143,9 +143,23 @@ export const anchorOf = (id: string, notes: Notes) =>
   notes[id]?.anchor ?? noteAnchor(id);
 
 /**
+ * An idea's claims in the order its Evidence shows them: the ones that name
+ * sources (their own or a debated position's) first, so the blue numbers
+ * are in view before "Show N more claims", then the rest; each group keeps
+ * its written order (idea-inline-sources design review).
+ */
+export function evidenceOrder<
+  C extends { sources: string[]; positions: { sources: string[] }[] },
+>(claims: C[]): C[] {
+  const sourced = (c: C) =>
+    c.sources.length > 0 || c.positions.some((p) => p.sources.length > 0);
+  return [...claims.filter(sourced), ...claims.filter((c) => !sourced(c))];
+}
+
+/**
  * An idea's source ids in the order its footnotes number them: the ones its
  * prose cites, reading down the body and then "Go deeper", then the ones its
- * claims cite (each claim, then its debated positions). The same order on
+ * claims cite in Evidence order (each claim, then its debated positions). The same order on
  * every page that shows the idea, so "Source 3" is one source everywhere.
  */
 export function ideaSourceIds(idea: {
@@ -158,7 +172,7 @@ export function ideaSourceIds(idea: {
   return [
     ...new Set([
       ...[...prose.body, ...prose.deeper].flatMap(citedIds),
-      ...idea.claims.flatMap((c) => [
+      ...evidenceOrder(idea.claims).flatMap((c) => [
         ...c.sources,
         ...c.positions.flatMap((p) => p.sources),
       ]),

@@ -340,20 +340,23 @@ export function IdeaCardFlow({
     );
 
   const segments = DONE;
-  const label = isPage
+  const where = isPage
     ? step === 0
       ? "Opening"
       : `Page ${step} of ${P}`
     : done
       ? "Done"
       : `Question ${qi + 1} of ${Q}`;
+  // A phone's top bar keeps its room for the title: the progress dashes
+  // already show where the reader is, so the words are for screen readers.
+  const label = <span className="max-sm:sr-only">{where}</span>;
 
   return (
     <FocusCard
       label={overline}
       caption={overline}
       status={label}
-      tools={sources.length > 0 && <SourcesSheet sources={sources} />}
+      tools={sources.length > 0 && <SourcesSheet sources={sources} count />}
       deck={book}
       leave={{ href: leaveTo, label: "Close the idea" }}
       progress={{
@@ -381,7 +384,7 @@ export function IdeaCardFlow({
             className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
           >
             <h2 ref={heading} tabIndex={-1} className="sr-only">
-              {label}
+              {where}
             </h2>
             {content}
           </div>

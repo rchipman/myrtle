@@ -29,7 +29,7 @@ import { QuoteBlock, QuoteStack } from "./quote-block";
 import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
 import { SourcesList } from "./sources-list";
-import type { Notes } from "@/lib/content/footnotes";
+import { evidenceOrder, type Notes } from "@/lib/content/footnotes";
 import { speechLegend } from "./speech-text";
 
 export type IdeaCardsProps = {
@@ -394,7 +394,7 @@ function GoFurther({
               Evidence
             </h3>
             <ul className="space-y-(--space-5)">
-              {idea.claims.map((c) => (
+              {evidenceOrder(idea.claims).map((c) => (
                 <li key={c.text}>
                   <ClaimLine claim={c} notes={notes} />
                 </li>
@@ -451,7 +451,7 @@ function GoFurther({
               hint={`${idea.claims.length} ${idea.claims.length === 1 ? "claim" : "claims"}`}
             >
               <ul className="divide-y divide-rule">
-                {idea.claims.map((c) => (
+                {evidenceOrder(idea.claims).map((c) => (
                   <li key={c.text} className="py-4 first:pt-0 last:pb-0">
                     <ClaimLine claim={c} notes={notes} />
                   </li>
