@@ -97,7 +97,7 @@ off here as they ship.
         - Found for step 6: `verseHref` in src/lib/bible/bible-href.ts is the
           only reason the reference parser (about 290 KB before compression)
           ships to the browser, in at least 10 client components.
-- [ ] **3. Do the heavy work once, at build time.** Where a page scans
+- [x] **3. Do the heavy work once, at build time.** Where a page scans
       everything, have a script write a small index file instead (for example
       era to people, person to verses), checked by `npm run validate`, so a
       page reads only what it shows.
@@ -146,6 +146,13 @@ off here as they ship.
       so mark the content loaders with `"use cache"` and a long cache life
       (Next's Cache Components), and keep each page's static shell as large
       as possible.
+      - 2026-12-15, set aside: not needed now. With the content snapshot
+        (step 3), every page kind check:speed times is made in under 1 s
+        (first chapter after a start 768 ms, next chapters 312 ms, a key
+        idea 124 ms, the glossary 569 ms, a reference page 412 ms), well
+        inside the 2 s target. Caching the loaders would copy the 10.9 MB
+        content into the cache to save about 25 ms. Pick it up only if
+        check:speed starts failing.
 - [x] **5. Stop tracing the whole project.** Four file reads built from
       `process.cwd()` (status-index.ts, mvp-status.ts, text-core.ts,
       load.ts) make Vercel copy the whole project into every server
@@ -162,7 +169,7 @@ off here as they ship.
         in next.config.ts stays: without it the build still copies docs/art
         and public/art (about 490 MB) into every function. Left: the map
         stills' existence checks copy public/maps/books (5 MB).
-- [ ] **6. Lighten what the reader downloads.** Check the JavaScript sent with
+- [x] **6. Lighten what the reader downloads.** Check the JavaScript sent with
       the chapter reader and the home page, load the Atlas map, audio and
       quizzes only when opened, and check image sizes (image resizing is
       back on since the move to Pro, and billed per 1,000 resizes).
@@ -252,6 +259,19 @@ off here as they ship.
         1,251 KB of JavaScript (was 1,322 KB); book pages no longer load the
         chunk either. Home keeps it: its path card draws the passport, and a
         path step keeps it for the passport button.
+      - 2026-12-15, the last of this step: the stamp drawings (21 KB)
+        went to every page only because the path arcs took the stamp inks
+        from stamp.tsx; the inks live in passport/ink.ts now. And the
+        browser reads content/art/portraits.browser.json, the portrait
+        manifest without its notes and sources (168 KB to 84 KB, 18 KB to
+        7 KB compressed), made by `npm run art:slim`; the pre-commit hook
+        fails when it is out of date and the build remakes it. Every page
+        kind drops 85 to 105 KB before compression, 11 to 17 KB after: a
+        chapter 1,006 KB (375 KB compressed), home 1,007 KB, a key idea
+        893 KB, the glossary 965 KB. What is left is mostly Next and React
+        (464 KB), zod/mini for the saved progress (56 KB, kept on
+        purpose) and icons. The KJV stays in the chapter's HTML: Rob kept
+        the instant switch (kjv-on-demand, 2026-12-15). Step done.
 - [ ] **7. Make the popular pages ahead of time again.** Once pages are fast,
       raise PRERENDER_EACH (or list the pages people open most: the book
       pages, first chapters, era front doors) and remove the 10-minute

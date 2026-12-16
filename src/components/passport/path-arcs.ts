@@ -1,4 +1,4 @@
-import { INK } from "./stamp";
+import { INK } from "./ink";
 import { ARCS, FRAMES, type Arc, type Stop } from "./arcs";
 
 /**

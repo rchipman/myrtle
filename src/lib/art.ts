@@ -1,4 +1,6 @@
-import manifest from "../../content/art/portraits.json";
+// The manifest without notes or sources (npm run art:slim): this file runs in
+// the browser on every page.
+import manifest from "../../content/art/portraits.browser.json";
 import type { PlaceholderKind, PortraitAsset } from "./content/schema";
 import { SHOW_DRAFTS } from "./drafts";
 import {

@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { METAL } from "@/lib/tiers";
+import { INK, PAPER } from "./ink";
 
 /**
  * Mock (Rob, 2026-12-11): every path gets a passport, every step its own
@@ -443,17 +443,7 @@ export type Frame =
   "circle" | "dashed" | "rings" | "seal" | "diamond" | "square";
 export type State = "inked" | "ghost" | "empty";
 
-export const INK = {
-  green: "#5d7458",
-  bronze: METAL.bronze.ink,
-  blue: "#3f5a80",
-  red: "#8e3b33",
-  silver: METAL.silver.ink,
-  violet: "#5f4f80",
-  gold: METAL.gold.ink,
-} as const;
-
-export const PAPER = "#f6eedd";
+export { INK, PAPER };
 
 export function hash(s: string) {
   let h = 0;

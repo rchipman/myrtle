@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "npm run -s content:snapshot",
+    "prebuild": "npm run -s art:slim && npm run -s content:snapshot",
     "content:snapshot": "tsx scripts/content/snapshot.ts",
     "build": "next build",
     "start": "next start",
@@ -14,6 +14,7 @@
     "art:painted": "tsx scripts/assets/painted-portraits.ts",
     "art:scenes": "tsx scripts/assets/process-scenes.ts",
     "art:tones": "tsx scripts/art/sketch-tones.ts",
+    "art:slim": "tsx scripts/art/slim-portraits.ts",
     "tokens": "tsx scripts/design/gen-tokens.ts",
     "tokens:check": "tsx scripts/design/gen-tokens.ts --check",
     "typecheck": "next typegen && tsc --noEmit",

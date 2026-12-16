@@ -1,4 +1,5 @@
-import { INK, type DRAWINGS, type Frame } from "./stamp";
+import { INK } from "./ink";
+import type { DRAWINGS, Frame } from "./stamp";
 
 export type Stop = {
   id: string;

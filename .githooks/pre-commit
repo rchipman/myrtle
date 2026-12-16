@@ -16,3 +16,5 @@ npx tsx scripts/check/design-rules.ts || exit 1
 # (products/myrtle): it must parse and follow its rules, and every /tfl mock and
 # idea is tied to an open item.
 node scripts/check/status.mjs || exit 1
+# The browser's copy of the portrait manifest (fast-pages): no notes, no sources.
+npx tsx scripts/art/slim-portraits.ts --check || exit 1

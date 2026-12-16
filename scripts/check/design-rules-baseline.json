@@ -441,8 +441,12 @@
       "count": 1,
       "why": "from before the rule; move it to rounded-sm/md/lg/pill"
     },
+    "src/components/passport/ink.ts | raw-colour": {
+      "count": 5,
+      "why": "the stamp inks and paper, moved unchanged out of stamp.tsx (fast-pages, 2026-12-15); award visuals are Rob's call, so tokenise without changing a colour"
+    },
     "src/components/passport/stamp.tsx | raw-colour": {
-      "count": 8,
+      "count": 3,
       "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
     },
     "src/components/passport/stamp.tsx | raw-font-size": {
