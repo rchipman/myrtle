@@ -4,6 +4,7 @@
     {
       "id": "great-pyramid-of-giza",
       "title": "Egypt builds the Great Pyramid",
+      "type": "building",
       "year": {
         "from": -2600,
         "to": -2600,
@@ -38,6 +39,7 @@
     {
       "id": "stonehenge-sarsens",
       "title": "Britons raise Stonehenge's great sarsen circle",
+      "type": "building",
       "year": {
         "from": -2600,
         "to": -2400,
@@ -71,6 +73,7 @@
     {
       "id": "mohenjo-daro",
       "title": "Mohenjo-daro thrives in the Indus Valley",
+      "type": "building",
       "year": {
         "from": -2500,
         "to": -1700,
@@ -106,6 +109,7 @@
     {
       "id": "sargon-of-akkad",
       "title": "Sargon founds the Akkadian Empire",
+      "type": "ruler",
       "year": {
         "from": -2334,
         "to": -2279,
@@ -140,6 +144,7 @@
     {
       "id": "knossos-palace",
       "title": "Minoans build the palace of Knossos",
+      "type": "building",
       "year": {
         "from": -1900,
         "to": -1900,
@@ -174,6 +179,7 @@
     {
       "id": "code-of-hammurabi",
       "title": "Hammurabi of Babylon sets down his laws",
+      "type": "law",
       "year": {
         "from": -1753,
         "to": -1753,
@@ -208,6 +214,7 @@
     {
       "id": "thera-eruption",
       "title": "A huge volcano erupts on Thera",
+      "type": "disaster",
       "year": {
         "from": -1600,
         "to": -1600,
@@ -243,6 +250,7 @@
     {
       "id": "rigveda",
       "title": "India's Rigveda hymns are composed",
+      "type": "writing",
       "year": {
         "from": -1500,
         "to": -1000,
@@ -277,6 +285,7 @@
     {
       "id": "hatshepsut",
       "title": "Hatshepsut rules Egypt as pharaoh",
+      "type": "ruler",
       "year": {
         "from": -1479,
         "to": -1458,
@@ -311,6 +320,7 @@
     {
       "id": "olmec-san-lorenzo",
       "title": "Olmecs carve giant heads at San Lorenzo",
+      "type": "culture",
       "year": {
         "from": -1400,
         "to": -900,
@@ -345,6 +355,7 @@
     {
       "id": "akhenaten-amarna",
       "title": "Akhenaten builds a new capital for the sun god",
+      "type": "faith",
       "year": {
         "from": -1353,
         "to": -1336,
@@ -379,6 +390,7 @@
     {
       "id": "tutankhamun",
       "title": "Boy king Tutankhamun rules Egypt",
+      "type": "ruler",
       "year": {
         "from": -1332,
         "to": -1323,
@@ -413,6 +425,7 @@
     {
       "id": "battle-of-kadesh",
       "title": "Egypt and the Hittites clash at Kadesh",
+      "type": "war",
       "year": {
         "from": -1274,
         "to": -1274,
@@ -448,6 +461,7 @@
     {
       "id": "egyptian-hittite-peace-treaty",
       "title": "Egypt and the Hittites sign a peace treaty",
+      "type": "law",
       "year": {
         "from": -1259,
         "to": -1259,
@@ -483,6 +497,7 @@
     {
       "id": "lion-gate-mycenae",
       "title": "Mycenae builds its Lion Gate",
+      "type": "building",
       "year": {
         "from": -1250,
         "to": -1250,
@@ -518,6 +533,7 @@
     {
       "id": "shang-oracle-bones",
       "title": "Shang kings ask questions on oracle bones",
+      "type": "writing",
       "year": {
         "from": -1250,
         "to": -1046,
@@ -553,6 +569,7 @@
     {
       "id": "late-bronze-age-collapse",
       "title": "Bronze Age kingdoms collapse across the Mediterranean",
+      "type": "disaster",
       "year": {
         "from": -1200,
         "to": -1150,
@@ -587,6 +604,7 @@
     {
       "id": "chavin-de-huantar",
       "title": "Chavín de Huántar rises in the Andes",
+      "type": "faith",
       "year": {
         "from": -1200,
         "to": -500,
@@ -620,6 +638,7 @@
     {
       "id": "phoenician-alphabet",
       "title": "Phoenicians spread a 22-letter alphabet",
+      "type": "writing",
       "year": {
         "from": -1050,
         "to": -1000,
@@ -654,6 +673,7 @@
     {
       "id": "zhou-dynasty-begins",
       "title": "The Zhou overthrow the Shang in China",
+      "type": "ruler",
       "year": {
         "from": -1046,
         "to": -1046,
@@ -689,6 +709,7 @@
     {
       "id": "nok-culture",
       "title": "Nok artists of Nigeria shape terracotta figures",
+      "type": "culture",
       "year": {
         "from": -900,
         "to": -300,
@@ -723,6 +744,7 @@
     {
       "id": "first-olympic-games",
       "title": "Greeks hold the first Olympic Games",
+      "type": "culture",
       "year": {
         "from": -776,
         "to": -776,
@@ -758,6 +780,7 @@
     {
       "id": "founding-of-rome",
       "title": "Rome is founded, by tradition",
+      "type": "building",
       "year": {
         "from": -753,
         "to": -753,
@@ -801,6 +824,7 @@
     {
       "id": "homer-iliad-odyssey",
       "title": "Greek poets shape the Iliad and Odyssey",
+      "type": "writing",
       "year": {
         "from": -750,
         "to": -650,
@@ -836,6 +860,7 @@
     {
       "id": "piye-kush-conquers-egypt",
       "title": "King Piye of Kush conquers Egypt",
+      "type": "war",
       "year": {
         "from": -744,
         "to": -714,
@@ -871,6 +896,7 @@
     {
       "id": "library-of-ashurbanipal",
       "title": "Ashurbanipal gathers a great library at Nineveh",
+      "type": "writing",
       "year": {
         "from": -668,
         "to": -627,
@@ -905,6 +931,7 @@
     {
       "id": "solon-reforms",
       "title": "Solon reforms the laws of Athens",
+      "type": "law",
       "year": {
         "from": -594,
         "to": -594,
@@ -940,6 +967,7 @@
     {
       "id": "the-buddha",
       "title": "The Buddha teaches in northern India",
+      "type": "faith",
       "year": {
         "from": -563,
         "to": -400,
@@ -975,6 +1003,7 @@
     {
       "id": "confucius",
       "title": "Confucius teaches in the state of Lu",
+      "type": "writing",
       "year": {
         "from": -551,
         "to": -479,
@@ -1009,6 +1038,7 @@
     {
       "id": "persepolis",
       "title": "Darius begins building Persepolis",
+      "type": "building",
       "year": {
         "from": -519,
         "to": -515,
@@ -1043,6 +1073,7 @@
     {
       "id": "roman-republic-founded",
       "title": "Rome drives out its last king",
+      "type": "ruler",
       "year": {
         "from": -509,
         "to": -509,
@@ -1077,6 +1108,7 @@
     {
       "id": "cleisthenes-democracy",
       "title": "Cleisthenes sets Athens on the road to democracy",
+      "type": "law",
       "year": {
         "from": -508,
         "to": -508,
@@ -1112,6 +1144,7 @@
     {
       "id": "battle-of-marathon",
       "title": "Athens defeats Persia at Marathon",
+      "type": "war",
       "year": {
         "from": -490,
         "to": -490,
@@ -1147,6 +1180,7 @@
     {
       "id": "parthenon",
       "title": "Athens builds the Parthenon",
+      "type": "building",
       "year": {
         "from": -447,
         "to": -432,
@@ -1182,6 +1216,7 @@
     {
       "id": "trial-of-socrates",
       "title": "Athens puts Socrates to death",
+      "type": "law",
       "year": {
         "from": -399,
         "to": -399,
@@ -1217,6 +1252,7 @@
     {
       "id": "alexander-conquers-persia",
       "title": "Alexander the Great builds an empire",
+      "type": "war",
       "year": {
         "from": -336,
         "to": -323,
@@ -1251,6 +1287,7 @@
     {
       "id": "library-of-alexandria",
       "title": "Egypt's kings found the Library of Alexandria",
+      "type": "building",
       "year": {
         "from": -285,
         "to": -246,
@@ -1285,6 +1322,7 @@
     {
       "id": "edicts-of-ashoka",
       "title": "Ashoka carves his edicts across India",
+      "type": "law",
       "year": {
         "from": -260,
         "to": -236,
@@ -1319,6 +1357,7 @@
     {
       "id": "qin-unifies-china",
       "title": "Qin Shi Huang unites China",
+      "type": "ruler",
       "year": {
         "from": -221,
         "to": -221,
@@ -1353,6 +1392,7 @@
     {
       "id": "hannibal-crosses-alps",
       "title": "Hannibal crosses the Alps",
+      "type": "war",
       "year": {
         "from": -218,
         "to": -218,
@@ -1388,6 +1428,7 @@
     {
       "id": "rosetta-stone",
       "title": "Priests carve the Rosetta Stone decree",
+      "type": "writing",
       "year": {
         "from": -196,
         "to": -196,
@@ -1422,6 +1463,7 @@
     {
       "id": "carthage-destroyed",
       "title": "Rome destroys Carthage",
+      "type": "war",
       "year": {
         "from": -146,
         "to": -146,
@@ -1457,6 +1499,7 @@
     {
       "id": "zhang-qian-travels-west",
       "title": "Zhang Qian opens the road west",
+      "type": "trade",
       "year": {
         "from": -138,
         "to": -125,
@@ -1492,6 +1535,7 @@
     {
       "id": "battle-of-carrhae",
       "title": "Parthia crushes a Roman army at Carrhae",
+      "type": "war",
       "year": {
         "from": -53,
         "to": -53,
@@ -1526,6 +1570,7 @@
     {
       "id": "julius-caesar-assassinated",
       "title": "Julius Caesar is assassinated",
+      "type": "ruler",
       "year": {
         "from": -44,
         "to": -44,
@@ -1560,6 +1605,7 @@
     {
       "id": "death-of-cleopatra",
       "title": "Cleopatra dies and Rome takes Egypt",
+      "type": "ruler",
       "year": {
         "from": -30,
         "to": -30,
@@ -1604,6 +1650,7 @@
     {
       "id": "virgil-writes-aeneid",
       "title": "Virgil writes the Aeneid",
+      "type": "writing",
       "year": {
         "from": -29,
         "to": -19,
@@ -1638,6 +1685,7 @@
     {
       "id": "augustus-first-emperor",
       "title": "Augustus becomes Rome's first emperor",
+      "type": "ruler",
       "year": {
         "from": -27,
         "to": -27,
@@ -1672,6 +1720,7 @@
     {
       "id": "wang-mang-xin-dynasty",
       "title": "Wang Mang seizes China's throne",
+      "type": "ruler",
       "year": {
         "from": 9,
         "to": 23,
@@ -1707,6 +1756,7 @@
     {
       "id": "battle-of-teutoburg-forest",
       "title": "Germanic tribes destroy three Roman legions",
+      "type": "war",
       "year": {
         "from": 9,
         "to": 9,
@@ -1741,6 +1791,7 @@
     {
       "id": "trung-sisters-revolt",
       "title": "The Trung sisters rebel against Han China",
+      "type": "war",
       "year": {
         "from": 40,
         "to": 43,
@@ -1775,6 +1826,7 @@
     {
       "id": "boudica-revolt",
       "title": "Boudica leads a revolt against Rome",
+      "type": "war",
       "year": {
         "from": 60,
         "to": 61,
@@ -1809,6 +1861,7 @@
     {
       "id": "great-fire-of-rome",
       "title": "The Great Fire burns Rome",
+      "type": "disaster",
       "year": {
         "from": 64,
         "to": 64,
@@ -1843,6 +1896,7 @@
     {
       "id": "vesuvius-buries-pompeii",
       "title": "Vesuvius buries Pompeii",
+      "type": "disaster",
       "year": {
         "from": 79,
         "to": 79,
@@ -1877,6 +1931,7 @@
     {
       "id": "cai-lun-papermaking",
       "title": "Cai Lun presents papermaking to the emperor",
+      "type": "writing",
       "year": {
         "from": 105,
         "to": 105,
@@ -1912,6 +1967,7 @@
     {
       "id": "hadrians-wall",
       "title": "Rome begins Hadrian's Wall",
+      "type": "building",
       "year": {
         "from": 122,
         "to": 122,
@@ -1946,6 +2002,7 @@
     {
       "id": "kanishka-kushan-empire",
       "title": "Kanishka rules the Kushan Empire",
+      "type": "ruler",
       "year": {
         "from": 127,
         "to": 150,
@@ -1981,6 +2038,7 @@
     {
       "id": "pyramid-of-the-sun",
       "title": "Teotihuacan raises the Pyramid of the Sun",
+      "type": "building",
       "year": {
         "from": 200,
         "to": 200,
@@ -2016,6 +2074,7 @@
     {
       "id": "gupta-empire-rises",
       "title": "Chandragupta I builds the Gupta Empire",
+      "type": "ruler",
       "year": {
         "from": 320,
         "to": 320,
@@ -2051,6 +2110,7 @@
     {
       "id": "fall-of-western-rome",
       "title": "The last western Roman emperor is deposed",
+      "type": "ruler",
       "year": {
         "from": 476,
         "to": 476,
@@ -2085,6 +2145,7 @@
     {
       "id": "hijra-to-medina",
       "title": "Muhammad moves from Mecca to Medina",
+      "type": "faith",
       "year": {
         "from": 622,
         "to": 622,
@@ -2118,6 +2179,7 @@
     {
       "id": "charlemagne-crowned",
       "title": "Charlemagne is crowned emperor",
+      "type": "ruler",
       "year": {
         "from": 800,
         "to": 800,
@@ -2153,6 +2215,7 @@
     {
       "id": "great-zimbabwe",
       "title": "Great Zimbabwe's stone walls rise",
+      "type": "building",
       "year": {
         "from": 1200,
         "to": 1450,
@@ -2187,6 +2250,7 @@
     {
       "id": "magna-carta",
       "title": "King John seals Magna Carta",
+      "type": "law",
       "year": {
         "from": 1215,
         "to": 1215,
@@ -2221,6 +2285,7 @@
     {
       "id": "black-death",
       "title": "The Black Death sweeps Europe",
+      "type": "disaster",
       "year": {
         "from": 1346,
         "to": 1353,
@@ -2254,6 +2319,7 @@
     {
       "id": "gutenberg-printing-press",
       "title": "Gutenberg builds a printing press",
+      "type": "writing",
       "year": {
         "from": 1440,
         "to": 1440,
@@ -2289,6 +2355,7 @@
     {
       "id": "fall-of-constantinople",
       "title": "The Ottomans capture Constantinople",
+      "type": "war",
       "year": {
         "from": 1453,
         "to": 1453,
@@ -2324,6 +2391,7 @@
     {
       "id": "columbus-reaches-americas",
       "title": "Columbus lands in the Americas",
+      "type": "trade",
       "year": {
         "from": 1492,
         "to": 1492,
@@ -2358,6 +2426,7 @@
     {
       "id": "jamestown-founded",
       "title": "English settlers found Jamestown",
+      "type": "building",
       "year": {
         "from": 1607,
         "to": 1607,
@@ -2391,6 +2460,7 @@
     {
       "id": "galileo-sidereus-nuncius",
       "title": "Galileo turns a telescope to the sky",
+      "type": "writing",
       "year": {
         "from": 1610,
         "to": 1610,
@@ -2425,6 +2495,7 @@
     {
       "id": "dur-kurigalzu",
       "title": "A Kassite king of Babylon builds a new capital",
+      "type": "building",
       "year": {
         "from": -1390,
         "to": -1375,
@@ -2459,6 +2530,7 @@
     {
       "id": "ugarit-alphabet",
       "title": "Scribes at Ugarit write an alphabet in clay",
+      "type": "writing",
       "year": {
         "from": -1400,
         "to": -1190,
@@ -2492,6 +2564,7 @@
     {
       "id": "egtved-girl",
       "title": "A young woman is buried in an oak coffin in Denmark",
+      "type": "culture",
       "year": {
         "from": -1370,
         "to": -1370,
@@ -2525,6 +2598,7 @@
     {
       "id": "mitanni-vedic-gods",
       "title": "A treaty in Syria calls on gods also named in India",
+      "type": "law",
       "year": {
         "from": -1380,
         "to": -1330,
@@ -2560,6 +2634,7 @@
     {
       "id": "uluburun-shipwreck",
       "title": "A trading ship sinks off the coast of Turkey",
+      "type": "trade",
       "year": {
         "from": -1320,
         "to": -1300,
@@ -2593,6 +2668,7 @@
     {
       "id": "chogha-zanbil",
       "title": "Elam builds a great ziggurat",
+      "type": "faith",
       "year": {
         "from": -1250,
         "to": -1250,
@@ -2627,6 +2703,7 @@
     {
       "id": "merneptah-stele",
       "title": "An Egyptian victory stone names Israel",
+      "type": "writing",
       "year": {
         "from": -1208,
         "to": -1208,
@@ -2661,6 +2738,7 @@
     {
       "id": "poverty-point",
       "title": "Builders in North America raise great earthen rings",
+      "type": "building",
       "year": {
         "from": -1700,
         "to": -1100,
@@ -2694,6 +2772,7 @@
     {
       "id": "kerma-falls-to-egypt",
       "title": "Egypt conquers the Nubian kingdom of Kerma",
+      "type": "war",
       "year": {
         "from": -1500,
         "to": -1500,
@@ -2729,6 +2808,7 @@
     {
       "id": "linear-b",
       "title": "Scribes on Crete write Greek in Linear B",
+      "type": "writing",
       "year": {
         "from": -1450,
         "to": -1450,
@@ -2764,6 +2844,7 @@
     {
       "id": "trundholm-sun-chariot",
       "title": "A bronze horse pulls the sun across Denmark",
+      "type": "culture",
       "year": {
         "from": -1400,
         "to": -1400,
@@ -2797,6 +2878,7 @@
     {
       "id": "lapita-pottery",
       "title": "Lapita seafarers reach the islands of the western Pacific",
+      "type": "trade",
       "year": {
         "from": -1500,
         "to": -1500,
@@ -2830,6 +2912,7 @@
     {
       "id": "sanxingdui",
       "title": "Bronze casters in Sichuan make masks with staring eyes",
+      "type": "culture",
       "year": {
         "from": -1200,
         "to": -1050,
@@ -2863,6 +2946,7 @@
     {
       "id": "tollense-valley-battle",
       "title": "Warriors clash in the Tollense valley in Germany",
+      "type": "war",
       "year": {
         "from": -1300,
         "to": -1200,
@@ -2896,6 +2980,7 @@
     {
       "id": "fu-hao-tomb",
       "title": "A Shang queen and general is buried at Anyang",
+      "type": "culture",
       "year": {
         "from": -1250,
         "to": -1200,
@@ -2931,6 +3016,7 @@
     {
       "id": "deir-el-medina-strike",
       "title": "Egypt's royal tomb builders lay down their tools",
+      "type": "law",
       "year": {
         "from": -1170,
         "to": -1170,
@@ -2965,6 +3051,7 @@
     {
       "id": "elam-carries-off-the-stelae",
       "title": "An Elamite king carries off Babylon's monuments",
+      "type": "war",
       "year": {
         "from": -1158,
         "to": -1158,
@@ -2999,6 +3086,7 @@
     {
       "id": "tiglath-pileser-reaches-the-sea",
       "title": "An Assyrian king sails on the Mediterranean",
+      "type": "war",
       "year": {
         "from": -1114,
         "to": -1076,
@@ -3033,6 +3121,7 @@
     {
       "id": "story-of-wenamun",
       "title": "An Egyptian envoy haggles for cedar at Byblos",
+      "type": "trade",
       "year": {
         "from": -1080,
         "to": -1060,
@@ -3067,6 +3156,7 @@
     {
       "id": "urnfield-culture",
       "title": "Central Europeans begin burying ashes in urn fields",
+      "type": "culture",
       "year": {
         "from": -1300,
         "to": -750,
@@ -3100,6 +3190,7 @@
     {
       "id": "sea-peoples-delta",
       "title": "Ramesses III drives back the Sea Peoples",
+      "type": "war",
       "year": {
         "from": -1178,
         "to": -1175,
@@ -3134,6 +3225,7 @@
     {
       "id": "harem-conspiracy",
       "title": "Plotters in the palace kill Ramesses III",
+      "type": "ruler",
       "year": {
         "from": -1155,
         "to": -1155,
@@ -3168,6 +3260,7 @@
     {
       "id": "nebuchadnezzar-i-marduk",
       "title": "A Babylonian king brings Marduk home from Elam",
+      "type": "faith",
       "year": {
         "from": -1121,
         "to": -1100,
@@ -3202,6 +3295,7 @@
     {
       "id": "san-lorenzo-olmec",
       "title": "The Olmec build Mesoamerica's largest city",
+      "type": "building",
       "year": {
         "from": -1200,
         "to": -900,
@@ -3242,6 +3336,7 @@
     {
       "id": "lapita-voyagers",
       "title": "Lapita seafarers sail out into the Pacific",
+      "type": "trade",
       "year": {
         "from": -1200,
         "to": -1000,
@@ -3275,6 +3370,7 @@
     {
       "id": "rigveda-hymns",
       "title": "Poets in northwest India compose the Rigveda",
+      "type": "writing",
       "year": {
         "from": -1500,
         "to": -1000,
@@ -3309,6 +3405,7 @@
     {
       "id": "psusennes-i-at-tanis",
       "title": "Psusennes I rules Egypt from Tanis",
+      "type": "ruler",
       "year": {
         "from": -1047,
         "to": -998,
@@ -3343,6 +3440,7 @@
     {
       "id": "he-zun-zhongguo",
       "title": "A Zhou bronze names the central state",
+      "type": "writing",
       "year": {
         "from": -1046,
         "to": -1000,
@@ -3378,6 +3476,7 @@
     {
       "id": "book-of-songs",
       "title": "The oldest songs of the Book of Songs",
+      "type": "writing",
       "year": {
         "from": -1100,
         "to": -1000,
@@ -3413,6 +3512,7 @@
     {
       "id": "deer-stones-mongolia",
       "title": "Herders raise deer stones in Mongolia",
+      "type": "culture",
       "year": {
         "from": -1200,
         "to": -700,
@@ -3446,6 +3546,7 @@
     {
       "id": "tlatilco-potters",
       "title": "Potters of Tlatilco in the Valley of Mexico",
+      "type": "culture",
       "year": {
         "from": -1200,
         "to": -700,
@@ -3479,6 +3580,7 @@
     {
       "id": "ahiram-sarcophagus",
       "title": "A king of Byblos is buried with an alphabet",
+      "type": "writing",
       "year": {
         "from": -1000,
         "to": -1000,
@@ -3513,6 +3615,7 @@
     {
       "id": "shi-qiang-pan",
       "title": "A Zhou scribe writes a family history in bronze",
+      "type": "writing",
       "year": {
         "from": -915,
         "to": -900,
@@ -3548,6 +3651,7 @@
     {
       "id": "la-venta-olmec",
       "title": "La Venta becomes the great Olmec center",
+      "type": "building",
       "year": {
         "from": -900,
         "to": -400,
@@ -3582,6 +3686,7 @@
     {
       "id": "villanovan-culture",
       "title": "Iron comes to Italy with the Villanovans",
+      "type": "culture",
       "year": {
         "from": -900,
         "to": -700,
@@ -3616,6 +3721,7 @@
     {
       "id": "ashurnasirpal-builds-kalhu",
       "title": "Ashurnasirpal II builds a new capital at Kalhu",
+      "type": "building",
       "year": {
         "from": -883,
         "to": -859,
@@ -3650,6 +3756,7 @@
     {
       "id": "erebuni-fortress",
       "title": "Urartu builds a fortress where Yerevan stands",
+      "type": "building",
       "year": {
         "from": -782,
         "to": -782,
@@ -3685,6 +3792,7 @@
     {
       "id": "zhou-moves-east",
       "title": "The Zhou kings move their capital east",
+      "type": "ruler",
       "year": {
         "from": -770,
         "to": -770,
@@ -3719,6 +3827,7 @@
     {
       "id": "carthage-founded",
       "title": "Phoenicians from Tyre found Carthage",
+      "type": "building",
       "year": {
         "from": -814,
         "to": -814,
@@ -3754,6 +3863,7 @@
     {
       "id": "psamtik-reunites-egypt",
       "title": "Psamtik I makes Egypt one kingdom again",
+      "type": "ruler",
       "year": {
         "from": -664,
         "to": -656,
@@ -3787,6 +3897,7 @@
     {
       "id": "lydian-coins",
       "title": "Lydia strikes some of the first coins",
+      "type": "trade",
       "year": {
         "from": -650,
         "to": -600,
@@ -3822,6 +3933,7 @@
     {
       "id": "bur-sagale-eclipse",
       "title": "Assyria records an eclipse of the sun",
+      "type": "writing",
       "year": {
         "from": -763,
         "to": -763,
@@ -3856,6 +3968,7 @@
     {
       "id": "dipylon-inscription",
       "title": "Greeks scratch an early line in their new alphabet",
+      "type": "writing",
       "year": {
         "from": -740,
         "to": -740,
@@ -3891,6 +4004,7 @@
     {
       "id": "tumulus-of-midas",
       "title": "Phrygia raises the great mound at Gordion",
+      "type": "building",
       "year": {
         "from": -740,
         "to": -740,
@@ -3926,6 +4040,7 @@
     {
       "id": "temple-of-yeha",
       "title": "A stone temple rises at Yeha in Ethiopia",
+      "type": "faith",
       "year": {
         "from": -700,
         "to": -700,
@@ -3959,6 +4074,7 @@
     {
       "id": "spring-and-autumn-annals",
       "title": "The state of Lu begins its year-by-year chronicle",
+      "type": "writing",
       "year": {
         "from": -722,
         "to": -481,
@@ -3993,6 +4109,7 @@
     {
       "id": "hallstatt-salt-mine",
       "title": "Salt miners at Hallstatt grow rich",
+      "type": "trade",
       "year": {
         "from": -800,
         "to": -500,
@@ -4026,6 +4143,7 @@
     {
       "id": "nabonassar-chronicles",
       "title": "Babylon begins keeping careful records",
+      "type": "writing",
       "year": {
         "from": -747,
         "to": -747,
@@ -4060,6 +4178,7 @@
     {
       "id": "first-messenian-war",
       "title": "Sparta goes to war with Messenia",
+      "type": "war",
       "year": {
         "from": -743,
         "to": -724,
@@ -4095,6 +4214,7 @@
     {
       "id": "syracuse-founded",
       "title": "Greeks from Corinth found Syracuse",
+      "type": "building",
       "year": {
         "from": -733,
         "to": -733,
@@ -4130,6 +4250,7 @@
     {
       "id": "nestors-cup",
       "title": "A Greek wine cup carries an early poem",
+      "type": "writing",
       "year": {
         "from": -735,
         "to": -720,
@@ -4165,6 +4286,7 @@
     {
       "id": "dur-sharrukin",
       "title": "Sargon II builds a new capital",
+      "type": "building",
       "year": {
         "from": -716,
         "to": -706,
@@ -4199,6 +4321,7 @@
     {
       "id": "shabaka-stone",
       "title": "A pharaoh from Kush copies an old text in stone",
+      "type": "writing",
       "year": {
         "from": -710,
         "to": -710,
@@ -4234,6 +4357,7 @@
     {
       "id": "sargon-sacks-musasir",
       "title": "Assyria's Sargon II strikes Urartu's holy city",
+      "type": "war",
       "year": {
         "from": -714,
         "to": -714,
@@ -4269,6 +4393,7 @@
     {
       "id": "biskupin-built",
       "title": "A fortified village of oak rises on a lake in Poland",
+      "type": "building",
       "year": {
         "from": -747,
         "to": -722,
@@ -4302,6 +4427,7 @@
     {
       "id": "hesiod-works-and-days",
       "title": "Hesiod writes a poem against crooked judges",
+      "type": "writing",
       "year": {
         "from": -700,
         "to": -700,
@@ -4337,6 +4463,7 @@
     {
       "id": "brihadaranyaka-upanishad",
       "title": "One of the oldest Upanishads takes shape in India",
+      "type": "faith",
       "year": {
         "from": -700,
         "to": -500,
@@ -4371,6 +4498,7 @@
     {
       "id": "chu-ruler-takes-title-of-king",
       "title": "The ruler of Chu calls himself king",
+      "type": "ruler",
       "year": {
         "from": -704,
         "to": -704,
@@ -4405,6 +4533,7 @@
     {
       "id": "gyges-rules-lydia",
       "title": "Gyges seizes the throne of Lydia",
+      "type": "ruler",
       "year": {
         "from": -680,
         "to": -680,
@@ -4440,6 +4569,7 @@
     {
       "id": "jerwan-aqueduct",
       "title": "Sennacherib bridges a valley to water Nineveh",
+      "type": "building",
       "year": {
         "from": -703,
         "to": -690,
@@ -4474,6 +4604,7 @@
     {
       "id": "eclipse-of-thales",
       "title": "An eclipse stops a battle",
+      "type": "war",
       "year": {
         "from": -585,
         "to": -585,
@@ -4509,6 +4640,7 @@
     {
       "id": "ishtar-gate-built",
       "title": "Nebuchadnezzar builds the Ishtar Gate",
+      "type": "building",
       "year": {
         "from": -569,
         "to": -569,
@@ -4543,6 +4675,7 @@
     {
       "id": "nabonidus-in-tayma",
       "title": "The king of Babylon moves to the desert",
+      "type": "ruler",
       "year": {
         "from": -552,
         "to": -543,
@@ -4577,6 +4710,7 @@
     {
       "id": "croesus-falls",
       "title": "Cyrus captures Sardis and King Croesus",
+      "type": "war",
       "year": {
         "from": -546,
         "to": -546,
@@ -4612,6 +4746,7 @@
     {
       "id": "pythagoras-in-croton",
       "title": "Pythagoras founds a school in Italy",
+      "type": "writing",
       "year": {
         "from": -530,
         "to": -530,
@@ -4647,6 +4782,7 @@
     {
       "id": "nineveh-falls",
       "title": "Nineveh falls to the Medes and Babylonians",
+      "type": "war",
       "year": {
         "from": -612,
         "to": -612,
@@ -4681,6 +4817,7 @@
     {
       "id": "draco-writes-laws",
       "title": "Draco writes down the laws of Athens",
+      "type": "law",
       "year": {
         "from": -620,
         "to": -620,
@@ -4716,6 +4853,7 @@
     {
       "id": "massalia-founded",
       "title": "Greek settlers found Massalia, later Marseille",
+      "type": "building",
       "year": {
         "from": -600,
         "to": -600,
@@ -4751,6 +4889,7 @@
     {
       "id": "psamtik-ii-campaigns-in-nubia",
       "title": "Egypt's Psamtik II marches south into Nubia",
+      "type": "war",
       "year": {
         "from": -592,
         "to": -592,
@@ -4786,6 +4925,7 @@
     {
       "id": "sappho-of-lesbos",
       "title": "Sappho sings her songs on the island of Lesbos",
+      "type": "writing",
       "year": {
         "from": -600,
         "to": -570,
@@ -4821,6 +4961,7 @@
     {
       "id": "mahavira-and-the-jains",
       "title": "Mahavira teaches nonviolence in northern India",
+      "type": "faith",
       "year": {
         "from": -599,
         "to": -527,
@@ -4856,6 +4997,7 @@
     {
       "id": "zichan-casts-laws-in-bronze",
       "title": "A Chinese state casts its laws in bronze for all to see",
+      "type": "law",
       "year": {
         "from": -536,
         "to": -536,
@@ -4890,6 +5032,7 @@
     {
       "id": "cyrus-overthrows-astyages",
       "title": "Cyrus the Persian overthrows the Medes",
+      "type": "war",
       "year": {
         "from": -550,
         "to": -550,
@@ -4924,6 +5067,7 @@
     {
       "id": "temple-of-artemis-ephesus",
       "title": "A great temple of Artemis is begun at Ephesus",
+      "type": "faith",
       "year": {
         "from": -550,
         "to": -550,
@@ -4959,6 +5103,7 @@
     {
       "id": "heuneburg-mudbrick-wall",
       "title": "A Celtic hillfort on the Danube gets a mudbrick wall",
+      "type": "building",
       "year": {
         "from": -600,
         "to": -600,
@@ -4992,6 +5137,7 @@
     {
       "id": "pythian-games-reorganized",
       "title": "Delphi turns its games into the Pythian Games",
+      "type": "culture",
       "year": {
         "from": -586,
         "to": -582,
@@ -5027,6 +5173,7 @@
     {
       "id": "anaximander-world-map",
       "title": "Anaximander of Miletus draws a map of the world",
+      "type": "writing",
       "year": {
         "from": -570,
         "to": -546,
@@ -5062,6 +5209,7 @@
     {
       "id": "pasargadae-built",
       "title": "Cyrus builds Pasargadae, the first Persian capital",
+      "type": "building",
       "year": {
         "from": -550,
         "to": -530,
@@ -5096,6 +5244,7 @@
     {
       "id": "servius-tullius-king-of-rome",
       "title": "Servius Tullius reigns as king of Rome",
+      "type": "ruler",
       "year": {
         "from": -578,
         "to": -535,
@@ -5130,6 +5279,7 @@
     {
       "id": "laozi-and-the-daodejing",
       "title": "Laozi and the Daodejing, by Chinese tradition",
+      "type": "writing",
       "year": {
         "from": -600,
         "to": -501,
@@ -5164,6 +5314,7 @@
     {
       "id": "necho-sends-sailors-around-africa",
       "title": "Necho sends Phoenician sailors around Africa, says Herodotus",
+      "type": "trade",
       "year": {
         "from": -600,
         "to": -595,
@@ -5198,6 +5349,7 @@
     {
       "id": "monte-alban-founded",
       "title": "Zapotec leaders found Monte Albán above Oaxaca",
+      "type": "building",
       "year": {
         "from": -500,
         "to": -500,
@@ -5233,6 +5385,7 @@
     {
       "id": "hanno-sails-down-africa",
       "title": "Hanno of Carthage sails out along Africa's west coast",
+      "type": "trade",
       "year": {
         "from": -500,
         "to": -400,
@@ -5268,6 +5421,7 @@
     {
       "id": "darius-canal-suez",
       "title": "Darius I of Persia has a canal dug in Egypt",
+      "type": "building",
       "year": {
         "from": -522,
         "to": -486,
@@ -5308,6 +5462,7 @@
     {
       "id": "warring-states-begin",
       "title": "China's Warring States period begins",
+      "type": "war",
       "year": {
         "from": -475,
         "to": -475,
@@ -5342,6 +5497,7 @@
     {
       "id": "la-tene-culture-begins",
       "title": "Celtic artists of La Tène spread a new style across Europe",
+      "type": "culture",
       "year": {
         "from": -450,
         "to": -450,
@@ -5375,6 +5531,7 @@
     {
       "id": "pazyryk-frozen-tombs",
       "title": "Nomads of the Altai bury their chiefs in frozen tombs",
+      "type": "culture",
       "year": {
         "from": -500,
         "to": -401,
@@ -5408,6 +5565,7 @@
     {
       "id": "odrysian-kingdom-founded",
       "title": "Teres founds the Odrysian kingdom of Thrace",
+      "type": "ruler",
       "year": {
         "from": -480,
         "to": -480,
@@ -5442,6 +5600,7 @@
     {
       "id": "ajatashatru-magadha",
       "title": "Ajatashatru of Magadha conquers Vaishali and fortifies Pataliputra",
+      "type": "war",
       "year": {
         "from": -492,
         "to": -460,
@@ -5477,6 +5636,7 @@
     {
       "id": "twelve-tables-written",
       "title": "Rome writes down its laws on the Twelve Tables",
+      "type": "law",
       "year": {
         "from": -450,
         "to": -449,
@@ -5511,6 +5671,7 @@
     {
       "id": "mozi-and-mohism",
       "title": "Mozi teaches in China that people should care for all alike",
+      "type": "writing",
       "year": {
         "from": -470,
         "to": -391,
@@ -5545,6 +5706,7 @@
     {
       "id": "amyrtaeus-egypt-independent",
       "title": "Amyrtaeus declares himself king and breaks Persia's hold on Egypt",
+      "type": "ruler",
       "year": {
         "from": -404,
         "to": -399,
@@ -5579,6 +5741,7 @@
     {
       "id": "rome-takes-veii",
       "title": "Rome takes the Etruscan city of Veii after a long siege",
+      "type": "war",
       "year": {
         "from": -396,
         "to": -396,
@@ -5614,6 +5777,7 @@
     {
       "id": "adena-culture-ohio",
       "title": "Adena peoples raise burial mounds and earthworks in the Ohio valley",
+      "type": "culture",
       "year": {
         "from": -500,
         "to": 100,
@@ -5648,6 +5812,7 @@
     {
       "id": "battle-of-cunaxa",
       "title": "Cyrus the Younger dies at Cunaxa in a fight for the Persian throne",
+      "type": "war",
       "year": {
         "from": -401,
         "to": -401,
@@ -5682,6 +5847,7 @@
     {
       "id": "herodotus-histories",
       "title": "Herodotus writes the Histories of the Greek and Persian wars",
+      "type": "writing",
       "year": {
         "from": -430,
         "to": -430,
@@ -5717,6 +5883,7 @@
     {
       "id": "battle-of-thermopylae",
       "title": "A small Greek force holds the pass at Thermopylae",
+      "type": "war",
       "year": {
         "from": -480,
         "to": -480,
@@ -5752,6 +5919,7 @@
     {
       "id": "battle-of-salamis",
       "title": "The Greek fleet beats the Persians at Salamis",
+      "type": "war",
       "year": {
         "from": -480,
         "to": -480,
@@ -5787,6 +5955,7 @@
     {
       "id": "battle-of-himera",
       "title": "Greek cities of Sicily beat Carthage at Himera",
+      "type": "war",
       "year": {
         "from": -480,
         "to": -480,
@@ -5822,6 +5991,7 @@
     {
       "id": "aeschylus-the-persians",
       "title": "Aeschylus stages \"The Persians\" in Athens",
+      "type": "writing",
       "year": {
         "from": -472,
         "to": -472,
@@ -5857,6 +6027,7 @@
     {
       "id": "plebeians-secede-to-mons-sacer",
       "title": "Rome's common people walk out and win their own officials",
+      "type": "law",
       "year": {
         "from": -494,
         "to": -494,
@@ -5891,6 +6062,7 @@
     {
       "id": "inaros-revolts-against-persia",
       "title": "Inaros leads Egypt in revolt against Persia",
+      "type": "war",
       "year": {
         "from": -460,
         "to": -454,
@@ -5925,6 +6097,7 @@
     {
       "id": "yue-conquers-wu",
       "title": "Goujian of Yue wins the war against the state of Wu",
+      "type": "war",
       "year": {
         "from": -473,
         "to": -473,
@@ -5959,6 +6132,7 @@
     {
       "id": "sataspes-sails-for-africa",
       "title": "A Persian noble is sent to sail around Africa",
+      "type": "trade",
       "year": {
         "from": -486,
         "to": -465,
@@ -5993,6 +6167,7 @@
     {
       "id": "cambyses-conquers-egypt",
       "title": "Cambyses of Persia conquers Egypt at Pelusium",
+      "type": "war",
       "year": {
         "from": -525,
         "to": -525,
@@ -6027,6 +6202,7 @@
     {
       "id": "behistun-inscription",
       "title": "Darius carves his story on the cliff at Behistun",
+      "type": "writing",
       "year": {
         "from": -521,
         "to": -486,
@@ -6061,6 +6237,7 @@
     {
       "id": "darius-takes-the-indus",
       "title": "Persia pushes into the Indus valley",
+      "type": "war",
       "year": {
         "from": -518,
         "to": -518,
@@ -6095,6 +6272,7 @@
     {
       "id": "battle-of-boju",
       "title": "Wu defeats Chu at Boju and takes its capital",
+      "type": "war",
       "year": {
         "from": -506,
         "to": -506,
@@ -6129,6 +6307,7 @@
     {
       "id": "hochdorf-chieftain-grave",
       "title": "A Celtic chief is buried in splendor at Hochdorf",
+      "type": "culture",
       "year": {
         "from": -530,
         "to": -530,
@@ -6162,6 +6341,7 @@
     {
       "id": "ionian-revolt",
       "title": "The Greek cities of Ionia revolt against Persia",
+      "type": "war",
       "year": {
         "from": -499,
         "to": -493,
@@ -6197,6 +6377,7 @@
     {
       "id": "xerxes-assassinated",
       "title": "Xerxes, king of Persia, is murdered in his palace",
+      "type": "ruler",
       "year": {
         "from": -465,
         "to": -465,
@@ -6231,6 +6412,7 @@
     {
       "id": "hippocrates-of-kos",
       "title": "Hippocrates teaches medicine on the island of Kos",
+      "type": "writing",
       "year": {
         "from": -460,
         "to": -370,
@@ -6266,6 +6448,7 @@
     {
       "id": "murashu-archive",
       "title": "A Babylonian banking family keeps records for Jewish clients at Nippur",
+      "type": "writing",
       "year": {
         "from": -455,
         "to": -403,
@@ -6300,6 +6483,7 @@
     {
       "id": "elephantine-jewish-garrison",
       "title": "Jewish soldiers on an island in the Nile write home in Aramaic",
+      "type": "writing",
       "year": {
         "from": -495,
         "to": -399,
@@ -6334,6 +6518,7 @@
     {
       "id": "anuradhapura-founded",
       "title": "Anuradhapura becomes a royal city in Sri Lanka",
+      "type": "building",
       "year": {
         "from": -437,
         "to": -437,
@@ -6367,6 +6552,7 @@
     {
       "id": "tomb-of-marquis-yi-of-zeng",
       "title": "A Chinese ruler is buried with a great set of bronze bells",
+      "type": "culture",
       "year": {
         "from": -433,
         "to": -433,
@@ -6401,6 +6587,7 @@
     {
       "id": "simbar-shipak",
       "title": "A new king in Babylon rebuilds a throne for its god",
+      "type": "faith",
       "year": {
         "from": -1021,
         "to": -1004,
@@ -6435,6 +6622,7 @@
     {
       "id": "king-zhao-of-zhou",
       "title": "A Zhou king is lost on the Han River",
+      "type": "ruler",
       "year": {
         "from": -957,
         "to": -957,
@@ -6470,6 +6658,7 @@
     {
       "id": "kuru-kingdom",
       "title": "The Kuru kingdom gathers India's oldest hymns",
+      "type": "writing",
       "year": {
         "from": -1200,
         "to": -900,
@@ -6504,6 +6693,7 @@
     {
       "id": "royal-mummies-cache",
       "title": "Egypt's priests hide their dead kings in one tomb",
+      "type": "faith",
       "year": {
         "from": -969,
         "to": -943,
@@ -6538,6 +6728,7 @@
     {
       "id": "lefkandi-heroon",
       "title": "Greeks bury a chief in a great hall at Lefkandi",
+      "type": "culture",
       "year": {
         "from": -950,
         "to": -950,
@@ -6572,6 +6763,7 @@
     {
       "id": "shoshenq-i-founds-22nd-dynasty",
       "title": "A Libyan family takes the throne of Egypt",
+      "type": "ruler",
       "year": {
         "from": -943,
         "to": -943,
@@ -6606,6 +6798,7 @@
     {
       "id": "ashur-dan-ii",
       "title": "Assyria begins to win back its lands",
+      "type": "war",
       "year": {
         "from": -934,
         "to": -912,
@@ -6640,6 +6833,7 @@
     {
       "id": "gonghe-regency",
       "title": "China's first year with an exact date",
+      "type": "ruler",
       "year": {
         "from": -841,
         "to": -828,
@@ -6675,6 +6869,7 @@
     {
       "id": "sarduri-builds-at-tushpa",
       "title": "Urartu's king makes Van his capital",
+      "type": "building",
       "year": {
         "from": -834,
         "to": -828,
@@ -6710,6 +6905,7 @@
     {
       "id": "nora-stone",
       "title": "Phoenicians carve a stone in Sardinia",
+      "type": "writing",
       "year": {
         "from": -830,
         "to": -780,
@@ -6744,6 +6940,7 @@
     {
       "id": "arzhan-kurgan",
       "title": "Horse riders of Siberia build a great royal mound",
+      "type": "culture",
       "year": {
         "from": -850,
         "to": -750,
@@ -6777,6 +6974,7 @@
     {
       "id": "great-dam-of-marib",
       "title": "Sheba builds the great dam at Marib",
+      "type": "building",
       "year": {
         "from": -800,
         "to": -700,
@@ -6811,6 +7009,7 @@
     {
       "id": "paracas-culture",
       "title": "Paracas weavers on the coast of Peru",
+      "type": "culture",
       "year": {
         "from": -800,
         "to": -100,
@@ -6844,6 +7043,7 @@
     {
       "id": "nabopolassar-takes-babylon",
       "title": "Nabopolassar frees Babylon from Assyria",
+      "type": "war",
       "year": {
         "from": -626,
         "to": -605,
@@ -6878,6 +7078,7 @@
     {
       "id": "ziggurat-of-ur",
       "title": "Ur-Nammu raises the great ziggurat of Ur",
+      "type": "faith",
       "year": {
         "from": -2100,
         "to": -2001,
@@ -6911,6 +7112,7 @@
     {
       "id": "kanesh-merchant-letters",
       "title": "Assyrian merchants trade from Kanesh in Anatolia",
+      "type": "trade",
       "year": {
         "from": -2000,
         "to": -1750,
@@ -6944,6 +7146,7 @@
     {
       "id": "mari-falls-to-babylon",
       "title": "Babylon destroys the city of Mari",
+      "type": "war",
       "year": {
         "from": -1761,
         "to": -1759,
@@ -6977,6 +7180,7 @@
     {
       "id": "nebra-sky-disc",
       "title": "A bronze disc maps the sky in Germany",
+      "type": "writing",
       "year": {
         "from": -1800,
         "to": -1600,
@@ -7010,6 +7214,7 @@
     {
       "id": "ludlul-bel-nemeqi",
       "title": "A Babylonian poet writes of a righteous sufferer",
+      "type": "writing",
       "year": {
         "from": -1307,
         "to": -1282,
@@ -7043,6 +7248,7 @@
     {
       "id": "samaveda-chants",
       "title": "India's Samaveda gathers hymns to be sung",
+      "type": "faith",
       "year": {
         "from": -1200,
         "to": -1000,
@@ -7077,6 +7283,7 @@
     {
       "id": "gathas-of-zarathustra",
       "title": "Zarathustra's Gathas, Iran's oldest hymns",
+      "type": "faith",
       "year": {
         "from": -1100,
         "to": -900,
@@ -7110,6 +7317,7 @@
     {
       "id": "aguada-fenix",
       "title": "The Maya raise a vast platform at Aguada Fénix",
+      "type": "building",
       "year": {
         "from": -1000,
         "to": -800,
@@ -7144,6 +7352,7 @@
     {
       "id": "brudevaelte-lurs",
       "title": "Bronze horns are cast in Denmark",
+      "type": "culture",
       "year": {
         "from": -800,
         "to": -700,
@@ -7177,6 +7386,7 @@
     {
       "id": "yayoi-rice",
       "title": "Wet-rice farming reaches Japan",
+      "type": "trade",
       "year": {
         "from": -1000,
         "to": -800,
@@ -7210,6 +7420,7 @@
     {
       "id": "instruction-of-amenemope",
       "title": "The Instruction of Amenemope is written in Egypt",
+      "type": "writing",
       "year": {
         "from": -1300,
         "to": -1075,
@@ -7244,6 +7455,7 @@
     {
       "id": "words-of-ahiqar",
       "title": "The Words of Ahiqar",
+      "type": "writing",
       "year": {
         "from": -700,
         "to": -500,
@@ -7278,6 +7490,7 @@
     {
       "id": "tartessos",
       "title": "Tartessos trades metal in southern Spain",
+      "type": "trade",
       "year": {
         "from": -900,
         "to": -550,
@@ -7312,6 +7525,7 @@
     {
       "id": "zhou-yi",
       "title": "The Zhou yi, China's book of changes",
+      "type": "writing",
       "year": {
         "from": -1000,
         "to": -750,
@@ -7347,6 +7561,7 @@
     {
       "id": "aesop",
       "title": "Aesop tells his animal stories",
+      "type": "writing",
       "year": {
         "from": -620,
         "to": -564,
@@ -7382,6 +7597,7 @@
     {
       "id": "harpers-song-of-intef",
       "title": "An Egyptian harper sings: enjoy today",
+      "type": "writing",
       "year": {
         "from": -1353,
         "to": -1336,
@@ -7416,6 +7632,7 @@
     {
       "id": "standard-epic-of-gilgamesh",
       "title": "The Epic of Gilgamesh takes its standard form",
+      "type": "writing",
       "year": {
         "from": -1300,
         "to": -1000,
@@ -7450,6 +7667,7 @@
     {
       "id": "heraclitus-of-ephesus",
       "title": "Heraclitus says everything flows",
+      "type": "writing",
       "year": {
         "from": -504,
         "to": -501,
@@ -7485,6 +7703,7 @@
     {
       "id": "epicurus-founds-the-garden",
       "title": "Epicurus opens his school, the Garden, in Athens",
+      "type": "writing",
       "year": {
         "from": -306,
         "to": -306,
@@ -7519,6 +7738,7 @@
     {
       "id": "zhuangzi",
       "title": "The Zhuangzi is written in China",
+      "type": "writing",
       "year": {
         "from": -476,
         "to": -221,
@@ -7553,6 +7773,7 @@
     {
       "id": "egyptian-love-songs",
       "title": "Egyptians write love songs",
+      "type": "writing",
       "year": {
         "from": -1300,
         "to": -1150,
@@ -7587,6 +7808,7 @@
     {
       "id": "tyrian-purple",
       "title": "Phoenicians make royal purple dye",
+      "type": "trade",
       "year": {
         "from": -1570,
         "to": -1570,
@@ -7621,6 +7843,7 @@
     {
       "id": "incense-trade-route",
       "title": "Caravans carry myrrh and frankincense from Arabia",
+      "type": "trade",
       "year": {
         "from": -300,
         "to": 200,
@@ -7655,6 +7878,7 @@
     {
       "id": "theocritus-idylls",
       "title": "Theocritus writes poems of shepherds in love",
+      "type": "writing",
       "year": {
         "from": -275,
         "to": -260,
@@ -7689,6 +7913,7 @@
     {
       "id": "sangam-love-poetry",
       "title": "Tamil poets sing of love in the Sangam poems",
+      "type": "writing",
       "year": {
         "from": -300,
         "to": 300,
@@ -7722,6 +7947,7 @@
     {
       "id": "eshmunazar-ii-sarcophagus",
       "title": "A king of Sidon is buried in a stone coffin",
+      "type": "writing",
       "year": {
         "from": -539,
         "to": -475,
@@ -7756,6 +7982,7 @@
     {
       "id": "laurion-silver-strike",
       "title": "Athens strikes a rich vein of silver",
+      "type": "trade",
       "year": {
         "from": -483,
         "to": -483,
@@ -7791,6 +8018,7 @@
     {
       "id": "art-of-war",
       "title": "The Art of War is written in China",
+      "type": "writing",
       "year": {
         "from": -500,
         "to": -400,
@@ -7825,6 +8053,7 @@
     {
       "id": "vix-grave",
       "title": "A Celtic woman is buried with a giant Greek bowl",
+      "type": "culture",
       "year": {
         "from": -500,
         "to": -500,
@@ -7858,6 +8087,7 @@
     {
       "id": "royal-road",
       "title": "Persia runs a royal road across its empire",
+      "type": "trade",
       "year": {
         "from": -500,
         "to": -500,
@@ -7892,6 +8122,7 @@
     {
       "id": "arad-ostraca-edom",
       "title": "A Judean fort writes for help against Edom",
+      "type": "war",
       "year": {
         "from": -600,
         "to": -600,
@@ -7926,6 +8157,7 @@
     {
       "id": "babylonian-map-of-the-world",
       "title": "Babylon draws a map of the world",
+      "type": "writing",
       "year": {
         "from": -600,
         "to": -600,
@@ -7960,6 +8192,7 @@
     {
       "id": "aspelta-king-of-kush",
       "title": "Aspelta is chosen king of Kush",
+      "type": "ruler",
       "year": {
         "from": -600,
         "to": -600,
@@ -7995,6 +8228,7 @@
     {
       "id": "san-jose-mogote-zapotec-writing",
       "title": "The first Zapotec writing is carved in Oaxaca",
+      "type": "writing",
       "year": {
         "from": -600,
         "to": -600,
@@ -8029,6 +8263,7 @@
     {
       "id": "bimbisara-rules-magadha",
       "title": "Bimbisara walls his capital in Magadha",
+      "type": "ruler",
       "year": {
         "from": -543,
         "to": -543,
@@ -8064,6 +8299,7 @@
     {
       "id": "assyria-sacks-thebes",
       "title": "Assyria takes Thebes, the great city of Egypt",
+      "type": "war",
       "year": {
         "from": -663,
         "to": -663,
@@ -8098,6 +8334,7 @@
     {
       "id": "duke-huan-leads-the-states",
       "title": "Duke Huan of Qi leads the Chinese states",
+      "type": "ruler",
       "year": {
         "from": -667,
         "to": -643,
@@ -8132,6 +8369,7 @@
     {
       "id": "byzantium-founded",
       "title": "Greek settlers found Byzantium on the Bosphorus",
+      "type": "building",
       "year": {
         "from": -667,
         "to": -656,
@@ -8167,6 +8405,7 @@
     {
       "id": "jimmu-founding-of-japan",
       "title": "Japan remembers Jimmu as its first emperor",
+      "type": "ruler",
       "year": {
         "from": -660,
         "to": -660,
@@ -8200,6 +8439,7 @@
     {
       "id": "ashurbanipal-sacks-susa",
       "title": "Ashurbanipal destroys Susa, the capital of Elam",
+      "type": "war",
       "year": {
         "from": -647,
         "to": -647,
@@ -8234,6 +8474,7 @@
     {
       "id": "cyrene-founded",
       "title": "Greek settlers found Cyrene in North Africa",
+      "type": "building",
       "year": {
         "from": -631,
         "to": -631,
@@ -8269,6 +8510,7 @@
     {
       "id": "harran-falls",
       "title": "Babylon and the Medes take Harran",
+      "type": "war",
       "year": {
         "from": -610,
         "to": -609,
@@ -8307,6 +8549,7 @@
     {
       "id": "diolkos",
       "title": "The Diolkos: ships dragged across Greece",
+      "type": "trade",
       "year": {
         "from": -600,
         "to": -600,
@@ -8342,6 +8585,7 @@
     {
       "id": "naukratis",
       "title": "Greek traders settle at Naukratis in Egypt",
+      "type": "trade",
       "year": {
         "from": -625,
         "to": -625,
@@ -8377,6 +8621,7 @@
     {
       "id": "tarquinius-priscus",
       "title": "Tarquinius Priscus, Rome's first Etruscan king",
+      "type": "ruler",
       "year": {
         "from": -616,
         "to": -578,
@@ -8412,6 +8657,7 @@
     {
       "id": "battle-of-bi",
       "title": "Chu defeats Jin at the Battle of Bi",
+      "type": "war",
       "year": {
         "from": -597,
         "to": -597,
@@ -8446,6 +8692,7 @@
     {
       "id": "scythians-raid-the-levant",
       "title": "Scythian horsemen raid the Levant",
+      "type": "war",
       "year": {
         "from": -626,
         "to": -616,
@@ -8481,6 +8728,7 @@
     {
       "id": "cylon-of-athens",
       "title": "Cylon tries to seize Athens",
+      "type": "ruler",
       "year": {
         "from": -632,
         "to": -632,
@@ -8516,6 +8764,7 @@
     {
       "id": "battle-of-chengpu",
       "title": "Jin defeats Chu at Chengpu",
+      "type": "war",
       "year": {
         "from": -632,
         "to": -632,
@@ -8550,6 +8799,7 @@
     {
       "id": "cyaxares-king-of-the-medes",
       "title": "Cyaxares becomes king of the Medes",
+      "type": "ruler",
       "year": {
         "from": -625,
         "to": -625,
@@ -8584,6 +8834,7 @@
     {
       "id": "selinus-founded",
       "title": "Greeks found Selinus in Sicily",
+      "type": "building",
       "year": {
         "from": -628,
         "to": -628,
@@ -8619,6 +8870,7 @@
     {
       "id": "claudius-invades-britain",
       "title": "Rome invades Britain",
+      "type": "war",
       "year": {
         "from": 43,
         "to": 43,
@@ -8653,6 +8905,7 @@
     {
       "id": "gondophares-at-takht-i-bahi",
       "title": "Gondophares rules from Gandhara",
+      "type": "ruler",
       "year": {
         "from": 19,
         "to": 46,
@@ -8687,6 +8940,7 @@
     {
       "id": "kujula-kadphises-unites-the-kushans",
       "title": "Kujula Kadphises founds the Kushan Empire",
+      "type": "ruler",
       "year": {
         "from": 30,
         "to": 80,
@@ -8722,6 +8976,7 @@
     {
       "id": "white-horse-temple",
       "title": "The White Horse Temple in Luoyang",
+      "type": "faith",
       "year": {
         "from": 68,
         "to": 68,
@@ -8757,6 +9012,7 @@
     {
       "id": "natakamani-and-amanitore",
       "title": "Natakamani and Amanitore rule Kush",
+      "type": "ruler",
       "year": {
         "from": 20,
         "to": 60,
@@ -8792,6 +9048,7 @@
     {
       "id": "hero-of-alexandria",
       "title": "Hero of Alexandria describes a steam engine",
+      "type": "writing",
       "year": {
         "from": 50,
         "to": 70,
@@ -8826,6 +9083,7 @@
     {
       "id": "periplus-of-the-erythraean-sea",
       "title": "A sailor's guide to the Indian Ocean",
+      "type": "trade",
       "year": {
         "from": 40,
         "to": 70,
@@ -8860,6 +9118,7 @@
     {
       "id": "king-of-na-gold-seal",
       "title": "A Han emperor sends a gold seal to Japan",
+      "type": "ruler",
       "year": {
         "from": 57,
         "to": 57,
@@ -8895,6 +9154,7 @@
     {
       "id": "nero-becomes-emperor",
       "title": "Nero becomes emperor of Rome",
+      "type": "ruler",
       "year": {
         "from": 54,
         "to": 54,
@@ -8929,6 +9189,7 @@
     {
       "id": "rome-and-parthia-fight-over-armenia",
       "title": "Rome and Parthia fight over Armenia",
+      "type": "war",
       "year": {
         "from": 58,
         "to": 63,
@@ -8963,6 +9224,7 @@
     {
       "id": "arikamedu",
       "title": "Roman goods reach a port in southern India",
+      "type": "trade",
       "year": {
         "from": -100,
         "to": 100,
@@ -8996,6 +9258,7 @@
     {
       "id": "ban-chao-in-the-western-regions",
       "title": "Ban Chao leads Han China into Central Asia",
+      "type": "war",
       "year": {
         "from": 73,
         "to": 102,
@@ -9031,6 +9294,7 @@
     {
       "id": "neros-canal-at-corinth",
       "title": "Nero tries to cut a canal at Corinth",
+      "type": "building",
       "year": {
         "from": 67,
         "to": 67,
@@ -9065,6 +9329,7 @@
     {
       "id": "taejo-becomes-king-of-goguryeo",
       "title": "A boy becomes king of Goguryeo in Korea",
+      "type": "ruler",
       "year": {
         "from": 53,
         "to": 53,
@@ -9098,6 +9363,7 @@
     {
       "id": "thomas-lands-at-muziris",
       "title": "Thomas lands in India, as tradition tells",
+      "type": "faith",
       "year": {
         "from": 50,
         "to": 52,
@@ -9143,6 +9409,7 @@
     {
       "id": "earthquake-destroys-laodicea",
       "title": "An earthquake levels Laodicea",
+      "type": "disaster",
       "year": {
         "from": 60,
         "to": 60,
@@ -9177,6 +9444,7 @@
     {
       "id": "nero-sends-centurions-up-the-nile",
       "title": "Nero sends soldiers up the Nile",
+      "type": "trade",
       "year": {
         "from": 66,
         "to": 66,
@@ -9223,6 +9491,7 @@
     {
       "id": "nazca-lines",
       "title": "The Nazca draw giant lines in the Peruvian desert",
+      "type": "culture",
       "year": {
         "from": -200,
         "to": 500,
@@ -9256,6 +9525,7 @@
     {
       "id": "claudius-opens-the-senate-to-gauls",
       "title": "Claudius lets Gauls into the Roman Senate",
+      "type": "law",
       "year": {
         "from": 48,
         "to": 48,
@@ -9289,6 +9559,7 @@
     {
       "id": "the-xiongnu-split-in-two",
       "title": "The Xiongnu split in two",
+      "type": "ruler",
       "year": {
         "from": 48,
         "to": 50,
@@ -9323,6 +9594,7 @@
     {
       "id": "caratacus-speaks-before-claudius",
       "title": "Caratacus speaks before Claudius",
+      "type": "war",
       "year": {
         "from": 50,
         "to": 51,
@@ -9356,6 +9628,7 @@
     {
       "id": "vologases-becomes-king-of-parthia",
       "title": "Vologases becomes king of Parthia",
+      "type": "ruler",
       "year": {
         "from": 51,
         "to": 51,
@@ -9389,6 +9662,7 @@
     {
       "id": "claudius-drains-the-fucine-lake",
       "title": "Claudius tries to drain the Fucine Lake",
+      "type": "building",
       "year": {
         "from": 41,
         "to": 52,
@@ -9422,6 +9696,7 @@
     {
       "id": "pompeii-earthquake-of-62",
       "title": "An earthquake shakes Pompeii",
+      "type": "disaster",
       "year": {
         "from": 62,
         "to": 63,
@@ -9456,6 +9731,7 @@
     {
       "id": "zoskales-rules-the-red-sea-coast",
       "title": "Zoskales rules the Red Sea coast",
+      "type": "ruler",
       "year": {
         "from": 40,
         "to": 70,
@@ -9490,6 +9766,7 @@
     {
       "id": "the-moche-of-peru",
       "title": "The Moche rise in northern Peru",
+      "type": "culture",
       "year": {
         "from": 100,
         "to": 800,
@@ -9523,6 +9800,7 @@
     {
       "id": "decebalus-defeats-rome-at-tapae",
       "title": "The Dacians defeat Rome at Tapae",
+      "type": "war",
       "year": {
         "from": 86,
         "to": 87,
@@ -9557,6 +9835,7 @@
     {
       "id": "ban-gu-writes-the-book-of-han",
       "title": "Ban Gu writes the Book of Han",
+      "type": "writing",
       "year": {
         "from": 54,
         "to": 92,
@@ -9592,6 +9871,7 @@
     {
       "id": "hopewell-earthworks",
       "title": "Hopewell peoples build earthworks in Ohio",
+      "type": "culture",
       "year": {
         "from": -100,
         "to": 500,
@@ -9625,6 +9905,7 @@
     {
       "id": "seneca-writes-letters-to-lucilius",
       "title": "Seneca writes his moral letters",
+      "type": "writing",
       "year": {
         "from": 62,
         "to": 65,
@@ -9658,6 +9939,7 @@
     {
       "id": "funan-rises-on-the-mekong",
       "title": "Funan rises on the Mekong",
+      "type": "ruler",
       "year": {
         "from": 1,
         "to": 100,
@@ -9691,6 +9973,7 @@
     {
       "id": "the-begram-treasure",
       "title": "Treasures of the Kushan summer capital",
+      "type": "trade",
       "year": {
         "from": 1,
         "to": 200,
@@ -9725,6 +10008,7 @@
     {
       "id": "the-garamantes-farm-the-sahara",
       "title": "The Garamantes farm the Sahara",
+      "type": "culture",
       "year": {
         "from": 1,
         "to": 200,
@@ -9758,6 +10042,7 @@
     {
       "id": "epictetus-teaches-in-nicopolis",
       "title": "Epictetus, a slave from Hierapolis",
+      "type": "writing",
       "year": {
         "from": 50,
         "to": 135,
@@ -9791,6 +10076,7 @@
     {
       "id": "wang-chong-writes-the-lunheng",
       "title": "Wang Chong questions the omens",
+      "type": "writing",
       "year": {
         "from": 27,
         "to": 97,
@@ -9825,6 +10111,7 @@
     {
       "id": "the-batavi-revolt-against-rome",
       "title": "The Batavi revolt against Rome",
+      "type": "war",
       "year": {
         "from": 69,
         "to": 70,
@@ -9858,6 +10145,7 @@
     {
       "id": "the-battle-of-mons-graupius",
       "title": "Rome's battle in the far north",
+      "type": "war",
       "year": {
         "from": 83,
         "to": 84,
@@ -9891,6 +10179,7 @@
     {
       "id": "rome-founds-cologne",
       "title": "Rome founds Cologne",
+      "type": "building",
       "year": {
         "from": 50,
         "to": 50,
@@ -9924,6 +10213,7 @@
     {
       "id": "londinium-is-founded",
       "title": "Londinium is founded",
+      "type": "building",
       "year": {
         "from": 47,
         "to": 50,
@@ -9969,6 +10259,7 @@
     {
       "id": "dioscorides-writes-on-medicines",
       "title": "Dioscorides writes on medicines",
+      "type": "writing",
       "year": {
         "from": 50,
         "to": 70,
@@ -10008,6 +10299,7 @@
     {
       "id": "ma-yuan-dies-on-campaign",
       "title": "China's general Ma Yuan dies on campaign",
+      "type": "war",
       "year": {
         "from": 49,
         "to": 49,
@@ -10042,6 +10334,7 @@
     {
       "id": "hegra-the-nabataean-tomb-city",
       "title": "Hegra, the Nabataean tomb city",
+      "type": "building",
       "year": {
         "from": 1,
         "to": 100,
@@ -10075,6 +10368,7 @@
     {
       "id": "a-false-nero-appears",
       "title": "A false Nero appears",
+      "type": "ruler",
       "year": {
         "from": 68,
         "to": 69,
@@ -10108,6 +10402,7 @@
     {
       "id": "the-colosseum-opens",
       "title": "The Colosseum opens",
+      "type": "building",
       "year": {
         "from": 72,
         "to": 80,
@@ -10141,6 +10436,7 @@
     {
       "id": "pliny-publishes-his-natural-history",
       "title": "Pliny publishes his Natural History",
+      "type": "writing",
       "year": {
         "from": 77,
         "to": 77,
@@ -10174,6 +10470,7 @@
     {
       "id": "xu-shen-finishes-the-shuowen-jiezi",
       "title": "Xu Shen finishes the Shuowen Jiezi",
+      "type": "writing",
       "year": {
         "from": 100,
         "to": 100,
@@ -10208,6 +10505,7 @@
     {
       "id": "pliny-writes-to-trajan-about-christians",
       "title": "Pliny writes to Trajan about Christians",
+      "type": "law",
       "year": {
         "from": 110,
         "to": 110,
@@ -10241,6 +10539,7 @@
     {
       "id": "rome-destroys-the-second-temple",
       "title": "Rome destroys the Second Temple",
+      "type": "war",
       "year": {
         "from": 70,
         "to": 70,
@@ -10274,6 +10573,7 @@
     {
       "id": "rome-takes-masada",
       "title": "Rome takes Masada",
+      "type": "war",
       "year": {
         "from": 72,
         "to": 74,
@@ -10307,6 +10607,7 @@
     {
       "id": "ban-zhao-writes-lessons-for-women",
       "title": "Ban Zhao writes Lessons for Women",
+      "type": "writing",
       "year": {
         "from": 90,
         "to": 117,
@@ -10341,6 +10642,7 @@
     {
       "id": "rome-annexes-the-nabataean-kingdom",
       "title": "Rome takes over the Nabataean kingdom",
+      "type": "ruler",
       "year": {
         "from": 106,
         "to": 106,
@@ -10374,6 +10676,7 @@
     {
       "id": "zhang-heng-builds-a-seismoscope",
       "title": "Zhang Heng builds a seismoscope",
+      "type": "writing",
       "year": {
         "from": 132,
         "to": 132,
@@ -10408,6 +10711,7 @@
     {
       "id": "nero-blames-the-christians-for-the-fire",
       "title": "Nero blames the Christians for the fire",
+      "type": "faith",
       "year": {
         "from": 64,
         "to": 64,
@@ -10447,6 +10751,7 @@
     {
       "id": "the-jewish-revolt-against-rome-begins",
       "title": "The Jewish revolt against Rome begins",
+      "type": "war",
       "year": {
         "from": 66,
         "to": 66,
@@ -10480,6 +10785,7 @@
     {
       "id": "the-year-of-the-four-emperors",
       "title": "The year of the four emperors",
+      "type": "ruler",
       "year": {
         "from": 69,
         "to": 69,
@@ -10513,6 +10819,7 @@
     {
       "id": "a-birthday-invitation-at-vindolanda",
       "title": "A birthday invitation at Vindolanda",
+      "type": "writing",
       "year": {
         "from": 97,
         "to": 105,
@@ -10546,6 +10853,7 @@
     {
       "id": "hadrian-rebuilds-the-pantheon",
       "title": "Hadrian rebuilds the Pantheon",
+      "type": "building",
       "year": {
         "from": 126,
         "to": 126,
@@ -10579,6 +10887,7 @@
     {
       "id": "josephus-finishes-his-antiquities",
       "title": "Josephus finishes his Antiquities of the Jews",
+      "type": "writing",
       "year": {
         "from": 93,
         "to": 94,
@@ -10612,6 +10921,7 @@
     {
       "id": "gan-ying-sets-out-for-rome",
       "title": "A Chinese envoy sets out for Rome",
+      "type": "trade",
       "year": {
         "from": 97,
         "to": 97,
@@ -10645,6 +10955,7 @@
     {
       "id": "plutarch-writes-his-parallel-lives",
       "title": "Plutarch writes his Parallel Lives",
+      "type": "writing",
       "year": {
         "from": 100,
         "to": 120,
@@ -10678,6 +10989,7 @@
     {
       "id": "trajans-bridge-crosses-the-danube",
       "title": "Trajan's Bridge crosses the Danube",
+      "type": "building",
       "year": {
         "from": 103,
         "to": 105,
@@ -10711,6 +11023,7 @@
     {
       "id": "gautamiputra-satakarni-revives-the-satavahanas",
       "title": "Gautamiputra Satakarni revives the Satavahana kingdom",
+      "type": "ruler",
       "year": {
         "from": 60,
         "to": 130,
@@ -10746,6 +11059,7 @@
     {
       "id": "claudius-frees-sick-slaves",
       "title": "Claudius frees sick slaves left on Tiber Island",
+      "type": "law",
       "year": {
         "from": 41,
         "to": 54,
@@ -10780,6 +11094,7 @@
     {
       "id": "petronius-writes-the-satyricon",
       "title": "Petronius writes the Satyricon",
+      "type": "writing",
       "year": {
         "from": 54,
         "to": 68,
@@ -10814,6 +11129,7 @@
     {
       "id": "pedanius-secundus-and-his-household",
       "title": "Rome executes the whole household of Pedanius Secundus",
+      "type": "law",
       "year": {
         "from": 61,
         "to": 61,
@@ -10847,6 +11163,7 @@
     {
       "id": "vasabha-builds-reservoirs",
       "title": "King Vasabha builds reservoirs in Sri Lanka",
+      "type": "building",
       "year": {
         "from": 67,
         "to": 111,
@@ -10881,6 +11198,7 @@
     {
       "id": "pliny-pleads-for-a-freedman",
       "title": "Pliny pleads for a freedman",
+      "type": "law",
       "year": {
         "from": 100,
         "to": 109,
@@ -10921,6 +11239,7 @@
     {
       "id": "arch-of-titus-is-built",
       "title": "The Arch of Titus is built in Rome",
+      "type": "building",
       "year": {
         "from": 81,
         "to": 85,
@@ -10955,6 +11274,7 @@
     {
       "id": "yohanan-ben-zakkai-at-yavne",
       "title": "Yohanan ben Zakkai gathers sages at Yavne",
+      "type": "faith",
       "year": {
         "from": 68,
         "to": 80,
@@ -10993,6 +11313,7 @@
     {
       "id": "quintilian-writes-on-training-speakers",
       "title": "Quintilian writes on training speakers",
+      "type": "writing",
       "year": {
         "from": 90,
         "to": 96,
@@ -11027,6 +11348,7 @@
     {
       "id": "julius-maternus-reaches-agisymba",
       "title": "Julius Maternus travels deep into Africa",
+      "type": "trade",
       "year": {
         "from": 80,
         "to": 100,
@@ -11065,6 +11387,7 @@
     {
       "id": "white-tiger-hall-council",
       "title": "Scholars meet in the White Tiger Hall",
+      "type": "writing",
       "year": {
         "from": 79,
         "to": 79,
@@ -11099,6 +11422,7 @@
     {
       "id": "helena-of-adiabene-sends-grain",
       "title": "A queen buys grain for Jerusalem",
+      "type": "faith",
       "year": {
         "from": 45,
         "to": 46,
@@ -11132,6 +11456,7 @@
     {
       "id": "han-boats-get-sternpost-rudders",
       "title": "Chinese boats get a rudder",
+      "type": "writing",
       "year": {
         "from": 1,
         "to": 100,
@@ -11165,6 +11490,7 @@
     {
       "id": "caligulas-ships-on-lake-nemi",
       "title": "Caligula's giant ships on Lake Nemi",
+      "type": "building",
       "year": {
         "from": 37,
         "to": 41,
@@ -11198,6 +11524,7 @@
     {
       "id": "columella-writes-on-farming",
       "title": "Columella writes on farming",
+      "type": "writing",
       "year": {
         "from": 35,
         "to": 70,
@@ -11231,6 +11558,7 @@
     {
       "id": "pomponius-mela-describes-the-world",
       "title": "The first Roman geography",
+      "type": "writing",
       "year": {
         "from": 43,
         "to": 44,
@@ -11264,6 +11592,7 @@
     {
       "id": "nero-makes-pontus-a-province",
       "title": "Pontus becomes a Roman province",
+      "type": "ruler",
       "year": {
         "from": 62,
         "to": 62,
@@ -11297,6 +11626,7 @@
     {
       "id": "musonius-rufus-is-exiled-to-gyaros",
       "title": "A philosopher on a bare island",
+      "type": "law",
       "year": {
         "from": 65,
         "to": 65,
@@ -11330,6 +11660,7 @@
     {
       "id": "dio-chrysostom-wanders-in-exile",
       "title": "Dio of Prusa is banished",
+      "type": "law",
       "year": {
         "from": 82,
         "to": 96,
@@ -11363,6 +11694,7 @@
     {
       "id": "domitian-called-lord-and-god",
       "title": "“Lord and god”",
+      "type": "ruler",
       "year": {
         "from": 81,
         "to": 96,
@@ -11408,6 +11740,7 @@
     {
       "id": "the-bar-kokhba-revolt",
       "title": "The son of the star",
+      "type": "war",
       "year": {
         "from": 132,
         "to": 135,
@@ -11449,6 +11782,7 @@
     {
       "id": "marcion-is-expelled-from-rome",
       "title": "Marcion's short Bible",
+      "type": "faith",
       "year": {
         "from": 144,
         "to": 144,
@@ -11483,6 +11817,7 @@
     {
       "id": "ptolemy-writes-the-almagest",
       "title": "Ptolemy maps the heavens",
+      "type": "writing",
       "year": {
         "from": 150,
         "to": 150,
@@ -11516,6 +11851,7 @@
     {
       "id": "the-library-of-celsus",
       "title": "A library for Ephesus",
+      "type": "building",
       "year": {
         "from": 110,
         "to": 135,
@@ -11549,6 +11885,7 @@
     {
       "id": "trajans-column-is-dedicated",
       "title": "Trajan's Column",
+      "type": "building",
       "year": {
         "from": 113,
         "to": 113,
@@ -11582,6 +11919,7 @@
     {
       "id": "domitian-orders-vineyards-cut",
       "title": "Domitian orders vineyards cut down",
+      "type": "law",
       "year": {
         "from": 81,
         "to": 96,
@@ -11616,6 +11954,7 @@
     {
       "id": "han-defeats-the-northern-xiongnu",
       "title": "China's Han army defeats the Northern Xiongnu",
+      "type": "war",
       "year": {
         "from": 89,
         "to": 89,
@@ -11654,6 +11993,7 @@
     {
       "id": "the-shaka-era-begins",
       "title": "India's Shaka era begins its count",
+      "type": "ruler",
       "year": {
         "from": 78,
         "to": 78,
@@ -11687,6 +12027,7 @@
     {
       "id": "tikal-founds-its-royal-line",
       "title": "Tikal's first king founds a Maya dynasty",
+      "type": "ruler",
       "year": {
         "from": 90,
         "to": 90,
@@ -11721,6 +12062,7 @@
     {
       "id": "domitian-is-assassinated",
       "title": "The emperor Domitian is assassinated",
+      "type": "ruler",
       "year": {
         "from": 96,
         "to": 96,

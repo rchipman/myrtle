@@ -55,6 +55,8 @@ import {
 } from "@/lib/content/site-content";
 import { ERA_YEARS, ERAS } from "@/lib/story";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
+import { EventTypeIcon } from "@/components/myrtle/event-type-icon";
+import { EVENT_TYPES, EVENT_TYPE_LABEL } from "@/lib/event-types";
 import { elsewhere } from "@/lib/content/elsewhere";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
 import { CARD_TILES, ENTITIES, IDEA, SOURCES, SPEECH_QUOTES } from "./fixtures";
@@ -1908,6 +1910,18 @@ export default function DesignPage() {
               events={elsewhere(ERA_YEARS.kingdom)}
               atlasHref="/atlas?era=kingdom&world=1"
             />
+            <p className="mt-6 font-ui text-xs text-ink-muted">
+              Event types: one icon each, the same on every surface
+              (EventTypeIcon).
+            </p>
+            <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 font-ui text-sm">
+              {EVENT_TYPES.map((t) => (
+                <li key={t} className="flex items-center gap-1.5">
+                  <EventTypeIcon type={t} decorative className="size-4" />
+                  {EVENT_TYPE_LABEL[t]}
+                </li>
+              ))}
+            </ul>
           </Section>
 
           <h2

@@ -6,6 +6,7 @@
  * quotes match the Bible text, references exist, tags and source ids resolve).
  */
 import { SHEET_TYPES } from "../one-sheet";
+import { EVENT_TYPES } from "../event-types";
 import { ERAS, type EraId } from "../story";
 import { z } from "zod";
 import { GENRES, PLACEHOLDER_KINDS } from "./enums";
@@ -758,6 +759,8 @@ export const WorldEvent = z.object({
   id: Id,
   /** A short headline, sentence case: "Athens defeats Persia at Marathon". */
   title: z.string().min(5).max(70),
+  /** What kind of event: its icon on every surface (lib/event-types.ts). */
+  type: z.enum(EVENT_TYPES),
   year: TimeRange,
   /** The date is approximate: shown as "About 2560 BC". */
   about: z.boolean(),
