@@ -26,6 +26,7 @@ import {
   ChevronUp,
   Clapperboard,
   Globe2,
+  Layers,
   List,
   MessageSquareText,
   X,
@@ -88,7 +89,13 @@ import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { FilterPill } from "@/components/myrtle/filter-pill";
 import { EventMark, EVENT_MARK_PX } from "@/components/myrtle/event-type-icon";
 import { EVENT_TYPE_LABEL, type EventType } from "@/lib/event-types";
-import { EventKey } from "./event-key";
+import {
+  ALL_LAYERS,
+  ShowPanel,
+  storedLayers,
+  storeLayers,
+  type AtlasLayers,
+} from "./show-panel";
 import { cn } from "@/lib/cn";
 import {
   MINI_ERA,
@@ -219,6 +226,9 @@ export function AtlasMap({
   >([]);
   /** "Elsewhere in the world" on (`?world=1`), and the event chosen. */
   const [world, setWorld] = useState(false);
+  /** The pin layers shown (the Show panel), kept on this device. */
+  const [layers, setLayers] = useState<AtlasLayers>(ALL_LAYERS);
+  const [showOpen, setShowOpen] = useState(false);
   const [eventId, setEventId] = useState<string | null>(null);
   const [shown, setShown] = useState<Set<string>>(new Set());
   /** Whether the map is zoomed in far enough for the smallest pins. */
@@ -340,6 +350,8 @@ export function AtlasMap({
     watch: false,
     /** The paper scene along the foot of the map. */
     scene: false,
+    /** The Show panel: down the left, or a sheet on a phone. */
+    show: false,
   });
   const padding = useCallback(() => {
     const c = cover.current;
@@ -364,20 +376,20 @@ export function AtlasMap({
         right: side,
       };
     }
-    // the Kinds of event key (EventKey) shows with the world layer: a
-    // panel down the left on a wide screen, a row of pills on a phone
-    const key = new URLSearchParams(location.search).get("world") === "1";
+    // the Show panel: down the left on a wide screen, a sheet on a phone
     return wide()
       ? {
           top: 80,
           bottom: Math.max(c.dock + 40, land),
-          left: c.list ? 400 : key ? 280 : 48,
+          left: c.list ? 400 : c.show ? 360 : 48,
           right: c.detail ? 440 : 64,
         }
       : {
-          top: key ? 128 : 80,
+          top: 80,
           bottom:
-            c.detail || c.list ? Math.round(innerHeight * 0.55) : c.dock + 24,
+            c.detail || c.list || c.show
+              ? Math.round(innerHeight * 0.55)
+              : c.dock + 24,
           left: 24,
           right: 24,
         };
@@ -595,6 +607,14 @@ export function AtlasMap({
     (id: string | null) => {
       const j = journeys.find((q) => q.id === id);
       setJourney(j?.id ?? null);
+      // a journey chosen shows even if the reader had journeys switched off
+      if (j)
+        setLayers((l) => {
+          if (l.journeys) return l;
+          const next = { ...l, journeys: true };
+          storeLayers(next);
+          return next;
+        });
       setMoment(null);
       setFocus(null);
       setStep(null);
@@ -827,6 +847,26 @@ export function AtlasMap({
       route.current,
     );
   }, [trip, step, ready]);
+
+  // The Show panel's map-drawn layers: the journey's line, the powers'
+  // outlines and names.
+  useEffect(() => {
+    const m = map.current;
+    if (!ready || !m) return;
+    const see = (on: boolean) => (on ? "visible" : "none");
+    const set = (id: string, on: boolean) => {
+      if (m.getLayer(id)) m.setLayoutProperty(id, "visibility", see(on));
+    };
+    set("route", layers.journeys);
+    for (const id of [
+      "empires",
+      "empire-lines",
+      "empire-names",
+      "realms",
+      "realm-lines",
+    ])
+      set(id, layers.powers);
+  }, [ready, layers.journeys, layers.powers]);
 
   // An era's borders: fetched once each, drawn while the era is chosen.
   useEffect(() => {
@@ -1094,6 +1134,16 @@ export function AtlasMap({
       });
 
       const q = new URLSearchParams(location.search);
+      // the reader's own layers, kept on this device; a link's world=1
+      // turns Elsewhere on whatever they last chose
+      const kept = storedLayers();
+      setLayers(kept);
+      if (kept.world && !q.get("world")) {
+        setWorld(true);
+        const url = new URL(location.href);
+        url.searchParams.set("world", "1");
+        history.replaceState(history.state, "", url);
+      }
       if (q.get("world") === "1" || q.get("event")) {
         setWorld(true);
         const ev = events.find((x) => x.id === q.get("event"));
@@ -1419,25 +1469,18 @@ export function AtlasMap({
     () => (world ? eventsIn(events, era) : []),
     [world, events, era],
   );
-  /** The kinds of event the key has on: none shows them all. */
-  const [picked, setKinds] = useState<EventType[]>([]);
+  /** Each kind's events in the era, for the Show panel's counts. */
   const kindCounts = useMemo(() => {
     const n: Partial<Record<EventType, number>> = {};
-    for (const e of eraEvents) n[e.type] = (n[e.type] ?? 0) + 1;
+    for (const e of eventsIn(events, era)) n[e.type] = (n[e.type] ?? 0) + 1;
     return n;
-  }, [eraEvents]);
-  // a kind picked in another era with none here drops out of the filter,
-  // so no hidden pick empties the map
-  const kinds = useMemo(
-    () => picked.filter((k) => kindCounts[k]),
-    [picked, kindCounts],
-  );
+  }, [events, era]);
   const shownEvents = useMemo(
     () =>
-      kinds.length
-        ? eraEvents.filter((e) => kinds.includes(e.type))
+      layers.hidden.length
+        ? eraEvents.filter((e) => !layers.hidden.includes(e.type))
         : eraEvents,
-    [eraEvents, kinds],
+    [eraEvents, layers.hidden],
   );
   const happening = chosen
     ? null
@@ -1517,8 +1560,7 @@ export function AtlasMap({
   }, [hosts, hover, focus, named]);
 
   /** Elsewhere in the world on or off: frames the era with its events. */
-  const toggleWorld = () => {
-    const on = !world;
+  const turnWorld = (on: boolean) => {
     setWorld(on);
     if (!on) setEventId(null);
     const url = new URL(location.href);
@@ -1563,7 +1605,32 @@ export function AtlasMap({
   const toggleList = () => {
     // phones have room for one sheet: the list replaces the detail
     if (!listOpen && !wide() && detail) closeDetail();
+    if (!listOpen) openShow(false);
     setListOpen(!listOpen);
+  };
+  const openShow = (on: boolean) => {
+    cover.current.show = on;
+    setShowOpen(on);
+    if (on) {
+      setListOpen(false);
+      if (!wide() && detail) closeDetail();
+    }
+  };
+  const tidied =
+    !layers.places ||
+    !layers.journeys ||
+    !layers.powers ||
+    (world && layers.hidden.some((k) => kindCounts[k]));
+  /** A switch in the Show panel: kept on this device. */
+  const changeLayers = (next: AtlasLayers) => {
+    if (next.world !== world) turnWorld(next.world);
+    // a journey hidden closes the one open
+    if (!next.journeys && trip) closeDetail();
+    // the open event closes if its kind is hidden
+    const open = eventId && events.find((e) => e.id === eventId);
+    if (open && next.hidden.includes(open.type)) closeDetail();
+    setLayers(next);
+    storeLayers(next);
   };
 
   return (
@@ -1672,9 +1739,9 @@ export function AtlasMap({
             steps={stepsOf.get(place.id)}
             // the smallest pins step back until the map is zoomed in, unless
             // the story, the reading or the reader points at them
+            // so do all of them while Bible places are switched off
             tucked={
-              place.size === 1 &&
-              !smallOn &&
+              ((place.size === 1 && !smallOn) || !layers.places) &&
               place.id !== focus &&
               place.id !== current &&
               !stepsOf.has(place.id) &&
@@ -1763,12 +1830,26 @@ export function AtlasMap({
           {/* Icon only on phones, to leave room for My Journey on the right. */}
           <span className="max-sm:sr-only">Places and journeys</span>
         </FilterPill>
-        {events.length > 0 && (
-          <FilterPill on={world} onClick={toggleWorld}>
-            <Globe2 aria-hidden className="size-4" />
-            <span className="max-sm:sr-only">Elsewhere in the world</span>
-          </FilterPill>
-        )}
+        <FilterPill
+          on={showOpen}
+          onClick={() => openShow(!showOpen)}
+          aria-expanded={showOpen}
+          aria-controls="atlas-show"
+        >
+          <Layers aria-hidden className="size-4" />
+          Show
+          {/* a tidied map says so: a dot while any layer is hidden */}
+          {tidied && (
+            <span
+              className={cn(
+                "-mr-0.5 size-1.5 rounded-full",
+                showOpen ? "bg-page" : "bg-ink",
+              )}
+            >
+              <span className="sr-only">: some pins hidden</span>
+            </span>
+          )}
+        </FilterPill>
         {scene.on && (
           <button
             type="button"
@@ -1783,19 +1864,19 @@ export function AtlasMap({
           </button>
         )}
       </div>
-      {world && !listOpen && (
-        <EventKey
-          counts={kindCounts}
-          on={kinds}
-          onChange={(next) => {
-            setKinds(next);
-            // the open event closes if the filter hides it
-            const open = eventId && events.find((e) => e.id === eventId);
-            if (open && next.length && !next.includes(open.type)) closeDetail();
-          }}
-          className="cinema-hide absolute top-16 z-20 max-sm:right-10 max-sm:left-0 sm:left-3"
-        />
-      )}
+      <ShowPanel
+        open={showOpen && !listOpen}
+        layers={{ ...layers, world }}
+        counts={{
+          places: era ? (counts.get(era) ?? 0) : pinned.length,
+          journeys: journeys.filter((j) => !era || j.era === era).length,
+          events: eventsIn(events, era).length,
+        }}
+        kindCounts={kindCounts}
+        onChange={changeLayers}
+        onClose={() => openShow(false)}
+        className="cinema-hide"
+      />
       {/* top right: My Journey and its menu (Rob, 2026-12-06) */}
       <div className="cinema-hide absolute top-3 right-3 z-30 flex items-center gap-2">
         <FocusJourneyBadge className="shadow-raised" />

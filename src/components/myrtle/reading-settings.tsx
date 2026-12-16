@@ -123,29 +123,61 @@ export function Switch({
   const id = useId();
   return (
     <Row id={id} label={label} hint={hint}>
-      <button
-        type="button"
-        role="switch"
-        aria-checked={checked}
+      <SwitchButton
+        checked={checked}
+        onChange={onChange}
         aria-labelledby={`${id}-l`}
         aria-describedby={hint ? `${id}-h` : undefined}
-        onClick={() => onChange(!checked)}
-        className={cn(
-          "inline-flex h-8 w-14 shrink-0 items-center rounded-pill border border-rule bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-          checked && "border-ink",
-        )}
-      >
-        <span
-          aria-hidden
-          className={cn(
-            "size-6 rounded-full transition-transform motion-reduce:transition-none",
-            checked
-              ? "translate-x-6 bg-ink"
-              : "bg-surface-sunken shadow-[0_0_0_1px_var(--rule-strong)]",
-          )}
-        />
-      </button>
+      />
     </Row>
+  );
+}
+
+/**
+ * The one on/off switch (RULES.md), bare: Switch wraps it in a settings
+ * row; the Atlas's Show panel uses the small size (Rob, 12-16).
+ */
+export function SwitchButton({
+  checked,
+  onChange,
+  size = "md",
+  disabled,
+  ...aria
+}: {
+  checked: boolean;
+  onChange: (v: boolean) => void;
+  size?: "sm" | "md";
+  disabled?: boolean;
+  "aria-label"?: string;
+  "aria-labelledby"?: string;
+  "aria-describedby"?: string;
+}) {
+  const sm = size === "sm";
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={checked}
+      disabled={disabled}
+      {...aria}
+      onClick={() => onChange(!checked)}
+      className={cn(
+        "inline-flex shrink-0 items-center rounded-pill border border-rule bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:cursor-default",
+        sm ? "h-6 w-10" : "h-8 w-14",
+        checked && "border-ink",
+      )}
+    >
+      <span
+        aria-hidden
+        className={cn(
+          "rounded-full transition-transform motion-reduce:transition-none",
+          sm ? "size-4" : "size-6",
+          checked
+            ? cn(sm ? "translate-x-4" : "translate-x-6", "bg-ink")
+            : "bg-surface-sunken shadow-[0_0_0_1px_var(--rule-strong)]",
+        )}
+      />
+    </button>
   );
 }
 
