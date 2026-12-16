@@ -405,6 +405,31 @@ laid over them in CSS, in place of today's three flat tones (`TONES`).
 - **Cost**: 7 sheets at 2K is about $1 with gemini-3-pro-image-preview, or
   about $2 with two takes of each.
 
+## Path stops with no outside picture
+
+These 15 path stops want an openly licensed picture of the moment they tell,
+and none was found that fits without repeating one already shown
+(cc-art-path-stops, 2026-12-16). The other 115 stops that had none now have
+one. Until then each shows its sketch or era scene.
+
+| Stop | Path | Why none yet |
+| --- | --- | --- |
+| Be holy, for I am holy | The Exodus, be-holy | Lev 19 holiness (gleaning, neighbour love) already pictured by gleaner paintings and Good Samaritan in its ideas; no told moment left to picture in two searches |
+| Laws for the land | The Exodus, laws-for-the-land | No openly licensed artwork of Gerizim/Ebal or Deut 26 found in two searches; only photos and the Luyken print already in its ideas |
+| Hear, O Israel | The Exodus, hear-o-israel | Shema is a text and ritual, not a told scene; its ideas already show the Torah scroll, Aleppo Codex and mezuzah |
+| Breaking camp | The Exodus, breaking-camp | No openly licensed artwork of the cloud lifting and the march from Sinai found in three searches; the ideas already hold the camp, trumpets and cloud pictures |
+| At the edge of the promise | The Exodus, edge-of-the-promise | Only candidate (Tissot drawing of Moses blessing Joshua) repeats the composition its idea already shows |
+| When the judges ruled | The Whole Story, when-the-judges-ruled | Only usable finds were crowded rococo plates and tall altarpiece strips; no clean landscape picture of Gideon or the judges found in four searches |
+| Wherever you go | Women of the Bible, ruth-chooses | Its ideas already show Blake, Schnorr, Calderon and Tissot for Naomi and Ruth; the only new finds (gleaning prints) show a later moment than Ruth 1:19 |
+| Read and explained | How We Got the Bible, read-and-explained | Doré Ezra Reads the Law is already its idea picture; the only other candidates found in four searches were a retouched composite of the Dura-Europos Ezra fresco on a Dead Sea Scroll background and a tall Rijksmuseum print |
+| The first promise | Jesus in the Old Testament, the-first-promise | No openly licensed picture of God's words to the serpent found in four searches that is not nude (Adam and Eve scenes) or already its idea picture (Caravaggio, Tissot rebuke) |
+| A house forever | The Line of David, a-house-forever | Nathan and David pictures found in three searches are either its idea picture (van Nijmegen) or Nathan rebuking David over Bathsheba, the wrong moment |
+| The question at Jerusalem | Paul's Journeys, the-question-at-jerusalem | No openly licensed picture of the Jerusalem council found in four searches; the only fits are its own idea pictures (Rembrandt disputing old men, Barnabas brings Paul) |
+| The world upside down | Paul's Journeys, the-world-upside-down | No openly licensed picture of Paul and Silas in Thessalonica or Jason before the city officials found in two searches; the one Athens picture on its See-it line is already its idea picture (Raphael cartoon) |
+| Born in David's town | The Line of David, son-of-david-born | its pick, Honthorst's Adoration of the Child, is already on whole-story/word-became-flesh |
+| Eighteen months in Corinth | Paul's Journeys, eighteen-months-in-corinth | its pick, the Aquila and Priscilla tentmaking print, is already on women-of-the-bible/priscilla-teaches |
+| Root and Offspring of David | The Line of David, the-root-of-david | its pick, van Eyck's Lamb, is already on whole-story/the-lamb-on-the-throne |
+
 ## Done
 
 | Picture | File |
