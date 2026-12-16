@@ -36,7 +36,7 @@ New sources suggested in these findings are marked "new source"; ones already on
 
 ## Books
 
-**Totals (still open):** 736 ideas checked; scripture 0 fix and 200 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 0 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
+**Totals (still open):** 736 ideas checked; scripture 0 fix and 132 small; 2693 statements beyond the Bible, of which 913 have no source, 0 are inaccurate, 0 are labelled wrongly and 0 rest on a weak or wrong source. A finding stops counting once its fix is made and a second agent has verified it (`npm run idea-check -- totals`).
 
 | Book | Status | Ideas | Scripture fix / small | Beyond the Bible | No source | Inaccurate | Label | Weak source |
 |---|---|---|---|---|---|---|---|---|
@@ -52,19 +52,19 @@ New sources suggested in these findings are marked "new source"; ones already on
 | [2 Samuel](2-samuel.md) | done | 15 | 0 / 0 | 22 | 3 | 0 | 0 | 0 |
 | [1 Kings](1-kings.md) | done | 17 | 0 / 0 | 65 | 20 | 0 | 0 | 0 |
 | [2 Kings](2-kings.md) | done | 17 | 0 / 0 | 74 | 26 | 0 | 0 | 0 |
-| [1 Chronicles](1-chronicles.md) | done | 16 | 0 / 7 | 52 | 33 | 0 | 0 | 0 |
-| [2 Chronicles](2-chronicles.md) | done | 15 | 0 / 7 | 43 | 15 | 0 | 0 | 0 |
-| [Ezra](ezra.md) | done | 10 | 0 / 10 | 41 | 17 | 0 | 0 | 0 |
-| [Nehemiah](nehemiah.md) | done | 11 | 0 / 3 | 27 | 15 | 0 | 0 | 0 |
-| [Esther](esther.md) | done | 11 | 0 / 1 | 43 | 15 | 0 | 0 | 0 |
-| [Job](job.md) | done | 16 | 0 / 3 | 53 | 31 | 0 | 0 | 0 |
-| [Psalms](psalms.md) | done | 17 | 0 / 6 | 79 | 38 | 0 | 0 | 0 |
-| [Proverbs](proverbs.md) | done | 15 | 0 / 5 | 63 | 27 | 0 | 0 | 0 |
-| [Ecclesiastes](ecclesiastes.md) | done | 13 | 0 / 5 | 54 | 20 | 0 | 0 | 0 |
-| [Song of Songs](song-of-songs.md) | done | 9 | 0 / 6 | 33 | 11 | 0 | 0 | 0 |
-| [Isaiah](isaiah.md) | done | 16 | 0 / 8 | 66 | 6 | 0 | 0 | 0 |
-| [Jeremiah](jeremiah.md) | done | 16 | 0 / 3 | 79 | 2 | 0 | 0 | 0 |
-| [Lamentations](lamentations.md) | done | 8 | 0 / 4 | 39 | 15 | 0 | 0 | 0 |
+| [1 Chronicles](1-chronicles.md) | done | 16 | 0 / 0 | 52 | 33 | 0 | 0 | 0 |
+| [2 Chronicles](2-chronicles.md) | done | 15 | 0 / 0 | 43 | 15 | 0 | 0 | 0 |
+| [Ezra](ezra.md) | done | 10 | 0 / 0 | 41 | 17 | 0 | 0 | 0 |
+| [Nehemiah](nehemiah.md) | done | 11 | 0 / 0 | 27 | 15 | 0 | 0 | 0 |
+| [Esther](esther.md) | done | 11 | 0 / 0 | 43 | 15 | 0 | 0 | 0 |
+| [Job](job.md) | done | 16 | 0 / 0 | 53 | 31 | 0 | 0 | 0 |
+| [Psalms](psalms.md) | done | 17 | 0 / 0 | 79 | 38 | 0 | 0 | 0 |
+| [Proverbs](proverbs.md) | done | 15 | 0 / 0 | 63 | 27 | 0 | 0 | 0 |
+| [Ecclesiastes](ecclesiastes.md) | done | 13 | 0 / 0 | 54 | 20 | 0 | 0 | 0 |
+| [Song of Songs](song-of-songs.md) | done | 9 | 0 / 0 | 33 | 11 | 0 | 0 | 0 |
+| [Isaiah](isaiah.md) | done | 16 | 0 / 0 | 66 | 6 | 0 | 0 | 0 |
+| [Jeremiah](jeremiah.md) | done | 16 | 0 / 0 | 79 | 2 | 0 | 0 | 0 |
+| [Lamentations](lamentations.md) | done | 8 | 0 / 0 | 39 | 15 | 0 | 0 | 0 |
 | [Ezekiel](ezekiel.md) | done | 16 | 0 / 9 | 60 | 38 | 0 | 0 | 0 |
 | [Daniel](daniel.md) | done | 13 | 0 / 7 | 44 | 1 | 0 | 0 | 0 |
 | [Hosea](hosea.md) | done | 10 | 0 / 10 | 49 | 10 | 0 | 0 | 0 |
