@@ -25,14 +25,16 @@ export function ElsewhereKey({
   const [on, setOn] = useState<ElsewhereKind[]>([]);
   const toggle = (k: ElsewhereKind) =>
     setOn(on.includes(k) ? on.filter((x) => x !== k) : [...on, k]);
+  // a mixed pin shows unfiltered; under a filter its one-kind pins do
+  const at = `#${scope}`;
   const hide = on.length
-    ? `#${CSS.escape(scope)} [data-kinds]:not(${on
+    ? `${at} [data-mixed]{display:none}${at} [data-kinds]:not(${on
         .map((k) => `[data-kinds~="${k}"]`)
         .join(",")}){display:none}`
-    : "";
+    : `${at} [data-only]{display:none}`;
   return (
     <>
-      {hide && <style>{hide}</style>}
+      <style>{hide}</style>
       <ul
         aria-label="Kinds of event on this map"
         className="mt-4 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] md:flex-wrap"

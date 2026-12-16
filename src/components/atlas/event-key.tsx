@@ -56,7 +56,7 @@ export function EventKey({
           </button>
         )}
       </div>
-      <ul className="flex gap-1.5 overflow-x-auto px-3 pb-1 [scrollbar-width:none] sm:mt-2 sm:flex-col sm:gap-1 sm:overflow-visible sm:px-0 sm:pb-0">
+      <ul className="flex gap-1.5 overflow-x-auto px-3 pb-1 [scrollbar-width:none] sm:mt-2 sm:max-h-[calc(100dvh-17rem)] sm:flex-col sm:gap-1 sm:overflow-y-auto sm:px-0 sm:pb-0">
         {kinds.map((t) => (
           <li key={t} className="shrink-0">
             <FilterPill

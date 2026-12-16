@@ -47,6 +47,9 @@ export function EventTypeIcon({
   );
 }
 
+/** Each mark size in px, for a map marker's offset; MARK_SIZE matches. */
+export const EVENT_MARK_PX = { xs: 22, sm: 26, md: 30 } as const;
+
 const MARK_SIZE = {
   xs: "size-[22px]",
   sm: "size-[26px]",

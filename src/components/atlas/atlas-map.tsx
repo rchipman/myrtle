@@ -86,7 +86,7 @@ import { fullEvent, fullPlace, loadDetails } from "./load-details";
 import { Portrait } from "@/components/myrtle/portrait";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { FilterPill } from "@/components/myrtle/filter-pill";
-import { EventMark } from "@/components/myrtle/event-type-icon";
+import { EventMark, EVENT_MARK_PX } from "@/components/myrtle/event-type-icon";
 import { EVENT_TYPE_LABEL, type EventType } from "@/lib/event-types";
 import { EventKey } from "./event-key";
 import { cn } from "@/lib/cn";
@@ -1052,7 +1052,12 @@ export function AtlasMap({
         events.map((event) => {
           const el = document.createElement("div");
           markers.push(
-            new ml.Marker({ element: el, anchor: "left", offset: [-8, 0] })
+            new ml.Marker({
+              element: el,
+              anchor: "left",
+              // half the md EventMark (30 px), so its centre is the spot
+              offset: [-EVENT_MARK_PX.md / 2, 0],
+            })
               .setLngLat([event.lon, event.lat])
               .addTo(m),
           );
@@ -1409,7 +1414,18 @@ export function AtlasMap({
     [world, events, era],
   );
   /** The kinds of event the key has on: none shows them all. */
-  const [kinds, setKinds] = useState<EventType[]>([]);
+  const [picked, setKinds] = useState<EventType[]>([]);
+  const kindCounts = useMemo(() => {
+    const n: Partial<Record<EventType, number>> = {};
+    for (const e of eraEvents) n[e.type] = (n[e.type] ?? 0) + 1;
+    return n;
+  }, [eraEvents]);
+  // a kind picked in another era with none here drops out of the filter,
+  // so no hidden pick empties the map
+  const kinds = useMemo(
+    () => picked.filter((k) => kindCounts[k]),
+    [picked, kindCounts],
+  );
   const shownEvents = useMemo(
     () =>
       kinds.length
@@ -1417,11 +1433,6 @@ export function AtlasMap({
         : eraEvents,
     [eraEvents, kinds],
   );
-  const kindCounts = useMemo(() => {
-    const n: Partial<Record<EventType, number>> = {};
-    for (const e of eraEvents) n[e.type] = (n[e.type] ?? 0) + 1;
-    return n;
-  }, [eraEvents]);
   /** How many shown events stand at each spot, for a pin's count. */
   const atSpot = useMemo(() => {
     const n = new Map<string, number>();
@@ -1729,7 +1740,12 @@ export function AtlasMap({
         <EventKey
           counts={kindCounts}
           on={kinds}
-          onChange={setKinds}
+          onChange={(next) => {
+            setKinds(next);
+            // the open event closes if the filter hides it
+            const open = eventId && events.find((e) => e.id === eventId);
+            if (open && next.length && !next.includes(open.type)) closeDetail();
+          }}
           className="cinema-hide absolute top-16 z-20 max-sm:inset-x-0 sm:left-3"
         />
       )}

@@ -167,16 +167,39 @@ export function ElsewhereMap({
     )
     .join("");
 
-  const badge = ({ evs, x, y }: Marker, withCard: boolean) => {
+  // A pin of mixed kinds shows while no kind is picked; under a filter it
+  // gives way to one pin per kind, each holding only that kind's events,
+  // so its count, card and link agree with the rows left showing.
+  type Pin = { m: Marker; as: "one" | "mixed" | "only" };
+  const pins = (ms: Marker[]) =>
+    ms.flatMap((m): Pin[] => {
+      const ks = [...new Set(m.evs.map(kindOf))];
+      if (ks.length < 2) return [{ m, as: "one" as const }];
+      return [
+        { m, as: "mixed" as const },
+        ...ks.map((k, i) => ({
+          m: {
+            ...m,
+            evs: m.evs.filter((v) => kindOf(v) === k),
+            x: m.x + i * 1.5 * (cw / 100),
+          },
+          as: "only" as const,
+        })),
+      ];
+    });
+
+  const badge = ({ m: { evs, x, y }, as }: Pin, withCard: boolean) => {
     const left = ((x - x0) / cw) * 100;
     const top = ((y - y0) / ch) * 100;
     const [e] = evs;
     const many = evs.length > 1;
     return (
       <li
-        key={e.id}
+        key={`${e.id}-${as === "only" ? kindOf(e) : as}`}
         data-ev={evs.map((v) => v.id).join(" ")}
-        data-kinds={[...new Set(evs.map(kindOf))].join(" ")}
+        data-kinds={as === "mixed" ? undefined : kindOf(e)}
+        data-mixed={as === "mixed" ? "" : undefined}
+        data-only={as === "only" ? "" : undefined}
         className="group absolute focus-within:z-20 hover:z-20"
         style={{ left: `${left}%`, top: `${top}%` }}
       >
@@ -331,8 +354,12 @@ export function ElsewhereMap({
           />
           <circle cx={hx} cy={hy} r={cw * 0.006} className="fill-ink" />
         </svg>
-        <ul className="max-lg:hidden">{wide.map((m) => badge(m, true))}</ul>
-        <ul className="lg:hidden">{narrow.map((m) => badge(m, false))}</ul>
+        <ul className="max-lg:hidden">
+          {pins(wide).map((p) => badge(p, true))}
+        </ul>
+        <ul className="lg:hidden">
+          {pins(narrow).map((p) => badge(p, false))}
+        </ul>
       </div>
       <p className="mt-2 flex flex-wrap justify-between gap-2 type-ui-caption text-ink-muted">
         <span className="inline-flex items-center gap-1.5">
