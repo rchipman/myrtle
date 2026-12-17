@@ -56,6 +56,60 @@
       "text": "Later Jewish writers remembered him as a builder. Ben Sira praises him for raising the walls, and 2 Maccabees credits him with gathering a library of sacred books.",
       "certainty": "tradition",
       "sources": ["wikipedia-nehemiah", "wikipedia-sirach"]
+    },
+    {
+      "text": "Nehemiah's brother Hanani brought him news of Jerusalem's broken wall, and Nehemiah later put Hanani in charge of the city.",
+      "certainty": "scripture",
+      "refs": ["Neh 1:2", "Neh 7:2"],
+      "section": "family"
+    },
+    {
+      "text": "Nehemiah inspected the wall by night, then told the people to rebuild it, and they said, “Let us start rebuilding.”",
+      "certainty": "scripture",
+      "refs": ["Neh 2:12-18"],
+      "section": "story"
+    },
+    {
+      "text": "Half of Nehemiah's servants worked while the other half held spears, shields and bows, and the builders worked with swords at their sides.",
+      "certainty": "scripture",
+      "refs": ["Neh 4:16-18"],
+      "section": "story"
+    },
+    {
+      "text": "Nehemiah refused to meet Sanballat and Geshem on the plain of Ono and refused to hide in the temple, and the wall was finished in fifty-two days.",
+      "certainty": "scripture",
+      "refs": ["Neh 6:2-3", "Neh 6:10-15"],
+      "section": "story"
+    },
+    {
+      "text": "Nehemiah served as governor for twelve years, from the twentieth to the thirty-second year of Artaxerxes.",
+      "certainty": "scripture",
+      "refs": ["Neh 5:14"],
+      "section": "when-where"
+    },
+    {
+      "text": "When he came back from the king, Nehemiah threw Tobiah's goods out of the temple room, enforced the Sabbath and rebuked men who had married foreign women.",
+      "certainty": "scripture",
+      "refs": ["Neh 13:6-9", "Neh 13:15-25"],
+      "section": "end"
+    },
+    {
+      "text": "Scholars now argue over whether the Nehemiah Memoir is a true record or a later writing, and some doubt that Nehemiah existed at all.",
+      "certainty": "debated",
+      "sources": ["wikipedia-nehemiah"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A historical account",
+          "text": "Maximalists read the Book of Nehemiah's first-person story as the record of a real governor under Artaxerxes I.",
+          "sources": ["wikipedia-nehemiah"]
+        },
+        {
+          "label": "A later writing",
+          "text": "Minimalists doubt that the memoir is a true account and question whether Nehemiah existed, since no writing outside the Bible names him.",
+          "sources": ["wikipedia-nehemiah"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -65,5 +119,92 @@
     "themes": ["providence", "law"]
   },
   "status": "draft",
-  "portrait": "sketch-nehemiah"
+  "portrait": "sketch-nehemiah",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Nehemiah was the cupbearer of the Persian king Artaxerxes, and a Jew living in the royal city of Susa. When he heard that the wall of Jerusalem was still broken down, he wept and prayed, and then asked the king to send him to rebuild it. He became governor of Judah, led the people in finishing the wall in fifty-two days, and spent twelve years working to make the city safe, fair and faithful.[^wikipedia-nehemiah]"
+      ],
+      "when-where": [
+        "Nehemiah lived in the Persian period, after the first exiles had returned to Judah. The book dates his call to “the twentieth year” of King Artaxerxes, in the month of Chislev, and he was then “in the citadel of Susa” (Nehemiah 1:1). Most scholars place this about 445 BC, under Artaxerxes I.[^wikipedia-nehemiah]",
+        "The king sent him to Jerusalem with letters and an escort. He stayed as governor for twelve years: “from his twentieth year until his thirty-second year (twelve years total)” (Nehemiah 5:14). Then he went back to the king, and later returned to Jerusalem once more (Nehemiah 13:6-7)."
+      ],
+      "family": [
+        "The book opens with “the words of Nehemiah son of Hacaliah” (Nehemiah 1:1). His name means 'the LORD comforts.' Hanani, “one of my brothers,” is the man who brought him the news from Judah (Nehemiah 1:2). Years later Nehemiah put his “brother Hanani in charge of Jerusalem,” with Hananiah the commander of the fortress, “because he was a faithful man who feared God more than most” (Nehemiah 7:2).",
+        "The Bible does not name a wife or children for Nehemiah. Nothing outside the Bible mentions him either, so what we know of his family is only what his own book gives.[^wikipedia-nehemiah]"
+      ],
+      "role": [
+        "Nehemiah began as the king's cupbearer, the trusted servant who tasted and served the royal wine (Nehemiah 1:11). Some Greek copies of the book call him a eunuch where others say cupbearer, and scholars still discuss what that means.[^wikipedia-nehemiah]",
+        "Artaxerxes appointed him governor of Judah, which was a small province of the Persian empire called Yehud.[^wikipedia-nehemiah] He had the king's letters to the governors west of the Euphrates, and a letter to Asaph, “keeper of the king’s forest,” for the timber (Nehemiah 2:7-8).",
+        "From the book's own words he was also a leader who prayed. Each of his big steps begins or ends with a short prayer, and he gave the credit for his success to “the gracious hand of my God” (Nehemiah 2:8)."
+      ],
+      "story": [
+        "The story begins in Susa. Hanani and other men from Judah told Nehemiah, “The remnant who survived the exile are there in the province, in great trouble and disgrace. The wall of Jerusalem is broken down, and its gates have been burned with fire” (Nehemiah 1:3). He “sat down and wept” and mourned “for days, fasting and praying” (Nehemiah 1:4). His prayer confessed the sins of Israel, and included his own: “Both I and my father’s house have sinned” (Nehemiah 1:6).",
+        "Months later, as he served the king his wine, Artaxerxes asked, “Why is your face sad, though you are not ill?” Nehemiah was “overwhelmed with fear,” but answered, and when the king asked what he wanted, “I prayed to the God of heaven” and asked to be sent “to the city where my fathers are buried, so that I may rebuild it” (Nehemiah 2:1-5).",
+        "In Jerusalem he waited three days. Then he rode out at night with a few men and inspected the broken wall, telling no one what he was doing (Nehemiah 2:11-16). Only then did he say to the leaders, “Come, let us rebuild the wall of Jerusalem, so that we will no longer be a disgrace.” They answered, “Let us start rebuilding” (Nehemiah 2:17-18).",
+        "Sanballat the Horonite, Tobiah the Ammonite official and Geshem the Arab mocked the work and asked, “Are you rebelling against the king?” (Nehemiah 2:19). Later they plotted to attack the city. Nehemiah “posted a guard against them day and night,” and from then on “half of my servants did the work while the other half held spears, shields, bows, and armor” (Nehemiah 4:9, 16). He told the people, “Our God will fight for us!” (Nehemiah 4:20).",
+        "Trouble also came from inside. The poor cried out that they were mortgaging their fields and selling their children into slavery to pay their debts to fellow Jews. Nehemiah was “extremely angry,” called an assembly and told the nobles, “You are exacting usury from your own brothers!” (Nehemiah 5:6-7). They promised to give back the fields and vineyards, and the whole assembly said, “Amen” (Nehemiah 5:12-13).",
+        "When the wall was nearly done, his enemies tried to lure him to a meeting on the plain of Ono. He answered, “I am doing a great work and cannot come down” (Nehemiah 6:3). They sent the same message four times, and each time he gave the same reply. Then a man named Shemaiah urged him to hide in the temple, but Nehemiah said, “Should a man like me run away?” (Nehemiah 6:11). He saw that Shemaiah had been hired by Tobiah and Sanballat.",
+        "“So the wall was completed in fifty-two days, on the twenty-fifth of Elul” (Nehemiah 6:15). The nations around them “were afraid and disheartened, for they realized that this task had been accomplished by our God” (Nehemiah 6:16). Later, on the first day of the seventh month, the people gathered at the Water Gate and Ezra read the Law aloud while Nehemiah the governor stood with him (Nehemiah 8:1-9)."
+      ],
+      "words": [
+        "Nehemiah's book is mostly in the first person, so we hear him more than almost any other leader in the Bible. His voice is plain and quick to pray: “my God, strengthen my hands” (Nehemiah 6:9).",
+        "His best-known line comes on the day the people wept as they heard the Law: “Go and eat what is rich, drink what is sweet, and send out portions to those who have nothing prepared, since today is holy to our Lord. Do not grieve, for the joy of the LORD is your strength” (Nehemiah 8:10).",
+        "He often ends a deed with a short prayer, “Remember me favorably, O my God, for all that I have done for this people” (Nehemiah 5:19). A rabbinic tradition said he was blamed for seeming to boast.[^wikipedia-nehemiah]"
+      ],
+      "character": [
+        "Nehemiah is shown as practical, patient and stubborn. He planned in secret, set guards by families, split his men between work and arms, and would not be drawn away from the wall by four invitations or by a plot to frighten him. He is also fierce when he sees injustice, and in the last chapter he can be harsh.",
+        "He was careful about money. The earlier governors had “heavily burdened the people, taking from them bread and wine plus forty shekels of silver,” but Nehemiah “did not do this, because of my fear of God” (Nehemiah 5:15). He kept a table of 150 Jews and officials, and did not claim the governor's allowance “because the burden on the people was so heavy” (Nehemiah 5:17-18)."
+      ],
+      "end": [
+        "The Bible does not say how Nehemiah died. His book closes with his work as reformer, after he came back from the king and found things had slipped. Eliashib the priest had given Tobiah “a large room” in the temple storerooms, and Nehemiah “threw all of Tobiah’s household goods out of the room” (Nehemiah 13:5, 8). He found that the Levites had gone back to their fields because their portions were not given, and so he rebuked the officials and “stationed them at their posts” (Nehemiah 13:10-11).",
+        "He then shut the gates against Sabbath trading, warned merchants camped outside, and rebuked men who had married women from Ashdod, Ammon and Moab, pointing out that Solomon had been drawn into sin the same way (Nehemiah 13:15-27). His last words in the book are a prayer: “Remember me, O my God, with favor” (Nehemiah 13:31)."
+      ],
+      "later": [
+        "Later Jewish writers remembered him as a builder. The hymn in praise of the forefathers in Sirach names only Nehemiah, not Ezra, after Zerubbabel and Joshua, and praises him for his building work (Sirach 49:13).[^wikipedia-nehemiah] The book of 2 Maccabees credits him with bringing back the holy fire for the altar and founding a library of sacred writings (2 Maccabees 2:13).[^wikipedia-nehemiah]",
+        "The reading of the Law in Nehemiah 8 became a model for the synagogue service.[^wikipedia-nehemiah] A rabbinic text joined his book to Ezra's, and another tradition said he finished the book of Chronicles.[^wikipedia-nehemiah]",
+        "The Eastern Orthodox church honors him as a saint, on the Sunday of the Holy Forefathers in December, and the Catholic Church remembers him on 13 July.[^wikipedia-nehemiah]"
+      ],
+      "outside": [
+        "Nehemiah is known only from the Bible. No inscription or letter outside it names him, and scholars now debate how far the Nehemiah Memoir, the first-person part of his book, is a true record. Some see it as a historical account. Others doubt that it is, and a few doubt that he existed.[^wikipedia-nehemiah]",
+        "A smaller question is whether he was a eunuch. Some argue that a man seen in the queen's presence (Nehemiah 2:6) would have been one, and the Vaticanus copy of the Septuagint says eunouchos where other copies say cupbearer. But no proof exists that he was, and many Persian cupbearers were not.[^wikipedia-nehemiah]"
+      ],
+      "questions": [
+        "Nehemiah wept and prayed for days before he asked the king for anything. How does waiting and praying first change the way a person asks?",
+        "He inspected the wall alone at night and told no one. When is it wise to look at a problem quietly before calling a meeting?",
+        "Nehemiah told the nobles to give back what they had taken from their own people. What do you do when the trouble is not an outside enemy but unfairness inside your own group?"
+      ]
+    },
+    "hover": {
+      "role": "Cupbearer, then governor of Judah",
+      "when-where": "Susa to Jerusalem, about 445 BC",
+      "story": "Rebuilt the wall in 52 days"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "52",
+          "label": "days to finish the wall (Nehemiah 6:15)",
+          "source": "wikipedia-nehemiah"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "12",
+          "label": "years as governor (Nehemiah 5:14)",
+          "source": "wikipedia-nehemiah"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "Nehemiah gave out guard duty by families, and from then on the builders worked “with his sword strapped at his side” (Nehemiah 4:18). A trumpeter stayed beside him to call everyone to the place under attack.[^wikipedia-nehemiah]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was there a real Nehemiah? His book reads like a diary, but no writing outside the Bible names him, and some scholars doubt that the memoir is a record of events.[^wikipedia-nehemiah]"
+      }
+    }
+  }
 }

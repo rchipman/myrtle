@@ -13,7 +13,142 @@
       "text": "Josephus wrote The Jewish War, Antiquities of the Jews and Against Apion in Rome, late in the first century AD.",
       "certainty": "consensus",
       "sources": ["wikipedia-josephus"]
+    },
+    {
+      "text": "Josephus was born in Jerusalem about AD 36 as Yosef ben Mattityahu, the second son of a priest named Matthias.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josephus"],
+      "section": "when-where"
+    },
+    {
+      "text": "Josephus came from a priestly family, and said his mother descended from the Hasmonean royal house.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josephus"],
+      "section": "family"
+    },
+    {
+      "text": "Josephus commanded the Jewish forces in Galilee at the start of the revolt against Rome, and surrendered to Vespasian at Yodfat (Jotapata) in AD 67.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josephus"],
+      "section": "story"
+    },
+    {
+      "text": "Josephus went to Rome with Titus's household in AD 71, became a Roman citizen and took the family name Flavius.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josephus"],
+      "section": "role"
+    },
+    {
+      "text": "Josephus wrote The Jewish War about AD 75, Antiquities of the Jews about AD 94, Against Apion and an autobiography, all in Rome.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josephus"],
+      "section": "role"
+    },
+    {
+      "text": "Josephus's works are the main source next to the Bible for Second Temple Judea, and they describe Herod the Great, Pontius Pilate, John the Baptist, James the brother of Jesus and Jesus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josephus"],
+      "section": "later"
+    },
+    {
+      "text": "The passage on Jesus in Antiquities is widely thought by scholars to have been added to or reworked by later Christian copyists.",
+      "certainty": "debated",
+      "sources": ["wikipedia-josephus", "wikipedia-josephus-on-jesus"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Partly added later",
+          "text": "Many scholars think some of the wording was added by Christian copyists, since it praises Jesus in terms Josephus is unlikely to have used.",
+          "sources": ["wikipedia-josephus-on-jesus"]
+        },
+        {
+          "label": "Reworked, not invented",
+          "text": "Many others think Josephus wrote a short mention of Jesus that Christian copyists later expanded.",
+          "sources": ["wikipedia-josephus-on-jesus"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Josephus was a Jewish priest from Jerusalem who became a general in the revolt against Rome, surrendered, and spent the rest of his life in Rome as a writer under the emperors' protection. His books, The Jewish War and Antiquities of the Jews, are the main source outside the Bible for the history of the Jews in the Second Temple period. They are also our best account of the fall of Jerusalem and the destruction of the temple in AD 70.[^wikipedia-josephus]"
+      ],
+      "when-where": [
+        "Josephus was born in Jerusalem about AD 36, when Judea was a Roman province, and he died about AD 100. His Hebrew name was Yosef ben Mattityahu.[^wikipedia-josephus] He grew up in the city's elite and was raised and educated in Jerusalem alongside his brother.[^wikipedia-josephus]",
+        "Around the age of twenty-six he went to Rome to ask for the release of Jewish priests that Nero had imprisoned, and he succeeded.[^wikipedia-josephus] When the revolt began in AD 66, he went back to Jerusalem. Later he lived in Rome, and wrote all his books there.[^wikipedia-josephus]"
+      ],
+      "family": [
+        "Josephus was the second son of Matthias, a priest, and his older brother had the same name. His family was wealthy and belonged to the priestly order of Jehoiarib, the first of the twenty-four orders of priests who served at the temple.[^wikipedia-josephus] He wrote that his mother was descended from the Hasmonean royal family, though he may mean a woman of an earlier generation.[^wikipedia-josephus]",
+        "He married four times. Vespasian arranged his first marriage, to a captured Jewish woman, and he later divorced her. His third wife was a Jewish woman from Alexandria, and they had three sons, of whom only Flavius Hyrcanus lived. His fourth wife was a woman from Crete, and they had two sons, Flavius Justus and Flavius Simonides Agrippa.[^wikipedia-josephus]"
+      ],
+      "role": [
+        "Josephus played three parts in his life: priest, general and historian. As a priest he belonged to the aristocracy of Jerusalem. At the outbreak of the war he was appointed military governor of Galilee. After his capture he became a Roman client, and he wrote in Rome under the patronage of the Flavian emperors.[^wikipedia-josephus]",
+        "He took the family name Flavius from his patrons, which was the custom for freed men, and later writers call him Flavius Josephus.[^wikipedia-josephus] He was granted Roman citizenship, a place to live in conquered Judea, and a pension.[^wikipedia-josephus]"
+      ],
+      "story": [
+        "When the revolt against Rome began, Josephus was sent to Galilee. He had trouble from the start. The cities of Sepphoris and Tiberias wanted peace with the Romans, and he had to deal with a rival, John of Gischala. He fortified towns across Lower and Upper Galilee in preparation for a Roman attack.[^wikipedia-josephus]",
+        "In AD 67 the Roman army under Vespasian and his son Titus besieged the fortress of Yodfat (Jotapata), where Josephus was. When the town fell, Josephus says he hid in a cave with forty companions. The Romans asked them to give up, but they refused. By his own account, they drew lots to kill each other one by one, and he and one other man were the last left, and surrendered.[^wikipedia-josephus] His critics were never satisfied with how he survived.[^wikipedia-josephus]",
+        "In AD 69 Vespasian's soldiers decided their commander should be emperor, and Vespasian freed Josephus. Josephus says an old oracle, which Jews had read as pointing to one of their own, really meant Vespasian.[^wikipedia-josephus] In AD 70 Josephus went to the walls of Jerusalem as a negotiator for Titus during the siege, urging the defenders to surrender. The city was taken, and the Second Temple was destroyed.[^wikipedia-josephus]"
+      ],
+      "words": [
+        "Josephus tells us what he wanted his books to do. In the preface to The Jewish War he says other writers praised the Romans and made the Jews' deeds look small, and that he would describe both sides with accuracy.[^wikipedia-josephus] He also admits he cannot hide his grief at what he saw, and says readers can put the facts down to history and the sorrow down to the writer.[^wikipedia-josephus]",
+        "In the preface to Antiquities, he says that readers will learn that events turn out well for those who obey God.[^wikipedia-josephus]"
+      ],
+      "character": [
+        "Josephus is a hard man to judge. He was educated, confident and eager to be thought well of. His own account makes him look clever and often at the center of events.[^wikipedia-josephus] Many Jews of his time saw him as a traitor. A later writer called him the Jewish Benedict Arnold, and the historian Mary Smallwood called him conceited, and guilty of duplicity at Jotapata.[^wikipedia-josephus]",
+        "Others read him more kindly, as a Jew who kept the law and believed that Judaism and Greek and Roman thought could live together. In his books he defends his people's antiquity and their right to respect, and he insists that God's covenant with Israel was not ended.[^wikipedia-josephus]"
+      ],
+      "end": [
+        "The record is thin at the end. Josephus is thought to have died about AD 100. His last works were Against Apion and his autobiography, and we do not know the date or the cause of his death.[^wikipedia-josephus]",
+        "What he left is his writing. The second half of his life is known mostly through his own books, written under the patronage of the family whose army destroyed Jerusalem."
+      ],
+      "later": [
+        "Josephus's books are the main source after the Bible for the Second Temple period. They cover the Maccabees, the Hasmonean kings, Herod the Great, the Sadducees, Pharisees and Essenes, and the census under Quirinius. They also name Pontius Pilate, Agrippa I and II, John the Baptist, James the brother of Jesus, and Jesus.[^wikipedia-josephus]",
+        "Christians valued him from the fourth century, since he wrote about the world of the New Testament and the fall of Jerusalem.[^wikipedia-josephus] In English, William Whiston's 1732 translation was for a long time the book Christians owned most often, after the Bible.[^wikipedia-josephus]",
+        "Jewish readers were slower to trust him. The rabbis of the first thousand years almost never name him, and a Hebrew retelling called Yosippon, written in Italy in the 10th century, brought his history back to Jewish readers.[^wikipedia-josephus] His account of the last stand at Masada was later read as an inspiring story.[^wikipedia-josephus]"
+      ],
+      "outside": [
+        "Historians use Josephus with care. He wrote for Roman readers, with the favor of the emperors, and he had reasons to explain himself and to praise his patrons. The geographer Carl Ritter said he must be used with great care, since his purpose was to bring his people into honor with the Greeks and Romans, and that this filled his history with distortions and exaggerations.[^wikipedia-josephus]",
+        "Scholars also disagree about who he wrote for. Some think the Antiquities was written for Jews, to show his loyalty to their history after the war. Others point to the way he explains Jewish customs as if his readers did not know them, which suggests Gentile readers.[^wikipedia-josephus] The best-known question is his passage on Jesus: most scholars think later Christian copyists changed it.[^wikipedia-josephus-on-jesus]"
+      ],
+      "questions": [
+        "Josephus changed sides and then wrote the history of the people he left. How do you judge a witness who has reasons to tell the story in his own favor?",
+        "He wrote that he would describe both sides with accuracy, even though he grieved. How hard is it to tell a painful story fairly?",
+        "His books are why we know so much about the world of the New Testament. What is gained, and what is risked, by learning about a time mainly from one writer?"
+      ]
+    },
+    "hover": {
+      "role": "Priest, general and historian",
+      "when-where": "Jerusalem to Rome, AD 36 to 100",
+      "story": "Surrendered at Yodfat, AD 67"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "AD 67",
+          "label": "year he surrendered at Yodfat",
+          "source": "wikipedia-josephus"
+        }
+      ],
+      "role": [
+        {
+          "value": "4",
+          "label": "books he wrote in Rome",
+          "source": "wikipedia-josephus"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "Josephus's Antiquities of the Jews runs to twenty volumes. It begins with creation and tells the history of the world from a Jewish perspective, and he says he drew on the Hebrew Scriptures.[^wikipedia-josephus]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did Josephus write about Jesus? Most scholars think he mentioned him, but that Christian copyists added to or changed the passage that has come down to us.[^wikipedia-josephus-on-jesus]"
+      }
+    }
+  }
 }
