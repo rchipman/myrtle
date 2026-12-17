@@ -17,28 +17,73 @@
     {
       "text": "Ben-hadad king of Aram lived in Damascus.",
       "certainty": "scripture",
-      "refs": ["1Kgs 15:18"]
+      "refs": ["1Kgs 15:18"],
+      "section": "rulers"
     },
     {
       "text": "The LORD told Elijah to go to the Desert of Damascus and anoint Hazael king over Aram.",
       "certainty": "scripture",
-      "refs": ["1Kgs 19:15"]
+      "refs": ["1Kgs 19:15"],
+      "section": "events"
     },
     {
       "text": "Damascus is one of the oldest continuously inhabited cities in the world.",
       "certainty": "consensus",
-      "sources": ["wikipedia-damascus"]
+      "sources": ["wikipedia-damascus"],
+      "section": "history"
+    },
+    {
+      "text": "Tiglath-pileser III of Assyria took Damascus about 732 BC, ending the kingdom of Aram-Damascus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-aram-damascus"],
+      "section": "rulers"
+    },
+    {
+      "text": "Whether King Aretas of the Nabataeans really controlled Damascus when Paul escaped is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-aretas-iv"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "He held the city",
+          "text": "Some scholars think Aretas held Damascus for a short time after about AD 37, which would fit Paul's words in 2 Corinthians 11:32.",
+          "sources": ["wikipedia-aretas-iv"]
+        },
+        {
+          "label": "A local official",
+          "text": "Others, noting evidence against Nabataean rule, think the ethnarch led the Nabataean community in a city that Rome still ruled.",
+          "sources": ["wikipedia-aretas-iv"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": [
       "Gen 14:15",
-      "1Kgs 11:24",
+      "Gen 15:2",
+      "2Sam 8:5-6",
+      "1Kgs 11:23-25",
       "1Kgs 15:18",
       "1Kgs 19:15",
-      "Acts 9"
+      "2Kgs 5:12",
+      "2Kgs 8:7-15",
+      "2Kgs 16:9-12",
+      "Isa 17:1",
+      "Amos 1:3-5",
+      "Acts 9:1-25",
+      "2Cor 11:32-33",
+      "Gal 1:17"
     ],
-    "people": ["ben-hadad", "elijah"]
+    "people": [
+      "ben-hadad",
+      "elijah",
+      "hazael",
+      "naaman",
+      "rezin",
+      "ananias-of-damascus",
+      "aretas",
+      "paul"
+    ]
   },
   "location": {
     "lat": 33.511112,
@@ -46,5 +91,139 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Damascus is one of the oldest cities on earth that people have lived in without a break. Today it is the capital of Syria.[^wikipedia-damascus] In the Old Testament it was the capital of Aram, the kingdom northeast of Israel. Its kings were at times Israel's friends and more often its enemies. In the New Testament Saul was on his way to Damascus when he met the risen Jesus, and he was led into the city blind (Acts 9:3-8)."
+      ],
+      "today": [
+        "Damascus is the capital and largest city of Syria. About 2.8 million people lived in the wider city in 2024, by one estimate.[^wikipedia-damascus] It lies about 80 km inland from the Mediterranean, at 680 m above sea level.[^wikipedia-damascus]",
+        "The walled Old City, about 86 hectares, has been a UNESCO World Heritage Site since 1979 and holds more than 125 historic monuments.[^wikipedia-damascus] The city came through the long Syrian civil war, and in December 2024 rebel forces entered it and the old government fell.[^wikipedia-damascus]"
+      ],
+      "size": [
+        "No count of ancient Damascus survives. People lived in the Barada basin as early as 9000 BC, but no large town stood inside the later walls until the 2nd millennium BC.[^wikipedia-damascus] The walled Old City covers about 86 hectares, and its main Roman street ran for more than 1,500 m.[^wikipedia-damascus][^wikipedia-street-called-straight]",
+        "In the time of Israel's kings it was the capital of a kingdom, and under Hazael it ruled much of Syria and the land of Israel.[^wikipedia-hazael]"
+      ],
+      "setting": [
+        "Damascus sits on a high plain at the eastern foot of the Anti-Lebanon mountains, with Mount Qasioun above it.[^wikipedia-damascus] The Barada River runs down from the mountains and waters the Ghouta, the irrigated oasis that surrounds the city.[^wikipedia-damascus] The Bible speaks of “the Desert of Damascus” (1 Kings 19:15).",
+        "The commander Naaman was proud of the water: “Are not the Abanah and Pharpar, the rivers of Damascus, better than all the waters of Israel?” (2 Kings 5:12)."
+      ],
+      "rulers": [
+        "1400s BC: named in a list of the Egyptian king Thutmose III.[^wikipedia-damascus] About 965 BC: Rezon takes the city and founds the Aramean kingdom of Damascus (1 Kings 11:24).[^wikipedia-damascus] 842 to 796 BC: Hazael, its strongest king.[^wikipedia-hazael] About 732 BC: Tiglath-pileser III of Assyria takes it, deports its people and puts Rezin to death.[^wikipedia-aram-damascus]",
+        "After Alexander: fought over by the Seleucid and Ptolemaic kings. 64 BC: Rome under Pompey, and Damascus joins the Decapolis.[^wikipedia-damascus] About AD 37: an official of the Nabataean king Aretas guards the city (2 Corinthians 11:32), though how far Aretas ruled it is debated.[^wikipedia-aretas-iv] AD 661 to 750: the capital of the Umayyad caliphs.[^wikipedia-damascus]"
+      ],
+      "history": [
+        "Damascus is very old. Carbon dating at Tell Ramad, on its edge, points to a village about 6300 BC.[^wikipedia-damascus] An Egyptian list from the time of Thutmose III already names it, and its name's meaning is uncertain.[^wikipedia-damascus]",
+        "Under the Arameans it became the head of a kingdom that warred with Israel for more than a century, until Assyria swallowed it about 732 BC.[^wikipedia-aram-damascus] It lived on under one empire after another. Hadrian raised it to a metropolis about AD 125.[^wikipedia-damascus] In 661 it became the capital of an empire again, under the Umayyads, who built its great mosque.[^wikipedia-damascus][^wikipedia-umayyad-mosque]"
+      ],
+      "events": [
+        "Abram chased the kings who had taken Lot “as far as Hobah, north of Damascus” (Genesis 14:15), and his heir, before Isaac, was “Eliezer of Damascus” (Genesis 15:2). David “placed garrisons in Aram of Damascus” (2 Samuel 8:6), but Rezon took the city and was Israel's enemy all through Solomon's reign (1 Kings 11:24-25).",
+        "Ben-hadad, “ruling in Damascus,” was paid by Asa of Judah to attack Israel (1 Kings 15:18-20). Elijah was sent “to the Desert of Damascus” to anoint Hazael (1 Kings 19:15). Elisha came to Damascus while Ben-hadad was sick, wept before Hazael, and the next day Hazael took the throne (2 Kings 8:7-15).",
+        "Tiglath-pileser “marched up to Damascus, and captured it” (2 Kings 16:9). King Ahaz of Judah went there to meet him and sent home plans of an altar he saw, to copy it in Jerusalem (2 Kings 16:10-11). Isaiah and Amos had both foretold the city's fall (Isaiah 17:1; Amos 1:3-5).",
+        "Saul set out for “the synagogues in Damascus” to arrest followers of Jesus (Acts 9:2). Near the city a light flashed around him, and a voice asked, “Saul, Saul, why do you persecute Me?” (Acts 9:4). Ananias found him on “Straight Street” and his sight came back (Acts 9:11, 18). When plotters watched the gates, his friends “lowered him in a basket through a window in the wall” (Acts 9:25)."
+      ],
+      "people": [
+        "Eliezer, Abram's servant and heir (Genesis 15:2). The kings of Aram: Rezon, Ben-hadad, Hazael and Rezin (1 Kings 11:24; 15:18; 2 Kings 8:15; 16:9). Naaman, the army commander healed in the Jordan (2 Kings 5:1-14).",
+        "In the New Testament: Ananias, “a disciple” in Damascus, and Judas, whose house on Straight Street took Saul in (Acts 9:10-11). Paul himself came back here after a time in Arabia (Galatians 1:17)."
+      ],
+      "stood": [
+        "The great mosque of the Umayyads stands on a site used for worship for nearly three thousand years. An Aramean temple of the storm god Hadad stood here, then a Roman temple of Jupiter, whose outer walls still stand. Under Theodosius I it became a cathedral, and the caliph al-Walid I built the mosque from 706.[^wikipedia-umayyad-mosque] It measures about 97 by 156 m.[^wikipedia-umayyad-mosque]",
+        "Straight Street, the Roman main street, crosses the Old City from west to east for about 1,500 m and ends at Bab Sharqi, the East Gate.[^wikipedia-street-called-straight] Seven old gates survive; Bab Sharqi is the only one that keeps its Roman plan.[^wikipedia-damascus] Bab Kisan, where tradition says Paul was let down in his basket, was later closed and made a chapel of Saint Paul.[^wikipedia-damascus]"
+      ],
+      "daily-life": [
+        "Damascus lived on its water and its trade. The farmland of the Ghouta oasis, watered by the Barada, lay all around it.[^wikipedia-damascus] Ezekiel says Damascus traded with Tyre in “wine from Helbon, wool from Zahar” (Ezekiel 27:18). After one war Ben-hadad promised Ahab, “you may set up your own marketplaces in Damascus” (1 Kings 20:34).",
+        "Its cloth trade became famous. The English word damask, for a patterned fabric, comes from the silks traded through the city. Locals still call it the City of Jasmine.[^wikipedia-damascus]"
+      ],
+      "archaeology": [
+        "Carbon dates from Tell Ramad, on the outskirts, suggest people lived there about 6300 BC.[^wikipedia-damascus] Digs in 1921 under the Chapel of Saint Ananias found a Byzantine church of the 5th or 6th century AD.[^wikipedia-chapel-of-saint-ananias]",
+        "Damascus's kings left traces far away. Bronze plaques from Hazael's horse harness, inscribed “our lord Hazael,” turned up as gifts in Greek temples on Samos and at Eretria. An ivory with his name was found at Arslan Tash in northern Syria in 1928.[^wikipedia-hazael] Most scholars think Hazael also set up the Tel Dan stone, which names “the house of David.”[^wikipedia-hazael]"
+      ],
+      "visiting": [
+        "The Old City can be walked end to end along Straight Street, with the Umayyad Mosque, the souqs and the gates.[^wikipedia-damascus][^wikipedia-street-called-straight] At the eastern end, near Bab Sharqi, the Chapel of Saint Ananias, an underground chapel kept by the Maronite Church, marks the traditional house of Ananias.[^wikipedia-chapel-of-saint-ananias] In 2001 Pope John Paul II came to the mosque to see the relics of John the Baptist, the first visit of a pope to a mosque.[^wikipedia-umayyad-mosque]"
+      ]
+    },
+    "hover": {
+      "today": "Capital of Syria; Old City intact",
+      "events": "Aram's capital; Saul's conversion"
+    },
+    "eras": {
+      "patriarchs": "Home of Eliezer, Abram's heir",
+      "exodus": "On Thutmose III's list of towns",
+      "kingdom": "David's garrisons; Rezon takes it",
+      "divided-kingdom": "Capital of Aram, Israel's rival",
+      "exile": "An Assyrian city after 732 BC",
+      "jesus": "A Roman city of the Decapolis",
+      "early-church": "Saul's conversion; Straight Street",
+      "after-the-bible": "Capital of Syria; Old City UNESCO"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~2.8 million",
+          "label": "people in the wider city, 2024 estimate",
+          "source": "wikipedia-damascus"
+        },
+        {
+          "value": "680 m",
+          "label": "above sea level",
+          "source": "wikipedia-damascus"
+        }
+      ],
+      "size": [
+        {
+          "value": "86 ha",
+          "label": "the walled Old City",
+          "source": "wikipedia-damascus"
+        },
+        {
+          "value": "1,500 m",
+          "label": "Straight Street, end to end",
+          "source": "wikipedia-street-called-straight"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "~965 BC",
+          "label": "Rezon founds the kingdom of Aram-Damascus",
+          "source": "wikipedia-damascus"
+        },
+        {
+          "value": "~732 BC",
+          "label": "taken by Tiglath-pileser III",
+          "source": "wikipedia-aram-damascus"
+        }
+      ],
+      "stood": [
+        {
+          "value": "97 × 156 m",
+          "label": "the Umayyad Mosque",
+          "source": "wikipedia-umayyad-mosque"
+        },
+        {
+          "value": "7",
+          "label": "old city gates still standing",
+          "source": "wikipedia-damascus"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "did-you-know",
+        "text": "Damascus is often called the oldest capital city in the world. A village stood at Tell Ramad, on its edge, about 6300 BC, though a large town grew inside the later walls only in the 2nd millennium BC.[^wikipedia-damascus]"
+      },
+      "events": {
+        "kind": "in-dispute",
+        "text": "Paul says “the governor under King Aretas” guarded Damascus to catch him (2 Corinthians 11:32). Did the Nabataean king really hold the city? Some scholars think he did for a short time after about AD 37. Others think the official led only the Nabataean community there.[^wikipedia-aretas-iv]"
+      },
+      "stood": {
+        "kind": "look-closer",
+        "text": "One plot of ground, four houses of worship: an Aramean temple of Hadad, a Roman temple of Jupiter, a church, and the Umayyad Mosque. Inside, a shrine marks where Christian and Muslim tradition say the head of John the Baptist is buried.[^wikipedia-umayyad-mosque]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "Hazael's name has turned up in Greece. Bronze plaques from his chariot horses' harness, marked “our lord Hazael,” were later given as gifts in Greek temples on Samos and at Eretria.[^wikipedia-hazael]"
+      }
+    }
+  }
 }
