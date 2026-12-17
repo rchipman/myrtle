@@ -34,11 +34,16 @@ export function SpeechText({
 }
 
 /** A verse's number and the offset in the passage's text where it starts. */
-export type VerseNumber = { at: number; n: number };
+export type VerseNumber = {
+  at: number;
+  n: number;
+  /** What to print where it isn't the verse alone: "2:1" at a new chapter. */
+  label?: string;
+};
 
-const Num = ({ n }: { n: number }) => (
+const Num = ({ n, label }: { n: number; label?: string }) => (
   <sup className="mr-0.5 font-sans text-[0.65em] text-ink-muted not-italic tabular-nums">
-    {n}
+    {label ?? n}
   </sup>
 );
 
@@ -75,7 +80,7 @@ function numbered(
       if (m.at >= at && m.at < end) {
         if (m.at > from)
           out.push(wrap(s, s.text.slice(from - at, m.at - at), k++));
-        out.push(<Num key={k++} n={m.n} />);
+        out.push(<Num key={k++} n={m.n} label={m.label} />);
         from = m.at;
       }
     if (from < end) out.push(wrap(s, s.text.slice(from - at), k++));

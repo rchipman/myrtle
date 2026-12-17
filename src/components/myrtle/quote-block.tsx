@@ -24,6 +24,8 @@ export type QuoteView = {
   note?: string;
   /** Where each verse starts, to number a passage of several. */
   numbers?: VerseNumber[];
+  /** Section headings, by where in the text each begins (Where to read). */
+  headings?: Heading[];
   /**
    * The same verses in the other translation (quoteAlternate, server-side),
    * shown instead when the reader has chosen it in the My Journey menu.
@@ -35,8 +37,64 @@ export type QuoteView = {
     listen?: Listen;
     note?: string;
     numbers?: VerseNumber[];
+    headings?: Heading[];
   };
 };
+
+/** A section heading standing before the text from `at` on. */
+export type Heading = { at: number; text: string };
+
+/** The words, runs and numbers between two offsets of a passage. */
+function slice(v: QuoteView["alt"] & object, from: number, to: number) {
+  let at = 0;
+  const segments = v.segments?.flatMap((s) => {
+    const a = Math.max(from, at);
+    const b = Math.min(to, at + s.text.length);
+    const part = a < b ? [{ ...s, text: s.text.slice(a - at, b - at) }] : [];
+    at += s.text.length;
+    return part;
+  });
+  return {
+    text: v.text.slice(from, to),
+    segments,
+    numbers: v.numbers
+      ?.filter((m) => m.at >= from && m.at < to)
+      .map((m) => ({ ...m, at: m.at - from })),
+  };
+}
+
+/** The passage as paragraphs, a heading starting each section it names. */
+function Words({ v }: { v: NonNullable<QuoteView["alt"]> }) {
+  const marks = [...(v.headings ?? [])].sort((a, b) => a.at - b.at);
+  if (!marks.length)
+    return (
+      <p>
+        <SpeechText text={v.text} segments={v.segments} numbers={v.numbers} />
+      </p>
+    );
+  const cuts = [0, ...marks.map((m) => m.at).filter((a) => a > 0)];
+  return (
+    <>
+      {cuts.map((from, i) => {
+        const to = cuts[i + 1] ?? v.text.length;
+        const head = marks.find((m) => m.at === from);
+        const part = slice(v, from, to);
+        return (
+          <div key={from}>
+            {head && (
+              <h4 className="pt-2 pb-1 type-passage-heading text-ink-muted not-italic">
+                {head.text}
+              </h4>
+            )}
+            <p>
+              <SpeechText {...part} />
+            </p>
+          </div>
+        );
+      })}
+    </>
+  );
+}
 
 /** The shape of quoteListen (src/lib/content/quote-listen.ts). */
 export type Listen = {
@@ -172,13 +230,7 @@ function Passage({
           data-tr={alt ? v.translation : undefined}
           className="read-scripture text-read-0 leading-read text-ink italic"
         >
-          <p>
-            <SpeechText
-              text={v.text}
-              segments={v.segments}
-              numbers={v.numbers}
-            />
-          </p>
+          <Words v={v} />
         </blockquote>
       ))}
       <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">

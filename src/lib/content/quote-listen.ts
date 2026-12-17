@@ -9,7 +9,9 @@
 import "server-only";
 import type { Bed } from "@/components/bible/sound-bed";
 import { parseRef } from "@/lib/bible/reference";
+import { buildPassageBlocks } from "@/lib/bible/passage-view";
 import {
+  getChapter,
   getPassage,
   passageText,
   quoteAlternate,
@@ -84,6 +86,59 @@ export function quoteExtras(q: {
       listen: quoteListen(q.ref, alt.translation),
       ...(altNums && { numbers: altNums }),
       ...(altNote && { note: altNote }),
+    },
+  };
+}
+
+/**
+ * A reference's section headings and verse numbers placed in its text (the
+ * way `passageText` joins it), for the Where to read sheets: whole chapters,
+ * BSB headings between their paragraphs, "2:1" where the chapter changes.
+ * Nothing when the blocks don't join back to the text.
+ */
+function readingMarks(translation: Translation, ref: string, text: string) {
+  const blocks = buildPassageBlocks(ref, (book, ch) =>
+    getChapter(translation, book, ch),
+  );
+  const numbers: { at: number; n: number; label: string }[] = [];
+  const headings: { at: number; text: string }[] = [];
+  const joined: string[] = [];
+  let at = 0;
+  for (const b of blocks) {
+    if (b.type === "heading") {
+      headings.push({ at, text: b.text });
+      continue;
+    }
+    for (const v of b.verses) {
+      numbers.push({ at, n: v.verse, label: v.label });
+      joined.push(v.text);
+      at += v.text.length + 1;
+    }
+  }
+  if (joined.join(" ") !== text) return undefined;
+  return {
+    ...(numbers.length > 1 && { numbers }),
+    ...(headings.length && { headings }),
+  };
+}
+
+/**
+ * A passage as a quote view for Where to read: everything quoteExtras
+ * carries, plus its headings and chapter-aware numbers in both translations.
+ */
+export function readingQuote(ref: string, label: string) {
+  const parsed = parseRef(ref);
+  const text = parsed ? passageText("BSB", parsed) : "";
+  if (!text) return undefined;
+  const q = { ref: label, translation: "BSB" as const, text };
+  const x = quoteExtras({ ...q, ref });
+  return {
+    ...q,
+    ...x,
+    ...readingMarks("BSB", ref, text),
+    alt: x.alt && {
+      ...x.alt,
+      ...readingMarks(x.alt.translation, ref, x.alt.text),
     },
   };
 }

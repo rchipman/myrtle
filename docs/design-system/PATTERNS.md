@@ -53,7 +53,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **A cite in the text**: `Footnote` and `Cited` (myrtle/footnote.tsx), ink numbers in the UI face; a run of three or more reads as one 7–12. Pages: every page with sources. Specimen: #dos.
 - **The sources a page rests on**: `SourcesList` (myrtle/sources-list.tsx), the list that ends every page; `IdeaSourcesPage` (myrtle/idea-sources-page.tsx) as the card reader's last page; `SourcesBrowser` (myrtle/sources-browser.tsx) on /sources. Pages: every page with sources. Specimen: #chips.
 - **How sure we are**: `CertaintyBadge` (myrtle/certainty-badge.tsx), icon, label and border by level, never colour; `ClaimLine` (myrtle/claim-line.tsx) for one claim with its badge and passage. Pages: idea pages, glossary, deep dives. Specimen: #chips.
-- **Scripture quoted**: `QuoteBlock` (myrtle/quote-block.tsx) under a `VerseRule` (myrtle/verse-rule.tsx) with the open book; words from outside the Bible are a `WorkQuoteBlock` (myrtle/work-quote.tsx), never the open book. Pages: every reading page. Specimen: #speech.
+- **Scripture quoted**: `QuoteBlock`, the one way to show Scripture, a whole passage in Where to read included (`PassageReader` wraps it) (myrtle/quote-block.tsx) under a `VerseRule` (myrtle/verse-rule.tsx) with the open book; words from outside the Bible are a `WorkQuoteBlock` (myrtle/work-quote.tsx), never the open book. Pages: every reading page. Specimen: #speech.
 
 ### Names in the text
 
@@ -216,7 +216,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/open-on-hash.tsx`: `OpenOnHash`. Opens the folds around a linked element. Nothing to see.
 - `myrtle/ornament.tsx`: `Sprig`, `SprigDivider`, `RuledHeading`. The small sprig, a sprig divider and a ruled heading.
 - `myrtle/outside-picture.tsx`: `OutsidePicture`, `PictureCredit`. An outside picture, rounded and credited.
-- `myrtle/passage-reader.tsx`: `PassageReader`. Read the full passage, inline.
+- `myrtle/passage-reader.tsx`: `PassageReader`. Read the full passage, inline, as a `QuoteBlock` (Listen, translation, gold words, notes, numbers, headings).
 - `myrtle/picture-lightbox.tsx`: `PictureLightbox`. A picture expanded to the whole screen.
 - `myrtle/place-map.tsx`: `PlaceMap`. A small map of a place in its era.
 - `myrtle/portrait.tsx`: `Portrait`, `PortraitPlaceholder`. A ringed portrait, medallion or bust; the hatched slot.

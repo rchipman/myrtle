@@ -3,7 +3,12 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { passageText } from "@/lib/bible/text-core";
-import { passageQuote, quoteExtras, verseNumbers } from "./quote-listen";
+import {
+  passageQuote,
+  quoteExtras,
+  readingQuote,
+  verseNumbers,
+} from "./quote-listen";
 
 describe("verse numbers on quotes", () => {
   it("numbers a quote of three verses, in BSB and KJV", () => {
@@ -35,5 +40,21 @@ describe("verse numbers on quotes", () => {
       full.indexOf(passageText("BSB", "Gen 1:4")),
     );
     expect(verseNumbers("BSB", "Gen 1:1-4", one)).toBeUndefined();
+  });
+});
+
+describe("Where to read passages", () => {
+  it("carries Listen, both translations and chapter-aware numbers", () => {
+    const q = readingQuote("Judg 4", "Judges 4");
+    expect(q?.ref).toBe("Judges 4");
+    expect(q?.listen).toBeDefined();
+    expect(q?.alt?.translation).toBe("KJV");
+    expect(q?.numbers?.length).toBe(24);
+    expect(q?.numbers?.[0].label).toBe("1");
+  });
+
+  it("labels the verse where the chapter changes", () => {
+    const q = readingQuote("Gen 1:31-2:2", "Genesis 1:31-2:2");
+    expect(q?.numbers?.map((m) => m.label)).toEqual(["31", "2:1", "2"]);
   });
 });
