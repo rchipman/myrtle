@@ -17,7 +17,32 @@
     {
       "text": "The burden of the word of the LORD to Israel came through Malachi.",
       "certainty": "scripture",
-      "refs": ["Mal 1:1"]
+      "refs": ["Mal 1:1"],
+      "section": "role"
+    },
+    {
+      "text": "Malachi argues with the people in a run of questions and answers, beginning with God's word “I have loved you” and the people's reply, “How have You loved us?”",
+      "certainty": "scripture",
+      "refs": ["Mal 1:2"],
+      "section": "story"
+    },
+    {
+      "text": "Malachi rebuked priests who offered blind, lame and sick animals, and men who broke faith with the wife of their youth.",
+      "certainty": "scripture",
+      "refs": ["Mal 1:8", "Mal 2:14-16"],
+      "section": "story"
+    },
+    {
+      "text": "Malachi promised that God would send His messenger to prepare the way, and Elijah the prophet before the day of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Mal 3:1", "Mal 4:5-6"],
+      "section": "words"
+    },
+    {
+      "text": "The Gospels apply Malachi's messenger and Elijah to John the Baptist.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:2", "Matt 11:10-14", "Luke 1:17"],
+      "section": "later"
     },
     {
       "text": "Who was Malachi?",
@@ -48,17 +73,39 @@
           "text": "Many modern scholars think \"my messenger\" was taken from 3:1 and used as a title for an unnamed prophet. The Greek Septuagint reads 1:1 as \"his messenger\".",
           "sources": ["je-malachi-book", "wikipedia-book-of-malachi"]
         }
-      ]
+      ],
+      "section": "family"
     },
     {
       "text": "The Talmud says that when the last prophets, Haggai, Zechariah and Malachi, died, the Holy Spirit departed from Israel.",
       "certainty": "tradition",
-      "sources": ["talmud-sotah-48b"]
+      "sources": ["talmud-sotah-48b"],
+      "section": "end"
     },
     {
       "text": "Tradition places Malachi's tomb with those of Haggai and Zechariah in the Tomb of the Prophets on the Mount of Olives.",
       "certainty": "tradition",
-      "sources": ["wikipedia-malachi"]
+      "sources": ["wikipedia-malachi"],
+      "section": "end"
+    },
+    {
+      "text": "When did Malachi speak?",
+      "certainty": "debated",
+      "refs": ["Mal 1:8", "Mal 1:10"],
+      "sources": ["wikipedia-book-of-malachi", "wikipedia-malachi"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Nehemiah's time",
+          "text": "Most scholars place him in the Persian period after the temple was rebuilt in 516 BC, close to Ezra and Nehemiah in the mid 400s BC, since the wrongs he names match those Nehemiah found.",
+          "sources": ["wikipedia-book-of-malachi", "wikipedia-malachi"]
+        },
+        {
+          "label": "Built up over time",
+          "text": "Some think the book grew in stages, from an oldest layer about 500 BC to later additions in the Greek period.",
+          "sources": ["wikipedia-book-of-malachi"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -66,5 +113,99 @@
     "people": ["haggai", "zechariah-the-prophet", "ezra"],
     "places": ["jerusalem", "jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Malachi gave the last book of the Old Testament in Christian Bibles. He spoke to the Jews back in Judah after the temple was rebuilt, when worship had grown tired and careless. He talks with the people in questions and answers: God says, “I have loved you,” and they ask, “How have You loved us?” (Malachi 1:2). His book ends by promising that God will send Elijah before the great day of the LORD. Little else is known about him, and even his name may be a title.[^wikipedia-malachi][^wikipedia-book-of-malachi]"
+      ],
+      "when-where": [
+        "The book has no date, but its setting is clear. The temple is standing and priests are offering on its altar (Malachi 1:7-10), so it comes after the temple was finished about 516 BC. Judah has a “governor” (Malachi 1:8), using a Persian-era word for the office.[^wikipedia-book-of-malachi]",
+        "Most scholars place Malachi in the mid 400s BC, near the time of Ezra and Nehemiah, in Jerusalem. The wrongs he names, careless priests, unpaid tithes and marriages to women who served other gods, are the same ones Nehemiah faced on his second visit, about 432 BC (Nehemiah 13:10-12, 23-29).[^wikipedia-malachi] Some think the book grew in stages over a longer time.[^wikipedia-book-of-malachi]"
+      ],
+      "family": [
+        "The Bible gives Malachi no father, tribe or town. His name means “my messenger,” and it appears nowhere else in the Hebrew Bible.[^wikipedia-malachi] The same word comes back in God's promise, “I will send My messenger” (Malachi 3:1).",
+        "So it may be a title rather than a name. The Greek Septuagint reads the first verse as “by the hand of his messenger.” The Aramaic Targum and some rabbis in the Talmud said the messenger was Ezra the scribe, and others held that Malachi was a prophet's real name.[^targum-jonathan-malachi-1-1][^talmud-megillah-15a][^je-malachi-book]"
+      ],
+      "role": [
+        "Malachi was a prophet who brought “the burden of the word of the LORD to Israel” (Malachi 1:1). He spoke mostly to the priests and to the families of Judah about how they worshipped and how they kept faith with God and with each other.",
+        "His book is built from about six disputes. Each one states a word from God, gives the people's objection, often “But you ask...”, and then answers it.[^wikipedia-book-of-malachi] In Jewish tradition he is counted with Haggai and Zechariah as the last of the prophets.[^talmud-sotah-48b]"
+      ],
+      "story": [
+        "The book follows a run of arguments rather than a story. First, God's love: the people doubt it, and Malachi points to Jacob and Esau and to Edom's ruined land (Malachi 1:2-5).",
+        "Next, the priests. They offer animals that are blind, lame or sick. “Try offering them to your governor!” Malachi says (Malachi 1:8). He wishes someone would shut the temple doors rather than keep up useless worship (Malachi 1:10), and he holds up the first priests as a model: “True instruction was in his mouth” (Malachi 2:6).",
+        "Then, broken faith at home. Men of Judah had married “the daughter of a foreign god” and sent away “the wife of your youth” (Malachi 2:11, 2:14). “‘For I hate divorce,’ says the LORD” (Malachi 2:16).",
+        "Then, God's coming. The people asked, “Where is the God of justice?” (Malachi 2:17). God promises to send His messenger, and then to come to His temple to purify His people “like a refiner's fire” (Malachi 3:1-3).",
+        "Last, two calls to return. The people were robbing God: “In tithes and offerings” (Malachi 3:8), and some said, “It is futile to serve God” (Malachi 3:14). Those who feared the LORD were written in “a scroll of remembrance” (Malachi 3:16), and the book closes with the promise of Elijah (Malachi 4:5-6)."
+      ],
+      "words": [
+        "His most famous promise: “Behold, I will send My messenger, who will prepare the way before Me. Then the Lord whom you seek will suddenly come to His temple” (Malachi 3:1).",
+        "And the last words of the Old Testament in Christian Bibles: “Behold, I will send you Elijah the prophet before the coming of the great and awesome Day of the LORD. And he will turn the hearts of the fathers to their children, and the hearts of the children to their fathers” (Malachi 4:5-6)."
+      ],
+      "character": [
+        "Malachi is blunt and sharp. He quotes what people say under their breath, “Oh, what a nuisance!” (Malachi 1:13), and answers it head on. He cares most about honest worship and faithful homes.",
+        "He is also tender. His book begins with love, “I have loved you” (Malachi 1:2), and promises that for those who fear God's name, “the sun of righteousness will rise with healing in its wings” (Malachi 4:2)."
+      ],
+      "allies-rivals": [
+        "Malachi names no friends or enemies by name. His sharpest words go to the priests “who despise My name” (Malachi 1:6) and to anyone who cheats workers, widows, orphans or foreigners (Malachi 3:5).",
+        "On the other side stand “those who feared the LORD,” who “spoke with one another, and the LORD listened and heard them” (Malachi 3:16). If he spoke in Nehemiah's time, as most think, he and Nehemiah fought the same wrongs, though the Bible never puts them together.[^wikipedia-malachi]"
+      ],
+      "end": [
+        "The Bible says nothing about how Malachi's life ended. Jewish tradition counts him as the last of the prophets: when Haggai, Zechariah and Malachi died, the Talmud says, the Holy Spirit departed from Israel.[^talmud-sotah-48b]",
+        "Tradition places his grave with Haggai's and Zechariah's in the Tomb of the Prophets on the Mount of Olives, in Jerusalem.[^wikipedia-malachi]"
+      ],
+      "later": [
+        "The New Testament opens where Malachi stops. Mark begins with his promise, “Behold, I will send My messenger ahead of You, who will prepare Your way” (Mark 1:2). Jesus says of John the Baptist, “This is the one about whom it is written” (Matthew 11:10), and “he is the Elijah who was to come” (Matthew 11:14). The angel tells Zechariah that John will go “in the spirit and power of Elijah, to turn the hearts of the fathers to their children” (Luke 1:17).",
+        "John himself, when asked “Are you Elijah?”, said, “I am not” (John 1:21). Paul quotes Malachi's “Jacob I loved, but Esau I hated” (Romans 9:13)."
+      ],
+      "outside": [
+        "No record outside the Bible names Malachi. His book shapes Jewish practice: its promise of Elijah is read in synagogues on the Sabbath before Passover, called Shabbat HaGadol, and at the Passover Seder many families pour a cup for Elijah and open the door for him.[^ou-haftarah-shabbat-hagadol][^chabad-opening-the-door-for-elijah][^wikipedia-passover-seder]",
+        "In the Hebrew Bible, Malachi is the last of the Twelve Prophets but not the last book; the Writings follow. In most Christian Bibles his book comes last in the Old Testament, so his promise of Elijah leads straight into the Gospels. The Hebrew text has three chapters; most English Bibles have four, with the last six verses as chapter 4.[^wikipedia-book-of-malachi]"
+      ],
+      "art": [
+        "Handel set Malachi in “Messiah” (1742): the air “But who may abide the day of His coming” and the chorus “And He shall purify” come from Malachi 3:2-3.[^wikipedia-structure-of-handels-messiah] Charles Wesley's Christmas carol “Hark! The Herald Angels Sing” borrows the sun of righteousness, “risen with healing in His wings.”[^wikipedia-hark-the-herald-angels-sing]",
+        "Lorenzo Monaco painted Malachi among the prophets in the Bartolini Salimbeni Chapel in Florence, about 1420 to 1424, and James Tissot painted an imagined portrait around 1900.[^wikipedia-malachi]"
+      ],
+      "questions": [
+        "Why do you think the people asked God, “How have You loved us?”",
+        "What does Malachi say God wants more than offerings?",
+        "Who is the messenger of Malachi 3:1, and why does the New Testament point to John the Baptist?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet of tired worship",
+      "when-where": "Jerusalem, probably 400s BC",
+      "story": "Promised Elijah would come"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "about 6",
+          "label": "disputes between God and the people",
+          "source": "wikipedia-book-of-malachi"
+        }
+      ],
+      "outside": [
+        {
+          "value": "3 or 4",
+          "label": "chapters: Hebrew three, most English four",
+          "source": "wikipedia-book-of-malachi"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was Malachi a name at all? It means “my messenger.” The Septuagint reads “his messenger,” the Targum says the messenger was Ezra, and many modern scholars think it is a title.[^wikipedia-malachi][^targum-jonathan-malachi-1-1][^je-malachi-book]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "At the Passover Seder many Jewish families set out a cup for Elijah and open the door for him, looking for the prophet Malachi promised.[^chabad-opening-the-door-for-elijah][^wikipedia-passover-seder]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Malachi's last word is Elijah, and Mark's first quotation is Malachi's messenger (Mark 1:2). In Christian Bibles only a page turn separates the two.[^wikipedia-book-of-malachi]"
+      }
+    }
+  }
 }
