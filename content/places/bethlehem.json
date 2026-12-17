@@ -13,7 +13,7 @@
   },
   "aliases": ["Bethlehem in Judah", "Ephrathah"],
   "placeholder": "place-levant-small",
-  "summary": "A town in the hills of Judah south of Jerusalem: Naomi's home, where Ruth gleaned, and David's birthplace.",
+  "summary": "A town in the hills of Judah south of Jerusalem: Naomi's home, where Ruth gleaned, David's birthplace, and where the Gospels place the birth of Jesus.",
   "claims": [
     {
       "text": "Elimelech and Naomi came from Bethlehem in Judah, and Naomi returned there with Ruth at the beginning of the barley harvest.",
@@ -24,11 +24,46 @@
       "text": "Jesse, David's father, lived in Bethlehem, and the LORD sent Samuel there to choose a king.",
       "certainty": "scripture",
       "refs": ["1 Sam 16:1"]
+    },
+    {
+      "text": "Joseph went up from Nazareth to the city of David called Bethlehem, and there Mary gave birth to her firstborn son.",
+      "certainty": "scripture",
+      "refs": ["Luke 2:4-7"]
+    },
+    {
+      "text": "Bethlehem is a Palestinian city in the West Bank, about 10 km south of Jerusalem, run by the Palestinian Authority since 1995. The Church of the Nativity was begun in 326 and dedicated in 339.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bethlehem", "wikipedia-church-of-the-nativity"]
     }
   ],
   "tags": {
-    "passages": ["Ruth 1:1", "Ruth 1:19", "1 Sam 16:1"],
-    "people": ["naomi", "ruth", "boaz", "david", "elimelech", "obed"]
+    "passages": [
+      "Gen 35:16-20",
+      "Ruth 1:1",
+      "Ruth 1:19",
+      "Ruth 4:11",
+      "1 Sam 16:1",
+      "2 Sam 23:14-16",
+      "Mic 5:2",
+      "Matt 2:1-6",
+      "Luke 2:4-7"
+    ],
+    "people": [
+      "naomi",
+      "ruth",
+      "boaz",
+      "david",
+      "elimelech",
+      "obed",
+      "jesse",
+      "rachel",
+      "samuel",
+      "jesus",
+      "mary-mother-of-jesus",
+      "joseph-of-nazareth",
+      "herod-the-great"
+    ],
+    "places": ["jerusalem", "nazareth", "ramah", "moab"]
   },
   "location": {
     "lat": 31.704306,
@@ -36,5 +71,166 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Bethlehem is a small town in the hills of Judah, about 10 km south of Jerusalem.[^wikipedia-bethlehem] It was Naomi's home, where Ruth gleaned in the fields of Boaz, and the town of David, Israel's shepherd king. The prophet Micah said a ruler would come out of little Bethlehem (Micah 5:2), and Matthew and Luke both tell of Jesus being born there (Matthew 2:1; Luke 2:4-7). Today it is a Palestinian city in the West Bank, built around the Church of the Nativity.[^wikipedia-bethlehem][^wikipedia-church-of-the-nativity]"
+      ],
+      "today": [
+        "Bethlehem is a Palestinian city in the West Bank, about 10 km south of Jerusalem, and the capital of the Bethlehem Governorate. The Palestinian Authority has run it since December 1995. It has grown together with its neighbors Beit Jala and Beit Sahour, and Israel's West Bank barrier now cuts it off from Jerusalem.[^wikipedia-bethlehem]",
+        "For centuries it was a mostly Christian town. Christians were about 86% of its people in 1950; estimates for 2016 range from about 12% to 16%, and most people in the city today are Muslim.[^wikipedia-bethlehem] Rachel's Tomb, at the town's northern entrance, sits on the Israeli side of the barrier.[^wikipedia-rachels-tomb]"
+      ],
+      "size": [
+        "In the Bible, Bethlehem is always small. Micah calls it “small among the clans of Judah” (Micah 5:2), and John's Gospel calls it “the village where David lived” (John 7:42). After the exile, Ezra counts “the men of Bethlehem, 123” among those who came home (Ezra 2:21), and Nehemiah's list gives 188 for Bethlehem and Netophah together (Nehemiah 7:26). It was a farming village, not a great city.",
+        "Modern Bethlehem had 28,591 people in 2017, and about 97,500 across its wider urban area. The city covers about 10.6 square kilometers. Its Old City has eight quarters and about 5,000 residents.[^wikipedia-bethlehem] An Ottoman tax census of 1596 counted 1,435 people.[^wikipedia-bethlehem]"
+      ],
+      "setting": [
+        "Bethlehem sits high in the Judean hills, at about 775 m above sea level, some 30 m higher than Jerusalem. It gets about 700 mm of rain a year, most of it between November and January.[^wikipedia-bethlehem] The fields around it grew barley and wheat: Ruth gleaned there “until the barley and wheat harvests were finished” (Ruth 2:23).",
+        "The road south out of Jerusalem passed it. Jacob's family was traveling from Bethel toward Ephrath when Rachel died (Genesis 35:16-19), and after the fall of Jerusalem a band of refugees stopped “near Bethlehem, in order to proceed into Egypt” (Jeremiah 41:17). The town had a well by its gate, whose water David longed for (2 Samuel 23:15)."
+      ],
+      "rulers": [
+        "Late Bronze Age: probably the town of Bit-Lahmi, named in an Amarna letter from Abdi-Heba of Jerusalem to Egypt's pharaoh, about 1350 BC; the date is uncertain.[^wikipedia-bethlehem] Iron Age: a town of the tribe of Judah and of David's family (1 Samuel 16:1). Rehoboam made it one of Judah's defense cities (2 Chronicles 11:5-6). After the exile it was resettled under Persian rule (Ezra 2:21). When Jesus was born it lay in Judea under King Herod (Matthew 2:1).",
+        "Later rulers, in brief: Christian Rome from the 4th century; the Muslim caliph Umar in 637; the Crusaders from 1099; Saladin in 1187; the Mamluks; the Ottomans from 1517; the British Mandate from 1920; Jordan from 1948; Israel from 1967; and the Palestinian Authority from 1995.[^wikipedia-bethlehem]"
+      ],
+      "history": [
+        "In Hebrew the name, Beit Lechem, means “house of bread”; in Arabic, Bayt Lahm means “house of meat”. Some scholars, William F. Albright among them, linked it to a god called Lahmu, but that view is not widely accepted.[^wikipedia-bethlehem] The Bible also calls the town Ephrath or Ephrathah, and scholars think the names may refer to the same place.[^wikipedia-bethlehem] Chronicles tells it as family history: Caleb married Ephrath, and her grandson Salma was “the father of Bethlehem” (1 Chronicles 2:19, 50-51).",
+        "After the Bar Kokhba revolt in the 130s AD, the emperor Hadrian turned the cave Christians honored into a shrine of Adonis.[^wikipedia-bethlehem] Two centuries later the empress Helena visited, and a church was begun over the cave in 326 and dedicated in 339. Jerome, by tradition, lived in a cave beside it while he translated the Bible into Latin, the Vulgate.[^wikipedia-church-of-the-nativity]",
+        "The church was destroyed in a Samaritan revolt, in 529 or in 556, and rebuilt by the emperor Justinian.[^wikipedia-church-of-the-nativity] The Crusaders took the town in 1099, and Baldwin I was crowned king of Jerusalem there on Christmas Day 1100.[^wikipedia-bethlehem]"
+      ],
+      "events": [
+        "Rachel died giving birth to Benjamin and “was buried on the way to Ephrath (that is, Bethlehem)” (Genesis 35:19).",
+        "In the days of the judges, Ibzan of Bethlehem judged Israel and was buried there (Judges 12:8-10). Two dark stories in Judges begin with people from “Bethlehem in Judah” (Judges 17:7; 19:1).",
+        "Naomi came home from Moab with Ruth, and “the whole town was stirred because of them” (Ruth 1:19). Ruth gleaned in Boaz's field, and at the gate the elders blessed their marriage: “May you be prosperous in Ephrathah and famous in Bethlehem” (Ruth 4:11). Their son Obed was David's grandfather (Ruth 4:17).",
+        "God sent Samuel to anoint a king: “I am sending you to Jesse of Bethlehem” (1 Samuel 16:1). The elders trembled and asked, “Do you come in peace?” (1 Samuel 16:4). Samuel anointed David, the youngest son (1 Samuel 16:13).",
+        "With a Philistine garrison in the town, David longed for “a drink of water from the well near the gate of Bethlehem!” Three of his mighty men broke through and brought it, but he poured it out to the LORD (2 Samuel 23:14-16).",
+        "Micah promised that out of Bethlehem Ephrathah, “small among the clans of Judah”, would come “One to be ruler over Israel” (Micah 5:2). The Aramaic Targum reads this of the Messiah.[^targum-jonathan-micah-5-1] Matthew quotes it with a twist, so that Bethlehem is “by no means least” (Matthew 2:6).[^wikipedia-matthew-2-6]",
+        "Joseph went “to the city of David called Bethlehem” for the census, and Mary laid her newborn son “in a manger, because there was no room for them in the inn” (Luke 2:4-7). Shepherds came from the fields nearby (Luke 2:15). In Matthew, Magi from the east came looking for the king, and Herod, outwitted, ordered the death of the town's young boys (Matthew 2:1-16)."
+      ],
+      "people": [
+        "Elimelech and Naomi with their sons Mahlon and Chilion, “Ephrathites from Bethlehem in Judah” (Ruth 1:2). Boaz, who “arrived from Bethlehem” to greet his harvesters (Ruth 2:4), Ruth his wife, and their son Obed. Ibzan, a judge (Judges 12:8).",
+        "Jesse, “an Ephrathite from Bethlehem of Judah who had eight sons” (1 Samuel 17:12), and David, the youngest. David's nephew Asahel was buried “in his father’s tomb in Bethlehem” (2 Samuel 2:32), and Elhanan son of Dodo of Bethlehem was one of David's Thirty (2 Samuel 23:24). Jesus, “born in Bethlehem in Judea” (Matthew 2:1)."
+      ],
+      "stood": [
+        "Little is known of the Bible-era town's buildings. The Bible names its gate, where Boaz sat with the elders to settle the right to redeem (Ruth 4:1-11), and a well near the gate (2 Samuel 23:15). Rehoboam built it up as a defense city (2 Chronicles 11:6).",
+        "What stands now is later. The Church of the Nativity is the oldest major church in the Holy Land. Visitors stoop through a very low doorway, the Door of Humility. Below the altar lies the Grotto of the Nativity, where a silver fourteen-pointed star from 1717 carries the Latin words “Hic De Virgine Maria Jesus Christus Natus Est”: here Jesus Christ was born of the Virgin Mary.[^wikipedia-church-of-the-nativity] The Mosque of Omar stands beside the church on Manger Square, and the Milk Grotto is close by.[^wikipedia-bethlehem]"
+      ],
+      "daily-life": [
+        "Bethlehem's life followed the fields. In Ruth there are harvesters in the barley, gleaners behind them, and Boaz “winnowing barley on the threshing floor” at night (Ruth 2:3; 3:2). David kept “his father’s sheep in Bethlehem” (1 Samuel 17:15), and in Luke, shepherds in the fields nearby were “keeping watch over their flocks by night” (Luke 2:8).",
+        "Luke says there was no room “in the inn” (Luke 2:7). The Greek word, katalyma, can mean an inn, a guest room, or a private home, and no one can be certain which Luke meant.[^wikipedia-nativity-of-jesus]",
+        "Today tourism makes up about 65% of the city's economy. Mother-of-pearl carving, said to have come with Franciscan friars from Italy in the 15th century, and the Cremisan winery, founded in 1885, are long-standing trades.[^wikipedia-bethlehem]"
+      ],
+      "archaeology": [
+        "In 2012 archaeologists in the City of David in Jerusalem found a bulla, a small clay seal impression of the 8th or 7th century BC. It reads “From the town of Bethlehem to the King”.[^wikipedia-bethlehem] Older still, an Amarna letter of the 1300s BC from Jerusalem's ruler mentions Bit-Lahmi, which many take to be Bethlehem.[^wikipedia-bethlehem]",
+        "About 5 km to the southeast rises Herodium, the hill palace Herod the Great built between about 23 and 15 BC. Josephus says Herod was buried there. In 2007 Ehud Netzer reported finding the tomb on the hill's northern slope, though whether the sarcophagus is Herod's has been questioned.[^wikipedia-herodium]"
+      ],
+      "visiting": [
+        "Bethlehem is open to visitors, and more than two million come each year.[^wikipedia-bethlehem] Three churches share the Church of the Nativity: the Greek Orthodox, the Catholic and the Armenian. They keep an old set of rules called the Status Quo. In 2012 the church became the first Palestinian site on UNESCO's World Heritage List.[^wikipedia-church-of-the-nativity]",
+        "Christmas comes more than once here. Catholics and Protestants keep it on 25 December. The Greek, Coptic and Syrian Orthodox keep it in early January, and the Armenians on 19 January.[^wikipedia-bethlehem] Rachel's Tomb is run by Israel's Ministry of Religious Affairs, and public access is limited.[^wikipedia-rachels-tomb]"
+      ]
+    },
+    "hover": {
+      "today": "Palestinian city in the West Bank",
+      "events": "Ruth, David, and Jesus' birth"
+    },
+    "eras": {
+      "patriarchs": "Ephrath, where Rachel was buried",
+      "exodus": "Probably Bit-Lahmi, under Egypt",
+      "conquest-judges": "Naomi's town; Ruth gleans here",
+      "kingdom": "Jesse's town; David's home",
+      "divided-kingdom": "A defense city of Judah",
+      "exile": "Refugees stop here, bound for Egypt",
+      "return": "123 men of Bethlehem come home",
+      "jesus": "Where Jesus was born",
+      "after-the-bible": "Church of the Nativity, from 339"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "10 km",
+          "label": "south of Jerusalem",
+          "source": "wikipedia-bethlehem"
+        },
+        {
+          "value": "1995",
+          "label": "run by the Palestinian Authority since",
+          "source": "wikipedia-bethlehem"
+        }
+      ],
+      "size": [
+        {
+          "value": "28,591",
+          "label": "people in 2017",
+          "source": "wikipedia-bethlehem"
+        },
+        {
+          "value": "1,435",
+          "label": "people in the Ottoman census of 1596",
+          "source": "wikipedia-bethlehem"
+        }
+      ],
+      "setting": [
+        {
+          "value": "775 m",
+          "label": "above sea level, 30 m above Jerusalem",
+          "source": "wikipedia-bethlehem"
+        },
+        {
+          "value": "~700 mm",
+          "label": "rain a year, mostly November to January",
+          "source": "wikipedia-bethlehem"
+        }
+      ],
+      "stood": [
+        {
+          "value": "326 to 339",
+          "label": "first Church of the Nativity built",
+          "source": "wikipedia-church-of-the-nativity"
+        },
+        {
+          "value": "1717",
+          "label": "the silver star in the grotto",
+          "source": "wikipedia-church-of-the-nativity"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "5 km",
+          "label": "Herodium, southeast of the town",
+          "source": "wikipedia-herodium"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "2 million+",
+          "label": "visitors a year",
+          "source": "wikipedia-bethlehem"
+        },
+        {
+          "value": "2012",
+          "label": "Church of the Nativity on UNESCO's list",
+          "source": "wikipedia-church-of-the-nativity"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "look-closer",
+        "text": "The cave was remembered early. Justin Martyr, in the 2nd century, said Jesus was born in a cave outside the town, and by about 248 Origen says the cave was being pointed out. Jerome wrote around 395 that a grove of Adonis had shaded it.[^wikipedia-nativity-of-jesus][^wikipedia-church-of-the-nativity][^wikipedia-bethlehem]"
+      },
+      "events": {
+        "kind": "in-dispute",
+        "text": "Was Jesus born here? Matthew and Luke both say so, though Matthew implies Joseph already lived in Bethlehem and Luke has him come from Nazareth. Most critical historians think Jesus was born in Nazareth and see Bethlehem as a sign of his link to David. A few argue for the other Bethlehem, in Galilee (Joshua 19:15), but that view has little support.[^wikipedia-nativity-of-jesus][^wikipedia-bethlehem-of-galilee]"
+      },
+      "people": {
+        "kind": "in-dispute",
+        "text": "Where was Rachel buried? Genesis says “on the way to Ephrath (that is, Bethlehem)”, but 1 Samuel 10:2 places her tomb “in Zelzah on the border of Benjamin”, in Benjamin's land north of Jerusalem. Some scholars think “that is, Bethlehem” is a later note. The shrine at Bethlehem has been named as hers since at least the 4th century AD.[^wikipedia-rachels-tomb]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "When the Persians invaded in 614, they spared the church. The story goes that their commander saw a mosaic of the Magi dressed as Persian priests and would not destroy it.[^wikipedia-church-of-the-nativity]"
+      }
+    }
+  }
 }
