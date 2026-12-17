@@ -46,5 +46,84 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Samaria is the central hill country of the land of Israel, between Galilee to the north and Judea to the south. The name belonged first to a city, the capital of the northern kingdom, and then to the region around it. Its people, the Samaritans, share part of Israel's story and keep their own worship, which is why Jews and Samaritans had little to do with each other in Jesus' day (John 4:9).[^wikipedia-samaria-region]"
+      ],
+      "today": [
+        "Samaria is now the northern West Bank. The old capital is the village of Sebastia, about 11 km northwest of Nablus, and Nablus itself sits near ancient Shechem.[^wikipedia-samaria-ancient-city][^wikipedia-samaria-region] Mount Gerizim, the Samaritans' holy mountain, rises above Nablus, and a small Samaritan community still lives there.[^wikipedia-samaria-region]"
+      ],
+      "landscape": [
+        "Samaria is a country of rounded hills and wide valleys, with more rainfall and springs than Judea. It is good farmland for grain, olives and vines.[^wikipedia-samaria-region] Amos names “Mount Samaria” (Amos 4:1), and the hill Omri bought was a rise above fertile valleys, with views toward the coast."
+      ],
+      "borders": [
+        "On the north the region meets the Jezreel Valley and Galilee. On the south it meets Judea, and its western slopes fall toward the coastal plain. To the east lies the Jordan Valley.[^wikipedia-samaria-region] Jesus could pass “between Samaria and Galilee” on the road to Jerusalem (Luke 17:11)."
+      ],
+      "peoples": [
+        "The Samaritans trace themselves to Israel's northern tribes, Ephraim and Manasseh. After Assyria took the city, the Bible says people from Babylon, Cuthah and other lands were settled in its towns (2 Kings 17:24). The Jews of Jesus' day called the Samaritans Cutheans.[^wikipedia-samaria-region] The Samaritans accept the Five Books of Moses and worship on Mount Gerizim, not at Jerusalem.[^wikipedia-samaria-region]"
+      ],
+      "rulers": [
+        "King Omri bought the hill and built the city about 880 BC, and Israel's kings ruled from it for roughly 150 years (1 Kings 16:24).[^wikipedia-samaria-ancient-city] Assyria captured it, probably in 722 BC (2 Kings 17:6). Babylonians, Persians, Greeks and Hasmoneans followed. Herod the Great rebuilt the city and named it Sebaste in honor of the emperor Augustus.[^wikipedia-samaria-ancient-city]"
+      ],
+      "towns": [
+        "Samaria, also called Sebaste, was the capital. Shechem lay in the valley between Gerizim and Ebal. Sychar and Jacob's well are in Samaria (John 4:5). In Acts, Philip “went down to a city in Samaria” (Acts 8:5), and Peter and John followed to pray for the new believers there (Acts 8:14)."
+      ],
+      "events": [
+        "Omri “bought the hill of Samaria from Shemer for two talents of silver” and built a city there (1 Kings 16:24). Ahab built a temple of Baal in it (1 Kings 16:32).",
+        "The king of Assyria “captured Samaria and carried away the Israelites to Assyria” (2 Kings 17:6).",
+        "Jesus met a Samaritan woman at Jacob's well (John 4:4-9) and told of the good Samaritan (Luke 10:33).",
+        "The gospel moves out of Jerusalem: “in all Judea and Samaria, and to the ends of the earth” (Acts 1:8)."
+      ],
+      "reputation": [
+        "The prophets spoke hard against the capital. Amos pictures its great houses as “houses of ivory” that “will perish” (Amos 3:15), and Micah says, “I will make Samaria a heap of rubble in the open field” (Micah 1:6). The Gospels turn this around. Jesus makes a Samaritan the neighbor who shows mercy, and a grateful Samaritan, one of ten healed, is the one who comes back (Luke 17:16)."
+      ],
+      "living": [
+        "Most people were farmers. Digs in the capital found 102 inscribed pottery fragments, the Samaria ostraca, that record shipments of wine and oil to the palace in the 8th century BC.[^wikipedia-samaria-ostraca] Hill terraces and presses show a country of vineyards and oil."
+      ]
+    },
+    "hover": {
+      "today": "Northern West Bank; Sebastia, Nablus",
+      "events": "Omri's city; Jesus and the woman"
+    },
+    "stats": {
+      "landscape": [
+        {
+          "value": "~880 BC",
+          "label": "Omri buys the hill and founds the city",
+          "source": "wikipedia-samaria-ancient-city"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "722 BC",
+          "label": "Assyria captures the capital, probably",
+          "source": "wikipedia-samaria-ancient-city"
+        }
+      ],
+      "living": [
+        {
+          "value": "102",
+          "label": "inscribed ostraca found at the palace",
+          "source": "wikipedia-samaria-ostraca"
+        }
+      ]
+    },
+    "callouts": {
+      "peoples": {
+        "kind": "in-dispute",
+        "text": "Where did the Samaritans come from? The Bible says foreign settlers brought by Assyria. The Samaritans say they descend from Israelites who stayed in the land and who kept the true worship at Gerizim.[^wikipedia-samaria-region]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "The woman at the well said, “Our fathers worshiped on this mountain,” pointing toward Mount Gerizim (John 4:20), where the Samaritans' temple stood until the Hasmonean ruler John Hyrcanus destroyed it around 110 BC.[^wikipedia-samaria-region]"
+      },
+      "living": {
+        "kind": "look-closer",
+        "text": "Archaeologists found ivory plaques in the ruins of the palace, the kind of decoration Amos refers to when he speaks of ivory houses (Amos 3:15).[^wikipedia-samaria-ancient-city]"
+      }
+    }
+  }
 }
