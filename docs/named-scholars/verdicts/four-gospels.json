@@ -1,0 +1,257 @@
+{
+  "content/four-gospels.json#1cf17a980b": {
+    "sentence": "Augustine said that when writers use different words with the same meaning, none of them is saying anything false.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-2-12"],
+    "note": "New Advent Harmony 2.12 sect. 28: words substituted with the same meaning; such writers not giving an unreliable account."
+  },
+  "content/four-gospels.json#1fc6f6bbc6": {
+    "sentence": "Africanus said Jacob and Heli were half-brothers, so Joseph had a natural father and a legal father.",
+    "names": ["Africanus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-genealogy-of-jesus"],
+    "note": "Genealogy of Jesus page: Eusebius affirmed Africanus' interpretation that Joseph was natural son of Jacob, legally of Eli, 'the uterine brother (i.e, maternal half-brother) of Jacob'."
+  },
+  "content/four-gospels.json#20cadc4da8": {
+    "sentence": "Elliott argues.",
+    "names": ["Elliott"],
+    "verdict": "ok",
+    "sources": ["wikipedia-anointing-of-jesus"],
+    "note": "Anointing of Jesus page: 'J. K. Elliott explains variations between the four accounts of the same episode' as the evangelists adapting it to their own theological and dramatic purpose and apologetic aims."
+  },
+  "content/four-gospels.json#21678c2bc7": {
+    "sentence": "Jesus cleared the temple at the start and again at the end, as Augustine held.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": [
+      "augustine-harmony-of-the-gospels-2-67",
+      "wikipedia-cleansing-of-the-temple"
+    ],
+    "note": "New Advent Harmony 2.67: twice over, 'the first instance is put on record by John, and the last by the other three'."
+  },
+  "content/four-gospels.json#241b6ed99b": {
+    "sentence": "Augustine, and some scholars today",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": [
+      "augustine-harmony-of-the-gospels-2-67",
+      "wikipedia-cleansing-of-the-temple"
+    ],
+    "note": "New Advent Harmony 2.67: the act was performed 'not on a single occasion, but twice over'. Cleansing of the Temple page: some scholars believe the accounts refer to two separate incidents."
+  },
+  "content/four-gospels.json#368eca6b0e": {
+    "sentence": "Carson argues.",
+    "names": ["Carson"],
+    "verdict": "ok",
+    "sources": ["wikipedia-chronology-of-jesus"],
+    "note": "Chronology of Jesus page: D. A. Carson argues 'preparation of the Passover' could mean any day of the Passover week."
+  },
+  "content/four-gospels.json#3d72860222": {
+    "sentence": "Many modern scholars, such as Raymond Brown",
+    "names": ["Brown"],
+    "verdict": "ok",
+    "sources": ["wikipedia-genealogy-of-jesus"],
+    "note": "Genealogy of Jesus page: Raymond E. Brown says the genealogies 'tell us nothing certain about his grandparents'; called the Mary's-line reading a 'pious deduction'."
+  },
+  "content/four-gospels.json#409a62fc26": {
+    "sentence": "Writers of that time, such as Plutarch, sometimes moved events around, shortened them or pressed them together.",
+    "names": ["Plutarch"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-historical-reliability-of-the-gospels",
+      "wikipedia-cleansing-of-the-temple"
+    ],
+    "note": "Was: Plutarch also 'gave the sense of someone's words rather than the exact words', which neither page says of Plutarch. Now: moved events around, shortened them or pressed them together. Historical reliability page: Plutarch's methods include 'abridgements, chronological changes, and reordering events'; Cleansing of the Temple: 'chronological displacement and compression, with even reliable biographers like Plutarch displaying them'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Historical reliability page: Kloppenborg compares Luke's editing of Mark to Plutarch's methods incl. abridgements, chronological changes, reordering events. Opened Cleansing of the Temple: 'chronological displacement and compression... even reliable biographers like Plutarch displaying them'. Line (moved, shortened, pressed together) is supported. Caveat: neighbouring sentence 'Readers then expected this' is not stated by either page (unchanged by the fix)."
+    }
+  },
+  "content/four-gospels.json#41136ad1fd": {
+    "sentence": "Different groups kept different calendars, as Annie Jaubert and Colin Humphreys proposed.",
+    "names": ["Humphreys"],
+    "verdict": "ok",
+    "sources": ["wikipedia-chronology-of-jesus", "wikipedia-last-supper"],
+    "note": "Chronology of Jesus: Humphreys says the synoptics and John use two distinct calendars, preceded in 1957 by Annie Jaubert (Qumran solar calendar). Last Supper page: Jaubert argued for two Passover dates."
+  },
+  "content/four-gospels.json#6675d99653": {
+    "sentence": "Matthew came first, as Augustine held; this older view still has defenders.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": [
+      "augustine-harmony-of-the-gospels-1-2",
+      "wikipedia-synoptic-gospels"
+    ],
+    "note": "New Advent Harmony 1.2: written 'first Matthew, then Mark, thirdly Luke, lastly John'. Synoptic Gospels page: Augustinian hypothesis is the oldest view, 'still advocated by some'."
+  },
+  "content/four-gospels.json#6d119391b4": {
+    "sentence": "John set Jesus' death at the hour of the Passover lambs to show Him as the Lamb of God, as William Barclay argued.",
+    "names": ["Barclay"],
+    "verdict": "ok",
+    "sources": ["wikipedia-chronology-of-jesus"],
+    "note": "Chronology of Jesus page: William Barclay argued John's portrayal is a literary construct, crucifixion at the time the sacrificial lamb was killed, portraying Jesus as the Lamb of God."
+  },
+  "content/four-gospels.json#6dab8e9fc9": {
+    "sentence": "Augustine said each writer told things in the order God brought them to mind, and that writers may use different words with the same meaning without saying anything false.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": [
+      "augustine-harmony-of-the-gospels-2-21",
+      "augustine-harmony-of-the-gospels-2-12"
+    ],
+    "note": "Opened New Advent Harmony 2.21: each evangelist related things 'in that order in which it had pleased God to suggest to his recollection'; 2.12: words may be substituted 'which nevertheless have the same meaning' without unreliable account."
+  },
+  "content/four-gospels.json#7418c96c7d": {
+    "sentence": "Scholars such as Craig Keener",
+    "names": ["Keener"],
+    "verdict": "ok",
+    "sources": ["wikipedia-cleansing-of-the-temple"],
+    "note": "Cleansing of the Temple page: Craig S. Keener argues John deliberately placed a single cleansing at the opening of Jesus' ministry."
+  },
+  "content/four-gospels.json#7825eb3ccf": {
+    "sentence": "Augustine even thought the same Mary acted on two different occasions.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-2-79"],
+    "note": "New Advent Harmony 2.79: 'it was the same Mary who did this deed on two separate occasions'."
+  },
+  "content/four-gospels.json#7be81200bf": {
+    "sentence": "Augustine worked through the accounts this way and found no real clash.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-3-24"],
+    "note": "New Advent Harmony 3.24: works through the angels and the women, says without care 'there may easily appear to be contradictions', and concludes none remain."
+  },
+  "content/four-gospels.json#9723cd8b31": {
+    "sentence": "Each list is shaped to make a point about Jesus; Raymond Brown says they tell us nothing certain about his grandparents.",
+    "names": ["Brown"],
+    "verdict": "ok",
+    "sources": ["wikipedia-genealogy-of-jesus"],
+    "note": "Genealogy of Jesus page: Raymond E. Brown says the genealogies 'tell us nothing certain about his grandparents or his great-grand-parents'."
+  },
+  "content/four-gospels.json#9a46f7148f": {
+    "sentence": "John's “we” may be a remnant of the group of women the others name, as Carolyn Osiek suggests.",
+    "names": ["Osiek"],
+    "verdict": "ok",
+    "sources": ["wikipedia-empty-tomb"],
+    "note": "Empty tomb page: the 'we' when Mary informs the disciples 'may be a remnant of the original group of women' (sfn Osiek 2001 p. 211)."
+  },
+  "content/four-gospels.json#9b5f5ad2fb": {
+    "sentence": "Augustine, and many readers since",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-3-24"],
+    "note": "New Advent Harmony 3.24: Augustine harmonizes the women and the angels at the tomb and concludes the accounts leave no real difficulty."
+  },
+  "content/four-gospels.json#9fad7f3d25": {
+    "sentence": "Luke's anointing is a different occasion from the one in Bethany, as Augustine held.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-2-79"],
+    "note": "New Advent Harmony 2.79: the Bethany deed is a different matter from Luke's narrative; Luke's Simon a different person."
+  },
+  "content/four-gospels.json#a1ab135525": {
+    "sentence": "Julius Africanus in the 200s, followed by the church historian Eusebius",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-genealogy-of-jesus"],
+    "note": "Genealogy of Jesus page: Africanus in his 3rd-century Epistle to Aristides reports the levirate tradition; Eusebius 'affirmed the interpretation of Africanus'."
+  },
+  "content/four-gospels.json#b918804165": {
+    "sentence": "Carson find it strained, but it would explain why the lists share almost no names after David.",
+    "names": ["Carson"],
+    "verdict": "ok",
+    "sources": ["wikipedia-genealogy-of-jesus"],
+    "note": "Genealogy of Jesus page: D. A. Carson calls the Mary's-line reading 'painfully artificial'."
+  },
+  "content/four-gospels.json#c2a4ed8f41": {
+    "sentence": "Carson",
+    "names": ["Carson"],
+    "verdict": "ok",
+    "sources": ["wikipedia-chronology-of-jesus"],
+    "note": "Chronology of Jesus page: D. A. Carson argues 'preparation of the Passover' could mean any day of the Passover week (the one-calendar reading)."
+  },
+  "content/four-gospels.json#c52419ba47": {
+    "sentence": "Ancient biographers, even careful ones like Plutarch, sometimes moved events out of time order or pressed them together.",
+    "names": ["Plutarch"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-cleansing-of-the-temple"],
+    "note": "Was: Plutarch 'often arranged events by theme rather than by date' and readers 'would not have been surprised', neither on the page. Now: biographers, even careful ones like Plutarch, sometimes moved events out of time order or pressed them together. Page: 'Ancient compositional practices involved such chronological displacement and compression, with even reliable biographers like Plutarch displaying them'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Cleansing of the Temple: 'chronological displacement and compression, with even reliable biographers like Plutarch displaying them'; Keener (the 'such as Craig Keener' who) is said to hold John deliberately placed a single cleansing at the start. Line says biographers incl. careful Plutarch moved events out of order or pressed them together; supported, no error added."
+    }
+  },
+  "content/four-gospels.json#d3b9c4e07c": {
+    "sentence": "Augustine wrote that the evangelists may use different words with the same meaning, and that this is not falsehood.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-2-12"],
+    "note": "New Advent Harmony 2.12 sect. 28: words may be substituted 'which nevertheless have the same meaning' and the writer is not giving an unreliable account."
+  },
+  "content/four-gospels.json#d76f56655a": {
+    "sentence": "Scholars such as Richard Burridge, Craig Keener and Michael Licona",
+    "names": ["Keener"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-historical-reliability-of-the-gospels",
+      "wikipedia-cleansing-of-the-temple",
+      "wikipedia-michael-licona"
+    ],
+    "note": "Historical reliability page names Burridge (gospels share family resemblance with bioi) and Keener (gospels are ancient biographies); Licona appeared only in its citations, so added Wikipedia Michael Licona: his book explains Gospel differences by the compositional practices of Greco-Roman biographies.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Historical reliability of the Gospels: Burridge found family resemblance with ten bioi; Keener argues gospels are ancient biographies. Opened Wikipedia Michael Licona: his book describes Gospel differences in terms of compositional practices of Greco-Roman biographies. All three named scholars tie to the ancient-biography view; no error added."
+    }
+  },
+  "content/four-gospels.json#e52a2eac97": {
+    "sentence": "Augustine, and many readers and scholars since",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-2-79"],
+    "note": "New Advent Harmony 2.79: the Bethany deed 'is a different matter, which does not belong to Luke's narrative'."
+  },
+  "content/four-gospels.json#e939e1d12a": {
+    "sentence": "Augustine of Hippo, who wrote The Harmony of the Gospels about AD 400, and many readers since",
+    "names": ["Augustine"],
+    "verdict": "fixed",
+    "sources": [
+      "augustine-harmony-of-the-gospels-2-21",
+      "wikipedia-de-consensu-evangelistarum"
+    ],
+    "note": "The cited Gospel harmony page gives only 'in the 5th century'; added Wikipedia De consensu evangelistarum, which names Augustine's Harmony of the Gospels and says it was written 'around 400 AD'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia De consensu evangelistarum: 'a book by the Christian philosopher Augustine of Hippo' and 'written around 400 AD'. Opened New Advent 2.21 (Augustine, Harmony II.21): evangelists recall in the order God suggested. Line says Augustine wrote Harmony about AD 400; no error added."
+    }
+  },
+  "content/four-gospels.json#ed55aff399": {
+    "sentence": "Augustine, and scholars who read the Gospels as ancient biography",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-2-12"],
+    "note": "New Advent Harmony 2.12: different words with the same meaning are not an unreliable account."
+  },
+  "content/four-gospels.json#ed5a4e6202": {
+    "sentence": "Augustine argued that the women saw different angels at different moments, and that John named Mary Magdalene alone without excluding the others.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-3-24"],
+    "note": "New Advent Harmony 3.24: Matthew and Mark mention different angels, Luke's two seen later inside the tomb; 'not unreasonable in John to make mention of her alone, leaving those others unnamed'."
+  },
+  "content/four-gospels.json#f42b667fc5": {
+    "sentence": "Vermes called the women's discovery clearly an early tradition.",
+    "names": ["Vermes"],
+    "verdict": "ok",
+    "sources": ["wikipedia-empty-tomb"],
+    "note": "Empty tomb page: according to Geza Vermes the empty tomb narrative is 'clearly an early tradition' (Vermes 2008a p. 142)."
+  },
+  "content/four-gospels.json#f62df88223": {
+    "sentence": "Joseph had a legal father and a natural father, as Julius Africanus proposed and Eusebius accepted.",
+    "names": ["Africanus", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-genealogy-of-jesus"],
+    "note": "Genealogy of Jesus page: Africanus reports Joseph's natural father Jacob, legal father Eli by levirate marriage; Eusebius affirmed Africanus' interpretation."
+  }
+}

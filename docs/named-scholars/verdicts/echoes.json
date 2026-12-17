@@ -1,0 +1,30 @@
+{
+  "content/echoes/charlie-brown-linus-luke-2.json#1acc2b8b14": {
+    "sentence": "A Charlie Brown Christmas",
+    "names": ["Brown"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "A work's title; Charlie Brown is a cartoon character, not a scholar."
+  },
+  "content/echoes/charlie-brown-linus-luke-2.json#c1ae94208b": {
+    "sentence": "When Charlie Brown asks what Christmas is all about, Linus steps into a spotlight, drops his security blanket and recites the angel's news to the shepherds from the King James Bible.",
+    "names": ["Brown"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plot of the TV special: Charlie Brown and Linus are cartoon characters; the claim cites wikipedia-a-charlie-brown-christmas."
+  },
+  "content/echoes/cohen-story-of-isaac.json#337a556954": {
+    "sentence": "Story of Isaac",
+    "names": ["Story"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "A song title; 'Story' is not a name."
+  },
+  "content/echoes/cohen-story-of-isaac.json#f739fe34de": {
+    "sentence": "Cohen called it a song against war that he tried to take beyond simple protest.",
+    "names": ["Cohen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-songs-from-a-room"],
+    "note": "Opened Songs from a Room: Cohen told RTE in 1988 'Story of Isaac' was an anti-war protest song, 'I was careful in that song to try and put it beyond the pure, beyond the simple, anti-war protest'."
+  }
+}
