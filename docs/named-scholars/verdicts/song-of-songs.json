@@ -1,0 +1,153 @@
+{
+  "content/books/song-of-songs/ideas/arise-my-love.json#439d907fbe": {
+    "sentence": "Lillian Hellman took the title of her 1939 play The Little Foxes from this verse in the King James Bible.",
+    "names": ["Hellman"],
+    "verdict": "ok",
+    "sources": ["wikipedia-the-little-foxes"],
+    "note": "WP The Little Foxes: Hellman's 1939 play takes its title from the KJV, Song 2:15 'Take us the foxes, the little foxes'"
+  },
+  "content/books/song-of-songs/ideas/love-is-strong-as-death.json#380e406bd3": {
+    "sentence": "Ellicott and John Gill read it so.",
+    "names": ["Ellicott", "Gill"],
+    "verdict": "ok",
+    "sources": ["ellicott-song-of-songs-8", "gill-song-of-songs-8"],
+    "note": "Ellicott: literally flame of Jah but read adverbially, superlatively great; Gill: 'an exceeding great one', divine names used as a superlative"
+  },
+  "content/books/song-of-songs/ideas/love-is-strong-as-death.json#780d625ffd": {
+    "sentence": "The Cambridge Bible calls it a flame “kindled and cherished by God,” and Franz Delitzsch held that -yah here is God’s name, not just a way of saying “very.”",
+    "names": ["Delitzsch"],
+    "verdict": "ok",
+    "sources": [
+      "cambridge-bible-song-of-songs-8",
+      "keil-delitzsch-song-of-songs-8"
+    ],
+    "note": "Cambridge Bible on 8:6: 'kindled and cherished by God'; K-D: yah 'is also the name of God, and more than a meaningless superlative'"
+  },
+  "content/books/song-of-songs/ideas/my-beloved-is-mine.json#a42a16bea7": {
+    "sentence": "The Encyclopedia of the Bible notes it could be read Shelomith, “Solomoness” or “princess,” and Franz Delitzsch thought the poet shaped her name to match Solomon’s.",
+    "names": ["Delitzsch"],
+    "verdict": "ok",
+    "sources": [
+      "biblegateway-encyclopedia-shulammite",
+      "keil-delitzsch-song-of-songs-6"
+    ],
+    "note": "Encyclopedia of the Bible: could be read Shelomith, 'Solomoness', queen or princess; K-D on 6:13: poet purposely spelt it to assimilate her name to Solomon's"
+  },
+  "content/books/song-of-songs/ideas/the-night-search.json#52ee27281d": {
+    "sentence": "Adam Clarke took the first that way: she rose, asked the city guards, and kept looking until she found him.",
+    "names": ["Clarke"],
+    "verdict": "ok",
+    "sources": ["clarke-song-of-songs-3"],
+    "note": "Clarke on Song 3: she 'rose and sought him, inquired of the city guards', kept seeking until she found him; no dream"
+  },
+  "content/books/song-of-songs/ideas/the-night-search.json#bad9eaf7d2": {
+    "sentence": "The Cambridge Bible and Franz Delitzsch read both that way.",
+    "names": ["Delitzsch"],
+    "verdict": "ok",
+    "sources": [
+      "cambridge-bible-song-of-songs-3",
+      "cambridge-bible-song-of-songs-5",
+      "keil-delitzsch-song-of-songs-3",
+      "keil-delitzsch-song-of-songs-5"
+    ],
+    "note": "Cambridge Bible heads 3:1-5 and 5:2-7 'A Dream'; K-D on 3: 'It is thus a dream which she relates', on 5: 'Shulamith thus dreams'"
+  },
+  "content/books/song-of-songs/ideas/the-song-of-songs.json#00c4e0ed01": {
+    "sentence": "In the Mishnah, Rabbi Akiva says that all the Writings are holy, but the Song of Songs is the holy of holies.",
+    "names": ["Akiva"],
+    "verdict": "ok",
+    "sources": ["mishnah-yadayim-3-5"],
+    "note": "Sefaria Mishnah Yadayim 3:5: R. Akiva, 'all the writings are holy but the Song of Songs is the holy of holies'"
+  },
+  "content/books/song-of-songs/ideas/the-song-of-songs.json#339d4f81cc": {
+    "sentence": "From Origen on, Christian teachers such as Gregory of Nyssa and Bernard of Clairvaux read the bride as the church or the soul and the bridegroom as Christ.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-song-of-songs",
+      "churchlife-bernard-song",
+      "wikipedia-origen"
+    ],
+    "note": "WP Song: Christian reading began with Origen; Gregory of Nyssa's homilies, bride the soul and groom God; Church Life: Bernard, like readers since Origen, the Church as bride of Christ; WP Origen: bridegroom Logos, bride the soul"
+  },
+  "content/books/song-of-songs/ideas/the-song-of-songs.json#c6808b2202": {
+    "sentence": "Origen, in the 200s AD, read it as a wedding song between Christ and the church, or the Word and the soul. Rashi, in the 1000s, read every “Solomon” in it as God, the King to whom peace belongs.",
+    "names": ["Origen", "Rashi"],
+    "verdict": "fixed",
+    "sources": [
+      "christian-history-smith-origen-song",
+      "sefaria-rashi-song-1-1"
+    ],
+    "note": "Origen's Christ-and-church reading had no page in reach (WP Origen gives only Logos and soul). Added Warren Smith, Christian History 80 (2003): Origen calls it a marriage-song; bride the church or the soul, bridegroom Christ, the Word. Rashi half: Sefaria Rashi on Song 1:1, every Shlomo is the King to whom peace belongs"
+  },
+  "content/books/song-of-songs/ideas/the-song-of-songs.json#c7ffe799a7": {
+    "sentence": "The Targum and Rashi read it as a story of God and his people, from the exodus to the exile and the hope of redemption.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["posen-targum-song-of-songs", "sefaria-rashi-song-1-1"],
+    "note": "Posen: Targum reads the Song as a history of God and Israel, redemptions from Egypt, Babylon, and by the Messiah; Rashi 1:1: exile after exile, God promises to return"
+  },
+  "content/books/song-of-songs/reception.json#0285f6d35a": {
+    "sentence": "Origen",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["jerome-preface-origen-song"],
+    "note": "Heading; Jerome's preface on Origen's work on the Song"
+  },
+  "content/books/song-of-songs/reception.json#13bf2f4a8e": {
+    "sentence": "Origen of Alexandria wrote ten books on the Song and two sermons.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["jerome-preface-origen-song", "wikipedia-origen"],
+    "note": "Jerome's preface: Origen wrote ten volumes on the Song, and the two homilies Jerome translated; WP Origen: two homilies on Canticles"
+  },
+  "content/books/song-of-songs/reception.json#18d5ba7a02": {
+    "sentence": "Luther read the Song as praise and thanks to God for the gift of government.",
+    "names": ["Luther"],
+    "verdict": "fixed",
+    "sources": ["carty-luther-song"],
+    "note": "Was 'Luther set aside the readings about the soul ... good and peaceful government, with Solomon praising God for his kingdom': Carty's abstract (the openable part) says only 'a praise and thanksgiving to God for the gift of temporal government'. Now says just that"
+  },
+  "content/books/song-of-songs/reception.json#2e88e63964": {
+    "sentence": "Origen, whilst in his other books he has surpassed all others, has in the Song of Songs surpassed himself.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["jerome-preface-origen-song"],
+    "note": "Quote is word for word in Jerome's preface (st-takla, NPNF2 6)"
+  },
+  "content/books/song-of-songs/reception.json#3f51ec501f": {
+    "sentence": "Jarrett Carty notes that no one before or since has read it quite this way.",
+    "names": ["Carty"],
+    "verdict": "ok",
+    "sources": ["carty-luther-song"],
+    "note": "Carty abstract: Luther's political interpretation 'was unique in his age, and remains so in the history of biblical commentary'"
+  },
+  "content/books/song-of-songs/reception.json#4952e5497a": {
+    "sentence": "Jerome, preface to his translation of Origen’s homilies, AD 383",
+    "names": ["Jerome", "Origen"],
+    "verdict": "ok",
+    "sources": ["jerome-preface-origen-song"],
+    "note": "Preface to Origen's two homilies, written at Rome a.d. 383"
+  },
+  "content/books/song-of-songs/reception.json#687e7007bb": {
+    "sentence": "Rashi",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["sefaria-rashi-song-1-1"],
+    "note": "Heading; Rashi on Song 1:1"
+  },
+  "content/books/song-of-songs/reception.json#7ff7379934": {
+    "sentence": "Martin Luther",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["carty-luther-song"],
+    "note": "Heading; Carty's article on Luther's reading of the Song"
+  },
+  "content/books/song-of-songs/reception.json#e3cf0db71b": {
+    "sentence": "Rashi, the great teacher of Troyes in France, follows the rabbis: every “Solomon” in the Song means God, the King to whom peace belongs.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["sefaria-rashi-song-1-1", "wikipedia-rashi"],
+    "note": "Rashi 1:1 quotes the Rabbis (Shevuot 35b): every Shlomo is the King to whom peace belongs; WP Rashi: Troyes, northern France (added to the entry's sources)"
+  }
+}
