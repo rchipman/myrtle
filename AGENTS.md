@@ -18,7 +18,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ## Design rules
 
-Read docs/design-system/RULES.md before any UI work: every design call Rob has made, one line each, with why and how it is held. When Rob gives a design verdict, add or change its rule there in the same commit.
+Read docs/design-system/RULES.md before any UI work: every design call Rob has made, one line each, with why and how it is held. When Rob gives a design verdict, add or change its rule there in the same commit. Then read docs/design-system/PATTERNS.md: each job and the component that already does it. Reuse it; a new pattern is Rob's call, and a new component needs its line there or check:design fails.
 
 ## Working here
 

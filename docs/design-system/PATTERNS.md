@@ -1,0 +1,257 @@
+# Myrtle patterns
+
+For each job on screen, the component that already does it. Read this before any UI work, after [RULES.md](RULES.md): if a job below fits, use its component, and a mock's option A is always that reuse. Where a new design is needed, its notes say first why the reuse falls short.
+
+Every exported component under `src/components/shell`, `progress` and `myrtle` has a line in [Every component](#every-component); `npm run check:design` fails when one has none, so a new component lands with its line. /tfl/design-system renders the jobs below as its Patterns section, each linked to its live specimen there.
+
+Each job line: **the job**, what does it and in which file (under `src/components/`), `Pages:` where readers meet it, `Specimen:` its section on /tfl/design-system.
+
+## Jobs
+
+### Progress objects
+
+- **A progress object in a focus top bar**: `DonutBadge` (progress/deck-button.tsx), a small thing beside My Journey wearing a gilt donut of how much is done. A tap lifts the thing itself open in the middle of the screen, never a new panel: the deck (`DeckButton`, opens the `Spread` of progress/deck-shelf.tsx), the book (`BookButton`, opens `JourneyBook`, which lifts with `LiftBook` from passport/passport-modal.tsx onto `OpeningBook`), the passport (`PathPassportButton` in path/, opens `MiniPassport`). A new progress object is a DonutBadge that opens with LiftBook. Pages: /bible/[book]/[chapter], /path/[session], /paths/[path]. Specimen: #celebrations.
+- **How far along, as a bar**: `ProgressBar` (myrtle/progress-bar.tsx), xs to lg, ink for how far through, gilt for the way to an award; `MetaBar` (myrtle/meta-bar.tsx) is the hairline under a count caption; `Meter` (myrtle/book-progress.tsx) on a book's spine. Pages: everywhere. Specimen: #progress.
+- **How far along, on a thing the reader presses**: `Poppable` and `Popover` (progress/progress-pop.tsx), a card, spine or passport that opens a small card of how far and where to pick up. Pages: /journey. Specimen: #journey-page.
+- **A book's chapters, read or not**: `JourneyBook` (progress/journey-book.tsx), the leather book that lifts and opens on `OpenBook` pages, each chapter marked read, quizzed and reflected. Pages: /journey, /bible/[book]/[chapter]. Specimen: #books.
+- **Where the reader stands on a page**: `BookProgressLine` and `IdeaStatus` (progress/reading.tsx), one caption line; `ReadMark` for a read tick. Pages: /read/[book], /read/[book]/[idea]. Specimen: #book-page.
+
+### Modals and sheets
+
+- **A modal over the page, for something the reader owns**: `ModalDim` and `ModalClose` (progress/modal-chrome.tsx), the deck modal's chrome, worn by every My Journey modal; `LiftShell` (progress/lift-shell.tsx) when the thing lifts from where it lies on the page. Pages: /journey, /bible/[book]/[chapter], path steps. Specimen: #celebrations.
+- **More detail beside the reading**: the `SHEET` recipe (src/lib/ui.ts), a bottom sheet on a phone, with `SHEET_SIDE` for the right slide-out from 64rem: `SourcesSheet` (myrtle/sources-sheet.tsx), `LookItUp` (progress/look-it-up.tsx), `ReadingSettingsSheet` (myrtle/reading-settings.tsx). Pages: /read/[book]/open/[idea], /path/[session], /journey/review. Specimen: #aa.
+- **A picture seen whole**: `PictureLightbox` (myrtle/picture-lightbox.tsx), a round expand button opening the picture on `MODAL_BACKDROP` with its credit. Pages: every page with an outside picture. Specimen: #scenes.
+- **A hover card beside a chip**: `ChipHoverCard` (myrtle/chip-hover-card.tsx), placed by `placeBeside` (myrtle/edge-aware.tsx); a tap opens a bottom sheet. Mentions, Then & Now and dates all open through it. Pages: every reading page. Specimen: #hover-cards.
+- **A tooltip**: `Tip` and `TipLayer` (myrtle/tip.tsx), the one `data-tip` tooltip, in a portal; never `title`. Pages: everywhere. Specimen: #tooltips.
+- **Something folded away**: `Disclosure` (myrtle/disclosure.tsx), a native details and summary with a turning chevron (Go deeper, How do we know?). Pages: /deep-dives/[id], /path/[session], /four-gospels. Specimen: #small.
+- **Jump to a chapter or a book**: the Chapters sheet (bible/chapter-jump.tsx) and `BookJump` (myrtle/book-jump.tsx), one sheet on a book page and in the reader. Pages: /read/[book], /bible/[book]/[chapter]. Specimen: #jumps.
+
+### Celebrations and notices
+
+- **A big win**: `Celebrations` (progress/celebration.tsx) plays the one due: `BookCelebration`, `DeckCelebration`, `CardCelebration`, `PassportCelebration`, `StepStampCelebration`, `AwardLift`, each inside `LiftShell`: the thing rises, takes its mark, is set back. Pages: the reader, path steps, /journey. Specimen: #celebrations.
+- **A quiet note**: `NoteToast` (progress/celebration.tsx) on `PANEL_FLOATING`, 6 seconds with a timer bar, closed by `CloseButton`; never a dialog. Pages: everywhere. Specimen: #toasts.
+- **An inline note on the page**: `PANEL_INSET` (src/lib/ui.ts) with `CloseButton` when it can be dismissed. Pages: everywhere. Specimen: #panels.
+- **Gold that shines**: `FoilSheen` (progress/foil-sheen.tsx), the last child of anything gilt and earned. Pages: /journey. Specimen: #awards.
+
+### Cards
+
+- **A key idea's card**: `DeckCard` (progress/deck-card.tsx), face up once collected, face down (`CardBack`, myrtle/card-back.tsx) until then; never a greyed face. Pages: /journey, /read/[book]/open/[idea], path steps, the reader. Specimen: #cards.
+- **A key idea read a page at a time**: `IdeaCardFlow` (myrtle/idea-card-flow.tsx) inside `FocusCard` (myrtle/focus-card.tsx), each page an `IdeaPage` (myrtle/idea-page-parts.tsx). Pages: /read/[book]/open/[idea]. Specimen: #key-ideas.
+- **A card that opens a page**: `CARD_LINK` (src/lib/ui.ts), ending in "Open →" or a named action. Pages: home, /read, /paths. Specimen: #panels.
+- **A box of content**: `PANEL_RAISED`, `PANEL_INSET` or `PANEL_FLOATING` (src/lib/ui.ts), titled by `PANEL_HEADING`. Pages: everywhere. Specimen: #panels.
+- **A book, as the reader's own**: `BookCover` (progress/journey-row.tsx) in its `CoverFrame` with `FitTitle`; fanned three at a time by `CoverFan` (myrtle/cover-fan.tsx). Pages: /journey, home. Specimen: #book-covers.
+- **A book's deck lying closed**: `DeckShelf` and `Spread` (progress/deck-shelf.tsx). Pages: /journey, era pages. Specimen: #decks.
+
+### Path stops
+
+- **A path, stop by stop**: `PathBoard` (path/path-board.tsx), each stop a `StepStamp` (path/step-stamp.tsx) in a frame from the award family. Pages: /path, /paths/[path]. Specimen: #path-board.
+- **One step of a path**: `SessionSteps` (path/session-steps.tsx) inside `FocusCard`, its sources in `SourcesSheet`. Pages: /path/[session]. Specimen: #path-step.
+- **A path as a passport**: the passport `Cover` (passport/flip-passport.tsx), `PassportCard` (progress/journey-row.tsx) on My Journey. Pages: /journey, /paths. Specimen: #passports.
+
+### Sources and evidence
+
+- **A cite in the text**: `Footnote` and `Cited` (myrtle/footnote.tsx), ink numbers in the UI face; a run of three or more reads as one 7–12. Pages: every page with sources. Specimen: #chips.
+- **The sources a page rests on**: `SourcesList` (myrtle/sources-list.tsx), the list that ends every page; `IdeaSourcesPage` (myrtle/idea-sources-page.tsx) as the card reader's last page; `SourcesBrowser` (myrtle/sources-browser.tsx) on /sources. Pages: every page with sources. Specimen: #chips.
+- **How sure we are**: `CertaintyBadge` (myrtle/certainty-badge.tsx), icon, label and border by level, never colour; `ClaimLine` (myrtle/claim-line.tsx) for one claim with its badge and passage. Pages: idea pages, glossary, deep dives. Specimen: #chips.
+- **Scripture quoted**: `QuoteBlock` (myrtle/quote-block.tsx) under a `VerseRule` (myrtle/verse-rule.tsx) with the open book; words from outside the Bible are a `WorkQuoteBlock` (myrtle/work-quote.tsx), never the open book. Pages: every reading page. Specimen: #speech.
+
+### Names in the text
+
+- **A name the reader can look up**: `GlossChip` (myrtle/gloss-chip.tsx) in the reader, `MentionChip` (myrtle/mention-chip.tsx) in idea prose, `EntityChip` (myrtle/entity-chip.tsx) in a row of tags. Pages: every reading page. Specimen: #chips.
+- **A date or a measure, then and now**: `DateChip` (myrtle/date-chip.tsx) and `ThenNowChip` (myrtle/then-now-chip.tsx). Pages: every reading page. Specimen: #hover-cards.
+- **How to say a name**: `SayName` and `OriginalName` (myrtle/say-name.tsx). Pages: /glossary/[key]. Specimen: #glossary-pages.
+
+### Art frames
+
+- **A person's face**: `Portrait` (myrtle/portrait.tsx), always with its ring; `GodMark` (myrtle/god-mark.tsx) for God, and `DivineSeal` (myrtle/divine-seal.tsx) on God's and Jesus's. Pages: everywhere. Specimen: #portraits.
+- **A theme or a story's medallion**: `ThemeMedallion` (myrtle/theme-medallion.tsx), `RoundPic` (myrtle/round-pic.tsx). Pages: /read, /read/[book]. Specimen: #portraits.
+- **Myrtle's painted scene**: `SceneVignette` (myrtle/scene.tsx), the brushed rectangle that fades into the page, with `SceneCaption`. Pages: home, the reader, path steps. Specimen: #scenes.
+- **A picture from outside**: `OutsidePicture` with `PictureCredit` (myrtle/outside-picture.tsx), rounded, credited under it, with the lightbox button. Pages: deep dives, glossary, path steps. Specimen: #scenes.
+- **A faint sketch behind a heading or beside a page**: `EraSketch` (myrtle/era-sketch.tsx) behind a heading, `SideSketch` (myrtle/side-sketch.tsx) beside a page, `TestBackdrop` (progress/test-parts.tsx) on tests. Pages: /support, /sources, tests, toasts. Specimen: #side-sketch.
+- **A picture to come**: `PortraitPlaceholder` (myrtle/portrait.tsx) and the hatched slot of `BookCover` (myrtle/book-cover.tsx). Pages: wherever art is missing. Specimen: #dropcaps.
+
+### Empty and loading states
+
+- **Waiting for a page**: its page type's skeleton (`ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`, myrtle/skeletons.tsx), built from the atoms in myrtle/skeleton.tsx. Pages: every route's loading.tsx. Specimen: #skeletons.
+- **Waiting for the reader's progress**: `Loading` (myrtle/loading.tsx), the one loading line. Pages: /journey and progress panels. Specimen: #small.
+- **Nothing here**: `LostPage` (shell/lost-page.tsx) for a page that is gone; an empty list says so in one muted line with the way to fill it, in the panel it would fill. Pages: 404, empty lists. Specimen: #shell.
+
+### Controls
+
+- **An action**: `Button` or `ButtonLink` (myrtle/button.tsx), sm to lg or quiet; a lone action is filled. Pages: everywhere. Specimen: #buttons.
+- **Close or dismiss**: `CloseButton` (myrtle/close-button.tsx), sm or md. Pages: everywhere. Specimen: #close.
+- **One choice that is always set**: `Segmented` (myrtle/segmented.tsx); in settings, a `ChoiceRow` (myrtle/reading-settings.tsx). Pages: settings, the Atlas, the reader. Specimen: #switches.
+- **A filter or layer, on or off**: `FilterPill` (myrtle/filter-pill.tsx); a setting that is on or off is a `SwitchButton` (myrtle/reading-settings.tsx). Pages: /glossary, /sources, the Atlas. Specimen: #filters.
+- **A text link**: `Link` (myrtle/link.tsx) with `link-underline`. Pages: everywhere. Specimen: #small.
+- **A draft mark**: `DraftBadge` (myrtle/draft-badge.tsx), the `BADGE` pill. Pages: wherever content ships as a draft. Specimen: #small.
+
+### Headings and the frame
+
+- **A section title**: `SectionHeading` (myrtle/section-heading.tsx) over a `KICKER`; inside a panel `PANEL_HEADING`. Pages: book and era pages. Specimen: #headings.
+- **Jump between a page's sections**: `SectionNav` (myrtle/section-nav.tsx) on book and era pages, `SettingsNav` (myrtle/settings-nav.tsx) on Settings. Pages: /read/[book], /eras/[era], /journey/settings. Specimen: #book-page.
+- **The site's frame**: `SiteHeader`, `StoryRibbon`, `SiteFooter` (shell/); on a focus page `FocusBar` (shell/focus-bar.tsx) with `FocusJourneyBadge`. Pages: everywhere. Specimen: #shell.
+- **Back to the top of a long page**: `BackToTop` (shell/back-to-top.tsx). Pages: every long page. Specimen: #back-to-top.
+
+### Maps
+
+- **A place on a small map**: `PlaceMap` (myrtle/place-map.tsx); on a sheet, `SheetAtlas` (myrtle/sheet-atlas.tsx). Pages: /glossary/[key], the reader. Specimen: #glossary-pages.
+- **A world event's mark**: `EventMark` (myrtle/event-type-icon.tsx), the same on every map, sheet and date card. Pages: the Atlas, era pages, sheets. Specimen: #elsewhere.
+
+## Every component
+
+One line per file: its components, then the job. A component used for a job above is listed there too.
+
+### shell
+
+- `shell/back-to-top.tsx`: `BackToTop`. Back to top, on every long page.
+- `shell/breadcrumb.tsx`: `Breadcrumb`. A plain trail back up the Read hierarchy; the last item is the current page.
+- `shell/came-from.tsx`: `CameFromRecorder`. Records where a page was opened from, so its close button goes back there. Nothing to see.
+- `shell/escape-to.tsx`: `EscapeTo`. In focus mode, Escape goes where the top bar's X goes. Nothing to see.
+- `shell/focus-bar.tsx`: `FocusBar`. The focus-mode top bar: a way out, the page's progress, My Journey.
+- `shell/journey-badge.tsx`: `JourneyBadge`, `JourneyDataProvider`, `FocusJourneyBadge`. My Journey on every top bar: portrait, title, level ring; opens the journey menu.
+- `shell/journey-menu.tsx`: `JourneyMenuPanel`. What opens from the My Journey badge: where you stand, pick up, the most-used settings.
+- `shell/lost-page.tsx`: `LostPage`. The 404 page's body: what happened and three ways back.
+- `shell/nav-links.tsx`: `NavLinks`. The four doors in the header, quiet links with icons.
+- `shell/site-footer.tsx`: `SiteFooter`. The footer, two rows by importance.
+- `shell/site-header.tsx`: `SiteHeader`. The site header: letterhead, doors, My Journey.
+- `shell/story-ribbon.tsx`: `StoryRibbon`. The grand story's thin breadcrumb on every page, the reader's place marked.
+
+### progress
+
+- `progress/all-marks.tsx`: `AllMarks`. My Journey's notes and highlights, book by book.
+- `progress/award-badge.tsx`: `AwardBadge`. The award stamp for habits, in four tiers.
+- `progress/award-lifts.tsx`: `AwardLift`. Plays an award's celebration where it is earned, then marks it seen.
+- `progress/book-button.tsx`: `BookButton`. The book being read as a progress object in the reader's top bar; opens the book.
+- `progress/book-celebration.tsx`: `BookCelebration`. The celebration when a book is won: stamp or seal pressed in.
+- `progress/book-open.tsx`: `OpenBook`, `OpeningBook`. A book opened on its chapters; OpeningBook lifts it open with LiftBook.
+- `progress/card-celebration.tsx`: `CardCelebration`. The moment a card is earned.
+- `progress/card-face.tsx`: `FixedFace`. A key-idea card's face at one fixed size, to flip with its back.
+- `progress/celebration.tsx`: `Celebrations`, `ToastPreview`, `NoteToast`. Loads and plays the celebration due; the quiet note toast.
+- `progress/chapter-check.tsx`: `ChapterCheck`. A chapter's questions, one at a time (gating in Scholar).
+- `progress/collectible-card.tsx`: `CollectibleCard`. The key-idea card under its older name: DeckCard face up or down.
+- `progress/count-open.tsx`: `CountOpen`. Counts a page's opening for the usage awards. Nothing to see.
+- `progress/deck-button.tsx`: `DonutBadge`, `DeckButton`. The progress object's gilt donut; the little deck that opens its spread.
+- `progress/deck-card.tsx`: `DeckCard`. A key-idea card, the one card everywhere.
+- `progress/deck-celebration.tsx`: `DeckCelebration`. The celebration when a deck is complete.
+- `progress/deck-shelf.tsx`: `Spread`, `DeckShelf`. A deck opened into a hand; a book's deck lying closed.
+- `progress/foil-sheen.tsx`: `FoilSheen`. A foil card's sheen on anything gilt.
+- `progress/idea-start.tsx`: `IdeaStart`. The idea page's call to begin, or to pick up.
+- `progress/journal-parts.tsx`: `JournalReflections`, `JournalQuestions`. The journal's reflections and answered questions.
+- `progress/journey-book.tsx`: `JourneyBook`. A book as the reader's own: leather cover that lifts and opens on its chapters.
+- `progress/journey-row.tsx`: `Glance`, `CoverFrame`, `FitTitle`, `BookCover`, `ShelfBar`, `PassportCard`, `DeckCard`. My Journey's row: fans of decks, book covers and passports, each cover's framing and fitted title.
+- `progress/lift-shell.tsx`: `LiftShell`. The frame every celebration shares: dim, lift, play, set back.
+- `progress/look-it-up.tsx`: `LookItUp`. A pane of notes, highlights and the Bible during a review.
+- `progress/marks.tsx`: `CardMark`, `BookEmblem`. A collected card's corner mark; a book's round emblem.
+- `progress/modal-chrome.tsx`: `ModalDim`, `ModalClose`. The one chrome of every My Journey modal.
+- `progress/passport-celebration.tsx`: `PassportCelebration`. The celebration when a path is walked.
+- `progress/progress-pop.tsx`: `Poppable`, `Popover`. A thing that opens its progress when pressed.
+- `progress/quiz.tsx`: `QuestionCard`, `Quiz`. Questions one at a time, answered by tap or number key.
+- `progress/reading.tsx`: `ViewRecorder`, `ReadTracker`, `ReadMark`, `IdeaStatus`, `BookProgressLine`. Records reading; the read tick and the progress captions.
+- `progress/saved-echoes.tsx`: `SavedEchoes`. The journal's saved echoes with the reader's notes.
+- `progress/step-stamp-celebration.tsx`: `StepStampCelebration`. One step's stamp pressed into the passport.
+- `progress/test-parts.tsx`: `TestBackdrop`, `TestTally`, `TierStanding`. A test's faint backdrop, its tally and the tier it stands at.
+- `progress/usage-awards.tsx`: `UsageAwards`. The awards for using Myrtle: streaks, listening, notes.
+
+### myrtle
+
+- `myrtle/antique-chart.tsx`: `AntiqueChart`. An engraved sea chart drawn behind a map's window.
+- `myrtle/around-this-time.tsx`: `AroundThisTime`. The date card's one event from elsewhere, and Another.
+- `myrtle/art-settings.tsx`: `ArtSettingsControls`. The art settings on the Settings page.
+- `myrtle/art-swap.tsx`: `ArtSwap`. Swaps a picture tagged nudity for its swap when the reader hides them. Nothing of its own to see.
+- `myrtle/book-cover.tsx`: `BookCover`. A book's cover picture as a small framed thumbnail, hatched until it has one.
+- `myrtle/book-credits.tsx`: `BookCredits`. A book page's picture credits at its foot.
+- `myrtle/book-jump.tsx`: `BookJump`. A book overview's two ways in: chapters and key ideas.
+- `myrtle/book-progress.tsx`: `Meter`, `Jump`. A book's progress pieces on the spine card and the desk.
+- `myrtle/book-stamp.tsx`: `BookStamp`, `WaxSeal`, `BookAward`. A book's Explorer stamp and Scholar seal.
+- `myrtle/bookshelf.tsx`: `Bookshelf`. The Read shelf: 66 spines that slide up and open.
+- `myrtle/brand.tsx`: `Flower`, `SprigPaths`, `MyrtleMarkSmall`, `Letterhead`, `Lockup`. The brand marks, drawn inline in the theme's colours.
+- `myrtle/button.tsx`: `ButtonLink`, `Button`. The one pill button, as a link or a button.
+- `myrtle/card-back.tsx`: `CardBack`. A key-idea card from the back: painting, gilt frame, flower in glass.
+- `myrtle/card-deck.tsx`: `CardDeck`. The frame around an idea's cards.
+- `myrtle/card-pages.tsx`: `CardPagesContext`, `PagePill`. In the card reader, a pill that turns to another page.
+- `myrtle/certainty-badge.tsx`: `CertaintyBadge`. Certainty by icon, label and border.
+- `myrtle/chapter-text.tsx`: `ChapterMentions`, `ChapterText`. A chapter's text with its names marked.
+- `myrtle/chart-locator.tsx`: `ChartLocator`. A small locator chart: where a region sits.
+- `myrtle/chart-rose.tsx`: `Rose`. A small engraved compass rose.
+- `myrtle/chip-hover-card.tsx`: `ChipHoverCard`. The hover card beside a chip.
+- `myrtle/claim-line.tsx`: `ClaimLine`. One claim with its certainty and passage.
+- `myrtle/close-button.tsx`: `CloseButton`. The one X.
+- `myrtle/cover-fan.tsx`: `CoverFan`. Up to three book covers fanned.
+- `myrtle/date-chip.tsx`: `DateChip`, `DatedText`. A date in the prose with its Then & Now underline.
+- `myrtle/deck.tsx`: `Deck`. A book's deck back, its painting or a monogram.
+- `myrtle/disclosure.tsx`: `Disclosure`. The one fold: native details and summary.
+- `myrtle/divine-seal.tsx`: `DivineSeal`. The gold ring and flower on God's and Jesus's medallions.
+- `myrtle/draft-badge.tsx`: `DraftBadge`. The one draft mark.
+- `myrtle/drop-cap.tsx`: `DropCapParagraph`, `DropCapInitial`. Plain and illuminated drop caps.
+- `myrtle/edge-aware.tsx`: `EdgeAware`. The one placement for what floats beside its opener.
+- `myrtle/entity-chip.tsx`: `EntityChip`, `EntityRow`. A person, place, object or theme chip, alone or in a row.
+- `myrtle/era-marks.tsx`: `EraMark`. Each era's line mark, for the card back's diamond.
+- `myrtle/era-sketch.tsx`: `EraSketch`. An era's faint sketch behind a heading.
+- `myrtle/event-sheet.tsx`: `EventSheetPage`. A world event's sheet: hero, five Ws, map.
+- `myrtle/event-type-icon.tsx`: `EventTypeIcon`, `EventMark`. A world event's type icon and its map mark.
+- `myrtle/filter-pill.tsx`: `FilterPill`. A filter or layer, on or off.
+- `myrtle/focus-card.tsx`: `FocusCard`. The frame for an idea read as a card and a path step.
+- `myrtle/focus-start.tsx`: `FocusStart`. The way back into focus mode from a book's overview.
+- `myrtle/footnote.tsx`: `Footnote`, `Footnotes`, `Cited`. Cite numbers and runs, lighting their Sources rows.
+- `myrtle/gloss-chip.tsx`: `GlossChip`. A marked word in the reader, when marks are on.
+- `myrtle/glossary-browser.tsx`: `GlossaryBrowser`. The glossary list: search, filters, A to Z.
+- `myrtle/god-mark.tsx`: `GodMark`. God's mark where a person has a portrait: a hand from the clouds.
+- `myrtle/growing-sprig.tsx`: `GrowingSprig`. The sprig that grows as a reward.
+- `myrtle/hover-facts.tsx`: `HoverFacts`. The two or three facts a hover card lifts from a sheet.
+- `myrtle/idea-card-flow.tsx`: `IdeaCardFlow`. A key idea read as one card, a page at a time.
+- `myrtle/idea-cards.tsx`: `IdeaFurther`, `IdeaCards`. An idea's cards and its Go further.
+- `myrtle/idea-neighbour.tsx`: `IdeaNeighbour`. The previous or next idea at an idea page's foot.
+- `myrtle/idea-page-parts.tsx`: `IdeaPage`, `PagePicture`. One page of an idea card, words first.
+- `myrtle/idea-sources-page.tsx`: `IdeaSourcesPage`. The card reader's sources page.
+- `myrtle/kofi-button.tsx`: `KofiButton`. The one way to tip.
+- `myrtle/link.tsx`: `Link`. Myrtle's link, prefetching on intent.
+- `myrtle/loading.tsx`: `Loading`. The one loading line.
+- `myrtle/mark-glyph.tsx`: `MarkGlyph`. A marked name's glyph.
+- `myrtle/mention-button.tsx`: `MentionEntries`, `MentionButton`. A name in the reader's prose that opens its panel entry.
+- `myrtle/mention-chip.tsx`: `MentionChip`, `MentionCards`. A name in idea prose with a dashed underline and hover card.
+- `myrtle/mention-entry.tsx`: `MentionEntry`. A name's entry in the reader's side panel.
+- `myrtle/meta-bar.tsx`: `MetaBar`. The hairline under a count caption.
+- `myrtle/mode-setting.tsx`: `ModeSetting`. Explorer or Scholar, on Settings.
+- `myrtle/name-setting.tsx`: `NameSetting`. What Myrtle calls the reader.
+- `myrtle/open-on-hash.tsx`: `OpenOnHash`. Opens the folds around a linked element. Nothing to see.
+- `myrtle/ornament.tsx`: `Sprig`, `SprigDivider`, `RuledHeading`. The small sprig, a sprig divider and a ruled heading.
+- `myrtle/outside-picture.tsx`: `OutsidePicture`, `PictureCredit`. An outside picture, rounded and credited.
+- `myrtle/passage-reader.tsx`: `PassageReader`. Read the full passage, inline.
+- `myrtle/picture-lightbox.tsx`: `PictureLightbox`. A picture expanded to the whole screen.
+- `myrtle/place-map.tsx`: `PlaceMap`. A small map of a place in its era.
+- `myrtle/portrait.tsx`: `Portrait`, `PortraitPlaceholder`. A ringed portrait, medallion or bust; the hatched slot.
+- `myrtle/progress-bar.tsx`: `ProgressBar`. The one bar.
+- `myrtle/prose-text.tsx`: `ProseText`. An idea paragraph with its key phrase and dialogue set.
+- `myrtle/quiz-choice.tsx`: `QuizChoice`. An answer's states without colour.
+- `myrtle/quote-block.tsx`: `QuoteBlock`, `QuoteStack`, `QuoteDivider`, `ListenButton`. Scripture quoted, stacked and heard.
+- `myrtle/reading-desk.tsx`: `ReadingDesk`. The Read page's desk: the book last read and the others started.
+- `myrtle/reading-settings.tsx`: `ChoiceRow`, `Switch`, `SwitchButton`, `TextSizeStepper`, `ReadingSettingsControls`, `Preview`, `ReadingSettingsSheet`, `SettingsSheet`, `ReadingSettings`. The settings rows, the one switch, text size, and the reading settings sheet.
+- `myrtle/reading-surface.tsx`: `ReadingSurface`. Applies the reader's Reading Settings to what it wraps.
+- `myrtle/rolodex.tsx`: `Rolodex`. The turning line of books and eras.
+- `myrtle/round-pic.tsx`: `RoundPic`. A story's medallion in a gilt ring.
+- `myrtle/say-name.tsx`: `SpeakButton`, `SayName`, `OriginalName`. How to say a name, and the original.
+- `myrtle/scene-preview.tsx`: `ScenePreview`. A generated picture on /generated-art that opens whole.
+- `myrtle/scene.tsx`: `SceneVignette`, `SceneCaption`. A painted hero scene and its caption.
+- `myrtle/section-heading.tsx`: `SectionHeading`. A page's section title.
+- `myrtle/section-nav.tsx`: `SectionNav`. A book or era page's sticky section bar.
+- `myrtle/segmented.tsx`: `Segmented`. One choice from a few.
+- `myrtle/settings-nav.tsx`: `SettingsNav`. The Settings page's contents.
+- `myrtle/sheet-atlas.tsx`: `SheetAtlas`. A sheet's map of the places around it.
+- `myrtle/sheet-extras.tsx`: `SheetStats`, `SheetCallout`. A sheet section's quick facts and callout.
+- `myrtle/sheet-rail.tsx`: `SheetRail`. A sheet's right-hand rail: contents and related links.
+- `myrtle/side-sketch.tsx`: `SideSketch`. A page beside a tall sketch.
+- `myrtle/skeleton.tsx`: `SkLine`, `SkBlock`, `SkCircle`, `SkPill`, `Skeleton`, `SkHeading`, `SkParagraph`, `SkCard`, `SkRow`, `SkVerses`, `SkChoices`. The skeleton atoms.
+- `myrtle/skeletons.tsx`: `ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`. One skeleton per page type.
+- `myrtle/sound-library.tsx`: `SoundLibrary`. The sounds page's player.
+- `myrtle/sources-browser.tsx`: `SourcesBrowser`. The sources index.
+- `myrtle/sources-list.tsx`: `SourcesList`. The Sources list that ends every page.
+- `myrtle/sources-sheet.tsx`: `SourcesSheet`. An idea's sources in a sheet.
+- `myrtle/speech-text.tsx`: `SpeechText`. Scripture with the words of God and Jesus set in their gold.
+- `myrtle/text-note.tsx`: `TextNoteMark`. A Did you know? note on a debated passage.
+- `myrtle/theme-medallion.tsx`: `ThemeMedallion`, `Medallion`. A theme's medallion.
+- `myrtle/theme-toggle.tsx`: `ThemeToggle`. Parchment, Ink or follow the system.
+- `myrtle/then-now-chip.tsx`: `ThenNowChip`, `SheetClose`. A Then & Now chip; the close on its sheet.
+- `myrtle/tip.tsx`: `TipLayer`, `Tip`. The one tooltip.
+- `myrtle/translation-switch.tsx`: `SiteTranslationSwitch`, `TranslationSwitch`. BSB or KJV.
+- `myrtle/verse-rule.tsx`: `VerseRule`, `VerseLink`. The rule over a quote with its kind's icon.
+- `myrtle/work-quote.tsx`: `WorkQuoteBlock`. Words quoted from outside the Bible.

@@ -40,6 +40,8 @@ import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { ThemeToggle } from "@/components/myrtle/theme-toggle";
 import { allPortraits } from "@/lib/art";
+import { DosAndDonts } from "./dos";
+import { Patterns } from "./patterns";
 import { allScenes } from "@/lib/scenes";
 import { fallbackPortrait } from "@/lib/card-art";
 import { claimSourceIds } from "@/lib/content/read";
@@ -194,6 +196,18 @@ const TYPE_SCALE: Array<[string, string, string]> = [
 
 /** [id, sidebar label, rating, review note] */
 const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
+  [
+    "patterns",
+    "Patterns: the job, the component",
+    "keep",
+    "From docs/design-system/PATTERNS.md: reuse before building.",
+  ],
+  [
+    "dos",
+    "Dos and don’ts",
+    "keep",
+    "From RULES.md: each rule with a look, right beside wrong.",
+  ],
   [
     "brand",
     "Brand",
@@ -442,6 +456,7 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
 
 /** The sidebar and the page, by page template: shared pieces first (Rob, 2026-12-13). Every SECTIONS id sits in exactly one group. */
 const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
+  ["Before you build", ["patterns", "dos"]],
   [
     "Everywhere: frame & controls",
     [
@@ -656,6 +671,31 @@ export default function DesignPage() {
         </nav>
 
         <div className="space-y-16">
+          <h2
+            id="group-patterns"
+            className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"
+          >
+            Before you build
+          </h2>
+
+          <Section
+            id="patterns"
+            title="Patterns"
+            note="Each job a builder meets, the component that already does it and the pages it shows on. Reuse before building; a new pattern is Rob’s call. Every component under shell, progress and myrtle has its line in PATTERNS.md, or check:design fails."
+            height={1600}
+          >
+            <Patterns />
+          </Section>
+
+          <Section
+            id="dos"
+            title="Dos and don’ts"
+            note="A rule from RULES.md that has a look, built both ways from the real components: the Do keeps it, the Don’t breaks it on purpose. The rule and its why are read from RULES.md. Shown in the page’s theme; the toggle above swaps it."
+            height={2400}
+          >
+            <DosAndDonts />
+          </Section>
+
           <h2
             id="group-0"
             className="border-t border-rule pt-6 font-ui text-xs tracking-widest text-ink-muted uppercase"

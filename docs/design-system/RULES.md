@@ -1,6 +1,6 @@
 # Myrtle design rules
 
-Draft (design-rule-book, 2026-12-15). Every design call Rob has made, in one place, so that design quality holds while builders work alone. Read this before any UI work. When Rob gives a design verdict, add or change its rule here in the same commit as the work.
+Draft (design-rule-book, 2026-12-15). Every design call Rob has made, in one place, so that design quality holds while builders work alone. Read this before any UI work, then [PATTERNS.md](PATTERNS.md) for the component that already does the job. When Rob gives a design verdict, add or change its rule here in the same commit as the work.
 
 Each line: the rule. *Why* it holds. *From:* where it came from (DECISIONS = docs/DECISIONS.md, README = this folder's README.md, memory = Claude's old per-repo notes, sorted on 2026-12-15 into this file, DECISIONS, STYLE_GUIDE, ILLUSTRATION_GUIDE and ~/Projects/tfl/memory/myrtle, so the rule line here is now the record; status = the item in status.yaml). **Held by:** `check` (a machine test fails when it breaks, named), `review` (the design review agent looks for it in the pictures) or `eye` (only Rob can judge).
 
