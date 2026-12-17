@@ -15,6 +15,7 @@ export function Disclosure({
   className,
   defaultOpen = false,
   depth,
+  flat = false,
 }: {
   title: ReactNode;
   /** Small muted text after the title, e.g. "3 claims". */
@@ -27,14 +28,26 @@ export function Disclosure({
    * the Bible (see components/path/depth-defaults.tsx).
    */
   depth?: "deeper";
+  /** No panel of its own: inside a slide, which is the card already (never a
+   * card within a card, Rob 2026-12-17). A hairline above and below instead. */
+  flat?: boolean;
 }) {
   return (
     <details
       open={defaultOpen}
       data-depth={depth}
-      className={cn(cn(PANEL_RAISED, "group font-sans"), className)}
+      className={cn(
+        "group font-sans",
+        flat ? "border-y border-rule" : PANEL_RAISED,
+        className,
+      )}
     >
-      <summary className="flex cursor-pointer list-none items-center gap-2.5 rounded-xl px-4 py-3 text-[0.9375rem] font-medium marker:hidden hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
+      <summary
+        className={cn(
+          "flex cursor-pointer list-none items-center gap-2.5 rounded-xl py-3 text-[0.9375rem] font-medium marker:hidden hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden",
+          !flat && "px-4",
+        )}
+      >
         <ChevronDown
           aria-hidden
           className="size-4 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none"
@@ -46,7 +59,9 @@ export function Disclosure({
           </span>
         )}
       </summary>
-      <div className="border-t border-rule px-4 py-4">{children}</div>
+      <div className={cn("border-t border-rule py-4", !flat && "px-4")}>
+        {children}
+      </div>
     </details>
   );
 }

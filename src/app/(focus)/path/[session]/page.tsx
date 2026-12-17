@@ -64,8 +64,6 @@ import { questionKey } from "@/lib/progress/rules";
 import { eraSceneId, sceneSrc } from "@/lib/scenes";
 import { ideaPictures } from "@/lib/idea-art";
 import { ERAS } from "@/lib/story";
-import { CARD } from "@/lib/ui";
-import { cn } from "@/lib/cn";
 import { backdropOf } from "@/components/myrtle/art-swap";
 import { prerenderFew } from "@/lib/prerender";
 
@@ -465,7 +463,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             backdrop: sceneArt,
             title: "Where it happened",
             content: (
-              <div className={cn(CARD, "space-y-(--space-4)")}>
+              <div className="space-y-(--space-4)">
                 <p className="font-reading text-lg leading-relaxed">
                   {seeIt.caption}
                 </p>
@@ -486,6 +484,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 {seeIt.ref && (
                   <PassageReader
                     refs={[seeIt.ref]}
+                    flat
                     idPrefix={`${session.id}-see`}
                   />
                 )}
@@ -503,7 +502,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             content: fact ? (
               <FactSpotlight view={factView(fact)} />
             ) : (
-              <div className={CARD}>
+              <div>
                 <p className="type-kicker text-ink">
                   {entityView!.kind === "theme"
                     ? "A theme to follow"
@@ -622,7 +621,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
 
 function FactSpotlight({ view }: { view: ReturnType<typeof factView> }) {
   return (
-    <div className={CARD}>
+    <div>
       <p className="flex flex-wrap items-center gap-2 type-kicker text-ink">
         {view.title} <CertaintyBadge level={view.certainty} compact />
       </p>

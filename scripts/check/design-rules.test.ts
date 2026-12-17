@@ -162,6 +162,16 @@ export function A() {
     ).toEqual([]);
     expect(rules("src/a.tsx", `<Portrait id="moses" size={32} />`)).toEqual([]);
   });
+  it("card-in-slide: a panel recipe in a Path step's content", () => {
+    const slide = "src/components/path/session-parts.tsx";
+    expect(rules(slide, `<div className={cn(CARD, "max-w-xl")}>`)).toEqual([
+      "card-in-slide",
+    ]);
+    expect(rules(slide, `<div className="border-t border-rule">`)).toEqual([]);
+    expect(
+      rules("src/components/home/path-card.tsx", `<div className={CARD}>`),
+    ).toEqual([]);
+  });
   it("never fires inside a comment", () => {
     expect(
       rules(

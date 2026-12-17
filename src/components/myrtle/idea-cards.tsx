@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Fragment, type ReactNode } from "react";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
-import { getPassage, passageText, quoteSegments } from "@/lib/bible/text-core";
+import { passageText, quoteSegments } from "@/lib/bible/text-core";
 import {
   isWorkQuote,
   type AnyQuote,
@@ -30,7 +30,6 @@ import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
 import { SourcesList } from "./sources-list";
 import { evidenceOrder, type Notes } from "@/lib/content/footnotes";
-import { speechLegend } from "./speech-text";
 
 export type IdeaCardsProps = {
   /** A book's idea, or a Beyond idea whose quotes may come from outside the Bible. */
@@ -92,12 +91,6 @@ export const hasFurther = (idea: IdeaCardsProps["idea"]) =>
   idea.deeper.length > 0 ||
   idea.claims.length > 0;
 
-/** The passages show the words of Jesus in gold. */
-const speaks = (idea: IdeaCardsProps["idea"]) =>
-  idea.whereToRead.some(
-    (r) => isValidRef(r) && getPassage("BSB", r).some((v) => v.wj?.length),
-  );
-
 /**
  * An idea's Go further on its own, outside the deck: on the Path it opens
  * after the idea's checkpoint, once the card is earned.
@@ -134,7 +127,6 @@ export function IdeaFurther({
       }
       sources={sources}
       notes={notes}
-      legend={speaks(idea)}
     />
   );
 }
@@ -172,9 +164,6 @@ export function IdeaCards({
   const quoteSegs = idea.quotes.map((q) =>
     isWorkQuote(q) ? undefined : quoteSegments(q),
   );
-  // The passages show the words of Jesus in gold; if any do, say so by them.
-  // (A quote card with gold carries its own key: see QuoteBlock.)
-  const passagesSpeak = speaks(idea);
   const images = assignCardImages(cards, art);
 
   const body = (i: number) =>
@@ -265,7 +254,6 @@ export function IdeaCards({
             deeper={deeper}
             sources={sources}
             notes={notes}
-            legend={passagesSpeak}
           />
         );
     }
@@ -327,7 +315,6 @@ function GoFurther({
   deeper,
   sources,
   notes,
-  legend,
   open = false,
   pictures = [],
 }: {
@@ -340,8 +327,6 @@ function GoFurther({
   deeper: (i: number) => ReactNode;
   sources: Source[];
   notes?: Notes;
-  /** Show the key to the gold: a passage has words of Jesus. */
-  legend: boolean;
 }) {
   const h = (s: string) => `${idPrefix}-${s}`;
   const H = nested ? "h4" : "h2";
@@ -368,11 +353,6 @@ function GoFurther({
               Where to read
             </h3>
             <PassageReader refs={idea.whereToRead} open />
-            {legend && (
-              <p className="mt-3 font-ui text-xs text-ink-muted">
-                {speechLegend(["jesus"])}
-              </p>
-            )}
           </section>
         )}
         {idea.deeper.length > 0 && (
@@ -427,11 +407,6 @@ function GoFurther({
             Where to read
           </Sub>
           <PassageReader refs={idea.whereToRead} idPrefix={idPrefix} />
-          {legend && (
-            <p className="mt-2 font-ui text-xs text-ink-muted">
-              {speechLegend(["jesus"])}
-            </p>
-          )}
         </section>
       )}
       {(idea.deeper.length > 0 || idea.claims.length > 0) && (

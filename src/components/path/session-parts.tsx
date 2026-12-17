@@ -35,7 +35,6 @@ import {
 import { dueReviewsFor, questionKey } from "@/lib/progress/rules";
 import { markSeen, recordView, saveReflection } from "@/lib/progress/store";
 import { usePath, usePathProgress } from "./path-context";
-import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 /** The card's moment, loaded only when one is due, so the cards and the
@@ -635,7 +634,7 @@ export function NextStep({
           whenever you like.
         </p>
         {back && (
-          <div className={cn(CARD, "max-w-xl")}>
+          <div className="max-w-xl border-t border-rule pt-(--space-4)">
             <p className="type-kicker text-ink">
               Back on the road · Step {back.n} · {back.era}
             </p>
@@ -677,7 +676,7 @@ export function NextStep({
       )}
 
       {next && (
-        <div className={cn(CARD, "max-w-xl")}>
+        <div className="max-w-xl border-t border-rule pt-(--space-4)">
           <p className="type-kicker text-ink">
             Next · Step {next.n} · {next.era}
           </p>
@@ -699,8 +698,7 @@ export function NextStep({
                 <Link
                   href={o.href}
                   className={cn(
-                    CARD,
-                    "group block hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+                    "group block border-t border-rule pt-(--space-3) hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
                   )}
                 >
                   <span className="flex items-baseline justify-between gap-(--space-3)">

@@ -15,6 +15,7 @@ import { QuoteBlock } from "./quote-block";
 export function PassageReader({
   refs,
   open = false,
+  flat = false,
 }: {
   refs: string[];
   /** Kept for callers; no longer needed now the switch is site-wide. */
@@ -22,6 +23,8 @@ export function PassageReader({
   /** Laid out open, each passage under its reference, not folded away
    * (the Path's Go further sheet, Rob 2026-12-13). */
   open?: boolean;
+  /** Folded away without a panel of its own, inside a slide. */
+  flat?: boolean;
 }) {
   return (
     <ul className={open ? "space-y-6" : "space-y-2"}>
@@ -48,6 +51,7 @@ export function PassageReader({
                 </span>
               }
               hint={label}
+              flat={flat}
             >
               {text}
             </Disclosure>

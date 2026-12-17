@@ -32,12 +32,25 @@ export const RULES = {
     rule: "A lone or leading action is the filled pill; the outlined pill only beside a filled one.",
     section: "Buttons and controls",
   },
+  "card-in-slide": {
+    rule: "Never a card within a card: a focus slide is the card, so its content sits on it, divided by space or a hairline, never in a panel of its own.",
+    section: "Layout and spacing",
+  },
   "portrait-no-ring": {
     rule: "Portrait medallions always wear the ring, never the fade.",
     section: "Art and portraits",
   },
 } as const;
 export type RuleId = keyof typeof RULES;
+
+/** Files whose content is laid on a focus slide (a Path step): no panels in them. */
+const SLIDE_FILES = [
+  "src/app/(focus)/path/[session]/page.tsx",
+  "src/components/path/session-parts.tsx",
+  "src/components/path/session-steps.tsx",
+];
+const PANEL_RECIPE =
+  /\b(?:CARD|CARD_LINK|PANEL_RAISED|PANEL_INSET|PANEL_FLOATING)\b/;
 
 /** Files that define the tokens: raw values are their job. */
 export const TOKEN_FILES = [
@@ -193,6 +206,12 @@ export function scan(path: string, raw: string): Finding[] {
     if (SPACING.some((r) => r.test(l))) add("raw-spacing", i + 1, l);
   });
   if (css) return found;
+
+  // a panel recipe inside a focus slide's content
+  if (SLIDE_FILES.includes(path))
+    lines.forEach((l, i) => {
+      if (PANEL_RECIPE.test(l)) add("card-in-slide", i + 1, l);
+    });
 
   // title= on a DOM element (or a component that passes it to one)
   for (const m of src.matchAll(/<([A-Za-z][\w.-]*)(?=[\s/>])/g)) {
