@@ -17,17 +17,38 @@
     {
       "text": "The army of Persia and Media and its princes came to the king's feast, and its laws could not be repealed.",
       "certainty": "scripture",
-      "refs": ["Esth 1:3", "Esth 1:19"]
+      "refs": ["Esth 1:3", "Esth 1:19"],
+      "section": "events"
     },
     {
       "text": "Mordecai's deeds were written in the Book of the Chronicles of the Kings of Media and Persia.",
       "certainty": "scripture",
-      "refs": ["Esth 10:2"]
+      "refs": ["Esth 10:2"],
+      "section": "events"
     },
     {
       "text": "Media lay in the Zagros Mountains of northwestern Iran, with Ecbatana, modern Hamadan, as its capital. Cyrus the Great took it in about 550 BC, and the Persian kings later spent their summers there.",
       "certainty": "consensus",
-      "sources": ["wikipedia-medes"]
+      "sources": ["wikipedia-medes"],
+      "section": "today"
+    },
+    {
+      "text": "How large and how united the Median kingdom was before Cyrus is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-medes"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "A great kingdom",
+          "text": "The older view, built on Herodotus, sees a Median state founded by Deioces that, under Cyaxares and Astyages, ruled all of western Iran and beyond.",
+          "sources": ["wikipedia-medes"]
+        },
+        {
+          "label": "A loose league",
+          "text": "A recent reassessment, including Mario Liverani's The Rise and Fall of Media (2003), doubts Herodotus' account; some specialists suggest there never was a powerful Median kingdom.",
+          "sources": ["wikipedia-medes"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -41,5 +62,127 @@
     "confidence": "likely",
     "sources": ["wikipedia-medes"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Media was the land of the Medes, in the Zagros Mountains of what is now western Iran. Its capital was Ecbatana, today's city of Hamadan.[^wikipedia-medes][^wikipedia-ecbatana] The Medes helped Babylon bring down Assyria, and then Cyrus joined them to Persia, so the Bible often speaks of “the Medes and Persians” together (Daniel 5:28). The phrase “the law of the Medes and Persians, which cannot be repealed” (Daniel 6:8) comes from this partnership."
+      ],
+      "today": [
+        "Media was a land and a people, not a single town, so there is nothing called Media today. Its heartland lies in western Iran, around Hamadan, Malayer and Kangavar, an area scholars call the “Median triangle”.[^wikipedia-medes] Under the Persian kings it reached as far as today's Iranian Azerbaijan and Iranian Kurdistan.[^wikipedia-media-region]",
+        "Its old capital, Ecbatana, lies under Hamadan, a city of 554,406 people in 2016, about 360 km southwest of Tehran.[^wikipedia-hamadan] The mound of Tepe Hegmataneh in the city keeps the ancient name.[^wikipedia-ecbatana]"
+      ],
+      "size": [
+        "Media's size changed with its power. In the 8th century BC the Assyrian king Sargon II listed at least 55 Median chiefdoms, each with its own ruler.[^wikipedia-medes] By the 7th century BC the Medes ruled all of western Iran and some other lands, though how far their rule reached is not known.[^wikipedia-medes]",
+        "Under Darius I, Media proper was the eleventh tax district, or satrapy, and its northern lands the eighteenth.[^wikipedia-media-region] Ecbatana's mound alone covers about 35 to 40 ha.[^wikipedia-ecbatana]"
+      ],
+      "setting": [
+        "Media was high country. The Zagros Mountains bounded it on the west and northwest, the salt desert of the Dasht-e Kavir lay to the east, and Elam lay to the south.[^wikipedia-media-region] Hamadan stands at about 1,850 m, in the foothills of Mount Alvand, which rises to 3,574 m.[^wikipedia-hamadan]",
+        "Winters are cold and snowy, with temperatures that can fall below −30 °C.[^wikipedia-hamadan] The Persian and later the Parthian kings used Ecbatana as a summer capital.[^wikipedia-ecbatana] An ancient road linked Babylon with Ecbatana through these mountains, and Darius carved his great inscription about 100 m up a cliff beside it, at Behistun.[^wikipedia-behistun-inscription]"
+      ],
+      "rulers": [
+        "The Medes first appear in Assyrian records in the 9th century BC; Shalmaneser III attacked a land called Amadaya, Media, in 834 BC.[^wikipedia-medes] Assyria raided them for more than a century and set up forts there in 716 BC.[^wikipedia-medes] Greek tradition gives a line of Median kings: Deioces, Phraortes, Cyaxares and Astyages, with a time of Scythian rule before Cyaxares.[^wikipedia-medes][^wikipedia-cyaxares]",
+        "Cyaxares ruled from about 625 to 585 BC, and Astyages after him until about 550 BC.[^wikipedia-cyaxares][^wikipedia-medes] Cyrus of Persia revolted against Astyages in 553 BC and captured him in 550 BC.[^wikipedia-medes][^livius-abc-7-nabonidus-chronicle] From then on Media was part of the Persian empire, though Medes kept a place of honour beside the Persians.[^wikipedia-medes]",
+        "After Alexander conquered it in 330 BC, the north became Atropatene and the south passed to the Seleucid kings. The Parthians took it in about 150 BC, and the Sasanians in AD 226.[^wikipedia-media-region] How strong the Median kingdom really was is debated.[^wikipedia-medes]"
+      ],
+      "history": [
+        "Herodotus tells that Deioces united the Medes and had Ecbatana built as his capital, with seven rings of walls, each a different colour, the inner two coated in silver and gold.[^wikipedia-ecbatana] Historians treat this account with caution and date the real Median state to Cyaxares or later.[^wikipedia-medes]",
+        "Under Cyaxares the Medes and Babylon together brought down Assyria. They took Nineveh after a three-month siege in 612 BC, and Harran in 610 BC.[^wikipedia-cyaxares][^wikipedia-fall-of-nineveh] In 585 BC, after five years of war with Lydia, a battle was stopped by a solar eclipse, and the peace was sealed when Astyages married the Lydian princess Aryenis.[^wikipedia-cyaxares][^perseus-herodotus-1-74]",
+        "When Darius I took the Persian throne in 522 BC, revolts broke out across the empire.[^wikipedia-behistun-inscription] A Mede named Fravartish claimed descent from Cyaxares and led a revolt. Darius' generals defeated him, and he was put to death at Ecbatana, as Darius recorded on the Behistun cliff.[^wikipedia-media-region][^wikipedia-behistun-inscription]"
+      ],
+      "events": [
+        "Genesis lists Madai, the Hebrew name for Media, among the sons of Japheth (Genesis 10:2). When Assyria took Samaria, its king settled the Israelites “in Halah, in Gozan by the Habor River, and in the cities of the Medes” (2 Kings 17:6).",
+        "The prophets saw the Medes as God's tool against Babylon: “Behold, I will stir up against them the Medes” (Isaiah 13:17), and “The LORD has aroused the spirit of the kings of the Medes, because His plan is aimed at Babylon” (Jeremiah 51:11). On the night of Belshazzar's feast Daniel read the writing on the wall: “your kingdom has been divided and given over to the Medes and Persians” (Daniel 5:28). Babylon fell to Cyrus in 539 BC.[^wikipedia-fall-of-babylon]",
+        "Daniel then names “Darius the Mede” as receiving the kingdom (Daniel 5:31). Who he was is debated, since no Darius the Mede is known outside the Bible.[^wikipedia-darius-the-mede] In Daniel's vision, “The two-horned ram that you saw represents the kings of Media and Persia” (Daniel 8:20).",
+        "When the rebuilding of the temple was challenged, a scroll with Cyrus's decree “was found in the fortress of Ecbatana, in the province of Media” (Ezra 6:2). In Esther the king's feast drew “the military leaders of Persia and Media” (Esther 1:3), and his decrees were set in “the laws of Persia and Media so that it cannot be repealed” (Esther 1:19). Medes were in Jerusalem at Pentecost (Acts 2:9)."
+      ],
+      "people": [
+        "The Median kings Cyaxares and Astyages are not named in the Bible, but their deeds shape its story: the fall of Nineveh, which Nahum foretold (Nahum 1:1), and the rise of Cyrus.[^wikipedia-fall-of-nineveh][^wikipedia-astyages] Herodotus makes Cyrus the grandson of Astyages, a claim modern scholars generally reject.[^wikipedia-astyages]",
+        "In the Bible, the one named Mede is “Darius son of Xerxes, a Mede by descent” (Daniel 9:1), whose identity is debated.[^wikipedia-darius-the-mede] Herodotus names the Magi as one of the six tribes of the Medes, a caste of priests.[^wikipedia-medes]"
+      ],
+      "stood": [
+        "Ecbatana was a royal city. Herodotus pictured its seven painted walls; Polybius, writing later, said it had no walls but a palace and a built-up citadel.[^wikipedia-ecbatana] In Darius I's day its fortress held royal records, where the scroll of Ezra 6:2 was found.[^wikipedia-ecbatana] Its name in Old Persian, Hagmatāna, means “the place of gathering.”[^wikipedia-ecbatana]",
+        "At Tepe Nush-i Jan, 14 km west of Malayer, stood a religious building of about 750 BC, and at Godin Tepe, 13 km east of Kangavar, a fortified palace.[^wikipedia-medes]"
+      ],
+      "daily-life": [
+        "The Medes lived under many local chiefs, and their wealth was in animals. Assyrian kings counted it among their spoil: Tiglath-Pileser III claimed 5,000 horses, with people, oxen, sheep and goats, from one campaign in 738 BC.[^wikipedia-medes]",
+        "The Medes spoke Median, an Old Iranian language close to Old Persian. No Median text has been found, but Median words survive inside Old Persian inscriptions.[^wikipedia-medes] Whether their religion was Zoroastrian or older is debated.[^wikipedia-medes]"
+      ],
+      "archaeology": [
+        "Much of what is known of the Medes comes from Assyrian, Babylonian, Persian and Greek writings, because few Median sites have been dug.[^wikipedia-medes] The main digs are Godin Tepe, from 1965 under T. Cuyler Young Jr., Tepe Nush-i Jan, from 1967 under David Stronach, and Baba Jan in Lorestan, dug by Clare Goff from 1966 to 1969.[^wikipedia-medes]",
+        "At Hamadan, Charles Fossey first dug in 1913, and Iranian teams have worked on Tepe Hegmataneh since 1983, with 12 seasons by 2007. The Ecbatana Museum opened there in 1994.[^wikipedia-ecbatana] Reliefs at Persepolis from about 515 BC show Medes in places of honour at the Persian court.[^wikipedia-medes]"
+      ],
+      "visiting": [
+        "Hamadan is open to visitors. They can see the Hegmataneh mound and its museum, the Ganjnameh cuneiform inscription, the tomb of Avicenna, and a stone lion, the survivor of a pair whose other lion was smashed in AD 931.[^wikipedia-hamadan][^wikipedia-ecbatana]",
+        "The city also holds the Tomb of Esther and Mordecai, the most important pilgrimage site for Jews and Christians in Iran, though whether they are buried there is not known.[^wikipedia-hamadan][^wikipedia-tomb-of-esther-and-mordechai] West of Hamadan, Darius' inscription stands on the cliff at Behistun.[^wikipedia-behistun-inscription]"
+      ]
+    },
+    "hover": {
+      "today": "Western Iran, around Hamadan",
+      "events": "Medes and Persians; Babylon falls"
+    },
+    "eras": {
+      "divided-kingdom": "Israelites exiled to its towns",
+      "exile": "Medes and Babylon topple Assyria",
+      "return": "Persian province; Ezra's scroll",
+      "early-church": "Parthian land; Medes at Pentecost",
+      "after-the-bible": "Sasanian Persia from AD 226"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "554,406",
+          "label": "people in Hamadan, old Ecbatana (2016)",
+          "source": "wikipedia-hamadan"
+        },
+        {
+          "value": "360 km",
+          "label": "from Tehran, to the southwest",
+          "source": "wikipedia-hamadan"
+        }
+      ],
+      "setting": [
+        {
+          "value": "1,850 m",
+          "label": "Hamadan above sea level",
+          "source": "wikipedia-hamadan"
+        },
+        {
+          "value": "3,574 m",
+          "label": "Mount Alvand",
+          "source": "wikipedia-hamadan"
+        }
+      ],
+      "history": [
+        {
+          "value": "612 BC",
+          "label": "Medes and Babylonians take Nineveh",
+          "source": "wikipedia-cyaxares"
+        },
+        {
+          "value": "550 BC",
+          "label": "Cyrus captures Astyages",
+          "source": "wikipedia-medes"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "Was there ever a great Median empire? Herodotus describes one, ruled from Ecbatana. Some specialists now doubt it, and suggest the Medes were a looser league of chiefdoms that never formed a powerful kingdom.[^wikipedia-medes]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "In 585 BC a battle between the Medes and the Lydians stopped when the sun went dark in an eclipse. Both sides took it as a sign, and they made peace.[^wikipedia-cyaxares]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Ezra's search for Cyrus's decree did not end in Babylon. The scroll turned up in the fortress of Ecbatana, the Median capital the Persian kings used as a summer home (Ezra 6:1-2).[^wikipedia-ecbatana]"
+      },
+      "today": {
+        "kind": "in-dispute",
+        "text": "Are the Kurds the Medes' descendants? Vladimir Minorsky suggested so, but Martin van Bruinessen and others find no evidence for the link, and linguists say Kurdish does not come from Median.[^wikipedia-medes]"
+      }
+    }
+  }
 }
