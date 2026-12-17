@@ -1,0 +1,290 @@
+{
+  "content/books/philemon/ideas/charge-it-to-me.json#539722b02b": {
+    "sentence": "Readers differ on whether the Onesimus whom Ignatius names as bishop of Ephesus, about 110, is the Onesimus of this letter.",
+    "names": ["Ignatius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-onesimus"],
+    "note": "WP Onesimus: may be the same Onesimus Ignatius names as bishop of Ephesus"
+  },
+  "content/books/philemon/ideas/charge-it-to-me.json#6c358531d7": {
+    "sentence": "Martin Luther saw in this passage a picture of the gospel.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams quotes Luther: what Christ did for us with the Father, Paul did for Onesimus with Philemon"
+  },
+  "content/books/philemon/ideas/charge-it-to-me.json#733ac6d0b6": {
+    "sentence": "Christian tradition has long identified the Onesimus of this letter with the Onesimus, bishop of Ephesus, whom Ignatius praises.",
+    "names": ["Ignatius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-onesimus", "biblehub-commentaries-philemon-1-10"],
+    "note": "WP Onesimus and Ellicott (biblehub): tradition makes him a bishop; Ignatius praises bishop Onesimus"
+  },
+  "content/books/philemon/ideas/charge-it-to-me.json#7ab47b5a8b": {
+    "sentence": "Martin Luther wrote that what Christ has done for us with God, Paul did for Onesimus with Philemon, and that we are all Christ's Onesimi if we believe it.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams quotes Luther: what Christ has done for us with the Father, Paul did for Onesimus; we are all Onesimi"
+  },
+  "content/books/philemon/ideas/charge-it-to-me.json#8262d99830": {
+    "sentence": "Luther wrote that “we are all his Onesimi, if we believe it.”",
+    "names": ["Luther"],
+    "verdict": "fixed",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "dropped preface: Williams quotes the Onesimi line without naming the preface, no page found that does",
+    "verified": {
+      "ok": true,
+      "note": "Opened Williams ch.1 PDF (pdftotext): 'Martin Luther viewed Philemon as the epitome of Christian love: What Christ has done for us... thus St. Paul also did for Onesimus... [and] we are all [Christ's] Onesimi, if we believe it.' Line names Luther correctly; 'his' stands for Williams' bracketed [Christ's], and the preceding sentence names Christ, so it reads right."
+    }
+  },
+  "content/books/philemon/ideas/charge-it-to-me.json#88ecb76934": {
+    "sentence": "Ellicott's Commentary says that beyond this letter and Colossians 4:9 “we know absolutely nothing” of Onesimus, and that the name was a common one, especially among slaves.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["biblehub-commentaries-philemon-1-10"],
+    "note": "Ellicott on biblehub 1:10: we know absolutely nothing except here and Col 4:9; common name especially among slaves"
+  },
+  "content/books/philemon/ideas/charge-it-to-me.json#a3e1421867": {
+    "sentence": "About 110, Ignatius of Antioch wrote to the church at Ephesus and praised its bishop, named Onesimus.",
+    "names": ["Ignatius"],
+    "verdict": "ok",
+    "sources": ["ignatius-to-the-ephesians", "wikipedia-onesimus"],
+    "note": "Ignatius to the Ephesians (newadvent 0104) names Onesimus, man of inexpressible love, your bishop; WP: died c. 108"
+  },
+  "content/books/philemon/ideas/i-appeal-on-the-basis-of-love.json#3024fc7593": {
+    "sentence": "John Chrysostom, preaching about 400, said Onesimus had stolen from his master and run away.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-argument-philemon"],
+    "note": "Chrysostom Argument (newadvent 23090): Onesimus, having stolen something from his master, had run away"
+  },
+  "content/books/philemon/ideas/i-appeal-on-the-basis-of-love.json#49229a5c5d": {
+    "sentence": "The lawyer Proculus wrote about such cases.",
+    "names": ["Proculus"],
+    "verdict": "ok",
+    "sources": ["tolmie-amicus-domini-litnet"],
+    "note": "Tolmie (litnet): Proculus, Dig. 21.1.17.4, slave fleeing to master's friend for mediation not a fugitivus"
+  },
+  "content/books/philemon/ideas/i-appeal-on-the-basis-of-love.json#8e7188a242": {
+    "sentence": "John Chrysostom said Onesimus stole from his master and ran away, and most readers followed him for centuries.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": [
+      "chrysostom-argument-philemon",
+      "wikipedia-epistle-to-philemon",
+      "williams-onesimus-our-brother-ch1"
+    ],
+    "note": "Chrysostom Argument: stolen and run away; WP and Williams: his runaway reading dominated later interpretation"
+  },
+  "content/books/philemon/ideas/i-appeal-on-the-basis-of-love.json#c1a9163c66": {
+    "sentence": "Roman lawyers such as Proculus held that a slave who went to a friend of his master to ask for help was not a runaway.",
+    "names": ["Proculus"],
+    "verdict": "ok",
+    "sources": ["tolmie-amicus-domini-litnet"],
+    "note": "Tolmie (litnet): Proculus, Vivianus, Paulus: slaves seeking mediation not regarded as fugitivi"
+  },
+  "content/books/philemon/ideas/i-appeal-on-the-basis-of-love.json#d24b79eb88": {
+    "sentence": "Margaret Mitchell and others replied that early readers such as Athanasius and Basil already took him to be a slave.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-epistle-to-philemon"],
+    "note": "WP Epistle to Philemon: Margaret M. Mitchell showed Athanasius, Basil and Ambrosiaster assume a runaway slave"
+  },
+  "content/books/philemon/ideas/i-appeal-on-the-basis-of-love.json#e24d40f8a1": {
+    "sentence": "Allen Dwight Callahan argued in 1993 that Onesimus and Philemon were brothers by birth who had fallen out, and that Onesimus was not a slave at all.",
+    "names": ["Callahan"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-epistle-to-philemon",
+      "williams-onesimus-our-brother-ch1"
+    ],
+    "note": "WP Epistle to Philemon and Williams: Callahan 1993 HTR, Onesimus and Philemon estranged brothers, not a slave"
+  },
+  "content/books/philemon/ideas/i-appeal-on-the-basis-of-love.json#fcd639c754": {
+    "sentence": "Lightfoot held this view in the 1800s.",
+    "names": ["Lightfoot"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams: Lightfoot (1875/1904) held the traditional runaway reading"
+  },
+  "content/books/philemon/ideas/no-longer-as-a-slave.json#065e7fbac4": {
+    "sentence": "Sara Winter argues that Paul expected Philemon to free Onesimus, and John Knox read the letter as an appeal for his release.",
+    "names": ["Winter"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams: Winter expects manumission; Knox held the real purpose was an appeal for Onesimus's release"
+  },
+  "content/books/philemon/ideas/no-longer-as-a-slave.json#0c90e7e73e": {
+    "sentence": "John Chrysostom drew from the letter that slaves should not be taken from their masters, and John Calvin held that the gospel does not overturn the social order.",
+    "names": ["Chrysostom", "Calvin"],
+    "verdict": "ok",
+    "sources": [
+      "chrysostom-argument-philemon",
+      "williams-onesimus-our-brother-ch1"
+    ],
+    "note": "Chrysostom Argument: not withdraw slaves from masters; Williams: Calvin held the gospel does not overturn established order"
+  },
+  "content/books/philemon/ideas/no-longer-as-a-slave.json#16288ff0e6": {
+    "sentence": "Wheaton preached on Philemon in Hartford about the duty of Northern citizens toward slavery.",
+    "names": ["Wheaton"],
+    "verdict": "ok",
+    "sources": ["wheaton-1850-philemon-discourse"],
+    "note": "amdigital page: Wheaton, discourse on Philemon, duty of citizens of the northern states re slavery, Christ Church Hartford 1850"
+  },
+  "content/books/philemon/ideas/no-longer-as-a-slave.json#34fac66aa5": {
+    "sentence": "Cardinal Avery Dulles said Paul was discreetly suggesting that Philemon free him.",
+    "names": ["Dulles"],
+    "verdict": "ok",
+    "sources": ["wikipedia-christian-views-on-slavery"],
+    "note": "WP Christian views on slavery quotes Dulles: Paul discreetly suggesting that he manumit Onesimus"
+  },
+  "content/books/philemon/ideas/no-longer-as-a-slave.json#72c7f24673": {
+    "sentence": "Wheaton preached in Hartford on what the letter showed about the duty of Northern citizens toward slavery.",
+    "names": ["Wheaton"],
+    "verdict": "fixed",
+    "sources": [
+      "wheaton-1850-philemon-discourse",
+      "openlibrary-wheaton-philemon-discourse"
+    ],
+    "note": "reworded to the discourse's title; amdigital 403s to some clients, so added the Open Library record: duty of citizens of the northern states re slavery, Christ Church, Hartford, Dec. 22, 1850",
+    "verified": {
+      "ok": true,
+      "note": "Opened openlibrary.org/books/OL22195421M.json: title 'A discourse on St. Paul's epistle to Philemon: exhibiting the duty of citizens of the northern states in regard to the institution of slavery : delivered in Christ Church, Hartford Dec. 22, 1850', by N.S. Wheaton, D.D. (Hartford, 1851, 30 p.). That covers Wheaton, Hartford, December 1850, the letter, and Northern citizens' duty toward slavery; the sentence adds no view or detail beyond the title. The amdigital catalogue page returned 403, so it was not opened."
+    }
+  },
+  "content/books/philemon/ideas/you-refresh-the-hearts-of-the-saints.json#69ce8483e9": {
+    "sentence": "Sara Winter points out that Paul writes to a man who belonged to a house church.",
+    "names": ["Winter"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams quotes Winter: Paul writes to an individual who belonged to a house-church, not a household"
+  },
+  "content/books/philemon/ideas/you-refresh-the-hearts-of-the-saints.json#b94a02de31": {
+    "sentence": "Sara Winter argues that Paul writes to a member of a house church rather than to a private household, and uses public language that expects the church to see the outcome.",
+    "names": ["Winter"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams quotes Winter: house-church not household; language of public discourse; letter meant for whole church"
+  },
+  "content/books/philemon/reception.json#1a5c2c0fee": {
+    "sentence": "On his way to die in Rome, Ignatius wrote to the church at Ephesus and praised its bishop, Onesimus, as a man of great love.",
+    "names": ["Ignatius"],
+    "verdict": "ok",
+    "sources": ["ignatius-to-the-ephesians"],
+    "note": "Ignatius to the Ephesians: Onesimus, man of inexpressible love, your bishop; written on the way to Rome"
+  },
+  "content/books/philemon/reception.json#4c330a0044": {
+    "sentence": "Lightfoot published his commentary on Colossians and Philemon in 1875.",
+    "names": ["Lightfoot"],
+    "verdict": "fixed",
+    "sources": ["lightfoot-colossians-1875", "wikipedia-j-b-lightfoot"],
+    "note": "dropped 'became a standard work in English', no page says so; WP J. B. Lightfoot lists Saint Paul's Epistles to the Colossians and Philemon, 1875",
+    "verified": {
+      "ok": true,
+      "note": "Opened Gutenberg 50857 (Lightfoot, St. Paul's Epistles to the Colossians and Philemon) and Wikipedia J. B. Lightfoot: bibliography lists 'Saint Paul's Epistles to the Colossians and Philemon, London: MacMillan 1875'; Works section dates the Colossians commentary 1875. Line states only the 1875 publication."
+    }
+  },
+  "content/books/philemon/reception.json#517307e393": {
+    "sentence": "John Chrysostom",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-argument-philemon"],
+    "note": "newadvent: Chrysostom, Homilies on Philemon, Argument and Homilies 1-3"
+  },
+  "content/books/philemon/reception.json#7157a82f86": {
+    "sentence": "Chrysostom preached three sermons on Philemon.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-argument-philemon"],
+    "note": "newadvent 2309 index: Argument plus three homilies on Philemon"
+  },
+  "content/books/philemon/reception.json#7ff7379934": {
+    "sentence": "Martin Luther",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams quotes Luther on Philemon"
+  },
+  "content/books/philemon/reception.json#90725208c2": {
+    "sentence": "Wheaton and others",
+    "names": ["Wheaton"],
+    "verdict": "ok",
+    "sources": ["wheaton-1850-philemon-discourse"],
+    "note": "amdigital page: N. S. Wheaton, discourse on Philemon, Hartford 1850"
+  },
+  "content/books/philemon/reception.json#95bdc8d1a8": {
+    "sentence": "Lightfoot",
+    "names": ["Lightfoot"],
+    "verdict": "ok",
+    "sources": ["lightfoot-colossians-1875"],
+    "note": "Gutenberg 50857: Lightfoot, St. Paul's Epistles to the Colossians and Philemon"
+  },
+  "content/books/philemon/reception.json#975216cac3": {
+    "sentence": "Jerome and Theodore of Mopsuestia",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams: Jerome and Theodore defended the letter against those who called it trivial or superfluous"
+  },
+  "content/books/philemon/reception.json#a81923663c": {
+    "sentence": "Tertullian later remarked that its shortness alone saved it from Marcion's editing.",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["tertullian-against-marcion-5"],
+    "note": "Tertullian Against Marcion 5.21: to this epistle alone did its brevity avail against Marcion's falsifying hands"
+  },
+  "content/books/philemon/reception.json#adfe243094": {
+    "sentence": "Luther read the letter as a picture of the gospel.",
+    "names": ["Luther"],
+    "verdict": "fixed",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "dropped preface and German New Testament: Williams quotes Luther without naming the preface",
+    "verified": {
+      "ok": true,
+      "note": "Opened Williams ch.1 PDF: Luther 'viewed Philemon as the epitome of Christian love', with Paul doing for Onesimus what Christ did for us before God the Father. 'Picture of the gospel' is a fair, slightly interpretive paraphrase; no error added."
+    }
+  },
+  "content/books/philemon/reception.json#b28acc9520": {
+    "sentence": "Wheaton preached on the letter in Hartford that December.",
+    "names": ["Wheaton"],
+    "verdict": "ok",
+    "sources": ["wheaton-1850-philemon-discourse"],
+    "note": "amdigital page: delivered in Christ Church, Hartford, Dec. 22, 1850"
+  },
+  "content/books/philemon/reception.json#b35e220e1d": {
+    "sentence": "Calvin admired Paul's gentleness, but noted that Paul sent Onesimus back to his master even though he wanted to keep him.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Calvin calcom43 on v.9 and 17: gentleness; v.13: whom I was desirous to keep, sends him back"
+  },
+  "content/books/philemon/reception.json#b7771e89bc": {
+    "sentence": "He argued that Onesimus and Philemon were brothers who had fallen out, and that the idea of a runaway slave came later, with Chrysostom.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["wikipedia-epistle-to-philemon"],
+    "note": "WP Epistle to Philemon: Callahan traces the runaway interpretation to Chrysostom"
+  },
+  "content/books/philemon/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Calvin calcom43 is his commentary on Philemon"
+  },
+  "content/books/philemon/reception.json#df384d16f2": {
+    "sentence": "Ignatius of Antioch",
+    "names": ["Ignatius"],
+    "verdict": "ok",
+    "sources": ["ignatius-to-the-ephesians"],
+    "note": "Ignatius to the Ephesians names bishop Onesimus"
+  },
+  "content/books/philemon/reception.json#eb1fd5cca7": {
+    "sentence": "Jerome and Theodore of Mopsuestia wrote to defend it, and showed what it teaches about humility and love.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["williams-onesimus-our-brother-ch1"],
+    "note": "Williams: Jerome and Theodore replied to those who called it trivial; Ambrosiaster and others on humility"
+  }
+}

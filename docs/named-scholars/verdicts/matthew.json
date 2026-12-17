@@ -1,0 +1,324 @@
+{
+  "content/books/matthew/book.json#3335eae44b": {
+    "sentence": "Matthew the apostle wrote it; Papias, quoted by Eusebius, says Matthew set down the sayings in the Hebrew language.",
+    "names": ["Papias", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "Church History 3.39.16: Papias: So then Matthew wrote the oracles in the Hebrew language"
+  },
+  "content/books/matthew/ideas/a-sealed-tomb.json#9bab9474a6": {
+    "sentence": "Proposed in the 1800s and championed by Charles Gordon in 1883; archaeologist Gabriel Barkay dates the tomb to the 700s to 600s BC, far too old to be new in Jesus' day.",
+    "names": ["Barkay"],
+    "verdict": "ok",
+    "sources": ["wikipedia-garden-tomb"],
+    "note": "WP: Gordon visited Jerusalem 1883, most famous proponent; Barkay argues the tomb is 8th-7th c. BCE"
+  },
+  "content/books/matthew/ideas/but-i-tell-you.json#1cf84af57e": {
+    "sentence": "Leo Tolstoy and Gandhi both admired its message.",
+    "names": ["Tolstoy"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-sermon-on-the-mount"],
+    "note": "Was: Tolstoy built his teaching of nonviolence on it and Gandhi was deeply moved by it (no cited page says Gandhi was moved by the sermon). Now: Tolstoy and Gandhi both admired its message. WP SotM: Various religious and moral thinkers (e.g. Leo Tolstoy and Mahatma Gandhi) have admired its message",
+    "verified": {
+      "ok": true,
+      "note": "Opened WP Sermon on the Mount: 'Various religious and moral thinkers (e.g. Leo Tolstoy and Mahatma Gandhi) have admired its message.' Matches the new sentence; nothing added."
+    }
+  },
+  "content/books/matthew/ideas/but-i-tell-you.json#80946ad0cd": {
+    "sentence": "Martin Luther distinguished a Christian's personal life from duties in the civic realm.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-sermon-on-the-mount"],
+    "note": "WP: Two Realms View (Luther): sermon applies to spiritual realm; secular obligations may require compromises"
+  },
+  "content/books/matthew/ideas/but-i-tell-you.json#813a8e3c83": {
+    "sentence": "Anabaptists read its commands about oaths and violence as binding on every believer, and later Leo Tolstoy took its call to turn the other cheek as ruling out all violence.",
+    "names": ["Tolstoy"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-sermon-on-the-mount",
+      "wikipedia-schleitheim-confession",
+      "wikipedia-kingdom-of-god-is-within-you"
+    ],
+    "note": "Was: Anabaptists and later Tolstoy read oath and violence commands as binding (SotM names Anabaptists as literal readers but not oaths; Tolstoy not there). Now Tolstoy took turn the other cheek as ruling out all violence (WP Kingdom of God Is Within You: Christ means to abolish violence, even the defensive kind); added WP Schleitheim Confession for the Anabaptists: no oaths should be taken, violence must not be used. First verify failed on the missing oath source; Schleitheim added.",
+    "verified": {
+      "ok": true,
+      "note": "Opened WP Sermon on the Mount (Anabaptists claim literal interpretation, applying the sermon to their lives), WP Schleitheim Confession (Anabaptist; no oaths, since Jesus prohibited them; violence must not be used in any circumstance), WP Kingdom of God Is Within You (Tolstoy: when Christ says to turn the other cheek he means to abolish violence, even the defensive kind). Each clause supported; 'later' Tolstoy is right (1894)."
+    }
+  },
+  "content/books/matthew/ideas/but-i-tell-you.json#ae11617fa6": {
+    "sentence": "The name Sermon on the Mount comes from the title of Augustine's Latin commentary.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-sermon-on-the-mount"],
+    "note": "WP: name translated from Augustine's Latin title De sermone Domini in monte"
+  },
+  "content/books/matthew/ideas/but-i-tell-you.json#ba413ab19f": {
+    "sentence": "Martin Luther spoke of two realms, one personal and one civic.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-sermon-on-the-mount"],
+    "note": "WP: Two Realms View associated with Martin Luther, religious and secular realms"
+  },
+  "content/books/matthew/ideas/but-i-tell-you.json#e4d9733271": {
+    "sentence": "The name Sermon on the Mount goes back to Augustine, who wrote a Latin commentary on it.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-sermon-on-the-mount"],
+    "note": "WP: name translated from Augustine's title De sermone Domini in monte; Augustine's book Our Lord's Sermon on the Mount"
+  },
+  "content/books/matthew/ideas/go-and-make-disciples.json#848b127618": {
+    "sentence": "The early historian Eusebius sometimes quoted the verse in a shorter form, “in my name.”",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-great-commission"],
+    "note": "WP: Nolland records that Eusebius sometimes quotes the verse with in my name in place of the triadic phrase"
+  },
+  "content/books/matthew/ideas/go-and-make-disciples.json#ee6b972b65": {
+    "sentence": "The threefold name of Father, Son and Holy Spirit appears only here in the Gospels, and Eusebius sometimes quoted the verse as “in my name.”",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-great-commission"],
+    "note": "WP: Eusebius sometimes quotes the verse with in my name in place of the triadic phrase"
+  },
+  "content/books/matthew/ideas/listen-to-him.json#4d85af2c8b": {
+    "sentence": "Tradition from about the 3rd century, including Origen, places it on Mount Tabor in Galilee.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-transfiguration-of-jesus"],
+    "note": "WP: Since the 3rd century some Christians identified Mount Tabor, including Origen"
+  },
+  "content/books/matthew/ideas/listen-to-him.json#b3c2c59466": {
+    "sentence": "Since about the 3rd century, many Christians have pointed to Mount Tabor in Galilee, a view Origen held.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-transfiguration-of-jesus"],
+    "note": "WP: Since the 3rd century, some Christians have identified Mount Tabor as the site, including Origen"
+  },
+  "content/books/matthew/ideas/the-last-will-be-first.json#786dc7ceb1": {
+    "sentence": "Arland Hultgren reads it as saying God saves by grace, not by our worthiness.",
+    "names": ["Hultgren"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-workers-in-the-vineyard"],
+    "note": "WP quotes Hultgren: the point of the parable is that God saves by grace, not by our worthiness"
+  },
+  "content/books/matthew/ideas/the-talents.json#936fbc2849": {
+    "sentence": "Herzog II reads the third servant as a whistle-blower punished for speaking the truth, not for failing to make a profit.",
+    "names": ["Herzog"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-talents-or-minas"],
+    "note": "WP: Herzog II, Parables as Subversive Speech: third servant is a whistle-blower"
+  },
+  "content/books/matthew/ideas/the-talents.json#c08b7987a1": {
+    "sentence": "A minority reading, from the scholar William Herzog, sees the third servant as a whistle-blower, punished for telling the truth about a harsh master rather than for failing to make a profit.",
+    "names": ["Herzog"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-talents-or-minas"],
+    "note": "WP: William R. Herzog II (1994) reads the third servant as a whistle-blower who unmasked the master's joy as profit"
+  },
+  "content/books/matthew/ideas/truly-this-was-the-son-of-god.json#4dd808d654": {
+    "sentence": "Wright and Rowan Williams have called that use a distortion of the text.",
+    "names": ["Wright", "Williams"],
+    "verdict": "ok",
+    "sources": ["wikipedia-blood-curse"],
+    "note": "WP Blood curse: N. T. Wright calls the antisemitic use a gross distortion; Rowan Williams calls it the most corrupt and murderous misreading"
+  },
+  "content/books/matthew/ideas/upon-this-rock.json#3d8f7b949d": {
+    "sentence": "The nineteenth-century Lutheran commentator Heinrich Meyer is one.",
+    "names": ["Meyer"],
+    "verdict": "ok",
+    "sources": ["meyer-matthew-16"],
+    "note": "Meyer on 16:18: the rock can only point to the apostle himself; Peter's successors not thought of, popes cannot claim to be his successors. WP Heinrich August Wilhelm Meyer: German Lutheran theologian 1800-1873"
+  },
+  "content/books/matthew/ideas/upon-this-rock.json#45f6853704": {
+    "sentence": "Early writers such as John Chrysostom and Augustine linked the rock to Peter's faith.",
+    "names": ["Chrysostom", "Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-primacy-of-peter", "meyer-matthew-16"],
+    "note": "WP quotes Meyendorff: Chrysostom and Augustine concur the faith of Simon made him the Rock; Meyer on 16:18 lists Chrysostom and Augustine as referring the rock to Peter's faith"
+  },
+  "content/books/matthew/ideas/weeds-among-the-wheat.json#012f31db41": {
+    "sentence": "Centuries later the colonist Roger Williams used it to argue that governments should tolerate every belief.",
+    "names": ["Williams"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-tares"],
+    "note": "WP: Roger Williams, founder of Rhode Island, used this parable to support government toleration of all the weeds"
+  },
+  "content/books/matthew/ideas/weeds-among-the-wheat.json#08c08a836b": {
+    "sentence": "John Chrysostom said it was wrong to put a heretic to death.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-tares"],
+    "note": "WP: Chrysostom declared it is not right to put a heretic to death"
+  },
+  "content/books/matthew/ideas/weeds-among-the-wheat.json#a192cfa790": {
+    "sentence": "Augustine taught that the line between wheat and tares runs through the church itself.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-tares"],
+    "note": "WP: Augustine: the distinction between wheat and tares also runs through the Church"
+  },
+  "content/books/matthew/ideas/weeds-among-the-wheat.json#ab660c3d4f": {
+    "sentence": "John Chrysostom said it is not right to put a heretic to death, and Roger Williams used the parable to support government toleration; opponents of toleration did not read it as ruling out executions.",
+    "names": ["Chrysostom", "Williams"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-tares"],
+    "note": "WP: Chrysostom: not right to put a heretic to death; Roger Williams used the parable for government toleration; opponents of toleration (Aquinas, Calvin, Beza) did not read it as excluding execution"
+  },
+  "content/books/matthew/ideas/weeds-among-the-wheat.json#af044577f9": {
+    "sentence": "Augustine said the line between wheat and weeds also runs through the church, so no one should expect a pure church before the end.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-tares"],
+    "note": "WP: Augustine pointed out the distinction between wheat and tares also runs through the Church; quotes Sermon 23: let the good tolerate the bad until the angels separate at harvest"
+  },
+  "content/books/matthew/ideas/your-king-is-coming.json#0bc3621e6d": {
+    "sentence": "Bart Ehrman argues Matthew took the poetic parallel as two animals.",
+    "names": ["Ehrman"],
+    "verdict": "ok",
+    "sources": ["wikipedia-triumphal-entry-into-jerusalem"],
+    "note": "WP: Ehrman: Matthew mistakenly turned Zechariah 9:9 into two animals; the repetition is Hebrew poetic parallelism"
+  },
+  "content/books/matthew/ideas/your-king-is-coming.json#bf85391944": {
+    "sentence": "Bart Ehrman argues that Matthew read the Hebrew poetry too literally; other scholars disagree and think Matthew knew the poetry well.",
+    "names": ["Ehrman"],
+    "verdict": "ok",
+    "sources": ["wikipedia-triumphal-entry-into-jerusalem"],
+    "note": "WP: Ehrman agreed Matthew misunderstood Zechariah 9:9's poetic parallelism; Stephen Carlson disagrees, Matthew understood the jenny as fulfilment"
+  },
+  "content/books/matthew/reception.json#0fdc9c94aa": {
+    "sentence": "Irenaeus also said Matthew wrote among the Hebrews in their own dialect.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-3-1"],
+    "note": "Against Heresies 3.1.1: Matthew also issued a written Gospel among the Hebrews in their own dialect"
+  },
+  "content/books/matthew/reception.json#407c31c6b5": {
+    "sentence": "At the request of Pope Urban IV, Thomas Aquinas began a commentary on the Gospels built entirely from quotations of the church fathers, starting with Matthew.",
+    "names": ["Aquinas"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-catena-aurea",
+      "catholic-encyclopedia-thomas-aquinas"
+    ],
+    "note": "WP Catena aurea says requested by Urban IV, by Aquinas 1263, over eighty Fathers, but not that Matthew came first. Added Catholic Encyclopedia St Thomas Aquinas (Kennedy 1912): Catena is passages from the Fathers forming a running commentary on the Gospels; the commentary on St Matthew was dedicated to Urban IV",
+    "verified": {
+      "ok": true,
+      "note": "Opened WP Catena aurea: requested by Urban IV, written by Aquinas 1263, over eighty Fathers, Gospels. Opened Catholic Encyclopedia St Thomas Aquinas (cathen/14663b): Catena among works written by order of Urban IV, passages selected from the Fathers forming a running commentary on the Gospels, 'The commentary on St. Matthew was dedicated to Urban IV'. 'Starting with Matthew' is a mild inference from that but not an error."
+    }
+  },
+  "content/books/matthew/reception.json#517307e393": {
+    "sentence": "John Chrysostom",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["catholic-encyclopedia-chrysostom"],
+    "note": "Heading label; CE John Chrysostom article"
+  },
+  "content/books/matthew/reception.json#584bb76916": {
+    "sentence": "Augustine of Hippo",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-sermon-on-the-mount-1"],
+    "note": "Heading label; New Advent Our Lord's Sermon on the Mount by Augustine"
+  },
+  "content/books/matthew/reception.json#5a5725e91b": {
+    "sentence": "The Russian novelist Leo Tolstoy built his book The Kingdom of God Is Within You on the Sermon on the Mount, and above all on not resisting evil with force.",
+    "names": ["Tolstoy"],
+    "verdict": "ok",
+    "sources": ["wikipedia-kingdom-of-god-is-within-you"],
+    "note": "WP: Tolstoy sought the true gospel, specifically the Sermon on the Mount; turn the other cheek means abolish violence; nonviolent resistance"
+  },
+  "content/books/matthew/reception.json#65434899ed": {
+    "sentence": "Thomas Aquinas, the Golden Chain",
+    "names": ["Aquinas"],
+    "verdict": "ok",
+    "sources": ["wikipedia-catena-aurea"],
+    "note": "Heading label; WP: Catena aurea (Golden chain) by Thomas Aquinas"
+  },
+  "content/books/matthew/reception.json#6c525dd4de": {
+    "sentence": "Eusebius preserved his words two centuries later.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "Church History 3.39 quotes Papias' words on Matthew"
+  },
+  "content/books/matthew/reception.json#772c461a77": {
+    "sentence": "John Chrysostom, a famous preacher who later became bishop of Constantinople, preached ninety sermons on Matthew around 390.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": [
+      "catholic-encyclopedia-chrysostom",
+      "wikipedia-john-chrysostom"
+    ],
+    "note": "CE: ninety homilies on St Matthew (about the year 390); WP: archbishop of Constantinople, ninety homilies on Matthew"
+  },
+  "content/books/matthew/reception.json#880c85fe6a": {
+    "sentence": "Augustine wrote a book on Matthew 5 to 7, and its title gave the passage the name the Sermon on the Mount.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": [
+      "augustine-sermon-on-the-mount-1",
+      "wikipedia-sermon-on-the-mount"
+    ],
+    "note": "WP: the name is translated from Augustine's title De sermone Domini in monte; his book covers Matthew 5 to 7"
+  },
+  "content/books/matthew/reception.json#97fde9f53c": {
+    "sentence": "In 1987 George Howard argued that it preserves a very old form of the Gospel; other scholars, such as William Petersen, reject this.",
+    "names": ["Howard"],
+    "verdict": "ok",
+    "sources": ["wikipedia-shem-tob-hebrew-matthew"],
+    "note": "WP: In 1987 George Howard said Shem Tob's Matthew long predates the 14th c and may better represent the original; rejected by W.L. Petersen and Petri Luomanen"
+  },
+  "content/books/matthew/reception.json#b13670a7b5": {
+    "sentence": "Papias, bishop of Hierapolis, wrote that Matthew set down the sayings of Jesus in the Hebrew language.",
+    "names": ["Papias"],
+    "verdict": "ok",
+    "sources": ["wikipedia-papias", "eusebius-church-history-3"],
+    "note": "WP: Papias Bishop of Hierapolis; Eusebius 3.39.16 quotes him: Matthew wrote the oracles in the Hebrew language"
+  },
+  "content/books/matthew/reception.json#bea1804397": {
+    "sentence": "German scholars such as Christian Weisse and Heinrich Holtzmann argued that Mark came first and that Matthew used Mark along with a lost collection of sayings.",
+    "names": ["Holtzmann"],
+    "verdict": "ok",
+    "sources": ["wikipedia-two-source-hypothesis"],
+    "note": "WP: first articulated 1838 by Christian Hermann Weisse; Holtzmann endorsed it 1863; Mark and Q as sources for Matthew"
+  },
+  "content/books/matthew/reception.json#bff62e3f00": {
+    "sentence": "Eusebius, Church History 3.39 (tr.",
+    "names": ["Eusebius", "History"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "Quote location label; New Advent page: Book III, translated by Arthur Cushman McGiffert"
+  },
+  "content/books/matthew/reception.json#d9f4aa6f24": {
+    "sentence": "Martin Luther read the Sermon on the Mount through his teaching of two realms: it rules a Christian’s heart, while public duties, such as a judge’s, may require force.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-sermon-on-the-mount"],
+    "note": "WP: Two Realms View associated with Luther: sermon applies to spiritual realm; a judge may be compelled to sentence a criminal to death"
+  },
+  "content/books/matthew/reception.json#dde86bfd8e": {
+    "sentence": "The young Mohandas Gandhi said the book overwhelmed him, and the two men wrote to each other in 1909 and 1910.",
+    "names": ["Gandhi"],
+    "verdict": "ok",
+    "sources": ["wikipedia-kingdom-of-god-is-within-you"],
+    "note": "WP: Gandhi wrote the book overwhelmed him; Gandhi wrote to Tolstoy in 1909 and they corresponded until Tolstoy's death in 1910"
+  },
+  "content/books/matthew/reception.json#eaedf50823": {
+    "sentence": "Luther and the Swiss Anabaptists",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-sermon-on-the-mount",
+      "wikipedia-schleitheim-confession"
+    ],
+    "note": "Heading label; WP SotM: Two Realms View (Luther), Anabaptists literal"
+  },
+  "content/books/matthew/reception.json#eee5db331f": {
+    "sentence": "Leo Tolstoy",
+    "names": ["Tolstoy"],
+    "verdict": "ok",
+    "sources": ["wikipedia-kingdom-of-god-is-within-you"],
+    "note": "Heading label; WP: Tolstoy's book"
+  }
+}
