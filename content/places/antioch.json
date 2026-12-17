@@ -10,7 +10,12 @@
     "text": "Ἀντιόχεια",
     "translit": "Antiocheia"
   },
-  "aliases": ["Antioch in Syria", "Syrian Antioch", "Antakya"],
+  "aliases": [
+    "Antioch in Syria",
+    "Syrian Antioch",
+    "Antakya",
+    "Antioch on the Orontes"
+  ],
   "placeholder": "place-greco-roman-large",
   "summary": "A great city of Roman Syria on the Orontes River, now Antakya in Turkey. Its church sent out Paul and Barnabas, and there the disciples were first called Christians.",
   "claims": [
@@ -23,11 +28,58 @@
       "text": "The church at Antioch sent Barnabas and Saul on their first journey.",
       "certainty": "scripture",
       "refs": ["Acts 13:1-3"]
+    },
+    {
+      "text": "Seleucus I founded Antioch on the Orontes in 300 BC, and it became the capital of the Seleucid kings and then of Roman Syria.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-antioch"],
+      "section": "history"
+    },
+    {
+      "text": "Paul opposed Peter at Antioch for drawing back from eating with Gentile believers.",
+      "certainty": "scripture",
+      "refs": ["Galatians 2:11-14"],
+      "section": "events"
+    },
+    {
+      "text": "Peter led the early church at Antioch, and the Church of Saint Peter cave marks where he preached.",
+      "certainty": "tradition",
+      "sources": [
+        "wikipedia-antioch",
+        "wikipedia-church-of-saint-peter-antakya"
+      ],
+      "section": "people"
+    },
+    {
+      "text": "How many people lived in Antioch at its peak is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-antioch"],
+      "section": "size",
+      "positions": [
+        {
+          "label": "Over 500,000",
+          "text": "Antioch may have held more than half a million people at its peak, the third city of the empire after Rome and Alexandria.",
+          "sources": ["wikipedia-antioch"]
+        },
+        {
+          "label": "Lower counts",
+          "text": "Ancient writers suggest smaller numbers: about 300,000 free people in Strabo's time, 200,000 free adults by Chrysostom's count, and 150,000 people by Libanius in 363.",
+          "sources": ["wikipedia-antioch"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 11:26", "Acts 13:1-3"],
-    "people": ["barnabas", "paul"]
+    "passages": [
+      "Acts 6:5",
+      "Acts 11:19-30",
+      "Acts 13:1-4",
+      "Acts 14:26-28",
+      "Acts 15:1-41",
+      "Acts 18:22-23",
+      "Gal 2:11-14"
+    ],
+    "people": ["barnabas", "paul", "peter", "silas", "john-mark", "stephen"]
   },
   "location": {
     "lat": 36.226691,
@@ -35,5 +87,135 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Antioch was one of the great cities of the Roman world, on the Orontes River in what is now southern Turkey. Seleucus I, one of Alexander the Great's generals, founded it in 300 BC, and it became the capital of Roman Syria.[^wikipedia-antioch] In Acts it is the home church of Barnabas and Paul, the city that sent them out, and the place where “The disciples were first called Christians” (Acts 11:26)."
+      ],
+      "today": [
+        "The ruins of Antioch lie under Antakya, the capital district of Hatay Province, Turkey's southernmost region.[^wikipedia-antioch][^wikipedia-antakya] The city sits on the Orontes about 22 km inland from the Mediterranean, close to the border with Syria, and had around 400,000 people in 2022. Both Turkish and Arabic are still widely spoken there.[^wikipedia-antakya]",
+        "On 6 February 2023 two powerful earthquakes heavily damaged Antakya. Whole neighborhoods were destroyed, thousands were left homeless, and some historic buildings were lost. Rebuilding has been slow.[^wikipedia-antakya]"
+      ],
+      "size": [
+        "Antioch was huge for its time. The walls first enclosed about 90 hectares, and the city may have grown to about 500 hectares by AD 540.[^wikipedia-antioch] It was a city, not a town: at its peak it may have held more than half a million people, which would make it the third largest city of the Roman Empire after Rome and Alexandria.[^wikipedia-antioch]",
+        "Ancient writers give smaller numbers. Strabo suggests about 300,000 free people in the time of Augustus. John Chrysostom gives 200,000 free adults in Ignatius' day, and Libanius counts 150,000 people in 363.[^wikipedia-antioch]"
+      ],
+      "setting": [
+        "Antioch stood about 90 meters above the sea, squeezed between the Orontes River and Mount Silpius, which rises to 560 meters.[^wikipedia-antioch] To the north and east spread the Amuq plain, very fertile land that grew wheat, barley, olives and grapes. The Orontes was likely navigable up to the city, and its port was Seleucia Pieria on the coast.[^wikipedia-antioch]",
+        "About 8 km south lay Daphne, at today's Harbiye, a famous park of springs and woods with a great temple of Apollo. Its springs gave Antioch water through the dry summers.[^wikipedia-antioch] The setting had a cost. Antioch sits on a major fault line and has suffered more than sixty notable earthquakes, and the river often flooded it.[^wikipedia-antioch]"
+      ],
+      "rulers": [
+        "Antioch was the capital of the Seleucid kings from 240 BC until Rome took over in 63 BC, and then the capital of the Roman province of Syria.[^wikipedia-antioch] It stayed under Rome and then Byzantium until the Arab conquest in 637.[^wikipedia-antioch]",
+        "After that it changed hands many times. The Byzantines took it back in 969, the Seljuk Turks in 1084, the Crusaders in 1098, and the Mamluks in 1268. The Ottomans ruled it from the 1500s. Under French rule after the First World War it became part of Hatay State, which joined Turkey in 1939.[^wikipedia-antakya][^wikipedia-hatay-archaeology-museum]"
+      ],
+      "history": [
+        "Seleucus named the city after his father, Antiochus, and laid it out on a grid copied from Alexandria.[^wikipedia-antioch] Its first settlers were Athenians, Macedonians, local Syrians and Jews. Later kings added three more walled quarters, so it was called the Tetrapolis, the four-city.[^wikipedia-antioch] Roman emperors favored it and tried to make it an eastern Rome, building temples, baths, aqueducts and a great circus.[^wikipedia-antioch]",
+        "Disasters came often. A huge earthquake struck in AD 115 while the emperor Trajan was in the city. The Persians sacked Antioch in 256 and again in 540, and earthquakes in 526 and 528 brought down much of it.[^wikipedia-antioch] The emperor Justinian rebuilt it and renamed it Theopolis, “City of God.”[^wikipedia-antioch]",
+        "After the Arab conquest Antioch never regained its old place. Wars, earthquakes and shifting trade routes left it a small town; in 1835 it had only about 5,000 people.[^wikipedia-antioch][^wikipedia-antakya] The modern city grew again in the 1900s.[^wikipedia-antakya]"
+      ],
+      "events": [
+        "Antioch first appears in Acts through Nicolas, one of the seven chosen to serve the Jerusalem church, “Nicolas from Antioch, a convert to Judaism” (Acts 6:5). After Stephen's death, believers scattered as far as Antioch. Some of them, men from Cyprus and Cyrene, “began speaking to the Greeks as well” (Acts 11:20), and many believed.",
+        "The Jerusalem church sent Barnabas, who went to Tarsus to find Saul and brought him back. They taught there for a whole year, and “The disciples were first called Christians at Antioch” (Acts 11:26). When the prophet Agabus foretold a famine, the believers sent relief to Judea by Barnabas and Saul (Acts 11:28-30).[^wikipedia-agabus]",
+        "Antioch's church had “prophets and teachers” (Acts 13:1): Barnabas, Simeon called Niger, Lucius of Cyrene, Manaen and Saul. As they worshiped and fasted, the Holy Spirit said, “Set apart for Me Barnabas and Saul” (Acts 13:2). They sailed from Seleucia, the city's port (Acts 13:4), and came back to report how God “had opened the door of faith to the Gentiles” (Acts 14:27).",
+        "Then men from Judea taught Gentile believers, “Unless you are circumcised” by the custom of Moses, “you cannot be saved” (Acts 15:1). Antioch sent Paul and Barnabas to Jerusalem, and they came back with the apostles' letter, which the church read and “rejoiced at its encouraging message” (Acts 15:31).[^wikipedia-council-of-jerusalem]",
+        "In Antioch Paul also confronted Peter, who had stopped eating with Gentile believers. Paul writes that when Cephas came to Antioch, “I opposed him to his face” (Galatians 2:11).[^wikipedia-incident-at-antioch] Soon after, Paul and Barnabas parted over John Mark, and Paul set out with Silas (Acts 15:39-40). Paul came back to Antioch once more after his second journey (Acts 18:22)."
+      ],
+      "people": [
+        "Many early Christians were linked to Antioch. Nicolas was from there (Acts 6:5), and Barnabas and Paul made it their base.[^wikipedia-barnabas] Church tradition holds that Peter led the church there, and the Patriarchate of Antioch still rests its claim on him.[^wikipedia-antioch] Early writers say Luke, the author of the Gospel and Acts, came from Antioch, though this is tradition.[^wikipedia-antioch]",
+        "Ignatius, an early bishop of Antioch, wrote letters to the churches on his way to Rome, where he died as a martyr.[^wikipedia-ignatius-of-antioch] John Chrysostom, the famous preacher, was born in Antioch and preached there before becoming bishop of Constantinople.[^wikipedia-john-chrysostom][^wikipedia-antioch]"
+      ],
+      "stood": [
+        "Two great colonnaded streets crossed in the middle of the city. Under the Romans, Antoninus Pius paved the main east to west street with granite, and Herod built a long covered walkway, called a stoa, on the east side.[^wikipedia-antioch] Antioch had a theater on the slope of Mount Silpius, a temple to Jupiter on the mountain, a royal palace, probably on the river island, and many baths and aqueducts.[^wikipedia-antioch]",
+        "The Circus of Antioch, a chariot racing track built probably under Augustus, ran more than 490 meters long and could hold up to 80,000 people. Constantine began the Great Church, an eight-sided building, in 327, and it led the city's churches for two hundred years.[^wikipedia-antioch] The walls were rebuilt at least eight times and still climb the mountain east of the city.[^wikipedia-antioch]"
+      ],
+      "daily-life": [
+        "Antioch lived on trade and farming. It stood on the trade routes between Anatolia, Syria and the sea, and its rulers worked hard to keep the river open for boats.[^wikipedia-antioch] The plain around it gave wheat, barley, olives, oil and wine, and the city was known for its cucumbers and cabbages. People fished the lake, the river and the sea.[^wikipedia-antioch]",
+        "The city was a mix of peoples. It had a large Jewish community in a quarter called the Kerateion, and it was a main center of Greek-speaking Judaism. That is part of why the first Christian missionaries came there.[^wikipedia-antioch] For entertainment there were plays in the theater and chariot races in the circus.[^wikipedia-antioch]"
+      ],
+      "archaeology": [
+        "From 1932 to 1939 a team from the Louvre, Princeton, the Baltimore Museum of Art, the Worcester Art Museum and others dug at Antioch.[^wikipedia-antioch] They hoped to find the palace and the Great Church but did not. Instead they found more than 300 mosaic floors from homes, villas and baths, mostly from the 200s to the 500s AD.[^wikipedia-antioch-mosaics][^wikipedia-antioch]",
+        "Much of the Roman city now lies meters deep under mud left by the Orontes, or under modern buildings.[^wikipedia-antioch] Building work keeps uncovering more. In 2016 archaeologists found a mosaic of a reclining skeleton with a wine jug and bread, and the words “Be cheerful, enjoy your life.”[^wikipedia-antioch]"
+      ],
+      "visiting": [
+        "About half of the Antioch mosaics are in the Hatay Archaeology Museum in Antakya, which calls itself the largest mosaic museum in the world. It was damaged in the 2023 earthquakes.[^wikipedia-antioch-mosaics][^wikipedia-hatay-archaeology-museum] The rest are in museums such as Princeton, Worcester, Baltimore and Boston.[^wikipedia-antioch-mosaics]",
+        "On the mountainside stands the Church of Saint Peter, a cave 13 meters deep that tradition links with Peter's preaching. Crusaders added a front, and Capuchin friars rebuilt it in 1863. It is now a museum where services may be held with a permit.[^wikipedia-church-of-saint-peter-antakya] Parts of the old walls and aqueducts can also be seen.[^wikipedia-antioch]"
+      ]
+    },
+    "hover": {
+      "today": "Antakya, in southern Turkey",
+      "events": "First called Christians; Paul's base"
+    },
+    "eras": {
+      "return": "Founded by Seleucus I, 300 BC",
+      "jesus": "Capital of Roman Syria",
+      "early-church": "First called Christians here",
+      "after-the-bible": "Antakya, Hatay, Turkey"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~400,000",
+          "label": "people in Antakya, 2022",
+          "source": "wikipedia-antakya"
+        },
+        {
+          "value": "22 km",
+          "label": "inland from the Mediterranean",
+          "source": "wikipedia-antakya"
+        }
+      ],
+      "size": [
+        {
+          "value": "500,000+",
+          "label": "people at its peak, by one estimate",
+          "source": "wikipedia-antioch"
+        },
+        {
+          "value": "500 ha",
+          "label": "inside the walls by AD 540, perhaps",
+          "source": "wikipedia-antioch"
+        }
+      ],
+      "setting": [
+        {
+          "value": "60+",
+          "label": "notable earthquakes in its history",
+          "source": "wikipedia-antioch"
+        }
+      ],
+      "stood": [
+        {
+          "value": "80,000",
+          "label": "seats in the Circus of Antioch",
+          "source": "wikipedia-antioch"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "300+",
+          "label": "mosaic floors found, 1932 to 1939",
+          "source": "wikipedia-antioch-mosaics"
+        }
+      ]
+    },
+    "callouts": {
+      "size": {
+        "kind": "in-dispute",
+        "text": "No one knows how many people lived in Antioch. Estimates for its peak run past half a million, but they rest on ancient figures that count different groups. Strabo's comparison suggests about 300,000 free people, Chrysostom gives 200,000 free adults, and Libanius counts 150,000 people.[^wikipedia-antioch]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Paul tells how he rebuked Peter at Antioch (Galatians 2:11-14), but he never says how it ended. Scholars still disagree whether Peter, Barnabas and the church took Paul's side or not, and the answer shapes different Christian views of the old law.[^wikipedia-incident-at-antioch]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "One Antioch mosaic has a border that shows a walk from Antioch out to Daphne, with many of the ancient buildings along the way. It is one of the few pictures of the lost city's streets.[^wikipedia-antioch]"
+      },
+      "visiting": {
+        "kind": "look-closer",
+        "text": "Do not mix up the two Antiochs in Acts. Syrian Antioch, this one, sent Paul out. Pisidian Antioch, in central Turkey, is where he preached in the synagogue on his first journey (Acts 13:14).[^wikipedia-antioch]"
+      }
+    }
+  }
 }
