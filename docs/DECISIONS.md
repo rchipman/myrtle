@@ -924,3 +924,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-17 named-scholar-sweep, jonah: 15 lines, 14 ok, 1 not a scholar (a find-site), none fixed.
 - 2026-12-17 named-scholar-sweep, joshua: 41 lines, 38 ok, 3 fixed and verified by a fresh Sonnet (Rashi's Jashar-is-the-Torah reading now cites Rashi on Joshua 10:13; Rashi wrote on nearly every book of the Hebrew Bible, not "still printed in Hebrew Bibles"; Clement's date cites the Wikipedia page on 1 Clement).
 - 2026-12-17 named-scholar-sweep, jude: 22 lines, 20 ok, 2 fixed and verified (Tertullian's North Africa and Bauckham's Britishness now cite their Wikipedia pages).
+- 2026-12-17 named-scholar-sweep, ruth: 19 lines, 18 ok, 1 fixed, awaiting a fresh verifier (Trible read Ruth in 1978, and her essay says the two women lived "in a world that had little place for them", not "a world run by men").
