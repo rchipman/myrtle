@@ -17,32 +17,138 @@
     {
       "text": "Joab was a son of Zeruiah, David's sister.",
       "certainty": "scripture",
-      "refs": ["1Chr 2:16"]
+      "refs": ["1Chr 2:16"],
+      "section": "family"
     },
     {
       "text": "Joab son of Zeruiah was over David's army.",
       "certainty": "scripture",
-      "refs": ["2Sam 8:16"]
+      "refs": ["2Sam 8:16"],
+      "section": "role"
     },
     {
       "text": "Joab stabbed Abner at the gate of Hebron to avenge his brother Asahel.",
       "certainty": "scripture",
-      "refs": ["2Sam 3:27"]
+      "refs": ["2Sam 3:27"],
+      "section": "story"
     },
     {
       "text": "Joab placed Uriah where the fighting was fiercest, as David had written to him.",
       "certainty": "scripture",
-      "refs": ["2Sam 11:14-17"]
+      "refs": ["2Sam 11:14-17"],
+      "section": "story"
     },
     {
       "text": "Though David asked his commanders to treat Absalom gently, Joab killed him.",
       "certainty": "scripture",
-      "refs": ["2Sam 18:5", "2Sam 18:14"]
+      "refs": ["2Sam 18:5", "2Sam 18:14"],
+      "section": "story"
+    },
+    {
+      "text": "Why did Joab kill Abner?",
+      "certainty": "debated",
+      "refs": ["2Sam 3:27"],
+      "sources": ["wikipedia-joab", "josephus-antiquities-7"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "To avenge his brother",
+          "text": "Samuel says Abner died on account of the blood of Joab's brother Asahel, whom Abner had killed in battle.",
+          "sources": ["wikipedia-joab"]
+        },
+        {
+          "label": "To keep his place",
+          "text": "Josephus says Joab feared that Abner, who was bringing Israel over to David, would take his rank as commander.",
+          "sources": ["josephus-antiquities-7", "wikipedia-joab"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["2Sam 2-3", "2Sam 11", "2Sam 18"],
     "people": ["david", "abner", "absalom", "uriah"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Joab was King David's nephew and the commander of his army for most of his reign. He won David's wars and kept him on the throne, but he also killed men David wanted spared: Abner, Absalom and Amasa. He sent Uriah to his death on David's orders. In the end he backed the wrong son for king, and Solomon had him put to death.[^wikipedia-joab]"
+      ],
+      "when-where": [
+        "Joab lived in the time of King David, who is usually dated to about 1010 to 970 BC.[^wikipedia-david] His family came from Bethlehem in Judah, where his brother Asahel was buried (2 Samuel 2:32).",
+        "He fought at Gibeon, Hebron and Jerusalem, and led armies against Ammon, Aram and Edom (2 Samuel 2:13; 10:7; 1 Kings 11:16).[^wikipedia-joab] His home was in the wilderness of Judah, where he was buried (1 Kings 2:34)."
+      ],
+      "family": [
+        "Joab was a son of Zeruiah, David's sister, so David was his uncle. “The three sons of Zeruiah were Abishai, Joab, and Asahel” (1 Chronicles 2:16). The Bible never names his father, though Josephus calls him Suri.[^wikipedia-joab]",
+        "His brothers fought beside him. Abishai was one of David's mightiest men (2 Samuel 23:18). Asahel, “fleet of foot like a wild gazelle” (2 Samuel 2:18), was killed by Abner. Amasa, the man who later replaced Joab, was also David's nephew (2 Samuel 19:13; 1 Chronicles 2:17). His name means “the LORD is father.”[^wikipedia-joab]"
+      ],
+      "role": [
+        "“Joab son of Zeruiah was over the army” (2 Samuel 8:16). Chronicles says he won the post at Jerusalem: David promised it to the first man to strike down a Jebusite, and “Joab son of Zeruiah went up first” (1 Chronicles 11:6).",
+        "Samuel says David's men were to go up by the water shaft (2 Samuel 5:8). Some think this was the shaft found by Charles Warren under the City of David, but the Hebrew word is unclear and the idea is debated.[^wikipedia-warrens-shaft]",
+        "He was more than a soldier. He spoke for the army, advised the king, and once carried out the census David ordered, though he thought it wrong (2 Samuel 24:2-4)."
+      ],
+      "story": [
+        "After Saul's death, Joab led David's men against Abner's at the pool of Gibeon. Abner killed Joab's brother Asahel in the chase (2 Samuel 2:13-23). Later, when Abner came to make peace with David, Joab took him aside in the gate of Hebron and stabbed him (2 Samuel 3:27). David mourned Abner and cursed Joab's house (2 Samuel 3:29).",
+        "Joab led the war against Ammon. While he besieged Rabbah, David sent him a letter by Uriah's own hand: “Put Uriah at the front of the fiercest battle” (2 Samuel 11:15). Joab did it, and Uriah was killed (2 Samuel 11:16-17). Then Joab called David to come and take the city himself (2 Samuel 12:27-29).",
+        "Joab saw that David longed for his exiled son Absalom. He sent a wise woman from Tekoa to win the king over, and Absalom came home (2 Samuel 14:1-23). When Absalom later rebelled, David begged, “Treat the young man Absalom gently for my sake” (2 Samuel 18:5). But when Absalom was caught fast by the head in an oak, Joab killed him (2 Samuel 18:9-14).",
+        "David then made Amasa commander in Joab's place (2 Samuel 19:13). Joab greeted Amasa as a brother and killed him, then chased down the rebel Sheba son of Bichri. A wise woman of Abel saved her town by handing Sheba over (2 Samuel 20:9-22).",
+        "When David was old, Joab sided with Adonijah as the next king, not Solomon (1 Kings 1:7). It was his last campaign."
+      ],
+      "words": [
+        "Before a battle with Aram and Ammon, he told his brother: “Be strong and let us fight bravely for our people and for the cities of our God. May the LORD do what is good in His sight” (2 Samuel 10:12).",
+        "After Absalom's death he rebuked the weeping king: “You love those who hate you and hate those who love you!” (2 Samuel 19:6). And when David wanted a census: “why does my lord the king want to do such a thing?” (2 Samuel 24:3). His last words were, “No, I will die here” (1 Kings 2:30)."
+      ],
+      "character": [
+        "Joab was brave, able and fiercely loyal to David's throne, but he made his own rules. David said, “these men, the sons of Zeruiah, are too fierce for me” (2 Samuel 3:39). He killed rivals in peacetime, and David said he had stained “the belt around his waist and the sandals on his feet” with the blood of war (1 Kings 2:5).",
+        "He could also see more clearly than the king. He knew when David needed Absalom back and when he needed to stop mourning him (2 Samuel 14:1; 19:5-7). Chronicles says the census was so “detestable” to him that he left out Levi and Benjamin (1 Chronicles 21:6). Why he killed Abner is debated: Samuel gives revenge, Josephus gives rivalry.[^wikipedia-joab]"
+      ],
+      "allies-rivals": [
+        "His closest allies were his brother Abishai and, for most of his life, David himself (2 Samuel 18:2). At the end he joined Adonijah and Abiathar the priest (1 Kings 1:7).",
+        "His rivals were the commanders who could take his place: Abner, Saul's general, and Amasa, Absalom's general (1 Kings 2:32). Benaiah son of Jehoiada, chief of David's guard, rose against him and took his post (1 Kings 2:35).[^wikipedia-benaiah]"
+      ],
+      "end": [
+        "On his deathbed David told Solomon what Joab had done to Abner and Amasa: “do not let his gray head go down to Sheol in peace” (1 Kings 2:5-6). After Solomon put Adonijah to death, Joab fled to the tent of the LORD and took hold of the horns of the altar (1 Kings 2:28).[^wikipedia-adonijah]",
+        "He refused to come out, so Solomon sent Benaiah to kill him there. Joab “was buried at his own home in the wilderness,” and Benaiah took his place over the army (1 Kings 2:34-35)."
+      ],
+      "later": [
+        "Joab is remembered in Chronicles as one of those who gave plunder from war for the house of the LORD (1 Chronicles 26:28). Kings recalls his six months in Edom, “until he had killed every male” there (1 Kings 11:15-16). He is not named in the New Testament."
+      ],
+      "outside": [
+        "No record outside the Bible names Joab. Josephus retells his life and gives a different reason for Abner's killing: Joab feared Abner would take his rank.[^josephus-antiquities-7][^wikipedia-joab]",
+        "The rabbis often praised him. The Talmud calls his house in the wilderness a home open to all, says Joab's wars and David's study of the Law held each other up, and has Joab put on trial before Solomon. There he is cleared of Abner's death but held guilty for Amasa's.[^wikipedia-joab-in-rabbinic-literature]"
+      ],
+      "art": [
+        "Artists mostly show Joab at Absalom's death. A leaf of the Morgan Picture Bible, made about 1250, shows scenes from Absalom's life and Joab chasing Sheba. Julius Schnorr von Carolsfeld's woodcut “Death of Absalom” of 1860 shows Joab beside the hanging prince.[^wikipedia-joab]"
+      ],
+      "questions": [
+        "Joab saved David's throne more than once, yet David wanted him punished. Was Joab loyal, or loyal only on his own terms?",
+        "Joab carried out David's order to put Uriah in danger. Who carries the blame for Uriah's death?",
+        "Was Joab right to tell the grieving king to get up and face his soldiers?"
+      ]
+    },
+    "hover": {
+      "role": "Commander of David's army",
+      "when-where": "Judah, about 1000 BC",
+      "story": "Killed Abner, Absalom and Amasa"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "3",
+          "label": "sons of Zeruiah, all David's soldiers",
+          "source": "wikipedia-joab"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "in-dispute",
+        "text": "Why did Joab kill Abner? Samuel says it was revenge for his brother Asahel. Josephus says Joab feared Abner would take his place as commander.[^wikipedia-joab]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "In the Talmud, Joab's “home in the wilderness” is read as a house open to everyone and safe from robbers.[^wikipedia-joab-in-rabbinic-literature]"
+      }
+    }
+  }
 }
