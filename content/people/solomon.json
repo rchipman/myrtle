@@ -46,5 +46,89 @@
     "people": ["david", "bathsheba", "nathan", "zadok"],
     "places": ["jerusalem", "gibeon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Solomon was the third king of Israel, son of David and Bathsheba. When God offered him anything, he asked for “an understanding heart to judge Your people.” He built the temple in Jerusalem, grew rich and famous, and then let his many foreign wives turn his heart from the LORD. His kingdom split soon after he died.[^wikipedia-solomon]"
+      ],
+      "when-where": [
+        "Solomon ruled from Jerusalem, forty years by the text, in the middle of the tenth century BC. The kingdom reached from the Euphrates to Egypt on the Bible's account, with trade by land and by sea from Ezion-geber (1 Kings 4:21; 9:26).",
+        "He was crowned at Gihon, worshiped at Gibeon, and built on the hill north of David's city.[^wikipedia-solomons-temple]"
+      ],
+      "family": [
+        "His mother was Bathsheba, his father David. The LORD sent word through Nathan to name him Jedidiah, “loved by the LORD” (2 Samuel 12:25). His elder brother Adonijah wanted the throne, and Solomon had him killed after the death of David (1 Kings 2:25).",
+        "He married the daughter of Pharaoh and many others: seven hundred wives of royal birth and three hundred concubines (1 Kings 11:3). His son Rehoboam followed him (1 Kings 11:43)."
+      ],
+      "role": [
+        "Solomon is a king, a judge and a builder. He is also counted a writer of wisdom: tradition links him to Proverbs, the Song of Songs and Ecclesiastes. Zadok the priest anointed him, and the people shouted, “Long live King Solomon!” (1 Kings 1:39).",
+        "He organized the land into districts for taxes and supplies, and he used forced labor on his building (1 Kings 4:7; 5:13).[^wikipedia-solomon]"
+      ],
+      "story": [
+        "At Gibeon God said, “Ask, and I will give it to you!” Solomon, “only a little child, not knowing how to go out or come in,” asked for “an understanding heart” (1 Kings 3:5-9). God gave him that, and “a wise and discerning heart, so that there will never have been another like you” (1 Kings 3:12).",
+        "Two women claimed one baby. He called for a sword to divide the child, and the true mother gave up her claim. “When all Israel heard of the judgment the king had given, they stood in awe of him” (1 Kings 3:28).[^wikipedia-judgment-of-solomon]",
+        "He began the temple in the fourth year of his reign (1 Kings 6:1) and finished it in seven years. The queen of Sheba came with spices and gold to test him with riddles (1 Kings 10:1-2).[^wikipedia-queen-of-sheba] Late in life his wives “turned his heart after other gods” (1 Kings 11:4)."
+      ],
+      "words": [
+        "At the temple he prayed, “will God indeed dwell upon the earth? The heavens, even the highest heavens, cannot contain You, much less this temple I have built” (1 Kings 8:27).",
+        "Three thousand proverbs and a thousand and five songs are credited to him (1 Kings 4:32). Ecclesiastes opens, “Futility of futilities... Everything is futile!” (Ecclesiastes 1:2), though whether Solomon wrote it is doubted.[^wikipedia-ecclesiastes]"
+      ],
+      "character": [
+        "He starts humble and asks for wisdom, not wealth. The text says his wisdom was “greater than all the wisdom of Egypt” (1 Kings 4:30).",
+        "It also says what went wrong: “Solomon clung to these women in love” (1 Kings 11:2), and he was “not wholeheartedly devoted to the LORD his God, as his father David had been” (1 Kings 11:4). Wisdom did not keep his heart."
+      ],
+      "end": [
+        "The LORD told him, “I will tear the kingdom away from you” (1 Kings 11:11), though not in his own days, for David's sake. Adversaries rose up. Solomon “rested with his fathers” and was buried in the city of David (1 Kings 11:43).",
+        "Under Rehoboam the northern tribes broke away, and Israel became two kingdoms.[^wikipedia-solomon]"
+      ],
+      "later": [
+        "Jesus names him twice. “Not even Solomon in all his glory was adorned like one of these” flowers (Matthew 6:29), and “One greater than Solomon is here” (Matthew 12:42).",
+        "Jewish tradition made him a great sage, and later legend gave him power over spirits and a magic ring. In Islam Sulayman is a prophet-king who commands the wind and the jinn.[^wikipedia-solomon]"
+      ],
+      "outside": [
+        "No inscription from his own time names Solomon. The size of his kingdom is hotly argued: some archaeologists find big tenth-century gates at Hazor, Megiddo and Gezer; others date them later.[^wikipedia-solomon]",
+        "The first temple is gone, and nothing certain survives from it. Its plan and the Phoenician help in building it are known from the Bible and from comparisons with other temples of the region.[^wikipedia-solomons-temple]"
+      ],
+      "art": [
+        "The judgment scene is a favorite: Poussin, Rubens and Giotto's workshop each painted it. The queen of Sheba's visit fills Piero della Francesca's fresco cycle in Arezzo.",
+        "Handel's oratorio Solomon has an orchestral piece, “The Arrival of the Queen of Sheba,” that is played at weddings and in films."
+      ],
+      "questions": [
+        "Solomon asked for wisdom, not wealth. What would you ask for if the offer came tonight?",
+        "His wisdom did not keep his heart faithful. What does that say about knowing and doing?",
+        "The temple was built partly by forced labor. How should we weigh a great building against what it cost?"
+      ]
+    },
+    "hover": {
+      "role": "King, builder, wise man",
+      "when-where": "Jerusalem, 10th century BC",
+      "story": "Asked wisdom, built the temple"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "7",
+          "label": "years to build the temple (1 Kings 6:38)",
+          "source": "wikipedia-solomons-temple"
+        }
+      ],
+      "family": [
+        {
+          "value": "1,000",
+          "label": "wives and concubines (1 Kings 11:3)",
+          "source": "wikipedia-solomon"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "in-dispute",
+        "text": "How big was Solomon's kingdom? The Bible says it was vast. Archaeologists disagree over whether the tenth-century gates at Hazor, Megiddo and Gezer are his, and so over how large the state was.[^wikipedia-solomon]"
+      },
+      "words": {
+        "kind": "look-closer",
+        "text": "The book of Ecclesiastes calls its speaker “the Teacher, the son of David, king in Jerusalem.” That fits Solomon, but he is not named, and the Hebrew is late. Most scholars date the book well after him.[^wikipedia-ecclesiastes]"
+      }
+    }
+  }
 }

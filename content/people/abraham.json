@@ -70,5 +70,88 @@
     "places": ["ur", "haran", "canaan", "moriah"],
     "themes": ["covenant", "promise", "blessing", "faith"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Abraham is the ancestor of Israel, called by God in Mesopotamia to leave his home for a land he had not seen. He was promised a great nation, a blessing for all the families of the earth, and a son in old age. Jews, Christians and Muslims all honor him as a man of faith.[^wikipedia-abraham]"
+      ],
+      "when-where": [
+        "The story starts at Ur of the Chaldeans, moves to Haran, then to Canaan: Shechem, Bethel, Hebron and Beersheba, with stays in Egypt and Gerar (Genesis 11:31-12:10; 20:1). The text says he was seventy-five when he left Haran (Genesis 12:4).",
+        "When he lived is debated. The patriarchal stories are usually set early in the second millennium BC, but no outside record names him and the dating rests on the text alone.[^wikipedia-abraham]"
+      ],
+      "family": [
+        "His father was Terah, and he first appears as Abram, “exalted father.” His wife Sarai, later Sarah, was barren for decades. Lot, his nephew, travelled with him until their herds forced a parting (Genesis 13:8-9).",
+        "Hagar, Sarah's servant, bore Ishmael. Sarah bore Isaac when Abraham was a hundred. After Sarah died he took Keturah and had more sons (Genesis 25:1-2). Isaac and Ishmael buried him together (Genesis 25:9).[^wikipedia-hagar]"
+      ],
+      "role": [
+        "Abraham is a patriarch and the one the covenant begins with. God made him a promise of land, descendants and blessing, and Genesis counts him righteous because he “believed the LORD” (Genesis 15:6).",
+        "Later writers read him as a prophet, a friend of God, and the father of all who believe. Paul draws on Genesis 15:6 to say that “those who have faith are sons of Abraham” (Galatians 3:7)."
+      ],
+      "story": [
+        "God told him, “Leave your country, your kindred, and your father's household, and go to the land I will show you” (Genesis 12:1). He went. After famine took him to Egypt, he returned, shared the land with Lot, and rescued Lot from raiding kings. Melchizedek, king of Salem, blessed him (Genesis 14:19-20).[^wikipedia-melchizedek]",
+        "God took him outside and said, “count the stars, if you are able” (Genesis 15:5). He pleaded for Sodom, asking, “Will not the Judge of all the earth do what is right?” (Genesis 18:25).[^wikipedia-sodom-and-gomorrah] When Isaac was born, Sarah had Hagar and Ishmael sent away (Genesis 21:12).",
+        "The hardest test came last: “Take your son... your only son Isaac, whom you love” (Genesis 22:2). As the two climbed, Abraham said, “God Himself will provide the lamb” (Genesis 22:8). The angel stopped him, and a ram took Isaac's place.[^wikipedia-binding-of-isaac]"
+      ],
+      "words": [
+        "Most of what Abraham says is short. To Lot: “Is not the whole land before you?” (Genesis 13:9). To God over Sodom, he bargained from fifty righteous down to ten (Genesis 18:24-32).",
+        "Before the tomb of Sarah he told the Hittites, “I am a foreigner and an outsider among you” (Genesis 23:4). Hebrews takes this for the mark of the patriarchs: strangers in the land they were promised.[^wikipedia-cave-of-the-patriarchs]"
+      ],
+      "character": [
+        "Abraham trusts God and acts on it. He is also afraid at times: twice he passes Sarah off as his sister to save his skin (Genesis 12:13; 20:2), and Genesis does not hide it.",
+        "He is generous with Lot, bold with God, and torn over Ishmael. At Moriah he says almost nothing, and readers have long asked what he was thinking.[^wikipedia-abraham]"
+      ],
+      "end": [
+        "He lived 175 years, and “at a ripe old age he breathed his last and died, old and contented, and was gathered to his people” (Genesis 25:7-8). Isaac and Ishmael buried him in the cave of Machpelah, next to Sarah.[^wikipedia-cave-of-the-patriarchs]"
+      ],
+      "later": [
+        "Abraham is honored in all three Abrahamic faiths. In Judaism he is the first Jew and the model of obedience. In Christianity Paul makes him the father of those who believe, and Jesus says, “before Abraham was born, I am” (John 8:58).[^wikipedia-abrahamic-religions]",
+        "In Islam Ibrahim is a prophet and a friend of God, and the one who built the Kaaba with Ismail. Muslims keep the Eid al-Adha in memory of his test.[^wikipedia-abraham-in-islam]"
+      ],
+      "outside": [
+        "No outside text from his time names Abraham. Some scholars place the stories in the Middle Bronze Age; others see them as later traditions shaped in the time of the kings or the exile. The text itself puts them early.[^wikipedia-abraham]",
+        "Excavations at Ur found a rich city in the third and early second millennium BC, but nothing points to him by name. Some think the Ur in the story is a different place.[^wikipedia-ur-kasdim]"
+      ],
+      "art": [
+        "Painters return to the near-sacrifice: Caravaggio and Rembrandt each show the angel seizing Abraham's arm. The three visitors at Mamre fill a mosaic at San Vitale in Ravenna.",
+        "In Christian art the three visitors at his tent (Genesis 18) often stand for the Trinity. The best-known icon is Rublev's, though it shows only the three angels."
+      ],
+      "questions": [
+        "Abraham left without knowing where he was going. What would make you do that?",
+        "Did Abraham stop being a man of faith when he argued with God over Sodom, or did that show it?",
+        "Three faiths call him father. What does each take from him?"
+      ]
+    },
+    "hover": {
+      "role": "Patriarch, father of faith",
+      "when-where": "Ur, Haran, Canaan, Egypt",
+      "story": "Called, promised, tested"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "175",
+          "label": "years he lived (Genesis 25:7)",
+          "source": "wikipedia-abraham"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "75",
+          "label": "his age when he left Haran (Genesis 12:4)",
+          "source": "wikipedia-abraham"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did Abraham live? Some scholars see a real person behind the stories; others think the patriarchs are later traditions. No outside source names him, so the question stays open.[^wikipedia-abraham]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "The cave of Machpelah at Hebron still holds the tomb Jews call the Cave of the Patriarchs and Muslims the Ibrahimi Mosque. Both faiths pray there.[^wikipedia-cave-of-the-patriarchs]"
+      }
+    }
+  }
 }

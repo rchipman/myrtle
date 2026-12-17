@@ -51,5 +51,82 @@
     "people": ["hannah", "elkanah", "eli", "saul", "david"],
     "places": ["ramah", "shiloh", "mizpah"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Samuel was the last judge of Israel and a prophet. Hannah, who had no child, prayed for him and gave him to the LORD at Shiloh. He heard God call him as a boy, led Israel when the ark was lost, and anointed its first two kings, Saul and then David.[^wikipedia-samuel]"
+      ],
+      "when-where": [
+        "Samuel was born at Ramah in the hill country of Ephraim, grew up at the shrine at Shiloh, and later judged Israel from Ramah on a yearly circuit through Bethel, Gilgal and Mizpah (1 Samuel 7:16-17). He lived in the eleventh century BC.",
+        "He died at Ramah and was buried there (1 Samuel 25:1).[^wikipedia-shiloh]"
+      ],
+      "family": [
+        "His father was Elkanah, and his mother Hannah, the favored but childless wife. She prayed in “bitter distress” and vowed to give a son to the LORD (1 Samuel 1:10-11).",
+        "Samuel named his sons Joel and Abijah, and they judged in Beersheba but took bribes (1 Samuel 8:1-3). Their failure was the elders' reason for asking for a king."
+      ],
+      "role": [
+        "Samuel is a prophet, a priest-like figure who offered sacrifice, and the last of the judges. “All Israel from Dan to Beersheba knew that Samuel was confirmed as a prophet of the LORD” (1 Samuel 3:20).",
+        "He is also the kingmaker. He anointed Saul and then David, and he spoke for the LORD to each of them.[^wikipedia-samuel]"
+      ],
+      "story": [
+        "Hannah named him Samuel “Because I have asked for him from the LORD” (1 Samuel 1:20). She brought him to Eli at Shiloh when he was weaned. In the night the LORD called, and Samuel, thinking it was Eli, ran to him three times. Eli told him to answer, “Speak, for Your servant is listening” (1 Samuel 3:9-10).[^wikipedia-eli-biblical-figure]",
+        "The Philistines defeated Israel and took the ark, and Eli's sons died (1 Samuel 4:10-11). Samuel called Israel back, and at Mizpah the Philistines were routed. He set up a stone called Ebenezer: “Thus far the LORD has helped us” (1 Samuel 7:12).",
+        "When he was old, the elders said, “appoint a king to judge us like all the other nations” (1 Samuel 8:5). He prayed, and the LORD said, “it is not you they have rejected, but they have rejected Me as their king” (1 Samuel 8:7). He anointed Saul (1 Samuel 10:1), rebuked him, and anointed David at Bethlehem (1 Samuel 16:13)."
+      ],
+      "words": [
+        "To Saul he said, “Obedience is better than sacrifice, and attentiveness is better than the fat of rams” (1 Samuel 15:22).",
+        "At Bethlehem, looking at Jesse's tall sons, he heard, “man sees the outward appearance, but the LORD sees the heart” (1 Samuel 16:7). In his farewell he invited anyone to bring a charge against him (1 Samuel 12:3), and promised not to stop praying for the people (1 Samuel 12:23)."
+      ],
+      "character": [
+        "Samuel is upright and stern. He judges fairly, is above bribes, and confronts kings. Even so, the choice of a king grieved him, and he cried out to the LORD all night over Saul (1 Samuel 15:11).",
+        "The books of Samuel show him loyal to God over the people's wishes, and still willing to give them the king they asked for.[^wikipedia-samuel]"
+      ],
+      "end": [
+        "“When Samuel died, all Israel gathered to mourn for him; and they buried him at his home in Ramah” (1 Samuel 25:1).",
+        "Even then he speaks once more. When Saul, afraid, had a woman at Endor bring up Samuel, he told the king that the LORD would hand Israel over to the Philistines and that “tomorrow you and your sons will be with me” (1 Samuel 28:19)."
+      ],
+      "later": [
+        "The New Testament counts him first of the prophets from his time on: “all the prophets from Samuel on... have proclaimed these days” (Acts 3:24). Hebrews lists him among the heroes of faith (Hebrews 11:32).",
+        "Judaism and Islam honor him as a prophet. In Jewish tradition a tomb at Nabi Samwil north of Jerusalem is held to be his.[^wikipedia-samuel]"
+      ],
+      "outside": [
+        "No outside inscription names him. The books of Samuel were put in their present form long after the events, and scholars see older sources blended with later editing.[^wikipedia-samuel]",
+        "The shrine at Shiloh is real: excavations found a large settlement of the period, which was destroyed, and Jeremiah later points to it as a warning (Jeremiah 7:12).[^wikipedia-shiloh]"
+      ],
+      "art": [
+        "Painters like the call in the night: Reynolds's The Infant Samuel shows a praying child in a pose still copied on greeting cards. Salvator Rosa painted the witch of Endor scene.",
+        "The visit to Jesse's house, where Samuel looks along a line of brothers, is a common scene in illuminated Bibles."
+      ],
+      "questions": [
+        "Samuel did not recognize God's voice at first. How do we learn to?",
+        "Samuel warned the people about kings and then crowned one. What does it take to lead people who ask for something you doubt?",
+        "“The LORD sees the heart.” How does that change how you judge anyone?"
+      ]
+    },
+    "hover": {
+      "role": "Judge, prophet, kingmaker",
+      "when-where": "Shiloh, Ramah, 11th century BC",
+      "story": "Called as a boy, anointed two kings"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "2",
+          "label": "kings he anointed: Saul and David",
+          "source": "wikipedia-samuel"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "Did Samuel really speak from the dead at Endor? The text says the woman saw “a god coming up” and that Samuel spoke. Readers split on whether it was Samuel, a trick, or something else; the passage itself does not explain.[^wikipedia-samuel]"
+      },
+      "story": {
+        "kind": "did-you-know",
+        "text": "Ebenezer means “stone of help.” The name survives in the line of the hymn “Here I raise my Ebenezer,” a nod to Samuel's stone.[^wikipedia-samuel]"
+      }
+    }
+  }
 }

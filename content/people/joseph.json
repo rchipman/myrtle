@@ -37,5 +37,89 @@
     "places": ["egypt", "canaan"],
     "themes": ["providence", "forgiveness"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Joseph was Jacob's favorite son. His brothers hated him and sold him into slavery in Egypt, where he rose from a prison cell to rule the land under Pharaoh. When famine drove his brothers to Egypt, he forgave them and saved his family. Genesis ends with him.[^wikipedia-joseph-genesis]"
+      ],
+      "when-where": [
+        "Joseph was raised in Canaan, at Hebron and Shechem. He was taken to Egypt, served Potiphar, was held in prison, and then ruled from Pharaoh's court (Genesis 37:36; 39:20; 41:46). His family settled in Goshen, in the eastern delta.",
+        "The story is set in the early second millennium BC by most counts, but dates are debated.[^wikipedia-joseph-genesis]"
+      ],
+      "family": [
+        "His mother was Rachel, who died giving birth to Benjamin. His father Jacob, called Israel, “loved Joseph more than his other sons, because Joseph had been born to him in his old age” (Genesis 37:3). He had ten older half-brothers.",
+        "In Egypt Pharaoh gave him a wife, Asenath, the daughter of Potiphera, priest of On. Their sons were Manasseh and Ephraim (Genesis 41:45-52). Jacob took them as his own, so they became two tribes (Genesis 48:5).[^wikipedia-joseph-genesis]"
+      ],
+      "role": [
+        "Joseph is a patriarch, a dreamer and an interpreter, and then Egypt's vizier. Pharaoh said, “I hereby place you over all the land of Egypt” (Genesis 41:41).",
+        "He is the one who keeps the family alive. “God sent me before you to preserve you as a remnant on the earth” (Genesis 45:7)."
+      ],
+      "story": [
+        "At seventeen he told his brothers his dreams, and they “hated him even more” (Genesis 37:5). They threw him into a pit and sold him to traders for twenty shekels of silver (Genesis 37:28). Potiphar gave him charge of the house until his wife accused him falsely and he was jailed (Genesis 39:20).",
+        "In prison he read the dreams of two officials, saying “Don't interpretations belong to God?” (Genesis 40:8). Two years on, Pharaoh dreamed of cows and grain. Joseph said, “I myself cannot do it... but God will give Pharaoh a sound answer” (Genesis 41:16). He proposed storing a fifth of the harvest for seven years of famine, and Pharaoh made him second only to himself.",
+        "When the famine came, his brothers bowed to him, and he did not reveal himself (Genesis 42:6-8). After testing them, he heard Judah offer to stay as a slave in Benjamin's place (Genesis 44:33). Then he said, “I am Joseph!” (Genesis 45:3)."
+      ],
+      "words": [
+        "His great lines are about God. “It was to save lives that God sent me before you” (Genesis 45:5). And years later, when the brothers feared him again: “what you intended against me for evil, God intended for good” (Genesis 50:20).",
+        "Before dying he said, “God will surely attend to you, and then you must carry my bones up from this place” (Genesis 50:25)."
+      ],
+      "character": [
+        "Joseph is gifted and, at first, a little vain. Prison and years of waiting change him. He refuses Potiphar's wife with, “how could I do such a great evil and sin against God?” (Genesis 39:9), tests his brothers, and then weeps.",
+        "His handling of the famine is not all kind. He bought the people's land and livestock for Pharaoh and reduced them to servitude (Genesis 47:20-21). Genesis lets that stand beside the praise.[^wikipedia-joseph-genesis]"
+      ],
+      "end": [
+        "Jacob blessed him as “a fruitful vine” (Genesis 49:22). Joseph died at 110, was embalmed and placed in a coffin in Egypt (Genesis 50:26).",
+        "Moses took his bones when Israel left Egypt (Exodus 13:19), and they were buried at Shechem (Joshua 24:32)."
+      ],
+      "later": [
+        "Hebrews names his faith: “when his end was near, spoke about the exodus of the Israelites and gave instructions about his bones” (Hebrews 11:22). Stephen retells how “God was with him” (Acts 7:9).",
+        "Christians have read Joseph as a figure of Jesus: sold by his own, raised from the pit, and saving those who wronged him. Genesis does not say this; later readers do.[^wikipedia-joseph-genesis] In Islam he is Yusuf, and the twelfth sura tells his story at length."
+      ],
+      "outside": [
+        "No Egyptian record names Joseph. The story has Egyptian touches: the gold chain, signet ring, linen robes and an Egyptian wife, and the title and name Zaphenath-paneah. Scholars debate how well they fit the second millennium.[^wikipedia-joseph-genesis]",
+        "Some link the story to the Hyksos, the Asian rulers of the delta, who would have welcomed a Semitic vizier. The link is a guess.[^wikipedia-hyksos]"
+      ],
+      "art": [
+        "The robe, the pit and Potiphar's wife are the favorite scenes. Rembrandt painted and etched several. Medieval and Renaissance cycles tell it as a chain of episodes.",
+        "Thomas Mann turned the story into four novels, Joseph and His Brothers. Andrew Lloyd Webber's musical Joseph and the Amazing Technicolor Dreamcoat made the coat famous."
+      ],
+      "questions": [
+        "Joseph's brothers did the worst they could and he forgave them. Why was he able to?",
+        "He read the story as God's plan and still held them responsible. Is that both or neither?",
+        "What do you make of what Joseph did to Egypt's farmers in the famine?"
+      ]
+    },
+    "hover": {
+      "role": "Dreamer, vizier, family's savior",
+      "when-where": "Canaan and Egypt",
+      "story": "Sold, jailed, raised, forgave"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "20",
+          "label": "shekels of silver, his price (Genesis 37:28)",
+          "source": "wikipedia-joseph-genesis"
+        }
+      ],
+      "end": [
+        {
+          "value": "110",
+          "label": "years he lived (Genesis 50:26)",
+          "source": "wikipedia-joseph-genesis"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was there a real Joseph? Egyptian detail in the story is checked against what we know of the period, and scholars differ on whether it fits the early second millennium or a later time. No Egyptian text names him.[^wikipedia-joseph-genesis]"
+      },
+      "words": {
+        "kind": "look-closer",
+        "text": "The robe is often called a “coat of many colors,” from older English translations. The Hebrew phrase is rare, and others render it a long robe with sleeves. The point is the favor it showed.[^wikipedia-joseph-genesis]"
+      }
+    }
+  }
 }
