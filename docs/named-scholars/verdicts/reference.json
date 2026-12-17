@@ -39,7 +39,11 @@
     "names": ["Dodd"],
     "verdict": "fixed",
     "sources": ["wikipedia-propitiation"],
-    "note": "Wikipedia Propitiation does not say Bibles followed Dodd, only that his 1935 expiation reading gained wide support and the RSV translated expiation. Now: some modern Bibles, such as the RSV, use that word."
+    "note": "Wikipedia Propitiation does not say Bibles followed Dodd, only that his 1935 expiation reading gained wide support and the RSV translated expiation. Now: some modern Bibles, such as the RSV, use that word.",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia Propitiation: Dodd put the case for hilasterion as expiation in 1935, it gained wide support; RSV (and NAB) translate hilasmos/hilasterion as expiation. Line now claims no more. Gloss 'the wiping away of sin' is not on the page (neighbouring, flagged)."
+    }
   },
   "content/reference/christian.json#4c0b03e6e6": {
     "sentence": "His use of the name helped it win out, and Roman writers such as Pliny and Tacitus used it too.",
@@ -53,7 +57,11 @@
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["wikipedia-angarium"],
-    "note": "Wikipedia Angarium gives Herodotus' description and the Farley Building inscription, but puts the praise on the Greco-Roman world. Praised became described."
+    "note": "Wikipedia Angarium gives Herodotus' description and the Farley Building inscription, but puts the praise on the Greco-Roman world. Praised became described.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Angarium: Herodotus (Histories VIII) describes the Persian couriers; a translated sentence from his account is inscribed on the Farley Building, New York. 'Described' is supported; 'his words' is a translation of his sentence."
+    }
   },
   "content/reference/devoted-to-destruction.json#16ad0bd21e": {
     "sentence": "Maimonides taught that Joshua offered them three choices: to flee, to make peace, or to fight.",
@@ -81,7 +89,11 @@
     "names": ["Augustine", "Aquinas", "Calvin", "Origen"],
     "verdict": "fixed",
     "sources": ["wikipedia-herem"],
-    "note": "Wikipedia Herem (Hofreiter) says Origen held the spiritual reading primary but did not deny the events were historical; nothing on enemies as sins. Dropped that clause, now: without denying that the events happened."
+    "note": "Wikipedia Herem (Hofreiter) says Origen held the spiritual reading primary but did not deny the events were historical; nothing on enemies as sins. Dropped that clause, now: without denying that the events happened.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Herem (Christian views, Hofreiter): Augustine, Aquinas, Calvin defended a literal reading (real historical events God commanded); Origen held the spiritual interpretation primary but did not deny the events were historical. Matches the line; the dropped enemies-as-sins clause is gone."
+    }
   },
   "content/reference/devoted-to-destruction.json#d669a300ad": {
     "sentence": "Kenneth Kitchen argued that sweeping language of total destruction was a regular feature of ancient war reports.",
@@ -116,7 +128,11 @@
     "names": ["Arnold"],
     "verdict": "fixed",
     "sources": ["dewaay-colossian-heresy-part-1"],
-    "note": "Mohr Siebeck page has no description and Wikipedia Colossians does not name Arnold. DeWaay (Critical Issues Commentary 69) reports Arnold concludes the stoicheia are evil, hostile powers that people feared, with folk religion behind the Colossian error. Dropped spirit, called on and Phrygia."
+    "note": "Mohr Siebeck page has no description and Wikipedia Colossians does not name Arnold. DeWaay (Critical Issues Commentary 69) reports Arnold concludes the stoicheia are evil, hostile powers that people feared, with folk religion behind the Colossian error. Dropped spirit, called on and Phrygia.",
+    "verified": {
+      "ok": true,
+      "note": "Opened cicministry.org issue69 (DeWaay): Arnold concludes the stoicheia are evil, hostile powers, feared by Jews and pagans, and that popular folk religion lies behind the Colossian error. Matches the line; spirit/Phrygia dropped."
+    }
   },
   "content/reference/enrolled-widow.json#a3f84eb1b5": {
     "sentence": "John Chrysostom noticed that age alone was not enough: “It is not her own doing that she is threescore years old.”",
@@ -179,7 +195,11 @@
     "names": ["Jerome"],
     "verdict": "fixed",
     "sources": ["wikipedia-biblical-inspiration", "wiktionary-inspiration"],
-    "note": "Etymology of inspiration was unbacked; added Wiktionary (from Latin inspiratio, inspirare) beside Wikipedia's Jerome rendering divinitus inspirata."
+    "note": "Etymology of inspiration was unbacked; added Wiktionary (from Latin inspiratio, inspirare) beside Wikipedia's Jerome rendering divinitus inspirata.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Biblical inspiration: Jerome translated theopneustos of 2 Tim 3:16 as divinitus inspirata. Opened Wiktionary inspiration: from Middle English inspiracioun, Old French inspiration, Late Latin inspirationem, from inspiro. Both halves supported."
+    }
   },
   "content/reference/god-breathed.json#f1e0405799": {
     "sentence": "The Greek theopneustos, translated “God-breathed” or “inspired by God,” was rendered divinitus inspirata in Jerome's Vulgate.",
@@ -207,14 +227,22 @@
     "names": ["Luther"],
     "verdict": "fixed",
     "sources": ["wikipedia-household-code"],
-    "note": "Wikipedia Household code does not say Luther coined the term, only that it derives from the heading Haustafel in his Small Catechism (1529). Claim reworded to that."
+    "note": "Wikipedia Household code does not say Luther coined the term, only that it derives from the heading Haustafel in his Small Catechism (1529). Claim reworded to that.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Household code: the term derives from the heading Haustafel used by Martin Luther in his Small Catechism (1529); page does not say he coined it, and the claim no longer does."
+    }
   },
   "content/reference/hyssop.json#f9877179b4": {
     "sentence": "Jewish teachers such as Saadia Gaon and Maimonides identified it with a herb, Syrian oregano, that grows wild in Israel.",
     "names": ["Maimonides"],
     "verdict": "fixed",
     "sources": ["wikipedia-ezov"],
-    "note": "Wikipedia Ezov: Maimonides, Saadia Gaon and earlier commentators identified ezov with Origanum syriacum, which grows wild in Israel; among rocks was unbacked, now grows wild."
+    "note": "Wikipedia Ezov: Maimonides, Saadia Gaon and earlier commentators identified ezov with Origanum syriacum, which grows wild in Israel; among rocks was unbacked, now grows wild.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Ezov: Maimonides, Saadia Gaon and earlier Jewish commentators identified ezov with Origanum syriacum, which grows wild in Israel; primary ingredient of za'atar. 'Syrian oregano' as the English name is not on the page but is the plain name of the species. Neighbouring: 'sharp smell' is not on the page (it says aromatic)."
+    }
   },
   "content/reference/itching-ears.json#7e4faf2d82": {
     "sentence": "Matthew Poole wrote that their ears itch, and they must have those that will scratch them.",
@@ -228,7 +256,11 @@
     "names": ["Poole"],
     "verdict": "fixed",
     "sources": ["wikipedia-itching-ears"],
-    "note": "Neither Wikipedia Itching ears nor Matthew Poole calls him a Puritan (a presbyterian). Dropped The Puritan; the quote is word for word on the Itching ears page."
+    "note": "Neither Wikipedia Itching ears nor Matthew Poole calls him a Puritan (a presbyterian). Dropped The Puritan; the quote is word for word on the Itching ears page.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Itching ears: quotes Poole's Commentary as 'their ears itch, and they must have those that will scratch them', word for word; page gives no label for him, and the line now has none."
+    }
   },
   "content/reference/locust.json#1e5a5e6850": {
     "sentence": "Young wingless hoppers march together in bands, and the winged adults rise in swarms that ride the wind 60 to 120 miles in a day.",
@@ -259,7 +291,11 @@
       "seely-tyndale-at-one-ment",
       "bible-gateway-encyclopedia-mercy-seat"
     ],
-    "note": "Wikipedia Mercy seat names neither Tyndale nor Luther. Added Seely (BYU RSC): Tyndale coined merciseate in Exod 25:17, likely influenced by Luther's Gnadenstuhl, Pentateuch 1530; Bible Gateway Encyclopedia: Tyndale's mercy seat adopted from Luther."
+    "note": "Wikipedia Mercy seat names neither Tyndale nor Luther. Added Seely (BYU RSC): Tyndale coined merciseate in Exod 25:17, likely influenced by Luther's Gnadenstuhl, Pentateuch 1530; Bible Gateway Encyclopedia: Tyndale's mercy seat adopted from Luther.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Seely (BYU RSC): Tyndale coined merciseate at Exod 25:17-18, most likely influenced by Luther's Gnadenstuhl; Tyndale's Pentateuch is dated 1530 on the same page (so 1530s is inferred, not stated beside the coinage); Bible Gateway Encyclopedia: Tyndale's 'mercy seat' adopted from Luther's rendering (spelled Gnadensthul). 'Seat of grace' is the English of the German, not on the page. Passes, with the date as an inference."
+    }
   },
   "content/reference/mercy-seat.json#ccbc3fefcc": {
     "sentence": "The English term “mercy seat” was coined by William Tyndale, following Luther's Gnadenstuhl, to render the Hebrew kapporet.",
@@ -269,7 +305,11 @@
       "seely-tyndale-at-one-ment",
       "bible-gateway-encyclopedia-mercy-seat"
     ],
-    "note": "Added Seely (BYU RSC): Tyndale coined merciseate at Exod 25:17 (the kapporet), likely from Luther's Gnadenstuhl; Bible Gateway Encyclopedia says the same."
+    "note": "Added Seely (BYU RSC): Tyndale coined merciseate at Exod 25:17 (the kapporet), likely from Luther's Gnadenstuhl; Bible Gateway Encyclopedia says the same.",
+    "verified": {
+      "ok": true,
+      "note": "Same two pages as the body line: Seely says Tyndale coined merciseate at Exod 25:17 (the kapporet passage), likely from Luther's Gnadenstuhl; Bible Gateway Encyclopedia says Tyndale's term was adopted from Luther. 'Coined' is Seely's word."
+    }
   },
   "content/reference/myrrh.json#308f8473ca": {
     "sentence": "Myrrh is a gum-resin from thorny Commiphora trees of the Horn of Africa and Arabia.",
@@ -339,7 +379,11 @@
     "names": ["Calvin"],
     "verdict": "fixed",
     "sources": ["calvin-biblehub-2-thessalonians-2", "wikipedia-katechon"],
-    "note": "Wikipedia Katechon does not name Calvin. Added Calvin on 2 Thess 2:6 (BibleHub): the gospel must first be spread, until its career is completed; Wikipedia gives Holy Spirit and church."
+    "note": "Wikipedia Katechon does not name Calvin. Added Calvin on 2 Thess 2:6 (BibleHub): the gospel must first be spread, until its career is completed; Wikipedia gives Holy Spirit and church.",
+    "verified": {
+      "ok": true,
+      "note": "Opened BibleHub Calvin on 2 Thess 2: he rejects the Roman Empire and the Spirit, and says the gospel had to be spread widely first: 'the delay, until the career of the gospel should be completed'. Opened Wikipedia Katechon: 'Other scholars suggest the katechon is the Holy Spirit or the Church'; no Calvin there, and the line no longer relies on it for him."
+    }
   },
   "content/reference/scythian.json#5dce16c4bf": {
     "sentence": "A horse-riding people of the steppes north of the Black Sea, whom Greeks used as the picture of a wild barbarian.",
@@ -377,6 +421,10 @@
       "calvin-biblehub-2-thessalonians-3",
       "wikipedia-he-who-does-not-work-neither-shall-he-eat"
     ],
-    "note": "Added Calvin on 2 Thess 3 (BibleHub): reckoned to be ataktos, (disorderly.)"
+    "note": "Added Calvin on 2 Thess 3 (BibleHub): reckoned to be ataktos, (disorderly.)",
+    "verified": {
+      "ok": true,
+      "note": "Opened BibleHub Calvin on 2 Thess 3: 'reckoned to be ataktos, (disorderly.)' (in the comment on vv. 6-10, same page; the v. 11 note calls them irregular and disorderly). Opened Wikipedia He who does not work: NRSV block quote of 2 Thess 3:10-12 includes 'living in idleness, mere busybodies'. Both halves supported; 'rendered' rests on the English translator's gloss of Calvin."
+    }
   }
 }
