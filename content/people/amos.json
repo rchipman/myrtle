@@ -38,12 +38,152 @@
       "text": "The Lives of the Prophets, a later writing outside the Bible, says Amos was killed by the son of Amaziah and buried in his home town.",
       "certainty": "tradition",
       "sources": ["wikipedia-amos-prophet", "wikipedia-lives-of-the-prophets"]
+    },
+    {
+      "text": "Amos saw visions of locusts, a plumb line and a basket of summer fruit, each showing that Israel's end was coming.",
+      "certainty": "scripture",
+      "refs": ["Amos 7:1-9", "Amos 8:1-2"],
+      "section": "story"
+    },
+    {
+      "text": "Amos pictured God as a lion who roars from Zion, and spoke against those who sell the poor for silver and trample the needy.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:2", "Amos 2:6-7", "Amos 8:4-6"],
+      "section": "role"
+    },
+    {
+      "text": "Amos closed his book with a promise to restore the fallen tent of David.",
+      "certainty": "scripture",
+      "refs": ["Amos 9:11-15"],
+      "section": "later"
+    },
+    {
+      "text": "James quoted Amos 9:11-12 at the council in Jerusalem, and Stephen quoted Amos 5:25-27.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:16-17", "Acts 7:42-43"],
+      "section": "later"
+    },
+    {
+      "text": "Amos is the first prophet whose messages were written down, and what we know of him comes only from his book.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amos-prophet"],
+      "section": "character"
+    },
+    {
+      "text": "Orthodox churches keep his feast on 15 June and the Catholic Church on 31 March; in Islam he is Amus, known only from later Jewish tales.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-amos-prophet"],
+      "section": "later"
+    },
+    {
+      "text": "Scholars disagree about which Tekoa Amos came from and how much of the book's biography to trust.",
+      "certainty": "debated",
+      "sources": ["wikipedia-amos-prophet"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Tekoa in Judah",
+          "text": "The usual view places Tekoa south of Jerusalem, so Amos was a southerner sent north to Israel.",
+          "sources": ["wikipedia-amos-prophet"]
+        },
+        {
+          "label": "Tekoa in Galilee",
+          "text": "Gary Rendsburg argues the town was in Galilee, in the north, so Amos preached near home.",
+          "sources": ["wikipedia-amos-prophet"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Amos 1:1", "Amos 7:10-17"],
     "people": ["jeroboam-ii", "uzziah", "amaziah-amos-7-10"],
-    "places": ["tekoa", "bethel", "samaria"]
+    "places": [
+      "tekoa",
+      "bethel",
+      "samaria",
+      "gilgal",
+      "damascus",
+      "gaza",
+      "carmel"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Amos was a shepherd and fig farmer from Tekoa, in the days of Jeroboam II of Israel and Uzziah of Judah. He was not a trained prophet. God sent him north to Bethel and Samaria to say that rich, comfortable Israel would fall, because it sold the poor and offered feasts and songs without justice. He is the first prophet whose words were written down, and his book is the third of the Twelve.[^wikipedia-amos-prophet]"
+      ],
+      "when-where": [
+        "Amos spoke about 760 to 755 BC, “two years before the earthquake,” in the days “when Uzziah was king of Judah and Jeroboam son of Jehoash was king of Israel” (Amos 1:1). Zechariah recalls that quake centuries later.[^wikipedia-amos-prophet]",
+        "Israel was rich. Jeroboam II had won back land from Syria to the Dead Sea, and there was a long peace and trade; but corruption and the oppression of the poor were common.[^wikipedia-amos-prophet] Amos preached in the north, in Samaria and at Bethel, though he came from Judah.[^wikipedia-amos-prophet]"
+      ],
+      "family": [
+        "Nothing is known of Amos' family. The Bible says only that he was “among the sheepherders of Tekoa” (Amos 1:1). He called himself “a herdsman and a tender of sycamore-fig trees” (Amos 7:14), so he worked the land, not the temple.[^wikipedia-amos-prophet]"
+      ],
+      "role": [
+        "Amos' work was to speak God's word to a nation that thought itself safe. He opens, “The LORD roars from Zion and raises His voice from Jerusalem” (Amos 1:2), and he pronounces judgment on Israel's neighbors before turning on Israel itself: “For three transgressions of Israel, even four, I will not revoke My judgment, because they sell the righteous for silver and the needy for a pair of sandals” (Amos 2:6).",
+        "His main charge is injustice. The rich “trample on the heads of the poor as on the dust of the earth” (Amos 2:7), and merchants ask, “When will the Sabbath end, that we may market wheat?” while they “cheat with dishonest scales” (Amos 8:5). Worship cannot cover it: “I hate, I despise your feasts” (Amos 5:21).[^wikipedia-amos-prophet]"
+      ],
+      "story": [
+        "Amos' book holds five visions. In the first two he saw locusts and fire, and he begged, “Lord GOD, please forgive! How will Jacob survive, since he is so small?” and “the LORD relented” (Amos 7:2-3). In the third God stood by a wall with a plumb line: “I am setting a plumb line among My people Israel; I will no longer spare them” (Amos 7:7-8). In the fourth Amos saw “a basket of summer fruit,” and God said, “The end has come for My people Israel” (Amos 8:1-2).",
+        "At Bethel the priest Amaziah told King Jeroboam, “Amos has conspired against you,” then told Amos, “Go away, you seer! Flee to the land of Judah... But never prophesy at Bethel again, because it is the sanctuary of the king” (Amos 7:10-13). Amos answered, “I was not a prophet,” “nor was I the son of a prophet; rather, I was a herdsman and a tender of sycamore-fig trees.” But the LORD “took me from following the flock” and sent him to prophesy to Israel (Amos 7:14-15).",
+        "Amos then told Amaziah he would die on pagan soil and Israel would go into exile (Amos 7:16-17). The Bible does not say what happened next. Scholars think Amos was driven back to Judah and wrote his messages down, so that if his hearers refused them, later readers might read them.[^wikipedia-amos-prophet]"
+      ],
+      "words": [
+        "Amos' best-known words are God's: “But let justice roll on like a river, and righteousness like an ever-flowing stream” (Amos 5:24). Martin Luther King Jr. quoted them in his I Have a Dream speech.[^wikipedia-amos-prophet]",
+        "His own plainest words are the answer to Amaziah, “I was not a prophet” (Amos 7:14), and “Surely the Lord GOD does nothing without revealing His plan to His servants the prophets” (Amos 3:7)."
+      ],
+      "character": [
+        "Amos is blunt, practical and close to the ground. He draws his pictures from sheep, lions, locusts and summer fruit, and he does not flatter. He is also a man who pleads for his people: twice he asked God to forgive and God relented (Amos 7:2-3).",
+        "Scholars say that for Amos religion is not ritual but righteousness, and that he is one of the most uncompromising monotheists among the prophets.[^wikipedia-amos-prophet] Isaiah seems to have known his book and echoed it.[^wikipedia-amos-prophet]"
+      ],
+      "end": [
+        "The Bible does not tell how Amos died. The Lives of the Prophets, a later writing outside the Bible, says Amaziah's son killed him and that he was buried in his own country.[^wikipedia-amos-prophet] Scholars find no reason to doubt that he was forced to leave the north.[^wikipedia-amos-prophet]"
+      ],
+      "later": [
+        "Amos ends his book with hope. God says, “In that day I will restore the fallen tent of David,” and “I will restore My people Israel from captivity” (Amos 9:11, 14). At the council in Jerusalem, James quoted this to show that Gentiles could join the people of God: “so that the remnant of men may seek the Lord, and all the Gentiles who are called by My name” (Acts 15:16-17). Stephen quoted Amos' question about sacrifices in the wilderness (Acts 7:42-43).",
+        "The Orthodox churches remember Amos on 15 June (28 June in the old calendar), the Catholic Church on 31 March, and the Armenian Church on 31 July with the other minor prophets. Muslim writers call him Amus and know him only from Jewish tales; he is not in the Quran.[^wikipedia-amos-prophet]"
+      ],
+      "outside": [
+        "Amos' biography comes almost only from his own book, and in recent years many scholars have grown more doubtful of its picture of him.[^wikipedia-amos-prophet] Some argue the book was shaped by editors after his time. Even where Tekoa lay is argued: the usual view says Judah, but Gary Rendsburg thinks it was a Galilean town.[^wikipedia-amos-prophet]",
+        "The book's date is clearer. Its mention of an earthquake in Uzziah's reign, one that Zechariah 14:5 recalls, ties it to the middle of the eighth century BC.[^wikipedia-amos-prophet]"
+      ],
+      "questions": [
+        "Amos said worship without justice was a noise God would not hear. What would count as the justice that goes with a song?",
+        "Amaziah told Amos to go and earn his bread elsewhere. How do people try to move a hard message somewhere it will cost them nothing?",
+        "Twice Amos begged God to forgive, and God relented; then he saw the plumb line. What is it to speak hard truth and still plead for the people?"
+      ]
+    },
+    "hover": {
+      "role": "Herdsman who warned rich Israel",
+      "when-where": "Tekoa to Bethel, about 760 BC",
+      "story": "Five visions; sent away from Bethel"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "c. 760 BC",
+          "label": "when he spoke, under Jeroboam II",
+          "source": "wikipedia-amos-prophet"
+        }
+      ],
+      "story": [
+        {
+          "value": "5",
+          "label": "visions in the book (Amos 7-9)",
+          "source": "wikipedia-amos-prophet"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "A plumb line is a weight on a string that shows whether a wall is straight. In Amos' vision God held one beside Israel and said He would no longer spare them (Amos 7:7-8).[^wikipedia-amos-prophet]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Where was Amos' Tekoa? Most place it south of Jerusalem in Judah, which makes him a southern prophet sent north; Gary Rendsburg argues for a town in Galilee.[^wikipedia-amos-prophet]"
+      }
+    }
+  }
 }

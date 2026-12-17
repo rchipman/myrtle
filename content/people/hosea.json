@@ -48,6 +48,60 @@
       "text": "A tomb at Safed is shown as Hosea's by later tradition, but the Jewish Encyclopedia called the tradition historically worthless.",
       "certainty": "tradition",
       "sources": ["wikipedia-hosea"]
+    },
+    {
+      "text": "The LORD told Hosea to take a wife who would be unfaithful, because the land was unfaithful to Him.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:2"],
+      "section": "family"
+    },
+    {
+      "text": "Later God told Hosea to love his wife again, and he bought her back for fifteen shekels of silver and some barley.",
+      "certainty": "scripture",
+      "refs": ["Hos 3:1-3"],
+      "section": "story"
+    },
+    {
+      "text": "Hosea's book says God taught Israel to walk and led it with cords of kindness, and that God will not destroy Ephraim.",
+      "certainty": "scripture",
+      "refs": ["Hos 11:1-4", "Hos 11:8-9"],
+      "section": "role"
+    },
+    {
+      "text": "Matthew applies Hosea 11:1 to Jesus' return from Egypt, and Paul applies Hosea's promise about \"not My people\" to Jews and Gentiles.",
+      "certainty": "scripture",
+      "refs": ["Matt 2:15", "Rom 9:25-26"],
+      "section": "later"
+    },
+    {
+      "text": "Hosea is the only prophet of Israel in his time whose written prophecy survives, and he was probably a native of the northern kingdom.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hosea"],
+      "section": "when-where"
+    },
+    {
+      "text": "Christian writers read Hosea's buying back of Gomer as a picture of Christ and the church.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hosea"],
+      "section": "later"
+    },
+    {
+      "text": "Scholars disagree on how much of Hosea's book comes from the eighth-century prophet and how much from later editors.",
+      "certainty": "debated",
+      "sources": ["wikipedia-hosea"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "One eighth-century prophet",
+          "text": "Most scholars since the nineteenth and twentieth centuries date the book to the time of Jeroboam II and read it as one prophet's work.",
+          "sources": ["wikipedia-hosea"]
+        },
+        {
+          "label": "Shaped by editors",
+          "text": "Since the 1980s some studies say its unity was made by editors, and they differ on the stages and on what the prophet himself wrote.",
+          "sources": ["wikipedia-hosea"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -63,7 +117,86 @@
       "ahaz",
       "hezekiah"
     ],
-    "places": ["samaria", "bethel", "jezreel"]
+    "places": ["samaria", "bethel", "jezreel", "gilgal"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Hosea was a prophet of the northern kingdom of Israel in its last decades, the son of Beeri. God told him to marry Gomer, and his family became a living picture of God's love for an unfaithful people. His three children bore names that were warnings, and he bought Gomer back after she left. His name means “salvation,” and he is the first of the Twelve Minor Prophets.[^wikipedia-hosea]"
+      ],
+      "when-where": [
+        "The book opens, “the word of the LORD that came to Hosea son of Beeri in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and of Jeroboam son of Jehoash, king of Israel” (Hosea 1:1). His ministry may have lasted some sixty years, from Jeroboam II (787 to 747 BC) to Hoshea (731 to 722 BC), the last king, and seems to have ended before Samaria fell in 722 or 721 BC.[^wikipedia-hosea]",
+        "Hosea does not name his town, but his detailed knowledge of the north shows he was a native of the kingdom of Israel. He was the only prophet of Israel in his time to leave written prophecy.[^wikipedia-hosea]"
+      ],
+      "family": [
+        "Hosea “married Gomer daughter of Diblaim” (Hosea 1:3). Her unfaithfulness stood for Israel's.[^wikipedia-hosea] They had three children, and God named each of them: a son, Jezreel; a daughter, Lo-ruhamah, “no compassion”; and a son, Lo-ammi, “not My people” (Hosea 1:4, 6, 9).",
+        "The name Hosea was common and means “salvation.” Moses first called Joshua son of Nun by this name, Hoshea, before giving him the longer form (Numbers 13:16).[^wikipedia-hosea]"
+      ],
+      "role": [
+        "Hosea's work was to say that Israel had broken its covenant, and that God had not given up. The LORD “has a case against the people of the land”: “There is no truth, no loving devotion, and no knowledge of God in the land!” (Hosea 4:1). “My people are destroyed for lack of knowledge,” God says (Hosea 4:6).",
+        "He is the prophet of faithful love. God says, “I desire mercy, not sacrifice, and the knowledge of God rather than burnt offerings” (Hosea 6:6). Beneath his message of ruin, the Wikipedia article says, lies a promise of restoration.[^wikipedia-hosea]"
+      ],
+      "story": [
+        "God began with an order: “Go, take a prostitute as your wife and have children of adultery, because this land is flagrantly prostituting itself by departing from the LORD” (Hosea 1:2). Hosea married Gomer. The names of their children were warnings: “I will no longer have compassion on the house of Israel,” and “you are not My people, and I am not your God” (Hosea 1:6, 9).",
+        "Even so God promises a return: in the very place where it was said, “You are not My people,” they will be called “sons of the living God” (Hosea 1:10). Of Israel's unfaithful years, God says, “I will allure her and lead her to the wilderness, and speak to her tenderly” (Hosea 2:14), and “I will betroth you to Me forever” (Hosea 2:19).",
+        "Later God told Hosea, “Go show love to your wife again, though she is loved by another and is an adulteress. Love her as the LORD loves the Israelites.” Hosea says, “So I bought her for fifteen shekels of silver and a homer and a lethech of barley” (Hosea 3:1-2). In the book's best-known passage God says of Israel, “When Israel was a child, I loved him, and out of Egypt I called My son” (Hosea 11:1), and “How could I give you up, O Ephraim?” (Hosea 11:8)."
+      ],
+      "words": [
+        "Hosea's most tender lines are God's. “It was I who taught Ephraim to walk, taking them by the arms, but they never realized that it was I who healed them. I led them with cords of kindness, with ropes of love” (Hosea 11:3-4).",
+        "His last chapter is an invitation: “Return, O Israel, to the LORD your God, for you have stumbled by your iniquity,” and God answers, “I will heal their apostasy; I will freely love them, for My anger has turned away from them” (Hosea 14:1, 4)."
+      ],
+      "character": [
+        "Almost nothing is said of Hosea himself, and the book is more about God than about the man.[^wikipedia-hosea] He does what he is told, though it cost him much, and he feels what God feels. The Talmud calls him the greatest prophet of his generation.[^wikipedia-hosea]",
+        "The rabbis tell that when God asked him to defend Israel, Hosea told God to choose another people, and God's answer was the marriage to Gomer, to teach him what it is to love an unfaithful partner.[^wikipedia-hosea]"
+      ],
+      "end": [
+        "The Bible does not say how Hosea died. A tomb in the Jewish cemetery of Safed is shown as his, but the Jewish Encyclopedia judged the tradition “historically worthless.”[^wikipedia-hosea]"
+      ],
+      "later": [
+        "The New Testament reads Hosea twice. Matthew says Jesus' return from Egypt fulfilled “Out of Egypt I called My Son” (Matthew 2:15), and Jesus quotes Hosea: “I desire mercy, not sacrifice” (Matthew 9:13). Paul writes that God will call “‘My People’ who are not My people,” and says of both Jews and Gentiles that they will be called “sons of the living God” (Romans 9:25-26).",
+        "Christian writers read Hosea and Gomer as Christ and the church, and the buying back of Gomer as the redemption of the cross.[^wikipedia-hosea] Charles Spurgeon preached on Hosea 1:7 as a picture of God's mercy.[^wikipedia-hosea] Jewish services read from Hosea on several Sabbaths, including Shabbat Shuvah, and the Orthodox churches keep his feast on 17 October.[^wikipedia-hosea] In Islam, Hushaya son of Biri is counted among the prophets sent to Israel.[^wikipedia-hosea]"
+      ],
+      "outside": [
+        "Most scholars date Hosea to the days of Jeroboam II, but since the 1980s some have argued that editors made the book's unity and disagree widely on how much belongs to the eighth-century prophet. Even so, the history of the eighth century is generally thought to show through the text.[^wikipedia-hosea]",
+        "Hosea's marriage was a sign: the article reads it as God's way of showing Hosea, and Israel, what unfaithfulness costs, and it notes that God told him from the start that she would be unfaithful.[^wikipedia-hosea]"
+      ],
+      "questions": [
+        "Hosea's children were named “No compassion” and “Not My people.” What does it do to a family to carry a warning in its names?",
+        "Hosea bought back his wife for silver and barley. What does it cost to love someone who has left?",
+        "God says, “I desire mercy, not sacrifice.” When do religious acts take the place of mercy?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet of faithful love",
+      "when-where": "Northern Israel, 8th century BC",
+      "story": "Married Gomer; bought her back"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "~60 years",
+          "label": "his ministry, Jeroboam II to Hoshea",
+          "source": "wikipedia-hosea"
+        }
+      ],
+      "story": [
+        {
+          "value": "15 shekels",
+          "label": "silver he paid for Gomer (Hosea 3:2)",
+          "source": "wikipedia-hosea"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "Hosea and Joshua were once one name. Moses called Joshua son of Nun Hoshea, “salvation,” before he gave him the longer name Joshua, “the LORD saves” (Numbers 13:16).[^wikipedia-hosea]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Who wrote Hosea's book? Most scholars see an eighth-century prophet under Jeroboam II; since the 1980s some see editors who shaped it later.[^wikipedia-hosea]"
+      }
+    }
+  }
 }

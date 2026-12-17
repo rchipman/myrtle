@@ -28,12 +28,180 @@
       "text": "David sang a lament for Saul and Jonathan.",
       "certainty": "scripture",
       "refs": ["2Sam 1:17-27"]
+    },
+    {
+      "text": "Saul was the son of Kish, of the tribe of Benjamin, and was a head taller than anyone in Israel.",
+      "certainty": "scripture",
+      "refs": ["1Sam 9:1-2"],
+      "section": "family"
+    },
+    {
+      "text": "Saul was thirty years old when he became king, and the Hebrew text gives his reign as forty-two years; Paul says he ruled forty years.",
+      "certainty": "scripture",
+      "refs": ["1Sam 13:1", "Acts 13:21"],
+      "section": "when-where"
+    },
+    {
+      "text": "Samuel told Saul his kingdom would not last because he did not keep the LORD's command, and later that the LORD had torn the kingdom from him.",
+      "certainty": "scripture",
+      "refs": ["1Sam 13:13-14", "1Sam 15:28"],
+      "section": "story"
+    },
+    {
+      "text": "Saul went to a medium at Endor, and Samuel's spirit told him he would die the next day.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:7", "1Sam 28:19"],
+      "section": "story"
+    },
+    {
+      "text": "The men of Jabesh-gilead took the bodies of Saul and his sons from the wall of Beth-shan and buried their bones; David later moved them to Zela.",
+      "certainty": "scripture",
+      "refs": ["1Sam 31:11-13", "2Sam 21:12-14"],
+      "section": "end"
+    },
+    {
+      "text": "Rabbinic tradition holds two views of Saul: one makes him flawed and a weak branch, the other makes him modest, humane and without sin until the Amalekite war.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-saul"],
+      "section": "later"
+    },
+    {
+      "text": "Muslim tradition identifies Saul with Talut, a king chosen by a prophet of Israel who led them against Goliath.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-saul"],
+      "section": "later"
+    },
+    {
+      "text": "Historians disagree whether Saul's kingdom was a real state or a later ideal of the monarchy, because almost everything about it comes from the Bible.",
+      "certainty": "debated",
+      "sources": ["wikipedia-saul"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A real kingdom",
+          "text": "William Dever and others say the reigns of Saul, David and Solomon are reasonably well attested, and point to digs at Jerusalem and Khirbet Qeiyafa.",
+          "sources": ["wikipedia-saul"]
+        },
+        {
+          "label": "A later construct",
+          "text": "Israel Finkelstein sees the united monarchy as an ideological picture from later times, and Oded Lipschits says the idea should be dropped.",
+          "sources": ["wikipedia-saul"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["1Sam 9-31", "2Sam 1"],
-    "people": ["david", "jonathan", "michal", "abner"]
+    "people": [
+      "david",
+      "jonathan",
+      "michal",
+      "abner",
+      "samuel",
+      "agag",
+      "doeg",
+      "ahimelech",
+      "rizpah",
+      "mephibosheth"
+    ],
+    "places": [
+      "gibeah",
+      "mount-gilboa",
+      "jabesh",
+      "gilgal",
+      "nob",
+      "ramah",
+      "philistia",
+      "michmash",
+      "engedi",
+      "ziph",
+      "keilah",
+      "beth-shean",
+      "ashkelon",
+      "shunem"
+    ]
   },
   "status": "draft",
-  "portrait": "sketch-saul"
+  "portrait": "sketch-saul",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Saul was Israel's first king. He was a farmer's son from the tribe of Benjamin, tall and handsome, whom Samuel anointed when the people asked for a king like other nations. He won early victories against the Ammonites and Philistines, but lost God's favor by disobeying Samuel. His last years were spent hunting David, and he died with three of his sons on Mount Gilboa.[^wikipedia-saul]"
+      ],
+      "when-where": [
+        "Saul's reign is placed in the late eleventh century BC, at the moment Israel passed from rule by judges to a kingdom.[^wikipedia-saul] He ruled from Gibeah, in Benjamin. The Hebrew text of 1 Samuel 13:1 is damaged, and the BSB reads: “Saul was thirty years old when he became king, and he reigned over Israel forty-two years.” Paul says Saul “ruled forty years” (Acts 13:21), and many scholars think the true figure was nearer twenty.[^wikipedia-saul]"
+      ],
+      "family": [
+        "Saul's father was Kish, “a powerful man” of Benjamin, and Saul was “choice and handsome, without equal among the Israelites—a head taller than any of the people” (1 Samuel 9:1-2). His wife was Ahinoam, and their children included Jonathan, Abinadab, Malchishua, Ish-bosheth, and two daughters, Merab and Michal.[^wikipedia-saul]",
+        "His concubine Rizpah bore two sons. After Saul died, Ish-bosheth reigned two years before two of his own captains killed him, and David became king of all Israel. Of Saul's line, only Jonathan's son Mephibosheth lived on under David's protection.[^wikipedia-saul]"
+      ],
+      "role": [
+        "Saul was the first man anointed to rule Israel as a king. Samuel poured oil on his head and said, “Has not the LORD anointed you ruler over His inheritance?” (1 Samuel 10:1). At first Saul called himself a Benjamite “from the smallest tribe of Israel” (1 Samuel 9:21), and when the lots fell on him he was found hiding among the baggage.[^wikipedia-saul]",
+        "Saul's first test came with a siege. When the Ammonite Nahash besieged Jabesh-gilead, “the Spirit of God rushed upon him, and he burned with great anger” (1 Samuel 11:6). Saul rallied the tribes, saved the city, and the people made him king at Gilgal. He then fought Moab, Ammon, Edom, Zobah, the Philistines and the Amalekites.[^wikipedia-saul]"
+      ],
+      "story": [
+        "Saul's story turns on two failures. At Gilgal he waited seven days for Samuel, then offered the sacrifice himself. Samuel told him, “You have acted foolishly,” and “your kingdom will not endure” (1 Samuel 13:13-14). Later, told to devote the Amalekites to destruction, Saul “spared Agag, along with the best of the sheep and cattle” (1 Samuel 15:9). Samuel said, “obedience is better than sacrifice,” and “The LORD has torn the kingdom of Israel from you today” (1 Samuel 15:22, 28).",
+        "Then came David. When “the Spirit of the LORD departed from Saul, and a spirit of distress from the LORD began to torment him,” David's harp gave him relief (1 Samuel 16:14, 23). But after the women sang, “Saul has slain his thousands, and David his tens of thousands,” Saul “kept a jealous eye on David” (1 Samuel 18:7-9). He hurled his spear at David twice.",
+        "Saul hunted David through the wilderness and killed eighty-five priests at Nob for helping him (1 Samuel 22:18). Twice David spared him: once in a cave, cutting only a corner of his robe, and once in his camp, taking his spear. David would not touch “the LORD's anointed” (1 Samuel 24:6; 26:11). After the cave Saul wept and said, “You are more righteous than I” (1 Samuel 24:17).",
+        "On the eve of the last battle, with the Philistines camped at Shunem and God no longer answering him, Saul disguised himself and went to a medium at Endor. The spirit of Samuel said, “tomorrow you and your sons will be with me” (1 Samuel 28:19)."
+      ],
+      "words": [
+        "Saul speaks mostly in fear or anger. His best moment is his own: when David spared him he called out, “Is that your voice, David my son?” and “Now I know for sure that you will be king” (1 Samuel 24:16, 20).",
+        "His worst speech is his rash oath before Michmash, “Cursed is the man who eats any food before evening” (1 Samuel 14:24), which left his own army faint and nearly cost Jonathan his life."
+      ],
+      "character": [
+        "The books of Samuel show Saul as brave and modest at first, then proud and afraid. Before David enters the story he is presented well; afterward his fits, his jealousy and his disobedience take over.[^wikipedia-saul] Some scholars think the later portrait comes from a source loyal to David's house.[^wikipedia-saul]",
+        "Modern writers have guessed at mania or depression in Saul, but a Durham scholar warns against diagnosing people who lived thousands of years ago.[^wikipedia-saul]"
+      ],
+      "end": [
+        "The Philistines met Israel at Mount Gilboa. The archers wounded Saul, and he asked his armor-bearer to run him through “or these uncircumcised men will come and run me through and torture me!” (1 Samuel 31:4). The man refused, “So Saul took his own sword and fell on it.” His sons Jonathan, Abinadab and Malchishua died the same day (1 Samuel 31:2, 6).",
+        "The Philistines hung Saul's body on the wall of Beth-shan and put his armor in the temple of the Ashtoreths. The men of Jabesh-gilead, whom Saul had once saved, marched all night, took the bodies down and buried their bones (1 Samuel 31:10-13). David later moved the bones to the tomb of Kish at Zela (2 Samuel 21:14).",
+        "David's lament begins, “How the mighty have fallen!” and says of Saul and Jonathan, “beloved and delightful in life, were not divided in death” (2 Samuel 1:19, 23). 2 Samuel also gives an Amalekite's story that he finished Saul off; some scholars think he lied to win David's favor.[^wikipedia-saul]"
+      ],
+      "later": [
+        "Chronicles sums up Saul in one line: “Saul died for his unfaithfulness to the LORD, because he did not keep the word of the LORD and even consulted a medium for guidance” (1 Chronicles 10:13).",
+        "The rabbis disagreed. One view made him a weak branch, handsome but not good in every way; another praised him as modest, upright and humane, and said his one sin was mercy to Amalek.[^wikipedia-saul] In the Quran a king called Talut, usually taken to be Saul, was chosen by a prophet and led Israel against Goliath.[^wikipedia-saul]"
+      ],
+      "outside": [
+        "Almost everything we know about Saul comes from the Bible, and scholars are split on how much to trust it. Archaeologists such as William Dever read the finds at Jerusalem and Khirbet Qeiyafa as backing a real early kingdom. Israel Finkelstein sees the united monarchy as a later ideal, and a recent book by Avraham Faust and Zev Farber argues for it again.[^wikipedia-saul]",
+        "The text itself shows seams. There are three accounts of his rise, and two of his death, one in 1 Samuel and one told by an Amalekite in 2 Samuel. Some scholars think Samuel's birth story in 1 Samuel 1 plays on Saul's name and was once about Saul.[^wikipedia-saul]"
+      ],
+      "questions": [
+        "Saul kept the best of the sheep and the king alive, then called it a sacrifice. When is obeying only partly the same as not obeying?",
+        "Saul wept when David spared him, yet went on hunting him. Why can a person see what is right and still not change?",
+        "The people who buried Saul were the ones he had once rescued. What does it say that Jabesh-gilead remembered?"
+      ]
+    },
+    "hover": {
+      "role": "First king of Israel",
+      "when-where": "Gibeah, late 11th century BC",
+      "story": "Rejected by God; hunted David"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "40 or 42",
+          "label": "years of his reign (Acts 13:21; 1 Sam 13:1)",
+          "source": "wikipedia-saul"
+        }
+      ],
+      "end": [
+        {
+          "value": "3",
+          "label": "sons who died with him at Gilboa (1 Sam 31:6)",
+          "source": "wikipedia-saul"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "Saul's anger at David began with a song. Women dancing after the Philistine war sang, “Saul has slain his thousands, and David his tens of thousands,” and from that day Saul “kept a jealous eye on David” (1 Samuel 18:7-9).[^wikipedia-saul]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did Saul rule a real kingdom? Some scholars say the evidence from Jerusalem and Khirbet Qeiyafa supports a united monarchy; others, like Israel Finkelstein, call it a later ideal.[^wikipedia-saul]"
+      }
+    }
+  }
 }

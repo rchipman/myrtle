@@ -29,12 +29,192 @@
       "text": "She was at the cross, and with the disciples in Jerusalem after the resurrection.",
       "certainty": "scripture",
       "refs": ["John 19:25", "Acts 1:14"]
+    },
+    {
+      "text": "Mary was a relative of Elizabeth, and visited her while both were expecting; Mary sang the Magnificat there.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:36", "Luke 1:39-56"],
+      "section": "family"
+    },
+    {
+      "text": "Mary gave birth to Jesus in Bethlehem and laid Him in a manger.",
+      "certainty": "scripture",
+      "refs": ["Luke 2:7"],
+      "section": "story"
+    },
+    {
+      "text": "Simeon told Mary that a sword would pierce her own soul.",
+      "certainty": "scripture",
+      "refs": ["Luke 2:34-35"],
+      "section": "story"
+    },
+    {
+      "text": "At Cana, Mary told Jesus the wine had run out and told the servants to do whatever He said.",
+      "certainty": "scripture",
+      "refs": ["John 2:3-5"],
+      "section": "story"
+    },
+    {
+      "text": "From the cross Jesus entrusted His mother to the disciple whom He loved.",
+      "certainty": "scripture",
+      "refs": ["John 19:26-27"],
+      "section": "end"
+    },
+    {
+      "text": "The Gospels name Jesus' brothers as James, Joses, Simon and Judas.",
+      "certainty": "scripture",
+      "refs": ["Mark 6:3", "Matt 13:55"],
+      "section": "family"
+    },
+    {
+      "text": "Mary is not named in the earliest New Testament mention of her, Galatians 4:4, which says only that Jesus was born of a woman.",
+      "certainty": "scripture",
+      "refs": ["Gal 4:4"],
+      "section": "when-where"
+    },
+    {
+      "text": "Catholic and Orthodox churches teach that at the end of her life Mary's body was taken up into heaven, which the Bible does not record.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-mary-mother-of-jesus"],
+      "section": "end"
+    },
+    {
+      "text": "Islam honors Maryam as the greatest woman in history, and the Quran names a chapter after her.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-mary-mother-of-jesus"],
+      "section": "later"
+    },
+    {
+      "text": "Churches disagree about who Jesus' brothers were, and about Mary's life after Jesus' birth.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mary-mother-of-jesus"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Full siblings",
+          "text": "Following Helvidius, many Protestants read them as children of Mary and Joseph born after Jesus.",
+          "sources": ["wikipedia-mary-mother-of-jesus"]
+        },
+        {
+          "label": "Joseph's earlier children",
+          "text": "Epiphanius, Origen and Eusebius saw them as sons of Joseph by an earlier marriage, still the Eastern Orthodox position.",
+          "sources": ["wikipedia-mary-mother-of-jesus"]
+        },
+        {
+          "label": "Cousins",
+          "text": "Jerome taught they were cousins, the children of Mary's sister, still the Roman Catholic position.",
+          "sources": ["wikipedia-mary-mother-of-jesus"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Luke 1:26-56", "Luke 2:1-52", "Matt 1:18-25"],
-    "people": ["jesus", "joseph-of-nazareth", "elizabeth"],
-    "places": ["nazareth", "bethlehem"]
+    "people": [
+      "jesus",
+      "joseph-of-nazareth",
+      "elizabeth",
+      "gabriel",
+      "mary-magdalene",
+      "james-brother-of-jesus",
+      "jude",
+      "john-the-baptist",
+      "zechariah-father-of-john"
+    ],
+    "places": [
+      "nazareth",
+      "bethlehem",
+      "cana",
+      "egypt",
+      "golgotha",
+      "jerusalem",
+      "galilee",
+      "jerusalem-temple",
+      "mount-of-olives"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Mary was the mother of Jesus, a young woman of Nazareth in Galilee who was pledged to Joseph. Luke tells how the angel Gabriel told her she would bear the Son of the Most High, and she answered, “I am the Lord’s servant.” She raised Jesus in Nazareth, watched Him die at the cross, and was with the believers in Jerusalem after the resurrection. Christians honor her above all other saints.[^wikipedia-mary-mother-of-jesus]"
+      ],
+      "when-where": [
+        "Mary lived in the first century, in Nazareth, a town in Galilee. The Gospels do not give her age. Jewish girls were thought marriageable from about twelve and a half, and scholars think she was probably a teenager or in her early twenties when Jesus was born.[^wikipedia-mary-mother-of-jesus]",
+        "The earliest New Testament mention of her is Paul's, written before any Gospel and without her name: God sent His Son “born of a woman” (Galatians 4:4). Luke names her twelve times, all in the birth stories; Matthew names her five times; Mark once; and John calls her only “Jesus’ mother.”[^wikipedia-mary-mother-of-jesus]"
+      ],
+      "family": [
+        "Matthew gives the line of Joseph, her husband, and says only that Mary was his wife. Luke says she was “a virgin pledged in marriage to a man named Joseph, who was of the house of David” (Luke 1:27) and that her relative Elizabeth, the wife of the priest Zechariah, was the mother of John the Baptist (Luke 1:36).[^wikipedia-mary-mother-of-jesus]",
+        "Jesus' neighbors name His family: “Isn’t this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon? Aren’t His sisters here with us as well?” (Mark 6:3). John adds that Mary had a sister standing at the cross (John 19:25). Later writings such as the Gospel of James name her parents Joachim and Anne, but scholars generally treat these as unreliable.[^wikipedia-mary-mother-of-jesus]"
+      ],
+      "role": [
+        "Mary is the mother of the Messiah in Luke and Matthew, who both say the child was conceived through the Holy Spirit before she and Joseph came together (Matthew 1:18; Luke 1:35). Most of the Gospels' interest is in Jesus, so they tell little about her. Luke shows her most often, and the story of Jesus' birth is told largely through her eyes.[^wikipedia-mary-mother-of-jesus]",
+        "Christian churches call her the Mother of God (Theotokos), meaning that the child she bore was God the Son. The Church of the East once preferred Christotokos, meaning mother of Christ, and many Protestants speak of her more plainly as the mother of Jesus.[^wikipedia-mary-mother-of-jesus]"
+      ],
+      "story": [
+        "Gabriel came to Mary in Nazareth and said, “you have found favor with God. Behold, you will conceive and give birth to a son, and you are to give Him the name Jesus” (Luke 1:30-31). She asked, “How can this be... since I am a virgin?” and was told, “no word from God will ever fail” (Luke 1:34, 37). She answered, “I am the Lord’s servant... May it happen to me according to your word” (Luke 1:38).",
+        "Mary went to Elizabeth, who cried out, “Blessed are you among women” (Luke 1:42), and Mary replied with the song called the Magnificat: “My soul magnifies the Lord, and my spirit rejoices in God my Savior!” (Luke 1:46-47). Joseph first meant to “divorce her quietly,” until an angel told him in a dream to take her as his wife (Matthew 1:19-20).",
+        "She gave birth in Bethlehem and “laid Him in a manger, because there was no room for them in the inn” (Luke 2:7). In the temple Simeon told her, “a sword will pierce your soul as well” (Luke 2:35). Matthew adds that the magi “saw the Child with His mother Mary” and that the family fled to Egypt from Herod (Matthew 2:11).",
+        "When Jesus was twelve, His parents found Him in the temple after three days. “Child, why have You done this to us?” she asked, and He answered that He had to be in His Father's house. “But His mother treasured up all these things in her heart” (Luke 2:48-51). At a wedding in Cana she told Jesus, “They have no more wine,” and told the servants, “Do whatever He tells you” (John 2:3, 5).",
+        "At other times the Gospels show distance. When His mother and brothers waited outside, Jesus said, “whoever does the will of God is My brother and sister and mother” (Mark 3:35). Mary was still there at the end: “Near the cross of Jesus stood His mother” (John 19:25)."
+      ],
+      "words": [
+        "Mary speaks little, and mostly in Luke. Her longest speech is the Magnificat, in which she says, “From now on all generations will call me blessed. For the Mighty One has done great things for me. Holy is His name” (Luke 1:48-49).",
+        "Her last recorded words are the shortest and the most often quoted: “Do whatever He tells you” (John 2:5)."
+      ],
+      "character": [
+        "The Gospels show a woman who is troubled, asks questions, and then accepts. She “was greatly troubled” at Gabriel's greeting (Luke 1:29), and twice Luke says she “treasured up all these things” in her heart (Luke 2:19, 51), so she is also a watcher, who does not always understand what she sees.",
+        "Luke says that after the temple visit “they did not understand the statement He was making to them” (Luke 2:50). Later writers have found a model of faith in her, while others have stressed her humility and, in Islam, her purity.[^wikipedia-mary-mother-of-jesus]"
+      ],
+      "end": [
+        "At the cross Jesus saw His mother and the disciple He loved nearby and said, “Woman, here is your son,” and then, “Here is your mother.” “From that hour, this disciple took her into his home” (John 19:26-27). After the ascension Luke names her, apart from the eleven apostles the only person named, praying with the apostles and Jesus' brothers in the upper room (Acts 1:14).",
+        "The Bible does not say how or when she died. Orthodox tradition holds that she died naturally (the Dormition) and that her body was then taken up to heaven; the Catholic Church teaches the Assumption as dogma. A 7th- or 8th-century writer says she lived eleven years after Jesus.[^wikipedia-mary-mother-of-jesus]"
+      ],
+      "later": [
+        "Devotion to Mary began early and grew into feasts, hymns, shrines. The Catholic Church teaches her Immaculate Conception and bodily Assumption; Orthodox churches honor her as Theotokos; Lutherans and Anglicans keep much of that, while many Protestants honor her but pray only to God.[^wikipedia-mary-mother-of-jesus]",
+        "In Islam Maryam holds the highest place of any woman, is named in the Quran many times and has a chapter named for her; the Quran says God chose and purified her above all the women of the world (3:42). Jewish writings do not name her, and a late tale, the Toledot Yeshu, painted her badly.[^wikipedia-mary-mother-of-jesus]",
+        "In art Mary is usually painted in blue. The custom began in Byzantium, where blue was an empress's color, and lasted because lapis lazuli, the stone for the pigment, was worth more than gold. The pietà shows her holding Jesus' dead body, a scene the Gospels do not tell.[^wikipedia-mary-mother-of-jesus]"
+      ],
+      "outside": [
+        "Historians date the Gospels to roughly AD 66 to 110, and some scholars note that early Christian writers mixed history with legend, so what they say about Mary is debated.[^wikipedia-mary-mother-of-jesus] The word “virgin” itself is argued over: Bart Ehrman notes the Hebrew in Isaiah 7:14 means a young woman, while the Greek translation used the word parthenos, which usually means a virgin.[^wikipedia-mary-mother-of-jesus]",
+        "Who the “brothers” of Jesus were also divides the churches (see below), and whether Matthew's “no union with her until she gave birth” (Matthew 1:25) means she had other children afterward is, again, argued.[^wikipedia-mary-mother-of-jesus]"
+      ],
+      "questions": [
+        "Mary asked “How can this be?” and then said yes. What is the difference between asking a question and refusing?",
+        "Twice Luke says she “treasured up all these things in her heart.” What do you hold on to without understanding it yet?",
+        "At Cana she did not tell Jesus what to do. She said, “Do whatever He tells you.” What does it take to point away from yourself?"
+      ]
+    },
+    "hover": {
+      "role": "Mother of Jesus, from Nazareth",
+      "when-where": "Nazareth to Jerusalem, 1st century",
+      "story": "Told by Gabriel; stood at the cross"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "12 times",
+          "label": "Luke names her (all in the birth stories)",
+          "source": "wikipedia-mary-mother-of-jesus"
+        }
+      ],
+      "story": [
+        {
+          "value": "3 days",
+          "label": "Mary and Joseph searched for Jesus (Luke 2:46)",
+          "source": "wikipedia-mary-mother-of-jesus"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "John never names Mary. He calls her “Jesus’ mother” at Cana and the cross, and Jesus calls her “Woman,” which in Greek was not rude and could be tender (John 2:4; 19:26).[^wikipedia-mary-mother-of-jesus]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Who were Jesus' brothers? Eastern Orthodox churches say Joseph's sons from an earlier marriage; Roman Catholics, cousins; many Protestants, Mary and Joseph's own children.[^wikipedia-mary-mother-of-jesus]"
+      }
+    }
+  }
 }
