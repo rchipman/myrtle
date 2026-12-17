@@ -1,0 +1,345 @@
+{
+  "content/books/2-timothy/book.json#0f6b558f4f": {
+    "sentence": "Jerome Murphy-O'Connor argued that Paul wrote 2 Timothy and that the other two letters were later modeled on it.",
+    "names": ["Murphy-O'Connor", "Jerome"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-second-epistle-to-timothy",
+      "wikipedia-authorship-of-the-pauline-epistles"
+    ],
+    "note": "Wikipedia 2 Timothy: Murphy-O'Connor argued 2 Timothy was written by Paul and the other two Pastorals by someone using it as a model."
+  },
+  "content/books/2-timothy/book.json#4f9f48157d": {
+    "sentence": "Raymond Brown suggested that a follower who knew of Paul's last days wrote 2 Timothy in his name, and most scholars read it as a farewell testament.",
+    "names": ["Brown"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-second-epistle-to-timothy"],
+    "note": "Was: Brown suggested a follower wrote it 'as a farewell testament in his name'. Wikipedia 2 Timothy: Brown proposed a follower with knowledge of Paul's last days wrote it; the testament genre is the view of 'most scholars', not Brown's alone. Now says so.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Second Epistle to Timothy: 'Raymond E. Brown proposed that this letter was written by a follower of Paul who had knowledge of Paul's last days'; separately says most scholars, for and against authenticity, place it in the testamentary/farewell-discourse genre. Line matches."
+    }
+  },
+  "content/books/2-timothy/ideas/a-good-soldier.json#ac6752ef16": {
+    "sentence": "John Chrysostom marveled at the honor of serving Christ.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-4-2-timothy"],
+    "note": "Homily 4 on 2 Timothy: 'Oh, how great a dignity is this, to be a soldier of Jesus Christ! Observe the kings on earth, how great an honor it is esteemed to serve under them.'"
+  },
+  "content/books/2-timothy/ideas/a-good-soldier.json#dffb04a32e": {
+    "sentence": "Chrysostom called it a great dignity to be a soldier of Jesus Christ.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-4-2-timothy"],
+    "note": "Homily 4 on 2 Timothy: 'Oh, how great a dignity is this, to be a soldier of Jesus Christ! Observe the kings on earth, how great an honor it is esteemed to serve under them.'"
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#15d5ae3c01": {
+    "sentence": "Augustine wrote that he believed the authors of the canonical books “completely free from error.”",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-biblical-inerrancy"],
+    "note": "Wikipedia quotes Augustine, Letter 82.3: 'of these alone do I most firmly believe that the authors were completely free from error.'"
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#2a1f80522c": {
+    "sentence": "Origen thought Paul drew on a book about them.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-jannes-and-jambres"],
+    "note": "Wikipedia Jannes and Jambres: Origen says there was an apocryphal Book of Jannes and Jambres and that Paul drew on it; footnote quoting Krueger: Origen's Matthew commentary, written in Caesarea after 244, says some rejected 2 Tim for it."
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#5305413e29": {
+    "sentence": "The English Revised Version and the American Standard Version give “Every scripture inspired of God is also profitable,” and Ellicott's Commentary called this “the more strictly accurate translation.”",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-2-timothy-3", "biblehub-parallel-2-timothy-3-16"],
+    "note": "Ellicott on 3:16: the KJV rendering is grammatically possible, but 'the more strictly accurate translation' is the one adopted by the oldest versions; Bible Hub parallel shows ERV and ASV 'Every scripture inspired of God is also profitable'."
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#5a46af9b45": {
+    "sentence": "Origen thought Paul took the names from a book about the two.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-jannes-and-jambres"],
+    "note": "Wikipedia Jannes and Jambres: Origen says there was an apocryphal Book of Jannes and Jambres and that Paul drew on it; footnote quoting Krueger: Origen's Matthew commentary, written in Caesarea after 244, says some rejected 2 Tim for it."
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#7a4effabe7": {
+    "sentence": "The New Testament scholar Geoffrey Smith writes that the Bible itself does not claim to be inerrant, and that this verse, which calls Scripture inspired and useful, is perhaps the closest it comes.",
+    "names": ["Smith"],
+    "verdict": "ok",
+    "sources": ["smith-utexas-biblical-inerrancy"],
+    "note": "Geoffrey Smith (2021): 'The Bible itself does not claim to be inerrant. Perhaps the closest the Bible comes to claiming to be without error is... 2 Timothy 3:16.'"
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#a4c713e4e3": {
+    "sentence": "Jerome's Latin Bible put it divinitus inspirata, “divinely breathed into.”",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-biblical-inspiration"],
+    "note": "Wikipedia Biblical inspiration: Jerome translated theopneustos in 2 Tim 3:16 as divinitus inspirata ('divinely breathed into')."
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#b662033105": {
+    "sentence": "The scholar Geoffrey Smith answers that the Bible never claims to be free of error; this verse is perhaps the closest it comes.",
+    "names": ["Smith"],
+    "verdict": "ok",
+    "sources": ["smith-utexas-biblical-inerrancy"],
+    "note": "Geoffrey Smith (2021): 'The Bible itself does not claim to be inerrant. Perhaps the closest the Bible comes to claiming to be without error is... 2 Timothy 3:16.'"
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#f1999f1233": {
+    "sentence": "The English Revised Version gives “Every scripture inspired of God is also profitable,” and Ellicott's Commentary called that “the more strictly accurate translation.”",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-2-timothy-3", "biblehub-parallel-2-timothy-3-16"],
+    "note": "Ellicott on 3:16: the KJV rendering is grammatically possible, but 'the more strictly accurate translation' is the one adopted by the oldest versions; Bible Hub parallel shows ERV and ASV 'Every scripture inspired of God is also profitable'."
+  },
+  "content/books/2-timothy/ideas/all-scripture-is-god-breathed.json#f2370ef5fd": {
+    "sentence": "John Calvin said “we owe to the Scripture the same reverence which we owe to God.” In 1978 more than 200 evangelical leaders signed the Chicago Statement, which holds the original texts free of error.",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": [
+      "calvin-commentary-timothy",
+      "wikipedia-chicago-statement-on-biblical-inerrancy"
+    ],
+    "note": "Sentence unchanged; Calvin's commentary was not in this file's sources, so a footnote is added. Calvin on 3:16: 'we owe to the Scripture the same reverence which we owe to God'. Wikipedia: Chicago Statement 1978, more than 200 evangelical leaders.",
+    "verified": {
+      "ok": true,
+      "note": "Opened CCEL plain text of Calvin on 2 Tim 3:16: 'we owe to the Scripture the same reverence which we owe to God' (exact). Opened Wikipedia Chicago Statement (id exists in content/sources/2-timothy.json): formulated by more than 200 evangelical leaders in Chicago, October 1978, signatories listed; inerrancy applies to the original manuscripts (Art. 10)."
+    }
+  },
+  "content/books/2-timothy/ideas/guard-the-treasure.json#1dc559440d": {
+    "sentence": "Because Paul speaks of Onesiphorus in the past tense and greets only his household, some readers think he had died; Ellicott's Commentary has “little doubt” of it.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-2-timothy-1"],
+    "note": "Ellicott on 1:16-18: 'There is but little doubt that when St. Paul wrote this Epistle Onesiphorus' death must have recently taken place'."
+  },
+  "content/books/2-timothy/ideas/guard-the-treasure.json#8567d045a6": {
+    "sentence": "Albert Barnes held that Onesiphorus was still alive, and that greeting his household shows only that he was away from home at the time.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-2-timothy-1"],
+    "note": "Barnes on 1:16: 'He was himself still living... but not improbably then absent from his home'; on 1:18, 4:19 would prove only that he was absent from his family."
+  },
+  "content/books/2-timothy/ideas/guard-the-treasure.json#c4ba8e7455": {
+    "sentence": "Albert Barnes held that Onesiphorus was still alive, so this was no prayer for the dead.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-2-timothy-1"],
+    "note": "Barnes on 1:18: 'This proves that Onesiphorus was then alive, as Paul would not offer prayer for him if he was dead'; answers the argument for praying for the dead."
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#0c442fc250": {
+    "sentence": "1 Clement says Paul came to “the extreme limit of the west.”",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["clement-1-clement-5"],
+    "note": "1 Clement 5: Paul 'come to the extreme limit of the west, and suffered martyrdom'."
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#323907b06a": {
+    "sentence": "Eusebius says Paul was beheaded in Rome under Nero, and quotes Gaius, a Roman Christian of Bishop Zephyrinus's time, on the trophies of the apostles at the Vatican and on the Ostian Way.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-2"],
+    "note": "Eusebius, Church History 2.22: after his defense Paul was sent again to preach, and on coming to Rome a second time suffered martyrdom; 'In this imprisonment he wrote his second epistle to Timothy'. 2.25: beheaded in Rome under Nero; Caius under Zephyrinus on the trophies at the Vatican and the Ostian way."
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#468b58267c": {
+    "sentence": "Clement of Rome wrote that Paul came to “the extreme limit of the west.”",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["clement-1-clement-5"],
+    "note": "1 Clement 5: Paul 'come to the extreme limit of the west, and suffered martyrdom'."
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#523a360d0b": {
+    "sentence": "Eusebius says that after his first defence Paul was sent out to preach again, and that he wrote 2 Timothy in a second imprisonment at Rome.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-2"],
+    "note": "Eusebius, Church History 2.22: after his defense Paul was sent again to preach, and on coming to Rome a second time suffered martyrdom; 'In this imprisonment he wrote his second epistle to Timothy'. 2.25: beheaded in Rome under Nero; Caius under Zephyrinus on the trophies at the Vatican and the Ostian way."
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#757b792f43": {
+    "sentence": "John Chrysostom said the word might mean a garment, or a bag for carrying books, and thought Paul wanted the books to leave with the faithful.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-10-2-timothy", "calvin-commentary-timothy"],
+    "note": "Homily 10 on 2 Timothy: 'The word here translated cloak may mean a garment, or, as some say, a bag, in which the books were contained. But what had he to do with books, who was about to depart...? ... deposit them in the hands of the faithful.' Calvin on 2 Tim 4:13: some think phelone a chest for books, others a garment; 'I give the preference to the former'; 'the Apostle had not given over reading, though he was already preparing for death.'"
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#81d06af9c0": {
+    "sentence": "Eusebius and Jerome read 2 Timothy to mean that Nero first released Paul and later had him put to death.",
+    "names": ["Eusebius", "Jerome"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-2", "jerome-lives-of-illustrious-men"],
+    "note": "Eusebius, Church History 2.22: after his defense Paul was sent again to preach, and on coming to Rome a second time suffered martyrdom; 'In this imprisonment he wrote his second epistle to Timothy'. 2.25: beheaded in Rome under Nero; Caius under Zephyrinus on the trophies at the Vatican and the Ostian way. Jerome, De viris illustribus 5: 'Paul was dismissed by Nero, that the gospel of Christ might be preached also in the West'; 'in the fourteenth year of Nero... was beheaded at Rome... and was buried in the Ostian way.'"
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#83b46ce07f": {
+    "sentence": "John Calvin leaned toward a book chest.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Calvin on 2 Tim 4:13: some think phelone a chest for books, others a garment; 'I give the preference to the former'; 'the Apostle had not given over reading, though he was already preparing for death.'"
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#8423eeb57f": {
+    "sentence": "Hultgren judges it more likely that an anonymous writer wrote it in Paul's name after Paul's death.",
+    "names": ["Hultgren"],
+    "verdict": "ok",
+    "sources": ["hultgren-enterthebible-2-timothy"],
+    "note": "Hultgren (rev. Shore), Introductory Issues of 2 Timothy: 'More likely, however, this letter was written in Paul's name by an anonymous writer after the death of Paul.'"
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#b9c5db2515": {
+    "sentence": "Jerome says Nero first let Paul go, so that the gospel might be preached in the West as well.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-lives-of-illustrious-men"],
+    "note": "Jerome, De viris illustribus 5: 'Paul was dismissed by Nero, that the gospel of Christ might be preached also in the West'; 'in the fourteenth year of Nero... was beheaded at Rome... and was buried in the Ostian way.'"
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#cf7abb6f72": {
+    "sentence": "Chrysostom said the word for cloak might mean a garment or a bag for books; Calvin preferred a chest for books.",
+    "names": ["Chrysostom", "Calvin"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-10-2-timothy", "calvin-commentary-timothy"],
+    "note": "Homily 10 on 2 Timothy: 'The word here translated cloak may mean a garment, or, as some say, a bag, in which the books were contained. But what had he to do with books, who was about to depart...? ... deposit them in the hands of the faithful.' Calvin on 2 Tim 4:13: some think phelone a chest for books, others a garment; 'I give the preference to the former'; 'the Apostle had not given over reading, though he was already preparing for death.'"
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#d17f036a4a": {
+    "sentence": "Jerome put his death in the fourteenth year of Nero's reign.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-lives-of-illustrious-men"],
+    "note": "Jerome, De viris illustribus 5: 'Paul was dismissed by Nero, that the gospel of Christ might be preached also in the West'; 'in the fourteenth year of Nero... was beheaded at Rome... and was buried in the Ostian way.'"
+  },
+  "content/books/2-timothy/ideas/i-have-finished-the-race.json#fab9d738c4": {
+    "sentence": "Jerome dates Paul's death to the fourteenth year of Nero and says he was buried on the Ostian Way.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-lives-of-illustrious-men"],
+    "note": "Jerome, De viris illustribus 5: 'Paul was dismissed by Nero, that the gospel of Christ might be preached also in the West'; 'in the fourteenth year of Nero... was beheaded at Rome... and was buried in the Ostian way.'"
+  },
+  "content/books/2-timothy/ideas/sincere-faith.json#b4d45975e8": {
+    "sentence": "The American Bible scholar Albert Barnes thought Eunice saw it as her religious duty to teach her son the word of God.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["wikipedia-eunice-biblical-figure"],
+    "note": "Wikipedia Eunice: 'Albert Barnes makes this observation of Eunice: The mother of Timothy was a pious Hebrewess, and regarded it as one of the duties of her religion to train' her son in the Scriptures."
+  },
+  "content/books/2-timothy/ideas/sincere-faith.json#c8052cddbb": {
+    "sentence": "John Chrysostom praised Timothy for coming “of a family that served Christ from the first.”",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-1-2-timothy"],
+    "note": "Homily 1 on 2 Timothy, on 1:5: Timothy came not of Gentiles 'but of a family that served Christ from the first.'"
+  },
+  "content/books/2-timothy/ideas/sincere-faith.json#f5038850b0": {
+    "sentence": "Chrysostom praised Timothy as coming of a family that served Christ from the first.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-1-2-timothy"],
+    "note": "Homily 1 on 2 Timothy, on 1:5: Timothy came not of Gentiles 'but of a family that served Christ from the first.'"
+  },
+  "content/books/2-timothy/reception.json#0285f6d35a": {
+    "sentence": "Origen",
+    "names": ["Origen"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the entry's person; each claim beneath is checked separately."
+  },
+  "content/books/2-timothy/reception.json#077fa8ce37": {
+    "sentence": "In a letter to Jerome, Augustine wrote that he held the canonical books of Scripture to a standard he gave no other writing.",
+    "names": ["Augustine", "Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-biblical-inerrancy"],
+    "note": "Wikipedia quotes Letters of St Augustine 82.3 to Jerome: 'I have learned to yield this respect and honour only to the canonical books of Scripture'."
+  },
+  "content/books/2-timothy/reception.json#2eae4b6aad": {
+    "sentence": "In his tenth sermon on 2 Timothy, Chrysostom asked why a man about to die would want books.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-10-2-timothy"],
+    "note": "Homily 10 on 2 Timothy: 'The word here translated cloak may mean a garment, or, as some say, a bag, in which the books were contained. But what had he to do with books, who was about to depart...? ... deposit them in the hands of the faithful.'"
+  },
+  "content/books/2-timothy/reception.json#37b2162864": {
+    "sentence": "Jerome wrote that Nero first set Paul free, so that he could preach in the West, and that Paul was beheaded in Rome in Nero's fourteenth year and buried on the road to Ostia.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-paul-the-apostle"],
+    "note": "Wikipedia Paul the Apostle quotes Jerome: 'Paul was dismissed by Nero' that the gospel 'might be preached also in the West'; 'in the fourteenth year of Nero' beheaded at Rome; De Viris Illustribus: buried in the Ostian Way."
+  },
+  "content/books/2-timothy/reception.json#4ed2cfa655": {
+    "sentence": "Irenaeus of Lyon",
+    "names": ["Irenaeus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the entry's person; each claim beneath is checked separately."
+  },
+  "content/books/2-timothy/reception.json#517307e393": {
+    "sentence": "John Chrysostom",
+    "names": ["Chrysostom"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the entry's person; each claim beneath is checked separately."
+  },
+  "content/books/2-timothy/reception.json#584bb76916": {
+    "sentence": "Augustine of Hippo",
+    "names": ["Augustine"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the entry's person; each claim beneath is checked separately."
+  },
+  "content/books/2-timothy/reception.json#67c83f28d7": {
+    "sentence": "Irenaeus listed the bishops of Rome from the apostles to his own day.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-pope-linus"],
+    "note": "Wikipedia Pope Linus: Irenaeus c. 180 on the apostles committing the episcopate to Linus; earliest succession lists passed down by Irenaeus; Irenaeus says he is the Linus of 2 Tim 4:21."
+  },
+  "content/books/2-timothy/reception.json#7296091645": {
+    "sentence": "Matthew Poole wrote that such hearers must have teachers who will scratch the itch.",
+    "names": ["Poole"],
+    "verdict": "ok",
+    "sources": ["wikipedia-itching-ears"],
+    "note": "Wikipedia Itching ears quotes Matthew Poole: 'their ears itch, and they must have those that will scratch them.'"
+  },
+  "content/books/2-timothy/reception.json#72bd29b08e": {
+    "sentence": "Jerome",
+    "names": ["Jerome"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the entry's person; each claim beneath is checked separately."
+  },
+  "content/books/2-timothy/reception.json#9e37175a82": {
+    "sentence": "Later lists, and Chrysostom, repeat it, though Chrysostom added “some say.”",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["wikipedia-pope-linus"],
+    "note": "Wikipedia Pope Linus: Optatus, Augustine and other lists place Linus after Peter; Chrysostom: 'this Linus, some say, was second bishop of the Church of Rome after Peter'."
+  },
+  "content/books/2-timothy/reception.json#a3ba345b6c": {
+    "sentence": "In his commentary on the letters to Timothy, Calvin used 3:16 to argue that the Bible's authority comes from God alone.",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Was 'In his 1548 commentary'; the CCEL edition opened dates its dedication 1556 and gives no 1548, so the year is dropped. Calvin on 3:16: Scripture 'has proceeded from him alone'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened CCEL plain text of Calvin on 2 Tim 3:16: Scripture 'has proceeded from him alone, and has nothing belonging to man mixed with it'; year dropped so no unbacked date. Line matches."
+    }
+  },
+  "content/books/2-timothy/reception.json#ca55f44d42": {
+    "sentence": "Letter 82, to Jerome",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-biblical-inerrancy"],
+    "note": "Quote label; Wikipedia gives the quote as Letters of St Augustine 82.3, and the letter answers Jerome on Galatians 2."
+  },
+  "content/books/2-timothy/reception.json#d0721cd90a": {
+    "sentence": "Writing in Caesarea after 244, Origen said Paul took the names Jannes and Jambres from a book about the two magicians, outside the Scriptures.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-jannes-and-jambres",
+      "wikipedia-second-epistle-to-timothy"
+    ],
+    "note": "Wikipedia Jannes and Jambres: Origen says there was an apocryphal Book of Jannes and Jambres and that Paul drew on it; footnote quoting Krueger: Origen's Matthew commentary, written in Caesarea after 244, says some rejected 2 Tim for it."
+  },
+  "content/books/2-timothy/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the entry's person; each claim beneath is checked separately."
+  }
+}
