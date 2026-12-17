@@ -19,22 +19,64 @@
     {
       "text": "Naomi asked to be called Mara, meaning bitter, when she came home.",
       "certainty": "scripture",
-      "refs": ["Ruth 1:20"]
+      "refs": ["Ruth 1:20"],
+      "section": "words"
     },
     {
       "text": "Naomi's husband Elimelech and her two sons died in Moab, and she returned to Bethlehem with Ruth.",
       "certainty": "scripture",
-      "refs": ["Ruth 1:3-5", "Ruth 1:19-22"]
+      "refs": ["Ruth 1:3-5", "Ruth 1:19-22"],
+      "section": "story"
     },
     {
       "text": "Naomi took Ruth's son Obed on her lap and nursed him.",
       "certainty": "scripture",
-      "refs": ["Ruth 4:16"]
+      "refs": ["Ruth 4:16"],
+      "section": "end"
     },
     {
       "text": "The name Naomi is usually explained as meaning “pleasing” or “pleasant”.",
       "certainty": "consensus",
-      "sources": ["wikipedia-book-of-ruth"]
+      "sources": ["wikipedia-book-of-ruth", "wikipedia-naomi"],
+      "section": "family"
+    },
+    {
+      "text": "When was the Book of Ruth, Naomi's story, written?",
+      "certainty": "debated",
+      "refs": ["Ruth 1:1", "Ruth 4:22"],
+      "sources": ["wikipedia-book-of-ruth", "asbury-ruth-date"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Persian period",
+          "text": "Many scholars date the book to the Persian period, about 550 to 330 BC, and some read its welcome of a Moabite woman as an answer to the times of Ezra and Nehemiah.",
+          "sources": ["wikipedia-book-of-ruth", "mcfadyen-intro-ot-ruth"]
+        },
+        {
+          "label": "Earlier",
+          "text": "Jewish tradition named Samuel as the author, and other scholars read the book's language as a sign of a date in the time of the kings.",
+          "sources": ["asbury-ruth-date", "talmud-bava-batra-14b-15a"]
+        }
+      ]
+    },
+    {
+      "text": "How should readers see Naomi's plan and her bond with Ruth?",
+      "certainty": "debated",
+      "refs": ["Ruth 3:1-4"],
+      "sources": ["wikipedia-naomi", "trible-bible-in-transit"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "Caring and wise",
+          "text": "Many readers see a mother-in-law seeking rest for Ruth. Kuyper spoke of her innate nobility of character, and Renita Weems stressed the healing bond between the two women.",
+          "sources": ["wikipedia-naomi", "trible-bible-in-transit"]
+        },
+        {
+          "label": "Bold or scheming",
+          "text": "Barry Webb notes an element of feminine scheming in the threshing floor plan, and Laura Donaldson argued the story asks a foreign woman to give up her own people.",
+          "sources": ["wikipedia-naomi", "trible-bible-in-transit"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -43,5 +85,99 @@
     "places": ["bethlehem", "moab"],
     "themes": ["loyalty"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Naomi was a woman of Bethlehem who went to Moab with her husband Elimelech and their two sons to escape a famine. All three men died there, and she came home with only her Moabite daughter-in-law Ruth, asking to be called Mara, which means bitter. Back in Bethlehem she guided Ruth toward Boaz, a relative of the family. When Ruth's son Obed was born, the women of the town said a son had been born to Naomi, and Obed became the grandfather of King David.[^wikipedia-book-of-ruth][^wikipedia-naomi]"
+      ],
+      "when-where": [
+        "Naomi's story is set “in the days when the judges ruled” (Ruth 1:1), before Israel had a king. Her home was Bethlehem in Judah, and her family were Ephrathites (Ruth 1:2). Famine drove them to Moab, east of the Dead Sea, where they stayed about ten years (Ruth 1:4).[^wikipedia-book-of-ruth]",
+        "She came back to Bethlehem “at the beginning of the barley harvest” (Ruth 1:22), and the rest of her story runs through the barley and wheat harvests (Ruth 2:23). The book that tells it may be much later than its setting: many scholars date it to the Persian period, about 550 to 330 BC, while others hold to an earlier date.[^wikipedia-book-of-ruth][^asbury-ruth-date]"
+      ],
+      "family": [
+        "Naomi was the wife of Elimelech and the mother of Mahlon and Chilion (Ruth 1:2). Her sons married two Moabite women, Orpah and Ruth (Ruth 1:4). Boaz was “a relative on her husband's side” from the clan of Elimelech (Ruth 2:1).",
+        "She called her daughters-in-law “my daughters” (Ruth 1:11). Ruth's son Obed was counted as hers: “A son has been born to Naomi” (Ruth 4:17). Through him she stands in the family line of Jesse and David (Ruth 4:17, 4:22).[^wikipedia-naomi]",
+        "Her name is usually explained as “pleasant” or “pleasing,” from a Hebrew word meaning good or lovely.[^wikipedia-naomi][^wikipedia-book-of-ruth]"
+      ],
+      "role": [
+        "Naomi held no office. As a widow with no sons left, she still drives the story: she decides to go home, tries to send her daughters-in-law back, and plans Ruth's approach to Boaz.[^wikipedia-book-of-ruth][^wikipedia-naomi]",
+        "The family land of Elimelech was hers to sell, and Boaz bought it “from Naomi” at the town gate as kinsman-redeemer, along with the duty to marry Ruth (Ruth 4:3, 4:9-10). Scholars call the match “levirate-like,” since Boaz was not a brother of the dead man.[^wikipedia-book-of-ruth]"
+      ],
+      "story": [
+        "In Moab Naomi lost her husband and then both sons, and “was left without her two sons and without her husband” (Ruth 1:5). When she heard that the LORD had given his people food again, she set out for Judah (Ruth 1:6-7).",
+        "On the road she urged Orpah and Ruth to go back to their mothers' homes. Orpah kissed her goodbye, but Ruth clung to her and promised, “wherever you go, I will go” (Ruth 1:8-17).",
+        "At Bethlehem the whole town was stirred, and the women asked, “Can this be Naomi?” She told them to call her Mara instead (Ruth 1:19-20).",
+        "When Ruth came home from gleaning in the field of Boaz, Naomi saw God's hand: “The man is a close relative. He is one of our kinsman-redeemers” (Ruth 2:20). She then sent Ruth to the threshing floor to ask for his protection (Ruth 3:1-4), and told her to wait, “for he will not rest unless he has resolved the matter today” (Ruth 3:18).",
+        "Boaz redeemed the land and married Ruth. When their son was born, the women blessed the LORD, and “Naomi took the child, placed him on her lap, and became a nurse to him” (Ruth 4:13-16)."
+      ],
+      "words": [
+        "Her most famous lines are her lament: “Call me Mara, because the Almighty has dealt quite bitterly with me. I went away full, but the LORD has brought me back empty” (Ruth 1:20-21).",
+        "Yet even in grief she blessed others: “May the LORD show you loving devotion, as you have shown to your dead and to me” (Ruth 1:8). Later she blessed Boaz in the name of the LORD, “who has not withdrawn His kindness from the living or the dead” (Ruth 2:20)."
+      ],
+      "character": [
+        "Naomi speaks honestly about her pain and blames no one but God: “the hand of the LORD has gone out against me” (Ruth 1:13). Her bitterness, Barry Webb notes, had both outward causes and inner ones.[^wikipedia-naomi]",
+        "She is also practical and caring. She tries to free her daughters-in-law to remarry, then seeks “a resting place” for Ruth (Ruth 3:1). Readers differ on how to weigh her plan for the threshing floor, from wise care to bold scheming.[^wikipedia-naomi][^trible-bible-in-transit]"
+      ],
+      "allies-rivals": [
+        "Ruth is the heart of Naomi's story: the women of Bethlehem call her “your daughter-in-law, who loves you and is better to you than seven sons” (Ruth 4:15). Orpah loved her too, but went home when Naomi urged her (Ruth 1:14).",
+        "Boaz became her family's protector. The nearer kinsman-redeemer, who would not buy the land once he learned it came with Ruth, is the closest thing the story has to a rival (Ruth 4:3-6)."
+      ],
+      "end": [
+        "The Bible does not record Naomi's death. Her last scene is with the baby Obed on her lap while her neighbours say, “A son has been born to Naomi” (Ruth 4:16-17). The woman who said she came back empty (Ruth 1:21) ends the book with a grandson and a redeemer."
+      ],
+      "later": [
+        "Naomi is not named again in the Bible. Her line goes on: Matthew lists “Boaz the father of Obed by Ruth” in the family of Jesus (Matthew 1:5).",
+        "Jewish tradition reads Ruth aloud at Shavuot, the Feast of Weeks, so Naomi's story is heard every year.[^wikipedia-book-of-ruth] Modern readers have often taken up her bond with Ruth: Phyllis Trible read the book in 1978 as two women making their way in a world with little place for them.[^trible-bible-in-transit][^wikipedia-phyllis-trible]"
+      ],
+      "outside": [
+        "No record from her own time mentions Naomi. Later Jewish teachers gave her a larger part. In the Talmud, Naomi warns Ruth of the laws of Israel one by one and Ruth answers each warning with a line of her vow, and the rabbis drew from it how to receive a convert.[^talmud-yevamot-47b][^rashi-ruth-1-16]",
+        "The Aramaic Targum of Ruth likewise has Naomi speak before each of Ruth's promises, setting out what it means to join the Jewish people.[^wikipedia-ruth-biblical-figure]"
+      ],
+      "art": [
+        "Jan Victors painted Ruth swearing to Naomi in 1653, and William Blake painted Naomi entreating Ruth and Orpah to return to the land of Moab. Julius Schnorr von Carolsfeld made a woodcut of Naomi walking with Ruth for his picture Bible.[^wikipedia-naomi]",
+        "The story has also been set to music, in a cantata called Naomi and Ruth.[^wikipedia-naomi]"
+      ],
+      "questions": [
+        "Naomi told her friends to call her Mara. Is it right to tell God and others plainly how bitter you feel?",
+        "Naomi said she came back empty, but Ruth was walking beside her. What can grief keep us from seeing?",
+        "The women said a son was born to Naomi. How did God fill her life again?"
+      ]
+    },
+    "hover": {
+      "role": "Widow of Bethlehem, Ruth's guide",
+      "when-where": "Bethlehem and Moab, judges' era",
+      "story": "Came home empty, ended full"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "550 to 330 BC",
+          "label": "the Persian period, when many date the book",
+          "source": "wikipedia-book-of-ruth"
+        }
+      ],
+      "art": [
+        {
+          "value": "1653",
+          "label": "Jan Victors paints Ruth swearing to Naomi",
+          "source": "wikipedia-naomi"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Naomi means pleasant and Mara means bitter.[^wikipedia-naomi] She asked for the new name on her return (Ruth 1:20), but the book never calls her Mara again: to the end she is Naomi."
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "In the Talmud, Naomi's warnings to Ruth became the model for how a would-be convert is received: told some of the duties first, so they may still turn back.[^talmud-yevamot-47b][^rashi-ruth-1-16]"
+      },
+      "character": {
+        "kind": "in-dispute",
+        "text": "Was Naomi's plan for the threshing floor wise care or bold scheming? Readers have taken both views, and Barry Webb sees an element of scheming in it.[^wikipedia-naomi]"
+      }
+    }
+  }
 }
