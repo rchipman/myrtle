@@ -69,12 +69,12 @@ saying it (the named-scholar rule).
 
 1. For each event in your batch, in order: read the event, find and open the
    sources, write the sheet, `npm run -s validate` (0 errors).
-2. Every 5 sheets, a fresh Sonnet sub-agent checks them read-only against
+2. Every 5 sheets, and for the last group however small, a fresh Sonnet sub-agent checks them read-only against
    this brief: it opens every cited page and reports each sentence no page
    backs, any date that disagrees with the event, any stretched Bible link,
    any quote that isn't word for word. Fix each finding and re-check the fixed
    sentence. Max one sub-agent at a time.
-3. Commit each 5 checked sheets with their sources: `Elsewhere sheets,
+3. Commit each checked group (the last one too) with their sources: `Elsewhere sheets,
    batch <n>: <event titles, short> (elsewhere-sheets)`. Prettier first.
 4. Post progress after each commit with `--done n --of n --unit sheets`.
 
