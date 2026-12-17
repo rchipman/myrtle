@@ -1,0 +1,13 @@
+{
+  "_note": "One plain line for each stop (stops) and, from the second stop on, one on why the story moves there (moves) on Where the story moves, keyed by the stop’s first chapter (Rob, 2026-12-13). Draft: written from the BSB chapters; the trail itself is counted from the text, so a line whose chapter stops being a stop is simply not shown. Jonah is short and names each place once, so a place named in one verse counts (min 1). Tarshish, where Jonah sails, is named but not placed on the map.",
+  "status": "draft",
+  "min": 1,
+  "stops": {
+    "1": "Told to go to Nineveh, Jonah goes down to Joppa and boards a ship for Tarshish; the storm, the sailors, and the great fish follow.",
+    "3": "Called again, Jonah walks into Nineveh, a great city, and preaches; the people, and their king, turn from their evil."
+  },
+  "moves": {
+    "3": "After three days in the fish, Jonah is cast up on dry land and sent east to Nineveh a second time."
+  },
+  "skip": {}
+}

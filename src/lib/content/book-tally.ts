@@ -209,6 +209,8 @@ export function trailNotes(bookId: string):
       skip?: Record<string, string>;
       /** Why this book has no trail: its places are figures, not a road. */
       hide?: string;
+      /** Verses that must name a place in a chapter for it to be a stop (2 unless a short book needs 1). */
+      min?: number;
     }
   | undefined {
   const file = join(process.cwd(), "content", "trails", `${bookId}.json`);
@@ -248,6 +250,7 @@ function trailOf(
   perChapter: Array<Map<string, number>>,
   told: Array<Set<string>>,
   osis: string,
+  min = 2,
 ) {
   const out: BookTally["trail"] = [];
   // Whether chapters with no stop of their own still stand at the last one.
@@ -256,7 +259,7 @@ function trailOf(
     // On the map, and named in two verses or more: a passing "out of Egypt"
     // or the tabernacle's Holy Place is not where the story stands.
     const best = [...m]
-      .filter(([id, c]) => c >= 2 && nameEntry(id)?.location)
+      .filter(([id, c]) => c >= min && nameEntry(id)?.location)
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
     const last = out.at(-1);
     if (!best) {
@@ -267,7 +270,9 @@ function trailOf(
       return;
     }
     // Each psalm is its own poem: one set in Jerusalem says nothing of the next.
-    carrying = osis !== "Ps";
+    // Revelation's visions, after the letters to the churches, are not set in
+    // the last town the letters name.
+    carrying = osis !== "Ps" && !(osis === "Rev" && i + 1 >= 3);
     if (last && last.key === best[0]) last.to = i + 1;
     else {
       const text = getChapter("BSB", osis, i + 1)
@@ -513,14 +518,17 @@ export function bookTally(
     concepts: conceptsUsed,
     listeners: heard(listeners, n),
     echoes: echoes(echoCounts(osis), n),
-    trail: withNotes(trailOf(placeChapters, placeTold, osis), bookId),
+    trail: withNotes(
+      trailOf(placeChapters, placeTold, osis, trailNotes(bookId)?.min),
+      bookId,
+    ),
   };
 }
 
 /** A book's trail before its notes and skips, for checking trail files. */
 export function rawTrail(bookId: string, osis: string, chapters: number) {
   const { placeChapters, placeTold } = counted(bookId, osis, chapters);
-  return trailOf(placeChapters, placeTold, osis);
+  return trailOf(placeChapters, placeTold, osis, trailNotes(bookId)?.min);
 }
 
 export type BibleTally = Omit<BookTally, "voices" | "echoes" | "trail"> & {
