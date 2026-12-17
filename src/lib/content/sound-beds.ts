@@ -75,6 +75,12 @@ export function bedClip(clip: string, data = load()): BedClip | undefined {
   };
 }
 
+/** A clip's name and maker, for the note that names it. */
+export function clipPiece(clip: string, data = load()) {
+  const c = data.clips[clip];
+  return c && { title: c.title, credit: c.credit, year: c.year };
+}
+
 export function chapterBeds(osis: string, chapter: number) {
   const data = load();
   const beds: Bed[] = [];

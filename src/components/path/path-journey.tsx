@@ -311,7 +311,9 @@ export function PathJourney({
     if (
       e.defaultPrevented ||
       !e.currentTarget.contains(e.target as Node) ||
-      modalOpen()
+      modalOpen() ||
+      // the sound levels' sliders take the arrows themselves
+      (e.target as Element).closest?.("[popover]")
     )
       return;
     if (e.key === "ArrowRight") go(sel + 1);
@@ -518,7 +520,11 @@ export function PathJourney({
         <MusicNote
           piece={sound.note.piece}
           shown={sound.note.shown}
-          className="absolute top-3 left-3 z-20 md:top-4 md:left-5"
+          className={cn(
+            "pointer-events-none absolute left-3 z-20 md:left-5",
+            // below the side stops' strip while it is down
+            isFanned && shown.side ? "top-24" : "top-3 md:top-4",
+          )}
         />
       )}
 
@@ -1078,7 +1084,8 @@ function Controls({
   // to show every single step"); the chosen stop always in the middle, the
   // ones before it filling leftward and the ones after rightward ("the
   // current step should always be in the center").
-  const span = narrow ? 2 : 4;
+  // one fewer each side on a phone with the sound button, so the row fits
+  const span = narrow ? (mix ? 1 : 2) : 4;
   const last = stops.length - 1;
   const lo = Math.max(0, sel - span);
   const hi = Math.min(last, sel + span);
@@ -1159,6 +1166,9 @@ function Controls({
   return (
     <div className="relative border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6">
       <div className="mx-auto flex max-w-3xl items-center gap-3">
+        {/* as wide as the sound button, so the stops stay centred over
+            Walk the path */}
+        {mix && !narrow && <span aria-hidden className="size-11 shrink-0" />}
         <button
           type="button"
           className={arrow}

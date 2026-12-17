@@ -16,6 +16,7 @@ import {
 } from "@/components/bible/sound-bed";
 import { readMix, saveMix, type Mix } from "@/components/bible/sound-mix";
 import type { StopSound } from "@/lib/content/path-stops";
+import type { Piece } from "@/components/bible/music-note";
 
 /** How long a new piece of music names itself (as in Read). */
 const TUNE_MS = 7000;
@@ -63,12 +64,13 @@ export function useBoardSound(sound: StopSound | undefined) {
   // a new piece names itself for a moment; the last stays while it fades
   // (the piece is kept per clip, so a stop that carries it on says nothing)
   const [tune, setTune] = useState<string>();
-  const [named, setNamed] = useState<NonNullable<StopSound["piece"]>>();
+  const [named, setNamed] = useState<Piece>();
   const [last, setLast] = useState<string>();
   if (music.clip !== last) {
     setLast(music.clip);
-    if (music.clip && sound?.piece) {
-      setNamed(sound.piece);
+    const piece = music.clip && sound?.pieces?.[music.clip];
+    if (piece) {
+      setNamed(piece);
       setTune(music.clip);
     }
   }
