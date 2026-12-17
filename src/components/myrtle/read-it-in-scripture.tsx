@@ -1,4 +1,5 @@
 import { BookOpen } from "lucide-react";
+import Link from "@/components/myrtle/link";
 import { ButtonLink } from "./button";
 import { passageLink } from "@/lib/bible/verse-link";
 
@@ -17,7 +18,11 @@ export function ReadItInScripture({
   /** On a Path stop, where Back returns to the step. */
   onPath?: boolean;
 }) {
-  const first = refs.flatMap((r) => passageLink(r) ?? [])[0];
+  const links = refs.flatMap((r) => {
+    const to = passageLink(r);
+    return to ? [{ ref: r, ...to }] : [];
+  });
+  const [first, ...more] = links;
   if (!first) return null;
   return (
     <div className="flex flex-wrap items-center gap-x-(--space-5) gap-y-(--space-3)">
@@ -29,6 +34,20 @@ export function ReadItInScripture({
         Open {first.book} in the reader, at this passage. Your place on the Path
         waits for you.
       </p>
+      {more.length > 0 && (
+        <ul className="flex w-full flex-wrap gap-2 font-ui text-sm">
+          {more.map((l) => (
+            <li key={l.ref}>
+              <Link
+                href={l.href}
+                className="inline-flex min-h-11 items-center rounded-full border border-rule px-3 hover:border-ink focus-visible:outline-2 focus-visible:outline-focus"
+              >
+                {l.ref}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }

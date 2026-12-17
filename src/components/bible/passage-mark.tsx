@@ -14,7 +14,8 @@ export function PassageMark() {
     const m = HASH.exec(location.hash);
     if (!m) return;
     const from = Number(m[1]);
-    const to = Number(m[2]);
+    if (from < 1 || from > 200) return;
+    const to = Math.min(Number(m[2]), 200);
     const els: Element[] = [];
     for (let v = from; v <= to; v++) {
       const found = PREFIXES.flatMap(
@@ -31,7 +32,12 @@ export function PassageMark() {
     for (const el of els) el.setAttribute("data-passage", "");
     els
       .find((el) => el.checkVisibility())
-      ?.scrollIntoView({ block: "center", behavior: "smooth" });
+      ?.scrollIntoView({
+        block: "center",
+        behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "auto"
+          : "smooth",
+      });
     return () => els.forEach((el) => el.removeAttribute("data-passage"));
   }, []);
   return null;

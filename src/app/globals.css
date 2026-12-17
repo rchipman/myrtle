@@ -2336,7 +2336,7 @@ html[data-ai-art="off"] .atlas-sketches {
   background-color: var(--mark-bg);
 }
 /* The passage a Path or idea sent the reader to (PassageMark). */
-[data-tr] [data-passage] {
+[data-tr] [data-passage]:not([data-mark]) {
   background-color: var(--mark-gilt);
 }
 [data-mark-edge~="start"] {
