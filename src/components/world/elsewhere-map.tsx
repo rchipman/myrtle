@@ -207,7 +207,7 @@ export function ElsewhereMap({
           href={`#ev-${e.id}`}
           aria-label={
             many
-              ? `${evs.length} events near ${spot(evs)}`
+              ? `${evs.length} events near ${e.power ? e.title : spot(evs)}`
               : `${e.when}, ${where(e)}: ${e.title}`
           }
           className="badge relative -mt-[13px] -ml-[13px] block rounded-full transition-[scale] group-hover:scale-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"

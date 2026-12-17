@@ -69,7 +69,7 @@ function Cite({ ids, notes }: { ids: string[]; notes: Notes }) {
         data-hover-card={card}
         aria-label={
           run
-            ? `Sources ${first.n} to ${last.n}`
+            ? `Sources ${label}`
             : first.source
               ? `Source ${first.n}: ${first.source.title}`
               : `Source ${first.n}`

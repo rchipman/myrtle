@@ -9,7 +9,12 @@ import {
   Paper,
   useLeaves,
 } from "@/components/passport/flip-passport";
-import { BookCover, type BookWon, type CoverBook } from "./journey-row";
+import {
+  BookCover,
+  coverTitle,
+  type BookWon,
+  type CoverBook,
+} from "./journey-row";
 import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import { cn } from "@/lib/cn";
 
@@ -466,9 +471,13 @@ export function OpeningBook({
     p.some((l) => l.kind === "chapter" && l.line.chapter === next),
   );
   const openAt = read === 0 ? 1 : Math.floor((Math.max(0, page) + 2 + 1) / 2);
+  // the name says what the cover says ("the book of Ruth"), so a voice
+  // command naming what's seen reaches it (WCAG 2.5.3, label in name)
+  const t = coverTitle(s.name, s.genre);
+  const cover = [t.above, t.big, t.below].filter(Boolean).join(" ");
   return (
     <LiftBook
-      label={`Open ${s.name}: ${read} of ${of} chapters read`}
+      label={`Open ${cover}: ${read} of ${of} chapters read`}
       title={s.name}
       openAt={openAt}
       openOnHash={openOnHash}
