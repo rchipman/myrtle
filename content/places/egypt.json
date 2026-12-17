@@ -21,11 +21,6 @@
     {
       "text": "Pharaoh let Jacob's family live in the land of Goshen.",
       "certainty": "scripture",
-      "refs": ["Gen 47:5-6"]
-    },
-    {
-      "text": "Egypt's pharaoh gave Jacob's family the land of Goshen.",
-      "certainty": "scripture",
       "refs": ["Gen 47:5-6"],
       "section": "israel"
     },
@@ -101,7 +96,7 @@
       ],
       "rulers": [
         "Ramesses II (about 1279 BC) built more temples and statues than any other pharaoh and fought the Hittites at Kadesh.[^wikipedia-ancient-egypt] Hatshepsut was a queen who ruled as pharaoh and sent trading expeditions to Punt.[^wikipedia-ancient-egypt] Akhenaten, about 1350 BC, tried to make the sun disk Aten the only god; his reforms were reversed after his death.[^wikipedia-ancient-egypt]",
-        "The Bible usually names Egyptian kings only as “Pharaoh,” a title. Two have a personal name: Shishak, who raided Judah, and Necho, who killed Josiah (1 Kings 14:25; 2 Kings 23:29). Shishak is generally identified with Shoshenq I (about 943 to 922 BC), whose raid is carved at Karnak.[^wikipedia-shoshenq-i] Necho II (610 to 595 BC) tried to stop Babylon's westward march and was beaten.[^wikipedia-necho-ii]"
+        "The Bible usually names Egyptian kings only as “Pharaoh,” a title. A few have a personal name, among them Shishak, who raided Judah, Necho, who killed Josiah, and Hophra, whom Jeremiah names (1 Kings 14:25; 2 Kings 23:29; Jeremiah 44:30). Shishak is generally identified with Shoshenq I (about 943 to 922 BC), whose raid is carved at Karnak.[^wikipedia-shoshenq-i] Necho II (610 to 595 BC) tried to stop Babylon's westward march and was beaten.[^wikipedia-necho-ii]"
       ],
       "israel": [
         "Egypt appears at every stage of Israel's story. Abram went down to Egypt “because the famine was severe” (Genesis 12:10). Joseph was sold there, and Pharaoh said, “I hereby place you over all the land of Egypt” (Genesis 41:41). Pharaoh settled Jacob's family in Goshen (Genesis 47:6). Then “a new king, who did not know Joseph, came to power in Egypt,” and the Egyptians “appointed taskmasters over the Israelites to oppress them with forced labor” (Exodus 1:8, 11).",
@@ -131,10 +126,10 @@
         "Ramesses II fought the Hittites at Kadesh in about 1274 BC, and the two empires made peace in about 1258 BC.[^wikipedia-egyptian-hittite-peace-treaty][^wikipedia-ancient-egypt] Deuteronomy told Israel's kings not to “acquire many horses,” and not to send the people back to Egypt to get them (Deuteronomy 17:16)."
       ],
       "gifts": [
-        "Egypt gave the world monumental stone building, a system of mathematics, a working system of medicine, irrigation, the first known planked boats, and faience and glass.[^wikipedia-ancient-egypt] Its treaty with the Hittites is the earliest known peace treaty.[^wikipedia-ancient-egypt] Its writing and religion also shaped the Kingdom of Kush, whose Meroitic script is the oldest written language in Africa after Egyptian.[^wikipedia-ancient-egypt]"
+        "Egypt gave the world monumental stone building, a system of mathematics, a working system of medicine, irrigation, the first known planked boats, and faience and glass.[^wikipedia-ancient-egypt] Its treaty with the Hittites is the oldest peace treaty whose words survive.[^wikipedia-ancient-egypt] Its writing and religion also shaped the Kingdom of Kush, whose Meroitic script is the oldest written language in Africa after Egyptian.[^wikipedia-ancient-egypt]"
       ],
       "fall": [
-        "Egypt fell slowly. After the New Kingdom, rival rulers split the country, and Assyria invaded between 671 and 667 BC and sacked the temples of Thebes.[^wikipedia-ancient-egypt] Persia conquered it in 525 BC. Alexander took it without a fight in 332 BC, and Rome took it in 30 BC, after Octavian defeated Cleopatra VII at Actium.[^wikipedia-ancient-egypt]",
+        "Egypt fell slowly. After the New Kingdom, rival rulers split the country, and Assyria invaded between 671 and 667 BC, and sacked Thebes and its temples in about 663 BC.[^wikipedia-ancient-egypt] Persia conquered it in 525 BC. Alexander took it without a fight in 332 BC, and Rome took it in 30 BC, after Octavian defeated Cleopatra VII at Actium.[^wikipedia-ancient-egypt]",
         "Egyptian culture lasted under foreign rule. Mummification and worship of the old gods went on, and the Ptolemies had themselves shown as pharaohs. The Arab conquest in AD 642 ended the Greco-Roman period.[^wikipedia-ancient-egypt]"
       ],
       "today": [
@@ -143,7 +138,7 @@
     },
     "hover": {
       "capital": "Memphis, Thebes, then Alexandria",
-      "gifts": "Pyramids, hieroglyphs, first treaty"
+      "gifts": "Pyramids, hieroglyphs, old treaty"
     },
     "eras": {
       "patriarchs": "Refuge in famine; Joseph's rise",
@@ -151,8 +146,8 @@
       "conquest-judges": "Merneptah names Israel",
       "kingdom": "Pharaoh's daughter weds Solomon",
       "divided-kingdom": "Shishak raids Jerusalem",
-      "exile": "Necho kills Josiah; Babylon wins",
-      "return": "A Persian province, then Alexander's",
+      "exile": "Judean refugees flee to Egypt",
+      "return": "Ruled by Persia as a satrapy",
       "jesus": "A Roman province; refuge for Jesus",
       "early-church": "Alexandria, home of Apollos",
       "after-the-bible": "Arab rule from AD 642; Copts remain"
@@ -194,7 +189,7 @@
       "army": [
         {
           "value": "1258 BC",
-          "label": "first recorded peace treaty, with the Hittites",
+          "label": "oldest peace treaty with surviving text",
           "source": "wikipedia-ancient-egypt"
         }
       ]
@@ -206,7 +201,7 @@
       },
       "army": {
         "kind": "did-you-know",
-        "text": "The treaty between Ramesses II and the Hittites is the earliest known peace treaty. Hittite and Egyptian copies of it survive.[^wikipedia-egyptian-hittite-peace-treaty]"
+        "text": "The treaty between Ramesses II and the Hittites is the oldest peace treaty whose words survive. Hittite and Egyptian copies of it survive.[^wikipedia-egyptian-hittite-peace-treaty]"
       }
     }
   }
