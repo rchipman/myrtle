@@ -1,0 +1,111 @@
+{
+  "content/books/nahum/ideas/better-than-thebes.json#a8f5975142": {
+    "sentence": "Calvin thought it meant Alexandria, but that city was not built until three centuries after Nahum.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Calvin on 3:8 calls No Alexandria"
+  },
+  "content/books/nahum/ideas/better-than-thebes.json#d382b0e051": {
+    "sentence": "Calvin thought the No of Nahum 3:8 was Alexandria.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Calvin on 3:8: Alexandria is called No"
+  },
+  "content/books/nahum/ideas/better-than-thebes.json#f14339583a": {
+    "sentence": "Calvin read it as God stripping away Nineveh's fine dress so its real ugliness would show.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Calvin on 3:5: God would strip Nineveh of its magnificent dress so she is a detestable sight"
+  },
+  "content/books/nahum/ideas/slow-to-anger-great-in-power.json#960c118d81": {
+    "sentence": "John Calvin said Nahum took his picture of God from the words God spoke to Moses after the stone tablets were broken.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Calvin on 1:2: from the vision when God appeared to Moses after the breaking of the tables, Exodus 34"
+  },
+  "content/books/nahum/ideas/slow-to-anger-great-in-power.json#cbe1522f2b": {
+    "sentence": "Calvin said Nahum drew his picture of God from Exodus 34, when God appeared to Moses after the tablets were broken.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Calvin: Nahum had taken from Exodus 34 what we read here"
+  },
+  "content/books/nahum/ideas/the-river-gates-open.json#59d5d2392f": {
+    "sentence": "Diodorus, using the older writer Ctesias, says heavy rains made the river burst through the walls, fulfilling an oracle that the city would fall when the river became its enemy.",
+    "names": ["Diodorus", "Ctesias"],
+    "verdict": "ok",
+    "sources": ["diodorus-library-2", "wikipedia-fall-of-nineveh"],
+    "note": "Diodorus 2.26-27: heavy rains, river broke walls 20 stades, oracle fulfilled; WP: Ctesias account preserved in Diodorus"
+  },
+  "content/books/nahum/ideas/the-river-gates-open.json#c56ba27e0b": {
+    "sentence": "Others note that Diodorus wrote centuries later and may have mixed up several battles.",
+    "names": ["Diodorus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-fall-of-nineveh"],
+    "note": "WP: account may have been mixed with other battles, often suspect"
+  },
+  "content/books/nahum/ideas/where-is-the-lions-lair.json#ed53df109f": {
+    "sentence": "Calvin read the image as saying Nineveh was like a den of lions as well as a home for robbers.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "same Calvin passage on 2:11"
+  },
+  "content/books/nahum/ideas/where-is-the-lions-lair.json#f3cbce0b9e": {
+    "sentence": "Calvin wrote that Nineveh was not only a home for robbers but like a den of lions.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Calvin on 2:11: not only the receptacle of robbers but also like a den of lions"
+  },
+  "content/books/nahum/ideas/your-constant-cruelty.json#6cd0632690": {
+    "sentence": "Calvin said Nahum wrote to comfort the Israelites and the Jews, and to strengthen their faith that Nineveh would fall.",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": ["calvin-jonah-micah-nahum", "wikipedia-book-of-nahum"],
+    "note": "Calvin never says Nahum was not sent to teach the Ninevites; he says the purpose was to comfort the Israelites and Jews (on 1:15) and that Nahum confirms their faith that Assyria would perish (on 1:14, 2:7). Reworded to that.",
+    "verified": {
+      "ok": true,
+      "note": "Opened CCEL calcom28.txt. Nahum 1:9-10 comment: 'the purpose was to comfort the Israelites as well as the Jews'; Nahum 2 comment: 'necessary to confirm... the faith of the Israelites and of the Jews respecting the near approach of the destruction of the city Nineveh'. Line matches Calvin; adds nothing."
+    }
+  },
+  "content/books/nahum/reception.json#39d515c727": {
+    "sentence": "Jerome, who translated the Bible into Latin, wrote that Elkosh was a small village in Galilee that still stood in his day.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["eb1911-nahum", "wikipedia-nahum"],
+    "note": "EB1911: per Jerome a village in Galilee which bore the name Elkesi in the 4th century; WP: little town in Galilee"
+  },
+  "content/books/nahum/reception.json#72bd29b08e": {
+    "sentence": "Jerome",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["eb1911-nahum", "wikipedia-nahum"],
+    "note": "Jerome placed Elkosh in Galilee per EB1911 and WP Nahum"
+  },
+  "content/books/nahum/reception.json#92ee354804": {
+    "sentence": "Calvin took the city of No in chapter 3 to be Alexandria.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Calvin on 3:8: Alexandria is called No"
+  },
+  "content/books/nahum/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Calvin's commentary on Nahum"
+  },
+  "content/books/nahum/reception.json#edd2d19512": {
+    "sentence": "He knew Jerome had placed Nahum in Galilee, but thought the local tradition had some weight even without old inscriptions.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-alqosh"],
+    "note": "WP Alqosh: Jerome located the birthplace in Galilee; Layard considered the tradition had some weight despite lack of inscriptions"
+  }
+}
