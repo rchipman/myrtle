@@ -249,7 +249,11 @@
     "names": ["Livy"],
     "verdict": "fixed",
     "sources": ["wikipedia-fanum-voltumnae"],
-    "note": "Wikipedia Etruscan civilization only says Livy mentions the league, not the Fanum Voltumnae. Cited Wikipedia Fanum Voltumnae instead (new source): representatives of the twelve peoples of the Etruscan League gathered there, per Livy, who names it in five passages. Wording unchanged."
+    "note": "Wikipedia Etruscan civilization only says Livy mentions the league, not the Fanum Voltumnae. Cited Wikipedia Fanum Voltumnae instead (new source): representatives of the twelve peoples of the Etruscan League gathered there, per Livy, who names it in five passages. Wording unchanged.",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia.org/wiki/Fanum_Voltumnae: per Livy, representatives of the twelve peoples of the Etruscan League gathered at the sanctuary; Livy names it in five passages. Matches the Livy clause. The Tarquinius clause keeps its own wikipedia-etruscan-civilization cite, unchanged."
+    }
   },
   "content/places/etruscans.json#2d53ced527": {
     "sentence": "Herodotus said they sailed from Lydia, in Turkey.",
@@ -396,7 +400,11 @@
     "names": ["Ramesses"],
     "verdict": "fixed",
     "sources": ["wikipedia-battle-of-kadesh"],
-    "note": "The cited New World Encyclopedia page would not load and Wikipedia Hittites calls the outcome uncertain without Ramesses' claim. Recited the sentence to Wikipedia Battle of Kadesh: Ramesses 'proclaimed he had routed his enemies'; result inconclusive, a stalemate, 'a draw from a practical point of view'. Wording unchanged."
+    "note": "The cited New World Encyclopedia page would not load and Wikipedia Hittites calls the outcome uncertain without Ramesses' claim. Recited the sentence to Wikipedia Battle of Kadesh: Ramesses 'proclaimed he had routed his enemies'; result inconclusive, a stalemate, 'a draw from a practical point of view'. Wording unchanged.",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia.org/wiki/Battle_of_Kadesh: Year 5 of Ramesses II, generally dated May 1274 BCE; largest chariot battle, 5,000 to 6,000 chariots; Ramesses 'proclaimed he had routed his enemies'; result inconclusive, a stalemate, 'a draw from a practical point of view'. Supports every clause of the line."
+    }
   },
   "content/places/hittites.json#485385d994": {
     "sentence": "A Bronze Age empire in Anatolia, now central Turkey, ruled from Hattusa from about 1650 to 1180 BC.",
@@ -823,7 +831,11 @@
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["gutenberg-herodotus-4-75", "natgeo-scythian-gold-kurgan"],
-    "note": "Wikipedia Scythians does not give Herodotus on hemp, and National Geographic quotes his vapour-bath passage without naming hemp. Added Herodotus 4.75 in Macaulay's translation on Project Gutenberg (new source): 'The Scythians then take the seed of this hemp' and throw it on red-hot stones, howling with delight in the vapour. Dropped the Wikipedia footnote from this sentence; wording unchanged."
+    "note": "Wikipedia Scythians does not give Herodotus on hemp, and National Geographic quotes his vapour-bath passage without naming hemp. Added Herodotus 4.75 in Macaulay's translation on Project Gutenberg (new source): 'The Scythians then take the seed of this hemp' and throw it on red-hot stones, howling with delight in the vapour. Dropped the Wikipedia footnote from this sentence; wording unchanged.",
+    "verified": {
+      "ok": true,
+      "note": "Downloaded Gutenberg Herodotus 2707 and read 4.74-75: Scythians take the hemp seed, throw it on red-hot stones under felt, it burns like incense and gives a vapour no Greek vapour-bath surpasses; they howl with delight. Names Herodotus, says what the line says. Opened NatGeo: Belinski began digging the Caucasus kurgan in 2013, gold treasures 2,400 years old, residue tested positive for opium and cannabis; it quotes Herodotus on the vapour-bath without the word hemp, which the Gutenberg page supplies."
+    }
   },
   "content/places/scythians.json#e2e5044cc1": {
     "sentence": "Horse-riding nomads who ruled the grasslands north of the Black Sea from about 800 to 200 BC.",
