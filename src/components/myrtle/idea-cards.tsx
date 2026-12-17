@@ -366,16 +366,12 @@ function GoFurther({
           </section>
         )}
         {picture(pictures[0])}
-        {idea.whereToRead.length > 0 && (
+        {!scriptureReader && idea.whereToRead.length > 0 && (
           <section aria-labelledby={h("where-to-read")}>
             <h3 id={h("where-to-read")} className={head}>
               Read the passage
             </h3>
-            {scriptureReader ? (
-              <ReadItInScripture refs={idea.whereToRead} />
-            ) : (
-              <PassageReader refs={idea.whereToRead} open />
-            )}
+            <PassageReader refs={idea.whereToRead} open />
           </section>
         )}
         {picture(pictures[1])}
@@ -396,6 +392,14 @@ function GoFurther({
                 <SourcesList sources={sources} notes={notes} />
               </div>
             )}
+          </section>
+        )}
+        {scriptureReader && idea.whereToRead.length > 0 && (
+          <section aria-labelledby={h("where-to-read")}>
+            <h3 id={h("where-to-read")} className={head}>
+              Read the passage
+            </h3>
+            <ReadItInScripture refs={idea.whereToRead} onPath />
           </section>
         )}
       </div>

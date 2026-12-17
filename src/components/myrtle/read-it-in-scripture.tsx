@@ -9,12 +9,19 @@ import { passageLink } from "@/lib/bible/verse-link";
  * way back to its step (the step's own link capture), and reading the chapter
  * through there counts as reading it. Continuing is the Path's own button.
  */
-export function ReadItInScripture({ refs }: { refs: string[] }) {
+export function ReadItInScripture({
+  refs,
+  onPath = false,
+}: {
+  refs: string[];
+  /** On a Path stop, where Back returns to the step. */
+  onPath?: boolean;
+}) {
   const first = refs.flatMap((r) => passageLink(r) ?? [])[0];
   if (!first) return null;
   return (
     <div className="flex flex-wrap items-center gap-x-(--space-5) gap-y-(--space-3)">
-      <ButtonLink href={first.href} variant="primary">
+      <ButtonLink href={first.href} variant={onPath ? "primary" : "secondary"}>
         <BookOpen aria-hidden className="size-4" />
         Read it in Scripture
       </ButtonLink>
