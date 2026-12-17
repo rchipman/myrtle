@@ -17,22 +17,64 @@
     {
       "text": "Ahaz sacrificed his son in the fire.",
       "certainty": "scripture",
-      "refs": ["2Kgs 16:3"]
+      "refs": ["2Kgs 16:3"],
+      "section": "character"
     },
     {
       "text": "He sent silver and gold to Tiglath-pileser and asked him to save him.",
       "certainty": "scripture",
-      "refs": ["2Kgs 16:7-8"]
+      "refs": ["2Kgs 16:7-8"],
+      "section": "story"
     },
     {
       "text": "He had a copy of the altar in Damascus built for the temple.",
       "certainty": "scripture",
-      "refs": ["2Kgs 16:10-11"]
+      "refs": ["2Kgs 16:10-11"],
+      "section": "story"
     },
     {
       "text": "The annals of Tiglath-Pileser III record tribute paid by Ahaz, king of Judah.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ahaz"]
+      "sources": ["wikipedia-ahaz"],
+      "section": "outside"
+    },
+    {
+      "text": "Who was the child of Isaiah's sign to Ahaz?",
+      "certainty": "debated",
+      "refs": ["Isa 7:14", "Matt 1:23"],
+      "sources": ["wikipedia-isaiah-7-14"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "A child of Ahaz's day",
+          "text": "Most scholars translate the Hebrew almah as young woman, and many read the sign as a child born in Ahaz's own day, before the threat from Aram and Israel ended.",
+          "sources": ["wikipedia-isaiah-7-14"]
+        },
+        {
+          "label": "Fulfilled in Jesus",
+          "text": "Matthew, following the Greek word for virgin, reads it as fulfilled in Jesus' birth, and many Christians hold that it looked ahead to him, whether directly or as a pattern.",
+          "sources": ["wikipedia-isaiah-7-14"]
+        }
+      ]
+    },
+    {
+      "text": "How do Ahaz's years fit together?",
+      "certainty": "debated",
+      "refs": ["2Kgs 16:2", "2Kgs 18:2"],
+      "sources": ["wikipedia-ahaz"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Shared reigns",
+          "text": "Edwin Thiele and others count years when Ahaz ruled alongside his father Jotham, giving a sole reign of about 732 to 716 BC.",
+          "sources": ["wikipedia-ahaz"]
+        },
+        {
+          "label": "Other schemes",
+          "text": "William F. Albright dated his reign to about 744 to 728 BC, and the ages given for Ahaz and Hezekiah are hard to fit together in any scheme.",
+          "sources": ["wikipedia-ahaz"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -40,5 +82,94 @@
     "people": ["tiglath-pileser", "hezekiah"],
     "places": ["jerusalem", "damascus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ahaz was a king of Judah in the 700s BC, the son of Jotham and the father of Hezekiah. When Aram and Israel attacked him, the prophet Isaiah told him to trust God, but Ahaz paid Assyria to rescue him instead. Assyria did, and Judah became its servant. The Bible remembers him as one of Judah's worst kings, who offered his son in the fire and changed the temple to suit Assyria.[^wikipedia-ahaz]"
+      ],
+      "when-where": [
+        "Ahaz ruled from Jerusalem. He was “twenty years old when he became king, and he reigned in Jerusalem sixteen years” (2 Kings 16:2). Many date his rule alone to about 732 to 716 BC, after a time beside his father, but the dates are debated.[^wikipedia-ahaz]",
+        "Taken at face value, the ages make Ahaz about eleven when his son Hezekiah was born (2 Kings 18:2), one sign that the numbers are hard to fit. It was the age of Assyria's great king Tiglath-pileser III, who ruled from 745 to 727 BC.[^wikipedia-tiglath-pileser-iii][^wikipedia-ahaz]"
+      ],
+      "family": [
+        "Ahaz was the son of Jotham and the grandson of Uzziah (Isaiah 7:1). His wife Abi, daughter of Zechariah, was the mother of Hezekiah, who followed him as king (2 Kings 18:2). Kings says he sacrificed “his son” and Chronicles “his sons” (2 Kings 16:3; 2 Chronicles 28:3).[^wikipedia-ahaz]",
+        "His name is a short form of Jehoahaz, which means “the LORD has held.” Assyrian records call him by the longer name.[^wikipedia-ahaz]"
+      ],
+      "role": [
+        "As king of Judah in the line of David, Ahaz had to steer a small kingdom between great powers. His choice made Judah a vassal of Assyria, paying it tribute.[^wikipedia-ahaz][^wikipedia-syro-ephraimite-war]",
+        "He also ruled the temple. He told Uriah the priest how worship would be done there, and changed its furnishings “on account of the king of Assyria” (2 Kings 16:15, 18)."
+      ],
+      "story": [
+        "Early in his reign, Rezin king of Aram and Pekah king of Israel marched on Jerusalem. They “besieged Ahaz but could not overcome him” (2 Kings 16:5). They seem to have wanted to force Judah into their league against Assyria, and Isaiah says they planned to put “the son of Tabeal” on his throne (Isaiah 7:6).[^wikipedia-syro-ephraimite-war]",
+        "Isaiah met Ahaz by the aqueduct of the upper pool and told him not to fear these “two smoldering stubs of firewood” (Isaiah 7:3-4). He offered Ahaz any sign he wished, but Ahaz refused, and Isaiah gave him the sign of Immanuel anyway (Isaiah 7:11-14).",
+        "Instead Ahaz sent temple silver and gold to Tiglath-pileser: “I am your servant and your son. Come up and save me” (2 Kings 16:7-8). Assyria took Damascus and put Rezin to death (2 Kings 16:9).",
+        "Ahaz went to Damascus to meet the Assyrian king. There he saw an altar and sent its plans home. Uriah the priest built a copy, and Ahaz moved the old bronze altar aside (2 Kings 16:10-14). Chronicles adds losses to Edom and the Philistines, and says he finally shut the temple doors (2 Chronicles 28:17-18, 24)."
+      ],
+      "words": [
+        "When Isaiah offered him a sign, Ahaz answered, “I will not ask; I will not test the LORD” (Isaiah 7:12). It sounds pious, but Isaiah heard it as a refusal: “Will you try the patience of my God as well?” (Isaiah 7:13).",
+        "His message to Assyria shows where his trust lay: “I am your servant and your son” (2 Kings 16:7). Chronicles gives him one more line, about the gods of Aram: “I will sacrifice to them that they may help me” (2 Chronicles 28:23)."
+      ],
+      "character": [
+        "The Bible says that, “unlike David his father, he did not do what was right” (2 Kings 16:2). He “walked in the ways of the kings of Israel and even sacrificed his son in the fire” (2 Kings 16:3), a practice the Law forbade (Deuteronomy 18:10).",
+        "Isaiah's challenge sums up his reign: “If you do not stand firm in your faith, then you will not stand at all” (Isaiah 7:9). Ahaz chose a strong ally he could see. Chronicles says that “in the time of his distress” he “became even more unfaithful” (2 Chronicles 28:22)."
+      ],
+      "allies-rivals": [
+        "His great ally was Tiglath-pileser III of Assyria. But Chronicles says the deal cost more than it gave. The king of Assyria “afflicted him rather than strengthening him” (2 Chronicles 28:20).[^wikipedia-tiglath-pileser-iii]",
+        "His rivals were Rezin of Aram and Pekah of Israel (Isaiah 7:1).[^wikipedia-rezin][^wikipedia-pekah] In Chronicles, Israel's army took many people of Judah away. Then the prophet Oded spoke against it, and they sent the captives home to Jericho with food and clothes (2 Chronicles 28:8-15)."
+      ],
+      "end": [
+        "Ahaz died after sixteen years as king. Isaiah dates an oracle “in the year that King Ahaz died” (Isaiah 14:28). Kings says he was buried with his fathers in the City of David (2 Kings 16:20). Chronicles says he was buried in Jerusalem but “not placed in the tombs of the kings” (2 Chronicles 28:27).",
+        "In the first month of his reign, his son Hezekiah opened and repaired the doors of the temple (2 Chronicles 29:3).[^wikipedia-hezekiah]"
+      ],
+      "later": [
+        "Ahaz is named at the start of Isaiah, Hosea and Micah, who all spoke in his day (Isaiah 1:1; Hosea 1:1; Micah 1:1). The “stairway of Ahaz” is where the shadow went back ten steps as a sign to Hezekiah (2 Kings 20:11; Isaiah 38:8). Josiah later pulled down altars on the roof by “the upper chamber of Ahaz” (2 Kings 23:12).",
+        "Matthew lists him in the family line of Jesus (Matthew 1:9), and quotes the sign given to Ahaz at Jesus' birth (Matthew 1:23). What that sign first meant is debated.[^wikipedia-isaiah-7-14]"
+      ],
+      "outside": [
+        "Ahaz is one of the kings of Judah named in Assyrian records. Tiglath-pileser III lists tribute from him among other kings of the west, under the name Jehoahaz.[^wikipedia-ahaz][^wikipedia-tiglath-pileser-iii]",
+        "A clay seal impression about 10 mm wide reads “Belonging to Ahaz (son of) Yehotam, King of Judah.” It surfaced on the antiquities market in the 1990s, so where it was found is unknown, but most scholars accept it as genuine.[^wikipedia-ahaz] A later Talmud story says his wife saved young Hezekiah from the fire.[^wikipedia-ahaz]"
+      ],
+      "art": [
+        "Ahaz appears among the ancestors of Jesus that Michelangelo painted on the Sistine Chapel ceiling, beside Uzziah and Jotham.[^wikipedia-ahaz][^wikipedia-sistine-chapel-ceiling] He also stands in the north rose window of Chartres Cathedral.[^wikipedia-ahaz]",
+        "Lucas van Leyden showed him with Hezekiah and Manasseh, Augustin Hirschvogel made a print of Oded's rebuke in 1549, and Guillaume Rouillé's book of portraits of 1553 gave him an imagined face.[^wikipedia-ahaz]"
+      ],
+      "questions": [
+        "Ahaz said, “I will not test the LORD.” When can sounding humble be a way of saying no to God?",
+        "Ahaz trusted the ally he could see. What would standing firm in faith have looked like for him?",
+        "His son Hezekiah became one of Judah's best kings. What does that say about how families shape us, and how far?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judah, vassal of Assyria",
+      "when-where": "Jerusalem, about 732 to 716 BC",
+      "story": "Refused Isaiah's sign, paid Assyria"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "16",
+          "label": "years he reigned in Jerusalem",
+          "source": "wikipedia-ahaz"
+        }
+      ],
+      "outside": [
+        {
+          "value": "about 10 mm",
+          "label": "width of the clay seal of Ahaz",
+          "source": "wikipedia-ahaz"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "When did Ahaz reign? Edwin Thiele counts years shared with his father and gives about 732 to 716 BC; William F. Albright gave about 744 to 728 BC.[^wikipedia-ahaz]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The seal of Ahaz was baked hard in a fire, which kept it whole and makes it very hard to fake, so most scholars think it is real.[^wikipedia-ahaz]"
+      }
+    }
+  }
 }
