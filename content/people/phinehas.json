@@ -28,12 +28,202 @@
       "text": "Phinehas was a priest, the grandson of Aaron.",
       "certainty": "consensus",
       "sources": ["wikipedia-phinehas"]
+    },
+    {
+      "text": "Phinehas was the son of Eleazar and of one of the daughters of Putiel, and the grandson of Aaron.",
+      "certainty": "scripture",
+      "refs": ["Exod 6:25"],
+      "section": "family"
+    },
+    {
+      "text": "The Chronicler lists Phinehas in the line of priests from Aaron to Ezra, as the father of Abishua.",
+      "certainty": "scripture",
+      "refs": ["1Chr 6:4", "Ezra 7:5"],
+      "section": "family"
+    },
+    {
+      "text": "Phinehas went with the army against Midian, carrying the vessels of the sanctuary and the trumpets for signaling.",
+      "certainty": "scripture",
+      "refs": ["Num 31:6"],
+      "section": "role"
+    },
+    {
+      "text": "Phinehas had once been in charge of the gatekeepers, and the LORD was with him.",
+      "certainty": "scripture",
+      "refs": ["1Chr 9:20"],
+      "section": "role"
+    },
+    {
+      "text": "At Peor Phinehas killed an Israelite leader, Zimri, and a Midianite woman, Cozbi, with a spear, and the plague stopped after 24,000 had died.",
+      "certainty": "scripture",
+      "refs": ["Num 25:7-9", "Num 25:14-15"],
+      "section": "story"
+    },
+    {
+      "text": "Phinehas served before the ark at Bethel and asked the LORD whether Israel should go on fighting Benjamin.",
+      "certainty": "scripture",
+      "refs": ["Judg 20:26-28"],
+      "section": "story"
+    },
+    {
+      "text": "Psalm 106 says Phinehas's act was credited to him as righteousness for endless generations.",
+      "certainty": "scripture",
+      "refs": ["Ps 106:30-31"],
+      "section": "words"
+    },
+    {
+      "text": "Phinehas owned a town, Gibeah, in the hill country of Ephraim, and his father Eleazar was buried there.",
+      "certainty": "scripture",
+      "refs": ["Josh 24:33"],
+      "section": "end"
+    },
+    {
+      "text": "Some Jewish traditions, the Targum Pseudo-Jonathan among them, identify Phinehas with the prophet Elijah, an idea that seems to have arisen in the first century AD.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-phinehas"],
+      "section": "later"
+    },
+    {
+      "text": "Phinehas became a model of zeal for later Jews. First Maccabees presents Mattathias as a latter-day Phinehas, and the Zealots of the first century looked to him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zealots-judea"],
+      "section": "later"
+    },
+    {
+      "text": "Samaritan high priests long traced their line from Aaron through Eleazar and Phinehas. Historians dispute the claim.",
+      "certainty": "debated",
+      "sources": ["wikipedia-samaritan-high-priest"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "The Samaritan tradition",
+          "text": "Samaritan tradition holds that the office has run unbroken since Aaron, through Eleazar and Phinehas, until that line died out in 1624.",
+          "sources": ["wikipedia-samaritan-high-priest"]
+        },
+        {
+          "label": "Historians' doubts",
+          "text": "Historians treat the unbroken line as a claim that cannot be proved, and its historicity is disputed.",
+          "sources": ["wikipedia-samaritan-high-priest"]
+        }
+      ]
+    },
+    {
+      "text": "The name Phinehas probably comes from Egyptian. Scholars differ on its meaning.",
+      "certainty": "debated",
+      "sources": ["wikipedia-phinehas"],
+      "section": "short",
+      "positions": [
+        {
+          "label": "“The Nubian”",
+          "text": "The Oxford Companion to the Bible links it to the Egyptian Pa-nehasi, from a word for southerners that came to mean “the Nubian.”",
+          "sources": ["wikipedia-phinehas"]
+        },
+        {
+          "label": "“The bronze-colored one”",
+          "text": "The Theological Wordbook of the Old Testament reads it as “the bronze-colored one.”",
+          "sources": ["wikipedia-phinehas"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Num 25:6-13", "Josh 22:13-34"],
-    "people": ["eleazar"],
-    "places": ["shiloh"]
+    "passages": [
+      "Num 25:6-13",
+      "Josh 22:13-34",
+      "Exod 6:25",
+      "Num 31:6",
+      "Judg 20:26-28",
+      "Ps 106:28-31",
+      "1Chr 9:20"
+    ],
+    "people": ["eleazar", "aaron", "moses", "balaam", "elijah"],
+    "places": ["shiloh", "shittim", "gilead", "jordan-river", "bethel"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Phinehas was a priest, the son of Eleazar and the grandson of Aaron. He is remembered for one fierce act at Peor, where he speared an Israelite man and a Midianite woman and a plague stopped, and for a calmer one in Joshua, where he talked a near war down into peace. God gave him “a covenant of permanent priesthood” (Numbers 25:13).",
+        "His name probably comes from Egyptian. It may mean “the Nubian”; others read it as “the bronze-colored one.”[^wikipedia-phinehas]"
+      ],
+      "when-where": [
+        "Phinehas lived at the end of Israel's years in the wilderness and in the time of Joshua and the judges. He first appears at Shittim on the plains of Moab, across the Jordan from Jericho, where Israel camped before entering Canaan (Numbers 25:1).",
+        "In Joshua he works from Shiloh, where the tabernacle stood (Joshua 22:9-13), and he later held a town of his own, Gibeah “in the hill country of Ephraim” (Joshua 24:33). The Bible gives no dates for his life, and the date of the exodus and conquest is itself debated."
+      ],
+      "family": [
+        "Phinehas was the son of Eleazar, Aaron's son, and his mother was one of the daughters of Putiel (Exodus 6:25). Eleazar became high priest after Aaron, so Phinehas grew up in the family that served at the altar.",
+        "Chronicles traces the priestly line through him: “Eleazar was the father of Phinehas, Phinehas was the father of Abishua” (1 Chronicles 6:4). Ezra the scribe counted himself among his descendants (Ezra 7:5), and a man named Gershom came back from Babylon “from the descendants of Phinehas” (Ezra 8:2).",
+        "He is not the same man as Phinehas the son of Eli, a later priest at Shiloh who served with his brother Hophni (1 Samuel 1:3)."
+      ],
+      "role": [
+        "Phinehas was a priest who also went to war. When Israel fought Midian, Moses sent him with the army, and he took “the vessels of the sanctuary and the trumpets for signaling” (Numbers 31:6).",
+        "Chronicles adds that “in earlier times Phinehas son of Eleazar had been in charge of the gatekeepers, and the LORD was with him” (1 Chronicles 9:20). In the days of the judges he served before the ark of the covenant (Judges 20:28). Chronicles lists him third in the line of priests, after Aaron and Eleazar (1 Chronicles 6:50)."
+      ],
+      "story": [
+        "At Shittim many Israelite men joined the Moabites in worshiping Baal of Peor, and a plague broke out. While the people were weeping at the entrance to the Tent of Meeting, an Israelite man brought a Midianite woman to his family in full view. Phinehas “got up from the assembly, took a spear in his hand,” followed the man into the tent and drove the spear through them both. “So the plague against the Israelites was halted” (Numbers 25:6-8). Those who died numbered 24,000 (Numbers 25:9).",
+        "The man was Zimri son of Salu, a leader in the tribe of Simeon, and the woman was Cozbi, daughter of a Midianite chief (Numbers 25:14-15). God told Moses that Phinehas “has turned My wrath away from the Israelites” and promised him “My covenant of peace” (Numbers 25:11-12).",
+        "Years later, after the land was shared out, the eastern tribes of Reuben, Gad and half of Manasseh built a large altar by the Jordan. The rest of Israel gathered at Shiloh to make war on them (Joshua 22:10-12). Instead of marching, they sent Phinehas with ten chiefs to ask what the altar meant (Joshua 22:13-14). He reminded them of Peor: “Was not the sin of Peor enough for us?” (Joshua 22:17).",
+        "The eastern tribes answered that the altar was not for sacrifice but a witness that they too belonged to the LORD (Joshua 22:26-27). Phinehas and the chiefs heard them, and “they were satisfied” (Joshua 22:30). He took the report home, and Israel “spoke no more about going to war against them” (Joshua 22:33).",
+        "In the war against Benjamin in Judges, Phinehas served before the ark at Bethel. The people asked through him, “Should we again go out to battle against our brothers the Benjamites, or should we stop?” The LORD answered, “Fight, for tomorrow I will deliver them into your hand” (Judges 20:27-28)."
+      ],
+      "words": [
+        "God's own words about Phinehas set his place: “It will be a covenant of permanent priesthood for him and his descendants, because he was zealous for his God and made atonement for the Israelites” (Numbers 25:13).",
+        "His own recorded words are words of peace. To the eastern tribes he said, “Today we know that the LORD is among us, because you have not committed this breach of faith against Him. Consequently, you have delivered the Israelites from the hand of the LORD” (Joshua 22:31).",
+        "Psalm 106 looks back on Peor: “But Phinehas stood and intervened, and the plague was restrained. It was credited to him as righteousness for endless generations to come” (Psalm 106:30-31). The phrase “credited to him as righteousness” is the one Genesis uses of Abram (Genesis 15:6)."
+      ],
+      "character": [
+        "The Bible praises Phinehas for zeal. God said “he was zealous for My sake among them” (Numbers 25:11), and in the same verse God speaks of “My zeal.” He acted at once, in public, when the leaders around him were weeping.",
+        "Joshua shows another side. Sent out with an army behind him, he listened, accepted the answer and went home with good news. The same man who once acted without a word now settled a quarrel by asking questions. The text never softens what happened at Peor, but it also shows Phinehas choosing words over war when he could."
+      ],
+      "allies-rivals": [
+        "Moses and his father Eleazar were the leaders he served under, and Moses sent him out with the army against Midian (Numbers 31:6). In that war the five kings of Midian were killed, and Balaam son of Beor with them (Numbers 31:8); Numbers later blames Balaam's advice for Peor (Numbers 31:16).",
+        "The ten chiefs who went with him to Gilead were his partners in the talks with Reuben, Gad and Manasseh (Joshua 22:14, 22:32). His opponents at Peor were Zimri, a Simeonite leader, and Cozbi of Midian (Numbers 25:14-15)."
+      ],
+      "end": [
+        "The Bible does not record Phinehas's death. Its last word about him is that he served before the ark in the days of the judges (Judges 20:28). Joshua ends by saying that his father Eleazar was buried “at Gibeah, which had been given to his son Phinehas in the hill country of Ephraim” (Joshua 24:33).",
+        "Jewish tradition says Eleazar and Phinehas wrote the last verses of the book of Joshua.[^wikipedia-eleazar]"
+      ],
+      "later": [
+        "Phinehas became the great example of zeal. First Maccabees tells of Mattathias, who began the Maccabean revolt, as a latter-day Phinehas, zealous for the law as Phinehas had been against Zimri, and the Jewish Zealots of the first century took him as a model.[^wikipedia-zealots-judea]",
+        "Some Jewish traditions, the Targum Pseudo-Jonathan among them, say Phinehas and Elijah were the same man, both burning with zeal for God. The idea seems to have arisen in the first century AD.[^wikipedia-phinehas] The Roman Catholic Church remembers him on July 1 and the Eastern Orthodox Church on March 12.[^wikipedia-phinehas]"
+      ],
+      "outside": [
+        "No record from outside the Bible names Phinehas from his own time. Josephus retells the story of Peor in his Antiquities of the Jews, in the first century AD.[^wikipedia-phinehas]",
+        "The Samaritans kept high priests who traced their line from Aaron through Eleazar and Phinehas. That line ended in 1624, and a family tracing itself to Aaron's son Ithamar took over. Historians dispute the claim to an unbroken line.[^wikipedia-samaritan-high-priest]"
+      ],
+      "questions": [
+        "Phinehas acted at Peor without stopping to talk, but in Joshua he stopped a war by asking questions first. When is it right to act at once, and when is it right to ask first?",
+        "God called what Phinehas did zeal. What does it look like to care about God that much today, without hurting others?",
+        "The eastern tribes built an altar so their children would not be told “You have no share in the LORD!” What helps a family or a church remember that they belong?"
+      ]
+    },
+    "hover": {
+      "role": "Priest, Aaron's grandson",
+      "when-where": "Shittim and Shiloh, Joshua's day",
+      "story": "Stopped a plague, then a war"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "24,000",
+          "label": "died in the plague at Peor before it stopped",
+          "source": "wikipedia-phinehas"
+        }
+      ]
+    },
+    "callouts": {
+      "short": {
+        "kind": "in-dispute",
+        "text": "Does Phinehas mean “the Nubian” or “the bronze-colored one”? Most think the name is Egyptian, but scholars read its meaning differently.[^wikipedia-phinehas]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Some Jewish traditions say Phinehas never died but returned as Elijah, the other great zealot for God. The idea seems to date from the first century AD.[^wikipedia-phinehas]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Samaritan high priests said they came from Phinehas. That line ended in 1624, when the last of them died with no son.[^wikipedia-samaritan-high-priest]"
+      }
+    }
+  }
 }
