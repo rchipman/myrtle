@@ -32,7 +32,7 @@
     "check:design": "tsx scripts/check/design-inventory.ts && tsx scripts/check/design-rules.ts && tsx scripts/check/design-patterns.ts",
     "check:status": "node scripts/check/status.mjs",
     "hooks": "git config core.hooksPath .githooks",
-    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses && npm run check:design && npm run check:status",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run validate && npm run check:licenses && npm run check:design && npm run check:path-pictures && npm run check:status",
     "format:check": "prettier --check .",
     "check:links": "tsx scripts/check/links.ts",
     "check:crawl": "node scripts/check/crawl.mjs",
@@ -53,7 +53,8 @@
     "check:pages": "node scripts/tfl-kit/check-pages.mjs",
     "check:design-pages": "node scripts/check/design-pages.mjs",
     "check:deps": "node scripts/tfl-kit/check-deps.mjs",
-    "check:tests": "node scripts/tfl-kit/check-tests.mjs"
+    "check:tests": "node scripts/tfl-kit/check-tests.mjs",
+    "check:path-pictures": "tsx scripts/check/path-pictures.ts"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

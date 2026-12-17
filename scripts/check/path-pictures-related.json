@@ -1,0 +1,67 @@
+{
+  "$comment": "check:path-pictures fails when a path stop's picture is also on an idea page that isn't one of the stop's ideas. A pair here is the same story told twice (the idea quotes the stop's scene, or the stop retells the idea's), so the shared picture is a reader's cue, not a repeat. Key: path/stop; value: the idea (book/idea) and why. Add a pair only when the idea is about the stop's moment.",
+  "christmas/simeon-and-anna": {
+    "idea": "isaiah/light-to-the-nations",
+    "why": "Simeon's song in the temple quotes Isaiah's light to the nations"
+  },
+  "easter-week/the-stone-rolled-away": {
+    "idea": "luke/he-has-risen",
+    "why": "the same Easter morning at the tomb"
+  },
+  "jesus-in-the-old-testament/a-prophet-like-moses": {
+    "idea": "acts/silver-or-gold",
+    "why": "Peter's sermon after this healing names Jesus the prophet like Moses (Acts 3:22)"
+  },
+  "jesus-in-the-old-testament/priest-and-king": {
+    "idea": "hebrews/a-priest-like-melchizedek",
+    "why": "both are about Melchizedek meeting Abram"
+  },
+  "jesus-in-the-old-testament/immanuel-from-bethlehem": {
+    "idea": "matthew/wise-men-and-a-star",
+    "why": "Herod's scribes read Micah's Bethlehem prophecy to the wise men"
+  },
+  "line-of-david/zerubbabel-the-signet": {
+    "idea": "zechariah/return-to-me",
+    "why": "Haggai and Zechariah spoke to Zerubbabel's returned exiles together"
+  },
+  "pauls-journeys/damascus-road-light": {
+    "idea": "1-timothy/the-worst-of-sinners",
+    "why": "Paul looks back on his own conversion"
+  },
+  "pauls-journeys/barnabas-finds-saul": {
+    "idea": "galatians/right-hand-of-fellowship",
+    "why": "Barnabas brings Paul to the apostles, as Galatians tells it"
+  },
+  "the-exodus/clean-and-holy": {
+    "idea": "romans/righteousness-through-faith",
+    "why": "Romans 3:25 reads the Day of Atonement's mercy seat"
+  },
+  "the-exodus/wilderness-years": {
+    "idea": "hebrews/today-if-you-hear-his-voice",
+    "why": "Hebrews 3 warns from Meribah, the water from the rock"
+  },
+  "whole-story/flood-and-tower": {
+    "idea": "hebrews/by-faith",
+    "why": "Hebrews 11 names Noah building the ark"
+  },
+  "whole-story/jacob-becomes-israel": {
+    "idea": "genesis/laban-leah-rachel",
+    "why": "the same story: Jacob meets Rachel at the well"
+  },
+  "whole-story/wisdom-and-a-temple": {
+    "idea": "1-kings/the-judgment-of-solomon",
+    "why": "Solomon's wisdom is shown in this judgment"
+  },
+  "whole-story/exiles-in-babylon": {
+    "idea": "ezekiel/wheels-within-wheels",
+    "why": "Ezekiel's vision came to him among the exiles in Babylon"
+  },
+  "whole-story/to-rome": {
+    "idea": "philippians/i-have-learned-to-be-content",
+    "why": "Paul writes Philippians as a prisoner"
+  },
+  "women-of-the-bible/priscilla-teaches": {
+    "idea": "1-corinthians/run-to-win",
+    "why": "Paul at work in Corinth, in Priscilla and Aquila's workshop"
+  }
+}
