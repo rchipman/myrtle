@@ -4403,6 +4403,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:NAMA_Dipylon_Oinochoe.JPG",
         "src": "/art/world/dipylon-inscription.webp",
         "status": "draft"
+      },
+      "hero": {
+        "src": "/art/world/large/dipylon-inscription.webp",
+        "width": 903,
+        "height": 1081,
+        "from": "https://commons.wikimedia.org/wiki/File:NAMA_Dipylon_Oinochoe.JPG",
+        "focus": [0.5, 0.38],
+        "checked": true
       }
     },
     {
@@ -4522,7 +4530,8 @@
         "width": 260,
         "height": 360,
         "from": "https://commons.wikimedia.org/wiki/File:Chunqiu.jpeg",
-        "focus": [0.5, 0]
+        "focus": [0.5, 0],
+        "checked": true
       }
     },
     {
@@ -5887,6 +5896,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox_(cropped).jpg",
         "src": "/art/world/laozi-and-the-daodejing.webp",
         "status": "draft"
+      },
+      "hero": {
+        "src": "/art/world/large/laozi-and-the-daodejing.webp",
+        "width": 926,
+        "height": 1218,
+        "from": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox_(cropped).jpg",
+        "focus": [0.5, 0.44],
+        "checked": true
       }
     },
     {
@@ -7021,6 +7038,14 @@
         "credit": "Public domain",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_burning_of_Sardis_during_the_Ionian_Revolt.jpg",
         "status": "draft"
+      },
+      "hero": {
+        "src": "/art/world/large/ionian-revolt.webp",
+        "width": 1054,
+        "height": 1594,
+        "from": "https://commons.wikimedia.org/wiki/File:The_burning_of_Sardis_during_the_Ionian_Revolt.jpg",
+        "focus": [0.5, 0.65],
+        "checked": true
       }
     },
     {
@@ -9796,7 +9821,14 @@
         "src": "/art/world/gondophares-at-takht-i-bahi.webp",
         "status": "draft"
       },
-      "realms": ["Parthian Empire"]
+      "realms": ["Parthian Empire"],
+      "hero": {
+        "src": "/art/world/large/gondophares-at-takht-i-bahi.webp",
+        "width": 811,
+        "height": 388,
+        "from": "https://commons.wikimedia.org/wiki/File:Gondophares-Sases_Circa_AD_20-46_King_enthroned.jpg",
+        "focus": [1, 0.5]
+      }
     },
     {
       "id": "kujula-kadphises-unites-the-kushans",
@@ -10126,7 +10158,15 @@
         "src": "/art/world/rome-and-parthia-fight-over-armenia.webp",
         "status": "draft"
       },
-      "realms": ["Roman Empire", "Parthian Empire"]
+      "realms": ["Roman Empire", "Parthian Empire"],
+      "hero": {
+        "src": "/art/world/large/rome-and-parthia-fight-over-armenia.webp",
+        "width": 397,
+        "height": 383,
+        "from": "https://commons.wikimedia.org/wiki/File:Tetradrachm_of_Vologases_I,_minted_at_Seleucia.jpg",
+        "focus": [0.5, 0.45],
+        "checked": true
+      }
     },
     {
       "id": "arikamedu",
@@ -10288,6 +10328,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goguryeo_tomb_mural.jpg",
         "src": "/art/world/taejo-becomes-king-of-goguryeo.webp",
         "status": "draft"
+      },
+      "hero": {
+        "src": "/art/world/large/taejo-becomes-king-of-goguryeo.webp",
+        "width": 740,
+        "height": 611,
+        "from": "https://commons.wikimedia.org/wiki/File:Goguryeo_tomb_mural.jpg",
+        "focus": [0.5, 0.69],
+        "checked": true
       }
     },
     {
@@ -10340,7 +10388,8 @@
         "width": 600,
         "height": 450,
         "from": "https://commons.wikimedia.org/wiki/File:Kodungaloor_Mar_Thoma_Church.jpg",
-        "focus": [0.5, 0]
+        "focus": [0.5, 0],
+        "checked": true
       }
     },
     {
@@ -10465,6 +10514,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nazca_Lines_Hummingbird_(cropped).jpg",
         "src": "/art/world/nazca-lines.webp",
         "status": "draft"
+      },
+      "hero": {
+        "src": "/art/world/large/nazca-lines.webp",
+        "width": 1024,
+        "height": 768,
+        "from": "https://commons.wikimedia.org/wiki/File:Nazca_Lines_Hummingbird_(cropped).jpg",
+        "focus": [0.5, 0],
+        "checked": true
       }
     },
     {
@@ -10859,6 +10916,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ban_Gu.jpg",
         "src": "/art/world/ban-gu-writes-the-book-of-han.webp",
         "status": "draft"
+      },
+      "hero": {
+        "src": "/art/world/large/ban-gu-writes-the-book-of-han.webp",
+        "width": 924,
+        "height": 1517,
+        "from": "https://commons.wikimedia.org/wiki/File:Ban_Gu.jpg",
+        "focus": [0.5, 0],
+        "checked": true
       }
     },
     {
@@ -11213,7 +11278,8 @@
         "width": 640,
         "height": 427,
         "from": "https://commons.wikimedia.org/wiki/File:Bennachie_from_the_east.jpg",
-        "focus": [0.5, 0]
+        "focus": [0.5, 0.75],
+        "checked": true
       }
     },
     {
@@ -12147,7 +12213,8 @@
         "width": 881,
         "height": 850,
         "from": "https://commons.wikimedia.org/wiki/File:Coin_of_Gautamiputra_Satakarni_(%3F)_LACMA_M.84.110.3_(1_of_2).jpg",
-        "focus": [0.5, 0]
+        "focus": [0.5, 0.5],
+        "checked": true
       }
     },
     {
@@ -12611,6 +12678,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Han_pottery_boat.JPG",
         "src": "/art/world/han-boats-get-sternpost-rudders.webp",
         "status": "draft"
+      },
+      "hero": {
+        "src": "/art/world/large/han-boats-get-sternpost-rudders.webp",
+        "width": 720,
+        "height": 480,
+        "from": "https://commons.wikimedia.org/wiki/File:Eastern_Han_pottery_boat.JPG",
+        "focus": [0.5, 0.27],
+        "checked": true
       }
     },
     {
