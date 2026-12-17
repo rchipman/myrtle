@@ -17,22 +17,45 @@
     {
       "text": "Zerubbabel son of Shealtiel was governor of Judah.",
       "certainty": "scripture",
-      "refs": ["Hag 1:1"]
+      "refs": ["Hag 1:1"],
+      "section": "role"
     },
     {
       "text": "Zerubbabel and Jeshua began the work on the house of the LORD.",
       "certainty": "scripture",
-      "refs": ["Ezra 3:8"]
+      "refs": ["Ezra 3:8"],
+      "section": "story"
     },
     {
       "text": "Zechariah brought him the word, not by might nor by power, but by the LORD's Spirit; his hands had laid the temple's foundation and would finish it.",
       "certainty": "scripture",
-      "refs": ["Zech 4:6-9"]
+      "refs": ["Zech 4:6-9"],
+      "section": "words"
     },
     {
       "text": "Matthew lists Zerubbabel in the line from David to Jesus.",
       "certainty": "scripture",
-      "refs": ["Matt 1:12"]
+      "refs": ["Matt 1:12"],
+      "section": "later"
+    },
+    {
+      "text": "Most texts call Zerubbabel the son of Shealtiel, but the Hebrew of 1 Chronicles 3:19 makes him the son of Pedaiah.",
+      "certainty": "debated",
+      "refs": ["1Chr 3:17-19", "Ezra 3:2"],
+      "sources": ["wikipedia-zerubbabel"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Son of Shealtiel",
+          "text": "Ezra, Haggai, Matthew and the Greek Septuagint all name Shealtiel, and the Chronicles reading may be a copying slip.",
+          "sources": ["wikipedia-zerubbabel"]
+        },
+        {
+          "label": "Son of Pedaiah",
+          "text": "Others take the Hebrew of Chronicles as it stands, which makes him Shealtiel's nephew.",
+          "sources": ["wikipedia-zerubbabel"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -45,5 +68,99 @@
     ],
     "places": ["jerusalem", "jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Zerubbabel was a grandson of King Jehoiachin. He led exiles home from Babylon and became governor of Judah under Persia. With the high priest Joshua, also called Jeshua, he rebuilt the altar and then the temple in Jerusalem. It was finished about 516 BC. The prophets Haggai and Zechariah cheered him on, and Matthew and Luke list him among Jesus' ancestors.[^wikipedia-zerubbabel]"
+      ],
+      "when-where": [
+        "Zerubbabel was probably born in Babylonia during the exile, and his name likely means “seed of Babylon.” He came to Jerusalem sometime between 538 and 520 BC; the exact date is debated.[^wikipedia-zerubbabel] Ezra lists him first among the leaders of the families who went home (Ezra 2:2).",
+        "Haggai's messages, dated to the second year of Darius I, about 520 BC, find him governor in Jerusalem (Haggai 1:1).[^wikipedia-book-of-haggai] Judah was then a small province of the Persian Empire, and the city still lay largely in ruins.[^wikipedia-second-temple]"
+      ],
+      "family": [
+        "Most passages call him “Zerubbabel son of Shealtiel” (Ezra 3:2; Haggai 1:1; Matthew 1:12). Shealtiel was a son of Jeconiah, also called Jehoiachin, the king taken captive to Babylon (1 Chronicles 3:17). So Zerubbabel belonged to the royal line of David.",
+        "One list makes him the son of Pedaiah, Shealtiel's brother (1 Chronicles 3:19). The Greek Septuagint calls him Shealtiel's son there too, and many think the Hebrew has a copying slip.[^wikipedia-zerubbabel] The same verse names his children, including Meshullam, Hananiah and a daughter, Shelomith (1 Chronicles 3:19)."
+      ],
+      "role": [
+        "Zerubbabel was “governor of Judah” (Haggai 1:14), a Persian official over a small province. He led the people's work while Joshua son of Jehozadak led the priests, and the two stand side by side again and again (Ezra 3:2; Haggai 2:4).",
+        "As heir of David's house, he raised hopes. Some scholars read Haggai's and Zechariah's words about him as hopes for a restored king. Others think they call him only God's chosen servant under Persian rule.[^wikipedia-zerubbabel]"
+      ],
+      "story": [
+        "Soon after the return, Zerubbabel and Jeshua rebuilt the altar and began the morning and evening offerings again, “even though they feared the people of the land” (Ezra 3:3). In the second year they began work on the temple itself (Ezra 3:8).",
+        "When the foundation was laid, priests blew trumpets and Levites sang, “For He is good; for His loving devotion to Israel endures forever” (Ezra 3:11). Many older people who had seen the first temple “wept loudly” (Ezra 3:12), while others shouted for joy.",
+        "Neighbors who said they worshipped the same God offered to help. Zerubbabel and the leaders refused (Ezra 4:2-3). The neighbors then worked to discourage the builders, and the work stopped for years (Ezra 4:4-5, 24).",
+        "In 520 BC Haggai told the people that their own houses were finished while God's house lay in ruins (Haggai 1:4). The LORD “stirred the spirit of Zerubbabel” and the people, and they started again (Haggai 1:14). When the governor Tattenai questioned the work, Darius I backed it (Ezra 5:3; 6:7).",
+        "The temple was finished in the sixth year of Darius, about 516 BC (Ezra 6:15).[^wikipedia-zerubbabel] Oddly, Ezra's account of the dedication does not name Zerubbabel (Ezra 6:16-18)."
+      ],
+      "words": [
+        "The only words the Bible gives Zerubbabel are spoken together with Jeshua and the family heads, as they turn down the neighbors' help. They say that “we alone must build it for the LORD, the God of Israel, as Cyrus king of Persia has commanded us” (Ezra 4:3).",
+        "The best-known words are spoken to him. Zechariah brought him this message: “Not by might nor by power, but by My Spirit, says the LORD of Hosts” (Zechariah 4:6). And: “The hands of Zerubbabel have laid the foundation of this house, and his hands will complete it” (Zechariah 4:9)."
+      ],
+      "character": [
+        "Zerubbabel comes across as a steady builder who could also lose heart. The work stalled for years on his watch, and Haggai had to stir him to start again (Haggai 1:14). Zechariah's question, “who has despised the day of small things?” (Zechariah 4:10), speaks to people let down by a humble start.",
+        "His refusal of the neighbors' help can be read two ways: as care for pure worship, or as an early step in a long split between Judah and its northern neighbors. Josephus tells this story as the start of the quarrel with the Samaritans.[^josephus-antiquities-11]"
+      ],
+      "allies-rivals": [
+        "His closest partner was Joshua the high priest. Zechariah's vision of two olive trees beside a lampstand is often read as the two of them, “the two anointed ones” (Zechariah 4:14).[^wikipedia-zechariah-prophet] The prophets Haggai and Zechariah stood with them, “helping them” (Ezra 5:2).",
+        "His rivals were “the people of the land” (Ezra 4:4) and the officials who wrote to the Persian court. Sheshbazzar, the earlier leader who is also said to have laid the foundation, is a puzzle. Some think he and Zerubbabel were the same man; others think one began what the other finished.[^wikipedia-zerubbabel]"
+      ],
+      "end": [
+        "The Bible never tells how Zerubbabel's life ended. After the restart of the work he drops out of the record, and the hopes Haggai and Zechariah held for him did not come true in his day.[^wikipedia-zerubbabel]",
+        "Some scholars have guessed that Persia removed him because of those royal hopes; others think he simply finished his time as governor. There is no evidence that settles it.[^goswell-fate-of-zerubbabel-2010][^wikipedia-zerubbabel]"
+      ],
+      "later": [
+        "Nehemiah looks back to “the days of Zerubbabel” as a time when all Israel gave for the singers, gatekeepers and Levites (Nehemiah 12:47). Haggai's last word gives him a promise: “I will make you like My signet ring, for I have chosen you” (Haggai 2:23). It turns around Jeremiah's word that God would pull his grandfather off like a signet ring (Jeremiah 22:24).",
+        "In the New Testament Zerubbabel appears in both family trees of Jesus (Matthew 1:12-13; Luke 3:27). The two lists split after him: Matthew names his son Abiud, and Luke names Rhesa."
+      ],
+      "outside": [
+        "Outside the Hebrew Bible, Zerubbabel lives on in Jewish writings. The book of Sirach, from about 180 BC, praises him as “like a signet ring on the right hand,” beside Jeshua and Nehemiah.[^wikipedia-zerubbabel]",
+        "1 Esdras, a Greek retelling of Ezra, adds a story. Three young guards of King Darius hold a contest to name the strongest thing: wine, the king, or women. Zerubbabel argues for women and then for truth, wins, and asks the king to let the temple be rebuilt. Scholars differ on whether the tale was part of the book from the start.[^ezra-rec-wikipedia-1-esdras][^wikipedia-zerubbabel]",
+        "Josephus retells the contest,[^josephus-antiquities-11] and a medieval Hebrew work, the Apocalypse of Zerubbabel, makes him the one who sees visions of the end times.[^wikipedia-zerubbabel-apocalypse]"
+      ],
+      "art": [
+        "Artists drew most on the 1 Esdras contest. Nikolaus Knüpfer painted “Zerubbabel Before Darius,” now in the Hermitage Museum in Saint Petersburg, and Jacob van Loo painted “Zerubbabel and Cyrus” in the 1650s. Several printmakers showed the contest, and a 1553 book of portraits gave him an imagined face.[^wikipedia-zerubbabel]"
+      ],
+      "questions": [
+        "Why did older people weep while others shouted for joy at the new foundation?",
+        "Was Zerubbabel right to turn down the neighbors' help?",
+        "What did Haggai mean by calling him God's signet ring?"
+      ]
+    },
+    "hover": {
+      "role": "Governor of Judah, temple builder",
+      "when-where": "Judah under Persia, about 520 BC",
+      "story": "Rebuilt the temple with Joshua"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "about 516 BC",
+          "label": "the temple finished, Darius's sixth year",
+          "source": "wikipedia-zerubbabel"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "538 to 520 BC",
+          "label": "the span scholars give for his return",
+          "source": "wikipedia-zerubbabel"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Whose son was he? Most verses say Shealtiel, but the Hebrew of 1 Chronicles 3:19 says Pedaiah, Shealtiel's brother. The Greek Septuagint has Shealtiel there too.[^wikipedia-zerubbabel]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Jeremiah said God would pull King Jehoiachin off like a signet ring (Jeremiah 22:24). Haggai 2:23 makes his grandson that ring again. Scholars differ on whether this promised a king.[^wikipedia-zerubbabel]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "In 1 Esdras, Zerubbabel wins a contest at the palace. He argues that truth is stronger than wine, kings or women. His prize is the king's help to rebuild the temple.[^ezra-rec-wikipedia-1-esdras]"
+      }
+    }
+  }
 }
