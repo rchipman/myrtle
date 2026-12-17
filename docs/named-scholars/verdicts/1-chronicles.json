@@ -1,0 +1,94 @@
+{
+  "content/books/1-chronicles/ideas/the-singers.json#9534ddf21e": {
+    "sentence": "Franz Delitzsch held Psalm 50 to be the work of David's musician Asaph.",
+    "names": ["Delitzsch"],
+    "verdict": "ok",
+    "sources": ["cambridge-bible-psalms-50"],
+    "note": "Kirkpatrick's Cambridge Bible on Ps 50 (BibleHub): 'Delitzsch indeed regarded it as an original Psalm of David's musician Asaph'."
+  },
+  "content/books/1-chronicles/ideas/the-singers.json#f952ea8ac5": {
+    "sentence": "Kirkpatrick reads the heading as pointing to a collection kept by the sons of Asaph, the guild of singers named for him.",
+    "names": ["Kirkpatrick"],
+    "verdict": "ok",
+    "sources": ["cambridge-bible-psalms-73"],
+    "note": "Kirkpatrick, Cambridge Bible Ps 73 intro: the Asaph psalms were taken from a collection preserved and used in the family or guild of Asaph, bearing his name."
+  },
+  "content/books/1-chronicles/ideas/what-chronicles-leaves-out.json#cb24dba2e7": {
+    "sentence": "Julius Wellhausen argued in 1878 that the chronicler rewrote David to fit the religion of his own day.",
+    "names": ["Wellhausen"],
+    "verdict": "ok",
+    "sources": ["wellhausen-prolegomena"],
+    "note": "Prolegomena (Gutenberg): first appeared 1878; ch. VI: 'See what Chronicles has made out of David!... clericalised in the taste of the post-exilian time'."
+  },
+  "content/books/1-chronicles/ideas/what-chronicles-leaves-out.json#f52461ab33": {
+    "sentence": "Jerome's Latin Bible kept the name Paralipomenon.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["je-chronicles-books-of"],
+    "note": "Jewish Encyclopedia, Chronicles: 'in the Vulgate, Liber Primus (and Secundus) Paralipomenon'; the Vulgate is Jerome's Latin Bible."
+  },
+  "content/books/1-chronicles/reception.json#3572d49235": {
+    "sentence": "De Wette and Wellhausen",
+    "names": ["Wellhausen"],
+    "verdict": "ok",
+    "sources": ["wellhausen-prolegomena"],
+    "note": "Heading; Wellhausen ch. VI takes De Wette's 1806 Critical Essay on the Credibility of Chronicles as its basis."
+  },
+  "content/books/1-chronicles/reception.json#59c4ec6500": {
+    "sentence": "The Israeli scholar Sara Japhet wrote a full study of the book's ideas and a major commentary.",
+    "names": ["Japhet"],
+    "verdict": "ok",
+    "sources": ["wikipedia-sara-japhet"],
+    "note": "Wikipedia, Sara Japhet: Israeli biblical scholar; works list The Ideology of the Book of Chronicles (1989) and I & II Chronicles: a commentary (1993)."
+  },
+  "content/books/1-chronicles/reception.json#72bd29b08e": {
+    "sentence": "Jerome",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["je-chronicles-books-of"],
+    "note": "Heading of an entry backed by JE: Jerome's Prologus Galeatus calls the book Chronicon totius divinae historiae."
+  },
+  "content/books/1-chronicles/reception.json#8007f2d57b": {
+    "sentence": "Jerome, Prologus Galeatus",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["je-chronicles-books-of"],
+    "note": "JE names Prologus Galeatus as where Jerome uses the phrase."
+  },
+  "content/books/1-chronicles/reception.json#8c23ae3691": {
+    "sentence": "Radak (David Kimhi)",
+    "names": ["Kimhi"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the commentator of the entry; the entry's text line is checked separately."
+  },
+  "content/books/1-chronicles/reception.json#96a64edfa5": {
+    "sentence": "Writing in Narbonne, Radak said that people did not study Chronicles and that he knew of no early commentator who had explained it.",
+    "names": ["Radak"],
+    "verdict": "fixed",
+    "sources": ["radak-introduction-chronicles"],
+    "note": "Was 'Writing in Provence'; the Sefaria intro (Berger translation) says 'here in Narbonne'. Also: 'people have not regularly studied it, nor have I seen any of the early commentators attempt to elucidate it.'",
+    "verified": {
+      "ok": true,
+      "note": "Opened Sefaria API (Radak on I Chronicles, Introduction, Berger transl.): 'I did, however, find some commentaries on this book here in Narbonne'; 'people have not regularly studied it'; 'nor have I seen any of the early commentators attempt to elucidate it.' Narbonne fix correct; line adds no error."
+    }
+  },
+  "content/books/1-chronicles/reception.json#c9317d2c1e": {
+    "sentence": "Jerome called the book a chronicle of the whole of sacred history.",
+    "names": ["Jerome"],
+    "verdict": "fixed",
+    "sources": ["je-chronicles-books-of"],
+    "note": "Was: 'Translating the Hebrew Bible into Latin, Jerome called the book a chronicle... since it runs from Adam to the return from exile.' JE gives only the phrase, not the reason; dropped the unsupported framing and reason. JE: 'The modern title Chronicles was suggested by Jerome's speaking of the book in his Prologus Galeatus as Chronicon totius divinae historiae.'",
+    "verified": {
+      "ok": true,
+      "note": "Opened Jewish Encyclopedia 'Chronicles, Books of': 'The modern title Chronicles was suggested by Jerome's speaking of the book in his Prologus Galeatus as Chronicon totius divinae historiae.' Line now says only that Jerome called it a chronicle of the whole of sacred history (supported); unsupported reason dropped. Residual 'His phrase gave the book its English name' slightly stronger than JE's 'suggested' but acceptable."
+    }
+  },
+  "content/books/1-chronicles/reception.json#f6b2f4bae0": {
+    "sentence": "L. de Wette and then Julius Wellhausen, compared Chronicles line by line with Samuel and Kings.",
+    "names": ["Wellhausen"],
+    "verdict": "ok",
+    "sources": ["wellhausen-prolegomena"],
+    "note": "Prolegomena ch. VI: De Wette's 'Critical Essay on the Credibility of the Books of Chronicles' (1806) is the basis; Wellhausen compares Chronicles with Samuel and Kings passage by passage."
+  }
+}
