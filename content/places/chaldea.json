@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "כַּשְׂדִּים",
-    "translit": "Kasdim"
+    "translit": "Kasdim",
+    "meaning": "from Akkadian Kaldu, the name of the tribes"
   },
   "aliases": ["Chaldeans", "Chaldees", "Kasdim", "Leb-kamai"],
   "placeholder": "place-mesopotamian-large",
@@ -17,23 +18,100 @@
     {
       "text": "God tells Habakkuk he is raising up the Chaldeans, a ruthless nation that seizes homes not its own.",
       "certainty": "scripture",
-      "refs": ["Hab 1:6"]
+      "refs": ["Hab 1:6"],
+      "section": "reputation"
     },
     {
       "text": "Abram's family set out from Ur of the Chaldeans.",
       "certainty": "scripture",
-      "refs": ["Gen 11:31"]
+      "refs": ["Gen 11:31"],
+      "section": "events"
     },
     {
       "text": "Chaldean tribes settled in the far south of Babylonia between about 1000 and 800 BC. Later, the Hebrew Bible used the name for all of Babylonia and its people.",
       "certainty": "consensus",
-      "sources": ["wikipedia-chaldea"]
+      "sources": ["wikipedia-chaldea"],
+      "section": "peoples"
+    },
+    {
+      "text": "Ur of the Chaldeans is usually taken to be Ur in southern Iraq, but some scholars place it farther north, near Haran.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ur-kasdim"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Southern Ur",
+          "text": "Henry Rawlinson in 1862 and Leonard Woolley, who dug Ur from the 1920s, matched it with Tell el-Muqayyar near Nasiriyah, and this became the mainstream view.",
+          "sources": ["wikipedia-ur-kasdim"]
+        },
+        {
+          "label": "In the north",
+          "text": "Others, including Gary Rendsburg, look north of Haran, to the Urfa area, where local tradition honours Abraham; A. S. Issar has proposed Urkesh in northeastern Syria.",
+          "sources": ["wikipedia-ur-kasdim"]
+        }
+      ]
+    },
+    {
+      "text": "Nabopolassar, who founded the dynasty modern historians call Chaldean, has origins that are unclear; no evidence firmly shows he was a Chaldean.",
+      "certainty": "debated",
+      "sources": ["wikipedia-nabopolassar", "wikipedia-chaldea"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "Chaldean",
+          "text": "Older accounts, and the Bible's own usage, make him a Chaldean chieftain, and the name Chaldean dynasty is still widely used.",
+          "sources": ["wikipedia-chaldea", "wikipedia-nabopolassar"]
+        },
+        {
+          "label": "From Uruk",
+          "text": "He called himself “son of a nobody,” and Michael Jursa has proposed that he came from a leading family of Uruk; historians have also called him Assyrian or Babylonian.",
+          "sources": ["wikipedia-nabopolassar"]
+        }
+      ]
+    },
+    {
+      "text": "Merodach-baladan, king of Babylon, sent letters and a gift to Hezekiah after his illness.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 20:12", "Isa 39:1"],
+      "section": "rulers"
+    },
+    {
+      "text": "Leb-kamai in Jeremiah 51:1 is read by many commentators as an atbash code for Kasdim, the Chaldeans.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-atbash"],
+      "section": "reputation"
     }
   ],
   "tags": {
-    "passages": ["Hab 1:6", "Gen 11:31", "Jer 25:12"],
-    "people": ["nebuchadnezzar", "habakkuk"],
-    "places": ["babylon"]
+    "passages": [
+      "Gen 11:28-31",
+      "Gen 15:7",
+      "Job 1:17",
+      "2Kgs 20:12-19",
+      "2Kgs 24:2",
+      "2Kgs 25:1-13",
+      "Isa 13:19",
+      "Isa 47:1-5",
+      "Jer 25:12",
+      "Jer 50:1-10",
+      "Jer 51:1",
+      "Ezek 1:3",
+      "Dan 1:4",
+      "Dan 2:2-11",
+      "Dan 5:30",
+      "Hab 1:5-11",
+      "Acts 7:4"
+    ],
+    "people": [
+      "nebuchadnezzar",
+      "habakkuk",
+      "abraham",
+      "merodach-baladan",
+      "belshazzar",
+      "daniel",
+      "ezekiel"
+    ],
+    "places": ["babylon", "ur", "haran", "chebar"]
   },
   "location": {
     "lat": 30.962222,
@@ -41,5 +119,119 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Chaldea was the marshy far south of Mesopotamia, near the head of the Persian Gulf, where the Chaldean tribes settled from about the 900s BC.[^wikipedia-chaldea] Their chiefs fought Assyria for the throne of Babylon, and in 626 BC a new dynasty, now called Chaldean, took it and built the empire of Nebuchadnezzar that destroyed Jerusalem.[^wikipedia-chaldea][^wikipedia-neo-babylonian-empire] So in the Bible “the Chaldeans” usually means the Babylonians. Later the word came to mean astrologers and wise men.[^wikipedia-chaldea]"
+      ],
+      "today": [
+        "Chaldea lay in what is now southern Iraq, in the low, wet country between Basra, Nasiriyah and Amarah, with the Mesopotamian Marshes at its heart.[^wikipedia-chaldea][^wikipedia-mesopotamian-marshes] The ruins of Ur, the city most link with “Ur of the Chaldeans,” lie near Nasiriyah.[^wikipedia-ur-kasdim]",
+        "The marshes once covered about 20,000 km². They were drained to about a tenth of that by 2003, partly to drive out the Marsh Arabs, and have been partly reflooded since; in 2016 they were listed as a World Heritage Site.[^wikipedia-mesopotamian-marshes]",
+        "The name lives on in the Chaldean Catholic Church of northern Iraq. Its members are generally counted as ethnic Assyrians, and the church's name probably comes from reading “Ur Kasdim” as “Ur of the Chaldees.”[^wikipedia-chaldea]"
+      ],
+      "landscape": [
+        "Chaldea was the delta country of the Tigris and the Euphrates, flat land built from river silt.[^wikipedia-chaldea] Its lower end was a maze of lakes, reed beds and channels, with reeds, cattails and papyrus sedge, and islands of poplar, tamarisk and willow.[^wikipedia-mesopotamian-marshes]",
+        "Rain was too scant for reliable crops, and the rivers flooded at the wrong times, so farming depended on canals, dams and dikes that needed constant work.[^wikipedia-neo-babylonian-empire] The marshes teemed with birds and fish.[^wikipedia-mesopotamian-marshes]"
+      ],
+      "borders": [
+        "Chaldea had no fixed borders. Its people settled mainly on the left bank of the Euphrates, in the far southeast of Babylonia, and in the 800s to 600s BC their land reached the shores of the Persian Gulf.[^wikipedia-chaldea] To the north lay Babylon and the old cities of the south; to the east, across the marshes, lay Elam, where Chaldean rebels often found help.[^wikipedia-marduk-apla-iddina-ii]"
+      ],
+      "peoples": [
+        "The Chaldeans, Kaldu in Akkadian and Kasdim in Hebrew, were tribes who came from the west, from the Levant, a century or so after the Arameans; they settled in Babylonia between about 940 and 855 BC.[^wikipedia-chaldea] They first appear in writing in 852 BC, in the records of Shalmaneser III of Assyria.[^wikipedia-chaldea]",
+        "There were five great tribes, each called Bit, “house of,” after an ancestor: Bit-Yakin, the largest and strongest, and Bit-Dakuri, Bit-Adini, Bit-Amukkani and Bit-Shilani.[^wikipedia-chaldea] They spoke a West Semitic tongue probably close to Old Aramaic, and lived beside older Babylonians and Arameans.[^wikipedia-chaldea]"
+      ],
+      "rulers": [
+        "By 730 BC every major Chaldean tribe had given Babylon at least one king.[^wikipedia-neo-babylonian-empire] The best known in the Bible is Marduk-apla-iddina II, “Merodach-baladan,” of Bit-Yakin, who held Babylon against Assyria from 722 to 710 BC and again briefly in 703 BC; he sent letters and a gift to Hezekiah (2 Kings 20:12).[^wikipedia-marduk-apla-iddina-ii] Sargon II drove him out, and Sennacherib defeated him near Kish; he died in exile in Elam.[^wikipedia-marduk-apla-iddina-ii]",
+        "In 626 BC Nabopolassar took Babylon and founded the dynasty called Chaldean, though his own origins are unclear.[^wikipedia-neo-babylonian-empire][^wikipedia-nabopolassar] His son Nebuchadnezzar II reigned from 605 to 562 BC.[^wikipedia-neo-babylonian-empire] Nabonidus, the last king, was not a Chaldean but came from Harran, and Cyrus of Persia took Babylon in 539 BC.[^wikipedia-chaldea][^wikipedia-neo-babylonian-empire]"
+      ],
+      "towns": [
+        "Dur-Yakin, the fortress of Bit-Yakin, was the chief tribal centre in the far south.[^wikipedia-chaldea] Ur, the old Sumerian city near Nasiriyah, is the town the Bible calls “Ur of the Chaldeans” (Genesis 11:31), though the Chaldeans came there long after its early greatness.[^wikipedia-ur-kasdim] Uruk, Erech in the Bible, was where Nabopolassar's family seems to have had its roots.[^wikipedia-nabopolassar]",
+        "Babylon itself, on the Euphrates to the north, became the capital of the Chaldean kings, “the jewel of the kingdoms, the glory of the pride of the Chaldeans” (Isaiah 13:19)."
+      ],
+      "events": [
+        "Abram's family began its journey here: “they set out from Ur of the Chaldeans for the land of Canaan. But when they arrived in Haran, they settled there” (Genesis 11:31). God later told him, “I am the LORD, who brought you out of Ur of the Chaldeans” (Genesis 15:7), and Stephen retold it: “Abraham left the land of the Chaldeans and settled in Haran” (Acts 7:4).",
+        "In Job, “The Chaldeans formed three bands, raided the camels, and took them away” (Job 1:17).",
+        "Merodach-baladan's envoys came to Hezekiah, who showed them all his treasures, and Isaiah warned that everything would be carried off to Babylon (2 Kings 20:12-18).",
+        "Under the Chaldean kings the end came for Judah: “the whole army of the Chaldeans under the captain of the guard broke down the walls around Jerusalem” (2 Kings 25:10), and they took the bronze of the temple to Babylon (2 Kings 25:13). Ezekiel received his call “in the land of the Chaldeans by the River Kebar” (Ezekiel 1:3).",
+        "Daniel and his friends were taught “the language and literature of the Chaldeans” (Daniel 1:4). The kingdom ended in one night: “That very night Belshazzar king of the Chaldeans was slain” (Daniel 5:30)."
+      ],
+      "reputation": [
+        "The prophets wrote of the Chaldeans with dread. God told Habakkuk, “I am raising up the Chaldeans—that ruthless and impetuous nation” (Habakkuk 1:6), whose “horses are swifter than leopards” (Habakkuk 1:8). Isaiah mocked their fall: “Sit in silence and go into darkness, O Daughter of the Chaldeans” (Isaiah 47:5), and Jeremiah promised, “Chaldea will be plundered” (Jeremiah 50:10).",
+        "In Daniel the word also names a class of wise men. The BSB often renders it “astrologers,” summoned with the magicians to explain the king's dreams (Daniel 2:2). Classical writers like Cicero and Strabo used “Chaldean” for astrologers and diviners too.[^wikipedia-chaldea]"
+      ],
+      "living": [
+        "In the south, herding sheep and goats was the most common way to farm, and in Uruk animals were the main cash crop.[^wikipedia-neo-babylonian-empire] Fields depended on canals that had to be dug and kept clear, a royal duty that used temple workers.[^wikipedia-neo-babylonian-empire]",
+        "The marsh people of the same land, the Ma'dan or Marsh Arabs, have lived in reed houses on islands reached by boat, by fishing, rice and water buffalo; about 500,000 lived there in the 1950s, and draining the marshes drove most away.[^wikipedia-mesopotamian-marshes]"
+      ]
+    },
+    "hover": {
+      "today": "Southern Iraq, by the marshes",
+      "events": "Ur; Nebuchadnezzar's Chaldeans"
+    },
+    "eras": {
+      "patriarchs": "Ur of the Chaldeans, Abram's start",
+      "divided-kingdom": "Merodach-baladan writes to Hezekiah",
+      "exile": "Chaldean kings take Jerusalem",
+      "return": "Under Persia since 539 BC",
+      "after-the-bible": "Marshes of southern Iraq"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~20,000 km²",
+          "label": "the marshes before draining",
+          "source": "wikipedia-mesopotamian-marshes"
+        },
+        {
+          "value": "2016",
+          "label": "marshes made a World Heritage Site",
+          "source": "wikipedia-mesopotamian-marshes"
+        }
+      ],
+      "peoples": [
+        {
+          "value": "852 BC",
+          "label": "Chaldeans first named, by Shalmaneser III",
+          "source": "wikipedia-chaldea"
+        },
+        {
+          "value": "5",
+          "label": "great Chaldean tribes",
+          "source": "wikipedia-chaldea"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "626–539 BC",
+          "label": "the Chaldean dynasty in Babylon",
+          "source": "wikipedia-chaldea"
+        },
+        {
+          "value": "43 years",
+          "label": "Nebuchadnezzar II's reign",
+          "source": "wikipedia-neo-babylonian-empire"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Genesis calls Abram's home “Ur of the Chaldeans,” yet the Chaldeans only reached the south around the 800s BC. Most identify it with Woolley's Ur near Nasiriyah, but some look north near Haran, to Urfa or Urkesh, and the Greek Genesis speaks of the “land of the Chaldeans.”[^wikipedia-ur-kasdim]"
+      },
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "The “Chaldean dynasty” may not have been Chaldean. Its founder, Nabopolassar, called himself “son of a nobody,” and no evidence firmly makes him a Chaldean; his family seems to have come from Uruk.[^wikipedia-nabopolassar]"
+      },
+      "reputation": {
+        "kind": "look-closer",
+        "text": "Jeremiah 51:1 speaks of “the people of Leb-kamai.” Many commentators read it as atbash, a code that swaps the first letter of the Hebrew alphabet for the last, and so on: Leb-kamai becomes Kasdim, Chaldeans, just as Sheshach stands for Babylon (Jeremiah 51:41).[^wikipedia-atbash]"
+      },
+      "peoples": {
+        "kind": "did-you-know",
+        "text": "Parts of Daniel and Ezra are in Aramaic, which Jerome called “Chaldean.” The name stuck for centuries, though scholars now know the language as Aramaic.[^wikipedia-chaldea]"
+      }
+    }
+  }
 }
