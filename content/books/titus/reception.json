@@ -34,7 +34,8 @@
       "sources": [
         "wikipedia-epimenides",
         "chrysostom-homily-3-titus",
-        "calvin-commentary-timothy"
+        "calvin-commentary-timothy",
+        "calvin-titus-1"
       ]
     },
     {
@@ -62,7 +63,11 @@
         "source": "chrysostom-homily-3-titus",
         "where": "Homilies on Titus, Homily 3"
       },
-      "sources": ["chrysostom-homily-2-titus", "chrysostom-homily-3-titus"]
+      "sources": [
+        "chrysostom-homilies-titus",
+        "chrysostom-homily-2-titus",
+        "chrysostom-homily-3-titus"
+      ]
     },
     {
       "id": "luther-small-catechism",
@@ -85,7 +90,11 @@
         "source": "calvin-commentary-timothy",
         "where": "Commentary on Titus 1:12"
       },
-      "sources": ["calvin-commentary-timothy"]
+      "sources": [
+        "calvin-commentary-timothy",
+        "calvin-titus-1",
+        "calvin-titus-3"
+      ]
     },
     {
       "id": "the-pastoral-letters",
@@ -120,7 +129,7 @@
       "date": "about 1908",
       "who": "Bertrand Russell",
       "tradition": "Other",
-      "text": "A Cretan who says that Cretans always lie became a famous puzzle in logic. If he tells the truth, he lies. Bertrand Russell called it the oldest puzzle of its kind, and teachers of logic still use it.",
+      "text": "A Cretan who says that Cretans always lie became a famous puzzle in logic. If he tells the truth, he lies. Bertrand Russell called it the oldest puzzle of its kind, and writers on logic have cited it often since.",
       "sources": ["wikipedia-epimenides-paradox"]
     },
     {

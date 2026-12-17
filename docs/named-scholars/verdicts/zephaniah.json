@@ -1,0 +1,77 @@
+{
+  "content/books/zephaniah/ideas/he-will-rejoice-over-you.json#2677f8d6e6": {
+    "sentence": "Some critics, such as Stanley Cook in 1911, read the gathering of captives as written after Jerusalem fell in 586 BC, closer to the thought of Haggai and Zechariah.",
+    "names": ["Cook"],
+    "verdict": "fixed",
+    "sources": ["eb1911-zephaniah"],
+    "note": "EB1911 (S. A. C.): references to remnant and captivity can only refer to the fall of Jerusalem; 'we appear to move in the thought of Haggai and Zechariah'. Deutero-Isaiah is cited only on righteousness, so 'style of Second Isaiah' replaced",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikisource EB1911 Zephaniah (signed S. A. C. = Stanley A. Cook): references to the 'remnant' and 'captivity' 'can only refer' to the fall of Jerusalem, not the Scythians; promises 'presuppose events... later'; prophecy 're-shaped to apply to later conditions'; 'we appear to move in the thought of Haggai and Zechariah... dispersed exiles are to be brought back'; iii. 18-20 'he will gather them that are in exile'. 586 BC is not on the page (plain history). Supports the line, though EB infers rather than says 'written after'."
+    }
+  },
+  "content/books/zephaniah/ideas/pure-lips-for-the-peoples.json#1206b73879": {
+    "sentence": "Maimonides cited Zephaniah 3:9 for the days of the Messiah, when the nations would turn to serve God together.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-kings-11-4"],
+    "note": "Sefaria API MT Kings 11:4 cites Zeph 3:9 for the Messiah motivating all nations to serve God together"
+  },
+  "content/books/zephaniah/ideas/pure-lips-for-the-peoples.json#8e028a286a": {
+    "sentence": "John Calvin read it as people learning to call on God sincerely, a change of heart that only God's Spirit can make.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-haggai"],
+    "note": "CCEL calcom29 on Zeph 3:9: God cannot be rightly invoked until he draws us; the beginning of prayer is from the hidden cleansing of the Spirit"
+  },
+  "content/books/zephaniah/ideas/pure-lips-for-the-peoples.json#b813b62303": {
+    "sentence": "Maimonides, the great Jewish teacher of the 1100s, used this verse to describe the days of the Messiah, when all nations would turn to serve God together.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-kings-11-4", "wikipedia-maimonides"],
+    "note": "Sefaria API MT Kings 11:4: Messiah will motivate all nations to serve God together, citing Zeph 3:9; WP Maimonides 1138-1204, influential Torah scholar"
+  },
+  "content/books/zephaniah/reception.json#09ff67d1d0": {
+    "sentence": "In his great law code, Maimonides wrote that in the days of the Messiah the whole world would be made ready to serve God together.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-kings-11-4"],
+    "note": "Sefaria API MT Kings 11:4: improve the entire world, motivating all the nations to serve God together"
+  },
+  "content/books/zephaniah/reception.json#20fbdaec33": {
+    "sentence": "Calvin lectured on Zephaniah.",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": ["calvin-haggai"],
+    "note": "calcom29 holds Calvin's lectures on Zephaniah (Lecture 118 on). No opened page places them in Geneva, so 'taught Zephaniah in Geneva' became 'lectured on Zephaniah'",
+    "verified": {
+      "ok": true,
+      "note": "Fetched CCEL calcom29 cache text (Calvin, Habakkuk, Zephaniah, Haggai): contains 'Calvin's Preface to zephaniah' and 'Lecture One Hundred and Eighteenth' on Zephaniah 1:1 onward. The line now says only 'lectured on Zephaniah', which that text supports; no Geneva claim remains."
+    }
+  },
+  "content/books/zephaniah/reception.json#2c2d5dda4b": {
+    "sentence": "Some, like Stanley Cook, thought the promised return of the exiles at the end was written after Jerusalem fell.",
+    "names": ["Cook"],
+    "verdict": "fixed",
+    "sources": ["eb1911-zephaniah"],
+    "note": "EB1911 (S. A. C.) does not single out 3:14-20 as added; it says the captivity and remnant references can only refer to the fall of Jerusalem and that new sequels came from later hands. Line now says that",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikisource EB1911 Zephaniah (S. A. C., Stanley A. Cook): the 'remnant' and 'captivity' references 'can only refer' to the fall of Jerusalem; iii. 18-20 has Yahweh gathering the exiles and bringing back the captivity; 'we appear to move in the thought of Haggai and Zechariah'; prophecy 're-shaped to apply to later conditions'. The page does not say flatly that 3:18-20 was written after the fall; it infers it from the captivity references. Line is a fair compression."
+    }
+  },
+  "content/books/zephaniah/reception.json#d97f111704": {
+    "sentence": "Moses Maimonides",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-kings-11-4", "wikipedia-maimonides"],
+    "note": "Sefaria API MT Kings 11:4; WP Maimonides on the Mishneh Torah as his law code"
+  },
+  "content/books/zephaniah/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-haggai"],
+    "note": "CCEL calcom29 Calvin's Preface to Zephaniah: 'He first denounces utter destruction on a people who were so perverse, that there was no hope of their repentance'; pedigree 'a matter of no great moment'"
+  }
+}
