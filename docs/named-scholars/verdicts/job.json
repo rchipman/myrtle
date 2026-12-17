@@ -1,0 +1,178 @@
+{
+  "content/books/job/book.json#29666f4d95": {
+    "sentence": "Maimonides took the spread of opinions as a sign the story was a parable, and many modern scholars read the old-time setting as the frame of a later poem.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-22"],
+    "note": "Guide 3.22: sages differ on when Job lived; 'this difference of opinion supports the assumption that he has never existed'; basis is a fiction. Modern scholars clause unnamed"
+  },
+  "content/books/job/ideas/a-man-in-uz.json#17781975b4": {
+    "sentence": "Rabbi Shmuel bar Nahmani said the book's first line names Job and his land, so he was real.",
+    "names": ["Nahmani"],
+    "verdict": "fixed",
+    "sources": ["talmud-bava-batra-14b-15a"],
+    "note": "Was: he said the book gives Job's name and city. In BB 15a (Sefaria) R. Shmuel bar Nahmani answers by quoting Job 1:1 (a man in the land of Utz whose name was Job); the name-and-city argument is the Gemara's, not his. Now says only that he pointed to the first line naming Job and his land",
+    "verified": {
+      "ok": true,
+      "note": "Opened Sefaria Bava Batra 15a (API, English): a Sage says Job never existed; R. Shmuel bar Nahmani answers by quoting Job 1:1 'There was a man in the Land of Utz whose name was Job', showing such a man existed. Sentence says he pointed to the first line naming Job and his land, so he was real: matches; no added error."
+    }
+  },
+  "content/books/job/ideas/a-man-in-uz.json#78e8e1cd21": {
+    "sentence": "Maimonides called it a poetic fiction, and many modern scholars think a later Israelite poet built the book around an older folk tale.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-22"],
+    "note": "Guide 3.22: basis is a fiction; sages said Job is a poetic fiction"
+  },
+  "content/books/job/ideas/a-man-in-uz.json#9c53c93cfd": {
+    "sentence": "Maimonides read Uz as a command, “take counsel”: think hard about this story.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-22"],
+    "note": "Guide 3.22: Uz as imperative 'take counsel' (Isa 8:10), an exhortation to consider this lesson"
+  },
+  "content/books/job/ideas/a-man-in-uz.json#c246fcb9bb": {
+    "sentence": "In Bava Batra 15a, Rava links it to the spies’ question whether there were trees (eitz) in the land, and reads it as Moses asking whether Job, long-lived as a tree, was still alive.",
+    "names": ["Rava"],
+    "verdict": "ok",
+    "sources": ["talmud-bava-batra-14b-15a"],
+    "note": "Sefaria BB 15a: Rava, Utz/eitz of Num 13:20, Moses asking whether Job, long-lived as a tree, is alive"
+  },
+  "content/books/job/ideas/does-job-fear-god-for-nothing.json#3a949f6eb4": {
+    "sentence": "Maimonides took up that saying and read the opening of Job as a parable.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-22"],
+    "note": "Guide 3.22 quotes Resh Lakish (satan, evil inclination, angel of death one) and calls the prologue a fiction"
+  },
+  "content/books/job/ideas/does-job-fear-god-for-nothing.json#dc7941205b": {
+    "sentence": "Maimonides took up that saying and read the prologue of Job as a parable, not a report of events.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-22"],
+    "note": "Same as above: the introduction is certainly a fiction"
+  },
+  "content/books/job/ideas/elihu-speaks-up.json#800a4a7bfc": {
+    "sentence": "Maimonides held that Elihu added the idea of an interceding angel to what the friends had said.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-23"],
+    "note": "Guide 3.23: Elihu's new idea, the metaphor of the angel's intercession"
+  },
+  "content/books/job/ideas/elihu-speaks-up.json#989f1be97e": {
+    "sentence": "Maimonides thought Elihu said more than the three friends, because he spoke of an angel who intercedes.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-23"],
+    "note": "Guide 3.23: the new idea peculiar to Elihu is the angel's intercession; placed above the others"
+  },
+  "content/books/job/ideas/elihu-speaks-up.json#d226c23257": {
+    "sentence": "Others, including the scholar Karl Budde, defended the speeches as original.",
+    "names": ["Budde"],
+    "verdict": "ok",
+    "sources": ["je-job-the-book-of"],
+    "note": "JE Job, the Book of: Elihu speeches 'defended as genuine by Umbreit, Stickel, Schlottmann, and Budde'"
+  },
+  "content/books/job/ideas/i-know-that-my-redeemer-lives.json#a8c5ad2d68": {
+    "sentence": "Davidson thought this would come after Job's death; others think while he is still alive, as happens in chapter 42.",
+    "names": ["Davidson"],
+    "verdict": "ok",
+    "sources": ["cambridge-bible-job-19"],
+    "note": "Davidson's own Cambridge Bible notes on 19:25-27: 'Job pushed it back beyond his death'; vision after body destroyed"
+  },
+  "content/books/job/ideas/my-servant-job-will-pray.json#016be4ac33": {
+    "sentence": "Thomas Aquinas wrote that the book's aim is to show that human affairs are ruled by God's providence.",
+    "names": ["Aquinas"],
+    "verdict": "ok",
+    "sources": ["livingbulwark-aquinas-job", "aquinas-literal-exposition-job"],
+    "note": "Livingbulwark quotes Aquinas: whole intention turns on showing human affairs are ruled by divine providence; isidore prologue on providence"
+  },
+  "content/books/job/ideas/now-my-eyes-have-seen-you.json#b6b0064532": {
+    "sentence": "Edward Greenstein goes further: he translates “I take pity on dust and ashes,” meaning on humanity, and hears defiance, not surrender.",
+    "names": ["Greenstein"],
+    "verdict": "fixed",
+    "sources": ["greenstein-tips-job-42-6"],
+    "note": "Was: Greenstein reads Job as sorry concerning dust and ashes; no page backed it. TIPs quotes Greenstein 2019: 'That is why I am fed up; I take pity on dust and ashes' (= humanity), Job 'expressing defiance, not capitulation'. New source added",
+    "verified": {
+      "ok": true,
+      "note": "Opened tips.translation.bible/story/new-interpretation-of-job-426: Greenstein renders 42:6 'That is why I am fed up; I take pity of dust and ashes', dust and ashes = humanity/wretched human condition, and 'Job ... is expressing defiance, not capitulation'. Sentence matches; no added error."
+    }
+  },
+  "content/books/job/ideas/now-my-eyes-have-seen-you.json#d122891378": {
+    "sentence": "Maimonides rendered it \"repent because of dust and ashes\": Job turned from his trust in earthly goods once he truly knew God.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-23"],
+    "note": "Guide 3.23: 'repent because of dust and ashes'; abhorred all he had desired before (health, riches, children)"
+  },
+  "content/books/job/ideas/now-my-eyes-have-seen-you.json#da0b17c4e7": {
+    "sentence": "Maimonides read 42:5-6 as the moment Job gained true knowledge of God.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-23"],
+    "note": "Guide 3.23: 'As soon as he had acquired a true knowledge of God' then quotes 42:5-6"
+  },
+  "content/books/job/ideas/out-of-the-whirlwind.json#039023e205": {
+    "sentence": "The Pleiades, a small cluster of seven bright stars, may also be the seven-star group on the Nebra sky disc, made in Germany and dated by most to about 1800-1600 BC.",
+    "names": ["Nebra"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Nebra is an artefact (the Nebra sky disc), not a person"
+  },
+  "content/books/job/ideas/the-friends-neat-answer.json#7d5815b412": {
+    "sentence": "Maimonides matched each of Job's friends with a different view of divine providence.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-23"],
+    "note": "Guide 3.23 assigns each friend a theory of Providence"
+  },
+  "content/books/job/ideas/the-friends-neat-answer.json#ce18930fe7": {
+    "sentence": "Maimonides read each friend as a school of thought: Eliphaz held that Job was punished for real sins, Bildad that suffering would be repaid with greater reward, and Zophar that God’s will is beyond reasons.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-23"],
+    "note": "Guide 3.23: Eliphaz strict justice for sins, Bildad reward and compensation, Zofar the Divine Will without further cause"
+  },
+  "content/books/job/reception.json#29a9b9d6d1": {
+    "sentence": "Thomas Aquinas wrote a verse-by-verse commentary on Job and read it as the Bible's case for God's care over human life.",
+    "names": ["Aquinas"],
+    "verdict": "ok",
+    "sources": ["livingbulwark-aquinas-job", "aquinas-literal-exposition-job"],
+    "note": "Livingbulwark: Aquinas's Expositio on Job, a theology of providence and God's care for rational creatures; isidore text is the verse-by-verse commentary"
+  },
+  "content/books/job/reception.json#a11aabf097": {
+    "sentence": "Thomas Aquinas",
+    "names": ["Aquinas"],
+    "verdict": "ok",
+    "sources": ["livingbulwark-aquinas-job"],
+    "note": "Heading; essay on Aquinas's Literal Exposition on Job"
+  },
+  "content/books/job/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["banner-calvin-sermons-job"],
+    "note": "Heading; Banner of Truth Sermons on Job by John Calvin"
+  },
+  "content/books/job/reception.json#e716e16df1": {
+    "sentence": "John Calvin preached 159 sermons on Job in Geneva in 1554 and 1555.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["banner-calvin-sermons-job"],
+    "note": "Banner of Truth (opened via WebFetch, curl 403): 'the 159 sermons Calvin preached on the Book of Job on week-days in 1554-5'; page ties them to Geneva's Compagnie des Etrangers"
+  },
+  "content/books/job/reception.json#eca5de7aea": {
+    "sentence": "Maimonides",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-22", "maimonides-guide-3-23"],
+    "note": "Heading; Guide 3.22-23"
+  },
+  "content/books/job/reception.json#f5af955b92": {
+    "sentence": "In his Guide for the Perplexed, Maimonides reads Job as a parable about God's providence.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-22"],
+    "note": "Guide 3.22: Job a fiction to explain opinions on Divine Providence"
+  }
+}
