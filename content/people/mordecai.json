@@ -19,22 +19,26 @@
     {
       "text": "Mordecai son of Jair, a Benjamite descended from Kish, lived in the citadel of Susa and raised his cousin Esther.",
       "certainty": "scripture",
-      "refs": ["Esth 2:5-7"]
+      "refs": ["Esth 2:5-7"],
+      "section": "family"
     },
     {
       "text": "He exposed a plot to kill the king, and the deed was written in the royal chronicles.",
       "certainty": "scripture",
-      "refs": ["Esth 2:21-23"]
+      "refs": ["Esth 2:21-23"],
+      "section": "story"
     },
     {
       "text": "He would not bow down to Haman, and he urged Esther to go to the king for such a time as this.",
       "certainty": "scripture",
-      "refs": ["Esth 3:2", "Esth 4:13-14"]
+      "refs": ["Esth 3:2", "Esth 4:13-14"],
+      "section": "story"
     },
     {
       "text": "He received the king's signet ring, wrote the decree that let the Jews defend themselves, and sent the letters founding Purim.",
       "certainty": "scripture",
-      "refs": ["Esth 8:2", "Esth 8:9-10", "Esth 9:20-22"]
+      "refs": ["Esth 8:2", "Esth 8:9-10", "Esth 9:20-22"],
+      "section": "role"
     },
     {
       "text": "Is Mordecai the Marduka of the Persepolis tablets?",
@@ -54,7 +58,8 @@
           "text": "Others say the name was common and the link cannot be shown.",
           "sources": ["wikipedia-mordecai"]
         }
-      ]
+      ],
+      "section": "outside"
     },
     {
       "text": "Was Mordecai, or his great-grandfather, carried off with Jeconiah?",
@@ -69,6 +74,31 @@
         {
           "label": "Kish",
           "text": "Others read the verse as speaking of his ancestor Kish, which removes the problem.",
+          "sources": ["wikipedia-book-of-esther"]
+        }
+      ],
+      "section": "when-where"
+    },
+    {
+      "text": "Why would Mordecai not bow to Haman?",
+      "certainty": "debated",
+      "refs": ["Esth 3:2-4"],
+      "sources": ["wikipedia-haman", "wikisource-kjv-additions-to-esther"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "Loyalty to God",
+          "text": "In the Greek Additions, Mordecai prays that he refused so as not to put the glory of man above the glory of God.",
+          "sources": ["wikisource-kjv-additions-to-esther"]
+        },
+        {
+          "label": "An old feud",
+          "text": "Because Haman is an Agagite and Mordecai a Benjamite descended from Kish, many readers hear the old war between Saul's people and Amalek.",
+          "sources": ["wikipedia-haman", "wikipedia-mordecai"]
+        },
+        {
+          "label": "Left unsaid",
+          "text": "The Hebrew book gives no reason beyond the fact that Mordecai was a Jew.",
           "sources": ["wikipedia-book-of-esther"]
         }
       ]
@@ -87,5 +117,94 @@
     "places": ["susa", "jerusalem"],
     "themes": ["providence", "loyalty"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Mordecai was a Jew of the tribe of Benjamin who lived in Susa, a royal city of Persia. He raised his orphaned cousin Esther, who became queen. When he would not bow to the king's chief official Haman, Haman plotted to destroy all the Jews. Mordecai urged Esther to plead with the king, and in the end he took Haman's place as second only to the king and set up the feast of Purim.[^wikipedia-mordecai][^wikipedia-book-of-esther]"
+      ],
+      "when-where": [
+        "The story is set in Susa, in what is now southwestern Iran, under King Xerxes I, who ruled from 486 to 465 BC. Many Bibles call him Ahasuerus.[^wikipedia-xerxes-i][^wikipedia-susa] Haman's lot was cast “in the twelfth year of King Xerxes” (Esther 3:7), which would be about 474 BC.",
+        "Esther 2:6 says he “had been carried into exile from Jerusalem” with King Jeconiah, about 597 BC. Read plainly, that would make him well over a hundred under Xerxes, so many read the verse as speaking of his great-grandfather Kish. Which is meant is debated.[^wikipedia-book-of-esther]"
+      ],
+      "family": [
+        "He was “a Jewish man from the tribe of Benjamin named Mordecai son of Jair, the son of Shimei, the son of Kish” (Esther 2:5). Kish was also the name of King Saul's father (1 Samuel 9:1), and the Talmud links Mordecai to Saul's family.[^wikipedia-mordecai]",
+        "He brought up “Hadassah (that is, Esther), the daughter of his uncle,” after her parents died, and “had taken her as his own daughter” (Esther 2:7). The book names no wife or children of his own. His name likely comes from Marduk, the chief god of Babylon, as Esther's may come from Ishtar.[^wikipedia-mordecai]"
+      ],
+      "role": [
+        "At first Mordecai sat “at the king's gate” (Esther 2:19), among the royal servants there (Esther 3:2-3), so he may have held some post at the palace. After Haman's fall, the king gave him the signet ring he had taken back from Haman, and Esther set him over Haman's estate (Esther 8:2). He wrote the king's new decree and sealed it with that ring (Esther 8:9-10).",
+        "The book ends with him at the top of the empire: “Mordecai the Jew was second only to King Xerxes, preeminent among the Jews and highly favored by his many kinsmen” (Esther 10:3). He also wrote the letters that set the feast of Purim (Esther 9:20-22)."
+      ],
+      "story": [
+        "Each day Mordecai walked by the court of the women to learn how Esther was doing, and he told her to keep her people secret (Esther 2:10-11). Sitting at the king's gate, he learned that two of the king's officials, Bigthan and Teresh, were plotting to kill Xerxes. He told Esther, she told the king, and it was written in the royal chronicles (Esther 2:21-23).",
+        "When the king raised Haman above all his officials, everyone at the gate bowed to him. “But Mordecai would not bow down or pay homage” (Esther 3:2). Haman was furious and won a decree to destroy every Jew in the empire on the thirteenth of Adar (Esther 3:5-13).",
+        "Mordecai tore his clothes and put on sackcloth (Esther 4:1). He sent Esther a copy of the decree and urged her to go to the king, telling her she may have come to the kingdom “for such a time as this” (Esther 4:8, 14).",
+        "On a sleepless night the king had the chronicles read to him and found that Mordecai had never been rewarded for saving his life (Esther 6:1-3). The next day Haman himself had to lead Mordecai through the city on the king's horse in a royal robe (Esther 6:10-11). Soon after, Haman was put to death on the gallows he had built for Mordecai (Esther 7:10).",
+        "Mordecai then wrote, in the king's name, the decree that let the Jews defend themselves (Esther 8:9-11). He “went out from the presence of the king in royal garments of blue and white, with a large gold crown,” and Susa rejoiced (Esther 8:15)."
+      ],
+      "words": [
+        "His message to Esther is one of the best-known lines in the Bible: “Do not imagine that because you are in the king's palace you alone will escape the fate of all the Jews. For if you remain silent at this time, relief and deliverance for the Jews will arise from another place, but you and your father's house will perish. And who knows if perhaps you have come to the kingdom for such a time as this?” (Esther 4:13-14)."
+      ],
+      "character": [
+        "Mordecai was faithful and steady. He cared for an orphan as his own child and checked on her every day (Esther 2:7, 11). He saved the king's life and asked for nothing (Esther 6:3). He would not bow to Haman even when warned “day after day” (Esther 3:4). Why he refused is debated: the Hebrew book gives no reason beyond that he was a Jew.[^wikipedia-book-of-esther]",
+        "He also knew how to act and to wait. He trusted that rescue would come “from another place” even if Esther stayed silent (Esther 4:14), which many readers take as a quiet hint of God in a book that never names him.[^wikipedia-book-of-esther] Once in power, he was “seeking the good of his people and speaking peace to all his countrymen” (Esther 10:3)."
+      ],
+      "allies-rivals": [
+        "His closest ally was Esther, whom he raised and who later gave him a place at court (Esther 8:1-2). The two worked as a team, though in time she gave the orders and “Mordecai went and did all that Esther had instructed him” (Esther 4:17).",
+        "His great enemy was Haman the Agagite, a name that links him to Agag, king of the Amalekites, whom King Saul fought (1 Samuel 15:8).[^wikipedia-haman] Haman's wife Zeresh and his friends warned him that he would fall before Mordecai (Esther 6:13)."
+      ],
+      "end": [
+        "The book closes on Mordecai's greatness, saying his deeds are written “in the Book of the Chronicles of the Kings of Media and Persia” (Esther 10:2). How and when he died is not told.",
+        "A domed shrine in Hamadan, Iran, the ancient Ecbatana, is honored as the tomb of Esther and Mordecai.[^wikipedia-tomb-of-esther-and-mordechai]"
+      ],
+      "later": [
+        "No other book of the Hebrew Bible tells his story. A Mordecai is listed among the leaders who came back from exile with Zerubbabel (Ezra 2:2), and the Talmud joins the next name to his, calling him Mordecai Bilshan. The two names are most likely two different men, and whether this Mordecai is Esther's cousin is uncertain.[^wikipedia-mordecai]",
+        "He is remembered every year at Purim. The Talmud says to drink at the feast until one cannot tell “cursed is Haman” from “blessed is Mordecai.”[^esther-rec-talmud-megillah-7b][^wikipedia-purim]"
+      ],
+      "outside": [
+        "Tablets from Persepolis, from the reigns of Darius I and Xerxes, name up to four officials called Marduka in about thirty texts.[^wikipedia-mordecai][^wikipedia-persepolis-administrative-archives] In 1940 and 1941 the scholar Arthur Ungnad argued that a Marduka on another tablet was “certainly” Esther's Mordecai. Others answer that the name was common and the link cannot be proved.[^clines-historical-mordecai]",
+        "The Greek versions of Esther add a dream of Mordecai at the start and its meaning at the end, and give him a prayer before Esther goes to the king.[^wikipedia-additions-to-esther][^wikisource-kjv-additions-to-esther]"
+      ],
+      "art": [
+        "Painters have mostly shown his triumph, riding through Susa led by Haman. Pieter Lastman, Rembrandt's teacher, painted “The Triumph of Mordecai” in 1624, and Julius Schnorr von Carolsfeld made a woodcut of the scene in 1860.[^wikipedia-mordecai]",
+        "He also appears in every retelling of Esther, from Handel's oratorio to the Purim plays, the funny folk plays acted out each year at the feast.[^esther-rec-wikipedia-purim-spiel][^esther-rec-wikipedia-esther-handel]"
+      ],
+      "questions": [
+        "Mordecai's refusal to bow put every Jew in the empire in danger. Was he right to stand firm?",
+        "He told Esther that help would come “from another place” if she stayed silent. What do you think he meant?",
+        "Haman was paraded to honor the man he hated. What does that scene say about pride?"
+      ]
+    },
+    "hover": {
+      "role": "Esther's cousin, second to the king",
+      "when-where": "Susa, under Xerxes, about 474 BC",
+      "story": "Would not bow to Haman"
+    },
+    "stats": {
+      "outside": [
+        {
+          "value": "about 30",
+          "label": "Persepolis texts naming a Marduka",
+          "source": "wikipedia-mordecai"
+        }
+      ],
+      "later": [
+        {
+          "value": "14 Adar",
+          "label": "Purim in most places",
+          "source": "wikipedia-purim"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "in-dispute",
+        "text": "Why would Mordecai not bow to Haman? The Hebrew book gives no reason. The Greek Additions say he would give such honor only to God, and many readers hear an old feud between Saul's family and Agag's.[^wikipedia-haman][^wikisource-kjv-additions-to-esther]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Persian tablets name officials called Marduka in the years of Darius and Xerxes. Whether one of them is Esther's cousin is still argued.[^wikipedia-mordecai][^clines-historical-mordecai]"
+      }
+    }
+  }
 }
