@@ -20,9 +20,13 @@ import { cn } from "@/lib/cn";
  */
 export function PathCard({
   painting,
+  stepPaintings,
   award,
 }: {
+  /** The path's own picture: shown before the reader starts, and for a step with none. */
   painting?: BookArtImage;
+  /** Each step's own picture by step id: the card shows the step it points at. */
+  stepPaintings?: Record<string, BookArtImage>;
   /** The path-complete award's title, when the path has one. */
   award?: string;
 }) {
@@ -58,6 +62,10 @@ export function PathCard({
             ? `${p!.percent}% of the path`
             : `about ${session.minutes} minutes`,
         ].join(" · ");
+  // the picture follows the step the card points at, so it never repeats the
+  // book's painting on the Reading card beside it (Rob, 2026-12-15)
+  const shownPainting =
+    (started && session && stepPaintings?.[session.id]) || painting;
   const href = !path ? "/read" : session ? `/path/${session.id}` : "/path";
 
   return (
@@ -68,10 +76,10 @@ export function PathCard({
     >
       {/* the Whole Story's own painting, openly licensed (the painted scene
           went with the Pro art, Rob 2026-12-09) */}
-      {painting && (
+      {shownPainting && (
         <figure className="-mx-2 -mt-2">
           <div className="scene-band relative aspect-[3/1] w-full overflow-hidden">
-            <ArtSwap img={painting}>
+            <ArtSwap img={shownPainting}>
               {(pic, paired) => (
                 <Image
                   src={pic.src}
@@ -88,7 +96,7 @@ export function PathCard({
             </ArtSwap>
           </div>
           <figcaption className="mx-2 mt-(--space-1) truncate type-ui-caption text-ink-muted">
-            <ArtSwap img={painting}>{(pic) => pic.title}</ArtSwap>
+            <ArtSwap img={shownPainting}>{(pic) => pic.title}</ArtSwap>
           </figcaption>
         </figure>
       )}

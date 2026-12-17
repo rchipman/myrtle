@@ -11,7 +11,9 @@ import { PathCard } from "@/components/home/path-card";
 import { HomeCards } from "@/components/home/continue-card";
 import { pathPlain } from "@/lib/path-art";
 import { pathAward } from "@/components/path/path-choice-card";
-import { pathIndex } from "@/lib/content/paths";
+import { pathIndex, visiblePath } from "@/lib/content/paths";
+import { SHOW_DRAFTS } from "@/lib/drafts";
+import type { BookArtImage } from "@/lib/content/schema";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { DropCapParagraph } from "@/components/myrtle/drop-cap";
 import { FirstVisit } from "@/components/path/first-visit";
@@ -71,6 +73,12 @@ export default function Home() {
   const card = visibleFacts().length > 0 || verseViews().length > 0;
   // the path's award, for the home card's last line
   const path = pathIndex();
+  const stepPaintings: Record<string, BookArtImage> = {};
+  for (const s of visiblePath()?.sessions ?? []) {
+    const pic = s.picture;
+    if (pic && (pic.status === "approved" || SHOW_DRAFTS))
+      stepPaintings[s.id] = pic;
+  }
   const award = path ? pathAward(journeyAwards(), path.id)?.title : undefined;
   return (
     <>
@@ -118,7 +126,13 @@ export default function Home() {
         <Hero />
 
         <HomeCards
-          path={<PathCard painting={pathPlain("whole-story")} award={award} />}
+          path={
+            <PathCard
+              painting={pathPlain("whole-story")}
+              stepPaintings={stepPaintings}
+              award={award}
+            />
+          }
           extra={card ? <DidYouKnowCard /> : undefined}
         />
 
