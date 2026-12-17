@@ -542,25 +542,24 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           },
         ]
       : []),
-    ...(Object.keys(pool).length
-      ? [
-          {
-            id: "review",
-            label: "Review",
-            quiz: true,
-            skipUnlessDue: Object.keys(pool),
-            title: "Review",
-            content: (
-              <SessionCheck
-                session={session.id}
-                quizzes={[]}
-                pool={pool}
-                faces={faces}
-              />
-            ),
-          },
-        ]
-      : []),
+    // Left out (SessionSteps) when nothing is due; kept in the list so a
+    // #review link still lands on the next step.
+    {
+      id: "review",
+      label: "Review",
+      quiz: true,
+      skipUnlessDue: Object.keys(pool),
+      title: "Review",
+      content: (
+        <SessionCheck
+          session={session.id}
+          quizzes={[]}
+          pool={pool}
+          faces={faces}
+        />
+      ),
+    },
+
     {
       id: "reflect",
       label: "Reflect",
