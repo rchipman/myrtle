@@ -9,7 +9,7 @@
  * Usage: tsx scripts/check/design-patterns.ts
  */
 import { readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { join, relative } from "node:path";
 import { patternProblems } from "../../src/app/tfl/design-system/patterns-doc";
 
 const ROOT = join(import.meta.dirname, "../..");
@@ -18,15 +18,25 @@ const FOLDERS = ["shell", "progress", "myrtle"];
 const EXPORT =
   /export\s+(?:default\s+)?(?:async\s+)?(?:function\s+|const\s+)([A-Z][A-Za-z0-9]*)/g;
 
+/** Every .tsx under dir, nested folders too, as paths under src/components. */
+function tsxFiles(dir: string): string[] {
+  return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory()
+      ? tsxFiles(join(dir, e.name))
+      : /\.tsx$/.test(e.name) && !/\.test\./.test(e.name)
+        ? [relative(join(ROOT, "src/components"), join(dir, e.name))]
+        : [],
+  );
+}
+
 const components = new Map<string, string[]>();
 for (const folder of FOLDERS)
-  for (const name of readdirSync(join(ROOT, "src/components", folder))) {
-    if (!/\.tsx$/.test(name) || /\.test\./.test(name)) continue;
-    const text = read(`src/components/${folder}/${name}`);
+  for (const file of tsxFiles(join(ROOT, "src/components", folder))) {
+    const text = read(`src/components/${file}`);
     const names = [...text.matchAll(EXPORT)]
       .map((m) => m[1])
       .filter((n) => /[a-z]/.test(n)); // skip ALL_CAPS constants
-    if (names.length) components.set(`${folder}/${name}`, names);
+    if (names.length) components.set(file, names);
   }
 
 const page = read("src/app/tfl/design-system/page.dev.tsx");

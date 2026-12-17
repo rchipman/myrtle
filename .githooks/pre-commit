@@ -12,6 +12,10 @@ npx tsx scripts/check/design-inventory.ts || exit 1
 # title tooltips, no lone outlined button, the portrait ring. Breaks from
 # before the rule are in scripts/check/design-rules-baseline.json, which only shrinks.
 npx tsx scripts/check/design-rules.ts || exit 1
+# Every component under shell, progress and myrtle has its line in
+# docs/design-system/PATTERNS.md, and the Dos and don'ts cite live rules
+# (patterns-catalogue). See scripts/check/design-patterns.ts.
+npx tsx scripts/check/design-patterns.ts || exit 1
 # status.yaml is the one list of work (Rob, 2026-12-13), kept in the studio repo
 # (products/myrtle): it must parse and follow its rules, and every /tfl mock and
 # idea is tied to an open item.

@@ -20,7 +20,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 
 - **A modal over the page, for something the reader owns**: `ModalDim` and `ModalClose` (progress/modal-chrome.tsx), the deck modal's chrome, worn by every My Journey modal; `LiftShell` (progress/lift-shell.tsx) when the thing lifts from where it lies on the page. Pages: /journey, /bible/[book]/[chapter], path steps. Specimen: #celebrations.
 - **More detail beside the reading**: the `SHEET` recipe (src/lib/ui.ts), a bottom sheet on a phone, with `SHEET_SIDE` for the right slide-out from 64rem: `SourcesSheet` (myrtle/sources-sheet.tsx), `LookItUp` (progress/look-it-up.tsx), `ReadingSettingsSheet` (myrtle/reading-settings.tsx). Pages: /read/[book]/open/[idea], /path/[session], /journey/review. Specimen: #aa.
-- **A picture seen whole**: `PictureLightbox` (myrtle/picture-lightbox.tsx), a round expand button opening the picture on `MODAL_BACKDROP` with its credit. Pages: every page with an outside picture. Specimen: #scenes.
+- **A picture seen whole**: `PictureLightbox` (myrtle/picture-lightbox.tsx), a round expand button opening the picture on `MODAL_BACKDROP` with its credit. Pages: every page with an outside picture. Specimen: #glossary-pages.
 - **A hover card beside a chip**: `ChipHoverCard` (myrtle/chip-hover-card.tsx), placed by `placeBeside` (myrtle/edge-aware.tsx); a tap opens a bottom sheet. Mentions, Then & Now and dates all open through it. Pages: every reading page. Specimen: #hover-cards.
 - **A tooltip**: `Tip` and `TipLayer` (myrtle/tip.tsx), the one `data-tip` tooltip, in a portal; never `title`. Pages: everywhere. Specimen: #tooltips.
 - **Something folded away**: `Disclosure` (myrtle/disclosure.tsx), a native details and summary with a turning chevron (Go deeper, How do we know?). Pages: /deep-dives/[id], /path/[session], /four-gospels. Specimen: #small.
@@ -50,7 +50,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 
 ### Sources and evidence
 
-- **A cite in the text**: `Footnote` and `Cited` (myrtle/footnote.tsx), ink numbers in the UI face; a run of three or more reads as one 7–12. Pages: every page with sources. Specimen: #chips.
+- **A cite in the text**: `Footnote` and `Cited` (myrtle/footnote.tsx), ink numbers in the UI face; a run of three or more reads as one 7–12. Pages: every page with sources. Specimen: #dos.
 - **The sources a page rests on**: `SourcesList` (myrtle/sources-list.tsx), the list that ends every page; `IdeaSourcesPage` (myrtle/idea-sources-page.tsx) as the card reader's last page; `SourcesBrowser` (myrtle/sources-browser.tsx) on /sources. Pages: every page with sources. Specimen: #chips.
 - **How sure we are**: `CertaintyBadge` (myrtle/certainty-badge.tsx), icon, label and border by level, never colour; `ClaimLine` (myrtle/claim-line.tsx) for one claim with its badge and passage. Pages: idea pages, glossary, deep dives. Specimen: #chips.
 - **Scripture quoted**: `QuoteBlock` (myrtle/quote-block.tsx) under a `VerseRule` (myrtle/verse-rule.tsx) with the open book; words from outside the Bible are a `WorkQuoteBlock` (myrtle/work-quote.tsx), never the open book. Pages: every reading page. Specimen: #speech.
@@ -66,7 +66,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **A person's face**: `Portrait` (myrtle/portrait.tsx), always with its ring; `GodMark` (myrtle/god-mark.tsx) for God, and `DivineSeal` (myrtle/divine-seal.tsx) on God's and Jesus's. Pages: everywhere. Specimen: #portraits.
 - **A theme or a story's medallion**: `ThemeMedallion` (myrtle/theme-medallion.tsx), `RoundPic` (myrtle/round-pic.tsx). Pages: /read, /read/[book]. Specimen: #portraits.
 - **Myrtle's painted scene**: `SceneVignette` (myrtle/scene.tsx), the brushed rectangle that fades into the page, with `SceneCaption`. Pages: home, the reader, path steps. Specimen: #scenes.
-- **A picture from outside**: `OutsidePicture` with `PictureCredit` (myrtle/outside-picture.tsx), rounded, credited under it, with the lightbox button. Pages: deep dives, glossary, path steps. Specimen: #scenes.
+- **A picture from outside**: `OutsidePicture` with `PictureCredit` (myrtle/outside-picture.tsx), rounded, credited under it, with the lightbox button. Pages: deep dives, glossary, path steps. Specimen: #glossary-pages.
 - **A faint sketch behind a heading or beside a page**: `EraSketch` (myrtle/era-sketch.tsx) behind a heading, `SideSketch` (myrtle/side-sketch.tsx) beside a page, `TestBackdrop` (progress/test-parts.tsx) on tests. Pages: /support, /sources, tests, toasts. Specimen: #side-sketch.
 - **A picture to come**: `PortraitPlaceholder` (myrtle/portrait.tsx) and the hatched slot of `BookCover` (myrtle/book-cover.tsx). Pages: wherever art is missing. Specimen: #dropcaps.
 
