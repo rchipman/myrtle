@@ -381,7 +381,7 @@ const ABRAHAM = [
   ]),
   part("II", "The Promise", "Genesis 15 to 18, 21", INK.gold, [
     ["count-the-stars", "THE STARS", "A night vision", "flames"],
-    ["hagar-and-the-god-who-sees", "BEERSHEBA", "Ten years on", "egypt"],
+    ["hagar-and-the-god-who-sees", "BEERSHEBA", "After Isaac's birth", "egypt"],
     ["laughter-in-the-tent", "MAMRE", "Ninety-nine", "lily"],
   ]),
   part(
