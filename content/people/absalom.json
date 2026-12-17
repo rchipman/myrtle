@@ -18,22 +18,51 @@
     {
       "text": "Absalom was David's third son, born to Maacah daughter of King Talmai of Geshur.",
       "certainty": "scripture",
-      "refs": ["2Sam 3:3"]
+      "refs": ["2Sam 3:3"],
+      "section": "family"
     },
     {
       "text": "Absalom had his men kill Amnon, who had forced himself on his sister Tamar.",
       "certainty": "scripture",
-      "refs": ["2Sam 13:28-29"]
+      "refs": ["2Sam 13:28-29"],
+      "section": "story"
     },
     {
       "text": "Absalom won the hearts of the people of Israel and had himself declared king in Hebron.",
       "certainty": "scripture",
-      "refs": ["2Sam 15:6", "2Sam 15:10"]
+      "refs": ["2Sam 15:6", "2Sam 15:10"],
+      "section": "role"
     },
     {
       "text": "His head caught in an oak, and Joab killed him there against David's orders. David wept for him.",
       "certainty": "scripture",
-      "refs": ["2Sam 18:5", "2Sam 18:9", "2Sam 18:14", "2Sam 18:33"]
+      "refs": ["2Sam 18:5", "2Sam 18:9", "2Sam 18:14", "2Sam 18:33"],
+      "section": "end"
+    },
+    {
+      "text": "Did Absalom have sons?",
+      "certainty": "debated",
+      "refs": ["2Sam 14:27", "2Sam 18:18"],
+      "sources": ["wikipedia-absalom"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "They died young",
+          "text": "Samuel says three sons were born to him, yet later he says he has no son to carry his name. Some commentators, such as A. F. Kirkpatrick, think the sons died before he set up his pillar.",
+          "sources": ["wikipedia-absalom"]
+        },
+        {
+          "label": "Another order of events",
+          "text": "Others, such as Matthew Henry, suggest the pillar came first and the sons were born later, or that they were lost in the revolt.",
+          "sources": ["wikipedia-absalom"]
+        }
+      ]
+    },
+    {
+      "text": "The monument in the Kidron Valley called the Tomb of Absalom is dated by archaeologists to the first century AD, long after his time.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tomb-of-absalom"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -48,5 +77,101 @@
     ],
     "places": ["hebron", "jerusalem", "mahanaim"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Absalom was King David's third son, famous for his good looks. After his half-brother Amnon wronged his sister Tamar, Absalom had Amnon killed and fled into exile. Back home, he won the hearts of the people, declared himself king in Hebron and drove his father out of Jerusalem. His army lost in the forest of Ephraim, and he died there, caught in an oak. David's cry, “O my son Absalom,” is one of the saddest lines in the Bible.[^wikipedia-absalom]"
+      ],
+      "when-where": [
+        "Absalom lived in the reign of David, who is usually dated to about 1010 to 970 BC.[^wikipedia-david] He was born in Hebron, while David ruled Judah from there (2 Samuel 3:2-3), and grew up in Jerusalem after David made it his capital.",
+        "He spent three years in exile at Geshur, his mother's homeland east of the Sea of Galilee (2 Samuel 13:38). His revolt began in Hebron, and it ended in the forest of Ephraim, across the Jordan near Mahanaim, where David had gone (2 Samuel 17:24; 18:6).[^wikipedia-absalom]"
+      ],
+      "family": [
+        "Absalom was “the son of Maacah daughter of King Talmai of Geshur” (2 Samuel 3:3), so he was a prince on both sides. Tamar was his full sister. Amnon, David's firstborn, and Adonijah, “born next after Absalom” (1 Kings 1:6), were his half-brothers. His name means “father of peace.”[^wikipedia-absalom]",
+        "“Three sons were born to Absalom, and a daughter named Tamar, who was a beautiful woman” (2 Samuel 14:27). Yet he later said, “I have no son to preserve the memory of my name” (2 Samuel 18:18). Why is debated: perhaps his sons died young. Chronicles says Rehoboam, Solomon's son, loved “Maacah daughter of Absalom” more than all his wives (2 Chronicles 11:21); she may have been his daughter or granddaughter.[^wikipedia-absalom]"
+      ],
+      "role": [
+        "Absalom was a prince and, for a short time, a rival king. With Amnon dead, and David's second son Chileab never mentioned again, he may have seen himself as the heir, though the Bible does not say so (2 Samuel 3:2-3). His followers anointed him: “Absalom, the man we anointed over us, has died in battle” (2 Samuel 19:10).",
+        "His story sits at the heart of what many scholars call the Succession Narrative, the account in 2 Samuel and 1 Kings of who would follow David on the throne.[^wikipedia-succession-narrative]"
+      ],
+      "story": [
+        "When Amnon forced himself on Tamar, David did nothing, and Absalom “hated Amnon for violating his sister Tamar” (2 Samuel 13:22). He waited two years, then invited the king's sons to his sheepshearing and had his servants kill Amnon (2 Samuel 13:23-29). He fled to his grandfather in Geshur (2 Samuel 13:37-38).",
+        "Joab saw that David longed for his son, and sent a wise woman from Tekoa to persuade the king (2 Samuel 14:1-21). Absalom came home but did not see his father for two years, until he had Joab's barley field set on fire to get his attention. At last “the king kissed Absalom” (2 Samuel 14:28-33).",
+        "Then Absalom began to win the people. He stood by the city gate and told everyone with a complaint, “If only someone would appoint me judge in the land” (2 Samuel 15:4). “In this way he stole the hearts of the men of Israel” (2 Samuel 15:6). After four years he went to Hebron, saying he had a vow to keep, and had himself proclaimed king (2 Samuel 15:7-10).",
+        "David fled Jerusalem, weeping as he climbed the Mount of Olives (2 Samuel 15:30). Absalom took the city with David's wise counselor Ahithophel on his side, and took his father's concubines as his own in the sight of all Israel (2 Samuel 16:21-22). But he chose the advice of Hushai, David's friend, over Ahithophel's, which gave David time to gather his army (2 Samuel 17:14).",
+        "The armies met in the forest of Ephraim, and Absalom's men were beaten (2 Samuel 18:6-7). Riding his mule under an oak, “Absalom's head was caught fast in the tree” (2 Samuel 18:9). David had asked his commanders to treat him gently, but Joab and his men killed him there (2 Samuel 18:5, 14-15)."
+      ],
+      "words": [
+        "His words to the people at the gate show how he won them: “If only someone would appoint me judge in the land, then everyone with a grievance or dispute could come to me, and I would give him justice” (2 Samuel 15:4).",
+        "To Joab, after two years shut out from the king: “let me see the king's face, and if there is iniquity in me, let him kill me” (2 Samuel 14:32). And for his own memorial: “I have no son to preserve the memory of my name” (2 Samuel 18:18)."
+      ],
+      "character": [
+        "“Now there was not a man in all Israel as handsome and highly praised as Absalom” (2 Samuel 14:25). He cut his hair once a year, and it weighed two hundred shekels, a few pounds (2 Samuel 14:26). He drove a chariot with fifty men running ahead of him (2 Samuel 15:1).",
+        "He was loyal to his sister and patient in anger, waiting two years for revenge. He was also charming and clever, kissing anyone who bowed to him (2 Samuel 15:5). But he used those gifts to turn the people against his father. The rabbis made him a warning against vanity and pride.[^wikipedia-absalom]"
+      ],
+      "allies-rivals": [
+        "His chief ally was Ahithophel the Gilonite, David's own counselor (2 Samuel 15:12). He made Amasa, his cousin, commander of his army in place of Joab (2 Samuel 17:25).",
+        "His rivals were Amnon, his father's firstborn, and in the end David himself. Hushai, sent back by David to pretend to serve Absalom, undid Ahithophel's plan (2 Samuel 15:34; 17:14). Joab first brought him home, then ended his life (2 Samuel 14:23; 18:14)."
+      ],
+      "end": [
+        "After his death, Joab's men threw his body into a pit in the forest and piled a heap of stones over it (2 Samuel 18:17). In his lifetime he had set up a pillar in the King's Valley, “and to this day it is called Absalom's Monument” (2 Samuel 18:18).",
+        "When the news came, David went up to the room over the gate and wept: “O my son Absalom! My son, my son Absalom! If only I had died instead of you, O Absalom, my son, my son!” (2 Samuel 18:33). Joab had to tell him to stop mourning and face his soldiers (2 Samuel 19:5-7)."
+      ],
+      "later": [
+        "Psalm 3 is headed “A Psalm of David, when he fled from his son Absalom” (Psalm 3:1). Kings calls him Abishalom, as the father or grandfather of Maacah, Rehoboam's queen (1 Kings 15:2). He is not named in the New Testament."
+      ],
+      "outside": [
+        "No inscription or record from his own time names Absalom.[^wikipedia-absalom] In the Kidron Valley in Jerusalem stands a tall stone tomb called the Tomb of Absalom. Archaeologists date it to the first century AD, about a thousand years after him. In 2003 an older writing was found on it. It names the tomb as that of Zechariah, the father of John the Baptist.[^wikipedia-tomb-of-absalom]",
+        "For centuries people threw stones at the tomb as they passed. Parents in Jerusalem brought unruly children there to show them what became of a rebel son.[^wikipedia-tomb-of-absalom] In the Talmud some rabbis said he had no share in the world to come. Others said David's prayers won it for him.[^wikipedia-absalom]"
+      ],
+      "art": [
+        "Artists most often show him hanging in the oak, usually by his long hair, not his head. A floor panel in Siena Cathedral, made about 1447, shows the scene. Corrado Giaquinto painted it in 1762.[^wikipedia-absalom]",
+        "David's cry became music. Josquin des Prez wrote “Absalon, fili mi,” Heinrich Schütz wrote “Fili mi, Absalon,” and Thomas Tomkins and Thomas Weelkes each set “When David Heard.” John Dryden's poem “Absalom and Achitophel” (1681) used him to stand for a rebel of Dryden's own day. William Faulkner named a novel “Absalom, Absalom!”[^wikipedia-absalom][^wikipedia-absalom-absalom]"
+      ],
+      "questions": [
+        "David did nothing when Amnon wronged Tamar. Did that make Absalom's anger understandable, even if his revenge was not?",
+        "Absalom promised the people justice. Why might so many have followed him against a king they loved?",
+        "Why do you think David grieved so deeply for a son who had tried to take his throne?"
+      ]
+    },
+    "hover": {
+      "role": "David's son, a rebel king",
+      "when-where": "Hebron and Jerusalem, about 1000 BC",
+      "story": "Stole the hearts of Israel"
+    },
+    "stats": {
+      "character": [
+        {
+          "value": "200 shekels",
+          "label": "his yearly cut hair, by the royal weight",
+          "source": "bsb-berean-standard-bible"
+        }
+      ],
+      "story": [
+        {
+          "value": "3 years",
+          "label": "in exile at Geshur, then 2 shut out at home",
+          "source": "bsb-berean-standard-bible"
+        }
+      ],
+      "outside": [
+        {
+          "value": "about 20 m",
+          "label": "tall, the Tomb of Absalom, 1st century AD",
+          "source": "wikipedia-tomb-of-absalom"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Samuel says three sons were born to Absalom, then quotes him saying he had no son. Some think his sons died young; others think the pillar came before they were born.[^wikipedia-absalom]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "The Bible says Absalom's head was caught in the oak. The idea that his famous hair trapped him comes from later Jewish tradition, and most artists followed it.[^wikipedia-absalom]"
+      }
+    }
+  }
 }
