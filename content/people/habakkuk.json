@@ -17,7 +17,26 @@
     {
       "text": "Habakkuk is called the prophet, and his name heads both his visions and his prayer.",
       "certainty": "scripture",
-      "refs": ["Hab 1:1", "Hab 3:1"]
+      "refs": ["Hab 1:1", "Hab 3:1"],
+      "section": "role"
+    },
+    {
+      "text": "Habakkuk asked the LORD how long he must cry for help, and the LORD answered that He was raising up the Chaldeans.",
+      "certainty": "scripture",
+      "refs": ["Hab 1:2", "Hab 1:6"],
+      "section": "story"
+    },
+    {
+      "text": "The LORD told Habakkuk to write the vision plainly on tablets, and said that the righteous will live by faith.",
+      "certainty": "scripture",
+      "refs": ["Hab 2:2-4"],
+      "section": "words"
+    },
+    {
+      "text": "Paul quotes Habakkuk 2:4 in Romans and Galatians, and Hebrews quotes it too.",
+      "certainty": "scripture",
+      "refs": ["Rom 1:17", "Gal 3:11", "Heb 10:38"],
+      "section": "later"
     },
     {
       "text": "What his name means is not clear.",
@@ -38,7 +57,8 @@
           "text": "It may be a borrowed Assyrian word, hambaququ, the name of a fragrant garden plant.",
           "sources": ["jewish-encyclopedia-habakkuk", "eb1911-habakkuk"]
         }
-      ]
+      ],
+      "section": "family"
     },
     {
       "text": "Legends filled in his life: that he was a Levite singer in the temple, the son of the Shunammite woman whom Elisha raised, and the man an angel carried to Daniel in the lions' den.",
@@ -47,7 +67,8 @@
         "jewish-encyclopedia-habakkuk",
         "wikipedia-habakkuk",
         "wikipedia-bel-and-the-dragon"
-      ]
+      ],
+      "section": "outside"
     },
     {
       "text": "Two places claim his grave.",
@@ -64,12 +85,39 @@
           "text": "A shrine in western Iran, perhaps from the 1000s or 1100s, is visited by both Muslims and Jews as his grave.",
           "sources": ["wikipedia-habakkuk"]
         }
-      ]
+      ],
+      "section": "end"
     },
     {
       "text": "Eastern Orthodox churches keep his feast on December 2.",
       "certainty": "tradition",
-      "sources": ["wikipedia-habakkuk"]
+      "sources": ["wikipedia-habakkuk"],
+      "section": "art"
+    },
+    {
+      "text": "When did Habakkuk speak?",
+      "certainty": "debated",
+      "refs": ["Hab 1:6"],
+      "sources": ["wikipedia-book-of-habakkuk", "wikipedia-habakkuk"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Under Jehoiakim",
+          "text": "Most scholars place the book in the reign of Jehoiakim, 609 to 597 BC, when Babylon had become the great power.",
+          "sources": ["wikipedia-book-of-habakkuk"]
+        },
+        {
+          "label": "A little earlier",
+          "text": "Others put him just before Babylon's rise, about 612 BC or earlier, since the LORD speaks of the Chaldeans as a work still to come that no one would believe.",
+          "sources": ["wikipedia-habakkuk", "wikipedia-book-of-habakkuk"]
+        }
+      ]
+    },
+    {
+      "text": "The Pesher Habakkuk scroll from Qumran comments on chapters 1 and 2 of Habakkuk but not chapter 3.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pesher-habakkuk", "wikipedia-book-of-habakkuk"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -77,5 +125,108 @@
     "people": ["daniel", "elisha", "jeremiah"],
     "places": ["chaldea", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Habakkuk was a prophet in Judah, probably in the years just before Babylon conquered Jerusalem. Unlike most prophets, he does not speak to the people for God. He argues with God for the people. He asks why evil seems to win, waits on his watchtower for an answer, and hears that “the righteous will live by faith” (Habakkuk 2:4). His book ends with a song of trust sung even when the crops fail.[^wikipedia-habakkuk][^wikipedia-book-of-habakkuk]"
+      ],
+      "when-where": [
+        "The book never dates itself, but it names the Chaldeans, the people of Babylon, as the power God is “raising up” (Habakkuk 1:6). Babylon beat Egypt at Carchemish in 605 BC and became master of the region, and Jerusalem fell to it in 586 BC.[^wikipedia-battle-of-carchemish][^wikipedia-neo-babylonian-empire] Most scholars place Habakkuk in the reign of King Jehoiakim, 609 to 597 BC. Some put him a little earlier, about 612 BC, which would make him a near neighbor in time of Jeremiah and Zephaniah.[^wikipedia-book-of-habakkuk][^wikipedia-habakkuk]",
+        "He most likely lived in Judah, and probably in Jerusalem. The closing prayer is set for “the choirmaster” and “stringed instruments” (Habakkuk 3:19), which suggests a link to the temple's music. The book does not name his town.[^wikipedia-habakkuk]"
+      ],
+      "family": [
+        "The Bible gives Habakkuk no father, tribe or hometown. He is only “Habakkuk the prophet” (Habakkuk 1:1; 3:1).",
+        "The meaning of his name is not clear. Many link it to the Hebrew root chavaq, “to embrace.” Others think it is a borrowed Assyrian word, hambaququ, the name of a fragrant garden plant.[^wikipedia-habakkuk][^jewish-encyclopedia-habakkuk] Later legends gave him a family, but these are tradition, not the Bible (see Outside the Bible)."
+      ],
+      "role": [
+        "Habakkuk is a prophet who received “a vision” (Habakkuk 1:1), but his book reads more like a conversation than a sermon. In chapters 1 and 2 he speaks to God and God answers. Chapter 2 then gives five woes against the proud conqueror, and chapter 3 is a prayer set to music.[^wikipedia-book-of-habakkuk]",
+        "Because of the musical notes in chapter 3, some scholars think he served as a prophet linked with the temple and its singers. That is a guess from the text; the Bible does not say so.[^wikipedia-habakkuk]"
+      ],
+      "story": [
+        "Habakkuk opens with a complaint: “How long, O LORD, must I call for help but You do not hear?” He sees violence and broken justice in Judah, and “the law is paralyzed” (Habakkuk 1:2-4).",
+        "God's answer shocks him. “I am doing a work in your days that you would never believe even if someone told you” (Habakkuk 1:5). God is raising up the Chaldeans, a fast and fearsome army, to judge Judah (Habakkuk 1:6-11).",
+        "So Habakkuk asks a harder question. “Your eyes are too pure to look upon evil,” he says, so “Why are You silent while the wicked swallow up those more righteous than themselves?” (Habakkuk 1:13). He pictures the conqueror as a fisherman who hauls up nations in his net and then worships the net (Habakkuk 1:14-17).",
+        "Then he waits: “I will stand at my guard post and station myself on the ramparts. I will watch to see what He will say to me” (Habakkuk 2:1). The answer comes. He is to write the vision on tablets and wait for it, “since it will surely come” (Habakkuk 2:2-3). The proud will not last, but “the righteous will live by faith” (Habakkuk 2:4).",
+        "Five woes follow against the greedy, the violent and the idol makers, and the section ends: “the LORD is in His holy temple; let all the earth be silent before Him” (Habakkuk 2:20).",
+        "Chapter 3 is Habakkuk's prayer. He recalls God coming from Teman and Mount Paran in power, trembles at what is coming, and chooses joy anyway (Habakkuk 3:3, 3:16-18)."
+      ],
+      "words": [
+        "His opening cry still speaks for many: “How long, O LORD, must I call for help but You do not hear, or cry out to You, ‘Violence!’ but You do not save?” (Habakkuk 1:2).",
+        "His closing words are among the best known in the prophets: “Though the fig tree does not bud and no fruit is on the vines, though the olive crop fails and the fields produce no food, though the sheep are cut off from the fold and no cattle are in the stalls, yet I will exult in the LORD; I will rejoice in the God of my salvation!” (Habakkuk 3:17-18)."
+      ],
+      "character": [
+        "Habakkuk is honest with God. He asks “Why?” and “How long?” to God's face and does not pretend the world looks fair (Habakkuk 1:3, 1:13). Yet he does not walk away. He stands at his post and waits for an answer (Habakkuk 2:1).",
+        "He is also afraid, and says so: “I heard and trembled within; my lips quivered at the sound” (Habakkuk 3:16). His faith at the end is not a feeling that things will go well. It is a choice to trust God when they will not."
+      ],
+      "allies-rivals": [
+        "The book names no friends or enemies of Habakkuk himself. Its great rival is the Chaldean conqueror, whom it pictures as proud, greedy and never satisfied: “like Death, he is never satisfied” (Habakkuk 2:5). The woes of chapter 2 are a taunt against him (Habakkuk 2:6).",
+        "In time he worked near Jeremiah, who also warned of Babylon under Jehoiakim, and Zephaniah. The Bible never shows them together.[^wikipedia-habakkuk]"
+      ],
+      "end": [
+        "The Bible does not tell how Habakkuk's life ended. His book ends with his song, “He makes me walk upon the heights!” (Habakkuk 3:19), and he is never mentioned again in the Old Testament.",
+        "Two places claim his grave. A small tomb on a hillside near Kadarim and Hukok in Upper Galilee has been honored as his since at least the 1100s, though it may be a local sheikh's grave. A domed shrine at Tuyserkan in western Iran is visited by both Muslims and Jews as his tomb.[^wikipedia-habakkuk]"
+      ],
+      "later": [
+        "Habakkuk 2:4 became one of the most quoted lines of the Old Testament. Paul uses it twice: “The righteous will live by faith” (Romans 1:17; Galatians 3:11). Hebrews quotes the wider passage, “He who is coming will come and will not delay. But My righteous one will live by faith” (Hebrews 10:37-38).",
+        "In Acts, Paul warns his hearers in Pisidian Antioch with Habakkuk 1:5: “Look, you scoffers, wonder and perish! For I am doing a work in your days that you would never believe, even if someone told you” (Acts 13:41). Habakkuk's hope that “the earth will be filled with the knowledge of the glory of the LORD as the waters cover the sea” (Habakkuk 2:14) echoes Isaiah 11:9."
+      ],
+      "outside": [
+        "No record outside the Bible names Habakkuk. The oldest commentary on his book is the Pesher Habakkuk, one of the first Dead Sea Scrolls found at Qumran. Copied in the later 1st century BC, it reads chapters 1 and 2 as being about its own community and a leader it calls the Teacher of Righteousness. It leaves out chapter 3, and no one knows for sure why.[^wikipedia-pesher-habakkuk][^wikipedia-book-of-habakkuk]",
+        "The rabbis of the Talmud said that Habakkuk summed up all the commandments in one: “the righteous will live by faith.”[^talmud-makkot-24a] Later legends grew around him. One says he was the son of the Shunammite woman whom Elisha raised, playing on the word “embrace” in 2 Kings 4:16. Another, in the Greek additions to Daniel called Bel and the Dragon, has an angel carry Habakkuk by his hair to Babylon to bring Daniel food in the lions' den.[^jewish-encyclopedia-habakkuk][^wikipedia-bel-and-the-dragon][^wikipedia-habakkuk]",
+        "Martin Luther read Habakkuk 2:4, through Paul, as teaching that people are made right with God by faith alone, a key idea of the Reformation.[^wikipedia-book-of-habakkuk]"
+      ],
+      "art": [
+        "Donatello carved a bald, gaunt marble Habakkuk for the bell tower of Florence Cathedral, finished about 1435. Florentines nicknamed it “Zuccone,” “big pumpkin,” and it now stands in the cathedral museum. In Rome, Gian Lorenzo Bernini's statue “Habakkuk and the Angel,” in the Chigi Chapel of Santa Maria del Popolo, shows the angel of the Daniel legend taking hold of the prophet to carry him to Babylon. In Brazil, Aleijadinho carved him in soapstone at Congonhas between 1800 and 1805.[^wikipedia-habakkuk]",
+        "Habakkuk 2:20 became the hymn “The Lord Is in His Holy Temple,” and William Cowper's hymn “Sometimes a Light Surprises” (1779) draws on the fig tree verses. Eastern Orthodox churches keep his feast on December 2.[^wikipedia-book-of-habakkuk][^wikipedia-habakkuk]"
+      ],
+      "questions": [
+        "Is it wrong to ask God “Why?” What does Habakkuk's book suggest?",
+        "What does it mean that “the righteous will live by faith” in Habakkuk, and how does Paul use the line?",
+        "Why might someone choose to rejoice in God when the fig tree does not bud?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet who argued with God",
+      "when-where": "Judah, about 609 to 597 BC",
+      "story": "“The righteous will live by faith”"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "3",
+          "label": "chapters: dialogue, five woes, a prayer",
+          "source": "wikipedia-book-of-habakkuk"
+        }
+      ],
+      "later": [
+        {
+          "value": "3",
+          "label": "New Testament quotes of Habakkuk 2:4",
+          "source": "wikipedia-book-of-habakkuk"
+        }
+      ],
+      "end": [
+        {
+          "value": "2",
+          "label": "places that claim his tomb",
+          "source": "wikipedia-habakkuk"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "The book never gives a date. Most scholars place it under Jehoiakim, 609 to 597 BC, but some put it a little earlier, about 612 BC, before Babylon had shown its full strength.[^wikipedia-book-of-habakkuk][^wikipedia-habakkuk]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Pesher Habakkuk, found in Qumran Cave 1 in 1947, is one of the first Dead Sea Scrolls ever found. It comments on Habakkuk line by line but stops at the end of chapter 2.[^wikipedia-pesher-habakkuk]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "The Talmud says Habakkuk boiled down all the commandments to one line: “the righteous will live by faith.” Paul builds on the same verse in Romans 1:17.[^talmud-makkot-24a]"
+      }
+    }
+  }
 }
