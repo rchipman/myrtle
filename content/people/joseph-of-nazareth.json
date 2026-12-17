@@ -29,12 +29,283 @@
       "text": "Elsewhere Jesus is called “the carpenter’s son.”",
       "certainty": "scripture",
       "refs": ["Matt 13:55"]
+    },
+    {
+      "text": "Luke says Joseph went up from Nazareth to Bethlehem with Mary for a census, because he was of the house and line of David.",
+      "certainty": "scripture",
+      "refs": ["Luke 2:4-5"],
+      "section": "when-where"
+    },
+    {
+      "text": "Nazareth lay about 6 km from Sepphoris, which the Romans destroyed in 4 BC and then rebuilt.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-saint-joseph", "wikipedia-nazareth"],
+      "section": "when-where"
+    },
+    {
+      "text": "The Greek word behind “carpenter,” tekton, is a general word for a builder or craftsman; early Christian writers took it to mean a worker in wood.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "role"
+    },
+    {
+      "text": "Some historians suggest Joseph and Jesus may have worked on the rebuilding of Sepphoris; others see them as ordinary village craftsmen.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "role"
+    },
+    {
+      "text": "Matthew names Joseph's father Jacob, while Luke calls Joseph the son of Heli; how the two lines fit together is disputed.",
+      "certainty": "debated",
+      "refs": ["Matt 1:16", "Luke 3:23"],
+      "sources": ["wikipedia-saint-joseph", "wikipedia-genealogy-of-jesus"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Two marriages",
+          "text": "Julius Africanus, quoted by Eusebius, explained the two fathers by a levirate marriage: one was Joseph's father by birth, the other by law.",
+          "sources": [
+            "eusebius-church-history-1-7",
+            "wikipedia-genealogy-of-jesus"
+          ]
+        },
+        {
+          "label": "Mary's line in Luke",
+          "text": "Others read Matthew as Joseph's legal line and Luke as Mary's line by blood.",
+          "sources": ["wikipedia-saint-joseph", "wikipedia-genealogy-of-jesus"]
+        },
+        {
+          "label": "Adoption",
+          "text": "Augustine suggested that Joseph had been adopted, so that he had a father by birth and a father by adoption.",
+          "sources": ["wikipedia-saint-joseph"]
+        }
+      ]
+    },
+    {
+      "text": "The Gospels name brothers and sisters of Jesus, and churches disagree about whether they were Joseph's children.",
+      "certainty": "debated",
+      "refs": ["Matt 13:55-56", "Mark 6:3"],
+      "sources": [
+        "wikipedia-mary-mother-of-jesus",
+        "wikipedia-perpetual-virginity-of-mary"
+      ],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Joseph and Mary's children",
+          "text": "Following Helvidius, many Protestants read them as children of Joseph and Mary born after Jesus.",
+          "sources": ["wikipedia-mary-mother-of-jesus"]
+        },
+        {
+          "label": "Joseph's earlier children",
+          "text": "Epiphanius and Eusebius saw them as Joseph's children by an earlier wife, still the Eastern Orthodox position; that tradition names her Salome.",
+          "sources": [
+            "wikipedia-saint-joseph",
+            "wikipedia-mary-mother-of-jesus"
+          ]
+        },
+        {
+          "label": "Cousins",
+          "text": "Jerome taught that they were cousins, still the Roman Catholic position.",
+          "sources": [
+            "wikipedia-mary-mother-of-jesus",
+            "wikipedia-perpetual-virginity-of-mary"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Joseph obeyed each of the four dreams Matthew records: to take Mary as his wife, to flee to Egypt, to return to Israel and to go to Galilee.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:20-24", "Matt 2:13-14", "Matt 2:19-21", "Matt 2:22-23"],
+      "section": "story"
+    },
+    {
+      "text": "Joseph and Mary presented Jesus at the temple, offering two birds, and went up to Jerusalem each year for Passover.",
+      "certainty": "scripture",
+      "refs": ["Luke 2:22-24", "Luke 2:41-42"],
+      "section": "story"
+    },
+    {
+      "text": "The Gospels record no words spoken by Joseph.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:24", "Luke 2:48"],
+      "section": "words"
+    },
+    {
+      "text": "Matthew's Joseph echoes the Joseph of Genesis: both have a father named Jacob, both receive dreams, and both go down to Egypt.",
+      "certainty": "consensus",
+      "refs": ["Matt 1:16", "Gen 37:5"],
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "character"
+    },
+    {
+      "text": "The New Testament does not record Joseph's death. He last appears when Jesus is twelve, and he is absent from the ministry and the cross.",
+      "certainty": "scripture",
+      "refs": ["Luke 2:41-51"],
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "end"
+    },
+    {
+      "text": "The Protoevangelium of James, written about AD 150, makes Joseph an old man when he takes Mary; the History of Joseph the Carpenter, from the 400s, says he was a widower of 90 and died at 111.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "end"
+    },
+    {
+      "text": "Joseph's main feast in the West is 19 March; Pius XII added Saint Joseph the Worker on 1 May in 1955.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "later"
+    },
+    {
+      "text": "Pius IX declared Joseph patron of the Universal Church in 1870, and John XXIII put his name into the Roman Canon of the Mass in 1962.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "later"
+    },
+    {
+      "text": "Joseph is honored as patron of a happy death, from the tradition that he died with Jesus and Mary beside him.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "later"
+    },
+    {
+      "text": "No record outside the New Testament and later Christian writings names Joseph.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "outside"
+    },
+    {
+      "text": "Most later art shows Joseph as an older, bearded man, often with a flowering staff, while the mosaics of Santa Maria Maggiore in Rome, from the 400s, show him young.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-saint-joseph"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Matt 1:18-2:23", "Luke 2:1-51"],
-    "people": ["jesus", "mary-mother-of-jesus", "david"],
-    "places": ["nazareth", "bethlehem", "egypt"]
+    "passages": [
+      "Matt 1:16",
+      "Matt 1:18-2:23",
+      "Luke 1:26-27",
+      "Luke 2:1-51",
+      "Luke 3:23",
+      "Luke 4:22",
+      "Matt 13:55",
+      "Mark 6:3",
+      "John 1:45",
+      "John 6:42"
+    ],
+    "people": [
+      "jesus",
+      "mary-mother-of-jesus",
+      "david",
+      "herod-the-great",
+      "gabriel",
+      "james-brother-of-jesus",
+      "joseph"
+    ],
+    "places": ["nazareth", "bethlehem", "egypt", "jerusalem", "galilee"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Joseph was the husband of Mary and the man who brought up Jesus. Matthew tells the story of Jesus's birth through his eyes: a righteous man who meant to end the engagement quietly, then took Mary as his wife after an angel spoke to him in a dream. He led his family to Egypt and back, settled in Nazareth and worked as a builder. The Gospels never give a single word he said, and he drops out of the story after Jesus turns twelve.[^wikipedia-saint-joseph]"
+      ],
+      "when-where": [
+        "Joseph lived at the turn of the eras, in the last years of Herod the Great and the first decades of the first century AD. He was a man of Nazareth, a small village in the hills of Galilee. Luke says he went to Bethlehem, “the city of David,” because he “was from the house and line of David” (Luke 2:4), and Jesus was born there.",
+        "Nazareth lay about 6 km from Sepphoris, a city the Romans destroyed in 4 BC and then rebuilt, so in Joseph's working years there was a building site an hour's walk away.[^wikipedia-saint-joseph][^wikipedia-nazareth]"
+      ],
+      "family": [
+        "Joseph was “of the house of David” (Luke 1:27), and the angel in Matthew calls him “Joseph, son of David” (Matthew 1:20). His father is Jacob in Matthew and Heli in Luke, and Christians have explained the difference in several ways since at least the third century.[^wikipedia-genealogy-of-jesus][^eusebius-church-history-1-7]",
+        "Mary was “pledged in marriage to Joseph” when she was found to be with child (Matthew 1:18). Joseph named the boy Jesus, and the people of Nazareth called Jesus “the son of Joseph” (Luke 4:22). Mark and Matthew name four brothers, James, Joses, Judas and Simon, and mention sisters (Mark 6:3). Whether these were Joseph's children by Mary, his children by an earlier wife, or cousins is still debated between churches.[^wikipedia-mary-mother-of-jesus][^wikipedia-saint-joseph]"
+      ],
+      "role": [
+        "Joseph was a tekton. Matthew has the townspeople ask, “Isn’t this the carpenter’s son?” (Matthew 13:55). The Greek word is a general one for a builder or craftsman, and early Christian writers took it to mean woodwork: Justin Martyr says Jesus made yokes and ploughs.[^wikipedia-saint-joseph]",
+        "Some historians have pictured Joseph working on the rebuilding of nearby Sepphoris; others think he was a village craftsman who made what his neighbours needed.[^wikipedia-saint-joseph] His larger role in the Gospels is as the legal father who gives Jesus his place in David's line."
+      ],
+      "story": [
+        "When Joseph found that Mary was expecting a child, he was “unwilling to disgrace her publicly,” so “he resolved to divorce her quietly” (Matthew 1:19). An angel told him in a dream, “do not be afraid to embrace Mary as your wife” (Matthew 1:20). When he woke, he “embraced Mary as his wife” (Matthew 1:24).",
+        "Luke says Joseph took Mary to Bethlehem for a census, where she gave birth and laid the baby in a manger, and the shepherds “found Mary and Joseph and the Baby” (Luke 2:16). When the time of purification was complete, the couple presented Jesus at the temple with a sacrifice of birds: “A pair of turtledoves or two young pigeons” (Luke 2:24), the offering the Law allowed for families who could not afford a lamb.",
+        "In Matthew, after the Magi left, an angel woke Joseph again: “Take the Child and His mother and flee to Egypt” (Matthew 2:13). He “took the Child and His mother by night” and went (Matthew 2:14). After Herod died, a third dream sent him back to Israel, and a fourth, with Herod's son Archelaus ruling Judea, turned him north to Nazareth in Galilee (Matthew 2:19-23).",
+        "The last scene is Passover in Jerusalem when Jesus was twelve. On the way home his parents found he was missing and searched for three days before finding him in the temple courts. Mary said, “Your father and I have been anxiously searching for You.” Jesus answered, “Did you not know that I had to be in My Father’s house?” (Luke 2:48-49). He went home to Nazareth “and was obedient to them” (Luke 2:51)."
+      ],
+      "words": [
+        "Joseph never speaks in the Gospels. Matthew tells what he decided, what he dreamed and what he did, and each time the action follows the dream without comment: “So he got up” (Matthew 2:14).",
+        "The nearest thing to his voice is Mary's line in the temple, “Your father and I have been anxiously searching for You” (Luke 2:48), and the crowd who knew Jesus only as “the son of Joseph” (John 6:42)."
+      ],
+      "character": [
+        "Matthew calls Joseph “a righteous man” (Matthew 1:19), and shows that righteousness as mercy: he had the right to shame Mary in public and chose not to. He is quick to obey, slow to speak, and he protects the child and his mother at the cost of exile.",
+        "Readers have long noticed that Matthew's Joseph mirrors the Joseph of Genesis. Both have a father named Jacob, both are men of dreams, and both go down to Egypt and so save their family.[^wikipedia-saint-joseph]"
+      ],
+      "allies-rivals": [
+        "Joseph's enemy was King Herod, who was “going to search for the Child to kill Him” (Matthew 2:13). Then came Herod's son Archelaus. Joseph was afraid of him and kept out of Judea (Matthew 2:22).",
+        "His help came from angels in his dreams. In Luke, old Simeon blessed the child in the temple, and “The Child’s father and mother were amazed” (Luke 2:33)."
+      ],
+      "end": [
+        "The Bible does not say when or how Joseph died. He is not at the wedding at Cana, in the ministry, or at the cross, where Jesus gives his mother into the care of the beloved disciple (John 19:26-27), and most readers have concluded that Joseph had died by then.[^wikipedia-saint-joseph]",
+        "Later writings filled the gap. The Protoevangelium of James, from the middle of the 100s, makes him an old man when he takes Mary, and the History of Joseph the Carpenter, from the 400s, says he was a widower of 90 and died at 111 with Jesus and Mary beside him.[^wikipedia-saint-joseph]"
+      ],
+      "later": [
+        "In the West 19 March has been his feast since about the 900s. Pius IX named him patron of the Universal Church in 1870, Pius XII added the feast of Saint Joseph the Worker on 1 May in 1955, and John XXIII put his name into the Roman Canon of the Mass in 1962.[^wikipedia-saint-joseph]",
+        "Pope Francis marked 150 years since 1870 with the letter Patris corde and a Year of Saint Joseph from December 2020. Joseph is patron of fathers, families, workers and a happy death, and countless churches, towns and people bear his name.[^wikipedia-saint-joseph]"
+      ],
+      "outside": [
+        "No inscription or record outside the New Testament names Joseph. All else we are told about him comes from later Christian books such as the Protoevangelium of James and the History of Joseph the Carpenter, which most historians do not treat as history.[^wikipedia-saint-joseph]",
+        "Archaeology does fill in his world. Nazareth was a small farming village, and the rebuilt city of Sepphoris lay about 6 km away.[^wikipedia-nazareth][^wikipedia-saint-joseph]"
+      ],
+      "art": [
+        "In the mosaics of Santa Maria Maggiore in Rome, from the 400s, Joseph is young. Most later art follows the legends and shows him older, bearded and often a little apart in nativity scenes. His staff bursts into flower, from the Protoevangelium's story of how he was chosen as Mary's husband, and he often carries lilies.[^wikipedia-saint-joseph]",
+        "Well-known works include Rembrandt's “Joseph's Dream,” Perugino's “Marriage of the Virgin” and Guido Reni's “Saint Joseph with the Infant Jesus.” Spanish and Mexican painters of the 1600s made him younger and stronger, often holding the child.[^wikipedia-saint-joseph]"
+      ],
+      "questions": [
+        "Joseph had every right to end the engagement in public, and chose to do it quietly. What does his choice say about how justice and mercy fit together?",
+        "Joseph never says a word in the Gospels, yet he acts at every turn. What can a silent person teach about faith?",
+        "Joseph brought up a son who was not his by birth. What does his story say to adoptive and stepparents today?"
+      ]
+    },
+    "hover": {
+      "role": "Husband of Mary, a builder",
+      "when-where": "Nazareth, late first century BC",
+      "story": "Took Mary as his wife after a dream"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "4",
+          "label": "dreams Matthew says guided him",
+          "source": "wikipedia-saint-joseph"
+        }
+      ],
+      "end": [
+        {
+          "value": "111",
+          "label": "his age at death in a legend from the 400s",
+          "source": "wikipedia-saint-joseph"
+        }
+      ],
+      "later": [
+        {
+          "value": "1870",
+          "label": "year he was named patron of the Universal Church",
+          "source": "wikipedia-saint-joseph"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "did-you-know",
+        "text": "Matthew's Joseph shares a lot with the Joseph of Genesis: a father named Jacob, dreams from God and a journey down to Egypt.[^wikipedia-saint-joseph]"
+      },
+      "family": {
+        "kind": "in-dispute",
+        "text": "Matthew names Joseph's father Jacob, and Luke names him Heli. Explanations include a levirate marriage, Mary's line in Luke and an adoption, and none has won everyone over.[^wikipedia-genealogy-of-jesus][^eusebius-church-history-1-7]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "The flowering staff Joseph often holds comes from the Protoevangelium of James, which tells how his rod marked him out as the man chosen for Mary.[^wikipedia-saint-joseph]"
+      }
+    }
+  }
 }
