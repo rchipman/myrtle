@@ -57,13 +57,24 @@ export function OutsidePicture({
   );
 }
 
+/** A credit that already ends "via <source>" (131 world-event credits do)
+ *  loses it, since the caption links the source itself. */
+function withoutVia(credit: string, source: string) {
+  const tail = `, via ${source}`;
+  const c = credit.trim().replace(/\.$/, "");
+  return c.toLowerCase().endsWith(tail.toLowerCase())
+    ? c.slice(0, -tail.length)
+    : credit;
+}
+
 /** An outside picture's museum label, credit and source, as its caption says them. */
 export function PictureCredit({ img }: { img: BookArtImage }) {
   return (
     <ArtSwap img={img}>
       {(pic) => (
         <>
-          <span className="text-ink">{pic.title}.</span> {pic.credit}, via{" "}
+          <span className="text-ink">{pic.title}.</span>{" "}
+          {withoutVia(pic.credit, sourceName(pic.sourceUrl))}, via{" "}
           <a
             href={pic.sourceUrl}
             className="link-underline hover:text-ink"
