@@ -1,20 +1,14 @@
 {
   "content/books/1-samuel/book.json#342ff8780e": {
     "sentence": "Donald Redford argued it has too many details from later times to have been put together in the 11th century BC.",
-    "names": [
-      "Redford"
-    ],
+    "names": ["Redford"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-books-of-samuel"
-    ],
+    "sources": ["wikipedia-books-of-samuel"],
     "note": "Wikipedia Books of Samuel, Historicity: 'According to Donald Redford, the Books of Samuel exhibit too many anachronisms to have been compiled in the 11th century BCE' (Redford 1992 p.305)."
   },
   "content/books/1-samuel/ideas/david-and-goliath.json#328d147ff1": {
     "sentence": "Rashi and the Aramaic Targum read Elhanan as another name for David himself.",
-    "names": [
-      "Rashi"
-    ],
+    "names": ["Rashi"],
     "verdict": "ok",
     "sources": [
       "sefaria-rashi-on-ii-samuel-21-19",
@@ -24,34 +18,21 @@
   },
   "content/books/1-samuel/ideas/david-and-goliath.json#942d83535d": {
     "sentence": "Nadav Naaman has suggested it was Philistine and later Canaanite, and Israel Finkelstein links it to an early northern Israelite kingdom.",
-    "names": [
-      "Finkelstein"
-    ],
+    "names": ["Finkelstein"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-khirbet-qeiyafa"
-    ],
+    "sources": ["wikipedia-khirbet-qeiyafa"],
     "note": "Wikipedia Khirbet Qeiyafa: Na'aman associates it with Philistine Gath; 'Nadav Na'aman and Ido Koch held that the ruins were Canaanite'; Finkelstein and Fantalkin: affiliation with 'an early north Israelite entity... seems to us the more attractive one'."
   },
   "content/books/1-samuel/ideas/david-and-goliath.json#dcbf2684ca": {
     "sentence": "The excavator Yosef Garfinkel dates Qeiyafa to about 1000 BC, identifies it with Shaaraim of 1 Samuel 17:52 and sees it as a Judean town from the time of David.",
-    "names": [
-      "Garfinkel"
-    ],
+    "names": ["Garfinkel"],
     "verdict": "ok",
-    "sources": [
-      "qeiyafa-huji-site",
-      "wikipedia-khirbet-qeiyafa"
-    ],
+    "sources": ["qeiyafa-huji-site", "wikipedia-khirbet-qeiyafa"],
     "note": "Wikipedia Khirbet Qeiyafa: Garfinkel refined the date to ca. 1000-975 BCE; 'The two excavators, Yosef Garfinkel and Saar Ganor, have identified the site with Sha'arayim'; Garfinkel suggests a Judean city in David and Solomon's reign. HUJI project site: central authority in Judah in the early 10th century BC, the time of King David."
   },
   "content/books/1-samuel/ideas/david-and-goliath.json#df8ba8f5f7": {
     "sentence": "William Dever and Amihai Mazar argue that Saul, David and Solomon were real kings of a real kingdom, though smaller than the Bible's picture, while Finkelstein doubts the Bible's great united kingdom.",
-    "names": [
-      "Dever",
-      "Mazar",
-      "Finkelstein"
-    ],
+    "names": ["Dever", "Mazar", "Finkelstein"],
     "verdict": "ok",
     "sources": [
       "dever-2021-jjar-solomon",
@@ -62,13 +43,9 @@
   },
   "content/books/1-samuel/ideas/david-and-goliath.json#fdc41ed5d0": {
     "sentence": "Aren Maeir, who led the dig, said it shows the story reflects the culture of that time.",
-    "names": [
-      "Maeir"
-    ],
+    "names": ["Maeir"],
     "verdict": "fixed",
-    "sources": [
-      "ap-2005-goliath-shard"
-    ],
+    "sources": ["ap-2005-goliath-shard"],
     "note": "Earlier writer (7581ed20) reworded and cited the AP story; checked now: AP via NBC News calls Maeir director of the excavation and quotes him: the story reflects the cultural reality of the time.",
     "verified": {
       "ok": true,
@@ -77,102 +54,63 @@
   },
   "content/books/1-samuel/ideas/ebenezer.json#7d8330ec79": {
     "sentence": "Medieval commentators such as Rashi and David Kimhi pictured Dagon as half man and half fish, because the Hebrew word dag means fish.",
-    "names": [
-      "Rashi",
-      "Kimhi"
-    ],
+    "names": ["Rashi", "Kimhi"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-dagon"
-    ],
+    "sources": ["wikipedia-dagon"],
     "note": "Wikipedia Dagon, Fish-god interpretation: Rashi wrote 'The idol was made in the form of a fish' on 1 Sam 5:2; David Kimhi: 'Dagon, from his navel down, had the form of a fish (whence his name, Dagon)'; the fish etymology is late and incorrect."
   },
   "content/books/1-samuel/ideas/hannahs-prayer.json#01bebd6f6a": {
     "sentence": "Stanley Cook wrote that the explanation of the name is really only fitting for Saul.",
-    "names": [
-      "Cook"
-    ],
+    "names": ["Cook"],
     "verdict": "ok",
-    "sources": [
-      "cook-britannica-1911-samuel"
-    ],
+    "sources": ["cook-britannica-1911-samuel"],
     "note": "Wikisource, Cook, EB1911 Samuel: 'the interpretation of the passage is really only appropriate to Saul (the asked one)'."
   },
   "content/books/1-samuel/ideas/hannahs-prayer.json#4736beff49": {
     "sentence": "Keil and Delitzsch, and the Cambridge Bible, take Samuel to mean something like heard of God.",
-    "names": [
-      "Keil",
-      "Delitzsch"
-    ],
+    "names": ["Keil", "Delitzsch"],
     "verdict": "ok",
-    "sources": [
-      "keil-delitzsch-1-samuel-1",
-      "cambridge-bible-1-samuel-1"
-    ],
+    "sources": ["keil-delitzsch-1-samuel-1", "cambridge-bible-1-samuel-1"],
     "note": "BibleHub K-D 1 Sam 1:20: name formed from 'heard of God', the words 'because I have asked him' are not an etymological explanation. Cambridge Bible 1 Sam 1:20: of three explanations, 'Heard of God' is the most probable."
   },
   "content/books/1-samuel/ideas/hannahs-prayer.json#a3c0b6ec94": {
     "sentence": "In the Talmud, Rabbi Elazar notes that Hannah is the first person in the Bible to call God the LORD of Hosts, a title used many times in Samuel and the prophets (1 Sam 1:11).",
-    "names": [
-      "Elazar"
-    ],
+    "names": ["Elazar"],
     "verdict": "ok",
-    "sources": [
-      "talmud-berakhot-31a-b"
-    ],
+    "sources": ["talmud-berakhot-31a-b"],
     "note": "Sefaria Berakhot 31b (Davidson): 'Rabbi Elazar said: From the day that the Holy One... created His world, there was no person who called the Holy One... Lord of Hosts until Hannah came and called Him Lord of Hosts' (1 Sam 1:11)."
   },
   "content/books/1-samuel/ideas/hannahs-song.json#6174f32a92": {
     "sentence": "Kirkpatrick replied that the wish for a king was already in the air in Hannah's time.",
-    "names": [
-      "Kirkpatrick"
-    ],
+    "names": ["Kirkpatrick"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-song-of-hannah"
-    ],
+    "sources": ["wikipedia-song-of-hannah"],
     "note": "Wikipedia Song of Hannah: Kirkpatrick argues verse 10's king does not imply a late date: 'the desire for a king was probably taking definite shape in the popular mind'. Footnote added."
   },
   "content/books/1-samuel/ideas/hannahs-song.json#c0593c2b33": {
     "sentence": "Walter Brueggemann suggests that the song introduces a major theme of the whole book of Samuel: God's power and willingness to step in and turn things around.",
-    "names": [
-      "Brueggemann"
-    ],
+    "names": ["Brueggemann"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-song-of-hannah"
-    ],
+    "sources": ["wikipedia-song-of-hannah"],
     "note": "Wikipedia Song of Hannah: 'Walter Brueggemann suggests that the Song of Hannah paves the way for a major theme of the Book of Samuel, the power and willingness of Yahweh to intrude, intervene and invert.' Footnote added."
   },
   "content/books/1-samuel/ideas/jonathan-and-david.json#b3a52bc9f0": {
     "sentence": "Some scholars and writers see romantic or homoerotic elements in the story, a strand Anthony Heacock traces back to Peter Abelard in the twelfth century.",
-    "names": [
-      "Heacock"
-    ],
+    "names": ["Heacock"],
     "verdict": "ok",
-    "sources": [
-      "heacock-2011-jonathan-loved-david"
-    ],
+    "sources": ["heacock-2011-jonathan-loved-david"],
     "note": "Same Heacock passage: Abelard's twelfth-century Planctus appears to express homoerotic desire; the book reads homoerotic elements in the story."
   },
   "content/books/1-samuel/ideas/jonathan-and-david.json#cca6b1e3b9": {
     "sentence": "Some writers and scholars have seen a romantic or sexual side to it, and Anthony Heacock finds hints of this as early as Peter Abelard's twelfth-century lament for Jonathan.",
-    "names": [
-      "Heacock"
-    ],
+    "names": ["Heacock"],
     "verdict": "ok",
-    "sources": [
-      "heacock-2011-jonathan-loved-david"
-    ],
+    "sources": ["heacock-2011-jonathan-loved-david"],
     "note": "Heacock 2011 (SBL PDF): 'twelfth-century theologian and philosopher Abelard's Planctus David super Saul et Ionatha appears to express homoerotic desire under the safe guise of friendship'."
   },
   "content/books/1-samuel/ideas/obedience-is-better-than-sacrifice.json#246f4355c8": {
     "sentence": "Augustine called wars waged at God's command righteous, Thomas Aquinas held that God may justly order any death, and John Calvin said the nations of Canaan perished justly.",
-    "names": [
-      "Augustine",
-      "Aquinas",
-      "Calvin"
-    ],
+    "names": ["Augustine", "Aquinas", "Calvin"],
     "verdict": "ok",
     "sources": [
       "augustine-contra-faustum-22",
@@ -183,72 +121,44 @@
   },
   "content/books/1-samuel/ideas/obedience-is-better-than-sacrifice.json#294a53ac30": {
     "sentence": "Samson Raphael Hirsch read the command as blotting out the glorified memory of Amalek's violence, and many Hasidic teachers read it as a spiritual war.",
-    "names": [
-      "Hirsch"
-    ],
+    "names": ["Hirsch"],
     "verdict": "ok",
-    "sources": [
-      "hirsch-exodus-17-14",
-      "wikipedia-amalek"
-    ],
+    "sources": ["hirsch-exodus-17-14", "wikipedia-amalek"],
     "note": "Sefaria Rav Hirsch Ex 17:14: 'It is not Amalek who is so pernicious... but zekher Amalek, the glorifying of the memory of Amalek'. Wikipedia Amalek: Zohar reads Amalek as the evil inclination; Yehudah Aryeh Leib Alter (Hasidic) read the command as inner hatred without physical action."
   },
   "content/books/1-samuel/ideas/obedience-is-better-than-sacrifice.json#56558894ab": {
     "sentence": "Ada Taggar-Cohen notes that commands like this were known elsewhere in the ancient Near East.",
-    "names": [
-      "Taggar-Cohen"
-    ],
+    "names": ["Taggar-Cohen"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-amalek"
-    ],
+    "sources": ["wikipedia-amalek"],
     "note": "Wikipedia Amalek: 'According to Ada Taggar-Cohen of Doshisha University, herem commands were not uncommon in the ancient Near East' (citing her TheTorah.com essay). wikipedia-amalek is in the file's claim; footnote added to the paragraph."
   },
   "content/books/1-samuel/ideas/obedience-is-better-than-sacrifice.json#58163da343": {
     "sentence": "Paul Copan and Matthew Flannagan argue that total destruction was a standard way of boasting about war in the ancient Near East, as Kenneth Kitchen and K.",
-    "names": [
-      "Copan",
-      "Flannagan",
-      "Kitchen"
-    ],
+    "names": ["Copan", "Flannagan", "Kitchen"],
     "verdict": "ok",
-    "sources": [
-      "copan-flannagan-crj-genocide"
-    ],
+    "sources": ["copan-flannagan-crj-genocide"],
     "note": "Equip (CRJ) Copan and Flannagan: 'utterly destroyed bravado was common in ancient Near Eastern war texts'; scholars '(K. Lawson Younger, Kenneth Kitchen) have recognized the pervasive use of hyperbolic language, boasting about total destruction'; 'the Amalekites were far from destroyed'."
   },
   "content/books/1-samuel/ideas/obedience-is-better-than-sacrifice.json#6878c0ad63": {
     "sentence": "Maimonides taught that even the war against Amalek had to begin with an offer of peace.",
-    "names": [
-      "Maimonides"
-    ],
+    "names": ["Maimonides"],
     "verdict": "ok",
-    "sources": [
-      "maimonides-kings-and-wars-6-4"
-    ],
+    "sources": ["maimonides-kings-and-wars-6-4"],
     "note": "Sefaria MT Kings and Wars 6:4: 'if either the seven nations or Amalek refuse to accept a peaceful settlement, not one soul...'; 'we can infer that a peaceful settlement was offered'."
   },
   "content/books/1-samuel/ideas/obedience-is-better-than-sacrifice.json#aaae0bcecc": {
     "sentence": "Marc Zvi Brettler calls killing even the youngest children morally abhorrent, and Gili Kugler names the ban a sacred genocide.",
-    "names": [
-      "Brettler"
-    ],
+    "names": ["Brettler"],
     "verdict": "ok",
-    "sources": [
-      "brettler-duke-2024-amalek"
-    ],
+    "sources": ["brettler-duke-2024-amalek"],
     "note": "Duke, Brettler 2024: 'Such genocide, including even the youngest of children, is morally abhorrent'; note: 'the term sacred genocide for the herem used in Gili Kugler, Metaphysical Hatred and Sacred Genocide (2021)'."
   },
   "content/books/1-samuel/ideas/the-glory-has-departed.json#5854520150": {
     "sentence": "Aren Maeir and Louise Hitchcock describe the newcomers as mixed seafaring groups, and the same DNA study found their trace diluted by the local population within two centuries.",
-    "names": [
-      "Maeir"
-    ],
+    "names": ["Maeir"],
     "verdict": "fixed",
-    "sources": [
-      "archaeology-2022-philistine-age",
-      "wikipedia-philistines"
-    ],
+    "sources": ["archaeology-2022-philistine-age", "wikipedia-philistines"],
     "note": "Wikipedia did not back Hitchcock. Added Archaeology magazine (Ben Zion 2022): Maeir and Hitchcock propose migrating populations who formed opportunistic pirate tribes that roamed the Mediterranean; multiethnic. Wikipedia: DNA trace diluted in about two centuries.",
     "verified": {
       "ok": true,
@@ -257,14 +167,9 @@
   },
   "content/books/1-samuel/ideas/the-glory-has-departed.json#70951dcd04": {
     "sentence": "Within two centuries that trace had faded into the local population, and Aren Maeir and others describe the newcomers as mixed groups from the start.",
-    "names": [
-      "Maeir"
-    ],
+    "names": ["Maeir"],
     "verdict": "fixed",
-    "sources": [
-      "archaeology-2022-philistine-age",
-      "wikipedia-philistines"
-    ],
+    "sources": ["archaeology-2022-philistine-age", "wikipedia-philistines"],
     "note": "Had no source naming Maeir. Added Archaeology magazine (Ben Zion 2022): Maeir and colleagues see the Philistines as an eclectic and multiethnic group of migrants. Wikipedia Philistines: European markers diluted within two centuries.",
     "verified": {
       "ok": true,
@@ -273,13 +178,9 @@
   },
   "content/books/1-samuel/ideas/the-lord-looks-at-the-heart.json#8b44b14a90": {
     "sentence": "Driver, think the longer Hebrew story came first, and the shorter Greek one, or the Hebrew text behind it, left out parts to smooth over things that seemed not to fit.",
-    "names": [
-      "Driver"
-    ],
+    "names": ["Driver"],
     "verdict": "fixed",
-    "sources": [
-      "net-note-1-samuel-17"
-    ],
+    "sources": ["net-note-1-samuel-17"],
     "note": "Line said the Greek translators left parts out; NET note says the shorter Greek text or the Hebrew text behind it harmonized the longer version. Reworded to say that.",
     "verified": {
       "ok": true,
@@ -288,13 +189,9 @@
   },
   "content/books/1-samuel/ideas/the-lord-looks-at-the-heart.json#b97ae04262": {
     "sentence": "Others, such as Julius Wellhausen and S.",
-    "names": [
-      "Wellhausen"
-    ],
+    "names": ["Wellhausen"],
     "verdict": "fixed",
-    "sources": [
-      "net-note-1-samuel-17"
-    ],
+    "sources": ["net-note-1-samuel-17"],
     "note": "First half of the Wellhausen/Driver sentence. NET note on 1 Sam 17:1: Wellhausen and Driver conclude the shorter Greek text (or the Hebrew behind it) reflects an attempt to harmonize alleged inconsistencies in the longer version.",
     "verified": {
       "ok": true,
@@ -303,24 +200,16 @@
   },
   "content/books/1-samuel/ideas/the-medium-of-endor.json#3a1f727abe": {
     "sentence": "Origen argued that Samuel himself was really raised.",
-    "names": [
-      "Origen"
-    ],
+    "names": ["Origen"],
     "verdict": "ok",
-    "sources": [
-      "greer-mitchell-belly-myther"
-    ],
+    "sources": ["greer-mitchell-belly-myther"],
     "note": "Greer and Mitchell (SBL PDF, opened): 'Origen, who argues that Samuel really was raised by her'; Origen insists it was really the soul of Samuel that came up."
   },
   "content/books/1-samuel/ideas/the-medium-of-endor.json#8b71402107": {
     "sentence": "The Talmud and Midrash also take it as Samuel, and Joyce Baldwin notes that the woman's fright suggests this was an extraordinary event she did not control.",
-    "names": [
-      "Baldwin"
-    ],
+    "names": ["Baldwin"],
     "verdict": "fixed",
-    "sources": [
-      "wikipedia-witch-of-endor"
-    ],
+    "sources": ["wikipedia-witch-of-endor"],
     "note": "Baldwin was said to see God acting; Wikipedia quotes Baldwin (1989): an extraordinary event for her, frightening, she was not in control. Reworded to that. Same page: Talmud and Midrash hold Samuel could be summoned.",
     "verified": {
       "ok": true,
@@ -329,24 +218,16 @@
   },
   "content/books/1-samuel/ideas/the-medium-of-endor.json#97ce139981": {
     "sentence": "Eustathius of Antioch answered Origen that a demon took Samuel's form.",
-    "names": [
-      "Origen"
-    ],
+    "names": ["Origen"],
     "verdict": "ok",
-    "sources": [
-      "greer-mitchell-belly-myther"
-    ],
+    "sources": ["greer-mitchell-belly-myther"],
     "note": "Greer and Mitchell: Eustathius's treatise On the Belly-Myther, Against Origen refutes Origen; the 'Samuel' who appeared was the demon itself impersonating the holy man."
   },
   "content/books/1-samuel/ideas/the-medium-of-endor.json#9a28a434e8": {
     "sentence": "Rashi, quoting an old midrash, says the woman screamed because Samuel came up upright, not in the way the dead usually rose, out of honor for Saul.",
-    "names": [
-      "Rashi"
-    ],
+    "names": ["Rashi"],
     "verdict": "fixed",
-    "sources": [
-      "sefaria-rashi-on-i-samuel-28-12"
-    ],
+    "sources": ["sefaria-rashi-on-i-samuel-28-12"],
     "note": "Rashi (Sefaria, Metsudah) says she screamed because he rose not in the usual manner, head up rather than feet up, in honor of Saul (Tanchuma / Vayikra Rabbah). 'So she guessed it was the king' is Radak in the footnote, not Rashi: replaced with 'out of honor for Saul', added footnote.",
     "verified": {
       "ok": true,
@@ -355,165 +236,107 @@
   },
   "content/books/1-samuel/ideas/the-medium-of-endor.json#eff6bd9601": {
     "sentence": "Martin Luther called it the devil's ghost, and John Calvin said it was not the real Samuel but a specter.",
-    "names": [
-      "Luther",
-      "Calvin"
-    ],
+    "names": ["Luther", "Calvin"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-witch-of-endor"
-    ],
+    "sources": ["wikipedia-witch-of-endor"],
     "note": "Wikipedia Witch of Endor: Luther read it as 'the Devil's ghost'; Calvin: 'it was not the real Samuel, but a spectre.'"
   },
   "content/books/1-samuel/reception.json#07be004201": {
     "sentence": "John Calvin, as quoted in Witch of Endor (Wikipedia)",
-    "names": [
-      "Calvin"
-    ],
+    "names": ["Calvin"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-witch-of-endor"
-    ],
+    "sources": ["wikipedia-witch-of-endor"],
     "note": "Locator for a Calvin quote; Wikipedia Witch of Endor does quote Calvin: 'it was not the real Samuel, but a spectre.'"
   },
   "content/books/1-samuel/reception.json#6107894cc5": {
     "sentence": "Its excavators, Yosef Garfinkel and Saar Ganor, date it to about 1000 BC and call it a town of David's kingdom.",
-    "names": [
-      "Garfinkel"
-    ],
+    "names": ["Garfinkel"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-khirbet-qeiyafa"
-    ],
+    "sources": ["wikipedia-khirbet-qeiyafa"],
     "note": "Wikipedia Khirbet Qeiyafa: Garfinkel and Ganor date it 1050-970 BCE, Garfinkel later 1000-975; a Judean city in the reign of David and Solomon."
   },
   "content/books/1-samuel/reception.json#629516b9ff": {
     "sentence": "Yoma 22b (William Davidson tr.)",
-    "names": [
-      "Davidson"
-    ],
+    "names": ["Davidson"],
     "verdict": "not-a-scholar",
-    "sources": [
-      "talmud-yoma-22b"
-    ],
+    "sources": ["talmud-yoma-22b"],
     "note": "Citation locator for a Talmud quote (translation edition name), not a claim about a scholar."
   },
   "content/books/1-samuel/reception.json#9ecc1f505a": {
     "sentence": "Maimonides counted the commands about Amalek in his code of Jewish law.",
-    "names": [
-      "Maimonides"
-    ],
+    "names": ["Maimonides"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-amalek"
-    ],
+    "sources": ["wikipedia-amalek"],
     "note": "Wikipedia Amalek: Maimonides derived three commandments related to Amalek (#59, #188, #189 in his list)."
   },
   "content/books/1-samuel/reception.json#a052f511c3": {
     "sentence": "Rashi explains that Samuel rose at Endor in an unusual way, upright, out of honor for Saul.",
-    "names": [
-      "Rashi"
-    ],
+    "names": ["Rashi"],
     "verdict": "ok",
-    "sources": [
-      "sefaria-rashi-on-i-samuel-28-12"
-    ],
+    "sources": ["sefaria-rashi-on-i-samuel-28-12"],
     "note": "Rashi on 1 Sam 28:12 (Sefaria): Samuel rose head upward, not in the usual manner, in honor of Saul."
   },
   "content/books/1-samuel/reception.json#aaa7fa331a": {
     "sentence": "Most Christian teachers, from Augustine to Calvin, read the command against Amalek as real history, according to the scholar Christian Hofreiter.",
-    "names": [
-      "Augustine",
-      "Calvin"
-    ],
+    "names": ["Augustine", "Calvin"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-amalek"
-    ],
+    "sources": ["wikipedia-amalek"],
     "note": "Wikipedia Amalek, per Christian Hofreiter: almost all Christian authorities read the herem passages literally; Augustine, Aquinas and Calvin defended a literal reading."
   },
   "content/books/1-samuel/reception.json#cb4b4cab78": {
     "sentence": "Israel Finkelstein and others question that and suggest a longer date range or a different owner.",
-    "names": [
-      "Finkelstein"
-    ],
+    "names": ["Finkelstein"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-khirbet-qeiyafa"
-    ],
+    "sources": ["wikipedia-khirbet-qeiyafa"],
     "note": "Wikipedia Khirbet Qeiyafa: Finkelstein and associates criticise it; Finkelstein 1050-915 BCE; Finkelstein and Fantalkin a north Israelite entity; Na'aman Canaanite or Philistine."
   },
   "content/books/1-samuel/reception.json#cdf9167e10": {
     "sentence": "Martin Luther and John Calvin",
-    "names": [
-      "Luther",
-      "Calvin"
-    ],
+    "names": ["Luther", "Calvin"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "'who' heading that is only names; the entry's text lines are checked separately."
   },
   "content/books/1-samuel/reception.json#db0c4e1ab0": {
     "sentence": "Rashi and Maimonides",
-    "names": [
-      "Rashi",
-      "Maimonides"
-    ],
+    "names": ["Rashi", "Maimonides"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "'who' heading that is only names; the entry's text lines are checked separately."
   },
   "content/books/1-samuel/reception.json#e00783897f": {
     "sentence": "Many rabbis, Maimonides among them, ruled that the command belongs only to a king or an organized community, never to one person acting alone.",
-    "names": [
-      "Maimonides"
-    ],
+    "names": ["Maimonides"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-amalek"
-    ],
+    "sources": ["wikipedia-amalek"],
     "note": "Wikipedia Amalek: many rabbinic authorities such as Maimonides ruled the commandment applies only to a Jewish king or organized community, not an individual."
   },
   "content/books/1-samuel/reception.json#f474d1b36b": {
     "sentence": "Origen and Eustathius of Antioch",
-    "names": [
-      "Origen"
-    ],
+    "names": ["Origen"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "'who' heading that is only names; the entry's text lines are checked separately."
   },
   "content/books/1-samuel/reception.json#f715b1af5b": {
     "sentence": "John Calvin said it was a spectre.",
-    "names": [
-      "Calvin"
-    ],
+    "names": ["Calvin"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-witch-of-endor"
-    ],
+    "sources": ["wikipedia-witch-of-endor"],
     "note": "Wikipedia Witch of Endor: Calvin: 'it was not the real Samuel, but a spectre.'"
   },
   "content/books/1-samuel/reception.json#faefff4a0b": {
     "sentence": "Origen read the story as written: Samuel really came up and spoke.",
-    "names": [
-      "Origen"
-    ],
+    "names": ["Origen"],
     "verdict": "ok",
-    "sources": [
-      "greer-mitchell-belly-myther"
-    ],
+    "sources": ["greer-mitchell-belly-myther"],
     "note": "Greer and Mitchell: Origen argues Samuel really was raised; insists it was really Samuel's soul that came up."
   },
   "content/books/1-samuel/reception.json#ffe7c1ce43": {
     "sentence": "Martin Luther, who believed the dead were not awake, called the figure the Devil's ghost.",
-    "names": [
-      "Luther"
-    ],
+    "names": ["Luther"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-witch-of-endor"
-    ],
+    "sources": ["wikipedia-witch-of-endor"],
     "note": "Wikipedia Witch of Endor: Luther believed the dead were unconscious and read it as 'the Devil's ghost'."
   }
 }

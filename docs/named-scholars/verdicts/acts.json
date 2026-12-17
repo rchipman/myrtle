@@ -1,14 +1,9 @@
 {
   "content/books/acts/book.json#e0a222f732": {
     "sentence": "Irenaeus, writing about AD 180, names Luke, Paul's companion, as the author.",
-    "names": [
-      "Irenaeus"
-    ],
+    "names": ["Irenaeus"],
     "verdict": "fixed",
-    "sources": [
-      "irenaeus-against-heresies-3-1",
-      "wikipedia-against-heresies"
-    ],
+    "sources": ["irenaeus-against-heresies-3-1", "wikipedia-against-heresies"],
     "note": "New Advent, Against Heresies 3.1: 'Luke also, the companion of Paul, recorded in a book the Gospel preached by him.' The AD 180 date was on neither cited page; added Wikipedia, Against Heresies: 'the work is usually dated c. 180'.",
     "verified": {
       "ok": true,
@@ -17,9 +12,7 @@
   },
   "content/books/acts/book.json#ebf8a3bd34": {
     "sentence": "It must come after the Gospel of Luke, and before the late 2nd century, when Irenaeus quotes it.",
-    "names": [
-      "Irenaeus"
-    ],
+    "names": ["Irenaeus"],
     "verdict": "ok",
     "sources": [
       "wikipedia-acts-of-the-apostles",
@@ -29,14 +22,9 @@
   },
   "content/books/acts/ideas/first-called-christians.json#44edef2384": {
     "sentence": "Acts 11:26 is the earliest known use of the name Christian, which Tacitus and Pliny (and a passage in Josephus) also used.",
-    "names": [
-      "Tacitus"
-    ],
+    "names": ["Tacitus"],
     "verdict": "fixed",
-    "sources": [
-      "wikipedia-christians",
-      "wikipedia-josephus-on-jesus"
-    ],
+    "sources": ["wikipedia-christians", "wikipedia-josephus-on-jesus"],
     "note": "Wikipedia, Christians names Josephus, Pliny the Younger and Tacitus as earliest non-Christian uses of the name; added Josephus on Jesus to the claim's sources for the Josephus passage (Testimonium, partly authentic).",
     "verified": {
       "ok": true,
@@ -45,14 +33,9 @@
   },
   "content/books/acts/ideas/first-called-christians.json#6d5d62591d": {
     "sentence": "The Roman writers Tacitus and Pliny use the name, and so does a passage in the Jewish historian Josephus whose wording is partly disputed.",
-    "names": [
-      "Tacitus"
-    ],
+    "names": ["Tacitus"],
     "verdict": "fixed",
-    "sources": [
-      "wikipedia-christians",
-      "wikipedia-josephus-on-jesus"
-    ],
+    "sources": ["wikipedia-christians", "wikipedia-josephus-on-jesus"],
     "note": "Wikipedia, Christians: earliest non-Christian uses include Josephus ('the tribe of Christians, so named from him'), Pliny the Younger to Trajan, and Tacitus. The disputed wording was unsourced; added Wikipedia, Josephus on Jesus: consensus holds the Testimonium 'partially authentic'. Footnotes added after the sentence.",
     "verified": {
       "ok": true,
@@ -61,22 +44,16 @@
   },
   "content/books/acts/ideas/great-is-artemis.json#f08c540cd3": {
     "sentence": "A silversmith named Demetrius, who makes small silver shrines of Artemis, calls his fellow craftsmen together.",
-    "names": [
-      "Demetrius"
-    ],
+    "names": ["Demetrius"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Demetrius the silversmith is a figure in the Acts 19 story, not a scholar."
   },
   "content/books/acts/ideas/i-appeal-to-caesar.json#82bf8637b3": {
     "sentence": "The Roman historian Tacitus said that he used the power of a king with the mind of a slave. His wife Drusilla was the sister of King Agrippa II.",
-    "names": [
-      "Tacitus"
-    ],
+    "names": ["Tacitus"],
     "verdict": "fixed",
-    "sources": [
-      "tacitus-histories-5a"
-    ],
+    "sources": ["tacitus-histories-5a"],
     "note": "No cited page gave Tacitus's words. Added Tacitus, Histories 5.9 (LacusCurtius, Loeb tr.): 'Antonius Felix practised every kind of cruelty and lust, wielding the power of king with all the instincts of a slave'. Footnote after the sentence.",
     "verified": {
       "ok": true,
@@ -85,35 +62,23 @@
   },
   "content/books/acts/ideas/priscilla-and-aquila.json#d9f44e560d": {
     "sentence": "Suetonius writes that Claudius expelled the Jews from Rome because they kept making disturbances at the instigation of Chrestus.",
-    "names": [
-      "Suetonius"
-    ],
+    "names": ["Suetonius"],
     "verdict": "ok",
-    "sources": [
-      "suetonius-claudius"
-    ],
+    "sources": ["suetonius-claudius"],
     "note": "Suetonius, Claudius 25.4 (LacusCurtius): 'Since the Jews constantly made disturbances at the instigation of Chrestus, he expelled them from Rome.'"
   },
   "content/books/acts/ideas/priscilla-and-aquila.json#efa1a9c3fa": {
     "sentence": "The Roman writer Suetonius says Claudius expelled the Jews from Rome because they kept making disturbances at the instigation of one Chrestus.",
-    "names": [
-      "Suetonius"
-    ],
+    "names": ["Suetonius"],
     "verdict": "ok",
-    "sources": [
-      "suetonius-claudius"
-    ],
+    "sources": ["suetonius-claudius"],
     "note": "Suetonius, Claudius 25.4 (LacusCurtius): 'Since the Jews constantly made disturbances at the instigation of Chrestus, he expelled them from Rome.'"
   },
   "content/books/acts/ideas/silver-or-gold.json#8350e5015a": {
     "sentence": "Meyer's commentary blames Acts, while the Pulpit Commentary allows that Josephus may have misplaced Theudas.",
-    "names": [
-      "Meyer"
-    ],
+    "names": ["Meyer"],
     "verdict": "fixed",
-    "sources": [
-      "biblehub-commentaries-acts-5-36"
-    ],
+    "sources": ["biblehub-commentaries-acts-5-36"],
     "note": "Meyer (BibleHub 5:36): 'there thus remains nothing but to assume that Luke... put into the mouth of Gamaliel a proleptic mistake.' The line said the Pulpit Commentary thinks Josephus misplaced Theudas; the Pulpit lists that as one of three ways ('Josephus may have misplaced the adventure of Theudas by some accidental error') and says no certainty can be reached. Reworded to 'allows that Josephus may have misplaced Theudas'.",
     "verified": {
       "ok": true,
@@ -122,53 +87,35 @@
   },
   "content/books/acts/ideas/silver-or-gold.json#99ff341a9d": {
     "sentence": "The Cambridge Bible and Barnes take this view.",
-    "names": [
-      "Barnes"
-    ],
+    "names": ["Barnes"],
     "verdict": "ok",
-    "sources": [
-      "cambridge-acts-5",
-      "biblehub-commentaries-acts-5-36"
-    ],
+    "sources": ["cambridge-acts-5", "biblehub-commentaries-acts-5-36"],
     "note": "Cambridge Bible Acts 5:36: amid many outbreaks 'one may have been led by a Theudas, a name not very uncommon', so Gamaliel's order is consistent. Barnes (BibleHub 5:36): Theudas 'was a common name among the Jews; and there is no improbability that there were two leaders of an insurrection of this name'."
   },
   "content/books/acts/ideas/the-council-at-jerusalem.json#7fb89c40af": {
     "sentence": "Others, such as William Ramsay, and Calvin before him, match Galatians 2 with the famine visit in Acts 11:30.",
-    "names": [
-      "Ramsay",
-      "Calvin"
-    ],
+    "names": ["Ramsay", "Calvin"],
     "verdict": "ok",
-    "sources": [
-      "ramsay-st-paul-the-traveller",
-      "cambridge-galatians-2"
-    ],
+    "sources": ["ramsay-st-paul-the-traveller", "cambridge-galatians-2"],
     "note": "Ramsay, St Paul the Traveller (CCEL text): 'he mentions his second visit to Jerusalem in the following terms... (Gal. II 1)' within the chapter on the famine-relief visit of Acts 11:30/12:25. Cambridge Bible Galatians 2:1: 'Calvin, however, and others identify the visit of this verse with that of Acts 11:30.'"
   },
   "content/books/acts/ideas/to-an-unknown-god.json#052078a6d3": {
     "sentence": "Others want to hear more, and a few believe, among them Dionysius, a member of the council, and a woman named Damaris.",
-    "names": [
-      "Dionysius"
-    ],
+    "names": ["Dionysius"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Dionysius and Damaris are people in the Acts 17 story."
   },
   "content/books/acts/ideas/to-an-unknown-god.json#f1c1a30ce6": {
     "sentence": "Some mocked at the mention of resurrection, but Dionysius and Damaris believed.",
-    "names": [
-      "Damaris",
-      "Dionysius"
-    ],
+    "names": ["Damaris", "Dionysius"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Dionysius and Damaris are people in the Acts 17 story."
   },
   "content/books/acts/ideas/without-hindrance.json#0b6318e0e7": {
     "sentence": "Clement of Rome, writing about the year 96, says Paul bore witness before rulers and reached the limit of the west.",
-    "names": [
-      "Clement"
-    ],
+    "names": ["Clement"],
     "verdict": "fixed",
     "sources": [
       "clement-1-clement-5",
@@ -183,20 +130,14 @@
   },
   "content/books/acts/ideas/without-hindrance.json#466914e285": {
     "sentence": "Baur saw Acts as unreliable, mostly an effort to reconcile the Gentile and Jewish forms of early Christianity.",
-    "names": [
-      "Baur"
-    ],
+    "names": ["Baur"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-historical-reliability-of-acts"
-    ],
+    "sources": ["wikipedia-historical-reliability-of-acts"],
     "note": "Wikipedia, Historical reliability of Acts: 'Ferdinand Christian Baur viewed it as unreliable, and mostly an effort to reconcile Gentile and Jewish forms of Christianity.'"
   },
   "content/books/acts/ideas/without-hindrance.json#84f71ef252": {
     "sentence": "In 1848 James Smith of Jordanhill, a Scottish yachtsman, studied the winds, depths and coast of Malta.",
-    "names": [
-      "Smith"
-    ],
+    "names": ["Smith"],
     "verdict": "fixed",
     "sources": [
       "smith-voyage-and-shipwreck-of-st-paul",
@@ -210,25 +151,16 @@
   },
   "content/books/acts/ideas/without-hindrance.json#b02a0646cd": {
     "sentence": "The Catholic Encyclopedia of 1907 dates Acts to about 64, and Ellicott's commentary suggests that something unknown kept Luke from going on.",
-    "names": [
-      "Ellicott"
-    ],
+    "names": ["Ellicott"],
     "verdict": "ok",
-    "sources": [
-      "catholic-encyclopedia-acts",
-      "ellicott-acts-28"
-    ],
+    "sources": ["catholic-encyclopedia-acts", "ellicott-acts-28"],
     "note": "Catholic Encyclopedia 1907 (Breen), Acts: 'the year 64 is the most probable date for the Acts.' Ellicott Acts 28:31: 'some incidents to us unknown, hindered him from completing the work which he had begun.'"
   },
   "content/books/acts/ideas/without-hindrance.json#d371e39a3c": {
     "sentence": "James Smith's study of the voyage points the same way.",
-    "names": [
-      "Smith"
-    ],
+    "names": ["Smith"],
     "verdict": "fixed",
-    "sources": [
-      "smith-voyage-and-shipwreck-of-st-paul"
-    ],
+    "sources": ["smith-voyage-and-shipwreck-of-st-paul"],
     "note": "Added Smith's own 1848 book (Internet Archive) to the position: he calls the voyage narrative 'an account of real events, written by an eyewitness'.",
     "verified": {
       "ok": true,
@@ -237,9 +169,7 @@
   },
   "content/books/acts/ideas/without-hindrance.json#d3ab7df91a": {
     "sentence": "William Ramsay began convinced by the Tübingen theory, but in his studies of Asia Minor found that Acts showed “marvellous truth” in its details, and came to rank Luke among “the historians of the first rank”.",
-    "names": [
-      "Ramsay"
-    ],
+    "names": ["Ramsay"],
     "verdict": "ok",
     "sources": [
       "wikipedia-william-mitchell-ramsay",
@@ -249,87 +179,63 @@
   },
   "content/books/acts/ideas/you-will-be-my-witnesses.json#8fcfe636b5": {
     "sentence": "Henk Jan de Jonge argues that both books place the ascension at the end of Easter day, and that the forty days in Acts are not tied to the ascension at all.",
-    "names": [
-      "Jonge"
-    ],
+    "names": ["Jonge"],
     "verdict": "ok",
-    "sources": [
-      "de-jonge-ascension-chronology-2013"
-    ],
+    "sources": ["de-jonge-ascension-chronology-2013"],
     "note": "NTS 2013 abstract, Henk Jan de Jonge: Luke places the ascension at the end of the day of resurrection in both books; the forty days 'are not linked with the ascension at all'."
   },
   "content/books/acts/map.json#963554087b": {
     "sentence": "At Paphos, the sorcerer Elymas is struck blind, and the Roman governor Sergius Paulus believes.",
-    "names": [
-      "Paulus"
-    ],
+    "names": ["Paulus"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Elymas and Sergius Paulus are people in the Acts 13 story."
   },
   "content/books/acts/reception.json#06e9e12820": {
     "sentence": "The title Acts of the Apostles is first found in the writings of Irenaeus, a bishop in Gaul, in the late second century.",
-    "names": [
-      "Irenaeus"
-    ],
+    "names": ["Irenaeus"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-acts-of-the-apostles"
-    ],
+    "sources": ["wikipedia-acts-of-the-apostles"],
     "note": "Wikipedia, Acts: 'The name Acts of the Apostles was first used by Irenaeus in the late 2nd century.'"
   },
   "content/books/acts/reception.json#11d7b6e420": {
     "sentence": "John Calvin and the Reformed churches",
-    "names": [
-      "Calvin"
-    ],
+    "names": ["Calvin"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name."
   },
   "content/books/acts/reception.json#194c9f4721": {
     "sentence": "The Scottish scholar William Ramsay was trained in the doubts of the Tübingen school.",
-    "names": [
-      "Ramsay"
-    ],
+    "names": ["Ramsay"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-william-mitchell-ramsay"
-    ],
+    "sources": ["wikipedia-william-mitchell-ramsay"],
     "note": "Wikipedia, Ramsay: 'Ramsay was educated in the Tübingen school of thought (founded by F. C. Baur) which doubted the reliability of the New Testament'."
   },
   "content/books/acts/reception.json#22d2294e50": {
     "sentence": "William Mitchell Ramsay",
-    "names": [
-      "Ramsay"
-    ],
+    "names": ["Ramsay"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name."
   },
   "content/books/acts/reception.json#4ed2cfa655": {
     "sentence": "Irenaeus of Lyon",
-    "names": [
-      "Irenaeus"
-    ],
+    "names": ["Irenaeus"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name."
   },
   "content/books/acts/reception.json#517307e393": {
     "sentence": "John Chrysostom",
-    "names": [
-      "Chrysostom"
-    ],
+    "names": ["Chrysostom"],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name."
   },
   "content/books/acts/reception.json#a630dfb2ea": {
     "sentence": "Baur argued that the first churches were split between Peter's Jewish party and Paul's Gentile one.",
-    "names": [
-      "Baur"
-    ],
+    "names": ["Baur"],
     "verdict": "fixed",
     "sources": [
       "wikipedia-ferdinand-christian-baur",
@@ -343,35 +249,23 @@
   },
   "content/books/acts/reception.json#dcf0d1a490": {
     "sentence": "John Chrysostom, the great preacher of Antioch who became archbishop of Constantinople, preached 55 sermons on Acts, verse by verse.",
-    "names": [
-      "Chrysostom"
-    ],
+    "names": ["Chrysostom"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-john-chrysostom"
-    ],
+    "sources": ["wikipedia-john-chrysostom"],
     "note": "Wikipedia, John Chrysostom: Archbishop of Constantinople, preacher at Antioch; homilies include 'fifty-five on the Acts of the Apostles'."
   },
   "content/books/acts/reception.json#ef723f9401": {
     "sentence": "The English monk Bede wrote a commentary on Acts and later a second book of corrections to it.",
-    "names": [
-      "Bede"
-    ],
+    "names": ["Bede"],
     "verdict": "ok",
-    "sources": [
-      "wikipedia-bede"
-    ],
+    "sources": ["wikipedia-bede"],
     "note": "Wikipedia, Bede: his works include 'Commentary on Acts, Reconsideration on the Books of Acts'."
   },
   "content/books/acts/reception.json#f1d212d40d": {
     "sentence": "Calvin spoke of miracles, like those in Acts, as seals added to the word of God, never to be separated from it.",
-    "names": [
-      "Calvin"
-    ],
+    "names": ["Calvin"],
     "verdict": "fixed",
-    "sources": [
-      "wikipedia-cessationism"
-    ],
+    "sources": ["wikipedia-cessationism"],
     "note": "The page did not say Calvin called the miracles seals of the apostles' message given for the founding of the church. Wikipedia, Cessationism: 'John Calvin speaks of miracles as seals added to the Word of God, and he warns that miracles must never be separated from the Word.' Reworded to that.",
     "verified": {
       "ok": true,
