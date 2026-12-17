@@ -129,7 +129,7 @@ const MIN_HERO = 1000;
  * stays in (round 3: "the full width image with a giant vertical image looks
  * awful ... i think crop is safest"). A picture too small for the band, one
  * no crop can keep the subject of (hero.fits false), or none, leaves the
- * round medallion beside the title instead (null here).
+ * round medallion above the title instead (null here).
  */
 function eventHero(event: WorldEvent): ReactNode {
   const { image, hero } = event;
@@ -161,7 +161,7 @@ function eventHero(event: WorldEvent): ReactNode {
 function Medallion({ event }: { event: WorldEvent }) {
   const { image, hero } = event;
   return (
-    <span className="relative shrink-0">
+    <span className="relative block w-fit">
       <Thumb e={event} large />
       {image && (
         <PictureLightbox
@@ -364,9 +364,11 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
       <div className="mt-6 xl:grid xl:grid-cols-[minmax(0,48rem)_14rem] xl:gap-16">
         <article className="min-w-0 max-w-3xl">
           <ReadingSurface>
-            <header className={cn(!hero && "flex items-start gap-5")}>
+            {/* where no crop fits, the medallion sits above the title as
+                the hero does, never beside it (Rob, 12-17) */}
+            <header>
               {hero ?? <Medallion event={event} />}
-              <div className={hero ? "mt-6" : "min-w-0 flex-1"}>
+              <div className={hero ? "mt-6" : "mt-4"}>
                 <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
                   <span className="inline-flex items-center gap-1.5">
                     <EventMark
