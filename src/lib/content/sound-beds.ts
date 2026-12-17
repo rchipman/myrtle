@@ -6,7 +6,7 @@
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import type { Bed, BedKind } from "@/components/bible/sound-bed";
+import type { Bed, BedClip, BedKind } from "@/components/bible/sound-bed";
 import type { Status } from "@/lib/content/schema";
 
 export type BedSource = {
@@ -58,30 +58,34 @@ function load(): BedsFile {
   return JSON.parse(readFileSync(file, "utf8")) as BedsFile;
 }
 
+/** One hosted clip as a player takes it, with its mood playlist. */
+export function bedClip(clip: string, data = load()): BedClip | undefined {
+  const src = data.clips[clip];
+  if (!src) return undefined;
+  const list = (moodOf(clip)?.clips ?? []).flatMap((id) => {
+    const c = data.clips[id];
+    return c ? [{ id, src: c.src, gain: c.gain ?? 1, kind: c.kind }] : [];
+  });
+  return {
+    id: clip,
+    src: src.src,
+    gain: src.gain ?? 1,
+    kind: src.kind,
+    ...(list.length > 1 ? { list } : {}),
+  };
+}
+
 export function chapterBeds(osis: string, chapter: number) {
   const data = load();
   const beds: Bed[] = [];
   const used: Array<BedSource & { id: string }> = [];
-  for (const { at, clip } of data.chapters[`${osis} ${chapter}`] ?? []) {
-    const src = data.clips[clip];
-    if (!src) continue;
+  for (const { at, clip: id } of data.chapters[`${osis} ${chapter}`] ?? []) {
+    const src = data.clips[id];
+    const clip = bedClip(id, data);
+    if (!src || !clip) continue;
     const [a, b = a] = at.split("-").map(Number);
-    const list = (moodOf(clip)?.clips ?? []).flatMap((id) => {
-      const c = data.clips[id];
-      return c ? [{ id, src: c.src, gain: c.gain ?? 1, kind: c.kind }] : [];
-    });
-    beds.push({
-      from: a,
-      to: b,
-      clip: {
-        id: clip,
-        src: src.src,
-        gain: src.gain ?? 1,
-        kind: src.kind,
-        ...(list.length > 1 ? { list } : {}),
-      },
-    });
-    if (!used.some((u) => u.id === clip)) used.push({ id: clip, ...src });
+    beds.push({ from: a, to: b, clip });
+    if (!used.some((u) => u.id === id)) used.push({ id, ...src });
   }
   const key = `${osis} ${chapter}`;
   const status: Status = data.approved?.includes(key) ? "approved" : "draft";

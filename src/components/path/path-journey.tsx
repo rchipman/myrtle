@@ -61,6 +61,7 @@ import { cn } from "@/lib/cn";
 import { Tip } from "@/components/myrtle/tip";
 import { StepStamp } from "./step-stamp";
 import { usePathProgress } from "./path-context";
+import { setBoardStop } from "./path-sound-store";
 import { PAPER } from "@/components/passport/stamp";
 import { useSceneLook } from "@/lib/scene-look";
 import { buttonClass } from "@/components/myrtle/button";
@@ -280,6 +281,15 @@ export function PathJourney({
     // x depends on S only
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [S, cy, A, stops.length, lastOpen]);
+
+  // the corner's sound plays the centred stop (path-board-sound)
+  const heard = stops[sel];
+  useEffect(() => {
+    setBoardStop(
+      heard ? { id: heard.id, title: heard.title, sound: heard.sound } : null,
+    );
+  }, [heard]);
+  useEffect(() => () => setBoardStop(null), []);
 
   const stop = stops[sel];
   const state = states[sel];

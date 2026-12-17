@@ -7,6 +7,9 @@
  */
 import { swapPart, type SwapFields } from "@/components/myrtle/art-swap";
 import "server-only";
+import type { BedClip, BedKind } from "@/components/bible/sound-bed";
+import { parseRef } from "@/lib/bible/reference";
+import { bedClip, chapterBeds } from "./sound-beds";
 import { getPortrait, portraitSrc } from "@/lib/art";
 import { stopCards } from "@/lib/progress/stops";
 import { eraSceneId, sceneSrc } from "@/lib/scenes";
@@ -69,6 +72,17 @@ export type PathStop = {
   /** The painted scene along the foot of the map, and its weather
    * (content/path-scenes.json). */
   scene?: PathScene;
+  sound?: StopSound;
+};
+
+/** What plays under a stop on the board (path-board-sound): its chapter's
+ * music and sound of the scene, the sound following the stop's weather where
+ * it has one. */
+export type StopSound = {
+  music?: BedClip;
+  scene?: BedClip;
+  /** Its chapter's sounds are not yet listened to in place. */
+  draft: boolean;
 };
 
 export type PathScene = {
@@ -231,6 +245,47 @@ export function pathStops(pathId?: string): PathStop[] {
       cloud,
       ...(side.length > 0 && { side }),
       ...(SCENES[path.id]?.[s.id] && { scene: SCENES[path.id][s.id] }),
+      ...withSound(
+        stopSound(
+          s.ideaViews.flatMap((k) => k.verses ?? []),
+          SCENES[path.id]?.[s.id]?.weather,
+        ),
+      ),
     };
   });
+}
+
+const withSound = (sound?: StopSound) => (sound ? { sound } : {});
+
+/**
+ * A stop's sound: the music and the sound of the scene its first verse plays
+ * under when the chapter is read aloud (data/audio/beds.json), so the board
+ * and Read agree; a stop with weather (a storm, the sea) has that sound.
+ */
+export function stopSound(
+  verses: string[],
+  weather?: PathScene["weather"],
+): StopSound | undefined {
+  let music: BedClip | undefined;
+  let scene: BedClip | undefined;
+  let draft = false;
+  for (const ref of verses) {
+    const at = parseRef(ref)?.ranges[0]?.start;
+    if (!at) continue;
+    const { beds, status } = chapterBeds(at.book, at.chapter);
+    if (!beds.length) continue;
+    const pick = (kind: BedKind) =>
+      (
+        beds.find(
+          (b) => b.clip.kind === kind && b.from <= at.verse && at.verse <= b.to,
+        ) ?? beds.find((b) => b.clip.kind === kind)
+      )?.clip;
+    music = pick("music");
+    scene = pick("sound");
+    draft = status !== "approved";
+    break;
+  }
+  const weathered = weather && bedClip(weather);
+  if (weathered) scene = weathered;
+  return music || scene ? { music, scene, draft } : undefined;
 }
