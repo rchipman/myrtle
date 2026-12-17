@@ -278,7 +278,7 @@ export function PathJourney({
     };
     // Reduced motion, or a stop this board doesn't know: a plain cut.
     if (reducedMotion() || from < 0 || to < 0) return finish();
-     
+
     setMove(m);
     setChosen(from);
     const t1 = window.setTimeout(() => go(to, from), 900);
