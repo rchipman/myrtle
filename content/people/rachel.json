@@ -17,17 +17,146 @@
     {
       "text": "Jacob served seven years for Rachel.",
       "certainty": "scripture",
-      "refs": ["Gen 29:18-20"]
+      "refs": ["Gen 29:18-20"],
+      "section": "story"
     },
     {
       "text": "Rachel gave birth to Joseph, and later died giving birth to Benjamin.",
       "certainty": "scripture",
-      "refs": ["Gen 30:22-24", "Gen 35:16-19"]
+      "refs": ["Gen 30:22-24", "Gen 35:16-19"],
+      "section": "family"
+    },
+    {
+      "text": "Why did Rachel take her father's household idols?",
+      "certainty": "debated",
+      "refs": ["Gen 31:19", "Gen 31:34-35"],
+      "sources": ["wikipedia-teraphim"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "A claim on the family",
+          "text": "Some read it as Rachel asserting her rights, since in ancient custom the family idols could stand for authority and property.",
+          "sources": ["wikipedia-teraphim"]
+        },
+        {
+          "label": "To stop a search",
+          "text": "Others note that such figures were used to seek omens, and think she wanted to keep Laban from using them to find the fleeing family.",
+          "sources": ["wikipedia-teraphim"]
+        }
+      ]
+    },
+    {
+      "text": "Where was Rachel buried?",
+      "certainty": "debated",
+      "refs": ["Gen 35:19", "1Sam 10:2", "Jer 31:15"],
+      "sources": ["wikipedia-rachels-tomb", "wikipedia-rachel"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "Near Bethlehem",
+          "text": "Genesis places her grave on the way to Ephrath, which it glosses as Bethlehem, and the traditional tomb stands at Bethlehem's northern entrance.",
+          "sources": ["wikipedia-rachels-tomb"]
+        },
+        {
+          "label": "North, near Ramah",
+          "text": "Samuel puts her tomb on the border of Benjamin and Jeremiah hears her weeping in Ramah, so many scholars place an older tradition north of Jerusalem.",
+          "sources": ["wikipedia-rachels-tomb", "wikipedia-rachel"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Gen 29:6-35:20"],
     "people": ["jacob", "leah", "laban", "joseph"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Rachel was the younger daughter of Laban and the wife Jacob loved most. He worked fourteen years to marry her. For years she had no children while her sister Leah had many. At last she bore Joseph, and she died giving birth to Benjamin. Her tomb near Bethlehem is still a place of prayer, and the prophets pictured her weeping for her children in exile.[^wikipedia-rachel]"
+      ],
+      "when-where": [
+        "Rachel grew up in Haran, in the land Genesis calls Paddan-aram, in upper Mesopotamia (Genesis 28:2; 29:4). She moved with Jacob to Canaan and died on the road south of Bethel (Genesis 35:16).",
+        "Genesis gives no dates for her. Some scholars once placed the age of the patriarchs in the early second millennium BC; many now doubt it can be dated at all, while others say that does not make the stories untrue.[^wikipedia-jacob]"
+      ],
+      "family": [
+        "Her father was Laban, and her older sister was Leah (Genesis 29:16). Laban was the brother of Jacob's mother Rebekah, so Jacob was Rachel's cousin (Genesis 29:10, 12).[^wikipedia-rachel]",
+        "She married Jacob, and through her maid Bilhah she counted Dan and Naphtali as hers (Genesis 30:3-8). Her own sons were Joseph and Benjamin (Genesis 46:19). Her name means “ewe,” a fitting name for a shepherdess.[^wikipedia-rachel]"
+      ],
+      "role": [
+        "Rachel is one of the four mothers of Israel's tribes, with Leah, Bilhah and Zilpah. Ruth's neighbors blessed her by naming Rachel and Leah, “who together built up the house of Israel” (Ruth 4:11).",
+        "Through Joseph came the tribes of Ephraim and Manasseh (Genesis 48:5), and through Benjamin came the tribe of King Saul (1 Samuel 9:1-2)."
+      ],
+      "story": [
+        "Jacob met Rachel at a well, where she came with her father's sheep, “for she was a shepherdess” (Genesis 29:9). He rolled the stone from the well, watered her flock and kissed her (Genesis 29:10-11). He offered seven years of work to marry her, “yet it seemed but a few days because of his love for her” (Genesis 29:20).",
+        "On the wedding night Laban gave Jacob Leah instead. Jacob married Rachel a week later and worked seven more years for her (Genesis 29:25-30).",
+        "Leah had sons, but Rachel had none. “Give me children, or I will die!” she told Jacob (Genesis 30:1). She gave him her maid Bilhah, and traded Leah's son's mandrakes, a plant thought to help childbearing, for a night with Jacob (Genesis 30:14-15).[^wikipedia-mandrake] Then “God remembered Rachel” (Genesis 30:22), and she bore Joseph.",
+        "When Jacob left Haran, Rachel and Leah agreed their father had cheated them (Genesis 31:14-16). Rachel secretly took Laban's household idols. When he searched her tent, she sat on them in a camel's saddlebag and said she could not stand up (Genesis 31:34-35). Genesis never says why she took them.[^wikipedia-teraphim]"
+      ],
+      "words": [
+        "Rachel names her sons with short cries of feeling. For Naphtali: “In my great struggles, I have wrestled with my sister and won” (Genesis 30:8). For Joseph: “God has taken away my shame” and “May the LORD add to me another son” (Genesis 30:23-24).",
+        "With her last breath she named her second son Ben-oni, “son of my mourning,” but Jacob called him Benjamin (Genesis 35:18).[^wikipedia-rachel]"
+      ],
+      "character": [
+        "Genesis calls her “shapely and beautiful” (Genesis 29:17), and it shows her as loved, longing and bold. She envied her sister, bargained with her, and once spoke sharply to Jacob, who answered, “Am I in the place of God?” (Genesis 30:1-2).",
+        "She was also clever and daring. She stole her father's idols and fooled him to his face (Genesis 31:34-35). Readers have long seen her life as one of love and grief mixed together: she longed for sons, and the second one cost her life.[^wikipedia-rachel]"
+      ],
+      "allies-rivals": [
+        "Her rival was her own sister. Leah had the sons, Rachel had Jacob's love, and each named children after their contest (Genesis 29:30-35; 30:8). Yet they spoke with one voice when they chose to leave with Jacob (Genesis 31:14-16).",
+        "Her father Laban used both daughters to keep Jacob working for him (Genesis 31:15). Jacob loved her best and showed it: at the meeting with Esau he put Rachel and Joseph last, where they would be safest (Genesis 33:2)."
+      ],
+      "end": [
+        "On the road from Bethel, Rachel went into hard labor. She died giving birth to Benjamin and “was buried on the way to Ephrath (that is, Bethlehem)” (Genesis 35:19). Jacob set a pillar on her grave (Genesis 35:20), and he still grieved her as an old man in Egypt (Genesis 48:7).",
+        "Where her grave was is debated. Samuel places it “in Zelzah on the border of Benjamin” (1 Samuel 10:2), and Jeremiah hears her in Ramah, both north of Jerusalem. Many scholars see a northern tradition beside the southern one at Bethlehem.[^wikipedia-rachels-tomb][^wikipedia-rachel]"
+      ],
+      "later": [
+        "Jeremiah pictured Rachel mourning her people carried into exile: “Rachel weeping for her children and refusing to be comforted” (Jeremiah 31:15). Then God answers her that “your children will return” (Jeremiah 31:16).",
+        "Matthew quotes the same verse after Herod has the boys of Bethlehem put to death (Matthew 2:16-18).[^wikipedia-massacre-of-the-innocents] Rachel's son Joseph is the hero of the last chapters of Genesis, and Jacob loved him most because he was hers.[^wikipedia-jacob]"
+      ],
+      "outside": [
+        "No record outside the Bible names Rachel. In Jewish tradition she is the mother who weeps for Israel. The rabbis said Jacob buried her by the road so she could plead for her children as they passed into exile, and a midrash has her pleading until God promises their return.[^wikipedia-rachel]",
+        "Islam honors her as Rahil, wife of Jacob and mother of Joseph, though the Quran does not name her.[^wikipedia-rachel] Her tomb near Bethlehem, rebuilt in the Ottoman period and enlarged by Moses Montefiore, is also called the Bilal ibn Rabah mosque.[^wikipedia-rachels-tomb]"
+      ],
+      "art": [
+        "Painters often chose the meeting at the well or the hidden idols. Tanzio da Varallo painted “Jacob and Rachel” in 1625. Giovanni Battista Tiepolo painted Rachel sitting on the idols in a fresco made about 1726 to 1728, and James Tissot painted the well scene between about 1896 and 1902.[^wikipedia-rachel]",
+        "Her weeping became the subject of a medieval church play, the “Ordo Rachelis,” about the children of Bethlehem.[^wikipedia-rachel]"
+      ],
+      "questions": [
+        "Jacob loved Rachel more than Leah. How did that love bless the family, and how did it hurt it?",
+        "Rachel said, “Give me children, or I will die!” What does her story say about longing and waiting?",
+        "Why do you think Jeremiah and Matthew chose Rachel as the mother who weeps for her children?"
+      ]
+    },
+    "hover": {
+      "role": "Jacob's beloved wife",
+      "when-where": "Haran and Canaan, no fixed date",
+      "story": "Died giving birth to Benjamin"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "14",
+          "label": "years Jacob worked for Laban's daughters",
+          "source": "wikipedia-rachel"
+        }
+      ],
+      "family": [
+        {
+          "value": "2",
+          "label": "sons of her own: Joseph and Benjamin",
+          "source": "wikipedia-rachel"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "Where is Rachel buried? Genesis says on the way to Bethlehem, where her tomb stands today. Samuel and Jeremiah point to Ramah in Benjamin, and many scholars see two old traditions.[^wikipedia-rachels-tomb]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "A red thread wound seven times around Rachel's tomb is worn by some as a charm for having children, a fairly recent custom.[^wikipedia-rachels-tomb]"
+      }
+    }
+  }
 }
