@@ -1786,6 +1786,13 @@
     "sources": ["hood-date-linear-b-knossos"],
     "note": "Hood: Palmer argues the tablets date some two hundred years later than Evans' Last Palace destroyed about 1400 BC, from the reoccupation"
   },
+  "content/event-sheets/linear-b.json#fc390d878e": {
+    "sentence": "Livius places the first Linear B in the Late Helladic II period, about 1550 to 1425 BC. The date of the Knossos tablets is argued over.",
+    "names": ["Livius"],
+    "verdict": "ok",
+    "sources": ["livius-mycenaean-greeks", "hood-date-linear-b-knossos"],
+    "note": "Lendering, Livius: Late Helladic II (c.1550-c.1425): appearance of Linear B"
+  },
   "content/event-sheets/londinium-is-founded.json#79bba7f75b": {
     "sentence": "Tacitus shows its merchants and stores, and the London Museum adds the roads, the port and the bridge that tied it to the rest of Rome's world.",
     "names": ["Tacitus"],
@@ -2176,7 +2183,11 @@
     "names": ["Tacitus"],
     "verdict": "fixed",
     "sources": ["encyclopedia-com-petronius", "tacitus-annals-16"],
-    "note": "Gale: 'Most scholars believe (although conclusive evidence is lacking) that this is Gaius (or Titus) Petronius'; cite added to the sentence"
+    "note": "Gale: 'Most scholars believe (although conclusive evidence is lacking) that this is Gaius (or Titus) Petronius'; cite added to the sentence",
+    "verified": {
+      "ok": true,
+      "note": "Opened encyclopedia.com Petronius: 'Most scholars believe (although conclusive evidence is lacking) that this is Gaius (or Titus) Petronius', Nero's Arbiter Elegantiae, so 'most scholars think wrote it' holds. Opened Tacitus Annals 16 (Thayer): day passed in sleep, nights in social duties and amenities; proconsul of Bithynia then consul, showing vigour and capacity; Nero's close companion and judge of taste; Tigellinus envious. Sentence matches, nothing overstated."
+    }
   },
   "content/event-sheets/piye-kush-conquers-egypt.json#066aaca764": {
     "sentence": "Piye took Hermopolis and Memphis, and the rulers of Egypt came to him in surrender.",
@@ -2265,6 +2276,13 @@
     "verdict": "ok",
     "sources": ["axon-struffolino-abu-simbel"],
     "note": "Struffolino: l'anno terzo del regno ... fine di ottobre del 593; iscrizione datare all'anno 592"
+  },
+  "content/event-sheets/psamtik-ii-campaigns-in-nubia.json#75722bd323": {
+    "sentence": "Herodotus says only that Psammis, his name for Psamtik II, reigned six years, invaded Ethiopia, and died soon after. Livius says his generals Amasis and Potasimto reached Kerma, near the third cataract of the Nile.",
+    "names": ["Herodotus", "Livius"],
+    "verdict": "ok",
+    "sources": ["perseus-herodotus-2-161", "livius-psammetichus-ii"],
+    "note": "Lendering, Livius: his generals Amasis and Potasimto reach Kerma (near the third cataract)"
   },
   "content/event-sheets/psamtik-ii-campaigns-in-nubia.json#a3d4202298": {
     "sentence": "Armand D'Angour, a classicist, writes that the foreign troops included Carians from western Asia Minor.",
@@ -2384,5 +2402,864 @@
     "verdict": "ok",
     "sources": ["parpola-vedic-aryan-india"],
     "note": "Parpola: bronze not iron, iron eleventh century; Swat 1600 and 1300; final redaction around 700"
+  },
+  "content/event-sheets/roman-republic-founded.json#46bf46239b": {
+    "sentence": "The Roman historian Livy tells the story.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-58"],
+    "note": "Livy 1.58 tells the Lucretia story"
+  },
+  "content/event-sheets/roman-republic-founded.json#9bdc27692c": {
+    "sentence": "The republic begun here lasted almost five hundred years, until 27 BC. Augustus, the first Roman emperor, took power after it.",
+    "names": ["Augustus"],
+    "verdict": "ok",
+    "sources": ["britannica-roman-republic", "britannica-augustus"],
+    "note": "Britannica: Roman Republic 509 BCE-27 BCE; Augustus first emperor of ancient Rome"
+  },
+  "content/event-sheets/roman-republic-founded.json#d3253e657b": {
+    "sentence": "Livy says the consuls kept all the powers of the kings, but only for a year.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-2-1"],
+    "note": "Livy 2.1: all the rights of the kings and their insignia possessed by the earliest consuls; authority limited to a year; oath; three hundred"
+  },
+  "content/event-sheets/roman-republic-founded.json#dcbb29b4ef": {
+    "sentence": "Luke sets the birth of Jesus in his reign: \"a decree went out from Caesar Augustus\"",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Luke 2:1, Bible text"
+  },
+  "content/event-sheets/rome-and-parthia-fight-over-armenia.json#33aefe56ba": {
+    "sentence": "Tacitus says Rome's general Corbulo wanted to win back Armenia, which Rome had held in the days of Lucullus and Pompey.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["tacitus-annals-13b"],
+    "note": "Tacitus 13.34: Corbulo considered it due to recover the old conquests of Lucullus and Pompey"
+  },
+  "content/event-sheets/rome-and-parthia-fight-over-armenia.json#371e4fdc65": {
+    "sentence": "Suetonius says Nero brought Tiridates to Rome, and took the turban from the king's head and put a diadem there.",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["suetonius-nero"],
+    "note": "Suetonius Nero 13: took the turban from his head and replaced it with a diadem; Imperator; closed the doors of Janus"
+  },
+  "content/event-sheets/rome-and-parthia-fight-over-armenia.json#5fe6456b31": {
+    "sentence": "Suetonius describes the ceremony in Rome but gives no year.",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["suetonius-nero", "wikipedia-roman-parthian-war-of-58-63"],
+    "note": "Suetonius 13 gives no year; Wikipedia: In 66, Tiridates visited Rome to receive his crown"
+  },
+  "content/event-sheets/rome-and-parthia-fight-over-armenia.json#99dba28c0c": {
+    "sentence": "Tiridates, whom the Parthian king Vologeses had put on the throne, held it.",
+    "names": ["Tiridates"],
+    "verdict": "ok",
+    "sources": ["tacitus-annals-13b"],
+    "note": "Tacitus 13.34-41 Tiridates on the throne by Vologeses; Artaxata"
+  },
+  "content/event-sheets/rome-and-parthia-fight-over-armenia.json#d2eb71772d": {
+    "sentence": "Tacitus tells of the agreement before the statue just after the Parthian embassy of spring 63.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["tacitus-annals-15a", "wikipedia-roman-parthian-war-of-58-63"],
+    "note": "Tacitus 15.24 Parthian legation at the beginning of spring; 15.29 diadem placed at the feet of the statue of Nero; Wikipedia: delegation spring 63, 66 Tiridates visited Rome"
+  },
+  "content/event-sheets/rome-founds-cologne.json#1dd0df5e10": {
+    "sentence": "Tacitus tells of it beside a Roman success on the Upper Rhine against Chattan raiders, so the setting is a frontier under pressure.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["tacitus-annals-12a"],
+    "note": "Tacitus 12.27: panic in Upper Germany by an incursion of Chattan marauders"
+  },
+  "content/event-sheets/rome-founds-cologne.json#562694e42f": {
+    "sentence": "Tacitus places the colony under the consuls Gaius Antistius and Marcus Suillius, which is the year 50.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["tacitus-annals-12a", "wikipedia-cologne"],
+    "note": "Tacitus 12.25 consulate of Gaius Antistius and Marcus Suillius; Wikipedia: In AD 50 the Romans founded Colonia Claudia Ara Agrippinensium"
+  },
+  "content/event-sheets/rome-founds-cologne.json#b22f8e28ca": {
+    "sentence": "Tacitus says Agrippina wanted to show her power to the provinces, so she had a colony of veterans planted in the town of the Ubii where she was born.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["tacitus-annals-12a"],
+    "note": "Tacitus 12.27: colony of veterans in the Ubian town where she was born; title from her name; Agrippa extended protection"
+  },
+  "content/event-sheets/rome-takes-veii.json#0245efed59": {
+    "sentence": "Britannica dates the destruction of Veii to 396 BC, the year given here, and the pages opened give no other date. Livy says of one story in this siege, a soothsayer's words overheard by the diggers, that it suits a stage better than belief.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["britannica-veii", "perseus-livy-5-21"],
+    "note": "Britannica: destruction of Veii (396 bc); Livy 5.21: more fitted to adorn a stage than to inspire belief"
+  },
+  "content/event-sheets/rome-takes-veii.json#46bf46239b": {
+    "sentence": "The Roman historian Livy tells the story.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-5-19"],
+    "note": "Livy 5.19 Camillus dictator, mine in six shifts"
+  },
+  "content/event-sheets/rome-takes-veii.json#f9cb65ac88": {
+    "sentence": "Livy calls Veii the richest city of the Etruscans, and says it was taken by a tunnel, not by direct assault, after a siege of ten summers and winters.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-5-22"],
+    "note": "Livy 5.22: Veii most wealthy city of the Etruscan league; besieged ten summers and winters; carried by a mine and not by direct assault"
+  },
+  "content/event-sheets/samaveda-chants.json#5c2fef965c": {
+    "sentence": "Its translator Griffith wrote that there is no clue to when its hymns were gathered, and no one knows the compiler's name.",
+    "names": ["Griffith"],
+    "verdict": "ok",
+    "sources": ["griffith-hymns-of-the-samaveda"],
+    "note": "Griffith: 'There is no clue to the date of the compilation of the Samaveda Hymns, nor has the compiler's name been handed down'"
+  },
+  "content/event-sheets/san-jose-mogote-zapotec-writing.json#67d7181d3e": {
+    "sentence": "Marcus reads the two glyphs as 1 Earthquake, a day in the 260-day ritual calendar.",
+    "names": ["Marcus"],
+    "verdict": "ok",
+    "sources": ["indiana-cahn-winter-san-jose-mogote-danzante"],
+    "note": "Cahn and Winter quote Marcus: 1 Earthquake, 260-day calendar; 'It may record the name of the individual'"
+  },
+  "content/event-sheets/san-jose-mogote-zapotec-writing.json#7748c1690f": {
+    "sentence": "Flannery and Marcus called this the oldest known evidence for the 260-day calendar, made about 700 to 500 BC.",
+    "names": ["Marcus"],
+    "verdict": "ok",
+    "sources": ["indiana-cahn-winter-san-jose-mogote-danzante"],
+    "note": "Flannery and Marcus 1976a: oldest yet discovered evidence for the 260-day calendar; probably made between 700 and 500 B.C."
+  },
+  "content/event-sheets/san-jose-mogote-zapotec-writing.json#99ae209f8d": {
+    "sentence": "Some 2,500 years ago, people gathered in their thousands on a hilltop at Monte Albán, and it became the valley's largest town. Marcus thinks San José Mogote was then nearly abandoned.",
+    "names": ["Marcus"],
+    "verdict": "ok",
+    "sources": [
+      "indiana-cahn-winter-san-jose-mogote-danzante",
+      "cambridge-ancient-oaxaca-excerpt"
+    ],
+    "note": "Blanton et al.: Some 2,500 years ago, aggregation (thousands) at Monte Alban; Marcus quoted: San Jose Mogote virtually abandoned at end of Rosario phase"
+  },
+  "content/event-sheets/san-jose-mogote-zapotec-writing.json#e7491cae57": {
+    "sentence": "In 1993 Robert Cahn and Marcus Winter argued that the stone was not found where it first stood, since such carvings stood upright.",
+    "names": ["Winter", "Cahn"],
+    "verdict": "ok",
+    "sources": ["indiana-cahn-winter-san-jose-mogote-danzante"],
+    "note": "Cahn and Winter (Indiana 13, 1993): not in original vertical position; formal features most analogous to later phases of the danzantes sequence; Whittaker challenges Marcus's reading"
+  },
+  "content/event-sheets/sanxingdui.json#5a434cf3db": {
+    "sentence": "From 2020 archaeologists dug six more pits. Four held ivory in the upper layers and bronzes below.",
+    "names": ["Four"],
+    "verdict": "ok",
+    "sources": [
+      "antiquity-sanxingdui-new-discoveries",
+      "archaeology-sanxingdui-ritual-pits"
+    ],
+    "note": "Archaeology: six additional pits, four with ivory at the top; Antiquity: Pit 5 golden mask ~280g, Pit 6 wooden chest with cinnabar"
+  },
+  "content/event-sheets/sanxingdui.json#f90d85d2d8": {
+    "sentence": "Radiocarbon dates put the filling of pits 3, 4, 6 and 8 between 1201 and 1012 BC. Six dates from pit 4 alone fall between 1260 and 924 BC.",
+    "names": ["Six"],
+    "verdict": "ok",
+    "sources": [
+      "csst-sanxingdui-shared-origins",
+      "antiquity-sanxingdui-new-discoveries"
+    ],
+    "note": "CSST: pits 3, 4, 6 and 8 buried between 1201 and 1012 BCE; Antiquity: six dates from Pit 4, 1260-924 cal BC"
+  },
+  "content/event-sheets/sappho-of-lesbos.json#5b26ed2a84": {
+    "sentence": "Aristotle quotes the speaker Alcidamas, who said the people of Mytilene honored Sappho, although she was a woman. The Academy of American Poets says Plato called her the tenth Muse and her likeness appeared on coins.",
+    "names": ["Plato", "Aristotle", "Academy"],
+    "verdict": "ok",
+    "sources": ["perseus-aristotle-rhetoric-1398b", "poets-org-sappho"],
+    "note": "Aristotle quotes Alcidamas: the Mytilenaeans Sappho, although she was a woman; poets.org: Plato called her the tenth Muse, likeness on coins"
+  },
+  "content/event-sheets/sappho-of-lesbos.json#6345eb4c48": {
+    "sentence": "Strabo names her among the famous people of Mytilene, beside the wise man Pittacus and the poet Alcaeus.",
+    "names": ["Strabo"],
+    "verdict": "ok",
+    "sources": ["lacuscurtius-strabo-13-2"],
+    "note": "Strabo 13.2.3: Sappho, a marvellous woman; no woman could rival Sappho even in a slight degree"
+  },
+  "content/event-sheets/sappho-of-lesbos.json#cca9ac89a7": {
+    "sentence": "Herodotus mentions her brother Charaxus, who bought the freedom of a famous woman in Egypt and went home to Mytilene.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["perseus-herodotus-2-135"],
+    "note": "Hdt 2.135: Charaxus freed Rhodopis, returned to Mytilene, bitterly attacked by Sappho in one of her poems"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#196016f081": {
+    "sentence": "Samuel Platner's dictionary of Roman places says its masonry of large blocks belongs to a rebuilding in the 300s BC, after the Gauls sacked Rome.",
+    "names": ["Platner"],
+    "verdict": "ok",
+    "sources": ["thayer-platner-murus-servii-tullii"],
+    "note": "Platner: as the result of the Gallic invasion the enceinte reinforced; Grotta Oscura fourth century; grey tufa cappellaccio usually assigned to earlier wall"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#20533b88ad": {
+    "sentence": "Luke says Caesar Augustus ordered a census of the whole empire, and everyone went to his own town to register (Luke 2:1-3).",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Luke 2:1-5, Bible text"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#462a39fc1b": {
+    "sentence": "Livy says later Romans praised Servius as the founder of the classes of the state, just as Numa had founded its religious laws.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-42"],
+    "note": "Livy 1.42: just as Numa author of religious laws, posterity extols Servius as founder of the divisions and classes"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#5e8b99be26": {
+    "sentence": "Livy credits him with Rome's first census.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-42"],
+    "note": "Livy 1.42 He instituted the census"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#67e22fa131": {
+    "sentence": "Luke tells of a later Roman census under Augustus",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Luke census, Bible text"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#72981ee25a": {
+    "sentence": "Livy says no one was openly deprived of his vote, but all the real voting power lay with the leading men.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-43"],
+    "note": "Livy 1.43: no one ostensibly deprived of his vote, all the voting power in the hands of the principal men"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#887f6afe5e": {
+    "sentence": "Dionysius dates the start of Servius' reign to 576 BC and the start of the next king's reign to 532.",
+    "names": ["Dionysius"],
+    "verdict": "ok",
+    "sources": ["hopkins-cloaca-maxima", "thayer-dionysius-4-1-23"],
+    "note": "Hopkins: Dionysius testifies Servius followed in 576, Tarquinius Superbus 532"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#889a578de3": {
+    "sentence": "Dionysius himself saw a problem.",
+    "names": ["Dionysius"],
+    "verdict": "ok",
+    "sources": ["thayer-dionysius-4-1-23"],
+    "note": "Dionysius 4.6-7 adds up the years: Tarquinius's wife in her seventy-fifth year"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#bf18034763": {
+    "sentence": "Dionysius gives the figure as 84,700, from the censors' records.",
+    "names": ["Dionysius"],
+    "verdict": "ok",
+    "sources": ["thayer-dionysius-4-1-23"],
+    "note": "Dionysius 4.22: as appears by the censors' records, 84,700"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#ce37273324": {
+    "sentence": "John Hopkins notes that these writers lived more than five hundred years later and had political motives of their own.",
+    "names": ["Hopkins"],
+    "verdict": "ok",
+    "sources": ["hopkins-cloaca-maxima"],
+    "note": "Hopkins: writing more than five hundred years after, with conspicuous political motives"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#d02f664938": {
+    "sentence": "Livy says he reigned forty-four years and was murdered, and Tarquin took the throne.",
+    "names": ["Livy", "Tarquin"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-44", "perseus-livy-1-48"],
+    "note": "Livy 1.48: Servius Tullius reigned forty-four years"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#d398749ccb": {
+    "sentence": "Livy reports that eighty thousand citizens are said to have been counted.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-44"],
+    "note": "Livy 1.44: Eighty thousand citizens are said to have been included"
+  },
+  "content/event-sheets/servius-tullius-king-of-rome.json#e0c8e19cf5": {
+    "sentence": "Roman writers say Servius Tullius, the sixth king of Rome, took the first census.",
+    "names": ["Tullius"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-42", "perseus-livy-1-43"],
+    "note": "Livy 1.42-43: He instituted the census; classes by property"
+  },
+  "content/event-sheets/shang-oracle-bones.json#0dd0b802af": {
+    "sentence": "They found that King Wu Ding reigned about 1254 to 1197 BC and that the Shang dynasty ended about 1041 BC.",
+    "names": ["Ding"],
+    "verdict": "ok",
+    "sources": ["liu-shang-oracle-bones-radiocarbon-2021"],
+    "note": "Liu et al. 2021: Wu Ding 1254-1197 BC, Shang terminated around 1041 BC; Li Xueqin et al. 1046"
+  },
+  "content/event-sheets/shang-oracle-bones.json#57baf44382": {
+    "sentence": "In 1899 Wang Yirong, chancellor of the Qing dynasty's Imperial College, saw that their marks were like the old characters on Zhou bronzes, and serious study began.",
+    "names": ["Yirong"],
+    "verdict": "ok",
+    "sources": ["liu-shang-oracle-bones-radiocarbon-2021"],
+    "note": "Liu et al.: dragon bones; In 1899 Wang Yirong, chancellor of the Imperial College of Qing, noted the markings like Zhou characters"
+  },
+  "content/event-sheets/shi-qiang-pan.json#9413234960": {
+    "sentence": "He is usually taken to be King Gong, who reigned from about 917 to 900 BC by one count. Lothar von Falkenhausen thinks he was more likely King Xiao, and dates the basin later, to the second quarter of the 9th century BC.",
+    "names": ["Falkenhausen"],
+    "verdict": "ok",
+    "sources": [
+      "nga-golden-age-chinese-archaeology",
+      "falkenhausen-2006-yangjiacun"
+    ],
+    "note": "NGA: King Gong (r. c. 917-900 BCE); Falkenhausen: usually identified with King Gong, in my opinion more likely King Xiao; Shi Qiang-pan dates to the second quarter of the ninth century"
+  },
+  "content/event-sheets/spring-and-autumn-annals.json#0f67ac6c98": {
+    "sentence": "The scholar Newell Ann Van Auken finds that the form changes in regular ways through the book.",
+    "names": ["Auken"],
+    "verdict": "ok",
+    "sources": ["van-auken-early-china-chunqiu"],
+    "note": "Van Auken: regular diachronic changes in form; accrued over time and was not the product of a single author or editor"
+  },
+  "content/event-sheets/spring-and-autumn-annals.json#1dab6da95b": {
+    "sentence": "Tradition said Confucius wrote it.",
+    "names": ["Confucius"],
+    "verdict": "ok",
+    "sources": ["chinaculture-spring-and-autumn-annals"],
+    "note": "Formerly said Confucius wrote it; some scholars: compiled by Lu historiographers, spread before the birth of Confucius; seen in Zuozhuan, Guliang, Gongyang"
+  },
+  "content/event-sheets/syracuse-founded.json#4136d61538": {
+    "sentence": "Livius notes that Thucydides does not say what this first settling was: a trade contact, an outpost or a real city.",
+    "names": ["Livius", "Thucydides"],
+    "verdict": "ok",
+    "sources": ["livius-syracuse"],
+    "note": "Livius: the great historian does not indicate what he means with to settle; first trade contact? real city? outpost?; Syracuse soon became a town"
+  },
+  "content/event-sheets/syracuse-founded.json#c2caede4de": {
+    "sentence": "Thucydides puts Syracuse one year after Naxos, which Livius dates to 734 BC.",
+    "names": ["Livius", "Thucydides"],
+    "verdict": "ok",
+    "sources": ["perseus-thucydides-6-3", "livius-syracuse"],
+    "note": "Lendering, Livius Syracuse: In 734, they founded Naxos"
+  },
+  "content/event-sheets/syracuse-founded.json#f5358edecc": {
+    "sentence": "Thucydides says the first Greeks in Sicily came from Chalcis and founded Naxos.",
+    "names": ["Thucydides"],
+    "verdict": "ok",
+    "sources": ["perseus-thucydides-6-3"],
+    "note": "Thuc 6.3: first Chalcidians founded Naxos; Syracuse the year afterwards by Archias, Heraclid from Corinth, driving out the Sicels from the island"
+  },
+  "content/event-sheets/tarquinius-priscus.json#2dc2f10172": {
+    "sentence": "After about thirty-eight years on the throne, Livy says, the sons of Ancus had him killed with an axe.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-40"],
+    "note": "Livy 1.40: about thirty-eight years on the throne; sons of Ancus; axe"
+  },
+  "content/event-sheets/tarquinius-priscus.json#31188035ed": {
+    "sentence": "Livy tells that in the reign of Ancus Marcius a wealthy, ambitious man called Lucumo moved to Rome from Tarquinii, where as the son of a Corinthian exile he could never rise.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-34", "perseus-livy-1-35"],
+    "note": "Livy 1.34: in the reign of Ancus a wealthy and ambitious man named Lucumo removed to Rome; son of Demaratus a Corinthian exile"
+  },
+  "content/event-sheets/tarquinius-priscus.json#3aa6bbdc96": {
+    "sentence": "Dionysius and Livy say Priscus began digging the Cloaca, Rome's great drain.",
+    "names": ["Dionysius", "Livy"],
+    "verdict": "ok",
+    "sources": ["hopkins-cloaca-maxima"],
+    "note": "Hopkins: both authors (Livy and Dionysius) credit Priscus with the Cloaca to drain the city about the Forum"
+  },
+  "content/event-sheets/tarquinius-priscus.json#82baaa16d5": {
+    "sentence": "Dionysius dates the start of the reign to 614 BC, and the start of Servius' reign to 576.",
+    "names": ["Dionysius"],
+    "verdict": "ok",
+    "sources": ["hopkins-cloaca-maxima"],
+    "note": "Hopkins: Dionysius: Priscus began 614 BC; Servius followed in 576"
+  },
+  "content/event-sheets/tarquinius-priscus.json#ac91255083": {
+    "sentence": "Hopkins follows the older dates, because pottery found in the Forum Boarium, on the Capitoline and on the Palatine backs them.",
+    "names": ["Hopkins"],
+    "verdict": "ok",
+    "sources": ["hopkins-cloaca-maxima"],
+    "note": "Hopkins: some scholars place start of Priscus' reign later than 575; ceramic finds at the Forum Boarium, Capitoline Temple and north slope of the Palatine corroborate"
+  },
+  "content/event-sheets/tarquinius-priscus.json#cb415b0ba0": {
+    "sentence": "Livy says he first marked out the space for the Circus Maximus, for races and boxing, with the horses and boxers brought mostly from Etruria.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["perseus-livy-1-35", "perseus-livy-1-38"],
+    "note": "Livy 1.35 Circus Maximus first marked, horses and boxers mostly from Etruria; 1.38 drained by conduits into the Tiber"
+  },
+  "content/event-sheets/tarquinius-priscus.json#d304923f48": {
+    "sentence": "The historian John Hopkins writes that it began as an open-air canal, and that the work was finished only under the last king, Tarquinius Superbus.",
+    "names": ["Hopkins"],
+    "verdict": "ok",
+    "sources": ["hopkins-cloaca-maxima"],
+    "note": "Hopkins: The Cloaca began as a monumental, open-air, fresh-water canal; completed in the late sixth century when Superbus finished the drainage canals"
+  },
+  "content/event-sheets/tartessos.json#c01fdbfba3": {
+    "sentence": "Herodotus tells that Greeks from Phocaea made friends with the king of Tartessos, Arganthonius, who ruled for eighty years. After the 6th century BC, Tartessos and its wealth faded, though its culture lived on inland for a time.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": [
+      "perseus-herodotus-1-163",
+      "natgeo-celestino-2024-tartessos",
+      "bas-locating-biblical-tarshish"
+    ],
+    "note": "Hdt 1.163 Arganthonius ruled eighty years; BAS: After the sixth century, Tartessos and its wealth began to fade; Celestino: culture spread to inland territories"
+  },
+  "content/event-sheets/temple-of-artemis-ephesus.json#117c67232b": {
+    "sentence": "Cartwright dates it to about 550 BC, the date given here, and both he and Pliny say it took 120 years to finish.",
+    "names": ["Cartwright"],
+    "verdict": "ok",
+    "sources": [
+      "whe-cartwright-temple-of-artemis-ephesus",
+      "perseus-pliny-natural-history-36-21"
+    ],
+    "note": "Cartwright: Begun c. 550 BCE, would take 120 years to complete; Pliny 36.21 a hundred and twenty years"
+  },
+  "content/event-sheets/temple-of-artemis-ephesus.json#3e094d4940": {
+    "sentence": "Croesus, king of Lydia, conquered Ephesus between 560 and 550 BC and then paid for new buildings, among them a great new temple to Artemis. Herodotus lists his gifts at Ephesus: oxen of gold and the greater part of the pillars, which survived to his own lifetime.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": [
+      "whe-cartwright-temple-of-artemis-ephesus",
+      "perseus-herodotus-1-92"
+    ],
+    "note": "Cartwright (WHE 2018, read via r.jina.ai): Croesus conquered Ephesus between 560 and 550 BCE and funded new buildings incl. great new temple; Hdt 1.92 oxen of gold and greater part of pillars"
+  },
+  "content/event-sheets/temple-of-artemis-ephesus.json#777859194b": {
+    "sentence": "John Turtle Wood found the site in 1869, and the digs there were run by the British Museum.",
+    "names": ["Wood"],
+    "verdict": "ok",
+    "sources": ["whe-cartwright-temple-of-artemis-ephesus"],
+    "note": "Cartwright: found in 1869 CE by John Turtle Wood; British Museum; column drum inscribed 'dedicated by Croesus'; Pliny: almost double the size of the Parthenon"
+  },
+  "content/event-sheets/temple-of-artemis-ephesus.json#8f34a6cab7": {
+    "sentence": "Pliny names the architect Chersiphron, but Cartwright notes that Chersiphron and his son may have lived in the 8th century BC and worked on the first temple on the site.",
+    "names": ["Cartwright"],
+    "verdict": "ok",
+    "sources": [
+      "whe-cartwright-temple-of-artemis-ephesus",
+      "perseus-pliny-natural-history-36-21"
+    ],
+    "note": "Cartwright: Pliny names Chersiphron; both may have actually lived in the 8th century BCE and been involved in the very first version"
+  },
+  "content/event-sheets/the-battle-of-mons-graupius.json#093482d535": {
+    "sentence": "Tacitus has Agricola say Britain was conquered, but the far north never came under its rule.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": [
+      "fordham-tacitus-agricola",
+      "encyclopaedia-romana-mons-graupius"
+    ],
+    "note": "Agricola 33: Britain has been both discovered and subdued; ER: in spite of Tacitus' statement the highlands still were relatively free"
+  },
+  "content/event-sheets/the-battle-of-mons-graupius.json#0e5010aebb": {
+    "sentence": "Tacitus says more than 30,000 armed men gathered there, led by Calgacus.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["fordham-tacitus-agricola"],
+    "note": "Agricola 29: More than 30,000 armed men; Calgacus"
+  },
+  "content/event-sheets/the-battle-of-mons-graupius.json#49122f6fea": {
+    "sentence": "Tacitus counts about 10,000 of them killed and 360 Romans.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": [
+      "fordham-tacitus-agricola",
+      "encyclopaedia-romana-mons-graupius"
+    ],
+    "note": "Agricola 37: About 10,000 slain, 360 Romans; ER: figures that may be rhetorical, invented, or estimated"
+  },
+  "content/event-sheets/the-battle-of-mons-graupius.json#6741389ebb": {
+    "sentence": "Tacitus gives Calgacus (Galgacus in this translation) a speech before the battle against Roman rule: \"they make a solitude and call it peace.\"",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["fordham-tacitus-agricola"],
+    "note": "Agricola 30: they make a solitude and call it peace; 35: auxiliary infantry 8,000, 3,000 cavalry, legions before the camp"
+  },
+  "content/event-sheets/the-battle-of-mons-graupius.json#8c74997628": {
+    "sentence": "Bennachie in Aberdeenshire has been the favourite of many, but others argue for Raedykes, the Pass of Grange, Duncrub or the Gask Ridge, and in 2016 Historic Environment Scotland said none of the sites could be identified with any certainty.",
+    "names": ["Scotland"],
+    "verdict": "ok",
+    "sources": ["encyclopaedia-romana-mons-graupius"],
+    "note": "ER: Bennachie, Raedykes, Pass of Grange, Duncrub; 2016 Historic Environment Scotland: not possible to identify"
+  },
+  "content/event-sheets/the-battle-of-mons-graupius.json#a8fe517c97": {
+    "sentence": "Tacitus, Agricola's son-in-law, is the only writer who tells of the battle.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": [
+      "encyclopaedia-romana-mons-graupius",
+      "fordham-tacitus-agricola"
+    ],
+    "note": "ER: Tacitus' description is the only literary evidence; Agricola my father-in-law"
+  },
+  "content/event-sheets/the-battle-of-mons-graupius.json#ca80fb4c3c": {
+    "sentence": "Tacitus calls the Britons barbarians, and puts in Calgacus' mouth that they live \"on the uttermost confines of the earth and of freedom.\" Colossians names barbarians and Scythians among those who are one in Christ.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["fordham-tacitus-agricola"],
+    "note": "Agricola 30: we who dwell on the uttermost confines of the earth and of freedom; barbarians"
+  },
+  "content/event-sheets/the-battle-of-mons-graupius.json#ebbfc82d99": {
+    "sentence": "What the reader gains is a view from the other side: Tacitus, a Roman, imagines a free people's anger at the empire the New Testament's churches lived under.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["fordham-tacitus-agricola"],
+    "note": "Tacitus gives Calgacus the speech against Rome"
+  },
+  "content/event-sheets/the-begram-treasure.json#580e18c2b1": {
+    "sentence": "The treasure was divided between the Musée Guimet and the National Museum of Afghanistan in Kabul.",
+    "names": ["Guimet"],
+    "verdict": "ok",
+    "sources": ["guimet-begram-ivories"],
+    "note": "Guimet: treasure equally divided between the Musee Guimet and the National Museum of Afghanistan in Kabul"
+  },
+  "content/event-sheets/the-begram-treasure.json#7f06c210d9": {
+    "sentence": "History Hit counts over 180 pieces of Roman glass and over 1,000 bone and ivory carvings made in India.",
+    "names": ["Hit", "History"],
+    "verdict": "ok",
+    "sources": ["historyhit-begram-hoard", "guimet-begram-ivories"],
+    "note": "History Hit: over 180 pieces of Roman glass; over 1,000 bone and ivory carvings crafted in India"
+  },
+  "content/event-sheets/the-begram-treasure.json#8ffb2f568c": {
+    "sentence": "The Guimet dates one of the ivories, the two female figures, to the 1st century.",
+    "names": ["Guimet"],
+    "verdict": "ok",
+    "sources": ["guimet-begram-ivories", "aia-museum-under-siege"],
+    "note": "Guimet: Two female figures under a portico, 1st century; AIA: first to third centuries A.D."
+  },
+  "content/event-sheets/the-begram-treasure.json#9b3f87eed6": {
+    "sentence": "History Hit puts the lacquer between the end of the 1st century BC and the early 1st century AD.",
+    "names": ["History"],
+    "verdict": "ok",
+    "sources": ["historyhit-begram-hoard"],
+    "note": "History Hit: lacquer between the end of the 1st century BC and the early 1st century AD"
+  },
+  "content/event-sheets/the-buddha.json#69841c0271": {
+    "sentence": "Ezra says that in his first year Cyrus let the exiles of Judah go home to build the house of the LORD in Jerusalem (Ezra 1:1-3). Livius notes that the date of that return has serious problems, and that digs suggest it came much later.",
+    "names": ["Livius"],
+    "verdict": "ok",
+    "sources": ["livius-cyrus-the-great"],
+    "note": "Lendering, Livius: serious chronological problems; archaeological evidence suggests the return took place much later"
+  },
+  "content/event-sheets/the-buddha.json#bb1c946eb3": {
+    "sentence": "The philosopher Mark Siderits writes that Gautama first joined wandering ascetics who claimed to know the way out of suffering.",
+    "names": ["Siderits"],
+    "verdict": "ok",
+    "sources": ["sep-buddha"],
+    "note": "SEP Buddha, copyright 2023 Mark Siderits: first took up with wandering ascetics; struck out on his own; remaining 45 years teaching"
+  },
+  "content/event-sheets/the-buddha.json#db17781d0b": {
+    "sentence": "Siderits notes that his dates were long thought to be about 560 to 480 BC, but many scholars now hold that he died about 405 BC.",
+    "names": ["Siderits"],
+    "verdict": "ok",
+    "sources": ["sep-buddha"],
+    "note": "Siderits: thought approximately 560-480 BCE, many scholars now hold he died around 405 BCE"
+  },
+  "content/event-sheets/the-colosseum-opens.json#522ba32f6c": {
+    "sentence": "Titus was the general who took Jerusalem; Suetonius tells how he shot down twelve of its defenders in the final attack. Josephus says the spoils taken from the Temple, among them its golden table and lampstand, were carried in the triumph at Rome. Jesus had said of its great buildings, \"Not one stone here will be left on another\"",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["suetonius-titus", "josephus-jewish-war-7"],
+    "note": "Suet. Titus 5: slew twelve of the defenders; Josephus: golden table, candlestick of gold"
+  },
+  "content/event-sheets/the-colosseum-opens.json#64bef953e7": {
+    "sentence": "Suetonius says he showed five thousand wild beasts in a single day; Dio counts nine thousand animals killed, and sea fights on a flooded floor, in games that went on for a hundred days.",
+    "names": ["Suetonius", "Dio"],
+    "verdict": "ok",
+    "sources": ["suetonius-titus", "cassius-dio-roman-history-66"],
+    "note": "Suet. Titus 7: five thousand wild beasts in a single day; Dio 66.25: nine thousand, a hundred days"
+  },
+  "content/event-sheets/the-colosseum-opens.json#6937f42c20": {
+    "sentence": "Platner and Ashby, writing in 1929, thought it seated no more than about 45,000, with room for 5,000 more standing; other estimates run from 50,000 to 80,000.",
+    "names": ["Ashby", "Platner"],
+    "verdict": "ok",
+    "sources": ["platner-ashby-amphitheatrum-flavium", "wikipedia-colosseum"],
+    "note": "Platner: seating cannot have exceeded forty-five thousand, standing room for about five thousand more; Wikipedia: 50,000 to 80,000; by the year 1000 Colosseum"
+  },
+  "content/event-sheets/the-colosseum-opens.json#dbf82c0e3d": {
+    "sentence": "Suetonius says the plan for an amphitheater in the middle of the city went back to Augustus.",
+    "names": ["Suetonius", "Augustus"],
+    "verdict": "ok",
+    "sources": ["suetonius-vespasian", "platner-ashby-amphitheatrum-flavium"],
+    "note": "Suet. Vesp. 9: amphitheatre in the heart of the city, a plan Augustus had cherished; Platner: to the top of the second arcade, dedicated before 79"
+  },
+  "content/event-sheets/the-garamantes-farm-the-sahara.json#35259d8c3a": {
+    "sentence": "EBSCO says foggaras were underground canals that carried groundwater to the oases. Keys says the people drew on that water for some 600 years, and that by the fourth century AD it was running out.",
+    "names": ["Keys"],
+    "verdict": "ok",
+    "sources": ["ebsco-libyan-garamantes", "keys-kingdom-of-the-sands"],
+    "note": "EBSCO: foggara underground irrigation; Keys: some 600 years, fourth-century Garamantes found the water running out"
+  },
+  "content/event-sheets/the-garamantes-farm-the-sahara.json#73de0f83cf": {
+    "sentence": "Keys puts the Garamantes' height around AD 150, and EBSCO more broadly says the second and third centuries AD, when the population may have reached about 50,000.",
+    "names": ["Keys"],
+    "verdict": "ok",
+    "sources": ["keys-kingdom-of-the-sands", "ebsco-libyan-garamantes"],
+    "note": "Keys: by around A.D. 150 kingdom covered 70,000 sq mi; EBSCO: fifty thousand at height in second and third centuries"
+  },
+  "content/event-sheets/the-garamantes-farm-the-sahara.json#cd733a126b": {
+    "sentence": "Their main town, Garama, in the Jarma Oasis, held about four thousand people.",
+    "names": ["Garama"],
+    "verdict": "ok",
+    "sources": ["keys-kingdom-of-the-sands"],
+    "note": "Keys: Garama (Jarma Oasis) population of some four thousand"
+  },
+  "content/event-sheets/the-garamantes-farm-the-sahara.json#ed3923c817": {
+    "sentence": "They became an important trading partner of Rome. Keys lists imported luxuries such as wine and olive oil.",
+    "names": ["Keys"],
+    "verdict": "ok",
+    "sources": ["ebsco-libyan-garamantes", "keys-kingdom-of-the-sands"],
+    "note": "EBSCO: became important trading partner; Keys: imported luxuries such as wine and olive oil"
+  },
+  "content/event-sheets/thera-eruption.json#2af2249b46": {
+    "sentence": "As early as 1939 Marinatos argued that the eruption brought down the Minoan palaces of Crete, about 110 km to the south.",
+    "names": ["Marinatos"],
+    "verdict": "ok",
+    "sources": ["heritagedaily-thera-date-debate"],
+    "note": "HeritageDaily: As early as 1939 Marinatos; Crete about 110 km south; LM IB around 1450 BCE"
+  },
+  "content/event-sheets/thera-eruption.json#32a41d8124": {
+    "sentence": "Sturt Manning argues that with the new date the Hyksos world, centred on their port city of Avaris in the Nile Delta, becomes the setting for Aegean culture in this period, rather than Egypt's New Kingdom.",
+    "names": ["Manning"],
+    "verdict": "ok",
+    "sources": ["manning-thera-date-debate-blog"],
+    "note": "Manning blog: Hyksos world the critical milieu for Aegean, not the New Kingdom; port city at Avaris in the Nile Delta"
+  },
+  "content/event-sheets/thera-eruption.json#a4740af856": {
+    "sentence": "Pottery matched to Egypt's chronology long gave about 1530 to 1500 BC. Radiocarbon from Akrotiri and other sites gave 1660 to 1613 BC, and an olive tree buried alive by the eruption gave 1627 to 1600 BC. Manning's 2022 study, using newer methods, gives most likely about 1606 to 1589 BC, and within a wider range about 1609 to 1560 BC, close to the event's date of about 1600 BC.",
+    "names": ["Manning"],
+    "verdict": "ok",
+    "sources": [
+      "manning-thera-second-intermediate-2022",
+      "heritagedaily-thera-date-debate"
+    ],
+    "note": "Manning 2022: ~1530-1500 conventional; ~1606-1589 (68.3%), ~1609-1560 (95.4%); HeritageDaily: 1660-1613, olive tree 1627-1600"
+  },
+  "content/event-sheets/thomas-lands-at-muziris.json#1c4fa18c61": {
+    "sentence": "Eusebius, who wrote in the early 300s, says only that tradition gave Parthia to Thomas.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "Eusebius 3.1: Parthia, according to tradition, was allotted to Thomas"
+  },
+  "content/event-sheets/thomas-lands-at-muziris.json#1e66accba1": {
+    "sentence": "Charles Nicholl writes that in the Kerala tradition the apostle landed on the Malabar coast, at the port the Greeks and Romans knew as Muziris.",
+    "names": ["Nicholl"],
+    "verdict": "ok",
+    "sources": ["lrb-nicholl-the-other-thomas"],
+    "note": "Nicholl LRB: Muziris; kingdom of the Cheras; seven churches; martyred in 72 AD at Mylapore"
+  },
+  "content/event-sheets/thomas-lands-at-muziris.json#36880c8f79": {
+    "sentence": "Nicholl notes that the Acts of Thomas, the text that tells of his mission in India, is dated to the third century, and that it places his mission shortly after the Resurrection, which would be about 30.",
+    "names": ["Nicholl"],
+    "verdict": "ok",
+    "sources": ["lrb-nicholl-the-other-thomas"],
+    "note": "Nicholl: original text generally dated to the third century; mission began shortly after the Resurrection, around 30 AD; Kerala year 52"
+  },
+  "content/event-sheets/tikal-founds-its-royal-line.json#f9e603d5cd": {
+    "sentence": "Tikal's royal line is dated to around 90. Irenaeus, an early Christian writer, says John's vision in Revelation was seen \"towards the end of Domitian's reign.\" Domitian was already emperor in the mid-80s, when he recalled Agricola from Britain. In much the same years, an ocean away, a Maya king was founding a royal line.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": [
+      "ebsco-maya-royal-dynasty-tikal",
+      "irenaeus-against-heresies-5-30",
+      "encyclopaedia-romana-mons-graupius"
+    ],
+    "note": "EBSCO around 90 CE; Irenaeus 5.30: towards the end of Domitian's reign; ER: Agricola recalled by Domitian"
+  },
+  "content/event-sheets/trung-sisters-revolt.json#865df3de3f": {
+    "sentence": "National Geographic dates the defeat to AD 43 and says Vietnam stayed under Chinese control until 939.",
+    "names": ["Geographic"],
+    "verdict": "ok",
+    "sources": ["natgeo-trung-sisters"],
+    "note": "NatGeo: victory in A.D. 43; independence in 939"
+  },
+  "content/event-sheets/trung-sisters-revolt.json#dfec972f1e": {
+    "sentence": "The revolt began in AD 40, and National Geographic puts the defeat in AD 43, which agrees with the event. The sources differ on details: National Geographic names the Han general as Ma Huan, while OpenLearn names Ma Yuan, and National Geographic says no one knows exactly how the sisters died.",
+    "names": ["Geographic"],
+    "verdict": "ok",
+    "sources": ["natgeo-trung-sisters", "openlearn-trung-sisters"],
+    "note": "NatGeo: Ma Huan; No one knows exactly what happened to the sisters; OpenLearn: Ma Yuan"
+  },
+  "content/event-sheets/tumulus-of-midas.json#eb0ac13797": {
+    "sentence": "The archaeologist Rodney Young dug into the mound in 1957.",
+    "names": ["Young"],
+    "verdict": "ok",
+    "sources": ["penn-gordion-iron-age"],
+    "note": "Penn: Excavated by Rodney Young in 1957; Peter Kuniholm of Cornell University dendrochronological studies"
+  },
+  "content/event-sheets/urnfield-culture.json#18ce1655fd": {
+    "sentence": "Peter Bogucki suggests this was a change in what people thought the body meant for the life after death.",
+    "names": ["Bogucki"],
+    "verdict": "ok",
+    "sources": ["bogucki-urnfields"],
+    "note": "Bogucki: fundamental change in attitude toward the body's role in the afterlife"
+  },
+  "content/event-sheets/urnfield-culture.json#fed0da7b6a": {
+    "sentence": "Bogucki puts the urnfields at about 1300 to 750 BC, adding that the end is a vague boundary, since much carries on into the Early Iron Age. Other accounts start earlier: urn burials in fields appear on the Hungarian plain in the 1400s BC, and the custom spread across central and western Europe from the 1300s to the 800s BC. After it came the Hallstatt culture of the Alps.",
+    "names": ["Bogucki"],
+    "verdict": "ok",
+    "sources": ["bogucki-urnfields", "ebsco-urnfield-culture"],
+    "note": "Bogucki: approximately 1300-750 b.c., end a very vague and imprecise boundary, continue into Hallstatt C; EBSCO: Hungarian plain fifteenth century, fourteenth to ninth centuries through central and western Europe, Hallstatt in the Alps"
+  },
+  "content/event-sheets/villanovan-culture.json#1ea3f58b71": {
+    "sentence": "Northern and central Italy, from Bologna to Etruria",
+    "names": ["Bologna"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Where line, place"
+  },
+  "content/event-sheets/villanovan-culture.json#79f5230b30": {
+    "sentence": "The culture is named after Villanova, near Bologna.",
+    "names": ["Bologna"],
+    "verdict": "ok",
+    "sources": [
+      "bologna-gozzadini-archaeologist-wife",
+      "whe-villanovan-culture"
+    ],
+    "note": "Bologna: May 1853 Gozzadini dig, about two hundred tombs; WHE: estate near Bologna, 1853"
+  },
+  "content/event-sheets/virgil-writes-aeneid.json#9b55d5c55c": {
+    "sentence": "EBSCO says his final request was that Varius and Tucca burn it, and that tradition has Augustus himself step in to save it.",
+    "names": ["Augustus"],
+    "verdict": "ok",
+    "sources": ["ebsco-virgil", "encyclopedia-aeneid"],
+    "note": "EBSCO: final request that Varius and Tucca burn the Aeneid; tradition has it Augustus; Encyclopedia.com: cannot be checked"
+  },
+  "content/event-sheets/virgil-writes-aeneid.json#f4603defcf": {
+    "sentence": "The Augustus who saved the poem, by tradition, is the emperor named in Luke: 'Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire.'",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Luke 2:1, Bible text"
+  },
+  "content/event-sheets/wang-chong-writes-the-lunheng.json#b47148a667": {
+    "sentence": "Chen says he was deeply opposed to magic.",
+    "names": ["Chen"],
+    "verdict": "ok",
+    "sources": ["iep-wang-chong", "gale-wang-chong"],
+    "note": "IEP: only extant work Lunheng; Gale: He was deeply opposed to magic itself"
+  },
+  "content/event-sheets/wang-chong-writes-the-lunheng.json#b5fa518649": {
+    "sentence": "Wang Chong, born in AD 27 in Han China, wrote the Lunheng, or Balanced Discourses.",
+    "names": ["Chong"],
+    "verdict": "ok",
+    "sources": ["iep-wang-chong"],
+    "note": "IEP: born 27 C.E.; ghosts; thunder and lightning anger of Heaven"
+  },
+  "content/event-sheets/wang-chong-writes-the-lunheng.json#e870d5b728": {
+    "sentence": "Its title gives his years as 25 to 100, and Gale's gives c. 27 to 100.",
+    "names": ["Gale"],
+    "verdict": "ok",
+    "sources": ["iep-wang-chong", "gale-wang-chong"],
+    "note": "IEP title (25-100 C.E.); Gale title Wang Chong (c. 27-100)"
+  },
+  "content/event-sheets/wang-mang-xin-dynasty.json#0b9ce51362": {
+    "sentence": "In AD 9 the official Wang Mang took the throne and founded the Xin dynasty.",
+    "names": ["Mang"],
+    "verdict": "ok",
+    "sources": ["ebsco-wang-mang"],
+    "note": "EBSCO: Xin Dynasty 9 to 23 C.E.; floods of the Yellow River, peasant revolt, death in 23"
+  },
+  "content/event-sheets/white-horse-temple.json#02a3b6811e": {
+    "sentence": "An adviser told him of a god in the West called Buddha, so the emperor sent an envoy to India to ask about the Buddha's teaching, and after that, paintings and statues of the Buddha appeared in China.",
+    "names": ["West"],
+    "verdict": "ok",
+    "sources": ["hill-hou-hanshu-western-regions"],
+    "note": "Hill, Hou Hanshu: current tradition Emperor Ming dreamed of a tall golden man; envoy to Tianzhu; paintings and statues appeared"
+  },
+  "content/event-sheets/white-horse-temple.json#db630a5b57": {
+    "sentence": "Even the Book of the Later Han, put together by Fan Ye, who died in 445, calls the dream a tradition and gives no year. Other tellings date the dream to 60 and the monks' arrival to 67.",
+    "names": ["Ye"],
+    "verdict": "ok",
+    "sources": [
+      "hill-hou-hanshu-western-regions",
+      "wikipedia-white-horse-temple"
+    ],
+    "note": "Hill: compiled by Fan Ye, who died in 445 CE; Wikipedia: 60 CE dream, met monks in 67 CE"
+  },
+  "content/event-sheets/white-tiger-hall-council.json#013ea2f54c": {
+    "sentence": "In 79 Emperor Zhang of the Han dynasty gathered scholars in the White Tiger Hall of his palace at Luoyang to settle the true meaning of the Chinese classics.",
+    "names": ["Zhang"],
+    "verdict": "ok",
+    "sources": [
+      "shi-jian-white-tiger-hall-conference",
+      "wikipedia-bai-hu-tong"
+    ],
+    "note": "Shi Jian: fourth year (79) of Jianchu; Wikipedia: White Tiger Hall in Northern Palace of Luoyang, true meanings of the classics"
+  },
+  "content/event-sheets/white-tiger-hall-council.json#487e9a7b7b": {
+    "sentence": "Emperor Zhang of Han and the court's scholars",
+    "names": ["Zhang"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Who line"
+  },
+  "content/event-sheets/white-tiger-hall-council.json#79994aeb6e": {
+    "sentence": "The emperor could steer the talks, Shi Jian argues, but he could not ignore the scholars' agreement or simply order them to side with him.",
+    "names": ["Jian"],
+    "verdict": "ok",
+    "sources": ["shi-jian-white-tiger-hall-conference", "wikipedia-ban-chao"],
+    "note": "Shi Jian: Emperor Zhang could weigh in, could not ignore the consensus nor mandate agreement; Wikipedia: elder brother Ban Gu"
+  },
+  "content/event-sheets/white-tiger-hall-council.json#9c46d438e0": {
+    "sentence": "The date is fixed: the fourth year of Emperor Zhang's Jianchu reign, 79. The book is another matter.",
+    "names": ["Zhang"],
+    "verdict": "ok",
+    "sources": [
+      "shi-jian-white-tiger-hall-conference",
+      "wikipedia-bai-hu-tong"
+    ],
+    "note": "Shi Jian: fourth year (79) of Jianchu; Wikipedia: traditional view Ban Gu; some scholars: material as late as the 3rd century CE"
+  },
+  "content/event-sheets/white-tiger-hall-council.json#def6b196b4": {
+    "sentence": "Shi Jian, who has traced how the book came together, finds two records behind it.",
+    "names": ["Jian"],
+    "verdict": "ok",
+    "sources": ["shi-jian-white-tiger-hall-conference"],
+    "note": "Shi Jian: Baihu yizou the debaters' positions sent to Emperor Zhang; Baihu tongde lun final rulings edited by Ban Gu; archivists condensed it into the Baihu tong"
+  },
+  "content/event-sheets/xu-shen-finishes-the-shuowen-jiezi.json#10b805237b": {
+    "sentence": "The text that survives comes through an edition made in 986 by order of the Song emperor, and later scholars such as Duan Yucai wrote commentaries on it.",
+    "names": ["Yucai"],
+    "verdict": "ok",
+    "sources": ["wikipedia-shuowen-jiezi"],
+    "note": "Wikipedia: In 986 Emperor Taizong of Song ordered Xu Xuan edition; Qing scholar Duan Yucai; superseded since oracle bone script discovery"
+  },
+  "content/event-sheets/yayoi-rice.json#e4ed9b9f2e": {
+    "sentence": "The start of the Yayoi was long placed about the 5th century BC, or about 300 BC. A team at the National Museum of Japanese History argued, from radiocarbon dates, that it began about 500 years earlier. Newer dates place the first paddies in northern Kyushu by the 10th century BC.",
+    "names": ["Newer", "History"],
+    "verdict": "ok",
+    "sources": [
+      "sakamoto-yayoi-radiocarbon",
+      "ebsco-yayoi-period-begins",
+      "onuki-2005-yayoi-chronology"
+    ],
+    "note": "Sakamoto 2023: considered around 5th century BCE; paddy rice in northern Kyushu by 10th century BCE; EBSCO 300 BCE; Onuki: NMJH team, 500 years older"
+  },
+  "content/event-sheets/zhou-yi.json#3e7e5bb1cc": {
+    "sentence": "Tradition says King Wen and the Duke of Zhou wrote it in the 11th century BC. Edward Shaughnessy argues it could not have been written much before about 800 BC, and most probably in the last two decades of the 9th century BC. A common view is that it reached its present form by about the 9th or 8th century BC.",
+    "names": ["Shaughnessy"],
+    "verdict": "ok",
+    "sources": [
+      "sep-chinese-change",
+      "shaughnessy-2022-zhouyi-ch1",
+      "adler-zhu-xi-and-yi"
+    ],
+    "note": "SEP: allegedly King Wen and Duke of Zhou 11th c.; Shaughnessy: most probably last two decades of ninth century BCE; Adler: present state by about 9th or 8th century BCE"
+  },
+  "content/event-sheets/zhou-yi.json#554dc08bb2": {
+    "sentence": "Commentaries called the Ten Wings were added from the 5th to the 2nd century BC, and by about 135 BC text and commentaries were joined as one book.",
+    "names": ["Commentaries"],
+    "verdict": "ok",
+    "sources": ["sep-chinese-change"],
+    "note": "SEP: Ten Wings 5th to 2nd century BCE; by 135 BCE combined"
+  },
+  "content/event-sheets/zoskales-rules-the-red-sea-coast.json#0022041339": {
+    "sentence": "The editor's note to Schoff's translation dates the Periplus to around the middle of the first century AD. The event page says AD 40 to 70 and calls it debated.",
+    "names": ["Schoff"],
+    "verdict": "ok",
+    "sources": ["schoff-periplus"],
+    "note": "Editor's introduction: anonymous work from around the middle of the first century CE"
+  },
+  "content/event-sheets/zoskales-rules-the-red-sea-coast.json#48313f9849": {
+    "sentence": "The Periplus calls its ruler Zoscales, Schoff's spelling, and says he governed the coastal region beyond the Calf-Eaters.",
+    "names": ["Schoff"],
+    "verdict": "ok",
+    "sources": ["schoff-periplus"],
+    "note": "Schoff Periplus 5: from the Calf-Eaters to the other Berber country governed by Zoscales, miserly, always striving for more, otherwise upright, acquainted with Greek literature"
   }
 }
