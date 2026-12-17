@@ -24,11 +24,135 @@
       "text": "In Mark, some say Jesus is Elijah, and Elijah appears with Moses talking to Jesus on the mountain.",
       "certainty": "scripture",
       "refs": ["Mark 8:28", "Mark 9:4"]
+    },
+    {
+      "text": "Elijah told Ahab there would be neither dew nor rain except at his word, and was fed by ravens at the brook Cherith.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 17:1-6"],
+      "section": "story"
+    },
+    {
+      "text": "On Mount Carmel fire from the LORD consumed Elijah's sacrifice, and the people confessed that the LORD is God.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 18:36-39"],
+      "section": "story"
+    },
+    {
+      "text": "At Horeb the LORD came to Elijah in a still, small voice and told him to anoint Hazael, Jehu and Elisha.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 19:9-18"],
+      "section": "story"
+    },
+    {
+      "text": "Malachi says God will send Elijah the prophet before the Day of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Mal 4:5-6"],
+      "section": "later"
+    },
+    {
+      "text": "Jesus said Elijah had already come, and the disciples understood he meant John the Baptist.",
+      "certainty": "scripture",
+      "refs": ["Matt 17:10-13"],
+      "section": "later"
+    },
+    {
+      "text": "Scholars generally agree Elijah was a historical prophet, but think the stories reflect later theological shaping.",
+      "certainty": "debated",
+      "sources": ["wikipedia-elijah"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A real prophet, heroic telling",
+          "text": "Most scholars accept a ninth-century prophet named Elijah, and see the stories as popular legend shaped by later reflection.",
+          "sources": ["wikipedia-elijah"]
+        },
+        {
+          "label": "Largely legend",
+          "text": "Others treat the miracle stories as the work of later storytellers in the prophetic schools, and say little can be known of the man.",
+          "sources": ["wikipedia-elijah"]
+        }
+      ]
     }
   ],
   "tags": {
-    "people": ["moses"]
+    "people": ["moses", "elisha", "john-the-baptist", "jesus"],
+    "passages": ["1Kgs 17:1-2Kgs 2:18", "Mal 4:5-6", "Mark 9:4"]
   },
   "status": "draft",
-  "portrait": "sketch-elijah"
+  "portrait": "sketch-elijah",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Elijah is the prophet who stood against King Ahab and Baal worship in the northern kingdom of Israel, in the ninth century BC. He called down fire on Mount Carmel, heard a “still, small voice” on Mount Horeb, and went up to heaven in a whirlwind without dying. Later writers expected him to return before the Day of the LORD.[^wikipedia-elijah]"
+      ],
+      "when-where": [
+        "Elijah is called “the Tishbite, who was among the settlers of Gilead,” east of the Jordan (1 Kings 17:1). He appears in the reigns of Ahab and his son Ahaziah of Israel, in the ninth century BC.",
+        "From Gilead he went to the brook Cherith, to Zarephath near Sidon, to Mount Carmel, to Beersheba and Mount Horeb, and to Jezreel and Samaria. He was taken up near the Jordan (2 Kings 2:11).[^wikipedia-elijah]"
+      ],
+      "family": [
+        "The Bible gives no father, mother or wife for Elijah. Only his home region is named, Gilead (1 Kings 17:1). Later Jewish writers guessed at his tribe: Gad, Benjamin, or a priestly line, and some linked him to Phinehas.[^wikipedia-elijah]",
+        "His closest tie was to Elisha, whom he called from the plow by throwing his cloak around him (1 Kings 19:19). Elisha called him “My father, my father” (2 Kings 2:12)."
+      ],
+      "role": [
+        "Elijah is a prophet, and the first of the great prophets of Israel's kings. He is a miracle worker and a leader of the “sons of the prophets,” the prophets' guilds that Elisha later led.[^wikipedia-elijah]",
+        "His name means “my God is the LORD,” and his work matched it. Baal was thought to give rain, so Elijah began by saying there would be “neither dew nor rain in these years except at my word” (1 Kings 17:1)."
+      ],
+      "story": [
+        "After he told Ahab of the drought, Elijah hid by the brook Cherith, where “the ravens would bring him bread and meat in the morning and evening” (1 Kings 17:6). When it dried up, he lodged with a widow in Zarephath. Her flour and oil did not run out, and he prayed her dead son back to life (1 Kings 17:14, 21-22).",
+        "On Mount Carmel he asked the people, “How long will you waver between two opinions?” He and the prophets of Baal each prepared a bull. “The God who answers by fire, He is God.” Baal's prophets cried out all day with no answer, and then “the fire of the LORD fell” on Elijah's altar. The people said, “The LORD, He is God!” (1 Kings 18:21, 24, 38-39). The rain returned after the drought.",
+        "Jezebel swore to kill him, and Elijah fled south. Under a broom tree he prayed, “Take my life.” An angel fed him, and he walked forty days to Horeb. There the LORD was not in the wind, earthquake or fire, but in “a still, small voice” (1 Kings 19:4, 12). He was told to anoint Hazael, Jehu and Elisha.",
+        "He later faced Ahab over Naboth's vineyard, and told Ahaziah he would die for asking Baal-zebub of Ekron (1 Kings 21:19; 2 Kings 1:2-4)."
+      ],
+      "words": [
+        "Elijah speaks sharply and briefly. To Ahab, who called him “my enemy,” he said, “I have found you out because you have sold yourself to do evil in the sight of the LORD” (1 Kings 21:20).",
+        "On Carmel he mocked Baal's prophets at noon, saying their god might be asleep or on a journey (1 Kings 18:27). His prayer there is plain: that the people may know the LORD is God (1 Kings 18:36-37)."
+      ],
+      "character": [
+        "Elijah is bold and fiery. Ahaziah's messengers knew him as “a hairy man” with “a leather belt around his waist” (2 Kings 1:8). He called down fire on two companies of soldiers, and spared the third that begged (2 Kings 1:9-14).",
+        "He is also tired and afraid. After Carmel he ran, sat down and said, “I have had enough, LORD” (1 Kings 19:4). James says, “Elijah was a man just like us,” and holds up his prayer as a model (James 5:17-18)."
+      ],
+      "end": [
+        "Elijah did not die. He and Elisha crossed the Jordan on dry ground, and Elisha asked for “a double portion of your spirit.” Then “a chariot of fire with horses of fire appeared and separated the two of them, and Elijah went up into heaven in a whirlwind” (2 Kings 2:9-11).",
+        "His cloak fell to Elisha. Later Jewish and Christian writers differed over where he went: heaven proper, or paradise.[^wikipedia-elijah] A letter “from Elijah” to Jehoram of Judah in 2 Chronicles 21:12 is read as a puzzle, since it seems to come after he was taken."
+      ],
+      "later": [
+        "Malachi ends with God's promise: “Behold, I will send you Elijah the prophet before the coming of the great and awesome Day of the LORD” (Malachi 4:5). Jews set a cup and a chair for Elijah, at the Passover seder and at circumcisions, and ask for his coming at the end of the Sabbath.[^wikipedia-elijah]",
+        "In the Gospels people wonder if Jesus is Elijah. The angel said John the Baptist would go before the Lord “in the spirit and power of Elijah” (Luke 1:17). Jesus said, “Elijah has already come,” and the disciples understood He meant John (Matthew 17:12-13). On the mountain of the Transfiguration, Elijah and Moses spoke with Jesus (Mark 9:4). Islam also honors him as a prophet.[^wikipedia-elijah]"
+      ],
+      "outside": [
+        "Scholars generally agree a prophet named Elijah lived under Ahab and Ahaziah. They hold that the Bible tells his story in a heroic, theological style, so it is not simple history.[^wikipedia-elijah]",
+        "Baal was the Canaanite god of rain, thunder and dew, and Ahab's wife Jezebel came from Sidon in Phoenicia, where Baal was worshipped. That is why a drought and a contest of fire are the heart of Elijah's story.[^wikipedia-elijah]"
+      ],
+      "questions": [
+        "On Carmel Elijah asked, “How long will you waver between two opinions?” What does a half-way faith look like today?",
+        "Elijah ran away after his greatest victory. Why might someone feel lowest just after a high point?",
+        "God was not in the wind, the earthquake or the fire. Where do you listen for a still, small voice?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet of fire against Baal",
+      "when-where": "Gilead, Carmel and Horeb",
+      "story": "Ravens, Carmel's fire, the whirlwind"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "3½",
+          "label": "years without rain (James 5:17)",
+          "source": "wikipedia-elijah"
+        },
+        {
+          "value": "450",
+          "label": "prophets of Baal on Carmel (1 Kgs 18:19)",
+          "source": "wikipedia-elijah"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "Elijah is one of only two people the Bible says were taken up without dying, the other being Enoch (Genesis 5:24). That is why Malachi could say God would send him back before the Day of the LORD.[^wikipedia-elijah]"
+      }
+    }
+  }
 }
