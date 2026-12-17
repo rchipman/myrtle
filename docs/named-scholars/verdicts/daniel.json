@@ -1,0 +1,154 @@
+{
+  "content/books/daniel/ideas/not-with-the-kings-food.json#52cd6f6e25": {
+    "sentence": "Young men from Judah's royal family and nobility, including Daniel and his three friends, were trained for three years and given new names.",
+    "names": ["Young"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Young is an adjective"
+  },
+  "content/books/daniel/ideas/seventy-weeks.json#b09747fa66": {
+    "sentence": "Some start from a decree of the Persian king Artaxerxes in about 458 BC; the early Christian writer Julius Africanus counted from Nehemiah's commission and ended at the death of Christ. Many have placed the crucifixion in the middle of the seventieth week.",
+    "names": ["Africanus"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-prophecy-of-seventy-weeks",
+      "jerome-commentary-daniel",
+      "wikipedia-sextus-julius-africanus"
+    ],
+    "note": "verifier: Julius was on no page; added the Sextus Julius Africanus page, a Christian historian, Chronographiai; Jerome quotes his count to Christ's death",
+    "verified": {
+      "ok": true,
+      "note": "Jerome quotes Africanus (Tempora, bk 5): 70 weeks begin 'in the twentieth year of Artaxerxes... his cupbearer, Nehemiah' and run to 'the fifteenth year of Tiberius Caesar, when Christ suffered death'. Wikipedia (Seventy Weeks): decree of Artaxerxes I in 458/7 BCE; another reading 'follows Africanus' with Nehemiah's warrant. Wikipedia (Africanus): 'Christian traveler and historian' c.160-c.240."
+    }
+  },
+  "content/books/daniel/ideas/the-ram-and-the-goat.json#8b628181c8": {
+    "sentence": "Jerome, with other Christian commentators of his day, treated Antiochus as a type, or pattern, of the Antichrist.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-commentary-daniel"],
+    "note": "Jerome: Antiochus a type of the Antichrist"
+  },
+  "content/books/daniel/ideas/the-ram-and-the-goat.json#d42adb6261": {
+    "sentence": "Jerome, like other Christian commentators of his day, also saw Antiochus as a pattern of a final enemy still to come.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-commentary-daniel"],
+    "note": "Jerome: those of our school hold Antiochus a type of the Antichrist"
+  },
+  "content/books/daniel/reception.json#1386e6f015": {
+    "sentence": "Porphyry and Jerome",
+    "names": ["Jerome"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading, the names alone"
+  },
+  "content/books/daniel/reception.json#3e2b1c4f7d": {
+    "sentence": "Isaac Newton",
+    "names": ["Newton"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading, the name alone"
+  },
+  "content/books/daniel/reception.json#3fdf79deb3": {
+    "sentence": "Pike's account of their first campaign, printed in 1873, lists the song and tells of the singers opening an evening gathering with it.",
+    "names": ["Pike"],
+    "verdict": "ok",
+    "sources": ["pike-jubilee-singers-1873"],
+    "note": "Pike 1873: evening gathering opened with Didn't my Lord deliver Daniel; in the music index"
+  },
+  "content/books/daniel/reception.json#79da01e674": {
+    "sentence": "Rashi, in France, explained the one like a son of man in chapter 7 as the King Messiah.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-daniel-7-13", "wikipedia-rashi"],
+    "note": "Sefaria Rashi on 7:13: That is the King Messiah; Wikipedia: born in Troyes, France"
+  },
+  "content/books/daniel/reception.json#7c28f9439d": {
+    "sentence": "Jerome made Rome the fourth kingdom, read the little horn as an Antichrist still to come, and treated Antiochus as a pattern of him.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-jerome"],
+    "note": "Rome fourth kingdom, little horn the Antichrist, Antiochus a type"
+  },
+  "content/books/daniel/reception.json#9ac4f5a682": {
+    "sentence": "Hippolytus, a Christian teacher traditionally linked with Rome, wrote a Commentary on Daniel.",
+    "names": ["Hippolytus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-hippolytus-of-rome"],
+    "note": "Wikipedia says his community is uncertain, Rome only suggested; now traditionally linked with Rome",
+    "verified": {
+      "ok": true,
+      "note": "Page: 'Hippolytus of Rome... Suggested communities include Rome'; 'the best preserved [exegetical works] are the Commentary on the Prophet Daniel'; 'biblical commentators and theologian' (c. 165-c. 235)"
+    }
+  },
+  "content/books/daniel/reception.json#9b1df2fccb": {
+    "sentence": "Fifty years later the Jesuit Maldonatus attacked Protestants who saw the pope in the little horn, noting that even Calvin had rejected that reading.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-daniel-dedication"],
+    "note": "Maldonatus 1611: even their master Calvin has shewn it absurd"
+  },
+  "content/books/daniel/reception.json#9d80d35fea": {
+    "sentence": "William Miller, a Baptist lay preacher in the United States, read the 2,300 evenings and mornings of Daniel 8:14 as years counted from a decree of Artaxerxes in about 457 BC.",
+    "names": ["Miller"],
+    "verdict": "ok",
+    "sources": ["wikipedia-great-disappointment"],
+    "note": "Baptist lay preacher; 2,300 days from Artaxerxes's decree in 457 BC"
+  },
+  "content/books/daniel/reception.json#aa310b5a20": {
+    "sentence": "John Calvin published his lectures on Daniel from Geneva in 1561 and dedicated them to the persecuted Protestants of France.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-daniel-dedication"],
+    "note": "To all the pious worshippers of God in France, from Geneva, August 1561"
+  },
+  "content/books/daniel/reception.json#b3699bd00c": {
+    "sentence": "Saadia, Rashi and Ibn Ezra",
+    "names": ["Rashi"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading, the names alone"
+  },
+  "content/books/daniel/reception.json#cc9cc641e4": {
+    "sentence": "Isaac Newton, famous for physics, also studied Daniel closely.",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": ["newton-observations-daniel", "newton-project-observations"],
+    "note": "Observations upon the Prophecies of Daniel, London 1733; quote matches"
+  },
+  "content/books/daniel/reception.json#cdc94631d3": {
+    "sentence": "William Miller and the Millerites",
+    "names": ["Miller"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading, the name alone"
+  },
+  "content/books/daniel/reception.json#d72a7a3538": {
+    "sentence": "Pike, The Jubilee Singers (1873)",
+    "names": ["Pike"],
+    "verdict": "ok",
+    "sources": ["pike-jubilee-singers-1873"],
+    "note": "Gustavus D. Pike, publication date 1873"
+  },
+  "content/books/daniel/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading, the name alone"
+  },
+  "content/books/daniel/reception.json#e814908fa3": {
+    "sentence": "Jerome wrote his own Commentary on Daniel to answer him.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-jerome"],
+    "note": "Commentary on Daniel written to offset Porphyry"
+  },
+  "content/books/daniel/reception.json#eb673720b5": {
+    "sentence": "The philosopher Porphyry, in a long work against the Christians, argued that Daniel was written in the time of the Maccabees and described Antiochus IV after the events.",
+    "names": ["Porphyry"],
+    "verdict": "ok",
+    "sources": ["wikipedia-porphyry", "wikipedia-jerome"],
+    "note": "Against the Christians; Daniel written in Maccabean period about Antiochus IV"
+  }
+}
