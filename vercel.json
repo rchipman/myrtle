@@ -5,5 +5,5 @@
       "dev": false
     }
   },
-  "ignoreCommand": "if [ \"$VERCEL_GIT_COMMIT_REF\" = \"main\" ]; then exit 1; else exit 0; fi"
+  "ignoreCommand": "if [ \"$VERCEL_GIT_COMMIT_REF\" = \"main\" ] || case \"$VERCEL_GIT_COMMIT_REF\" in preview/*) true;; *) false;; esac || echo \"$VERCEL_GIT_COMMIT_MESSAGE\" | grep -qi '\\[preview\\]'; then exit 1; else exit 0; fi"
 }

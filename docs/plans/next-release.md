@@ -9,6 +9,12 @@ Flash through Batch only, with a price quote before any spend.
 It goes to main once, when both parts are done (Rob, 2026-12-13: the
 Vercel release credits are used up, so production releases are limited).
 Each piece is pushed to dev as it is finished; dev is not built by Vercel.
+To see a change on a real Vercel preview without a release, push a branch
+named `preview/<name>`, or put `[preview]` anywhere in a commit message on a
+branch other than `dev` (`vercel.json`'s `ignoreCommand`; every other branch
+push is skipped, and `dev` never deploys, `[preview]` or not). Each preview
+costs a build, so ask for one only when a change needs to be seen live.
+
 Part A is about 2026-12-19 on dev, Part B about 2026-12-23, then one
 `npm run build:main` and one release.
 
