@@ -17,22 +17,157 @@
     {
       "text": "Nathan brought David God's promise that his house, kingdom and throne would endure forever.",
       "certainty": "scripture",
-      "refs": ["2Sam 7:1-17"]
+      "refs": ["2Sam 7:1-17"],
+      "section": "story"
     },
     {
       "text": "Nathan told David a story about a rich man who stole a poor man's lamb, then said, \"You are that man!\"",
       "certainty": "scripture",
-      "refs": ["2Sam 12:1-7"]
+      "refs": ["2Sam 12:1-7"],
+      "section": "words"
     },
     {
       "text": "Nathan helped make Solomon king, and he and Zadok were told to anoint him.",
       "certainty": "scripture",
-      "refs": ["1Kgs 1:11-14", "1Kgs 1:34"]
+      "refs": ["1Kgs 1:11-14", "1Kgs 1:34"],
+      "section": "story"
+    },
+    {
+      "text": "Had David really promised the throne to Solomon before Nathan's plan?",
+      "certainty": "debated",
+      "refs": ["1Kgs 1:11-14", "1Kgs 1:30"],
+      "sources": ["wikipedia-adonijah"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "A real promise",
+          "text": "Kings has David confirm the oath himself, and other passages point to a promise that Solomon would follow him.",
+          "sources": ["wikipedia-adonijah"]
+        },
+        {
+          "label": "A promise made to stick",
+          "text": "Lillian R. Klein suggests that Nathan's need to confirm Bathsheba's words hints there was no earlier definite promise in Solomon's favour.",
+          "sources": ["wikipedia-adonijah"]
+        }
+      ]
+    },
+    {
+      "text": "Were Azariah and Zabud, sons of Nathan, the prophet's sons?",
+      "certainty": "debated",
+      "refs": ["1Kgs 4:5", "2Sam 5:14"],
+      "sources": ["wikipedia-nathan-prophet", "wikipedia-nathan-son-of-david"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "The prophet's sons",
+          "text": "Many take the two officials of Solomon as sons of Nathan the prophet, a sign of his family's place at court.",
+          "sources": ["wikipedia-nathan-prophet"]
+        },
+        {
+          "label": "Unclear",
+          "text": "The verse does not say which Nathan is meant, and David also had a son named Nathan.",
+          "sources": ["wikipedia-nathan-son-of-david"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["2Sam 7:1-17", "2Sam 12:1-25", "1Kgs 1"],
     "people": ["david", "bathsheba", "solomon", "zadok"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Nathan was a prophet at the court of King David in Jerusalem, about 1000 BC. He brought David God's promise that his house and throne would last forever. When David took Bathsheba and had her husband Uriah killed, Nathan told him a story of a rich man who stole a poor man's lamb, then said, “You are that man!” Later he helped make Solomon king, and with Zadok the priest he anointed him.[^wikipedia-nathan-prophet]"
+      ],
+      "when-where": [
+        "Nathan served at David's court in Jerusalem, and is usually placed about 1000 BC.[^wikipedia-nathan-prophet] He first appears once David “had settled into his palace” (2 Samuel 7:1), and is last seen in action at the start of Solomon's reign, anointing him at the spring of Gihon (1 Kings 1:38-39, 45).",
+        "Chronicles says he kept records of the reigns of both David and Solomon (1 Chronicles 29:29; 2 Chronicles 9:29), so he may have lived on into Solomon's time.[^wikipedia-nathan-prophet]"
+      ],
+      "family": [
+        "The Bible names no father, tribe or hometown for Nathan. His name is Hebrew for “given.”[^wikipedia-nathan-prophet]",
+        "Two of Solomon's officials were sons of a Nathan: “Azariah son of Nathan was in charge of the governors; Zabud son of Nathan was a priest and adviser to the king” (1 Kings 4:5). They are often taken as the prophet's sons, but the verse does not say which Nathan is meant, and David also had a son of that name (2 Samuel 5:14).[^wikipedia-nathan-prophet][^wikipedia-nathan-son-of-david]"
+      ],
+      "role": [
+        "Nathan was a court prophet: he lived close to the king, gave advice, and brought him God's word, even when it was hard to hear.[^wikipedia-nathan-prophet] He worked beside Gad, “the king's seer,” and Chronicles says the order of the temple's music came “according to the command of David, of Gad the king's seer, and of Nathan the prophet” (2 Chronicles 29:25).",
+        "He was also remembered as a writer. Chronicles names “the Chronicles of Nathan the Prophet” among its sources for David (1 Chronicles 29:29). That book is lost, and some think parts of it were taken into Samuel and Kings.[^wikipedia-nathan-prophet]"
+      ],
+      "story": [
+        "When David wanted to build a house for the ark, Nathan first told him, “Go and do all that is in your heart, for the LORD is with you” (2 Samuel 7:3). But that night God sent him back with a different word: David would not build God a house; God would build David a house, a royal line whose “throne will be established forever” (2 Samuel 7:4-16).",
+        "After David took Bathsheba and had Uriah the Hittite killed in battle, “the LORD sent Nathan to David” (2 Samuel 12:1). Nathan told of a rich man who took a poor man's one small ewe lamb to feed a guest. David burned with anger at the rich man, and Nathan answered, “You are that man!” (2 Samuel 12:1-7).",
+        "David confessed, “I have sinned against the LORD,” and Nathan told him that God had taken away his sin, though the child born to him would die (2 Samuel 12:13-14). When Solomon was born, God sent word through Nathan to name him Jedidiah, “because the LORD loved him” (2 Samuel 12:24-25).",
+        "Years later, as David lay old, his son Adonijah made himself king. Nathan, left off the guest list, sent Bathsheba to remind David of his oath about Solomon and came in after her to confirm it (1 Kings 1:10-27). David ordered Zadok and Nathan to anoint Solomon at Gihon, and the people shouted, “Long live King Solomon!” (1 Kings 1:32-39)."
+      ],
+      "words": [
+        "Nathan's best-known words are four in English: “You are that man!” (2 Samuel 12:7). With them a parable became a judgment on the king who had just judged it.",
+        "His promise to David shaped all later hopes for a king from David's line: “Your house and kingdom will endure forever before Me, and your throne will be established forever” (2 Samuel 7:16)."
+      ],
+      "character": [
+        "Nathan was brave. He faced the most powerful man in Israel with his worst sin, and chose a story that let David judge himself before he knew it (2 Samuel 12:1-7).",
+        "He was also willing to be corrected: he first told David to build, then went back the next day with God's different answer (2 Samuel 7:3-5). In the matter of Solomon he was a skilled courtier, planning with Bathsheba when to speak and what to say (1 Kings 1:11-14).[^wikipedia-adonijah]"
+      ],
+      "allies-rivals": [
+        "His allies at court were Zadok the priest and Benaiah son of Jehoiada, and with them Bathsheba, the mother of Solomon (1 Kings 1:8, 1:11, 1:32).",
+        "On the other side stood Adonijah, with Joab and Abiathar the priest. Adonijah did not invite Nathan to his feast (1 Kings 1:7, 1:10)."
+      ],
+      "end": [
+        "The Bible does not record Nathan's death. After Solomon's anointing he does not speak again, though Chronicles says he wrote the history of Solomon's reign (2 Chronicles 9:29).",
+        "A grave at Halhul, near Hebron, is pointed out as his, but the tradition is doubtful.[^wikipedia-nathan-prophet]"
+      ],
+      "later": [
+        "The heading of Psalm 51 sets the psalm “When Nathan the prophet came to him after his adultery with Bathsheba” (Psalm 51:1), so David's great prayer of repentance is tied to Nathan's visit.[^wikipedia-psalm-51]",
+        "Nathan's promise is retold in 1 Chronicles 17 and sung in the psalms: “I will establish your offspring forever and build up your throne for all generations” (Psalm 89:4; see Psalm 132:11). In Luke the angel tells Mary that God will give her son “the throne of His father David” (Luke 1:32).",
+        "The Nathan in Luke's list of Jesus' ancestors, “the son of Nathan, the son of David” (Luke 3:31), is David's son, not the prophet.[^wikipedia-nathan-son-of-david]"
+      ],
+      "outside": [
+        "No inscription names Nathan. Rabbinic writings say little about him; one tradition credits him, with Bathsheba and David, with securing Solomon's throne, and a Midrash gives Nathan and Gad seats of honour beside it.[^wikipedia-nathan-prophet]",
+        "The Eastern Orthodox Church remembers him on the Sunday of the Holy Fathers before Christmas. A story much like his parable, of a man with many sheep and one with a single ewe, is told to David in the Quran's Sura 38.[^wikipedia-nathan-prophet]"
+      ],
+      "art": [
+        "Painters have often shown Nathan rebuking David, among them Palma il Giovane and his workshop in the 1600s.[^wikipedia-nathan-prophet]",
+        "Handel's anthem Zadok the Priest, written for the coronation of George II in 1727, sets the words of 1 Kings 1 about Zadok and Nathan anointing Solomon. It has been sung before the anointing at every British coronation since.[^wikipedia-zadok-the-priest]"
+      ],
+      "questions": [
+        "Nathan told a story instead of making a charge. Why do you think a story reached David when an accusation might not have?",
+        "Nathan first said yes to David's temple plan and then had to take it back. What does that say about the difference between good ideas and God's word?",
+        "Who in your life is honest enough to tell you, “You are that man”?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet at King David's court",
+      "when-where": "Jerusalem, about 1000 BC",
+      "story": "Told David, You are that man!"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "2",
+          "label": "lost royal histories Chronicles credits to him",
+          "source": "wikipedia-nathan-prophet"
+        }
+      ],
+      "art": [
+        {
+          "value": "1727",
+          "label": "Handel's Zadok the Priest, naming Nathan",
+          "source": "wikipedia-zadok-the-priest"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "in-dispute",
+        "text": "Had David really sworn that Solomon would be king? Kings says so, but Lillian R. Klein reads Nathan's need to confirm Bathsheba's words as a hint that there was no earlier definite promise.[^wikipedia-adonijah]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Psalm 51, David's prayer “Have mercy on me, O God,” carries a heading that ties it to the day Nathan came to him.[^wikipedia-psalm-51]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Every British monarch since George II has been anointed to Handel's Zadok the Priest, whose words name Nathan the prophet beside Zadok.[^wikipedia-zadok-the-priest]"
+      }
+    }
+  }
 }
