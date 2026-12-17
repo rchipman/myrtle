@@ -109,6 +109,9 @@ function readingMarks(translation: Translation, ref: string, text: string) {
       headings.push({ at, text: b.text });
       continue;
     }
+    // a gap between separate ranges starts a new paragraph, with no title
+    if (joined.length && headings.at(-1)?.at !== at)
+      headings.push({ at, text: "" });
     for (const v of b.verses) {
       numbers.push({ at, n: v.verse, label: v.label });
       joined.push(v.text);

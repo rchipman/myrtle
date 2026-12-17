@@ -62,3 +62,10 @@ describe("Where to read passages", () => {
     ]);
   });
 });
+
+describe("Where to read gaps", () => {
+  it("starts a new paragraph where two ranges meet", () => {
+    const q = readingQuote("1Kgs 5:13-18; 9:15-23", "x");
+    expect(q?.headings?.some((h) => h.text === "" && h.at > 0)).toBe(true);
+  });
+});

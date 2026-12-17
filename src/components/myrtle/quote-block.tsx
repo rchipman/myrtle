@@ -81,7 +81,7 @@ function Words({ v }: { v: NonNullable<QuoteView["alt"]> }) {
         const part = slice(v, from, to);
         return (
           <div key={from}>
-            {head && (
+            {head?.text && (
               <h4 className="pt-2 pb-1 type-passage-heading text-ink-muted not-italic">
                 {head.text}
               </h4>
@@ -264,11 +264,9 @@ function Passage({
             className="ml-auto"
           />
         )}
-        {!bare && versions.some((v) => hasDivine(v.segments)) && (
+        {!bare && hasDivine(current?.segments) && (
           <span className="basis-full">
-            {speechLegend(
-              versions.flatMap((v) => v.segments ?? []).map((s) => s.who),
-            )}
+            {speechLegend((current?.segments ?? []).map((s) => s.who))}
           </span>
         )}
       </div>
