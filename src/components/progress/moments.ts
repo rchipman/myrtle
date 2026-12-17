@@ -88,7 +88,7 @@ export function milestoneReason(
 ): string {
   if (m.kind === "station") {
     const s = data.stations.find((x) => x.id === m.of);
-    return `You've reached ${s?.place ?? "a new station"}`;
+    return `You've reached ${s?.place ?? "a new level"}`;
   }
   if (m.kind === "cards") return `${countWord(Number(m.of))} cards collected`;
   const b = data.catalog.books.find((x) => x.id === m.of);
@@ -179,7 +179,7 @@ export function nextMoment(
         ? `${countWord(Number(m.of))} cards`
         : m.kind === "book"
           ? (data.catalog.books.find((b) => b.id === m.of)?.title ?? "A book")
-          : (data.stations.find((s) => s.id === m.of)?.place ?? "A station");
+          : (data.stations.find((s) => s.id === m.of)?.place ?? "A level");
     return {
       keys: [`milestone:${id}`],
       overline: "Review complete",
@@ -197,7 +197,7 @@ export function nextMoment(
     const s = data.stations.find((x) => x.id === id)!;
     return {
       keys: pending.stations.map((x) => `station:${x}`),
-      overline: `Station ${s.order} reached`,
+      overline: `Level ${s.order} reached`,
       title: s.place,
       text: `${s.headline}. You travel on as a ${s.traveler}.`,
       portrait: s.portrait,

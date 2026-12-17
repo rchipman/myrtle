@@ -61,5 +61,5 @@ export const NAV = [
 export const JOURNEY = {
   href: "/journey",
   label: "My Journey",
-  blurb: "Your progress, stations, awards and collection.",
+  blurb: "Your progress, levels, awards and collection.",
 } as const;

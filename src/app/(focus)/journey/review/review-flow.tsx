@@ -445,9 +445,9 @@ export function MilestoneReview({
       >
         <p>
           A review is ready when a question you missed comes round again, when
-          you reach a new station on the road, for every ten cards you collect,
-          and when you collect every card in a book. Keep reading and the next
-          one will come along.
+          you reach a new level, for every ten cards you collect, and when you
+          collect every card in a book. Keep reading and the next one will come
+          along.
         </p>
         <ButtonLink href="/journey" className="mt-6">
           Back to My Journey

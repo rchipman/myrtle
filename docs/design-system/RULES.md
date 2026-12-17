@@ -144,6 +144,7 @@ None open. Rob settled the last of them on 2026-12-15; a new disagreement goes h
 - Hard chapters get one plain line above the text, never "trigger warning" and never advice to skip. *From:* DECISIONS, memory hard-passages. **Held by:** review
 - AI voices are labelled "AI voice" wherever they are picked. *From:* DECISIONS (Rob). **Held by:** review
 - Book page buttons name the idea: "First idea: <title>", "Next idea: <title>". *From:* DECISIONS. **Held by:** review
+- Readers see "level", never "station": the celebration reads "Level N reached" over the place, menus and blurbs say levels. Code names (stations.json, `station:` keys in saved progress) stay. *Why:* Rob, 2026-12-17: "level will be familiar to folks, station might seem weird". *From:* status station-to-level-words. **Held by:** review
 
 ## Sources read
 
