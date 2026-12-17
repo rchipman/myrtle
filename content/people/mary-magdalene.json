@@ -26,11 +26,239 @@
       "text": "She went to the tomb with Mary the mother of James and Salome, and found the stone rolled away.",
       "certainty": "scripture",
       "refs": ["Mark 16:1-4"]
+    },
+    {
+      "text": "Luke names Mary called Magdalene among the women who traveled with Jesus and the Twelve, a woman from whom seven demons had gone out.",
+      "certainty": "scripture",
+      "refs": ["Luke 8:1-2"],
+      "section": "role"
+    },
+    {
+      "text": "Mary Magdalene, Joanna, Susanna and many others supported Jesus and the Twelve out of their own means.",
+      "certainty": "scripture",
+      "refs": ["Luke 8:3"],
+      "section": "role"
+    },
+    {
+      "text": "Mary Magdalene stood near the cross with Jesus's mother, her sister and Mary the wife of Clopas.",
+      "certainty": "scripture",
+      "refs": ["John 19:25"],
+      "section": "story"
+    },
+    {
+      "text": "Early on Sunday, while it was still dark, Mary Magdalene found the stone removed from the tomb and ran to tell Peter and the other disciple.",
+      "certainty": "scripture",
+      "refs": ["John 20:1-2"],
+      "section": "story"
+    },
+    {
+      "text": "Weeping outside the tomb, Mary met the risen Jesus, took him for the gardener, and knew him when he said her name.",
+      "certainty": "scripture",
+      "refs": ["John 20:11-16"],
+      "section": "story"
+    },
+    {
+      "text": "Mary Magdalene told the disciples, “I have seen the Lord!”",
+      "certainty": "scripture",
+      "refs": ["John 20:18"],
+      "section": "words"
+    },
+    {
+      "text": "Luke says the women's report of the empty tomb seemed like nonsense to the apostles, who did not believe them.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:10-11"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "The longer ending of Mark says Jesus appeared first to Mary Magdalene, but the oldest manuscripts of Mark end before this passage.",
+      "certainty": "scripture",
+      "refs": ["Mark 16:9"],
+      "section": "later"
+    },
+    {
+      "text": "The name Magdalene most likely means she came from Magdala, a fishing town on the western shore of the Sea of Galilee, though some scholars read it as an honorary nickname meaning “tower.”",
+      "certainty": "debated",
+      "sources": ["wikipedia-mary-magdalene"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "From the town of Magdala",
+          "text": "Most scholars take Magdalene as a place name, marking her as a woman from Magdala on the Sea of Galilee.",
+          "sources": ["wikipedia-mary-magdalene"]
+        },
+        {
+          "label": "A nickname",
+          "text": "Some scholars, including Joan Taylor and Elizabeth Schrader Polczer, suggest it may be an honorary name drawn from the Hebrew word migdal, “tower.”",
+          "sources": ["wikipedia-mary-magdalene"]
+        }
+      ]
+    },
+    {
+      "text": "In about the year 591 Pope Gregory I preached that Mary Magdalene, the sinful woman of Luke 7 and Mary of Bethany were one woman, and he described her sins as sexual. The Gospels never make this link.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mary-magdalene"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "One woman",
+          "text": "Gregory's reading, followed in the Latin West for centuries, joined the three women into one repentant sinner.",
+          "sources": ["wikipedia-mary-magdalene"]
+        },
+        {
+          "label": "Three women",
+          "text": "The Eastern Orthodox churches always kept them separate, and in 1969 the Catholic calendar under Pope Paul VI dropped the identification. Most modern readers of the Gospels see three different women.",
+          "sources": [
+            "wikipedia-mary-magdalene",
+            "wikipedia-anointing-of-jesus"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The Gospel of Mary, a text in her name, was probably written more than a century after her death by an unknown author; in it Peter and Andrew doubt that Jesus taught her privately.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mary-magdalene"],
+      "section": "outside"
+    },
+    {
+      "text": "Claims that Mary Magdalene married Jesus and had his child, popularized by Dan Brown's 2003 novel The Da Vinci Code, have no historical evidence behind them.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mary-magdalene"],
+      "section": "questions",
+      "positions": [
+        {
+          "label": "She was his wife",
+          "text": "Some popular books and the novel point to the Gospel of Philip, a second or third century text that calls her Jesus's “companion” and mentions a kiss in a badly damaged passage.",
+          "sources": ["wikipedia-mary-magdalene"]
+        },
+        {
+          "label": "No evidence of a marriage",
+          "text": "Historians such as Bart Ehrman note that no early source says they married, and that the Gospels would likely have mentioned a wife.",
+          "sources": ["wikipedia-mary-magdalene"]
+        }
+      ]
+    },
+    {
+      "text": "Gregory of Tours, in the 500s, said she retired to Ephesus with Mary the mother of Jesus; a later medieval tradition placed her last years in a cave in Provence, in southern France.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-mary-magdalene"],
+      "section": "end"
+    },
+    {
+      "text": "In 2016 the Catholic Church raised her July 22 memorial to a feast and gave it a prayer calling her “Apostle to the Apostles.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mary-magdalene"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Mark 16:1-8"],
-    "people": ["jesus"]
+    "passages": [
+      "John 19:25",
+      "John 20:1-18",
+      "Luke 24:1-11",
+      "Luke 8:1-3",
+      "Mark 16:1-8",
+      "Matt 27:55-61",
+      "Matt 28:1-10"
+    ],
+    "people": [
+      "jesus",
+      "peter",
+      "joanna",
+      "mary-mother-of-jesus",
+      "mary-of-bethany"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Mary Magdalene was a woman from Galilee who followed Jesus after he freed her from seven demons. She stayed near the cross when most of his followers had fled, watched where he was buried, and went to the tomb on Sunday morning. John's Gospel says she was the first to meet the risen Jesus and the first to tell the others: “I have seen the Lord!” (John 20:18). Later tradition gave her a very different reputation, which the Gospels do not support.[^wikipedia-mary-magdalene]"
+      ],
+      "when-where": [
+        "Mary lived in the first century AD. Her name, Magdalene, most likely means she came from Magdala, a fishing town on the western shore of the Sea of Galilee.[^wikipedia-mary-magdalene] Some scholars think it may instead be a nickname from the Hebrew word for “tower.”",
+        "She traveled with Jesus through the towns and villages of Galilee (Luke 8:1-2), and she was in Jerusalem for his death and burial and for the morning of the empty tomb."
+      ],
+      "role": [
+        "Mary was one of a group of women who traveled with Jesus and the Twelve. Luke names her first: “Mary called Magdalene, from whom seven demons had gone out,” along with Joanna, Susanna and “many others” (Luke 8:2-3).",
+        "Luke adds, “These women were ministering to them out of their own means” (Luke 8:3). In plain terms, they helped pay for and supply Jesus's travels. Some historians take this to mean Mary had money of her own, though Luke does not say how much.[^wikipedia-mary-magdalene]"
+      ],
+      "story": [
+        "Luke first meets Mary as someone Jesus had healed. The Gospels do not describe the healing or say what the seven demons were. Readers have taken the number seven as a sign of how serious her trouble was, or as a picture of completeness.[^wikipedia-mary-magdalene]",
+        "At the crucifixion she watched with other women “from a distance” (Mark 15:40), and John places her near the cross with Jesus's mother (John 19:25). She then saw where his body was laid (Mark 15:47).",
+        "When the Sabbath was over she went with other women to the tomb with spices, and found the stone rolled away (Mark 16:1-4). In John's account she came “while it was still dark” and ran to tell Peter and the other disciple, “They have taken the Lord out of the tomb” (John 20:1-2).",
+        "She stayed behind, weeping. A man she took for the gardener asked why she was crying. Then “Jesus said to her, ‘Mary.’” She turned and called him “Rabboni!” which means Teacher (John 20:15-16). He sent her to tell his brothers that he was going to the Father (John 20:17)."
+      ],
+      "words": [
+        "Her best-known words are her report to the disciples: “I have seen the Lord!” (John 20:18). Matthew, Luke and John all make the women at the tomb the first to carry the news.",
+        "Earlier, still thinking the body had been moved, she told the angels, “Because they have taken my Lord away” (John 20:13). Her grief and her loyalty show in the same sentence."
+      ],
+      "character": [
+        "The Gospels show Mary as loyal and steady. She followed Jesus from Galilee, gave from what she had, and stayed through the crucifixion and burial.",
+        "She is also persistent. When she found the tomb empty she did not go home; she stayed, asked questions, and offered to carry the body away herself if she could find it (John 20:15)."
+      ],
+      "allies-rivals": [
+        "Mary's closest companions in the story are the other women: Joanna, Susanna, Salome, and Mary the mother of James and Joses (Luke 8:3; Mark 15:40). Together they watched, prepared spices, and went to the tomb.",
+        "Her report was not welcomed at first. Luke says the women's words “seemed like nonsense” to the apostles, “and they did not believe the women” (Luke 24:11). In John, Peter and the other disciple ran to see the tomb for themselves after she told them (John 20:2-3)."
+      ],
+      "end": [
+        "The New Testament's last word on Mary is her message to the disciples on Easter morning (John 20:18). It does not tell where she went or how she died.",
+        "Later stories filled the gap. Gregory of Tours, in the 500s, said she retired to Ephesus with Mary the mother of Jesus. A medieval tradition instead brought her to Provence, in southern France, where churches at Vezelay and Saint-Maximin both claimed her bones.[^wikipedia-mary-magdalene]"
+      ],
+      "later": [
+        "The longer ending of Mark says Jesus appeared to Mary Magdalene first (Mark 16:9). The oldest copies of Mark end at 16:8, so many scholars think this ending was added later.",
+        "In about the year 591, Pope Gregory I preached that Mary Magdalene was the same woman as the “sinful woman” of Luke 7:37 and as Mary of Bethany, who anointed Jesus's feet (John 12:3).[^wikipedia-mary-magdalene] The Gospels never make this link, but it shaped how the West pictured her for centuries: as a repentant prostitute.",
+        "The Eastern Orthodox churches never joined the three women, and in 1969 the Catholic calendar dropped the identification as well.[^wikipedia-mary-magdalene]"
+      ],
+      "outside": [
+        "No record from her own lifetime names Mary outside the New Testament. Later Christian writings did use her name. The Gospel of Mary, probably written more than a century after her death, shows her comforting the disciples and sharing teaching from Jesus, while Peter and Andrew question her.",
+        "The Gospel of Philip, from the second or third century, calls her Jesus's “companion” in a damaged passage. Scholars read both texts as evidence of how some later groups saw her, not as reports of her life.[^wikipedia-mary-magdalene]"
+      ],
+      "art": [
+        "Painters have returned again and again to the garden scene, often titled Noli me tangere, Latin for “Do not touch me” (John 20:17). Western art usually shows her with a jar of ointment, while Eastern icons often show her holding a red egg, a sign of the resurrection.",
+        "Donatello's wooden statue of a worn, penitent Magdalene (about 1454) reflects the later tradition more than the Gospels. In 2016 the Catholic Church raised her July 22 day to a feast and called her “Apostle to the Apostles.”[^wikipedia-mary-magdalene]"
+      ],
+      "questions": [
+        "Was Mary Magdalene a prostitute? The Gospels do not say so. That idea grew from a sermon by Pope Gregory I in about the year 591, which joined her with an unnamed sinful woman in Luke 7.[^wikipedia-mary-magdalene]",
+        "Was she married to Jesus? No early source says so. The idea was made famous by Dan Brown's 2003 novel The Da Vinci Code, and historians such as Bart Ehrman find no evidence for it.[^wikipedia-mary-magdalene]",
+        "Why might the Gospels let a woman be the first witness, when women's testimony counted for less in that world? Many readers see this detail as a sign the writers were not inventing a more convenient story."
+      ]
+    },
+    "hover": {
+      "role": "Follower of Jesus from Galilee",
+      "when-where": "Galilee and Judea, first century AD",
+      "story": "First to see the risen Jesus"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "7",
+          "label": "demons Luke says had gone out of her",
+          "source": "wikipedia-mary-magdalene"
+        }
+      ],
+      "later": [
+        {
+          "value": "about 591",
+          "label": "Gregory I's sermon merging three women",
+          "source": "wikipedia-mary-magdalene"
+        },
+        {
+          "value": "1969",
+          "label": "year the Catholic calendar separated them",
+          "source": "wikipedia-mary-magdalene"
+        }
+      ]
+    },
+    "callouts": {
+      "later": {
+        "kind": "in-dispute",
+        "text": "The “repentant prostitute” picture of Mary comes from a sermon by Pope Gregory I in about the year 591, not from the Gospels. Eastern churches never accepted it.[^wikipedia-mary-magdalene]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "Eastern icons often show Mary holding a red egg, a sign of the resurrection, while Western painters give her a jar of ointment.[^wikipedia-mary-magdalene]"
+      }
+    }
+  }
 }
