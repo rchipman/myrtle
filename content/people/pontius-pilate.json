@@ -29,11 +29,161 @@
       "text": "Mark says Pilate questioned Jesus, released Barabbas, had Jesus flogged and handed him over to be crucified.",
       "certainty": "scripture",
       "refs": ["Mark 15:1-15"]
+    },
+    {
+      "text": "Luke dates the start of John the Baptist's preaching to the time when Pontius Pilate was governor of Judea.",
+      "certainty": "scripture",
+      "refs": ["Luke 3:1"],
+      "section": "when-where"
+    },
+    {
+      "text": "Pilate's title, as the Pilate Stone gives it, was prefect of Judea, a Roman governor of equestrian rank; his birthplace and family are unknown.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate", "wikipedia-pilate-stone"],
+      "section": "role"
+    },
+    {
+      "text": "Matthew says Pilate's wife sent him a message during the trial, warning him to have nothing to do with Jesus because of a dream.",
+      "certainty": "scripture",
+      "refs": ["Matt 27:19"],
+      "section": "family"
+    },
+    {
+      "text": "Later Christian tradition names Pilate's wife Procula, or Claudia Procula.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-pontius-pilate"],
+      "section": "family"
+    },
+    {
+      "text": "Luke says Pilate sent Jesus to Herod Antipas, and that the two rulers, once enemies, became friends that day.",
+      "certainty": "scripture",
+      "refs": ["Luke 23:6-12"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "John says Pilate asked, \"What is truth?\", had a sign put on the cross reading \"JESUS OF NAZARETH, THE KING OF THE JEWS\", and refused to change it.",
+      "certainty": "scripture",
+      "refs": ["John 18:38", "John 19:19-22"],
+      "section": "words"
+    },
+    {
+      "text": "Matthew says Pilate washed his hands before the crowd and said he was innocent of Jesus's blood.",
+      "certainty": "scripture",
+      "refs": ["Matt 27:24"],
+      "section": "story"
+    },
+    {
+      "text": "Pilate gave Joseph of Arimathea permission to take Jesus's body, after checking with the centurion that Jesus was dead.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:43-45", "John 19:38"],
+      "section": "story"
+    },
+    {
+      "text": "Josephus says Pilate brought army standards bearing the emperor's image into Jerusalem, and removed them after days of protest; he also used temple money to build an aqueduct, and his troops beat the protesters.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate", "wikipedia-josephus"],
+      "section": "outside"
+    },
+    {
+      "text": "Philo of Alexandria says Pilate set up gilded shields in Herod's palace in Jerusalem, and that Tiberius ordered them taken away.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate", "wikipedia-philo"],
+      "section": "outside"
+    },
+    {
+      "text": "Tacitus, writing about AD 116, says Christ was put to death in the reign of Tiberius by sentence of Pontius Pilate.",
+      "certainty": "consensus",
+      "sources": ["tacitus-annals-15", "wikipedia-pontius-pilate"],
+      "section": "outside"
+    },
+    {
+      "text": "Coins struck in Jerusalem under Pilate, dated to about AD 29 to 32, carry Roman religious symbols rather than the emperor's face.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate"],
+      "section": "outside"
+    },
+    {
+      "text": "A copper-alloy ring from Herodium, read in 2018, bears the Greek word for \"of Pilate\"; it may have belonged to someone on his staff or to another Pilate.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-pontius-pilate"],
+      "section": "outside"
+    },
+    {
+      "text": "After Pilate's troops killed Samaritans gathered near Mount Gerizim, the Roman governor of Syria, Vitellius, sent him to Rome; Tiberius died before he arrived.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pontius-pilate", "wikipedia-josephus"],
+      "section": "end"
+    },
+    {
+      "text": "How Pilate died is unknown. Eusebius reports a tradition that he took his own life; other early writers suggest he simply retired.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-pontius-pilate"],
+      "section": "end"
+    },
+    {
+      "text": "Acts and 1 Timothy look back on Jesus's trial before Pilate.",
+      "certainty": "scripture",
+      "refs": ["Acts 3:13", "Acts 4:27", "Acts 13:28", "1 Tim 6:13"],
+      "section": "later"
+    },
+    {
+      "text": "The Apostles' Creed and the Nicene Creed both say Jesus suffered under Pontius Pilate.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-apostles-creed", "wikipedia-pontius-pilate"],
+      "section": "later"
+    },
+    {
+      "text": "The Ethiopian Church honours Pilate as a saint, with a feast on 19 June.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-pontius-pilate"],
+      "section": "art"
+    },
+    {
+      "text": "Historians differ over how well the Gospels' hesitant Pilate fits the harsh governor of Josephus and Philo.",
+      "certainty": "debated",
+      "sources": ["wikipedia-pontius-pilate"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "The pictures fit",
+          "text": "Some scholars, such as Helen Bond, see little real clash: a governor could be hard and still careful, and Philo's account is written to make a point.",
+          "sources": ["wikipedia-pontius-pilate"]
+        },
+        {
+          "label": "The Gospels soften him",
+          "text": "Others, such as Raymond Brown and Bart Ehrman, think the later Gospels play down Pilate's part, so his reluctance owes more to the writers than to history.",
+          "sources": ["wikipedia-pontius-pilate"]
+        },
+        {
+          "label": "He feared a riot",
+          "text": "Others again, such as N. T. Wright, read his hesitation as caution about unrest in a crowded city at Passover.",
+          "sources": ["wikipedia-pontius-pilate"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Mark 15:1-15"],
-    "people": ["jesus"],
+    "passages": [
+      "Luke 3:1",
+      "Luke 13:1",
+      "Mark 15:1-15",
+      "Mark 15:43-45",
+      "Matt 27:11-26",
+      "Matt 27:62-66",
+      "Luke 23:1-25",
+      "John 18:28-40",
+      "John 19:1-22",
+      "John 19:38",
+      "Acts 4:27",
+      "1 Tim 6:13"
+    ],
+    "people": [
+      "jesus",
+      "herod-antipas",
+      "caiaphas",
+      "barabbas",
+      "joseph-of-arimathea"
+    ],
     "time": {
       "from": 26,
       "to": 36,
@@ -42,5 +192,105 @@
       "note": "Years in office, approximate."
     }
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Pontius Pilate was the Roman governor of Judea who sentenced Jesus to be crucified. The Gospels show him questioning Jesus, finding no charge against him, and then giving way to the crowd. He is one of the few people in the Gospels named by outside records too: a Roman historian, two Jewish writers and a stone found at Caesarea in 1961.[^wikipedia-pontius-pilate][^wikipedia-pilate-stone]"
+      ],
+      "when-where": [
+        "Pilate governed Judea for about ten years, from about AD 26 to 36, under the emperor Tiberius.[^wikipedia-pontius-pilate] Luke uses his rule as a time marker, setting John the Baptist's call “while Pontius Pilate was governor of Judea” (Luke 3:1).",
+        "Roman governors lived at Caesarea, the port city on the coast, and came up to Jerusalem at the big festivals, when crowds and the risk of trouble were greatest.[^wikipedia-pontius-pilate] That is why he was in Jerusalem at the Passover when Jesus was arrested."
+      ],
+      "family": [
+        "Nothing is known of Pilate's parents or birthplace. His family name, Pontius, may point to ancestors from the Samnites of central Italy, and he probably belonged to the equestrian order, Rome's second rank of nobility.[^wikipedia-pontius-pilate]",
+        "His wife appears once. During the trial she sent him a message: “Have nothing to do with that innocent man,” because a dream about Jesus had troubled her (Matthew 27:19). The Gospel does not name her; later Christian tradition calls her Procula, or Claudia Procula.[^wikipedia-pontius-pilate]"
+      ],
+      "role": [
+        "Pilate was a prefect, a military governor sent by Rome to keep order, collect taxes and judge serious cases. The Pilate Stone gives him this title, while later writers such as Tacitus call him procurator, the title used for the office after his time.[^wikipedia-pontius-pilate][^wikipedia-pilate-stone]",
+        "Only the governor could order a crucifixion. In John the Jewish leaders tell him, “We are not permitted to execute anyone” (John 18:31), which is why they brought Jesus to him."
+      ],
+      "story": [
+        "Early in the morning the chief priests brought Jesus to Pilate, bound (Mark 15:1). Pilate asked, “Are You the King of the Jews?” and Jesus answered, “You have said so” (Mark 15:2). When Jesus gave no answer to the many charges, Pilate was amazed (Mark 15:5).",
+        "Luke says Pilate, learning Jesus was from Galilee, sent him to Herod Antipas, who sent him back (Luke 23:6-11). Pilate told the crowd, “I find no basis for a charge against this man” (Luke 23:4).",
+        "Each year at the feast Pilate released one prisoner. He offered Jesus, but the crowd, stirred up by the chief priests, asked for Barabbas instead (Mark 15:6-11). In John, Pilate brought Jesus out in a crown of thorns and a purple robe and said, “Here is the man!” (John 19:5).",
+        "When the crowd warned, “If you release this man, you are no friend of Caesar” (John 19:12), Pilate gave in. Matthew says he “took water and washed his hands before the crowd” and said, “I am innocent of this man’s blood” (Matthew 27:24). He released Barabbas, had Jesus flogged and handed him over to be crucified (Mark 15:15).",
+        "Afterward Pilate let Joseph of Arimathea take the body, once a centurion told him Jesus was dead (Mark 15:43-45). Matthew adds that he let the chief priests seal the tomb and post a guard (Matthew 27:62-66)."
+      ],
+      "words": [
+        "When Jesus said he had come “to testify to the truth,” Pilate answered, “What is truth?” and walked out without waiting for a reply (John 18:37-38). Readers still argue over whether he meant it as a sneer, a shrug or a real question.",
+        "He also reminded Jesus that he had the power to free him or to crucify him (John 19:10). And when the priests asked him to change the sign on the cross, he refused: “What I have written, I have written” (John 19:22)."
+      ],
+      "character": [
+        "The Gospels show a careful, uneasy judge. He sees that the priests handed Jesus over “out of envy” (Mark 15:10), tries more than once to release him, and in John grows “even more afraid” (John 19:8). In the end he puts keeping the peace, and his standing with Caesar, ahead of the verdict he has given.",
+        "Josephus and Philo describe a harsher man, stubborn and quick to use force.[^wikipedia-pontius-pilate] Luke hints at the same side in a passing remark about Galileans whom Pilate had killed while they were offering sacrifices (Luke 13:1)."
+      ],
+      "allies-rivals": [
+        "Pilate's partners in the trial were the high priest Caiaphas and the chief priests, who needed Rome to carry out a death sentence. Pilate and Caiaphas held office together for about ten years, which suggests they had learned to work side by side.[^wikipedia-pontius-pilate]",
+        "With Herod Antipas, ruler of Galilee, things were cold. Luke says the two had been enemies, but after Pilate sent Jesus to Herod, they became friends that same day (Luke 23:12). Above them all stood the emperor Tiberius, whose favor Pilate could not afford to lose."
+      ],
+      "end": [
+        "The Bible does not say what became of Pilate. According to Josephus, his troops attacked a crowd of Samaritans at Mount Gerizim, and Vitellius, the governor of Syria, sent him to Rome to answer for it. Tiberius died before he arrived, and Pilate drops out of the record.[^wikipedia-pontius-pilate]",
+        "Later stories filled the gap. The church historian Eusebius reports that Pilate took his own life, but no earlier record supports it, and other early writers suggest he simply retired.[^wikipedia-pontius-pilate]"
+      ],
+      "later": [
+        "The first Christian preachers named Pilate when they told the story. Peter said Jesus was handed over “before Pilate, even though he had decided to release Him” (Acts 3:13), and a prayer in Acts names “Herod and Pontius Pilate” together (Acts 4:27). Paul's letter to Timothy recalls the “good confession” Jesus made before Pontius Pilate (1 Timothy 6:13).",
+        "Through the creeds his name became one of the best known in history. The Apostles' Creed and the Nicene Creed both say Jesus “suffered under Pontius Pilate,” fixing the story to a real time and place.[^wikipedia-apostles-creed][^wikipedia-pontius-pilate]"
+      ],
+      "outside": [
+        "In 1961, Italian archaeologists digging at the old theater in Caesarea found a block of stone that names “Pontius Pilatus” as “prefect of Judea.” It was once part of a building he gave in honor of Tiberius. Today it is in the Israel Museum in Jerusalem.[^wikipedia-pilate-stone]",
+        "The Jewish writers Josephus and Philo tell stories of him. He brought army flags with the emperor's image into Jerusalem. He spent temple money on an aqueduct. He hung gold shields in Herod's palace. Each time, the people protested.[^wikipedia-pontius-pilate][^wikipedia-josephus][^wikipedia-philo]",
+        "The Roman historian Tacitus, writing some eighty years later, says Christ was executed in the reign of Tiberius by sentence of Pontius Pilate.[^tacitus-annals-15][^wikipedia-pontius-pilate] Small coins made in Jerusalem in his time still survive. A ring from Herodium reads “of Pilate,” but no one knows whose it was.[^wikipedia-pontius-pilate]"
+      ],
+      "art": [
+        "The trial has been painted for centuries. Well-known works include Mihály Munkácsy's “Christ before Pilate” (1881), Antonio Ciseri's “Ecce Homo” (about 1860) and Nikolai Ge's “What Is Truth?” (1890), which Russian censors banned from display.[^wikipedia-pontius-pilate]",
+        "Mikhail Bulgakov made Pilate a main character of his novel “The Master and Margarita,” published in 1966. Pilate's hand-washing gave English the phrase “to wash your hands of” something. The Ethiopian Church even honors him as a saint.[^wikipedia-pontius-pilate]"
+      ],
+      "questions": [
+        "Pilate said he found no charge against Jesus, yet he sentenced him anyway. Is someone who knows what is right but gives way to pressure less to blame, or more?",
+        "“What is truth?” Do you hear Pilate's question as scorn, weariness or a real search?",
+        "The creeds name a Roman governor in a statement of faith. Why might the early church have wanted Pilate's name in it?"
+      ]
+    },
+    "hover": {
+      "role": "Roman prefect of Judea",
+      "when-where": "Judea, about AD 26 to 36",
+      "story": "Sentenced Jesus to crucifixion"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 10",
+          "label": "years as governor of Judea",
+          "source": "wikipedia-pontius-pilate"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1961",
+          "label": "year the Pilate Stone was found at Caesarea",
+          "source": "wikipedia-pilate-stone"
+        },
+        {
+          "value": "82 × 65 cm",
+          "label": "size of the Pilate Stone",
+          "source": "wikipedia-pilate-stone"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Until 1961 there was no stone carving with Pilate's name. The one found at Caesarea had been reused as a step in a later stairway behind the theater's stage.[^wikipedia-pilate-stone]"
+      },
+      "character": {
+        "kind": "in-dispute",
+        "text": "Was Pilate the hesitant judge of the Gospels or the hard man of Josephus and Philo? Some historians see no real clash; others think the Gospel writers softened him.[^wikipedia-pontius-pilate]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "The everyday phrase “to wash your hands of” something comes from Pilate washing his hands before the crowd in Matthew 27:24.[^wikipedia-pontius-pilate]"
+      }
+    }
+  }
 }
