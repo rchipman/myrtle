@@ -18,7 +18,11 @@
     "names": ["Origen"],
     "verdict": "fixed",
     "sources": ["wikipedia-epistle-of-james"],
-    "note": "Was 'first writer known to quote it by name'; the page says only 'the first explicit references ... are found in the writings of Origen', so now 'refer to it plainly'."
+    "note": "Was 'first writer known to quote it by name'; the page says only 'the first explicit references ... are found in the writings of Origen', so now 'refer to it plainly'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Epistle of James: first explicit references to the epistle are in Origen's writings (3rd century). Line 'first writer known to refer to it plainly' is within that; Muratorian clause unchanged."
+    }
   },
   "content/books/james/book.json#e069e8dee4": {
     "sentence": "Eusebius, about 325, said the letter was disputed and few early writers mention it, and Jerome reported that some thought someone else published it under James's name.",
@@ -29,7 +33,11 @@
       "jerome-lives-of-illustrious-men",
       "wikipedia-antilegomena"
     ],
-    "note": "Eusebius HE 2.23.25 (New Advent): 'it is disputed', 'not many of the ancients have mentioned it'; Jerome ch. 2: 'published by some one else under his name'; Antilegomena dates the Church History c. 325, now cited."
+    "note": "Eusebius HE 2.23.25 (New Advent): 'it is disputed', 'not many of the ancients have mentioned it'; Jerome ch. 2: 'published by some one else under his name'; Antilegomena dates the Church History c. 325, now cited.",
+    "verified": {
+      "ok": true,
+      "note": "Opened newadvent Eusebius HE 2.23.25 ('it is disputed; at least, not many of the ancients have mentioned it'), Jerome Lives ch.2 ('claimed by some to have been published by some one else under his name'), wikipedia Antilegomena (Church History c. AD 325, James among disputed). Line matches."
+    }
   },
   "content/books/james/ideas/count-it-all-joy.json#2b5ca8d1d9": {
     "sentence": "Joseph Smith later said that as a teenager in western New York, unsure which church to join, he read this verse and went into the woods to pray.",
@@ -43,7 +51,11 @@
     "names": ["Smith"],
     "verdict": "fixed",
     "sources": ["wikipedia-first-vision", "wikipedia-joseph-smith"],
-    "note": "First Vision: canonized 1838 account, spring 1820, James 1:5, 'first step in the Latter Day Saint restoration'; Joseph Smith page added for him."
+    "note": "First Vision: canonized 1838 account, spring 1820, James 1:5, 'first step in the Latter Day Saint restoration'; Joseph Smith page added for him.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia First Vision (canonized version: spring 1820, read James 1:5, secluded grove to pray, 'first step in the Latter Day Saint restoration') and Joseph Smith page (founder of Mormonism and the Latter Day Saint movement). Line matches."
+    }
   },
   "content/books/james/ideas/faith-without-works-is-dead.json#0c8d369f0e": {
     "sentence": "In his 1522 preface Martin Luther called James an epistle of straw compared with the books that show Christ most clearly.",
@@ -57,14 +69,22 @@
     "names": ["Luther"],
     "verdict": "fixed",
     "sources": ["wikipedia-luthers-canon", "wikipedia-epistle-of-james"],
-    "note": "Was 'flatly against Paul', cited to bible-researcher.com, which no longer resolves; Luther's canon: Luther says James 'contradicts St Paul and cannot be defended'; Epistle of James: some scholars read James 2 as answering Paul or his followers."
+    "note": "Was 'flatly against Paul', cited to bible-researcher.com, which no longer resolves; Luther's canon: Luther says James 'contradicts St Paul and cannot be defended'; Epistle of James: some scholars read James 2 as answering Paul or his followers.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Luther's canon (Luther says James 'contradicts St Paul' and cannot be defended) and Epistle of James (some scholars see James 2 as response to Paul; another view: responding to misunderstanding of Paul). Line matches."
+    }
   },
   "content/books/james/ideas/faith-without-works-is-dead.json#b38b2892eb": {
     "sentence": "In 1522 Martin Luther called James “a perfect straw-epistle” compared with Romans, Galatians and 1 John.",
     "names": ["Luther"],
     "verdict": "fixed",
     "sources": ["wikipedia-luthers-canon"],
-    "note": "Was 'a right strawy epistle', a wording not on any page opened; Luther's canon quotes the 1522 preface as 'a perfect straw-epistle compared with them', listing John's Gospel and first Epistle, Paul (Romans, Galatians, Ephesians) and Peter."
+    "note": "Was 'a right strawy epistle', a wording not on any page opened; Luther's canon quotes the 1522 preface as 'a perfect straw-epistle compared with them', listing John's Gospel and first Epistle, Paul (Romans, Galatians, Ephesians) and Peter.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Luther's canon: 1522 preface 'St. James' Epistle is a perfect straw-epistle compared with them', them = John's Gospel and 1 John, Paul's epistles (esp. Romans, Galatians, Ephesians), Peter's. Line lists Romans, Galatians, 1 John: a true subset (omits Ephesians, John's Gospel, 1 Peter), not an error."
+    }
   },
   "content/books/james/ideas/taming-the-tongue.json#d0208a703f": {
     "sentence": "Allison argues that James reflects a setting in which some Jews, unhappy with Jewish Christians, were beginning to use the Birkat ha-minim, a synagogue prayer against heretics, or something like it.",
@@ -92,7 +112,11 @@
     "names": ["Smith"],
     "verdict": "fixed",
     "sources": ["wikipedia-joseph-smith", "wikipedia-first-vision"],
-    "note": "First Vision never calls him founder; Joseph Smith page, now cited: 'the founder of Mormonism and the Latter Day Saint movement'. Grove near his home in Manchester, New York (First Vision)."
+    "note": "First Vision never calls him founder; Joseph Smith page, now cited: 'the founder of Mormonism and the Latter Day Saint movement'. Grove near his home in Manchester, New York (First Vision).",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Joseph Smith ('founder of Mormonism and the Latter Day Saint movement') and First Vision (read James 1:5; secluded grove near his home, Manchester, New York, to pray). Line matches."
+    }
   },
   "content/books/james/reception.json#50c60e5904": {
     "sentence": "Church History, book 2, chapter 23",
@@ -152,7 +176,11 @@
       "calvin-james-2",
       "wikipedia-luthers-canon"
     ],
-    "note": "Was 'disagreed with Luther's low view'; Calvin's Argument never names Luther, so now a plain comparison: Calvin receives it 'without controversy', Luther calls it 'a perfect straw-epistle'. Calvin on Jas 2 (Bible Hub), now cited, gives the 'two fold meaning, of the word justified'."
+    "note": "Was 'disagreed with Luther's low view'; Calvin's Argument never names Luther, so now a plain comparison: Calvin receives it 'without controversy', Luther calls it 'a perfect straw-epistle'. Calvin on Jas 2 (Bible Hub), now cited, gives the 'two fold meaning, of the word justified'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened ccel Calvin Argument on James ('inclined to receive it without controversy', never names Luther), biblehub Calvin on James 2 ('two fold meaning, of the word justified'), wikipedia Luther's canon ('perfect straw-epistle'). Comparison line is fair."
+    }
   },
   "content/books/james/reception.json#90706c95c9": {
     "sentence": "Hegesippus, quoted by Eusebius",
@@ -212,7 +240,11 @@
     "names": ["Origen"],
     "verdict": "fixed",
     "sources": ["wikipedia-epistle-of-james"],
-    "note": "Was 'first writer known to quote James as Scripture and to name its author'; the page says the first explicit references are in Origen and that he 'may be the first' to link it to James the Lord's brother."
+    "note": "Was 'first writer known to quote James as Scripture and to name its author'; the page says the first explicit references are in Origen and that he 'may be the first' to link it to James the Lord's brother.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Epistle of James: first explicit references are in Origen (3rd c.); he 'may be the first person to link the epistle to James the brother of Lord'. Line (first known clear references; may be first to name author) matches."
+    }
   },
   "content/books/james/reception.json#f729d4d2b8": {
     "sentence": "Eusebius copied an older account by Hegesippus, a second-century writer, of James the Just.",

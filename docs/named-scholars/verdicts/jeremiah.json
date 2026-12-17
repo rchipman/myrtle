@@ -74,14 +74,22 @@
     "names": ["Newton"],
     "verdict": "fixed",
     "sources": ["wikipedia-there-is-a-balm-in-gilead"],
-    "note": "Was 'earliest known refrain'; the page says only 'Its refrain appears in Washington Glass's 1854 hymn', attached to a 1779 Olney hymn of John Newton, and that the first appearance is uncertain."
+    "note": "Was 'earliest known refrain'; the page says only 'Its refrain appears in Washington Glass's 1854 hymn', attached to a 1779 Olney hymn of John Newton, and that the first appearance is uncertain.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia There Is a Balm in Gilead: 'He attached to one of John Newton's Olney hymns of 1779 this refrain'; refrain in Glass's 1854 hymn 'The Sinner's Cure'; first appearance uncertain. Line says only that the refrain appears in 1854 hymn drawing on 1779 Newton hymn - matches, no 'earliest' claim."
+    }
   },
   "content/books/jeremiah/ideas/broken-cisterns.json#44a30b2676": {
     "sentence": "The refrain appears in Washington Glass's 1854 hymn, based on a 1779 hymn by John Newton; it was later recorded by Paul Robeson, Nina Simone and Jessye Norman.",
     "names": ["Newton"],
     "verdict": "fixed",
     "sources": ["wikipedia-there-is-a-balm-in-gilead"],
-    "note": "Was 'earliest known appearance'; page: 'Its refrain appears in Washington Glass's 1854 hymn', on Newton's 1779 Olney hymn; Robeson 1945, Simone 1978, Norman 1979 recordings."
+    "note": "Was 'earliest known appearance'; page: 'Its refrain appears in Washington Glass's 1854 hymn', on Newton's 1779 Olney hymn; Robeson 1945, Simone 1978, Norman 1979 recordings.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia There Is a Balm in Gilead: refrain in Washington Glass's 1854 hymn, attached to Newton's Olney hymn of 1779; recorded by Robeson (1945), Simone (1978), Norman (1979). Line matches."
+    }
   },
   "content/books/jeremiah/ideas/flight-to-egypt.json#5ea6d8d5e0": {
     "sentence": "A tradition recorded by Jerome says Baruch died soon after reaching Egypt.",
@@ -360,7 +368,11 @@
       "calvin-jeremiah-translators-preface",
       "calvin-jeremiah-french-1565"
     ],
-    "note": "Owen's preface: lectures 'in the theological school at Geneva', 'taken down by some of the pupils' and 'read to Calvin, and corrected'. The preface gives no 1565; CCEL's facsimile of the title page to the 1565 French edition, now cited, does."
+    "note": "Owen's preface: lectures 'in the theological school at Geneva', 'taken down by some of the pupils' and 'read to Calvin, and corrected'. The preface gives no 1565; CCEL's facsimile of the title page to the 1565 French edition, now cited, does.",
+    "verified": {
+      "ok": true,
+      "note": "Opened ccel Calvin on Jeremiah translator's preface (lectures 'delivered in the Theological School at Geneva, taken down by some of the Pupils, and afterwards read to Calvin, and corrected') and the iv page (caption/alt: 'Facsimile of the Title Page to the 1565 French Edition'; image itself not viewed). Line matches."
+    }
   },
   "content/books/jeremiah/reception.json#57534a806b": {
     "sentence": "Through Latin translations, Origen's sermons were widely read in western Europe in the Middle Ages.",
@@ -374,7 +386,11 @@
     "names": ["Rashi"],
     "verdict": "fixed",
     "sources": ["wikipedia-rashi", "rashi-jeremiah-1-5"],
-    "note": "Was 'a short commentary on every verse of Jeremiah', which no page opened says; Wikipedia's Rashi, now cited: 'a French rabbi', 'Rashi wrote commentaries on all the books of Tanakh' except Chronicles and Ezra-Nehemiah."
+    "note": "Was 'a short commentary on every verse of Jeremiah', which no page opened says; Wikipedia's Rashi, now cited: 'a French rabbi', 'Rashi wrote commentaries on all the books of Tanakh' except Chronicles and Ezra-Nehemiah.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Rashi ('French rabbi'; commentaries on all books of Tanakh except Chronicles and Ezra-Nehemiah) and Sefaria API Rashi on Jer 1:5 (comment exists). 'almost every book' is accurate; Jeremiah is covered."
+    }
   },
   "content/books/jeremiah/reception.json#687e7007bb": {
     "sentence": "Rashi",

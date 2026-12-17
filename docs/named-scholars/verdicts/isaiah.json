@@ -11,7 +11,11 @@
     "names": ["Döderlein"],
     "verdict": "fixed",
     "sources": ["wikipedia-deutero-isaiah", "wikipedia-bernhard-duhm"],
-    "note": "Words unchanged; the Duhm year had no page behind it. Wikipedia Deutero-Isaiah: Döderlein 'suggested in 1775 that the book contained the works of two prophets'; Duhm 'originated the view... that the book comprises three separate collections'. Added wikipedia-bernhard-duhm to the 'Two or three prophets' position: his 1892 Das Buch Jesaia covers chapters 1-39, Deutero-Isaiah and Tritojesaja (56-66)."
+    "note": "Words unchanged; the Duhm year had no page behind it. Wikipedia Deutero-Isaiah: Döderlein 'suggested in 1775 that the book contained the works of two prophets'; Duhm 'originated the view... that the book comprises three separate collections'. Added wikipedia-bernhard-duhm to the 'Two or three prophets' position: his 1892 Das Buch Jesaia covers chapters 1-39, Deutero-Isaiah and Tritojesaja (56-66).",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Deutero-Isaiah (Döderlein 'suggested in 1775 that the book contained the works of two prophets') and Bernhard Duhm (Das Buch Jesaia, 1892; chs 1-39, Deutero-Isaiah 40-55, Tritojesaja 56-66). Line says what pages say."
+    }
   },
   "content/books/isaiah/ideas/cyrus-my-anointed.json#ce5fb8eac8": {
     "sentence": "Rashi said every title of greatness is called anointing, and cited Megillah 12a, where God speaks to the Messiah about Cyrus.",
@@ -32,28 +36,44 @@
     "names": ["Pseudo-Dionysius", "Maimonides", "Dionysius"],
     "verdict": "fixed",
     "sources": ["wikipedia-seraph", "wikipedia-christian-angelology"],
-    "note": "Was 'placed them in the highest choir' (Seraph page gives that to medieval theology, not Pseudo-Dionysius). Now 'first of his nine orders of angels'; Christian angelology: three spheres of three orders each, seraphim first. Seraph: Maimonides puts seraphim 'in the fifth of ten ranks of angels'. Added wikipedia-christian-angelology to the claim."
+    "note": "Was 'placed them in the highest choir' (Seraph page gives that to medieval theology, not Pseudo-Dionysius). Now 'first of his nine orders of angels'; Christian angelology: three spheres of three orders each, seraphim first. Seraph: Maimonides puts seraphim 'in the fifth of ten ranks of angels'. Added wikipedia-christian-angelology to the claim.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Seraph (Maimonides: seraphim in fifth of ten ranks) and Christian angelology (Pseudo-Dionysius De Coelesti Hierarchia: three spheres of three orders; seraphim first order). Line matches; no highest-choir overclaim."
+    }
   },
   "content/books/isaiah/ideas/here-am-i.json#7ad88334a6": {
     "sentence": "Rashi pictures God's throne in heaven with his feet in the temple.",
     "names": ["Rashi"],
     "verdict": "fixed",
     "sources": ["rashi-isaiah-6-1"],
-    "note": "Was 'the hem of his robe in the temple'; Rashi on Isa 6:1 says God sits 'on His throne in heaven with His feet in the Temple'. Now 'with his feet in the temple'."
+    "note": "Was 'the hem of his robe in the temple'; Rashi on Isa 6:1 says God sits 'on His throne in heaven with His feet in the Temple'. Now 'with his feet in the temple'.",
+    "verified": {
+      "ok": true,
+      "note": "Sefaria page itself only showed 'Loading...'; opened same text via Sefaria API Rashi_on_Isaiah.6.1: 'sitting on His throne in heaven with His feet in the Temple'. Line matches."
+    }
   },
   "content/books/isaiah/ideas/here-am-i.json#b883cfa73f": {
     "sentence": "Later writers placed them among the ranks of angels: Maimonides counted ten ranks, and the Christian writer Pseudo-Dionysius put the seraphim first of his nine orders of angels.",
     "names": ["Maimonides", "Dionysius"],
     "verdict": "fixed",
     "sources": ["wikipedia-seraph", "wikipedia-christian-angelology"],
-    "note": "Was 'Pseudo-Dionysius put the seraphim in the highest choir': Wikipedia Seraph gives the highest choir to medieval Christian theology generally, not to him. Now 'first of his nine orders'. Wikipedia Christian angelology: De Coelesti Hierarchia has 'three levels (sphere) of angels, inside each of which there are three orders', seraphim first in the First Sphere. Seraph: Maimonides 'placed the seraphim in the fifth of ten ranks of angels'."
+    "note": "Was 'Pseudo-Dionysius put the seraphim in the highest choir': Wikipedia Seraph gives the highest choir to medieval Christian theology generally, not to him. Now 'first of his nine orders'. Wikipedia Christian angelology: De Coelesti Hierarchia has 'three levels (sphere) of angels, inside each of which there are three orders', seraphim first in the First Sphere. Seraph: Maimonides 'placed the seraphim in the fifth of ten ranks of angels'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Seraph (Maimonides: seraphim 'in the fifth of ten ranks of angels'; does not credit Pseudo-Dionysius with highest choir) and Christian angelology (De Coelesti Hierarchia: three spheres of three orders; seraphim listed first/First Order). Line says 'first of his nine orders' - supported, no error added."
+    }
   },
   "content/books/isaiah/ideas/here-am-i.json#da597c7a50": {
     "sentence": "Rashi read the throne scene as God sitting on his throne in heaven with his feet in the temple below.",
     "names": ["Rashi"],
     "verdict": "fixed",
     "sources": ["rashi-isaiah-6-1"],
-    "note": "Was 'with the hem of his robe in the temple below'; Rashi on Isa 6:1 (Sefaria API, Rosenberg) explains shulav as lower extremity and says 'I saw Him sitting on His throne in heaven with His feet in the Temple, His footstool in the Sanctuary.' Now 'with his feet in the temple below'."
+    "note": "Was 'with the hem of his robe in the temple below'; Rashi on Isa 6:1 (Sefaria API, Rosenberg) explains shulav as lower extremity and says 'I saw Him sitting on His throne in heaven with His feet in the Temple, His footstool in the Sanctuary.' Now 'with his feet in the temple below'.",
+    "verified": {
+      "ok": true,
+      "note": "Sefaria page Rashi_on_Isaiah.6.1 renders only 'Loading...' via WebFetch; opened the same text via Sefaria API (api/texts/Rashi_on_Isaiah.6.1): 'I saw Him sitting on His throne in heaven with His feet in the Temple, His footstool in the Sanctuary'; shulav = 'His lower extremity'. Line matches."
+    }
   },
   "content/books/isaiah/ideas/here-am-i.json#f8c81f630e": {
     "sentence": "Rashi says the seraphim covered their faces so as not to look toward the Shechinah, God's presence.",
@@ -122,14 +142,22 @@
     "names": ["Tertullian", "Origen"],
     "verdict": "fixed",
     "sources": ["wikipedia-lucifer"],
-    "note": "Was 'Origen and many Christian writers after him'. Wikipedia Lucifer: 'Origen was not the first to interpret the Isaiah 14 passage as referring to the devil', Tertullian preceded him; it credits Tertullian and Augustine with spreading the story of Lucifer's fall. Now 'Tertullian and then Origen read the verse as the fall of the devil, and later Christian writers spread the story.'"
+    "note": "Was 'Origen and many Christian writers after him'. Wikipedia Lucifer: 'Origen was not the first to interpret the Isaiah 14 passage as referring to the devil', Tertullian preceded him; it credits Tertullian and Augustine with spreading the story of Lucifer's fall. Now 'Tertullian and then Origen read the verse as the fall of the devil, and later Christian writers spread the story.'",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Lucifer: Tertullian preceded Origen (Adversus Marcionem presents Isa 14:14 as spoken by the devil); Origen interpreted passages as devil; Augustine credited with spread of the fall story. Line matches."
+    }
   },
   "content/books/isaiah/ideas/morning-star.json#d1984ebc41": {
     "sentence": "Origen, a Christian teacher of the 200s, read it as the fall of the devil, and in time Lucifer became a Christian name for the devil.",
     "names": ["Origen"],
     "verdict": "fixed",
     "sources": ["wikipedia-lucifer"],
-    "note": "Was 'that reading shaped later Christian imagination' (no page credits Origen with that; Lucifer gives Tertullian and Augustine the spread). Now 'in time Lucifer became a Christian name for the devil'. Wikipedia Lucifer: one view 'attributes to Origen the first identification of the Lucifer of Isaiah 14:12 with the Devil'; Lucifer 'was identified with the devil in Christianity'."
+    "note": "Was 'that reading shaped later Christian imagination' (no page credits Origen with that; Lucifer gives Tertullian and Augustine the spread). Now 'in time Lucifer became a Christian name for the devil'. Wikipedia Lucifer: one view 'attributes to Origen the first identification of the Lucifer of Isaiah 14:12 with the Devil'; Lucifer 'was identified with the devil in Christianity'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Lucifer: Origen interpreted OT passages as manifestations of the devil; one view credits him with first identifying Isa 14:12 Lucifer with the Devil; 'Lucifer was identified with the devil in Christianity'. Line matches."
+    }
   },
   "content/books/isaiah/ideas/morning-star.json#dfd7dcf3fe": {
     "sentence": "Marvin Sweeney reads it as mocking the death of the Assyrian king Sargon II.",
@@ -255,7 +283,11 @@
     "names": ["Jerome"],
     "verdict": "fixed",
     "sources": ["wikipedia-vulgate", "isaiah-jerome-preface"],
-    "note": "Words unchanged; the cited preface (fourthcentury.com) praises Isaiah's 'urbane elegance' and calls him an evangelist but does not say the translation was from Hebrew. Added wikipedia-vulgate to the entry: Jerome 'translated all of the books of the Hebrew Bible... from Hebrew' (Psalms aside)."
+    "note": "Words unchanged; the cited preface (fourthcentury.com) praises Isaiah's 'urbane elegance' and calls him an evangelist but does not say the translation was from Hebrew. Added wikipedia-vulgate to the entry: Jerome 'translated all of the books of the Hebrew Bible... from Hebrew' (Psalms aside).",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Vulgate ('Jerome translated all of the books of the Hebrew Bible ... from Hebrew', Psalms aside) and fourthcentury Isaiah preface (does not itself say from Hebrew; praises style, 'new translation'). Line's 'from the Hebrew' supported by Vulgate page; preface alone does not."
+    }
   },
   "content/books/isaiah/reception.json#4cfd92019e": {
     "sentence": "At the March on Washington in about 1963, Martin Luther King Jr. spoke from the steps of the Lincoln Memorial.",
