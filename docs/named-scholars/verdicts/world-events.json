@@ -4,7 +4,11 @@
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["wikipedia-royal-road", "herodotus-histories-5-53"],
-    "note": "Was 'three months... about a week'. Herodotus 5.53: 'the sum of days spent is ninety'; Wikipedia Royal Road: couriers were supposed to travel from Susa to Sardis in nine days. Cited Herodotus 5.53."
+    "note": "Was 'three months... about a week'. Herodotus 5.53: 'the sum of days spent is ninety'; Wikipedia Royal Road: couriers were supposed to travel from Susa to Sardis in nine days. Cited Herodotus 5.53.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 5.53 (says each day 150 stades, 'sum of days spent is ninety') and Wikipedia Royal Road (couriers supposed to do Susa-Sardis in nine days; ninety days on foot; relay stations). Matches."
+    }
   },
   "content/world-events.json#0276d2ebd1": {
     "sentence": "The Roman teacher Quintilian wrote a twelve-book guide on how to train a public speaker, from childhood lessons to the finished orator.",
@@ -32,7 +36,11 @@
     "names": ["Amanitore"],
     "verdict": "fixed",
     "sources": ["wikipedia-natakamani", "wikipedia-kandake"],
-    "note": "Wording unchanged. Natakamani page: Amanitore titled kandake. Added Wikipedia Kandake: 'often Latinised as Candace (Ancient Greek: Kandake)'."
+    "note": "Wording unchanged. Natakamani page: Amanitore titled kandake. Added Wikipedia Kandake: 'often Latinised as Candace (Ancient Greek: Kandake)'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Natakamani (Amanitore titled kandake) and Kandake (title, 'often Latinised as Candace (Ancient Greek: Kandake)'). Matches; 'Greeks wrote as Candace' is slightly loose (Greek form is Kandake, Candace the Latinised form) but keeps the page's meaning."
+    }
   },
   "content/world-events.json#05b060b52a": {
     "sentence": "Earlier Chinese dates are still argued over because Sima Qian found his sources for them contradictory.",
@@ -53,7 +61,11 @@
     "names": ["Tacitus"],
     "verdict": "fixed",
     "sources": ["wikipedia-battle-of-mons-graupius"],
-    "note": "Was 'wrote the only account'; the page does not say only. Wikipedia Mons Graupius: Agricola was Tacitus's father-in-law; Tacitus describes the battle in chapters 29-35 of Agricola."
+    "note": "Was 'wrote the only account'; the page does not say only. Wikipedia Mons Graupius: Agricola was Tacitus's father-in-law; Tacitus describes the battle in chapters 29-35 of Agricola.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Battle of Mons Graupius: Agricola was governor and Tacitus's father-in-law; Tacitus describes the battle in chapters 29-35 of Agricola. No 'only account' claim remains. Matches."
+    }
   },
   "content/world-events.json#093a593974": {
     "sentence": "Under the next emperor he came home to Prusa, and he was later nicknamed Chrysostom, golden mouth.",
@@ -67,7 +79,11 @@
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["perseus-herodotus-1-105"],
-    "note": "Wording unchanged; no cited page carried it. Added Herodotus 1.105 (Perseus, Godley): the Scythians marched against Egypt and in Palestine Psammetichus met them with gifts and prayers to go no further."
+    "note": "Wording unchanged; no cited page carried it. Added Herodotus 1.105 (Perseus, Godley): the Scythians marched against Egypt and in Palestine Psammetichus met them with gifts and prayers to go no further.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 1.105: Scythians marched against Egypt, in Palestine Psammetichus met them with gifts and prayers and persuaded them to turn back; some plundered the temple at Ascalon. Herodotus tells the raid. Matches."
+    }
   },
   "content/world-events.json#0bc7f251e8": {
     "sentence": "Palatine Hill, Rome",
@@ -228,14 +244,22 @@
     "names": ["Mang"],
     "verdict": "fixed",
     "sources": ["wikipedia-wang-mang"],
-    "note": "Was 'claimed a prophecy gave him heaven's backing'; the page says nothing of heaven's backing. Wikipedia Wang Mang: in 8 CE he received a false prophecy written by Ai Zhang that pretended to be a divine decree from Emperor Gaozu (Liu Bang, the Han founder) saying the throne should go to Wang, and he then accepted the throne."
+    "note": "Was 'claimed a prophecy gave him heaven's backing'; the page says nothing of heaven's backing. Wikipedia Wang Mang: in 8 CE he received a false prophecy written by Ai Zhang that pretended to be a divine decree from Emperor Gaozu (Liu Bang, the Han founder) saying the throne should go to Wang, and he then accepted the throne.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Wang Mang: winter 8 CE, false prophecy written by Ai Zhang pretending to be a divine decree from Emperor Gaozu (Liu Bang, Han founder) giving the throne to Wang; Wang accepted the throne, founding Xin. Matches."
+    }
   },
   "content/world-events.json#2feb72afad": {
     "sentence": "His early years were guided by the philosopher Seneca, brother of Gallio, the governor Paul met in Corinth.",
     "names": ["Seneca"],
     "verdict": "fixed",
     "sources": ["wikipedia-nero", "wikipedia-gallio"],
-    "note": "Wording unchanged. Wikipedia Nero: advised by his tutor Seneca the Younger in his early years. Added Wikipedia Gallio: brother of Seneca, governor of Achaea, best known for dismissing an accusation against Paul in Corinth."
+    "note": "Wording unchanged. Wikipedia Nero: advised by his tutor Seneca the Younger in his early years. Added Wikipedia Gallio: brother of Seneca, governor of Achaea, best known for dismissing an accusation against Paul in Corinth.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Nero (early reign advised/guided by tutor Seneca the Younger) and Lucius Junius Gallio Annaeanus (brother of Seneca, proconsul of Achaea, dismissed accusation against Paul in Corinth). Matches."
+    }
   },
   "content/world-events.json#32905dc591": {
     "sentence": "Ajatashatru took the throne of Magadha from his father Bimbisara.",
@@ -256,7 +280,11 @@
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["wikipedia-battle-of-salamis"],
-    "note": "Was 'over 1,200 Persian ones, but modern guesses ... are 400 to 800'. Wikipedia Battle of Salamis: Herodotus reports 378 triremes in the Allied fleet; according to Herodotus the Persian fleet initially numbered 1,207; very few accept that many at Salamis, most favour a number in the range 600-800."
+    "note": "Was 'over 1,200 Persian ones, but modern guesses ... are 400 to 800'. Wikipedia Battle of Salamis: Herodotus reports 378 triremes in the Allied fleet; according to Herodotus the Persian fleet initially numbered 1,207; very few accept that many at Salamis, most favour a number in the range 600-800.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Battle of Salamis: Herodotus reports 378 triremes in Allied fleet; Persian fleet initially 1,207 per Herodotus; very few accept that many at Salamis, most favour 600-800. Matches."
+    }
   },
   "content/world-events.json#36bf220fbd": {
     "sentence": "Scythian horsemen from the steppes north of the Black Sea raided the Levant sometime between about 626 and 616 BC.",
@@ -291,7 +319,11 @@
     "names": ["Tacitus"],
     "verdict": "fixed",
     "sources": ["wikipedia-caratacus", "perseus-tacitus-annals-12-37"],
-    "note": "Wording unchanged. Tacitus, Annals 12.37: 'My present lot is as glorious to you as it is degrading to myself'; Wikipedia Caratacus gives the same speech."
+    "note": "Wording unchanged. Tacitus, Annals 12.37: 'My present lot is as glorious to you as it is degrading to myself'; Wikipedia Caratacus gives the same speech.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Tacitus Annals 12.37 (Church & Brodribb): Caratacus says 'My present lot is as glorious to you as it is degrading to myself'; Wikipedia Caratacus gives Tacitus's version of the same speech. Matches."
+    }
   },
   "content/world-events.json#3a95c9c160": {
     "sentence": "According to Tacitus, the Roman governor Agricola defeated the Caledonians at Mons Graupius in what is now Scotland, in 83 or less likely 84.",
@@ -578,7 +610,11 @@
     "names": ["Tacitus"],
     "verdict": "fixed",
     "sources": ["wikipedia-caratacus", "perseus-tacitus-annals-12-37"],
-    "note": "Wording unchanged; the Wikipedia page says he was spared but not his family. Added Tacitus, Annals 12.37 (Perseus, Church and Brodribb): 'the emperor granted pardon to Caractacus, to his wife, and to his brothers'."
+    "note": "Wording unchanged; the Wikipedia page says he was spared but not his family. Added Tacitus, Annals 12.37 (Perseus, Church and Brodribb): 'the emperor granted pardon to Caractacus, to his wife, and to his brothers'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Tacitus Annals 12.37: after his speech 'the emperor granted pardon to Caractacus, to his wife, and to his brothers'; Wikipedia Caratacus: speech persuaded Claudius to spare him. 'Him and his family' matches."
+    }
   },
   "content/world-events.json#782cff18cd": {
     "sentence": "Cicero later called him the Father of History.",
@@ -658,7 +694,11 @@
       "wikipedia-columella",
       "lacuscurtius-columella-de-re-rustica-1"
     ],
-    "note": "Wording unchanged. Added Columella, On Agriculture book 1 (LacusCurtius, Loeb): fertile soil, olive groves and vineyards, herds of cattle, the overseer and labourers, and slaves on distant estates."
+    "note": "Wording unchanged. Added Columella, On Agriculture book 1 (LacusCurtius, Loeb): fertile soil, olive groves and vineyards, herds of cattle, the overseer and labourers, and slaves on distant estates.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Columella (De re rustica: soils, viticulture, fruits, olive trees, big animals) and LacusCurtius Columella book 1 (olive groves and vineyards, herds of cattle, overseer and labourers, slaves on distant estates). Matches."
+    }
   },
   "content/world-events.json#8338febdeb": {
     "sentence": "The Nebra sky disc, a bronze plate set with a gold sun or moon, a crescent and stars, was made about 1800 to 1600 BC.",
@@ -672,7 +712,11 @@
     "names": ["Augustus"],
     "verdict": "fixed",
     "sources": ["wikipedia-kujula-kadphises"],
-    "note": "Was 'copy the portraits... of Augustus and Tiberius, a sign of how far Roman money traveled'; the page names Augustus only. Wikipedia Kujula Kadphises: copper tetradrachms with an obverse bust modeled after Augustus; numismatic evidence points to Roman influence on early Kushan coinage."
+    "note": "Was 'copy the portraits... of Augustus and Tiberius, a sign of how far Roman money traveled'; the page names Augustus only. Wikipedia Kujula Kadphises: copper tetradrachms with an obverse bust modeled after Augustus; numismatic evidence points to Roman influence on early Kushan coinage.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Kujula Kadphises: numismatic evidence points to Roman influence on early Kushan coinage; copper tetradrachms with obverse bust modeled after Augustus. Names Augustus only; matches."
+    }
   },
   "content/world-events.json#84266e2d3a": {
     "sentence": "It is now a UNESCO World Heritage Site.",
@@ -709,6 +753,17 @@
     "sources": ["wikipedia-harpers-songs"],
     "note": "Wikipedia Harper's songs: songs in tombs and on papyrus, ranging from hope in the afterlife to doubt."
   },
+  "content/world-events.json#892b79a75d": {
+    "sentence": "Seneca's letters start from daily life and turn to Stoic themes: facing death bravely, the steadfast courage of the wise, and virtue as the highest good.",
+    "names": ["Seneca"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-epistulae-morales-ad-lucilium"],
+    "note": "Spot check failed the earlier wording: 'needing nothing outside yourself' is not on the page. Reworded to the page's own list. Wikipedia Epistulae Morales: 'the contempt of death, the stout-heartedness of the sage, and virtue as the supreme good'; Seneca gives Lucilius advice on becoming a more devoted Stoic.",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia page names Seneca the Younger; says letters often begin with an observation on daily life then move to a principle, and focus on Stoic themes: contempt of death, stout-heartedness of the sage, virtue as the supreme good."
+    }
+  },
   "content/world-events.json#8b203c578c": {
     "sentence": "Rabbi Akiva saw him as the messiah and applied to him the words of Numbers 24:17, “a star will come out of Jacob,” so he was called Bar Kokhba, son of the star.",
     "names": ["Akiva"],
@@ -735,21 +790,22 @@
     "names": ["Young"],
     "verdict": "fixed",
     "sources": ["wikipedia-decipherment-of-ancient-egyptian-scripts"],
-    "note": "The cited Rosetta Stone page names Young but never says he found Ptolemy's name. Added Wikipedia 'Decipherment of ancient Egyptian scripts', which says Young took the first eight signs of the cartouches as the Greek name Ptolemaios and matched the eight hieroglyphs to their demotic equivalents ('Young's breakdown of Ptolemy's name'). Wording unchanged."
+    "note": "The cited Rosetta Stone page names Young but never says he found Ptolemy's name. Added Wikipedia 'Decipherment of ancient Egyptian scripts', which says Young took the first eight signs of the cartouches as the Greek name Ptolemaios and matched the eight hieroglyphs to their demotic equivalents ('Young's breakdown of Ptolemy's name'). Wording unchanged.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Decipherment of ancient Egyptian scripts: Young identified phonetic glyphs in the cartouche with the name Ptolemy (V); later text refers to 'Young's breakdown of Ptolemy's name'. Matches."
+    }
   },
   "content/world-events.json#8e7c695bc2": {
     "sentence": "Herodotus did not believe the sailors' report that they had the sun on their right hand as they sailed around Africa.",
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["perseus-herodotus-4-42", "wikipedia-necho-ii"],
-    "note": "Was 'did not quite believe ... as they sailed west'. Herodotus 4.42 (Perseus, Godley): 'There they said (what some may believe, though I do not) that in sailing around Libya they had the sun on their right hand.' Wikipedia Necho II: he states, with disbelief, that the Phoenicians had seen the sun on their right-hand side."
-  },
-  "content/world-events.json#8f53e133f7": {
-    "sentence": "Seneca's letters start from daily life and turn to Stoic themes: facing death bravely, needing nothing outside yourself, and virtue as the highest good.",
-    "names": ["Seneca"],
-    "verdict": "ok",
-    "sources": ["wikipedia-epistulae-morales-ad-lucilium"],
-    "note": "Same page: contempt of death, the self-sufficiency of the sage, virtue as the supreme good."
+    "note": "Was 'did not quite believe ... as they sailed west'. Herodotus 4.42 (Perseus, Godley): 'There they said (what some may believe, though I do not) that in sailing around Libya they had the sun on their right hand.' Wikipedia Necho II: he states, with disbelief, that the Phoenicians had seen the sun on their right-hand side.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 4.42: sailing around Libya they had the sun on their right hand 'what some may believe, though I do not'; Wikipedia Necho II: Herodotus states with disbelief that the Phoenicians saw the sun on their right. Matches."
+    }
   },
   "content/world-events.json#9026a357cc": {
     "sentence": "Croesus was famous for his wealth, and the Greek historian Herodotus said his gifts were kept at Delphi.",
@@ -868,7 +924,11 @@
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["perseus-herodotus-4-43", "wikipedia-sataspes"],
-    "note": "The cited Sataspes page never names Herodotus. Added Herodotus 4.43 (Perseus, Godley): Sataspes son of Teaspes, an Achaemenid, did not sail around Libya though sent for that purpose, and returned without accomplishing the task; his mother was Darius' sister (so Xerxes' cousin, as Wikipedia also says). Wording unchanged."
+    "note": "The cited Sataspes page never names Herodotus. Added Herodotus 4.43 (Perseus, Godley): Sataspes son of Teaspes, an Achaemenid, did not sail around Libya though sent for that purpose, and returned without accomplishing the task; his mother was Darius' sister (so Xerxes' cousin, as Wikipedia also says). Wording unchanged.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 4.43: Sataspes son of Teaspes, an Achaemenid, sent to sail around Libya, feared the voyage and returned without finishing; his mother was Darius' sister. Wikipedia Sataspes: first cousin of Xerxes I. Matches."
+    }
   },
   "content/world-events.json#a5a3b61733": {
     "sentence": "After Ban Gu's death, his sister Ban Zhao helped finish the book.",
@@ -945,7 +1005,11 @@
     "names": ["Irenaeus"],
     "verdict": "fixed",
     "sources": ["irenaeus-against-heresies-3-3"],
-    "note": "Wording unchanged; Trajan's Column page did not carry it. Added Irenaeus, Against Heresies 3.3 (New Advent): the church in Ephesus, 'having John remaining among them permanently until the times of Trajan'."
+    "note": "Wording unchanged; Trajan's Column page did not carry it. Added Irenaeus, Against Heresies 3.3 (New Advent): the church in Ephesus, 'having John remaining among them permanently until the times of Trajan'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent Irenaeus Against Heresies 3.3: church in Ephesus 'having John remaining among them permanently until the times of Trajan'. Matches."
+    }
   },
   "content/world-events.json#b34e3794cd": {
     "sentence": "The historian Sima Qian later wrote that Sun Tzu, the author of The Art of War, led the Wu army, but the oldest account, the Zuo Zhuan, never names him, so his part is debated.",
@@ -966,7 +1030,11 @@
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["perseus-herodotus-4-43", "wikipedia-sataspes"],
-    "note": "Was 'The whole story comes from Herodotus', which no page says. Herodotus 4.43 tells the story under Xerxes and gives no year; Wikipedia Sataspes dates it only to the reign of Xerxes I."
+    "note": "Was 'The whole story comes from Herodotus', which no page says. Herodotus 4.43 tells the story under Xerxes and gives no year; Wikipedia Sataspes dates it only to the reign of Xerxes I.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 4.43 (Sataspes story under King Xerxes, no year given) and Wikipedia Sataspes (during reign of Xerxes I, no year). Matches."
+    }
   },
   "content/world-events.json#b51135eda4": {
     "sentence": "Anatolia (Turkey)",
@@ -1183,7 +1251,11 @@
     "names": ["Herodotus"],
     "verdict": "fixed",
     "sources": ["wikipedia-tartessos", "perseus-herodotus-1-163"],
-    "note": "Was 'Greek writers knew Tartessos as a far-off land of silver...'. Herodotus 1.163 (Perseus, Godley): Arganthonius ruled Tartessus eighty years and lived 120; Wikipedia Tartessos: Herodotus describes it as beyond the Pillars of Heracles. Cited Herodotus 1.163."
+    "note": "Was 'Greek writers knew Tartessos as a far-off land of silver...'. Herodotus 1.163 (Perseus, Godley): Arganthonius ruled Tartessus eighty years and lived 120; Wikipedia Tartessos: Herodotus describes it as beyond the Pillars of Heracles. Cited Herodotus 1.163.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 1.163: Arganthonius, king of Tartessus, ruled eighty years and lived 120; Wikipedia Tartessos: Herodotus describes it as beyond the Pillars of Hercules. Matches."
+    }
   },
   "content/world-events.json#edeb28d28e": {
     "sentence": "Theocritus writes poems of shepherds in love",
