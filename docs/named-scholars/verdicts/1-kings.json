@@ -116,6 +116,13 @@
     "sources": ["cambridge-bible-exodus-32"],
     "note": "Driver, Cambridge Bible Exodus (1911) on 32:4: 'the narrator had used the plural for the purpose of introducing a covert polemic against the calf-worship of the N. kingdom'."
   },
+  "content/books/1-kings/ideas/kings-after-the-split.json#16a84b4c7c": {
+    "sentence": "Shoshenq I, founder of Egypt's 22nd dynasty, carved a list of towns he took in Canaan on the Bubastite Portal at Karnak, and a fragment of his victory stele was found at Megiddo.",
+    "names": ["Portal"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-bubastite-portal", "wikipedia-shoshenq-i"],
+    "note": "History line about a king, not a scholar ('Portal' is the Bubastite Portal). Opened both: Bubastite Portal lists Canaanite towns conquered by Shoshenq I; Shoshenq I page calls him founder of the 22nd Dynasty and reports the Megiddo stela fragment."
+  },
   "content/books/1-kings/ideas/kings-after-the-split.json#4ddabfe3fa": {
     "sentence": "Others, like Israel Finkelstein, doubt that Jerusalem was then the rich capital the Bible describes.",
     "names": ["Finkelstein"],
@@ -129,6 +136,13 @@
       "ok": true,
       "note": "Opened Wikipedia Israel Finkelstein: 'until the 9th century BCE, Jerusalem was restricted to the mound on the Temple Mount and ruled over a modest area in the southern highlands', the size of a typical highlands mound, in the time of David and Solomon. That supports 'doubt that Jerusalem was then the rich capital'. Footnote is in place; no new error."
     }
+  },
+  "content/books/1-kings/ideas/kings-after-the-split.json#af4ea3f518": {
+    "sentence": "Shoshenq I recorded his campaign in Canaan on the Bubastite Portal at Karnak, and a fragment of his stele was found at Megiddo.",
+    "names": ["Portal"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-bubastite-portal", "wikipedia-shoshenq-i"],
+    "note": "History line about a king, not a scholar. Bubastite Portal page: list of city states conquered by Shoshenq I; Shoshenq I page: limestone fragment at Megiddo interpreted as a victory stela."
   },
   "content/books/1-kings/ideas/kings-after-the-split.json#cf5e26cae1": {
     "sentence": "Israel Finkelstein and others see 10th-century Jerusalem as a small place, with no vast kingdom of David and Solomon.",
@@ -256,6 +270,13 @@
     "verdict": "ok",
     "sources": ["wikipedia-gezer", "dever-2021-jjar-solomon"],
     "note": "Wikipedia Gezer: identical gates at Megiddo and Hazor, and following the Bible's account of Solomon's building in the three cities 'Yigael Yadin proved in 1957' the Gezer gate Solomonic; Dever 2021: Yadin (1958) took it as the gate of 1 Kgs 9:15-17."
+  },
+  "content/books/1-kings/ideas/solomons-prayer.json#0da6c4d990": {
+    "sentence": "Critical scholars see Kings as shaped by Deuteronomistic editors and finished in or after the exile, as Martin Noth later argued for a whole Deuteronomistic History.",
+    "names": ["History"],
+    "verdict": "ok",
+    "sources": ["wikipedia-deuteronomist"],
+    "note": "Opened Deuteronomist: term coined 1943 by Martin Noth for Joshua-Kings as one 6th-century author's work explaining the exile; most scholars trace it to the Babylonian captivity, with later exilic editing."
   },
   "content/books/1-kings/ideas/solomons-prayer.json#c037c041ab": {
     "sentence": "Stanley Cook wrote in 1911 that the verses on captives presuppose the exile, so the prayer speaks to exiles directly.",
