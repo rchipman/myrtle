@@ -12,9 +12,10 @@
  *
  * Usage: npm run art:event-heroes [-- <event id> ...] [--force]
  * Every event an era or book page shows, unless ids are given. An event
- * whose hero was made from its current picture is skipped unless --force.
+ * whose hero was made from its current picture is skipped unless its file
+ * is missing (fetched again, keeping its checked focus) or --force.
  */
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
 import prettier from "prettier";
@@ -146,7 +147,9 @@ for (const id of ids) {
   }
   // a hero made from the event's current picture is kept with its focus;
   // one made from a picture since replaced is fetched again
-  if (event.hero?.from === image.sourceUrl && !force) continue;
+  const out = path.join(outDir, `${id}.webp`);
+  const kept = event.hero?.from === image.sourceUrl ? event.hero : undefined;
+  if (kept && existsSync(out) && !force) continue;
   const title = commonsTitle(image.sourceUrl);
   const url = title && (await bigUrl(title));
   if (!url) {
@@ -158,7 +161,6 @@ for (const id of ids) {
     console.log(`${id}: ${res.status} fetching ${url}, skipped`);
     continue;
   }
-  const out = path.join(outDir, `${id}.webp`);
   const buf = await sharp(Buffer.from(await res.arrayBuffer()))
     .rotate()
     .resize({ width: WIDTH, withoutEnlargement: true })
@@ -169,7 +171,10 @@ for (const id of ids) {
     width: info.width,
     height: info.height,
     from: image.sourceUrl,
-    focus: await guessFocus(buf, info.width, info.height),
+    // a lost file fetched again keeps the focus checked on it
+    focus: kept?.focus ?? (await guessFocus(buf, info.width, info.height)),
+    ...(kept?.checked && { checked: true as const }),
+    ...(kept?.fits === false && { fits: false as const }),
   };
   console.log(`${id}: ${info.width}×${info.height}, focus ${event.hero.focus}`);
   made++;

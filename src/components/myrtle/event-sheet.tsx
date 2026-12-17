@@ -5,7 +5,11 @@ import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";
 import { Cited } from "@/components/myrtle/footnote";
-import { OutsidePicture } from "@/components/myrtle/outside-picture";
+import {
+  OutsidePicture,
+  PictureCredit,
+} from "@/components/myrtle/outside-picture";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { Portrait } from "@/components/myrtle/portrait";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import {
@@ -134,7 +138,9 @@ function eventHero(event: WorldEvent): ReactNode {
     !image ||
     hero?.from !== image.sourceUrl ||
     hero.width < MIN_HERO ||
-    hero.fits === false
+    hero.fits === false ||
+    // a guessed crop waits for its look on the contact sheet
+    !hero.checked
   )
     return null;
   return (
@@ -144,6 +150,28 @@ function eventHero(event: WorldEvent): ReactNode {
       preload
       sizes="(min-width: 48rem) 48rem, 100vw"
     />
+  );
+}
+
+/**
+ * The round medallion heading a sheet whose picture can't fill the band,
+ * still outside media: it expands to the whole picture (the hero's larger
+ * copy when there is one) and is credited under the header.
+ */
+function Medallion({ event }: { event: WorldEvent }) {
+  const { image, hero } = event;
+  return (
+    <span className="relative shrink-0">
+      <Thumb e={event} large />
+      {image && (
+        <PictureLightbox
+          img={
+            hero?.from === image.sourceUrl ? { ...image, src: hero.src } : image
+          }
+          className="top-0 right-0 size-8"
+        />
+      )}
+    </span>
   );
 }
 
@@ -337,7 +365,7 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
         <article className="min-w-0 max-w-3xl">
           <ReadingSurface>
             <header className={cn(!hero && "flex items-start gap-5")}>
-              {hero ?? <Thumb e={event} large />}
+              {hero ?? <Medallion event={event} />}
               <div className={hero ? "mt-6" : "min-w-0 flex-1"}>
                 <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
                   <span className="inline-flex items-center gap-1.5">
@@ -357,6 +385,11 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
                 </h1>
               </div>
             </header>
+            {!hero && event.image && (
+              <p className="mt-3 type-ui-caption text-ink-muted">
+                <PictureCredit img={event.image} />
+              </p>
+            )}
 
             {/* one row of five on a wide screen; a list of label and answer
                 on a phone */}

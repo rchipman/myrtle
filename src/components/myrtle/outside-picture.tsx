@@ -51,23 +51,30 @@ export function OutsidePicture({
         <PictureLightbox img={img} />
       </div>
       <figcaption className="pt-2 type-ui-caption text-ink-muted">
-        <ArtSwap img={img}>
-          {(pic) => (
-            <>
-              <span className="text-ink">{pic.title}.</span> {pic.credit}, via{" "}
-              <a
-                href={pic.sourceUrl}
-                className="link-underline hover:text-ink"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {sourceName(pic.sourceUrl)}
-              </a>
-              .
-            </>
-          )}
-        </ArtSwap>
+        <PictureCredit img={img} />
       </figcaption>
     </figure>
+  );
+}
+
+/** An outside picture's museum label, credit and source, as its caption says them. */
+export function PictureCredit({ img }: { img: BookArtImage }) {
+  return (
+    <ArtSwap img={img}>
+      {(pic) => (
+        <>
+          <span className="text-ink">{pic.title}.</span> {pic.credit}, via{" "}
+          <a
+            href={pic.sourceUrl}
+            className="link-underline hover:text-ink"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {sourceName(pic.sourceUrl)}
+          </a>
+          .
+        </>
+      )}
+    </ArtSwap>
   );
 }
