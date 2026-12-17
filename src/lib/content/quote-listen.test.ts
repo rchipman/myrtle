@@ -50,11 +50,15 @@ describe("Where to read passages", () => {
     expect(q?.listen).toBeDefined();
     expect(q?.alt?.translation).toBe("KJV");
     expect(q?.numbers?.length).toBe(24);
-    expect(q?.numbers?.[0].label).toBe("1");
+    expect((q?.numbers?.[0] as { label?: string }).label).toBe("1");
   });
 
   it("labels the verse where the chapter changes", () => {
     const q = readingQuote("Gen 1:31-2:2", "Genesis 1:31-2:2");
-    expect(q?.numbers?.map((m) => m.label)).toEqual(["31", "2:1", "2"]);
+    expect(q?.numbers?.map((m) => (m as { label?: string }).label)).toEqual([
+      "31",
+      "2:1",
+      "2",
+    ]);
   });
 });
