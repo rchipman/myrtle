@@ -18,27 +18,32 @@
     {
       "text": "Esther, also called Hadassah, was an orphan raised by her cousin Mordecai as his own daughter.",
       "certainty": "scripture",
-      "refs": ["Esth 2:7"]
+      "refs": ["Esth 2:7"],
+      "section": "family"
     },
     {
       "text": "Chosen as queen in place of Vashti, she kept her Jewish family secret on Mordecai's advice.",
       "certainty": "scripture",
-      "refs": ["Esth 2:10", "Esth 2:17"]
+      "refs": ["Esth 2:10", "Esth 2:17"],
+      "section": "story"
     },
     {
       "text": "She went to the king unsummoned, saying if I perish, I perish, and at her second banquet named Haman as her people's enemy.",
       "certainty": "scripture",
-      "refs": ["Esth 4:16", "Esth 7:3-6"]
+      "refs": ["Esth 4:16", "Esth 7:3-6"],
+      "section": "words"
     },
     {
       "text": "With Mordecai she wrote with full authority to confirm the days of Purim.",
       "certainty": "scripture",
-      "refs": ["Esth 9:29-32"]
+      "refs": ["Esth 9:29-32"],
+      "section": "role"
     },
     {
       "text": "Hadassah is Hebrew for myrtle. A shrine in Hamadan, Iran, is honored as the tomb of Esther and Mordecai, and Iran's Jews have been called Esther's children.",
       "certainty": "consensus",
-      "sources": ["wikipedia-esther", "wikipedia-tomb-of-esther-and-mordechai"]
+      "sources": ["wikipedia-esther", "wikipedia-tomb-of-esther-and-mordechai"],
+      "section": "end"
     },
     {
       "text": "Was Esther a historical queen?",
@@ -55,12 +60,14 @@
           "text": "Many historians note that Persian kings married within seven noble families, that Herodotus names Xerxes' queen as Amestris, and that no Persian record mentions Esther.",
           "sources": ["wikipedia-esther", "wikipedia-book-of-esther"]
         }
-      ]
+      ],
+      "section": "outside"
     },
     {
       "text": "The Eastern Orthodox Church honors Esther as a saint on the Sunday before Christmas.",
       "certainty": "tradition",
-      "sources": ["wikipedia-esther"]
+      "sources": ["wikipedia-esther"],
+      "section": "art"
     }
   ],
   "tags": {
@@ -75,5 +82,105 @@
     "places": ["susa", "persia"],
     "themes": ["providence", "loyalty", "hope"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Esther was a Jewish orphan in Susa who became queen of Persia. Raised by her cousin Mordecai, she kept her people secret until Haman plotted to destroy them. Then she went to the king without being called, risking her life, and turned the plot around. The feast of Purim remembers that rescue every year.[^wikipedia-esther][^wikipedia-purim]"
+      ],
+      "when-where": [
+        "The story is set in Susa, a royal city of Persia in what is now southwestern Iran, under King Xerxes I, who ruled from 486 to 465 BC. Many Bibles call him Ahasuerus.[^wikipedia-xerxes-i][^wikipedia-susa] Esther was made queen “in the seventh year of his reign” (Esther 2:16), which would be about 479 BC.",
+        "Mordecai's family had been carried off from Jerusalem with King Jeconiah (Esther 2:6). So Esther grew up among the Jews who stayed in the east after others had gone home under Cyrus.[^wikipedia-book-of-esther]"
+      ],
+      "family": [
+        "Esther was the daughter of Abihail. When her parents died, her cousin Mordecai, of the tribe of Benjamin, “had taken her as his own daughter” (Esther 2:5, 7, 15). Her Hebrew name was Hadassah, which means myrtle.[^wikipedia-esther]",
+        "The name Esther may come from Ishtar, a Babylonian goddess, or from a Persian word for star.[^wikipedia-esther] She became the wife of Xerxes after Queen Vashti was put aside (Esther 2:17). The book names no children."
+      ],
+      "role": [
+        "Esther was queen of Persia, but her power had limits. By law, anyone who came to the king uncalled could be put to death, unless he held out his gold scepter (Esther 4:11). She had not been called to him for thirty days.",
+        "She ends the book as a lawgiver. With Mordecai she “wrote with full authority to confirm this second letter concerning Purim” (Esther 9:29), and “Esther's decree confirmed these regulations” (Esther 9:32)."
+      ],
+      "story": [
+        "After Queen Vashti refused to appear at a royal feast, young women were gathered from across the empire. Esther was taken to the palace, given twelve months of beauty treatments, and chosen: the king “placed the royal crown upon her head” (Esther 2:12, 17). On Mordecai's advice, she kept her people secret (Esther 2:10).",
+        "Mordecai learned of a plot against the king, and Esther reported it in his name (Esther 2:22). Later Haman, the king's chief official, was angry that Mordecai would not bow to him. He won a decree to destroy every Jew in the empire on one day, the thirteenth of Adar (Esther 3:6, 13).",
+        "Mordecai urged Esther to speak up: “who knows if perhaps you have come to the kingdom for such a time as this?” (Esther 4:14). She asked the Jews of Susa to fast for three days, then went to the king (Esther 4:16). He held out the scepter and offered her “up to half the kingdom” (Esther 5:2-3).",
+        "Esther invited the king and Haman to two banquets. At the second she pleaded for her life and her people's, and named Haman as their enemy (Esther 7:3-6). Haman was put to death that day (Esther 7:10).",
+        "The first decree could not be undone, so Esther went to the king again, weeping at his feet (Esther 8:3). A new decree let the Jews defend themselves, and on the thirteenth of Adar they overcame their enemies (Esther 8:11; 9:1). The days that followed became the feast of Purim (Esther 9:20-22)."
+      ],
+      "words": [
+        "Her most famous words come as she decides to go to the king: “After that, I will go to the king, even though it is against the law. And if I perish, I perish!” (Esther 4:16).",
+        "Before the king she speaks with care and courage at once: “grant me my life as my petition, and the lives of my people as my request” (Esther 7:3). Later she pleads, “How could I bear to see the destruction of my kindred?” (Esther 8:6)."
+      ],
+      "character": [
+        "Esther begins quiet and obedient, doing as Mordecai and the palace official Hegai advise (Esther 2:15, 20). Many readers see her grow into a leader who plans, takes risks and gives orders, even to Mordecai, who “did all that Esther had instructed him” (Esther 4:17).[^wikipedia-esther]",
+        "She is wise about timing. She does not rush her request but waits through two banquets. The Hebrew book never names God, and Esther speaks no prayer in it, though she calls a fast before she acts.[^wikipedia-esther][^wikipedia-book-of-esther]"
+      ],
+      "allies-rivals": [
+        "Her great ally was Mordecai, her cousin and adoptive father, who later became second only to the king (Esther 10:3). Hegai, who was in charge of the women, favored her, and her maids fasted with her (Esther 2:15; 4:16).",
+        "Her enemy was Haman the Agagite, who wanted every Jew destroyed (Esther 3:6; 8:3). The king himself was neither friend nor foe. He could be won over, but he signed both decrees."
+      ],
+      "end": [
+        "Esther's last act in the book is her letter fixing Purim (Esther 9:29-32), and the closing verses turn to Mordecai (Esther 10:3). How and when she died is not told.",
+        "A domed shrine in Hamadan, Iran, the ancient Ecbatana, is honored as the tomb of Esther and Mordecai, and Kafr Bir'im in northern Israel also claims her grave.[^wikipedia-tomb-of-esther-and-mordechai][^wikipedia-esther]"
+      ],
+      "later": [
+        "No other book of the Bible names Esther. Her story lives on in Purim, kept each year on the fourteenth of Adar, in February or March. The whole book is read aloud, and listeners make noise to drown out Haman's name.[^wikipedia-purim]",
+        "The day before is the Fast of Esther, which recalls her fast before she went to the king.[^wikipedia-fast-of-esther]"
+      ],
+      "outside": [
+        "No Persian record names Esther. Historians point out that Persian kings were said to marry only within seven noble families, and that the Greek historian Herodotus names Xerxes' queen as Amestris. Some scholars think these problems can be answered; many others read the book as a story rather than a record.[^wikipedia-esther][^wikipedia-book-of-esther]",
+        "Greek versions of Esther add six passages, including prayers by Esther and Mordecai. In them God is named about fifty times, while the Hebrew text never names him.[^wikipedia-additions-to-esther][^wikipedia-esther]"
+      ],
+      "art": [
+        "Painters loved the moment she stands before the king. Tintoretto and Artemisia Gentileschi both painted Esther before Ahasuerus.[^wikipedia-esther]",
+        "Music followed. Handel wrote “Esther” in 1718 and revised it in 1732, and earlier works include Charpentier's “Historia Esther” and Stradella's “Ester.” Handel's words were based on Jean Racine's play “Esther” of 1689.[^wikipedia-esther][^esther-rec-wikipedia-racine]",
+        "The Eastern Orthodox Church honors her on the Sunday before Christmas, and the Lutheran Church–Missouri Synod on May 24.[^wikipedia-esther]"
+      ],
+      "questions": [
+        "Mordecai said Esther may have come to the kingdom “for such a time as this.” What does that suggest about God's part in a book that never names him?",
+        "Was Esther right to keep her people secret at first?",
+        "Is the book history, a story, or something in between, and does it change how you read it?"
+      ]
+    },
+    "hover": {
+      "role": "Queen of Persia, saved her people",
+      "when-where": "Susa, under Xerxes, about 479 BC",
+      "story": "Went to the king uncalled"
+    },
+    "stats": {
+      "later": [
+        {
+          "value": "14 Adar",
+          "label": "the date of Purim",
+          "source": "wikipedia-purim"
+        }
+      ],
+      "outside": [
+        {
+          "value": "about 50",
+          "label": "times the Greek additions name God",
+          "source": "wikipedia-esther"
+        },
+        {
+          "value": "0",
+          "label": "times the Hebrew book names God",
+          "source": "wikipedia-esther"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Esther's other name, Hadassah, is Hebrew for myrtle, the name of a fragrant tree.[^wikipedia-esther]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was Esther a real queen? No Persian record names her, and Herodotus names Xerxes' queen as Amestris. Some scholars defend the book as history; many read it as a story.[^wikipedia-esther][^wikipedia-book-of-esther]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "At Purim the scroll of Esther is read aloud, and each time Haman's name comes up, listeners stamp, boo or swing noisemakers to blot it out.[^wikipedia-purim]"
+      }
+    }
+  }
 }
