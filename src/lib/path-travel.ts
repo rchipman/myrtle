@@ -7,15 +7,17 @@
 const TRAVEL_KEY = "myrtle-path-travel";
 const DECK_UP_KEY = "myrtle-path-deck-up";
 /** A flag older than this is a leftover, not a move in progress. */
-const FRESH_MS = 15_000;
+const FRESH_MS = 60_000;
 
 export type Travel = { from: string; to: string };
 
+/** False when storage is blocked: the caller goes straight to the stop. */
 function put(key: string, value: object) {
   try {
     sessionStorage.setItem(key, JSON.stringify({ ...value, at: Date.now() }));
+    return true;
   } catch {
-    /* private mode: the move just doesn't play */
+    return false;
   }
 }
 
@@ -30,6 +32,9 @@ function take<T>(key: string, keep = false): T | null {
     return null;
   }
 }
+
+/** Looks without clearing: the board's first render, before its effect takes it. */
+export const peekTravel = () => take<Travel>(TRAVEL_KEY, true);
 
 /** The deck is going down: the board should travel from `from` to `to`. */
 export const startTravel = (t: Travel) => put(TRAVEL_KEY, t);

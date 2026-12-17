@@ -60,7 +60,13 @@ import {
   useProgress,
   type JourneyData,
 } from "@/lib/progress/hooks";
-import { markDeckUp, takeTravel, type Travel } from "@/lib/path-travel";
+import {
+  markDeckUp,
+  peekTravel,
+  reducedMotion,
+  takeTravel,
+  type Travel,
+} from "@/lib/path-travel";
 import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
@@ -175,8 +181,10 @@ export function PathJourney({
   const j = useJourney(journey);
   // Arriving from a stop's Reflect button: this board carries the reader to
   // the next stop (path-step-transition). Read once, on the first render.
-  const [move] = useState<Travel | null>(() =>
-    typeof window === "undefined" ? null : takeTravel(),
+  // (A board kept alive by the router reads again each time it is shown.)
+  const pending = useRef<Travel | null>(null);
+  const [move, setMove] = useState<Travel | null>(() =>
+    typeof window === "undefined" ? null : peekTravel(),
   );
   const [stageRef, { w: width, h: height }] = useSize();
   const narrow = width < 640;
@@ -228,11 +236,11 @@ export function PathJourney({
   const hasMusic = stops.some((s) => s.sound?.music);
   const hasScene = stops.some((s) => s.sound?.scene);
 
-  const go = (i: number) => {
+  const go = (i: number, at = sel) => {
     const next = Math.max(0, Math.min(stops.length - 1, i));
-    if (next === sel) return;
+    if (next === at) return;
     sound.start();
-    const { ms, out } = trip(Math.abs(next - sel));
+    const { ms, out } = trip(Math.abs(next - at));
     setChosen(next);
     setFanned(null);
     setTravelMs(ms);
@@ -257,15 +265,27 @@ export function PathJourney({
   // The move: bars close in, the marker travels to the next stop and its
   // scene, then the next stop's deck slides up. A tap or key skips ahead.
   useEffect(() => {
-    if (!move) return;
-    const to = stops.findIndex((s) => s.id === move.to);
+    // (kept until finished: a development double-run must not lose it)
+    const m = takeTravel() ?? pending.current;
+    if (!m) return;
+    pending.current = m;
+    const from = stops.findIndex((s) => s.id === m.from);
+    const to = stops.findIndex((s) => s.id === m.to);
     const finish = () => {
-      markDeckUp(move.to);
-      router.push(`/path/${move.to}`);
+      pending.current = null;
+      markDeckUp(m.to);
+      router.push(`/path/${m.to}`);
     };
-    const wait = to < 0 ? 0 : (reduced ? 0 : trip(1).ms) + 900;
-    const t1 = window.setTimeout(() => to >= 0 && go(to), reduced ? 0 : 900);
-    const t2 = window.setTimeout(finish, (reduced ? 0 : 900) + wait);
+    // Reduced motion, or a stop this board doesn't know: a plain cut.
+    if (reducedMotion() || from < 0 || to < 0) return finish();
+     
+    setMove(m);
+    setChosen(from);
+    const t1 = window.setTimeout(() => go(to, from), 900);
+    const t2 = window.setTimeout(
+      finish,
+      900 + trip(Math.abs(to - from)).ms + 900,
+    );
     const skip = () => {
       window.clearTimeout(t1);
       window.clearTimeout(t2);
@@ -278,8 +298,9 @@ export function PathJourney({
       window.clearTimeout(t2);
       window.removeEventListener("pointerdown", skip);
       window.removeEventListener("keydown", skip);
+      setMove(null);
     };
-    // runs once: the move is read once
+    // runs when the board is shown; the request is read once
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -376,6 +397,7 @@ export function PathJourney({
     <section
       aria-label="The path, stop by stop"
       aria-roledescription="carousel"
+      inert={move ? true : undefined}
       onKeyDown={onKey}
       onPointerMove={onPointerMove}
       onPointerLeave={onPointerLeave}

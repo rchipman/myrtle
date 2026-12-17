@@ -122,8 +122,8 @@ export function SessionSteps({
   // Arriving from the board (the move to the next stop): the deck slides up.
   useLayoutEffect(() => {
     if (!session || !takeDeckUp(session) || reducedMotion()) return;
-    document
-      .querySelector<HTMLElement>(".session-focus .focus-card")
+    sections.current[0]
+      ?.closest<HTMLElement>(".focus-card")
       ?.animate([{ translate: "0 110%" }, { translate: "0 0" }], {
         duration: 520,
         easing: "cubic-bezier(.2,.7,.2,1)",

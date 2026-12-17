@@ -2,6 +2,7 @@
 
 import { ArrowRight } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { useEffect, useRef, type MouseEvent } from "react";
 import { buttonClass } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
@@ -24,17 +25,23 @@ const DOWN_MS = 420;
  */
 export function GoOnButton({ go }: { go: GoOn }) {
   const router = useRouter();
-  const start = () => {
-    startTravel({ from: go.from, to: go.to.id });
-    const deck = document.querySelector<HTMLElement>(
-      ".session-focus .focus-card",
-    );
+  const sliding = useRef<Animation | null>(null);
+  // Leaving (or the router keeping this stop aside): the deck comes back up.
+  useEffect(() => () => sliding.current?.cancel(), []);
+  const start = (e: MouseEvent<HTMLButtonElement>) => {
+    // Without storage the board couldn't know where to go: go straight there.
+    if (!startTravel({ from: go.from, to: go.to.id }))
+      return router.push(`/path/${go.to.id}`);
+    const deck = e.currentTarget.closest<HTMLElement>(".focus-card");
     if (reducedMotion() || !deck) return router.push(go.boardHref);
-    deck.animate([{ translate: "0 0" }, { translate: "0 110%" }], {
-      duration: DOWN_MS,
-      easing: "cubic-bezier(.5,0,.75,0)",
-      fill: "forwards",
-    });
+    sliding.current = deck.animate(
+      [{ translate: "0 0" }, { translate: "0 110%" }],
+      {
+        duration: DOWN_MS,
+        easing: "cubic-bezier(.5,0,.75,0)",
+        fill: "forwards",
+      },
+    );
     window.setTimeout(() => router.push(go.boardHref), DOWN_MS);
   };
   return (
