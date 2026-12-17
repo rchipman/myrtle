@@ -939,3 +939,4 @@ Rob asked for bold to reinforce key points, and for the words of God and Jesus t
 - 2026-12-17 named-scholar-sweep, journeys: 2 lines, 2 not a scholar (Sergius Paulus, "Strong winds").
 - 2026-12-17 named-scholar-sweep, reflections: 6 lines, 6 not a scholar (Bible figures and common words).
 - 2026-12-17 named-scholar-sweep, themes: 9 lines, 7 ok (Maclaren, Weinfeld, Dominus Iesus, Elazar, Saulnier and Pitre, Polycarp), 2 not a scholar (Barcelona).
+- 2026-12-17 named-scholar-sweep, paths: 91 lines, 45 ok, 5 fixed (Robinson's date and Albright and Kelso trimmed at Bethel, Korpel kept to her reading of the Jezebel seal, Dever and Amihai Mazar stated from the United monarchy page, a disambiguation page swapped out for Finkelstein), 41 not a scholar (Augustus, Bible figures, picture credits).
