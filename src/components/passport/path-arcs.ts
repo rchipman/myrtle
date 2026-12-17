@@ -396,7 +396,26 @@ const ABRAHAM = [
   ),
 ];
 
+const JERUSALEM = [
+  part("I", "Salem and Zion", "Genesis 14 and 22 to 1 Kings 8", INK.green, [
+    ["a-priest-king-of-salem", "SALEM", "Abraham's day", "songbook"],
+    ["a-house-on-moriah", "MORIAH", "Abraham to Solomon", "moriah"],
+    ["david-takes-the-city", "ZION", "About 1000 BC", "tekoa"],
+  ]),
+  part("II", "The Temple and the Fall", "1 Kings to Lamentations", INK.gold, [
+    ["solomons-temple", "THE TEMPLE", "Solomon's reign", "menorah"],
+    ["sennacherib-at-the-gates", "THE SIEGE", "About 701 BC", "flames"],
+    ["jerusalem-falls", "THE FALL", "587 or 586 BC", "arch"],
+  ]),
+  part("III", "The Wall and the City", "Nehemiah to Revelation", INK.blue, [
+    ["the-wall-rebuilt", "THE WALL", "About 445 BC", "jericho"],
+    ["a-house-of-prayer", "THE COURT", "Holy week", "mount"],
+    ["the-new-jerusalem", "THE NEW CITY", "The end", "patmos"],
+  ]),
+];
+
 const PARTS: Record<string, Arc[]> = {
+  jerusalem: reached(JERUSALEM, 0),
   "the-jordan": reached(JORDAN, 0),
   abraham: reached(ABRAHAM, 0),
   elijah: reached(ELIJAH, 0),

@@ -1,0 +1,593 @@
+{
+  "id": "jerusalem",
+  "title": "Jerusalem: the city on the hill",
+  "summary": "Nine stops from Melchizedek's Salem to the new Jerusalem: Moriah, David's capture, Solomon's temple, Sennacherib's siege, the fall, Nehemiah's wall, the cleared temple court and the city John sees.",
+  "kind": "entity",
+  "follows": "place",
+  "scene": "scene-door-paths",
+  "sessions": [
+    {
+      "id": "a-priest-king-of-salem",
+      "title": "A priest-king of Salem",
+      "era": "patriarchs",
+      "when": "Abraham's day",
+      "recap": "Abram came home from rescuing Lot, and Melchizedek, king of Salem and priest of God Most High, met him with bread and wine. He blessed Abram, and Abram gave him a tenth of everything. Nothing else of Melchizedek's life is told. Psalm 110 later calls the coming king a priest forever in his order, and Hebrews 7 reads him as a sign of Jesus. Most readers take Salem to be Jerusalem, because Psalm 76:2 sets Salem with Zion.",
+      "world": "Salem is a short form of the name. Genesis never says it is Jerusalem, but Psalm 76:2 pairs Salem with Zion, and that is the main reason many readers equate them. The earliest outside mention of Jerusalem is far older than David: the Egyptian Amarna letters of the 1300s BC name a ruler of Urusalim. This is the first time the Bible's city appears, and it appears as a place of priests and blessing, long before it was Israel's.",
+      "ideas": ["a-priest-like-melchizedek"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Gen 14:18",
+        "caption": "Jerusalem's old hill, which many readers take for Melchizedek's Salem, above the valley where the king's spring runs."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "melchizedek"
+      },
+      "quizzes": ["a-priest-like-melchizedek-quiz"],
+      "reflect": "Melchizedek blessed Abram and asked for nothing. When has someone's blessing reached you before you had earned it?",
+      "stamp": {
+        "place": "SALEM"
+      },
+      "claims": [
+        {
+          "text": "Melchizedek, king of Salem and priest of God Most High, brought out bread and wine and blessed Abram, and Abram gave him a tenth of everything.",
+          "certainty": "scripture",
+          "refs": ["Gen 14:18-20"],
+          "section": "recap"
+        },
+        {
+          "text": "Psalm 110 speaks of one who is a priest forever in the order of Melchizedek.",
+          "certainty": "scripture",
+          "refs": ["Ps 110:4"],
+          "section": "recap"
+        },
+        {
+          "text": "Hebrews argues that Jesus is a priest in the order of Melchizedek, not of Levi.",
+          "certainty": "scripture",
+          "refs": ["Heb 7:1-3", "Heb 7:15-17"],
+          "section": "recap"
+        },
+        {
+          "text": "Psalm 76 sets Salem with Zion as the place of God's dwelling.",
+          "certainty": "scripture",
+          "refs": ["Ps 76:2"],
+          "section": "world"
+        },
+        {
+          "text": "Many readers identify Melchizedek's Salem with Jerusalem; the Bible itself says only that he was king of Salem.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-melchizedek"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-house-on-moriah",
+      "title": "A house on Mount Moriah",
+      "era": "patriarchs",
+      "when": "Abraham's day, then Solomon's",
+      "recap": "Genesis says God sent Abraham to a mountain in the land of Moriah to offer Isaac, and the angel stopped his knife. Centuries later Chronicles says Solomon began to build the temple on Mount Moriah, on the threshing floor of Ornan the Jebusite, where David had seen the angel stop a plague. Genesis never says where Moriah is, but Chronicles links the two. Many readers hear the same words in both stories: God will provide.",
+      "world": "Ornan's threshing floor is called Araunah in Samuel. David bought it to build an altar when a plague stopped. Only Chronicles calls the hill Moriah, and that is where the two stories touch. The text never says the Moriah of Genesis is this hill. Still, Jewish and Christian readers have joined them for a very long time.",
+      "ideas": ["binding-of-isaac", "a-house-on-moriah"],
+      "seeIt": {
+        "place": "moriah",
+        "ref": "2Chr 3:1",
+        "caption": "Mount Moriah in Jerusalem, where Chronicles says Solomon began the temple, and where tradition sets the binding of Isaac."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "moriah"
+      },
+      "quizzes": ["binding-of-isaac-quiz", "a-house-on-moriah-quiz"],
+      "reflect": "A place of the hardest test became a place of worship. Where has a place of loss in your life become somewhere you now go to pray?",
+      "stamp": {
+        "place": "MORIAH"
+      },
+      "claims": [
+        {
+          "text": "God told Abraham to take Isaac to a mountain in the land of Moriah; the angel of the LORD stopped Abraham, and a ram was offered instead.",
+          "certainty": "scripture",
+          "refs": ["Gen 22:1-14"],
+          "section": "recap"
+        },
+        {
+          "text": "Solomon began to build the house of the LORD in Jerusalem on Mount Moriah, on the threshing floor of Ornan the Jebusite where the LORD had appeared to David.",
+          "certainty": "scripture",
+          "refs": ["2Chr 3:1"],
+          "section": "recap"
+        },
+        {
+          "text": "David bought Araunah's threshing floor and built an altar there, and the plague on Israel stopped.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:18-25"],
+          "section": "world"
+        },
+        {
+          "text": "The Temple Mount in Jerusalem is the historic site of two Jewish temples and is venerated in Judaism, Christianity and Islam.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-temple-mount"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "david-takes-the-city",
+      "title": "David takes the city",
+      "era": "kingdom",
+      "when": "About 1000 BC",
+      "recap": "After David was made king over all Israel, he marched on Jerusalem, held by the Jebusites. They told him the blind and the lame could keep him out, but David took the stronghold of Zion. He moved in, named it the City of David, and built up the city around it. Hiram of Tyre sent cedar, carpenters and stonemasons to build David a house. David came to see that the LORD had established him as king over Israel.",
+      "world": "Before David, Jerusalem was a small walled town on a narrow ridge above the Gihon spring, not an Israelite city. Archaeologists argue over how large it was in David's day: some find a modest village, others a royal fortress, and the debate is still open. The Bible's own claim is plain. David chose a city that belonged to no tribe, so it could belong to the whole nation, and he later brought the ark there.",
+      "ideas": ["city-of-david"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2Sam 5:7",
+        "caption": "The ridge of the City of David above the Gihon spring, the fortress the Jebusites held until David took it."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "david"
+      },
+      "quizzes": ["city-of-david-quiz"],
+      "reflect": "David took a city nobody owned and made it everyone's. What place or group has been left out that you could help belong?",
+      "stamp": {
+        "place": "THE CITY"
+      },
+      "claims": [
+        {
+          "text": "David and his men marched on Jerusalem, held by the Jebusites, who said the blind and the lame would keep him out.",
+          "certainty": "scripture",
+          "refs": ["2Sam 5:6"],
+          "section": "recap"
+        },
+        {
+          "text": "David took the stronghold of Zion, and it became the City of David.",
+          "certainty": "scripture",
+          "refs": ["2Sam 5:7-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Hiram king of Tyre sent cedar logs, carpenters and stonemasons to build David a palace.",
+          "certainty": "scripture",
+          "refs": ["2Sam 5:11"],
+          "section": "recap"
+        },
+        {
+          "text": "Before David, Jerusalem stood on a ridge above the Gihon spring, which supplied the city with water.",
+          "certainty": "consensus",
+          "sources": ["jvl-jerusalem-water-systems"],
+          "section": "world"
+        },
+        {
+          "text": "Scholars disagree on how large and how royal Jerusalem was in David's time, from a modest hill town to a fortified capital.",
+          "certainty": "debated",
+          "sources": [
+            "finkelstein-2007-david-palace",
+            "emek-shaveh-2020-david-palace"
+          ],
+          "positions": [
+            {
+              "label": "A small town",
+              "text": "Some argue Jerusalem in David's time was a modest hill town with little sign of a royal palace.",
+              "sources": [
+                "finkelstein-2007-david-palace",
+                "emek-shaveh-2020-david-palace"
+              ]
+            },
+            {
+              "label": "A fortified capital",
+              "text": "Others read the finds on the ridge as a large stone structure from a royal centre of about David's day.",
+              "sources": [
+                "finkelstein-2007-david-palace",
+                "emek-shaveh-2020-david-palace"
+              ]
+            }
+          ],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "solomons-temple",
+      "title": "The temple and the cloud",
+      "era": "kingdom",
+      "when": "Solomon's reign",
+      "recap": "In the fourth year of his reign Solomon began to build the temple, with cedar from Hiram of Tyre and stone cut so that no hammer was heard on the site. It took seven years. The priests carried the ark into the Most Holy Place, and when they came out a cloud filled the house, so the priests could not stand to serve. Then Solomon prayed, fire came down on the offerings, and the glory of the LORD filled the temple.",
+      "world": "The temple was small by the standard of its day, about 30 metres long, but richly covered in gold and cedar. Its parts echo the tabernacle: a porch, a main hall with the lampstands and table, and the Most Holy Place, where the ark sat under two great cherubim. Solomon himself says no house can hold God, and the temple is a place where God puts his name.",
+      "ideas": ["building-the-temple", "the-cloud-fills-the-temple"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "1Kgs 6:1",
+        "caption": "The Temple Mount, where Solomon's temple stood, as it looks today, with the Dome of the Rock on the hill."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "solomon"
+      },
+      "quizzes": [
+        "building-the-temple-quiz",
+        "the-cloud-fills-the-temple-quiz"
+      ],
+      "reflect": "The cloud came when the music and the people were together. Where have you felt that something bigger than the room was present?",
+      "stamp": {
+        "place": "THE TEMPLE"
+      },
+      "claims": [
+        {
+          "text": "Solomon began to build the house of the LORD in the fourth year of his reign, using cedar and cypress from Hiram of Tyre.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 5:1-6", "1Kgs 6:1"],
+          "section": "recap"
+        },
+        {
+          "text": "The stone was prepared at the quarry, so no hammer or iron tool was heard in the temple while it was being built.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 6:7"],
+          "section": "recap"
+        },
+        {
+          "text": "The priests brought the ark into the Most Holy Place, and a cloud filled the house so that the priests could not stand to minister.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:6-11"],
+          "section": "recap"
+        },
+        {
+          "text": "After Solomon prayed, fire came down from heaven and the glory of the LORD filled the temple.",
+          "certainty": "scripture",
+          "refs": ["2Chr 7:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Solomon said that heaven, even the highest heaven, cannot contain God, much less the house he had built.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:27"],
+          "section": "world"
+        },
+        {
+          "text": "Solomon's Temple, the First Temple, stood on the Temple Mount until it was destroyed in 587 or 586 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-solomons-temple"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "sennacherib-at-the-gates",
+      "title": "The siege that failed",
+      "era": "divided-kingdom",
+      "when": "About 701 BC",
+      "recap": "Hezekiah rebelled against Assyria, and Sennacherib took Judah's fortified towns and sent his commander to the walls of Jerusalem to shout that no god had saved any nation. Hezekiah spread the threatening letter before the LORD in the temple and prayed. Isaiah answered that Sennacherib would not enter the city. That night the angel of the LORD struck down 185,000 men in the Assyrian camp, and Sennacherib went home to Nineveh.",
+      "world": "Sennacherib's own prism says he shut Hezekiah up in Jerusalem like a bird in a cage and took 46 walled towns, and it does not say he took the city. The Lachish reliefs in his palace at Nineveh show the fall of Judah's second city. Hezekiah had dug a tunnel to bring the Gihon spring inside the walls, and its inscription was found in 1880. Assyria and the Bible both agree that Jerusalem did not fall.",
+      "ideas": ["sennacherib-at-the-gates"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2Kgs 19:14",
+        "caption": "Hezekiah's tunnel, cut through the rock under Jerusalem to carry the Gihon spring's water inside the walls."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "hezekiah"
+      },
+      "quizzes": ["sennacherib-at-the-gates-quiz"],
+      "reflect": "Hezekiah did not argue with the letter; he put it down in front of God. What is the thing you most need to lay out like that?",
+      "stamp": {
+        "place": "THE SIEGE"
+      },
+      "claims": [
+        {
+          "text": "Sennacherib's commander stood before the wall of Jerusalem and called out in Hebrew that no god of any nation had saved it from Assyria.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 18:17-35"],
+          "section": "recap"
+        },
+        {
+          "text": "Hezekiah took the king's letter to the temple and spread it before the LORD.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 19:14-19"],
+          "section": "recap"
+        },
+        {
+          "text": "The angel of the LORD struck down 185,000 men in the Assyrian camp, and Sennacherib went back to Nineveh.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 19:35-36"],
+          "section": "recap"
+        },
+        {
+          "text": "Sennacherib's annals record his 701 BC campaign in Judah, with Hezekiah shut up in Jerusalem like a bird in a cage.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sennacheribs-campaign-in-the-levant"],
+          "section": "world"
+        },
+        {
+          "text": "Sennacherib invaded Judah in 701 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sennacheribs-campaign-in-the-levant"],
+          "section": "when"
+        },
+        {
+          "text": "Hezekiah's tunnel, the Siloam tunnel, was cut to bring the Gihon spring's water inside Jerusalem's walls, and an inscription inside it records the work.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-siloam-tunnel",
+            "wikipedia-siloam-inscription"
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "jerusalem-falls",
+      "title": "The city falls",
+      "era": "exile",
+      "when": "587 or 586 BC (debated)",
+      "recap": "After Josiah's death Judah lost its way between Egypt and Babylon. In 597 BC Nebuchadnezzar took King Jehoiachin and ten thousand captives. Zedekiah rebelled, and after a siege of about a year and a half, famine held the city and the walls were broken. The Babylonians burned the house of the LORD, the palace and every great house, and tore down the walls. Lamentations opens with one word, how, and calls the city a widow with no one to comfort her.",
+      "world": "The date is argued between 587 and 586 BC because Judah's king-lists may have counted years in different ways. The Babylonian Chronicles record the capture of 597 in some detail, but the later years of the war are missing. The temple was gone for about seventy years, and the people carried off built new lives in Babylon. Jews still mourn the burning of both temples on Tisha B'Av, and read Lamentations that night.",
+      "ideas": ["jerusalem-falls", "how-lonely-lies-the-city"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2Kgs 25:8-10",
+        "caption": "The walls of the old city, rebuilt many times since Nebuchadnezzar's army broke the first ones."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "zedekiah"
+      },
+      "quizzes": ["jerusalem-falls-quiz", "how-lonely-lies-the-city-quiz"],
+      "reflect": "Lamentations does not hurry to comfort. What loss have you had to sit with before anyone could help?",
+      "stamp": {
+        "place": "THE FALL"
+      },
+      "claims": [
+        {
+          "text": "Nebuchadnezzar took King Jehoiachin and ten thousand captives to Babylon in 597 BC.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 24:10-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Zedekiah rebelled, the Babylonians besieged Jerusalem until famine was severe, and the walls were broken.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 24:20-25:4"],
+          "section": "recap"
+        },
+        {
+          "text": "Nebuzaradan burned the house of the LORD, the king's house and every great house, and the army tore down the walls.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 25:8-10"],
+          "section": "recap"
+        },
+        {
+          "text": "Lamentations opens with Jerusalem sitting alone, like a widow, with none to comfort her.",
+          "certainty": "scripture",
+          "refs": ["Lam 1:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "The Babylonians besieged and captured Jerusalem, ending the kingdom of Judah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+          "section": "world"
+        },
+        {
+          "text": "The year Jerusalem fell is given as 587 or 586 BC, depending on how Judah's regnal years are counted.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-siege-of-jerusalem-587-bc",
+            "young-when-did-jerusalem-fall"
+          ],
+          "positions": [
+            {
+              "label": "587 BC",
+              "text": "Counting Judah's years from the autumn new year puts the fall in 587 BC.",
+              "sources": [
+                "wikipedia-siege-of-jerusalem-587-bc",
+                "young-when-did-jerusalem-fall"
+              ]
+            },
+            {
+              "label": "586 BC",
+              "text": "Counting from the spring new year puts it in 586 BC, the date many reference works give.",
+              "sources": [
+                "wikipedia-siege-of-jerusalem-587-bc",
+                "young-when-did-jerusalem-fall"
+              ]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Jews mourn the destruction of the First and Second Temples on Tisha B'Av, and read Lamentations at the service.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tisha-bav"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-wall-rebuilt",
+      "title": "The wall rebuilt",
+      "era": "return",
+      "when": "About 445 BC",
+      "recap": "Nehemiah, cupbearer to the Persian king, came to Jerusalem and rode out by night to look at the broken wall. He told the leaders what God had put on his heart, and they said, let us start rebuilding. Priests, goldsmiths, perfumers and families each built a stretch of wall, often in front of their own house. Despite mockery, the wall was finished in fifty-two days. At its dedication Nehemiah set two great choirs on top of the wall, and they sang until they met at the house of God.",
+      "world": "Nehemiah's wall was built in the Persian period, when Jerusalem was a small town in a Persian province. Archaeologists have debated where its line ran, and some who have looked at the ridge find a smaller city than the one the Bible describes. The book itself says the city was wide and large but the people few, and that one in ten was chosen by lot to live there. The Second Temple already stood, finished about 516 BC.",
+      "ideas": ["let-us-start-rebuilding", "two-great-choirs"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Neh 3:1",
+        "caption": "A stretch of Jerusalem's ancient wall, where Nehemiah's builders worked, each in front of their own house."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "nehemiah"
+      },
+      "quizzes": ["let-us-start-rebuilding-quiz", "two-great-choirs-quiz"],
+      "reflect": "Everyone built the wall in front of their own house. Which small piece of repair is yours?",
+      "stamp": {
+        "place": "THE WALL"
+      },
+      "claims": [
+        {
+          "text": "Nehemiah rode out by night to inspect the broken wall and told the leaders what God had put on his heart; they answered, let us start rebuilding.",
+          "certainty": "scripture",
+          "refs": ["Neh 2:12-18"],
+          "section": "recap"
+        },
+        {
+          "text": "Priests, goldsmiths, perfumers and ordinary families each built a stretch of the wall, many in front of their own houses.",
+          "certainty": "scripture",
+          "refs": ["Neh 3:1-12"],
+          "section": "recap"
+        },
+        {
+          "text": "The wall was finished on the twenty-fifth of Elul, in fifty-two days.",
+          "certainty": "scripture",
+          "refs": ["Neh 6:15"],
+          "section": "recap"
+        },
+        {
+          "text": "Nehemiah set two great choirs on the wall for its dedication; they met at the house of God and sang, and the sound was heard far away.",
+          "certainty": "scripture",
+          "refs": ["Neh 12:31-43"],
+          "section": "recap"
+        },
+        {
+          "text": "The city was wide and large but the people in it were few, and one in ten was chosen by lot to live there.",
+          "certainty": "scripture",
+          "refs": ["Neh 7:4", "Neh 11:1"],
+          "section": "world"
+        },
+        {
+          "text": "Nehemiah came to Jerusalem in the twentieth year of Artaxerxes, about 445 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-nehemiah"],
+          "section": "when"
+        },
+        {
+          "text": "The Second Temple, completed about 516 BC, stood on the Temple Mount until the Romans destroyed it in AD 70.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-temple"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-house-of-prayer",
+      "title": "A house of prayer for all nations",
+      "era": "jesus",
+      "when": "Holy week",
+      "recap": "Jesus entered Jerusalem on a colt as the crowds shouted Hosanna. The next day he went into the temple, drove out those buying and selling, and overturned the tables of the money changers. He said, my house shall be called a house of prayer for all the nations, but you have made it a den of robbers. The chief priests and scribes began looking for a way to kill him. Luke adds that as Jesus came near the city he wept over it.",
+      "world": "The temple's outer court, the Court of the Gentiles, was the one part non-Jews could enter, and it was also where pilgrims changed money and bought animals for sacrifice. Jesus quotes Isaiah on a house of prayer for all nations and Jeremiah on a den of robbers. The temple was then being rebuilt by Herod, and was destroyed by the Romans about forty years after this day.",
+      "ideas": ["house-of-prayer"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "Mark 11:15",
+        "caption": "The Temple Mount, with its wide outer court, where Jesus overturned the tables of those selling in the temple."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jesus"
+      },
+      "quizzes": ["house-of-prayer-quiz"],
+      "reflect": "Jesus cleared the court meant for outsiders. Who is missing from the places where you pray?",
+      "stamp": {
+        "place": "THE TEMPLE COURT"
+      },
+      "claims": [
+        {
+          "text": "Jesus entered Jerusalem on a colt to the crowds' shouts of Hosanna.",
+          "certainty": "scripture",
+          "refs": ["Mark 11:7-10"],
+          "section": "recap"
+        },
+        {
+          "text": "In the temple he drove out those who sold and bought, and overturned the tables of the money changers.",
+          "certainty": "scripture",
+          "refs": ["Mark 11:15"],
+          "section": "recap"
+        },
+        {
+          "text": "He said that God's house should be called a house of prayer for all the nations, and that they had made it a den of robbers.",
+          "certainty": "scripture",
+          "refs": ["Mark 11:17"],
+          "section": "recap"
+        },
+        {
+          "text": "As he drew near the city, Jesus wept over it and said its enemies would one day surround it.",
+          "certainty": "scripture",
+          "refs": ["Luke 19:41-44"],
+          "section": "recap"
+        },
+        {
+          "text": "The Roman army destroyed Jerusalem and the Second Temple in AD 70.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-siege-of-jerusalem-70-ce"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-new-jerusalem",
+      "title": "The new Jerusalem",
+      "era": "early-church",
+      "when": "The end of the story",
+      "recap": "John sees a new heaven and a new earth and the holy city, the new Jerusalem, coming down out of heaven from God like a bride dressed for her husband. A loud voice says that God's dwelling is now with people, and he will wipe every tear from their eyes. The city has twelve gates named for Israel's tribes and twelve foundations named for the apostles, and its street is gold as clear as glass. There is no temple in the city, because God and the Lamb are its temple.",
+      "world": "Revelation was written in the Roman empire, late in the first century. By then the real Jerusalem and its temple had been destroyed. The vision gives the city a last word: no temple, no sun, no night, no sea. It is a cube, like the Most Holy Place in Solomon's temple, as if the whole city had become the holy of holies.",
+      "ideas": ["a-new-heaven-and-a-new-earth"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Rev 21:2",
+        "caption": "Jerusalem seen from the Mount of Olives, the city John's vision calls the holy city, coming down from God."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "jerusalem"
+      },
+      "quizzes": ["a-new-heaven-and-a-new-earth-quiz"],
+      "reflect": "The story that began with a priest-king ends with a city where God lives with people. What from your life do you most want to see made new?",
+      "stamp": {
+        "place": "THE NEW CITY"
+      },
+      "claims": [
+        {
+          "text": "John saw the holy city, the new Jerusalem, coming down out of heaven from God like a bride adorned for her husband.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:2"],
+          "section": "recap"
+        },
+        {
+          "text": "God will dwell with people, wipe away every tear, and make all things new.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:3-5"],
+          "section": "recap"
+        },
+        {
+          "text": "The city has twelve gates named for the tribes of Israel and twelve foundations named for the apostles of the Lamb.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:12-14"],
+          "section": "recap"
+        },
+        {
+          "text": "There is no temple in the city, because the Lord God and the Lamb are its temple, and its light is God's glory.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:22-23"],
+          "section": "recap"
+        },
+        {
+          "text": "Revelation was written in the late first century, after the destruction of the Second Temple in AD 70.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-new-jerusalem"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    }
+  ],
+  "status": "draft"
+}

@@ -493,6 +493,15 @@ Wanted:
 | Abraham | laughter-in-the-tent | Rembrandt, Abraham entertaining the angels (etching, 1656) |
 | Abraham | the-test-on-mount-moriah | Rembrandt, the Angel Preventing Abraham (already gen-22) |
 | Abraham | faith-counted-as-righteousness | none fits; sketch a cave mouth and the oaks of Hebron |
+| Jerusalem | a-priest-king-of-salem | Rubens, Melchizedek meets Abram (shared with Abraham) |
+| Jerusalem | a-house-on-moriah | Rembrandt, the Angel Preventing Abraham (shared with Abraham) |
+| Jerusalem | david-takes-the-city | Doré, David's capture of Jerusalem (plate unchecked) |
+| Jerusalem | solomons-temple | Doré, Solomon dedicating the temple |
+| Jerusalem | sennacherib-at-the-gates | Doré, the Destruction of Sennacherib's host (plate unchecked) |
+| Jerusalem | jerusalem-falls | Rembrandt, Jeremiah Lamenting the Destruction of Jerusalem |
+| Jerusalem | the-wall-rebuilt | none fits; sketch builders on a wall with a trumpeter, as in Neh 4 |
+| Jerusalem | a-house-of-prayer | Bloch, Jesus cleansing the temple (plate unchecked) |
+| Jerusalem | the-new-jerusalem | Cole or Martin, the New Jerusalem (plate unchecked) |
 
 ## Key ideas still short of two pictures
 
