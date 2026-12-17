@@ -89,6 +89,7 @@ None open. Rob settled the last of them on 2026-12-15; a new disagreement goes h
 - Every outside picture has a round expand button opening a lightbox with its credit; never inside a link card. *From:* DECISIONS (Rob). **Held by:** review
 - Reading settings, theme, Scholar or Explorer, Bible text and name live in the My Journey badge menu; no separate Aa or theme buttons on top bars. *From:* DECISIONS (Rob). **Held by:** review
 - Verse selection: the whole verse is the target; a highlighted run is one wash, rounded only at its ends. *From:* DECISIONS (Rob). **Held by:** review
+- Sound has one control wherever it plays: the reader's SoundMix button at the end of the controls row (the reading player, the Path board's step row), never in a focus top bar; a new piece of music names itself with the one MusicNote, placed where it covers nothing (bottom left in Read, top left on the Path board). Sound starts only on the reader's own tap. *Why:* Rob picked mock A for path-board-sound, 12-16: the board and Read work the same way. *From:* status path-board-sound. **Held by:** review
 - A glossary name chip takes its possessive: the underline runs under "Noah's" whole, the icon after it. *From:* status possessive-in-chip. **Held by:** review
 
 ## Art and portraits

@@ -24,7 +24,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Mic,
-  Music,
   PanelRight,
   TextCursorInput,
   Volume2,
@@ -56,6 +55,7 @@ import { PLAY_FROM } from "./verse-menu";
 import { HARD_STORIES_HREF } from "./hard-note";
 import { useSoundBed, type Bed, type BedKind } from "./sound-bed";
 import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
+import { MusicNote } from "./music-note";
 import { READ_SCENE, type ReadScene } from "./reading-scene";
 import {
   AUTOPLAY_KEY,
@@ -1256,11 +1256,11 @@ export function ReadAlong({
         </div>
       )}
       {open && piece && (
-        <div
-          aria-live="polite"
-          aria-hidden={!tune}
+        <MusicNote
+          piece={piece}
+          shown={!!tune && mix.music > 0}
           className={cn(
-            "fixed left-3 z-40 flex max-w-[60vw] items-center gap-2.5 rounded-full border border-rule bg-surface-raised/95 py-1 pr-4 pl-1 font-ui shadow-raised backdrop-blur-sm transition-[opacity,translate,bottom] duration-200 ease-out motion-reduce:transition-none md:left-5 starting:translate-y-1.5 starting:opacity-0",
+            "fixed left-3 md:left-5",
             // the speaker's place, or stacked above while someone speaks
             // (Rob, 2026-12-08)
             docked
@@ -1270,26 +1270,8 @@ export function ReadAlong({
               : voice
                 ? "bottom-52 md:bottom-36"
                 : "bottom-36 md:bottom-20",
-            tune && mix.music > 0
-              ? "translate-y-0 opacity-100"
-              : "pointer-events-none translate-y-1.5 opacity-0",
           )}
-        >
-          <span className="grid size-9 shrink-0 place-items-center rounded-full bg-surface-sunken text-ink-muted">
-            <Music aria-hidden className="size-4" />
-          </span>
-          <span className="min-w-0">
-            {/* no eyebrow: the note says it is music (Rob, 2026-12-08); the speaker chip's height, long names end in an ellipsis */}
-            <span className="sr-only">Music: </span>
-            <span className="block truncate font-reading text-base leading-tight">
-              {piece.title}
-            </span>
-            <span className="block truncate text-xs text-ink-muted">
-              {piece.credit}
-              {piece.year ? `, ${piece.year}` : ""}
-            </span>
-          </span>
-        </div>
+        />
       )}
       {open && (
         <p className="mb-5 type-ui-caption text-ink-muted">

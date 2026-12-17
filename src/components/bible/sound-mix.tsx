@@ -58,7 +58,13 @@ export function SoundMix({
   className,
   end,
   look,
+  voice = true,
+  heading = "Under the reading",
 }: {
+  /** Whether there is a narrator to set (the Path board has none). */
+  voice?: boolean;
+  /** The menu's heading: what the sound plays under. */
+  heading?: string;
   /** The scene's switches that mean something here (the weather, the
    * painted scenes); without, the menu is sound only. */
   look?: Partial<SceneLook>;
@@ -83,8 +89,8 @@ export function SoundMix({
   const shown = useSceneLook();
   const switches = LOOKS.filter(([k]) => look?.[k]);
   const artOff = useAiArt() === "off";
-  const rows = ROWS.filter(
-    ([k]) => k === "voice" || (k === "music" ? music : sound),
+  const rows = ROWS.filter(([k]) =>
+    k === "voice" ? voice : k === "music" ? music : sound,
   );
 
   return (
@@ -93,7 +99,11 @@ export function SoundMix({
         type="button"
         popoverTarget={id}
         aria-haspopup="dialog"
-        data-tip="Sound: the narrator, music and the sound of the scene"
+        data-tip={
+          voice
+            ? "Sound: the narrator, music and the sound of the scene"
+            : "Sound: music and the sound of the scene"
+        }
         className={cn(
           "grid size-9 shrink-0 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
           on
@@ -116,7 +126,7 @@ export function SoundMix({
         )}
       >
         <p className="type-ui-heading text-ink">
-          Under the reading
+          {heading}
           {draft && <DraftBadge className="ml-2" />}
         </p>
         <ul className="mt-3 grid gap-3">

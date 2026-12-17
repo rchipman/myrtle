@@ -9,6 +9,7 @@ import { swapPart, type SwapFields } from "@/components/myrtle/art-swap";
 import "server-only";
 import type { BedClip, BedKind } from "@/components/bible/sound-bed";
 import { parseRef } from "@/lib/bible/reference";
+import type { Piece } from "@/components/bible/music-note";
 import { bedClip, chapterBeds } from "./sound-beds";
 import { getPortrait, portraitSrc } from "@/lib/art";
 import { stopCards } from "@/lib/progress/stops";
@@ -80,6 +81,8 @@ export type PathStop = {
  * it has one. */
 export type StopSound = {
   music?: BedClip;
+  /** The music's name and maker, for the note that names it. */
+  piece?: Piece;
   scene?: BedClip;
   /** Its chapter's sounds are not yet listened to in place. */
   draft: boolean;
@@ -268,11 +271,12 @@ export function stopSound(
 ): StopSound | undefined {
   let music: BedClip | undefined;
   let scene: BedClip | undefined;
+  let piece: Piece | undefined;
   let draft = false;
   for (const ref of verses) {
     const at = parseRef(ref)?.ranges[0]?.start;
     if (!at) continue;
-    const { beds, status } = chapterBeds(at.book, at.chapter);
+    const { beds, status, credits } = chapterBeds(at.book, at.chapter);
     if (!beds.length) continue;
     const pick = (kind: BedKind) =>
       (
@@ -282,10 +286,12 @@ export function stopSound(
       )?.clip;
     music = pick("music");
     scene = pick("sound");
+    const c = credits.find((x) => x.id === music?.id);
+    if (c) piece = { title: c.title, credit: c.credit, year: c.year };
     draft = status !== "approved";
     break;
   }
   const weathered = weather && bedClip(weather);
   if (weathered) scene = weathered;
-  return music || scene ? { music, scene, draft } : undefined;
+  return music || scene ? { music, piece, scene, draft } : undefined;
 }

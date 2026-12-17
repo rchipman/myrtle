@@ -61,7 +61,9 @@ import { cn } from "@/lib/cn";
 import { Tip } from "@/components/myrtle/tip";
 import { StepStamp } from "./step-stamp";
 import { usePathProgress } from "./path-context";
-import { setBoardStop } from "./path-sound-store";
+import { useBoardSound } from "./board-sound";
+import { SoundMix } from "@/components/bible/sound-mix";
+import { MusicNote } from "@/components/bible/music-note";
 import { PAPER } from "@/components/passport/stamp";
 import { useSceneLook } from "@/lib/scene-look";
 import { buttonClass } from "@/components/myrtle/button";
@@ -201,9 +203,16 @@ export function PathJourney({
     return () => window.clearTimeout(timer.current);
   }, []);
 
+  // the chosen stop's music and scene, from the first move on
+  // (path-board-sound)
+  const sound = useBoardSound(stops[sel]?.sound);
+  const hasMusic = stops.some((s) => s.sound?.music);
+  const hasScene = stops.some((s) => s.sound?.scene);
+
   const go = (i: number) => {
     const next = Math.max(0, Math.min(stops.length - 1, i));
     if (next === sel) return;
+    sound.start();
     const { ms, out } = trip(Math.abs(next - sel));
     setChosen(next);
     setFanned(null);
@@ -281,15 +290,6 @@ export function PathJourney({
     // x depends on S only
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [S, cy, A, stops.length, lastOpen]);
-
-  // the corner's sound plays the centred stop (path-board-sound)
-  const heard = stops[sel];
-  useEffect(() => {
-    setBoardStop(
-      heard ? { id: heard.id, title: heard.title, sound: heard.sound } : null,
-    );
-  }, [heard]);
-  useEffect(() => () => setBoardStop(null), []);
 
   const stop = stops[sel];
   const state = states[sel];
@@ -513,12 +513,38 @@ export function PathJourney({
         )}
       </div>
 
+      {sound.note && (
+        // where the map is empty, clear of the stop dots (mock A)
+        <MusicNote
+          piece={sound.note.piece}
+          shown={sound.note.shown}
+          className="absolute top-3 left-3 z-20 md:top-4 md:left-5"
+        />
+      )}
+
       <Controls
         stops={stops}
         states={states}
         sel={sel}
         go={go}
         narrow={narrow}
+        mix={
+          (hasMusic || hasScene) && (
+            <SoundMix
+              id="path-sound"
+              heading="Under the path"
+              voice={false}
+              end
+              look={{ weather: true, scenes: true }}
+              mix={sound.mix}
+              onLevel={sound.setLevel}
+              music={hasMusic}
+              sound={hasScene}
+              draft={sound.draft}
+              className="size-11"
+            />
+          )
+        }
       />
     </section>
   );
@@ -1034,12 +1060,15 @@ function Controls({
   sel,
   go,
   narrow,
+  mix,
 }: {
   stops: PathStop[];
   states: StopState[];
   sel: number;
   go: (i: number) => void;
   narrow: boolean;
+  /** The sound button, at the row's end as in the reading player. */
+  mix?: ReactNode;
 }) {
   const stop = stops[sel];
   const state = states[sel];
@@ -1157,6 +1186,7 @@ function Controls({
         >
           <ChevronRight className="size-5" />
         </button>
+        {mix}
       </div>
       <div className="mt-4 flex justify-center">
         {state.open ? (
