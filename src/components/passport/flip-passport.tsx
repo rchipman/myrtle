@@ -117,6 +117,7 @@ export const TONES: Record<string, Tone> = {
   "the-ark": leather(INK.violet),
   bethel: leather(INK.silver),
   "the-jordan": leather(INK.green),
+  abraham: leather(INK.gold),
   // the gold of the award metals, darkened to leather: a royal ochre
   "line-of-david": [
     darker(METAL.gold.ink, 80),

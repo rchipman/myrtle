@@ -485,6 +485,14 @@ Wanted:
 | The Jordan | the-cloak-strikes-the-water | Giuseppe Angeli, Elijah Taken Up |
 | The Jordan | naaman-dips-seven-times | Pieter de Grebber, Naaman Healed in the Jordan |
 | The Jordan | jesus-baptized-in-the-jordan | Verrocchio and Leonardo, the Baptism of Christ |
+| Abraham | leave-your-country | Doré or Tissot, Abram's journey (plate unchecked) |
+| Abraham | lot-chooses-the-plain | Wenceslaus Hollar, Abraham and Lot Separating (shared with the Jordan) |
+| Abraham | bread-and-wine-from-melchizedek | Rubens, Melchizedek meets Abram (already gen-14) |
+| Abraham | count-the-stars | Tissot, Abram looks at the stars (title unchecked) |
+| Abraham | hagar-and-the-god-who-sees | Pieter Lastman or Claude Lorrain, Hagar and the Angel |
+| Abraham | laughter-in-the-tent | Rembrandt, Abraham entertaining the angels (etching, 1656) |
+| Abraham | the-test-on-mount-moriah | Rembrandt, the Angel Preventing Abraham (already gen-22) |
+| Abraham | faith-counted-as-righteousness | none fits; sketch a cave mouth and the oaks of Hebron |
 
 ## Key ideas still short of two pictures
 

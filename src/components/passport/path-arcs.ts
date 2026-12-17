@@ -368,8 +368,37 @@ const JORDAN = [
   ]),
 ];
 
+const ABRAHAM = [
+  part("I", "The Call", "Genesis 11 to 14", INK.green, [
+    ["leave-your-country", "HARAN", "Early 2000s BC", "arch"],
+    ["lot-chooses-the-plain", "THE PLAIN", "Abram's day", "peniel"],
+    [
+      "bread-and-wine-from-melchizedek",
+      "SALEM",
+      "After the rescue",
+      "songbook",
+    ],
+  ]),
+  part("II", "The Promise", "Genesis 15 to 18, 21", INK.gold, [
+    ["count-the-stars", "THE STARS", "A night vision", "flames"],
+    ["hagar-and-the-god-who-sees", "BEERSHEBA", "Ten years on", "egypt"],
+    ["laughter-in-the-tent", "MAMRE", "Ninety-nine", "lily"],
+  ]),
+  part(
+    "III",
+    "The Test and the Grave",
+    "Genesis 22 to 25, Romans, Hebrews",
+    INK.blue,
+    [
+      ["the-test-on-mount-moriah", "MORIAH", "Three days' walk", "moriah"],
+      ["faith-counted-as-righteousness", "MACHPELAH", "A grave bought", "tomb"],
+    ],
+  ),
+];
+
 const PARTS: Record<string, Arc[]> = {
   "the-jordan": reached(JORDAN, 0),
+  abraham: reached(ABRAHAM, 0),
   elijah: reached(ELIJAH, 0),
   peter: reached(PETER, 0),
   bethel: reached(BETHEL, 0),

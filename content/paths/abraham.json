@@ -1,0 +1,531 @@
+{
+  "id": "abraham",
+  "title": "Abraham: the friend of God",
+  "summary": "Eight stops from Haran to the cave at Machpelah: the call, Lot's plain, Melchizedek's bread and wine, the stars, Hagar's well, a laugh in the tent, the test on Moriah, and the faith Paul, James and Hebrews keep returning to.",
+  "kind": "entity",
+  "follows": "person",
+  "scene": "scene-door-paths",
+  "sessions": [
+    {
+      "id": "leave-your-country",
+      "title": "Leave your country",
+      "era": "patriarchs",
+      "when": "Early 2000s BC (debated)",
+      "recap": "This path follows one man, Abram, later Abraham, from home to the cave where he was buried. Terah took Abram, Sarai and Lot out of Ur of the Chaldeans toward Canaan, but they settled in Haran. There the LORD told Abram to go to a land he would show him, promising to make him a great nation and to bless all the families of the earth through him. Abram, seventy-five, took Sarai, Lot and their herds into Canaan, and built altars at Shechem and near Bethel.",
+      "world": "Ur is usually placed at Tell el-Muqayyar in Iraq, dug by Leonard Woolley from 1927, though a local tradition and a minority of scholars look to Urfa in Turkey. Haran grew into a major trading and religious centre, linked with the moon-god Sin. Abram's first stop in Canaan was Shechem, at the oak of Moreh. Genesis gives no date for him. Many scholars today read the patriarchs' stories as written down centuries after the events, though they may keep some memory of the past.",
+      "ideas": ["leave-your-country"],
+      "seeIt": {
+        "place": "haran",
+        "ref": "Gen 11:31-32",
+        "caption": "Haran, on the trade road north of Canaan, where Terah's family stopped and Abram heard the call to go."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "abraham"
+      },
+      "quizzes": ["leave-your-country-quiz"],
+      "reflect": "God told Abram to leave his father's house and go to a land he did not know. What is the thing you know God is asking of you that you have not yet started?",
+      "stamp": {
+        "place": "HARAN"
+      },
+      "claims": [
+        {
+          "text": "Terah took Abram, Sarai and Lot from Ur of the Chaldeans to go to Canaan, but they settled in Haran, where Terah died.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:31-32"],
+          "section": "recap"
+        },
+        {
+          "text": "The LORD told Abram to go from his country to a land he would show him, promising to make him a great nation and to bless all the families of the earth through him.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Abram was seventy-five when he left Haran with Sarai, Lot and their possessions, and passed through the land to Shechem and the oak of Moreh, where he built an altar.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:4-7"],
+          "section": "recap"
+        },
+        {
+          "text": "He moved on to the hills east of Bethel and built an altar there, calling on the name of the LORD.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:8"],
+          "section": "recap"
+        },
+        {
+          "text": "Ur is usually identified with Tell el-Muqayyar near Nasiriyah in Iraq, excavated by Leonard Woolley from 1927; Urfa in Turkey has a local tradition as Abraham's birthplace and minority scholarly support.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ur-kasdim"],
+          "section": "world"
+        },
+        {
+          "text": "Harran was a major Mesopotamian commercial and religious centre, made influential by its association with the moon-god Sin.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-harran"],
+          "section": "world"
+        },
+        {
+          "text": "Many scholars see the patriarchal stories as a late literary construct, though they may retain some historical qualities; the Bible itself gives no date for Abraham.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-abraham"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "lot-chooses-the-plain",
+      "title": "Lot chooses the plain",
+      "era": "patriarchs",
+      "when": "Abraham's day",
+      "recap": "Abram came back from Egypt to the altar between Bethel and Ai. He and Lot owned so many flocks that the land could not hold them, and their herdsmen quarrelled. Abram let Lot choose first. Lot saw the well-watered plain of the Jordan and took it, pitching his tents toward Sodom, whose men the Bible calls wicked. After Lot left, the LORD told Abram to look in every direction: all of it would be his and his offspring's. Abram moved to Mamre at Hebron and built an altar.",
+      "world": "Sodom and Gomorrah were two of the cities of the plain. The Jordan Valley sits far below sea level, and a well-watered plain there would have looked like a farmer's dream next to the dry hills where Abram stayed. Hebron lies about 30 km south of Jerusalem, in the hill country, and Mamre was a holy tree site beside it. Abram's choice was not a loss: the text gives him the hills and the promise.",
+      "ideas": ["lot-chooses-the-plain"],
+      "seeIt": {
+        "place": "bethel",
+        "ref": "Gen 13:3-4",
+        "caption": "The hills east of Bethel, where Abram and Lot stood and Lot looked down toward the plain."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "sodom"
+      },
+      "quizzes": ["lot-chooses-the-plain-quiz"],
+      "reflect": "Abram gave up the first choice and was given the promise anyway. Where would it cost you something to let someone else choose first?",
+      "stamp": {
+        "place": "THE PLAIN"
+      },
+      "claims": [
+        {
+          "text": "Abram returned from the Negev and Egypt to the place between Bethel and Ai where he had first built an altar.",
+          "certainty": "scripture",
+          "refs": ["Gen 13:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Their possessions were too great for the land, their herdsmen quarrelled, and Abram offered Lot the first choice.",
+          "certainty": "scripture",
+          "refs": ["Gen 13:5-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Lot saw that the plain of the Jordan was well watered like the garden of the LORD, chose it, and pitched his tents toward Sodom, whose men were wicked.",
+          "certainty": "scripture",
+          "refs": ["Gen 13:10-13"],
+          "section": "recap"
+        },
+        {
+          "text": "After Lot left, the LORD told Abram to look north, south, east and west, and promised him all the land and offspring like the dust of the earth.",
+          "certainty": "scripture",
+          "refs": ["Gen 13:14-17"],
+          "section": "recap"
+        },
+        {
+          "text": "Abram moved his tents to the oaks of Mamre at Hebron and built an altar there.",
+          "certainty": "scripture",
+          "refs": ["Gen 13:18"],
+          "section": "recap"
+        },
+        {
+          "text": "Sodom and Gomorrah were two of the cities of the plain in the story of Abraham and Lot.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sodom-and-gomorrah"],
+          "section": "world"
+        },
+        {
+          "text": "Mamre was an ancient holy site, originally focused on a single tree, at Hebron in Canaan; scholars have proposed four sites near Hebron for it.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mamre"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "bread-and-wine-from-melchizedek",
+      "title": "Bread and wine from Melchizedek",
+      "era": "patriarchs",
+      "when": "Abraham's day",
+      "recap": "Four kings carried off Lot with all he owned. Abram armed 318 trained men, chased them to Dan, and freed Lot and the other captives by night. Melchizedek, king of Salem and priest of God Most High, came out with bread and wine and blessed him, and Abram gave him a tenth of everything. The king of Sodom then offered Abram the goods. Abram would not take so much as a sandal strap.",
+      "world": "Melchizedek is a mystery. He appears in only two places in the Hebrew Bible: this story, and one line in Psalm 110, where a king is called a priest in his order forever. Salem is often taken to be Jerusalem, because Psalm 76 sets Salem and Zion side by side. The Letter to the Hebrews later makes him the picture of a priest greater than Levi's line.",
+      "ideas": ["a-priest-like-melchizedek"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Gen 14:18",
+        "caption": "Jerusalem, which many readers take to be Melchizedek's Salem."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "melchizedek"
+      },
+      "quizzes": ["a-priest-like-melchizedek-quiz"],
+      "reflect": "Abram took nothing from the king of Sodom and gave a tenth to a priest he had just met. Who do you owe a thank-you or a share to?",
+      "stamp": {
+        "place": "SALEM"
+      },
+      "claims": [
+        {
+          "text": "Four kings defeated the king of Sodom and others and carried off Lot and his goods.",
+          "certainty": "scripture",
+          "refs": ["Gen 14:1-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Abram led 318 trained men in pursuit as far as Dan, defeated the kings by night and brought back Lot, the goods and the captives.",
+          "certainty": "scripture",
+          "refs": ["Gen 14:13-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Melchizedek, king of Salem and priest of God Most High, brought out bread and wine, blessed Abram, and received a tenth of everything.",
+          "certainty": "scripture",
+          "refs": ["Gen 14:18-20"],
+          "section": "recap"
+        },
+        {
+          "text": "Abram refused to take anything from the king of Sodom, so that no one could say he had made Abram rich.",
+          "certainty": "scripture",
+          "refs": ["Gen 14:21-24"],
+          "section": "recap"
+        },
+        {
+          "text": "Melchizedek appears in the Hebrew Bible only in Genesis 14 and in Psalm 110:4.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-melchizedek"],
+          "section": "world"
+        },
+        {
+          "text": "Psalm 76 says that God's tent is in Salem and his dwelling in Zion.",
+          "certainty": "scripture",
+          "refs": ["Ps 76:2"],
+          "section": "world"
+        },
+        {
+          "text": "Hebrews says Jesus is a priest forever in the order of Melchizedek.",
+          "certainty": "scripture",
+          "refs": ["Heb 7:1-3", "Heb 7:17"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "count-the-stars",
+      "title": "Count the stars",
+      "era": "patriarchs",
+      "when": "Abraham's day",
+      "recap": "The word of the LORD came to Abram in a vision: do not be afraid, I am your shield. Abram answered that he had no child. God took him outside, told him to count the stars if he could, and promised, so shall your offspring be. Abram believed the LORD, and it was counted to him as righteousness. Then, as a deep sleep fell on him, a smoking firepot and a flaming torch passed between animals cut in two, and God made a covenant to give his descendants the land.",
+      "world": "Cutting animals in two went with sealing a covenant. Jeremiah describes it centuries later: those who made the covenant passed between the halves of a calf. Here Abram is asleep, and only God's sign moves between the pieces. The promise rests on God alone. The text also tells Abram that his offspring will be strangers in a land not theirs for four hundred years.",
+      "ideas": ["counted-as-righteous"],
+      "seeIt": {
+        "place": "hebron",
+        "ref": "Gen 13:18",
+        "caption": "Hebron, where Abram's tents stood at the oaks of Mamre in the chapters on either side of the vision."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "abraham"
+      },
+      "quizzes": ["counted-as-righteous-quiz"],
+      "reflect": "Abram could not count the stars, and he believed anyway. What promise are you trying to hold with a count instead of with trust?",
+      "stamp": {
+        "place": "THE STARS"
+      },
+      "claims": [
+        {
+          "text": "The word of the LORD came to Abram in a vision, telling him not to be afraid; Abram said he had no child and his heir was Eliezer of Damascus.",
+          "certainty": "scripture",
+          "refs": ["Gen 15:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "God took Abram outside, told him to count the stars if he could, and promised so shall his offspring be.",
+          "certainty": "scripture",
+          "refs": ["Gen 15:4-5"],
+          "section": "recap"
+        },
+        {
+          "text": "Abram believed the LORD, and it was credited to him as righteousness.",
+          "certainty": "scripture",
+          "refs": ["Gen 15:6"],
+          "section": "recap"
+        },
+        {
+          "text": "God had Abram bring animals and cut them in two; a deep sleep fell on Abram, and a smoking firepot and flaming torch passed between the pieces.",
+          "certainty": "scripture",
+          "refs": ["Gen 15:9-17"],
+          "section": "recap"
+        },
+        {
+          "text": "God told Abram his offspring would be strangers in a land not theirs and oppressed for four hundred years, and made a covenant giving them the land.",
+          "certainty": "scripture",
+          "refs": ["Gen 15:13-21"],
+          "section": "recap"
+        },
+        {
+          "text": "Jeremiah describes people sealing a covenant by cutting a calf in two and passing between its parts.",
+          "certainty": "scripture",
+          "refs": ["Jer 34:18-19"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "hagar-and-the-god-who-sees",
+      "title": "Hagar and the God who sees",
+      "era": "patriarchs",
+      "when": "Abraham's day",
+      "recap": "Ten years in Canaan and still no child, Sarai gave her Egyptian servant Hagar to Abram. When Hagar conceived, Sarai treated her so harshly that she fled into the wilderness. At a spring the angel of the LORD found her and promised her son Ishmael countless descendants. Hagar named the LORD, You are the God who sees me. Years later, after Isaac was born, Hagar and Ishmael were sent away. They ran out of water near Beersheba, and God heard the boy and showed Hagar a well.",
+      "world": "Hagar was an Egyptian, a slave in a household of herders. She gives God a name, El Roi, the God who sees. Paul uses the two women as a picture in Galatians, setting Hagar against Sarah as two covenants. Beersheba, where Abraham later lived, is the town at the southern edge of the land; its name is thought to mean well of the oath or well of seven. Tel Beer-sheba, near the modern city, is believed to be the ancient town.",
+      "ideas": ["hagar-and-sarah"],
+      "seeIt": {
+        "place": "beersheba",
+        "ref": "Gen 21:14",
+        "caption": "Beersheba, at the southern edge of the land, where Hagar and Ishmael were sent into the wilderness."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "hagar"
+      },
+      "quizzes": ["hagar-and-sarah-quiz"],
+      "reflect": "Hagar was the only one in the story who gave God a name, and she did it in the wilderness. Where have you felt seen when you thought no one was looking?",
+      "stamp": {
+        "place": "BEERSHEBA"
+      },
+      "claims": [
+        {
+          "text": "Sarai, childless after ten years in Canaan, gave her Egyptian servant Hagar to Abram; Hagar conceived and Sarai dealt harshly with her, so she fled.",
+          "certainty": "scripture",
+          "refs": ["Gen 16:1-6"],
+          "section": "recap"
+        },
+        {
+          "text": "The angel of the LORD found Hagar by a spring on the road to Shur, told her to go back, and promised her son Ishmael countless descendants; she called the LORD the God who sees me.",
+          "certainty": "scripture",
+          "refs": ["Gen 16:7-14"],
+          "section": "recap"
+        },
+        {
+          "text": "After Isaac was weaned, Sarah asked Abraham to send Hagar and Ishmael away, and God told Abraham to listen to her and promised that Ishmael too would become a nation.",
+          "certainty": "scripture",
+          "refs": ["Gen 21:8-13"],
+          "section": "recap"
+        },
+        {
+          "text": "In the wilderness of Beersheba their water ran out; God heard the boy, opened Hagar's eyes to a well, and was with Ishmael as he grew.",
+          "certainty": "scripture",
+          "refs": ["Gen 21:14-21"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul reads Hagar and Sarah as two covenants.",
+          "certainty": "scripture",
+          "refs": ["Gal 4:21-31"],
+          "section": "world"
+        },
+        {
+          "text": "Hagar is described in Genesis as an Egyptian; Ishmael is traditionally the ancestor of the Ishmaelites.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hagar"],
+          "section": "world"
+        },
+        {
+          "text": "Beersheba's name comes from be'er, well, and sheva, oath or seven; Tel Beer-sheba is believed to be the site of the ancient town.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tel-beer-sheba"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "laughter-in-the-tent",
+      "title": "A laugh in the tent, and a plea for Sodom",
+      "era": "patriarchs",
+      "when": "Abraham's day",
+      "recap": "God renamed Abram Abraham, and Sarai became Sarah. Then three visitors came to his tent at Mamre in the heat of the day. Abraham ran to serve them, and Sarah baked bread. One said Sarah would have a son by this time next year, and she laughed to herself. He asked whether anything was too hard for the LORD. As they set out for Sodom, Abraham pleaded: would God sweep away the righteous with the wicked? He asked from fifty down to ten, and God agreed each time.",
+      "world": "Hospitality in a hot country was a duty: water for the feet, a meal, a shaded place. Abraham treats strangers like honoured guests, and the Letter to the Hebrews later says some have entertained angels without knowing it. Mamre, the tree site at Hebron, is where the story places this meal. Abraham's plea is one of the Bible's boldest prayers: a man bargains with God for the lives of strangers.",
+      "ideas": ["laughter-in-the-tent"],
+      "seeIt": {
+        "place": "hebron",
+        "ref": "Gen 18:1",
+        "caption": "Hebron's oaks of Mamre, where Abraham sat at the door of his tent in the heat of the day."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "sarah"
+      },
+      "quizzes": ["laughter-in-the-tent-quiz"],
+      "reflect": "Sarah laughed at a promise that sounded impossible, and Abraham argued for strangers. Which of the two is closer to how you pray?",
+      "stamp": {
+        "place": "MAMRE"
+      },
+      "claims": [
+        {
+          "text": "God renamed Abram Abraham and Sarai Sarah, and told Abraham she would bear him a son within the year.",
+          "certainty": "scripture",
+          "refs": ["Gen 17:5", "Gen 17:15-16", "Gen 17:21"],
+          "section": "recap"
+        },
+        {
+          "text": "Three visitors came to Abraham at the oaks of Mamre; he hurried to serve them, and Sarah baked bread.",
+          "certainty": "scripture",
+          "refs": ["Gen 18:1-8"],
+          "section": "recap"
+        },
+        {
+          "text": "One said Sarah would have a son by the same time next year; she laughed to herself, and he asked whether anything was too hard for the LORD.",
+          "certainty": "scripture",
+          "refs": ["Gen 18:9-15"],
+          "section": "recap"
+        },
+        {
+          "text": "Abraham asked whether God would sweep away the righteous with the wicked in Sodom, and pleaded from fifty righteous down to ten.",
+          "certainty": "scripture",
+          "refs": ["Gen 18:16-33"],
+          "section": "recap"
+        },
+        {
+          "text": "Mamre was an ancient holy site at Hebron, best known from the story of Abraham and the three visitors.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mamre"],
+          "section": "world"
+        },
+        {
+          "text": "Hebrews says some have entertained angels without knowing it.",
+          "certainty": "scripture",
+          "refs": ["Heb 13:2"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-test-on-mount-moriah",
+      "title": "The test on Mount Moriah",
+      "era": "patriarchs",
+      "when": "Abraham's day",
+      "recap": "God tested Abraham: take your son, your only son, Isaac, and offer him on a mountain in the land of Moriah. Abraham walked three days with Isaac and the wood. Isaac asked where the lamb was, and Abraham answered, God himself will provide it. At the place Abraham bound Isaac and raised the knife, and the angel of the LORD called from heaven and stopped him. Abraham offered a ram caught in a thicket instead, and named the place The LORD Will Provide.",
+      "world": "This is the hardest story in Abraham's life. The angel stops the knife, and the text calls the whole thing a test. Moriah comes up once more, in Chronicles, where Solomon begins to build the temple on Mount Moriah. Many readers have joined the two, and the Temple Mount in Jerusalem has long been held to be the place, though Genesis does not say where Moriah is.",
+      "ideas": ["binding-of-isaac"],
+      "seeIt": {
+        "place": "moriah",
+        "ref": "Gen 22:2",
+        "caption": "Moriah, three days from Abraham's tents, which tradition places at Jerusalem."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "moriah"
+      },
+      "quizzes": ["binding-of-isaac-quiz"],
+      "reflect": "Abraham said God would provide, and he did. When have you walked toward something hard with only a promise in your hand?",
+      "stamp": {
+        "place": "MORIAH"
+      },
+      "claims": [
+        {
+          "text": "God tested Abraham, telling him to take Isaac to the land of Moriah and offer him as a burnt offering on a mountain.",
+          "certainty": "scripture",
+          "refs": ["Gen 22:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Abraham went three days with Isaac and the wood, and when Isaac asked where the lamb was, Abraham said God would provide it.",
+          "certainty": "scripture",
+          "refs": ["Gen 22:3-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Abraham bound Isaac on the altar; the angel of the LORD stopped him, and Abraham offered a ram caught in a thicket instead.",
+          "certainty": "scripture",
+          "refs": ["Gen 22:9-13"],
+          "section": "recap"
+        },
+        {
+          "text": "Abraham named the place The LORD Will Provide, and the LORD repeated that his offspring would be as many as the stars and bless all nations.",
+          "certainty": "scripture",
+          "refs": ["Gen 22:14-18"],
+          "section": "recap"
+        },
+        {
+          "text": "Solomon began to build the temple in Jerusalem on Mount Moriah.",
+          "certainty": "scripture",
+          "refs": ["2Chr 3:1"],
+          "section": "world"
+        },
+        {
+          "text": "The Temple Mount in Jerusalem is the historic site of two Jewish temples and is venerated in Judaism, Christianity and Islam.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-temple-mount"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "faith-counted-as-righteousness",
+      "title": "Faith counted as righteousness",
+      "era": "patriarchs",
+      "when": "Early 2000s BC; Paul's letters",
+      "recap": "Sarah died at Hebron. Abraham, a foreigner, bought the cave of Machpelah and its field from Ephron the Hittite for 400 shekels of silver, paid at the city gate. When he died at 175, Isaac and Ishmael buried him beside her. Later writers keep returning to him. Paul says he was counted righteous because he believed, before circumcision or law. James says his faith showed in what he did. Hebrews says he went out not knowing where, looking for a city whose builder is God.",
+      "world": "The Cave of the Patriarchs, in the old city of Hebron about 30 km south of Jerusalem, is the traditional cave of Machpelah, and Jews, Christians and Muslims all hold it holy. The one piece of the land Abraham bought was a grave, a down payment on a promise he did not see kept. Paul uses Abraham to say the promise came by faith, so that he is the father of all who believe. James and Paul quote the same verse, Genesis 15:6, and press it two ways.",
+      "ideas": ["abraham-believed"],
+      "seeIt": {
+        "place": "hebron",
+        "ref": "Gen 23:19",
+        "caption": "Hebron's old city, where tradition places the cave of Machpelah, bought for Sarah's grave."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "abraham"
+      },
+      "quizzes": ["abraham-believed-quiz"],
+      "reflect": "Abraham held one small piece of the promised land when he died: a grave he paid for. What do you trust God for that you may never see finished?",
+      "stamp": {
+        "place": "MACHPELAH"
+      },
+      "claims": [
+        {
+          "text": "Sarah died at Kiriath-arba, which is Hebron, and Abraham bought the cave of Machpelah and its field from Ephron the Hittite for 400 shekels of silver.",
+          "certainty": "scripture",
+          "refs": ["Gen 23:1-20"],
+          "section": "recap"
+        },
+        {
+          "text": "Abraham died at 175 and was buried by Isaac and Ishmael in the cave of Machpelah beside Sarah.",
+          "certainty": "scripture",
+          "refs": ["Gen 25:7-10"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul says Abraham was counted righteous because he believed God, before circumcision, so that he is the father of all who believe.",
+          "certainty": "scripture",
+          "refs": ["Rom 4:1-3", "Rom 4:9-12"],
+          "section": "recap"
+        },
+        {
+          "text": "James says Abraham was shown righteous by offering Isaac, and that his faith and his works worked together.",
+          "certainty": "scripture",
+          "refs": ["Jas 2:21-23"],
+          "section": "recap"
+        },
+        {
+          "text": "Hebrews says Abraham obeyed and went out not knowing where he was going, and looked for the city whose architect and builder is God.",
+          "certainty": "scripture",
+          "refs": ["Heb 11:8-10"],
+          "section": "recap"
+        },
+        {
+          "text": "The Cave of the Patriarchs lies in the Old City of Hebron, 30 km south of Jerusalem, and is holy to Judaism, Christianity and Islam.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cave-of-the-patriarchs"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    }
+  ],
+  "status": "draft"
+}
