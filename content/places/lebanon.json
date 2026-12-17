@@ -10,34 +10,124 @@
     "text": "לְבָנוֹן",
     "translit": "Levanon"
   },
-  "aliases": [],
+  "aliases": ["Mount Lebanon", "Libanus"],
   "placeholder": "place-mountain",
   "summary": "The mountain range north of Israel, famous for its tall cedars. Solomon used its timber for the temple, and Hosea pictures Israel rooted like its trees.",
   "claims": [
     {
       "text": "Solomon asked Hiram for cedars of Lebanon to build the temple.",
       "certainty": "scripture",
-      "refs": ["1Kgs 5:6"]
+      "refs": ["1Kgs 5:6"],
+      "section": "events"
     },
     {
       "text": "Israel will take root like the cedars of Lebanon.",
       "certainty": "scripture",
-      "refs": ["Hos 14:5"]
+      "refs": ["Hos 14:5"],
+      "section": "events"
     },
     {
       "text": "His renown will be like the wine of Lebanon.",
       "certainty": "scripture",
-      "refs": ["Hos 14:7"]
+      "refs": ["Hos 14:7"],
+      "section": "events"
     },
     {
       "text": "The righteous will grow like a cedar in Lebanon.",
       "certainty": "scripture",
-      "refs": ["Ps 92:12"]
+      "refs": ["Ps 92:12"],
+      "section": "events"
+    },
+    {
+      "text": "The Lebanon range runs about 170 km along the coast, averages over 2,500 m and peaks at Qurnat as Sawda, 3,088 m, the highest point of the Levant.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-lebanon", "wikipedia-qurnat-as-sawda"],
+      "section": "size"
+    },
+    {
+      "text": "Where the Cedar Forest of the Epic of Gilgamesh lay is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cedrus-libani", "wikipedia-cedars-of-god"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "Further east",
+          "text": "Early versions of the story place the forest in Iran.",
+          "sources": ["wikipedia-cedrus-libani"]
+        },
+        {
+          "label": "In Lebanon",
+          "text": "Later Babylonian versions place the Cedar Forest in Lebanon, and it is often counted as the earliest mention of the cedars there.",
+          "sources": ["wikipedia-cedrus-libani", "wikipedia-cedars-of-god"]
+        }
+      ]
+    },
+    {
+      "text": "What “Lebanon” means in Isaiah 10:34 has been read in more than one way.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cedrus-libani"],
+      "refs": ["Isa 10:33-34"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Assyria felled",
+          "text": "In its setting the verse pictures God cutting down the proud forest of Assyria's army like tall trees (Isaiah 10:33-34).",
+          "sources": ["wikipedia-cedrus-libani"]
+        },
+        {
+          "label": "The temple",
+          "text": "A story in the Talmud has Yohanan ben Zakkai read “Lebanon” as the temple in Jerusalem, built of Lebanon's cedar, and the “Mighty One” as Vespasian, who would destroy it and become emperor.",
+          "sources": ["wikipedia-cedrus-libani"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Deut 3:25", "1Kgs 5:6-10", "Ps 92:12", "Hos 14:5-7"],
-    "people": ["solomon", "hosea"]
+    "passages": [
+      "Deut 1:7",
+      "Deut 3:25",
+      "Deut 11:24",
+      "Josh 1:4",
+      "Josh 13:5-6",
+      "Judg 3:3",
+      "1Kgs 4:33",
+      "1Kgs 5:1-18",
+      "1Kgs 7:2",
+      "1Kgs 9:19",
+      "2Kgs 14:9",
+      "2Kgs 19:23",
+      "Ezra 3:7",
+      "Ps 29:5-6",
+      "Ps 72:16",
+      "Ps 92:12",
+      "Ps 104:16",
+      "Song 4:8-15",
+      "Isa 2:13",
+      "Isa 10:33-34",
+      "Isa 14:8",
+      "Isa 35:2",
+      "Isa 40:16",
+      "Isa 60:13",
+      "Jer 18:14",
+      "Jer 22:23",
+      "Ezek 17:3",
+      "Ezek 31:3",
+      "Hos 14:5-7",
+      "Zech 11:1"
+    ],
+    "people": [
+      "moses",
+      "solomon",
+      "hiram",
+      "amaziah",
+      "sennacherib",
+      "zerubbabel",
+      "cyrus",
+      "isaiah",
+      "jeremiah",
+      "ezekiel",
+      "hosea"
+    ]
   },
   "location": {
     "lat": 33.54,
@@ -45,5 +135,135 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Lebanon is the long mountain range that rises behind the coast north of Israel, white with snow for much of the year.[^wikipedia-mount-lebanon] In the Bible it stands for height, beauty and strength, above all for its cedars. Hiram of Tyre floated its cedar logs south for Solomon's temple (1 Kings 5:6-9), and the psalms and prophets return to its trees again and again: the righteous will “grow like a cedar in Lebanon” (Psalm 92:12)."
+      ],
+      "today": [
+        "The range gives its name to the modern country of Lebanon, whose capital, Beirut, lies on the coast below it.[^wikipedia-mount-lebanon] The cedar is the national emblem and stands in the middle of the Lebanese flag.[^wikipedia-cedrus-libani]",
+        "Only small stands of the old forests survive. The best known, the Cedars of God near Bsharri in the Kadisha Valley, was listed by UNESCO in 1998 together with the valley and its old monasteries.[^wikipedia-cedars-of-god][^wikipedia-kadisha-valley] The state now protects several cedar reserves, including the Chouf, Jaj and Tannourine.[^wikipedia-cedrus-libani]"
+      ],
+      "size": [
+        "The range runs about 170 km north to south, parallel to the sea. Its ridge averages more than 2,500 m, and its highest peak, Qurnat as Sawda, reaches 3,088 m, the highest point in the Levant.[^wikipedia-mount-lebanon][^wikipedia-qurnat-as-sawda] Snow lies about 4 m deep in winter, and on the highest slopes patches can last through the summer.[^wikipedia-mount-lebanon][^wikipedia-qurnat-as-sawda]",
+        "The Lebanon cedar can grow 40 m tall with a trunk 2.5 m across.[^wikipedia-cedrus-libani] In the Cedars of God, four trees reach about 35 m.[^wikipedia-cedars-of-god]"
+      ],
+      "setting": [
+        "The mountains rise steeply from the Mediterranean shore, where Tyre, Sidon and Byblos stood. To the east lies the Beqaa Valley, and beyond it the Anti-Lebanon range.[^wikipedia-mount-lebanon] Mount Hermon rises at that range's southern end.[^wikipedia-mount-hermon] Deep gorges such as the Kadisha cut down toward the sea.[^wikipedia-kadisha-valley]",
+        "For Israel, Lebanon was the northern edge of the promised land: the territory would stretch “from the wilderness to Lebanon” (Deuteronomy 11:24). Moses begged to see “that pleasant hill country as well as Lebanon” (Deuteronomy 3:25).",
+        "Its snow and streams fed the land below. Jeremiah asks, “Does the snow of Lebanon ever leave its rocky slopes?” and the Song of Songs speaks of “fresh water flowing down from Lebanon” (Jeremiah 18:14; Song of Songs 4:15)."
+      ],
+      "rulers": [
+        "The mountains were never one kingdom. In Bible times the coast belonged to Phoenician city-states such as Tyre, Sidon and Byblos, which cut and sold the timber.[^wikipedia-mount-lebanon] Judges says the Hivites lived “in the mountains of Lebanon,” as far as Lebo-hamath (Judges 3:3).",
+        "Egypt's pharaohs, then Assyria, Babylon and Persia each took cedar from the range.[^wikipedia-cedars-of-god] After Pompey's conquest in 64 BC it became part of Rome's province of Syria.[^wikipedia-mount-lebanon] Byzantium, the caliphs, the Crusaders, the Mamluks and the Ottomans followed; in 1861 Mount Lebanon gained its own governed district, and Greater Lebanon was formed under France in 1920.[^wikipedia-mount-lebanon]"
+      ],
+      "history": [
+        "The name comes from the Semitic root LBN, “white,” a reference to the snowy peaks.[^wikipedia-mount-lebanon] The Old Testament names Lebanon 103 times.[^wikipedia-mount-lebanon]",
+        "Cedar was the great prize. The Phoenicians built their ships from it, and Egypt used its timber for ships and its resin in mummification.[^wikipedia-mount-lebanon][^wikipedia-cedars-of-god] An Egyptian tale set about 1075 BC tells of the envoy Wenamun waiting many months at Byblos for cedar logs.[^wikipedia-story-of-wenamun] Hiram I of Tyre traded cedar to Solomon for wheat and olive oil (1 Kings 5:10-11).[^wikipedia-hiram-i]",
+        "The cutting went on for thousands of years. The emperor Hadrian marked an imperial forest with inscribed boundary stones, and by Justinian's day, in the 6th century AD, the forests were already shrinking.[^wikipedia-cedrus-libani][^wikipedia-kadisha-valley] Maronite monks found refuge in the Kadisha Valley, and from the 15th century their patriarch lived at its monastery of Qannubin for some 500 years.[^wikipedia-kadisha-valley]"
+      ],
+      "events": [
+        "Solomon asked Hiram to “order that cedars of Lebanon be cut down for me,” since no one was “as skilled in logging as the Sidonians” (1 Kings 5:6). Hiram's men hauled the logs to the sea and floated them as rafts, and Solomon sent workers to Lebanon “in monthly shifts of 10,000 men” (1 Kings 5:9, 14).",
+        "Solomon's palace hall was called the House of the Forest of Lebanon for its rows of cedar pillars (1 Kings 7:2). He also spoke of trees, “from the cedar in Lebanon to the hyssop growing in the wall” (1 Kings 4:33).",
+        "King Jehoash of Israel mocked Amaziah of Judah with a parable: a thistle in Lebanon asked a cedar for its daughter, and a wild beast trampled the thistle (2 Kings 14:9). Isaiah answered the boast of Sennacherib, who claimed, “I have cut down its tallest cedars” (2 Kings 19:23).",
+        "After the exile the returning Jews again paid Sidon and Tyre to bring “cedar logs from Lebanon to Joppa by sea,” for the second temple (Ezra 3:7).",
+        "The psalms sing that “the LORD shatters the cedars of Lebanon” and “makes Lebanon skip like a calf” (Psalm 29:5-6). Ezekiel pictured Assyria as “a cedar in Lebanon” whose “top was among the clouds” before its fall (Ezekiel 31:3).",
+        "Hosea promised that Israel would “take root like the cedars of Lebanon,” and added, “His renown will be like the wine of Lebanon” (Hosea 14:5, 7)."
+      ],
+      "people": [
+        "Moses, who longed to see Lebanon (Deuteronomy 3:25). Hiram king of Tyre and Solomon, who traded its cedar (1 Kings 5). Amaziah and Jehoash, Sennacherib, and Zerubbabel's builders (2 Kings 14; 19; Ezra 3). Isaiah, Jeremiah, Ezekiel, Hosea and Zechariah, who all used its trees as pictures.",
+        "Later, the Roman emperor Hadrian, who claimed its forests; Maronite monks and patriarchs of the Kadisha Valley; and the poet Kahlil Gibran, born in Bsharri below the Cedars of God.[^wikipedia-cedrus-libani][^wikipedia-kadisha-valley]"
+      ],
+      "stood": [
+        "Lebanon was a forest rather than a town, but people built on it. Eusebius says Constantine pulled down a temple of Venus on the mountain.[^wikipedia-mount-lebanon] Hadrian's boundary stones survive, two of them in the museum of the American University of Beirut.[^wikipedia-cedrus-libani]",
+        "The Kadisha Valley holds monasteries and hermit caves cut into its cliffs, among them Deir Qannubin, long the seat of the Maronite patriarch.[^wikipedia-kadisha-valley] In 1876 a high stone wall was built around the 102-hectare Cedars of God, paid for by Augusta Victoria, to keep out goats.[^wikipedia-cedars-of-god]"
+      ],
+      "daily-life": [
+        "The first villages in the mountains lived by cutting cedars and sending them down to the coast.[^wikipedia-mount-lebanon] Later, mountain families farmed terraces and raised silk, sold in markets such as Damascus; the mountains grew too little wheat, so grain was brought in from the Beqaa and the Hauran.[^wikipedia-mount-lebanon]",
+        "Cedar wood is fragrant and resists rot and insects, which is why it was prized for temples, palaces and ships.[^wikipedia-cedrus-libani] Its resin and oil were valued too.[^wikipedia-cedrus-libani] In the Law, cedar wood was used in rites of cleansing (Leviticus 14:4; Numbers 19:6)."
+      ],
+      "archaeology": [
+        "Much of Lebanon's history is written in its trees. Pierre Belon, who visited in 1550, was the first modern traveller to describe the Cedars of God.[^wikipedia-cedars-of-god] The grove is said to hold 375 trees, two of them claimed to be over 3,000 years old, though such ages are hard to prove.[^wikipedia-kadisha-valley]",
+        "Since 1985 a reforestation committee has planted about 200,000 young cedars there, of which some 180,000 have survived.[^wikipedia-cedars-of-god] Hadrian's carved boundary stones show how Rome guarded the timber.[^wikipedia-cedrus-libani]"
+      ],
+      "visiting": [
+        "The Cedars of God lie above Bsharri in north Lebanon; snow can close the high grove in winter.[^wikipedia-cedars-of-god][^wikipedia-kadisha-valley] The Kadisha Valley below has trails to its cave chapels and monasteries, and Bsharri was the hometown of Kahlil Gibran.[^wikipedia-kadisha-valley] The Chouf, Jaj and Tannourine reserves protect other stands of cedar.[^wikipedia-cedrus-libani] Check travel advice before going."
+      ]
+    },
+    "hover": {
+      "today": "Mountains of Lebanon, the cedar flag",
+      "events": "Cedars for Solomon's temple"
+    },
+    "eras": {
+      "patriarchs": "Cedar shipped to Egypt",
+      "exodus": "The northern edge of the land",
+      "conquest-judges": "Hivites from Hermon to Lebo",
+      "kingdom": "Hiram's cedar for the temple",
+      "divided-kingdom": "Thistle and cedar; Assyria cuts",
+      "exile": "Ezekiel's cedar of Assyria",
+      "return": "Cedar to Joppa for the temple",
+      "jesus": "Rome's province of Syria",
+      "early-church": "Hadrian's imperial forest",
+      "after-the-bible": "Maronites, cedars, Lebanon"
+    },
+    "stats": {
+      "size": [
+        {
+          "value": "~170 km",
+          "label": "length of the range",
+          "source": "wikipedia-mount-lebanon"
+        },
+        {
+          "value": "3,088 m",
+          "label": "Qurnat as Sawda, the highest peak",
+          "source": "wikipedia-qurnat-as-sawda"
+        },
+        {
+          "value": "~4 m",
+          "label": "depth of winter snow",
+          "source": "wikipedia-mount-lebanon"
+        }
+      ],
+      "history": [
+        {
+          "value": "103",
+          "label": "mentions in the Old Testament",
+          "source": "wikipedia-mount-lebanon"
+        }
+      ],
+      "today": [
+        {
+          "value": "1998",
+          "label": "Cedars of God and Kadisha listed by UNESCO",
+          "source": "wikipedia-cedars-of-god"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "~200,000",
+          "label": "cedars planted since 1985",
+          "source": "wikipedia-cedars-of-god"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "did-you-know",
+        "text": "Lebanon means “the white one.” The name comes from the Semitic root LBN, “white,” for the snow on its peaks.[^wikipedia-mount-lebanon]"
+      },
+      "events": {
+        "kind": "in-dispute",
+        "text": "“Lebanon will fall before the Mighty One” (Isaiah 10:34). Here the verse is about Assyria's proud army. But a story in the Talmud reads Lebanon as the temple, built of cedar, and the Mighty One as Vespasian.[^wikipedia-cedrus-libani]"
+      },
+      "daily-life": {
+        "kind": "look-closer",
+        "text": "The tree on Lebanon's flag is the cedar of Lebanon, the same tree Hiram sent to Solomon for the temple (1 Kings 5:10).[^wikipedia-cedrus-libani]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Where was Gilgamesh's Cedar Forest? Early versions of the epic place it in Iran, but later Babylonian versions put it in Lebanon.[^wikipedia-cedrus-libani]"
+      }
+    }
+  }
 }
