@@ -10,34 +10,117 @@
     "text": "חֶבְרוֹן",
     "translit": "Ḥevron"
   },
-  "aliases": ["Kiriath-arba"],
+  "aliases": ["Kiriath-arba", "al-Khalil"],
   "placeholder": "place-levant-medium",
   "summary": "A town in the hills of Judah where Abraham buried Sarah. David was first anointed king there and ruled from it for seven and a half years.",
   "claims": [
     {
       "text": "Abraham buried Sarah in the cave at Machpelah near Mamre, that is, Hebron.",
       "certainty": "scripture",
-      "refs": ["Gen 23:2", "Gen 23:19"]
+      "refs": ["Gen 23:2", "Gen 23:19"],
+      "section": "events"
     },
     {
       "text": "The men of Judah anointed David king at Hebron.",
       "certainty": "scripture",
-      "refs": ["2Sam 2:1-4"]
+      "refs": ["2Sam 2:1-4"],
+      "section": "events"
     },
     {
       "text": "All Israel's elders anointed David king at Hebron, where he reigned over Judah seven years and six months.",
       "certainty": "scripture",
-      "refs": ["2Sam 5:3-5"]
+      "refs": ["2Sam 5:3-5"],
+      "section": "events"
     },
     {
       "text": "Absalom launched his revolt from Hebron.",
       "certainty": "scripture",
-      "refs": ["2Sam 15:10"]
+      "refs": ["2Sam 15:10"],
+      "section": "events"
+    },
+    {
+      "text": "Hebron is one of the oldest cities of the region: Tel Rumeida, the old town's hill, was first settled about 3500 BC and fortified in the Early Bronze Age.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-rumeida", "wikipedia-hebron"],
+      "section": "history"
+    },
+    {
+      "text": "Whether the cave under Hebron's great enclosure is the Machpelah of Genesis, and how far back its honour as the patriarchs' tomb goes, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cave-of-the-patriarchs"],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "The patriarchs' cave",
+          "text": "Jews, Christians and Muslims have long honoured the cave as the tomb Abraham bought. Herod built the enclosure over it, pilgrims described it by about 333, and pottery from the caves, dated to the 8th century BC, has been read as a sign of pilgrimage even then.",
+          "sources": ["wikipedia-cave-of-the-patriarchs"]
+        },
+        {
+          "label": "A later tradition",
+          "text": "Most historians doubt the patriarch stories can be checked as history, and some scholars think the story of Abraham's burial there was written down around the 6th century BC; when Israelites first honoured the site is unknown.",
+          "sources": ["wikipedia-cave-of-the-patriarchs"]
+        }
+      ]
+    },
+    {
+      "text": "How large Hebron was in the Late Bronze Age, the time usually set for the spies and the conquest, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-tel-rumeida"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Little settlement",
+          "text": "Detlef Jericke finds no sign of a major settlement at Tel Rumeida or around Hebron then, with the region's centre at Debir, Khirbet Rabud.",
+          "sources": ["wikipedia-tel-rumeida"]
+        },
+        {
+          "label": "A thriving city",
+          "text": "Jeffrey Chadwick argues that the finds, among them pottery, houses and a scarab of Ramesses II, show a thriving city behind the old Middle Bronze wall.",
+          "sources": ["wikipedia-tel-rumeida"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 23", "2Sam 2:1-4", "2Sam 5:1-5", "2Sam 15:7-10"],
-    "people": ["abraham", "sarah", "david", "absalom", "abner"]
+    "passages": [
+      "Gen 13:18",
+      "Gen 18:1",
+      "Gen 23",
+      "Gen 25:9",
+      "Gen 35:27",
+      "Gen 49:29-32",
+      "Gen 50:13",
+      "Num 13:22-23",
+      "Josh 10:36-37",
+      "Josh 14:13-15",
+      "Josh 15:13-14",
+      "Josh 20:7",
+      "Josh 21:11-13",
+      "Judg 1:10",
+      "Judg 16:3",
+      "2Sam 2:1-4",
+      "2Sam 2:11",
+      "2Sam 3:2-5",
+      "2Sam 3:27-32",
+      "2Sam 5:1-5",
+      "2Sam 15:7-10",
+      "2Chr 11:10",
+      "Neh 11:25"
+    ],
+    "people": [
+      "abraham",
+      "sarah",
+      "isaac",
+      "rebekah",
+      "jacob",
+      "leah",
+      "caleb",
+      "samson",
+      "david",
+      "joab",
+      "absalom",
+      "abner"
+    ]
   },
   "location": {
     "lat": 31.525087,
@@ -45,5 +128,155 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Hebron is a hill city in the south of the West Bank, about 30 km south of Jerusalem.[^wikipedia-hebron] In Genesis Abraham pitched his tent by the oaks of Mamre at Hebron and bought the cave of Machpelah to bury Sarah; Isaac, Rebekah, Jacob and Leah were laid there too (Genesis 13:18; 23:19; 49:31). David was anointed king here and ruled from Hebron for seven and a half years before Jerusalem (2 Samuel 5:5). The tomb of the patriarchs still draws Jews, Christians and Muslims.[^wikipedia-cave-of-the-patriarchs]"
+      ],
+      "today": [
+        "Hebron, al-Khalil in Arabic, is the largest city of the southern West Bank and the capital of the Hebron Governorate. It had 201,063 people in 2017, and over 700,000 live in the governorate around it.[^wikipedia-hebron] Its Arabic name comes from Abraham's title Khalil al-Rahman, “Friend of the Merciful,” and echoes the Hebrew name, heard as ḥaver, “friend.”[^wikipedia-hebron] UNESCO listed its Old City as a World Heritage Site in 2017.[^wikipedia-hebron]",
+        "The city is divided. Under the 1997 Hebron Protocol, H1 is run by the Palestinian Authority, while H2, which takes in the Old City and the tomb, is under Israeli military control. Around 120,000 Palestinians live in H1; around 30,000 Palestinians and some 700 Israeli settlers live in H2.[^wikipedia-hebron] The Israeli settlement of Kiryat Arba lies on the city's edge. The Jewish settlement in Hebron is widely considered illegal by the international community, though the Israeli government disputes this.[^wikipedia-hebron]"
+      ],
+      "size": [
+        "The old town grew on Tel Rumeida, a hill west of today's Old City. In the Early Bronze Age its walls enclosed some 30 dunams, about 3 hectares, and in the Middle Bronze Age it was rebuilt behind huge stone walls.[^wikipedia-tel-rumeida] By Roman times the town had moved downhill around the tomb.[^wikipedia-tel-rumeida]",
+        "Today's city is a different scale: a busy trading hub of more than 200,000 people, whose quarries supply about 60% of the stone and marble of the West Bank.[^wikipedia-hebron]"
+      ],
+      "setting": [
+        "Hebron lies high in the hills of Judah, around 930 metres above the sea in the Judaean Mountains, about 43 km northeast of Beersheba.[^wikipedia-hebron] The hills around it were known for vineyards; in the 10th century al-Muqaddasi praised the grapes and apples of the surrounding villages.[^wikipedia-hebron]",
+        "When Moses' spies came to Hebron they found the Valley of Eshcol close by, and cut a cluster of grapes so big “they carried on a pole between two men” (Numbers 13:23).",
+        "Mamre, where Abraham lived under the oaks, lay just north of the town. Josephus and Byzantine writers placed it at Ramat el-Khalil, about 4 km north of old Hebron, where Herod built a walled enclosure around a holy tree.[^wikipedia-mamre]"
+      ],
+      "rulers": [
+        "Bronze Age: a walled town with its own rulers; a cuneiform tablet from the 17th or 16th century BC names Hurrian and Amorite people there.[^wikipedia-tel-rumeida] The Bible puts the descendants of Anak there until Caleb took it, and makes it a priests' city and a city of refuge (Joshua 14:13-15; 21:11-13). It was David's first capital, and Rehoboam fortified it (2 Samuel 2:11; 2 Chronicles 11:10). After Babylon took Judah, its people were largely Edomite through the Persian period.[^wikipedia-tel-rumeida]",
+        "The Hasmoneans took it in the 2nd century BC; under Rome it belonged to Herod's kingdom.[^wikipedia-hebron] Byzantine Christians, Muslims from the 630s, the Crusaders from 1099 and Saladin from 1187 followed, then the Mamluks and the Ottomans.[^wikipedia-hebron][^wikipedia-cave-of-the-patriarchs] Britain took it in December 1917, Jordan in 1948 and Israel in 1967; since 1997 it has been split between the Palestinian Authority and Israeli control.[^wikipedia-hebron]"
+      ],
+      "history": [
+        "People first lived on Tel Rumeida about 3500 BC. By 2800 to 2500 BC it was a walled town, and after a gap it was rebuilt in the Middle Bronze Age, from about 2000 BC, with walls of stones up to 3 by 5 metres.[^wikipedia-tel-rumeida] Under the kings of Judah it was a royal storage town: 8th-century jar handles stamped “for the king, Hebron” have been found there.[^wikipedia-tel-rumeida] Sennacherib's campaign destroyed that town, and the last Judean town fell about 586 BC.[^wikipedia-tel-rumeida]",
+        "According to 1 Maccabees, Judah Maccabee burned Hebron in the 160s BC in his war against the Edomites, and John Hyrcanus later took the region.[^wikipedia-hebron] Herod raised the great enclosure over the tomb.[^wikipedia-cave-of-the-patriarchs] In the Jewish revolt against Rome Simon bar Giora seized the town, and a Roman officer later laid it waste; after the revolt of 135, many Jewish captives were sold at its Terebinth market.[^wikipedia-hebron]",
+        "Justinian built a church over the cave; after the Muslim conquest it became a mosque.[^wikipedia-hebron][^wikipedia-cave-of-the-patriarchs] The Crusaders made it a church again, and in 1266 the Mamluk sultan Baibars barred Christians and Jews from entering, a ban that lasted until 1967.[^wikipedia-hebron][^wikipedia-cave-of-the-patriarchs] A Jewish community returned in the 16th century, and the town grew famous for glass.[^wikipedia-hebron] In 1929 rioters killed some 64 to 67 Jews, while Arab neighbours hid and saved 435; in 1994 a settler killed 29 Muslims at prayer in the tomb.[^wikipedia-hebron]"
+      ],
+      "events": [
+        "Abram moved his tent to “the Oaks of Mamre at Hebron” and built an altar there (Genesis 13:18). There the LORD appeared to him “in the heat of the day” as he sat at the door of his tent (Genesis 18:1).",
+        "Sarah died in Kiriath-arba, “that is, Hebron” (Genesis 23:2). Abraham told the Hittites, “I am a foreigner and an outsider among you,” and paid Ephron “four hundred shekels of silver” for the field and the cave of Machpelah (Genesis 23:4, 16). Isaac and Ishmael buried Abraham there, and Jacob was carried back from Egypt to lie there too (Genesis 25:9; 50:13).",
+        "Jacob came home to his father Isaac “at Mamre, near Kiriath-arba (that is, Hebron)” (Genesis 35:27).",
+        "Moses' spies found the descendants of Anak at Hebron, a town “built seven years before Zoan in Egypt” (Numbers 13:22). Joshua fought against it, and Caleb, who “wholly followed the LORD,” was given Hebron and drove out the three sons of Anak (Joshua 10:36; 14:14; 15:14).",
+        "Samson tore up the gates of Gaza and carried them “to the top of the mountain overlooking Hebron” (Judges 16:3).",
+        "After Saul's death David asked the LORD where to go and was told, “To Hebron” (2 Samuel 2:1). The men of Judah anointed him king there, and six of his sons were born there (2 Samuel 2:4; 3:2-5). Joab killed Abner in its gateway, and David wept aloud at Abner's tomb in Hebron (2 Samuel 3:27, 32).",
+        "Then all Israel's elders came to Hebron and anointed David king over Israel. “In Hebron he reigned over Judah seven years and six months” (2 Samuel 5:3, 5).",
+        "Years later Absalom asked leave to go to Hebron to keep a vow, and from there sent word through the tribes: “Absalom reigns in Hebron!” (2 Samuel 15:7, 10)."
+      ],
+      "people": [
+        "Abraham and Sarah, Isaac and Rebekah, Jacob and Leah, all buried in the cave of Machpelah (Genesis 49:31). Caleb son of Jephunneh, who took Hebron as his share (Joshua 14:13). David, Abner, Joab and Absalom (2 Samuel 2–15).",
+        "Tradition also places at Hebron the tombs of Abner, of Othniel, and of Ruth and Jesse, the last on Tel Rumeida.[^wikipedia-hebron][^wikipedia-tel-rumeida] The traveller Benjamin of Tudela described visiting the caves under the tomb around 1170, and the Jewish scholar Maimonides came to pray there in 1166.[^wikipedia-cave-of-the-patriarchs]"
+      ],
+      "stood": [
+        "Over the cave stands a great walled enclosure built by Herod. It is the only building of its time to survive almost whole, with walls about 2 metres thick of stones up to 7 metres long.[^wikipedia-cave-of-the-patriarchs] Inside are six memorial tombs, for Abraham and Sarah, Isaac and Rebekah, Jacob and Leah; the caves below are closed.[^wikipedia-cave-of-the-patriarchs]",
+        "Since the 1990s the building has been divided. The Muslim waqf holds about 81% of it as the Ibrahimi Mosque, including the hall of Isaac and Rebekah, and the rest serves as a synagogue. Jews may enter the hall of Isaac and Rebekah on only ten days a year.[^wikipedia-cave-of-the-patriarchs]",
+        "On Tel Rumeida stand the excavated town walls and the old building known as Deir al-Arba'in, which holds the tombs called those of Jesse and Ruth.[^wikipedia-tel-rumeida] North of town, the walls of Herod's enclosure at Mamre still stand.[^wikipedia-mamre]"
+      ],
+      "daily-life": [
+        "Hebron has long fed its pilgrims. The “Table of Abraham,” a free kitchen at the shrine, was described in the Middle Ages and still runs today as the Takiat Ibrahim, feeding thousands in Ramadan.[^wikipedia-hebron]",
+        "The town lived by its vines and crafts. It exported dibse, a grape sugar, and its blown glass, made with minerals carried up from the Dead Sea, was sold as far as Egypt; in 1808 about 150 people worked at 26 kilns.[^wikipedia-hebron] Grapes, figs, pottery and stone work still mark its trades.[^wikipedia-hebron]"
+      ],
+      "archaeology": [
+        "Philip Hammond dug Tel Rumeida from 1964 to 1966, and after 1967 Avi Ofer led the Judean Hill Country Expedition there.[^wikipedia-tel-rumeida] The Israel Antiquities Authority dug again from 2014, on plots owned by Jews beside Palestinian homes; the dig has been criticised as serving the settlement, and Palestinian officials say Roman and Islamic finds were removed.[^wikipedia-tel-rumeida]",
+        "The caves under the tomb have hardly been studied. In 1968 a thin 13-year-old girl was lowered through a narrow shaft to photograph the passage, and in 1981 pottery was taken from the caves that a 2020 study dated to the 8th century BC.[^wikipedia-cave-of-the-patriarchs]"
+      ],
+      "visiting": [
+        "The Cave of the Patriarchs is open to visitors through separate Muslim and Jewish entrances, under Israeli army checkpoints.[^wikipedia-cave-of-the-patriarchs] The old markets and lanes of the Old City, the Oak of Abraham with its Russian Orthodox monastery of 1925, and Ramat el-Khalil, the site of Mamre, lie nearby.[^wikipedia-hebron][^wikipedia-mamre] Movement in H2 is tightly controlled, so check local advice first.[^wikipedia-hebron]"
+      ]
+    },
+    "hover": {
+      "today": "al-Khalil, southern West Bank",
+      "events": "Machpelah; David anointed king"
+    },
+    "eras": {
+      "patriarchs": "Abraham at Mamre; Sarah's tomb",
+      "exodus": "Anak's sons; the spies' grapes",
+      "conquest-judges": "Caleb's share; city of refuge",
+      "kingdom": "David's capital for 7½ years",
+      "divided-kingdom": "Fortified by Rehoboam",
+      "exile": "Destroyed; Edomites settle",
+      "return": "Judah's villages; Maccabees",
+      "jesus": "Herod's wall over the tomb",
+      "early-church": "Laid waste in the Jewish revolt",
+      "after-the-bible": "al-Khalil, split H1 and H2"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~30 km",
+          "label": "south of Jerusalem",
+          "source": "wikipedia-hebron"
+        },
+        {
+          "value": "201,063",
+          "label": "people in the city, 2017",
+          "source": "wikipedia-hebron"
+        },
+        {
+          "value": "2017",
+          "label": "Old City listed by UNESCO",
+          "source": "wikipedia-hebron"
+        }
+      ],
+      "history": [
+        {
+          "value": "~3500 BC",
+          "label": "first settlement on Tel Rumeida",
+          "source": "wikipedia-tel-rumeida"
+        }
+      ],
+      "stood": [
+        {
+          "value": "~2 m",
+          "label": "thickness of Herod's walls",
+          "source": "wikipedia-cave-of-the-patriarchs"
+        },
+        {
+          "value": "81%",
+          "label": "of the tomb building held by the waqf",
+          "source": "wikipedia-cave-of-the-patriarchs"
+        }
+      ],
+      "size": [
+        {
+          "value": "~30 dunams",
+          "label": "walled area of the Early Bronze town",
+          "source": "wikipedia-tel-rumeida"
+        },
+        {
+          "value": "60%",
+          "label": "of the West Bank's stone and marble",
+          "source": "wikipedia-hebron"
+        }
+      ],
+      "setting": [
+        {
+          "value": "930 m",
+          "label": "above sea level",
+          "source": "wikipedia-hebron"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "Both names mean much the same thing. Hebron may come from a root for “alliance” or “friend,” and the Arabic al-Khalil, “the Friend,” is Abraham's title.[^wikipedia-hebron]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Kiriath-arba means “city of four.” Joshua 14:15 says it was named after Arba, “the greatest man among the Anakim,” but a Talmud rabbi read it as the city of four couples: Adam and Eve, Abraham and Sarah, Isaac and Rebekah, Jacob and Leah.[^wikipedia-cave-of-the-patriarchs]"
+      },
+      "stood": {
+        "kind": "in-dispute",
+        "text": "Is this the cave Abraham bought? Three faiths have honoured it for many centuries and pottery inside goes back to the 8th century BC, but historians cannot test the patriarch stories, and when the site was first honoured is unknown.[^wikipedia-cave-of-the-patriarchs]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Was Hebron a city when the spies came? Detlef Jericke sees no major Late Bronze town, while Jeffrey Chadwick reads the same hill as a thriving city behind its old walls.[^wikipedia-tel-rumeida]"
+      }
+    }
+  }
 }
