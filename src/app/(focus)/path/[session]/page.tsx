@@ -10,6 +10,8 @@ import { DropCapParagraph, splitDropCap } from "@/components/myrtle/drop-cap";
 import { ProseText } from "@/components/myrtle/prose-text";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
 import { EntityChip } from "@/components/myrtle/entity-chip";
+import { Portrait } from "@/components/myrtle/portrait";
+import { glossaryKey } from "@/lib/glossary";
 import { IdeaCards, IdeaFurther } from "@/components/myrtle/idea-cards";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import { PassageReader } from "@/components/myrtle/passage-reader";
@@ -502,18 +504,38 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             content: fact ? (
               <FactSpotlight view={factView(fact)} />
             ) : (
-              <div>
-                <p className="type-kicker text-ink">
-                  {entityView!.kind === "theme"
-                    ? "A theme to follow"
-                    : `A ${entityView!.kind} to know`}
-                </p>
-                <p className="mt-(--space-2) font-reading text-lg leading-relaxed">
-                  {entityView!.summary}
-                </p>
-                <p className="mt-(--space-3)">
-                  <EntityChip entity={entityView!} size="sm" />
-                </p>
+              <div className="flex flex-col items-center gap-(--space-6) text-center sm:flex-row sm:items-start sm:text-left">
+                <Link
+                  href={`/glossary/${glossaryKey(entityView!.kind, entityView!.id)}`}
+                  aria-label={`${entityView!.name}: the full sheet`}
+                  className="shrink-0 rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+                >
+                  <Portrait
+                    id={entityView!.portrait ?? ""}
+                    alt={entityView!.portrait ? "" : entityView!.name}
+                    size={152}
+                    kind={entityView!.kind}
+                    accentRing
+                  />
+                </Link>
+                <div className="min-w-0">
+                  <p className="type-kicker text-ink">
+                    {entityView!.kind === "theme"
+                      ? "A theme to follow"
+                      : `A ${entityView!.kind} to know`}
+                  </p>
+                  <p className="mt-(--space-2) font-reading text-lg leading-relaxed">
+                    {entityView!.summary}
+                  </p>
+                  <p className="mt-(--space-3)">
+                    <Link
+                      href={`/glossary/${glossaryKey(entityView!.kind, entityView!.id)}`}
+                      className="type-ui-label text-ink link-underline"
+                    >
+                      Read the full sheet
+                    </Link>
+                  </p>
+                </div>
               </div>
             ),
           },
