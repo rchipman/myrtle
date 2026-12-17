@@ -1,9 +1,14 @@
 {
   "content/books/1-peter/book.json#0dba4163e6": {
     "sentence": "Eusebius, about 325, said the first letter of Peter was accepted as genuine and used freely by the ancient elders.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "fixed",
-    "sources": ["eusebius-church-history-3", "wikipedia-saint-peter"],
+    "sources": [
+      "eusebius-church-history-3",
+      "wikipedia-saint-peter"
+    ],
     "note": "Text unchanged. CH 3.3 (New Advent): 'One epistle of Peter, that called the first, is acknowledged as genuine. And this the ancient elders used freely in their own writings'. No source in reach gave 'about 325'; added wikipedia-saint-peter, which has 'The early Church historian Eusebius (c. 325)'.",
     "verified": {
       "ok": true,
@@ -12,14 +17,20 @@
   },
   "content/books/1-peter/book.json#5f96481892": {
     "sentence": "They point to its educated Greek and its likeness to Paul's letters, and Bart Ehrman holds that Peter did not write it.",
-    "names": ["Ehrman"],
+    "names": [
+      "Ehrman"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-first-epistle-of-peter"],
+    "sources": [
+      "wikipedia-first-epistle-of-peter"
+    ],
     "note": "Wikipedia: writer had 'an advanced knowledge of the Greek language'; others see dependence on the Pauline epistles; 'some scholars such as Bart D. Ehrman are convinced that the language, dating, literary style, and structure... make it implausible... written by Peter'."
   },
   "content/books/1-peter/book.json#9a817879ef": {
     "sentence": "Polycarp of Smyrna was already quoting it in the first half of the 100s.",
-    "names": ["Polycarp"],
+    "names": [
+      "Polycarp"
+    ],
     "verdict": "fixed",
     "sources": [
       "polycarp-to-the-philippians",
@@ -33,56 +44,86 @@
   },
   "content/books/1-peter/ideas/clothed-in-humility.json#28c9d5eaa5": {
     "sentence": "Young men are to submit to their elders, and everyone is to put on humility like a garment.",
-    "names": ["Young"],
+    "names": [
+      "Young"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "'Elders' here are church elders in 1 Pet 5:5, not a writer."
   },
   "content/books/1-peter/ideas/clothed-in-humility.json#29ed075de5": {
     "sentence": "Eusebius, about 325, passed on a report that Peter wrote from Rome and called the city Babylon by a figure.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2", "wikipedia-saint-peter"],
+    "sources": [
+      "eusebius-church-history-2",
+      "wikipedia-saint-peter"
+    ],
     "note": "Same CH 2.15 passage; Wikipedia Saint Peter dates Eusebius c. 325."
   },
   "content/books/1-peter/ideas/clothed-in-humility.json#c65db674b0": {
     "sentence": "Eusebius, writing about 325, passed on an older report that Peter wrote this letter in Rome, calling the city Babylon “by a figure.”",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2", "wikipedia-saint-peter"],
+    "sources": [
+      "eusebius-church-history-2",
+      "wikipedia-saint-peter"
+    ],
     "note": "CH 2.15: Clement, with Papias agreeing, says Peter wrote the first epistle in Rome, 'when he calls the city, by a figure, Babylon'; Wikipedia Saint Peter: 'Eusebius (c. 325)'."
   },
   "content/books/1-peter/ideas/doing-good-among-outsiders.json#2914ac8e64": {
     "sentence": "Around the same years, the Roman teacher Musonius Rufus argued that women should study philosophy too, and he honored marriage as the root of family life.",
-    "names": ["Rufus"],
+    "names": [
+      "Rufus"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-musonius-rufus"],
+    "sources": [
+      "wikipedia-musonius-rufus"
+    ],
     "note": "Wikipedia Musonius Rufus: 1st-century Stoic teaching in Rome under Nero; discourse 'That Women Too Should Study Philosophy'; regards marriage 'as the principle of the family and state'; banished to Gyaros (65 AD) on a charge over the Pisonian conspiracy."
   },
   "content/books/1-peter/ideas/doing-good-among-outsiders.json#8cb2a58ef5": {
     "sentence": "Musonius Rufus, a Stoic teacher, argued that women should study philosophy and was exiled to the island of Gyaros in 65.",
-    "names": ["Rufus"],
+    "names": [
+      "Rufus"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-musonius-rufus"],
+    "sources": [
+      "wikipedia-musonius-rufus"
+    ],
     "note": "Wikipedia: Roman Stoic philosopher; 'That Women Too Should Study Philosophy'; 'banished to the island of Gyaros (65 AD)'."
   },
   "content/books/1-peter/ideas/suffering-like-christ.json#426bb60b9a": {
     "sentence": "Polycarp's letter to the Philippians echoes 1 Peter 2:22 and 2:24 in describing Christ.",
-    "names": ["Polycarp"],
+    "names": [
+      "Polycarp"
+    ],
     "verdict": "ok",
-    "sources": ["polycarp-to-the-philippians"],
+    "sources": [
+      "polycarp-to-the-philippians"
+    ],
     "note": "Polycarp, Philippians ch. 8 (New Advent): Christ 'who bore our sins in His own body on the tree, 1 Peter 2:24 who did no sin, neither was guile found in His mouth, 1 Peter 2:22'."
   },
   "content/books/1-peter/ideas/suffering-like-christ.json#56189a1e73": {
     "sentence": "The name Christian appears in Acts 11:26, Acts 26:28 and 1 Peter 4:16, and was also used by Roman writers such as Tacitus and Pliny.",
-    "names": ["Tacitus"],
+    "names": [
+      "Tacitus"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-christians"],
+    "sources": [
+      "wikipedia-christians"
+    ],
     "note": "Wikipedia Christians: the term in Acts 11:26 and in Pliny and Tacitus ('commonly called Christians')."
   },
   "content/books/1-peter/ideas/suffering-like-christ.json#5bc7bf52a6": {
     "sentence": "Polycarp, bishop of Smyrna, wrote to the church at Philippi in the first half of the 100s. He describes Jesus as the one “who bore our sins in His own body on the tree,” who did no sin and in whose mouth no deceit was found.",
-    "names": ["Polycarp"],
+    "names": [
+      "Polycarp"
+    ],
     "verdict": "fixed",
     "sources": [
       "polycarp-to-the-philippians",
@@ -96,70 +137,110 @@
   },
   "content/books/1-peter/ideas/suffering-like-christ.json#d560fd5ce9": {
     "sentence": "Roman writers such as Tacitus and Pliny used it too.",
-    "names": ["Tacitus"],
+    "names": [
+      "Tacitus"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-christians"],
+    "sources": [
+      "wikipedia-christians"
+    ],
     "note": "Wikipedia Christians: earliest non-Christian uses of the term include 'Pliny the Younger in correspondence with Trajan; and Tacitus' (Annals)."
   },
   "content/books/1-peter/ideas/the-spirits-in-prison.json#1f622428eb": {
     "sentence": "Jarvis Williams holds this reading today and points to 1 Enoch for support.",
-    "names": ["Williams"],
+    "names": [
+      "Williams"
+    ],
     "verdict": "ok",
-    "sources": ["williams-sbts-1-peter-3-19"],
+    "sources": [
+      "williams-sbts-1-peter-3-19"
+    ],
     "note": "Williams (SBTS): Christ's proclamation in 3:19 was 'a proclamation of judgment and death to the fallen angels from Gen 6:1-8. First Enoch 12:4-5 strengthens this interpretation'."
   },
   "content/books/1-peter/ideas/the-spirits-in-prison.json#2bad474ce6": {
     "sentence": "Augustine wrote to his friend Evodius in 414 that this passage was “wont to perplex me most seriously.”",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-letter-164"],
+    "sources": [
+      "augustine-letter-164"
+    ],
     "note": "New Advent Letter 164 (A.D. 414) to Evodius: the question from Peter's epistle 'is wont to perplex me most seriously'."
   },
   "content/books/1-peter/ideas/the-spirits-in-prison.json#359d986b34": {
     "sentence": "The line about Christ's descent first appears in the creed of Aquileia recorded by Rufinus, who died in 411.",
-    "names": ["Aquileia"],
+    "names": [
+      "Aquileia"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-apostles-creed"],
+    "sources": [
+      "wikipedia-apostles-creed"
+    ],
     "note": "Wikipedia Apostles' Creed: 'he descended into hell'... 'first appeared in one of the two versions of Rufinus (d. 411), the Creed of Aquileia'."
   },
   "content/books/1-peter/ideas/the-spirits-in-prison.json#4cd5f98d89": {
     "sentence": "Augustine, in a letter of 414, held that Christ in the Spirit preached through Noah to the people of his own day.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-letter-164", "wikipedia-spirits-in-prison"],
+    "sources": [
+      "augustine-letter-164",
+      "wikipedia-spirits-in-prison"
+    ],
     "note": "Letter 164 (A.D. 414); Wikipedia Spirits in prison: per Augustine the spirits are Noah's unbelieving contemporaries, 'to whom the spirit of Christ in Noah preached'."
   },
   "content/books/1-peter/ideas/the-spirits-in-prison.json#853cc67e2f": {
     "sentence": "Catholic, Orthodox and Lutheran teaching holds that God gives new birth in baptism, and Martin Luther affirmed this.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-baptismal-regeneration"],
+    "sources": [
+      "wikipedia-baptismal-regeneration"
+    ],
     "note": "Wikipedia: held by Roman Catholic, Lutheran, Eastern Orthodox traditions; 'baptismal regeneration was denied by Huldrych Zwingli, but was affirmed by Martin Luther'."
   },
   "content/books/1-peter/ideas/the-spirits-in-prison.json#e00ae29f13": {
     "sentence": "Thomas Aquinas followed this reading.",
-    "names": ["Aquinas"],
+    "names": [
+      "Aquinas"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-spirits-in-prison"],
+    "sources": [
+      "wikipedia-spirits-in-prison"
+    ],
     "note": "Wikipedia: 'View 1. Augustinian interpretation. This is also found in Thomas Aquinas' Summa Theologica (3,52,2)'."
   },
   "content/books/1-peter/map.json#2a525b40f8": {
     "sentence": "Most readers since Eusebius take Babylon as a code name for Rome, where tradition says Peter died.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2", "wikipedia-saint-peter"],
+    "sources": [
+      "eusebius-church-history-2",
+      "wikipedia-saint-peter"
+    ],
     "note": "Map entries carry no sources field. CH 2.15: Peter wrote in Rome, calling the city 'by a figure, Babylon'; Wikipedia Saint Peter: 'Babylon' has been held a coded reference to Rome; Eusebius records Peter wrote from Rome. Same claim is cited in reception entry eusebius-babylon-is-rome."
   },
   "content/books/1-peter/reception.json#0274416a4f": {
     "sentence": "Thomas Aquinas later followed this reading.",
-    "names": ["Aquinas"],
+    "names": [
+      "Aquinas"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-spirits-in-prison"],
+    "sources": [
+      "wikipedia-spirits-in-prison"
+    ],
     "note": "Wikipedia: Augustinian interpretation 'also found in Thomas Aquinas' Summa Theologica (3,52,2)'."
   },
   "content/books/1-peter/reception.json#0ba849ded1": {
     "sentence": "Polycarp, bishop of Smyrna, wrote to the church at Philippi in the first half of the 100s.",
-    "names": ["Polycarp"],
+    "names": [
+      "Polycarp"
+    ],
     "verdict": "fixed",
     "sources": [
       "polycarp-to-the-philippians",
@@ -173,65 +254,103 @@
   },
   "content/books/1-peter/reception.json#0c3a745f9d": {
     "sentence": "Augustine admitted the passage troubled him.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-letter-164"],
+    "sources": [
+      "augustine-letter-164"
+    ],
     "note": "Letter 164: 'wont to perplex me most seriously'."
   },
   "content/books/1-peter/reception.json#584bb76916": {
     "sentence": "Augustine of Hippo",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-letter-164"],
+    "sources": [
+      "augustine-letter-164"
+    ],
     "note": "Heading."
   },
   "content/books/1-peter/reception.json#633e034079": {
     "sentence": "Eusebius passed on a report from Clement of Alexandria and Papias that Peter wrote this letter in Rome and called the city Babylon.",
-    "names": ["Eusebius", "Clement"],
+    "names": [
+      "Eusebius",
+      "Clement"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2"],
+    "sources": [
+      "eusebius-church-history-2"
+    ],
     "note": "CH 2.15: Clement 'and with him agrees the bishop of Hierapolis named Papias'; Peter wrote the first epistle in Rome, calling the city Babylon."
   },
   "content/books/1-peter/reception.json#7ff7379934": {
     "sentence": "Martin Luther",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-luthers-canon"],
+    "sources": [
+      "wikipedia-luthers-canon"
+    ],
     "note": "Heading."
   },
   "content/books/1-peter/reception.json#8ca70a4015": {
     "sentence": "When Eusebius sorted the books that churches read, he set 1 Peter among those accepted by all.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-3"],
+    "sources": [
+      "eusebius-church-history-3"
+    ],
     "note": "CH 3.3: first epistle of Peter 'acknowledged as genuine... an undisputed work'; the second 'does not belong to the canon'."
   },
   "content/books/1-peter/reception.json#bb9d61e410": {
     "sentence": "Calvin kept the creed's line about the descent but read it as part of Christ's suffering for us.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-harrowing-of-hell"],
+    "sources": [
+      "wikipedia-harrowing-of-hell"
+    ],
     "note": "Wikipedia Harrowing of Hell, Calvinism: Calvin says if the article is left out 'much of the benefit of Christ's death will be lost'; he 'strongly opposed the notion that Christ freed prisoners, as opposed to traveling to Hell as part of completing his sufferings'."
   },
   "content/books/1-peter/reception.json#c2574eed35": {
     "sentence": "Eusebius of Caesarea",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2", "eusebius-church-history-3"],
+    "sources": [
+      "eusebius-church-history-2",
+      "eusebius-church-history-3"
+    ],
     "note": "Heading."
   },
   "content/books/1-peter/reception.json#ceaf8e0103": {
     "sentence": "Polycarp of Smyrna",
-    "names": ["Polycarp"],
+    "names": [
+      "Polycarp"
+    ],
     "verdict": "ok",
-    "sources": ["polycarp-to-the-philippians"],
+    "sources": [
+      "polycarp-to-the-philippians"
+    ],
     "note": "Heading."
   },
   "content/books/1-peter/reception.json#d02ffbea34": {
     "sentence": "Luther wrote a preface for his German New Testament.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-luthers-canon"],
+    "sources": [
+      "wikipedia-luthers-canon"
+    ],
     "note": "Verifier failed the earlier wording: the page never calls the preface short and says 'St. Peter's Epistle', not 1 Peter. Dropped 'short'; the list now reads 'John's Gospel, Paul's letters and Peter's letter'; last sentence 'they show Christ and teach all that a Christian needs to know' matches the quoted 1522 preface ('these are the books which show to thee Christ, and teach everything that is necessary').",
     "verified": {
       "ok": true,
@@ -240,9 +359,13 @@
   },
   "content/books/1-peter/reception.json#dadd419346": {
     "sentence": "John Calvin",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-harrowing-of-hell"],
+    "sources": [
+      "wikipedia-harrowing-of-hell"
+    ],
     "note": "Heading."
   }
 }
