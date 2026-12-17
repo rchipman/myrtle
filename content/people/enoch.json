@@ -17,28 +17,177 @@
     {
       "text": "Enoch, the son of Jared and father of Methuselah, walked with God; then he was no more, because God took him.",
       "certainty": "scripture",
-      "refs": ["Gen 5:18-24"]
+      "refs": ["Gen 5:18-24"],
+      "section": "story"
     },
     {
       "text": "Hebrews says that by faith Enoch was taken up so that he did not see death, because he pleased God.",
       "certainty": "scripture",
-      "refs": ["Heb 11:5"]
+      "refs": ["Heb 11:5"],
+      "section": "later"
     },
     {
       "text": "The letter of Jude quotes a prophecy of Enoch. It matches a passage in 1 Enoch, a book outside most Bibles that the Ethiopian Orthodox Church counts as Scripture.",
       "certainty": "consensus",
       "refs": ["Jude 14-15"],
-      "sources": ["wikipedia-enoch"]
+      "sources": ["wikipedia-enoch"],
+      "section": "words"
     },
     {
       "text": "Many Muslims identify Enoch with the prophet Idris, and Latter-day Saints remember him as the founder of a city called Zion.",
       "certainty": "tradition",
-      "sources": ["wikipedia-enoch"]
+      "sources": ["wikipedia-enoch"],
+      "section": "outside"
+    },
+    {
+      "text": "Did Enoch die? Genesis says only that he “was no more, because God had taken him away.”",
+      "certainty": "debated",
+      "refs": ["Gen 5:24", "Heb 11:5"],
+      "sources": ["wikipedia-enoch"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "Taken without dying",
+          "text": "Hebrews says he was taken up so that he did not see death, and Sirach says he was taken into paradise; most Christian readers follow this.",
+          "sources": ["wikipedia-enoch", "wikipedia-hebrews-11"]
+        },
+        {
+          "label": "Died early",
+          "text": "Rashi, drawing on the midrash Genesis Rabbah, reads it that God took Enoch before his time, so that he died before he could turn to evil.",
+          "sources": ["wikipedia-enoch"]
+        }
+      ]
+    },
+    {
+      "text": "Jude quotes words of Enoch that closely match 1 Enoch 1:9. What that says about the book is debated.",
+      "certainty": "debated",
+      "refs": ["Jude 14-15"],
+      "sources": ["wikipedia-book-of-enoch", "wikipedia-epistle-of-jude"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Quoted, not made Scripture",
+          "text": "Most churches and Jewish traditions do not count 1 Enoch as Scripture, and read Jude as quoting a well-known book for one true saying, as Paul quotes Greek poets.",
+          "sources": ["wikipedia-book-of-enoch"]
+        },
+        {
+          "label": "Scripture",
+          "text": "The Ethiopian and Eritrean Orthodox Tewahedo churches and the Beta Israel count 1 Enoch in their Bibles, and Tertullian treated it as Scripture about AD 200.",
+          "sources": ["wikipedia-book-of-enoch"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 5:18-24", "Heb 11:5", "Jude 14-15"],
-    "people": ["noah"]
+    "passages": [
+      "Gen 5:18-24",
+      "1Chr 1:3",
+      "Luke 3:37",
+      "Heb 11:5-6",
+      "Jude 14-15"
+    ],
+    "people": ["noah", "adam", "cain", "elijah", "jude"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Enoch lived in the time before the flood, the seventh in the line from Adam. Genesis gives him only a few lines, but they are unusual ones: he “walked with God,” and instead of dying “he was no more, because God had taken him away” (Genesis 5:24). He was the father of Methuselah and the great-grandfather of Noah. Hebrews names him as a man of faith who pleased God, and Jude quotes a prophecy in his name.[^wikipedia-enoch]"
+      ],
+      "when-where": [
+        "Genesis places Enoch in the generations between Adam and the flood and gives no place for him (Genesis 5:18-24). The Bible gives no calendar date, and the long lifespans of Genesis 5 cannot be fixed to a year in history. Read straight through, the numbers of the Hebrew text put his taking 57 years after Adam's death and 69 years before Noah's birth.[^wikipedia-enoch]",
+        "He is not the only Enoch in Genesis. Cain also had a son named Enoch, and Cain named a city after him (Genesis 4:17). That Enoch belongs to Cain's line; this sheet is about the Enoch of Seth's line, the son of Jared.[^wikipedia-enoch]"
+      ],
+      "family": [
+        "His father was Jared, who was 162 years old when Enoch was born (Genesis 5:18). Enoch was 65 when his son Methuselah was born, and he “had other sons and daughters” (Genesis 5:21-22). Through Methuselah and his son Lamech, Enoch was the great-grandfather of Noah (Genesis 5:25-29).",
+        "The meaning of the name is uncertain. Philo of Alexandria read it as “your grace,” Jerome as “dedicated,” and modern scholars have suggested “follower,” “inaugurated” or “wise.”[^wikipedia-enoch]"
+      ],
+      "role": [
+        "Genesis gives Enoch no office. He is one of the ten fathers in the line from Adam to Noah, and he stands out for one thing: his walk with God (Genesis 5:22, 24).[^wikipedia-enoch]",
+        "Later writers gave him larger roles. Jude calls him a man who “prophesied” (Jude 14). Jewish writings of the Second Temple period made him a scribe who saw the secrets of heaven, and the Aramaic Targum Pseudo-Jonathan calls him the “Great scribe.” Many Muslims know him as the prophet Idris.[^wikipedia-enoch][^wikipedia-idris]"
+      ],
+      "story": [
+        "Enoch was born to Jared (Genesis 5:18). At 65 he became the father of Methuselah (Genesis 5:21).",
+        "After Methuselah was born, “Enoch walked with God 300 years and had other sons and daughters” (Genesis 5:22). The walk with God went on beside an ordinary family life.",
+        "“So Enoch lived a total of 365 years” (Genesis 5:23). That is far shorter than the hundreds of years given to the other men of the chapter.[^wikipedia-enoch]",
+        "Then the pattern of the chapter breaks. Eight times Genesis 5 closes a life with the words “and then he died.” Of Enoch it says instead, “Enoch walked with God, and then he was no more, because God had taken him away” (Genesis 5:24). The Greek Septuagint renders “taken” with a verb that means to move from one place to another.[^wikipedia-enoch]"
+      ],
+      "words": [
+        "Genesis records no words of Enoch. The only words the Bible gives him come in Jude, which says that “Enoch, the seventh from Adam, also prophesied about them: ‘Behold, the Lord is coming with myriads of His holy ones to execute judgment on everyone’” (Jude 14-15).",
+        "Most scholars trace this saying to 1 Enoch 1:9, a book written centuries after Genesis and outside most Bibles. The same passage survives in Greek, in Ge'ez, and in Aramaic among the Dead Sea Scrolls.[^wikipedia-enoch][^wikipedia-book-of-enoch]"
+      ],
+      "character": [
+        "The text says little about Enoch, and what it does say is all praise. Twice Genesis says he “walked with God” (Genesis 5:22, 24), words it uses again only of Noah (Genesis 6:9). Hebrews adds that “he was commended as one who pleased God” (Hebrews 11:5), and draws the lesson that “without faith it is impossible to please God” (Hebrews 11:6).",
+        "Not every reader was so sure. Rashi, following the midrash Genesis Rabbah, says Enoch “could easily be swayed to return to do evil,” so God took him early.[^wikipedia-enoch] Christian writers from Justin Martyr and Irenaeus on spoke of him with honor.[^wikipedia-enoch]"
+      ],
+      "end": [
+        "Genesis does not say that Enoch died. It says “he was no more, because God had taken him away” (Genesis 5:24). The Hebrew Bible tells of one other person taken from the earth without a death: Elijah, who “went up into heaven in a whirlwind” (2 Kings 2:11).",
+        "Hebrews reads Genesis to mean he was spared death: “By faith Enoch was taken up so that he did not see death” (Hebrews 11:5). Sirach says he “was translated into paradise.” Some rabbis read the same words as an early death. The question is marked debated below.[^wikipedia-enoch]"
+      ],
+      "later": [
+        "Enoch appears in the family list of 1 Chronicles (1 Chronicles 1:3) and in Luke's family tree of Jesus, “the son of Enoch, the son of Jared” (Luke 3:37).",
+        "Hebrews puts him second in its roll of faith, after Abel (Hebrews 11:5).[^wikipedia-hebrews-11] Jude quotes his prophecy against the ungodly teachers of its own day (Jude 14-15).[^wikipedia-epistle-of-jude]"
+      ],
+      "outside": [
+        "Enoch became one of the great figures of Jewish writing between the Testaments. The book now called 1 Enoch, written in Hebrew or Aramaic and kept whole only in Ge'ez, was built up over several centuries; its oldest parts are usually dated to about 300 to 200 BC.[^wikipedia-book-of-enoch] Aramaic copies were found among the Dead Sea Scrolls, though none of its Book of Parables (chapters 37 to 71).[^wikipedia-book-of-enoch] Its astronomy section describes a year of 364 days.[^wikipedia-book-of-enoch]",
+        "The Ethiopian and Eritrean Orthodox Tewahedo churches and the Ethiopian Jewish community, the Beta Israel, count 1 Enoch as Scripture; most other churches and Jewish traditions do not.[^wikipedia-book-of-enoch] Europe knew it mainly by report until James Bruce brought three Ge'ez copies home from Ethiopia in 1773; Richard Laurence published the first English translation in 1821.[^wikipedia-book-of-enoch]",
+        "Other books grew around him: 2 Enoch, kept in Old Church Slavonic and usually dated to the first century AD, and 3 Enoch, a Hebrew work of about the fifth century AD that makes Enoch the angel Metatron.[^wikipedia-enoch] The book of Sirach praises him as a man who pleased God and was taken into paradise.[^wikipedia-enoch] Jubilees makes him the first man the angels taught to write, who wrote down the secrets of the stars and the ages.[^wikipedia-book-of-jubilees]",
+        "In Islam most identify Enoch with Idris, whom the Qur'an calls a truthful man and a prophet whom God raised “to an exalted place” (sura 19); some modern scholars question the identification.[^wikipedia-idris] Latter-day Saints remember Enoch as the founder of a city called Zion whose people were taken from the earth.[^wikipedia-enoch]"
+      ],
+      "art": [
+        "Christians in the Catholic, Eastern Orthodox and Oriental Orthodox churches honor Enoch as a saint.[^wikipedia-enoch] Because he and Elijah were both taken up alive, some church fathers, John of Damascus among them, took them to be the two witnesses of Revelation 11, and painters often paired them; a seventeenth-century icon of Elijah and Enoch hangs in the Historic Museum in Sanok, Poland.[^wikipedia-enoch]",
+        "William Blake made a lithograph of Enoch in 1807. Gerard Hoet's Bible pictures of 1728 include him. An old Ethiopian book, Gunda Gunde 151, shows him as a scribe.[^wikipedia-enoch]"
+      ],
+      "questions": [
+        "What might it mean to “walk with God” while raising a family, as Enoch did?",
+        "Did Enoch die, or was he taken without dying?",
+        "Why would Jude quote a book that most Bibles do not include?"
+      ]
+    },
+    "hover": {
+      "role": "Walked with God; God took him",
+      "when-where": "Before the flood; seventh from Adam",
+      "story": "Taken by God at 365 years"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "365 years",
+          "label": "Enoch's whole life, the shortest in Genesis 5",
+          "source": "wikipedia-enoch"
+        },
+        {
+          "value": "300 years",
+          "label": "his walk with God after Methuselah's birth",
+          "source": "wikipedia-enoch"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1773",
+          "label": "James Bruce brings 1 Enoch to Europe",
+          "source": "wikipedia-book-of-enoch"
+        },
+        {
+          "value": "364 days",
+          "label": "the year in 1 Enoch's astronomy book",
+          "source": "wikipedia-book-of-enoch"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Eight times Genesis 5 closes a life with “and then he died.” Enoch's is the one life in the chapter's list of fathers before Noah that ends another way: “he was no more, because God had taken him away” (Genesis 5:24).[^wikipedia-enoch]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "Hebrews says Enoch was taken up “so that he did not see death” (Hebrews 11:5). Rashi, following Genesis Rabbah, read the same verse as God taking him early, before he could turn to evil.[^wikipedia-enoch]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Ethiopian and Eritrean Orthodox Tewahedo churches keep 1 Enoch in their Bible. The rest of the world knew it mostly by report until James Bruce brought copies from Ethiopia in 1773.[^wikipedia-book-of-enoch]"
+      }
+    }
+  }
 }
