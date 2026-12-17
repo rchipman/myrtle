@@ -25,11 +25,243 @@
       "text": "He led an armed crowd to Jesus and identified him with a kiss.",
       "certainty": "scripture",
       "refs": ["Mark 14:43-46"]
+    },
+    {
+      "text": "Judas is named last in every list of the Twelve, each time with a note that he betrayed Jesus.",
+      "certainty": "scripture",
+      "refs": ["Matt 10:4", "Mark 3:19", "Luke 6:16"],
+      "section": "role"
+    },
+    {
+      "text": "John says Judas kept the disciples' money bag and took from it.",
+      "certainty": "scripture",
+      "refs": ["John 12:6", "John 13:29"],
+      "section": "role"
+    },
+    {
+      "text": "John calls Judas the son of Simon Iscariot.",
+      "certainty": "scripture",
+      "refs": ["John 6:71", "John 13:26"],
+      "section": "family"
+    },
+    {
+      "text": "Matthew says the chief priests set out thirty pieces of silver for Judas.",
+      "certainty": "scripture",
+      "refs": ["Matt 26:14-16"],
+      "section": "story"
+    },
+    {
+      "text": "At the Last Supper Jesus said one of the Twelve would betray him, and Judas went out into the night.",
+      "certainty": "scripture",
+      "refs": ["Matt 26:20-25", "John 13:21-30"],
+      "section": "story"
+    },
+    {
+      "text": "Peter told the believers a replacement was needed for Judas, and the lot fell to Matthias.",
+      "certainty": "scripture",
+      "refs": ["Acts 1:15-26"],
+      "section": "later"
+    },
+    {
+      "text": "What the name Iscariot means is uncertain.",
+      "certainty": "debated",
+      "sources": ["wikipedia-judas-iscariot"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "A man from Kerioth",
+          "text": "The most common reading takes Iscariot from Hebrew for “man of Kerioth,” a town name, which would make Judas a Judean.",
+          "sources": ["wikipedia-judas-iscariot"]
+        },
+        {
+          "label": "Another meaning",
+          "text": "Others link it to sicarius, a Latin word for a dagger-carrying rebel, or to Aramaic words for “liar” or “to hand over.” Many scholars find these less likely.",
+          "sources": ["wikipedia-judas-iscariot"]
+        }
+      ]
+    },
+    {
+      "text": "The Gospels give different reasons for what Judas did, and readers still weigh them.",
+      "certainty": "debated",
+      "sources": ["wikipedia-judas-iscariot"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "Money",
+          "text": "Matthew has Judas ask what he will be paid, and John calls him a thief.",
+          "refs": ["Matt 26:15", "John 12:6"],
+          "sources": ["wikipedia-judas-iscariot"]
+        },
+        {
+          "label": "Satan's work",
+          "text": "Luke and John say Satan entered Judas before he acted.",
+          "refs": ["Luke 22:3", "John 13:27"],
+          "sources": ["wikipedia-judas-iscariot"]
+        },
+        {
+          "label": "Disappointment",
+          "text": "Some modern writers guess Judas hoped Jesus would lead a revolt against Rome, or thought he would escape arrest. The Gospels do not say this.",
+          "sources": ["wikipedia-judas-iscariot"]
+        }
+      ]
+    },
+    {
+      "text": "The New Testament gives two accounts of Judas's death, and they are read in different ways.",
+      "certainty": "debated",
+      "refs": ["Matt 27:3-10", "Acts 1:18-19"],
+      "sources": ["wikipedia-judas-iscariot"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "The accounts fit together",
+          "text": "Since Augustine, some readers have combined them: Judas hanged himself, then fell, and the field bought with his money took his name.",
+          "sources": ["wikipedia-judas-iscariot"]
+        },
+        {
+          "label": "Two separate traditions",
+          "text": "Many scholars read Matthew and Acts as independent stories that disagree on who bought the field and how Judas died.",
+          "sources": ["wikipedia-judas-iscariot"]
+        }
+      ]
+    },
+    {
+      "text": "Most historians accept that Judas was a real follower of Jesus who handed him over.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-judas-iscariot"],
+      "section": "outside"
+    },
+    {
+      "text": "The Gospel of Judas is a Coptic text, probably copied in the 200s or 300s from a Greek original of the 100s. Scholars do not think it holds reliable history about Judas.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gospel-of-judas"],
+      "section": "outside"
+    },
+    {
+      "text": "Giotto painted The Kiss of Judas in about 1305, and Dante's Inferno places Judas in the lowest circle of hell.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-judas-iscariot"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Mark 14:10-11", "Mark 14:43-46"],
-    "people": ["jesus"]
+    "passages": [
+      "Matt 10:4",
+      "Matt 26:14-16",
+      "Matt 26:20-25",
+      "Matt 26:47-50",
+      "Matt 27:3-10",
+      "Mark 14:10-11",
+      "Mark 14:43-46",
+      "Luke 22:3-6",
+      "Luke 22:47-48",
+      "John 6:70-71",
+      "John 12:4-6",
+      "John 13:21-30",
+      "John 18:2-5",
+      "Acts 1:15-26"
+    ],
+    "people": [
+      "jesus",
+      "peter",
+      "caiaphas",
+      "mary-of-bethany",
+      "matthias",
+      "satan"
+    ],
+    "places": ["gethsemane", "jerusalem", "bethany"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Judas Iscariot was one of the Twelve, the disciples Jesus chose to be with him. He handed Jesus over to the chief priests and pointed him out with a kiss in the garden of Gethsemane. Soon after, full of regret, he died, and his name became a byword for a traitor.[^wikipedia-judas-iscariot]"
+      ],
+      "when-where": [
+        "Judas lived in the first century AD and followed Jesus in Galilee and Judea. His betrayal took place in Jerusalem at Passover, the week Jesus was crucified, probably in the year 30 or 33.[^wikipedia-judas-iscariot]",
+        "The name Iscariot is most often read as “man of Kerioth,” a town in southern Judea. If that is right, Judas may have been the only one of the Twelve not from Galilee, but the meaning is not certain.[^wikipedia-judas-iscariot]"
+      ],
+      "family": [
+        "John calls him “Judas, the son of Simon Iscariot” (John 6:71). Nothing else is said of his family. Judas was the Greek form of Judah, one of the most common Jewish names of the time, which is why the Gospels add “Iscariot” to tell him apart from another apostle, “Judas son of James” (Luke 6:16).[^wikipedia-judas-iscariot]"
+      ],
+      "role": [
+        "Judas was one of the Twelve. Every list puts him last and marks him at once as the betrayer: “Judas Iscariot, who betrayed Jesus” (Matthew 10:4).[^wikipedia-judas-iscariot]",
+        "John adds that Judas looked after the group's money bag, and that he used to take from it (John 12:6). At the Last Supper, some disciples thought Jesus was sending him out to buy food or to give to the poor (John 13:29)."
+      ],
+      "story": [
+        "Judas went to the chief priests and asked, “What are you willing to give me if I hand Him over to you?” They set out for him thirty pieces of silver, and from then on he looked for a chance to betray Jesus (Matthew 26:14-16).[^wikipedia-thirty-pieces-of-silver]",
+        "At the Passover meal, Jesus said one of them would betray him. Each disciple asked if it was him, and Judas said, “Surely not I, Rabbi?” Jesus answered, “You have said it yourself” (Matthew 26:25). In John, Jesus gave Judas a piece of bread and said, “What you are about to do, do quickly.” Then “Judas went out into the night” (John 13:27, 30).",
+        "Judas knew where Jesus often met with his disciples (John 18:2). That night he led an armed crowd into the garden of Gethsemane. The signal was a kiss: he said, “Greetings, Rabbi!” and kissed him, and the men arrested Jesus (Matthew 26:47-50).[^wikipedia-gethsemane]",
+        "When Judas saw that Jesus was condemned, he was filled with remorse. He took the silver back to the priests and said, “I have sinned by betraying innocent blood,” but they would not take it back. He threw the silver into the temple and left (Matthew 27:3-5)."
+      ],
+      "words": [
+        "Few of Judas's words are recorded, and most are about money or the betrayal. When Mary of Bethany poured costly perfume on Jesus's feet, Judas asked why it had not been sold for “three hundred denarii” and the money given to the poor. John says he did not really care about the poor (John 12:5-6).",
+        "His last recorded words are a confession: “I have sinned by betraying innocent blood” (Matthew 27:4). In Luke, Jesus speaks first in the garden: “Judas, are you betraying the Son of Man with a kiss?” (Luke 22:48)."
+      ],
+      "character": [
+        "The Gospels show Judas as trusted and close to Jesus. He kept the money, shared the meal and greeted Jesus as a friend. That closeness is what makes the betrayal so dark. Jesus even answered his kiss with “Friend, ... do what you came for” (Matthew 26:50).",
+        "Why he did it is not fully explained. Matthew points to money, John calls him a thief, and Luke and John say Satan entered him (Luke 22:3; John 13:27). His remorse afterward shows he was not simply cold. Later writers have guessed at other reasons, such as disappointment that Jesus did not lead a revolt.[^wikipedia-judas-iscariot]"
+      ],
+      "allies-rivals": [
+        "Judas's new allies for one night were the chief priests and elders, led by the high priest Caiaphas, who wanted to arrest Jesus quietly, away from the crowds (Matthew 26:3-5; Luke 22:6). After he regretted it, they answered, “What is that to us?” and told him, “You bear the responsibility.” (Matthew 27:4).",
+        "Among the Twelve, the disciple most often set beside him is Peter. Both failed Jesus on the same night, Peter by denying him three times. Peter wept and was restored; Judas did not come back."
+      ],
+      "end": [
+        "Matthew says Judas went away and hanged himself. The priests could not put “blood money” into the treasury, so they bought a potter's field as a burial place for foreigners, and it was called the Field of Blood (Matthew 27:5-8).",
+        "Acts tells it differently. There Judas bought a field with his reward and fell headlong there and died, and the people of Jerusalem called it Akeldama, “Field of Blood” (Acts 1:18-19). Readers have long tried to fit the two accounts together; many scholars think they come from separate traditions.[^wikipedia-judas-iscariot]"
+      ],
+      "later": [
+        "Matthew links the thirty pieces of silver to the prophets. He names Jeremiah, though the closest words are in Zechariah 11:12-13, where thirty pieces of silver are thrown “to the potter”. Readers since Jerome have noticed the puzzle.[^wikipedia-judas-iscariot]",
+        "Before the Holy Spirit came at Pentecost, Peter said that Judas “was one of our number and shared in this ministry” (Acts 1:17). The believers prayed and cast lots, and Matthias took his place among the Twelve (Acts 1:23-26).[^wikipedia-matthias]"
+      ],
+      "outside": [
+        "No record outside the New Testament names Judas from his own time. Most historians still accept that he was a real disciple who handed Jesus over, partly because early Christians would hardly have invented a traitor among the Twelve.[^wikipedia-judas-iscariot]",
+        "The Gospel of Judas, a Coptic text found in Egypt in the 1970s and published in English in 2006, shows Judas acting on Jesus's secret orders. It was probably copied in the 200s or 300s from a Greek work of the 100s. Scholars read it as a window on later beliefs, not as history about Judas himself.[^wikipedia-gospel-of-judas]"
+      ],
+      "art": [
+        "The kiss in the garden is one of the most painted scenes of the Passion. Giotto's The Kiss of Judas, from about 1305, and Caravaggio's The Taking of Christ, from about 1602, are among the best known.[^wikipedia-judas-iscariot]",
+        "In Dante's Inferno, Judas is in the lowest circle of hell. In everyday speech, “a Judas” means a traitor, and a “Judas kiss” is a show of friendship that hides betrayal.[^wikipedia-judas-iscariot]"
+      ],
+      "questions": [
+        "Judas was close to Jesus and still betrayed him. What does that say about the people we trust, and about ourselves?",
+        "Peter and Judas both failed Jesus on the same night. Why do you think their stories ended so differently?",
+        "Judas was sorry, but he took his regret to the priests instead of to Jesus. What is the difference between regret and repentance?"
+      ]
+    },
+    "hover": {
+      "role": "One of the Twelve, the betrayer",
+      "when-where": "Judea and Galilee, first century AD",
+      "story": "Betrayed Jesus with a kiss"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "30",
+          "label": "pieces of silver paid for the betrayal",
+          "source": "wikipedia-thirty-pieces-of-silver"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1970s",
+          "label": "Gospel of Judas found in Egypt",
+          "source": "wikipedia-gospel-of-judas"
+        },
+        {
+          "value": "2006",
+          "label": "Gospel of Judas first published in English",
+          "source": "wikipedia-gospel-of-judas"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "Matthew and Acts tell Judas's death two ways: in one he hangs himself and the priests buy the field; in the other he buys it and falls there. Both call it the Field of Blood.[^wikipedia-judas-iscariot]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "A bishop named Irenaeus warned against a “Gospel of Judas” around the year 180. A copy of a text by that name turned up in Egypt in the 1970s.[^wikipedia-gospel-of-judas]"
+      }
+    }
+  }
 }
