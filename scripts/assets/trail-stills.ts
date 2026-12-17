@@ -72,6 +72,8 @@ try {
     const page = await ctx.newPage();
     for (const book of books) {
       await page.goto(`${BASE}/read/${book}`, { waitUntil: "load" });
+      // a dev server hydrates late: a click before it lands on nothing
+      await page.waitForTimeout(4000);
       const key = await keyOn(page);
       if (!key) {
         console.log("no trail walked on", book);
