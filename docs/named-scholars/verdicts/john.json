@@ -1,0 +1,272 @@
+{
+  "content/books/john/book.json#6b20aa3925": {
+    "sentence": "John the apostle, the beloved disciple, wrote it at Ephesus, as Irenaeus reports, and Irenaeus says John lived there until the time of the emperor Trajan.",
+    "names": ["Irenaeus"],
+    "verdict": "fixed",
+    "sources": [
+      "irenaeus-against-heresies-3-1",
+      "irenaeus-against-heresies-3-3",
+      "wikipedia-johannine-authorship"
+    ],
+    "note": "Was: wrote it 'in old age' at Ephesus 'as Irenaeus reports'; no page has Irenaeus say old age. New Advent AH 3.1.1: John, who leaned on His breast, published a Gospel during his residence at Ephesus; AH 3.3.4: John remained at Ephesus permanently until the times of Trajan. Now says only that",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent AH 3.1.1 (John published a Gospel during his residence at Ephesus; no mention of old age), AH 3.3.4 (John remained at Ephesus permanently until the times of Trajan), and Wikipedia Authorship of the Johannine works (Irenaeus's witness represents the Ephesus tradition, Irenaeus says the apostle wrote the Gospel, composition placed in Ephesus). Sentence now says only Ephesus plus Trajan; 'in old age' removed; no new error."
+    }
+  },
+  "content/books/john/ideas/born-from-above.json#1e22ccca90": {
+    "sentence": "John 3:16 has been called “the gospel in a nutshell”; Martin Luther called it “the gospel in miniature.”",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-john-3-16"],
+    "note": "Same WP page"
+  },
+  "content/books/john/ideas/born-from-above.json#21b04fdd05": {
+    "sentence": "John 3:16 has been called “the gospel in a nutshell,” and Martin Luther called it the gospel in miniature.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-john-3-16"],
+    "note": "WP John 3:16: 'gospel in a nutshell'; Luther said the verse is 'the gospel in miniature'"
+  },
+  "content/books/john/ideas/bread-of-life.json#345df74b53": {
+    "sentence": "Augustine and John Chrysostom tied them to the Lord's Supper, and Chrysostom urged taking them literally.",
+    "names": ["Augustine", "Chrysostom"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bread-of-life-discourse"],
+    "note": "WP, Eucharistic readings section: Augustine Tractate on John 6 and Sermon 227 on the Lord's Table; Chrysostom Homily 47: words to be taken literally"
+  },
+  "content/books/john/ideas/bread-of-life.json#a0164e2f1e": {
+    "sentence": "Augustine and John Chrysostom connected the words to the Eucharist; Catholic writers such as Friedrich Justus Knecht read them as a promise fulfilled at the Last Supper.",
+    "names": ["Augustine", "Chrysostom"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bread-of-life-discourse"],
+    "note": "Same; Knecht gives the typical Roman Catholic interpretation, promise fulfilled at the Last Supper"
+  },
+  "content/books/john/ideas/feed-my-sheep.json#136d2b6067": {
+    "sentence": "Origen, as quoted by Eusebius, said Peter was crucified head down.",
+    "names": ["Origen", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-saint-peter"],
+    "note": "WP Saint Peter: Origen, Commentary on Genesis III, quoted by Eusebius HE III.1: crucified at Rome head downwards"
+  },
+  "content/books/john/ideas/feed-my-sheep.json#6ff3a3ae08": {
+    "sentence": "Augustine noticed that 153 is the sum of the numbers 1 to 17, and read 17 as the Ten Commandments joined to the seven gifts of the Spirit.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-john-21"],
+    "note": "WP John 21: Augustine, 153 the sum of the first 17 integers, 17 = seven gifts of the Spirit plus Ten Commandments"
+  },
+  "content/books/john/ideas/feed-my-sheep.json#7713770926": {
+    "sentence": "Early church tradition holds that Peter was crucified in Rome under Nero after the fire of 64; Origen, quoted by Eusebius, says he was crucified head downwards.",
+    "names": ["Origen", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-saint-peter"],
+    "note": "WP: tradition, crucified in Rome under Nero, after the fire; Origen via Eusebius head downwards"
+  },
+  "content/books/john/ideas/feed-my-sheep.json#dd7bf3e54c": {
+    "sentence": "Augustine noted that 153 is the sum of the first 17 integers.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-john-21"],
+    "note": "WP John 21: Augustine, sum of the first 17 integers"
+  },
+  "content/books/john/reception.json#0285f6d35a": {
+    "sentence": "Origen",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-origen"],
+    "note": "Heading"
+  },
+  "content/books/john/reception.json#1cf25fb677": {
+    "sentence": "Calvin dedicated his commentary on John to the leaders of Geneva in about 1553.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-john-dedication"],
+    "note": "CCEL: Epistle Dedicatory to the Syndics and Council of Geneva, dated 1st January 1553"
+  },
+  "content/books/john/reception.json#1f6b00424a": {
+    "sentence": "Origen also ranked John first among the Gospels.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["origen-commentary-john-1"],
+    "note": "New Advent Origen Comm John 1: 'I deem the first fruits of the Gospels to be... the Gospel of John'"
+  },
+  "content/books/john/reception.json#29bd53b358": {
+    "sentence": "Athanasius of Alexandria",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-athanasius"],
+    "note": "Heading"
+  },
+  "content/books/john/reception.json#32ff694ded": {
+    "sentence": "Roberts published it in about 1935.",
+    "names": ["Roberts"],
+    "verdict": "ok",
+    "sources": ["wikipedia-rylands-p52"],
+    "note": "WP P52: Roberts published the first transcription in 1935"
+  },
+  "content/books/john/reception.json#365d50ee44": {
+    "sentence": "Luther put the New Testament into German in about 1522 and wrote prefaces for it.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["kleinhans-luther-new-testament"],
+    "note": "Kleinhans: September 1522 translation; prefaces first published 1522, revised 1546"
+  },
+  "content/books/john/reception.json#456351210a": {
+    "sentence": "Urged by friends and moved by the Spirit, he wrote what Clement called a spiritual Gospel.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "HE 6.14.7: urged by his friends and inspired by the Spirit, composed a spiritual Gospel"
+  },
+  "content/books/john/reception.json#4b70705d1a": {
+    "sentence": "Athanasius was there as his bishop's secretary, and he spent his long life opposing Arius's teaching.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-athanasius"],
+    "note": "WP: in 325 Athanasius served as Alexander's secretary at Nicaea; career shaped by conflict with Arius"
+  },
+  "content/books/john/reception.json#4ed2cfa655": {
+    "sentence": "Irenaeus of Lyon",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-irenaeus"],
+    "note": "Heading"
+  },
+  "content/books/john/reception.json#4f7f2cbd85": {
+    "sentence": "Clement of Alexandria",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-clement-of-alexandria"],
+    "note": "Heading"
+  },
+  "content/books/john/reception.json#509cef8889": {
+    "sentence": "Heracleon, a follower of the teacher Valentinus, wrote the earliest known commentary on a New Testament book.",
+    "names": ["Heracleon"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-heracleon"],
+    "note": "WP Heracleon: Valentinian, earliest known commentary on a New Testament book (John)"
+  },
+  "content/books/john/reception.json#51fabb3b7f": {
+    "sentence": "Heracleon and Origen",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-heracleon", "john-wikipedia-origen"],
+    "note": "Heading; both pages"
+  },
+  "content/books/john/reception.json#57ea8a0c03": {
+    "sentence": "Irenaeus, a bishop in Gaul, wrote Against Heresies in about 180 to answer Gnostic teachers.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-irenaeus"],
+    "note": "WP Irenaeus: bishop of Lugdunum (Lyon), wrote Against Heresies around 180 against Gnosticism"
+  },
+  "content/books/john/reception.json#584bb76916": {
+    "sentence": "Augustine of Hippo",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-tractates-john-index"],
+    "note": "Heading"
+  },
+  "content/books/john/reception.json#7af5a3553b": {
+    "sentence": "Only pieces survive, because Origen quoted it nearly 50 times in his own long commentary on John.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-heracleon"],
+    "note": "WP Heracleon: Origen's Comm. on John quotes Heracleon nearly 50 times; only fragmentary quotes survive"
+  },
+  "content/books/john/reception.json#7ff7379934": {
+    "sentence": "Martin Luther",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["kleinhans-luther-new-testament"],
+    "note": "Heading"
+  },
+  "content/books/john/reception.json#888e23e0f3": {
+    "sentence": "Clement said the other Gospels had already set out the outward facts about Jesus.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "HE 6.14.7: John perceived that the external facts had been made plain in the Gospel"
+  },
+  "content/books/john/reception.json#8ce317486e": {
+    "sentence": "As Kathryn Kleinhans explains, his reason was that these books say little about Christ's miracles.",
+    "names": ["Kleinhans"],
+    "verdict": "ok",
+    "sources": ["kleinhans-luther-new-testament"],
+    "note": "Page by Kathryn Kleinhans quotes Luther's preface: in them you do not find many works and miracles of Christ described"
+  },
+  "content/books/john/reception.json#9168dd76db": {
+    "sentence": "The editor Philip Schaff dated them to about 416 or later.",
+    "names": ["Schaff"],
+    "verdict": "ok",
+    "sources": ["schaff-npnf1-7-preface"],
+    "note": "CCEL Schaff preface: 'delivered them to his flock at Hippo about A.D. 416 or later'"
+  },
+  "content/books/john/reception.json#a27b8ca0f3": {
+    "sentence": "In the first one, Augustine pictured John rising above all created things to reach the Word.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-tractates-john-1"],
+    "note": "Tractate 1: John rose above all things created to arrive at Him by whom all things were made"
+  },
+  "content/books/john/reception.json#a4044b9ae8": {
+    "sentence": "Clement was a Christian teacher from Alexandria, in Egypt.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-clement-of-alexandria"],
+    "note": "WP: taught at the Catechetical School of Alexandria"
+  },
+  "content/books/john/reception.json#bb14d78124": {
+    "sentence": "Eusebius, Church History 6.14.7",
+    "names": ["Eusebius", "History"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "Citation label; New Advent HE 6.14"
+  },
+  "content/books/john/reception.json#d39e0964d7": {
+    "sentence": "Roberts dated it to the first half of the 100s.",
+    "names": ["Roberts"],
+    "verdict": "ok",
+    "sources": ["wikipedia-rylands-p52"],
+    "note": "WP P52: Roberts's comparators concentrated in Hadrianic date 117-138, first half of 2nd century"
+  },
+  "content/books/john/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-john-dedication"],
+    "note": "Heading"
+  },
+  "content/books/john/reception.json#dbea1b5448": {
+    "sentence": "Gregory DiPippo, who writes on worship, says this shows that God himself saves, against teachings like Arianism.",
+    "names": ["DiPippo"],
+    "verdict": "ok",
+    "sources": ["dipippo-byzantine-easter-gospels"],
+    "note": "NLM post by Gregory DiPippo: controversies center on God Himself accomplishing salvation, not a lesser being as Arius taught"
+  },
+  "content/books/john/reception.json#dd42309767": {
+    "sentence": "The book where he wrote about the Gospels is mostly lost, but the historian Eusebius kept this part of it.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": [
+      "eusebius-church-history-6",
+      "john-wikipedia-clement-of-alexandria"
+    ],
+    "note": "WP: Hypotyposes survives only in fragments; Eusebius HE 6.14 quotes it on the Gospels"
+  },
+  "content/books/john/reception.json#ec760ce9ba": {
+    "sentence": "Origen wrote partly to answer him.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["john-wikipedia-origen"],
+    "note": "WP Origen: Commentary on John written to refute the Valentinian Heracleon"
+  },
+  "content/books/john/reception.json#ee6fbd9e49": {
+    "sentence": "Augustine, a bishop in North Africa, preached through the whole of John to his own people at Hippo.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["schaff-npnf1-7-preface", "augustine-tractates-john-index"],
+    "note": "Schaff preface: 124 Tractates, delivered to his flock at Hippo"
+  }
+}
