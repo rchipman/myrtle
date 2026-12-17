@@ -23,11 +23,93 @@
       "text": "Deuteronomy barred Moabites and Ammonites from the assembly of the LORD, to the tenth generation.",
       "certainty": "scripture",
       "refs": ["Deut 23:3"]
+    },
+    {
+      "text": "Balak son of Zippor, king of Moab, sent for Balaam to curse Israel, but Balaam blessed them instead.",
+      "certainty": "scripture",
+      "refs": ["Num 22:4-6", "Num 23:11"],
+      "section": "rulers"
+    },
+    {
+      "text": "The Israelites served Eglon king of Moab for eighteen years, until Ehud killed him.",
+      "certainty": "scripture",
+      "refs": ["Judg 3:12-30"],
+      "section": "rulers"
+    },
+    {
+      "text": "Ruth the Moabitess was the mother of Obed, the grandfather of David.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:17"],
+      "section": "figures"
+    },
+    {
+      "text": "Mesha king of Moab paid tribute to Israel and rebelled after Ahab died.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:4-5"],
+      "section": "rulers"
+    },
+    {
+      "text": "Solomon built a high place for Chemosh, the god of Moab, on a hill east of Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 11:7"],
+      "section": "religion"
+    },
+    {
+      "text": "The Mesha Stele, carved for King Mesha in the 800s BC and now in the Louvre, says Omri king of Israel oppressed Moab.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mesha-stele", "louvre-mesha-stele"],
+      "section": "survives"
+    },
+    {
+      "text": "Scholars disagree about what a damaged line of the Mesha Stele says.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mesha-stele"],
+      "section": "survives",
+      "positions": [
+        {
+          "label": "House of David",
+          "text": "André Lemaire proposed in 1994 that line 31 reads “House of David,” and defended the reading in 2022.",
+          "sources": ["wikipedia-mesha-stele"]
+        },
+        {
+          "label": "Balak",
+          "text": "Israel Finkelstein, Nadav Na'aman and Thomas Römer proposed in 2019 that it names Balak instead.",
+          "sources": ["wikipedia-mesha-stele"]
+        }
+      ]
+    },
+    {
+      "text": "Josephus says Babylon conquered Moab in 582 or 581 BC.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-moab"],
+      "section": "fall"
     }
   ],
   "tags": {
-    "passages": ["Ruth 1:1-6", "Deut 23:3"],
-    "people": ["ruth", "naomi", "orpah", "elimelech"]
+    "passages": [
+      "Ruth 1:1-6",
+      "Deut 23:3",
+      "Gen 19:37",
+      "Num 22:1-24:25",
+      "Judg 3:12-30",
+      "1Sam 22:3-4",
+      "2Kgs 3:4-27",
+      "Isa 15:1-16:14",
+      "Jer 48:1-47"
+    ],
+    "people": [
+      "ruth",
+      "naomi",
+      "orpah",
+      "elimelech",
+      "balak",
+      "balaam",
+      "ehud",
+      "mesha",
+      "david",
+      "omri",
+      "boaz"
+    ]
   },
   "location": {
     "lat": 31.180556,
@@ -35,5 +117,133 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "power",
+    "sections": {
+      "short": [
+        "Moab was a small kingdom in the hills east of the Dead Sea, in what is now southern Jordan.[^wikipedia-moab] Genesis traces its people to Lot, Abraham's nephew, and their chief god was Chemosh.[^wikipedia-moab][^wikipedia-chemosh] Moab was Israel's close neighbor and frequent rival, yet Ruth, the great-grandmother of King David, came from there.[^wikipedia-moab] Its king Mesha set up the Mesha Stele, now in the Louvre, which names Omri king of Israel.[^louvre-mesha-stele][^wikipedia-mesha-stele]"
+      ],
+      "period": [
+        "Scholars date the beginnings of the kingdom of Moab to about the 13th century BC.[^wikipedia-moab] A colossal statue that Ramesses II set up at Luxor in that century lists a land called “Mu'ab” among his conquests, and Egyptian texts of his reign may name Moab again, though scholars do not all agree on the readings.[^wikipedia-moab]",
+        "Moab's best-known king, Mesha, threw off Israel's rule in the 800s BC.[^wikipedia-mesha-stele] From the late 700s BC Moab paid tribute to Assyria as a vassal state.[^wikipedia-moab] The Jewish historian Josephus says Babylon conquered it in 582 or 581 BC, and after the Roman general Pompey took the region in 63 BC the Moabites slowly lost their separate identity.[^wikipedia-moab]"
+      ],
+      "height": [
+        "Moab's heartland ran from the Arnon River (today's Wadi Mujib) in the north to the Wadi al-Hasa in the south, where Edom began.[^wikipedia-moab] The land north of the Arnon changed hands often. In Moses' day the Bible calls the Arnon “the border between the Moabites and the Amorites” (Numbers 21:13), and the northern frontier moved several times over the kingdom's life.[^wikipedia-moab]",
+        "Moab reached furthest under Mesha. On his stele he says he took back the northern land from Israel, and he names Medeba, Ataroth, Nebo, Jahaz, Aroer and Bezer among the towns he captured or built.[^wikipedia-mesha-stele][^wikipedia-moab] Ataroth, he says, was where the men of Gad had long lived.[^wikipedia-mesha-stele]"
+      ],
+      "capital": [
+        "Moab's capital was Dibon, today's Dhiban in Jordan.[^wikipedia-moab] Mesha calls himself “the Dibonite” on his stele, and the stone was found at Dibon in 1868.[^wikipedia-mesha-stele] Isaiah names Dibon, Nebo and Medeba as Moabite towns (Isaiah 15:2).",
+        "Kir of Moab was a strong city in the south. When Israel, Judah and Edom invaded, Kir-haraseth alone “was left with stones in place” (2 Kings 3:25). Kir of Moab and Kir-hareseth are probably the same place, and its name seems to survive in al-Karak, the Arabic name of the town of Kerak, though the match rests mostly on the name.[^wikipedia-kir-of-moab]"
+      ],
+      "places": [
+        "Several places in the Bible story lay in Moab or on its edge. Before entering Canaan, Israel camped “in the plains of Moab” by the Jordan, across from Jericho (Numbers 22:1), and stayed at Shittim (Numbers 25:1). Moses “went up from the plains of Moab to Mount Nebo,” and he “died there in the land of Moab” (Deuteronomy 34:1, 5).[^wikipedia-mount-nebo]",
+        "Mizpeh of Moab is where David asked the king of Moab to shelter his father and mother (1 Samuel 22:3). Isaiah's lament over Moab names Ar, Kir, Dibon, Nebo and Medeba (Isaiah 15:1-2)."
+      ],
+      "leaders": [
+        "Mesha is the best-known king of Moab. He ruled in the middle of the 800s BC.[^wikipedia-moab] His stele calls him the son of Kemosh-yat. That name is also found on the short El-Kerak inscription.[^wikipedia-mesha-stele][^wikipedia-moab]",
+        "Assyrian records name later kings who paid tribute to Assyria. Salmanu paid in about 728 BC, and Kammusu-nadbi in about 701 BC. Musuri paid in the early 600s BC.[^wikipedia-moab]"
+      ],
+      "rulers": [
+        "Balak son of Zippor was king of Moab when Israel came out of Egypt. “Moab dreaded the Israelites,” so Balak sent for the seer Balaam son of Beor to curse them (Numbers 22:3-6). Balaam blessed Israel instead, and Balak complained, “you have only blessed them!” (Numbers 23:11).[^wikipedia-balaam] A plaster text from about 800 BC, found at Deir Alla in Jordan in 1967, tells of a seer with the same name.[^wikipedia-deir-alla-inscription]",
+        "In the time of the judges, Israel “served Eglon king of Moab eighteen years” (Judges 3:14). Ehud, “a left-handed Benjamite,” brought him tribute and killed him, and “Moab was subdued under the hand of Israel that day” (Judges 3:15, 30).[^wikipedia-ehud]",
+        "An unnamed king of Moab sheltered David's parents while Saul hunted David (1 Samuel 22:3-4). Later, “Mesha king of Moab was a sheep breeder” who paid tribute to Israel's king, until he rebelled after Ahab died (2 Kings 3:4-5).[^wikipedia-mesha]"
+      ],
+      "figures": [
+        "Ruth is the best-known Moabite in the Bible. A man from Bethlehem took his wife Naomi and their two sons to Moab in a famine, and the sons married Moabite women, Orpah and Ruth (Ruth 1:1-4). When Naomi went home, Ruth went with her: “your people will be my people, and your God will be my God” (Ruth 1:16).[^wikipedia-book-of-ruth]",
+        "In Bethlehem Ruth married Boaz, and their son Obed “became the father of Jesse, the father of David” (Ruth 4:17). So Israel's great king had a Moabite great-grandmother, and Matthew names Ruth in the family line of Jesus (Matthew 1:5).[^wikipedia-moab][^wikipedia-book-of-ruth]",
+        "Others appear briefly. Ithmah the Moabite is listed among David's mighty men (1 Chronicles 11:46), and Jehozabad, son of Shimrith the Moabitess, was one of the men who plotted against King Joash (2 Chronicles 24:26)."
+      ],
+      "israel": [
+        "The Bible treats Moab as Israel's relative. Lot's older daughter “gave birth to a son and named him Moab” (Genesis 19:37), so the Moabites were kin through Abraham's nephew.[^wikipedia-moab] On the way to Canaan the LORD told Moses, “Do not harass the Moabites or provoke them to war” (Deuteronomy 2:9). Yet after Balak's attempt to curse Israel, the law kept Moabites out of “the assembly of the LORD, even to the tenth generation” (Deuteronomy 23:3).",
+        "Saul fought the Moabites (1 Samuel 14:47), and after David defeated them, Moab “brought him tribute” (2 Samuel 8:2). Solomon built “a high place for Chemosh the abomination of Moab” on a hill east of Jerusalem (1 Kings 11:7).",
+        "“After the death of Ahab, Moab rebelled against Israel” (2 Kings 1:1). Jehoram of Israel, Jehoshaphat of Judah and the king of Edom marched against Mesha (2 Kings 3:9). Second Kings says that when the battle went against him, Mesha offered his firstborn son on the city wall, and Israel withdrew (2 Kings 3:27). Mesha's stele tells the struggle as a victory won by Chemosh. The two accounts are alike in outline but differ in detail, and scholars still debate how they fit together.[^wikipedia-mesha-stele]",
+        "Moabite raiders “used to come into the land every spring” in Elisha's day (2 Kings 13:20), and Moabite bands raided Judah under Jehoiakim (2 Kings 24:2). The prophets spoke against Moab's pride: Isaiah heard of “his exceeding pride and conceit” (Isaiah 16:6). Jeremiah's long oracle ends in hope: “Yet in the latter days I will restore Moab from captivity” (Jeremiah 48:47). After the exile, Ezra and Nehemiah objected to Jews marrying Moabites and other neighbors (Ezra 9:1; Nehemiah 13:23).[^wikipedia-moab]"
+      ],
+      "religion": [
+        "Chemosh was Moab's chief god, and the Bible calls the Moabites the “people of Chemosh” (Numbers 21:29).[^wikipedia-chemosh] On his stele, Mesha says Omri ruled Moab because Chemosh was angry with his land, and he credits Chemosh with his own victories. He also built a high place for Chemosh at Dibon.[^wikipedia-chemosh][^wikipedia-mesha-stele] The stele also names Ashtar-Chemosh. Some scholars read this as a goddess paired with Chemosh, while others take it as another name for Chemosh himself.[^wikipedia-moab][^wikipedia-chemosh]",
+        "Chemosh's main sanctuary was probably at Kerioth.[^wikipedia-chemosh] In the Bible, Jephthah speaks to the Ammonite king of “your god Chemosh” (Judges 11:24), and Josiah later defiled the high place Solomon had built for Chemosh east of Jerusalem (2 Kings 23:13). Second Kings says Mesha offered his son in sacrifice, but no Moabite inscription mentions it, so it cannot be checked.[^wikipedia-chemosh]"
+      ],
+      "language": [
+        "The Moabites spoke Moabite, a Canaanite language very close to Biblical Hebrew, Ammonite and Edomite.[^wikipedia-moabite-language] They wrote it from right to left in a form of the Phoenician alphabet, much like the old Hebrew script.[^wikipedia-moabite-language][^wikipedia-mesha-stele] The language died out long ago.[^wikipedia-moabite-language]",
+        "Few texts survive: the Mesha Stele, the only long one; the three-line El-Kerak inscription; an altar inscription from Khirbat Ataruz from about 800 BC; and a few seals.[^wikipedia-moabite-language] Small differences from Hebrew show through. Moabite plurals end in -in where Hebrew uses -im, so “kings” is mlkn.[^wikipedia-moabite-language] The stele's fifth line opens with Omri's name and the words for “king of Israel,” spelled almost as in Hebrew.[^wikipedia-mesha-stele]"
+      ],
+      "trade": [
+        "Moab's wealth was in its flocks. Second Kings calls Mesha “a sheep breeder” who paid Israel's king “a hundred thousand lambs” and the wool of as many rams (2 Kings 3:4).",
+        "Its land could also feed outsiders. During a famine in Judah, Elimelech's family went to live in Moab, and they stayed about ten years (Ruth 1:1, 4). Naomi went home only when she heard that the LORD had given His people food again (Ruth 1:6)."
+      ],
+      "fall": [
+        "Moab survived the Assyrian age by paying tribute rather than being annexed. It joined a revolt against Sargon II in about 711 BC but escaped the harsh punishment that fell on Ashdod, and later supported Ashurbanipal's campaign against Egypt.[^wikipedia-moab]",
+        "Josephus says Nebuchadnezzar's Babylonians conquered Moab in his twenty-third year, 582 or 581 BC. Finds at Khirbet Mudayna, a Moabite town probably destroyed by Babylon, partly support him.[^wikipedia-moab] In Greek and Roman times the town of Rabbath Moab was called Areopolis, “city of Ares,” because Chemosh was identified with the Greek war god.[^wikipedia-chemosh] After Pompey's conquest in 63 BC, the Moabites blended into the peoples around them.[^wikipedia-moab]"
+      ],
+      "survives": [
+        "The Mesha Stele is in the Louvre in Paris, which bought it in 1873. It is a basalt slab with a rounded top, 125 cm tall, carved with 34 lines of writing.[^louvre-mesha-stele] The missionary Frederick Augustus Klein saw it whole at Dibon in 1868. Local Bedouin broke it in 1869, but a paper impression taken earlier let scholars restore much of the lost text. The surviving pieces hold 613 of about a thousand letters.[^wikipedia-mesha-stele]",
+        "A replica stands in the Jordan Archaeological Museum in Amman, and since 2014 Jordan has asked for the original's return.[^wikipedia-mesha-stele] The El-Kerak inscription, a few seals, the Al-Balu' Stele in the Jordan Museum and a Moabite sarcophagus in Amman also survive.[^wikipedia-moab]"
+      ],
+      "today": [
+        "Moab's land lies in southern Jordan, along the Dead Sea's eastern shore.[^wikipedia-moab] Dibon is the modern town of Dhiban, the Arnon is the Wadi Mujib, and the town of al-Karak still carries the old name of Kir.[^wikipedia-mesha-stele][^wikipedia-moab][^wikipedia-kir-of-moab]"
+      ]
+    },
+    "hover": {
+      "capital": "Dibon, today's Dhiban in Jordan"
+    },
+    "eras": {
+      "patriarchs": "Lot's son Moab, founder of a people",
+      "exodus": "Balak sends for Balaam to curse",
+      "conquest-judges": "Eglon's rule; Ruth's homeland",
+      "kingdom": "Hosts David's parents; pays tribute",
+      "divided-kingdom": "Mesha rebels and raises his stele",
+      "exile": "Taken by Babylon, about 582 BC",
+      "return": "Moabite wives in Nehemiah's day",
+      "jesus": "Moabites blend into their neighbors",
+      "after-the-bible": "Southern Jordan; stele in the Louvre"
+    },
+    "stats": {
+      "period": [
+        {
+          "value": "13th c. BC",
+          "label": "the kingdom's beginnings, by most dates",
+          "source": "wikipedia-moab"
+        },
+        {
+          "value": "582/581 BC",
+          "label": "Babylon conquers Moab, says Josephus",
+          "source": "wikipedia-moab"
+        }
+      ],
+      "leaders": [
+        {
+          "value": "c. 728 BC",
+          "label": "King Salmanu pays tribute to Assyria",
+          "source": "wikipedia-moab"
+        }
+      ],
+      "survives": [
+        {
+          "value": "34",
+          "label": "lines of writing on the Mesha Stele",
+          "source": "louvre-mesha-stele"
+        },
+        {
+          "value": "1868",
+          "label": "the stele seen whole at Dibon",
+          "source": "wikipedia-mesha-stele"
+        }
+      ]
+    },
+    "callouts": {
+      "israel": {
+        "kind": "look-closer",
+        "text": "Line 5 of the Mesha Stele reads, in translation, that Omri, king of Israel, oppressed Moab for many days, and that his son did the same. It is a rare view of Israel's kings from an enemy's side, and it fits the Bible's picture of Omri's house ruling Moab.[^wikipedia-mesha-stele][^wikipedia-omri]"
+      },
+      "religion": {
+        "kind": "did-you-know",
+        "text": "The Mesha Stele holds the earliest certain mention of Israel's God, YHWH, outside the Bible. Mesha boasts that he carried off items from YHWH's sanctuary at Nebo and brought them before Chemosh.[^wikipedia-mesha-stele][^wikipedia-chemosh]"
+      },
+      "survives": {
+        "kind": "in-dispute",
+        "text": "In 1994 André Lemaire proposed that line 31 of the stele reads “House of David.” In 2019 Israel Finkelstein, Nadav Na'aman and Thomas Römer read “Balak” there instead, and Lemaire defended his reading in 2022. Other scholars call the damaged line too uncertain to settle.[^wikipedia-mesha-stele]"
+      }
+    }
+  }
 }
