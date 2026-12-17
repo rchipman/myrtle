@@ -43,6 +43,42 @@
       "text": "In Jewish tradition Ruth is honoured as the model convert to Judaism.",
       "certainty": "tradition",
       "sources": ["jvl-ruth", "wikipedia-book-of-ruth"]
+    },
+    {
+      "text": "Orpah, Ruth's sister-in-law, kissed Naomi goodbye and went back, but Ruth stayed.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:14-15"],
+      "section": "story"
+    },
+    {
+      "text": "Boaz bought Elimelech's land and took Ruth as his wife at the town gate before ten elders.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:1-10"],
+      "section": "story"
+    },
+    {
+      "text": "Ruth had been married to Mahlon, who died in Moab, and Boaz married her as Mahlon's widow.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:4-5", "Ruth 4:10"],
+      "section": "family"
+    },
+    {
+      "text": "Many scholars date the book of Ruth to the Persian period, though it is set in the time of the judges.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-ruth", "asbury-ruth-date"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Written in the Persian period",
+          "text": "Ruth's concern with foreigners suggests the fifth century BC, when marriage to foreigners was a live question in Ezra and Nehemiah.",
+          "sources": ["wikipedia-book-of-ruth"]
+        },
+        {
+          "label": "Written much earlier",
+          "text": "Tradition ascribes the book to Samuel in the eleventh century BC, and some commentators place it in the early monarchy.",
+          "sources": ["asbury-ruth-date"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -51,5 +87,87 @@
     "places": ["moab", "bethlehem"],
     "themes": ["loyalty", "redemption"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ruth was a Moabite woman who lost her husband and chose to stay with his mother, Naomi, rather than go home. She went with Naomi to Bethlehem, worked in the barley fields to feed them both, and married Boaz, a relative of Naomi's family. Her great-grandson was King David, and Matthew names her in the family line of Jesus.[^wikipedia-book-of-ruth]"
+      ],
+      "when-where": [
+        "The book opens “in the days when the judges ruled” (Ruth 1:1), before Israel had a king. A family leaves Bethlehem in Judah during a famine and settles in Moab, east of the Dead Sea, where Ruth lives. The story then moves back to Bethlehem, at “the beginning of the barley harvest” (Ruth 1:22).",
+        "The story is set in the time of the judges, but many scholars think the book was written later, in the Persian period (about 550 to 330 BC). Others hold to a much earlier date and link it with Samuel.[^wikipedia-book-of-ruth][^asbury-ruth-date]"
+      ],
+      "family": [
+        "Ruth grew up in Moab. Boaz says she left “your father and mother and the land of your birth” (Ruth 2:11) when she went to Bethlehem. She married Mahlon, one of Naomi's two sons, and they “lived in Moab about ten years” before he and his brother Chilion died (Ruth 1:4-5). Her sister-in-law Orpah was married to the other son.",
+        "Her second husband was Boaz, “a prominent man of noble character from the clan of Elimelech” (Ruth 2:1). Their son was Obed, who “became the father of Jesse, the father of David” (Ruth 4:17). Naomi took the child on her lap, and the neighbor women said, “A son has been born to Naomi” (Ruth 4:16-17)."
+      ],
+      "role": [
+        "Ruth is the main figure of the book that bears her name. She is a foreigner, a widow and poor, yet the story shows her as the one who holds a family together.",
+        "Her work is simple: she gleans. The law told Israelite farmers not to reap to the edges of their fields and to leave fallen grain “for the poor and the foreigner” (Leviticus 19:9-10). Ruth is both. She asks Naomi, “Please let me go into the fields and glean heads of grain after someone in whose sight I may find favor” (Ruth 2:2).[^mjl-peah]"
+      ],
+      "story": [
+        "Ruth's story begins with three deaths. Elimelech dies in Moab, and then both his sons, Mahlon and Chilion, leaving Naomi with her two daughters-in-law (Ruth 1:3-5). When Naomi hears that “the LORD had attended to His people by providing them with food,” she sets out for Judah (Ruth 1:6). She tells Ruth and Orpah to go home. Orpah kisses her goodbye, “but Ruth clung to her” (Ruth 1:14).",
+        "In Bethlehem Ruth goes to glean and “happened to come to the part of the field belonging to Boaz” (Ruth 2:3). Boaz has heard what she did for Naomi. He tells her to stay close to his servant girls, orders the young men not to touch her, and has them leave stalks for her to gather (Ruth 2:8-16). She brings home “about an ephah of barley” (Ruth 2:17).",
+        "Naomi sees a chance. She tells Ruth to wash, to put on her best clothes and to go to the threshing floor at night, where Boaz will sleep. Ruth lies down at his feet, and when he wakes at midnight she says, “Spread the corner of your garment over me, for you are a kinsman-redeemer” (Ruth 3:9). Boaz agrees, but warns her that “there is a redeemer nearer than I” (Ruth 3:12).",
+        "In the morning Boaz sits at the town gate with ten elders and asks the nearer relative to redeem Elimelech's land. The man agrees until he hears that he must also take Ruth, and then he gives up his right and hands over his sandal, which sealed a deal in those days (Ruth 4:1-8). Boaz buys the land, takes Ruth as his wife, and the LORD “enabled her to conceive” (Ruth 4:13)."
+      ],
+      "words": [
+        "Ruth's most famous words are her answer to Naomi on the road: “Do not urge me to leave you or to turn from following you. For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God” (Ruth 1:16). She goes on, “Where you die, I will die, and there I will be buried” (Ruth 1:17). After that Naomi “stopped trying to persuade her” (Ruth 1:18).",
+        "When Boaz is kind to her in the field she falls on her face and asks, “Why have I found such favor in your eyes that you should take notice of me, even though I am a foreigner?” (Ruth 2:10). Boaz tells her she has taken refuge under the wings of “the LORD, the God of Israel” (Ruth 2:12)."
+      ],
+      "character": [
+        "Ruth's loyalty is the first thing the book shows. She chooses a poor widow in a foreign land over her own family and gods. Boaz sums her up when he says that all his fellow townspeople know that “you are a woman of noble character” (Ruth 3:11). He had also said she showed more kindness at the end than at the beginning (Ruth 3:10).",
+        "She is also practical and brave. She goes into a field of strangers alone, and she goes to the threshing floor at night on Naomi's word. The book's own word for what she shows is the Hebrew chesed, “loving devotion” (Ruth 1:8), the loyalty that keeps a promise when it costs something.[^hartman-zion-hesed]"
+      ],
+      "end": [
+        "The Bible does not say when Ruth died. The last view of her is the birth of Obed. The neighbor women tell Naomi that her daughter-in-law “loves you and is better to you than seven sons” (Ruth 4:15), and Naomi becomes his nurse (Ruth 4:16).",
+        "The book ends with a family tree running from Perez to David (Ruth 4:18-22). Some scholars think that list was added later, since it adds nothing to the plot.[^wikipedia-book-of-ruth]"
+      ],
+      "later": [
+        "Matthew names Ruth in the family line of Jesus: “Boaz the father of Obed by Ruth” (Matthew 1:5). She is one of the few women in that list, along with Tamar, Rahab and “Uriah’s wife,” and all of them have a foreign link or an unusual story.",
+        "Jewish tradition honors Ruth as the model convert, and the book is read in the synagogue at the feast of Shavuot, the Feast of Weeks.[^wikipedia-book-of-ruth][^jvl-ruth] The Midrash Ruth Rabbah gathers rabbinic comment on the book.[^wikipedia-ruth-rabbah] Christian writers have read Boaz the kinsman-redeemer as a picture of Christ.[^crossway-guthrie-ruth-christ]"
+      ],
+      "outside": [
+        "No text outside the Bible mentions Ruth. What we know of her world comes from the law and from the book itself. Customs behind the story are the gleaning law, the kinsman-redeemer who buys back family land, and the duty of a brother to marry a dead brother's widow and “carry on the name of the dead brother” (Deuteronomy 25:5-6).[^wikipedia-book-of-ruth]",
+        "Scholars note that the book is not a plain case of any single law. Boaz is not Mahlon's brother, so the match is sometimes called 'levirate-like,' and it is not clear how much of the book's practice was ever common.[^wikipedia-book-of-ruth]",
+        "Another puzzle is the law of Deuteronomy: “No Ammonite or Moabite or any of their descendants may enter the assembly of the LORD, even to the tenth generation” (Deuteronomy 23:3). Yet Ruth is welcomed. Scholars offer different answers.[^wikipedia-book-of-ruth]"
+      ],
+      "questions": [
+        "Naomi told Ruth to go home, and Ruth stayed. What does it take to keep a promise when someone gives you a reason to break it?",
+        "Ruth was a foreigner and the story honors her. Whom do you tend to think of as outside, and what might they bring?",
+        "Boaz followed the law and then went further. When is meeting a rule the starting point of kindness, not the end of it?"
+      ]
+    },
+    "hover": {
+      "role": "Moabite widow, loyal to Naomi",
+      "when-where": "Moab to Bethlehem, judges era",
+      "story": "Gleaned, then married Boaz"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "1",
+          "label": "ephah of barley gleaned in one day",
+          "source": "wikipedia-book-of-ruth"
+        }
+      ],
+      "family": [
+        {
+          "value": "3",
+          "label": "generations from Ruth to David",
+          "source": "wikipedia-book-of-ruth"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "Leaving the edges of a field and the fallen grain for the poor and the foreigner was a law in Israel (Leviticus 19:9-10). Ruth was both.[^mjl-peah]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "A law kept Moabites out of the assembly of the LORD (Deuteronomy 23:3), yet Ruth the Moabite is welcomed and named in David’s line. How the two fit is debated.[^wikipedia-book-of-ruth]"
+      }
+    }
+  }
 }
