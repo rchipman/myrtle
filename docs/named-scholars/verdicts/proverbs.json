@@ -1,0 +1,196 @@
+{
+  "content/books/proverbs/ideas/a-woman-of-strength.json#902f5bdb4e": {
+    "sentence": "Rashi, following the rabbis, read Lemuel as a name for Solomon and the chapter as his mother Bathsheba scolding him.",
+    "names": ["Rashi"],
+    "verdict": "fixed",
+    "sources": ["rashi-on-proverbs-31-1"],
+    "note": "No Rashi page was in reach; added footnote [^rashi-on-proverbs-31-1]. Sefaria Rashi on 31:1: 'The words of King Solomon... Lemuel for God'; 'his mother chastised him', citing Pesikta",
+    "verified": {
+      "ok": true,
+      "note": "Opened Sefaria API Rashi on Prov 31:1: 'The words of King Solomon...Lemuel for God'; 'his mother entered and chastised him with all this prophecy', cites Pesikta (rabbinic source). Page does not name Bathsheba, but she is Solomon's mother so the line adds no error; footnote id present in proverbs-reception.json."
+    }
+  },
+  "content/books/proverbs/ideas/a-woman-of-strength.json#a1edfd1683": {
+    "sentence": "Many read her as a portrait of the ideal wife; the Pulpit Commentary calls her “an ideal woman” and “the perfect housewife,” and Kenneth Aitken notes it is fitting that a book warning against the adulteress ends by pointing young men to the ideal wife.",
+    "names": ["Aitken"],
+    "verdict": "ok",
+    "sources": ["pulpit-proverbs-31", "wikipedia-proverbs-31"],
+    "note": "Pulpit on 31:10: 'an ideal woman - the perfect housewife'; WP Proverbs 31: Aberdeen theologian Kenneth Aitken, 'fitting' that the book ends 'directing the attention of prospective bridegrooms to the ideal wife' after warnings against adulterous women"
+  },
+  "content/books/proverbs/ideas/answer-a-fool.json#31a99ea3ec": {
+    "sentence": "Rashi explains the first line as: do not answer a fool with words of quarrel.",
+    "names": ["Rashi"],
+    "verdict": "fixed",
+    "sources": ["rashi-on-proverbs-26-4"],
+    "note": "No Rashi page was in reach; added footnote [^rashi-on-proverbs-26-4]. Sefaria Rashi on 26:4: 'Do not answer a fool with words of quarrel and contention lest you become like him'",
+    "verified": {
+      "ok": true,
+      "note": "Opened Sefaria API Rashi on Prov 26:4 (Judaica Press): 'Do not answer a fool with words of quarrel and contention lest you become like him'. Matches the line; footnote id present in proverbs-reception.json."
+    }
+  },
+  "content/books/proverbs/ideas/give-me-neither-poverty-nor-riches.json#393dda9fd4": {
+    "sentence": "The rabbis and Rashi read Agur, “the gatherer,” as a name for Solomon.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-30-1"],
+    "note": "Sefaria Rashi on 30:1: Agur son of Jakeh, 'the words of Solomon, who gathered (agar) understanding'; 'The Sages interpreted it in this manner'"
+  },
+  "content/books/proverbs/ideas/the-forbidden-woman.json#a670969197": {
+    "sentence": "Rashi, the medieval Jewish teacher, read the good woman as the Torah and the harlot as idolatry.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-1-1"],
+    "note": "Sefaria Rashi on 1:1: 'He compared the Torah to a good woman, and he compared idolatry to a harlot'"
+  },
+  "content/books/proverbs/ideas/the-forbidden-woman.json#eeefc3fe66": {
+    "sentence": "Rashi wrote that Solomon compared the Torah to a good woman and idolatry to a harlot.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-1-1"],
+    "note": "Sefaria Rashi on 1:1: Solomon compared the Torah to a good woman and idolatry to a harlot"
+  },
+  "content/books/proverbs/ideas/thirty-sayings.json#7e4997abf1": {
+    "sentence": "In 1924 Adolf Erman suggested that a puzzling Hebrew word in 22:20 should read “thirty,” matching Amenemope’s close: “Look to these thirty chapters.”",
+    "names": ["Erman"],
+    "verdict": "ok",
+    "sources": ["wikipedia-instruction-of-amenemope"],
+    "note": "WP Amenemope: Erman in 1924 emended shilshom in Prov 22:20 to sheloshim 'thirty', parallel to Amenemope ch. 30 'Look to these thirty chapters'"
+  },
+  "content/books/proverbs/ideas/thirty-sayings.json#a7f1475b39": {
+    "sentence": "Bryce held that both rest on a common earlier text.",
+    "names": ["Bryce"],
+    "verdict": "ok",
+    "sources": ["dbts-dunham-amenemope"],
+    "note": "Dunham (DBTS): 'G. E. Bryce... took a middle course by suggesting that both the biblical text and the Egyptian wisdom piece were based on a common earlier text'"
+  },
+  "content/books/proverbs/ideas/train-up-a-child.json#3c3a367a7d": {
+    "sentence": "Rashi read the verse as true both ways: whatever a child is trained in, good or bad, he keeps when he is old.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-22-6"],
+    "note": "Sefaria Rashi on 22:6: 'either for good or bad, even when he grows old, he will not turn away from it'"
+  },
+  "content/books/proverbs/ideas/train-up-a-child.json#47b6da8301": {
+    "sentence": "Matthew Poole and John Gill said the verse holds for the most part, with exceptions, so a child raised well may still turn away.",
+    "names": ["Poole", "Gill"],
+    "verdict": "ok",
+    "sources": ["poole-proverbs-22", "gill-proverbs-22"],
+    "note": "Poole on 22:6: not universally true, 'it is so for the most part'; Gill: 'not easily, nor ordinarily; there are exceptions to this observation'"
+  },
+  "content/books/proverbs/ideas/train-up-a-child.json#b62eb6bf23": {
+    "sentence": "Matthew Poole called the verse true for the most part, not always, and John Gill said there are exceptions to it.",
+    "names": ["Poole", "Gill"],
+    "verdict": "ok",
+    "sources": ["poole-proverbs-22", "gill-proverbs-22"],
+    "note": "Poole: 'so for the most part'; Gill: 'there are exceptions to this observation'"
+  },
+  "content/books/proverbs/ideas/train-up-a-child.json#c3324a5f45": {
+    "sentence": "Rashi reads the verse as a rule that cuts both ways: what a child is trained in, good or bad, he will not turn from when he grows old.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-22-6"],
+    "note": "Sefaria Rashi on 22:6: trained for good or bad, he will not turn away from it"
+  },
+  "content/books/proverbs/ideas/wisdom-and-folly-set-their-tables.json#cfcbbc9d7c": {
+    "sentence": "Rashi wrote that with wisdom the Holy One built the world.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-9-1"],
+    "note": "Sefaria Rashi on 9:1: 'With wisdom has the Holy One, blessed be He, built the world'"
+  },
+  "content/books/proverbs/ideas/wisdom-and-folly-set-their-tables.json#f3b2c6069e": {
+    "sentence": "Rashi saw the seven days of creation, or by one count the seven books of the Torah.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-9-1"],
+    "note": "Sefaria Rashi on 9:1: seven pillars 'The seven days of Creation. Another explanation: This refers to the seven books of the Torah'"
+  },
+  "content/books/proverbs/ideas/wisdom-calls-out.json#67a9290146": {
+    "sentence": "Rashi wrote that Solomon compared the Torah to a good woman.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-1-1"],
+    "note": "Sefaria Rashi on 1:1: 'He compared the Torah to a good woman'"
+  },
+  "content/books/proverbs/ideas/wisdom-calls-out.json#878c58ad76": {
+    "sentence": "Athanasius answered that “created” spoke of Christ taking on a human body, and the Nicene Creed said “begotten, not made.”",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2", "wikipedia-book-of-proverbs"],
+    "note": "New Advent Discourse 2 ch. 19 on Prov 8:22: 'He created me' refers to Wisdom's human body; WP Book of Proverbs: Nicene Creed 'begotten, not made'"
+  },
+  "content/books/proverbs/ideas/wisdom-calls-out.json#af9f3fd0ac": {
+    "sentence": "Athanasius argued that proverbs speak in figures and that “He created me” refers to the Word taking a created human body.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2"],
+    "note": "New Advent Discourse 2: 'Proverbs are of a figurative nature'; 'He created me' not 'I am a creature', Wisdom a creature so far as its human body"
+  },
+  "content/books/proverbs/ideas/wisdom-calls-out.json#b0787997a8": {
+    "sentence": "Rashi said Wisdom was there before the creation of the world.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-8-22"],
+    "note": "Sefaria Rashi on 8:22: 'at the beginning of His way: before the creation of the world'"
+  },
+  "content/books/proverbs/ideas/wisdom-calls-out.json#f60da91655": {
+    "sentence": "Rashi explains the phrase as before the creation of the world.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-8-22"],
+    "note": "Sefaria Rashi on 8:22: 'before the creation of the world'"
+  },
+  "content/books/proverbs/reception.json#0c264bf530": {
+    "sentence": "Philo, a Jewish writer in Alexandria, used the Greek word logos for the role wisdom plays as God’s envoy.",
+    "names": ["Philo"],
+    "verdict": "ok",
+    "sources": ["wikipedia-personification-of-wisdom"],
+    "note": "WP: Philo, a Hellenised Jew writing in Alexandria, used logos for the role of wisdom, personified as an envoy of God"
+  },
+  "content/books/proverbs/reception.json#0f220d50fc": {
+    "sentence": "Athanasius",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2"],
+    "note": "Heading, name only; New Advent Discourse 2"
+  },
+  "content/books/proverbs/reception.json#48c69db684": {
+    "sentence": "The French rabbi Rashi read Proverbs as a picture of Israel’s faith: the good woman is the Torah and the harlot is idolatry.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-1-1"],
+    "note": "Sefaria Rashi on 1:1: good woman is the Torah, harlot is idolatry"
+  },
+  "content/books/proverbs/reception.json#687e7007bb": {
+    "sentence": "Rashi",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-proverbs-1-1"],
+    "note": "Heading, name only; Sefaria Rashi on Proverbs"
+  },
+  "content/books/proverbs/reception.json#866e8af6f0": {
+    "sentence": "Athanasius answered that proverbs speak in figures and the verse means the Word took on a created body.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2"],
+    "note": "New Advent Discourse 2 ch. 19: proverbs are figurative; 'He created me' refers to the created human body"
+  },
+  "content/books/proverbs/reception.json#891fd8ec9c": {
+    "sentence": "Philo and the Gospel of John",
+    "names": ["Philo"],
+    "verdict": "ok",
+    "sources": ["wikipedia-personification-of-wisdom"],
+    "note": "Heading; WP Personification of wisdom has section 'Philo and the Logos' and ties it to John's Gospel"
+  },
+  "content/books/proverbs/reception.json#ee916da56d": {
+    "sentence": "Budge published the Egyptian Instruction of Amenemope, and in 1924 Erman pointed out how closely it matches Proverbs, above all 22:17 to 23:11.",
+    "names": ["Erman"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-instruction-of-amenemope"],
+    "note": "Was 'matches Proverbs 22:17 to 24:22'; WP says Erman's 1924 list of correspondences was concentrated in Proverbs 22:17-23:11, so it now reads 'matches Proverbs, above all 22:17 to 23:11'. WP also: Budge published the papyrus in 1922 and 1923",
+    "verified": {
+      "ok": true,
+      "note": "Opened WP Instruction of Amenemope: Budge 1922 short account, full BM text 1923; Erman 1924 list of correspondences 'with the bulk of them concentrated in Proverbs 22:17-23:11'. New wording 'above all 22:17 to 23:11' matches; no error added."
+    }
+  }
+}
