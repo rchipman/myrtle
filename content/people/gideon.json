@@ -17,17 +17,20 @@
     {
       "text": "Gideon was threshing wheat in a winepress to hide it from the Midianites.",
       "certainty": "scripture",
-      "refs": ["Judg 6:11"]
+      "refs": ["Judg 6:11"],
+      "section": "story"
     },
     {
       "text": "He tested God twice with a fleece.",
       "certainty": "scripture",
-      "refs": ["Judg 6:36-40"]
+      "refs": ["Judg 6:36-40"],
+      "section": "story"
     },
     {
       "text": "He refused to rule, saying the LORD would rule over Israel.",
       "certainty": "scripture",
-      "refs": ["Judg 8:23"]
+      "refs": ["Judg 8:23"],
+      "section": "words"
     },
     {
       "text": "The meaning of his other name, Jerubbaal, is debated.",
@@ -44,6 +47,25 @@
           "text": "Lester Grabbe calls that explanation nonsensical and says the name means something like let Baal be great.",
           "sources": ["wikipedia-gideon"]
         }
+      ],
+      "section": "family"
+    },
+    {
+      "text": "Does the Jerubbaal jug from Khirbet al-Ra'i name Gideon?",
+      "certainty": "debated",
+      "sources": ["wikipedia-khirbet-al-rai", "wikipedia-gideon"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Another man of the name",
+          "text": "The excavators read the name Jerubbaal and think it was probably another man of that name, though its use in that age suggests the stories keep real memories.",
+          "sources": ["wikipedia-khirbet-al-rai"]
+        },
+        {
+          "label": "Perhaps not Jerubbaal",
+          "text": "Haggai Misgav notes the writing is broken and suggests it could read Azrubaal, so the name itself is uncertain.",
+          "sources": ["wikipedia-khirbet-al-rai"]
+        }
       ]
     }
   ],
@@ -52,5 +74,112 @@
     "people": ["abimelech"],
     "places": ["ophrah", "midian"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Gideon was a farmer from Ophrah in the tribe of Manasseh, in the days of the judges, when raiders from Midian stripped Israel's fields every year. The angel of the LORD found him hiding his wheat and called him a mighty man of valor. After asking for signs with a fleece, he led just three hundred men in a night attack with horns, jars and torches, and Midian's camp fled. He turned down the offer to be king, but the gold ephod he made became a snare to Israel.[^wikipedia-gideon]"
+      ],
+      "when-where": [
+        "Gideon lived in Ophrah of the Abiezrites, a clan of the tribe of Manasseh (Judges 6:11, 6:15). Where Ophrah stood is not known for certain. His battle was fought in the Valley of Jezreel, by the spring of Harod and the hill of Moreh (Judges 6:33; 7:1).[^wikipedia-gideon]",
+        "The Bible gives no date in our terms. Judges places him after Deborah and before his son Abimelech, in the time between Joshua and the kings, and its counts of years are widely seen as a later, schematic framework.[^wikipedia-book-of-judges] A jug inscription with the name Jerubbaal, dated to the 1100s BC, shows the name was in use in about that age.[^wikipedia-khirbet-al-rai]"
+      ],
+      "family": [
+        "Gideon was the son of Joash the Abiezrite, and called himself “the youngest in my father's house” (Judges 6:11, 6:15). He had brothers, “the sons of my mother,” whom the kings of Midian had killed at Tabor (Judges 8:18-19).",
+        "He “had seventy sons of his own, since he had many wives” (Judges 8:30). Jether was his firstborn (Judges 8:20). A concubine in Shechem bore him Abimelech, and Jotham was his youngest son (Judges 8:31; 9:5).",
+        "After he tore down his father's altar to Baal, he was given a second name, Jerubbaal, which Judges explains as “Let Baal contend with him” (Judges 6:32). Some scholars read it differently. His own name is often taken to mean something like “hewer.”[^wikipedia-gideon]"
+      ],
+      "role": [
+        "Gideon is one of the judges, the leaders God raised up to rescue Israel before there were kings. Scholars count him among the six major judges, whose stories are told at length.[^wikipedia-book-of-judges]",
+        "He is remembered as a deliverer in war rather than a judge of cases. When the Israelites asked him to found a royal line, he refused, and there was peace for forty years in his lifetime (Judges 8:22-23, 8:28).[^wikipedia-gideon]"
+      ],
+      "story": [
+        "For seven years the Midianites, Amalekites and other people of the east swept in at harvest “like a great swarm of locusts,” with camels beyond counting (Judges 6:1-5). The angel of the LORD came to Ophrah and found Gideon “threshing wheat in a winepress to hide it from the Midianites” (Judges 6:11). Gideon asked for a sign, and fire from the rock took his offering (Judges 6:17-21).",
+        "That night he tore down his father's altar to Baal and cut down the Asherah pole beside it, doing it by night because he was afraid. When the town wanted him dead, Joash answered, “If Baal is a god, let him contend for himself” (Judges 6:25-31).",
+        "With the Spirit of the LORD on him, Gideon called out Manasseh, Asher, Zebulun and Naphtali (Judges 6:34-35). Then he asked for the sign of the fleece, wet on dry ground, and the next night dry on wet ground (Judges 6:36-40).",
+        "God said he had too many men, “lest Israel glorify themselves over Me.” The fearful went home, and of those left, only the three hundred who lapped the water stayed (Judges 7:2-7). After he overheard a Midianite tell a dream of a barley loaf flattening a tent, the three hundred broke their jars, held up torches, blew their horns and shouted, “A sword for the LORD and for Gideon!” The camp fled in confusion (Judges 7:13-22).",
+        "Gideon chased the kings Zebah and Zalmunna across the Jordan, calmed the angry men of Ephraim, and dealt harshly with the towns of Succoth and Penuel, which had refused his men bread (Judges 8:1-17). Then he made an ephod from the gold earrings of the spoil (Judges 8:24-27)."
+      ],
+      "words": [
+        "His first words to the angel were a hard question: “if the LORD is with us, why has all this happened to us?” (Judges 6:13). When sent, he answered, “how can I save Israel? Indeed, my clan is the weakest in Manasseh” (Judges 6:15).",
+        "When the people asked him to rule, he gave the line Judges remembers him for: “I will not rule over you, nor will my son. The LORD shall rule over you” (Judges 8:23)."
+      ],
+      "character": [
+        "Gideon begins afraid and unsure. He hides his wheat, acts by night, and asks for sign after sign (Judges 6:11, 6:27, 6:36-40). God meets him patiently, and even offers a last sign before the battle, if he is afraid (Judges 7:10-11).",
+        "In victory he could be wise, turning away Ephraim's anger with soft words (Judges 8:1-3), and he refused the crown. But he was also severe with Succoth and Penuel, and his gold ephod led Israel astray: “it became a snare to Gideon and his household” (Judges 8:27). Christian readers have long praised his humility and faith; the text itself also shows where he went wrong.[^wikipedia-gideon]"
+      ],
+      "allies-rivals": [
+        "His enemies were Midian and its allies: the princes Oreb and Zeeb, taken by the men of Ephraim, and the kings Zebah and Zalmunna, whom Gideon caught himself (Judges 7:25; 8:12). His father Joash stood by him against the town, and his servant Purah went with him to spy on the camp (Judges 6:31; 7:10-11).",
+        "Among his own people there was friction. Ephraim complained that it had not been called, and the leaders of Succoth and Penuel would not feed his tired men (Judges 8:1, 8:5-8)."
+      ],
+      "end": [
+        "“Gideon son of Joash died at a ripe old age and was buried in the tomb of his father Joash in Ophrah” (Judges 8:32). As soon as he was gone, Israel turned to Baal-berith and did not show kindness to his house (Judges 8:33-35).",
+        "His son Abimelech then made himself king at Shechem, a tyrant in Judges' telling, and killed his brothers.[^wikipedia-book-of-judges] Only Jotham, the youngest, escaped, and from Mount Gerizim he told the parable of the trees choosing a king (Judges 9:5-21)."
+      ],
+      "later": [
+        "Samuel names Jerubbaal first among the deliverers God sent (1 Samuel 12:11). A psalm prays that God's enemies be made “like Zebah and Zalmunna” (Psalm 83:11), and Isaiah looks back to “the day of Midian” as a picture of God breaking an oppressor's yoke (Isaiah 9:4; 10:26).",
+        "Hebrews lists him among the people of faith: “Time will not allow me to tell of Gideon, Barak, Samson, Jephthah” (Hebrews 11:32).[^wikipedia-gideon]"
+      ],
+      "outside": [
+        "No record from his day names Gideon for certain. In 2021 archaeologists announced a short inscription on a jar from Khirbet al-Ra'i, about 4 km west of Lachish, read as Jerubbaal and dated to the 1100s BC. The excavators think it probably names another man of the same name, and the reading itself is debated.[^wikipedia-khirbet-al-rai]",
+        "Many Muslims revere Gideon as a holy man, and Talut, the Quran's Saul, is often set beside him, since the Quran tells of a test at a river for Talut's army (Quran 2:249).[^wikipedia-gideon] Gideons International, founded in 1899 to give away free Bibles, took his name, and its sign is a two-handled pitcher and a torch.[^wikipedia-gideon]"
+      ],
+      "art": [
+        "Maarten van Heemskerck painted Gideon and the fleece in 1550, and Julius Schnorr von Carolsfeld drew his call for his picture Bible in 1860.[^wikipedia-gideon]",
+        "Medieval Christians read Gideon's fleece as a symbol of Mary, and it appears with the Annunciation in a Netherlandish book of hours of about 1500. To “put out a fleece” is still a saying for asking God for a sign before acting.[^wikipedia-gideon]"
+      ],
+      "questions": [
+        "The angel called Gideon a mighty man of valor while he was hiding. What do you think God saw in him?",
+        "Gideon asked for sign after sign. When is asking for a sign faith, and when is it doubt?",
+        "He refused the crown but made a gold ephod. Why do you think the gift became a snare?"
+      ]
+    },
+    "hover": {
+      "role": "Judge who freed Israel from Midian",
+      "when-where": "Ophrah in Manasseh, judges' era",
+      "story": "Routed Midian with 300 men"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "300",
+          "label": "men who lapped the water and stayed",
+          "source": "wikipedia-gideon"
+        },
+        {
+          "value": "7 years",
+          "label": "Midian's raids before he was called",
+          "source": "wikipedia-gideon"
+        }
+      ],
+      "end": [
+        {
+          "value": "40 years",
+          "label": "of rest for the land in his days",
+          "source": "wikipedia-gideon"
+        }
+      ],
+      "family": [
+        {
+          "value": "70",
+          "label": "sons of his own, by many wives",
+          "source": "wikipedia-gideon"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "What does Jerubbaal mean? Judges says “Let Baal contend with him,” but the scholar Lester Grabbe calls that explanation nonsensical and reads it as something like “Let Baal be great.”[^wikipedia-gideon]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Jerubbaal jar from Khirbet al-Ra'i, announced in 2021, carries one of the few names from the age of the judges ever found written. Its excavators still think it was probably a different Jerubbaal.[^wikipedia-khirbet-al-rai]"
+      },
+      "art": {
+        "kind": "look-closer",
+        "text": "In a Netherlandish book of hours of about 1500, Gideon's fleece sits in a scene of the Annunciation, because medieval Christians read the fleece as a symbol of Mary.[^wikipedia-gideon]"
+      }
+    }
+  }
 }
