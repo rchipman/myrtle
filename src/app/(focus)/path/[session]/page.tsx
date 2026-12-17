@@ -1,5 +1,10 @@
 import { glossed } from "@/components/myrtle/glossed";
 import type { Metadata } from "next";
+import {
+  FinishButton,
+  GoOnButton,
+  ReviewFirstLink,
+} from "@/components/path/go-on";
 import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import Image from "next/image";
@@ -575,33 +580,49 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             prompt={session.reflect ?? "What stayed with you from this step?"}
           />
           <CardsWhenReviewSkipped session={session.id} faces={faces} />
+          {!side && (
+            <ReviewFirstLink
+              data={{
+                catalog: journeyCatalog(),
+                stations: journeyStations(),
+                awards: journeyAwards(),
+              }}
+            />
+          )}
         </>
       ),
-    },
-    {
-      id: "next",
-      label: "Next",
-      backdrop: nextIdea ? ideaArt(nextIdea) : undefined,
-      title: side
-        ? "Back to the road"
-        : next
-          ? "What comes next"
-          : "The end of the path",
-      content: (
-        <NextStep
-          session={session.id}
-          next={next ?? null}
-          onward={onward}
-          allHref={pathHref(path.id)}
-          road={side ? { next: nextView ?? null } : undefined}
-          data={{
-            catalog: journeyCatalog(),
-            stations: journeyStations(),
-            awards: journeyAwards(),
+      action: side ? undefined : next ? (
+        <GoOnButton
+          go={{
+            from: session.id,
+            to: next,
+            boardHref: pathHref(path.id),
           }}
         />
+      ) : (
+        <FinishButton href={onward.length ? "/paths" : "/journey"} />
       ),
     },
+    // A road stop ends on Reflect: its button starts the move to the next
+    // stop through the board (path-step-transition). Only a side stop keeps
+    // a Next step, back to the road.
+    ...(side
+      ? [
+          {
+            id: "next",
+            label: "Next",
+            backdrop: nextIdea ? ideaArt(nextIdea) : undefined,
+            title: "Back to the road",
+            content: (
+              <NextStep
+                session={session.id}
+                allHref={pathHref(path.id)}
+                road={{ next: nextView ?? null }}
+              />
+            ),
+          },
+        ]
+      : []),
   ];
 
   // The session's own path, for its progress (the layout hands down the main one).
@@ -615,6 +636,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       >
         <div>
           <SessionSteps
+            session={session.id}
             steps={steps}
             backHref={pathHref(path.id)}
             backLabel={path.title}

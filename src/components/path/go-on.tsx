@@ -1,0 +1,79 @@
+"use client";
+
+import { ArrowRight } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { buttonClass } from "@/components/myrtle/button";
+import Link from "@/components/myrtle/link";
+import { useJourney, type JourneyData } from "@/lib/progress/hooks";
+import { reducedMotion, startTravel } from "@/lib/path-travel";
+
+export type GoOn = {
+  /** This stop and the next, by id, and where the board is. */
+  from: string;
+  to: { id: string; n: number; title: string; minutes: number };
+  boardHref: string;
+};
+
+/** How long the deck takes to slide down. */
+const DOWN_MS = 420;
+
+/**
+ * Reflect's main button. It starts the move to the next stop: the deck slides
+ * down, then the Path board takes over (PathJourney reads the flag). With
+ * reduced motion the deck just gives way to the board.
+ */
+export function GoOnButton({ go }: { go: GoOn }) {
+  const router = useRouter();
+  const start = () => {
+    startTravel({ from: go.from, to: go.to.id });
+    const deck = document.querySelector<HTMLElement>(
+      ".session-focus .focus-card",
+    );
+    if (reducedMotion() || !deck) return router.push(go.boardHref);
+    deck.animate([{ translate: "0 0" }, { translate: "0 110%" }], {
+      duration: DOWN_MS,
+      easing: "cubic-bezier(.5,0,.75,0)",
+      fill: "forwards",
+    });
+    window.setTimeout(() => router.push(go.boardHref), DOWN_MS);
+  };
+  return (
+    <button
+      type="button"
+      onClick={start}
+      onPointerEnter={() => router.prefetch(go.boardHref)}
+      className={`${buttonClass()} whitespace-nowrap`}
+    >
+      <span>
+        On to stop {go.to.n}
+        <span className="max-sm:sr-only">
+          : {go.to.title} · {go.to.minutes} min
+        </span>
+      </span>
+      <ArrowRight aria-hidden className="size-4" />
+    </button>
+  );
+}
+
+/** The last stop of a path: the way out of it. */
+export function FinishButton({ href }: { href: string }) {
+  return (
+    <Link href={href} className={`${buttonClass()} whitespace-nowrap`}>
+      Finish the path
+      <ArrowRight aria-hidden className="size-4" />
+    </Link>
+  );
+}
+
+/** Under the reflection: a review waiting, offered, never in the way. */
+export function ReviewFirstLink({ data }: { data: JourneyData }) {
+  const j = useJourney(data);
+  if (!j || j.pending.length === 0) return null;
+  return (
+    <p className="mt-(--space-6) type-ui-caption text-ink-muted">
+      <Link href="/journey/review" className="link-underline hover:text-ink">
+        Review your cards first
+      </Link>
+    </p>
+  );
+}

@@ -1,0 +1,36 @@
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { markDeckUp, startTravel, takeDeckUp, takeTravel } from "./path-travel";
+
+describe("the move between Path stops", () => {
+  beforeEach(() => {
+    const store = new Map<string, string>();
+    vi.stubGlobal("sessionStorage", {
+      getItem: (k: string) => store.get(k) ?? null,
+      setItem: (k: string, v: string) => void store.set(k, v),
+      removeItem: (k: string) => void store.delete(k),
+    });
+    vi.useRealTimers();
+  });
+
+  it("hands the board the stop to leave and the stop to reach, once", () => {
+    startTravel({ from: "a", to: "b" });
+    expect(takeTravel()).toMatchObject({ from: "a", to: "b" });
+    expect(takeTravel()).toBeNull();
+  });
+
+  it("slides up only the stop the board named, once", () => {
+    markDeckUp("b");
+    expect(takeDeckUp("c")).toBe(false);
+    markDeckUp("b");
+    expect(takeDeckUp("b")).toBe(true);
+    expect(takeDeckUp("b")).toBe(false);
+  });
+
+  it("ignores a flag left over from long ago", () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(0);
+    startTravel({ from: "a", to: "b" });
+    vi.setSystemTime(60_000);
+    expect(takeTravel()).toBeNull();
+  });
+});

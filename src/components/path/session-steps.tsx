@@ -5,6 +5,7 @@ import {
   createContext,
   useContext,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -19,6 +20,7 @@ import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
 import { buttonClass } from "@/components/myrtle/button";
 import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
+import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 
 export type SessionStep = {
   /** The step's anchor ("where", "read-1", "check"…), kept in the URL hash. */
@@ -49,6 +51,8 @@ export type SessionStep = {
   /** The step is left out when none of these question keys is due for review
    * today. Decided once, when the stop opens, so the count holds. */
   skipUnlessDue?: string[];
+  /** On the last step, the main button in the footer (Continue's place). */
+  action?: ReactNode;
 };
 
 const ReviewShown = createContext(false);
@@ -79,7 +83,10 @@ export function SessionSteps({
   backLabel,
   title,
   overline,
+  session,
 }: {
+  /** The stop's id: a deck that arrives from the board slides up. */
+  session?: string;
   steps: SessionStep[];
   backHref: string;
   backLabel: string;
@@ -112,6 +119,16 @@ export function SessionSteps({
   );
   const reviewShown = steps.some((s) => s.id === "review");
   const [index, setIndex] = useState(0);
+  // Arriving from the board (the move to the next stop): the deck slides up.
+  useLayoutEffect(() => {
+    if (!session || !takeDeckUp(session) || reducedMotion()) return;
+    document
+      .querySelector<HTMLElement>(".session-focus .focus-card")
+      ?.animate([{ translate: "0 110%" }, { translate: "0 0" }], {
+        duration: 520,
+        easing: "cubic-bezier(.2,.7,.2,1)",
+      });
+  }, [session]);
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);
   const scroller = useRef<HTMLDivElement>(null);
   const moved = useRef(false);
@@ -271,20 +288,20 @@ export function SessionSteps({
                 </span>
                 <ArrowRight aria-hidden className="size-4" />
               </button>
+            ) : after ? (
+              <button
+                type="button"
+                onClick={() => go(index + 1)}
+                className={`${PRIMARY} justify-self-end`}
+              >
+                <span>
+                  Continue
+                  <span className="max-sm:sr-only">: {after.label}</span>
+                </span>
+                <ArrowRight aria-hidden className="size-4" />
+              </button>
             ) : (
-              after && (
-                <button
-                  type="button"
-                  onClick={() => go(index + 1)}
-                  className={`${PRIMARY} justify-self-end`}
-                >
-                  <span>
-                    Continue
-                    <span className="max-sm:sr-only">: {after.label}</span>
-                  </span>
-                  <ArrowRight aria-hidden className="size-4" />
-                </button>
-              )
+              <span className="justify-self-end">{here.action}</span>
             )}
           </div>
         }

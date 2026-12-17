@@ -26,17 +26,11 @@ import type { QuestionView, QuizView } from "@/components/progress/quiz";
 import { CheckRunner, type CheckItem } from "./check-runner";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { clearReturn, getReturn, setReturn } from "@/lib/path-return";
-import {
-  useJourney,
-  useProgress,
-  useToday,
-  type JourneyData,
-} from "@/lib/progress/hooks";
+import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys, questionKey } from "@/lib/progress/rules";
 import { markSeen, recordView, saveReflection } from "@/lib/progress/store";
 import { usePath, usePathProgress } from "./path-context";
 import { useReviewShown } from "./session-steps";
-import { cn } from "@/lib/cn";
 
 /** The card's moment, loaded only when one is due, so the cards and the
  * passport code it draws on stay off the chapter and session pages. */
@@ -582,35 +576,22 @@ export type OnwardPath = {
 };
 
 /**
- * What comes next. A milestone review waiting comes first, gently (it opens
- * the way on the journey, never the path); otherwise the next session. If
- * this session isn't done yet, it says kindly what is left, and still offers
- * the way on. After a path's last step there is no next session, so it
- * offers other paths to walk instead (`onward`). A side stop (`road`) leads
- * back to the road instead: the road session after the one it branches
- * from, or the board when there is none.
+ * A side stop's last step: back to the road, to the session after the one it
+ * branches from, or the board when there is none. (A road stop ends on
+ * Reflect, whose button starts the move to the next stop: go-on.tsx.)
  */
 export function NextStep({
   session,
-  next,
-  onward = [],
   allHref = "/path",
   road,
-  data,
 }: {
   session: string;
-  next: NextSession | null;
-  onward?: OnwardPath[];
   allHref?: string;
-  /** Set on a side stop: where the road picks up again (null: the board). */
-  road?: { next: NextSession | null };
-  data: JourneyData;
+  /** Where the road picks up again (null: the board). */
+  road: { next: NextSession | null };
 }) {
-  const j = useJourney(data);
   const p = usePathProgress();
   const s = stepOf(p, session);
-  const review = !!j && j.pending.length > 0;
-
   const left: string[] = [];
   if (s && !s.complete) {
     if (s.toRead.length)
@@ -620,140 +601,41 @@ export function NextStep({
         `${left.length ? count(s.questionsLeft, "question", "questions") : capital(count(s.questionsLeft, "question", "questions"))} left to collect this step's cards`,
       );
   }
-  const nextHref = next ? `/path/${next.id}` : "/journey";
-  const nextLabel = next ? `Step ${next.n}: ${next.title}` : "My Journey";
-
-  if (road) {
-    const back = road.next;
-    return (
-      <div className="space-y-(--space-5)">
-        <p className="font-reading text-lg leading-relaxed">
-          {s?.complete
-            ? "This side stop is done. "
-            : left.length > 0
-              ? `${left.join(", and ")}. You can come back to them any time. `
-              : ""}
-          A side stop is never needed to go on, so step back onto the road
-          whenever you like.
-        </p>
-        {back && (
-          <div className="max-w-xl border-t border-rule pt-(--space-4)">
-            <p className="type-kicker text-ink">
-              Back on the road · Step {back.n} · {back.era}
-            </p>
-            <p className="mt-(--space-1) type-headline-s">{back.title}</p>
-            <p className="mt-(--space-1) type-ui-caption text-ink-muted">
-              About {back.minutes} minutes
-            </p>
-          </div>
-        )}
-        <div className="flex flex-wrap items-center gap-(--space-3)">
-          <ButtonLink href={back ? `/path/${back.id}` : allHref}>
-            Back to the road
-            <ArrowRight aria-hidden className="size-4" />
-          </ButtonLink>
-          <Link
-            href={allHref}
-            className="type-ui-caption text-ink-muted link-underline hover:text-ink"
-          >
-            All steps
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
+  const back = road.next;
   return (
     <div className="space-y-(--space-5)">
-      {s?.complete && (
-        <p className="font-reading text-lg leading-relaxed">
-          {p?.finished
-            ? "That's the whole path walked. Every step stays open to read again."
-            : "This step is done."}
-        </p>
-      )}
-      {left.length > 0 && (
-        <p className="font-reading text-lg leading-relaxed">
-          {left.join(", and ")}. You can come back to them any time.
-        </p>
-      )}
-
-      {next && (
+      <p className="font-reading text-lg leading-relaxed">
+        {s?.complete
+          ? "This side stop is done. "
+          : left.length > 0
+            ? `${left.join(", and ")}. You can come back to them any time. `
+            : ""}
+        A side stop is never needed to go on, so step back onto the road
+        whenever you like.
+      </p>
+      {back && (
         <div className="max-w-xl border-t border-rule pt-(--space-4)">
           <p className="type-kicker text-ink">
-            Next · Step {next.n} · {next.era}
+            Back on the road · Step {back.n} · {back.era}
           </p>
-          <p className="mt-(--space-1) type-headline-s">{next.title}</p>
+          <p className="mt-(--space-1) type-headline-s">{back.title}</p>
           <p className="mt-(--space-1) type-ui-caption text-ink-muted">
-            About {next.minutes} minutes
+            About {back.minutes} minutes
           </p>
         </div>
       )}
-
-      {!next && onward.length > 0 && (
-        <section aria-labelledby="onward" className="max-w-2xl">
-          <h3 id="onward" className="type-ui-heading text-ink">
-            Where now? Another path to walk
-          </h3>
-          <ul className="mt-(--space-3) grid gap-(--space-3)">
-            {onward.map((o) => (
-              <li key={o.id}>
-                <Link
-                  href={o.href}
-                  className={cn(
-                    "group block border-t border-rule pt-(--space-3) hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
-                  )}
-                >
-                  <span className="flex items-baseline justify-between gap-(--space-3)">
-                    <span className="type-headline-s">{o.title}</span>
-                    <span className="shrink-0 type-ui-caption text-ink-muted">
-                      {o.steps} steps
-                    </span>
-                  </span>
-                  <span className="mt-(--space-1) block font-reading leading-relaxed text-ink-muted">
-                    {o.summary}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {j?.station && (
-        <p className="type-ui-caption text-ink-muted">
-          On your journey: {j.station.current.place}
-          {j.station.next &&
-            ` · ${j.station.along}% of the way to ${j.station.next.place}`}
-        </p>
-      )}
-
-      {review ? (
-        <div className="space-y-(--space-3)">
-          <p className="font-ui text-[0.9375rem]">
-            Before the next step, a short review of your cards.
-          </p>
-          <div className="flex flex-wrap items-center gap-(--space-3)">
-            <ButtonLink href="/journey/review">Review your cards</ButtonLink>
-            <ButtonLink href={nextHref} prefetch="auto" variant="secondary">
-              {next ? "Go on to the next step" : "My Journey"}
-            </ButtonLink>
-          </div>
-        </div>
-      ) : (
-        <div className="flex flex-wrap items-center gap-(--space-3)">
-          <ButtonLink href={nextHref} prefetch="auto">
-            {next ? `Next: ${nextLabel}` : "See My Journey"}
-            <ArrowRight aria-hidden className="size-4" />
-          </ButtonLink>
-          <Link
-            href={allHref}
-            className="type-ui-caption text-ink-muted link-underline hover:text-ink"
-          >
-            All steps
-          </Link>
-        </div>
-      )}
+      <div className="flex flex-wrap items-center gap-(--space-3)">
+        <ButtonLink href={back ? `/path/${back.id}` : allHref}>
+          Back to the road
+          <ArrowRight aria-hidden className="size-4" />
+        </ButtonLink>
+        <Link
+          href={allHref}
+          className="type-ui-caption text-ink-muted link-underline hover:text-ink"
+        >
+          All steps
+        </Link>
+      </div>
     </div>
   );
 }

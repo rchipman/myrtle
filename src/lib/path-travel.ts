@@ -1,0 +1,46 @@
+/**
+ * The move from one Path stop to the next goes through the Path board: the
+ * deck slides down, the board travels from this stop to the next, the next
+ * stop's deck slides up. The two ends tell each other through sessionStorage
+ * (a flag that goes stale in seconds), so a reload never replays it.
+ */
+const TRAVEL_KEY = "myrtle-path-travel";
+const DECK_UP_KEY = "myrtle-path-deck-up";
+/** A flag older than this is a leftover, not a move in progress. */
+const FRESH_MS = 15_000;
+
+export type Travel = { from: string; to: string };
+
+function put(key: string, value: object) {
+  try {
+    sessionStorage.setItem(key, JSON.stringify({ ...value, at: Date.now() }));
+  } catch {
+    /* private mode: the move just doesn't play */
+  }
+}
+
+function take<T>(key: string, keep = false): T | null {
+  try {
+    const raw = sessionStorage.getItem(key);
+    if (!raw) return null;
+    if (!keep) sessionStorage.removeItem(key);
+    const v = JSON.parse(raw) as T & { at: number };
+    return Date.now() - v.at < FRESH_MS ? v : null;
+  } catch {
+    return null;
+  }
+}
+
+/** The deck is going down: the board should travel from `from` to `to`. */
+export const startTravel = (t: Travel) => put(TRAVEL_KEY, t);
+/** The board reads it once, as it opens. */
+export const takeTravel = () => take<Travel>(TRAVEL_KEY);
+/** The board is done: the stop `to` should slide its deck up. */
+export const markDeckUp = (to: string) => put(DECK_UP_KEY, { to });
+/** The stop reads it once, as it opens: true when it should slide up. */
+export const takeDeckUp = (session: string) =>
+  take<{ to: string }>(DECK_UP_KEY)?.to === session;
+
+export const reducedMotion = () =>
+  typeof window !== "undefined" &&
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;

@@ -46,6 +46,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 
 - **A path, stop by stop**: `PathBoard` (path/path-board.tsx), each stop a `StepStamp` (path/step-stamp.tsx) in a frame from the award family. Pages: /path, /paths/[path]. Specimen: #path-board.
 - **One step of a path**: `SessionSteps` (path/session-steps.tsx) inside `FocusCard`, its sources in `SourcesSheet`. Pages: /path/[session]. Specimen: #path-step.
+- **Moving to the next stop**: Reflect's `GoOnButton` (path/go-on.tsx) slides the deck down and hands off to `PathJourney`, which travels the marker with a `Letterbox` and slides the next deck up (src/lib/path-travel.ts carries the hand-off). Pages: /path/[session], /paths/[path]. Specimen: #path-step.
 - **A path as a passport**: the passport `Cover` (passport/flip-passport.tsx), `PassportCard` (progress/journey-row.tsx) on My Journey. Pages: /journey, /paths. Specimen: #passports.
 
 ### Sources and evidence

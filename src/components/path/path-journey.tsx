@@ -54,7 +54,13 @@ import type {
   PathStop,
   SideStopCard,
 } from "@/lib/content/path-stops";
-import { useProgress } from "@/lib/progress/hooks";
+import { useRouter } from "next/navigation";
+import {
+  useJourney,
+  useProgress,
+  type JourneyData,
+} from "@/lib/progress/hooks";
+import { markDeckUp, takeTravel, type Travel } from "@/lib/path-travel";
 import { latestAnswers, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
@@ -154,7 +160,10 @@ function usePointerLean(reduced: boolean) {
 export function PathJourney({
   stops,
   chart,
+  journey,
 }: {
+  /** For the journey line shown while the move to the next stop runs. */
+  journey: JourneyData;
   stops: PathStop[];
   /** The antique chart, rendered on the server, laid behind the road. */
   chart: ReactNode;
@@ -162,6 +171,13 @@ export function PathJourney({
   const progress = useProgress();
   const walked = usePathProgress();
   const reduced = useReducedMotion();
+  const router = useRouter();
+  const j = useJourney(journey);
+  // Arriving from a stop's Reflect button: this board carries the reader to
+  // the next stop (path-step-transition). Read once, on the first render.
+  const [move] = useState<Travel | null>(() =>
+    typeof window === "undefined" ? null : takeTravel(),
+  );
   const [stageRef, { w: width, h: height }] = useSize();
   const narrow = width < 640;
   const { onPointerMove, onPointerLeave } = usePointerLean(reduced);
@@ -189,7 +205,10 @@ export function PathJourney({
   }, [progress, stops, walked]);
 
   // null follows the reader's current stop until they choose one.
-  const [chosen, setChosen] = useState<number | null>(null);
+  const [chosen, setChosen] = useState<number | null>(() => {
+    const at = move ? stops.findIndex((s) => s.id === move.from) : -1;
+    return at >= 0 ? at : null;
+  });
   const sel = chosen ?? current;
   const [fanned, setFanned] = useState<number | null>(null);
   const [travelMs, setTravelMs] = useState(TRAVEL_MS);
@@ -235,6 +254,35 @@ export function PathJourney({
       reduced ? 0 : ms - 120,
     );
   };
+  // The move: bars close in, the marker travels to the next stop and its
+  // scene, then the next stop's deck slides up. A tap or key skips ahead.
+  useEffect(() => {
+    if (!move) return;
+    const to = stops.findIndex((s) => s.id === move.to);
+    const finish = () => {
+      markDeckUp(move.to);
+      router.push(`/path/${move.to}`);
+    };
+    const wait = to < 0 ? 0 : (reduced ? 0 : trip(1).ms) + 900;
+    const t1 = window.setTimeout(() => to >= 0 && go(to), reduced ? 0 : 900);
+    const t2 = window.setTimeout(finish, (reduced ? 0 : 900) + wait);
+    const skip = () => {
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+      finish();
+    };
+    window.addEventListener("pointerdown", skip, { once: true });
+    window.addEventListener("keydown", skip, { once: true });
+    return () => {
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+      window.removeEventListener("pointerdown", skip);
+      window.removeEventListener("keydown", skip);
+    };
+    // runs once: the move is read once
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   // The camera has arrived: the stop grows into the medallion, the cloud fans.
   const isFanned = fanned === -1 || fanned === sel;
   // The caption keeps the last stop arrived at while it sinks away.
@@ -553,8 +601,60 @@ export function PathJourney({
           )
         }
       />
+      {move && <Letterbox reduced={reduced} line={journeyLine(j)} />}
     </section>
   );
+}
+
+/** Bars over the top and foot of the board while the move runs; the journey line rides in the foot. */
+function Letterbox({
+  reduced,
+  line,
+}: {
+  reduced: boolean;
+  line: string | null;
+}) {
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const t = window.setTimeout(() => setShown(true), 30);
+    return () => window.clearTimeout(t);
+  }, []);
+  const bar = cn(
+    "pointer-events-none absolute inset-x-0 z-30 h-[11%] bg-ink",
+    reduced
+      ? "transition-opacity duration-300"
+      : "transition-transform duration-[600ms] ease-out",
+  );
+  const hide = (side: "top" | "bottom") =>
+    reduced
+      ? { opacity: shown ? 1 : 0 }
+      : {
+          transform: shown
+            ? "none"
+            : `translateY(${side === "top" ? "-100%" : "100%"})`,
+        };
+  return (
+    <>
+      <div aria-hidden className={cn(bar, "top-0")} style={hide("top")} />
+      <div
+        className={cn(bar, "bottom-0 flex items-center justify-center px-4")}
+        style={hide("bottom")}
+      >
+        {line && (
+          <p className="type-ui-caption text-on-ink/80" role="status">
+            {line}
+          </p>
+        )}
+      </div>
+    </>
+  );
+}
+
+function journeyLine(j: ReturnType<typeof useJourney>) {
+  if (!j?.station) return null;
+  return j.station.next
+    ? `${j.station.current.place}, ${j.station.along}% of the way to ${j.station.next.place}`
+    : j.station.current.place;
 }
 
 function StopToken({

@@ -15,6 +15,11 @@ import Link from "@/components/myrtle/link";
 import { pathIndex, visiblePaths, type VisiblePath } from "@/lib/content/paths";
 import { MAIN_PATH } from "@/lib/path-href";
 import { PathJourney } from "./path-journey";
+import {
+  journeyAwards,
+  journeyCatalog,
+  journeyStations,
+} from "@/lib/content/site-content";
 import { PathTestLink } from "./path-test-link";
 
 /** The chart behind the road: Egypt to Babylon, the Path's whole world. */
@@ -52,6 +57,11 @@ export function PathBoard({ path }: { path: VisiblePath }) {
         </div>
       </FocusBar>
       <PathJourney
+        journey={{
+          catalog: journeyCatalog(),
+          stations: journeyStations(),
+          awards: journeyAwards(),
+        }}
         stops={pathStops(path.id)}
         chart={
           <AntiqueChart
