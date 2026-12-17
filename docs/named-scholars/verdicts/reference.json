@@ -1,0 +1,430 @@
+{
+  "content/reference/adoption.json#7addb87c65": {
+    "sentence": "Octavian, later the emperor Augustus, was adopted in Julius Caesar's will and inherited his money and his name.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-adoption-in-ancient-rome"],
+    "note": "Plain history of Octavian's adoption; Wikipedia Adoption in ancient Rome says he was adopted in Caesar's will and inherited his money and name."
+  },
+  "content/reference/anchor.json#df0806f008": {
+    "sentence": "One in the catacomb of Domitilla dates to the end of the first century, and many more appear in the next two centuries.",
+    "names": ["Domitilla"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-christian-symbolism"],
+    "note": "Domitilla is the catacomb's name; Wikipedia Christian symbolism gives the late first-century anchor there."
+  },
+  "content/reference/anchor.json#e41e6cef38": {
+    "sentence": "One in the catacomb of Domitilla dates to the end of the first century, and anchors appear often on catacomb graves in the 100s and 200s.",
+    "names": ["Domitilla"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-christian-symbolism"],
+    "note": "Domitilla is the catacomb's name; Wikipedia Christian symbolism: anchor frequent in catacomb epitaphs in the 2nd and 3rd centuries."
+  },
+  "content/reference/antichrist.json#018921671b": {
+    "sentence": "Early writers like Irenaeus, Tertullian and Hippolytus joined John's word to Paul's man of lawlessness, Daniel's little horn and the beast of Revelation.",
+    "names": ["Irenaeus", "Tertullian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-antichrist"],
+    "note": "Wikipedia Antichrist lead: Irenaeus, Tertullian and Hippolytus expanded on the idea, linking it to the man of lawlessness; the lead names the little horn and the beast; Hippolytus tied it to Revelation's beast and Daniel's horn."
+  },
+  "content/reference/antichrist.json#22c7d9a215": {
+    "sentence": "Irenaeus, Tertullian and Hippolytus linked it with the man of sin, the little horn of Daniel and the beast of Revelation.",
+    "names": ["Irenaeus", "Tertullian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-antichrist"],
+    "note": "Wikipedia Antichrist: the three fathers expanded the idea, linking it to the man of lawlessness, Daniel's horn (Irenaeus on Dan 7, Hippolytus) and Revelation's beast (Hippolytus)."
+  },
+  "content/reference/atoning-sacrifice.json#243f0a3a4a": {
+    "sentence": "Dodd argued for “expiation,” the wiping away of sin, and some modern Bibles, such as the RSV, use that word.",
+    "names": ["Dodd"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-propitiation"],
+    "note": "Wikipedia Propitiation does not say Bibles followed Dodd, only that his 1935 expiation reading gained wide support and the RSV translated expiation. Now: some modern Bibles, such as the RSV, use that word.",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia Propitiation: Dodd put the case for hilasterion as expiation in 1935, it gained wide support; RSV (and NAB) translate hilasmos/hilasterion as expiation. Line now claims no more. Gloss 'the wiping away of sin' is not on the page (neighbouring, flagged)."
+    }
+  },
+  "content/reference/christian.json#4c0b03e6e6": {
+    "sentence": "His use of the name helped it win out, and Roman writers such as Pliny and Tacitus used it too.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-christians"],
+    "note": "Wikipedia Christians: Peter's endorsement led to the name being preferred; Pliny the Younger and Tacitus among the earliest non-Christian uses."
+  },
+  "content/reference/courier.json#ec56d53666": {
+    "sentence": "Herodotus described these riders, and his words are carved on a New York post office.",
+    "names": ["Herodotus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-angarium"],
+    "note": "Wikipedia Angarium gives Herodotus' description and the Farley Building inscription, but puts the praise on the Greco-Roman world. Praised became described.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Angarium: Herodotus (Histories VIII) describes the Persian couriers; a translated sentence from his account is inscribed on the Farley Building, New York. 'Described' is supported; 'his words' is a translation of his sentence."
+    }
+  },
+  "content/reference/devoted-to-destruction.json#16ad0bd21e": {
+    "sentence": "Maimonides taught that Joshua offered them three choices: to flee, to make peace, or to fight.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herem"],
+    "note": "Wikipedia Herem: Maimonides held Joshua offered three choices, leave, make peace or fight."
+  },
+  "content/reference/devoted-to-destruction.json#1cc97f412a": {
+    "sentence": "According to Christian Hofreiter, Augustine, Aquinas and Calvin defended reading these passages as real events God commanded.",
+    "names": ["Augustine", "Aquinas", "Calvin"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herem"],
+    "note": "Wikipedia Herem, reporting Hofreiter: Augustine, Aquinas and Calvin defended a literal reading at length."
+  },
+  "content/reference/devoted-to-destruction.json#6976f573cc": {
+    "sentence": "Some modern scholars, among them Kenneth Kitchen, point out that ancient war reports often used sweeping language that was not meant to be taken literally.",
+    "names": ["Kitchen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herem"],
+    "note": "Wikipedia Herem: Kenneth Kitchen agreed hyperbolic rhetoric was a regular feature of military reports, citing Egyptian texts and the Mesha Stele."
+  },
+  "content/reference/devoted-to-destruction.json#8d2bc0424a": {
+    "sentence": "According to Christian Hofreiter, Augustine, Thomas Aquinas and John Calvin read these passages as real events that God commanded, while Origen put the spiritual reading first without denying that the events happened.",
+    "names": ["Augustine", "Aquinas", "Calvin", "Origen"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-herem"],
+    "note": "Wikipedia Herem (Hofreiter) says Origen held the spiritual reading primary but did not deny the events were historical; nothing on enemies as sins. Dropped that clause, now: without denying that the events happened.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Herem (Christian views, Hofreiter): Augustine, Aquinas, Calvin defended a literal reading (real historical events God commanded); Origen held the spiritual interpretation primary but did not deny the events were historical. Matches the line; the dropped enemies-as-sins clause is gone."
+    }
+  },
+  "content/reference/devoted-to-destruction.json#d669a300ad": {
+    "sentence": "Kenneth Kitchen argued that sweeping language of total destruction was a regular feature of ancient war reports.",
+    "names": ["Kitchen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herem"],
+    "note": "Wikipedia Herem: Kitchen called exaggerated rhetoric a regular feature of military reports in the second and first millennia."
+  },
+  "content/reference/devoted-to-destruction.json#e6a10eb35f": {
+    "sentence": "Maimonides taught that Joshua offered the Canaanites three choices: to flee, to make peace, or to fight; the Talmud says they were first given a chance to leave.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herem"],
+    "note": "Wikipedia Herem: Maimonides' three choices; the Talmud says the Canaanites were first given the chance to leave."
+  },
+  "content/reference/elder.json#765f8d98d0": {
+    "sentence": "Jerome later wrote that a presbyter is the same as a bishop.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-presbyter"],
+    "note": "Wikipedia Presbyter quotes Jerome's Commentary on Titus: a presbyter is the same as a bishop."
+  },
+  "content/reference/elder.json#c1a0be4969": {
+    "sentence": "In the New Testament, presbyter was often not clearly distinguished from overseer, and Jerome wrote that a presbyter is the same as a bishop.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-presbyter"],
+    "note": "Wikipedia Presbyter: presbyter often not clearly distinguished from overseer in the NT; Jerome says a presbyter is the same as a bishop."
+  },
+  "content/reference/elemental-spirits.json#fd721ffa9a": {
+    "sentence": "Clinton Arnold read the stoicheia as evil, hostile powers, feared in the folk religion of Colossae.",
+    "names": ["Arnold"],
+    "verdict": "fixed",
+    "sources": ["dewaay-colossian-heresy-part-1"],
+    "note": "Mohr Siebeck page has no description and Wikipedia Colossians does not name Arnold. DeWaay (Critical Issues Commentary 69) reports Arnold concludes the stoicheia are evil, hostile powers that people feared, with folk religion behind the Colossian error. Dropped spirit, called on and Phrygia.",
+    "verified": {
+      "ok": true,
+      "note": "Opened cicministry.org issue69 (DeWaay): Arnold concludes the stoicheia are evil, hostile powers, feared by Jews and pagans, and that popular folk religion lies behind the Colossian error. Matches the line; spirit/Phrygia dropped."
+    }
+  },
+  "content/reference/enrolled-widow.json#a3f84eb1b5": {
+    "sentence": "John Chrysostom noticed that age alone was not enough: “It is not her own doing that she is threescore years old.”",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-14-1-timothy"],
+    "note": "New Advent Homily 14 on 1 Timothy has the quote word for word."
+  },
+  "content/reference/enrolled-widow.json#a86b5a4ccc": {
+    "sentence": "Chrysostom observed that being sixty was no merit in itself, so Paul also looked at a widow's good works.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-14-1-timothy"],
+    "note": "New Advent Homily 14: what merit is there in her years; without good works she may not be reckoned among the number."
+  },
+  "content/reference/fruit-of-the-spirit.json#48097dd993": {
+    "sentence": "The Catholic Church, following the Latin Vulgate, counts twelve fruits of the Spirit, a tradition defended by Thomas Aquinas.",
+    "names": ["Aquinas"],
+    "verdict": "ok",
+    "sources": ["wikipedia-fruit-of-the-holy-spirit"],
+    "note": "Wikipedia: the Catholic Church follows the Vulgate's twelve fruits; this tradition was defended by Thomas Aquinas."
+  },
+  "content/reference/fruit-of-the-spirit.json#e91cfe5987": {
+    "sentence": "The Latin Bible that the Catholic Church long used has twelve fruits, adding modesty, chastity and another word for patience, and Thomas Aquinas defended that list.",
+    "names": ["Aquinas"],
+    "verdict": "ok",
+    "sources": ["wikipedia-fruit-of-the-holy-spirit"],
+    "note": "Wikipedia: Vulgate's twelve fruits add modestia, castitas, longanimitas; tradition defended by Aquinas in the Summa."
+  },
+  "content/reference/fullness.json#81a2510f06": {
+    "sentence": "Church writers like Irenaeus answered them, and many readers think Colossians already insists that the fullness is found in Christ alone.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-pleroma"],
+    "note": "Wikipedia Pleroma cites Irenaeus' account of the Gnostic views and his refutation."
+  },
+  "content/reference/gentile.json#32db72c558": {
+    "sentence": "Simeon calls the baby Jesus “a light for revelation to the Gentiles”",
+    "names": ["Simeon"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Simeon is a Bible figure (Luke 2)."
+  },
+  "content/reference/gentile.json#4e2c918715": {
+    "sentence": "Simeon calls Jesus a light to the Gentiles, and in Acts the Holy Spirit is poured out on Gentiles too.",
+    "names": ["Simeon"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Simeon is a Bible figure (Luke 2)."
+  },
+  "content/reference/gentile.json#dbe3d5df63": {
+    "sentence": "Jerome's Latin Bible used it for the Hebrew goyim, “nations,” when the text meant peoples other than Israel.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-gentile"],
+    "note": "Wikipedia Gentile: in Jerome's Vulgate gentilis and gentes translate words like Hebrew goy, goyim."
+  },
+  "content/reference/god-breathed.json#e3aa07dab8": {
+    "sentence": "Jerome's Latin Bible put it divinitus inspirata, and from the Latin comes the English word inspiration.",
+    "names": ["Jerome"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-biblical-inspiration", "wiktionary-inspiration"],
+    "note": "Etymology of inspiration was unbacked; added Wiktionary (from Latin inspiratio, inspirare) beside Wikipedia's Jerome rendering divinitus inspirata.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Biblical inspiration: Jerome translated theopneustos of 2 Tim 3:16 as divinitus inspirata. Opened Wiktionary inspiration: from Middle English inspiracioun, Old French inspiration, Late Latin inspirationem, from inspiro. Both halves supported."
+    }
+  },
+  "content/reference/god-breathed.json#f1e0405799": {
+    "sentence": "The Greek theopneustos, translated “God-breathed” or “inspired by God,” was rendered divinitus inspirata in Jerome's Vulgate.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-biblical-inspiration"],
+    "note": "Wikipedia Biblical inspiration: Jerome translated theopneustos in 2 Tim 3:16 as divinitus inspirata."
+  },
+  "content/reference/household-code.json#4836325fca": {
+    "sentence": "Greek thinkers such as Aristotle wrote about running a household by pairing its members: husband and wife, father and children, master and slaves.",
+    "names": ["Aristotle"],
+    "verdict": "ok",
+    "sources": ["wikipedia-household-code"],
+    "note": "Wikipedia Household code: Aristotle's Politics I structures household management around master/slave, husband/wife, father/child."
+  },
+  "content/reference/household-code.json#9117ad69ce": {
+    "sentence": "Martin Luther gave such New Testament lists their German name, Haustafel, a table of household duties.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-household-code"],
+    "note": "Wikipedia Household code: the term derives from the heading Haustafel Luther used in his Small Catechism (1529)."
+  },
+  "content/reference/household-code.json#c45634915a": {
+    "sentence": "The name comes from Haustafel, a heading Martin Luther used in his Small Catechism of 1529.",
+    "names": ["Luther"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-household-code"],
+    "note": "Wikipedia Household code does not say Luther coined the term, only that it derives from the heading Haustafel in his Small Catechism (1529). Claim reworded to that.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Household code: the term derives from the heading Haustafel used by Martin Luther in his Small Catechism (1529); page does not say he coined it, and the claim no longer does."
+    }
+  },
+  "content/reference/hyssop.json#f9877179b4": {
+    "sentence": "Jewish teachers such as Saadia Gaon and Maimonides identified it with a herb, Syrian oregano, that grows wild in Israel.",
+    "names": ["Maimonides"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-ezov"],
+    "note": "Wikipedia Ezov: Maimonides, Saadia Gaon and earlier commentators identified ezov with Origanum syriacum, which grows wild in Israel; among rocks was unbacked, now grows wild.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Ezov: Maimonides, Saadia Gaon and earlier Jewish commentators identified ezov with Origanum syriacum, which grows wild in Israel; primary ingredient of za'atar. 'Syrian oregano' as the English name is not on the page but is the plain name of the species. Neighbouring: 'sharp smell' is not on the page (it says aromatic)."
+    }
+  },
+  "content/reference/itching-ears.json#7e4faf2d82": {
+    "sentence": "Matthew Poole wrote that their ears itch, and they must have those that will scratch them.",
+    "names": ["Poole"],
+    "verdict": "ok",
+    "sources": ["wikipedia-itching-ears"],
+    "note": "Wikipedia Itching ears quotes Poole: their ears itch, and they must have those that will scratch them."
+  },
+  "content/reference/itching-ears.json#c3914651fc": {
+    "sentence": "Matthew Poole put it this way: “their ears itch, and they must have those that will scratch them.”",
+    "names": ["Poole"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-itching-ears"],
+    "note": "Neither Wikipedia Itching ears nor Matthew Poole calls him a Puritan (a presbyterian). Dropped The Puritan; the quote is word for word on the Itching ears page.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Itching ears: quotes Poole's Commentary as 'their ears itch, and they must have those that will scratch them', word for word; page gives no label for him, and the line now has none."
+    }
+  },
+  "content/reference/locust.json#1e5a5e6850": {
+    "sentence": "Young wingless hoppers march together in bands, and the winged adults rise in swarms that ride the wind 60 to 120 miles in a day.",
+    "names": ["Young"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Young means young locusts, not a person."
+  },
+  "content/reference/mandrake.json#ad55beac8e": {
+    "sentence": "Others, following Luther’s German Bible, give a more literal translation of the Hebrew instead of naming the mandrake.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mandrake"],
+    "note": "Wikipedia Mandrake: others follow the example of the Luther Bible and give a more literal translation."
+  },
+  "content/reference/medium.json#0b476bf53e": {
+    "sentence": "Harry Hoffner suggested the word meant a ritual pit for calling up the dead.",
+    "names": ["Hoffner"],
+    "verdict": "ok",
+    "sources": ["wikipedia-witch-of-endor"],
+    "note": "Wikipedia Witch of Endor: ov suggested by Harry A. Hoffner to mean a ritual pit for summoning the dead."
+  },
+  "content/reference/mercy-seat.json#7e0c8a492d": {
+    "sentence": "The English name comes from William Tyndale in the 1530s, who followed Martin Luther's German Gnadenstuhl, “seat of grace.”",
+    "names": ["Luther"],
+    "verdict": "fixed",
+    "sources": [
+      "seely-tyndale-at-one-ment",
+      "bible-gateway-encyclopedia-mercy-seat"
+    ],
+    "note": "Wikipedia Mercy seat names neither Tyndale nor Luther. Added Seely (BYU RSC): Tyndale coined merciseate in Exod 25:17, likely influenced by Luther's Gnadenstuhl, Pentateuch 1530; Bible Gateway Encyclopedia: Tyndale's mercy seat adopted from Luther.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Seely (BYU RSC): Tyndale coined merciseate at Exod 25:17-18, most likely influenced by Luther's Gnadenstuhl; Tyndale's Pentateuch is dated 1530 on the same page (so 1530s is inferred, not stated beside the coinage); Bible Gateway Encyclopedia: Tyndale's 'mercy seat' adopted from Luther's rendering (spelled Gnadensthul). 'Seat of grace' is the English of the German, not on the page. Passes, with the date as an inference."
+    }
+  },
+  "content/reference/mercy-seat.json#ccbc3fefcc": {
+    "sentence": "The English term “mercy seat” was coined by William Tyndale, following Luther's Gnadenstuhl, to render the Hebrew kapporet.",
+    "names": ["Luther"],
+    "verdict": "fixed",
+    "sources": [
+      "seely-tyndale-at-one-ment",
+      "bible-gateway-encyclopedia-mercy-seat"
+    ],
+    "note": "Added Seely (BYU RSC): Tyndale coined merciseate at Exod 25:17 (the kapporet), likely from Luther's Gnadenstuhl; Bible Gateway Encyclopedia says the same.",
+    "verified": {
+      "ok": true,
+      "note": "Same two pages as the body line: Seely says Tyndale coined merciseate at Exod 25:17 (the kapporet passage), likely from Luther's Gnadenstuhl; Bible Gateway Encyclopedia says Tyndale's term was adopted from Luther. 'Coined' is Seely's word."
+    }
+  },
+  "content/reference/myrrh.json#308f8473ca": {
+    "sentence": "Myrrh is a gum-resin from thorny Commiphora trees of the Horn of Africa and Arabia.",
+    "names": ["Horn"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Horn of Africa is a place."
+  },
+  "content/reference/myrrh.json#7bede1f5ee": {
+    "sentence": "A bitter, sweet-smelling gum from thorny desert trees of Arabia and the Horn of Africa.",
+    "names": ["Horn"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Horn of Africa is a place."
+  },
+  "content/reference/politarch.json#3e2c0ca368": {
+    "sentence": "An inscription from the Vardar Gate of Thessaloniki, dating to the 2nd century AD, names them and is now in the British Museum; Thessalonica had five politarchs under Augustus and six under Antoninus and Marcus Aurelius.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-politarch"],
+    "note": "Emperors only date the inscriptions; Wikipedia Politarch gives the counts and the Vardar Gate inscription in the British Museum."
+  },
+  "content/reference/politarch.json#d49bafcd23": {
+    "sentence": "Inscriptions show that Thessalonica had five politarchs under Augustus and six a century and a half later.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-politarch"],
+    "note": "Augustus only dates the inscriptions; Wikipedia Politarch gives five under Augustus, six under Antoninus and Marcus Aurelius."
+  },
+  "content/reference/qoheleth.json#2a45e79a6f": {
+    "sentence": "Rashi explained the name Kohelet as one who gathered much wisdom.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-ecclesiastes-1-1"],
+    "note": "Sefaria Rashi on Ecc 1:1: Koheles because he gathered much wisdom."
+  },
+  "content/reference/qoheleth.json#57c6ae779d": {
+    "sentence": "Rashi explained the name by saying the speaker gathered much wisdom.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-ecclesiastes-1-1"],
+    "note": "Sefaria Rashi on Ecc 1:1 (opened via its API): called Koheles because he gathered much wisdom."
+  },
+  "content/reference/qoheleth.json#6e4480ebc0": {
+    "sentence": "Qoheleth calls himself the son of David and king in Jerusalem, and tradition took him to be Solomon, though the book never says so.",
+    "names": ["Qoheleth"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-ecclesiastes"],
+    "note": "Qoheleth is the book's speaker; Wikipedia Ecclesiastes covers son of David, king in Jerusalem, and the Solomon tradition."
+  },
+  "content/reference/record-of-debt.json#21700b38e9": {
+    "sentence": "John Chrysostom said Christ did not merely scratch the bond out but tore it apart.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-6-colossians"],
+    "note": "New Advent Homily 6 on Colossians: he did not scratch them out merely; rent it in sunder by nailing it to his cross."
+  },
+  "content/reference/record-of-debt.json#27c52dfcea": {
+    "sentence": "John Chrysostom said Christ did not merely scratch out the handwriting but tore it in pieces by nailing it to his cross.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-6-colossians"],
+    "note": "New Advent Homily 6 on Colossians: did not scratch them out merely, but rent it in sunder by nailing it to his cross."
+  },
+  "content/reference/restrainer.json#1259aa34ef": {
+    "sentence": "Others say the Holy Spirit, the church or, with Calvin, the spread of the gospel.",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": ["calvin-biblehub-2-thessalonians-2", "wikipedia-katechon"],
+    "note": "Wikipedia Katechon does not name Calvin. Added Calvin on 2 Thess 2:6 (BibleHub): the gospel must first be spread, until its career is completed; Wikipedia gives Holy Spirit and church.",
+    "verified": {
+      "ok": true,
+      "note": "Opened BibleHub Calvin on 2 Thess 2: he rejects the Roman Empire and the Spirit, and says the gospel had to be spread widely first: 'the delay, until the career of the gospel should be completed'. Opened Wikipedia Katechon: 'Other scholars suggest the katechon is the Holy Spirit or the Church'; no Calvin there, and the line no longer relies on it for him."
+    }
+  },
+  "content/reference/scythian.json#5dce16c4bf": {
+    "sentence": "A horse-riding people of the steppes north of the Black Sea, whom Greeks used as the picture of a wild barbarian.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Sea is a place."
+  },
+  "content/reference/scythian.json#f24f8bbd79": {
+    "sentence": "Greek writers from Herodotus on described them, often as wild and fond of strong drink.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-scythians"],
+    "note": "Wikipedia Scythians: Herodotus the most important literary source; Greeks made Scythians the stereotype of barbarians, linked them with savagery and drunkenness."
+  },
+  "content/reference/scythian.json#f30f7688cd": {
+    "sentence": "The Scythians were nomads who lived on horseback across the grasslands north of the Black Sea.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Sea is a place."
+  },
+  "content/reference/selah.json#4e0d8146c5": {
+    "sentence": "Aquila, Jerome and the Targum read it as “always” or “forever,” which is how Jewish prayers use it.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-selah"],
+    "note": "Wikipedia Selah: Aquila, Jerome and the Targum translate it as always; Jewish liturgy uses it to mean forever."
+  },
+  "content/reference/undisciplined.json#7097f2ecee": {
+    "sentence": "The NRSV renders 2 Thessalonians 3:11 as some “living in idleness, mere busybodies,” while Calvin rendered the word ataktos as “disorderly.”",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": [
+      "calvin-biblehub-2-thessalonians-3",
+      "wikipedia-he-who-does-not-work-neither-shall-he-eat"
+    ],
+    "note": "Added Calvin on 2 Thess 3 (BibleHub): reckoned to be ataktos, (disorderly.)",
+    "verified": {
+      "ok": true,
+      "note": "Opened BibleHub Calvin on 2 Thess 3: 'reckoned to be ataktos, (disorderly.)' (in the comment on vv. 6-10, same page; the v. 11 note calls them irregular and disorderly). Opened Wikipedia He who does not work: NRSV block quote of 2 Thess 3:10-12 includes 'living in idleness, mere busybodies'. Both halves supported; 'rendered' rests on the English translator's gloss of Calvin."
+    }
+  }
+}
