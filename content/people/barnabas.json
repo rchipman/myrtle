@@ -37,5 +37,78 @@
     "people": ["paul", "john-mark"],
     "places": ["cyprus", "antioch"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Barnabas was a Levite from Cyprus, named Joseph, whom the apostles nicknamed Barnabas, “Son of Encouragement.” He sold a field to help the poor, vouched for Saul when the church feared him, and led the church at Antioch with him. He then travelled with Paul on the first journey and later split with him over John Mark.[^wikipedia-barnabas]"
+      ],
+      "when-where": [
+        "Barnabas lived in the middle of the first century AD. He was born on Cyprus, lived in Jerusalem, worked at Antioch in Syria and travelled through Cyprus and what is now southern Turkey (Acts 4:36; 11:22; 13:2-14:28).",
+        "Tradition places his death at Salamis on Cyprus.[^wikipedia-salamis-cyprus]"
+      ],
+      "family": [
+        "Acts names no wife or children. He was a Levite, from the priestly tribe (Acts 4:36), and his cousin was John Mark (Colossians 4:10).",
+        "His cousin Mark's mother, Mary, kept a house in Jerusalem where believers prayed (Acts 12:12)."
+      ],
+      "role": [
+        "Barnabas is an apostle in Acts (Acts 14:14), a teacher and a sponsor of others. The church at Jerusalem sent him to Antioch to check what was happening there, and Luke says, “Barnabas was a good man, full of the Holy Spirit and faith” (Acts 11:24).",
+        "He was the bridge between Paul and the Jerusalem church, and between the Jewish and Gentile believers."
+      ],
+      "story": [
+        "He first appears when he sold a field and laid the money “at the apostles' feet” (Acts 4:36-37). When Saul came to Jerusalem and the disciples feared him, Barnabas took him to the apostles and told how he had met the Lord on the road (Acts 9:26-27).",
+        "At Antioch he saw that “the grace of God” had reached non-Jews, and went to Tarsus to fetch Saul to help (Acts 11:23-26). The church sent the two out from Antioch to Cyprus and Galatia. At Lystra the crowd called Barnabas Zeus and Paul Hermes, and the two stopped them (Acts 14:12-14).[^wikipedia-barnabas]",
+        "At the Jerusalem Council the two reported on their work among Gentiles (Acts 15:12).[^wikipedia-council-of-jerusalem] Then they quarrelled over John Mark: Barnabas “took Mark and sailed for Cyprus” (Acts 15:39), and Paul chose Silas."
+      ],
+      "words": [
+        "The speeches in Acts are Paul's and Peter's. The words that stay with Barnabas are his name and what Luke says of him: the Son of Encouragement, a man who “encouraged them all to abide in the Lord with all their hearts” (Acts 11:23).",
+        "In Lystra he and Paul tore their clothes and cried, “Men, why are you doing this? We too are only men, human like you” (Acts 14:14-15)."
+      ],
+      "character": [
+        "He is generous, trusting and slow to write anyone off. He gave his money, backed Saul, and backed Mark when Paul would not.[^wikipedia-barnabas]",
+        "He could be pulled both ways. At Antioch Paul says that “even Barnabas was led astray” by the hypocrisy of the others when Peter and others pulled back from eating with Gentiles (Galatians 2:13).[^wikipedia-incident-at-antioch]"
+      ],
+      "end": [
+        "Acts follows Paul after the split and never says what happened to Barnabas. Paul still writes of him warmly in 1 Corinthians 9:6, which suggests they were at peace.",
+        "Tradition says he was stoned to death at Salamis on Cyprus, around AD 61, and that his tomb was found in the fifth century with a copy of Matthew's Gospel on his chest. Those stories are late.[^wikipedia-barnabas]"
+      ],
+      "later": [
+        "The Church of Cyprus counts Barnabas as its founder. It traces its independence from Antioch to the finding of his tomb in the fifth century.[^wikipedia-barnabas]",
+        "A letter called the Epistle of Barnabas was circulated early, but most scholars think it was written later by someone else.[^wikipedia-epistle-of-barnabas] A Gospel of Barnabas also exists, but it is a late work."
+      ],
+      "outside": [
+        "No outside source from his own time names Barnabas. What we know comes from Acts, Paul's letters, and the church's later tradition.[^wikipedia-barnabas]",
+        "Some early writers, such as Tertullian, thought Barnabas wrote the letter to the Hebrews. Most scholars today say that is only a guess.[^wikipedia-barnabas]"
+      ],
+      "art": [
+        "He is painted at Lystra, in the moment the crowd takes him for Zeus. Raphael's cartoon of the scene, drawn for a set of Vatican tapestries, is among the best known.[^wikipedia-raphael-cartoons]",
+        "His emblem is often a stone or a copy of Matthew's Gospel, from the tradition of his death and burial."
+      ],
+      "questions": [
+        "Barnabas stood by Saul when everyone else feared him. Who has done that for you, or who might you do it for?",
+        "Barnabas and Paul parted over Mark. Can a good disagreement end well?",
+        "How would the story of the church look if Barnabas had never gone to Tarsus?"
+      ]
+    },
+    "hover": {
+      "role": "Apostle, a man of encouragement",
+      "when-where": "Cyprus, Antioch, mid-1st century AD",
+      "story": "Backed Saul, and then Mark"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "Levite",
+          "label": "of Cyprus, named Joseph (Acts 4:36)",
+          "source": "wikipedia-barnabas"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "Who wrote Hebrews? Tertullian said Barnabas, and the idea that a Levite like him would know the temple so well has appealed to some readers. Most scholars call it a guess; the letter does not name its writer.[^wikipedia-barnabas]"
+      }
+    }
+  }
 }

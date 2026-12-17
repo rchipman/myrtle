@@ -40,5 +40,85 @@
     "people": ["paul"],
     "places": ["rome"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Luke was a doctor and a companion of Paul. Church tradition holds that he wrote both the Gospel of Luke and the Book of Acts, which together make up more than a quarter of the New Testament. Many readers take him to have been a Gentile, which would make him the one non-Jewish writer in the New Testament.[^wikipedia-luke-the-evangelist]"
+      ],
+      "when-where": [
+        "Luke belongs to the middle of the first century AD. Later tradition places him in Antioch in Syria, but the New Testament itself never says where he was from.[^wikipedia-luke-the-evangelist]",
+        "He appears in Paul's letters from Rome, and in Acts the narrator slips into “we” at points on Paul's journeys, which many readers take to mean the writer was there (Acts 16:10; 27:1).[^wikipedia-authorship-of-luke-acts]"
+      ],
+      "family": [
+        "The New Testament names no wife, children or parents for Luke. The only name beside his is Theophilus, the person to whom both books are addressed (Luke 1:3; Acts 1:1).",
+        "Paul calls him “Luke, the beloved physician” (Colossians 4:14). Later tradition says he never married, but that comes from centuries after.[^wikipedia-luke-the-evangelist]"
+      ],
+      "role": [
+        "Luke is a physician, a historian of the early church and a travelling companion of Paul. Paul lists him among his fellow workers (Philemon 1:24) and, near the end of his life, writes, “Only Luke is with me” (2 Timothy 4:11).",
+        "As the author of Luke-Acts he wrote the longest account of Jesus and the only one of the church's first years.[^wikipedia-authorship-of-luke-acts]"
+      ],
+      "story": [
+        "The Gospel opens as a careful piece of research. Luke writes that, “having carefully investigated everything from the beginning,” he wanted “to write an orderly account” for Theophilus (Luke 1:3). He draws on earlier writers and eyewitnesses and does not claim to have seen Jesus himself.[^wikipedia-gospel-of-luke]",
+        "Acts then follows the church from Jerusalem to Rome. In the “we” passages the narrator joins Paul at Troas, sails with him to Philippi, and later sails with him to Rome (Acts 16:10-17; 20:5-21:18; 27:1-28:16).[^wikipedia-authorship-of-luke-acts]",
+        "Luke alone tells the stories of the Good Samaritan, the lost son and Zacchaeus, and he gives the most space to women, the poor and outsiders.[^wikipedia-gospel-of-luke]"
+      ],
+      "words": [
+        "“Having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus” (Luke 1:3). This is the one place the writer speaks in his own voice about his work.",
+        "The second book opens, “In my first book, O Theophilus, I wrote about all that Jesus began to do and to teach” (Acts 1:1), tying the two books together."
+      ],
+      "character": [
+        "The books show a writer who is orderly, interested in the people the world overlooks, and fond of prayer, joy and the Holy Spirit. A physician's eye is sometimes claimed in his wording of illness, but scholars doubt that this proves anything.[^wikipedia-luke-the-evangelist]",
+        "His loyalty is what Paul's letters show most clearly. When others had left, Paul wrote, “Only Luke is with me” (2 Timothy 4:11)."
+      ],
+      "end": [
+        "The New Testament does not say how Luke died. Acts ends with Paul under guard in Rome, as if the story is still going on (Acts 28:30-31).",
+        "Later tradition says he died at about eighty-four, unmarried, in Boeotia in Greece or in Bithynia, and that his remains were moved to Constantinople in the fourth century. These reports come long after his life, and scholars treat them with care.[^wikipedia-luke-the-evangelist]"
+      ],
+      "later": [
+        "Early Christians named Luke as the author, as in the Muratorian fragment, a list of books from about the late second century.[^wikipedia-muratorian-fragment] The church chose the ox as his symbol, from the sacrifice at the start of his Gospel.",
+        "He became the patron saint of physicians and of painters, because a later story says he painted Mary's portrait. His feast is 18 October.[^wikipedia-luke-the-evangelist]"
+      ],
+      "outside": [
+        "No source outside the New Testament and the church's later writers mentions Luke by name from his own lifetime. The case for his authorship rests on the early church's tradition and on the “we” passages.[^wikipedia-authorship-of-luke-acts]",
+        "Scholars differ over whether Acts is reliable history. Many find its geography, titles and officials accurate for the Roman world, while others note that it differs from Paul's own letters in places.[^wikipedia-historical-reliability-of-acts]"
+      ],
+      "art": [
+        "Painters from the Middle Ages on show Luke with an ox, a book and often a palette. Rogier van der Weyden's “Saint Luke Drawing the Virgin” puts him at a desk, sketching Mary.[^wikipedia-saint-luke-drawing-the-virgin]",
+        "The Guild of Saint Luke, named for him, was the painters' guild in many European cities, including Antwerp and Florence.[^wikipedia-guild-of-saint-luke]"
+      ],
+      "questions": [
+        "Luke says he investigated everything carefully. Why might it matter that a Gospel starts as research and not as a vision?",
+        "Luke tells so many stories about outsiders and the poor. Which one would you pick as the heart of his Gospel?",
+        "Why might a writer who was not an eyewitness still be trusted to tell a story?"
+      ]
+    },
+    "hover": {
+      "role": "Doctor, writer of Luke and Acts",
+      "when-where": "Mid-1st century AD, with Paul",
+      "story": "Researched the life of Jesus"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "2 books",
+          "label": "Luke and Acts, by tradition",
+          "source": "wikipedia-luke-the-evangelist"
+        }
+      ],
+      "story": [
+        {
+          "value": "3 trips",
+          "label": "“we” passages in Acts (16, 20-21, 27-28)",
+          "source": "wikipedia-authorship-of-luke-acts"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "Did the same Luke write both books, and was he Paul's friend? The church has said so since the second century, but many scholars question it because Acts differs from Paul's own letters in places. The question stays open.[^wikipedia-authorship-of-luke-acts]"
+      }
+    }
+  }
 }

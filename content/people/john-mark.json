@@ -35,5 +35,77 @@
     "people": ["peter"],
     "passages": ["1Pet 5:13"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "John Mark was a young man from Jerusalem whose mother's house was a meeting place for the first believers. He went with Barnabas and Paul on the first journey, turned back early, and later became useful to Paul again. Church tradition says he is the Mark who wrote the second Gospel, from what he heard from Peter.[^wikipedia-mark-the-evangelist]"
+      ],
+      "when-where": [
+        "He belongs to the middle of the first century AD. His story runs from Jerusalem to Antioch, to Cyprus and Perga, and later to Rome (Acts 12:12, 25; 13:5, 13; Colossians 4:10).",
+        "Peter's first letter closes with greetings from “Babylon” and from “my son Mark” (1 Peter 5:13). Most readers take “Babylon” to mean Rome.[^wikipedia-mark-the-evangelist]"
+      ],
+      "family": [
+        "His mother was Mary, and her house in Jerusalem was where many were praying when Peter was freed from prison (Acts 12:12). Barnabas was his cousin (Colossians 4:10).",
+        "Peter calls him “my son” (1 Peter 5:13), which probably means a spiritual son. John was his Jewish name and Mark his Roman one (Acts 12:12)."
+      ],
+      "role": [
+        "John Mark was an assistant and travelling helper on the early missions, and by church tradition the writer of the Gospel of Mark. Early writers called him Peter's interpreter.[^eusebius-church-history-3]",
+        "Acts says Barnabas and Saul took him as an assistant on the first journey (Acts 13:5)."
+      ],
+      "story": [
+        "After Barnabas and Saul brought money to Jerusalem, they took John Mark back to Antioch (Acts 12:25). On the first journey he went with them to Cyprus, but at Perga John “left them to return to Jerusalem” (Acts 13:13). Acts does not say why.",
+        "When Barnabas wanted to take him again on the second journey, Paul refused. Their “disagreement was so sharp that they parted company” (Acts 15:39). Barnabas took Mark to Cyprus, and Paul took Silas.[^wikipedia-mark-the-evangelist]",
+        "Years later Paul was asking for him: “Get Mark and bring him with you, because he is useful to me in the ministry” (2 Timothy 4:11). In Colossians Paul had already told the church there to welcome him (Colossians 4:10)."
+      ],
+      "words": [
+        "Mark's own words are the Gospel that carries his name, which does not name its writer. A short, strange scene appears only there: a young man who fled naked when Jesus was arrested, leaving his linen cloth behind (Mark 14:51-52). Some readers think this is the writer's own signature, but the text does not say so."
+      ],
+      "character": [
+        "The story shows a young man who failed and was given another chance. Barnabas believed in him when Paul would not, and by the end Paul calls him “useful.”[^wikipedia-mark-the-evangelist]",
+        "The Gospel of Mark moves fast and uses the word “immediately” again and again. Whether that is his own manner is a guess, but it is what the book is like."
+      ],
+      "end": [
+        "Acts does not tell what happened to Mark after Cyprus. Tradition says he founded the church in Alexandria in Egypt and was killed there, dragged through the streets, around AD 68. Eusebius is the oldest source for his work in Alexandria, but he does not mention a death.[^eusebius-church-history-2]",
+        "In AD 828 Venetian merchants are said to have taken his body from Alexandria to Venice, where it lies in St Mark's Basilica.[^wikipedia-st-marks-basilica]"
+      ],
+      "later": [
+        "Papias, a bishop writing in the early second century, said that Mark wrote down what Peter taught, accurately but not in order. Eusebius kept the line, and it is the oldest link between Mark and the Gospel.[^eusebius-church-history-3]",
+        "Mark's symbol is the lion, from the voice in the desert at the start of his Gospel. Venice took the lion of Saint Mark as its emblem."
+      ],
+      "outside": [
+        "Outside the New Testament the tradition rests on Papias and later writers such as Eusebius. Whether the John Mark of Acts is the Gospel's writer is debated, and some doubt that Papias was describing our Gospel.[^wikipedia-mark-the-evangelist]",
+        "Scholars generally date the Gospel of Mark to about AD 65 to 75, in or near Rome.[^wikipedia-gospel-of-mark]"
+      ],
+      "art": [
+        "Mark is shown as a man with a winged lion and a book. The lion appears on the flag and buildings of Venice, which made him its patron.[^wikipedia-st-marks-basilica]",
+        "Mosaics in St Mark's Basilica tell the story of the theft of his body from Alexandria."
+      ],
+      "questions": [
+        "Mark turned back, and Paul would not take him again. Was Paul right, or Barnabas?",
+        "What do you think of the young man who ran away naked in Mark 14? Why might the writer keep a detail like that?",
+        "What does it mean that Paul later asked for Mark?"
+      ]
+    },
+    "hover": {
+      "role": "Helper, Peter's interpreter",
+      "when-where": "Jerusalem to Rome, mid-1st century",
+      "story": "Turned back, then won Paul's trust"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "2",
+          "label": "trips to Cyprus with Barnabas (Acts 13:5; 15:39)",
+          "source": "wikipedia-mark-the-evangelist"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "look-closer",
+        "text": "The naked young man in Mark 14:51-52 appears in no other Gospel. Some think it is the writer's own hidden mark on the story, and others think it is just a memory of the night. The text does not say.[^wikipedia-mark-the-evangelist]"
+      }
+    }
+  }
 }
