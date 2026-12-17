@@ -17,36 +17,107 @@
     {
       "text": "David went up the Mount of Olives weeping as he fled from Absalom.",
       "certainty": "scripture",
-      "refs": ["2Sam 15:30"]
+      "refs": ["2Sam 15:30"],
+      "section": "events"
     },
     {
       "text": "Zechariah says that on the day of the LORD the Mount of Olives will split in two.",
       "certainty": "scripture",
-      "refs": ["Zech 14:4"]
+      "refs": ["Zech 14:4"],
+      "section": "events"
     },
     {
       "text": "Jesus sat on the Mount of Olives opposite the temple and spoke about what was to come.",
       "certainty": "scripture",
-      "refs": ["Mark 13:3"]
+      "refs": ["Mark 13:3"],
+      "section": "events"
     },
     {
       "text": "After the Last Supper, Jesus and his disciples sang a hymn and went out to the Mount of Olives.",
       "certainty": "scripture",
-      "refs": ["Matt 26:30"]
+      "refs": ["Matt 26:30"],
+      "section": "events"
+    },
+    {
+      "text": "The 10th Legion camped on the Mount of Olives during the Roman siege of Jerusalem in AD 70.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-of-olives"],
+      "section": "history"
+    },
+    {
+      "text": "The Jewish cemetery on the western slope holds an estimated 150,000 graves and has been used for burial for some 3,000 years.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-of-olives"],
+      "section": "size"
+    },
+    {
+      "text": "Where on the mount was Jesus taken up?",
+      "certainty": "debated",
+      "refs": ["Acts 1:9-12", "Luke 24:50-51"],
+      "sources": [
+        "wikipedia-chapel-of-the-ascension-jerusalem",
+        "wikipedia-church-of-the-pater-noster"
+      ],
+      "section": "events",
+      "positions": [
+        {
+          "label": "The summit",
+          "text": "By the time Egeria visited in 384, pilgrims honored a spot near the summit, where the Imbomon church and later the Chapel of the Ascension were built.",
+          "sources": ["wikipedia-chapel-of-the-ascension-jerusalem"]
+        },
+        {
+          "label": "Elsewhere on the ridge",
+          "text": "Eusebius tied Constantine's Eleona church to a cave where Jesus taught his disciples, and Luke says Jesus led them out “as far as Bethany,” on the far slope; the Gospels mark no exact spot.",
+          "sources": ["wikipedia-church-of-the-pater-noster"]
+        }
+      ]
+    },
+    {
+      "text": "The “mountain east of the city” where Ezekiel saw the glory of the LORD stop is usually taken to be the Mount of Olives, though the verse does not name it.",
+      "certainty": "debated",
+      "refs": ["Ezek 11:23"],
+      "sources": ["wikipedia-mount-of-olives"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "The Mount of Olives",
+          "text": "It is the mountain that stands east of Jerusalem, across the Kidron, and many readers link the verse with Zechariah 14:4.",
+          "sources": ["wikipedia-mount-of-olives"]
+        },
+        {
+          "label": "Left unnamed",
+          "text": "Ezekiel gives no name, and others read the verse only as the glory leaving the city eastward.",
+          "sources": ["wikipedia-mount-of-olives"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": [
-      "2Sam 15:30",
+      "2Sam 15:30-32",
+      "1Kgs 11:7",
+      "2Kgs 23:13",
+      "Ezek 11:23",
       "Zech 14:4",
       "Matt 24:3",
       "Mark 11:1",
       "Mark 13:3",
-      "Matt 26:30",
+      "Luke 19:29-44",
+      "Luke 21:37",
       "Luke 22:39",
-      "John 8:1"
+      "Matt 26:30",
+      "John 8:1",
+      "Acts 1:9-12"
     ],
-    "people": ["david", "jesus"],
+    "people": [
+      "david",
+      "jesus",
+      "hushai",
+      "solomon",
+      "josiah",
+      "zechariah-the-prophet",
+      "ezekiel"
+    ],
     "places": ["jerusalem", "kidron-valley", "bethany", "gethsemane"]
   },
   "location": {
@@ -55,5 +126,124 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "The Mount of Olives is the ridge just east of Jerusalem, across the Kidron Valley, named for the olive groves that once covered it. King David climbed it weeping as he fled from Absalom, and the prophet Zechariah saw it split in two on the day of the LORD. Jesus taught here, prayed in Gethsemane at its foot on his last night, and was taken up to heaven from it. Its western slope is one of the oldest Jewish cemeteries in the world.[^wikipedia-mount-of-olives]"
+      ],
+      "today": [
+        "The Mount of Olives lies in East Jerusalem, just east of the Old City walls, with the Kidron Valley between them. Acts calls it “near the city, a Sabbath day’s journey away” (Acts 1:12). Its slopes hold the neighborhood of at-Tur, once a village and now part of the city, along with churches, the Jewish cemetery and a hospital.[^wikipedia-mount-of-olives]",
+        "Israel has held East Jerusalem since 1967. Jordan held it from 1948 to 1967. Israel's 1980 annexation of East Jerusalem was declared null and void by UN Security Council Resolution 478, so its status remains disputed.[^wikipedia-mount-of-olives]"
+      ],
+      "size": [
+        "The Mount of Olives is a ridge, not a town. It runs about 3.5 km from north to south and has three peaks: Mount Scopus to the north, the central summit, and the Mount of Corruption to the south. Its highest point is about 826 m above sea level.[^wikipedia-mount-of-olives]",
+        "Its largest feature is the Jewish cemetery on the western slope, with an estimated 150,000 graves.[^wikipedia-mount-of-olives] In Jesus' day the villages of Bethphage and Bethany lay on or near its slopes (Mark 11:1), and Bethany was “a little less than two miles” from Jerusalem (John 11:18)."
+      ],
+      "setting": [
+        "The ridge faces the Temple Mount across the narrow Kidron Valley, so its western slope looks straight down on the old city. Jesus sat there “opposite the temple” (Mark 13:3).[^wikipedia-mount-of-olives]",
+        "To the east the land drops away into the Judean Desert. The road from Jericho came up that side and crossed the ridge to Jerusalem, past Bethany and Bethphage, which is the way Jesus came before he entered the city (Luke 19:29, 37).[^wikipedia-mount-of-olives]",
+        "Olive trees gave the hill its name, and Gethsemane, at its foot, takes its name from an olive press.[^wikipedia-mount-of-olives][^wikipedia-gethsemane]"
+      ],
+      "rulers": [
+        "The ridge has always shared the rule of Jerusalem: the kings of Judah, then the empires and kingdoms that held the city. Roman soldiers of the 10th Legion camped on it during the siege of AD 70.[^wikipedia-mount-of-olives] Byzantine Christians filled it with churches; Persian forces under Khosrow II destroyed them in 614.[^wikipedia-chapel-of-the-ascension-jerusalem]",
+        "Crusaders rebuilt the churches in the 1100s. After Saladin took Jerusalem in 1187, the Chapel of the Ascension became a mosque, and in 1189 the sultan gave the mount to two of his commanders.[^wikipedia-chapel-of-the-ascension-jerusalem][^wikipedia-mount-of-olives] Jordan held it from 1948 to 1967, and Israel has held it since 1967.[^wikipedia-mount-of-olives]"
+      ],
+      "history": [
+        "Jerusalem's leading families were buried on the ridge in the time of the kings of Judah, in the tombs of the Silwan necropolis on its southern end.[^wikipedia-mount-of-olives] 1 Kings puts Solomon's high places for foreign gods on “a hill east of Jerusalem” (1 Kings 11:7), and 2 Kings places them south of the Mount of Corruption (2 Kings 23:13). The ridge's southern peak is still called by that name.[^wikipedia-mount-of-olives]",
+        "In the Second Temple period a ceremony marking the new month was held on the mount.[^wikipedia-mount-of-olives] In the 50s AD a prophet known as “the Egyptian” gathered followers on it until Roman troops under Felix broke them up; Acts mentions him (Acts 21:38).[^wikipedia-mount-of-olives] In AD 70 the 10th Legion camped there during the siege.[^wikipedia-mount-of-olives]",
+        "After the temple fell, Jews gathered on the mount to mourn, especially on Tisha B'Av.[^wikipedia-mount-of-olives] From the 300s Christians built churches over the places linked to Jesus.[^wikipedia-church-of-the-pater-noster] Under Jordanian rule an estimated 38,000 gravestones were damaged, and a hotel was built at the summit in 1964; after 1967 the cemetery was restored and reopened.[^wikipedia-mount-of-olives]"
+      ],
+      "events": [
+        "David fled Jerusalem when Absalom rebelled, and “continued up the Mount of Olives, weeping as he went up” (2 Samuel 15:30). At the summit, “where he used to worship God,” his friend Hushai met him (2 Samuel 15:32).",
+        "Solomon built high places for Chemosh and Molech on “a hill east of Jerusalem” (1 Kings 11:7), and Josiah later desecrated them (2 Kings 23:13).",
+        "Ezekiel saw “the glory of the LORD” leave the city and stand “over the mountain east of the city” (Ezekiel 11:23), which is usually taken to be this ridge. Zechariah says that on the day of the LORD “His feet will stand on the Mount of Olives” and the mountain will split in two (Zechariah 14:4).",
+        "Jesus came over the mount to Jerusalem. “As He approached the descent from the Mount of Olives,” the crowd of disciples praised God, and as he saw the city he wept over it (Luke 19:37, 41).",
+        "Sitting on the mount opposite the temple, he told Peter, James, John and Andrew what was to come, in the talk now called the Olivet Discourse (Mark 13:3).[^wikipedia-olivet-discourse] In his last week he spent his nights there (Luke 21:37).",
+        "After the Last Supper “they went out to the Mount of Olives” (Mark 14:26), and Jesus prayed in Gethsemane until he was arrested (Mark 14:32; Luke 22:39-42).",
+        "Forty days after rising, Jesus was taken up into heaven, and the disciples “returned to Jerusalem from the Mount of Olives” (Acts 1:9-12)."
+      ],
+      "people": [
+        "David and his friend Hushai the Archite, who met him at the summit (2 Samuel 15:32), and Ziba, who brought him food just past it (2 Samuel 16:1). Jesus and his disciples, and Lazarus, Mary and Martha of Bethany, on the far slope (John 11:1).",
+        "Among those buried on the mount are rabbis from the 1400s on, Chaim ibn Attar among them; the Israeli prime minister Menachem Begin asked to be buried there.[^wikipedia-mount-of-olives]"
+      ],
+      "stood": [
+        "On the summit stands the Chapel of the Ascension, a small octagonal shrine. Its first church, the round Imbomon, open to the sky, was paid for by a Roman noblewoman, Poimenia, about 384 to 390. A stone inside is said to bear Jesus' footprint.[^wikipedia-chapel-of-the-ascension-jerusalem]",
+        "Nearby, the Church of the Pater Noster stands over the ruins of the Eleona, a basilica Constantine built in the 300s under his mother Helena, over a cave where Jesus was believed to have taught. Today its walls carry the Lord's Prayer in well over 100 languages.[^wikipedia-church-of-the-pater-noster]",
+        "Down the slope are Dominus Flevit (“the Lord wept”), a teardrop-shaped church of 1955 by Antonio Barluzzi,[^wikipedia-dominus-flevit-church] the Russian Orthodox Church of Mary Magdalene, and the Tomb of the Prophets. At the foot, Barluzzi's Church of All Nations (1924) encloses the rock where Jesus is believed to have prayed.[^wikipedia-mount-of-olives][^wikipedia-church-of-all-nations]"
+      ],
+      "daily-life": [
+        "In Bible times the slopes were farmed for olives, and the oil was pressed on the spot. A cave in Gethsemane dug in 1956 turned out to be an olive oil works of the late Second Temple period, which suits the name “oil press.”[^wikipedia-gethsemane]",
+        "The ridge was also Jerusalem's road east and its burial ground, and later a place of pilgrimage.[^wikipedia-mount-of-olives]"
+      ],
+      "archaeology": [
+        "Digging for the foundations of Dominus Flevit in 1953 to 1955 struck ancient tombs. Fr. Bellarmino Bagatti's excavations found a Canaanite tomb of the Late Bronze Age, a burial ground used from about 136 BC to AD 300 with Second Temple kokh tombs, and a Byzantine monastery with mosaic floors.[^wikipedia-dominus-flevit-church]",
+        "In Gethsemane, a 2012 study by Italy's National Research Council dated three of the eight old olive trees to AD 1092, 1166 and 1198, and found that they grew from the same parent plant.[^wikipedia-gethsemane] Tombs at the foot of the mount long called the tombs of Absalom and Zechariah are of the Roman period.[^wikipedia-mount-of-olives][^wikipedia-tomb-of-absalom]"
+      ],
+      "visiting": [
+        "The mount is open to visitors. The summit gives one of the best views of the Old City and the Dome of the Rock. The Chapel of the Ascension, held by the Islamic Waqf, is open to visitors of all faiths for a small fee.[^wikipedia-chapel-of-the-ascension-jerusalem] The Pater Noster, Dominus Flevit, Gethsemane and the Church of All Nations can be visited on the way down.[^wikipedia-church-of-the-pater-noster][^wikipedia-dominus-flevit-church][^wikipedia-church-of-all-nations]"
+      ]
+    },
+    "hover": {
+      "today": "A ridge in East Jerusalem",
+      "events": "David's flight; Jesus' last week"
+    },
+    "eras": {
+      "kingdom": "David climbs it weeping",
+      "divided-kingdom": "Solomon's high places; Josiah",
+      "exile": "Ezekiel sees the glory go east",
+      "return": "Zechariah: it will split in two",
+      "jesus": "Jesus teaches, prays, is arrested",
+      "early-church": "Ascension; Rome camps, AD 70",
+      "after-the-bible": "Churches and a Jewish cemetery"
+    },
+    "stats": {
+      "size": [
+        {
+          "value": "~3.5 km",
+          "label": "length of the ridge, north to south",
+          "source": "wikipedia-mount-of-olives"
+        },
+        {
+          "value": "826 m",
+          "label": "its highest point above sea level",
+          "source": "wikipedia-mount-of-olives"
+        },
+        {
+          "value": "~150,000",
+          "label": "graves in the Jewish cemetery",
+          "source": "wikipedia-mount-of-olives"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "AD 1092",
+          "label": "oldest dated olive tree in Gethsemane",
+          "source": "wikipedia-gethsemane"
+        }
+      ],
+      "stood": [
+        {
+          "value": "100+",
+          "label": "languages of the Lord's Prayer at Pater Noster",
+          "source": "wikipedia-church-of-the-pater-noster"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "look-closer",
+        "text": "David went up the mount weeping as he fled his son (2 Samuel 15:30). About a thousand years later Jesus came down it and wept over the city (Luke 19:41). Both wept on the same hill.[^wikipedia-mount-of-olives]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "The old olive trees of Gethsemane are not from Jesus' day. Carbon dating put three of them at AD 1092, 1166 and 1198, and DNA tests showed they grew from the same parent plant.[^wikipedia-gethsemane]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "Under Jordanian rule from 1948 to 1967, an estimated 38,000 gravestones in the Jewish cemetery were damaged. The cemetery was restored after 1967, though vandalism has gone on.[^wikipedia-mount-of-olives]"
+      }
+    }
+  }
 }
