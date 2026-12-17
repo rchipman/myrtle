@@ -4,7 +4,11 @@
     "names": ["Ehrman"],
     "verdict": "fixed",
     "sources": ["wikipedia-forged-book"],
-    "note": "Sources in reach only cite Ehrman's Forged for 'pseudepigraphical'. Added WP Forged (book): 1 and 2 Timothy and Titus listed under 'New Testament books identified as forgeries by Ehrman' (HarperCollins 2011)"
+    "note": "Sources in reach only cite Ehrman's Forged for 'pseudepigraphical'. Added WP Forged (book): 1 and 2 Timothy and Titus listed under 'New Testament books identified as forgeries by Ehrman' (HarperCollins 2011)",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia.org/wiki/Forged_(book): infobox author Bart D. Ehrman; under 'New Testament books identified as forgeries by Ehrman' it lists First Epistle to Timothy, Second Epistle to Timothy and Epistle to Titus. Supports 'Ehrman calls the Pastoral Letters forgeries'."
+    }
   },
   "content/books/titus/book.json#67183d7a37": {
     "sentence": "Raymond Brown reported that most date it from about 80 to 100.",
@@ -39,14 +43,22 @@
     "names": ["Reynolds"],
     "verdict": "fixed",
     "sources": ["biblehub-commentaries-titus-1-6"],
-    "note": "Was 'H. R. Reynolds': the Cambridge Bible on Titus 1:6 cites only 'Dr Reynolds, Expositor, Vol. viii. p. 74' for 'a solemn demand for purity and blamelessness in the marriage relation'. Initials dropped"
+    "note": "Was 'H. R. Reynolds': the Cambridge Bible on Titus 1:6 cites only 'Dr Reynolds, Expositor, Vol. viii. p. 74' for 'a solemn demand for purity and blamelessness in the marriage relation'. Initials dropped",
+    "verified": {
+      "ok": true,
+      "note": "Opened biblehub.com/commentaries/titus/1-6.htm: Cambridge Bible for Schools: 'a solemn demand for purity and blamelessness in the marriage relation amid widespread concubinage and licence. Dr Reynolds, Expositor, Vol. viii. p. 74.' Line quotes the first part and names Dr Reynolds with no initials, as the page does. (Quote ends mid-sentence with the period inside the marks; harmless.)"
+    }
   },
   "content/books/titus/ideas/appoint-elders-in-every-town.json#5aeac3e576": {
     "sentence": "Barnes, John Gill and the Expositor's Greek Testament rejected this reading.",
     "names": ["Barnes", "Gill"],
     "verdict": "fixed",
     "sources": ["biblehub-commentaries-1-timothy-3-2"],
-    "note": "On the Titus page Barnes, Gill and EGT only point to 1 Tim 3:2; added that page: Barnes 'need not be understood as requiring that a bishop should be a married man'; Gill 'does not make it necessary that he should have a wife'; EGT 'does not mean that the episcopus must be, or have been, married'"
+    "note": "On the Titus page Barnes, Gill and EGT only point to 1 Tim 3:2; added that page: Barnes 'need not be understood as requiring that a bishop should be a married man'; Gill 'does not make it necessary that he should have a wife'; EGT 'does not mean that the episcopus must be, or have been, married'",
+    "verified": {
+      "ok": true,
+      "note": "Opened biblehub.com/commentaries/1_timothy/3-2.htm: Barnes 'This need not be understood as requiring that a bishop should be a married man'; Gill 'this rule does not make it necessary that he should have a wife'; Expositor's Greek Testament 'does not mean that the episcopus must be, or have been, married'. On the Titus 1:6 page Barnes and Gill only point to 1 Tim, so the added page is the right one. Paragraph's 'this reading' is the 'must be married' position; all three reject it."
+    }
   },
   "content/books/titus/ideas/appoint-elders-in-every-town.json#8ded47ea92": {
     "sentence": "Matthew Poole and Albert Barnes read it the same way.",
@@ -56,7 +68,11 @@
       "biblehub-commentaries-titus-1-6",
       "biblehub-commentaries-1-timothy-3-2"
     ],
-    "note": "The Titus 1:6 page has Poole (no more than one wife at a time) but Barnes there only points to 1 Tim 3:2. Added the 1 Tim 3:2 commentaries page: Barnes, polygamy barred, a second marriage after a wife's death 'nowhere spoken of in the Scriptures as wrong'; Poole the same"
+    "note": "The Titus 1:6 page has Poole (no more than one wife at a time) but Barnes there only points to 1 Tim 3:2. Added the 1 Tim 3:2 commentaries page: Barnes, polygamy barred, a second marriage after a wife's death 'nowhere spoken of in the Scriptures as wrong'; Poole the same",
+    "verified": {
+      "ok": true,
+      "note": "Opened biblehub.com/commentaries/titus/1-6.htm: Cambridge Bible reads 'husband of one wife' as the prevalent polygamy, 'technically, not a bigamist', nothing to do with a second marriage; Poole bars more than one wife at a time. Opened biblehub.com/commentaries/1_timothy/3-2.htm: Barnes 'a second wife after the death of the first is nowhere spoken of in the Scriptures as wrong' (one wife at a time); Poole bars only more wives than one at once and rejects a ban on second marriages. Barnes on the Titus page only points to 1 Tim 3:2, hence the added source. First names Matthew/Albert are not on the pages (standard authorship of Poole and Barnes)."
+    }
   },
   "content/books/titus/ideas/appoint-elders-in-every-town.json#a841c7d24f": {
     "sentence": "John Chrysostom said Paul did not wish the whole island to be entrusted to one man, but that each elder should have his own charge.",
@@ -101,7 +117,11 @@
       "biblehub-commentaries-titus-1-6",
       "biblehub-commentaries-1-timothy-3-2"
     ],
-    "note": "Ellicott on Titus 1:6: 'These presiding Cretan elders should be married men'. The Russian Church note is the Pulpit on 1 Tim 3:2 ('so the Russian Church understands it'), not on the Titus page: that page added to the position"
+    "note": "Ellicott on Titus 1:6: 'These presiding Cretan elders should be married men'. The Russian Church note is the Pulpit on 1 Tim 3:2 ('so the Russian Church understands it'), not on the Titus page: that page added to the position",
+    "verified": {
+      "ok": true,
+      "note": "Opened biblehub.com/commentaries/titus/1-6.htm: Ellicott 'These presiding Cretan elders should be married men, with children already... grown up'. Opened biblehub.com/commentaries/1_timothy/3-2.htm: Pulpit Commentary lists a reading that a bishop must have a wife, 'and so the Russian Church understands it' (on the parallel 1 Tim phrase, not the Titus page; the claim cites both). First name Charles not on the page (standard Ellicott's Commentary author)."
+    }
   },
   "content/books/titus/ideas/cretans-are-always-liars.json#282ec26bbc": {
     "sentence": "Bertrand Russell, writing in 1908, called the Epimenides paradox the oldest contradiction of its kind.",
@@ -143,7 +163,11 @@
     "names": ["Chrysostom"],
     "verdict": "fixed",
     "sources": ["chrysostom-homily-3-titus", "wikipedia-epimenides-paradox"],
-    "note": "Callimachus half had no backing in the claim's sources (WP Epimenides does not name him). Added WP Epimenides paradox: 'Cretans, always liars' quoted by Callimachus in his Hymn to Zeus, with the tomb line. Chrysostom half: Homily 3, tomb of Jupiter"
+    "note": "Callimachus half had no backing in the claim's sources (WP Epimenides does not name him). Added WP Epimenides paradox: 'Cretans, always liars' quoted by Callimachus in his Hymn to Zeus, with the tomb line. Chrysostom half: Homily 3, tomb of Jupiter",
+    "verified": {
+      "ok": true,
+      "note": "Opened newadvent.org/fathers/23083.htm (Chrysostom Hom. 3 on Titus): 'The Cretans have a tomb of Jupiter, with this inscription. Here lies Zan, whom they call Jove'; he names Epimenides. Opened en.wikipedia.org/wiki/Epimenides_paradox: 'The phrase Cretans, always liars was quoted by the poet Callimachus in his Hymn to Zeus', with the line about the Cretans building Zeus a tomb. Both halves supported. (Zeus vs Jupiter is just the translation.)"
+    }
   },
   "content/books/titus/ideas/devote-yourselves-to-good-works.json#3e41e0f5df": {
     "sentence": "Octavian, later the emperor Augustus, founded it after his victory at Actium in 31 BC.",
@@ -272,14 +296,22 @@
     "names": ["Chrysostom"],
     "verdict": "fixed",
     "sources": ["chrysostom-homilies-titus"],
-    "note": "Count had no page in reach (sources were homilies 2 and 3). Added the New Advent index of the Homilies on Titus, which lists six homilies"
+    "note": "Count had no page in reach (sources were homilies 2 and 3). Added the New Advent index of the Homilies on Titus, which lists six homilies",
+    "verified": {
+      "ok": true,
+      "note": "Opened newadvent.org/fathers/2308.htm (Homilies on Titus index): lists Homily 1 to Homily 6, six in all. Line says six sermons."
+    }
   },
   "content/books/titus/reception.json#1eba0c6de5": {
     "sentence": "Calvin's commentary took the Epimenides quote as permission to learn from non-Christian writers.",
     "names": ["Calvin"],
     "verdict": "fixed",
     "sources": ["calvin-titus-1", "calvin-titus-3"],
-    "note": "Cited only the CCEL index page, no text shown. Added Calvin on Titus 1 (BibleHub): 'All truth is from God; and, therefore, if wicked men have said anything that is true and just, we ought not to reject it'; and Titus 3 for the 3:5 sentence (alludes to baptism, salvation not in the water)"
+    "note": "Cited only the CCEL index page, no text shown. Added Calvin on Titus 1 (BibleHub): 'All truth is from God; and, therefore, if wicked men have said anything that is true and just, we ought not to reject it'; and Titus 3 for the 3:5 sentence (alludes to baptism, salvation not in the water)",
+    "verified": {
+      "ok": true,
+      "note": "Opened biblehub.com/commentaries/calvin/titus/1.htm and CCEL calcom43 text: Calvin on 1:12 says those are superstitious who will not borrow from heathen authors; 'All truth is from God; and consequently, if wicked men have said anything that is true and just, we ought not to reject it'. Titus 3:5: 'I have no doubt that he alludes, at least, to baptism... not that salvation is contained in the outward symbol of water'; baptism is 'the symbol and pledge' of God's saving us. Matches; 'sign and pledge of the Spirit's work' is a slight paraphrase (Calvin warns against taking from the Spirit what is his). Quote wording 'consequently' is correct. Note: entry's quote.source is still calvin-commentary-timothy (the index page); calvin-titus-1 would be better."
+    }
   },
   "content/books/titus/reception.json#3699053844": {
     "sentence": "In his history of the church, Eusebius named Titus as the first bishop of the churches in Crete.",
@@ -314,7 +346,11 @@
     "names": ["Russell"],
     "verdict": "fixed",
     "sources": ["wikipedia-epimenides-paradox"],
-    "note": "Was 'teachers of logic still use it': WP says only that it has been cited often in logic since Russell. Now 'writers on logic have cited it often since'; Russell's 'oldest contradiction of the kind' as before"
+    "note": "Was 'teachers of logic still use it': WP says only that it has been cited often in logic since Russell. Now 'writers on logic have cited it often since'; Russell's 'oldest contradiction of the kind' as before",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia.org/wiki/Epimenides_paradox: quotes Russell 'The oldest contradiction of the kind in question is the Epimenides' and says 'Since Russell, the Epimenides paradox has been referenced repeatedly in logic.' Matches the line."
+    }
   },
   "content/books/titus/reception.json#b392fd88aa": {
     "sentence": "Luther's Small Catechism, written to teach children and households, answers the question of what baptism gives with Titus 3:5.",
@@ -335,7 +371,11 @@
     "names": ["Chrysostom", "Calvin"],
     "verdict": "fixed",
     "sources": ["chrysostom-homily-3-titus", "calvin-titus-1"],
-    "note": "The cited Calvin id is CCEL's index page, which shows no text. Added Calvin on Titus 1 (BibleHub): 'I have no doubt that he who is here spoken of is Epimenides'; Chrysostom Homily 3 names Epimenides"
+    "note": "The cited Calvin id is CCEL's index page, which shows no text. Added Calvin on Titus 1 (BibleHub): 'I have no doubt that he who is here spoken of is Epimenides'; Chrysostom Homily 3 names Epimenides",
+    "verified": {
+      "ok": true,
+      "note": "Opened newadvent.org/fathers/23083.htm (Chrysostom Hom. 3: 'It was Epimenides who said this, himself a Cretan') and Calvin on Titus 1:12 (BibleHub, and the CCEL calcom43 text): 'I have no doubt that he who is here spoken of is Epimenides'. Both name Epimenides as Paul's Cretan. 'Most readers since' is a generalisation no page states, but the two named names are supported."
+    }
   },
   "content/books/titus/reception.json#dadd419346": {
     "sentence": "John Calvin",

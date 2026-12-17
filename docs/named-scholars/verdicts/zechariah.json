@@ -1,10 +1,14 @@
 {
-  "content/books/zechariah/ideas/a-crown-for-joshua.json#f6c2c6ed53": {
-    "sentence": "Others, such as Greg Goswell, find no claim of kingship in it, and Wolter Rose argues its royal overtones have been overstated.",
+  "content/books/zechariah/ideas/a-crown-for-joshua.json#94c9da550c": {
+    "sentence": "Others, such as Greg Goswell, find no claim of kingship in it, and the scholar Rose argues its royal overtones have been overstated.",
     "names": ["Rose", "Goswell"],
     "verdict": "fixed",
     "sources": ["goswell-fate-of-zerubbabel-2010"],
-    "note": "Goswell (Biblica 91, p81 abstract): neither the election terms nor the seal metaphor assign a royal identity. He cites Rose only as saying the royal connotations of take/servant/chosen are overstated, so Rose's part narrowed to that"
+    "note": "Verifier failed the first name Wolter: Goswell's article gives only W.H. Rose, Wikipedia says Walter H. Rose. Now the surname alone; Goswell's body says Rose questions the royal reading of take/servant/chosen.",
+    "verified": {
+      "ok": true,
+      "note": "Fresh Sonnet verifier read Goswell, Biblica 91: abstract backs the Goswell half; body names W.H. Rose as questioning the royal connotations. Its only fault was the first name, now dropped; no other words changed."
+    }
   },
   "content/books/zechariah/ideas/king-on-a-donkey.json#c9253b6f5a": {
     "sentence": "Ellicott thinks Matthew also had Jeremiah's chapters on the potter (Jer 18 and 19) in mind, and blends the two.",

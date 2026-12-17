@@ -39,7 +39,11 @@
     "names": ["Clement"],
     "verdict": "fixed",
     "sources": ["clement-of-alexandria-fragments"],
-    "note": "Clement's comments on 2 John (New Advent): 'written to a Babylonian lady, by name Electa, and indicates the election of the holy Church'. He states it, he does not wonder, so 'wondered if' became 'took Electa as her name'"
+    "note": "Clement's comments on 2 John (New Advent): 'written to a Babylonian lady, by name Electa, and indicates the election of the holy Church'. He states it, he does not wonder, so 'wondered if' became 'took Electa as her name'",
+    "verified": {
+      "ok": true,
+      "note": "Opened newadvent.org/fathers/0211.htm, Clement's comments on 2 John: 'It was written to a Babylonian lady, by name Electa, and indicates the election of the holy Church.' Supports 'Clement of Alexandria took Electa as her name'."
+    }
   },
   "content/did-you-know/a-president-sworn-in-on-micah.json#55937e91f6": {
     "sentence": "When Jimmy Carter became president of the United States on January 20, 1977, he took the oath on a family Bible opened to Micah 6:8.",
@@ -77,7 +81,11 @@
     "names": ["Pardoner"],
     "verdict": "fixed",
     "sources": ["wikipedia-the-pardoners-tale"],
-    "note": "WP Pardoner's Tale: he says his 'theme', biblical text for a sermon, is Radix malorum est cupiditas (1 Tim 6:10). The page does not give 'every time', so the line now says only that this is the text he preaches on"
+    "note": "WP Pardoner's Tale: he says his 'theme', biblical text for a sermon, is Radix malorum est cupiditas (1 Tim 6:10). The page does not give 'every time', so the line now says only that this is the text he preaches on",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia.org/wiki/The_Pardoner%27s_Tale: his 'theme', the biblical text for his sermon, is Radix malorum est cupiditas (1 Timothy 6:10); the page also says he stresses it is always his theme. The line says only that this is the text he preaches on, which is supported."
+    }
   },
   "content/did-you-know/chronicles-the-things-left-out.json#bbdc22583d": {
     "sentence": "The English name Chronicles goes back to Jerome, who called it a chronicle of all sacred history.",
@@ -259,7 +267,11 @@
     "names": ["Finkelstein"],
     "verdict": "fixed",
     "sources": ["biola-nehemiah-wall-2008"],
-    "note": "Haifa page for Finkelstein 2008 returns 403 and could not be opened. Added Biola Magazine (Pivec, 2008): Finkelstein disputes Mazar, since the artifacts were not connected to a floor or other structural part of the wall, so it could be later. Wording now follows that"
+    "note": "Haifa page for Finkelstein 2008 returns 403 and could not be opened. Added Biola Magazine (Pivec, 2008): Finkelstein disputes Mazar, since the artifacts were not connected to a floor or other structural part of the wall, so it could be later. Wording now follows that",
+    "verified": {
+      "ok": true,
+      "note": "Opened biola.edu Biola Magazine 2008 (Pivec), Nehemiah's Wall Discovered: Israel Finkelstein argues the artifacts were 'not connected to a floor or other structural part of the wall', so the wall 'could have been built later'. Matches the line. (Haifa page for Finkelstein 2008 not opened; not needed.)"
+    }
   },
   "content/did-you-know/neither-snow-nor-rain.json#56214fce5c": {
     "sentence": "Around 440 BC the Greek writer Herodotus told how the Persian king's riders passed letters from one to the next across the empire.",
@@ -311,7 +323,11 @@
     "names": ["Calvin", "Chrysostom"],
     "verdict": "fixed",
     "sources": ["chrysostom-homily-10-2-timothy", "calvin-2-timothy-4"],
-    "note": "Chrysostom Hom. 10 on 2 Tim: 'what had he to do with books, who was about to depart and go to God?'. calvin-commentary-timothy is an index page; added Calvin on 2 Tim 4 (BibleHub): 'the Apostle had not given over reading, though he was already preparing for death'"
+    "note": "Chrysostom Hom. 10 on 2 Tim: 'what had he to do with books, who was about to depart and go to God?'. calvin-commentary-timothy is an index page; added Calvin on 2 Tim 4 (BibleHub): 'the Apostle had not given over reading, though he was already preparing for death'",
+    "verified": {
+      "ok": true,
+      "note": "Opened newadvent.org/fathers/230710.htm (Chrysostom Hom. 10 on 2 Tim): 'But what had he to do with books, who was about to depart and go to God?' (he then answers: to leave them to the faithful, so 'wondered' is slightly generous but fair). Opened biblehub.com/commentaries/calvin/2_timothy/4.htm: 'It is evident from this, that the Apostle had not given over reading, though he was already preparing for death.' Both match."
+    }
   },
   "content/did-you-know/rabbi-akiva-called-the-song-the-holy-of-holies.json#4b8c94403f": {
     "sentence": "Rabbi Akiva called the Song the holy of holies",

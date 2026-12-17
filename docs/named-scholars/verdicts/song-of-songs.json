@@ -78,7 +78,11 @@
       "christian-history-smith-origen-song",
       "sefaria-rashi-song-1-1"
     ],
-    "note": "Origen's Christ-and-church reading had no page in reach (WP Origen gives only Logos and soul). Added Warren Smith, Christian History 80 (2003): Origen calls it a marriage-song; bride the church or the soul, bridegroom Christ, the Word. Rashi half: Sefaria Rashi on Song 1:1, every Shlomo is the King to whom peace belongs"
+    "note": "Origen's Christ-and-church reading had no page in reach (WP Origen gives only Logos and soul). Added Warren Smith, Christian History 80 (2003): Origen calls it a marriage-song; bride the church or the soul, bridegroom Christ, the Word. Rashi half: Sefaria Rashi on Song 1:1, every Shlomo is the King to whom peace belongs",
+    "verified": {
+      "ok": true,
+      "note": "Origen: opened Christian History 80 (Smith, Too Racy for Bible Study): Song is a 'marriage-song'; bride is 'the church or the soul', bridegroom is the Word, 'a symbol for Christ'. Rashi: the cited Sefaria page rendered empty via WebFetch, but Sefaria's API for the same text (Rashi on Song 1:1) says every 'Shlomo' in Shir Hashirim is sacred, 'the King to Whom peace belongs'. Dates 200s/1000s are not on either page (plain history, not a scholar claim). Pairing 'Christ and the church, or the Word and the soul' is a fair compression of Smith."
+    }
   },
   "content/books/song-of-songs/ideas/the-song-of-songs.json#c7ffe799a7": {
     "sentence": "The Targum and Rashi read it as a story of God and his people, from the exodus to the exile and the hope of redemption.",
@@ -106,7 +110,11 @@
     "names": ["Luther"],
     "verdict": "fixed",
     "sources": ["carty-luther-song"],
-    "note": "Was 'Luther set aside the readings about the soul ... good and peaceful government, with Solomon praising God for his kingdom': Carty's abstract (the openable part) says only 'a praise and thanksgiving to God for the gift of temporal government'. Now says just that"
+    "note": "Was 'Luther set aside the readings about the soul ... good and peaceful government, with Solomon praising God for his kingdom': Carty's abstract (the openable part) says only 'a praise and thanksgiving to God for the gift of temporal government'. Now says just that",
+    "verified": {
+      "ok": true,
+      "note": "Opened Cambridge Core abstract (Carty, Review of Politics 73.3): Luther's reading of the Song as 'a praise and thanksgiving to God for the gift of temporal government'. Line says only that; names Luther and Carty correctly."
+    }
   },
   "content/books/song-of-songs/reception.json#2e88e63964": {
     "sentence": "Origen, whilst in his other books he has surpassed all others, has in the Song of Songs surpassed himself.",
