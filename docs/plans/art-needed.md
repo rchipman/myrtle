@@ -544,3 +544,8 @@ there has none. Beyond ideas share that file but are not counted here.
 | Jonah (Jesus in the OT 14; Jonah 2): Pieter Lastman, 1621 | public/art/chapters/jonah-2.webp |
 | The king on a donkey (Jesus in the OT 15; Matt 21): Giotto, Scrovegni, border trimmed (Jesus' portrait still leads the stop) | public/art/chapters/matt-21.webp |
 | The road to Emmaus (Jesus in the OT 16; Luke 24): Caravaggio, 1601 | public/art/chapters/luke-24.webp |
+| Joseph | the-favorite-son | Doré, Joseph sold by his brothers (plate unchecked) |
+| Joseph | prison-and-palace | Pharaoh makes Joseph ruler (Doré, plate unchecked) |
+| Joseph | judah-steps-forward | Doré, Joseph recognized by his brothers |
+| Joseph | what-you-meant-for-evil | Joseph and his brothers after Jacob's death (Doré, plate unchecked) |
+| Joseph | josephs-bones-come-home | none fits; sketch a coffin carried up with Israel's column |

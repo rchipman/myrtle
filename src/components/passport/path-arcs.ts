@@ -414,8 +414,32 @@ const JERUSALEM = [
   ]),
 ];
 
+const JOSEPH = [
+  part("I", "The Pit and the Palace", "Genesis 37 to 41", INK.gold, [
+    ["the-favorite-son", "DOTHAN", "Jacob's later years", "tekoa"],
+    ["prison-and-palace", "THE PALACE", "Joseph in Egypt", "arch"],
+  ]),
+  part(
+    "II",
+    "The Brothers and the Bones",
+    "Genesis 42 to Joshua 24",
+    INK.blue,
+    [
+      [
+        "judah-steps-forward",
+        "THE RECOGNITION",
+        "The years of famine",
+        "songbook",
+      ],
+      ["what-you-meant-for-evil", "THE COFFIN", "Jacob's last years", "mount"],
+      ["josephs-bones-come-home", "SHECHEM", "Moses to Joshua", "jericho"],
+    ],
+  ),
+];
+
 const PARTS: Record<string, Arc[]> = {
   jerusalem: reached(JERUSALEM, 0),
+  joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),
   abraham: reached(ABRAHAM, 0),
   elijah: reached(ELIJAH, 0),
