@@ -70,9 +70,15 @@
       "section": "allies-rivals"
     },
     {
-      "text": "The longer ending of Mark says Jesus appeared first to Mary Magdalene, but the oldest manuscripts of Mark end before this passage.",
+      "text": "The longer ending of Mark says Jesus appeared first to Mary Magdalene.",
       "certainty": "scripture",
       "refs": ["Mark 16:9"],
+      "section": "later"
+    },
+    {
+      "text": "The oldest manuscripts of Mark end before the longer ending that mentions this appearance.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mary-magdalene"],
       "section": "later"
     },
     {
@@ -122,21 +128,9 @@
     },
     {
       "text": "Claims that Mary Magdalene married Jesus and had his child, popularized by Dan Brown's 2003 novel The Da Vinci Code, have no historical evidence behind them.",
-      "certainty": "debated",
+      "certainty": "consensus",
       "sources": ["wikipedia-mary-magdalene"],
-      "section": "questions",
-      "positions": [
-        {
-          "label": "She was his wife",
-          "text": "Some popular books and the novel point to the Gospel of Philip, a second or third century text that calls her Jesus's “companion” and mentions a kiss in a badly damaged passage.",
-          "sources": ["wikipedia-mary-magdalene"]
-        },
-        {
-          "label": "No evidence of a marriage",
-          "text": "Historians such as Bart Ehrman note that no early source says they married, and that the Gospels would likely have mentioned a wife.",
-          "sources": ["wikipedia-mary-magdalene"]
-        }
-      ]
+      "section": "questions"
     },
     {
       "text": "Gregory of Tours, in the 500s, said she retired to Ephesus with Mary the mother of Jesus; a later medieval tradition placed her last years in a cave in Provence, in southern France.",
@@ -198,7 +192,7 @@
         "She is also persistent. When she found the tomb empty she did not go home; she stayed, asked questions, and offered to carry the body away herself if she could find it (John 20:15)."
       ],
       "allies-rivals": [
-        "Mary's closest companions in the story are the other women: Joanna, Susanna, Salome, and Mary the mother of James and Joses (Luke 8:3; Mark 15:40). Together they watched, prepared spices, and went to the tomb.",
+        "Mary's closest companions in the story are the other women: Joanna, Susanna, Salome, and Mary the mother of James and Joses (Luke 8:3; Mark 15:40). Luke 8:3 names them among those who supported Jesus; different Gospels name different women at the cross and the tomb, and Mary Magdalene is in every list.",
         "Her report was not welcomed at first. Luke says the women's words “seemed like nonsense” to the apostles, “and they did not believe the women” (Luke 24:11). In John, Peter and the other disciple ran to see the tomb for themselves after she told them (John 20:2-3)."
       ],
       "end": [
