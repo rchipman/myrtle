@@ -16,17 +16,60 @@
     {
       "text": "Philippi was a leading city of that district of Macedonia and a Roman colony.",
       "certainty": "scripture",
-      "refs": ["Acts 16:12"]
+      "refs": ["Acts 16:12"],
+      "section": "rulers"
     },
     {
       "text": "Paul and Silas were beaten and jailed at Philippi, and the jailer and his household believed.",
       "certainty": "scripture",
-      "refs": ["Acts 16:22-34"]
+      "refs": ["Acts 16:22-34"],
+      "section": "events"
+    },
+    {
+      "text": "Thasian colonists founded the town as Krenides in 360 or 359 BC, and Philip II of Macedon took it and renamed it Philippi in 356 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philippi"],
+      "section": "history"
+    },
+    {
+      "text": "Where Paul was held when he wrote to the Philippians is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-philippians"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Rome",
+          "text": "Many scholars, among them Stephen Harris, place the letter in Rome about AD 62, during the imprisonment that ends the book of Acts.",
+          "sources": ["wikipedia-epistle-to-the-philippians"]
+        },
+        {
+          "label": "Ephesus or Caesarea",
+          "text": "Others place it earlier, in a prison at Ephesus about AD 52 to 55, or at Caesarea about AD 57 to 59.",
+          "sources": ["wikipedia-epistle-to-the-philippians"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 16:12", "Acts 16:22-34"],
-    "people": ["lydia", "silas", "paul"]
+    "passages": [
+      "Acts 16:9-12",
+      "Acts 16:13-15",
+      "Acts 16:16-40",
+      "Acts 20:6",
+      "Phil 1:1-5",
+      "Phil 4:15-18",
+      "1Thess 2:2"
+    ],
+    "people": [
+      "lydia",
+      "silas",
+      "paul",
+      "timothy",
+      "luke",
+      "epaphroditus",
+      "euodia",
+      "syntyche"
+    ]
   },
   "location": {
     "lat": 41.012072,
@@ -34,5 +77,128 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "aliases": ["Krenides"],
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Philippi was a Roman colony in Macedonia, in what is now northern Greece. It was named for Philip II, the father of Alexander the Great.[^wikipedia-philippi] Paul came here after a vision of a man begging, “Come over to Macedonia and help us” (Acts 16:9). Lydia believed by the riverside, Paul and Silas sang in its jail at midnight, and the church they left behind became one of Paul's dearest. His letter to the Philippians was written to them."
+      ],
+      "today": [
+        "The ruins of Philippi lie in eastern Macedonia, Greece, about 13 km northwest of the port city of Kavala, ancient Neapolis.[^wikipedia-philippi] The nearest village is Krinides, which takes its name from the first town on the site and had 2,925 people in 2021.[^wikipedia-krinides]",
+        "The site was left empty in the 1300s, after the Ottoman conquest.[^wikipedia-philippi] UNESCO listed it as a World Heritage Site in 2016, covering about 87.5 hectares of ruins.[^wikipedia-philippi]"
+      ],
+      "size": [
+        "Acts calls Philippi “the leading city of that district of Macedonia” (Acts 16:12). No count of its people survives. As a Roman colony it governed a wide area of farmland around it, which surveyors divided into plots for the settlers.[^wikipedia-philippi] One estimate puts the colony's territory at about 1,800 km².[^bibleplaces-philippi]"
+      ],
+      "setting": [
+        "Philippi sat inland near Mount Orbelos, close to gold mines that first made it worth taking.[^wikipedia-philippi] The town lay on the road from Amphipolis to the harbor at Neapolis, which became part of the Via Egnatia.[^wikipedia-philippi]",
+        "The Via Egnatia was Rome's great road across the southern Balkans, about 1,120 km from the Adriatic coast to Byzantium.[^wikipedia-via-egnatia] At Philippi its line ran through the middle of the city, and the forum was laid out on both sides of it.[^wikipedia-philippi] Paul landed at Neapolis and walked up to the city (Acts 16:11-12)."
+      ],
+      "rulers": [
+        "360 or 359 BC: settlers from the island of Thasos found Krenides, “Fountains.” 356 BC: Philip II of Macedon takes it, renames it and fortifies it.[^wikipedia-philippi] 168 BC: after Rome defeats Macedonia, Amphipolis, not Philippi, becomes the capital of the district.[^wikipedia-philippi]",
+        "42 BC: Antony and Octavian defeat Brutus and Cassius near the city, and Roman veterans are settled here.[^wikipedia-battle-of-philippi] The town becomes a Roman colony, renamed after Octavian takes the title Augustus in 27 BC, and is run by two officials called duumviri.[^wikipedia-philippi] Byzantine rule followed, broken when the Bulgarians took the city in 838. Serbs fought here in 1354, and the Ottomans came later that century.[^wikipedia-philippi]"
+      ],
+      "history": [
+        "Philip II wanted Philippi for the gold mines nearby and for its place on the road. He gave it strong walls.[^wikipedia-philippi] After the battle of 42 BC, the Romans rebuilt it as a small copy of Rome, with Roman law and many Latin inscriptions.[^wikipedia-philippi]",
+        "Christianity grew strong here. The city built seven churches between the mid-300s and the end of the 500s AD.[^wikipedia-philippi] About AD 619 an earthquake nearly destroyed it, and it never recovered. The Byzantines rebuilt its walls more than once, but by the 1300s the town was abandoned.[^wikipedia-philippi]"
+      ],
+      "events": [
+        "Paul and Silas, with Timothy and the writer of Acts, sailed from Troas “straight to Samothrace, and the following day on to Neapolis” (Acts 16:11). On the Sabbath they went “outside the city gate along the river, where it was customary to find a place of prayer” (Acts 16:13). Lydia, “a dealer in purple cloth from the city of Thyatira,” believed and was baptized with her household, and the team stayed at her house (Acts 16:14-15).",
+        "Paul freed a slave girl from a spirit of fortune-telling. Her owners lost their income and dragged Paul and Silas to the magistrates, who had them beaten and jailed (Acts 16:16-24). “About midnight Paul and Silas were praying and singing hymns to God” (Acts 16:25). An earthquake shook the prison open, and the jailer asked, “Sirs, what must I do to be saved?” (Acts 16:30).",
+        "The next day Paul told the officers that he and Silas were Roman citizens, and the alarmed magistrates came to lead them out and asked them to leave the city (Acts 16:37-39). Paul came back on a later journey and “sailed from Philippi” after the Feast of Unleavened Bread (Acts 20:6). Later, as a prisoner, he wrote to “all the saints in Christ Jesus at Philippi” (Philippians 1:1)."
+      ],
+      "people": [
+        "Lydia of Thyatira and her household, and the jailer and his household (Acts 16:14-15, 33). Epaphroditus, who carried the church's gift to Paul (Philippians 2:25; 4:18). Euodia and Syntyche, two women who had “contended at my side for the gospel,” and Clement (Philippians 4:2-3).",
+        "Polycarp, bishop of Smyrna, wrote to the church at Philippi about AD 160.[^wikipedia-philippi]"
+      ],
+      "stood": [
+        "The Roman forum was built in stages from the reign of Claudius, AD 41 to 54, to that of Antoninus Pius, AD 138 to 161.[^wikipedia-philippi] The city also had a Greek theater, from the time of Philip II.[^wikipedia-philippi]",
+        "A church honoring Paul stood by about 343, and at the end of the 400s a larger complex was built around an eight-sided church.[^wikipedia-philippi] Visitors are also shown a small crypt said to be the prison of Paul and Silas, though its link to them is doubtful.[^bibleplaces-philippi]"
+      ],
+      "daily-life": [
+        "Its settlers farmed the land Rome had divided among them, and the Via Egnatia brought travelers and trade. As a colony it lived under Roman law, and its colonists were proud to be Romans.[^wikipedia-philippi] The slave girl's owners charged that Paul taught “customs that are unlawful for us Romans to adopt or practice” (Acts 16:21).",
+        "Trade reached it from far away. Lydia sold purple cloth from Thyatira in Asia (Acts 16:14). Few Jews seem to have lived there, for Paul found no synagogue, only a place of prayer by the river.[^bibleplaces-philippi]"
+      ],
+      "archaeology": [
+        "Georges Perrot visited in 1856 and wrote the first modern description. A French team led by Léon Heuzey and Honoré Daumet surveyed it in 1861.[^wikipedia-philippi] The French School at Athens dug from 1914 to 1937, and the Greek Archaeological Service from 1958 to 1978.[^wikipedia-philippi] They uncovered the forum, the churches, the theater and a wealth of Latin inscriptions.[^wikipedia-philippi]"
+      ],
+      "visiting": [
+        "The ruins are a UNESCO World Heritage Site, a short drive from Kavala, and a museum stands by the excavations.[^wikipedia-philippi] At Krinides a modern baptistery marks the traditional place where Lydia was baptized.[^wikipedia-lydia-of-thyatira] The crypt known as Paul's prison can also be seen.[^bibleplaces-philippi]"
+      ]
+    },
+    "hover": {
+      "today": "Ruins near Kavala, Greece",
+      "events": "Lydia; Paul and Silas in jail"
+    },
+    "eras": {
+      "jesus": "A Roman colony of army veterans",
+      "early-church": "Lydia's house church; Paul jailed",
+      "after-the-bible": "Ruins by Krinides, near Kavala"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "13 km",
+          "label": "northwest of Kavala",
+          "source": "wikipedia-philippi"
+        },
+        {
+          "value": "2016",
+          "label": "listed by UNESCO",
+          "source": "wikipedia-philippi"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "356 BC",
+          "label": "Philip II takes and renames the town",
+          "source": "wikipedia-philippi"
+        },
+        {
+          "value": "42 BC",
+          "label": "the Battle of Philippi",
+          "source": "wikipedia-battle-of-philippi"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~1,120 km",
+          "label": "the Via Egnatia, end to end",
+          "source": "wikipedia-via-egnatia"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1914–1937",
+          "label": "French School at Athens digs",
+          "source": "wikipedia-philippi"
+        },
+        {
+          "value": "1958–1978",
+          "label": "Greek digs",
+          "source": "wikipedia-philippi"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "did-you-know",
+        "text": "Philippi gave its name to one of Rome's turning points. In October 42 BC Mark Antony and Octavian beat Brutus and Cassius, two of the men who had killed Julius Caesar, on the plain beside the city.[^wikipedia-battle-of-philippi]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Lydia is often called the first person in Europe known by name to become a Christian. Her name may not be a personal name at all. Lydia was also the region of Asia her home city, Thyatira, belonged to, so it may describe where she came from.[^wikipedia-lydia-of-thyatira]"
+      },
+      "daily-life": {
+        "kind": "look-closer",
+        "text": "Philippi's citizens were proud to be Romans far from Rome. Paul writes to them, “But our citizenship is in heaven” (Philippians 3:20), a picture they would have felt at once.[^wikipedia-philippi]"
+      },
+      "stood": {
+        "kind": "in-dispute",
+        "text": "The crypt shown to visitors as Paul's prison honors the story in Acts 16, but its link to Paul and Silas is doubtful. Acts gives no clue to where the jail stood.[^bibleplaces-philippi]"
+      }
+    }
+  }
 }
