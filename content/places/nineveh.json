@@ -17,26 +17,58 @@
     {
       "text": "Genesis says Nineveh was built in Assyria.",
       "certainty": "scripture",
-      "refs": ["Gen 10:11"]
+      "refs": ["Gen 10:11"],
+      "section": "events"
     },
     {
       "text": "Nineveh was an exceedingly great city, needing a three-day journey.",
       "certainty": "scripture",
-      "refs": ["Jonah 3:3"]
+      "refs": ["Jonah 3:3"],
+      "section": "size"
     },
     {
       "text": "Nineveh's ruins lie on the east bank of the Tigris, across from Mosul.",
       "certainty": "consensus",
-      "sources": ["wikipedia-nineveh"]
+      "sources": ["wikipedia-nineveh"],
+      "section": "today"
+    },
+    {
+      "text": "Nineveh was besieged and sacked in 612 BC by the Babylonians under Nabopolassar and the Medes under Cyaxares.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-fall-of-nineveh"],
+      "section": "rulers"
+    },
+    {
+      "text": "Scholars differ on whether the Book of Jonah tells history or a story with a lesson.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-jonah"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "A story",
+          "text": "Mainstream scholars generally read the book as a story, partly satire, written long after the time of Jonah son of Amittai.",
+          "sources": ["wikipedia-book-of-jonah"]
+        },
+        {
+          "label": "History",
+          "text": "Donald Wiseman and others have argued that the account is not a late parable and fits what is known of Assyria.",
+          "sources": ["wikipedia-book-of-jonah"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": [
+      "Gen 10:11-12",
+      "2Kgs 19:36-37",
       "Jonah 1:2",
       "Jonah 3:1-10",
       "Jonah 4:11",
       "Nah 1:1",
-      "Matt 12:41"
+      "Nah 2:6-10",
+      "Zeph 2:13-15",
+      "Matt 12:41",
+      "Luke 11:30-32"
     ],
     "people": ["jonah", "jesus"]
   },
@@ -46,5 +78,143 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Nineveh was one of the great cities of the ancient world, the capital of Assyria at the height of its power.[^wikipedia-sennacherib] Its ruins lie on the east bank of the Tigris, inside the modern city of Mosul in northern Iraq.[^wikipedia-nineveh] God sent Jonah to warn it, and “the Ninevites believed God” (Jonah 3:5). A century later Nahum foretold its end, and in 612 BC the Babylonians and the Medes sacked it.[^wikipedia-fall-of-nineveh]"
+      ],
+      "today": [
+        "The ruins of Nineveh lie on the east bank of the Tigris, across the river from the old center of Mosul.[^wikipedia-nineveh] Mosul is the second largest city in Iraq, with about 1.79 million people in 2023.[^wikipedia-mosul] Modern buildings have spread over much of the lower town, and the Nebi Yunus suburbs cover roughly a third of the site.[^wikipedia-nineveh]",
+        "Two mounds mark the old city. Kuyunjik, the larger, rises about 20 m above the plain and measures roughly 800 by 500 m. About 1 km to the south is Nebi Yunus, “the prophet Jonah,” named for the shrine that stood on it.[^wikipedia-nineveh] Islamic State fighters blew up that shrine on 24 July 2014 and pulled down several of the city gates in 2016. Iraqi forces retook Mosul in July 2017.[^wikipedia-mosque-of-the-prophet-yunus][^wikipedia-nineveh][^wikipedia-mosul]"
+      ],
+      "size": [
+        "At its peak, about 700 BC, Nineveh was a true city. Its walls ran for about 12 km and enclosed some 750 hectares.[^wikipedia-nineveh] More than 100,000 people probably lived inside, perhaps closer to 150,000, roughly twice the size of Babylon at the time. Some estimates make it the largest city in the world for about fifty years.[^wikipedia-nineveh]",
+        "Jonah calls it “an exceedingly great city, requiring a three-day journey” (Jonah 3:3). A walk around the 12 km wall takes only a few hours, so readers have taken the three days in different ways.[^wikipedia-nineveh]"
+      ],
+      "setting": [
+        "Nineveh sat on the flat land beside the Tigris, in the north of Mesopotamia. A smaller river, the Khosr, cut right through the city on its way to the Tigris.[^wikipedia-nineveh] Genesis lists it with Calah and Resen as cities built in Assyria (Genesis 10:11-12).",
+        "Water came from far away. Sennacherib built a system of 18 canals and an aqueduct at Jerwan, about 65 km off, to bring water from the hills to the city and its gardens.[^wikipedia-nineveh] The stone for his great winged bulls was hauled about 50 km from the quarries at Balatai.[^wikipedia-nineveh]"
+      ],
+      "rulers": [
+        "Before 2000 BC: a farming village and then a small town, long before Assyria's empire.[^wikipedia-nineveh] Early 2nd millennium BC: a center of the worship of Ishtar.[^wikipedia-nineveh] From about 705 BC: the capital of Assyria under Sennacherib, whose heirs Esarhaddon and Ashurbanipal built new palaces there.[^wikipedia-sennacherib][^wikipedia-nineveh] In 612 BC the Babylonians under Nabopolassar and the Medes under Cyaxares took it. The last Assyrian king fled west to Harran.[^wikipedia-fall-of-nineveh]",
+        "Afterward the site was resettled on a small scale under the Seleucids and the Parthians, and it was the seat of a bishop of the Church of the East by AD 554. Arab armies took it in 641. Mosul, across the river, grew and took its place, and by the 1200s Nineveh was mostly ruins.[^wikipedia-nineveh]"
+      ],
+      "history": [
+        "Nineveh is very old. People lived on the site as early as 6000 BC, and between 4500 and 4000 BC it was already a town of about 40 hectares.[^wikipedia-nineveh] It began as a provincial town of Assyria and became a center of the worship of the goddess Ishtar in the early 2nd millennium BC, long before it was a capital.[^wikipedia-nineveh]",
+        "Sennacherib, who ruled from 705 to 681 BC, made it his capital and rebuilt it on a grand scale, with new streets, squares, walls and his “palace without a rival.”[^wikipedia-sennacherib][^wikipedia-nineveh] After Ashurbanipal died, about 627 BC, Assyria was torn by civil war. In 612 BC its old subjects besieged Nineveh for about three months, broke in during August, and sacked and burned the city.[^wikipedia-fall-of-nineveh]"
+      ],
+      "events": [
+        "Genesis names Nineveh among the first cities of Assyria: “From that land he went forth into Assyria, where he built Nineveh, Rehoboth-Ir, Calah” (Genesis 10:11).",
+        "God told Jonah, “Go to the great city of Nineveh and preach against it, because its wickedness has come up before Me” (Jonah 1:2). Jonah ran the other way. When he came at last, he cried, “Forty more days and Nineveh will be overturned!” (Jonah 3:4). The king “covered himself with sackcloth, and sat in ashes” (Jonah 3:6), and God spared the city (Jonah 3:10). Jonah sulked, and God asked him whether He should not “care about the great city of Nineveh” (Jonah 4:11).",
+        "After his campaign against Judah, Sennacherib “returned to Nineveh and stayed there” (2 Kings 19:36). He was killed there by two of his sons, as 2 Kings 19:37 records and as Assyrian records confirm for the year 681 BC.[^wikipedia-sennacherib]",
+        "Nahum's whole book is “the burden against Nineveh” (Nahum 1:1), and Zephaniah said God would “make Nineveh a desolation, as dry as a desert” (Zephaniah 2:13). Jesus said, “The men of Nineveh will stand at the judgment with this generation and condemn it; for they repented at the preaching of Jonah” (Matthew 12:41)."
+      ],
+      "people": [
+        "Sennacherib, who made Nineveh his capital (2 Kings 19:36). His sons Adrammelech and Sharezer, and his heir Esarhaddon (2 Kings 19:37). Ashurbanipal, remembered in Ezra as “the great and honorable Ashurbanipal” who settled peoples in Samaria (Ezra 4:10).",
+        "Jonah son of Amittai came here to preach (Jonah 1:1-2), and the prophets Nahum and Zephaniah spoke against the city from far away."
+      ],
+      "stood": [
+        "The walls were built of a stone base about 6 m high topped with mudbrick about 10 m high, and fifteen great gates opened through them. Among the gates explored are the Mashki, Nergal, Adad, Shamash and Halzi gates.[^wikipedia-nineveh]",
+        "Sennacherib's South-West Palace, the “palace without a rival,” covered about 503 by 242 m with at least 80 rooms, on a platform about 22 m high made of some 160 million bricks. Huge winged bulls guarded its doors.[^wikipedia-nineveh] Its walls were lined with carved stone, among them the scene of the siege of Lachish in Judah.[^wikipedia-lachish-reliefs] Ashurbanipal's palace held his library, and a temple of Ishtar stood on the high mound.[^wikipedia-nineveh][^wikipedia-library-of-ashurbanipal]"
+      ],
+      "daily-life": [
+        "Nineveh was a royal city, and much of its life turned on the king and his court. Scribes wrote letters, contracts, records and prayers on clay. Many of the library tablets are plain business and legal texts. Beside them sit great works such as the Epic of Gilgamesh.[^wikipedia-library-of-ashurbanipal] Canals brought water to the city and to the king's garden.[^wikipedia-nineveh] Jonah 4:11 adds the “many cattle” of its people."
+      ],
+      "archaeology": [
+        "Travelers placed the site long before anyone dug. Carsten Niebuhr recorded it in the 1760s, and Claudius Rich explored it in 1820.[^wikipedia-nineveh] Paul-Émile Botta began digging in 1842 but moved to Khorsabad. Austen Henry Layard worked here from 1847 and found Sennacherib's palace in 1849.[^wikipedia-nineveh] His assistant Hormuzd Rassam then found Ashurbanipal's library, more than 30,000 clay tablets and pieces, most of them now in the British Museum.[^wikipedia-library-of-ashurbanipal]",
+        "Digging has gone on since, with an Iraqi and Italian team from 2019 to 2023 and a University of Chicago team from 2024.[^wikipedia-nineveh] The tunnels dug under Nebi Yunus by Islamic State led archaeologists to a royal palace beneath the shrine.[^wikipedia-nineveh][^wikipedia-mosque-of-the-prophet-yunus]"
+      ],
+      "visiting": [
+        "The mounds lie inside Mosul. Looters have damaged the site since 1990, and war damaged it again after 2014.[^wikipedia-nineveh] Much of Nineveh can be seen in London instead. The British Museum holds most of the library tablets and the Lachish reliefs from Sennacherib's palace.[^wikipedia-library-of-ashurbanipal][^wikipedia-lachish-reliefs]"
+      ]
+    },
+    "hover": {
+      "today": "Ruins in Mosul, northern Iraq",
+      "events": "Jonah's call; sacked in 612 BC"
+    },
+    "eras": {
+      "creation": "Among Assyria's first cities",
+      "patriarchs": "A town of Ishtar on the Tigris",
+      "divided-kingdom": "Jonah preaches; Assyria's capital",
+      "exile": "A ruin after its fall in 612 BC",
+      "return": "Ruins; Cyrus may mend a temple",
+      "jesus": "Jesus recalls its repentance",
+      "early-church": "A small town on the old mounds",
+      "after-the-bible": "Ruins inside Mosul, Iraq"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "1.79 million",
+          "label": "people in Mosul, 2023 estimate",
+          "source": "wikipedia-mosul"
+        },
+        {
+          "value": "~20 m",
+          "label": "height of the Kuyunjik mound",
+          "source": "wikipedia-nineveh"
+        }
+      ],
+      "size": [
+        {
+          "value": "12 km",
+          "label": "around the city walls",
+          "source": "wikipedia-nineveh"
+        },
+        {
+          "value": "750 ha",
+          "label": "inside the walls",
+          "source": "wikipedia-nineveh"
+        },
+        {
+          "value": "100,000+",
+          "label": "people at its peak, an estimate",
+          "source": "wikipedia-nineveh"
+        }
+      ],
+      "stood": [
+        {
+          "value": "15",
+          "label": "great gates in Sennacherib's walls",
+          "source": "wikipedia-nineveh"
+        },
+        {
+          "value": "503 × 242 m",
+          "label": "Sennacherib's South-West Palace",
+          "source": "wikipedia-nineveh"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "30,000+",
+          "label": "tablets and pieces from the royal library",
+          "source": "wikipedia-library-of-ashurbanipal"
+        },
+        {
+          "value": "1849",
+          "label": "Layard finds Sennacherib's palace",
+          "source": "wikipedia-nineveh"
+        }
+      ]
+    },
+    "callouts": {
+      "size": {
+        "kind": "look-closer",
+        "text": "God speaks of “more than 120,000 people” in Nineveh (Jonah 4:11). Modern estimates for the city inside Sennacherib's walls land close by, at more than 100,000 and perhaps 150,000.[^wikipedia-nineveh]"
+      },
+      "events": {
+        "kind": "in-dispute",
+        "text": "Was Jonah's mission history? Mainstream scholars generally read the book as a story, partly satire, written long after the prophet of 2 Kings 14:25. Donald Wiseman and others argue it is not a late parable and fits what is known of Assyria.[^wikipedia-book-of-jonah]"
+      },
+      "stood": {
+        "kind": "in-dispute",
+        "text": "The Hanging Gardens may not have been in Babylon at all. Stephanie Dalley argues that the famous gardens were really Sennacherib's, beside his palace at Nineveh and watered by his canals. Others still place them in Babylon.[^wikipedia-nineveh]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "The fire that destroyed Nineveh in 612 BC probably helped save its library. The heat baked many of the clay tablets hard, so they survived the ruin of the city.[^wikipedia-library-of-ashurbanipal]"
+      }
+    }
+  }
 }
