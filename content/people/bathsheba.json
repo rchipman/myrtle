@@ -17,27 +17,70 @@
     {
       "text": "Bathsheba was the daughter of Eliam and the wife of Uriah the Hittite.",
       "certainty": "scripture",
-      "refs": ["2Sam 11:3"]
+      "refs": ["2Sam 11:3"],
+      "section": "family"
     },
     {
       "text": "David slept with her, arranged Uriah's death, and then married her, and the LORD saw it as evil.",
       "certainty": "scripture",
-      "refs": ["2Sam 11:4", "2Sam 11:14-17", "2Sam 11:27"]
+      "refs": ["2Sam 11:4", "2Sam 11:14-17", "2Sam 11:27"],
+      "section": "story"
     },
     {
       "text": "Bathsheba gave birth to Solomon.",
       "certainty": "scripture",
-      "refs": ["2Sam 12:24"]
+      "refs": ["2Sam 12:24"],
+      "section": "family"
     },
     {
       "text": "With the prophet Nathan, she reminded the old King David of his promise that Solomon would reign.",
       "certainty": "scripture",
-      "refs": ["1Kgs 1:11-31"]
+      "refs": ["1Kgs 1:11-31"],
+      "section": "role"
     },
     {
       "text": "Matthew's genealogy of Jesus names her as Uriah's wife, the mother of Solomon.",
       "certainty": "scripture",
-      "refs": ["Matt 1:6"]
+      "refs": ["Matt 1:6"],
+      "section": "later"
+    },
+    {
+      "text": "Was Bathsheba a victim or a willing partner?",
+      "certainty": "debated",
+      "refs": ["2Sam 11:2-4", "2Sam 12:9"],
+      "sources": ["wikipedia-bathsheba"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "A victim of the king",
+          "text": "Many scholars, among them Lawrence O. Richards, David J. Zucker and Andrew Schmutzer, say she could not refuse a king who sent for her, and that the text lays the blame on David.",
+          "sources": ["wikipedia-bathsheba"]
+        },
+        {
+          "label": "Not wholly innocent",
+          "text": "A few, such as Kenneth E. Bailey, suggest she let herself be seen on purpose.",
+          "sources": ["wikipedia-bathsheba"]
+        }
+      ]
+    },
+    {
+      "text": "Was Bathsheba the granddaughter of Ahithophel?",
+      "certainty": "debated",
+      "refs": ["2Sam 11:3", "2Sam 23:34", "1Chr 3:5"],
+      "sources": ["wikipedia-bathsheba"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Probably",
+          "text": "Her father Eliam may be the Eliam son of Ahithophel among David's mighty men. Many scholars and Jewish tradition take them as one man.",
+          "sources": ["wikipedia-bathsheba"]
+        },
+        {
+          "label": "Unproven",
+          "text": "Others note that Chronicles names her father Ammiel, and question whether the ages fit.",
+          "sources": ["wikipedia-bathsheba"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -45,5 +88,93 @@
     "people": ["david", "uriah", "nathan", "solomon"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Bathsheba was the wife of Uriah the Hittite, one of David's soldiers. King David saw her from his roof, sent for her and slept with her, then had Uriah killed in battle and married her. Their first son died, but she later gave birth to Solomon. In David's old age she and the prophet Nathan made sure Solomon took the throne, and she became the queen mother.[^wikipedia-bathsheba]"
+      ],
+      "when-where": [
+        "Bathsheba lived in Jerusalem in the reign of David, usually dated to about 1010 to 970 BC, and into the early years of Solomon.[^wikipedia-david][^wikipedia-solomon] Her house was near the palace, close enough to be seen from its roof (2 Samuel 11:2).",
+        "Her story begins “in the spring, at the time when kings march out to war,” while David's army besieged Rabbah of the Ammonites, today Amman in Jordan (2 Samuel 11:1)."
+      ],
+      "family": [
+        "She was “the daughter of Eliam and the wife of Uriah the Hittite” (2 Samuel 11:3). Chronicles calls her father Ammiel (1 Chronicles 3:5). An Eliam son of Ahithophel the Gilonite is listed among David's mighty men (2 Samuel 23:34), and if he was her father, she was the granddaughter of David's counselor. That link is likely but debated.[^wikipedia-bathsheba]",
+        "With David she had a son who died as a baby, then four more sons: “Shimea, Shobab, Nathan, and Solomon” (1 Chronicles 3:5). The LORD sent word through Nathan to name Solomon Jedidiah, “because the LORD loved him” (2 Samuel 12:25). Her own name is usually explained as “daughter of an oath” or “daughter of Sheba.”[^wikipedia-bathsheba]"
+      ],
+      "role": [
+        "Bathsheba became one of David's wives and, when Solomon was king, the queen mother, a post of honor in the royal court.[^wikipedia-bathsheba] When she came to Solomon, “the king stood up to greet her, bowed to her, and sat down on his throne. Then the king had a throne brought for his mother, who sat down at his right hand” (1 Kings 2:19)."
+      ],
+      "story": [
+        "One evening David walked on his palace roof and saw a very beautiful woman bathing. He learned she was Bathsheba, Uriah's wife, and sent messengers to bring her (2 Samuel 11:2-4). Later she sent him word: “I am pregnant” (2 Samuel 11:5).",
+        "David brought Uriah home from the war, hoping he would go to his wife, but Uriah would not while the army camped in the field (2 Samuel 11:11). So David had Joab put him “at the front of the fiercest battle,” and Uriah was killed (2 Samuel 11:15-17). Bathsheba mourned her husband, then David brought her to his house as his wife (2 Samuel 11:26-27).",
+        "“But the thing that David had done was evil in the sight of the LORD” (2 Samuel 11:27). Nathan told David a story of a rich man who took a poor man's only lamb, then said, “You are that man!” (2 Samuel 12:7). The child became ill and died on the seventh day (2 Samuel 12:15-18). “Then David comforted his wife Bathsheba,” and she gave birth to Solomon (2 Samuel 12:24).",
+        "Years later, as David lay old and weak, his son Adonijah made himself king. Nathan sent Bathsheba to remind David of his oath, and came in while she was still speaking (1 Kings 1:11-22). David kept his word, and Solomon was anointed that day (1 Kings 1:30, 39).",
+        "After David's death, Adonijah asked Bathsheba to request Abishag, David's last companion, as his wife. She took the request to Solomon, who saw it as a bid for the throne and had Adonijah put to death (1 Kings 2:13-25).[^wikipedia-adonijah]"
+      ],
+      "words": [
+        "Her first recorded words are only three: “I am pregnant” (2 Samuel 11:5).",
+        "Before the old king she spoke boldly: “you yourself swore to your maidservant by the LORD your God: ‘Surely your son Solomon will reign after me, and he will sit on my throne.’” (1 Kings 1:17). She warned that otherwise “I and my son Solomon will be counted as criminals” (1 Kings 1:21). When David kept his oath, she bowed and said, “May my lord King David live forever!” (1 Kings 1:31)."
+      ],
+      "character": [
+        "In 2 Samuel 11 Bathsheba hardly speaks or acts; the verbs belong to David. She is sent for, taken and brought. She mourns her husband (2 Samuel 11:26). Whether she was a victim or a willing partner is debated, though many scholars note that the text puts the blame on David alone (2 Samuel 12:9).[^wikipedia-bathsheba]",
+        "In 1 Kings she is a different figure: a careful speaker at court who wins the throne for her son (1 Kings 1:15-21). The text does not say why she agreed to carry Adonijah's request to Solomon, or whether she knew how he would answer (1 Kings 2:18)."
+      ],
+      "allies-rivals": [
+        "Her great ally was Nathan the prophet, who first rebuked David over her and later worked with her to make Solomon king (1 Kings 1:11-14). Her son Solomon honored her above all at his court (1 Kings 2:19).",
+        "Her rival was Adonijah son of Haggith, David's eldest living son, who was backed by Joab and Abiathar the priest (1 Kings 1:7). If he had become king, she feared, she and Solomon would be treated as criminals (1 Kings 1:21)."
+      ],
+      "end": [
+        "Bathsheba's last scene is her request for Adonijah and her son's angry reply: “you might as well request the kingdom for him” (1 Kings 2:22). The Bible does not say when or how she died."
+      ],
+      "later": [
+        "Psalm 51, David's prayer for mercy, is headed “When Nathan the prophet came to him after his adultery with Bathsheba” (Psalm 51:1).[^wikipedia-psalm-51] Kings says David did right all his life, “except in the matter of Uriah the Hittite” (1 Kings 15:5).",
+        "Matthew's family tree of Jesus does not use her name but says “David was the father of Solomon by Uriah's wife” (Matthew 1:6). She is one of four women from the Old Testament in that list, with Tamar, Rahab and Ruth (Matthew 1:3, 5)."
+      ],
+      "outside": [
+        "No record from her own time names Bathsheba.[^wikipedia-bathsheba] The rabbis told many stories about her. One says Satan, in the form of a bird, led David to see her. Another says she was meant for David from the beginning, but he took her too soon.[^wikipedia-bathsheba]",
+        "She is not named in the Quran. Some Muslim teachers rejected the story of David and Uriah's wife, because they held that prophets do not commit such sins.[^wikipedia-bathsheba]"
+      ],
+      "art": [
+        "Artists have painted her many times, most often bathing. Hans Memling painted her about 1485, Rubens about 1635, and Artemisia Gentileschi in 1637.[^wikipedia-bathsheba] Rembrandt's “Bathsheba at Her Bath,” finished in 1654 and now in the Louvre in Paris, shows her holding a letter from David, thinking over what to do.[^wikipedia-bathsheba-at-her-bath]",
+        "Susan Hayward played her in the 1951 film “David and Bathsheba,” and Leonard Cohen's song “Hallelujah” recalls the king who saw her on the roof.[^wikipedia-bathsheba]"
+      ],
+      "questions": [
+        "The story tells us what David did, but almost nothing about what Bathsheba felt. Why might the writer have told it that way?",
+        "Bathsheba was wronged by a king, yet later became the most honored woman at his son's court. How is the woman of 1 Kings different from the woman of 2 Samuel 11?",
+        "Why do you think Matthew calls her “Uriah's wife” instead of using her name?"
+      ]
+    },
+    "hover": {
+      "role": "Wife of David, mother of Solomon",
+      "when-where": "Jerusalem, about 1000 BC",
+      "story": "Made sure Solomon became king"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "5",
+          "label": "sons she bore David, one who died young",
+          "source": "wikipedia-bathsheba"
+        }
+      ],
+      "art": [
+        {
+          "value": "1654",
+          "label": "Rembrandt's Bathsheba, now in the Louvre",
+          "source": "wikipedia-bathsheba-at-her-bath"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "in-dispute",
+        "text": "Was Bathsheba a victim or a willing partner? Many scholars say she could not refuse a king and that the text blames David. A few think she let herself be seen.[^wikipedia-bathsheba]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "Samuel never says David wrote to Bathsheba. The letter in her hand in Rembrandt's painting is the artist's own idea, and it was not in his first plan for the picture.[^wikipedia-bathsheba-at-her-bath]"
+      }
+    }
+  }
 }
