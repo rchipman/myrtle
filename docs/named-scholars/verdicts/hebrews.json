@@ -1,0 +1,469 @@
+{
+  "content/books/hebrews/book.json#15dc0d3420": {
+    "sentence": "Martin Luther suggested Apollos, a learned man.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "Wikipedia: Luther proposed Apollos, 'a learned man'"
+  },
+  "content/books/hebrews/book.json#35bbc2a5e1": {
+    "sentence": "Papyrus 13, from about 225 to 250, was copied on the back of a scroll of the Roman historian Livy.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["wikipedia-papyrus-13"],
+    "note": "WP: c. 225-250, written on the back of the Epitome of Livy"
+  },
+  "content/books/hebrews/book.json#47b2268dba": {
+    "sentence": "Others have proposed Luke or Clement of Rome, and in 1900 Adolf von Harnack suggested Priscilla.",
+    "names": ["Harnack", "Clement"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "Wikipedia: Origen named Luke or Clement; Harnack proposed Priscilla in 1900"
+  },
+  "content/books/hebrews/book.json#52eca1efb0": {
+    "sentence": "Origen said only God knows who wrote it.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-authorship-of-hebrews",
+      "wikipedia-epistle-to-the-hebrews"
+    ],
+    "note": "Origen via Eusebius 6.25: who wrote it God knows"
+  },
+  "content/books/hebrews/book.json#7363be7522": {
+    "sentence": "Tertullian named Barnabas.",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "Wikipedia: Tertullian (On Modesty 20) attributed it to Barnabas"
+  },
+  "content/books/hebrews/book.json#8b7592e51a": {
+    "sentence": "Clement of Alexandria thought Paul wrote it in Hebrew and Luke put it into Greek, while Jerome, Augustine and Thomas Aquinas defended Paul as the author.",
+    "names": ["Clement", "Jerome", "Augustine", "Aquinas"],
+    "verdict": "ok",
+    "sources": [
+      "eusebius-church-history-6",
+      "wikipedia-epistle-to-the-hebrews",
+      "aquinas-commentary-hebrews"
+    ],
+    "note": "Eusebius 6.14 Clement: Paul in Hebrew, Luke translated; Wikipedia: Jerome and Augustine supported Paul; Aquinas prologue answers objections for Paul"
+  },
+  "content/books/hebrews/book.json#c7372559a0": {
+    "sentence": "Hebrews was known to Clement of Rome by about 96, so it was written before then.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["clement-1-clement-36", "wikipedia-first-epistle-of-clement"],
+    "note": "1 Clement 36 quotes Heb 1:3-4; WP: most common date c. AD 96"
+  },
+  "content/books/hebrews/book.json#c942c51d69": {
+    "sentence": "Origen, writing about 240, said the thoughts were Paul's but the style was not, and that who really wrote it, God knows.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6", "wikipedia-authorship-of-hebrews"],
+    "note": "Eusebius 6.25: thoughts the apostle's, diction not; Wikipedia: Origen c. 240"
+  },
+  "content/books/hebrews/book.json#fdea36c69d": {
+    "sentence": "(13:24) may be Italians abroad sending news home. 1 Clement, written from Rome, already borrows from Hebrews, and Adolf Jülicher concluded that Hebrews was sent there.",
+    "names": ["Jülicher", "Clement"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-epistle-to-the-hebrews",
+      "clement-1-clement-36",
+      "wikipedia-first-epistle-of-clement"
+    ],
+    "note": "Was 'first known use' and Jülicher 'one of many'; no page says either. 1 Clement 36 borrows Heb 1:3-4; WP: Jülicher concluded it was addressed to Rome",
+    "verified": {
+      "ok": true,
+      "note": "Opened all three. Wikipedia Epistle to the Hebrews, Audience: 'German scholar Adolf Jülicher rejected the traditional view ... concluding instead that ... Hebrews was addressed to the place where it first made its appearance, i.e. to Rome.' Wikipedia First Epistle of Clement: addressed 'from the Church of God which sojourneth in Rome', and alludes to 'numerous phrases from the Epistle to the Hebrews'. New Advent 1 Clement 36 quotes 'brightness of His majesty, is by so much greater than the angels ... a more excellent name than they' (Heb 1:3-4). 'Sent there' = addressed to Rome, fine. The removed 'first known use' and 'one of many' claims are gone; nothing new added."
+    }
+  },
+  "content/books/hebrews/ideas/a-better-covenant.json#76a2c580c1": {
+    "sentence": "Amy-Jill Levine, a Jewish New Testament scholar, argues that Hebrews does present Jesus as replacing the priesthood and sacrifices, and that Christians should admit this and deal with its harm, not deny it.",
+    "names": ["Levine"],
+    "verdict": "ok",
+    "sources": ["levine-supersessionism-2022"],
+    "note": "Levine 2022: for Hebrews Jesus replaces priesthood and sacrificial cultus; admit and address"
+  },
+  "content/books/hebrews/ideas/a-better-covenant.json#7e4c065196": {
+    "sentence": "Luke Timothy Johnson describes the letter's thought as a blend of Platonic ideas and Jewish views of the world.",
+    "names": ["Johnson"],
+    "verdict": "ok",
+    "sources": ["gundry-to-plato-or-not"],
+    "note": "Gundry quotes Johnson: 'a hybrid of Platonic metaphysics and Semitic cosmology'"
+  },
+  "content/books/hebrews/ideas/a-better-covenant.json#81323f45f3": {
+    "sentence": "Robert Gundry and Peter O'Brien argue that Hebrews looks ahead in time, not up to timeless forms.",
+    "names": ["Gundry", "O'Brien"],
+    "verdict": "ok",
+    "sources": ["gundry-to-plato-or-not"],
+    "note": "Gundry: earthly shadow a fore-shadow of a future heavenly reality; palm to O'Brien's denial of Platonism"
+  },
+  "content/books/hebrews/ideas/a-better-covenant.json#83b2d3ee4a": {
+    "sentence": "Jewish scholars such as Amy-Jill Levine ask Christians to admit what the text says and to deal with it honestly.",
+    "names": ["Levine"],
+    "verdict": "ok",
+    "sources": ["levine-supersessionism-2022"],
+    "note": "Levine 2022: admit and address supersessionist texts rather than deny"
+  },
+  "content/books/hebrews/ideas/a-better-covenant.json#9a52208f9d": {
+    "sentence": "Some think Hebrews borrows that picture, perhaps through Philo of Alexandria.",
+    "names": ["Philo"],
+    "verdict": "ok",
+    "sources": ["gundry-to-plato-or-not", "wikipedia-philo"],
+    "note": "Gundry: Philo's writings rest on Platonism; question whether Hebrews does"
+  },
+  "content/books/hebrews/ideas/a-better-covenant.json#a152b80e59": {
+    "sentence": "Jacob Fronczak, writing in 2012, finds the case for a Jewish audience convincing and concludes that Hebrews' use of the new covenant is “not designed to marginalize or discredit Judaism as such.”",
+    "names": ["Fronczak"],
+    "verdict": "ok",
+    "sources": ["fronczak-kesher-renewed-covenantalism"],
+    "note": "Fronczak 2012: Morrison's case for a Jewish audience 'most convincing'; quote matches word for word"
+  },
+  "content/books/hebrews/ideas/a-better-covenant.json#b107fbe2e5": {
+    "sentence": "Many link it to Philo of Alexandria, who read Scripture through Plato.",
+    "names": ["Philo"],
+    "verdict": "ok",
+    "sources": ["gundry-to-plato-or-not", "wikipedia-philo"],
+    "note": "Gundry: Philo's writings rest on Platonism"
+  },
+  "content/books/hebrews/ideas/a-better-covenant.json#e89f4f258b": {
+    "sentence": "Plato through Philo",
+    "names": ["Philo"],
+    "verdict": "ok",
+    "sources": ["gundry-to-plato-or-not", "wikipedia-philo"],
+    "note": "Heading; Gundry on Philo and Platonism"
+  },
+  "content/books/hebrews/ideas/a-priest-like-melchizedek.json#819c1e556f": {
+    "sentence": "Philo linked him with the Logos.",
+    "names": ["Philo"],
+    "verdict": "ok",
+    "sources": ["wikipedia-melchizedek"],
+    "note": "WP: Philo identifies Melchizedek with the Logos"
+  },
+  "content/books/hebrews/ideas/a-priest-like-melchizedek.json#d1bab87290": {
+    "sentence": "Philo of Alexandria linked him with the Logos: “reason is a priest,” he wrote, “having as its inheritance the true God.”",
+    "names": ["Philo"],
+    "verdict": "ok",
+    "sources": ["philo-allegorical-interpretation-3", "wikipedia-melchizedek"],
+    "note": "Philo Alleg. Interp. 3.82: 'reason is a priest, having, as its inheritance the true God'; WP: Philo identifies him with the Logos"
+  },
+  "content/books/hebrews/ideas/a-priest-like-melchizedek.json#d66058e891": {
+    "sentence": "Tremper Longman reports this as a popular view.",
+    "names": ["Longman"],
+    "verdict": "ok",
+    "sources": ["wikipedia-melchizedek"],
+    "note": "WP: Longman notes a popular understanding that Melchizedek is a Christophany"
+  },
+  "content/books/hebrews/ideas/an-anchor-for-the-soul.json#136874659a": {
+    "sentence": "Many Reformed readers, following Calvin, say the people described were never truly saved.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["wikipedia-conditional-preservation", "calvin-hebrews-6"],
+    "note": "WP Calvinist view; Calvin on 6:4-6: reprobate taste grace, regeneration for the elect alone"
+  },
+  "content/books/hebrews/ideas/an-anchor-for-the-soul.json#262743c428": {
+    "sentence": "Ardel Caneday reads the warning as a forward-looking alarm.",
+    "names": ["Caneday"],
+    "verdict": "ok",
+    "sources": ["caneday-tgc-hebrews-6"],
+    "note": "Caneday: 'the passage is a future-oriented warning', prospective"
+  },
+  "content/books/hebrews/ideas/an-anchor-for-the-soul.json#46cb816497": {
+    "sentence": "Scot McKnight reads the warnings as about real apostasy.",
+    "names": ["McKnight"],
+    "verdict": "ok",
+    "sources": ["caneday-tgc-hebrews-6"],
+    "note": "Caneday cites McKnight for reading that believers can fail to persevere"
+  },
+  "content/books/hebrews/ideas/an-anchor-for-the-soul.json#6af4f307ca": {
+    "sentence": "John Wesley called the falling away of 6:6 “not a supposition, but a plain relation of fact.”",
+    "names": ["Wesley"],
+    "verdict": "ok",
+    "sources": ["wesley-notes-hebrews-6"],
+    "note": "Wesley on 6:6: 'Here is not a supposition, but a plain relation of fact'"
+  },
+  "content/books/hebrews/ideas/an-anchor-for-the-soul.json#a06cc184de": {
+    "sentence": "Albert Barnes read 6:4-6 as a supposed case: the writer “does not say that any true Christian ever had fallen away.”",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-hebrews-6"],
+    "note": "Barnes: 'the apostle does not say that any true Christian ever had fallen away'; a supposition"
+  },
+  "content/books/hebrews/ideas/an-anchor-for-the-soul.json#f365e2cd10": {
+    "sentence": "Harold Attridge takes the two unchangeable things of 6:18 to be God's word of promise and his oath.",
+    "names": ["Attridge"],
+    "verdict": "ok",
+    "sources": ["wikipedia-hebrews-6"],
+    "note": "WP Hebrews 6 v18: two unchangeable things are the word of God and the confirming oath, note 8 = Attridge 2007 p. 1245"
+  },
+  "content/books/hebrews/ideas/an-anchor-for-the-soul.json#f9fde2cefe": {
+    "sentence": "John Calvin read 6:4-6 as about people who had tasted grace without being born again: God gives the Spirit of regeneration to the elect alone, he wrote, but may grant others “some taste of his grace.”",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": ["calvin-hebrews-6"],
+    "note": "Dropped '10:26-29' and 'members of the church': the Calvin 6 page gives neither. Page: 'favors none but the elect alone with the Spirit of regeneration'; 'some taste of his grace'",
+    "verified": {
+      "ok": true,
+      "note": "Opened ccel.org calcom44.xii.ii (Calvin on Heb 6:4-6, Owen tr.). Quote \"some taste of his grace\" is word for word (\"grant the reprobate also some taste of his grace\"); Calvin: \"God indeed favors none but the elect alone with the Spirit of regeneration\"; reprobate have temporary knowledge that vanishes, \"temporal faith\" of Mark 4:17. So tasted grace without regeneration is backed; \"others\" fairly stands for the reprobate; \"born again\" paraphrases \"Spirit of regeneration\". No unbacked claim."
+    }
+  },
+  "content/books/hebrews/ideas/draw-near-and-hold-fast.json#262743c428": {
+    "sentence": "Ardel Caneday reads the warning as a forward-looking alarm.",
+    "names": ["Caneday"],
+    "verdict": "ok",
+    "sources": ["caneday-tgc-hebrews-6"],
+    "note": "Caneday: 'the passage is a future-oriented warning', prospective"
+  },
+  "content/books/hebrews/ideas/draw-near-and-hold-fast.json#46cb816497": {
+    "sentence": "Scot McKnight reads the warnings as about real apostasy.",
+    "names": ["McKnight"],
+    "verdict": "ok",
+    "sources": ["caneday-tgc-hebrews-6"],
+    "note": "Caneday cites McKnight for reading that believers can fail to persevere"
+  },
+  "content/books/hebrews/ideas/draw-near-and-hold-fast.json#6af4f307ca": {
+    "sentence": "John Wesley called the falling away of 6:6 “not a supposition, but a plain relation of fact.”",
+    "names": ["Wesley"],
+    "verdict": "ok",
+    "sources": ["wesley-notes-hebrews-6"],
+    "note": "Wesley on 6:6: 'Here is not a supposition, but a plain relation of fact'"
+  },
+  "content/books/hebrews/ideas/draw-near-and-hold-fast.json#a06cc184de": {
+    "sentence": "Albert Barnes read 6:4-6 as a supposed case: the writer “does not say that any true Christian ever had fallen away.”",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-hebrews-6"],
+    "note": "Barnes: 'the apostle does not say that any true Christian ever had fallen away'; a supposition"
+  },
+  "content/books/hebrews/ideas/draw-near-and-hold-fast.json#f9fde2cefe": {
+    "sentence": "John Calvin read 6:4-6 as about people who had tasted grace without being born again: God gives the Spirit of regeneration to the elect alone, he wrote, but may grant others “some taste of his grace.”",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": ["calvin-hebrews-6"],
+    "note": "Dropped '10:26-29' and 'members of the church': the Calvin 6 page gives neither. Page: 'favors none but the elect alone with the Spirit of regeneration'; 'some taste of his grace'",
+    "verified": {
+      "ok": true,
+      "note": "Opened ccel.org calcom44.xii.ii (Calvin on Heb 6:4-6, Owen tr.). Quote \"some taste of his grace\" is word for word (\"grant the reprobate also some taste of his grace\"); Calvin: \"God indeed favors none but the elect alone with the Spirit of regeneration\"; reprobate have temporary knowledge that vanishes, \"temporal faith\" of Mark 4:17. So tasted grace without regeneration is backed; \"others\" fairly stands for the reprobate; \"born again\" paraphrases \"Spirit of regeneration\". No unbacked claim."
+    }
+  },
+  "content/books/hebrews/ideas/god-has-spoken-by-his-son.json#56721afb2b": {
+    "sentence": "And 1 Clement, written from Rome near the end of the first century, already borrows the chapter's words about the Son being greater than the angels.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["clement-1-clement-36", "wikipedia-first-epistle-of-clement"],
+    "note": "1 Clement 36 quotes Heb 1:3-4 on the Son greater than the angels; WP: addressed from Rome, c. 96"
+  },
+  "content/books/hebrews/ideas/god-has-spoken-by-his-son.json#c612abdc94": {
+    "sentence": "1 Clement, written from Rome, borrows the words of Hebrews 1 about the Son being greater than the angels.",
+    "names": ["Clement"],
+    "verdict": "fixed",
+    "sources": ["clement-1-clement-36", "wikipedia-first-epistle-of-clement"],
+    "note": "Dropped 'the earliest known use of Hebrews': no page says so. 1 Clement 36 quotes Heb 1:3-4; WP: from Rome",
+    "verified": {
+      "ok": true,
+      "note": "New Advent 1 Clement 36: 'who, being the brightness of His majesty, is by so much greater than the angels, as He has by inheritance obtained a more excellent name than they', labelled Hebrews 1:3-4. Wikipedia First Epistle of Clement: addressed from the church in Rome; alludes to 'numerous phrases from the Epistle to the Hebrews'. 'Earliest known use' removed; no unsupported claim left. Consensus label fine for allusion."
+    }
+  },
+  "content/books/hebrews/ideas/once-for-all.json#205af78ab2": {
+    "sentence": "Ellicott and others read covenant throughout: a covenant was sealed by the death of a sacrifice.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-hebrews-9"],
+    "note": "Ellicott on 9:16: rejects 'testament', 'compelled to believe' covenant; death of a sin-offering"
+  },
+  "content/books/hebrews/reception.json#0285f6d35a": {
+    "sentence": "Origen",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "Heading; Eusebius 6.25"
+  },
+  "content/books/hebrews/reception.json#0d27144877": {
+    "sentence": "Adolf von Harnack",
+    "names": ["Harnack"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "Heading; WP Harnack 1900"
+  },
+  "content/books/hebrews/reception.json#18efecf493": {
+    "sentence": "Origen admired Hebrews and taught from it.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "Eusebius 6.25.11-12: Origen's Homilies on Hebrews; thoughts admirable"
+  },
+  "content/books/hebrews/reception.json#23dc79e762": {
+    "sentence": "Clement, a teacher in Alexandria, said Paul wrote Hebrews in Hebrew for Hebrew readers and Luke put it into Greek.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "Eusebius 6.14.2: Paul wrote to the Hebrews in Hebrew, Luke translated"
+  },
+  "content/books/hebrews/reception.json#29e17150e0": {
+    "sentence": "Chrysostom preached a series of sermons on Hebrews as Paul's letter, published after his death from notes taken by Constantine, a priest of Antioch.",
+    "names": ["Chrysostom"],
+    "verdict": "fixed",
+    "sources": [
+      "chrysostom-homilies-on-hebrews",
+      "chrysostom-hebrews-argument"
+    ],
+    "note": "Dropped 'in 407', no page gives the year. New Advent: 'Published after his falling asleep, from notes by Constantine, presbyter of Antioch'",
+    "verified": {
+      "ok": true,
+      "note": "New Advent 2402 header: 'Published after his falling asleep, from notes by Constantine, presbyter of Antioch' (presbyter = priest). 240200 Argument: treats Paul as author ('why ... not being a teacher of the Jews, does he send an Epistle to them?'), addressees Jews in Jerusalem and Palestine, 'worn down and despairing on account of their manifold afflictions', 'fainthearted', 'very careful for them', Paul 'willing even to become accursed' for them; quote line present word for word. Second sentence ('letter of care for Jewish believers worn down by suffering') backed. 'Sermons' = homilies, ok."
+    }
+  },
+  "content/books/hebrews/reception.json#34b1b09ea7": {
+    "sentence": "Church History 6.25",
+    "names": ["History"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "Eusebius, Church History 6.25"
+  },
+  "content/books/hebrews/reception.json#3bf8b38b83": {
+    "sentence": "The German historian Adolf von Harnack argued that Priscilla, who taught Apollos with her husband Aquila, wrote Hebrews.",
+    "names": ["Harnack"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "WP: suggestion came from Adolf von Harnack in 1900 for Priscilla; Aquila and Apollos from Acts 18:26"
+  },
+  "content/books/hebrews/reception.json#3f30f10f03": {
+    "sentence": "1 Clement 36",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["clement-1-clement-36"],
+    "note": "New Advent 1 Clement ch. 36 quotes Heb 1:3-4"
+  },
+  "content/books/hebrews/reception.json#41ee7a4d22": {
+    "sentence": "Moffitt argued that in Hebrews the sacrifice is not only the cross.",
+    "names": ["Moffitt"],
+    "verdict": "ok",
+    "sources": ["kibbe-review-moffitt"],
+    "note": "Kibbe on Moffitt: offering after the resurrection in the heavenly sanctuary, against the assumption it was on the cross"
+  },
+  "content/books/hebrews/reception.json#47a2533944": {
+    "sentence": "In North Africa, Tertullian quoted Hebrews as a letter of Barnabas, Paul's partner on his first journey.",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "WP: Tertullian, On Modesty 20, 'an Epistle to the Hebrews under the name of Barnabas'"
+  },
+  "content/books/hebrews/reception.json#4f7f2cbd85": {
+    "sentence": "Clement of Alexandria",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "Heading; Eusebius 6.14"
+  },
+  "content/books/hebrews/reception.json#517307e393": {
+    "sentence": "John Chrysostom",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homilies-on-hebrews"],
+    "note": "Heading; New Advent Homilies on Hebrews"
+  },
+  "content/books/hebrews/reception.json#523963fc89": {
+    "sentence": "1 Clement",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["clement-1-clement-36"],
+    "note": "Heading; 1 Clement 36"
+  },
+  "content/books/hebrews/reception.json#523a3b9732": {
+    "sentence": "Followers of Jacob Arminius, and later the Methodists after John Wesley, read Hebrews 6 and 10 as real warnings to real believers.",
+    "names": ["Wesley"],
+    "verdict": "ok",
+    "sources": ["wikipedia-conditional-preservation"],
+    "note": "WP: Arminius and Wesley; Wesley read Heb 6:4-6 and 10:26-29 as a true believer able to perish"
+  },
+  "content/books/hebrews/reception.json#53b74a839b": {
+    "sentence": "Levine is a Jewish scholar of the New Testament.",
+    "names": ["Levine"],
+    "verdict": "ok",
+    "sources": ["levine-supersessionism-2022"],
+    "note": "Levine 2022 cites Levine and Brettler, The Jewish Annotated NT; WP Supersessionism cites the same"
+  },
+  "content/books/hebrews/reception.json#630eb732f9": {
+    "sentence": "Jerome and Augustine",
+    "names": ["Jerome", "Augustine"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-authorship-of-hebrews",
+      "wikipedia-epistle-to-the-hebrews"
+    ],
+    "note": "Heading; WP Jerome and Augustine"
+  },
+  "content/books/hebrews/reception.json#7ff7379934": {
+    "sentence": "Martin Luther",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "Heading; WP Luther antilegomena"
+  },
+  "content/books/hebrews/reception.json#81f45ebaaf": {
+    "sentence": "He said its thoughts were Paul's but its Greek style was not, and he named others some had suggested, such as Clement of Rome and Luke.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6", "wikipedia-authorship-of-hebrews"],
+    "note": "Eusebius 6.25: thoughts the apostle's, diction not; some say Clement, some Luke"
+  },
+  "content/books/hebrews/reception.json#8ae9eca5e7": {
+    "sentence": "Jerome and Augustine both accepted Hebrews, and the Latin West came round to the Eastern view that it was Paul's.",
+    "names": ["Jerome", "Augustine"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-authorship-of-hebrews",
+      "wikipedia-epistle-to-the-hebrews"
+    ],
+    "note": "WP: Jerome included it, Augustine affirmed Paul; Church largely agreed, Hebrews as Paul's 14th letter"
+  },
+  "content/books/hebrews/reception.json#92a20273b5": {
+    "sentence": "In his German New Testament, Luther moved Hebrews to the end, with James, Jude and Revelation, apart from the books he held most certain.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "WP: Luther's antilegomena, placed with James, Jude and Revelation at the end of Luther's canon"
+  },
+  "content/books/hebrews/reception.json#a3318fb5a6": {
+    "sentence": "Paul left his name off, Clement thought, so as not to put off Jewish readers who distrusted him.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-6"],
+    "note": "Eusebius 6.14.3: did not prefix his name, Hebrews prejudiced and suspicious of him"
+  },
+  "content/books/hebrews/reception.json#bdcb19b844": {
+    "sentence": "Tertullian",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "Heading; WP Tertullian, On Modesty 20"
+  },
+  "content/books/hebrews/reception.json#d45913fa02": {
+    "sentence": "It was quoted in Rome before the first century ended, doubted in the West for two hundred years, and moved to the back of Luther's Bible.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-authorship-of-hebrews"],
+    "note": "WP: doubts raised end of 2nd century in the West, settled by Augustine; placed at end of Luther's canon; 1 Clement c. 96"
+  },
+  "content/books/hebrews/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-hebrews-argument"],
+    "note": "Heading; Calvin, Commentary on Hebrews, Argument"
+  },
+  "content/books/hebrews/reception.json#de03dbf7da": {
+    "sentence": "Amy-Jill Levine",
+    "names": ["Levine"],
+    "verdict": "ok",
+    "sources": ["levine-supersessionism-2022"],
+    "note": "Heading; Levine 2022, Religions 13(2)"
+  },
+  "content/books/hebrews/reception.json#fd16b57491": {
+    "sentence": "Calvin did not think Paul wrote Hebrews, but he had no doubt it belonged in the Bible.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-hebrews-argument"],
+    "note": "Calvin: 'can adduce no reason to show that Paul was its author'; 'without hesitation' apostolical"
+  }
+}
