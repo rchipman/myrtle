@@ -1,0 +1,276 @@
+{
+  "content/books/revelation/book.json#b46b4b4c32": {
+    "sentence": "Justin Martyr and Irenaeus, in the 100s, took the writer to be John the apostle, the son of Zebedee.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-book-of-revelation"],
+    "note": "WP: Papias, Justin Martyr, Irenaeus and others identify John the Apostle as John of Revelation"
+  },
+  "content/books/revelation/book.json#bd60916654": {
+    "sentence": "Dionysius of Alexandria, about 250, accepted the book as inspired but doubted the apostle wrote it, since its Greek and style differ from John's Gospel.",
+    "names": ["Dionysius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-7"],
+    "note": "Dionysius in Eusebius HE 7.25: work of a holy and inspired man, not the apostle son of Zebedee; diction and Greek differ"
+  },
+  "content/books/revelation/book.json#edd49a5c1f": {
+    "sentence": "Irenaeus, about 180, wrote that the vision was seen near the end of Domitian's reign.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-5-30"],
+    "note": "AH 5.30.3: vision seen towards the end of Domitian's reign"
+  },
+  "content/books/revelation/ideas/babylon-the-great.json#6b760bb9b5": {
+    "sentence": "Augustine's City of God set Babylon and Jerusalem as two cities, one made by love of the world and one by love of God, at war through all of history.",
+    "names": ["Augustine"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-whore-of-babylon"],
+    "note": "Reworded to match WP: City of God, two cities at war through history; love of God makes Jerusalem, love of the world Babylon (was 'pride')",
+    "verified": {
+      "ok": true,
+      "note": "WP Whore of Babylon, Catholic view: 'deriving from Augustine of Hippo's The City of God... Babylon and Jerusalem referred to two spiritual cities... at war with one another, throughout all of history'; quote 'love of God makes Jerusalem, love of the world makes Babylon'."
+    }
+  },
+  "content/books/revelation/ideas/babylon-the-great.json#ab489ef403": {
+    "sentence": "Luther, Calvin and Knox saw the papacy of their day; some later groups see false religion in general.",
+    "names": ["Knox", "Luther", "Calvin"],
+    "verdict": "ok",
+    "sources": ["wikipedia-whore-of-babylon"],
+    "note": "WP: Luther, Calvin and Knox used it of the Catholic Church; JWs see the world empire of false religion"
+  },
+  "content/books/revelation/ideas/john-on-patmos.json#65a2101773": {
+    "sentence": "Francisco Ribera, a Jesuit who died in 1591, argued this, and it later shaped dispensationalism.",
+    "names": ["Ribera"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-futurism-christianity"],
+    "note": "Dropped unbacked 'about 1590'; WP Futurism: Jesuit Francisco Ribera (1537-1591); futurism spread via dispensationalism",
+    "verified": {
+      "ok": true,
+      "note": "WP Futurism (Christianity): 'rise of futurism is generally associated with a Jesuit priest named Francisco Ribera (1537-1591)'; futurism holds chapters 4-22 relate to a future time; futurism spread into Protestantism via Darby and dispensationalism. 'shaped' is a bit stronger than the page's 'associated with / expanded through'."
+    }
+  },
+  "content/books/revelation/ideas/john-on-patmos.json#760f0eed69": {
+    "sentence": "Eusebius, about 325, reported that John was banished to Patmos under the emperor Domitian and returned to Ephesus after Domitian died.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "HE 3.18 and 3.20: John condemned to Patmos under Domitian, returned to Ephesus after Nerva succeeded"
+  },
+  "content/books/revelation/ideas/john-on-patmos.json#b1a9865923": {
+    "sentence": "Eusebius reported that John was condemned to live on Patmos during Domitian's persecution and returned to Ephesus after Nerva became emperor, when the Roman Senate let those unjustly banished go home.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "HE 3.20: Senate voted those unjustly banished return; John returned to Ephesus"
+  },
+  "content/books/revelation/ideas/john-on-patmos.json#ec83711d10": {
+    "sentence": "Joachim of Fiore, many Reformers, Isaac Newton and the Seventh-day Adventists read it this way.",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": ["wikipedia-historicism-christianity"],
+    "note": "WP Historicism: Joachim of Fiore, Protestant Reformers, Isaac Newton's Observations, Seventh-day Adventists"
+  },
+  "content/books/revelation/ideas/the-seven-trumpets.json#3520870524": {
+    "sentence": "In John Bunyan's The Pilgrim's Progress, Christian fights a demon named Apollyon.",
+    "names": ["Bunyan"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-abaddon"],
+    "note": "Re-fix after verify fail: WP Abaddon says only that in Bunyan's Pilgrim's Progress the pilgrim fights the demon Apollyon; reworded so Bunyan no longer 'gave the name'",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia.org/wiki/Abaddon. Lead: Hebrew Abaddon means \"destruction\", \"doom\"; Greek equivalent Apollyon means \"Destroyer\"; Hebrew Bible abaddon means destruction, \"place of destruction\" or the realm of the dead, with Sheol; appears six times, listed in Job 26:6, 28:22, 31:12 and Proverbs 15:11, 27:20. Bunyan section: \"Early in John Bunyan's The Pilgrim's Progress the Christian pilgrim fights over half a day long with the demon Apollyon.\" Backs every clause of the paragraph."
+    }
+  },
+  "content/books/revelation/ideas/the-thousand-years.json#5cded332c3": {
+    "sentence": "Augustine came to hold this view, and it became the main view of Catholic, Orthodox and many Protestant churches.",
+    "names": ["Augustine"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-amillennialism", "wikipedia-millennialism"],
+    "note": "Added WP Amillennialism: Augustine retracted premillennialism; mainstream in Orthodox, Catholic, Lutheran, Anglican, some Reformed",
+    "verified": {
+      "ok": true,
+      "note": "WP Amillennialism: 'Augustine was originally a premillennialist, but he retracted that view'; 'mainstream view in... Eastern Orthodoxy, Roman Catholicism, Lutheranism, Anglicanism, some Reformed, Methodist and Baptist'. WP Millennialism: Augustine changed to amillennialism."
+    }
+  },
+  "content/books/revelation/ideas/the-thousand-years.json#f275fd66ce": {
+    "sentence": "Many early writers held this, among them Papias, Justin and Irenaeus, and many evangelicals do today.",
+    "names": ["Irenaeus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-millennialism", "wikipedia-premillennialism"],
+    "note": "Added WP Premillennialism (common in Evangelicalism); WP Millennialism: Papias, Justin Martyr, Irenaeus",
+    "verified": {
+      "ok": true,
+      "note": "WP Millennialism: premillennialism 'supported in the early church by Papias, Irenaeus, Justin Martyr...'; WP Premillennialism: 'the belief became common in Evangelicalism' and 'continues to be popular among Evangelical... communities in the 20th and 21st centuries'."
+    }
+  },
+  "content/books/revelation/ideas/the-throne-room.json#6ca1d29737": {
+    "sentence": "In the usual order, which goes back to Jerome, the man is Matthew, the lion Mark, the ox Luke and the eagle John, and medieval Gospel books often show them this way.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-four-evangelists"],
+    "note": "WP: early formulation by Jerome; Matthew man, Mark lion, Luke ox, John eagle; in early medieval Gospel Books"
+  },
+  "content/books/revelation/ideas/the-throne-room.json#e7903bfa37": {
+    "sentence": "Benson cites Bishop Newton for this, and Jamieson, Fausset and Brown see those priests as a pattern for the elders.",
+    "names": ["Benson", "Newton", "Brown"],
+    "verdict": "ok",
+    "sources": ["benson-revelation-4", "jfb-revelation-4"],
+    "note": "Benson: as Bishop Newton thinks, the 24 courses of priests; JFB: elders typified by chiefs of 24 courses of priests"
+  },
+  "content/books/revelation/ideas/the-tree-of-life.json#18cfad31ce": {
+    "sentence": "Martin Luther wrote in 1522 that he could “in no way detect that the Holy Spirit produced it,” though he left everyone free to hold their own opinion.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["bible-researcher-luther-disputed-books"],
+    "note": "1522 preface: 'I can in no way detect that the Holy Spirit produced it'; leave everyone free to hold his own opinions"
+  },
+  "content/books/revelation/ideas/the-tree-of-life.json#7ad9b8355d": {
+    "sentence": "Writers like Irenaeus about 180 accepted it as John's, and the councils of Hippo and Carthage in about 393 to 397 listed it in the canon.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-book-of-revelation"],
+    "note": "WP: Irenaeus identifies John the Apostle; Synod of Hippo 393 and Carthage 397 classified it canonical"
+  },
+  "content/books/revelation/ideas/the-tree-of-life.json#b3002e5f53": {
+    "sentence": "Luther in 1522 called it “neither apostolic nor prophetic,” though from 1530 he printed a longer preface explaining it; Zwingli said it was not a book of the Bible.",
+    "names": ["Zwingli", "Luther"],
+    "verdict": "ok",
+    "sources": [
+      "bible-researcher-luther-disputed-books",
+      "wikipedia-book-of-revelation"
+    ],
+    "note": "1522 'neither apostolic nor prophetic'; supplanted from 1530 by much longer preface; WP: Zwingli 'not a book of the Bible'"
+  },
+  "content/books/revelation/ideas/the-two-beasts.json#5c9ee61340": {
+    "sentence": "Irenaeus knew of 616 but kept 666, which he said those who had seen John face to face confirmed.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-number-of-the-beast",
+      "irenaeus-against-heresies-5-30"
+    ],
+    "note": "WP: Irenaeus knew 616 but did not adopt it; AH 5.30.1 those who saw John face to face bear testimony"
+  },
+  "content/books/revelation/ideas/the-two-beasts.json#ddd0a0be39": {
+    "sentence": "Ancient readers turned names into numbers, since Greek and Hebrew letters also stood for numbers; Irenaeus about 180 already tried to work out the name behind 666.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-number-of-the-beast"],
+    "note": "WP Number of the beast: Irenaeus (2nd c.) on 666 and candidate names"
+  },
+  "content/books/revelation/reception.json#2172fb4fc5": {
+    "sentence": "Victorinus wrote the first Latin commentary on Revelation, and it still survives.",
+    "names": ["Victorinus"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-victorinus-of-pettau",
+      "wikipedia-book-of-revelation"
+    ],
+    "note": "Was 'oldest surviving commentary'; WP Revelation: c. 300 first Latin commentary of Victorinus; WP Victorinus: it survived",
+    "verified": {
+      "ok": true,
+      "note": "WP Book of Revelation: 'Jerome reworked the c. 300 first Latin commentary of Victorinus of Pettau'; WP Victorinus: commentary republished by Jerome, original unredacted manuscript found 1918 (so survives); Whore of Babylon drunk with blood of martyrs and saints = Rome, Beast = Nero, Nero Redivivus attacking from the East."
+    }
+  },
+  "content/books/revelation/reception.json#22e01cd5b7": {
+    "sentence": "Miller, an American Baptist preacher, worked out from the prophecies that Christ would return around 1843.",
+    "names": ["Miller"],
+    "verdict": "ok",
+    "sources": ["wikipedia-great-disappointment"],
+    "note": "WP: William Miller, a Baptist preacher; return around 1843; Oct 22, 1844"
+  },
+  "content/books/revelation/reception.json#3d38e1c2d1": {
+    "sentence": "Augustine once expected a future thousand-year reign but changed his mind.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-city-of-god-20"],
+    "note": "CG 20.7: 'I myself, too, once held this opinion'"
+  },
+  "content/books/revelation/reception.json#3e2b1c4f7d": {
+    "sentence": "Isaac Newton",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": ["newton-observations-daniel"],
+    "note": "Gutenberg: Isaac Newton, Observations upon the Prophecies of Daniel and the Apocalypse"
+  },
+  "content/books/revelation/reception.json#477ff30c3e": {
+    "sentence": "Dionysius, bishop of Alexandria, compared the Greek of Revelation with the Gospel of John and decided they had different authors.",
+    "names": ["Dionysius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-7"],
+    "note": "HE 7.25: diction of Gospel and Epistle differs from the Apocalypse; not the apostle"
+  },
+  "content/books/revelation/reception.json#584bb76916": {
+    "sentence": "Augustine of Hippo",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-city-of-god-20"],
+    "note": "City of God 20"
+  },
+  "content/books/revelation/reception.json#7ff7379934": {
+    "sentence": "Martin Luther",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["bible-researcher-luther-disputed-books"],
+    "note": "Luther's prefaces"
+  },
+  "content/books/revelation/reception.json#9f3cb7ae3d": {
+    "sentence": "Irenaeus treated Revelation as the work of John, the Lord's disciple, and gives the earliest date for it.",
+    "names": ["Irenaeus"],
+    "verdict": "fixed",
+    "sources": [
+      "irenaeus-against-heresies-5-35",
+      "irenaeus-against-heresies-5-30"
+    ],
+    "note": "Added AH 5.35: 'John, the Lord's disciple' on the new Jerusalem; AH 5.30.3 dates the vision to end of Domitian's reign",
+    "verified": {
+      "ok": true,
+      "note": "AH 5.35.2: 'John, the Lord's disciple, says that the new Jerusalem above shall then descend, as a bride adorned' (Rev 21); AH 5.30.3: Apocalyptic vision 'seen no very long time since, but almost in our day, towards the end of Domitian's reign'; 5.30 discusses 666 at length, says not to pronounce the name. Caveats on rest of entry: 5.30.1 describes copies with one decad for six decads but New Advent text never writes '616'; and Irenaeus floats Evanthas, Lateinos, Teitan as candidates while declining to pronounce, so 'refused to guess' is strong."
+    }
+  },
+  "content/books/revelation/reception.json#a172b52571": {
+    "sentence": "His commentary is lost, but it shaped Augustine and many Latin writers after him.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ticonius"],
+    "note": "WP Ticonius: commentary lost; survives in quotes in Augustine, Primasius, Bede, Beatus; influenced Augustine"
+  },
+  "content/books/revelation/reception.json#a86e5d6edb": {
+    "sentence": "Eusebius, Church History, book 7, chapter 25",
+    "names": ["Eusebius", "History"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-7"],
+    "note": "The source itself: Eusebius HE book 7 ch 25"
+  },
+  "content/books/revelation/reception.json#ab9e84b6c2": {
+    "sentence": "In his first German New Testament, Luther said he could not see the Holy Spirit in Revelation and left readers free to judge it for themselves.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["bible-researcher-luther-disputed-books"],
+    "note": "1522 September Testament preface: no Holy Spirit detected, leave everyone free"
+  },
+  "content/books/revelation/reception.json#d3d44d42cc": {
+    "sentence": "Irenaeus of Lyons",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-5-30"],
+    "note": "Irenaeus, Against Heresies 5.30"
+  },
+  "content/books/revelation/reception.json#ebe3b87848": {
+    "sentence": "William Miller",
+    "names": ["Miller"],
+    "verdict": "ok",
+    "sources": ["wikipedia-great-disappointment"],
+    "note": "WP Great Disappointment: William Miller"
+  },
+  "content/books/revelation/reception.json#f9c90e154e": {
+    "sentence": "Dionysius of Alexandria",
+    "names": ["Dionysius"],
+    "verdict": "ok",
+    "sources": [
+      "eusebius-church-history-7",
+      "wikipedia-dionysius-of-alexandria"
+    ],
+    "note": "Dionysius of Alexandria in Eusebius HE 7.25"
+  }
+}
