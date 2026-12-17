@@ -21,7 +21,7 @@ import {
 import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
 import { Button, ButtonLink, buttonClass } from "@/components/myrtle/button";
 import { CollectibleCard } from "@/components/progress/collectible-card";
-import { countWord } from "@/components/progress/moments";
+import { cardMomentKey, countWord } from "@/components/progress/moments";
 import type { QuestionView, QuizView } from "@/components/progress/quiz";
 import { CheckRunner, type CheckItem } from "./check-runner";
 import type { CardFaceDisplay } from "@/lib/card-faces";
@@ -33,7 +33,7 @@ import {
   type JourneyData,
 } from "@/lib/progress/hooks";
 import { dueReviewsFor, questionKey } from "@/lib/progress/rules";
-import { recordView, saveReflection } from "@/lib/progress/store";
+import { markSeen, recordView, saveReflection } from "@/lib/progress/store";
 import { usePath, usePathProgress } from "./path-context";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -223,6 +223,10 @@ function CheckpointDone({
     () => !!face && total > 0 && right === total && !celebrated(idea),
   );
   const back = useDeck(face?.book ?? "")?.back;
+  // the celebration is the card's one moment: no toast beside it
+  useEffect(() => {
+    if (moment) markSeen([cardMomentKey(idea)]);
+  }, [moment, idea]);
   return (
     <>
       {moment && face && back && (

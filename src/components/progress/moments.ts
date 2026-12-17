@@ -81,6 +81,13 @@ export function countWord(n: number): string {
   return n > 0 && n < 100 && n % 10 === 0 ? TENS[n / 10] : String(n);
 }
 
+/**
+ * The seen key of a card's toast. Where the card's own celebration plays (a
+ * Path stop's Check) it is marked seen as that begins, so one earned card
+ * gets one celebration, not a toast as well.
+ */
+export const cardMomentKey = (idea: string) => `card:${idea}`;
+
 /** Why a milestone review opened: "You've reached Ur", "Ten cards collected", "Every card in Ruth". */
 export function milestoneReason(
   m: { kind: string; of: string },
@@ -211,7 +218,7 @@ export function nextMoment(
     const latest = pending.cards[n - 1];
     const title = data.cardTitles?.[latest] ?? "A new card";
     return {
-      keys: pending.cards.map((x) => `card:${x}`),
+      keys: pending.cards.map(cardMomentKey),
       overline: n === 1 ? "Card collected" : "Cards collected",
       title: n === 1 ? title : `${n} new cards`,
       text:

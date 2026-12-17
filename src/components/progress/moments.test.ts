@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  cardMomentKey,
   countWord,
   milestoneReason,
   nextMoment,
@@ -68,6 +69,13 @@ describe("nextMoment", () => {
         data,
       ),
     ).toBeNull();
+  });
+
+  it("shows no card toast once the card's own celebration marked it seen", () => {
+    const first = { ...none, cards: [{ idea: "a" }] };
+    expect(nextMoment(first, {}, data)!.keys).toEqual([cardMomentKey("a")]);
+    const m = nextMoment(first, { [cardMomentKey("a")]: 1 }, data);
+    expect(m?.keys).not.toContain(cardMomentKey("a"));
   });
 
   it("explains saving once, after the first card is celebrated", () => {
