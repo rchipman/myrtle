@@ -4,7 +4,11 @@
     "names": ["Kitchen"],
     "verdict": "fixed",
     "sources": ["wikipedia-patriarchal-age"],
-    "note": "Page gives Bright and Kitchen as defenders of historicity but no dating for Kitchen; the date is now the Bible's"
+    "note": "Page gives Bright and Kitchen as defenders of historicity but no dating for Kitchen; the date is now the Bible's",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-patriarchal-age: Bright quoted defending Abraham, Isaac, Jacob as actual individuals; Kitchen appears only in the references and in a Dever note listing conservative attempts to save the narratives as history (thin but supports 'defend'); page says the Bible places the patriarchs in the first half of the 2nd millennium BCE, so the date is the Bible's as the line says."
+    }
   },
   "content/people/achan.json#a53b96abf8": {
     "sentence": "Achan son of Carmi took some of what was devoted to destruction.",
@@ -116,7 +120,11 @@
     "names": ["Exum"],
     "verdict": "fixed",
     "sources": ["wikipedia-delilah"],
-    "note": "Exum calls the arguments that she was a Philistine inconclusive, not either way"
+    "note": "Exum calls the arguments that she was a Philistine inconclusive, not either way",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-delilah: 'Exum writes that the arguments that Delilah was a Philistine are inconclusive'; article states she is not identified as a Philistine in the Bible, carrying the same Exum citation (the Bible-never-says half is the article's sentence, cited to Exum)."
+    }
   },
   "content/people/demas.json#e065bb04ec": {
     "sentence": "In John Bunyan's The Pilgrim's Progress, Demas calls pilgrims to a silver mine at the Hill Lucre.",
@@ -207,7 +215,11 @@
     "names": ["Grabbe"],
     "verdict": "fixed",
     "sources": ["wikipedia-gideon"],
-    "note": "Grabbe calls the etymology nonsensical and says the name means something like let Baal be great"
+    "note": "Grabbe calls the etymology nonsensical and says the name means something like let Baal be great",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-gideon: Lester Grabbe, Judges 6.32 gives a nonsensical etymology of his name; it means something like 'Let Baal be great'. 'That explanation' refers to the preceding Baal-will-contend position."
+    }
   },
   "content/people/hymenaeus.json#66bf829b6c": {
     "sentence": "Hymenaeus and Philetus said the resurrection had already taken place and upset the faith of some.",
@@ -221,7 +233,11 @@
     "names": ["Mazar"],
     "verdict": "fixed",
     "sources": ["wikipedia-isaiah-bulla"],
-    "note": "Mazar proposed the reading; only Schniedewind is named as agreeing"
+    "note": "Mazar proposed the reading; only Schniedewind is named as agreeing",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-isaiah-bulla: Eilat Mazar suggested the inscription could plausibly be read 'Belonging to Isaiah [the] prophet'; William Schniedewind has defended Mazar's proposal."
+    }
   },
   "content/people/isaiah.json#9ec0371c6b": {
     "sentence": "In 2018 Eilat Mazar published a small clay seal impression found in Jerusalem, near one of King Hezekiah.",
@@ -259,7 +275,11 @@
       "eusebius-church-history-2",
       "wikipedia-james-brother-of-jesus"
     ],
-    "note": "Schaff disputes that Hegesippus gives the 69 date; Eusebius 2.23 has immediately Vespasian besieged them"
+    "note": "Schaff disputes that Hegesippus gives the 69 date; Eusebius 2.23 has immediately Vespasian besieged them",
+    "verified": {
+      "ok": true,
+      "note": "Opened eusebius-church-history-2 (newadvent 250102, ch. 23): Hegesippus account ends 'And immediately Vespasian besieged them', siege came immediately after his martyrdom. Opened wikipedia page: Schaff questions that Hegesippus gives the date 69, so dropping the year is right. Claim says just before the siege, no date."
+    }
   },
   "content/people/james-brother-of-jesus.json#5e0f01acd9": {
     "sentence": "Hegesippus, quoted by Eusebius, says James was thrown from the temple and then killed, and places it just before the Roman siege.",
@@ -331,6 +351,13 @@
     "sources": ["wikisource-mcgiffert-eusebius-3-39"],
     "note": "Eusebius 3.39 quotes Papias on John the presbyter"
   },
+  "content/people/joshua.json#608d5f6341": {
+    "sentence": "Digs long found no one living at Jericho or Ai in that age, though recent work at Jericho has questioned this. William Dever wrote in 2023 that no mainstream biblical scholar or archaeologist still holds the conquest model.",
+    "names": ["Dever"],
+    "verdict": "ok",
+    "sources": ["wikipedia-israelite-conquest-of-canaan"],
+    "note": "Page: earlier evidence indicates Jericho and Ai not occupied in Late Bronze, though recent excavations at Jericho question this; Dever 2023 on the conquest model, as verified earlier"
+  },
   "content/people/joshua.json#66075d4ef3": {
     "sentence": "In the Middle Ages Joshua was counted among the Nine Worthies, nine heroes held up as models of chivalry, first grouped by Jacques de Longuyon in 1312. He stood with David and Judas Maccabeus as the three Jewish worthies. Handel wrote an oratorio about him, Joshua, in 1747.",
     "names": ["Handel"],
@@ -352,12 +379,16 @@
     "sources": ["wikipedia-israelite-conquest-of-canaan"],
     "note": "Patrick D. Miller: no real way to make such reports palatable"
   },
-  "content/people/joshua.json#fb12aaee22": {
-    "sentence": "Kathleen Kenyon concluded that Jericho was destroyed at the end of the Middle Bronze Age, and that Jericho and Ai were not lived in during the Late Bronze Age, when the story seems to be set. William Dever wrote in 2023 that no mainstream biblical scholar or archaeologist still holds the conquest model.",
-    "names": ["Kenyon", "Dever"],
-    "verdict": "ok",
+  "content/people/joshua.json#ff36ab165c": {
+    "sentence": "Kathleen Kenyon concluded that Jericho was destroyed at the end of the Middle Bronze Age, before the Late Bronze Age, when the story seems to be set.",
+    "names": ["Kenyon"],
+    "verdict": "fixed",
     "sources": ["wikipedia-israelite-conquest-of-canaan"],
-    "note": "Kenyon: destroyed at the end of the Middle Bronze Age; Dever 2023: no mainstream scholar holds the conquest model"
+    "note": "Kenyon now carries only what the page gives her (1951, Jericho destroyed end of Middle Bronze); the Late Bronze non-occupation is now unattributed with the page's caveat",
+    "verified": {
+      "ok": true,
+      "note": "Fresh Sonnet verifier's read of the Israelite conquest of Canaan page: Kenyon 1951 dates the destruction to the end of the Middle Bronze Age; the fix follows its suggested split"
+    }
   },
   "content/people/jotham.json#29abb07b00": {
     "sentence": "Albright dated his reign to about 742 to 735 BC.",
@@ -401,16 +432,16 @@
     "sources": ["wikipedia-thirteen-attributes-of-mercy"],
     "note": "Maimonides: not qualities inherent in God but methods of his activity"
   },
-  "content/people/malachi.json#54d8ebbd6f": {
-    "sentence": "Rabbi Joshua ben Korha in the Talmud, the Aramaic Targum and Jerome all identify Malachi with Ezra.",
+  "content/people/malachi.json#3a294c36b6": {
+    "sentence": "Rabbi Joshua ben Korha in the Talmud and the Aramaic Targum identify Malachi with Ezra, and Jerome reports that the Jews of his day did too.",
     "names": ["Jerome"],
     "verdict": "fixed",
-    "sources": [
-      "talmud-megillah-15a",
-      "targum-jonathan-malachi-1-1",
-      "je-malachi-book"
-    ],
-    "note": "Talmud and Targum back Ezra; JE malachi page cited for Jerome, added to the position"
+    "sources": ["je-malachi-book"],
+    "note": "Jerome now reports the Hebrews' view (Malachi Hebraei Esdram existimant) rather than holding it; Megillah 15a and Targum Jonathan Mal 1:1 as before",
+    "verified": {
+      "ok": true,
+      "note": "Fresh Sonnet verifier opened je-malachi-book: in Jerome's day the belief was current that Malachi was Ezra; Sefaria API Megillah 15a and Targum Mal 1:1 confirm the rest. Fix follows its suggestion"
+    }
   },
   "content/people/micah-jer-26-18.json#796ebd10a8": {
     "sentence": "Jerome said a church was built over Micah's tomb near his home town, and his relics were said to be found there in the 300s.",
@@ -466,7 +497,11 @@
     "names": ["Eusebius", "Clement"],
     "verdict": "fixed",
     "sources": ["wikipedia-paul-the-apostle"],
-    "note": "Brown: 1 Clement does not explicitly say martyred, most reasonable reading; Eusebius: beheaded under Nero"
+    "note": "Brown: 1 Clement does not explicitly say martyred, most reasonable reading; Eusebius: beheaded under Nero",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-paul-the-apostle: Brown, 1 Clement does not explicitly say Paul was martyred but such martyrdom is the most reasonable interpretation; Eusebius says Paul was beheaded in the reign of Nero."
+    }
   },
   "content/people/pekah.json#163fd45aa1": {
     "sentence": "Albright dated his reign to about 737 to 732 BC.",
@@ -578,7 +613,11 @@
     "names": ["Jerome"],
     "verdict": "fixed",
     "sources": ["wikipedia-saint-titus"],
-    "note": "Jerome: amanuensis of 2 Corinthians; tradition: bishop of Crete, died at Gortyna (first not stated)"
+    "note": "Jerome: amanuensis of 2 Corinthians; tradition: bishop of Crete, died at Gortyna (first not stated)",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-saint-titus: 'According to Jerome, Titus was the amanuensis of this epistle (2 Corinthians)'; tradition: consecrated bishop of Crete, remained into old age dying in Gortyna. wikipedia-second-epistle-to-the-corinthians repeats the Jerome amanuensis line. 'First bishop' no longer claimed."
+    }
   },
   "content/people/uzziah.json#7f45474edf": {
     "sentence": "Edwin Thiele dates his sole rule from about 768 BC.",

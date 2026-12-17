@@ -25,7 +25,11 @@
     "names": ["Robinson"],
     "verdict": "fixed",
     "sources": ["wikipedia-bethel"],
-    "note": "Was: Robinson identified it \"in the 1830s\" and Albright and Kelso \"followed him\"; Bethel page gives no date for the identification (Biblical Researches 1838-1852) and says only that Albright and Kelso excavated Beitin. Now: in his Biblical Researches in Palestine, most scholars follow; Albright and Kelso excavated there."
+    "note": "Was: Robinson identified it \"in the 1830s\" and Albright and Kelso \"followed him\"; Bethel page gives no date for the identification (Biblical Researches 1838-1852) and says only that Albright and Kelso excavated Beitin. Now: in his Biblical Researches in Palestine, most scholars follow; Albright and Kelso excavated there.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-bethel: Robinson among earliest proponents of Beitin, 5 km NE of Ramallah, cited Biblical Researches in Palestine; widely identified by most scholars; Albright and Kelso excavated Beitin 1934. No date left in the line."
+    }
   },
   "content/paths/bethel.json#dfa09f4344": {
     "sentence": "David Livingston and John Bimson argue that Bethel was at el-Bireh, nearer the twelfth Roman mile from Jerusalem where Eusebius placed it; others have rejected the proposal.",
@@ -88,7 +92,11 @@
     "names": ["Korpel"],
     "verdict": "fixed",
     "sources": ["bas-where-is-jezebel", "wikipedia-jezebel"],
-    "note": "Was: Korpel pointed to the seal size and royal symbols; BAS page names Korpel reading yzbl (Jezebel) but not those arguments, and Wikipedia gives size and royal motifs to \"some scholars\". Now: Korpel reads Jezebel; some scholars point to size and royal symbols."
+    "note": "Was: Korpel pointed to the seal size and royal symbols; BAS page names Korpel reading yzbl (Jezebel) but not those arguments, and Wikipedia gives size and royal motifs to \"some scholars\". Now: Korpel reads Jezebel; some scholars point to size and royal symbols.",
+    "verified": {
+      "ok": true,
+      "note": "Opened bas-where-is-jezebel: Korpel reads the seal as yzbl (Jezebel), Byrne disputes. Opened wikipedia-jezebel: damaged inscription could once read belonging to Jezebel; some scholars cite size and intricacy for royal use; seal includes motifs of Egyptian and Israelite royalty (motifs stated by the article, not attributed to scholars, a mild compression)."
+    }
   },
   "content/paths/elijah.json#c1665afed7": {
     "sentence": "The New Testament does not name the mountain; Origen first named Mount Tabor in the 3rd century, and others propose Mount Hermon.",
@@ -445,7 +453,11 @@
     "names": ["Finkelstein"],
     "verdict": "fixed",
     "sources": ["wikipedia-united-monarchy", "wikipedia-israel-finkelstein"],
-    "note": "Sentence kept; source fixed: wikipedia-low-chronology is a disambiguation page that says nothing of it, replaced by United monarchy page: Finkelstein model, tribal chiefdom over a small polity in Judah; Finkelstein page on his low chronology."
+    "note": "Sentence kept; source fixed: wikipedia-low-chronology is a disambiguation page that says nothing of it, replaced by United monarchy page: Finkelstein model, tribal chiefdom over a small polity in Judah; Finkelstein page on his low chronology.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-united-monarchy: Finkelstein model is a tribal chiefdom over a small polity in Judah. Opened wikipedia-israel-finkelstein: low chronology, David and Solomon ruled a small territory in the southern highlands (page itself does not say chiefdom; the united-monarchy page does)."
+    }
   },
   "content/paths/whole-story.json#11edb9bd55": {
     "sentence": "Maurice Casey argued the women fit a long Jewish tradition of heroines, and Ehrman later dropped that argument.",
@@ -564,7 +576,11 @@
     "names": ["Mazar", "Dever"],
     "verdict": "fixed",
     "sources": ["wikipedia-united-monarchy"],
-    "note": "Was: Dever and Mazar keep major building in the 10th century, cited to their own pages, which do not say it. Now from United monarchy page: Dever, copious tenth-century evidence of a united monarchy, Judah an early inchoate state; Mazar, a tribal state."
+    "note": "Was: Dever and Mazar keep major building in the 10th century, cited to their own pages, which do not say it. Now from United monarchy page: Dever, copious tenth-century evidence of a united monarchy, Judah an early inchoate state; Mazar, a tribal state.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-united-monarchy: Dever cites copious tenth-century evidence of a united monarchy; 2021 calls 10th-century Judah an early inchoate state (line drops 'inchoate', acceptable); Amihai Mazar, tribal state."
+    }
   },
   "content/paths/whole-story.json#afdcc09f99": {
     "sentence": "Eusebius describes a persecution of Christians under Domitian.",
@@ -592,7 +608,11 @@
     "names": ["Mazar"],
     "verdict": "fixed",
     "sources": ["wikipedia-large-stone-structure", "wikipedia-united-monarchy"],
-    "note": "Was: Amihai Mazar keeps much building in the 10th century, cited to his Wikipedia page, which does not say it. Now: Mazar calls David kingdom a tribal state of the 10th century; United monarchy page: Mazar chronology from the early 10th century, \"tribal state\". Large Stone Structure: Eilat Mazar, around 1000 BCE."
+    "note": "Was: Amihai Mazar keeps much building in the 10th century, cited to his Wikipedia page, which does not say it. Now: Mazar calls David kingdom a tribal state of the 10th century; United monarchy page: Mazar chronology from the early 10th century, \"tribal state\". Large Stone Structure: Eilat Mazar, around 1000 BCE.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-large-stone-structure: Eilat Mazar, pottery and radiocarbon point to around 1000 BCE. Opened wikipedia-united-monarchy: Amihai Mazar chronology from early 10th century, described David's kingdom as a tribal state (2014 essay)."
+    }
   },
   "content/paths/whole-story.json#f75ae25c41": {
     "sentence": "Wright and Dale Allison argue the tomb was found empty.",
