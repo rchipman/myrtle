@@ -40,11 +40,142 @@
           "sources": ["wikipedia-herod-the-great"]
         }
       ]
+    },
+    {
+      "text": "Herod's father was Antipater the Idumaean and his mother Cypros, a Nabatean princess from Petra, and he had ten wives, among them Mariamne the Hasmonean.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herod-the-great"],
+      "section": "family"
+    },
+    {
+      "text": "The Magi asked where the child born king of the Jews was, and Herod assembled the chief priests and scribes to ask where the Christ was to be born.",
+      "certainty": "scripture",
+      "refs": ["Matt 2:1-4"],
+      "section": "story"
+    },
+    {
+      "text": "Herod sent the Magi to Bethlehem to report back, and when they went home another way he killed the boys of Bethlehem aged two and under.",
+      "certainty": "scripture",
+      "refs": ["Matt 2:7-8", "Matt 2:12", "Matt 2:16"],
+      "section": "story"
+    },
+    {
+      "text": "Around 19 BC Herod began to rebuild the Jerusalem temple and doubled the size of its platform, and he founded Caesarea Maritima and fortresses such as Masada and Herodium.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herod-the-great"],
+      "section": "role"
+    },
+    {
+      "text": "Herod died at Jericho after a painful illness, and Augustus divided his kingdom among three sons.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herod-the-great"],
+      "section": "end"
+    },
+    {
+      "text": "Did Herod really kill the boys of Bethlehem?",
+      "certainty": "debated",
+      "sources": ["wikipedia-herod-the-great"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Not a historical event",
+          "text": "Most modern biographers and many biblical scholars dismiss the story, since Josephus and Nicolaus of Damascus, who knew Herod, say nothing of it, and Luke and the other gospels do not mention it.",
+          "sources": ["wikipedia-herod-the-great"]
+        },
+        {
+          "label": "Small enough to go unrecorded",
+          "text": "Others argue that Bethlehem was small, so killing perhaps half a dozen children would not have rated a mention from Josephus.",
+          "sources": ["wikipedia-herod-the-great"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Matt 2:1-22", "Luke 1:5"],
     "places": ["jerusalem", "bethlehem", "jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Herod the Great was king of Judea under Rome from about 37 BC until his death. He is remembered for his enormous building projects, above all the rebuilding of the Jerusalem temple, and for his cruelty to rivals and to his own family. In Matthew's Gospel he is the king who is frightened by the news of a newborn king of the Jews and has the boys of Bethlehem killed.[^wikipedia-herod-the-great]"
+      ],
+      "when-where": [
+        "Herod was born about 72 BC in Idumea, south of Judea. In about 47 BC the Romans made him governor of Galilee, and in 40 BC the Roman Senate named him King of the Jews. He had to win the kingdom by force, and took Jerusalem in 37 or 36 BC, ending the Hasmonean dynasty.[^wikipedia-herod-the-great]",
+        "Luke places the story of Zechariah and Elizabeth “in the time of Herod king of Judea” (Luke 1:5), and Matthew says Jesus was born “during the time of King Herod” (Matthew 2:1). Herod died in 4 BC by the usual count, though some argue for 1 BC.[^wikipedia-herod-the-great]"
+      ],
+      "family": [
+        "His father Antipater the Idumaean was a high official under the Jewish ruler Hyrcanus II, and his mother Cypros was a Nabatean Arab princess from Petra. His family were Idumeans, whose ancestors had been made to take up Judaism, and Herod was raised as a Jew.[^wikipedia-herod-the-great]",
+        "Herod had ten wives.[^wikipedia-herod-agrippa-i] One of them, Mariamne, a granddaughter of Hyrcanus II, tied him to the old Hasmonean line, and he later had her executed, along with other relatives, including sons.[^wikipedia-herod-the-great][^wikipedia-herod-agrippa-i]",
+        "Three sons shared his kingdom: Archelaus, Antipas and Philip. His sister Salome I received a smaller area. His grandson was Herod Agrippa I.[^wikipedia-herod-the-great]"
+      ],
+      "role": [
+        "Herod was a client king: he ruled his people but at the pleasure of Rome, and his kingdom was a link between Syria and Egypt. At Rhodes in 31 BC he won the favor of Octavian, later Augustus, even though he had backed Antony.[^wikipedia-herod-the-great]",
+        "He was the greatest builder in Judea's history. He began to rebuild the temple about 19 BC and doubled the platform it stood on, so that the Western Wall is part of his work. He also built the harbor at Caesarea Maritima, fortresses such as Masada and Herodium, and the pagan city of Sebaste.[^wikipedia-herod-the-great]",
+        "He paid for it with a heavy tax system. He also kept a bodyguard of 2,000 soldiers, and some think he had secret police to watch what his people said.[^wikipedia-herod-the-great]"
+      ],
+      "story": [
+        "Matthew brings Herod in just after the birth of Jesus. Magi from the east arrived in Jerusalem “asking, ‘Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him’” (Matthew 2:2). “When King Herod heard this, he was disturbed, and all Jerusalem with him” (Matthew 2:3).",
+        "He gathered “all the chief priests and scribes of the people” and asked where the Christ was to be born (Matthew 2:4). Then he “called the Magi secretly” to learn when the star had appeared, and sent them to Bethlehem: “Go and search carefully for the Child, and when you find Him, report to me, so that I too may go and worship Him” (Matthew 2:7-8).",
+        "The Magi were “warned in a dream not to return to Herod” and went home another way (Matthew 2:12). An angel told Joseph, “Take the Child and His mother and flee to Egypt,” because “Herod is going to search for the Child to kill Him” (Matthew 2:13).",
+        "“When Herod saw that he had been outwitted by the Magi, he was filled with rage.” He “put to death all the boys in Bethlehem and its vicinity who were two years old and under, according to the time he had learned from the Magi” (Matthew 2:16). Matthew sees Jeremiah's words fulfilled: “Rachel weeping for her children and refusing to be comforted, because they are no more” (Matthew 2:18). The family stayed in Egypt until Herod died (Matthew 2:15)."
+      ],
+      "words": [
+        "No speech of Herod survives in his own voice. In Matthew his only words are the order to the Magi: “report to me, so that I too may go and worship Him” (Matthew 2:8). The reader is meant to hear a lie in them.",
+        "Josephus, the Jewish historian, is the main source for Herod's life, and tells of his long reign at much more length than the Gospels do."
+      ],
+      "character": [
+        "Herod was clever, energetic and ambitious, and he was quick to see danger to himself. He had Aristobulus III, the Hasmonean who might have been named high priest, killed in 35 BC, and later he killed a wife and sons.[^wikipedia-herod-the-great]",
+        "Yet he was also generous at times. In a famine in 25 BC he took it upon himself to provide for the people, and his building brought work.[^wikipedia-herod-the-great] Matthew's picture of a frightened king who orders the killing of children fits the tyrant described by Josephus in his later writing, Antiquities of the Jews.[^wikipedia-herod-the-great]"
+      ],
+      "end": [
+        "Herod died at Jericho after a painful and rotting illness, remembered as 'Herod's Evil.' Josephus says he tried to kill himself with a knife but was stopped by a cousin. He is also said to have ordered distinguished men to be shut up and killed at his death, so that there would be mourning, but his brother-in-law Alexas and his sister Salome did not carry it out.[^wikipedia-herod-the-great]",
+        "Augustus respected his will and split the kingdom among three sons. Archelaus received Judea, Samaria and Idumea, Antipas Galilee and Perea, and Philip the lands north and east of the Jordan.[^wikipedia-herod-the-great] Riots broke out in many cities when he died.[^wikipedia-herod-the-great]"
+      ],
+      "later": [
+        "Herod's name became shorthand for a cruel king. Medieval plays and art showed his death and the killing of the children, and some later pictures show his attempt on his own life succeeding.[^wikipedia-herod-the-great]",
+        "His temple stood until the Romans destroyed it in AD 70. Only its retaining walls remain, including the Western Wall.[^wikipedia-herod-the-great] The sons and grandson of Herod appear throughout the New Testament: Antipas in the Gospels and Agrippa I in Acts."
+      ],
+      "outside": [
+        "Unlike most people in the Bible, Herod is well known from outside it. Josephus describes his reign at length, and the writings of Nicolaus of Damascus, who knew Herod personally, are a second source.[^wikipedia-herod-the-great] His buildings survive too: the temple platform, the harbor at Caesarea, Masada and Herodium.[^wikipedia-herod-the-great]",
+        "None of these sources mention the killing of the boys of Bethlehem, which is why historians argue over it. They also differ on the date of his death, whether 4 BC or 1 BC.[^wikipedia-herod-the-great]"
+      ],
+      "questions": [
+        "Herod told the Magi he wanted to worship the child, but he meant to kill him. How can you tell when someone's kind words are covering something else?",
+        "Herod built the temple, yet he was a cruel ruler. Can a person do good things for bad reasons?",
+        "Matthew tells of Herod's rage against a child who would grow up to be a king of a different kind. Why would someone in power fear a baby?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judea; builder of the temple",
+      "when-where": "Judea, about 37 to 4 BC",
+      "story": "Feared the newborn king"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "2,000",
+          "label": "soldiers in his bodyguard",
+          "source": "wikipedia-herod-the-great"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "10",
+          "label": "wives",
+          "source": "wikipedia-herod-agrippa-i"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "Herod employed 1,000 priests as masons and carpenters to rebuild the temple.[^wikipedia-herod-the-great]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did the killing of the boys of Bethlehem happen? Josephus does not mention it, and many scholars think Matthew's story was shaped by Herod's reputation.[^wikipedia-herod-the-great]"
+      }
+    }
+  }
 }
