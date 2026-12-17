@@ -11,17 +11,85 @@
     "translit": "Beit-El",
     "meaning": "house of God (Gen 28:19)"
   },
+  "aliases": ["Luz"],
   "placeholder": "place-levant-medium",
   "summary": "A place in Canaan where Jacob dreams of a stairway to heaven. The name means house of God. The city had earlier been called Luz.",
   "claims": [
     {
       "text": "Jacob named the place Bethel; the city had been called Luz before.",
       "certainty": "scripture",
-      "refs": ["Gen 28:19"]
+      "refs": ["Gen 28:19"],
+      "section": "events"
+    },
+    {
+      "text": "Jeroboam set up one golden calf in Bethel and the other in Dan.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:28-29"],
+      "section": "events"
+    },
+    {
+      "text": "Josiah pulled down the altar and high place at Bethel that Jeroboam had set up.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:15"],
+      "section": "events"
+    },
+    {
+      "text": "Most scholars place Bethel at the village of Beitin, about 5 km northeast of Ramallah; a few have argued for al-Bireh instead.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-bethel",
+        "wikipedia-beitin",
+        "livingston-bethel-ai-1970"
+      ],
+      "section": "today",
+      "positions": [
+        {
+          "label": "Beitin",
+          "text": "Edward Robinson matched Bethel with Beitin in 1838, from the Bible's directions, Eusebius and the likeness of the names, and most scholars and all its excavators have followed him.",
+          "sources": ["deadseaquake-beitin", "wikipedia-bethel"]
+        },
+        {
+          "label": "al-Bireh",
+          "text": "David Livingston, and later John Bimson, argued that Bethel lay at al-Bireh beside Ramallah, and that Beitin was Ophrah.",
+          "sources": ["livingston-bethel-ai-1970", "wikipedia-bethel"]
+        }
+      ]
+    },
+    {
+      "text": "How far Bethel was lived in during the Babylonian and Persian periods is debated.",
+      "certainty": "debated",
+      "sources": [
+        "deadseaquake-beitin",
+        "finkelstein-singer-avitz-2009-bethel",
+        "lipschits-2017-bethel-revisited"
+      ],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Lived in",
+          "text": "Kelso, who led the digs, thought the town went on into the time of Nabonidus and the early Persian period.",
+          "sources": ["deadseaquake-beitin"]
+        },
+        {
+          "label": "Nearly empty",
+          "text": "Israel Finkelstein and Lily Singer-Avitz, rereading the finds, argued that the site was probably empty or almost deserted in the Babylonian and Persian periods.",
+          "sources": ["finkelstein-singer-avitz-2009-bethel"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 28:10-22", "Gen 35:1-15"],
+    "passages": [
+      "Gen 12:8",
+      "Gen 28:10-22",
+      "Gen 35:1-15",
+      "Judg 1:22-26",
+      "Judg 20:18-28",
+      "1Kgs 12:25-33",
+      "1Kgs 13:1-32",
+      "2Kgs 23:15-18",
+      "Amos 7:10-17"
+    ],
     "people": ["jacob"],
     "themes": ["promise"]
   },
@@ -31,5 +99,140 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Bethel was a hill town about 17 km north of Jerusalem, on the line between the lands of Benjamin and Ephraim.[^deadseaquake-beitin] Here Jacob dreamed of a ladder reaching up to heaven and called the place Bethel, “house of God,” though the town had been named Luz (Genesis 28:19). Centuries later Jeroboam set up a golden calf here, and Bethel became the royal shrine of the northern kingdom that Amos and Hosea spoke against. Most scholars place it at the village of Beitin, in the West Bank.[^wikipedia-bethel]"
+      ],
+      "today": [
+        "Most scholars identify Bethel with Beitin, a Palestinian village in the Ramallah and al-Bireh Governorate, about 5 km northeast of Ramallah along the road to Nablus.[^wikipedia-bethel][^wikipedia-beitin] It had 2,242 people at the 2017 census.[^wikipedia-beitin] The ancient town lies about 17 km north of Jerusalem;[^deadseaquake-beitin] Eusebius, and Jerome after him, put Bethel 12 Roman miles from the city.[^wikipedia-bethel] The Israeli settlement of Beit El, founded nearby in 1977, took the biblical name.[^wikipedia-bethel]",
+        "The match was first argued by the American scholar Edward Robinson in 1838, from the Bible's directions, from Eusebius and from the likeness of the names.[^deadseaquake-beitin] A few scholars disagree. David Livingston, and later John Bimson, argued that Bethel lay at al-Bireh beside Ramallah and that Beitin was Ophrah; the archaeologists who dug at Beitin have not followed them.[^livingston-bethel-ai-1970][^wikipedia-bethel]"
+      ],
+      "size": [
+        "Bethel was a town, never a great city. In the Middle Bronze Age a wall about 3.5 m thick, with gates, ringed it, and in the Iron Age, the time of Israel's kings, it flourished as a major town.[^deadseaquake-beitin] It reached its greatest size much later, in the Byzantine period, when a new gate and wall were built on the northeast and east in AD 484 or 529.[^deadseaquake-beitin]",
+        "No count of its ancient people survives. The village on the site today covers 4.8 km².[^wikipedia-beitin]"
+      ],
+      "setting": [
+        "Bethel sits high in the central hill country, where the land of Benjamin met the land of Ephraim. Joshua lists it among Benjamin's towns (Joshua 18:22), Chronicles counts it among Ephraim's holdings (1 Chronicles 7:28), and the border ran past “the southern slope of Luz (that is, Bethel)” (Joshua 18:13).",
+        "A road ran north from it: Judges places Shiloh “east of the road that goes up from Bethel to Shechem” (Judges 21:19). Ai lay close by on the east, for Abram camped “with Bethel to the west and Ai to the east” (Genesis 12:8).",
+        "There are several springs near the village, and a British survey in 1882 described a fine spring to the south with a large reservoir.[^wikipedia-beitin] About 900 m east of Beitin rises a hilltop known as Elevation Point 914, where digs by Aharon Tavger have found remains from the Middle Bronze Age and from the time of Israel's kings.[^wikipedia-bethel]"
+      ],
+      "rulers": [
+        "Bronze Age: a walled Canaanite town, probably the Luz of Genesis.[^wikipedia-bethel] Judges: taken by “the house of Joseph” (Judges 1:22). From about 930 BC: part of the northern kingdom of Israel, where Jeroboam I set up his calf (1 Kings 12:29), though Abijah of Judah took it for a time (2 Chronicles 13:19). After Assyria took Samaria, an exiled priest was sent back to live at Bethel and teach (2 Kings 17:28).",
+        "Late 600s BC: Josiah of Judah, who reigned from about 640 to 609 BC, destroyed its shrine.[^wikipedia-bethel] After the exile it counted with Judah (Ezra 2:28).[^je-beth-el] In the time of the Maccabees the Seleucid general Bacchides fortified it (1 Maccabees 9:50).[^deadseaquake-beitin][^je-beth-el] Vespasian's Roman army captured it in the summer of AD 69.[^wikipedia-bethel] Byzantine rule followed, then the Crusaders, who lost it after Saladin's victory in 1187.[^wikipedia-bethel]"
+      ],
+      "history": [
+        "People lived here very early. A village stood on the site from about 3200 BC, and about 1750 BC it became a walled Canaanite town, which scholars believe was biblical Luz.[^wikipedia-bethel][^deadseaquake-beitin] An early temple on the summit was probably thrown down by an earthquake.[^deadseaquake-beitin] In the Late Bronze Age the town was well built at first, with paved streets and drains, then grew smaller and poorer, and it was destroyed in the late 1200s or early 1100s BC.[^deadseaquake-beitin][^wikipedia-bethel]",
+        "A new settlement grew up in the early Iron Age and lasted through the time of the kings.[^wikipedia-bethel] What happened after Josiah is debated (see Archaeology). Bethel was fortified again in Hellenistic times and was at its largest in the Byzantine period.[^deadseaquake-beitin] The Madaba Map, a floor mosaic from the 500s AD, still names it “Louza.”[^wikipedia-bethel]",
+        "The Crusaders rebuilt its church in the 1100s, and Baldwin V gave the village to the Church of the Holy Sepulchre. After 1187 the church was destroyed and the village left empty.[^wikipedia-bethel] Edward Robinson found the site in ruins in 1838, and the modern village was founded in the mid-1800s by settlers from Burqa.[^wikipedia-beitin]"
+      ],
+      "events": [
+        "Abram moved to the hill country east of Bethel, pitched his tent and built an altar, “and he called on the name of the LORD” (Genesis 12:8). He came back to the same spot after Egypt (Genesis 13:3).",
+        "Fleeing from Esau, Jacob slept here with a stone under his head and dreamed of “a ladder that rested on the earth with its top reaching up to heaven” (Genesis 28:11-12). He woke and said, “Surely the LORD is in this place, and I was unaware of it” (Genesis 28:16). He set up the stone as a pillar, poured oil on it and named the place Bethel (Genesis 28:18-19).",
+        "Years later God sent him back: “Arise, go up to Bethel, and settle there” (Genesis 35:1). Jacob built an altar and named the place El-bethel, and Rebekah's nurse was buried under the oak below the town (Genesis 35:7-8).",
+        "The house of Joseph took the town after a man showed their spies the way in (Judges 1:22-25). Deborah judged Israel “between Ramah and Bethel” (Judges 4:5), and in the war with Benjamin the tribes went up to Bethel to ask God, for “the ark of the covenant of God was there” (Judges 20:18, 27). Samuel went on a yearly circuit “from Bethel to Gilgal to Mizpah” (1 Samuel 7:16).",
+        "Jeroboam made two golden calves and said, “Here, O Israel, are your gods, who brought you up out of the land of Egypt.” He set one in Bethel and the other in Dan (1 Kings 12:28-29). A man of God from Judah cried out against the altar and foretold a king named Josiah (1 Kings 13:1-2).",
+        "Elijah and Elisha passed through, met by “the sons of the prophets at Bethel” (2 Kings 2:3). Amaziah, the priest of Bethel, ordered Amos away: “never prophesy at Bethel again, because it is the sanctuary of the king and the temple of the kingdom” (Amos 7:13).",
+        "Josiah “pulled down the altar at Bethel, the high place set up by Jeroboam son of Nebat” (2 Kings 23:15), as the man of God had said (2 Kings 23:16-17). After the exile, “the men of Bethel and Ai, 223” came back from Babylon (Ezra 2:28)."
+      ],
+      "people": [
+        "Hiel the Bethelite, who rebuilt Jericho in Ahab's day (1 Kings 16:34). Amaziah, “the priest of Bethel” under Jeroboam II (Amos 7:10). An unnamed “old prophet” who lived in Bethel and met the man of God from Judah (1 Kings 13:11). Sharezer and Regem-melech, sent by the people of Bethel to ask the priests about fasting after the exile (Zechariah 7:2-3).",
+        "Many more came through: Abraham, Jacob, Deborah, Samuel, Jeroboam, Elijah, Elisha, Amos and Josiah."
+      ],
+      "stood": [
+        "The Bible names Jacob's stone pillar (Genesis 28:18; 35:14), Jeroboam's altar and calf, with priests “for the high places he had set up” (1 Kings 12:32), and the altars whose horns Amos says “will be cut off” (Amos 3:14).",
+        "The digs found the Middle Bronze wall and its gates, including a northwest gateway uncovered in 1960.[^deadseaquake-beitin] Jeroboam's shrine has not been found. Kelso wrote, “Although we did not discover Jeroboam's temple, we did find its ancestral high place.”[^kelso-excavation-of-bethel-1968][^deadseaquake-beitin] The Jewish Encyclopedia suggested the shrine stood outside the town, on the hill to the east, and Aharon Tavger has proposed Elevation Point 914, about 900 m east, as Bethel's ancient holy place, perhaps the site of Abram's altar.[^je-beth-el][^wikipedia-bethel]",
+        "In the Byzantine town stood a large church, a monastery and two churches remembering Abraham and Jacob.[^deadseaquake-beitin] Burj Beitin, a ruined tower in the west of the village, was built over the remains of a Byzantine monastery and used by the Crusaders as a watchtower.[^wikipedia-beitin]"
+      ],
+      "daily-life": [
+        "Bethel lived by farming. Early Bronze Age houses came with olive presses, and the Late Bronze town had paved streets, drains and an olive press of its own.[^wikipedia-bethel][^deadseaquake-beitin] The fields around the village today grow olives, almonds, figs and plums.[^wikipedia-beitin]",
+        "The town also lived as a place of worship. Worshippers came “going up to God at Bethel,” carrying young goats, bread and wine (1 Samuel 10:3), and Jeroboam held a feast there “on the fifteenth day of the eighth month” (1 Kings 12:32). Amos mocks the crowds who brought “your sacrifices every morning, your tithes every three days” (Amos 4:4)."
+      ],
+      "archaeology": [
+        "In 1927 William F. Albright and H. M. Wiener sank a test pit and came down on a massive city wall.[^deadseaquake-beitin] Albright and James L. Kelso dug in 1934, and Kelso led more seasons in 1937, 1954, 1957 and 1960; the final report came out in 1968.[^wikipedia-bethel][^kelso-excavation-of-bethel-1968] In 1957 Kelso found a clay stamp near a Middle Bronze wall, much like one brought back from Yemen in 1894. It has not been traced for decades.[^wikipedia-bethel]",
+        "The later history of the town is debated. Kelso thought it was lived in on into the time of Nabonidus and the early Persian period.[^deadseaquake-beitin] In 2009 Israel Finkelstein and Lily Singer-Avitz reread the old finds and argued that Bethel flourished in Iron Age I and the 700s BC but was probably empty or almost deserted in the Babylonian and Persian periods.[^finkelstein-singer-avitz-2009-bethel] Oded Lipschits has questioned how much the old dig records can show.[^lipschits-2017-bethel-revisited]"
+      ],
+      "visiting": [
+        "Beitin is a living village, not an archaeological park. In it are Burj Beitin, the ruined tower in the west of the village, which some believe marks the place of Abram's altar, and the ruins of a church known as al-Muqater or Khirbet al-Kenise.[^wikipedia-beitin]"
+      ]
+    },
+    "hover": {
+      "today": "Beitin village, West Bank",
+      "events": "Jacob's dream; Jeroboam's calf"
+    },
+    "eras": {
+      "patriarchs": "Luz; Jacob's dream and pillar",
+      "exodus": "Walled Canaanite town of Luz",
+      "conquest-judges": "Taken by Joseph's tribes; the ark",
+      "kingdom": "On Samuel's yearly circuit",
+      "divided-kingdom": "Jeroboam's golden calf shrine",
+      "exile": "Little or no town; debated",
+      "return": "Men of Bethel back from Babylon",
+      "jesus": "A small town north of Jerusalem",
+      "early-church": "Taken by Vespasian, AD 69",
+      "after-the-bible": "Beitin village, West Bank"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~17 km",
+          "label": "north of Jerusalem",
+          "source": "deadseaquake-beitin"
+        },
+        {
+          "value": "5 km",
+          "label": "northeast of Ramallah",
+          "source": "wikipedia-beitin"
+        },
+        {
+          "value": "2,242",
+          "label": "people in Beitin, 2017 census",
+          "source": "wikipedia-beitin"
+        }
+      ],
+      "size": [
+        {
+          "value": "3.5 m",
+          "label": "thickness of the Middle Bronze town wall",
+          "source": "deadseaquake-beitin"
+        },
+        {
+          "value": "4.8 km²",
+          "label": "area of the village today",
+          "source": "wikipedia-beitin"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1927",
+          "label": "Albright's first test pit",
+          "source": "deadseaquake-beitin"
+        },
+        {
+          "value": "1934–1960",
+          "label": "the main seasons of digging",
+          "source": "wikipedia-bethel"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Not everyone puts Bethel at Beitin. Robinson's case leaned on the name, yet the form Beitin, with its final n, is not recorded before the 1800s. David Livingston argued for al-Bireh beside Ramallah instead, though those who dug at Beitin have hardly taken the idea up.[^livingston-bethel-ai-1970][^wikipedia-bethel]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "The old name never quite went away. Genesis says the town was called Luz before Jacob renamed it, and more than two thousand years later the Madaba Map mosaic still labels it “Louza.”[^wikipedia-bethel]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Hosea warns, “do not go up to Beth-aven” (Hosea 4:15), and Beth-aven means house of wickedness. Many read it as a mocking twist on Bethel, house of God, but Joshua 7:2 names a Beth-aven of its own near Ai, so scholars still debate it.[^je-beth-el][^wood-beth-aven-1999]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Ezra counts 223 men of Bethel and Ai returning from Babylon (Ezra 2:28). Yet Finkelstein and Singer-Avitz find almost nothing at Bethel from the Persian period and think the site was nearly empty, while Kelso thought life went on and Lipschits doubts the old records can settle it.[^finkelstein-singer-avitz-2009-bethel][^deadseaquake-beitin][^lipschits-2017-bethel-revisited]"
+      }
+    }
+  }
 }
