@@ -32,12 +32,157 @@
       "text": "Jewish, Christian and Islamic traditions all honor Aaron as a prophet and as Israel's first high priest.",
       "certainty": "tradition",
       "sources": ["wikipedia-aaron"]
+    },
+    {
+      "text": "Aaron was eighty-three and Moses eighty when they spoke to Pharaoh.",
+      "certainty": "scripture",
+      "refs": ["Exod 7:7"],
+      "section": "when-where"
+    },
+    {
+      "text": "Aaron married Elisheba, daughter of Amminadab and sister of Nahshon, and their sons were Nadab, Abihu, Eleazar and Ithamar.",
+      "certainty": "scripture",
+      "refs": ["Exod 6:23"],
+      "section": "family"
+    },
+    {
+      "text": "Aaron and Hur held up Moses' hands at the battle with Amalek until sundown.",
+      "certainty": "scripture",
+      "refs": ["Exod 17:12"],
+      "section": "story"
+    },
+    {
+      "text": "Nadab and Abihu offered unauthorized fire and died, and Aaron remained silent.",
+      "certainty": "scripture",
+      "refs": ["Lev 10:1-3"],
+      "section": "story"
+    },
+    {
+      "text": "Aaron stood between the living and the dead with his censer and the plague stopped.",
+      "certainty": "scripture",
+      "refs": ["Num 16:46-48"],
+      "section": "story"
+    },
+    {
+      "text": "Aaron died on Mount Hor at 123, on the first day of the fifth month of the fortieth year after the exodus.",
+      "certainty": "scripture",
+      "refs": ["Num 20:28", "Num 33:38-39"],
+      "section": "end"
+    },
+    {
+      "text": "Rabbinic tradition made Aaron the peacemaker among the people and praised his brotherly love for Moses.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-aaron"],
+      "section": "later"
+    },
+    {
+      "text": "Many historians think Aaron's family did not control the priesthood before the exile, and that Aaron's prominence in the Torah reflects the Persian period.",
+      "certainty": "debated",
+      "sources": ["wikipedia-aaron"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A late priestly family",
+          "text": "Samuel and Kings mention priests and Levites but not Aaronides, so Aaron's line may have risen to power only after the exile, when the Torah took its final form.",
+          "sources": ["wikipedia-aaron"]
+        },
+        {
+          "label": "An old priesthood",
+          "text": "The Torah itself places the priesthood with Aaron and his sons from Sinai, and tradition has always read it that way.",
+          "sources": ["wikipedia-aaron"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Exod 4:14-16", "Exod 28:1-43", "Exod 32:1-35"],
-    "people": ["moses", "miriam"],
-    "places": ["egypt", "mount-sinai"]
+    "people": ["moses", "miriam", "eleazar", "korah"],
+    "places": ["egypt", "mount-sinai", "mount-hor"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Aaron was Moses' older brother and Israel's first high priest. God made him Moses' spokesman before Pharaoh, and later set him and his sons apart to serve as priests at the tabernacle. He is also the man who made the golden calf while Moses was on Mount Sinai. He died on Mount Hor, at 123, and was not allowed into the promised land.[^wikipedia-aaron]"
+      ],
+      "when-where": [
+        "Aaron lived in the time of the exodus. Like Moses he was a Levite, and he was three years older: “Moses was eighty years old and Aaron was eighty-three when they spoke to Pharaoh” (Exodus 7:7). Unlike Moses, who grew up in the Egyptian court, Aaron stayed with his kinsmen in the land of Goshen.[^wikipedia-aaron]",
+        "From Egypt he went with the people to Sinai, and then through the wilderness. He died “on the first day of the fifth month, in the fortieth year after the Israelites had come out of the land of Egypt” (Numbers 33:38)."
+      ],
+      "family": [
+        "Aaron's father was Amram and his mother Jochebed, who “bore him Aaron and Moses” (Exodus 6:20). His sister was Miriam. He married Elisheba, “the daughter of Amminadab and sister of Nahshon,” and she bore him “Nadab and Abihu, Eleazar and Ithamar” (Exodus 6:23). Only Eleazar and Ithamar had children.[^wikipedia-aaron]",
+        "Luke says that Zechariah and Elizabeth, and so their son John the Baptist, were of Aaron's line.[^wikipedia-aaron] A priest of Aaron's house is called a kohen, and traditionally only his male-line descendants may serve as one."
+      ],
+      "role": [
+        "Aaron began as Moses' helper. When Moses said he could not speak well, the LORD said, “Is not Aaron the Levite your brother? I know that he can speak well” and “He will speak to the people for you. He will be your spokesman” (Exodus 4:14, 16). Aaron threw down his staff, and it became a snake, and he stretched it out for the first plagues.[^wikipedia-aaron]",
+        "At Sinai the work changed. The LORD told Moses, “have your brother Aaron brought to you from among the Israelites, along with his sons Nadab, Abihu, Eleazar, and Ithamar, to serve Me as priests” (Exodus 28:1). From then on Aaron is the first high priest, and the priesthood passes by “a permanent statute” to his sons (Exodus 29:9). The other Levites were given lesser duties in the sanctuary.[^wikipedia-aaron]",
+        "His robes were set out with care: the tunic, the robe of the ephod, the ephod and the breastplate, the turban and “the holy diadem” (Exodus 29:5-6). On the front plate were the words “HOLY TO THE LORD” (Exodus 39:30). Aaron and his successors also kept the Urim and Thummim, used to learn God's will.[^wikipedia-aaron]"
+      ],
+      "story": [
+        "Aaron appears in nearly every story from Egypt to the edge of Canaan. In the battle with Amalek, when Moses' hands grew heavy, “Aaron and Hur held his hands up, one on each side, so that his hands remained steady until the sun went down” (Exodus 17:12). At Sinai he went up with Moses, Nadab, Abihu and the seventy elders, and “they saw the God of Israel” (Exodus 24:9-10).",
+        "Then came the golden calf. When Moses was delayed on the mountain, the people “gathered around Aaron” and said, “Come, make us gods who will go before us” (Exodus 32:1). Aaron told them to bring their gold earrings, fashioned the gold “into a molten calf,” and built an altar before it, saying, “Tomorrow shall be a feast to the LORD” (Exodus 32:2-5). A plague followed “because of what they had done with the calf that Aaron had made” (Exodus 32:35).",
+        "When Moses asked him why he had led the people into so great a sin, Aaron answered, “the people are intent on evil,” and said that when he threw the gold into the fire, “out came this calf!” (Exodus 32:22-24). Moses later said, “The LORD was angry enough with Aaron to destroy him, but at that time I also prayed for Aaron” (Deuteronomy 9:20).",
+        "After the priests were consecrated, Aaron “lifted up his hands toward the people and blessed them,” and the glory of the LORD appeared (Leviticus 9:22-23). Soon afterward his sons Nadab and Abihu “offered unauthorized fire before the LORD” and were consumed. When Moses spoke, “Aaron remained silent” (Leviticus 10:1-3).",
+        "Aaron joined Miriam in criticizing Moses over his Cushite wife, asking, “Does the LORD speak only through Moses?” (Numbers 12:1-2). Miriam was struck with a skin disease and Aaron begged Moses, “please do not hold against us this sin we have so foolishly committed” (Numbers 12:11).",
+        "When Korah's rebellion brought a plague, Moses told Aaron to take his censer; he “stood between the living and the dead, and the plague was halted” (Numbers 16:46-48). His staff alone “had sprouted, put forth buds, blossomed, and produced almonds” (Numbers 17:8), and was kept before the ark as a sign."
+      ],
+      "words": [
+        "Aaron speaks rarely in his own voice. His longest speech is the excuse he gave Moses over the golden calf (Exodus 32:22-24). Most of the time he is the one who speaks for Moses, as God said he would: “You are to speak to him and put the words in his mouth” (Exodus 4:15).",
+        "His shortest moment says the most. When his two sons died, Moses spoke about the LORD's holiness, “But Aaron remained silent” (Leviticus 10:3)."
+      ],
+      "character": [
+        "Aaron is shown as loyal and gentle, and weak under pressure. He stood beside Moses before Pharaoh, held up his arms at Amalek, and ran into the plague with incense when Moses told him to. He also gave way to the crowd at Sinai, and sided with Miriam against his brother.",
+        "Later Jewish writers took this softness as peace-making. The sage Hillel said, “Be of the disciples of Aaron, loving peace and pursuing peace.”[^wikipedia-aaron] The rabbis praised the love between the two brothers, since neither was jealous of the other's place.[^wikipedia-aaron] The psalm about brothers living together in harmony pictures fine oil “running down Aaron’s beard over the collar of his robes” (Psalm 133:1-2)."
+      ],
+      "end": [
+        "The LORD told Moses that Aaron “will be gathered to his people; he will not enter the land,” because he and Moses “rebelled against My command at the waters of Meribah” (Numbers 20:24). Moses took Aaron and his son Eleazar up Mount Hor “in the sight of the whole congregation,” removed Aaron's priestly garments and put them on Eleazar, and “Aaron died there on top of the mountain” (Numbers 20:27-28). He was 123 years old (Numbers 33:39).",
+        "Deuteronomy 10:6 gives another place for his death and burial, Moserah. The rabbis explain that Israel marched back seven stations to Moserah to mourn him.[^wikipedia-aaron] The people mourned for thirty days."
+      ],
+      "later": [
+        "In Jewish tradition Aaron stands for peace and Moses for truth. One story says that when Aaron died, the whole house of Israel wept, men and women alike.[^wikipedia-aaron]",
+        "Christians read Aaron's priesthood as a pattern that looks ahead. “No one takes this honor upon himself; he must be called by God, just as Aaron was” (Hebrews 5:4), but the writer asks why “another priest” was needed “in the order of Melchizedek and not in the order of Aaron” (Hebrews 7:11). Eastern Orthodox and Maronite churches honor him as a saint with Moses on 4 September, and the Roman calendar remembers him on 1 July.[^wikipedia-aaron]",
+        "In Islam, Aaron (Harun) is a prophet who preached beside Moses to Pharaoh. The Quran does not blame him for the calf and gives that role to a man called Samiri.[^wikipedia-aaron] In art he is shown in priestly robes with a censer or a flowering staff, and in Poussin's The Adoration of the Golden Calf.[^wikipedia-aaron]"
+      ],
+      "outside": [
+        "Scholars disagree about how old Aaron's priesthood is. The books of Judges, Samuel and Kings mention priests and Levites but not Aaron's descendants as a group, and Ezekiel speaks of the priests as Zadokites. Many historians conclude that Aaron's family did not control the priesthood before the exile, and that the stress on Aaron in Exodus, Leviticus and Numbers fits the Persian period, when the Torah took its final form.[^wikipedia-aaron]",
+        "Thomas Römer reads the Pentateuch as marking a long argument between a lay group behind Moses, a priestly group behind Aaron, and the Levites, with the stories of Moses and Aaron working together as a compromise.[^wikipedia-aaron] The Bible itself places Aaron's priesthood at Sinai, and tradition accepts that."
+      ],
+      "questions": [
+        "Aaron held Moses' hands up when he was tired, then gave in to the people when Moses was gone. What helps a person stay steady when the leader is away?",
+        "When his sons died, “Aaron remained silent.” Is there a time when silence says more than a speech?",
+        "Aaron's excuse for the calf was “out came this calf!” What does it sound like when someone tells a story so that what they did seems to have just happened?"
+      ]
+    },
+    "hover": {
+      "role": "Moses' spokesman, first high priest",
+      "when-where": "Egypt to Mount Hor, aged 123",
+      "story": "Golden calf; stopped a plague"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "83",
+          "label": "Aaron's age before Pharaoh (Exodus 7:7)",
+          "source": "wikipedia-aaron"
+        }
+      ],
+      "end": [
+        {
+          "value": "123",
+          "label": "his age at death (Numbers 33:39)",
+          "source": "wikipedia-aaron"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "Aaron's staff was one of twelve, one from each tribe, laid overnight before the LORD. In the morning only his had “sprouted, put forth buds, blossomed, and produced almonds” (Numbers 17:8).[^wikipedia-aaron]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did Aaron's family hold the priesthood from Sinai, or only later? The Torah places it at Sinai, but Judges, Samuel and Kings never name Aaronide priests, and many historians date their rise to after the exile.[^wikipedia-aaron]"
+      }
+    }
+  }
 }
