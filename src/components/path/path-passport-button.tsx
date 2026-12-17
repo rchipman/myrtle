@@ -20,28 +20,11 @@ import { passportWon } from "@/components/progress/won";
 import { useProgress } from "@/lib/progress/hooks";
 import { pathTestStanding } from "@/lib/progress/path-test";
 import { usePath, usePathProgress } from "./path-context";
+import { markStamped, stampedBefore } from "./stamp-seen";
 
 /** The little passport's width in the top controls, as the little deck's. */
 const W = 22;
 
-/** Steps whose stamp has had its moment, so it plays once. */
-const STAMPED = "myrtle-stamped-steps";
-function stampedBefore(step: string) {
-  try {
-    return (
-      JSON.parse(localStorage.getItem(STAMPED) ?? "[]") as string[]
-    ).includes(step);
-  } catch {
-    return false;
-  }
-}
-function markStamped(step: string) {
-  try {
-    const all = JSON.parse(localStorage.getItem(STAMPED) ?? "[]") as string[];
-    if (!all.includes(step))
-      localStorage.setItem(STAMPED, JSON.stringify([...all, step]));
-  } catch {}
-}
 /** A lift (the card's moment) is up. */
 const liftUp = () => !!document.querySelector('[role="dialog"][aria-modal]');
 
@@ -59,22 +42,32 @@ export function PathPassportButton() {
   /** Lifting now, from this (the button itself). */
   const [stamping, setStamping] = useState<HTMLElement | null>(null);
   const done = !!here?.complete;
+  // The step was just finished here: its moment is due. Kept apart from the
+  // wait below, so a render in between never cancels the wait (and with it
+  // the stamp).
+  const [due, setDue] = useState(false);
   useEffect(() => {
     if (!here) return;
     const before = was.current;
     was.current = done;
-    if (before !== false || !done || p?.finished || stampedBefore(session))
-      return;
+    if (before === false && done && !p?.finished && !stampedBefore(session))
+      setDue(true);
+  }, [here, done, p?.finished, session]);
+  useEffect(() => {
+    if (!due) return;
     let t: ReturnType<typeof setTimeout>;
     const wait = () => {
-      t = setTimeout(
-        () => (liftUp() ? wait() : setStamping(button.current)),
-        600,
-      );
+      t = setTimeout(() => {
+        if (liftUp()) return wait();
+        // its one moment starts now: marked here, so nothing replays it
+        markStamped(session);
+        setDue(false);
+        setStamping(button.current);
+      }, 600);
     };
     wait();
     return () => clearTimeout(t);
-  }, [here, done, p?.finished, session]);
+  }, [due, session]);
   if (!path) return null;
   const tier = state ? pathTestStanding(state, path).tier : null;
   const arcs = passportArcs(
@@ -121,10 +114,7 @@ export function PathPassportButton() {
             line: `Its stamp is in your passport for ${path.title}.`,
           }}
           origin={stamping}
-          onClose={() => {
-            markStamped(session);
-            setStamping(null);
-          }}
+          onClose={() => setStamping(null)}
         />
       )}
     </span>

@@ -117,7 +117,11 @@ export function StepStampCelebration({
       ...(withVisa && a ? stampAt(`visa-${a.n}`, S.visa, true) : []),
     ];
     return () => timers.forEach(clearTimeout);
-  }, [reduce, S, leaf, stop, withVisa, a]);
+    // Once, from the lift. The parent hands down fresh arcs on every render
+    // (a progress write mid-celebration); re-running would restart the
+    // timeline from zero, wiping the stamp and pressing it again.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const at = (k: keyof typeof S) => now >= S[k];
   const open =
