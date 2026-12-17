@@ -1,5 +1,5 @@
 {
-  "_about": "The painted scene along the foot of the Path map under each stop (public/art/atlas/band-<band>.webp), and the weather over it (storm, underwater, waves, crowd; globals.css .atlas-scene-*), by path and step (Rob, 2026-12-13: \"a scene bottom and weather on the whole path stepper\"). A step with no entry shows no scene.",
+  "_about": "The painted scene along the foot of the Path map under each stop (public/art/atlas/band-<band>.webp), and the weather over it (storm, underwater, waves, crowd; globals.css .atlas-scene-*), by path and step (Rob, 2026-12-13: \"a scene bottom and weather on the whole path stepper\"). Every path but the five entity paths (Bethel, Elijah, the ark, the Jordan, Peter), which wait for Rob's polish. Weather only where the text has it: the sea, Sinai's thunder, a crowd, a storm. A step with no entry shows no scene.",
   "whole-story": {
     "in-the-beginning": { "band": "story-eden-1" },
     "flood-and-tower": { "band": "story-flood-1", "weather": "storm" },
@@ -30,5 +30,158 @@
     "to-rome": { "band": "story-shipwreck-1", "weather": "storm" },
     "the-lamb-on-the-throne": { "band": "place-water-1" },
     "all-things-new": { "band": "story-new-jerusalem-1" }
+  },
+  "the-exodus": {
+    "slaves-in-egypt": { "band": "place-egyptian-large-2" },
+    "the-burning-bush": { "band": "story-bush-1" },
+    "let-my-people-go": { "band": "story-passover-1" },
+    "through-the-sea": { "band": "story-red-sea-1", "weather": "waves" },
+    "at-the-mountain": { "band": "story-sinai-1", "weather": "storm" },
+    "a-tent-and-a-calf": { "band": "interior-tabernacle-1" },
+    "offerings-and-priests": { "band": "interior-tabernacle-2" },
+    "clean-and-holy": { "band": "place-camp-2" },
+    "be-holy": { "band": "interior-tabernacle-3" },
+    "feasts-and-freedom": { "band": "place-plain-1" },
+    "breaking-camp": { "band": "place-camp-3" },
+    "twelve-spies": { "band": "place-levant-small-2" },
+    "wilderness-years": { "band": "place-desert-1" },
+    "the-seer-and-the-star": { "band": "place-mountain-3" },
+    "edge-of-the-promise": { "band": "place-river-1" },
+    "remember-the-road": { "band": "place-desert-2" },
+    "hear-o-israel": { "band": "place-camp-1" },
+    "laws-for-the-land": { "band": "place-plain-3" },
+    "from-the-mountaintop": { "band": "place-mountain-1" }
+  },
+  "pauls-journeys": {
+    "damascus-road-light": { "band": "story-damascus-1" },
+    "barnabas-finds-saul": { "band": "place-greco-roman-large-1" },
+    "cyprus-and-galatia": { "band": "place-greco-roman-small-1" },
+    "the-question-at-jerusalem": { "band": "place-levant-large-2" },
+    "come-over-to-macedonia": { "band": "interior-prison-1" },
+    "the-world-upside-down": { "band": "place-greco-roman-large-2" },
+    "eighteen-months-in-corinth": { "band": "place-greco-roman-medium-1" },
+    "two-years-in-ephesus": {
+      "band": "place-greco-roman-large-3",
+      "weather": "crowd"
+    },
+    "a-letter-ahead-to-rome": { "band": "interior-house-1" },
+    "bound-in-jerusalem": {
+      "band": "interior-temple-herod-2",
+      "weather": "crowd"
+    },
+    "the-grain-ship": { "band": "story-shipwreck-1", "weather": "storm" },
+    "rome-at-last": { "band": "place-greco-roman-medium-2" }
+  },
+  "christmas": {
+    "a-child-is-promised": { "band": "interior-palace-1" },
+    "immanuel-and-bethlehem": { "band": "place-levant-small-3" },
+    "a-silent-priest": { "band": "interior-temple-herod-3" },
+    "let-it-be": { "band": "interior-house-2" },
+    "two-mothers-and-a-song": { "band": "interior-house-3" },
+    "his-name-is-john": { "band": "place-levant-medium-2" },
+    "josephs-dream": { "band": "interior-house-1" },
+    "no-room": { "band": "story-bethlehem-1" },
+    "shepherds-and-angels": { "band": "story-pasture-1" },
+    "simeon-and-anna": { "band": "interior-temple-herod-1" },
+    "wise-men-and-a-star": { "band": "place-desert-1" },
+    "egypt-then-nazareth": { "band": "place-egyptian-medium-1" },
+    "the-word-became-flesh": { "band": "creation-light-1" }
+  },
+  "easter-week": {
+    "hosanna": { "band": "story-entry-1", "weather": "crowd" },
+    "the-temple-cleared": {
+      "band": "interior-temple-herod-2",
+      "weather": "crowd"
+    },
+    "a-beautiful-deed": { "band": "interior-house-2" },
+    "the-upper-room": { "band": "interior-upper-room-1" },
+    "the-garden-at-night": { "band": "story-gethsemane-1" },
+    "trials-at-dawn": { "band": "interior-palace-2", "weather": "crowd" },
+    "the-place-of-the-skull": {
+      "band": "story-golgotha-1",
+      "weather": "storm"
+    },
+    "the-sabbath-of-the-tomb": { "band": "story-tomb-1" },
+    "the-stone-rolled-away": { "band": "place-spring-2" },
+    "the-road-to-emmaus": { "band": "place-levant-small-2" }
+  },
+  "line-of-david": {
+    "obed-is-born": { "band": "place-plain-1" },
+    "jesses-youngest": { "band": "story-pasture-1" },
+    "king-of-all-israel": { "band": "place-levant-large-1" },
+    "a-house-forever": { "band": "interior-palace-1" },
+    "solomon-on-the-throne": { "band": "interior-temple-solomon-1" },
+    "a-lamp-in-jerusalem": { "band": "interior-palace-2" },
+    "joash-hidden-in-the-temple": { "band": "interior-temple-solomon-2" },
+    "a-shoot-from-the-stump": { "band": "interior-temple-solomon-3" },
+    "the-lamp-burns-low": { "band": "place-levant-large-3" },
+    "zerubbabel-the-signet": { "band": "place-levant-large-2" },
+    "son-of-david-born": { "band": "story-bethlehem-1" },
+    "hosanna-to-the-son-of-david": {
+      "band": "story-entry-1",
+      "weather": "crowd"
+    },
+    "the-root-of-david": { "band": "story-new-jerusalem-1" }
+  },
+  "women-of-the-bible": {
+    "sarah-laughs": { "band": "interior-tent-1" },
+    "miriam-sings": { "band": "story-red-sea-1", "weather": "waves" },
+    "deborah-judges": { "band": "place-mountain-2" },
+    "ruth-chooses": { "band": "place-plain-3" },
+    "hannah-prays": { "band": "interior-tabernacle-3" },
+    "esther-goes-in": { "band": "interior-palace-3" },
+    "mary-says-yes": { "band": "interior-house-3" },
+    "the-woman-at-the-well": { "band": "story-well-1" },
+    "mary-magdalene-sees": { "band": "story-tomb-1" },
+    "lydia-opens-her-home": { "band": "place-river-2" },
+    "priscilla-teaches": { "band": "interior-house-1" }
+  },
+  "the-parables": {
+    "the-sower": { "band": "place-plain-1" },
+    "weeds-and-wheat": { "band": "place-plain-2" },
+    "treasure-and-pearl": { "band": "place-water-2" },
+    "who-is-my-neighbor": { "band": "place-desert-2" },
+    "rich-toward-god": { "band": "place-levant-small-1" },
+    "one-lost-sheep": { "band": "story-pasture-1" },
+    "the-father-runs": { "band": "place-levant-small-3" },
+    "seventy-seven-times": { "band": "interior-palace-1" },
+    "the-eleventh-hour": { "band": "place-spring-3" },
+    "a-great-chasm": { "band": "interior-house-3" },
+    "two-men-at-prayer": { "band": "interior-temple-herod-1" },
+    "well-done": { "band": "interior-palace-2" }
+  },
+  "jesus-in-the-old-testament": {
+    "the-first-promise": { "band": "story-eden-1" },
+    "god-will-provide-the-lamb": { "band": "story-moriah-1" },
+    "the-passover-lamb": { "band": "story-passover-1" },
+    "in-the-wilderness": { "band": "place-desert-3" },
+    "the-day-of-atonement": { "band": "interior-tabernacle-1" },
+    "a-prophet-like-moses": { "band": "story-sinai-1" },
+    "davids-son-on-davids-throne": { "band": "interior-palace-3" },
+    "forsaken-and-pierced": { "band": "story-golgotha-1" },
+    "priest-and-king": { "band": "interior-temple-solomon-1" },
+    "immanuel-from-bethlehem": { "band": "story-bethlehem-1" },
+    "the-suffering-servant": { "band": "place-levant-medium-3" },
+    "the-new-covenant": { "band": "place-mesopotamian-medium-1" },
+    "one-like-a-son-of-man": { "band": "story-lions-1" },
+    "three-days-in-the-fish": { "band": "sea-deep-1", "weather": "underwater" },
+    "the-king-on-a-donkey": { "band": "story-entry-1", "weather": "crowd" },
+    "beginning-with-moses-and-the-prophets": { "band": "place-levant-small-2" }
+  },
+  "how-we-got-the-bible": {
+    "before-writing": { "band": "place-camp-1" },
+    "writing-it-down": { "band": "interior-palace-1" },
+    "scrolls-ink-and-letters": { "band": "interior-house-1" },
+    "a-book-found": { "band": "interior-temple-solomon-2" },
+    "read-and-explained": {
+      "band": "place-levant-large-2",
+      "weather": "crowd"
+    },
+    "law-prophets-writings": { "band": "interior-synagogue-1" },
+    "the-bible-in-greek": { "band": "place-egyptian-large-3" },
+    "letters-read-aloud": { "band": "interior-house-2" },
+    "the-gospels-written-down": { "band": "interior-house-3" },
+    "from-scroll-to-book": { "band": "interior-synagogue-2" },
+    "the-earliest-copies": { "band": "place-egyptian-medium-2" }
   }
 }
