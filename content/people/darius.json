@@ -33,6 +33,60 @@
       "text": "Darius I ruled Persia from 522 to 486 BC. He took the throne after killing a man he said was an impostor posing as the king's brother, divided the empire into provinces called satrapies, and brought in the gold coin called the daric.",
       "certainty": "consensus",
       "sources": ["wikipedia-darius-the-great", "wikipedia-daric"]
+    },
+    {
+      "text": "Darius I was the son of Hystaspes, and his son Xerxes became king after him; Xerxes is generally identified with the Ahasuerus of Esther.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-darius-the-great", "wikipedia-xerxes-i"],
+      "section": "family"
+    },
+    {
+      "text": "Darius's cliff inscription at Behistun records his rise to the throne and his defeat of rebels in Old Persian, Elamite and Babylonian.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-behistun-inscription"],
+      "section": "outside"
+    },
+    {
+      "text": "Work on the temple stopped until the second year of Darius, and then resumed under Haggai and Zechariah after Tattenai wrote to the king.",
+      "certainty": "scripture",
+      "refs": ["Ezra 4:24", "Ezra 5:1-6:13"],
+      "section": "story"
+    },
+    {
+      "text": "Darius answered Tattenai with a decree that the work go on and be paid for from the royal taxes, and anyone who altered it was warned.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:6-12"],
+      "section": "words"
+    },
+    {
+      "text": "The temple was completed in the sixth year of Darius, about 516 BC.",
+      "certainty": "scripture",
+      "refs": ["Ezra 6:15"],
+      "section": "story"
+    },
+    {
+      "text": "Darius I's army lost to Athens at Marathon in 490 BC, and he died in 486 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-darius-the-great"],
+      "section": "end"
+    },
+    {
+      "text": "Darius the Mede in Daniel is a different figure from Darius I, and scholars differ on who he was.",
+      "certainty": "debated",
+      "sources": ["wikipedia-darius-the-mede"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "A separate ruler",
+          "text": "Some scholars read Darius the Mede as a Median or Persian official under Cyrus, perhaps a title or throne name for a governor of Babylon.",
+          "sources": ["wikipedia-darius-the-mede"]
+        },
+        {
+          "label": "A writer's blending",
+          "text": "Others think the book of Daniel combined later memory of Darius I with the fall of Babylon, so no one person matches.",
+          "sources": ["wikipedia-darius-the-mede"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -46,5 +100,83 @@
     ],
     "places": ["persia", "ecbatana", "jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Darius I ruled Persia from 522 to 486 BC, and he is the king who saw the second temple in Jerusalem finished. When the work was stopped by local officials, Darius had the royal archives searched, found Cyrus's old decree, and ordered the cost paid from the royal taxes (Ezra 6:1-8). The temple was completed in his sixth year.[^wikipedia-darius-the-great]"
+      ],
+      "when-where": [
+        "Darius reigned from 522 to 486 BC over the largest empire the world had yet seen, from Egypt and Asia Minor to the borders of India. His capitals were Persepolis, Susa and Babylon. The Bible meets him in Jerusalem's temple story and in the dating of Haggai and Zechariah.[^wikipedia-darius-the-great][^wikipedia-achaemenid-empire]"
+      ],
+      "family": [
+        "Darius was the son of Hystaspes, from a side branch of the royal family, and he took the throne after Cyrus's son Cambyses died. He married Atossa, Cyrus's daughter, and their son Xerxes took the throne after him.[^wikipedia-darius-the-great] This Xerxes is generally identified with the king of Esther, called Ahasuerus in many Bibles (Esther 1:1).[^wikipedia-xerxes-i]"
+      ],
+      "role": [
+        "Darius was king of Persia and the empire's organizer. He divided it into provinces called satrapies, set up a system of taxes and brought in the daric, a gold coin.[^wikipedia-darius-the-great][^wikipedia-daric] The Royal Road, which ran from Sardis in the west to Susa, helped his messages and officials cross the empire.[^wikipedia-royal-road]",
+        "In the Bible he is the king who let a stalled project go forward. Ezra calls the end of the delay his doing: the temple was finished “according to the command of the God of Israel and the decrees of Cyrus, Darius, and Artaxerxes” (Ezra 6:14)."
+      ],
+      "story": [
+        "The temple's work had been blocked: “the construction of the house of God in Jerusalem ceased, and it remained at a standstill until the second year of the reign of Darius king of Persia” (Ezra 4:24). Then Haggai and Zechariah prophesied, and Zerubbabel and Jeshua began to build (Ezra 5:1-2).",
+        "Tattenai, the governor of the region west of the Euphrates, came and asked who had authorized the work (Ezra 5:3). He wrote to Darius, asking him to search the archives “to see if King Cyrus did indeed issue a decree” (Ezra 5:17).",
+        "Darius “ordered a search of the archives” (Ezra 6:1), and a scroll was found at Ecbatana in Media with Cyrus's decree from his first year (Ezra 6:2-3). Darius then ordered Tattenai to stay away from the temple and to pay its costs: “Leave this work on the house of God alone” (Ezra 6:7). The Jews finished it in his sixth year, on the third day of Adar (Ezra 6:15).",
+        "The Jews also marked the new temple's dedication with joy and kept the Feast of Unleavened Bread, saying the LORD had “turned the heart of the king of Assyria toward them” (Ezra 6:16, 22). Ezra most likely uses Assyria for the Persian king, whose empire had taken in the older one."
+      ],
+      "words": [
+        "Darius's letter in Ezra is a model of a king's order. It names what must be done and who pays: “The cost is to be paid in full to these men from the royal treasury out of the taxes of the provinces west of the Euphrates, so that the work will not be hindered” (Ezra 6:8).",
+        "He ends with a prayer and an order: “May God, who has caused His Name to dwell there, overthrow any king or people who lifts a hand to alter this decree or to destroy this house of God in Jerusalem. I, Darius, have issued the decree. Let it be carried out with diligence” (Ezra 6:12)."
+      ],
+      "character": [
+        "Ezra shows Darius as a careful king: he asked for the facts, had the record checked, and then acted. His own inscriptions at Behistun show a king who put his rise to power in religious terms and claimed Ahura Mazda as his helper.[^wikipedia-behistun-inscription]",
+        "Persian kings often backed the temples of their subjects, and Ezra's account of Darius fits that pattern.[^wikipedia-cyrus-cylinder]"
+      ],
+      "end": [
+        "Darius died in 486 BC, after putting down several revolts and after his army was beaten by the Athenians at Marathon in 490 BC.[^wikipedia-darius-the-great] His son Xerxes succeeded him."
+      ],
+      "later": [
+        "Ezra and Nehemiah's lists date events by the Persian kings, and Nehemiah 12:22 mentions “Darius the Persian.” Haggai and Zechariah both date their messages to Darius's second year (Haggai 1:1; Zechariah 1:1).",
+        "Daniel has a Darius too, “Darius the Mede,” who “received the kingdom” of Babylon (Daniel 5:31). He is not the same man as Darius I, and who he was is debated."
+      ],
+      "outside": [
+        "Darius left a famous inscription at Behistun, high on a cliff in western Iran, in three languages: Old Persian, Elamite and Babylonian. It tells how he took the throne and put down his rivals, and it later helped scholars read cuneiform.[^wikipedia-behistun-inscription]",
+        "He built great palaces at Susa and Persepolis,[^wikipedia-persepolis] and left inscriptions along the canal he had cut to link the Nile to the Red Sea.[^wikipedia-darius-suez-inscriptions]"
+      ],
+      "questions": [
+        "Darius asked for the facts before he acted. What does that say about how a ruler should deal with a request?",
+        "Ezra shows a Persian king backing the temple of another people's God. Why might a king have chosen that?",
+        "The Bible has more than one Darius. How can a reader keep track of which king is meant?"
+      ]
+    },
+    "hover": {
+      "role": "King of Persia, the temple's patron",
+      "when-where": "Persian Empire, 522 to 486 BC",
+      "story": "He paid for the temple"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "4",
+          "label": "years from restart to finished temple",
+          "source": "wikipedia-darius-the-great"
+        }
+      ],
+      "role": [
+        {
+          "value": "36",
+          "label": "years on the throne",
+          "source": "wikipedia-darius-the-great"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Darius's rock inscription at Behistun was carved so high that no one could read it from the ground. Copying it in the 1800s helped scholars crack cuneiform.[^wikipedia-behistun-inscription]"
+      },
+      "later": {
+        "kind": "in-dispute",
+        "text": "Is Darius the Mede in Daniel the same as Darius I? Most scholars say no, but who he was is still argued.[^wikipedia-darius-the-mede]"
+      }
+    }
+  }
 }

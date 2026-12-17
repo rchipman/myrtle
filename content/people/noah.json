@@ -24,11 +24,158 @@
       "text": "God made a covenant with Noah and every living creature, with the rainbow as its sign.",
       "certainty": "scripture",
       "refs": ["Gen 9:8-17"]
+    },
+    {
+      "text": "Noah was born ten generations after Adam, and was the son of Lamech.",
+      "certainty": "scripture",
+      "refs": ["Gen 5:1-32"],
+      "section": "family"
+    },
+    {
+      "text": "After Noah was 500 years old he became the father of Shem, Ham and Japheth.",
+      "certainty": "scripture",
+      "refs": ["Gen 5:32"],
+      "section": "family"
+    },
+    {
+      "text": "Only eight people were saved on the ark.",
+      "certainty": "scripture",
+      "refs": ["1Pet 3:20", "Gen 7:13"],
+      "section": "family"
+    },
+    {
+      "text": "God told Noah to build the ark 300 cubits long, 50 wide and 30 high, and Noah did everything as God commanded.",
+      "certainty": "scripture",
+      "refs": ["Gen 6:14-22"],
+      "section": "story"
+    },
+    {
+      "text": "The flood lasted 150 days at its height, and the ark came to rest on the mountains of Ararat.",
+      "certainty": "scripture",
+      "refs": ["Gen 7:24", "Gen 8:4"],
+      "section": "story"
+    },
+    {
+      "text": "Noah's first recorded words are in Genesis 9, after the flood, when he curses Canaan and blesses Shem and Japheth.",
+      "certainty": "scripture",
+      "refs": ["Gen 9:25-27"],
+      "section": "words"
+    },
+    {
+      "text": "Noah lived 350 years after the flood and died at 950.",
+      "certainty": "scripture",
+      "refs": ["Gen 9:28-29"],
+      "section": "end"
+    },
+    {
+      "text": "Mesopotamian flood stories, including the eleventh tablet of the Epic of Gilgamesh, tell of a man who survives a flood in a boat and sends out birds.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-flood-tablet",
+        "wikipedia-genesis-flood-narrative"
+      ],
+      "section": "outside"
     }
   ],
   "tags": {
     "passages": ["Gen 6:9-9:17", "1Pet 3:20", "2Pet 2:5", "2Pet 3:6"],
     "themes": ["covenant"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Noah is the man in Genesis 6 to 9 who builds the ark and survives the flood. The Bible says he was “a righteous man, blameless in his generation” and that he “walked with God” (Genesis 6:9). God told him to build a great boat, and Noah “did everything precisely as God had commanded him” (Genesis 6:22). After the flood God made a covenant with Noah and every living creature, with the rainbow as its sign.[^wikipedia-noahs-ark]"
+      ],
+      "when-where": [
+        "The Bible gives no calendar date for Noah. Genesis places him ten generations after Adam, before the nations spread out (Genesis 5, 10). The ark came to rest “on the mountains of Ararat” (Genesis 8:4), a region in the north, in the area of what is now eastern Turkey and Armenia. Where Noah lived before the flood is not given.[^wikipedia-noahs-ark]"
+      ],
+      "family": [
+        "Noah's father was Lamech. When Noah was born Lamech named him, saying, “May this one comfort us in the labor and toil of our hands caused by the ground that the LORD has cursed” (Genesis 5:29). “After Noah was 500 years old, he became the father of Shem, Ham, and Japheth” (Genesis 5:32).",
+        "His wife and his sons' wives are not named. “Only eight souls” were saved: Noah, his wife, and his three sons with their wives (1 Peter 3:20; Genesis 7:13). After the flood the nations of the earth are traced to Shem, Ham and Japheth (Genesis 10:1)."
+      ],
+      "role": [
+        "Noah is the builder of the ark, the survivor of the flood and the second father of humankind. Peter calls him “a preacher of righteousness” (2 Peter 2:5). Genesis also calls him “a man of the soil” who planted the first vineyard it mentions (Genesis 9:20).",
+        "He is also the man God made a covenant with, the first covenant in the Bible that uses the word (Genesis 6:18; 9:9-17)."
+      ],
+      "story": [
+        "Genesis opens the story with a world gone wrong: “the earth was corrupt in the sight of God, and full of violence” (Genesis 6:11), and “every inclination of the thoughts of his heart was altogether evil all the time” (Genesis 6:5). But “Noah, however, found favor in the eyes of the LORD” (Genesis 6:8).",
+        "God told him to make an ark: “300 cubits long, 50 cubits wide, and 30 cubits high” (Genesis 6:15), which is roughly 450 by 75 by 45 feet, with rooms inside and a coat of pitch. He was to bring in two of every kind of living creature, and seven pairs of the clean animals (Genesis 6:19; 7:2). Then the LORD said, “Go into the ark, you and all your family, because I have found you righteous in this generation” (Genesis 7:1).",
+        "The flood began in Noah's six hundredth year: “all the fountains of the great deep burst forth, and the floodgates of the heavens were opened” (Genesis 7:11). Rain fell for forty days and nights (Genesis 7:12), and “the waters prevailed upon the earth for 150 days” (Genesis 7:24). Genesis says that the LORD shut Noah in (Genesis 7:16).",
+        "Then “God remembered Noah and all the animals and livestock that were with him in the ark” and sent a wind over the earth (Genesis 8:1). The ark came to rest on the mountains of Ararat (Genesis 8:4). Noah sent out a raven and then a dove, and the second time “the dove returned to him in the evening with a freshly plucked olive leaf in her beak” (Genesis 8:11).",
+        "When he left the ark, Noah built an altar and offered sacrifices. God promised, “Never again will I curse the ground because of man… And never again will I destroy all living creatures as I have done” (Genesis 8:20-21).",
+        "He blessed Noah and his sons (Genesis 9:1) and set a covenant: “Never again will all life be cut off by the waters of a flood” (Genesis 9:11). The sign is the rainbow: “I have set My rainbow in the clouds, and it will be a sign of the covenant between Me and the earth” (Genesis 9:13).",
+        "Genesis ends Noah's story with a sad scene. He drank some of his vineyard's wine and “became drunk and uncovered himself inside his tent” (Genesis 9:21). His son Ham saw it, and when Noah woke he cursed Ham's son Canaan (Genesis 9:22-25). It is a hard passage. The curse falls on Canaan, not on Ham or any race, and it has been badly misused in later centuries."
+      ],
+      "words": [
+        "Noah says nothing at all in the story of the ark. Genesis tells what he does, not what he says, until after the flood, when he says, “Cursed be Canaan! A servant of servants shall he be to his brothers” (Genesis 9:25), and then, “Blessed be the LORD, the God of Shem! May Canaan be the servant of Shem” (Genesis 9:26).",
+        "The writer sums up his silence in a line: “Noah did everything precisely as God had commanded him” (Genesis 6:22)."
+      ],
+      "character": [
+        "Genesis calls Noah “a righteous man, blameless in his generation” (Genesis 6:9), and Hebrews says he built the ark “by faith… in godly fear” (Hebrews 11:7). He is obedient and patient, building a boat for years before any rain.",
+        "Genesis also shows his weakness in the vineyard. The Bible does not hide either."
+      ],
+      "end": [
+        "Noah “lived 350 years” after the flood and “a total of 950 years, and then he died” (Genesis 9:28-29). Genesis does not say where he died or was buried."
+      ],
+      "later": [
+        "Noah is named again and again. God tells Isaiah's people, “this is like the days of Noah, when I swore that the waters of Noah would never again cover the earth” (Isaiah 54:9). Ezekiel names him with Daniel and Job as models of righteousness: “Noah, Daniel, and Job” (Ezekiel 14:14).",
+        "Jesus uses him as a warning to be ready: “As it was in the days of Noah, so will it be at the coming of the Son of Man” (Matthew 24:37). Hebrews counts Noah's faith (Hebrews 11:7), and Peter says that in the ark “a few people, only eight souls, were saved through water” (1 Peter 3:20)."
+      ],
+      "outside": [
+        "Other ancient peoples told of a great flood. The best known is in the Epic of Gilgamesh, whose eleventh tablet was found in the ruins of Nineveh and read by George Smith in 1872. In it a man named Utnapishtim is warned by a god, builds a boat, and sends out a dove, a swallow and a raven.[^wikipedia-flood-tablet] A still older Babylonian story, Atrahasis, tells of a flood too.[^wikipedia-genesis-flood-narrative]",
+        "Scholars see likenesses between these accounts and Genesis, and also big differences in who sends the flood and why. The Bible's version has one God who judges the world's violence and then makes a covenant of mercy.[^wikipedia-genesis-flood-narrative]"
+      ],
+      "art": [
+        "Noah is one of the most painted figures in the Bible. Michelangelo painted “The Flood” and “The Drunkenness of Noah” on the Sistine Chapel ceiling.[^wikipedia-sistine-chapel-ceiling] The rainbow and the ark with its pairs of animals have become the standard picture of the story, often for children.[^wikipedia-noahs-ark]"
+      ],
+      "questions": [
+        "Noah worked on the ark for a long time with no rain in sight. What makes a person keep going on something others do not yet understand?",
+        "The rainbow is God's sign that the flood will not come again. Why do you think God gave a sign people could see?",
+        "Genesis shows Noah's best and worst in the same chapters. Why would the Bible keep both?"
+      ]
+    },
+    "hover": {
+      "role": "Builder of the ark",
+      "when-where": "Before the nations, Ararat region",
+      "story": "The flood and the rainbow covenant"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "150",
+          "label": "days the waters stayed high",
+          "source": "wikipedia-noahs-ark"
+        }
+      ],
+      "role": [
+        {
+          "value": "950",
+          "label": "years Noah lived",
+          "source": "wikipedia-noahs-ark"
+        }
+      ],
+      "family": [
+        {
+          "value": "8",
+          "label": "people saved on the ark",
+          "source": "wikipedia-noahs-ark"
+        }
+      ]
+    },
+    "callouts": {
+      "words": {
+        "kind": "did-you-know",
+        "text": "Noah says nothing during the whole ark story. His first recorded words are about Canaan, after the flood (Genesis 9:25).[^wikipedia-noahs-ark]"
+      },
+      "character": {
+        "kind": "in-dispute",
+        "text": "“Blameless in his generation” has been read two ways. Some old Jewish teachers said he was good only compared with a wicked age. Others said he would have been righteous in any age.[^wikipedia-noah]"
+      },
+      "story": {
+        "kind": "did-you-know",
+        "text": "The ark came to rest on “the mountains of Ararat” (Genesis 8:4), plural. Ararat is a region, not one named peak.[^wikipedia-noahs-ark]"
+      }
+    }
+  }
 }
