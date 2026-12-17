@@ -1,0 +1,239 @@
+{
+  "content/books/colossians/book.json#61677f44c9": {
+    "sentence": "Irenaeus, Clement of Alexandria, Tertullian, Origen and Eusebius all took it as Paul's.",
+    "names": ["Irenaeus", "Clement", "Tertullian", "Origen", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-epistle-to-the-colossians"],
+    "note": "Wikipedia names all five as holding Pauline authorship"
+  },
+  "content/books/colossians/ideas/a-shadow-of-things-to-come.json#5ccdeae10f": {
+    "sentence": "Ron du Preez argued this in a book, Judging the Sabbath, which the Adventist scholar Ángel Manuel Rodríguez praised.",
+    "names": ["Preez", "Rodríguez"],
+    "verdict": "ok",
+    "sources": ["ministry-judging-the-sabbath"],
+    "note": "Rodriguez's Ministry review praises du Preez's Judging the Sabbath"
+  },
+  "content/books/colossians/ideas/filling-up-what-is-lacking.json#c7fded5331": {
+    "sentence": "John Calvin said Christ suffered once in his own person and “suffers daily in his members.”",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-colossians-1"],
+    "note": "quote matches Calvin on 1:24 word for word"
+  },
+  "content/books/colossians/ideas/greetings-from-prison.json#8561643e8c": {
+    "sentence": "Tertullian charged that Marcion's followers used an edited Ephesians and called it the letter to the Laodiceans.",
+    "names": ["Tertullian"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-epistle-to-the-laodiceans"],
+    "note": "verifier: no page dates the charge; dropped in the 100s; Tertullian accuses Marcion's group of an edited Ephesians called Laodiceans",
+    "verified": {
+      "ok": true,
+      "note": "Page: 'the proto-Orthodox author Tertullian accuses Marcion's group of using an edited version of Ephesians which was referred to as the Epistle to the Laodiceans.'"
+    }
+  },
+  "content/books/colossians/ideas/greetings-from-prison.json#ad637e095c": {
+    "sentence": "It may be lost, or it may be Ephesians, which Marcion's followers, Tertullian said, called the letter to the Laodiceans.",
+    "names": ["Tertullian"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-epistle-to-the-laodiceans"],
+    "note": "verifier: Wikipedia has it as Tertullian's charge against Marcion's group; now attributed",
+    "verified": {
+      "ok": true,
+      "note": "Epistle to the Laodiceans: \"the proto-Orthodox author Tertullian accuses Marcion's group of using an edited version of Ephesians which was referred to as the Epistle to the Laodiceans.\" Name, attribution and claim match; no date given."
+    }
+  },
+  "content/books/colossians/ideas/hollow-and-deceptive-philosophy.json#859e29fcdd": {
+    "sentence": "Clinton Arnold argued in 1995 that it mixed Christianity with local folk belief at Colossae, where angels were called on for protection, and compared it with inscriptions from the region and old magic spells.",
+    "names": ["Arnold"],
+    "verdict": "fixed",
+    "sources": [
+      "arnold-colossian-syncretism",
+      "wikipedia-angelolatry",
+      "kok-colossian-heresy-2010"
+    ],
+    "note": "verifier: dropped Phrygian and Jewish practice; Kok fn 15 has folk belief vs inscriptions and Magical Papyri, Wikipedia angels invoked for protection",
+    "verified": {
+      "ok": true,
+      "note": "Mohr Siebeck page: Clinton E. Arnold, \"The Colossian Syncretism: The Interface Between Christianity and Folk Belief at Colossae\", 1995. Kok fn 15: Arnold (1995) argues the syncretism mixed Christianity with indigenous folk belief, shown by comparison with inscriptions in Asia Minor and the Greek Magical Papyri. Angelolatry: Arnold argued angels were invoked \"for protection\" as folk practice in Asia Minor (page says 1996; publisher and Kok say 1995)."
+    }
+  },
+  "content/books/colossians/ideas/hollow-and-deceptive-philosophy.json#c9e895fc9c": {
+    "sentence": "Lightfoot in 1875 called it a Gnostic kind of Judaism, like the Essenes.",
+    "names": ["Lightfoot"],
+    "verdict": "ok",
+    "sources": ["lightfoot-colossians-1875"],
+    "note": "Lightfoot 1875 calls Essenism and the Colossian heresy Gnostic Judaism"
+  },
+  "content/books/colossians/ideas/hollow-and-deceptive-philosophy.json#fe124dbebe": {
+    "sentence": "Francis argued for a mystical Jewish ascent, in which believers used strict self-denial to join the angels in worship of God.",
+    "names": ["Francis"],
+    "verdict": "fixed",
+    "sources": ["kok-colossian-heresy-2010"],
+    "note": "Kok gives F. O. Francis 1963, a mystical Jewish ascent joining the angels' worship with ascetic practice; was 1962 Fred, fasting",
+    "verified": {
+      "ok": true,
+      "note": "HTS fn 11: 'Francis (1963) betoog ten gunste van ŉ \"mystical Jewish ascent\"... gelowiges by die engele aangesluit het om God te aanbid'; body text: gelowiges deelgeneem aan engele se aanbidding van God en 'allerlei asketiese gebruike toegepas' (kyk Francis 1963 en 1975). Bibliography lists Francis 1963. 'Strict' self-denial is mild gloss on 'asketiese gebruike'."
+    }
+  },
+  "content/books/colossians/ideas/nailed-to-the-cross.json#89f9e672b6": {
+    "sentence": "John Chrysostom, preaching about 400, said Christ did not just scratch it out but tore it by nailing it to his cross.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-6-colossians"],
+    "note": "Homily 6: did not scratch them out merely, rent it in sunder by nailing it to His Cross"
+  },
+  "content/books/colossians/ideas/nailed-to-the-cross.json#f83abc1940": {
+    "sentence": "John Chrysostom said Christ did not merely scratch out the bond but tore it in pieces by nailing it to his cross.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-6-colossians"],
+    "note": "Homily 6 says it"
+  },
+  "content/books/colossians/ideas/set-your-minds-on-things-above.json#736a61623f": {
+    "sentence": "Scythians were horse riders from the plains north of the Black Sea.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Sea, a place"
+  },
+  "content/books/colossians/ideas/set-your-minds-on-things-above.json#f971328e81": {
+    "sentence": "To the Greeks, the Scythians of the steppe north of the Black Sea were a byword for wild, nomadic barbarians.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Sea, a place"
+  },
+  "content/books/colossians/ideas/the-household-code.json#361e9067f9": {
+    "sentence": "Such codes follow a pattern found in Aristotle and other ancient writers.",
+    "names": ["Aristotle"],
+    "verdict": "ok",
+    "sources": ["wikipedia-household-code"],
+    "note": "Wikipedia traces the form to Aristotle's Politics I"
+  },
+  "content/books/colossians/ideas/the-household-code.json#e526cd439b": {
+    "sentence": "Greek writers since Aristotle had laid out such household duties.",
+    "names": ["Aristotle"],
+    "verdict": "ok",
+    "sources": ["wikipedia-household-code"],
+    "note": "Wikipedia traces the form to Aristotle's Politics I"
+  },
+  "content/books/colossians/ideas/the-image-of-the-invisible-god.json#0aae142dc5": {
+    "sentence": "John Chrysostom later pointed out that Paul did not say “first created.”",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-3-colossians"],
+    "note": "Homily 3: he said not first created, but firstborn"
+  },
+  "content/books/colossians/ideas/the-image-of-the-invisible-god.json#7d6c2c783b": {
+    "sentence": "Athanasius answered that the word does not make him one of the creatures.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2"],
+    "note": "Discourse 2.62-63"
+  },
+  "content/books/colossians/ideas/the-image-of-the-invisible-god.json#e8e19469ab": {
+    "sentence": "Athanasius and the defenders of the Council of Nicaea said the Son is not created; Athanasius tied “firstborn” to the Son's coming down to creation.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2"],
+    "note": "Discourse 2.62: firstborn implied the descent to the creation"
+  },
+  "content/books/colossians/ideas/the-image-of-the-invisible-god.json#ea486bda08": {
+    "sentence": "John Chrysostom noted that Paul “said not first created, but firstborn.”",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-3-colossians"],
+    "note": "quote matches Homily 3"
+  },
+  "content/books/colossians/reception.json#1fd9b4d511": {
+    "sentence": "It was copied into many Latin Bibles and into Wycliffe's English Bible, until Luther's Bible left it out.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-epistle-to-the-laodiceans"],
+    "note": "Wycliffe included it; excluded from the Luther Bible in the 1500s"
+  },
+  "content/books/colossians/reception.json#29bd53b358": {
+    "sentence": "Athanasius of Alexandria",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2"],
+    "note": "heading and quote attribution; quote matches Discourse 2.63"
+  },
+  "content/books/colossians/reception.json#3f5aa6d2e7": {
+    "sentence": "The Adventist scholar Ron du Preez wrote a book on the verse.",
+    "names": ["Preez"],
+    "verdict": "ok",
+    "sources": ["ministry-judging-the-sabbath"],
+    "note": "Ministry review of du Preez's book on Col 2:16"
+  },
+  "content/books/colossians/reception.json#5089d30fdc": {
+    "sentence": "He is firstborn, Athanasius said, not as the oldest creature but because all creation came to be in him.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2"],
+    "note": "Discourse 2.63"
+  },
+  "content/books/colossians/reception.json#517307e393": {
+    "sentence": "John Chrysostom",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-6-colossians"],
+    "note": "heading and quote attribution; quote matches Homily 6"
+  },
+  "content/books/colossians/reception.json#7cefd95531": {
+    "sentence": "Lightfoot wrote a famous commentary on Colossians and Philemon.",
+    "names": ["Lightfoot"],
+    "verdict": "ok",
+    "sources": ["lightfoot-colossians-1875"],
+    "note": "the commentary itself, Macmillan 1875"
+  },
+  "content/books/colossians/reception.json#9182600786": {
+    "sentence": "Calvin read Colossians 1:24 as Christ suffering daily in his members, the church.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-colossians-1"],
+    "note": "Calvin on 1:24"
+  },
+  "content/books/colossians/reception.json#95bdc8d1a8": {
+    "sentence": "Lightfoot",
+    "names": ["Lightfoot"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading, the name alone"
+  },
+  "content/books/colossians/reception.json#cc8d47b9fb": {
+    "sentence": "Athanasius answered that Scripture also calls him the only-begotten Son.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["athanasius-against-arians-2"],
+    "note": "Discourse 2.62 on Only-begotten"
+  },
+  "content/books/colossians/reception.json#d51fc040e0": {
+    "sentence": "Chrysostom preached twelve sermons on Colossians.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["newadvent-chrysostom-colossians"],
+    "note": "New Advent lists Homilies 1 to 12"
+  },
+  "content/books/colossians/reception.json#d864003c65": {
+    "sentence": "Baur held that only four of Paul's letters were surely his: Romans, 1 and 2 Corinthians and Galatians.",
+    "names": ["Baur"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ferdinand-christian-baur"],
+    "note": "Paulus 1845: only Galatians, 1 and 2 Corinthians, Romans genuine"
+  },
+  "content/books/colossians/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-colossians-1"],
+    "note": "heading and quote attribution; quote matches Calvin on 1:24"
+  },
+  "content/books/colossians/reception.json#ea83e7cc5c": {
+    "sentence": "The church sided with Athanasius at Nicaea and after.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-athanasius", "wikipedia-arianism"],
+    "note": "homoousion adopted at Nicaea, Athanasius upheld it"
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "content/books/ecclesiastes/book.json#bc916919b5": {
+    "sentence": "The oldest, 4Q109, was dated by its handwriting to about 175 to 150 BC, and a 2025 study using AI suggests it could be older still.",
+    "names": ["AI"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "AI is not a person"
+  },
+  "content/books/ecclesiastes/ideas/a-time-for-everything.json#9537366de7": {
+    "sentence": "Seeger said that besides the music he wrote only “six words and one more word repeated three times.”",
+    "names": ["Seeger"],
+    "verdict": "ok",
+    "sources": ["wikipedia-turn-turn-turn"],
+    "note": "Page: in Seeger's own words, '[in addition to the music] I did write six words and one more word repeated three times'"
+  },
+  "content/books/ecclesiastes/ideas/a-time-for-everything.json#bb8944be78": {
+    "sentence": "John Gill took every time as foreordained by God, and the next lines say He has made everything beautiful in its time (3:11).",
+    "names": ["Gill"],
+    "verdict": "ok",
+    "sources": ["gill-ecclesiastes-3"],
+    "note": "Gill 3:1: 'all things that have been, are, or shall be, were foreordained by God'"
+  },
+  "content/books/ecclesiastes/ideas/cast-your-bread-on-the-waters.json#13d95778bf": {
+    "sentence": "Rashi read it as kindness to someone you never expect to see again.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-ecclesiastes-11-1"],
+    "note": "Rashi 11:1: 'Do goodness and kindness to a person about whom your heart tells you that you will never see him again'"
+  },
+  "content/books/ecclesiastes/ideas/cast-your-bread-on-the-waters.json#dd63bde47f": {
+    "sentence": "Rashi read 11:1 as doing kindness to someone you expect never to see again.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-ecclesiastes-11-1"],
+    "note": "Rashi 11:1, same words"
+  },
+  "content/books/ecclesiastes/ideas/eat-your-bread-with-joy.json#391310d2ff": {
+    "sentence": "Bendt Alster called Siduri’s advice the first written carpe diem, “seize the day.”",
+    "names": ["Alster"],
+    "verdict": "ok",
+    "sources": ["wikipedia-siduri"],
+    "note": "Siduri page: 'Bendt Alster interpreted the alewife's advice as the first recorded occurrence of the carpe diem theme'"
+  },
+  "content/books/ecclesiastes/ideas/eat-your-bread-with-joy.json#9975f6e382": {
+    "sentence": "Some scholars, such as Nili Samet, hold that Gilgamesh is a direct source for the Teacher.",
+    "names": ["Samet"],
+    "verdict": "ok",
+    "sources": ["samet-gilgamesh-qohelet-2015"],
+    "note": "Samet abstract: Gilgamesh 'the only currently known ancient text that can be considered a direct literary source of Qohelet'"
+  },
+  "content/books/ecclesiastes/ideas/eat-your-bread-with-joy.json#9d3b16aedb": {
+    "sentence": "Others have called the likeness a theme common in world literature, as Samet notes.",
+    "names": ["Samet"],
+    "verdict": "ok",
+    "sources": ["samet-gilgamesh-qohelet-2015"],
+    "note": "Samet p377 (same article online): some scholars dismissed the similarities 'as reflecting a common theme in world literature'"
+  },
+  "content/books/ecclesiastes/ideas/eternity-in-their-hearts.json#48f2f90869": {
+    "sentence": "Matthew Poole said the Teacher knew the answer and states it there, and Ellicott’s commentary says that by 12:7 he has risen above the doubts of 3:21.",
+    "names": ["Poole", "Ellicott"],
+    "verdict": "ok",
+    "sources": ["poole-ecclesiastes-3", "ellicott-ecclesiastes-12"],
+    "note": "Poole 3:21: 'he knew it, and positively affirms it, Ecclesiastes 12:7'; Ellicott 12:7: 'The preacher has risen above the doubts of Ecclesiastes 3:21'"
+  },
+  "content/books/ecclesiastes/ideas/futility-of-futilities.json#53998f06fc": {
+    "sentence": "Ernest Hemingway took the title of his first novel, The Sun Also Rises (1926), from 1:5.",
+    "names": ["Hemingway"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-ecclesiastes", "wikipedia-the-sun-also-rises"],
+    "note": "1926 was on no cited page; footnoted The Sun Also Rises page: Hemingway's first novel, published October 1926; Ecclesiastes page: title from 1:5",
+    "verified": {
+      "ok": true,
+      "note": "Sun Also Rises page: 'the first novel by the American writer Ernest Hemingway', published October 1926; Ecclesiastes page: 'The title of Ernest Hemingway's first novel The Sun Also Rises comes from Ecclesiastes 1:5'"
+    }
+  },
+  "content/books/ecclesiastes/ideas/one-fate-for-all.json#753cc05a8d": {
+    "sentence": "Franz Delitzsch found the picture of death here more comfortless than anywhere else.",
+    "names": ["Delitzsch"],
+    "verdict": "fixed",
+    "sources": ["keil-delitzsch-ecclesiastes-9", "wikipedia-franz-delitzsch"],
+    "note": "BibleHub K-D does not name Franz; added his Wikipedia page: Delitzsch contributed the Ecclesiastes commentary to Keil and Delitzsch. K-D 9:5: 'more comfortless than anywhere else'",
+    "verified": {
+      "ok": true,
+      "note": "K-D 9:5 page: 'The representation of the state after death is here more comfortless than anywhere else'; Franz Delitzsch page: he 'contributed the commentaries on ... Ecclesiastes' to Keil and Delitzsch (K-D page itself does not name Franz)"
+    }
+  },
+  "content/books/ecclesiastes/ideas/one-fate-for-all.json#ad3b272abd": {
+    "sentence": "(1946), George Orwell holds up 9:11 as clear, vivid writing, then rewrites it in the worst modern jargon to show what is lost.",
+    "names": ["Orwell"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-ecclesiastes",
+      "wikipedia-politics-and-the-english-language"
+    ],
+    "note": "1946 was on no cited page; footnoted the essay's page ('Politics and the English Language' (1946) by George Orwell); Ecclesiastes page: uses 9:11, translates it into 'modern English of the worst sort'",
+    "verified": {
+      "ok": true,
+      "note": "Politics page: '\"Politics and the English Language\" (1946) is an essay by George Orwell'; Ecclesiastes page: Orwell 'uses Ecclesiastes 9:11 as an example of clear and vivid writing, and translates it into modern English of the worst sort'"
+    }
+  },
+  "content/books/ecclesiastes/ideas/one-fate-for-all.json#ad7bff5f2a": {
+    "sentence": "Matthew Poole said the dead know nothing “of the actions and events in this world,” and Rashi that once people die they can no longer earn reward for their deeds.",
+    "names": ["Poole", "Rashi"],
+    "verdict": "ok",
+    "sources": ["poole-ecclesiastes-9", "rashi-on-ecclesiastes-9-5"],
+    "note": "Poole 9:5: 'of the actions and events in this world'; Rashi 9:5: once they die they no longer earn reward for the actions"
+  },
+  "content/books/ecclesiastes/ideas/remember-your-creator.json#1cb9a3d54d": {
+    "sentence": "Rashi read the keepers of the house as the ribs, the strong men as the legs, the grinders as the teeth and the windows as the eyes.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-ecclesiastes-12-3"],
+    "note": "Rashi 12:3: preservers of the house the ribs and flanks; strong men the legs; grinders the teeth; starers the eyes"
+  },
+  "content/books/ecclesiastes/ideas/remember-your-creator.json#2bd9ed94a1": {
+    "sentence": "The Targum, the Talmud, the Midrash, Rashi, Rashbam and Ibn Ezra read the poem as an allegory of old age, each picture standing for a part of the body.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-ecclesiastes-12-3"],
+    "note": "Rashi 12:3 reads each picture as a part of the aging body"
+  },
+  "content/books/ecclesiastes/ideas/remember-your-creator.json#357c0eefbe": {
+    "sentence": "Jewish tradition from the Targum to Rashi reads them as an aging body: for Rashi the grinders are the teeth and the windows the eyes.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-ecclesiastes-12-3"],
+    "note": "Rashi 12:3: grinders are the teeth, starers in the windows the eyes"
+  },
+  "content/books/ecclesiastes/ideas/remember-your-creator.json#9960019030": {
+    "sentence": "The almond tree blooms white early in the year, before other trees; Rashi says old age springs on a man just as the almond hurries to blossom.",
+    "names": ["Rashi"],
+    "verdict": "fixed",
+    "sources": ["rashi-on-ecclesiastes-12-5"],
+    "note": "almond is Rashi on 12:5, not 12:3; footnoted 12:5: 'old age will spring upon him just like this almond tree, which hastens to blossom before all the other trees'",
+    "verified": {
+      "ok": true,
+      "note": "Sefaria Rashi 12:5 (Judaica Press, read via Sefaria export since sefaria.org is behind Cloudflare): 'old age will spring upon him just like this almond tree, which hastens to blossom before all the other trees'. 'Blooms white early in the year' is not Rashi's claim and not on his page, but is a plant fact, not about him"
+    }
+  },
+  "content/books/ecclesiastes/ideas/remember-your-creator.json#cb4e12d2e7": {
+    "sentence": "Young man, let your heart be glad while you are young.",
+    "names": ["Young"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "adjective Young"
+  },
+  "content/books/ecclesiastes/ideas/remember-your-creator.json#dae04424ed": {
+    "sentence": "Many Christian readers, such as Franz Delitzsch, followed.",
+    "names": ["Delitzsch"],
+    "verdict": "ok",
+    "sources": ["dunham-ecclesiastes-12-1-7"],
+    "note": "Dunham (DBTS 2024): 'Old age is depicted through metaphorical/allegorical references to the human body (Ibn Gayyat, Delitzsch, Haupt)'"
+  },
+  "content/books/ecclesiastes/ideas/the-house-of-mourning.json#b5ab834264": {
+    "sentence": "Edith Wharton took the title of her novel The House of Mirth (1905) from 7:4, “the heart of fools is in the house of mirth,” in the King James wording.",
+    "names": ["Wharton"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-ecclesiastes", "wikipedia-the-house-of-mirth"],
+    "note": "1905 was on no cited page; footnoted The House of Mirth page: by Edith Wharton, came out October 14, 1905; Ecclesiastes page: title from 7:4",
+    "verified": {
+      "ok": true,
+      "note": "House of Mirth page: 'Written by American author Edith Wharton, it came out October 14, 1905'; title 'taken from the Old Testament: The heart of the wise is in the house of mourning; but the heart of fools is in the house of mirth'; Ecclesiastes page: title from 7:4. Neither page says 'King James', but the quoted wording is the KJV's; nothing claimed about Wharton hangs on it"
+    }
+  },
+  "content/books/ecclesiastes/ideas/the-kings-experiment.json#110e9e3dde": {
+    "sentence": "Herman Melville called it “the fine hammered steel of woe.”",
+    "names": ["Melville"],
+    "verdict": "ok",
+    "sources": ["gutenberg-moby-dick"],
+    "note": "Moby-Dick ch. 96: 'Ecclesiastes is the fine hammered steel of woe'"
+  },
+  "content/books/ecclesiastes/ideas/the-kings-experiment.json#28a8c2d319": {
+    "sentence": "Martin Luther took 2:24 as a key and rejected reading it as contempt for the world.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["hinlicky-luther-ecclesiastes"],
+    "note": "Hinlicky: 'For Luther the key text in this regard is Ecclesiastes 2:24'; Luther singles out the 'no less noxious' doctrine of 'contempt of the world'"
+  },
+  "content/books/ecclesiastes/ideas/the-kings-experiment.json#cf051653a6": {
+    "sentence": "Another reading treats its clashing verdicts as the record of a search: Ellicott’s commentary reads them as one man’s views at different times, changed by later experience, with the closing word that God will judge every deed (12:14) the one he settled on.",
+    "names": ["Ellicott"],
+    "verdict": "fixed",
+    "sources": ["ellicott-ecclesiastes-1"],
+    "note": "faith-vs-experience was not on the page; now follows Ellicott: contradictions are 'the sentiments... of the same person at different times', modified by 'subsequent experience', with 12:14 'that in which he finally acquiesced'",
+    "verified": {
+      "ok": true,
+      "note": "Ellicott ch.1 page: contradictory utterances 'express the sentiments, not of different persons, but of the same person at different times', opinions 'which subsequent experience compelled him to modify'; 12:14 is 'that in which he finally acquiesced'"
+    }
+  },
+  "content/books/ecclesiastes/ideas/the-limits-of-wisdom.json#0eea0dd3f9": {
+    "sentence": "Others, like John Gill, read it as a warning against a show of righteousness, wanting to be thought holier than others, since no one on earth does good and never sins (7:20).",
+    "names": ["Gill"],
+    "verdict": "ok",
+    "sources": ["gill-ecclesiastes-7"],
+    "note": "Gill 7:16: 'a show and ostentation of righteousness, and of such who would be thought to be more righteous and holy than others'"
+  },
+  "content/books/ecclesiastes/ideas/the-limits-of-wisdom.json#dde45284c3": {
+    "sentence": "Franz Delitzsch read it as a warning against extremes on the side of good as well as evil, and the Cambridge Bible likens it to the Greek maxim “nothing in excess.”",
+    "names": ["Delitzsch"],
+    "verdict": "fixed",
+    "sources": [
+      "keil-delitzsch-ecclesiastes-7",
+      "wikipedia-franz-delitzsch",
+      "cambridge-bible-ecclesiastes-7"
+    ],
+    "note": "Added Franz Delitzsch page (wrote K-D Ecclesiastes); K-D 7:16: 'warns against extremes, on the side of good as well as on that of evil'; Cambridge: 'Nothing in excess'",
+    "verified": {
+      "ok": true,
+      "note": "K-D ch.7 page: 'warns against extremes, on the side of good as well as on that of evil'; Franz Delitzsch page: contributed the Ecclesiastes commentary to Keil and Delitzsch; Cambridge Bible ch.7 page: 'Μηδὲν ἀγὰν (Ne quid nimis—Nothing in excess)'"
+    }
+  },
+  "content/books/ecclesiastes/ideas/the-whole-duty-of-man.json#1721e27a91": {
+    "sentence": "Plumptre in the Cambridge Bible read it as a later word of approval, like John 21:24.",
+    "names": ["Plumptre"],
+    "verdict": "fixed",
+    "sources": [
+      "cambridge-bible-ecclesiastes-12",
+      "plumptre-ecclesiastes-cambridge-1881"
+    ],
+    "note": "BibleHub page does not name Plumptre; added the 1881 Cambridge volume on archive.org, title page 'with notes and introduction by E. H. Plumptre', same words: epilogue 'analogous to that of the close of St John's Gospel (John xxi. 24)... a commendatory attestation'",
+    "verified": {
+      "ok": true,
+      "note": "BibleHub Cambridge Bible ch.12: epilogue 'analogous to that of the close of St John's Gospel (John 21:24)... a commendatory attestation' (page does not name Plumptre); archive.org 1881 volume: title page 'Ecclesiastes; or, the Preacher, with notes and introduction by E. H. Plumptre', same sentence, and its Cambridge Bible for Schools advert lists 'Ecclesiastes. By the Rev. Professor Plumptre'"
+    }
+  },
+  "content/books/ecclesiastes/ideas/the-whole-duty-of-man.json#85d5e32987": {
+    "sentence": "Ellicott’s commentary takes the epilogue as part of the book, the writer now speaking in his own name.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-ecclesiastes-12"],
+    "note": "Ellicott 12:9: 'the epilogue... is an integral part of the book... the writer... now speaks in his own name'"
+  },
+  "content/books/ecclesiastes/reception.json#2f31acbe7d": {
+    "sentence": "Jerome wrote a commentary on Ecclesiastes in Bethlehem.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-preface-ecclesiastes"],
+    "note": "Preface: addressed to Paula and Eustochium, Bethlehem, A.D. 388; 'living as I do in the smaller community of Bethlehem'"
+  },
+  "content/books/ecclesiastes/reception.json#377fabc5d4": {
+    "sentence": "So said Solomon, or whoever wrote those words.",
+    "names": ["So"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "So is not a name; quote is word for word on ch. VI"
+  },
+  "content/books/ecclesiastes/reception.json#5483b0002e": {
+    "sentence": "In Qohelet and His Contradictions, Fox argued that hevel is best translated “absurd,” drawing on Albert Camus.",
+    "names": ["Fox"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ecclesiastes"],
+    "note": "Page: 'In his 1989 book Qohelet and His Contradictions, Fox argues that... hebel... is better understood as absurd, drawing on Albert Camus'"
+  },
+  "content/books/ecclesiastes/reception.json#59e606b272": {
+    "sentence": "For Melville it was a book that refused to look away from sorrow.",
+    "names": ["Melville"],
+    "verdict": "ok",
+    "sources": ["gutenberg-moby-dick"],
+    "note": "ch. 96: 'the truest of all books is Solomon's... the fine hammered steel of woe'; 'he who dodges hospitals and jails...'"
+  },
+  "content/books/ecclesiastes/reception.json#64b27329bd": {
+    "sentence": "In 1896 Brahms wrote Four Serious Songs for bass and piano.",
+    "names": ["Brahms"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-ecclesiastes-3"],
+    "note": "'near the end of his life' was on no cited page; now 'In 1896', as the page has it: 'Vier ernste Gesänge... for bass and piano by Johannes Brahms written in 1896'",
+    "verified": {
+      "ok": true,
+      "note": "Ecclesiastes 3 page: 'Vier ernste Gesänge, a cycle of four songs for bass and piano by Johannes Brahms written in 1896; the first part is taken from Ecclesiastes 3:19–22'"
+    }
+  },
+  "content/books/ecclesiastes/reception.json#667a27747d": {
+    "sentence": "Luther lectured on Ecclesiastes at Wittenberg in 1526 and published his notes in 1532.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["hinlicky-luther-ecclesiastes"],
+    "note": "Hinlicky: lectures on Ecclesiastes at Wittenberg in 1526; Notes on Ecclesiastes did not appear until 1532"
+  },
+  "content/books/ecclesiastes/reception.json#67c39142bb": {
+    "sentence": "The rabbis debated whether it was holy at all, monks read it to turn from the world, Luther read it as a call to enjoy God’s gifts, and novelists found in it their own despair.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["hinlicky-luther-ecclesiastes"],
+    "note": "Hinlicky: vanity lies not in 'the temporal gifts of God' but in the faithless heart; Luther against contempt of the world"
+  },
+  "content/books/ecclesiastes/reception.json#687e7007bb": {
+    "sentence": "Rashi",
+    "names": ["Rashi"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading who, name only"
+  },
+  "content/books/ecclesiastes/reception.json#6c6eaf0efd": {
+    "sentence": "In Moby-Dick, Ishmael calls Ecclesiastes the truest of all books.",
+    "names": ["Ishmael"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Ishmael is the novel's narrator; Wikipedia and ch. 96 support the line"
+  },
+  "content/books/ecclesiastes/reception.json#72bd29b08e": {
+    "sentence": "Jerome",
+    "names": ["Jerome"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading who, name only"
+  },
+  "content/books/ecclesiastes/reception.json#7a9edff684": {
+    "sentence": "Rashi, the great commentator of northern France, read the poem of 12:1-7 as a picture of the aging body: the keepers of the house are the ribs, the grinders are the teeth.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["wikipedia-rashi", "rashi-on-ecclesiastes-12-3"],
+    "note": "Rashi page: born at Troyes, Champagne, in northern France; Rashi 12:3: ribs, teeth"
+  },
+  "content/books/ecclesiastes/reception.json#7ff7379934": {
+    "sentence": "Martin Luther",
+    "names": ["Luther"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading who, name only"
+  },
+  "content/books/ecclesiastes/reception.json#9bf62363f4": {
+    "sentence": "Herman Melville",
+    "names": ["Melville"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading who, name only"
+  },
+  "content/books/ecclesiastes/reception.json#e72003fb34": {
+    "sentence": "In A Confession, Tolstoy tells how, though rich and famous, he came to feel his life had no meaning.",
+    "names": ["Tolstoy"],
+    "verdict": "fixed",
+    "sources": [
+      "wikisource-tolstoy-confession-4",
+      "wikisource-tolstoy-confession-6"
+    ],
+    "note": "rich and famous was not on ch. VI; added ch. IV: 'a large estate', 'my name was famous', yet 'I could not live'; ch. VI: 'What is the meaning of my life?' 'There is none.'",
+    "verified": {
+      "ok": true,
+      "note": "Confession ch.IV (Maude): 'a large estate', 'a man favoured by fortune', 'my name was famous', 'I could not live'; ch.VI: 'What is the meaning of my life?' 'There is none.' Pages never say 'rich' outright; 'large estate' and 'complete good fortune' carry it"
+    }
+  },
+  "content/books/ecclesiastes/reception.json#eee5db331f": {
+    "sentence": "Leo Tolstoy",
+    "names": ["Tolstoy"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "heading who, name only"
+  }
+}
