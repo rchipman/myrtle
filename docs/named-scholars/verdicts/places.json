@@ -1,0 +1,513 @@
+{
+  "content/places/achor-valley.json#4f41ba1591": {
+    "sentence": "Eusebius placed it north of the city, and some 19th century writers chose the Wadi Qelt to the south.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-achor"],
+    "note": "Wikipedia Achor: Eusebius and Jerome took it to be a valley north of Jericho; in the 19th century some writers identified it with the Wadi Qelt to Jericho's south."
+  },
+  "content/places/achor-valley.json#9b6c480154": {
+    "sentence": "Eusebius and Jerome placed it in a valley north of Jericho.",
+    "names": ["Jerome", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-achor"],
+    "note": "Wikipedia Achor: Eusebius and Jerome implied they thought it was a valley north of Jericho."
+  },
+  "content/places/achzib.json#543112b392": {
+    "sentence": "Calvin pointed out the sound play between Achzib and the Hebrew word for a lie.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-jonah-micah-nahum"],
+    "note": "Opened Calvin's Micah commentary on CCEL (Micah 1:14): 'There is, therefore, a striking alliteration' between Aczib and laaczeb, for a lie."
+  },
+  "content/places/ai.json#da803d4c31": {
+    "sentence": "Bryant Wood identifies it with Khirbet el-Maqatir, where a small fortress stood until about 1400 BC.",
+    "names": ["Wood"],
+    "verdict": "ok",
+    "sources": ["wikipedia-khirbet-el-maqatir"],
+    "note": "Wikipedia Khirbet el-Maqatir: Wood proposes it rather than et-Tell as biblical Ai; a small fortified structure occupied to about 1406 BC, destroyed in the later 15th century BC."
+  },
+  "content/places/assyria.json#5ab7fa092e": {
+    "sentence": "The British Museum holds the Black Obelisk, the Lachish reliefs and most of Ashurbanipal's library.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Obelisk is an artefact; a line about British Museum holdings."
+  },
+  "content/places/assyria.json#636428747a": {
+    "sentence": "In 612 BC an alliance of Medes under Cyaxares and Babylonians under Nabopolassar took Nineveh after a siege of about two months, and King Sinsharishkun died. The prophet Nahum had foretold the city's fall: \"Nineveh is laid waste\"",
+    "names": ["Nabopolassar"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of Nineveh's fall; Nabopolassar and Cyaxares are kings, Nahum a Bible prophet."
+  },
+  "content/places/assyria.json#71385d2faf": {
+    "sentence": "The Black Obelisk of Shalmaneser III, 827 to 824 BC, British Museum",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Figure caption naming an artefact."
+  },
+  "content/places/assyria.json#8062ad0dfd": {
+    "sentence": "Lambert suggested that Ashur began as the hill of the city itself, treated as divine. His temple at Assur was called Esharra.",
+    "names": ["Lambert"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ashur-god"],
+    "note": "Wikipedia Ashur (god): 'Lambert had suggested that the god Ashur was the deified hill upon which the city of Assur was built'; Esharra is named there as the temple of Ashur."
+  },
+  "content/places/assyria.json#924e1b4296": {
+    "sentence": "Historians divide its long story into periods: an early period from about 2600 BC, the Old Assyrian period from about 2025 BC, the Middle Assyrian period from about 1363 BC and the Neo-Assyrian Empire from 911 to 609 BC. In the Old Assyrian period, merchants of Assur ran a trade network into Anatolia, with a trading colony at Kültepe. Under Ashur-uballit I, in the early 1300s BC, Assyria became a great military power.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region, not a person; plain periods of Assyrian history."
+  },
+  "content/places/assyria.json#b6a8562b4e": {
+    "sentence": "The Neo-Assyrian Empire began with King Adad-nirari II, who came to the throne in the year 911 BC. At its height, in about 670 BC, it covered about 1.4 million square kilometers, the largest empire the world had yet seen. It ruled Mesopotamia, the Levant and Egypt, with parts of Anatolia, Arabia, Iran and Armenia.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region; plain history of the Neo-Assyrian Empire."
+  },
+  "content/places/assyria.json#ca06afa43d": {
+    "sentence": "The Black Obelisk of Shalmaneser III, carved between 827 and 824 BC, shows a king of Israel, or his envoy, bowing low before the Assyrian king. It is the only known picture of a king of Israel or Judah.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Obelisk is an artefact's name, not a person."
+  },
+  "content/places/assyria.json#cede9e14e2": {
+    "sentence": "On the Black Obelisk, the bowing figure is the only known picture of a king of Israel or Judah.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Obelisk is an artefact, not a person."
+  },
+  "content/places/babylon.json#5b180c19fb": {
+    "sentence": "Babylon was rebuilt on a grand scale under Nebuchadnezzar II and became a UNESCO World Heritage Site in 2019.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is from World Heritage Site; plain history of Babylon."
+  },
+  "content/places/beersheba.json#ec80564692": {
+    "sentence": "Tel Be'er Sheva is a World Heritage Site east of the modern city.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is from World Heritage Site, not a person."
+  },
+  "content/places/beth-shemesh.json#1f5f1887ea": {
+    "sentence": "It is Tel Beit Shemesh, identified by Edward Robinson in the 1830s.",
+    "names": ["Robinson"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history: Edward Robinson's identification of the site, a fact of exploration, not a view he argued."
+  },
+  "content/places/bithynia.json#35640f4105": {
+    "sentence": "A region on the northwest coast of Asia Minor, by the Black Sea, in today's Turkey.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Sea is a place."
+  },
+  "content/places/byzantine-empire.json#96b0104471": {
+    "sentence": "Constantine called the Council of Nicaea in 325, where at least 200 bishops agreed on the Nicene Creed, still said in many churches today. From about 726 to 843 the empire fought over icons, painted images of Christ and the saints: some emperors banned them, reading the commandment against \"graven images\" as forbidding them (Exodus 20:4).",
+    "names": ["Constantine"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history: Constantine called the Council of Nicaea; no view attributed."
+  },
+  "content/places/canaan.json#1814a90bf9": {
+    "sentence": "Smith writes that Israelite culture largely overlapped with and came from Canaanite culture, and the archaeologist Ann Killebrew goes further, saying the ancient Israelites were largely Canaanites themselves.",
+    "names": ["Smith"],
+    "verdict": "ok",
+    "sources": ["wikipedia-canaan"],
+    "note": "Wikipedia Canaan: Mark S. Smith quoted, 'Israelite culture was largely Canaanite in nature'; Ann E. Killebrew says the evidence suggests 'the ancient Israelites were largely Canaanites themselves.'"
+  },
+  "content/places/canaan.json#59af682708": {
+    "sentence": "The archaeologist Volkmar Fritz argues that the Israelites became self-sufficient in the highlands while keeping much of the shared Canaanite way of life.",
+    "names": ["Fritz"],
+    "verdict": "ok",
+    "sources": ["wikipedia-canaan"],
+    "note": "Wikipedia Canaan: Volkmar Fritz holds the Israelites formed ties with Canaanites, became self-sufficient in the highlands and kept some shared Canaanite material culture."
+  },
+  "content/places/canaan.json#845ddf35de": {
+    "sentence": "Sharon Zuckerman suggests fighting inside the city, and Israel Finkelstein names civil strife, the Sea Peoples or the wider collapse of the age.",
+    "names": ["Zuckerman", "Finkelstein"],
+    "verdict": "ok",
+    "sources": ["wikipedia-tel-hazor"],
+    "note": "Wikipedia Tel Hazor: Zuckerman says the burning came from the city's factions fighting each other; Finkelstein proposed civil strife, the Sea Peoples or the wider collapse."
+  },
+  "content/places/canaan.json#9adb68e257": {
+    "sentence": "Smith argues that Israel's God took on the name and many roles of El, a process he calls convergence. Much of what we know comes from tablets found at Ugarit since 1928.",
+    "names": ["Smith"],
+    "verdict": "ok",
+    "sources": ["wikipedia-canaanite-religion"],
+    "note": "Wikipedia Canaanite religion: Mark S. Smith sees the conflation of El and Yahweh as part of what he calls convergence; Ugarit tablets found since 1928."
+  },
+  "content/places/canaan.json#d2a43939bd": {
+    "sentence": "Speiser proposed, it may come from a Hurrian word for purple.",
+    "names": ["Speiser"],
+    "verdict": "ok",
+    "sources": ["wikipedia-canaan"],
+    "note": "Wikipedia Canaan: Speiser's 1936 proposal derives the name from Hurrian Kinahhu, purportedly the colour purple."
+  },
+  "content/places/carolingian-empire.json#156784e910": {
+    "sentence": "Alcuin of York, an English scholar, ran the palace school at Aachen from 782 and became abbot of St Martin's at Tours in 796. He worked to correct the text of the Latin Vulgate Bible, trying to recover the text as Jerome had first made it. At least four Bibles were made at Tours under his direction, probably between 799 and 801.",
+    "names": ["Jerome"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of Alcuin's work at Aachen and Tours; Jerome named as maker of the Vulgate, no view attributed."
+  },
+  "content/places/carthage.json#5b6e64783f": {
+    "sentence": "The chief gods were Baal Hammon and the goddess Tanit, called \"Face of Baal\". Carthage had sacred burial grounds, called tophets, where the burned remains of infants and young animals were buried under stone markers, and inscriptions there speak of a sacrifice called molk. Whether Carthage sacrificed children is debated: many scholars now think most of these infants died naturally or were stillborn, though that is not certain for every case.",
+    "names": ["Tanit"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Tanit is a goddess, not a scholar."
+  },
+  "content/places/carthage.json#8e52fceaea": {
+    "sentence": "Carthage had kings until the 500s BC. After that, two officials called sufetes, or \"judges\", were chosen every year. A council of elders and a court of 104 judges checked their power. The Greek thinker Aristotle praised the balance of this system.",
+    "names": ["Aristotle"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ancient-carthage"],
+    "note": "Wikipedia Ancient Carthage: Aristotle compares Carthage's constitution favorably to Sparta's; sufetes and the One Hundred and Four described."
+  },
+  "content/places/carthage.json#9068b41f07": {
+    "sentence": "A Carthaginian named Mago wrote a farming handbook in 28 books.",
+    "names": ["Mago"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ancient-carthage"],
+    "note": "Wikipedia Ancient Carthage: Mago wrote an encyclopedia on farming and estate management totaling twenty-eight books."
+  },
+  "content/places/carthage.json#edd309608f": {
+    "sentence": "Rome later built a new Carthage on the site; Augustus refounded it in 29 BC, and it grew into one of the largest cities of the western Roman empire. Augustine wrote that the Punic language was still spoken in North Africa in the 400s AD. The ruins near Tunis are now a UNESCO World Heritage Site.",
+    "names": ["Augustine", "Augustus", "Site"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ancient-carthage"],
+    "note": "Wikipedia Ancient Carthage: Augustine claims the Punic language was still spoken in his region of North Africa in the fifth century."
+  },
+  "content/places/chavin.json#0fd64d1091": {
+    "sentence": "The Raimondi Stela, from Chavín de Huántar, National Museum of Archaeology, Anthropology and History of Peru, Lima",
+    "names": ["History"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'History' is part of a museum's name in a caption."
+  },
+  "content/places/classic-maya.json#02f07cf138": {
+    "sentence": "Jasaw Chan K'awiil I of Tikal set up the first dated monument at the city in 120 years in 682, ending a long period of weakness. When he died he was buried in Temple I, a pyramid 47 meters high finished around 740 to 750. In 648 Yuknoom Ch'een II of Calakmul captured B'alaj Chan K'awiil, a Tikal prince who ruled the outpost of Dos Pilas, and the prince then served Calakmul as a loyal ally.",
+    "names": ["Chan"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of Maya kings; 'Chan' is part of a king's name."
+  },
+  "content/places/classic-maya.json#0c51c70a1a": {
+    "sentence": "Tikal is now a national park and a UNESCO World Heritage Site, declared in 1979. The Maya people live on: more than 6 million Maya speak more than 28 Mayan languages in nearly the same lands, and some highland towns still keep the 260-day ritual calendar.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is from World Heritage Site."
+  },
+  "content/places/cnidus.json#8c0e75cf05": {
+    "sentence": "Strong winds kept Paul's ship from going on past it.",
+    "names": ["Strong"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Strong' is an adjective."
+  },
+  "content/places/cushan.json#77ded1698b": {
+    "sentence": "The old Latin Augustine read has the tents of Ethiopia.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-city-of-god-18"],
+    "note": "Opened City of God 18 on New Advent: Augustine's text of Habakkuk 3:7 reads 'The tents of Ethiopia shall be greatly afraid'."
+  },
+  "content/places/elkosh.json#427200338d": {
+    "sentence": "Jerome said a village called Elcese was still shown in Galilee in his day.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jewish-encyclopedia-nahum-book"],
+    "note": "Jewish Encyclopedia, Nahum, Book of: Jerome writes 'Elcese usque hodie viculus in Galilaea', a village in Galilee in his day."
+  },
+  "content/places/emmaus.json#11e5a18430": {
+    "sentence": "The church writer Eusebius was probably the first to name this town in the Ayalon Valley, later called Imwas.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-emmaus"],
+    "note": "Wikipedia Emmaus: 'Eusebius was probably the first to mention Nicopolis as biblical Emmaus in his Onomasticon'."
+  },
+  "content/places/en-dor.json#6527eef805": {
+    "sentence": "It lay between the Hill of Moreh and Mount Tabor.",
+    "names": ["Hill"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Hill of Moreh is a place."
+  },
+  "content/places/etruscans.json#2a204133ee": {
+    "sentence": "Twelve leading cities formed a league whose leaders met at a shrine called the Fanum Voltumnae, the Roman historian Livy wrote. The last king of Rome, Tarquinius Superbus, was an Etruscan, and the Romans drove him out in 510 BC.",
+    "names": ["Livy"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-fanum-voltumnae"],
+    "note": "Wikipedia Etruscan civilization only says Livy mentions the league, not the Fanum Voltumnae. Cited Wikipedia Fanum Voltumnae instead (new source): representatives of the twelve peoples of the Etruscan League gathered there, per Livy, who names it in five passages. Wording unchanged."
+  },
+  "content/places/etruscans.json#2d53ced527": {
+    "sentence": "Herodotus said they sailed from Lydia, in Turkey.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-etruscan-civilization"],
+    "note": "Wikipedia Etruscan civilization: Herodotus gives the Lydian account of a migration led by Tyrrhenus to Italy."
+  },
+  "content/places/etruscans.json#a21e1c7f0b": {
+    "sentence": "Etruscan civilization lasted from about 900 BC until about 27 BC, and was at its height around 500 BC. Most scholars now think the Etruscans were native to Italy, though the Greek historian Herodotus said they came from Lydia; a 2021 DNA study of 48 people supported local roots.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-etruscan-civilization"],
+    "note": "Wikipedia Etruscan civilization: Herodotus placed their origin in Lydia, led by Tyrrhenus; a 2021 study of 48 Iron Age individuals found them autochthonous."
+  },
+  "content/places/gath.json#f0f614ba4e": {
+    "sentence": "The site most favored is Tell es-Safi, where Aren Maeir leads the dig.",
+    "names": ["Maeir"],
+    "verdict": "ok",
+    "sources": ["wikipedia-gath-city"],
+    "note": "Wikipedia Gath (city): Tell es-Safi is the site most favored; the dig is directed by Aren Maeir of Bar-Ilan University."
+  },
+  "content/places/gilgal.json#3b5f931d30": {
+    "sentence": "Nadav Na'aman argues every reference points to one unidentified holy site east of Jericho.",
+    "names": ["Na'aman"],
+    "verdict": "ok",
+    "sources": ["wikipedia-gilgal"],
+    "note": "Wikipedia Gilgal: Na'aman argues all references are corruptions or refer to a single unidentified cultic site east of Jericho."
+  },
+  "content/places/great-zimbabwe.json#19e279e12c": {
+    "sentence": "The stone city covers about 7 square kilometers. It has three main parts: the Hill Complex, used from the 1000s to the 1200s; the Great Enclosure, from the 1200s to the 1400s; and the Valley Complex, from the 1300s to the 1500s.",
+    "names": ["Hill"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Hill Complex is a place name."
+  },
+  "content/places/great-zimbabwe.json#7e65199761": {
+    "sentence": "He found nothing that was not African and concluded that local people had built it. By the 1950s its African origin was the settled view of scholars. UNESCO listed it as a World Heritage Site in 1986.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is from World Heritage Site; plain history of the ruins' study."
+  },
+  "content/places/greek-city-states.json#2a227987c6": {
+    "sentence": "The Parthenon on the Acropolis of Athens was built from 447 to 432 BC as a temple of the goddess Athena. Comedies were first staged at a festival in Athens in 486 BC. Herodotus, often called the \"father of history\", wrote in the 400s BC.",
+    "names": ["Herodotus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history: Herodotus wrote in the 400s BC; no view attributed."
+  },
+  "content/places/greek-city-states.json#a43b8da419": {
+    "sentence": "The Archaic period began in about the 700s BC, when Greeks founded colonies from the Black Sea to Spain, Egypt and Libya. Syracuse in Sicily, for example, was founded by Corinth in 733 or 732 BC. The Classical period runs from about 480 to 323 BC.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Sea is a place."
+  },
+  "content/places/greek-city-states.json#ccec8948fe": {
+    "sentence": "The Archaic period began in about the 700s BC, when Greeks founded colonies from the Black Sea to Spain, Egypt and Libya.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Sea is a place."
+  },
+  "content/places/greek-city-states.json#dd758e448c": {
+    "sentence": "The philosophers Socrates, Plato and Aristotle and the doctor Hippocrates, the \"father of medicine\", came from this world. Greek culture became a foundation for Rome and for the later West.",
+    "names": ["Aristotle"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history naming Greek philosophers; no view attributed."
+  },
+  "content/places/gupta-empire.json#158d9c54b4": {
+    "sentence": "The poet Kalidasa wrote some of the most admired works in Sanskrit at this time. The Buddhist cave paintings at Ajanta are counted among the greatest surviving paintings of any ancient civilization.",
+    "names": ["Kalidasa"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history: Kalidasa wrote in this period; no view attributed."
+  },
+  "content/places/gupta-empire.json#86be29b519": {
+    "sentence": "Faxian's travels in Gupta India",
+    "names": ["Faxian"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Stat label naming Faxian's travels."
+  },
+  "content/places/gupta-empire.json#bbfb6362af": {
+    "sentence": "Samudragupta's gold coins show him playing a veena, a stringed instrument. The Chinese Buddhist monk Faxian traveled in India from about 400 to 411, in Chandragupta II's reign, and praised the mildness of its government.",
+    "names": ["Faxian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-gupta-empire"],
+    "note": "Wikipedia Gupta Empire: Faxian traveled India up to 411 and was 'pleased with the mildness of administration'."
+  },
+  "content/places/gupta-empire.json#de106dc407": {
+    "sentence": "Samudragupta took the throne in about 335 or 350.",
+    "names": ["Samudragupta"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of a king's reign."
+  },
+  "content/places/han-dynasty.json#3d79f1e144": {
+    "sentence": "Peasant uprisings, among them the Yellow Turban rebellion of 184, and a breakdown of government brought the end. In 220 the warlord Cao Pi took the throne, and China split into the Three Kingdoms.",
+    "names": ["Pi"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of the Han fall; Cao Pi a ruler."
+  },
+  "content/places/han-dynasty.json#77a429dae9": {
+    "sentence": "Liu Bang won China's civil war at Gaixia in 202 BC and became Emperor Gaozu. Historians count his dynasty from 206 or 202 BC. The Western Han lasted until AD 9, when the official Wang Mang took the throne for his own Xin dynasty. A member of the Han family, Liu Xiu, won it back and became Emperor Guangwu in AD 25, beginning the Eastern Han.",
+    "names": ["Mang"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of Han rulers."
+  },
+  "content/places/han-dynasty.json#7e417a3a26": {
+    "sentence": "Paper is a gift of Han China. The court official Cai Lun reported a way of making it from plant fibers such as hemp and bark in AD 105, but older pieces show it was being made about 200 years before. From China, papermaking later spread to Korea, Japan and Baghdad.",
+    "names": ["Lun"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of Cai Lun and papermaking."
+  },
+  "content/places/han-dynasty.json#ce87bcc5f5": {
+    "sentence": "In 139 BC Emperor Wu sent the envoy Zhang Qian west; his journeys, which ended in 125 BC, opened the routes later called the Silk Road. Silk was so valuable that it was used to pay taxes, and it reached Rome along these roads.",
+    "names": ["Zhang", "Qian"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of Zhang Qian's journeys."
+  },
+  "content/places/han-dynasty.json#e5585344ae": {
+    "sentence": "The historian Sima Qian, who died about 86 BC, wrote the Records of the Grand Historian, the Shiji. About AD 100 a dictionary, the Shuowen, explained more than 9,000 written characters. The silk banner from the tomb of Lady Dai, who died in 168 BC, has survived from the Han.",
+    "names": ["Qian"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history: Sima Qian wrote the Shiji; no view attributed."
+  },
+  "content/places/hierapolis.json#4b7cd31567": {
+    "sentence": "Hierapolis and the white travertine terraces of Pamukkale became a UNESCO World Heritage Site in 1988.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is from World Heritage Site."
+  },
+  "content/places/hittites.json#2d6ce0fb75": {
+    "sentence": "The Hittites were famous for their chariots. In about 1274 BC, in the fifth year of Ramesses II, the Hittite and Egyptian armies met at Kadesh in Syria. Ramesses claimed a victory, but the battle was in fact a draw.",
+    "names": ["Ramesses"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-battle-of-kadesh"],
+    "note": "The cited New World Encyclopedia page would not load and Wikipedia Hittites calls the outcome uncertain without Ramesses' claim. Recited the sentence to Wikipedia Battle of Kadesh: Ramesses 'proclaimed he had routed his enemies'; result inconclusive, a stalemate, 'a draw from a practical point of view'. Wording unchanged."
+  },
+  "content/places/hittites.json#485385d994": {
+    "sentence": "A Bronze Age empire in Anatolia, now central Turkey, ruled from Hattusa from about 1650 to 1180 BC.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region."
+  },
+  "content/places/hittites.json#4e0ac24a08": {
+    "sentence": "Suppiluliuma I and his son Mursili II spread Hittite rule over most of Anatolia and into Syria. Queen Puduhepa signed treaties with her husband, King Hattusili III. She also wrote her own letters to Ramesses II of Egypt.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region; plain history of Hittite rulers."
+  },
+  "content/places/hittites.json#99ee43daf7": {
+    "sentence": "Smaller Neo-Hittite city-states lived on in southern Anatolia and northern Syria, some until about 700 BC under Assyrian rule.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region."
+  },
+  "content/places/hittites.json#c00693676c": {
+    "sentence": "Trevor Bryce takes a middle view.",
+    "names": ["Bryce"],
+    "verdict": "ok",
+    "sources": ["wikipedia-biblical-hittites"],
+    "note": "Wikipedia Biblical Hittites, under 'Intermediate hypotheses': Bryce splits the references into a Canaanite tribe and the neo-Hittite kingdoms of Syria."
+  },
+  "content/places/hittites.json#ddb417b3da": {
+    "sentence": "The Hittites built a great empire in Anatolia, in what is now central Turkey, from about 1650 to about 1180 BC.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region."
+  },
+  "content/places/hittites.json#ef32011299": {
+    "sentence": "The empire was at its peak in the middle of the 1300s BC, when it held most of Anatolia.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region."
+  },
+  "content/places/holy-roman-empire.json#0beb2a094a": {
+    "sentence": "for Luther's first draft of the New Testament",
+    "names": ["Luther"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Stat label for Luther's translation."
+  },
+  "content/places/holy-roman-empire.json#11d5330756": {
+    "sentence": "Gutenberg's Bible; Luther's Bible",
+    "names": ["Luther"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Hover label naming Luther's Bible."
+  },
+  "content/places/holy-roman-empire.json#74df2b8738": {
+    "sentence": "After the Diet of Worms condemned him in 1521, Luther hid at the Wartburg castle. There, in about eleven weeks, he translated the New Testament into German, working from the new Greek text of Erasmus. It was printed in September 1522, and the whole Bible followed in 1534, printed at Wittenberg by Hans Lufft. Luther's Bible helped shape a common written German across the empire's many dialects.",
+    "names": ["Luther"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of Luther's translation at the Wartburg; no view attributed."
+  },
+  "content/places/holy-roman-empire.json#9f320d6029": {
+    "sentence": "The Holy Roman Empire was a union of many lands in central Europe, most of them German-speaking, under an emperor chosen by a small group of princes and archbishops. Its emperors saw themselves as the heirs of Charlemagne and of the old Roman emperors. It began when the pope crowned the German king Otto I in Rome in 962, and it lasted until 1806. Two great moments for the printed Bible happened inside it: the Gutenberg Bible, printed at Mainz in about 1455, and Martin Luther's German Bible.",
+    "names": ["Luther"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history of the empire, mentioning Luther's Bible."
+  },
+  "content/places/holy-roman-empire.json#e9775e50a6": {
+    "sentence": "It lasted from 962 to 1806, and the Gutenberg Bible and Luther's Bible were made inside it.",
+    "names": ["Luther"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history: Luther's Bible was made in the empire."
+  },
+  "content/places/holy-roman-empire.json#ea75f291ef": {
+    "sentence": "In 1517 Martin Luther began the Protestant Reformation, and the empire split along religious lines. The Peace of Augsburg in 1555 let each ruler choose Catholic or Lutheran faith for his land, a rule later summed up as \"whose realm, his religion\".",
+    "names": ["Luther"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Plain history: Luther began the Reformation."
+  },
+  "content/places/inca-empire.json#65bf3de11d": {
+    "sentence": "Bridges of woven grass rope crossed deep gorges.",
+    "names": ["Bridges"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Bridges' is a common noun."
+  },
+  "content/places/inca-empire.json#bef12797fa": {
+    "sentence": "Quechua, the empire's main language, is still spoken by more than 8 million people. The Qhapaq Ñan became a World Heritage Site in 2014, shared by six countries: Colombia, Ecuador, Peru, Bolivia, Chile and Argentina.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is from World Heritage Site."
+  },
+  "content/places/indus-valley-civilization.json#b258dd18df": {
+    "sentence": "British engineers building a railway in the 1850s used old bricks from Harappa as ballast. John Marshall announced the discovery of the civilization in September 1924. Mohenjo-daro became a UNESCO World Heritage Site in 1980, and Dholavira followed in 2021.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is from World Heritage Site; plain history of discovery."
+  },
+  "content/places/jericho.json#f022ff93f3": {
+    "sentence": "The ancient mound, Tell es-Sultan, became a UNESCO World Heritage Site in 2023.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is from World Heritage Site."
+  }
+}
