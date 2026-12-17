@@ -1,0 +1,286 @@
+{
+  "content/books/ezekiel/book.json#2e9979af06": {
+    "sentence": "Walther Zimmerli traced how spoken oracles became a written book over time, while Moshe Greenberg read the book as much more of a single whole.",
+    "names": ["Greenberg"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-book-of-ezekiel", "wikipedia-moshe-greenberg"],
+    "note": "Words unchanged; the position cited only Wikipedia's Book of Ezekiel, which backs Zimmerli ('traces the process by which Ezekiel's oracles were delivered orally and transformed into a written text') but not plainly Greenberg's view. Added wikipedia-moshe-greenberg to the position's sources: 'Greenberg developed a holistic method of exegesis... to the biblical books as integral wholes and products of thoughtful and artistic design.'",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia.org/wiki/Book_of_Ezekiel: Zimmerli's commentary 'traces the process by which Ezekiel's oracles were delivered orally and transformed into a written text'; the same section says the post-war period saw 'increasing acceptance of the book's essential unity'. Opened Moshe_Greenberg: 'In his commentaries on Exodus (1969) and Ezekiel (1983, 1997), Greenberg developed a \"holistic\" method of exegesis... the biblical books as integral wholes and products of thoughtful and artistic design.' Both names backed; no error added."
+    }
+  },
+  "content/books/ezekiel/ideas/a-new-heart.json#a19d24373a": {
+    "sentence": "The Hebrew ruach can mean breath, wind or spirit; the Brown-Driver-Briggs lexicon lists verses of Ezekiel 37 under all three.",
+    "names": ["Brown", "Driver", "Briggs"],
+    "verdict": "ok",
+    "sources": ["strongs-hebrew-7307"],
+    "note": "BibleHub 7307 (BDB entry for ruach): Ezekiel 37:5, 6, 8, 9, 10, 14 under 'breath' (breath or spirit); 'four winds Jeremiah 49:36; Ezekiel 37:9' under wind; Ezekiel 37:1 under the spirit of God."
+  },
+  "content/books/ezekiel/ideas/dry-bones.json#180fd1dc41": {
+    "sentence": "The tune of the song Dem Bones, with its toe bone connected to the foot bone, was composed by James Weldon Johnson and J.",
+    "names": ["Johnson"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-dem-bones"],
+    "note": "Wikipedia, Dem Bones: 'The melody was composed by author and songwriter James Weldon Johnson (1871-1938) and his brother, J. Rosamond Johnson. It was first recorded by The Famous Myers Jubilee Singers in 1928.' The line said they wrote the song; now it says they composed the tune.",
+    "verified": {
+      "ok": true,
+      "note": "Opened en.wikipedia.org/wiki/Dem_Bones: 'The melody was composed by author and songwriter James Weldon Johnson (1871-1938) and his brother, J. Rosamond Johnson.' Line says tune composed by both: matches."
+    }
+  },
+  "content/books/ezekiel/ideas/dry-bones.json#508e54ae67": {
+    "sentence": "Rosamond Johnson; its words draw on Ezekiel 37, and it was first recorded in 1928.",
+    "names": ["Johnson"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-dem-bones"],
+    "note": "Second half of the same sentence: 'lyrics are inspired by Ezekiel 37:1-14'; 'first recorded... in 1928' (Wikipedia, Dem Bones).",
+    "verified": {
+      "ok": true,
+      "note": "Dem Bones page: 'lyrics are inspired by Ezekiel 37:1-14' and 'first recorded ... in 1928'. Matches the second half of the claim."
+    }
+  },
+  "content/books/ezekiel/ideas/dry-bones.json#a58bde550a": {
+    "sentence": "The tune of Dem Bones was composed by James Weldon Johnson and J.",
+    "names": ["Johnson"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-dem-bones"],
+    "note": "Wikipedia, Dem Bones: 'The melody was composed by... James Weldon Johnson... and his brother, J. Rosamond Johnson'; 'The lyrics are inspired by Ezekiel 37:1-14'. The claim said they wrote the song; now it says they composed the tune and its words draw on Ezekiel 37.",
+    "verified": {
+      "ok": true,
+      "note": "Dem Bones page: melody composed by James Weldon Johnson and his brother J. Rosamond Johnson; 'The lyrics are inspired by Ezekiel 37:1-14'. Claim as now worded (tune composed by both, words draw on Ezekiel 37) matches."
+    }
+  },
+  "content/books/ezekiel/ideas/dry-bones.json#ca4bdc26a7": {
+    "sentence": "Rosamond Johnson, and the song was first recorded in 1928.",
+    "names": ["Johnson"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-dem-bones"],
+    "note": "Second half of the same sentence (the scan splits at 'J.'): first recorded in 1928, per Wikipedia, Dem Bones.",
+    "verified": {
+      "ok": true,
+      "note": "Same Dem Bones page: 'It was first recorded by The Famous Myers Jubilee Singers in 1928.' Matches; second half of the J. split sentence."
+    }
+  },
+  "content/books/ezekiel/ideas/gog-and-magog.json#3df935a245": {
+    "sentence": "Keil and Delitzsch, quoting Kueper, say the general prophecies against the enemies of God's people are here applied to Gog.",
+    "names": ["Keil", "Delitzsch"],
+    "verdict": "ok",
+    "sources": ["keil-delitzsch-ezekiel-38"],
+    "note": "Keil and Delitzsch on Ezekiel 38 (BibleHub), note: 'Aug. Kueper... has correctly observed... those general prophecies, which are met with on every hand directed against the enemies of the church, are here referred to Gog.'"
+  },
+  "content/books/ezekiel/ideas/the-fall-of-tyre.json#a05a8eb862": {
+    "sentence": "Tertullian read the lament as spoken of the devil, in the person of the prince of Tyre.",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["tertullian-against-marcion-2"],
+    "note": "Against Marcion 2.10: 'For in the person of the prince of Tyre it is said in reference to the devil: ... take up a lamentation upon the king of Tyrus'."
+  },
+  "content/books/ezekiel/ideas/the-fall-of-tyre.json#a877e2bf9a": {
+    "sentence": "Origen took it as spoken of an angel set over the people of Tyre, an adverse power who fell.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["origen-de-principiis-1"],
+    "note": "De Principiis 1.5: the prince of Tyre passage 'refers to an adverse power' which 'was formerly holy and happy' and fell; 'a certain angel who had received the office of governing the nation of the Tyrians'."
+  },
+  "content/books/ezekiel/ideas/the-fall-of-tyre.json#bc89189151": {
+    "sentence": "Early Christian writers such as Tertullian and Origen saw in 28:12-19 the fall of the devil, or of an angel set over Tyre.",
+    "names": ["Origen", "Tertullian"],
+    "verdict": "ok",
+    "sources": ["tertullian-against-marcion-2", "origen-de-principiis-1"],
+    "note": "Tertullian, Against Marcion 2.10 (New Advent): 'in the person of the prince of Tyre it is said in reference to the devil'. Origen, De Principiis 1.5: 'these words are spoken of a certain angel who had received the office of governing the nation of the Tyrians'."
+  },
+  "content/books/ezekiel/ideas/the-glory-comes-home.json#990b68f51d": {
+    "sentence": "Maimonides taught that the Messiah will build the Temple and that sacrifices will be offered there again.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-kings-and-wars-11-1"],
+    "note": "Sefaria (API), Mishneh Torah, Kings and Wars 11:1 (tr. Touger): the Messianic king 'will build the Temple and gather the dispersed of Israel... We will offer sacrifices'."
+  },
+  "content/books/ezekiel/ideas/the-glory-comes-home.json#eaa943beb0": {
+    "sentence": "Many Christian commentators, from Ephrem, Theodoret and Jerome to Keil and Delitzsch, take the vision as a picture rather than a building plan: of God's kingdom, or of the church where God now dwells.",
+    "names": ["Jerome", "Keil", "Delitzsch"],
+    "verdict": "ok",
+    "sources": ["ellicott-ezekiel-40", "keil-delitzsch-ezekiel-40"],
+    "note": "Ellicott on Ezekiel 40: 'such Christian commentators as Ephrem Syrus, Theodoret, and Jerome adopted throughout a symbolic or typical explanation'. Keil and Delitzsch on Ezekiel 40: the vision 'presents a picture of the new form assumed by the whole of the kingdom of God'."
+  },
+  "content/books/ezekiel/ideas/the-soul-who-sins.json#5b330ca25c": {
+    "sentence": "Others, like Keil and Delitzsch, say the commandment meant children who keep up their parents' sins, so the two agree.",
+    "names": ["Keil", "Delitzsch"],
+    "verdict": "ok",
+    "sources": ["keil-delitzsch-ezekiel-18"],
+    "note": "Keil and Delitzsch on Ezekiel 18: 'God will visit the sins of the fathers upon the children who hate Him, and who also walk in the footsteps of their fathers' sins'; Jeremiah condemns the proverb 'as strongly as Ezekiel'."
+  },
+  "content/books/ezekiel/ideas/the-soul-who-sins.json#f82396d035": {
+    "sentence": "Keil and Delitzsch read the commandment as speaking of children who walk in their fathers' sins; the proverb wrongly claimed children suffered for no fault of their own.",
+    "names": ["Keil", "Delitzsch"],
+    "verdict": "ok",
+    "sources": ["keil-delitzsch-ezekiel-18"],
+    "note": "Keil and Delitzsch on Ezekiel 18: children 'who also walk in the footsteps of their fathers' sins'; 'The proverb... teaches that the children would have to atone for their fathers' sins without any culpability of their own.'"
+  },
+  "content/books/ezekiel/reception.json#0a11af6206": {
+    "sentence": "Walther Zimmerli and Moshe Greenberg",
+    "names": ["Greenberg"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the entry's people; each claim about them is checked separately."
+  },
+  "content/books/ezekiel/reception.json#133f70a9bc": {
+    "sentence": "He and Morton Smith placed the book's writing and editing as late as the 200s BC or as early as the 700s or 600s BC.",
+    "names": ["Smith"],
+    "verdict": "ok",
+    "sources": ["wikipedia-book-of-ezekiel"],
+    "note": "Wikipedia, Book of Ezekiel: 'scholars such as C. C. Torrey (1863-1956) and Morton Smith placed its authorship and later redaction variously in the 3rd century BCE and in the 8th/7th.'"
+  },
+  "content/books/ezekiel/reception.json#3646bb0b09": {
+    "sentence": "John Calvin began lecturing on Ezekiel while very ill, often carried to class in a chair or on horseback.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-ezekiel-vol1"],
+    "note": "CCEL, Calvin's Commentary on Ezekiel vol. 1, Beza's dedication: 'On the 20th of January 1563, when John Calvin began to interpret Ezekiel... he was often carried to his duties in a chair or on horseback'."
+  },
+  "content/books/ezekiel/reception.json#38adb1e755": {
+    "sentence": "Dedication of Calvin's lectures on Ezekiel (1565)",
+    "names": ["Calvin"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Quote location label, not an attribution; the dedication is on the cited CCEL page."
+  },
+  "content/books/ezekiel/reception.json#3bb094910f": {
+    "sentence": "A letter to Pope Siricius from a council at Milan, probably drafted by Ambrose, read that gate as Mary, through whom Christ came into the world and who stayed a virgin after his birth.",
+    "names": ["Ambrose"],
+    "verdict": "fixed",
+    "sources": ["ambrose-letter-42"],
+    "note": "The Gutenberg Letters of S. Ambrose introduce Letter XLII as the Council of Milan's 'reply to Siricius, drawn up in all probability by S. Ambrose himself', so 'Ambrose read' overstated it. Now: 'A letter to Pope Siricius from a council at Milan, probably drafted by Ambrose, read that gate as Mary'. The letter: 'Is not Mary this gate, by whom the Saviour entered into the world?'; 'she bring forth as a virgin'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened gutenberg.org/cache/epub/58783 (Letters of S. Ambrose). Letter XLII intro: 'In this, their reply to Siricius, drawn up in all probability by S. Ambrose himself, the Council of Milan...'. Section 6: 'Is not Mary this gate, by whom the Saviour entered into the world?'; 'the Lord hath entered in by it, therefore it shall be shut after birth; for as a virgin she both conceived and brought forth.' Sec. 7: 'Mary... should bring forth and yet remain a virgin'. Council letter, probably Ambrose, gate = Mary, virgin after birth: all confirmed."
+    }
+  },
+  "content/books/ezekiel/reception.json#435201d653": {
+    "sentence": "Theodore Beza",
+    "names": ["Beza"],
+    "verdict": "ok",
+    "sources": ["calvin-ezekiel-vol1"],
+    "note": "Quote attribution; 'this Prophet, especially towards the last, is the most obscure of all' is word for word in Beza's dedication (CCEL)."
+  },
+  "content/books/ezekiel/reception.json#7279e6fc59": {
+    "sentence": "Dem Bones, with a tune credited to James Weldon Johnson and his brother J.",
+    "names": ["Johnson"],
+    "verdict": "ok",
+    "sources": ["wikipedia-dem-bones"],
+    "note": "Wikipedia, Dem Bones: 'The melody was composed by... James Weldon Johnson (1871-1938) and his brother, J. Rosamond Johnson.'"
+  },
+  "content/books/ezekiel/reception.json#72bd29b08e": {
+    "sentence": "Jerome",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-letter-53"],
+    "note": "Quote attribution; the quote is word for word in Jerome's Letter 53 (New Advent)."
+  },
+  "content/books/ezekiel/reception.json#780e8756dd": {
+    "sentence": "Charles Cutler Torrey argued that Ezekiel was a reworking of a later writing, from the 200s BC, that only borrowed the prophet's name.",
+    "names": ["Torrey"],
+    "verdict": "ok",
+    "sources": ["wikipedia-charles-cutler-torrey"],
+    "note": "Wikipedia, Charles Cutler Torrey: 'Original Prophecy (1930) presents his theory that the canonical Book of Ezekiel is a revision of a 3rd-century pseudepigraphon.'"
+  },
+  "content/books/ezekiel/reception.json#78381a97b0": {
+    "sentence": "Jerome later heard that Jews did not study the start and end of Ezekiel before age thirty.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-letter-53"],
+    "note": "Jerome, Letter 53 (New Advent): 'The beginning and ending of Ezekiel... are not studied by the Hebrews until they are thirty years old.'"
+  },
+  "content/books/ezekiel/reception.json#86ed1503e2": {
+    "sentence": "Walther Zimmerli wrote a large commentary in German, later put into English.",
+    "names": ["Zimmerli"],
+    "verdict": "ok",
+    "sources": ["wikipedia-book-of-ezekiel"],
+    "note": "Wikipedia, Book of Ezekiel: 'Walther Zimmerli's two-volume commentary appeared in German in 1969 and in English in 1979 and 1983'."
+  },
+  "content/books/ezekiel/reception.json#9788db6bfc": {
+    "sentence": "Jerome later called the four Gospel writers the true cherubim.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-letter-53"],
+    "note": "Letter 53: 'Matthew, Mark, Luke and John are the Lord's team of four, the true cherubim or store of knowledge.'"
+  },
+  "content/books/ezekiel/reception.json#996b2b121c": {
+    "sentence": "Irenaeus and Jerome",
+    "names": ["Irenaeus", "Jerome"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the entry's people; each claim about them is checked separately."
+  },
+  "content/books/ezekiel/reception.json#9d85f8a052": {
+    "sentence": "Cook finished in 2025.",
+    "names": ["Cook"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-book-of-ezekiel"],
+    "note": "Second half of the Greenberg sentence (the scan splits at 'L.'): Wikipedia, Book of Ezekiel says the Anchor Edition by Greenberg and Stephen L. Cook was 'recently completed in 2025'.",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia Book_of_Ezekiel: Anchor Edition by Greenberg and Stephen L. Cook 'recently completed in 2025'; its reference list also has Cook's Ezekiel 38-48 (Anchor Yale Bible). 'Cook finished the set in 2025' is a fair reading of the page, though Wikipedia says only 'completed', not by whom."
+    }
+  },
+  "content/books/ezekiel/reception.json#ab6f616e71": {
+    "sentence": "Ambrose of Milan",
+    "names": ["Ambrose"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading that is only a name; the claim under it is checked separately."
+  },
+  "content/books/ezekiel/reception.json#b806ab5fb1": {
+    "sentence": "Moshe Greenberg wrote Anchor Bible volumes on Ezekiel, a set Stephen L.",
+    "names": ["Greenberg"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-book-of-ezekiel", "wikipedia-moshe-greenberg"],
+    "note": "Wikipedia, Book of Ezekiel: 'the translation by Moshe Greenberg and Stephen L. Cook in the Anchor Edition of the Book of Ezekiel, recently completed in 2025'; Wikipedia, Moshe Greenberg: his commentaries on Ezekiel (1983, 1997). 'Wrote the Anchor Bible volumes' gave him the whole set; now 'wrote Anchor Bible volumes on Ezekiel, a set Stephen L. Cook finished in 2025.'",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia Book_of_Ezekiel: 'the translation by Moshe Greenberg and Stephen L. Cook in the Anchor Edition of the Book of Ezekiel, recently completed in 2025'. Wikipedia Moshe_Greenberg: 'Ezekiel in the Anchor Bible Series 3 volumes, 1983, 1997 (third volume was to be completed by Jacob Milgrom, who died 2010)'; commentary on Ezekiel (1983, 1997). Greenberg wrote Anchor Bible Ezekiel volumes: confirmed."
+    }
+  },
+  "content/books/ezekiel/reception.json#bd4bf0ee02": {
+    "sentence": "Rosamond Johnson, turns the valley of dry bones in chapter 37 into a song of bones joining up again.",
+    "names": ["Johnson"],
+    "verdict": "ok",
+    "sources": ["wikipedia-dem-bones"],
+    "note": "Wikipedia, Dem Bones: 'The lyrics are inspired by Ezekiel 37:1-14'; first recorded 1928."
+  },
+  "content/books/ezekiel/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading that is only a name; the claims under it are checked separately."
+  },
+  "content/books/ezekiel/reception.json#e8e17bf157": {
+    "sentence": "Irenaeus, writing against the Gnostics, tied the lion, calf, man and eagle to Christ's royal power, his priestly work, his coming as a man and the gift of the Spirit.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-3-11"],
+    "note": "Irenaeus, Against Heresies 3.11.8 (New Advent): lion 'symbolizing His effectual working, His leadership, and royal power'; calf 'His sacrificial and sacerdotal order'; man 'His advent as a human being'; eagle 'the gift of the Spirit'."
+  },
+  "content/books/ezekiel/reception.json#eca5de7aea": {
+    "sentence": "Maimonides",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-intro"],
+    "note": "Heading for the entry; the quote and claims are in the Guide, Part 3, Introduction (Sefaria API, Friedlander 1903)."
+  },
+  "content/books/ezekiel/reception.json#f03f7f925c": {
+    "sentence": "Maimonides, the great Jewish thinker, wrote The Guide for the Perplexed partly to explain the creation story and Ezekiel's chariot.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-intro"],
+    "note": "Guide 3, Introduction (Friedlander, Sefaria API): 'it is our primary object in this treatise to expound... the Biblical account of the Creation (Ma'aseh bereshit) and the description of the Divine Chariot (Ma'aseh Mercabah)'."
+  },
+  "content/books/ezekiel/reception.json#fc561521f6": {
+    "sentence": "His colleague Theodore Beza published the lectures and grieved that they stopped where they did, since in his view the hardest part of the book was still to come.",
+    "names": ["Beza"],
+    "verdict": "ok",
+    "sources": ["calvin-ezekiel-vol1"],
+    "note": "Beza's dedication (CCEL): 'his premature death prevented him from completing Ezekiel, which is the more to be lamented by the Church, because this Prophet, especially towards the last, is the most obscure of all'."
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "content/books/ephesians/book.json#1b8aabd36f": {
+    "sentence": "Some link it to the letter from Laodicea in Colossians 4:16, and Marcion called it the letter to the Laodiceans.",
+    "names": ["Marcion"],
+    "verdict": "fixed",
+    "sources": [
+      "tertullian-against-marcion-5",
+      "wikipedia-epistle-to-the-ephesians"
+    ],
+    "note": "Marcion claim had no source naming Marcion's title; added Tertullian, Against Marcion 5.17 to the position's sources: 'Marcion, however, was very desirous of giving it the new title (of Laodicean)'. Sentence unchanged.",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent Tertullian Against Marcion V.17: Marcion 'was very desirous of giving it the new title (of Laodicean)'; also Wikipedia Ephesians says Marcion's corpus called it Laodiceans. Sentence unchanged, source added."
+    }
+  },
+  "content/books/ephesians/book.json#1d2bd9401a": {
+    "sentence": "Church tradition, as Tertullian put it, held that the letter was sent to the Ephesians, and most later copies name Ephesus.",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["tertullian-against-marcion-5"],
+    "note": "New Advent, Against Marcion 5.17: 'We have it on the true tradition of the Church, that this epistle was sent to the Ephesians, not to the Laodiceans.'"
+  },
+  "content/books/ephesians/book.json#83ce51fba6": {
+    "sentence": "The letter says it is from Paul, and early writers such as Tertullian treated it as his.",
+    "names": ["Tertullian"],
+    "verdict": "fixed",
+    "sources": ["tertullian-against-marcion-5"],
+    "note": "Was 'Ignatius and Tertullian treated it as his'. Wikipedia says only that Ignatius knew and echoed Ephesians, and his own letter never names it as Paul's, so Ignatius is dropped. Tertullian, Against Marcion 5.17 (New Advent) treats the epistle as the apostle's, written to the Ephesians.",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent Tertullian Against Marcion V.17: true tradition says epistle sent to the Ephesians, treated as the apostle's. Ignatius clause removed (Wikipedia only says he knew/echoed it); no new error."
+    }
+  },
+  "content/books/ephesians/book.json#aebeb9e68c": {
+    "sentence": "Raymond Brown estimated that about 80% of critical scholars think Paul did not write it, and scholars such as Edgar Goodspeed and C.",
+    "names": ["Brown"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-epistle-to-the-ephesians",
+      "wikipedia-authorship-of-the-pauline-epistles"
+    ],
+    "note": "Wikipedia, Epistle to the Ephesians: 'Raymond E. Brown asserts that about 80% of critical scholarship judges that Paul did not write Ephesians'; Goodspeed and Mitton listed among those who think Paul improbable as author."
+  },
+  "content/books/ephesians/book.json#fa34ef0fe3": {
+    "sentence": "Mitton argued that its style is unlike Paul's.",
+    "names": ["Mitton"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-authorship-of-the-pauline-epistles",
+      "wikipedia-epistle-to-the-ephesians"
+    ],
+    "note": "Was 'Goodspeed and Mitton argued for a later follower'; the pages only list them as doubting Paul and say 'E. J. Goodspeed and C. L. Mitton argued the style was unlike Paul's other works' (Authorship of the Pauline epistles). Now says exactly that.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Authorship of the Pauline epistles: 'E. J. Goodspeed and C. L. Mitton argued the style was unlike Paul's other works'; Wikipedia Ephesians lists both as doubting Paul. Sentence now says exactly that."
+    }
+  },
+  "content/books/ephesians/ideas/every-spiritual-blessing.json#27e838fa5b": {
+    "sentence": "John Wesley preached that God's choosing follows his foreknowledge of who would believe.",
+    "names": ["Wesley"],
+    "verdict": "fixed",
+    "sources": ["wesley-sermon-predestination"],
+    "note": "Was 'Wesley preached against the Reformed view'; Sermon 58 is mild in tone and argues from foreknowledge. Now says what the sermon says: 'God foreknew those in every nation those who would believe', and predestination follows that (CCEL, Sermon 58 On Predestination).",
+    "verified": {
+      "ok": true,
+      "note": "Opened CCEL Wesley Sermon 58 On Predestination: 'God foreknew those in every nation those who would believe'; 'Whom he did foreknow, them he did predestinate'; 'all whom God has predestinated he foreknew'. Matches sentence."
+    }
+  },
+  "content/books/ephesians/ideas/one-body-and-many-gifts.json#746b3b4b5a": {
+    "sentence": "Albert Barnes read it this way.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-ephesians-4"],
+    "note": "Barnes on Eph 4:9 (BibleHub): 'The language used here will appropriately express his descent to earth... To the lowest state of humiliation.'"
+  },
+  "content/books/ephesians/ideas/one-body-and-many-gifts.json#a02efa9325": {
+    "sentence": "Ellicott's commentary called this the view of almost all ancient interpreters.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-ephesians-4"],
+    "note": "Ellicott on Eph 4:9 (BibleHub): the descent to the lower world is 'held by almost all ancient interpreters and most moderns'."
+  },
+  "content/books/ephesians/ideas/one-body-and-many-gifts.json#fae3c64d34": {
+    "sentence": "Hall Harris argued that the descent comes after the ascent: the risen Christ comes down in the Spirit at Pentecost to give gifts to his people.",
+    "names": ["Harris"],
+    "verdict": "ok",
+    "sources": ["harris-descent-of-christ"],
+    "note": "White Rose eTheses abstract, W. Hall Harris: descent of Christ 'as the Spirit who distributes gifts to his church subsequent to the ascent', linked with Pentecost and Psalm 68."
+  },
+  "content/books/ephesians/ideas/submit-to-one-another.json#3e7d129cf2": {
+    "sentence": "Defenders of slavery in the American South, such as the Baptist minister Thornton Stringfellow, cited Ephesians 6:5-9 to argue that the apostles allowed slavery to continue in the church.",
+    "names": ["Stringfellow"],
+    "verdict": "ok",
+    "sources": [
+      "stringfellow-scriptural-views",
+      "wikipedia-thornton-stringfellow"
+    ],
+    "note": "Stringfellow, Scriptural and Statistical Views (DocSouth): Paul 'ordains by letter' to the church at Ephesus subordination of servant and master, the institution 'to be perpetuated in the church'. Wikipedia: Baptist pastor in Virginia who used Christianity to advocate slavery."
+  },
+  "content/books/ephesians/ideas/submit-to-one-another.json#41d830eb50": {
+    "sentence": "John Chrysostom told husbands to love their wives even if they had to give their lives for them, and never once to raise a hand against them.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-20-ephesians"],
+    "note": "New Advent, Homily 20 on Ephesians: 'even if it shall be needful for you to give your life for her' and 'Let him never once lift his hand'."
+  },
+  "content/books/ephesians/ideas/submit-to-one-another.json#83113ec02e": {
+    "sentence": "Aristotle wrote about running a household as three pairs, each with a ruler and a ruled: husband and wife, father and children, master and slaves.",
+    "names": ["Aristotle"],
+    "verdict": "ok",
+    "sources": ["wikipedia-household-code"],
+    "note": "Wikipedia, Household code: Aristotle's Politics I 'structures household management around three dyads: master/slave, husband/wife, and father/child'."
+  },
+  "content/books/ephesians/ideas/submit-to-one-another.json#9f17e5eb3e": {
+    "sentence": "Opponents such as Albert Barnes argued that the passage treats slaves as people with souls and rights, warns masters that God shows no favoritism, and does not approve of slavery itself.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-ephesians-6"],
+    "note": "Barnes on Eph 6:5-9: slaves' souls answer to God, God has no 'respect of persons', 'Religion does not approve of slavery... the friend of human rights'."
+  },
+  "content/books/ephesians/ideas/submit-to-one-another.json#da437aa4e1": {
+    "sentence": "Opponents of slavery, such as the preacher Albert Barnes, answered that the same passage treats a slave as a person, not as property.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-ephesians-6"],
+    "note": "Barnes on Eph 6:9: 'a slave is not to be regarded as a chattel, or a thing, or as property. He is a man; a redeemed man'."
+  },
+  "content/books/ephesians/ideas/submit-to-one-another.json#dfe347cab9": {
+    "sentence": "Murray Vasser, a New Testament teacher, argues that the Greek verb in 5:21 is used of submitting to neighbors and brothers, not only to people in authority, and that the verse has traditionally been read as submission to everyone in the community.",
+    "names": ["Vasser"],
+    "verdict": "fixed",
+    "sources": ["vasser-mutual-submission"],
+    "note": "Was 'early Christians read the verse as submission to everyone'; Vasser (Christianity Today, 2024) says the verse has 'traditionally been understood to require mutual submission' and cites ancient uses of hypotasso among neighbors and brothers (Antiochus, Gregory of Nyssa, Macarius). Clause now says 'traditionally been read'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Christianity Today 2024 Vasser: assistant professor of NT; hypotasso used in all eight passages of submission to non-authority (neighbors, brothers); 'These words have traditionally been understood to require mutual submission, even among family members.' Clause now 'traditionally been read'."
+    }
+  },
+  "content/books/ephesians/reception.json#24422eeec5": {
+    "sentence": "The Baptist minister Thornton Stringfellow said it showed that the apostles let slavery go on in the church.",
+    "names": ["Stringfellow"],
+    "verdict": "ok",
+    "sources": [
+      "stringfellow-scriptural-views",
+      "wikipedia-thornton-stringfellow"
+    ],
+    "note": "Stringfellow (DocSouth) on Paul's letter to Ephesus: slavery recognized 'to be perpetuated in the church'; Wikipedia: Baptist minister."
+  },
+  "content/books/ephesians/reception.json#30004a0076": {
+    "sentence": "Tertullian, writing against him some sixty years later, said the church's tradition was that it went to Ephesus.",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["tertullian-against-marcion-5"],
+    "note": "Against Marcion 5.17: 'We have it on the true tradition of the Church, that this epistle was sent to the Ephesians'."
+  },
+  "content/books/ephesians/reception.json#30040a684c": {
+    "sentence": "On his way to die in Rome, Bishop Ignatius of Antioch wrote his own letter to the church at Ephesus.",
+    "names": ["Ignatius"],
+    "verdict": "ok",
+    "sources": [
+      "ignatius-to-the-ephesians",
+      "wikipedia-epistle-of-ignatius-to-the-ephesians"
+    ],
+    "note": "New Advent text is Ignatius' letter to the Ephesians; Wikipedia gives it as his letter to the church at Ephesus."
+  },
+  "content/books/ephesians/reception.json#3d0bbcbb3d": {
+    "sentence": "In his commentary, Calvin read the first three chapters as a hymn to God's grace, starting from God's free choice of his people before the world began.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-ephesians"],
+    "note": "CCEL Argument: first three chapters commend God's grace; 'Immediately after the salutation... he treats of God's free election'."
+  },
+  "content/books/ephesians/reception.json#517307e393": {
+    "sentence": "John Chrysostom",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-20-ephesians"],
+    "note": "Heading and quote attribution; 'You have seen the measure of obedience, hear also the measure of love' is in Homily 20 on Ephesians."
+  },
+  "content/books/ephesians/reception.json#7b9444df7b": {
+    "sentence": "The English poet Coleridge said Ephesians was written for the whole church, not just one city.",
+    "names": ["Coleridge"],
+    "verdict": "ok",
+    "sources": ["coleridge-table-talk"],
+    "note": "Table Talk 25 May 1830: 'evidently a catholic epistle, addressed to the whole of what might be called St. Paul's diocese'."
+  },
+  "content/books/ephesians/reception.json#8017e7f278": {
+    "sentence": "Albert Barnes",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-ephesians-6"],
+    "note": "Quote attribution; quoted words are in Barnes on Eph 6:9."
+  },
+  "content/books/ephesians/reception.json#92f0b161b1": {
+    "sentence": "Chrysostom preached a series of sermons on Ephesians.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-20-ephesians"],
+    "note": "New Advent page is Chrysostom's Homilies on Ephesians, Homily 20, one of a series."
+  },
+  "content/books/ephesians/reception.json#9ecba3e85a": {
+    "sentence": "Marcion and Tertullian",
+    "names": ["Tertullian"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the two people in the entry; each attribution below is checked."
+  },
+  "content/books/ephesians/reception.json#b9440704da": {
+    "sentence": "Samuel Taylor Coleridge",
+    "names": ["Coleridge"],
+    "verdict": "ok",
+    "sources": ["coleridge-table-talk"],
+    "note": "Heading and quote attribution; 'It is one of the divinest compositions of man' in Table Talk, 25 May 1830 (Gutenberg)."
+  },
+  "content/books/ephesians/reception.json#bb922af3f8": {
+    "sentence": "George Duffield wrote “Stand Up, Stand Up for Jesus” during a revival in Pennsylvania, from the dying words of his friend Dudley Tyng.",
+    "names": ["Duffield"],
+    "verdict": "ok",
+    "sources": ["wikipedia-stand-up-stand-up-for-jesus"],
+    "note": "Wikipedia: written by George Duffield Jr. in 1858, based on the dying words of Dudley Atkins Tyng; Duffield assisted Tyng in a revival in Pennsylvania."
+  },
+  "content/books/ephesians/reception.json#bdcb19b844": {
+    "sentence": "Tertullian",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["tertullian-against-marcion-5"],
+    "note": "Quote attribution; the quoted sentence is word for word in Against Marcion 5.17 (New Advent)."
+  },
+  "content/books/ephesians/reception.json#cb04bad8f4": {
+    "sentence": "Harold Hoehner counted commentaries from 1519 to 2001 and found that just over half still held that Paul wrote it.",
+    "names": ["Hoehner"],
+    "verdict": "ok",
+    "sources": ["wikipedia-epistle-to-the-ephesians"],
+    "note": "Wikipedia: Hoehner, surveying 279 commentaries 1519-2001, found 54% favored Pauline authorship."
+  },
+  "content/books/ephesians/reception.json#ccbc744182": {
+    "sentence": "The Presbyterian Albert Barnes said Paul gave masters duties that, if kept, would end slavery.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-ephesians-6"],
+    "note": "Barnes on Eph 6:9: Paul 'laid down principles which, if followed, would lead ultimately to universal freedom'."
+  },
+  "content/books/ephesians/reception.json#d196ad67b9": {
+    "sentence": "Thornton Stringfellow and Albert Barnes",
+    "names": ["Stringfellow", "Barnes"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading naming the two people in the entry; each attribution is checked separately."
+  },
+  "content/books/ephesians/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-ephesians"],
+    "note": "Heading and quote attribution; 'The first three chapters are chiefly occupied with commending the grace of God' is in Calvin's Argument (CCEL)."
+  },
+  "content/books/ephesians/reception.json#df384d16f2": {
+    "sentence": "Ignatius of Antioch",
+    "names": ["Ignatius"],
+    "verdict": "ok",
+    "sources": ["ignatius-to-the-ephesians"],
+    "note": "Heading name and quote attribution; quote 'who in all his Epistles makes mention of you in Christ Jesus' is in Ignatius, Ephesians 12 (New Advent)."
+  }
+}
