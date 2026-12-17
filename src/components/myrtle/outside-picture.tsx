@@ -18,7 +18,6 @@ export function OutsidePicture({
   sizes,
   aspect = "aspect-[4/3]",
   preload,
-  mat,
   className,
 }: {
   img: BookArtImage;
@@ -26,28 +25,15 @@ export function OutsidePicture({
   /** A Tailwind aspect class for the crop. */
   aspect?: string;
   preload?: boolean;
-  /**
-   * Show the whole picture on a sunken mat inside the frame instead of
-   * cropping it to fill: for a tall or small picture in a wide frame, so no
-   * face or inscription is cut off. Never drawn bigger than `max` (its own
-   * size in pixels), so a small photo isn't blown up.
-   */
-  mat?: { max?: { width?: number; height: number } };
   className?: string;
 }) {
   return (
     <figure className={className}>
-      <div
-        className={cn(
-          "relative w-full overflow-hidden rounded-md",
-          mat && "grid place-items-center bg-surface-sunken",
-          aspect,
-        )}
-      >
+      <div className={cn("relative w-full overflow-hidden rounded-md", aspect)}>
         <ArtSwap img={img}>
           {(pic, paired) => {
             const [fx, fy] = pic.focus ?? [0.5, 0.5];
-            const picture = (
+            return (
               <Image
                 src={pic.src}
                 alt={pic.alt}
@@ -56,26 +42,9 @@ export function OutsidePicture({
                 preload={preload && !paired}
                 fetchPriority={preload && !paired ? "high" : undefined}
                 loading={paired ? "lazy" : undefined}
-                style={
-                  mat
-                    ? undefined
-                    : { objectPosition: `${fx * 100}% ${fy * 100}%` }
-                }
-                className={mat ? "object-contain" : "object-cover"}
+                style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                className="object-cover"
               />
-            );
-            return mat ? (
-              <div
-                className="relative size-full"
-                style={{
-                  maxWidth: mat.max?.width,
-                  maxHeight: mat.max?.height,
-                }}
-              >
-                {picture}
-              </div>
-            ) : (
-              picture
             );
           }}
         </ArtSwap>

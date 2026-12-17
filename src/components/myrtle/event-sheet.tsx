@@ -12,7 +12,7 @@ import {
   SheetAtlas,
   type SheetAtlasPlace,
 } from "@/components/myrtle/sheet-atlas";
-import { ImageIcon, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import type { ReactNode } from "react";
 import { SheetRail, type RailGroup } from "@/components/myrtle/sheet-rail";
 import { todayLinks } from "@/components/myrtle/mention-entry";
@@ -25,6 +25,7 @@ import { erasDuring } from "@/lib/content/era-door";
 import { elsewhere, powerEvents } from "@/lib/content/elsewhere";
 import { ERAS, ERA_YEARS } from "@/lib/story";
 import { eventSheetByKey } from "@/lib/content/event-sheet";
+import type { WorldEvent } from "@/lib/content/schema";
 import { atlasPowerLinks } from "@/lib/content/power-links";
 import { isVisible } from "@/lib/content/load";
 import { getContent, sourcesById } from "@/lib/content/site-content";
@@ -110,62 +111,38 @@ function placesAround(
 }
 
 /**
- * A picture this wide for its height or wider fills the band; a 4:3 photo
- * cropped to 16:9 lost the top of Miltiades' helmet, so squarer ones sit
- * whole on the mat.
+ * The narrowest hero that still heads a sheet: it runs up to 48rem across,
+ * so anything less is blown up past soft. Under it the medallion stays.
  */
-const WIDE = 1.6;
-/** And this many pixels across at least, so it stays sharp at 48rem. */
-const SHARP = 1200;
-/** The medallion crop's longest side, the most a sheet without a hero shows it at. */
-const THUMB = 320;
+const MIN_HERO = 1000;
 
 /**
  * The event's picture heading its sheet (Rob 2026-12-16: "lets move the big
  * image to the top instead of a medallion, medallion looks weak on phones";
  * event sheets only, person and place sheets keep their medallions). Outside
- * media, so rounded and credited, as the path step's lead picture. A wide,
- * sharp picture fills a 16:9 band; a tall or small one sits whole on a mat
- * in the same band, never cropped through a face or blown up. With no
- * picture, a hatched slot holds the place.
+ * media, so rounded and credited, as the path step's lead picture. Always a
+ * full-width 16:9 crop, centred on the hero's checked focus so the subject
+ * stays in (round 3: "the full width image with a giant vertical image looks
+ * awful ... i think crop is safest"). A picture too small for the band, one
+ * no crop can keep the subject of (hero.fits false), or none, leaves the
+ * round medallion beside the title instead (null here).
  */
-function EventHero({
-  sheet,
-  event,
-}: NonNullable<ReturnType<typeof eventSheetByKey>>) {
-  const image = event.image;
-  if (!image)
-    return (
-      <figure>
-        <div className="art-placeholder grid aspect-[4/1] place-items-center rounded-md">
-          <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
-        </div>
-        <figcaption className="pt-2 type-ui-caption text-ink-muted">
-          A picture of this event is to come.
-        </figcaption>
-      </figure>
-    );
+function eventHero(event: WorldEvent): ReactNode {
+  const { image, hero } = event;
   // a hero made from a picture since replaced would wear the new one's credit
-  const hero = sheet.hero?.from === image.sourceUrl ? sheet.hero : undefined;
-  const band =
-    hero !== undefined &&
-    hero.width / hero.height >= WIDE &&
-    hero.width >= SHARP;
+  if (
+    !image ||
+    hero?.from !== image.sourceUrl ||
+    hero.width < MIN_HERO ||
+    hero.fits === false
+  )
+    return null;
   return (
     <OutsidePicture
-      img={hero ? { ...image, src: hero.src } : image}
+      img={{ ...image, src: hero.src, focus: hero.focus }}
       aspect="aspect-[16/9]"
       preload
       sizes="(min-width: 48rem) 48rem, 100vw"
-      mat={
-        band
-          ? undefined
-          : {
-              max: hero
-                ? { width: hero.width / 2, height: hero.height / 2 }
-                : { width: THUMB, height: THUMB },
-            }
-      }
     />
   );
 }
@@ -174,6 +151,7 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
   const found = eventSheetByKey(sheetKey);
   if (!found) return null;
   const { sheet, event } = found;
+  const hero = eventHero(event);
   const people = getContent().entities.filter(isVisible);
   const power = event.power
     ? people.find((x) => x.kind === "place" && x.id === event.power)
@@ -358,9 +336,9 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
       <div className="mt-6 xl:grid xl:grid-cols-[minmax(0,48rem)_14rem] xl:gap-16">
         <article className="min-w-0 max-w-3xl">
           <ReadingSurface>
-            <header>
-              <EventHero sheet={sheet} event={event} />
-              <div className="mt-6">
+            <header className={cn(!hero && "flex items-start gap-5")}>
+              {hero ?? <Thumb e={event} large />}
+              <div className={hero ? "mt-6" : "min-w-0 flex-1"}>
                 <p className="flex flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
                   <span className="inline-flex items-center gap-1.5">
                     <EventMark

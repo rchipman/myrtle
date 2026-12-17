@@ -800,6 +800,36 @@ export const WorldEvent = z.object({
    * hovered (scripts/assets/borders.ts).
    */
   realms: z.array(z.string().min(1)).optional(),
+  /**
+   * Its picture at full size, heading its sheet as a 16:9 crop (Rob
+   * 2026-12-16, round 3: "the image will need to be cropped ... i think crop
+   * is safest"): the image fetched from Commons by `npm run art:event-heroes`
+   * into public/art/world/large, with its size and the crop's focus.
+   */
+  hero: z
+    .object({
+      src: z.string().startsWith("/art/world/large/"),
+      width: z.number().int().positive(),
+      height: z.number().int().positive(),
+      /**
+       * The image's sourceUrl it was made from: a hero whose picture has
+       * since changed is not shown (its credit would be wrong).
+       */
+      from: z.string().url(),
+      /**
+       * Where the 16:9 crop centres, 0 to 1 across and down, so it keeps
+       * the subject: the Kadesh tablet's inscribed top, not its stand.
+       */
+      focus: z.tuple([z.number().min(0).max(1), z.number().min(0).max(1)]),
+      /** The focus was checked by eye on the contact sheet, not only guessed. */
+      checked: z.literal(true).optional(),
+      /**
+       * Checked by eye and no 16:9 crop keeps the subject (a standing statue,
+       * a coin): the medallion stays until a wider picture replaces it.
+       */
+      fits: z.literal(false).optional(),
+    })
+    .optional(),
   status: Status,
 });
 export type WorldEvent = z.infer<typeof WorldEvent>;
@@ -835,25 +865,6 @@ export const EventSheet = z.object({
   who: z.string().min(3).max(80),
   /** The five Ws row's Why, the Bible link in a line: "The empire that paid for the Temple". */
   why: z.string().min(5).max(80),
-  /**
-   * The event's picture at full size, heading the sheet (Rob 2026-12-16:
-   * "lets move the big image to the top instead of a medallion"): the
-   * world event's own image fetched whole from Commons by
-   * `npm run art:event-heroes`, with its size, so the page knows whether it
-   * runs as a wide band or sits whole on a mat. Its credit is the event's.
-   */
-  hero: z
-    .object({
-      src: z.string().startsWith("/art/world/large/"),
-      width: z.number().int().positive(),
-      height: z.number().int().positive(),
-      /**
-       * The event image's sourceUrl it was made from: a hero whose event
-       * picture has since changed is not shown (its credit would be wrong).
-       */
-      from: z.string().url(),
-    })
-    .optional(),
   sections: z.object({
     /** In short: what happened, in a sentence or two. */
     short: SheetParas(2),

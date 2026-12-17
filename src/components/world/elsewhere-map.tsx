@@ -429,15 +429,18 @@ function ReadMore({ e }: { e: ElsewhereEvent }) {
 export function Thumb({
   e,
   small,
+  large,
 }: {
   e: Pick<ElsewhereEvent, "image">;
   small?: boolean;
+  /** The head of its own sheet when its picture is too small for the hero band. */
+  large?: boolean;
 }) {
   return (
     <span
       className={cn(
         "relative block shrink-0 overflow-hidden rounded-full border border-rule bg-surface-sunken",
-        small ? "size-10" : "size-14",
+        large ? "size-28" : small ? "size-10" : "size-14",
       )}
     >
       {e.image && (
@@ -449,7 +452,7 @@ export function Thumb({
                 src={pic.src}
                 alt=""
                 fill
-                sizes={small ? "40px" : "56px"}
+                sizes={large ? "112px" : small ? "40px" : "56px"}
                 loading={paired ? "lazy" : undefined}
                 style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
                 className="object-cover"

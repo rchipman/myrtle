@@ -856,6 +856,20 @@ export function validate(
           );
         picture(file, `${at}.image`, e.image);
       }
+      if (e.hero) {
+        if (!fileExists(e.hero.src))
+          err(
+            file,
+            `${at}.hero.src`,
+            `hero "${e.hero.src}" not found under public/: npm run art:event-heroes -- ${e.id}`,
+          );
+        if (e.hero.from !== e.image?.sourceUrl)
+          warn(
+            file,
+            `${at}.hero.from`,
+            `made from another picture than the event's, so not shown: npm run art:event-heroes -- ${e.id}`,
+          );
+      }
     });
   }
 
