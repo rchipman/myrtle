@@ -54,7 +54,7 @@
     "check:design-pages": "node scripts/check/design-pages.mjs",
     "check:deps": "node scripts/tfl-kit/check-deps.mjs",
     "check:tests": "node scripts/tfl-kit/check-tests.mjs",
-    "check:path-pictures": "tsx scripts/check/path-pictures.ts"
+    "check:path-pictures": "tsx --conditions=react-server scripts/check/path-pictures.ts"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

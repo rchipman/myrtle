@@ -12,11 +12,17 @@
  *    picture with the band outlined, beside the band as a reader sees it, so
  *    a face cut off by the band shows at a glance.
  *
- * Usage: tsx scripts/check/path-pictures.ts [--sheet out.jpg [--only path/stop,...]]
+ * Swaps (the pictures shown when a reader hides nudity) count as pictures
+ * too, and go on the sheet. Idea pictures are the ones ideaPictures() shows,
+ * chapter and book fallbacks included.
+ *
+ * Usage: tsx --conditions=react-server scripts/check/path-pictures.ts [--sheet out.jpg [--only path/stop,...]]
  */
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
+import { visibleBooks, visibleIdeas } from "../../src/lib/content/site-content";
+import { ideaPictures } from "../../src/lib/idea-art";
 import { BAND, bandBox, distance } from "./band-crop";
 
 const ROOT = join(import.meta.dirname, "../..");
@@ -25,8 +31,19 @@ type Picture = {
   src: string;
   sourceUrl?: string;
   focus?: [number, number];
+  /** The stand-in shown when a reader hides artworks with nudity (ArtSwap). */
+  swap?: Picture;
 };
-type Stop = { path: string; id: string; ideas: string[]; picture: Picture };
+/** One picture a stop can show: its own, or its swap. */
+type Stop = {
+  path: string;
+  id: string;
+  ideas: string[];
+  picture: Picture;
+  swap?: true;
+};
+const at = (s: Stop) => `${s.path}/${s.id}`;
+const label = (s: Stop) => at(s) + (s.swap ? " (swap)" : "");
 
 const read = (p: string) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 
@@ -45,6 +62,17 @@ const stops: Stop[] = readdirSync(join(ROOT, "content/paths"))
                 ideas: s.ideas ?? [],
                 picture: s.picture,
               },
+              ...(s.picture.swap
+                ? [
+                    {
+                      path: path.id,
+                      id: s.id,
+                      ideas: s.ideas ?? [],
+                      picture: s.picture.swap,
+                      swap: true as const,
+                    },
+                  ]
+                : []),
             ]
           : [],
     );
@@ -61,50 +89,50 @@ const norm = (url: string) => {
 const keys = (p: { src: string; sourceUrl?: string }) =>
   [p.src, p.sourceUrl && norm(p.sourceUrl)].filter(Boolean) as string[];
 
-// Idea pages' pictures, by key, with the idea that shows each.
-const ideaArt = read("content/art/ideas.json").ideas as Record<
-  string,
-  { image?: { src: string; sourceUrl?: string } }[]
->;
+// Idea pages' pictures as readers see them (ideaPictures: the idea's own,
+// else its chapters' or its book's), by key, with the ideas that show each.
 const ideaUses = new Map<string, string[]>();
-for (const [idea, pages] of Object.entries(ideaArt))
-  for (const page of pages)
-    if (page.image)
-      for (const k of keys(page.image))
-        ideaUses.set(k, [...(ideaUses.get(k) ?? []), idea]);
+for (const book of visibleBooks())
+  for (const idea of visibleIdeas(book.id))
+    for (const slot of ideaPictures(book.id, idea.id, idea.whereToRead))
+      if (slot.image)
+        for (const k of keys(slot.image))
+          ideaUses.set(k, [
+            ...(ideaUses.get(k) ?? []),
+            `${book.id}/${idea.id}`,
+          ]);
 
 /** Stop and idea pairs that tell the same story (path-pictures-related.json). */
+type Pair = { idea: string; why: string };
 const RELATED = read("scripts/check/path-pictures-related.json") as Record<
   string,
-  { idea: string; why: string } | string
+  Pair | Pair[] | string
 >;
 const flagged = new Set<string>(); // "path/stop idea", reported once
 /** An idea page whose picture this stop may not share. */
 const clashes = (stop: Stop, idea: string) => {
-  const at = `${stop.path}/${stop.id}`;
-  const pair = RELATED[at];
+  const pairs = [RELATED[at(stop)] ?? []].flat();
   if (stop.ideas.includes(idea.split("/").pop()!)) return false;
-  if (typeof pair === "object" && pair.idea === idea) return false;
-  if (flagged.has(`${at} ${idea}`)) return false;
-  flagged.add(`${at} ${idea}`);
+  if (pairs.some((p) => typeof p === "object" && p.idea === idea)) return false;
+  if (flagged.has(`${label(stop)} ${idea}`)) return false;
+  flagged.add(`${label(stop)} ${idea}`);
   return true;
 };
 
 const problems: string[] = [];
 const seen = new Map<string, Stop>();
 for (const stop of stops) {
-  const at = `${stop.path}/${stop.id}`;
   for (const k of new Set(keys(stop.picture))) {
     const first = seen.get(k);
-    if (first && first !== stop)
+    if (!first) seen.set(k, stop);
+    else if (at(first) !== at(stop))
       problems.push(
-        `${at}: same picture as ${first.path}/${first.id} (${stop.picture.src})`,
+        `${label(stop)}: same picture as ${label(first)} (${stop.picture.src})`,
       );
-    else seen.set(k, stop);
     for (const idea of new Set(ideaUses.get(k)))
       if (clashes(stop, idea))
         problems.push(
-          `${at}: same picture as idea ${idea} (${stop.picture.src})`,
+          `${label(stop)}: same picture as idea ${idea} (${stop.picture.src})`,
         );
   }
 }
@@ -136,11 +164,12 @@ const stopHashes = await Promise.all(
 for (const [i, a] of stopHashes.entries())
   for (const b of stopHashes.slice(i + 1))
     if (
+      at(a.stop) !== at(b.stop) &&
       a.stop.picture.src !== b.stop.picture.src &&
       distance(a.hash, b.hash) <= NEAR
     )
       problems.push(
-        `${b.stop.path}/${b.stop.id}: looks like the picture on ${a.stop.path}/${a.stop.id} (${b.stop.picture.src})`,
+        `${label(b.stop)}: looks like the picture on ${label(a.stop)} (${b.stop.picture.src})`,
       );
 const stopSrcs = new Set(stops.map((s) => s.picture.src));
 const ideaFiles = [...ideaUses.keys()].filter(
@@ -158,7 +187,7 @@ for (const { stop, hash } of stopHashes)
       for (const name of ideaUses.get(idea.src)!)
         if (clashes(stop, name))
           problems.push(
-            `${stop.path}/${stop.id}: looks like idea ${name}'s ${idea.src} (${stop.picture.src})`,
+            `${label(stop)}: looks like idea ${name}'s ${idea.src} (${stop.picture.src})`,
           );
 
 const unique = [...new Set(problems)];
@@ -192,11 +221,11 @@ async function sheetPage(page: Stop[], from: number, out: string) {
     const band = await sharp(file).extract(box).resize(BW, TH).png().toBuffer();
     const x = (i % COLS) * cellW + 10;
     const y = Math.floor(i / COLS) * cellH + 10;
-    const name = `${from + i + 1}. ${stop.path}/${stop.id} [${stop.picture.focus ?? "0.5,0.5"}]`;
-    const label = Buffer.from(
+    const name = `${from + i + 1}. ${label(stop)} [${stop.picture.focus ?? "0.5,0.5"}]`;
+    const caption = Buffer.from(
       `<svg width="${cellW - 10}" height="${LABEL}"><text x="0" y="16" font-family="Helvetica" font-size="15" fill="#111">${name}</text></svg>`,
     );
-    tiles.push({ input: label, left: x, top: y });
+    tiles.push({ input: caption, left: x, top: y });
     tiles.push({ input: whole, left: x, top: y + LABEL });
     tiles.push({ input: band, left: x + WW + 10, top: y + LABEL });
   }
@@ -217,9 +246,7 @@ async function sheetPage(page: Stop[], from: number, out: string) {
  * `only`, just those stops (path/stop), to look again after a focus moves. */
 async function sheet(out: string, only?: string[]) {
   const PER = 12;
-  const list = only
-    ? stops.filter((s) => only.includes(`${s.path}/${s.id}`))
-    : stops;
+  const list = only ? stops.filter((s) => only.includes(at(s))) : stops;
   const base = out.replace(/\.jpe?g$/, "");
   for (let from = 0; from < list.length; from += PER)
     await sheetPage(
@@ -245,4 +272,6 @@ if (unique.length) {
   );
   process.exit(1);
 }
-console.log(`check:path-pictures: ${stops.length} stop pictures, no repeats.`);
+console.log(
+  `check:path-pictures: ${stops.length} stop pictures (${stops.filter((s) => s.swap).length} of them swaps), no repeats.`,
+);

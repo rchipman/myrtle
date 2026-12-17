@@ -1,5 +1,5 @@
 {
-  "$comment": "check:path-pictures fails when a path stop's picture is also on an idea page that isn't one of the stop's ideas. A pair here is the same story told twice (the idea quotes the stop's scene, or the stop retells the idea's), so the shared picture is a reader's cue, not a repeat. Key: path/stop; value: the idea (book/idea) and why. Add a pair only when the idea is about the stop's moment.",
+  "$comment": "check:path-pictures fails when a path stop's picture is also on an idea page that isn't one of the stop's ideas. A pair here is the same story told twice (the idea quotes the stop's scene, or the stop retells the idea's), so the shared picture is a reader's cue, not a repeat. Key: path/stop; value: the idea (book/idea) and why, or a list of them. Add a pair only when the idea is about the stop's moment.",
   "christmas/simeon-and-anna": {
     "idea": "isaiah/light-to-the-nations",
     "why": "Simeon's song in the temple quotes Isaiah's light to the nations"
@@ -12,10 +12,16 @@
     "idea": "acts/silver-or-gold",
     "why": "Peter's sermon after this healing names Jesus the prophet like Moses (Acts 3:22)"
   },
-  "jesus-in-the-old-testament/priest-and-king": {
-    "idea": "hebrews/a-priest-like-melchizedek",
-    "why": "both are about Melchizedek meeting Abram"
-  },
+  "jesus-in-the-old-testament/priest-and-king": [
+    {
+      "idea": "hebrews/a-priest-like-melchizedek",
+      "why": "both are about Melchizedek meeting Abram"
+    },
+    {
+      "idea": "genesis/lot-chooses-the-plain",
+      "why": "Lot's passages include Gen 14:12, his capture in the war after which Melchizedek meets Abram; the idea page falls back to Genesis 14's chapter picture"
+    }
+  ],
   "jesus-in-the-old-testament/immanuel-from-bethlehem": {
     "idea": "matthew/wise-men-and-a-star",
     "why": "Herod's scribes read Micah's Bethlehem prophecy to the wise men"

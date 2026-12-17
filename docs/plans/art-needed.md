@@ -490,13 +490,14 @@ Wanted:
 
 idea-art-gaps (2026-12-16) gave 547 of 748 key ideas two or more pictures
 from Commons. The rest had no openly licensed picture that fits without a
-stretch or a repeat, each named in its book's commit. Three still have none:
+stretch or a repeat, each named in its book's commit. Four still have none:
 
 | Idea | Moment wanted |
 | --- | --- |
 | jeremiah/flight-to-egypt | Jeremiah taken down to Tahpanhes with the remnant, hiding stones in the brickwork (Jer 43) |
 | joshua/the-altar-of-witness | The eastern tribes' great altar by the Jordan, and the delegation sent to them (Josh 22) |
 | judges/shibboleth | The Gileadites at the Jordan fords testing the Ephraimites' speech (Judg 12:5-6) |
+| genesis/lot-chooses-the-plain | Lot looking down on the well-watered Jordan plain and choosing it, Abram beside him (Gen 13:10-11). Until then the page falls back to Genesis 14's Melchizedek picture, which a path stop also shows |
 
 198 have one. To list them: for each book idea
 (content/books/<book>/ideas/<idea>.json), count the slots with an image
@@ -522,7 +523,7 @@ there has none. Beyond ideas share that file but are not counted here.
 | In the wilderness (Jesus in the OT 4; Num 21): Tissot, *The Brazen Serpent* (Moses' portrait still leads the stop) | public/art/chapters/num-21.webp |
 | The Day of Atonement (Jesus in the OT 5; Lev 16): Holman Hunt, *The Scapegoat* | public/art/chapters/lev-16.webp |
 | Melchizedek meets Abram (Jesus in the OT 9; Gen 14): Rubens, NGA, CC0 | public/art/chapters/gen-14.webp |
-| The suffering servant (Jesus in the OT 11): the Isaiah Scroll, reused from Isa 53 | public/art/chapters/isa-53.webp |
+| The suffering servant (Jesus in the OT 11): Geertgen tot Sint Jans, Man of Sorrows (was the Isaiah Scroll, which stays on Isa 53) | public/art/paths/the-suffering-servant.webp |
 | Jonah (Jesus in the OT 14; Jonah 2): Pieter Lastman, 1621 | public/art/chapters/jonah-2.webp |
 | The king on a donkey (Jesus in the OT 15; Matt 21): Giotto, Scrovegni, border trimmed (Jesus' portrait still leads the stop) | public/art/chapters/matt-21.webp |
 | The road to Emmaus (Jesus in the OT 16; Luke 24): Caravaggio, 1601 | public/art/chapters/luke-24.webp |
