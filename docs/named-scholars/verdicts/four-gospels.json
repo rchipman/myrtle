@@ -62,7 +62,11 @@
       "wikipedia-historical-reliability-of-the-gospels",
       "wikipedia-cleansing-of-the-temple"
     ],
-    "note": "Was: Plutarch also 'gave the sense of someone's words rather than the exact words', which neither page says of Plutarch. Now: moved events around, shortened them or pressed them together. Historical reliability page: Plutarch's methods include 'abridgements, chronological changes, and reordering events'; Cleansing of the Temple: 'chronological displacement and compression, with even reliable biographers like Plutarch displaying them'."
+    "note": "Was: Plutarch also 'gave the sense of someone's words rather than the exact words', which neither page says of Plutarch. Now: moved events around, shortened them or pressed them together. Historical reliability page: Plutarch's methods include 'abridgements, chronological changes, and reordering events'; Cleansing of the Temple: 'chronological displacement and compression, with even reliable biographers like Plutarch displaying them'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Historical reliability page: Kloppenborg compares Luke's editing of Mark to Plutarch's methods incl. abridgements, chronological changes, reordering events. Opened Cleansing of the Temple: 'chronological displacement and compression... even reliable biographers like Plutarch displaying them'. Line (moved, shortened, pressed together) is supported. Caveat: neighbouring sentence 'Readers then expected this' is not stated by either page (unchanged by the fix)."
+    }
   },
   "content/four-gospels.json#41136ad1fd": {
     "sentence": "Different groups kept different calendars, as Annie Jaubert and Colin Humphreys proposed.",
@@ -173,7 +177,11 @@
     "names": ["Plutarch"],
     "verdict": "fixed",
     "sources": ["wikipedia-cleansing-of-the-temple"],
-    "note": "Was: Plutarch 'often arranged events by theme rather than by date' and readers 'would not have been surprised', neither on the page. Now: biographers, even careful ones like Plutarch, sometimes moved events out of time order or pressed them together. Page: 'Ancient compositional practices involved such chronological displacement and compression, with even reliable biographers like Plutarch displaying them'."
+    "note": "Was: Plutarch 'often arranged events by theme rather than by date' and readers 'would not have been surprised', neither on the page. Now: biographers, even careful ones like Plutarch, sometimes moved events out of time order or pressed them together. Page: 'Ancient compositional practices involved such chronological displacement and compression, with even reliable biographers like Plutarch displaying them'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Cleansing of the Temple: 'chronological displacement and compression, with even reliable biographers like Plutarch displaying them'; Keener (the 'such as Craig Keener' who) is said to hold John deliberately placed a single cleansing at the start. Line says biographers incl. careful Plutarch moved events out of order or pressed them together; supported, no error added."
+    }
   },
   "content/four-gospels.json#d3b9c4e07c": {
     "sentence": "Augustine wrote that the evangelists may use different words with the same meaning, and that this is not falsehood.",
@@ -191,7 +199,11 @@
       "wikipedia-cleansing-of-the-temple",
       "wikipedia-michael-licona"
     ],
-    "note": "Historical reliability page names Burridge (gospels share family resemblance with bioi) and Keener (gospels are ancient biographies); Licona appeared only in its citations, so added Wikipedia Michael Licona: his book explains Gospel differences by the compositional practices of Greco-Roman biographies."
+    "note": "Historical reliability page names Burridge (gospels share family resemblance with bioi) and Keener (gospels are ancient biographies); Licona appeared only in its citations, so added Wikipedia Michael Licona: his book explains Gospel differences by the compositional practices of Greco-Roman biographies.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Historical reliability of the Gospels: Burridge found family resemblance with ten bioi; Keener argues gospels are ancient biographies. Opened Wikipedia Michael Licona: his book describes Gospel differences in terms of compositional practices of Greco-Roman biographies. All three named scholars tie to the ancient-biography view; no error added."
+    }
   },
   "content/four-gospels.json#e52a2eac97": {
     "sentence": "Augustine, and many readers and scholars since",
@@ -208,7 +220,11 @@
       "augustine-harmony-of-the-gospels-2-21",
       "wikipedia-de-consensu-evangelistarum"
     ],
-    "note": "The cited Gospel harmony page gives only 'in the 5th century'; added Wikipedia De consensu evangelistarum, which names Augustine's Harmony of the Gospels and says it was written 'around 400 AD'."
+    "note": "The cited Gospel harmony page gives only 'in the 5th century'; added Wikipedia De consensu evangelistarum, which names Augustine's Harmony of the Gospels and says it was written 'around 400 AD'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia De consensu evangelistarum: 'a book by the Christian philosopher Augustine of Hippo' and 'written around 400 AD'. Opened New Advent 2.21 (Augustine, Harmony II.21): evangelists recall in the order God suggested. Line says Augustine wrote Harmony about AD 400; no error added."
+    }
   },
   "content/four-gospels.json#ed55aff399": {
     "sentence": "Augustine, and scholars who read the Gospels as ancient biography",
