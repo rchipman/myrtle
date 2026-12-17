@@ -1,0 +1,652 @@
+{
+  "content/paths/bethel.json#7a0ff7d332": {
+    "sentence": "Most scholars place Bethel at Beitin, a village a few kilometres northeast of Ramallah; a few, such as David Livingston, argue for nearby el-Bireh.",
+    "names": ["Livingston"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bethel", "livingston-bethel-ai-1970"],
+    "note": "Opened Bethel: most scholars identify it with Beitin, 5 km northeast of Ramallah; minority view of Livingston and Bimson for al-Bireh. Livingston 1970 on biblearchaeology.org argues Bireh is Bethel."
+  },
+  "content/paths/bethel.json#9dea7fb955": {
+    "sentence": "Joshua 7:2 places a town called Beth-aven near Ai, east of Bethel, and Bryant Wood argues it was a separate settlement, though he grants Hosea gives no clue to its location.",
+    "names": ["Wood"],
+    "verdict": "ok",
+    "sources": ["wood-beth-aven-1999"],
+    "note": "Wood, Beth Aven: A Scholarly Conundrum: Ai, Beth Aven and Bethel a triad of settlements, east per Joshua 7:2; on Hosea \"No locational information is given in these verses\"."
+  },
+  "content/paths/bethel.json#a814805ca0": {
+    "sentence": "Eusebius and Jerome placed Bethel about twelve Roman miles north of Jerusalem.",
+    "names": ["Jerome", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bethel"],
+    "note": "Opened Bethel: Eusebius and Jerome describe Bethel as a small village 12 Roman miles north of Jerusalem."
+  },
+  "content/paths/bethel.json#b8f9e80543": {
+    "sentence": "Edward Robinson identified Bethel with the village of Beitin, about 5 km northeast of Ramallah, in his Biblical Researches in Palestine, and most scholars have followed him; Albright and Kelso excavated there.",
+    "names": ["Robinson"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-bethel"],
+    "note": "Was: Robinson identified it \"in the 1830s\" and Albright and Kelso \"followed him\"; Bethel page gives no date for the identification (Biblical Researches 1838-1852) and says only that Albright and Kelso excavated Beitin. Now: in his Biblical Researches in Palestine, most scholars follow; Albright and Kelso excavated there.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-bethel: Robinson among earliest proponents of Beitin, 5 km NE of Ramallah, cited Biblical Researches in Palestine; widely identified by most scholars; Albright and Kelso excavated Beitin 1934. No date left in the line."
+    }
+  },
+  "content/paths/bethel.json#dfa09f4344": {
+    "sentence": "David Livingston and John Bimson argue that Bethel was at el-Bireh, nearer the twelfth Roman mile from Jerusalem where Eusebius placed it; others have rejected the proposal.",
+    "names": ["Eusebius", "Livingston"],
+    "verdict": "ok",
+    "sources": ["livingston-bethel-ai-1970", "wikipedia-bethel"],
+    "note": "Livingston 1970 (biblearchaeology.org): Bireh is Bethel; the Eusebius-Jerome twelfth milestone falls near or in Bireh. Bethel page: minority view of Livingston and Bimson for al-Bireh, rejected by Jules Francis Gomes."
+  },
+  "content/paths/christmas.json#53bfe68c02": {
+    "sentence": "David Roberts and Louis Haghe, Bethlehem, April 6th 1839, lithograph, 1843.",
+    "names": ["Roberts"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Picture credit naming the artists of a lithograph, not a view."
+  },
+  "content/paths/christmas.json#c9b2527b6f": {
+    "sentence": "The Christmas Story",
+    "names": ["Story"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Path title; \"Story\" is a common word."
+  },
+  "content/paths/easter-week.json#272ed044e4": {
+    "sentence": "Many scholars favor Friday 7 April AD 30; Rainer Riesner says this seems to be the majority view.",
+    "names": ["Riesner"],
+    "verdict": "ok",
+    "sources": ["wikipedia-crucifixion-of-jesus"],
+    "note": "Opened Crucifixion of Jesus: Riesner says the fourteenth of Nisan (7 April) of AD 30 is apparently the majority view; scholars agree the crucifixion was on a Friday."
+  },
+  "content/paths/easter-week.json#5af7714985": {
+    "sentence": "An ancient town about 160 stadia from Jerusalem, matching some manuscripts and favored by early writers such as Eusebius and Jerome.",
+    "names": ["Eusebius", "Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-emmaus"],
+    "note": "Opened Emmaus: Nicopolis c. 160 stadia from Jerusalem, several manuscripts read 160; Eusebius first named Nicopolis as Emmaus, Jerome implied a church there."
+  },
+  "content/paths/easter-week.json#76da4ab8d2": {
+    "sentence": "Proposed in the 1800s and popular with some Protestants; archaeologist Gabriel Barkay dates the tomb there to the 700s or 600s BC, so it would not have been new.",
+    "names": ["Barkay"],
+    "verdict": "ok",
+    "sources": ["wikipedia-garden-tomb"],
+    "note": "Opened Garden Tomb: proposed as Jesus tomb from 1867, popular with Protestants; Gabriel Barkay dates it to the 8th to 7th centuries BCE, far too old to be Jesus tomb."
+  },
+  "content/paths/elijah.json#01bec5d8e2": {
+    "sentence": "A winery cut into the bedrock at the foot of Tel Jezreel has been found; excavator Norma Franklin argues it fits the biblical account of Naboth's vineyard.",
+    "names": ["Franklin"],
+    "verdict": "ok",
+    "sources": ["wikipedia-tel-jezreel"],
+    "note": "Opened Tel Jezreel: winery installation carved into bedrock at the foot of the hill; Norma Franklin links it to Naboth vineyard."
+  },
+  "content/paths/elijah.json#33e0ecab42": {
+    "sentence": "The traditional site, named by Origen and by Cyril of Jerusalem and Jerome in the 4th century.",
+    "names": ["Origen", "Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mount-of-transfiguration", "wikipedia-mount-tabor"],
+    "note": "Opened Mount of Transfiguration: Origen 3rd century; also mentioned by Cyril of Jerusalem and Jerome in the 4th century."
+  },
+  "content/paths/elijah.json#8a55ec19e9": {
+    "sentence": "Marjo Korpel argued that the damaged seal once read belonging to Jezebel; some scholars point to its size and royal symbols.",
+    "names": ["Korpel"],
+    "verdict": "fixed",
+    "sources": ["bas-where-is-jezebel", "wikipedia-jezebel"],
+    "note": "Was: Korpel pointed to the seal size and royal symbols; BAS page names Korpel reading yzbl (Jezebel) but not those arguments, and Wikipedia gives size and royal motifs to \"some scholars\". Now: Korpel reads Jezebel; some scholars point to size and royal symbols.",
+    "verified": {
+      "ok": true,
+      "note": "Opened bas-where-is-jezebel: Korpel reads the seal as yzbl (Jezebel), Byrne disputes. Opened wikipedia-jezebel: damaged inscription could once read belonging to Jezebel; some scholars cite size and intricacy for royal use; seal includes motifs of Egyptian and Israelite royalty (motifs stated by the article, not attributed to scholars, a mild compression)."
+    }
+  },
+  "content/paths/elijah.json#c1665afed7": {
+    "sentence": "The New Testament does not name the mountain; Origen first named Mount Tabor in the 3rd century, and others propose Mount Hermon.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mount-of-transfiguration", "wikipedia-mount-tabor"],
+    "note": "Opened Mount of Transfiguration: NT does not identify the mountain; earliest identification as Tabor by Origen in the 3rd century; Mount Hermon proposed by others."
+  },
+  "content/paths/how-we-got-the-bible.json#7d6b6f6713": {
+    "sentence": "Chester Beatty Library, Dublin",
+    "names": ["Chester"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Picture credit: the Chester Beatty Library, a museum."
+  },
+  "content/paths/line-of-david.json#13009affd6": {
+    "sentence": "Others, such as Wolter Rose and Greg Goswell, find no claim of kingship in it.",
+    "names": ["Goswell"],
+    "verdict": "ok",
+    "sources": ["goswell-fate-of-zerubbabel-2010", "wikipedia-zerubbabel"],
+    "note": "Goswell 2010 (Biblica): election terms and the seal do not assign Zerubbabel a royal identity; Goswell cites Rose agreeing. Wikipedia Zerubbabel: Rose, the imagery does not claim Zerubbabel will be king."
+  },
+  "content/paths/line-of-david.json#272ed044e4": {
+    "sentence": "Many scholars favor Friday 7 April AD 30; Rainer Riesner says this seems to be the majority view.",
+    "names": ["Riesner"],
+    "verdict": "ok",
+    "sources": ["wikipedia-crucifixion-of-jesus"],
+    "note": "Opened Crucifixion of Jesus: Riesner says the fourteenth of Nisan (7 April) of AD 30 is apparently the majority view; scholars agree the crucifixion was on a Friday."
+  },
+  "content/paths/line-of-david.json#83fe21cac2": {
+    "sentence": "Caesar Augustus decreed a census of the whole empire, and everyone went to his own town to register.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Caesar Augustus is the emperor in the Luke 2 story, not a scholar."
+  },
+  "content/paths/line-of-david.json#9723cd8b31": {
+    "sentence": "Each list is shaped to make a point about Jesus; Raymond Brown says they tell us nothing certain about his grandparents.",
+    "names": ["Brown"],
+    "verdict": "ok",
+    "sources": ["wikipedia-genealogy-of-jesus"],
+    "note": "Opened Genealogy of Jesus: Raymond Brown, they tell us nothing certain about his grandparents; modern scholarship sees the lists as theological constructs."
+  },
+  "content/paths/line-of-david.json#b196df532f": {
+    "sentence": "Caesar Augustus ordered a registration of the whole Roman world, and each went to his own town.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Caesar Augustus is the emperor in the Luke 2 story, not a scholar."
+  },
+  "content/paths/line-of-david.json#f62df88223": {
+    "sentence": "Joseph had a legal father and a natural father, as Julius Africanus proposed and Eusebius accepted.",
+    "names": ["Africanus", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-genealogy-of-jesus"],
+    "note": "Opened Genealogy of Jesus: Africanus, levirate marriage, Jacob natural and Eli legal father of Joseph; Eusebius affirmed the interpretation of Africanus."
+  },
+  "content/paths/narration/christmas.json#19112cfb6c": {
+    "sentence": "Caesar Augustus orders a census of the Roman world.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Caesar Augustus is the emperor in the Luke 2 story, not a scholar."
+  },
+  "content/paths/narration/christmas.json#5d29e7c0ae": {
+    "sentence": "In the temple in Jerusalem, a devout old man named Simeon takes the infant Jesus in his arms.",
+    "names": ["Simeon"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Simeon is a Bible figure (Luke 2)."
+  },
+  "content/paths/narration/christmas.json#9af38913b0": {
+    "sentence": "In a shaft of light, Simeon holds the baby, Anna raises her hands behind him, and Mary and Joseph kneel close by.",
+    "names": ["Simeon"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Simeon is a Bible figure (Luke 2); picture description."
+  },
+  "content/paths/narration/christmas.json#cc32edb3f6": {
+    "sentence": "A decree has gone out from Caesar Augustus in Rome, and everyone must register in their own town.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Caesar Augustus is the emperor in the Luke 2 story, not a scholar."
+  },
+  "content/paths/narration/how-we-got-the-bible.json#c28d905ec9": {
+    "sentence": "An early bishop named Papias said that Mark wrote down what Peter remembered.",
+    "names": ["Papias"],
+    "verdict": "ok",
+    "sources": ["wikipedia-papias", "eusebius-church-history-3"],
+    "note": "Opened Papias of Hierapolis: Bishop of Hierapolis; Papias, quoting John the Elder, says Mark as Peter interpreter wrote down what he recalled. Eusebius HE 3.39 (New Advent): Mark wrote down accurately whatever he remembered."
+  },
+  "content/paths/narration/how-we-got-the-bible.json#cb4a7284c0": {
+    "sentence": "It is winter, and King Jehoiakim sits beside a fire while an official named Jehudi reads him the scroll.",
+    "names": ["Jehudi"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Jehudi is a Bible figure (Jeremiah 36)."
+  },
+  "content/paths/narration/line-of-david.json#57363aaecc": {
+    "sentence": "Young King Josiah has been clearing the land of idols and repairing the temple.",
+    "names": ["Young"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "\"Young\" is an adjective; King Josiah is a Bible figure."
+  },
+  "content/paths/narration/line-of-david.json#ea3e3a5cd4": {
+    "sentence": "Caesar Augustus has ordered a registration of the whole Roman world, and each person must go to his own town.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Caesar Augustus is the emperor in the Luke 2 story, not a scholar."
+  },
+  "content/paths/narration/pauls-journeys.json#5247b70da5": {
+    "sentence": "Some mocked, but Dionysius, Damaris and others believed.",
+    "names": ["Dionysius"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Dionysius and Damaris are Bible figures (Acts 17)."
+  },
+  "content/paths/narration/the-parables.json#c302d950d3": {
+    "sentence": "About a third of Jesus' recorded teaching comes in parables, short stories from farms, homes and markets.",
+    "names": ["Jesus'"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Jesus is the Bible figure; plain line about the parables."
+  },
+  "content/paths/narration/whole-story.json#1682222849": {
+    "sentence": "Caesar Augustus has ordered a census, and everyone must go to their own town to be registered.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Caesar Augustus is the emperor in the Luke 2 story, not a scholar."
+  },
+  "content/paths/narration/whole-story.json#2e7581efdc": {
+    "sentence": "Young King Solomon has gone to Gibeon, a great place of worship, to offer sacrifices.",
+    "names": ["Young"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "\"Young\" is an adjective; King Solomon is a Bible figure."
+  },
+  "content/paths/narration/whole-story.json#7711ffff5b": {
+    "sentence": "What God wants is justice rolling on like a river, words Martin Luther King Junior made famous again.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-i-have-a-dream"],
+    "note": "Opened I Have a Dream: the speech alludes to Amos 5:24, \"But let justice roll down like water\"."
+  },
+  "content/paths/pauls-journeys.json#0a2256258d": {
+    "sentence": "Ephesus was the leading city of the Roman province of Asia, which Augustus had made its capital.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Augustus as a ruler in a plain history line about Ephesus."
+  },
+  "content/paths/pauls-journeys.json#11c353615e": {
+    "sentence": "The Holy Spirit set apart Barnabas and Saul; with John as helper they sailed to Cyprus and went through the island to Paphos, where the proconsul Sergius Paulus believed.",
+    "names": ["Paulus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Sergius Paulus, Barnabas and Saul are Bible figures (Acts 13)."
+  },
+  "content/paths/pauls-journeys.json#1c3fd5d8a8": {
+    "sentence": "Augustus made Ephesus the capital of proconsular Asia, and its theater held about 24,000 to 25,000 people.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Augustus as a ruler in a plain history line, covered by wikipedia-ephesus."
+  },
+  "content/paths/pauls-journeys.json#47caed51d5": {
+    "sentence": "Galatia became a Roman province under Augustus.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Augustus as a ruler in a plain history line, covered by wikipedia-galatia."
+  },
+  "content/paths/pauls-journeys.json#50923df3dd": {
+    "sentence": "Inland from Perga, the roads climbed into the hills of Galatia, a Roman province since the days of Augustus.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Augustus as a ruler in a plain history line about Galatia, not a view."
+  },
+  "content/paths/pauls-journeys.json#738fc08031": {
+    "sentence": "The Gallio inscription, a letter of Claudius dated AD 52, is an important marker for the chronology of Paul's life.",
+    "names": ["Claudius"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Claudius as the author of an inscribed letter: a plain history line covered by wikipedia-gallio-inscription, not a view."
+  },
+  "content/paths/pauls-journeys.json#81d1d304ec": {
+    "sentence": "Some point to 1 Clement, which says Paul reached the farthest bounds of the West, and to a later list that mentions a journey to Spain.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["wikipedia-paul-the-apostle", "clement-1-clement-5"],
+    "note": "Opened Paul the Apostle: 1 Clement says Paul reached the farthest bounds of the West; the Muratorian fragment mentions his departure when he journeyed to Spain. 1 Clement 5 on New Advent: extreme limit of the west."
+  },
+  "content/paths/peter.json#06f8cd4b82": {
+    "sentence": "Clement of Rome writes that Peter suffered martyrdom; Eusebius records that Peter was crucified at Rome under Nero, and early tradition places it at the time of the great fire of 64.",
+    "names": ["Eusebius", "Clement"],
+    "verdict": "ok",
+    "sources": [
+      "clement-1-clement-5",
+      "eusebius-church-history-2",
+      "wikipedia-saint-peter"
+    ],
+    "note": "1 Clement 5 (New Advent): Peter suffered martyrdom; Eusebius HE 2.25: Peter crucified under Nero at Rome; Saint Peter page: tradition places it at the Great Fire of 64."
+  },
+  "content/paths/peter.json#3fbb900dc6": {
+    "sentence": "The New Testament does not name the mountain; the earliest identification with Mount Tabor is by Origen in the 3rd century, and some prefer Mount Hermon.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mount-of-transfiguration"],
+    "note": "Opened Mount of Transfiguration: NT does not identify the mountain; earliest identification as Tabor is by Origen in the 3rd century; Hermon proposed by Lightfoot and Fuller."
+  },
+  "content/paths/peter.json#59a660dbb2": {
+    "sentence": "Mount Tabor in Lower Galilee, where Christians since Origen in the third century have placed the mountain.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mount-of-transfiguration"],
+    "note": "Opened Mount of Transfiguration: earliest identification as Tabor by Origen in the 3rd century, the traditional site since."
+  },
+  "content/paths/the-ark.json#10a74f9af3": {
+    "sentence": "Kathleen Kenyon, digging in 1952 to 1958, dated the destruction to the end of the Middle Bronze Age; radiocarbon dates put it in the late 1600s or the 1500s BC.",
+    "names": ["Kenyon"],
+    "verdict": "ok",
+    "sources": ["wood-jericho-bar-1990", "wikipedia-tell-es-sultan"],
+    "note": "Wood 1990 on biblearchaeology.org: Kenyon dug 1952 to 1958 and dated the destruction to the end of the Middle Bronze Age, about 1550. Tell es-Sultan: City IV destruction layer radiocarbon dated 1617 to 1530 BCE."
+  },
+  "content/paths/the-ark.json#41ad8509d9": {
+    "sentence": "Albright, and later Rodger Young, chose 587 BC.",
+    "names": ["Young"],
+    "verdict": "ok",
+    "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+    "note": "Opened Siege of Jerusalem (587 BC): Albright dated the fall to 587 BC; in 2004 Rodger Young identified 587 BC."
+  },
+  "content/paths/the-ark.json#91540db665": {
+    "sentence": "Lorenzo Nigro's team reports that the site was lived in during the Late Bronze Age, though later building removed almost all of it, and he holds that the Bible's writers used Jericho's ruins to support their story.",
+    "names": ["Nigro"],
+    "verdict": "ok",
+    "sources": ["nigro-tell-es-sultan-2016"],
+    "note": "Nigro 2016 PDF (NEA 79:1, text extracted): site occupied in the Late Bronze Age, scanty remains almost fully removed by later settlements; \"Jericho impressive ruins were exploited by Biblical authors in an attempt to validate the historicity of their narration.\""
+  },
+  "content/paths/the-ark.json#91dd2bbf8e": {
+    "sentence": "Bryant Wood has defended a date near that.",
+    "names": ["Wood"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bryant-wood"],
+    "note": "Opened Bryant G. Wood: Wood revived Garstang date, City IV destroyed about 1400 BC."
+  },
+  "content/paths/the-jordan.json#09b3ba4e04": {
+    "sentence": "Damieh, whose name seems related to Adam, lies upstream where collapses of the Jordan's steep banks have dammed the river: in 1927 a landslide in the Jericho earthquake stopped it for about 22.5 hours, and al-Nuwayri reports a damming near Damieh in AD 1266.",
+    "names": ["Nuwayri"],
+    "verdict": "ok",
+    "sources": ["williams-geology-of-the-exodus"],
+    "note": "Williams, Geology of the Exodus: Damieh seems etymologically similar to Adam; 1927 landslide dam, river dry 22.5 hours; al-Nuwayri reported a bank collapse damming near Damieh in 1266."
+  },
+  "content/paths/the-jordan.json#22a130e00c": {
+    "sentence": "Al-Maghtas, about seven miles north of the Dead Sea on the east bank, has a Byzantine church complex, chapels and plastered pools, and was added to UNESCO's World Heritage List in 2015 as Baptism Site “Bethany beyond the Jordan”.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "\"Baptism Site\" is part of a UNESCO site name, not a person."
+  },
+  "content/paths/the-jordan.json#478e44b488": {
+    "sentence": "Lot saw that the whole plain of the Jordan was well watered like the garden of the LORD, chose it, and pitched his tent toward Sodom.",
+    "names": ["Lot"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Lot is a Bible figure (Genesis 13)."
+  },
+  "content/paths/the-jordan.json#5240421ba6": {
+    "sentence": "Lot sees the well-watered plain",
+    "names": ["Lot"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Lot is a Bible figure (Genesis 13); session title."
+  },
+  "content/paths/the-jordan.json#da3308f34a": {
+    "sentence": "Early Christian tradition linked Tell el-Kharrar, called Elijah's Hill, on the east bank near the Bethany beyond the Jordan baptism site, to Elijah's ascent.",
+    "names": ["Hill"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "\"Elijah's Hill\" is a place name."
+  },
+  "content/paths/the-parables.json#1bb69672ff": {
+    "sentence": "Martin Luther King Jr. described it in his last speech in 1968.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-good-samaritan"],
+    "note": "Opened Good Samaritan: the day before his assassination, King described the road in his April 3, 1968 speech I have been to the Mountaintop."
+  },
+  "content/paths/the-parables.json#7b4c20cbb4": {
+    "sentence": "About a third of Jesus' recorded teaching comes in parables, short stories drawn from farms, homes and markets.",
+    "names": ["Jesus'"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Jesus is the Bible figure; plain line about the parables."
+  },
+  "content/paths/the-parables.json#82baa4ecaa": {
+    "sentence": "Arland Hultgren reads it as saying God saves by grace, not by worthiness; the Catholic Encyclopedia calls it one of the hardest parables to work out.",
+    "names": ["Hultgren"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-parable-of-the-workers-in-the-vineyard",
+      "barry-parables-cathen"
+    ],
+    "note": "Workers in the Vineyard page: Hultgren, God saves by grace, not by our worthiness. Catholic Encyclopedia, Parables (Barry, 1911): one of the hardest to work out."
+  },
+  "content/paths/the-parables.json#a4e55f6e9c": {
+    "sentence": "Jerome and others view it as an actual event; the Catholic Encyclopedia of 1911 says it has no hidden meaning and so does not strictly fit the definition of a parable.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-rich-man-and-lazarus", "barry-parables-cathen"],
+    "note": "Rich man and Lazarus page: St. Jerome and others view the story as an actual event. Catholic Encyclopedia 1911: appears to have no concealed meaning and would not fulfil the definition of a parable."
+  },
+  "content/paths/the-parables.json#b15671eaec": {
+    "sentence": "William Herzog reads the third servant as a whistle-blower punished for telling the truth.",
+    "names": ["Herzog"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-talents-or-minas"],
+    "note": "Opened Talents or minas: William Herzog II reads the third servant as a whistle-blower punished for unmasking the master."
+  },
+  "content/paths/the-parables.json#c2616b4cff": {
+    "sentence": "Bernard Jackson notes that Jewish sources give no support to that reading.",
+    "names": ["Jackson"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-prodigal-son"],
+    "note": "Opened Prodigal Son: Bernard Jackson, Jewish sources give no support to the idea that the prodigal wishes his father dead."
+  },
+  "content/paths/the-parables.json#d5a63f05a4": {
+    "sentence": "Parables make up approximately one third of Jesus' recorded teachings; the word can translate the Hebrew mashal.",
+    "names": ["Jesus'"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Jesus is the Bible figure; plain line about the parables."
+  },
+  "content/paths/the-parables.json#e37ffb4338": {
+    "sentence": "The road from Jerusalem to Jericho was notorious for its danger, and Martin Luther King Jr. described it in his 1968 speech \"I've Been to the Mountaintop\".",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parable-of-the-good-samaritan"],
+    "note": "Opened Good Samaritan: King in I have been to the Mountaintop (1968) called the road dangerous, conducive for ambushing."
+  },
+  "content/paths/whole-story.json#05219dbe8b": {
+    "sentence": "Bart Ehrman rejects the empty tomb as history, and Geza Vermes did not read it literally.",
+    "names": ["Ehrman"],
+    "verdict": "ok",
+    "sources": ["wikipedia-empty-tomb"],
+    "note": "Opened Empty tomb: Ehrman rejects the empty tomb story as historical; Vermes rejects the literal interpretation."
+  },
+  "content/paths/whole-story.json#08242ddc7e": {
+    "sentence": "Israel Finkelstein's low chronology sees a small, chiefdom-like kingdom centered on Judah.",
+    "names": ["Finkelstein"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-united-monarchy", "wikipedia-israel-finkelstein"],
+    "note": "Sentence kept; source fixed: wikipedia-low-chronology is a disambiguation page that says nothing of it, replaced by United monarchy page: Finkelstein model, tribal chiefdom over a small polity in Judah; Finkelstein page on his low chronology.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-united-monarchy: Finkelstein model is a tribal chiefdom over a small polity in Judah. Opened wikipedia-israel-finkelstein: low chronology, David and Solomon ruled a small territory in the southern highlands (page itself does not say chiefdom; the united-monarchy page does)."
+    }
+  },
+  "content/paths/whole-story.json#11edb9bd55": {
+    "sentence": "Maurice Casey argued the women fit a long Jewish tradition of heroines, and Ehrman later dropped that argument.",
+    "names": ["Casey", "Ehrman"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mary-magdalene"],
+    "note": "Mary Magdalene page: Casey, the women are heroines in line with a long Jewish tradition; Ehrman (2014) rejects his earlier argument."
+  },
+  "content/paths/whole-story.json#1309323e9c": {
+    "sentence": "Banias, at Caesarea Philippi, lies at the foot of Mount Hermon by a spring; its cave held shrines to Pan, and Herod built a temple to Augustus at the site; Philip founded Caesarea Philippi there.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Augustus as the dedicatee of a temple in a plain history line, covered by wikipedia-banias."
+  },
+  "content/paths/whole-story.json#13128bf692": {
+    "sentence": "Many scholars accept a kingdom of David and Solomon but think its size and wealth are exaggerated; Finkelstein sees a small polity.",
+    "names": ["Finkelstein"],
+    "verdict": "ok",
+    "sources": ["wikipedia-united-monarchy", "wikipedia-israel-finkelstein"],
+    "note": "United monarchy page: majority accept a polity of David and Solomon on a more modest scale, opulence an exaggeration; Finkelstein, small polity in Judah."
+  },
+  "content/paths/whole-story.json#265bdcd734": {
+    "sentence": "Ten generations run from Shem to Abram; Terah takes the family from Ur toward Canaan and settles in Haran; God calls Abram, later renamed Abraham, to go on to Canaan.",
+    "names": ["Terah"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Shem, Terah and Abram are Bible figures (Genesis 11 to 12)."
+  },
+  "content/paths/whole-story.json#272ed044e4": {
+    "sentence": "Many scholars favor Friday 7 April AD 30; Rainer Riesner says this seems to be the majority view.",
+    "names": ["Riesner"],
+    "verdict": "ok",
+    "sources": ["wikipedia-crucifixion-of-jesus"],
+    "note": "Opened Crucifixion of Jesus: Riesner says the fourteenth of Nisan (7 April) of AD 30 is apparently the majority view; scholars agree the crucifixion was on a Friday."
+  },
+  "content/paths/whole-story.json#302e02d4cb": {
+    "sentence": "Ehrman wrote in 2006 that women were seen as unreliable witnesses, and Allison sees women as first witnesses as a sign the story was not made up.",
+    "names": ["Ehrman", "Allison"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mary-magdalene", "wikipedia-empty-tomb"],
+    "note": "Mary Magdalene page: Ehrman (2006) women regarded as unreliable witnesses. Empty tomb page: Allison, women as first witnesses, once suspect, confirms the truth of the story."
+  },
+  "content/paths/whole-story.json#41a7402c78": {
+    "sentence": "Its cave held shrines to the Greek god Pan, and Herod had built a temple to Augustus nearby.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Augustus as the dedicatee of a temple in a plain history line about Banias."
+  },
+  "content/paths/whole-story.json#56e444b6e1": {
+    "sentence": "Jesus is born in the days of Herod the king, while Caesar Augustus rules.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Herod and Caesar Augustus are rulers in the Luke and Matthew story, not scholars."
+  },
+  "content/paths/whole-story.json#7159baa2f6": {
+    "sentence": "Staatsgalerie Stuttgart",
+    "names": ["Stuttgart"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Picture credit: Staatsgalerie Stuttgart, a museum."
+  },
+  "content/paths/whole-story.json#7891e55677": {
+    "sentence": "The word may mean a room in a private home; Carlson argues it means a place to stay too small for a birth.",
+    "names": ["Carlson"],
+    "verdict": "ok",
+    "sources": ["carlson-kataluma-2010"],
+    "note": "Carlson 2010 NTS abstract: katalyma generic place to stay; a marital chamber too small for giving birth."
+  },
+  "content/paths/whole-story.json#90ccd64974": {
+    "sentence": "History",
+    "names": ["History"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Position label \"History\", a common word."
+  },
+  "content/paths/whole-story.json#951538de61": {
+    "sentence": "Others, among them a rabbi in the Talmud and Maimonides, read Job as a story told in an old setting.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-guide-3-22", "wikipedia-book-of-job"],
+    "note": "Guide 3.22 (Sefaria API text): Job a fiction; some of our Sages stated Job never existed. Book of Job page: Maimonides declared his story a parable."
+  },
+  "content/paths/whole-story.json#97c32674dc": {
+    "sentence": "Pietro Perugino, Christ Handing the Keys to Saint Peter, 1481 to 1482.",
+    "names": ["Keys"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Picture credit naming a painting; \"Keys\" is a common word."
+  },
+  "content/paths/whole-story.json#9d4a358b1b": {
+    "sentence": "The seven churches were in Greek-speaking cities of Anatolia, in what is now Turkey.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a place."
+  },
+  "content/paths/whole-story.json#a159cd438c": {
+    "sentence": "Herod the Great built Caesarea with a large harbor and named it for Caesar Augustus; it became the seat of the Roman governors of Judea.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Herod and Augustus as rulers in a plain history line, covered by wikipedia-caesarea-maritima."
+  },
+  "content/paths/whole-story.json#a94ba71bc6": {
+    "sentence": "For every step of it, take The Christmas Story path.",
+    "names": ["Story"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Names the path \"The Christmas Story\"; \"Story\" is a common word."
+  },
+  "content/paths/whole-story.json#a98d7827ff": {
+    "sentence": "William Dever finds a united monarchy in tenth-century remains and calls Judah then an early state; Amihai Mazar calls David's kingdom a tribal state.",
+    "names": ["Mazar", "Dever"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-united-monarchy"],
+    "note": "Was: Dever and Mazar keep major building in the 10th century, cited to their own pages, which do not say it. Now from United monarchy page: Dever, copious tenth-century evidence of a united monarchy, Judah an early inchoate state; Mazar, a tribal state.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-united-monarchy: Dever cites copious tenth-century evidence of a united monarchy; 2021 calls 10th-century Judah an early inchoate state (line drops 'inchoate', acceptable); Amihai Mazar, tribal state."
+    }
+  },
+  "content/paths/whole-story.json#afdcc09f99": {
+    "sentence": "Eusebius describes a persecution of Christians under Domitian.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "Eusebius HE 3.17 (New Advent): Domitian the second that stirred up a persecution against us."
+  },
+  "content/paths/whole-story.json#d8fce08fb5": {
+    "sentence": "John Garstang dug at Jericho in the 1930s and dated its fallen walls to about 1400 BC; Bryant Wood later argued for that date again.",
+    "names": ["Wood"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bryant-wood"],
+    "note": "Opened Bryant G. Wood: Garstang excavated 1930 to 1936 and dated the destruction to about 1400 BC; Wood revived that date."
+  },
+  "content/paths/whole-story.json#e679f0f280": {
+    "sentence": "The Whole Story",
+    "names": ["Story"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Path title; \"Story\" is a common word."
+  },
+  "content/paths/whole-story.json#eb95ba9149": {
+    "sentence": "Eilat Mazar dated the Large Stone Structure to about 1000 BC, and Amihai Mazar calls David's kingdom a tribal state of the 10th century.",
+    "names": ["Mazar"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-large-stone-structure", "wikipedia-united-monarchy"],
+    "note": "Was: Amihai Mazar keeps much building in the 10th century, cited to his Wikipedia page, which does not say it. Now: Mazar calls David kingdom a tribal state of the 10th century; United monarchy page: Mazar chronology from the early 10th century, \"tribal state\". Large Stone Structure: Eilat Mazar, around 1000 BCE.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-large-stone-structure: Eilat Mazar, pottery and radiocarbon point to around 1000 BCE. Opened wikipedia-united-monarchy: Amihai Mazar chronology from early 10th century, described David's kingdom as a tribal state (2014 essay)."
+    }
+  },
+  "content/paths/whole-story.json#f75ae25c41": {
+    "sentence": "Wright and Dale Allison argue the tomb was found empty.",
+    "names": ["Wright"],
+    "verdict": "ok",
+    "sources": ["wikipedia-empty-tomb"],
+    "note": "Opened Empty tomb: Wright argues for the reality of the empty tomb; Allison argues for an empty tomb followed by visions."
+  },
+  "content/paths/women-of-the-bible.json#272ed044e4": {
+    "sentence": "Many scholars favor Friday 7 April AD 30; Rainer Riesner says this seems to be the majority view.",
+    "names": ["Riesner"],
+    "verdict": "ok",
+    "sources": ["wikipedia-crucifixion-of-jesus"],
+    "note": "Opened Crucifixion of Jesus: Riesner says the fourteenth of Nisan (7 April) of AD 30 is apparently the majority view; scholars agree the crucifixion was on a Friday."
+  },
+  "content/paths/women-of-the-bible.json#3c965523cc": {
+    "sentence": "Many scholars read it as a novella set in a real court, pointing among other things to Herodotus naming Xerxes' queen as Amestris.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-book-of-esther", "wikipedia-vashti"],
+    "note": "Book of Esther page: most scholars see a novella; Herodotus names Queen Amestris. Vashti page: Xerxes queen Amestris per Herodotus."
+  },
+  "content/paths/women-of-the-bible.json#5ec288078c": {
+    "sentence": "Some scholars read it as history, while many read it as a story set in a real court, noting that the Greek historian Herodotus names Xerxes' queen as Amestris.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-book-of-esther", "wikipedia-vashti"],
+    "note": "Book of Esther page: Herodotus names only Queen Amestris; most scholars see a novella; Longman and Dillard read it as history. Vashti: Xerxes queen was Amestris."
+  },
+  "content/paths/women-of-the-bible.json#9af8975be4": {
+    "sentence": "Scholars such as Tremper Longman, Raymond Dillard and Joyce Baldwin read Esther as historical narrative.",
+    "names": ["Dillard"],
+    "verdict": "ok",
+    "sources": ["wikipedia-book-of-esther"],
+    "note": "Book of Esther page: Longman and Dillard, should be read as a historical narrative; Baldwin sees the book as true and historically accurate."
+  }
+}
