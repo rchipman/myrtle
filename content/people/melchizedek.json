@@ -34,12 +34,247 @@
       "certainty": "consensus",
       "refs": ["Ps 76:2"],
       "sources": ["wikipedia-melchizedek"]
+    },
+    {
+      "text": "Hebrews explains his name as “king of righteousness” and “king of Salem” as “king of peace.”",
+      "certainty": "scripture",
+      "refs": ["Heb 7:2"],
+      "section": "role"
+    },
+    {
+      "text": "Some scholars read the name as “my king is Zedek,” naming a god, but most read it as “king of righteousness.”",
+      "certainty": "debated",
+      "sources": ["wikipedia-melchizedek"],
+      "section": "role",
+      "positions": [
+        {
+          "label": "King of righteousness",
+          "text": "Most scholars take ṣedeq as the word for righteousness, as Hebrews 7:2 does.",
+          "sources": ["wikipedia-melchizedek"]
+        },
+        {
+          "label": "My king is Zedek",
+          "text": "Some, among them Robert R. Cargill, read Zedek as the name of a god worshipped in Jerusalem before Israel.",
+          "sources": ["wikipedia-melchizedek"]
+        }
+      ]
+    },
+    {
+      "text": "Genesis gives Melchizedek no parents or family line, and Hebrews makes a point of it.",
+      "certainty": "scripture",
+      "refs": ["Gen 14:18", "Heb 7:3"],
+      "section": "family"
+    },
+    {
+      "text": "Melchizedek met Abram after Abram had rescued his relative Lot and defeated Chedorlaomer and his allies.",
+      "certainty": "scripture",
+      "refs": ["Gen 14:14-18"],
+      "section": "story"
+    },
+    {
+      "text": "Scholars disagree about whether Genesis 14:18-20 was part of the story from the start.",
+      "certainty": "debated",
+      "sources": ["wikipedia-melchizedek"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "A later insertion",
+          "text": "Hermann Gunkel and others have noted that the verses break into the meeting with the king of Sodom. Joseph Blenkinsopp suggested they were added, perhaps to support the priests of the Second Temple.",
+          "sources": ["wikipedia-melchizedek"]
+        },
+        {
+          "label": "Part of the story",
+          "text": "Others read the scene as it stands, and there is no agreement on when or why it would have been added.",
+          "sources": ["wikipedia-melchizedek"]
+        }
+      ]
+    },
+    {
+      "text": "Hebrews argues that Melchizedek is greater than the priests of Levi, because Abraham gave him a tenth and he blessed Abraham.",
+      "certainty": "scripture",
+      "refs": ["Heb 7:4-10"],
+      "section": "later"
+    },
+    {
+      "text": "Readers have long disagreed about who Melchizedek was.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-melchizedek",
+        "wikipedia-11q13",
+        "talmud-nedarim-32b"
+      ],
+      "section": "later",
+      "positions": [
+        {
+          "label": "A real king and priest",
+          "text": "Josephus treated him as a real king of Salem. Many Protestant readers, following Luther, see a historical man whose story is a pattern pointing to Christ.",
+          "sources": ["josephus-antiquities-1", "wikipedia-melchizedek"]
+        },
+        {
+          "label": "An appearance of Christ",
+          "text": "Some Christians have held that he was Christ himself appearing before his birth. Tremper Longman reports this as a popular view.",
+          "sources": ["wikipedia-melchizedek"]
+        },
+        {
+          "label": "Shem, son of Noah",
+          "text": "The rabbis identified him with Shem, in the Targum, Genesis Rabbah and the Talmud.",
+          "sources": ["wikipedia-melchizedek", "talmud-nedarim-32b"]
+        },
+        {
+          "label": "A heavenly figure",
+          "text": "The Qumran scroll 11Q13 pictures him as a heavenly judge who brings release and atonement at the end of days.",
+          "sources": ["wikipedia-11q13", "wikipedia-melchizedek"]
+        }
+      ]
+    },
+    {
+      "text": "Genesis records no death for Melchizedek. Hebrews says “it is affirmed that he lives on.”",
+      "certainty": "scripture",
+      "refs": ["Heb 7:3", "Heb 7:8"],
+      "section": "end"
+    },
+    {
+      "text": "Salem is usually read as Jerusalem, but the Samaritan Pentateuch reads the word differently and Samaritan tradition places Salem near Mount Gerizim.",
+      "certainty": "debated",
+      "sources": ["wikipedia-melchizedek"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Jerusalem",
+          "text": "Psalm 76:2 pairs Salem with Zion, Joshua 10:1 names a later king of Jerusalem, Adoni-zedek, with a similar name, and Josephus says Salem was afterward called Jerusalem.",
+          "sources": ["wikipedia-melchizedek", "josephus-antiquities-1"]
+        },
+        {
+          "label": "Near Mount Gerizim",
+          "text": "The Samaritan Pentateuch has a different word here, and Samaritan tradition places a Salem on the slopes of Mount Gerizim. William F. Albright thought the Samaritan reading was the original.",
+          "sources": ["wikipedia-melchizedek"]
+        }
+      ]
+    },
+    {
+      "text": "A Jewish work of about the first century AD, 2 Enoch, tells of his wondrous birth to the wife of Noah's brother Nir, and of his being taken to Eden before the Flood.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-melchizedek"],
+      "section": "outside"
+    },
+    {
+      "text": "The Roman Canon of the Mass names Melchizedek's offering, and the Roman Martyrology remembers him on August 26.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-melchizedek"],
+      "section": "later"
+    },
+    {
+      "text": "A sixth-century mosaic in San Vitale, Ravenna, shows Abel and Melchizedek making their offerings, and Juan Antonio de Frías y Escalante painted Abraham and Melchizedek in 1668.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-basilica-of-san-vitale", "wikipedia-melchizedek"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Gen 14:18-20", "Ps 110:4", "Heb 7:1-17"],
-    "people": ["abraham", "jesus"],
-    "places": ["jerusalem"]
+    "passages": [
+      "Gen 14:17-24",
+      "Ps 110:4",
+      "Ps 76:2",
+      "Heb 5:5-10",
+      "Heb 6:19-20",
+      "Heb 7:1-28"
+    ],
+    "people": ["abraham", "jesus", "adoni-zedek", "aaron", "david"],
+    "places": ["jerusalem", "sodom", "mount-gerizim", "dan"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Melchizedek was king of Salem and “priest of God Most High” (Genesis 14:18). He appears for three verses, when Abram came home from a battle. He brought out bread and wine, blessed Abram, and Abram gave him a tenth of everything. Then he is gone. Later, Psalm 110 promises a king who is “a priest forever in the order of Melchizedek” (Psalm 110:4), and the letter to the Hebrews reads that promise as about Jesus (Hebrews 5:6; 7:1-17).[^wikipedia-melchizedek]"
+      ],
+      "when-where": [
+        "Genesis sets the meeting in the days of Abram, for whom there is no agreed date. It took place in “the Valley of Shaveh (that is, the King's Valley)” (Genesis 14:17), the same name given to the place where Absalom later set up his pillar (2 Samuel 18:18).",
+        "Salem is usually read as Jerusalem. Psalm 76:2 sets the two names side by side: “His tent is in Salem, His dwelling place in Zion,” and Josephus wrote that “they afterward called Salem Jerusalem.”[^josephus-antiquities-1] The Samaritan Pentateuch reads the word differently, and Samaritan tradition puts Salem near Mount Gerizim instead, so the place is disputed.[^wikipedia-melchizedek]"
+      ],
+      "family": [
+        "Genesis names no father, mother, wife or children for Melchizedek. Hebrews turns that silence into a point: he is “without father or mother or genealogy” and has no “beginning of days or end of life” (Hebrews 7:3).",
+        "Later Jewish teachers filled the gap. The rabbis said he was Shem, son of Noah, and the book called 2 Enoch tells of a wondrous birth to the wife of Noah's brother Nir.[^wikipedia-melchizedek]"
+      ],
+      "role": [
+        "He held two offices at once: king of Salem and “priest of God Most High” (Genesis 14:18). In Israel's law, priests came from the tribe of Levi and kings in David's line from Judah, so this pairing stands out to Psalm 110 and to Hebrews (Hebrews 7:13-14).",
+        "Hebrews explains his titles: “his name means ‘king of righteousness.’ Then also, ‘king of Salem’ means ‘king of peace’” (Hebrews 7:2). The name is usually read as “king of righteousness,” but some scholars read it as “my king is Zedek,” naming a god, so the meaning is disputed.[^wikipedia-melchizedek]"
+      ],
+      "story": [
+        "Four kings had raided the cities of the plain and carried off Abram's relative Lot. Abram took 318 trained men, routed them by night and brought back Lot, the people and the goods (Genesis 14:14-16).",
+        "As Abram returned, the king of Sodom came out to meet him. Then “Melchizedek king of Salem brought out bread and wine” (Genesis 14:18). He blessed Abram, and Abram gave him a tenth of everything (Genesis 14:19-20). Josephus adds that he fed Abram's army “in an hospitable manner” and gave them plenty.[^josephus-antiquities-1]",
+        "The king of Sodom offered Abram the goods, but Abram refused even “a thread, or a strap of a sandal” (Genesis 14:23). He had sworn to “the LORD God Most High, Creator of heaven and earth” (Genesis 14:22), using the very words of Melchizedek's blessing. Some scholars think verses 18-20 were added to the story later, since they break into the meeting with the king of Sodom; others disagree, and the question is disputed.[^wikipedia-melchizedek]"
+      ],
+      "words": [
+        "His only words in the Bible are a blessing: “Blessed be Abram by God Most High, Creator of heaven and earth, and blessed be God Most High, who has delivered your enemies into your hand” (Genesis 14:19-20).",
+        "The blessing points two ways. It blesses Abram, and it blesses God for the victory, giving the credit for the battle to God and not to Abram's men."
+      ],
+      "character": [
+        "Genesis says little about him, but what it shows is generous. He came out to meet a tired army with bread and wine, and his first words were a blessing (Genesis 14:18-19).",
+        "He was a priest of the true God outside Abram's family, and Abram treated him as one, giving him a tenth (Genesis 14:20). Hebrews draws from this that he was the greater of the two, since “the lesser is blessed by the greater” (Hebrews 7:7)."
+      ],
+      "end": [
+        "Genesis tells nothing of his death. Hebrews notes that in his case “it is affirmed that he lives on” (Hebrews 7:8), and uses the silence as a picture of a priest who “remains a priest for all time” (Hebrews 7:3)."
+      ],
+      "later": [
+        "Psalm 110, “A Psalm of David,” brings him back: “The LORD has sworn and will not change His mind: ‘You are a priest forever in the order of Melchizedek’” (Psalm 110:4). Whom the psalm means is itself read in different ways.[^wikipedia-melchizedek]",
+        "Hebrews builds a long argument on him. Jesus came from Judah, “a tribe as to which Moses said nothing about priests” (Hebrews 7:14), so he could not serve in Aaron's line. Instead he is a priest “in the order of Melchizedek,” appointed with an oath and by “the power of an indestructible life” (Hebrews 7:11-21).",
+        "Christians have long seen his bread and wine as a picture of the Lord's Supper, as Clement of Alexandria did, and the Roman Canon of the Mass still names his offering. The Roman Martyrology remembers him on August 26, and Eastern churches among the forefathers before Christmas.[^wikipedia-melchizedek] The rabbis said he was Shem, and one Talmud passage says the priesthood was given to Abraham's line because Melchizedek blessed Abram before he blessed God.[^talmud-nedarim-32b]"
+      ],
+      "outside": [
+        "No inscription or record from his own time names Melchizedek. Josephus, in the first century AD, called him a priest and said Salem became Jerusalem.[^josephus-antiquities-1] Philo of Alexandria read him as a picture of reason, God's priest.[^philo-allegorical-interpretation-3]",
+        "Among the Dead Sea Scrolls, a text from Qumran Cave 11, 11Q13, copied about 100 BC, pictures Melchizedek as a heavenly judge who proclaims release and atonement at the end of days.[^wikipedia-11q13] The Genesis Apocryphon retells the meeting with Abram.[^wikipedia-genesis-apocryphon]"
+      ],
+      "art": [
+        "In San Vitale in Ravenna, a sixth-century mosaic shows the offerings of Abel and Melchizedek side by side.[^wikipedia-basilica-of-san-vitale] Juan Antonio de Frías y Escalante painted “Abraham and Melchizedek” in 1668.[^wikipedia-melchizedek]"
+      ],
+      "questions": [
+        "Melchizedek was a priest of God Most High outside Abram's family. What does it suggest that God had a priest in Canaan before Abram's people had any?",
+        "His blessing thanks God for Abram's victory. Why might that matter just before Abram refused the king of Sodom's goods?",
+        "Hebrews builds a whole argument on what Genesis leaves out. What do you make of reading a story's silences?"
+      ]
+    },
+    "hover": {
+      "role": "King of Salem, priest of God",
+      "when-where": "Salem, in Abraham's day",
+      "story": "Blessed Abram with bread and wine"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "A tenth",
+          "label": "of the spoils that Abram gave him",
+          "source": "josephus-antiquities-1"
+        }
+      ],
+      "later": [
+        {
+          "value": "Aug 26",
+          "label": "his day in the Roman Martyrology",
+          "source": "wikipedia-melchizedek"
+        }
+      ],
+      "outside": [
+        {
+          "value": "About 100 BC",
+          "label": "when the Qumran Melchizedek scroll was copied",
+          "source": "wikipedia-11q13"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "Was Salem Jerusalem? Psalm 76:2 and Josephus say so, but the Samaritan Pentateuch reads the word differently, and Samaritan tradition places Salem near Mount Gerizim.[^wikipedia-melchizedek]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "Outside Genesis 14 and Psalm 110, Melchizedek is named only in Hebrews, where the writer returns to him again and again in chapters 5 to 7.[^wikipedia-melchizedek]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "In the Qumran scroll 11Q13, Melchizedek is called elohim, a word used for God or for heavenly beings, and he leads the judgment at the end of days.[^wikipedia-11q13]"
+      }
+    }
+  }
 }
