@@ -10432,10 +10432,13 @@
       "title": "Nero sends soldiers up the Nile",
       "type": "trade",
       "year": {
-        "from": 66,
+        "from": 61,
         "to": 66,
-        "certainty": "consensus",
-        "sources": ["wikipedia-kingdom-of-kush"]
+        "certainty": "debated",
+        "sources": [
+          "wikipedia-neros-exploration-of-the-nile",
+          "wikipedia-kingdom-of-kush"
+        ]
       },
       "about": true,
       "region": "Nubia and South Sudan",
@@ -10447,7 +10450,7 @@
         "confidence": "approximate"
       },
       "claim": {
-        "text": "In about the year 66, Nero sent two centurions up the Nile through Kush. Seneca says they went to find the source of the river; Pliny says they were planning an attack.",
+        "text": "Some time between about 61 and 66, Nero sent two centurions up the Nile through Kush. Seneca says they went to find the source of the river; Pliny says they were planning an attack.",
         "certainty": "debated",
         "sources": ["wikipedia-kingdom-of-kush"],
         "positions": [
@@ -11546,11 +11549,27 @@
         "confidence": "approximate"
       },
       "claim": {
-        "text": "The emperor Vespasian began the great amphitheater in Rome around 72, and his son Titus finished it in 80. Its building was paid for with the treasure taken from the Jewish Temple after Jerusalem fell in 70.",
-        "certainty": "consensus",
-        "sources": ["wikipedia-colosseum"]
+        "text": "The emperor Vespasian began the great amphitheater in Rome around 72, and his son Titus finished it in 80. Many have held it was paid for with the treasure taken from the Jewish Temple after Jerusalem fell in 70, but the one piece of evidence, a rebuilt inscription, is now in question.",
+        "certainty": "debated",
+        "sources": [
+          "wikipedia-colosseum",
+          "judaism-rome-colosseum-inscription",
+          "gizmodo-colosseum-inscription-2026"
+        ],
+        "positions": [
+          {
+            "label": "Temple spoils",
+            "text": "Géza Alföldy rebuilt a lost inscription saying Vespasian built the amphitheater from the spoils of war, which he linked to Jerusalem.",
+            "sources": ["judaism-rome-colosseum-inscription"]
+          },
+          {
+            "label": "Not proven",
+            "text": "A 2026 Warwick study argues the inscription may mark Domitian's later work instead, though Alföldy may still be right.",
+            "sources": ["gizmodo-colosseum-inscription-2026"]
+          }
+        ]
       },
-      "detail": "It could hold somewhere between 50,000 and 80,000 people, who came to watch gladiator fights, animal hunts and shows. The Temple Paul's man of lawlessness was to sit in was gone. Its riches had built Rome's most famous arena.",
+      "detail": "It could hold somewhere between 50,000 and 80,000 people, who came to watch gladiator fights, animal hunts and shows. It was opened by Titus, the general who had taken Jerusalem ten years before.",
       "status": "draft",
       "image": {
         "alt": "The tall curved wall of the Colosseum, with rows of arches, rising behind the ruins of the Roman Forum.",
