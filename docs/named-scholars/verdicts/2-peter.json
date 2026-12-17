@@ -1,9 +1,13 @@
 {
   "content/books/2-peter/book.json#05ae62e780": {
     "sentence": "Jerome suggested that Peter used a different secretary for each letter, which would explain why the Greek differs.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-second-epistle-of-peter"],
+    "sources": [
+      "wikipedia-second-epistle-of-peter"
+    ],
     "note": "Wiki: different amanuenses, as first suggested by Jerome (Letter 120, not the 392 De viris). Dropped 'in 392'",
     "verified": {
       "ok": true,
@@ -12,16 +16,24 @@
   },
   "content/books/2-peter/book.json#3921f06408": {
     "sentence": "Richard Bauckham suggests 75 to 100, and some place it in the second century, as late as about 150.",
-    "names": ["Bauckham"],
+    "names": [
+      "Bauckham"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-of-peter"],
+    "sources": [
+      "wikipedia-second-epistle-of-peter"
+    ],
     "note": "Wiki dates: 75-100 (Bauckham, perhaps about 80-90)"
   },
   "content/books/2-peter/book.json#e7ba10a515": {
     "sentence": "John Calvin could not hear Peter's own voice in its language.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "fixed",
-    "sources": ["calvin-commentary-2-peter"],
+    "sources": [
+      "calvin-commentary-2-peter"
+    ],
     "note": "Calvin Argument: majesty of the Spirit of Christ appears; does not recognize Peter's language. No opened page gives 1551 (dedication undated); dropped the year",
     "verified": {
       "ok": true,
@@ -30,42 +42,64 @@
   },
   "content/books/2-peter/ideas/a-day-like-a-thousand-years.json#30eb01ff2e": {
     "sentence": "Later manuscripts read “will be burned up,” which the King James Version of 1611 follows, and which Augustine's Latin Bible also had.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-20"],
+    "sources": [
+      "augustine-city-of-god-20"
+    ],
     "note": "City of God 20 quotes 2 Pet 3:10 'shall be burned up'"
   },
   "content/books/2-peter/ideas/add-to-your-faith.json#10b245f117": {
     "sentence": "Athanasius wrote that the Word became man that we might be made God.",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["athanasius-on-the-incarnation"],
+    "sources": [
+      "athanasius-on-the-incarnation"
+    ],
     "note": "Same, 54.3"
   },
   "content/books/2-peter/ideas/add-to-your-faith.json#6c6e1bd75e": {
     "sentence": "Athanasius of Alexandria, in the 300s, put it boldly: the Word “was made man that we might be made God.”",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["athanasius-on-the-incarnation"],
+    "sources": [
+      "athanasius-on-the-incarnation"
+    ],
     "note": "On the Incarnation 54.3: He was made man that we might be made God"
   },
   "content/books/2-peter/ideas/add-to-your-faith.json#ef0962dc74": {
     "sentence": "The Anabaptist leader Dirk Philips said believers share the divine nature by becoming like God in character, not by becoming God.",
-    "names": ["Philips"],
+    "names": [
+      "Philips"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-divinization-christian"],
+    "sources": [
+      "wikipedia-divinization-christian"
+    ],
     "note": "Wiki: Dirk Philips explained humans cannot become God per se but can become like Him in character"
   },
   "content/books/2-peter/ideas/eyewitnesses-of-his-majesty.json#159a33a952": {
     "sentence": "Bo Reicke, in 1964, and Richard Bauckham argued that 2 Peter belongs to the testament genre, a farewell written in a great figure's name, which first readers would have recognized as such.",
-    "names": ["Bauckham"],
+    "names": [
+      "Bauckham"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-of-peter"],
+    "sources": [
+      "wikipedia-second-epistle-of-peter"
+    ],
     "note": "Wiki: argument Reicke first formulated in 1964, testament genre; Bauckham popularized it"
   },
   "content/books/2-peter/ideas/eyewitnesses-of-his-majesty.json#c8ea42e499": {
     "sentence": "Since the 200s, some Christians, Origen among them, have named Mount Tabor in Galilee as the holy mountain, and a church stands on top of it today.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-transfiguration-of-jesus",
@@ -75,16 +109,26 @@
   },
   "content/books/2-peter/ideas/eyewitnesses-of-his-majesty.json#cd23f32be6": {
     "sentence": "Since the third century some Christians, including Origen, have identified Mount Tabor as the site of the transfiguration.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-transfiguration-of-jesus"],
+    "sources": [
+      "wikipedia-transfiguration-of-jesus"
+    ],
     "note": "Since the 3rd century, some Christians have identified Mount Tabor, including Origen"
   },
   "content/books/2-peter/ideas/hard-to-understand.json#0a71a2f8bb": {
     "sentence": "Eusebius, about 325, put it among the disputed books. In 367 Athanasius named it among the 27 books of the New Testament, the same list most churches use today.",
-    "names": ["Eusebius", "Athanasius"],
+    "names": [
+      "Eusebius",
+      "Athanasius"
+    ],
     "verdict": "fixed",
-    "sources": ["eusebius-church-history-3", "athanasius-festal-letter-39"],
+    "sources": [
+      "eusebius-church-history-3",
+      "athanasius-festal-letter-39"
+    ],
     "note": "No footnotes; the wiki page lacks Athanasius. Added Eusebius HE 3.25 (2 Peter among the disputed) and Festal Letter 39 (For 367; of Peter, two)",
     "verified": {
       "ok": true,
@@ -93,163 +137,250 @@
   },
   "content/books/2-peter/ideas/hard-to-understand.json#22ae2bbf81": {
     "sentence": "Origen, in the 200s, said its authorship was doubted.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-of-peter"],
+    "sources": [
+      "wikipedia-second-epistle-of-peter"
+    ],
     "note": "Wiki: Origen (c. 185-254), 'Suppose we allow that he left a second, which is doubtful'"
   },
   "content/books/2-peter/ideas/hard-to-understand.json#a27f4f2d89": {
     "sentence": "Adolf von Harnack argued that the church's answer to him pushed it to form its own New Testament.",
-    "names": ["Harnack"],
+    "names": [
+      "Harnack"
+    ],
     "verdict": "ok",
-    "sources": ["harnack-origin-of-the-new-testament"],
+    "sources": [
+      "harnack-origin-of-the-new-testament"
+    ],
     "note": "Harnack: the influence of the antagonism to which the Church was aroused by Marcionism"
   },
   "content/books/2-peter/ideas/hard-to-understand.json#b16292dda2": {
     "sentence": "Outside the Bible, the earliest likely reference to a collection of Paul's letters comes from Ignatius of Antioch, about 108.",
-    "names": ["Ignatius"],
+    "names": [
+      "Ignatius"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-of-peter"],
+    "sources": [
+      "wikipedia-second-epistle-of-peter"
+    ],
     "note": "Wiki: earliest reference to a Pauline collection probably Ignatius around AD 108"
   },
   "content/books/2-peter/reception.json#02a8f53386": {
     "sentence": "It sets the verse beside the words of early teachers such as Athanasius, showing that the idea of sharing God's nature belongs to the West as well as the East.",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-divinization-christian"],
+    "sources": [
+      "wikipedia-divinization-christian"
+    ],
     "note": "Wiki: Catechism 460 on partakers of the divine nature quotes 'the Son of God became man so that we might become God' (Athanasius)"
   },
   "content/books/2-peter/reception.json#0d00c85f9c": {
     "sentence": "Eusebius sorted the books churches read into accepted, disputed and rejected.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-3"],
+    "sources": [
+      "eusebius-church-history-3"
+    ],
     "note": "HE 3.25: accepted, disputed (incl. 2 Peter), rejected writings"
   },
   "content/books/2-peter/reception.json#0fab6814de": {
     "sentence": "Origen did not explain the doubts.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-of-peter"],
+    "sources": [
+      "wikipedia-second-epistle-of-peter"
+    ],
     "note": "Wiki: Origen mentioned no explanation for the doubts"
   },
   "content/books/2-peter/reception.json#18569530d5": {
     "sentence": "Each year the bishop of Alexandria wrote a letter to set the date of Easter.",
-    "names": ["Alexandria"],
+    "names": [
+      "Alexandria"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "'Alexandria' is a city"
   },
   "content/books/2-peter/reception.json#29bd53b358": {
     "sentence": "Athanasius of Alexandria",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["athanasius-on-the-incarnation", "athanasius-festal-letter-39"],
+    "sources": [
+      "athanasius-on-the-incarnation",
+      "athanasius-festal-letter-39"
+    ],
     "note": "Name heading"
   },
   "content/books/2-peter/reception.json#3bade4ff6c": {
     "sentence": "Origen of Alexandria",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-6"],
+    "sources": [
+      "eusebius-church-history-6"
+    ],
     "note": "Name heading"
   },
   "content/books/2-peter/reception.json#584bb76916": {
     "sentence": "Augustine of Hippo",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-20"],
+    "sources": [
+      "augustine-city-of-god-20"
+    ],
     "note": "Name heading"
   },
   "content/books/2-peter/reception.json#59a9f8d66e": {
     "sentence": "Church History, book 3, chapter 3",
-    "names": ["History"],
+    "names": [
+      "History"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "'History' is part of the title Church History"
   },
   "content/books/2-peter/reception.json#6c1fa3748b": {
     "sentence": "In his letter for 367, Athanasius listed the books of the New Testament.",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["athanasius-festal-letter-39"],
+    "sources": [
+      "athanasius-festal-letter-39"
+    ],
     "note": "(For 367.) lists NT books: of Peter, two"
   },
   "content/books/2-peter/reception.json#6dee469daa": {
     "sentence": "In his book On the Incarnation, Athanasius summed up why the Son of God became human in one bold line.",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["athanasius-on-the-incarnation"],
+    "sources": [
+      "athanasius-on-the-incarnation"
+    ],
     "note": "54.3: He was made man that we might be made God"
   },
   "content/books/2-peter/reception.json#72bd29b08e": {
     "sentence": "Jerome",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["jerome-lives-of-illustrious-men"],
+    "sources": [
+      "jerome-lives-of-illustrious-men"
+    ],
     "note": "Name heading"
   },
   "content/books/2-peter/reception.json#7873e7d577": {
     "sentence": "Church History, book 6, chapter 25",
-    "names": ["History"],
+    "names": [
+      "History"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "'History' is part of the title Church History"
   },
   "content/books/2-peter/reception.json#9aac3adffb": {
     "sentence": "Augustine described Christians who used 2 Peter 3:8 to count six thousand years of history and then a thousand-year Sabbath.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-20"],
+    "sources": [
+      "augustine-city-of-god-20"
+    ],
     "note": "City of God 20.7: six thousand years, then a kind of Sabbath, citing 2 Pet 3:8"
   },
   "content/books/2-peter/reception.json#a7ca211826": {
     "sentence": "Bo Reicke, in 1964, argued that 2 Peter belongs to a kind of writing called a testament: last words of a great figure near death, like Moses' farewell in Deuteronomy.",
-    "names": ["Reicke"],
+    "names": [
+      "Reicke"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-of-peter"],
+    "sources": [
+      "wikipedia-second-epistle-of-peter"
+    ],
     "note": "Wiki: Reicke first formulated in 1964 that 2 Peter is a testament, arising from Moses' farewell in Deuteronomy"
   },
   "content/books/2-peter/reception.json#bb1b9f19f9": {
     "sentence": "Calvin did not hear Peter's own voice in the letter's Greek, but he would not reject it, because the majesty of Christ's Spirit appears throughout.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-peter"],
+    "sources": [
+      "calvin-commentary-2-peter"
+    ],
     "note": "Calvin: as in every part the majesty of the Spirit of Christ appears, to repudiate it is what I dread"
   },
   "content/books/2-peter/reception.json#c2574eed35": {
     "sentence": "Eusebius of Caesarea",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-3"],
+    "sources": [
+      "eusebius-church-history-3"
+    ],
     "note": "Name heading"
   },
   "content/books/2-peter/reception.json#dadd419346": {
     "sentence": "John Calvin",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-peter"],
+    "sources": [
+      "calvin-commentary-2-peter"
+    ],
     "note": "Name heading"
   },
   "content/books/2-peter/reception.json#dc6029a2bf": {
     "sentence": "Jerome said many did not think Peter wrote 2 Peter, because its style is not like the first letter.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["jerome-lives-of-illustrious-men"],
+    "sources": [
+      "jerome-lives-of-illustrious-men"
+    ],
     "note": "De viris 1: second, on account of its difference from the first in style, considered by many not to be by him"
   },
   "content/books/2-peter/reception.json#e8454f4771": {
     "sentence": "As Eusebius reports it, he said Peter left one letter that all accept, and perhaps a second, though some doubted it.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-6"],
+    "sources": [
+      "eusebius-church-history-6"
+    ],
     "note": "HE 6.25.8: one acknowledged epistle; perhaps also a second, but this is doubtful"
   },
   "content/books/2-peter/reception.json#eca482d50f": {
     "sentence": "Origen is the first writer known for certain to mention 2 Peter.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-of-peter"],
+    "sources": [
+      "wikipedia-second-epistle-of-peter"
+    ],
     "note": "Wiki: earliest undisputed mention of 2 Peter is by Origen"
   }
 }

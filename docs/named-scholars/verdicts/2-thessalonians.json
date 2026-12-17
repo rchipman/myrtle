@@ -1,7 +1,10 @@
 {
   "content/books/2-thessalonians/book.json#3e2e0d5c5f": {
     "sentence": "Schmidt doubted it around 1800 because of its view of the end, and in 1903 William Wrede argued that a later writer modeled it on 1 Thessalonians.",
-    "names": ["Wrede", "Schmidt"],
+    "names": [
+      "Wrede",
+      "Schmidt"
+    ],
     "verdict": "fixed",
     "sources": [
       "frame-icc-thessalonians",
@@ -15,23 +18,38 @@
   },
   "content/books/2-thessalonians/book.json#5ec1db4ada": {
     "sentence": "Bart Ehrman, Beverly Gaventa and Udo Schnelle think a follower of Paul wrote it after his death, perhaps between 80 and 115.",
-    "names": ["Ehrman"],
+    "names": [
+      "Ehrman"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia names Ehrman, Gaventa and Schnelle for a follower of Paul writing 80 to 115."
   },
   "content/books/2-thessalonians/book.json#a3b3a69590": {
     "sentence": "Jerome Murphy-O'Connor argued that it merges two or more genuine letters of Paul, which would explain its uneven style.",
-    "names": ["Murphy-O'Connor", "Jerome"],
+    "names": [
+      "Murphy-O'Connor",
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia gives Murphy-O'Connor's view that it merges two or more genuine letters, explaining stylistic problems."
   },
   "content/books/2-thessalonians/book.json#bee0ec6dbd": {
     "sentence": "Hugo Grotius held this in the 1600s, and Charles Wanamaker argued it in his 1990 commentary.",
-    "names": ["Grotius", "Wanamaker"],
+    "names": [
+      "Grotius",
+      "Wanamaker"
+    ],
     "verdict": "fixed",
-    "sources": ["frame-icc-thessalonians", "verhoef-thessalonians-1997"],
+    "sources": [
+      "frame-icc-thessalonians",
+      "verhoef-thessalonians-1997"
+    ],
     "note": "Sentence unchanged; the position's sources did not name either man. Frame says Grotius held II the earlier letter (Annotationes, 1641); Verhoef reports Wanamaker 1990 arguing II first. Both added to the position's sources.",
     "verified": {
       "ok": true,
@@ -40,35 +58,54 @@
   },
   "content/books/2-thessalonians/book.json#c2fefce299": {
     "sentence": "Defenders note that Marcion, Irenaeus, Polycarp and others knew it as Paul's, that a church holding a real letter from Paul would hardly accept a fake, and that its signature matches Galatians.",
-    "names": ["Irenaeus", "Polycarp"],
+    "names": [
+      "Irenaeus",
+      "Polycarp"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia: Marcion's canon, Irenaeus, Polycarp knew it as Paul's; Milligan's point that a church holding a genuine letter would not take a fake; Galatians 6:11 signature parallel."
   },
   "content/books/2-thessalonians/book.json#cfff03536b": {
     "sentence": "Bruce Metzger called the signature a token of genuineness.",
-    "names": ["Metzger"],
+    "names": [
+      "Metzger"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia quotes Metzger on the signature as a token of genuineness."
   },
   "content/books/2-thessalonians/ideas/hold-to-the-traditions.json#0789895293": {
     "sentence": "Calvin answered that Paul meant the gospel he had already taught them.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-thessalonians"],
+    "sources": [
+      "calvin-commentary-2-thessalonians"
+    ],
     "note": "Calvin on 2:15: traditions are 'the whole of that doctrine in which they had been instructed'; 'Papists act a foolish part' using the verse for their traditions."
   },
   "content/books/2-thessalonians/ideas/hold-to-the-traditions.json#522f6d6b89": {
     "sentence": "Basil, in On the Holy Spirit, said some of the church's beliefs and practices come from written teaching, others from the tradition of the apostles.",
-    "names": ["Basil"],
+    "names": [
+      "Basil"
+    ],
     "verdict": "ok",
-    "sources": ["basil-on-the-holy-spirit"],
+    "sources": [
+      "basil-on-the-holy-spirit"
+    ],
     "note": "On the Holy Spirit 27.66: some from written teaching, others delivered by the tradition of the apostles."
   },
   "content/books/2-thessalonians/ideas/hold-to-the-traditions.json#5dd2886fe6": {
     "sentence": "Basil the Great and Chrysostom took it to show that the apostles handed on teaching by word of mouth as well as in writing, and Catholic and Orthodox Christians still read it that way.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-second-epistle-to-the-thessalonians",
@@ -79,14 +116,20 @@
   },
   "content/books/2-thessalonians/ideas/hold-to-the-traditions.json#a8e02827e5": {
     "sentence": "Calvin replied that the traditions were the whole teaching Paul had given them, and that it was foolish to use the verse to defend later customs.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-thessalonians"],
+    "sources": [
+      "calvin-commentary-2-thessalonians"
+    ],
     "note": "Calvin on 2:15: traditions are 'the whole of that doctrine in which they had been instructed'; 'Papists act a foolish part' using the verse for their traditions."
   },
   "content/books/2-thessalonians/ideas/hold-to-the-traditions.json#c95687ac25": {
     "sentence": "Basil the Great and John Chrysostom read the verse as showing that the apostles handed on some teaching by word of mouth, and Cyril of Jerusalem applied it to the Creed.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-second-epistle-to-the-thessalonians",
@@ -97,42 +140,64 @@
   },
   "content/books/2-thessalonians/ideas/hold-to-the-traditions.json#eeb1241ebc": {
     "sentence": "Chrysostom put it plainly: the apostles “did not deliver all things by Epistle, but many things also unwritten,” so the church's tradition deserves trust.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
-    "sources": ["chrysostom-homily-4-2-thessalonians"],
+    "sources": [
+      "chrysostom-homily-4-2-thessalonians"
+    ],
     "note": "Homily 4 on 2:15: 'they did not deliver all things by Epistle, but many things also unwritten'; 'let us think the tradition of the Church also worthy of credit'."
   },
   "content/books/2-thessalonians/ideas/hold-to-the-traditions.json#f632c60bfc": {
     "sentence": "John Calvin held that the traditions meant the whole teaching Paul had already given them, and called it foolish to use the verse to defend later church traditions.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-thessalonians"],
+    "sources": [
+      "calvin-commentary-2-thessalonians"
+    ],
     "note": "Calvin on 2:15: traditions are 'the whole of that doctrine in which they had been instructed'; 'Papists act a foolish part' using the verse for their traditions."
   },
   "content/books/2-thessalonians/ideas/if-anyone-will-not-work.json#1948085d64": {
     "sentence": "John Calvin rendered the word “disorderly” and read it of people who live only for themselves, help no one and are a burden to others, without tying it to the end times.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-thessalonians"],
+    "sources": [
+      "calvin-commentary-2-thessalonians"
+    ],
     "note": "Calvin on 3:6: the disorderly lives to himself, is a burden to others, gives help to no one; no tie to the end times."
   },
   "content/books/2-thessalonians/ideas/if-anyone-will-not-work.json#1b8e3bdcc7": {
     "sentence": "John Chrysostom said the church should withdraw from the idle and reprove them, but not let them perish with hunger.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
-    "sources": ["chrysostom-homily-5-2-thessalonians"],
+    "sources": [
+      "chrysostom-homily-5-2-thessalonians"
+    ],
     "note": "Homily 5: 'Withdraw yourselves... and reprove them; do not, however, suffer them to perish with hunger.'"
   },
   "content/books/2-thessalonians/ideas/if-anyone-will-not-work.json#434f5c0646": {
     "sentence": "At Jamestown in Virginia in 1609, John Smith told the hungry colonists that “he that will not work shall not eat.”",
-    "names": ["Smith"],
+    "names": [
+      "Smith"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-he-who-does-not-work-neither-shall-he-eat"],
+    "sources": [
+      "wikipedia-he-who-does-not-work-neither-shall-he-eat"
+    ],
     "note": "Wikipedia: in spring 1609 John Smith told the Jamestown colonists 'he that will not work shall not eat'."
   },
   "content/books/2-thessalonians/ideas/if-anyone-will-not-work.json#4ad8f5ea9f": {
     "sentence": "Calvin and the King James Version render it “disorderly,” while many modern Bibles, like the NRSV, say “in idleness.”",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
     "sources": [
       "calvin-commentary-2-thessalonians",
@@ -142,35 +207,54 @@
   },
   "content/books/2-thessalonians/ideas/if-anyone-will-not-work.json#e3a1df0cc5": {
     "sentence": "John Smith told the Jamestown colonists in 1609 that he that will not work shall not eat.",
-    "names": ["Smith"],
+    "names": [
+      "Smith"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-he-who-does-not-work-neither-shall-he-eat"],
+    "sources": [
+      "wikipedia-he-who-does-not-work-neither-shall-he-eat"
+    ],
     "note": "Wikipedia: in spring 1609 John Smith told the Jamestown colonists 'he that will not work shall not eat'."
   },
   "content/books/2-thessalonians/ideas/if-anyone-will-not-work.json#fb52056a29": {
     "sentence": "Chrysostom read Paul more gently.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
-    "sources": ["chrysostom-homily-5-2-thessalonians"],
+    "sources": [
+      "chrysostom-homily-5-2-thessalonians"
+    ],
     "note": "Homily 5: withdraw and reprove, but 'do not suffer them to perish with hunger', a milder remedy."
   },
   "content/books/2-thessalonians/ideas/in-blazing-fire.json#11b3742e92": {
     "sentence": "Charles Wanamaker argued in his 1990 commentary that Paul wrote 2 Thessalonians first, and that Timothy carried it on the visit told in 1 Thessalonians 3.",
-    "names": ["Wanamaker"],
+    "names": [
+      "Wanamaker"
+    ],
     "verdict": "ok",
-    "sources": ["verhoef-thessalonians-1997"],
+    "sources": [
+      "verhoef-thessalonians-1997"
+    ],
     "note": "Verhoef reports Wanamaker (1990) arguing 2 Thessalonians came first, carried by Timothy on the visit of 1 Thess 3."
   },
   "content/books/2-thessalonians/ideas/in-blazing-fire.json#dcd8032f74": {
     "sentence": "Hugo Grotius, whose notes on the Bible came out in 1641, held that this was the earlier letter.",
-    "names": ["Grotius"],
+    "names": [
+      "Grotius"
+    ],
     "verdict": "ok",
-    "sources": ["frame-icc-thessalonians"],
+    "sources": [
+      "frame-icc-thessalonians"
+    ],
     "note": "Frame: Grotius held II the earlier letter; his Annotationes published at Amsterdam in 1641."
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#3e2e0d5c5f": {
     "sentence": "Schmidt doubted it around 1800 because of its view of the end, and in 1903 William Wrede argued that a later writer modeled it on 1 Thessalonians.",
-    "names": ["Wrede", "Schmidt"],
+    "names": [
+      "Wrede",
+      "Schmidt"
+    ],
     "verdict": "fixed",
     "sources": [
       "frame-icc-thessalonians",
@@ -184,21 +268,31 @@
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#5ec1db4ada": {
     "sentence": "Bart Ehrman, Beverly Gaventa and Udo Schnelle think a follower of Paul wrote it after his death, perhaps between 80 and 115.",
-    "names": ["Ehrman"],
+    "names": [
+      "Ehrman"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia names Ehrman, Gaventa and Schnelle for a follower of Paul writing 80 to 115."
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#93d01856f9": {
     "sentence": "Calvin called fake letters in an apostle's name “an old artifice of Satan.”",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-thessalonians"],
+    "sources": [
+      "calvin-commentary-2-thessalonians"
+    ],
     "note": "Calvin on 3:17: 'this was an old artifice of Satan -- to put forward spurious writings' under pretended names of the Apostles."
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#9451f25ad8": {
     "sentence": "John Chrysostom wrote that some forged letters in Paul's name, and that Paul added his own greeting as a great token so no one could counterfeit his letters.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
     "sources": [
       "chrysostom-homily-1-2-thessalonians",
@@ -208,28 +302,45 @@
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#a3b3a69590": {
     "sentence": "Jerome Murphy-O'Connor argued that it merges two or more genuine letters of Paul, which would explain its uneven style.",
-    "names": ["Murphy-O'Connor", "Jerome"],
+    "names": [
+      "Murphy-O'Connor",
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia gives Murphy-O'Connor's view that it merges two or more genuine letters, explaining stylistic problems."
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#a85dec05fa": {
     "sentence": "Jerome Murphy-O'Connor thought it joins two real letters of Paul.",
-    "names": ["Murphy-O'Connor", "Jerome"],
+    "names": [
+      "Murphy-O'Connor",
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia: Murphy-O'Connor held it combines genuine letters of Paul."
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#c2fefce299": {
     "sentence": "Defenders note that Marcion, Irenaeus, Polycarp and others knew it as Paul's, that a church holding a real letter from Paul would hardly accept a fake, and that its signature matches Galatians.",
-    "names": ["Irenaeus", "Polycarp"],
+    "names": [
+      "Irenaeus",
+      "Polycarp"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia: Marcion's canon, Irenaeus, Polycarp knew it as Paul's; Milligan's point that a church holding a genuine letter would not take a fake; Galatians 6:11 signature parallel."
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#cf9de6efbe": {
     "sentence": "Chrysostom said some people went so far as “to forge Epistles as written by him,” so Paul added his own greeting “as a great token.”",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
     "sources": [
       "chrysostom-homily-1-2-thessalonians",
@@ -239,14 +350,21 @@
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#cfff03536b": {
     "sentence": "Bruce Metzger called the signature a token of genuineness.",
-    "names": ["Metzger"],
+    "names": [
+      "Metzger"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia quotes Metzger on the signature as a token of genuineness."
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#ef42638ba4": {
     "sentence": "In 1903 William Wrede argued that a later writer modeled it on 1 Thessalonians, and Bart Ehrman, in his book Forged, argues that its view of Christ's return clashes with the first letter's. Others, including Leon Morris, Ben Witherington and N.",
-    "names": ["Wrede", "Ehrman"],
+    "names": [
+      "Wrede",
+      "Ehrman"
+    ],
     "verdict": "fixed",
     "sources": [
       "frame-icc-thessalonians",
@@ -260,14 +378,20 @@
   },
   "content/books/2-thessalonians/ideas/in-my-own-hand.json#f46fd4b8c9": {
     "sentence": "Wright, hold that Paul wrote it about 51 or 52.",
-    "names": ["Wright"],
+    "names": [
+      "Wright"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Wikipedia names Wright, Morris and Witherington for Pauline authorship about 51 or 52."
   },
   "content/books/2-thessalonians/ideas/the-man-of-lawlessness.json#07a16af5c4": {
     "sentence": "Reformers like Calvin saw the papacy.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-man-of-sin",
@@ -278,7 +402,9 @@
   },
   "content/books/2-thessalonians/ideas/the-man-of-lawlessness.json#50eb08140c": {
     "sentence": "Some link him with Caligula, who ordered his own statue set up in the Jerusalem Temple in about 40, and Hugo Grotius took this view.",
-    "names": ["Grotius"],
+    "names": [
+      "Grotius"
+    ],
     "verdict": "ok",
     "sources": [
       "lange-2-thessalonians-2",
@@ -289,7 +415,9 @@
   },
   "content/books/2-thessalonians/ideas/the-man-of-lawlessness.json#58a728c0b0": {
     "sentence": "Many Protestant Reformers, John Calvin among them, read the passage as a kingdom of error inside the church and pointed to the papacy.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-man-of-sin",
@@ -300,7 +428,9 @@
   },
   "content/books/2-thessalonians/ideas/the-man-of-lawlessness.json#66a22f51cc": {
     "sentence": "Calvin said Paul spoke not of one individual but of a kingdom.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-man-of-sin",
@@ -311,44 +441,69 @@
   },
   "content/books/2-thessalonians/ideas/the-man-of-lawlessness.json#a71dd8c31d": {
     "sentence": "John Chrysostom said Paul spoke of Nero as a type of the Antichrist, because Nero too wished to be thought a god.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
-    "sources": ["chrysostom-homily-4-2-thessalonians"],
+    "sources": [
+      "chrysostom-homily-4-2-thessalonians"
+    ],
     "note": "Homily 4: Paul speaks of Nero as a type of Antichrist, for he too wished to be thought a god."
   },
   "content/books/2-thessalonians/ideas/the-man-of-lawlessness.json#daaa3ce530": {
     "sentence": "Augustine wondered whether Paul meant the church.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-20"],
+    "sources": [
+      "augustine-city-of-god-20"
+    ],
     "note": "City of God 20.19: uncertain whether he sits in Solomon's temple or in the Church."
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#23b0bc6069": {
     "sentence": "Augustine wrote in the City of God that he did not know what Paul meant, and listed the guesses he had heard, including the Roman Empire and a Nero who would return.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-20"],
+    "sources": [
+      "augustine-city-of-god-20"
+    ],
     "note": "City of God 20.19: 'I frankly confess I do not know what he means'; guesses of Rome and a returning Nero; Roman reading 'not absurd'."
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#4598ccd31e": {
     "sentence": "John Chrysostom said that some held it was the Spirit, but he sided most with those who meant the Roman Empire.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
-    "sources": ["chrysostom-homily-4-2-thessalonians", "nab-2-thessalonians-2"],
+    "sources": [
+      "chrysostom-homily-4-2-thessalonians",
+      "nab-2-thessalonians-2"
+    ],
     "note": "Homily 4: 'Some indeed say, the grace of the Spirit, but others the Roman empire, to whom I most of all accede'; fear of the empire held back lawlessness."
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#59c51878f7": {
     "sentence": "Carl Schmitt wrote in his diary on 19 December 1947, “I believe in the Katechon.”",
-    "names": ["Schmitt"],
+    "names": [
+      "Schmitt"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-katechon"],
+    "sources": [
+      "wikipedia-katechon"
+    ],
     "note": "Wikipedia quotes the Glossarium entry of 19 December 1947: 'I believe in the Katechon'."
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#7383b9fa6c": {
     "sentence": "In the City of God, Augustine frankly admitted that he did not know what Paul meant.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "fixed",
-    "sources": ["augustine-city-of-god-20"],
+    "sources": [
+      "augustine-city-of-god-20"
+    ],
     "note": "Was 'Around 420'; no opened page dates Book 20, so the date is dropped. City of God 20.19: 'I frankly confess I do not know what he means.'",
     "verified": {
       "ok": true,
@@ -357,56 +512,89 @@
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#7951a3422b": {
     "sentence": "Some in Chrysostom's day already said it was the grace of the Spirit.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
-    "sources": ["chrysostom-homily-4-2-thessalonians", "nab-2-thessalonians-2"],
+    "sources": [
+      "chrysostom-homily-4-2-thessalonians",
+      "nab-2-thessalonians-2"
+    ],
     "note": "Homily 4: 'Some indeed say, the grace of the Spirit, but others the Roman empire, to whom I most of all accede'; fear of the empire held back lawlessness."
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#9f629f027a": {
     "sentence": "Augustine thought the Roman reading not absurd.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-20"],
+    "sources": [
+      "augustine-city-of-god-20"
+    ],
     "note": "City of God 20.19: 'I frankly confess I do not know what he means'; guesses of Rome and a returning Nero; Roman reading 'not absurd'."
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#a875e9f797": {
     "sentence": "Calvin believed it was the gospel itself, which had to be preached far and wide first.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-thessalonians"],
+    "sources": [
+      "calvin-commentary-2-thessalonians"
+    ],
     "note": "Calvin on 2:6-7: the gospel had to be spread until nearly the whole world was convicted of obstinacy and deliberate malice."
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#cec89ce990": {
     "sentence": "Many early Christians, Chrysostom among them, thought of the Roman Empire and its emperor, whose law held back chaos.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "ok",
-    "sources": ["chrysostom-homily-4-2-thessalonians", "nab-2-thessalonians-2"],
+    "sources": [
+      "chrysostom-homily-4-2-thessalonians",
+      "nab-2-thessalonians-2"
+    ],
     "note": "Homily 4: 'Some indeed say, the grace of the Spirit, but others the Roman empire, to whom I most of all accede'; fear of the empire held back lawlessness."
   },
   "content/books/2-thessalonians/ideas/what-restrains.json#feea38cb9e": {
     "sentence": "John Calvin argued that the gospel had to be spread far and wide first, until nearly the whole world had heard it and willfully refused it.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-thessalonians"],
+    "sources": [
+      "calvin-commentary-2-thessalonians"
+    ],
     "note": "Calvin on 2:6-7: the gospel had to be spread until nearly the whole world was convicted of obstinacy and deliberate malice."
   },
   "content/books/2-thessalonians/reception.json#087f241c71": {
     "sentence": "Captain John Smith laid down Paul's rule as the law of the colony, with an exception for the sick.",
-    "names": ["Smith"],
+    "names": [
+      "Smith"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-he-who-does-not-work-neither-shall-he-eat"],
+    "sources": [
+      "wikipedia-he-who-does-not-work-neither-shall-he-eat"
+    ],
     "note": "Wikipedia quotes Smith: 'You must obey this now for a law... (except by sickness he be disabled)'."
   },
   "content/books/2-thessalonians/reception.json#12b1557579": {
     "sentence": "Luther and his followers came to see the papacy itself as the Antichrist, an institution sitting in God's temple, the church.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-antichrist", "wikipedia-man-of-sin"],
+    "sources": [
+      "wikipedia-antichrist",
+      "wikipedia-man-of-sin"
+    ],
     "note": "Wikipedia: Luther held the papacy as an institution to be Antichrist; the temple of God read as the church."
   },
   "content/books/2-thessalonians/reception.json#12ca7647c0": {
     "sentence": "In 1903 William Wrede argued that a later writer modeled this letter on 1 Thessalonians.",
-    "names": ["Wrede"],
+    "names": [
+      "Wrede"
+    ],
     "verdict": "fixed",
     "sources": [
       "frame-icc-thessalonians",
@@ -420,37 +608,51 @@
   },
   "content/books/2-thessalonians/reception.json#29a827a736": {
     "sentence": "Calvin dismissed the idea of a returning Nero as an old wives' tale.",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-2-thessalonians"],
+    "sources": [
+      "calvin-commentary-2-thessalonians"
+    ],
     "note": "Calvin on 2:7 calls the returning-Nero idea an old wife's fable."
   },
   "content/books/2-thessalonians/reception.json#517307e393": {
     "sentence": "John Chrysostom",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/2-thessalonians/reception.json#57a8fa8d5d": {
     "sentence": "William Wrede and Bart Ehrman",
-    "names": ["Ehrman"],
+    "names": [
+      "Ehrman"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/2-thessalonians/reception.json#584bb76916": {
     "sentence": "Augustine of Hippo",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/2-thessalonians/reception.json#7cbe29ae78": {
     "sentence": "Bart Ehrman, in Forged in 2011, argued that its view of Christ's return differs so sharply from the first letter's that the same author cannot have written both.",
-    "names": ["Ehrman"],
+    "names": [
+      "Ehrman"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+    "sources": [
+      "wikipedia-second-epistle-to-the-thessalonians"
+    ],
     "note": "Was: Ehrman contrasted signs before the end with the sudden thief in the night; no openable Ehrman page says that. Wikipedia: in Forged he argues the Second Coming views differ so strikingly that one author cannot have written both. Now says that.",
     "verified": {
       "ok": true,
@@ -459,37 +661,51 @@
   },
   "content/books/2-thessalonians/reception.json#7e0daaa610": {
     "sentence": "In the City of God, Augustine admitted he did not know what the restrainer was.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-20"],
+    "sources": [
+      "augustine-city-of-god-20"
+    ],
     "note": "City of God 20.19: 'I frankly confess I do not know what he means.'"
   },
   "content/books/2-thessalonians/reception.json#8c8faa2114": {
     "sentence": "Martin Luther and the Lutherans",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/2-thessalonians/reception.json#dadd419346": {
     "sentence": "John Calvin",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/2-thessalonians/reception.json#e61a3587b3": {
     "sentence": "John Smith",
-    "names": ["Smith"],
+    "names": [
+      "Smith"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/2-thessalonians/reception.json#f0973d557f": {
     "sentence": "In his homilies, Chrysostom said some took the restrainer to be the Spirit, but he sided with those who said the Roman Empire.",
-    "names": ["Chrysostom"],
+    "names": [
+      "Chrysostom"
+    ],
     "verdict": "fixed",
-    "sources": ["chrysostom-homily-4-2-thessalonians"],
+    "sources": [
+      "chrysostom-homily-4-2-thessalonians"
+    ],
     "note": "Was 'Preaching in Antioch'; no opened page places these homilies in Antioch, so the place is dropped. Homily 4: 'Some indeed say, the grace of the Spirit, but others the Roman empire, to whom I most of all accede.'",
     "verified": {
       "ok": true,

@@ -1,23 +1,35 @@
 {
   "content/books/james/book.json#0f246251c2": {
     "sentence": "Origen may be the first to name him as the writer.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-epistle-of-james"],
+    "sources": [
+      "wikipedia-epistle-of-james"
+    ],
     "note": "Wikipedia's Epistle of James: 'Origen may be the first person to link the epistle to James the brother of the Lord'."
   },
   "content/books/james/book.json#231022978e": {
     "sentence": "John Calvin said the writer was surely not James the son of Zebedee, who was killed early (Acts 12:2).",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "ok",
-    "sources": ["calvin-commentary-james"],
+    "sources": [
+      "calvin-commentary-james"
+    ],
     "note": "Calvin's Argument (CCEL): the author 'was not the Son of Zebedee', since Herod killed him shortly after the resurrection."
   },
   "content/books/james/book.json#7d220fc419": {
     "sentence": "James is missing from the Muratorian list, and Origen, in the 200s, is the first writer known to refer to it plainly.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-epistle-of-james"],
+    "sources": [
+      "wikipedia-epistle-of-james"
+    ],
     "note": "Was 'first writer known to quote it by name'; the page says only 'the first explicit references ... are found in the writings of Origen', so now 'refer to it plainly'.",
     "verified": {
       "ok": true,
@@ -26,7 +38,10 @@
   },
   "content/books/james/book.json#e069e8dee4": {
     "sentence": "Eusebius, about 325, said the letter was disputed and few early writers mention it, and Jerome reported that some thought someone else published it under James's name.",
-    "names": ["Eusebius", "Jerome"],
+    "names": [
+      "Eusebius",
+      "Jerome"
+    ],
     "verdict": "fixed",
     "sources": [
       "eusebius-church-history-2",
@@ -41,16 +56,26 @@
   },
   "content/books/james/ideas/count-it-all-joy.json#2b5ca8d1d9": {
     "sentence": "Joseph Smith later said that as a teenager in western New York, unsure which church to join, he read this verse and went into the woods to pray.",
-    "names": ["Smith"],
+    "names": [
+      "Smith"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-first-vision", "wikipedia-joseph-smith"],
+    "sources": [
+      "wikipedia-first-vision",
+      "wikipedia-joseph-smith"
+    ],
     "note": "First Vision: unsure which church to join, he read James 1:5 and prayed in a grove; Joseph Smith page: family moved to Western New York by 1816."
   },
   "content/books/james/ideas/count-it-all-joy.json#35f669fefc": {
     "sentence": "Joseph Smith's canonized account of his First Vision says that in the spring of 1820 he read James 1:5 and went to the woods to pray, and Latter-day Saints count the vision as the first step of their movement.",
-    "names": ["Smith"],
+    "names": [
+      "Smith"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-first-vision", "wikipedia-joseph-smith"],
+    "sources": [
+      "wikipedia-first-vision",
+      "wikipedia-joseph-smith"
+    ],
     "note": "First Vision: canonized 1838 account, spring 1820, James 1:5, 'first step in the Latter Day Saint restoration'; Joseph Smith page added for him.",
     "verified": {
       "ok": true,
@@ -59,16 +84,25 @@
   },
   "content/books/james/ideas/faith-without-works-is-dead.json#0c8d369f0e": {
     "sentence": "In his 1522 preface Martin Luther called James an epistle of straw compared with the books that show Christ most clearly.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-luthers-canon"],
+    "sources": [
+      "wikipedia-luthers-canon"
+    ],
     "note": "Luther's canon: 1522 preface, 'a perfect straw-epistle' compared with the books that 'show to thee Christ'."
   },
   "content/books/james/ideas/faith-without-works-is-dead.json#378b52ba21": {
     "sentence": "Martin Luther said James contradicts Paul, and some modern scholars think James is answering Paul himself, or people who had misread Paul.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-luthers-canon", "wikipedia-epistle-of-james"],
+    "sources": [
+      "wikipedia-luthers-canon",
+      "wikipedia-epistle-of-james"
+    ],
     "note": "Was 'flatly against Paul', cited to bible-researcher.com, which no longer resolves; Luther's canon: Luther says James 'contradicts St Paul and cannot be defended'; Epistle of James: some scholars read James 2 as answering Paul or his followers.",
     "verified": {
       "ok": true,
@@ -77,9 +111,13 @@
   },
   "content/books/james/ideas/faith-without-works-is-dead.json#b38b2892eb": {
     "sentence": "In 1522 Martin Luther called James “a perfect straw-epistle” compared with Romans, Galatians and 1 John.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-luthers-canon"],
+    "sources": [
+      "wikipedia-luthers-canon"
+    ],
     "note": "Was 'a right strawy epistle', a wording not on any page opened; Luther's canon quotes the 1522 preface as 'a perfect straw-epistle compared with them', listing John's Gospel and first Epistle, Paul (Romans, Galatians, Ephesians) and Peter.",
     "verified": {
       "ok": true,
@@ -88,30 +126,45 @@
   },
   "content/books/james/ideas/taming-the-tongue.json#d0208a703f": {
     "sentence": "Allison argues that James reflects a setting in which some Jews, unhappy with Jewish Christians, were beginning to use the Birkat ha-minim, a synagogue prayer against heretics, or something like it.",
-    "names": ["Allison"],
+    "names": [
+      "Allison"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-epistle-of-james"],
+    "sources": [
+      "wikipedia-epistle-of-james"
+    ],
     "note": "Wikipedia's Epistle of James gives Allison's view in nearly these words: 'some Jews, unhappy with Jewish Christians, were beginning to use the Birkat ha-minim'."
   },
   "content/books/james/ideas/taming-the-tongue.json#f2d6abf743": {
     "sentence": "The older Benson Commentary had already wondered whether James had in mind Jews who cursed Christians in their synagogues.",
-    "names": ["Benson"],
+    "names": [
+      "Benson"
+    ],
     "verdict": "ok",
-    "sources": ["benson-james-3"],
+    "sources": [
+      "benson-james-3"
+    ],
     "note": "Benson on Jas 3:9: 'Perhaps ... he glanced at the unconverted Jews, who often cursed the Christians bitterly in their synagogues.'"
   },
   "content/books/james/reception.json#0285f6d35a": {
     "sentence": "Origen",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the entry text is checked separately."
   },
   "content/books/james/reception.json#4b75ced876": {
     "sentence": "Joseph Smith, founder of the Latter Day Saint movement, said that reading James 1:5 led him to pray in a grove near his home in New York.",
-    "names": ["Smith"],
+    "names": [
+      "Smith"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-joseph-smith", "wikipedia-first-vision"],
+    "sources": [
+      "wikipedia-joseph-smith",
+      "wikipedia-first-vision"
+    ],
     "note": "First Vision never calls him founder; Joseph Smith page, now cited: 'the founder of Mormonism and the Latter Day Saint movement'. Grove near his home in Manchester, New York (First Vision).",
     "verified": {
       "ok": true,
@@ -120,56 +173,80 @@
   },
   "content/books/james/reception.json#50c60e5904": {
     "sentence": "Church History, book 2, chapter 23",
-    "names": ["History"],
+    "names": [
+      "History"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "'History' is part of a book title in a quote.where field, not a person."
   },
   "content/books/james/reception.json#584bb76916": {
     "sentence": "Augustine of Hippo",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the entry text is checked separately."
   },
   "content/books/james/reception.json#5ff55bbe8f": {
     "sentence": "Eusebius, the first church historian, listed James among the disputed books that many churches read but some doubted.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2", "wikipedia-antilegomena"],
+    "sources": [
+      "eusebius-church-history-2",
+      "wikipedia-antilegomena"
+    ],
     "note": "Antilegomena: 'the first major church historian', lists 'the so-called epistle of James' among the disputed; Eusebius HE 2.23.25: disputed but 'read publicly in very many churches'."
   },
   "content/books/james/reception.json#62f06dc25c": {
     "sentence": "Augustine wrote that Paul and James do not clash.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-on-faith-and-works"],
+    "sources": [
+      "augustine-on-faith-and-works"
+    ],
     "note": "Augustine, On Faith and Works (Bible Study Tools): works 'follow after one who is justified, not go before'; James's dead faith is faith without works, and Paul's saving faith 'worketh through love'."
   },
   "content/books/james/reception.json#6844061ddd": {
     "sentence": "In the preface to his German New Testament, Luther called James an epistle of straw compared with the books that show Christ most clearly.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-luthers-canon"],
+    "sources": [
+      "wikipedia-luthers-canon"
+    ],
     "note": "Luther's canon: 1522 preface to Das Newe Testament Deutzsch, 'a perfect straw-epistle compared with them'."
   },
   "content/books/james/reception.json#72bd29b08e": {
     "sentence": "Jerome",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the entry text is checked separately."
   },
   "content/books/james/reception.json#7ff7379934": {
     "sentence": "Martin Luther",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the entry text is checked separately."
   },
   "content/books/james/reception.json#891f1bfe53": {
     "sentence": "Calvin took a higher view of the letter than Luther.",
-    "names": ["Calvin", "Luther"],
+    "names": [
+      "Calvin",
+      "Luther"
+    ],
     "verdict": "fixed",
     "sources": [
       "calvin-commentary-james",
@@ -184,14 +261,19 @@
   },
   "content/books/james/reception.json#90706c95c9": {
     "sentence": "Hegesippus, quoted by Eusebius",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the entry text is checked separately."
   },
   "content/books/james/reception.json#9744890fd5": {
     "sentence": "Early writers rarely quoted it, Luther called it straw, and Calvin defended it.",
-    "names": ["Luther", "Calvin"],
+    "names": [
+      "Luther",
+      "Calvin"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-epistle-of-james",
@@ -202,44 +284,63 @@
   },
   "content/books/james/reception.json#ab5bb42b9b": {
     "sentence": "Jerome said the letter was by James the Lord's brother, but he reported that some thought another person had written it under his name.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["jerome-lives-of-illustrious-men"],
+    "sources": [
+      "jerome-lives-of-illustrious-men"
+    ],
     "note": "Jerome, Lives of Illustrious Men 2 (New Advent): James 'wrote a single epistle', 'claimed by some to have been published by some one else under his name'."
   },
   "content/books/james/reception.json#b792fd5f2f": {
     "sentence": "Joseph Smith",
-    "names": ["Smith"],
+    "names": [
+      "Smith"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the entry text is checked separately."
   },
   "content/books/james/reception.json#c2574eed35": {
     "sentence": "Eusebius of Caesarea",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the entry text is checked separately."
   },
   "content/books/james/reception.json#dadd419346": {
     "sentence": "John Calvin",
-    "names": ["Calvin"],
+    "names": [
+      "Calvin"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the entry text is checked separately."
   },
   "content/books/james/reception.json#e6c2ccd9d1": {
     "sentence": "The English monk Bede wrote a commentary on the seven Catholic Epistles, starting with James.",
-    "names": ["Bede"],
+    "names": [
+      "Bede"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-bede", "wikipedia-catholic-epistles"],
+    "sources": [
+      "wikipedia-bede",
+      "wikipedia-catholic-epistles"
+    ],
     "note": "Bede page: 'Anglo-Saxon monk', names his Commentary on the Seven Catholic Epistles; Catholic epistles page lists James first."
   },
   "content/books/james/reception.json#eb7c6ef8fb": {
     "sentence": "Origen of Alexandria wrote the first known clear references to James, and he may be the first to name its author.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-epistle-of-james"],
+    "sources": [
+      "wikipedia-epistle-of-james"
+    ],
     "note": "Was 'first writer known to quote James as Scripture and to name its author'; the page says the first explicit references are in Origen and that he 'may be the first' to link it to James the Lord's brother.",
     "verified": {
       "ok": true,
@@ -248,9 +349,13 @@
   },
   "content/books/james/reception.json#f729d4d2b8": {
     "sentence": "Eusebius copied an older account by Hegesippus, a second-century writer, of James the Just.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2"],
+    "sources": [
+      "eusebius-church-history-2"
+    ],
     "note": "Eusebius HE 2.23 (New Advent): 'Hegesippus, who lived immediately after the apostles, gives the most accurate account', with James's knees 'hard like those of a camel'."
   }
 }

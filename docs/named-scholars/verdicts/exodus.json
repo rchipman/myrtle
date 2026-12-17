@@ -1,30 +1,46 @@
 {
   "content/books/exodus/ideas/goodness-passes-by.json#949ac019ca": {
     "sentence": "Jerome's Latin Vulgate called his face horned, and for centuries artists, Michelangelo among them, gave Moses horns.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-horns-of-moses"],
+    "sources": [
+      "wikipedia-horns-of-moses"
+    ],
     "note": "Wikipedia, Horns of Moses: the horns come from 'a translation, or mistranslation, of a Hebrew term in Jerome's Latin Vulgate'; 'Michelangelo's horned Moses of c. 1513-1515 comes at the end of the tradition'."
   },
   "content/books/exodus/ideas/ten-words.json#99f2dc775d": {
     "sentence": "Following Augustine, no other gods and no idols are one commandment, and coveting is split into two.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-ten-commandments"],
+    "sources": [
+      "wikipedia-ten-commandments"
+    ],
     "note": "Wikipedia, Ten Commandments, numbering table: 'Augustine (4th century), combines verses 3-6 into a single commandment... divides the prohibition on coveting into two'; Catholic and Lutheran columns follow it."
   },
   "content/books/exodus/reception.json#21612d4d92": {
     "sentence": "Aquinas held that this name fits best because God's very nature is to exist, and because it speaks of a present with no past or future.",
-    "names": ["Aquinas"],
+    "names": [
+      "Aquinas"
+    ],
     "verdict": "ok",
-    "sources": ["aquinas-summa-1-13"],
+    "sources": [
+      "aquinas-summa-1-13"
+    ],
     "note": "Summa I q.13 a.11: 'it does not signify form, but simply existence itself. Hence since the existence of God is His essence itself'; third reason, its consignification of present existence."
   },
   "content/books/exodus/reception.json#3383926c42": {
     "sentence": "Philo, a Jewish thinker in Egypt, wrote a Life of Moses alongside his books on the law of Moses.",
-    "names": ["Philo"],
+    "names": [
+      "Philo"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-philo"],
+    "sources": [
+      "wikipedia-philo"
+    ],
     "note": "Wikipedia, Philo: his Exposition of the Law 'is usually prefaced by the treatise De Opificio Mundi', with De Vita Mosis listed among its treatises and also among his apologies, so the Life of Moses did not open his law books. Changed 'to open his books on the law of Moses' to 'alongside his books on the law of Moses'. The page lists 'De vita Mosis, On the Life of Moses'.",
     "verified": {
       "ok": true,
@@ -33,30 +49,46 @@
   },
   "content/books/exodus/reception.json#33c0d65f49": {
     "sentence": "In about 2001 Israel Finkelstein and Neil Asher Silberman argued that no sign of such a journey has been found.",
-    "names": ["Silberman", "Finkelstein"],
+    "names": [
+      "Silberman",
+      "Finkelstein"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-the-bible-unearthed"],
+    "sources": [
+      "wikipedia-the-bible-unearthed"
+    ],
     "note": "Wikipedia, The Bible Unearthed (Finkelstein and Silberman, Free Press 2001): 'there is an obvious lack of any archaeological evidence for the migration of a band of Semitic people across the Sinai Peninsula'."
   },
   "content/books/exodus/reception.json#9afd7e7fc0": {
     "sentence": "Philo of Alexandria",
-    "names": ["Philo"],
+    "names": [
+      "Philo"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the claims under it are checked separately."
   },
   "content/books/exodus/reception.json#a11aabf097": {
     "sentence": "Thomas Aquinas",
-    "names": ["Aquinas"],
+    "names": [
+      "Aquinas"
+    ],
     "verdict": "ok",
-    "sources": ["aquinas-summa-1-13"],
+    "sources": [
+      "aquinas-summa-1-13"
+    ],
     "note": "Heading and the quote's attribution; the quote 'Therefore this name HE WHO IS most properly belongs to God' is word for word in Summa I q.13 a.11 (New Advent)."
   },
   "content/books/exodus/reception.json#aca27f50df": {
     "sentence": "William Dever sharply criticized their book, and Kenneth Kitchen wrote a book in reply.",
-    "names": ["Kitchen", "Dever"],
+    "names": [
+      "Kitchen",
+      "Dever"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-the-bible-unearthed"],
+    "sources": [
+      "wikipedia-the-bible-unearthed"
+    ],
     "note": "Wikipedia, The Bible Unearthed: Dever's review called it a 'convoluted story' that 'may deceive lay readers', with heated exchanges after; Kitchen appears only as author of On the Reliability of the Old Testament (2006), listed among books 'published in response'. The page does not say Kitchen sharply criticized it, so the line now says Dever criticized it and Kitchen wrote a book in reply.",
     "verified": {
       "ok": true,
@@ -65,37 +97,56 @@
   },
   "content/books/exodus/reception.json#d97f111704": {
     "sentence": "Moses Maimonides",
-    "names": ["Maimonides"],
+    "names": [
+      "Maimonides"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the claims under it are checked separately."
   },
   "content/books/exodus/reception.json#e3866d91ac": {
     "sentence": "In his Summa Theologiae, left unfinished at his death, Thomas Aquinas asked which name fits God best.",
-    "names": ["Aquinas"],
+    "names": [
+      "Aquinas"
+    ],
     "verdict": "ok",
-    "sources": ["aquinas-summa-1-13", "wikipedia-summa-theologica"],
+    "sources": [
+      "aquinas-summa-1-13",
+      "wikipedia-summa-theologica"
+    ],
     "note": "New Advent, Summa I q.13 a.11: 'Whether this name, HE WHO IS, is the most proper name of God?', answered from Exodus 3:13-14. Wikipedia, Summa Theologica: 'Unfinished at his death in 1274'."
   },
   "content/books/exodus/reception.json#e4069c99f9": {
     "sentence": "In about 2023 Avraham Faust put the group at a few thousand people, or perhaps only hundreds.",
-    "names": ["Faust"],
+    "names": [
+      "Faust"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-the-exodus"],
+    "sources": [
+      "wikipedia-the-exodus"
+    ],
     "note": "Opened The Exodus: quotes Avraham Faust (2023) that the group was in the range of a few thousands, or even perhaps only hundreds."
   },
   "content/books/exodus/reception.json#e6fd58f43c": {
     "sentence": "Harriet Tubman said she used it as a code song while leading people out of slavery.",
-    "names": ["Tubman"],
+    "names": [
+      "Tubman"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-go-down-moses"],
+    "sources": [
+      "wikipedia-go-down-moses"
+    ],
     "note": "Wikipedia, Go Down Moses: Bradford's Scenes in the Life of Harriet Tubman (1869) 'quotes Tubman as saying she used Go Down Moses as one of two code songs used with fugitive enslaved people'."
   },
   "content/books/exodus/reception.json#ea9160d677": {
     "sentence": "Maimonides wrote The Guide for the Perplexed in Arabic, using Hebrew letters.",
-    "names": ["Maimonides"],
+    "names": [
+      "Maimonides"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-guide-for-the-perplexed"],
+    "sources": [
+      "wikipedia-guide-for-the-perplexed"
+    ],
     "note": "Wikipedia, The Guide for the Perplexed: 'Maimonides' autograph draft of Dalalat al-ha'irin, written in Standard Arabic with Hebrew script'; language Judeo-Arabic."
   }
 }

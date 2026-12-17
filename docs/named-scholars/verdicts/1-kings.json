@@ -1,35 +1,54 @@
 {
   "content/books/1-kings/ideas/a-still-small-voice.json#7f3ccf9da8": {
     "sentence": "Rashi, following Targum Jonathan, reads the still small voice as a voice coming out of silence.",
-    "names": ["Rashi"],
+    "names": [
+      "Rashi"
+    ],
     "verdict": "ok",
-    "sources": ["rashi-1-kings-19-12"],
+    "sources": [
+      "rashi-1-kings-19-12"
+    ],
     "note": "Same Rashi: quotes Targum Yonoson's rendering, then 'a voice coming out of the silence'."
   },
   "content/books/1-kings/ideas/a-still-small-voice.json#de1b03efed": {
     "sentence": "Rashi, following the Aramaic Targum, speaks of a voice coming out of the silence.",
-    "names": ["Rashi"],
+    "names": [
+      "Rashi"
+    ],
     "verdict": "ok",
-    "sources": ["rashi-1-kings-19-12"],
+    "sources": [
+      "rashi-1-kings-19-12"
+    ],
     "note": "Sefaria Rashi on 1 Kgs 19:12 (Metsudah): cites Targum Yonoson, then 'it is a voice coming out of the silence'."
   },
   "content/books/1-kings/ideas/a-still-small-voice.json#f17034ff8a": {
     "sentence": "Elijah must not only shake the people with signs like earthquake and fire, Henry wrote, but also try to persuade them with a still small voice.",
-    "names": ["Henry"],
+    "names": [
+      "Henry"
+    ],
     "verdict": "ok",
-    "sources": ["matthew-henry-1-kings-19"],
+    "sources": [
+      "matthew-henry-1-kings-19"
+    ],
     "note": "Henry on 1 Kgs 19 (CCEL): 'he must not only awaken and terrify the people with amazing signs, like the earthquake and fire, but he must endeavour, with a still small voice, to convince and persuade them'."
   },
   "content/books/1-kings/ideas/ahabs-last-battle.json#03c4aca93a": {
     "sentence": "Nadav Na'aman suggests the 2,000 chariots is a mistake for 200.",
-    "names": ["Na'aman"],
+    "names": [
+      "Na'aman"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-kurkh-monoliths", "wikipedia-battle-of-qarqar"],
+    "sources": [
+      "wikipedia-kurkh-monoliths",
+      "wikipedia-battle-of-qarqar"
+    ],
     "note": "Wikipedia Battle of Qarqar: 'Nadav Na'aman believes it to be a scribal error... 200 instead of 2,000 chariots'."
   },
   "content/books/1-kings/ideas/ahabs-last-battle.json#97d0ffd606": {
     "sentence": "Many scholars think the number is inflated, and Nadav Na'aman suggests a scribal error for 200 chariots.",
-    "names": ["Na'aman"],
+    "names": [
+      "Na'aman"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-kurkh-monoliths",
@@ -40,30 +59,46 @@
   },
   "content/books/1-kings/ideas/an-understanding-heart.json#01ef97726e": {
     "sentence": "Rashi reads Solomon's question, Who is able to judge this great people? as worry about the weight of the job.",
-    "names": ["Rashi"],
+    "names": [
+      "Rashi"
+    ],
     "verdict": "ok",
-    "sources": ["rashi-1-kings-3-9"],
+    "sources": [
+      "rashi-1-kings-3-9"
+    ],
     "note": "Sefaria Rashi on 1 Kgs 3:9: since they are many, they have many dealings and I have no time to deliberate; their legal decisions are very difficult."
   },
   "content/books/1-kings/ideas/an-understanding-heart.json#4a2f319145": {
     "sentence": "Rashi explains Solomon's request as fear of judging so large a people unjustly.",
-    "names": ["Rashi"],
+    "names": [
+      "Rashi"
+    ],
     "verdict": "ok",
-    "sources": ["rashi-1-kings-3-9"],
+    "sources": [
+      "rashi-1-kings-3-9"
+    ],
     "note": "Same: if I take from one and give to the other unjustly between Jews, I will be punished; hence a 'weighty' nation."
   },
   "content/books/1-kings/ideas/building-the-temple.json#1e9335ecaf": {
     "sentence": "Augustine read the earthly Temple as a figure of Christ and the church.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-17"],
+    "sources": [
+      "augustine-city-of-god-17"
+    ],
     "note": "CoG 17.3 and 17.12: the temple built by Solomon among events that 'were types of the heavenly Jerusalem'; the house of God is the temple made of men, the people of God, with Christ."
   },
   "content/books/1-kings/ideas/building-the-temple.json#355b69d782": {
     "sentence": "Augustine saw Solomon's Temple as a shadow of something greater: Christ and his people, a house of God built of people, not of stones.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "fixed",
-    "sources": ["augustine-city-of-god-17"],
+    "sources": [
+      "augustine-city-of-god-17"
+    ],
     "note": "Dropped '(about 420)': no opened page dates Book 17 (Wikipedia gives only completion in 426). 'Living stones' is not Augustine's; CoG 17.8 and 17.12 (New Advent): a house of God 'not of wood and stone, but of men'; the temple 'made of men, not of stones'; Solomon's temple among things that 'were types of the heavenly Jerusalem'. Footnote added.",
     "verified": {
       "ok": true,
@@ -72,9 +107,13 @@
   },
   "content/books/1-kings/ideas/building-the-temple.json#4f527adfe5": {
     "sentence": "William Dever says the biblical description closely resembles other temples of its time, Phoenician, Assyrian and Philistine.",
-    "names": ["Dever"],
+    "names": [
+      "Dever"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-solomons-temple"],
+    "sources": [
+      "wikipedia-solomons-temple"
+    ],
     "note": "Was 'Bronze and Iron Age parallels for every feature'; no opened page has that. Wikipedia Solomon's Temple: 'William G. Dever argues that the biblical description of the Temple itself shows profound similarities with other temples of the time (Phoenician, Assyrian and Philistine)'. Footnote added.",
     "verified": {
       "ok": true,
@@ -83,49 +122,79 @@
   },
   "content/books/1-kings/ideas/fire-on-mount-carmel.json#1b7b0f621c": {
     "sentence": "Others point to a sky god: Baal Shamin, the Lord of Heaven, or Hadad, the storm god later worshiped on Carmel itself, as Michael Avi-Yonah argued.",
-    "names": ["Avi-Yonah"],
+    "names": [
+      "Avi-Yonah"
+    ],
     "verdict": "ok",
-    "sources": ["ej-carmel", "wikipedia-mount-carmel", "bonnet-2005-melqart"],
+    "sources": [
+      "ej-carmel",
+      "wikipedia-mount-carmel",
+      "bonnet-2005-melqart"
+    ],
     "note": "EJ 'Carmel, Mount' (Avi-Yonah, section signed by him): a Roman inscription says the Phoenicians worshiped 'the god Hadad, the Baal of Carmel', then the Elijah contest; Wikipedia Mount Carmel: Avi-Yonah in 1952 published the 'Heliopolitan Zeus of Carmel' inscription, the Greco-Roman form of Hadad; Bonnet: Melqart, or Baal Shamin 'another good possibility for the Carmel episode'."
   },
   "content/books/1-kings/ideas/fire-on-mount-carmel.json#4485a722d8": {
     "sentence": "Michael Avi-Yonah argued for Hadad.",
-    "names": ["Avi-Yonah"],
+    "names": [
+      "Avi-Yonah"
+    ],
     "verdict": "ok",
-    "sources": ["ej-carmel", "wikipedia-mount-carmel"],
+    "sources": [
+      "ej-carmel",
+      "wikipedia-mount-carmel"
+    ],
     "note": "EJ article by Avi-Yonah: Hadad, the Baal of Carmel; Wikipedia: Avi-Yonah's 1952 inscription identifies Carmel's god with Hadad."
   },
   "content/books/1-kings/ideas/fire-on-mount-carmel.json#8a89a11466": {
     "sentence": "Rashi explains the two opinions as the people not knowing how to decide who is God.",
-    "names": ["Rashi"],
+    "names": [
+      "Rashi"
+    ],
     "verdict": "ok",
-    "sources": ["rashi-1-kings-18-21"],
+    "sources": [
+      "rashi-1-kings-18-21"
+    ],
     "note": "Rashi: 'Two thoughts, because you do not know how to decide who is God.'"
   },
   "content/books/1-kings/ideas/fire-on-mount-carmel.json#cce9995f45": {
     "sentence": "Rashi explains waver between two opinions as having two thoughts at once, because the people did not know how to decide who is God.",
-    "names": ["Rashi"],
+    "names": [
+      "Rashi"
+    ],
     "verdict": "ok",
-    "sources": ["rashi-1-kings-18-21"],
+    "sources": [
+      "rashi-1-kings-18-21"
+    ],
     "note": "Sefaria Rashi on 1 Kgs 18:21: 'Two thoughts, because you do not know how to decide who is God.'"
   },
   "content/books/1-kings/ideas/golden-calves.json#69701ad3bc": {
     "sentence": "Driver in 1911, have read the Exodus story as partly a hidden rebuke of Jeroboam's shrines.",
-    "names": ["Driver"],
+    "names": [
+      "Driver"
+    ],
     "verdict": "ok",
-    "sources": ["cambridge-bible-exodus-32"],
+    "sources": [
+      "cambridge-bible-exodus-32"
+    ],
     "note": "Driver, Cambridge Bible Exodus (1911) on 32:4: 'the narrator had used the plural for the purpose of introducing a covert polemic against the calf-worship of the N. kingdom'."
   },
   "content/books/1-kings/ideas/kings-after-the-split.json#16a84b4c7c": {
     "sentence": "Shoshenq I, founder of Egypt's 22nd dynasty, carved a list of towns he took in Canaan on the Bubastite Portal at Karnak, and a fragment of his victory stele was found at Megiddo.",
-    "names": ["Portal"],
+    "names": [
+      "Portal"
+    ],
     "verdict": "not-a-scholar",
-    "sources": ["wikipedia-bubastite-portal", "wikipedia-shoshenq-i"],
+    "sources": [
+      "wikipedia-bubastite-portal",
+      "wikipedia-shoshenq-i"
+    ],
     "note": "History line about a king, not a scholar ('Portal' is the Bubastite Portal). Opened both: Bubastite Portal lists Canaanite towns conquered by Shoshenq I; Shoshenq I page calls him founder of the 22nd Dynasty and reports the Megiddo stela fragment."
   },
   "content/books/1-kings/ideas/kings-after-the-split.json#4ddabfe3fa": {
     "sentence": "Others, like Israel Finkelstein, doubt that Jerusalem was then the rich capital the Bible describes.",
-    "names": ["Finkelstein"],
+    "names": [
+      "Finkelstein"
+    ],
     "verdict": "fixed",
     "sources": [
       "wikipedia-israel-finkelstein",
@@ -139,14 +208,21 @@
   },
   "content/books/1-kings/ideas/kings-after-the-split.json#af4ea3f518": {
     "sentence": "Shoshenq I recorded his campaign in Canaan on the Bubastite Portal at Karnak, and a fragment of his stele was found at Megiddo.",
-    "names": ["Portal"],
+    "names": [
+      "Portal"
+    ],
     "verdict": "not-a-scholar",
-    "sources": ["wikipedia-bubastite-portal", "wikipedia-shoshenq-i"],
+    "sources": [
+      "wikipedia-bubastite-portal",
+      "wikipedia-shoshenq-i"
+    ],
     "note": "History line about a king, not a scholar. Bubastite Portal page: list of city states conquered by Shoshenq I; Shoshenq I page: limestone fragment at Megiddo interpreted as a victory stela."
   },
   "content/books/1-kings/ideas/kings-after-the-split.json#cf5e26cae1": {
     "sentence": "Israel Finkelstein and others see 10th-century Jerusalem as a small place, with no vast kingdom of David and Solomon.",
-    "names": ["Finkelstein"],
+    "names": [
+      "Finkelstein"
+    ],
     "verdict": "fixed",
     "sources": [
       "wikipedia-israel-finkelstein",
@@ -160,44 +236,68 @@
   },
   "content/books/1-kings/ideas/long-live-king-solomon.json#b42b6327e2": {
     "sentence": "Lillian Klein suggests that Nathan's offer to confirm Bathsheba's words hints the oath needed backing, and may not have been plain before.",
-    "names": ["Klein"],
+    "names": [
+      "Klein"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-adonijah"],
+    "sources": [
+      "wikipedia-adonijah"
+    ],
     "note": "Same Klein sentence on Wikipedia Adonijah."
   },
   "content/books/1-kings/ideas/long-live-king-solomon.json#c738fd9e1d": {
     "sentence": "Lillian Klein notes that Nathan promises to confirm Bathsheba's words, and wonders whether David had ever clearly promised the throne to Solomon.",
-    "names": ["Klein"],
+    "names": [
+      "Klein"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-adonijah"],
+    "sources": [
+      "wikipedia-adonijah"
+    ],
     "note": "Wikipedia Adonijah: 'Lillian R. Klein finds in Nathan's promise to confirm Bathsheba's statement a suggestion that her words may have required verification, and that there was no earlier definite promise in Solomon's favor.'"
   },
   "content/books/1-kings/ideas/naboths-vineyard.json#1828efe394": {
     "sentence": "Gaines also notes that she acts here as a ruler with real power, coming from Phoenicia, where a monarch's whim was often law.",
-    "names": ["Gaines"],
+    "names": [
+      "Gaines"
+    ],
     "verdict": "ok",
-    "sources": ["gaines-2000-how-bad-was-jezebel"],
+    "sources": [
+      "gaines-2000-how-bad-was-jezebel"
+    ],
     "note": "Gaines: 'Jezebel, on the other hand, hails from Phoenicia, where a monarch's whim is often tantamount to law'; 'this complex ruler'."
   },
   "content/books/1-kings/ideas/naboths-vineyard.json#a49299e228": {
     "sentence": "Some modern scholars, including Janet Howe Gaines, ask how much of her portrait comes from the writers' hostility to a foreign queen.",
-    "names": ["Gaines"],
+    "names": [
+      "Gaines"
+    ],
     "verdict": "ok",
-    "sources": ["gaines-2000-how-bad-was-jezebel"],
+    "sources": [
+      "gaines-2000-how-bad-was-jezebel"
+    ],
     "note": "Gaines, Bible Review: we must evaluate the motives of the Biblical authors; 'The Bible writer's antagonism stems primarily from Jezebel's religion'; she is 'a foreign idol worshiper'."
   },
   "content/books/1-kings/ideas/naboths-vineyard.json#c35d0ababf": {
     "sentence": "Some modern scholars, such as Janet Howe Gaines, find parts of the story hard to believe and suggest the writers made Jezebel a scapegoat, their hostility stemming mainly from her Baal worship.",
-    "names": ["Gaines"],
+    "names": [
+      "Gaines"
+    ],
     "verdict": "ok",
-    "sources": ["gaines-2000-how-bad-was-jezebel"],
+    "sources": [
+      "gaines-2000-how-bad-was-jezebel"
+    ],
     "note": "Gaines: 'Perhaps the Biblical compiler is using Jezebel as a scapegoat'; the story 'could instead be an exaggeration of fact, fabricated'; antagonism 'stems primarily from Jezebel's religion'."
   },
   "content/books/1-kings/ideas/solomons-heart-turns.json#4f328601dd": {
     "sentence": "Augustine pointed to Solomon's house full of strange women and false gods as proof that God's promise to David of an everlasting king could not be fully met in Solomon, but only in Christ.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "fixed",
-    "sources": ["augustine-city-of-god-17"],
+    "sources": [
+      "augustine-city-of-god-17"
+    ],
     "note": "Dropped '(about 420)', which no opened page gives. CoG 17.8: 'behold the house of Solomon full of strange women worshipping false gods'; the promise was not fulfilled in Solomon but in Christ.",
     "verified": {
       "ok": true,
@@ -206,35 +306,53 @@
   },
   "content/books/1-kings/ideas/solomons-heart-turns.json#78d1d25883": {
     "sentence": "Rabbi Yonatan says anyone who claims Solomon sinned is mistaken: his wives tried to turn him, but he did not follow, and he is blamed only because he failed to stop them.",
-    "names": ["Yonatan"],
+    "names": [
+      "Yonatan"
+    ],
     "verdict": "ok",
-    "sources": ["talmud-shabbat-56b"],
+    "sources": [
+      "talmud-shabbat-56b"
+    ],
     "note": "Sefaria Shabbat 56b: Rabbi Yonatan, 'Anyone who says that King Solomon sinned is nothing other than mistaken'; his wives tried to turn him but he did not go after them; 'since he should have protested... the verse ascribes to him liability as if he had sinned'."
   },
   "content/books/1-kings/ideas/solomons-heart-turns.json#9e5497fee7": {
     "sentence": "Augustine argued that the promise to David was not fulfilled in Solomon but in Christ.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-17"],
+    "sources": [
+      "augustine-city-of-god-17"
+    ],
     "note": "CoG 17.8: 'who thinks this grand promise was fulfilled in Solomon greatly errs'; fulfilled in Christ."
   },
   "content/books/1-kings/ideas/solomons-kingdom.json#00c28b421c": {
     "sentence": "William Dever holds that Solomon ruled and built, and dates the Gezer gate to the 10th century, but thinks the Bible's larger-than-life portrait of him is exaggerated.",
-    "names": ["Dever"],
+    "names": [
+      "Dever"
+    ],
     "verdict": "ok",
-    "sources": ["dever-2021-jjar-solomon"],
+    "sources": [
+      "dever-2021-jjar-solomon"
+    ],
     "note": "Dever 2021 abstract: a 10th-century Judahite state 'likely ruled by Solomon, even if the larger-than-life portrait of the Bible is exaggerated'; 'Our Solomonic date for the Field III gate at Gezer'."
   },
   "content/books/1-kings/ideas/solomons-kingdom.json#1045175719": {
     "sentence": "Amihai Mazar dates the relevant layers from deep in the 10th century into the 9th century BC, leaving room for building under Solomon.",
-    "names": ["Mazar"],
+    "names": [
+      "Mazar"
+    ],
     "verdict": "ok",
-    "sources": ["mazar-2021-jjar-beth-shean"],
+    "sources": [
+      "mazar-2021-jjar-beth-shean"
+    ],
     "note": "Mazar 2021: Iron IIA 'starting sometime during the first half of the 10th century BCE (ca. 980 BCE?)' into the 9th; Megiddo IVB-VA possibly founded in 'the Solomonic period'; Solomon's building verses may keep history."
   },
   "content/books/1-kings/ideas/solomons-kingdom.json#2f8d287b93": {
     "sentence": "Israel Finkelstein's low chronology moves these layers into the 9th century BC, so that the gates at Megiddo and Hazor may have nothing to do with Solomon and belong to the Omride kings.",
-    "names": ["Finkelstein"],
+    "names": [
+      "Finkelstein"
+    ],
     "verdict": "fixed",
     "sources": [
       "finkelstein-silberman-bibleinterp-2001",
@@ -249,7 +367,11 @@
   },
   "content/books/1-kings/ideas/solomons-kingdom.json#3bbda9f2dd": {
     "sentence": "Israel Finkelstein's low chronology dates them about a century later, to the time of Omri and Ahab. Amihai Mazar and William Dever defend a 10th-century date for at least some of the work, though Dever thinks the Bible's larger-than-life picture of Solomon is exaggerated.",
-    "names": ["Dever", "Finkelstein", "Mazar"],
+    "names": [
+      "Dever",
+      "Finkelstein",
+      "Mazar"
+    ],
     "verdict": "fixed",
     "sources": [
       "wikipedia-united-monarchy",
@@ -266,35 +388,56 @@
   },
   "content/books/1-kings/ideas/solomons-kingdom.json#743af32361": {
     "sentence": "Yigael Yadin dated them to Solomon in the 1950s, linking them to 1 Kings 9:15.",
-    "names": ["Yadin"],
+    "names": [
+      "Yadin"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-gezer", "dever-2021-jjar-solomon"],
+    "sources": [
+      "wikipedia-gezer",
+      "dever-2021-jjar-solomon"
+    ],
     "note": "Wikipedia Gezer: identical gates at Megiddo and Hazor, and following the Bible's account of Solomon's building in the three cities 'Yigael Yadin proved in 1957' the Gezer gate Solomonic; Dever 2021: Yadin (1958) took it as the gate of 1 Kgs 9:15-17."
   },
   "content/books/1-kings/ideas/solomons-prayer.json#0da6c4d990": {
     "sentence": "Critical scholars see Kings as shaped by Deuteronomistic editors and finished in or after the exile, as Martin Noth later argued for a whole Deuteronomistic History.",
-    "names": ["History"],
+    "names": [
+      "History"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-deuteronomist"],
+    "sources": [
+      "wikipedia-deuteronomist"
+    ],
     "note": "Opened Deuteronomist: term coined 1943 by Martin Noth for Joshua-Kings as one 6th-century author's work explaining the exile; most scholars trace it to the Babylonian captivity, with later exilic editing."
   },
   "content/books/1-kings/ideas/solomons-prayer.json#c037c041ab": {
     "sentence": "Stanley Cook wrote in 1911 that the verses on captives presuppose the exile, so the prayer speaks to exiles directly.",
-    "names": ["Cook"],
+    "names": [
+      "Cook"
+    ],
     "verdict": "ok",
-    "sources": ["cook-britannica-1911-kings"],
+    "sources": [
+      "cook-britannica-1911-kings"
+    ],
     "note": "Cook, EB 1911 Kings: 'vv. 44-51 presuppose the exile'."
   },
   "content/books/1-kings/ideas/to-your-tents-o-israel.json#0ffe4c564d": {
     "sentence": "Others, like William Dever and Amihai Mazar, hold that a real, if smaller, kingdom came before the split.",
-    "names": ["Dever", "Mazar"],
+    "names": [
+      "Dever",
+      "Mazar"
+    ],
     "verdict": "ok",
-    "sources": ["dever-2021-jjar-solomon", "mazar-2021-jjar-beth-shean"],
+    "sources": [
+      "dever-2021-jjar-solomon",
+      "mazar-2021-jjar-beth-shean"
+    ],
     "note": "Dever 2021: a 10th-century centralized state 'likely ruled by Solomon'; Mazar 2021: 'The Davidic state should perhaps be understood as a short-lived tribal alliance... having an impact on extensive territories'."
   },
   "content/books/1-kings/ideas/to-your-tents-o-israel.json#22b989c898": {
     "sentence": "Israel Finkelstein argues that Israel and Judah had distinct histories, that the northern kingdom grew into a strong state first under the Omrides, and that there was no vast kingdom of David and Solomon.",
-    "names": ["Finkelstein"],
+    "names": [
+      "Finkelstein"
+    ],
     "verdict": "ok",
     "sources": [
       "finkelstein-silberman-bibleinterp-2001",
@@ -304,28 +447,43 @@
   },
   "content/books/1-kings/ideas/to-your-tents-o-israel.json#6d2af3a38f": {
     "sentence": "Augustine saw the division as a result of Solomon's sin, lasting until the whole nation was carried off to Babylon.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-17"],
+    "sources": [
+      "augustine-city-of-god-17"
+    ],
     "note": "CoG 17.7: 'on account of the sin of Solomon, in the reign of his son Rehoboam, Israel was divided in two... until that whole nation was overthrown... and carried away by the Chaldeans'."
   },
   "content/books/1-kings/ideas/to-your-tents-o-israel.json#85ef35ac1c": {
     "sentence": "William Dever argues that a real kingdom, likely ruled by Solomon, existed in the 10th century BC, though the Bible's larger-than-life portrait is exaggerated.",
-    "names": ["Dever"],
+    "names": [
+      "Dever"
+    ],
     "verdict": "ok",
-    "sources": ["dever-2021-jjar-solomon", "wikipedia-william-g-dever"],
+    "sources": [
+      "dever-2021-jjar-solomon",
+      "wikipedia-william-g-dever"
+    ],
     "note": "Dever 2021 abstract: by the 10th century a state 'likely ruled by Solomon, even if the larger-than-life portrait of the Bible is exaggerated'."
   },
   "content/books/1-kings/ideas/to-your-tents-o-israel.json#a5c3897af3": {
     "sentence": "Augustine traced the division of the kingdom to Solomon's sin.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-17"],
+    "sources": [
+      "augustine-city-of-god-17"
+    ],
     "note": "CoG 17.7: 'on account of the sin of Solomon... Israel was divided in two'."
   },
   "content/books/1-kings/ideas/to-your-tents-o-israel.json#c9ec78988e": {
     "sentence": "Some, like Israel Finkelstein, think Israel and Judah grew up as separate kingdoms, and that the Bible tells their history as one kingdom split in two.",
-    "names": ["Finkelstein"],
+    "names": [
+      "Finkelstein"
+    ],
     "verdict": "ok",
     "sources": [
       "finkelstein-silberman-bibleinterp-2001",
@@ -335,28 +493,42 @@
   },
   "content/books/1-kings/ideas/to-your-tents-o-israel.json#e5579903f6": {
     "sentence": "Amihai Mazar sees in the story the memory of a real but short-lived alliance under David.",
-    "names": ["Mazar"],
+    "names": [
+      "Mazar"
+    ],
     "verdict": "ok",
-    "sources": ["mazar-2021-jjar-beth-shean"],
+    "sources": [
+      "mazar-2021-jjar-beth-shean"
+    ],
     "note": "Mazar 2021: house of David traditions 'indicate a substantial historical memory. The Davidic state should perhaps be understood as a short-lived tribal alliance'."
   },
   "content/books/1-kings/reception.json#584bb76916": {
     "sentence": "Augustine of Hippo",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-17"],
+    "sources": [
+      "augustine-city-of-god-17"
+    ],
     "note": "Heading."
   },
   "content/books/1-kings/reception.json#5dd095171c": {
     "sentence": "In Book 17 of The City of God, Augustine argues that God's promises to David's son were not fully kept in Solomon, because Solomon fell into idolatry.",
-    "names": ["Augustine"],
+    "names": [
+      "Augustine"
+    ],
     "verdict": "ok",
-    "sources": ["augustine-city-of-god-17"],
+    "sources": [
+      "augustine-city-of-god-17"
+    ],
     "note": "CoG 17.8: promise not fulfilled in Solomon, whose house was full of strange women and who was 'cast down into the same idolatry'."
   },
   "content/books/1-kings/reception.json#687e7007bb": {
     "sentence": "Rashi",
-    "names": ["Rashi"],
+    "names": [
+      "Rashi"
+    ],
     "verdict": "ok",
     "sources": [
       "rashi-1-kings-3-9",
@@ -367,9 +539,13 @@
   },
   "content/books/1-kings/reception.json#7bfe6f336f": {
     "sentence": "Rashi of Troyes is one of the leading Jewish Bible teachers of the Middle Ages.",
-    "names": ["Rashi"],
+    "names": [
+      "Rashi"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-rashi"],
+    "sources": [
+      "wikipedia-rashi"
+    ],
     "note": "Was 'the best known Jewish Bible teacher'; no opened page says so. Wikipedia Rashi: born and died in Troyes, 'generally considered a leading biblical exegete in the Middle Ages'. Now 'one of the leading Jewish Bible teachers of the Middle Ages'.",
     "verified": {
       "ok": true,
@@ -378,7 +554,10 @@
   },
   "content/books/1-kings/reception.json#a547bbbadc": {
     "sentence": "Amihai Mazar and William Dever keep some of this building in the 10th century BC and see a real but modest kingdom.",
-    "names": ["Mazar", "Dever"],
+    "names": [
+      "Mazar",
+      "Dever"
+    ],
     "verdict": "fixed",
     "sources": [
       "mazar-2021-jjar-beth-shean",
@@ -393,14 +572,20 @@
   },
   "content/books/1-kings/reception.json#a83350450a": {
     "sentence": "In Shabbat 56b, Rabbi Yonatan says anyone who claims Solomon sinned is mistaken, and reads 1 Kings 11 as blaming him for not stopping his wives.",
-    "names": ["Yonatan"],
+    "names": [
+      "Yonatan"
+    ],
     "verdict": "ok",
-    "sources": ["talmud-shabbat-56b"],
+    "sources": [
+      "talmud-shabbat-56b"
+    ],
     "note": "Sefaria Shabbat 56b: Rabbi Yonatan, anyone who says Solomon sinned is mistaken; liable because he should have protested his wives' conduct."
   },
   "content/books/1-kings/reception.json#bc04989d50": {
     "sentence": "Israel Finkelstein's low chronology moves the palaces and gates once credited to Solomon at Megiddo and Hazor to the time of Omri and Ahab, and sees Solomon as the chief of a small polity in Judah.",
-    "names": ["Finkelstein"],
+    "names": [
+      "Finkelstein"
+    ],
     "verdict": "fixed",
     "sources": [
       "wikipedia-israel-finkelstein",
@@ -415,7 +600,11 @@
   },
   "content/books/1-kings/reception.json#bfc307b24e": {
     "sentence": "Finkelstein, Mazar and Dever",
-    "names": ["Finkelstein", "Mazar", "Dever"],
+    "names": [
+      "Finkelstein",
+      "Mazar",
+      "Dever"
+    ],
     "verdict": "ok",
     "sources": [
       "wikipedia-israel-finkelstein",
@@ -426,9 +615,13 @@
   },
   "content/books/1-kings/reception.json#d666eca38b": {
     "sentence": "The German scholar Martin Noth argued in 1943 that Deuteronomy through Kings is one history, written in the 500s BC to explain why Israel and Judah fell.",
-    "names": ["Noth"],
+    "names": [
+      "Noth"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-deuteronomist"],
+    "sources": [
+      "wikipedia-deuteronomist"
+    ],
     "note": "Wikipedia Deuteronomist: term coined 'in 1943 by the German biblical scholar Martin Noth'; a single 6th-century BCE author explaining the fall and exile; Deuteronomy as introduction to the history 'Deuteronomy to Kings'."
   }
 }

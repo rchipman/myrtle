@@ -1,9 +1,13 @@
 {
   "content/books/3-john/book.json#1e54376246": {
     "sentence": "Dodd argued for about 96 to 110, after the harsh reign of Domitian.",
-    "names": ["Dodd"],
+    "names": [
+      "Dodd"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-third-epistle-of-john"],
+    "sources": [
+      "wikipedia-third-epistle-of-john"
+    ],
     "note": "Was 'after the Gospel of John'; Wikipedia gives Dodd's 96 to 110 as following from no mention of persecution, 'probably written after the harsh reign (AD 81–96)' of Domitian, so the reason now says that.",
     "verified": {
       "ok": true,
@@ -12,7 +16,9 @@
   },
   "content/books/3-john/book.json#346bfac90c": {
     "sentence": "No early writer clearly quotes it before the middle of the 200s, and Eusebius, about 325, still listed it among the disputed books.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "fixed",
     "sources": [
       "wikipedia-third-epistle-of-john",
@@ -27,9 +33,14 @@
   },
   "content/books/3-john/book.json#6b2ae33e3b": {
     "sentence": "Eusebius, about 325, listed 2 and 3 John as disputed and wondered whether they were by the evangelist or another man of the same name.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "fixed",
-    "sources": ["eusebius-church-history-3", "wikipedia-antilegomena"],
+    "sources": [
+      "eusebius-church-history-3",
+      "wikipedia-antilegomena"
+    ],
     "note": "Sentence unchanged; no source in reach gave the year, so Wikipedia Antilegomena is added: 'Eusebius, who wrote his Church History c. AD 325'. Eusebius, Church History 3.25.3: 'Among the disputed writings, which are nevertheless recognized by many... those that are called the second and third of John, whether they belong to the evangelist or to another person of the same name.'",
     "verified": {
       "ok": true,
@@ -38,23 +49,35 @@
   },
   "content/books/3-john/book.json#89a284dcb8": {
     "sentence": "Howard Marshall allowed any time from the 60s to the 90s.",
-    "names": ["Howard"],
+    "names": [
+      "Howard"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-third-epistle-of-john"],
+    "sources": [
+      "wikipedia-third-epistle-of-john"
+    ],
     "note": "Wikipedia: 'Marshall suggests a date of between the 60s and 90s.'"
   },
   "content/books/3-john/book.json#a98bcc3cd2": {
     "sentence": "Robinson dated 3 John to about 60 to 65, and I.",
-    "names": ["Robinson"],
+    "names": [
+      "Robinson"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-third-epistle-of-john"],
+    "sources": [
+      "wikipedia-third-epistle-of-john"
+    ],
     "note": "Wikipedia: 'the scholar John A. T. Robinson, who dates 3 John to c. AD 60–65'."
   },
   "content/books/3-john/book.json#ba90bdf3aa": {
     "sentence": "Jerome wrote that they were said to be by John the presbyter, whose tomb was shown at Ephesus.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "fixed",
-    "sources": ["jerome-lives-of-illustrious-men"],
+    "sources": [
+      "jerome-lives-of-illustrious-men"
+    ],
     "note": "Was 'Jerome wrote that many credited them to John the presbyter'; Jerome says only that they 'are said to be the work of John the presbyter to the memory of whom another sepulchre is shown at Ephesus' (De viris illustribus 9), so 'many' is dropped.",
     "verified": {
       "ok": true,
@@ -63,128 +86,197 @@
   },
   "content/books/3-john/ideas/diotrephes-who-loves-to-be-first.json#191093dc3f": {
     "sentence": "Walter Bauer saw Diotrephes as a heretic.",
-    "names": ["Bauer"],
+    "names": [
+      "Bauer"
+    ],
     "verdict": "ok",
-    "sources": ["van-der-watt-hospitality-3-john"],
+    "sources": [
+      "van-der-watt-hospitality-3-john"
+    ],
     "note": "Van der Watt (2014): Harnack (1897:3) saw a clash between the older provincial missionary system of travelling missionaries and authority in local congregations, 'This would make Diotrephes the first local monarchic bishop whose name we know'; Walter Bauer took Diotrephes as representative of heresy; Käsemann (1951) saw him as the orthodox Christian who excommunicated the Elder; Brown 'in general agreement with Malherbe's thesis'; the article weighs Malina's response to Malherbe."
   },
   "content/books/3-john/ideas/diotrephes-who-loves-to-be-first.json#6318c6dd74": {
     "sentence": "Adolf von Harnack, in 1897, saw a clash between travelling missionaries and leaders rooted in one church, and called Diotrephes the first local bishop whose name we know.",
-    "names": ["Harnack"],
+    "names": [
+      "Harnack"
+    ],
     "verdict": "ok",
-    "sources": ["van-der-watt-hospitality-3-john", "wikipedia-diotrephes"],
+    "sources": [
+      "van-der-watt-hospitality-3-john",
+      "wikipedia-diotrephes"
+    ],
     "note": "Van der Watt (2014): Harnack (1897:3) saw a clash between the older provincial missionary system of travelling missionaries and authority in local congregations, 'This would make Diotrephes the first local monarchic bishop whose name we know'; Walter Bauer took Diotrephes as representative of heresy; Käsemann (1951) saw him as the orthodox Christian who excommunicated the Elder; Brown 'in general agreement with Malherbe's thesis'; the article weighs Malina's response to Malherbe. Wikipedia Diotrephes: Harnack saw him as 'the earliest monarchical bishop whose name has survived'."
   },
   "content/books/3-john/ideas/diotrephes-who-loves-to-be-first.json#d85f12623d": {
     "sentence": "Adolf von Harnack, in 1897, called him the first local bishop whose name we know, holding his own church against the elder's travelling missionaries.",
-    "names": ["Harnack"],
+    "names": [
+      "Harnack"
+    ],
     "verdict": "ok",
-    "sources": ["van-der-watt-hospitality-3-john", "wikipedia-diotrephes"],
+    "sources": [
+      "van-der-watt-hospitality-3-john",
+      "wikipedia-diotrephes"
+    ],
     "note": "Van der Watt (2014): Harnack (1897:3) saw a clash between the older provincial missionary system of travelling missionaries and authority in local congregations, 'This would make Diotrephes the first local monarchic bishop whose name we know'; Walter Bauer took Diotrephes as representative of heresy; Käsemann (1951) saw him as the orthodox Christian who excommunicated the Elder; Brown 'in general agreement with Malherbe's thesis'; the article weighs Malina's response to Malherbe. Wikipedia Diotrephes: Harnack saw him as 'the earliest monarchical bishop whose name has survived'."
   },
   "content/books/3-john/ideas/diotrephes-who-loves-to-be-first.json#e130592250": {
     "sentence": "Raymond Brown largely agreed.",
-    "names": ["Brown"],
+    "names": [
+      "Brown"
+    ],
     "verdict": "ok",
-    "sources": ["van-der-watt-hospitality-3-john"],
+    "sources": [
+      "van-der-watt-hospitality-3-john"
+    ],
     "note": "Van der Watt (2014): Harnack (1897:3) saw a clash between the older provincial missionary system of travelling missionaries and authority in local congregations, 'This would make Diotrephes the first local monarchic bishop whose name we know'; Walter Bauer took Diotrephes as representative of heresy; Käsemann (1951) saw him as the orthodox Christian who excommunicated the Elder; Brown 'in general agreement with Malherbe's thesis'; the article weighs Malina's response to Malherbe."
   },
   "content/books/3-john/ideas/diotrephes-who-loves-to-be-first.json#ecae169927": {
     "sentence": "Walter Bauer took him as a heretic.",
-    "names": ["Bauer"],
+    "names": [
+      "Bauer"
+    ],
     "verdict": "ok",
-    "sources": ["van-der-watt-hospitality-3-john", "wikipedia-diotrephes"],
+    "sources": [
+      "van-der-watt-hospitality-3-john",
+      "wikipedia-diotrephes"
+    ],
     "note": "Van der Watt (2014): Harnack (1897:3) saw a clash between the older provincial missionary system of travelling missionaries and authority in local congregations, 'This would make Diotrephes the first local monarchic bishop whose name we know'; Walter Bauer took Diotrephes as representative of heresy; Käsemann (1951) saw him as the orthodox Christian who excommunicated the Elder; Brown 'in general agreement with Malherbe's thesis'; the article weighs Malina's response to Malherbe. Wikipedia Diotrephes: Harnack saw him as 'the earliest monarchical bishop whose name has survived'."
   },
   "content/books/3-john/reception.json#0285f6d35a": {
     "sentence": "Origen",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/3-john/reception.json#0d27144877": {
     "sentence": "Adolf von Harnack",
-    "names": ["Harnack"],
+    "names": [
+      "Harnack"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/3-john/reception.json#29bd53b358": {
     "sentence": "Athanasius of Alexandria",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/3-john/reception.json#375769ad25": {
     "sentence": "In his Easter letter of 367, Athanasius listed the books of the New Testament as the 27 we know today, three letters of John among them.",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["athanasius-festal-letter-39"],
+    "sources": [
+      "athanasius-festal-letter-39"
+    ],
     "note": "Festal Letter 39, headed 'For 367': the four Gospels, Acts, seven Catholic epistles 'of John, three', fourteen of Paul and Revelation, 27 books."
   },
   "content/books/3-john/reception.json#5f4af04456": {
     "sentence": "Eusebius, Church History, book 6, chapter 25",
-    "names": ["Eusebius", "History"],
+    "names": [
+      "Eusebius",
+      "History"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-6"],
+    "sources": [
+      "eusebius-church-history-6"
+    ],
     "note": "Citation label; the quote is at Church History 6.25.10 on the page opened. Eusebius, Church History 6.25.10, on Origen: 'He has left also an epistle of very few lines; perhaps also a second and third; but not all consider them genuine'."
   },
   "content/books/3-john/reception.json#72bd29b08e": {
     "sentence": "Jerome",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/3-john/reception.json#a00cf9ba0f": {
     "sentence": "Raymond Brown largely agreed, and Bruce Malina pushed back.",
-    "names": ["Brown"],
+    "names": [
+      "Brown"
+    ],
     "verdict": "ok",
-    "sources": ["van-der-watt-hospitality-3-john"],
+    "sources": [
+      "van-der-watt-hospitality-3-john"
+    ],
     "note": "Van der Watt (2014): Harnack (1897:3) saw a clash between the older provincial missionary system of travelling missionaries and authority in local congregations, 'This would make Diotrephes the first local monarchic bishop whose name we know'; Walter Bauer took Diotrephes as representative of heresy; Käsemann (1951) saw him as the orthodox Christian who excommunicated the Elder; Brown 'in general agreement with Malherbe's thesis'; the article weighs Malina's response to Malherbe."
   },
   "content/books/3-john/reception.json#b7f6e25333": {
     "sentence": "Church History, book 3, chapter 25",
-    "names": ["History"],
+    "names": [
+      "History"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-3"],
+    "sources": [
+      "eusebius-church-history-3"
+    ],
     "note": "Citation label; the quote is at Church History 3.25.3 on the page opened. Eusebius, Church History 3.25.3: 'Among the disputed writings, which are nevertheless recognized by many... those that are called the second and third of John, whether they belong to the evangelist or to another person of the same name.'"
   },
   "content/books/3-john/reception.json#c2574eed35": {
     "sentence": "Eusebius of Caesarea",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's person; each claim beneath is checked separately."
   },
   "content/books/3-john/reception.json#ce35d100f9": {
     "sentence": "Jerome reported that 2 and 3 John were said to be by John the presbyter, whose tomb was shown at Ephesus beside the evangelist's.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["jerome-lives-of-illustrious-men"],
+    "sources": [
+      "jerome-lives-of-illustrious-men"
+    ],
     "note": "De viris illustribus 9: the two short letters 'are said to be the work of John the presbyter to the memory of whom another sepulchre is shown at Ephesus to the present day'."
   },
   "content/books/3-john/reception.json#e7258a8c90": {
     "sentence": "Origen, as Eusebius reports him, accepted 1 John but was unsure of the two short letters.",
-    "names": ["Eusebius", "Origen"],
+    "names": [
+      "Eusebius",
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-6", "wikipedia-third-epistle-of-john"],
+    "sources": [
+      "eusebius-church-history-6",
+      "wikipedia-third-epistle-of-john"
+    ],
     "note": "Eusebius, Church History 6.25.10, on Origen: 'He has left also an epistle of very few lines; perhaps also a second and third; but not all consider them genuine'."
   },
   "content/books/3-john/reception.json#f1292b2652": {
     "sentence": "Eusebius listed 2 and 3 John among the disputed books, known to most but not accepted by all, and left open which John wrote them.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-3"],
+    "sources": [
+      "eusebius-church-history-3"
+    ],
     "note": "Eusebius, Church History 3.25.3: 'Among the disputed writings, which are nevertheless recognized by many... those that are called the second and third of John, whether they belong to the evangelist or to another person of the same name.'"
   },
   "content/books/3-john/reception.json#fb0fdcd40b": {
     "sentence": "The German historian Adolf von Harnack read 3 John as a clash between the old system of travelling missionaries and the rise of leaders rooted in one church.",
-    "names": ["Harnack"],
+    "names": [
+      "Harnack"
+    ],
     "verdict": "ok",
-    "sources": ["van-der-watt-hospitality-3-john", "wikipedia-diotrephes"],
+    "sources": [
+      "van-der-watt-hospitality-3-john",
+      "wikipedia-diotrephes"
+    ],
     "note": "Van der Watt (2014): Harnack (1897:3) saw a clash between the older provincial missionary system of travelling missionaries and authority in local congregations, 'This would make Diotrephes the first local monarchic bishop whose name we know'; Walter Bauer took Diotrephes as representative of heresy; Käsemann (1951) saw him as the orthodox Christian who excommunicated the Elder; Brown 'in general agreement with Malherbe's thesis'; the article weighs Malina's response to Malherbe."
   }
 }

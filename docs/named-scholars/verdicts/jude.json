@@ -1,72 +1,116 @@
 {
   "content/books/jude/book.json#284ee645d1": {
     "sentence": "The letter was widely read by about 200, but Eusebius, about 325, still listed it among the disputed books, and the early Syriac Bible left it out.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2-23", "wikipedia-epistle-of-jude"],
+    "sources": [
+      "eusebius-church-history-2-23",
+      "wikipedia-epistle-of-jude"
+    ],
     "note": "Eusebius HE 2.23: the epistle of Jude disputed; WP: Eusebius antilegomena early fourth century, widely accepted by end of second century (Bauckham), oldest Peshitta lacks Jude"
   },
   "content/books/jude/book.json#6bcdf71c23": {
     "sentence": "Many scholars, Bart Ehrman among them, place it near the end of the first century, since it looks back on the apostles and uses terms like those of the later letters.",
-    "names": ["Ehrman"],
+    "names": [
+      "Ehrman"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-epistle-of-jude"],
+    "sources": [
+      "wikipedia-epistle-of-jude"
+    ],
     "note": "WP: later dates for the letter's references to the apostles as if past; Bart Ehrman agrees end of first century, terminology like the pastoral epistles"
   },
   "content/books/jude/book.json#97eed9d835": {
     "sentence": "Catholic tradition long identified the writer with this apostle, also called Thaddeus, and Jerome counted Jesus' brothers as his cousins.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-epistle-of-jude", "jerome-lives-4-jude"],
+    "sources": [
+      "wikipedia-epistle-of-jude",
+      "jerome-lives-4-jude"
+    ],
     "note": "WP Epistle of Jude: Saint Jerome believed Mary and Joseph lifelong virgins, so James and Jude were cousins"
   },
   "content/books/jude/ideas/contend-for-the-faith.json#811827ad17": {
     "sentence": "Richard Bauckham notes that the letter would be a poor attack on Gnosticism, and many conclude that its vague charges leave the opponents' identity unknown.",
-    "names": ["Bauckham"],
+    "names": [
+      "Bauckham"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-epistle-of-jude"],
+    "sources": [
+      "wikipedia-epistle-of-jude"
+    ],
     "note": "WP: Bauckham, 'If Jude's polemic is really aimed against Gnosticism it is singularly inept'; opponents' identity uncertain"
   },
   "content/books/jude/ideas/keep-yourselves-in-gods-love.json#a9d066ca75": {
     "sentence": "Davids counts Jude's closing doxology among the finest in the Bible.",
-    "names": ["Davids"],
+    "names": [
+      "Davids"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-epistle-of-jude"],
+    "sources": [
+      "wikipedia-epistle-of-jude"
+    ],
     "note": "WP: doxology considered by Peter H. Davids one of the highest in quality in the Bible"
   },
   "content/books/jude/ideas/michael-and-enoch.json#556ee0ccff": {
     "sentence": "Jerome, in 392, reported that many rejected Jude's letter because it quotes the apocryphal Book of Enoch.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["jerome-lives-4-jude"],
+    "sources": [
+      "jerome-lives-4-jude"
+    ],
     "note": "Lives of Illustrious Men 4 (written fourteenth year of Theodosius, 392): rejected by many because it quotes apocryphal Enoch"
   },
   "content/books/jude/ideas/michael-and-enoch.json#b07ea3ad35": {
     "sentence": "Tertullian, about 200, argued that the Book of Enoch should not be rejected, since Enoch “possesses a testimony in the Apostle Jude.”",
-    "names": ["Tertullian"],
+    "names": [
+      "Tertullian"
+    ],
     "verdict": "ok",
-    "sources": ["tertullian-apparel-of-women-1"],
+    "sources": [
+      "tertullian-apparel-of-women-1"
+    ],
     "note": "New Advent Apparel of Women 1.3: 'Enoch possesses a testimony in the Apostle Jude', defending the Scripture of Enoch"
   },
   "content/books/jude/ideas/michael-and-enoch.json#fcadd69e0d": {
     "sentence": "Jerome added that by age and use Jude had gained authority, and most churches came to accept Jude while leaving 1 Enoch outside their Bibles.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["jerome-lives-4-jude", "wikipedia-book-of-enoch"],
+    "sources": [
+      "jerome-lives-4-jude",
+      "wikipedia-book-of-enoch"
+    ],
     "note": "Jerome: by age and use it has gained authority, reckoned among the Holy Scriptures"
   },
   "content/books/jude/reception.json#0285f6d35a": {
     "sentence": "Origen",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-origen"],
+    "sources": [
+      "wikipedia-origen"
+    ],
     "note": "Heading"
   },
   "content/books/jude/reception.json#2459e1ae2c": {
     "sentence": "Tertullian, a North African writer, treated Jude as an apostle's letter.",
-    "names": ["Tertullian"],
+    "names": [
+      "Tertullian"
+    ],
     "verdict": "fixed",
-    "sources": ["tertullian-apparel-of-women-1", "wikipedia-tertullian"],
+    "sources": [
+      "tertullian-apparel-of-women-1",
+      "wikipedia-tertullian"
+    ],
     "note": "'North African' had no page; added WP Tertullian: early Christian author from Carthage in the Roman province of Africa. Apparel of Women 1.3: 'the Apostle Jude'",
     "verified": {
       "ok": true,
@@ -75,58 +119,91 @@
   },
   "content/books/jude/reception.json#29bd53b358": {
     "sentence": "Athanasius of Alexandria",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["athanasius-festal-letter-39"],
+    "sources": [
+      "athanasius-festal-letter-39"
+    ],
     "note": "Heading"
   },
   "content/books/jude/reception.json#4e01200f8e": {
     "sentence": "Luther counted Hebrews, James, Jude and Revelation as disputed books.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-luthers-canon"],
+    "sources": [
+      "wikipedia-luthers-canon"
+    ],
     "note": "WP Luther's canon: Luther considered Hebrews, James, Jude and Revelation disputed books"
   },
   "content/books/jude/reception.json#50c60e5904": {
     "sentence": "Church History, book 2, chapter 23",
-    "names": ["History"],
+    "names": [
+      "History"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2-23"],
+    "sources": [
+      "eusebius-church-history-2-23"
+    ],
     "note": "Work label for Eusebius, Church History 2.23 on New Advent"
   },
   "content/books/jude/reception.json#72bd29b08e": {
     "sentence": "Jerome",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["jerome-lives-4-jude"],
+    "sources": [
+      "jerome-lives-4-jude"
+    ],
     "note": "Heading"
   },
   "content/books/jude/reception.json#7ff7379934": {
     "sentence": "Martin Luther",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-luthers-canon"],
+    "sources": [
+      "wikipedia-luthers-canon"
+    ],
     "note": "Heading"
   },
   "content/books/jude/reception.json#866d65880f": {
     "sentence": "Jerome said many had rejected Jude because it quotes the Book of Enoch.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["jerome-lives-4-jude"],
+    "sources": [
+      "jerome-lives-4-jude"
+    ],
     "note": "Lives 4: because it quotes the apocryphal Book of Enoch it is rejected by many"
   },
   "content/books/jude/reception.json#9248869466": {
     "sentence": "Origen of Alexandria used Jude with respect.",
-    "names": ["Origen"],
+    "names": [
+      "Origen"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-origen"],
+    "sources": [
+      "wikipedia-origen"
+    ],
     "note": "WP Origen: accepted the authenticity of 1 John, 1 Peter and Jude without question"
   },
   "content/books/jude/reception.json#a21ba60198": {
     "sentence": "The British scholar Richard Bauckham argued that Jude, the brother of Jesus, could well have written it.",
-    "names": ["Bauckham"],
+    "names": [
+      "Bauckham"
+    ],
     "verdict": "fixed",
-    "sources": ["wikipedia-epistle-of-jude", "wikipedia-richard-bauckham"],
+    "sources": [
+      "wikipedia-epistle-of-jude",
+      "wikipedia-richard-bauckham"
+    ],
     "note": "'British' had no page; added WP Richard Bauckham: English Anglican scholar. WP Jude: scholars defending authorship by the brother of James as plausible include Bauckham",
     "verified": {
       "ok": true,
@@ -135,30 +212,46 @@
   },
   "content/books/jude/reception.json#bdcb19b844": {
     "sentence": "Tertullian",
-    "names": ["Tertullian"],
+    "names": [
+      "Tertullian"
+    ],
     "verdict": "ok",
-    "sources": ["tertullian-apparel-of-women-1"],
+    "sources": [
+      "tertullian-apparel-of-women-1"
+    ],
     "note": "Heading"
   },
   "content/books/jude/reception.json#c2574eed35": {
     "sentence": "Eusebius of Caesarea",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2-23"],
+    "sources": [
+      "eusebius-church-history-2-23"
+    ],
     "note": "Heading"
   },
   "content/books/jude/reception.json#d03238019f": {
     "sentence": "Eusebius put Jude among the disputed books.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["eusebius-church-history-2-23"],
+    "sources": [
+      "eusebius-church-history-2-23"
+    ],
     "note": "HE 2.23: it is disputed, as is the epistle that bears the name of Jude"
   },
   "content/books/jude/reception.json#fd35188d28": {
     "sentence": "In his Easter letter of 367, Athanasius listed the 27 books of today's New Testament, with Jude among the seven general letters.",
-    "names": ["Athanasius"],
+    "names": [
+      "Athanasius"
+    ],
     "verdict": "ok",
-    "sources": ["athanasius-festal-letter-39"],
+    "sources": [
+      "athanasius-festal-letter-39"
+    ],
     "note": "New Advent Festal Letter 39 (367): James one, Peter two, John three, Jude one, with the NT list"
   }
 }
