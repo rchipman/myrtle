@@ -512,8 +512,11 @@ export function BookCover({
             paddingTop: (s.genre === "wisdom" ? 34 : 24) * u,
           }}
         >
-          {title.above && small(title.above)}
-          <FitTitle text={title.big} room={room} max={14 * u} floor={9.5 * u} />
+          {/* the spaces keep the words apart for anything reading the
+              cover's text ("the book of Ruth", not "the book ofRuth");
+              the flex column lays none of them out */}
+          {title.above && small(title.above)}{" "}
+          <FitTitle text={title.big} room={room} max={14 * u} floor={9.5 * u} />{" "}
           {title.below && <span className="mt-1">{small(title.below)}</span>}
           {/* how far through, once begun (full when finished): the passports' bar, in foil */}
           {begun && !bare && !(pop && won) && (

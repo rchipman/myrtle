@@ -193,6 +193,7 @@ export function ElsewhereMap({
     const top = ((y - y0) / ch) * 100;
     const [e] = evs;
     const many = evs.length > 1;
+    const tag = e.power ? e.title : spot(evs);
     return (
       <li
         key={`${e.id}-${as === "only" ? kindOf(e) : as}`}
@@ -207,13 +208,16 @@ export function ElsewhereMap({
           href={`#ev-${e.id}`}
           aria-label={
             many
-              ? `${evs.length} events near ${e.power ? e.title : spot(evs)}`
+              ? `${tag}: ${evs.length} events`
               : `${e.when}, ${where(e)}: ${e.title}`
           }
           className="badge relative -mt-[13px] -ml-[13px] block rounded-full transition-[scale] group-hover:scale-125 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
         >
-          <Mark e={e} count={evs.length} className="grid" />
-          {/* its place, beside it on a wide map (on its left near the edge) */}
+          {/* its place, beside it on a wide map (on its left near the edge).
+              Placed absolutely, so it comes first in the markup: the badge's
+              text then reads as its name does ("Mycenaean Greece 3",
+              "Mycenaean Greece: 3 events"; WCAG 2.5.3), the space between
+              collapsing on screen */}
           {withCard && (
             <span
               aria-hidden
@@ -222,9 +226,10 @@ export function ElsewhereMap({
                 left > 85 ? "right-full mr-1" : "left-full ml-1",
               )}
             >
-              {e.power ? e.title : spot(evs)}
+              {tag}
             </span>
-          )}
+          )}{" "}
+          <Mark e={e} count={evs.length} className="grid" />
         </a>
         {withCard && (
           <div
