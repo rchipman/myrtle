@@ -1,0 +1,383 @@
+{
+  "content/books/1-john/book.json#3fc349eacf": {
+    "sentence": "Eusebius, about 325, says the first letter was accepted without dispute, and Jerome credited it to the apostle, the author of the Gospel.",
+    "names": ["Eusebius", "Jerome"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3", "jerome-lives-of-illustrious-men"],
+    "note": "Eusebius HE 3.24.17 (New Advent): 'not only his Gospel, but also the former of his epistles, has been accepted without dispute'. Jerome, Lives 9, John the Apostle: 'He wrote also one Epistle which begins... That which was from the beginning'."
+  },
+  "content/books/1-john/book.json#95d470cfcf": {
+    "sentence": "In the 1800s Ernest Burton saw “no reasonable doubt” that the Gospel and the letter share one author.",
+    "names": ["Burton"],
+    "verdict": "ok",
+    "sources": ["wikipedia-first-epistle-of-john"],
+    "note": "Wikipedia First Epistle of John: 'at the end of the 19th century scholar Ernest DeWitt Burton wrote that there could be \"no reasonable doubt\" that 1 John and the gospel were written by the same author'."
+  },
+  "content/books/1-john/book.json#ba57f0d5a1": {
+    "sentence": "Papias, as Eusebius quotes him, spoke of a second John, “the presbyter,” a disciple of the Lord in Asia.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikisource-mcgiffert-eusebius-3-39"],
+    "note": "HE 3.39.4-6 (Wikisource, McGiffert): Papias names 'Aristion and the presbyter John, the disciples of the Lord'; Eusebius: two persons in Asia bore the name, two tombs at Ephesus."
+  },
+  "content/books/1-john/ideas/children-of-god.json#716c35dc36": {
+    "sentence": "John Wesley and the Methodist and Holiness traditions teach entire sanctification, a state of perfect love in this life, drawing on 1 John 3:9.",
+    "names": ["Wesley"],
+    "verdict": "ok",
+    "sources": ["wikipedia-christian-perfection"],
+    "note": "Same page: Methodist tradition calls it entire sanctification and perfect love; Holiness movement and Holiness Pentecostalism inherited it; Wesley read 1 John 3:9."
+  },
+  "content/books/1-john/ideas/children-of-god.json#8a9d814a9c": {
+    "sentence": "Wesley avoided the term “sinless perfection.”",
+    "names": ["Wesley"],
+    "verdict": "ok",
+    "sources": ["wikipedia-christian-perfection"],
+    "note": "'The term sinless perfection was one which Wesley never used because of its ambiguity.'"
+  },
+  "content/books/1-john/ideas/children-of-god.json#e9e0cdac88": {
+    "sentence": "John Wesley drew on 3:9 for his teaching of Christian perfection, a heart ruled by love, though he avoided the words “sinless perfection.”",
+    "names": ["Wesley"],
+    "verdict": "ok",
+    "sources": ["wikipedia-christian-perfection"],
+    "note": "Wikipedia Christian perfection: 'From his reading of Romans 6 and 1 John 3:9, Wesley concluded...'; perfection is union with God marked by pure love; '\"sinless perfection\" was one which Wesley never used'."
+  },
+  "content/books/1-john/ideas/god-is-light.json#765020d6d3": {
+    "sentence": "Dodd argued for “expiation,” the wiping away of sin.",
+    "names": ["Dodd"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-propitiation",
+      "nicole-christianity-today-propitiation"
+    ],
+    "note": "Wikipedia Propitiation: the case for 'expiation' 'was put forward by British scholar C. H. Dodd in 1935'; Nicole (CT 1957) discusses Dodd's 1931 JTS article."
+  },
+  "content/books/1-john/ideas/god-is-light.json#a51e7d1f8d": {
+    "sentence": "Reginald Fuller said “propitiation” suggests placating an angry god.",
+    "names": ["Fuller"],
+    "verdict": "ok",
+    "sources": ["wikipedia-propitiation"],
+    "note": "Wikipedia: Reginald H. Fuller, Oxford Companion to the Bible: propitiation 'suggests appeasing or placating an angry deity'."
+  },
+  "content/books/1-john/ideas/god-is-light.json#ca101e9112": {
+    "sentence": "Dodd argued in the 1930s for expiation, the removing of sin, and the RSV used “expiation” in places.",
+    "names": ["Dodd"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-propitiation",
+      "nicole-christianity-today-propitiation"
+    ],
+    "note": "Was 'the RSV followed him in places'; no page says the RSV followed Dodd. Wikipedia Propitiation: Dodd put the case for expiation in 1935; 'Hilasterion is translated as \"expiation\" in the Revised Standard Version'. Now 'the RSV used \"expiation\" in places'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Propitiation: Dodd put the case for expiation in 1935; hilasterion is translated expiation in the RSV (also hilasmos in 1 John 2:2, 4:10); no claim the RSV followed Dodd remains. Nicole (CT 1957) discusses Dodd on expiate/cleanse/forgive."
+    }
+  },
+  "content/books/1-john/ideas/god-is-light.json#e095f8fa59": {
+    "sentence": "Leon Morris held that it includes the turning away of God's wrath against evil.",
+    "names": ["Morris"],
+    "verdict": "ok",
+    "sources": ["wikipedia-propitiation"],
+    "note": "Wikipedia: Leon Morris argued hilasterion includes appeasement of God's wrath; quotes Morris: 'God is implacably opposed to everything that is evil... this wrath is put away'."
+  },
+  "content/books/1-john/ideas/god-is-love.json#80b3645954": {
+    "sentence": "Augustine preached ten sermons on 1 John in the early 400s. On this chapter he gave his famous rule, “Love, and do what you will”: let love be the root, and what grows from it will be good.",
+    "names": ["Augustine"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-augustine-bibliography",
+      "augustine-homilies-first-john-7"
+    ],
+    "note": "Was uncited. Footnotes added: Wikipedia Bibliography of Augustine lists 'In Epistolam Joannis Ad Parthos Tractatus Decem, Homilies on the First Epistle of John, 407'; New Advent Homily 7 (on 1 John 4:4-12) has 'Love, and do what you will'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Bibliography of Augustine (In Epistolam Joannis Ad Parthos Tractatus Decem, Homilies on the First Epistle of John, 407; Decem = ten) and New Advent Homily 7 (heading 1 John 4:4-12; section 8: Love, and do what you will; let the root of love be within, of this root can nothing spring but what is good). Source entry matches page."
+    }
+  },
+  "content/books/1-john/ideas/god-is-love.json#d888348122": {
+    "sentence": "Augustine's saying “Love, and do what you will” comes from his seventh homily on 1 John, on 4:4-12.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-homilies-first-john-7"],
+    "note": "New Advent Homily 7, on 1 John 4:4-12: 'Once for all, then, a short precept is given you: Love, and do what you will'."
+  },
+  "content/books/1-john/ideas/love-one-another.json#3466bf67ac": {
+    "sentence": "Jerome tells that John, in extreme old age at Ephesus, was carried to the meeting by his disciples and said again and again, “Little children, love one another.”",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": [
+      "schaff-history-john-traditions",
+      "catholic-encyclopedia-st-john-evangelist"
+    ],
+    "note": "Schaff: 'Jerome pictures him as the disciple of love, who in his extreme old age was carried to the meeting-place on the arms of his disciples, and repeated again and again... Little children, love one another'. Catholic Encyclopedia cites Jerome, Comm. in Gal. vi.10; Ephesus there."
+  },
+  "content/books/1-john/ideas/many-antichrists.json#40b0636115": {
+    "sentence": "Later writers such as Irenaeus joined it to Paul's man of lawlessness (2 Thessalonians 2) and the beast of Revelation.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-antichrist"],
+    "note": "Wikipedia Antichrist: 'Early Church Fathers like Irenaeus, Tertullian, and Hippolytus expanded on the idea, sometimes linking the Antichrist to... the man of lawlessness'; Irenaeus Book V uses 666 of the Antichrist."
+  },
+  "content/books/1-john/ideas/many-antichrists.json#5367e76b34": {
+    "sentence": "Irenaeus, about 180, describes Cerinthus, who taught that the Christ came on Jesus at his baptism and left before the crucifixion, and tells of John's dislike of him.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-cerinthus", "irenaeus-against-heresies-3-3"],
+    "note": "Wikipedia Cerinthus gives the baptism/crucifixion teaching from Irenaeus AH I.26; AH 3.3.4 (New Advent) tells of John rushing out of the bath-house at Ephesus when he saw Cerinthus."
+  },
+  "content/books/1-john/ideas/many-antichrists.json#6cd9e9a7d8": {
+    "sentence": "Irenaeus tells of Cerinthus, a teacher in Asia who said the Christ came on the man Jesus at his baptism and left him before the cross.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-cerinthus"],
+    "note": "Wikipedia Cerinthus: Christ descended on Jesus at baptism and left him at the crucifixion (citing Irenaeus AH I.26); Irenaeus 'briefly outlines Cerinthus' beliefs'; early writers in Asia set him against John."
+  },
+  "content/books/1-john/ideas/test-the-spirits.json#6baadaff90": {
+    "sentence": "Polycarp, bishop of Smyrna, echoed this verse in a letter to the Philippians in the first half of the 100s: whoever does not confess that Jesus Christ has come in the flesh “is antichrist.” It is one of the earliest uses of 1 John outside the Bible.",
+    "names": ["Polycarp"],
+    "verdict": "fixed",
+    "sources": [
+      "polycarp-to-the-philippians",
+      "wikipedia-polycarp-philippians"
+    ],
+    "note": "Was 'in the early 100s', uncited. Wikipedia Epistle of Polycarp to the Philippians: by Polycarp, bishop of Smyrna, likely composite 'written at two different times in the first half of the second century'; now 'first half of the 100s'. Letter ch. 7 (New Advent): 'whosoever does not confess that Jesus Christ has come in the flesh, is antichrist'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Epistle of Polycarp to the Philippians (attributed to Polycarp, bishop of Smyrna; composite written at two times in the first half of the second century; ch. 7 cites 1 John 4:3) and New Advent letter ch. 7 (whosoever does not confess that Jesus Christ has come in the flesh, is antichrist). Caveat: no opened page uses the word earliest for the clause about one of the earliest uses; Wikipedia First Epistle says only Polycarp demonstrates familiarity. Unchanged text, not new."
+    }
+  },
+  "content/books/1-john/ideas/test-the-spirits.json#b68bba37bc": {
+    "sentence": "Polycarp's letter to the Philippians, from the first half of the second century, says that whoever does not confess that Jesus Christ has come in the flesh is antichrist.",
+    "names": ["Polycarp"],
+    "verdict": "fixed",
+    "sources": [
+      "polycarp-to-the-philippians",
+      "wikipedia-polycarp-philippians"
+    ],
+    "note": "Was 'from the early second century'; Wikipedia gives the first half of the second century, now said so and cited. Ch. 7 quoted as before.",
+    "verified": {
+      "ok": true,
+      "note": "Same pages: Wikipedia gives first half of the second century; New Advent ch. 7 has the antichrist sentence; letter is from Polycarp to the church at Philippi."
+    }
+  },
+  "content/books/1-john/ideas/the-water-and-the-blood.json#049df7a3e7": {
+    "sentence": "John Calvin held that it is apostasy, by which people wholly turn away from God, and rejected the mortal and venial distinction, since every sin is mortal by nature.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-1-john-5"],
+    "note": "Same page: apostasy; 'whatever is contrary to God's law is sin, and in its nature mortal'."
+  },
+  "content/books/1-john/ideas/the-water-and-the-blood.json#9826c51353": {
+    "sentence": "Some scholars read “not by water alone” against Cerinthus, who, as Irenaeus tells it, taught that the Christ came on Jesus at his baptism but left before he suffered.",
+    "names": ["Irenaeus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-cerinthus"],
+    "note": "Was uncited for Irenaeus. Footnote added: Wikipedia Cerinthus, the Christ descended upon Jesus at baptism and left him at the crucifixion, from Irenaeus AH I.26; it also says 1 John may have been written against Cerinthus.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Cerinthus: the Christ descended upon Jesus at baptism and left at the crucifixion, citing Irenaeus AH 1.26; says Cerinthus opposed John, who may have written 1 John against him (cites 1 John 4:3). Caveat: page never mentions water, blood or 1 John 5:6, so the some-scholars link to not by water alone is supported only loosely; the Irenaeus attribution holds."
+    }
+  },
+  "content/books/1-john/ideas/the-water-and-the-blood.json#cfb1f1e1f6": {
+    "sentence": "John Calvin read the sin that leads to death as apostasy, a full turning away from God, and called the mortal and venial distinction “altogether foolish.”",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-1-john-5"],
+    "note": "Calvin on 1 John 5:16 (CCEL): 'not... a partial fall... but apostasy, by which men wholly alienate themselves from God'; 'altogether foolish is that distinction' of venial and mortal sin."
+  },
+  "content/books/1-john/reception.json#00e35a2eae": {
+    "sentence": "In his history of the church, Eusebius sorted the books Christians read.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "HE 3.24-25: the former epistle of John accepted without dispute, 'the other two are disputed'; 3.25 lists the books."
+  },
+  "content/books/1-john/reception.json#141c309106": {
+    "sentence": "Polycarp, a bishop in Asia whom later writers called a disciple of John, wrote to the church at Philippi.",
+    "names": ["Polycarp"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-cerinthus",
+      "polycarp-to-the-philippians",
+      "wikipedia-first-epistle-of-john"
+    ],
+    "note": "Text unchanged; no cited page called Polycarp a disciple of John. Added wikipedia-cerinthus: 'his teacher Polycarp, himself a student of John'. Letter to the Philippians (New Advent) is his; Wikipedia First Epistle: Polycarp, bishop of Smyrna, knew 1 John.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Cerinthus (Irenaeus: Polycarp was Cerinthus teacher, himself a student of John), New Advent letter (Polycarp and the presbyters with him to the church at Philippi), Wikipedia First Epistle (Polycarp bishop of Smyrna familiar with 1 John; ch. 7 text). All support the line."
+    }
+  },
+  "content/books/1-john/reception.json#30a40ce44f": {
+    "sentence": "Eusebius, Church History, book 3, chapter 39",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikisource-mcgiffert-eusebius-3-39"],
+    "note": "Quote location: the quoted sentence is HE 3.39.16."
+  },
+  "content/books/1-john/reception.json#3519fe54e7": {
+    "sentence": "Newton wrote letters to John Locke arguing that the Comma was a later corruption of the text.",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": ["wikipedia-johannine-comma"],
+    "note": "Wikipedia: posthumous publication in London of Isaac Newton's Two Letters in 1754 (An Historical Account of Two Notable Corruptions of Scripture), written to John Locke in 1690."
+  },
+  "content/books/1-john/reception.json#3e2b1c4f7d": {
+    "sentence": "Isaac Newton",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": ["wikipedia-johannine-comma"],
+    "note": "Heading; Wikipedia names Isaac Newton's Two Letters."
+  },
+  "content/books/1-john/reception.json#4afeffe02f": {
+    "sentence": "In his commentary on Galatians, Jerome tells a story of John in extreme old age at Ephesus.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-galatians-love-one-another"],
+    "note": "Breviary reading 'From the Commentary upon the Epistle to the Galatians, by... St. Jerome': John at Ephesus to an extreme old age, carried to church, 'My little children, love one another'."
+  },
+  "content/books/1-john/reception.json#4ed2cfa655": {
+    "sentence": "Irenaeus of Lyon",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-3-3"],
+    "note": "Heading; Against Heresies 3.3."
+  },
+  "content/books/1-john/reception.json#584bb76916": {
+    "sentence": "Augustine of Hippo",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-homilies-first-john-7"],
+    "note": "Heading; Augustine's homilies on 1 John."
+  },
+  "content/books/1-john/reception.json#68c48bc84b": {
+    "sentence": "Augustine preached ten homilies on 1 John, a letter that, he said, commends love.",
+    "names": ["Augustine"],
+    "verdict": "fixed",
+    "sources": [
+      "augustine-homilies-first-john-1",
+      "wikipedia-augustine-bibliography"
+    ],
+    "note": "Was 'a letter he called a book about love'; no opened page has that. Homily 1.5 (New Advent): 'the present epistle commends charity'; now 'a letter that, he said, commends love'. Ten homilies: Wikipedia Bibliography of Augustine, 'In Epistolam Joannis Ad Parthos Tractatus Decem... 407'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent Homily 1 (NPNF1 vol 7, tr. Browne, 1888; section 5: the present epistle commends charity) and Wikipedia Bibliography of Augustine (Tractatus Decem, 407). Source entries match pages. Homily 7 on 4:4-12 and the rule in the quote confirmed. Aside: date field about 407 to 415 is wider than the 407 on the Wikipedia page."
+    }
+  },
+  "content/books/1-john/reception.json#72bd29b08e": {
+    "sentence": "Jerome",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-galatians-love-one-another"],
+    "note": "Heading; Jerome on Galatians."
+  },
+  "content/books/1-john/reception.json#7658802a41": {
+    "sentence": "Luther left it out.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-johannine-comma"],
+    "note": "Wikipedia Johannine Comma: 'Martin Luther did not include it in his Luther Bible'."
+  },
+  "content/books/1-john/reception.json#858e862611": {
+    "sentence": "He passes on Polycarp's story of John fleeing a bath-house in Ephesus when he saw Cerinthus inside.",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-3-3"],
+    "note": "AH 3.3.4: those who heard Polycarp tell that John, going to bathe at Ephesus and seeing Cerinthus within, rushed out of the bath-house."
+  },
+  "content/books/1-john/reception.json#91068bad63": {
+    "sentence": "Wesley drew on 1 John 3:9 and its talk of perfect love for his teaching of Christian perfection, a heart wholly ruled by love for God and neighbor in this life.",
+    "names": ["Wesley"],
+    "verdict": "ok",
+    "sources": ["wikipedia-christian-perfection"],
+    "note": "Wikipedia: Wesley read 1 John 3:9; perfection as pure love of God and others; Lutheran and Reformed churches reject Christian perfection in this life."
+  },
+  "content/books/1-john/reception.json#97ad265e5d": {
+    "sentence": "In his commentary, Calvin read the sin that leads to death as apostasy, a turning away from God with no hope of pardon left.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-1-john-5"],
+    "note": "Calvin: 'the sin to which there is no hope of pardon left'; 'apostasy, by which men wholly alienate themselves from God'."
+  },
+  "content/books/1-john/reception.json#99347f9128": {
+    "sentence": "John Wesley",
+    "names": ["Wesley"],
+    "verdict": "ok",
+    "sources": ["wikipedia-christian-perfection"],
+    "note": "Heading; Wesley."
+  },
+  "content/books/1-john/reception.json#994cc055a7": {
+    "sentence": "Raymond Brown traced John's Gospel to a Johannine community, and the letters have been read as signs that the community split.",
+    "names": ["Brown"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-johannine-authorship",
+      "wikipedia-first-epistle-of-john"
+    ],
+    "note": "Was 'traced the letters to a Johannine community that split over who Jesus was'; no page gives Brown that. Authorship page: 'scholars such as Raymond Brown suggested the gospel developed from a hypothetical... Johannine community'. First Epistle page: the New Jerome Biblical Commentary says the epistles 'describe the fracturing of the Johannine community itself'. Now unattributed for the split.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Authorship of the Johannine works (some 20th-century scholars such as Raymond Brown suggested the gospel developed from a hypothetical Johannine community) and First Epistle (NJBC: the epistles describe the fracturing of the Johannine community itself). Johannine community page cited for Bauckham/Reinhartz/Mendez says what the later sentences say. Line now attributes only the Gospel origin to Brown."
+    }
+  },
+  "content/books/1-john/reception.json#a412748bb2": {
+    "sentence": "Irenaeus, who knew Polycarp as a boy, describes Cerinthus, who taught that the Christ came on Jesus at his baptism and left before the cross.",
+    "names": ["Irenaeus", "Polycarp"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-3-3", "wikipedia-cerinthus"],
+    "note": "AH 3.3.4: Polycarp, 'whom I also saw in my early youth'; Wikipedia Cerinthus gives Irenaeus' outline of the baptism/crucifixion teaching."
+  },
+  "content/books/1-john/reception.json#c00d1286fc": {
+    "sentence": "Richard Bauckham argues that John the Elder wrote the Gospel and letters.",
+    "names": ["Bauckham"],
+    "verdict": "ok",
+    "sources": ["wikipedia-johannine-community"],
+    "note": "Wikipedia Johannine community: 'Bauckham argued that the Gospel of John was actually written by John the Presbyter... He also considers him to be the author of the Johannine Epistles'."
+  },
+  "content/books/1-john/reception.json#c2574eed35": {
+    "sentence": "Eusebius of Caesarea",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "Heading; Church History book 3."
+  },
+  "content/books/1-john/reception.json#ceaf8e0103": {
+    "sentence": "Polycarp of Smyrna",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["polycarp-to-the-philippians"],
+    "note": "Heading; letter is Polycarp's; Irenaeus AH 3.3.4 makes him bishop of Smyrna."
+  },
+  "content/books/1-john/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-1-john-5"],
+    "note": "Heading; Calvin's commentary on 1 John 5."
+  },
+  "content/books/1-john/reception.json#eb18c97cc8": {
+    "sentence": "Papias, another bishop in Asia, used 1 John, Eusebius says.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": [
+      "wikisource-mcgiffert-eusebius-3-39",
+      "wikipedia-first-epistle-of-john"
+    ],
+    "note": "HE 3.39.16: 'the same writer uses testimonies from the first Epistle of John'; Wikipedia: Papias of Hierapolis."
+  },
+  "content/books/1-john/reception.json#f278df6c9c": {
+    "sentence": "Raymond Brown and his critics",
+    "names": ["Brown"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-johannine-authorship",
+      "wikipedia-johannine-community"
+    ],
+    "note": "Heading; Brown named on authorship page; critics Reinhartz and Méndez on the community page."
+  },
+  "content/books/1-john/reception.json#fdef357fe2": {
+    "sentence": "Eusebius took this to mean there were two Johns in Asia.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikisource-mcgiffert-eusebius-3-39"],
+    "note": "HE 3.39.6: 'there were two persons in Asia that bore the same name'."
+  }
+}
