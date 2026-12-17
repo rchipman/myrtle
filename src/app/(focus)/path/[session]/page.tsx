@@ -16,6 +16,8 @@ import { ProseText } from "@/components/myrtle/prose-text";
 import { ChartLocator } from "@/components/myrtle/chart-locator";
 import { EntityChip } from "@/components/myrtle/entity-chip";
 import { Portrait } from "@/components/myrtle/portrait";
+import { SpotlightFacts } from "@/components/myrtle/spotlight-facts";
+import { spotlightFacts } from "@/lib/content/spotlight-facts";
 import { glossaryKey } from "@/lib/glossary";
 import { IdeaCards, IdeaFurther } from "@/components/myrtle/idea-cards";
 import { ideaProse } from "@/components/myrtle/idea-prose";
@@ -533,7 +535,13 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   <p className="mt-(--space-2) font-reading text-lg leading-relaxed">
                     {entityView!.summary}
                   </p>
-                  <p className="mt-(--space-3)">
+                  {entity && (
+                    <SpotlightFacts
+                      facts={spotlightFacts(entity, path.id)}
+                      kind={entity.kind}
+                    />
+                  )}
+                  <p className="mt-(--space-4)">
                     <Link
                       href={`/glossary/${glossaryKey(entityView!.kind, entityView!.id)}`}
                       className="type-ui-label text-ink link-underline"

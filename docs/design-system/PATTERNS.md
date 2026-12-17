@@ -248,6 +248,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/sources-list.tsx`: `SourcesList`. The Sources list that ends every page.
 - `myrtle/sources-sheet.tsx`: `SourcesSheet`. An idea's sources in a sheet.
 - `myrtle/speech-text.tsx`: `SpeechText`. Scripture with the words of God and Jesus set in their gold.
+- `myrtle/spotlight-facts.tsx`: `SpotlightFacts`. The quick version of an entity's sheet on a Spotlight: When, Where, People, Also appears in, divided by space.
 - `myrtle/text-note.tsx`: `TextNoteMark`. A Did you know? note on a debated passage.
 - `myrtle/theme-medallion.tsx`: `ThemeMedallion`, `Medallion`. A theme's medallion.
 - `myrtle/theme-toggle.tsx`: `ThemeToggle`. Parchment, Ink or follow the system.
