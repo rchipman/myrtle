@@ -1,0 +1,232 @@
+{
+  "content/books/psalms/ideas/a-psalm-of-david.json#f5a47fcfc2": {
+    "sentence": "Aquila, Jerome and the Targum read it as “always.”",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["je-selah", "wikipedia-selah"],
+    "note": "JE Selah and WP Selah: Aquila, Jerome and the Targum render it 'always'"
+  },
+  "content/books/psalms/ideas/by-the-rivers-of-babylon.json#04be7119c4": {
+    "sentence": "Others, such as Carmen Joy Imes, see them as honest prayer: the psalmist brings his anguish to God and takes no revenge himself, leaving it to God as Romans 12:19 urges.",
+    "names": ["Imes"],
+    "verdict": "ok",
+    "sources": ["imes-political-theology-psalm-137"],
+    "note": "Imes: honest desperation welcome to God; psalmist takes no violent action; release vengeance to God"
+  },
+  "content/books/psalms/ideas/by-the-rivers-of-babylon.json#a167be420d": {
+    "sentence": "In a 1937 sermon on Psalm 58, Dietrich Bonhoeffer said we cannot pray such a psalm, because we are too sinful; only Jesus, the innocent one, can.",
+    "names": ["Bonhoeffer"],
+    "verdict": "ok",
+    "sources": ["oneil-pjmedia-bonhoeffer-psalm-58"],
+    "note": "1937 sermon on Ps 58: we cannot pray it because too sinful; Jesus, the innocent, prays it"
+  },
+  "content/books/psalms/ideas/create-in-me-a-clean-heart.json#2ff6050ffc": {
+    "sentence": "Gregorio Allegri’s setting was kept for the Sistine Chapel, and a story says the young Mozart wrote it out from memory in 1770, though some doubt it.",
+    "names": ["Mozart"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-miserere-allegri", "wikipedia-psalm-51"],
+    "note": "Footnoted WP Miserere (Allegri): for exclusive use of the Sistine Chapel; Mozart 1770 story via Leopold's letter, doubted",
+    "verified": {
+      "ok": true,
+      "note": "WP Miserere (Allegri): composed for the exclusive use of the Sistine Chapel; popular story, backed by Leopold Mozart's letter of 14 April 1770, that the 14-year-old Mozart wrote it down from memory; doubt cast on the story. WP Psalm 51 repeats it with the same doubt."
+    }
+  },
+  "content/books/psalms/ideas/five-books-of-praise.json#4b23a0469c": {
+    "sentence": "Gerald Wilson argued that editors arranged the books on purpose.",
+    "names": ["Wilson"],
+    "verdict": "ok",
+    "sources": ["asbury-bible-commentary-psalter-design", "wikipedia-psalms"],
+    "note": "Gerald Wilson, Editing of the Hebrew Psalter: editors grouped psalms by overall editorial plan"
+  },
+  "content/books/psalms/ideas/five-books-of-praise.json#7ebf24a2d3": {
+    "sentence": "Kirkpatrick found it hard to believe Moses wrote it, since it looks back on a long national past.",
+    "names": ["Kirkpatrick"],
+    "verdict": "ok",
+    "sources": ["cambridge-bible-psalms-90"],
+    "note": "Kirkpatrick: difficult if not impossible Moses wrote it; author looks back on long national existence"
+  },
+  "content/books/psalms/ideas/forsaken-and-pierced.json#89adf2fede": {
+    "sentence": "Wycliffe’s English Bible gave “delved,” or dug; Coverdale’s of 1535 already reads “pierced.”",
+    "names": ["Coverdale"],
+    "verdict": "ok",
+    "sources": ["wycliffe-bible-psalm-22", "coverdale-bible-psalm-22"],
+    "note": "Wycliffe 22:16 'They delved mine hands'; Coverdale 1535 'They pearsed my hondes'"
+  },
+  "content/books/psalms/ideas/forsaken-and-pierced.json#ab7ce5a6e0": {
+    "sentence": "The standard Hebrew text of Psalm 22:16 reads “like a lion”; the old Greek reads “they dug,” and Coverdale’s English Bible of 1535 already reads “pierced.”",
+    "names": ["Coverdale"],
+    "verdict": "ok",
+    "sources": ["coverdale-bible-psalm-22", "cambridge-bible-psalms-22"],
+    "note": "Kirkpatrick: MT differs, LXX 'they dug'; Coverdale 1535 'pearsed'"
+  },
+  "content/books/psalms/ideas/god-is-our-refuge.json#0a76be2dad": {
+    "sentence": "In the late 1520s Martin Luther turned this psalm into “A Mighty Fortress Is Our God,” the great hymn of the Reformation.",
+    "names": ["Luther"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-a-mighty-fortress", "wikipedia-psalm-46"],
+    "note": "Footnoted WP A Mighty Fortress: Luther wrote it 1527-1529 on Psalm 46; called Battle Hymn of the Reformation",
+    "verified": {
+      "ok": true,
+      "note": "WP A Mighty Fortress: Luther wrote words and tune between 1527 and 1529; infobox 'Based on Psalm 46'; 1529 hymnal title 'Der xxxxvi. Psalm'; called the 'Battle Hymn of the Reformation'. Page also says the words are mostly original and only the first line paraphrases Psalm 46, so 'turned into' is loose; 'the great hymn' softens 'Battle Hymn'. Passes; wording could say 'based on'."
+    }
+  },
+  "content/books/psalms/ideas/god-is-our-refuge.json#3d9caa2e53": {
+    "sentence": "Martin Luther’s hymn “A Mighty Fortress Is Our God” is based on Psalm 46.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-psalm-46"],
+    "note": "WP Psalm 46: Luther wrote Ein feste Burg using Psalm 46 as a starting point"
+  },
+  "content/books/psalms/ideas/god-is-our-refuge.json#54ba676d70": {
+    "sentence": "Heinrich Heine called Luther’s hymn “the Marseillaise of the Reformation.”",
+    "names": ["Heine", "Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-psalm-46"],
+    "note": "WP Psalm 46: Heine called Luther's hymn 'the Marseillaise of the Reformation'"
+  },
+  "content/books/psalms/ideas/god-is-our-refuge.json#a51ae97f0a": {
+    "sentence": "Luther made Psalm 46 into A Mighty Fortress.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-psalm-46"],
+    "note": "WP Psalm 46: Luther's paraphrase of Psalm 46"
+  },
+  "content/books/psalms/ideas/priest-and-king.json#18310b15f7": {
+    "sentence": "The New Testament reads it of Jesus, as do one early rabbinic work, Avot de-Rabbi Natan, and the Midrash on Psalms in one place.",
+    "names": ["Natan"],
+    "verdict": "ok",
+    "sources": ["avot-de-rabbi-natan-34", "midrash-tehillim-18"],
+    "note": "ARN 34 reads Ps 110 of king Messiah; Midrash Tehillim 18 in one place"
+  },
+  "content/books/psalms/ideas/priest-and-king.json#d9e23ba2be": {
+    "sentence": "Another early rabbinic work, Avot de-Rabbi Natan, reads it of the Messiah.",
+    "names": ["Natan"],
+    "verdict": "ok",
+    "sources": ["avot-de-rabbi-natan-34"],
+    "note": "ARN 34 cites Ps 110:4 of king Messiah, more beloved than the priest"
+  },
+  "content/books/psalms/ideas/songs-of-ascents.json#b3192f5013": {
+    "sentence": "Others think they were sung by those going up from captivity in Babylon; the medieval commentator David Kimhi suggested this.",
+    "names": ["Kimhi"],
+    "verdict": "ok",
+    "sources": ["je-psalms"],
+    "note": "JE Psalms: David Kimhi suggests they were sung by those ascending from captivity"
+  },
+  "content/books/psalms/ideas/the-gateway.json#4cf3fbd3fc": {
+    "sentence": "Kirkpatrick took this view, reading it as a picture and a prophecy of the kingdom of Christ.",
+    "names": ["Kirkpatrick"],
+    "verdict": "ok",
+    "sources": ["cambridge-bible-psalms-2"],
+    "note": "Kirkpatrick: historic king (Solomon likely), typical and prophetic of the kingdom of Christ"
+  },
+  "content/books/psalms/ideas/the-gateway.json#ee3ebe0325": {
+    "sentence": "Hermann Gunkel counted it among the royal psalms.",
+    "names": ["Gunkel"],
+    "verdict": "ok",
+    "sources": ["wikipedia-royal-psalms"],
+    "note": "WP Royal psalms: Hermann Gunkel categorized ten royal psalms (incl. Ps 2)"
+  },
+  "content/books/psalms/ideas/the-heavens-declare.json#410bc79e3e": {
+    "sentence": "Pistorius suggests its ideas reached Israel through Egyptian scribes at the court of its early kings, mixed with older Canaanite themes.",
+    "names": ["Pistorius"],
+    "verdict": "ok",
+    "sources": ["pistorius-psalm-104-2019"],
+    "note": "Pistorius 2019: early monarchy used Egyptian scribes; contact with cultic staff of Canaanite heritage produced Ps 104"
+  },
+  "content/books/psalms/ideas/the-heavens-declare.json#c539c4b1a7": {
+    "sentence": "Lewis called Psalm 19 “the greatest poem in the Psalter.”",
+    "names": ["Lewis"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-psalm-19"],
+    "note": "Footnoted WP Psalm 19: C. S. Lewis, 'the greatest poem in the Psalter'",
+    "verified": {
+      "ok": true,
+      "note": "WP Psalm 19: C. S. Lewis quoted: 'I take this to be the greatest poem in the Psalter and one of the greatest lyrics in the world' (Reflections on the Psalms p.69)."
+    }
+  },
+  "content/books/psalms/ideas/until-i-entered-the-sanctuary.json#aa8ef6a61d": {
+    "sentence": "Walter Brueggemann called it the theological center of the whole book.",
+    "names": ["Brueggemann"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-psalm-73"],
+    "note": "Footnoted WP Psalm 73: Brueggemann (1984) Ps 73 at its center theologically and canonically",
+    "verified": {
+      "ok": true,
+      "note": "WP Psalm 73: Brueggemann (1984): Psalm 73 'stands at its center' in the canonical structuring of the Psalter; 'it is centre theologically as well as canonically' (even if not literarily central)."
+    }
+  },
+  "content/books/psalms/ideas/until-i-entered-the-sanctuary.json#ada1070dae": {
+    "sentence": "Martin Buber said Psalm 73 was his favorite.",
+    "names": ["Buber"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-psalm-73"],
+    "note": "Footnoted WP Psalm 73: this was the favourite psalm of Martin Buber",
+    "verified": {
+      "ok": true,
+      "note": "WP Psalm 73: 'This was the favourite psalm of Martin Buber', with his quoted words."
+    }
+  },
+  "content/books/psalms/reception.json#262809d81e": {
+    "sentence": "In his preface to the Psalter, Martin Luther called it a dear and beloved book.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["psalms-luther-preface-psalter"],
+    "note": "Preface: 'The Psalter ought to be a dear and beloved book'"
+  },
+  "content/books/psalms/reception.json#29bd53b358": {
+    "sentence": "Athanasius of Alexandria",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["psalms-athanasius-marcellinus"],
+    "note": "Letter of Athanasius, Archbishop of Alexandria, to Marcellinus"
+  },
+  "content/books/psalms/reception.json#38e153a7b4": {
+    "sentence": "Athanasius, a bishop of Alexandria, wrote to a sick man named Marcellinus who was studying the Psalms.",
+    "names": ["Athanasius"],
+    "verdict": "ok",
+    "sources": ["psalms-athanasius-marcellinus"],
+    "note": "Letter: Marcellinus in his continuing illness reads most frequently the Psalms"
+  },
+  "content/books/psalms/reception.json#584bb76916": {
+    "sentence": "Augustine of Hippo",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["bkv-augustine-enarrationes"],
+    "note": "BKV: Augustine of Hippo, Enarrationes in psalmos"
+  },
+  "content/books/psalms/reception.json#7d77af1098": {
+    "sentence": "Augustine of Hippo preached or wrote on all 150 psalms, in a work now called the Expositions on the Psalms.",
+    "names": ["Augustine"],
+    "verdict": "fixed",
+    "sources": [
+      "newadvent-augustine-expositions",
+      "bkv-augustine-enarrationes"
+    ],
+    "note": "Added New Advent index: Expositions on Psalms 1 to 150; BKV gives the title",
+    "verified": {
+      "ok": true,
+      "note": "New Advent 1801.htm titled 'Expositions on the Psalms (Augustine)', lists Psalm 1 to Psalm 150 (150 distinct entries); BKV page names Augustine of Hippo, 'Enarrationes in psalmos / Expositions on the Book of Psalms'. Neither page says 'preached', but 'preached or wrote' is hedged and covered."
+    }
+  },
+  "content/books/psalms/reception.json#7ff7379934": {
+    "sentence": "Martin Luther",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["psalms-luther-preface-psalter"],
+    "note": "Luther's Preface to the Psalter"
+  },
+  "content/books/psalms/reception.json#bb5d322ea0": {
+    "sentence": "John Calvin signed the preface to his commentary on the Psalms in Geneva in about 1557.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-psalms-preface"],
+    "note": "Preface signed 'Geneva, July 22, 1557'"
+  },
+  "content/books/psalms/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-psalms-preface"],
+    "note": "Calvin's preface to his Psalms commentary"
+  }
+}
