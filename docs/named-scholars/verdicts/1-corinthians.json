@@ -127,6 +127,17 @@
     "sources": ["wikipedia-clerical-celibacy"],
     "note": "Wikipedia Clerical celibacy: 'Zwingli married in 1522, Luther in 1525, and Calvin in 1539'; Protestant churches allow clerical marriage."
   },
+  "content/books/1-corinthians/ideas/one-body-many-parts.json#85882101fc": {
+    "sentence": "The Roman historian Livy tells a story in which the limbs refuse to feed the stomach and the whole body weakens. Such stories were often used to tell common people to accept their place.",
+    "names": ["Livy"],
+    "verdict": "fixed",
+    "sources": ["perseus-livy-2-32"],
+    "note": "Wording unchanged; no source was cited. Added Livy 2.32 (Perseus, Foster): Menenius Agrippa's fable told to the seceding plebs, in which the members starve the belly and 'the members themselves and the whole body were reduced to the utmost weakness'; drawing the parallel, he won the plebs over. Cited after the sentence (the scan now reads it with the next sentence).",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Livy 2.32: Menenius Agrippa's fable to the seceding plebs; members starve the belly, 'the members themselves and the whole body were reduced to the utmost weakness'; he used it to win the plebs back. Page shows one such use; 'often used' is a generalization the page does not itself state, but keeps the meaning."
+    }
+  },
   "content/books/1-corinthians/ideas/raised-on-the-third-day.json#4532fd5c53": {
     "sentence": "Carson thinks this the likeliest reading.",
     "names": ["Carson"],

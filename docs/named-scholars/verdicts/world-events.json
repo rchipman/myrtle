@@ -1,0 +1,1330 @@
+{
+  "content/world-events.json#00bd70948c": {
+    "sentence": "Herodotus reckons the road a ninety-day walk, while royal couriers, passing messages from station to station, were meant to cover it in nine days.",
+    "names": ["Herodotus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-royal-road", "herodotus-histories-5-53"],
+    "note": "Was 'three months... about a week'. Herodotus 5.53: 'the sum of days spent is ninety'; Wikipedia Royal Road: couriers were supposed to travel from Susa to Sardis in nine days. Cited Herodotus 5.53.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 5.53 (says each day 150 stades, 'sum of days spent is ninety') and Wikipedia Royal Road (couriers supposed to do Susa-Sardis in nine days; ninety days on foot; relay stations). Matches."
+    }
+  },
+  "content/world-events.json#0276d2ebd1": {
+    "sentence": "The Roman teacher Quintilian wrote a twelve-book guide on how to train a public speaker, from childhood lessons to the finished orator.",
+    "names": ["Quintilian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-quintilian"],
+    "note": "Same page: a twelve-volume textbook on rhetoric."
+  },
+  "content/world-events.json#02f8d4c66f": {
+    "sentence": "In the year 77 Pliny the Elder published the first ten books of his Natural History, a huge book of everything the Romans knew about the world.",
+    "names": ["History"],
+    "verdict": "ok",
+    "sources": ["wikipedia-natural-history-pliny"],
+    "note": "Wikipedia Natural History: Pliny published the first ten books in AD 77."
+  },
+  "content/world-events.json#040c40d8b0": {
+    "sentence": "Zhang was also a mathematician, mapmaker and poet.",
+    "names": ["Zhang"],
+    "verdict": "ok",
+    "sources": ["wikipedia-zhang-heng"],
+    "note": "Same page: mathematician, cartographer, poet."
+  },
+  "content/world-events.json#05a1875adf": {
+    "sentence": "Amanitore held the title kandake, the royal title the Greeks wrote as Candace.",
+    "names": ["Amanitore"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-natakamani", "wikipedia-kandake"],
+    "note": "Wording unchanged. Natakamani page: Amanitore titled kandake. Added Wikipedia Kandake: 'often Latinised as Candace (Ancient Greek: Kandake)'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Natakamani (Amanitore titled kandake) and Kandake (title, 'often Latinised as Candace (Ancient Greek: Kandake)'). Matches; 'Greeks wrote as Candace' is slightly loose (Greek form is Kandake, Candace the Latinised form) but keeps the page's meaning."
+    }
+  },
+  "content/world-events.json#05b060b52a": {
+    "sentence": "Earlier Chinese dates are still argued over because Sima Qian found his sources for them contradictory.",
+    "names": ["Qian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-gonghe-regency"],
+    "note": "Wikipedia Gonghe Regency: Sima Qian found the dates in his sources before 841 BC unreliable and contradictory."
+  },
+  "content/world-events.json#065cfe48f4": {
+    "sentence": "Nebra, Mittelberg hill",
+    "names": ["Nebra"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Place name (Nebra, Mittelberg)."
+  },
+  "content/world-events.json#07c649c0ec": {
+    "sentence": "Tacitus, the governor's son-in-law, describes the battle in his life of Agricola.",
+    "names": ["Tacitus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-battle-of-mons-graupius"],
+    "note": "Was 'wrote the only account'; the page does not say only. Wikipedia Mons Graupius: Agricola was Tacitus's father-in-law; Tacitus describes the battle in chapters 29-35 of Agricola.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Battle of Mons Graupius: Agricola was governor and Tacitus's father-in-law; Tacitus describes the battle in chapters 29-35 of Agricola. No 'only account' claim remains. Matches."
+    }
+  },
+  "content/world-events.json#093a593974": {
+    "sentence": "Under the next emperor he came home to Prusa, and he was later nicknamed Chrysostom, golden mouth.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["wikipedia-dio-chrysostom"],
+    "note": "Wikipedia Dio Chrysostom: under Nerva his exile ended and he returned home to Prusa; Chrysostom means golden-mouthed."
+  },
+  "content/world-events.json#0a7f6ce939": {
+    "sentence": "Herodotus tells the story of the raid.",
+    "names": ["Herodotus"],
+    "verdict": "fixed",
+    "sources": ["perseus-herodotus-1-105"],
+    "note": "Wording unchanged; no cited page carried it. Added Herodotus 1.105 (Perseus, Godley): the Scythians marched against Egypt and in Palestine Psammetichus met them with gifts and prayers to go no further.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 1.105: Scythians marched against Egypt, in Palestine Psammetichus met them with gifts and prayers and persuaded them to turn back; some plundered the temple at Ascalon. Herodotus tells the raid. Matches."
+    }
+  },
+  "content/world-events.json#0bc7f251e8": {
+    "sentence": "Palatine Hill, Rome",
+    "names": ["Hill"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "A place name (Palatine Hill), no attribution."
+  },
+  "content/world-events.json#0c8b59b2c3": {
+    "sentence": "Around the year 43, Pomponius Mela, from southern Spain, wrote the earliest known Roman work on geography.",
+    "names": ["Mela"],
+    "verdict": "ok",
+    "sources": ["wikipedia-pomponius-mela"],
+    "note": "Wikipedia Pomponius Mela: earliest known Roman geographer, from southern Spain, around AD 43."
+  },
+  "content/world-events.json#0cf0d016e8": {
+    "sentence": "Heraclitus says everything flows",
+    "names": ["Heraclitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-heraclitus"],
+    "note": "Wikipedia Heraclitus: panta rhei, 'everything flows'."
+  },
+  "content/world-events.json#0f1becd46a": {
+    "sentence": "Seneca writes his moral letters",
+    "names": ["Seneca"],
+    "verdict": "ok",
+    "sources": ["wikipedia-epistulae-morales-ad-lucilium"],
+    "note": "Wikipedia Epistulae Morales: Seneca's letters to Lucilius."
+  },
+  "content/world-events.json#0faf669cfc": {
+    "sentence": "In the last years before his death in 65, after more than ten years serving Nero, the Stoic Seneca wrote 124 surviving letters of advice to his friend Lucilius.",
+    "names": ["Seneca"],
+    "verdict": "ok",
+    "sources": ["wikipedia-epistulae-morales-ad-lucilium"],
+    "note": "Same page: 124 extant letters written at the end of his life, after more than ten years working for Nero."
+  },
+  "content/world-events.json#16368e00cf": {
+    "sentence": "Zhang Heng builds a seismoscope",
+    "names": ["Zhang"],
+    "verdict": "ok",
+    "sources": ["wikipedia-zhang-heng"],
+    "note": "Wikipedia Zhang Heng: presented the first seismoscope to the court in 132."
+  },
+  "content/world-events.json#184c5d63bb": {
+    "sentence": "He gave so much gold and silver to the oracle at Delphi that Herodotus said most of the silver there came from him.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-gyges-of-lydia"],
+    "note": "Wikipedia Gyges: Herodotus remarked that most of the silver at Delphi was part of Gyges' offerings."
+  },
+  "content/world-events.json#190f16ee4b": {
+    "sentence": "Tutankhamun took the throne at about eight or nine and reigned for around nine years.",
+    "names": ["Tutankhamun"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-tutankhamun"],
+    "note": "Plain history of a king's reign, no view attributed; the Wikipedia page says he reigned for around nine years."
+  },
+  "content/world-events.json#1e018178ee": {
+    "sentence": "Historians suspect Tacitus made Roman success sound bigger than it was.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-battle-of-mons-graupius"],
+    "note": "Same page: historians suggest Tacitus exaggerated Roman success."
+  },
+  "content/world-events.json#210875e586": {
+    "sentence": "Historians such as Brian Jones note that he issued no documents or coins with the title, and think courtiers used it to flatter him.",
+    "names": ["Jones"],
+    "verdict": "ok",
+    "sources": ["wikipedia-domitian"],
+    "note": "Same page: no official documentation or coinage; historians such as Brian Jones contend flatterers used the phrases."
+  },
+  "content/world-events.json#2288911482": {
+    "sentence": "Anatolia",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region."
+  },
+  "content/world-events.json#2570f21d15": {
+    "sentence": "Sappho, a poet from the Greek island of Lesbos, writes songs to be sung with music, and later Greeks call her the \"Tenth Muse.\"",
+    "names": ["Sappho"],
+    "verdict": "ok",
+    "sources": ["wikipedia-sappho"],
+    "note": "Wikipedia Sappho: lyric poet from Lesbos, given names such as the 'Tenth Muse' in ancient times."
+  },
+  "content/world-events.json#25e7669d6d": {
+    "sentence": "The writer Seneca described the quake soon after and gave a whole book of his studies of nature to earthquakes.",
+    "names": ["Seneca"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ad-62-pompeii-earthquake"],
+    "note": "Wikipedia AD 62 Pompeii earthquake: Seneca devoted the sixth book of his Naturales quaestiones to earthquakes."
+  },
+  "content/world-events.json#2620b71281": {
+    "sentence": "Augustus means the revered.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-augustus"],
+    "note": "Plain history; Wikipedia: the Senate granted him the honorific Augustus ('the revered')."
+  },
+  "content/world-events.json#2683c3e3b1": {
+    "sentence": "Irenaeus, writing about 180, said John saw the visions of Revelation toward the end of Domitian's reign.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-5-30"],
+    "note": "Irenaeus, Against Heresies 5.30: seen 'towards the end of Domitian's reign'."
+  },
+  "content/world-events.json#2704bf32cf": {
+    "sentence": "The Greeks then marched north to the Black Sea, a trek told by the soldier Xenophon in his book the Anabasis.",
+    "names": ["Black"],
+    "verdict": "ok",
+    "sources": ["wikipedia-battle-of-cunaxa"],
+    "note": "Wikipedia Cunaxa: Greeks marched north to the Black Sea; the main source is Xenophon, who took part (the Anabasis)."
+  },
+  "content/world-events.json#274dcbb104": {
+    "sentence": "Columella writes on farming",
+    "names": ["Columella"],
+    "verdict": "ok",
+    "sources": ["wikipedia-columella"],
+    "note": "Wikipedia Columella: Roman writer on agriculture."
+  },
+  "content/world-events.json#2c2b1f9d98": {
+    "sentence": "Ban Chao came from a family of historians: his brother Ban Gu and sister Ban Zhao wrote the Book of Han.",
+    "names": ["Zhao"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ban-chao"],
+    "note": "Wikipedia Ban Chao: father Ban Biao, brother Ban Gu and sister Ban Zhao wrote the Book of Han."
+  },
+  "content/world-events.json#2cbdfd115b": {
+    "sentence": "Zhao was the fourth king of the Western Zhou, the dynasty that took power from the Shang.",
+    "names": ["Zhao"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-king-zhao-of-zhou"],
+    "note": "Plain history; Wikipedia: fourth king of the Zhou dynasty."
+  },
+  "content/world-events.json#2e43030ac3": {
+    "sentence": "Thucydides wrote that the kingdom was very rich and that its tribute came to 400 talents of gold and silver.",
+    "names": ["Thucydides"],
+    "verdict": "ok",
+    "sources": ["wikipedia-odrysian-kingdom"],
+    "note": "Wikipedia Odrysian kingdom: Thucydides noted tribute of 400 talents of gold and silver."
+  },
+  "content/world-events.json#2e7868f50a": {
+    "sentence": "Roman tradition says Romulus founded Rome on the Palatine Hill, though historians think the city grew slowly from earlier hilltop villages.",
+    "names": ["Hill"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-founding-of-rome"],
+    "note": "Hill is a place name; Roman tradition, not a named scholar."
+  },
+  "content/world-events.json#2e9da3674d": {
+    "sentence": "It describes the ports from Roman Egypt down the Red Sea, along the Horn of Africa and across to India.",
+    "names": ["Horn"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Horn' is the Horn of Africa, a place."
+  },
+  "content/world-events.json#2eca499dca": {
+    "sentence": "Wang Mang took the throne on the strength of a forged prophecy, made to look like a divine decree from the founder of the Han.",
+    "names": ["Mang"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-wang-mang"],
+    "note": "Was 'claimed a prophecy gave him heaven's backing'; the page says nothing of heaven's backing. Wikipedia Wang Mang: in 8 CE he received a false prophecy written by Ai Zhang that pretended to be a divine decree from Emperor Gaozu (Liu Bang, the Han founder) saying the throne should go to Wang, and he then accepted the throne.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Wang Mang: winter 8 CE, false prophecy written by Ai Zhang pretending to be a divine decree from Emperor Gaozu (Liu Bang, Han founder) giving the throne to Wang; Wang accepted the throne, founding Xin. Matches."
+    }
+  },
+  "content/world-events.json#2feb72afad": {
+    "sentence": "His early years were guided by the philosopher Seneca, brother of Gallio, the governor Paul met in Corinth.",
+    "names": ["Seneca"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-nero", "wikipedia-gallio"],
+    "note": "Wording unchanged. Wikipedia Nero: advised by his tutor Seneca the Younger in his early years. Added Wikipedia Gallio: brother of Seneca, governor of Achaea, best known for dismissing an accusation against Paul in Corinth.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Nero (early reign advised/guided by tutor Seneca the Younger) and Lucius Junius Gallio Annaeanus (brother of Seneca, proconsul of Achaea, dismissed accusation against Paul in Corinth). Matches."
+    }
+  },
+  "content/world-events.json#32905dc591": {
+    "sentence": "Ajatashatru took the throne of Magadha from his father Bimbisara.",
+    "names": ["Ajatashatru"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-ajatashatru"],
+    "note": "Plain history of a reign; Wikipedia: he forcefully took over Magadha from his father Bimbisara."
+  },
+  "content/world-events.json#32f37e76de": {
+    "sentence": "One of the oldest Upanishads takes shape in India",
+    "names": ["Upanishads"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Upanishads are texts; plain history heading, no person's view."
+  },
+  "content/world-events.json#3597a25818": {
+    "sentence": "Herodotus counts 378 Greek ships and says the Persian fleet began with 1,207, but most modern historians put the Persians at Salamis at 600 to 800.",
+    "names": ["Herodotus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-battle-of-salamis"],
+    "note": "Was 'over 1,200 Persian ones, but modern guesses ... are 400 to 800'. Wikipedia Battle of Salamis: Herodotus reports 378 triremes in the Allied fleet; according to Herodotus the Persian fleet initially numbered 1,207; very few accept that many at Salamis, most favour a number in the range 600-800.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Battle of Salamis: Herodotus reports 378 triremes in Allied fleet; Persian fleet initially 1,207 per Herodotus; very few accept that many at Salamis, most favour 600-800. Matches."
+    }
+  },
+  "content/world-events.json#36bf220fbd": {
+    "sentence": "Scythian horsemen from the steppes north of the Black Sea raided the Levant sometime between about 626 and 616 BC.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Black' is the Black Sea, a place."
+  },
+  "content/world-events.json#37f16761a6": {
+    "sentence": "Herodotus, writing about 150 years later, says the Greek thinker Thales of Miletus had predicted the eclipse.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-eclipse-of-thales"],
+    "note": "Wikipedia: according to Herodotus (writing about 150 years later) Thales of Miletus predicted the eclipse."
+  },
+  "content/world-events.json#38b44334cd": {
+    "sentence": "The city grew rich on trade passing between the Black Sea and the Mediterranean.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Black' is the Black Sea, a place."
+  },
+  "content/world-events.json#39aa96b258": {
+    "sentence": "Some scholars think the Scythian animal style began here in the east before horse peoples carried it toward the Black Sea.",
+    "names": ["Black"],
+    "verdict": "ok",
+    "sources": ["wikipedia-arzhan-culture"],
+    "note": "Wikipedia Arzhan culture: suggested origin of the Scythian animal style, which spread west; no single scholar named."
+  },
+  "content/world-events.json#3a30d192f8": {
+    "sentence": "In Tacitus's telling he said his fall was a disgrace to himself but a glory to Rome.",
+    "names": ["Tacitus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-caratacus", "perseus-tacitus-annals-12-37"],
+    "note": "Wording unchanged. Tacitus, Annals 12.37: 'My present lot is as glorious to you as it is degrading to myself'; Wikipedia Caratacus gives the same speech.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Tacitus Annals 12.37 (Church & Brodribb): Caratacus says 'My present lot is as glorious to you as it is degrading to myself'; Wikipedia Caratacus gives Tacitus's version of the same speech. Matches."
+    }
+  },
+  "content/world-events.json#3a95c9c160": {
+    "sentence": "According to Tacitus, the Roman governor Agricola defeated the Caledonians at Mons Graupius in what is now Scotland, in 83 or less likely 84.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-battle-of-mons-graupius"],
+    "note": "Wikipedia Mons Graupius: according to Tacitus, AD 83 or less probably 84."
+  },
+  "content/world-events.json#3b082398ff": {
+    "sentence": "The ruler of Chu calls himself king",
+    "names": ["Chu"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-king-wu-of-chu"],
+    "note": "Plain history; Wikipedia: first ruler among Zhou vassal states to declare himself king."
+  },
+  "content/world-events.json#3b24f3461b": {
+    "sentence": "Between 50 and 70, Pedanius Dioscorides, a Greek doctor in the Roman army, wrote De materia medica.",
+    "names": ["Dioscorides"],
+    "verdict": "ok",
+    "sources": ["wikipedia-pedanius-dioscorides"],
+    "note": "Same page: between 50 and 70 AD; physician in the Roman army."
+  },
+  "content/world-events.json#3d0616d15b": {
+    "sentence": "The island in the river Tiber held a temple of Aesculapius, the Greek god of healing.",
+    "names": ["Tiber"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Tiber is a river."
+  },
+  "content/world-events.json#3d28e328dd": {
+    "sentence": "Herodotus says that Pharaoh Necho II sent Phoenician sailors from the Red Sea all the way around Africa.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-necho-ii"],
+    "note": "Wikipedia Necho II: according to Herodotus, Necho sent Phoenicians from the Red Sea around Africa, in three years."
+  },
+  "content/world-events.json#3efc7e95a1": {
+    "sentence": "The culture is named for Villanova near Bologna, where a scholar named Giovanni Gozzadini dug up a cemetery of 193 graves between 1853 and 1855.",
+    "names": ["Bologna"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-villanovan-culture"],
+    "note": "Plain history of an excavation; Wikipedia: between 1853 and 1855 the scholar Giovanni Gozzadini excavated a cemetery with 193 graves."
+  },
+  "content/world-events.json#40c7ad3aab": {
+    "sentence": "Heraclitus wrote one book, and only pieces of it survive.",
+    "names": ["Heraclitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-heraclitus"],
+    "note": "Wikipedia Heraclitus: wrote a single work, which survives only in fragments."
+  },
+  "content/world-events.json#41f2cf58bb": {
+    "sentence": "In 472 BC the Athenian playwright Aeschylus staged The Persians at the City Dionysia festival, with Pericles paying for the chorus.",
+    "names": ["Aeschylus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-the-persians"],
+    "note": "Wikipedia: won first prize at the City Dionysia in 472 BC, with Pericles serving as choregos."
+  },
+  "content/world-events.json#42b6a94a5d": {
+    "sentence": "Dioscorides writes on medicines",
+    "names": ["Dioscorides"],
+    "verdict": "ok",
+    "sources": ["wikipedia-pedanius-dioscorides"],
+    "note": "Wikipedia Dioscorides: author of De materia medica."
+  },
+  "content/world-events.json#43b4350567": {
+    "sentence": "Hesiod writes to his brother Perses, who he says bribed the lords to judge a quarrel over their farm in his favor.",
+    "names": ["Hesiod"],
+    "verdict": "ok",
+    "sources": ["wikipedia-hesiod", "wikipedia-works-and-days"],
+    "note": "Wikipedia Hesiod: lawsuits with his brother Perses, who cheated him of his share thanks to corrupt authorities or 'kings' (Works 35)."
+  },
+  "content/world-events.json#4528306098": {
+    "sentence": "The writer Suetonius says 30,000 men worked on it.",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-fucine-lake"],
+    "note": "Wikipedia Fucine Lake: according to Suetonius it took 30,000 workers."
+  },
+  "content/world-events.json#4ab4feef93": {
+    "sentence": "Much later, readers like Petrarch and Martin Luther admired Quintilian's book.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-quintilian"],
+    "note": "Same page: Petrarch wrote a letter to Quintilian; Luther preferred Quintilian to almost all authors."
+  },
+  "content/world-events.json#4c321b6fa8": {
+    "sentence": "Herodotus is the main source for these dates, and some historians question how much of his story is exact.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herodotus"],
+    "note": "Wikipedia Herodotus: many historians think his accounts at least partly inaccurate."
+  },
+  "content/world-events.json#4c9b19e879": {
+    "sentence": "Zhang Qian opens the road west",
+    "names": ["Zhang", "Qian"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-zhang-qian"],
+    "note": "Heading naming an envoy; plain history, covered by Wikipedia Zhang Qian (his missions opened the Silk Road routes)."
+  },
+  "content/world-events.json#4d6fb5a860": {
+    "sentence": "Herodotus says the battle fell on the very day of Salamis, and Diodorus says it was the same time as Thermopylae, but modern scholars reject the idea of a joint plan by Carthage and Persia.",
+    "names": ["Herodotus", "Diodorus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-battle-of-himera-480-bc"],
+    "note": "Wikipedia Himera: Herodotus says same day as Salamis, Diodorus same time as Thermopylae; Punic-Persian conspiracy rejected by modern scholars."
+  },
+  "content/world-events.json#4fcba85ba7": {
+    "sentence": "Petronius writes the Satyricon",
+    "names": ["Petronius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-satyricon"],
+    "note": "Wikipedia Satyricon: written by Petronius."
+  },
+  "content/world-events.json#52e051d83f": {
+    "sentence": "About 600 BC officers at Arad, a Judean fort near Beersheba, wrote letters in ink on broken pottery.",
+    "names": ["Arad"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-arad-ostraca"],
+    "note": "Arad is a place; plain archaeology."
+  },
+  "content/world-events.json#52f01f45bd": {
+    "sentence": "Necho sends Phoenician sailors around Africa, says Herodotus",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-necho-ii"],
+    "note": "Wikipedia Necho II: according to Herodotus, Necho II sent Phoenicians around Africa."
+  },
+  "content/world-events.json#581258e623": {
+    "sentence": "Their mounds and geometric earthworks in Ohio are now a World Heritage Site.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Site' is part of 'World Heritage Site'."
+  },
+  "content/world-events.json#589afa1558": {
+    "sentence": "The Roman Senate gives Octavian the title Augustus, and he rules as Rome's first emperor at the start of a long era of peace.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-augustus"],
+    "note": "Plain history; Wikipedia: in 27 BC the Senate gave Octavian the title Augustus; first Roman emperor."
+  },
+  "content/world-events.json#5e4a62fbe7": {
+    "sentence": "Emperor Wu of Han sent Zhang Qian west to seek an alliance with the Yuezhi people against the Xiongnu.",
+    "names": ["Zhang", "Qian"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-zhang-qian"],
+    "note": "Plain history; Wikipedia: the Han court dispatched Zhang Qian in 138 BC to build an alliance with the Yuezhi against the Xiongnu."
+  },
+  "content/world-events.json#5ec24ec268": {
+    "sentence": "Pliny writes to Trajan about Christians",
+    "names": ["Pliny"],
+    "verdict": "ok",
+    "sources": ["wikipedia-pliny-the-younger-on-christians"],
+    "note": "Wikipedia Pliny the Younger on Christians: his letter to Trajan."
+  },
+  "content/world-events.json#5eca2317ee": {
+    "sentence": "The Greek writer Plutarch wrote his Parallel Lives, probably early in the second century: pairs of life stories, each matching a famous Greek with a famous Roman.",
+    "names": ["Plutarch"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parallel-lives"],
+    "note": "Same page: probably at the beginning of the second century; pairs of one Greek and one Roman."
+  },
+  "content/world-events.json#610ebe31b3": {
+    "sentence": "Herodotus reports 6,400 Persian dead and only 192 Athenians.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-battle-of-marathon"],
+    "note": "Wikipedia Battle of Marathon: Herodotus records that 6,400 Persian bodies were counted; 192 Athenians died."
+  },
+  "content/world-events.json#612a212888": {
+    "sentence": "The Black Death sweeps Europe",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Black Death is an event name, not a person."
+  },
+  "content/world-events.json#6215127b23": {
+    "sentence": "Draco writes down the laws of Athens",
+    "names": ["Draco"],
+    "verdict": "ok",
+    "sources": ["wikipedia-draconian-constitution"],
+    "note": "Wikipedia: Draco's code, a written law code created by Draco in Athens around 620 BC."
+  },
+  "content/world-events.json#621eb4a499": {
+    "sentence": "Greeks from Megara, led by Byzas according to Greek tradition, found Byzantium at the only entrance to the Black Sea.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-byzantium"],
+    "note": "'Black' is the Black Sea, a place; founding by Byzas is Greek tradition, said so."
+  },
+  "content/world-events.json#62dad9f0b6": {
+    "sentence": "A carved stone there from about 600 BC holds the oldest known Zapotec writing.",
+    "names": ["BC"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'BC' is a date label, not a person."
+  },
+  "content/world-events.json#63f8be5698": {
+    "sentence": "A Han Chinese envoy named Zhang Qian travels into Central Asia, and his journeys help open the trade routes later called the Silk Road.",
+    "names": ["Zhang", "Qian"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-zhang-qian"],
+    "note": "Plain history; Wikipedia: Silk Road routes expanded largely through the missions and exploration of Zhang Qian."
+  },
+  "content/world-events.json#64aed9995d": {
+    "sentence": "Hesiod writes a poem against crooked judges",
+    "names": ["Hesiod"],
+    "verdict": "ok",
+    "sources": ["wikipedia-works-and-days"],
+    "note": "Wikipedia Works and Days: the poem contains a sharp attack against unjust judges who took bribes."
+  },
+  "content/world-events.json#68453a39ae": {
+    "sentence": "Their capital Garama held about four thousand people, with more around it.",
+    "names": ["Garama"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-garamantes"],
+    "note": "Garama is a place."
+  },
+  "content/world-events.json#68cf6e6738": {
+    "sentence": "Ban Zhao taught the empress and ladies of the Han court.",
+    "names": ["Zhao"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ban-zhao"],
+    "note": "Same page: she taught Empress Deng Sui and members of the court."
+  },
+  "content/world-events.json#6947e8b457": {
+    "sentence": "Ptolemy described a heaven of fixed, orderly spheres. 2 Peter, written somewhere between the 60s and about 150 depending on whom you ask, says the heavens themselves will one day pass away with a roar.",
+    "names": ["Ptolemy"],
+    "verdict": "ok",
+    "sources": ["wikipedia-almagest"],
+    "note": "Wikipedia Almagest: Ptolemy's model of the heavens; the 2 Peter dating range names no scholar."
+  },
+  "content/world-events.json#6ac524aca6": {
+    "sentence": "Herodotus writes the Histories of the Greek and Persian wars",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herodotus"],
+    "note": "Wikipedia Herodotus: he wrote the Histories, an account of the Greco-Persian Wars."
+  },
+  "content/world-events.json#6bf7faec7d": {
+    "sentence": "Eusebius gives about 656 BC instead.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-byzantium"],
+    "note": "Wikipedia Byzantium: Eusebius dates the founding to 656 BC."
+  },
+  "content/world-events.json#72f4fc9dd4": {
+    "sentence": "Gan Ying reached the shores of the Persian Gulf or the Black Sea but turned back, so Rome and China never met face to face.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Black' is the Black Sea, a place."
+  },
+  "content/world-events.json#7481c4f1cd": {
+    "sentence": "A clay tablet from Sippar, probably made in the 500s BC, holds the oldest known map of the whole known world.",
+    "names": ["Sippar"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Sippar is a place; plain archaeology."
+  },
+  "content/world-events.json#751abd6a13": {
+    "sentence": "Ramesses claimed victory, but Hittite records describe his withdrawal as a defeat.",
+    "names": ["Ramesses"],
+    "verdict": "ok",
+    "sources": ["wikipedia-battle-of-kadesh"],
+    "note": "Wikipedia Battle of Kadesh: Egyptian account claims victory; Hittite records from Hattusa say Ramesses was forced to depart from Kadesh in defeat."
+  },
+  "content/world-events.json#759d6eb955": {
+    "sentence": "The early story of Veii is thin, since Livy wrote about 700 years after the events.",
+    "names": ["Livy"],
+    "verdict": "ok",
+    "sources": ["wikipedia-veii"],
+    "note": "Wikipedia Veii: according to Livy (writing 700 years later); the early sequence is widely considered legend."
+  },
+  "content/world-events.json#75de40ba79": {
+    "sentence": "Archaeology shows huts on the Palatine Hill from the 9th or 8th century BC.",
+    "names": ["Hill"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-founding-of-rome"],
+    "note": "Hill is a place name; plain archaeology line."
+  },
+  "content/world-events.json#765b4fc02e": {
+    "sentence": "The historian Tacitus says Caratacus spoke so boldly before the emperor that Claudius spared him and his family.",
+    "names": ["Tacitus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-caratacus", "perseus-tacitus-annals-12-37"],
+    "note": "Wording unchanged; the Wikipedia page says he was spared but not his family. Added Tacitus, Annals 12.37 (Perseus, Church and Brodribb): 'the emperor granted pardon to Caractacus, to his wife, and to his brothers'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Tacitus Annals 12.37: after his speech 'the emperor granted pardon to Caractacus, to his wife, and to his brothers'; Wikipedia Caratacus: speech persuaded Claudius to spare him. 'Him and his family' matches."
+    }
+  },
+  "content/world-events.json#782cff18cd": {
+    "sentence": "Cicero later called him the Father of History.",
+    "names": ["History"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herodotus"],
+    "note": "Wikipedia Herodotus: 'The Father of History', a title conferred on him by Cicero."
+  },
+  "content/world-events.json#783eccc933": {
+    "sentence": "Greek settlers from Megara Hyblaea founded the city of Selinus on the southwest coast of Sicily in about 628 BC, the date that follows from Thucydides.",
+    "names": ["Thucydides"],
+    "verdict": "ok",
+    "sources": ["wikipedia-selinunte"],
+    "note": "Wikipedia Selinunte: founded by settlers from Megara Hyblaea according to Thucydides."
+  },
+  "content/world-events.json#789dafbf0b": {
+    "sentence": "Thucydides and Diodorus differ on details, and the dates are not certain.",
+    "names": ["Thucydides"],
+    "verdict": "ok",
+    "sources": ["wikipedia-inaros-ii"],
+    "note": "Wikipedia Inaros II: Thucydides reports a slightly different story from Diodorus."
+  },
+  "content/world-events.json#7bd78f88b5": {
+    "sentence": "A minister of the neighboring state of Jin wrote Zichan an angry letter, warning that public laws would ruin the old order.",
+    "names": ["Jin"],
+    "verdict": "ok",
+    "sources": ["wikipedia-zichan"],
+    "note": "Wikipedia Zichan: Shuxiang, a Jin minister, sent a harsh letter condemning his publication of Zheng's penal laws."
+  },
+  "content/world-events.json#7c7378cb8b": {
+    "sentence": "Quintilian writes on training speakers",
+    "names": ["Quintilian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-quintilian"],
+    "note": "Wikipedia Quintilian: Institutio Oratoria, on training the orator."
+  },
+  "content/world-events.json#7d6f39603f": {
+    "sentence": "According to the Greek historian Thucydides, settlers from Corinth found Syracuse on the island of Sicily in about 733 BC.",
+    "names": ["Thucydides"],
+    "verdict": "ok",
+    "sources": ["wikipedia-syracuse-sicily"],
+    "note": "Wikipedia Syracuse: founded by the Corinthians in 733 BC according to the Thucydidean dating."
+  },
+  "content/world-events.json#7f73290d46": {
+    "sentence": "Western Anatolia",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Anatolia is a region."
+  },
+  "content/world-events.json#806ce89595": {
+    "sentence": "Plutarch writes his Parallel Lives",
+    "names": ["Plutarch"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parallel-lives"],
+    "note": "Wikipedia Parallel Lives: by Plutarch."
+  },
+  "content/world-events.json#809c77020b": {
+    "sentence": "In about 700 BC, the Greek poet Hesiod writes Works and Days, a long poem of advice about farming and how to live.",
+    "names": ["Hesiod"],
+    "verdict": "ok",
+    "sources": ["wikipedia-works-and-days"],
+    "note": "Wikipedia: Works and Days is a didactic poem by Hesiod around 700 BC; a farmer's almanac with advice on how to live."
+  },
+  "content/world-events.json#8107365a2d": {
+    "sentence": "The Greek historian Herodotus said the Lydians were the first to make coins of gold and silver, and his words are often cited.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-lydia"],
+    "note": "Wikipedia Lydia: according to Herodotus the Lydians were the first to use gold and silver coins; this statement is one of the pieces of evidence most often cited."
+  },
+  "content/world-events.json#8141052d0d": {
+    "sentence": "Columella wrote about soil, vines, olives, animals and the running of a farm worked by laborers and slaves.",
+    "names": ["Columella"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-columella",
+      "lacuscurtius-columella-de-re-rustica-1"
+    ],
+    "note": "Wording unchanged. Added Columella, On Agriculture book 1 (LacusCurtius, Loeb): fertile soil, olive groves and vineyards, herds of cattle, the overseer and labourers, and slaves on distant estates.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Columella (De re rustica: soils, viticulture, fruits, olive trees, big animals) and LacusCurtius Columella book 1 (olive groves and vineyards, herds of cattle, overseer and labourers, slaves on distant estates). Matches."
+    }
+  },
+  "content/world-events.json#8338febdeb": {
+    "sentence": "The Nebra sky disc, a bronze plate set with a gold sun or moon, a crescent and stars, was made about 1800 to 1600 BC.",
+    "names": ["Nebra"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-nebra-sky-disc"],
+    "note": "Nebra is a place; plain archaeology, no view attributed."
+  },
+  "content/world-events.json#83ab1a4015": {
+    "sentence": "Some of his copper coins carry a bust modeled on the Roman emperor Augustus, a sign of Rome's influence on early Kushan money.",
+    "names": ["Augustus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-kujula-kadphises"],
+    "note": "Was 'copy the portraits... of Augustus and Tiberius, a sign of how far Roman money traveled'; the page names Augustus only. Wikipedia Kujula Kadphises: copper tetradrachms with an obverse bust modeled after Augustus; numismatic evidence points to Roman influence on early Kushan coinage.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Kujula Kadphises: numismatic evidence points to Roman influence on early Kushan coinage; copper tetradrachms with obverse bust modeled after Augustus. Names Augustus only; matches."
+    }
+  },
+  "content/world-events.json#84266e2d3a": {
+    "sentence": "It is now a UNESCO World Heritage Site.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "World Heritage Site is a status, not a person."
+  },
+  "content/world-events.json#8519bf6410": {
+    "sentence": "The Roman general Corbulo took the Armenian capital, but in the end both sides agreed that the Parthian prince Tiridates would rule as king, crowned by Nero.",
+    "names": ["Corbulo"],
+    "verdict": "ok",
+    "sources": ["wikipedia-roman-parthian-war-of-58-63"],
+    "note": "Wikipedia Roman-Parthian War of 58-63: Corbulo's army reached Artaxata, which surrendered and was burned; in the compromise Tiridates took the Armenian crown from Nero in Rome in 66."
+  },
+  "content/world-events.json#867ebc8a7f": {
+    "sentence": "It was the largest mound in Anatolia for some 200 years.",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-gordion"],
+    "note": "Anatolia is a region."
+  },
+  "content/world-events.json#891456a069": {
+    "sentence": "In 62, Nero persuaded Polemon II, the last king of Pontus, to give up his throne, and his kingdom on the Black Sea became part of a Roman province.",
+    "names": ["Black"],
+    "verdict": "ok",
+    "sources": ["wikipedia-polemon-ii-of-pontus"],
+    "note": "Wikipedia Polemon II: in 62 Nero induced him to abdicate; Pontus became a Roman province."
+  },
+  "content/world-events.json#8922576d17": {
+    "sentence": "Harper’s songs, carved in Egyptian tombs and copied on papyrus, range from hope in the afterlife to doubt.",
+    "names": ["Harper"],
+    "verdict": "ok",
+    "sources": ["wikipedia-harpers-songs"],
+    "note": "Wikipedia Harper's songs: songs in tombs and on papyrus, ranging from hope in the afterlife to doubt."
+  },
+  "content/world-events.json#892b79a75d": {
+    "sentence": "Seneca's letters start from daily life and turn to Stoic themes: facing death bravely, the steadfast courage of the wise, and virtue as the highest good.",
+    "names": ["Seneca"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-epistulae-morales-ad-lucilium"],
+    "note": "Spot check failed the earlier wording: 'needing nothing outside yourself' is not on the page. Reworded to the page's own list. Wikipedia Epistulae Morales: 'the contempt of death, the stout-heartedness of the sage, and virtue as the supreme good'; Seneca gives Lucilius advice on becoming a more devoted Stoic.",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia page names Seneca the Younger; says letters often begin with an observation on daily life then move to a principle, and focus on Stoic themes: contempt of death, stout-heartedness of the sage, virtue as the supreme good."
+    }
+  },
+  "content/world-events.json#8b203c578c": {
+    "sentence": "Rabbi Akiva saw him as the messiah and applied to him the words of Numbers 24:17, “a star will come out of Jacob,” so he was called Bar Kokhba, son of the star.",
+    "names": ["Akiva"],
+    "verdict": "ok",
+    "sources": ["wikipedia-simon-bar-kokhba"],
+    "note": "Wikipedia Simon bar Kokhba: Rabbi Akiva regarded him as the messiah and applied Numbers 24:17 to him."
+  },
+  "content/world-events.json#8bfbf6c0fa": {
+    "sentence": "Augustus had it published anyway with few changes.",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-aeneid"],
+    "note": "Plain history: Wikipedia Aeneid says Augustus ordered it published with as few editorial changes as possible."
+  },
+  "content/world-events.json#8c5980d495": {
+    "sentence": "The Story of Wenamun, set about 1075 BC, tells of a priest of Amun sent to Byblos for cedar, whose king makes him pay for it.",
+    "names": ["Story"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Story of Wenamun is a text title; plain description of its content."
+  },
+  "content/world-events.json#8d2a4dfd07": {
+    "sentence": "Thomas Young found hieroglyphs spelling the name Ptolemy.",
+    "names": ["Young"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-decipherment-of-ancient-egyptian-scripts"],
+    "note": "The cited Rosetta Stone page names Young but never says he found Ptolemy's name. Added Wikipedia 'Decipherment of ancient Egyptian scripts', which says Young took the first eight signs of the cartouches as the Greek name Ptolemaios and matched the eight hieroglyphs to their demotic equivalents ('Young's breakdown of Ptolemy's name'). Wording unchanged.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Decipherment of ancient Egyptian scripts: Young identified phonetic glyphs in the cartouche with the name Ptolemy (V); later text refers to 'Young's breakdown of Ptolemy's name'. Matches."
+    }
+  },
+  "content/world-events.json#8e7c695bc2": {
+    "sentence": "Herodotus did not believe the sailors' report that they had the sun on their right hand as they sailed around Africa.",
+    "names": ["Herodotus"],
+    "verdict": "fixed",
+    "sources": ["perseus-herodotus-4-42", "wikipedia-necho-ii"],
+    "note": "Was 'did not quite believe ... as they sailed west'. Herodotus 4.42 (Perseus, Godley): 'There they said (what some may believe, though I do not) that in sailing around Libya they had the sun on their right hand.' Wikipedia Necho II: he states, with disbelief, that the Phoenicians had seen the sun on their right-hand side.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 4.42: sailing around Libya they had the sun on their right hand 'what some may believe, though I do not'; Wikipedia Necho II: Herodotus states with disbelief that the Phoenicians saw the sun on their right. Matches."
+    }
+  },
+  "content/world-events.json#9026a357cc": {
+    "sentence": "Croesus was famous for his wealth, and the Greek historian Herodotus said his gifts were kept at Delphi.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-croesus"],
+    "note": "Wikipedia Croesus: famous for his riches; Herodotus and Pausanias noted that his gifts were preserved at Delphi."
+  },
+  "content/world-events.json#902c86de07": {
+    "sentence": "UNESCO calls its ziggurat the best preserved stepped temple tower of its kind, and in 1979 it became Iran's first World Heritage Site.",
+    "names": ["Site"],
+    "verdict": "ok",
+    "sources": ["wikipedia-chogha-zanbil"],
+    "note": "UNESCO named; Wikipedia Chogha Zanbil: considered the best preserved stepped pyramidal monument by UNESCO, first Iranian site inscribed, 1979."
+  },
+  "content/world-events.json#9111b93202": {
+    "sentence": "Roman writers after his death, Suetonius and Cassius Dio, said he demanded to be called “lord and god,” but some historians think flatterers used the title and that he never adopted it.",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-domitian"],
+    "note": "Wikipedia Domitian: Suetonius and Cassius Dio allege he took the title Dominus et Deus; historians such as Brian Jones think flatterers used it."
+  },
+  "content/world-events.json#922b50f184": {
+    "sentence": "Wei, Han and Zhao held the center.",
+    "names": ["Zhao"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Wei, Han and Zhao are states."
+  },
+  "content/world-events.json#9249374655": {
+    "sentence": "Ban Zhao, the first known woman historian of China, finished her brother's Book of Han and wrote Lessons for Women, a short guide to how women should behave.",
+    "names": ["Zhao"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ban-zhao"],
+    "note": "Same page: first known female Chinese historian; completed her brother Ban Gu's Book of Han."
+  },
+  "content/world-events.json#94162cb0d0": {
+    "sentence": "Epicurus said the gods do not step into human life and that death is nothing to us.",
+    "names": ["Epicurus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-epicurus"],
+    "note": "Wikipedia Epicurus: the gods have no involvement in human affairs; 'Death is nothing to us'."
+  },
+  "content/world-events.json#95f1f009f1": {
+    "sentence": "In Han China, the thinker Wang Chong wrote the Lunheng, or Critical Essays, giving natural explanations for the world, including an accurate account of the water cycle.",
+    "names": ["Chong"],
+    "verdict": "ok",
+    "sources": ["wikipedia-wang-chong"],
+    "note": "Wikipedia Wang Chong: a rational, naturalistic account of the world; he accurately described the water cycle."
+  },
+  "content/world-events.json#97b1c5b3ce": {
+    "sentence": "The Roman writer Suetonius tells the story in his life of Domitian.",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["suetonius-domitian"],
+    "note": "Suetonius, Domitian 7.2: the vineyard edict."
+  },
+  "content/world-events.json#99d3b24051": {
+    "sentence": "Ban Gu took over the history from his father, Ban Biao, who died in 54.",
+    "names": ["Gu"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ban-gu"],
+    "note": "Wikipedia Ban Gu: his father Ban Biao died in AD 54."
+  },
+  "content/world-events.json#99ff02bdc5": {
+    "sentence": "The historian Suetonius reports the ruling in his life of Claudius.",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["suetonius-claudius"],
+    "note": "Suetonius, Claudius 25.2: the decree on sick slaves left on the Island of Aesculapius."
+  },
+  "content/world-events.json#9a0308f0e5": {
+    "sentence": "The historian Sima Qian could date Chinese history year by year only from 841 BC on.",
+    "names": ["Qian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-gonghe-regency"],
+    "note": "Wikipedia Gonghe Regency: Sima Qian built a year-by-year chronology going back to 841 BC."
+  },
+  "content/world-events.json#9beb854cac": {
+    "sentence": "Seneca says they went to find the source of the river; Pliny says they were planning an attack.",
+    "names": ["Seneca", "Pliny"],
+    "verdict": "ok",
+    "sources": ["wikipedia-kingdom-of-kush"],
+    "note": "Wikipedia Kingdom of Kush: centurions sent to find the source of the Nile per Seneca, or to plan an attack per Pliny."
+  },
+  "content/world-events.json#9d26a9332c": {
+    "sentence": "https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "An image URL, not reader prose."
+  },
+  "content/world-events.json#9f956ae894": {
+    "sentence": "Herodotus says he did, while Aristotle, Strabo and Pliny the Elder say he did not.",
+    "names": ["Herodotus", "Aristotle", "Strabo"],
+    "verdict": "ok",
+    "sources": ["wikipedia-canal-of-the-pharaohs"],
+    "note": "Wikipedia Canal of the Pharaohs: according to Herodotus Darius opened the canal; Aristotle, Strabo and Pliny the Elder claim he failed to complete it."
+  },
+  "content/world-events.json#a15e9ceb09": {
+    "sentence": "Augustine mentions it when he puzzles over the man of lawlessness in 2 Thessalonians.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["wikipedia-nero"],
+    "note": "Wikipedia Nero: Augustine, citing 2 Thessalonians 2, mentions the belief that Nero would return as the Antichrist."
+  },
+  "content/world-events.json#a211db5d2e": {
+    "sentence": "Fu Hao, a wife of King Wu Ding of the Shang, a general and a priestess, is buried at the Shang capital near Anyang about 1200 BC.",
+    "names": ["Ding"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-fu-hao"],
+    "note": "Wu Ding is a king, plain history line, no view attributed."
+  },
+  "content/world-events.json#a524917731": {
+    "sentence": "Herodotus tells that Sataspes, a cousin of King Xerxes, was sent to sail around Africa and turned back before he finished.",
+    "names": ["Herodotus"],
+    "verdict": "fixed",
+    "sources": ["perseus-herodotus-4-43", "wikipedia-sataspes"],
+    "note": "The cited Sataspes page never names Herodotus. Added Herodotus 4.43 (Perseus, Godley): Sataspes son of Teaspes, an Achaemenid, did not sail around Libya though sent for that purpose, and returned without accomplishing the task; his mother was Darius' sister (so Xerxes' cousin, as Wikipedia also says). Wording unchanged.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 4.43: Sataspes son of Teaspes, an Achaemenid, sent to sail around Libya, feared the voyage and returned without finishing; his mother was Darius' sister. Wikipedia Sataspes: first cousin of Xerxes I. Matches."
+    }
+  },
+  "content/world-events.json#a5a3b61733": {
+    "sentence": "After Ban Gu's death, his sister Ban Zhao helped finish the book.",
+    "names": ["Zhao"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ban-gu"],
+    "note": "Wikipedia Ban Gu: parts were completed by his younger sister Ban Zhao."
+  },
+  "content/world-events.json#a64c04b521": {
+    "sentence": "The official Wang Mang takes the Chinese throne from the Han family and starts his own Xin dynasty, which collapses amid famine and revolts.",
+    "names": ["Mang"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-wang-mang"],
+    "note": "Plain history of Wang Mang's reign; Wikipedia says he seized the throne in AD 9 and founded the Xin dynasty."
+  },
+  "content/world-events.json#a774e728ec": {
+    "sentence": "Herodotus says Darius swore revenge on Athens for its part, which led on to the battle of Marathon.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ionian-revolt"],
+    "note": "Wikipedia Ionian Revolt: Herodotus reports Darius swore vengeance on the Athenians; Darius vowed to punish Athens, leading to the invasion of Greece."
+  },
+  "content/world-events.json#a7ce5cdd1b": {
+    "sentence": "Tradition says the historian Ban Gu wrote up their answers in a book called the Bai Hu Tong.",
+    "names": ["Gu"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bai-hu-tong"],
+    "note": "Same page: traditionally compiled by Ban Gu; some scholars date material to the 3rd century."
+  },
+  "content/world-events.json#a8c4010eea": {
+    "sentence": "Assyrian merchants trade from Kanesh in Anatolia",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Place name (Kanesh, Anatolia) in a title; plain history."
+  },
+  "content/world-events.json#aa86cf95d3": {
+    "sentence": "Emperor Zhang of the Han dynasty called scholars to the White Tiger Hall in his capital to agree on the true meaning of the old Chinese classics.",
+    "names": ["Zhang"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bai-hu-tong"],
+    "note": "Wikipedia Bai Hu Tong: White Tiger Hall discussions in 79 on the true meanings of the classics, under Emperor Zhang."
+  },
+  "content/world-events.json#aa924a0cf9": {
+    "sentence": "The Roman governor Suetonius Paulinus defeated the rebels with a smaller army at a battle site that is still unknown.",
+    "names": ["Suetonius"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-boudican-revolt"],
+    "note": "Plain history; Wikipedia: Gaius Suetonius Paulinus, heavily outnumbered, defeated the tribes; the battle's location is unknown."
+  },
+  "content/world-events.json#ad673a780d": {
+    "sentence": "About the year 100, at the Roman fort of Vindolanda in northern Britain, Claudia Severa wrote a birthday invitation to her friend Sulpicia Lepidina on a thin wooden tablet.",
+    "names": ["Severa"],
+    "verdict": "ok",
+    "sources": ["wikipedia-vindolanda-tablets"],
+    "note": "Wikipedia Vindolanda tablets: Tablet 291, around 100, Claudia Severa to Sulpicia Lepidina, a birthday invitation."
+  },
+  "content/world-events.json#ad9285a86f": {
+    "sentence": "In about 582 BC, the games at Delphi are reorganized as the Pythian Games, held every four years, with a wreath of bay laurel as the prize.",
+    "names": ["BC"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "BC is not a name; plain history line."
+  },
+  "content/world-events.json#adbc8cd72c": {
+    "sentence": "Seneca says the centurions were sent to find the source of the Nile.",
+    "names": ["Seneca"],
+    "verdict": "ok",
+    "sources": ["wikipedia-kingdom-of-kush"],
+    "note": "Same page: per Seneca, to find the source of the Nile."
+  },
+  "content/world-events.json#ae7659fb86": {
+    "sentence": "Trajan ruled when, by Irenaeus' account, John was still living at Ephesus.",
+    "names": ["Irenaeus"],
+    "verdict": "fixed",
+    "sources": ["irenaeus-against-heresies-3-3"],
+    "note": "Wording unchanged; Trajan's Column page did not carry it. Added Irenaeus, Against Heresies 3.3 (New Advent): the church in Ephesus, 'having John remaining among them permanently until the times of Trajan'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent Irenaeus Against Heresies 3.3: church in Ephesus 'having John remaining among them permanently until the times of Trajan'. Matches."
+    }
+  },
+  "content/world-events.json#b34e3794cd": {
+    "sentence": "The historian Sima Qian later wrote that Sun Tzu, the author of The Art of War, led the Wu army, but the oldest account, the Zuo Zhuan, never names him, so his part is debated.",
+    "names": ["Qian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-battle-of-boju"],
+    "note": "Wikipedia Boju: per Sima Qian's Shiji, Sun Tzu commanded the Wu army, but the Zuo Zhuan does not mention him."
+  },
+  "content/world-events.json#b45beb2cbb": {
+    "sentence": "Varus took his own life after the defeat, and the numbers of the three lost legions were never used again.",
+    "names": ["Varus"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-battle-of-the-teutoburg-forest"],
+    "note": "Plain history; Wikipedia says legion numbers XVII, XVIII, XIX were not used again."
+  },
+  "content/world-events.json#b4b4f673d6": {
+    "sentence": "The story is told by Herodotus, who gives no year, only that it fell in the reign of Xerxes.",
+    "names": ["Herodotus"],
+    "verdict": "fixed",
+    "sources": ["perseus-herodotus-4-43", "wikipedia-sataspes"],
+    "note": "Was 'The whole story comes from Herodotus', which no page says. Herodotus 4.43 tells the story under Xerxes and gives no year; Wikipedia Sataspes dates it only to the reign of Xerxes I.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 4.43 (Sataspes story under King Xerxes, no year given) and Wikipedia Sataspes (during reign of Xerxes I, no year). Matches."
+    }
+  },
+  "content/world-events.json#b51135eda4": {
+    "sentence": "Anatolia (Turkey)",
+    "names": ["Anatolia"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Region label, a place name."
+  },
+  "content/world-events.json#b52ad024c5": {
+    "sentence": "After the great fire of 64, the emperor Nero blamed the Christians of Rome and punished many of them, according to the Roman historian Tacitus.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-tacitus-on-jesus"],
+    "note": "Wikipedia Tacitus on Jesus: Nero's accusations against the Christians after the fire, in the Annals."
+  },
+  "content/world-events.json#b63ad6f44b": {
+    "sentence": "Mozi held that a ruler who attacks another state is no better than a robber or a killer on a grand scale.",
+    "names": ["Mozi"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mozi"],
+    "note": "Wikipedia Mozi: according to Mozi a war of aggression is robbery and murder on a grand scale."
+  },
+  "content/world-events.json#b6e7f954dd": {
+    "sentence": "Villanova, near Bologna",
+    "names": ["Bologna"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Bologna is a place."
+  },
+  "content/world-events.json#b88dec8490": {
+    "sentence": "A rock inscription at Takht-i-Bahi in today's Pakistan dates his reign.",
+    "names": ["Pakistan"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-gondophares"],
+    "note": "Pakistan is a place; Wikipedia Gondophares gives the Takht-i-Bahi rock inscription."
+  },
+  "content/world-events.json#b9ba35aaa2": {
+    "sentence": "Aeschylus stages \"The Persians\" in Athens",
+    "names": ["Aeschylus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-the-persians"],
+    "note": "Wikipedia The Persians: a tragedy by Aeschylus, staged in Athens."
+  },
+  "content/world-events.json#b9f5a8614d": {
+    "sentence": "Tacitus wrote his Annals about fifty years later, around 116.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-tacitus-on-jesus"],
+    "note": "Same page: Annals written c. AD 116."
+  },
+  "content/world-events.json#bb495c424d": {
+    "sentence": "The historian Tacitus records the debate in the Senate.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-lucius-pedanius-secundus"],
+    "note": "Wikipedia Pedanius Secundus: an abridged version of Longinus's speech is preserved by Tacitus, Annals 14."
+  },
+  "content/world-events.json#bd49d5328d": {
+    "sentence": "Yet the two answer differently: Heraclitus sees endless change, while the Teacher sees nothing new under the sun.",
+    "names": ["Heraclitus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-heraclitus"],
+    "note": "Wikipedia Heraclitus: change is his central idea; the comparison with the Teacher is Myrtle's own, not a scholar's view."
+  },
+  "content/world-events.json#bdf00a1796": {
+    "sentence": "A Roman writer named Petronius wrote the Satyricon, a comic Latin novel.",
+    "names": ["Petronius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-satyricon"],
+    "note": "Same page: a Latin work of fiction by Petronius."
+  },
+  "content/world-events.json#c52be24a17": {
+    "sentence": "Virgil writes the Aeneid",
+    "names": ["Virgil"],
+    "verdict": "ok",
+    "sources": ["wikipedia-aeneid"],
+    "note": "Wikipedia Aeneid: written by the Roman poet Virgil between 29 and 19 BC."
+  },
+  "content/world-events.json#c54a26bcc2": {
+    "sentence": "Suetonius says the edict was never fully enforced.",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["suetonius-domitian"],
+    "note": "Same chapter: 'he did not persist in carrying out the measure'."
+  },
+  "content/world-events.json#c83ed6c342": {
+    "sentence": "The best known, the Song of the Harper of King Intef, is found in a New Kingdom copy and a tomb of the Amarna age.",
+    "names": ["Harper"],
+    "verdict": "ok",
+    "sources": ["wikipedia-harpers-songs"],
+    "note": "Wikipedia Harper's songs: the Song of Intef survives in the tomb of Paatenemheb and in Papyrus Harris 500."
+  },
+  "content/world-events.json#cb067a686f": {
+    "sentence": "In 473 BC the southern Chinese state of Yue, led by King Goujian, took over its old rival, the state of Wu.",
+    "names": ["Yue"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-goujian", "wikipedia-wu-state"],
+    "note": "Yue is a state; plain history of a conquest."
+  },
+  "content/world-events.json#cbda01da47": {
+    "sentence": "Herodotus probably traveled to Egypt, then on to Tyre and down the Euphrates to Babylon, and later lived in Athens and in Thurii in Italy.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herodotus"],
+    "note": "Wikipedia Herodotus: traveled in Egypt, probably to Tyre next and down the Euphrates to Babylon; later Athens and citizen of Thurii."
+  },
+  "content/world-events.json#cc4e92e28f": {
+    "sentence": "Ban Gu writes the Book of Han",
+    "names": ["Gu"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ban-gu"],
+    "note": "Wikipedia Ban Gu: author of the Book of Han."
+  },
+  "content/world-events.json#ce28cc1cb9": {
+    "sentence": "In 2008 Hegra became Saudi Arabia's first World Heritage Site.",
+    "names": ["Site"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-hegra"],
+    "note": "'Site' is part of 'World Heritage Site'; Wikipedia Hegra: Saudi Arabia's first, 2008."
+  },
+  "content/world-events.json#d2061a27b1": {
+    "sentence": "By about 430 BC, Herodotus had written the Histories, the story of the wars between Greece and Persia.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-herodotus"],
+    "note": "Wikipedia Herodotus: wrote the Histories, an account of the Greco-Persian Wars; died about 425 BC."
+  },
+  "content/world-events.json#d7ce0fda9a": {
+    "sentence": "King Zhao of Zhou led a second army south against the state of Chu about 957 BC.",
+    "names": ["Zhao"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-king-zhao-of-zhou"],
+    "note": "Plain history of a king's campaign; Wikipedia King Zhao of Zhou: died 957 BC on his southern campaign against Chu."
+  },
+  "content/world-events.json#d87c496c23": {
+    "sentence": "Pliny says they were scouting for an attack on Kush.",
+    "names": ["Pliny"],
+    "verdict": "ok",
+    "sources": ["wikipedia-kingdom-of-kush"],
+    "note": "Same page: per Pliny, to plan an attack."
+  },
+  "content/world-events.json#d90c726d59": {
+    "sentence": "Herodotus says Darius also sent the Greek sailor Scylax of Caryanda down the Indus and on to the Red Sea, a voyage of thirty months.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-achaemenid-conquest-of-the-indus-valley"],
+    "note": "Wikipedia: according to Herodotus Darius sent Scylax of Caryanda down the Indus; after 30 months he returned near the Red Sea."
+  },
+  "content/world-events.json#db1a4bd443": {
+    "sentence": "Pliny publishes his Natural History",
+    "names": ["History"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'History' is part of a book title."
+  },
+  "content/world-events.json#dd04756023": {
+    "sentence": "The Greek writer Herodotus says Cyrus rebelled in about 553 BC and won after Astyages' own troops turned on him.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-astyages"],
+    "note": "Wikipedia Astyages, in its account from Herodotus: in 553 Cyrus rebelled; Astyages' troops mutinied at Pasargadae."
+  },
+  "content/world-events.json#e12978ca45": {
+    "sentence": "Augustus becomes Rome's first emperor",
+    "names": ["Augustus"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-augustus"],
+    "note": "Plain history heading; Wikipedia: Augustus was the first Roman emperor."
+  },
+  "content/world-events.json#e266bbf6bc": {
+    "sentence": "Suetonius and Cassius Dio, writing after his death, say Domitian officially took the title “lord and god.”",
+    "names": ["Suetonius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-domitian"],
+    "note": "Same page: both Suetonius and Cassius Dio allege it."
+  },
+  "content/world-events.json#e3f339dafa": {
+    "sentence": "In 132, the Chinese astronomer Zhang Heng showed the Han court a seismoscope that he said could tell the direction of a distant earthquake.",
+    "names": ["Zhang"],
+    "verdict": "ok",
+    "sources": ["wikipedia-zhang-heng"],
+    "note": "Same page: he claimed it could detect the direction of a distant earthquake."
+  },
+  "content/world-events.json#e4686b0101": {
+    "sentence": "Herodotus and another Greek writer, Ctesias, both tell the story with a bias, so the details are uncertain.",
+    "names": ["Herodotus", "Ctesias"],
+    "verdict": "ok",
+    "sources": ["wikipedia-astyages"],
+    "note": "Wikipedia Astyages: Herodotus' negative account and Ctesias' favorable one are both biased."
+  },
+  "content/world-events.json#e47c309918": {
+    "sentence": "Columella, a Roman from Spain who served as an army officer in Syria in 35, turned to farming his estates in Italy.",
+    "names": ["Columella"],
+    "verdict": "ok",
+    "sources": ["wikipedia-columella"],
+    "note": "Same page: tribune in Syria in 35 AD, then farmed estates at Ardea, Carseoli and Alba."
+  },
+  "content/world-events.json#e4cc1521d8": {
+    "sentence": "It was dug up on a hill near Nebra in 1999.",
+    "names": ["Nebra"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-nebra-sky-disc"],
+    "note": "Nebra is a place; plain archaeology."
+  },
+  "content/world-events.json#e666bdea74": {
+    "sentence": "The Greek historian Herodotus says day turned into night during a battle between the Medes and the Lydians, and both sides made peace.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-eclipse-of-thales"],
+    "note": "Wikipedia Eclipse of Thales: Herodotus writes day turned into night in a Lydian-Median battle and both halted and made peace."
+  },
+  "content/world-events.json#ea0341b8e9": {
+    "sentence": "Herodotus places Tartessos beyond the Pillars of Heracles and names its long-lived king Arganthonios.",
+    "names": ["Herodotus"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-tartessos", "perseus-herodotus-1-163"],
+    "note": "Was 'Greek writers knew Tartessos as a far-off land of silver...'. Herodotus 1.163 (Perseus, Godley): Arganthonius ruled Tartessus eighty years and lived 120; Wikipedia Tartessos: Herodotus describes it as beyond the Pillars of Heracles. Cited Herodotus 1.163.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Perseus Herodotus 1.163: Arganthonius, king of Tartessus, ruled eighty years and lived 120; Wikipedia Tartessos: Herodotus describes it as beyond the Pillars of Hercules. Matches."
+    }
+  },
+  "content/world-events.json#edeb28d28e": {
+    "sentence": "Theocritus writes poems of shepherds in love",
+    "names": ["Theocritus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-theocritus"],
+    "note": "Wikipedia Theocritus: creator of pastoral poetry, shepherds and their loves."
+  },
+  "content/world-events.json#ef0f2de153": {
+    "sentence": "According to the Greek writer Pausanias, Sparta fought its neighbor Messenia from about 743 to 724 BC and won.",
+    "names": ["Pausanias"],
+    "verdict": "ok",
+    "sources": ["wikipedia-first-messenian-war"],
+    "note": "Wikipedia: the war began in 743 BC and ended in 724 BC according to the dates given by Pausanias."
+  },
+  "content/world-events.json#f1f57f5294": {
+    "sentence": "The usual date of about 667 BC comes from Herodotus, who says it was founded 17 years after Chalcedon across the strait.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-byzantium"],
+    "note": "Wikipedia Byzantium: 667 BC on the authority of Herodotus, 17 years after Chalcedon."
+  },
+  "content/world-events.json#f3133ce72f": {
+    "sentence": "His tomb was found in 1922 by a team led by Howard Carter.",
+    "names": ["Howard", "Carter"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-tutankhamun"],
+    "note": "Plain history of a discovery; Wikipedia says the tomb was discovered in 1922 by excavators led by Howard Carter."
+  },
+  "content/world-events.json#f78e624166": {
+    "sentence": "Bithynia and Pontus, on the Black Sea",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Black' is the Black Sea, a place."
+  },
+  "content/world-events.json#f813a10200": {
+    "sentence": "https://commons.wikimedia.org/wiki/File:Columella,_De_re_rustica,_Milano,_L_85_sup.jpg",
+    "names": ["Columella"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "An image URL."
+  },
+  "content/world-events.json#f9ac870a56": {
+    "sentence": "Ban Zhao writes Lessons for Women",
+    "names": ["Zhao"],
+    "verdict": "ok",
+    "sources": ["wikipedia-ban-zhao"],
+    "note": "Wikipedia Ban Zhao: she wrote Lessons for Women."
+  },
+  "content/world-events.json#fba671c289": {
+    "sentence": "In 704 BC, Xiong Che, ruler of the state of Chu in southern China, takes the title of king.",
+    "names": ["Che"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-king-wu-of-chu"],
+    "note": "Plain history; Wikipedia: King Wu of Chu, personal name Xiong Che, declared himself King."
+  },
+  "content/world-events.json#fc126be890": {
+    "sentence": "A bamboo manuscript called the Xinian says the move came some years later, and historians still argue over which account is right.",
+    "names": ["Xinian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-eastern-zhou"],
+    "note": "Wikipedia Eastern Zhou: the Xinian puts the move to Chengzhou in 738 BC, some years later, and says the Xinian manuscript is controversial."
+  },
+  "content/world-events.json#fe039c9247": {
+    "sentence": "Plutarch said he was writing lives, not histories, because he cared about how good and bad character shaped a life.",
+    "names": ["Plutarch"],
+    "verdict": "ok",
+    "sources": ["wikipedia-parallel-lives"],
+    "note": "Same page: 'it is not Histories that I am writing, but Lives'; his interest was ethical."
+  }
+}

@@ -1598,7 +1598,10 @@
       "claim": {
         "text": "Egyptian priests record a royal decree in hieroglyphs, Demotic and Greek, a stone that centuries later helps scholars read hieroglyphs.",
         "certainty": "consensus",
-        "sources": ["wikipedia-rosetta-stone"]
+        "sources": [
+          "wikipedia-rosetta-stone",
+          "wikipedia-decipherment-of-ancient-egyptian-scripts"
+        ]
       },
       "detail": "The decree was issued at Memphis during the reign of Ptolemy V. Because the three versions say much the same thing, and scholars could read the Greek, the stone became a key to the other scripts. Thomas Young found hieroglyphs spelling the name Ptolemy. Jean-Francois Champollion then worked out the sound values and announced his decipherment in 1822.",
       "status": "draft",
@@ -1910,7 +1913,7 @@
         "certainty": "consensus",
         "sources": ["wikipedia-wang-mang"]
       },
-      "detail": "Wang Mang claimed a prophecy gave him heaven's backing. He tried to make all land the empire's property and break up large estates, but landowners resisted and he dropped the plan after three years. Floods and famine fed peasant revolts such as the Red Eyebrows. Rebels took the capital, Chang'an, and Wang Mang was killed in the fighting.",
+      "detail": "Wang Mang took the throne on the strength of a forged prophecy, made to look like a divine decree from the founder of the Han. He tried to make all land the empire's property and break up large estates, but landowners resisted and he dropped the plan after three years. Floods and famine fed peasant revolts such as the Red Eyebrows. Rebels took the capital, Chang'an, and Wang Mang was killed in the fighting.",
       "status": "draft",
       "realms": ["Xin Dynasty"],
       "image": {
@@ -2302,7 +2305,7 @@
         "certainty": "consensus",
         "sources": ["wikipedia-gupta-empire"]
       },
-      "detail": "The dynasty itself began earlier with a king named Gupta, Chandragupta's great-grandfather. Under the Guptas, Indian thinkers used a place value system for numbers. The astronomer Aryabhata taught that the Earth is a sphere that spins on its axis. The poet Kalidasa wrote at the court of Chandragupta II.",
+      "detail": "The dynasty itself began earlier with a king named Gupta, Chandragupta's great-grandfather. Under the Guptas, Indian thinkers used a place value system for numbers. The astronomer Aryabhata taught that the Earth is a sphere that spins on its axis. Many scholars think the poet Kalidasa lived in the reign of Chandragupta II.",
       "status": "draft",
       "realms": ["Gupta Empire"],
       "image": {
@@ -5927,9 +5930,9 @@
       "claim": {
         "text": "Herodotus says that Pharaoh Necho II sent Phoenician sailors from the Red Sea all the way around Africa. The trip took three years.",
         "certainty": "consensus",
-        "sources": ["wikipedia-necho-ii"]
+        "sources": ["wikipedia-necho-ii", "perseus-herodotus-4-42"]
       },
-      "detail": "Herodotus did not quite believe that the sailors saw the sun on their right hand as they sailed west. That detail is the reason some historians trust the story, since it would be true south of the Equator. Others doubt that a pharaoh would send such a trip or that the ships could manage it. Necho also began, but never finished, a canal toward the Red Sea.",
+      "detail": "Herodotus did not believe the sailors' report that they had the sun on their right hand as they sailed around Africa. That detail is the reason some historians trust the story, since it would be true south of the Equator. Others doubt that a pharaoh would send such a trip or that the ships could manage it. Necho also began, but never finished, a canal toward the Red Sea.",
       "status": "draft",
       "realms": ["Twenty-sixth Dynasty of Egypt", "Phoenicia"],
       "image": {
@@ -6567,7 +6570,7 @@
         "certainty": "consensus",
         "sources": ["wikipedia-battle-of-salamis"]
       },
-      "detail": "Themistocles sent a servant to Xerxes with a false message that the Greek fleet was divided and about to run. Xerxes sent his ships into the cramped straits, where they could not use their numbers and fell into disorder. Herodotus counts 378 Greek ships and over 1,200 Persian ones, but modern guesses for the Persians are 400 to 800. Xerxes left his general Mardonius in Greece, and Mardonius was beaten at Plataea in 479 BC. The Persians never again tried to conquer mainland Greece.",
+      "detail": "Themistocles sent a servant to Xerxes with a false message that the Greek fleet was divided and about to run. Xerxes sent his ships into the cramped straits, where they could not use their numbers and fell into disorder. Herodotus counts 378 Greek ships and says the Persian fleet began with 1,207, but most modern historians put the Persians at Salamis at 600 to 800. Xerxes left his general Mardonius in Greece, and Mardonius was beaten at Plataea in 479 BC. The Persians never again tried to conquer mainland Greece.",
       "status": "draft",
       "realms": ["Greek City-States", "Achaemenid Empire"],
       "image": {
@@ -6793,9 +6796,9 @@
       "claim": {
         "text": "Herodotus tells that Sataspes, a cousin of King Xerxes, was sent to sail around Africa and turned back before he finished.",
         "certainty": "tradition",
-        "sources": ["wikipedia-sataspes"]
+        "sources": ["wikipedia-sataspes", "perseus-herodotus-4-43"]
       },
-      "detail": "Sataspes sailed through the Pillars of Hercules, the Strait of Gibraltar, in an Egyptian ship with an Egyptian crew. He came home and said that at his farthest point he met small people dressed in palm leaves, and that his ship could go no further. Xerxes did not accept this excuse. The whole story comes from Herodotus, and no year is given, only that it fell in the reign of Xerxes.",
+      "detail": "Sataspes sailed through the Pillars of Hercules, the Strait of Gibraltar, in an Egyptian ship with an Egyptian crew. He came home and said that at his farthest point he met small people dressed in palm leaves, and that his ship could go no further. Xerxes did not accept this excuse. The story is told by Herodotus, who gives no year, only that it fell in the reign of Xerxes.",
       "status": "draft",
       "realms": ["Achaemenid Empire"],
       "image": {
@@ -8308,9 +8311,9 @@
       "claim": {
         "text": "Tartessos was a rich culture in southwest Spain from about the 9th century BC, trading silver and other metals with Phoenician merchants. Many scholars link it with the Tarshish of the Bible, though others doubt it.",
         "certainty": "consensus",
-        "sources": ["wikipedia-tartessos"]
+        "sources": ["wikipedia-tartessos", "perseus-herodotus-1-163"]
       },
-      "detail": "Greek writers knew Tartessos as a far-off land of silver beyond the Pillars of Heracles, and Herodotus names its long-lived king Arganthonios. Gold jewelry like the El Carambolo treasure shows its wealth. Whether it was the Tarshish of the ships in Kings, Jonah and the Psalms is still argued.",
+      "detail": "Herodotus places Tartessos beyond the Pillars of Heracles and names its long-lived king Arganthonios. Gold jewelry like the El Carambolo treasure shows its wealth. Whether it was the Tarshish of the ships in Kings, Jonah and the Psalms is still argued.",
       "status": "draft",
       "image": {
         "src": "/art/world/tartessos.webp",
@@ -8937,9 +8940,9 @@
       "claim": {
         "text": "About 500 BC Darius I of Persia kept up the Royal Road. It ran about 2,700 km from Susa to Sardis, with stations where riders could get fresh horses.",
         "certainty": "consensus",
-        "sources": ["wikipedia-royal-road"]
+        "sources": ["wikipedia-royal-road", "herodotus-histories-5-53"]
       },
-      "detail": "Herodotus says it took three months to walk the road, but royal riders, passing messages from station to station, could cover it in about a week. He wrote that neither snow nor rain nor heat nor darkness stopped them. A road like this let news, taxes and armies move fast across the empire, which may have been Judah's world if Joel wrote in the Persian period.",
+      "detail": "Herodotus reckons the road a ninety-day walk, while royal couriers, passing messages from station to station, were meant to cover it in nine days. He wrote that neither snow nor rain nor heat nor darkness stopped them. A road like this let news, taxes and armies move fast across the empire, which may have been Judah's world if Joel wrote in the Persian period.",
       "status": "draft",
       "image": {
         "src": "/art/world/royal-road.webp",
@@ -9590,7 +9593,11 @@
       "claim": {
         "text": "Scythian horsemen from the steppes north of the Black Sea raided the Levant sometime between about 626 and 616 BC. They rode as far south as Palestine but did not touch the kingdom of Judah. Pharaoh Psamtik I turned them back from Egypt with gifts, and on their way home they sacked several cities in Palestine.",
         "certainty": "consensus",
-        "sources": ["wikipedia-scythians", "wikipedia-psamtik-i"]
+        "sources": [
+          "wikipedia-scythians",
+          "wikipedia-psamtik-i",
+          "perseus-herodotus-1-105"
+        ]
       },
       "detail": "Some readers think a raid like this lies behind Zephaniah's warnings to the Philistine coast, though the Bible never names the Scythians. Herodotus tells the story of the raid.",
       "status": "draft",
@@ -9854,7 +9861,7 @@
         "certainty": "consensus",
         "sources": ["wikipedia-kujula-kadphises"]
       },
-      "detail": "Some of his coins copy the portraits on Roman coins of Augustus and Tiberius, a sign of how far Roman money traveled. His great-grandson Kanishka ruled one of the great empires of Asia.",
+      "detail": "Some of his copper coins carry a bust modeled on the Roman emperor Augustus, a sign of Rome's influence on early Kushan money. His great-grandson Kanishka ruled one of the great empires of Asia.",
       "status": "draft",
       "image": {
         "alt": "A dark bronze coin with a laurel-crowned head in profile, copied from the style of a Roman emperor's portrait.",
@@ -9939,7 +9946,7 @@
       "claim": {
         "text": "King Natakamani ruled Kush from the city of Meroë around the middle of the first century. He ruled with Queen Amanitore, most likely his mother. Together they built and repaired many temples, such as the Lion Temple at Naqa.",
         "certainty": "consensus",
-        "sources": ["wikipedia-natakamani"]
+        "sources": ["wikipedia-natakamani", "wikipedia-kandake"]
       },
       "detail": "Amanitore held the title kandake, the royal title the Greeks wrote as Candace. Acts 8 tells of an official of a Candace queen of the Ethiopians, so she or a near successor may be the queen meant. Their reign was a prosperous time for Kush.",
       "status": "draft",
@@ -10103,7 +10110,7 @@
       "claim": {
         "text": "Nero became Roman emperor in the year 54 at the age of 16, after the death of his adoptive father Claudius. Ancient writers say his mother Agrippina poisoned Claudius, though modern historians are less sure.",
         "certainty": "consensus",
-        "sources": ["wikipedia-nero"]
+        "sources": ["wikipedia-nero", "wikipedia-gallio"]
       },
       "detail": "His early years were guided by the philosopher Seneca, brother of Gallio, the governor Paul met in Corinth. Later Nero turned to cruelty and blamed the Christians of Rome for the great fire of 64. He died in 68, and Christian tradition holds that Paul and Peter were put to death during his reign.",
       "status": "draft",
@@ -10633,7 +10640,7 @@
       "claim": {
         "text": "Caratacus, a British chief who fought the Roman invasion, was defeated by the general Ostorius Scapula in about the year 50. The queen Cartimandua handed him over to the Romans, and he was taken in chains to Rome.",
         "certainty": "consensus",
-        "sources": ["wikipedia-caratacus"]
+        "sources": ["wikipedia-caratacus", "perseus-tacitus-annals-12-37"]
       },
       "detail": "The historian Tacitus says Caratacus spoke so boldly before the emperor that Claudius spared him and his family. In Tacitus's telling he said his fall was a disgrace to himself but a glory to Rome.",
       "status": "draft",
@@ -10994,7 +11001,7 @@
         "certainty": "consensus",
         "sources": ["wikipedia-epistulae-morales-ad-lucilium"]
       },
-      "detail": "Seneca's letters start from daily life and turn to Stoic themes: facing death bravely, needing nothing outside yourself, and virtue as the highest good. They were written in Nero's Rome at about the time Paul, a prisoner, wrote that he had learned to be content in any circumstance.",
+      "detail": "Seneca's letters start from daily life and turn to Stoic themes: facing death bravely, the steadfast courage of the wise, and virtue as the highest good. They were written in Nero's Rome at about the time Paul, a prisoner, wrote that he had learned to be content in any circumstance.",
       "status": "draft",
       "image": {
         "alt": "A white marble bust with two heads back to back, a bald man and a bearded man.",
@@ -11265,7 +11272,7 @@
         "certainty": "consensus",
         "sources": ["wikipedia-battle-of-mons-graupius"]
       },
-      "detail": "Tacitus, the governor's son-in-law, wrote the only account of the battle in his life of Agricola. Historians suspect Tacitus made Roman success sound bigger than it was. Bennachie in Aberdeenshire is one of several hills proposed for the site. It was the far edge of the empire whose people Colossians called to be one, barbarian and Scythian alike.",
+      "detail": "Tacitus, the governor's son-in-law, describes the battle in his life of Agricola. Historians suspect Tacitus made Roman success sound bigger than it was. Bennachie in Aberdeenshire is one of several hills proposed for the site. It was the far edge of the empire whose people Colossians called to be one, barbarian and Scythian alike.",
       "status": "draft",
       "image": {
         "alt": "A standing stone in a green field with a long purple hill behind it.",
@@ -12770,7 +12777,10 @@
       "claim": {
         "text": "Columella, a Roman from Spain who served as an army officer in Syria in 35, turned to farming his estates in Italy. His twelve books On Agriculture survive complete.",
         "certainty": "consensus",
-        "sources": ["wikipedia-columella"]
+        "sources": [
+          "wikipedia-columella",
+          "lacuscurtius-columella-de-re-rustica-1"
+        ]
       },
       "detail": "Columella wrote about soil, vines, olives, animals and the running of a farm worked by laborers and slaves. His work is a key source on Roman farming. It shows the world of landowners, harvests and hired hands that James has in view when he speaks of wages held back.",
       "status": "draft",
@@ -13155,7 +13165,7 @@
       "claim": {
         "text": "In 113, Rome dedicated a column about 30 meters tall to the emperor Trajan. A carved band winds around it 23 times, showing his wars in Dacia with more than 2,600 figures. Trajan's ashes were later placed in its base.",
         "certainty": "consensus",
-        "sources": ["wikipedia-trajans-column"]
+        "sources": ["wikipedia-trajans-column", "irenaeus-against-heresies-3-3"]
       },
       "detail": "Trajan ruled when, by Irenaeus' account, John was still living at Ephesus. Since 1587 a bronze statue of Saint Peter has stood on top, where Trajan's own statue once stood.",
       "status": "draft",
