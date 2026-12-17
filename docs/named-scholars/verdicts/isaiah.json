@@ -1,0 +1,355 @@
+{
+  "content/books/isaiah/ideas/comfort-my-people.json#ff058b9d0a": {
+    "sentence": "Chapter 40 opens on the other side of that disaster: Comfort, comfort my people, says your God.",
+    "names": ["Comfort"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "'Comfort' is the opening word of Isa 40, quoted; no scholar named."
+  },
+  "content/books/isaiah/ideas/cyrus-my-anointed.json#2da34cab61": {
+    "sentence": "Johann Christoph Döderlein argued for a second prophet in about 1775, and Bernhard Duhm divided the book into three parts in 1892.",
+    "names": ["Döderlein"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-deutero-isaiah", "wikipedia-bernhard-duhm"],
+    "note": "Words unchanged; the Duhm year had no page behind it. Wikipedia Deutero-Isaiah: Döderlein 'suggested in 1775 that the book contained the works of two prophets'; Duhm 'originated the view... that the book comprises three separate collections'. Added wikipedia-bernhard-duhm to the 'Two or three prophets' position: his 1892 Das Buch Jesaia covers chapters 1-39, Deutero-Isaiah and Tritojesaja (56-66).",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Deutero-Isaiah (Döderlein 'suggested in 1775 that the book contained the works of two prophets') and Bernhard Duhm (Das Buch Jesaia, 1892; chs 1-39, Deutero-Isaiah 40-55, Tritojesaja 56-66). Line says what pages say."
+    }
+  },
+  "content/books/isaiah/ideas/cyrus-my-anointed.json#ce5fb8eac8": {
+    "sentence": "Rashi said every title of greatness is called anointing, and cited Megillah 12a, where God speaks to the Messiah about Cyrus.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-isaiah-45-1"],
+    "note": "Sefaria API, Rashi on Isa 45:1: 'Every title of greatness is called anointing'; cites Megillah 12a, God speaking to the King Messiah about Cyrus."
+  },
+  "content/books/isaiah/ideas/cyrus-my-anointed.json#f558342bb1": {
+    "sentence": "Rashi said every title of greatness is called anointing, and passed on a saying from the Talmud in which God speaks to the Messiah about Cyrus.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-isaiah-45-1"],
+    "note": "Sefaria API, Rashi on Isa 45:1 (Rosenberg): 'Every title of greatness is called anointing'; then our Sages: to the King Messiah God says 'I complain to you about Cyrus', Megillah 12a."
+  },
+  "content/books/isaiah/ideas/here-am-i.json#37b36aae4f": {
+    "sentence": "Maimonides listed the seraphim among ten ranks of angels, and Pseudo-Dionysius placed them first of his nine orders of angels.",
+    "names": ["Pseudo-Dionysius", "Maimonides", "Dionysius"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-seraph", "wikipedia-christian-angelology"],
+    "note": "Was 'placed them in the highest choir' (Seraph page gives that to medieval theology, not Pseudo-Dionysius). Now 'first of his nine orders of angels'; Christian angelology: three spheres of three orders each, seraphim first. Seraph: Maimonides puts seraphim 'in the fifth of ten ranks of angels'. Added wikipedia-christian-angelology to the claim.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Seraph (Maimonides: seraphim in fifth of ten ranks) and Christian angelology (Pseudo-Dionysius De Coelesti Hierarchia: three spheres of three orders; seraphim first order). Line matches; no highest-choir overclaim."
+    }
+  },
+  "content/books/isaiah/ideas/here-am-i.json#7ad88334a6": {
+    "sentence": "Rashi pictures God's throne in heaven with his feet in the temple.",
+    "names": ["Rashi"],
+    "verdict": "fixed",
+    "sources": ["rashi-isaiah-6-1"],
+    "note": "Was 'the hem of his robe in the temple'; Rashi on Isa 6:1 says God sits 'on His throne in heaven with His feet in the Temple'. Now 'with his feet in the temple'.",
+    "verified": {
+      "ok": true,
+      "note": "Sefaria page itself only showed 'Loading...'; opened same text via Sefaria API Rashi_on_Isaiah.6.1: 'sitting on His throne in heaven with His feet in the Temple'. Line matches."
+    }
+  },
+  "content/books/isaiah/ideas/here-am-i.json#b883cfa73f": {
+    "sentence": "Later writers placed them among the ranks of angels: Maimonides counted ten ranks, and the Christian writer Pseudo-Dionysius put the seraphim first of his nine orders of angels.",
+    "names": ["Maimonides", "Dionysius"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-seraph", "wikipedia-christian-angelology"],
+    "note": "Was 'Pseudo-Dionysius put the seraphim in the highest choir': Wikipedia Seraph gives the highest choir to medieval Christian theology generally, not to him. Now 'first of his nine orders'. Wikipedia Christian angelology: De Coelesti Hierarchia has 'three levels (sphere) of angels, inside each of which there are three orders', seraphim first in the First Sphere. Seraph: Maimonides 'placed the seraphim in the fifth of ten ranks of angels'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Seraph (Maimonides: seraphim 'in the fifth of ten ranks of angels'; does not credit Pseudo-Dionysius with highest choir) and Christian angelology (De Coelesti Hierarchia: three spheres of three orders; seraphim listed first/First Order). Line says 'first of his nine orders' - supported, no error added."
+    }
+  },
+  "content/books/isaiah/ideas/here-am-i.json#da597c7a50": {
+    "sentence": "Rashi read the throne scene as God sitting on his throne in heaven with his feet in the temple below.",
+    "names": ["Rashi"],
+    "verdict": "fixed",
+    "sources": ["rashi-isaiah-6-1"],
+    "note": "Was 'with the hem of his robe in the temple below'; Rashi on Isa 6:1 (Sefaria API, Rosenberg) explains shulav as lower extremity and says 'I saw Him sitting on His throne in heaven with His feet in the Temple, His footstool in the Sanctuary.' Now 'with his feet in the temple below'.",
+    "verified": {
+      "ok": true,
+      "note": "Sefaria page Rashi_on_Isaiah.6.1 renders only 'Loading...' via WebFetch; opened the same text via Sefaria API (api/texts/Rashi_on_Isaiah.6.1): 'I saw Him sitting on His throne in heaven with His feet in the Temple, His footstool in the Sanctuary'; shulav = 'His lower extremity'. Line matches."
+    }
+  },
+  "content/books/isaiah/ideas/here-am-i.json#f8c81f630e": {
+    "sentence": "Rashi says the seraphim covered their faces so as not to look toward the Shechinah, God's presence.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-isaiah-6-2"],
+    "note": "Sefaria API, Rashi on Isa 6:2: 'so as not to look toward the Shechinah'."
+  },
+  "content/books/isaiah/ideas/here-am-i.json#f995c55839": {
+    "sentence": "Rashi explains that they covered their faces so as not to look toward God's presence.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-isaiah-6-2"],
+    "note": "Sefaria API, Rashi on Isa 6:2: 'with two he would cover his face so as not to look toward the Shechinah'."
+  },
+  "content/books/isaiah/ideas/hezekiahs-fifteen-years.json#5756f9adcf": {
+    "sentence": "Rashi called the fig cake on Hezekiah’s boil a miracle within a miracle, after the Mekhilta’s teaching that God heals by placing something harmful on what is harmed.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-2-kings-20-7", "mekhilta-vayassa-1-17"],
+    "note": "Rashi on 2 Kgs 20:7: 'a miracle within a miracle'; God puts 'something that is injurious upon something that is vulnerable'. Mekhilta Vayassa 1: He places something damaging into something damaged, citing the fig cake (Isa 38:21)."
+  },
+  "content/books/isaiah/ideas/hezekiahs-fifteen-years.json#8e719b3e04": {
+    "sentence": "Rashi, drawing on an older midrash, called this a miracle within a miracle, since figs would usually make such a sore worse.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-on-2-kings-20-7", "mekhilta-vayassa-1-17"],
+    "note": "Sefaria API, Rashi on 2 Kgs 20:7: 'This was a miracle within a miracle, for even healthy flesh, when you place a cake of pressed figs upon it, decays'. Mekhilta Vayassa 1 (Sefaria API): God 'heals bitter with bitter', placing 'something damaging into something that has been damaged', citing Isa 38:21's fig cake."
+  },
+  "content/books/isaiah/ideas/light-to-the-nations.json#aaac9ec2e6": {
+    "sentence": "Some modern scholars, such as John Skinner and Ralph Marcus, also read the servant as the community of Israel.",
+    "names": ["Skinner"],
+    "verdict": "ok",
+    "sources": [
+      "cambridge-bible-isaiah-42",
+      "marcus-plain-meaning-isaiah-42-1937"
+    ],
+    "note": "Cambridge Bible (Skinner) on Isa 42:1: the Servant 'is Israel according to its idea'. Marcus, HTR 1937 (Cambridge Core extract): 'the first Servant-poem describes the people of Israel, as do chs. 40-55 generally, and not an individual.'"
+  },
+  "content/books/isaiah/ideas/light-to-the-nations.json#d16a0c6509": {
+    "sentence": "In Luke, old Simeon holds the baby Jesus and praises God for a light for revelation to the Gentiles.",
+    "names": ["Simeon"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Simeon is a figure in Luke 2; retelling the Gospel."
+  },
+  "content/books/isaiah/ideas/light-to-the-nations.json#ff01fde33c": {
+    "sentence": "Some modern scholars read the servant as the community of Israel: John Skinner in the Cambridge Bible (1898), and Ralph Marcus (1937), who held that the first Servant Song, like chapters 40 to 55 as a whole, describes the people of Israel.",
+    "names": ["Skinner"],
+    "verdict": "ok",
+    "sources": [
+      "cambridge-bible-isaiah-42",
+      "marcus-plain-meaning-isaiah-42-1937"
+    ],
+    "note": "Skinner (Cambridge Bible) on 42:1: the Servant is 'Israel according to its idea'. Marcus 1937: 'the first Servant-poem describes the people of Israel, as do chs. 40-55 generally'."
+  },
+  "content/books/isaiah/ideas/morning-star.json#7214be380c": {
+    "sentence": "The Greek Bible called it Heosphoros, the dawn bringer, and Jerome's Latin Bible used Lucifer, the Latin name for the morning star.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-lucifer", "wikipedia-isaiah-14"],
+    "note": "Wikipedia Lucifer: Septuagint Heosphoros, 'bringer of dawn'; the Vulgate's Lucifer is 'the name in that language for the morning star'. Isaiah 14: Jerome rendered it 'Lucifer, the morning star'."
+  },
+  "content/books/isaiah/ideas/morning-star.json#b0f3985da2": {
+    "sentence": "Tertullian and then Origen read the verse as the fall of the devil, and later Christian writers spread the story.",
+    "names": ["Tertullian", "Origen"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-lucifer"],
+    "note": "Was 'Origen and many Christian writers after him'. Wikipedia Lucifer: 'Origen was not the first to interpret the Isaiah 14 passage as referring to the devil', Tertullian preceded him; it credits Tertullian and Augustine with spreading the story of Lucifer's fall. Now 'Tertullian and then Origen read the verse as the fall of the devil, and later Christian writers spread the story.'",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Lucifer: Tertullian preceded Origen (Adversus Marcionem presents Isa 14:14 as spoken by the devil); Origen interpreted passages as devil; Augustine credited with spread of the fall story. Line matches."
+    }
+  },
+  "content/books/isaiah/ideas/morning-star.json#d1984ebc41": {
+    "sentence": "Origen, a Christian teacher of the 200s, read it as the fall of the devil, and in time Lucifer became a Christian name for the devil.",
+    "names": ["Origen"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-lucifer"],
+    "note": "Was 'that reading shaped later Christian imagination' (no page credits Origen with that; Lucifer gives Tertullian and Augustine the spread). Now 'in time Lucifer became a Christian name for the devil'. Wikipedia Lucifer: one view 'attributes to Origen the first identification of the Lucifer of Isaiah 14:12 with the Devil'; Lucifer 'was identified with the devil in Christianity'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Lucifer: Origen interpreted OT passages as manifestations of the devil; one view credits him with first identifying Isa 14:12 Lucifer with the Devil; 'Lucifer was identified with the devil in Christianity'. Line matches."
+    }
+  },
+  "content/books/isaiah/ideas/morning-star.json#dfd7dcf3fe": {
+    "sentence": "Marvin Sweeney reads it as mocking the death of the Assyrian king Sargon II.",
+    "names": ["Sweeney"],
+    "verdict": "ok",
+    "sources": ["quick-helel-ben-shahar-2018"],
+    "note": "Quick 2018 (ORA accepted manuscript PDF): 'M.A. Sweeney depicts the passage as an attempt to satirize the death of Sargon II', citing Sweeney, Isaiah 1-39 (1996)."
+  },
+  "content/books/isaiah/ideas/new-heavens-new-earth.json#009c7e55a0": {
+    "sentence": "Augustine wrote that this world will pass away by transmutation, not by absolute destruction.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-city-of-god-20"],
+    "note": "City of God 20.14: 'this world shall pass away by transmutation, not by absolute destruction.'"
+  },
+  "content/books/isaiah/ideas/new-heavens-new-earth.json#a227c4b417": {
+    "sentence": "Augustine wrote that this world will pass away by being changed, not by being destroyed.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-city-of-god-20"],
+    "note": "New Advent, City of God 20.14: 'For this world shall pass away by transmutation, not by absolute destruction.'"
+  },
+  "content/books/isaiah/ideas/new-heavens-new-earth.json#cc3d2adc4b": {
+    "sentence": "Rashi noted a reading in which humble people are raised up, but added that some say there will truly be new heavens, and that this is correct, citing Isaiah 66:22.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-isaiah-65-17"],
+    "note": "Sefaria API, Rashi on Isa 65:17: the K'li Paz reading 'to raise up the humble and to humble the high ones'; then 'some say that there will actually be new heavens, and that is correct, for Scripture proves it', citing 66:22."
+  },
+  "content/books/isaiah/ideas/new-heavens-new-earth.json#d6214b2de3": {
+    "sentence": "Rashi gives a reading about the humble raised up, then adds that some say there will actually be new heavens, and that this is correct.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-isaiah-65-17"],
+    "note": "Rashi on Isa 65:17: raise up the humble reading, then 'some say that there will actually be new heavens, and that is correct'."
+  },
+  "content/books/isaiah/ideas/shoot-of-jesse.json#9586b13521": {
+    "sentence": "Maimonides wrote that the words are a metaphor and a parable: Israel will dwell safely among nations once likened to wolves and leopards.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-kings-12-1"],
+    "note": "MT Kings 12:1: 'a metaphor and a parable'; gentiles 'likened to a wolf and a leopard'."
+  },
+  "content/books/isaiah/ideas/shoot-of-jesse.json#95e1536a53": {
+    "sentence": "Irenaeus knew readers who took it of savage people made gentle, but held that in the resurrection it will also be true of the animals themselves.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-5-33"],
+    "note": "AH 5.33: some refer the words to savage men; in the resurrection they apply also 'to those animals mentioned'."
+  },
+  "content/books/isaiah/ideas/shoot-of-jesse.json#de8b5304af": {
+    "sentence": "Irenaeus, a bishop of the 100s, granted that some read it of savage people made gentle, but held that in the resurrection it will also be true of real animals.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["irenaeus-against-heresies-5-33"],
+    "note": "New Advent, AH 5.33: 'quite aware that some persons endeavour to refer these words to the case of savage men'; 'in the resurrection of the just [the words shall also apply] to those animals mentioned'."
+  },
+  "content/books/isaiah/ideas/shoot-of-jesse.json#ec8dffa6bc": {
+    "sentence": "Maimonides wrote that these words are a metaphor and a parable: Israel will live safely among nations once like wolves and leopards.",
+    "names": ["Maimonides"],
+    "verdict": "ok",
+    "sources": ["maimonides-kings-12-1"],
+    "note": "Sefaria API, MT Kings 12:1 (Touger): 'these words are a metaphor and a parable'; Israel 'will dwell securely together with the wicked gentiles who are likened to a wolf and a leopard'."
+  },
+  "content/books/isaiah/ideas/suffering-servant.json#0c6d883da3": {
+    "sentence": "Since the Middle Ages (Rashi) the main Jewish reading is that the servant is the people of Israel; the view was known as early as Origen's time.",
+    "names": ["Rashi", "Origen"],
+    "verdict": "ok",
+    "sources": ["wikipedia-isaiah-53"],
+    "note": "Wikipedia Isaiah 53: known to Origen in the third century; 'the majority position within Judaism from the medieval period', Rashi among its commentators."
+  },
+  "content/books/isaiah/ideas/suffering-servant.json#535dd236b7": {
+    "sentence": "The reading was known in Origen's time, and since the Middle Ages, with the great commentator Rashi, it has been the main Jewish view.",
+    "names": ["Origen", "Rashi"],
+    "verdict": "ok",
+    "sources": ["wikipedia-isaiah-53"],
+    "note": "Wikipedia Isaiah 53: the national reading 'first appears with unnamed Jews familiar to Origen in the third century CE' and 'subsequently became the majority position within Judaism from the medieval period until today', naming Rashi."
+  },
+  "content/books/isaiah/ideas/the-assyrian-came-down.json#2e9ff37c8a": {
+    "sentence": "Herodotus tells of field mice that ate the army's bowstrings and quivers, in a story set near Egypt.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["herodotus-histories-2"],
+    "note": "Herodotus 2.141: 'there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows', at Pelusion on Egypt's border."
+  },
+  "content/books/isaiah/ideas/the-assyrian-came-down.json#41c4d5281a": {
+    "sentence": "The Greek writer Herodotus tells a different story of why Sennacherib turned back on his way to Egypt.",
+    "names": ["Herodotus"],
+    "verdict": "ok",
+    "sources": ["herodotus-histories-2"],
+    "note": "Gutenberg Herodotus (Macaulay) 2.141: Sanacharib, king of the Arabians and Assyrians, marching on Egypt; mice 'ate up their quivers and their bows'."
+  },
+  "content/books/isaiah/ideas/the-year-of-the-lords-favor.json#2f79a3244f": {
+    "sentence": "Rashi took the anointing as an expression of greatness.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-isaiah-61-1"],
+    "note": "Rashi on Isa 61:1: 'an expression of nobility and greatness'."
+  },
+  "content/books/isaiah/ideas/the-year-of-the-lords-favor.json#debff4694b": {
+    "sentence": "Rashi explained that the anointing here is an expression of nobility and greatness.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-isaiah-61-1"],
+    "note": "Sefaria API, Rashi on Isa 61:1: 'This anointing is nothing but an expression of nobility and greatness.'"
+  },
+  "content/books/isaiah/reception.json#0285f6d35a": {
+    "sentence": "Origen",
+    "names": ["Origen"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading that is only a name; the entry text is checked separately."
+  },
+  "content/books/isaiah/reception.json#0d6516e64d": {
+    "sentence": "Origen, reporting his Jewish opponents",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["origen-contra-celsum-1"],
+    "note": "Quote attribution; Contra Celsum 1.55 gives the Jews' view that the predictions 'bore reference to the whole people, regarded as one individual'."
+  },
+  "content/books/isaiah/reception.json#2b8bc24563": {
+    "sentence": "Jerome put Isaiah into Latin from the Hebrew.",
+    "names": ["Jerome"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-vulgate", "isaiah-jerome-preface"],
+    "note": "Words unchanged; the cited preface (fourthcentury.com) praises Isaiah's 'urbane elegance' and calls him an evangelist but does not say the translation was from Hebrew. Added wikipedia-vulgate to the entry: Jerome 'translated all of the books of the Hebrew Bible... from Hebrew' (Psalms aside).",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia Vulgate ('Jerome translated all of the books of the Hebrew Bible ... from Hebrew', Psalms aside) and fourthcentury Isaiah preface (does not itself say from Hebrew; praises style, 'new translation'). Line's 'from the Hebrew' supported by Vulgate page; preface alone does not."
+    }
+  },
+  "content/books/isaiah/reception.json#4cfd92019e": {
+    "sentence": "At the March on Washington in about 1963, Martin Luther King Jr. spoke from the steps of the Lincoln Memorial.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-i-have-a-dream"],
+    "note": "Wikipedia I Have a Dream: 28 August 1963, March on Washington, 'from the steps of the Lincoln Memorial'; alludes to Isa 40:4-5 and Amos 5:24."
+  },
+  "content/books/isaiah/reception.json#546fdd2318": {
+    "sentence": "The writer Richard Luckett calls the whole work a reflection on the birth, death, rising and ascension of Jesus.",
+    "names": ["Luckett"],
+    "verdict": "ok",
+    "sources": ["wikipedia-messiah-handel"],
+    "note": "Wikipedia Messiah (Handel): described 'by the early-music scholar Richard Luckett as a commentary on [Jesus Christ's] Nativity, Passion, Resurrection and Ascension'."
+  },
+  "content/books/isaiah/reception.json#61648ab38a": {
+    "sentence": "Rashi, a rabbi in Troyes in northern France, wrote commentaries on nearly the whole Hebrew Bible.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["wikipedia-rashi"],
+    "note": "Wikipedia Rashi: 'born at Troyes, Champagne, in northern France'; 'wrote commentaries on all the books of Tanakh except Chronicles I & II, and Ezra-Nehemiah'."
+  },
+  "content/books/isaiah/reception.json#687e7007bb": {
+    "sentence": "Rashi",
+    "names": ["Rashi"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading that is only a name; the entry text is checked separately."
+  },
+  "content/books/isaiah/reception.json#72bd29b08e": {
+    "sentence": "Jerome",
+    "names": ["Jerome"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading that is only a name; the entry text is checked separately."
+  },
+  "content/books/isaiah/reception.json#8fe2046128": {
+    "sentence": "Origen kept to his own reading, pointing to a verse that he held set the servant apart from the people.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["origen-contra-celsum-1"],
+    "note": "Contra Celsum 1.55: the verse he 'seemed to press them hardest with': 'Because of the iniquities of My people was He led away unto death', so the man is 'a different person from that people of God'."
+  },
+  "content/books/isaiah/reception.json#93cb28cdf4": {
+    "sentence": "The church father Irenaeus held that the older Greek reading was the right one.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-septuagint"],
+    "note": "Wikipedia Septuagint: Irenaeus holds the LXX 'clearly identifies a virgin' in Isa 7:14, while Theodotion and Aquila gave 'young woman', and calls the Ebionite reading a heresy."
+  },
+  "content/books/isaiah/reception.json#b61f1faa2b": {
+    "sentence": "Origen, a Christian teacher, tells in his book Against Celsus of a debate with Jewish scholars.",
+    "names": ["Origen"],
+    "verdict": "ok",
+    "sources": ["origen-contra-celsum-1"],
+    "note": "New Advent, Contra Celsum 1.55: a disputation with Jews 'who were reckoned wise men' over Isaiah 53."
+  },
+  "content/books/isaiah/reception.json#d85ed39775": {
+    "sentence": "Martin Luther King Jr.",
+    "names": ["Luther"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Heading that is only a name; the entry text is checked separately."
+  }
+}
