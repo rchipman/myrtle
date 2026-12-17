@@ -21,6 +21,8 @@ import {
   journeyStations,
 } from "@/lib/content/site-content";
 import { PathTestLink } from "./path-test-link";
+import { PathRewardsLine } from "./path-rewards";
+import { pathRewards } from "@/lib/content/path-rewards";
 
 /** The chart behind the road: Egypt to Babylon, the Path's whole world. */
 /** Wide, for the panorama behind the road: from Italy's heel to Persia. */
@@ -56,6 +58,7 @@ export function PathBoard({ path }: { path: VisiblePath }) {
           {info && <PathTestLink path={info} />}
         </div>
       </FocusBar>
+      <PathRewardsLine rewards={pathRewards(path.id)} />
       <PathJourney
         journey={{
           catalog: journeyCatalog(),
