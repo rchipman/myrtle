@@ -28,12 +28,208 @@
       "text": "God heard the voice of Hagar's son in the wilderness and promised to make him a great nation.",
       "certainty": "scripture",
       "refs": ["Gen 21:14-21"]
+    },
+    {
+      "text": "Abram was eighty-six when Hagar bore Ishmael, and Abram named the boy.",
+      "certainty": "scripture",
+      "refs": ["Gen 16:15-16"],
+      "section": "family"
+    },
+    {
+      "text": "Hagar got a wife for Ishmael from the land of Egypt while he lived in the Wilderness of Paran.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:21"],
+      "section": "family"
+    },
+    {
+      "text": "Some Jewish commentators identify Hagar with Keturah, the wife Abraham took later; others say the two were different women.",
+      "certainty": "debated",
+      "sources": ["wikipedia-hagar"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Hagar is Keturah",
+          "text": "Rashi, Judah Loew ben Bezalel and others read Keturah as another name for Hagar, whom Abraham took back.",
+          "sources": ["wikipedia-hagar"]
+        },
+        {
+          "label": "Two different women",
+          "text": "Rashbam, Abraham ibn Ezra, David Kimhi and Nachmanides hold that Keturah was someone else, pointing to 1 Chronicles 1, which lists their sons apart.",
+          "sources": ["wikipedia-hagar"]
+        }
+      ]
+    },
+    {
+      "text": "Sarai gave Hagar to Abram to bear a child for her, a custom also found in the Code of Hammurabi.",
+      "certainty": "consensus",
+      "refs": ["Gen 16:2-3"],
+      "sources": ["avalon-code-of-hammurabi"],
+      "section": "role"
+    },
+    {
+      "text": "Hagar fled from Sarai's harsh treatment, and the angel of the LORD found her by a spring on the road to Shur and sent her back.",
+      "certainty": "scripture",
+      "refs": ["Gen 16:6-9"],
+      "section": "story"
+    },
+    {
+      "text": "When the water ran out in the Wilderness of Beersheba, God opened Hagar's eyes and she saw a well.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:15-19"],
+      "section": "story"
+    },
+    {
+      "text": "The well where Hagar met the angel was called Beer-lahai-roi, and Isaac later lived near it.",
+      "certainty": "scripture",
+      "refs": ["Gen 16:14", "Gen 25:11"],
+      "section": "end"
+    },
+    {
+      "text": "Paul reads Hagar as a picture of the covenant from Mount Sinai, bearing children into slavery.",
+      "certainty": "scripture",
+      "refs": ["Gal 4:22-25"],
+      "section": "later"
+    },
+    {
+      "text": "Islamic tradition honors Hagar as Hajar, who ran seven times between the hills of Safa and Marwah looking for water before the Zamzam well appeared; pilgrims repeat the run during the Hajj.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hagar", "wikipedia-zamzam-well"],
+      "section": "later"
+    },
+    {
+      "text": "Phyllis Trible's Texts of Terror (1984) and Delores S. Williams's Sisters in the Wilderness (1993) made Hagar central to feminist and womanist readings of the Bible.",
+      "certainty": "consensus",
+      "sources": [
+        "trible-texts-of-terror",
+        "wikipedia-phyllis-trible",
+        "wikipedia-delores-s-williams"
+      ],
+      "section": "later"
+    },
+    {
+      "text": "The Quran does not name Hagar; tradition reads Abraham's prayer about settling his family in a barren valley (Surah 14:37) as speaking of her and Ishmael.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hagar"],
+      "section": "outside"
+    },
+    {
+      "text": "Edmonia Lewis carved Hagar in white marble in 1875.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hagar", "wikipedia-edmonia-lewis"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Gen 16:1-16", "Gen 21:8-21"],
-    "people": ["abraham", "sarah"],
+    "passages": ["Gen 16:1-16", "Gen 21:8-21", "Gen 25:12", "Gal 4:21-31"],
+    "people": ["abraham", "sarah", "isaac"],
+    "places": ["egypt", "canaan", "beersheba"],
     "themes": ["promise"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Hagar was an Egyptian servant in the household of Abram and Sarai. When Sarai had no children, she gave Hagar to Abram, and Hagar bore him his first son, Ishmael. Twice she ended up alone in the wilderness, once running away and once sent away, and both times God met her there. She is the one who named the LORD “the God who sees me” (Genesis 16:13). Muslims honor her as Hajar, mother of Ishmael.[^wikipedia-hagar]"
+      ],
+      "when-where": [
+        "Hagar's story belongs to Abraham's, and Genesis gives no dates for it. The patriarchal stories are usually set early in the second millennium BC, but no outside record names Abraham, and the dating rests on the text alone.[^wikipedia-abraham]",
+        "She was from Egypt (Genesis 16:1) and lived in Abram's camp in Canaan. Running from Sarai, she was found by a spring “along the road to Shur,” the desert route toward Egypt; the well was later called Beer-lahai-roi, “between Kadesh and Bered” (Genesis 16:7, 16:14). Sent away years later, she wandered in the Wilderness of Beersheba, and Ishmael grew up in the Wilderness of Paran (Genesis 21:14, 21:21)."
+      ],
+      "family": [
+        "Genesis names no parents for Hagar. It does not say how she came to serve Sarai, though Abram had gained servants in Egypt (Genesis 12:16). Jewish tradition in Genesis Rabbah makes her a daughter of Pharaoh, given to Sarah as a servant.[^wikipedia-hagar]",
+        "Sarai gave her to Abram “to be his wife” (Genesis 16:3), and she bore him Ishmael when he was eighty-six (Genesis 16:16). Later she “got a wife for him from the land of Egypt” (Genesis 21:21). Through Ishmael came twelve sons, “twelve princes of their tribes,” and a granddaughter, Mahalath, who married Esau (Genesis 25:13-16; 28:9).",
+        "Some Jewish commentators, Rashi among them, think Abraham's later wife Keturah was Hagar under another name. Others, such as Abraham ibn Ezra and Nachmanides, say she was a different woman.[^wikipedia-hagar]"
+      ],
+      "role": [
+        "Hagar was a servant. Genesis 16 calls her Sarai's “maidservant”; when Sarah turns against her in Genesis 21, she calls her “the slave woman” (Genesis 16:1; 21:10). She had no say in being given to Abram, and the text records none.",
+        "What Sarai did was a known custom. Babylonian law in the Code of Hammurabi let a wife give her servant to her husband to bear children, and said a servant who then claimed equality with her mistress could be counted a slave again.[^avalon-code-of-hammurabi] Sarai's words, “perhaps I can build a family by her” (Genesis 16:2), show the child would count as hers."
+      ],
+      "story": [
+        "After ten years in Canaan, Sarai gave Hagar to Abram, and Hagar conceived. But “when Hagar realized that she was pregnant, she began to despise her mistress” (Genesis 16:4). Sarai blamed Abram, Abram told her to do as she liked, and “Sarai treated Hagar so harshly that she fled from her” (Genesis 16:5-6).",
+        "The angel of the LORD found her by a spring in the desert and asked, “where have you come from, and where are you going?” He told her to go back, and promised, “I will greatly multiply your offspring so that they will be too numerous to count” (Genesis 16:8-10). Her son was to be named Ishmael, “for the LORD has heard your cry of affliction” (Genesis 16:11). She went back, and the boy was born.",
+        "Some fourteen years later Sarah bore Isaac. At the feast for Isaac's weaning, Sarah saw Ishmael mocking her son and said, “Expel the slave woman and her son” (Genesis 21:9-10). Abraham was distressed, but God told him to listen to Sarah and promised to make a nation of Ishmael too (Genesis 21:11-13).",
+        "Early the next morning Abraham gave Hagar bread and a skin of water and sent her away with the boy. When the water ran out, she left him under a bush and sat down “about a bowshot away,” and wept (Genesis 21:14-16). “God heard the voice of the boy,” the angel of God called to her from heaven, and “God opened her eyes, and she saw a well of water” (Genesis 21:17-19).",
+        "Scholars who trace the sources behind Genesis often give chapter 16 to the Yahwist (J) and 21:8-21 to the Elohist (E), which would explain two such similar wilderness stories.[^wikipedia-ishmael] That source theory is itself debated.[^wikipedia-documentary-hypothesis]"
+      ],
+      "words": [
+        "Hagar's first words answer the angel plainly: “I am running away from my mistress Sarai” (Genesis 16:8).",
+        "Then she gives God a name. “You are the God who sees me,” for she said, “Here I have seen the One who sees me!” (Genesis 16:13). The name is often given in Hebrew as El Roi.[^wikipedia-hagar]",
+        "Her last recorded words are a mother's grief in the second wilderness: “I cannot bear to watch the boy die!” (Genesis 21:16)."
+      ],
+      "character": [
+        "Genesis does not make Hagar simple. Once pregnant, she looked down on her mistress (Genesis 16:4). She was also brave enough to run into the desert alone, and the angel speaks to her by name, “Hagar, servant of Sarai” (Genesis 16:8).",
+        "God's word to her is close to his word to Abraham. Abraham was told to count the stars, “So shall your offspring be” (Genesis 15:5); Hagar is told her offspring will be “too numerous to count” (Genesis 16:10). The second time, she is the one who acts: she lifts the boy up, fills the skin and gives him a drink, and later chooses his wife (Genesis 21:18-21)."
+      ],
+      "allies-rivals": [
+        "Sarai was her mistress and, after Ishmael's birth, her rival. Genesis shows the hurt on both sides: Hagar's contempt, and Sarai's harshness (Genesis 16:4-6). Sarah later insisted that “the slave woman's son will never share in the inheritance with my son Isaac” (Genesis 21:10).",
+        "Abraham was the father of her son, yet he left her to Sarai's anger the first time (Genesis 16:6) and sent her away the second, though it “distressed Abraham greatly” (Genesis 21:11). Her help came from the angel of the LORD, who found her twice in the wilderness."
+      ],
+      "end": [
+        "Genesis does not tell of Hagar's death. She is last seen in the Wilderness of Paran, finding a wife for Ishmael from Egypt (Genesis 21:21). Islamic tradition says she died in Mecca.[^wikipedia-hagar]",
+        "Her son came back once to the family story: Isaac and Ishmael buried Abraham together (Genesis 25:9). And Isaac made his home near the well that Hagar's encounter had named, Beer-lahai-roi (Genesis 24:62; 25:11)."
+      ],
+      "later": [
+        "Paul turned her story into a picture. “These things serve as illustrations, for the women represent two covenants. One covenant is from Mount Sinai and bears children into slavery: This is Hagar” (Galatians 4:24). Augustine read her as the earthly city, and later Christian writers followed him.[^wikipedia-hagar] How Christians should read Paul's picture is still debated.",
+        "In Islam she is Hajar, honored as a mother of faith, since Muhammad was descended through Ishmael. Tradition says Abraham left her and Ishmael in the valley of Mecca; when the water ran out she ran seven times between the hills of Safa and Marwah, and the Zamzam well sprang up. Pilgrims repeat her seven runs during the Hajj.[^wikipedia-hagar][^wikipedia-zamzam-well]",
+        "In modern times Hagar has become central to readings that start from the powerless. Phyllis Trible's Texts of Terror (1984) treats her among four women abused in the Bible's stories.[^trible-texts-of-terror] Delores S. Williams's Sisters in the Wilderness (1993) compares her to Black women forced to bear or raise children for white families, and reads her survival as a story of God's care in the wilderness.[^wikipedia-delores-s-williams]"
+      ],
+      "outside": [
+        "No record outside the Bible names Hagar. The Quran does not name her either; tradition reads Abraham's prayer, “I have settled some of my family in a barren valley” near the Sacred House (Surah 14:37), as speaking of her and Ishmael.[^wikipedia-hagar]",
+        "The Hagrites, a people east of Gilead who fought Israel in Saul's day (1 Chronicles 5:10; Psalm 83:6), may take their name from her; some commentators think so, but it is not certain.[^wikipedia-hagar]"
+      ],
+      "art": [
+        "Many artists have shown Hagar and Ishmael in the desert. Among them are Pieter Lastman, Gustave Doré, Frederick Goodall and James Eckford Lauder. François-Joseph Navez painted them in 1819.[^wikipedia-hagar]",
+        "Edmonia Lewis, a sculptor of African-American and Ojibwe descent, carved Hagar in white marble in 1875. It shows sympathy for all women who have struggled and suffered. Some scholars see in it the struggles of Black women in America.[^wikipedia-edmonia-lewis][^wikipedia-hagar]"
+      ],
+      "questions": [
+        "Hagar had no say in being given to Abram. What changes when you read Genesis 16 from her side rather than Sarai's?",
+        "The angel's first question was “where have you come from, and where are you going?” Why might the angel ask a question he already knows the answer to?",
+        "Hagar named God “the God who sees me.” When have you most needed to know you were seen?"
+      ]
+    },
+    "hover": {
+      "role": "Egyptian servant, Ishmael's mother",
+      "when-where": "Canaan and the southern desert",
+      "story": "Named God “the God who sees me”"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "86",
+          "label": "Abram's age when she bore Ishmael (Gen 16:16)",
+          "source": "wikipedia-hagar"
+        },
+        {
+          "value": "12",
+          "label": "princes descended from her son (Genesis 25:16)",
+          "source": "wikipedia-ishmael"
+        }
+      ],
+      "later": [
+        {
+          "value": "7",
+          "label": "runs between Safa and Marwah, repeated at Hajj",
+          "source": "wikipedia-zamzam-well"
+        }
+      ]
+    },
+    "callouts": {
+      "words": {
+        "kind": "did-you-know",
+        "text": "Hagar gives the LORD a name of her own: El Roi, “the God who sees me” (Genesis 16:13).[^wikipedia-hagar]"
+      },
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was Keturah, the wife Genesis names after Sarah's death, really Hagar? Rashi said yes; Ibn Ezra, Kimhi and Nachmanides said no, since 1 Chronicles lists their sons apart.[^wikipedia-hagar]"
+      },
+      "role": {
+        "kind": "did-you-know",
+        "text": "Where the name Hagar comes from is uncertain. Some Jewish commentators heard in it ha-ger, “the stranger.”[^wikipedia-hagar]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "The Zamzam well, which Muslims link to Hagar's search for water, is inside the Great Mosque of Mecca, about 20 metres east of the Kaaba.[^wikipedia-zamzam-well]"
+      }
+    }
+  }
 }
