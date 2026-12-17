@@ -145,6 +145,7 @@ None open. Rob settled the last of them on 2026-12-15; a new disagreement goes h
 - AI voices are labelled "AI voice" wherever they are picked. *From:* DECISIONS (Rob). **Held by:** review
 - Book page buttons name the idea: "First idea: <title>", "Next idea: <title>". *From:* DECISIONS. **Held by:** review
 - Readers see "level", never "station": the celebration reads "Level N reached" over the place, menus and blurbs say levels. Code names (stations.json, `station:` keys in saved progress) stay. *Why:* Rob, 2026-12-17: "level will be familiar to folks, station might seem weird". *From:* status station-to-level-words. **Held by:** review
+- A quote of more than one verse always shows its verse numbers (small sans superscripts, as in the reader), in BSB and KJV; a single verse stays bare, and an excerpt numbers only the verses that begin inside it. Built once in quoteExtras (src/lib/content/quote-listen.ts). *Why:* Rob, 2026-12-17: "when quoting multiple verses, we should always put the numbers". *From:* status quote-verse-numbers. **Held by:** review
 
 ## Sources read
 

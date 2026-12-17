@@ -72,13 +72,17 @@ export function quoteExtras(q: {
   const alt = quoteAlternate(q);
   const note = textNoteFor(q.translation, q.ref);
   const altNote = alt && textNoteFor(alt.translation, q.ref);
+  const numbers = verseNumbers(q.translation, q.ref, q.text);
+  const altNums = alt && verseNumbers(alt.translation, q.ref, alt.text);
   return {
     segments: quoteSegments(q),
+    ...(numbers && { numbers }),
     listen: quoteListen(q.ref, q.translation),
     ...(note && { note }),
     alt: alt && {
       ...alt,
       listen: quoteListen(q.ref, alt.translation),
+      ...(altNums && { numbers: altNums }),
       ...(altNote && { note: altNote }),
     },
   };
@@ -94,29 +98,31 @@ export function passageQuote(ref: string) {
   const text = parsed ? passageText("BSB", parsed) : "";
   if (!text) return undefined;
   const q = { ref, translation: "BSB" as const, text };
-  const extras = quoteExtras(q);
-  return {
-    ...q,
-    ...extras,
-    numbers: verseNumbers("BSB", ref),
-    alt: extras.alt && {
-      ...extras.alt,
-      numbers: verseNumbers(extras.alt.translation, ref),
-    },
-  };
+  return { ...q, ...quoteExtras(q) };
 }
 
 /**
- * Where each verse of a passage starts in passageText's joined text, for its
- * numbers; none for a single verse.
+ * Where each verse of a quote starts in its text, for its numbers (Rob,
+ * 2026-12-17: every quote of more than one verse shows them). A verse counts
+ * when its opening words are found, in order, inside the quote, so an excerpt
+ * that starts or ends mid-verse numbers only the verses that begin in it.
+ * None unless two or more verses begin inside it.
  */
-function verseNumbers(translation: Translation, ref: string) {
+export function verseNumbers(
+  translation: Translation,
+  ref: string,
+  text: string,
+) {
   const verses = getPassage(translation, ref).filter((v) => !v.omitted);
   if (verses.length < 2) return undefined;
-  let at = 0;
-  return verses.map((v) => {
-    const mark = { at, n: v.verse };
-    at += v.text.length + 1;
-    return mark;
-  });
+  const marks: { at: number; n: number }[] = [];
+  let from = 0;
+  for (const v of verses) {
+    const open = v.text.slice(0, 24);
+    const at = open ? text.indexOf(open, from) : -1;
+    if (at < 0) continue;
+    marks.push({ at, n: v.verse });
+    from = at + open.length;
+  }
+  return marks.length < 2 ? undefined : marks;
 }
