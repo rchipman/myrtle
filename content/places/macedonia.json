@@ -16,17 +16,84 @@
     {
       "text": "A vision of a man of Macedonia calling for help led Paul to cross from Asia into Europe.",
       "certainty": "scripture",
-      "refs": ["Acts 16:9-10"]
+      "refs": ["Acts 16:9-10"],
+      "section": "events"
     },
     {
       "text": "Paul told the Corinthians he would come to them after passing through Macedonia.",
       "certainty": "scripture",
-      "refs": ["1Cor 16:5"]
+      "refs": ["1Cor 16:5"],
+      "section": "events"
+    },
+    {
+      "text": "The churches of Macedonia gave to the collection for the poor in Jerusalem beyond their means, in deep poverty.",
+      "certainty": "scripture",
+      "refs": ["2Cor 8:1-3", "Rom 15:26"],
+      "section": "reputation"
+    },
+    {
+      "text": "Rome made Macedonia a province after defeating the pretender Andriscus; the provincial era is counted from 148 BC, though 146 BC is also often given.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-macedonia-roman-province"],
+      "section": "rulers"
+    },
+    {
+      "text": "Whether Tomb II at Vergina, found by Manolis Andronikos in 1977, belonged to Philip II, father of Alexander, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-vergina"],
+      "section": "towns",
+      "positions": [
+        {
+          "label": "Philip II",
+          "text": "Andronikos identified it as Philip II's tomb, and a skeletal study in 2010 supported him.",
+          "sources": ["wikipedia-vergina"]
+        },
+        {
+          "label": "Philip III",
+          "text": "Studies by Antonis Bartsiokas in 2023, and another in 2025, assign it to Philip III Arrhidaeus, Alexander's half-brother.",
+          "sources": ["wikipedia-vergina"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 16:9-10", "1Cor 16:5"],
-    "people": ["paul"]
+    "passages": [
+      "Acts 16:9-12",
+      "Acts 17:1-15",
+      "Acts 18:5",
+      "Acts 19:21-22",
+      "Acts 20:1-6",
+      "Rom 15:26",
+      "1Cor 16:5",
+      "2Cor 2:13",
+      "2Cor 7:5",
+      "2Cor 8:1-5",
+      "2Cor 9:2-4",
+      "2Cor 11:9",
+      "Phil 4:15-16",
+      "1Thess 1:7-8",
+      "1Tim 1:3"
+    ],
+    "people": [
+      "paul",
+      "silas",
+      "timothy",
+      "lydia",
+      "aristarchus",
+      "jason",
+      "epaphroditus",
+      "titus"
+    ],
+    "places": [
+      "philippi",
+      "thessalonica",
+      "berea",
+      "neapolis",
+      "achaia",
+      "troas",
+      "samothrace",
+      "athens"
+    ]
   },
   "location": {
     "lat": 41.6,
@@ -34,5 +101,107 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "aliases": ["Macedon", "Macedonians"],
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Macedonia was the land of northern Greece, the old kingdom of Philip II and Alexander the Great, made a Roman province in the 140s BC with its capital at Thessalonica.[^wikipedia-macedonia-ancient-kingdom][^wikipedia-macedonia-roman-province] In Acts it is where the gospel first crossed into Europe, after Paul saw a vision of a man pleading, “Come over to Macedonia and help us” (Acts 16:9). Its churches at Philippi, Thessalonica and Berea became some of Paul's most faithful partners."
+      ],
+      "today": [
+        "The heart of ancient Macedonia lies in northern Greece, in the regions of Western, Central and Eastern Macedonia. Greek Macedonia covers 34,177 km² and had 2,262,775 people in 2021; Thessaloniki is its largest city.[^wikipedia-macedonia-greece]",
+        "The wider geographic region of Macedonia runs north beyond Greece, which holds about 51% of it; Greek Macedonia borders Albania, North Macedonia and Bulgaria.[^wikipedia-macedonia-greece] The Roman province stretched farther still, west to the Adriatic coast of today's Albania.[^wikipedia-macedonia-roman-province]"
+      ],
+      "landscape": [
+        "Macedonia is a land of mountains ringing broad river plains that open onto the Thermaic Gulf. Mount Olympus, 2,917 m, stands at its southern edge.[^wikipedia-macedonia-greece] Its rivers include the Haliacmon, the longest in Greece, the Axios, the Loudias and the Strymon.[^wikipedia-macedonia-greece]",
+        "Most of it has a Mediterranean climate, colder on the heights.[^wikipedia-macedonia-greece] Its forests gave timber and pitch that Athens wanted for its warships, and its hills gave gold and silver.[^wikipedia-macedonia-ancient-kingdom][^wikipedia-philippi]"
+      ],
+      "borders": [
+        "The Roman province touched Achaia to the south, which was split off as its own province after 27 BC, and Thrace to the east, along the Hebrus and later the Nestus.[^wikipedia-macedonia-roman-province] On the west it reached Epirus and the Adriatic, and its northern edge, toward the Balkan tribes, was loosely drawn.[^wikipedia-macedonia-roman-province]",
+        "For Paul, Macedonia and Achaia were the two halves of Greece: “Macedonia and Achaia were pleased to make a contribution” (Romans 15:26). Across the sea to the east lay Troas, in Asia (Acts 16:11)."
+      ],
+      "peoples": [
+        "The Macedonians had their own kings, who claimed Greek descent; Alexander I was let into the Olympic Games on that claim.[^wikipedia-macedonia-ancient-kingdom] By Paul's day the cities were Greek-speaking, with Roman colonists in places like Philippi and Dium.[^wikipedia-macedonia-roman-province]",
+        "There were Jewish communities too: Thessalonica and Berea had synagogues (Acts 17:1, 10), and at Philippi women met for prayer by the river (Acts 16:13). Among the believers were “a large number of God-fearing Greeks and quite a few leading women” (Acts 17:4)."
+      ],
+      "rulers": [
+        "Macedon's kings, the Argeads, ruled from the 600s BC, first from Aigai and then from Pella.[^wikipedia-macedonia-ancient-kingdom] Philip II, who reigned 359 to 336 BC, made it the master of Greece, and his son Alexander, 336 to 323 BC, carried its armies to the Indus.[^wikipedia-macedonia-ancient-kingdom] After him the Antigonid kings ruled until Rome beat Perseus at Pydna in 168 BC and split the kingdom into four.[^wikipedia-macedonia-ancient-kingdom][^wikipedia-macedonia-roman-province]",
+        "After a revolt under Andriscus, Rome made Macedonia a province, counted from 148 BC, with a governor at Thessalonica.[^wikipedia-macedonia-roman-province] It passed from the Senate to the emperor in AD 15 and back to the Senate in AD 44, the arrangement in Paul's day.[^wikipedia-macedonia-roman-province] Later it was divided, and from 395 it belonged to the Eastern, Byzantine Empire.[^wikipedia-macedonia-roman-province]"
+      ],
+      "towns": [
+        "Thessalonica, founded by King Cassander, was the provincial capital (Acts 17:1).[^wikipedia-macedonia-ancient-kingdom][^wikipedia-macedonia-roman-province] Philippi was a Roman colony, “the leading city of that district of Macedonia” (Acts 16:12). Berea, about 73 km west-southwest of Thessaloniki, was the seat of the League of the Macedonians.[^wikipedia-veria][^wikipedia-macedonia-roman-province] Neapolis was the port for Philippi (Acts 16:11), and Paul passed through Amphipolis and Apollonia on the road west (Acts 17:1).",
+        "Older royal centres lay to the west: Aigai, at modern Vergina, the first capital and burial place of the kings, and Pella, the capital from about 400 BC.[^wikipedia-vergina][^wikipedia-macedonia-ancient-kingdom]"
+      ],
+      "events": [
+        "At Troas, “Paul had a vision of a man of Macedonia standing and pleading with him, ‘Come over to Macedonia and help us’” (Acts 16:9). They sailed by Samothrace to Neapolis and went on to Philippi (Acts 16:11-12), where Lydia and the jailer believed (Acts 16:14-34).",
+        "Paul went on to Thessalonica and then Berea, where the people “examined the Scriptures every day to see if these teachings were true” (Acts 17:11), until opponents from Thessalonica drove him to the coast and on to Athens (Acts 17:13-15). “Silas and Timothy came down from Macedonia” to join him in Corinth (Acts 18:5), bringing help: “the brothers who came from Macedonia supplied my needs” (2 Corinthians 11:9).",
+        "On his third journey Paul sent Timothy and Erastus ahead into Macedonia (Acts 19:22), then followed, waiting anxiously for Titus: “when we arrived in Macedonia, our bodies had no rest” (2 Corinthians 7:5). He came back through it again to escape a plot (Acts 20:3), with Sopater of Berea and Aristarchus and Secundus of Thessalonica in his party (Acts 20:4)."
+      ],
+      "reputation": [
+        "Paul praised Macedonia's believers above all for their giving. He wrote of “the grace that God has given the churches of Macedonia”: in “deep poverty” they “overflowed into rich generosity” (2 Corinthians 8:1-2). The Philippians alone shared with him “in the matter of giving and receiving” when he first left (Philippians 4:15).",
+        "The Thessalonians became “an example to all the believers in Macedonia and Achaia” (1 Thessalonians 1:7). Luke calls the Bereans “more noble-minded than the Thessalonians” for the way they checked Paul's teaching against the Scriptures (Acts 17:11)."
+      ],
+      "living": [
+        "Macedonia's wealth was in timber, farmland and metals. Its kings sold timber and naval gear to Athens and controlled the gold and silver that paid for their coins and armies.[^wikipedia-macedonia-ancient-kingdom] Today the region grows most of Greece's farm produce.[^wikipedia-macedonia-greece]",
+        "The Via Egnatia, built from about 146 BC and finished across Macedonia by 120 BC, ran 3 to 6 m wide from Dyrrhachium on the Adriatic through Thessalonica toward the Hebrus, and later on to Byzantium.[^wikipedia-macedonia-roman-province][^wikipedia-via-egnatia] Paul used it on his second journey, from Philippi through Amphipolis and Apollonia to Thessalonica (Acts 17:1).[^wikipedia-via-egnatia]"
+      ]
+    },
+    "hover": {
+      "today": "Northern Greece, around Thessaloniki",
+      "events": "Paul's call; Philippi to Berea"
+    },
+    "eras": {
+      "jesus": "Roman province; capital Thessalonica",
+      "early-church": "Paul called over; three churches",
+      "after-the-bible": "Northern Greece and its neighbours"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "34,177 km²",
+          "label": "Greek Macedonia",
+          "source": "wikipedia-macedonia-greece"
+        },
+        {
+          "value": "2,262,775",
+          "label": "people, 2021 census",
+          "source": "wikipedia-macedonia-greece"
+        }
+      ],
+      "landscape": [
+        {
+          "value": "2,917 m",
+          "label": "Mount Olympus",
+          "source": "wikipedia-macedonia-greece"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "168 BC",
+          "label": "Rome beats Perseus at Pydna",
+          "source": "wikipedia-macedonia-ancient-kingdom"
+        },
+        {
+          "value": "148 BC",
+          "label": "start of the provincial era",
+          "source": "wikipedia-macedonia-roman-province"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "look-closer",
+        "text": "Just as the vision comes, Acts slips from “they” to “we”: “we got ready to leave for Macedonia” (Acts 16:10). The most influential reading takes the “we” passages as an eyewitness's, whether Luke's or another companion's; others think they came from a source such as Silas.[^wikipedia-acts-of-the-apostles]"
+      },
+      "towns": {
+        "kind": "in-dispute",
+        "text": "In 1977 Manolis Andronikos opened an untouched royal tomb at Vergina, ancient Aigai, with a gold chest bearing the Vergina Sun, and named it Philip II's. Studies in 2023 and 2025 argue instead for Philip III, Alexander's half-brother.[^wikipedia-vergina]"
+      },
+      "reputation": {
+        "kind": "did-you-know",
+        "text": "Macedonia's first Christians include several named in the New Testament: Lydia of Thyatira at Philippi, Epaphroditus, and Aristarchus of Thessalonica, who sailed with Paul toward Rome (Acts 27:2).[^wikipedia-macedonia-roman-province]"
+      }
+    }
+  }
 }
