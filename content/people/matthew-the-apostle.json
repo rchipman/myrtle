@@ -58,5 +58,78 @@
     "people": ["jesus"],
     "themes": ["discipleship", "grace"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Matthew was a tax collector in Capernaum when Jesus said, “Follow Me,” and he got up and followed. He became one of the twelve apostles. His call shows that Jesus welcomed people whom others looked down on. Church tradition names him as the author of the first Gospel, though most scholars think the Gospel's writer is unnamed.[^wikipedia-matthew-the-apostle]"
+      ],
+      "when-where": [
+        "Matthew lived in Galilee, in the first century AD. He was called at a tax booth, probably in or near Capernaum, the town on the north shore of the Sea of Galilee where Jesus based much of His work (Mark 2:1, 2:13-14).[^wikipedia-capernaum]",
+        "After Acts 1:13, which lists him in the upper room in Jerusalem, the New Testament says nothing more about him. Later traditions place his preaching in places as far apart as Ethiopia and Persia, and they do not agree.[^wikipedia-matthew-the-apostle]"
+      ],
+      "family": [
+        "Mark and Luke call him Levi, son of Alphaeus (Mark 2:14; Luke 5:27). Many readers think Levi and Matthew are one man with two names, as other New Testament figures have two.[^wikipedia-calling-of-matthew] Mark also lists a James, son of Alphaeus, among the Twelve (Mark 3:18), but no passage calls the two brothers.",
+        "The Gospels do not name a wife or children. Matthew is a Greek form of the Hebrew name Mattityahu, “gift of the LORD.”"
+      ],
+      "role": [
+        "Matthew is a disciple and apostle. Every list of the Twelve names him, and his own Gospel adds the words “the tax collector” to his name (Matthew 10:3). Tax collectors worked for the ruling power or its contractors and were widely resented as dishonest and as collaborators.[^wikipedia-tax-collector]",
+        "A tax collector would have been able to read, write and keep accounts. That fits, though it does not prove, the tradition that he wrote down sayings of Jesus.[^wikipedia-matthew-the-apostle]"
+      ],
+      "story": [
+        "Jesus saw Matthew at the tax booth and said, “Follow Me.” Matthew “got up and followed Him” (Matthew 9:9). Luke adds that he “left everything” (Luke 5:28).",
+        "Matthew then gave a big dinner at his house with many tax collectors and others, and the Pharisees asked why Jesus ate with such people. Jesus said, “It is not the healthy who need a doctor, but the sick,” and “I have not come to call the righteous, but sinners” (Matthew 9:10-13; Luke 5:29-32).",
+        "After that he appears only in the lists of the Twelve and in the upper room after the ascension (Matthew 10:3; Acts 1:13)."
+      ],
+      "words": [
+        "Matthew's own words, if he wrote the Gospel, are unmarked. Tradition says he is the author of the Gospel, though the book names no author.[^wikipedia-gospel-of-matthew] Papias, about AD 110, said Matthew “compiled the sayings in the Hebrew language,” and scholars debate what he meant.[^wikipedia-papias]",
+        "The Gospel of Matthew holds the Sermon on the Mount, five long speeches of Jesus, and the closing charge to “make disciples of all nations” (Matthew 5-7; 28:19-20)."
+      ],
+      "character": [
+        "The Gospels show little of his personality. His call is told in a single sentence of obedience in Matthew's own book, shorter than in Mark or Luke, as if he did not dwell on it.",
+        "Readers have noted that the Gospel bearing his name pays close attention to money and law: the coin in the fish's mouth, the thirty pieces of silver, and the bribe given to the guards at the tomb (Matthew 17:27; 26:15; 28:12-15). That fits a man trained in accounts, but it is the reader's guess."
+      ],
+      "end": [
+        "The New Testament does not tell how Matthew died. Later traditions disagree: some say he died as a martyr, others that he died in peace.[^wikipedia-matthew-the-apostle]",
+        "Salerno Cathedral in southern Italy claims his tomb. Western churches remember him on 21 September and Eastern churches on 16 November.[^wikipedia-matthew-the-apostle]"
+      ],
+      "later": [
+        "Matthew became the patron saint of accountants, bankers and tax collectors.[^wikipedia-matthew-the-apostle] The Gospel of Matthew stands first in the New Testament and was the most widely read Gospel in the early church.[^wikipedia-gospel-of-matthew]",
+        "Most scholars think its writer used Mark's Gospel and a collection of sayings, and wrote in Greek, probably after AD 70.[^wikipedia-gospel-of-matthew]"
+      ],
+      "outside": [
+        "No non-Christian source names Matthew. Early Christian writers do: Papias is quoted by Eusebius, and Eusebius himself says Matthew first preached to Hebrews and then went to other peoples.[^wikisource-mcgiffert-eusebius-3-39][^eusebius-church-history-3]",
+        "Capernaum has been excavated, and its ruins include a first-century town on the shore and a later synagogue, built over earlier remains.[^wikipedia-capernaum]"
+      ],
+      "art": [
+        "Caravaggio's Calling of Saint Matthew (1599 to 1600) hangs in the Contarelli Chapel in Rome. A beam of light falls from the doorway as Jesus points, and Matthew points to himself as if to ask, “Me?”[^wikipedia-calling-of-saint-matthew-caravaggio]",
+        "Matthew's symbol is a winged man or angel, the living creature that early writers matched to his Gospel, which begins with Jesus' human family tree.[^wikipedia-matthew-the-apostle]"
+      ],
+      "questions": [
+        "Matthew left a secure income at once. What would it take for you to leave something that safe?",
+        "Why do you think Jesus ate with people the Pharisees avoided?",
+        "Matthew's list of the Twelve puts him beside Simon the Zealot. What do you make of two such different men in one group?"
+      ]
+    },
+    "hover": {
+      "role": "Tax collector, apostle",
+      "when-where": "Capernaum, Galilee, 1st century AD",
+      "story": "Left his tax booth to follow Jesus"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "12",
+          "label": "apostles, with Matthew in every list",
+          "source": "wikipedia-matthew-the-apostle"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "Caravaggio's painting of Matthew's call puts the scene in a dim room of his own day, with money on the table and men in 1600s clothes, and one shaft of light from the door.[^wikipedia-calling-of-saint-matthew-caravaggio]"
+      }
+    }
+  }
 }
