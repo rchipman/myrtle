@@ -16,17 +16,151 @@
     {
       "text": "Paul tells the Corinthians that in the province of Asia he was under a burden so heavy that he despaired even of life.",
       "certainty": "scripture",
-      "refs": ["2Cor 1:8-9"]
+      "refs": ["2Cor 1:8-9"],
+      "section": "events"
     },
     {
       "text": "Paul taught in Ephesus for two years, so that everyone who lived in Asia heard the word of the Lord.",
       "certainty": "scripture",
-      "refs": ["Acts 19:10"]
+      "refs": ["Acts 19:10"],
+      "section": "events"
+    },
+    {
+      "text": "Whether the Asiarchs, the “officials of the province of Asia” who warned Paul (Acts 19:31), were the same as the high priests of the emperor cult in Asia is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-asiarch"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "One office",
+          "text": "Most scholars follow the traditional view that Asiarch and “high priest of Asia” were two names for the same office.",
+          "sources": ["wikipedia-asiarch"]
+        },
+        {
+          "label": "Two offices",
+          "text": "Others argue that the Asiarchs held a separate office of their own.",
+          "sources": ["wikipedia-asiarch"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Acts 19:10", "2Cor 1:8"],
     "places": ["ephesus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "In the New Testament, “Asia” means the Roman province of Asia, not the continent. It covered the west coast of today's Turkey, with Ephesus as its leading city.[^wikipedia-asia-roman-province] Paul taught there for two years, “so that everyone who lived in the province of Asia, Jews and Greeks alike, heard the word of the Lord” (Acts 19:10). The seven churches of Revelation were all in Asia (Revelation 1:4)."
+      ],
+      "today": [
+        "There is no country or region called Asia in this sense today. The old province lies in western Turkey, with some of its Aegean islands now in Greece.[^wikipedia-asia-roman-province] Its great cities survive as ruins or as modern towns: Smyrna is İzmir, Pergamum is Bergama, and Philadelphia is Alaşehir.[^wikipedia-smyrna][^wikipedia-pergamon][^wikipedia-seven-churches-of-asia]",
+        "The ruins of Ephesus lie about 2 km southwest of the town of Selçuk, in İzmir Province.[^wikipedia-ephesus][^wikipedia-selcuk]"
+      ],
+      "size": [
+        "Asia was a province, not a city, and its borders grew. At first it took in Mysia, the Troad, Aeolis, Lydia, Ionia and Caria, a corridor through Pisidia to Pamphylia, and the Aegean islands except Crete.[^wikipedia-asia-roman-province] Western Phrygia was added in 116 BC, Lycaonia before 100 BC, and the land around Cibyra in 82 BC.[^wikipedia-asia-roman-province]",
+        "Under the emperors it was bounded by Bithynia to the north, Lycia to the south and Galatia to the east.[^wikipedia-asia-roman-province] It held many cities rather than one centre, and from 85 BC it was divided into eleven assize districts, where the governor heard cases.[^wikipedia-asia-roman-province]"
+      ],
+      "setting": [
+        "The province faced the Aegean Sea, along a coast of bays and river mouths. Ephesus stood near the mouth of the Cayster, Pergamum about 26 km inland on the north side of the Caicus river.[^wikipedia-ephesus][^wikipedia-pergamon] Inland, the Lycus valley held Laodicea, Hierapolis and Colossae close together.[^wikipedia-colossae][^wikipedia-laodicea-on-the-lycus]",
+        "The land shook often. In AD 17 a night earthquake destroyed at least twelve cities in Lydia, Sardis among them, and Laodicea was destroyed again in about AD 60.[^wikipedia-17-lydia-earthquake][^wikipedia-laodicea-on-the-lycus] Ships worked the coast: Paul sailed from Caesarea “for ports along the coast of Asia” (Acts 27:2)."
+      ],
+      "rulers": [
+        "Before Rome, the land was ruled by Lydia, then Persia, then Alexander and the kings after him, and from 281 BC the Attalid kings of Pergamum.[^wikipedia-lydia][^wikipedia-ephesus][^wikipedia-pergamon] When Attalus III died without an heir in 133 BC, he left his kingdom to Rome. After a revolt led by the pretender Eumenes III was put down, Manius Aquillius set up the province of Asia.[^wikipedia-asia-roman-province][^wikipedia-pergamon]",
+        "Asia was the most prestigious of the provinces governed for the Senate. A proconsul ruled it for a year at a time, moving between the assize towns.[^wikipedia-asia-roman-province] The capital, at first Pergamum, moved to Ephesus.[^wikipedia-asia-roman-province] Leading men of the cities served as Asiarchs, who led the provincial assembly and paid for games for the gods and the emperors. Some of them were Paul's friends (Acts 19:31).[^wikipedia-asiarch]",
+        "No full legion was stationed in Asia.[^wikipedia-asia-roman-province] About AD 293 Diocletian split it into seven smaller provinces, and the land stayed Roman until the Ottomans conquered it at the end of the 14th century.[^wikipedia-asia-roman-province]"
+      ],
+      "history": [
+        "Rome's early rule was harsh. A law of Gaius Gracchus in 123 BC let Roman businessmen collect Asia's taxes.[^wikipedia-asia-roman-province] In 88 BC Mithridates VI of Pontus overran the province and ordered the killing of the Romans and Italians living there. Sulla drove him out and reorganized the province in 85 BC.[^wikipedia-asia-roman-province]",
+        "Under the emperors Asia flourished, and its cities competed to honour Rome. In 30 to 29 BC the assembly of Asia asked to worship Octavian as its saviour, and it was decided that he would be honoured together with the goddess Roma, at a centre to be built at Pergamum.[^wikipedia-imperial-cult-rome] In AD 26 eleven cities competed for the right to build a temple to Tiberius, and Smyrna won it.[^wikipedia-imperial-cult-rome] After the earthquake of AD 17, Tiberius forgave the stricken cities their taxes for five years.[^wikipedia-17-lydia-earthquake]",
+        "Decline came in the 3rd century, with plague and the Gothic raids of the 250s and 260s.[^wikipedia-asia-roman-province]"
+      ],
+      "events": [
+        "People from Asia were in Jerusalem at Pentecost (Acts 2:9), and men “from the provinces of Cilicia and Asia” disputed with Stephen (Acts 6:9). On Paul's second journey the Holy Spirit “prevented them from speaking the word in the province of Asia” (Acts 16:6), and he went on to Troas.",
+        "On his third journey Paul stayed at Ephesus, teaching daily in the hall of Tyrannus. This went on “for two years, so that everyone who lived in the province of Asia, Jews and Greeks alike, heard the word of the Lord” (Acts 19:10). The silversmith Demetrius complained that “in nearly the whole province of Asia, this Paul has persuaded a great number of people to turn away” (Acts 19:26).",
+        "Paul wrote that “The churches in the province of Asia send you greetings” (1 Corinthians 16:19). He spoke of a crisis there, without naming it: “We were under a burden far beyond our ability to endure, so that we despaired even of life” (2 Corinthians 1:8). Later, Jews from Asia saw him in the temple and stirred up the crowd that seized him (Acts 21:27). Near the end, he wrote that “everyone in the province of Asia has deserted me” (2 Timothy 1:15).",
+        "Peter wrote to believers scattered through “Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1). John, “on the island of Patmos” (Revelation 1:9), was told to send his vision “to the seven churches: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea” (Revelation 1:11)."
+      ],
+      "people": [
+        "Paul names Epenetus as “the first convert to Christ in the province of Asia” (Romans 16:5). Tychicus and Trophimus “from the province of Asia” travelled with him to Jerusalem (Acts 20:4). Priscilla and Aquila hosted a church in their house there (1 Corinthians 16:19), and Epaphras brought the gospel to Colossae (Colossians 1:7).",
+        "Phygelus and Hermogenes are named among those who deserted Paul (2 Timothy 1:15). Antipas, “My faithful witness,” was killed at Pergamum (Revelation 2:13). After the New Testament, Polycarp, bishop of Smyrna, was put to death in the middle of the 100s, and Ignatius of Antioch wrote letters to several churches of Asia on his way to Rome.[^wikipedia-smyrna][^wikipedia-ignatius-of-antioch]"
+      ],
+      "stood": [
+        "Asia's cities were among the grandest of the Roman world. At Ephesus stood the temple of Artemis, “worshiped by all the province of Asia and the whole world” (Acts 19:27), and the great theatre where Demetrius' riot took place.[^wikipedia-ephesus] Pergamum had a library of at least 200,000 scrolls, second only to Alexandria's, the Great Altar, probably for Zeus and Athena, and the Asclepieion, a healing sanctuary where the physician Galen worked.[^wikipedia-pergamon]",
+        "Across the province, temples to Rome and the emperors stood beside the old gods' temples. Ephesus and Sardis each had two temples of the emperor cult until the early 3rd century.[^wikipedia-imperial-cult-rome]"
+      ],
+      "daily-life": [
+        "Asia was a land of busy cities and trade. At Ephesus the silversmith Demetrius “made silver shrines of Artemis, bringing much business to the craftsmen” (Acts 19:24), and Lydia, “a dealer in purple cloth,” came from Thyatira (Acts 16:14). Laodicea was a rich trading city, rich enough to rebuild after its earthquake with its own money.[^wikipedia-laodicea-on-the-lycus]",
+        "Civic life turned on festivals, games and the emperor cult, which the Asiarchs paid for.[^wikipedia-asiarch] Jews lived in its cities too, and Paul spoke in the synagogue at Ephesus for three months (Acts 19:8)."
+      ],
+      "archaeology": [
+        "Asia's cities are some of the best-studied sites of the Roman world. The reliefs of the Great Altar of Pergamum were taken to Berlin, where the Pergamon Museum opened in 1907 to house them.[^wikipedia-pergamon] At Ephesus, John Turtle Wood began searching for the temple of Artemis in 1863, and the Austrian Archaeological Institute has led the digging there since the 1890s.[^wikipedia-ephesus]",
+        "Colossae, by contrast, has never been fully excavated; its mound near Honaz still waits.[^wikipedia-colossae]"
+      ],
+      "visiting": [
+        "Visitors to western Turkey can see many of Asia's cities. Ephesus and Pergamum are UNESCO World Heritage Sites, listed in 2015 and 2014.[^wikipedia-ephesus][^wikipedia-pergamon] Smyrna lies under modern İzmir, Sardis by the village of Sart, and Laodicea, Hierapolis and Colossae lie close together in the Lycus valley.[^wikipedia-smyrna][^wikipedia-sardis][^wikipedia-colossae] Many tours follow the seven churches of Revelation.[^wikipedia-seven-churches-of-asia]"
+      ]
+    },
+    "hover": {
+      "today": "Western Turkey, on the Aegean",
+      "events": "Paul's two years; the seven churches"
+    },
+    "eras": {
+      "jesus": "Roman province, ruled from Ephesus",
+      "early-church": "Paul's mission; the seven churches",
+      "after-the-bible": "Split into seven by Diocletian"
+    },
+    "stats": {
+      "rulers": [
+        {
+          "value": "133 BC",
+          "label": "Attalus III leaves his kingdom to Rome",
+          "source": "wikipedia-asia-roman-province"
+        },
+        {
+          "value": "1 year",
+          "label": "a proconsul's term as governor",
+          "source": "wikipedia-asia-roman-province"
+        }
+      ],
+      "size": [
+        {
+          "value": "11",
+          "label": "assize districts from 85 BC",
+          "source": "wikipedia-asia-roman-province"
+        },
+        {
+          "value": "7",
+          "label": "provinces made from it, about AD 293",
+          "source": "wikipedia-asia-roman-province"
+        }
+      ],
+      "setting": [
+        {
+          "value": "AD 17",
+          "label": "earthquake; at least 12 cities destroyed",
+          "source": "wikipedia-17-lydia-earthquake"
+        }
+      ]
+    },
+    "callouts": {
+      "short": {
+        "kind": "look-closer",
+        "text": "When the Bible says “Asia,” it does not mean the continent. It means a Roman province on the west coast of today's Turkey, with Ephesus as its leading city.[^wikipedia-asia-roman-province]"
+      },
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "Who were the Asiarchs, Paul's friends in Acts 19:31? They led Asia's provincial assembly and paid for its games. Most scholars think they were the high priests of the emperor cult under another name; others think they held a separate office.[^wikipedia-asiarch]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "In AD 26 eleven cities of Asia competed for the right to build a temple to the emperor Tiberius, and the contest grew heated. Smyrna won.[^wikipedia-imperial-cult-rome]"
+      },
+      "stood": {
+        "kind": "in-dispute",
+        "text": "Jesus tells the church in Pergamum that it lives “where the throne of Satan sits” (Revelation 2:13). What that meant is debated; many scholars point to the Great Altar, shaped like a giant throne.[^wikipedia-pergamon]"
+      }
+    }
+  }
 }
