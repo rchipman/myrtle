@@ -38,13 +38,221 @@
       "text": "Elisha is honored as a prophet in Judaism, Christianity and Islam. The Quran calls him al-Yasa.",
       "certainty": "consensus",
       "sources": ["wikipedia-elisha"]
+    },
+    {
+      "text": "Elisha was the son of Shaphat, from Abel-meholah. When Elijah called him, he asked to kiss his father and mother goodbye first.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 19:16", "1Kgs 19:19-20"],
+      "section": "family"
+    },
+    {
+      "text": "Before he led on his own, Elisha was known as the man who \"used to pour water on the hands of Elijah,\" that is, Elijah's servant.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:11"],
+      "section": "role"
+    },
+    {
+      "text": "Elisha struck the Jordan with Elijah's cloak, the waters parted, and he crossed over.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 2:13-14"],
+      "section": "story"
+    },
+    {
+      "text": "Elisha made the bad spring at Jericho healthy by throwing salt into it.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 2:19-22"],
+      "section": "story"
+    },
+    {
+      "text": "When an Aramean army surrounded Dothan, Elisha prayed and his servant saw the hills full of horses and chariots of fire.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 6:15-17"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Elisha's servant Gehazi went after Naaman for a gift Elisha had refused, and Elisha told him Naaman's skin disease would cling to him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 5:20-27"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Elisha fell sick and died. Later a dead man thrown into his tomb came back to life when he touched Elisha's bones.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 13:14", "2Kgs 13:20-21"],
+      "section": "end"
+    },
+    {
+      "text": "Elisha asked for a \"double portion\" of Elijah's spirit. Readers differ on what he meant.",
+      "certainty": "debated",
+      "sources": ["wikipedia-elisha"],
+      "section": "words",
+      "positions": [
+        {
+          "label": "The firstborn's share",
+          "text": "Some scholars read it in the light of inheritance customs, where the eldest son received a double share: Elisha asks to be Elijah's rightful heir.",
+          "sources": ["wikipedia-elisha"]
+        },
+        {
+          "label": "More power than Elijah",
+          "text": "Others read it as a request for even greater prophetic power than Elijah had, and note that Kings tells of about twice as many wonders by Elisha.",
+          "sources": ["wikipedia-elisha"]
+        }
+      ]
+    },
+    {
+      "text": "Tradition placed Elisha's tomb at Sebastia, the old site of Samaria, beside those of Obadiah and John the Baptist.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-elisha"],
+      "section": "end"
+    },
+    {
+      "text": "The spring at Jericho known as Ein es-Sultan, or Elisha's Spring, is believed to be the one he healed.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-elisha"],
+      "section": "outside"
+    },
+    {
+      "text": "Eastern Orthodox and some Lutheran calendars remember Elisha on June 14, and Carmelite friars claim a spiritual descent from him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-elisha"],
+      "section": "later"
+    },
+    {
+      "text": "Painters have shown Elisha's wonders, among them Pieter de Grebber's \"Elisha Refusing the Gifts of Naaman\" of 1630, and Gustave Doré drew the famine in Samaria in 1866.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-elisha"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["1Kgs 19:16-21", "2Kgs 2:1-15", "2Kgs 5:1-19", "Luke 4:27"],
-    "people": ["elijah", "naaman"],
-    "places": ["jordan-river"]
+    "passages": [
+      "1Kgs 19:16-21",
+      "2Kgs 2:1-15",
+      "2Kgs 5:1-19",
+      "Luke 4:27",
+      "2Kgs 4:1-44",
+      "2Kgs 6:8-23",
+      "2Kgs 13:14-21"
+    ],
+    "people": [
+      "elijah",
+      "naaman",
+      "gehazi",
+      "hazael",
+      "jehu",
+      "jehoram",
+      "ben-hadad"
+    ],
+    "places": [
+      "jordan-river",
+      "jericho",
+      "bethel",
+      "dothan",
+      "shunem",
+      "samaria",
+      "gilgal"
+    ]
   },
   "status": "draft",
-  "portrait": "sketch-elisha"
+  "portrait": "sketch-elisha",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Elisha was a prophet of the northern kingdom of Israel who followed Elijah and took up his work when Elijah was taken into heaven. Kings tells about twice as many wonders of Elisha as of Elijah: a widow's oil that kept flowing, a boy raised to life, a foreign general healed in the Jordan. He also spoke to kings in war and famine. Jesus later pointed to him: of all the lepers in Israel, only Naaman the Syrian was cleansed (Luke 4:27).[^wikipedia-elisha]"
+      ],
+      "when-where": [
+        "Elisha lived in the 800s BC, in the northern kingdom of Israel. He was called near the end of King Ahab's reign and was active under the kings Joram, Jehu, Jehoahaz and Jehoash.[^wikipedia-elisha] One dating puts his work at about sixty years, though the dates of Israel's kings are themselves estimates.[^wikipedia-elisha]",
+        "His home town was Abel-meholah (1 Kings 19:16), whose site is not known for certain. His travels in 2 Kings take him to Jericho, Bethel, Mount Carmel, Gilgal, Shunem, Dothan and Samaria, and once as far as Damascus (2 Kings 8:7)."
+      ],
+      "family": [
+        "Elisha was the son of Shaphat (1 Kings 19:16). When Elijah found him, he “was plowing with twelve teams of oxen” (1 Kings 19:19), which suggests a well-off farming family.[^wikipedia-elisha] He asked to kiss his father and mother goodbye before he followed Elijah (1 Kings 19:20).",
+        "The Bible names no wife or children for him."
+      ],
+      "role": [
+        "Elisha was a prophet. God told Elijah to anoint him “to succeed you as prophet” (1 Kings 19:16). For a time he served Elijah; a royal servant later described him as the man who “used to pour water on the hands of Elijah” (2 Kings 3:11).",
+        "After Elijah was gone, Elisha led “the sons of the prophets,” groups of prophets who met with him and learned from him (2 Kings 2:15; 4:38; 6:1). Kings of Israel, Judah and Edom came to him for a word from God, and the king of Aram sent to ask him whether he would recover from his illness (2 Kings 3:12; 8:7-8)."
+      ],
+      "story": [
+        "Elijah found Elisha plowing and threw his cloak around him. Elisha said goodbye, cooked his oxen for the people, and “set out to follow and serve Elijah” (1 Kings 19:19-21).",
+        "At the Jordan, Elisha asked for a double portion of Elijah's spirit. A chariot of fire came between them, Elijah went up in a whirlwind, and Elisha picked up his cloak. He struck the river with it, and the waters parted (2 Kings 2:9-14).",
+        "Many wonders follow. He made Jericho's spring healthy (2 Kings 2:19-22). He kept a widow's oil flowing so she could pay her debts and keep her sons (2 Kings 4:1-7). A woman of Shunem made a room for him; her son, born as Elisha had said, later died, and Elisha brought him back to life (2 Kings 4:8-37).",
+        "Naaman, commander of the army of Aram, came to be healed of a skin disease. Elisha sent word to wash seven times in the Jordan. Naaman was angry at first, then obeyed, and was made clean (2 Kings 5:1-14). Elisha would not take his gifts.",
+        "Some stories are hard. At Bethel a group of young people jeered at him, Elisha cursed them in the LORD's name, and two bears came out of the woods and attacked them (2 Kings 2:23-24). The Hebrew word for them can mean young men, not small children.[^wikipedia-elisha]"
+      ],
+      "words": [
+        "His first request shows what he wanted most: “Please, let me inherit a double portion of your spirit” (2 Kings 2:9). Readers still discuss what he was asking for.[^wikipedia-elisha]",
+        "When his servant woke to find the city surrounded by an army, Elisha told him, “Do not be afraid” (2 Kings 6:16). The ones on their side, he said, were more than the ones against them. Then he prayed that the young man's eyes would be opened, and he saw the hills full of horses and chariots of fire (2 Kings 6:17)."
+      ],
+      "character": [
+        "Kings shows Elisha as loyal and determined. Three times Elijah told him to stay behind, and three times he refused to leave him (2 Kings 2:2-6). He cared for ordinary people in need: a widow in debt, a hungry band of prophets, a man who lost a borrowed axe head (2 Kings 6:5-7).",
+        "He could be blunt with kings, and he refused Naaman's rich gifts. He was not hard-hearted: he wept when he saw the harm Hazael would bring on Israel (2 Kings 8:11-12). The story of the bears at Bethel shows a sterner side that readers find hard."
+      ],
+      "allies-rivals": [
+        "Elijah was his teacher; Elisha called him “My father, my father” as he was taken up (2 Kings 2:12). Gehazi was his servant. He helped the woman of Shunem, but later ran after Naaman for silver and clothing; Elisha told him Naaman's skin disease would cling to him, and it did (2 Kings 5:20-27).",
+        "Elisha warned the king of Israel about Aram's raids, and once the Arameans came to Dothan to seize him (2 Kings 6:8-17). Israel's own king blamed him for a famine and swore to have him killed (2 Kings 6:31). He sent a young prophet to anoint Jehu king (2 Kings 9:1-3) and told Hazael he would rule Aram (2 Kings 8:13)."
+      ],
+      "end": [
+        "Elisha fell sick “with the illness from which he would die,” and King Jehoash came to weep over him (2 Kings 13:14). From his bed Elisha had the king shoot an arrow out the east window as a sign of victory over Aram (2 Kings 13:15-19). Then “Elisha died and was buried” (2 Kings 13:20).",
+        "Even then his story was not quite over. When a burial party fled from raiders, they put a body in Elisha's tomb, and the man came back to life when he touched Elisha's bones (2 Kings 13:21). Later tradition placed his tomb at Sebastia, the site of old Samaria.[^wikipedia-elisha]"
+      ],
+      "later": [
+        "In the New Testament, Jesus names Elisha in his first sermon at Nazareth. There were many lepers in Israel “in the time of Elisha the prophet,” he said, yet only Naaman the Syrian was cleansed (Luke 4:27). He used it to show God's care reaching beyond Israel, and the crowd was furious (Luke 4:28).",
+        "Elisha is honored as a prophet in Judaism, Christianity and Islam. Eastern Orthodox and some Lutheran calendars remember him on June 14, and Carmelite friars have long claimed him as a spiritual forebear.[^wikipedia-elisha]"
+      ],
+      "outside": [
+        "No inscription or record from his own time names Elisha. The Quran names him twice, as al-Yasa, among the prophets (Quran 6:86; 38:48).[^wikipedia-elisha]",
+        "A spring at Jericho, Ein es-Sultan, is still called Elisha's Spring and is believed to be the water he healed.[^wikipedia-elisha]"
+      ],
+      "art": [
+        "Painters have often chosen the Naaman and Shunammite stories. Pieter de Grebber painted “Elisha Refusing the Gifts of Naaman” in 1630, and Jan Nagel painted the miracle at Elisha's grave in 1596. Gustave Doré's Bible illustrations of 1866 include the famine in Samaria.[^wikipedia-elisha]"
+      ],
+      "questions": [
+        "Elisha asked for a double portion of Elijah's spirit. Was he asking to be the true heir, or for more power? What would you ask for in his place?",
+        "The story of the bears at Bethel is one of the hardest in the Bible. How do you read a story like that beside Elisha's kindness to the widow and the Shunammite woman?",
+        "Jesus used Naaman, a foreign enemy commander, as an example of God's mercy. Why might that have made the crowd at Nazareth so angry (Luke 4:28)?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet, Elijah's successor",
+      "when-where": "Northern Israel, 800s BC",
+      "story": "Naaman healed in the Jordan"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "12",
+          "label": "teams of oxen in the field when Elijah called",
+          "source": "wikipedia-elisha"
+        }
+      ],
+      "character": [
+        {
+          "value": "About 2×",
+          "label": "as many wonders as Elijah in Kings",
+          "source": "wikipedia-elisha"
+        }
+      ],
+      "outside": [
+        {
+          "value": "2",
+          "label": "times the Quran names him, as al-Yasa",
+          "source": "wikipedia-elisha"
+        }
+      ]
+    },
+    "callouts": {
+      "words": {
+        "kind": "in-dispute",
+        "text": "Was the “double portion” a firstborn son's share of an inheritance, or a request for more power than Elijah had? Scholars read it both ways.[^wikipedia-elisha]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Elisha's last wonder came after he died: a dead man put into his tomb came back to life when he touched Elisha's bones (2 Kings 13:21).[^wikipedia-elisha]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "Visitors to Jericho can still see Ein es-Sultan, the spring known as Elisha's Spring, beside the ancient mound of Tell es-Sultan.[^wikipedia-elisha][^wikipedia-tell-es-sultan]"
+      }
+    }
+  }
 }
