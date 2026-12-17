@@ -1,37 +1,61 @@
 {
   "content/books/esther/book.json#2d28924afa": {
     "sentence": "Many scholars, among them John Barton, Jon Levenson and Lloyd Llewellyn-Jones, read it as a novella set in a real court.",
-    "names": ["Barton", "Lloyd", "Jones"],
+    "names": [
+      "Barton",
+      "Lloyd",
+      "Jones"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-book-of-esther"],
+    "sources": [
+      "wikipedia-book-of-esther"
+    ],
     "note": "Wikipedia, Book of Esther: Barton, most scholars see 'a kind of novella rather than a piece of historical writing'; 'Levenson claims that it is best seen as a historical novella set within the Persian empire'; 'Lloyd Llewellyn-Jones agrees (in 2023)'."
   },
   "content/books/esther/book.json#4def8e736b": {
     "sentence": "A Greek version from about 100 BC adds six passages, with prayers that name God, and Jerome moved them to the end of his Latin Bible.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-additions-to-esther"],
+    "sources": [
+      "wikipedia-additions-to-esther"
+    ],
     "note": "Wikipedia, Book of Esther / Additions: six additional chapters in the Septuagint; 'Jerome recognized the former as additions not present in the Hebrew Text and placed them at the end of his Latin translation.'"
   },
   "content/books/esther/book.json#6b2d79f3a9": {
     "sentence": "Scholars such as Tremper Longman, Raymond Dillard and Joyce Baldwin read Esther as historical narrative and think its difficulties, such as Mordecai's age in 2:6, can be answered.",
-    "names": ["Dillard"],
+    "names": [
+      "Dillard"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-book-of-esther", "wikipedia-mordecai"],
+    "sources": [
+      "wikipedia-book-of-esther",
+      "wikipedia-mordecai"
+    ],
     "note": "Wikipedia, Book of Esther: 'Longman, Dillard, and Jobes feel that the historical issues... are not insurmountable... Longman and Dillard also feel that the book should be read as a historical narrative'; 'Baldwin (1984) sees the Book of Esther as true and historically accurate'. Wikipedia, Mordecai, Age: the 2:6 problem and the reading that the exile refers to Kish, citing Longman/Dillard and Baldwin."
   },
   "content/books/esther/book.json#edc7f8409e": {
     "sentence": "They point to the large numbers, the neat reversals, and the fact that Herodotus names Xerxes' queen as Amestris, not Vashti or Esther.",
-    "names": ["Herodotus"],
+    "names": [
+      "Herodotus"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-book-of-esther", "wikipedia-vashti"],
+    "sources": [
+      "wikipedia-book-of-esther",
+      "wikipedia-vashti"
+    ],
     "note": "Wikipedia, Book of Esther: gross exaggeration in numbers; Herodotus names only Queen Amestris. Wikipedia, Vashti: some scholars note the historical Xerxes's queen was Amestris."
   },
   "content/books/esther/ideas/an-orphan-becomes-queen.json#51405e0c50": {
     "sentence": "Christine Hayes contrasts Esther with Daniel. Daniel refuses the king's food and God rescues him from danger (Daniel 1 and 6).",
-    "names": ["Hayes"],
+    "names": [
+      "Hayes"
+    ],
     "verdict": "fixed",
-    "sources": ["hayes-yale-lecture-24"],
+    "sources": [
+      "hayes-yale-lecture-24"
+    ],
     "note": "Line had no source in reach. Opened Open Yale RLST 145 lecture 24 (Christine Hayes): overview 'In contrast to Daniel's reliance on divine intervention... Esther focuses on human initiative'; transcript 'Unlike Daniel, who prays towards Jerusalem daily... and observes the dietary laws in the court of the king'; Jews 'saved not by divine intervention but entirely through their own efforts'. The lecture does make the contrast; footnote [^hayes-yale-lecture-24] added, words unchanged.",
     "verified": {
       "ok": true,
@@ -40,212 +64,333 @@
   },
   "content/books/esther/ideas/an-orphan-becomes-queen.json#76dfba3570": {
     "sentence": "Herodotus reports that Persian kings could take a wife only from the seven noble families, and he names Xerxes' queen as Amestris, so some historians find a Jewish queen unlikely.",
-    "names": ["Herodotus"],
+    "names": [
+      "Herodotus"
+    ],
     "verdict": "ok",
-    "sources": ["herodotus-histories-3-84", "ej-scroll-of-esther"],
+    "sources": [
+      "herodotus-histories-3-84",
+      "ej-scroll-of-esther"
+    ],
     "note": "Perseus, Herodotus 3.84: 'the king should be forbidden to take a wife except from the households of the conspirators' (the seven). Encyclopaedia Judaica (encyclopedia.com): 'Herodotus reports that Xerxes' queen was neither Esther nor Vashti, but... Amestris (Hist. 7:114)' and the seven-families rule (3:84)."
   },
   "content/books/esther/ideas/an-orphan-becomes-queen.json#95a0c48665": {
     "sentence": "Herodotus does not make clear that the seven-family rule was lasting, and a number of older scholars granted the story a historical core.",
-    "names": ["Herodotus"],
+    "names": [
+      "Herodotus"
+    ],
     "verdict": "ok",
-    "sources": ["biblegateway-encyclopedia-esther", "schaff-herzog-esther"],
+    "sources": [
+      "biblegateway-encyclopedia-esther",
+      "schaff-herzog-esther"
+    ],
     "note": "Bible Gateway Encyclopedia of the Bible: 'It is not clear from Herodotus whether this was a permanent rule'. Schaff-Herzog (CCEL): 'scholars like Ewald and Winer admit a historical kernel... followed by Bertheau, Ryssel, Riehm, Oettli, and Driver'."
   },
   "content/books/esther/ideas/for-such-a-time-as-this.json#0ddfd0cd38": {
     "sentence": "Christine Hayes says the Jews here are saved not by God stepping in but by their own efforts.",
-    "names": ["Hayes"],
+    "names": [
+      "Hayes"
+    ],
     "verdict": "ok",
-    "sources": ["hayes-yale-lecture-24"],
+    "sources": [
+      "hayes-yale-lecture-24"
+    ],
     "note": "Open Yale lecture 24 transcript, Hayes: 'they are saved not by divine intervention but entirely through their own efforts'."
   },
   "content/books/esther/ideas/the-day-turned-around.json#7e6dcdbd9e": {
     "sentence": "Joseph ibn Kaspi, Ibn Ezra, Malbim, Fredric Bush and Adele Berlin, as Tzvi Sinensky reports, read the decree as allowing defense against attackers or as a deterrent.",
-    "names": ["Sinensky"],
+    "names": [
+      "Sinensky"
+    ],
     "verdict": "ok",
-    "sources": ["lehrhaus-sinensky-2025"],
+    "sources": [
+      "lehrhaus-sinensky-2025"
+    ],
     "note": "Sinensky in The Lehrhaus reports Joseph ibn Kaspi (nekama as self-defense), Ibn Ezra and Malbim (legal need to defend), Fredric W. Bush (vengeance only against attackers), Adele Berlin (a deterrent)."
   },
   "content/books/esther/ideas/the-day-turned-around.json#d00b1a111e": {
     "sentence": "Sinensky himself thinks the plain sense of the decree mirrors Haman's and allows some revenge, though the Jews acted with more restraint than it permitted.",
-    "names": ["Sinensky"],
+    "names": [
+      "Sinensky"
+    ],
     "verdict": "ok",
-    "sources": ["lehrhaus-sinensky-2025"],
+    "sources": [
+      "lehrhaus-sinensky-2025"
+    ],
     "note": "Sinensky: 'the most straightforward reading suggests that the decree... explicitly mandates some degree of retributive action', 'mirroring Haman's original edict'; 'the Jewish response was more restrained in practice than the decree had stipulated'."
   },
   "content/books/esther/ideas/the-day-turned-around.json#ed17f92453": {
     "sentence": "Tzvi Sinensky notes that Ibn Ezra, Malbim and Adele Berlin read it as a needed defense or a deterrent, while others think the plain sense mirrors Haman's decree.",
-    "names": ["Sinensky"],
+    "names": [
+      "Sinensky"
+    ],
     "verdict": "ok",
-    "sources": ["lehrhaus-sinensky-2025"],
+    "sources": [
+      "lehrhaus-sinensky-2025"
+    ],
     "note": "The Lehrhaus, Sinensky: 'Ibn Ezra and Malbim argue that this was a legal necessity... to defend themselves'; 'an effective deterrent, as Adele Berlin suggests'; the decree 'mirroring Haman's original edict'."
   },
   "content/books/esther/ideas/the-golden-scepter.json#690e25c3f8": {
     "sentence": "Rabbi Nehemya says she did it so the Jews would not think they had a sister in the palace and stop praying for mercy.",
-    "names": ["Nehemya"],
+    "names": [
+      "Nehemya"
+    ],
     "verdict": "ok",
-    "sources": ["talmud-megillah-15b"],
+    "sources": [
+      "talmud-megillah-15b"
+    ],
     "note": "Sefaria Megillah 15b: 'Rabbi Nehemya says: She did this so that the Jewish people would not say: We have a sister in the king's house, and consequently neglect their prayers for divine mercy.'"
   },
   "content/books/esther/ideas/the-golden-scepter.json#9b8471d133": {
     "sentence": "Rabbi Elazar in the Talmud says she hid a snare for him, and others say she meant to make the king jealous of Haman or to let pride lead to his fall.",
-    "names": ["Elazar"],
+    "names": [
+      "Elazar"
+    ],
     "verdict": "ok",
-    "sources": ["talmud-megillah-15b"],
+    "sources": [
+      "talmud-megillah-15b"
+    ],
     "note": "Sefaria Megillah 15b (opened through Sefaria's text API): 'Rabbi Elazar says: She hid a snare for him'; Rabbi Eliezer HaModa'i: she made the king jealous of him; Rabba: 'Pride goes before destruction'."
   },
   "content/books/esther/ideas/the-lot-is-cast.json#347f7b8be3": {
     "sentence": "Herodotus describes Persian royal couriers passing messages on at stations a day's journey apart, and counts 111 stations on the royal road from Sardis to Susa.",
-    "names": ["Herodotus"],
+    "names": [
+      "Herodotus"
+    ],
     "verdict": "ok",
-    "sources": ["herodotus-histories-8-98", "herodotus-histories-5-53"],
+    "sources": [
+      "herodotus-histories-8-98",
+      "herodotus-histories-5-53"
+    ],
     "note": "Herodotus 8.98 (couriers a day's journey apart) and 5.53: 'the sum total of stages is one hundred and eleven... from Sardis to Susa'."
   },
   "content/books/esther/ideas/the-lot-is-cast.json#b1cecb6450": {
     "sentence": "Herodotus says riders and horses stood a day's journey apart, passing a message on like runners in a torch race.",
-    "names": ["Herodotus"],
+    "names": [
+      "Herodotus"
+    ],
     "verdict": "ok",
-    "sources": ["herodotus-histories-8-98"],
+    "sources": [
+      "herodotus-histories-8-98"
+    ],
     "note": "Perseus, Herodotus 8.98: men and horses stand 'at the interval of a day's journey'; the message passes from hand to hand like the Greek torch-bearers' race."
   },
   "content/books/esther/ideas/the-plot-at-the-gate.json#c554b5a132": {
     "sentence": "David Clines calls the case for the link mere assertion.",
-    "names": ["Clines"],
+    "names": [
+      "Clines"
+    ],
     "verdict": "ok",
-    "sources": ["clines-historical-mordecai"],
+    "sources": [
+      "clines-historical-mordecai"
+    ],
     "note": "Clines, 'In Quest of the Historical Mordecai' (reprint of his essay): after listing Ungnad's inferences, 'It should be pointed out that the foregoing are nothing but assertions.'"
   },
   "content/books/esther/ideas/the-queen-who-said-no.json#88d3009962": {
     "sentence": "Harriet Beecher Stowe called her refusal the first stand for woman's rights, and Elizabeth Cady Stanton's Woman's Bible of 1895 said she added new glory to her day.",
-    "names": ["Stowe", "Stanton"],
+    "names": [
+      "Stowe",
+      "Stanton"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-vashti"],
+    "sources": [
+      "wikipedia-vashti"
+    ],
     "note": "Wikipedia, Vashti: 'Harriet Beecher Stowe called Vashti's disobedience the first stand for woman's rights'; 'Elizabeth Cady Stanton wrote that Vashti added new glory to [her] day and generation'."
   },
   "content/books/esther/ideas/the-queen-who-said-no.json#9215fff87e": {
     "sentence": "The Greek historian Herodotus names Xerxes' queen as Amestris, and some have linked her to Vashti.",
-    "names": ["Herodotus"],
+    "names": [
+      "Herodotus"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-vashti", "wikipedia-book-of-esther"],
+    "sources": [
+      "wikipedia-vashti",
+      "wikipedia-book-of-esther"
+    ],
     "note": "Wikipedia, Vashti: commentators identify 'Vashti with the wife named Amestris mentioned by Herodotus'; Book of Esther: Amestris 'has often been identified with Vashti' but this is problematic."
   },
   "content/books/esther/ideas/the-queen-who-said-no.json#e86307c0f5": {
     "sentence": "Harriet Beecher Stowe, Elizabeth Cady Stanton and later feminist readers such as Michele Landsberg saw a queen who would not be put on show, and praised her for it.",
-    "names": ["Landsberg", "Stanton"],
+    "names": [
+      "Landsberg",
+      "Stanton"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-vashti"],
+    "sources": [
+      "wikipedia-vashti"
+    ],
     "note": "Wikipedia, Vashti, Reception: Stowe and Stanton praise her refusal; Michele Landsberg compares Vashti favorably to Esther."
   },
   "content/books/esther/ideas/the-sleepless-night.json#ec9dba9a78": {
     "sentence": "In the Talmud (Megillah 15b), Rabbi Tanhum reads the verse as also speaking of another king, saying the sleep of the King of the universe was disturbed.",
-    "names": ["Tanhum"],
+    "names": [
+      "Tanhum"
+    ],
     "verdict": "ok",
-    "sources": ["talmud-megillah-15b"],
+    "sources": [
+      "talmud-megillah-15b"
+    ],
     "note": "Sefaria Megillah 15b: 'Rabbi Tanhum said: The verse alludes to another king who could not sleep; the sleep of the King of the universe... was disturbed.'"
   },
   "content/books/esther/reception.json#31b9b2fbee": {
     "sentence": "Jerome's note before Addition F (tr.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "A quote location label, not an attribution; the note it names is on the cited tertullian.org page."
   },
   "content/books/esther/reception.json#582879817c": {
     "sentence": "Melito and Rabanus Maurus",
-    "names": ["Maurus"],
+    "names": [
+      "Maurus"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's people; each claim about them is checked separately."
   },
   "content/books/esther/reception.json#6492489ce4": {
     "sentence": "In 1689 the French writer Racine wrote a quiet tragedy, Esther, for the girls of a school at Saint-Cyr.",
-    "names": ["Racine"],
+    "names": [
+      "Racine"
+    ],
     "verdict": "ok",
-    "sources": ["esther-rec-wikipedia-racine"],
+    "sources": [
+      "esther-rec-wikipedia-racine"
+    ],
     "note": "Wikipedia, Racine: 'a muted tragedy, Esther, for the young'; Esther (1689) for performance by the pupils of the Maison royale de Saint-Louis in Saint-Cyr."
   },
   "content/books/esther/reception.json#7274cee100": {
     "sentence": "Table Talk, in Keil and Delitzsch (note on Esther 1)",
-    "names": ["Keil", "Delitzsch"],
+    "names": [
+      "Keil",
+      "Delitzsch"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "A quote location label (Table Talk, as given in Keil and Delitzsch), not an attribution; the quote is checked on the cited page."
   },
   "content/books/esther/reception.json#72bd29b08e": {
     "sentence": "Jerome",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["esther-rec-jerome-notes-on-esther"],
+    "sources": [
+      "esther-rec-jerome-notes-on-esther"
+    ],
     "note": "Heading and quote attribution; the quote 'Those things which are found in the Hebrew I have expressed with complete accuracy' is in Jerome's note before F (tertullian.org, tr. Edgecomb)."
   },
   "content/books/esther/reception.json#7c696151ee": {
     "sentence": "Ibn Ezra and Maimonides",
-    "names": ["Maimonides"],
+    "names": [
+      "Maimonides"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading naming the entry's people; each claim about them is checked separately."
   },
   "content/books/esther/reception.json#7ff7379934": {
     "sentence": "Martin Luther",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["esther-rec-keil-delitzsch-esther"],
+    "sources": [
+      "esther-rec-keil-delitzsch-esther"
+    ],
     "note": "Heading and quote attribution; the Luther quote is word for word in Keil and Delitzsch's note on Esther (BibleHub)."
   },
   "content/books/esther/reception.json#8919175ba2": {
     "sentence": "Rabanus Maurus wrote a commentary for the empress Judith, published about 836 in its translator's words.",
-    "names": ["Maurus"],
+    "names": [
+      "Maurus"
+    ],
     "verdict": "ok",
-    "sources": ["esther-rec-rabanus-maurus-esther"],
+    "sources": [
+      "esther-rec-rabanus-maurus-esther"
+    ],
     "note": "Hazony's English translation of Rabanus Maurus on Esther (PDF): 'Published 836', 'Foreword to the Empress Judith'; Esther 'in a prefiguration of the Church, frees the people from danger'."
   },
   "content/books/esther/reception.json#a7277e6180": {
     "sentence": "Herodotus names Xerxes' queen as Amestris, the daughter of a Persian general.",
-    "names": ["Herodotus"],
+    "names": [
+      "Herodotus"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-book-of-esther", "esther-rec-je-esther"],
+    "sources": [
+      "wikipedia-book-of-esther",
+      "esther-rec-je-esther"
+    ],
     "note": "Wikipedia, Book of Esther: Herodotus names Queen Amestris, 'whose father, Otanes, was one of Xerxes's generals'; Jewish Encyclopedia: Amestris mentioned by Herodotus as Xerxes' queen."
   },
   "content/books/esther/reception.json#b6ea54c12d": {
     "sentence": "Keil and Delitzsch, Bible scholars of the 1800s who record the remark, called his harsh views on Esther purely personal.",
-    "names": ["Delitzsch", "Keil"],
+    "names": [
+      "Delitzsch",
+      "Keil"
+    ],
     "verdict": "ok",
-    "sources": ["esther-rec-keil-delitzsch-esther"],
+    "sources": [
+      "esther-rec-keil-delitzsch-esther"
+    ],
     "note": "Keil-Delitzsch: Luther's harsh judgments 'are purely subjective'; 'he felt that the saving truths of Scripture were absent from it'."
   },
   "content/books/esther/reception.json#b7c096d74f": {
     "sentence": "Esther is missing from the list of Old Testament books by Melito, a 2nd-century church father, as Eusebius records it.",
-    "names": ["Eusebius"],
+    "names": [
+      "Eusebius"
+    ],
     "verdict": "ok",
-    "sources": ["esther-rec-wikipedia-melitos-canon"],
+    "sources": [
+      "esther-rec-wikipedia-melitos-canon"
+    ],
     "note": "Wikipedia, Melito's canon: Eusebius' record of Melito; 'Some think the omission of the Book of Esther was accidental, but most scholars think it was intentional.'"
   },
   "content/books/esther/reception.json#cf47d66b89": {
     "sentence": "Jerome translated the Old Testament from Hebrew.",
-    "names": ["Jerome"],
+    "names": [
+      "Jerome"
+    ],
     "verdict": "ok",
-    "sources": ["wikipedia-jerome"],
+    "sources": [
+      "wikipedia-jerome"
+    ],
     "note": "Wikipedia, Jerome: 'Jerome attempted to create a translation of the Old Testament based on a Hebrew version, rather than the Septuagint'."
   },
   "content/books/esther/reception.json#d220485321": {
     "sentence": "Luther wished it gone, Rome kept it whole, and today some doubt its history while others honor Vashti.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["esther-rec-keil-delitzsch-esther"],
+    "sources": [
+      "esther-rec-keil-delitzsch-esther"
+    ],
     "note": "Keil and Delitzsch on Esther (BibleHub) record Luther's Table Talk: 'I am so hostile to this book and that of Esther, that I wish they did not exist'."
   },
   "content/books/esther/reception.json#dbd79b934a": {
     "sentence": "Luther's Table Talk records him saying that he disliked 2 Maccabees and Esther so much that he wished neither existed.",
-    "names": ["Luther"],
+    "names": [
+      "Luther"
+    ],
     "verdict": "ok",
-    "sources": ["esther-rec-keil-delitzsch-esther"],
+    "sources": [
+      "esther-rec-keil-delitzsch-esther"
+    ],
     "note": "Keil-Delitzsch note: 'And while the Doctor was correcting the second book of Maccabees he said: I am so hostile to this book and that of Esther, that I wish they did not exist'."
   },
   "content/books/esther/reception.json#e504c15a32": {
     "sentence": "Maimonides ruled that in the days of the Messiah the Prophets and Writings will be nullified, except Esther.",
-    "names": ["Maimonides"],
+    "names": [
+      "Maimonides"
+    ],
     "verdict": "fixed",
-    "sources": ["esther-rec-sefaria-maimonides-megillah-2-18"],
+    "sources": [
+      "esther-rec-sefaria-maimonides-megillah-2-18"
+    ],
     "note": "The cited Chabad page would not open (bot wall), so added the same Touger translation on Sefaria, Mishneh Torah, Scroll of Esther and Hanukkah 2:18: 'All the books of the Prophets and all the Holy Writings will be nullified in the Messianic era, with the exception of the Book of Esther.' Sentence unchanged.",
     "verified": {
       "ok": true,

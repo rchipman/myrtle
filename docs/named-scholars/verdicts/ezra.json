@@ -1,16 +1,24 @@
 {
   "content/books/ezra/book.json#e198698177": {
     "sentence": "Williamson proposed three stages: the lists and letters were gathered first, the memoirs of Ezra and Nehemiah were put together about 400 BC, and Ezra 1 to 6 was written last, about 300 BC.",
-    "names": ["Williamson"],
+    "names": [
+      "Williamson"
+    ],
     "verdict": "ok",
-    "sources": ["ezra-rec-wikipedia-ezra-nehemiah"],
+    "sources": [
+      "ezra-rec-wikipedia-ezra-nehemiah"
+    ],
     "note": "Wikipedia, Ezra-Nehemiah: 'H. G. M. Williamson (1987) sees three basic stages... (1) composition of the various lists and Persian documents... the earliest parts; (2) composition of the Ezra memoir and Nehemiah memoir, about 400 BCE; and (3), composition of Ezra 1-6... about 300 BCE.'"
   },
   "content/books/ezra/ideas/ezras-prayer.json#0cf3246b6e": {
     "sentence": "Christine Hayes reads this as the idea that all Israel shares a holiness passed down by birth, not a modern idea of race.",
-    "names": ["Hayes"],
+    "names": [
+      "Hayes"
+    ],
     "verdict": "fixed",
-    "sources": ["ezra-rec-wikipedia-ezra-nehemiah"],
+    "sources": [
+      "ezra-rec-wikipedia-ezra-nehemiah"
+    ],
     "note": "Wikipedia, Ezra-Nehemiah: Hayes ('Intermarriage and Impurity in Ancient Jewish Sources') says Ezra's ban rests on 'the religious notion of Israel as a holy seed', and that intermarriage 'would profane the holy seed of Israel... which Hayes argues is not exactly equivalent to more modern racial ideas of pure blood'. Neither this page nor her Yale lecture 22 (opened) says 'like the priests', so that phrase is dropped.",
     "verified": {
       "ok": true,
@@ -19,9 +27,13 @@
   },
   "content/books/ezra/ideas/ezras-prayer.json#e9562270e0": {
     "sentence": "Christine Hayes reads it as the idea that all Israel shares a holiness passed down by birth, rather than a modern idea of race.",
-    "names": ["Hayes"],
+    "names": [
+      "Hayes"
+    ],
     "verdict": "fixed",
-    "sources": ["ezra-rec-wikipedia-ezra-nehemiah"],
+    "sources": [
+      "ezra-rec-wikipedia-ezra-nehemiah"
+    ],
     "note": "Same as the deeper line: Wikipedia, Ezra-Nehemiah backs Hayes on a 'holy seed' profaned by intermarriage, 'not exactly equivalent to more modern racial ideas of pure blood'; 'like the priests' is on no page opened and is dropped.",
     "verified": {
       "ok": true,
@@ -30,23 +42,33 @@
   },
   "content/books/ezra/ideas/letters-to-the-king.json#c0ee593e72": {
     "sentence": "Lester Grabbe argues that the documents were written later and are probably forgeries, though they keep some genuine Persian features.",
-    "names": ["Grabbe"],
+    "names": [
+      "Grabbe"
+    ],
     "verdict": "ok",
-    "sources": ["ezra-rec-wikipedia-book-of-ezra"],
+    "sources": [
+      "ezra-rec-wikipedia-book-of-ezra"
+    ],
     "note": "Wikipedia, Book of Ezra: Grabbe 'concluded that all the documents are late post-Persian works and probable forgeries, but that some features suggest a genuine Persian correspondence behind some of them.'"
   },
   "content/books/ezra/ideas/the-vessels-come-home.json#597fff5997": {
     "sentence": "Now the treasurer Mithredath counted them out to Sheshbazzar, the prince of Judah.",
-    "names": ["Mithredath"],
+    "names": [
+      "Mithredath"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "A Bible verse (Ezra 1:8) naming Bible figures."
   },
   "content/books/ezra/ideas/the-wives-sent-away.json#03185462a0": {
     "sentence": "Christine Hayes argues that Ezra sees all Israel as holy by birth, so marrying outside it profanes that holiness.",
-    "names": ["Hayes"],
+    "names": [
+      "Hayes"
+    ],
     "verdict": "fixed",
-    "sources": ["ezra-rec-wikipedia-ezra-nehemiah"],
+    "sources": [
+      "ezra-rec-wikipedia-ezra-nehemiah"
+    ],
     "note": "Wikipedia, Ezra-Nehemiah: for Hayes 'intermarriage with other peoples would profane the holy seed of Israel, rendering it non-holy'. 'Like the priests' is on no page opened (Wikipedia, Hayes's Yale lecture 22) and is dropped; the rest stands.",
     "verified": {
       "ok": true,
@@ -55,49 +77,71 @@
   },
   "content/books/ezra/ideas/the-wives-sent-away.json#3bc9e17baa": {
     "sentence": "Then Shecaniah son of Jehiel, an Elamite, said to Ezra: “We have been unfaithful to our God by marrying foreign women from the people of the land, yet in spite of this, there is hope for Israel.",
-    "names": ["Jehiel"],
+    "names": [
+      "Jehiel"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "A Bible quotation (Ezra 10:2); Shecaniah is a Bible figure."
   },
   "content/books/ezra/ideas/the-wives-sent-away.json#4d8178ab6c": {
     "sentence": "Shecaniah said they had been unfaithful by marrying foreign women, yet there was hope for Israel, and proposed a covenant to send away the foreign wives and their children.",
-    "names": ["Shecaniah"],
+    "names": [
+      "Shecaniah"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Retells Ezra 10:2-3; Shecaniah is a Bible figure."
   },
   "content/books/ezra/ideas/the-wives-sent-away.json#d68b8a52dc": {
     "sentence": "Pieter Venter suggests the foreign women stand for impurity, and that many may in fact have been Judeans who had never gone into exile.",
-    "names": ["Venter"],
+    "names": [
+      "Venter"
+    ],
     "verdict": "ok",
-    "sources": ["ezra-rec-wikipedia-ezra-nehemiah"],
+    "sources": [
+      "ezra-rec-wikipedia-ezra-nehemiah"
+    ],
     "note": "Wikipedia, Ezra-Nehemiah: 'Pieter M. Venter argues that most of the so-called gentiles in Ezra-Nehemiah were actually indigenous Judeans... The foreign women, in particular, symbolized the foreignness of female impurity'."
   },
   "content/books/ezra/reception.json#05cbbbebc2": {
     "sentence": "He applies the rebuilt temple to the church, and Scott DeGregorio argues the book also pleads for reform in Northumbria.",
-    "names": ["DeGregorio"],
+    "names": [
+      "DeGregorio"
+    ],
     "verdict": "ok",
-    "sources": ["degregorio-bede-in-ezram-et-neemiam"],
+    "sources": [
+      "degregorio-bede-in-ezram-et-neemiam"
+    ],
     "note": "OpenEdition, DeGregorio (opened via fetch): \"mirroring his own preoccupations as a reformer in early eighth-century Northumbria\"; \"In Ezram reflects the reforming concerns of the Epistola more than any other commentary\"; the abstract says its involvement in religious reform drew Bede to these books."
   },
   "content/books/ezra/reception.json#19a36f84a8": {
     "sentence": "Lester Grabbe thinks they are late, while Richard Steiner and H.",
-    "names": ["Grabbe"],
+    "names": [
+      "Grabbe"
+    ],
     "verdict": "ok",
-    "sources": ["ezra-rec-wikipedia-book-of-ezra"],
+    "sources": [
+      "ezra-rec-wikipedia-book-of-ezra"
+    ],
     "note": "Wikipedia, Book of Ezra: Grabbe 'concluded that all the documents are late post-Persian works'; 'Other scholars, such as Richard C. Steiner and H. G. M. Williamson, argue that the linguistic and other evidence suggests that the documents are authentic.'"
   },
   "content/books/ezra/reception.json#42e674f659": {
     "sentence": "Sura 9, verse 30 of the Quran says the Jews call Uzair the son of God.",
-    "names": ["Quran"],
+    "names": [
+      "Quran"
+    ],
     "verdict": "ok",
-    "sources": ["ezra-rec-wikipedia-uzair"],
+    "sources": [
+      "ezra-rec-wikipedia-uzair"
+    ],
     "note": "Wikipedia, Uzair: 'mentioned in the Quran, Surah at-Tawbah, verse 9:30, which states that he was revered by the Jews as the son of God'."
   },
   "content/books/ezra/reception.json#4d734f85b6": {
     "sentence": "Bede, a monk of Jarrow, wrote a commentary on Ezra and Nehemiah late in life.",
-    "names": ["Bede"],
+    "names": [
+      "Bede"
+    ],
     "verdict": "ok",
     "sources": [
       "ezra-rec-wikipedia-bede",
@@ -107,14 +151,20 @@
   },
   "content/books/ezra/reception.json#5680f14b42": {
     "sentence": "In Sanhedrin 21b Rabbi Yosei says Ezra was fit to have the Torah given through him, but Moses came first, so Ezra only changed its script to the square Assyrian letters.",
-    "names": ["Yosei"],
+    "names": [
+      "Yosei"
+    ],
     "verdict": "ok",
-    "sources": ["talmud-sanhedrin-21b"],
+    "sources": [
+      "talmud-sanhedrin-21b"
+    ],
     "note": "Sefaria (API), Sanhedrin 21b: 'Rabbi Yosei says: Ezra was suitable, given his greatness, for the Torah to be given by him to the Jewish people, had Moses not come first'; the Torah was then given to them in Ashurit script through Ezra."
   },
   "content/books/ezra/reception.json#73fbdb343e": {
     "sentence": "In 1890 Albin van Hoonacker proposed Artaxerxes II, about 398 BC.",
-    "names": ["Hoonacker"],
+    "names": [
+      "Hoonacker"
+    ],
     "verdict": "fixed",
     "sources": [
       "je-ezra-the-scribe",
@@ -129,7 +179,9 @@
   },
   "content/books/ezra/reception.json#d37c1bca96": {
     "sentence": "In his Theological-Political Treatise of 1670, Spinoza rejected the old belief that Moses wrote the Pentateuch.",
-    "names": ["Spinoza"],
+    "names": [
+      "Spinoza"
+    ],
     "verdict": "ok",
     "sources": [
       "spinoza-tpt-elwes-part-2",
@@ -139,14 +191,20 @@
   },
   "content/books/ezra/reception.json#d45275e546": {
     "sentence": "Christine Hayes notes that Deuteronomy banned marriage only with Canaanites and that Ezra widened the ban.",
-    "names": ["Hayes"],
+    "names": [
+      "Hayes"
+    ],
     "verdict": "ok",
-    "sources": ["ezra-rec-wikipedia-ezra-nehemiah"],
+    "sources": [
+      "ezra-rec-wikipedia-ezra-nehemiah"
+    ],
     "note": "Wikipedia, Ezra-Nehemiah: 'Hayes... states that earlier Deuteronomic laws only forbid intermarriage with Canaanite peoples, and that Ezra innovated by proposing that intermarriage is forbidden with all gentiles'."
   },
   "content/books/ezra/reception.json#f09371f528": {
     "sentence": "Baruch Spinoza",
-    "names": ["Spinoza"],
+    "names": [
+      "Spinoza"
+    ],
     "verdict": "not-a-scholar",
     "sources": [],
     "note": "Heading that is only a name; the claims under it are checked separately."
