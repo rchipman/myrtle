@@ -28,6 +28,72 @@
       "text": "An Assyrian monument, the Kurkh Monolith, lists Ahab the Israelite with 2,000 chariots at the battle of Qarqar in about 853 BC.",
       "certainty": "consensus",
       "sources": ["wikipedia-kurkh-monoliths", "wikipedia-ahab"]
+    },
+    {
+      "text": "Ahab reigned twenty-two years in Samaria.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:29"],
+      "section": "when-where"
+    },
+    {
+      "text": "Ahab's sons Ahaziah and Jehoram both reigned after him, and his daughter married the king of Judah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:40", "2Kgs 3:1", "2Kgs 8:18"],
+      "section": "family"
+    },
+    {
+      "text": "Ahab built an altar for Baal in a temple of Baal in Samaria and set up an Asherah pole.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:32-33"],
+      "section": "role"
+    },
+    {
+      "text": "Ahab beat Ben-hadad of Aram twice and then made a treaty with him, and a prophet said his life would be exchanged for Ben-hadad's.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 20:13", "1Kgs 20:28", "1Kgs 20:34", "1Kgs 20:42"],
+      "section": "story"
+    },
+    {
+      "text": "Ahab sulked when Naboth would not sell his vineyard, and Jezebel had Naboth put to death so Ahab could take it.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 21:2-7"],
+      "section": "story"
+    },
+    {
+      "text": "Ahab tore his clothes and put on sackcloth when Elijah told him of his punishment, and the LORD delayed the disaster to his son's days.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 21:27-29"],
+      "section": "character"
+    },
+    {
+      "text": "Ahab was killed at Ramoth-gilead and buried in Samaria, and the dogs licked up his blood as the LORD had said.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:34-38"],
+      "section": "end"
+    },
+    {
+      "text": "The prophet Micaiah told Ahab and Jehoshaphat that the LORD had sent a lying spirit to the prophets who urged them to attack, and Ahab went anyway.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:8", "1Kgs 22:20-23"],
+      "section": "story"
+    },
+    {
+      "text": "How many Israelite chariots fought at Qarqar is an open question, since the Kurkh Monolith's figures may be inflated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-kurkh-monoliths", "wikipedia-ahab"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A real army of 2,000 chariots",
+          "text": "The monolith lists Ahab's 2,000 chariots and 10,000 men as the biggest single force in the coalition against Shalmaneser, which fits a strong Israelite state under the Omride dynasty.",
+          "sources": ["wikipedia-kurkh-monoliths"]
+        },
+        {
+          "label": "A figure that may be scribal",
+          "text": "Some historians doubt the numbers, since Assyrian kings often exaggerated the armies they had faced, and the Bible says nothing of the battle.",
+          "sources": ["wikipedia-kurkh-monoliths", "wikipedia-ahab"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -44,5 +110,93 @@
     ],
     "places": ["samaria", "jezreel", "mount-carmel", "ramoth-gilead"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ahab was king of Israel, the northern kingdom, for twenty-two years. The book of Kings gives him more space than almost any other king of Israel and judges him harshly: “Ahab son of Omri did evil in the sight of the LORD, more than all who were before him” (1 Kings 16:30). He married Jezebel, served Baal, took Naboth's vineyard and died in battle at Ramoth-gilead. An Assyrian monument names him as a major military power of his day.[^wikipedia-ahab]"
+      ],
+      "when-where": [
+        "Ahab became king “in the thirty-eighth year of Asa's reign over Judah” and “reigned in Samaria twenty-two years” (1 Kings 16:29). Most scholars date his reign to about 874 to 853 BC, though the exact dates vary by a year or two.[^wikipedia-ahab]",
+        "He ruled from Samaria, the city his father Omri built. He kept a second palace at Jezreel, where Naboth's vineyard was. In his time Assyria was pushing west, and Israel, Damascus and other small kingdoms had to decide whether to fight each other or Assyria together.[^wikipedia-ahab]"
+      ],
+      "family": [
+        "Ahab was the son of Omri, who founded the dynasty that held Samaria. He married “Jezebel the daughter of Ethbaal king of the Sidonians” (1 Kings 16:31), a marriage that tied Israel to Phoenicia.",
+        "His son Ahaziah reigned after him, “and his son Ahaziah reigned in his place” (1 Kings 22:40), and then another son, Jehoram (2 Kings 3:1). Their sister married the king of Judah: Jehoram of Judah “married a daughter of Ahab” (2 Kings 8:18). Second Kings says Ahab had seventy sons in Samaria (2 Kings 10:1)."
+      ],
+      "role": [
+        "Ahab was king of Israel and a skilled builder and soldier. Kings judges him first on worship. He “set up an altar for Baal in the temple of Baal that he had built in Samaria,” and “set up an Asherah pole” (1 Kings 16:32-33).",
+        "Kings mentions “the ivory palace and all the cities he built” (1 Kings 22:39), a hint of how rich Israel became under his family. The story is about faith, not trade, though. Kings measures him by whether he kept the LORD's covenant, and says he did not.[^wikipedia-ahab]"
+      ],
+      "story": [
+        "Ahab's story is told in Kings in five scenes. In the first, Elijah tells him there will be no rain, and the drought begins (1 Kings 17:1). On Mount Carmel Ahab sees the prophets of Baal fail, and fire fall from heaven on Elijah's altar (1 Kings 18:19, 18:38). When they first meet, Ahab says, “Is that you, O troubler of Israel?” (1 Kings 18:17). Elijah answers that he has not troubled Israel: “but you and your father's house have” (1 Kings 18:18).",
+        "In the second, Ben-hadad of Aram besieges Samaria with thirty-two kings (1 Kings 20:1). A prophet promises Ahab the victory, and he wins twice (1 Kings 20:13, 20:28). Then Ahab lets Ben-hadad go on a treaty, and a prophet tells him, “your life will be exchanged for his life” (1 Kings 20:34, 20:42).",
+        "In the third, Ahab wants Naboth's vineyard, next to his palace in Jezreel, and offers a better one or silver. Naboth refuses, and Ahab goes home “sullen and angry” and refuses to eat (1 Kings 21:2-4). Jezebel tells him, “I will get you the vineyard of Naboth the Jezreelite,” and has Naboth falsely charged and killed (1 Kings 21:7-14).",
+        "In the fourth, Elijah meets him in the vineyard. Ahab says, “So you have found me out, my enemy,” and Elijah says the dogs will lick up Ahab's blood (1 Kings 21:19-20). Ahab tears his clothes, puts on sackcloth and fasts, and the LORD says he will hold the disaster back until Ahab's son's days (1 Kings 21:27-29).",
+        "In the fifth, Ahab and Jehoshaphat of Judah plan to retake Ramoth-gilead from Aram. About four hundred prophets say to go, and only Micaiah, whom Ahab “hates,” says the attack will fail (1 Kings 22:6, 22:8, 22:17-23). Ahab goes in disguise, and a stray arrow hits him (1 Kings 22:34)."
+      ],
+      "words": [
+        "Ahab's words are the words of a man who cannot stand to be told no. “Is that you, O troubler of Israel?” (1 Kings 18:17) blames Elijah for the drought. “So you have found me out, my enemy” (1 Kings 21:20) comes when the prophet appears in the vineyard.",
+        "About Micaiah he says, “I hate him because he never prophesies anything good for me, but only bad” (1 Kings 22:8)."
+      ],
+      "character": [
+        "Kings shows Ahab as strong and weak together. He wins battles and builds cities, but lets his wife act for him, and sulks when he cannot have what he wants.",
+        "The book also shows him repenting, if briefly. “When Ahab heard these words, he tore his clothes, put on sackcloth, and fasted” (1 Kings 21:27). The LORD says, “Have you seen how Ahab has humbled himself before Me?” and holds back the disaster (1 Kings 21:29).[^wikipedia-ahab]"
+      ],
+      "end": [
+        "At Ramoth-gilead “a certain man drew his bow without taking special aim, and he struck the king of Israel between the joints of his armor” (1 Kings 22:34). Ahab was propped up in his chariot facing the Arameans all day, and “that evening he died” (1 Kings 22:35). He was buried in Samaria, and the chariot was washed in the pool of Samaria, where “the dogs licked up Ahab's blood, according to the word that the LORD had spoken” (1 Kings 22:37-38).",
+        "His son Ahaziah followed him. After his death Moab rebelled (2 Kings 3:5), and the whole family was destroyed later by Jehu (2 Kings 9:7)."
+      ],
+      "later": [
+        "Ahab's name becomes shorthand for the kind of rule Israel's prophets condemned. Second Kings uses “the house of Ahab” as the standard of a bad reign: Jehoram of Judah “walked in the ways of the kings of Israel, just as the house of Ahab had done” (2 Kings 8:18)."
+      ],
+      "outside": [
+        "Ahab is one of the few Israelite kings named in Assyrian records. The Kurkh Monolith, an Assyrian stone set up by Shalmaneser III, describes the battle of Qarqar in about 853 BC and lists “Ahab the Israelite” among the allies who faced him, with 2,000 chariots and 10,000 soldiers.[^wikipedia-kurkh-monoliths][^wikipedia-ahab]",
+        "The Bible does not mention the battle. The monolith does not mention the Bible's story of Ahab either, but together they show that Israel was a strong enough kingdom to stand with Damascus against Assyria.[^wikipedia-ahab]"
+      ],
+      "questions": [
+        "Ahab let Jezebel act for him when he wanted something he knew was wrong. What happens when we let someone else do what we will not?",
+        "He humbled himself, and the LORD held back the disaster. What does that say about how God responds to even a late and partial repentance?",
+        "Ahab went into battle in disguise and was killed by a stray arrow. Can anyone hide from what is going to happen?"
+      ]
+    },
+    "hover": {
+      "role": "King of Israel, husband of Jezebel",
+      "when-where": "Samaria, about 874 to 853 BC",
+      "story": "Took Naboth's vineyard"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "450",
+          "label": "prophets of Baal on Mount Carmel",
+          "source": "wikipedia-ahab"
+        }
+      ],
+      "outside": [
+        {
+          "value": "2,000",
+          "label": "chariots at Qarqar, in about 853 BC",
+          "source": "wikipedia-kurkh-monoliths"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "22",
+          "label": "years reigning in Samaria",
+          "source": "wikipedia-ahab"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "Herman Melville named the captain in Moby-Dick after Ahab, a man who would not turn back from his chase.[^wikipedia-ahab]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did Israel really field 2,000 chariots at Qarqar? Some historians think Assyrian scribes inflated the numbers.[^wikipedia-kurkh-monoliths]"
+      }
+    }
+  }
 }

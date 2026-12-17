@@ -34,11 +34,135 @@
       "text": "Tradition holds that Thomas preached in southern India, and the Saint Thomas Christians of Kerala trace their church to him. Historians still debate the visit.",
       "certainty": "tradition",
       "sources": ["wikipedia-thomas-the-apostle"]
+    },
+    {
+      "text": "Thomas is listed among the Twelve in all three of the Synoptic lists and in Acts.",
+      "certainty": "scripture",
+      "refs": ["Matt 10:3", "Acts 1:13"],
+      "section": "role"
+    },
+    {
+      "text": "Thomas was not with the disciples when Jesus first came to them on Easter evening, and said he would never believe unless he saw the nail marks.",
+      "certainty": "scripture",
+      "refs": ["John 20:24-25"],
+      "section": "story"
+    },
+    {
+      "text": "Thomas was among the seven disciples gathered by the Sea of Galilee when the risen Jesus appeared there.",
+      "certainty": "scripture",
+      "refs": ["John 21:2"],
+      "section": "later"
+    },
+    {
+      "text": "The Gospel of Thomas, a collection of sayings found in Egypt in 1945, names Thomas in its opening line, but scholars do not think he wrote it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thomas-the-apostle"],
+      "section": "later"
+    },
+    {
+      "text": "The Saint Thomas Christians of Kerala trace their church to Thomas, though historians debate whether he reached India.",
+      "certainty": "debated",
+      "sources": ["wikipedia-thomas-the-apostle"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "He reached India",
+          "text": "Local tradition and later church writers say Thomas landed on the Malabar coast and was killed near Mylapore, where a church marks his tomb.",
+          "sources": ["wikipedia-thomas-the-apostle"]
+        },
+        {
+          "label": "The link is later and unproven",
+          "text": "Some historians point out that the early evidence is the Acts of Thomas, a third-century story, and that trade links between India and the Roman world make a visit possible but not proven.",
+          "sources": ["wikipedia-thomas-the-apostle"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["John 11:16", "John 14:5", "John 20:24-29", "John 21:2"],
     "people": ["jesus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Thomas was one of the Twelve, the disciples Jesus chose to be with him. He speaks only a few times in John's Gospel, but each time he says what others were thinking: let us go and die with him, we do not know the way, and I will not believe until I see. He is best known for the last of these, and for the words that ended his doubt: “My Lord and my God!” (John 20:28).[^wikipedia-thomas-the-apostle]"
+      ],
+      "when-where": [
+        "Thomas lived in the first century AD, in Galilee and Judea, among the disciples who followed Jesus from the Galilee ministry to Jerusalem. The Gospels do not say where he was born or what work he did before.",
+        "Church tradition places his later life far from Judea: in the east, with the strongest tradition pointing to southern India.[^wikipedia-thomas-the-apostle]"
+      ],
+      "family": [
+        "The New Testament gives no parents, wife or children for Thomas. It gives him a second name: John calls him “Thomas called Didymus” (John 11:16). Didymus is Greek for “twin,” and Thomas is thought to come from an Aramaic word with the same meaning.[^wikipedia-thomas-the-apostle] The Gospels never say whose twin he was."
+      ],
+      "role": [
+        "Thomas was one of the Twelve. Matthew lists him beside Matthew the tax collector: “Philip and Bartholomew; Thomas and Matthew the tax collector” (Matthew 10:3). Acts names him among the eleven who gathered in the upper room after Jesus went up to heaven (Acts 1:13).",
+        "In John he is a disciple who asks questions out loud. He is not a leader like Peter, but a man who wants to be sure of what he is following."
+      ],
+      "story": [
+        "John gives Thomas three scenes. First, when Jesus decided to go back toward Bethany near Jerusalem, where he had been threatened, Thomas “said to his fellow disciples, ‘Let us also go, so that we may die with Him’” (John 11:16).",
+        "Second, at the Last Supper Jesus told the disciples he was going to prepare a place for them. Thomas said, “Lord,” and then, “we do not know where You are going, so how can we know the way?” (John 14:5). Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6).",
+        "Third, Thomas “was not with the disciples when Jesus came” on the evening of the resurrection. The others told him, “We have seen the Lord!” He said, “Unless I see the nail marks in His hands, and put my finger where the nails have been, and put my hand into His side, I will never believe” (John 20:24-25).",
+        "Eight days later Jesus came again, with the doors locked, and told Thomas to look at his hands and reach into his side: “Stop doubting and believe.” Thomas answered, “My Lord and my God!” (John 20:26-28). John does not say whether Thomas actually touched him."
+      ],
+      "words": [
+        "Thomas's words are short and direct. “Let us also go, so that we may die with Him” (John 11:16) shows loyalty, even if it is gloomy. “how can we know the way?” (John 14:5) shows honesty about what he does not understand.",
+        "Jesus answered his last statement with a line for every later reader: “Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed” (John 20:29)."
+      ],
+      "character": [
+        "John shows Thomas as loyal, blunt and slow to take things on report. He is ready to die with Jesus before Jesus has died, and he will not accept the resurrection secondhand after.",
+        "He has been called “Doubting Thomas” since long after John wrote, but the Gospel shows that same man making the clearest confession in the book.[^wikipedia-thomas-the-apostle]"
+      ],
+      "end": [
+        "The New Testament does not tell how Thomas died. His last mention is in the list in Acts 1:13, where he is praying with the others.",
+        "Tradition says he took the gospel east and was killed in India. The Saint Thomas Christians of Kerala still trace their church to him, and a church in Mylapore, now part of Chennai, is said to stand over his tomb.[^wikipedia-thomas-the-apostle] Historians differ over whether he got that far."
+      ],
+      "later": [
+        "John names Thomas once more, among the seven disciples by the Sea of Galilee when the risen Jesus appeared there (John 21:2).",
+        "Later writers put his name on books he did not write. The Gospel of Thomas, a collection of sayings found in Egypt in 1945, and the Acts of Thomas, a story of his travels in India, both come from after the apostles' time.[^wikipedia-thomas-the-apostle]"
+      ],
+      "outside": [
+        "No inscription or record from outside the church names Thomas in his own lifetime. The Acts of Thomas, a third-century Christian work, is the earliest long account of his travels, and it mixes plain details with wonder stories, so historians weigh it carefully.[^wikipedia-thomas-the-apostle]"
+      ],
+      "art": [
+        "The scene of Thomas reaching toward Jesus's side has been painted for centuries. Caravaggio's “Incredulity of Saint Thomas” (about 1601) is among the best known.[^wikipedia-thomas-the-apostle] The phrase “doubting Thomas” has also entered ordinary speech for anyone who wants proof first."
+      ],
+      "questions": [
+        "Thomas would not believe on someone else's word. Is it a failing to want to see for yourself?",
+        "Jesus did not scold Thomas, but he spoke a blessing over those who believe without seeing. What do you think that blessing means for people who read the story today?",
+        "Thomas offered to go and die with Jesus, and then missed the first appearance. What does that say about how a brave person can also be caught out?"
+      ]
+    },
+    "hover": {
+      "role": "One of the Twelve, called Didymus",
+      "when-where": "Galilee and Judea, first century AD",
+      "story": "“My Lord and my God!”"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "8",
+          "label": "days between the doubt and the confession",
+          "source": "wikipedia-thomas-the-apostle"
+        }
+      ],
+      "role": [
+        {
+          "value": "3",
+          "label": "scenes where John gives him words",
+          "source": "wikipedia-thomas-the-apostle"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "did-you-know",
+        "text": "Didymus is Greek for “twin,” the same meaning as Thomas. The Gospels never say whose twin he was.[^wikipedia-thomas-the-apostle]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "Did Thomas really get to India? The Kerala church says so, but the earliest written account is a story from the 200s.[^wikipedia-thomas-the-apostle]"
+      }
+    }
+  }
 }
