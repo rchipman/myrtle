@@ -22,11 +22,56 @@
       "text": "The silversmiths of Ephesus started a riot, shouting, Great is Artemis of the Ephesians.",
       "certainty": "scripture",
       "refs": ["Acts 19:23-34"]
+    },
+    {
+      "text": "How many people lived in Roman Ephesus is debated, with estimates from about 33,600 to 225,000.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ephesus"],
+      "section": "size",
+      "positions": [
+        {
+          "label": "A great city",
+          "text": "Older estimates, such as T. R. S. Broughton's, ran as high as 225,000, and Jerome Murphy-O'Connor suggested 138,000 to 172,500.",
+          "sources": ["wikipedia-ephesus"]
+        },
+        {
+          "label": "Smaller",
+          "text": "J. W. Hanson, working from the city's area and the density of other Roman towns, estimated about 33,600 to 56,000, and about 71,600 in a 2017 study with Scott Ortman.",
+          "sources": ["wikipedia-ephesus"]
+        }
+      ]
+    },
+    {
+      "text": "The words “in Ephesus” in Ephesians 1:1 are missing from some of the earliest manuscripts, and many scholars think the letter was meant for several churches.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-ephesians"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "To Ephesus",
+          "text": "Most manuscripts and the church's tradition read the letter as written to the church in Ephesus.",
+          "sources": ["wikipedia-epistle-to-the-ephesians"]
+        },
+        {
+          "label": "A circular letter",
+          "text": "Because the oldest copies lack the words and the letter greets no one by name, many scholars think it was sent round several churches in Asia.",
+          "sources": ["wikipedia-epistle-to-the-ephesians"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 19:9-10", "Acts 19:23-34"],
-    "people": ["paul", "priscilla", "aquila"]
+    "passages": [
+      "Acts 19:9-10",
+      "Acts 19:23-34",
+      "Acts 18:19-26",
+      "Acts 20:17-38",
+      "1Cor 16:8-9",
+      "Eph 1:1",
+      "1Tim 1:3",
+      "Rev 2:1-7"
+    ],
+    "people": ["paul", "priscilla", "aquila", "apollos", "timothy", "tychicus"]
   },
   "location": {
     "lat": 37.939125,
@@ -34,5 +79,152 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ephesus was a great port city on the west coast of what is now Turkey, and in Paul's day the capital of the Roman province of Asia.[^wikipedia-ephesus] Its temple of Artemis was one of the Seven Wonders of the ancient world.[^wikipedia-temple-of-artemis] Paul lived and taught here for about three years (Acts 20:31), and a riot broke out when the silversmiths feared for their trade. Its ruins stand beside the Turkish town of Selçuk.[^wikipedia-selcuk]"
+      ],
+      "today": [
+        "The ruins of Ephesus lie in İzmir Province in western Turkey, about 2 km southwest of the town of Selçuk, which had 38,151 people in 2022.[^wikipedia-selcuk][^wikipedia-ephesus] The sea has moved away from the city. Its old harbour is now about 5 km inland, and the coast is 3 to 4 km from the site, because the river filled the bay with silt.[^wikipedia-ephesus] UNESCO made Ephesus a World Heritage Site in 2015.[^wikipedia-ephesus]",
+        "Selçuk grew from the hill called Ayasuluk, about 3 km from the centre of ancient Ephesus, where the first Greek town stood and where the Basilica of St John was later built. The town took the name Selçuk in 1914.[^wikipedia-ephesus][^wikipedia-selcuk]"
+      ],
+      "size": [
+        "Ephesus was a city, and one of the largest in the Roman east. Its walls enclosed about 415 hectares, of which about 224 were built up.[^wikipedia-ephesus] The geographer Strabo, writing in the time of Augustus, ranked it second only to Rome in importance and size.[^wikipedia-ephesus]",
+        "How many people lived there is debated. Older estimates ran as high as 225,000, a figure now thought too high. Jerome Murphy-O'Connor suggested 138,000 to 172,500, while J. W. Hanson's estimates are far lower, from about 33,600 to 56,000, or about 71,600 in a 2017 study with Scott Ortman.[^wikipedia-ephesus]"
+      ],
+      "setting": [
+        "Ephesus stood on the Aegean coast near the mouth of the Cayster River, now the Küçük Menderes, at the foot of the hills. The river kept filling the harbour with silt. Around 290 BC Lysimachus moved the city about 2 km to its later site, partly because the old site had become marshy and unhealthy.[^wikipedia-ephesus] In the centuries after Paul, the silting harbour slowly choked the city's trade.[^wikipedia-ephesus]",
+        "Paul reached Ephesus by sea and by land. He sailed in from Corinth with Priscilla and Aquila (Acts 18:19), and later he “passed through the interior and came to Ephesus” (Acts 19:1), by the inland road from Galatia and Phrygia (Acts 18:23). On his last voyage he stopped at Miletus, further down the coast, and sent for the Ephesian elders (Acts 20:17)."
+      ],
+      "rulers": [
+        "Bronze Age: Hittite records name Apasa, capital of the kingdom of Arzawa, which scholars place here.[^wikipedia-ephesus] 900s BC: an Ionian Greek city, whose founding story names Androklos of Athens.[^wikipedia-ephesus] 500s BC: Croesus of Lydia, then Persia, after Harpagos defeated the Ionians in 547 BC.[^wikipedia-ephesus] From 334 BC: Alexander and the kings after him; Lysimachus refounded the city around 290 BC.[^wikipedia-ephesus]",
+        "129 BC: Rome, and from 27 BC the capital of the province of Asia under Augustus.[^wikipedia-ephesus] Then the Byzantine empire, Seljuk raiders in 1090, the Aydinid emirs, who built the Isa Bey Mosque in 1375, and the Ottomans, who took the area in 1390 and again in 1425.[^wikipedia-ephesus][^wikipedia-selcuk]"
+      ],
+      "history": [
+        "A burial ground from about 1500 to 1400 BC, found near the Basilica of St John, shows people here in the Mycenaean age.[^wikipedia-ephesus] Greek settlers founded the city in the 900s BC on the hill now called Ayasuluk.[^wikipedia-ephesus] It grew rich and famous for the temple of Artemis. Ancient writers say a man named Herostratus burned the temple in 356 BC, and the Ephesians rebuilt it on a grand scale.[^wikipedia-ephesus][^wikipedia-temple-of-artemis]",
+        "Lysimachus moved the city around 290 BC and for a time renamed it Arsinoe, after his wife.[^wikipedia-ephesus] Under Rome it reached its height, and many of its best-known ruins, such as the Library of Celsus of about AD 125, date from those centuries.[^wikipedia-ephesus][^wikipedia-library-of-celsus]",
+        "Goths sacked the city and the temple in AD 263 (some sources say 268).[^wikipedia-ephesus] Ephesus lived on as a Christian city and hosted a church council in 431, but earthquakes, wars, Arab raids and the silting harbour wore it down. By the 1400s the old city was abandoned, and life went on at Ayasuluk.[^wikipedia-ephesus]"
+      ],
+      "events": [
+        "Paul first came on his way back from Corinth with Priscilla and Aquila. He reasoned in the synagogue, left the couple there and sailed on, saying, “I will come back to you if God is willing” (Acts 18:19-21). While he was away, Apollos, “a native of Alexandria,” arrived, and Priscilla and Aquila “explained to him the way of God more accurately” (Acts 18:24-26).",
+        "Paul returned and spoke in the synagogue for three months, then moved his teaching to “the lecture hall of Tyrannus.” This went on for two years, “so that everyone who lived in the province of Asia, Jews and Greeks alike, heard the word of the Lord” (Acts 19:8-10). Many who had practiced magic burned their books, worth “fifty thousand drachmas” (Acts 19:19).",
+        "A silversmith named Demetrius, who made silver shrines of Artemis, stirred up the craftsmen. The crowd rushed into the theatre and shouted for about two hours, “Great is Artemis of the Ephesians!” until the city clerk calmed them (Acts 19:24-35).",
+        "From Ephesus Paul wrote to Corinth: “I will stay in Ephesus until Pentecost, because a great door for effective work has opened to me, even though many oppose me” (1 Corinthians 16:8-9). On his last journey he met the Ephesian elders at Miletus, and “They all wept openly as they embraced Paul” (Acts 20:37).",
+        "Timothy stayed on at Ephesus to stop false teaching (1 Timothy 1:3), and Tychicus was sent there (2 Timothy 4:12). The letter to the Ephesians is addressed “To the saints in Ephesus” (Ephesians 1:1), though those words are missing from some of the earliest manuscripts.[^wikipedia-epistle-to-the-ephesians] In Revelation the risen Jesus praises the church's hard work but says, “You have abandoned your first love” (Revelation 2:2-4)."
+      ],
+      "people": [
+        "Trophimus “the Ephesian,” whom Paul was wrongly thought to have brought into the temple (Acts 21:29), and who travelled with Paul with Tychicus, both “from the province of Asia” (Acts 20:4). Onesiphorus, who had helped Paul “in Ephesus” (2 Timothy 1:18), probably lived here. Demetrius the silversmith and the city clerk appear in Acts 19. Outside the Bible, the philosopher Heraclitus came from Ephesus, around 500 BC.[^wikipedia-ephesus]",
+        "Christian tradition says the apostle John spent his last years here and was buried on Ayasuluk hill, where Justinian later built the Basilica of St John.[^wikipedia-ephesus][^wikipedia-john-the-apostle] A later tradition, recorded from the 1100s, holds that Mary lived nearby; early church writers more often placed her last years in Jerusalem.[^wikipedia-house-of-the-virgin-mary]"
+      ],
+      "stood": [
+        "The temple of Artemis, the Artemision, stood outside the city. It was one of the Seven Wonders of the ancient world, a marble temple with more than 100 columns, and only one column stands today.[^wikipedia-ephesus][^wikipedia-temple-of-artemis] The city clerk called Ephesus “guardian of the temple of the great Artemis and of her image, which fell from heaven” (Acts 19:35).",
+        "The Great Theatre, where the crowd of Acts 19 gathered, could seat about 24,000 to 25,000 people.[^wikipedia-ephesus] The Library of Celsus, built around AD 125, may have held about 12,000 scrolls.[^wikipedia-ephesus][^wikipedia-library-of-celsus] The city also had an odeon for about 1,500, a temple to the emperors and the Terrace Houses, six rich homes on the hillside.[^wikipedia-ephesus]",
+        "In Christian times came the Church of Mary, where the Council of Ephesus met in 431, and the Basilica of St John on Ayasuluk, built in the 500s under Justinian.[^wikipedia-ephesus]"
+      ],
+      "daily-life": [
+        "Ephesus lived by trade, through its harbour and the roads inland, and by the temple of Artemis, which drew pilgrims and gifts from far away and held great wealth.[^whe-cartwright-temple-of-artemis-ephesus][^wikipedia-temple-of-artemis] Acts shows the craftsmen who made silver shrines of the goddess, afraid that “our business will fall into disrepute” if Paul's message spread (Acts 19:24-27).",
+        "Acts also shows the city's civic life: officials “of the province of Asia,” a city clerk, and disputes to be “settled in a legal assembly” (Acts 19:31, 35, 39). The Terrace Houses give a picture of how the rich lived, in homes around courtyards on the slope above the main street.[^wikipedia-ephesus]"
+      ],
+      "archaeology": [
+        "John Turtle Wood began searching for the temple of Artemis in 1863 and found its pavement in 1869.[^wikipedia-ephesus] Otto Benndorf restarted digging in 1895, and the Austrian Archaeological Institute, which he founded in 1898, has led the work for more than a century, with a pause from 2016 to 2018.[^wikipedia-ephesus]",
+        "The front of the Library of Celsus was put back up from its fallen pieces in the 1970s.[^wikipedia-library-of-celsus] Near the Basilica of St John, digging in 1954 found a Mycenaean burial ground of about 1500 to 1400 BC, the oldest sign of people at Ephesus.[^wikipedia-ephesus]"
+      ],
+      "visiting": [
+        "The ruins are an open archaeological site near Selçuk. Visitors walk the paved streets past the Library of Celsus to the Great Theatre, and can see the Terrace Houses.[^wikipedia-ephesus] In Selçuk stand the ruins of the Basilica of St John and the Isa Bey Mosque of 1375, and a lone column marks the temple of Artemis.[^wikipedia-selcuk][^wikipedia-temple-of-artemis]",
+        "The House of the Virgin Mary, about 7 km from Selçuk on the mountain called Bülbüldağı, is a place of pilgrimage that three popes have visited, though the church has never ruled on whether Mary lived there.[^wikipedia-house-of-the-virgin-mary]"
+      ]
+    },
+    "hover": {
+      "today": "Ruins near Selçuk, Turkey",
+      "events": "Paul's three years; Artemis riot"
+    },
+    "eras": {
+      "exodus": "Probably Apasa, capital of Arzawa",
+      "kingdom": "Ionian Greek city founded",
+      "divided-kingdom": "Greek port with Artemis' temple",
+      "exile": "Taken by Lydia, then Persia",
+      "return": "Persian rule; the Ionian revolt",
+      "jesus": "Capital of the Roman province Asia",
+      "early-church": "Paul's base for three years",
+      "after-the-bible": "Ruins near Selçuk, Turkey"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "2 km",
+          "label": "southwest of Selçuk",
+          "source": "wikipedia-selcuk"
+        },
+        {
+          "value": "38,151",
+          "label": "people in Selçuk, 2022",
+          "source": "wikipedia-selcuk"
+        },
+        {
+          "value": "~5 km",
+          "label": "the old harbour now lies inland",
+          "source": "wikipedia-ephesus"
+        }
+      ],
+      "size": [
+        {
+          "value": "415 ha",
+          "label": "inside the city walls",
+          "source": "wikipedia-ephesus"
+        },
+        {
+          "value": "34,000–225,000",
+          "label": "range of estimates for its people",
+          "source": "wikipedia-ephesus"
+        }
+      ],
+      "stood": [
+        {
+          "value": "~25,000",
+          "label": "seats in the Great Theatre",
+          "source": "wikipedia-ephesus"
+        },
+        {
+          "value": "~12,000",
+          "label": "scrolls the Library of Celsus may have held",
+          "source": "wikipedia-ephesus"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1869",
+          "label": "Wood finds the temple of Artemis",
+          "source": "wikipedia-ephesus"
+        },
+        {
+          "value": "1895",
+          "label": "the Austrian digs begin",
+          "source": "wikipedia-ephesus"
+        }
+      ]
+    },
+    "callouts": {
+      "setting": {
+        "kind": "did-you-know",
+        "text": "The port where Paul landed is now a marsh. The river silted up the bay so thoroughly that the old harbour lies about 5 km from the sea.[^wikipedia-ephesus]"
+      },
+      "size": {
+        "kind": "in-dispute",
+        "text": "Was Ephesus a city of a quarter of a million, or of about 50,000? Older estimates ran up to 225,000, while J. W. Hanson's work on the city's area and the density of Roman towns gives about 33,600 to 71,600.[^wikipedia-ephesus]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "The words “in Ephesus” are missing from Ephesians 1:1 in some of the earliest manuscripts, and the letter names no one in the church Paul knew so well. Many scholars think it was a circular letter for several churches in Asia.[^wikipedia-epistle-to-the-ephesians]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "Later writers told that the man who burned the temple of Artemis in 356 BC did it to make his name famous, and that the Ephesians tried to ban his name. Herostratus is remembered anyway.[^wikipedia-temple-of-artemis]"
+      },
+      "people": {
+        "kind": "in-dispute",
+        "text": "Pilgrims visit a house near Ephesus as Mary's last home, found in 1891 by following a nun's visions. Critics note the Ephesus tradition appears only in the 1100s, and early church writers placed Mary in Jerusalem.[^wikipedia-house-of-the-virgin-mary]"
+      }
+    }
+  }
 }
