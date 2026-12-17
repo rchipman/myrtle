@@ -10,7 +10,7 @@
     "text": "Καισάρεια",
     "translit": "Kaisareia"
   },
-  "aliases": ["Caesarea Maritima"],
+  "aliases": ["Caesarea Maritima", "Straton's Tower", "Qisarya"],
   "placeholder": "place-greco-roman-large",
   "summary": "Herod the Great's harbor city on the coast of Israel, the seat of Rome's governors. Cornelius lived here, Philip settled here and Paul was held here for two years.",
   "claims": [
@@ -23,11 +23,65 @@
       "text": "Paul was kept under guard at Caesarea for two years under Felix.",
       "certainty": "scripture",
       "refs": ["Acts 23:33-35", "Acts 24:27"]
+    },
+    {
+      "text": "Herod the Great built Caesarea and its harbor from about 22 to 10 BC and named it for Augustus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-caesarea-maritima", "wikipedia-herod-the-great"],
+      "section": "history"
+    },
+    {
+      "text": "Peter preached at the house of Cornelius in Caesarea, and the Holy Spirit fell on the Gentiles who heard him.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:34-45"],
+      "section": "events"
+    },
+    {
+      "text": "Paul appealed to Caesar before Festus at Caesarea.",
+      "certainty": "scripture",
+      "refs": ["Acts 25:11-12"],
+      "section": "events"
+    },
+    {
+      "text": "When the high aqueduct at Caesarea was first built is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-caesarea-maritima"],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "Herod's work",
+          "text": "The aqueduct was part of Herod's original building of the city.",
+          "sources": ["wikipedia-caesarea-maritima"]
+        },
+        {
+          "label": "Later, probably Flavian",
+          "text": "The building style and plaster of its first channel point to a date after Herod, probably in the late first century AD.",
+          "sources": ["wikipedia-caesarea-maritima"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 10:1", "Acts 23:33-35", "Acts 24:27"],
-    "people": ["cornelius", "philip-the-evangelist", "paul", "herod-the-great"]
+    "passages": [
+      "Acts 8:40",
+      "Acts 9:30",
+      "Acts 10:1-48",
+      "Acts 11:11",
+      "Acts 12:19-23",
+      "Acts 18:22",
+      "Acts 21:8-14",
+      "Acts 23:23-26:32"
+    ],
+    "people": [
+      "cornelius",
+      "philip-the-evangelist",
+      "paul",
+      "peter",
+      "herod-the-great",
+      "herod-agrippa-i",
+      "herod-agrippa-ii",
+      "pontius-pilate"
+    ]
   },
   "location": {
     "lat": 32.5,
@@ -35,5 +89,125 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Caesarea was the harbor city that Herod the Great built on the coast of Judea and named for the emperor Augustus. It became the seat of Rome's governors, Pontius Pilate among them.[^wikipedia-caesarea-maritima] In Acts it is where Peter preached to Cornelius, the first Gentile household to receive the Spirit, and where Paul was held for two years before he appealed to Caesar (Acts 10; Acts 24:27)."
+      ],
+      "today": [
+        "The ruins lie on Israel's Mediterranean coast, on the western edge of the Sharon plain. Since 2011 they have been part of Caesarea National Park.[^wikipedia-caesarea-maritima] The modern town of Caesarea was founded in 1952, one to two kilometers north of the old city, and Kibbutz Sdot Yam lies just to the south.[^wikipedia-caesarea-maritima]",
+        "For centuries before that the site held a small Arab fishing village called Qisarya, settled in 1880 by Muslim refugees from Bosnia. Its people left or were forced out in the 1948 war, and most of its houses were torn down.[^wikipedia-caesarea-maritima]"
+      ],
+      "size": [
+        "Caesarea was a city, not a town. It grew fast and became the largest city in Roman Judea, with an estimated 125,000 people living across about 3.7 square kilometers.[^wikipedia-caesarea-maritima] That figure is a modern estimate, not a count. By the time of the Crusades, the walled town had shrunk to less than a sixth of its Byzantine size.[^wikipedia-caesarea-maritima]"
+      ],
+      "setting": [
+        "Caesarea sits on a flat, open coast with no natural bay. Earlier there had been only a small Phoenician trading post called Straton's Tower.[^wikipedia-caesarea-maritima] To give ships a safe place to anchor, Herod had to build a harbor out into the open sea. Fresh water came from springs at the foot of Mount Carmel to the northeast, carried by long aqueducts.[^wikipedia-caesarea-maritima]",
+        "The coast has a hidden weakness. A fault line runs along it, and studies of the seabed show that a tsunami struck the area sometime in the first or second century AD.[^wikipedia-caesarea-maritima]"
+      ],
+      "rulers": [
+        "Straton's Tower began as a Phoenician post under the kings of Sidon. The Jewish ruler Alexander Jannaeus took it about 90 BC, and Rome took control in 63 BC.[^wikipedia-caesarea-maritima] Rome gave it to Herod in 30 BC. When Judea became a Roman province in AD 6, Caesarea replaced Jerusalem as its capital, and the governors lived here.[^wikipedia-caesarea-maritima]",
+        "Under Byzantium it was a provincial capital. Persia held it for a few years from 614, and Muslim armies took it in 640.[^wikipedia-caesarea-maritima] Crusaders, Saladin and the Mamluks fought over it until 1265, when the Mamluk sultan Baybars tore down the fortified town. Later the Ottomans and then the British ruled the area, until it became part of Israel in 1948.[^wikipedia-caesarea-maritima]"
+      ],
+      "history": [
+        "Herod built Caesarea from about 22 to 10 BC and named it for Caesar Augustus.[^wikipedia-caesarea-maritima][^wikipedia-herod-the-great] Josephus, the Jewish historian, described it in detail. Every five years it hosted great games, and it became Judea's center of government, trade and culture.[^wikipedia-caesarea-maritima]",
+        "Caesarea was a mixed city of Jews and Greeks, and tension between them ran high. According to Josephus, a clash at a synagogue in Caesarea helped spark the Jewish revolt against Rome in AD 66.[^wikipedia-caesarea-maritima][^wikipedia-first-jewish-roman-war] After the revolt the emperor Vespasian made the city a Roman colony.[^wikipedia-caesarea-maritima]",
+        "Caesarea then became a great Christian center. The scholar Origen lived and wrote there in the 200s, and the church built up one of the largest libraries of its day.[^wikipedia-origen][^wikipedia-library-of-caesarea] After the Muslim conquest it slowly declined, and after 1265 the ruins lay empty for centuries.[^wikipedia-caesarea-maritima]"
+      ],
+      "events": [
+        "Philip the evangelist preached his way up the coast “until he came to Caesarea” (Acts 8:40), and he later had a home there. After Saul's conversion, believers in Jerusalem “took him down to Caesarea and sent him off to Tarsus” (Acts 9:30).",
+        "Cornelius, a Roman centurion who feared God, lived in Caesarea (Acts 10:1-2). Peter came to his house and said, “I now truly understand that God does not show favoritism” (Acts 10:34). While Peter was still speaking, the Holy Spirit fell on the Gentiles who heard him (Acts 10:44-45).[^wikipedia-cornelius]",
+        "Herod Agrippa I died suddenly in Caesarea. Acts says that when the crowd shouted, “This is the voice of a god, not a man!” he did not give glory to God and was struck down (Acts 12:22-23).[^wikipedia-herod-agrippa-i] Years later Paul stayed with Philip, who “had four unmarried daughters who prophesied” (Acts 21:9), and the prophet Agabus warned Paul that he would be bound in Jerusalem (Acts 21:10-11).",
+        "After his arrest in Jerusalem, Paul was brought to Caesarea under guard and kept “in Herod’s Praetorium” (Acts 23:35). He spoke before the governor Felix, who left him in prison for two years (Acts 24:27).[^wikipedia-antonius-felix] Before the next governor, Festus, Paul declared, “I appeal to Caesar!” (Acts 25:11).[^wikipedia-porcius-festus] He then made his defense before King Agrippa II, and sailed from there for Rome."
+      ],
+      "people": [
+        "Herod the Great built the city, and his grandson Herod Agrippa I died there.[^wikipedia-herod-the-great][^wikipedia-herod-agrippa-i] Roman governors such as Pontius Pilate, Felix and Festus ruled Judea from Caesarea.[^wikipedia-caesarea-maritima][^wikipedia-pontius-pilate] Cornelius the centurion and Philip the evangelist both lived there.[^wikipedia-cornelius][^wikipedia-philip-the-evangelist]",
+        "Later, the scholar Origen wrote much of his work in Caesarea. One book was the Hexapla, which set six versions of the Old Testament side by side.[^wikipedia-origen] Eusebius, the first great church historian, was bishop there. The priest Pamphilus built up its famous library.[^wikipedia-library-of-caesarea]"
+      ],
+      "stood": [
+        "Herod's harbor, called Sebastos, was one of the great building feats of its age. Builders poured underwater concrete made with volcanic ash shipped from Italy to make two breakwaters, the southern one about 500 meters long.[^wikipedia-caesarea-maritima] Josephus said it was as large as Piraeus, the harbor of Athens. Today its broken breakwaters lie more than 5 meters underwater.[^wikipedia-caesarea-maritima]",
+        "Herod also built a temple to Roma and Augustus on a platform facing the harbor, a palace on a rocky point jutting into the sea, and a theater overlooking the Mediterranean.[^wikipedia-caesarea-maritima] There was a hippodrome for chariot races, markets, baths and wide streets. Later builders added a high aqueduct, and in Byzantine times an eight-sided church rose on the old temple's platform.[^wikipedia-caesarea-maritima]"
+      ],
+      "daily-life": [
+        "Caesarea lived on trade. It was mainly a commercial city, and its harbor linked Judea with the whole Mediterranean.[^wikipedia-caesarea-maritima] It was also Rome's base in the region, so soldiers, officials and the governor's staff were a large part of city life. The governor worked from a praetorium, an official headquarters, like the one where Paul was held (Acts 23:35).[^wikipedia-caesarea-maritima]",
+        "Jews, Greeks, Samaritans and later Christians all lived there, often uneasily side by side.[^wikipedia-caesarea-maritima] For fun, crowds filled the theater, the hippodrome and the games held every five years.[^wikipedia-caesarea-maritima]"
+      ],
+      "archaeology": [
+        "Large-scale digs began in the 1950s and 1960s and still go on, led mostly by American and Israeli teams.[^wikipedia-caesarea-maritima] They have uncovered the theater, the temple platform, the hippodrome, the aqueducts, a governor's praetorium, Byzantine mosaics, and the walls and moat of the Crusader town.[^wikipedia-caesarea-maritima]",
+        "The most famous find came in June 1961. An Italian team digging in the theater found a reused limestone block bearing the name of Pontius Pilate. It is the only inscription from Pilate's own lifetime that names him.[^wikipedia-pilate-stone] In 2015 divers found about 2,000 gold coins on the seabed, probably from the Fatimid period.[^wikipedia-caesarea-maritima]"
+      ],
+      "visiting": [
+        "Caesarea National Park takes in the Roman theater, Herod's palace by the sea, the hippodrome, the Crusader walls and moat, and the harbor.[^wikipedia-caesarea-maritima] The original Pilate Stone is in the Israel Museum in Jerusalem, and a replica stands in Caesarea.[^wikipedia-pilate-stone]",
+        "Parts of the high walls that King Louis IX of France built around the Crusader town in 1251 are still standing, along with its deep moat. Remains of the cathedral and a second church can also be seen.[^wikipedia-caesarea-maritima]"
+      ]
+    },
+    "hover": {
+      "today": "Caesarea National Park, Israel",
+      "events": "Cornelius believes; Paul held"
+    },
+    "eras": {
+      "jesus": "Herod's harbor; seat of governors",
+      "early-church": "Cornelius; Paul held two years",
+      "after-the-bible": "Ruins in Caesarea National Park"
+    },
+    "stats": {
+      "size": [
+        {
+          "value": "125,000",
+          "label": "estimated people at its height",
+          "source": "wikipedia-caesarea-maritima"
+        },
+        {
+          "value": "3.7 km²",
+          "label": "area of the Roman city",
+          "source": "wikipedia-caesarea-maritima"
+        }
+      ],
+      "stood": [
+        {
+          "value": "500 m",
+          "label": "length of the southern breakwater",
+          "source": "wikipedia-caesarea-maritima"
+        },
+        {
+          "value": "24,000 m³",
+          "label": "volcanic ash shipped from Italy",
+          "source": "wikipedia-caesarea-maritima"
+        }
+      ],
+      "events": [
+        {
+          "value": "2 years",
+          "label": "Paul held under Felix (Acts 24:27)",
+          "source": "wikipedia-antonius-felix"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "~2,000",
+          "label": "gold coins found by divers, 2015",
+          "source": "wikipedia-caesarea-maritima"
+        }
+      ]
+    },
+    "callouts": {
+      "archaeology": {
+        "kind": "look-closer",
+        "text": "The Pilate Stone was not found where it was first set up. It had been reused in the 300s as a step in a stairway behind the theater. Its damaged words dedicate a building, probably a temple, to the emperor Tiberius, and name Pilate as prefect of Judea.[^wikipedia-pilate-stone]"
+      },
+      "history": {
+        "kind": "in-dispute",
+        "text": "Ancient writers say the church library at Caesarea held more than 30,000 manuscripts, but no one can check that number. It was still known in the 500s, and it probably did not survive the Persian and Arab invasions of the 600s.[^wikipedia-library-of-caesarea]"
+      },
+      "stood": {
+        "kind": "in-dispute",
+        "text": "Who built the high aqueduct? Many once credited Herod. Studies of its first channel suggest it was built after his time, probably in the late first century AD, though the exact date is still debated.[^wikipedia-caesarea-maritima]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Josephus also tells of Agrippa's sudden death at games in Caesarea. His account differs in details from Acts, but both say he fell ill after accepting praise as a god.[^wikipedia-herod-agrippa-i]"
+      }
+    }
+  }
 }
