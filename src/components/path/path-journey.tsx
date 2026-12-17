@@ -547,6 +547,7 @@ export function PathJourney({
               music={hasMusic}
               sound={hasScene}
               draft={sound.draft}
+              playing={sound.started}
               className="size-11"
             />
           )

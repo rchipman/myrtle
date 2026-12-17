@@ -84,6 +84,7 @@ export function useBoardSound(sound: StopSound | undefined) {
     mix,
     setLevel,
     start,
+    started,
     /** The note's piece and whether it shows now. */
     note: named && { piece: named, shown: !!tune && mix.music > 0 },
     music: !!sound?.music,

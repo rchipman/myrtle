@@ -60,7 +60,10 @@ export function SoundMix({
   look,
   voice = true,
   heading = "Under the reading",
+  playing = true,
 }: {
+  /** Whether sound has begun: until then the button is not shown on. */
+  playing?: boolean;
   /** Whether there is a narrator to set (the Path board has none). */
   voice?: boolean;
   /** The menu's heading: what the sound plays under. */
@@ -85,7 +88,7 @@ export function SoundMix({
   // where each layer was before it was turned off
   const was = useRef<Mix>({ ...DEFAULT });
   useEdgeAware([id], { side: "above", align: end ? "end" : "center" });
-  const on = (music && mix.music > 0) || (sound && mix.sound > 0);
+  const on = playing && ((music && mix.music > 0) || (sound && mix.sound > 0));
   const shown = useSceneLook();
   const switches = LOOKS.filter(([k]) => look?.[k]);
   const artOff = useAiArt() === "off";
