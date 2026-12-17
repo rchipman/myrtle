@@ -69,7 +69,7 @@ export const instant = false;
 
 /**
  * One key idea read as a card, a page at a time (IdeaCardFlow): the opening
- * page, a page for each paragraph of the body and of "Go deeper", each with
+ * page, a page for each paragraph of the body and of "More to know", each with
  * its picture (content/art/ideas.json, else the idea's illustrated tiles,
  * else a placeholder) and the passages quoted beside it, a page of its
  * sources, then the idea's questions and the card to collect. X or Escape goes back to the book.
@@ -133,7 +133,7 @@ export default async function Page({
     )),
     ...prose.deeper.map((text, i) => (
       <IdeaPage key={`d${i}`} picture={picture(idea.body.length + i + 1)}>
-        {i === 0 && <p className="mb-2 type-kicker text-ink">Go deeper</p>}
+        {i === 0 && <p className="mb-2 type-kicker text-ink">More to know</p>}
         <div className="prose-myrtle">
           <p>{text}</p>
         </div>

@@ -346,25 +346,25 @@ function GoFurther({
       );
     return (
       <div className="space-y-(--space-8)">
-        {picture(pictures[0], true)}
-        {idea.whereToRead.length > 0 && (
-          <section aria-labelledby={h("where-to-read")}>
-            <h3 id={h("where-to-read")} className={head}>
-              Where to read
-            </h3>
-            <PassageReader refs={idea.whereToRead} open />
-          </section>
-        )}
         {idea.deeper.length > 0 && (
           <section aria-labelledby={h("deeper")}>
             <h3 id={h("deeper")} className={head}>
-              Go deeper
+              More to know
             </h3>
             <div className="prose-myrtle">
               {idea.deeper.map((_, i) => (
                 <p key={i}>{deeper(i)}</p>
               ))}
             </div>
+          </section>
+        )}
+        {picture(pictures[0])}
+        {idea.whereToRead.length > 0 && (
+          <section aria-labelledby={h("where-to-read")}>
+            <h3 id={h("where-to-read")} className={head}>
+              Read the passage
+            </h3>
+            <PassageReader refs={idea.whereToRead} open />
           </section>
         )}
         {picture(pictures[1])}
@@ -398,27 +398,29 @@ function GoFurther({
       >
         Go further
       </H>
-      {idea.whereToRead.length > 0 && (
-        <section aria-labelledby={h("where-to-read")} className="mt-5">
-          <Sub
-            id={h("where-to-read")}
-            className="mb-3 type-ui-heading text-ink"
-          >
-            Where to read
-          </Sub>
-          <PassageReader refs={idea.whereToRead} idPrefix={idPrefix} />
-        </section>
-      )}
-      {(idea.deeper.length > 0 || idea.claims.length > 0) && (
+      {(idea.deeper.length > 0 ||
+        idea.whereToRead.length > 0 ||
+        idea.claims.length > 0) && (
         <div className="mt-5 space-y-3">
           {idea.deeper.length > 0 && (
-            <Disclosure title="Go deeper" depth="deeper">
+            <Disclosure title="More to know" depth="deeper">
               <div className="prose-myrtle">
                 {idea.deeper.map((_, i) => (
                   <p key={i}>{deeper(i)}</p>
                 ))}
               </div>
             </Disclosure>
+          )}
+          {idea.whereToRead.length > 0 && (
+            <section aria-labelledby={h("where-to-read")} className="pt-2">
+              <Sub
+                id={h("where-to-read")}
+                className="mb-3 type-ui-heading text-ink"
+              >
+                Read the passage
+              </Sub>
+              <PassageReader refs={idea.whereToRead} idPrefix={idPrefix} />
+            </section>
           )}
           {idea.claims.length > 0 && (
             <Disclosure

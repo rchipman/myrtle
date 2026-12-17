@@ -1,6 +1,6 @@
 "use client";
 /**
- * For a reader who said they are new to the Bible, the "Go deeper" layer opens
+ * For a reader who said they are new to the Bible, the "More to know" layer opens
  * by default on each page they visit, so the background is there without a
  * click. Pages are prerendered the same for everyone, so this runs after
  * hydration and only opens layers; the reader can still close any of them.
