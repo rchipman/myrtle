@@ -28,6 +28,54 @@
       "text": "Jeroboam reigned twenty-two years.",
       "certainty": "scripture",
       "refs": ["1Kgs 14:20"]
+    },
+    {
+      "text": "Jeroboam was an Ephraimite from Zeredah, whose mother was a widow named Zeruah, and Solomon put him in charge of the labor force of the house of Joseph.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 11:26-28"],
+      "section": "family"
+    },
+    {
+      "text": "Solomon sought to kill Jeroboam, and he fled to Egypt until Solomon died.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 11:40"],
+      "section": "story"
+    },
+    {
+      "text": "When Rehoboam answered the people harshly, Israel went home and made Jeroboam king.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:13-20"],
+      "section": "story"
+    },
+    {
+      "text": "Jeroboam built Shechem and Penuel, appointed priests who were not Levites, and held a feast on the fifteenth day of the eighth month.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:25", "1Kgs 12:31-33"],
+      "section": "role"
+    },
+    {
+      "text": "His son Abijah died, and Ahijah foretold the end of Jeroboam's house.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 14:1-18"],
+      "section": "end"
+    },
+    {
+      "text": "Some scholars question whether Jeroboam I existed, suggesting he may be a retrojection of Jeroboam II.",
+      "certainty": "debated",
+      "sources": ["wikipedia-jeroboam", "wikipedia-jeroboam-ii"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A later invention",
+          "text": "Thomas Römer has argued that Jeroboam I may not have existed and that the editors of Kings transferred the reign of Jeroboam II to Jeroboam I.",
+          "sources": ["wikipedia-jeroboam-ii"]
+        },
+        {
+          "label": "Unlikely",
+          "text": "Lester L. Grabbe finds this theory unlikely, and there is no consensus.",
+          "sources": ["wikipedia-jeroboam-ii", "wikipedia-jeroboam"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -35,5 +83,86 @@
     "people": ["solomon", "ahijah", "rehoboam"],
     "places": ["bethel", "dan", "shechem", "egypt", "tirzah"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jeroboam son of Nebat was the first king of the northern kingdom of Israel, after ten tribes broke away from Rehoboam. Solomon had given him a post over forced labor, and a prophet had told him he would rule. Kings remembers him for the two golden calves he set up at Bethel and Dan, and again and again calls his deed 'the sin of Jeroboam.'[^wikipedia-jeroboam]"
+      ],
+      "when-where": [
+        "Jeroboam lived in the generation after Solomon, about the late tenth century BC. Scholars place his reign of twenty-two years in about 922 to 901 BC or 931 to 910 BC.[^wikipedia-jeroboam]",
+        "His story begins in Jerusalem, where he served Solomon, runs through Egypt, where he took refuge, and then moves to Shechem, where Israel made him king. After that he built up Shechem and Penuel and set up shrines at Bethel and Dan (1 Kings 12:25-29), and he lived at Tirzah (1 Kings 14:17)."
+      ],
+      "family": [
+        "“Jeroboam son of Nebat was an Ephraimite from Zeredah whose mother was a widow named Zeruah” (1 Kings 11:26). He was a servant of Solomon.",
+        "His son Abijah died young, and another son, Nadab, became king after him (1 Kings 14:17, 14:20). Jeroboam's wife is not named in Kings.[^wikipedia-jeroboam]"
+      ],
+      "role": [
+        "Solomon saw that Jeroboam was “industrious” and “put him in charge of the whole labor force of the house of Joseph” (1 Kings 11:28). That put him over the very tribes who were most unhappy with the work.",
+        "As king, Jeroboam built Shechem in the hill country of Ephraim and lived there, and then built Penuel (1 Kings 12:25). He also set up the golden calves at Bethel and Dan, built shrines on the high places, and “appointed from every class of people priests who were not Levites” (1 Kings 12:31). He held a feast on “the fifteenth day of the eighth month, like the feast that was in Judah” (1 Kings 12:32).[^wikipedia-jeroboam]"
+      ],
+      "story": [
+        "The prophet Ahijah the Shilonite met Jeroboam on the road. He tore his new cloak “into twelve pieces” and said, “Take ten pieces for yourself,” promising him ten tribes (1 Kings 11:29-31). The LORD said it was because Solomon's household had turned to other gods, and offered Jeroboam a lasting dynasty if he would walk in God's ways (1 Kings 11:33-38).",
+        "Solomon “sought to kill Jeroboam,” so Jeroboam fled to Egypt and stayed there until Solomon died (1 Kings 11:40). When Rehoboam went to Shechem to be made king, the people sent for Jeroboam and asked Rehoboam to lighten “the heavy yoke.” Rehoboam answered “harshly”: “I will add to your yoke.” Israel went home, and “made him king over all Israel” (1 Kings 12:3-4, 12:13-14, 12:20).",
+        "Then Jeroboam feared the pilgrims who would go up to Jerusalem to sacrifice. He said in his heart, “Now the kingdom might revert to the house of David” (1 Kings 12:26). So he made two golden calves and said, “Going up to Jerusalem is too much for you. Here, O Israel, are your gods, who brought you up out of the land of Egypt” (1 Kings 12:28). “One calf he set up in Bethel, and the other in Dan” (1 Kings 12:29).",
+        "Later his son Abijah became ill. Jeroboam sent his wife in disguise to Ahijah, who was blind with age but knew her at once: “Come in, wife of Jeroboam! Why are you disguised?” (1 Kings 14:6). Ahijah told her that the LORD would cut off the house of Jeroboam, and that “when your feet enter the city, the child will die” (1 Kings 14:12)."
+      ],
+      "words": [
+        "Jeroboam's own recorded words are few. The most important are spoken to the people when he sets up the calves: “Here, O Israel, are your gods, who brought you up out of the land of Egypt” (1 Kings 12:28).",
+        "These words echo what Aaron's people said at Sinai, a likeness that Kings leaves for the reader to notice."
+      ],
+      "character": [
+        "Kings does not tell us much about Jeroboam's inner life, except what he said in his heart: he feared that the people would go back to Rehoboam and “kill me” (1 Kings 12:27). His politics came from fear more than faith.",
+        "He was capable and energetic. Solomon noticed that he was “a mighty man of valor” (1 Kings 11:28), and he built up a new capital and a new state. But after the prophet had warned him, “Jeroboam did not repent of his evil ways” (1 Kings 13:33).[^wikipedia-jeroboam]"
+      ],
+      "end": [
+        "Jeroboam reigned “twenty-two years,” and “rested with his fathers, and his son Nadab reigned in his place” (1 Kings 14:20). The first dynasty of the north did not last: Ahijah had said that the LORD would raise up a king who would cut off the house of Jeroboam (1 Kings 14:14).",
+        "Chronicles tells of a great battle between Jeroboam and Abijah of Judah, which Jeroboam lost.[^wikipedia-jeroboam]"
+      ],
+      "later": [
+        "Writers of Kings use Jeroboam as a measure. Later kings of Israel are judged because they “did not turn away from all the sins that Jeroboam son of Nebat had caused Israel to commit” (2 Kings 14:24, about Jeroboam II). Centuries later King Josiah “pulled down the altar at Bethel, the high place set up by Jeroboam son of Nebat, who had caused Israel to sin” (2 Kings 23:15).",
+        "Rabbinic writers told many stories about him, and some of them tried to explain why a prophet like Ahijah had been sent to such a man.[^wikipedia-jeroboam]"
+      ],
+      "outside": [
+        "Jeroboam is not named in any inscription from his own time, and the main source is the Bible. Some scholars have questioned whether he existed and think he may be a reflection of the later king Jeroboam II, though there is no consensus.[^wikipedia-jeroboam]",
+        "The later Jeroboam is the one with the evidence: a seal found at Megiddo reads 'Belonging to Shema, servant of Jeroboam,' which is usually linked to Jeroboam II.[^wikipedia-jeroboam-ii]"
+      ],
+      "questions": [
+        "Jeroboam set up the calves because he was afraid. How can fear lead someone to make a bad choice look like a good plan?",
+        "Ahijah's torn cloak turned out to be a promise. Why do you think Kings has the LORD offer Jeroboam a lasting house, if only he would follow?",
+        "Kings says Jeroboam “caused Israel to sin.” Can one leader's decision change what a whole people does?"
+      ]
+    },
+    "hover": {
+      "role": "First king of the northern tribes",
+      "when-where": "Israel, about 931 to 901 BC",
+      "story": "Set up golden calves"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "22",
+          "label": "years as king of Israel",
+          "source": "wikipedia-jeroboam"
+        }
+      ],
+      "story": [
+        {
+          "value": "10",
+          "label": "tribes Ahijah's cloak promised him",
+          "source": "wikipedia-jeroboam"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "Jeroboam kept a feast on the fifteenth day of the eighth month, a month 'of his own choosing,' a copy of the Jerusalem festival a month later than Judah's.[^wikipedia-jeroboam]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did Jeroboam I really exist, or is he a reflection of Jeroboam II? Some scholars say so, though others find that unlikely.[^wikipedia-jeroboam]"
+      }
+    }
+  }
 }

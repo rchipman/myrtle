@@ -48,6 +48,54 @@
       "text": "Hezekiah ruled about 716 to 687 BC, though his dates are debated.",
       "certainty": "consensus",
       "sources": ["wikipedia-hezekiah"]
+    },
+    {
+      "text": "Hezekiah was the son of Ahaz and Abi, daughter of Zechariah, and succeeded to the throne at twenty-five.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:1-2"],
+      "section": "family"
+    },
+    {
+      "text": "Sennacherib captured the fortified cities of Judah, and Hezekiah paid three hundred talents of silver and thirty of gold, stripping the temple doors.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:13-16"],
+      "section": "story"
+    },
+    {
+      "text": "The angel of the LORD struck down 185,000 men in the Assyrian camp, and Sennacherib withdrew to Nineveh.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:35-36"],
+      "section": "story"
+    },
+    {
+      "text": "Hezekiah showed Babylon's envoys all his treasures, and Isaiah told him it would all be carried off to Babylon.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 20:12-18"],
+      "section": "end"
+    },
+    {
+      "text": "A bulla found in Jerusalem reads 'Belonging to Hezekiah [son of] Ahaz king of Judah', and the Siloam Tunnel inscription records the meeting of its two digging teams.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hezekiah"],
+      "section": "outside"
+    },
+    {
+      "text": "How did Sennacherib's campaign end?",
+      "certainty": "debated",
+      "sources": ["wikipedia-hezekiah", "wikipedia-sennacheribs-annals"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A miraculous withdrawal",
+          "text": "Kings says an angel killed 185,000 Assyrians in the night, and a plague has been suggested as the cause. Sennacherib does not mention the loss, which Jack Finegan thinks is not surprising in a boasting inscription.",
+          "sources": ["wikipedia-hezekiah"]
+        },
+        {
+          "label": "A tribute that ended the siege",
+          "text": "Sennacherib's prism says he shut Hezekiah up like a bird in a cage and received tribute, which suggests Hezekiah stayed on his throne as a vassal.",
+          "sources": ["wikipedia-hezekiah", "wikipedia-sennacheribs-annals"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -63,5 +111,89 @@
     "places": ["jerusalem", "lachish", "gihon", "pool-of-siloam"]
   },
   "status": "draft",
-  "portrait": "sketch-hezekiah"
+  "portrait": "sketch-hezekiah",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Hezekiah was king of Judah for twenty-nine years and is remembered as a king who trusted in the LORD. He cleared away the shrines and idols, refused to go on serving Assyria, and prayed when Sennacherib's army stood at Jerusalem. He is one of the best-documented people in the Old Testament, because Assyrian inscriptions and objects found in Jerusalem tell of him as well.[^wikipedia-hezekiah]"
+      ],
+      "when-where": [
+        "Hezekiah was born about 741 BC and became sole ruler of Judah about 716 or 715 BC, though scholars date his reign differently, with the start placed anywhere from the late 720s to 715.[^wikipedia-hezekiah] Second Kings says he was twenty-five when he became king and “reigned in Jerusalem twenty-nine years” (2 Kings 18:2).",
+        "His world was ruled by Assyria. He saw the northern kingdom of Israel fall to Assyria when “the king of Assyria captured Samaria and carried away the Israelites to Assyria” (2 Kings 17:6), and he later faced Sennacherib's invasion of Judah in 701 BC.[^wikipedia-hezekiah]"
+      ],
+      "family": [
+        "Hezekiah was the son of King Ahaz. His mother's name was Abi, “the daughter of Zechariah” (2 Kings 18:2). Second Chronicles calls her Abijah (2 Chronicles 29:1).",
+        "He married Hephzibah and was succeeded by their son Manasseh (2 Kings 21:1). Manasseh “did evil in the sight of the LORD” (2 Kings 21:2), which makes a sharp contrast with his father.[^wikipedia-hezekiah]"
+      ],
+      "role": [
+        "Hezekiah is the reforming king. “He removed the high places, shattered the sacred pillars, and cut down the Asherah poles” (2 Kings 18:4). He also destroyed the bronze snake Moses had made, called Nehushtan, because the Israelites had been burning incense to it.",
+        "Second Chronicles adds that in the first month of his first year he “opened and repaired the doors of the house of the LORD” (2 Chronicles 29:3), and that he invited Israel and Judah to keep the Passover in Jerusalem (2 Chronicles 30:1). Some scholars link the cleansing of the shrines to his wish to gather worship, and the temple's resources, in Jerusalem.[^wikipedia-hezekiah]",
+        "He also rebelled against Assyria. He prepared Jerusalem for a siege by strengthening its walls and towers and by having a tunnel cut to bring water into the city from the Gihon spring.[^wikipedia-hezekiah]"
+      ],
+      "story": [
+        "Second Kings tells of Hezekiah in three scenes: a siege, an illness and a visit. In the fourteenth year of his reign, “Sennacherib king of Assyria attacked and captured all the fortified cities of Judah” (2 Kings 18:13). Hezekiah sent to him at Lachish, “I have done wrong; withdraw from me, and I will pay whatever you demand from me,” and paid three hundred talents of silver and thirty of gold, stripping the temple doors (2 Kings 18:14-16).",
+        "Sennacherib still sent his field commander, the Rabshakeh, to Jerusalem. He asked, “What is the basis of this confidence of yours?” and mocked Judah's trust in Egypt and in the LORD (2 Kings 18:19-22). Hezekiah “received the letter from the messengers, read it, and went up to the house of the LORD and spread it out before the LORD” (2 Kings 19:14). He prayed for rescue, “so that all the kingdoms of the earth may know that You alone, O LORD, are God” (2 Kings 19:19).",
+        "That night “the angel of the LORD went out and struck down 185,000 men in the camp of the Assyrians,” and Sennacherib went home to Nineveh (2 Kings 19:35-36). Sennacherib was later killed by his own sons while worshiping in the temple of his god (2 Kings 19:37).",
+        "In those days Hezekiah “became mortally ill,” and Isaiah told him to put his house in order. Hezekiah “turned his face to the wall and prayed,” and wept, and the LORD sent Isaiah back with a promise: “I will add fifteen years to your life” (2 Kings 20:1-6). Isaiah had a poultice of figs applied, and the LORD made the shadow go back ten steps on the stairway of Ahaz as a sign (2 Kings 20:7-11).",
+        "Afterward Merodach-baladan of Babylon sent letters and a gift, and Hezekiah showed the envoys everything in his treasure house and armory (2 Kings 20:12-13)."
+      ],
+      "words": [
+        "Hezekiah's recorded words are mostly prayer. When he was sick he said, “Please, O LORD, remember how I have walked before You faithfully and with wholehearted devotion” (2 Kings 20:3). Before the Assyrian threat he prayed, “O LORD, God of Israel, enthroned between the cherubim, You alone are God over all the kingdoms of the earth” (2 Kings 19:15).",
+        "His last words in Kings are his answer to Isaiah's warning about Babylon: “The word of the LORD that you have spoken is good.” The writer adds what he was thinking: “Will there not at least be peace and security in my lifetime?” (2 Kings 20:19)."
+      ],
+      "character": [
+        "Kings gives Hezekiah some of the highest praise of any king: “Hezekiah trusted in the LORD, the God of Israel. No king of Judah was like him, either before him or after him” (2 Kings 18:5). He “did what was right in the eyes of the LORD, just as his father David had done” (2 Kings 18:3).",
+        "The same account shows his weaker moments. He gave Sennacherib the temple silver and gold, admitting “I have done wrong,” and he opened all his storehouses to Babylon's envoys. His reply to Isaiah's warning shows a king willing to settle for peace in his own day."
+      ],
+      "end": [
+        "Hezekiah “rested with his fathers, and his son Manasseh reigned in his place” (2 Kings 20:21). The usual count puts his death in about 687 BC, at age fifty-four.[^wikipedia-hezekiah] Kings sums up his reign as his “might and how he constructed the pool and the tunnel to bring water into the city” (2 Kings 20:20).",
+        "Isaiah's warning came true after Hezekiah's time. Judah's later kings would see the treasures of the palace taken to Babylon, as Isaiah had said (2 Kings 20:17)."
+      ],
+      "later": [
+        "Hezekiah is named in the family line of Jesus in Matthew's Gospel.[^wikipedia-hezekiah] His story was also told again in Isaiah, where chapter 36 repeats the account of Sennacherib's attack: “In the fourteenth year of Hezekiah’s reign, Sennacherib king of Assyria attacked and captured all the fortified cities of Judah” (Isaiah 36:1).",
+        "The Greek historian Herodotus tells a version of the story in which mice overran the Assyrian camp.[^wikipedia-hezekiah]"
+      ],
+      "outside": [
+        "Few people in the Bible are so well known from outside it. An Assyrian inscription, the Sennacherib prism, tells of the siege from the other side: 'As to Hezekiah, the Jew, he did not submit to my yoke,' and Sennacherib says he shut Hezekiah up in Jerusalem 'like a bird in a cage.'[^wikipedia-hezekiah][^wikipedia-sennacheribs-annals]",
+        "In 2015 Eilat Mazar found a clay seal impression reading 'Belonging to Hezekiah [son of] Ahaz king of Judah.' The Siloam Tunnel is 533 meters of rock cut from two ends, and an inscription there records where the diggers met. Storage jars stamped with a royal seal are found across Judah in his reign.[^wikipedia-hezekiah] The Assyrian king's palace at Nineveh had carved reliefs showing the capture of Lachish.[^wikipedia-hezekiah]",
+        "The sources differ on the ending. Sennacherib never claims to have taken Jerusalem, but he reports 800 talents of silver in tribute, against Kings' 300, and says nothing of the army's loss.[^wikipedia-hezekiah]"
+      ],
+      "questions": [
+        "Hezekiah spread Sennacherib's letter out before the LORD. What do you do with a threat that you cannot fix yourself?",
+        "He broke up the bronze snake Moses made, because people had made it an idol. Can something good be turned into a problem?",
+        "Hezekiah was content that there would be peace in his own lifetime. Is that a wise or a short-sighted thing to be glad about?"
+      ]
+    },
+    "hover": {
+      "role": "Reforming king of Judah",
+      "when-where": "Judah, about 716 to 687 BC",
+      "story": "Prayed over Sennacherib's letter"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "185,000",
+          "label": "Assyrians struck down in a night",
+          "source": "wikipedia-hezekiah"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "29",
+          "label": "years reigning in Jerusalem",
+          "source": "wikipedia-hezekiah"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "The Siloam Tunnel is 533 meters long, cut through solid rock by two teams digging from opposite ends until they met.[^wikipedia-hezekiah]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did the angel really strike down the Assyrian army? Sennacherib's own account does not say so, though it does not claim he took Jerusalem either.[^wikipedia-hezekiah]"
+      }
+    }
+  }
 }
