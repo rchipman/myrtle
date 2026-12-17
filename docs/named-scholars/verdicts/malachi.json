@@ -32,21 +32,33 @@
     "names": ["Wesley"],
     "verdict": "fixed",
     "sources": ["wikipedia-hark-the-herald-angels-sing"],
-    "note": "Added footnote to the hymn page: Charles Wesley 1739 'Hymn for Christmas-Day'; lyric 'Hail the Sun of Righteousness! ... Ris'n with Healing in his Wings'; note that the line refers to Malachi 4:2."
+    "note": "Added footnote to the hymn page: Charles Wesley 1739 'Hymn for Christmas-Day'; lyric 'Hail the Sun of Righteousness! ... Ris'n with Healing in his Wings'; note that the line refers to Malachi 4:2.",
+    "verified": {
+      "ok": true,
+      "note": "Opened Wikipedia Hark! The Herald Angels Sing: Charles Wesley, 'Hymn for Christmas-Day' in Hymns and Sacred Poems 1739; footnote says the Sun of Righteousness line refers to Malachi 4:2. Line (Wesley 1739, Sun of Righteousness, healing in his wings, from 4:2) matches."
+    }
   },
   "content/books/malachi/ideas/i-have-loved-you.json#161e50e387": {
     "sentence": "Calvin also read it as a choice made by grace, not because Israel deserved it.",
     "names": ["Calvin"],
     "verdict": "fixed",
     "sources": ["calvin-malachi-1-2"],
-    "note": "Was 'Calvin followed him [Paul]'; Calvin's lecture on 1:2 does not cite Romans 9, so now 'Calvin also read it as a choice made by grace'. Page: 'not on the ground of merit or of any worthiness'."
+    "note": "Was 'Calvin followed him [Paul]'; Calvin's lecture on 1:2 does not cite Romans 9, so now 'Calvin also read it as a choice made by grace'. Page: 'not on the ground of merit or of any worthiness'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened CCEL Calvin on Malachi 1:2: God preferred the Jews 'not on the ground of merit or of any worthiness, but because it had so pleased him', gratuitous adoption; he does not cite Romans 9 here, and the line no longer says he did. Matches."
+    }
   },
   "content/books/malachi/ideas/i-have-loved-you.json#411fbd9b4e": {
     "sentence": "The scholar Carl Cornill called the style \"casuistic-dialectic\", closer to a teacher in a school than to the poetry of earlier prophets.",
     "names": ["Cornill"],
     "verdict": "fixed",
     "sources": ["je-malachi-book"],
-    "note": "Added JE footnote: 'it approaches the teaching method of the schools; Cornill speaks of it as \"casuistic-dialectic\"'; JE also calls the book more prosaic than the other prophets."
+    "note": "Added JE footnote: 'it approaches the teaching method of the schools; Cornill speaks of it as \"casuistic-dialectic\"'; JE also calls the book more prosaic than the other prophets.",
+    "verified": {
+      "ok": true,
+      "note": "Opened je-malachi-book: 'it approaches the teaching method of the schools; Cornill speaks of it as casuistic-dialectic'; 'style more prosaic than that of any of the other prophetical books'. Page says only 'Cornill'; the first name Carl is not on it (correct but unsourced). Line otherwise matches."
+    }
   },
   "content/books/malachi/ideas/i-have-loved-you.json#c8c6bbfead": {
     "sentence": "John Calvin read the verse as God's free choice of Israel, \"not on the ground of merit or of any worthiness\".",
@@ -123,14 +135,22 @@
     "names": ["Rashi"],
     "verdict": "fixed",
     "sources": ["rashi-on-malachi"],
-    "note": "Dropped 'and the Targum' (position cites only Rashi; Targum 1:11 speaks of prayer only). Rashi 1:11 backs prayers and study of the Temple-service laws anywhere."
+    "note": "Dropped 'and the Targum' (position cites only Rashi; Targum 1:11 speaks of prayer only). Rashi 1:11 backs prayers and study of the Temple-service laws anywhere.",
+    "verified": {
+      "ok": true,
+      "note": "Sefaria page rashi-on-malachi shows no commentary to WebFetch (JS shell); Sefaria API for Rashi on Malachi 1.11 (Judaica Press) says 'Torah scholars engaged in the laws of the Temple service everywhere' and 'every prayer of Israel that they pray anywhere is to Me as a pure oblation'. Passes via the same site's API text; the source URL could point at 1.11."
+    }
   },
   "content/books/malachi/reception.json#2f05c2d50a": {
     "sentence": "In The City of God, Augustine reads Malachi 3 as a picture of the last judgment, and notes that some identify Malachi with Ezra.",
     "names": ["Augustine"],
     "verdict": "fixed",
     "sources": ["augustine-city-of-god-20"],
-    "note": "Was 'identifies Malachi with Ezra'; ch. 25 says Malachi 'is by some identified with Ezra', citing Jerome, so now 'notes that some identify'. Last-judgment reading is ch. 25."
+    "note": "Was 'identifies Malachi with Ezra'; ch. 25 says Malachi 'is by some identified with Ezra', citing Jerome, so now 'notes that some identify'. Last-judgment reading is ch. 25.",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent City of God 20 (ch. 25): Malachi 3:1-6 read as last-judgment purifying/refiner's fire; Malachi 'is by some identified with Ezra', Jerome reporting it as the Hebrew view. 'Notes that some identify' matches."
+    }
   },
   "content/books/malachi/reception.json#4b854a9073": {
     "sentence": "Calvin's lectures on Malachi read 1:2-3 as God's free choice of Israel, not a reward.",
@@ -144,7 +164,11 @@
     "names": ["Owen"],
     "verdict": "fixed",
     "sources": ["calvin-zechariah-malachi"],
-    "note": "Was '(Calvin Translation Society)', not on the cited page; the CCEL text's title page says 'now first translated ... by the Rev. John Owen'."
+    "note": "Was '(Calvin Translation Society)', not on the cited page; the CCEL text's title page says 'now first translated ... by the Rev. John Owen'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened CCEL calcom30 text: title page reads 'NOW FIRST TRANSLATED FROM THE ORIGINAL LATIN, BY THE REV. JOHN OWEN'. Where-field 'trans. John Owen' matches."
+    }
   },
   "content/books/malachi/reception.json#687e7007bb": {
     "sentence": "Rashi",

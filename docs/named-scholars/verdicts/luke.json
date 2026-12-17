@@ -130,7 +130,11 @@
     "names": ["Irenaeus"],
     "verdict": "fixed",
     "sources": ["irenaeus-against-heresies-3-1", "john-wikipedia-irenaeus"],
-    "note": "Sentence unchanged; no cited page said 'a bishop in Gaul', so added Wikipedia Irenaeus (chosen as Bishop of Lugdunum, now Lyon). Against Heresies 3.1.1 (New Advent) names Matthew, Mark, Luke and John and says 'Luke also, the companion of Paul, recorded in a book the Gospel preached by him'."
+    "note": "Sentence unchanged; no cited page said 'a bishop in Gaul', so added Wikipedia Irenaeus (chosen as Bishop of Lugdunum, now Lyon). Against Heresies 3.1.1 (New Advent) names Matthew, Mark, Luke and John and says 'Luke also, the companion of Paul, recorded in a book the Gospel preached by him'.",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent AH 3.1.1: 'Luke also, the companion of Paul, recorded in a book the Gospel preached by him', with Matthew, Mark, John named; Wikipedia Irenaeus: chosen as Bishop of Lugdunum (Lyon), returning to Gaul. Matches."
+    }
   },
   "content/books/luke/reception.json#466f820174": {
     "sentence": "Ambrose, bishop of Milan in the late 300s, wrote a Latin commentary on this Gospel, the Expositio evangelii secundum Lucam, or Commentary on the Gospel according to Luke.",

@@ -15,7 +15,11 @@
       "je-lamentations",
       "wikipedia-book-of-lamentations"
     ],
-    "note": "Sentence unchanged; je-kinah only cites Budde, so added je-lamentations (credits Budde with the name Kinah-verse) and Wikipedia Book of Lamentations (qinah rhythm of three stresses followed by two). Wikipedia Karl Budde gives the 1882 treatise on the qinah meter."
+    "note": "Sentence unchanged; je-kinah only cites Budde, so added je-lamentations (credits Budde with the name Kinah-verse) and Wikipedia Book of Lamentations (qinah rhythm of three stresses followed by two). Wikipedia Karl Budde gives the 1882 treatise on the qinah meter.",
+    "verified": {
+      "ok": true,
+      "note": "Opened all three. JE Lamentations: verse 'which Budde called the Kinah-verse'; Wikipedia Lamentations: 'qinah rhythm of three stresses followed by two'; Wikipedia Karl Budde: 1882 work Das hebraische Klaglied discusses the qinah meter. Year and naming come from two different pages, but they combine without conflict."
+    }
   },
   "content/books/lamentations/ideas/an-alphabet-of-tears.json#f7616be63c": {
     "sentence": "The German scholar Karl Budde named the pattern in 1882.",
@@ -183,7 +187,11 @@
     "names": ["Löhr", "Hirsch"],
     "verdict": "fixed",
     "sources": ["je-lamentations"],
-    "note": "Was Max Lohr alone; the JE 'Critical View' section (not one man wrote it; ch. iii of still later origin) is signed jointly E. G. H. and M. Lo. Now names Emil Hirsch and Max Lohr."
+    "note": "Was Max Lohr alone; the JE 'Critical View' section (not one man wrote it; ch. iii of still later origin) is signed jointly E. G. H. and M. Lo. Now names Emil Hirsch and Max Lohr.",
+    "verified": {
+      "ok": true,
+      "note": "Opened je-lamentations: byline Emil G. Hirsch, Max Lohr, Solomon Schechter; Critical View closes with initials 'E. G. H. M. Lo.'; says 'highly improbable that Lamentations was composed by any one man', several contributors, chapters dated to different periods. Line matches."
+    }
   },
   "content/books/lamentations/reception.json#d0a03c0607": {
     "sentence": "Jerome translated the Hebrew Bible into Latin between about 390 and 405.",
@@ -197,7 +205,11 @@
     "names": ["Löhr", "Hirsch"],
     "verdict": "fixed",
     "sources": ["je-lamentations", "wikipedia-book-of-lamentations"],
-    "note": "Was 'Lohr placed chapter 3 later'; the JE section is signed by Hirsch and Lohr together, 'iii. seems to be of still later origin'. Wikipedia: most scholars date it shortly after 586 BCE, probably among Judeans who remained in the land."
+    "note": "Was 'Lohr placed chapter 3 later'; the JE section is signed by Hirsch and Lohr together, 'iii. seems to be of still later origin'. Wikipedia: most scholars date it shortly after 586 BCE, probably among Judeans who remained in the land.",
+    "verified": {
+      "ok": true,
+      "note": "Opened je-lamentations: 'iii. seems to be of still later origin' in the Hirsch/Lohr signed section; Wikipedia Lamentations: most scholars agree composed shortly after Jerusalem's fall in 586 BCE, poems probably originated with Judeans who remained in the land. Matches."
+    }
   },
   "content/books/lamentations/reception.json#daa1fca9bb": {
     "sentence": "Karl Budde",

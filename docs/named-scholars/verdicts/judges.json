@@ -11,7 +11,11 @@
     "names": ["Noth", "Cross"],
     "verdict": "fixed",
     "sources": ["wikipedia-book-of-judges", "wikipedia-deuteronomist"],
-    "note": "Sentence unchanged; added wikipedia-deuteronomist to the position, since Book of Judges gives Noth's exilic 6th-c. date and Cross's Josiah edition, and the Deuteronomist page says Cross's first version was written in the late 7th century BCE."
+    "note": "Sentence unchanged; added wikipedia-deuteronomist to the position, since Book of Judges gives Noth's exilic 6th-c. date and Cross's Josiah edition, and the Deuteronomist page says Cross's first version was written in the late 7th century BCE.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-book-of-judges: 'Noth maintained that the history was written in the early Exilic period (6th century BCE)'; Cross 'later proposed an early version composed in Jerusalem in Josiah's time (late 7th century BCE)'. Deuteronomist page: Cross's first version late 7th c. Sentence matches; no error added."
+    }
   },
   "content/books/judges/ideas/a-nazirite-from-the-womb.json#9c6a3624f2": {
     "sentence": "Many scholars today compare him to Near Eastern folk heroes like Enkidu and Heracles, and Jack Sasson calls him a comic hero.",
@@ -95,7 +99,11 @@
     "names": ["Exum"],
     "verdict": "fixed",
     "sources": ["wikipedia-delilah"],
-    "note": "Was 'calls the arguments about her people inconclusive' with no source. Wikipedia Delilah: Exum writes that the arguments that Delilah was a Philistine are inconclusive. Now says that and cites the page."
+    "note": "Was 'calls the arguments about her people inconclusive' with no source. Wikipedia Delilah: Exum writes that the arguments that Delilah was a Philistine are inconclusive. Now says that and cites the page.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-delilah: 'Exum writes that the arguments that Delilah was a Philistine are inconclusive.' Line says the same."
+    }
   },
   "content/books/judges/ideas/shibboleth.json#1ebf9e13bb": {
     "sentence": "Speiser thought the word began with a sound Ephraimites could not say; Ronald Hendel thought they heard the Gileadite sound as an s and copied it.",
@@ -249,7 +257,11 @@
     "names": ["Noth"],
     "verdict": "fixed",
     "sources": ["wikipedia-deuteronomist", "wikipedia-book-of-judges"],
-    "note": "Was 'shaped by later editors', which is Cross's later view, not Noth's (Noth held a single 6th-century author). Now 'written during the exile'. Deuteronomist page: term coined 1943 by Noth; Book of Judges: Noth's thesis that Deuteronomy to Kings is one work, written in the early exile."
+    "note": "Was 'shaped by later editors', which is Cross's later view, not Noth's (Noth held a single 6th-century author). Now 'written during the exile'. Deuteronomist page: term coined 1943 by Noth; Book of Judges: Noth's thesis that Deuteronomy to Kings is one work, written in the early exile.",
+    "verified": {
+      "ok": true,
+      "note": "Opened wikipedia-deuteronomist: term coined 1943 by Noth, Deuteronomy-Kings the work of a single 6th-c. BCE author; Book of Judges: Noth held it was written in the early Exilic period. 'Written during the exile' matches; no error."
+    }
   },
   "content/books/judges/reception.json#ea307f9da5": {
     "sentence": "In Texts of Terror, the feminist scholar Phyllis Trible gave close readings of four Bible stories about women who suffer.",
@@ -263,6 +275,10 @@
     "names": ["Handel"],
     "verdict": "fixed",
     "sources": ["wikipedia-samson-handel", "wikipedia-jephtha-handel"],
-    "note": "Sentence unchanged; the entry cited only the Samson and Jephthah pages, which do not give London. Added Wikipedia Samson (Handel): premiere at Covent Garden in London, 18 Feb 1743; and Jephtha (Handel): presented at Covent Garden Theatre, 26 Feb 1752."
+    "note": "Sentence unchanged; the entry cited only the Samson and Jephthah pages, which do not give London. Added Wikipedia Samson (Handel): premiere at Covent Garden in London, 18 Feb 1743; and Jephtha (Handel): presented at Covent Garden Theatre, 26 Feb 1752.",
+    "verified": {
+      "ok": true,
+      "note": "Opened both: Samson (Handel) premiered at Covent Garden in London 18 Feb 1743; Jephtha (Handel) presented at Covent Garden Theatre 26 Feb 1752, libretto from Judges 11. Two oratorios on Judges for London audiences holds."
+    }
   }
 }
