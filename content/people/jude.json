@@ -17,17 +17,44 @@
     {
       "text": "The letter's writer calls himself Jude, a servant of Jesus Christ and a brother of James.",
       "certainty": "scripture",
-      "refs": ["Jude 1:1"]
+      "refs": ["Jude 1:1"],
+      "section": "role"
+    },
+    {
+      "text": "Jesus' brothers did not believe in Him during His ministry, but after the resurrection they were praying with the disciples in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["John 7:5", "Acts 1:14"],
+      "section": "story"
+    },
+    {
+      "text": "Paul speaks of the Lord's brothers taking believing wives along on their travels.",
+      "certainty": "scripture",
+      "refs": ["1Cor 9:5"],
+      "section": "story"
+    },
+    {
+      "text": "Jude urged his readers to contend for the faith entrusted once for all to the saints.",
+      "certainty": "scripture",
+      "refs": ["Jude 1:3"],
+      "section": "words"
+    },
+    {
+      "text": "Jude quotes a prophecy of Enoch and tells of Michael disputing with the devil over the body of Moses.",
+      "certainty": "scripture",
+      "refs": ["Jude 1:9", "Jude 1:14-15"],
+      "section": "later"
     },
     {
       "text": "The people of Nazareth named James, Joses, Judas and Simon as Jesus' brothers.",
       "certainty": "scripture",
-      "refs": ["Mark 6:3", "Matt 13:55"]
+      "refs": ["Mark 6:3", "Matt 13:55"],
+      "section": "family"
     },
     {
       "text": "Hegesippus, as quoted by Eusebius, said that two grandsons of Jude, the Lord's brother, were brought before the emperor Domitian. They showed him their work-hardened hands, and he let them go.",
       "certainty": "tradition",
-      "sources": ["eusebius-church-history-3-20"]
+      "sources": ["eusebius-church-history-3-20"],
+      "section": "outside"
     },
     {
       "text": "Which Jude wrote the letter is debated.",
@@ -49,6 +76,59 @@
           "text": "Some scholars think the letter was written later in his name.",
           "sources": ["wikipedia-epistle-of-jude"]
         }
+      ],
+      "section": "role"
+    },
+    {
+      "text": "In what sense was Jude the brother of Jesus?",
+      "certainty": "debated",
+      "refs": ["Mark 6:3", "Matt 13:55"],
+      "sources": [
+        "wikipedia-jude-brother-of-jesus",
+        "wikipedia-perpetual-virginity-of-mary"
+      ],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A younger son of Mary and Joseph",
+          "text": "Many Protestants read the Gospels plainly: Jude was born to Mary and Joseph after Jesus.",
+          "sources": ["wikipedia-perpetual-virginity-of-mary"]
+        },
+        {
+          "label": "A son of Joseph",
+          "text": "Eastern Orthodox tradition, following early writers such as Epiphanius, holds that he was Joseph's son by an earlier marriage.",
+          "sources": [
+            "wikipedia-jude-brother-of-jesus",
+            "wikipedia-perpetual-virginity-of-mary"
+          ]
+        },
+        {
+          "label": "A cousin",
+          "text": "Catholic tradition, following Jerome, takes “brother” in a wider sense and makes him a cousin of Jesus.",
+          "sources": [
+            "wikipedia-jude-brother-of-jesus",
+            "wikipedia-perpetual-virginity-of-mary"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "When was the letter of Jude written?",
+      "certainty": "debated",
+      "refs": ["Jude 1:17"],
+      "sources": ["wikipedia-epistle-of-jude"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "In Jude's lifetime",
+          "text": "If one of Jesus' first followers wrote it, it could be as early as about AD 50 to 70.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        },
+        {
+          "label": "Later",
+          "text": "Scholars who think it was written in his name date it near the end of the first century or into the second.",
+          "sources": ["wikipedia-epistle-of-jude"]
+        }
       ]
     }
   ],
@@ -57,5 +137,97 @@
     "people": ["james-brother-of-jesus", "jesus"],
     "places": ["nazareth"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jude wrote the short letter near the end of the New Testament. He calls himself “a servant of Jesus Christ and a brother of James” (Jude 1:1). Most readers take him to be Judas, one of Jesus' brothers from Nazareth, who did not believe in Jesus at first but later joined the church. His letter warns against false teachers and ends with one of the Bible's best-loved blessings.[^wikipedia-epistle-of-jude][^wikipedia-jude-brother-of-jesus]"
+      ],
+      "when-where": [
+        "If he was the Lord's brother, Jude grew up in Nazareth in Galilee in the first century AD, in the same household as Jesus (Mark 6:3). After the resurrection the brothers were in Jerusalem with the disciples (Acts 1:14), and Paul's words suggest they later travelled to spread the faith (1 Corinthians 9:5).",
+        "The letter itself gives no date or place. Scholars suggest dates from about AD 50 to 110: earlier if the Lord's brother wrote it, later if someone wrote in his name.[^wikipedia-epistle-of-jude]"
+      ],
+      "family": [
+        "The people of Nazareth named Jesus' brothers as “James, Joses, Judas, and Simon” and spoke of sisters too (Mark 6:3; Matthew 13:55). Jude is the English form used for this Judas, which helps keep him apart from Judas Iscariot.[^wikipedia-jude-brother-of-jesus]",
+        "He calls himself the brother of James, most likely James the Lord's brother, who led the church in Jerusalem (Galatians 1:19; Acts 15:13).[^wikipedia-james-brother-of-jesus] How he was Jesus' brother is debated: a younger son of Mary and Joseph, a son of Joseph by an earlier marriage, or a cousin.[^wikipedia-perpetual-virginity-of-mary] Paul's mention of “the Lord's brothers” taking wives along suggests Jude was married (1 Corinthians 9:5), and an early writer speaks of his grandsons.[^eusebius-church-history-3-20]"
+      ],
+      "role": [
+        "Jude was a teacher and, it seems, a travelling worker in the early church. He does not call himself an apostle. He calls himself “a servant of Jesus Christ” (Jude 1:1) and tells readers to remember “what was foretold by the apostles” (Jude 1:17), which many read as the words of someone outside the Twelve.[^wikipedia-epistle-of-jude]",
+        "Which Jude wrote the letter is debated. Most readers take him to be the Lord's brother. Older Catholic tradition made him the apostle “Judas son of James” (Luke 6:16), also called Thaddeus. Some scholars think the letter was written later in his name.[^wikipedia-epistle-of-jude][^jerome-lives-4-jude]"
+      ],
+      "story": [
+        "In the Gospels, Jude appears only as a name in a list. When Jesus taught in Nazareth, the town took offense: “Isn't this the carpenter, the son of Mary and the brother of James, Joses, Judas, and Simon?” (Mark 6:3). John adds, “For even His own brothers did not believe in Him” (John 7:5).",
+        "Something changed after Easter. Paul says the risen Jesus appeared to James (1 Corinthians 15:7), and Acts places Jesus' brothers with Mary and the apostles, praying in the upper room before Pentecost (Acts 1:14).",
+        "Later, “the Lord's brothers” were known among the churches as travelling workers (1 Corinthians 9:5). Jude's own letter shows him writing to believers threatened by teachers who had “crept in among you unnoticed” (Jude 1:4). He had meant to write about salvation, he says, but wrote instead to urge them to hold to the faith (Jude 1:3)."
+      ],
+      "words": [
+        "His charge to the church: “I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to the saints” (Jude 1:3).",
+        "And his closing blessing, often used to end worship services: “Now to Him who is able to keep you from stumbling and to present you unblemished in His glorious presence, with great joy… to the only God our Savior be glory, majesty, dominion, and authority through Jesus Christ our Lord” (Jude 1:24-25)."
+      ],
+      "character": [
+        "Jude writes with fire. He piles up pictures for the false teachers: “clouds without water,” “fruitless trees in autumn,” “wild waves of the sea,” “wandering stars” (Jude 1:12-13).",
+        "Yet he is also gentle with the struggling. “have mercy on those who doubt,” he writes, and “save others by snatching them from the fire” (Jude 1:22-23). His letter begins with “Mercy, peace, and love” (Jude 1:2) and ends in praise. He is humble about his place, calling himself a servant, not the Lord's brother."
+      ],
+      "allies-rivals": [
+        "His closest tie was to his brother James, whose name he uses to introduce himself (Jude 1:1). His rivals were the teachers he says “turn the grace of our God into a license for immorality” and deny “our only Master and Lord, Jesus Christ” (Jude 1:4).",
+        "He compares them to Cain, to Balaam, who sold his gift for gain, and to Korah, who rebelled against Moses (Jude 1:11). The letter does not name them, and scholars differ on who they were.[^wikipedia-epistle-of-jude]"
+      ],
+      "end": [
+        "The Bible does not tell how Jude's life ended. The church writer Hegesippus, quoted by Eusebius, says that his grandsons, who were farmers, were brought before the emperor Domitian (AD 81 to 96). They showed him their work-hardened hands and said Christ's kingdom was heavenly, not earthly, and he let them go. They later led churches.[^eusebius-church-history-3-20]",
+        "Later stories of the apostle Jude Thaddeus preaching in Syria and Mesopotamia and dying in Armenia or Beirut belong to the apostle, who may or may not be the same man.[^wikipedia-jude-the-apostle][^wikipedia-jude-brother-of-jesus]"
+      ],
+      "later": [
+        "Jude's letter is closely linked with 2 Peter. Much of 2 Peter 2 runs parallel to Jude, and both warn that scoffers will come in the last days (Jude 1:18; 2 Peter 3:3). Most scholars think 2 Peter borrowed from Jude; others think the reverse.[^wikipedia-epistle-of-jude]",
+        "Jude also draws on books outside the Old Testament. He quotes “Enoch, the seventh from Adam” (Jude 1:14-15), words found in 1 Enoch 1:9, and tells how “the archangel Michael” disputed with the devil “over the body of Moses” (Jude 1:9), a story early writers traced to a lost part of the Assumption of Moses.[^wikipedia-book-of-enoch][^wikipedia-assumption-of-moses][^wikipedia-epistle-of-jude]"
+      ],
+      "outside": [
+        "Outside the New Testament, Jude's family lives on in early church history. Hegesippus, writing in the 100s, tells of his grandsons before Domitian.[^eusebius-church-history-3-20] Clement of Alexandria called the letter's writer a brother of the sons of Joseph, and Epiphanius later named a great-grandson, Judah Kyriakos, as a bishop of Jerusalem; that last report is uncertain.[^wikipedia-jude-brother-of-jesus]",
+        "His letter took time to be fully accepted. Tertullian, Clement and the Muratorian list counted it as scripture, but Eusebius listed it among the disputed books, and Jerome wrote that many rejected it because it quotes Enoch.[^wikipedia-epistle-of-jude][^jerome-lives-4-jude][^wikipedia-antilegomena]"
+      ],
+      "art": [
+        "Most art of “Saint Jude” shows the apostle Jude Thaddeus, often with a club, a flame above his head or an image of Christ, and Catholics honor him as the patron of lost causes. Western churches keep his feast with Simon the Zealot on October 28, and some pictures give him a book for the letter.[^wikipedia-jude-the-apostle]",
+        "The letter's closing blessing, “Now to Him who is able to keep you from stumbling” (Jude 1:24), is one of the most used benedictions in Christian worship, and its pictures of “wandering stars” and “clouds without water” have passed into sermons and hymns.[^wikipedia-epistle-of-jude]"
+      ],
+      "questions": [
+        "Jesus' brothers did not believe in Him at first. What do you think changed their minds?",
+        "Why might Jude call himself a servant of Jesus rather than His brother?",
+        "Why does Jude quote Enoch, a book that is not in most Bibles?"
+      ]
+    },
+    "hover": {
+      "role": "Letter writer, brother of James",
+      "when-where": "Galilee and Judea, first century AD",
+      "story": "From doubter to servant of Jesus"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "25",
+          "label": "verses in his one-chapter letter",
+          "source": "wikipedia-epistle-of-jude"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "AD 50 to 110",
+          "label": "the span scholars give for the letter",
+          "source": "wikipedia-epistle-of-jude"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "In what sense was Jude Jesus' brother? Many Protestants say a younger son of Mary, Orthodox tradition a son of Joseph by an earlier marriage, and Catholic tradition a cousin.[^wikipedia-perpetual-virginity-of-mary][^wikipedia-jude-brother-of-jesus]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Jude's grandsons were farmers. Brought before the emperor Domitian, they showed him their calloused hands, and he sent them home as no threat.[^eusebius-church-history-3-20]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Jude 14-15 quotes 1 Enoch 1:9, a book outside most Bibles. Jerome wrote that many rejected the letter for this reason.[^wikipedia-book-of-enoch][^jerome-lives-4-jude]"
+      }
+    }
+  }
 }
