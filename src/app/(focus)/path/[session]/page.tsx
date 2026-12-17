@@ -45,6 +45,7 @@ import { cardVerse, ideaCheckItems, questionVerses } from "@/lib/check-items";
 import { displayFace } from "@/lib/card-faces";
 import { isVisible } from "@/lib/content/load";
 import { PathProvider } from "@/components/path/path-context";
+import { FromDeck } from "@/components/path/from-deck";
 import {
   findSession,
   pathIndex,
@@ -124,6 +125,32 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
 
   // ---- what each step shows
   const ideas = session.ideaViews;
+  // An idea on a stop is the book's own: say which deck and card (Beyond's
+  // ideas have no deck page yet, so they get no line).
+  const deckBooks = journeyCatalog().books;
+  const fromDeck = (k: (typeof ideas)[number]) => {
+    const book =
+      k.home === "book" ? deckBooks.find((b) => b.id === k.book) : undefined;
+    const at = book ? book.ideas.indexOf(k.id) + 1 : 0;
+    const card = book?.cards?.find((c) => c.idea === k.id);
+    if (!book || !at || !card || !ideaHref(k)) return null;
+    return (
+      <FromDeck
+        idea={k.id}
+        bookTitle={k.bookTitle}
+        at={at}
+        of={book.ideas.length}
+        href={ideaHref(k)!}
+        catalog={{
+          id: book.id,
+          title: book.title,
+          ideas: [],
+          questions: [],
+          cards: [card],
+        }}
+      />
+    );
+  };
   // Quotes from outside the Bible credit the edition they come from.
   const credits = Object.fromEntries(
     content.sources.flatMap((s) =>
@@ -432,6 +459,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         ),
         content: (
           <>
+            {fromDeck(k)}
             <ReadTracker idea={k.id} book={k.book} session={session.id}>
               <IdeaCards
                 idea={k}
