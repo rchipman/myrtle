@@ -1,0 +1,235 @@
+{
+  "content/books/lamentations/book.json#a30b5f47fa": {
+    "sentence": "Rashi even said it was the scroll King Jehoiakim burned in Jeremiah 36.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-1-1"],
+    "note": "Sefaria API, Rashi on Lam 1:1: 'This is the scroll that Yehoyakim burned on the hearth' (note to Jer 36:23)."
+  },
+  "content/books/lamentations/ideas/an-alphabet-of-tears.json#acc1ebfce3": {
+    "sentence": "Karl Budde named the qinah meter, a line of three beats answered by two, in 1882.",
+    "names": ["Budde"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-karl-budde",
+      "je-lamentations",
+      "wikipedia-book-of-lamentations"
+    ],
+    "note": "Sentence unchanged; je-kinah only cites Budde, so added je-lamentations (credits Budde with the name Kinah-verse) and Wikipedia Book of Lamentations (qinah rhythm of three stresses followed by two). Wikipedia Karl Budde gives the 1882 treatise on the qinah meter.",
+    "verified": {
+      "ok": true,
+      "note": "Opened all three. JE Lamentations: verse 'which Budde called the Kinah-verse'; Wikipedia Lamentations: 'qinah rhythm of three stresses followed by two'; Wikipedia Karl Budde: 1882 work Das hebraische Klaglied discusses the qinah meter. Year and naming come from two different pages, but they combine without conflict."
+    }
+  },
+  "content/books/lamentations/ideas/an-alphabet-of-tears.json#f7616be63c": {
+    "sentence": "The German scholar Karl Budde named the pattern in 1882.",
+    "names": ["Budde"],
+    "verdict": "ok",
+    "sources": ["wikipedia-karl-budde", "je-lamentations"],
+    "note": "Wikipedia Karl Budde: German theologian; Das hebraische Klaglied (1882) discusses the qinah meter. JE Lamentations credits K. Budde with the name Kinah-verse."
+  },
+  "content/books/lamentations/ideas/how-lonely-lies-the-city.json#3c51a00e98": {
+    "sentence": "Rashi compared the widow to a wife whose husband went away but means to return, following the Talmud.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-1-1"],
+    "note": "Rashi on Lam 1:1 (Sefaria): like a woman whose husband went abroad and intends to return; note cites Sanhedrin 104a."
+  },
+  "content/books/lamentations/ideas/how-lonely-lies-the-city.json#d2255caf97": {
+    "sentence": "Rashi, a French rabbi of about 1100, read the widow of verse 1 with the Talmud: she is like a wife whose husband has gone far away but means to come back.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-1-1"],
+    "note": "Sefaria API, Rashi on Lam 1:1: 'not really a widow; rather, like a woman whose husband went abroad and he intends to return to her', with a note to Sanhedrin 104a."
+  },
+  "content/books/lamentations/ideas/new-every-morning.json#b7190f3ce6": {
+    "sentence": "Rashi read the speaker as Jeremiah, who saw more torment than the other prophets because the temple fell in his days.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-3-1"],
+    "note": "Rashi on Lam 3:1 (Sefaria): Jeremiah saw torment more than all the prophets because the Temple was destroyed in his days."
+  },
+  "content/books/lamentations/ideas/new-every-morning.json#c4a64b456f": {
+    "sentence": "Thomas Chisholm wrote Great Is Thy Faithfulness in 1923, William Runyan wrote the music, and its title comes from Lamentations 3:23.",
+    "names": ["Runyan"],
+    "verdict": "ok",
+    "sources": ["wikipedia-great-is-thy-faithfulness"],
+    "note": "Wikipedia: Chisholm wrote the poem in 1923; music by William M. Runyan; phrase from Lamentations 3:23."
+  },
+  "content/books/lamentations/ideas/new-every-morning.json#f881b0d8b4": {
+    "sentence": "Rashi read the man as Jeremiah, who saw more grief than all the prophets because the temple fell in his own days.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-3-1"],
+    "note": "Sefaria API, Rashi on Lam 3:1: Jeremiah saw torment more than all the prophets, for the Temple was not destroyed in their days but in his."
+  },
+  "content/books/lamentations/ideas/out-of-the-pit.json#5f6841f64c": {
+    "sentence": "Rashi said the stones were laid over the mouth of the pit, as was done to Daniel.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-3-53"],
+    "note": "Sefaria API, Rashi on Lam 3:53: 'On the mouth of the well [dungeon]. That is what they did to Doniyeil'."
+  },
+  "content/books/lamentations/ideas/out-of-the-pit.json#7e39d15b9d": {
+    "sentence": "Rashi said the stones were laid on the mouth of the pit, as was done to Daniel.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-3-53"],
+    "note": "Rashi on Lam 3:53 (Sefaria): stones on the mouth of the pit, as done to Daniel."
+  },
+  "content/books/lamentations/ideas/the-gold-grown-dim.json#2a46e03fbe": {
+    "sentence": "Rashi's other answer is Zedekiah, blinded and carried to Babylon in chains.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-4-20"],
+    "note": "Rashi on Lam 4:20: alternatively Tzidkiyahu, blinded and taken to Babylon in chains."
+  },
+  "content/books/lamentations/ideas/the-gold-grown-dim.json#3a8ab930fa": {
+    "sentence": "Several later commentators, among them Albert Barnes and the Cambridge Bible, take it as Zedekiah.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-lamentations-4", "cambridge-bible-lamentations-4"],
+    "note": "Biblehub: Barnes on Lam 4:20 identifies the anointed as Zedekiah; Cambridge Bible applies the verse to Zedekiah."
+  },
+  "content/books/lamentations/ideas/the-gold-grown-dim.json#43a8e4284d": {
+    "sentence": "Rashi gave two answers: King Josiah, whom Jeremiah mourned, or King Zedekiah, blinded and taken to Babylon in chains.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-4-20"],
+    "note": "Sefaria API, Rashi on Lam 4:20: first Josiah (Jeremiah lamented him, Chronicles); alternatively Zedekiah, blinded and taken to Babylon in chains."
+  },
+  "content/books/lamentations/ideas/the-gold-grown-dim.json#c2443e4038": {
+    "sentence": "Barnes and the Cambridge Bible also read the verse as Zedekiah, who was captured as he fled the city (2 Kings 25:4-7).",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-lamentations-4", "cambridge-bible-lamentations-4"],
+    "note": "Barnes and the Cambridge Bible on Lam 4:20 both apply the verse to Zedekiah."
+  },
+  "content/books/lamentations/ideas/the-gold-grown-dim.json#e28dce2341": {
+    "sentence": "Rashi's first answer is Josiah, pointing to 2 Chronicles 35:25, where Jeremiah laments for him.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-4-20"],
+    "note": "Rashi on Lam 4:20 (Sefaria): 'That is Yoshiyahu, as it is stated in Divrei Hayomim, And Yirmiyahu lamented over Yoshiyahu' (2 Chr 35:25)."
+  },
+  "content/books/lamentations/ideas/the-gold-grown-dim.json#ed399b6620": {
+    "sentence": "Barnes says the words picture him hunted like a wild animal and driven into a pit.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-lamentations-4"],
+    "note": "Barnes on Lam 4:20: 'The words are metaphorical, suggesting that Zedekiah was hunted like a wild animal, and driven into the pitfall.'"
+  },
+  "content/books/lamentations/reception.json#05e76c191b": {
+    "sentence": "On the city that is like a widow, Rashi says she is not truly a widow.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-1-1"],
+    "note": "Rashi on Lam 1:1: 'But not really a widow'."
+  },
+  "content/books/lamentations/reception.json#13bfb5ce65": {
+    "sentence": "The German scholar Karl Budde studied the rhythm of Hebrew funeral songs in 1882 and named it the qinah, or lament, meter.",
+    "names": ["Budde"],
+    "verdict": "ok",
+    "sources": ["wikipedia-karl-budde", "je-lamentations"],
+    "note": "Wikipedia Karl Budde: German; 1882 treatise on the qinah meter, the rhythm of Hebrew dirges. JE Lamentations credits Budde with the name Kinah-verse."
+  },
+  "content/books/lamentations/reception.json#20fe5a225c": {
+    "sentence": "He held that Jeremiah wrote it after the city fell, and said Jerome was wrong to link it to Josiah, who was never driven into exile.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["calvin-lamentations"],
+    "note": "Calvin's preface: 'Grossly mistaken was Jerome, who thought that it is the Elegy which Jeremiah composed on the death of Josiah'; Josiah 'was never driven into exile'; written after the city was destroyed."
+  },
+  "content/books/lamentations/reception.json#4d5d82cb51": {
+    "sentence": "Calvin saw the book as teaching repentance, hope and prayer when all seemed lost.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-lamentations"],
+    "note": "Calvin's preface: Jeremiah speaks of God's judgments, exhorts to repentance, encourages hope, and opens the door for prayer."
+  },
+  "content/books/lamentations/reception.json#687e7007bb": {
+    "sentence": "Rashi",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-1-1"],
+    "note": "Who line; Rashi on Lam 1:1 on Sefaria."
+  },
+  "content/books/lamentations/reception.json#6a6db7926c": {
+    "sentence": "The French rabbi Rashi held that Jeremiah wrote the whole book.",
+    "names": ["Rashi"],
+    "verdict": "ok",
+    "sources": ["rashi-lamentations-1-1"],
+    "note": "Rashi on Lam 1:1 (Sefaria): 'Yirmiyahu wrote the book of Lamentations.'"
+  },
+  "content/books/lamentations/reception.json#72bd29b08e": {
+    "sentence": "Jerome",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-jerome", "jerome-preface-samuel-kings"],
+    "note": "Who line; Wikipedia Jerome and his Preface to Samuel and Kings on CCEL."
+  },
+  "content/books/lamentations/reception.json#b11873693e": {
+    "sentence": "An editor of Jerome thought such poems helped memory, and the rabbis saw sin from first letter to last.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["jerome-preface-samuel-kings", "je-lamentations"],
+    "note": "CCEL Jerome preface, editor's fn: alphabetical Psalms written acrostically 'to assist the memory'. JE Lamentations: the rabbis said the alphabetic form shows Israel broke the Law from first letter to last."
+  },
+  "content/books/lamentations/reception.json#c2271baa7d": {
+    "sentence": "The reformer John Calvin lectured on Lamentations after Jeremiah.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-lamentations"],
+    "note": "CCEL calcom21: after the Jeremiah commentary comes 'Prelections of John Calvin on the Lamentations of Jeremiah'; he says in one lecture he hardly thinks he has lectured a whole hour."
+  },
+  "content/books/lamentations/reception.json#cdf45d9e63": {
+    "sentence": "Emil Hirsch and Max Löhr, in the Jewish Encyclopedia, thought several poets wrote it at different times.",
+    "names": ["Löhr", "Hirsch"],
+    "verdict": "fixed",
+    "sources": ["je-lamentations"],
+    "note": "Was Max Lohr alone; the JE 'Critical View' section (not one man wrote it; ch. iii of still later origin) is signed jointly E. G. H. and M. Lo. Now names Emil Hirsch and Max Lohr.",
+    "verified": {
+      "ok": true,
+      "note": "Opened je-lamentations: byline Emil G. Hirsch, Max Lohr, Solomon Schechter; Critical View closes with initials 'E. G. H. M. Lo.'; says 'highly improbable that Lamentations was composed by any one man', several contributors, chapters dated to different periods. Line matches."
+    }
+  },
+  "content/books/lamentations/reception.json#d0a03c0607": {
+    "sentence": "Jerome translated the Hebrew Bible into Latin between about 390 and 405.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-jerome"],
+    "note": "Wikipedia Jerome: by 390 he turned to translating the Hebrew Bible from the Hebrew; he completed this work by 405."
+  },
+  "content/books/lamentations/reception.json#d59770c634": {
+    "sentence": "Most date it soon after Jerusalem fell in about 586 BC, perhaps among Judeans left in the land, though Hirsch and Löhr placed chapter 3 later.",
+    "names": ["Löhr", "Hirsch"],
+    "verdict": "fixed",
+    "sources": ["je-lamentations", "wikipedia-book-of-lamentations"],
+    "note": "Was 'Lohr placed chapter 3 later'; the JE section is signed by Hirsch and Lohr together, 'iii. seems to be of still later origin'. Wikipedia: most scholars date it shortly after 586 BCE, probably among Judeans who remained in the land.",
+    "verified": {
+      "ok": true,
+      "note": "Opened je-lamentations: 'iii. seems to be of still later origin' in the Hirsch/Lohr signed section; Wikipedia Lamentations: most scholars agree composed shortly after Jerusalem's fall in 586 BCE, poems probably originated with Judeans who remained in the land. Matches."
+    }
+  },
+  "content/books/lamentations/reception.json#daa1fca9bb": {
+    "sentence": "Karl Budde",
+    "names": ["Budde"],
+    "verdict": "ok",
+    "sources": ["wikipedia-karl-budde"],
+    "note": "Who line; Wikipedia Karl Budde."
+  },
+  "content/books/lamentations/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-lamentations"],
+    "note": "Who line; Calvin's Prelections on Lamentations, CCEL calcom21."
+  },
+  "content/books/lamentations/reception.json#ff6b1e33bd": {
+    "sentence": "The American composer Leonard Bernstein wrote his first symphony, called Jeremiah, in 1942.",
+    "names": ["Bernstein"],
+    "verdict": "ok",
+    "sources": ["wikipedia-bernstein-symphony-1"],
+    "note": "Wikipedia: Symphony No. 1 Jeremiah, composed in 1942; third movement sets texts from Lamentations."
+  }
+}

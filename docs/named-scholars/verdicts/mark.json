@@ -1,0 +1,226 @@
+{
+  "content/books/mark/book.json#644bc69b30": {
+    "sentence": "Papias, as quoted by Eusebius, says Mark wrote accurately but not in order.",
+    "names": ["Papias", "Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "HE 3.39.15: 'wrote down accurately, though not in order'."
+  },
+  "content/books/mark/book.json#c60897a0c3": {
+    "sentence": "Rome is the setting most often proposed, supported by a report from Clement of Alexandria.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["wikipedia-gospel-of-mark"],
+    "note": "Wikipedia: Rome is the setting most often proposed, 'attested to by Clement of Alexandria'."
+  },
+  "content/books/mark/book.json#d657ea667f": {
+    "sentence": "Tradition, going back to Papias as quoted by Eusebius, says Mark wrote down what Peter taught, as Peter's interpreter.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "HE 3.39.15 (McGiffert): Papias, from the presbyter, 'Mark, having become the interpreter of Peter, wrote down accurately, though not in order'."
+  },
+  "content/books/mark/ideas/crucified.json#82ba0ef376": {
+    "sentence": "The Roman historian Tacitus writes that Christus was executed under Tiberius by Pilate, and Josephus mentions it too, though his text has probably been altered by later copyists.",
+    "names": ["Tacitus"],
+    "verdict": "ok",
+    "sources": ["tacitus-annals-15"],
+    "note": "Annals 15.44 (Loeb): 'Christus ... had undergone the death penalty in the reign of Tiberius, by sentence of the procurator Pontius Pilatus'."
+  },
+  "content/books/mark/ideas/crucified.json#ac9adf5b17": {
+    "sentence": "In 1983 Colin Humphreys and Graeme Waddington argued for this date from the Jewish calendar and a lunar eclipse.",
+    "names": ["Waddington"],
+    "verdict": "ok",
+    "sources": [
+      "cambridge-penultimate-supper-2011",
+      "upi-crucifixion-date-1983",
+      "bond-dating-death-of-jesus-2013"
+    ],
+    "note": "Cambridge: Humphreys' 1983 research with 'Graeme Waddington', Friday April 3rd AD 33, lunar calendars; UPI: lunar eclipse; Bond: Humphreys and Waddington in Nature, 14 Nisan on 3 April 33."
+  },
+  "content/books/mark/ideas/empty-tomb.json#1f0d8cab1f": {
+    "sentence": "Eusebius, in the 300s, says accurate copies end there.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mark-16"],
+    "note": "Wikipedia Mark 16: Eusebius (c. 265-339), 'accurate copies end their text of the Marcan account with the words of the young man'."
+  },
+  "content/books/mark/ideas/empty-tomb.json#474d4ebe1f": {
+    "sentence": "A minority of scholars, such as John Burgon and, more recently, Nicholas Lunn, argue that the verses are Mark's own.",
+    "names": ["Burgon"],
+    "verdict": "ok",
+    "sources": ["burgon-last-twelve-verses", "wikipedia-mark-16"],
+    "note": "CCEL: Burgon's 'Last Twelve Verses ... Vindicated', which 'seeks to reestablish the legitimacy of the verses'; Wikipedia Mark 16 cites Lunn, 'A New Case for the Authenticity of Mark 16:9-20' (title states the thesis; listed in references only)."
+  },
+  "content/books/mark/ideas/empty-tomb.json#e90c185b6b": {
+    "sentence": "Second-century writers such as Irenaeus are cited as using it.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mark-16"],
+    "note": "Wikipedia Mark 16: Irenaeus explicitly cited Mark 16:19; Justin and Tatian also used it."
+  },
+  "content/books/mark/ideas/empty-tomb.json#f9c2a3fdb9": {
+    "sentence": "The longer ending, verses 9 to 20, appears in many other manuscripts, including the Latin Vulgate and the Byzantine tradition, and writers of the 100s such as Irenaeus seem to know it.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mark-16"],
+    "note": "Wikipedia Mark 16: Byzantine text and Vulgate include 9-20; Irenaeus (c. 184) cited 16:19 'from near the end of Mark's account'."
+  },
+  "content/books/mark/ideas/on-the-mountain.json#99ebe76373": {
+    "sentence": "A tradition going back to Origen in the 3rd century, and found in Cyril of Jerusalem and Jerome, names Mount Tabor.",
+    "names": ["Origen", "Jerome"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-mount-of-transfiguration",
+      "catholic-encyclopedia-transfiguration"
+    ],
+    "note": "Wikipedia: 'earliest identification ... as Tabor is by Origen in the 3rd century. It is also mentioned by St. Cyril of Jerusalem and St. Jerome'; CE quotes Origen and cites Cyril and Jerome."
+  },
+  "content/books/mark/ideas/stories-of-the-kingdom.json#90370fa8a1": {
+    "sentence": "The Vatican document Dominus Iesus says the kingdom cannot be separated from Christ or from the church.",
+    "names": ["Iesus"],
+    "verdict": "not-a-scholar",
+    "sources": ["dominus-iesus"],
+    "note": "'Iesus' is part of the document title. Checked anyway: DI 18, the kingdom 'cannot be detached either from Christ or from the Church'."
+  },
+  "content/books/mark/ideas/stories-of-the-kingdom.json#dc8d712b5f": {
+    "sentence": "Ellicott's commentary reads the hiding as the result of the hearers' own wilful blindness.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-mark-4"],
+    "note": "Ellicott on 4:12: 'the result of the wilful blindness of those who rejected Him'."
+  },
+  "content/books/mark/ideas/the-last-supper.json#ca598175d0": {
+    "sentence": "Some, such as the commentator Albert Barnes, harmonize John with the other three, reading “eat the Passover” in John 18:28 as the feast that followed.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-john-18"],
+    "note": "Barnes on John 18:28: 'It probably refers to the Feast which followed the sacrifice of the lamb'; Jesus kept the Passover at the usual time per Matt 26:17-19."
+  },
+  "content/books/mark/reception.json#185ce2443b": {
+    "sentence": "William Wrede wrote a book called The Messianic Secret in the Gospels.",
+    "names": ["Wrede"],
+    "verdict": "ok",
+    "sources": ["wikipedia-messianic-secret"],
+    "note": "Wikipedia: Wrede's 1901 'Das Messiasgeheimnis in den Evangelien' (The Messianic Secret in the Gospels)."
+  },
+  "content/books/mark/reception.json#422ea90da4": {
+    "sentence": "Tatian wove them into his one-story Gospel, and Irenaeus, in about 184, quoted verse 19 as coming near the end of Mark.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mark-16"],
+    "note": "Wikipedia Mark 16: Tatian 'incorporated almost all of Mark 16:9-20' in the Diatessaron; Irenaeus c. 184 cited 16:19 'from near the end of Mark's account' (AH 3.10.6)."
+  },
+  "content/books/mark/reception.json#572c1f774a": {
+    "sentence": "Tatian, Irenaeus and the old copies",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mark-16"],
+    "note": "Wikipedia Mark 16: Tatian and Irenaeus used the longer ending; Sinaiticus and Vaticanus end at 16:8."
+  },
+  "content/books/mark/reception.json#584bb76916": {
+    "sentence": "Augustine of Hippo",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-1-2"],
+    "note": "Augustine's Harmony of the Gospels 1.2 (tr. Salmond) on New Advent."
+  },
+  "content/books/mark/reception.json#66795405e5": {
+    "sentence": "There is no ground whatever for the statement of Jerome, that his Gospel is an abridgment of the Gospel by Matthew.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["calvin-harmony-evangelists-argument"],
+    "note": "Verbatim on the Argument page: 'There is no ground whatever for the statement of Jerome, that his Gospel is an abridgment of the Gospel by Matthew.'"
+  },
+  "content/books/mark/reception.json#73481474d5": {
+    "sentence": "In the early 300s Eusebius wrote that accurate copies end with the young man's words at the tomb, and the two oldest Greek manuscripts, from that century, stop at verse 8.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-mark-16"],
+    "note": "Wikipedia Mark 16: Eusebius, accurate copies end with the young man's words; 4th-century Sinaiticus and Vaticanus end at 16:8."
+  },
+  "content/books/mark/reception.json#756bc24864": {
+    "sentence": "Eusebius and the church of Alexandria",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-2"],
+    "note": "HE 2.16: 'this Mark was the first that was sent to Egypt'; churches in Alexandria."
+  },
+  "content/books/mark/reception.json#90e93bed3a": {
+    "sentence": "Early Christians linked it with Peter's preaching, and Augustine read it as a companion to Matthew.",
+    "names": ["Augustine"],
+    "verdict": "ok",
+    "sources": ["augustine-harmony-of-the-gospels-1-2"],
+    "note": "Harmony 1.2: 'Mark follows him closely, and looks like his attendant and epitomizer'."
+  },
+  "content/books/mark/reception.json#9343f43947": {
+    "sentence": "John Calvin wrote a single commentary on Matthew, Mark and Luke, setting the three side by side as one harmony.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-harmony-evangelists-argument"],
+    "note": "Argument: the three histories arranged 'in one unbroken chain, or in a single picture'."
+  },
+  "content/books/mark/reception.json#a11aabf097": {
+    "sentence": "Thomas Aquinas",
+    "names": ["Aquinas"],
+    "verdict": "ok",
+    "sources": ["wikipedia-catena-aurea"],
+    "note": "Wikipedia: Catena aurea by Thomas Aquinas, about 1263."
+  },
+  "content/books/mark/reception.json#b508827163": {
+    "sentence": "Eusebius, Church History 2.16 (tr.",
+    "names": ["Eusebius", "History"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-2"],
+    "note": "New Advent HE 2: 'Translated by Arthur Cushman McGiffert'; quote is in 2.16."
+  },
+  "content/books/mark/reception.json#bff62e3f00": {
+    "sentence": "Eusebius, Church History 3.39 (tr.",
+    "names": ["Eusebius", "History"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-3"],
+    "note": "New Advent HE 3: 'Translated by Arthur Cushman McGiffert'; quote is 3.39.15."
+  },
+  "content/books/mark/reception.json#d06099a2f9": {
+    "sentence": "At the request of Pope Urban IV, Thomas Aquinas gathered comments on the Gospels from more than eighty Greek and Latin church fathers and laid them out verse by verse.",
+    "names": ["Aquinas"],
+    "verdict": "ok",
+    "sources": ["wikipedia-catena-aurea"],
+    "note": "Wikipedia: 'requested by Pope Urban IV'; 'over eighty Greek and Latin Church Fathers'; verse by verse."
+  },
+  "content/books/mark/reception.json#d3e59b0a84": {
+    "sentence": "Eusebius of Caesarea wrote that Peter's hearers in Rome begged Mark to write down Peter's teaching, and that Mark was then the first sent to preach in Egypt, where he founded churches in Alexandria.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["eusebius-church-history-2"],
+    "note": "HE 2.15: Peter's hearers in Rome asked Mark to 'leave them a written monument of the doctrine'; 2.16: first sent to Egypt, founded churches in Alexandria."
+  },
+  "content/books/mark/reception.json#d87e185c1d": {
+    "sentence": "Papias's own book is lost; these lines survive because Eusebius quoted them about two hundred years later.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikipedia-papias", "eusebius-church-history-3"],
+    "note": "Wikipedia Papias: work dated about 110, survives in excerpts quoted by Irenaeus and Eusebius (c. 320); HE 3.39 quotes it."
+  },
+  "content/books/mark/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-harmony-evangelists-argument"],
+    "note": "Calvin's Harmony of the Evangelists, The Argument, on CCEL."
+  },
+  "content/books/mark/reception.json#dee44b6326": {
+    "sentence": "In The Harmony of the Gospels, Augustine weighed how the four Gospels fit together.",
+    "names": ["Augustine"],
+    "verdict": "fixed",
+    "sources": [
+      "augustine-harmony-of-the-gospels-1-2",
+      "wikipedia-marcan-priority"
+    ],
+    "note": "Was 'set out to show that the four Gospels agree'; neither 1.1 nor 1.2 nor Wikipedia states that aim. Now 'weighed how the four Gospels fit together': 1.2 says they did not write in ignorance of one another; Marcan priority page likewise.",
+    "verified": {
+      "ok": true,
+      "note": "Opened New Advent Harmony 1.2: evangelists not written in ignorance of one another, Mark as Matthew's attendant and epitomizer; Wikipedia Marcan priority repeats it and Augustine's later placing of Mark after both. 'Weighed how the four Gospels fit together' matches."
+    }
+  }
+}
