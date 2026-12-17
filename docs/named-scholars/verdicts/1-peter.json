@@ -66,6 +66,20 @@
     "sources": ["wikipedia-musonius-rufus"],
     "note": "Wikipedia: Roman Stoic philosopher; 'That Women Too Should Study Philosophy'; 'banished to the island of Gyaros (65 AD)'."
   },
+  "content/books/1-peter/ideas/doing-good-among-outsiders.json#a2e3cb8a4e": {
+    "sentence": "Writers in the Greek world, going back to Aristotle, set out the duties of masters and slaves, husbands and wives, and fathers and children.",
+    "names": ["Aristotle"],
+    "verdict": "ok",
+    "sources": ["wikipedia-household-code"],
+    "note": "Opened Household code: commentators set the codes beside Aristotle's Politics I, three dyads master/slave, husband/wife, father/child."
+  },
+  "content/books/1-peter/ideas/doing-good-among-outsiders.json#eb5f83d9a9": {
+    "sentence": "Household codes appear in Colossians, Ephesians and 1 Peter, and scholars trace the form to Greek and Jewish teaching on running a household, going back to Aristotle.",
+    "names": ["Aristotle"],
+    "verdict": "ok",
+    "sources": ["wikipedia-household-code"],
+    "note": "Opened Household code: form traced to Greco-Roman and Hellenistic-Jewish instruction on oikonomia, set beside Aristotle's Politics I; codes in Colossians, Ephesians, 1 Peter."
+  },
   "content/books/1-peter/ideas/suffering-like-christ.json#426bb60b9a": {
     "sentence": "Polycarp's letter to the Philippians echoes 1 Peter 2:22 and 2:24 in describing Christ.",
     "names": ["Polycarp"],
@@ -150,6 +164,13 @@
     "sources": ["eusebius-church-history-2", "wikipedia-saint-peter"],
     "note": "Map entries carry no sources field. CH 2.15: Peter wrote in Rome, calling the city 'by a figure, Babylon'; Wikipedia Saint Peter: 'Babylon' has been held a coded reference to Rome; Eusebius records Peter wrote from Rome. Same claim is cited in reception entry eusebius-babylon-is-rome."
   },
+  "content/books/1-peter/map.json#35f7d68a2b": {
+    "sentence": "Pontus, on the Black Sea coast, is named first.",
+    "names": ["Black"],
+    "verdict": "not-a-scholar",
+    "sources": [],
+    "note": "Place line: 'Black' is the Black Sea; Pontus is a region."
+  },
   "content/books/1-peter/reception.json#0274416a4f": {
     "sentence": "Thomas Aquinas later followed this reading.",
     "names": ["Aquinas"],
@@ -185,12 +206,26 @@
     "sources": ["augustine-letter-164"],
     "note": "Heading."
   },
+  "content/books/1-peter/reception.json#59a9f8d66e": {
+    "sentence": "Church History, book 3, chapter 3",
+    "names": ["History"],
+    "verdict": "not-a-scholar",
+    "sources": ["eusebius-church-history-3"],
+    "note": "Citation locator for a Eusebius quote ('History' is the work's title), not a claim about a scholar's view."
+  },
   "content/books/1-peter/reception.json#633e034079": {
     "sentence": "Eusebius passed on a report from Clement of Alexandria and Papias that Peter wrote this letter in Rome and called the city Babylon.",
     "names": ["Eusebius", "Clement"],
     "verdict": "ok",
     "sources": ["eusebius-church-history-2"],
     "note": "CH 2.15: Clement 'and with him agrees the bishop of Hierapolis named Papias'; Peter wrote the first epistle in Rome, calling the city Babylon."
+  },
+  "content/books/1-peter/reception.json#78fb7a5571": {
+    "sentence": "Church History, book 2, chapter 15",
+    "names": ["History"],
+    "verdict": "not-a-scholar",
+    "sources": ["eusebius-church-history-2"],
+    "note": "Citation locator for a Eusebius quote ('History' is the work's title), not a claim about a scholar's view."
   },
   "content/books/1-peter/reception.json#7ff7379934": {
     "sentence": "Martin Luther",

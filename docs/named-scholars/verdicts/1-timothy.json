@@ -1,0 +1,649 @@
+{
+  "content/books/1-timothy/book.json#57bb5149c8": {
+    "sentence": "Harrison argued this in 1921.",
+    "names": ["Harrison"],
+    "verdict": "fixed",
+    "sources": [
+      "martens-america-2007-pastorals",
+      "wikipedia-authorship-of-the-pauline-epistles"
+    ],
+    "note": "Harrison had no source in reach. Added Martens (America, 2007): Harrison's Problem of the Pastoral Epistles found the vocabulary radically different, closer to the Apostolic Fathers; the Authorship page cites Harrison 1921 for tying the letters to 2nd-century writings. Van Neste 2013 added for Schleiermacher 1807; the 306 words are in a note on the First Epistle page.",
+    "verified": {
+      "ok": true,
+      "note": "America magazine (Martens 2007) names P.N. Harrison, The Problem of the Pastoral Epistles: vocabulary and style closer to Apostolic Fathers than Paul (no year given there). Wikipedia Authorship of the Pauline epistles cites 'Harrison, P. N. (1921). The Problem of the Pastoral Epistles' for tying the Pastorals to later 2nd-century writings. Together support 'Harrison argued this in 1921'. Note: 306 words figure not on these pages (it is on the First Epistle Wikipedia page) but is outside this sentence."
+    }
+  },
+  "content/books/1-timothy/book.json#5a0fd52c5f": {
+    "sentence": "The letter says it is from Paul, and Irenaeus, about 180, names Paul as its author.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-first-epistle-to-timothy"],
+    "note": "First Epistle to Timothy (Wikipedia) calls Irenaeus the earliest author to clearly attribute the letter to Paul, about 180."
+  },
+  "content/books/1-timothy/book.json#f2b777a05c": {
+    "sentence": "Hans von Campenhausen and others even suggested that Polycarp of Smyrna wrote it, about 140.",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["wikipedia-first-epistle-to-timothy"],
+    "note": "The page says Grant, Marshall and Campenhausen believe Polycarp was the actual author, about 140."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#16446323b5": {
+    "sentence": "Robin Scroggs, like Martin Luther before him, read it as the exploitation of boys.",
+    "names": ["Luther"],
+    "verdict": "ok",
+    "sources": ["wikipedia-arsenokoites"],
+    "note": "Wikipedia: Scroggs, like Martin Luther, takes arsenokoites to mean exploitative pederasty."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#218b32f4d3": {
+    "sentence": "John Chrysostom thought of Jewish teachers who “numbered up their fathers and grandfathers” to seem learned.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-1-1-timothy"],
+    "note": "Homily 1: They numbered up their fathers and grandfathers, that they might have the reputation of historical knowledge."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#4b98783869": {
+    "sentence": "Mary Hinkle Shore notes that most of the vices in 1 Timothy 1:9-10 are related to the Ten Commandments.",
+    "names": ["Shore"],
+    "verdict": "ok",
+    "sources": ["enterthebible-1-timothy"],
+    "note": "Shore: most of the vices are related to the Ten Commandments."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#535cf93a13": {
+    "sentence": "Older lexicons such as Thayer's define the word as one who lies with a male as with a female, and some modern translations, such as the NASB, render it “homosexuals.”",
+    "names": ["Thayer"],
+    "verdict": "fixed",
+    "sources": ["biblehub-strongs-733"],
+    "note": "Thayer is backed (one who lies with a male as with a female, a sodomite), but the page shows only the NASB rendering homosexuals, not many translations. Now: some modern translations, such as the NASB.",
+    "verified": {
+      "ok": true,
+      "note": "BibleHub Strong's 733 quotes Thayer: 'one who lies with a male as with a female, a sodomite'. NASB shown rendering 'homosexuals' (1 Cor 6:9, 1 Tim 1:10); KJV shown as 'abusers of themselves with mankind'. 'Some modern translations, such as the NASB' is backed."
+    }
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#89a8d035c5": {
+    "sentence": "Mary Hinkle Shore of Luther Seminary notes that most of the list follows the Ten Commandments.",
+    "names": ["Shore", "Luther"],
+    "verdict": "ok",
+    "sources": ["enterthebible-1-timothy"],
+    "note": "Enter the Bible lesson by Mary Hinkle Shore (Luther Seminary site): most of the vices are related to the Ten Commandments."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#953199e587": {
+    "sentence": "The King James Version says “menstealers,” and the NASB says “kidnappers.”",
+    "names": ["NASB"],
+    "verdict": "not-a-scholar",
+    "sources": ["biblehub-strongs-405"],
+    "note": "NASB is a translation, not a scholar; Bible Hub 405 shows KJV menstealers and NASB kidnappers."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#9ee16a3f5f": {
+    "sentence": "Chrysostom read the genealogies as Jewish lists of ancestors used to win a reputation for learning; Calvin compared Greek scholars tracing the ancestry of Achilles and Ajax.",
+    "names": ["Chrysostom", "Calvin"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-1-1-timothy", "calvin-commentary-timothy"],
+    "note": "Homily 1 (fathers and grandfathers, reputation of knowledge) and Calvin on 1:4 (Achilles and Ajax) both opened."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#bcfda2fcec": {
+    "sentence": "Dale Martin argued that “no one knows” its exact meaning.",
+    "names": ["Martin"],
+    "verdict": "ok",
+    "sources": ["wikipedia-arsenokoites"],
+    "note": "Wikipedia: Dale Martin, Sex and the Single Savior, argues that no one knows what the word meant."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#c7780ebf4c": {
+    "sentence": "Walker Jr., say it is a rare word whose first-century meaning we simply do not know.",
+    "names": ["Walker"],
+    "verdict": "ok",
+    "sources": ["walker-westar-nt-homosexuality"],
+    "note": "Walker at Westar: It is a rare word; we simply do not know what the word meant or how it was used in the first century."
+  },
+  "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#ca249481fe": {
+    "sentence": "John Calvin compared Greek scholars who spent their lives tracing the family tree of Achilles and Ajax.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Calvin on 1:4 (CCEL text of calcom43): curiosity that spent the whole life in examining the genealogy of Achilles and Ajax."
+  },
+  "content/books/1-timothy/ideas/one-mediator.json#2667dd8a8e": {
+    "sentence": "John Calvin held that “all” here refers to classes of people, such as princes and foreign nations, not to every individual person.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Calvin on 2:4: relates to classes of men, and not to individual persons; princes and foreign nations."
+  },
+  "content/books/1-timothy/ideas/one-mediator.json#2eb8ad7402": {
+    "sentence": "John Calvin read “all” as all kinds of people, rulers and foreign nations as well as the humble.",
+    "names": ["Calvin"],
+    "verdict": "fixed",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "The date 1548 is on no page I opened (the CCEL text's dedication is dated 1556), so it is dropped. Calvin on 2:4: no people and no rank excluded; classes of men, not individual persons; princes and foreign nations.",
+    "verified": {
+      "ok": true,
+      "note": "CCEL Calvin on Timothy (calcom43 text), 1 Tim 2:4: 'there is no people and no rank in the world that is excluded from salvation'; 'relates to classes of men, and not to individual persons; for his sole object is, to include in this number princes and foreign nations.' The 1548 date is gone. Matches. (The cited url is the CCEL work index; the text is at the cache txt / chapter pages.)"
+    }
+  },
+  "content/books/1-timothy/ideas/one-mediator.json#8aac39b7d7": {
+    "sentence": "John Chrysostom, preaching about 400, drew the lesson that believers should pray for everyone, even heretics, “and not to persecute.”",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-7-1-timothy"],
+    "note": "Homily 7: we are to pray for all men, and not to persecute; extends it to heretics."
+  },
+  "content/books/1-timothy/ideas/one-mediator.json#aba5aad013": {
+    "sentence": "Polycarp of Smyrna, writing to the Philippians early in the 100s, told them to pray “for kings, and potentates, and princes,” and even for those who persecute them.",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["polycarp-to-the-philippians"],
+    "note": "Polycarp ch. 12: pray for kings, and potentates, and princes, and for those that persecute and hate you."
+  },
+  "content/books/1-timothy/ideas/one-mediator.json#b5f79be43a": {
+    "sentence": "Chrysostom read verse 4 as God truly willing the salvation of every person: “Imitate God!” he preached, and pray for all.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-7-1-timothy"],
+    "note": "Homily 7 has Imitate God! and reads 2:4 as God willing all men to be saved, so pray for all."
+  },
+  "content/books/1-timothy/ideas/one-mediator.json#c7893f9dea": {
+    "sentence": "John Chrysostom read the verse as God willing the salvation of all people, and urged believers to imitate God by praying for all, heathens and heretics included.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-7-1-timothy"],
+    "note": "Homily 7: God wills that all men be saved, pray for Gentiles and heretics, Imitate God!"
+  },
+  "content/books/1-timothy/ideas/one-mediator.json#dfe5aa48ae": {
+    "sentence": "Polycarp told the Philippians to pray for kings, potentates and princes, and for those who persecute them, echoing 1 Timothy 2:2.",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["polycarp-to-the-philippians"],
+    "note": "Polycarp ch. 12: kings, potentates and princes, and those that persecute you."
+  },
+  "content/books/1-timothy/ideas/overseers-and-deacons.json#08c3a2f988": {
+    "sentence": "John Chrysostom said Paul “does not lay down as a rule” that a leader must be married, but forbids having more than one wife.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-10-1-timothy"],
+    "note": "Homily 10: This he does not lay down as a rule, as if he must not be without one, but as prohibiting his having more than one."
+  },
+  "content/books/1-timothy/ideas/overseers-and-deacons.json#29e48fea2f": {
+    "sentence": "John Calvin read the verse as about the wives of deacons and overseers, who should help their husbands in their office.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-1-timothy-3-8"],
+    "note": "Calvin on 3:11: He means the wives both of deacons and of bishops; they must be aids to their husbands in their office."
+  },
+  "content/books/1-timothy/ideas/overseers-and-deacons.json#576036edc3": {
+    "sentence": "Jerome later wrote that “a presbyter is the same as a bishop.”",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-presbyter"],
+    "note": "Presbyter (Wikipedia) quotes Jerome: Therefore a presbyter is the same as a bishop."
+  },
+  "content/books/1-timothy/ideas/overseers-and-deacons.json#5f35bd0b41": {
+    "sentence": "John Chrysostom read it as about women who served as deacons themselves, “those who hold the rank of Deaconesses,” not women in general.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-11-1-timothy"],
+    "note": "Homily 11: He is speaking of those who hold the rank of Deaconesses; not women generally."
+  },
+  "content/books/1-timothy/ideas/overseers-and-deacons.json#655307a6fb": {
+    "sentence": "John Chrysostom held that “husband of one wife” forbids having more than one wife rather than requiring a leader to be married.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-10-1-timothy"],
+    "note": "Homily 10: not a rule that he must be married, but prohibiting more than one wife."
+  },
+  "content/books/1-timothy/ideas/overseers-and-deacons.json#b4421ce222": {
+    "sentence": "In the New Testament, the word presbyter (elder) was often not yet clearly distinguished from overseer, and Jerome wrote that a presbyter is the same as a bishop.",
+    "names": ["Jerome"],
+    "verdict": "ok",
+    "sources": ["wikipedia-presbyter"],
+    "note": "Presbyter often not yet clearly distinguished from overseer in the NT; Jerome quoted."
+  },
+  "content/books/1-timothy/ideas/overseers-and-deacons.json#d38c6467ad": {
+    "sentence": "Early Christian writings such as the Didache and 1 Clement still speak of overseers or presbyters and deacons.",
+    "names": ["Clement"],
+    "verdict": "ok",
+    "sources": ["wikipedia-presbyter"],
+    "note": "Presbyter (Wikipedia): the Didache and 1 Clement show two local offices, presbyters (interchangeable with overseer) and deacons."
+  },
+  "content/books/1-timothy/ideas/the-love-of-money.json#16a204ebe2": {
+    "sentence": "Polycarp's letter to the Philippians quotes 1 Timothy 6:10 and 6:7.",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["polycarp-to-the-philippians"],
+    "note": "Polycarp ch. 4 quotes 6:10 and 6:7."
+  },
+  "content/books/1-timothy/ideas/the-love-of-money.json#3b445c7e0c": {
+    "sentence": "About 180, Irenaeus took the title of his great book against false teaching from 6:20: the Refutation and Overthrow of Knowledge Falsely So-called.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-against-heresies"],
+    "note": "Against Heresies (Wikipedia): c. 180, Greek title Refutation and Overthrow of the Knowledge Falsely So-called, echoing 1 Tim 6:20."
+  },
+  "content/books/1-timothy/ideas/the-love-of-money.json#9d5b73ec1c": {
+    "sentence": "Irenaeus's Against Heresies, written about 180, has the Greek title Refutation and Overthrow of the Knowledge Falsely So-called, from 1 Timothy 6:20.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-against-heresies"],
+    "note": "Wikipedia: c. 180, Greek title from 1 Tim 6:20."
+  },
+  "content/books/1-timothy/ideas/the-love-of-money.json#c38fbdd8e7": {
+    "sentence": "Polycarp of Smyrna, writing early in the 100s, already echoed these lines: “the love of money is the root of all evils,” and we can “carry nothing out” of the world.",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["polycarp-to-the-philippians"],
+    "note": "Polycarp ch. 4: the love of money is the root of all evils; so we can carry nothing out."
+  },
+  "content/books/1-timothy/ideas/the-love-of-money.json#e3e57881a4": {
+    "sentence": "John Chrysostom warned that nothing breeds “pride and arrogance” like wealth.",
+    "names": ["Chrysostom"],
+    "verdict": "fixed",
+    "sources": ["chrysostom-homily-18-1-timothy"],
+    "note": "No source in reach. Added footnote to Homily 18 (1 Tim 6:13-21), on 6:17: nothing so generally produces pride and arrogance as wealth.",
+    "verified": {
+      "ok": true,
+      "note": "New Advent Chrysostom Homily 18 on 1 Tim 6:17: 'knowing that nothing so generally produces pride and arrogance as wealth.' Matches the quoted phrase."
+    }
+  },
+  "content/books/1-timothy/ideas/the-love-of-money.json#f7ec5816d9": {
+    "sentence": "Monsell wrote the hymn “Fight the Good Fight” in 1863, based on 1 Timothy 6:12.",
+    "names": ["Monsell"],
+    "verdict": "ok",
+    "sources": ["wikipedia-fight-the-good-fight"],
+    "note": "Wikipedia: John Samuel Bewley Monsell, published 1863, based on 1 Timothy 6:12."
+  },
+  "content/books/1-timothy/ideas/the-worst-of-sinners.json#1582be71d7": {
+    "sentence": "Jonathan Edwards wrote that reading 1 Timothy 1:17 brought into his soul “a sense of the glory of the Divine Being,” the first such delight in God he remembered.",
+    "names": ["Edwards"],
+    "verdict": "ok",
+    "sources": ["edwards-personal-narrative"],
+    "note": "Quote checked verbatim on the Personal Narrative excerpt."
+  },
+  "content/books/1-timothy/ideas/the-worst-of-sinners.json#1fa3c9e2fa": {
+    "sentence": "Some readers, John Calvin among them, take this as putting them out of the church, so that outside its care they might come back to Christ.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-1-timothy-1-18"],
+    "note": "Calvin on 1:20: excommunication; outside the Church only the dominion of Satan; restored when reconciled and returning to Christ."
+  },
+  "content/books/1-timothy/ideas/the-worst-of-sinners.json#572c907713": {
+    "sentence": "John Calvin read it as excommunication: outside the church the men were left under Satan's rule until they returned to Christ.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-1-timothy-1-18"],
+    "note": "Calvin on 1:20: excommunication, under Satan's dominion until reconciled and returning to Christ."
+  },
+  "content/books/1-timothy/ideas/the-worst-of-sinners.json#6bcde54e51": {
+    "sentence": "Albert Barnes and the Ellicott commentary read it as putting them out of the church together with bodily illness, sent so that the men might be reformed and recovered.",
+    "names": ["Barnes", "Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-1-timothy-1", "barnes-1-timothy-1"],
+    "note": "Ellicott: excommunication with infliction of bodily disease, for ultimate recovery. Barnes: excommunicated them and not improbably brought physical harm, that they might be reformed."
+  },
+  "content/books/1-timothy/ideas/the-worst-of-sinners.json#eece65dea6": {
+    "sentence": "Verse 17 had a deep effect on Jonathan Edwards.",
+    "names": ["Edwards"],
+    "verdict": "ok",
+    "sources": ["edwards-personal-narrative"],
+    "note": "Personal Narrative: reading the words brought a sense of the glory of the Divine Being, the first such inward delight he remembered."
+  },
+  "content/books/1-timothy/ideas/the-worst-of-sinners.json#f5e2724f71": {
+    "sentence": "Barnes points to 1 Corinthians 5:5 for the meaning.",
+    "names": ["Barnes"],
+    "verdict": "ok",
+    "sources": ["barnes-1-timothy-1"],
+    "note": "Barnes on 1:20 tells the reader to compare notes on 1 Corinthians 5:5."
+  },
+  "content/books/1-timothy/ideas/train-yourself-for-godliness.json#0c219daff1": {
+    "sentence": "The Ellicott commentary and the Cambridge Bible judge “who” the original reading, found in the oldest manuscripts, and Westcott and Hort's Greek text follows it.",
+    "names": ["Ellicott"],
+    "verdict": "fixed",
+    "sources": [
+      "ellicott-1-timothy-3",
+      "cambridge-1-timothy-3",
+      "wikipedia-god-manifested-in-the-flesh"
+    ],
+    "note": "Ellicott and Cambridge judge who original, oldest MSS. Cambridge only shows W-H arranging the lines on that reading, so added God manifested in the flesh (Wikipedia): Westcott and Hort endorsed the variant confirmed by ancient manuscripts.",
+    "verified": {
+      "ok": true,
+      "note": "Ellicott (BibleHub) on 1 Tim 3:16: oldest authorities lack 'God', older reading 'who', 'God' from 'well-meant correction of early scribes'. Cambridge Bible: 'no doubt of its original reading being who', backed by Aleph and old versions; it lays out the lines per Westcott and Hort's edition only. Wikipedia God manifested in the flesh: Westcott and Hort 'endorsed the variant confirmed by ancient manuscripts' (the who reading). All parts of line backed."
+    }
+  },
+  "content/books/1-timothy/ideas/train-yourself-for-godliness.json#5771cf63d9": {
+    "sentence": "John William Burgon defended “God” as the traditional reading at length, and some Bibles, such as the New King James Version, still print it.",
+    "names": ["Burgon"],
+    "verdict": "ok",
+    "sources": ["burgon-revision-revised", "biblehub-parallel-1-timothy-3-16"],
+    "note": "Burgon's book includes a Vindication of the Traditional Reading of 1 Timothy III. 16; NKJV prints God."
+  },
+  "content/books/1-timothy/ideas/train-yourself-for-godliness.json#5f771d0b76": {
+    "sentence": "Ellicott thinks “God” was probably a well-meant correction by early scribes.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-1-timothy-3"],
+    "note": "Ellicott: a well-meant correction of early scribes."
+  },
+  "content/books/1-timothy/ideas/train-yourself-for-godliness.json#a5ac447ae4": {
+    "sentence": "Isaac Newton wrote to John Locke in 1690 about 1 Timothy 3:16, concluding that its wording had been altered in the fourth or fifth century; the work was published in 1754.",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": ["newton-project-two-corruptions"],
+    "note": "Newton Project: two letters of 14 November 1690 to Locke; altered in the fourth or fifth century; published 1754."
+  },
+  "content/books/1-timothy/ideas/train-yourself-for-godliness.json#b1f6b68d33": {
+    "sentence": "Isaac Newton wrote on the verse, in letters published in 1754, that its wording had been altered in the 300s or 400s.",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": ["newton-project-two-corruptions"],
+    "note": "Newton Project THEM00099: letters of 1690 to Locke, published 1754; wording altered in the fourth or fifth century."
+  },
+  "content/books/1-timothy/ideas/train-yourself-for-godliness.json#fec71a6d20": {
+    "sentence": "John William Burgon defended “God” as the traditional reading, and some Bibles, such as the New King James Version, still print it.",
+    "names": ["Burgon"],
+    "verdict": "ok",
+    "sources": ["burgon-revision-revised", "biblehub-parallel-1-timothy-3-16"],
+    "note": "Gutenberg: Burgon, The Revision Revised, with a Vindication of the Traditional Reading of 1 Timothy III. 16. Bible Hub: NKJV reads God was manifested in the flesh."
+  },
+  "content/books/1-timothy/ideas/widows-and-elders.json#111f69f9dc": {
+    "sentence": "Chrysostom said Paul bids the church honor widows, “or rather support” them, since they have “no husband to stand up for them.”",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-13-1-timothy"],
+    "note": "Homily 13: or rather support; having no husband to stand up for them."
+  },
+  "content/books/1-timothy/ideas/widows-and-elders.json#3ccd0e68dc": {
+    "sentence": "Chrysostom saw Paul citing both the Law and the words of Christ in 5:18, and read “double honor” as double the support of widows or deacons, or simply liberal support.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-15-1-timothy"],
+    "note": "Homily 15: Law and words of Christ; double support: double that of the widows, or of the deacons, or simply liberal support."
+  },
+  "content/books/1-timothy/ideas/widows-and-elders.json#cdfc42e3f0": {
+    "sentence": "Chrysostom read “honor widows” as a command to support them, since they had no husband to stand up for them.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-13-1-timothy"],
+    "note": "Homily 13: honor widows, or rather support; no husband to stand up for them."
+  },
+  "content/books/1-timothy/ideas/widows-and-elders.json#f7d980a746": {
+    "sentence": "John Chrysostom noticed this.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-15-1-timothy"],
+    "note": "Homily 15: He alleges the Law, he alleges the words of Christ, both agreeing herein."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#09f987b7a2": {
+    "sentence": "Chesna Hinkley adds that the situation in Ephesus is no reason for faithful women not to teach elsewhere.",
+    "names": ["Hinkley"],
+    "verdict": "ok",
+    "sources": ["hinkley-cbe-women-teach"],
+    "note": "Hinkley: The situation in Ephesus is no reason for faithful women not to teach elsewhere."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#0cbbaa3926": {
+    "sentence": "Ellicott took motherhood as the plain sense and this as a deeper one.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["biblehub-commentaries-1-timothy-2-15"],
+    "note": "Ellicott: plain sense the duties of motherhood, with a deeper reference to the Incarnation."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#123945632b": {
+    "sentence": "Steven Baugh wrote that no one had shown there was a feminist culture in first-century Ephesus.",
+    "names": ["Baugh"],
+    "verdict": "ok",
+    "sources": ["baugh-heidelblog-ephesus"],
+    "note": "Baugh: no one has established historically that there was a feminist culture in first-century Ephesus."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#1af8cb0015": {
+    "sentence": "Vincent, Matthew Henry and John Gill read it as salvation through the Child born of a woman.",
+    "names": ["Gill"],
+    "verdict": "ok",
+    "sources": ["biblehub-commentaries-1-timothy-2-15"],
+    "note": "Vincent favors the Messiah reading; Henry, by the Messiah born of a woman; Gill, the incarnate Messiah."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#364a0910d6": {
+    "sentence": "John Chrysostom, preaching about 400, took a stern line: “The woman taught once, and ruined all.”",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-9-1-timothy"],
+    "note": "Homily 9: The woman taught once, and ruined all."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#5dcdbe753a": {
+    "sentence": "Meyer, Bengel, Matthew Poole and the Cambridge Bible read it as women being saved while faithfully living out the calling of motherhood, by faith.",
+    "names": ["Meyer", "Poole"],
+    "verdict": "ok",
+    "sources": ["biblehub-commentaries-1-timothy-2-15"],
+    "note": "Meyer and Bengel as above; Poole, faithful performance of her duty; Cambridge, domestic calling with faith as condition."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#75a2385c02": {
+    "sentence": "John Locke, quoted by Benson, read it as women being brought safely through childbirth; Albert Barnes and Gill rejected this.",
+    "names": ["Benson", "Barnes", "Gill"],
+    "verdict": "ok",
+    "sources": ["biblehub-commentaries-1-timothy-2-15"],
+    "note": "Benson reports Locke: carried safely through child-bearing. Barnes rejects safety in childbirth; Gill rejects a temporal salvation."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#7b59c7c05b": {
+    "sentence": "Some older commentators, such as Gill and Matthew Henry, read it as salvation through the birth of Christ.",
+    "names": ["Gill"],
+    "verdict": "ok",
+    "sources": ["biblehub-commentaries-1-timothy-2-15"],
+    "note": "Bible Hub 2:15: Henry, by the Messiah, born of a woman; Gill grounds it in the incarnate Messiah, not temporal salvation."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#84119ef137": {
+    "sentence": "Thomas Schreiner reads the passage as a rule binding on the church at all times and places, grounded in the order of creation, that keeps the office of pastor for men.",
+    "names": ["Schreiner"],
+    "verdict": "ok",
+    "sources": ["schreiner-9marks-women-pastors"],
+    "note": "Schreiner: a transcultural prohibition binding at all times and places, grounded in creation; women should not serve as pastors."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#86e7f5d3f6": {
+    "sentence": "Andreas Köstenberger in 1995 studied the sentence pattern and argued that both verbs are meant in a positive sense.",
+    "names": ["Köstenberger"],
+    "verdict": "ok",
+    "sources": ["wikipedia-1-timothy-2-12"],
+    "note": "1 Timothy 2:12 (Wikipedia): Köstenberger in 1995 studied the ouk ... oude construction; both didaskein and authentein have a positive sense."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#8bcbd38dda": {
+    "sentence": "Complementarians, such as Thomas Schreiner, see a lasting pattern: certain teaching roles in the church belong to qualified men.",
+    "names": ["Schreiner"],
+    "verdict": "ok",
+    "sources": ["schreiner-9marks-women-pastors"],
+    "note": "Schreiner (9Marks): binding on the church at all times and in all places; women should not serve as pastors."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#a13d7e10b6": {
+    "sentence": "Bengel and Meyer read it as being saved while living out a woman's calling.",
+    "names": ["Meyer"],
+    "verdict": "ok",
+    "sources": ["biblehub-commentaries-1-timothy-2-15"],
+    "note": "Bengel: bearing and training children as a condition; Meyer: the destiny assigned her by God, the fulfilment of which brings salvation."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#bf5e3cc81d": {
+    "sentence": "Richard and Catherine Kroeger, in I Suffer Not a Woman, argued that 1 Timothy opposes a gnostic or early gnostic teaching tied to the Artemis cult, one that gave women an improper role and cast woman as the originator of man.",
+    "names": ["Kroeger"],
+    "verdict": "ok",
+    "sources": ["scholer-themelios-kroeger"],
+    "note": "Scholer review of I Suffer Not a Woman: gnostic or proto-gnostic heresy, Artemis cult, inappropriate role for women, woman as originator of man."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#c95a663282": {
+    "sentence": "Steven Baugh replied that no one has shown there was a feminist culture in first-century Ephesus, and David Scholer judged the evidence for the Kroegers' picture of the error not very clear.",
+    "names": ["Scholer"],
+    "verdict": "ok",
+    "sources": ["baugh-heidelblog-ephesus", "scholer-themelios-kroeger"],
+    "note": "Baugh: no one has established a feminist culture in Ephesus. Scholer: not actually very clear."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#ca1be32c80": {
+    "sentence": "Chrysostom preached that “the woman taught once, and ruined all,” and that God gave women another opportunity of salvation by the bringing up of children.",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-9-1-timothy"],
+    "note": "Homily 9: The woman taught once, and ruined all; another opportunity of salvation, by the bringing up of children."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#cba779e7c3": {
+    "sentence": "David Scholer, who agreed with much of their book, still found the evidence for their picture of the error “not actually very clear.”",
+    "names": ["Scholer"],
+    "verdict": "ok",
+    "sources": ["scholer-themelios-kroeger"],
+    "note": "Scholer agrees with much of the book yet finds the evidence not actually very clear."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#cd4e9b0a06": {
+    "sentence": "Richard and Catherine Kroeger argued that Paul was answering a local error tied to the worship of Artemis at Ephesus, perhaps one that taught that woman was the source of man.",
+    "names": ["Kroeger"],
+    "verdict": "ok",
+    "sources": ["scholer-themelios-kroeger"],
+    "note": "Scholer's review: the Kroegers read 2:11-15 against a gnostic or proto-gnostic heresy tied to the Ephesian Artemis cult, woman as origin of man."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#e37edb1afc": {
+    "sentence": "Egalitarian writers such as Heather Celoria read it as a temporary restriction on certain women in Ephesus, who were to learn their new faith first, not a rule for all women in the church.",
+    "names": ["Celoria"],
+    "verdict": "ok",
+    "sources": ["celoria-cbe-1-timothy-2"],
+    "note": "Celoria (CBE): a temporary restriction; women to learn about their new faith at this time, not teach; not a universal mandate."
+  },
+  "content/books/1-timothy/ideas/women-in-worship.json#e9e0ea7ad9": {
+    "sentence": "Calvin also read the childbearing line broadly, as “enduring all the distresses” of a mother's calling.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Calvin on 2:15: not merely about having children, but about enduring all the distresses."
+  },
+  "content/books/1-timothy/reception.json#0dad6b92d6": {
+    "sentence": "Calvin's commentary on the letters to Timothy read the “all” of 2:4 as all kinds and ranks of people, so no nation or class is shut out.",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Calvin on 2:4: no people and no rank in the world excluded; princes and foreign nations."
+  },
+  "content/books/1-timothy/reception.json#34deacfd2f": {
+    "sentence": "Edwards, a major figure in the First Great Awakening in America, wrote that reading 1:17 was a turning point.",
+    "names": ["Edwards"],
+    "verdict": "fixed",
+    "sources": [
+      "wikipedia-first-epistle-to-timothy",
+      "edwards-personal-narrative"
+    ],
+    "note": "No page dated the 1:17 reading to the end of his student years (the Edwards Wikipedia page places a different experience in his last college year). Dropped the timing; First Epistle page calls him a major figure in the First Great Awakening and the reading an important moment. Added the Personal Narrative.",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia First Epistle to Timothy: Edwards, 'a major figure in the First Great Awakening in the United States, identified reading this verse as an important moment in his religious experience.' Edwards Personal Narrative (libretexts): on reading I Tim. 1:17 he felt 'a sense of the glory of the Divine Being; a new sense, quite different from any thing I ever experienced before.' Timing claim dropped; matches line."
+    }
+  },
+  "content/books/1-timothy/reception.json#3e2b1c4f7d": {
+    "sentence": "Isaac Newton",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-god-manifested-in-the-flesh",
+      "wikipedia-first-epistle-to-timothy"
+    ],
+    "note": "Heading names Newton; both pages discuss his Two Notable Corruptions."
+  },
+  "content/books/1-timothy/reception.json#3eb9626769": {
+    "sentence": "Tertullian said Marcion rejected them; some modern scholars think he never knew them.",
+    "names": ["Tertullian"],
+    "verdict": "ok",
+    "sources": ["wikipedia-first-epistle-to-timothy"],
+    "note": "The page asks whether Marcion knew these letters and rejected them as Tertullian says."
+  },
+  "content/books/1-timothy/reception.json#4227c797c6": {
+    "sentence": "Jonathan Edwards",
+    "names": ["Edwards"],
+    "verdict": "ok",
+    "sources": ["wikipedia-first-epistle-to-timothy"],
+    "note": "Heading names Edwards; the page quotes his Personal Narrative on 1:17."
+  },
+  "content/books/1-timothy/reception.json#444d604cb7": {
+    "sentence": "Newton, better known for physics, studied the Greek manuscripts of the Bible.",
+    "names": ["Newton"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-first-epistle-to-timothy",
+      "wikipedia-god-manifested-in-the-flesh"
+    ],
+    "note": "First Epistle: Newton argues a small change to early Greek versions of 3:16; GMF: he rejected the TR variant theos."
+  },
+  "content/books/1-timothy/reception.json#4ed2cfa655": {
+    "sentence": "Irenaeus of Lyon",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-against-heresies"],
+    "note": "Heading names Irenaeus; Against Heresies page opened."
+  },
+  "content/books/1-timothy/reception.json#517307e393": {
+    "sentence": "John Chrysostom",
+    "names": ["Chrysostom"],
+    "verdict": "ok",
+    "sources": ["chrysostom-homily-7-1-timothy"],
+    "note": "Heading names Chrysostom; the quote (pray for all men, and not to persecute) is in Homily 7."
+  },
+  "content/books/1-timothy/reception.json#56a35ec6f7": {
+    "sentence": "Chrysostom preached eighteen sermons on 1 Timothy.",
+    "names": ["Chrysostom"],
+    "verdict": "fixed",
+    "sources": ["chrysostom-homilies-1-timothy-index"],
+    "note": "The cited homilies do not give a count. Added the New Advent index of Homilies on First Timothy, which lists Homily 1 to Homily 18.",
+    "verified": {
+      "ok": true,
+      "note": "New Advent index of Chrysostom's Homilies on First Timothy lists Argument then Homily 1 to Homily 18. 'Eighteen sermons' backed. Rest of the entry (2:4, 2:12, 2:15) was unchanged and cited to other homilies."
+    }
+  },
+  "content/books/1-timothy/reception.json#845df436b3": {
+    "sentence": "Irenaeus, bishop of Lyon in Gaul, wrote a long book against the Gnostic teachers of his day.",
+    "names": ["Irenaeus"],
+    "verdict": "ok",
+    "sources": ["wikipedia-against-heresies"],
+    "note": "Irenaeus bishop of Lugdunum (Lyon); the work targets the Gnostics."
+  },
+  "content/books/1-timothy/reception.json#a50b8f7d79": {
+    "sentence": "Andreas Köstenberger and other complementarians argued for a lasting rule; Richard and Catherine Kroeger read it against a local error tied to Artemis, a view their critics found unsupported.",
+    "names": ["Köstenberger"],
+    "verdict": "fixed",
+    "sources": ["wikipedia-1-timothy-2-12"],
+    "note": "George Knight is not named on the 1 Timothy 2:12 page, so he is dropped; the date becomes about 1992 to 1995. The page lists Köstenberger (1995) as a complementarian editor and the Kroegers (1992), with Baugh and others as critics.",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia 1 Timothy 2:12: Köstenberger's 1995 study; footnote lists Köstenberger, Schreiner, Baldwin eds. as complementarians; 'Complementarians argue that the instructions... should be accepted as normative in the church today'; Kroegers (Richard and Catherine) tie v.13 to the Artemis cult at Ephesus, Catherine's 1992 work on Artemis/Cybele; critics: Marshall 'cannot be substantiated', Strelan 'Kroeger and Kroeger stand alone'. Matches line."
+    }
+  },
+  "content/books/1-timothy/reception.json#b533bc96e3": {
+    "sentence": "The German theologian Schleiermacher argued that 1 Timothy was not written by Paul.",
+    "names": ["Schleiermacher"],
+    "verdict": "fixed",
+    "sources": ["van-neste-2013-schleiermacher"],
+    "note": "No page in reach named Schleiermacher. Added Van Neste (pastoralepistles.com, 2013): Schleiermacher in 1807 challenged Paul's authorship of 1 Timothy on vocabulary and coherence. The next sentence's Porter and Van Neste as defenders had no backing page and were dropped.",
+    "verified": {
+      "ok": true,
+      "note": "Van Neste (pastoralepistles.com, 2013) names Friedrich Schleiermacher; his 1807 'Concerning the so-called first Letter of Paul to Timothy' 'led the way in questioning the Pauline authorship of 1 Timothy', on vocabulary and incoherent flow of thought. Matches line."
+    }
+  },
+  "content/books/1-timothy/reception.json#ceaf8e0103": {
+    "sentence": "Polycarp of Smyrna",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["polycarp-to-the-philippians"],
+    "note": "Heading names Polycarp; his letter opened (ch. 4 and 12)."
+  },
+  "content/books/1-timothy/reception.json#d1bea4cb40": {
+    "sentence": "A few scholars even think Polycarp wrote it.",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["wikipedia-first-epistle-to-timothy"],
+    "note": "First Epistle to Timothy: Grant, Marshall and Campenhausen believe Polycarp was the actual author."
+  },
+  "content/books/1-timothy/reception.json#dadd419346": {
+    "sentence": "John Calvin",
+    "names": ["Calvin"],
+    "verdict": "ok",
+    "sources": ["calvin-commentary-timothy"],
+    "note": "Heading names Calvin; quote area checked in the CCEL text on 2:4."
+  },
+  "content/books/1-timothy/reception.json#e66f56597c": {
+    "sentence": "The Kroegers and Köstenberger",
+    "names": ["Köstenberger"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-1-timothy-2-12"],
+    "note": "Heading only. Knight dropped (see the entry text)."
+  },
+  "content/books/1-timothy/reception.json#ec2ca9d949": {
+    "sentence": "Polycarp's letter to the church at Philippi echoes 1 Timothy on praying for kings, on the love of money and on bringing nothing into the world.",
+    "names": ["Polycarp"],
+    "verdict": "ok",
+    "sources": ["polycarp-to-the-philippians"],
+    "note": "Polycarp ch. 12 kings and potentates; ch. 4 love of money and carry nothing out."
+  }
+}
