@@ -37,5 +37,94 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "Babel is the place in the land of Shinar where, in Genesis 11, people tried to build “a city with a tower that reaches to the heavens” and God confused their language and scattered them. The name is the Hebrew form of Babylon.[^wikipedia-tower-of-babel] The words “Tower of Babel” never appear in the Bible, which says only “the city and the tower.”[^wikipedia-tower-of-babel] Many scholars link the story to Etemenanki, the great temple tower of Babylon.[^wikipedia-tower-of-babel][^wikipedia-etemenanki]"
+      ],
+      "today": [
+        "No tower stands at Babel today. Babylon's ruins lie on the Euphrates near Hillah in Iraq, about 85 km south of Baghdad.[^wikipedia-babylon] Etemenanki, the ziggurat most often linked to the story, is in ruins about 90 km south of Baghdad.[^wikipedia-etemenanki]"
+      ],
+      "facts": [
+        "The story takes nine verses (Genesis 11:1-9).[^wikipedia-tower-of-babel] The Bible gives no height for the tower; “reaches to the heavens” was a way of saying very high.[^wikipedia-tower-of-babel]",
+        "A tablet from Uruk, copied in 229 BC from an older text, gives Etemenanki seven stages and a height of 91 m on a square base 91 m on each side. Robert Koldewey's digs after 1913 confirmed a mud-brick structure of that kind.[^wikipedia-etemenanki]"
+      ],
+      "landscape": [
+        "Genesis puts the plain in “the land of Shinar,” which here means lower Mesopotamia, between the Tigris and the Euphrates.[^wikipedia-tower-of-babel] The builders used baked brick instead of stone and tar instead of mortar (Genesis 11:3).[^wikipedia-tower-of-babel]"
+      ],
+      "events": [
+        "The story begins when “the whole world had one language and a common form of speech.” People journeyed eastward, found a plain in Shinar and settled there (Genesis 11:1-2).",
+        "They said, “let us build for ourselves a city with a tower that reaches to the heavens, that we may make a name for ourselves and not be scattered over the face of all the earth” (Genesis 11:4).",
+        "“Then the LORD came down to see the city and the tower that the sons of men were building.” He confused their language “so that they will not understand one another’s speech,” and scattered them. They “stopped building the city” (Genesis 11:5-8). The place was called Babel, “for there the LORD confused the language of the whole world” (Genesis 11:9).",
+        "The story is set after the list of nations in Genesis 10, which already says the peoples spread “according to their languages” (Genesis 10:5). Augustine took chapter 11 as going back to tell how that came about.[^wikipedia-tower-of-babel]"
+      ],
+      "meaning": [
+        "Readers have long disagreed over what the builders did wrong. The Jewish historian Josephus, about AD 94, blamed Nimrod, whom he called a tyrant who wanted to turn people from the fear of God. Augustine read pride in the builders.[^wikipedia-tower-of-babel]",
+        "Others point to the builders' own words, which stress staying together and making a name, and read the story as an account of how peoples and languages came to differ.[^wikipedia-tower-of-babel] After Babel, God turns in Genesis 12 from all the nations to one man, Abram, and promises that “all the families of the earth will be blessed through you.”",
+        "Later writers used the name for human pride and power. Revelation names “BABYLON THE GREAT” and announces, “Fallen, fallen is Babylon the great” (Revelation 17:5; 18:2). Many Christians also hear Babel answered at Pentecost, when each person in the crowd heard the apostles in his own language (Acts 2:6). The link is a Christian reading; Genesis does not draw it."
+      ],
+      "people": [
+        "Nimrod's kingdom “began in Babylon, Erech, Accad, and Calneh, in the land of Shinar” (Genesis 10:10). The Bible does not say that he ordered the tower, but later writers such as Josephus tied him to it.[^wikipedia-tower-of-babel]",
+        "The builders are never named. In the retelling called Pseudo-Philo, twelve men who refuse to bring bricks are arrested, Abraham among them.[^wikipedia-tower-of-babel]"
+      ],
+      "visiting": [
+        "The site of Babylon has been open to visitors since 2009, and UNESCO inscribed it in 2019.[^wikipedia-babylon] Etemenanki is a ruin, and the structure is known mostly from a tablet, a stele and Koldewey's digs, not from anything standing.[^wikipedia-etemenanki]"
+      ]
+    },
+    "hover": {
+      "today": "Ruins at Babylon, Iraq",
+      "meaning": "Pride, and many languages"
+    },
+    "eras": {
+      "patriarchs": "Told as the world before Abram",
+      "exodus": "Babylon's ziggurat may be built",
+      "conquest-judges": "Babylon under the Kassites",
+      "kingdom": "Babylon weak; Assyria rules",
+      "divided-kingdom": "Sennacherib razes Babylon, 689 BC",
+      "exile": "Nebuchadnezzar rebuilds the tower",
+      "return": "The tower falls into disrepair",
+      "jesus": "A ruin; the story retold",
+      "early-church": "Pentecost; Josephus blames Nimrod",
+      "after-the-bible": "Retold by rabbis, Muslims, Dante"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "91 m",
+          "label": "tall, on a 91 m square base, in the Uruk tablet",
+          "source": "wikipedia-etemenanki"
+        }
+      ],
+      "events": [
+        {
+          "value": "9 verses",
+          "label": "tell the whole story, Genesis 11:1-9",
+          "source": "wikipedia-tower-of-babel"
+        }
+      ],
+      "today": [
+        {
+          "value": "~90 km",
+          "label": "south of Baghdad, where Etemenanki's ruins lie",
+          "source": "wikipedia-etemenanki"
+        }
+      ]
+    },
+    "callouts": {
+      "meaning": {
+        "kind": "in-dispute",
+        "text": "Was Babel a punishment for pride? That is the classic reading. Some scholars note instead that the text stresses the builders' wish for one people and one language, and read God's act as the origin of cultural differences, not a judgment for sin.[^wikipedia-tower-of-babel]"
+      },
+      "facts": {
+        "kind": "did-you-know",
+        "text": "The phrase “Tower of Babel” does not appear in the Bible. Genesis says “the city and the tower,” or just “the city.”[^wikipedia-tower-of-babel]"
+      },
+      "visiting": {
+        "kind": "look-closer",
+        "text": "The oldest known picture of Etemenanki is the “Tower of Babel Stele,” a black stone found in 2003 in the Schøyen Collection. It dates to 604 to 562 BC, the time of Nebuchadnezzar II.[^wikipedia-etemenanki]"
+      }
+    }
+  }
 }
