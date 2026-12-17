@@ -1,0 +1,44 @@
+{
+  "content/beyond/greek-and-the-nt/ideas/the-earliest-copies.json#b52cc19703": {
+    "sentence": "P46, dated to about AD 175 to 225, holds much of Paul's letters and Hebrews; its leaves are in the Chester Beatty collection and at the University of Michigan.",
+    "names": ["Chester"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-papyrus-46"],
+    "note": "'Chester' is the Chester Beatty collection, not a scholar; Wikipedia Papyrus 46 gives 175-225 and leaves at Chester Beatty and the University of Michigan."
+  },
+  "content/beyond/greek-and-the-nt/ideas/the-gospels-written-down.json#1831cae5b0": {
+    "sentence": "Papias, as quoted by Eusebius",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": ["wikisource-mcgiffert-eusebius-3-39"],
+    "note": "Church History 3.39 quotes Papias's words on Mark."
+  },
+  "content/beyond/greek-and-the-nt/ideas/the-gospels-written-down.json#a575f6f09f": {
+    "sentence": "Church History",
+    "names": ["History"],
+    "verdict": "not-a-scholar",
+    "sources": ["wikipedia-ecclesiastical-history"],
+    "note": "'History' is part of a book title, Church History."
+  },
+  "content/beyond/greek-and-the-nt/ideas/the-gospels-written-down.json#cdbb9d104b": {
+    "sentence": "We have these words because the historian Eusebius copied them, about two hundred years later.",
+    "names": ["Eusebius"],
+    "verdict": "ok",
+    "sources": [
+      "wikisource-mcgiffert-eusebius-3-39",
+      "wikipedia-ecclesiastical-history"
+    ],
+    "note": "Eusebius, Church History 3.39 (McGiffert) quotes Papias; Wikipedia: the work is 4th century, first published about 313, and Papias wrote around 110."
+  },
+  "content/beyond/greek-and-the-nt/ideas/the-gospels-written-down.json#d2d30bb53d": {
+    "sentence": "Papias, writing around AD 110, said that Mark had been Peter's interpreter; his words survive because Eusebius quoted them in his Church History in the fourth century.",
+    "names": ["Papias", "Eusebius", "History"],
+    "verdict": "ok",
+    "sources": [
+      "wikipedia-papias",
+      "wikisource-mcgiffert-eusebius-3-39",
+      "wikipedia-ecclesiastical-history"
+    ],
+    "note": "Wikipedia Papias: work dated around 110; Church History 3.39: Mark 'having become the interpreter of Peter'; the Church History is 4th century."
+  }
+}
