@@ -158,7 +158,6 @@
     "id": "cyark-moen-jo-daro",
     "title": "Moen jo Daro - New Threats to Indus Valley Civilization",
     "author": "Parveen Talpur",
-    "year": 2010,
     "publisher": "CyArk",
     "url": "https://www.cyark.org/about/moen-jo-daro-new-threats-to-indus-valley-civilization",
     "accessed": "2026-12-16",
@@ -196,7 +195,6 @@
     "id": "livius-kanes-kultepe",
     "title": "Kaneš (Kültepe)",
     "author": "Jona Lendering",
-    "year": 2020,
     "publisher": "Livius.org",
     "url": "https://www.livius.org/articles/place/kanes-kultepe/",
     "accessed": "2026-12-16",
@@ -215,15 +213,16 @@
   {
     "id": "ebsco-knossos",
     "title": "Knossos, Crete",
-    "author": "EBSCO Research Starters",
+    "author": "Richard Sheposh",
     "publisher": "EBSCO",
     "url": "https://www.ebsco.com/research-starters/anthropology/knossos-crete",
     "accessed": "2026-12-16",
-    "type": "reference"
+    "type": "reference",
+    "year": 2023
   },
   {
     "id": "ashmolean-labyrinth-myths",
-    "title": "Myths of the Labyrinth",
+    "title": "Myths and Legends of Crete",
     "author": "Ashmolean Museum",
     "publisher": "Ashmolean Museum, University of Oxford",
     "url": "https://ashmolean.org/node/3605096",
@@ -233,7 +232,7 @@
   {
     "id": "cwa-knossos-labyrinth",
     "title": "Knossos: seeking the labyrinth",
-    "author": "Matthew Symonds",
+    "author": "Current World Archaeology",
     "year": 2023,
     "publisher": "Current World Archaeology 118",
     "url": "https://the-past.com/world-archaeology/118/feature/knossos-seeking-the-labyrinth/",
@@ -293,6 +292,103 @@
     "author": "World Heritage USA",
     "publisher": "World Heritage USA",
     "url": "https://worldheritageusa.org/sites/monumental-earthworks-of-poverty-point/",
+    "accessed": "2026-12-16",
+    "type": "reference"
+  },
+  {
+    "id": "manning-thera-second-intermediate-2022",
+    "title": "Second Intermediate Period date for the Thera (Santorini) eruption and historical implications",
+    "author": "Sturt W. Manning",
+    "year": 2022,
+    "publisher": "PLOS ONE",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0274835",
+    "accessed": "2026-12-16",
+    "type": "scholarly"
+  },
+  {
+    "id": "manning-thera-date-debate-blog",
+    "title": "Thera/Santorini date debate: what's new, and why is it important?",
+    "author": "Sturt Manning",
+    "year": 2014,
+    "publisher": "Cornell University blogs",
+    "url": "https://blogs.cornell.edu/sturtmanning/2014/07/07/therasantorini-date-debate-whats-new-and-why-is-it-important/",
+    "accessed": "2026-12-16",
+    "type": "scholarly"
+  },
+  {
+    "id": "heritagedaily-thera-date-debate",
+    "title": "Debate still rages over date of Thera eruption",
+    "author": "Robyn Antanovskii",
+    "year": 2020,
+    "publisher": "HeritageDaily",
+    "url": "https://heritagedaily.com/2020/03/debate-still-rages-over-date-of-thera-eruption/66777",
+    "accessed": "2026-12-16",
+    "type": "reference"
+  },
+  {
+    "id": "parpola-vedic-aryan-india",
+    "title": "Vedic Aryan India",
+    "author": "Asko Parpola",
+    "publisher": "Encyclopedia of India via Encyclopedia.com",
+    "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/vedic-aryan-india",
+    "accessed": "2026-12-16",
+    "type": "scholarly"
+  },
+  {
+    "id": "griffith-rig-veda-1896",
+    "title": "The Rig Veda (translated by Ralph T. H. Griffith)",
+    "author": "Ralph T. H. Griffith",
+    "year": 1896,
+    "publisher": "Global Grey ebooks (2018), via the Internet Archive",
+    "url": "https://dn800302.us.archive.org/0/items/docuv3/Books/Mythology/The%20Rig%20Veda%20-%20translated%20by%20Ralph%20T.%20H.%20Griffith%20%28Global%20Grey%20ebooks%2C%202018%29.pdf",
+    "accessed": "2026-12-16",
+    "type": "primary"
+  },
+  {
+    "id": "unesco-rigveda-memory-of-world",
+    "title": "Rigveda",
+    "author": "UNESCO Memory of the World",
+    "publisher": "UNESCO",
+    "url": "https://www.unesco.org/en/memory-world/rigveda",
+    "accessed": "2026-12-16",
+    "type": "reference"
+  },
+  {
+    "id": "sciencelearn-lapita-cultural-complex",
+    "title": "Lapita cultural complex",
+    "author": "Science Learning Hub",
+    "publisher": "Science Learning Hub – Pokapū Akoranga Pūtaiao",
+    "url": "https://www.sciencelearn.org.nz/resources/3205-lapita-cultural-complex",
+    "accessed": "2026-12-16",
+    "type": "reference"
+  },
+  {
+    "id": "abc-lapita-dna-2016",
+    "title": "DNA reveals Lapita ancestors of Pacific Islanders came from Asia",
+    "author": "Genelle Weule",
+    "year": 2016,
+    "publisher": "ABC News",
+    "url": "https://www.abc.net.au/news/science/2016-10-04/dna-reveals-lapita-ancestors-of-pacific-islanders-came-from-asia/7893100",
+    "accessed": "2026-12-16",
+    "type": "reference"
+  },
+  {
+    "id": "spriggs-lapita-austronesian-prehistory",
+    "title": "The Lapita Culture and Austronesian Prehistory in Oceania",
+    "author": "Matthew Spriggs",
+    "year": 2006,
+    "publisher": "ANU Press, in The Austronesians: Historical and Comparative Perspectives",
+    "url": "https://press-files.anu.edu.au/downloads/press/p69411/pdf/ch0642.pdf",
+    "accessed": "2026-12-16",
+    "type": "scholarly"
+  },
+  {
+    "id": "archaeology-kerma-nubian-kingdom",
+    "title": "A Nubian Kingdom Rises",
+    "author": "Matt Stirn",
+    "year": 2020,
+    "publisher": "Archaeology (Archaeological Institute of America)",
+    "url": "https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/",
     "accessed": "2026-12-16",
     "type": "reference"
   }
