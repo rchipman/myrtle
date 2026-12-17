@@ -29,6 +29,139 @@
       "text": "Esau ran to meet Jacob, embraced him and wept.",
       "certainty": "scripture",
       "refs": ["Gen 33:4"]
+    },
+    {
+      "text": "Rebekah was told that two nations were in her womb and that the older would serve the younger.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:22-23"],
+      "section": "family"
+    },
+    {
+      "text": "Esau was born first, red and covered with hair, and Jacob followed holding his heel; Isaac was sixty.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:24-26"],
+      "section": "family"
+    },
+    {
+      "text": "Esau became a skillful hunter, a man of the field, and Isaac loved him for the wild game he brought.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:27-28"],
+      "section": "role"
+    },
+    {
+      "text": "At forty Esau took two Hittite wives, Judith and Basemath, who brought grief to Isaac and Rebekah.",
+      "certainty": "scripture",
+      "refs": ["Gen 26:34-35"],
+      "section": "family"
+    },
+    {
+      "text": "After seeing that Isaac disapproved of Canaanite women, Esau also married Mahalath, a daughter of Ishmael.",
+      "certainty": "scripture",
+      "refs": ["Gen 28:8-9"],
+      "section": "family"
+    },
+    {
+      "text": "Esau lost his blessing when Jacob, dressed as Esau, took it from the blind Isaac; Esau cried out, “Bless me too, O my father!”",
+      "certainty": "scripture",
+      "refs": ["Gen 27:30-38"],
+      "section": "story"
+    },
+    {
+      "text": "Esau planned to kill Jacob after Isaac's death, and Rebekah sent Jacob to her brother Laban in Haran.",
+      "certainty": "scripture",
+      "refs": ["Gen 27:41-45"],
+      "section": "story"
+    },
+    {
+      "text": "Years later Esau came to meet Jacob with four hundred men, ran to him, embraced him and kissed him, and they both wept.",
+      "certainty": "scripture",
+      "refs": ["Gen 32:6", "Gen 33:1-4"],
+      "section": "story"
+    },
+    {
+      "text": "Esau told Jacob, “I already have plenty, my brother … Keep what belongs to you.”",
+      "certainty": "scripture",
+      "refs": ["Gen 33:9"],
+      "section": "words"
+    },
+    {
+      "text": "Esau moved to Mount Seir because the land could not support his and Jacob's livestock together.",
+      "certainty": "scripture",
+      "refs": ["Gen 36:6-8"],
+      "section": "when-where"
+    },
+    {
+      "text": "Esau's sons by his wives were Eliphaz, Reuel, Jeush, Jalam and Korah, born in Canaan.",
+      "certainty": "scripture",
+      "refs": ["Gen 36:2-5"],
+      "section": "family"
+    },
+    {
+      "text": "God gave Mount Seir to Esau, and Moses told Israel not to provoke his descendants; Israel is told not to despise an Edomite, “for he is your brother.”",
+      "certainty": "scripture",
+      "refs": ["Deut 2:4-5", "Deut 23:7"],
+      "section": "later"
+    },
+    {
+      "text": "Esau and Jacob together buried Isaac.",
+      "certainty": "scripture",
+      "refs": ["Gen 35:29"],
+      "section": "end"
+    },
+    {
+      "text": "Edom's chiefs and kings are listed in Genesis 36, which ends: “Esau was the father of the Edomites.”",
+      "certainty": "scripture",
+      "refs": ["Gen 36:40-43"],
+      "section": "role"
+    },
+    {
+      "text": "Malachi has the LORD say, “Jacob I have loved, but Esau I have hated,” and Paul quotes it.",
+      "certainty": "scripture",
+      "refs": ["Mal 1:2-3", "Rom 9:13"],
+      "section": "later"
+    },
+    {
+      "text": "Hebrews calls Esau “godless” for selling his birthright for a single meal, and says he found no ground for repentance though he sought the blessing with tears.",
+      "certainty": "scripture",
+      "refs": ["Heb 12:16-17"],
+      "section": "later"
+    },
+    {
+      "text": "Obadiah condemns Edom for standing aloof on the day strangers carried off Jerusalem's wealth.",
+      "certainty": "scripture",
+      "refs": ["Obad 1:10-14"],
+      "section": "later"
+    },
+    {
+      "text": "Rabbinic and Jewish tradition mostly paints Esau darkly, and the Book of Jubilees has him attack Jacob after Isaac's death and die by Jacob's arrow.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-esau"],
+      "section": "later"
+    },
+    {
+      "text": "The Babylonian Talmud says Esau was killed at Jacob's funeral when he opposed the burial in the cave of Machpelah.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-esau"],
+      "section": "end"
+    },
+    {
+      "text": "Some scholars read the twins' story as a way of explaining why Israel, the younger kingdom, came to rule Edom.",
+      "certainty": "debated",
+      "refs": ["Gen 25:23"],
+      "sources": ["wikipedia-esau"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Two brothers",
+          "text": "Genesis presents Esau as a man with wives, sons and a move to Seir, and names him the father of the Edomites.",
+          "sources": ["wikipedia-esau"]
+        },
+        {
+          "label": "Two peoples",
+          "text": "Many scholars read the brothers as the peoples of Israel and Edom, and the story as an explanation of the later relationship between them.",
+          "sources": ["wikipedia-esau"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -36,5 +169,83 @@
     "people": ["jacob", "isaac", "rebekah"],
     "themes": ["blessing"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Esau is the elder twin son of Isaac and Rebekah, born red and hairy and grown into a skillful hunter. He sold his birthright for a bowl of stew and lost his father's blessing to his brother Jacob. Years later he met Jacob with open arms. Genesis calls him Edom and the father of the Edomites.[^wikipedia-esau]"
+      ],
+      "when-where": [
+        "Esau grew up in Isaac's household in the south of Canaan, near Beer-lahai-roi and Beersheba (Genesis 25:11; 28:10).",
+        "After he and Jacob had grown rich, their flocks were too many to share one land, so Esau took his family and his goods to the hill country of Seir, the land of Edom, and settled there (Genesis 36:6-8). Genesis gives no dates; the family stories belong to the age of the patriarchs.[^wikipedia-esau]"
+      ],
+      "family": [
+        "Isaac was sixty when Rebekah bore twins after twenty years of marriage. The LORD had told her, “Two nations are in your womb … the older will serve the younger” (Genesis 25:20-26). Esau was born first, “red, covered with hair like a fur coat,” and Jacob came out holding his heel.",
+        "At forty Esau married two Hittite women, Judith and Basemath, “and they brought grief to Isaac and Rebekah” (Genesis 26:34-35). Later he also married Mahalath, a daughter of Ishmael (Genesis 28:8-9). The wives' names in Genesis 36 differ from those lists; scholars have suggested some women went by more than one name.[^wikipedia-esau]",
+        "His sons were Eliphaz, Reuel, Jeush, Jalam and Korah (Genesis 36:4-5)."
+      ],
+      "role": [
+        "Esau was the firstborn, so the birthright and the first blessing should have been his. He was “a skillful hunter, a man of the field,” and Isaac loved him for the wild game he brought home (Genesis 25:27-28).",
+        "Genesis names him the head of a nation: “Esau was the father of the Edomites,” with chiefs and kings who ruled “before any king reigned over the Israelites” (Genesis 36:9, 31, 43)."
+      ],
+      "story": [
+        "Esau came in from the field famished and asked for “some of that red stew.” Jacob answered, “First sell me your birthright.” Esau said, “I am about to die, so what good is a birthright to me?” and swore it away for bread and lentil stew. “Thus Esau despised his birthright.” (That red stew is why he was also called Edom, a word that sounds like “red.”) (Genesis 25:29-34)",
+        "When Isaac was old and blind he sent Esau to hunt game and cook a meal so that he might bless him. Rebekah overheard, and Jacob, wearing Esau's clothes and goat skin on his hands, brought the food first and received the blessing. Esau came back to find it gone: he “let out a loud and bitter cry” and asked, “Bless me too, O my father!” (Genesis 27:1-38).",
+        "Isaac's last words to him were hard: he would “live by the sword and serve your brother,” but “when you rebel, you will tear his yoke from your neck” (Genesis 27:40). Esau resolved to kill Jacob once their father was dead, and Rebekah sent Jacob away to Haran (Genesis 27:41-45).",
+        "Many years later Jacob heard that Esau was coming with four hundred men and was afraid (Genesis 32:6-8). But Esau “ran to him and embraced him, threw his arms around his neck, and kissed him. And they both wept.” He first refused Jacob's gifts, “I already have plenty, my brother,” and accepted them only when Jacob pressed him (Genesis 33:4, 9-11)."
+      ],
+      "words": [
+        "Esau speaks briefly and from the gut. “I am about to die, so what good is a birthright to me?” (Genesis 25:32). “Is he not rightly named Jacob? For he has cheated me twice” (Genesis 27:36).",
+        "His kindest words come at the reunion: “I already have plenty, my brother … Keep what belongs to you” (Genesis 33:9)."
+      ],
+      "character": [
+        "Genesis shows a man who lives for the moment. He gave up a birthright for one meal, and the narrator's verdict is that he “despised” it (Genesis 25:34). His grief at losing the blessing is real, and so is his rage afterwards, when he plans to kill his brother (Genesis 27:34, 41).",
+        "Yet he is also the one who forgives. Many years on he runs to his brother and embraces him, which Jacob compares to seeing “the face of God” (Genesis 33:10). Jewish commentary has mostly read Esau harshly and doubted that reconciliation.[^wikipedia-esau]"
+      ],
+      "end": [
+        "Genesis does not record Esau's death. It last shows him with Jacob at their father's burial: “his sons Esau and Jacob buried him” (Genesis 35:29).",
+        "A Talmudic tradition says Esau was killed when he tried to block Jacob's burial in the cave of Machpelah.[^wikipedia-esau]"
+      ],
+      "later": [
+        "Israel was told to treat Esau's descendants as kin: “Do not provoke them, for I will not give you any of their land, not even a footprint, because I have given Mount Seir to Esau” (Deuteronomy 2:5), and “Do not despise an Edomite, for he is your brother” (Deuteronomy 23:7). Yet Edom refused to let Israel pass (Numbers 20:14-21), rebelled against Judah (2 Kings 8:20-22) and gloated when Jerusalem fell (Psalm 137:7; Obadiah 1:10-14).",
+        "Malachi opens with the LORD's words, “Jacob I have loved, but Esau I have hated” (Malachi 1:2-3), and Paul quotes them in Romans 9:13 while explaining that God chose before the twins were born. Hebrews warns against being “godless like Esau, who for a single meal sold his birthright” (Hebrews 12:16-17).",
+        "Later Jewish writing darkened his image. The Book of Jubilees has Esau's sons make war on Jacob and Jacob kill him, and Jewish folklore made the Roman emperor Titus a descendant of Esau.[^wikipedia-esau]"
+      ],
+      "outside": [
+        "Many scholars think the Jacob and Esau story reflects the later relationship between Israel and Edom, and was told to explain why the younger kingdom, Israel, held power over Edom.[^wikipedia-esau]"
+      ],
+      "questions": [
+        "Esau gave up a birthright for a meal, but he wept when he lost the blessing. What does that difference tell you about what he valued and when?",
+        "Esau embraced Jacob and said, “I already have plenty.” What might have made forgiveness possible after so long?",
+        "Hebrews and Malachi speak harshly of Esau, but Deuteronomy calls his people “brother.” How can a story hold both?"
+      ]
+    },
+    "hover": {
+      "role": "Elder twin, father of Edom",
+      "when-where": "Isaac's camp, then Mount Seir",
+      "story": "Sold his birthright; forgave Jacob"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "60",
+          "label": "Isaac's age when the twins were born (Gen 25:26)",
+          "source": "wikipedia-esau"
+        }
+      ],
+      "story": [
+        {
+          "value": "400",
+          "label": "men with Esau when he met Jacob (Gen 33:1)",
+          "source": "wikipedia-esau"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "did-you-know",
+        "text": "Edom, the name Genesis also gives Esau, means “red.” The writer ties it to both his red skin at birth and the red stew he asked for.[^wikipedia-esau]"
+      }
+    }
+  }
 }
