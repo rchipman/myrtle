@@ -32,9 +32,10 @@ import {
   useToday,
   type JourneyData,
 } from "@/lib/progress/hooks";
-import { dueReviewsFor, questionKey } from "@/lib/progress/rules";
+import { dueQuestionKeys, questionKey } from "@/lib/progress/rules";
 import { markSeen, recordView, saveReflection } from "@/lib/progress/store";
 import { usePath, usePathProgress } from "./path-context";
+import { useReviewShown } from "./session-steps";
 import { cn } from "@/lib/cn";
 
 /** The card's moment, loaded only when one is due, so the cards and the
@@ -389,15 +390,10 @@ export function SessionCheck({
     where: pool[k].where,
     verse: pool[k].verse,
   }));
+  // A stop with nothing due has no Review step (SessionSteps), so this is
+  // only a fallback for a link that lands here after the reader answered.
   if (own.length + due.length === 0)
-    return (
-      <>
-        <p className="mb-(--space-6) font-reading text-lg leading-relaxed">
-          Nothing from earlier steps is due for review today.
-        </p>
-        <SessionCards session={session} faces={faces} />
-      </>
-    );
+    return <SessionCards session={session} faces={faces} />;
   return (
     <FixedCheck
       session={session}
@@ -433,30 +429,37 @@ function FixedCheck({
 
 function pickDue(
   pool: Record<string, ReviewPoolItem>,
-  progress: Parameters<typeof dueReviewsFor>[0],
+  progress: NonNullable<ReturnType<typeof useProgress>>,
   today: string,
 ) {
-  return dueReviewsFor(progress, today)
-    .map((c) => questionKey(c.quiz, c.q))
-    .filter((k) => pool[k])
-    .slice(0, 3);
+  return dueQuestionKeys(progress, today, Object.keys(pool)).slice(0, 3);
 }
 
-function SessionCards({
+/**
+ * The cards a stop's questions earn. They sit under the Review questions; on a
+ * stop with no Review step they ride on Reflect as a short row.
+ */
+export function SessionCards({
   session,
   faces,
+  compact,
 }: {
   session: string;
   faces: CardFaceDisplay[];
+  /** On Reflect, when the stop has no Review step. */
+  compact?: boolean;
 }) {
   const p = usePathProgress();
   const s = stepOf(p, session);
   const collected = new Set(s?.collected ?? []);
   if (faces.length === 0) return null;
   return (
-    <section aria-labelledby="session-cards">
+    <section
+      aria-labelledby="session-cards"
+      className={compact ? "mt-(--space-8)" : undefined}
+    >
       <h3 id="session-cards" className="type-headline-s">
-        Your cards from this step
+        {compact ? "Cards you collected here" : "Your cards from this step"}
       </h3>
       <p className="mt-1 type-ui-caption text-ink-muted" role="status">
         {s
@@ -753,4 +756,17 @@ export function NextStep({
       )}
     </div>
   );
+}
+
+/** The step's cards, on the step after a skipped Review. Nothing when Review shows. */
+export function CardsWhenReviewSkipped({
+  session,
+  faces,
+}: {
+  session: string;
+  faces: CardFaceDisplay[];
+}) {
+  const shown = useReviewShown();
+  if (shown) return null;
+  return <SessionCards session={session} faces={faces} compact />;
 }

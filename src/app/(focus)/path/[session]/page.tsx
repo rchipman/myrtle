@@ -22,6 +22,7 @@ import {
   NextStep,
   Reflection,
   SessionCheck,
+  CardsWhenReviewSkipped,
   SessionFrame,
   type ReviewPoolItem,
 } from "@/components/path/session-parts";
@@ -541,12 +542,13 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           },
         ]
       : []),
-    ...(Object.keys(pool).length || faces.length
+    ...(Object.keys(pool).length
       ? [
           {
             id: "review",
             label: "Review",
             quiz: true,
+            skipUnlessDue: Object.keys(pool),
             title: "Review",
             content: (
               <SessionCheck
@@ -573,6 +575,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             session={session.id}
             prompt={session.reflect ?? "What stayed with you from this step?"}
           />
+          <CardsWhenReviewSkipped session={session.id} faces={faces} />
         </>
       ),
     },

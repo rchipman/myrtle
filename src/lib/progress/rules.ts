@@ -259,6 +259,22 @@ export function dueReviewsFor(state: ProgressState, today: Day): ReviewCard[] {
     .sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : 0));
 }
 
+/**
+ * The due review questions, by questionKey, limited to the ones a page can
+ * show (its pool), the most overdue first. A Path stop asks this when it opens
+ * to decide whether it has a Review step at all.
+ */
+export function dueQuestionKeys(
+  state: ProgressState,
+  today: Day,
+  available: Iterable<string>,
+): string[] {
+  const have = new Set(available);
+  return dueReviewsFor(state, today)
+    .map((c) => questionKey(c.quiz, c.q))
+    .filter((k) => have.has(k));
+}
+
 // ---------- quiz scores ----------
 
 /** The latest answer to each question, by questionKey. */

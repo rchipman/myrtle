@@ -1,7 +1,15 @@
 "use client";
 
 import { ArrowLeft, ArrowRight, ChevronRight } from "lucide-react";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import { FocusCard } from "@/components/myrtle/focus-card";
 import { usePath } from "./path-context";
 import { PathPassportButton } from "./path-passport-button";
@@ -9,6 +17,8 @@ import { cn } from "@/lib/cn";
 import type { Backdrop } from "@/components/myrtle/art-swap";
 import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
 import { buttonClass } from "@/components/myrtle/button";
+import { useProgress, useToday } from "@/lib/progress/hooks";
+import { dueQuestionKeys } from "@/lib/progress/rules";
 
 export type SessionStep = {
   /** The step's anchor ("where", "read-1", "check"…), kept in the URL hash. */
@@ -36,7 +46,17 @@ export type SessionStep = {
   backdrop?: Backdrop;
   /** The step asks questions: its segment of the bar ends in a diamond. */
   quiz?: boolean;
+  /** The step is left out when none of these question keys is due for review
+   * today. Decided once, when the stop opens, so the count holds. */
+  skipUnlessDue?: string[];
 };
+
+const ReviewShown = createContext(false);
+
+/** Whether this stop shows a Review step (its cards ride on Reflect if not). */
+export function useReviewShown() {
+  return useContext(ReviewShown);
+}
 
 const PRIMARY = `${buttonClass()} whitespace-nowrap`;
 const QUIET = buttonClass("quiet");
@@ -54,7 +74,7 @@ const QUIET = buttonClass("quiet");
  * screen reader starts there. Reading is never gated.
  */
 export function SessionSteps({
-  steps,
+  steps: allSteps,
   backHref,
   backLabel,
   title,
@@ -70,6 +90,27 @@ export function SessionSteps({
   overline: ReactNode;
 }) {
   const path = usePath();
+  const progress = useProgress();
+  const today = useToday();
+  // Which skippable steps to leave out, fixed the first time the reader's
+  // records are in; until then every step shows.
+  const [skipped, setSkipped] = useState<string[] | null>(null);
+  if (!skipped && progress && today)
+    setSkipped(
+      allSteps
+        .filter(
+          (s) =>
+            s.skipUnlessDue &&
+            dueQuestionKeys(progress, today, s.skipUnlessDue).length === 0,
+        )
+        .map((s) => s.id),
+    );
+  const steps = useMemo(
+    () =>
+      skipped ? allSteps.filter((s) => !skipped.includes(s.id)) : allSteps,
+    [allSteps, skipped],
+  );
+  const reviewShown = steps.some((s) => s.id === "review");
   const [index, setIndex] = useState(0);
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);
   const scroller = useRef<HTMLDivElement>(null);
@@ -89,13 +130,18 @@ export function SessionSteps({
   useEffect(() => {
     const fromHash = () => {
       const id = decodeURIComponent(location.hash.slice(1));
-      const i = steps.findIndex((s) => s.id === id);
+      let i = steps.findIndex((s) => s.id === id);
+      // A link to a step this stop skipped lands on the one after it.
+      if (i < 0 && skipped?.includes(id)) {
+        const at = allSteps.findIndex((s) => s.id === id);
+        i = steps.findIndex((s) => allSteps.indexOf(s) > at);
+      }
       if (i >= 0) setIndex(i);
     };
     fromHash();
     window.addEventListener("hashchange", fromHash);
     return () => window.removeEventListener("hashchange", fromHash);
-  }, [steps]);
+  }, [steps, allSteps, skipped]);
 
   useEffect(() => {
     if (!moved.current) return;
@@ -141,159 +187,164 @@ export function SessionSteps({
       : null;
 
   return (
-    <FocusCard
-      className="session-focus"
-      // on a path the passport is the award, not a book's deck (Rob,
-      // 2026-12-13); a session outside a path keeps the deck
-      corner={path ? <PathPassportButton /> : undefined}
-      deck={here.book ?? steps.find((st) => st.book)?.book}
-      label={title}
-      caption={
-        <span className="flex min-w-0 items-center gap-1.5">
-          {/* On a phone the step alone: the session's name is a step away. */}
-          <span className="min-w-0 shrink-[3] truncate max-sm:hidden">
-            {index === 0 ? backLabel : title}
+    <ReviewShown.Provider value={reviewShown}>
+      <FocusCard
+        className="session-focus"
+        // on a path the passport is the award, not a book's deck (Rob,
+        // 2026-12-13); a session outside a path keeps the deck
+        corner={path ? <PathPassportButton /> : undefined}
+        deck={here.book ?? steps.find((st) => st.book)?.book}
+        label={title}
+        caption={
+          <span className="flex min-w-0 items-center gap-1.5">
+            {/* On a phone the step alone: the session's name is a step away. */}
+            <span className="min-w-0 shrink-[3] truncate max-sm:hidden">
+              {index === 0 ? backLabel : title}
+            </span>
+            <ChevronRight
+              aria-hidden
+              className="size-3 shrink-0 max-sm:hidden"
+            />
+            <span className="min-w-0 truncate text-ink">
+              {here.crumb ?? here.label}
+            </span>
+            {here.mark}
           </span>
-          <ChevronRight aria-hidden className="size-3 shrink-0 max-sm:hidden" />
-          <span className="min-w-0 truncate text-ink">
-            {here.crumb ?? here.label}
-          </span>
-          {here.mark}
-        </span>
-      }
-      status={`${here.label} · ${index + 1} of ${total}`}
-      leave={{
-        href: backHref,
-        label: `Leave this step: back to ${backLabel}`,
-      }}
-      progress={{
-        count: total,
-        at: index,
-        label: "Parts of this step",
-        part:
-          flow?.count && flow.count > 1 && flow.at !== undefined
-            ? { at: flow.at, count: flow.count }
-            : undefined,
-        select: {
-          go,
-          name: (i) =>
-            `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
-        },
-        marked: (i) => !!steps[i].quiz,
-      }}
-      backdrop={backdrop}
-      onForward={onForward}
-      onBack={onBack}
-      scroller={scroller}
-      footer={
-        <div className="grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
-          {index > 0 || backInside ? (
-            <button
-              type="button"
-              onClick={() => (backInside ? turn(-1) : go(index - 1))}
-              className={QUIET}
-            >
-              <ArrowLeft aria-hidden className="size-4" />
-              Back
-            </button>
-          ) : (
-            <p className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
-              {overline}
-            </p>
-          )}
-          <span className="justify-self-center type-ui-caption">
-            {here.foot}
-          </span>
-          {waiting ? null : moreInside ? (
-            <button
-              type="button"
-              onClick={() => turn(1)}
-              className={`${PRIMARY} justify-self-end`}
-            >
-              <span>
-                {flow!.label}
-                {flow!.sub && (
-                  <span className="text-on-ink/70 tabular-nums">
-                    {" "}
-                    · {flow!.sub}
-                  </span>
-                )}
-              </span>
-              <ArrowRight aria-hidden className="size-4" />
-            </button>
-          ) : (
-            after && (
+        }
+        status={`${here.label} · ${index + 1} of ${total}`}
+        leave={{
+          href: backHref,
+          label: `Leave this step: back to ${backLabel}`,
+        }}
+        progress={{
+          count: total,
+          at: index,
+          label: "Parts of this step",
+          part:
+            flow?.count && flow.count > 1 && flow.at !== undefined
+              ? { at: flow.at, count: flow.count }
+              : undefined,
+          select: {
+            go,
+            name: (i) =>
+              `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
+          },
+          marked: (i) => !!steps[i].quiz,
+        }}
+        backdrop={backdrop}
+        onForward={onForward}
+        onBack={onBack}
+        scroller={scroller}
+        footer={
+          <div className="grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
+            {index > 0 || backInside ? (
               <button
                 type="button"
-                onClick={() => go(index + 1)}
+                onClick={() => (backInside ? turn(-1) : go(index - 1))}
+                className={QUIET}
+              >
+                <ArrowLeft aria-hidden className="size-4" />
+                Back
+              </button>
+            ) : (
+              <p className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
+                {overline}
+              </p>
+            )}
+            <span className="justify-self-center type-ui-caption">
+              {here.foot}
+            </span>
+            {waiting ? null : moreInside ? (
+              <button
+                type="button"
+                onClick={() => turn(1)}
                 className={`${PRIMARY} justify-self-end`}
               >
                 <span>
-                  Continue
-                  <span className="max-sm:sr-only">: {after.label}</span>
+                  {flow!.label}
+                  {flow!.sub && (
+                    <span className="text-on-ink/70 tabular-nums">
+                      {" "}
+                      · {flow!.sub}
+                    </span>
+                  )}
                 </span>
                 <ArrowRight aria-hidden className="size-4" />
               </button>
-            )
-          )}
-        </div>
-      }
-    >
-      {/* Centred in the card when the step is shorter than the card. */}
-      <div className="flex min-h-full flex-col">
-        {/* The first step's lead runs the card's full width from under the
+            ) : (
+              after && (
+                <button
+                  type="button"
+                  onClick={() => go(index + 1)}
+                  className={`${PRIMARY} justify-self-end`}
+                >
+                  <span>
+                    Continue
+                    <span className="max-sm:sr-only">: {after.label}</span>
+                  </span>
+                  <ArrowRight aria-hidden className="size-4" />
+                </button>
+              )
+            )}
+          </div>
+        }
+      >
+        {/* Centred in the card when the step is shorter than the card. */}
+        <div className="flex min-h-full flex-col">
+          {/* The first step's lead runs the card's full width from under the
           progress bar (Rob, 2026-12-13: "bleed it into the top of the step
           and be full width with a max height"). */}
-        {index === 0 && steps[0].lead && (
-          <div className="shrink-0">{steps[0].lead}</div>
-        )}
-        <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-5 pb-10 sm:px-7 md:px-0">
-          <header className="pt-(--space-3)">
-            <h1
-              className={cn(
-                "text-balance",
-                index === 0 ? "text-center type-headline-m" : "sr-only",
-              )}
-            >
-              {title}
-            </h1>
-          </header>
-
-          {steps.map((s, i) => (
-            <section
-              key={s.id}
-              ref={(el) => {
-                sections.current[i] = el;
-              }}
-              id={s.id}
-              data-step
-              hidden={i !== index}
-              aria-labelledby={`${s.id}-h`}
-              className={cn("step-in", index === 0 && "pt-(--space-4)")}
-            >
-              <h2
-                id={`${s.id}-h`}
-                ref={(el) => {
-                  headings.current[i] = el;
-                }}
-                tabIndex={-1}
+          {index === 0 && steps[0].lead && (
+            <div className="shrink-0">{steps[0].lead}</div>
+          )}
+          <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-5 pb-10 sm:px-7 md:px-0">
+            <header className="pt-(--space-3)">
+              <h1
                 className={cn(
-                  "type-headline-m text-balance outline-none",
-                  s.quietTitle && "sr-only",
+                  "text-balance",
+                  index === 0 ? "text-center type-headline-m" : "sr-only",
                 )}
               >
-                {s.title}
-              </h2>
-              <div className={s.quietTitle ? undefined : "mt-(--space-5)"}>
-                {s.content}
-              </div>
-            </section>
-          ))}
-          <p aria-live="polite" className="sr-only">
-            Part {index + 1} of {total}: {here.label}
-          </p>
+                {title}
+              </h1>
+            </header>
+
+            {steps.map((s, i) => (
+              <section
+                key={s.id}
+                ref={(el) => {
+                  sections.current[i] = el;
+                }}
+                id={s.id}
+                data-step
+                hidden={i !== index}
+                aria-labelledby={`${s.id}-h`}
+                className={cn("step-in", index === 0 && "pt-(--space-4)")}
+              >
+                <h2
+                  id={`${s.id}-h`}
+                  ref={(el) => {
+                    headings.current[i] = el;
+                  }}
+                  tabIndex={-1}
+                  className={cn(
+                    "type-headline-m text-balance outline-none",
+                    s.quietTitle && "sr-only",
+                  )}
+                >
+                  {s.title}
+                </h2>
+                <div className={s.quietTitle ? undefined : "mt-(--space-5)"}>
+                  {s.content}
+                </div>
+              </section>
+            ))}
+            <p aria-live="polite" className="sr-only">
+              Part {index + 1} of {total}: {here.label}
+            </p>
+          </div>
         </div>
-      </div>
-    </FocusCard>
+      </FocusCard>
+    </ReviewShown.Provider>
   );
 }

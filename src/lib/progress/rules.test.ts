@@ -15,6 +15,7 @@ import {
   parseReflectionKey,
   chaptersRead,
   diveProgress,
+  dueQuestionKeys,
   dueReviewsFor,
   isEarned,
   markCounts,
@@ -322,6 +323,14 @@ describe("spaced review", () => {
     const log = reviewLog(answers);
     expect(log.correctReviews).toBe(1);
     expect(log.onTime).toBe(0);
+  });
+  it("names only the due questions a page can show, so a stop with none drops its Review step", () => {
+    const s = state({ answers: [ans("q1", false, "2026-12-01")] });
+    expect(dueQuestionKeys(s, "2026-12-02", ["loyal-quiz/q1"])).toEqual([
+      "loyal-quiz/q1",
+    ]);
+    expect(dueQuestionKeys(s, "2026-12-02", ["other/q9"])).toEqual([]);
+    expect(dueQuestionKeys(s, "2026-12-01", ["loyal-quiz/q1"])).toEqual([]);
   });
   it("never schedules a question answered right the first time", () => {
     const s = state({ answers: [ans("q1", true, "2026-12-01")] });
