@@ -40,6 +40,86 @@
       "text": "A tomb said to be Ezekiel's stands at al-Kifl in Iraq, near Babylon. It was long a Jewish pilgrimage site, and a mosque was later built over it.",
       "certainty": "tradition",
       "sources": ["wikipedia-ezekiel"]
+    },
+    {
+      "text": "Ezekiel's first vision came in the fifth year of King Jehoiachin's exile, by the River Kebar.",
+      "certainty": "scripture",
+      "refs": ["Ezek 1:1-3"],
+      "section": "when-where"
+    },
+    {
+      "text": "The word of the LORD called Ezekiel a watchman for the house of Israel, to give them a warning from Him.",
+      "certainty": "scripture",
+      "refs": ["Ezek 3:17", "Ezek 33:7"],
+      "section": "role"
+    },
+    {
+      "text": "Ezekiel was told to draw Jerusalem on a brick and lay siege to it, and to pack his bags and leave by night, as signs to the exiles.",
+      "certainty": "scripture",
+      "refs": ["Ezek 4:1-3", "Ezek 12:3-6"],
+      "section": "story"
+    },
+    {
+      "text": "In a vision Ezekiel was carried to Jerusalem and saw the glory of the LORD leave the temple.",
+      "certainty": "scripture",
+      "refs": ["Ezek 8:3-4", "Ezek 10:18-19"],
+      "section": "story"
+    },
+    {
+      "text": "A fugitive from Jerusalem told Ezekiel in the twelfth year of the exile, “The city has been taken!”",
+      "certainty": "scripture",
+      "refs": ["Ezek 33:21"],
+      "section": "story"
+    },
+    {
+      "text": "In the valley of dry bones, Ezekiel was told to prophesy to the bones, and God promised to open the graves of Israel and bring His people home.",
+      "certainty": "scripture",
+      "refs": ["Ezek 37:1-14"],
+      "section": "story"
+    },
+    {
+      "text": "Ezekiel's last dated vision, of a new temple and city, came in the twenty-fifth year of the exile.",
+      "certainty": "scripture",
+      "refs": ["Ezek 40:1-2", "Ezek 48:35"],
+      "section": "end"
+    },
+    {
+      "text": "God promised to give His people a new heart and a new spirit, taking away their heart of stone.",
+      "certainty": "scripture",
+      "refs": ["Ezek 36:26", "Ezek 11:19"],
+      "section": "words"
+    },
+    {
+      "text": "Ezekiel's tomb is shown at al-Kifl in Iraq, and another at Ergani in Turkey is also thought to be his.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ezekiel"],
+      "section": "end"
+    },
+    {
+      "text": "Revelation takes up Ezekiel's four living creatures, the battle with Gog of Magog and the river from the temple.",
+      "certainty": "consensus",
+      "refs": ["Rev 4:6", "Rev 20:7-8", "Rev 22:1"],
+      "sources": ["wikipedia-ezekiel"],
+      "section": "later"
+    },
+    {
+      "text": "What Ezekiel's “thirtieth year” means is debated.",
+      "certainty": "debated",
+      "section": "outside",
+      "refs": ["Ezek 1:1"],
+      "sources": ["wikipedia-ezekiel"],
+      "positions": [
+        {
+          "label": "His age",
+          "text": "It may be Ezekiel's own age when the first vision came, making him fifty-two at his last dated vision.",
+          "sources": ["wikipedia-ezekiel"]
+        },
+        {
+          "label": "From Josiah's reform",
+          "text": "The Targum and Seder Olam Rabba count it from 622 BC, when the Book of the Law was found in the temple.",
+          "sources": ["wikipedia-ezekiel"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -52,5 +132,85 @@
     "people": ["jehoiachin"],
     "places": ["chebar", "tel-abib", "babylon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ezekiel was a priest taken to Babylon with the first exiles. By the River Kebar he saw God's glory on a moving throne and was sent to speak to a stubborn people. He warned that Jerusalem would fall, acted out his message in strange ways, and after the city fell he promised that God would give His people new hearts and bring them home.[^wikipedia-ezekiel]"
+      ],
+      "when-where": [
+        "Ezekiel lived among the exiles “by the River Kebar” at Tel-abib, in the land of the Chaldeans (Ezekiel 1:1-3; 3:15). The elders of Judah came and sat in his house to hear him (Ezekiel 8:1).",
+        "His first vision came in the fifth year of King Jehoiachin's exile, which is about 593 BC. His last dated message is from April 571 BC, so his work spans about 22 years.[^wikipedia-ezekiel]"
+      ],
+      "family": [
+        "Ezekiel was “the priest, the son of Buzi” (Ezekiel 1:3). His name means “God strengthens,” or “may God strengthen.”[^wikipedia-ezekiel]",
+        "He had a wife, and the LORD told him she would die suddenly and that he must not mourn aloud (Ezekiel 24:15-18). The book does not mention children.[^wikipedia-ezekiel]"
+      ],
+      "role": [
+        "Ezekiel is a priest and a prophet. The LORD named him a watchman: “Whenever you hear a word from My mouth, give them a warning from Me” (Ezekiel 3:17). God keeps calling him “son of man,” which here means a human being.",
+        "Much of what he sees centers on the temple and on the glory of the LORD."
+      ],
+      "story": [
+        "In his first vision a storm came from the north. Inside were four living creatures, wheels “within a wheel,” and above them a throne with a figure “like that of a man.” Ezekiel “fell facedown” (Ezekiel 1:4-28). Then he was handed a scroll and told to eat it, and it was “as sweet as honey” (Ezekiel 3:3). He sat seven days among the exiles, “overwhelmed” (Ezekiel 3:15).",
+        "He acted out the siege of Jerusalem on a brick, lay on his side for days, and packed his bags for exile in plain view, “a sign to the house of Israel” (Ezekiel 4; 12:6). In a vision he was carried to the temple and saw idols and the glory of the LORD leaving (Ezekiel 8-10).",
+        "In the twelfth year of the exile a fugitive came and said, “The city has been taken!” (Ezekiel 33:21). From then on his message turned to hope. He saw a valley of dry bones come to life, and God said He would open Israel's graves and bring His people home (Ezekiel 37:1-14).",
+        "The book closes with a new temple and a city whose name will be “THE LORD IS THERE” (Ezekiel 48:35)."
+      ],
+      "words": [
+        "The LORD says, “Do I take any pleasure in the death of the wicked? Wouldn't I prefer that he turn from his ways and live?” (Ezekiel 18:23).",
+        "“I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh” (Ezekiel 36:26). Asked whether the dry bones could live, Ezekiel answered, “only You know” (Ezekiel 37:3)."
+      ],
+      "character": [
+        "Ezekiel is told he will be as hard as his hearers: God makes his forehead “like a diamond, harder than flint” (Ezekiel 3:9). He obeys even when it is strange or costly, and he does not mourn when his wife dies (Ezekiel 24:18).",
+        "The people liked to listen but did not act. God said he was to them “like a singer of love songs with a beautiful voice” (Ezekiel 33:32)."
+      ],
+      "end": [
+        "The Bible does not say how or when Ezekiel died. People believe he died around 570 BC.[^wikipedia-ezekiel]",
+        "His tomb is shown at al-Kifl in Iraq, near Babylon, long a place of Jewish pilgrimage, with a mosque built over it. Another tomb at Ergani in Turkey is also thought to be his.[^wikipedia-ezekiel]"
+      ],
+      "later": [
+        "Revelation draws on his four living creatures, the war with Gog of Magog and the river that flows from the temple (Revelation 4:6; 20:7-8; 22:1).[^wikipedia-ezekiel] Paul draws on his promise of a new heart in 2 Corinthians 3:3.[^wikipedia-ezekiel]",
+        "Later Jewish mystics built on the vision of the throne, or merkabah, in Ezekiel 1.[^wikipedia-merkabah-mysticism] Islam counts Ezekiel a prophet, and some identify him with Dhu al-Kifl.[^wikipedia-ezekiel]"
+      ],
+      "outside": [
+        "Ezekiel's “thirtieth year” is not explained in the text. It may be his own age, or a count from the year the Book of the Law was found in the temple in 622 BC.[^wikipedia-ezekiel]",
+        "Jewish tradition says the book was collected by the Great Assembly, not written by Ezekiel himself, and that he was a descendant of Joshua and Rahab.[^wikipedia-ezekiel]"
+      ],
+      "art": [
+        "The spiritual “Ezekiel Saw the Wheel” sets the vision of the wheel within a wheel to song. It has been recorded by Louis Armstrong, Woody Guthrie, the Fisk Jubilee Singers and many others.[^wikipedia-ezekiel-saw-the-wheel]"
+      ],
+      "questions": [
+        "Ezekiel did not just speak. He acted out his message. Why might a picture or an act reach people when words do not?",
+        "God called Ezekiel a watchman. What does it mean to warn someone who may not listen?",
+        "The dry bones were said to be “the whole house of Israel.” What does it mean to have hope when it feels gone?"
+      ]
+    },
+    "hover": {
+      "role": "Priest and prophet in exile",
+      "when-where": "By the Kebar, about 593-571 BC",
+      "story": "Throne vision, dry bones"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "About 22 years",
+          "label": "from the first vision to the last dated message",
+          "source": "wikipedia-ezekiel"
+        }
+      ],
+      "story": [
+        {
+          "value": "Year 12",
+          "label": "of the exile: news that Jerusalem had fallen",
+          "source": "wikipedia-ezekiel"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The spiritual “Ezekiel Saw the Wheel” carries his vision of the wheel within a wheel. It was recorded by Louis Armstrong, Woody Guthrie and the Fisk Jubilee Singers, among others.[^wikipedia-ezekiel-saw-the-wheel]"
+      }
+    }
+  }
 }

@@ -29,6 +29,97 @@
       "text": "Isaac's sons were the twins Esau and Jacob.",
       "certainty": "scripture",
       "refs": ["Gen 25:21-26"]
+    },
+    {
+      "text": "Abraham fell facedown and laughed when God promised that Sarah would bear a son to be named Isaac, and Sarah laughed when she heard it too.",
+      "certainty": "scripture",
+      "refs": ["Gen 17:17-19", "Gen 18:12-15"],
+      "section": "family"
+    },
+    {
+      "text": "Abraham was a hundred years old when Isaac was born, and circumcised him on the eighth day.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:4-5"],
+      "section": "family"
+    },
+    {
+      "text": "God told Abraham to take his son Isaac to the land of Moriah, and an angel stopped him from offering the boy; a ram was offered in his place.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:1-14"],
+      "section": "story"
+    },
+    {
+      "text": "Isaac was comforted after his mother's death when he married Rebekah.",
+      "certainty": "scripture",
+      "refs": ["Gen 24:67"],
+      "section": "story"
+    },
+    {
+      "text": "During a famine Isaac went to Gerar. The LORD told him not to go down to Egypt and renewed to him the promise made to Abraham.",
+      "certainty": "scripture",
+      "refs": ["Gen 26:1-5"],
+      "section": "when-where"
+    },
+    {
+      "text": "Isaac passed Rebekah off as his sister, was found out by Abimelech, and was warned that none should harm him or his wife.",
+      "certainty": "scripture",
+      "refs": ["Gen 26:7-11"],
+      "section": "character"
+    },
+    {
+      "text": "Isaac reopened Abraham's wells and named a new one Rehoboth, saying, “At last the LORD has made room for us.”",
+      "certainty": "scripture",
+      "refs": ["Gen 26:18-22"],
+      "section": "story"
+    },
+    {
+      "text": "Isaac, old and blind, blessed Jacob thinking he was Esau, and “began to tremble violently” when he found out.",
+      "certainty": "scripture",
+      "refs": ["Gen 27:1", "Gen 27:33"],
+      "section": "story"
+    },
+    {
+      "text": "Isaac lived 180 years and was buried by his sons Esau and Jacob.",
+      "certainty": "scripture",
+      "refs": ["Gen 35:28-29"],
+      "section": "end"
+    },
+    {
+      "text": "Hebrews says Abraham reasoned God could raise the dead, so “in a sense” he received Isaac back from death, and that Isaac blessed Jacob and Esau by faith.",
+      "certainty": "scripture",
+      "refs": ["Heb 11:17-20"],
+      "section": "later"
+    },
+    {
+      "text": "Paul writes that “through Isaac your offspring will be reckoned,” and calls believers “children of promise, like Isaac.”",
+      "certainty": "scripture",
+      "refs": ["Rom 9:7-9", "Gal 4:28"],
+      "section": "later"
+    },
+    {
+      "text": "The Quran does not name the son Abraham was told to offer, and Muslim scholars have debated whether it was Isaac or Ishmael.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-isaac"],
+      "section": "later"
+    },
+    {
+      "text": "Some scholars treat Isaac as a figure shaped by later memory. They link him with Beersheba and with Amos' “high places of Isaac.”",
+      "certainty": "debated",
+      "section": "outside",
+      "refs": ["Amos 7:9"],
+      "sources": ["wikipedia-isaac"],
+      "positions": [
+        {
+          "label": "A person in the story",
+          "text": "Genesis presents Isaac as the son of Abraham and Sarah, with dates and places, and the New Testament speaks of him the same way.",
+          "sources": ["wikipedia-isaac"]
+        },
+        {
+          "label": "A remembered ancestor",
+          "text": "Some scholars call him a legendary figure, or an ancestor worshipped at Beersheba. Israel Finkelstein and Thomas Römer date the oldest traditions about him to at least the 8th century BC.",
+          "sources": ["wikipedia-isaac"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -37,5 +128,87 @@
     "places": ["moriah"],
     "themes": ["promise"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Isaac is the long-awaited son of Abraham and Sarah, the second of the three patriarchs. His name means “he laughs.” He was nearly offered on Mount Moriah, married Rebekah, and fathered the twins Esau and Jacob. Quieter than his father and his son, he spent his whole life in the land God had promised.[^wikipedia-isaac]"
+      ],
+      "when-where": [
+        "Isaac was born to Abraham and Sarah in their old age. He lived in the Negev, near Beer-lahai-roi (Genesis 24:62; 25:11). During a famine he went to Gerar, where the LORD told him, “Do not go down to Egypt” (Genesis 26:1-2).",
+        "He later settled near Beersheba, built an altar and dug a well (Genesis 26:23-25). In old age he stayed at Mamre, near Hebron (Genesis 35:27). He is the only patriarch who never left Canaan.[^wikipedia-isaac]"
+      ],
+      "family": [
+        "Abraham was a hundred and Sarah ninety when Isaac was born. Abraham “fell facedown. Then he laughed” when God promised him a son, and Sarah “laughed to herself” too (Genesis 17:17; 18:12). After the birth she said, “God has made me laugh, and everyone who hears of this will laugh with me” (Genesis 21:6). Isaac is the only patriarch whose name was never changed.[^wikipedia-isaac]",
+        "His half-brother was Ishmael, Abraham's son by Hagar. At forty Isaac married Rebekah, the daughter of Bethuel the Aramean (Genesis 25:20). At sixty he became the father of twins, Esau and Jacob (Genesis 25:26). Their story fills much of the later book of Genesis."
+      ],
+      "role": [
+        "Isaac is a patriarch, the link between Abraham and Jacob. God said His covenant would be with Isaac: “I will establish My covenant with him as an everlasting covenant” (Genesis 17:19). The LORD repeated to Isaac the promise made to Abraham (Genesis 26:3-4).",
+        "He is also a herdsman and a farmer. He “sowed seed in the land, and that very year he reaped a hundredfold” (Genesis 26:12)."
+      ],
+      "story": [
+        "When Isaac was weaned, Abraham held a feast. Sarah then asked that Hagar and Ishmael be sent away, so that Ishmael would not share Isaac's inheritance (Genesis 21:8-10).",
+        "God tested Abraham: “Take your son, your only son Isaac, whom you love.” Isaac carried the wood, and asked, “where is the lamb for the burnt offering?” Abraham answered, “God Himself will provide the lamb.” Abraham bound Isaac on the altar, an angel stopped him, and a ram caught in a thicket was offered instead (Genesis 22:1-14).",
+        "Abraham's servant found Rebekah for Isaac. He met her in the field at evening. He “loved her and was comforted after his mother's death” (Genesis 24:63-67).",
+        "In Gerar the Philistines stopped up the wells Abraham had dug. Isaac reopened them, quarreled over two new wells, and named the third Rehoboth: “At last the LORD has made room for us” (Genesis 26:15-22).",
+        "When Isaac was old and blind, he meant to bless Esau. Rebekah and Jacob tricked him, and Isaac “began to tremble violently” when he found out (Genesis 27:1, 33). He sent Jacob away to find a wife among Rebekah's family (Genesis 28:1)."
+      ],
+      "words": [
+        "Isaac says little. His best-known words are a boy's question on the road to Moriah: “My father! … where is the lamb for the burnt offering?” (Genesis 22:7).",
+        "His blessing of Jacob wished him “the dew of heaven and the richness of the earth,” and that “those who bless you be blessed” (Genesis 27:28-29)."
+      ],
+      "character": [
+        "Isaac is quiet and peaceful. He meditated in the field at evening (Genesis 24:63). Over wells he moved on rather than fight, and he prayed for his wife (Genesis 25:21).",
+        "He is also shown with flaws. Like Abraham, he claimed his wife was his sister out of fear (Genesis 26:7), and he loved Esau because “he had a taste for wild game” (Genesis 25:28). Rabbis noted that his blindness in old age is tied in tradition to the binding.[^wikipedia-isaac]"
+      ],
+      "end": [
+        "Isaac “lived 180 years,” the longest life of the three patriarchs. He “breathed his last and died and was gathered to his people, old and full of years” (Genesis 35:28-29).",
+        "“His sons Esau and Jacob buried him.” Local tradition places the graves of Isaac and Rebekah in the Cave of the Patriarchs at Hebron, beside Abraham and Sarah, and Jacob and Leah.[^wikipedia-isaac]"
+      ],
+      "later": [
+        "Hebrews says Abraham was ready to offer his “one and only son,” reasoning that God could raise the dead (Hebrews 11:17-19). James and Paul also point to Isaac, and Paul calls believers “children of promise” like him (James 2:21; Galatians 4:28; Romans 9:7).",
+        "Jews call the binding the Aqedah. Some sages took Isaac to be thirty-seven, and later tradition holds that Isaac began the afternoon prayer.[^wikipedia-isaac] Early Christians saw Isaac carrying the wood as a picture of Christ carrying the cross.[^wikipedia-isaac]",
+        "Islam counts Isaac a prophet. The Quran does not name the son Abraham was told to offer, so Muslim scholars have debated whether it was Isaac or Ishmael.[^wikipedia-isaac]"
+      ],
+      "outside": [
+        "The prophet Amos spoke of “the high places of Isaac” (Amos 7:9). Some scholars read this as a sign that Isaac was an ancestor honored at a sanctuary near Beersheba. Others call him a legendary figure.[^wikipedia-isaac]",
+        "The Genesis stories of Abraham and Isaac share patterns, such as a wife called a sister and a pact with Abimelech at Beersheba. Scholars differ on which story came first.[^wikipedia-isaac]"
+      ],
+      "art": [
+        "The earliest Christian pictures of Isaac are in the Roman catacombs. They show Abraham leading Isaac to the altar, Isaac carrying a bundle of sticks, or Abraham about to offer him, sometimes with the ram and the hand of God above.[^wikipedia-isaac]"
+      ],
+      "questions": [
+        "Isaac asked, “Where is the lamb?” What do you think he understood on that road, and what did he trust?",
+        "Isaac passed on a blessing he did not mean to give to Jacob. Why is a spoken blessing so serious in Genesis?",
+        "Isaac moved away from quarrels over wells. When is giving way a form of strength?"
+      ]
+    },
+    "hover": {
+      "role": "Patriarch, son of the promise",
+      "when-where": "Negev, Gerar and Beersheba",
+      "story": "Spared on Moriah; blessed Jacob"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "40",
+          "label": "his age at marriage (Genesis 25:20)",
+          "source": "wikipedia-isaac"
+        }
+      ],
+      "end": [
+        {
+          "value": "180",
+          "label": "years lived, longest patriarch (Gen 35:28)",
+          "source": "wikipedia-isaac"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "did-you-know",
+        "text": "Isaac is the only patriarch whose name was never changed, and the only one who never left Canaan. His name, “he laughs,” echoes the laughter of Abraham and Sarah when they were promised a son.[^wikipedia-isaac]"
+      }
+    }
+  }
 }
