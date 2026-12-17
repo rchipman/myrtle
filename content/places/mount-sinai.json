@@ -17,39 +17,69 @@
     {
       "text": "God spoke to Moses from the burning bush at Horeb, the mountain of God.",
       "certainty": "scripture",
-      "refs": ["Exod 3:1-2"]
+      "refs": ["Exod 3:1-2"],
+      "section": "events"
     },
     {
       "text": "The LORD came down on Mount Sinai and gave Israel the Ten Commandments.",
       "certainty": "scripture",
-      "refs": ["Exod 19:20", "Exod 20:1-17"]
+      "refs": ["Exod 19:20", "Exod 20:1-17"],
+      "section": "events"
     },
     {
       "text": "Elijah fled to Horeb, the mountain of God, and heard a still, small voice.",
       "certainty": "scripture",
-      "refs": ["1Kgs 19:8-12"]
+      "refs": ["1Kgs 19:8-12"],
+      "section": "events"
+    },
+    {
+      "text": "Most biblical scholars take Sinai and Horeb to be two names for the same mountain.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-sinai-bible"],
+      "section": "facts"
     },
     {
       "text": "Christian tradition identifies Sinai with Jebel Musa in the southern Sinai Peninsula, but it is one of several places claimed to be the biblical mountain.",
       "certainty": "debated",
-      "sources": ["wikipedia-mount-sinai"],
+      "sources": ["wikipedia-mount-sinai", "wikipedia-mount-sinai-bible"],
+      "section": "today",
       "positions": [
         {
           "label": "Jebel Musa",
-          "text": "Christian tradition points to Jebel Musa, where Saint Catherine's Monastery was built at its foot in the 6th century.",
-          "sources": ["wikipedia-mount-sinai"]
+          "text": "Christian tradition points to Jebel Musa, in the south of the Sinai Peninsula, where Saint Catherine's Monastery was built at its foot in the 6th century.",
+          "sources": [
+            "wikipedia-mount-sinai",
+            "wikipedia-saint-catherines-monastery"
+          ]
+        },
+        {
+          "label": "In Arabia",
+          "text": "Others look east of the Gulf of Aqaba, in Midian, where Moses met Jethro, and to Paul's words “Mount Sinai in Arabia.” Jabal al-Lawz in Saudi Arabia is the best known of these sites; scholars such as James Hoffmeier reject it.",
+          "sources": [
+            "wikipedia-mount-sinai-bible",
+            "wikipedia-jabal-al-lawz",
+            "bas-searching-for-mount-sinai"
+          ]
         },
         {
           "label": "Elsewhere",
-          "text": "Jebel Musa is one of several places claimed to be the mountain, and Jewish opinion on where it stood varies.",
-          "sources": ["wikipedia-mount-sinai"]
+          "text": "Har Karkom in Israel's Negev, proposed by Emmanuel Anati, and peaks in Jordan and northern Sinai have also been put forward.",
+          "sources": ["wikipedia-mount-sinai-bible", "wikipedia-har-karkom"]
         }
       ]
     }
   ],
   "tags": {
-    "passages": ["Exod 3:1-12", "Exod 19:1-25", "1Kgs 19:8-18"],
-    "people": ["moses"],
+    "passages": [
+      "Exod 3:1-12",
+      "Exod 19:1-25",
+      "Exod 24:12-18",
+      "1Kgs 19:8-18",
+      "Gal 4:24-25",
+      "Heb 12:18-24"
+    ],
+    "people": ["moses", "aaron", "jethro", "elijah", "paul"],
+    "places": ["midian", "rephidim", "kibroth-hattaavah", "kadesh"],
     "themes": ["covenant", "law"]
   },
   "location": {
@@ -58,5 +88,124 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding", "wikipedia-mount-sinai"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "Mount Sinai, also called Horeb, is the mountain of God in the Exodus story. Here Moses saw the burning bush, and here Israel camped for most of a year while God gave the Ten Commandments and the law (Exodus 3:1-2; 19:1-2).[^wikipedia-mount-sinai-bible] Centuries later Elijah fled to the same mountain and heard “a still, small voice” (1 Kings 19:8-12). No one knows for sure where it is. Christian tradition points to Jebel Musa in Egypt's Sinai Peninsula, and other places have been proposed.[^wikipedia-mount-sinai][^wikipedia-mount-sinai-bible]"
+      ],
+      "today": [
+        "The mountain most people visit as Sinai is Jebel Musa, Arabic for “Mountain of Moses,” in the South Sinai Governorate of Egypt. Saint Catherine's Monastery stands at its northern foot, beside the small town of Saint Catherine.[^wikipedia-mount-sinai] The town lies about 120 km by road from Nuweiba on the Gulf of Aqaba.[^wikipedia-saint-catherine-egypt]",
+        "Whether Jebel Musa is the mountain of the Bible is an open question. Scholars and explorers have proposed a dozen or more sites: other peaks in the south of the peninsula such as Mount Serbal and Mount Catherine, Mount Sin Bishar in northern Sinai, Har Karkom in Israel's Negev, peaks near Aqaba and Petra in Jordan, and mountains in northwest Saudi Arabia, the old land of Midian, including Jabal al-Lawz.[^wikipedia-mount-sinai-bible][^wikipedia-har-karkom] Each has its arguments, and none has evidence that settles the question.[^bas-searching-for-mount-sinai]"
+      ],
+      "facts": [
+        "Jebel Musa rises to 2,285 m above sea level. Its neighbour, Mount Catherine, is higher at 2,629 m and is the highest peak in Egypt.[^wikipedia-mount-sinai] Jabal al-Lawz in Saudi Arabia is about 2,580 m; Har Karkom in the Negev is a plateau of 847 m.[^wikipedia-jabal-al-lawz][^wikipedia-har-karkom]",
+        "The Bible uses two names. Exodus, Leviticus and Numbers mostly say “Sinai,” while Deuteronomy says “Horeb” (Deuteronomy 5:2). Most scholars take them as two names for one mountain. Source critics link “Sinai” with the Jahwist and Priestly writers and “Horeb” with the Elohist and Deuteronomy.[^wikipedia-mount-sinai-bible]",
+        "Where the name comes from is uncertain. An older idea tied “Sinai” to Sin, the moon god of Mesopotamia. William F. Albright rejected that, and he and Jon D. Levenson have linked it instead to seneh, the Hebrew word for the bush Moses saw.[^wikipedia-mount-sinai-bible]"
+      ],
+      "landscape": [
+        "Jebel Musa is a granite mountain in the high, dry south of the Sinai Peninsula, part of the ancient rock of the Arabian-Nubian Shield.[^wikipedia-mount-sinai] The town at its foot sits at 1,586 m. Rain averages only about 21 mm a year, mostly in winter; nights are among the coldest anywhere in Egypt, and snow falls now and then from December to February.[^wikipedia-saint-catherine-egypt]",
+        "The area has been a protectorate since 1988. Nubian ibex, rock hyraxes, foxes and Sinai agamas live in the valleys, along with hundreds of medicinal plants.[^wikipedia-saint-catherine-egypt]"
+      ],
+      "part-in-life": [
+        "In the Exodus story Sinai is the place where a band of freed slaves becomes a people bound to God. Israel reached the Wilderness of Sinai in the third month after leaving Egypt and camped there until the second month of the second year, nearly a year (Exodus 19:1; Numbers 10:11-12). Here they built the tabernacle, and much of the law in Exodus, Leviticus and Numbers is set at this camp (Exodus 40:17; Leviticus 27:34; Numbers 1:1).",
+        "The southern peninsula had other uses in ancient times. Egypt mined turquoise at Serabit el-Khadim, and the workers there scratched the Proto-Sinaitic inscriptions, usually dated between about 1800 and 1500 BC and among the oldest alphabetic writing known.[^wikipedia-proto-sinaitic-script] From the 6th century AD the Jebeliya Bedouin have lived around the monastery, and unlike most Bedouin they are known as gardeners.[^wikipedia-saint-catherine-egypt]"
+      ],
+      "events": [
+        "Moses, keeping Jethro's flock, “came to Horeb, the mountain of God,” and saw a bush that burned without burning up (Exodus 3:1-2). God told him, “When you have brought the people out of Egypt, all of you will worship God on this mountain” (Exodus 3:12).",
+        "Israel camped “in front of the mountain” (Exodus 19:2). On the third day there was thunder, lightning and a thick cloud, and “Mount Sinai was completely enveloped in smoke, because the LORD had descended on it in fire” (Exodus 19:16-18). God spoke the Ten Commandments (Exodus 20:1-17).",
+        "Moses, Aaron, Nadab, Abihu and seventy elders “saw the God of Israel” and ate and drank on the mountain (Exodus 24:9-11). Moses then stayed in the cloud “forty days and forty nights” and received “the two tablets of the Testimony, tablets of stone inscribed by the finger of God” (Exodus 24:18; 31:18).",
+        "Below, the people made the golden calf. Moses threw the tablets down, “shattering them at the base of the mountain” (Exodus 32:19). He went up again, and came down with new tablets and a face that “had become radiant from speaking with the LORD” (Exodus 34:28-29).",
+        "Hundreds of years later the prophet Elijah, running from Jezebel, walked “forty days and forty nights until he reached Horeb, the mountain of God.” The LORD was not in the wind, the earthquake or the fire, “And after the fire came a still, small voice” (1 Kings 19:8-12).",
+        "When the Exodus happened, and how much of it can be traced on the ground, is debated. Dates proposed run from the 1400s to the 1200s BC, and some scholars doubt the story as history.[^wikipedia-the-exodus][^bas-dating-the-exodus] No remains tied to the Exodus have been found in the Sinai Peninsula.[^bas-searching-for-mount-sinai]"
+      ],
+      "meaning": [
+        "Sinai became the mountain of the covenant. God told the people, “you will be My treasured possession out of all the nations” and “a kingdom of priests and a holy nation” (Exodus 19:5-6). Later Israel looked back to it: “The LORD our God made a covenant with us at Horeb” (Deuteronomy 5:2). Old poems name God “the One of Sinai” (Judges 5:5) and “the One on Sinai” (Psalm 68:8), and after the exile Nehemiah's prayer remembers, “You came down on Mount Sinai and spoke with them from heaven” (Nehemiah 9:13).",
+        "The New Testament sets Sinai beside Zion. Paul uses it as a picture of the old covenant: “Hagar stands for Mount Sinai in Arabia and corresponds to the present-day Jerusalem” (Galatians 4:25). Hebrews contrasts the burning mountain that could not be touched with the heavenly city: “you have not come to a mountain that can be touched and that is burning with fire,” but “you have come to Mount Zion, to the city of the living God, the heavenly Jerusalem” (Hebrews 12:18, 22)."
+      ],
+      "people": [
+        "Moses is the man of Sinai: called at the bush, and up and down the mountain as the go-between for God and the people (Exodus 3; 19; 24; 34). Aaron and the elders went partway up with him, and Joshua, his attendant, went with him onto “the mountain of God” (Exodus 24:9-13). Jethro, the priest of Midian and Moses' father-in-law, came to him “at the mountain of God” (Exodus 18:5).",
+        "Elijah went back to the mountain hundreds of years later (1 Kings 19:8). In the New Testament Stephen retells the bush and the law given “on Mount Sinai” (Acts 7:30, 38), and Paul names it in Galatians 4."
+      ],
+      "route": [
+        "On the journey Israel came to Sinai from Rephidim and left it for Kibroth-hattaavah (Numbers 33:15-16). The camp moved on when “the cloud was lifted from above the tabernacle,” and the people went toward the Wilderness of Paran (Numbers 10:11-12). Deuteronomy counts “an eleven-day journey from Horeb to Kadesh-barnea by way of Mount Seir” (Deuteronomy 1:2). James Hoffmeier argues that this distance fits a Sinai in the south of the peninsula.[^wikipedia-mount-sinai-bible]"
+      ],
+      "visiting": [
+        "Jebel Musa is climbed most often at night, to watch the sunrise from the top. A guide is required. There are two ways up: the camel path, a gentler walk of about two and a half hours, and the 3,750 “steps of penitence” cut up the ravine behind the monastery. A small Greek Orthodox chapel and a mosque stand on the summit.[^wikipedia-mount-sinai]",
+        "Saint Catherine's Monastery at the foot was built between 548 and 565 on the orders of the emperor Justinian, and is called the oldest continuously inhabited Christian monastery. It encloses the spot tradition gives for the burning bush, and holds a Fatimid mosque of 1106.[^wikipedia-saint-catherines-monastery] The tradition placing Sinai here took hold as monks settled in the area in the early Byzantine period.[^bas-searching-for-mount-sinai] The pilgrim Egeria, who travelled in the early 380s, begins her surviving account on the approach to the mountain.[^wikipedia-egeria]",
+        "The area was listed by UNESCO as the Saint Catherine Area in 2002, and draws close to 100,000 visitors a year.[^wikipedia-saint-catherines-monastery][^wikipedia-saint-catherine-egypt] Since 2025 the monastery's lands have been the subject of an Egyptian court case and of a large state tourism plan, both watched closely by Greece and the Orthodox Church.[^wikipedia-saint-catherines-monastery]"
+      ]
+    },
+    "hover": {
+      "today": "Jebel Musa, Egypt, by tradition",
+      "meaning": "Covenant, law, God's presence"
+    },
+    "eras": {
+      "patriarchs": "Egypt mines turquoise in Sinai",
+      "exodus": "Moses meets God; the law is given",
+      "conquest-judges": "Deborah sings of the One of Sinai",
+      "kingdom": "Psalm 68 recalls God on Sinai",
+      "divided-kingdom": "Elijah flees to Horeb",
+      "return": "Nehemiah's prayer recalls Sinai",
+      "early-church": "Paul places Sinai in Arabia",
+      "after-the-bible": "Monks settle; a monastery rises"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "2,285 m",
+          "label": "Jebel Musa, the traditional Sinai",
+          "source": "wikipedia-mount-sinai"
+        },
+        {
+          "value": "2,629 m",
+          "label": "Mount Catherine, Egypt's highest peak, next door",
+          "source": "wikipedia-mount-sinai"
+        }
+      ],
+      "landscape": [
+        {
+          "value": "~21 mm",
+          "label": "rain a year at Saint Catherine",
+          "source": "wikipedia-saint-catherine-egypt"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "3,750",
+          "label": "steps of penitence to the summit",
+          "source": "wikipedia-mount-sinai"
+        },
+        {
+          "value": "548 to 565",
+          "label": "Saint Catherine's Monastery built",
+          "source": "wikipedia-saint-catherines-monastery"
+        },
+        {
+          "value": "2002",
+          "label": "listed by UNESCO as the Saint Catherine Area",
+          "source": "wikipedia-saint-catherines-monastery"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where is Sinai? Tradition says Jebel Musa in Egypt. Some point to Midian in northwest Arabia, because Moses met God while tending Jethro's flocks there and Paul speaks of “Mount Sinai in Arabia.” Others suggest Har Karkom in the Negev. Each case has gaps, and archaeology has not settled it.[^wikipedia-mount-sinai-bible][^bas-searching-for-mount-sinai]"
+      },
+      "landscape": {
+        "kind": "did-you-know",
+        "text": "The mountains around Jebel Musa are home to the Sinai baton blue, counted as the world's smallest butterfly.[^wikipedia-saint-catherine-egypt]"
+      },
+      "part-in-life": {
+        "kind": "look-closer",
+        "text": "At Serabit el-Khadim, turquoise mines in the same peninsula, Flinders and Hilda Petrie found most of the 40 or so short inscriptions known there, in the winter of 1904 to 1905. Their letters are thought to be an ancestor of the Hebrew, Greek and Latin alphabets.[^wikipedia-proto-sinaitic-script]"
+      },
+      "visiting": {
+        "kind": "did-you-know",
+        "text": "The monastery's library is counted the oldest still in use. The Codex Sinaiticus, a 4th-century Bible, was found there by Constantin von Tischendorf in 1844 and 1859, and is now in the British Library in London.[^wikipedia-saint-catherines-monastery]"
+      }
+    }
+  }
 }
