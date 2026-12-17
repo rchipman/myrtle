@@ -25,6 +25,54 @@
       "text": "He doubted the angel’s message and could not speak until he wrote, “His name is John.”",
       "certainty": "scripture",
       "refs": ["Luke 1:18-20", "Luke 1:63-64"]
+    },
+    {
+      "text": "Zechariah lived in the time of Herod king of Judea, and his wife Elizabeth was a descendant of Aaron.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:5"],
+      "section": "when-where"
+    },
+    {
+      "text": "Zechariah and Elizabeth were righteous and had no children, because Elizabeth was barren and they were both well along in years.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:6-7"],
+      "section": "family"
+    },
+    {
+      "text": "An angel appeared to Zechariah at the right side of the altar of incense and said that Elizabeth would bear a son to be named John.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:11-13"],
+      "section": "story"
+    },
+    {
+      "text": "The angel gave his name as Gabriel.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:19"],
+      "section": "story"
+    },
+    {
+      "text": "On the eighth day Zechariah wrote on a tablet, “His name is John,” and his mouth was opened.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:59-64"],
+      "section": "story"
+    },
+    {
+      "text": "Zechariah was filled with the Holy Spirit and prophesied, praising God for visiting and redeeming his people.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:67-68"],
+      "section": "words"
+    },
+    {
+      "text": "The Gospels do not tell how Zechariah died; the last mention of him is at John's naming, and Luke next says the child grew up in the wilderness.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:80"],
+      "section": "end"
+    },
+    {
+      "text": "A second-century text, the Protoevangelium of James, says Zechariah was killed for refusing to say where John was. Scholars do not treat it as history.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-zechariah-nt"],
+      "section": "end"
     }
   ],
   "tags": {
@@ -32,5 +80,60 @@
     "people": ["elizabeth", "john-the-baptist"],
     "places": ["jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Zechariah was an elderly priest of Judea, the husband of Elizabeth and the father of John the Baptist. Luke opens his Gospel with him: chosen by lot to burn incense in the temple, told by an angel that he would have a son, and left unable to speak until the boy was named.[^wikipedia-zechariah-nt]"
+      ],
+      "when-where": [
+        "Zechariah lived “in the time of Herod king of Judea” (Luke 1:5), the last years before Jesus was born. He served in the temple in Jerusalem, and the family home was in the hill country of Judah (Luke 1:39).[^wikipedia-zechariah-nt]"
+      ],
+      "family": [
+        "Zechariah's wife was Elizabeth, “a descendant of Aaron” (Luke 1:5). Luke says “both of them were righteous in the sight of God” (Luke 1:6), but they had no children, “because Elizabeth was barren, and they were both well along in years” (Luke 1:7).",
+        "Their son John was born in answer to the angel's word. Elizabeth was a relative of Mary, the mother of Jesus (Luke 1:36)."
+      ],
+      "role": [
+        "Zechariah was a priest “the priestly division of Abijah” (Luke 1:5). The priests were divided into twenty-four divisions that took turns serving in the temple, and Abijah's was the eighth (1 Chronicles 24:10).",
+        "Within a division, a priest was picked by lot for each duty. Zechariah “was chosen by lot, according to the custom of the priesthood, to enter the temple of the Lord and burn incense” (Luke 1:9)."
+      ],
+      "story": [
+        "While the people prayed outside, an angel appeared to Zechariah “at the right side of the altar of incense” (Luke 1:11). He told him that Elizabeth would bear a son, and that his name was to be John (Luke 1:13).",
+        "Zechariah asked, “How can I be sure of this?” and added, “I am an old man, and my wife is well along in years” (Luke 1:18). The angel said he was Gabriel, and that Zechariah would be silent until it came to pass, “because you did not believe my words” (Luke 1:19-20).",
+        "When John was eight days old, the neighbors wanted to name him after his father. Elizabeth said, “No! He shall be called John.” Zechariah asked for a tablet and wrote, “His name is John,” and “immediately Zechariah’s mouth was opened” (Luke 1:59-64)."
+      ],
+      "words": [
+        "Zechariah's first words after the silence were praise. Filled with the Holy Spirit, he prophesied: “Blessed be the Lord, the God of Israel, because He has visited and redeemed His people” (Luke 1:67-68).",
+        "The song goes on to speak of a horn of salvation in the house of David, and then turns to his own child, who will be called a prophet of the Most High (Luke 1:69-76). It is known as the Benedictus."
+      ],
+      "character": [
+        "Luke describes Zechariah as righteous and careful in keeping the law, yet slow to believe what the angel said. He has been held up ever since as a man who prayed for something for years and then found it hard to take in when it came.",
+        "He is also a man who obeys: once his tongue is loosed, he does exactly what the angel told him and names the child John."
+      ],
+      "end": [
+        "Luke does not say when Zechariah died. His last scene is the song at John's birth, and the next verse says John “lived in the wilderness until the time of his public appearance to Israel” (Luke 1:80).",
+        "A later text, the Protoevangelium of James, says Zechariah was killed in the temple for refusing to say where John was hidden. It was written in the second century and is not accepted as history.[^wikipedia-zechariah-nt]"
+      ],
+      "later": [
+        "Zechariah's song, the Benedictus, has been sung in Christian morning prayer for centuries, and it takes its name from its first word in Latin, “blessed.”[^wikipedia-zechariah-nt]",
+        "His son John went on to baptize in the Jordan and to point to Jesus."
+      ],
+      "questions": [
+        "Zechariah's silence lasted until he wrote “His name is John.” What does that wait say about how God answers doubt?",
+        "Both Zechariah and Mary hear an angel and ask a question. Why does Luke treat the two questions differently?",
+        "Zechariah's first words after the silence are praise. What does that tell you about him?"
+      ]
+    },
+    "hover": {
+      "role": "Priest, father of John",
+      "when-where": "Judea, time of King Herod",
+      "story": "Struck silent at the altar"
+    },
+    "callouts": {
+      "later": {
+        "kind": "did-you-know",
+        "text": "Zechariah and the prophet who wrote the book of Zechariah are different men with the same name, which means “the LORD remembers.”[^wikipedia-zechariah-nt]"
+      }
+    }
+  }
 }
