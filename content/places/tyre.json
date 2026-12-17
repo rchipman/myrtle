@@ -10,29 +10,121 @@
     "text": "צֹר",
     "translit": "Tsor"
   },
-  "aliases": [],
+  "aliases": ["Sur", "Tyrus"],
   "placeholder": "place-levant-large",
   "summary": "A Phoenician port city on the coast north of Israel. Its king Hiram traded cedar and skilled workers to Solomon.",
   "claims": [
     {
       "text": "Hiram king of Tyre sent cedar to Solomon for the Temple.",
       "certainty": "scripture",
-      "refs": ["1Kgs 5:1", "1Kgs 5:10"]
+      "refs": ["1Kgs 5:1", "1Kgs 5:10"],
+      "section": "events"
     },
     {
       "text": "Hiram the bronze worker came from Tyre.",
       "certainty": "scripture",
-      "refs": ["1Kgs 7:13-14"]
+      "refs": ["1Kgs 7:13-14"],
+      "section": "people"
     },
     {
       "text": "Tyre was a leading Phoenician trading city; its site is in modern Lebanon.",
       "certainty": "consensus",
-      "sources": ["wikipedia-tyre-lebanon"]
+      "sources": ["wikipedia-tyre-lebanon"],
+      "section": "short"
+    },
+    {
+      "text": "Nebuchadnezzar of Babylon besieged Tyre for thirteen years, usually dated 586 to 573 BC; the siege is known only from Josephus and ended in a negotiated surrender.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-siege-of-tyre-586-573-bc"],
+      "section": "history"
+    },
+    {
+      "text": "Alexander the Great took the island city in 332 BC after a seven-month siege, building a causeway out to it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-siege-of-tyre-332-bc"],
+      "section": "history"
+    },
+    {
+      "text": "How Ezekiel's words against Tyre (Ezekiel 26) were fulfilled is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-siege-of-tyre-586-573-bc",
+        "wikipedia-tyre-lebanon"
+      ],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Fulfilled in stages",
+          "text": "Many Christians and Jews hold that Nebuchadnezzar fulfilled part of the prophecy and that the rest came true with Alexander's siege and after, reading the “many nations” of Ezekiel 26:3 as wave after wave of attackers.",
+          "sources": ["wikipedia-siege-of-tyre-586-573-bc"]
+        },
+        {
+          "label": "Overtaken by events",
+          "text": "Others point out that Ezekiel 29:18 itself says Nebuchadnezzar's army got no wages from Tyre, that the island came to terms rather than falling, and that Tyre was rebuilt and is still a city, and read chapter 26 as a lament in large images rather than a timetable.",
+          "sources": [
+            "wikipedia-siege-of-tyre-586-573-bc",
+            "wikipedia-tyre-lebanon"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The size of Tyre's Roman hippodrome is given differently: about 480 by 90 metres with 20,000 seats, or 480 by 160 metres with some 30,000.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-tyre-hippodrome",
+        "wikipedia-history-of-tyre-lebanon"
+      ],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "20,000 seats",
+          "text": "One account gives a horseshoe 480 metres long and 90 metres wide, seating twenty thousand.",
+          "sources": ["wikipedia-tyre-hippodrome"]
+        },
+        {
+          "label": "30,000 seats",
+          "text": "Another gives 480 metres by 160, with room for some 30,000 spectators.",
+          "sources": ["wikipedia-history-of-tyre-lebanon"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Kgs 5", "1Kgs 7:13-14", "1Kgs 9:11-14"],
-    "people": ["hiram", "solomon"],
+    "passages": [
+      "Josh 19:29",
+      "2Sam 5:11",
+      "1Kgs 5",
+      "1Kgs 7:13-14",
+      "1Kgs 9:11-14",
+      "1Kgs 9:27-28",
+      "1Kgs 16:31",
+      "Ezra 3:7",
+      "Ps 45:12",
+      "Isa 23",
+      "Ezek 26",
+      "Ezek 27",
+      "Ezek 28",
+      "Ezek 29:18",
+      "Joel 3:4",
+      "Amos 1:9-10",
+      "Zech 9:3-4",
+      "Matt 11:21-22",
+      "Mark 3:8",
+      "Mark 7:24-30",
+      "Acts 12:20",
+      "Acts 21:3-7"
+    ],
+    "people": [
+      "hiram",
+      "solomon",
+      "david",
+      "jezebel",
+      "ahab",
+      "ezekiel",
+      "nebuchadnezzar",
+      "paul"
+    ],
     "places": ["sidon"]
   },
   "location": {
@@ -41,5 +133,146 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Tyre was the great Phoenician port on the coast of what is now southern Lebanon, built partly on a rocky island just off the shore.[^wikipedia-tyre-lebanon] Its king Hiram sent cedar and craftsmen to David and Solomon (2 Samuel 5:11; 1 Kings 5:1-10), and Ezekiel pictured the rich city as a proud merchant ship sinking in the sea (Ezekiel 27). Jesus went into its region, and Paul stayed a week with the disciples there (Mark 7:24; Acts 21:4). The city lives on as Sur, the fifth-largest city in Lebanon.[^wikipedia-tyre-lebanon]"
+      ],
+      "today": [
+        "Tyre, Sur in Arabic, lies on the coast about 80 km south of Beirut. It is the fifth-largest city in Lebanon, after Beirut, Tripoli, Sidon and Baalbek.[^wikipedia-tyre-lebanon] About 200,000 people lived in its urban area in 2016. Many are refugees: three of Lebanon's twelve Palestinian camps, Burj El Shimali, El Buss and Rashidieh, lie around the city.[^wikipedia-tyre-lebanon] The town lives on tourism, building and money sent home by Tyrians abroad. So many work in West Africa that Tyre is nicknamed “Little West Africa.”[^wikipedia-tyre-lebanon]",
+        "UNESCO named Tyre a World Heritage Site in 1984, partly to halt the damage war and unplanned building were doing to its ruins.[^wikipedia-tyre-lebanon] The city has been caught up in fighting many times since the 1970s, including the wars between Israel and Hezbollah in 2006 and 2024, when UNESCO gave its sites enhanced protection, and again in 2026.[^wikipedia-tyre-lebanon][^wikipedia-history-of-tyre-lebanon] South of the town, the Tyre Coast Nature Reserve shelters nesting loggerhead and green sea turtles and was listed as a Ramsar wetland in 1999.[^wikipedia-tyre-lebanon]"
+      ],
+      "size": [
+        "Ancient Tyre was two towns: the island city itself, 500 to 700 metres offshore, and a settlement on the mainland facing it, called Ushu and later Palaetyrus, “Old Tyre.”[^wikipedia-tyre-lebanon] The island was small and crowded. Josephus says Hiram enlarged it by joining two islands or reefs into one.[^wikipedia-history-of-tyre-lebanon]",
+        "Its reach was far greater than its rock. Between the 9th and 6th centuries BC Tyre planted colonies around the Mediterranean, among them Carthage and Leptis Magna.[^wikipedia-tyre-lebanon] Greek and Roman writers tell how Carthage was founded, by tradition about 814 BC, by a princess of Tyre, Elissa, better known as Dido, and when the Persian king Cambyses planned a war on Carthage, Tyre refused to sail against its daughter city.[^wikipedia-history-of-tyre-lebanon]"
+      ],
+      "setting": [
+        "The name comes from Ṣur, “rock,” for the island the city stood on.[^wikipedia-tyre-lebanon] It had two harbours, the Sidonian harbour on the north side of the island and the Egyptian harbour on the south.[^wikipedia-tyre-lebanon] Divers have traced breakwaters under the water since the 1930s.[^wikipedia-tyre-lebanon]",
+        "An island has no springs of its own, so Tyre leaned on the mainland for water and wood. Around 1350 BC its prince Abimilku wrote to the pharaoh asking for both.[^wikipedia-history-of-tyre-lebanon] Under Rome an aqueduct about 5 km long brought water from the springs of Ras al-Ain to the south.[^wikipedia-history-of-tyre-lebanon]",
+        "Alexander's causeway changed the map for good. Sand built up along it, and the island became the peninsula the old city stands on today.[^wikipedia-tyre-lebanon][^wikipedia-siege-of-tyre-332-bc]"
+      ],
+      "rulers": [
+        "Bronze Age: under Egypt's sway from the 17th century BC, with local princes such as Abimilku writing to the pharaoh.[^wikipedia-history-of-tyre-lebanon] Iron Age: kings of its own, among them Hiram I, who followed his father Abibaal about 969 BC, and Ithobaal I, a priest of Astarte, taken to be the “Ethbaal king of the Sidonians” whose daughter Jezebel married Ahab (1 Kings 16:31).[^wikipedia-history-of-tyre-lebanon][^wikipedia-ithobaal-i] From the 8th century BC Tyre paid tribute to Assyria, from 572 BC it was under Babylon, and from 539 BC under Persia.[^wikipedia-history-of-tyre-lebanon]",
+        "Alexander took it, 332 BC. The Ptolemies of Egypt held it from 287 BC and the Seleucids from 198 BC, until it won its independence, 126 BC; Rome made it part of the province of Syria in 64 BC as a free city.[^wikipedia-history-of-tyre-lebanon] Byzantine rule gave way to the Muslim conquest in 640. The Crusaders took it in 1124 and held it until the Mamluks came in 1291; Ottoman and French rule followed, and since 1943 it has been part of independent Lebanon.[^wikipedia-history-of-tyre-lebanon]"
+      ],
+      "history": [
+        "Herodotus visited about 450 BC and was told by the priests that the city had been founded 2,300 years before, about 2750 BC, as a walled town on the mainland.[^wikipedia-tyre-lebanon] The first known mention of Tyre in writing is an Egyptian curse text of the 19th century BC.[^wikipedia-history-of-tyre-lebanon] Its wealth came from the sea and from purple dye crushed out of murex snails, some 8,000 of them for a single gram.[^wikipedia-history-of-tyre-lebanon]",
+        "Hiram I made Tyre great in the 10th century BC; Josephus credits him with temples to Melqart, Astarte and Baal Shamem.[^wikipedia-history-of-tyre-lebanon] Assyria pressed it hard: Shalmaneser V besieged it about 725 BC without taking it, and Sennacherib forced its king Luli to flee.[^wikipedia-history-of-tyre-lebanon] Nebuchadnezzar of Babylon then besieged it for thirteen years, usually dated 586 to 573 BC. Only Josephus records the siege, which ended with the city coming to terms and its king Ithobaal III replaced by a vassal, Baal II.[^wikipedia-siege-of-tyre-586-573-bc]",
+        "In 332 BC, when Tyre refused to let Alexander the Great sacrifice in the island temple of Melqart, whom the Greeks called Heracles, he besieged it for seven months and built a stone causeway out to the island. Its fall ended the island's long independence, and some 30,000 of its people were sold as slaves.[^wikipedia-siege-of-tyre-332-bc][^wikipedia-history-of-tyre-lebanon]",
+        "Tyre recovered. Its silver coins became the region's standard currency. Hadrian named it a Metropolis, a “mother city,” early in the 2nd century AD, and it later became a provincial capital.[^wikipedia-history-of-tyre-lebanon] After the earthquake and sea wave of 551 it passed to the Muslims and then, after a siege of five and a half months, to the Crusaders on 7 July 1124.[^wikipedia-history-of-tyre-lebanon] When the Mamluks took it in 1291 the city was left nearly empty, and in 1355 the traveller Ibn Battuta found it a mass of ruins.[^wikipedia-history-of-tyre-lebanon]"
+      ],
+      "events": [
+        "When the land was shared out, Asher's border ran “as far as the fortified city of Tyre” (Joshua 19:29).",
+        "Hiram king of Tyre sent David cedar logs, carpenters and stonemasons, “and they built a palace for David” (2 Samuel 5:11). For Solomon he floated cedar down the coast for the temple, and sent a bronze worker, also named Hiram, whose father was “a man of Tyre” (1 Kings 5:8-10; 7:13-14).",
+        "Solomon gave Hiram twenty towns in Galilee, and Hiram was not pleased: “What are these towns you have given me, my brother?” He called them the Land of Cabul (1 Kings 9:11-13). Hiram's sailors, “who knew the sea,” sailed with Solomon's fleet to Ophir for gold (1 Kings 9:27-28).",
+        "King Ahab of Israel married “Jezebel the daughter of Ethbaal king of the Sidonians” and began to worship Baal (1 Kings 16:31).",
+        "The prophets spoke against Tyre's pride and trade. Amos condemned it because it “delivered up a whole congregation of exiles to Edom” (Amos 1:9), and Isaiah called its traders “princes” (Isaiah 23:8). Zechariah said it “heaped up silver like dust” (Zechariah 9:3).",
+        "Ezekiel said Tyre boasted, “I am perfect in beauty” (Ezekiel 27:3), and that its ruler said, “I am a god” (Ezekiel 28:2). He foretold that it would become “a place to spread the fishing nets” (Ezekiel 26:14), and later wrote that Nebuchadnezzar's army “received no wages from Tyre” for all its labour (Ezekiel 29:18).",
+        "After the exile, the people of Sidon and Tyre were paid in food, drink and oil “to bring cedar logs from Lebanon to Joppa by sea” for the new temple (Ezra 3:7).",
+        "Crowds from “the vicinity of Tyre and Sidon” came to Jesus (Mark 3:8). He went into the region of Tyre, where a Syrophoenician woman begged him to heal her daughter and answered him, “even the dogs under the table eat the children’s crumbs” (Mark 7:24-28). He said that if his miracles had been done in Tyre and Sidon, “they would have repented long ago in sackcloth and ashes” (Matthew 11:21).",
+        "Tyre and Sidon, which “depended on the king’s country for food,” sued King Herod for peace (Acts 12:20). Paul's ship unloaded at Tyre and he stayed seven days with the disciples; when he left they all, “with their wives and children,” knelt down on the beach to pray with him (Acts 21:3-5)."
+      ],
+      "people": [
+        "Hiram I, friend of David and Solomon (1 Kings 5:1).[^wikipedia-hiram-i] Hiram the bronze worker, son of a widow of Naphtali (1 Kings 7:14). Jezebel, daughter of Ethbaal (1 Kings 16:31). Greek stories made Tyre the birthplace of Europa and her brother Cadmus, and of Dido, Carthage's founder.[^wikipedia-tyre-lebanon]",
+        "The Carthaginian general Hannibal fled to Tyre, 195 BC.[^wikipedia-history-of-tyre-lebanon] The Christian scholar Origen died here around 253 after suffering in persecution, according to Eusebius, and was reportedly buried behind the altar of its church.[^wikipedia-history-of-tyre-lebanon] William of Tyre, archbishop from 1175 to 1184 and chancellor of the Crusader kingdom, was its best-known historian.[^wikipedia-history-of-tyre-lebanon]"
+      ],
+      "stood": [
+        "Josephus says Hiram built temples to Melqart, Astarte and Baal Shamem on the island, and Herodotus saw the temple of Melqart there when he came, some five centuries later.[^wikipedia-history-of-tyre-lebanon] Little of Phoenician Tyre can be seen; what stands is mostly Hellenistic, Roman, Byzantine and medieval.[^wikipedia-tyre-lebanon]",
+        "On the mainland, at al-Bass, a great triumphal arch stood over the road into the city, beside a necropolis of more than 300 Roman and Byzantine sarcophagi, one of the largest in the world.[^wikipedia-history-of-tyre-lebanon] Next to it lay a hippodrome 480 metres long for chariot racing, one of the largest of the Roman world.[^wikipedia-tyre-hippodrome][^wikipedia-history-of-tyre-lebanon]",
+        "Around 315 Bishop Paulinus built a basilica, probably over the ruins of the temple of Melqart. Eusebius's speech for its opening is counted the oldest description of a church.[^wikipedia-history-of-tyre-lebanon] The Crusaders built a cathedral of their own, where the bones of the emperor Frederick Barbarossa were said to be buried.[^wikipedia-history-of-tyre-lebanon][^wikipedia-tyre-lebanon]"
+      ],
+      "daily-life": [
+        "Tyre lived by the sea. Ezekiel's lament pictures the city as a ship built from the best of every land, planked with cypress from Senir, with “a cedar from Lebanon to make a mast” and “fine linen from Egypt” for a sail (Ezekiel 27:5-7), and it lists the goods of a whole world flowing through its markets (Ezekiel 27:12-25).",
+        "The dye works shaped the town. A gram of murex purple may have cost about twenty grams of gold, and Strabo, who visited, complained that the stench of the dye works made his stay unpleasant.[^wikipedia-history-of-tyre-lebanon] Under Rome, crowds filled the hippodrome to watch the chariots.[^wikipedia-tyre-hippodrome]"
+      ],
+      "archaeology": [
+        "The first digs were Ernest Renan's in 1860 and 1861.[^wikipedia-tyre-lebanon] In 1874 Johann Nepomuk Sepp dug the Crusader cathedral looking for Barbarossa's bones; he did not find them.[^wikipedia-history-of-tyre-lebanon] Antoine Poidebard, a Jesuit pioneer of aerial archaeology, studied the harbours from the air, and in 1939 sent divers to explore them.[^wikipedia-tyre-lebanon]",
+        "Large-scale digging began in 1946 under Maurice Chéhab, “the father of modern Lebanese archaeology,” and in the 1960s Honor Frost began underwater work on the harbours.[^wikipedia-tyre-lebanon] The civil war interrupted the work, and later digs found, in 1997, the first Phoenician cremation cemetery known, at al-Bass beside the Roman necropolis.[^wikipedia-tyre-lebanon]"
+      ],
+      "visiting": [
+        "Tyre's ruins lie in two main parts: the City site on the old island, with its Roman baths beside the sea, and al-Bass on the mainland, with the arch, the necropolis and the hippodrome.[^wikipedia-tyre-lebanon] South of the town, an 8 km sand beach runs past small farms and the springs of Ras El Ain inside the Tyre Coast Nature Reserve.[^wikipedia-tyre-lebanon] Check travel advice first: southern Lebanon saw fighting again in 2026.[^wikipedia-history-of-tyre-lebanon]"
+      ]
+    },
+    "hover": {
+      "today": "Sur, southern Lebanon",
+      "events": "Hiram's cedar; Alexander's causeway"
+    },
+    "eras": {
+      "patriarchs": "Old Tyre; in an Egyptian curse text",
+      "exodus": "Abimilku writes to the pharaoh",
+      "conquest-judges": "Fortified city on Asher's border",
+      "kingdom": "Hiram's cedar for David and Solomon",
+      "divided-kingdom": "Jezebel's father; Assyria's tribute",
+      "exile": "Nebuchadnezzar's 13-year siege",
+      "return": "Cedar for the temple; Alexander",
+      "jesus": "The Syrophoenician woman",
+      "early-church": "Paul's week with the disciples",
+      "after-the-bible": "Sur, southern Lebanon"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~80 km",
+          "label": "south of Beirut",
+          "source": "wikipedia-tyre-lebanon"
+        },
+        {
+          "value": "~200,000",
+          "label": "people in the urban area, 2016",
+          "source": "wikipedia-tyre-lebanon"
+        },
+        {
+          "value": "1984",
+          "label": "named a UNESCO World Heritage Site",
+          "source": "wikipedia-tyre-lebanon"
+        }
+      ],
+      "size": [
+        {
+          "value": "500–700 m",
+          "label": "from the island to the shore",
+          "source": "wikipedia-tyre-lebanon"
+        }
+      ],
+      "history": [
+        {
+          "value": "13 years",
+          "label": "Nebuchadnezzar's siege, by Josephus",
+          "source": "wikipedia-siege-of-tyre-586-573-bc"
+        },
+        {
+          "value": "7 months",
+          "label": "Alexander's siege, 332 BC",
+          "source": "wikipedia-siege-of-tyre-332-bc"
+        }
+      ],
+      "stood": [
+        {
+          "value": "480 m",
+          "label": "length of the Roman hippodrome",
+          "source": "wikipedia-tyre-hippodrome"
+        },
+        {
+          "value": "300+",
+          "label": "sarcophagi in the al-Bass necropolis",
+          "source": "wikipedia-history-of-tyre-lebanon"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "did-you-know",
+        "text": "Tyre's purple was dear for a reason. Some 8,000 murex snails had to be crushed for one gram of dye, worth perhaps twenty grams of gold, which is why purple became the colour of kings.[^wikipedia-history-of-tyre-lebanon][^wikipedia-tyrian-purple]"
+      },
+      "events": {
+        "kind": "in-dispute",
+        "text": "Ezekiel foretold Tyre would be scraped to “a bare rock” (Ezekiel 26:4), yet he also says Nebuchadnezzar got “no wages” from it (Ezekiel 29:18). Many Christians and Jews see the rest fulfilled through Alexander and after; others read the poem as a lament in large images, not a timetable.[^wikipedia-siege-of-tyre-586-573-bc]"
+      },
+      "setting": {
+        "kind": "look-closer",
+        "text": "Look at a map and Tyre is no island. The sand that gathered along Alexander's causeway joined it to the shore, and the old city now sits at the tip of a peninsula.[^wikipedia-tyre-lebanon]"
+      }
+    }
+  }
 }
