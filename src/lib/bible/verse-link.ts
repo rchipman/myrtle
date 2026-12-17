@@ -29,3 +29,22 @@ export function verseLink(ref: string) {
   if (ch < 1 || ch > book.chapters) return undefined;
   return { href: `${bibleHref(book.osis, ch)}#bsb-v${verse}`, book: book.name };
 }
+
+/**
+ * A passage's address in the reader, with the passage marked
+ * (`#passage-16-18`, read by PassageMark): the chapter it starts in, from its
+ * first verse to its last in that chapter. A whole chapter, or a passage that
+ * runs on into the next, marks to the chapter's end.
+ */
+export function passageLink(ref: string) {
+  const to = verseLink(ref);
+  if (!to) return undefined;
+  const m = /\s(\d+)(?::(\d+))?(?:[-\u2013](\d+)(:\d+)?)?/.exec(ref);
+  const whole = !m?.[2];
+  const from = whole ? 1 : Number(m?.[2]);
+  const end = whole || m?.[4] ? 999 : Number(m?.[3] ?? from);
+  return {
+    href: `${to.href.replace(/#.*$/, "")}#passage-${from}-${end}`,
+    book: to.book,
+  };
+}

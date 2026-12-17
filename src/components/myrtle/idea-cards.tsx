@@ -28,6 +28,7 @@ import { ProseText } from "./prose-text";
 import { QuoteBlock, QuoteStack } from "./quote-block";
 import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
+import { ReadItInScripture } from "./read-it-in-scripture";
 import { SourcesList } from "./sources-list";
 import { evidenceOrder, type Notes } from "@/lib/content/footnotes";
 
@@ -103,6 +104,7 @@ export function IdeaFurther({
   idPrefix = idea.id,
   nested = false,
   open = false,
+  scriptureReader = false,
   pictures = [],
 }: Pick<
   IdeaCardsProps,
@@ -111,6 +113,8 @@ export function IdeaFurther({
   /** One open sheet, nothing folded away, under the page's own "Go
    * further" heading (the Path's checkpoint once the card is earned). */
   open?: boolean;
+  /** The Read it in Scripture pilot: the passage is read in the reader, not here. */
+  scriptureReader?: boolean;
   /** The idea's paintings, set between the open sheet's sections. */
   pictures?: BookArtImage[];
 }) {
@@ -121,6 +125,7 @@ export function IdeaFurther({
       idPrefix={idPrefix}
       nested={nested}
       open={open}
+      scriptureReader={scriptureReader}
       pictures={pictures}
       deeper={(i) =>
         chips?.deeper[i] ?? <ProseText segments={idea.deeper[i]} />
@@ -316,6 +321,7 @@ function GoFurther({
   sources,
   notes,
   open = false,
+  scriptureReader = false,
   pictures = [],
 }: {
   idea: IdeaCardsProps["idea"];
@@ -324,6 +330,7 @@ function GoFurther({
   nested: boolean;
   /** One open sheet: the sections laid out, no disclosures, no own title. */
   open?: boolean;
+  scriptureReader?: boolean;
   deeper: (i: number) => ReactNode;
   sources: Source[];
   notes?: Notes;
@@ -364,7 +371,11 @@ function GoFurther({
             <h3 id={h("where-to-read")} className={head}>
               Read the passage
             </h3>
-            <PassageReader refs={idea.whereToRead} open />
+            {scriptureReader ? (
+              <ReadItInScripture refs={idea.whereToRead} />
+            ) : (
+              <PassageReader refs={idea.whereToRead} open />
+            )}
           </section>
         )}
         {picture(pictures[1])}

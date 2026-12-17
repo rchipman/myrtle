@@ -37,6 +37,8 @@ import { chapterBeds } from "@/lib/content/sound-beds";
 import { chapterMedals, chapterScenes } from "@/lib/content/chapter-scenes";
 import { ReadingScene } from "@/components/bible/reading-scene";
 import { VerseMenu } from "@/components/bible/verse-menu";
+import { ReturnBar } from "@/components/path/return-bar";
+import { PassageMark } from "@/components/bible/passage-mark";
 import { chapterLinks } from "@/lib/content/chapter-links";
 import { chapterEchoes } from "@/lib/content/echo-notes";
 import { bookReflectionSets } from "@/lib/content/reflection-sets";
@@ -322,6 +324,7 @@ export default async function Page({
             {title}
           </p>
         </FocusBar>
+        <ReturnBar />
         {/* Line length is the reader's (Reading Settings), counted at the reading size */}
         <article className="relative mx-auto w-full max-w-(--read-measure) pb-12 font-read text-read-0">
           <header className="pt-6 pb-6">
@@ -418,6 +421,7 @@ export default async function Page({
                 : undefined
             }
           />
+          <PassageMark />
           <VerseMenu
             book={id}
             chapter={chapter}

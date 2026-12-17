@@ -11,6 +11,7 @@ import { SourcesList } from "@/components/myrtle/sources-list";
 import { ideaSources } from "@/lib/content/idea-sources";
 import { evidenceOrder } from "@/lib/content/footnotes";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { ReadItInScripture } from "@/components/myrtle/read-it-in-scripture";
 import { PathBridge } from "@/components/path/path-bridge";
 import { IdeaStart } from "@/components/progress/idea-start";
 import { ViewRecorder } from "@/components/progress/reading";
@@ -269,6 +270,11 @@ export default async function Page({
               <h2 id="where" className="type-ui-heading text-ink">
                 Read it in the Bible
               </h2>
+              {book.id === "ruth" && (
+                <div className="mt-(--space-3)">
+                  <ReadItInScripture refs={idea.whereToRead} />
+                </div>
+              )}
               <ul className="mt-(--space-2) flex flex-wrap gap-2 font-ui text-sm">
                 {idea.whereToRead.map((ref) => {
                   const to = verseLink(ref);

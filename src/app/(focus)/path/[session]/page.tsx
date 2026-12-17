@@ -291,6 +291,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 notes={notes}
                 nested
                 open
+                scriptureReader={k.book === "ruth"}
                 pictures={ideaPictures(k.book, k.id, k.whereToRead).flatMap(
                   (a) => (a.image ? [a.image] : []),
                 )}
