@@ -46,7 +46,11 @@
     "names": ["Maeir"],
     "verdict": "fixed",
     "sources": ["ap-2005-goliath-shard"],
-    "note": "Earlier writer (7581ed20) reworded and cited the AP story; checked now: AP via NBC News calls Maeir director of the excavation and quotes him: the story reflects the cultural reality of the time."
+    "note": "Earlier writer (7581ed20) reworded and cited the AP story; checked now: AP via NBC News calls Maeir director of the excavation and quotes him: the story reflects the cultural reality of the time.",
+    "verified": {
+      "ok": true,
+      "note": "Opened NBC News (AP 2005) page: Maeir 'a professor at Bar-Ilan University and director of the excavation'; quoted 'It shows us that David and Goliath's story reflects the cultural reality of the time.' Matches line."
+    }
   },
   "content/books/1-samuel/ideas/ebenezer.json#7d8330ec79": {
     "sentence": "Medieval commentators such as Rashi and David Kimhi pictured Dagon as half man and half fish, because the Hebrew word dag means fish.",
@@ -75,13 +79,6 @@
     "verdict": "ok",
     "sources": ["talmud-berakhot-31a-b"],
     "note": "Sefaria Berakhot 31b (Davidson): 'Rabbi Elazar said: From the day that the Holy One... created His world, there was no person who called the Holy One... Lord of Hosts until Hannah came and called Him Lord of Hosts' (1 Sam 1:11)."
-  },
-  "content/books/1-samuel/ideas/hannahs-song.json#2eff344ed5": {
-    "sentence": "Kirkpatrick called Mary's song an echo of Hannah's rather than a copy.",
-    "names": ["Kirkpatrick"],
-    "verdict": "fixed",
-    "sources": ["cambridge-bible-1-samuel-2"],
-    "note": "Earlier writer added the footnote; checked now: Cambridge Bible on 1 Sam 2 (BibleHub) says the Magnificat is an echo rather than an imitation of Hannah's song."
   },
   "content/books/1-samuel/ideas/hannahs-song.json#6174f32a92": {
     "sentence": "Kirkpatrick replied that the wish for a king was already in the air in Hannah's time.",
@@ -162,28 +159,44 @@
     "names": ["Maeir"],
     "verdict": "fixed",
     "sources": ["archaeology-2022-philistine-age", "wikipedia-philistines"],
-    "note": "Wikipedia did not back Hitchcock. Added Archaeology magazine (Ben Zion 2022): Maeir and Hitchcock propose migrating populations who formed opportunistic pirate tribes that roamed the Mediterranean; multiethnic. Wikipedia: DNA trace diluted in about two centuries."
+    "note": "Wikipedia did not back Hitchcock. Added Archaeology magazine (Ben Zion 2022): Maeir and Hitchcock propose migrating populations who formed opportunistic pirate tribes that roamed the Mediterranean; multiethnic. Wikipedia: DNA trace diluted in about two centuries.",
+    "verified": {
+      "ok": true,
+      "note": "Archaeology magazine names both Maeir and Hitchcock: migrating populations forming 'opportunistic pirate tribes' roaming the Mediterranean, 'eclectic and multiethnic' (the word 'seafaring' is implied, not used). Wikipedia Philistines: European markers dwarfed by local gene pool ~two centuries later. Acceptable."
+    }
   },
   "content/books/1-samuel/ideas/the-glory-has-departed.json#70951dcd04": {
     "sentence": "Within two centuries that trace had faded into the local population, and Aren Maeir and others describe the newcomers as mixed groups from the start.",
     "names": ["Maeir"],
     "verdict": "fixed",
     "sources": ["archaeology-2022-philistine-age", "wikipedia-philistines"],
-    "note": "Had no source naming Maeir. Added Archaeology magazine (Ben Zion 2022): Maeir and colleagues see the Philistines as an eclectic and multiethnic group of migrants. Wikipedia Philistines: European markers diluted within two centuries."
+    "note": "Had no source naming Maeir. Added Archaeology magazine (Ben Zion 2022): Maeir and colleagues see the Philistines as an eclectic and multiethnic group of migrants. Wikipedia Philistines: European markers diluted within two centuries.",
+    "verified": {
+      "ok": true,
+      "note": "Archaeology magazine (Ben Zion 2022): Maeir directs Tell es-Safi, calls the Philistines an 'eclectic and multiethnic group of migrants'. Wikipedia Philistines: Southern-European markers 'dwarfed by the local Levantine gene pool' about two centuries after arrival. Matches line."
+    }
   },
   "content/books/1-samuel/ideas/the-lord-looks-at-the-heart.json#8b44b14a90": {
     "sentence": "Driver, think the longer Hebrew story came first, and the shorter Greek one, or the Hebrew text behind it, left out parts to smooth over things that seemed not to fit.",
     "names": ["Driver"],
     "verdict": "fixed",
     "sources": ["net-note-1-samuel-17"],
-    "note": "Line said the Greek translators left parts out; NET note says the shorter Greek text or the Hebrew text behind it harmonized the longer version. Reworded to say that."
+    "note": "Line said the Greek translators left parts out; NET note says the shorter Greek text or the Hebrew text behind it harmonized the longer version. Reworded to say that.",
+    "verified": {
+      "ok": true,
+      "note": "Same NET note: Wellhausen and Driver treat the shorter Greek text (or Hebrew behind it) as an attempt to harmonize inconsistencies in the longer version. Line's reworded claim matches; no error added."
+    }
   },
   "content/books/1-samuel/ideas/the-lord-looks-at-the-heart.json#b97ae04262": {
     "sentence": "Others, such as Julius Wellhausen and S.",
     "names": ["Wellhausen"],
     "verdict": "fixed",
     "sources": ["net-note-1-samuel-17"],
-    "note": "First half of the Wellhausen/Driver sentence. NET note on 1 Sam 17:1: Wellhausen and Driver conclude the shorter Greek text (or the Hebrew behind it) reflects an attempt to harmonize alleged inconsistencies in the longer version."
+    "note": "First half of the Wellhausen/Driver sentence. NET note on 1 Sam 17:1: Wellhausen and Driver conclude the shorter Greek text (or the Hebrew behind it) reflects an attempt to harmonize alleged inconsistencies in the longer version.",
+    "verified": {
+      "ok": true,
+      "note": "NET note on 1 Sam 17:1 (biblia): Wellhausen and Driver 'conclude that the shorter Greek text (or the Hebrew text that underlies it) reflects an attempt to harmonize' apparent inconsistencies in the fuller story. Both names present; matches."
+    }
   },
   "content/books/1-samuel/ideas/the-medium-of-endor.json#3a1f727abe": {
     "sentence": "Origen argued that Samuel himself was really raised.",
@@ -197,7 +210,11 @@
     "names": ["Baldwin"],
     "verdict": "fixed",
     "sources": ["wikipedia-witch-of-endor"],
-    "note": "Baldwin was said to see God acting; Wikipedia quotes Baldwin (1989): an extraordinary event for her, frightening, she was not in control. Reworded to that. Same page: Talmud and Midrash hold Samuel could be summoned."
+    "note": "Baldwin was said to see God acting; Wikipedia quotes Baldwin (1989): an extraordinary event for her, frightening, she was not in control. Reworded to that. Same page: Talmud and Midrash hold Samuel could be summoned.",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia Witch of Endor quotes Joyce Baldwin (1989): 'an extraordinary event for her, and a frightening one, because she was not in control'; same page: 'In the Talmud and the Midrash, the view is expressed that Samuel could be summoned from the dead.' Matches (the page says Samuel can be summoned, which is a fair reading of 'take it as Samuel')."
+    }
   },
   "content/books/1-samuel/ideas/the-medium-of-endor.json#97ce139981": {
     "sentence": "Eustathius of Antioch answered Origen that a demon took Samuel's form.",
@@ -211,7 +228,11 @@
     "names": ["Rashi"],
     "verdict": "fixed",
     "sources": ["sefaria-rashi-on-i-samuel-28-12"],
-    "note": "Rashi (Sefaria, Metsudah) says she screamed because he rose not in the usual manner, head up rather than feet up, in honor of Saul (Tanchuma / Vayikra Rabbah). 'So she guessed it was the king' is Radak in the footnote, not Rashi: replaced with 'out of honor for Saul', added footnote."
+    "note": "Rashi (Sefaria, Metsudah) says she screamed because he rose not in the usual manner, head up rather than feet up, in honor of Saul (Tanchuma / Vayikra Rabbah). 'So she guessed it was the king' is Radak in the footnote, not Rashi: replaced with 'out of honor for Saul', added footnote.",
+    "verified": {
+      "ok": true,
+      "note": "Sefaria API text of Rashi on 1 Sam 28:12 (Metsudah): 'She screamed loudly. For she saw him ascending not in the usual manner... when one conjures up [the dead], they ascend with their feet upward, while this one was ascending with his head upward, in honor of Shaul' (source: Vayikra Rabbah 26:7 / Tanchuma). Radak's 'she realized it was Shaul' is a footnote, correctly not attributed to Rashi. Matches line. (WebFetch only got the loading shell; read via the Sefaria API.)"
+    }
   },
   "content/books/1-samuel/ideas/the-medium-of-endor.json#eff6bd9601": {
     "sentence": "Martin Luther called it the devil's ghost, and John Calvin said it was not the real Samuel but a specter.",

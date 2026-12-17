@@ -7,7 +7,11 @@
       "martens-america-2007-pastorals",
       "wikipedia-authorship-of-the-pauline-epistles"
     ],
-    "note": "Harrison had no source in reach. Added Martens (America, 2007): Harrison's Problem of the Pastoral Epistles found the vocabulary radically different, closer to the Apostolic Fathers; the Authorship page cites Harrison 1921 for tying the letters to 2nd-century writings. Van Neste 2013 added for Schleiermacher 1807; the 306 words are in a note on the First Epistle page."
+    "note": "Harrison had no source in reach. Added Martens (America, 2007): Harrison's Problem of the Pastoral Epistles found the vocabulary radically different, closer to the Apostolic Fathers; the Authorship page cites Harrison 1921 for tying the letters to 2nd-century writings. Van Neste 2013 added for Schleiermacher 1807; the 306 words are in a note on the First Epistle page.",
+    "verified": {
+      "ok": true,
+      "note": "America magazine (Martens 2007) names P.N. Harrison, The Problem of the Pastoral Epistles: vocabulary and style closer to Apostolic Fathers than Paul (no year given there). Wikipedia Authorship of the Pauline epistles cites 'Harrison, P. N. (1921). The Problem of the Pastoral Epistles' for tying the Pastorals to later 2nd-century writings. Together support 'Harrison argued this in 1921'. Note: 306 words figure not on these pages (it is on the First Epistle Wikipedia page) but is outside this sentence."
+    }
   },
   "content/books/1-timothy/book.json#5a0fd52c5f": {
     "sentence": "The letter says it is from Paul, and Irenaeus, about 180, names Paul as its author.",
@@ -49,7 +53,11 @@
     "names": ["Thayer"],
     "verdict": "fixed",
     "sources": ["biblehub-strongs-733"],
-    "note": "Thayer is backed (one who lies with a male as with a female, a sodomite), but the page shows only the NASB rendering homosexuals, not many translations. Now: some modern translations, such as the NASB."
+    "note": "Thayer is backed (one who lies with a male as with a female, a sodomite), but the page shows only the NASB rendering homosexuals, not many translations. Now: some modern translations, such as the NASB.",
+    "verified": {
+      "ok": true,
+      "note": "BibleHub Strong's 733 quotes Thayer: 'one who lies with a male as with a female, a sodomite'. NASB shown rendering 'homosexuals' (1 Cor 6:9, 1 Tim 1:10); KJV shown as 'abusers of themselves with mankind'. 'Some modern translations, such as the NASB' is backed."
+    }
   },
   "content/books/1-timothy/ideas/myths-and-endless-genealogies.json#89a8d035c5": {
     "sentence": "Mary Hinkle Shore of Luther Seminary notes that most of the list follows the Ten Commandments.",
@@ -105,7 +113,11 @@
     "names": ["Calvin"],
     "verdict": "fixed",
     "sources": ["calvin-commentary-timothy"],
-    "note": "The date 1548 is on no page I opened (the CCEL text's dedication is dated 1556), so it is dropped. Calvin on 2:4: no people and no rank excluded; classes of men, not individual persons; princes and foreign nations."
+    "note": "The date 1548 is on no page I opened (the CCEL text's dedication is dated 1556), so it is dropped. Calvin on 2:4: no people and no rank excluded; classes of men, not individual persons; princes and foreign nations.",
+    "verified": {
+      "ok": true,
+      "note": "CCEL Calvin on Timothy (calcom43 text), 1 Tim 2:4: 'there is no people and no rank in the world that is excluded from salvation'; 'relates to classes of men, and not to individual persons; for his sole object is, to include in this number princes and foreign nations.' The 1548 date is gone. Matches. (The cited url is the CCEL work index; the text is at the cache txt / chapter pages.)"
+    }
   },
   "content/books/1-timothy/ideas/one-mediator.json#8aac39b7d7": {
     "sentence": "John Chrysostom, preaching about 400, drew the lesson that believers should pray for everyone, even heretics, “and not to persecute.”",
@@ -224,7 +236,11 @@
     "names": ["Chrysostom"],
     "verdict": "fixed",
     "sources": ["chrysostom-homily-18-1-timothy"],
-    "note": "No source in reach. Added footnote to Homily 18 (1 Tim 6:13-21), on 6:17: nothing so generally produces pride and arrogance as wealth."
+    "note": "No source in reach. Added footnote to Homily 18 (1 Tim 6:13-21), on 6:17: nothing so generally produces pride and arrogance as wealth.",
+    "verified": {
+      "ok": true,
+      "note": "New Advent Chrysostom Homily 18 on 1 Tim 6:17: 'knowing that nothing so generally produces pride and arrogance as wealth.' Matches the quoted phrase."
+    }
   },
   "content/books/1-timothy/ideas/the-love-of-money.json#f7ec5816d9": {
     "sentence": "Monsell wrote the hymn “Fight the Good Fight” in 1863, based on 1 Timothy 6:12.",
@@ -284,7 +300,11 @@
       "cambridge-1-timothy-3",
       "wikipedia-god-manifested-in-the-flesh"
     ],
-    "note": "Ellicott and Cambridge judge who original, oldest MSS. Cambridge only shows W-H arranging the lines on that reading, so added God manifested in the flesh (Wikipedia): Westcott and Hort endorsed the variant confirmed by ancient manuscripts."
+    "note": "Ellicott and Cambridge judge who original, oldest MSS. Cambridge only shows W-H arranging the lines on that reading, so added God manifested in the flesh (Wikipedia): Westcott and Hort endorsed the variant confirmed by ancient manuscripts.",
+    "verified": {
+      "ok": true,
+      "note": "Ellicott (BibleHub) on 1 Tim 3:16: oldest authorities lack 'God', older reading 'who', 'God' from 'well-meant correction of early scribes'. Cambridge Bible: 'no doubt of its original reading being who', backed by Aleph and old versions; it lays out the lines per Westcott and Hort's edition only. Wikipedia God manifested in the flesh: Westcott and Hort 'endorsed the variant confirmed by ancient manuscripts' (the who reading). All parts of line backed."
+    }
   },
   "content/books/1-timothy/ideas/train-yourself-for-godliness.json#5771cf63d9": {
     "sentence": "John William Burgon defended “God” as the traditional reading at length, and some Bibles, such as the New King James Version, still print it.",
@@ -497,7 +517,11 @@
       "wikipedia-first-epistle-to-timothy",
       "edwards-personal-narrative"
     ],
-    "note": "No page dated the 1:17 reading to the end of his student years (the Edwards Wikipedia page places a different experience in his last college year). Dropped the timing; First Epistle page calls him a major figure in the First Great Awakening and the reading an important moment. Added the Personal Narrative."
+    "note": "No page dated the 1:17 reading to the end of his student years (the Edwards Wikipedia page places a different experience in his last college year). Dropped the timing; First Epistle page calls him a major figure in the First Great Awakening and the reading an important moment. Added the Personal Narrative.",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia First Epistle to Timothy: Edwards, 'a major figure in the First Great Awakening in the United States, identified reading this verse as an important moment in his religious experience.' Edwards Personal Narrative (libretexts): on reading I Tim. 1:17 he felt 'a sense of the glory of the Divine Being; a new sense, quite different from any thing I ever experienced before.' Timing claim dropped; matches line."
+    }
   },
   "content/books/1-timothy/reception.json#3e2b1c4f7d": {
     "sentence": "Isaac Newton",
@@ -552,7 +576,11 @@
     "names": ["Chrysostom"],
     "verdict": "fixed",
     "sources": ["chrysostom-homilies-1-timothy-index"],
-    "note": "The cited homilies do not give a count. Added the New Advent index of Homilies on First Timothy, which lists Homily 1 to Homily 18."
+    "note": "The cited homilies do not give a count. Added the New Advent index of Homilies on First Timothy, which lists Homily 1 to Homily 18.",
+    "verified": {
+      "ok": true,
+      "note": "New Advent index of Chrysostom's Homilies on First Timothy lists Argument then Homily 1 to Homily 18. 'Eighteen sermons' backed. Rest of the entry (2:4, 2:12, 2:15) was unchanged and cited to other homilies."
+    }
   },
   "content/books/1-timothy/reception.json#845df436b3": {
     "sentence": "Irenaeus, bishop of Lyon in Gaul, wrote a long book against the Gnostic teachers of his day.",
@@ -566,14 +594,22 @@
     "names": ["Köstenberger"],
     "verdict": "fixed",
     "sources": ["wikipedia-1-timothy-2-12"],
-    "note": "George Knight is not named on the 1 Timothy 2:12 page, so he is dropped; the date becomes about 1992 to 1995. The page lists Köstenberger (1995) as a complementarian editor and the Kroegers (1992), with Baugh and others as critics."
+    "note": "George Knight is not named on the 1 Timothy 2:12 page, so he is dropped; the date becomes about 1992 to 1995. The page lists Köstenberger (1995) as a complementarian editor and the Kroegers (1992), with Baugh and others as critics.",
+    "verified": {
+      "ok": true,
+      "note": "Wikipedia 1 Timothy 2:12: Köstenberger's 1995 study; footnote lists Köstenberger, Schreiner, Baldwin eds. as complementarians; 'Complementarians argue that the instructions... should be accepted as normative in the church today'; Kroegers (Richard and Catherine) tie v.13 to the Artemis cult at Ephesus, Catherine's 1992 work on Artemis/Cybele; critics: Marshall 'cannot be substantiated', Strelan 'Kroeger and Kroeger stand alone'. Matches line."
+    }
   },
   "content/books/1-timothy/reception.json#b533bc96e3": {
     "sentence": "The German theologian Schleiermacher argued that 1 Timothy was not written by Paul.",
     "names": ["Schleiermacher"],
     "verdict": "fixed",
     "sources": ["van-neste-2013-schleiermacher"],
-    "note": "No page in reach named Schleiermacher. Added Van Neste (pastoralepistles.com, 2013): Schleiermacher in 1807 challenged Paul's authorship of 1 Timothy on vocabulary and coherence. The next sentence's Porter and Van Neste as defenders had no backing page and were dropped."
+    "note": "No page in reach named Schleiermacher. Added Van Neste (pastoralepistles.com, 2013): Schleiermacher in 1807 challenged Paul's authorship of 1 Timothy on vocabulary and coherence. The next sentence's Porter and Van Neste as defenders had no backing page and were dropped.",
+    "verified": {
+      "ok": true,
+      "note": "Van Neste (pastoralepistles.com, 2013) names Friedrich Schleiermacher; his 1807 'Concerning the so-called first Letter of Paul to Timothy' 'led the way in questioning the Pauline authorship of 1 Timothy', on vocabulary and incoherent flow of thought. Matches line."
+    }
   },
   "content/books/1-timothy/reception.json#ceaf8e0103": {
     "sentence": "Polycarp of Smyrna",
