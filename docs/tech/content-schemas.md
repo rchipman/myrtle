@@ -1,0 +1,87 @@
+# Content files and their schemas
+
+What the content folder holds, how each file is checked, and what the build
+does with it. Myrtle's content is JSON files in `content/`, every one parsed
+against a zod schema; pages are views over the same graph of people, places,
+objects, themes, books and key ideas.
+
+Source files: `src/lib/content/schema.ts` (every schema),
+`src/lib/content/load.ts` (the folder map, loading, the snapshot),
+`src/lib/content/enums.ts` (shared value lists),
+`scripts/validate/validate.ts` (the cross-file checks), and
+`scripts/content/snapshot.ts` (the build snapshot).
+
+## Where each file lives
+
+The folder map is the header comment of `load.ts`; read it for the full list.
+The main shapes:
+
+- `content/people/`, `places/`, `objects/`, `themes/`: one `Entity` per file,
+  a discriminated union on `kind` (`person`, `place`, `object`, `theme`).
+  Every entity has a one-line `summary` (10 to 220 characters), aliases,
+  `claims`, `tags`, a `status` and an optional `sheet`.
+- `content/books/<book>/`: `book.json`, then `ideas/`, `quizzes/`, `chapters/`
+  (chapter quizzes), `map.json` (the book's events on the Atlas) and
+  `reception.json` (Through the ages).
+- `content/paths/`, `journeys/`, `deep-dives/`: the Path engine's sessions, the
+  Atlas routes and the long essays.
+- `content/journey/stations.json` and `awards.json`: the rules the progress
+  store is read against (see `progress-store.md`).
+- `content/art/*.json`: manifests of pictures (portraits, scenes, card tiles,
+  book, chapter and idea art).
+- `content/sources.json` and `content/sources/*.json`: every source, merged
+  into one list. A claim or stat names a source by id, and the id must exist.
+
+## Evidence rules live in the schema
+
+- A `Claim` has a certainty: `scripture`, `consensus`, `debated`, `tradition`
+  or `speculative`. A scripture claim must cite passages (`refs`); every other
+  level must cite at least one source; a debated claim must list at least two
+  positions, each with its own sources.
+- A `Source` needs an id, title, author, a URL, an access date and a type
+  (`primary`, `scholarly`, `museum`, `reference`).
+- Years are integers, negative for BC, and there is no year 0.
+- An entity's `sheet` carries its one-sheet prose by section, a hover line per
+  section (3 to 36 characters), quick facts (one to three per section, each
+  sourced, value 14 characters at most), a callout per section (20 to 420
+  characters) and figures. Facts join a section through the claim's `section`.
+- Every item has `status: draft | approved`. `isVisible` shows drafts while
+  `SHOW_DRAFTS` (`src/lib/drafts.ts`) is on, which it is now.
+
+## Loading
+
+`loadContent` reads every file, parses it, and collects problems as `Issue`
+records rather than throwing, so the validator reports them all at once. The
+app calls `loadContentOrThrow`, which fails with the error count. A bad file
+therefore stops a build, not just one page.
+
+For speed, `npm run content:snapshot` (the `prebuild` step) writes the checked
+content as one file, `.snapshot/content.json`. In production the server reads
+that in about 25 ms instead of reading every file; the build's own pages read
+it too, so a build and its server agree. Dev and tests load the live files.
+After editing content, a dev server sees it at once; a production build needs
+the snapshot rebuilt.
+
+## What the validator adds
+
+The schema checks one file. `npm run validate` (`scripts/validate/`) checks
+across files, and fails on errors (`-- --strict` turns warnings into
+failures):
+
+- Every scripture reference parses and exists.
+- Every quote is verbatim from its translation, with only whitespace and
+  quotation style normalised. This is why a quote from outside the BSB goes
+  in single quotes.
+- Ids are unique; tags, sources, portraits, books and arcs resolve; card tiles
+  point at real ideas and at images that exist.
+- Every picture names an open licence; an artwork with nudity needs a swap
+  that exists and has none.
+- Original prose passes the style lint (`src/lib/content/style.ts`, from
+  `docs/STYLE_GUIDE.md`).
+
+## Changing a schema
+
+Update the zod type, the loader's folder map and `Content` type if the file is
+new, the validator if it needs a cross-file check, and any content that no
+longer parses. Prefer an optional field with a default over a new required one,
+so the files that are already written still load. Run `npm run validate`.
