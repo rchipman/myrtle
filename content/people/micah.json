@@ -12,17 +12,19 @@
     "translit": "Mikhah"
   },
   "placeholder": "man",
-  "summary": "A man in the hill country of Ephraim who made an idol with silver he had taken from his mother. The Danites stole the idol and his priest.",
+  "summary": "An Ephraimite who had an idol made from silver he took from his mother. The Danites later stole the idol and his priest.",
   "claims": [
     {
       "text": "Micah returned eleven hundred shekels of silver to his mother, and an idol was made from part of it.",
       "certainty": "scripture",
-      "refs": ["Judg 17:2-4"]
+      "refs": ["Judg 17:2-4"],
+      "sources": ["je-micah"]
     },
     {
       "text": "He hired a young Levite as his priest.",
       "certainty": "scripture",
-      "refs": ["Judg 17:10-13"]
+      "refs": ["Judg 17:10-13"],
+      "sources": ["je-micah"]
     },
     {
       "text": "The Danites took his idol and his priest to Laish.",
@@ -114,7 +116,7 @@
       ],
       "later": [
         "Micah is not named again in the Bible. His story reaches later readers through Dan, which became a rival sanctuary. When Jeroboam made two golden calves, he set up one in Bethel and one in Dan (1 Kings 12:29).",
-        "The Jewish Encyclopedia has an entry on Micah.[^je-micah] Modern commentary on Judges treats the two chapters as one of the book's last pictures of a land without a king.[^wikipedia-book-of-judges]"
+        "The rabbis told many stories about him, calling him “the crushed one” and praising his hospitality to travelers.[^je-micah] Modern commentary on Judges treats the two chapters as one of the book's last pictures of a land without a king.[^wikipedia-book-of-judges]"
       ],
       "outside": [
         "No ancient writing outside the Bible mentions Micah. What scholars study is the text itself. It has repeated lines, for example that Israel had no king in both 17:6 and 18:1, and some details seem to disagree. The scouts' report and the Danites' attack both describe Laish as quiet and far from Sidon (18:7, 18:27-28), and Judges ends the story twice, once with the idols used until the captivity of the land (18:30) and again while the house of God was in Shiloh (18:31).[^wikipedia-micahs-idol]",
@@ -157,5 +159,6 @@
         "text": "Is Micah’s story a warning about Israel in general or about the shrine at Dan in particular? Scholars are split.[^wikipedia-micahs-idol][^wikipedia-book-of-judges]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

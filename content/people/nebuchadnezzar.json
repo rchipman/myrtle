@@ -35,9 +35,9 @@
       "refs": ["Dan 4:33-34"]
     },
     {
-      "text": "He ruled Babylon from about 605 to 562 BC and destroyed Jerusalem in about 587 BC. His builders restored the Ishtar Gate with blue glazed bricks.",
+      "text": "He ruled Babylon from about 605 to 562 BC and destroyed Jerusalem in about 587 BC. His builders decorated the Ishtar Gate with blue and yellow glazed bricks.",
       "certainty": "consensus",
-      "sources": ["wikipedia-nebuchadnezzar-ii"]
+      "sources": ["wikipedia-nebuchadnezzar-ii", "livius-nebuchadnezzar-ii"]
     },
     {
       "text": "In 597 BC Nebuchadnezzar took Jehoiachin and ten thousand captives from Jerusalem and made Zedekiah king.",
@@ -77,12 +77,15 @@
       "positions": [
         {
           "label": "Nebuchadnezzar",
-          "text": "Daniel 4 says it was Nebuchadnezzar, driven from mankind until his sanity was restored (Daniel 4:33-34).",
-          "sources": ["wikipedia-nebuchadnezzar-ii"]
+          "text": "Daniel 4 says it was Nebuchadnezzar, driven from mankind until his sanity was restored (Daniel 4:33-34). Ellicott's Commentary takes it as a real mania, a form of lycanthropy.",
+          "sources": [
+            "wikipedia-nebuchadnezzar-ii",
+            "rp5b-ellicott-daniel-4-33"
+          ]
         },
         {
           "label": "A story moved from Nabonidus",
-          "text": "Many historians think the tale was reassigned from Nabonidus, the last Babylonian king, about whom stories of madness existed, since separate traditions exist about Nabonidus being mad.",
+          "text": "The madness is thought to have been moved to Nebuchadnezzar from Nabonidus, the last Babylonian king, about whom separate Jewish and Hellenistic traditions of madness exist.",
           "sources": ["wikipedia-nebuchadnezzar-ii"]
         }
       ]
@@ -100,7 +103,7 @@
         "Nebuchadnezzar II was king of Babylon for 43 years, from 605 to 562 BC. He is the king who besieged Jerusalem, carried Judah into exile and burned the temple. He is also a main figure in the book of Daniel, where he dreams of a great statue, sets up a golden image, and is humbled until he praises the God of heaven.[^wikipedia-nebuchadnezzar-ii]"
       ],
       "when-where": [
-        "Nebuchadnezzar became king in 605 BC, after he beat an Egyptian army at Carchemish and his father Nabopolassar died. He ruled until 562 BC, longer than any other king of the Neo-Babylonian dynasty.[^wikipedia-nebuchadnezzar-ii]",
+        "Nebuchadnezzar became king in 605 BC, after he beat an Egyptian army at Carchemish and his father Nabopolassar died. He ruled until 562 BC, longer than any other king of the Neo-Babylonian dynasty.[^wikipedia-nebuchadnezzar-ii][^livius-nebuchadnezzar-ii]",
         "His capital was Babylon, but his armies were in the Levant again and again. Daniel opens with him coming to Jerusalem “in the third year of the reign of Jehoiakim king of Judah” (Daniel 1:1). In 587 BC he besieged Jerusalem a final time and destroyed it.[^wikipedia-nebuchadnezzar-ii]"
       ],
       "family": [
@@ -123,7 +126,7 @@
       ],
       "character": [
         "The Bible shows a king of great power and a hot temper. When Shadrach, Meshach and Abednego refuse to worship his statue he is “filled with rage” and has the furnace heated seven times hotter (Daniel 3:19). When his wise men fail him he orders their deaths (Daniel 2:12).",
-        "Yet the same king honors Daniel, sees an unexpected fourth figure in the fire and says it “looks like a son of the gods” (Daniel 3:25), and ends in praise. Daniel 4 is told in his own voice as a letter to “the people of every nation and language” about his fall and return."
+        "Yet the same king honors Daniel, sees an unexpected fourth figure in the fire and says it “looks like a son of the gods” (Daniel 3:25), and ends in praise. Daniel 4 opens in his own voice, as a letter to “the people of every nation and language” about his fall and return."
       ],
       "end": [
         "The Bible does not tell how Nebuchadnezzar died. Daniel 4 ends with him restored to his throne and saying that God “is able to humble those who walk in pride” (Daniel 4:37). Historians date his death to 562 BC, after 43 years.[^wikipedia-nebuchadnezzar-ii]",
@@ -134,9 +137,9 @@
         "In Jewish memory he is the destroyer of the First Temple. The Hebrew Bible spells his name 'Nebuchadrezzar' in Jeremiah and Ezekiel, closer to the Babylonian Nabû-kudurri-uṣur, 'Nabu, watch over my heir.'[^wikipedia-nebuchadnezzar-ii]"
       ],
       "outside": [
-        "He is one of the best-attested kings of the Bible. Babylon's Ishtar Gate, with its blue glazed bricks, comes from his building work. Most of his own inscriptions are about building, not war, and historians once thought of him mainly as a builder.[^wikipedia-nebuchadnezzar-ii][^livius-nebuchadnezzar-ii]",
+        "He is one of the best-attested kings of the Bible. Babylon's Ishtar Gate, with its blue and yellow glazed bricks, comes from his building work. Most of his own inscriptions are about building, not war.[^wikipedia-nebuchadnezzar-ii]",
         "The Babylonian Chronicle confirms some events, such as his conflicts with Judah. The destruction of the temple in 587 BC is not covered in any known cuneiform text.[^wikipedia-babylonian-chronicles][^wikipedia-nebuchadnezzar-ii]",
-        "Some scholars link the madness in Daniel 4 to Nabonidus, the last Babylonian king, about whom Jewish and Greek traditions of madness exist, and suggest the story was moved to the better-known king.[^wikipedia-nebuchadnezzar-ii]"
+        "Some scholars link the madness in Daniel 4 to Nabonidus, the last Babylonian king, about whom separate Jewish and Hellenistic traditions of madness exist, and suggest the story was moved to the better-known king.[^wikipedia-nebuchadnezzar-ii] Ellicott's Commentary, an older view, takes the madness as Nebuchadnezzar's own.[^rp5b-ellicott-daniel-4-33]"
       ],
       "questions": [
         "Nebuchadnezzar looked at Babylon and said, 'I built this.' Where are you tempted to take credit for what was given?",
@@ -161,7 +164,7 @@
         {
           "value": "10,000",
           "label": "captives taken from Jerusalem in 597 BC",
-          "source": "wikipedia-nebuchadnezzar-ii"
+          "source": "bsb"
         }
       ]
     },
@@ -175,5 +178,6 @@
         "text": "Was it Nebuchadnezzar who went mad, or does Daniel 4 borrow a story told about Nabonidus? Historians often lean toward the second.[^wikipedia-nebuchadnezzar-ii]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

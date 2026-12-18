@@ -17,7 +17,14 @@
     {
       "text": "Nicodemus, a Pharisee and leader of the Jews, came to Jesus at night.",
       "certainty": "scripture",
-      "refs": ["John 3:1-2"]
+      "refs": ["John 3:1-2"],
+      "sources": ["rp5b-ellicott-john-3-1"]
+    },
+    {
+      "text": "He was a member of the Sanhedrin. Cambridge Bible says he came by night to avoid the hostility of his colleagues.",
+      "certainty": "consensus",
+      "refs": ["John 7:50"],
+      "sources": ["rp5b-ellicott-john-3-1"]
     },
     {
       "text": "He asked the council whether the law condemns a man without first hearing him.",
@@ -35,5 +42,6 @@
     "people": ["jesus", "joseph-of-arimathea"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

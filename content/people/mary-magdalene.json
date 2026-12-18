@@ -15,7 +15,7 @@
   },
   "aliases": ["Mary of Magdala"],
   "placeholder": "woman-first-century",
-  "summary": "A follower of Jesus who watched the crucifixion and the burial, and who came to the tomb on Sunday morning. Mark names her first among the women there.",
+  "summary": "A follower of Jesus who watched the crucifixion and burial, then came to the tomb on Sunday. Mark names her first among the women.",
   "claims": [
     {
       "text": "Mary Magdalene watched the crucifixion from a distance and saw where Jesus was buried.",
@@ -31,12 +31,14 @@
       "text": "Luke names Mary called Magdalene among the women who traveled with Jesus and the Twelve, a woman from whom seven demons had gone out.",
       "certainty": "scripture",
       "refs": ["Luke 8:1-2"],
+      "sources": ["rp5a-ellicott-luke-8"],
       "section": "role"
     },
     {
       "text": "Mary Magdalene, Joanna, Susanna and many others supported Jesus and the Twelve out of their own means.",
       "certainty": "scripture",
       "refs": ["Luke 8:3"],
+      "sources": ["rp5a-ellicott-luke-8"],
       "section": "role"
     },
     {
@@ -84,7 +86,7 @@
     {
       "text": "The name Magdalene most likely means she came from Magdala, a fishing town on the western shore of the Sea of Galilee, though some scholars read it as an honorary nickname meaning “tower.”",
       "certainty": "debated",
-      "sources": ["wikipedia-mary-magdalene"],
+      "sources": ["wikipedia-mary-magdalene", "rp5a-ellicott-luke-8"],
       "section": "when-where",
       "positions": [
         {
@@ -102,13 +104,13 @@
     {
       "text": "In about the year 591 Pope Gregory I preached that Mary Magdalene, the sinful woman of Luke 7 and Mary of Bethany were one woman, and he described her sins as sexual. The Gospels never make this link.",
       "certainty": "debated",
-      "sources": ["wikipedia-mary-magdalene"],
+      "sources": ["wikipedia-mary-magdalene", "rp5a-ce-mary-magdalen"],
       "section": "later",
       "positions": [
         {
           "label": "One woman",
           "text": "Gregory's reading, followed in the Latin West for centuries, joined the three women into one repentant sinner.",
-          "sources": ["wikipedia-mary-magdalene"]
+          "sources": ["wikipedia-mary-magdalene", "rp5a-ce-mary-magdalen"]
         },
         {
           "label": "Three women",
@@ -170,12 +172,12 @@
         "Mary Magdalene was a woman from Galilee who followed Jesus after he freed her from seven demons. She stayed near the cross when most of his followers had fled, watched where he was buried, and went to the tomb on Sunday morning. John's Gospel says she was the first to meet the risen Jesus and the first to tell the others: “I have seen the Lord!” (John 20:18). Later tradition gave her a very different reputation, which the Gospels do not support.[^wikipedia-mary-magdalene]"
       ],
       "when-where": [
-        "Mary lived in the first century AD. Her name, Magdalene, most likely means she came from Magdala, a fishing town on the western shore of the Sea of Galilee.[^wikipedia-mary-magdalene] Some scholars think it may instead be a nickname from the Hebrew word for “tower.”",
+        "Mary lived in the first century AD. Her name, Magdalene, most likely means she came from Magdala, a fishing town on the western shore of the Sea of Galilee.[^wikipedia-mary-magdalene] Ellicott's Commentary also places Magdala near Tiberias.[^rp5a-ellicott-luke-8] Some scholars think it may instead be a nickname from the Hebrew word for “tower.”",
         "She traveled with Jesus through the towns and villages of Galilee (Luke 8:1-2), and she was in Jerusalem for his death and burial and for the morning of the empty tomb."
       ],
       "role": [
         "Mary was one of a group of women who traveled with Jesus and the Twelve. Luke names her first: “Mary called Magdalene, from whom seven demons had gone out,” along with Joanna, Susanna and “many others” (Luke 8:2-3).",
-        "Luke adds, “These women were ministering to them out of their own means” (Luke 8:3). In plain terms, they helped pay for and supply Jesus's travels. Some historians take this to mean Mary had money of her own, though Luke does not say how much.[^wikipedia-mary-magdalene]"
+        "Luke adds, “These women were ministering to them out of their own means” (Luke 8:3). In plain terms, they helped pay for and supply Jesus's travels. Some historians take this to mean Mary had money of her own, though Luke does not say how much.[^wikipedia-mary-magdalene] Ellicott's Commentary thought the women of Luke 8:3 came from the wealthier part of Galilean society.[^rp5a-ellicott-luke-8]"
       ],
       "story": [
         "Luke first meets Mary as someone Jesus had healed. The Gospels do not describe the healing or say what the seven demons were. Readers have taken the number seven as a sign of how serious her trouble was, or as a picture of completeness.[^wikipedia-mary-magdalene]",
@@ -192,7 +194,7 @@
         "She is also persistent. When she found the tomb empty she did not go home; she stayed, asked questions, and offered to carry the body away herself if she could find it (John 20:15)."
       ],
       "allies-rivals": [
-        "Mary's closest companions in the story are the other women: Joanna, Susanna, Salome, and Mary the mother of James and Joses (Luke 8:3; Mark 15:40). Luke 8:3 names them among those who supported Jesus; different Gospels name different women at the cross and the tomb, and Mary Magdalene is in every list.",
+        "Mary's closest companions in the story are the other women: Joanna, Susanna, Salome, and Mary the mother of James and Joses (Luke 8:3; Mark 15:40). Luke 8:3 names them among those who supported Jesus; different Gospels name different women at the cross and the tomb, and Mary Magdalene is the one name all four Gospels give.",
         "Her report was not welcomed at first. Luke says the women's words “seemed like nonsense” to the apostles, “and they did not believe the women” (Luke 24:11). In John, Peter and the other disciple ran to see the tomb for themselves after she told them (John 20:2-3)."
       ],
       "end": [
@@ -202,7 +204,7 @@
       "later": [
         "The longer ending of Mark says Jesus appeared to Mary Magdalene first (Mark 16:9). The oldest copies of Mark end at 16:8, so many scholars think this ending was added later.",
         "In about the year 591, Pope Gregory I preached that Mary Magdalene was the same woman as the “sinful woman” of Luke 7:37 and as Mary of Bethany, who anointed Jesus's feet (John 12:3).[^wikipedia-mary-magdalene] The Gospels never make this link, but it shaped how the West pictured her for centuries: as a repentant prostitute.",
-        "The Eastern Orthodox churches never joined the three women, and in 1969 the Catholic calendar dropped the identification as well.[^wikipedia-mary-magdalene]"
+        "The Eastern Orthodox churches never joined the three women, and in 1969 the Catholic calendar dropped the identification as well.[^wikipedia-mary-magdalene] As late as 1910 the Catholic Encyclopedia still argued for one woman, while admitting that the Greek Fathers kept them apart.[^rp5a-ce-mary-magdalen]"
       ],
       "outside": [
         "No record from her own lifetime names Mary outside the New Testament. Later Christian writings did use her name. The Gospel of Mary, probably written more than a century after her death, shows her comforting the disciples and sharing teaching from Jesus, while Peter and Andrew question her.",
@@ -254,5 +256,6 @@
         "text": "Eastern icons often show Mary holding a red egg, a sign of the resurrection, while Western painters give her a jar of ointment.[^wikipedia-mary-magdalene]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

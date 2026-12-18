@@ -12,7 +12,7 @@
   },
   "aliases": ["Obadiah the prophet", "Ovadiah", "Abdias"],
   "placeholder": "prophet",
-  "summary": "The prophet whose vision against Edom is the shortest book in the Hebrew Bible. His name means servant of the LORD, and the book tells nothing else about him.",
+  "summary": "The prophet whose vision against Edom is the Hebrew Bible's shortest book. His name means servant of the LORD, and nothing else is known.",
   "claims": [
     {
       "text": "The book is called the vision of Obadiah, and it is about Edom.",
@@ -37,7 +37,10 @@
         {
           "label": "Earlier",
           "text": "Others place him in the 800s BC, when Philistines and Arabs raided Jerusalem in the days of King Jehoram (2 Chronicles 21:16-17). That would make him a younger neighbor of Elijah.",
-          "sources": ["wikipedia-book-of-obadiah"]
+          "sources": [
+            "wikipedia-book-of-obadiah",
+            "jewish-encyclopedia-obadiah"
+          ]
         },
         {
           "label": "Unknown",
@@ -62,5 +65,6 @@
     "people": ["obadiah", "esau"],
     "places": ["edom", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

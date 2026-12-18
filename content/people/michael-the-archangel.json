@@ -12,12 +12,13 @@
   },
   "aliases": ["Michael the archangel"],
   "placeholder": "angel",
-  "summary": "An angel named in Daniel as a great prince who stands guard over Daniel's people. Jude calls him the archangel, and Revelation shows him fighting the dragon.",
+  "summary": "An angel named in Daniel as a great prince who guards Daniel's people. Jude calls him the archangel, and Revelation shows him fighting the dragon.",
   "claims": [
     {
       "text": "Michael, one of the chief princes, came to help the messenger whom the prince of Persia opposed.",
       "certainty": "scripture",
-      "refs": ["Dan 10:13"]
+      "refs": ["Dan 10:13"],
+      "sources": ["rp5a-ellicott-daniel-10"]
     },
     {
       "text": "Michael is the great prince who stands watch over Daniel's people and will rise up in a time of distress.",
@@ -44,12 +45,14 @@
       "text": "Daniel was told that the prince of Persia opposed the messenger for twenty-one days, until Michael came to help.",
       "certainty": "scripture",
       "refs": ["Dan 10:13"],
+      "sources": ["rp5a-ellicott-daniel-10"],
       "section": "story"
     },
     {
       "text": "The messenger says that no one supports him against the princes of Persia and Greece except Michael, Daniel's prince.",
       "certainty": "scripture",
       "refs": ["Dan 10:20-21"],
+      "sources": ["rp5a-ellicott-daniel-10"],
       "section": "role"
     },
     {
@@ -78,12 +81,12 @@
       "positions": [
         {
           "label": "Jude draws on a Moses text",
-          "text": "Church writers such as Origen thought Jude was quoting a work about Moses's death, and scholars still ask how close that work is to what Jude says.",
+          "text": "Church writers such as Origen and Gelasius of Cyzicus linked Jude's story to a work about Moses's death, and that dispute does not appear in the surviving part of the text.",
           "sources": ["wikipedia-assumption-of-moses"]
         },
         {
           "label": "Jude draws on oral tradition",
-          "text": "Others say the story was told in Jewish circles in Jude's day and need not have come from any one written book.",
+          "text": "Others say Jude is blending Jewish traditions about Michael with Enoch and the scene in Zechariah 3, not quoting a lost book.",
           "sources": ["wikipedia-assumption-of-moses"]
         }
       ]
@@ -111,7 +114,7 @@
         "Jude's title for him, “archangel,” means a chief angel, and the word appears in the New Testament only here and in 1 Thessalonians 4:16, where “the voice of an archangel” sounds when the Lord descends.[^wikipedia-michael-archangel]"
       ],
       "story": [
-        "In Daniel, the messenger who comes to Daniel says that “the prince of the kingdom of Persia opposed me for twenty-one days. Then Michael, one of the chief princes, came to help me” (Daniel 10:13). He adds that “no one has the courage to support me against these, except Michael your prince” (Daniel 10:21).",
+        "In Daniel, the messenger who comes to Daniel says that “the prince of the kingdom of Persia opposed me for twenty-one days. Then Michael, one of the chief princes, came to help me” (Daniel 10:13). He adds that “no one has the courage to support me against these, except Michael your prince” (Daniel 10:21). Ellicott's Commentary reads these verses as showing that nations have unseen spiritual powers behind them, with Michael as Israel's champion.[^rp5a-ellicott-daniel-10]",
         "Jude tells of Michael in a quarrel with the devil: Michael “disputed with the devil over the body of Moses” and “did not presume to bring a slanderous charge against him, but said, ‘The Lord rebuke you!’” (Jude 1:9).",
         "In Revelation, “a war broke out in heaven: Michael and his angels fought against the dragon.” The dragon, “that ancient serpent called the devil and Satan,” was hurled down to the earth (Revelation 12:7-9)."
       ],
@@ -128,13 +131,13 @@
       ],
       "later": [
         "Michael has a large place in Jewish and Christian tradition beyond the Bible. He is honored as a chief angel and protector, and the church keeps a feast of Michael and all angels on September 29, known in England as Michaelmas.[^wikipedia-michael-archangel]",
-        "The source of Jude's story about Moses's body is unclear. Some think it came from an old work about Moses's death, while others say it was a tradition told by word of mouth.[^wikipedia-assumption-of-moses]"
+        "The source of Jude's story about Moses's body is unclear. Some think it came from an old work about Moses's death, while others say Jude blends Jewish traditions about Michael with Enoch and Zechariah 3.[^wikipedia-assumption-of-moses]"
       ],
       "outside": [
         "No record from his own time names Michael, but later writings do. Jewish and Christian texts after the Bible, including the Dead Sea Scrolls, describe him as a leader of the angels, and the Quran names Michael alongside Gabriel (2:98).[^wikipedia-michael-archangel]"
       ],
       "art": [
-        "Michael is a favorite of artists, usually in armor with a sword or spear, standing over the dragon. Raphael and Guido Reni are among the painters who showed him that way.[^wikipedia-michael-archangel]"
+        "Michael is a favorite of artists, usually in armor with a sword or spear, standing over the dragon. Guido Reni is among the painters who showed him that way.[^wikipedia-michael-archangel]"
       ],
       "questions": [
         "Michael does not insult the devil even when he argues with him. What does that restraint teach about arguing with an enemy?",
@@ -162,5 +165,6 @@
         "text": "Where does Jude's story of Michael and the body of Moses come from? Deuteronomy 34:6 says only that God buried Moses, so readers have looked for an older source.[^wikipedia-assumption-of-moses]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

@@ -17,7 +17,8 @@
     {
       "text": "Pharaoh Neco marched to the Euphrates, and Josiah went out to meet him and was killed at Megiddo.",
       "certainty": "scripture",
-      "refs": ["2Kgs 23:29"]
+      "refs": ["2Kgs 23:29"],
+      "sources": ["rp5b-ellicott-2-kings-23-29"]
     },
     {
       "text": "Neco imprisoned Jehoahaz at Riblah and made Eliakim king, renaming him Jehoiakim.",
@@ -27,7 +28,11 @@
     {
       "text": "Necho II ruled Egypt about 610 to 595 BC and fought Babylon as an ally of Assyria.",
       "certainty": "consensus",
-      "sources": ["wikipedia-necho-ii", "wikipedia-battle-of-megiddo-609-bc"]
+      "sources": [
+        "wikipedia-necho-ii",
+        "wikipedia-battle-of-megiddo-609-bc",
+        "rp5b-ellicott-2-kings-23-29"
+      ]
     }
   ],
   "tags": {
@@ -35,5 +40,6 @@
     "people": ["josiah"],
     "places": ["megiddo", "riblah", "egypt"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

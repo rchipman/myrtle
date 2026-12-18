@@ -28,7 +28,13 @@
     {
       "text": "Nathanael was from Cana in Galilee.",
       "certainty": "scripture",
-      "refs": ["John 21:2"]
+      "refs": ["John 21:2"],
+      "sources": ["rp5b-ellicott-john-1-45"]
+    },
+    {
+      "text": "His name means \"God's gift.\" He is commonly identified with the apostle Bartholomew, though that is only probable.",
+      "certainty": "consensus",
+      "sources": ["rp5b-ellicott-john-1-45"]
     }
   ],
   "tags": {
@@ -36,5 +42,6 @@
     "people": ["jesus", "philip"],
     "places": ["cana", "nazareth"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

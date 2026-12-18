@@ -11,12 +11,30 @@
     "translit": "Nymphas"
   },
   "placeholder": "woman-wealthy",
-  "summary": "A believer near Colossae, likely in Laodicea, who hosted a church in her house. Paul sends her greetings.",
+  "summary": "A Christian near Laodicea who hosted a church at home. Manuscripts read Nympha, a woman, or Nymphas, a man.",
   "claims": [
     {
       "text": "Paul asks the Colossians to greet the brothers in Laodicea, as well as Nympha and the church that meets at her house.",
       "certainty": "scripture",
       "refs": ["Col 4:15"]
+    },
+    {
+      "text": "Was this a woman, Nympha, or a man, Nymphas?",
+      "certainty": "debated",
+      "refs": ["Col 4:15"],
+      "sources": ["rp5b-ellicott-colossians-4-15"],
+      "positions": [
+        {
+          "label": "A woman, Nympha",
+          "text": "Some manuscripts read \"her house,\" which makes the name the feminine Nympha.",
+          "sources": ["rp5b-ellicott-colossians-4-15"]
+        },
+        {
+          "label": "A man, Nymphas",
+          "text": "Ellicott's Commentary takes the best reading as \"their house,\" and Cambridge Bible calls the feminine reading very improbable. Both read a man, Nymphas.",
+          "sources": ["rp5b-ellicott-colossians-4-15"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -24,5 +42,6 @@
     "people": ["paul"],
     "places": ["laodicea"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

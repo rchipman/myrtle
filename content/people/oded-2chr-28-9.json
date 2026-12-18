@@ -12,12 +12,13 @@
   },
   "placeholder": "prophet",
   "standInTake": "placeholder-prophet",
-  "summary": "A prophet in Samaria who met Israel's army coming home with captives from Judah and told them to send their kinsmen back. They did, with food, clothes and donkeys.",
+  "summary": "A prophet in Samaria who told Israel's army to send home its captives from Judah. They did, with food, clothes and donkeys.",
   "claims": [
     {
       "text": "He told Israel's army to return the captives taken from their kinsmen.",
       "certainty": "scripture",
-      "refs": ["2Chr 28:9-11"]
+      "refs": ["2Chr 28:9-11"],
+      "sources": ["rp5b-ellicott-2-chronicles-28-9"]
     },
     {
       "text": "The captives were clothed, fed, given sandals and brought to Jericho.",
@@ -30,5 +31,6 @@
     "people": ["ahaz", "pekah"],
     "places": ["samaria", "jericho"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -13,7 +13,7 @@
   },
   "aliases": ["Nehemiah son of Hacaliah"],
   "placeholder": "official",
-  "summary": "Cupbearer to King Artaxerxes who became governor of Judah and led the people to rebuild Jerusalem's walls in 52 days. He fought for the poor and pressed the people to keep God's Law.",
+  "summary": "Cupbearer to King Artaxerxes who became governor of Judah and led the rebuilding of Jerusalem's wall in 52 days. He defended the poor.",
   "claims": [
     {
       "text": "Nehemiah was cupbearer to King Artaxerxes at Susa. When he heard Jerusalem's wall was broken down, he wept, fasted and prayed for days.",
@@ -31,9 +31,13 @@
       "refs": ["Neh 5:1-19"]
     },
     {
-      "text": "His name means 'the LORD comforts'. Most scholars date his arrival in Jerusalem to about 445 BC, under Artaxerxes I. No writing outside the Bible names him.",
+      "text": "His name means 'the LORD comforts'. Most scholars date his arrival in Jerusalem to about 445 BC, under Artaxerxes I. No writing from his own time outside the Bible names him.",
       "certainty": "consensus",
-      "sources": ["wikipedia-nehemiah", "wikipedia-book-of-nehemiah"]
+      "sources": [
+        "wikipedia-nehemiah",
+        "wikipedia-book-of-nehemiah",
+        "rp5b-easton-nehemiah"
+      ]
     },
     {
       "text": "Was Nehemiah a eunuch?",
@@ -42,12 +46,12 @@
       "positions": [
         {
           "label": "Likely a eunuch",
-          "text": "Some note that royal servants near the queen were often eunuchs, and some Greek copies such as Codex Vaticanus call him a eunuch (eunouchos) where others say cupbearer (oinochoos).",
-          "sources": ["wikipedia-nehemiah"]
+          "text": "Some note that royal servants near the queen were often eunuchs, and some Greek copies such as Codex Vaticanus call him a eunuch (eunouchos) where others say cupbearer (oinochoos). The Cambridge Bible says most such attendants at an Oriental court were eunuchs.",
+          "sources": ["wikipedia-nehemiah", "rp5b-cambridge-nehemiah-1-11"]
         },
         {
           "label": "No proof",
-          "text": "Others answer that the Greek reading may be a copying slip between two similar words, and the Hebrew text never says he was a eunuch.",
+          "text": "Others answer that other Greek copies keep \"cupbearer,\" no proof exists that he was a eunuch, and the Hebrew text never says so.",
           "sources": ["wikipedia-nehemiah"]
         }
       ]
@@ -106,7 +110,7 @@
         },
         {
           "label": "A later writing",
-          "text": "Minimalists doubt that the memoir is a true account and question whether Nehemiah existed, since no writing outside the Bible names him.",
+          "text": "Minimalists doubt that the memoir is a true account and question whether Nehemiah existed, since no writing from his own time outside the Bible names him.",
           "sources": ["wikipedia-nehemiah"]
         }
       ]
@@ -130,8 +134,8 @@
         "The king sent him to Jerusalem with letters and an escort. He stayed as governor for twelve years: “from his twentieth year until his thirty-second year (twelve years total)” (Nehemiah 5:14). Then he went back to the king, and later returned to Jerusalem once more (Nehemiah 13:6-7)."
       ],
       "family": [
-        "The book opens with “the words of Nehemiah son of Hacaliah” (Nehemiah 1:1). His name means 'the LORD comforts.' Hanani, “one of my brothers,” is the man who brought him the news from Judah (Nehemiah 1:2). Years later Nehemiah put his “brother Hanani in charge of Jerusalem,” with Hananiah the commander of the fortress, “because he was a faithful man who feared God more than most” (Nehemiah 7:2).",
-        "The Bible does not name a wife or children for Nehemiah. Nothing outside the Bible mentions him either, so what we know of his family is only what his own book gives.[^wikipedia-nehemiah]"
+        "The book opens with “the words of Nehemiah son of Hacaliah” (Nehemiah 1:1). His name means 'the LORD comforts.'[^rp5b-easton-nehemiah] Hanani, “one of my brothers,” is the man who brought him the news from Judah (Nehemiah 1:2). Years later Nehemiah put his “brother Hanani in charge of Jerusalem,” with Hananiah the commander of the fortress, “because he was a faithful man who feared God more than most” (Nehemiah 7:2).",
+        "The Bible does not name a wife or children for Nehemiah. Nothing from his own time outside the Bible mentions him either, so what we know of his family is only what his own book gives.[^wikipedia-nehemiah]"
       ],
       "role": [
         "Nehemiah began as the king's cupbearer, the trusted servant who tasted and served the royal wine (Nehemiah 1:11). Some Greek copies of the book call him a eunuch where others say cupbearer, and scholars still discuss what that means.[^wikipedia-nehemiah]",
@@ -166,8 +170,8 @@
         "The Eastern Orthodox church honors him as a saint, on the Sunday of the Holy Forefathers in December, and the Catholic Church remembers him on 13 July.[^wikipedia-nehemiah]"
       ],
       "outside": [
-        "Nehemiah is known only from the Bible. No inscription or letter outside it names him, and scholars now debate how far the Nehemiah Memoir, the first-person part of his book, is a true record. Some see it as a historical account. Others doubt that it is, and a few doubt that he existed.[^wikipedia-nehemiah]",
-        "A smaller question is whether he was a eunuch. Some argue that a man seen in the queen's presence (Nehemiah 2:6) would have been one, and the Vaticanus copy of the Septuagint says eunouchos where other copies say cupbearer. But no proof exists that he was, and many Persian cupbearers were not.[^wikipedia-nehemiah]"
+        "Nehemiah is known only from the Bible and later writings that draw on it. No inscription or letter outside it names him, and scholars now debate how far the Nehemiah Memoir, the first-person part of his book, is a true record. Some see it as a historical account. Others doubt that it is, and a few doubt that he existed.[^wikipedia-nehemiah]",
+        "A smaller question is whether he was a eunuch. Some argue that a man seen in the queen's presence (Nehemiah 2:6) would have been one, and the Vaticanus copy of the Septuagint says eunouchos where other copies say cupbearer. But no proof exists that he was, and other Greek copies keep cupbearer.[^wikipedia-nehemiah] The Cambridge Bible, an older commentary, notes that most such court attendants were eunuchs.[^rp5b-cambridge-nehemiah-1-11]"
       ],
       "questions": [
         "Nehemiah wept and prayed for days before he asked the king for anything. How does waiting and praying first change the way a person asks?",
@@ -199,12 +203,13 @@
     "callouts": {
       "story": {
         "kind": "did-you-know",
-        "text": "Nehemiah gave out guard duty by families, and from then on the builders worked “with his sword strapped at his side” (Nehemiah 4:18). A trumpeter stayed beside him to call everyone to the place under attack.[^wikipedia-nehemiah]"
+        "text": "Nehemiah gave out guard duty by families, and from then on the builders worked “with his sword strapped at his side” (Nehemiah 4:18). A trumpeter stayed beside him to call everyone to the place under attack (Nehemiah 4:18-20).[^bsb]"
       },
       "outside": {
         "kind": "in-dispute",
-        "text": "Was there a real Nehemiah? His book reads like a diary, but no writing outside the Bible names him, and some scholars doubt that the memoir is a record of events.[^wikipedia-nehemiah]"
+        "text": "Was there a real Nehemiah? His book reads like a diary, but no writing from his own time outside the Bible names him, and some scholars doubt that the memoir is a record of events.[^wikipedia-nehemiah]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

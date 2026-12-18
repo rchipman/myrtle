@@ -12,7 +12,7 @@
   },
   "aliases": ["Micah the Moreshite"],
   "placeholder": "prophet",
-  "summary": "A prophet from Moresheth in the low hills of Judah who spoke in the days of Jotham, Ahaz and Hezekiah. His book is the sixth of the twelve Minor Prophets.",
+  "summary": "A prophet from Moresheth in Judah who spoke in the days of Jotham, Ahaz and Hezekiah. His book is the sixth of the Twelve Prophets.",
   "claims": [
     {
       "text": "The word of the LORD came to Micah the Moreshite in the days of Jotham, Ahaz and Hezekiah.",
@@ -30,14 +30,14 @@
       "refs": ["Jer 26:18-19"]
     },
     {
-      "text": "Micah was active from about 740 to 700 BC and lived through Sennacherib's invasion of 701 BC.",
+      "text": "Micah was active from about 740 to 698 BC and lived through Sennacherib's invasion of 701 BC.",
       "certainty": "consensus",
       "sources": ["wikipedia-micah-prophet", "wikipedia-book-of-micah"]
     },
     {
       "text": "The name Micah means Who is like the LORD?",
       "certainty": "consensus",
-      "sources": ["wikipedia-micah-prophet"]
+      "sources": ["wikipedia-micah-prophet", "je-micah"]
     },
     {
       "text": "No father's name is given for Micah, which may mean he came from the common people.",
@@ -118,11 +118,11 @@
       ],
       "when-where": [
         "Micah spoke in the late 700s BC, the years of Assyria's rise, when Samaria fell and Sennacherib's army came to Judah in 701 BC.[^wikipedia-book-of-micah] His book opens with the kings of Judah in whose days he spoke: Jotham, Ahaz and Hezekiah (Micah 1:1).",
-        "His home was Moresheth, which his book names as Moresheth-gath (Micah 1:14), a town in the low hills toward Philistia.[^wikipedia-moresheth-gath]"
+        "His home was Moresheth, which his book names as Moresheth-gath (Micah 1:14), a town in the low hills toward Philistia.[^wikipedia-moresheth-gath] The Jewish Encyclopedia (1906, old) likewise calls him a native of Moresheth-gath.[^je-micah]"
       ],
       "family": [
         "The Bible gives no father, wife or children for Micah, and no father's name appears in his opening line. That has led some to think he came from ordinary people rather than a priestly or royal family.[^wikipedia-micah-prophet]",
-        "His name is a short form of “Who is like the LORD?”[^wikipedia-micah-prophet]"
+        "His name is a short form of “Who is like the LORD?”, and Jeremiah 26:18 writes it in its longer form, Micaiah.[^wikipedia-micah-prophet][^je-micah]"
       ],
       "role": [
         "Micah was a prophet who spoke against the abuses of the leaders of his day. He addressed Samaria and Jerusalem together: his book is “what he saw regarding Samaria and Jerusalem” (Micah 1:1).",
@@ -142,7 +142,7 @@
       ],
       "end": [
         "The Bible does not say how Micah died. Jeremiah 26 only says that Hezekiah did not put him to death.",
-        "Later tradition places his tomb near his home town. Jerome wrote that a church stood over it, and his relics were said to be found there in the 300s.[^wikipedia-moresheth-gath]"
+        "Later tradition places his tomb near his home town. Jerome wrote that a church stood over it, and his relics were said to be found there in the 300s.[^wikipedia-moresheth-gath][^wikipedia-micah-prophet]"
       ],
       "later": [
         "When Herod asked the chief priests and scribes where the Christ would be born, they answered with Micah's words about Bethlehem (Matthew 2:4-6).[^wikipedia-matthew-2-6]",
@@ -150,7 +150,7 @@
       ],
       "outside": [
         "No record outside the Bible names Micah, but his world is well known: Assyria's campaigns and Sennacherib's siege of Judah in 701 BC, which the book of Kings also tells.[^wikipedia-book-of-micah]",
-        "Isaiah, who lived in the same years, has almost the same promise of swords beaten into plowshares (Isaiah 2:2-4; Micah 4:1-3), so the two prophets may share a source or one has quoted the other.[^wikipedia-swords-to-ploughshares]"
+        "Isaiah, who lived in the same years, has almost the same promise of swords beaten into plowshares (Isaiah 2:2-4; Micah 4:1-3), so the same promise stands in both books, nearly word for word.[^wikipedia-swords-to-ploughshares]"
       ],
       "art": [
         "The promise to beat swords into plowshares inspired a bronze statue at the United Nations in New York, a man hammering a sword into a plowshare, given by the Soviet Union.[^wikipedia-swords-to-ploughshares]"
@@ -181,5 +181,6 @@
         "text": "Jimmy Carter quoted Micah 6:8 in his 1977 inaugural address: “what doth the Lord require of thee, but to do justly, and to love mercy, and to walk humbly with thy God.”[^carter-inaugural-address]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

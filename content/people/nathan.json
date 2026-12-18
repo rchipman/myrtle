@@ -55,18 +55,25 @@
       "text": "Were Azariah and Zabud, sons of Nathan, the prophet's sons?",
       "certainty": "debated",
       "refs": ["1Kgs 4:5", "2Sam 5:14"],
-      "sources": ["wikipedia-nathan-prophet", "wikipedia-nathan-son-of-david"],
+      "sources": [
+        "wikipedia-nathan-prophet",
+        "wikipedia-nathan-son-of-david",
+        "rp5b-ellicott-1-kings-4"
+      ],
       "section": "family",
       "positions": [
         {
           "label": "The prophet's sons",
-          "text": "Many take the two officials of Solomon as sons of Nathan the prophet, a sign of his family's place at court.",
+          "text": "Some take the two officials of Solomon as sons of Nathan the prophet, a sign of his family's place at court.",
           "sources": ["wikipedia-nathan-prophet"]
         },
         {
           "label": "Unclear",
-          "text": "The verse does not say which Nathan is meant, and David also had a son named Nathan.",
-          "sources": ["wikipedia-nathan-son-of-david"]
+          "text": "The verse does not say which Nathan is meant, and David also had a son named Nathan. Ellicott's Commentary thinks it more likely David's son, Solomon's brother, since the prophet is always called \"the prophet.\"",
+          "sources": [
+            "wikipedia-nathan-son-of-david",
+            "rp5b-ellicott-1-kings-4"
+          ]
         }
       ]
     }
@@ -87,11 +94,11 @@
       ],
       "family": [
         "The Bible names no father, tribe or hometown for Nathan. His name is Hebrew for “given.”[^wikipedia-nathan-prophet]",
-        "Two of Solomon's officials were sons of a Nathan: “Azariah son of Nathan was in charge of the governors; Zabud son of Nathan was a priest and adviser to the king” (1 Kings 4:5). They are often taken as the prophet's sons, but the verse does not say which Nathan is meant, and David also had a son of that name (2 Samuel 5:14).[^wikipedia-nathan-prophet][^wikipedia-nathan-son-of-david]"
+        "Two of Solomon's officials were sons of a Nathan: “Azariah son of Nathan was in charge of the governors; Zabud son of Nathan was a priest and adviser to the king” (1 Kings 4:5). Some take them as the prophet's sons, but the verse does not say which Nathan is meant, and David also had a son of that name (2 Samuel 5:14). Ellicott's Commentary thinks the son of David the likelier choice.[^wikipedia-nathan-prophet][^wikipedia-nathan-son-of-david][^rp5b-ellicott-1-kings-4]"
       ],
       "role": [
         "Nathan was a court prophet: he lived close to the king, gave advice, and brought him God's word, even when it was hard to hear.[^wikipedia-nathan-prophet] He worked beside Gad, “the king's seer,” and Chronicles says the order of the temple's music came “according to the command of David, of Gad the king's seer, and of Nathan the prophet” (2 Chronicles 29:25).",
-        "He was also remembered as a writer. Chronicles names “the Chronicles of Nathan the Prophet” among its sources for David (1 Chronicles 29:29). That book is lost, and some think parts of it were taken into Samuel and Kings.[^wikipedia-nathan-prophet]"
+        "He was also remembered as a writer. Chronicles names “the Chronicles of Nathan the Prophet” among its sources for David (1 Chronicles 29:29). That book is lost, and some scholars speculate that parts of it were taken into Samuel and Kings.[^wikipedia-nathan-prophet]"
       ],
       "story": [
         "When David wanted to build a house for the ark, Nathan first told him, “Go and do all that is in your heart, for the LORD is with you” (2 Samuel 7:3). But that night God sent him back with a different word: David would not build God a house; God would build David a house, a royal line whose “throne will be established forever” (2 Samuel 7:4-16).",
@@ -169,5 +176,6 @@
         "text": "Handel's Zadok the Priest, whose words name Nathan the prophet beside Zadok, has been sung at every British coronation since George II's in 1727.[^wikipedia-zadok-the-priest]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

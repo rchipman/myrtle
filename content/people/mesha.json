@@ -18,22 +18,29 @@
     {
       "text": "Mesha raised sheep and paid the king of Israel a tribute of lambs and wool.",
       "certainty": "scripture",
-      "refs": ["2Kgs 3:4"]
+      "refs": ["2Kgs 3:4"],
+      "sources": ["rp5a-ellicott-2-kings-3"]
     },
     {
       "text": "He rebelled after Ahab died.",
       "certainty": "scripture",
-      "refs": ["2Kgs 3:5"]
+      "refs": ["2Kgs 3:5"],
+      "sources": ["rp5a-ellicott-2-kings-3"]
     },
     {
       "text": "Besieged, he offered his firstborn son as a burnt offering on the wall.",
       "certainty": "scripture",
-      "refs": ["2Kgs 3:27"]
+      "refs": ["2Kgs 3:27"],
+      "sources": ["rp5a-ellicott-2-kings-3"]
     },
     {
       "text": "Mesha's own victory stone, the Mesha Stele found at ancient Dibon in Jordan, says he freed Moab from Israel.",
       "certainty": "consensus",
-      "sources": ["wikipedia-mesha-stele", "wikipedia-mesha"]
+      "sources": [
+        "wikipedia-mesha-stele",
+        "wikipedia-mesha",
+        "rp5a-ellicott-2-kings-3"
+      ]
     }
   ],
   "tags": {
@@ -41,5 +48,6 @@
     "people": ["joram", "elisha"],
     "places": ["moab"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

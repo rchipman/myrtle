@@ -20,6 +20,12 @@
       "refs": ["Gen 10:8"]
     },
     {
+      "text": "Ellicott's Commentary reads Cush as Nimrod's ancestor, not his immediate father.",
+      "certainty": "consensus",
+      "refs": ["Gen 10:8"],
+      "sources": ["rp5b-genesis-10-8-commentaries"]
+    },
+    {
       "text": "People said, Like Nimrod, a mighty hunter before the LORD.",
       "certainty": "scripture",
       "refs": ["Gen 10:9"]
@@ -33,6 +39,24 @@
       "text": "Micah calls Assyria the land of Nimrod.",
       "certainty": "scripture",
       "refs": ["Mic 5:6"]
+    },
+    {
+      "text": "How should \"a mighty hunter before the LORD\" be read?",
+      "certainty": "debated",
+      "refs": ["Gen 10:9"],
+      "sources": ["rp5b-genesis-10-8-commentaries"],
+      "positions": [
+        {
+          "label": "Praise",
+          "text": "Ellicott's Commentary reads the Hebrew for mighty one as warrior and finds the narrative commending Nimrod, with the darker portraits coming from later tradition.",
+          "sources": ["rp5b-genesis-10-8-commentaries"]
+        },
+        {
+          "label": "Defiance",
+          "text": "Barnes hears a defiant air in the words, and Keil and Delitzsch take them to mean against the LORD, not in line with his will.",
+          "sources": ["rp5b-genesis-10-8-commentaries"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -40,5 +64,6 @@
     "people": [],
     "places": ["assyria", "nineveh", "babylon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

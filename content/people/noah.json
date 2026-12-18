@@ -68,6 +68,13 @@
       "section": "end"
     },
     {
+      "text": "Rashi records two readings of \"in his generations\" in Genesis 6:9: to Noah's credit, righteous even in a wicked age, or to his discredit, righteous only by comparison with it.",
+      "certainty": "tradition",
+      "refs": ["Gen 6:9"],
+      "sources": ["rp5b-rashi-genesis-6-9"],
+      "section": "story"
+    },
+    {
       "text": "Mesopotamian flood stories, including the eleventh tablet of the Epic of Gilgamesh, tell of a man who survives a flood in a boat and sends out birds.",
       "certainty": "consensus",
       "sources": [
@@ -88,7 +95,7 @@
         "Noah is the man in Genesis 6 to 9 who builds the ark and survives the flood. The Bible says he was “a righteous man, blameless in his generation” and that he “walked with God” (Genesis 6:9). God told him to build a great boat, and Noah “did everything precisely as God had commanded him” (Genesis 6:22). After the flood God made a covenant with Noah and every living creature, with the rainbow as its sign.[^wikipedia-noahs-ark]"
       ],
       "when-where": [
-        "The Bible gives no calendar date for Noah. Genesis places him in the tenth generation from Adam, before the nations spread out (Genesis 5, 10). The ark came to rest “on the mountains of Ararat” (Genesis 8:4), a region in the north, in the area of what is now eastern Turkey and Armenia. Where Noah lived before the flood is not given.[^wikipedia-noahs-ark]"
+        "The Bible gives no calendar date for Noah. Genesis places him in the tenth generation from Adam, before the nations spread out (Genesis 5, 10). The ark came to rest “on the mountains of Ararat” (Genesis 8:4), a region in the north, in the area of what is now eastern Turkey and Armenia.[^rp5b-ellicott-genesis-8-4] Where Noah lived before the flood is not given.[^wikipedia-noahs-ark]"
       ],
       "family": [
         "Noah's father was Lamech. When Noah was born Lamech named him, saying, “May this one comfort us in the labor and toil of our hands caused by the ground that the LORD has cursed” (Genesis 5:29). “After Noah was 500 years old, he became the father of Shem, Ham, and Japheth” (Genesis 5:32).",
@@ -170,12 +177,13 @@
       },
       "character": {
         "kind": "in-dispute",
-        "text": "“Blameless in his generation” has been read two ways. Some old Jewish teachers said he was good only compared with a wicked age. Others said he would have been righteous in any age.[^wikipedia-noah]"
+        "text": "“Blameless in his generation” has been read two ways. Rashi records both views: some rabbis took it to his credit, that he was righteous even in his generation, and others to his discredit, that he was righteous only compared with it.[^rp5b-rashi-genesis-6-9][^wikipedia-noah]"
       },
       "story": {
         "kind": "did-you-know",
-        "text": "The ark came to rest on “the mountains of Ararat” (Genesis 8:4), plural. Ararat is a region, not one named peak.[^wikipedia-noahs-ark]"
+        "text": "The ark came to rest on “the mountains of Ararat” (Genesis 8:4), plural. Ararat is a region, not one named peak. Ellicott and the Cambridge Bible both read it as a district of Armenia.[^rp5b-ellicott-genesis-8-4][^wikipedia-noahs-ark]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

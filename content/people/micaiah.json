@@ -23,12 +23,14 @@
     {
       "text": "Micaiah said he would speak only what the LORD told him.",
       "certainty": "scripture",
-      "refs": ["1Kgs 22:14"]
+      "refs": ["1Kgs 22:14"],
+      "sources": ["ellicott-1-kings-22-rp3"]
     },
     {
       "text": "Ahab ordered Micaiah held in prison on bread and water until he came back safely.",
       "certainty": "scripture",
-      "refs": ["1Kgs 22:27"]
+      "refs": ["1Kgs 22:27"],
+      "sources": ["ellicott-1-kings-22-rp3"]
     }
   ],
   "tags": {
@@ -36,5 +38,6 @@
     "people": ["ahab", "jehoshaphat"],
     "places": ["samaria", "ramoth-gilead"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

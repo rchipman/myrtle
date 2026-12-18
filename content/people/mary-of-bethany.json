@@ -19,6 +19,7 @@
       "text": "Mary sat at the Lord's feet listening to his message, and Jesus said she had chosen the good portion.",
       "certainty": "scripture",
       "refs": ["Luke 10:39-42"],
+      "sources": ["rp5a-ellicott-luke-10"],
       "section": "story"
     },
     {
@@ -49,13 +50,17 @@
       "text": "Was Mary of Bethany the same woman as Mary Magdalene and the sinful woman of Luke 7?",
       "certainty": "debated",
       "refs": ["Luke 7:36-50", "John 12:1-8"],
-      "sources": ["wikipedia-mary-of-bethany", "wikipedia-anointing-of-jesus"],
+      "sources": [
+        "wikipedia-mary-of-bethany",
+        "wikipedia-anointing-of-jesus",
+        "rp5a-ce-mary-magdalen"
+      ],
       "section": "outside",
       "positions": [
         {
           "label": "One woman",
           "text": "Medieval Western tradition, largely through a sermon of Pope Gregory the Great in 591, made the three one woman. Hugh Pope still argued for it in the Catholic Encyclopedia of 1910.",
-          "sources": ["wikipedia-mary-of-bethany"]
+          "sources": ["wikipedia-mary-of-bethany", "rp5a-ce-mary-magdalen"]
         },
         {
           "label": "Three women",
@@ -81,7 +86,7 @@
         },
         {
           "label": "Luke is another",
-          "text": "Luke's anointing by a sinful woman in a Pharisee's house is generally taken as a separate event, though J. K. Elliott sees one tradition shaped by each writer.",
+          "text": "Luke's anointing by a sinful woman in a Pharisee's house is generally taken as a separate event, though J. K. Elliott sees the differences as each writer adapting the story to his own purposes.",
           "sources": ["wikipedia-anointing-of-jesus"]
         }
       ]
@@ -118,14 +123,14 @@
       ],
       "when-where": [
         "Mary lived in the first century AD, in the years of Jesus' ministry. Her home was Bethany, a village in Judea on the far side of the Mount of Olives from Jerusalem.[^wikipedia-mary-of-bethany] John says Bethany was “a little less than two miles” from the city (John 11:18).",
-        "Luke tells the first story of the sisters in “a village” he does not name (Luke 10:38). Most Christian commentators take his Martha and Mary to be the sisters of Bethany in John.[^wikipedia-mary-of-bethany]"
+        "Luke tells the first story of the sisters in “a village” he does not name (Luke 10:38). Most Christian commentators take his Martha and Mary to be the sisters of Bethany in John.[^wikipedia-mary-of-bethany] Ellicott's Commentary says the names leave “hardly room for doubt” that the village was Bethany.[^rp5a-ellicott-luke-10]"
       ],
       "family": [
         "Mary's sister was Martha and her brother was Lazarus (John 11:1-2). John says, “Jesus loved Martha and her sister and Lazarus” (John 11:5). The Gospels name no parents, husband or children for her.",
         "Her name is the Greek form of the Hebrew Miriam, explained in various ways as wished-for child, bitter or rebellious.[^wikipedia-mary-of-bethany] Several women in the New Testament bear the name Mary, which helped lead to confusion between them.[^wikipedia-anointing-of-jesus]"
       ],
       "role": [
-        "Mary held no office. She was a disciple in the plain sense, a learner who sat “at the Lord's feet listening to His message” (Luke 10:39). A 2017 article in L'Osservatore Romano, citing Barbara E. Reid, presented her as a model of listening.[^wikipedia-mary-of-bethany]",
+        "Mary held no office. She was a disciple in the plain sense, a learner who sat “at the Lord's feet listening to His message” (Luke 10:39). A 2017 article in L'Osservatore Romano by Barbara E. Reid presented her as a model of listening.[^wikipedia-mary-of-bethany]",
         "In the Philippines she is honored as patroness of spiritual studies, lectors and commentators.[^wikipedia-mary-of-bethany]"
       ],
       "story": [
@@ -139,7 +144,7 @@
       ],
       "character": [
         "The Gospels show Mary as still, devoted and unashamed. She sits and listens while others work, and when she grieves she weeps openly at Jesus' feet. Each time she appears, she is at his feet (Luke 10:39; John 11:32; John 12:3).",
-        "Her anointing was lavish. Judas said the perfume could have been sold “for three hundred denarii” (John 12:5), and Ellicott's Commentary notes that Mark's figure is more than a working man's wages for a year.[^ellicott-john-12] Easton's Bible Dictionary took the cost, and the family's own tomb, as signs that they were well off.[^wikipedia-mary-of-bethany]"
+        "Her anointing was lavish. Judas said the perfume could have been sold “for three hundred denarii” (John 12:5), and Ellicott's Commentary reckons that sum at a working man's wages for a whole year.[^ellicott-john-12] Easton's Bible Dictionary took the family's own tomb as a sign that they belonged to the wealthier class, which could explain the costly perfume.[^wikipedia-mary-of-bethany]"
       ],
       "allies-rivals": [
         "Jesus defended Mary twice. When Martha complained, he said Mary's choice would not be taken from her (Luke 10:42). When Judas objected to the waste of the perfume, Jesus said, “Leave her alone” (John 12:7).",
@@ -202,12 +207,13 @@
       },
       "character": {
         "kind": "look-closer",
-        "text": "Judas priced the perfume at three hundred denarii (John 12:5). Ellicott's Commentary notes that Mark's figure is more than a working man's wages for a whole year, poured out in one evening.[^ellicott-john-12]"
+        "text": "Judas priced the perfume at three hundred denarii (John 12:5). Ellicott's Commentary reckons that sum at a working man's wages for a whole year, poured out in one evening.[^ellicott-john-12]"
       },
       "later": {
         "kind": "did-you-know",
         "text": "For centuries Martha had her feast day alone. In 2021 the Vatican added Mary and Lazarus, so 29 July now honors all three siblings of Bethany.[^wikipedia-mary-of-bethany]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }
