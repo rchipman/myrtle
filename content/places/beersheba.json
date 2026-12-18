@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "בְּאֵר שֶׁבַע",
+    "text": "בְּאֵר שֶׁבַע",
     "translit": "Beʾer Shevaʿ"
   },
   "aliases": [],
@@ -17,28 +17,100 @@
     {
       "text": "Abraham and Abimelech swore an oath at Beersheba.",
       "certainty": "scripture",
-      "refs": ["Gen 21:31"]
+      "refs": ["Gen 21:31"],
+      "section": "events"
     },
     {
       "text": "Elijah came to Beersheba of Judah, left his servant there and went a day's journey into the wilderness.",
       "certainty": "scripture",
-      "refs": ["1Kgs 19:3-4"]
+      "refs": ["1Kgs 19:3-4"],
+      "section": "events"
     },
     {
       "text": "Israel from Dan to Beersheba is the Bible's phrase for the whole land, north to south.",
       "certainty": "scripture",
-      "refs": ["1Kgs 4:25"]
+      "refs": ["1Kgs 4:25"],
+      "section": "setting"
     },
     {
       "text": "Tel Be'er Sheva is a World Heritage Site east of the modern city.",
       "certainty": "consensus",
-      "sources": ["wikipedia-tel-beer-sheva"]
+      "sources": ["wikipedia-tel-beer-sheva"],
+      "section": "today"
+    },
+    {
+      "text": "When was the horned altar taken apart?",
+      "certainty": "debated",
+      "refs": ["2Kgs 18:4", "2Kgs 23:8"],
+      "sources": ["wikipedia-tel-beer-sheva"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Under Hezekiah",
+          "text": "Yohanan Aharoni, who found it, held that the altar was taken apart in Hezekiah's reform, about 715 to 686 BC, its stones built into a wall of the 700s BC that was destroyed about 701 BC.",
+          "sources": ["wikipedia-tel-beer-sheva"]
+        },
+        {
+          "label": "A century later",
+          "text": "Yigael Yadin dated the wall more than a hundred years later, to the town destroyed about 587 BC, when Babylon took Jerusalem.",
+          "sources": ["wikipedia-tel-beer-sheva"]
+        }
+      ]
+    },
+    {
+      "text": "Who first walled the town?",
+      "certainty": "debated",
+      "sources": ["wikipedia-tel-beer-sheva"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "Saul",
+          "text": "Some have credited the first fortified town to Saul, in the late 1000s BC.",
+          "sources": ["wikipedia-tel-beer-sheva"]
+        },
+        {
+          "label": "Later",
+          "text": "Radiocarbon dates point to a time between the mid-900s and the late 800s BC.",
+          "sources": ["wikipedia-tel-beer-sheva"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 21:31", "Gen 26:23-33", "1Kgs 19:3"],
-    "people": ["elijah"],
-    "places": ["dan"]
+    "passages": [
+      "Gen 21:14-19",
+      "Gen 21:22-34",
+      "Gen 22:19",
+      "Gen 26:23-33",
+      "Gen 28:10",
+      "Gen 46:1-5",
+      "Josh 15:28",
+      "Josh 19:2",
+      "Judg 20:1",
+      "1Sam 3:20",
+      "1Sam 8:1-3",
+      "2Sam 24:2-7",
+      "1Kgs 19:3",
+      "2Kgs 12:1",
+      "2Kgs 23:8",
+      "2Chr 19:4",
+      "Amos 5:5",
+      "Amos 8:14",
+      "Neh 11:27-30"
+    ],
+    "people": [
+      "elijah",
+      "abraham",
+      "hagar",
+      "isaac",
+      "jacob",
+      "samuel",
+      "joash",
+      "josiah",
+      "jehoshaphat",
+      "amos"
+    ],
+    "places": ["dan", "haran", "egypt"]
   },
   "location": {
     "lat": 31.244722,
@@ -46,5 +118,125 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Beersheba was the town at the southern edge of Israel's land, so that “from Dan to Beersheba” meant the whole country (Judges 20:1). Genesis ties it to Abraham and Isaac, who dug wells and swore oaths here, and Jacob set out from it twice. Elijah stopped here as he fled into the wilderness. The ancient town is Tel Be'er Sheva, a World Heritage Site a few kilometers east of the modern city of Beersheba, the largest city of the Negev.[^wikipedia-tel-beer-sheva][^wikipedia-beersheba]"
+      ],
+      "today": [
+        "The mound is Tel Be'er Sheva, also called Tel Sheva, on a hill above the Beersheba valley about 4 km east of the modern city.[^wikipedia-tel-beer-sheva] Since 2005 it has been part of a World Heritage Site, the Biblical Tells, with Megiddo and Hazor.[^wikipedia-tel-beer-sheva]",
+        "Modern Beersheba, often called the capital of the Negev, had 223,587 people in 2024, the eighth largest city in Israel. It lies about 115 km southeast of Tel Aviv and 120 km southwest of Jerusalem, and is home to Ben-Gurion University of the Negev.[^wikipedia-beersheba]"
+      ],
+      "size": [
+        "Beersheba was always small. The first village on the mound, in the early Iron Age, had perhaps 100 to 140 people living around pits and grain stores.[^wikipedia-tel-beer-sheva] The walled town of the late 700s BC had about 350.[^wikipedia-tel-beer-sheva]",
+        "The town grew much larger later, on the site of the modern city. In the 500s AD the Byzantine town covered about 60 hectares.[^wikipedia-beersheba]"
+      ],
+      "setting": [
+        "Beersheba stood in the Negev, the dry south, where Judah's land ran out toward the desert. Joshua lists it among “the southernmost cities of the tribe of Judah in the Negev” (Joshua 15:21, 28), and David's census ended “to the Negev of Judah, to Beersheba” (2 Samuel 24:7). Beyond it lay the Wilderness of Beersheba, where Hagar wandered (Genesis 21:14).",
+        "Rain is scarce, about 195 mm a year, mostly in winter.[^wikipedia-beersheba] So the town's life hung on wells, and the Bible's stories here are stories about water. Its southern place made it one end of the phrase “from Dan to Beersheba” (1 Samuel 3:20), or from Beersheba to Dan (2 Chronicles 30:5)."
+      ],
+      "rulers": [
+        "Joshua gives Beersheba to Judah (Joshua 15:28) and also to Simeon, whose towns lay inside Judah's land (Joshua 19:1-2). It stayed with Judah after the kingdom split; Elijah came to “Beersheba in Judah” (1 Kings 19:3). Josiah's reform reached “from Geba to Beersheba” (2 Kings 23:8). After the exile people of Judah lived “in Beersheba and its villages” (Nehemiah 11:27).",
+        "Pompey made it part of Rome's province of Judea about 63 BC. Under Rome it was a frontier post on the desert edge, and by about 268 AD it led a district of its own.[^wikipedia-beersheba] The Ottomans founded the modern town as a center for the Bedouin about 1900. British forces took it in 1917, and Israel in October 1948.[^wikipedia-beersheba]"
+      ],
+      "history": [
+        "People lived in the area from the Copper Age, about 4000 BC.[^wikipedia-beersheba] On the mound, a village of pits and granaries stood in the early Iron Age, and the first houses came in the 1000s BC.[^wikipedia-tel-beer-sheva] Later a walled town was laid out to one plan, with a gate, streets, drains and cisterns.[^wikipedia-tel-beer-sheva] When it was first walled is debated.",
+        "Fire destroyed the town in the late 700s BC, possibly in Sennacherib's campaign of 701 BC.[^wikipedia-tel-beer-sheva] In Roman and Byzantine times the main settlement was on the site of the modern city, a large village with a Roman garrison and at least six churches.[^wikipedia-beersheba]",
+        "On 31 October 1917, about 500 Australian horsemen charged the Turkish trenches and broke the line between Gaza and Beersheba.[^wikipedia-beersheba] Egyptian forces held the town from May 1948 until Israeli troops took it on 21 October, and most of its Arab people were expelled.[^wikipedia-beersheba]"
+      ],
+      "events": [
+        "Sent away by Abraham, Hagar “wandered in the Wilderness of Beersheba” with Ishmael. When the water ran out, “God opened her eyes, and she saw a well of water” (Genesis 21:14, 19).",
+        "Abraham complained to Abimelech, king of Gerar, about a well his servants had seized. He gave him seven ewe lambs as a witness “that I dug this well,” and the two swore an oath, “So that place was called Beersheba” (Genesis 21:25-31). Abraham “planted a tamarisk tree in Beersheba, and there he called upon the name of the LORD, the Eternal God” (Genesis 21:33). He settled here after Mount Moriah (Genesis 22:19).",
+        "Isaac came up to Beersheba, and that night the LORD said, “Do not be afraid, for I am with you” (Genesis 26:24). He built an altar, made his own oath with Abimelech, and his servants found water, so “he called it Shibah” (Genesis 26:25-33). Jacob left Beersheba for Haran (Genesis 28:10). Years later, on his way to Egypt, he stopped to offer sacrifices, and God told him, “Do not be afraid to go down to Egypt” (Genesis 46:1-3).",
+        "Samuel's sons, Joel and Abijah, “were judges in Beersheba,” but they took bribes (1 Samuel 8:2-3). Elijah, fleeing Jezebel, left his servant at Beersheba and went a day's journey into the wilderness, where he sat under a broom tree and asked to die (1 Kings 19:3-4). Amos warned Israel, “do not journey to Beersheba” (Amos 5:5), and condemned those who swear, “As surely as the way of Beersheba lives” (Amos 8:14)."
+      ],
+      "people": [
+        "Abraham and Isaac, who both lived here (Genesis 22:19; 26:23-25). Joel and Abijah, Samuel's sons, who judged here (1 Samuel 8:2). Zibiah, the mother of King Joash, who “was from Beersheba” (2 Kings 12:1).",
+        "Many more passed through: Hagar and Ishmael, Jacob on his way to Haran and later to Egypt, Joab's census takers, Elijah, and King Jehoshaphat, who went out among the people “from Beersheba to the hill country of Ephraim” (2 Chronicles 19:4)."
+      ],
+      "stood": [
+        "The Bible remembers wells, an altar and a tree: the well Abraham claimed, Isaac's altar and well, and Abraham's tamarisk (Genesis 21:30, 33; 26:25). Josiah tore down high places across Judah as far as Beersheba (2 Kings 23:8).",
+        "On the mound the diggers found a casemate wall, a gate of four rooms, a planned web of streets with drains under them, and well-built cisterns.[^wikipedia-tel-beer-sheva] Their best-known find is a large altar of cut stones with a horn at each corner, the first horned altar found in Israel. Its stones had been reused in a later wall.[^wikipedia-tel-beer-sheva]"
+      ],
+      "daily-life": [
+        "Life in the dry south meant water and flocks. Abraham and Isaac are herders whose quarrels and treaties are about wells (Genesis 21:25; 26:32). The earliest people on the mound lived around pits and stored grain in some ten granaries.[^wikipedia-tel-beer-sheva]",
+        "The later town was built to hold water. Drains ran under the streets, and a large water system with cisterns kept rain for the dry months.[^wikipedia-tel-beer-sheva] Beersheba was also a place of worship. Amos lists it with Bethel and Gilgal as a shrine people traveled to (Amos 5:5)."
+      ],
+      "archaeology": [
+        "Tel Aviv University dug the mound from 1969 to 1976, led by Yohanan Aharoni, with the last season led by Ze'ev Herzog. In the final three seasons they went down to bedrock and found four early layers.[^wikipedia-tel-beer-sheva] Herzog came back from 1993 to 1995 to finish clearing the water system.[^wikipedia-tel-beer-sheva]",
+        "The horned altar is now in the Israel Museum, with a copy on the site. Its dating is debated (see the claim below).[^wikipedia-tel-beer-sheva]"
+      ],
+      "visiting": [
+        "The mound is Tel Be'er Sheva National Park, restored by the Israel Nature and Parks Authority in 1990. The water system opened to visitors in 2003, and a copy of the horned altar stands on the site.[^wikipedia-tel-beer-sheva]"
+      ]
+    },
+    "hover": {
+      "today": "Tel Sheva, east of Beersheba",
+      "events": "Abraham's well; Elijah's flight"
+    },
+    "eras": {
+      "patriarchs": "Abraham's oath and tamarisk",
+      "conquest-judges": "Judah's and Simeon's town",
+      "kingdom": "Samuel's sons judge here",
+      "divided-kingdom": "Elijah flees; a walled town",
+      "return": "Judah lives in its villages",
+      "jesus": "A village on Rome's frontier",
+      "after-the-bible": "Capital of the Negev"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~4 km",
+          "label": "the mound east of the modern city",
+          "source": "wikipedia-tel-beer-sheva"
+        },
+        {
+          "value": "223,587",
+          "label": "people in modern Beersheba, 2024",
+          "source": "wikipedia-beersheba"
+        }
+      ],
+      "size": [
+        {
+          "value": "~350",
+          "label": "people in the town of the late 700s BC",
+          "source": "wikipedia-tel-beer-sheva"
+        },
+        {
+          "value": "~60 ha",
+          "label": "the Byzantine town in the 500s AD",
+          "source": "wikipedia-beersheba"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~195 mm",
+          "label": "rain in a year",
+          "source": "wikipedia-beersheba"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1969–1976",
+          "label": "the main digs, led by Aharoni",
+          "source": "wikipedia-tel-beer-sheva"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "look-closer",
+        "text": "The name can be heard two ways. Be'er is a well, and sheva can mean seven or an oath. Genesis uses both: Abraham's seven ewe lambs and the oath he swore with Abimelech, then Isaac's well named Shibah.[^wikipedia-beersheba]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "On 31 October 1917, about 500 men of the Australian Light Horse charged the Turkish trenches at Beersheba on horseback. They took the town and broke the Turkish line between Gaza and Beersheba.[^wikipedia-beersheba]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "The horned altar was found taken apart, its stones in a later wall. Aharoni thought Hezekiah's reform dismantled it before 701 BC; Yadin dated the wall a century later. Either way, it was out of use when the wall went up.[^wikipedia-tel-beer-sheva]"
+      }
+    }
+  }
 }

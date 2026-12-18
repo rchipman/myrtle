@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "שָׁפָן",
+    "text": "שָׁפָן",
     "translit": "Shafan"
   },
   "aliases": [],
@@ -17,23 +17,220 @@
     {
       "text": "Hilkiah gave the book to Shaphan, who read it.",
       "certainty": "scripture",
-      "refs": ["2Kgs 22:8"]
+      "refs": ["2Kgs 22:8"],
+      "section": "story"
     },
     {
       "text": "Shaphan read it in the presence of the king.",
       "certainty": "scripture",
-      "refs": ["2Kgs 22:10"]
+      "refs": ["2Kgs 22:10"],
+      "section": "story"
     },
     {
       "text": "His grandson Gedaliah was later made governor of Judah.",
       "certainty": "scripture",
-      "refs": ["2Kgs 25:22"]
+      "refs": ["2Kgs 25:22"],
+      "section": "family"
+    },
+    {
+      "text": "Shaphan son of Azaliah was the scribe, the royal secretary, whom Josiah sent to the temple in the eighteenth year of his reign.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:3", "2Chr 34:8"],
+      "section": "role"
+    },
+    {
+      "text": "Shaphan was one of the men Josiah sent to ask the LORD about the book, and they went to the prophetess Huldah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:12-14"],
+      "section": "story"
+    },
+    {
+      "text": "Ahikam son of Shaphan protected Jeremiah, and Baruch read Jeremiah's scroll from the chamber of Gemariah son of Shaphan.",
+      "certainty": "scripture",
+      "refs": ["Jer 26:24", "Jer 36:10"],
+      "section": "later"
+    },
+    {
+      "text": "Shaphan's name is the Hebrew word for the hyrax, the small animal the BSB calls the rock badger.",
+      "certainty": "consensus",
+      "refs": ["Prov 30:26"],
+      "sources": ["wikipedia-shaphan", "wikipedia-rock-hyrax"],
+      "section": "family"
+    },
+    {
+      "text": "What was the book Shaphan read to Josiah?",
+      "certainty": "debated",
+      "refs": ["2Kgs 22:8-11", "2Kgs 23:2-3"],
+      "sources": [
+        "wikipedia-josiah",
+        "wikipedia-shaphan",
+        "wikipedia-book-of-deuteronomy"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "An old book found",
+          "text": "The text says the book of the law was found in the temple. Many scholars, for much of the 19th and 20th centuries, took it to be an early form of Deuteronomy that was older than its finding.",
+          "sources": ["wikipedia-josiah", "wikipedia-shaphan"]
+        },
+        {
+          "label": "Written for the reform",
+          "text": "Others, such as William Dever, think priests of Josiah's day wrote the book and placed it in the temple to be found. Some recent scholars doubt the finding story itself.",
+          "sources": ["wikipedia-josiah", "wikipedia-book-of-deuteronomy"]
+        }
+      ]
+    },
+    {
+      "text": "Is the clay seal of Gemaryahu son of Shaphan from the City of David the seal of Shaphan's son?",
+      "certainty": "debated",
+      "refs": ["Jer 36:10"],
+      "sources": ["wikipedia-shaphan"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "The excavator, Yigal Shiloh, proposed that the seal belonged to the Gemariah son of Shaphan the scribe in Jeremiah 36, from the reign of Jehoiakim.",
+          "sources": ["wikipedia-shaphan"]
+        },
+        {
+          "label": "Not certain",
+          "text": "Yair Shoham warned that both names were common at the time, so the link cannot be proved.",
+          "sources": ["wikipedia-shaphan"]
+        }
+      ]
+    },
+    {
+      "text": "Was the Jaazaniah son of Shaphan in Ezekiel's vision Shaphan's son?",
+      "certainty": "debated",
+      "refs": ["Ezek 8:11"],
+      "sources": ["wikipedia-shaphan"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "His son",
+          "text": "If it is the same Shaphan, one of his sons was among the elders burning incense to idols in the temple.",
+          "sources": ["wikipedia-shaphan"]
+        },
+        {
+          "label": "Another Shaphan",
+          "text": "The verse does not call this Shaphan the scribe, and his other sons stood with Jeremiah, so he may be a different man.",
+          "sources": ["wikipedia-shaphan"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["2Kgs 22:3-14"],
-    "people": ["josiah", "hilkiah", "huldah", "gedaliah"],
-    "places": ["jerusalem-temple"]
+    "passages": [
+      "2Kgs 22:3-14",
+      "2Chr 34:8-21",
+      "Jer 26:24",
+      "Jer 36:10-12",
+      "Jer 40:5-9"
+    ],
+    "people": [
+      "josiah",
+      "hilkiah",
+      "huldah",
+      "gedaliah",
+      "jeremiah",
+      "baruch",
+      "jehoiakim"
+    ],
+    "places": ["jerusalem-temple", "jerusalem", "mizpah"],
+    "themes": ["law", "covenant"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Shaphan was the royal secretary of King Josiah of Judah. Sent to the temple about money for its repair, he came back with a book of the law the high priest had found, and read it to the king. What the king heard set off a sweeping reform of worship in Judah. His sons and grandson later stood by the prophet Jeremiah, and his grandson Gedaliah governed Judah after Jerusalem fell.[^wikipedia-shaphan]"
+      ],
+      "when-where": [
+        "Shaphan served in Jerusalem in the late 600s BC. The book was found in the eighteenth year of Josiah, who reigned about 640 to 609 BC (2 Kings 22:3).[^wikipedia-josiah] That puts it a little over 30 years before the Babylonians destroyed the city.",
+        "Judah was then a small kingdom. The temple needed repair, and Josiah paid for repairs from the money the doorkeepers collected (2 Kings 22:4-6)."
+      ],
+      "family": [
+        "Shaphan was the son of Azaliah, the son of Meshullam (2 Kings 22:3). The Bible names three sons who were clearly his: Ahikam, Gemariah and Elasah (2 Kings 22:12; Jeremiah 36:10; 29:3). Gemariah's son Micaiah and Ahikam's son Gedaliah were his grandsons (Jeremiah 36:11; 2 Kings 25:22).",
+        "A fourth man, Jaazaniah son of Shaphan, appears in Ezekiel's vision among elders burning incense to idols (Ezekiel 8:11). Whether he was the same Shaphan's son is not known.[^wikipedia-shaphan]",
+        "His name means hyrax, the small rock-dwelling animal the BSB calls the rock badger (Proverbs 30:26).[^wikipedia-shaphan][^wikipedia-rock-hyrax]"
+      ],
+      "role": [
+        "Shaphan was “the scribe” (2 Kings 22:3). At court this was more than a copyist. In 2 Kings 22 Shaphan oversees the temple money and reports straight to the king, and his name stands beside the high priest's (2 Kings 22:9, 12).",
+        "Chronicles sends him to the temple with two other officials, Maaseiah the governor of the city and Joah the recorder, to see to the repairs (2 Chronicles 34:8). His task was to have Hilkiah count the money and pay the workmen."
+      ],
+      "story": [
+        "Josiah sent Shaphan to Hilkiah the high priest about the temple money. Hilkiah met him with news: “I have found the Book of the Law in the house of the LORD!” He gave the book to Shaphan, who read it (2 Kings 22:8).",
+        "Shaphan went back to the king, gave his report on the money, and then added, “Hilkiah the priest has given me a book.” He read it in the presence of the king (2 Kings 22:10). When Josiah heard the words, he tore his clothes (2 Kings 22:11).",
+        "The king sent Shaphan, his son Ahikam, Hilkiah and two others to “inquire of the LORD” about the book (2 Kings 22:13). They went to the prophetess Huldah, who lived in Jerusalem's Second District (2 Kings 22:14). She said disaster would come on the city, but not in Josiah's days, because his heart was tender (2 Kings 22:16-20).",
+        "Josiah then read the book of the covenant to all the people at the temple, and they joined him in a covenant to keep it (2 Kings 23:2-3). The reform that followed swept idols and shrines out of Judah."
+      ],
+      "words": [
+        "Shaphan's words in the Bible are a working official's. He reports on the temple money: “Your servants have paid out the money that was found in the temple and have put it into the hands of the workers and supervisors” (2 Kings 22:9).",
+        "Then the line that changed the reign: “Hilkiah the priest has given me a book” (2 Kings 22:10). He says nothing about what it means. He simply reads it to the king."
+      ],
+      "character": [
+        "Shaphan comes across as a trusted and careful official. He did the business he was sent for, reported it first, and then brought the king the book, unasked. Josiah kept him among the few men sent to seek the LORD's answer (2 Kings 22:12).",
+        "The best clue to his character may be his family. In the dangerous years after Josiah, his son Ahikam shielded Jeremiah from a mob (Jeremiah 26:24), and his son Gemariah urged King Jehoiakim not to burn Jeremiah's scroll (Jeremiah 36:25)."
+      ],
+      "allies-rivals": [
+        "Shaphan worked closely with King Josiah and with Hilkiah the high priest, and with Huldah the prophetess, whose word the king trusted (2 Kings 22:14). Beside him at court were Achbor son of Micaiah and Asaiah the king's servant (2 Kings 22:12).",
+        "No enemy of Shaphan is named. His family's opponents came later: King Jehoiakim, who burned Jeremiah's scroll (Jeremiah 36:23), and Ishmael son of Nethaniah, who murdered his grandson Gedaliah (Jeremiah 41:2)."
+      ],
+      "end": [
+        "The Bible does not tell how or when Shaphan died. After the visit to Huldah he is never again shown alive, only named as the father or grandfather of others.",
+        "By the time Jehoiakim reigned, from about 609 BC, his son Gemariah had a room of his own at the temple, “the chamber of Gemariah son of Shaphan the scribe” (Jeremiah 36:10)."
+      ],
+      "later": [
+        "Shaphan's family stayed loyal to the reform and to Jeremiah. Ahikam saved Jeremiah from death (Jeremiah 26:24). Elasah carried Jeremiah's letter to the exiles in Babylon (Jeremiah 29:3). Baruch first read Jeremiah's scroll aloud from Gemariah's chamber, and Gemariah's son Micaiah reported it to the officials (Jeremiah 36:10-13).",
+        "After Jerusalem fell, about 586 BC, the Babylonians made his grandson Gedaliah governor over those left in Judah, and Jeremiah went to live with him at Mizpah (Jeremiah 40:5-6). Gedaliah was soon murdered (Jeremiah 41:2). Jews still keep the Fast of Gedaliah, the day after Rosh Hashanah, in his memory.[^wikipedia-fast-of-gedaliah]"
+      ],
+      "outside": [
+        "In the City of David in Jerusalem, Yigal Shiloh's excavation found a clay seal impression reading “belonging to Gemaryahu son of Shaphan,” in a layer burned when the Babylonians took the city. Shiloh thought it belonged to Shaphan's son Gemariah. Others note that both names were common.[^wikipedia-shaphan]",
+        "Many scholars think the book Shaphan read was Deuteronomy, or a text that became part of it. Some think it was much older than its finding; others think it was written in Josiah's time, and some recent scholars doubt the finding story itself.[^wikipedia-josiah][^wikipedia-book-of-deuteronomy]"
+      ],
+      "art": [
+        "Julius Schnorr von Carolsfeld drew Shaphan reading the law before Josiah for his Bible in Pictures, published in 1860.[^wikipedia-shaphan]"
+      ],
+      "questions": [
+        "Why might Shaphan have read the book himself before taking it to the king?",
+        "What does the courage of Shaphan's sons suggest about the home they grew up in?",
+        "How can one reading of Scripture change a whole nation?"
+      ]
+    },
+    "hover": {
+      "role": "Josiah's royal secretary",
+      "when-where": "Jerusalem, Josiah's 18th year",
+      "story": "Read the found book to the king"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "640 to 609 BC",
+          "label": "about the reign of Josiah, whom he served",
+          "source": "wikipedia-josiah"
+        }
+      ],
+      "family": [
+        {
+          "value": "3",
+          "label": "sons clearly his: Ahikam, Gemariah, Elasah",
+          "source": "wikipedia-shaphan"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Shaphan is Hebrew for the hyrax, a small furry animal that lives among rocks. The BSB calls it the rock badger.[^wikipedia-shaphan][^wikipedia-rock-hyrax]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "A clay seal impression from the City of David reads “belonging to Gemaryahu son of Shaphan.” It may be the seal of Shaphan's son, though the names were common.[^wikipedia-shaphan]"
+      },
+      "story": {
+        "kind": "in-dispute",
+        "text": "What was the book? Many scholars think it was Deuteronomy or part of it. Whether it was an old book found, or new and placed to be found, is debated.[^wikipedia-josiah][^wikipedia-book-of-deuteronomy]"
+      }
+    }
+  }
 }

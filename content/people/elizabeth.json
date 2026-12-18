@@ -17,12 +17,63 @@
     {
       "text": "Elizabeth was childless and old when she conceived John.",
       "certainty": "scripture",
-      "refs": ["Luke 1:7", "Luke 1:24-25"]
+      "refs": ["Luke 1:7", "Luke 1:24-25"],
+      "section": "story"
     },
     {
       "text": "When Mary greeted her, the baby leaped in her womb and she called Mary blessed.",
       "certainty": "scripture",
-      "refs": ["Luke 1:41-42"]
+      "refs": ["Luke 1:41-42"],
+      "section": "words"
+    },
+    {
+      "text": "Elizabeth was a descendant of Aaron, married to the priest Zechariah, and a relative of Mary.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:5", "Luke 1:36"],
+      "section": "family"
+    },
+    {
+      "text": "At the naming she refused to call the boy after his father and said he would be called John.",
+      "certainty": "scripture",
+      "refs": ["Luke 1:59-60"],
+      "section": "story"
+    },
+    {
+      "text": "Who sang the Magnificat, Mary or Elizabeth?",
+      "certainty": "debated",
+      "refs": ["Luke 1:46"],
+      "sources": ["wikipedia-magnificat"],
+      "positions": [
+        {
+          "label": "Mary",
+          "text": "Nearly all manuscripts read “Mary said,” Irenaeus read the song as Mary's, and Jeffrey Kloha notes that few commentaries and no recent Greek editions follow the other view.",
+          "sources": ["wikipedia-magnificat"]
+        },
+        {
+          "label": "Elizabeth",
+          "text": "Some ancient authorities have Elizabeth speak it. Alfred Loisy in 1893 and Adolf von Harnack in 1900 argued she was the first singer, and Kloha thinks the case is still open.",
+          "sources": ["wikipedia-magnificat"]
+        }
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "The Protoevangelium of James says that when Herod hunted the children, Elizabeth fled with John into the hills and a mountain opened to hide them.",
+      "certainty": "tradition",
+      "sources": ["protevangelium-of-james", "wikipedia-elizabeth"],
+      "section": "end"
+    },
+    {
+      "text": "Byzantine sources place her home at Ein Karem, southwest of Jerusalem; Theodosius, about AD 530, puts her town about five miles from the city.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ein-karem"],
+      "section": "when-where"
+    },
+    {
+      "text": "Some Muslim reports make Elizabeth Mary's sister, and a Shia hadith names her Hananah, sister of Mary's mother.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-elizabeth"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -30,8 +81,106 @@
     "people": [
       "zechariah-father-of-john",
       "mary-mother-of-jesus",
-      "john-the-baptist"
-    ]
+      "john-the-baptist",
+      "gabriel",
+      "herod-the-great"
+    ],
+    "places": ["judea"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Elizabeth was the wife of Zechariah, a priest, and herself from the family of Aaron. They had grown old without children when an angel told Zechariah she would bear a son. She became the mother of John the Baptist. When her relative Mary came to visit, the baby leaped in Elizabeth's womb, and she greeted Mary as “the mother of my Lord.” Luke is the only Gospel that tells her story.[^wikipedia-elizabeth]"
+      ],
+      "when-where": [
+        "Luke sets her story “in the time of Herod king of Judea” (Luke 1:5), the last years of Herod the Great, who died about 4 BC.[^wikipedia-herod-the-great] John was born about six months before Jesus (Luke 1:26, 36).",
+        "Luke does not name her town. Mary went “to a town in the hill country of Judah” to find her (Luke 1:39). Since Byzantine times Christians have placed it at Ein Karem, now on the southwest edge of Jerusalem.[^wikipedia-ein-karem]"
+      ],
+      "family": [
+        "Elizabeth “was a descendant of Aaron” (Luke 1:5), so she came from a priestly family and married into one. Her name is the Greek form of Elisheba, the name of Aaron's own wife (Exodus 6:23).[^wikipedia-elizabeth]",
+        "Her husband Zechariah served in “the priestly division of Abijah” (Luke 1:5). Their son was John. The angel calls her Mary's “relative” (Luke 1:36). Luke does not say how they were related; the King James Version says “cousin,” and that word stuck in English."
+      ],
+      "role": [
+        "Elizabeth is the first person in Luke's Gospel said to be filled with the Holy Spirit (Luke 1:41). At once she calls Mary “the mother of my Lord” (Luke 1:43), and Luke gives no sign that Mary had told her anything.",
+        "She is also the one who gives John his name in public. The neighbors wanted to name him after his father, but she said no (Luke 1:59-60). Zechariah, still unable to speak, backed her in writing (Luke 1:63)."
+      ],
+      "story": [
+        "Elizabeth and Zechariah were “righteous in the sight of God,” but “they had no children, because Elizabeth was barren, and they were both well along in years” (Luke 1:6-7). While Zechariah was burning incense in the temple, the angel Gabriel told him that Elizabeth would bear a son (Luke 1:13, 19).",
+        "She did become pregnant, “and for five months remained in seclusion” (Luke 1:24). In her sixth month Gabriel told Mary of Nazareth about it, as a sign that “no word from God will ever fail” (Luke 1:36-37).",
+        "Mary hurried to see her. “When Elizabeth heard Mary’s greeting, the baby leaped in her womb, and Elizabeth was filled with the Holy Spirit” (Luke 1:41). She blessed Mary in a loud voice, and Mary answered with the song called the Magnificat. Mary stayed with her “about three months” (Luke 1:56).",
+        "When her son was born, her neighbors and relatives “rejoiced with her” (Luke 1:58). On the eighth day they were going to call him Zechariah. Elizabeth said, “No! He shall be called John” (Luke 1:60). They turned to his father, who wrote, “His name is John,” and at once could speak again (Luke 1:63-64)."
+      ],
+      "words": [
+        "Her first words are about what God had done for her: “The Lord has done this for me. In these days He has shown me favor and taken away my disgrace among the people” (Luke 1:25).",
+        "Her greeting to Mary is the best known: “Blessed are you among women, and blessed is the fruit of your womb! And why am I so honored, that the mother of my Lord should come to me?” She ends, “Blessed is she who has believed that the Lord’s word to her will be fulfilled” (Luke 1:42-45)."
+      ],
+      "character": [
+        "Luke calls her and Zechariah righteous, “walking blamelessly in all the commandments and decrees of the Lord” (Luke 1:6). Yet she had lived for years with the shame many then felt at having no children, and she speaks of it openly (Luke 1:25).",
+        "She is generous with honor. An older woman, a priest's wife, already six months along with a promised son, she greets a young relative from Galilee as the more blessed of the two (Luke 1:42-43). She is also firm: when the relatives pressed her about the name, she did not give way (Luke 1:60-61)."
+      ],
+      "allies-rivals": [
+        "Her closest companions were her husband Zechariah, struck silent through most of her pregnancy, and Mary, who stayed with her for three months (Luke 1:20, 56). Her neighbors and relatives shared her joy at the birth (Luke 1:58).",
+        "She had no enemy in Luke's account. The only pushback came from those same relatives, who said, “There is no one among your relatives who bears this name” (Luke 1:61)."
+      ],
+      "end": [
+        "Luke says nothing more of Elizabeth after John's naming. The next we hear of John, he is grown and living in the wilderness (Luke 1:80).",
+        "The Protoevangelium of James, written in the second century,[^wikipedia-gospel-of-james] says that when Herod's men searched for the children, Elizabeth fled into the hills with the baby John, found nowhere to hide, and cried out to the mountain, which opened and took them in.[^protevangelium-of-james] Scholars do not treat the book as history. A tomb of Elizabeth is shown at the Monastery of Saint John in the Wilderness, near Jerusalem.[^wikipedia-elizabeth]"
+      ],
+      "later": [
+        "Her words to Mary became part of the Hail Mary, the prayer that has joined Gabriel's greeting to hers since the Middle Ages.[^wikipedia-elizabeth] The meeting of the two women is kept as the feast of the Visitation.",
+        "Elizabeth is honored as a saint. The Eastern Orthodox, Lutheran and Anglican churches remember her with Zechariah on 5 September; the Roman Catholic calendar has her on 23 September, and older calendars on 5 November.[^wikipedia-elizabeth]",
+        "At Ein Karem, the Church of the Visitation stands over an old Byzantine chapel. Antonio Barluzzi designed it, and it was built in 1955. A spring in the village has been called the Fountain of the Virgin since the 14th century.[^wikipedia-ein-karem]"
+      ],
+      "outside": [
+        "No record outside the Bible and later religious writings mentions Elizabeth. The Quran tells of Zechariah's prayer for a son and says God made his wife fit to bear one (Surah 21:90), without naming her. Muslim reports differ on her family: al-Tabari makes her Mary's sister, and a Shia hadith names her Hananah, sister of Mary's mother.[^wikipedia-elizabeth]",
+        "The Mandaeans, who honor John the Baptist, call her Enishbai, and she appears in their Book of John.[^wikipedia-elizabeth]",
+        "A few ancient copies of Luke have Elizabeth, not Mary, sing the Magnificat. Alfred Loisy and Adolf von Harnack argued for that reading, but almost all scholars and editions keep it as Mary's song.[^wikipedia-magnificat]"
+      ],
+      "art": [
+        "Painters most often showed Elizabeth in the Visitation, the two pregnant women embracing. Domenico Ghirlandaio painted one in 1491 and Jacopo da Pontormo another in 1528 to 1529. Master Heinrich of Constance carved a Visitation about 1310 to 1320.[^wikipedia-elizabeth]",
+        "She also appears beside Mary in scenes of the holy family with the boy John, as in Agnolo Bronzino's painting of about 1540 and Elisabetta Sirani's of about 1650.[^wikipedia-elizabeth]"
+      ],
+      "questions": [
+        "Elizabeth hid herself for five months. Why might she have done that?",
+        "How did she know, before Mary said anything, who Mary's child was?",
+        "Why do you think Luke puts the stories of two unlikely mothers side by side?"
+      ]
+    },
+    "hover": {
+      "role": "Mother of John the Baptist",
+      "when-where": "Hill country of Judea, Herod's day",
+      "story": "Bore John in her old age"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about AD 530",
+          "label": "first record placing her town near Ein Karem",
+          "source": "wikipedia-ein-karem"
+        }
+      ],
+      "later": [
+        {
+          "value": "5 Sep",
+          "label": "her feast day in Orthodox and Anglican churches",
+          "source": "wikipedia-elizabeth"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Elizabeth shares her name with Elisheba, the wife of Aaron (Exodus 6:23). Luke calls her a descendant of Aaron, so the priest's wife bears the name of the first high priest's wife.[^wikipedia-elizabeth]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Who sang the Magnificat? Almost every manuscript says Mary, but a few ancient witnesses say Elizabeth, and Loisy and Harnack argued for her.[^wikipedia-magnificat]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "The Hail Mary joins two greetings from Luke 1: Gabriel's to Mary, and Elizabeth's “Blessed are you among women, and blessed is the fruit of your womb!”[^wikipedia-elizabeth]"
+      }
+    }
+  }
 }

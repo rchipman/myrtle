@@ -17,22 +17,87 @@
     {
       "text": "The king of Lachish joined Adoni-zedek against Gibeon.",
       "certainty": "scripture",
-      "refs": ["Josh 10:3-5"]
+      "refs": ["Josh 10:3-5"],
+      "section": "events"
     },
     {
       "text": "Joshua captured Lachish on the second day of the siege.",
       "certainty": "scripture",
-      "refs": ["Josh 10:31-32"]
+      "refs": ["Josh 10:31-32"],
+      "section": "events"
     },
     {
       "text": "Lachish is identified with Tel Lachish. It appears as Lakisha, a Canaanite city-state, in the Amarna letters of the 14th century BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-tel-lachish"]
+      "sources": ["wikipedia-tel-lachish"],
+      "section": "today"
+    },
+    {
+      "text": "Sennacherib of Assyria besieged and took Lachish in 701 BC, and carved reliefs of the siege lined a room of his palace at Nineveh.",
+      "certainty": "consensus",
+      "refs": ["2Kgs 18:14", "2Chr 32:9"],
+      "sources": ["wikipedia-tel-lachish", "wikipedia-lachish-reliefs"],
+      "section": "history"
+    },
+    {
+      "text": "Does the Late Bronze Age fall of Lachish fit Joshua's conquest?",
+      "certainty": "debated",
+      "refs": ["Josh 10:31-32"],
+      "sources": [
+        "wikipedia-israelite-conquest-of-canaan",
+        "wikipedia-tel-lachish"
+      ],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "A match",
+          "text": "Most Late Bronze Age cities that were destroyed are not ones the Bible links with Joshua, but Lachish and Hazor are exceptions. Yigael Yadin pointed to Hazor, Bethel and Lachish in arguing that the campaign was historical.",
+          "sources": ["wikipedia-israelite-conquest-of-canaan"]
+        },
+        {
+          "label": "Not a conquest",
+          "text": "The last Canaanite city burned about 1150 BC, after a prosperous time under Egypt, and the small village after it burned about 1130 BC. Most historians today hold that Israel did not take Canaan by a war of conquest from outside; William Dever writes that no mainstream scholar holds the conquest model.",
+          "sources": [
+            "wikipedia-tel-lachish",
+            "wikipedia-israelite-conquest-of-canaan"
+          ]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Josh 10:3-5", "Josh 10:31-35"],
-    "people": ["joshua", "adoni-zedek"]
+    "passages": [
+      "Josh 10:3-5",
+      "Josh 10:23-26",
+      "Josh 10:31-35",
+      "Josh 12:11",
+      "Josh 15:39",
+      "2Kgs 14:19",
+      "2Kgs 18:13-17",
+      "2Kgs 19:8",
+      "2Chr 11:9",
+      "2Chr 25:27",
+      "2Chr 32:9",
+      "Isa 36:2",
+      "Isa 37:8",
+      "Jer 34:7",
+      "Mic 1:13",
+      "Neh 11:30"
+    ],
+    "people": [
+      "joshua",
+      "adoni-zedek",
+      "rehoboam",
+      "amaziah",
+      "hezekiah",
+      "sennacherib",
+      "rabshakeh",
+      "micah",
+      "jeremiah",
+      "zedekiah",
+      "nebuchadnezzar"
+    ],
+    "places": ["gibeon", "jerusalem", "libnah", "gezer", "nineveh", "ashdod"]
   },
   "location": {
     "lat": 31.565278,
@@ -40,5 +105,119 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Lachish was the second city of Judah after Jerusalem, a great walled town in the low hills southwest of Jerusalem. Joshua took it “on the second day” (Joshua 10:32). Rehoboam fortified it, and in 701 BC the Assyrian king Sennacherib besieged it while he threatened Jerusalem. His artists carved the siege on the walls of his palace, and his ramp still lies against the mound. Babylon destroyed it again in Zedekiah's day. The ruins are Tel Lachish, a national park in Israel.[^wikipedia-tel-lachish][^wikipedia-lachish-reliefs]"
+      ],
+      "today": [
+        "Lachish is Tel Lachish, also known by its Arabic name Tell ed-Duweir, in Israel's Southern District.[^wikipedia-tel-lachish] The mound covers about 20 hectares and is a national park run by the Israel Nature and Parks Authority.[^wikipedia-tel-lachish]",
+        "The name appears in Egyptian papers as Lakisha, and in the Amarna letters of the 1300s BC.[^wikipedia-tel-lachish] Much of what happened here is now in museums. The Assyrian reliefs of the siege are in the British Museum in London.[^wikipedia-lachish-reliefs]"
+      ],
+      "size": [
+        "At about 20 hectares, Lachish was second in importance only to Jerusalem among the cities of Judah.[^wikipedia-tel-lachish] The walled city of the Assyrian period covered about 8 hectares.[^wikipedia-tel-lachish] The Bible counts it among Rehoboam's “fortified cities” (2 Chronicles 11:5-10), and Jeremiah names it as one of the last two left standing (Jeremiah 34:7).",
+        "The digs found more jar handles stamped “for the king” than anywhere else in Israel, more than 400, a sign of how much the royal stores held here.[^wikipedia-tel-lachish]"
+      ],
+      "setting": [
+        "Lachish stands in the Shephelah, the low hills between the coastal plain and the hill country of Judah, on the south bank of the Lakhish stream.[^wikipedia-tel-lachish] Joshua lists it among the towns of Judah “in the foothills” (Joshua 15:33, 39).",
+        "The Lakhish stream runs down toward the coast, and a caravan route along it linked Lachish with Ashdod, 35 km away.[^wikipedia-tel-ashdod] Lachish guarded the way up from the plain into Judah. From here Sennacherib sent his officers up to Jerusalem (2 Kings 18:17), and its fire signals were watched by the men at nearby posts (see Archaeology)."
+      ],
+      "rulers": [
+        "Canaanite kings ruled under Egypt. The Amarna letters name Shipti-Ba'al, called the man of Lachish, and Zimri-Haddu, killed by his own servants.[^wikipedia-tel-lachish] Joshua names Japhia as king in his day (Joshua 10:3). Then the town belonged to Judah (Joshua 15:39), and it was a royal fortress under the kings: Amaziah fled there, and was killed there (2 Kings 14:19).",
+        "Assyria took it in 701 BC and Babylon in the 580s BC.[^wikipedia-tel-lachish] Under the Persians, people of Judah came back to live “in Lachish and its fields” (Nehemiah 11:30). The town was left empty after Alexander the Great's conquest and has stood empty since.[^wikipedia-tel-lachish]"
+      ],
+      "history": [
+        "People lived here from before 5000 BC. In the Middle Bronze Age it became a walled city with a mudbrick palace, and in the Late Bronze Age it was a rich Canaanite town under Egypt, until fire destroyed it about 1150 BC.[^wikipedia-tel-lachish] A small village followed, also burned about 1130 BC, and the site was then nearly empty.[^wikipedia-tel-lachish]",
+        "Judah rebuilt it as a fortress with massive walls and a royal palace on a raised platform.[^wikipedia-tel-lachish] Sennacherib destroyed that city in 701 BC (the layer called Level III). It was rebuilt and then destroyed by Babylon at the end of the kingdom of Judah.[^wikipedia-tel-lachish] Under Babylon a large residence stood on the old palace platform, and under Persian rule a large altar, the Solar Shrine, was built on the east side.[^wikipedia-tel-lachish]"
+      ],
+      "events": [
+        "Japhia king of Lachish joined Adoni-zedek of Jerusalem and three other kings to attack Gibeon (Joshua 10:3-5). After the battle the five kings hid in a cave, and Joshua had them killed (Joshua 10:23-26). Joshua laid siege to Lachish, and “the LORD delivered Lachish into the hand of Israel, and Joshua captured it on the second day” (Joshua 10:32). Horam king of Gezer came to help and was struck down (Joshua 10:33).",
+        "Rehoboam built Lachish up as a defense city (2 Chronicles 11:9). Amaziah fled there from a plot in Jerusalem, “But men were sent after him to Lachish, and they killed him there” (2 Kings 14:19). Micah called on the town, “Harness your chariot horses, O dweller of Lachish. You were the beginning of sin to the Daughter of Zion” (Micah 1:13).",
+        "In Hezekiah's fourteenth year Sennacherib took the fortified cities of Judah. Hezekiah sent to him “at Lachish,” saying “I have done wrong” and paying a heavy tribute (2 Kings 18:13-14). From Lachish the Assyrian king sent the Rabshakeh with an army to Jerusalem (2 Kings 18:17; Isaiah 36:2), and later moved on to fight against Libnah (2 Kings 19:8).",
+        "A century later Babylon's army fought “against Jerusalem and the remaining cities of Judah—against Lachish and Azekah. For these were the only fortified cities remaining in Judah” (Jeremiah 34:7)."
+      ],
+      "people": [
+        "Japhia, its king in Joshua's day (Joshua 10:3). From the Amarna letters, Shipti-Ba'al and Zimri-Haddu, rulers under Egypt, and a governor Zimredda.[^wikipedia-tel-lachish]",
+        "Amaziah of Judah, who died here (2 Kings 14:19). Sennacherib, who camped here, and his officers the Tartan, the Rabsaris and the Rabshakeh (2 Kings 18:17). The Lachish letters name a writer, Hoshaiah, and his commander, Yaush, in the last years of Judah.[^wikipedia-lachish-letters]"
+      ],
+      "stood": [
+        "The Bible speaks of Lachish as a fortified city (2 Chronicles 11:9; Jeremiah 34:7) but describes none of its buildings.",
+        "The digs found a Middle Bronze rampart and wall, a Canaanite temple known as the Fosse Temple, and the great palace platform of Judah's kings with massive walls around the city.[^wikipedia-tel-lachish] Against one side of the mound lies Sennacherib's siege ramp of stone and earth, built up to the top of the wall. It is the oldest siege ramp known and the only one found in the ancient Near East.[^wikipedia-tel-lachish]",
+        "In the city gate the diggers found a shrine from the time before 701 BC, with altars whose horns had been damaged and a stone toilet set inside it.[^wikipedia-tel-lachish]"
+      ],
+      "daily-life": [
+        "Lachish held royal stores. Hundreds of storage jars stamped with the king's seal were kept here, and when eight were put back together their sizes were found to differ by up to 12 liters.[^wikipedia-tel-lachish] Around the town lay fields, and after the exile the returned settlers lived “in Lachish and its fields” (Nehemiah 11:30).",
+        "People here wrote early. Up to 12 early alphabet inscriptions have been claimed from Lachish, among them an ivory lice comb of about 1700 BC whose 15 letters have been read as a wish that it “root out the lice” of hair and beard.[^wikipedia-tel-lachish]"
+      ],
+      "archaeology": [
+        "A British team led by James Leslie Starkey dug from 1932 to 1938, funded by Henry Wellcome and Charles Marston, until Starkey was murdered in 1938. Olga Tufnell published the results.[^wikipedia-tel-lachish] Yohanan Aharoni dug in 1966 and 1968, David Ussishkin of Tel Aviv University from 1973 to 1994, and Yosef Garfinkel's team from 2013.[^wikipedia-tel-lachish]",
+        "Starkey's team found the Lachish letters, 21 notes in ink on pottery from just before Babylon's attack.[^wikipedia-tel-lachish] In one, an officer says he is watching for the fire signals of Lachish “because we cannot see Azeqah.”[^wikipedia-lachish-letters] Ussishkin's work confirmed that the city of Level III fell to Sennacherib in 701 BC. On and near the ramp were found hundreds of arrowheads, and in a cave nearby about 1,500 skulls.[^wikipedia-tel-lachish]"
+      ],
+      "visiting": [
+        "Tel Lachish National Park is open to visitors, with the city gate, the palace platform and the Assyrian ramp.[^wikipedia-tel-lachish] To see the siege as the Assyrians showed it, the reliefs are in the British Museum in London, and some of the Lachish letters are there too.[^wikipedia-lachish-reliefs][^wikipedia-lachish-letters]"
+      ]
+    },
+    "hover": {
+      "today": "Tel Lachish, Israel",
+      "events": "Sennacherib's siege, 701 BC"
+    },
+    "eras": {
+      "patriarchs": "A walled Canaanite city",
+      "exodus": "Lakisha, a town under Egypt",
+      "conquest-judges": "Taken by Joshua; burned c. 1150 BC",
+      "kingdom": "A small village or empty site",
+      "divided-kingdom": "Judah's fortress; Assyria's siege",
+      "exile": "Destroyed by Babylon",
+      "return": "Settled again with its fields",
+      "after-the-bible": "Tel Lachish National Park"
+    },
+    "stats": {
+      "size": [
+        {
+          "value": "~20 ha",
+          "label": "area of the mound",
+          "source": "wikipedia-tel-lachish"
+        },
+        {
+          "value": "400+",
+          "label": "jar handles stamped “for the king”",
+          "source": "wikipedia-tel-lachish"
+        }
+      ],
+      "history": [
+        {
+          "value": "701 BC",
+          "label": "taken by Sennacherib",
+          "source": "wikipedia-tel-lachish"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "21",
+          "label": "Lachish letters found, 1935 and 1938",
+          "source": "wikipedia-tel-lachish"
+        },
+        {
+          "value": "1932",
+          "label": "first digs, by Starkey's team",
+          "source": "wikipedia-tel-lachish"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "look-closer",
+        "text": "The Bible and Assyria tell the same siege from two sides. Kings and Chronicles mention Lachish only in passing, as Sennacherib's camp. His palace at Nineveh gave it a whole room of carved stone: the assault on one side, and on the other, people led out of the gate as captives with the spoil.[^wikipedia-lachish-reliefs]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "Jeremiah 34:7 says Lachish and Azekah were the last fortified cities left in Judah. One of the Lachish letters, written as Babylon closed in, has an officer watching for Lachish's signals “because we cannot see Azeqah.”[^wikipedia-lachish-letters]"
+      },
+      "history": {
+        "kind": "in-dispute",
+        "text": "The Bible gives Lachish to Joshua on the second day. Yadin counted Lachish's burning as evidence for the conquest; most historians now doubt any single conquest, and the last Canaanite city burned about 1150 BC.[^wikipedia-israelite-conquest-of-canaan][^wikipedia-tel-lachish]"
+      }
+    }
+  }
 }

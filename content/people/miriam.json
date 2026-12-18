@@ -8,37 +8,217 @@
   "original": {
     "lang": "hebrew",
     "text": "מִרְיָם",
-    "translit": "Miryam"
+    "translit": "Miryam",
+    "meaning": "uncertain; often explained as bitterness or rebellion"
   },
   "placeholder": "prophetess",
   "standInTake": "placeholder-prophetess",
-  "summary": "The sister of Moses and Aaron, called a prophetess, who led Israel's women in song after the crossing of the sea.",
+  "summary": "The sister of Moses and Aaron, called a prophetess, who led Israel's women in song after the crossing of the sea. She later spoke against Moses and was shut out of the camp for seven days.",
   "claims": [
     {
       "text": "Miriam the prophetess led the women in song and dance after the sea crossing.",
       "certainty": "scripture",
-      "refs": ["Exod 15:20-21"]
+      "refs": ["Exod 15:20-21"],
+      "section": "words"
     },
     {
       "text": "Miriam and Aaron spoke against Moses, and Miriam was struck with a skin disease for seven days.",
       "certainty": "scripture",
-      "refs": ["Num 12:1-15"]
+      "refs": ["Num 12:1-15"],
+      "section": "story"
     },
     {
       "text": "The prophet Micah names Miriam with Moses and Aaron as those God sent to lead Israel.",
       "certainty": "scripture",
-      "refs": ["Mic 6:4"]
+      "refs": ["Mic 6:4"],
+      "section": "role"
     },
     {
       "text": "Jewish tradition identifies Miriam with the unnamed sister who watched over baby Moses in the Nile, and counts her among seven women prophets.",
       "certainty": "tradition",
-      "sources": ["wikipedia-miriam"]
+      "sources": ["wikipedia-miriam"],
+      "section": "family"
+    },
+    {
+      "text": "Miriam died and was buried at Kadesh, in the Wilderness of Zin.",
+      "certainty": "scripture",
+      "refs": ["Num 20:1"],
+      "section": "end"
+    },
+    {
+      "text": "The rabbis said a well followed Israel through the wilderness because of Miriam, and dried up when she died.",
+      "certainty": "tradition",
+      "sources": ["jewish-encyclopedia-miriam", "wikipedia-miriam"],
+      "section": "later"
+    },
+    {
+      "text": "Rabbinic tradition says Miriam was also called Puah, one of the Hebrew midwives, that she married Caleb and bore Hur, and that the craftsman Bezalel was her descendant.",
+      "certainty": "tradition",
+      "sources": ["jewish-encyclopedia-miriam"],
+      "section": "family"
+    },
+    {
+      "text": "Who was the Cushite woman Miriam and Aaron complained about?",
+      "certainty": "debated",
+      "refs": ["Num 12:1"],
+      "sources": ["wikipedia-miriam"],
+      "section": "allies-rivals",
+      "positions": [
+        {
+          "label": "Zipporah",
+          "text": "The Midrash takes her to be Moses' wife Zipporah, reads Cushite as praise, and says Miriam's complaint was that Moses had kept apart from her. Richard Elliott Friedman suggests Cushite may point to Cushan, a name linked with Midian.",
+          "sources": ["wikipedia-miriam", "jewish-encyclopedia-miriam"]
+        },
+        {
+          "label": "A second wife",
+          "text": "Josephus and Irenaeus tell of a different wife, an Ethiopian princess named Tharbis, whom Moses married in Egypt.",
+          "sources": ["wikipedia-miriam"]
+        }
+      ]
+    },
+    {
+      "text": "Was the Song of the Sea first Miriam's song?",
+      "certainty": "debated",
+      "refs": ["Exod 15:1", "Exod 15:20-21"],
+      "sources": [
+        "tervanotko-continue-to-sing-miriam-2019",
+        "tervanotko-more-about-miriam-2023",
+        "wikipedia-song-of-the-sea"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "First hers",
+          "text": "Carol Meyers argues the song was first credited to Miriam, since victory songs were often given to those who took part, and several scholars think her short song is older than the long one.",
+          "sources": [
+            "tervanotko-more-about-miriam-2023",
+            "tervanotko-continue-to-sing-miriam-2019"
+          ]
+        },
+        {
+          "label": "As the text gives it",
+          "text": "Exodus credits the long song to Moses and the Israelites, and has Miriam lead the women in its opening lines as a refrain.",
+          "sources": ["wikipedia-song-of-the-sea"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Exod 15:20-21", "Num 12:1-15", "Num 20:1"],
-    "people": ["moses", "aaron"],
-    "places": ["egypt", "red-sea"]
+    "passages": [
+      "Exod 2:1-10",
+      "Exod 15:20-21",
+      "Num 12:1-15",
+      "Num 20:1",
+      "Deut 24:9",
+      "Mic 6:4"
+    ],
+    "people": ["moses", "aaron", "caleb"],
+    "places": ["egypt", "red-sea", "hazeroth", "kadesh"],
+    "themes": ["redemption", "providence"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Miriam was the sister of Moses and Aaron, and the Bible calls her a prophetess. After Israel crossed the sea, she took a tambourine and led the women in song. Later she and Aaron spoke against Moses, and she was shut out of the camp for seven days with a skin disease. She died at Kadesh in the wilderness. Centuries later Micah named her with her brothers as one of the three God sent to lead Israel.[^wikipedia-miriam]"
+      ],
+      "when-where": [
+        "Miriam was born to Levite parents while Israel was enslaved in Egypt (Numbers 26:59). She came out in the exodus, crossed the sea, and traveled through the wilderness to Hazeroth, where her quarrel with Moses took place, and on to Kadesh in the Wilderness of Zin (Numbers 11:35; 12:16; 20:1).",
+        "The Bible gives no year for her life. Scholars disagree about when the exodus took place, and many doubt that it happened as told.[^wikipedia-the-exodus]"
+      ],
+      "family": [
+        "Her parents were Amram and Jochebed, and her brothers were Aaron and Moses (Numbers 26:59; 1 Chronicles 6:3). Exodus first names her as “Aaron's sister” (Exodus 15:20).",
+        "Most readers take her to be the unnamed sister who watched baby Moses in his basket by the Nile (Exodus 2:4). The Bible never names a husband or children for her.[^wikipedia-miriam]",
+        "Jewish tradition fills the gap. It says she was also called Puah, one of the midwives who defied Pharaoh (Exodus 1:15), that she married Caleb and bore Hur, and that Bezalel, who built the tabernacle's furnishings, came from her line.[^jewish-encyclopedia-miriam]"
+      ],
+      "role": [
+        "Exodus calls her “Miriam the prophetess” (Exodus 15:20), the first woman in the Bible given that title. Deborah, Huldah and Noadiah come later (Judges 4:4; 2 Kings 22:14; Nehemiah 6:14). The Talmud counts her among seven women prophets of Israel.[^wikipedia-miriam]",
+        "Micah puts her beside her brothers as a leader: “I sent Moses before you, as well as Aaron and Miriam” (Micah 6:4). A midrash says she taught the women as Moses taught the men.[^wikipedia-miriam]"
+      ],
+      "story": [
+        "When the baby Moses was hidden in a basket among the reeds, “his sister stood at a distance to see what would happen to him” (Exodus 2:4). When Pharaoh's daughter found him, the girl offered to fetch a Hebrew woman to nurse him, and brought his own mother (Exodus 2:7-8).",
+        "After the sea closed over Pharaoh's army, Miriam took a tambourine, “and all the women followed her with tambourines and dancing” (Exodus 15:20). She sang them the refrain of the great song (Exodus 15:21).",
+        "At Hazeroth, Miriam and Aaron criticized Moses “because of the Cushite woman he had married” (Numbers 12:1), and asked whether the LORD spoke only through him. God called the three of them to the Tent of Meeting and told Miriam and Aaron that he spoke with Moses “face to face” (Numbers 12:4-8).",
+        "When the cloud lifted, Miriam was “leprous, white as snow” (Numbers 12:10). Aaron pleaded with Moses, and Moses cried out, “O God, please heal her!” (Numbers 12:13). She was kept outside the camp for seven days, and the people did not move on until she was brought back (Numbers 12:14-15).",
+        "Many years later, at Kadesh, “Miriam died and was buried” (Numbers 20:1). The very next verse says there was no water for the people (Numbers 20:2)."
+      ],
+      "words": [
+        "One line of song is all the Bible gives her alone: “Sing to the LORD, for He is highly exalted; the horse and rider He has thrown into the sea” (Exodus 15:21). It echoes the opening of the long song Moses and the Israelites sing (Exodus 15:1).",
+        "Her other words are shared with Aaron: “Does the LORD speak only through Moses?” and “Does He not also speak through us?” (Numbers 12:2)."
+      ],
+      "character": [
+        "Miriam appears at three turning points: by the river, by the sea and in the wilderness. Each time she acts in public, first as a watcher, then as a leader of worship, then as a critic. Her complaint in Numbers 12 starts with Moses' wife but turns into a question of who speaks for God, and the story sides firmly with Moses.",
+        "Readers have long asked why Miriam alone was struck when Aaron spoke too. Some rabbis said Aaron was struck as well, for a moment. Richard Elliott Friedman reads the story as part of a rivalry between priestly groups. Jewish feminists have taken Miriam up as a model of women's leadership.[^wikipedia-miriam]"
+      ],
+      "allies-rivals": [
+        "Her allies were her brothers. Aaron stood with her against Moses and then begged for her (Numbers 12:11-12). Moses, whom she had criticized, prayed for her healing (Numbers 12:13). The whole people waited seven days for her rather than leave her behind (Numbers 12:15).",
+        "Her one recorded quarrel was with Moses, over his Cushite wife, who is never named. The Midrash takes her to be Zipporah. Josephus tells of an Ethiopian princess Moses married while still in Egypt.[^wikipedia-miriam]"
+      ],
+      "end": [
+        "Miriam died at Kadesh near the end of the wilderness years and was buried there (Numbers 20:1). Aaron died at Mount Hor “in the fortieth year” (Numbers 33:38), and Moses after him, so none of the three entered the promised land.",
+        "Jewish tradition gives her age as 126 and says she died, like her brothers, by a kiss from God.[^wikipedia-miriam][^jewish-encyclopedia-miriam]"
+      ],
+      "later": [
+        "Deuteronomy uses her as a warning: “Remember what the LORD your God did to Miriam on the journey after you came out of Egypt” (Deuteronomy 24:9). Micah remembers her as a gift, one of the three leaders God sent (Micah 6:4).",
+        "The rabbis linked her to water. Because thirst comes right after her death (Numbers 20:1-2), they said a well had followed Israel for her sake and dried up when she died.[^jewish-encyclopedia-miriam][^wikipedia-miriam]",
+        "Since the 1980s many families set a cup of water for Miriam on the Passover table beside Elijah's cup of wine. The custom began in a women's group in Boston.[^wikipedia-miriam]"
+      ],
+      "outside": [
+        "The Quran tells the river story without naming her: Moses' sister follows the basket and offers Pharaoh's household a nurse, who is his own mother (Quran 28:11-13).[^wikipedia-miriam]",
+        "A scroll from Qumran, copied about 75 BC, gives Miriam a longer song of at least seven lines after Exodus 15:21. Hanna Tervanotko notes that it borrows some words from the Song of the Sea and has others of its own.[^tervanotko-continue-to-sing-miriam-2019]",
+        "How old the Song of the Sea is remains open, with dates from the 1200s to the 400s BC proposed. Some scholars think it was first credited to Miriam.[^wikipedia-song-of-the-sea][^tervanotko-more-about-miriam-2023]"
+      ],
+      "art": [
+        "Painters chose her two scenes, the river and the sea. Paul Delaroche painted her watching over the baby Moses, Julius Schnorr von Carolsfeld drew Miriam's song in 1860, and Jacob Jordaens and Edward Poynter also drew her.[^wikipedia-miriam]",
+        "Her song lives on in worship. Jews read it each year on Shabbat Shirah, the Sabbath of Song, and the Eastern Orthodox Church remembers Miriam on the Sundays before Christmas with the forefathers of Christ.[^wikipedia-song-of-the-sea][^wikipedia-miriam]"
+      ],
+      "questions": [
+        "The sister by the Nile is not named in Exodus 2. Does it change the story if she was Miriam?",
+        "Miriam and Aaron asked whether God spoke only through Moses. What was right and wrong in their question?",
+        "Why do you think the people waited seven days for her?"
+      ]
+    },
+    "hover": {
+      "role": "Prophetess, sister of Moses",
+      "when-where": "Egypt and the wilderness",
+      "story": "Led the women's song at the sea"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "7 days",
+          "label": "shut outside the camp",
+          "source": "wikipedia-miriam"
+        }
+      ],
+      "role": [
+        {
+          "value": "7",
+          "label": "women prophets in the Talmud's count",
+          "source": "wikipedia-miriam"
+        }
+      ],
+      "end": [
+        {
+          "value": "126",
+          "label": "her age at death, by Jewish tradition",
+          "source": "wikipedia-miriam"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "The Hebrew word behind leprous, tzaraath, covered many conditions of skin, cloth and even house walls. It was not the disease now called leprosy.[^wikipedia-tzaraath]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Whose song was it? Exodus gives the long song to Moses and the people, and Miriam the refrain. Carol Meyers and others think it was first credited to Miriam.[^tervanotko-more-about-miriam-2023]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "Miriam's Cup, a cup of water on the Passover table, began in the 1980s. It honors the well the rabbis said followed Israel for her sake.[^wikipedia-miriam]"
+      }
+    }
+  }
 }

@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "אַשְׁדּוֹד",
+    "text": "אַשְׁדּוֹד",
     "translit": "ʾAshdod"
   },
   "aliases": ["Azotus"],
@@ -17,22 +17,87 @@
     {
       "text": "The Philistines took the ark to Ashdod and set it in the temple of Dagon.",
       "certainty": "scripture",
-      "refs": ["1Sam 5:1-2"]
+      "refs": ["1Sam 5:1-2"],
+      "section": "events"
     },
     {
       "text": "The LORD struck the people of Ashdod with tumors.",
       "certainty": "scripture",
-      "refs": ["1Sam 5:6"]
+      "refs": ["1Sam 5:6"],
+      "section": "events"
     },
     {
       "text": "The ancient city was a busy trading center. Modern Ashdod, built in 1956, lies a few miles from it.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ashdod"]
+      "sources": ["wikipedia-ashdod"],
+      "section": "today"
+    },
+    {
+      "text": "Assyria put down a revolt at Ashdod under a usurper named Yamani in 711 BC, and Yamani fled to Egypt.",
+      "certainty": "consensus",
+      "refs": ["Isa 20:1"],
+      "sources": ["wikipedia-sargon-ii"],
+      "section": "rulers"
+    },
+    {
+      "text": "Was Dagon a fish god?",
+      "certainty": "debated",
+      "refs": ["1Sam 5:4"],
+      "sources": ["wikipedia-dagon"],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "Half man, half fish",
+          "text": "Jewish commentators of the Middle Ages read the name as coming from dag, Hebrew for fish. Rashi said the idol was made in the form of a fish, and David Kimhi described it as a fish below the navel and a man above. Many scholars of the 1800s and early 1900s followed them.",
+          "sources": ["wikipedia-dagon"]
+        },
+        {
+          "label": "Not a fish",
+          "text": "Most scholars now treat the fish as a folk etymology. Hartmut Schmökel first doubted it in 1928. Philo of Byblos explained the name as grain, and others think it comes from an older language of inland Syria.",
+          "sources": ["wikipedia-dagon"]
+        }
+      ]
+    },
+    {
+      "text": "Was Dagon the Philistines' chief god?",
+      "certainty": "debated",
+      "refs": ["1Sam 5:2", "Judg 16:23"],
+      "sources": ["wikipedia-dagon", "wikipedia-philistines"],
+      "section": "daily-life",
+      "positions": [
+        {
+          "label": "As the Bible says",
+          "text": "The Bible gives Dagon temples at Ashdod and Gaza and treats him as the Philistines' god. Itamar Singer has suggested that Marnas, the chief god of later Gaza, may have been a title of a Philistine Dagon.",
+          "sources": ["wikipedia-dagon"]
+        },
+        {
+          "label": "Not shown outside the Bible",
+          "text": "No evidence outside the Bible confirms Dagon as the Philistine god, and Daniel Stone and others doubt he was much worshipped on the coast. The commonest religious objects at Philistine sites are figures of a seated goddess.",
+          "sources": ["wikipedia-dagon", "wikipedia-philistines"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Sam 5:1-8", "1Sam 6:17"],
-    "people": []
+    "passages": [
+      "Josh 11:22",
+      "Josh 13:3",
+      "Josh 15:46-47",
+      "1Sam 5:1-8",
+      "1Sam 6:17",
+      "2Chr 26:6",
+      "Isa 20:1-6",
+      "Jer 25:20",
+      "Amos 1:8",
+      "Amos 3:9",
+      "Zeph 2:4",
+      "Zech 9:6",
+      "Neh 4:7",
+      "Neh 13:23-24",
+      "Acts 8:40"
+    ],
+    "people": ["uzziah", "nehemiah", "sanballat", "philip-the-evangelist"],
+    "places": ["philistia", "gath", "ekron", "gaza", "ashkelon", "ebenezer"]
   },
   "location": {
     "lat": 31.7572,
@@ -40,5 +105,127 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ashdod was one of the five cities of the Philistines, on the coastal plain of southern Canaan.[^wikipedia-philistia] When the Philistines captured the ark, they brought it here and set it beside Dagon in his temple, and in the morning Dagon was “fallen on his face before the ark of the LORD” (1 Samuel 5:3). In the New Testament, under its Greek name Azotus, Philip preached there (Acts 8:40). Its ruins lie at Tel Ashdod, a few kilometers from the modern Israeli city.[^wikipedia-tel-ashdod]"
+      ],
+      "today": [
+        "The ancient city is Tel Ashdod, a mound a few kilometers south and east of the center of modern Ashdod.[^wikipedia-tel-ashdod][^wikipedia-ashdod] The modern city was founded in 1956 and declared a city in 1968. It lies on the Mediterranean coast, 32 km south of Tel Aviv and 20 km north of Ashkelon, and had 228,562 people at the end of 2024, the sixth largest city in Israel.[^wikipedia-ashdod]",
+        "Its port is the largest in Israel.[^wikipedia-ashdod] On the shore southwest of the city lies Ashdod-Yam, Ashdod on the sea, a separate harbor town for most of its history.[^wikipedia-ashdod]"
+      ],
+      "size": [
+        "The Bible gives no size for Ashdod. Joshua speaks of “Ashdod, with its towns and villages” (Joshua 15:47), and Amos of its “citadels” (Amos 3:9), so it was a city with lands and villages around it.",
+        "On the mound, the first fortified city of about 1600 BC covered roughly 8 hectares on the high ground, with a lower town below it.[^wikipedia-tel-ashdod] Much later, in 1596, the village of Isdud on the site had 75 households, about 413 people.[^wikipedia-tel-ashdod]"
+      ],
+      "setting": [
+        "Ashdod lay on the coastal plain a little inland from the sea, with two harbors, at Tel Mor and at Ashdod-Yam.[^wikipedia-tel-ashdod] The valley of Nahal Lakhish linked it with Lachish, 35 km inland, about two days by donkey caravan.[^wikipedia-tel-ashdod]",
+        "It stood on the great road between Egypt and Syria. An Arab geographer of the 800s listed it as a postal station between Ramla and Gaza, and under the Mamluks Isdud was a key village on the road from Cairo to Damascus.[^wikipedia-tel-ashdod]"
+      ],
+      "rulers": [
+        "Bronze Age: a Canaanite town, under Egyptian rule in the Late Bronze Age, when an Egyptian governor's residence stood on the mound.[^wikipedia-tel-ashdod] From the early 1100s BC: a Philistine city with its own ruler, one of “the five Philistine rulers of Gaza, Ashdod, Ashkelon, Gath, and Ekron” (Joshua 13:3). In the 700s BC Uzziah of Judah “tore down the walls of Gath, Jabneh, and Ashdod” (2 Chronicles 26:6).",
+        "Assyria then took control. After a revolt in 713 BC Ashdod's king Azuri was replaced, and when the people put a noble named Yamani on the throne, Assyria defeated him in 711 BC and destroyed the city.[^wikipedia-sargon-ii] Isaiah records the year “the chief commander, sent by Sargon king of Assyria, came to Ashdod and attacked and captured it” (Isaiah 20:1). Herodotus says the pharaoh Psamtik I besieged Ashdod for twenty-nine years.[^wikipedia-psamtik-i] Nebuchadnezzar took it in 605 BC.[^wikipedia-tel-ashdod]",
+        "Persian rule followed, then Alexander in 332 BC.[^wikipedia-tel-ashdod] Jonathan Maccabeus took the city in 147 BC and destroyed its temple of Dagon, and it became part of the Hasmonean kingdom.[^wikipedia-tel-ashdod][^wikipedia-ashdod] Pompey added it to the Roman province of Syria in 63 BC. Herod the Great received it in 30 BC and left it to his sister Salome.[^wikipedia-ashdod] Byzantine rule gave way to Muslim rule in the 600s AD.[^wikipedia-tel-ashdod]"
+      ],
+      "history": [
+        "A farming village stood here before 3000 BC. The first real town came in the 1600s BC, and about 1600 BC it was walled. It burned in about 1470 or 1450 BC, a fire the excavators blame on Thutmose III of Egypt.[^wikipedia-tel-ashdod] After a long Egyptian period it was destroyed at the end of the Late Bronze Age, and in the early 1100s BC the Philistines held it.[^wikipedia-tel-ashdod]",
+        "Ashdod was destroyed again about 950 BC and not rebuilt for more than a century.[^wikipedia-tel-ashdod] Under Greek rule it was called Azotus, and the Roman general Gabinius helped rebuild it in 55 BC.[^wikipedia-tel-ashdod] In the 500s AD the Madaba Map showed both Azotus and Azotus by the sea, and a bishop of Azotus attended the Council of Chalcedon. The city did well until the 600s AD and then shrank to a village.[^wikipedia-tel-ashdod][^wikipedia-ashdod]",
+        "The village of Isdud stood on the site into the 1900s and had 3,240 people at the 1931 census.[^wikipedia-tel-ashdod] Egyptian forces held it from May 1948. When they withdrew in October, most of its people fled, and about 300 who stayed were driven south by the Israeli army.[^wikipedia-tel-ashdod][^wikipedia-ashdod]"
+      ],
+      "events": [
+        "Joshua's wars left some of the Anakim “only in Gaza, Gath, and Ashdod” (Joshua 11:22). Ashdod was listed in Judah's share of the land, “with its towns and villages” (Joshua 15:47), though Joshua counts the Philistine cities among “the land that remains” (Joshua 13:2-3).",
+        "The Philistines beat Israel and took the ark, then carried it “into the temple of Dagon, and set it beside his statue” (1 Samuel 5:2). The next morning Dagon had fallen on his face before the ark. They set him up again, and the morning after he had fallen again, “with his head and his hands broken off and lying on the threshold” (1 Samuel 5:3-4).",
+        "The LORD's hand was “heavy on the people of Ashdod,” afflicting them with tumors (1 Samuel 5:6). The men of Ashdod said, “The ark of the God of Israel must not stay here with us” (1 Samuel 5:7), and it was sent on to Gath. When it went home, one gold tumor went with it for Ashdod (1 Samuel 6:17).",
+        "Amos spoke against the city: “I will cut off the ruler of Ashdod” (Amos 1:8). In the year Sargon's commander took Ashdod, Isaiah walked “naked and barefoot” as a sign that Assyria would lead away the captives of Egypt and Cush, the powers the coastland trusted (Isaiah 20:1-6). Zephaniah warned, “Ashdod will be driven out at noon” (Zephaniah 2:4), and Zechariah said, “A mixed race will occupy Ashdod” (Zechariah 9:6).",
+        "After the exile the Ashdodites joined Sanballat and Tobiah in anger at the rebuilding of Jerusalem's walls (Nehemiah 4:7). Nehemiah found Jews who had married women from Ashdod, and half their children “spoke the language of Ashdod” but “could not speak the language of Judah” (Nehemiah 13:23-24).",
+        "After Philip baptized the Ethiopian official, he “appeared at Azotus and traveled through that region, preaching the gospel in all the towns until he came to Caesarea” (Acts 8:40)."
+      ],
+      "people": [
+        "The Bible names no one from Ashdod. Its people appear as a crowd: the men who sent the ark away (1 Samuel 5:7), “the priests of Dagon” (1 Samuel 5:5), the Ashdodites who opposed Nehemiah (Nehemiah 4:7) and the women Nehemiah's people married (Nehemiah 13:23).",
+        "Assyrian records name two of its kings, Azuri, who rebelled and was removed, and Yamani, who was put on the throne by the people and fled to Egypt in 711 BC. The pharaoh Shebitku handed him back to Assyria in 707 BC.[^wikipedia-sargon-ii] Philip the evangelist passed through (Acts 8:40), and a Heraclius of Azotus sat at the Council of Chalcedon.[^wikipedia-tel-ashdod]"
+      ],
+      "stood": [
+        "The Bible names the temple of Dagon, with a statue and a threshold that “the priests of Dagon and all who enter the temple of Dagon in Ashdod do not step on” (1 Samuel 5:5). It also speaks of the city's walls (2 Chronicles 26:6) and its citadels (Amos 3:9).",
+        "On the mound, the diggers found a mudbrick gate with two entryways on a stone base from about 1600 BC, an Egyptian governor's residence from the Late Bronze Age and a six-chambered gate from the Iron Age, recently uncovered again.[^wikipedia-tel-ashdod] Dagon's temple has not been found.",
+        "On the shore at Ashdod-Yam stands Minat al-Qal'a, a fort built by the Umayyad caliph Abd al-Malik and rebuilt by the Fatimids and the Crusaders.[^wikipedia-ashdod]"
+      ],
+      "daily-life": [
+        "Ashdod lived by farming and trade. Its harbors and the road along the coast brought in goods from abroad, and Late Bronze Age layers hold pottery from the Greek world and Cyprus.[^wikipedia-tel-ashdod] The first Philistines made their own version of Mycenaean Greek pottery in one color, found at Ashdod and Ekron; it later grew into the red and black Philistine Bichrome ware.[^wikipedia-philistine-bichrome-ware]",
+        "Its people had their own speech. Nehemiah's complaint about “the language of Ashdod” (Nehemiah 13:24) may by then mean a form of Aramaic.[^wikipedia-philistines] At home and in shrines, Philistines used small clay figures of a goddess seated on a chair, sometimes called Ashdoda.[^wikipedia-philistines]"
+      ],
+      "archaeology": [
+        "Tel Ashdod was dug in nine seasons from 1962 to 1972, led at first by David Noel Freedman of Pittsburgh Theological Seminary with Moshe Dothan, then by Dothan alone.[^wikipedia-tel-ashdod] They traced the city from an early village through the Canaanite, Egyptian and Philistine towns to the Greek and later layers.[^wikipedia-tel-ashdod]",
+        "The earliest Philistine level holds locally made pottery in the Mycenaean Greek style.[^wikipedia-tel-ashdod]"
+      ],
+      "visiting": [
+        "Tel Ashdod is open to the public, with remains of the village of Isdud and older ruins on the mound.[^wikipedia-tel-ashdod] In the city, the Corinne Mamane Museum of Philistine Culture, reopened in 2014, is given over to the Philistines and shows pottery from the dig.[^wikipedia-ashdod][^wikipedia-tel-ashdod] The fort at Ashdod-Yam stands on the beach to the southwest.[^wikipedia-ashdod]"
+      ]
+    },
+    "hover": {
+      "today": "Tel Ashdod, near modern Ashdod",
+      "events": "The ark and Dagon's fall"
+    },
+    "eras": {
+      "patriarchs": "A walled Canaanite town",
+      "exodus": "Under Egyptian rule",
+      "conquest-judges": "Anakim left; a Philistine city",
+      "kingdom": "The ark beside Dagon",
+      "divided-kingdom": "Uzziah, then Sargon's army",
+      "exile": "Taken by Nebuchadnezzar",
+      "return": "The language of Ashdod",
+      "jesus": "Azotus, a Greek-named town",
+      "early-church": "Philip preaches at Azotus",
+      "after-the-bible": "Tel Ashdod and modern Ashdod"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "228,562",
+          "label": "people in modern Ashdod, end of 2024",
+          "source": "wikipedia-ashdod"
+        },
+        {
+          "value": "1956",
+          "label": "modern Ashdod founded",
+          "source": "wikipedia-ashdod"
+        }
+      ],
+      "size": [
+        {
+          "value": "~8 ha",
+          "label": "the walled upper city, about 1600 BC",
+          "source": "wikipedia-tel-ashdod"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "29 years",
+          "label": "Psamtik I's siege, says Herodotus",
+          "source": "wikipedia-psamtik-i"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "9",
+          "label": "seasons of digging, 1962–1972",
+          "source": "wikipedia-tel-ashdod"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "look-closer",
+        "text": "The writer of 1 Samuel ties a custom to the story: because Dagon's head and hands lay on the threshold, the priests and everyone entering his temple at Ashdod “do not step on the threshold,” and do so “to this day” (1 Samuel 5:4-5).[^wikipedia-dagon]"
+      },
+      "rulers": {
+        "kind": "did-you-know",
+        "text": "Herodotus says the pharaoh Psamtik I besieged Ashdod for twenty-nine years. No one is sure when the siege took place, and the figure comes from Herodotus alone.[^wikipedia-psamtik-i]"
+      },
+      "stood": {
+        "kind": "in-dispute",
+        "text": "Pictures of Dagon as half man, half fish go back to medieval readers who heard dag, fish, in his name. Most scholars now think the link is false and that the name meant something else, perhaps grain.[^wikipedia-dagon]"
+      }
+    }
+  }
 }

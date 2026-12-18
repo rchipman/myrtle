@@ -8,8 +8,9 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "דְּבוֹרָה",
-    "translit": "Devorah"
+    "text": "דְּבוֹרָה",
+    "translit": "Devorah",
+    "meaning": "bee"
   },
   "placeholder": "prophetess",
   "summary": "A prophetess who judged Israel under a palm tree in the hill country of Ephraim. She sent Barak to fight Sisera, and the song in Judges 5 is sung in her name.",
@@ -17,23 +18,181 @@
     {
       "text": "Deborah, a prophetess and the wife of Lappidoth, was judging Israel and sat under the Palm of Deborah between Ramah and Bethel.",
       "certainty": "scripture",
-      "refs": ["Judg 4:4-5"]
+      "refs": ["Judg 4:4-5"],
+      "section": "role"
     },
     {
       "text": "She called herself a mother in Israel.",
       "certainty": "scripture",
-      "refs": ["Judg 5:7"]
+      "refs": ["Judg 5:7"],
+      "section": "words"
     },
     {
       "text": "She is the only woman judge named in the Hebrew Bible. Her name means bee.",
       "certainty": "consensus",
-      "sources": ["wikipedia-deborah"]
+      "sources": ["wikipedia-deborah"],
+      "section": "family"
+    },
+    {
+      "text": "She summoned Barak to march on Mount Tabor, went with him when he would not go alone, and told him the LORD would sell Sisera into the hand of a woman.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:6-10"],
+      "section": "story"
+    },
+    {
+      "text": "After the victory over Sisera, the land had rest for forty years.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:31"],
+      "section": "end"
+    },
+    {
+      "text": "What does “wife of Lappidoth” mean?",
+      "certainty": "debated",
+      "refs": ["Judg 4:4"],
+      "sources": ["wikipedia-deborah", "talmud-megillah-14a"],
+      "positions": [
+        {
+          "label": "A husband's name",
+          "text": "Many scholars and most translations take Lappidoth as the name of her husband.",
+          "sources": ["wikipedia-deborah"]
+        },
+        {
+          "label": "A woman of torches",
+          "text": "Lappid can mean torch or lightning, so Johanna van Wijk-Bos and others read the phrase as calling her a fiery woman. The Talmud says she made wicks for the sanctuary.",
+          "sources": ["wikipedia-deborah", "talmud-megillah-14a"]
+        }
+      ],
+      "section": "family"
+    },
+    {
+      "text": "When was the Song of Deborah written?",
+      "certainty": "debated",
+      "refs": ["Judg 5:1-31"],
+      "sources": ["wikipedia-deborah", "wikipedia-song-of-deborah"],
+      "positions": [
+        {
+          "label": "Among the oldest Hebrew poems",
+          "text": "Michael Coogan dates it perhaps to the 12th century BC, and Frank Moore Cross, David Noel Freedman, Ronald Hendel and Jan Joosten also place it very early.",
+          "sources": ["wikipedia-deborah"]
+        },
+        {
+          "label": "Later",
+          "text": "Israel Finkelstein ties it to the early 10th century BC, and others, among them S. Frolov, place it as late as the 7th to 5th centuries BC.",
+          "sources": ["wikipedia-deborah"]
+        }
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "The Talmud names Deborah among seven prophetesses, but also calls her haughty for sending for Barak instead of going to him.",
+      "certainty": "tradition",
+      "sources": ["talmud-megillah-14a", "talmud-megillah-14b"],
+      "section": "character"
+    },
+    {
+      "text": "A grave near Kedesh in Naphtali is shown as Deborah's, or as Barak's.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-deborah"],
+      "section": "end"
     }
   ],
   "tags": {
     "passages": ["Judg 4:1-5:31"],
     "people": ["barak", "jael", "sisera"],
-    "places": ["mount-tabor", "bethel"]
+    "places": ["mount-tabor", "bethel", "ramah", "kishon", "hazor", "megiddo"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Deborah was a prophetess who judged Israel from under a palm tree in the hill country of Ephraim. When Jabin, a Canaanite king, had oppressed Israel for twenty years, she called Barak to lead the tribes against Jabin's commander Sisera, and went with him. Sisera's army was routed at the River Kishon, and Sisera was killed by a woman, Jael. Judges 5 gives the victory song of Deborah and Barak, one of the oldest poems in the Bible.[^wikipedia-deborah]"
+      ],
+      "when-where": [
+        "Deborah's story comes in the time of the judges, after Ehud died (Judges 4:1). Israel had no king, and the tribes lived in the hills while Canaanite cities held the plains. Scholars place her anywhere from the 12th to the 11th century BC: William Albright put her in the second half of the 12th, A. D. H. Mayes in the second half of the 11th.[^wikipedia-deborah]",
+        "She sat “under the Palm of Deborah between Ramah and Bethel in the hill country of Ephraim” (Judges 4:5), north of Jerusalem. The battle was fought far to the north, between Mount Tabor and the River Kishon in the Jezreel Valley, “at Taanach by the waters of Megiddo” (Judges 5:19)."
+      ],
+      "family": [
+        "Judges calls her “the wife of Lappidoth” (Judges 4:4). Most read Lappidoth as her husband's name, but the Hebrew word can mean torches, and some read the phrase as “woman of fire.”[^wikipedia-deborah] Nothing else is said of him, and no children are named.",
+        "Her name means bee, as Josephus already noted.[^wikipedia-deborah][^josephus-antiquities-5] She is not the Deborah who nursed Rebekah and was buried under an oak below Bethel (Genesis 35:8), though both are remembered near Bethel."
+      ],
+      "role": [
+        "Deborah was both “a prophetess” and a judge (Judges 4:4). Most judges in the book are war leaders. Deborah is the one shown hearing cases: “the Israelites would go up to her for judgment” (Judges 4:5). She is the only woman among the judges.[^wikipedia-deborah]",
+        "As a prophetess she spoke for God. She did not lead the army herself, but she gave the order to fight, named the place, and told Barak when to move (Judges 4:6-7, 14)."
+      ],
+      "story": [
+        "The LORD gave Israel into the hand of “Jabin king of Canaan, who reigned in Hazor,” whose commander Sisera had “nine hundred chariots of iron” (Judges 4:2-3). Joshua had already burned Hazor and killed a king named Jabin (Joshua 11:10-11), and the Bible does not explain the second Jabin.[^wikipedia-jabin]",
+        "Deborah summoned Barak son of Abinoam from Kedesh in Naphtali and gave him the LORD's command to take ten thousand men of Naphtali and Zebulun to Mount Tabor (Judges 4:6). Barak answered, “If you will go with me, I will go; but if you will not go with me, I will not go” (Judges 4:8). She went, but warned him that “the LORD will be selling Sisera into the hand of a woman” (Judges 4:9).",
+        "When Sisera brought his chariots to the Kishon, Deborah told Barak that this was the day (Judges 4:13-14). Barak came down the mountain and Sisera's army was routed. The song says the stars fought from heaven and “the River Kishon swept them away” (Judges 5:20-21). Josephus pictures a storm of rain and hail driving into the Canaanites' faces.[^josephus-antiquities-5]",
+        "Sisera fled on foot to the tent of Jael, the wife of Heber the Kenite, and she killed him while he slept (Judges 4:17, 21). So the honor went to a woman, as Deborah had said. Israel pressed on against Jabin “until they destroyed him” (Judges 4:24)."
+      ],
+      "words": [
+        "Her words to Barak are short and sure: “Arise, for this is the day that the LORD has delivered Sisera into your hand. Has not the LORD gone before you?” (Judges 4:14).",
+        "In the song she speaks of herself: “Life in the villages ceased; it ended in Israel, until I, Deborah, arose, a mother in Israel” (Judges 5:7). The song ends, “So may all Your enemies perish, O LORD! But may those who love You shine like the sun at its brightest” (Judges 5:31)."
+      ],
+      "character": [
+        "Deborah comes across as calm and certain. She does not argue with Barak's terms; she goes, and tells him what it will cost him. Her song praises the tribes who came, mocks those who stayed home, and blesses Jael (Judges 5:14-18, 24).",
+        "Later readers have judged her in different ways. The Talmud lists her among seven prophetesses, yet one rabbi calls her haughty because she sent for Barak instead of going to him.[^talmud-megillah-14a][^talmud-megillah-14b] Susan Niditch notes that the song celebrates two women at once, Deborah and Jael.[^wikipedia-deborah]"
+      ],
+      "allies-rivals": [
+        "Her partner was Barak, who led the army and sang the song with her (Judges 5:1). Jael finished the battle. Zebulun and Naphtali “risked their lives,” and Ephraim, Benjamin, Machir and Issachar came too (Judges 5:14-15, 18).",
+        "Her enemies were Jabin and his commander Sisera. The song also names the tribes that held back: Reuben debated, Gilead stayed beyond the Jordan, Dan by its ships, Asher at the coast (Judges 5:15-17). The town of Meroz is cursed for not coming at all (Judges 5:23)."
+      ],
+      "end": [
+        "The Bible does not tell how or when Deborah died. Her story closes with the line “the land had rest for forty years” (Judges 5:31). Josephus says she and Barak died about the same time.[^josephus-antiquities-5]",
+        "A later Jewish chronology, Seder Olam Rabbah, has her judging forty years until her death. A grave near Kedesh in Naphtali is shown as hers, or as Barak's.[^wikipedia-deborah]"
+      ],
+      "later": [
+        "Strangely, later lists of Israel's deliverers name Barak, not Deborah (1 Samuel 12:11; Hebrews 11:32). The Bible names few other prophetesses: Miriam, Huldah and Anna among them (Exodus 15:20; 2 Kings 22:14; Luke 2:36).",
+        "Her song is a window on early Israel. It names ten tribes and groups, praises some and shames others, and never mentions Judah or Simeon (Judges 5:14-18). It pictures the LORD marching out from Seir and Edom to fight (Judges 5:4)."
+      ],
+      "outside": [
+        "No text outside the Bible names Deborah. Hazor, the city of Jabin, has a layer from about 1200 BC destroyed by a great fire, but whether it has anything to do with Joshua or Deborah is not settled.[^wikipedia-deborah][^wikipedia-jabin]",
+        "The age of the Song of Deborah is disputed. Some put it in the 12th century BC, among the earliest Hebrew poetry, and others centuries later.[^wikipedia-deborah] Josephus retells the story in his Antiquities, and gives Barak's name the meaning lightning.[^josephus-antiquities-5]"
+      ],
+      "art": [
+        "Handel's oratorio “Deborah,” with words by Samuel Humphreys, was first performed at the King's Theatre in London on 17 March 1733.[^wikipedia-deborah-handel]",
+        "Gustave Doré drew “Deborah Praises Jael” for his 1865 Bible, Salomon de Bray painted Jael, Deborah and Barak about 1630, and James Tissot painted “Deborah Beneath the Palm Tree” about 1896 to 1902.[^wikipedia-deborah]"
+      ],
+      "questions": [
+        "Barak would not go without Deborah. Was that weakness, or wisdom?",
+        "Deborah's song blesses Jael and mocks the tribes that stayed home. What does that say about what she valued?",
+        "Why might later lists of Israel's deliverers name Barak and leave Deborah out?"
+      ]
+    },
+    "hover": {
+      "role": "Prophetess and judge of Israel",
+      "when-where": "Ephraim's hills, time of the judges",
+      "story": "Sent Barak to fight Sisera"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "7",
+          "label": "prophetesses the Talmud names, Deborah one",
+          "source": "talmud-megillah-14a"
+        }
+      ],
+      "art": [
+        {
+          "value": "1733",
+          "label": "Handel's “Deborah” first sung",
+          "source": "wikipedia-deborah-handel"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was Lappidoth her husband? The word can mean torches, so some read “a woman of fire.” The Talmud says she made wicks for the sanctuary.[^wikipedia-deborah][^talmud-megillah-14a]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "Deborah told Barak the honor would go to a woman. Readers expect her to be that woman, but it turns out to be Jael (Judges 4:9, 21). Michael Coogan reads a death at a woman's hand as a sign the victory was the LORD's.[^wikipedia-deborah]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Song of Deborah, with the Song of the Sea in Exodus 15, is often called one of the oldest poems in the Hebrew Bible.[^wikipedia-deborah]"
+      }
+    }
+  }
 }

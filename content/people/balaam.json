@@ -16,33 +16,197 @@
     {
       "text": "Balak king of Moab sent for Balaam son of Beor to curse Israel.",
       "certainty": "scripture",
-      "refs": ["Num 22:4-6"]
+      "refs": ["Num 22:4-6"],
+      "section": "story"
     },
     {
       "text": "Balaam's donkey saw the angel of the LORD and spoke to him.",
       "certainty": "scripture",
-      "refs": ["Num 22:22-30"]
+      "refs": ["Num 22:22-30"],
+      "section": "story"
     },
     {
       "text": "Balaam blessed Israel instead of cursing it and foretold a star coming from Jacob.",
       "certainty": "scripture",
-      "refs": ["Num 24:10", "Num 24:17"]
+      "refs": ["Num 24:10", "Num 24:17"],
+      "section": "words"
     },
     {
       "text": "Balaam was killed with the kings of Midian, and Numbers blames his advice for Israel's sin at Peor.",
       "certainty": "scripture",
-      "refs": ["Num 31:8", "Num 31:16"]
+      "refs": ["Num 31:8", "Num 31:16"],
+      "section": "end"
     },
     {
       "text": "A plaster inscription found in 1967 at Deir Alla, in Jordan, tells of visions of Balaam son of Beor, a seer of the gods.",
       "certainty": "consensus",
-      "sources": ["wikipedia-deir-alla-inscription"]
+      "sources": ["wikipedia-deir-alla-inscription"],
+      "section": "outside"
+    },
+    {
+      "text": "Later books remember him as a man who loved gain and taught Balak to trip Israel up.",
+      "certainty": "scripture",
+      "refs": ["2Pet 2:15-16", "Jude 1:11", "Rev 2:14"],
+      "section": "later"
+    },
+    {
+      "text": "Was Balaam a true prophet or a villain?",
+      "certainty": "debated",
+      "refs": ["Num 22:18", "Num 31:16"],
+      "sources": ["wikipedia-balaam"],
+      "positions": [
+        {
+          "label": "A faithful seer made a villain later",
+          "text": "Alexander Rofé finds the oldest traditions wholly positive about Balaam, and John Van Seters traces how later writers turned a faithful prophet into a villain.",
+          "sources": ["wikipedia-balaam"]
+        },
+        {
+          "label": "One man, read whole",
+          "text": "Josephus called him the best prophet of his day but too weak to resist temptation, and many readers take Numbers 31:16 as showing what he was all along.",
+          "sources": ["wikipedia-balaam"]
+        }
+      ],
+      "section": "character"
+    },
+    {
+      "text": "Was the talking donkey always part of the story?",
+      "certainty": "debated",
+      "refs": ["Num 22:20-22"],
+      "sources": ["wikipedia-balaam"],
+      "positions": [
+        {
+          "label": "A later fable",
+          "text": "Jonathan Robker argues the donkey episode is a fable added later, which would explain why God is angry at a journey He has just allowed.",
+          "sources": ["wikipedia-balaam"]
+        },
+        {
+          "label": "Part of the whole",
+          "text": "Others read the scene as part of one story, a seer who claims to see visions but cannot see what his donkey sees.",
+          "sources": ["wikipedia-balaam"]
+        }
+      ],
+      "section": "story"
+    },
+    {
+      "text": "Muslim commentators link Balaam, called Bal'am son of Ba'ura, to the man in Quran 7:175-176 who was given God's signs and turned from them.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-balaam"],
+      "section": "outside"
+    },
+    {
+      "text": "His words over Israel's tents open the Ma Tovu prayer, said on entering a synagogue.",
+      "certainty": "consensus",
+      "refs": ["Num 24:5"],
+      "sources": ["wikipedia-ma-tovu"],
+      "section": "later"
     }
   ],
   "tags": {
     "passages": ["Num 22:1-24:25", "Num 31:8-16", "2Pet 2:15-16", "Rev 2:14"],
-    "places": ["moab"]
+    "people": ["balak", "moses", "phinehas"],
+    "places": ["moab", "midian", "shittim"]
   },
   "status": "draft",
-  "portrait": "sketch-balaam"
+  "portrait": "sketch-balaam",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Balaam son of Beor was a seer from the far north, famous enough that the king of Moab paid to have him curse Israel. On the way his donkey saw an angel he could not see, and spoke to him. On the hilltops above Israel's camp he opened his mouth to curse three times and blessed instead, and he foretold a star rising out of Jacob. Numbers later blames him for Israel's sin at Peor, and the New Testament remembers him as a prophet who loved money.[^wikipedia-balaam]"
+      ],
+      "when-where": [
+        "Balaam's story comes at the end of Israel's forty years in the wilderness. Israel had camped “in the plains of Moab near the Jordan, across from Jericho” (Numbers 22:1). The Bible names no pharaoh or outside king for these years, so dates depend on how the exodus is dated.[^wikipedia-the-exodus]",
+        "His home was “Pethor, which is by the Euphrates” (Numbers 22:5), in “Aram-naharaim” (Deuteronomy 23:4), the land between the rivers in what is now northern Syria and southeastern Turkey. Pethor is usually matched with Pitru, an ancient town in that region.[^wikipedia-balaam] Balak brought him south to the heights over the Moabite plains: Bamoth-baal, the top of Pisgah, and the top of Peor (Numbers 22:41; 23:14, 28)."
+      ],
+      "family": [
+        "The Bible names only his father, Beor (Numbers 22:5). No wife or children are given. He traveled with “his two servants” (Numbers 22:22).",
+        "The meaning of his name is unclear. Later rabbis made puns on it, reading it as “without a people” or “one who ruined a people.”[^wikipedia-balaam]"
+      ],
+      "role": [
+        "Balaam was a professional seer. Balak's elders came “with the fees for divination in hand” (Numbers 22:7), and Joshua calls him “the diviner Balaam son of Beor” (Joshua 13:22). Balak's belief about him explains the whole story: “those you bless are blessed, and those you curse are cursed” (Numbers 22:6).",
+        "Yet in Numbers he speaks with the LORD by name and says he can only pass on what he is given. The Talmud counts him among seven prophets of the nations, and one midrash says he stood among them as Moses stood in Israel.[^wikipedia-balaam]"
+      ],
+      "story": [
+        "Balak son of Zippor, king of Moab, was frightened by Israel's numbers and sent for Balaam (Numbers 22:2-6). God told Balaam, “Do not go with them. You are not to curse this people, for they are blessed” (Numbers 22:12). Balak sent grander princes and promised great honor. This time God let Balaam go, on condition that he do only what he was told (Numbers 22:15-20).",
+        "On the road “God's anger was kindled because Balaam was going along” (Numbers 22:22). The angel of the LORD stood in the way with a drawn sword. The donkey saw him and turned aside three times, and three times Balaam beat her. Then the LORD opened her mouth: “What have I done to you that you have beaten me these three times?” (Numbers 22:28). When Balaam's own eyes were opened, he fell facedown and said, “I have sinned” (Numbers 22:31, 34).",
+        "Balak took him to three high places. At each, seven altars were built and a bull and a ram offered on each one (Numbers 23:1-2, 14, 29-30). Each time Balaam spoke a blessing. Balak cried, “I brought you here to curse my enemies, and behold, you have only blessed them!” (Numbers 23:11), then begged him at least to say nothing at all (Numbers 23:25).",
+        "After the third blessing Balak struck his hands together in anger and sent him off without his reward (Numbers 24:10-11). Balaam answered with more oracles, about a coming ruler and about Moab, Edom, Amalek and the Kenites. Then “Balaam arose and returned to his homeland” (Numbers 24:25)."
+      ],
+      "words": [
+        "His refrain is that he cannot go beyond God's word: “If Balak were to give me his house full of silver and gold, I could not do anything small or great to go beyond the command of the LORD my God” (Numbers 22:18). And: “How can I curse those whom God has not cursed?” (Numbers 23:8).",
+        "Some of his lines became famous. “Let me die the death of the righteous; let my end be like theirs!” (Numbers 23:10). “God is not a man, that He should lie” (Numbers 23:19). “How lovely are your tents, O Jacob, your dwellings, O Israel!” (Numbers 24:5).",
+        "His fourth oracle looks far ahead: “I see him, but not now; I behold him, but not near. A star will come forth from Jacob, and a scepter will arise from Israel” (Numbers 24:17)."
+      ],
+      "character": [
+        "Balaam is hard to pin down. He keeps saying he will speak only God's word, and he does. But he also keeps going up to new altars for a man who wants Israel cursed, and only at the third place “he did not seek omens as on previous occasions” (Numbers 24:1).",
+        "The donkey scene makes him look foolish: the famous seer cannot see what his animal sees. Scholars differ on whether Numbers once told a story of a faithful prophet that later writers darkened, or one story of a gifted man with a weak heart.[^wikipedia-balaam]"
+      ],
+      "allies-rivals": [
+        "His patron was Balak, who wanted Israel cursed and grew angrier at each blessing (Numbers 23:11, 25; 24:10). The elders of Moab and Midian carried Balak's messages (Numbers 22:7).",
+        "His opponent on the road was the angel of the LORD, who told him, “your way is perverse before me” (Numbers 22:32). His donkey, beaten three times, saved his life: the angel said he would have killed Balaam and let her live (Numbers 22:33)."
+      ],
+      "end": [
+        "Balaam went home after his oracles (Numbers 24:25). Yet the next chapter tells of Israel at Shittim joining in the worship of Baal of Peor with the women of Moab (Numbers 25:1-3). Numbers 31 says this came “through the counsel of Balaam” (Numbers 31:16).",
+        "When Israel made war on Midian, with Phinehas the priest going with the army, Balaam was among those killed: “They also killed Balaam son of Beor with the sword” (Numbers 31:6, 8). The Talmud adds that he died at thirty-three, a later tradition.[^wikipedia-balaam]"
+      ],
+      "later": [
+        "The rest of the Old Testament remembers that God would not listen to him. Deuteronomy says “the LORD your God turned the curse into a blessing for you” (Deuteronomy 23:5), and Joshua, Nehemiah and Micah retell it (Joshua 24:9-10; Nehemiah 13:2; Micah 6:5).",
+        "In the New Testament he is a warning. 2 Peter speaks of “the way of Balaam son of Beor, who loved the wages of wickedness,” rebuked by a donkey “that spoke with a man’s voice” (2 Peter 2:15-16). Jude speaks of “the error of Balaam” (Jude 1:11), and Revelation of “the teaching of Balaam” (Revelation 2:14).",
+        "His star oracle had a long life. The War Scroll from Qumran applies it to the coming Messiah, and the leader of the second Jewish revolt against Rome was called Bar Kokhba, “son of a star.” Christians linked it to the star of Bethlehem.[^wikipedia-star-prophecy][^wikipedia-simon-bar-kokhba] His words “How lovely are your tents” open the Ma Tovu, a prayer said on entering a synagogue.[^wikipedia-ma-tovu]"
+      ],
+      "outside": [
+        "Balaam is one of the few Bible figures named in an ancient text found outside it. In 1967, excavators at Deir Alla in the Jordan Valley found ink writing on fallen wall plaster, in 119 pieces. It tells of “Balaam son of Beor,” a “seer of the gods,” who weeps after gods warn him by night of a coming darkness. It dates from about the 9th or 8th century BC and is kept in the Jordan Archaeological Museum in Amman.[^wikipedia-deir-alla-inscription]",
+        "That Balaam speaks for several gods, not for the LORD alone. Still, the inscription shows that a seer of that name was remembered east of the Jordan in the time of Israel's kings.[^wikipedia-deir-alla-inscription][^wikipedia-balaam]",
+        "Josephus calls him the best prophet of his time, and Philo calls him a great diviner. Muslim commentators link him to the Quran's man who was given God's signs and turned away from them (Surah 7:175-176), and call him Bal'am son of Ba'ura.[^wikipedia-balaam]"
+      ],
+      "art": [
+        "The donkey and the angel drew artists for centuries. Rembrandt painted “Balaam and the Ass” in 1626, in his Leiden years, after a 1622 painting by his teacher Pieter Lastman. Rembrandt's is now in the Musée Cognacq-Jay in Paris.[^wikipedia-balaam-and-the-ass-rembrandt]",
+        "The Nuremberg Chronicle of 1493 has a woodcut of the scene, and John Linnell painted “The Prophet Balaam and the Angel” in 1859.[^wikipedia-balaam]"
+      ],
+      "questions": [
+        "God told Balaam not to go, then let him go, then was angry that he went. What changed?",
+        "Why might the Bible let a donkey see what a famous seer could not?",
+        "Balaam spoke only blessings over Israel, yet later books call him greedy. Can both be true of one man?"
+      ]
+    },
+    "hover": {
+      "role": "Seer hired to curse Israel",
+      "when-where": "Moab, end of the wilderness years",
+      "story": "His donkey spoke; he blessed Israel"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "7",
+          "label": "oracles in Numbers 23 and 24",
+          "source": "wikipedia-balaam"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1967",
+          "label": "the Deir Alla inscription found",
+          "source": "wikipedia-deir-alla-inscription"
+        },
+        {
+          "value": "119",
+          "label": "pieces of inked plaster",
+          "source": "wikipedia-deir-alla-inscription"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Balaam is a seer, but his donkey sees the angel first, three times. Only when the LORD opens his eyes does he see what she saw (Numbers 22:31).[^wikipedia-balaam]"
+      },
+      "character": {
+        "kind": "in-dispute",
+        "text": "Hero or villain? Numbers 22 to 24 lets Balaam speak only God's words, but Numbers 31 blames him for Peor. Some scholars think the darker picture was added later; others read one man throughout.[^wikipedia-balaam]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "A wall text from Deir Alla in Jordan, written centuries before Christ, names “Balaam son of Beor” as a seer who saw the gods by night.[^wikipedia-deir-alla-inscription]"
+      }
+    }
+  }
 }

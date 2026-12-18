@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "חַנָּה",
+    "text": "חַנָּה",
     "translit": "Ḥannah"
   },
   "aliases": [],
@@ -17,33 +17,200 @@
     {
       "text": "Hannah had no children, and her rival Peninnah taunted her.",
       "certainty": "scripture",
-      "refs": ["1Sam 1:2-6"]
+      "refs": ["1Sam 1:2-6"],
+      "section": "family"
     },
     {
       "text": "She vowed that if the LORD gave her a son, she would give him to the LORD.",
       "certainty": "scripture",
-      "refs": ["1Sam 1:11"]
+      "refs": ["1Sam 1:11"],
+      "section": "story"
     },
     {
       "text": "Eli thought she was drunk, then blessed her.",
       "certainty": "scripture",
-      "refs": ["1Sam 1:13-17"]
+      "refs": ["1Sam 1:13-17"],
+      "section": "story"
     },
     {
       "text": "After Samuel, she had three more sons and two daughters.",
       "certainty": "scripture",
-      "refs": ["1Sam 2:21"]
+      "refs": ["1Sam 2:21"],
+      "section": "family"
     },
     {
       "text": "Her song in 1 Samuel 2 is close to the song of Mary in Luke 1, the Magnificat.",
       "certainty": "consensus",
-      "sources": ["wikipedia-song-of-hannah"]
+      "sources": ["wikipedia-song-of-hannah"],
+      "section": "later"
+    },
+    {
+      "text": "Once Samuel was weaned, Hannah brought him to Eli at Shiloh and gave him to the LORD for as long as he lived.",
+      "certainty": "scripture",
+      "refs": ["1Sam 1:24-28"],
+      "section": "story"
+    },
+    {
+      "text": "Each year she made Samuel a little robe and brought it to him at the yearly sacrifice.",
+      "certainty": "scripture",
+      "refs": ["1Sam 2:19"],
+      "section": "character"
+    },
+    {
+      "text": "The Babylonian Talmud draws rules for prayer from Hannah, and counts her among the seven prophetesses of Israel.",
+      "certainty": "tradition",
+      "sources": ["talmud-berakhot-31a-b", "talmud-megillah-14a"],
+      "section": "later"
+    },
+    {
+      "text": "Does the explanation of Samuel's name fit Saul better?",
+      "certainty": "debated",
+      "refs": ["1Sam 1:20", "1Sam 1:27-28"],
+      "sources": [
+        "wikipedia-hannah",
+        "cook-britannica-1911-samuel",
+        "cambridge-bible-1-samuel-1"
+      ],
+      "section": "words",
+      "positions": [
+        {
+          "label": "Once about Saul",
+          "text": "Hannah's words keep using the Hebrew root for ask, sh-'-l, which is the root of Saul's name. Some critics, such as Stanley Cook, suggested the birth story first belonged to Saul. Nadav Na'aman links the root instead to Shiloh.",
+          "sources": ["wikipedia-hannah", "cook-britannica-1911-samuel"]
+        },
+        {
+          "label": "A play on words",
+          "text": "Others read Hannah's words as wordplay on the name, not a definition of it. The Cambridge Bible and Keil and Delitzsch take Samuel to mean something like heard of God.",
+          "sources": ["cambridge-bible-1-samuel-1", "keil-delitzsch-1-samuel-1"]
+        }
+      ]
+    },
+    {
+      "text": "Is the song in 1 Samuel 2 Hannah's own?",
+      "certainty": "debated",
+      "refs": ["1Sam 2:1-10"],
+      "sources": ["cambridge-bible-1-samuel-2", "wikipedia-song-of-hannah"],
+      "section": "words",
+      "positions": [
+        {
+          "label": "A later poem",
+          "text": "Critics noted by A. F. Kirkpatrick argued that the song does not fit Hannah's situation and, with its mention of the LORD's king, must come from after Israel had kings. Some suggested an old victory song was put in her mouth.",
+          "sources": ["cambridge-bible-1-samuel-2"]
+        },
+        {
+          "label": "Hannah's prayer",
+          "text": "Kirkpatrick answered that Israel already looked for a king, and that Hannah's own rescue is one example of the way God lifts the humble, which the song widens out to the whole world.",
+          "sources": ["cambridge-bible-1-samuel-2", "wikipedia-song-of-hannah"]
+        }
+      ]
+    },
+    {
+      "text": "The Eastern Orthodox Church remembers Hannah on 9 December, and she is honored as a patron of women who long for children.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hannah"],
+      "section": "end"
     }
   ],
   "tags": {
     "passages": ["1Sam 1:1-2:21"],
-    "people": ["elkanah", "samuel", "eli"],
-    "places": ["shiloh", "ramah"]
+    "people": ["elkanah", "samuel", "eli", "mary-mother-of-jesus"],
+    "places": ["shiloh", "ramah"],
+    "themes": ["faith", "hope", "promise"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Hannah was a woman of Ephraim who could not have children. Year after year at Shiloh she bore the taunts of her husband's other wife, until she poured out her grief to the LORD and vowed to give him a son if he gave her one. Her son was Samuel, the prophet who would anoint Israel's first two kings. She brought him to the house of the LORD as a small boy and sang a song of praise that Mary's song in Luke echoes.[^wikipedia-hannah][^wikipedia-song-of-hannah]"
+      ],
+      "when-where": [
+        "Hannah lived at the end of the time of the judges, before Israel had a king. Eli was priest at Shiloh, and his sons Hophni and Phinehas served there with him (1 Samuel 1:3).",
+        "Her home was Ramah, short for Ramathaim-zophim, in the hill country of Ephraim (1 Samuel 1:1, 19). Each year the family went up to Shiloh, where the ark of God was kept, to worship and sacrifice (1 Samuel 1:3; 3:3)."
+      ],
+      "family": [
+        "Hannah was one of two wives of Elkanah, a man of Ephraim. The other wife, Peninnah, had sons and daughters, “but Hannah had none” (1 Samuel 1:2). Peninnah, called “her rival,” taunted her “until she wept and would not eat” (1 Samuel 1:6-7).",
+        "Elkanah loved Hannah. At the sacrifice he gave her a double portion, and he tried to comfort her: “Am I not better to you than ten sons?” (1 Samuel 1:5, 8). Her first son was Samuel. After him, “she conceived and gave birth to three sons and two daughters” (1 Samuel 2:21).",
+        "Her name means favor or grace.[^wikipedia-hannah]"
+      ],
+      "role": [
+        "Hannah held no office. She is remembered as a mother and as a woman of prayer. Her vow shaped Samuel's whole life: he was given to the LORD, and “no razor shall ever touch his head” (1 Samuel 1:11). The Bible does not call him a Nazirite, but the vow is like the Nazirite's, made for life and made by his mother.[^wikipedia-nazirite]",
+        "In Jewish tradition she is also counted a prophetess, one of seven the Talmud names alongside Sarah, Miriam, Deborah, Abigail, Huldah and Esther.[^talmud-megillah-14a]"
+      ],
+      "story": [
+        "One year at Shiloh, after the meal, Hannah stood up and prayed “in her bitter distress” (1 Samuel 1:10). She vowed that if the LORD would give her a son, she would dedicate him to the LORD all the days of his life (1 Samuel 1:11).",
+        "She prayed silently. Her lips moved but no sound came, and Eli, watching her, thought she was drunk. “How long will you be drunk?” he asked. She told him she had “poured out my soul before the LORD.” Eli sent her off in peace with a blessing, and “her face was no longer downcast” (1 Samuel 1:12-18).",
+        "Back at home in Ramah, “the LORD remembered her,” and she bore a son. She named him Samuel, “Because I have asked for him from the LORD” (1 Samuel 1:19-20). She stayed home until he was weaned, then took him to Shiloh with a bull, flour and wine, and handed him to Eli: “I prayed for this boy” (1 Samuel 1:24-27).",
+        "There she prayed the song of 1 Samuel 2:1-10, and the family went home without the boy (1 Samuel 2:11). Each year she brought him a little robe she had made, and Eli blessed her and Elkanah. She went on to have five more children (1 Samuel 2:19-21)."
+      ],
+      "words": [
+        "Hannah's first words to Eli explain her silent prayer: “I am a woman troubled in spirit. I have not had any wine or strong drink, but I have poured out my soul before the LORD” (1 Samuel 1:15).",
+        "Her song begins, “My heart rejoices in the LORD” (1 Samuel 2:1). It praises a God who turns things upside down: “The barren woman gives birth to seven, but she who has many sons pines away” (1 Samuel 2:5). “He raises the poor from the dust and lifts the needy from the ash heap” (1 Samuel 2:8). It ends with the LORD giving power “to His king” and exalting “the horn of His anointed” (1 Samuel 2:10), before Israel had any king.",
+        "Some critics have thought the song a later poem placed in her mouth, because of that mention of a king. Others answer that Israel already hoped for one.[^cambridge-bible-1-samuel-2]"
+      ],
+      "character": [
+        "Hannah carried her sorrow for years without striking back at Peninnah. She took it to the LORD instead, with tears and in honesty. When Eli wrongly accused her, she answered him plainly and with respect (1 Samuel 1:15-16).",
+        "She also kept her word. Under the law of vows a husband could cancel his wife's vow, and a vow could be bought back with money, but Elkanah let her vow stand and she kept it (Numbers 30:10-13; Leviticus 27:2-8; 1 Samuel 1:23).[^wikipedia-hannah] The little robe she brought Samuel each year shows a mother who gave her son away but kept loving him (1 Samuel 2:19)."
+      ],
+      "allies-rivals": [
+        "Her husband Elkanah loved and backed her. He told her to do what she thought best about the boy: “Only may the LORD confirm His word” (1 Samuel 1:23). Eli first misjudged her, then blessed her twice (1 Samuel 1:17; 2:20).",
+        "Her rival was Peninnah, Elkanah's other wife, who “would provoke her viciously to taunt her” (1 Samuel 1:6). Peninnah never speaks in the story, and Hannah never answers her."
+      ],
+      "end": [
+        "The Bible does not tell how Hannah's life ended. She is last seen raising her five younger children while Samuel “grew up in the presence of the LORD” (1 Samuel 2:21). She is not named again anywhere in the Bible.[^wikipedia-hannah]",
+        "The Eastern Orthodox Church remembers her on 9 December. Women who hope for children have long turned to her as their patron.[^wikipedia-hannah]"
+      ],
+      "later": [
+        "Mary's song in Luke 1, the Magnificat, sounds much like Hannah's. Both praise God who lifts the humble and brings down the proud, and fills the hungry (Luke 1:52-53; 1 Samuel 2:5-8). Many think Luke drew on Hannah's song.[^wikipedia-song-of-hannah][^wikipedia-magnificat]",
+        "Jewish tradition holds Hannah up as a model of prayer. The Talmud learns from her to pray with the heart, moving the lips without raising the voice.[^talmud-berakhot-31a-b] Her story is read in synagogues on Rosh Hashanah, the Jewish New Year.[^wikipedia-hannah] Her song is also one of the Old Testament canticles of the Catholic Breviary.[^wikipedia-song-of-hannah]"
+      ],
+      "outside": [
+        "No record outside the Bible names Hannah. The questions about her are about the text itself.",
+        "Some critical scholars note that her words about asking, from the Hebrew root sh-'-l, sound more like the name Saul than Samuel, and suggest the story first belonged to Saul. Others read it as wordplay.[^wikipedia-hannah][^cambridge-bible-1-samuel-1] Early English Protestants, who prized private prayer, held her up as an example.[^wikipedia-hannah]"
+      ],
+      "art": [
+        "Gerbrand van den Eeckhout painted Hannah presenting Samuel to Eli in about 1665. Matteo Giovanetti painted her among the prophets in a fresco of 1353, Julius Schnorr von Carolsfeld drew her praying in 1860, and William Wailes put her, Samuel and Eli in a stained-glass window at Ambleside in England.[^wikipedia-hannah]",
+        "She is also the heroine of novels, among them Eve Etzioni-Halevy's The Song of Hannah.[^wikipedia-hannah]"
+      ],
+      "questions": [
+        "Why do you think Hannah never answered Peninnah?",
+        "What does Eli's mistake teach about judging someone who is grieving?",
+        "How could Hannah give away the son she had prayed for?"
+      ]
+    },
+    "hover": {
+      "role": "Mother of Samuel, woman of prayer",
+      "when-where": "Ramah and Shiloh, before the kings",
+      "story": "Prayed for a son and gave him back"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "6",
+          "label": "children: Samuel, three more sons, two daughters",
+          "source": "wikipedia-hannah"
+        }
+      ],
+      "end": [
+        {
+          "value": "9 December",
+          "label": "her day in the Eastern Orthodox Church",
+          "source": "wikipedia-hannah"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "The Talmud counts Hannah among Israel's seven prophetesses. Its proof is the line in her song, “my horn is exalted in the LORD.”[^talmud-megillah-14a]"
+      },
+      "words": {
+        "kind": "in-dispute",
+        "text": "Is the song Hannah's own? It ends by praising God's king before Israel had one, and some critics think it is a later poem. Kirkpatrick and others answer that Israel already hoped for a king.[^cambridge-bible-1-samuel-2]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Set Hannah's song (1 Samuel 2:1-10) beside Mary's (Luke 1:46-55). Both rejoice, both lift the humble and bring down the proud, and both fill the hungry.[^wikipedia-song-of-hannah]"
+      }
+    }
+  }
 }

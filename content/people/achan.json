@@ -2,7 +2,7 @@
   "kind": "person",
   "id": "achan",
   "name": "Achan",
-  "aliases": [],
+  "aliases": ["Achar"],
   "say": {
     "respell": "AY-kan"
   },
@@ -17,33 +17,206 @@
     {
       "text": "Achan son of Carmi took some of what was devoted to destruction.",
       "certainty": "scripture",
-      "refs": ["Josh 7:1"]
+      "refs": ["Josh 7:1"],
+      "section": "story"
     },
     {
       "text": "He confessed to taking a cloak from Shinar, silver and a bar of gold.",
       "certainty": "scripture",
-      "refs": ["Josh 7:20-21"]
+      "refs": ["Josh 7:20-21"],
+      "section": "words"
     },
     {
       "text": "All Israel stoned him in the Valley of Achor.",
       "certainty": "scripture",
-      "refs": ["Josh 7:24-26"]
+      "refs": ["Josh 7:24-26"],
+      "section": "end"
     },
     {
       "text": "Chronicles calls him Achar, the one who brought trouble on Israel.",
       "certainty": "scripture",
-      "refs": ["1Chr 2:7"]
+      "refs": ["1Chr 2:7"],
+      "section": "family"
     },
     {
       "text": "His story explains the name of the Valley of Achor, which means trouble.",
       "certainty": "consensus",
-      "sources": ["wikipedia-achan"]
+      "sources": ["wikipedia-achan"],
+      "section": "later"
+    },
+    {
+      "text": "Did Achan's sons and daughters die with him?",
+      "certainty": "debated",
+      "refs": ["Josh 7:24-25", "Deut 24:16"],
+      "sources": ["wikipedia-achan"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "They died too",
+          "text": "Joshua 7 brings his children to the valley and says the others were stoned and burned. The Talmud, as Rashi reads it, holds that they knew of the theft and kept silent.",
+          "sources": ["wikipedia-achan"]
+        },
+        {
+          "label": "Only Achan",
+          "text": "Rashi and Gersonides held that the children were brought only to watch and that the animals, not the family, were stoned, in keeping with Deuteronomy 24:16.",
+          "sources": ["wikipedia-achan"]
+        }
+      ]
+    },
+    {
+      "text": "Do Jericho and Ai fit a conquest in Joshua's day?",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-ai-canaan",
+        "wikipedia-fall-of-jericho",
+        "livingston-bethel-ai-1970"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Not at et-Tell",
+          "text": "Et-Tell, the usual site of Ai, lay empty from about 2400 BC until an Iron Age village. Martin Noth read the story as an explanation of an old ruin, and William Albright thought it came from nearby Bethel.",
+          "sources": ["wikipedia-ai-canaan"]
+        },
+        {
+          "label": "Ai stood elsewhere",
+          "text": "David Livingston and others who read Joshua as history argue that Bethel and Ai have been placed at the wrong sites, so the empty mound proves nothing.",
+          "sources": ["livingston-bethel-ai-1970"]
+        }
+      ]
+    },
+    {
+      "text": "Where was the Valley of Achor?",
+      "certainty": "debated",
+      "refs": ["Josh 7:24-26", "Josh 15:7"],
+      "sources": ["wikipedia-achor"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "North of Jericho",
+          "text": "Eusebius and Jerome placed it north of Jericho, which fits Joshua 7's road between Jericho and Ai.",
+          "sources": ["wikipedia-achor"]
+        },
+        {
+          "label": "South of Jericho",
+          "text": "Joshua 15:7 makes it part of Judah's northern border, so others look south, at Wadi Qelt or the Buqei'a plain above Qumran.",
+          "sources": ["wikipedia-achor"]
+        }
+      ]
+    },
+    {
+      "text": "The Mishnah holds that Achan's confession atoned for him: troubled in this world, he would not be troubled in the world to come.",
+      "certainty": "tradition",
+      "sources": ["mishnah-sanhedrin-6-2", "wikipedia-achan"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["Josh 7:1-26", "Josh 22:20"],
-    "people": ["joshua"],
-    "places": ["ai", "achor-valley", "jericho"]
+    "passages": [
+      "Josh 6:17-19",
+      "Josh 7:1-26",
+      "Josh 22:20",
+      "1Chr 2:7",
+      "Hos 2:15"
+    ],
+    "people": ["joshua", "rahab"],
+    "places": ["ai", "achor-valley", "jericho"],
+    "themes": ["sin", "covenant", "hope"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Achan was an Israelite of the tribe of Judah. When Jericho fell, he secretly kept a fine cloak, silver and gold that had been devoted to God. Israel then lost its first battle at Ai. Picked out by lot, he confessed, and he was stoned in the Valley of Achor, a name that means trouble. His story is a warning about hidden sin that harms a whole people.[^wikipedia-achan][^wikipedia-achor]"
+      ],
+      "when-where": [
+        "The story is set just after Israel crossed the Jordan. The camp lay near Jericho, and Ai stood in the hills to the west, “near Beth-aven to the east of Bethel” (Joshua 7:2).",
+        "The Valley of Achor was near Jericho, but just where is unsure. Joshua 7 seems to put it on the way toward Ai, while Joshua 15:7 makes it part of Judah's border to the south.[^wikipedia-achor]"
+      ],
+      "family": [
+        "Joshua traces him with care: “Achan son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah” (Joshua 7:1). Zerah was one of the twin sons of Judah and Tamar (Genesis 38:30). Chronicles lists a Zimri among Zerah's sons where Joshua has Zabdi, and calls Achan himself Achar (1 Chronicles 2:6-7).[^wikipedia-achan]",
+        "He had sons and daughters, oxen, donkeys, sheep and a tent (Joshua 7:24). None of their names are given."
+      ],
+      "role": [
+        "Achan held no office. He was an ordinary man of Judah, and that is the point: one man's private act brought defeat on all Israel. God tells Joshua, “Israel has sinned” (Joshua 7:11), though one man took the goods.",
+        "Jericho had been put under the ban, in Hebrew herem. Everything in it was devoted to God, either destroyed or, for the metals, given to the LORD's treasury (Joshua 6:17-19). Anyone who took any of it would be “set apart for destruction” and bring disaster on the camp (Joshua 6:18).[^wikipedia-herem]"
+      ],
+      "story": [
+        "Before Jericho fell, Joshua warned Israel to keep away from the devoted things (Joshua 6:18). Achan took some anyway, and “the anger of the LORD burned against the Israelites” (Joshua 7:1).",
+        "Spies told Joshua that Ai was small and two or three thousand men would be enough. About three thousand went up, fled, and lost about thirty-six men, and “the hearts of the people melted and became like water” (Joshua 7:3-5).",
+        "Joshua tore his clothes and lay facedown before the ark until evening (Joshua 7:6). The LORD told him to stand up: Israel had taken devoted things and hidden them among its own goods (Joshua 7:10-11).",
+        "The next morning the people came forward tribe by tribe, then clan, family and man, until Achan was taken (Joshua 7:16-18). Joshua urged him to “give glory to the LORD” and confess (Joshua 7:19). Achan told everything, and messengers ran to his tent and found the goods buried there (Joshua 7:20-22).",
+        "Joshua and all Israel brought Achan to the Valley of Achor with the goods, his children, his animals and his tent, and stoned him to death. The text says they then stoned the others and burned them (Joshua 7:24-25). Over him they raised a heap of stones, and the LORD's anger turned away (Joshua 7:26). Israel then took Ai, and this time God let them keep the plunder (Joshua 8:1-2)."
+      ],
+      "words": [
+        "His confession is his only speech: “It is true,” he said, “I have sinned against the LORD, the God of Israel” (Joshua 7:20). Then: “When I saw among the spoils a beautiful cloak from Shinar, two hundred shekels of silver, and a bar of gold weighing fifty shekels, I coveted them and took them” (Joshua 7:21).",
+        "Joshua's reply plays on a word: “Why have you brought this trouble upon us?” he asked. “Today the LORD will bring trouble upon you!” (Joshua 7:25). The Hebrew for trouble sounds like Achor, and like Achar, the name Chronicles gives him.[^wikipedia-achan]"
+      ],
+      "character": [
+        "Achan is drawn in a few strokes. He saw, coveted, took and hid, then said nothing while the army fell at Ai and the lots came closer. Only when he was caught did he speak. When he did, he held nothing back, and Joshua spoke to him gently, calling him “My son” (Joshua 7:19).",
+        "The cloak came from Shinar, the old name for Babylonia (Genesis 11:2), so it was a costly foreign piece.[^wikipedia-achan]"
+      ],
+      "allies-rivals": [
+        "Achan stands alone. No one is said to have helped him, though the goods lay buried inside his family's tent (Joshua 7:21). Against him stood Joshua, who led the search, and the whole people, who carried out the sentence (Joshua 7:25).",
+        "The book sets him beside Rahab. She was a Canaanite of Jericho who hid the spies and was spared with her household; he was a man of Judah who was destroyed with his (Joshua 6:25; 7:24)."
+      ],
+      "end": [
+        "Achan was stoned in the Valley of Achor, and the heap of stones over him “remains to this day,” the book says (Joshua 7:26). Whether his family died with him is debated.[^wikipedia-achan]",
+        "His name stayed tied to that day. Chronicles remembers him as Achar, “who brought trouble upon Israel” (1 Chronicles 2:7). Joshua 22 cites him as proof that one man's sin can bring wrath on all: “it was not only Achan who perished because of his sin” (Joshua 22:20)."
+      ],
+      "later": [
+        "The prophets turned the valley's name around. Hosea promised to “make the Valley of Achor into a gateway of hope” (Hosea 2:15), and Isaiah saw it becoming “a resting place for herds” (Isaiah 65:10).",
+        "The rabbis made Achan a model of repentance. The Mishnah reads Joshua's “today” to mean that he was troubled in this world but not in the world to come, because his confession atoned for him. It uses his words as the pattern for the confession made before an execution.[^mishnah-sanhedrin-6-2][^wikipedia-achan]",
+        "Other rabbinic stories say he was found out through the stones of the high priest's breastplate, and that the thirty-six men lost at Ai were members of the high court.[^wikipedia-achan]",
+        "Scholars often compare his story with that of Ananias and Sapphira, who kept back part of the price of their land, lied about it and died (Acts 5:1-10).[^wikipedia-ananias-and-sapphira]"
+      ],
+      "outside": [
+        "No record outside the Bible mentions Achan. The questions are about the places. Et-Tell, the usual site of Ai, was a walled city in the Early Bronze Age, then lay empty from about 2400 BC until a small village was built there in Iron Age I. On that site there was no city for Joshua to take.[^wikipedia-ai-canaan]",
+        "The name Ai means the ruin. Martin Noth read the story as an explanation of an old heap; William Albright thought it had moved from nearby Bethel. Others who read Joshua as history look for Ai at another site.[^wikipedia-ai-canaan][^livingston-bethel-ai-1970]"
+      ],
+      "art": [
+        "Gustave Doré engraved the stoning of Achan for his illustrated Bible.[^wikipedia-achan]"
+      ],
+      "questions": [
+        "God says “Israel has sinned” when one man took the goods. How can one person's act belong to a whole people?",
+        "What do you make of his family being brought to the valley with him?",
+        "How does Hosea's “gateway of hope” change the meaning of the Valley of Achor?"
+      ]
+    },
+    "hover": {
+      "role": "Man of Judah who kept the loot",
+      "when-where": "Jericho and Ai, the conquest",
+      "story": "Took what was devoted to God"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "about 36",
+          "label": "men killed in the first attack on Ai",
+          "source": "wikipedia-achan"
+        }
+      ],
+      "outside": [
+        {
+          "value": "about 2400 BC",
+          "label": "when et-Tell, likely Ai, was left empty",
+          "source": "wikipedia-ai-canaan"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Joshua 7 does not say how Achan was picked out, only that the LORD selected tribe, clan, family and man. Later tradition said it was done with lots or the high priest's stones.[^wikipedia-cleromancy][^wikipedia-achan]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "The Valley of Achor means valley of trouble. Hosea and Isaiah both promised it would one day be a place of hope and rest.[^wikipedia-achor]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was there a city at Ai to take? Et-Tell, its usual site, lay empty in Joshua's era. Some call the story an explanation of a ruin; others think Ai stood elsewhere.[^wikipedia-ai-canaan][^livingston-bethel-ai-1970]"
+      }
+    }
+  }
 }

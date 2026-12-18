@@ -7,38 +7,194 @@
   },
   "original": {
     "lang": "greek",
-    "text": "Καϊάφας",
+    "text": "Καϊάφας",
     "translit": "Kaiaphas"
   },
-  "aliases": [],
+  "aliases": ["Joseph Caiaphas"],
   "placeholder": "priest-first-century",
-  "summary": "The high priest in the year Jesus died, son-in-law of Annas. He advised that it was better for one man to die for the people.",
+  "summary": "The high priest in the year Jesus died, son-in-law of Annas. He advised that it was better for one man to die for the people, and Jesus was brought before him the night of his arrest.",
   "claims": [
     {
       "text": "Caiaphas told the council it was better that one man die for the people than that the whole nation perish.",
       "certainty": "scripture",
-      "refs": ["John 11:49-50"]
+      "refs": ["John 11:49-50"],
+      "section": "words"
     },
     {
       "text": "Jesus was taken first to Annas, the father-in-law of Caiaphas, and then to Caiaphas.",
       "certainty": "scripture",
-      "refs": ["John 18:13-14", "John 18:24"]
+      "refs": ["John 18:13-14", "John 18:24"],
+      "section": "family"
     },
     {
       "text": "Jesus was led to the house of Caiaphas, where the scribes and elders had gathered.",
       "certainty": "scripture",
-      "refs": ["Matt 26:57"]
+      "refs": ["Matt 26:57"],
+      "section": "story"
     },
     {
       "text": "Caiaphas was high priest from about AD 18 to 36, appointed by the Roman prefect Valerius Gratus.",
       "certainty": "consensus",
-      "sources": ["wikipedia-caiaphas"]
+      "sources": ["wikipedia-caiaphas"],
+      "section": "when-where"
+    },
+    {
+      "text": "Vitellius, the Roman governor of Syria, removed Caiaphas from office at a Passover visit to Jerusalem, about AD 36 or 37, and made Jonathan son of Annas high priest.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-18", "wikipedia-caiaphas"],
+      "section": "end"
+    },
+    {
+      "text": "Is the ossuary found in Jerusalem in 1990 the bone box of Caiaphas's family?",
+      "certainty": "debated",
+      "sources": ["wikipedia-caiaphas-ossuary", "wikipedia-caiaphas"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "His family's tomb",
+          "text": "James VanderKam and many others take the box inscribed Joseph son of Caiaphas as his, which would make it a rare find tied to a man named in the Gospels.",
+          "sources": ["wikipedia-caiaphas-ossuary"]
+        },
+        {
+          "label": "Not proven",
+          "text": "James Charlesworth and Helen Bond point to the odd spelling, the missing title of high priest, and a tomb plainer than a high priest's family might expect.",
+          "sources": ["wikipedia-caiaphas-ossuary", "wikipedia-caiaphas"]
+        }
+      ]
+    },
+    {
+      "text": "How closely do the Gospels' accounts of the hearing before Caiaphas follow what happened?",
+      "certainty": "debated",
+      "sources": ["wikipedia-sanhedrin-trial-of-jesus"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "Close to events",
+          "text": "Eckhard Schnabel argues that a made-up account would have had its witnesses agree, while Mark admits they did not, and notes that only the Roman governor could order an execution.",
+          "sources": ["wikipedia-sanhedrin-trial-of-jesus"]
+        },
+        {
+          "label": "Shaped by later quarrels",
+          "text": "Other scholars think the accounts reflect later conflict between church and synagogue, playing down Pilate's part and stressing the priests'.",
+          "sources": ["wikipedia-sanhedrin-trial-of-jesus"]
+        }
+      ]
+    },
+    {
+      "text": "Since at least the fourth century, pilgrims have been shown the house of Caiaphas on Mount Zion, where the Church of Saint Peter in Gallicantu now stands.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-church-of-saint-peter-in-gallicantu"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["John 11:47-53", "John 18:13-28", "Matt 26:57-68"],
-    "people": ["jesus", "pontius-pilate"],
-    "places": ["jerusalem"]
+    "passages": [
+      "John 11:47-53",
+      "John 18:13-28",
+      "Matt 26:57-68",
+      "Matt 26:3-5",
+      "Acts 4:5-22"
+    ],
+    "people": ["jesus", "pontius-pilate", "peter", "joseph-of-arimathea"],
+    "places": ["jerusalem", "jerusalem-temple"],
+    "themes": ["messiah", "providence"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Caiaphas, whose full name was Joseph Caiaphas, was high priest in Jerusalem from about AD 18 to 36, longer than any other high priest of New Testament times. He was the son-in-law of Annas. He told the council it was better for one man to die than for the nation to perish, and on the night of his arrest Jesus was brought to his house. Later he questioned Peter and John.[^wikipedia-caiaphas]"
+      ],
+      "when-where": [
+        "Caiaphas served in Jerusalem, where the high priest ran the temple and led the council called the Sanhedrin. Judea was then ruled by Roman prefects. Valerius Gratus made him high priest about AD 18, after three others had come and gone in a few years, and he stayed on through all ten years of Pontius Pilate.[^josephus-antiquities-18][^wikipedia-caiaphas]",
+        "Luke dates the start of John the Baptist's preaching to “the high priesthood of Annas and Caiaphas” (Luke 3:2). John calls Caiaphas “high priest that year” (John 11:49), meaning the year Jesus died."
+      ],
+      "family": [
+        "Josephus gives his name as Joseph, called Caiaphas.[^josephus-antiquities-18] He married a daughter of Annas, high priest from AD 6 to 15, “the father-in-law of Caiaphas” (John 18:13).[^wikipedia-caiaphas] Five of Annas's sons later held the office too, so Caiaphas belonged to the strongest priestly family of the day.[^josephus-antiquities-20]",
+        "A tomb found in 1990 held a bone box inscribed Joseph son of Caiaphas. Another box, recovered from looters in 2011, names Miriam, daughter of Yeshua, son of Caiaphas, of the priestly family of Maaziah. Whether either belongs to his family is not settled.[^wikipedia-caiaphas-ossuary]"
+      ],
+      "role": [
+        "The high priest led the temple and its priests and spoke for the Jewish people to Rome. Caiaphas held the post for about eighteen years, while those before him had lasted a year or two. Such a long term suggests he worked well with the Roman governors.[^wikipedia-caiaphas][^josephus-antiquities-18]",
+        "His father-in-law still had weight. John says Jesus was taken “first to Annas” (John 18:13), and Luke and Acts name Annas and Caiaphas together (Luke 3:2; Acts 4:6). Both may have leaned toward the Sadducees, the party of the wealthy priestly families.[^wikipedia-caiaphas]"
+      ],
+      "story": [
+        "After Jesus raised Lazarus, the chief priests and Pharisees met in council. They feared that if everyone believed in him, “the Romans will come and take away both our place and our nation” (John 11:48). Caiaphas told them that one man should die for the people, and “from that day on they plotted to kill Him” (John 11:49-53).",
+        "Two days before Passover, the chief priests and elders gathered in the courtyard of Caiaphas and agreed to arrest Jesus quietly, “not during the feast” (Matthew 26:3-5). After the arrest, Annas questioned Jesus and then sent him “still bound, to Caiaphas the high priest” (John 18:24). Matthew says the scribes and elders had gathered at his house (Matthew 26:57).",
+        "There the council looked for testimony against Jesus, but the witnesses did not agree (Matthew 26:59-60; Mark 14:56). When Jesus kept silent, Caiaphas put him under oath to say whether he was the Christ. At Jesus' answer, he tore his clothes and declared, “He has blasphemed!” The council answered, “He deserves to die” (Matthew 26:63-66).",
+        "Early in the morning they led Jesus “from Caiaphas into the Praetorium,” the Roman governor's headquarters (John 18:28). The council could not carry out a death sentence: “We are not permitted to execute anyone,” they told Pilate (John 18:31).",
+        "Some weeks later Annas, Caiaphas and others of the high priest's family questioned Peter and John after a lame man was healed (Acts 4:6-7). They threatened them and let them go (Acts 4:21). After this the Bible does not name Caiaphas again."
+      ],
+      "words": [
+        "The Bible gives Caiaphas two short speeches. To the council he said, “You know nothing at all! You do not realize that it is better for you that one man die for the people than that the whole nation perish” (John 11:49-50).",
+        "To Jesus at the hearing he said, “I charge You under oath by the living God: Tell us if You are the Christ, the Son of God” (Matthew 26:63).",
+        "John adds a twist. Caiaphas “did not say this on his own,” he writes. As high priest he was prophesying that Jesus would die for the nation, and also to gather “the scattered children of God” (John 11:51-52)."
+      ],
+      "character": [
+        "In the Gospels Caiaphas is a man of hard political sense. His worry is the nation and the temple, and he weighs one life against the risk of Rome stepping in (John 11:48-50). He wants things done quickly and quietly, with no riot at the feast (Matthew 26:5).",
+        "Historians tend to see a careful go-between who kept order for Rome and kept the temple running for eighteen years. Helen Bond's 2004 study is the fullest look at him. Whether he acted mainly to protect his people or his own place is a matter of judgment, since the sources say little about his motives.[^wikipedia-caiaphas]"
+      ],
+      "allies-rivals": [
+        "His closest ally was his father-in-law Annas (John 18:13, 24). The chief priests, scribes and elders worked with him (Matthew 26:3, 57). Pilate was his Roman partner. They held office side by side for about ten years, and Vitellius, the governor of Syria, removed both of them around the same time.[^josephus-antiquities-18][^wikipedia-pontius-pilate]",
+        "Not all the council agreed with him. Luke says Joseph of Arimathea “had not consented to their decision or action” (Luke 23:51), and earlier Nicodemus asked whether the law could “convict a man without first hearing from him” (John 7:51)."
+      ],
+      "end": [
+        "The Bible does not say what became of Caiaphas. Josephus reports that Vitellius came to Jerusalem at Passover, about AD 36 or 37, removed him, and made Jonathan son of Annas high priest. Pilate had already been sent to Rome to answer charges.[^josephus-antiquities-18][^wikipedia-caiaphas]",
+        "How and when Caiaphas died is unknown. The 1990 bone box held the remains of six people, among them a man of about sixty. If the box is his family's, the man may be Caiaphas himself. The bones were reburied on the Mount of Olives.[^wikipedia-caiaphas-ossuary]"
+      ],
+      "later": [
+        "Caiaphas's name became a byword. Dante put him among the hypocrites in the eighth circle of Hell, pinned to the ground across their path, and William Blake used his name for a traitor.[^wikipedia-caiaphas]",
+        "For centuries the Gospels' picture of the high priest was used to blame the Jewish people as a whole for Jesus' death. In 1965 the Catholic Church's declaration Nostra Aetate said that his passion cannot be charged against all the Jews then living, nor against Jews today.[^nostra-aetate][^wikipedia-jewish-deicide]",
+        "Pilgrims have long been shown his house. The Pilgrim of Bordeaux, in the fourth century, placed it on the way up Mount Zion, and the Church of Saint Peter in Gallicantu stands on one site claimed for it.[^wikipedia-church-of-saint-peter-in-gallicantu]"
+      ],
+      "outside": [
+        "Josephus names Caiaphas twice, at his appointment and at his removal, but tells nothing of the trial of Jesus.[^josephus-antiquities-18]",
+        "In 1990 workers paving a road in Jerusalem's Peace Forest found a family tomb with twelve bone boxes. The finest is inscribed twice with forms of Joseph son of Caiaphas and is now in the Israel Museum. Many scholars take it as his family's; others doubt it.[^wikipedia-caiaphas-ossuary]",
+        "Rabbinic writings mention a priestly family called Kuppai, which some link to Caiaphas, and the Mishnah's nickname hakKof, the monkey, may be a play on the name.[^wikipedia-caiaphas]"
+      ],
+      "art": [
+        "Painters showed Jesus standing before Caiaphas, often as the priest tears his robe. Antonio della Corna painted the scene about 1490 and Matthias Stom in the 1630s.[^wikipedia-caiaphas]",
+        "On screen he has been played by Rudolph Schildkraut in 1927, Anthony Quinn in 1977 and Rufus Sewell in 2015. Bulgakov's novel The Master and Margarita has him arguing with Pilate.[^wikipedia-caiaphas]"
+      ],
+      "questions": [
+        "Caiaphas feared Rome would destroy the nation. Was his reasoning wrong, or only where it led him?",
+        "John says Caiaphas prophesied without knowing it. What does it mean to speak more truly than you intend?",
+        "How can readers keep the Gospels' picture of one high priest from turning into blame on a whole people?"
+      ]
+    },
+    "hover": {
+      "role": "High priest who tried Jesus",
+      "when-where": "Jerusalem, about AD 18 to 36",
+      "story": "Said one man should die"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 18 years",
+          "label": "as high priest, about AD 18 to 36",
+          "source": "wikipedia-caiaphas"
+        }
+      ],
+      "outside": [
+        {
+          "value": "12",
+          "label": "bone boxes in the 1990 tomb",
+          "source": "wikipedia-caiaphas-ossuary"
+        }
+      ]
+    },
+    "callouts": {
+      "words": {
+        "kind": "look-closer",
+        "text": "Caiaphas meant that one man should die so Rome would leave the nation alone. John hears more in it: the high priest spoke a prophecy he did not understand, that Jesus would die to gather God's scattered children (John 11:51-52).[^wikipedia-caiaphas]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Is the 1990 bone box his? It reads Joseph son of Caiaphas, and many accept it. Others note the odd spelling, no title of high priest and a plain tomb.[^wikipedia-caiaphas-ossuary]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "On the same Passover visit that ended Caiaphas's term, Vitellius gave the high priest's robes back into Jewish keeping. Roman officials had held them between feasts.[^josephus-antiquities-18]"
+      }
+    }
+  }
 }
