@@ -16,17 +16,157 @@
     {
       "text": "Barnabas was a Levite from Cyprus.",
       "certainty": "scripture",
-      "refs": ["Acts 4:36"]
+      "refs": ["Acts 4:36"],
+      "section": "peoples"
     },
     {
       "text": "Barnabas and Saul preached across the island from Salamis to Paphos.",
       "certainty": "scripture",
-      "refs": ["Acts 13:4-6"]
+      "refs": ["Acts 13:4-6"],
+      "section": "events"
+    },
+    {
+      "text": "Believers scattered after Stephen's death reached Cyprus, and men from Cyprus and Cyrene were among the first to preach to Greeks at Antioch.",
+      "certainty": "scripture",
+      "refs": ["Acts 11:19-20"],
+      "section": "events"
+    },
+    {
+      "text": "At Paphos the proconsul Sergius Paulus believed after Paul struck the sorcerer Elymas blind for a time.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:6-12"],
+      "section": "events"
+    },
+    {
+      "text": "After parting from Paul, Barnabas took Mark and sailed for Cyprus.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:39"],
+      "section": "events"
+    },
+    {
+      "text": "Paul's later voyages passed Cyprus: south of it on the way to Tyre, and in its lee on the way to Rome.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:3", "Acts 27:4"],
+      "section": "borders"
+    },
+    {
+      "text": "Mnason, who housed Paul in Jerusalem, was a Cypriot and an early disciple.",
+      "certainty": "scripture",
+      "refs": ["Acts 21:16"],
+      "section": "peoples"
+    },
+    {
+      "text": "The prophets name Cyprus as a land across the sea, and Ezekiel says wood from its coasts decked the ships of Tyre.",
+      "certainty": "scripture",
+      "refs": ["Isa 23:1", "Isa 23:12", "Jer 2:10", "Ezek 27:6"],
+      "section": "reputation"
+    },
+    {
+      "text": "Cyprus is the third-largest island in the Mediterranean, about 240 km long, and its highest point, Mount Olympus in the Troodos Mountains, is 1,952 m.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cyprus"],
+      "section": "landscape"
+    },
+    {
+      "text": "Rome took Cyprus in 58 BC, and from 22 BC it was a province run by the Senate, governed by a proconsul.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-history-of-cyprus", "wikipedia-roman-cyprus"],
+      "section": "rulers"
+    },
+    {
+      "text": "A boundary stone found in Rome in 1887 names a Sergius among the keepers of the Tiber's banks appointed in AD 47; he may be the proconsul of Acts.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sergius-paulus"],
+      "section": "rulers"
+    },
+    {
+      "text": "Cyprus was a major source of copper from the Bronze Age, and the Latin word for copper comes from the island's name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cyprus", "wikipedia-roman-cyprus"],
+      "section": "living"
+    },
+    {
+      "text": "A Jewish revolt in 115 to 117 brought tens of thousands of deaths on Cyprus and ended with Jews expelled from the island.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-roman-cyprus", "wikipedia-kitos-war"],
+      "section": "peoples"
+    },
+    {
+      "text": "Cypriot tradition says Barnabas was martyred at Salamis, and that Archbishop Anthemios found his tomb in 478 with a copy of Matthew's Gospel.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-barnabas"],
+      "section": "towns"
+    },
+    {
+      "text": "What the Hebrew name Kittim, which the BSB often renders Cyprus, meant in each passage is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-kittim"],
+      "section": "reputation",
+      "positions": [
+        {
+          "label": "Cyprus, from Kition",
+          "text": "The name came from Kition, a city on the island's south coast, and so stood for the whole island. Josephus says the city kept the old name.",
+          "sources": ["wikipedia-kittim"]
+        },
+        {
+          "label": "The islands and the West",
+          "text": "By the time of Jeremiah and Ezekiel the “coasts” or “isles” of Kittim seem to mean the Mediterranean islands, or the seafaring West in general.",
+          "sources": ["wikipedia-kittim"]
+        },
+        {
+          "label": "Rome or Macedon",
+          "text": "Later writers used it for Greeks or Romans: the Greek Septuagint renders the Kittim of Daniel 11:30 as “Romans,” and 1 Maccabees says Alexander the Great came from the land of Kittim.",
+          "sources": ["wikipedia-kittim"]
+        }
+      ]
+    },
+    {
+      "text": "Where the name Cyprus comes from is unknown.",
+      "certainty": "debated",
+      "sources": ["wikipedia-cyprus"],
+      "section": "living",
+      "positions": [
+        {
+          "label": "A plant",
+          "text": "Some link it to the cypress tree, or to the henna plant, called kypros in Greek.",
+          "sources": ["wikipedia-cyprus"]
+        },
+        {
+          "label": "Copper",
+          "text": "Others trace it to an old word for copper or bronze, perhaps Sumerian, since the island was rich in copper ore.",
+          "sources": ["wikipedia-cyprus"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 4:36", "Acts 13:4-6"],
-    "people": ["barnabas"]
+    "passages": [
+      "Gen 10:4",
+      "Num 24:24",
+      "Isa 23:1-12",
+      "Jer 2:10",
+      "Ezek 27:6",
+      "Dan 11:30",
+      "Acts 4:36-37",
+      "Acts 11:19-20",
+      "Acts 13:4-13",
+      "Acts 15:36-39",
+      "Acts 21:3",
+      "Acts 21:16",
+      "Acts 27:4"
+    ],
+    "people": ["barnabas", "paul", "john-mark", "stephen"],
+    "places": [
+      "salamis",
+      "paphos",
+      "seleucia",
+      "antioch",
+      "perga",
+      "tyre",
+      "cilicia",
+      "myra"
+    ],
+    "themes": ["nations", "jews-and-gentiles", "discipleship"]
   },
   "location": {
     "lat": 35,
@@ -34,5 +174,116 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Cyprus is a large island in the eastern Mediterranean, south of Turkey and west of Syria. In the Bible it is the home of Barnabas, “a Levite from Cyprus” (Acts 4:36), and the first stop on Paul's first journey. Barnabas and Paul crossed it from Salamis to Paphos, where the Roman governor believed (Acts 13:4-12). For a thousand years before that it was famous for copper, and Rome had ruled it since 58 BC.[^wikipedia-cyprus][^wikipedia-history-of-cyprus]"
+      ],
+      "today": [
+        "Cyprus is still an island nation, with its capital at Nicosia, and it joined the European Union in 2004.[^wikipedia-cyprus] Since 1974 it has been divided by a United Nations buffer zone. The Republic of Cyprus holds the south, and the north is held by the Turkish Republic of Northern Cyprus, which only Turkey recognises. Britain keeps two military bases on the south coast.[^wikipedia-cyprus]",
+        "Most Greek Cypriots are Greek Orthodox, and most Turkish Cypriots are Sunni Muslims.[^wikipedia-cyprus] The Church of Cyprus has governed itself since the Council of Ephesus in 431, and it honours Barnabas as its founder and the island's patron saint.[^wikipedia-history-of-cyprus][^wikipedia-barnabas]"
+      ],
+      "landscape": [
+        "Cyprus is the third-largest island in the Mediterranean, after Sicily and Sardinia. It is about 240 km long and 100 km wide.[^wikipedia-cyprus] Two mountain ranges shape it. The Troodos Mountains cover about half the island in the south and west, and rise to Mount Olympus at 1,952 m. The narrow Kyrenia Range runs along the north coast.[^wikipedia-cyprus]",
+        "Between the two ranges lies a broad central plain, the Mesaoria.[^wikipedia-cyprus] Salamis stood on the east coast where the plain meets the sea, and Paphos near the western tip. A traveller from Salamis to Paphos, as in Acts 13:6, crossed the whole length of the island."
+      ],
+      "borders": [
+        "The sea is the only border. Turkey lies about 75 km to the north, Syria and Lebanon a little over 100 km to the east, Israel about 200 km to the southeast, and Egypt about 380 km to the south.[^wikipedia-cyprus] From Antioch, Barnabas and Paul went down to the port of Seleucia “and sailed from there to Cyprus” (Acts 13:4).",
+        "Ships between the Aegean and Syria passed close by. On his way to Jerusalem, Paul's ship came in sight of Cyprus and passed “south of it” to Tyre (Acts 21:3). On his way to Rome as a prisoner, it sailed “to the lee of Cyprus because the winds were against us” (Acts 27:4)."
+      ],
+      "peoples": [
+        "People reached Cyprus about 13,000 years ago, and farmers had settled it by about 8500 BC.[^wikipedia-cyprus] Greeks from the Aegean arrived in the late Bronze Age, with a great wave between 1100 and 1050 BC, and the island has had a mainly Greek character ever since. Phoenicians from Tyre settled at Kition in the 10th century BC.[^wikipedia-cyprus][^wikipedia-kition]",
+        "There were Jews on Cyprus in New Testament times. Barnabas, a Levite, came from there (Acts 4:36), and at Salamis there was more than one synagogue (Acts 13:5). Mnason, who housed Paul in Jerusalem, was “the Cypriot, an early disciple” (Acts 21:16). After a Jewish revolt in 115 to 117 turned bloody on the island, Rome expelled the Jews from Cyprus.[^wikipedia-roman-cyprus][^wikipedia-kitos-war]"
+      ],
+      "rulers": [
+        "In the late Bronze Age, Cyprus, or part of it, was probably the kingdom the Egyptians called Alashiya, whose king wrote letters to Pharaoh.[^wikipedia-history-of-cyprus] Later the island held several small city-kingdoms. Assyria ruled them from 708 BC, then Egypt briefly, then Persia from 545 BC. After Alexander the Great, the Ptolemies of Egypt held it.[^wikipedia-cyprus]",
+        "Rome took Cyprus in 58 BC and sent Cato to govern it.[^wikipedia-roman-cyprus] Cicero later governed it together with Cilicia. Antony gave the island back to Cleopatra, but after her defeat in 31 BC it returned to Rome, and from 22 BC it was a province run by the Senate.[^wikipedia-history-of-cyprus][^wikipedia-roman-cyprus] Its governors, from Cato on, were proconsuls, the title Acts gives Sergius Paulus (Acts 13:7).[^wikipedia-roman-cyprus][^wikipedia-sergius-paulus]"
+      ],
+      "towns": [
+        "Under Rome the island had four districts, based on Salamis, Paphos, Amathus and Lapethos.[^wikipedia-roman-cyprus] Paphos, on the west coast, was the capital. Salamis, on the east coast, was the great harbour city, and the first place Barnabas and Paul preached (Acts 13:5).[^wikipedia-roman-cyprus] Other towns included Kition, Kourion, Soli and Tamassos.[^wikipedia-roman-cyprus]",
+        "Salamis was wrecked by earthquakes in the 4th century, rebuilt as Constantia in 346, and destroyed in Arab raids after 649, never to be rebuilt.[^wikipedia-roman-cyprus][^wikipedia-cyprus] Tradition says Barnabas was stoned to death there. The Cypriot church tells how in 478 Barnabas showed Archbishop Anthemios his tomb in a dream. Anthemios found it under a carob tree, with a copy of Matthew's Gospel on the body's breast.[^wikipedia-barnabas]"
+      ],
+      "events": [
+        "The gospel reached Cyprus early. Believers scattered after Stephen's death “traveled as far as Phoenicia, Cyprus, and Antioch,” and some “men from Cyprus and Cyrene” began preaching to Greeks at Antioch (Acts 11:19-20). Later the church at Antioch sent Barnabas and Saul out. They sailed to Cyprus, with John Mark “as their helper” (Acts 13:4-5).",
+        "They preached in the synagogues of Salamis and went “through the whole island as far as Paphos” (Acts 13:6). There the proconsul Sergius Paulus, “a man of intelligence,” sent for them, but his attendant, a sorcerer named Elymas, opposed them. Paul looked at him and said he would be blind “for a time” (Acts 13:7-11). “When the proconsul saw what had happened, he believed” (Acts 13:12). From here on Acts calls Saul by the name Paul (Acts 13:9).",
+        "From Paphos they sailed to Perga, on the mainland (Acts 13:13). Later Paul and Barnabas fell out over John Mark, and “Barnabas took Mark and sailed for Cyprus” (Acts 15:39). Acts follows Paul from there and says nothing more of Barnabas's work on the island."
+      ],
+      "reputation": [
+        "To Israel's prophets, Cyprus was the edge of the known world across the sea. Jeremiah says, “Cross over to the coasts of Cyprus and take a look” (Jeremiah 2:10). Isaiah's oracle against Tyre says news of its fall came “from the land of Cyprus” (Isaiah 23:1), and Ezekiel says the wood of Tyre's ships came “from the coasts of Cyprus” (Ezekiel 27:6).",
+        "The Hebrew word behind these verses is Kittim, from Kition, the Phoenician city on the island.[^wikipedia-kittim] In time it came to mean the islands, the West, and even Rome. Where the BSB has “Ships of Kittim will come against him” (Daniel 11:30), the Greek Septuagint reads “Romans.”[^wikipedia-kittim] Greek stories made Cyprus the birthplace of the goddess Aphrodite.[^wikipedia-cyprus]"
+      ],
+      "living": [
+        "Copper made Cyprus rich. From about 1650 BC copper mined in the Troodos Mountains was traded across the Mediterranean.[^wikipedia-cyprus] The Romans called it aes Cyprium, “metal of Cyprus,” later shortened to cuprum, the root of the English word copper.[^wikipedia-cyprus] By Roman times mining had shrunk and was under the emperor's control.[^wikipedia-roman-cyprus]",
+        "Under Rome the islanders lived by wine, olive oil, grain, timber, glass, copper and shipbuilding, and the port cities traded across the Mediterranean.[^wikipedia-roman-cyprus] Earthquakes were a constant danger: one in 15 BC destroyed most of Paphos.[^wikipedia-roman-cyprus]"
+      ]
+    },
+    "hover": {
+      "today": "The island nation of Cyprus",
+      "events": "Barnabas and Paul cross it"
+    },
+    "eras": {
+      "kingdom": "Copper island of city-kings",
+      "divided-kingdom": "Assyria rules the island from 708 BC",
+      "exile": "Persia rules from 545 BC",
+      "jesus": "Roman province since 58 BC",
+      "early-church": "Barnabas and Paul cross the island",
+      "after-the-bible": "Jewish revolt and expulsion, 115–117"
+    },
+    "stats": {
+      "landscape": [
+        {
+          "value": "~240 km",
+          "label": "length of the island",
+          "source": "wikipedia-cyprus"
+        },
+        {
+          "value": "1,952 m",
+          "label": "Mount Olympus, its highest point",
+          "source": "wikipedia-cyprus"
+        }
+      ],
+      "borders": [
+        {
+          "value": "~75 km",
+          "label": "to the coast of Turkey",
+          "source": "wikipedia-cyprus"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "58 BC",
+          "label": "Rome takes Cyprus",
+          "source": "wikipedia-history-of-cyprus"
+        },
+        {
+          "value": "22 BC",
+          "label": "a province run by the Senate",
+          "source": "wikipedia-roman-cyprus"
+        }
+      ],
+      "towns": [
+        {
+          "value": "4",
+          "label": "Roman districts",
+          "source": "wikipedia-roman-cyprus"
+        }
+      ]
+    },
+    "callouts": {
+      "reputation": {
+        "kind": "in-dispute",
+        "text": "Who were the Kittim? The name began with Kition on Cyprus, and Josephus says the city kept it. But Jeremiah's and Ezekiel's “coasts” of Kittim may mean the islands in general, and later writers used Kittim for Macedonians or Romans.[^wikipedia-kittim]"
+      },
+      "rulers": {
+        "kind": "look-closer",
+        "text": "Luke gets the title right. Acts calls Sergius Paulus “the proconsul” (Acts 13:7), and Rome's governors of Cyprus held that title. A stone found in Rome in 1887 names a Sergius among the keepers of the Tiber's banks appointed in AD 47. He may have served as proconsul of Cyprus first.[^wikipedia-sergius-paulus][^wikipedia-roman-cyprus]"
+      },
+      "living": {
+        "kind": "did-you-know",
+        "text": "The English word copper comes from Cyprus. The Romans called the island's metal aes Cyprium, “metal of Cyprus,” which was shortened to cuprum.[^wikipedia-cyprus]"
+      }
+    }
+  }
 }

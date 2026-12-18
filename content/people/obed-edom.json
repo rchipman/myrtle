@@ -9,7 +9,8 @@
   "original": {
     "lang": "hebrew",
     "text": "עֹבֵד אֱדֹם",
-    "translit": "ʿOved ʾEdom"
+    "translit": "ʿOved ʾEdom",
+    "meaning": "servant of Edom"
   },
   "placeholder": "farmer",
   "summary": "The man of Gath in whose house the ark stayed three months after Uzzah died. God blessed his household, and Chronicles lists him among the Levite gatekeepers.",
@@ -17,18 +18,21 @@
     {
       "text": "The ark stayed in the house of Obed-edom for three months, and the LORD blessed his household.",
       "certainty": "scripture",
-      "refs": ["1Chr 13:13-14"]
+      "refs": ["1Chr 13:13-14"],
+      "section": "story"
     },
     {
       "text": "Obed-edom had eight sons, for God had blessed him, and the lot for the South Gate fell to him.",
       "certainty": "scripture",
-      "refs": ["1Chr 26:4-5", "1Chr 26:15"]
+      "refs": ["1Chr 26:4-5", "1Chr 26:15"],
+      "section": "family"
     },
     {
       "text": "Whether Obed-edom the Gittite was a Philistine or a Levite is debated.",
       "certainty": "debated",
       "refs": ["2Sam 6:10", "1Chr 16:38"],
       "sources": ["wikipedia-obed-edom"],
+      "section": "family",
       "positions": [
         {
           "label": "A Philistine made a Levite",
@@ -38,9 +42,40 @@
         {
           "label": "A Levite from a town called Gath",
           "text": "Others say \"Gittite\" names a town, not a people. The Levite town of Gath-rimmon belonged to the Kohathites, so he could have been a Levite all along.",
-          "sources": ["wikipedia-obed-edom"]
+          "sources": ["wikipedia-obed-edom", "ellicott-2-samuel-6"]
         }
       ]
+    },
+    {
+      "text": "When David brought the ark up, Obed-edom was named among the gatekeepers, among the Levites who led the music with lyres, and as one of the guardians of the ark.",
+      "certainty": "scripture",
+      "refs": ["1Chr 15:18", "1Chr 15:21", "1Chr 15:24"],
+      "section": "role"
+    },
+    {
+      "text": "David left Obed-edom and his sixty-eight relatives to serve before the ark, and named Obed-edom son of Jeduthun a gatekeeper.",
+      "certainty": "scripture",
+      "refs": ["1Chr 16:37-38"],
+      "section": "role"
+    },
+    {
+      "text": "When David heard that the LORD had blessed Obed-edom's house because of the ark, he went and brought the ark up from there to the City of David with rejoicing.",
+      "certainty": "scripture",
+      "refs": ["2Sam 6:12"],
+      "section": "story"
+    },
+    {
+      "text": "Ellicott's Commentary thought the name was borne by more than one Levite in David's day, since it appears in two Levite families, and that the keeper of the ark was called the Gittite to tell him apart.",
+      "certainty": "speculative",
+      "refs": ["1Chr 15:18", "1Chr 26:4"],
+      "sources": ["ellicott-2-samuel-6"],
+      "section": "family"
+    },
+    {
+      "text": "In the reign of Amaziah of Judah, the king of Israel took the gold, silver and articles found in the house of God with Obed-edom.",
+      "certainty": "scripture",
+      "refs": ["2Chr 25:23-24"],
+      "section": "later"
     }
   ],
   "tags": {
@@ -48,5 +83,79 @@
     "people": ["uzzah", "david", "jeduthun"],
     "places": ["gath", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Obed-edom was the man whose house sheltered the ark of God for three months. David left it there after Uzzah died beside it on the road to Jerusalem. The LORD blessed Obed-edom and all his household, and that news moved David to carry the ark on to his city. Chronicles also names an Obed-edom among the Levite gatekeepers and musicians, a father of eight sons, “For God had blessed Obed-edom” (1 Chronicles 26:5)."
+      ],
+      "when-where": [
+        "Obed-edom lived in the days of King David. Scholars place David in the tenth or ninth century BC, and the traditional date for him is about 1000 BC.[^wikipedia-david]",
+        "The ark had stayed for twenty years at Kiriath-jearim, in the house of Abinadab (1 Samuel 7:1-2). On the way from there to the City of David in Jerusalem, David “took it aside to the house of Obed-edom the Gittite” (2 Samuel 6:10). The Bible does not say where his house stood.",
+        "A Gittite was a man of Gath. That may mean the Philistine city, or Gath-rimmon, a town given to the Levites of the Kohath clan (Joshua 21:24-25).[^wikipedia-obed-edom][^ellicott-2-samuel-6]"
+      ],
+      "family": [
+        "Chronicles gives him eight sons, from Shemaiah the firstborn to Peullethai the eighth, and adds the reason: “For God had blessed Obed-edom” (1 Chronicles 26:4-5). His grandsons were strong, capable men who led their families, and the household counted 62 men in all (1 Chronicles 26:6-8).",
+        "Chronicles makes him a Levite, the tribe set apart to serve at the place of worship. It lists him with the gatekeepers from the Korahites, and once calls him “son of Jeduthun,” one of David's chief musicians (1 Chronicles 16:38; 26:1-4). Many scholars think Chronicles gave a Philistine a Levite family line; others think he was a Levite from Gath-rimmon all along.[^wikipedia-obed-edom]",
+        "Ellicott's Commentary thought there was more than one Obed-edom in David's day, since the name turns up in two Levite families. The keeper of the ark, it suggested, was called the Gittite to tell him apart.[^ellicott-2-samuel-6] His name means servant of Edom, an unusual name.[^ellicott-2-samuel-6]"
+      ],
+      "role": [
+        "When David brought the ark up to Jerusalem, Chronicles names Obed-edom three times over: among the gatekeepers, among the Levites who led the music on lyres, and as one of the guardians of the ark (1 Chronicles 15:18, 21, 24).",
+        "Once the ark was in its tent, he played harps and lyres in Asaph's company. He and his 68 relatives stayed to serve before the ark, and he kept the gate (1 Chronicles 16:5, 37-38). Later, when lots were cast for the gates, the South Gate fell to Obed-edom and the storehouses to his sons (1 Chronicles 26:15)."
+      ],
+      "story": [
+        "The story begins with a death. David set out to bring the ark to Jerusalem on a new cart. When the oxen stumbled, Uzzah took hold of the ark, and God struck him down (2 Samuel 6:3-7).",
+        "David was angry, then afraid. “How can the ark of the LORD ever come to me?” he asked (2 Samuel 6:9). So instead of taking it into his city, he left it at the house of Obed-edom (2 Samuel 6:10).",
+        "The ark stayed three months, “and the LORD blessed him and all his household” (2 Samuel 6:11). Chronicles adds that the blessing reached “everything he owned” (1 Chronicles 13:14).",
+        "Word reached the king that the LORD had blessed Obed-edom's house because of the ark (2 Samuel 6:12). David came back for it with rejoicing. This time the Levites carried it on their shoulders with poles, as Moses had commanded, and the procession set out “from the house of Obed-edom” (1 Chronicles 15:15, 25)."
+      ],
+      "end": [
+        "The Bible does not say how or when Obed-edom died. His family went on as gatekeepers, with 62 men counted as his descendants (1 Chronicles 26:8)."
+      ],
+      "later": [
+        "The name comes back long after David. In the reign of King Amaziah of Judah, the king of Israel broke into Jerusalem and carried off “all the articles found in the house of God with Obed-edom” (2 Chronicles 25:24). Ellicott's Commentary takes this to be a later man of the same name, who had charge of the temple's vessels.[^ellicott-2-samuel-6] The raid came about 800 to 775 BC.[^wikipedia-obed-edom]"
+      ],
+      "questions": [
+        "Why would the same ark bring death on the road and blessing in Obed-edom's house?",
+        "Was Obed-edom a Philistine who came to serve Israel's God, or a Levite all along?",
+        "What changed in David's mind during the three months the ark stayed away?"
+      ]
+    },
+    "hover": {
+      "role": "Keeper of the ark, gatekeeper",
+      "when-where": "David's day, about 1000 BC",
+      "story": "Sheltered the ark for three months"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "3 months",
+          "label": "the ark stayed in his house",
+          "source": "bsb"
+        }
+      ],
+      "family": [
+        {
+          "value": "8",
+          "label": "sons named in Chronicles",
+          "source": "bsb"
+        },
+        {
+          "value": "62",
+          "label": "men counted as his descendants",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was the Gittite a Philistine from Gath or a Levite from Gath-rimmon? Many scholars think Chronicles gave a foreigner a Levite line; others point to the Levite town of Gath-rimmon.[^wikipedia-obed-edom]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "2 Samuel says the LORD blessed Obed-edom while the ark stayed with him. Chronicles lists his eight sons and gives the reason: “For God had blessed Obed-edom” (1 Chronicles 26:5). Ellicott's Commentary reads this as pointing back to the ark's stay.[^ellicott-2-samuel-6]"
+      }
+    }
+  }
 }

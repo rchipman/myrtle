@@ -17,17 +17,119 @@
     {
       "text": "Terah's family settled in Haran, and Terah died there.",
       "certainty": "scripture",
-      "refs": ["Gen 11:31-32"]
+      "refs": ["Gen 11:31-32"],
+      "section": "events"
+    },
+    {
+      "text": "Abram was seventy-five when he left Haran for Canaan, taking the people and possessions acquired there.",
+      "certainty": "scripture",
+      "refs": ["Gen 12:4-5"],
+      "section": "events"
     },
     {
       "text": "Jacob set out for Haran and worked for his uncle Laban there.",
       "certainty": "scripture",
-      "refs": ["Gen 28:10", "Gen 29:1-30"]
+      "refs": ["Gen 28:10", "Gen 29:1-30"],
+      "section": "events"
+    },
+    {
+      "text": "Jacob served Laban twenty years: fourteen for Rachel and Leah and six for his flocks.",
+      "certainty": "scripture",
+      "refs": ["Gen 29:20", "Gen 31:38", "Gen 31:41"],
+      "section": "people"
+    },
+    {
+      "text": "Sennacherib's message to Hezekiah named Haran among the nations the kings of Assyria had destroyed.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:9-12", "Isa 37:12"],
+      "section": "rulers"
+    },
+    {
+      "text": "Ezekiel lists Haran among the places that traded with Tyre.",
+      "certainty": "scripture",
+      "refs": ["Ezek 27:23"],
+      "section": "daily-life"
+    },
+    {
+      "text": "Stephen said God appeared to Abraham in Mesopotamia before he lived in Haran, and brought him out of Haran after his father died.",
+      "certainty": "scripture",
+      "refs": ["Acts 7:2-4"],
+      "section": "events"
+    },
+    {
+      "text": "Biblical Haran is identified with Harran in Şanlıurfa Province, southeast Turkey, about 40 km southeast of Urfa.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-harran", "je-haran"],
+      "section": "today"
+    },
+    {
+      "text": "Harran was a centre of the moon god Sîn, whose temple there, the Eḫulḫul, stood by about 2000 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-harran", "je-haran"],
+      "section": "stood"
+    },
+    {
+      "text": "After Nineveh fell in 612 BC, Harran was briefly Assyria's last capital, until Babylonians and Medes took it in a siege of 610 to 609 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-harran"],
+      "section": "rulers"
+    },
+    {
+      "text": "Nabonidus, the last king of Babylon, came from Harran and restored its temple; his mother Adad-guppi served the moon god there.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-harran", "wikipedia-adad-guppi", "je-haran"],
+      "section": "people"
+    },
+    {
+      "text": "The Parthians defeated and killed the Roman general Crassus at Harran, then called Carrhae, in 53 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-harran", "je-haran"],
+      "section": "history"
+    },
+    {
+      "text": "Did Abram leave Haran before or after Terah died?",
+      "certainty": "debated",
+      "refs": ["Gen 11:26", "Gen 11:32", "Gen 12:4", "Acts 7:4"],
+      "sources": ["wikipedia-terah"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Before",
+          "text": "Read by its numbers, Genesis has Terah 70 at Abram's birth, Abram 75 when he left and Terah dying at 205, so Jewish tradition holds that Abram left well before his father died.",
+          "sources": ["wikipedia-terah"]
+        },
+        {
+          "label": "After",
+          "text": "Stephen in Acts 7:4 says Abram left after his father died, and the Samaritan Pentateuch, which gives Terah 145 years, agrees.",
+          "sources": ["wikipedia-terah"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 11:31-12:5", "Gen 28:10-31:55"],
-    "people": ["abraham", "jacob", "laban"]
+    "passages": [
+      "Gen 11:31-12:5",
+      "Gen 24:1-67",
+      "Gen 27:41-45",
+      "Gen 28:10-31:55",
+      "Josh 24:2",
+      "2Kgs 19:12",
+      "Isa 37:12",
+      "Ezek 27:23",
+      "Acts 7:2-4"
+    ],
+    "people": [
+      "abraham",
+      "sarah",
+      "rebekah",
+      "jacob",
+      "laban",
+      "rachel",
+      "leah",
+      "sennacherib",
+      "stephen"
+    ],
+    "places": ["ur", "canaan", "assyria", "babylon", "tyre"]
   },
   "location": {
     "lat": 36.864444,
@@ -35,5 +137,111 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Haran was a crossroads city in upper Mesopotamia, in what is now southeast Turkey.[^wikipedia-harran] Abram's father Terah set out from Ur for Canaan but stopped and settled there, and Abram left Haran at seventy-five at God's call (Genesis 11:31; 12:4). Jacob later fled there to his uncle Laban and stayed twenty years (Genesis 31:38). Outside the Bible it was a famous city of the moon god Sîn.[^wikipedia-harran]"
+      ],
+      "today": [
+        "Biblical Haran is the ruin field of Harran, a town and district of Şanlıurfa Province in southeast Turkey, about 40 km southeast of Urfa and about 20 km from the border crossing at Akçakale.[^wikipedia-harran] The Jewish Encyclopedia of 1906 gave the prevailing view that Haran was the Carrhae of the Romans, a day's journey southeast of Edessa (the old name of Urfa).[^je-haran]",
+        "The district counted 96,072 people in 2022. A village grew up again among the ruins from the 1840s and has been lived in all year since the mid-1900s.[^wikipedia-harran]"
+      ],
+      "size": [
+        "Harran was a real city, not a village. Under Assyria it became a provincial capital second only to Assur, and for a short time it was the empire's last capital.[^wikipedia-harran] No ancient count of its people survives.",
+        "In Genesis it was large enough to be a goal in itself: Terah set out for Canaan, but “when they arrived in Haran, they settled there” (Genesis 11:31)."
+      ],
+      "setting": [
+        "The name Ḫarrānu is usually taken to mean “journey,” “caravan” or “crossroads,” fitting a city where routes met on the plain of upper Mesopotamia.[^wikipedia-harran] It sits about 360 m above sea level, and the caliph Harun al-Rashid later had a canal dug to bring it water.[^wikipedia-harran]",
+        "Jacob's journey shows how far it was from Canaan. Leaving Laban, he “crossed the Euphrates, and headed for the hill country of Gilead” (Genesis 31:21). The Jewish Encyclopedia places Haran in Aram-naharaim and takes “Nahor's hometown” in Genesis 24:10 to be Haran.[^je-haran]"
+      ],
+      "rulers": [
+        "Tablets from Ebla, from the 2300s BC, name a queen of Harran, and the Mari archives name a king who served under Zimri-Lim in the 1700s BC.[^wikipedia-harran] Assyria took the city under Adad-nirari I, who reigned from about 1305 to 1274 BC.[^wikipedia-harran] When Sennacherib threatened Hezekiah, his message named “the gods of Gozan, Haran, and Rezeph” among those who could not save their peoples (2 Kings 19:12).",
+        "After Nineveh fell in 612 BC, the crown prince Ashur-uballit II was crowned at Harran, until Babylonians and Medes took it after a siege of 610 to 609 BC.[^wikipedia-harran] Later masters included Rome and Parthia, the early Muslim caliphs, the Mongols, the Mamluks and the Ottomans; today it belongs to Turkey.[^wikipedia-harran]"
+      ],
+      "history": [
+        "Harran was founded somewhere between about 2500 and 2000 BC, perhaps as an outpost of traders from Ur.[^wikipedia-harran] Its temple of the moon god was standing by about 2000 BC and was rebuilt by Assyrian kings and later by Nabonidus.[^wikipedia-harran]",
+        "In 53 BC the Parthians crushed a Roman army near Carrhae, as the Romans called it, and killed its general Crassus.[^wikipedia-harran][^je-haran] The emperor Caracalla was murdered nearby in AD 217 while visiting the moon god's temple. The city stayed pagan for centuries, and its people later called themselves Sabians.[^wikipedia-harran]",
+        "The Umayyad caliph Marwan II made Harran his capital from 744 to 750, and a school flourished there in the 700s. The Mongols took it about 1260, and by 1271 it was largely destroyed and abandoned, with a failing water supply part of the cause.[^wikipedia-harran]"
+      ],
+      "events": [
+        "Terah took Abram, Sarai and his grandson Lot from Ur toward Canaan. “But when they arrived in Haran, they settled there.” Terah “lived 205 years, and he died in Haran” (Genesis 11:31-32). Genesis then tells how God called Abram to leave his country and kin, promising “all the families of the earth will be blessed through you” (Genesis 12:3).",
+        "“Abram was seventy-five years old when he left Haran,” taking Sarai, Lot and “all the possessions and people they had acquired in Haran” (Genesis 12:4-5). Stephen later said God had first appeared to Abraham in Mesopotamia, “before he lived in Haran” (Acts 7:2).",
+        "A generation later Abraham's servant went to the city of Nahor in Aram-naharaim and found Rebekah at the well (Genesis 24:10-15). Then Rebekah told her son Jacob to “flee at once to my brother Laban in Haran” (Genesis 27:43). He served seven years for Rachel, “yet it seemed but a few days because of his love for her” (Genesis 29:20).",
+        "Laban gave Jacob Leah instead, and Jacob served seven more years for Rachel (Genesis 29:25-30). Eleven sons and a daughter were born to him there (Genesis 29:31-30:24). After twenty years he left with his family and flocks while Laban was away shearing sheep (Genesis 31:17-21, 38)."
+      ],
+      "people": [
+        "Terah, Abram, Sarai and Lot lived in Haran for a time, and Laban's household lived there in Jacob's day. Joshua later recalled that Terah and his people “lived beyond the Euphrates and worshiped other gods” (Joshua 24:2). Rachel and Leah, Jacob's wives, grew up there, and most of the tribes of Israel trace back to sons born in Laban's country (Genesis 29:31-30:24).",
+        "Outside the Bible, Nabonidus, the last king of Babylon, came from Harran.[^wikipedia-harran] His mother Adad-guppi served the moon god there; her own account says she cared for his shrines for 95 years and lived to see her son made king in 556 BC.[^wikipedia-adad-guppi]"
+      ],
+      "stood": [
+        "The city's pride was the Eḫulḫul, the “Temple of Rejoicing” of the moon god Sîn.[^wikipedia-harran] Babylonian inscriptions and stones of Nabonidus found in the ruins of the Great Mosque suggest the temple stood on that spot.[^wikipedia-harran]",
+        "The mosque itself was built between 744 and 750 and is called the oldest in Anatolia. Today the ruins also include a castle, stretches of the city walls, and the domed mud-brick beehive houses Harran is known for.[^wikipedia-harran]"
+      ],
+      "daily-life": [
+        "Genesis shows Haran's country as sheep country. Shepherds gathered their flocks at a covered well, and Laban's daughter Rachel “was a shepherdess” (Genesis 29:2-9). Jacob grew rich there in “large flocks, maidservants and menservants, and camels and donkeys” (Genesis 30:43), working through heat by day and frost by night (Genesis 31:40).",
+        "As a crossroads city Haran also lived by trade. Ezekiel lists Haran among the places that traded with Tyre (Ezekiel 27:23). Its people lived in beehive houses; similar domed buildings appear in Assyrian reliefs of the 600s BC.[^wikipedia-harran]"
+      ],
+      "archaeology": [
+        "Seton Lloyd, William Brice and C. J. Gadd led a three-week survey in 1950, and D. S. Rice dug at the Great Mosque in 1956 and 1959.[^wikipedia-harran] In 1906 H. Pognon found a broken stele at Harran with Adad-guppi's life story; Rice later found a second copy on the steps of the mosque's north entrance.[^wikipedia-adad-guppi]",
+        "Turkish digs from 2012 have uncovered a bathhouse, a bazaar and a perfumery, and in 2016 a reused statue of a woman with a Syriac inscription.[^wikipedia-harran]"
+      ],
+      "visiting": [
+        "Harran is an open-air museum, often visited as a day trip from Şanlıurfa. Visitors see the beehive houses, the castle, the Great Mosque and the walls, and the Harran Culture House is a restored beehive complex.[^wikipedia-harran] The ancient city went on Turkey's tentative World Heritage list in 2000. Visitor numbers fell sharply after the civil war across the nearby border began.[^wikipedia-harran]"
+      ]
+    },
+    "hover": {
+      "today": "Harran, southeast Turkey",
+      "events": "Terah's stop; Jacob's twenty years"
+    },
+    "eras": {
+      "patriarchs": "Terah settles; Jacob serves Laban",
+      "divided-kingdom": "Assyria's last capital falls",
+      "exile": "Nabonidus restores the moon temple",
+      "after-the-bible": "Carrhae; an Umayyad capital"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~40 km",
+          "label": "southeast of Şanlıurfa",
+          "source": "wikipedia-harran"
+        },
+        {
+          "value": "96,072",
+          "label": "people in Harran district, 2022",
+          "source": "wikipedia-harran"
+        }
+      ],
+      "people": [
+        {
+          "value": "104",
+          "label": "Adad-guppi's age at death, by her inscription",
+          "source": "wikipedia-adad-guppi"
+        }
+      ],
+      "stood": [
+        {
+          "value": "744–750",
+          "label": "the Great Mosque built",
+          "source": "wikipedia-harran"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Did Abram leave his father behind? Add up Genesis's numbers and Terah was still alive when Abram left, which is how Jewish tradition reads it. Stephen in Acts 7:4 says Abram left after his father died, and the Samaritan Pentateuch, which gives Terah 145 years, agrees.[^wikipedia-terah]"
+      },
+      "stood": {
+        "kind": "look-closer",
+        "text": "Abram's family moved from one moon god's city to another. Ur was “an ancient seat of lunar worship,” and Haran's great temple belonged to Sîn, the same moon god.[^je-ur][^wikipedia-harran] Joshua 24:2 remembers that Terah's household “worshiped other gods.”"
+      },
+      "rulers": {
+        "kind": "did-you-know",
+        "text": "Harran saw the end of the Assyrian Empire. After Nineveh fell, the last Assyrian king was crowned there, and when the city fell in 609 BC the empire that had carried the northern kingdom into exile was gone.[^wikipedia-harran]"
+      }
+    }
+  }
 }

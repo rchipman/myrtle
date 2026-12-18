@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "צָדוֹק",
-    "translit": "Tsadoq"
+    "translit": "Tsadoq",
+    "meaning": "righteous"
   },
   "aliases": [],
   "placeholder": "priest",
@@ -18,22 +19,244 @@
     {
       "text": "Zadok son of Ahitub was one of David's priests.",
       "certainty": "scripture",
-      "refs": ["2Sam 8:17"]
+      "refs": ["2Sam 8:17"],
+      "section": "role"
     },
     {
       "text": "When David fled from Absalom, Zadok and the Levites carried the ark, and David sent it back to the city with him.",
       "certainty": "scripture",
-      "refs": ["2Sam 15:24-29"]
+      "refs": ["2Sam 15:24-29"],
+      "section": "story"
     },
     {
       "text": "Zadok the priest anointed Solomon king.",
       "certainty": "scripture",
-      "refs": ["1Kgs 1:39"]
+      "refs": ["1Kgs 1:39"],
+      "section": "story"
+    },
+    {
+      "text": "Chronicles traces Zadok's line from Aaron through Eleazar and Phinehas.",
+      "certainty": "scripture",
+      "refs": ["1Chr 6:3-8", "1Chr 24:3", "Ezra 7:1-5"],
+      "section": "family"
+    },
+    {
+      "text": "David left Zadok and his fellow priests serving before the tabernacle at the high place in Gibeon.",
+      "certainty": "scripture",
+      "refs": ["1Chr 16:39"],
+      "section": "role"
+    },
+    {
+      "text": "While Absalom held Jerusalem, Zadok and Abiathar passed Hushai's news to David through their sons.",
+      "certainty": "scripture",
+      "refs": ["2Sam 15:35-36", "2Sam 17:15-21"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Zadok would not join Adonijah's bid for the throne, while Abiathar backed it.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:7-8"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Solomon put Zadok in Abiathar's place, and the text says this fulfilled the word against the house of Eli.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:26-27", "1Kgs 2:35"],
+      "section": "role"
+    },
+    {
+      "text": "Chronicles says Zadok was anointed as priest on the day Solomon was anointed a second time.",
+      "certainty": "scripture",
+      "refs": ["1Chr 29:22"],
+      "section": "role"
+    },
+    {
+      "text": "In Ezekiel's vision of the new temple, only the priests descended from Zadok may come near to serve the LORD.",
+      "certainty": "scripture",
+      "refs": ["Ezek 40:46", "Ezek 44:15-16"],
+      "section": "later"
+    },
+    {
+      "text": "Zadok's descendants held the high priesthood until the rise of the Hasmoneans in the 2nd century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zadok"],
+      "section": "later"
+    },
+    {
+      "text": "Where Zadok came from is debated.",
+      "certainty": "debated",
+      "refs": ["1Chr 6:3-8", "2Sam 8:17"],
+      "sources": ["wikipedia-zadok"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A son of Aaron",
+          "text": "Chronicles and Ezra trace him from Aaron's son Eleazar. Frank Moore Cross argued against the theory that he was an outsider.",
+          "sources": ["wikipedia-zadok"]
+        },
+        {
+          "label": "A priest of old Jerusalem",
+          "text": "Scholars such as H. H. Rowley held that Zadok was a priest of Jebusite Jerusalem whom David took into Israel's worship, and that his line from Aaron was added later.",
+          "sources": ["wikipedia-zadok"]
+        }
+      ]
+    },
+    {
+      "text": "Whether the Sadducees took their name from Zadok is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-sadducees", "wikipedia-zadok"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "From Zadok the priest",
+          "text": "Abraham Geiger held that the name comes from Zadok, whose priestly descendants led the party.",
+          "sources": ["wikipedia-sadducees", "wikipedia-zadok"]
+        },
+        {
+          "label": "From another Zadok, or a word",
+          "text": "A rabbinic story names a later Zadok, a pupil of Antigonus of Sokho, as founder. Others link the name to the Hebrew root for being right or just.",
+          "sources": ["wikipedia-sadducees"]
+        }
+      ]
+    },
+    {
+      "text": "Josephus took the young warrior Zadok who joined David at Hebron to be the same man as the priest.",
+      "certainty": "tradition",
+      "refs": ["1Chr 12:28"],
+      "sources": ["wikipedia-zadok"],
+      "section": "when-where"
+    },
+    {
+      "text": "Some readers see Zadok as the faithful priest promised in 1 Samuel 2:35.",
+      "certainty": "tradition",
+      "refs": ["1Sam 2:35"],
+      "sources": ["wikipedia-zadok"],
+      "section": "later"
+    },
+    {
+      "text": "A Jewish text found in Cairo in 1897, now called the Damascus Document, was first known as the Zadokite Fragments.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-damascus-document"],
+      "section": "outside"
+    },
+    {
+      "text": "Handel wrote the anthem Zadok the Priest for the coronation of George II in 1727, and it has been sung at every British coronation since.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-zadok-the-priest"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["2Sam 15:24-29", "1Kgs 1:32-40"],
-    "people": ["david", "solomon", "nathan"]
+    "passages": [
+      "2Sam 15:24-29",
+      "1Kgs 1:32-40",
+      "2Sam 17:15-21",
+      "1Kgs 2:35",
+      "Ezek 44:15-16"
+    ],
+    "people": [
+      "david",
+      "solomon",
+      "nathan",
+      "abiathar",
+      "adonijah",
+      "benaiah",
+      "hushai",
+      "absalom",
+      "eleazar",
+      "eli"
+    ],
+    "places": ["gibeon", "gihon", "jerusalem", "mount-of-olives"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Zadok was one of King David's two chief priests. When Absalom rebelled, Zadok carried the ark out of Jerusalem with David, then took it back at David's word and stayed as his ears in the city. When David was old, Zadok sided with Solomon and anointed him king at the spring of Gihon. His family held the high priesthood for centuries after him.[^wikipedia-zadok]"
+      ],
+      "when-where": [
+        "Zadok served in Jerusalem during the reigns of David and Solomon, about the 10th century BC.[^wikipedia-zadok] He also served before the tabernacle at the high place in Gibeon (1 Chronicles 16:39).",
+        "Chronicles lists “Zadok, a mighty young man of valor” among the fighters who came to David at Hebron (1 Chronicles 12:28). Josephus took him to be the same man as the priest.[^wikipedia-zadok]"
+      ],
+      "family": [
+        "His father was Ahitub (2 Samuel 8:17). Chronicles traces the line back through Phinehas to Eleazar, Aaron's son (1 Chronicles 6:3-8), and Ezra's family list runs through Zadok too (Ezra 7:2). His name means “righteous.”[^wikipedia-zadok]",
+        "His son Ahimaaz was a fast runner who carried news to David (2 Samuel 18:19-27). Chronicles makes Azariah his grandson (1 Chronicles 6:8-9), though Kings lists “Azariah son of Zadok” as Solomon's priest (1 Kings 4:2)."
+      ],
+      "role": [
+        "Zadok was a priest. For most of David's reign he shared the office with Abiathar (2 Samuel 20:25), and he helped David set the priests in their divisions (1 Chronicles 24:3).",
+        "Under Solomon he stood alone: “he appointed Zadok the priest in Abiathar’s place” (1 Kings 2:35). Chronicles says he was anointed as priest on the day Solomon was anointed a second time (1 Chronicles 29:22). He was the first high priest to serve in Solomon's temple.[^wikipedia-zadok]"
+      ],
+      "story": [
+        "When Absalom rebelled, David fled Jerusalem. Zadok came out with the Levites carrying the ark (2 Samuel 15:24). But David sent it back. If the LORD favored him, he said, “He will bring me back” (2 Samuel 15:25).",
+        "Zadok and Abiathar returned to the city (2 Samuel 15:29). Hushai, David's friend, fed them Absalom's plans, and their sons ran the news to David (2 Samuel 17:15-21). After Absalom fell, David asked the two priests to urge Judah's elders to bring him home (2 Samuel 19:11).",
+        "Years later Adonijah tried to make himself king. Zadok would not join him (1 Kings 1:8). David sent Zadok, Nathan and Benaiah to set Solomon on the king's mule and take him to Gihon. Zadok “took the horn of oil from the tabernacle and anointed Solomon” (1 Kings 1:39)."
+      ],
+      "words": [
+        "The Bible gives Zadok no words of his own. He is spoken to, not heard. David's words to him show the trust between them: “Are you not a seer? Return to the city in peace” (2 Samuel 15:27).",
+        "His one great act is a sign rather than a speech: the horn of oil, the ram's horn, and the people's cry, “Long live King Solomon!” (1 Kings 1:39)."
+      ],
+      "character": [
+        "Zadok comes across as loyal and steady. He stayed with David when the king fled, and he stayed with David's choice when Adonijah made his move (1 Kings 1:8).",
+        "He also obeyed when obeying was hard. He carried the ark out, then carried it back and stayed in a city held by the rebels, at risk to himself and his son (2 Samuel 15:29, 15:36)."
+      ],
+      "allies-rivals": [
+        "His closest partners were Nathan the prophet and Benaiah, David's commander. The three stood with Solomon together (1 Kings 1:32-38). In the rebellion he worked with Hushai, who passed him Absalom's plans (2 Samuel 17:15).",
+        "Abiathar was his fellow priest for decades, and at the end his rival. Abiathar backed Adonijah (1 Kings 1:7), and Solomon sent him home to Anathoth, which fulfilled “the word that the LORD had spoken at Shiloh” against Eli's house (1 Kings 2:27)."
+      ],
+      "end": [
+        "The Bible does not record Zadok's death. He is last named among Solomon's officials: “Zadok and Abiathar were priests” (1 Kings 4:4). His line went on serving after him."
+      ],
+      "later": [
+        "Zadok's descendants held the high priesthood until the rise of the Hasmoneans in the 2nd century BC.[^wikipedia-zadok] Ezekiel's vision of the new temple gives them alone the right to come near: “the Levitical priests, who are descended from Zadok” (Ezekiel 44:15). Some readers see Zadok as the “faithful priest” God promised to raise up in place of Eli's house (1 Samuel 2:35).[^wikipedia-zadok]",
+        "The Sadducees, the priestly party of Jesus' day, may take their name from him. Abraham Geiger argued so, but a rabbinic story names a later Zadok as founder, and the question is still open.[^wikipedia-sadducees]"
+      ],
+      "outside": [
+        "No inscription names Zadok. Where he came from is debated. Chronicles traces him to Aaron. Some scholars, such as H. H. Rowley, think he was a priest of Jerusalem before David took it, and that the family tree came later. Frank Moore Cross argued against that view.[^wikipedia-zadok]",
+        "His name lived on in Jewish writings. A text found in a Cairo storeroom in 1897, now called the Damascus Document, was first known as the Zadokite Fragments.[^wikipedia-damascus-document] Some think the Qumran community was founded by priests of his house.[^wikipedia-zadok]"
+      ],
+      "art": [
+        "Handel wrote the anthem Zadok the Priest for the coronation of George II in 1727. Its words come from the anointing of Solomon in 1 Kings 1, and it has been sung before the anointing at every British coronation since.[^wikipedia-zadok-the-priest]"
+      ],
+      "questions": [
+        "Why might David have sent the ark back to Jerusalem instead of taking it with him?",
+        "What does it cost to stay loyal in a city run by your king's enemy?",
+        "Zadok and Abiathar served together for years. What do you make of how their paths split at the end?"
+      ]
+    },
+    "hover": {
+      "role": "David's priest, who anointed Solomon",
+      "when-where": "Jerusalem, under David and Solomon",
+      "story": "Sent the ark back; anointed Solomon"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "8 verses",
+          "label": "of 1 Kings 1 name him",
+          "source": "bsb"
+        }
+      ],
+      "later": [
+        {
+          "value": "4",
+          "label": "chapters of Ezekiel name his descendants",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "Chronicles says Zadok himself was anointed. On the day Solomon was anointed a second time, the people anointed “Zadok as the priest” (1 Chronicles 29:22). He went on to be the first high priest to serve in Solomon's temple.[^wikipedia-zadok]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was Zadok a son of Aaron, as Chronicles says, or a priest of old Jerusalem whom David took into Israel's worship? Scholars have argued both ways.[^wikipedia-zadok]"
+      },
+      "art": {
+        "kind": "look-closer",
+        "text": "The anthem's words come from an old Latin chant, Unxerunt Salomonem, Latin for they anointed Solomon. The chant itself draws on 1 Kings 1:34-45.[^wikipedia-zadok-the-priest]"
+      }
+    }
+  }
 }

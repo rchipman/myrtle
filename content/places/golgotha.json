@@ -19,35 +19,241 @@
     {
       "text": "Mark says Jesus was crucified at a place called Golgotha, which means The Place of the Skull.",
       "certainty": "scripture",
-      "refs": ["Mark 15:22"]
+      "refs": ["Mark 15:22"],
+      "section": "facts"
     },
     {
       "text": "The exact site of Golgotha is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-crucifixion-of-jesus"],
+      "sources": ["wikipedia-crucifixion-of-jesus", "wikipedia-calvary"],
       "positions": [
         {
           "label": "Church of the Holy Sepulchre",
           "text": "The traditional site, inside the Church of the Holy Sepulchre in Jerusalem, has been identified since the 4th century.",
-          "sources": ["wikipedia-crucifixion-of-jesus"]
+          "sources": [
+            "wikipedia-crucifixion-of-jesus",
+            "wikipedia-church-of-the-holy-sepulchre"
+          ]
         },
         {
           "label": "Gordon's Calvary",
           "text": "Some Protestants since the 19th century have favoured a hill near the Garden Tomb.",
-          "sources": ["wikipedia-crucifixion-of-jesus"]
+          "sources": ["wikipedia-crucifixion-of-jesus", "wikipedia-garden-tomb"]
         }
-      ]
+      ],
+      "section": "today"
+    },
+    {
+      "text": "Jesus carried his own cross out to the Place of the Skull, called Golgotha in Hebrew.",
+      "certainty": "scripture",
+      "refs": ["John 19:17"],
+      "section": "events"
+    },
+    {
+      "text": "Soldiers forced Simon of Cyrene, who was coming in from the country, to carry the cross.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:21"],
+      "section": "events"
+    },
+    {
+      "text": "Jesus was crucified at the Skull with two criminals, one on each side.",
+      "certainty": "scripture",
+      "refs": ["Luke 23:33"],
+      "section": "events"
+    },
+    {
+      "text": "The place was near the city, and Pilate's notice on the cross was written in Hebrew, Latin and Greek.",
+      "certainty": "scripture",
+      "refs": ["John 19:19-20"],
+      "section": "landscape"
+    },
+    {
+      "text": "There was a garden at the place, with a new tomb in it where Jesus was laid.",
+      "certainty": "scripture",
+      "refs": ["John 19:41-42"],
+      "section": "landscape"
+    },
+    {
+      "text": "Hebrews says Jesus suffered outside the city gate.",
+      "certainty": "scripture",
+      "refs": ["Heb 13:12-13"],
+      "section": "meaning"
+    },
+    {
+      "text": "His mother, her sister, Mary the wife of Clopas and Mary Magdalene stood near the cross.",
+      "certainty": "scripture",
+      "refs": ["John 19:25-27"],
+      "section": "people"
+    },
+    {
+      "text": "Golgotha comes from the Aramaic word for skull; Calvary comes from the Latin calvaria.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-calvary"],
+      "section": "facts"
+    },
+    {
+      "text": "Work at the Church of the Holy Sepulchre from 1973 to 1978 showed the area had been a limestone quarry.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-calvary"],
+      "section": "landscape"
+    },
+    {
+      "text": "Hadrian built a temple to Aphrodite over the site about AD 135; Constantine's church there was consecrated in 335.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-church-of-the-holy-sepulchre",
+        "wikipedia-calvary"
+      ],
+      "section": "part-in-life"
+    },
+    {
+      "text": "The Third Wall, built between AD 41 and 44, brought the area of the Holy Sepulchre inside the city.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-calvary"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "Helena, Constantine's mother, identified the site of the crucifixion about 325.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-calvary"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "An old Christian tradition, known to Origen, says Adam's skull was buried at Golgotha.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-calvary"],
+      "section": "meaning"
     }
   ],
   "tags": {
-    "people": ["jesus"],
-    "places": ["jerusalem"]
+    "passages": [
+      "Matt 27:32-61",
+      "Mark 15:21-47",
+      "Luke 23:26-56",
+      "John 19:16-42",
+      "Heb 13:12-13"
+    ],
+    "people": [
+      "jesus",
+      "simon-of-cyrene",
+      "mary-mother-of-jesus",
+      "mary-magdalene",
+      "pontius-pilate",
+      "joseph-of-arimathea",
+      "nicodemus"
+    ],
+    "places": ["jerusalem"],
+    "themes": ["redemption", "forgiveness", "messiah"]
   },
   "location": {
     "lat": 31.778444,
     "lon": 35.22975,
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
+  },
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "Golgotha, “The Place of the Skull,” is where Jesus was crucified, just outside Jerusalem's walls (John 19:17-20). Since the 300s AD most Christians have placed it inside the Church of the Holy Sepulchre, while some prefer a rocky hill near the Garden Tomb.[^wikipedia-calvary]"
+      ],
+      "today": [
+        "The traditional site stands inside the Church of the Holy Sepulchre in Jerusalem's Old City. The rock believed to be Golgotha is in a chapel within the church, and can be seen under glass at the Greek Orthodox altar.[^wikipedia-church-of-the-holy-sepulchre] It is about 7 m long, 3 m wide and 4.8 m high.[^wikipedia-calvary]",
+        "Many Protestant visitors go to a second site: a rocky hill called Skull Hill, or Gordon's Calvary, beside the Garden Tomb, about 200 m from the Damascus Gate. A British charity runs the garden, and it does not claim that the tomb there is the one where Jesus was laid.[^wikipedia-garden-tomb]"
+      ],
+      "facts": [
+        "Golgotha is an Aramaic word for skull. Greek Bibles gave it as kranion and Latin ones as calvaria, which is where the English name Calvary comes from.[^wikipedia-calvary] Matthew, Mark and John use the name Golgotha; Luke calls it simply “the place called The Skull” (Luke 23:33).",
+        "No one knows why the place had that name. Jerome thought it was a place where criminals were beheaded, a poem once credited to Tertullian said the hill looked like a head, and Origen tied it to an old story that Adam's skull lay there.[^wikipedia-calvary] A Cambridge commentary thought the name came “probably on account of its shape.”[^cambridge-john-19]"
+      ],
+      "landscape": [
+        "The Gospels place Golgotha outside the city but close to it. John says it “was near the city,” so that many could read the notice on the cross (John 19:20), and Hebrews says Jesus suffered “outside the city gate” (Hebrews 13:12). People who “passed by” mocked him (Matthew 27:39).",
+        "John adds that there was a garden at the place, with a new tomb in it (John 19:41). A Cambridge commentary thinks the garden “probably belonged to Joseph” of Arimathea, who gave his own tomb.[^cambridge-john-19] Work in the church from 1973 to 1978 showed that the ground here had once been a quarry for Meleke limestone, and a crack runs through the rock.[^wikipedia-calvary]"
+      ],
+      "part-in-life": [
+        "Today the site lies well inside the Old City. In Jesus' day it was outside: the Third Wall, built between AD 41 and 44, brought it inside, and digs in the church have found six tombs from the 1st century.[^wikipedia-calvary]",
+        "About AD 135 the emperor Hadrian built a temple to Aphrodite over the spot. Under Constantine it was cleared about 326, and Constantine's church there was consecrated on 13 September 335.[^wikipedia-church-of-the-holy-sepulchre] Christian tradition credits his mother, Helena, with finding the place about 325.[^wikipedia-calvary]",
+        "The church has burned and been rebuilt many times. Persians set fire to it in 614; the caliph al-Hakim had it destroyed in 1009; it was rebuilt by 1048, and the Crusaders, who took Jerusalem in 1099, finished a renovation in 1149.[^wikipedia-church-of-the-holy-sepulchre]"
+      ],
+      "events": [
+        "Jesus went out carrying his own cross (John 19:17). On the way the soldiers forced Simon of Cyrene, “the father of Alexander and Rufus,” to carry it (Mark 15:21). At the place they offered him “wine mixed with myrrh, but He did not take it” (Mark 15:23).",
+        "They crucified him there with two criminals, “one on His right and the other on His left” (Luke 23:33). Pilate had a notice put on the cross: “JESUS OF NAZARETH, THE KING OF THE JEWS” (John 19:19).",
+        "One of the criminals asked Jesus, “Jesus, remember me when You come into Your kingdom!” and Jesus promised he would be with him that very day (Luke 23:42-43). When Jesus died, the centurion facing him said, “Truly this man was the Son of God!” (Mark 15:39).",
+        "That evening Joseph of Arimathea and Nicodemus took the body down and laid it in a new tomb in the garden, because “the tomb was nearby” (John 19:38-42)."
+      ],
+      "meaning": [
+        "For Christians, Golgotha is where Jesus died for the sins of the world. Hebrews ties the place outside the gate to the old sacrifices: Jesus “suffered outside the city gate, to sanctify the people by His own blood,” so his followers should “go to Him outside the camp, bearing the disgrace He bore” (Hebrews 13:12-13).",
+        "The cross stands at the center of early Christian preaching. Paul told the Corinthians, “I resolved to know nothing while I was with you except Jesus Christ and Him crucified” (1 Corinthians 2:2)."
+      ],
+      "people": [
+        "Near the cross stood his mother, her sister, Mary the wife of Clopas and Mary Magdalene (John 19:25). Jesus gave his mother into the care of the disciple he loved: “Here is your mother” (John 19:27). Other women watched “from a distance” (Matthew 27:55).",
+        "The chief priests asked Pilate to change the notice so that it said only that Jesus claimed to be king. Pilate refused: “What I have written, I have written” (John 19:21-22)."
+      ],
+      "visiting": [
+        "Six churches share the Church of the Holy Sepulchre. The Greek Orthodox, Roman Catholic and Armenian churches hold the main parts, and the Coptic, Ethiopian and Syriac churches smaller ones, under an agreement called the Status Quo, set in 1757 and fixed in 1853. Entry is generally free, and the church holds about 8,000 people.[^wikipedia-church-of-the-holy-sepulchre]",
+        "Two Muslim families have long kept the church's door: the Joudeh family holds the key, and the Nuseibeh family opens and closes it. The small shrine over the tomb, the Aedicule, was restored in 2016 and 2017.[^wikipedia-church-of-the-holy-sepulchre]",
+        "The Garden Tomb draws hundreds of thousands of visitors a year, most of them Protestants. Archaeologists date its tomb long before Jesus, to the 8th or 7th century BC or to the Hellenistic era.[^wikipedia-garden-tomb]"
+      ]
+    },
+    "hover": {
+      "today": "Church of the Holy Sepulchre",
+      "meaning": "Where Jesus was crucified"
+    },
+    "eras": {
+      "jesus": "Jesus crucified outside the city",
+      "early-church": "A new wall takes it inside the city",
+      "after-the-bible": "Constantine's church, 335"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~4.8 m",
+          "label": "height of the rock in the church",
+          "source": "wikipedia-calvary"
+        }
+      ],
+      "part-in-life": [
+        {
+          "value": "335",
+          "label": "Constantine's church consecrated",
+          "source": "wikipedia-church-of-the-holy-sepulchre"
+        },
+        {
+          "value": "1009",
+          "label": "church destroyed by al-Hakim",
+          "source": "wikipedia-church-of-the-holy-sepulchre"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "6",
+          "label": "churches that share the building",
+          "source": "wikipedia-church-of-the-holy-sepulchre"
+        },
+        {
+          "value": "~8,000",
+          "label": "people the church holds",
+          "source": "wikipedia-church-of-the-holy-sepulchre"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Which hill? Otto Thenius in 1842 and Charles Gordon in 1882 and 1883 pointed to Skull Hill, north of the Damascus Gate. The Holy Sepulchre has a tradition going back to the 300s and 1st-century tombs inside it, while the tomb at the Garden Tomb is centuries older than Jesus' day.[^wikipedia-calvary][^wikipedia-garden-tomb]"
+      },
+      "landscape": {
+        "kind": "look-closer",
+        "text": "Pilate's notice was in three languages, and many could read it, because “the place where Jesus was crucified was near the city” (John 19:20). A Cambridge commentary adds that the place was “certainly outside the ancient city.”[^cambridge-john-19]"
+      },
+      "part-in-life": {
+        "kind": "look-closer",
+        "text": "A pilgrim from Bordeaux wrote about a trip to Jerusalem in 333, and Golgotha is already in the account. Later in the same century the pilgrim Egeria and Cyril, bishop of Jerusalem, wrote about it too.[^wikipedia-calvary]"
+      },
+      "meaning": {
+        "kind": "did-you-know",
+        "text": "An old Christian tradition, known to Origen, says Adam's skull was buried at Golgotha, so the cross stood over the first man's grave.[^wikipedia-calvary] Paul links the two men in words, not places: “For as in Adam all die, so in Christ all will be made alive” (1 Corinthians 15:22)."
+      }
+    }
   },
   "status": "draft"
 }

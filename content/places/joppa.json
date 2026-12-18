@@ -17,17 +17,98 @@
     {
       "text": "Jonah went down to Joppa and found a ship bound for Tarshish.",
       "certainty": "scripture",
-      "refs": ["Jonah 1:3"]
+      "refs": ["Jonah 1:3"],
+      "section": "events"
     },
     {
       "text": "Peter raised Tabitha at Joppa and was staying there when Cornelius sent for him.",
       "certainty": "scripture",
-      "refs": ["Acts 9:36-43", "Acts 10:5"]
+      "refs": ["Acts 9:36-43", "Acts 10:5"],
+      "section": "events"
+    },
+    {
+      "text": "Hiram's men floated logs from Lebanon by sea to Joppa for Solomon's temple, and cedar for the second temple came the same way under Cyrus.",
+      "certainty": "scripture",
+      "refs": ["2Chr 2:16", "Ezra 3:7"],
+      "section": "events"
+    },
+    {
+      "text": "Peter stayed several days in Joppa with a tanner whose house was by the sea.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:43", "Acts 10:6"],
+      "section": "people"
+    },
+    {
+      "text": "On the roof of the tanner's house Peter saw the vision of the sheet let down from heaven.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:9-16", "Acts 11:5"],
+      "section": "events"
+    },
+    {
+      "text": "Joshua lists the territory across from Joppa in the allotment of the Danites.",
+      "certainty": "scripture",
+      "refs": ["Josh 19:40", "Josh 19:46"],
+      "section": "rulers"
+    },
+    {
+      "text": "Joppa is Jaffa, the old port in the southern part of Tel Aviv-Yafo, Israel, about 35 miles (56 km) northwest of Jerusalem.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jaffa", "je-jaffa"],
+      "section": "today"
+    },
+    {
+      "text": "Egypt took Joppa under Thutmose III, and the Amarna letters of about 1350 BC call it Yapu, a centre with royal granaries.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jaffa"],
+      "section": "rulers"
+    },
+    {
+      "text": "The Maccabees garrisoned Joppa in 143 BC, and it became the main port of Judea until Herod the Great's harbour at Caesarea drew trade away.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jaffa", "je-jaffa"],
+      "section": "history"
+    },
+    {
+      "text": "A tradition says the town was named for Noah's son Japheth, who built it after the Flood.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jaffa"],
+      "section": "history"
+    },
+    {
+      "text": "A Russian Orthodox chapel in Jaffa is believed to stand over Tabitha's tomb.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jaffa"],
+      "section": "stood"
     }
   ],
   "tags": {
-    "passages": ["Jonah 1:3", "Acts 9:36-43", "Acts 10:5-23"],
-    "people": ["jonah", "peter"]
+    "passages": [
+      "Josh 19:46",
+      "2Chr 2:16",
+      "Ezra 3:7",
+      "Jonah 1:3",
+      "Acts 9:36-43",
+      "Acts 10:5-23",
+      "Acts 10:32",
+      "Acts 11:5-13"
+    ],
+    "people": [
+      "jonah",
+      "peter",
+      "tabitha",
+      "cornelius",
+      "solomon",
+      "hiram",
+      "cyrus"
+    ],
+    "places": [
+      "lydda",
+      "caesarea",
+      "tarshish",
+      "lebanon",
+      "jerusalem",
+      "philistia"
+    ]
   },
   "location": {
     "lat": 32.054481,
@@ -35,5 +116,117 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Joppa was the old port on the hill at Jaffa, now part of Tel Aviv, and for centuries the nearest harbour to Jerusalem.[^wikipedia-jaffa][^je-jaffa] Cedar for both temples landed there, and the prophet Jonah “went down to Joppa and found a ship bound for Tarshish” (Jonah 1:3). In Acts, Peter raised Tabitha there and, on a rooftop by the sea, saw the vision that sent him to Cornelius (Acts 9:36-43; 10:9-23)."
+      ],
+      "today": [
+        "Joppa is Jaffa (Yafo in Hebrew), the southern part of the city of Tel Aviv-Yafo in Israel, on a hill above the Mediterranean.[^wikipedia-jaffa] It lies about 35 miles (56 km) northwest of Jerusalem.[^je-jaffa] Tel Aviv began as a new settlement beside Jaffa in 1909, and the two cities were joined into one in 1950.[^wikipedia-jaffa]",
+        "Jaffa had 52,470 residents in 2021, about a third of them Arabs.[^wikipedia-jaffa]"
+      ],
+      "size": [
+        "In the 1700s BC the town covered about three hectares on its hill.[^wikipedia-jaffa] It was always a port town more than a great city. Acts calls it “the city of Joppa” (Acts 11:5), and news of Tabitha “became known all over Joppa” (Acts 9:42).",
+        "Much later it grew fast. A visitor in 1867 counted about 5,000 people, the Jewish Encyclopedia of 1906 gave 17,713, and the British census of 1922 counted 47,799.[^wikipedia-jaffa][^je-jaffa]"
+      ],
+      "setting": [
+        "The old town sits on a ridge of kurkar sandstone about 40 m high, right on the shore.[^wikipedia-jaffa] The Jewish Encyclopedia says that “in ancient times it was Palestine's only point of communication with the Mediterranean,” and a Cambridge commentary calls it one of the great seaports of the coast.[^je-jaffa][^cambridge-acts-9]",
+        "Inland lay the coastal plain and the road up to Jerusalem. Lydda was close enough that the believers in Joppa could send for Peter from there (Acts 9:38). The tanner Peter lodged with had a house “by the sea” (Acts 10:6)."
+      ],
+      "rulers": [
+        "Egypt took Joppa under Thutmose III, and the Amarna letters of about 1350 BC describe it as a centre with royal granaries.[^wikipedia-jaffa] Joshua places “the territory across from Joppa” in the land of the Danites (Joshua 19:46), and it is sometimes described as the northernmost Philistine town.[^wikipedia-jaffa] Sennacherib of Assyria recorded taking it in the late 700s BC.[^wikipedia-jaffa]",
+        "Under Persia it was given to Sidon. After Alexander it passed between his generals, until the Maccabee brothers took it from the Syrians, and placed a garrison there in 143 BC.[^wikipedia-jaffa][^je-jaffa] Herod the Great took it in 39 BC. Later rulers included the Crusaders, Saladin, the Mamluks and the Ottomans, then Britain from 1917 and Israel from 1948.[^wikipedia-jaffa]"
+      ],
+      "history": [
+        "Pottery shows people at Joppa before 3000 BC, and the oldest remains of a town come from the 1700s BC.[^wikipedia-jaffa] An Egyptian story, The Taking of Joppa, tells how soldiers hidden in sacks captured the city for Thutmose III.[^wikipedia-jaffa] A tradition says Noah's son Japheth built it after the Flood, and Greek tradition set the rescue of Andromeda on a rock by its harbour.[^wikipedia-jaffa]",
+        "Under the Maccabees it became Judea's main port.[^wikipedia-jaffa] In the Jewish revolt the Roman general Cestius burned it, and Vespasian later razed it.[^je-jaffa] Herod the Great's new harbour at Caesarea had already drawn much of its trade away.[^wikipedia-jaffa]",
+        "Crusaders took the town in 1099, and Saladin and Richard the Lionheart fought over it in the 1100s. Napoleon captured it in 1799.[^wikipedia-jaffa] In the 1800s its walls came down, and it became famous for the Jaffa orange.[^wikipedia-jaffa] In the war of 1948 most of its Arab residents fled, and about 3,800 remained.[^wikipedia-jaffa]"
+      ],
+      "events": [
+        "Hiram of Tyre promised Solomon cedar: “we will float them to you as rafts by sea down to Joppa. Then you can take them up to Jerusalem” (2 Chronicles 2:16). After the exile, the builders of the second temple paid Sidon and Tyre “to bring cedar logs from Lebanon to Joppa by sea” (Ezra 3:7).",
+        "Told to go to Nineveh, Jonah fled the other way: he “went down to Joppa and found a ship bound for Tarshish. So he paid the fare and went aboard” (Jonah 1:3). Then the LORD sent a great storm on the sea (Jonah 1:4).",
+        "In Joppa lived Tabitha, “always occupied with works of kindness and charity” (Acts 9:36). When she died, the believers sent for Peter. He knelt, prayed and said, “Tabitha, get up!” (Acts 9:40). “This became known all over Joppa, and many people believed in the Lord” (Acts 9:42).",
+        "Peter stayed on with a tanner in the town. About noon on the roof he saw a sheet let down from heaven full of animals and heard, “Do not call anything impure that God has made clean” (Acts 10:15). Then the men from Cornelius arrived, and Peter went with them to Caesarea (Acts 10:17-24). Back in Jerusalem the believers concluded that “God has granted even the Gentiles repentance unto life” (Acts 11:18)."
+      ],
+      "people": [
+        "Tabitha, also called Dorcas, was a disciple of Joppa who made tunics and clothing for the widows (Acts 9:36-39). Both names mean “gazelle,” one in Aramaic and one in Greek.[^cambridge-acts-9]",
+        "A tanner, who shared Peter's own first name, was his host “for several days” (Acts 9:43). His house by the sea is where Peter had the vision that sent him to Cornelius (Acts 10:6-23)."
+      ],
+      "stood": [
+        "Digs on the hill have uncovered an Egyptian gate about 3,500 years old, now restored, nicknamed the Ramesses Gate, and a Late Bronze Age building called the Lion Temple.[^wikipedia-jaffa] The town's walls stood until the 1870s.[^wikipedia-jaffa]",
+        "Later buildings crown the hill now: St. Peter's Church, a Franciscan church of 1654 built on the remains of a Crusader fortress; a Russian Orthodox church of 1894, with a chapel believed to stand over Tabitha's tomb; the Mahmoudiya Mosque of 1812; and a clock tower of 1906.[^wikipedia-jaffa]"
+      ],
+      "daily-life": [
+        "Joppa lived by the sea. Its harbour took in timber bound for Jerusalem (2 Chronicles 2:16), sent travellers off to far ports (Jonah 1:3), and under the Maccabees became Judea's main port.[^wikipedia-jaffa] Ships, sailors and fares run through Jonah's short visit (Jonah 1:3-5).",
+        "Acts shows a working town: a tanner with a house by the sea, and widows wearing clothes that Tabitha had made (Acts 9:39; 10:6). In the 1800s the town's orange groves made it famous, and about ten million Jaffa oranges a year went abroad by the end of the century.[^wikipedia-jaffa]"
+      ],
+      "archaeology": [
+        "Jaffa's hill was first dug by B. J. Isserlin in 1950, again in the 1970s, by Ze'ev Herzog of Tel Aviv University in 1997 to 1999, and since 2007 by the Jaffa Cultural Heritage Project.[^wikipedia-jaffa]",
+        "Since the 1990s most digging has been salvage work by the Israel Antiquities Authority ahead of building. Finds include the restored Egyptian gate and the Lion Temple of the Late Bronze Age.[^wikipedia-jaffa]"
+      ],
+      "visiting": [
+        "Old Jaffa is open to walk. The renovated port has galleries, restaurants and promenades, and visitors see St. Peter's Church, the old lighthouse, the clock tower and Andromeda's rock offshore.[^wikipedia-jaffa] The Jaffa Museum of Antiquities, in an Ottoman building over a Crusader fort, is currently closed.[^wikipedia-jaffa]"
+      ]
+    },
+    "hover": {
+      "today": "Jaffa, Tel Aviv-Yafo, Israel",
+      "events": "Jonah's ship; Peter's rooftop vision"
+    },
+    "eras": {
+      "conquest-judges": "Coast town by the Danites' land",
+      "kingdom": "Port for Solomon's cedar",
+      "divided-kingdom": "Jonah sails for Tarshish",
+      "return": "Cedar lands for the second temple",
+      "jesus": "Judea's old port, past its peak",
+      "early-church": "Tabitha raised; Peter's vision",
+      "after-the-bible": "Crusader port; now Jaffa"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~56 km",
+          "label": "northwest of Jerusalem",
+          "source": "je-jaffa"
+        },
+        {
+          "value": "52,470",
+          "label": "residents of Jaffa, 2021",
+          "source": "wikipedia-jaffa"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~40 m",
+          "label": "height of the sandstone ridge",
+          "source": "wikipedia-jaffa"
+        }
+      ],
+      "size": [
+        {
+          "value": "~3 ha",
+          "label": "the town in the 1700s BC",
+          "source": "wikipedia-jaffa"
+        }
+      ],
+      "stood": [
+        {
+          "value": "~3,500 years",
+          "label": "age of the restored Egyptian gate",
+          "source": "wikipedia-jaffa"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "did-you-know",
+        "text": "Joppa stars in one of the oldest war stories. An Egyptian tale, The Taking of Joppa, kept on a papyrus now called Papyrus Harris 500, tells how Egyptian troops hidden in sacks were carried into the town and captured it for Thutmose III.[^wikipedia-jaffa]"
+      },
+      "people": {
+        "kind": "look-closer",
+        "text": "Peter lodged with a tanner, a trade that a Cambridge commentary says Jews of the time held “abominable.”[^cambridge-acts-9] It was on that house's roof that God told him, “Do not call anything impure that God has made clean” (Acts 10:15)."
+      }
+    }
+  }
 }

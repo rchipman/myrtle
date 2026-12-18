@@ -16,17 +16,104 @@
     {
       "text": "Paul was troubled to see the city full of idols.",
       "certainty": "scripture",
-      "refs": ["Acts 17:16"]
+      "refs": ["Acts 17:16"],
+      "section": "events"
     },
     {
       "text": "Standing in the meeting of the Areopagus, Paul spoke about an altar to an unknown god.",
       "certainty": "scripture",
-      "refs": ["Acts 17:22-23"]
+      "refs": ["Acts 17:22-23"],
+      "section": "events"
+    },
+    {
+      "text": "Paul came to Athens from Berea and waited there for Silas and Timothy.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:14-16"],
+      "section": "events"
+    },
+    {
+      "text": "Paul reasoned in the synagogue and in the marketplace, and Epicurean and Stoic philosophers debated with him.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:17-18"],
+      "section": "daily-life"
+    },
+    {
+      "text": "Some mocked when Paul spoke of the resurrection, but Dionysius the Areopagite, a woman named Damaris and others believed.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:32-34"],
+      "section": "people"
+    },
+    {
+      "text": "Paul was willing to be left alone in Athens so that he could send Timothy back to Thessalonica.",
+      "certainty": "scripture",
+      "refs": ["1Thess 3:1-2"],
+      "section": "events"
+    },
+    {
+      "text": "The Areopagus, the Hill of Ares, is a rocky outcrop northwest of the Acropolis, and the council named after it was one of the most powerful bodies in Roman Athens.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-areopagus"],
+      "section": "stood"
+    },
+    {
+      "text": "Whether Paul spoke on the hill itself or before the council where it then met is debated.",
+      "certainty": "debated",
+      "refs": ["Acts 17:19-22"],
+      "sources": ["wikipedia-areopagus"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "On the hill",
+          "text": "Paul may have spoken informally on the rock itself, where the council took its name.",
+          "sources": ["wikipedia-areopagus"]
+        },
+        {
+          "label": "Before the council",
+          "text": "By Paul's day the council probably met elsewhere, such as in the agora or the Royal Stoa, so he may have stood before it there.",
+          "sources": ["wikipedia-areopagus"]
+        }
+      ]
+    },
+    {
+      "text": "Sulla's Roman army took and sacked Athens in 86 BC after the city sided with Mithridates of Pontus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-siege-of-athens-and-piraeus"],
+      "section": "rulers"
+    },
+    {
+      "text": "Pausanias, a Greek travel writer, saw altars of gods named Unknown at Phalerum, the old harbor of Athens.",
+      "certainty": "consensus",
+      "sources": ["theoi-pausanias-1", "wikipedia-unknown-god"],
+      "section": "stood"
+    },
+    {
+      "text": "Paul's two quotations in Acts 17:28 echo Greek poets, Epimenides and Aratus (or Cleanthes).",
+      "certainty": "consensus",
+      "refs": ["Acts 17:28"],
+      "sources": [
+        "wikipedia-areopagus-sermon",
+        "wikipedia-aratus",
+        "wikipedia-epimenides"
+      ],
+      "section": "events"
+    },
+    {
+      "text": "Dionysius the Areopagite became the first bishop of Athens.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-dionysius-the-areopagite"],
+      "section": "people"
+    },
+    {
+      "text": "Athens has been lived in for at least 5,000 years and has been the capital of Greece since 1834.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-athens"],
+      "section": "today"
     }
   ],
   "tags": {
-    "passages": ["Acts 17:16", "Acts 17:22-23"],
-    "people": ["paul"]
+    "passages": ["Acts 17:15-34", "Acts 18:1", "1Thess 3:1-2"],
+    "people": ["paul", "silas", "timothy"],
+    "places": ["berea", "corinth", "thessalonica", "macedonia", "achaia"]
   },
   "location": {
     "lat": 37.971851,
@@ -34,5 +121,114 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Athens was the old heart of Greek thought, home to temples, statues and schools of philosophy. Paul came there alone, fleeing trouble in Berea, and was upset to find the city “full of idols” (Acts 17:16). He argued in the synagogue and the marketplace, then spoke before the council of the Areopagus about an altar “TO AN UNKNOWN GOD” (Acts 17:23). Most listeners laughed when he spoke of the resurrection, but a few believed (Acts 17:32-34)."
+      ],
+      "today": [
+        "Athens is the capital of Greece and its largest city. It has been lived in for at least 5,000 years and became capital of the new Greek state in 1834.[^wikipedia-athens]",
+        "The rock of the Acropolis, with the Parthenon on top, still rises over the city. Below it to the northwest lie the Areopagus and the ancient agora, the old marketplace where Paul debated.[^wikipedia-areopagus][^wikipedia-ancient-agora-of-athens]"
+      ],
+      "size": [
+        "In Paul's day Athens was famous rather than powerful. No count of its people then survives. Today the city proper has about 643,000 people, and the wider metro area about 3.6 million.[^wikipedia-athens]",
+        "Acts paints a busy city of talkers: “all the Athenians and foreigners who lived there spent their time doing nothing more than hearing and articulating new ideas” (Acts 17:21)."
+      ],
+      "setting": [
+        "Athens lies on a plain ringed by mountains, the highest of them Parnitha at 1,413 m.[^wikipedia-athens] It stands back from the sea, with its harbors at Piraeus and Phalerum on the coast.[^wikipedia-siege-of-athens-and-piraeus][^theoi-pausanias-1]",
+        "The believers at Berea “sent Paul to the coast,” and his escorts “brought him to Athens” (Acts 17:14-15). From Athens he went on to Corinth (Acts 18:1)."
+      ],
+      "rulers": [
+        "Athens had its golden age in the 5th century BC, under the statesman Pericles. Then it lost the long Peloponnesian War to Sparta, which ran from 431 to 404 BC.[^wikipedia-athens]",
+        "When Athens sided with Mithridates of Pontus against Rome, the Roman general Sulla besieged it. The city fell in 86 BC after five months and was sacked.[^wikipedia-siege-of-athens-and-piraeus] Under Rome, its old council of the Areopagus became one of its most powerful bodies.[^wikipedia-areopagus]"
+      ],
+      "history": [
+        "By about 1400 BC Athens was already a Mycenaean stronghold with a fortress on the Acropolis.[^wikipedia-athens] The Parthenon, a temple to the goddess Athena, was begun about 447 BC, its carvings finished about 432 BC.[^wikipedia-parthenon] Philosophers made the city their home: Epicurus founded his school, the Garden, about 307 BC, and Zeno taught in the Painted Stoa about 300 BC.[^wikipedia-epicureanism][^wikipedia-stoicism]",
+        "After Paul, the emperor Hadrian put up new public buildings in the 2nd century AD. The Herules, a Germanic people, sacked the city in the year 267. In 529 Justinian banned pagan teachers of philosophy, often taken as the end of ancient Athens.[^wikipedia-athens] The Parthenon later became a church, then a mosque.[^wikipedia-parthenon]"
+      ],
+      "events": [
+        "Paul came to Athens after the trouble at Berea and waited there for Silas and Timothy (Acts 17:14-16). “He was deeply disturbed in his spirit to see that the city was full of idols” (Acts 17:16). So he reasoned in the synagogue and in the marketplace every day (Acts 17:17).",
+        "Some philosophers called him a “babbler” and took him to the Areopagus to hear more (Acts 17:18-19). There Paul began, “Men of Athens, I see that in every way you are very religious” (Acts 17:22). He pointed to an altar to an unknown god and said, “what you worship as something unknown, I now proclaim to you” (Acts 17:23).",
+        "He spoke of the God who made the world and “does not live in temples made by human hands” (Acts 17:24). He quoted their own poets, words that echo Epimenides and Aratus.[^wikipedia-areopagus-sermon][^wikipedia-aratus] When he spoke of the dead raised, “some began to mock him,” while others wanted to hear more (Acts 17:32).",
+        "Later Paul wrote that he chose to be “left on our own in Athens” so he could send Timothy back to Thessalonica (1 Thessalonians 3:1-2). Whether he spoke on the hill itself or before the council, which by then probably met in the agora, is debated.[^wikipedia-areopagus]"
+      ],
+      "people": [
+        "Acts names two converts: “Dionysius the Areopagite, a woman named Damaris” (Acts 17:34). Dionysius was a member of the council. Tradition makes him the first bishop of Athens.[^wikipedia-dionysius-the-areopagite]",
+        "He is not the same man as the later writer who used his name, Pseudo-Dionysius, nor Saint Denis of Paris, though both have been confused with him.[^wikipedia-dionysius-the-areopagite][^wikipedia-areopagus-sermon] Of Damaris nothing more is known. Silas and Timothy were meant to join Paul in Athens (Acts 17:15)."
+      ],
+      "stood": [
+        "The Areopagus, “Hill of Ares,” is a rocky outcrop northwest of the Acropolis. The old council of Athens met there and took its name from it.[^wikipedia-areopagus] On its north side lay the agora, with the Painted Stoa, where Zeno taught.[^wikipedia-ancient-agora-of-athens][^wikipedia-stoicism]",
+        "In Roman times the Odeon of Agrippa, a concert hall, stood in the middle of the agora.[^wikipedia-ancient-agora-of-athens] Above it all rose the Parthenon.[^wikipedia-parthenon] Pausanias, a Greek travel writer, saw “altars of the gods named Unknown” at the harbor of Phalerum.[^theoi-pausanias-1]"
+      ],
+      "daily-life": [
+        "Athens lived on its past as a city of learning. Two schools Paul met there were the Epicureans, who taught that the gods take no part in human life and that death is nothing to fear, and the Stoics, named for the Painted Stoa where their founder taught.[^wikipedia-epicureanism][^wikipedia-stoicism]",
+        "Religion was everywhere. Paul told the Athenians he had walked around and “examined your objects of worship” (Acts 17:23). There was also a Jewish synagogue, where Paul spoke with Jews and God-fearing Gentiles (Acts 17:17)."
+      ],
+      "archaeology": [
+        "The American School of Classical Studies has dug the ancient agora since 1931. In the 1950s it rebuilt the Stoa of Attalos, a 2nd-century BC hall, which now houses the agora museum.[^wikipedia-ancient-agora-of-athens]",
+        "Finds in the agora include a 3rd-century synagogue, a reminder that Jews lived in Athens, as Acts says.[^wikipedia-ancient-agora-of-athens]"
+      ],
+      "visiting": [
+        "Visitors can climb the bare rock of the Areopagus, below the Acropolis. An engraved plaque there bears Paul's sermon.[^wikipedia-areopagus] Nearby, a 19th-century Catholic cathedral is named for Dionysius the Areopagite.[^wikipedia-areopagus]",
+        "The ancient agora, with the rebuilt Stoa of Attalos and its museum, lies just below the hill to the north.[^wikipedia-ancient-agora-of-athens]"
+      ]
+    },
+    "hover": {
+      "today": "Capital of Greece",
+      "events": "Paul at the Areopagus"
+    },
+    "eras": {
+      "early-church": "Paul's sermon on the Areopagus",
+      "after-the-bible": "Sacked in 267; schools closed in 529"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "5,000+ yrs",
+          "label": "lived in",
+          "source": "wikipedia-athens"
+        },
+        {
+          "value": "1834",
+          "label": "made capital of Greece",
+          "source": "wikipedia-athens"
+        }
+      ],
+      "history": [
+        {
+          "value": "447 BC",
+          "label": "Parthenon begun",
+          "source": "wikipedia-parthenon"
+        },
+        {
+          "value": "86 BC",
+          "label": "sacked by Sulla",
+          "source": "wikipedia-siege-of-athens-and-piraeus"
+        }
+      ],
+      "people": [
+        {
+          "value": "2",
+          "label": "converts named in Acts",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "stood": {
+        "kind": "did-you-know",
+        "text": "Paul's altar “TO AN UNKNOWN GOD” (Acts 17:23) was not a one-off. The travel writer Pausanias saw altars of gods named Unknown at Athens' harbor of Phalerum.[^theoi-pausanias-1][^wikipedia-unknown-god]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Paul quoted Greek poets to Greek listeners. “We are His offspring” (Acts 17:28) echoes the Phaenomena of Aratus, a poet schooled in Stoic thought, and “in Him we live and move” may echo Epimenides.[^wikipedia-areopagus-sermon][^wikipedia-aratus][^wikipedia-epimenides]"
+      },
+      "people": {
+        "kind": "in-dispute",
+        "text": "Dionysius the Areopagite was later confused with two other men: a 5th or 6th-century writer who used his name, and Saint Denis, a bishop of Paris. Modern scholars keep the three apart.[^wikipedia-dionysius-the-areopagite]"
+      }
+    }
+  }
 }

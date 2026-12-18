@@ -17,11 +17,76 @@
     {
       "text": "The Bereans received the message eagerly and examined the Scriptures every day.",
       "certainty": "scripture",
-      "refs": ["Acts 17:10-11"]
+      "refs": ["Acts 17:10-11"],
+      "section": "events"
+    },
+    {
+      "text": "The believers of Thessalonica sent Paul and Silas to Berea by night, and they went into the synagogue there.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:10"],
+      "section": "events"
+    },
+    {
+      "text": "Many in Berea believed, along with quite a few prominent Greek women and men.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:12"],
+      "section": "people"
+    },
+    {
+      "text": "Jews from Thessalonica came and stirred up the crowds, so the believers sent Paul to the coast, while Silas and Timothy stayed in Berea.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:13-14"],
+      "section": "events"
+    },
+    {
+      "text": "Sopater son of Pyrrhus, from Berea, travelled with Paul on his last journey to Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Acts 20:4"],
+      "section": "people"
+    },
+    {
+      "text": "Many take Sopater to be the Sosipater who sends greetings in Romans 16:21.",
+      "certainty": "tradition",
+      "refs": ["Rom 16:21"],
+      "sources": ["wikipedia-sopater"],
+      "section": "people"
+    },
+    {
+      "text": "Berea is the modern town of Veria, in the Imathia region of Greek Macedonia, about 73 km west-southwest of Thessaloniki.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-veria"],
+      "section": "today"
+    },
+    {
+      "text": "Rome took Berea in 168 BC, and Diocletian later made it one of the two capitals of the province of Macedonia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-veria"],
+      "section": "rulers"
+    },
+    {
+      "text": "Paul's visit is dated to AD 50 or 51, or to AD 54 or 55.",
+      "certainty": "debated",
+      "refs": ["Acts 17:10-14"],
+      "sources": ["wikipedia-veria"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "About AD 50",
+          "text": "Some date Paul's second journey, and so his stay in Berea, to about AD 50 or 51.",
+          "sources": ["wikipedia-veria"]
+        },
+        {
+          "label": "About AD 54",
+          "text": "Others place it a few years later, about AD 54 or 55.",
+          "sources": ["wikipedia-veria"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 17:10-11"]
+    "passages": ["Acts 17:10-15", "Acts 20:4"],
+    "people": ["paul", "silas", "timothy"],
+    "places": ["thessalonica", "athens", "macedonia"]
   },
   "location": {
     "lat": 40.518333,
@@ -29,5 +94,92 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Berea was a Macedonian town in the foothills west of Thessalonica, where the Greek town of Veria stands today.[^wikipedia-veria] Paul and Silas came there by night after a riot in Thessalonica. Acts praises its Jews as “more noble-minded,” because they “examined the Scriptures every day to see if these teachings were true” (Acts 17:11). Many believed, but trouble followed Paul from Thessalonica, and he had to leave for Athens."
+      ],
+      "today": [
+        "Berea is now Veria, a town in the Imathia region of Central Macedonia, Greece. It lies about 73 km west-southwest of Thessaloniki.[^wikipedia-veria]",
+        "The old Jewish quarter of Barbuta is protected, and a 19th-century synagogue still stands there. About 12 km to the southeast lies Vergina, the site of Aigai, the first capital of the Macedonian kings.[^wikipedia-veria]"
+      ],
+      "size": [
+        "No count of Berea's people in Paul's day survives. By the time of the emperor Diocletian it was a large and populous city.[^wikipedia-veria] Today about 47,000 people live in the town, and about 63,000 in the wider municipality.[^wikipedia-veria]"
+      ],
+      "setting": [
+        "Veria sits on a plateau at the eastern foot of the Vermio Mountains, north of the Haliacmon River.[^wikipedia-veria]",
+        "From Berea “the brothers immediately sent Paul to the coast” (Acts 17:14), and from there his escorts took him to Athens (Acts 17:15)."
+      ],
+      "rulers": [
+        "Under the old Macedonian kings, Berea grew near their capitals, Aigai and Pella. It reached its height under the Antigonid kings, when it hosted the Koinon, the league of the Macedonians, struck its own coins and held games called the Alexandreia.[^wikipedia-veria]",
+        "Berea surrendered to Rome in 168 BC. Long after Paul, the emperor Diocletian made it one of the two capitals of the Roman province of Macedonia.[^wikipedia-veria]"
+      ],
+      "history": [
+        "The town is first named by the Greek historian Thucydides, in his account of about 432 BC, and there are signs of settlement there from about 1000 BC. Its founder was said to be Beres, or Pheres.[^wikipedia-veria]",
+        "Paul came about AD 50 or 51, though some place his visit about AD 54 or 55.[^wikipedia-veria] In Byzantine times many churches were built. The Ottomans took the town about 1430 and called it Karaferye. In the Second World War the Nazis deported almost all of its Jews, who were murdered.[^wikipedia-veria]"
+      ],
+      "events": [
+        "After the riot at Jason's house in Thessalonica, “the brothers sent Paul and Silas away to Berea” as soon as night fell. They went straight to the synagogue (Acts 17:10).",
+        "The Bereans “received the message with great eagerness and examined the Scriptures every day to see if these teachings were true” (Acts 17:11). “As a result, many of them believed” (Acts 17:12).",
+        "But Jews from Thessalonica heard and came “to incite and agitate the crowds” (Acts 17:13). The believers sent Paul to the coast, while Silas and Timothy stayed behind in Berea (Acts 17:14). His escorts brought him to Athens and carried back word for the two to join him (Acts 17:15)."
+      ],
+      "people": [
+        "Acts says that besides the Jews who believed, “quite a few prominent Greek women and men” believed too (Acts 17:12). Silas and Timothy stayed on in Berea after Paul left (Acts 17:14).",
+        "One Berean is named: “Sopater son of Pyrrhus from Berea,” who travelled with Paul toward Jerusalem years later (Acts 20:4). Many take him to be the Sosipater who sends greetings in Romans 16:21.[^wikipedia-sopater]"
+      ],
+      "daily-life": [
+        "There was a Jewish community in Berea, with a synagogue where Paul preached.[^wikipedia-veria] Acts pictures its members reading and testing the Scriptures day after day (Acts 17:11).",
+        "Like Thessalonica, the town also had Greek believers, among them prominent women (Acts 17:12). Under the kings it held its own games, called the Alexandreia.[^wikipedia-veria]"
+      ],
+      "visiting": [
+        "Modern Veria keeps a monument to Paul, the Altar of Saint Paul, and a statue of him.[^wikipedia-veria] The town's Byzantine churches and the old Jewish quarter of Barbuta, with its synagogue, are close by.[^wikipedia-veria]",
+        "Many visitors pair Veria with the royal tombs at Vergina, about 12 km away. Aigai is a UNESCO World Heritage Site and holds the tomb of the Macedonian king Philip II.[^wikipedia-veria]"
+      ]
+    },
+    "hover": {
+      "today": "Veria, in northern Greece",
+      "events": "Bereans checked the Scriptures daily"
+    },
+    "eras": {
+      "early-church": "Bereans test Paul's message",
+      "after-the-bible": "Roman capital, then Byzantine town"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "73 km",
+          "label": "west-southwest of Thessaloniki",
+          "source": "wikipedia-veria"
+        },
+        {
+          "value": "~47,000",
+          "label": "people in the town today",
+          "source": "wikipedia-veria"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "168 BC",
+          "label": "surrendered to Rome",
+          "source": "wikipedia-veria"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "did-you-know",
+        "text": "Acts calls the Bereans “more noble-minded than the Thessalonians” for checking Paul against the Scriptures (Acts 17:11). The Berean Standard Bible, the translation Myrtle quotes, carries their name and prints this verse on its home page.[^bsb-berean-standard-bible]"
+      },
+      "people": {
+        "kind": "look-closer",
+        "text": "Sopater of Berea (Acts 20:4) may be the Sosipater Paul calls one of his “fellow countrymen” in Romans 16:21. The Eastern Orthodox Church honors Sosipater as a saint.[^wikipedia-sopater]"
+      },
+      "rulers": {
+        "kind": "did-you-know",
+        "text": "Berea was a royal town before it was a Roman one. Under the Antigonid kings it hosted the league of the Macedonians and struck its own coins.[^wikipedia-veria]"
+      }
+    }
+  }
 }

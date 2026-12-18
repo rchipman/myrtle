@@ -18,17 +18,76 @@
     {
       "text": "Uzzah reached out and took hold of the ark when the oxen stumbled, and God struck him down.",
       "certainty": "scripture",
-      "refs": ["1Chr 13:9-10", "2Sam 6:6-7"]
+      "refs": ["1Chr 13:9-10", "2Sam 6:6-7"],
+      "section": "story"
     },
     {
       "text": "Because the LORD had burst forth against Uzzah, David named the place Perez-uzzah.",
       "certainty": "scripture",
-      "refs": ["1Chr 13:11"]
+      "refs": ["1Chr 13:11"],
+      "section": "end"
     },
     {
       "text": "Readers have long asked why he died. Answers include breaking the law for carrying holy things and failing to trust that God could keep the ark safe.",
       "certainty": "consensus",
-      "sources": ["wikipedia-uzzah"]
+      "sources": ["wikipedia-uzzah"],
+      "section": "end"
+    },
+    {
+      "text": "Uzzah and Ahio, the sons of Abinadab, guided the new cart that brought the ark from Abinadab's house on the hill.",
+      "certainty": "scripture",
+      "refs": ["2Sam 6:3-4", "1Chr 13:7"],
+      "section": "role"
+    },
+    {
+      "text": "The ark had stayed in Abinadab's house at Kiriath-jearim for twenty years.",
+      "certainty": "scripture",
+      "refs": ["1Sam 7:1-2"],
+      "section": "when-where"
+    },
+    {
+      "text": "Ellicott's Commentary thought Uzzah was probably a Levite, or at least had lived with the ark long enough to know the law about it, and that he and Ahio may have been Abinadab's grandsons rather than his sons.",
+      "certainty": "speculative",
+      "refs": ["2Sam 6:3"],
+      "sources": ["ellicott-2-samuel-6"],
+      "section": "family"
+    },
+    {
+      "text": "What does the word for Uzzah's fault in 2 Samuel 6:7 mean?",
+      "certainty": "debated",
+      "refs": ["2Sam 6:7", "1Chr 13:10"],
+      "sources": ["talmud-sotah-35a", "ellicott-1-chronicles-13"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "His error or forgetting",
+          "text": "One rabbi in the Talmud reads the rare word as forgetfulness: Uzzah forgot that the ark could carry itself. The BSB renders it \"for his irreverence\".",
+          "sources": ["talmud-sotah-35a"]
+        },
+        {
+          "label": "A worn or changed text",
+          "text": "Ellicott's Commentary notes that the phrase occurs nowhere else in the Old Testament, and that Chronicles has \"because he had put his hand on the ark\" in its place. The letters of the two phrases are so alike that the likeness can hardly be by chance.",
+          "sources": ["ellicott-1-chronicles-13"]
+        }
+      ]
+    },
+    {
+      "text": "David later said the LORD burst forth against them because the Levites had not carried the ark the first time and they had not asked Him about the proper order.",
+      "certainty": "scripture",
+      "refs": ["1Chr 15:2", "1Chr 15:12-13"],
+      "section": "later"
+    },
+    {
+      "text": "The Law gave the Kohathite Levites the work of carrying the holy objects on their shoulders, and said they must not touch them, or they would die.",
+      "certainty": "scripture",
+      "refs": ["Num 4:15", "Num 7:9"],
+      "section": "later"
+    },
+    {
+      "text": "The Talmud says the ark had once carried its own bearers across the Jordan, so Uzzah should have known it could carry itself; Rabbi Yohanan taught that Uzzah entered the World to Come.",
+      "certainty": "tradition",
+      "sources": ["talmud-sotah-35a"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -36,5 +95,83 @@
     "people": ["david", "obed-edom"],
     "places": ["kiriath-jearim"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Uzzah was one of the two men who guided the cart carrying the ark of God when David set out to bring it to Jerusalem. When the oxen stumbled, Uzzah reached out and took hold of the ark, and God struck him down. 2 Samuel and 1 Chronicles both tell the story. David was angry and afraid, and he left the ark at the house of Obed-edom instead. Readers have asked ever since why Uzzah died.[^wikipedia-uzzah]"
+      ],
+      "when-where": [
+        "Uzzah lived in the days of King David. Scholars place David in the tenth or ninth century BC, and the traditional date for him is about 1000 BC.[^wikipedia-david]",
+        "He grew up where the ark was kept. After the Philistines sent it back, the men of Kiriath-jearim took it into Abinadab's house on the hill, and it stayed there twenty years (1 Samuel 7:1-2). Chronicles calls the town Baalah of Judah too (1 Chronicles 13:6).",
+        "Uzzah died at a threshing floor, a hard, open floor where grain was beaten out. 2 Samuel calls it Nacon's and 1 Chronicles calls it Chidon's (2 Samuel 6:6; 1 Chronicles 13:9). Nobody knows where it was, and Ellicott's Commentary doubted that the word was a name at all.[^ellicott-2-samuel-6]"
+      ],
+      "family": [
+        "Uzzah and his brother Ahio were “the sons of Abinadab” (2 Samuel 6:3), the man in whose house the ark had stayed. Ellicott's Commentary notes they may have been his grandsons, since the ark had been there for some twenty years.[^ellicott-2-samuel-6] The Bible names no wife or children for Uzzah.",
+        "A different Uzzah, a Levite of the Merari family, appears in a list in 1 Chronicles 6:29.[^wikipedia-uzzah]"
+      ],
+      "role": [
+        "Uzzah's one task in the Bible was to guide the new cart with Ahio, who walked in front of the ark (2 Samuel 6:3-4). David and all Israel went with them, celebrating “with all their might” with songs, harps, lyres, tambourines, cymbals and trumpets (1 Chronicles 13:8).",
+        "The Bible does not say whether Uzzah was a Levite. Ellicott's Commentary thought he probably was, or at least had lived beside the ark long enough to know the law about it.[^ellicott-2-samuel-6]"
+      ],
+      "story": [
+        "David gathered the people to bring the ark of God from Abinadab's house to Jerusalem. They set it on a new cart, with Uzzah and Ahio guiding it (2 Samuel 6:1-3).",
+        "At the threshing floor the oxen stumbled. “Uzzah reached out and took hold of the ark of God” (2 Samuel 6:6). The LORD's anger burned against him, and God struck him down there, “and he died there beside the ark of God” (2 Samuel 6:7).",
+        "2 Samuel gives the reason as “his irreverence” (2 Samuel 6:7). Chronicles says it was “because he had put his hand on the ark” (1 Chronicles 13:10)."
+      ],
+      "end": [
+        "David was angry “because the LORD had burst forth against Uzzah” (2 Samuel 6:8), and he named the place Perez-uzzah, which means the bursting out against Uzzah.[^wikipedia-uzzah] Then he grew afraid and asked, “How can the ark of the LORD ever come to me?” (2 Samuel 6:9). He left it at Obed-edom's house for three months (2 Samuel 6:10-11).",
+        "The account in 2 Samuel gives no warning and no reason beyond one rare word, and Uzzah seems to mean well. Chronicles reads the story through the rule that Levites must carry the ark on their shoulders.[^wikipedia-uzzah] Rabbis long tried to explain it: the ark could carry itself, they said, so Uzzah should have trusted it.[^talmud-sotah-35a]"
+      ],
+      "later": [
+        "Three months later David tried again, and this time he said, “No one but the Levites may carry the ark of God” (1 Chronicles 15:2). He told the Levite leaders that the LORD had burst forth against them because “we did not consult Him about the proper order” (1 Chronicles 15:13). So the Levites carried it on their shoulders with poles, as Moses had commanded (1 Chronicles 15:15).",
+        "The Law had given that work to the Kohathite Levites. They were to carry the holy objects, “But they must not touch the holy objects, or they will die” (Numbers 4:15). The ark had rings and poles made for carrying (Exodus 25:14-15).",
+        "Wikipedia sets Uzzah beside other deaths at holy things: Aaron's sons who offered unauthorized fire, the 250 men with incense in Korah's revolt, and the men of Beth-shemesh who looked into the ark (Leviticus 10:1-2; Numbers 16:35; 1 Samuel 6:19).[^wikipedia-uzzah] Ellicott's Commentary notes that the verb for the LORD bursting forth is the one used at Sinai, where the LORD warns He “will break out” against priests who come near unprepared (Exodus 19:22).[^ellicott-2-samuel-6]"
+      ],
+      "outside": [
+        "The Talmud tractate Sotah turns the story over. When Israel crossed the Jordan, it says, the ark carried its own bearers across. So the ark could surely carry itself, and Uzzah should have known it. It also blames David for carrying the ark on a cart, since the Law said the Kohathites were to carry it on their shoulders.[^talmud-sotah-35a]",
+        "The rabbis did not leave Uzzah condemned. Because he died beside the ark of God, which lasts forever, Rabbi Yohanan taught that Uzzah entered the World to Come.[^talmud-sotah-35a]"
+      ],
+      "questions": [
+        "Why would God strike down a man who seems to have been trying to keep the ark from falling?",
+        "Why do 2 Samuel and 1 Chronicles give different reasons for his death?",
+        "What did David learn from Uzzah's death before he moved the ark again?"
+      ]
+    },
+    "hover": {
+      "role": "Guided the cart carrying the ark",
+      "when-where": "David's day, about 1000 BC",
+      "story": "Touched the ark and was struck down"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "20 years",
+          "label": "the ark stayed in his father's house",
+          "source": "bsb"
+        }
+      ],
+      "end": [
+        {
+          "value": "3 months",
+          "label": "the ark then stayed with Obed-edom",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "Why did Uzzah die? 2 Samuel uses a rare word the BSB renders “irreverence” (2 Samuel 6:7). Chronicles says “because he had put his hand on the ark” (1 Chronicles 13:10). Ellicott's Commentary thought the two phrases look too alike to be chance.[^ellicott-1-chronicles-13]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "The second time, David had the Levites carry the ark on poles on their shoulders, as the Law said (1 Chronicles 15:15). When the bearers had gone six paces, he sacrificed an ox and a fattened calf (2 Samuel 6:13). Ellicott's Commentary reads it as David taking care, this time, to keep the law.[^ellicott-2-samuel-6]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Talmud says the ark lifted its own bearers across the Jordan. If it could carry them, it asks, could it not carry itself?[^talmud-sotah-35a]"
+      }
+    }
+  }
 }

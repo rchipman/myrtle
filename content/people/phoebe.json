@@ -19,11 +19,180 @@
     {
       "text": "Paul commends Phoebe as a servant of the church in Cenchrea and asks the Romans to help her.",
       "certainty": "scripture",
-      "refs": ["Rom 16:1-2"]
+      "refs": ["Rom 16:1-2"],
+      "section": "story"
+    },
+    {
+      "text": "Paul says she has been a great help to many people, including him.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:2"],
+      "section": "character"
+    },
+    {
+      "text": "Cenchrea is where Paul had his head shaved to keep a vow before he sailed for Syria with Priscilla and Aquila.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:18"],
+      "section": "when-where"
+    },
+    {
+      "text": "Was Phoebe a deacon, holding an office in the church, or a servant in a general sense?",
+      "certainty": "debated",
+      "refs": ["Rom 16:1", "1Tim 3:8-11"],
+      "sources": ["wikipedia-deaconess", "ellicott-romans-16"],
+      "section": "role",
+      "positions": [
+        {
+          "label": "A deacon of the church",
+          "text": "Paul calls her a diakonos of a named church, the only person in the Bible given that word for a particular church. Origen took this to show that women were made deacons, and Ellicott's Commentary renders it \"a deaconess, keeping the technical term\".",
+          "sources": ["wikipedia-deaconess", "ellicott-romans-16"]
+        },
+        {
+          "label": "A servant in a general sense",
+          "text": "The word means servant in nearly all its New Testament uses. There is no scholarly consensus that it names a lasting office here, and it may mean she served without holding one.",
+          "sources": ["wikipedia-deaconess"]
+        }
+      ]
+    },
+    {
+      "text": "Because Paul asks the church to receive her, many readers infer that Phoebe carried the letter to Rome.",
+      "certainty": "speculative",
+      "refs": ["Rom 16:1-2"],
+      "sources": [
+        "wikipedia-phoebe",
+        "ellicott-romans-16",
+        "wikipedia-romans-16"
+      ],
+      "section": "story"
+    },
+    {
+      "text": "The word for her help, prostatis, could mean a leader, a protector or a patron. This suggests she was a woman of means who supported Paul's work and probably hosted the church at Cenchrea.",
+      "certainty": "speculative",
+      "refs": ["Rom 16:2"],
+      "sources": ["wikipedia-phoebe"],
+      "section": "role"
+    },
+    {
+      "text": "Was Romans 16, with Paul's word for Phoebe, written for Rome or for Ephesus?",
+      "certainty": "debated",
+      "refs": ["Rom 16:1-2"],
+      "sources": ["wikipedia-phoebe"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "For Rome",
+          "text": "The chapter belongs with the rest of the letter, sent to a church Paul did not yet know, which is why he gives her credentials.",
+          "sources": ["wikipedia-phoebe"]
+        },
+        {
+          "label": "For Ephesus",
+          "text": "Some scholars think the chapter was meant for the church at Ephesus, which Paul knew far better.",
+          "sources": ["wikipedia-phoebe"]
+        }
+      ]
+    },
+    {
+      "text": "Chrysostom noted that Paul names Phoebe before everyone else in the chapter, calls her sister, and gives her rank as deaconess.",
+      "certainty": "tradition",
+      "sources": ["chrysostom-homily-30-romans"],
+      "section": "later"
+    },
+    {
+      "text": "Early in the 2nd century, Pliny the Younger wrote of two maidservants who were called deacons, which shows women serving as deacons in parts of the eastern empire.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-deaconess"],
+      "section": "outside"
     }
   ],
   "tags": {
-    "passages": ["Rom 16:1-2"]
+    "passages": ["Rom 16:1-2"],
+    "people": ["paul", "priscilla", "aquila", "tertius"],
+    "places": ["cenchreae", "corinth", "rome"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Phoebe was a Christian woman from Cenchrea, the eastern port of Corinth. She is named only once, at the start of Romans 16, where Paul commends her to the church in Rome. He calls her “our sister” and “a servant of the church” (Romans 16:1), asks the Romans to welcome her and help her, and says she has been a great help to many, Paul included. Many readers think she carried the letter to Rome.[^wikipedia-phoebe]"
+      ],
+      "when-where": [
+        "Phoebe lived in the middle of the first century AD. Paul wrote Romans in Corinth in the mid-50s AD, probably between the years 56 and 58.[^wikipedia-phoebe] Near the end he sends greetings from his host and from Erastus, the city treasurer (Romans 16:23).",
+        "Her church was at Cenchrea, the port of Corinth on its eastern gulf, about nine miles from the city.[^ellicott-romans-16] Cenchrea was a small but well-off Roman harbour town, home to the worship of Aphrodite, Isis, Poseidon and other gods.[^wikipedia-cenchreae] Paul knew the place: there he had his head shaved to keep a vow before he sailed for Syria (Acts 18:18)."
+      ],
+      "family": [
+        "The Bible names no husband, parents or children for Phoebe. Paul calls her “our sister” (Romans 16:1), meaning a fellow believer, not a relative.[^ellicott-romans-16]",
+        "Her name means bright or radiant. It was also the name of a Titan, one of the elder gods of Greek religion.[^wikipedia-phoebe]"
+      ],
+      "role": [
+        "Paul calls her “a servant of the church in Cenchrea” (Romans 16:1). The Greek word is diakonos, which can mean a servant or a deacon. Some English Bibles say servant, others deacon or deaconess.[^wikipedia-romans-16] She is the only person in the Bible called a diakonos of a named church.[^wikipedia-deaconess]",
+        "He also calls her a prostatis, which the BSB translates as “a great help” (Romans 16:2). The word could mean a leader, a protector or a patron. It suggests a woman of means who supported Paul's work and probably hosted the church at Cenchrea in her home.[^wikipedia-phoebe]"
+      ],
+      "story": [
+        "Romans ends with a long list of greetings, and Phoebe comes first. “I commend to you our sister Phoebe,” Paul begins (Romans 16:1).",
+        "Paul asks the Romans to “Welcome her in the Lord in a manner worthy of the saints” and to “assist her with anything she may need from you” (Romans 16:2). Paul mentions such letters of recommendation elsewhere too (2 Corinthians 3:1).",
+        "Paul had never visited Rome, so he gave the believers there her credentials.[^wikipedia-phoebe] Because he asks them to receive her, many readers infer that she carried the letter, or travelled with those who did.[^ellicott-romans-16] Verse 2 suggests she also had business of her own in Rome.[^wikipedia-romans-16]"
+      ],
+      "character": [
+        "Paul's two verses sketch a generous and trusted woman. His reason for helping her is simple: “For she has been a great help to many people, including me” (Romans 16:2).",
+        "Ellicott's Commentary wonders whether she cared for Paul in an illness, but the Bible does not say how she helped.[^ellicott-romans-16]"
+      ],
+      "allies-rivals": [
+        "Her chief ally in the Bible is Paul, who vouches for her. Next in his list come Priscilla and Aquila, the tentmakers who had worked beside him in Corinth and sailed with him from Cenchrea (Romans 16:3; Acts 18:2-3, 18).",
+        "Tertius, who wrote the letter down, and Paul's host in Corinth send their greetings at the end of the same chapter (Romans 16:22-23)."
+      ],
+      "end": [
+        "The Bible never mentions Phoebe again. It does not say whether she reached Rome, how long she stayed, or how her life ended."
+      ],
+      "later": [
+        "No later book of the Bible names her. The rules for deacons in 1 Timothy include a line about women, and readers still debate whether it means women deacons or deacons' wives (1 Timothy 3:11).[^wikipedia-phoebe]",
+        "Early church writers took her as a deacon. Origen, in the 3rd century, said this verse shows that women were made deacons in the Church.[^wikipedia-deaconess] Chrysostom noted that Paul names her before all the rest, calls her sister and gives her rank as deaconess.[^chrysostom-homily-30-romans]"
+      ],
+      "outside": [
+        "No record outside the Bible names Phoebe. A Roman letter of the early 2nd century shows women in her role, though. Pliny the Younger wrote that he had tortured two maidservants who were called deacons, to learn about the Christians.[^wikipedia-deaconess]",
+        "Archaeologists excavated the harbour of Cenchrea between 1962 and 1969. They found probable warehouses, fish tanks, a Christian basilica and over a hundred 4th-century panels of cut glass still in their packing crates.[^wikipedia-cenchreae]"
+      ],
+      "art": [
+        "Several churches keep a feast day for her. Catholics, the Orthodox and the Episcopal Church in the United States remember her on 3 September. The Lutheran Church–Missouri Synod keeps 25 October. The Evangelical Lutheran Church in America remembers her on 27 January, with Lydia of Thyatira and Dorcas.[^wikipedia-phoebe]"
+      ],
+      "questions": [
+        "Was Phoebe a deacon in the sense the word has today, or a servant in a more general sense?",
+        "If Phoebe carried the letter to Rome, what does that say about Paul's trust in her?",
+        "What kind of help could a patron give to Paul and a young church?"
+      ]
+    },
+    "hover": {
+      "role": "Servant of the church in Cenchrea",
+      "when-where": "Corinth's port, mid-50s AD",
+      "story": "Commended by Paul to Rome"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "2 verses",
+          "label": "about her, in Romans 16",
+          "source": "bsb"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "9 miles",
+          "label": "from Corinth to its port of Cenchrea",
+          "source": "ellicott-romans-16"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "in-dispute",
+        "text": "Servant, deacon or deaconess? The Greek word diakonos can mean any of them, and there is no scholarly consensus that it names an office here.[^wikipedia-deaconess]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "Phoebe heads the list of names in Romans 16. Chrysostom saw this as one of the many ways Paul gave her honour.[^chrysostom-homily-30-romans]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Over a hundred glass panels from the 4th century were found at Cenchrea still packed in their crates, never put up.[^wikipedia-cenchreae]"
+      }
+    }
+  }
 }

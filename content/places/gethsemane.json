@@ -19,11 +19,154 @@
     {
       "text": "After the supper Jesus went to a place called Gethsemane, prayed, and was arrested there.",
       "certainty": "scripture",
-      "refs": ["Mark 14:26", "Mark 14:32-46"]
+      "refs": ["Mark 14:26", "Mark 14:32-46"],
+      "section": "events"
+    },
+    {
+      "text": "Jesus took Peter, James and John farther in and asked them to keep watch, but three times he found them asleep.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:33-41", "Matt 26:37-45"],
+      "section": "events"
+    },
+    {
+      "text": "Jesus prayed that the cup would pass from him, yet not as he willed but as the Father willed.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:36", "Matt 26:39", "Luke 22:42"],
+      "section": "meaning"
+    },
+    {
+      "text": "John calls the place a garden across the Kidron Valley, where Jesus often met with his disciples, so Judas knew it.",
+      "certainty": "scripture",
+      "refs": ["John 18:1-2"],
+      "section": "facts"
+    },
+    {
+      "text": "Judas came with an armed crowd from the chief priests and gave Jesus a kiss as the signal.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:43-45", "Luke 22:47-48"],
+      "section": "events"
+    },
+    {
+      "text": "Peter cut off the right ear of the high priest's servant, Malchus; Luke says Jesus touched the ear and healed him.",
+      "certainty": "scripture",
+      "refs": ["John 18:10-11", "Luke 22:50-51"],
+      "section": "people"
+    },
+    {
+      "text": "All the disciples deserted Jesus and fled, and a young man in a linen cloth ran away naked.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:50-52"],
+      "section": "people"
+    },
+    {
+      "text": "Luke says Jesus went to the Mount of Olives as usual, and that he had spent his nights there that week.",
+      "certainty": "scripture",
+      "refs": ["Luke 21:37", "Luke 22:39"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "From the garden Jesus was taken to the high priest; John says first to Annas, father-in-law of Caiaphas.",
+      "certainty": "scripture",
+      "refs": ["Mark 14:53", "John 18:12-13"],
+      "section": "route"
+    },
+    {
+      "text": "The name Gethsemane comes from Aramaic or Hebrew words meaning “oil press.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gethsemane"],
+      "section": "facts"
+    },
+    {
+      "text": "A cave at the site was used for pressing olive oil in the late Second Temple period, according to Virgilio Corbo's dig in 1956.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gethsemane"],
+      "section": "landscape"
+    },
+    {
+      "text": "Carbon dating in 2012 put three of the garden's eight old olive trees at AD 1092, 1166 and 1198; the other five could not be dated.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gethsemane"],
+      "section": "landscape"
+    },
+    {
+      "text": "Christian pilgrims came to Gethsemane by 333, when the Pilgrim of Bordeaux visited, and Eusebius says believers went there to pray.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gethsemane"],
+      "section": "today"
+    },
+    {
+      "text": "The Church of All Nations, consecrated in 1924, stands over earlier Byzantine and Crusader churches and enshrines a rock where Jesus is said to have prayed.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-church-of-all-nations"],
+      "section": "visiting"
+    },
+    {
+      "text": "Eastern Orthodox tradition holds that Mary, Jesus' mother, was buried at Gethsemane.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-gethsemane"],
+      "section": "today"
+    },
+    {
+      "text": "Where exactly Gethsemane lay is not known; four church sites at the foot of the Mount of Olives claim it.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gethsemane"],
+      "section": "today",
+      "positions": [
+        {
+          "label": "The Latin garden",
+          "text": "The Catholic garden of old olive trees beside the Church of All Nations, built over the “Rock of the Agony,” is the best known, and pilgrims have prayed nearby since the 4th century.",
+          "sources": ["wikipedia-gethsemane", "wikipedia-church-of-all-nations"]
+        },
+        {
+          "label": "Other church sites",
+          "text": "Three other spots are claimed: one near the Tomb of the Virgin Mary to the north, a Greek Orthodox site to the east, and a Russian Orthodox orchard farther up.",
+          "sources": ["wikipedia-gethsemane"]
+        },
+        {
+          "label": "Somewhere else nearby",
+          "text": "In 1859 the missionary William McClure Thomson judged both sites of his day too close to the city and the road east, and placed the garden in a quiet valley several hundred yards to the north-east.",
+          "sources": ["wikipedia-gethsemane"]
+        }
+      ]
+    },
+    {
+      "text": "Whether Luke wrote the verses about the angel and the sweat like drops of blood (Luke 22:43-44) is debated, since early manuscripts differ.",
+      "certainty": "debated",
+      "sources": ["wikipedia-luke-22-43-44"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Part of Luke",
+          "text": "The verses are in the first hand of Codex Sinaiticus and in Codex Bezae, and 2nd-century writers such as Justin Martyr seem to know them.",
+          "sources": ["wikipedia-luke-22-43-44"]
+        },
+        {
+          "label": "Added later",
+          "text": "They are missing from two early papyri and from Codex Vaticanus and Codex Alexandrinus, and modern Greek editions set them in double brackets.",
+          "sources": ["wikipedia-luke-22-43-44"]
+        }
+      ]
     }
   ],
   "tags": {
-    "people": ["jesus", "peter", "judas-iscariot"]
+    "passages": [
+      "Matt 26:30-56",
+      "Mark 14:26-52",
+      "Luke 21:37",
+      "Luke 22:39-53",
+      "John 18:1-12",
+      "Heb 5:7"
+    ],
+    "people": [
+      "jesus",
+      "peter",
+      "james-son-of-zebedee",
+      "john-son-of-zebedee",
+      "judas-iscariot",
+      "caiaphas"
+    ],
+    "places": ["mount-of-olives", "kidron-valley", "jerusalem"],
+    "themes": ["discipleship", "loyalty", "redemption"]
   },
   "location": {
     "lat": 31.779419,
@@ -31,5 +174,105 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "Gethsemane is the place where Jesus prayed on the night he was arrested. After the Last Supper he crossed the Kidron Valley to the Mount of Olives, “to a place called Gethsemane” (Mark 14:32). There he prayed in deep distress, “Take this cup from Me. Yet not what I will, but what You will” (Mark 14:36). Then Judas arrived with an armed crowd and betrayed him with a kiss. The name means “oil press,” and its exact spot is not known.[^wikipedia-gethsemane]"
+      ],
+      "today": [
+        "Today the name belongs to a walled garden of old olive trees at the western foot of the Mount of Olives, across the Kidron Valley from the Old City of Jerusalem. Beside it stands the Catholic Church of All Nations.[^wikipedia-gethsemane][^wikipedia-church-of-all-nations] Franciscans have owned the garden since 1681, when knights from Croatia bought it and gave it to them.[^wikipedia-gethsemane]",
+        "Four church sites near the foot of the mountain claim to be the place, and modern scholars say its exact location is unknown.[^wikipedia-gethsemane] Pilgrims have come here since early times. The Pilgrim of Bordeaux visited in 333, and Eusebius wrote that “the faithful were accustomed to go there to pray.”[^wikipedia-gethsemane] Eastern Orthodox tradition also holds that Jesus' mother was buried at Gethsemane.[^wikipedia-gethsemane]"
+      ],
+      "facts": [
+        "The name comes from the Aramaic or Hebrew for “oil press.”[^wikipedia-gethsemane] Matthew and Mark call it “a place,” a word that can also mean an estate, and only John calls it a garden: across the Kidron Valley, “where they entered a garden” (John 18:1). Luke does not use the name at all, but says Jesus went “as usual to the Mount of Olives” (Luke 22:39).[^wikipedia-gethsemane]",
+        "John adds why Judas could find it: “Judas His betrayer also knew the place, because Jesus had often met there with His disciples” (John 18:2). Luke says that in his last week Jesus taught at the temple by day, “but every evening He went out to spend the night on the Mount of Olives” (Luke 21:37)."
+      ],
+      "landscape": [
+        "Gethsemane lay on the lower slope of the Mount of Olives, just across the Kidron Valley from the temple. It was an olive grove with an oil press, as its name suggests. In 1956 the Franciscan archaeologist Virgilio Corbo dug in a cave beside the garden, now called the Gethsemane Grotto, and found that it had been used to make olive oil in the late Second Temple period.[^wikipedia-gethsemane]",
+        "Eight very old olive trees grow in the Latin garden. In 2012 Italian researchers carbon-dated three of them to AD 1092, 1166 and 1198, and found all three grew from the same parent plant. The other trunks are hollow and could not be dated. Olive trees can regrow from their roots, so the tests leave open how old the grove itself may be.[^wikipedia-gethsemane]"
+      ],
+      "part-in-life": [
+        "For Jesus this was a place to withdraw and pray. Luke says he went there “as usual” (Luke 22:39), and John that he “had often met there with His disciples” (John 18:2). On the last night he came after the Passover meal: “when they had sung a hymn, they went out to the Mount of Olives” (Mark 14:26).",
+        "For the town around it, the grove was ordinary farmland. Its name, oil press, fits what Corbo found in the cave beside the garden.[^wikipedia-gethsemane]"
+      ],
+      "events": [
+        "Jesus told his disciples, “Sit here while I pray” (Mark 14:32). He took Peter, James and John farther and became “deeply troubled and distressed.” He said, “My soul is consumed with sorrow to the point of death. Stay here and keep watch” (Mark 14:33-34). Going on about “a stone's throw beyond them” (Luke 22:41), he fell to the ground and prayed.",
+        "“Abba, Father,” he said, “all things are possible for You. Take this cup from Me. Yet not what I will, but what You will” (Mark 14:36). He came back and found them sleeping: “Simon, are you asleep?” (Mark 14:37). “Watch and pray so that you will not enter into temptation. For the spirit is willing, but the body is weak” (Mark 14:38). Three times he prayed, and three times he found them asleep (Matthew 26:44-45).",
+        "Luke adds that “an angel from heaven appeared to Him and strengthened Him,” and that “His sweat became like drops of blood falling to the ground” (Luke 22:43-44). Many early manuscripts lack these two verses, and scholars debate whether Luke wrote them.[^wikipedia-luke-22-43-44]",
+        "Then Judas came with a crowd “armed with swords and clubs,” sent by the chief priests (Mark 14:43). He greeted Jesus, “Rabbi!” and kissed him (Mark 14:45). In John, Jesus stepped forward and said, “I am He,” and “they drew back and fell to the ground” (John 18:5-6). Peter struck with a sword, but Jesus said, “Shall I not drink the cup the Father has given Me?” (John 18:11). “Then everyone deserted Him and fled” (Mark 14:50)."
+      ],
+      "meaning": [
+        "Gethsemane stands for surrender in agony. Jesus did not hide his fear, and still prayed, “Yet not as I will, but as You will” (Matthew 26:39). Hebrews seems to remember this night: “He offered up prayers and petitions with loud cries and tears to the One who could save Him from death” (Hebrews 5:7). The cup he spoke of is one he chose to drink (John 18:11).",
+        "It also stands for the frailty of friends. The three slept while Jesus prayed, and he told them, “the spirit is willing, but the body is weak” (Mark 14:38). Catholic devotion counts the agony in the garden as the first of the Sorrowful Mysteries of the Rosary, and it inspired the devotion called the Holy Hour.[^wikipedia-agony-in-the-garden] Jesus had asked Peter, “Were you not able to keep watch with Me for one hour?” (Matthew 26:40)"
+      ],
+      "people": [
+        "Jesus came with his disciples and took three, Peter, James and John, closer to pray with him (Mark 14:33). Judas, who “knew the place” (John 18:2), led the arresting party. John says it was a band of soldiers with officers from the chief priests and Pharisees, carrying “lanterns, torches, and weapons” (John 18:3).",
+        "Only John names the high priest's servant whose ear Peter cut off: “The servant's name was Malchus” (John 18:10). Luke says Jesus “touched the man's ear and healed him” (Luke 22:51). Mark alone tells of a young man in a linen cloth who was seized and “ran away naked” (Mark 14:51-52)."
+      ],
+      "route": [
+        "On the last night Jesus left the city after the meal, “went out with His disciples across the Kidron Valley” (John 18:1), and climbed toward the Mount of Olives. After the arrest the soldiers “bound Him” and “brought Him first to Annas, who was the father-in-law of Caiaphas, the high priest that year” (John 18:12-13). Matthew says they led him “to the house of Caiaphas the high priest” (Matthew 26:57). Peter followed at a distance (Luke 22:54)."
+      ],
+      "visiting": [
+        "Visitors can walk in the Latin garden among the old olive trees, below the road that climbs the Mount of Olives. Next to it stands the Church of All Nations, also called the Basilica of the Agony. Built between 1922 and 1924 with gifts from many countries, it enshrines a section of bedrock where Jesus is said to have prayed.[^wikipedia-church-of-all-nations]",
+        "The church stands on the foundations of a 4th-century Byzantine basilica, destroyed by an earthquake in 746, and of a 12th-century Crusader chapel.[^wikipedia-church-of-all-nations] Its windows are of violet-dyed alabaster, to set a mood of sorrow, and its ceiling is painted deep blue like a night sky. In 2020 digging under the area found a ritual bath from the time of Jesus and remains of another Byzantine church.[^wikipedia-church-of-all-nations][^wikipedia-gethsemane]"
+      ]
+    },
+    "hover": {
+      "today": "Garden below the Mount of Olives",
+      "meaning": "Not my will, but Yours"
+    },
+    "eras": {
+      "jesus": "Jesus prays and is arrested",
+      "after-the-bible": "Pilgrims by 333; church built 1924"
+    },
+    "stats": {
+      "landscape": [
+        {
+          "value": "8",
+          "label": "ancient olive trees in the Latin garden",
+          "source": "wikipedia-gethsemane"
+        },
+        {
+          "value": "AD 1092",
+          "label": "the oldest dated tree",
+          "source": "wikipedia-gethsemane"
+        }
+      ],
+      "today": [
+        {
+          "value": "4",
+          "label": "church sites that claim the place",
+          "source": "wikipedia-gethsemane"
+        },
+        {
+          "value": "333",
+          "label": "the Pilgrim of Bordeaux visits",
+          "source": "wikipedia-gethsemane"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "1924",
+          "label": "Church of All Nations consecrated",
+          "source": "wikipedia-church-of-all-nations"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where was the garden? Four church sites at the foot of the Mount of Olives claim it. In 1859 William McClure Thomson thought them all too close to the road, and looked to a quiet valley farther north-east. Modern scholars say the exact spot is unknown.[^wikipedia-gethsemane]"
+      },
+      "facts": {
+        "kind": "did-you-know",
+        "text": "Gethsemane means “oil press.” Olives were crushed under heavy stones to squeeze out their oil, and a cave beside today's garden was used for just that in the time of Jesus.[^wikipedia-gethsemane]"
+      },
+      "events": {
+        "kind": "in-dispute",
+        "text": "Did Luke write about the angel and the bloody sweat? The verses (Luke 22:43-44) are in the first hand of Codex Sinaiticus and in Codex Bezae, and Justin Martyr seems to know them. But two early papyri, Codex Vaticanus and Codex Alexandrinus leave them out, and modern Greek editions print them in double brackets.[^wikipedia-luke-22-43-44]"
+      }
+    }
+  }
 }

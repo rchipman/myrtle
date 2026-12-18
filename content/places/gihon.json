@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "גִּיחוֹן",
+    "text": "גִּיחוֹן",
     "translit": "Giḥon"
   },
   "aliases": [],
@@ -17,23 +17,171 @@
     {
       "text": "Zadok the priest anointed Solomon at Gihon.",
       "certainty": "scripture",
-      "refs": ["1Kgs 1:38-39"]
+      "refs": ["1Kgs 1:38-39"],
+      "section": "events"
     },
     {
       "text": "Hezekiah later blocked the upper outlet of the Gihon and channeled it to the west side of the City of David.",
       "certainty": "scripture",
-      "refs": ["2Chr 32:30"]
+      "refs": ["2Chr 32:30"],
+      "section": "events"
     },
     {
       "text": "The Gihon Spring is in the Kidron Valley and was Jerusalem's main water source.",
       "certainty": "consensus",
-      "sources": ["wikipedia-gihon-spring"]
+      "sources": ["wikipedia-gihon-spring"],
+      "section": "facts"
+    },
+    {
+      "text": "David ordered that Solomon be taken down to Gihon on the king's own mule and anointed there, so that the people would know he was king.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:32-35"],
+      "section": "route"
+    },
+    {
+      "text": "Adonijah's guests at En-rogel heard the horn and the shouting from Gihon and scattered.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:41-49"],
+      "section": "people"
+    },
+    {
+      "text": "Facing Sennacherib, Hezekiah's people stopped up the springs outside the city so the Assyrians would find no water.",
+      "certainty": "scripture",
+      "refs": ["2Chr 32:2-4"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "Kings says Hezekiah made the pool and the tunnel that brought water into the city.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 20:20"],
+      "section": "events"
+    },
+    {
+      "text": "Manasseh rebuilt the outer wall of the City of David from west of Gihon to the Fish Gate.",
+      "certainty": "scripture",
+      "refs": ["2Chr 33:14"],
+      "section": "events"
+    },
+    {
+      "text": "The name Gihon is thought to come from a Hebrew word meaning “gushing forth.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gihon-spring"],
+      "section": "facts"
+    },
+    {
+      "text": "The spring is intermittent; before modern overpumping it flowed three to five times a day in winter and once or twice a day in other seasons.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gihon-spring"],
+      "section": "facts"
+    },
+    {
+      "text": "The Siloam tunnel winds about 533 m from the spring to the Pool of Siloam, dropping only about 30 cm, and the Siloam inscription says two teams dug it from either end.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-siloam-tunnel", "wikipedia-siloam-inscription"],
+      "section": "landscape"
+    },
+    {
+      "text": "Earlier water systems served the spring: a Middle Bronze Age channel, and a system of tunnels with the natural shaft Charles Warren found in 1867.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gihon-spring", "wikipedia-warrens-shaft"],
+      "section": "landscape"
+    },
+    {
+      "text": "The spring, the tunnel and the Pools of Siloam are now part of an archaeological park, and visitors can wade through the tunnel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-city-of-david"],
+      "section": "visiting"
+    },
+    {
+      "text": "Who dug the Siloam tunnel, and when, is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-siloam-tunnel",
+        "physicsworld-siloam-dating",
+        "wikipedia-warrens-shaft"
+      ],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Hezekiah, about 700 BC",
+          "text": "Most hold that Hezekiah had it dug in the late 8th century BC, against the Assyrian threat, as Kings and Chronicles say; radiocarbon dating published in 2003 fits that date.",
+          "sources": ["wikipedia-warrens-shaft", "physicsworld-siloam-dating"]
+        },
+        {
+          "label": "Some decades earlier",
+          "text": "Ronny Reich and Eli Shukron, who dug in and around the tunnel, think the evidence points several decades earlier, to the late 9th or early 8th century BC.",
+          "sources": ["wikipedia-siloam-tunnel"]
+        }
+      ]
+    },
+    {
+      "text": "When the towers guarding the spring were built is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gihon-spring", "wikipedia-warrens-shaft"],
+      "section": "today",
+      "positions": [
+        {
+          "label": "Middle Bronze Age",
+          "text": "The diggers, Ronny Reich and Eli Shukron, dated the Spring Tower and its fortified passage to about 1800 to 1700 BC, and Reich has defended that date.",
+          "sources": ["wikipedia-warrens-shaft", "wikipedia-gihon-spring"]
+        },
+        {
+          "label": "Late 9th century BC",
+          "text": "A 2017 radiocarbon study by the Weizmann Institute put the latest dates in the late 9th century BC; Israel Finkelstein suggests a Bronze Age tower may have been rebuilt then.",
+          "sources": ["wikipedia-gihon-spring"]
+        }
+      ]
+    },
+    {
+      "text": "Whether the “water shaft” David's men used to take Jerusalem (2 Samuel 5:8) was Warren's Shaft by the Gihon is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-warrens-shaft"],
+      "section": "people",
+      "positions": [
+        {
+          "label": "Warren's Shaft",
+          "text": "Some have taken the Hebrew word tsinnor to mean Warren's Shaft, and a man of Warren's team showed it could be climbed.",
+          "sources": ["wikipedia-warrens-shaft"]
+        },
+        {
+          "label": "Another passage, or another meaning",
+          "text": "Others point to the fortified passage down to the spring, or to other tunnels. The Hebrew word has several meanings, so reading it as a shaft is open to question.",
+          "sources": ["wikipedia-warrens-shaft"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Kgs 1:33-45", "2Chr 32:30"],
-    "people": ["solomon", "zadok", "nathan", "benaiah"],
-    "places": ["jerusalem", "kidron-valley"]
+    "passages": [
+      "1Kgs 1:32-49",
+      "2Sam 5:6-8",
+      "2Kgs 20:20",
+      "2Chr 32:2-4",
+      "2Chr 32:30",
+      "2Chr 33:14",
+      "Isa 22:9-11",
+      "John 9:7"
+    ],
+    "people": [
+      "solomon",
+      "zadok",
+      "nathan",
+      "benaiah",
+      "david",
+      "adonijah",
+      "joab",
+      "hezekiah",
+      "sennacherib",
+      "king-manasseh"
+    ],
+    "places": [
+      "jerusalem",
+      "kidron-valley",
+      "pool-of-siloam",
+      "zion",
+      "fish-gate"
+    ],
+    "themes": ["providence"]
   },
   "location": {
     "lat": 31.772919,
@@ -41,5 +189,105 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "The Gihon Spring was the water source that made ancient Jerusalem possible. It rises in the Kidron Valley below the City of David, the oldest part of the city.[^wikipedia-gihon-spring][^wikipedia-city-of-david] Solomon was anointed king there (1 Kings 1:38-39). Later Hezekiah “blocked the upper outlet of the Spring of Gihon and channeled it down to the west side of the City of David” (2 Chronicles 32:30). His tunnel still carries the water to the Pool of Siloam.[^wikipedia-siloam-tunnel]"
+      ],
+      "today": [
+        "The spring still flows, in a cave at the foot of the eastern slope of the City of David, in the Kidron Valley.[^wikipedia-gihon-spring] It lies inside an archaeological park that takes in the spring, the tunnels and the Pools of Siloam.[^wikipedia-city-of-david] Because the water table has dropped, the spring no longer surges on its own as it once did, and it is now kept flowing by pumping.[^wikipedia-city-of-david]",
+        "Around the spring stand the remains of massive stone towers, found in 1997 while a visitor centre was being built.[^wikipedia-gihon-spring] When they were built is debated: the diggers dated them to the Middle Bronze Age, and a 2017 study to the late 9th century BC.[^wikipedia-gihon-spring] The spring is also known as the Fountain of the Virgin, from a story that Mary washed the infant Jesus' clothes there.[^wikipedia-gihon-spring]"
+      ],
+      "facts": [
+        "The name Gihon is thought to come from the Hebrew for “gushing forth.”[^wikipedia-gihon-spring] It is one of the world's major intermittent springs. Before modern pumping lowered the water table, it gushed three to five times a day in winter, twice a day in summer and once a day in autumn, perhaps because its underground reservoir drains like a siphon.[^wikipedia-gihon-spring]",
+        "It gives about 600,000 cubic metres of water a year, far more than any other spring in the area.[^wikipedia-gihon-spring] The same name is given to the second river of Eden, which “winds through the whole land of Cush” (Genesis 2:13). Jerusalem's water company today is named Hagihon, after the spring.[^wikipedia-gihon-spring]"
+      ],
+      "landscape": [
+        "The spring rises in a cave about 6 m by 2 m on the east side of the ridge that held the first city, about 535 m north of the Pool of Siloam.[^wikipedia-gihon-spring] Because it lay outside and below the walls, the people of every age found ways to reach it safely. A channel cut in the Middle Bronze Age and covered with slabs led its water to the oldest pool of Siloam.[^wikipedia-gihon-spring]",
+        "Later a system of tunnels led down from inside the city to the spring, beside a natural shaft that Charles Warren found in 1867.[^wikipedia-warrens-shaft] Finally the Siloam tunnel was cut through the rock, winding about 533 m under the City of David to the Pool of Siloam, with a drop of only about 30 cm.[^wikipedia-siloam-tunnel] An inscription found in it tells how two teams dug from either end and met.[^wikipedia-siloam-inscription]"
+      ],
+      "part-in-life": [
+        "Jerusalem stood where it did because of this spring.[^wikipedia-city-of-david] It gave the town its drinking water and watered gardens in the Kidron Valley.[^wikipedia-gihon-spring] Because it flowed in bursts, the city needed pools to store its water.[^wikipedia-gihon-spring]",
+        "In war the spring was the city's weak point. When Sennacherib came, Hezekiah's people stopped up the springs outside the walls: “Why should the kings of Assyria come and find plenty of water?” (2 Chronicles 32:4). The tunnel kept the water inside the walls, where a besieging army could not reach it.[^wikipedia-siloam-tunnel]"
+      ],
+      "events": [
+        "When David was old, his son Adonijah made himself king. Nathan and Bathsheba warned David, and he ordered Solomon set on the king's mule and taken “down to Gihon” (1 Kings 1:33). There “Zadok the priest took the horn of oil from the tabernacle and anointed Solomon. Then they blew the ram's horn, and all the people proclaimed, ‘Long live King Solomon!’” (1 Kings 1:39).",
+        "Hezekiah turned the spring into a defence. Kings says he “constructed the pool and the tunnel to bring water into the city” (2 Kings 20:20), and Chronicles that he channeled the Gihon “down to the west side of the City of David” (2 Chronicles 32:30). This is usually taken as the Siloam tunnel, though some date the tunnel a few decades earlier.[^wikipedia-siloam-tunnel] Later Manasseh built a wall “from west of Gihon in the valley” (2 Chronicles 33:14)."
+      ],
+      "meaning": [
+        "Gihon is where a king was made. The anointing there settled who would follow David, and the joy was so loud “that the earth was split by the sound” (1 Kings 1:40).",
+        "Gihon also stands for the question of where trust lies. Isaiah watched Jerusalem prepare its water for a siege and said, “You built a reservoir between the walls for the waters of the ancient pool, but you did not look to the One who made it” (Isaiah 22:11). Centuries later the spring's water filled the Pool of Siloam, where Jesus told a man born blind, “Go, wash” (John 9:7).[^wikipedia-pool-of-siloam]"
+      ],
+      "people": [
+        "Solomon's anointing gathered a cast: Zadok the priest, Nathan the prophet, Benaiah son of Jehoiada and the Cherethites and Pelethites (1 Kings 1:38). Down the valley at En-rogel, Adonijah and his guests, among them Joab, heard the noise. “Why is the city in such a loud uproar?” Joab asked (1 Kings 1:41). When they heard the news, the guests “arose in terror and scattered” (1 Kings 1:49).",
+        "Hezekiah and his diggers shaped the spring for good. Some have also linked David and Joab with it, reading the “water shaft” of 2 Samuel 5:8 as Warren's Shaft, but that reading is debated.[^wikipedia-warrens-shaft]"
+      ],
+      "route": [
+        "Solomon's road to the throne ran down to the spring and back up. David said, “Set my son Solomon on my own mule and take him down to Gihon” (1 Kings 1:33), and then, “you shall go up with him, and he is to come and sit on my throne” (1 Kings 1:35). The spring's water ran the other way, through Hezekiah's tunnel to the Pool of Siloam, at the south end of the City of David.[^wikipedia-siloam-tunnel]"
+      ],
+      "visiting": [
+        "The spring, the tunnels and the Pools of Siloam belong to the City of David archaeological park, south of the Old City walls. Visitors can wade through the Siloam tunnel, where the spring's water still flows, from the spring to the pool.[^wikipedia-city-of-david] The park lies in the Wadi Hilweh area of Silwan, a Palestinian neighbourhood of East Jerusalem, and its running by the Ir David Foundation is disputed.[^wikipedia-city-of-david][^wikipedia-gihon-spring]",
+        "The Siloam inscription, cut into the tunnel wall, was found in 1880 and taken out in 1890. It is now in the Istanbul Archaeology Museum, and a copy is shown in the Israel Museum.[^wikipedia-siloam-inscription]"
+      ]
+    },
+    "hover": {
+      "today": "Spring in the City of David park",
+      "meaning": "Where Solomon was made king"
+    },
+    "eras": {
+      "kingdom": "Solomon anointed king here",
+      "divided-kingdom": "Hezekiah's tunnel carries its water",
+      "jesus": "Its water fills the Pool of Siloam",
+      "after-the-bible": "Warren finds his shaft, 1867"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "~600,000 m³",
+          "label": "water a year",
+          "source": "wikipedia-gihon-spring"
+        },
+        {
+          "value": "3–5",
+          "label": "gushes a day in winter, before pumping",
+          "source": "wikipedia-gihon-spring"
+        }
+      ],
+      "landscape": [
+        {
+          "value": "~533 m",
+          "label": "length of the Siloam tunnel",
+          "source": "wikipedia-siloam-tunnel"
+        },
+        {
+          "value": "~30 cm",
+          "label": "drop from end to end",
+          "source": "wikipedia-siloam-tunnel"
+        }
+      ],
+      "today": [
+        {
+          "value": "1997",
+          "label": "the spring's towers found",
+          "source": "wikipedia-gihon-spring"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Did Hezekiah dig the Siloam tunnel? Most say yes, as Kings and Chronicles tell it, and radiocarbon dating published in 2003 fits his time. Ronny Reich and Eli Shukron, who dug there, think it was cut several decades earlier.[^wikipedia-siloam-tunnel][^physicsworld-siloam-dating]"
+      },
+      "landscape": {
+        "kind": "did-you-know",
+        "text": "The tunnel was dug by two teams working from opposite ends. Its inscription tells how, with three cubits left, a man's voice could be heard calling through the rock, and then they broke through, axe against axe. How they kept on course is still not fully understood.[^wikipedia-siloam-inscription][^wikipedia-siloam-tunnel]"
+      },
+      "people": {
+        "kind": "look-closer",
+        "text": "Did David's men climb up from the spring? 2 Samuel 5:8 says, “Whoever attacks the Jebusites must use the water shaft.” One of Charles Warren's men climbed the shaft by the spring to show it could be done, but the Hebrew word may not mean a shaft at all.[^wikipedia-warrens-shaft]"
+      }
+    }
+  }
 }
