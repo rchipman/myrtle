@@ -327,7 +327,10 @@ export function OpenBook({
   under,
   cover,
   still,
+  page,
 }: {
+  /** One page at a time, on a phone (opening-book-phone): the page shown, the cover being 0; the lift's arrows turn it. */
+  page?: number;
   /** Turned only by the celebration it is in: no clicks, keys or arrows from the reader. */
   still?: boolean;
   /** In place of the leather cover, for a celebration that changes it. */
@@ -395,7 +398,13 @@ export function OpenBook({
   const leaves: [ReactNode, ReactNode][] = [];
   for (let i = 0; i < pages.length; i += 2)
     leaves.push([pages[i], pages[i + 1]]);
-  const { open, moving, go } = useLeaves(leaves.length, 0, openTo, !still);
+  const { open, moving, go } = useLeaves(
+    leaves.length,
+    0,
+    page === undefined ? openTo : Math.ceil(page / 2),
+    !still && page === undefined,
+  );
+  const single = page !== undefined;
   return (
     <div className={cn("relative", still && "pointer-events-none")}>
       <Leaves
@@ -406,6 +415,7 @@ export function OpenBook({
         bare
         w={W}
         h={H}
+        page={page}
       />
       {/* hung below the book, outside its box, and shown only once it has landed */}
       <div
@@ -415,8 +425,13 @@ export function OpenBook({
         )}
         style={{ opacity: settled ? 1 : 0 }}
       >
-        <LeafNav open={open} n={leaves.length} go={go} onDark />
-        {under}
+        {/* on a phone the lift hangs its own 44px arrows here, so the link sits under them */}
+        {single ? (
+          <div className="mt-17">{under}</div>
+        ) : (
+          <LeafNav open={open} n={leaves.length} go={go} onDark />
+        )}
+        {!single && under}
       </div>
     </div>
   );
@@ -470,6 +485,9 @@ export function OpeningBook({
   const page = pages.findIndex((p) =>
     p.some((l) => l.kind === "chapter" && l.line.chapter === next),
   );
+  // cover, inside cover, the chapter pages, an end paper if the count is even, the back board
+  const inner = 2 + pages.length;
+  const total = inner + (inner % 2 === 0 ? 1 : 0) + 1;
   const openAt = read === 0 ? 1 : Math.floor((Math.max(0, page) + 2 + 1) / 2);
   // the name says what the cover says ("the book of Ruth"), so a voice
   // command naming what's seen reaches it (WCAG 2.5.3, label in name)
@@ -495,7 +513,9 @@ export function OpeningBook({
           reflected={reflected}
         />
       }
-      book={(turn, settled) => (
+      pages={total}
+      openPage={read === 0 ? 1 : Math.max(0, page) + 2}
+      book={(turn, settled, single) => (
         <OpenBook
           s={s}
           read={read}
@@ -506,7 +526,8 @@ export function OpeningBook({
           award={award}
           won={won}
           reflected={reflected}
-          openTo={turn}
+          openTo={single ? 0 : turn}
+          page={single ? turn : undefined}
           settled={settled}
           under={under}
         />

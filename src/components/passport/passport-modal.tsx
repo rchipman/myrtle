@@ -231,7 +231,7 @@ export function LiftBook({
         Math.min(
           1.4,
           (window.innerWidth - 32) / w,
-          (window.innerHeight - 72 - 2 * NAV) / h,
+          (window.innerHeight - 72 - 2 * Math.max(NAV, below)) / h,
         )
       : Math.min(
           1,
