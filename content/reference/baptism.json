@@ -32,7 +32,25 @@
       "text": "Baptism is a Christian rite of initiation with water, by sprinkling, pouring or immersion.",
       "certainty": "consensus",
       "sources": ["wikipedia-baptism"]
+    },
+    {
+      "text": "The Greek baptizo is usually glossed “dip” or “immerse,” though dictionaries disagree whether the word alone settles the mode; early practice included immersion and pouring.",
+      "certainty": "debated",
+      "sources": ["rrf-biblehub-baptism"],
+      "positions": [
+        {
+          "label": "Immersion",
+          "text": "Some entries read baptizo as “dip” or “immerse,” and Romans 6 as burial and rising.",
+          "sources": ["rrf-biblehub-baptism"]
+        },
+        {
+          "label": "Mode not fixed",
+          "text": "Easton's holds that Scripture does not require one mode, and an ISBE entry notes a wider range of meaning, including ceremonial pouring.",
+          "sources": ["rrf-biblehub-baptism"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

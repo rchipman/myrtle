@@ -6,7 +6,7 @@
   "summary": "An old temple word. In 1 John, Jesus is the sacrifice that deals with sin; older Bibles say “propitiation.”",
   "body": [
     "In the temple, a sacrifice for sin was offered so that a person could be put right with God. 1 John uses the Greek word hilasmos twice for Jesus: he is “the atoning sacrifice for our sins” (1 John 2:2, 4:10).",
-    "Translators differ on the word. The King James Version says “propitiation,” the turning away of anger. In 1935 C. H. Dodd argued for “expiation,” the wiping away of sin, and some modern Bibles, such as the RSV, use that word. Others say “atoning sacrifice” or “sacrifice of atonement.”"
+    "Translators differ on the word. The King James Version says “propitiation,” the turning away of anger. In the 1930s C. H. Dodd argued for “expiation,” the wiping away of sin, and the RSV uses that word. In 1957 Roger Nicole answered that “propitiate” is more exact, because someone must be the one who demands expiation. Many other Bibles say “atoning sacrifice.”"
   ],
   "refs": ["1John 2:2", "1John 4:10", "Rom 3:25"],
   "claims": [
@@ -16,10 +16,30 @@
       "refs": ["1John 2:2", "1John 4:10"]
     },
     {
-      "text": "Hilasmos appears in 1 John 2:2 and 4:10. The King James Version renders the word group as propitiation, the RSV as expiation, and the NIV and NRSV as sacrifice of atonement.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-propitiation"]
+      "text": "Hilasmos appears in 1 John 2:2 and 4:10. Translators differ on its sense.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-propitiation",
+        "nicole-christianity-today-propitiation",
+        "rrf-easton-propitiation"
+      ],
+      "positions": [
+        {
+          "label": "Propitiation",
+          "text": "The King James Version renders it “propitiation.” Nicole argued that “expiate” and “purify” are less specific than “propitiate,” and that someone must demand expiation.",
+          "sources": [
+            "wikipedia-propitiation",
+            "nicole-christianity-today-propitiation"
+          ]
+        },
+        {
+          "label": "Expiation",
+          "text": "C. H. Dodd argued for “expiation” in the 1930s, and the RSV uses it. The view won wide support at first.",
+          "sources": ["wikipedia-propitiation"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

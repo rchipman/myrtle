@@ -5,7 +5,7 @@
   "forms": ["burdens"],
   "summary": "A heavy load to carry. Several prophets use the same Hebrew word, massa, for a weighty message from God, often one against a nation.",
   "body": [
-    "The Hebrew word massa comes from a root that means to lift or carry. It can mean an ordinary load: Jeremiah tells the people not to carry a load through Jerusalem’s gates on the Sabbath (Jeremiah 17:21-22).",
+    "The Hebrew word massa means a burden or load. It can mean an ordinary load: Jeremiah tells the people not to carry a load through Jerusalem’s gates on the Sabbath (Jeremiah 17:21-22).",
     "The prophets also use massa as a title for a hard message. Isaiah has a burden against Babylon, Habakkuk a burden he received in a vision, and Nahum a burden against Nineveh (Isaiah 13:1; Habakkuk 1:1; Nahum 1:1). Some translations call it an oracle instead. In Jeremiah 23, God turns the word around: the people who ask for a burden from the LORD are told they have become one."
   ],
   "refs": [
@@ -18,9 +18,14 @@
   ],
   "claims": [
     {
-      "text": "The Hebrew noun massa means a burden or load, from a root meaning to lift or carry.",
+      "text": "The Hebrew noun massa means a burden or load, from the root n-s-ʾ.",
       "certainty": "consensus",
       "sources": ["wiktionary-massa"]
+    },
+    {
+      "text": "A burden can be a physical load, a hard task, or a prophecy of coming calamity.",
+      "certainty": "consensus",
+      "sources": ["rrf-easton-burden"]
     },
     {
       "text": "Nahum, Isaiah, Habakkuk and Malachi each call a prophetic message a burden.",
@@ -33,5 +38,6 @@
       "refs": ["Jer 17:21-22", "Jer 23:33-36"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -4,10 +4,10 @@
   "placeholder": "artifact",
   "term": "broken pottery",
   "forms": ["potsherd", "potsherds"],
-  "summary": "Pieces of smashed clay pots lay everywhere in an ancient town. People scraped with them, scooped with them and even wrote letters on them.",
+  "summary": "Pieces of smashed clay pots lay everywhere in an ancient town. Job scraped his sores with one, and scribes wrote short notes on them.",
   "body": [
-    "Clay jars and bowls broke all the time, and the pieces, called potsherds, piled up on every rubbish heap outside the town. A sharp shard was the nearest tool to hand for anyone sitting there. Job, covered in sores and sitting among the ashes, takes one to scrape his skin.",
-    "Shards were also the cheap notepaper of the ancient world. Scribes wrote short letters, receipts and lists on them in ink. Archaeologists call these written pieces ostraca, and finds such as the Lachish letters were written this way."
+    "Clay jars and bowls broke all the time, and the pieces, called potsherds, were cheap and plentiful. Job, covered in sores and sitting among the ashes, takes one to scrape his skin.",
+    "Shards were also cheap writing material. People wrote short, everyday notes on them in ink. Archaeologists call these written pieces ostraca, and finds such as the Lachish letters, from about 590 BC, were written this way."
   ],
   "refs": ["Job 2:8", "Job 41:30", "Ps 22:15"],
   "claims": [
@@ -15,6 +15,11 @@
       "text": "Job took a piece of broken pottery to scrape himself as he sat among the ashes.",
       "certainty": "scripture",
       "refs": ["Job 2:8"]
+    },
+    {
+      "text": "A potsherd is a fragment of broken earthenware.",
+      "certainty": "consensus",
+      "sources": ["rrf-easton-potsherd"]
     },
     {
       "text": "Ostraca are pieces of pottery with writing on them, a cheap writing surface in the ancient Near East.",
@@ -27,5 +32,6 @@
       "sources": ["wikipedia-lachish-letters"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
