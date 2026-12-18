@@ -13,12 +13,25 @@
   },
   "aliases": ["Hadassah", "Queen Esther"],
   "placeholder": "queen",
-  "summary": "A Jewish orphan raised by her cousin Mordecai in Susa who became queen of Persia. She risked her life to go to the king unsummoned and saved her people from Haman's decree.",
+  "summary": "A Jewish orphan raised by her cousin Mordecai who became queen of Persia. She risked her life to save her people.",
   "claims": [
     {
       "text": "Esther, also called Hadassah, was an orphan raised by her cousin Mordecai as his own daughter.",
       "certainty": "scripture",
       "refs": ["Esth 2:7"],
+      "section": "family",
+      "sources": ["ej-esther"]
+    },
+    {
+      "text": "The name Esther is probably from Old Persian for star. Jews often had two names, as Esther did with Hadassah.",
+      "certainty": "consensus",
+      "sources": ["ej-esther"],
+      "section": "family"
+    },
+    {
+      "text": "Rabbinic tradition makes Esther a descendant of King Saul, orphaned at birth, and one of the four most beautiful women in the world.",
+      "certainty": "tradition",
+      "sources": ["ej-esther"],
       "section": "family"
     },
     {
@@ -83,6 +96,7 @@
     "themes": ["providence", "loyalty", "hope"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -94,7 +108,7 @@
       ],
       "family": [
         "Esther was the daughter of Abihail. When her parents died, her cousin Mordecai, of the tribe of Benjamin, “had taken her as his own daughter” (Esther 2:5, 7, 15). Her Hebrew name was Hadassah, which means myrtle.[^wikipedia-esther]",
-        "The name Esther may come from Ishtar, a Babylonian goddess, or from a Persian word for star.[^wikipedia-esther] She became the wife of Xerxes after Queen Vashti was put aside (Esther 2:17). The book names no children."
+        "The name Esther may come from Ishtar, a Babylonian goddess, or from a Persian word for star.[^wikipedia-esther] The Encyclopaedia Judaica judges Old Persian “star” the probable source, and says double names were common among Jews, as in Hadassah and Esther.[^ej-esther] Rabbinic tradition adds that she descended from King Saul and was orphaned at birth.[^ej-esther] She became the wife of Xerxes after Queen Vashti was put aside (Esther 2:17). The book names no children."
       ],
       "role": [
         "Esther was queen of Persia, but her power had limits. By law, anyone who came to the king in the inner court uncalled could be put to death, unless he held out his gold scepter (Esther 4:11). She had not been called to him for thirty days.",

@@ -25,20 +25,20 @@
       "refs": ["Ps 89:1"]
     },
     {
-      "text": "Whether this Ethan is the Levite singer Ethan of Chronicles, who led music with Heman and Asaph, is debated.",
+      "text": "Whether Ethan the wise man of Kings is the same as the Levite singer Ethan of Chronicles, who led music with Heman and Asaph, is debated.",
       "certainty": "debated",
       "refs": ["1Chr 15:17-19", "1Kgs 4:31"],
-      "sources": ["wikipedia-psalm-89"],
+      "sources": ["ej-ethan", "ellicott-psalms-89", "wikipedia-psalm-89"],
       "positions": [
         {
           "label": "The same man",
-          "text": "Some readers think the wise man of Kings and the Levite singer of Chronicles are one person, so Psalm 89 comes from David’s temple singers.",
-          "sources": ["wikipedia-psalm-89"]
+          "text": "The Encyclopaedia Judaica takes the wise man and the Temple singer to be one man, an Ezrahite, a member of the older native population of the land, whose 'wisdom' was skill in psalm-singing. Chronicles gives him Levite ancestry.",
+          "sources": ["ej-ethan"]
         },
         {
-          "label": "A name on a later psalm",
-          "text": "Many scholars think Psalm 89 laments the fall of David’s line and was written long after Solomon, perhaps after the exile began. The heading may honor a famous singer rather than name the writer.",
-          "sources": ["wikipedia-psalm-89"]
+          "label": "A later psalm under his name",
+          "text": "Ellicott reads Psalm 89 as coming from a time of national trouble after the Captivity, and thinks the heading may have confused the old sage with the singer. Some other scholars likewise date it after the exile began.",
+          "sources": ["ellicott-psalms-89", "wikipedia-psalm-89"]
         }
       ]
     }
@@ -48,5 +48,6 @@
     "people": ["heman", "asaph", "solomon", "david"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

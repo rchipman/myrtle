@@ -12,7 +12,7 @@
   },
   "placeholder": "greek",
   "standInTake": "placeholder-greek",
-  "summary": "A believer from Colossae who brought the gospel to his hometown and worked for the churches of the Lycus valley. He was with Paul when Colossians and Philemon were written and is called Paul's fellow prisoner.",
+  "summary": "A believer from Colossae who brought the gospel there and worked for the Lycus valley churches. Paul calls him a fellow prisoner.",
   "claims": [
     {
       "text": "Colossians says the church learned the gospel from Epaphras, Paul's beloved fellow servant and a faithful minister of Christ, who told Paul of their love.",
@@ -20,7 +20,7 @@
       "refs": ["Col 1:7-8"]
     },
     {
-      "text": "Epaphras, “one of you,” sends greetings, wrestles in prayer for the Colossians, and works hard for the believers in Laodicea and Hierapolis.",
+      "text": "Epaphras, “one of you,” sends greetings, is always striving for the Colossians in his prayers, and has great zeal for them and for those in Laodicea and Hierapolis.",
       "certainty": "scripture",
       "refs": ["Col 4:12-13"]
     },
@@ -30,14 +30,19 @@
       "refs": ["Phlm 23"]
     },
     {
-      "text": "The scholar Douglas Moo infers that Epaphras was a native of Colossae, perhaps brought to faith by Paul during his years in Ephesus.",
+      "text": "The scholar Douglas Moo infers that Epaphras was a native of Colossae, perhaps converted by Paul himself during his ministry in Ephesus.",
       "certainty": "consensus",
       "sources": ["wikipedia-epaphras"]
     },
     {
-      "text": "His name is a short form of Epaphroditus, but most think he was not the Epaphroditus of Philippians.",
+      "text": "Ellicott calls Epaphras the first preacher of the gospel at Colossae, and says the news he brought of a new false teaching there prompted Paul's letter.",
       "certainty": "consensus",
-      "sources": ["wikipedia-epaphroditus"]
+      "sources": ["ellicott-colossians-1"]
+    },
+    {
+      "text": "His name was often shortened from Epaphroditus, but the two are probably different men: Ellicott calls the identification with the Philippians' envoy extremely precarious, since the name was common.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epaphroditus", "ellicott-philippians-2"]
     }
   ],
   "tags": {
@@ -45,5 +50,6 @@
     "people": ["paul"],
     "places": ["colossae", "laodicea", "hierapolis", "ephesus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

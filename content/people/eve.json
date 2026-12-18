@@ -16,9 +16,19 @@
   "summary": "The first woman in Genesis, whom Adam names Eve because she would be the mother of all the living.",
   "claims": [
     {
+      "text": "The man first called her woman, because she was taken from man.",
+      "certainty": "scripture",
+      "refs": ["Gen 2:23"]
+    },
+    {
       "text": "Adam named his wife Eve, because she would be the mother of all the living.",
       "certainty": "scripture",
       "refs": ["Gen 3:20"]
+    },
+    {
+      "text": "The name Eve is Hebrew hawwah, which the text links to the word for life, hayyah.",
+      "certainty": "consensus",
+      "sources": ["nce-eve"]
     },
     {
       "text": "Eve gave birth to Cain and later to Abel.",
@@ -32,5 +42,6 @@
     "places": ["eden"],
     "themes": ["the-fall"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -12,7 +12,7 @@
   },
   "aliases": ["Hananiah son of Azzur"],
   "placeholder": "prophet",
-  "summary": "A prophet from Gibeon who said Babylon's yoke would be broken within two years. He broke the yoke on Jeremiah's neck and died that same year.",
+  "summary": "A prophet from Gibeon who said Babylon's yoke would break within two years. He broke Jeremiah's yoke and died that same year.",
   "claims": [
     {
       "text": "Hananiah son of Azzur, a prophet from Gibeon, said God had broken the yoke of the king of Babylon.",
@@ -20,9 +20,9 @@
       "refs": ["Jer 28:1-2"]
     },
     {
-      "text": "He said that within two years the articles of the temple would be brought back.",
+      "text": "In the fourth year of Zedekiah he said that within two years the temple vessels and the exiles, including Jeconiah, would be brought back.",
       "certainty": "scripture",
-      "refs": ["Jer 28:3"]
+      "refs": ["Jer 28:1", "Jer 28:3-4"]
     },
     {
       "text": "Hananiah took the yoke off Jeremiah's neck and broke it.",
@@ -30,14 +30,25 @@
       "refs": ["Jer 28:10"]
     },
     {
-      "text": "Hananiah died in the seventh month of that year.",
+      "text": "Jeremiah answered that God had put an iron yoke on the nations, and the test of a prophet was whether his word came true.",
       "certainty": "scripture",
-      "refs": ["Jer 28:17"]
+      "refs": ["Jer 28:9", "Jer 28:13-14"],
+      "sources": ["ellicott-jeremiah-28"]
     },
     {
-      "text": "The Talmud says Hananiah reasoned his message from Jeremiah's own words about Elam and spoke what God had not told him.",
+      "text": "Jeremiah told him God had not sent him and that he would die that year; Hananiah died in the seventh month.",
+      "certainty": "scripture",
+      "refs": ["Jer 28:15-17"]
+    },
+    {
+      "text": "The Talmud says Hananiah reasoned his message from Jeremiah's own words about breaking the bow of Elam, and so spoke what God had not told him.",
       "certainty": "tradition",
-      "sources": ["talmud-sanhedrin-89a"]
+      "sources": ["talmud-sanhedrin-89a", "talmud-sanhedrin-89a-soncino"]
+    },
+    {
+      "text": "Ellicott notes that Gibeon was a city of priests and thinks Hananiah was probably a priest as well as a prophet.",
+      "certainty": "consensus",
+      "sources": ["ellicott-jeremiah-28"]
     }
   ],
   "tags": {
@@ -45,5 +56,6 @@
     "people": ["jeremiah", "nebuchadnezzar", "zedekiah"],
     "places": ["gibeon", "jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

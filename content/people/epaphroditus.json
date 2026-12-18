@@ -2,14 +2,16 @@
   "kind": "person",
   "id": "epaphroditus",
   "name": "Epaphroditus",
-  "say": { "respell": "ih-PAF-roh-DY-tus" },
+  "say": {
+    "respell": "ih-PAF-roh-DY-tus"
+  },
   "original": {
     "lang": "greek",
     "text": "Ἐπαφρόδιτος",
     "translit": "Epaphroditos"
   },
   "placeholder": "disciple-young",
-  "summary": "A believer from Philippi who carried the church's gift to Paul in prison. He fell ill and nearly died, and Paul sent him home with the letter to the Philippians, praising him as a brother and fellow soldier.",
+  "summary": "A believer from Philippi who carried the church's gift to Paul in prison. He nearly died of illness, and Paul sent him home praising him.",
   "claims": [
     {
       "text": "Paul calls Epaphroditus his brother, fellow worker and fellow soldier, and the Philippians' messenger who served his needs.",
@@ -17,7 +19,7 @@
       "refs": ["Phil 2:25"]
     },
     {
-      "text": "Epaphroditus was so sick that he nearly died for the work of Christ, but God had mercy on him, and Paul sent him back to Philippi.",
+      "text": "Epaphroditus was sick to the point of death, but God had mercy on him. Paul sent him back to Philippi, saying he had risked his life for the work of Christ.",
       "certainty": "scripture",
       "refs": ["Phil 2:26-30"]
     },
@@ -32,9 +34,14 @@
       "sources": ["wikipedia-epaphroditus"]
     },
     {
-      "text": "Later tradition made Epaphroditus the first bishop of Philippi. Some have thought he was the same man as Epaphras of Colossae, a short form of the name, but most think they were two different people.",
+      "text": "Ellicott says Epaphroditus came from Philippi with supplies, fell sick, and in recovery longed for home. He was also anxious that news of his illness would worry the Philippians.",
+      "certainty": "consensus",
+      "sources": ["ellicott-philippians-2"]
+    },
+    {
+      "text": "Later tradition made Epaphroditus the first bishop of Philippi. Some have linked him with Epaphras of Colossae, whose name can be a short form of his, but there is no sign they were the same man.",
       "certainty": "tradition",
-      "sources": ["wikipedia-epaphroditus"]
+      "sources": ["wikipedia-epaphroditus", "ellicott-philippians-2"]
     }
   ],
   "tags": {
@@ -42,5 +49,6 @@
     "people": ["paul"],
     "places": ["philippi"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

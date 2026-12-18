@@ -12,7 +12,7 @@
     "meaning": "reward of God"
   },
   "placeholder": "pharisee",
-  "summary": "A Pharisee and teacher of the law, honored by all the people, who told the council to leave the apostles alone. Paul says he was trained at Gamaliel's feet.",
+  "summary": "A Pharisee and teacher honored by all the people, who told the council to leave the apostles alone. Paul says he trained under Gamaliel.",
   "claims": [
     {
       "text": "Gamaliel told the council that if this work was from God, they would not be able to stop it.",
@@ -47,7 +47,7 @@
     {
       "text": "Gamaliel was the son of Simeon and the grandson of Hillel the Elder, and his son Simeon ben Gamaliel followed him.",
       "certainty": "tradition",
-      "sources": ["wikipedia-gamaliel", "cambridge-acts-5"],
+      "sources": ["wikipedia-gamaliel"],
       "section": "family"
     },
     {
@@ -57,9 +57,9 @@
       "section": "family"
     },
     {
-      "text": "The Mishnah says that when Gamaliel the Elder died, honor for the law and purity passed away with him.",
+      "text": "The Mishnah says that when Gamaliel the Elder died, the honor of the Torah ceased, and purity and separateness died.",
       "certainty": "tradition",
-      "sources": ["wikipedia-gamaliel", "cambridge-acts-5"],
+      "sources": ["mishnah-sotah-9-15", "cambridge-acts-5"],
       "section": "end"
     },
     {
@@ -123,6 +123,12 @@
       "refs": ["Acts 23:6"],
       "sources": ["cambridge-acts-5"],
       "section": "character"
+    },
+    {
+      "text": "The Cambridge Bible calls him the grandson of Hillel and Paul's teacher.",
+      "certainty": "tradition",
+      "sources": ["cambridge-acts-5"],
+      "section": "family"
     }
   ],
   "tags": {
@@ -141,8 +147,8 @@
         "He spoke in Acts 5, in the early days of the church, when the apostles were preaching in the temple courts (Acts 5:20-21). The Cambridge Bible places his death about 18 years before the temple was destroyed in AD 70.[^cambridge-acts-5]"
       ],
       "family": [
-        "Jewish tradition makes him the son of Simeon and the grandson of Hillel the Elder, one of the most famous teachers in Jewish history. His son Simeon ben Gamaliel led after him, and a daughter married a priest.[^wikipedia-gamaliel]",
-        "His name is an old one in Israel. In the wilderness, “Gamaliel son of Pedahzur” led the tribe of Manasseh (Numbers 1:10)."
+        "Jewish tradition makes him the son of Simeon and the grandson of Hillel the Elder, one of the most famous teachers in Jewish history. His son Simeon ben Gamaliel led after him, and a daughter married a priest.[^wikipedia-gamaliel] The Cambridge Bible also calls him the grandson of Hillel.[^cambridge-acts-5]",
+        "His name is an old one in Israel. In the wilderness, “Gamaliel son of Pedahzur” led the tribe of Manasseh (Numbers 1:10; 7:54)."
       ],
       "role": [
         "Acts calls him “a Pharisee named Gamaliel, a teacher of the law who was honored by all the people” (Acts 5:34). The Pharisees were a party known for close study of the law and belief in the resurrection.[^wikipedia-pharisees] He sat in the Sanhedrin, the council led by the high priest (Acts 5:21, 5:34).",
@@ -155,7 +161,7 @@
       ],
       "words": [
         "His speech ends with the line he is known for: “But if it is from God, you will not be able to stop them. You may even find yourselves fighting against God” (Acts 5:39).",
-        "The Mishnah keeps a saying credited to him in Pirkei Avot, Sayings of the Fathers. In it he tells students to find themselves a teacher, to steer clear of doubt, and not to give a tenth by guesswork.[^wikipedia-gamaliel]"
+        "The Mishnah keeps a saying credited to him in Pirkei Avot, Sayings of the Fathers: “appoint for yourself a teacher, avoid doubt, and do not make a habit of tithing by guesswork.”[^mishnah-avot-1-16]"
       ],
       "character": [
         "In Acts, Gamaliel is calm and careful when others are angry. The Cambridge Bible reads his advice as a policy of waiting rather than of support for the apostles.[^cambridge-acts-5] He trusted that time would show whether something came from God.",
@@ -166,8 +172,8 @@
         "Scholars debate how close the two really were. Helmut Koester doubted the link, since Paul went on to hunt the church while Gamaliel urged patience. Richard Bauckham argued that the link is real.[^wikipedia-gamaliel]"
       ],
       "end": [
-        "Acts does not mention Gamaliel after Paul's speech in Acts 22. He died in the middle of the first century.[^wikipedia-gamaliel] The Cambridge Bible dates his death about 18 years before the temple fell, which would be about AD 52.[^cambridge-acts-5]",
-        "The Mishnah marks his death as the end of an age. It says that when he died, honour for the law and purity passed away with him.[^wikipedia-gamaliel]"
+        "Acts does not mention Gamaliel after Paul's speech in Acts 22. Wikipedia says only that he died in the mid-first century.[^wikipedia-gamaliel] The Cambridge Bible dates his death about 18 years before the temple fell, which would be about AD 52.[^cambridge-acts-5]",
+        "The Mishnah marks his death as the end of an age. It says that when Rabban Gamaliel the Elder died, the honor of the Torah ceased, and purity and separateness died.[^mishnah-sotah-9-15]"
       ],
       "later": [
         "Gamaliel is named once more in the Bible, when Paul defends himself before a crowd in Jerusalem and says he was trained at Gamaliel's feet (Acts 22:3). Paul also calls himself “a Pharisee, the son of a Pharisee” (Acts 23:6)."
@@ -178,7 +184,7 @@
       ],
       "art": [
         "Christian tradition later made Gamaliel a believer. Photios, a 9th-century bishop of Constantinople, said Peter and John baptized him, and the Clementine Recognitions say he kept his faith secret and stayed on the council. Some scholars think these stories are not reliable, and Acts does not say he converted.[^wikipedia-gamaliel]",
-        "The Orthodox Church remembers him on 2 August, the day his bones were said to have been found along with those of Stephen and Nicodemus. Tradition says his body was later brought to Pisa Cathedral in Italy.[^wikipedia-gamaliel]"
+        "The Orthodox Church remembers him on 2 August, the day his bones were said to have been found along with those of Stephen and Nicodemus. A later story says his body was taken to Pisa Cathedral in Italy.[^wikipedia-gamaliel]"
       ],
       "questions": [
         "Was Gamaliel's advice wise, or only cautious?",
@@ -218,8 +224,9 @@
       },
       "end": {
         "kind": "look-closer",
-        "text": "The Mishnah treats his death as the end of an age. When he died, it says, honour for the law and purity died with him.[^wikipedia-gamaliel]"
+        "text": "The Mishnah treats his death as the end of an age. When he died, it says, the honor of the Torah ceased, and purity and separateness died.[^mishnah-sotah-9-15]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

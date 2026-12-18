@@ -12,7 +12,7 @@
   },
   "placeholder": "elder",
   "standInTake": "placeholder-elder-b",
-  "summary": "A man in the line from Adam to Noah who walked with God and then was no more, because God took him. Hebrews says he was taken up so that he did not see death.",
+  "summary": "A man in the line from Adam to Noah who walked with God and then was no more, because God took him.",
   "claims": [
     {
       "text": "Enoch, the son of Jared and father of Methuselah, walked with God; then he was no more, because God took him.",
@@ -21,16 +21,23 @@
       "section": "story"
     },
     {
+      "text": "The Enoch of Seth's line, son of Jared, stands near the start of human history, when Adam and his early descendants were still alive. He is a different man from Cain's son Enoch (Gen 4:17).",
+      "certainty": "consensus",
+      "refs": ["Gen 4:17", "Gen 5:18-24"],
+      "sources": ["nce-enoch"],
+      "section": "when-where"
+    },
+    {
       "text": "Hebrews says that by faith Enoch was taken up so that he did not see death, because he pleased God.",
       "certainty": "scripture",
       "refs": ["Heb 11:5"],
       "section": "later"
     },
     {
-      "text": "The letter of Jude quotes a prophecy of Enoch. It matches a passage in 1 Enoch, a book outside most Bibles that the Ethiopian Orthodox Church counts as Scripture.",
+      "text": "The letter of Jude quotes a prophecy of Enoch. It matches a passage in 1 Enoch (1:9), a book outside most Bibles that the Ethiopian Orthodox Church counts as Scripture.",
       "certainty": "consensus",
       "refs": ["Jude 14-15"],
-      "sources": ["wikipedia-enoch"],
+      "sources": ["wikipedia-enoch", "nce-enoch"],
       "section": "words"
     },
     {
@@ -43,13 +50,13 @@
       "text": "Did Enoch die? Genesis says only that he “was no more, because God had taken him away.”",
       "certainty": "debated",
       "refs": ["Gen 5:24", "Heb 11:5"],
-      "sources": ["wikipedia-enoch"],
+      "sources": ["wikipedia-enoch", "nce-enoch"],
       "section": "end",
       "positions": [
         {
           "label": "Taken without dying",
-          "text": "Hebrews says he was taken up so that he did not see death, and Sirach says he was taken into paradise; most Christian readers follow this.",
-          "sources": ["wikipedia-enoch", "wikipedia-hebrews-11"]
+          "text": "Hebrews says he was taken up so that he did not see death, and Greek Sirach says he was translated into paradise; most Christian readers follow this. The New Catholic Encyclopedia notes Sirach is as restrained as Genesis, saying only that he was taken.",
+          "sources": ["wikipedia-enoch", "wikipedia-hebrews-11", "nce-enoch"]
         },
         {
           "label": "Died early",
@@ -89,6 +96,7 @@
     "people": ["noah", "adam", "cain", "elijah", "jude"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -109,12 +117,12 @@
       "story": [
         "Enoch was born to Jared (Genesis 5:18). At 65 he became the father of Methuselah (Genesis 5:21).",
         "After Methuselah was born, “Enoch walked with God 300 years and had other sons and daughters” (Genesis 5:22). The walk with God went on beside an ordinary family life.",
-        "“So Enoch lived a total of 365 years” (Genesis 5:23). That is far shorter than the hundreds of years given to the other men of the chapter.[^wikipedia-enoch]",
+        "“So Enoch lived a total of 365 years” (Genesis 5:23). That is far shorter than the hundreds of years given to the other men of the chapter.[^wikipedia-enoch] The New Catholic Encyclopedia points out that 365 matches the days of the solar year, a sign of a full and perfect life.[^nce-enoch]",
         "Then the pattern of the chapter breaks. Eight times Genesis 5 closes a life with the words “and then he died.” Of Enoch it says instead, “Enoch walked with God, and then he was no more, because God had taken him away” (Genesis 5:24). The Greek Septuagint renders “taken” with a verb that means to move from one place to another.[^wikipedia-enoch]"
       ],
       "words": [
         "Genesis records no words of Enoch. The only words the Bible gives him come in Jude, which says that “Enoch, the seventh from Adam, also prophesied about them: ‘Behold, the Lord is coming with myriads of His holy ones to execute judgment on everyone’” (Jude 14-15).",
-        "Most scholars trace this saying to 1 Enoch 1:9, a book written centuries after Genesis and outside most Bibles. The same passage survives in Greek, in Ge'ez, and in Aramaic among the Dead Sea Scrolls.[^wikipedia-enoch][^wikipedia-book-of-enoch]"
+        "Most scholars trace this saying to 1 Enoch 1:9, a book written centuries after Genesis and outside most Bibles. The same passage survives in Greek, in Ge'ez, and in Aramaic among the Dead Sea Scrolls.[^wikipedia-enoch][^wikipedia-book-of-enoch] The New Catholic Encyclopedia also finds other lines of Jude 4-15 leaning on 1 Enoch.[^nce-enoch]"
       ],
       "character": [
         "The text says little about Enoch, and what it does say is all praise. Twice Genesis says he “walked with God” (Genesis 5:22, 24), words it uses again only of Noah (Genesis 6:9). Hebrews adds that “he was commended as one who pleased God” (Hebrews 11:5), and draws the lesson that “without faith it is impossible to please God” (Hebrews 11:6).",
@@ -122,7 +130,7 @@
       ],
       "end": [
         "Genesis does not say that Enoch died. It says “he was no more, because God had taken him away” (Genesis 5:24). The Hebrew Bible tells of one other person taken from the earth without a death: Elijah, who “went up into heaven in a whirlwind” (2 Kings 2:11).",
-        "Hebrews reads Genesis to mean he was spared death: “By faith Enoch was taken up so that he did not see death” (Hebrews 11:5). Sirach says he “was translated into paradise.” Some rabbis read the same words as an early death. The question is marked debated below.[^wikipedia-enoch]"
+        "Hebrews reads Genesis to mean he was spared death: “By faith Enoch was taken up so that he did not see death” (Hebrews 11:5). Greek Sirach says he “was translated into paradise,” though the New Catholic Encyclopedia notes that Sirach, like Genesis, says nothing of an ascension.[^nce-enoch] Some rabbis read the same words as an early death. The question is marked debated below.[^wikipedia-enoch]"
       ],
       "later": [
         "Enoch appears in the family list of 1 Chronicles (1 Chronicles 1:3) and in Luke's family tree of Jesus, “the son of Enoch, the son of Jared” (Luke 3:37).",

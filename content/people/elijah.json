@@ -13,7 +13,7 @@
   },
   "aliases": ["Elias"],
   "placeholder": "prophet",
-  "summary": "A prophet of Israel in the days of the kings, who went up to heaven in a whirlwind. In Mark, people wonder if Jesus is Elijah, and he appears on the mountain.",
+  "summary": "Prophet of Israel under King Ahab who went up to heaven in a whirlwind. In Mark, people wonder if Jesus is Elijah.",
   "claims": [
     {
       "text": "The Book of Kings says Elijah went up into heaven in a whirlwind.",
@@ -56,9 +56,16 @@
       "section": "later"
     },
     {
-      "text": "Scholars generally agree Elijah was a historical prophet, but think the stories reflect later theological shaping.",
+      "text": "Elijah was commanded to anoint Hazael, Jehu and Elisha, but the narrative shows him calling only Elisha. Elisha anointed Hazael, and Jehu was anointed by one of the sons of the prophets at Elisha's order.",
+      "certainty": "consensus",
+      "refs": ["1Kgs 19:15-16"],
+      "sources": ["ej-elijah"],
+      "section": "story"
+    },
+    {
+      "text": "Scholars generally agree Elijah was a historical prophet, but think the stories are more legendary and theological than strict history.",
       "certainty": "debated",
-      "sources": ["wikipedia-elijah"],
+      "sources": ["wikipedia-elijah", "ej-elijah"],
       "section": "outside",
       "positions": [
         {
@@ -67,9 +74,9 @@
           "sources": ["wikipedia-elijah"]
         },
         {
-          "label": "Largely legend",
-          "text": "Others treat the miracle stories as the work of later storytellers in the prophetic schools, and say little can be known of the man.",
-          "sources": ["wikipedia-elijah"]
+          "label": "Wonder-tales around a real core",
+          "text": "The Encyclopaedia Judaica says wonder-tales built up Elijah's standing: the ravens, the jar of flour and oil that never ran out, the raising of a widow's son, and outrunning the king's chariot. It still holds that the drought rests on a historical foundation.",
+          "sources": ["ej-elijah"]
         }
       ]
     }
@@ -79,6 +86,7 @@
     "passages": ["1Kgs 17:1-2Kgs 2:18", "Mal 4:5-6", "Mark 9:4"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "portrait": "sketch-elijah",
   "sheet": {
     "sections": {
@@ -94,13 +102,13 @@
         "His closest tie was to Elisha, whom he called from the plow by throwing his cloak around him (1 Kings 19:19). Elisha called him “My father, my father” (2 Kings 2:12)."
       ],
       "role": [
-        "Elijah is a prophet, and the first of the great prophets of Israel's kings. He is a miracle worker and a leader of the “sons of the prophets,” the prophets' guilds that Elisha later led.[^wikipedia-elijah]",
+        "Elijah is a prophet of the northern kingdom. He is a miracle worker and a leader of the “sons of the prophets,” the prophets' guilds that Elisha later led.[^wikipedia-elijah]",
         "His name means “my God is the LORD,” and his work matched it. Baal was thought to give rain, so Elijah began by saying there would be “neither dew nor rain in these years except at my word” (1 Kings 17:1)."
       ],
       "story": [
         "After he told Ahab of the drought, Elijah hid by the brook Cherith, where “the ravens would bring him bread and meat in the morning and evening” (1 Kings 17:6). When it dried up, he lodged with a widow in Zarephath. Her flour and oil did not run out, and he prayed her dead son back to life (1 Kings 17:14, 21-22).",
         "On Mount Carmel he asked the people, “How long will you waver between two opinions?” He and the prophets of Baal each prepared a bull. “The God who answers by fire, He is God.” Baal's prophets cried out all day with no answer, and then “the fire of the LORD fell” on Elijah's altar. The people said, “The LORD, He is God!” Elijah then had Baal's prophets seized and killed, and the rain returned (1 Kings 18:21, 24, 38-40).",
-        "Jezebel, furious at the killing of her prophets, swore to kill him (1 Kings 19:1-2), and Elijah fled south. Under a broom tree he prayed, “Take my life.” An angel fed him, and he walked forty days to Horeb. There the LORD was not in the wind, earthquake or fire, but in “a still, small voice” (1 Kings 19:4, 12). He was told to anoint Hazael, Jehu and Elisha.",
+        "Jezebel, furious at the killing of her prophets, swore to kill him (1 Kings 19:1-2), and Elijah fled south. Under a broom tree he prayed, “Take my life.” An angel fed him, and he walked forty days to Horeb. There the LORD was not in the wind, earthquake or fire, but in “a still, small voice” (1 Kings 19:4, 12). He was told to anoint Hazael, Jehu and Elisha. He called only Elisha; the other two were anointed later through Elisha.[^ej-elijah]",
         "He later faced Ahab over Naboth's vineyard, and told Ahaziah he would die for asking Baal-zebub of Ekron (1 Kings 21:19; 2 Kings 1:2-4)."
       ],
       "words": [
@@ -113,7 +121,7 @@
       ],
       "end": [
         "The Bible records no death for Elijah. He and Elisha crossed the Jordan on dry ground, and Elisha asked for “a double portion of your spirit.” Then “a chariot of fire with horses of fire appeared and separated the two of them, and Elijah went up into heaven in a whirlwind” (2 Kings 2:9-11).",
-        "His cloak fell to Elisha. Later Jewish and Christian writers differed over where he went: heaven proper, or paradise.[^wikipedia-elijah] A letter “from Elijah” to Jehoram of Judah in 2 Chronicles 21:12 is read as a puzzle, since it seems to come after he was taken."
+        "His cloak fell to Elisha. Later Jewish and Christian writers differed over where he went: heaven proper, or paradise.[^wikipedia-elijah] A letter “from Elijah” to Jehoram of Judah in 2 Chronicles 21:12 is a puzzle, since Jehoram reigned after Elijah seems to have gone. Ellicott offers two explanations: that Elijah, very old, wrote it himself, or that a pupil, perhaps Elisha, put his last words into writing.[^ellicott-2-chronicles-21] The Encyclopaedia Judaica suggests it was sent while Jehoram ruled as regent, in Elijah's lifetime.[^ej-elijah]"
       ],
       "later": [
         "Malachi ends with God's promise: “Behold, I will send you Elijah the prophet before the coming of the great and awesome Day of the LORD” (Malachi 4:5). Jews set a cup and a chair for Elijah, at the Passover seder and at circumcisions, and ask for his coming at the end of the Sabbath.[^wikipedia-elijah]",
@@ -121,7 +129,8 @@
       ],
       "outside": [
         "Scholars generally agree a prophet named Elijah lived under Ahab and Ahaziah. They hold that the Bible tells his story in a heroic, theological style, so it is not simple history.[^wikipedia-elijah]",
-        "Baal was the Canaanite god of rain, thunder and dew, and Ahab's wife Jezebel came from Sidon in Phoenicia, where Baal was worshipped. That is why a drought and a contest of fire are the heart of Elijah's story.[^wikipedia-elijah]"
+        "Baal was the Canaanite god of rain, thunder and dew, and Ahab's wife Jezebel came from Sidon in Phoenicia, where Baal was worshipped. That is why a drought and a contest of fire are the heart of Elijah's story.[^wikipedia-elijah]",
+        "The Tyrian chronicle of Menander, which the Encyclopaedia Judaica calls generally reliable, also records a drought at that time. It credits the rains to the prayers of Ethbaal of Tyre, Ahab's father-in-law.[^ej-elijah]"
       ],
       "questions": [
         "On Carmel Elijah asked, “How long will you waver between two opinions?” What does a half-way faith look like today?",

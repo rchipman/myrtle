@@ -43,6 +43,12 @@
       "section": "family"
     },
     {
+      "text": "The meaning of the name Esau is uncertain, and both Edom and Seir are explained by his red skin, red stew and hairy covering.",
+      "certainty": "consensus",
+      "sources": ["ej-esau"],
+      "section": "family"
+    },
+    {
       "text": "Esau became a skillful hunter, a man of the field, and Isaac loved him for the wild game he brought.",
       "certainty": "scripture",
       "refs": ["Gen 25:27-28"],
@@ -148,7 +154,7 @@
       "text": "Some scholars read the twins' story as a way of explaining why Israel, the younger kingdom, came to rule Edom.",
       "certainty": "debated",
       "refs": ["Gen 25:23"],
-      "sources": ["wikipedia-esau"],
+      "sources": ["wikipedia-esau", "ej-esau"],
       "section": "outside",
       "positions": [
         {
@@ -158,8 +164,8 @@
         },
         {
           "label": "Two peoples",
-          "text": "Many scholars read the brothers as the peoples of Israel and Edom, and the story as an explanation of the later relationship between them.",
-          "sources": ["wikipedia-esau"]
+          "text": "Many scholars read the brothers as the peoples of Israel and Edom. The Encyclopaedia Judaica says the oracle Rebekah received describes the relationship between Israelites and Edomites, and that Isaac's last words to Esau hint at Edom's later regaining independence (2 Kgs 8:20-22).",
+          "sources": ["wikipedia-esau", "ej-esau"]
         }
       ]
     }
@@ -170,6 +176,7 @@
     "themes": ["blessing"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -180,7 +187,7 @@
         "After he and Jacob had grown rich, their flocks were too many to share one land, so Esau took his family and his goods to the hill country of Seir, the land of Edom, and settled there (Genesis 36:6-8). Genesis gives no dates; the family stories belong to the age of the patriarchs.[^wikipedia-esau]"
       ],
       "family": [
-        "Isaac was sixty when Rebekah bore twins after twenty years of marriage. The LORD had told her, “Two nations are in your womb … the older will serve the younger” (Genesis 25:20-26). Esau was born first, “red, covered with hair like a fur coat,” and Jacob came out holding his heel.",
+        "Isaac was sixty when Rebekah bore twins after twenty years of marriage. The LORD had told her, “Two nations are in your womb … the older will serve the younger” (Genesis 25:20-26). Esau was born first, “red, covered with hair like a fur coat,” and Jacob came out holding his heel. The meaning of the name Esau is uncertain; the Encyclopaedia Judaica ties “red” to his other name, Edom, and the hairy covering to the name Seir.[^ej-esau]",
         "At forty Esau married two Hittite women, Judith and Basemath, “and they brought grief to Isaac and Rebekah” (Genesis 26:34-35). Later he also married Mahalath, a daughter of Ishmael (Genesis 28:8-9). The wives' names in Genesis 36 differ from those lists; scholars have suggested some women went by more than one name.[^wikipedia-esau]",
         "His sons were Eliphaz, Reuel, Jeush, Jalam and Korah (Genesis 36:4-5)."
       ],
@@ -192,7 +199,7 @@
         "Esau came in from the field famished and asked for “some of that red stew.” Jacob answered, “First sell me your birthright.” Esau said, “I am about to die, so what good is a birthright to me?” and swore it away for bread and lentil stew. “Thus Esau despised his birthright.” (That red stew is why he was also called Edom, a word that sounds like “red.”) (Genesis 25:29-34)",
         "When Isaac was old and blind he sent Esau to hunt game and cook a meal so that he might bless him. Rebekah overheard, and Jacob, wearing Esau's clothes and goat skin on his hands, brought the food first and received the blessing. Esau came back to find it gone: he “let out a loud and bitter cry” and asked, “Bless me too, O my father!” (Genesis 27:1-38).",
         "Isaac's last words to him were hard: he would “live by the sword and serve your brother,” but “when you rebel, you will tear his yoke from your neck” (Genesis 27:40). Esau resolved to kill Jacob once their father was dead, and Rebekah sent Jacob away to Haran (Genesis 27:41-45).",
-        "Many years later Jacob heard that Esau was coming with four hundred men and was afraid (Genesis 32:6-8). But Esau “ran to him and embraced him, threw his arms around his neck, and kissed him. And they both wept.” He first refused Jacob's gifts, “I already have plenty, my brother,” and accepted them only when Jacob pressed him (Genesis 33:4, 9-11)."
+        "Many years later Jacob heard that Esau was coming with four hundred men and was afraid (Genesis 32:6-8). But Esau “ran to him and embraced him, threw his arms around his neck, and kissed him. And they both wept.” He first refused Jacob's gifts, “I already have plenty, my brother,” and accepted them only when Jacob pressed him (Genesis 33:4, 9-11). The Encyclopaedia Judaica calls him in these scenes a good but simple man, easily outwitted by his brother.[^ej-esau]"
       ],
       "words": [
         "Esau speaks briefly and from the gut. “I am about to die, so what good is a birthright to me?” (Genesis 25:32). “Is he not rightly named Jacob? For he has cheated me twice” (Genesis 27:36).",
@@ -212,7 +219,7 @@
         "Later Jewish writing darkened his image. The Book of Jubilees has Esau's sons make war on Jacob and Jacob kill him, and Jewish folklore made the Roman emperor Titus a descendant of Esau.[^wikipedia-esau]"
       ],
       "outside": [
-        "Many scholars think the Jacob and Esau story reflects the later relationship between Israel and Edom, and was told to explain why the younger kingdom, Israel, held power over Edom.[^wikipedia-esau]"
+        "Many scholars think the Jacob and Esau story reflects the later relationship between Israel and Edom, and was told to explain why the younger kingdom, Israel, held power over Edom.[^wikipedia-esau][^ej-esau]"
       ],
       "questions": [
         "Esau gave up a birthright for a meal, but he wept when he lost the blessing. What does that difference tell you about what he valued and when?",
@@ -244,7 +251,7 @@
     "callouts": {
       "story": {
         "kind": "did-you-know",
-        "text": "Edom, the name Genesis also gives Esau, means “red.” The writer ties it to both his red skin at birth and the red stew he asked for.[^wikipedia-esau]"
+        "text": "Edom, the name Genesis also gives Esau, means “red.” The writer ties it to both his red skin at birth and the red stew he asked for.[^wikipedia-esau][^ej-esau]"
       }
     }
   }

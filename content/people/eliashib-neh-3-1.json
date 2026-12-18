@@ -18,10 +18,11 @@
     {
       "text": "Eliashib the high priest and his fellow priests rebuilt the Sheep Gate and dedicated it.",
       "certainty": "scripture",
-      "refs": ["Neh 3:1"]
+      "refs": ["Neh 3:1"],
+      "sources": ["ej-eliashib"]
     },
     {
-      "text": "One of the sons of Jehoiada son of Eliashib the high priest became a son-in-law to Sanballat, and Nehemiah drove him away.",
+      "text": "A son of Joiada, son of Eliashib the high priest, became a son-in-law to Sanballat, and Nehemiah drove him away.",
       "certainty": "scripture",
       "refs": ["Neh 13:28"]
     },
@@ -29,17 +30,17 @@
       "text": "Is Eliashib the priest who gave Tobiah a room in the temple the same man as the high priest?",
       "certainty": "debated",
       "refs": ["Neh 13:4-7"],
-      "sources": ["wikipedia-tobiah", "wikipedia-book-of-nehemiah"],
+      "sources": ["ej-eliashib", "wikipedia-tobiah"],
       "positions": [
         {
           "label": "The same man",
-          "text": "Many readers take 'Eliashib the priest' of 13:4 to be the high priest, which would explain how he could hand a temple room to his relative Tobiah.",
-          "sources": ["wikipedia-tobiah"]
+          "text": "Many scholars identify the two, which would explain how he could hand a temple room to Tobiah, to whom he was somehow related.",
+          "sources": ["ej-eliashib", "wikipedia-tobiah"]
         },
         {
           "label": "A different priest",
-          "text": "Others note that 13:4 calls him only 'the priest' in charge of the storerooms, and think he was another man with a common name.",
-          "sources": ["wikipedia-book-of-nehemiah"]
+          "text": "Neh 13:4 calls him only 'the priest' in charge of the storerooms, not the high priest. The Encyclopaedia Judaica finds the identification unlikely for that reason.",
+          "sources": ["ej-eliashib"]
         }
       ]
     }
@@ -49,5 +50,6 @@
     "people": ["nehemiah", "tobiah", "sanballat"],
     "places": ["jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

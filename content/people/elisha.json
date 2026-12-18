@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "prophet",
-  "summary": "A prophet of Israel who followed Elijah and took up his work. Kings tells of many wonders in his time, among them the healing of Naaman.",
+  "summary": "A prophet of Israel who followed Elijah and took up his work. Kings tells of many wonders, among them Naaman's healing.",
   "claims": [
     {
       "text": "Elisha son of Shaphat was plowing when Elijah threw his cloak around him, and he left the oxen to follow Elijah.",
@@ -38,6 +38,13 @@
       "text": "Elisha is honored as a prophet in Judaism, Christianity and Islam. The Quran calls him al-Yasa.",
       "certainty": "consensus",
       "sources": ["wikipedia-elisha"]
+    },
+    {
+      "text": "Elisha was a wealthy farmer's son, since he was plowing with twelve yoke of oxen. He took over Elijah's mission and finished tasks Elijah had left undone, the anointing of Hazael and of Jehu.",
+      "certainty": "consensus",
+      "refs": ["1Kgs 19:19"],
+      "sources": ["ej-elisha"],
+      "section": "family"
     },
     {
       "text": "Elisha was the son of Shaphat, from Abel-meholah. When Elijah called him, he asked to kiss his father and mother goodbye first.",
@@ -84,13 +91,13 @@
     {
       "text": "Elisha asked for a \"double portion\" of Elijah's spirit. Readers differ on what he meant.",
       "certainty": "debated",
-      "sources": ["wikipedia-elisha"],
+      "sources": ["wikipedia-elisha", "ej-elisha"],
       "section": "words",
       "positions": [
         {
           "label": "The firstborn's share",
-          "text": "Some scholars read it in the light of inheritance customs, where the eldest son received a double share: Elisha asks to be Elijah's rightful heir.",
-          "sources": ["wikipedia-elisha"]
+          "text": "Some scholars read it in the light of inheritance customs, where the eldest son received a double share: Elisha asks to be Elijah's rightful heir. The Encyclopaedia Judaica counts it as two-thirds of Elijah's spirit.",
+          "sources": ["wikipedia-elisha", "ej-elisha"]
         },
         {
           "label": "More power than Elijah",
@@ -154,6 +161,7 @@
     ]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "portrait": "sketch-elisha",
   "sheet": {
     "sections": {
@@ -161,16 +169,16 @@
         "Elisha was a prophet of the northern kingdom of Israel who followed Elijah and took up his work when Elijah was taken into heaven. Kings tells about twice as many wonders of Elisha as of Elijah: a widow's oil that kept flowing, a boy raised to life, a foreign general healed in the Jordan. He also spoke to kings in war and famine. Jesus later pointed to him: of all the lepers in Israel, only Naaman the Syrian was cleansed (Luke 4:27).[^wikipedia-elisha]"
       ],
       "when-where": [
-        "Elisha lived in the 800s BC, in the northern kingdom of Israel. He was called near the end of King Ahab's reign and was active under the kings Joram, Jehu, Jehoahaz and Jehoash.[^wikipedia-elisha] One dating puts his work at about sixty years, though the dates of Israel's kings are themselves estimates.[^wikipedia-elisha]",
+        "Elisha lived in the 800s BC, in the northern kingdom of Israel. He was called near the end of King Ahab's reign and was active under the kings Joram, Jehu, Jehoahaz and Jehoash.[^wikipedia-elisha] The Encyclopaedia Judaica places his first appearance as a prophet in his own right at about 850 BC, in a campaign against Moab, and says he died in the reign of Joash son of Jehoahaz.[^ej-elisha]",
         "His home town was Abel-meholah (1 Kings 19:16), whose site is not known for certain. His travels in 2 Kings take him to Jericho, Bethel, Mount Carmel, Gilgal, Shunem, Dothan and Samaria, and once as far as Damascus (2 Kings 8:7)."
       ],
       "family": [
-        "Elisha was the son of Shaphat (1 Kings 19:16). When Elijah found him, he “was plowing with twelve teams of oxen” (1 Kings 19:19), which suggests a well-off farming family.[^wikipedia-elisha] He asked to kiss his father and mother goodbye before he followed Elijah (1 Kings 19:20).",
+        "Elisha was the son of Shaphat (1 Kings 19:16). When Elijah found him, he “was plowing with twelve teams of oxen” (1 Kings 19:19), which shows he was wealthy.[^ej-elisha] He asked to kiss his father and mother goodbye before he followed Elijah (1 Kings 19:20).",
         "The Bible names no wife or children for him."
       ],
       "role": [
         "Elisha was a prophet. God told Elijah to anoint him “to succeed you as prophet” (1 Kings 19:16). For a time he served Elijah; a royal servant later described him as the man who “used to pour water on the hands of Elijah” (2 Kings 3:11).",
-        "After Elijah was gone, Elisha led “the sons of the prophets,” groups of prophets who met with him and learned from him (2 Kings 2:15; 4:38; 6:1). Kings of Israel, Judah and Edom came to him for a word from God, and the king of Aram sent to ask him whether he would recover from his illness (2 Kings 3:12; 8:7-8)."
+        "After Elijah was gone, Elisha led “the sons of the prophets,” groups of prophets who met with him and learned from him (2 Kings 2:15; 4:38; 6:1). Unlike Elijah, who is shown acting alone, Elisha often works through them.[^ej-elisha] Kings of Israel, Judah and Edom came to him for a word from God, and the king of Aram sent to ask him whether he would recover from his illness (2 Kings 3:12; 8:7-8)."
       ],
       "story": [
         "Elijah found Elisha plowing and threw his cloak around him. Elisha said goodbye, cooked his oxen for the people, and “set out to follow and serve Elijah” (1 Kings 19:19-21).",
@@ -197,7 +205,7 @@
       ],
       "later": [
         "In the New Testament, Jesus names Elisha in his first sermon at Nazareth. There were many lepers in Israel “in the time of Elisha the prophet,” he said, yet only Naaman the Syrian was cleansed (Luke 4:27). He used it to show God's care reaching beyond Israel, and the crowd was furious (Luke 4:28).",
-        "Elisha is honored as a prophet in Judaism, Christianity and Islam. Eastern Orthodox and some Lutheran calendars remember him on June 14, and Carmelite friars have long claimed him as a spiritual forebear.[^wikipedia-elisha]"
+        "The Encyclopaedia Judaica says the wonder stories of Elijah and Elisha seem to have shaped how the New Testament writers portrayed Jesus as a wonder-worker.[^ej-elisha] Elisha is honored as a prophet in Judaism, Christianity and Islam. Eastern Orthodox and some Lutheran calendars remember him on June 14, and Carmelite friars have long claimed him as a spiritual forebear.[^wikipedia-elisha]"
       ],
       "outside": [
         "No inscription or record from his own time names Elisha. The Quran names him twice, as al-Yasa, among the prophets (Quran 6:86; 38:48).[^wikipedia-elisha]",

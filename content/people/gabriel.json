@@ -33,10 +33,17 @@
       "section": "appearances"
     },
     {
-      "text": "The Bible never calls Gabriel an archangel; the title comes from later Jewish writings and Christian tradition. In Islam, as Jibril, he is the angel who brought the Quran to Muhammad.",
+      "text": "The Bible never calls Gabriel an archangel; Christian devotion later gave him the title. In Islam, as Jibril, he is the angel who brought the Quran to Muhammad.",
       "certainty": "tradition",
-      "sources": ["wikipedia-gabriel"],
+      "sources": ["nce-gabriel", "wikipedia-gabriel"],
       "section": "later-thought"
+    },
+    {
+      "text": "The Bible names Gabriel in four places: Daniel 8:16, Daniel 9:21, Luke 1:19 and Luke 1:26.",
+      "certainty": "scripture",
+      "refs": ["Dan 8:16", "Dan 9:21", "Luke 1:19", "Luke 1:26"],
+      "sources": ["nce-gabriel"],
+      "section": "appearances"
     }
   ],
   "tags": {
@@ -44,35 +51,36 @@
     "people": ["daniel", "mary-mother-of-jesus", "zechariah-father-of-john"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "spirit",
     "sections": {
       "short": [
-        "Gabriel is one of the very few angels the Bible calls by name. In the book of Daniel he comes to explain Daniel's strange visions. In the Gospel of Luke he brings two pieces of good news: to the old priest Zechariah, that he will have a son, John, and to a young woman named Mary, that she will be the mother of Jesus. Each time he looks like a man, and each time he starts by calming fear."
+        "Gabriel is one of the very few angels the Bible calls by name. In the book of Daniel he comes to explain Daniel's strange visions. In the Gospel of Luke he brings two pieces of good news: to the old priest Zechariah, that he will have a son, John, and to a young woman named Mary, that she will be the mother of Jesus. In the Bible he looks like a man, and to Zechariah and Mary he begins by calming fear."
       ],
       "what": [
-        "Gabriel is an angel, a messenger sent from God. His name is usually explained as \"God is my strength\" or \"strength of God.\"[^wikipedia-gabriel] The Protestant Bible gives names to just two angels, Michael and Gabriel.[^wikipedia-archangel]",
-        "The Bible never calls him an archangel. That title first appears for him in Jewish writings from between the Old and New Testaments.[^wikipedia-gabriel] In Luke he describes himself simply: \"I am Gabriel, who stands in the presence of God\" (Luke 1:19).",
-        "He never appears in a fearsome shape. Daniel sees one \"having the appearance of a man\" (Daniel 8:15), and Daniel later calls him \"the man Gabriel\" (Daniel 9:21).[^jewish-encyclopedia-gabriel]"
+        "Gabriel is an angel, a messenger sent from God. His name is usually explained as \"God is my strength\" or \"strength of God,\" and has also been read as \"man of God\" or \"hero of God.\"[^wikipedia-gabriel][^nce-gabriel] The Protestant Bible gives names to just two angels, Michael and Gabriel.[^wikipedia-archangel]",
+        "The Bible never calls him an archangel. The New Catholic Encyclopedia says the title is never given him there, though Luke 1:19 may suggest it.[^nce-gabriel] Jewish writings outside the Bible, such as 1 Enoch, speak of him with the other archangels.[^wikipedia-gabriel] In Luke he describes himself simply: \"I am Gabriel, who stands in the presence of God\" (Luke 1:19).",
+        "In the Bible he looks like a man. Daniel sees one \"having the appearance of a man\" (Daniel 8:15), and later calls him \"the man Gabriel\" (Daniel 9:21), and Zechariah sees him \"standing\" beside the altar (Luke 1:11). People are still afraid: Daniel falls on his face (Daniel 8:17) and Zechariah is \"gripped with fear\" (Luke 1:12).[^nce-gabriel]"
       ],
       "appearances": [
-        "Gabriel first appears in Daniel 8, where a voice tells him to explain Daniel's vision of a ram and a goat. He tells Daniel that the ram stands for the kings of Media and Persia (Daniel 8:15-20).[^wikipedia-book-of-daniel] In Daniel 9, he comes \"in swift flight\" while Daniel is praying and gives the prophecy of the seventy weeks (Daniel 9:21-27).",
+        "The New Catholic Encyclopedia counts four places where the Bible names him: Daniel 8:16, Daniel 9:21, and Luke 1:19 and 1:26.[^nce-gabriel] Gabriel first appears in Daniel 8, where a voice tells him to explain Daniel's vision of a ram and a goat. He tells Daniel that the ram stands for the kings of Media and Persia (Daniel 8:15-20).[^wikipedia-book-of-daniel] In Daniel 9, he comes \"in swift flight\" while Daniel is praying and gives the prophecy of the seventy weeks (Daniel 9:21-27).",
         "In Luke he appears twice. In the temple he tells Zechariah that his wife Elizabeth will bear a son, John, and Zechariah is left unable to speak until the child is born (Luke 1:11-20). Six months later he is sent to Nazareth to tell Mary that she will bear a son and call him Jesus (Luke 1:26-38).[^wikipedia-gabriel]"
       ],
       "role": [
         "In Daniel, Gabriel's main work is to reveal and explain. Later traditions keep this picture of him as an interpreter of visions.[^wikipedia-gabriel] In Luke he is a herald of good news, the one who announces the births of John and Jesus.[^wikipedia-gabriel]",
         "His greeting to Mary, \"Hail, thou that art highly favoured, the Lord is with thee\" (Luke 1:28), forms the first part of the prayer called the Hail Mary, or Ave Maria.[^wikipedia-annunciation]",
-        "In Jewish tradition, Michael is Israel's guardian in heaven, while Gabriel is the messenger who carries out God's will on earth.[^jewish-encyclopedia-gabriel]"
+        "In Jewish tradition, Michael and Gabriel are both guardians of Israel. Michael works mainly in heaven, while Gabriel, as God's messenger, mostly carries out His will on earth.[^wikipedia-gabriel][^jewish-encyclopedia-gabriel]"
       ],
       "later-thought": [
         "Books written outside the Bible gave Gabriel a larger place. The book of 1 Enoch counts him among seven holy angels who watch, and among four who stand on the four sides of God.[^wikipedia-gabriel] The rabbis placed Michael at God's right hand and Gabriel at the left.[^wikipedia-gabriel]",
-        "The rabbis linked Gabriel with fire and gold, and Michael with snow and silver: \"Michael is snow, Gabriel is fire.\"[^jewish-encyclopedia-gabriel] The Talmud says he was the angel who went to destroy Sodom and save Lot (Bava Metzia 86b), and it reads the unnamed man clothed in linen in Ezekiel as Gabriel (Yoma 77a).[^jewish-encyclopedia-gabriel]",
+        "The rabbis linked Gabriel with fire and gold, and Michael with snow and silver: \"Michael is snow, Gabriel is fire.\" This comes from the old Jewish Encyclopedia (1906), which gathers rabbinic sayings.[^jewish-encyclopedia-gabriel] The Talmud says he was the angel who went to destroy Sodom and save Lot (Bava Metzia 86b), and it reads the unnamed man clothed in linen in Ezekiel as Gabriel (Yoma 77a).[^jewish-encyclopedia-gabriel]",
         "In Islam, Gabriel is Jibril, the Angel of Revelation. Muslims believe the first five verses of the 96th chapter of the Quran were the first words he brought to Muhammad.[^wikipedia-gabriel] The Church of Jesus Christ of Latter-day Saints teaches that Gabriel lived on earth as Noah.[^wikipedia-gabriel]",
         "Catholics kept a feast for Gabriel on 24 March from 1921, and in 1969 it moved to 29 September, shared with Michael and Raphael.[^wikipedia-gabriel] Orthodox Christians honor him on 26 March and 13 July.[^wikipedia-gabriel]"
       ],
       "art": [
         "Gabriel is painted most often in scenes of the Annunciation, his visit to Mary, which is one of the most frequent subjects of Christian art.[^wikipedia-annunciation] The oldest known fresco of it, in the Catacomb of Priscilla in Rome, dates from the 300s.[^wikipedia-annunciation] He often holds a white lily, a sign of Mary's purity.[^wikipedia-annunciation]",
-        "Famous versions include a fresco by Fra Angelico at the top of the stairs in the convent of San Marco in Florence, painted about 1440 to 1445.[^wikipedia-annunciation-fra-angelico] Leonardo da Vinci's Annunciation, from about 1472 to 1476, has hung in the Uffizi in Florence since 1867.[^wikipedia-annunciation-leonardo]",
+        "The New Catholic Encyclopedia calls a 5th-century mosaic of the Annunciation in Santa Maria Maggiore in Rome the oldest known picture of an angel with feet and two wings.[^nce-gabriel] Famous versions include a fresco by Fra Angelico at the top of the stairs in the convent of San Marco in Florence, painted about 1440 to 1445.[^wikipedia-annunciation-fra-angelico] Leonardo da Vinci's Annunciation, from about 1472 to 1476, has hung in the Uffizi in Florence since 1867.[^wikipedia-annunciation-leonardo]",
         "Many people picture Gabriel blowing a trumpet at the end of time, but the Bible never says so. The earliest known example is a hymn credited to the Armenian church leader Nerses IV, and the idea later spread through Milton's Paradise Lost and African American spirituals.[^wikipedia-gabriel] The carol Gabriel's Message comes from a Basque song collected by Charles Bordes in 1897, put into English by Sabine Baring-Gould in 1922.[^wikipedia-gabriels-message]"
       ]
     },
