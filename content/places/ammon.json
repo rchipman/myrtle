@@ -15,7 +15,7 @@
   "summary": "A kingdom east of the Jordan River. Its chief city, Rabbah, lies under Amman, the capital of Jordan today.",
   "claims": [
     {
-      "text": "Amos condemns the Ammonites for ripping open the pregnant women of Gilead to enlarge their land.",
+      "text": "Amos condemns the Ammonites for their violence against the pregnant women of Gilead, done to enlarge their land.",
       "certainty": "scripture",
       "refs": ["Amos 1:13"]
     },
@@ -54,7 +54,7 @@
         },
         {
           "label": "Milcom",
-          "text": "The Septuagint reads Milcom in several places where the Hebrew has “their king,” and the Hebrew probably first read Milcom in at least some of them.",
+          "text": "The Septuagint reads Milcom in several places where the Hebrew has “their king,” so the Hebrew may once have read Milcom in some of them.",
           "sources": ["wikipedia-milcom"]
         }
       ]
@@ -72,7 +72,7 @@
         },
         {
           "label": "Carried on",
-          "text": "Newer evidence suggests Ammon flourished under Babylon and continued into the Persian period, becoming a Babylonian province after it was struck in the 580s BC.",
+          "text": "Newer evidence suggests Ammon continued from the Babylonian into the Persian period, becoming a Babylonian province after Nebuchadnezzar II devastated it in the 580s BC.",
           "sources": ["wikipedia-ammon"]
         }
       ]
@@ -112,18 +112,19 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
       "short": [
-        "Ammon was a small kingdom east of the Jordan River, in what is now central Jordan. It lay between the Jabbok and Arnon valleys, and its capital, Rabbah, stood where Amman, Jordan's capital, stands today.[^wikipedia-ammon] Genesis traces the Ammonites to Ben-ammi, a son of Lot, calling him “the father of the Ammonites” (Genesis 19:38), so the Bible counts them as Israel's distant kin. They were often Israel's rivals, and their god was Milcom.[^wikipedia-milcom]"
+        "Ammon was a small kingdom east of the Jordan River, in what is now central Jordan. It lay between the Jabbok and Arnon valleys, and its capital, Rabbah, stood where Amman, Jordan's capital, stands today.[^wikipedia-ammon] Genesis traces the Ammonites to Ben-ammi, a son of Lot, calling him “the father of the Ammonites” (Genesis 19:38), so the Bible counts them as Israel's distant kin.[^rpa-easton-ammon] They were often Israel's rivals, and their god was Milcom.[^wikipedia-milcom]"
       ],
       "period": [
         "The Ammonites lived on the high plateau east of the Jordan from late in the second millennium BC until at least the second century AD.[^wikipedia-ammon] The hill now called the Amman Citadel became their capital some time after 1200 BC.[^wikipedia-amman-citadel] By about 950 BC the kingdom was growing richer from farming and trade, and it built a line of fortresses.[^wikipedia-ammon]",
-        "Ammon outlasted the Assyrian age by paying tribute instead of being swallowed up. It seems to have done well under Babylon too, though it was struck in the 580s BC and became a Babylonian province. By the time Rome's general Pompey took the region, in 63 BC, the Ammonites had largely blended into the peoples around them.[^wikipedia-ammon]"
+        "Ammon outlasted the Assyrian age by paying tribute instead of being swallowed up. Nebuchadnezzar II devastated it in the 580s BC and it became a Babylonian province, yet it carried on into the Persian period. After Rome's general Pompey took the region, in 63 BC, the Ammonites lost their separate identity.[^wikipedia-ammon]"
       ],
       "height": [
-        "At its height Ammon held the land from the Jordan east to the desert, and from the Jabbok River south toward the Arnon.[^wikipedia-ammon] The Jabbok is today's Zarqa River, which rises near Amman and runs about 105 km to the Jordan.[^wikipedia-zarqa-river] Ammon was never large, but it sat on the King's Highway, the trade road that joined Egypt with Mesopotamia, Syria and Asia Minor.[^wikipedia-ammon]",
+        "At its height Ammon held the land from the Jordan east to the desert, and from the Jabbok River south toward the Arnon.[^wikipedia-ammon] The Jabbok is today's Zarqa River, which rises in springs near Amman and runs down to the Jordan.[^wikipedia-zarqa-river] Ammon was never large, but it sat on the King's Highway, the trade road that joined Egypt with Mesopotamia, Syria and Asia Minor.[^wikipedia-ammon]",
         "The land between the two rivers was long disputed. In Judges, the king of the Ammonites says that Israel took “my land, from the Arnon to the Jabbok” (Judges 11:13). Numbers says Israel took Sihon's land “only up to the border of the Ammonites” because that border “was fortified” (Numbers 21:24).[^wikipedia-zarqa-river]"
       ],
       "capital": [
@@ -136,11 +137,11 @@
       ],
       "leaders": [
         "Assyrian records name several kings of Ammon that the Bible does not. The Kurkh Monolith says King Baasha son of Ruhubi sent troops against Shalmaneser III at the battle of Qarqar in 853 BC. In 734 BC King Sanipu was a vassal of Tiglath-Pileser III, and his successor Pudu-ilu served Sennacherib and Esarhaddon.[^wikipedia-ammon]",
-        "Later kings are known from Assyrian lists, seals and an inscribed bottle. Amminadab I paid tribute to Ashurbanipal about 650 BC, Barachel appears on several seals, and Hissalel ruled about 620 BC. A bronze bottle found at Tel Siran names Hissalel and his son, King Amminadab II, who ruled around 600 BC.[^wikipedia-ammon][^wikipedia-tel-siran-inscription]"
+        "Later kings are known from Assyrian lists, seals and an inscribed bottle. Amminadab I is named among those who suffered in Ashurbanipal's campaign about 650 BC, Barachel appears on several seals, and Hissalel ruled about 620 BC. A bronze bottle found at Tel Siran names Hissalel as the father of King Amminadab, who ruled around 600 BC.[^wikipedia-ammon][^wikipedia-tel-siran-inscription]"
       ],
       "rulers": [
-        "An unnamed king of Ammon opens the Bible's story of Ammon's kings. When the Ammonites fought Israel, Jephthah of Gilead sent messengers to ask why he had “come to fight against my land” (Judges 11:12). The king answered that Israel had taken his land, and Jephthah went on to defeat him (Judges 11:32-33).[^wikipedia-jephthah]",
-        "Nahash besieged Jabesh-gilead and was beaten by Saul (1 Samuel 11:1-11). Even so, David says that Nahash “showed kindness to me” (2 Samuel 10:2). When his son Hanun took the throne, Hanun's princes warned him that David's comforters were spies, and Hanun shamed them, which led to war (2 Samuel 10:3-4).[^wikipedia-nahash-of-ammon] Some think David then set Hanun's brother Shobi over Ammon.[^wikipedia-amman]",
+        "An unnamed king of Ammon opens the Bible's story of Ammon's kings. When the Ammonites fought Israel, Jephthah of Gilead sent messengers to ask why he had “come to fight against my land” (Judges 11:12). The king answered that Israel had taken his land, and Jephthah went on to defeat the Ammonites (Judges 11:13, 32-33).[^wikipedia-jephthah]",
+        "Nahash besieged Jabesh-gilead and was beaten by Saul (1 Samuel 11:1-11). Even so, David says that Nahash “showed kindness to me” (2 Samuel 10:2). When his son Hanun took the throne, Hanun's princes warned him that David's comforters were spies, and Hanun shamed them, which led to war (2 Samuel 10:3-4). After Rabbah fell, Shobi is said to have been made king in Hanun's place and to have served David.[^wikipedia-amman]",
         "Much later, after Babylon took Jerusalem, Jeremiah reports a warning to the governor Gedaliah: “Baalis king of the Ammonites has sent Ishmael” to kill him (Jeremiah 40:14). Gedaliah did not believe it, Ishmael killed him, and Ishmael later escaped “to the Ammonites” (Jeremiah 41:15).[^wikipedia-baalis][^wikipedia-gedaliah]"
       ],
       "figures": [
@@ -154,11 +155,11 @@
         "Later the Ammonites joined Moab against King Jehoshaphat (2 Chronicles 20:1), brought tribute to Uzziah (2 Chronicles 26:8), and paid Jotham silver, wheat and barley for three years (2 Chronicles 27:5).[^wikipedia-uzziah][^wikipedia-jotham-of-judah] Ammonite raiders struck Judah in Jehoiakim's day (2 Kings 24:2). Ezekiel condemns Ammon for crying “Aha!” when the temple fell (Ezekiel 25:3), yet Jeremiah promises, “I will restore the Ammonites” (Jeremiah 49:6)."
       ],
       "religion": [
-        "The Bible names Milcom as Ammon's god: “Milcom the abomination of the Ammonites” (1 Kings 11:5). Solomon built a high place for him on a hill east of Jerusalem, and King Josiah later desecrated it (2 Kings 23:13).[^wikipedia-milcom] Jeremiah pictures the god going into exile “together with his priests and officials” (Jeremiah 49:3). Three Ammonite seals link Milcom with a bull and describe him as strong and exalted.[^wikipedia-milcom]",
-        "Milcom may not have stood alone. In the names of Ammonites that survive, the old god El turns up far more often than Milcom, in about two of every three names.[^wikipedia-ammon] First Kings 11:7 calls “Molech the abomination of the Ammonites,” and many scholars think this is a slip for Milcom rather than a separate god.[^wikipedia-milcom]"
+        "The Bible names Milcom as Ammon's god: “Milcom the abomination of the Ammonites” (1 Kings 11:5). Solomon built a high place for him on a hill east of Jerusalem, and King Josiah later desecrated it (1 Kings 11:7; 2 Kings 23:13). Jeremiah pictures the god going into exile “together with his priests and officials” (Jeremiah 49:3). Three Ammonite seals of unknown origin link Milcom with a bull.[^wikipedia-milcom]",
+        "Milcom may not have stood alone. In the names of Ammonites that survive, the old god El turns up far more often than Milcom, in about two of every three names.[^wikipedia-ammon] First Kings 11:7 calls “Molech the abomination of the Ammonites,” which may be a scribal error.[^wikipedia-milcom]"
       ],
       "language": [
-        "The Ammonites spoke Ammonite, a Canaanite language very close to Biblical Hebrew and Moabite.[^wikipedia-ammonite-language] It shows some Aramaic influence. For example, it uses the verb ‘bd for “make” where Hebrew usually uses ‘sh. Like Hebrew, it was written from right to left in a form of the Phoenician alphabet.[^wikipedia-ammonite-language][^wikipedia-amman-citadel]",
+        "The Ammonites spoke Ammonite, a Canaanite language extremely similar to Biblical Hebrew.[^wikipedia-ammonite-language] It may show some Aramaic influence. For example, it uses the verb ‘bd for “make” where Hebrew uses ‘sh. It was written in a form of the Phoenician alphabet.[^wikipedia-ammonite-language][^wikipedia-amman-citadel]",
         "Only bits of the language survive: the Amman Citadel Inscription from the 800s BC, the Tel Siran bronze bottle, and a few inscribed potsherds.[^wikipedia-ammonite-language] The Italian scholar Giovanni Garbini first described Ammonite as a separate language in 1970. After that, several inscriptions once read as Hebrew, Phoenician or Aramaic were reclassified as Ammonite.[^wikipedia-ammonite-language]"
       ],
       "trade": [
@@ -167,18 +168,18 @@
       ],
       "army": [
         "Ammon fought often but was never a great military power. It relied on fortresses, built from about 950 BC, and on hired help.[^wikipedia-ammon] Against David, the Ammonites hired “twenty thousand Aramean foot soldiers” and more men from Maacah and Tob (2 Samuel 10:6). Chronicles says they spent a thousand talents of silver to hire chariots and horsemen (1 Chronicles 19:6).",
-        "Outside the Bible, the Kurkh Monolith records Ammonite soldiers at the battle of Qarqar in 853 BC. They fought beside Ahab of Israel and the Arameans against Assyria, perhaps as vassals of the king of Damascus.[^wikipedia-ammon]"
+        "Outside the Bible, the Kurkh Monolith records Ammonite soldiers at the battle of Qarqar in 853 BC. They fought beside Ahab of Israel and the Arameans against Assyria, possibly as vassals of Hadadezer, king of Damascus.[^wikipedia-ammon]"
       ],
       "fall": [
-        "Ammon's end was slow. Ezekiel pictures Nebuchadnezzar at a fork in the road, choosing between “Rabbah of the Ammonites” and Jerusalem (Ezekiel 21:20). Babylon struck Ammon in the 580s BC and made it a province, yet the region seems to have gone on living into the Persian period.[^wikipedia-ammon] Scholars once thought Ammon was simply destroyed or fell into fast decline.[^wikipedia-ammon]",
-        "Greek kings followed. Ptolemy II renamed Rabbah Philadelphia, and the Tobiad family, descended from Nehemiah's foe Tobiah, ruled the area for the Ptolemies.[^wikipedia-ammon][^wikipedia-amman] By the Roman conquest in 63 BC the Ammonites had largely lost their separate identity. The last mention of them comes from Justin Martyr in the second century AD, who says they were still numerous.[^wikipedia-ammon]"
+        "Ammon's end was slow. Ezekiel pictures Nebuchadnezzar at a fork in the road, choosing between “Rabbah of the Ammonites” and Jerusalem (Ezekiel 21:20). Nebuchadnezzar II devastated Ammon in the 580s BC and it became a province, yet it seems to have gone on into the Persian period.[^wikipedia-ammon] Scholars once thought Ammon was simply destroyed or fell into fast decline.[^wikipedia-ammon]",
+        "Greek kings followed. Ptolemy II renamed Rabbah Philadelphia, and the Tobiad family, which may descend from Nehemiah's foe Tobiah, is said to have ruled the area for the Ptolemies.[^wikipedia-ammon][^wikipedia-amman] After the Roman conquest in 63 BC the Ammonites lost their separate identity. The last mention of them comes from Justin Martyr in the second century AD, who says they were still numerous.[^wikipedia-ammon]"
       ],
       "survives": [
-        "The Amman Citadel Inscription was found on Citadel Hill in 1961 and published in full by Siegfried Horn in 1968. It is a white limestone block about 26 by 19 cm, with eight broken lines and 93 letters. It seems to record a building, and William Fulco's reconstruction reads the name of Milcom in it.[^wikipedia-amman-citadel-inscription]",
-        "The Tel Siran bottle is a bronze flask about 10 cm long, found at the University of Jordan in Amman and published in 1972. Its eight lines are the first complete Ammonite inscription known. Both pieces have been shown at the Jordan Archaeological Museum on Citadel Hill.[^wikipedia-tel-siran-inscription][^wikipedia-amman-citadel-inscription] A seal found at Tell el-Umeiri in 1984 reads “belonging to Milkomor, the servant of Baalisha,” likely the Baalis of Jeremiah.[^wikipedia-baalis]"
+        "The Amman Citadel Inscription was found on Citadel Hill in 1961 and published in full by Siegfried Horn in 1968. It is a white limestone block about 26 by 19 cm, with eight broken lines and 93 letters. It seems to record a building, and William Fulco proposed restoring the name of Milcom in it, though the translation is uncertain.[^wikipedia-amman-citadel-inscription]",
+        "The Tel Siran bottle is a bronze flask about 10 cm long, found at the University of Jordan in Amman and published in 1972. Its eight lines are the first complete Ammonite inscription known. The bottle is now in the Jordan Archaeological Museum, and the Citadel Inscription was shown there in 1969.[^wikipedia-tel-siran-inscription][^wikipedia-amman-citadel-inscription] A seal found at Tell el-Umeiri in 1984 reads “belonging to Milkomor, the servant of Baalisha,” likely the Baalis of Jeremiah, though it is unknown whether there was only one king of that name.[^wikipedia-baalis]"
       ],
       "today": [
-        "Ammon's land lies in central Jordan, around the capital, Amman, a city of about five million people in 2026.[^wikipedia-amman] The Jabbok is the Zarqa River.[^wikipedia-zarqa-river] On Citadel Hill, visitors can see the remains of a Roman temple, a Byzantine church and an Umayyad palace, with a large part of the hill still unexcavated.[^wikipedia-amman-citadel] Below it stands a Roman theater that seated about 6,000 people.[^wikipedia-roman-theatre-amman]"
+        "Ammon's land lies in central Jordan, around the capital, Amman, a city of about five million people in 2026 by its own article's count.[^wikipedia-amman] The Jabbok is the Zarqa River.[^wikipedia-zarqa-river] On Citadel Hill, visitors can see the remains of a Roman temple, a Byzantine church and an Umayyad palace, with a large part of the hill still unexcavated.[^wikipedia-amman-citadel] Below it stands a Roman theater that seated about 6,000 people.[^wikipedia-roman-theatre-amman]"
       ]
     },
     "hover": {
@@ -246,19 +247,19 @@
     "callouts": {
       "israel": {
         "kind": "look-closer",
-        "text": "A Dead Sea Scrolls copy of Samuel, found in Cave 4, has a few lines missing from other copies just before 1 Samuel 11. They say Nahash had already crushed Gad and Reuben, and that about seven thousand men had fled to Jabesh-gilead. That would explain why he besieged a town outside his own land.[^wikipedia-nahash-of-ammon]"
+        "text": "A Dead Sea Scrolls copy of Samuel, found in Cave 4, has a few lines missing from other copies just before 1 Samuel 11. They say Nahash had pressed hard on Gad and Reuben and taken their lands, and that about seven thousand men had fled to Jabesh-gilead. That would explain why he besieged a town outside his own land.[^wikipedia-nahash-of-ammon]"
       },
       "religion": {
         "kind": "in-dispute",
-        "text": "Hebrew was first written without vowels, so mlkm can be read as Milcom or as malkam, “their king.” The crown David took from Rabbah came from “the head of their king” (2 Samuel 12:30), but the old Greek translation reads Milcom there, and some scholars think it was the god's crown.[^wikipedia-milcom]"
+        "text": "Hebrew was first written without vowels, so mlkm can be read as Milcom or as malkam, “their king.” The crown David took from Rabbah came from “the head of their king” (2 Samuel 12:30), but the old Greek translation reads Milcom there, so some read it as the god's crown.[^wikipedia-milcom]"
       },
       "fall": {
         "kind": "in-dispute",
-        "text": "For a long time, scholars held that Nebuchadnezzar wiped out Ammon, or that it fell apart soon after Judah fell. Newer finds suggest Ammon did well under Babylon and lived on into the Persian period, even though it was struck in the 580s BC and made a province.[^wikipedia-ammon]"
+        "text": "For a long time, scholars held that Nebuchadnezzar wiped out Ammon, or that it fell apart soon after Judah fell. Newer finds suggest Ammon lived on from the Babylonian into the Persian period, even though Nebuchadnezzar II devastated it in the 580s BC and it became a province.[^wikipedia-ammon]"
       },
       "survives": {
         "kind": "did-you-know",
-        "text": "The Tel Siran bottle was made about 600 BC, yet it seems to have stayed in use until the Mamluk period, some 2,000 years. Seeds of barley, wheat and grass inside it were carbon-dated to about 460 BC.[^wikipedia-tel-siran-inscription]"
+        "text": "The Tel Siran bottle was made about 600 BC by one dating (its first editors placed it earlier), yet it seems to have stayed in use until the Mamluk period, some 2,000 years. Seeds of barley, wheat and grass inside it were carbon-dated to about 460 BC.[^wikipedia-tel-siran-inscription]"
       }
     }
   }

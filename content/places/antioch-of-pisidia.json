@@ -12,12 +12,13 @@
   },
   "aliases": ["Pisidian Antioch"],
   "placeholder": "place-greco-roman-medium",
-  "summary": "A Roman colony in the hills of central Turkey, not the same as Antioch in Syria. In its synagogue Paul gave his first long sermon in Acts, and then he turned to the Gentiles.",
+  "summary": "A Roman colony in central Turkey, not Antioch in Syria. In its synagogue Paul preached a long sermon, then turned to the Gentiles.",
   "claims": [
     {
       "text": "In the synagogue at Pisidian Antioch Paul told Israel's story from Egypt to David and Jesus.",
       "certainty": "scripture",
       "refs": ["Acts 13:14-41"],
+      "sources": ["rpa-easton-antioch"],
       "section": "events"
     },
     {
@@ -123,6 +124,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -133,14 +135,14 @@
         "The ruins lie about 1 km northeast of Yalvaç, in Isparta Province, in Turkey's Lakes Region.[^wikipedia-antioch-of-pisidia] Yalvaç is about 105 km from the city of Isparta and about 180 km from Konya, the Iconium of Acts.[^wikipedia-antioch-of-pisidia]"
       ],
       "size": [
-        "No count of its ancient people survives. The city's farmland and villages covered about 1,400 km², and the center of Yalvaç today has about 35,000 people.[^wikipedia-antioch-of-pisidia] Acts says that on Paul's second Sabbath “nearly the whole city” came out to hear him (Acts 13:44)."
+        "No count of its ancient people survives. In ancient times the city's territory covered about 1,400 km², and the center of Yalvaç today has about 35,000 people.[^wikipedia-antioch-of-pisidia] Acts says that on Paul's second Sabbath “nearly the whole city” came out to hear him (Acts 13:44)."
       ],
       "setting": [
         "The city sat on a hill, with its highest point at 1,236 m, and its acropolis rose about 60 m above the plain.[^wikipedia-antioch-of-pisidia] Water came by aqueduct from springs about 11 km away in the Sultan Mountains to a fountain house that, by one estimate, gave out 3,000 cubic meters a day.[^wikipedia-antioch-of-pisidia][^madain-antioch-of-pisidia]",
         "A Roman road, the Via Sebaste, finished about 6 BC, linked Antioch with Perga on the south coast, and Paul may have walked it from Perga (Acts 13:14).[^wikipedia-via-sebaste]"
       ],
       "rulers": [
-        "Seleucid kings: by tradition the city was founded in the 200s BC, most likely by Antiochus I, with settlers from Magnesia on the Maeander.[^wikipedia-antioch-of-pisidia] Rome: part of the province of Galatia from 25 BC, and made a colony by Augustus, Colonia Caesarea, with the rights of a city in Italy.[^wikipedia-antioch-of-pisidia][^madain-antioch-of-pisidia]",
+        "Seleucid kings: by tradition the city was a Seleucid foundation, most likely by Antiochus I as a military base.[^wikipedia-antioch-of-pisidia] Rome: part of the province of Galatia from 25 BC, and made a colony by Augustus, Colonia Caesarea, with the rights of a city in Italy.[^wikipedia-antioch-of-pisidia][^madain-antioch-of-pisidia]",
         "Later it was the chief city of the province of Pisidia and the seat of a metropolitan bishop. After the city's decline, Seljuk Turks settled in the valley below, the town that became Yalvaç.[^wikipedia-antioch-of-pisidia]"
       ],
       "history": [
@@ -155,19 +157,19 @@
       ],
       "people": [
         "No one in the Bible is named as coming from here. Acts speaks of “devout converts to Judaism” who followed Paul and Barnabas, and of “religious women of prominence and the leading men of the city” who turned against them (Acts 13:43, 50).",
-        "Outside the Bible, a family of Roman senators named Lucius Sergius Paullus is linked with Antioch, and the proconsul Sergius Paulus whom Paul met on Cyprus may have been the first of them.[^wikipedia-sergius-paulus]"
+        "Outside the Bible, a family of Roman senators named Lucius Sergius Paullus is linked with Antioch, and some have guessed that the proconsul Sergius Paulus whom Paul met on Cyprus belonged to it, though that link is only a conjecture.[^wikipedia-sergius-paulus]"
       ],
       "stood": [
         "On the highest point of the city stood a temple to Augustus, on a podium about 26 by 15 m.[^madain-antioch-of-pisidia] It was begun while Augustus lived and finished after his death.[^wikipedia-antioch-of-pisidia] A grand gateway, the Propylon, honored his sea victory at Actium.[^wikipedia-antioch-of-pisidia]",
-        "There was also a theater, enlarged in about AD 311 to 313 over a street that ran through a tunnel 55 m long, and an aqueduct and fountain house.[^wikipedia-antioch-of-pisidia] A great basilica, about 70 by 27 m, is known as the Church of St Paul; a mosaic in it names Bishop Optimus, who sat at a church council in 381.[^dailysabah-st-paul-church-pisidia-2018][^wikipedia-antioch-of-pisidia]",
+        "There was also a theater, enlarged in about AD 311 to 313 over a street that ran through a tunnel 55 m long, and an aqueduct and fountain house.[^wikipedia-antioch-of-pisidia] A great basilica, about 70 by 27 m, is known as the Church of St Paul.[^dailysabah-st-paul-church-pisidia-2018] A mosaic in it names Bishop Optimus, who sat at a church council in 381.[^wikipedia-antioch-of-pisidia]",
         "On a hill to the southeast lay a sanctuary of the moon god Men Askaenos, with inscriptions from about the 300s BC to the 300s AD.[^wikipedia-antioch-of-pisidia]"
       ],
       "daily-life": [
-        "As a Roman colony, Antioch kept its public records in Latin: its copy of Augustus' own account of his deeds was carved in Latin, not Greek.[^wikipedia-antioch-of-pisidia] The worship of the emperor stood at the city's heart, beside the older worship of the god Men on a hill nearby.[^wikipedia-antioch-of-pisidia]",
+        "As a Roman colony, Antioch used Latin in public: its copy of Augustus' own account of his deeds was carved in Latin.[^wikipedia-antioch-of-pisidia] The worship of the emperor stood at the city's heart, beside the older worship of the god Men on a hill nearby.[^wikipedia-antioch-of-pisidia]",
         "There was a Jewish community with a synagogue, where the Law and the Prophets were read each Sabbath, and Gentiles “who fear God” came to listen (Acts 13:15-16)."
       ],
       "archaeology": [
-        "Francis Arundell identified the site in the early 1800s, and William Ramsay worked here from the 1880s; his team dug the temple of Augustus in 1913.[^wikipedia-antioch-of-pisidia] In 1924 a University of Michigan team uncovered the great basilica, the Propylon and the west gate, until a quarrel between Ramsay and the team's director ended the work.[^wikipedia-antioch-of-pisidia]",
+        "Francis Arundell identified the site in the early 1800s, and William Ramsay first came to Anatolia in 1880; his team dug the temple of Augustus in 1913.[^wikipedia-antioch-of-pisidia] In 1924 a University of Michigan team uncovered the great basilica, the Propylon and the west gate, until a quarrel between Ramsay and the team's director ended the work.[^wikipedia-antioch-of-pisidia]",
         "Stephen Mitchell and Marc Waelkens surveyed the city in 1982 and 1983. Mehmet Taşlıalan, director of the Yalvaç Museum, led later digs, and work under Mehmet Özhanlı has gone on at the basilica and the temple of Men.[^wikipedia-antioch-of-pisidia][^dailysabah-st-paul-church-pisidia-2018]"
       ],
       "visiting": [
@@ -226,7 +228,7 @@
       },
       "people": {
         "kind": "look-closer",
-        "text": "Paul came here straight from Cyprus, where the proconsul Sergius Paulus had believed (Acts 13:12-14). A family of later senators named Sergius Paullus is linked to Antioch, and the proconsul may have been the first of them. Acts does not say whether the two facts are connected.[^wikipedia-sergius-paulus]"
+        "text": "Paul came here from Cyprus by way of Perga, where the proconsul Sergius Paulus had believed (Acts 13:12-14). A family of later senators named Sergius Paullus is linked to Antioch, and some have guessed the proconsul was their ancestor. That is conjecture, and Acts does not say.[^wikipedia-sergius-paulus]"
       }
     }
   }

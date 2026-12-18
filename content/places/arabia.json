@@ -11,7 +11,7 @@
     "translit": "Arabia"
   },
   "placeholder": "place-desert",
-  "summary": "The desert lands south and east of Damascus. In Paul's day “Arabia” most likely meant the Nabataean kingdom, whose capital was Petra. Paul went there soon after he met Jesus.",
+  "summary": "Desert lands south and east of Damascus, in Paul's day most likely the Nabataean kingdom, capital Petra. Paul went there soon after meeting Jesus.",
   "claims": [
     {
       "text": "After God revealed his Son to him, Paul went away into Arabia and then returned to Damascus.",
@@ -88,6 +88,7 @@
     "sources": ["stepbible-tipnr"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
@@ -107,11 +108,11 @@
         "Paul's own usage puts Sinai inside it: “Hagar stands for Mount Sinai in Arabia” (Galatians 4:25). That fits the Nabataean kingdom, which at its height reached from the Hejaz north toward Damascus and west into the Sinai.[^wikipedia-galatians-4][^wikipedia-nabataean-kingdom]"
       ],
       "peoples": [
-        "Arabia held many tribes. Genesis traces some of them to Abraham, through Ishmael and through Keturah, whose sons included Midian (Genesis 25:1-4). Kedar was one of Ishmael's sons, and the Kedarites, a confederation of tribes, are known from Assyrian records from the 800s BC.[^wikipedia-kedarites]",
+        "Arabia held many tribes. Genesis traces some of them to Abraham, through Ishmael and through Keturah, whose sons included Midian (Genesis 25:1-4). Kedar was one of Ishmael's sons, and the Kedarites, a confederation of tribes, are named in Assyrian records from 738 BC and are attested from the 800s BC.[^wikipedia-kedarites]",
         "In 853 BC an Arab king, Gindibu, brought a thousand camel troops to fight Assyria at Qarqar, alongside Israel and Damascus.[^wikipedia-kedarites] Later the Nabataeans built a kingdom of their own, from the 200s BC, with Petra at its heart.[^wikipedia-nabataean-kingdom]"
       ],
       "rulers": [
-        "Tribal kings and queens ruled the north Arabian oases; Assyria and then Persia took tribute from them.[^wikipedia-kedarites][^wikipedia-pre-islamic-arabia] In Nehemiah's day the Kedarite leader was Geshem, “Geshem the Arab” (Nehemiah 2:19), who held an important post under Persia.[^wikipedia-kedarites]",
+        "Tribal kings ruled the north Arabian oases, and some Kedarite rulers were vassals of Assyria.[^wikipedia-pre-islamic-arabia] In the mid-400s BC a Kedarite ruler, Geshem, is probably the “Geshem the Arab” of Nehemiah 2:19.[^wikipedia-kedarites]",
         "The Nabataean kingdom was independent from the 200s BC to AD 106.[^wikipedia-nabataean-kingdom] Aretas IV ruled it from about 9 BC to AD 40, through the time of Jesus and Paul's conversion.[^wikipedia-aretas-iv] When the last king, Rabbel II, died, Trajan annexed it as the province of Arabia Petraea, and Bostra soon became its capital.[^wikipedia-arabia-petraea]"
       ],
       "towns": [
@@ -129,7 +130,7 @@
       ],
       "living": [
         "People lived by herding sheep, goats and camels, by farming the oases, and above all by trade. Frankincense and myrrh came north from South Arabia along the Incense Route, through Hegra and Petra, to the Mediterranean.[^wikipedia-nabataean-kingdom][^wikipedia-pre-islamic-arabia]",
-        "Under Persia the Arabs paid a yearly tribute of a thousand talents of frankincense.[^wikipedia-pre-islamic-arabia] After Rome took the kingdom, Trajan built the Via Nova Traiana, a road of about 430 km from Bostra to the Red Sea at Aila, modern Aqaba.[^wikipedia-arabia-petraea]"
+        "Under Persia the Arabs paid a yearly tribute of a thousand talents of frankincense.[^wikipedia-pre-islamic-arabia] After Rome took the kingdom, Trajan built the Via Nova Traiana, a road of about 430 km from the Syrian border to the Red Sea, by way of Bostra, Philadelphia and Petra.[^wikipedia-arabia-petraea]"
       ]
     },
     "hover": {
@@ -168,7 +169,7 @@
       "living": [
         {
           "value": "~430 km",
-          "label": "Trajan's road from Bostra to the Red Sea",
+          "label": "Trajan's road from Syria to the Red Sea",
           "source": "wikipedia-arabia-petraea"
         }
       ]

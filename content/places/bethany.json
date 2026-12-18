@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-levant-small",
-  "summary": "A village on the Mount of Olives, less than two miles from Jerusalem, home of Martha, Mary and Lazarus. Jesus raised Lazarus here and stayed here in his last week.",
+  "summary": "A village on the Mount of Olives, under two miles from Jerusalem, home of Martha, Mary and Lazarus. Jesus raised Lazarus here.",
   "claims": [
     {
       "text": "Jesus went out to Bethany with the Twelve in the evening and came back to Jerusalem the next day.",
@@ -63,8 +63,8 @@
         },
         {
           "label": "House of affliction",
-          "text": "Jerome's version of Eusebius' list of places gives “house of affliction,” and Brian Capper links this to a house for the poor and sick.",
-          "sources": ["wikipedia-bethany"]
+          "text": "Jerome's version of Eusebius' list of places gives “house of affliction,” and Brian Capper links this to a house for the poor and sick. In Aramaic bet‘anya can mean “house of affliction.”",
+          "sources": ["wikipedia-bethany", "rpb-bibleodyssey-bethany"]
         },
         {
           "label": "House of Ananiah",
@@ -81,12 +81,12 @@
       "positions": [
         {
           "label": "One woman",
-          "text": "Matthew, Mark and John tell of the same woman, whom John names as Mary of Bethany.",
+          "text": "Matthew, Mark and John place the anointing in Bethany, and John names the woman as Mary of Bethany.",
           "sources": ["wikipedia-anointing-of-jesus"]
         },
         {
           "label": "Separate accounts",
-          "text": "The accounts differ in timing and detail, two days or six before Passover, head or feet, and many scholars treat them as separate events.",
+          "text": "The accounts differ in timing and detail, two days or six before Passover, head or feet, and some treat them as separate events.",
           "sources": ["wikipedia-anointing-of-jesus"]
         }
       ]
@@ -121,6 +121,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -136,7 +137,7 @@
       ],
       "setting": [
         "The village lay on the far side of the Mount of Olives from Jerusalem, near Bethphage (Mark 11:1).[^wikipedia-bethany] The road from Jericho came up out of the Jordan valley and passed it on the way to the city, so for pilgrims from Galilee, Bethany was, in Brian Capper's words, “the last station on their route to Jerusalem.”[^wikipedia-bethany]",
-        "Bethphage lay about 2 km to the northwest.[^wikipedia-bethphage] Digs in the village found cisterns for storing water, as well as wine presses and storage pits.[^wikipedia-bethany]"
+        "Bethphage lay about 2 km to the northwest.[^wikipedia-bethphage] Digs in the village found cisterns for storing water, as well as wine presses and silos.[^wikipedia-bethany]"
       ],
       "rulers": [
         "Jesus' day: a village of Judea, under Roman rule. Crusader period: King Fulk and Queen Melisende bought the village about 1138, and the queen founded an abbey there.[^wikipedia-bethany] After 1187 the nuns left and the abbey fell to ruin.[^wikipedia-al-eizariya][^wikipedia-bethany]",
@@ -161,7 +162,7 @@
         "Beside it stand the al-Uzair Mosque, the Franciscan Church of Saint Lazarus, built in 1952 to 1955, and a Greek Orthodox church of 1965.[^wikipedia-al-eizariya] Of Melisende's abbey, only the tomb and some vaulting survived.[^wikipedia-bethany]"
       ],
       "daily-life": [
-        "Digs here found houses, wine presses, cisterns, storage pits and rock-cut tombs, the marks of a farming village.[^wikipedia-bethany] Lazarus was laid in a cave tomb, and four days later friends were still with his sisters “to console them in the loss of their brother” (John 11:19).",
+        "Digs here found houses, wine presses, cisterns, silos and rock-cut tombs, the marks of a farming village.[^wikipedia-bethany] Lazarus was laid in a cave tomb, and four days later friends were still with his sisters “to console them in the loss of their brother” (John 11:19).",
         "The meal in John 12 shows a village home welcoming a guest: Martha served, Lazarus reclined at the table and Mary poured out about a pint of perfume worth, Judas said, three hundred denarii (John 12:2-5)."
       ],
       "archaeology": [
@@ -214,7 +215,7 @@
       },
       "events": {
         "kind": "look-closer",
-        "text": "Two Bethanys appear in John. Lazarus's Bethany is near Jerusalem (John 11:18), but John the Baptist was baptizing at “Bethany beyond the Jordan” (John 1:28), a different place whose site is debated.[^wikipedia-al-maghtas]"
+        "text": "Two Bethanys appear in John. Lazarus's Bethany is near Jerusalem (John 11:18), but John the Baptist was baptizing at “Bethany beyond the Jordan” (John 1:28), a different place whose site is debated.[^wikipedia-al-maghtas][^rpb-bibleodyssey-bethany]"
       },
       "today": {
         "kind": "did-you-know",

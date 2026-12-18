@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-plain",
-  "summary": "One of the cities of the plain near the Dead Sea, destroyed with Sodom and Gomorrah. Hosea names it as a fate God cannot bring himself to repeat.",
+  "summary": "A city of the plain near the Dead Sea, destroyed with Sodom and Gomorrah. Hosea names it as a fate God cannot repeat.",
   "claims": [
     {
       "text": "Admah is named among the borders of the Canaanites near Sodom and Gomorrah.",
@@ -37,7 +37,7 @@
     {
       "text": "Admah and Zeboim were destroyed with Sodom.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hosea-11"]
+      "sources": ["wikipedia-hosea-11", "rpa-easton-admah"]
     }
   ],
   "tags": {
@@ -50,5 +50,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

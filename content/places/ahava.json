@@ -12,12 +12,13 @@
   },
   "aliases": ["the Ahava Canal"],
   "placeholder": "place-river",
-  "summary": "A canal in Babylonia where Ezra gathered the returning exiles, sent for Levites, and called a fast before the long journey to Jerusalem. Where it ran is not known.",
+  "summary": "A canal in Babylonia where Ezra gathered returning exiles and called a fast before the journey to Jerusalem. Its course is unknown.",
   "claims": [
     {
       "text": "Ezra gathered the exiles at the canal that flows to Ahava and camped there three days.",
       "certainty": "scripture",
-      "refs": ["Ezra 8:15"]
+      "refs": ["Ezra 8:15"],
+      "sources": ["rpa-easton-ahava"]
     },
     {
       "text": "By the Ahava Canal Ezra proclaimed a fast to ask God for a safe journey.",
@@ -38,8 +39,9 @@
   "location": {
     "lat": 32.543333,
     "lon": 44.422222,
-    "confidence": "likely",
+    "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

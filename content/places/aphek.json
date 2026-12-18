@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-levant-small",
-  "summary": "A town by the springs of the Yarkon River where the Philistines gathered for war. They camped there before capturing the ark, and again before Gilboa.",
+  "summary": "A town by the Yarkon springs where the Philistines gathered for war, before capturing the ark and again before Gilboa.",
   "claims": [
     {
       "text": "The Philistines camped at Aphek and the Israelites at Ebenezer.",
@@ -25,9 +25,9 @@
       "refs": ["1Sam 29:1"]
     },
     {
-      "text": "This Aphek is identified with Tel Afek, the later Roman town of Antipatris.",
+      "text": "This Aphek is often identified with Tel Afek, the later Roman town of Antipatris, though there were several places called Aphek.",
       "certainty": "consensus",
-      "sources": ["wikipedia-antipatris"]
+      "sources": ["wikipedia-antipatris", "rpa-isbe-aphek"]
     }
   ],
   "tags": {
@@ -40,5 +40,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

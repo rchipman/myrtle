@@ -12,7 +12,7 @@
   },
   "aliases": ["Ashur"],
   "placeholder": "group-mesopotamian",
-  "summary": "A great empire on the upper Tigris River in what is now Iraq. In Hosea's day its armies took the northern kingdom of Israel into exile.",
+  "summary": "An empire on the upper Tigris, in modern Iraq. In Hosea's day its armies took the northern kingdom of Israel into exile.",
   "claims": [
     {
       "text": "Ephraim went to Assyria, but the great king could not cure him.",
@@ -33,7 +33,7 @@
       "section": "israel"
     },
     {
-      "text": "Assyria was a Mesopotamian civilization that lasted from about the 21st to the 7th century BC. Its Neo-Assyrian empire, from 911 to 609 BC, is called the first true military superpower.",
+      "text": "Assyria was a Mesopotamian civilization that lasted from about the 21st to the 7th century BC, and has been called the first true military superpower. Its Neo-Assyrian empire ran from 911 to 609 BC.",
       "certainty": "consensus",
       "sources": ["wikipedia-assyria"],
       "section": "period"
@@ -41,7 +41,7 @@
     {
       "text": "Samaria fell in about 722 BC after a three-year siege, and the Assyrians deported many of the Israelites.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hoshea"],
+      "sources": ["wikipedia-hoshea", "rpa-easton-assyria"],
       "section": "israel"
     }
   ],
@@ -67,6 +67,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
@@ -89,8 +90,8 @@
         "Sennacherib brought water to his capital through canals that ran for more than 150 km.[^wikipedia-neo-assyrian-empire] At Jerwan his engineers built an aqueduct from more than 2 million dressed stones, which some consider the oldest aqueduct in the world.[^wikipedia-jerwan]"
       ],
       "rulers": [
-        "Several Assyrian kings appear by name in the Bible. Tiglath-Pileser III, called Pul in 2 Kings, took tribute from King Menahem of Israel (2 Kings 15:19-20).[^wikipedia-tiglath-pileser-iii] He also captured Damascus, in the year 732 BC.[^wikipedia-tiglath-pileser-iii]",
-        "Shalmaneser V besieged Samaria, and the city fell after three years (2 Kings 17:5-6). His successor Sargon II, who reigned from 722 to 705 BC, claimed to have carried off 27,280 Israelites, though Shalmaneser more likely took the city.[^wikipedia-sargon-ii] The Bible names Sargon only once (Isaiah 20:1).[^wikipedia-sargon-ii]",
+        "Several Assyrian kings appear by name in the Bible. Tiglath-Pileser III, called Pul in 2 Kings, took tribute from King Menahem of Israel (2 Kings 15:19-20).[^rpa-easton-assyria] He also captured Damascus, in the year 732 BC.[^wikipedia-tiglath-pileser-iii]",
+        "Shalmaneser V besieged Samaria, and the city fell after three years (2 Kings 17:5-6). His successor Sargon II, who reigned from 722 to 705 BC, claimed to have carried off about 27,000 Israelites, though Shalmaneser more likely took the city.[^wikipedia-hoshea] The Bible names Sargon only once (Isaiah 20:1).[^wikipedia-sargon-ii]",
         "Sennacherib invaded Judah in the days of King Hezekiah (2 Kings 18:13). His own annals say he took 46 walled towns and shut Hezekiah up in Jerusalem \"like a caged bird\", but they never claim that Jerusalem fell.[^wikipedia-sennacheribs-annals]"
       ],
       "israel": [
@@ -104,11 +105,11 @@
         "Other gods had their own cities, such as Ninurta at Nimrud and Ishtar at Arbela.[^wikipedia-assyria] Experts looked for signs of the gods' will in the stars and in the insides of sacrificed animals.[^wikipedia-assyria] Great winged bulls with human heads, called lamassu, guarded palace gates.[^wikipedia-assyria]"
       ],
       "language": [
-        "Assyrians spoke and wrote a form of Akkadian, a Semitic language written in cuneiform, wedge-shaped signs pressed into clay.[^wikipedia-assyria] From the 800s BC, Aramaic spread across the empire as the common language, and it kept that role in the region until the 1300s AD.[^wikipedia-neo-assyrian-empire] Akkadian was probably no longer spoken by about 500 BC.[^wikipedia-assyria]",
+        "Assyrians spoke and wrote a form of Akkadian, a Semitic language written in cuneiform, wedge-shaped signs pressed into clay.[^wikipedia-assyria] From the 800s BC, Aramaic spread across the empire as the common language, and it kept that role in the region until the 1300s AD.[^wikipedia-neo-assyrian-empire] The Assyrian form of Akkadian had died out by about the end of the 500s BC.[^wikipedia-assyria]",
         "The Bible shows Aramaic as the language of diplomacy. When an Assyrian officer called out to Jerusalem, Hezekiah's officials asked him to speak in Aramaic rather than in the language of Judah, so the people on the wall would not understand (2 Kings 18:26)."
       ],
       "gifts": [
-        "King Ashurbanipal, who reigned from 668 to 627 BC, gathered a library at Nineveh of more than 30,000 clay tablets and fragments.[^wikipedia-library-of-ashurbanipal] Austen Henry Layard's team found it in 1849, and most of it is now in the British Museum. It holds copies of the Epic of Gilgamesh and the Enuma Elish.[^wikipedia-library-of-ashurbanipal]",
+        "King Ashurbanipal, who reigned from 668 to 627 BC, gathered a library at Nineveh of more than 30,000 clay tablets and fragments.[^wikipedia-library-of-ashurbanipal] Austen Henry Layard's team began finding its tablets in 1849, his assistant Hormuzd Rassam found a similar library in Ashurbanipal's own palace, and most of it is now in the British Museum. It holds copies of the Epic of Gilgamesh and the Enuma Elish.[^wikipedia-library-of-ashurbanipal]",
         "Assyria has been called the first world empire. Its system of provinces, roads and royal messengers became a model for the empires that came after it.[^wikipedia-neo-assyrian-empire]"
       ],
       "fall": [
@@ -117,7 +118,7 @@
       ],
       "today": [
         "The Assyrian people did not vanish. Some 3 to 5 million Assyrians live today, in a homeland spread across Iraq, Syria, Turkey and Iran and in a diaspora that includes the United States, Sweden and Germany.[^wikipedia-assyrian-people] Many speak forms of Neo-Aramaic and belong to Syriac churches.[^wikipedia-assyrian-people] Assyrians were among the first peoples to accept Christianity, in the 1st century AD.[^wikipedia-assyria]",
-        "Of the old Assyrian cities, only Erbil has been lived in without a break since those days.[^wikipedia-neo-assyrian-empire] The ruins have suffered in recent wars. The Islamic State group destroyed the shrine of Nebi Yunus at Nineveh in 2014 and demolished city gates there, and in 2015 it wrecked the Northwest Palace at Nimrud.[^wikipedia-nineveh][^wikipedia-assyria]",
+        "Of the old Assyrian cities, only Erbil has been lived in without a break since those days.[^wikipedia-neo-assyrian-empire] The ruins have suffered in recent wars. The Islamic State group destroyed the shrine of Nebi Yunus at Nineveh in 2014 and later demolished city gates there, and in 2015 it wrecked the Northwest Palace at Nimrud.[^wikipedia-nineveh][^wikipedia-assyria]",
         "Many great Assyrian works survive in museums. The British Museum holds the Black Obelisk, the Lachish reliefs and most of Ashurbanipal's library.[^wikipedia-black-obelisk-of-shalmaneser-iii][^wikipedia-lachish-reliefs][^wikipedia-library-of-ashurbanipal]"
       ]
     },
@@ -169,9 +170,9 @@
       ],
       "rulers": [
         {
-          "value": "27,280",
+          "value": "~27,000",
           "label": "Israelites Sargon II claimed to deport",
-          "source": "wikipedia-sargon-ii"
+          "source": "wikipedia-hoshea"
         }
       ],
       "gifts": [
@@ -192,11 +193,11 @@
     "callouts": {
       "rulers": {
         "kind": "in-dispute",
-        "text": "Who took Samaria? The Bible says the king of Assyria took it after a three-year siege. Sargon II later claimed the victory and 27,280 captives, but many historians think his predecessor Shalmaneser V more likely captured the city.[^wikipedia-sargon-ii]"
+        "text": "Who took Samaria? The Bible says the king of Assyria took it after a three-year siege. Sargon II later claimed the victory and about 27,000 captives, but many historians think his predecessor Shalmaneser V more likely captured the city.[^wikipedia-hoshea]"
       },
       "capital": {
         "kind": "did-you-know",
-        "text": "Sennacherib's aqueduct at Jerwan was built some five centuries before the first Roman aqueducts.[^wikipedia-jerwan]"
+        "text": "Sennacherib's aqueduct at Jerwan was perhaps built some five centuries before the first Roman aqueducts.[^wikipedia-jerwan]"
       },
       "israel": {
         "kind": "look-closer",

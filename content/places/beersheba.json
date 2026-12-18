@@ -30,7 +30,15 @@
       "text": "Israel from Dan to Beersheba is the Bible's phrase for the whole land, north to south.",
       "certainty": "scripture",
       "refs": ["1Kgs 4:25"],
+      "sources": ["rpb-easton-beersheba"],
       "section": "setting"
+    },
+    {
+      "text": "The name means well of the oath or well of seven. Abraham and Abimelech made a compact here, and Isaac gave the well the same name on reopening it.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:31", "Gen 26:31-33"],
+      "sources": ["rpb-easton-beersheba"],
+      "section": "events"
     },
     {
       "text": "Tel Be'er Sheva is a World Heritage Site east of the modern city.",
@@ -119,6 +127,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -129,7 +138,7 @@
         "Modern Beersheba, often called the capital of the Negev, had 223,587 people in 2024, the eighth largest city in Israel. It lies about 115 km southeast of Tel Aviv and 120 km southwest of Jerusalem, and is home to Ben-Gurion University of the Negev.[^wikipedia-beersheba]"
       ],
       "size": [
-        "Beersheba was always small. The first village on the mound, in the early Iron Age, had perhaps 100 to 140 people living around pits and grain stores.[^wikipedia-tel-beer-sheva] The walled town of the late 700s BC had about 350.[^wikipedia-tel-beer-sheva]",
+        "On the mound, Beersheba was always small. The first village on the mound, in the early Iron Age, had perhaps 100 to 140 people living around pits and grain stores.[^wikipedia-tel-beer-sheva] The walled town of the late 700s BC had about 350.[^wikipedia-tel-beer-sheva]",
         "The town grew much larger later, on the site of the modern city. In the 500s AD the Byzantine town covered about 60 hectares.[^wikipedia-beersheba]"
       ],
       "setting": [
@@ -143,7 +152,7 @@
       "history": [
         "People lived in the area from the Copper Age, about 4000 BC.[^wikipedia-beersheba] On the mound, a village of pits and granaries stood in the early Iron Age, and the first houses came in the 1000s BC.[^wikipedia-tel-beer-sheva] Later a walled town was laid out to one plan, with a gate, streets, drains and cisterns.[^wikipedia-tel-beer-sheva] When it was first walled is debated.",
         "Fire destroyed the town in the late 700s BC, possibly in Sennacherib's campaign of 701 BC.[^wikipedia-tel-beer-sheva] In Roman and Byzantine times the main settlement was on the site of the modern city, a large village with a Roman garrison and at least six churches.[^wikipedia-beersheba]",
-        "On 31 October 1917, about 500 Australian horsemen charged the Turkish trenches and broke the line between Gaza and Beersheba.[^wikipedia-beersheba] Egyptian forces held the town from May 1948 until Israeli troops took it on 21 October, and most of its Arab people were expelled.[^wikipedia-beersheba]"
+        "On 31 October 1917, about 500 Australian horsemen charged the Turkish trenches and broke the line between Gaza and Beersheba.[^wikipedia-beersheba] Egyptian forces held the town from May 1948 until Israeli troops took it on 21 October, and part of its Arab population was expelled.[^wikipedia-beersheba]"
       ],
       "events": [
         "Sent away by Abraham, Hagar “wandered in the Wilderness of Beersheba” with Ishmael. When the water ran out, “God opened her eyes, and she saw a well of water” (Genesis 21:14, 19).",

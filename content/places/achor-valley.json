@@ -25,13 +25,13 @@
       "refs": ["Hos 2:15"]
     },
     {
-      "text": "The valley lay near Jericho. Eusebius placed it north of the city, and some 19th century writers chose the Wadi Qelt to the south.",
+      "text": "The valley lay near Jericho. Eusebius and Jerome seem to have placed it north of the city, and some 19th century writers chose the Wadi Qelt to the south.",
       "certainty": "debated",
-      "sources": ["wikipedia-achor"],
+      "sources": ["wikipedia-achor", "rpa-easton-achor"],
       "positions": [
         {
           "label": "North of Jericho",
-          "text": "Eusebius and Jerome placed it in a valley north of Jericho.",
+          "text": "Eusebius and Jerome seem to have thought it a valley north of Jericho.",
           "sources": ["wikipedia-achor"]
         },
         {
@@ -52,5 +52,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
