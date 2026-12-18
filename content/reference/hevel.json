@@ -3,10 +3,10 @@
   "kind": "word",
   "term": "Futility of futilities",
   "forms": ["futility of futilities"],
-  "summary": "Hevel, the key word of Ecclesiastes, means a breath or vapor. The BSB says “futile” or “fleeting”; older Bibles say “vanity.”",
+  "summary": "Hevel, the key word of Ecclesiastes, means a breath or vapor. Translators render it “vanity,” “futile,” “fleeting” or “absurd”; scholars debate the best sense.",
   "body": [
     "The Hebrew word hevel (or hebel) means a breath, a puff of air or a vapor: the mist of your breath on a cold morning, there and gone. Figuratively it came to mean something empty, brief or without lasting gain. “Futility of futilities” is a Hebrew way of saying the most futile thing of all, as “holy of holies” means the holiest place.",
-    "Ecclesiastes uses the word again and again, and translators have reached for “vanity,” “meaningless,” “futile,” “fleeting” and, with Michael Fox, “absurd.” The same word is Abel’s name in Genesis 4, and Psalm 39 says that each man at his best exists as but a breath. Today we might say “it’s all smoke.”"
+    "Ecclesiastes uses the word again and again, and translators have reached for “vanity,” “meaningless,” “futile,” “fleeting” and, with Michael Fox, “absurd.” Graham Ogden argues that in this book it points to what is puzzling and not fully understandable, not to “vanity.” The same word is Abel’s name in Genesis 4, and Psalm 39 says that each man at his best is but a breath. Today we might say “it’s all smoke.”"
   ],
   "refs": ["Eccl 1:2", "Eccl 12:8", "Eccl 9:9", "Gen 4:2", "Ps 39:5"],
   "claims": [
@@ -18,13 +18,26 @@
     {
       "text": "Hevel literally means vapor or breath, and figuratively insubstantial, vain, futile or meaningless.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ecclesiastes"]
+      "sources": ["wikipedia-ecclesiastes", "rrf-ogden-qoheleth"]
     },
     {
-      "text": "Michael Fox argues that hebel is better understood as “absurd.”",
-      "certainty": "consensus",
-      "sources": ["wikipedia-ecclesiastes"]
+      "text": "Hevel in Ecclesiastes is variously read as “vanity,” “absurd,” or something enigmatic.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ecclesiastes", "rrf-ogden-qoheleth"],
+      "positions": [
+        {
+          "label": "Absurd",
+          "text": "Michael Fox, in 1989, argued hebel is better understood as “absurd.”",
+          "sources": ["wikipedia-ecclesiastes"]
+        },
+        {
+          "label": "Enigmatic",
+          "text": "Graham Ogden argues that for Qoheleth the term marks the puzzling, ironic side of human experience, and in no sense means “vanity” or “meaningless.” Outside Ecclesiastes he finds it means something like vanity or vapor.",
+          "sources": ["rrf-ogden-qoheleth"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

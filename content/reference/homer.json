@@ -6,7 +6,7 @@
   "forms": ["homers"],
   "summary": "The largest dry measure in the Bible, about 220 liters (58 gallons), roughly a donkey load. Not the same as the much smaller omer.",
   "body": [
-    "A homer held ten baths, about 220 liters by a common modern estimate, as much as fifty or more large buckets. The same measure is also called a kor.",
+    "A homer held ten baths, about 220 liters by a common modern estimate. The same measure is also called a kor. The exact size cannot be confirmed, since it rests on a 22-liter bath.",
     "So when Numbers says no one gathered less than ten homers of quail (Numbers 11:32), the people each piled up something like 2,000 liters of birds. The scene shows the craving the next verses judge."
   ],
   "refs": ["Num 11:31-34"],
@@ -19,8 +19,9 @@
     {
       "text": "A homer, also called a kor, equals ten baths, or about 220 liters; it should not be confused with the omer, a much smaller dry measure.",
       "certainty": "consensus",
-      "sources": ["wikipedia-homer-unit"]
+      "sources": ["wikipedia-homer-unit", "ej-weights-and-measures"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

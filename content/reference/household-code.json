@@ -5,7 +5,7 @@
   "forms": ["household codes", "Haustafel"],
   "summary": "A list of duties for each member of a household: wives and husbands, children and parents, slaves and masters.",
   "body": [
-    "Greek thinkers such as Aristotle wrote about running a household by pairing its members: husband and wife, father and children, master and slaves. Each pair had a ruler and a ruled. Martin Luther gave such New Testament lists their German name, Haustafel, a table of household duties.",
+    "Greek thinkers such as Aristotle wrote about running a household by pairing its members: husband and wife, father and children, master and slaves. Each pair had a ruler and a ruled. Martin Luther gave such New Testament lists their German name, Haustafel, a table of household duties. Scholars debate where the New Testament form came from; the nearer source may be wider Greek writing on household management, not Aristotle alone.",
     "Ephesians 5:21 to 6:9 is one of these codes, along with Colossians 3:18 to 4:1 and 1 Peter 2:18 to 3:7. Ephesians puts a duty on both sides of every pair, and Christians have long debated how much it bends the old pattern and how much it keeps it."
   ],
   "refs": ["Eph 5:21-6:9", "Col 3:18-4:1", "1Pet 2:18-3:7"],
@@ -18,8 +18,9 @@
     {
       "text": "The name comes from Haustafel, a heading Martin Luther used in his Small Catechism of 1529. These New Testament lists echo older Greek writing on household management.",
       "certainty": "consensus",
-      "sources": ["wikipedia-household-code"]
+      "sources": ["wikipedia-household-code", "rrf-towner-household-codes"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
