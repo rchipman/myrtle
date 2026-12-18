@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "עַזָּה",
+    "text": "עַזָּה",
     "translit": "ʿAzzah"
   },
   "aliases": [],
@@ -17,23 +17,176 @@
     {
       "text": "Samson pulled up the doors of the city gate of Gaza and carried them off.",
       "certainty": "scripture",
-      "refs": ["Judg 16:1-3"]
+      "refs": ["Judg 16:1-3"],
+      "section": "events"
     },
     {
       "text": "The Philistines brought the blinded Samson to Gaza and set him grinding grain.",
       "certainty": "scripture",
-      "refs": ["Judg 16:21"]
+      "refs": ["Judg 16:21"],
+      "section": "events"
     },
     {
       "text": "Gaza was one of five Philistine cities, with Ashdod, Ashkelon, Ekron and Gath.",
       "certainty": "consensus",
-      "sources": ["wikipedia-philistines"]
+      "sources": ["wikipedia-philistines"],
+      "section": "rulers"
+    },
+    {
+      "text": "Samson pulled down the temple of Dagon at Gaza, killing himself and the Philistines gathered there.",
+      "certainty": "scripture",
+      "refs": ["Judg 16:23-30"],
+      "section": "events"
+    },
+    {
+      "text": "Hezekiah defeated the Philistines as far as Gaza.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:8"],
+      "section": "events"
+    },
+    {
+      "text": "An angel sent Philip the evangelist to the desert road from Jerusalem to Gaza, where he met and baptized an Ethiopian official.",
+      "certainty": "scripture",
+      "refs": ["Acts 8:26-38"],
+      "section": "events"
+    },
+    {
+      "text": "Amos, Jeremiah, Zephaniah and Zechariah all spoke judgment on Gaza.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:6-7", "Jer 47:1-5", "Zeph 2:4", "Zech 9:5"],
+      "section": "events"
+    },
+    {
+      "text": "Before the Philistines, Gaza was Egypt's main base in Canaan for about 350 years.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gaza-city", "ej-gaza"],
+      "section": "history"
+    },
+    {
+      "text": "Tiglath-pileser III of Assyria took Gaza in 734 BC, and its king Hanunu fled to Egypt.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-history-of-gaza", "ej-gaza"],
+      "section": "rulers"
+    },
+    {
+      "text": "Alexander the Great took Gaza after a siege in 332 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gaza-city", "wikipedia-history-of-gaza"],
+      "section": "history"
+    },
+    {
+      "text": "What does “desert” mean in Acts 8:26?",
+      "certainty": "debated",
+      "refs": ["Acts 8:26"],
+      "sources": ["cambridge-bible-acts-8", "ej-gaza"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "The road",
+          "text": "Most read “desert” as describing the road, a lonely route south from Jerusalem, not the city at its end.",
+          "sources": ["cambridge-bible-acts-8"]
+        },
+        {
+          "label": "The old city",
+          "text": "Others take it as “Gaza the desert,” the old city left in ruins after Alexander Jannaeus destroyed it, as against the new Gaza rebuilt nearer the sea.",
+          "sources": ["ej-gaza", "cambridge-bible-acts-8"]
+        }
+      ]
+    },
+    {
+      "text": "Which Pharaoh struck down Gaza?",
+      "certainty": "debated",
+      "refs": ["Jer 47:1"],
+      "sources": ["cambridge-bible-jeremiah-47"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Necho",
+          "text": "Many link the words to Pharaoh Necho, who by Herodotus's account took a city called Kadytis, likely Gaza, around the time of the battle of Megiddo.",
+          "sources": ["cambridge-bible-jeremiah-47", "ej-gaza"]
+        },
+        {
+          "label": "A later note",
+          "text": "The Greek Septuagint lacks the phrase, so some think it was added by a scribe to date the prophecy.",
+          "sources": ["cambridge-bible-jeremiah-47"]
+        }
+      ]
+    },
+    {
+      "text": "Did Judah take Gaza?",
+      "certainty": "debated",
+      "refs": ["Judg 1:18-19", "Josh 13:2-3"],
+      "sources": ["cambridge-bible-judges-1"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "Taken for a time",
+          "text": "Judges 1:18 says Judah captured Gaza, Ashkelon and Ekron, which some read as a brief early conquest later lost.",
+          "sources": ["cambridge-bible-judges-1"]
+        },
+        {
+          "label": "Never taken",
+          "text": "The next verse and Joshua 13 count Gaza among the lands not taken, and the Greek Septuagint says Judah did not take these cities.",
+          "sources": ["cambridge-bible-judges-1"]
+        }
+      ]
+    },
+    {
+      "text": "Where was Old Gaza?",
+      "certainty": "debated",
+      "sources": ["ej-gaza", "eob-gaza", "wikipedia-tell-el-ajjul"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Under the modern city",
+          "text": "The old mound lies under the Old City of Gaza, which is why so little digging has been possible there.",
+          "sources": ["eob-gaza"]
+        },
+        {
+          "label": "At Tell el-Ajjul",
+          "text": "Some place the oldest Gaza at Tell el-Ajjul, a large Bronze Age mound just south of the city, though others identify that mound with Sharuhen.",
+          "sources": ["ej-gaza", "wikipedia-tell-el-ajjul"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Judg 16:1-31", "Acts 8:26"],
-    "people": ["samson"],
-    "places": []
+    "passages": [
+      "Gen 10:19",
+      "Josh 10:41",
+      "Josh 11:22",
+      "Josh 13:3",
+      "Judg 1:18",
+      "Judg 6:4",
+      "Judg 16:1-31",
+      "1Sam 6:17",
+      "1Kgs 4:24",
+      "2Kgs 18:8",
+      "Jer 25:20",
+      "Jer 47:1-5",
+      "Amos 1:6-7",
+      "Zeph 2:4",
+      "Zech 9:5",
+      "Acts 8:26-40"
+    ],
+    "people": [
+      "samson",
+      "philistines",
+      "hezekiah",
+      "tiglath-pileser",
+      "sennacherib",
+      "neco",
+      "philip-the-evangelist"
+    ],
+    "places": [
+      "philistia",
+      "ashdod",
+      "ashkelon",
+      "ekron",
+      "gath",
+      "egypt",
+      "hebron"
+    ]
   },
   "location": {
     "lat": 31.504,
@@ -41,5 +194,122 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Gaza was the southernmost of the five Philistine cities, on the coast road from Egypt into Canaan.[^ej-gaza] Samson carried off its city gate and later died there when he pulled down the temple of Dagon (Judges 16). Philip the evangelist met an Ethiopian official on the road “from Jerusalem to Gaza” (Acts 8:26). Gaza is still a city today, the main city of the Gaza Strip.[^wikipedia-gaza-city]"
+      ],
+      "today": [
+        "Gaza City is the chief city of the Gaza Strip, a Palestinian territory on the Mediterranean coast, about 77 km southwest of Jerusalem.[^wikipedia-gaza-city] It had 590,481 people in the 2017 census, in an area of about 45 square km.[^wikipedia-gaza-city]",
+        "Since the war that began in October 2023 the city has been largely destroyed, including much of its Old City and its historic buildings.[^wikipedia-gaza-city] The ancient city lies under the Old City, so very little of it has ever been dug.[^eob-gaza]"
+      ],
+      "size": [
+        "Gaza was a large city for most of its history. Ancient Gaza stood on a hill about 30 m above the plain.[^eob-gaza] Its Old City covers about 1.6 square km.[^wikipedia-gaza-city]",
+        "The Bible gives one clue to its size in Philistine times: about three thousand men and women watched Samson from the roof of Dagon's temple alone (Judges 16:27)."
+      ],
+      "setting": [
+        "Gaza stood about 5 km from the sea on a fertile plain known for wheat, vines and fruit.[^ej-gaza] It had many wells of fresh water, which mattered on the edge of the Sinai desert.[^eob-gaza]",
+        "This was the last city before the desert road to Egypt and the meeting point of caravan routes from Egypt and Arabia.[^cambridge-bible-jeremiah-47] The Bible uses it as a boundary marker: Canaan reached “as far as Gaza” (Genesis 10:19), and Solomon ruled “from Tiphsah to Gaza” (1 Kings 4:24). In Roman times Gaza had its own harbour town, Maiuma, near the shore.[^ej-gaza]"
+      ],
+      "rulers": [
+        "Egypt held Gaza as its main base in Canaan for about 350 years, until the Philistines took it in the 1100s BC.[^wikipedia-gaza-city] It then became one of the five Philistine cities, each with its own ruler (1 Samuel 6:17).[^wikipedia-philistines] Joshua 13:3 lists it among the lands Israel had not taken; Judges 1:18 says Judah captured it, and readers have long weighed the two.[^cambridge-bible-judges-1]",
+        "Assyria's Tiglath-pileser III took Gaza about 734 BC; its king Hanunu fled to Egypt.[^wikipedia-history-of-gaza] After Sennacherib's campaign of 701 BC, Gaza's king was given towns taken from Judah.[^wikipedia-history-of-gaza] Egypt, Babylon and Persia followed, then Alexander the Great, the Ptolemies and Seleucids, the Hasmonean king Alexander Jannaeus, and Rome.[^ej-gaza][^wikipedia-history-of-gaza] Augustus gave Gaza to Herod the Great in 30 BC.[^wikipedia-history-of-gaza]"
+      ],
+      "history": [
+        "Egyptian forts stood near Gaza by about 3000 BC, and the city appears in Egyptian records from the time of Thutmose III.[^wikipedia-history-of-gaza] It was Egypt's base in Canaan until the Philistines arrived in the 1100s BC.[^wikipedia-gaza-city]",
+        "Alexander the Great took Gaza about 332 BC after a long siege; ancient writers give its length as two months or five.[^wikipedia-history-of-gaza] About 96 BC Alexander Jannaeus destroyed it after a long siege.[^ej-gaza] Rome had it rebuilt about 57 BC, nearer the sea.[^ej-gaza][^cambridge-bible-acts-8]",
+        "In Roman and Byzantine times Gaza was a rich city with a famous temple of its god Marnas, which stood until the early 400s AD.[^wikipedia-gaza-city][^ej-gaza] It became a Christian bishopric and a center of learning; one writer ranked it with the famous schools of the Greek world.[^wikipedia-gaza-city] Arab armies took it in the 630s, and it later passed to Crusaders, Mamluks and Ottomans.[^wikipedia-gaza-city]"
+      ],
+      "events": [
+        "Samson came to Gaza and spent the night there. When “the Gazites” waited to kill him at dawn, he got up at midnight, pulled up the city gate, posts and all, and carried it “to the top of the mountain overlooking Hebron” (Judges 16:2-3). Later, captured and blinded, he was brought to Gaza to grind grain in prison (Judges 16:21).",
+        "The Philistine lords gathered at Gaza “to offer a great sacrifice to their god Dagon” and brought Samson out to entertain them (Judges 16:23-25). He prayed, pushed apart the two middle pillars, and the temple fell. He cried, “Let me die with the Philistines” (Judges 16:30).",
+        "Centuries later Hezekiah “defeated the Philistines as far as Gaza and its borders” (2 Kings 18:8). The prophets spoke against the city: “I will send fire upon the walls of Gaza” (Amos 1:7), and “Gaza will be abandoned” (Zephaniah 2:4). Jeremiah's word came “before Pharaoh struck down Gaza” (Jeremiah 47:1).",
+        "In the early church an angel sent Philip the evangelist “south to the desert road” that runs “from Jerusalem to Gaza” (Acts 8:26). There he met an Ethiopian court official reading Isaiah in his chariot, explained the passage, and baptized him (Acts 8:27-38)."
+      ],
+      "people": [
+        "Samson is the person most tied to Gaza in the Bible: he carried off its gate, was imprisoned there, and died in its temple of Dagon (Judges 16).[^wikipedia-samson]",
+        "Hanunu, king of Gaza, fled from Tiglath-pileser III to Egypt about 734 BC. He came back to rule for Assyria, then rebelled again and lost his throne.[^wikipedia-history-of-gaza] The Ethiopian official whom Philip the evangelist baptized was traveling the road toward Gaza on his way home (Acts 8:27-28).[^wikipedia-ethiopian-eunuch] In later centuries Gaza produced the bishop Porphyry and a famous school of writers and speakers.[^wikipedia-gaza-city][^wikipedia-history-of-gaza]"
+      ],
+      "stood": [
+        "The Philistine city had a gate with doors, posts and a bar, all of which Samson carried away (Judges 16:3). It had a temple of Dagon large enough for a crowd on its roof, held up by central pillars (Judges 16:26-29). Amos speaks of its walls and citadels (Amos 1:7).",
+        "In Roman times Gaza had a temple of Marnas, its chief god, which was pulled down in the early 400s and replaced by a church.[^wikipedia-gaza-city] A synagogue of the early 500s at the harbour had a floor mosaic of King David, paid for by two merchant brothers.[^wikipedia-history-of-gaza][^ej-gaza]"
+      ],
+      "daily-life": [
+        "Gaza lived by trade and farming. It sat where caravan routes from Egypt and Arabia met, and its plain grew wheat, grapes and fruit.[^cambridge-bible-jeremiah-47][^ej-gaza] Amos condemned it because “they exiled a whole population, delivering them up to Edom” (Amos 1:6).",
+        "The Philistines of Gaza worshiped Dagon, whose temple was the scene of Samson's death (Judges 16:23).[^wikipedia-dagon] Mourners in Gaza shaved their heads, a sign of grief Jeremiah foresaw: “The people of Gaza will shave their heads in mourning” (Jeremiah 47:5).[^cambridge-bible-jeremiah-47]"
+      ],
+      "archaeology": [
+        "Because the modern city sits on top of the ancient one, no large dig has ever reached Philistine Gaza.[^eob-gaza] Most of what is known comes from nearby mounds. Tell es-Sakan, nearby, was an Egyptian fort about 3000 BC.[^wikipedia-history-of-gaza]",
+        "Tell el-Ajjul, at the mouth of Wadi Gaza, was dug by Flinders Petrie in 1930 to 1934, who found three hoards of gold jewelry.[^wikipedia-tell-el-ajjul] A Palestinian and Swedish team worked there in 1999 and 2000, but less than 5 percent of the mound has been dug.[^wikipedia-tell-el-ajjul] The harbour synagogue at Maiuma was cleared in the late 1960s.[^ej-gaza]"
+      ],
+      "visiting": [
+        "Gaza cannot be visited as a heritage site today. The war that began in October 2023 has left much of the city, its Old City and its historic buildings largely destroyed.[^wikipedia-gaza-city] Nearby mounds such as Tell el-Ajjul have also been damaged.[^wikipedia-tell-el-ajjul] Some finds from earlier digs, including gold from Tell el-Ajjul, are kept in museums outside Gaza.[^wikipedia-tell-el-ajjul]"
+      ]
+    },
+    "hover": {
+      "today": "Gaza City, Gaza Strip",
+      "events": "Samson's gate; the desert road"
+    },
+    "eras": {
+      "conquest-judges": "Philistine city; Samson's gate",
+      "kingdom": "Edge of Solomon's realm",
+      "divided-kingdom": "Taken by Assyria; Hezekiah's raid",
+      "exile": "Under Egypt, then Babylon",
+      "return": "Persian trade city, Kadytis",
+      "jesus": "Rebuilt Roman city near the sea",
+      "early-church": "The Ethiopian on the Gaza road",
+      "after-the-bible": "Byzantine center of learning"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "590,481",
+          "label": "people in Gaza City, 2017 census",
+          "source": "wikipedia-gaza-city"
+        },
+        {
+          "value": "~77 km",
+          "label": "southwest of Jerusalem",
+          "source": "wikipedia-gaza-city"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~5 km",
+          "label": "inland from the sea",
+          "source": "ej-gaza"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "~350 years",
+          "label": "as Egypt's base before the Philistines",
+          "source": "wikipedia-gaza-city"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "under 5%",
+          "label": "of Tell el-Ajjul ever excavated",
+          "source": "wikipedia-tell-el-ajjul"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Acts calls the road to Gaza “desert” (Acts 8:26). Most take the word to describe the lonely road south from Jerusalem. Others think it names old Gaza itself, left in ruins after Alexander Jannaeus destroyed it, as against the new city rebuilt nearer the sea.[^cambridge-bible-acts-8][^ej-gaza]"
+      },
+      "history": {
+        "kind": "in-dispute",
+        "text": "How long did Alexander's siege of Gaza last? Ancient writers disagree: some give two months, others five. Either way, Gaza held him up on his march to Egypt.[^wikipedia-history-of-gaza][^ej-gaza]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "The floor of a synagogue at Gaza's harbour, given in the early 500s by two merchant brothers, showed King David. The mosaic was found in 1965, and the building around it was cleared a few years later, a sign of a Jewish community in Christian Gaza.[^wikipedia-history-of-gaza][^ej-gaza][^wikipedia-history-of-gaza][^ej-gaza]"
+      }
+    }
+  }
 }

@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "תְּקוֹעַ",
+    "text": "תְּקוֹעַ",
     "translit": "Teqoaʿ"
   },
   "aliases": [],
@@ -17,17 +17,56 @@
     {
       "text": "Amos was among the sheepherders of Tekoa.",
       "certainty": "scripture",
-      "refs": ["Amos 1:1"]
+      "refs": ["Amos 1:1"],
+      "section": "people"
     },
     {
       "text": "Joab brought a wise woman from Tekoa to speak to King David.",
       "certainty": "scripture",
-      "refs": ["2Sam 14:2"]
+      "refs": ["2Sam 14:2"],
+      "section": "events"
+    },
+    {
+      "text": "Rehoboam built up Tekoa as one of the fortified cities of Judah.",
+      "certainty": "scripture",
+      "refs": ["2Chr 11:5-6"],
+      "section": "rulers"
+    },
+    {
+      "text": "Jehoshaphat's army set out for the Wilderness of Tekoa, and singers went out before it.",
+      "certainty": "scripture",
+      "refs": ["2Chr 20:20-21"],
+      "section": "events"
+    },
+    {
+      "text": "Ira son of Ikkesh the Tekoite was one of David's mighty men and led the division for the sixth month.",
+      "certainty": "scripture",
+      "refs": ["2Sam 23:26", "1Chr 27:9"],
+      "section": "people"
+    },
+    {
+      "text": "The Tekoites repaired two sections of Jerusalem's wall in Nehemiah's day, though their nobles would not join the work.",
+      "certainty": "scripture",
+      "refs": ["Neh 3:5", "Neh 3:27"],
+      "section": "events"
+    },
+    {
+      "text": "Tekoa is placed at Khirbet Tuqu', beside the Palestinian town of Tuqu', about 16 km south of Jerusalem.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tuqu", "je-tekoa"],
+      "section": "today"
+    },
+    {
+      "text": "The town was well settled in the time of Judah's kings and largely emptied after the Babylonian conquest.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tuqu"],
+      "section": "history"
     },
     {
       "text": "Which Tekoa was Amos from?",
       "certainty": "debated",
       "sources": ["wikipedia-amos-prophet", "wikipedia-tuqu"],
+      "section": "people",
       "positions": [
         {
           "label": "Tekoa in Judah",
@@ -42,14 +81,28 @@
       ]
     },
     {
-      "text": "A Christian tradition from the 4th century AD placed Amos's tomb at Tekoa, and a visitor in 1283 described his burial cave there. No excavated building has been tied to the tomb.",
+      "text": "A Christian tradition from the 4th century AD placed Amos's tomb at Tekoa, and a visitor in 1283 described a church over it. No excavated building has been tied to the tomb.",
       "certainty": "tradition",
-      "sources": ["wikipedia-tuqu"]
+      "sources": ["wikipedia-tuqu"],
+      "section": "stood"
     }
   ],
   "tags": {
-    "passages": ["Amos 1:1", "2Sam 14:2", "2Chr 11:6"],
-    "people": ["amos"]
+    "passages": [
+      "2Sam 14:1-24",
+      "2Sam 23:26",
+      "1Chr 2:24",
+      "1Chr 4:5",
+      "2Chr 11:5-12",
+      "2Chr 20:20-26",
+      "Jer 6:1",
+      "Amos 1:1",
+      "Amos 7:14-15",
+      "Neh 3:5",
+      "Neh 3:27"
+    ],
+    "people": ["amos", "joab", "rehoboam", "jehoshaphat"],
+    "places": ["bethlehem", "beracah-valley"]
   },
   "location": {
     "lat": 31.63247,
@@ -57,5 +110,126 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Tekoa was a small hill town in Judah, about 16 km south of Jerusalem, where farmland gave way to the wilderness.[^wikipedia-tuqu] David's general Joab sent there for a wise woman, Rehoboam made it a fort, and the prophet Amos was “among the sheepherders of Tekoa” (Amos 1:1). Its ruins lie at Khirbet Tuqu', beside the Palestinian town of Tuqu' in the West Bank.[^wikipedia-tuqu]"
+      ],
+      "today": [
+        "Tekoa is placed at Khirbet Tuqu', a ruin beside the Palestinian town of Tuqu' in the Bethlehem Governorate of the West Bank, about 16 km south of Jerusalem.[^wikipedia-tuqu] The Cambridge Bible commentary on 2 Samuel put it “five miles south of Bethlehem,” on a high hill, and noted that the old name lived on almost unchanged.[^cambridge-bible-2-samuel-14] The Jewish Encyclopedia of 1906 described Khirbat Taḳu'ah as “a mass of scantily inhabited ruins.”[^je-tekoa]",
+        "The modern town grew up beside the ruins from 1948, when Ta'amreh Bedouin settled there, and its four localities had 11,173 people in the 2017 census.[^wikipedia-tuqu] The Israeli settlement of Tekoa, founded nearby in 1975, took the biblical name.[^wikipedia-tuqu]"
+      ],
+      "size": [
+        "Tekoa was a town, never a city. No ancient count of its people survives. It was one of fifteen towns Rehoboam fortified across Judah and Benjamin (2 Chronicles 11:6-10), and in Nehemiah's day its people were enough to repair two stretches of Jerusalem's wall (Nehemiah 3:5, 27).",
+        "Much later, in the Crusader period, a Russian pilgrim abbot called it a “very big village.”[^wikipedia-tuqu] An Ottoman census of 1526 counted 82 families there, 55 of them Christian.[^wikipedia-tuqu]"
+      ],
+      "setting": [
+        "Tekoa sat on a high hill at the eastern edge of Judah's hill country.[^cambridge-bible-2-samuel-14] To the east the land drops into the dry hills the Bible calls “the Wilderness of Tekoa” (2 Chronicles 20:20), with the Valley of Beracah nearby.[^je-tekoa] The hilltop fortress of Herodium, built by Herod the Great, stands a few kilometres away, and the gorge of Wadi Khureitun, with its caves, runs close by.[^wikipedia-tuqu]",
+        "The edge of the desert is grazing land more than farmland, which suits a town of shepherds like Amos.[^hadran-two-tekoas-2026] Between Tekoa and Bethlehem rose Beth-haccherem, a hill fit for a signal fire (Jeremiah 6:1).[^cambridge-bible-jeremiah-6] Its closeness to Bethlehem may explain how Joab knew of the wise woman.[^cambridge-bible-2-samuel-14]"
+      ],
+      "rulers": [
+        "Tekoa belonged to Judah. A Greek copy of Joshua 15 lists it among Judah's towns, and Chronicles traces its founding family to Hezron of Judah, naming “Ashhur the father of Tekoa” (1 Chronicles 2:24).[^wikipedia-tuqu] Rehoboam, Solomon's son, “built up Bethlehem, Etam, Tekoa” as a line of forts (2 Chronicles 11:6).",
+        "After Babylon took Judah the area was largely emptied.[^wikipedia-tuqu] In the Roman period Josephus says the rebel army of bar Giora camped at Tekoa during the revolt of the AD 60s, and letters from the Bar Kokhba revolt of the 130s AD name men of Tekoa.[^wikipedia-tuqu] Later rulers included the Byzantines, the Crusaders, the Mamluks and the Ottomans; Jordan ruled the area from 1948, and Israel has occupied it since 1967.[^wikipedia-tuqu]"
+      ],
+      "history": [
+        "The site was well settled in Iron Age II, the time of Judah's kings, and grew in importance as Judah rose from the 900s BC. A jar handle with a royal LMLK stamp, from the late 700s BC, ties it to the government of Judah.[^wikipedia-tuqu] After the Babylonian conquest the region was largely emptied, and only a little Persian-period pottery has been found.[^wikipedia-tuqu]",
+        "In the Byzantine period a church about 25 by 17 m was built over a tomb that tradition gave to Amos, and a pilgrim's account of 724 or 725 records it.[^wikipedia-tuqu] The Crusaders called the village Casal Techue; in 1138 King Fulk and Queen Melisende gave it to the canons of the Holy Sepulchre in exchange for Bethany, and Zengid forces raided it the same year.[^wikipedia-tuqu]",
+        "The geographer Yaqut, in 1225, called it “a village renowned for its honey.” By 1661 the old church was serving as a small mosque.[^wikipedia-tuqu] Explorers from Edward Robinson in 1838 to the Survey of Western Palestine in the 1870s described the ruins.[^wikipedia-tuqu]"
+      ],
+      "events": [
+        "Joab saw that David longed for his banished son Absalom, so he “sent to Tekoa to bring a wise woman from there” (2 Samuel 14:2). Posing as a widow, she told of one son who killed his brother and a clan that wanted the killer's life. Once David swore to protect the son, she turned the story on him: we all die, she said, “like water poured out on the ground” (2 Samuel 14:14). David saw Joab's hand in it and let Absalom come home (2 Samuel 14:19-23).",
+        "After the kingdom split, Rehoboam fortified Tekoa (2 Chronicles 11:6). When Moab and Ammon invaded, Jehoshaphat's army “left for the Wilderness of Tekoa,” and he told them, “Believe in the LORD your God, and you will be upheld” (2 Chronicles 20:20). Singers went ahead of the army, and the enemy armies destroyed one another (2 Chronicles 20:21-23).",
+        "In the 700s BC a man of Tekoa, Amos, went north to preach against Israel “two years before the earthquake” (Amos 1:1).[^wikipedia-amos-prophet] Near the end of Judah, Jeremiah cried, “Sound the ram's horn in Tekoa,” for “disaster looms from the north” (Jeremiah 6:1).",
+        "After the exile, “the Tekoites made repairs” to Jerusalem's wall, “but their nobles did not put their shoulders to the work” (Nehemiah 3:5). They went on to repair a second section, up to the wall of Ophel (Nehemiah 3:27). In the 160s BC the Maccabee brothers fled from the Seleucid army into the wilderness of Tekoa (1 Maccabees 9:33).[^je-tekoa]"
+      ],
+      "people": [
+        "Amos, the town's best-known son, said, “I was a herdsman and a tender of sycamore-fig trees” until “the LORD took me from following the flock” (Amos 7:14-15). Most read Amos 1:1 as this Tekoa, but Gary Rendsburg argues for a village of the same name in the Galilee, inside the northern kingdom.[^wikipedia-amos-prophet][^wikipedia-tuqu]",
+        "The unnamed wise woman of Tekoa won Absalom's return (2 Samuel 14:2-21). “Ira son of Ikkesh the Tekoite” was one of David's mighty men (2 Samuel 23:26) and led the army's division for the sixth month (1 Chronicles 27:9). Chronicles also names “Ashhur the father of Tekoa” (1 Chronicles 2:24), perhaps the founder of the family that lived there."
+      ],
+      "stood": [
+        "The Bible says only that Rehoboam fortified Tekoa and stocked his forts with “officers in them, with supplies of food, oil, and wine” (2 Chronicles 11:11). No wall from his time has been published.[^wikipedia-tuqu]",
+        "What remains above ground is mostly later. The Byzantine church had an octagonal baptismal font, the best-known object on the site.[^wikipedia-tuqu] Old cisterns and rock-cut tombs lie around the ruins.[^je-tekoa] From the 300s AD Christians showed Amos's tomb here, and a visitor in 1283 described the church over it, but no excavated building has been tied to the tomb.[^wikipedia-tuqu]"
+      ],
+      "daily-life": [
+        "Tekoa lived by its flocks. Amos was one of its “sheepherders” (Amos 1:1), and the desert edge around it is grazing land.[^hadran-two-tekoas-2026] Farming, honey and livestock run through its later history too: in 1225 Yaqut called it renowned for its honey.[^wikipedia-tuqu]",
+        "The Mishnah names Tekoa as the first source of olive oil for the temple's offerings, and medieval Arab writers praised its honey.[^je-tekoa][^hadran-two-tekoas-2026] Which Tekoa the rabbis meant is argued."
+      ],
+      "archaeology": [
+        "The site was dug by Martin Heicksen in 1968, by J. J. Davis in 1970 and by Sayf al-Din Haddad in 1981. Most finds come from Iron Age II and the Byzantine period, with fewer from the Persian, Roman and medieval periods.[^wikipedia-tuqu]",
+        "The best-known find is Tomb 302, a rock-cut family tomb with eight burial niches, used from the late 700s to the early 500s BC.[^wikipedia-tuqu] A silver amulet written in Aramaic, from the 400s to 600s AD, is kept in the Studium Biblicum Franciscanum museum in Jerusalem.[^wikipedia-tuqu]"
+      ],
+      "visiting": [
+        "Khirbet Tuqu' lies beside a living Palestinian town, not in an archaeological park, and the visible remains are mostly ruined walls, cisterns and tombs.[^wikipedia-tuqu][^je-tekoa] The octagonal font that once stood among them was taken away by Israeli soldiers in 2020.[^wikipedia-tuqu] The fortress of Herodium lies a few kilometres away.[^wikipedia-tuqu]"
+      ]
+    },
+    "hover": {
+      "today": "Khirbet Tuqu', West Bank",
+      "events": "The wise woman; home of Amos"
+    },
+    "eras": {
+      "conquest-judges": "A town of Judah's clans",
+      "kingdom": "Home of the wise woman and Ira",
+      "divided-kingdom": "Rehoboam's fort; Amos's hometown",
+      "exile": "Largely emptied after Babylon",
+      "return": "Tekoites repair Jerusalem's wall",
+      "early-church": "Rebels camp here in the revolt",
+      "after-the-bible": "Church over Amos's tomb; Tuqu'"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~16 km",
+          "label": "south of Jerusalem",
+          "source": "wikipedia-tuqu"
+        },
+        {
+          "value": "11,173",
+          "label": "people in Tuqu', 2017 census",
+          "source": "wikipedia-tuqu"
+        }
+      ],
+      "size": [
+        {
+          "value": "82",
+          "label": "families in the Ottoman census of 1526",
+          "source": "wikipedia-tuqu"
+        }
+      ],
+      "stood": [
+        {
+          "value": "25 × 17 m",
+          "label": "the Byzantine church over Amos's tomb",
+          "source": "wikipedia-tuqu"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1968–1981",
+          "label": "the three seasons of digging",
+          "source": "wikipedia-tuqu"
+        },
+        {
+          "value": "8",
+          "label": "burial niches in Tomb 302",
+          "source": "wikipedia-tuqu"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "look-closer",
+        "text": "Jeremiah's “Sound the ram's horn in Tekoa” (Jeremiah 6:1) is a pun. In Hebrew, “sound” is tiqʿu and the town is Teqoaʿ, so the warning rings out in the town's own name.[^cambridge-bible-jeremiah-6]"
+      },
+      "people": {
+        "kind": "in-dispute",
+        "text": "Was Amos from this Tekoa? Most read Amos 1:1 as the Judean town south of Jerusalem, which makes him a southerner sent north. Gary Rendsburg argues for a village of the same name in the Galilee, which would make him a northerner speaking to his own kingdom.[^wikipedia-amos-prophet][^wikipedia-tuqu]"
+      },
+      "daily-life": {
+        "kind": "in-dispute",
+        "text": "The Mishnah names Tekoa as the first source of olive oil for the temple. But Judean Tekoa sits on grazing land with no spring, so some think the rabbis meant an olive-growing Tekoa in the Galilee. The question is still open.[^hadran-two-tekoas-2026][^je-tekoa]"
+      }
+    }
+  }
 }

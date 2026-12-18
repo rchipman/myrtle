@@ -17,33 +17,143 @@
     {
       "text": "Genesis places Babylon and other early cities \"in the land of Shinar,\" and says people settled on a plain there to build Babel.",
       "certainty": "scripture",
-      "refs": ["Gen 10:10", "Gen 11:2"]
+      "refs": ["Gen 10:10", "Gen 11:2"],
+      "section": "events"
     },
     {
       "text": "Nebuchadnezzar carried articles from the house of God to the land of Shinar.",
       "certainty": "scripture",
-      "refs": ["Dan 1:2"]
+      "refs": ["Dan 1:2"],
+      "section": "events"
     },
     {
       "text": "In Zechariah's vision, a basket holding wickedness is carried off to be housed in the land of Shinar.",
       "certainty": "scripture",
-      "refs": ["Zech 5:11"]
+      "refs": ["Zech 5:11"],
+      "section": "events"
     },
     {
       "text": "Shinar occurs eight times in the Hebrew Bible, always meaning Babylonia. Where the name comes from is uncertain.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shinar"]
+      "sources": ["wikipedia-shinar"],
+      "section": "short"
     },
     {
       "text": "The map point is the city of Babylon, standing for the whole region.",
       "certainty": "consensus",
-      "sources": ["stepbible-tipnr", "openbible-geocoding"]
+      "sources": ["stepbible-tipnr", "openbible-geocoding"],
+      "section": "today"
+    },
+    {
+      "text": "Amraphel king of Shinar was one of four kings who fought the king of Sodom and his allies in Abram's day.",
+      "certainty": "scripture",
+      "refs": ["Gen 14:1", "Gen 14:9"],
+      "section": "rulers"
+    },
+    {
+      "text": "Among the spoil of Jericho, Achan took a beautiful cloak from Shinar.",
+      "certainty": "scripture",
+      "refs": ["Josh 7:21"],
+      "section": "reputation"
+    },
+    {
+      "text": "Isaiah names Shinar among the lands from which the Lord will gather the remnant of His people.",
+      "certainty": "scripture",
+      "refs": ["Isa 11:11"],
+      "section": "events"
+    },
+    {
+      "text": "Where the name Shinar comes from is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-shinar"],
+      "section": "peoples",
+      "positions": [
+        {
+          "label": "Sumer",
+          "text": "An older view links Shinar with Sumer, the ancient name of southern Mesopotamia, but the link is beset with philological difficulties.",
+          "sources": ["wikipedia-shinar"]
+        },
+        {
+          "label": "A Kassite tribe",
+          "text": "Ran Zadok in 1984 and Gernot Wilhelm in 2009 traced the name to Šamharu, a Kassite tribe that ruled Babylonia in the second millennium BC.",
+          "sources": ["wikipedia-shinar"]
+        },
+        {
+          "label": "Sanhar",
+          "text": "A. H. Sayce in 1895 linked it with Sanhar in the Amarna letters, which others connect with Egyptian Sngr and Hittite Šanḫara.",
+          "sources": ["wikipedia-shinar"]
+        }
+      ]
+    },
+    {
+      "text": "Amraphel's identity is debated; the old link with Hammurabi has been largely abandoned.",
+      "certainty": "debated",
+      "sources": ["wikipedia-amraphel"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "Hammurabi",
+          "text": "Eberhard Schrader proposed in 1888 that Amraphel was Hammurabi of Babylon. The idea was popular for a time but has largely been abandoned.",
+          "sources": ["wikipedia-amraphel"]
+        },
+        {
+          "label": "Other kings",
+          "text": "David Rohl suggested Amar-Sin of Ur, and Stephanie Dalley a king of Qatna named Amud-pi'el. John Van Seters rejected the story's historicity.",
+          "sources": ["wikipedia-amraphel"]
+        },
+        {
+          "label": "Nimrod",
+          "text": "Jewish tradition in the Midrash Tanhuma, Targum Yonatan and the Talmud (Eruvin 53a) identifies Amraphel with Nimrod.",
+          "sources": ["wikipedia-amraphel"]
+        }
+      ]
+    },
+    {
+      "text": "Babylonia flourished under Hammurabi in the 18th century BC, was ruled by the Kassites from 1595 to 1155 BC, and fell to Persia in 539 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-babylonia"],
+      "section": "rulers"
+    },
+    {
+      "text": "Nabopolassar founded the Neo-Babylonian Empire in 626 BC, and Cyrus of Persia took Babylon in 539 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-neo-babylonian-empire"],
+      "section": "rulers"
     }
   ],
   "tags": {
-    "passages": ["Gen 10:10", "Gen 11:1-9", "Dan 1:2", "Zech 5:5-11"],
-    "people": ["nebuchadnezzar"],
-    "places": ["babylon", "babel"]
+    "passages": [
+      "Gen 10:8-12",
+      "Gen 11:1-9",
+      "Gen 14:1-12",
+      "Josh 7:21",
+      "Isa 11:11",
+      "Dan 1:1-2",
+      "Zech 5:5-11"
+    ],
+    "people": [
+      "nimrod",
+      "abraham",
+      "achan",
+      "isaiah",
+      "nebuchadnezzar",
+      "jehoiakim",
+      "daniel",
+      "zechariah-the-prophet"
+    ],
+    "places": [
+      "babylon",
+      "babel",
+      "ur",
+      "chaldea",
+      "sodom",
+      "jericho",
+      "egypt",
+      "assyria",
+      "hamath",
+      "cush",
+      "persia"
+    ]
   },
   "location": {
     "lat": 32.543333,
@@ -51,5 +161,106 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Shinar is the Hebrew Bible's name for the flat, river-watered land of southern Mesopotamia, in what is now southern Iraq: the land the Babylonians ruled. The name appears eight times.[^wikipedia-shinar] Nimrod's kingdom began there, and people building the tower of Babel settled on “a plain in the land of Shinar” (Genesis 11:2). Centuries later Nebuchadnezzar carried the temple vessels from Jerusalem back to Shinar (Daniel 1:2). Across the Bible, Shinar stands for the great power to the east, rich and proud, and far from God's land."
+      ],
+      "today": [
+        "Shinar lies in southern Iraq, in the lowland that runs from around Baghdad down to the Persian Gulf.[^wikipedia-mesopotamia] The map point is the ruins of Babylon, which stand for the whole region.[^stepbible-tipnr][^openbible-geocoding] Those ruins lie near Hillah, about 85 km south of Baghdad.[^wikipedia-babylon]",
+        "The ancient name survives in no modern place. The Septuagint, the old Greek translation of the Hebrew Bible, spells it Sennaar.[^wikipedia-shinar]"
+      ],
+      "landscape": [
+        "Shinar is a plain. Genesis says the builders of Babel “found a plain in the land of Shinar” (Genesis 11:2), and southern Mesopotamia is just that: a flat land between the Tigris and Euphrates. Its name in Greek, Mesopotamia, means “land between rivers.”[^wikipedia-mesopotamia]",
+        "The region is semi-arid, so farming depends on irrigation from the two rivers. In the far south, wide marshes cover thousands of square kilometers.[^wikipedia-mesopotamia] The land lacks building stone, metal and good timber, so people built with mud brick and reeds.[^wikipedia-mesopotamia] That is why Genesis notes that at Babel “they used brick instead of stone, and tar instead of mortar” (Genesis 11:3)."
+      ],
+      "borders": [
+        "The Bible never draws Shinar's borders. It uses the name for the land of Babylon and the old cities around it, and every use points to the south of Mesopotamia.[^wikipedia-shinar]",
+        "Its neighbors in the Bible's lists help place it. Isaiah names it beside Assyria, Elam and Hamath (Isaiah 11:11), and Genesis says Nimrod went from Shinar into Assyria to build Nineveh (Genesis 10:10-11)."
+      ],
+      "peoples": [
+        "Genesis tells of one people with one language who settled in Shinar, and were scattered from there over all the earth (Genesis 11:1-9). In history the land was home first to the Sumerians and to speakers of Akkadian; its Akkadian name was māt Akkadī, “the land of Akkad.”[^wikipedia-babylonia]",
+        "Later the Kassites ruled it for more than four centuries, and later still the Chaldeans built the last Babylonian empire.[^wikipedia-babylonia][^wikipedia-neo-babylonian-empire] One theory traces the name Shinar itself to a Kassite tribe, the Šamharu, though that is far from settled.[^wikipedia-shinar]"
+      ],
+      "rulers": [
+        "The first ruler the Bible connects with Shinar is Nimrod, whose kingdom began in Babylon and other cities “in the land of Shinar” (Genesis 10:10). In Abram's day “Amraphel king of Shinar” fought beside Chedorlaomer of Elam (Genesis 14:1). Who Amraphel was is unknown. An old idea that he was Hammurabi has largely been abandoned.[^wikipedia-amraphel]",
+        "In history, Hammurabi made Babylon the center of the land in the 18th century BC. The Kassites ruled from 1595 to 1155 BC.[^wikipedia-babylonia] After centuries in Assyria's shadow, Babylon rose again under Nabopolassar from 626 BC, and Nebuchadnezzar II made it the strongest power of his day, until Cyrus of Persia took it in 539 BC.[^wikipedia-neo-babylonian-empire]"
+      ],
+      "towns": [
+        "Genesis names the first cities of Shinar: “Babylon, Erech, Accad, and Calneh” (Genesis 10:10). Babylon, the first named, became the greatest of them.[^wikipedia-babylonia]",
+        "Other great cities of the region included Ur, Nippur, Kish, Isin, Larsa and Eridu.[^wikipedia-babylonia]"
+      ],
+      "events": [
+        "Shinar first appears as the land where Nimrod's kingdom began (Genesis 10:10). Then people “found a plain in the land of Shinar and settled there” and set out to build “a city with a tower that reaches to the heavens” (Genesis 11:2, 11:4). The Lord confused their language, and the city was called Babel (Genesis 11:9).",
+        "In Abram's day Amraphel king of Shinar and three other kings defeated the kings of Sodom and Gomorrah and their allies, and carried off Abram's nephew Lot (Genesis 14:1-12). At Jericho, Achan hid “a beautiful cloak from Shinar” in his tent, along with silver and gold (Joshua 7:21).",
+        "Isaiah promised that the Lord would one day gather the remnant of His people from many lands, Shinar among them (Isaiah 11:11). Then Nebuchadnezzar took Jerusalem and carried the articles from the house of God “to the land of Shinar, to the house of his god” (Daniel 1:2).",
+        "After the exile, Zechariah saw a basket holding a woman called Wickedness carried away by two winged women. Asked where, the angel answered: “To build a house for it in the land of Shinar” (Zechariah 5:8-11)."
+      ],
+      "reputation": [
+        "In the Bible, Shinar is the land of human pride. Babel was built there so its builders could “make a name for ourselves” (Genesis 11:4), and in Zechariah's vision wickedness itself is sent back there to live (Zechariah 5:11).",
+        "It was also known for riches. A cloak from Shinar was among the spoil that tempted Achan (Joshua 7:21). Jewish writers kept the name too: the Book of Jubilees says the builders of the tower used bitumen from the sea of Shinar.[^wikipedia-shinar]"
+      ],
+      "living": [
+        "Life in Shinar depended on the rivers. Farmers watered their fields from canals, since rain alone could not raise crops.[^wikipedia-mesopotamia] With little stone or timber, people made houses and temples of sun-dried and baked brick, as Genesis describes (Genesis 11:3).",
+        "In the southern marshes people have built arched reed houses called mudhifs for at least 5,000 years.[^wikipedia-mesopotamia]"
+      ]
+    },
+    "hover": {
+      "today": "Southern Iraq, around Babylon",
+      "events": "Babel; temple vessels carried there"
+    },
+    "eras": {
+      "creation": "Nimrod's cities; the plain of Babel",
+      "patriarchs": "Amraphel, king of Shinar",
+      "conquest-judges": "Achan's cloak from Shinar",
+      "divided-kingdom": "Isaiah: a remnant gathered home",
+      "exile": "Temple vessels carried there",
+      "return": "Zechariah's basket sent there",
+      "after-the-bible": "Southern Iraq today"
+    },
+    "stats": {
+      "short": [
+        {
+          "value": "8",
+          "label": "times Shinar appears in the Hebrew Bible",
+          "source": "wikipedia-shinar"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "1595–1155 BC",
+          "label": "Kassite rule over Babylonia",
+          "source": "wikipedia-babylonia"
+        },
+        {
+          "value": "539 BC",
+          "label": "Babylon falls to Cyrus of Persia",
+          "source": "wikipedia-neo-babylonian-empire"
+        }
+      ],
+      "today": [
+        {
+          "value": "85 km",
+          "label": "from Baghdad south to the ruins of Babylon",
+          "source": "wikipedia-babylon"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "Was Amraphel the famous lawgiver Hammurabi? Eberhard Schrader said so in 1888. The idea was popular for a time, but most scholars have now given it up. Others name other kings. Old Jewish writings say Amraphel was Nimrod.[^wikipedia-amraphel]"
+      },
+      "peoples": {
+        "kind": "in-dispute",
+        "text": "No one knows for sure where the name Shinar comes from. Linking it with Sumer is beset with philological difficulties. Other proposals point to a Kassite tribe called Šamharu, or to a land called Sanhar in the Amarna letters.[^wikipedia-shinar]"
+      },
+      "today": {
+        "kind": "did-you-know",
+        "text": "The Greek form of the name, Sennaar, gave its title to Chants of Sennaar, a 2023 video game about a tower whose peoples cannot understand one another.[^wikipedia-shinar]"
+      }
+    }
+  }
 }

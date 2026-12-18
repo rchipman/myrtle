@@ -16,22 +16,102 @@
     {
       "text": "After Paul healed a lame man, the crowd at Lystra called Barnabas Zeus and Paul Hermes.",
       "certainty": "scripture",
-      "refs": ["Acts 14:8-12"]
+      "refs": ["Acts 14:8-12"],
+      "section": "events"
+    },
+    {
+      "text": "The priest of Zeus, whose temple stood just outside the city, brought bulls and wreaths to sacrifice, and Paul and Barnabas stopped him.",
+      "certainty": "scripture",
+      "refs": ["Acts 14:13-18"],
+      "section": "events"
     },
     {
       "text": "Paul was stoned at Lystra and dragged out of the city, but he got up and went back in.",
       "certainty": "scripture",
-      "refs": ["Acts 14:19-20"]
+      "refs": ["Acts 14:19-20"],
+      "section": "events"
+    },
+    {
+      "text": "Paul and Barnabas returned through Lystra, strengthening the disciples and appointing elders.",
+      "certainty": "scripture",
+      "refs": ["Acts 14:21-23"],
+      "section": "events"
     },
     {
       "text": "Timothy came from Lystra.",
       "certainty": "scripture",
-      "refs": ["Acts 16:1"]
+      "refs": ["Acts 16:1"],
+      "section": "people"
+    },
+    {
+      "text": "Lystra stood on the mound of Zoldera, near the village of Hatunsaray, about 30 km south of Konya in Turkey.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-lystra", "isbe-lystra"],
+      "section": "today"
+    },
+    {
+      "text": "An inscription found at the site in 1885 names the Roman colony of Lustra and confirmed where the town stood.",
+      "certainty": "consensus",
+      "sources": ["isbe-lystra", "bahar-2005-lystra-zoldura"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Augustus made Lystra a Roman colony late in the 1st century BC, to help hold the mountain tribes of the region.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-lystra", "bahar-2005-lystra-zoldura"],
+      "section": "rulers"
+    },
+    {
+      "text": "Whether Timothy's home was Lystra or Derbe is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-timothy"],
+      "section": "people",
+      "positions": [
+        {
+          "label": "Lystra",
+          "text": "Acts 16:1 finds Timothy at Lystra, and the believers of Lystra and Iconium vouched for him, so most readers take Lystra as his home.",
+          "sources": ["wikipedia-timothy"]
+        },
+        {
+          "label": "Derbe",
+          "text": "Acts 16:1 names Derbe and Lystra together, so some think Timothy may have come from Derbe.",
+          "sources": ["wikipedia-timothy"]
+        }
+      ]
+    },
+    {
+      "text": "Whether Paul's letter to the Galatians was written to churches such as Lystra is debated.",
+      "certainty": "debated",
+      "sources": [
+        "hemer-acts-galatians-reconsidered",
+        "wikipedia-galatia-roman-province"
+      ],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "South Galatia",
+          "text": "Lystra lay in the Roman province of Galatia, so the letter may be addressed to the churches Paul founded at Antioch of Pisidia, Iconium, Lystra and Derbe.",
+          "sources": ["hemer-acts-galatians-reconsidered"]
+        },
+        {
+          "label": "North Galatia",
+          "text": "Others hold that \"Galatians\" means the Celtic people of the north, around Ancyra, and not the Lycaonian towns.",
+          "sources": ["wikipedia-galatia-roman-province"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 14:8-12", "Acts 14:19-20", "Acts 16:1"],
-    "people": ["timothy", "paul", "barnabas"]
+    "passages": [
+      "Acts 14:6-7",
+      "Acts 14:8-18",
+      "Acts 14:19-23",
+      "Acts 16:1-5",
+      "2 Tim 1:5",
+      "2 Tim 3:10-11"
+    ],
+    "people": ["timothy", "paul", "barnabas", "eunice", "lois"],
+    "places": ["derbe", "iconium", "antioch-of-pisidia", "galatia"]
   },
   "location": {
     "lat": 37.6017,
@@ -39,5 +119,130 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Lystra was a small Roman colony on the high plains of Lycaonia, in what is now central Turkey.[^wikipedia-lystra] Paul and Barnabas came there after fleeing Iconium. When Paul healed a man who had never walked, the crowd shouted, “The gods have come down to us in human form!” (Acts 14:11). Soon after, the same crowd stoned Paul and left him for dead. Yet a church grew there, and a young man from Lystra named Timothy became Paul's closest helper (Acts 16:1)."
+      ],
+      "today": [
+        "Lystra lies near the village of Hatunsaray, in the Meram district of Konya province, about 30 km south of the city of Konya, the ancient Iconium.[^wikipedia-lystra] The town stood on a low mound the villagers call Zoldera, or Zoldura Höyük, about 500 m north of Hatunsaray.[^bahar-2005-lystra-zoldura]",
+        "The British traveller William Leake placed Lystra here in 1820, and the site was confirmed in 1885 when J. R. S. Sterrett found a Latin inscription naming the colony.[^isbe-lystra] The mound is now being excavated, and the third season of digging ended in 2026.[^hurriyet-lystra-excavation-2026]"
+      ],
+      "size": [
+        "Lystra was a small country town, not a great city. The mound measures about 740 m from east to west and 650 m from north to south, and rises about 31.5 m above the plain.[^bahar-2005-lystra-zoldura] A second, smaller mound lies about 700 m to the southeast.[^bahar-2005-lystra-zoldura]",
+        "No count of its people survives. Its people were a mix of Roman settlers, Greek speakers, some Jews and native Lycaonians.[^isbe-lystra] Acts never mentions a synagogue there, unlike at Iconium (Acts 14:1), and the town apparently had none.[^wikipedia-lystra]"
+      ],
+      "setting": [
+        "Lystra stood on the Lycaonian plateau, a high, dry plain more than 1,000 m above the sea, where water was scarce and much of the land was good only for grazing sheep.[^wikipedia-lycaonia] Acts calls Lystra and Derbe “the Lycaonian cities” (Acts 14:6). A Roman road joined Lystra to Iconium to the north.[^wikipedia-lystra][^isbe-lystra]",
+        "In the mountains nearby lived hill tribes such as the Isaurians, whom Rome wanted to keep in check.[^wikipedia-lystra][^bahar-2005-lystra-zoldura] Paul and Barnabas travelled this road more than once. They came back through Lystra, Iconium and Antioch of Pisidia on their way to the coast (Acts 14:21), and Paul later passed through again “to Derbe and then to Lystra” (Acts 16:1)."
+      ],
+      "rulers": [
+        "In the 1st century BC Lycaonia came under Amyntas, the last king of Galatia. When he died in 25 BC, Augustus made his lands the Roman province of Galatia.[^wikipedia-lycaonia][^wikipedia-galatia-roman-province] Augustus then made Lystra a Roman colony, to help hold the hill tribes. The dates given for the founding range from 9 to 6 BC.[^wikipedia-lystra][^bahar-2005-lystra-zoldura]",
+        "Its inscription calls it the colony of Lustra, and like other Roman colonies it was governed by a council of decurions.[^bahar-2005-lystra-zoldura]"
+      ],
+      "history": [
+        "People lived on the mound long before Rome. Surface finds run from the Chalcolithic age through the Bronze and Iron Ages to Hellenistic and Roman times,[^bahar-2005-lystra-zoldura] and the 2026 season turned up signs of settlement going back some 7,000 years.[^hurriyet-lystra-excavation-2026] Some have suggested the town was the Hittite Lusna, but this is still unproven.[^bahar-2005-lystra-zoldura][^hurriyet-lystra-excavation-2026]",
+        "Paul came to Lystra about AD 48, on his first journey, and again about AD 51 on his second.[^wikipedia-lystra] Later the town became the seat of a bishop. That bishopric is now kept only as a titular see of the Catholic Church.[^wikipedia-lystra] Its exact site was lost until travellers placed it again in the 19th century.[^isbe-lystra]"
+      ],
+      "events": [
+        "Paul and Barnabas fled to Lystra and Derbe after a plot to stone them at Iconium (Acts 14:5-6). In Lystra sat “a man crippled in his feet, who was lame from birth and had never walked” (Acts 14:8). Paul saw that he had faith to be healed and called out, “Stand up on your feet!” The man jumped up and began to walk (Acts 14:10).",
+        "The crowd shouted in the Lycaonian language that the gods had come. “Barnabas they called Zeus, and Paul they called Hermes, because he was the chief speaker” (Acts 14:12). “The priest of Zeus, whose temple was just outside the city, brought bulls and wreaths to the city gates” (Acts 14:13).",
+        "The two apostles tore their clothes and ran into the crowd: “We too are only men, human like you” (Acts 14:15). They spoke of the living God who “gives you rain from heaven and fruitful seasons” (Acts 14:17), and even so they barely stopped the sacrifice.",
+        "Then Jews came from Antioch of Pisidia and Iconium and won over the crowds. “They stoned Paul and dragged him outside the city, presuming he was dead” (Acts 14:19). But when the disciples gathered round him, “he got up and went back into the city. And the next day he left with Barnabas for Derbe” (Acts 14:20).",
+        "Later they came back through Lystra, Iconium and Antioch of Pisidia, telling the believers, “We must endure many hardships to enter the kingdom of God,” and appointing elders in each church (Acts 14:22-23). Years later Paul still recalled what he suffered at Antioch of Pisidia, Iconium and Lystra (2 Timothy 3:11), and he counted the stoning among his trials: “once I was stoned” (2 Corinthians 11:25)."
+      ],
+      "people": [
+        "Paul and Barnabas founded the church at Lystra on their first journey (Acts 14:6-23). On the second, Paul found there “a disciple named Timothy, the son of a believing Jewish woman and a Greek father” (Acts 16:1). “The brothers in Lystra and Iconium spoke well of him” (Acts 16:2), and Paul took him along.",
+        "Paul later names Timothy's grandmother Lois and his mother Eunice, whose sincere faith Timothy shared (2 Timothy 1:5). Some readers think Timothy's home was Derbe rather than Lystra, since the two towns are named together.[^wikipedia-timothy] The lame man Paul healed is never named."
+      ],
+      "stood": [
+        "Acts names two places in the town: the temple of Zeus, which stood “just outside the city,” and the city gates where the priest brought his bulls (Acts 14:13).",
+        "The best-known stone from the site is the inscription that named the colony. It honors the deified Augustus and was set up by the colony by decree of its decurions; it is now in the Konya Archaeological Museum.[^bahar-2005-lystra-zoldura] Inscriptions found near Lystra in 1909 name priests of Zeus and record a statue of “Hermes Most Great” given with a sundial to Zeus, the same pair of gods the crowd saw in Paul and Barnabas.[^isbe-lystra]"
+      ],
+      "daily-life": [
+        "Most people lived by farming and herding. The plain around Lystra was dry, with few streams, and the hills were rich in pasture; Amyntas, who ruled the land, was said to keep more than 300 flocks of sheep there.[^wikipedia-lycaonia] Paul's words to the crowd about “rain from heaven and fruitful seasons” (Acts 14:17) speak to people who lived by the weather.",
+        "In the streets one heard Latin from the colonists, Greek, and the local Lycaonian tongue, which was still spoken around AD 50 and later died out.[^wikipedia-lycaonia] The local gods mixed Anatolian belief with Greek names: the cult of Zeus at Lystra was a native one in Greek dress.[^isbe-lystra]"
+      ],
+      "archaeology": [
+        "For most of the 20th century the mound lay untouched. In 2005 a team led by H. Bahar mapped Zoldura Höyük and published a plan for digging it, noting pottery from the Chalcolithic onward on its surface.[^bahar-2005-lystra-zoldura]",
+        "Full excavation has now begun. The third season, in 2026, ran for six months at six spots on the site, led by İlker Mete Mimiroğlu of Necmettin Erbakan University, and found traces of settlement from the Neolithic to late Ottoman times.[^hurriyet-lystra-excavation-2026] The team is also testing claims of a Hittite town beneath the Roman one.[^hurriyet-lystra-excavation-2026]"
+      ],
+      "visiting": [
+        "The mound stands in open farmland just north of Hatunsaray, a short drive south of Konya. Hatunsaray has a small museum, and the inscription that named Lystra can be seen in the Konya Archaeological Museum.[^wikipedia-lystra][^bahar-2005-lystra-zoldura] The excavation, run with Konya's city and Meram district councils, has also held summer camps on the site.[^hurriyet-lystra-excavation-2026]"
+      ]
+    },
+    "hover": {
+      "today": "Mound near Hatunsaray, Turkey",
+      "events": "Hailed as gods, then Paul stoned"
+    },
+    "eras": {
+      "early-church": "Paul stoned; Timothy's home town",
+      "after-the-bible": "A bishop's seat, then a lost mound"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~30 km",
+          "label": "south of Konya",
+          "source": "wikipedia-lystra"
+        },
+        {
+          "value": "1885",
+          "label": "inscription naming the colony found",
+          "source": "isbe-lystra"
+        }
+      ],
+      "size": [
+        {
+          "value": "740 × 650 m",
+          "label": "the mound of Zoldura Höyük",
+          "source": "bahar-2005-lystra-zoldura"
+        },
+        {
+          "value": "31.5 m",
+          "label": "height of the mound above the plain",
+          "source": "bahar-2005-lystra-zoldura"
+        }
+      ],
+      "history": [
+        {
+          "value": "~7,000 yrs",
+          "label": "of settlement found on the mound",
+          "source": "hurriyet-lystra-excavation-2026"
+        },
+        {
+          "value": "AD 48 and 51",
+          "label": "Paul's visits, about",
+          "source": "wikipedia-lystra"
+        }
+      ],
+      "daily-life": [
+        {
+          "value": "1,000+ m",
+          "label": "height of the Lycaonian plateau",
+          "source": "wikipedia-lycaonia"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "Lystra was found by a single stone. In 1885 J. R. S. Sterrett came on a Latin inscription still standing on the site, set up by the colony of “Lustra” in honor of the deified Augustus.[^isbe-lystra][^bahar-2005-lystra-zoldura]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Why would a crowd think two travellers were Zeus and Hermes? The Roman poet Ovid tells an old tale of the same two gods, under the names Jupiter and Mercury, walking in disguise through nearby Phrygia and visiting an old couple's home. A local story like it may lie behind the crowd's cry.[^wikipedia-philemon-and-baucis][^isbe-lystra]"
+      },
+      "daily-life": {
+        "kind": "look-closer",
+        "text": "The crowd shouted “in the Lycaonian language” (Acts 14:11). Lycaonian was a local tongue still spoken at Lystra around AD 50, later replaced by Greek.[^wikipedia-lycaonia] Only when the priest brought the bulls do Paul and Barnabas rush in to stop him (Acts 14:13-14)."
+      },
+      "history": {
+        "kind": "in-dispute",
+        "text": "Was Lystra once a Hittite town? Some have linked it with a place the Hittites called Lusna, and the new excavation is testing the idea. So far it is a suggestion, not a finding.[^bahar-2005-lystra-zoldura][^hurriyet-lystra-excavation-2026]"
+      }
+    }
+  }
 }

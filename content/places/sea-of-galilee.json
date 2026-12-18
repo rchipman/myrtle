@@ -11,24 +11,115 @@
     "translit": "thalassa tēs Galilaias",
     "meaning": "the sea of Galilee"
   },
-  "aliases": ["Lake Tiberias", "Lake of Gennesaret", "Kinneret"],
+  "aliases": [
+    "Lake Tiberias",
+    "Lake of Gennesaret",
+    "Kinneret",
+    "Sea of Tiberias",
+    "Sea of Chinnereth"
+  ],
   "placeholder": "place-water",
   "summary": "A freshwater lake in northern Israel about 13 miles long. Several of Jesus' first disciples fished here, and Mark sets a storm and several crossings on it.",
   "claims": [
     {
       "text": "The Sea of Galilee is a freshwater lake about 21 km long and 13 km wide, lying more than 200 metres below sea level.",
       "certainty": "consensus",
-      "sources": ["wikipedia-sea-of-galilee"]
+      "sources": ["wikipedia-sea-of-galilee"],
+      "section": "facts"
     },
     {
       "text": "Mark tells of Jesus calming a storm on the sea, and the disciples asking who he is.",
       "certainty": "scripture",
-      "refs": ["Mark 4:35-41"]
+      "refs": ["Mark 4:35-41"],
+      "section": "events"
+    },
+    {
+      "text": "In the Law and Joshua the lake is the Sea of Chinnereth, a landmark on Israel's eastern border.",
+      "certainty": "scripture",
+      "refs": ["Num 34:11", "Josh 12:3", "Josh 13:27"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "Jesus called Simon, Andrew, James and John from their nets beside the Sea of Galilee.",
+      "certainty": "scripture",
+      "refs": ["Mark 1:16-20"],
+      "section": "events"
+    },
+    {
+      "text": "Jesus walked on the sea at night, and Peter walked toward Him until he began to sink.",
+      "certainty": "scripture",
+      "refs": ["Matt 14:22-33"],
+      "section": "events"
+    },
+    {
+      "text": "After the resurrection Jesus appeared to seven disciples by the Sea of Tiberias, and their net caught 153 large fish.",
+      "certainty": "scripture",
+      "refs": ["John 21:1-14"],
+      "section": "events"
+    },
+    {
+      "text": "John also calls the lake the Sea of Tiberias, and Luke the Lake of Gennesaret.",
+      "certainty": "scripture",
+      "refs": ["John 6:1", "Luke 5:1"],
+      "section": "facts"
+    },
+    {
+      "text": "It is the lowest freshwater lake on Earth, and the second-lowest lake after the Dead Sea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sea-of-galilee"],
+      "section": "facts"
+    },
+    {
+      "text": "Herod Antipas founded Tiberias on the western shore around AD 20 and named it for the emperor Tiberius.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tiberias"],
+      "section": "landscape"
+    },
+    {
+      "text": "A fishing boat of the first century BC or AD was found in the mud of the lake in 1986.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sea-of-galilee-boat"],
+      "section": "part-in-life"
     }
   ],
   "tags": {
-    "people": ["peter", "jesus"],
-    "places": ["capernaum", "galilee"]
+    "passages": [
+      "Num 34:11",
+      "Josh 12:3",
+      "Josh 13:27",
+      "1Kgs 15:20",
+      "Isa 9:1",
+      "Matt 4:13-22",
+      "Mark 1:16-20",
+      "Mark 4:35-41",
+      "Mark 5:1-21",
+      "Mark 6:45-53",
+      "Matt 14:22-33",
+      "Luke 5:1-11",
+      "John 6:1-25",
+      "John 21:1-14"
+    ],
+    "people": [
+      "jesus",
+      "peter",
+      "andrew",
+      "james-son-of-zebedee",
+      "john-son-of-zebedee",
+      "thomas",
+      "nathanael",
+      "herod-antipas",
+      "josephus",
+      "ben-hadad"
+    ],
+    "places": [
+      "capernaum",
+      "galilee",
+      "bethsaida",
+      "chorazin",
+      "jordan-river",
+      "mount-hermon",
+      "nazareth"
+    ]
   },
   "location": {
     "lat": 32.818906,
@@ -36,5 +127,108 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "The Sea of Galilee is not a sea but a freshwater lake in northern Israel, about 21 km long and 13 km wide, lying more than 200 m below sea level.[^wikipedia-sea-of-galilee] The Old Testament calls it the Sea of Chinnereth (Numbers 34:11). In the Gospels it is the center of Jesus' work in Galilee. He called fishermen from its shore, taught crowds from a boat, and calmed a storm on its water. Capernaum, His home town, stood on its shore."
+      ],
+      "today": [
+        "The lake lies in northern Israel. A border drawn in 1923 placed it in British-ruled Palestine, and from 1949 to 1967 part of its northeastern shore lay on the Syrian side of the line.[^wikipedia-sea-of-galilee]",
+        "It is still a working lake. Through the National Water Carrier, finished in 1964, it supplied about a tenth of Israel's drinking water in 2016, and Israel sends about 50 million cubic meters a year to Jordan. The water level is watched closely; it hit a record low in November 2001 and rose about 3.5 m over 2018 and 2019.[^wikipedia-sea-of-galilee]"
+      ],
+      "facts": [
+        "The lake is about 21 km (13 mi) long and 13 km (8 mi) wide, with a shoreline of about 53 km and an area of about 167 km². It is up to about 43 m deep. Its surface lies between about 209 and 215 m below sea level, which makes it the lowest freshwater lake on Earth.[^wikipedia-sea-of-galilee]",
+        "It has many names. Numbers and Joshua call it the Sea of Chinnereth (Numbers 34:11; Joshua 12:3), Luke the “Lake of Gennesaret” (Luke 5:1), and John “the Sea of Tiberias” (John 6:1). Kinneret is still its Hebrew name. A popular idea links the name with the kinnor, a harp, but that is likely wrong; the lake was probably named for an ancient town of Chinnereth beside it.[^wikipedia-sea-of-galilee]"
+      ],
+      "landscape": [
+        "The lake lies deep in the Jordan Rift Valley, and much of the rock around it is dark basalt. The Jordan River flows in from the north and out to the south, through the Degania Dam, on its way to the Dead Sea.[^wikipedia-sea-of-galilee] Springs fed by the snows of Mount Hermon feed the upper Jordan.[^wikipedia-jordan-river]",
+        "The lake is known for sudden, fierce storms.[^wikipedia-calming-the-storm] In Jesus' day Capernaum, Bethsaida and Magdala stood on its northern and western shores.[^wikipedia-capernaum][^wikipedia-bethsaida][^wikipedia-magdala] Herod Antipas founded Tiberias on the western shore around AD 20 and named it for the emperor Tiberius.[^wikipedia-tiberias]"
+      ],
+      "part-in-life": [
+        "For Israel the lake was first a landmark. The border of the promised land ran down “the slopes east of the Sea of Chinnereth” (Numbers 34:11), and the land given to Gad ran “up to the edge of the Sea of Chinnereth” (Joshua 13:27). In the days of King Asa, Ben-hadad of Aram conquered “the region of Chinnereth” with the rest of Naphtali (1 Kings 15:20).",
+        "Above all, it fed people. Josephus counted 230 fishing boats on the lake in the first century.[^wikipedia-sea-of-galilee] Twenty-seven kinds of fish live in it today, among them the musht, a tilapia sold as St. Peter's fish, and a small sardine.[^wikipedia-sea-of-galilee] At Magdala, archaeologists found net needles and lead net weights.[^wikipedia-magdala] Jesus used a dragnet for one of His parables: it “caught all kinds of fish,” and the fishermen sorted the good from the bad on the shore (Matthew 13:47-48)."
+      ],
+      "events": [
+        "Jesus made His home at Capernaum, “by the sea” (Matthew 4:13). Walking along the shore, He saw Simon and Andrew “casting a net into the sea,” and then James and John, the sons of Zebedee, mending their nets in a boat, and called all four to follow Him (Mark 1:16-20). Luke adds a miraculous catch of fish so large that the nets began to tear and both boats began to sink (Luke 5:6-7).",
+        "Crowds were so large that Jesus taught from a boat pushed out a little from the shore (Mark 4:1; Luke 5:3). One evening, crossing the lake, “a violent windstorm came up” while He slept in the stern. He rebuked the wind and said to the sea, “Silence!” “Be still!” and the disciples asked, “Who is this, that even the wind and the sea obey Him?” (Mark 4:37-41).",
+        "On the far shore, in the region of the Gerasenes, He drove the unclean spirits out of a man, and a herd of about two thousand pigs “rushed down the steep bank into the sea” (Mark 5:1, 5:13). Another night He came to the disciples “walking on the sea,” and Peter walked toward Him on the water until, seeing the wind, he began to sink (Matthew 14:25-31).",
+        "After His resurrection Jesus stood on the shore at dawn while seven of the disciples fished. At His word they caught a net “full of large fish, 153,” and He gave them breakfast of bread and fish by a charcoal fire (John 21:1-13)."
+      ],
+      "meaning": [
+        "Matthew read Jesus' move to the lakeside as the fulfilment of Isaiah's promise that God would honor the land by the sea, “Galilee of the nations” (Isaiah 9:1; Matthew 4:13-16). The ordinary shore of a fishing lake became the place where the good news began.",
+        "The storm story draws on an old theme of the Bible: the sea is a power only God can tame. A psalm says of God, “He calmed the storm to a whisper” (Psalm 107:29). When the wind obeyed Jesus, the disciples' frightened question about who He was (Mark 4:41) pointed straight at that answer."
+      ],
+      "people": [
+        "The lake's fishermen became Jesus' first disciples: Simon Peter and his brother Andrew, and James and John, the sons of Zebedee (Mark 1:16-20). Peter, Thomas, Nathanael, the sons of Zebedee and two others were fishing there when the risen Jesus appeared (John 21:2).",
+        "Herod Antipas ruled Galilee from his new city of Tiberias on the shore.[^wikipedia-tiberias] The historian Josephus described the lake and counted its fishing boats.[^wikipedia-sea-of-galilee]"
+      ],
+      "route": [
+        "Much of Jesus' travel in Galilee was by boat. From Capernaum He crossed “to the other side” to the region of the Gerasenes and came back again (Mark 4:35, 5:1, 5:21). After feeding the five thousand He sent the disciples ahead to Bethsaida, and they landed at Gennesaret (Mark 6:45, 6:53). Another time He sailed to “the region of Magadan” (Matthew 15:39).",
+        "People followed Him on the water too: “some boats from Tiberias” came to the place where the crowd had eaten the bread (John 6:23)."
+      ],
+      "visiting": [
+        "Today the lake is ringed by roads, beaches and pilgrim sites. Capernaum's ruins lie on the north shore, and the Jesus Trail, opened in 2011, runs some 64 km through Galilee to end there.[^wikipedia-sea-of-galilee] The Galilee Boat is on display at the Yigal Allon Centre at Kibbutz Ginosar, on the western shore.[^wikipedia-sea-of-galilee-boat]",
+        "Tiberias, a city of about 52,000 people, still has hot springs at Hammat Tiberias.[^wikipedia-tiberias] Each September swimmers cross the lake in the Kinneret Crossing.[^wikipedia-sea-of-galilee]"
+      ]
+    },
+    "hover": {
+      "today": "A freshwater lake in northern Israel",
+      "meaning": "Where Jesus called fishermen"
+    },
+    "eras": {
+      "exodus": "Sea of Chinnereth, a border",
+      "conquest-judges": "Edge of the tribes' lands",
+      "divided-kingdom": "Ben-hadad takes its region",
+      "jesus": "Fishermen called; a storm stilled",
+      "early-church": "Josephus counts 230 boats",
+      "after-the-bible": "Israel's great water store"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "~21 km",
+          "label": "long, and about 13 km wide",
+          "source": "wikipedia-sea-of-galilee"
+        },
+        {
+          "value": "~43 m",
+          "label": "deep at its deepest",
+          "source": "wikipedia-sea-of-galilee"
+        },
+        {
+          "value": "~210 m",
+          "label": "below sea level, the lowest freshwater lake",
+          "source": "wikipedia-sea-of-galilee"
+        }
+      ],
+      "part-in-life": [
+        {
+          "value": "230",
+          "label": "fishing boats counted by Josephus",
+          "source": "wikipedia-sea-of-galilee"
+        },
+        {
+          "value": "27",
+          "label": "kinds of fish in the lake today",
+          "source": "wikipedia-sea-of-galilee"
+        }
+      ]
+    },
+    "callouts": {
+      "part-in-life": {
+        "kind": "look-closer",
+        "text": "In a drought in 1986, two brothers from Kibbutz Ginosar spotted an old boat in the mud of the shore. About 8.2 m long and built mostly of cedar, it dates from about 50 BC to AD 50 and could carry four rowers. Nothing links it to Jesus, but it is the kind of boat the Gospels describe.[^wikipedia-sea-of-galilee-boat]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Rembrandt painted the storm on the lake in 1633; it is his only known seascape. In 1990 thieves stole it from the Isabella Stewart Gardner Museum in Boston, and it has never been found.[^wikipedia-the-storm-on-the-sea-of-galilee]"
+      },
+      "landscape": {
+        "kind": "did-you-know",
+        "text": "The lake is known for sudden, fierce storms. Old commentators explained them by cold winds sweeping down from the heights of Mount Hermon onto the warm, low water.[^wikipedia-calming-the-storm]"
+      }
+    }
+  }
 }

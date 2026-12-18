@@ -11,24 +11,115 @@
     "text": "מֹרִיָּה",
     "translit": "Moriyyah"
   },
+  "aliases": ["Mount Moriah"],
   "placeholder": "place-mountain",
   "summary": "The land where God told Abraham to offer Isaac. 2 Chronicles 3:1 names Mount Moriah as the site of Solomon's temple in Jerusalem.",
   "claims": [
     {
       "text": "God told Abraham to go to the land of Moriah and offer Isaac there.",
       "certainty": "scripture",
-      "refs": ["Gen 22:2"]
+      "refs": ["Gen 22:2"],
+      "section": "events"
     },
     {
-      "text": "Solomon began to build the temple in Jerusalem on Mount Moriah.",
+      "text": "God stopped Abraham, and Abraham offered a ram caught in a thicket in Isaac's place.",
       "certainty": "scripture",
-      "refs": ["2Chr 3:1"]
+      "refs": ["Gen 22:10-13"],
+      "section": "events"
+    },
+    {
+      "text": "Abraham named the place The LORD Will Provide.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:14"],
+      "section": "meaning"
+    },
+    {
+      "text": "Solomon began to build the temple in Jerusalem on Mount Moriah, on the threshing floor David had bought from Ornan the Jebusite.",
+      "certainty": "scripture",
+      "refs": ["2Chr 3:1"],
+      "section": "events"
+    },
+    {
+      "text": "Hebrews says Abraham offered Isaac by faith, reasoning that God could raise the dead.",
+      "certainty": "scripture",
+      "refs": ["Heb 11:17-19"],
+      "section": "meaning"
+    },
+    {
+      "text": "The Temple Mount in Jerusalem rises to about 740 m, and its platform, enlarged by Herod the Great, covers about 150,000 square metres.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-temple-mount"],
+      "section": "facts"
+    },
+    {
+      "text": "The Dome of the Rock, completed in 692, stands over the Foundation Stone on the Temple Mount.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-temple-mount"],
+      "section": "today"
+    },
+    {
+      "text": "Whether the land of Moriah in Genesis is the same place as Mount Moriah in Chronicles is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-moriah",
+        "wikipedia-temple-mount",
+        "josephus-antiquities-1"
+      ],
+      "section": "today",
+      "positions": [
+        {
+          "label": "The Temple Mount",
+          "text": "Jewish tradition has joined the two since at least the 1st century AD: Josephus says Abraham's mountain was the one where David later built the temple.",
+          "sources": ["josephus-antiquities-1", "wikipedia-temple-mount"]
+        },
+        {
+          "label": "Two places",
+          "text": "Many modern scholars read the two Moriahs as distinct; Genesis speaks of a land with many mountains, and Chronicles of one hill in Jerusalem.",
+          "sources": ["wikipedia-temple-mount", "wikipedia-moriah"]
+        },
+        {
+          "label": "Mount Gerizim",
+          "text": "The Samaritans place Abraham's offering on Mount Gerizim, near Shechem, which they link with the Moreh of Genesis 12:6.",
+          "sources": ["wikipedia-moriah", "wikipedia-binding-of-isaac"]
+        }
+      ]
+    },
+    {
+      "text": "What the name Moriah means is uncertain; ancient translators and later scholars gave many meanings.",
+      "certainty": "debated",
+      "sources": ["wikipedia-moriah"],
+      "section": "facts",
+      "positions": [
+        {
+          "label": "Seeing or appearing",
+          "text": "Some ancient versions read it as a place of seeing: Jerome's Latin has “the land of vision,” and Symmachus “the land of appearance.”",
+          "sources": ["wikipedia-moriah"]
+        },
+        {
+          "label": "Teaching, fear or worship",
+          "text": "Rabbinic writers tied it to teaching, to fear, or to myrrh, and a Targum renders it “the land of worship.”",
+          "sources": ["wikipedia-moriah"]
+        },
+        {
+          "label": "Land of the Amorites",
+          "text": "Some modern scholars think it is a worn-down form of “land of the Amorites.”",
+          "sources": ["wikipedia-moriah"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 22:1-19"],
-    "people": ["abraham", "isaac"],
-    "themes": ["faith"]
+    "passages": [
+      "Gen 22:1-19",
+      "2 Sam 24:18-25",
+      "1 Chr 21:18-22:1",
+      "2 Chr 3:1-2",
+      "Heb 11:17-19",
+      "Jas 2:21-23"
+    ],
+    "people": ["abraham", "isaac", "david", "ornan", "solomon"],
+    "places": ["jerusalem", "jerusalem-temple", "beersheba", "mount-gerizim"],
+    "themes": ["faith", "providence", "promise"]
   },
   "location": {
     "lat": 31.777778,
@@ -36,5 +127,124 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "Moriah is the place where God tested Abraham. God told him to take his son Isaac “to the land of Moriah” and offer him there (Genesis 22:2). At the last moment God stopped him, and Abraham offered a ram instead. Centuries later Solomon built the temple “in Jerusalem on Mount Moriah” (2 Chronicles 3:1). Jewish tradition holds these are the same hill, the one now called the Temple Mount, though many scholars think the two Moriahs may be different places.[^wikipedia-temple-mount]"
+      ],
+      "today": [
+        "Mount Moriah is usually identified with the Temple Mount in the Old City of Jerusalem.[^wikipedia-temple-mount] Its top is now a broad stone platform. At its centre stands the Dome of the Rock, completed in 692, built over a bare outcrop called the Foundation Stone.[^wikipedia-temple-mount] Since 1967 Israel has held the city, but the platform is run by the Jerusalem Islamic Waqf under Jordanian care.[^wikipedia-temple-mount]",
+        "Other places also claim Abraham's mountain. The Samaritans hold that it was Mount Gerizim, above Shechem.[^wikipedia-moriah] Many Muslims know the place as Marwa and believe it lies close to the Kaaba in Mecca, and most hold that the son was Ishmael, not Isaac.[^wikipedia-moriah][^wikipedia-binding-of-isaac]"
+      ],
+      "facts": [
+        "The Bible uses the name only twice. Genesis speaks of “the land of Moriah” with mountains in it (Genesis 22:2), and Chronicles of “Mount Moriah” in Jerusalem (2 Chronicles 3:1). The Greek Septuagint did not keep the name in Genesis, but rendered it “the high land.”[^wikipedia-moriah]",
+        "The meaning of the name is uncertain. Jerome's Latin Bible reads “the land of vision,” rabbis linked it to teaching or to fear, and some modern scholars think it is a worn-down form of “land of the Amorites.”[^wikipedia-moriah] The Samaritan spelling seems to read it from the Hebrew root ra'ah, “to see.”[^wikipedia-moriah]",
+        "The Temple Mount rises to about 740 m above sea level. The platform built around it is about 488 m long on the west and 470 m on the east, and covers some 150,000 square metres.[^wikipedia-temple-mount]"
+      ],
+      "landscape": [
+        "Genesis pictures a hill country seen from afar. Abraham set out from Beersheba, in the south (Genesis 22:19), and “on the third day Abraham looked up and saw the place in the distance” (Genesis 22:4). The commentator H. E. Ryle took “the third day” to mean a journey of 30 or 40 miles, and the walk from Beersheba to Jerusalem has been reckoned at under 24 hours.[^wikipedia-moriah]",
+        "The hill of the Temple Mount stands above the old City of David in Jerusalem. Its top was once a threshing floor, until David bought it for an altar (2 Samuel 24:18-24).[^wikipedia-araunah] About 19 BC Herod the Great enlarged the natural plateau, enclosing it with four massive retaining walls and filling the gaps.[^wikipedia-temple-mount]"
+      ],
+      "part-in-life": [
+        "In the story Moriah is a place of worship before it is a place of building. Abraham tells his servants, “The boy and I will go over there to worship, and then we will return to you” (Genesis 22:5). Later David built an altar on the same hill, if the two are one, and said, “Here shall be the house of the LORD God, as well as the altar of burnt offering for Israel” (1 Chronicles 22:1).",
+        "For about a thousand years the hill held Israel's temple. Solomon's temple stood from the 10th century BC until Babylon destroyed it in 587 or 586 BC, and the Second Temple from 516 BC until Rome destroyed it in AD 70.[^wikipedia-temple-mount][^wikipedia-solomons-temple] Jews still read the story of Abraham and Isaac on the second day of Rosh Hashanah.[^wikipedia-binding-of-isaac]"
+      ],
+      "events": [
+        "“Some time later God tested Abraham” (Genesis 22:1). “Take your son,” God said, “your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you” (Genesis 22:2). Abraham rose early, split wood, and set out with Isaac and two servants.",
+        "Isaac carried the wood. He asked, “The fire and the wood are here, but where is the lamb for the burnt offering?” Abraham answered, “God Himself will provide the lamb for the burnt offering, my son” (Genesis 22:7-8). On the mountain Abraham built an altar, bound Isaac and took the knife. The angel of the LORD called out to stop him: “now I know that you fear God” (Genesis 22:12).",
+        "Abraham saw “a ram in a thicket, caught by its horns” and offered it in his son's place (Genesis 22:13). He named the place The LORD Will Provide, and God renewed his promise: “through your offspring all nations of the earth will be blessed” (Genesis 22:14-18). Then they went back to Beersheba (Genesis 22:19).",
+        "Centuries later David bought Ornan's threshing floor in Jerusalem and built an altar there to end a plague (1 Chronicles 21:18-26). His son Solomon then “began to build the house of the LORD in Jerusalem on Mount Moriah, where the LORD had appeared to his father David” (2 Chronicles 3:1)."
+      ],
+      "meaning": [
+        "Moriah is the place where faith was tested and God provided. Abraham's answer to Isaac, “God Himself will provide,” became the name of the place, and a saying: “On the mountain of the LORD it will be provided” (Genesis 22:8, 14). Hebrews reads the story as faith in the God who raises the dead: Abraham “reasoned that God could raise the dead, and in a sense, he did receive Isaac back from death” (Hebrews 11:19). James uses it to show that faith acts (James 2:21-22).",
+        "Christians from early times have seen in it a picture of the cross: a beloved son carrying the wood, and a lamb provided by God.[^wikipedia-binding-of-isaac] John the Baptist calls Jesus “the Lamb of God, who takes away the sin of the world” (John 1:29), and Paul writes of God “who did not spare His own Son” (Romans 8:32). In Jewish tradition the binding is called the Akedah, and some, following the Kabbalists, recite it every day.[^wikipedia-binding-of-isaac][^mjl-binding-of-isaac]"
+      ],
+      "people": [
+        "Abraham and Isaac are at the heart of Moriah. Two servants came with them but waited below with the donkey (Genesis 22:5). Genesis does not give Isaac's age. Josephus made him 25, and a rabbinic tradition 37.[^josephus-antiquities-1][^wikipedia-binding-of-isaac]",
+        "If Moriah is the Temple Mount, three more people belong to it: Ornan, also called Araunah, who owned the threshing floor; David, who bought it and built an altar (2 Samuel 24:24); and Solomon, who built the temple there (2 Chronicles 3:1)."
+      ],
+      "visiting": [
+        "Visitors reach the Temple Mount through the Old City of Jerusalem. The platform has eleven gates, ten of them for Muslims only and one for non-Muslims, and Israeli police keep posts near each one.[^wikipedia-temple-mount]",
+        "Under the long-standing status quo, only Muslims may pray on the platform.[^wikipedia-temple-mount] Below its west side runs the Western Wall, part of the retaining walls Herod the Great built to enlarge the platform, and Jews everywhere face the Temple Mount when they pray.[^wikipedia-temple-mount]"
+      ]
+    },
+    "hover": {
+      "today": "Jerusalem's Temple Mount",
+      "meaning": "Faith tested; God will provide"
+    },
+    "eras": {
+      "patriarchs": "Abraham brings Isaac to offer him",
+      "kingdom": "David's altar; Solomon's temple",
+      "divided-kingdom": "The temple stands on the hill",
+      "exile": "The temple lies in ruins",
+      "return": "The Second Temple rises",
+      "jesus": "Herod's temple on the mount",
+      "after-the-bible": "Dome of the Rock built, 692"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "~740 m",
+          "label": "height of the Temple Mount",
+          "source": "wikipedia-temple-mount"
+        },
+        {
+          "value": "~150,000 m²",
+          "label": "area of the platform",
+          "source": "wikipedia-temple-mount"
+        }
+      ],
+      "landscape": [
+        {
+          "value": "30–40 miles",
+          "label": "H. E. Ryle's reckoning of the three-day walk",
+          "source": "wikipedia-moriah"
+        }
+      ],
+      "part-in-life": [
+        {
+          "value": "516 BC",
+          "label": "the Second Temple completed",
+          "source": "wikipedia-temple-mount"
+        },
+        {
+          "value": "AD 70",
+          "label": "the Second Temple destroyed by Rome",
+          "source": "wikipedia-temple-mount"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "11",
+          "label": "gates onto the platform",
+          "source": "wikipedia-temple-mount"
+        },
+        {
+          "value": "692",
+          "label": "Dome of the Rock completed",
+          "source": "wikipedia-temple-mount"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Is the land of Moriah the Temple Mount? Josephus says it was the mountain where David later built the temple. Many modern scholars see two places; the Samaritans point to Mount Gerizim; and many Muslims to Marwa near Mecca.[^josephus-antiquities-1][^wikipedia-temple-mount][^wikipedia-moriah]"
+      },
+      "facts": {
+        "kind": "look-closer",
+        "text": "Genesis keeps returning to seeing. Abraham “saw the place in the distance” (Genesis 22:4), and says God will provide the lamb (Genesis 22:8). Ancient translators heard seeing in the name too: the Samaritan spelling seems to read it from ra'ah, “to see,” and Jerome wrote “the land of vision.”[^wikipedia-moriah]"
+      },
+      "meaning": {
+        "kind": "did-you-know",
+        "text": "The binding of Isaac is one of the most painted scenes in the Bible. Caravaggio painted it about 1603, and Rembrandt about 1635; an older mosaic of the scene survives on the floor of the Beth Alpha synagogue in Israel.[^wikipedia-binding-of-isaac]"
+      },
+      "people": {
+        "kind": "did-you-know",
+        "text": "How old was Isaac? Genesis calls him “the boy” (Genesis 22:5) but old enough to carry the wood. Josephus put him at 25, and a rabbinic tradition at 37, which would make the story a test of the son's trust as well as the father's.[^josephus-antiquities-1][^wikipedia-binding-of-isaac]"
+      }
+    }
+  }
 }
