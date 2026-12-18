@@ -43,7 +43,16 @@
   ],
   "tags": {
     "passages": ["Rev 1:11", "Rev 2:12-17"],
-    "places": ["smyrna", "thyatira"]
+    "places": [
+      "smyrna",
+      "thyatira",
+      "ephesus",
+      "sardis",
+      "philadelphia",
+      "laodicea",
+      "patmos"
+    ],
+    "people": ["balaam", "balak"]
   },
   "location": {
     "lat": 39.1325,
@@ -51,5 +60,110 @@
     "confidence": "certain",
     "sources": ["wikipedia-pergamon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Pergamum, or Pergamon in Greek, was a royal city on a steep hill in the northwest of what is now Turkey. It was the capital of the Attalid kings and later one of the great cities of the Roman province of Asia.[^wikipedia-pergamon] It is third in the list of seven churches that Revelation addresses (Revelation 1:11). The risen Jesus tells the church there that it lives “where the throne of Satan sits,” and names a faithful witness, Antipas, who was killed among them (Revelation 2:13)."
+      ],
+      "today": [
+        "The ruins stand above the modern town of Bergama, in İzmir province, Turkey, about 26 km inland from the Aegean.[^wikipedia-pergamon] In 2014 UNESCO listed Pergamon and the landscape around it as a World Heritage Site.[^wikipedia-pergamon]"
+      ],
+      "setting": [
+        "The acropolis is a ridge of andesite rock rising to 335 m above sea level, with a stream on either side, the Selinus to the west and the Cetius to the east.[^wikipedia-pergamon] Below it lies the plain of the Caicus river, today the Bakırçay. In Greek times the town of Elaia, at the river's mouth, served as Pergamon's port.[^wikipedia-pergamon]",
+        "Of the seven churches in Revelation, Pergamum lay farthest north.[^wikipedia-pergamon]"
+      ],
+      "rulers": [
+        "Lysimachus, one of the generals who divided Alexander's empire, took the town in 301 BC and left his officer Philetaerus in charge. In 281 BC Philetaerus broke free and began the Attalid dynasty, which ruled from Pergamon until 133 BC.[^wikipedia-pergamon]",
+        "Attalus I defeated the Galatians in 238 BC and declared his full independence. Under Eumenes II, after the Peace of Apamea in 188 BC, the kingdom reached its widest extent, and the city wall grew to about 4 km.[^wikipedia-pergamon]",
+        "Attalus III died without an heir in 133 BC and left his kingdom to Rome. A rising led by Aristonicus was crushed in 129 BC, and most of the kingdom became the Roman province of Asia.[^wikipedia-pergamon]"
+      ],
+      "history": [
+        "In the winter of 29 BC Octavian, soon to be called Augustus, allowed the Greeks of the province of Asia to dedicate a sacred precinct to him at Pergamum, and let the city hold sacred games for his temple.[^cassius-dio-roman-history-51] This was the first centre of emperor worship in the province. Trajan granted Pergamon a second in AD 113/4, and Hadrian named it a metropolis in AD 123.[^wikipedia-pergamon]",
+        "By the middle of the 100s AD the city may have held about 200,000 people.[^wikipedia-pergamon] An earthquake in 262 and a Gothic raid soon after began its decline. Arab armies took it in 663/4 and again in 716, Turkish raids wrecked it in 1109 and 1113, and soon after 1300 it passed to the Karasids and then to the Ottomans.[^wikipedia-pergamon]"
+      ],
+      "events": [
+        "The letter to Pergamum opens: “These are the words of the One who holds the sharp, double-edged sword” (Revelation 2:12). Jesus knows that the church lives “where the throne of Satan sits,” yet it has held fast to his name, even “in the days of My faithful witness Antipas, who was killed among you where Satan dwells” (Revelation 2:13).",
+        "But some in the church hold to “the teaching of Balaam,” who taught Balak to lead Israel into eating food sacrificed to idols and into sexual immorality, and some hold to the teaching of the Nicolaitans (Revelation 2:14-15). “Therefore repent!” the letter says; otherwise he will “wage war against them with the sword of My mouth” (Revelation 2:16).",
+        "To the one who overcomes he promises “the hidden manna” and “a white stone inscribed with a new name, known only to the one who receives it” (Revelation 2:17). The Cambridge commentary lists several readings of the white stone, among them a token of admission to a feast and a charm of protection, and does not settle on one.[^cambridge-bible-revelation-2]"
+      ],
+      "people": [
+        "Antipas is known only from Revelation 2:13. A later tradition makes him bishop of the city, ordained by the apostle John, and says he was burned in a bronze bull under Nero or Domitian.[^wikipedia-antipas-of-pergamum] The Cambridge commentary thinks this story probably dates from the 400s or 500s and may not be reliable. Antipas is a short form of Antipater, a name common among Jews.[^cambridge-bible-revelation-2]",
+        "The physician Galen was born in Pergamon and trained at its healing sanctuary of Asclepius; he later served as doctor to the emperor Marcus Aurelius.[^wikipedia-pergamon]"
+      ],
+      "stood": [
+        "The Great Altar, probably for Zeus and Athena, was built under Eumenes II in the first half of the 100s BC; both its exact date and its god are debated. Its outer frieze, about 113 m long, shows the gods fighting the giants.[^wikipedia-pergamon-altar]",
+        "The theatre, cut into the slope in the 200s BC, seated about 10,000 people in 78 rows and is the steepest known from the ancient world.[^wikipedia-pergamon] The library was said to be the largest in the Greek world after Alexandria's, with at least 200,000 scrolls, though which building housed it is uncertain.[^wikipedia-pergamon]",
+        "About 3 km south of the acropolis, a colonnaded Sacred Way 820 m long led to the Asclepieion, the healing sanctuary of Asclepius. Later the summit gained a temple where Trajan and Zeus were worshipped together, and the lower town a vast temple of the Egyptian gods, the Red Basilica.[^wikipedia-pergamon]"
+      ],
+      "archaeology": [
+        "Carl Humann dug out the Great Altar between 1878 and 1886, and its relief panels went to Berlin, where they are shown in the Pergamon Museum.[^wikipedia-pergamon-altar] After the Second World War the panels were taken to the Soviet Union and stored in the Hermitage, and came back to East Germany in 1959.[^wikipedia-pergamon-altar]",
+        "German teams have dug at Pergamon ever since, led in turn by Alexander Conze, Wilhelm Dörpfeld, Theodor Wiegand and others, and since 2006 by Felix Pirson. Finds are in Berlin, Istanbul and the Bergama Museum. In 2022 diggers found a geometric mosaic about 1,800 years old near the Red Basilica.[^wikipedia-pergamon]"
+      ]
+    },
+    "hover": {
+      "today": "Bergama, İzmir, Turkey",
+      "events": "Where the throne of Satan sits"
+    },
+    "eras": {
+      "early-church": "The church where Satan's throne is",
+      "after-the-bible": "Byzantine fortress; now Bergama"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "335 m",
+          "label": "acropolis above sea level",
+          "source": "wikipedia-pergamon"
+        },
+        {
+          "value": "~26 km",
+          "label": "inland from the Aegean",
+          "source": "wikipedia-pergamon"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "281–133 BC",
+          "label": "the Attalid kingdom",
+          "source": "wikipedia-pergamon"
+        }
+      ],
+      "history": [
+        {
+          "value": "29 BC",
+          "label": "precinct for Octavian allowed",
+          "source": "cassius-dio-roman-history-51"
+        },
+        {
+          "value": "~200,000",
+          "label": "people, mid-100s AD",
+          "source": "wikipedia-pergamon"
+        }
+      ],
+      "stood": [
+        {
+          "value": "~10,000",
+          "label": "seats in the theatre",
+          "source": "wikipedia-pergamon"
+        },
+        {
+          "value": "~113 m",
+          "label": "length of the altar frieze",
+          "source": "wikipedia-pergamon-altar"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "What was “the throne of Satan” (Revelation 2:13)? Many scholars point to the Great Altar.[^wikipedia-pergamon-altar] The Expositor's Greek Testament points to emperor worship, since Pergamum had a temple to Augustus and Roma from 29 BC.[^egt-revelation-2] The Cambridge commentary weighs the altar and the serpent god Asclepius, doubts both, and reads it as a centre of persecution.[^cambridge-bible-revelation-2]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "The word parchment comes from a Greek word meaning “from Pergamon,” a great centre for making it. The old story that the city invented parchment when Egypt stopped selling it papyrus is not true; parchment was in use long before.[^wikipedia-pergamon]"
+      }
+    }
+  }
 }

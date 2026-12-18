@@ -21,7 +21,16 @@
     }
   ],
   "tags": {
-    "passages": ["Acts 28:13-14"]
+    "passages": ["Acts 28:13-14", "Acts 28:11-16"],
+    "people": ["paul", "luke"],
+    "places": [
+      "malta",
+      "syracuse",
+      "rhegium",
+      "forum-of-appius",
+      "three-taverns",
+      "rome"
+    ]
   },
   "location": {
     "lat": 40.826111,
@@ -29,5 +38,95 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Puteoli was the busiest port of Roman Italy, on the Bay of Naples, where grain ships from Egypt unloaded.[^cambridge-acts-28] Paul landed here on his way to Rome as a prisoner, found believers, and stayed with them a week before going on (Acts 28:13-14). The town is now Pozzuoli, near Naples.[^wikipedia-pozzuoli]"
+      ],
+      "today": [
+        "Pozzuoli is a town of about 75,000 people in the Metropolitan City of Naples, in Campania, southern Italy, and the chief town of the volcanic Phlegrean Fields.[^wikipedia-pozzuoli]",
+        "The ground here rises and sinks with the volcano beneath it. In the crisis of 1982 to 1984 the land rose by nearly 2 m; a peak on 4 October 1983 damaged 8,000 buildings and drove 36,000 people from their homes.[^wikipedia-pozzuoli]"
+      ],
+      "setting": [
+        "The town sits on the shore of the Bay of Naples, west of Naples itself, among the craters of the Phlegrean Fields; the Solfatara crater nearby still breathes out volcanic gas.[^wikipedia-pozzuoli] The old town grew up on the headland called Rione Terra.[^wikipedia-pozzuoli]",
+        "Rome lay about 140 miles away by land.[^cambridge-acts-28] From Puteoli Paul's party went on by road, and believers from Rome came out as far as the Forum of Appius and the Three Taverns to meet them (Acts 28:15)."
+      ],
+      "rulers": [
+        "Greek refugees from the island of Samos, fleeing its tyrant Polycrates, founded the town around 531 BC with leave from nearby Cumae, and called it Dicaearchia. The Samnites took it in 421 BC.[^wikipedia-pozzuoli]",
+        "Hannibal tried and failed to take it in 215 BC. Rome made it a colony in 194 BC (some accounts say 195), and the emperor Vespasian later gave it the title Colonia Flavia.[^wikipedia-pozzuoli]"
+      ],
+      "history": [
+        "By the late Republic and early Empire Puteoli was Rome's main trading port, and the chief landing place for wheat from Egypt.[^wikipedia-pozzuoli] Its people were mixed: Greeks, Jews, Nabataeans, Phoenician merchants and, in time, Christians, with trading stations and guilds of their own.[^wikipedia-pozzuoli]",
+        "In AD 37 the emperor Caligula had a bridge of trading ships laid across the water from Puteoli to Baiae, more than two miles, and rode over it.[^wikipedia-pozzuoli]",
+        "The port lost ground once Rome built a new harbour at Ostia, begun by Claudius and enlarged by Trajan. Alaric sacked Puteoli in 410, Genseric in 455 and Totila in 545.[^wikipedia-pozzuoli]"
+      ],
+      "events": [
+        "After three months on Malta, Paul's party sailed in an Alexandrian ship, stopped three days at Syracuse and came to Rhegium (Acts 28:11-13). “After one day, a south wind came up, and on the second day we arrived at Puteoli” (Acts 28:13).",
+        "“There we found some brothers who invited us to spend the week with them. And so we came to Rome” (Acts 28:14). The Cambridge commentary takes this to mean a church already existed in Puteoli, perhaps begun among the Jews who traded there.[^cambridge-acts-28]",
+        "Paul was still a prisoner in the care of a centurion named Julius (Acts 27:1). The Cambridge commentary reads the week's stay as a sign of the trust Paul had won from him.[^cambridge-acts-28]"
+      ],
+      "people": [
+        "Paul came with Aristarchus of Thessalonica (Acts 27:2), and the writer of Acts tells the story as “we.” Church tradition names that writer as Luke, though Acts itself does not.",
+        "Sulla, the Roman dictator, died at his villa here in 78 BC.[^wikipedia-pozzuoli] Januarius, now the patron saint of Naples, was beheaded at the Solfatara around 305, with Proculus, Pozzuoli's own patron saint.[^wikipedia-flavian-amphitheater-pozzuoli]"
+      ],
+      "stood": [
+        "The great Flavian amphitheatre, begun under Vespasian and probably finished under Titus, measures 147 by 117 m and could hold up to 50,000 people; only the Colosseum and the amphitheatre of Capua are larger in Italy.[^wikipedia-flavian-amphitheater-pozzuoli] It was built a few years after Paul's visit; a smaller, older amphitheatre stood nearby.[^wikipedia-flavian-amphitheater-pozzuoli]",
+        "A temple of Augustus on the Rione Terra now forms part of the town's cathedral.[^wikipedia-pozzuoli]"
+      ],
+      "archaeology": [
+        "The market hall by the harbour was long called the Serapeum, after a statue of Serapis found there in 1750, but it was a macellum, a food market. Three of its marble columns are bored by sea shellfish, a record of the days when the ground sank and the sea came in.[^wikipedia-pozzuoli]",
+        "Divers off the coast have found a temple of the early first century AD to Dushara, chief god of the Nabataean traders who kept a station at the port. It sank as the sea rose, around the fourth century.[^bas-nabatean-temple-puteoli]"
+      ]
+    },
+    "hover": {
+      "today": "Pozzuoli, near Naples, Italy",
+      "events": "Paul lands and stays a week"
+    },
+    "eras": {
+      "early-church": "Paul lands and finds believers",
+      "after-the-bible": "Sacked by Goths; now Pozzuoli"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~140 miles",
+          "label": "Puteoli to Rome by land",
+          "source": "cambridge-acts-28"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "~531 BC",
+          "label": "Greek Dicaearchia founded",
+          "source": "wikipedia-pozzuoli"
+        }
+      ],
+      "stood": [
+        {
+          "value": "50,000",
+          "label": "seats in the amphitheatre",
+          "source": "wikipedia-flavian-amphitheater-pozzuoli"
+        }
+      ],
+      "today": [
+        {
+          "value": "~2 m",
+          "label": "land rose in 1982 to 1984",
+          "source": "wikipedia-pozzuoli"
+        }
+      ]
+    },
+    "callouts": {
+      "stood": {
+        "kind": "did-you-know",
+        "text": "Roman concrete owes its strength to Puteoli. The local volcanic ash, called pozzolana after the town, set hard when mixed with lime and water, and it made domes like the Pantheon's possible.[^wikipedia-pozzuoli]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Paul was a prisoner, yet he spent a week with believers in a port he had never visited. Christians were already in Italy before any apostle arrived, and the Cambridge commentary guesses the faith came there from Jerusalem not long after Pentecost.[^cambridge-acts-28]"
+      }
+    }
+  }
 }

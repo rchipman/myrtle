@@ -20,7 +20,9 @@
     }
   ],
   "tags": {
-    "passages": ["Acts 13:5"]
+    "passages": ["Acts 13:5", "Acts 13:4-6", "Acts 4:36", "Acts 15:39"],
+    "people": ["barnabas", "paul", "john-mark"],
+    "places": ["cyprus", "seleucia", "paphos", "antioch"]
   },
   "location": {
     "lat": 35.184944,
@@ -28,5 +30,103 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Salamis was the leading city on the east coast of Cyprus, about 6 km north of modern Famagusta.[^wikipedia-salamis-cyprus] It was the first stop of Barnabas and Saul on their first journey: they sailed over from Seleucia and preached in the Jewish synagogues there (Acts 13:4-5). For ships coming from Seleucia it was the nearest port on the island.[^cambridge-bible-acts-13]"
+      ],
+      "today": [
+        "The ruins lie at the mouth of the Pedieos river in Famagusta District, on the east coast of Cyprus.[^wikipedia-salamis-cyprus] Excavation ran from 1952 until the Turkish invasion of 1974. An international embargo has stopped digging since then, and the antiquities service looks after the site.[^wikipedia-salamis-cyprus]",
+        "Close by stands the monastery of St Barnabas, which now holds an important archaeological collection.[^wikipedia-salamis-cyprus]"
+      ],
+      "setting": [
+        "It stood at the eastern end of the island, on the bay now called Famagusta, the closest landfall for travellers from Seleucia, the harbour of Antioch.[^cambridge-bible-acts-13]",
+        "An aqueduct brought water from Kythrea, and it was stored in a large cistern near the agora. Over time the harbour silted up, and the town slowly declined.[^wikipedia-salamis-cyprus]"
+      ],
+      "rulers": [
+        "Greek tradition credited the founding to Teucer, a hero of the Trojan War who could not go home after failing to avenge his brother Ajax. There is little direct evidence for the story.[^wikipedia-salamis-cyprus] The earliest finds date from the 1000s BC, and Salamis seems to have grown up as nearby Enkomi was cut off from the sea.[^wikipedia-salamis-cyprus]",
+        "In 708 BC the kings of Cyprus paid homage to Sargon II of Assyria. Evagoras I ruled Salamis from 411 to 374 BC, a time when Greek art and culture flourished there.[^wikipedia-salamis-cyprus] After Alexander, Ptolemy I of Egypt held Cyprus; in 311 BC he forced Nicocreon, one of the last kings of Salamis, to take his own life.[^wikipedia-salamis-cyprus]",
+        "Rome annexed Cyprus in 58 BC, with Cato the Younger sent to take it over, and the governor's seat moved to Nea Paphos.[^wikipedia-salamis-cyprus] So when Barnabas and Saul met the proconsul Sergius Paulus, it was at Paphos, at the far end of the island (Acts 13:6-7)."
+      ],
+      "history": [
+        "Two battles were fought at Salamis. In 450 BC the Delian League fought the Persians there on land and sea at the same time, and in 306 BC Demetrius I of Macedon beat Ptolemy's fleet off its shore.[^wikipedia-salamis-cyprus]",
+        "In the Jewish revolt of AD 116–117 the city's whole Greek population was reportedly massacred, and Trajan and Hadrian afterwards restored its public buildings.[^wikipedia-salamis-cyprus] Earthquakes wrecked the city early in the 300s. Constantius II (337–361) rebuilt it as Constantia, and it became the seat of a bishop.[^wikipedia-salamis-cyprus]",
+        "Arab raids in the 600s, under Mu'awiya I, finally emptied the city. Its people moved to Arsinoë, which is Famagusta today.[^wikipedia-salamis-cyprus]"
+      ],
+      "events": [
+        "Sent out from Antioch, Barnabas and Saul “went down to Seleucia and sailed from there to Cyprus” (Acts 13:4). “When they arrived at Salamis, they proclaimed the word of God in the Jewish synagogues. And John was with them as their helper” (Acts 13:5). Acts does not say how they were received.",
+        "The plural “synagogues” points to a Jewish community large enough to need more than one.[^cambridge-bible-acts-13] From Salamis the three “traveled through the whole island as far as Paphos” (Acts 13:6).",
+        "Cyprus was not new ground for the gospel. Barnabas himself was “a Levite from Cyprus” (Acts 4:36), and believers scattered after Stephen's death had already spoken there, to Jews only (Acts 11:19). Later, after parting from Paul, “Barnabas took Mark and sailed for Cyprus” (Acts 15:39)."
+      ],
+      "people": [
+        "Barnabas led the visit with Saul. The John who went as their helper is taken to be John Mark, whom Barnabas and Saul had brought from Jerusalem (Acts 12:25; 13:5).[^cambridge-bible-acts-13] Colossians calls him “Mark the cousin of Barnabas” (Colossians 4:10). He left the others at Perga and went back to Jerusalem (Acts 13:13).",
+        "Tradition holds that Barnabas was later stoned to death at Salamis, around AD 61, and honours him as founder of the Church of Cyprus.[^wikipedia-salamis-cyprus]",
+        "Epiphanius, bishop here from 367 to 403, led the great basilica that served as the island's chief church, and he is buried at its southern apse.[^wikipedia-salamis-cyprus] Long before, King Evagoras I made Salamis a centre of Greek culture.[^wikipedia-salamis-cyprus]"
+      ],
+      "stood": [
+        "In Paul's day the theatre was fairly new. It was built under Augustus and could seat up to 15,000.[^wikipedia-salamis-cyprus]",
+        "The city's northern quarter held a gymnasium, an amphitheatre, a stadium and public baths, with latrines for 44 people.[^wikipedia-salamis-cyprus] Trajan and Hadrian later restored and added public buildings, and more rebuilding followed the earthquakes of the 300s.[^wikipedia-salamis-cyprus]"
+      ],
+      "archaeology": [
+        "The Cyprus Exploration Fund dug here in the late 1800s, and many of its finds went to the British Museum. A French mission worked at Salamis and Enkomi, and in 1965 a team from the University of Lyon opened a tomb full of remarkable grave goods.[^wikipedia-salamis-cyprus]",
+        "A cemetery of about 7 km² spreads west of the town, with burials from the Geometric to the Hellenistic periods. Its royal tombs held chariots and rich goods brought from Egypt and Syria.[^wikipedia-salamis-cyprus] Some early graves, of children buried in Canaanite jars, point to Phoenicians living here.[^wikipedia-salamis-cyprus]",
+        "The gymnasium court is lined with statues, most of them now headless. Some of the theatre's columns and statues were moved there after an earthquake.[^wikipedia-salamis-cyprus]"
+      ]
+    },
+    "hover": {
+      "today": "Near Famagusta, Cyprus",
+      "events": "First preaching on Cyprus"
+    },
+    "eras": {
+      "early-church": "Barnabas and Saul preach here",
+      "after-the-bible": "Rebuilt as Constantia; now ruins"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~6 km",
+          "label": "north of Famagusta",
+          "source": "wikipedia-salamis-cyprus"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "411–374 BC",
+          "label": "reign of Evagoras I",
+          "source": "wikipedia-salamis-cyprus"
+        }
+      ],
+      "stood": [
+        {
+          "value": "~15,000",
+          "label": "seats in the theatre",
+          "source": "wikipedia-salamis-cyprus"
+        },
+        {
+          "value": "44",
+          "label": "seats in the public latrines",
+          "source": "wikipedia-salamis-cyprus"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "~7 km²",
+          "label": "cemetery west of the town",
+          "source": "wikipedia-salamis-cyprus"
+        }
+      ]
+    },
+    "callouts": {
+      "people": {
+        "kind": "in-dispute",
+        "text": "Did Barnabas die at Salamis? The last Acts tells of him is that he sailed for Cyprus with Mark (Acts 15:39). The story that he was stoned at Salamis around AD 61, and that his bones lie in the monastery nearby, comes from later tradition, not from the Bible.[^wikipedia-salamis-cyprus]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "This is not the Salamis of the famous sea battle of 480 BC, when the Greek fleet beat the Persians. That battle was fought off the island of Salamis near Athens.[^wikipedia-battle-of-salamis] Salamis in Cyprus had battles of its own, in 450 and 306 BC.[^wikipedia-salamis-cyprus]"
+      }
+    }
+  }
 }

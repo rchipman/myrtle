@@ -40,5 +40,95 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Tarshish was a far-off land across the sea, famous in the Hebrew Bible for its silver and its great ships. Its site was lost in ancient times and is still debated.[^wikipedia-tarshish] It is best known as the place Jonah tried to sail to when he ran from the LORD (Jonah 1:3).",
+        "Many scholars look west, to the Tartessos region of southern Spain or to Sardinia; others have proposed Tarsus in Cilicia, Carthage and lands further still.[^wikipedia-tarshish][^bas-locating-biblical-tarshish]"
+      ],
+      "today": [
+        "No one place can be pointed to as Tarshish today.[^wikipedia-tarshish] If it was the Tartessos country, as many think, it lay in what is now Andalusia in southwest Spain, along the lower Guadalquivir River between Seville and the coast north of Cádiz.[^bas-locating-biblical-tarshish] The map pin here marks that guess, not a known site."
+      ],
+      "setting": [
+        "In the Bible Tarshish stands for the far edge of the sea. Jonah went down to Joppa on the coast to find a ship for it (Jonah 1:3), and Isaiah names it first among the distant nations, with Put and the archers of Lud, to which God will send messengers to proclaim his glory (Isaiah 66:19).",
+        "The Tartessos country held some of Europe's richest metal deposits, above all the Rio Tinto mines, about 45 miles north of Huelva.[^bas-locating-biblical-tarshish] That fits Ezekiel's picture of Tarshish trading “silver, iron, tin, and lead” with Tyre (Ezekiel 27:12)."
+      ],
+      "rulers": [
+        "The Bible names no ruler of Tarshish, though a psalm prays that “the kings of Tarshish and distant shores” would bring tribute (Psalm 72:10).",
+        "Of the Tartessos region, little is known about how it was governed. Local chiefs seem to have held its mines into the 500s BC, and the Greek historian Herodotus tells of a long-lived Tartessian king, Arganthonios, whom Ionian Greeks courted for help against Persia.[^bas-locating-biblical-tarshish]"
+      ],
+      "history": [
+        "Genesis lists Tarshish among the sons of Javan, beside Elishah, the Kittites and the Rodanites (Genesis 10:4; 1 Chronicles 1:7). Like many names in that table, it probably stands for a people as well as a person, here one of the Mediterranean.[^biblegateway-encyclopedia-tarshish]",
+        "Outside the Bible, a Phoenician inscription found in Sardinia in 1773, the Nora Stone, mentions Tarshish; it is dated to about 800 BC.[^biblegateway-encyclopedia-tarshish][^wikipedia-tarshish] An inscription of the Assyrian king Esarhaddon, who died in 669 BC, claims that kings of the sea lands, Cyprus among them, submitted to him as far as Tarsisi. Some read that as Tarsus, others as a large island in the west.[^wikipedia-tarshish]",
+        "Ancient readers already disagreed. Josephus, in the first century AD, took Tarshish to be Tarsus in Cilicia, while the Greek Septuagint, the Latin Vulgate and an Aramaic Targum render it as Carthage in several places.[^wikipedia-tarshish] In 1646 the French scholar Samuel Bochart argued for Tartessos in Spain, a view many still hold.[^wikipedia-tarshish]",
+        "The Tartessian coast fell into crisis in the 500s BC, and its culture moved inland. Afterwards Greek myth made Tartessos a land at the edge of the world.[^bas-locating-biblical-tarshish]"
+      ],
+      "events": [
+        "God sent Jonah to Nineveh, but he headed the other way: “Jonah, however, got up to flee to Tarshish, away from the presence of the LORD. He went down to Joppa and found a ship bound for Tarshish” (Jonah 1:3). A great storm and a great fish turned him back (Jonah 1:4, 1:17).",
+        "Afterwards Jonah told God why he had run: “This is why I was so quick to flee toward Tarshish. I knew that You are a gracious and compassionate God, slow to anger, abounding in loving devotion—One who relents from sending disaster” (Jonah 4:2).",
+        "Solomon “had the ships of Tarshish at sea with Hiram’s fleet, and once every three years the ships of Tarshish would arrive bearing gold, silver, ivory, apes, and peacocks” (1 Kings 10:22). Later Jehoshaphat of Judah built ships of Tarshish, but they were wrecked at Ezion-geber (1 Kings 22:48; 2 Chronicles 20:36-37).",
+        "Psalms and prophets use the ships as a picture of human pride and wealth. “With a wind from the east You wrecked the ships of Tarshish” (Psalm 48:7), and Isaiah calls them to wail when Tyre falls (Isaiah 23:1). Yet in Isaiah's vision of the future the same ships lead the way, carrying Zion's children home “with their silver and gold” (Isaiah 60:9)."
+      ],
+      "people": [
+        "Jonah son of Amittai is the one person the Bible sends toward Tarshish, and he never arrived (Jonah 1:1-3). Solomon and Hiram, king of Tyre, sent ships of Tarshish to sea together (1 Kings 10:22), and Jehoshaphat tried to do the same (1 Kings 22:48).",
+        "The name Tarshish also belongs to a man of the tribe of Benjamin and to one of the seven princes of Persia and Media at the court of Xerxes (1 Chronicles 7:10; Esther 1:14).[^biblegateway-encyclopedia-tarshish]"
+      ],
+      "stood": [
+        "Because no site is agreed, no building can be called Tarshish's. In the Tartessos region, wealthy graves mix local goods with goods from the Levant, and at El Carambolo near Seville a sanctuary served both Phoenician traders and local people.[^bas-locating-biblical-tarshish]"
+      ],
+      "archaeology": [
+        "Hoards of cut silver found in Israel and the Palestinian territories, dated between 1200 and 586 BC, include one of 26 kg at Eshtemoa. Studies of the lead in this silver match it to ores from Sardinia and Spain.[^wikipedia-tarshish] Some scholars use this to argue for a western Tarshish; others doubt that Phoenicians traded so far west before about 800 BC.[^wikipedia-tarshish]"
+      ]
+    },
+    "hover": {
+      "today": "Site unknown; perhaps Spain",
+      "events": "Jonah sails away from God"
+    },
+    "eras": {
+      "kingdom": "Solomon's ships bring silver",
+      "divided-kingdom": "Jonah flees toward Tarshish",
+      "exile": "Ezekiel: Tyre's metal traders",
+      "after-the-bible": "Its site lost; still debated"
+    },
+    "stats": {
+      "events": [
+        {
+          "value": "3 years",
+          "label": "between visits of Solomon's ships",
+          "source": "wikipedia-tarshish"
+        }
+      ],
+      "history": [
+        {
+          "value": "~25",
+          "label": "times Tarshish appears in the Hebrew Bible",
+          "source": "wikipedia-tarshish"
+        },
+        {
+          "value": "~800 BC",
+          "label": "Nora Stone names Tarshish",
+          "source": "wikipedia-tarshish"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "26 kg",
+          "label": "silver in the Eshtemoa hoard",
+          "source": "wikipedia-tarshish"
+        }
+      ]
+    },
+    "callouts": {
+      "short": {
+        "kind": "in-dispute",
+        "text": "Where was Tarshish? Tartessos in southern Spain is a common answer, backed by its silver mines. Others argue for Sardinia, where the Nora Stone names Tarshish, or follow Josephus in choosing Tarsus. Ancient translations said Carthage. Many commentators think “ships of Tarshish” came to mean any big ocean-going ship, wherever it sailed.[^wikipedia-tarshish][^biblegateway-encyclopedia-tarshish]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Tarshish is also the Hebrew name of a gemstone on the high priest's breastplate (Exodus 28:20), usually translated “beryl,” as in the BSB.[^wikipedia-tarshish]"
+      }
+    }
+  }
 }

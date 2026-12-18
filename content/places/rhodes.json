@@ -20,7 +20,9 @@
     }
   ],
   "tags": {
-    "passages": ["Acts 21:1"]
+    "passages": ["Acts 21:1", "Acts 21:1-3"],
+    "people": ["paul"],
+    "places": ["cos", "patara", "tyre", "cyprus", "miletus"]
   },
   "location": {
     "lat": 36.4402,
@@ -28,5 +30,96 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Rhodes is the largest of the Dodecanese islands, in the southeast Aegean just off the coast of Turkey, and its city on the northern tip was one of the great ports of the Greek world.[^wikipedia-rhodes] Paul's ship called there for a night on his last voyage to Jerusalem, sailing from Cos to Rhodes and on to Patara (Acts 21:1). The island was famous for the Colossus, a giant bronze statue of the sun god.[^wikipedia-colossus-of-rhodes]"
+      ],
+      "today": [
+        "Rhodes belongs to Greece, in the South Aegean region. About 125,000 people lived on the island in 2022, some 56,000 of them in the city of Rhodes.[^wikipedia-rhodes][^wikipedia-rhodes-city]",
+        "The walled medieval old town of the city became a UNESCO World Heritage site in 1988.[^wikipedia-rhodes-city] The island is now one of Greece's busiest holiday spots; wildfires in 2023 forced nearly 19,000 people to leave their homes.[^wikipedia-rhodes]"
+      ],
+      "setting": [
+        "The island is about 80 km long and 38 km across at its widest, and its highest peak, Mount Attavyros, rises 1,216 m. It lies 18 km from the coast of Turkey.[^wikipedia-rhodes]",
+        "The Cambridge commentary places it at the southwest tip of Asia Minor, off Caria and Lycia, and notes that its timber built a famous navy.[^cambridge-bible-acts-21] Ships sailing between the Aegean and the eastern Mediterranean passed it, as Paul's did, heading for Patara on the Lycian coast (Acts 21:1)."
+      ],
+      "rulers": [
+        "Dorian Greeks founded the three old towns of Lindos, Ialysos and Kamiros in the 700s BC. In 408 BC the island's towns joined together and built the new city of Rhodes at the northern tip.[^wikipedia-rhodes]",
+        "Mausolus of Caria took the island in 357 BC, Persia in 340 and Alexander the Great in 332.[^wikipedia-rhodes] Rhodes then grew into a free sea power, allied with Rome from 164 BC, though it lost its freedom to act alone abroad. Cassius, one of Caesar's assassins, sacked the city in 43 BC.[^wikipedia-rhodes]"
+      ],
+      "history": [
+        "In 305 BC Demetrius Poliorcetes besieged the city with huge machines, among them a siege tower called the Helepolis. When he gave up in 304, the Rhodians sold the gear he left behind and paid for the Colossus.[^wikipedia-rhodes]",
+        "Rhodes was known for its teachers of rhetoric, and the future emperor Tiberius spent a time of exile there.[^wikipedia-rhodes] By Paul's day it was a privileged city under Roman rule.[^cambridge-bible-acts-21]",
+        "The Knights Hospitaller held the island from about 1310 until Suleiman the Magnificent took it in December 1522 after a six-month siege. It was Ottoman for nearly four centuries, Italian from 1912, and joined Greece in 1947.[^wikipedia-rhodes]"
+      ],
+      "events": [
+        "Paul was hurrying to reach Jerusalem. After his farewell to the Ephesian elders at Miletus, the writer of Acts, speaking as “we,” tells the next stages: “After we had torn ourselves away from them, we sailed directly to Cos, and the next day on to Rhodes, and from there to Patara” (Acts 21:1).",
+        "At Patara they found a ship crossing to Phoenicia, passed south of Cyprus and landed at Tyre (Acts 21:2-3). The Cambridge commentary suggests the small coasting ship went no further than Patara, where a larger vessel for Syria could be found.[^cambridge-bible-acts-21]"
+      ],
+      "people": [
+        "Paul's companions on this voyage included the writer of Acts, who speaks as “we” (Acts 21:1). Church tradition names him as Luke, though the book does not.",
+        "The sculptor Chares of Lindos, a pupil of Lysippos, made the Colossus.[^wikipedia-colossus-of-rhodes] Hermagoras was among the island's famous teachers of rhetoric.[^wikipedia-rhodes]"
+      ],
+      "stood": [
+        "The Colossus, a bronze statue of the sun god Helios, was begun in 292 BC and finished in 280 BC. It stood about 33 m high on a marble base some 15 m tall.[^wikipedia-colossus-of-rhodes] An earthquake in 226 BC snapped it at the knees, and the Rhodians chose not to rebuild it.[^wikipedia-colossus-of-rhodes] When Paul passed by, its pieces had lain on the ground for nearly three centuries.[^wikipedia-colossus-of-rhodes]",
+        "The city's acropolis held a temple of Apollo,[^wikipedia-rhodes-city] and the island was known for its temple of the sun; Apollo's head appeared on its coins.[^cambridge-bible-acts-21]"
+      ],
+      "archaeology": [
+        "Most of what visitors see in the city is medieval: the walls of the Knights, rebuilt after the Ottoman siege of 1480 and the earthquake of 1481, and the Palace of the Grand Master, which the Italians reconstructed in the 1900s.[^wikipedia-rhodes-city] The acropolis of Lindos is the island's best-known ancient site.[^wikipedia-rhodes]"
+      ]
+    },
+    "hover": {
+      "today": "Rhodes, Dodecanese, Greece",
+      "events": "Paul's ship stops on its way east"
+    },
+    "eras": {
+      "early-church": "Paul's ship calls on the way to Tyre",
+      "after-the-bible": "Knights, Ottomans, then Greece"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "1,216 m",
+          "label": "Mount Attavyros",
+          "source": "wikipedia-rhodes"
+        },
+        {
+          "value": "18 km",
+          "label": "from the coast of Turkey",
+          "source": "wikipedia-rhodes"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "408 BC",
+          "label": "city of Rhodes founded",
+          "source": "wikipedia-rhodes"
+        }
+      ],
+      "stood": [
+        {
+          "value": "~33 m",
+          "label": "height of the Colossus",
+          "source": "wikipedia-colossus-of-rhodes"
+        },
+        {
+          "value": "226 BC",
+          "label": "earthquake topples it",
+          "source": "wikipedia-colossus-of-rhodes"
+        }
+      ]
+    },
+    "callouts": {
+      "stood": {
+        "kind": "did-you-know",
+        "text": "The Colossus almost certainly did not straddle the harbour mouth. That picture is a medieval invention; a bronze statue that size could not have stood with its legs apart. After the fall, its remains lay where they fell for over 800 years.[^wikipedia-colossus-of-rhodes]"
+      },
+      "events": {
+        "kind": "in-dispute",
+        "text": "Did Paul preach on Rhodes? Tradition says he brought the gospel to the island, but Acts mentions Rhodes only as one night's stop on a hurried voyage, and says nothing of any preaching there.[^wikipedia-rhodes]"
+      }
+    }
+  }
 }

@@ -28,5 +28,88 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Three Taverns was a stopping place on the Appian Way, put by old Roman road lists at about 33 miles from Rome.[^cambridge-acts-28][^ellicott-acts-28] When Paul was brought to Rome as a prisoner, believers from the city came out this far to meet him, and “when Paul saw them, he was encouraged and gave thanks to God” (Acts 28:15)."
+      ],
+      "today": [
+        "The exact site is not known. One view puts it about 3 km southeast of the town of Cisterna di Latina, south of Rome in Italy; another puts it at Cisterna itself.[^wikipedia-tres-tabernae] Ruins called the Grotte di Nottola still stand near the site.[^wikipedia-tres-tabernae]"
+      ],
+      "setting": [
+        "The station lay on the Appian Way just before the road entered the Pontine Marshes.[^wikipedia-tres-tabernae] Here a road from Antium on the coast joined the Appian Way, which made it a place of some importance.[^ellicott-acts-28]",
+        "The Forum of Appius lay about 10 miles further from Rome, and the town of Aricia stood about halfway between Three Taverns and the city.[^cambridge-acts-28][^ellicott-acts-28]"
+      ],
+      "rulers": [
+        "The Appian Way was begun by Appius Claudius Caecus in about 312 BC as a military road south from Rome.[^wikipedia-appian-way] Three Taverns grew up as a post station on it, around the 200s BC.[^wikipedia-tres-tabernae]"
+      ],
+      "history": [
+        "Cicero mentions the place several times in his letters.[^ellicott-acts-28] In 307 AD the emperor Severus was killed or forced to take his own life here.[^wikipedia-tres-tabernae]",
+        "The town later had a bishop and a cathedral named for St Paul. In 592 Pope Gregory I joined its diocese to that of Velletri, and Saracen raiders destroyed the town in 868.[^wikipedia-tres-tabernae] Ellicott thought it faded once traffic moved to a newer road.[^ellicott-acts-28]"
+      ],
+      "events": [
+        "After the shipwreck on Malta, Paul's ship landed at Puteoli, where believers invited the travellers to stay a week. “And so we came to Rome” (Acts 28:13-14). The whole road from Puteoli to Rome was about 140 miles.[^cambridge-acts-28]",
+        "“The brothers there had heard about us and traveled as far as the Forum of Appius and the Three Taverns to meet us. When Paul saw them, he was encouraged and gave thanks to God” (Acts 28:15). In Rome he was allowed “to stay by himself, with a soldier to guard him” (Acts 28:16).",
+        "Ellicott reads the verse as two groups, one walking out as far as the Forum of Appius and a second meeting Paul at Three Taverns. He suggests Paul had been anxious about how the church in Rome would receive a prisoner, and the welcome answered that fear.[^ellicott-acts-28]"
+      ],
+      "people": [
+        "Paul came this way as a prisoner, on his way to be heard by Caesar. In this part of Acts the writer tells the story as “we” (Acts 28:13-16).",
+        "Acts does not name the believers who came to meet him. Ellicott suggests those at Three Taverns either set out later than the others or could not manage the extra ten miles.[^ellicott-acts-28]"
+      ],
+      "stood": [
+        "The name does not mean three inns. The Latin word tabernae could mean any kind of shop.[^cambridge-acts-28] One old explanation is that three roads met here and the station had three shops: a general store, a smithy and a place for refreshment.[^wikipedia-tres-tabernae]"
+      ],
+      "archaeology": [
+        "Little of the station has been studied. Digs between 1993 and 2001 near kilometre 58.1 of the modern Via Appia Nuova are reported to have found a bath complex and other buildings, but this report is not well sourced.[^wikipedia-tres-tabernae]"
+      ]
+    },
+    "hover": {
+      "today": "Near Cisterna di Latina, Italy",
+      "events": "Believers from Rome meet Paul"
+    },
+    "eras": {
+      "early-church": "Paul takes courage here",
+      "after-the-bible": "A bishop's seat; destroyed 868"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~33 miles",
+          "label": "from Rome on the Appian Way",
+          "source": "cambridge-acts-28"
+        },
+        {
+          "value": "~10 miles",
+          "label": "nearer Rome than Forum of Appius",
+          "source": "cambridge-acts-28"
+        }
+      ],
+      "events": [
+        {
+          "value": "~140 miles",
+          "label": "Puteoli to Rome by road",
+          "source": "cambridge-acts-28"
+        }
+      ],
+      "history": [
+        {
+          "value": "592",
+          "label": "diocese joined to Velletri",
+          "source": "wikipedia-tres-tabernae"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where exactly was it? The Roman road lists put Three Taverns about 33 miles from Rome, near modern Cisterna, but its site is lost. A late local tradition placed it only about 12 miles from the city.[^ellicott-acts-28][^wikipedia-tres-tabernae]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "To call a shop an inn, a Roman had to add another word, such as diversoria. On its own, tabernae just meant booths or shops.[^ellicott-acts-28]"
+      }
+    }
+  }
 }

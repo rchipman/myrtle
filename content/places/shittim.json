@@ -36,8 +36,26 @@
     }
   ],
   "tags": {
-    "passages": ["Num 25:1-18", "Num 33:49", "Josh 2:1", "Josh 3:1"],
-    "people": ["moses", "joshua"]
+    "passages": [
+      "Num 25:1-18",
+      "Num 33:49",
+      "Josh 2:1",
+      "Josh 3:1",
+      "Num 33:48-49",
+      "Num 31:16",
+      "Micah 6:5",
+      "Deut 34:8"
+    ],
+    "people": [
+      "moses",
+      "joshua",
+      "phinehas",
+      "eleazar",
+      "balaam",
+      "balak",
+      "rahab"
+    ],
+    "places": ["moab", "jericho", "jordan-river", "gilgal"]
   },
   "location": {
     "lat": 31.84018,
@@ -45,5 +63,91 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Shittim, also called Abel-shittim, was Israel's last camp before crossing the Jordan, on the plains of Moab across from Jericho (Numbers 33:48-49; Joshua 3:1). There many Israelites joined in the worship of Baal of Peor, and from there Joshua sent two spies to Jericho (Numbers 25:1-3; Joshua 2:1). The name means “acacias,” and Abel-shittim “meadow of the acacias.”[^wikipedia-abila-peraea] Where it stood is debated."
+      ],
+      "today": [
+        "No site is agreed. Many scholars place Abel-shittim at or near Tall el-Hammam, a large mound in Jordan's Amman Governorate, which is where the map puts it.[^wikipedia-abila-peraea][^wikipedia-tall-el-hammam] The mound lies in the lower Jordan Valley, 11.7 km east of the river and 12.6 km northeast of the Dead Sea.[^wikipedia-tall-el-hammam]",
+        "The later town of Abila, which Josephus tied to this camp, is identified with Khirbet el-Kafrayn, about 12 km northeast of the Dead Sea's north shore.[^wikipedia-abila-peraea]"
+      ],
+      "setting": [
+        "Numbers spreads the camp along the Jordan on the plains of Moab, “from Beth-jeshimoth to Abel-shittim” (Numbers 33:49). The Pulpit Commentary takes Abel-shittim as the northern end of that camp and the people's headquarters until the crossing.[^pulpit-numbers-25]",
+        "Josephus describes Abila in his day as a town full of palm trees, sixty stadia (about 9 km) from the Jordan. In 1906 an acacia grove still grew nearby, though the palms were gone.[^wikipedia-abila-peraea] The camp lay across the river from Jericho (Numbers 22:1)."
+      ],
+      "rulers": [
+        "In Numbers the plains belong to Moab. Its king, Balak son of Zippor, was so afraid of Israel that he sent for Balaam son of Beor to curse them (Numbers 22:2-6).",
+        "The annals of the Assyrian king Tiglath-pileser III name a place “a-bi-il-šiṭ-ṭi” next to Gilead, as the border of Israel.[^wikipedia-abila-peraea] In the first Jewish revolt against Rome the Roman army took Abila and used it to settle deserters who had come over to its side.[^wikipedia-abila-peraea]"
+      ],
+      "history": [
+        "The Jewish historian Josephus says Moses gave the speeches of Deuteronomy near Abila.[^wikipedia-abila-peraea] Abila appears on the Madaba mosaic map of the 500s AD as an unnamed town, in an area drawn with date palms.[^wikipedia-abila-peraea]",
+        "Long after the conquest, Micah told Israel to “remember your journey from Shittim to Gilgal” (Micah 6:5). Gilgal was Israel's first camp across the river (Joshua 4:19)."
+      ],
+      "events": [
+        "“While Israel was staying in Shittim, the men began to indulge in sexual immorality with the daughters of Moab” (Numbers 25:1). The women invited them to the sacrifices for their gods, “and the people ate and bowed down to these gods” (Numbers 25:2). “So Israel joined in worshiping Baal of Peor, and the anger of the LORD burned against them” (Numbers 25:3).",
+        "Moses told the judges to kill the men who had joined in (Numbers 25:4-5). Then Zimri son of Salu brought a Midianite woman, Cozbi, into the camp while the people were weeping at the Tent of Meeting. Phinehas son of Eleazar took a spear and killed them both, and the plague stopped, but 24,000 had died (Numbers 25:6-9, 14-15). God gave Phinehas “My covenant of peace” (Numbers 25:12). Later Numbers blames “the counsel of Balaam” for what happened at Peor (Numbers 31:16).",
+        "After Moses died (Joshua 1:1), “Joshua son of Nun secretly sent two spies from Shittim” to Jericho, and they stayed with Rahab (Joshua 2:1). Then “Early the next morning Joshua got up and left Shittim with all the Israelites” and camped by the Jordan before crossing (Joshua 3:1)."
+      ],
+      "people": [
+        "Moses spent his last days in the plains of Moab, and Israel mourned him there for thirty days (Deuteronomy 34:8). Phinehas, grandson of Aaron, won a lasting priesthood by his zeal at Shittim (Numbers 25:11-13); Ellicott notes that he later followed his father Eleazar as high priest.[^ellicott-numbers-25]",
+        "Balak of Moab and the prophet Balaam stand behind the story, the one paying and the other advising (Numbers 22:5-6; 31:16). Zimri, a leader of a Simeonite family, and Cozbi, daughter of a Midianite chief, are named as the couple Phinehas killed (Numbers 25:14-15). Joshua sent his spies from here to Rahab's house in Jericho (Joshua 2:1)."
+      ],
+      "archaeology": [
+        "Kay Prag surveyed Tall el-Hammam for the British Institute at Amman in 1975–1976 and 1990. Steven Collins of Trinity Southwest University directed digs there from about 2005 to 2016.[^wikipedia-tall-el-hammam]",
+        "The mound covers about 36 hectares and was lived in from the 3000s BC into Roman, Byzantine and Umayyad times. Nelson Glueck visited in 1941, found much Iron Age pottery and described an Iron Age fortress on the summit.[^wikipedia-tall-el-hammam] Glueck tied the site to Abel-shittim, but the claim that its Late Bronze Age town was a stop on the Exodus has been challenged.[^wikipedia-tall-el-hammam]"
+      ]
+    },
+    "hover": {
+      "today": "Site debated; Tall el-Hammam?",
+      "events": "Baal of Peor; spies to Jericho"
+    },
+    "eras": {
+      "exodus": "Last camp; Baal of Peor",
+      "conquest-judges": "Spies sent; camp moves to Jordan",
+      "after-the-bible": "Roman Abila; site debated"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "11.7 km",
+          "label": "Tall el-Hammam east of the Jordan",
+          "source": "wikipedia-tall-el-hammam"
+        }
+      ],
+      "setting": [
+        {
+          "value": "60 stadia",
+          "label": "Abila from the Jordan, per Josephus",
+          "source": "wikipedia-abila-peraea"
+        }
+      ],
+      "events": [
+        {
+          "value": "24,000",
+          "label": "died in the plague (Num 25:9)",
+          "source": "pulpit-numbers-25"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "~36 ha",
+          "label": "area of Tall el-Hammam",
+          "source": "wikipedia-tall-el-hammam"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Numbers counts 24,000 dead (Numbers 25:9), while Paul writes that “in one day twenty-three thousand of them died” (1 Corinthians 10:8). The Pulpit Commentary notes that the Greek Old Testament also says 24,000. It and Ellicott suggest the other thousand died on another day, or at the judges' hands.[^pulpit-numbers-25][^ellicott-numbers-25]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Which place was Tall el-Hammam? Glueck linked it with Abel-shittim, and some ancient writers counted it part of Livias. Its recent excavators argue it was Sodom, a view scientists and other Bible-believing scholars have rejected. A 2021 paper claiming a cosmic airburst destroyed the city was retracted in April 2025.[^wikipedia-tall-el-hammam]"
+      }
+    }
+  }
 }
