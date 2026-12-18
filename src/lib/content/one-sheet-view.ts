@@ -73,8 +73,11 @@ const firstSentence = (p: string) => {
  * most three. The card shows each on one line. "Then" is the entry's line
  * for `era` (the chapter being read), else its earliest one.
  */
-export function hoverFacts(e: Entity, era?: EraId): HoverFact[] {
-  const type = sheetTypeOf(e);
+export function hoverFacts(
+  e: Pick<Entity, "sheet" | "claims">,
+  era?: EraId,
+  type: SheetType = sheetTypeOf(e as Entity),
+): HoverFact[] {
   const outline = SHEETS[type];
   const written = e.sheet?.sections ?? {};
   return outline.hover
@@ -98,7 +101,10 @@ export const hasSheet = (e: Entity) =>
   (e.sheet && Object.keys(e.sheet.sections).length > 0) || e.claims.length > 0;
 
 /** Its line for an era, else (no era, or none written for it) its earliest. */
-export function thenLine(e: Entity, era?: EraId): string | undefined {
+export function thenLine(
+  e: Pick<Entity, "sheet">,
+  era?: EraId,
+): string | undefined {
   const eras = e.sheet?.eras ?? {};
   if (era && eras[era]) return eras[era];
   return ERAS.map((x) => eras[x.id]).find(Boolean);

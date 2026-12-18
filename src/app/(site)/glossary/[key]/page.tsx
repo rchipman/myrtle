@@ -487,8 +487,18 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   // Glossary names and Then & Now terms in the prose get their underline and
   // card, each at its first appearance on the page (Rob, 2026-12-08).
   const shortParas = short?.paragraphs.length ? short.paragraphs : [e.summary];
+  // In short keeps its own facts, callout, claims and figure (Codex, full-sheets)
+  const shortView = {
+    key: "short",
+    stats: [],
+    claims: [],
+    ...short,
+    title: "In short",
+    paragraphs: shortParas,
+  };
   const prose = [
     ...shortParas,
+    ...(short?.callout ? [short.callout.text] : []),
     ...rest.flatMap((s) => [
       ...s.paragraphs,
       ...(s.callout ? [s.callout.text] : []),
@@ -620,16 +630,14 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
               </div>
             </header>
 
-            <section aria-labelledby="short" className="mt-6">
-              <h2 id="short" className={HEADING}>
-                In short
-              </h2>
-              <div className="prose-myrtle">
-                {shortParas.map((_, i) => (
-                  <p key={i}>{para("short")}</p>
-                ))}
-              </div>
-            </section>
+            <SheetSection
+              s={shortView}
+              notes={notes}
+              para={para}
+              heading={HEADING}
+              id="short"
+              className="mt-6"
+            />
 
             {atlas && !spot && (
               <p className="mt-6 font-sans text-sm">

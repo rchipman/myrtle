@@ -6,6 +6,7 @@
 import { markOfSheet } from "@/lib/marks";
 import { sheetTypeOf } from "@/lib/one-sheet";
 import { hoverFacts } from "./one-sheet-view";
+import { termSheetType } from "../one-sheet";
 import type { EraId } from "@/lib/story";
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
@@ -245,16 +246,21 @@ export function visibleReferenceEntry(id: string) {
 /** What a Then & Now chip shows, keyed by entry id. */
 export function thenNowViews(): Map<string, ThenNowView> {
   return new Map(
-    visibleReference().map((t) => [
-      t.id,
-      {
-        id: t.id,
-        kind: t.kind,
-        summary: t.summary,
-        certainty: entryCertainty(t),
-        modern: t.modern ? describeModern(t.modern) : undefined,
-      },
-    ]),
+    visibleReference().map((t) => {
+      // a term with a full sheet lifts its hover facts too (full-sheets)
+      const facts = t.sheet ? hoverFacts(t, undefined, termSheetType(t)) : [];
+      return [
+        t.id,
+        {
+          id: t.id,
+          kind: t.kind,
+          summary: t.summary,
+          certainty: entryCertainty(t),
+          modern: t.modern ? describeModern(t.modern) : undefined,
+          ...(facts.length > 0 && { facts }),
+        },
+      ];
+    }),
   );
 }
 

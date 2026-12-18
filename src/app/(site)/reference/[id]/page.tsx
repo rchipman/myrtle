@@ -84,6 +84,7 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
     [
       entry.summary,
       ...shortParas,
+      ...(short?.callout ? [short.callout.text] : []),
       ...rest.flatMap((s) => [
         ...s.paragraphs,
         ...(s.callout ? [s.callout.text] : []),
@@ -153,16 +154,22 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
             )}
 
             {sheet ? (
-              <section aria-labelledby="short" className="mt-6">
-                <h2 id="short" className={HEADING}>
-                  In short
-                </h2>
-                <div className="prose-myrtle">
-                  {shortParas.map((_, i) => (
-                    <p key={i}>{para()}</p>
-                  ))}
-                </div>
-              </section>
+              // In short keeps its own facts, callout, claims and figure
+              <SheetSection
+                s={{
+                  key: "short",
+                  stats: [],
+                  claims: [],
+                  ...short,
+                  title: "In short",
+                  paragraphs: shortParas,
+                }}
+                notes={notes}
+                para={para}
+                heading={HEADING}
+                id="short"
+                className="mt-6"
+              />
             ) : (
               <div className="prose-myrtle mt-6">
                 {shortParas.map((_, i) => (

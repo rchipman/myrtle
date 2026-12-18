@@ -55,15 +55,20 @@ export function SheetSection({
   notes,
   para,
   heading,
+  id = `s-${s.key}`,
+  className = "mt-8",
 }: {
   s: SheetSectionView;
   notes: Notes;
   para: (key: string) => ReactNode;
   heading: string;
+  /** Its anchor; "short" for In short, which the contents rail links as such. */
+  id?: string;
+  className?: string;
 }) {
   return (
-    <section aria-labelledby={`s-${s.key}`} className="mt-8">
-      <h2 id={`s-${s.key}`} className={heading}>
+    <section aria-labelledby={id} className={className}>
+      <h2 id={id} className={heading}>
         {s.title}
       </h2>
       <SheetStats stats={s.stats} notes={notes} />

@@ -12,6 +12,8 @@ import {
 } from "lucide-react";
 import { CertaintyBadge } from "./certainty-badge";
 import { ChipHoverCard } from "./chip-hover-card";
+import { HoverFacts } from "./hover-facts";
+import type { HoverFact } from "@/lib/content/one-sheet-view";
 import type { Certainty, ThenNow } from "@/lib/content/schema";
 import {
   rangeSentence,
@@ -25,6 +27,8 @@ export type ThenNowView = {
   summary: string;
   certainty: Certainty;
   modern?: ModernText;
+  /** Lifted from its full sheet's hover sections, when it has one. */
+  facts?: HoverFact[];
 };
 
 const KIND_ICON = {
@@ -75,40 +79,48 @@ export function ThenNowChip({
   popId: string;
 }) {
   const Icon = KIND_ICON[view.kind];
-  const card = (h?: string) => (
-    <>
-      <span className="flex items-start gap-1.5">
-        <Icon
-          aria-hidden
-          className="mt-0.5 size-4 shrink-0 text-ink-muted"
-          strokeWidth={1.75}
-        />
-        <span className="sr-only">
-          Then &amp; Now · {THEN_NOW_KIND_LABEL[view.kind]}:{" "}
+  // the hover card is the short form, as a name card's: summary to two
+  // lines, each fact on one line; the tapped sheet shows them whole
+  const card = (h?: string) => {
+    const compact = !h && (view.facts?.length ?? 0) > 0;
+    return (
+      <>
+        <span className="flex items-start gap-1.5">
+          <Icon
+            aria-hidden
+            className="mt-0.5 size-4 shrink-0 text-ink-muted"
+            strokeWidth={1.75}
+          />
+          <span className="sr-only">
+            Then &amp; Now · {THEN_NOW_KIND_LABEL[view.kind]}:{" "}
+          </span>
+          <span
+            id={h}
+            className="block min-w-0 flex-1 font-reading text-base leading-tight font-medium first-letter:uppercase"
+          >
+            {text}
+          </span>
+          <SheetClose popId={popId} />
         </span>
+        {view.modern && <ModernLines modern={view.modern} />}
         <span
-          id={h}
-          className="block min-w-0 flex-1 font-reading text-base leading-tight font-medium first-letter:uppercase"
+          className={`mt-2 leading-snug text-ink-muted ${compact ? "line-clamp-2" : "block"}`}
         >
-          {text}
+          {view.summary}
         </span>
-        <SheetClose popId={popId} />
-      </span>
-      {view.modern && <ModernLines modern={view.modern} />}
-      <span className="mt-2 block leading-snug text-ink-muted">
-        {view.summary}
-      </span>
-      <span className="mt-3 flex flex-wrap items-center justify-between gap-2">
-        <CertaintyBadge level={view.certainty} compact />
-        <Link
-          href={`/reference/${view.id}`}
-          className="font-medium link-underline"
-        >
-          Read the entry
-        </Link>
-      </span>
-    </>
-  );
+        <HoverFacts facts={view.facts} compact={compact} className="mt-2" />
+        <span className="mt-3 flex flex-wrap items-center justify-between gap-2">
+          <CertaintyBadge level={view.certainty} compact />
+          <Link
+            href={`/reference/${view.id}`}
+            className="font-medium link-underline"
+          >
+            Read the entry
+          </Link>
+        </span>
+      </>
+    );
+  };
   return (
     <>
       <button
