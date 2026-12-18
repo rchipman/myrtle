@@ -12,7 +12,7 @@
   },
   "aliases": ["Gate of the Fishes"],
   "placeholder": "place-levant-large",
-  "summary": "A gate on the north side of Jerusalem, probably named for the fish that traders brought to sell there. Zephaniah hears a cry rising from it on the Day of the LORD.",
+  "summary": "A gate in the north-west of Jerusalem's wall, probably named for a nearby fish market. Zephaniah hears a cry rising from it on the Day of the LORD.",
   "claims": [
     {
       "text": "On the Day of the LORD a cry will go up from the Fish Gate.",
@@ -30,9 +30,10 @@
       "refs": ["Neh 3:3"]
     },
     {
-      "text": "Nehemiah says men of Tyre in Jerusalem sold fish there on the Sabbath, which may explain the gate's name.",
-      "certainty": "scripture",
-      "refs": ["Neh 13:16"]
+      "text": "Men of Tyre living in Jerusalem sold fish and other goods on the Sabbath, and the gate probably took its name from a nearby fish market.",
+      "certainty": "consensus",
+      "refs": ["Neh 13:16"],
+      "sources": ["rpc-biblegateway-fish-gate"]
     }
   ],
   "tags": {
@@ -46,5 +47,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

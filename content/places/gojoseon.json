@@ -13,12 +13,45 @@
     "Wiman Joseon",
     "Dangun Joseon"
   ],
-  "summary": "The first known kingdom of Korea, in the north of the peninsula and nearby Manchuria. Legend dates it to 2333 BC; Chinese records name it from about the 600s BC. Han China conquered it in 108 BC.",
+  "summary": "Korea's first known kingdom, in the north of the peninsula and Manchuria. Legend dates it to 2333 BC; Han China conquered it in 108 BC.",
   "claims": [
     {
       "text": "The legend of Dangun, son of a heavenly prince and a bear who became a woman, is told in the Samguk yusa, a book of 1281.",
       "certainty": "consensus",
       "sources": ["wikipedia-gojoseon"]
+    },
+    {
+      "text": "The 2333 BC founding date comes from legend; Chinese records suggest the kingdom arose much later.",
+      "certainty": "consensus",
+      "sources": [
+        "archaeology-korea-city-of-daggers",
+        "libretexts-gojoseon-bronze-age"
+      ]
+    },
+    {
+      "text": "Chinese sources date the end of Gojoseon to 108 BC, after a war with Han that lasted almost a year.",
+      "certainty": "consensus",
+      "sources": [
+        "archaeology-korea-city-of-daggers",
+        "libretexts-gojoseon-bronze-age"
+      ]
+    },
+    {
+      "text": "Whether the capital, Wanggeom-seong, lay near Pyongyang or in Liaoning, China, is debated.",
+      "certainty": "debated",
+      "sources": ["archaeology-korea-city-of-daggers", "wikipedia-gojoseon"],
+      "positions": [
+        {
+          "label": "Near Pyongyang",
+          "text": "Wanggeom-seong lay near today's Pyongyang.",
+          "sources": ["wikipedia-gojoseon"]
+        },
+        {
+          "label": "Liaoning",
+          "text": "It lay in Liaoning, China.",
+          "sources": ["archaeology-korea-city-of-daggers", "wikipedia-gojoseon"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -37,26 +70,27 @@
     "sources": []
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
       "short": [
-        "Gojoseon was the first known kingdom of Korea, in the north of the peninsula and nearby Manchuria. Legend says the god-born king Dangun founded it in 2333 BC, but that story was written down in 1281 AD, and Chinese records first mention the kingdom in about the 600s BC. The Han empire of China conquered it in 108 BC."
+        "Gojoseon was the first known kingdom of Korea, in the north of the peninsula and nearby Manchuria. Legend says the king Dangun founded it in 2333 BC, but that story was written down in 1281 AD, and Chinese records point to a much later start. The Han empire of China conquered it in 108 BC.[^archaeology-korea-city-of-daggers]"
       ],
       "period": [
-        "The legend of Dangun, son of a heavenly prince and a bear who became a woman, is told in the Samguk yusa, a book of 1281.[^wikipedia-gojoseon] The earliest written mention of Gojoseon is in the Chinese book Guanzi, from about the 600s BC, which calls it an important kingdom.[^archaeology-korea-city-of-daggers] A man named Wiman took power in about 194 BC.[^wikipedia-gojoseon]"
+        "The legend of Dangun, son of a heavenly prince and a bear who became a woman, is told in the Samguk yusa, a book of 1281.[^wikipedia-gojoseon] The Chinese book Guanzi, said to date from the 600s BC, describes Gojoseon as an important kingdom.[^archaeology-korea-city-of-daggers] Chinese records say a man named Wiman took power in about 194 BC.[^wikipedia-gojoseon]"
       ],
       "capital": [
-        "Its last capital was Wanggeom, long placed near modern Pyongyang.[^archaeology-korea-city-of-daggers] Some scholars argue that its center lay in Liaoning, in China, at least before about 300 BC.[^wikipedia-gojoseon][^archaeology-korea-city-of-daggers]"
+        "Its capital, Wanggeom-seong, is named in a Chinese history of the 1st century BC as existing by the 2nd century BC, and many historians placed it near modern Pyongyang.[^archaeology-korea-city-of-daggers] Some scholars argue instead that its center lay further north-west, in Liaoning, China; the question is debated.[^wikipedia-gojoseon][^archaeology-korea-city-of-daggers]"
       ],
       "culture": [
-        "Bronze daggers with a curved, lute-shaped blade, called Liaoning-type daggers, help scholars map Gojoseon's reach.[^archaeology-korea-city-of-daggers][^wikipedia-gojoseon] Korea's Bronze Age also left more than 35,000 dolmens, stone tombs, the largest weighing almost 300 tons.[^libretexts-gojoseon-bronze-age]"
+        "Bronze daggers with a lute-shaped blade, called mandolin-type or Liaoning-type daggers, are so standardized that archaeologists use their spread to map Gojoseon's reach.[^archaeology-korea-city-of-daggers] Korea's Bronze Age also left more than 35,000 dolmens, stone tombs, the largest weighing almost 300 tons.[^libretexts-gojoseon-bronze-age]"
       ],
       "government": [
-        "A law code of eight prohibitions protected property.[^wikipedia-gojoseon]"
+        "Chinese records mention a code of eight prohibitions, though the story that carries it is disputed.[^wikipedia-gojoseon]"
       ],
       "fall": [
-        "Emperor Wu of Han attacked in 109 BC, and after almost a year of war Wanggeom fell in 108 BC.[^wikipedia-gojoseon][^libretexts-gojoseon-bronze-age] Han set up four commanderies to rule the land.[^wikipedia-gojoseon] Later Korean kingdoms, such as Buyeo and Goguryeo, rose in the north.[^wikipedia-gojoseon]"
+        "Emperor Wu of Han attacked in 109 BC, and after almost a year of war Wanggeom fell in 108 BC.[^wikipedia-gojoseon][^libretexts-gojoseon-bronze-age] Han set up four commanderies in the western part of the old kingdom.[^wikipedia-gojoseon] Later Korean kingdoms, such as Buyeo and Goguryeo, rose in the north.[^wikipedia-gojoseon]"
       ]
     },
     "hover": {

@@ -11,12 +11,15 @@
     "Reich"
   ],
   "placeholder": "king",
-  "summary": "A union of hundreds of lands in central Europe, mostly German, under an elected emperor. It lasted from 962 to 1806, and the Gutenberg Bible and Luther's Bible were made inside it.",
+  "summary": "Many lands in central Europe, mostly German, under an elected emperor, from 962 to 1806. The Gutenberg and Luther Bibles were made there.",
   "claims": [
     {
       "text": "The Holy Roman Empire was a union of many lands in central Europe, most of them German-speaking, under an emperor chosen by a small group of princes and archbishops.",
       "certainty": "consensus",
-      "sources": ["wikipedia-holy-roman-empire"]
+      "sources": [
+        "wikipedia-holy-roman-empire",
+        "lumen-rise-of-the-holy-roman-empire"
+      ]
     }
   ],
   "years": {
@@ -31,6 +34,7 @@
     "sources": []
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
@@ -47,7 +51,7 @@
       ],
       "capital": [
         "The empire had no fixed capital. Kings were elected at Frankfurt and crowned at Aachen, and some went on to Rome to be crowned emperor by the pope.[^wikipedia-holy-roman-empire]",
-        "Charles IV made Prague the seat of the emperor in the 1300s, and Rudolf II lived there too. In the middle of the 1500s Ferdinand I moved his main home to Vienna, the seat of his own Habsburg lands, though Vienna never became the empire's capital.[^wikipedia-holy-roman-empire]"
+        "Charles IV made Prague the seat of the emperor in the 1300s, and Rudolf II lived there too. In the middle of the 1500s Ferdinand I moved his main residence to the Hofburg in Vienna.[^wikipedia-holy-roman-empire]"
       ],
       "government": [
         "The emperor was elected. The Golden Bull of 1356, issued by Charles IV, limited the electors to seven: the King of Bohemia, the Count Palatine of the Rhine, the Duke of Saxony, the Margrave of Brandenburg and the archbishops of Mainz, Cologne and Trier.[^wikipedia-holy-roman-empire] From then on a majority of them could choose the emperor, and the system lasted until 1806.[^wikipedia-holy-roman-empire]",
@@ -55,10 +59,10 @@
       ],
       "religion": [
         "In 1517 Martin Luther began the Protestant Reformation, and the empire split along religious lines.[^wikipedia-holy-roman-empire] The Peace of Augsburg in 1555 let each ruler choose Catholic or Lutheran faith for his land, a rule later summed up as \"whose realm, his religion\". Calvinists and other groups were left out.[^wikipedia-holy-roman-empire]",
-        "The Thirty Years' War, from 1618 to 1648, devastated the empire, and France and Sweden stepped in and took land.[^wikipedia-holy-roman-empire] The Peace of Westphalia in 1648 recognized Calvinism and fixed each territory's religion as it had stood on 1 January 1624.[^wikipedia-holy-roman-empire]"
+        "The Thirty Years' War, from 1618 to 1648, devastated the empire, and France and Sweden stepped in and took land.[^wikipedia-holy-roman-empire] The Peace of Westphalia in 1648 gave Calvinism official recognition and fixed each territory's religion as it had stood on 1 January 1624.[^wikipedia-holy-roman-empire]"
       ],
       "gifts": [
-        "The Gutenberg Bible was printed in Mainz in the 1450s, with finished copies ready by about 1455.[^wikipedia-gutenberg-bible] It was the first major book in Europe printed with metal movable type, and it began a revolution in how books were made. It is a Latin Bible, the Vulgate.[^wikipedia-gutenberg-bible] Somewhere between 160 and 185 copies were printed; 49 survive at least in large part, 21 of them complete.[^wikipedia-gutenberg-bible]",
+        "The Gutenberg Bible was printed in Mainz in the 1450s, with finished copies ready by about 1455.[^wikipedia-gutenberg-bible] It was the first major book in Europe printed with metal movable type, and it began a revolution in how books were made. It is a Latin Bible, the Vulgate.[^wikipedia-gutenberg-bible] Somewhere between 160 and 185 copies were printed; about 49 survive at least in large part, and the article gives the number of complete copies as 21 in one place and 25 in another.[^wikipedia-gutenberg-bible]",
         "After the Diet of Worms condemned him in 1521, Luther hid at the Wartburg castle.[^1517-luthers-september-testament] There, in about eleven weeks, he translated the New Testament into German, working from the new Greek text of Erasmus.[^1517-luthers-september-testament][^wikipedia-luther-bible] It was printed in September 1522, and the whole Bible followed in 1534, printed at Wittenberg by Hans Lufft.[^wikipedia-luther-bible] Luther's Bible helped shape a common written German across the empire's many dialects.[^wikipedia-luther-bible]"
       ],
       "fall": [
@@ -102,7 +106,7 @@
       "gifts": [
         {
           "value": "49",
-          "label": "Gutenberg Bibles that survive, 21 complete",
+          "label": "Gutenberg Bibles survive in large part",
           "source": "wikipedia-gutenberg-bible"
         },
         {

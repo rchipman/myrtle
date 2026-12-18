@@ -25,9 +25,9 @@
       "refs": ["Num 21:25"]
     },
     {
-      "text": "Heshbon is usually placed at Tell Hesban in Jordan, where the map puts it.",
+      "text": "Heshbon is usually placed at Tell Hesban in Jordan, where the map puts it, though the digs there found no clear evidence of Sihon's city.",
       "certainty": "tradition",
-      "sources": ["openbible-geocoding"]
+      "sources": ["openbible-geocoding", "wikipedia-heshbon-expedition"]
     }
   ],
   "tags": {
@@ -41,25 +41,26 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Heshbon was a city on the high plateau east of the Jordan, in what is now Jordan. The Bible remembers it as the royal city of Sihon, king of the Amorites, whom Israel defeated on the way to the plains of Moab (Numbers 21:21-26). It is usually placed at Tell Hesban, southwest of Amman, though digs there found little from Sihon's time, so some look for his Heshbon nearby.[^wikipedia-tell-hesban][^wikipedia-heshbon-expedition]"
+        "Heshbon was a city on the high plateau east of the Jordan, in what is now Jordan. The Bible remembers it as the royal city of Sihon, king of the Amorites, whom Israel defeated on the way to the plains of Moab (Numbers 21:21-26). It is usually placed at Tell Hesban, southwest of Amman, though digs there found no clear evidence of Sihon's city, so some scholars look for it elsewhere.[^wikipedia-tell-hesban][^wikipedia-heshbon-expedition]"
       ],
       "today": [
-        "Tell Hesban is about 20 km southwest of Amman and 9 km north of Madaba, in Jordan.[^wikipedia-tell-hesban] The ruins are being made into an archaeological park, with paths, viewing platforms and signs for visitors.[^madabaplains-hisban-phase-iii]"
+        "Tell Hesban is about 20 km southwest of Amman, in Jordan.[^wikipedia-tell-hesban] Recent seasons added paths and viewing platforms, refreshed the signs, and planned an archaeological park for visitors.[^madabaplains-hisban-phase-iii]"
       ],
       "setting": [
-        "The town stood on one of the highest summits of the hills of Moab.[^wikipedia-tell-hesban] ISBE gives the two hills of the ruins heights of about 2,930 and 2,954 feet, about 16 miles east of the Jordan and across from Jericho.[^isbe-heshbon]",
-        "A spring in the valley below, ʿAin Hesban, runs into a series of pools. ISBE links these with “the pools of Heshbon” in the Song of Songs (Song 7:4). A large ruined reservoir lies east of the site.[^isbe-heshbon][^wikipedia-tell-hesban]"
+        "The ruins lie on the plateau east of the Jordan.[^wikipedia-tell-hesban] ISBE (old) gives the two hills of the ruins heights of about 2,930 and 2,954 feet, about 16 miles east of the Jordan and across from Jericho.[^isbe-heshbon]",
+        "A spring in the valley below, ʿAin Hesban, runs into a series of pools. ISBE (old) says they form a succession of pools and links them with “the pools of Heshbon” in the Song of Songs (Song 7:4).[^isbe-heshbon] Excavators cleared a large Iron Age reservoir at the site.[^madabaplains-hisban-phase-iii]"
       ],
       "rulers": [
         "Numbers says Sihon had fought the former king of Moab and taken his land as far as the Arnon (Numbers 21:26). After Israel took it, Heshbon was listed in Reuben's land and on Gad's border, and given to the Merarite clan of Levites (Joshua 13:17, 26; 21:39).",
         "Later prophets speak of Heshbon as a town of Moab (Isaiah 15:4; Jeremiah 48:2). Jeremiah 49:3 links it with the Ammonites.[^wikipedia-tell-hesban] Josephus says the Jewish king Alexander Jannaeus took it, and Herod the Great later held it and its district.[^isbe-heshbon]"
       ],
       "history": [
-        "The Romans called the town Esbus. In Byzantine times it was a notable town of the province of Arabia and the seat of a bishop. A bishop of Esbus, Gennadius, is listed at the Council of Nicaea, and another, Zosys, signed at Ephesus in AD 431.[^wikipedia-tell-hesban]",
+        "The Romans called the town Esbus. In Byzantine times it was a notable town of the province of Arabia and the seat of a bishop. Several of its bishops are known.[^wikipedia-tell-hesban]",
         "Excavators say the town was abandoned after the 800s or 900s AD and settled again in the 1300s. Under the Mamluk sultans it was a centre of government for about fifty years, from AD 1308 to 1356, probably as capital of the Balqa district.[^bonn-tall-hisban]"
       ],
       "events": [
@@ -71,8 +72,8 @@
         "Sihon, king of the Amorites, ruled from Heshbon (Numbers 21:26). Moses led the war against him (Deuteronomy 2:26-33). Centuries later the judge Jephthah pointed to it, telling the Ammonite king that Israel had lived in Heshbon for three hundred years (Judges 11:26)."
       ],
       "archaeology": [
-        "Andrews University dug at Tell Hesban in five seasons between 1968 and 1976, led first by Siegfried Horn and Roger Boraas and later by Lawrence Geraty. They found nineteen layers of settlement.[^wikipedia-heshbon-expedition] Work began again in 1996 under the Madaba Plains Project.[^wikipedia-tell-hesban]",
-        "Finds include a Hellenistic fortress with Hasmonean coins, two Byzantine churches with mosaic floors, and an Iron Age reservoir that was filled in by the end of that age.[^wikipedia-tell-hesban][^madabaplains-hisban-phase-iii] An Iron Age seal turned up while it was cleared.[^madabaplains-hisban-phase-iii]"
+        "Andrews University dug at Tell Hesban in five seasons between 1968 and 1976, led first by Siegfried Horn and Roger Boraas and later by Lawrence Geraty. They found nineteen layers of settlement.[^wikipedia-heshbon-expedition] Work continued from 1996 under the Madaba Plains Project.[^wikipedia-tell-hesban]",
+        "Finds include a Hellenistic fortress with Hasmonean coins, and two Byzantine churches with mosaic floors.[^wikipedia-tell-hesban] An Iron Age seal turned up when the Iron Age reservoir was cleared in 2013.[^madabaplains-hisban-phase-iii][^madabaplains-hisban-phase-iii]"
       ]
     },
     "hover": {

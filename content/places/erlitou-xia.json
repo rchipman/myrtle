@@ -31,20 +31,21 @@
     "sources": []
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
       "short": [
-        "Erlitou was a large early city on the Yellow River plain in China, and the centre of one of China's earliest states. Its people built palaces on raised earth platforms and cast the earliest Chinese bronze vessels on a large scale. Many Chinese scholars identify Erlitou with the Xia, the first dynasty of Chinese tradition. No writing has been found there, so the link remains unproven."
+        "Erlitou was a large early city on the Yellow River plain in China, and the centre of one of China's earliest states. Its people built palaces on raised earth platforms and cast the earliest Chinese bronze vessels on a large scale. Many Chinese scholars identify Erlitou with the Xia, the first dynasty of Chinese tradition. No writing that names the Xia has been found there, so the link remains unproven."
       ],
       "period": [
         "Archaeologists first dated the Erlitou culture to about 1900 to 1500 BC; radiocarbon dates since 2007 narrow it to about 1750 to 1500 BC.[^wikipedia-erlitou-culture] The site, near Yanshi in Henan Province, was found in 1959.[^wikipedia-erlitou-culture]"
       ],
       "capital": [
-        "The city grew to about 300 hectares and, at its height, perhaps 24,000 people.[^wikipedia-erlitou-culture] A palace district was walled with rammed earth, and its largest hall stood on a platform of about 9,600 m².[^wikipedia-erlitou-culture] The site also holds the earliest wheel tracks yet found in China.[^wikipedia-erlitou-culture] By about 1450 to 1300 BC the palaces were abandoned, with no sign of war, and only a village remained.[^wikipedia-erlitou-culture]"
+        "The city grew to about 300 hectares, with some 11,000 people, and later reached perhaps 24,000.[^wikipedia-erlitou-culture] A palace district was walled with rammed earth, and its largest palace covered about 9,600 m².[^wikipedia-erlitou-culture] Tracks near the palace are the earliest wheeled wagons known in China.[^wikipedia-erlitou-culture][^wikipedia-erlitou-culture] By about 1450 to 1300 BC the palaces were abandoned, with no sign of war, and only a village remained.[^wikipedia-erlitou-culture]"
       ],
       "gifts": [
-        "Erlitou was the first culture in China to make bronze on a large scale.[^wikipedia-erlitou-culture][^smithsonian-bronze-age-casting] Its foundries cast wine cups called jue, the earliest known ding cauldrons, bells and weapons, along with objects inlaid with turquoise.[^wikipedia-erlitou-culture] The Shang later built on these skills.[^smithsonian-bronze-age-casting]"
+        "Erlitou was the first culture in China to make bronze on a large scale.[^wikipedia-erlitou-culture][^smithsonian-bronze-age-casting] Its foundries cast wine cups called jue, the earliest known ding cauldrons, bells and weapons, along with objects inlaid with turquoise.[^wikipedia-erlitou-culture] Bronze casting in northern China reached a high point from about 1300 to 900 BC.[^smithsonian-bronze-age-casting]"
       ]
     },
     "hover": {
@@ -58,12 +59,12 @@
       "capital": [
         {
           "value": "300 ha",
-          "label": "area of the city at its height",
+          "label": "area of the city in its second phase",
           "source": "wikipedia-erlitou-culture"
         },
         {
           "value": "24,000",
-          "label": "estimated people at the peak",
+          "label": "estimated people at the peak, third phase",
           "source": "wikipedia-erlitou-culture"
         }
       ]
@@ -71,7 +72,7 @@
     "callouts": {
       "period": {
         "kind": "in-dispute",
-        "text": "Was Erlitou the Xia? Many Chinese archaeologists say yes, and a government dating project assigned the site to the Xia. Some Western scholars call this premature: no writing from the time names the Xia, and the dynasty's existence remains unproven. Others have argued Erlitou was an early Shang capital.[^wikipedia-erlitou-culture][^wikipedia-xia-dynasty][^asian-art-museum-shang-dynasty]"
+        "text": "Was Erlitou the Xia? Many Chinese archaeologists say yes, and a government-commissioned dating project assigned the site to the Xia. Some Western scholars call this premature: no writing from the time names the Xia. Others have argued Erlitou was an early Shang site.[^wikipedia-erlitou-culture][^wikipedia-erlitou-culture][^wikipedia-xia-dynasty][^asian-art-museum-shang-dynasty]"
       }
     },
     "figures": {
