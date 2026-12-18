@@ -12,7 +12,7 @@
   "summary": "Paul's word for what holds back the man of lawlessness. In Greek it is the katechon, and no one is sure what Paul meant.",
   "body": [
     "Paul tells the Thessalonians, “you know what is now restraining him” (2 Thessalonians 2:6). The Greek word is katechon, to hold back. The King James Version says “withholdeth” and “letteth,” an old English word for hinder. Verse 6 speaks of a thing, verse 7 of a person.",
-    "Early Christians often took it as the Roman Empire and its emperor. Others say the Holy Spirit, the church or, with Calvin, the spread of the gospel. In the 1900s the legal thinker Carl Schmitt used katechon for any power that holds back chaos."
+    "Tradition applied verse 6 to the Roman Empire and verse 7 to its emperor. Others say the Holy Spirit or the church. Calvin, rejecting those, took the restraint in verse 6 to be the spread of the gospel. In the 1900s the legal thinker Carl Schmitt used katechon for the historical power that holds back the Antichrist."
   ],
   "refs": ["2Thess 2:6-7"],
   "claims": [
@@ -22,10 +22,33 @@
       "refs": ["2Thess 2:6-7"]
     },
     {
-      "text": "The katechon is neuter in 2:6 and masculine in 2:7. Common readings include the Roman Empire, government, the church and the Holy Spirit, and Carl Schmitt gave the word a political meaning.",
-      "certainty": "consensus",
+      "text": "Who or what the restrainer is has never been settled. The Greek is neuter in 2:6 and masculine in 2:7.",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "Rome and its emperor",
+          "text": "Traditionally verse 6 was applied to the Roman Empire and verse 7 to the emperor.",
+          "sources": ["wikipedia-katechon"]
+        },
+        {
+          "label": "The Spirit or the church",
+          "text": "Some hold the restrainer is the Holy Spirit or the church.",
+          "sources": ["wikipedia-katechon"]
+        },
+        {
+          "label": "The spread of the gospel",
+          "text": "Calvin rejects the Spirit and Rome readings and takes the restraint to be the gospel spreading before the man of sin is revealed.",
+          "sources": ["calvin-biblehub-2-thessalonians-2"]
+        }
+      ],
       "sources": ["wikipedia-katechon", "calvin-biblehub-2-thessalonians-2"]
+    },
+    {
+      "text": "Carl Schmitt presented the katechon as the historical power that holds back the Antichrist.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-katechon"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

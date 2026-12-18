@@ -5,7 +5,7 @@
   "forms": ["refiners", "refine", "refined", "refining", "refiner’s fire"],
   "summary": "A worker who melts metal in a hot fire to separate the pure silver or gold from everything mixed in with it.",
   "body": [
-    "Silver in the ancient world came mostly from lead ore. The refiner melted the metal in a very hot fire with air blowing across it. The lead and other base metals turned to a crust of oxide that soaked into the hearth or was skimmed off, and bright silver was left behind. The method, now called cupellation, goes back to the Early Bronze Age.",
+    "Silver in the ancient world came mostly from lead ore. The refiner melted the metal in a very hot, oxidizing fire. The lead turned to an oxide that soaked into the hearth lining, and silver was left behind. The method, now called cupellation, goes back to the Early Bronze Age.",
     "The Bible uses the refiner as a picture of God testing and cleansing his people. Proverbs says a crucible tests silver and a furnace tests gold, but the LORD tests hearts (Proverbs 17:3). Malachi says the coming Lord will sit like a refiner over the sons of Levi until they are pure (Malachi 3:2-3)."
   ],
   "refs": ["Mal 3:2-3", "Prov 17:3", "Zech 13:9"],
@@ -16,10 +16,16 @@
       "refs": ["Mal 3:3"]
     },
     {
-      "text": "Since the Early Bronze Age, silver has been separated from lead by cupellation: the metal is melted in a hot, airy fire, and the lead turns to oxide and is removed.",
+      "text": "Since the Early Bronze Age, silver has been separated from lead by cupellation: the metal is melted in a hot, oxidizing fire, and the lead turns to oxide and is removed or absorbed into the hearth.",
       "certainty": "consensus",
       "sources": ["wikipedia-cupellation"]
+    },
+    {
+      "text": "Easton notes that the refining of metals is used as an illustration in Isaiah 1:25, Jeremiah 6:29, Zechariah 13:9 and Malachi 3:2-3.",
+      "certainty": "consensus",
+      "sources": ["rrx-b-easton-refiner"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

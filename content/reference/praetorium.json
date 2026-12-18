@@ -3,23 +3,29 @@
   "kind": "word",
   "term": "Praetorium",
   "forms": [],
-  "summary": "The headquarters of a Roman governor. In Jerusalem, Roman soldiers led Jesus into the Praetorium and mocked him there.",
+  "summary": "The headquarters of a Roman governor. In Jerusalem, the governor's soldiers took Jesus into the Praetorium and gathered the whole company around him.",
   "body": [
-    "The Latin word first meant a general's tent in a Roman army camp. It came to mean a governor's official residence and headquarters. In the Gospels it is where Pontius Pilate stayed in Jerusalem, believed to be one of the palaces Herod the Great had built.",
-    "The Jewish leaders would not enter the Praetorium, so as not to become unclean before Passover (John 18:28). The soldiers led Jesus inside and gathered the whole company around him (Mark 15:16, Matthew 27:27)."
+    "The Latin word first meant a general's tent in a Roman army camp. It came to mean a governor's residence and headquarters; Easton adds that it could also mean the quarters of the emperor's guard. In the Gospels it is where Pontius Pilate stayed in Jerusalem, believed to be one of the palaces Herod the Great had built.",
+    "Those who brought Jesus there did not go in, to avoid being defiled and unable to eat the Passover (John 18:28). The governor's soldiers took Jesus inside and gathered the whole company around him (Mark 15:16, Matthew 27:27)."
   ],
   "refs": ["Mark 15:16", "Matt 27:27", "John 18:28"],
   "claims": [
     {
-      "text": "Jesus was led into the Praetorium, where the soldiers gathered. The Jewish leaders stayed outside to avoid becoming unclean before Passover.",
+      "text": "Jesus was led into the Praetorium, where the soldiers gathered the whole company. Those who brought him stayed outside to avoid being defiled before the Passover meal.",
       "certainty": "scripture",
-      "refs": ["Mark 15:16", "John 18:28"]
+      "refs": ["Mark 15:16", "Matt 27:27", "John 18:28"]
     },
     {
-      "text": "A praetorium was first a Roman general's tent, then a governor's residence. In the New Testament it is Pilate's palace, believed to be one of Herod the Great's palaces in Jerusalem.",
+      "text": "A praetorium was first a general's tent in a Roman camp, then a governor's residence and headquarters.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-praetorium", "rrx-b-easton-praetorium"]
+    },
+    {
+      "text": "The Praetorium where Pilate held Jesus is believed to have been in one of the palaces Herod the Great built in Jerusalem; Wikipedia does not weigh other proposed sites.",
       "certainty": "consensus",
       "sources": ["wikipedia-praetorium"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

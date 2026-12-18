@@ -8,10 +8,10 @@
     "cheirographon",
     "the debt ascribed to us"
   ],
-  "summary": "A handwritten note of what someone owes. Colossians 2:14 says God canceled ours by nailing it to the cross.",
+  "summary": "A handwritten charge or bond. Colossians 2:14 says God canceled the debt ascribed to us by nailing it to the cross.",
   "body": [
-    "The Greek word cheirographon means something written by hand. In daily life it was the kind of note a borrower signed to admit a debt, much like an IOU. The King James Version calls it “the handwriting of ordinances.”",
-    "Colossians 2:14 pictures the charges against us as such a note. God did not just cross it out, Paul says, but took it away and nailed it to the cross. John Chrysostom said Christ did not merely scratch the bond out but tore it apart."
+    "The Greek word cheirographon is a handwritten document. Paul uses it for “the debt ascribed to us in the decrees that stood against us.” The King James Version calls it “the handwriting of ordinances.”",
+    "Colossians 2:14 says God canceled it, took it away and nailed it to the cross. Readers have understood the note differently. Easton takes it to be the law’s condemnation. John Chrysostom thought Christ did not merely scratch the bond out but tore it apart on the cross, and he took it to be the bond the devil held."
   ],
   "refs": ["Col 2:13-14"],
   "claims": [
@@ -21,10 +21,28 @@
       "refs": ["Col 2:14"]
     },
     {
-      "text": "John Chrysostom said Christ did not merely scratch out the handwriting but tore it in pieces by nailing it to his cross.",
-      "certainty": "consensus",
+      "text": "John Chrysostom said God did not merely scratch the bond out but wiped it out and tore it in two by nailing it to the cross.",
+      "certainty": "tradition",
       "sources": ["chrysostom-homily-6-colossians"]
+    },
+    {
+      "text": "What the note stands for is read differently.",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "The law’s condemnation",
+          "text": "Easton reads “blotting out the handwriting” as the gospel removing the law’s condemnation for our sins.",
+          "sources": ["rrx-b-easton-handwriting"]
+        },
+        {
+          "label": "Several bonds",
+          "text": "Chrysostom offers three readings: Israel’s promise to Moses, the obedience we owe God, or God’s word to Adam that the devil held. He favours the last.",
+          "sources": ["chrysostom-homily-6-colossians"]
+        }
+      ],
+      "sources": ["rrx-b-easton-handwriting", "chrysostom-homily-6-colossians"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
