@@ -3,11 +3,10 @@
   "kind": "custom",
   "term": "paper and ink",
   "forms": ["pen and ink"],
-  "summary": "Today, paper is made from wood pulp. In the letters of John it meant a sheet of papyrus, made from a reed, written on with soot ink.",
+  "summary": "In the letters of John, “paper” was papyrus, made from a Nile plant. Early inks were made from soot.",
   "body": [
-    "Papyrus was made from the stem of a tall reed that grew along the Nile. Thin strips of its inner pith were laid side by side, a second layer was laid across them, and the two were pressed and hammered into one sheet. Sheets could be glued end to end into a scroll.",
-    "The oldest inks were made from soot, a black powder easily gathered from a fire, mixed with gum and water. A writer dipped a cut reed pen into it. 3 John speaks of “pen and ink” in the same way.",
-    "Think of a single sheet of heavy paper and a fountain pen. A letter as short as 2 or 3 John would fit on one sheet."
+    "Papyrus came from the pith of a tall wetland plant that grew along the Nile, a sedge that is often called a reed. The pith was cut lengthwise into thin strips, laid side by side, and a second layer was laid across them. While still moist the two layers were hammered into one sheet. Sheets could be glued end to end into a roll.",
+    "The earliest inks are believed to have been made from lampblack, a kind of soot that is easy to gather from a fire, mixed with a binder such as gum. Second John speaks of “paper and ink” (2 John 12) and Third John of “pen and ink” (3 John 13)."
   ],
   "refs": ["2John 1:12", "3John 1:13", "Jer 36:18"],
   "claims": [
@@ -17,9 +16,9 @@
       "refs": ["2John 1:12", "3John 1:13-14"]
     },
     {
-      "text": "Papyrus was made from strips of the pith of the papyrus plant, laid in two layers at right angles and pressed together into a sheet.",
+      "text": "Papyrus was made from strips of the pith of the papyrus plant, laid in two layers at right angles and hammered together into a sheet. Easton (old) calls the plant a kind of bulrush.",
       "certainty": "consensus",
-      "sources": ["wikipedia-papyrus"]
+      "sources": ["wikipedia-papyrus", "rrx-a-easton-paper"]
     },
     {
       "text": "The earliest inks are believed to have been made with lampblack, a kind of soot.",
@@ -27,5 +26,6 @@
       "sources": ["wikipedia-ink"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

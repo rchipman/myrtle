@@ -5,8 +5,8 @@
   "forms": ["parchment"],
   "summary": "Writing sheets made from animal skin. Paul asks Timothy to bring his scrolls, “especially the parchments.”",
   "body": [
-    "Parchment is made from the skin of a sheep, goat or calf, scraped, stretched and dried until it is thin and smooth. It lasted longer than papyrus, which was made from reeds and could be written on both sides.",
-    "The Greek word in 2 Timothy 4:13 is membrana, borrowed from Latin, and it appears nowhere else in the New Testament. Nobody knows what Paul's parchments held. Guesses include copies of the Scriptures, his own notes, or blank sheets. By the 300s, great Bibles such as Codex Sinaiticus were written on parchment."
+    "Parchment is a writing surface made from prepared animal skin. Codex Sinaiticus, for example, was made from calf and sheep skins. An old Bible dictionary says the name comes from Pergamum, where the process was first carried out.",
+    "The Greek word in 2 Timothy 4:13 is membrana, borrowed from Latin, and it appears nowhere else in the New Testament. Paul does not say what the parchments held or why he wanted them. Codex Sinaiticus, dated to about the mid-300s, is written on parchment."
   ],
   "refs": ["2Tim 4:13"],
   "claims": [
@@ -16,15 +16,16 @@
       "refs": ["2Tim 4:13"]
     },
     {
-      "text": "The Greek word membrana is of Latin origin and means a written sheepskin, a parchment.",
+      "text": "The Greek word membrana is of Latin origin and means a written sheepskin, a parchment. Easton (old) says parchment is named from Pergamum.",
       "certainty": "consensus",
-      "sources": ["biblehub-strongs-3200"]
+      "sources": ["biblehub-strongs-3200", "rrx-a-easton-parchment"]
     },
     {
-      "text": "Codex Sinaiticus, from the 300s, is written on parchment.",
+      "text": "Codex Sinaiticus, dated to about the mid-300s, is written on parchment of calf and sheep skins.",
       "certainty": "consensus",
       "sources": ["wikipedia-codex-sinaiticus"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

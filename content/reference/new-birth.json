@@ -5,9 +5,9 @@
   "forms": ["washing of new birth", "regeneration"],
   "summary": "Palingenesia, “birth again.” Titus 3:5 uses it for God making a person new. Older Bibles say “regeneration.”",
   "body": [
-    "The Greek word palingenesia joins “again” and “birth.” It appears only twice in the New Testament. In Matthew 19:28 it means the renewal of the whole world. In Titus 3:5 it means God giving a person new life.",
-    "The King James Version calls it “the washing of regeneration,” and theologians still speak of regeneration. Churches differ on how it happens: Catholic, Orthodox and Lutheran teaching link it to baptism, while Reformed and many evangelical churches call baptism its outward sign.",
-    "Today people say “born again” for the same idea, from Jesus' words to Nicodemus in John 3, though John uses a different Greek phrase."
+    "The Greek word palingenesia joins “again” and “birth.” It appears only twice in the New Testament. In Matthew 19:28 it means the renewal of all things. In Titus 3:5 it means God giving a person new life.",
+    "The King James Version calls it “the washing of regeneration,” and theologians still speak of regeneration. Churches differ on how it happens: Catholic, Orthodox and Lutheran teaching link it to baptism, while Reformed, Methodist and Baptist churches call baptism a sign of it.",
+    "Today people say “born again” for a similar idea, from Jesus' words to Nicodemus (John 3:3)."
   ],
   "refs": ["Titus 3:5", "Matt 19:28", "John 3:3"],
   "claims": [
@@ -17,12 +17,15 @@
       "refs": ["Titus 3:5"]
     },
     {
-      "text": "The noun palingenesia appears in the New Testament only in Matthew 19:28 and Titus 3:5.",
+      "text": "The noun palingenesia appears in the New Testament only in Matthew 19:28 and Titus 3:5. Trench (old) reads Titus as the single soul and Matthew as the whole redeemed creation.",
       "certainty": "consensus",
-      "sources": ["wikipedia-regeneration-theology"]
+      "sources": [
+        "wikipedia-regeneration-theology",
+        "rrx-a-trench-regeneration"
+      ]
     },
     {
-      "text": "Lutheran and Catholic teaching link regeneration to baptism, while Reformed teaching calls baptism an outward sign of God's inward work.",
+      "text": "Catholic, Orthodox and Lutheran teaching link regeneration to baptism, while Reformed, Methodist and Baptist teaching call baptism a sign of it.",
       "certainty": "consensus",
       "sources": [
         "wikipedia-regeneration-theology",
@@ -30,5 +33,6 @@
       ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

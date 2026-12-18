@@ -4,7 +4,7 @@
   "placeholder": "artifact-altar",
   "term": "sacrifice",
   "forms": ["sacrifices", "sacrificed", "sacrificing", "Sacrifice"],
-  "summary": "Something given up to God, often an animal killed and burned on an altar. The New Testament uses it for Jesus' death and for a life given to God.",
+  "summary": "Something given up to God, often an animal killed on an altar. The New Testament uses it for Jesus’ death and a life given to God.",
   "body": [
     "A sacrifice is something offered to God, most often an animal killed and burned on an altar, or grain, wine or oil. God tests Abraham by asking him to sacrifice his son Isaac, and then provides a ram instead (Genesis 22).",
     "The New Testament takes up the word. Paul calls Jesus “an atoning sacrifice” (Romans 3:25) and urges believers to offer their bodies “as living sacrifices” (Romans 12:1). A scribe agrees with Jesus that loving God and neighbour matter more than all sacrifices (Mark 12:33)."
@@ -20,7 +20,18 @@
       "text": "Paul calls Jesus an atoning sacrifice and urges believers to be living sacrifices.",
       "certainty": "scripture",
       "refs": ["Rom 3:25", "Rom 12:1"]
+    },
+    {
+      "text": "A scribe agrees that loving God and neighbour is more important than all burnt offerings and sacrifices.",
+      "certainty": "scripture",
+      "refs": ["Mark 12:33"]
+    },
+    {
+      "text": "Easton divides Israel's sacrifices into bloody offerings (burnt, peace, sin and trespass offerings) and bloodless ones (firstfruits, grain and drink offerings, incense), and reads them in light of Hebrews as pointing ahead to Christ.",
+      "certainty": "consensus",
+      "sources": ["rrx-b-easton-sacrifice"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

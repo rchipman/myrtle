@@ -4,23 +4,29 @@
   "placeholder": "man",
   "term": "Nazirite",
   "forms": ["Nazirites"],
-  "summary": "Someone who made a special vow to belong to God for a time: no wine or grapes, no haircut, no touching the dead. Not the same as a Nazarene.",
+  "summary": "A person under a special vow to God: no grape products, no haircut, no contact with the dead. Not the same as a Nazarene.",
   "body": [
-    "Any man or woman could take the vow (Numbers 6:2). For as long as it lasted they drank no wine and ate nothing from the grapevine, let their hair grow, and stayed away from dead bodies, even a parent’s. At the end they shaved their head at the tent of meeting and burned the hair under the peace offering (Numbers 6:18).",
-    "The word comes from the Hebrew nazir, “set apart.” Samson and Samuel were given to God by their mothers before birth, and are often counted as Nazirites for life. It sounds like “Nazarene,” someone from Nazareth, as Jesus was, but the two words are not the same."
+    "Any man or woman could take the vow (Numbers 6:2). For as long as it lasted they ate nothing from the grapevine, let their hair grow, and stayed away from dead bodies, even a parent's (Numbers 6:3-7). At the end they shaved their head at the entrance to the Tent of Meeting and put the hair on the fire under the peace offering (Numbers 6:18).",
+    "The word comes from Hebrew nazir, “separated” or “consecrated.” Samson was to be a Nazirite from the womb (Judges 13:5), and Hannah vowed that no razor would touch Samuel's head (1 Samuel 1:11). Later writers call both lifelong Nazirites. The word sounds like “Nazarene,” someone from Nazareth, as Jesus was, but the two are not the same."
   ],
-  "refs": ["Num 6:1-21"],
+  "refs": ["Num 6:1-21", "Judg 13:5", "1Sam 1:11"],
   "claims": [
     {
-      "text": "A man or woman could make a special vow, the vow of a Nazirite, to be set apart to the LORD.",
+      "text": "A man or woman could make a special vow, the vow of a Nazirite, to be set apart to the LORD. The vow ended with shaving the head and burning the hair under the peace offering.",
       "certainty": "scripture",
-      "refs": ["Num 6:2"]
+      "refs": ["Num 6:2", "Num 6:18"]
     },
     {
-      "text": "At the end of a Nazirite vow the hair was shaved and burned with the offering; Samson and Samuel are the best-known lifelong Nazirites.",
+      "text": "Samson was to be a Nazirite from the womb, and Hannah vowed that no razor would touch Samuel's head.",
+      "certainty": "scripture",
+      "refs": ["Judg 13:5", "1Sam 1:11"]
+    },
+    {
+      "text": "Nazir means separated or dedicated. Samson and Samuel are often called lifelong Nazirites, unlike the temporary vow in Numbers 6.",
       "certainty": "consensus",
-      "sources": ["wikipedia-nazirite"]
+      "sources": ["wikipedia-nazirite", "rrx-a-enc-nazirite"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

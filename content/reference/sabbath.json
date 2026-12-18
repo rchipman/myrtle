@@ -3,10 +3,10 @@
   "kind": "word",
   "term": "Sabbath",
   "forms": ["Sabbaths", "sabbath"],
-  "summary": "The seventh day, set apart for rest from work and kept holy to God. Jesus says “the Sabbath was made for man, not man for the Sabbath.”",
+  "summary": "The seventh day, set apart for rest and kept holy to God. Jesus says “the Sabbath was made for man, not man for the Sabbath.”",
   "body": [
-    "The Sabbath is the seventh day of the week (from Friday sunset to Saturday sunset), when Israel stopped all work and kept the day holy. The commandment ties it to creation, when God rested on the seventh day (Exodus 20:8-11; Genesis 2:2-3).",
-    "In Mark, Jesus is challenged for healing and for letting his disciples pick grain on the Sabbath. He answers, “The Sabbath was made for man, not man for the Sabbath” (Mark 2:27)."
+    "The Sabbath is the seventh day of the week, which Judaism reckons from Friday sunset to Saturday sunset. Israel stopped all work and kept the day holy. The commandment ties it to creation, when God rested on the seventh day (Exodus 20:8-11; Genesis 2:2-3).",
+    "In Mark, Jesus is challenged for healing and for letting his disciples pick grain on the Sabbath. He answers, “The Sabbath was made for man, not man for the Sabbath” (Mark 2:27). Most Christians now keep Sunday as a day of rest and worship, and some keep the seventh day."
   ],
   "refs": ["Gen 2:2-3", "Exod 20:8-11", "Mark 2:23-28", "Col 2:16-17"],
   "claims": [
@@ -21,10 +21,11 @@
       "refs": ["Mark 2:27"]
     },
     {
-      "text": "The Sabbath is a day set aside for rest and worship in the Abrahamic religions.",
+      "text": "The Sabbath is a day set aside for rest and worship in the Abrahamic religions. Judaism reckons it from Friday sunset to Saturday sunset; Eastern Christianity keeps the seventh day, while most Western Christians keep Sunday.",
       "certainty": "consensus",
-      "sources": ["wikipedia-sabbath"]
+      "sources": ["wikipedia-sabbath", "rrx-b-easton-sabbath"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

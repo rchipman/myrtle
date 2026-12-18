@@ -6,8 +6,8 @@
   "forms": ["railing around your roof"],
   "summary": "A low wall around a flat roof. Deuteronomy made it the builder's duty, so no one would fall from a roof that people lived on.",
   "body": [
-    "Houses in ancient Israel had flat roofs, and people used them. Rahab dried flax on hers, Saul slept on Samuel's, David walked on the palace roof, and Peter went up on a roof to pray. Friends even dug through a roof to lower a man down to Jesus.",
-    "Because the roof was living space, a fall was a real danger. The law puts the blame on the owner who leaves it open: build a railing, and you keep bloodguilt off your house. Jewish law later drew from it a wider duty to remove hazards from one's property."
+    "Roofs in ancient Israel were used as living space. Rahab hid the spies among flax on hers, Samuel spoke with Saul on a roof, David walked on the palace roof, and Peter went up on a roof to pray. Friends even opened a roof to lower a man down to Jesus.",
+    "Because the roof was in use, a fall was a real danger. The law puts the blame on the owner who leaves it open: build a railing, and you keep bloodguilt off your house. Maimonides later drew from the same verse a wider duty to remove any hazard that could endanger life, such as an uncovered well."
   ],
   "refs": [
     "Deut 22:8",
@@ -24,10 +24,21 @@
       "refs": ["Deut 22:8"]
     },
     {
-      "text": "Roofs were used as living space: Rahab hid the spies among flax on her roof, and Peter went up on a roof to pray.",
+      "text": "Roofs were used as living space: Rahab hid the spies among flax on her roof, Samuel spoke with Saul on a roof, David walked on one, and Peter went up on a roof to pray.",
       "certainty": "scripture",
-      "refs": ["Josh 2:6", "Acts 10:9"]
+      "refs": ["Josh 2:6", "1 Sam 9:25-26", "2 Sam 11:2", "Acts 10:9"]
+    },
+    {
+      "text": "Ancient Near Eastern houses typically had flat roofs that served as extra living space.",
+      "certainty": "consensus",
+      "sources": ["rrx-b-topical-housetop"]
+    },
+    {
+      "text": "Maimonides rules that the roof-railing law extends to any place where a person could fall and die, such as an uncovered well, and commands removing any such hazard.",
+      "certainty": "tradition",
+      "sources": ["rrx-b-maimonides-murderer-11-4"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

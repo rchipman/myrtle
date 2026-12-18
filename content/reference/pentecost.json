@@ -6,8 +6,8 @@
   "forms": [],
   "summary": "The harvest festival fifty days after Passover, called the Feast of Weeks. At the Pentecost after Jesus rose, the Holy Spirit came on his followers.",
   "body": [
-    "Pentecost is Greek for fiftieth. It is the Greek name for the Feast of Weeks, or Shavuot. This harvest feast came fifty days after Passover (Leviticus 23:15-16). Jews still read the book of Ruth at it.",
-    "Jesus' followers were together in Jerusalem at the next Pentecost after he rose. The Holy Spirit came on them. Visitors from many nations heard them speak in their own languages (Acts 2:1-11)."
+    "Pentecost is Greek for “fiftieth.” Hellenistic Jews used it for the Feast of Weeks, or Shavuot, which came seven weeks, fifty days, after the offering of the first sheaf at Passover (Leviticus 23:15-16). It marked the wheat harvest. In traditional synagogues the book of Ruth is read at it.",
+    "Jesus' followers were together in Jerusalem at the next Pentecost after he rose. The Holy Spirit came on them, and visitors from many nations each heard them in their own language (Acts 2:1-11)."
   ],
   "refs": ["Lev 23:15-16", "Acts 2:1-11"],
   "claims": [
@@ -17,15 +17,20 @@
       "refs": ["Lev 23:15-16", "Acts 2:1-11"]
     },
     {
-      "text": "Shavuot is one of the three pilgrimage festivals, and Christian Pentecost remembers the Spirit's coming during the Feast of Weeks.",
+      "text": "Pentecost is Greek for fiftieth. Shavuot is a harvest festival and one of the three pilgrimage festivals, and Christian Pentecost remembers the Spirit's coming during the Feast of Weeks.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shavuot", "wikipedia-pentecost"]
+      "sources": [
+        "wikipedia-shavuot",
+        "wikipedia-pentecost",
+        "rrx-a-enc-shavuot"
+      ]
     },
     {
-      "text": "Jews read the book of Ruth at Shavuot, the Feast of Weeks.",
+      "text": "In traditional synagogues the book of Ruth is read at Shavuot.",
       "certainty": "consensus",
-      "sources": ["mjl-ruth-shavuot"]
+      "sources": ["mjl-ruth-shavuot", "rrx-a-enc-shavuot"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

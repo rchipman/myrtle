@@ -5,10 +5,10 @@
   "forms": ["oxgoads", "goad", "goads"],
   "summary": "A long stick with a pointed end for driving oxen at the plow. Shamgar fought the Philistines with one.",
   "body": [
-    "A goad was a farmer's tool: a long stick with a sharp point, used to prod oxen pulling a plow or cart. Today a cattle prod does the same job. Shamgar used one to strike down six hundred Philistines (Judges 3:31).",
-    "Before Israel could work iron, farmers went to the Philistines to sharpen their goads and plow points (1 Samuel 13:21). The risen Jesus tells Paul that it is hard for him to kick against the goads, like an ox fighting the stick that steers it (Acts 26:14)."
+    "A goad was a farmer's tool: a long stick with a sharp point, used to guide oxen pulling a plow or cart. Today a cattle prod does the same job. Shamgar struck down six hundred Philistines with one (Judges 3:31).",
+    "In Saul's day no blacksmith could be found in Israel, so farmers went down to the Philistines to sharpen their tools, and the price for repointing an oxgoad was a third of a shekel (1 Samuel 13:19-21). The risen Jesus tells Paul it is hard for him to kick against the goads, a picture of an ox kicking back at the stick that steers it (Acts 26:14)."
   ],
-  "refs": ["Judg 3:31", "1Sam 13:21", "Acts 26:14"],
+  "refs": ["Judg 3:31", "1Sam 13:19-21", "Acts 26:14"],
   "claims": [
     {
       "text": "Shamgar struck down six hundred Philistines with an oxgoad.",
@@ -16,10 +16,11 @@
       "refs": ["Judg 3:31"]
     },
     {
-      "text": "A goad is a pointed stick for driving livestock, especially oxen pulling a plow.",
+      "text": "A goad is a pointed stick for guiding livestock, especially oxen pulling a plow.",
       "certainty": "consensus",
-      "sources": ["wikipedia-goad"]
+      "sources": ["wikipedia-goad", "rrx-a-easton-goad"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
