@@ -12,7 +12,7 @@
     "translit": "Sukkot"
   },
   "placeholder": "place-camp",
-  "summary": "Israel's first camp after leaving Rameses, in the eastern delta of Egypt. Not the Succoth east of the Jordan where Jacob built shelters.",
+  "summary": "Israel's first camp after leaving Rameses in Egypt, site uncertain. Not the Succoth east of the Jordan where Jacob built shelters.",
   "claims": [
     {
       "text": "Israel traveled from Rameses to Succoth and baked unleavened cakes there.",
@@ -20,9 +20,25 @@
       "refs": ["Exod 12:37-39"]
     },
     {
-      "text": "Where Succoth was is not known for certain; the map shows one proposed site.",
-      "certainty": "tradition",
-      "sources": ["openbible-geocoding"]
+      "text": "Where Succoth was is not known for certain; the map shows Tell el-Maskhuta, one proposed site.",
+      "certainty": "debated",
+      "sources": [
+        "openbible-geocoding",
+        "wikipedia-pithom",
+        "ellicott-exodus-12"
+      ],
+      "positions": [
+        {
+          "label": "Tell el-Maskhuta",
+          "text": "Many link Succoth with Tjeku, which some, including recent Italian excavators, place at Tell el-Maskhuta in the Wadi Tumilat.",
+          "sources": ["wikipedia-pithom", "cambridge-bible-exodus-12"]
+        },
+        {
+          "label": "Near Tel Dafneh",
+          "text": "Ellicott, following Brugsch, looked for it near Tel Dafneh, about fifteen miles southeast of Tanis.",
+          "sources": ["ellicott-exodus-12"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -44,11 +60,12 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Succoth was Israel's first camp after setting out from Rameses, in the eastern delta of Egypt (Exodus 12:37; Numbers 33:5). The name probably means “booths” or “tents.”[^ellicott-exodus-12] Many link it with Tjeku, called Thke in Egyptian texts, a town and district around Tell el-Maskhuta in the Wadi Tumilat, but this is not certain.[^cambridge-bible-exodus-12][^wikipedia-pithom] It is not the Succoth east of the Jordan where Jacob built shelters for his livestock (Genesis 33:17)."
+        "Succoth was Israel's first camp after setting out from Rameses, in Egypt (Exodus 12:37; Numbers 33:5). The name probably means “booths” or “tents,” and Cambridge Bible takes it from the Egyptian Thke, “Booths.”[^ellicott-exodus-12] Many link it with Tjeku, called Thke in Egyptian texts, a town and district around Tell el-Maskhuta in the Wadi Tumilat, but this is not certain.[^cambridge-bible-exodus-12][^wikipedia-pithom] It is not the Succoth east of the Jordan where Jacob built shelters for his livestock (Genesis 33:17)."
       ],
       "today": [
         "No ruin is known to be Succoth. The map shows Tell el-Maskhuta, a mound at the eastern end of the Wadi Tumilat, southwest of Ismailia in Egypt.[^wikipedia-pithom]"
@@ -58,7 +75,7 @@
         "From Succoth Israel went on to Etham, “on the edge of the wilderness” (Exodus 13:20; Numbers 33:6). God did not lead them by the road through Philistine land, though it was shorter (Exodus 13:17)."
       ],
       "rulers": [
-        "Succoth lay inside Egypt, under Pharaoh, in the region Naville placed in the 8th nome, or province, of Lower Egypt.[^wikipedia-pithom] Driver, in the Cambridge Bible, thinks Thke named both the nome's capital, Pithom, and the land around it.[^cambridge-bible-exodus-12] Greek and Roman writers knew a large city called Heroöpolis here, capital of the 8th nome, near where the canal from the Nile to the Red Sea began.[^wikipedia-pithom]"
+        "Succoth lay inside Egypt, under Pharaoh, in the region Naville placed in the 8th nome, or province, of Lower Egypt.[^wikipedia-pithom] The Cambridge Bible notes that inscriptions at Tell el-Maskhuta, which it treats as Pithom, mention Thke.[^cambridge-bible-exodus-12] Greek and Roman writers knew a city called Heroöpolis, capital of the 8th nome.[^wikipedia-pithom]"
       ],
       "history": [
         "In 1883 Édouard Naville said Tell el-Maskhuta was Pithom, one of the store cities Israel built (Exodus 1:11). Flinders Petrie agreed.[^wikipedia-pithom] Driver notes that the scholar Dillmann had already reasoned out this location for Succoth before Naville's finds.[^cambridge-bible-exodus-12]",
@@ -70,11 +87,11 @@
         "Moses carried the bones of Joseph with them, keeping the oath Joseph had made Israel swear (Exodus 13:19). “They set out from Succoth and camped at Etham on the edge of the wilderness” (Exodus 13:20)."
       ],
       "people": [
-        "The text does not say who the “mixed multitude” were. Driver suggests Egyptians who had married Israelites, other Semites living in Egypt, or forced labourers; Ellicott suggests Egyptians moved by the plagues, or runaway servants.[^cambridge-bible-exodus-12][^ellicott-exodus-12] The same kind of group appears later grumbling in the wilderness (Numbers 11:4).[^ellicott-exodus-12]"
+        "The text does not say who the “mixed multitude” were. The Cambridge Bible suggests Egyptians who had married into Israelite families, other Semites, or prisoners of war who had done forced labor; Ellicott suggests Egyptians moved by the miracles, or foreigners held in servitude.[^cambridge-bible-exodus-12][^ellicott-exodus-12] The same kind of group appears later grumbling in the wilderness (Numbers 11:4).[^ellicott-exodus-12]"
       ],
       "archaeology": [
         "The University of Toronto's Wadi Tumilat Project, led by John S. Holladay Jr., dug at Tell el-Maskhuta for five seasons between 1978 and 1985.[^wikipedia-pithom] Finds there include granite statues of Ramesses II, two inscriptions naming Pr-Itm, the temple of Atum, storehouses, and bricks made without straw.[^wikipedia-pithom] Inscriptions at the site also name Thke.[^cambridge-bible-exodus-12]",
-        "The digs found a settlement of the 1700s and 1600s BC, linked with the Hyksos, then a long gap until the site was rebuilt late in the 600s BC, perhaps by Pharaoh Necho II for his unfinished canal to the Gulf of Suez.[^wikipedia-pithom] That gap is one reason scholars disagree over what the site was called in the time of the Exodus."
+        "The digs found a settlement of the 1700s and 1600s BC, then a long gap until the site was rebuilt late in the 600s BC, perhaps by Pharaoh Necho II for his unfinished canal to the Gulf of Suez.[^wikipedia-pithom]"
       ]
     },
     "hover": {
@@ -116,11 +133,11 @@
     "callouts": {
       "events": {
         "kind": "in-dispute",
-        "text": "How many left Egypt? Ellicott takes the 600,000 men as a round figure and reckons the whole nation at over two million. Driver, in the Cambridge Bible, finds such numbers too large for Goshen or the Sinai and thinks tradition enlarged them. He rejects Petrie's idea that the word for “thousand” here means “family.”[^ellicott-exodus-12][^cambridge-bible-exodus-12]"
+        "text": "How many left Egypt? Ellicott takes the 600,000 men as a round figure and reckons the whole nation at over two million. The Cambridge Bible calls the figure incredible, since two million people could not fit Goshen or the Sinai, and thinks Petrie's idea that the word for “thousand” here means “family” improbable.[^ellicott-exodus-12][^cambridge-bible-exodus-12]"
       },
       "archaeology": {
         "kind": "did-you-know",
-        "text": "Pithom means “House of Atum.” Inscriptions naming a temple of Atum turn up at both Tell el-Maskhuta and Tell er-Retaba, about eight miles apart. Some scholars think the name moved with the temple from one site to the other.[^wikipedia-pithom]"
+        "text": "Pithom means “House of Atum.” Inscriptions naming Pr-Itm turn up at Tell el-Maskhuta, and Tell er-Retaba lies about eight miles west. Some scholars think the name moved with the temple of Atum to a new location.[^wikipedia-pithom]"
       }
     }
   }

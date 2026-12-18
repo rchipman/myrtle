@@ -11,17 +11,31 @@
     "translit": "Tsemarayim"
   },
   "placeholder": "place-mountain",
-  "summary": "A hill in the hill country of Ephraim, and a town of Benjamin. King Abijah stood on Mount Zemaraim to call out to Jeroboam's army.",
+  "summary": "A hill in the hill country of Ephraim where King Abijah called out to Jeroboam's army. A town of Benjamin has the same name.",
   "claims": [
     {
       "text": "Abijah stood on Mount Zemaraim in the hill country of Ephraim and spoke to Jeroboam and all Israel.",
       "certainty": "scripture",
-      "refs": ["2Chr 13:4"]
+      "refs": ["2Chr 13:4"],
+      "sources": ["rpb-easton-zemaraim"]
     },
     {
-      "text": "Zemaraim is also listed among the towns of Benjamin.",
-      "certainty": "scripture",
-      "refs": ["Josh 18:22"]
+      "text": "A town called Zemaraim is also listed among the towns of Benjamin. Whether it is the same place as the mountain is not settled.",
+      "certainty": "debated",
+      "refs": ["Josh 18:22"],
+      "sources": ["rpb-easton-zemaraim"],
+      "positions": [
+        {
+          "label": "Same area",
+          "text": "Both are in the hill country north of Jerusalem, so the names may point to one place.",
+          "sources": ["rpb-easton-zemaraim"]
+        },
+        {
+          "label": "Different places",
+          "text": "Easton's old dictionary ties the town of Benjamin to the ruins of es-Sumrah, north of Jericho, and treats the mountain in Ephraim as a separate entry.",
+          "sources": ["rpb-easton-zemaraim"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -31,8 +45,9 @@
   "location": {
     "lat": 31.90879,
     "lon": 35.2117,
-    "confidence": "likely",
+    "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

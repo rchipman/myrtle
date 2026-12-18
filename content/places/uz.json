@@ -12,7 +12,7 @@
   },
   "aliases": ["the land of Uz"],
   "placeholder": "place-desert",
-  "summary": "The land where Job lived. Lamentations places the Daughter of Edom in the land of Uz, but where it lay, in Edom or in Aram, is debated.",
+  "summary": "The land where Job lived. Whether it lay in Edom or in Aram is debated.",
   "claims": [
     {
       "text": "There was a man in the land of Uz whose name was Job.",
@@ -31,13 +31,13 @@
       "positions": [
         {
           "label": "In Edom",
-          "text": "Lamentations 4:21 ties Uz to Edom, in what is now southern Jordan.",
-          "sources": ["wikipedia-land-of-uz"]
+          "text": "Lamentations 4:21 ties Uz to Edom, in what is now southern Jordan and the Negev. Keil and Delitzsch place it near Edom and the Egyptian border.",
+          "sources": ["wikipedia-land-of-uz", "keil-delitzsch-jeremiah-25"]
         },
         {
           "label": "In Aram",
-          "text": "Genesis names Uz as a son of Aram, and Rashi and a Dead Sea scroll place Uz in Aram, to the north.",
-          "sources": ["wikipedia-land-of-uz"]
+          "text": "Genesis names Uz as a son of Aram. Rashi places Uz in Aram, the Dead Sea War Scroll puts it beyond the Euphrates, and the Cambridge commentary calls it an Aramaean tribe east or northeast of Edom. Some suggest there were two places called Uz.",
+          "sources": ["wikipedia-land-of-uz", "cambridge-bible-jeremiah-25"]
         }
       ]
     },
@@ -48,7 +48,7 @@
       "section": "events"
     },
     {
-      "text": "Uz is also a man's name in the family lists: a son of Aram, a son of Nahor, and a Horite son of Dishan.",
+      "text": "Uz is also a man's name in the family lists: a son of Aram, the firstborn of Nahor, and a Horite son of Dishan.",
       "certainty": "scripture",
       "refs": ["Gen 10:23", "Gen 22:21", "Gen 36:28"],
       "section": "peoples"
@@ -61,12 +61,12 @@
       "positions": [
         {
           "label": "A real land",
-          "text": "Lamentations and Jeremiah speak of Uz as a real land with its own kings, and an Assyrian treaty may name a land of Usî in Syria.",
+          "text": "Lamentations and Jeremiah speak of Uz as a real land with its own kings, and a copy of Esarhaddon's treaty found at Tell Tayinat may name a land of Usî in Syria.",
           "sources": ["wikipedia-land-of-uz"]
         },
         {
           "label": "A story setting",
-          "text": "Some scholars think the writer chose or invented Uz for the tale, perhaps for a name that may mean “counsel”. One rabbi in the Talmud even held that Job never existed.",
+          "text": "Some scholars think the writer chose or invented Uz for the tale, perhaps for a name that may mean “counsel”. One teacher in the Talmud even held that Job never existed and the story was a fable, though others held that he did.",
           "sources": ["wikipedia-land-of-uz", "je-job"]
         }
       ]
@@ -94,18 +94,19 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
       "short": [
-        "Uz is the land where Job lived: “There was a man in the land of Uz whose name was Job” (Job 1:1). The Bible never says plainly where it was. Lamentations links it to Edom, south and east of the Dead Sea, while the family lists tie the name to Aram, to the north, and scholars still debate which is right.[^wikipedia-land-of-uz] Some think Uz was never a place on the map at all, only the setting of a story.[^wikipedia-land-of-uz]"
+        "Uz is the land where Job lived: “There was a man in the land of Uz whose name was Job” (Job 1:1). The Bible never says plainly where it was. Lamentations links it to Edom, south of the Dead Sea, while the family lists tie the name to Aram, to the north, and scholars still debate which is right.[^wikipedia-land-of-uz] Some think Uz was never a place on the map at all, only the setting of a story.[^wikipedia-land-of-uz]"
       ],
       "today": [
-        "No one knows where Uz lay, so it has no modern home. If it was in Edom, it lies in what is now southern Jordan; the map pin here follows that guess.[^wikipedia-land-of-uz] An old tradition puts it instead in the Hauran, east of the Jordan in what is now southern Syria, where the town of al-Shaykh Saad has been linked to Job since at least the 300s AD.[^je-job][^wikipedia-job-biblical-figure]"
+        "No one knows where Uz lay, so it has no modern home. If it was in Edom, it lies in what is now southern Jordan or the Negev; the map pin here follows that guess.[^wikipedia-land-of-uz] A later tradition puts it instead in the Hauran, east of the Jordan in what is now southern Syria, where the town of al-Shaykh Saad has been linked to Job since at least the 4th century AD.[^je-job][^wikipedia-job-biblical-figure]"
       ],
       "borders": [
-        "Lamentations speaks to the “Daughter of Edom, you who dwell in the land of Uz” (Lamentations 4:21), which seems to put Uz in or beside Edom. Keil and Delitzsch read it that way, and placed Uz near Idumaea and the Egyptian border.[^keil-delitzsch-jeremiah-25]",
-        "Others look north. The Cambridge commentary calls Uz an Aramaean tribe, “apparently E. or N.E. of Edom”.[^cambridge-bible-jeremiah-25] Rashi placed Uz in Aram, and a Dead Sea scroll counts Uz among peoples “beyond the Euphrates”.[^wikipedia-land-of-uz] It may be that there were two lands called Uz, one in Edom and one in Aram.[^wikipedia-land-of-uz]"
+        "Lamentations speaks to the “Daughter of Edom, you who dwell in the land of Uz” (Lamentations 4:21), which seems to put Uz in or beside Edom. Keil and Delitzsch read it that way, and look for Uz near Idumaea and the Egyptian border.[^keil-delitzsch-jeremiah-25]",
+        "Others look north. The Cambridge commentary calls Uz an Aramaean tribe, “apparently E. or N.E. of Edom”.[^cambridge-bible-jeremiah-25] Rashi placed Uz in Aram, and the Dead Sea War Scroll puts Uz “beyond the Euphrates”.[^wikipedia-land-of-uz] Some suggest that there were two lands called Uz, one in Edom and one in Aram.[^wikipedia-land-of-uz]"
       ],
       "peoples": [
         "In the Bible, Uz is first a man's name. Genesis lists him among “the sons of Aram: Uz, Hul, Gether, and Mash” (Genesis 10:23). Another Uz is the firstborn son of Abraham's brother Nahor (Genesis 22:21), and a third is a Horite, one of “the sons of Dishan: Uz and Aran” (Genesis 36:28), from the Horites, “the descendants of Seir in the land of Edom” (Genesis 36:21).",
@@ -117,7 +118,7 @@
       ],
       "reputation": [
         "To most readers Uz is simply Job's country, somewhere out east. The book calls Job “the greatest man of all the people of the East” (Job 1:3), which places him outside Israel, among the peoples of the desert edge.",
-        "An ending added to Job in the Greek Septuagint goes further. It says Job's earlier name was Jobab, makes him a ruler of Edom, and places him “on the borders of Edom and Arabia”.[^wikipedia-job-biblical-figure] That ties him to Jobab, an early king of Edom from Bozrah (Genesis 36:33).[^wikipedia-land-of-uz]"
+        "An ending added to Job in the Greek Septuagint goes further. It says Job's earlier name was Jobab, makes him a ruler of Edom, and places him “on the borders of Edom and Arabia”.[^wikipedia-job-biblical-figure] Some have linked him with Jobab, an early king of Edom (Genesis 36:33).[^wikipedia-land-of-uz]"
       ],
       "living": [
         "The book pictures a land of herds and herders. Job's wealth is counted in sheep, camels, oxen and donkeys, with “a very large number of servants” (Job 1:3). His oxen plowed while his donkeys grazed nearby (Job 1:14), so the land held both fields and pasture.",
@@ -145,15 +146,15 @@
     "callouts": {
       "reputation": {
         "kind": "in-dispute",
-        "text": "Was Uz real? Lamentations and Jeremiah treat it as a land with its own kings, and an Assyrian treaty may name a land of Usî in Syria. But some scholars think the writer of Job chose or made up the setting, and the name may mean “counsel”. Even in the Talmud, one rabbi held that Job never existed and the story was a parable.[^wikipedia-land-of-uz][^je-job]"
+        "text": "Was Uz real? Lamentations and Jeremiah treat it as a land with its own kings, and a copy of Esarhaddon's treaty found at Tell Tayinat may name a land of Usî in Syria. But some scholars think the writer of Job chose or made up the setting, and the name may mean “counsel”. In the Talmud, one teacher held that Job never existed and the story was a fable, though others held that he did.[^wikipedia-land-of-uz][^je-job]"
       },
       "today": {
         "kind": "did-you-know",
-        "text": "The pilgrim Egeria visited the Hauran in the 380s and found a church being built over the place said to be Job's. Locals called the town “civitas Job”, Job's city. Other places claim him too: Urfa in Turkey and Salalah in Oman both show a tomb of Job.[^wikipedia-job-biblical-figure]"
+        "text": "The pilgrim Egeria, in the 380s, reported a church built in 384 over the place said to be Job's in the Hauran. Locals called the town “civitas Job”, Job's city. Other places claim him too: Urfa in Turkey and Salalah in Oman both have a tomb or site tied to Job.[^wikipedia-job-biblical-figure]"
       },
       "events": {
         "kind": "look-closer",
-        "text": "The words “all the kings of Uz” in Jeremiah 25:20 are missing from the Greek Septuagint. The Cambridge commentary thinks they may be a copyist's addition, made by someone who knew Uz from Lamentations 4:21.[^cambridge-bible-jeremiah-25]"
+        "text": "The words “all the kings of Uz” in Jeremiah 25:20 are missing from the Greek Septuagint. The Cambridge commentary calls them very possibly a gloss, perhaps added by a copyist who knew Uz from Job 1:1. Keil and Delitzsch reject that and keep the words.[^keil-delitzsch-jeremiah-25][^cambridge-bible-jeremiah-25]"
       }
     }
   }

@@ -7,7 +7,7 @@
   },
   "aliases": ["Zhou", "Chou", "Zhou dynasty", "Western Chou"],
   "placeholder": "king-foreign",
-  "summary": "The Zhou kings of northern China, about 1046 to 771 BC, ruling from Fenghao near modern Xi'an. They gave China the idea of the Mandate of Heaven.",
+  "summary": "The Zhou kings of northern China, about 1046 to 771 BC, ruling from Fenghao near modern Xi'an. They taught the Mandate of Heaven.",
   "years": {
     "from": -1046,
     "to": -771
@@ -28,6 +28,7 @@
     "sources": []
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
@@ -36,24 +37,24 @@
         "They taught that Heaven gives a ruler the right to rule, the Mandate of Heaven, and takes it away from a ruler who fails.[^smithsonian-zhou-dynasty] In 771 BC rebels and raiders sacked their capital, and the kings moved east, so the age that follows is called the Eastern Zhou.[^wikipedia-western-zhou]"
       ],
       "period": [
-        "King Wu of Zhou defeated the last Shang king at the Battle of Muye in about 1046 BC.[^wikipedia-western-zhou] After Wu died, his brother the Duke of Zhou ruled for Wu's young son, King Cheng; he put down a revolt and founded a second capital at Chengzhou, near modern Luoyang.[^wikipedia-western-zhou]",
-        "The Zhou were at their strongest for about seventy years.[^wikipedia-western-zhou] Then, in about 977 BC, King Zhao led his armies against the state of Chu in the south and lost both the armies and his life.[^wikipedia-western-zhou]"
+        "The Zhou defeated the last Shang king's hastily gathered army at the Battle of Muye in about 1046 BC.[^wikipedia-western-zhou] After Wu died, his brother the Duke of Zhou ruled for Wu's young son, King Cheng; he put down a revolt and founded a second capital at Chengzhou, near modern Luoyang.[^wikipedia-western-zhou]",
+        "The Zhou were at their strongest for about seventy years.[^wikipedia-western-zhou] Then King Zhao lost his armies and his life in campaigns on the Han River against the southern state of Chu, and the Zhou–Chu war of about 977 BC went badly.[^wikipedia-western-zhou]"
       ],
       "capital": [
-        "Fenghao was a pair of cities on either side of the Feng River, in the southwest of modern Xi'an. King Wen founded Fengjing on the west bank, and his son King Wu built Haojing on the east bank.[^wikipedia-fenghao]"
+        "Fenghao was a pair of cities on either side of the Feng River, in the southwest of modern Xi'an. King Wen moved his capital to the west bank, where it was called Fengjing; after King Wu's victory the royal court moved to the east bank, at Haojing.[^wikipedia-fenghao]"
       ],
       "government": [
-        "The king ruled a home domain in the Wei valley himself, and gave the lands beyond to relatives and nobles who ruled them as regional states.[^wikipedia-western-zhou][^smithsonian-zhou-dynasty] This is often called feudalism, but historians warn that the word fits poorly.[^wikipedia-western-zhou] The king kept two standing forces: the Six Armies in the west and the Eight Armies at Chengzhou.[^wikipedia-western-zhou]"
+        "The king ruled a home domain in the Wei valley himself, and regional states beyond it were usually headed by royal relatives and other nobles.[^wikipedia-western-zhou][^smithsonian-zhou-dynasty] This is often called feudalism, but historians warn that the word fits poorly.[^wikipedia-western-zhou] The king kept two standing forces: the Six Armies in the west and the Eight Armies at Chengzhou.[^wikipedia-western-zhou]"
       ],
       "religion": [
-        "The Zhou worshipped Heaven, Tian, as the highest power.[^smithsonian-zhou-dynasty] They explained their victory over the Shang by saying Heaven had taken its mandate from a wicked king and given it to them.[^wikipedia-western-zhou][^smithsonian-zhou-dynasty]"
+        "The Zhou brought in the idea of Heaven, Tian, and the Mandate of Heaven to justify their overthrow of the Shang.[^smithsonian-zhou-dynasty] The Mandate of Heaven is credited to the Western Zhou.[^wikipedia-western-zhou][^smithsonian-zhou-dynasty]"
       ],
       "gifts": [
-        "The Zhou cast ritual bronze vessels for offerings to their ancestors, and their inscriptions grew longer, recording gifts, battles and honors.[^smithsonian-zhou-dynasty] Thousands of these inscriptions survive, and they are the main written record of the age.[^wikipedia-western-zhou] Sets of bronze bells were a new Zhou form.[^smithsonian-zhou-dynasty]",
-        "Some of the oldest parts of the Book of Songs and the Book of Documents, later Chinese classics, come from this time.[^wikipedia-western-zhou]"
+        "The Zhou used ritual bronze vessels, and their inscriptions grew longer, often recording an honor or achievement of the living nobleman.[^smithsonian-zhou-dynasty] Thousands of these inscriptions survive, and they are direct evidence for the age beside later written texts.[^wikipedia-western-zhou] Bells were a new addition to Zhou bronzes.[^smithsonian-zhou-dynasty]",
+        "The earliest parts of the Book of Songs and the Book of Documents, later Chinese classics, are believed to come from this time, though many scholars think some Documents chapters are later forgeries.[^wikipedia-western-zhou]"
       ],
       "fall": [
-        "In 841 BC King Li was driven into exile and a regency ruled in his place; the historian Sima Qian's year-by-year dates begin from this year.[^wikipedia-western-zhou] King You set aside his queen for a favorite, Bao Si. The queen's father, the Marquis of Shen, joined with the state of Zeng and the Quanrong people; in 771 BC they killed King You and sacked Fenghao.[^wikipedia-western-zhou][^wikipedia-fenghao] The court moved east to Luoyi, near Luoyang.[^wikipedia-western-zhou]"
+        "In 841 BC King Li was driven into exile and a regency ruled in his place; the historian Sima Qian's chronological table could not reach back past this year.[^wikipedia-western-zhou] King You favored the consort Bao Si and tried to put her son in place of the crown prince. The rebel Marquis of Shen joined with the state of Zeng and the Quanrong people; in 771 BC King You was killed and Fenghao was sacked.[^wikipedia-western-zhou][^wikipedia-fenghao] The court moved east to Luoyi, near Luoyang.[^wikipedia-western-zhou]"
       ],
       "survives": [
         "The Zhou house lasted as the Eastern Zhou until 221 BC, though real power passed to the regional states.[^smithsonian-zhou-dynasty] Confucius, who lived from 551 to 479 BC, taught in the Eastern Zhou age.[^smithsonian-zhou-dynasty]"
@@ -78,7 +79,7 @@
       "fall": [
         {
           "value": "841 BC",
-          "label": "where Sima Qian's yearly dates begin",
+          "label": "earliest year Sima Qian's table reaches",
           "source": "wikipedia-western-zhou"
         }
       ]

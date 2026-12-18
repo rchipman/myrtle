@@ -21,9 +21,9 @@
       "section": "events"
     },
     {
-      "text": "Shunem was in the territory of Issachar and is usually placed at the village of Sulam.",
+      "text": "Shunem was in the territory of Issachar, near the Jezreel Valley, and is identified with the village of Sulam, though Wikipedia says only that it \"may have been\" there.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shunem", "wikipedia-sulam"],
+      "sources": ["wikipedia-shunem", "wikipedia-sulam", "rpa-easton-shunem"],
       "section": "today"
     },
     {
@@ -63,7 +63,7 @@
       "section": "history"
     },
     {
-      "text": "Digs at Sulam between 2003 and 2009 found remains from the Early Bronze Age through the Ottoman period.",
+      "text": "Small digs at Sulam in the 2000s found remains from the Early Bronze Age through the Ottoman period.",
       "certainty": "consensus",
       "sources": ["wikipedia-sulam"],
       "section": "archaeology"
@@ -84,64 +84,65 @@
   "location": {
     "lat": 32.605633,
     "lon": 35.334306,
-    "confidence": "certain",
+    "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Shunem was a farming town on the eastern side of the Jezreel Valley, in the land given to the tribe of Issachar (Joshua 19:18). The Philistines camped there before Saul's last battle, and Abishag, who cared for King David in his old age, came from there. It is best known for an unnamed woman who built a small room for the prophet Elisha, and whose son he raised to life (2 Kings 4:8-37). The site is the village of Sulam in northern Israel, near Afula.[^wikipedia-shunem][^wikipedia-sulam]"
+        "Shunem was a farming town on the eastern side of the Jezreel Valley, in the land given to the tribe of Issachar (Joshua 19:18). The Philistines camped there before Saul's last battle, and Abishag, who cared for King David in his old age, came from there. It is best known for an unnamed woman who built a small room for the prophet Elisha, and whose son he raised to life (2 Kings 4:8-37). The site is identified with the village of Sulam in northern Israel, near Afula.[^wikipedia-shunem][^wikipedia-sulam]"
       ],
       "today": [
-        "Shunem is identified with Sulam, an Arab village in northern Israel near Afula, in the Bustan al-Marj Regional Council. It had 2,933 people in 2024.[^wikipedia-sulam] The identification goes back at least to the 4th century AD, when Eusebius and Jerome called the place Sulem.[^wikipedia-sulam]",
+        "Shunem is identified with Sulam, an Arab village in northern Israel near Afula, in the Bustan al-Marj Regional Council. It had 2,933 people in 2024.[^wikipedia-sulam] In the 4th century AD Eusebius and Jerome called a village five Roman miles from Tabor Sulem.[^wikipedia-sulam] Wikipedia's Shunem article says only that Shunem “may have been” at Sulam.[^wikipedia-shunem]",
         "The village sits on an old mound around a spring, at the foot of the hill the Survey of Western Palestine called Jebel ed Duhy.[^wikipedia-sulam] Today that hill is known in Hebrew as Givat HaMoreh, and in Arabic as Jebel ed-Dahi.[^wikipedia-givat-hamoreh]"
       ],
       "size": [
-        "Shunem was a small town. The Bible gives no numbers, but the story of 2 Kings 4 pictures a place of households and fields, where a well-off family could add a room to its house and send a servant out to the harvest (2 Kings 4:10, 4:18).",
+        "Shunem was a small town. The Bible gives no numbers, but the story of 2 Kings 4 pictures a place of households and fields, where a well-off family could add a room to its house and carry a sick boy home from the harvest (2 Kings 4:10, 4:18-19).",
         "Later counts are small too. An Ottoman tax register of 1596 lists 26 Muslim families. The 1922 census counted 370 people, and in 1945 the village held 470 people with 3,605 dunams of land.[^wikipedia-sulam]"
       ],
       "setting": [
-        "Shunem looked south across the eastern Jezreel Valley, the broad, fertile plain of northern Israel; Afula, near the valley's center, is its largest town today.[^wikipedia-jezreel-valley] The hill behind the village, Givat HaMoreh, rises to about 515 m, while the valley floor below lies at about 50 to 100 m. Nain lies on the slopes of the same hill, and Mount Tabor stands not far to the north.[^wikipedia-givat-hamoreh]",
+        "Shunem lay at the foot of a hill on the eastern side of the Jezreel Valley, the broad plain of northern Israel; Afula, near the valley's center, is its largest town today.[^wikipedia-jezreel-valley] The hill behind the village, Givat HaMoreh, rises to about 515 m, while the valley floor below lies at about 50 to 100 m. The Arab villages of Dahi and Nein lie on its slope, and Mount Tabor stands to the north.[^wikipedia-givat-hamoreh]",
         "The ridge of Mount Gilboa closes the valley on the other side. That is why the Philistines could camp at Shunem while Saul “camped at Gilboa” (1 Samuel 28:4), with the valley between them. Eusebius placed the town five Roman miles from Tabor.[^wikipedia-sulam]"
       ],
       "rulers": [
-        "In the Late Bronze Age Shunem was a Canaanite town under Egypt. The pharaoh Thutmose III listed it among the towns he took, and in the 14th century BC the Canaanite warlord Lab'ayu seized it.[^wikipedia-shunem][^wikipedia-sulam]",
-        "The book of Joshua names it among the towns of Issachar (Joshua 19:18). It then belonged to Israel, and after the kingdom split, to the northern Kingdom of Israel, where Elisha worked. The pharaoh Shoshenq I also listed it among the towns he took.[^wikipedia-shunem]",
+        "In the Late Bronze Age Shunem was a Canaanite town under Egypt. The pharaoh Thutmose III is said to have taken it, and in the 14th century BC the Canaanite warlord Lab'ayu seized it.[^wikipedia-shunem][^wikipedia-sulam]",
+        "The book of Joshua names it among the towns of Issachar (Joshua 19:18). It then belonged to Israel, and after the kingdom split, to the northern Kingdom of Israel, where Elisha worked. Shoshenq I is also said to have taken it.[^wikipedia-shunem]",
         "In the 4th century AD it lay in the Roman world; the Crusaders knew it as Suna, and in 1517 it passed to the Ottomans.[^wikipedia-sulam] Today it lies in Israel's Northern District.[^wikipedia-sulam]"
       ],
       "history": [
         "Pottery and building remains from the Early Bronze Age show that people lived on the mound well before the Bible's stories. The Amarna letters, written to Egypt in the 14th century BC, name the town Shunama.[^wikipedia-sulam] It appears in Egyptian lists of conquered towns twice: under Thutmose III, in the New Kingdom, and under Shoshenq I, in the Third Intermediate Period.[^wikipedia-shunem]",
-        "The town lived on after the Bible. Eusebius and Jerome knew it in the 4th century as Sulem, and an Arab-Byzantine coin of the 7th century was found there. A burnt layer records the end of the Crusader period and the start of the Mamluk one.[^wikipedia-sulam]",
+        "The town lived on after the Bible. Eusebius and Jerome knew it in the 4th century as Sulem, and an Arab-Byzantine coin of about 640-660 AD is reported there, though Wikipedia flags that dating as disputed. A burnt layer records the end of the Crusader period and the start of the Mamluk one.[^wikipedia-sulam]",
         "Pierre Jacotin marked “Soulin” on his map of 1799, and the American explorers Edward Robinson and Eli Smith passed through in 1838. In 1882 the Survey of Western Palestine described a large village with stone houses and lemon gardens.[^wikipedia-sulam]"
       ],
       "events": [
         "Shunem first appears as a town of Issachar (Joshua 19:18). Generations later, before Saul's last battle, the Philistines “camped at Shunem,” while Saul gathered Israel and “camped at Gilboa” (1 Samuel 28:4). Saul was afraid, went that night to a medium at Endor (1 Samuel 28:7-8), and died on Mount Gilboa when the armies met (1 Samuel 31:1-6).",
         "In David's last days his servants searched Israel for a young woman to care for him, “and they found Abishag the Shunammite” (1 Kings 1:3). After David died, Adonijah asked to marry her, and Solomon took the request as a bid for the throne (1 Kings 2:17-25).",
-        "Elisha often passed through Shunem, and “a prominent woman” there persuaded him to stop and eat (2 Kings 4:8). She and her husband built him “a small room upstairs” with “a bed, a table, a chair, and a lamp” (2 Kings 4:10). Elisha promised her a son, and a year later she gave birth (2 Kings 4:16-17).",
+        "Elisha often passed through Shunem, and a woman of standing there persuaded him to stop and eat (2 Kings 4:8). She and her husband built him “a small room upstairs” with “a bed, a table, a chair, and a lamp” (2 Kings 4:10). Elisha promised her a son, and a year later she gave birth (2 Kings 4:16-17).",
         "When the boy was older, he fell ill in the fields and died on his mother's lap. She laid him on Elisha's bed and rode to find the prophet at Mount Carmel (2 Kings 4:18-25). Elisha came, prayed, and stretched himself over the boy, who “sneezed seven times and opened his eyes” (2 Kings 4:35).",
         "Later Elisha warned her of a seven-year famine, and she lived among the Philistines. When she came home, she appealed to the king for her house and land, just as Gehazi was telling him the story of her son; the king had it all restored (2 Kings 8:1-6)."
       ],
       "people": [
-        "The best-known person from Shunem has no name in the Bible: the Shunammite woman of 2 Kings 4 and 8. The text calls her “a prominent woman” (2 Kings 4:8), and it is she, not her husband, who plans Elisha's room and goes to find him.[^wikipedia-woman-of-shunem] Carol Meyers notes that, unlike most women in Bible stories, she is not introduced as someone's wife, and Claudia Camp describes her as independent, powerful and devout.[^wikipedia-woman-of-shunem]",
-        "Abishag the Shunammite cared for David when he was old (1 Kings 1:1-4). Some scholars have suggested that she is the Shulammite, the woman at the center of the Bible's great love poem.[^wikipedia-abishag]",
+        "The best-known person from Shunem has no name in the Bible: the Shunammite woman of 2 Kings 4 and 8. The text calls her a woman of standing (2 Kings 4:8). The idea of Elisha's room comes from her, with her husband's support (2 Kings 4:9-10), and she goes to find him herself.[^wikipedia-woman-of-shunem] Carol Meyers notes that, unlike most women in Bible stories, she is not introduced as someone's wife, and Claudia Camp describes her as “both independent and maternal, powerful and pious.”[^wikipedia-woman-of-shunem]",
+        "Abishag the Shunammite cared for David when he was old (1 Kings 1:1-4). Some scholars point to the possibility that she is the female lead of the Song of Songs.[^wikipedia-abishag]",
         "Elisha stayed in the town often, with his servant Gehazi (2 Kings 4:11-12)."
       ],
       "stood": [
-        "Nothing from Elisha's day stands at Shunem. The one building the Bible describes is a house with a room “upstairs,” built on for a guest (2 Kings 4:10).",
-        "The mound under Sulam was built around a spring, and its core has been destroyed and rebuilt many times.[^wikipedia-sulam] Small digs have exposed a wall from before the Early Islamic period and an oven of the early Abbasid period.[^wikipedia-sulam]"
+        "The one building the Bible describes at Shunem is a house with a room “upstairs,” built on for a guest (2 Kings 4:10); nothing is known of it today.",
+        "The village stands on a mound and grew up around a spring.[^wikipedia-sulam] Small digs have exposed a wall from before the Early Islamic period and an oven of the early Abbasid period.[^wikipedia-sulam]"
       ],
       "daily-life": [
         "Shunem lived by farming. The boy of 2 Kings 4 went out “to his father, who was with the harvesters” (2 Kings 4:18), and the family kept servants and donkeys (2 Kings 4:22). When the woman came home after the famine, the king restored not only her land but “all the proceeds of the field” from the years she was away (2 Kings 8:6).",
-        "Her husband asked why she would go that day, since “It is not a New Moon or a Sabbath” (2 Kings 4:23). His question suggests that people in Shunem went to see a prophet on holy days."
+        "Her husband asked why she would go that day, since “It is not a New Moon or a Sabbath” (2 Kings 4:23). His question may suggest that people in Shunem went to see a prophet on holy days."
       ],
       "archaeology": [
-        "There has been no large dig at Shunem. Salvage and trial digs in the village between 2003 and 2009 found remains from the Early Bronze Age, Middle Bronze and Iron Age pottery, and Roman, Byzantine, early Islamic, Crusader, Mamluk and Ottoman layers.[^wikipedia-sulam]",
+        "There has been no large dig at Shunem. Salvage and trial digs in the village in the 2000s found remains from the Early Bronze Age, Middle Bronze and Iron Age pottery, and Roman, Byzantine, early Islamic, Crusader, Mamluk and Ottoman layers.[^wikipedia-sulam]",
         "Together with the Egyptian lists and the Amarna letters, these finds show a town lived in, on and off, for thousands of years.[^wikipedia-shunem][^wikipedia-sulam]"
       ],
       "visiting": [
-        "Sulam is a living village, not an excavated site, and there are no ruins laid out to visit.[^wikipedia-sulam] From the valley road near Afula, the village can be seen on the lower slope of Givat HaMoreh, looking across to the Gilboa ridge.[^wikipedia-givat-hamoreh]"
+        "Sulam is a living village, not an excavated site, and there are no ruins laid out to visit.[^wikipedia-sulam] The village lies near Afula, at the foot of Givat HaMoreh.[^wikipedia-sulam][^wikipedia-givat-hamoreh]"
       ]
     },
     "hover": {
@@ -189,13 +190,9 @@
       ]
     },
     "callouts": {
-      "events": {
-        "kind": "look-closer",
-        "text": "Elisha's miracle echoes his teacher's. Elijah also carried a dead boy to the upper room where he stayed and stretched himself over him (1 Kings 17:19-21). Centuries later, at Nain on the other side of the same hill, Jesus raised a widow's son (Luke 7:11-15).[^wikipedia-givat-hamoreh]"
-      },
       "today": {
         "kind": "did-you-know",
-        "text": "Shunem has kept its name for more than 3,000 years: Shunama in the Amarna letters, Shunem in the Bible, Sulem for Eusebius, Suna for the Crusaders and Sulam today.[^wikipedia-sulam]"
+        "text": "If Sulam is Shunem, the name has lasted a very long time: Shunama in the Amarna letters, Shunem in the Bible, Sulem for Eusebius, Suna for the Crusaders and Sulam today.[^wikipedia-sulam]"
       }
     }
   }
