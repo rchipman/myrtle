@@ -10,19 +10,22 @@
     "text": "Γάϊος",
     "translit": "Gaios"
   },
+  "aliases": [],
   "placeholder": "disciple-old",
   "summary": "The friend the elder writes to in 3 John. He welcomed travelling believers into his home, even strangers, and the elder praises him for walking in the truth.",
   "claims": [
     {
       "text": "The elder writes to “the beloved Gaius” and praises him for his faithful care of the travelling brothers, even though they were strangers to him.",
       "certainty": "scripture",
-      "refs": ["3John 1:1", "3John 1:5-6"]
+      "refs": ["3John 1:1", "3John 1:5-6"],
+      "section": "story"
     },
     {
       "text": "Gaius was a very common Roman name. Four other men called Gaius appear in the New Testament, but there is no good reason to think any of them is this Gaius.",
       "certainty": "consensus",
       "refs": ["Acts 19:29", "Acts 20:4", "1Cor 1:14", "Rom 16:23"],
-      "sources": ["wikipedia-third-epistle-of-john"]
+      "sources": ["wikipedia-third-epistle-of-john"],
+      "section": "family"
     },
     {
       "text": "The Apostolic Constitutions, from about 375 to 380, name a Gaius as bishop of Pergamum, but no earlier writer says so.",
@@ -30,13 +33,158 @@
       "sources": [
         "apostolic-constitutions-7",
         "wikipedia-third-epistle-of-john"
+      ],
+      "section": "later"
+    },
+    {
+      "text": "The brothers went out on behalf of the Name, taking nothing from the Gentiles, so the elder says believers ought to support them.",
+      "certainty": "scripture",
+      "refs": ["3John 1:7-8"],
+      "section": "role"
+    },
+    {
+      "text": "Gaius seems to have been well off, and was probably not a member of the church Diotrephes led, since the elder has to tell him what happened there.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-third-epistle-of-john"],
+      "section": "role"
+    },
+    {
+      "text": "Diotrephes would not accept the elder's instruction, refused to welcome the brothers and put out of the church those who wanted to.",
+      "certainty": "scripture",
+      "refs": ["3John 1:9-10"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "The elder commends Demetrius, who has a good testimony from everyone.",
+      "certainty": "scripture",
+      "refs": ["3John 1:12"],
+      "section": "story"
+    },
+    {
+      "text": "3 John was most likely written in the second half of the 1st century or soon after; tradition places the elder at Ephesus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-third-epistle-of-john"],
+      "section": "when-where"
+    },
+    {
+      "text": "The Didache told churches to host a travelling teacher for a day or two, and counted one who stayed three days or asked for money as a false prophet.",
+      "certainty": "consensus",
+      "sources": ["didache-riddle", "wikipedia-didache"],
+      "section": "outside"
+    },
+    {
+      "text": "Was this Gaius one of the other men of that name in the New Testament?",
+      "certainty": "debated",
+      "refs": ["3John 1:1", "Rom 16:23", "1Cor 1:14"],
+      "sources": [
+        "wikipedia-third-epistle-of-john",
+        "wikipedia-gaius-biblical-figure"
+      ],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A different man",
+          "text": "Gaius was among the commonest Roman first names, and nothing in 3 John ties him to Paul's friends in Macedonia, Derbe or Corinth.",
+          "sources": ["wikipedia-third-epistle-of-john"]
+        },
+        {
+          "label": "Perhaps one of Paul's",
+          "text": "Some allow that he may be one of them. One tradition gives both Paul's host of Romans 16:23 and this Gaius the same church to lead, at Ephesus.",
+          "sources": ["wikipedia-gaius-biblical-figure"]
+        }
       ]
     }
   ],
   "tags": {
-    "passages": ["3John 1:1-8"],
+    "passages": ["3John 1:1-14"],
     "people": ["diotrephes", "john-son-of-zebedee"],
-    "places": []
+    "places": ["ephesus", "pergamum"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Gaius is the friend the elder writes to in 3 John, the shortest book of the Bible by word count. He had opened his home to travelling believers, even strangers, and helped them on their way. The elder praises him for walking in the truth and asks him to keep it up, while a church leader named Diotrephes was turning the same travellers away.[^wikipedia-third-epistle-of-john]"
+      ],
+      "when-where": [
+        "3 John gives no date or place. It was most likely written in the second half of the 1st century or a little after. John A. T. Robinson put it in the AD 60s, C. H. Dodd about 96 to 110 and Raymond Brown about 100 to 110.[^wikipedia-third-epistle-of-john]",
+        "Tradition places the elder at Ephesus, and the earliest quotations of these letters come from Asia Minor, in what is now western Turkey.[^wikipedia-third-epistle-of-john] The letter does not say where Gaius lived, only that the elder hoped to come and see him (3 John 1:14)."
+      ],
+      "family": [
+        "The letter names no family for Gaius. The elder calls him “beloved” four times and says, “I have no greater joy than to hear that my children are walking in the truth” (3 John 1:1-2, 4-5, 11). He may have been one of the elder's own converts.[^wikipedia-third-epistle-of-john]",
+        "Gaius was a very common Roman name. Four other men called Gaius appear in the New Testament: a traveller with Paul from Macedonia, a Gaius from Derbe, a man Paul baptized at Corinth, and Paul's host, who also hosted “all the church” (Acts 19:29; 20:4; 1 Corinthians 1:14; Romans 16:23). There is no good reason to think any of them is this Gaius.[^wikipedia-third-epistle-of-john]"
+      ],
+      "role": [
+        "Gaius was a host. The brothers he took in had gone out “on behalf of the Name, accepting nothing from the Gentiles,” so they lived on the welcome of believers. “Therefore we ought to support such men,” the elder writes, “so that we may be fellow workers for the truth” (3 John 1:7-8).",
+        "He seems to have been well off, since the elder does not think the cost would weigh on him. The letter never calls him an elder or leader. He was probably not a member of the church Diotrephes led, since the elder has to tell him what happened there.[^wikipedia-third-epistle-of-john]"
+      ],
+      "story": [
+        "Some travelling brothers had stayed with Gaius, though “they are strangers to you” (3 John 1:5). Back with the elder, they “testified to the church about your love” (3 John 1:6), and the elder “was overjoyed” (3 John 1:3).",
+        "Now the elder asks Gaius to help them again: “You will do well to send them on their way in a manner worthy of God” (3 John 1:6). That meant helping them on to the next stage of their journey.[^wikipedia-third-epistle-of-john]",
+        "The elder had written to a church about the brothers, but Diotrephes, “who loves to be first, will not accept our instruction.” He refused to welcome the brothers and put out of the church those who wanted to (3 John 1:9-10). Gaius's open door stood against that closed one.",
+        "The letter also commends Demetrius, who “has received a good testimony from everyone” (3 John 1:12). Demetrius was probably one of the travellers, and the letter may have served to introduce him to Gaius.[^wikipedia-third-epistle-of-john]",
+        "The elder ends by hoping “to see you soon and speak with you face to face” (3 John 1:14). The Bible does not say whether he came."
+      ],
+      "words": [
+        "The Bible records no words of Gaius. All we know of him comes from what the elder wrote to him and what the brothers said of him (3 John 1:3, 6).",
+        "The best-known words are the elder's greeting to him: “Beloved, I pray that in every way you may prosper and enjoy good health, as your soul also prospers” (3 John 1:2). Prosperity teachers often quote it as a promise of health and wealth.[^wikipedia-prosperity-theology]"
+      ],
+      "character": [
+        "Gaius comes across as faithful and generous. The brothers spoke of his “devotion to the truth, in which you continue to walk” (3 John 1:3). The elder tells him, “you are faithful in what you are doing for the brothers, and especially since they are strangers to you” (3 John 1:5).",
+        "Right after the lines on Diotrephes, the elder adds, “Beloved, do not imitate what is evil, but what is good” (3 John 1:11). It reads as a gentle nudge to keep his door open, whatever others did."
+      ],
+      "allies-rivals": [
+        "His friend was the elder, who loved him “in the truth” and hoped to visit (3 John 1:1, 14). Who the elder was is not settled: John the apostle and another John, called the Presbyter, are the main suggestions, and C. H. Dodd thought there was little but guesswork to go on.[^wikipedia-third-epistle-of-john] The letter closes, “The friends here send you greetings” (3 John 1:14).",
+        "The letter never calls Diotrephes Gaius's rival, but he took the opposite way. He refused to welcome the brothers and put out of the church those who did (3 John 1:9-10). Abraham Malherbe argued that Diotrephes need not have been a bishop at all: as host of the house church, he could shut his door on the elder's people.[^van-der-watt-hospitality-3-john]"
+      ],
+      "end": [
+        "Nothing more is known of Gaius after this letter. The Bible does not say how or where his life ended.",
+        "The letter leaves him with a blessing: “Peace to you” (3 John 1:14)."
+      ],
+      "later": [
+        "Centuries later, a list of bishops in the Apostolic Constitutions named a Gaius at Pergamum, beside a Demetrius at Philadelphia.[^apostolic-constitutions-7] The work dates from about 375 to 380, and no earlier writer says so.[^wikipedia-third-epistle-of-john]",
+        "Another tradition makes a Gaius bishop of Ephesus. It belongs mainly to Paul's host of Romans 16:23, but is sometimes linked to the Gaius of 3 John.[^wikipedia-gaius-biblical-figure]"
+      ],
+      "outside": [
+        "No writing outside the New Testament from his own time names Gaius. But early Christian writings show the world he lived in. The Didache, an early church handbook, told churches to host a travelling teacher for a day or two. One who stayed three days, or asked for money, was a false prophet.[^didache-riddle][^wikipedia-didache]",
+        "Hospitality, especially to missionaries, is the main theme of the letter written to him.[^wikipedia-third-epistle-of-john]"
+      ],
+      "questions": [
+        "Why might Gaius have welcomed strangers into his home?",
+        "What does it mean to send someone on “in a manner worthy of God” (3 John 1:6)?",
+        "How could Gaius stay kind when a church leader near him was turning people away?"
+      ]
+    },
+    "hover": {
+      "role": "Host to travelling believers",
+      "when-where": "Late 1st century, place unknown",
+      "story": "Took in strangers; 3 John is to him"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "4",
+          "label": "other men named Gaius in the New Testament",
+          "source": "wikipedia-third-epistle-of-john"
+        }
+      ],
+      "short": [
+        {
+          "value": "15 verses",
+          "label": "in 3 John in one Greek text (14 in another)",
+          "source": "wikipedia-third-epistle-of-john"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was he one of Paul's Gaiuses? Some think he may be, but Gaius was a common name and nothing in 3 John ties him to any of them.[^wikipedia-third-epistle-of-john][^wikipedia-gaius-biblical-figure]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "A 4th-century list makes Gaius bishop of Pergamum, the city where, Revelation says, “the throne of Satan sits” (Revelation 2:13). No earlier writer says so.[^apostolic-constitutions-7][^wikipedia-third-epistle-of-john]"
+      }
+    }
+  }
 }
