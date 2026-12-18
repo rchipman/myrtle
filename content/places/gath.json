@@ -17,17 +17,79 @@
     {
       "text": "Goliath came from Gath.",
       "certainty": "scripture",
-      "refs": ["1Sam 17:4"]
+      "refs": ["1Sam 17:4"],
+      "section": "people"
     },
     {
       "text": "David fled to Achish king of Gath.",
       "certainty": "scripture",
-      "refs": ["1Sam 21:10", "1Sam 27:2"]
+      "refs": ["1Sam 21:10", "1Sam 27:2"],
+      "section": "events"
     },
     {
       "text": "Its name means winepress. The site most favored is Tell es-Safi, where Aren Maeir leads the dig.",
       "certainty": "consensus",
-      "sources": ["wikipedia-gath-city", "wikipedia-goliath"]
+      "sources": ["wikipedia-gath-city", "wikipedia-goliath"],
+      "section": "today"
+    },
+    {
+      "text": "Is Tell es-Safi the site of Gath?",
+      "certainty": "debated",
+      "sources": ["wikipedia-gath-city", "wikipedia-tell-es-safi"],
+      "section": "today",
+      "positions": [
+        {
+          "label": "Tell es-Safi",
+          "text": "Edward Robinson proposed it in the 1800s, and the finds of the Bar-Ilan dig since 1996, a great Philistine city of the 900s and 800s BC, have made it the site most scholars accept.",
+          "sources": ["wikipedia-gath-city"]
+        },
+        {
+          "label": "Elsewhere",
+          "text": "William F. Albright thought Tell es-Safi too close to Ekron, about 8 km away, and in 1953 Tel Erani near Kiryat Gat was named Tel Gat, a view since largely given up.",
+          "sources": ["wikipedia-gath-city", "wikipedia-tell-es-safi"]
+        }
+      ]
+    },
+    {
+      "text": "Was the destruction found at Tell es-Safi the work of Hazael?",
+      "certainty": "debated",
+      "refs": ["2Kgs 12:17"],
+      "sources": ["wikipedia-gath-city", "maeir-2001-tell-es-safi-gath"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "Hazael",
+          "text": "Aren Maeir links the late 800s BC destruction layer and the siege trench to Hazael of Aram's capture of Gath, about 830 BC.",
+          "sources": [
+            "maeir-2001-tell-es-safi-gath",
+            "steinmeyer-2021-destruction-of-gath"
+          ]
+        },
+        {
+          "label": "Not proven",
+          "text": "No inscription at the site names Hazael; the link rests on the date of the pottery and the one verse in Kings, so it remains a proposal.",
+          "sources": ["maeir-2001-tell-es-safi-gath"]
+        }
+      ]
+    },
+    {
+      "text": "Was there one King Achish of Gath or more?",
+      "certainty": "debated",
+      "refs": ["1Sam 27:2", "1Kgs 2:39"],
+      "sources": ["wikipedia-gath-city", "wikipedia-achish"],
+      "section": "people",
+      "positions": [
+        {
+          "label": "Two or more",
+          "text": "Achish rules in the days of Saul and David and again early in Solomon's reign, and he is called son of Maoch in one place and son of Maacah in another, so many think the name was used by more than one king.",
+          "sources": ["wikipedia-gath-city", "wikipedia-achish"]
+        },
+        {
+          "label": "One",
+          "text": "Others take Maoch and Maacah as spellings of one name and allow one long reign.",
+          "sources": ["wikipedia-achish"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -40,5 +102,130 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Gath was one of the five great cities of the Philistines, on the edge of the low hills where Philistia met Judah. It was the hometown of Goliath, and David twice fled to its king, Achish. In the 900s and 800s BC it was probably the largest city in the region, until Hazael of Aram captured it about 830 BC. Its ruins at Tell es-Safi, in Israel, are one of the busiest digs in the Holy Land.[^wikipedia-gath-city][^steinmeyer-2021-destruction-of-gath]"
+      ],
+      "today": [
+        "Gath is widely identified with Tell es-Safi, called Tel Tzafit in Hebrew, a large mound in Israel's Shephelah, the low hills between the coastal plain and the Judean hills.[^wikipedia-gath-city][^wikipedia-tell-es-safi] It lies about halfway between Ashkelon on the coast and Beth Shemesh, about 35 km northwest of Hebron, and about 8 km from Ekron at Tel Miqne.[^maeir-2001-tell-es-safi-gath][^wikipedia-tell-es-safi]",
+        "The identification was long argued. Edward Robinson proposed Tell es-Safi in the 1800s, William F. Albright objected, and in 1953 a different mound, Tel Erani, was named Tel Gat. The modern dig has since swung most scholars back to Tell es-Safi.[^wikipedia-gath-city][^wikipedia-tell-es-safi] The mound is now an Israeli national park.[^wikipedia-tell-es-safi]"
+      ],
+      "size": [
+        "Gath was a city, and a big one. The whole mound covers about 40 hectares, one of the largest Bible-era sites in Israel.[^maeir-2001-tell-es-safi-gath] The town was about 24 hectares in the Early Bronze Age and about 34 hectares in the Late Bronze Age.[^wikipedia-tell-es-safi]",
+        "Archaeologists believe it was the largest city of the southern Levant in the 900s and 800s BC.[^wikipedia-gath-city] One estimate puts its people at about 10,000 at its height.[^steinmeyer-2021-destruction-of-gath]"
+      ],
+      "setting": [
+        "The mound sits on the south bank of Wadi 'Ajjur, about 210 m above sea level and some 91 m above the plain below.[^wikipedia-tell-es-safi] It stood on the border between Philistia and the Judean foothills, which made it a frontier city between the two peoples.[^maeir-2001-tell-es-safi-gath]",
+        "Roads ran from it up into Judah. After David's victory over Goliath in the Valley of Elah, Israel chased the Philistines “to the entrance of Gath,” and the fallen lay “along the Shaaraim road to Gath and Ekron” (1 Samuel 17:52). The name Gath means winepress.[^wikipedia-gath-city]"
+      ],
+      "rulers": [
+        "Late Bronze Age: a Canaanite town, probably the Gimti or Gintu of the Amarna letters, ruled by Shuwardata and later Abdi-Ashtarti under Egypt.[^wikipedia-gath-city] From about 1200 BC: a Philistine city with its own ruler, one of the five (Joshua 13:3).[^wikipedia-gath-city] Under David: taken with “its villages” (1 Chronicles 18:1), though Achish was still its king under Solomon (1 Kings 2:39).",
+        "About 830 BC: captured by Hazael of Aram (2 Kings 12:17).[^steinmeyer-2021-destruction-of-gath] 700s BC: Uzziah of Judah “tore down the walls of Gath” (2 Chronicles 26:6), and in 712 or 711 BC Sargon II of Assyria recorded its capture.[^wikipedia-philistia] Crusader times: the fort of Blanchegarde, built by King Fulk in 1142, taken by Saladin in 1191 and rebuilt by Richard the Lionheart in 1192. 1517: Ottoman rule. 1920s to 1948: British Mandate. Since 1948: Israel.[^wikipedia-tell-es-safi]"
+      ],
+      "history": [
+        "People lived on the mound from very early times, and it has been settled almost without a break for some six thousand years.[^wikipedia-gath-city] A wall of the Middle Bronze Age was found in 2006. The Late Bronze city seems to have been destroyed about the time the Philistines arrived, and Philistine settlement began about 1200 BC.[^wikipedia-gath-city]",
+        "Gath reached its peak in the 900s and 800s BC. Late in the 800s it fell after a siege, with burned buildings and a gap of about 9 m in its fortifications where the attackers broke through. Aren Maeir links this to Hazael of Aram about 830 BC, though no inscription at the site names him.[^steinmeyer-2021-destruction-of-gath][^maeir-2001-tell-es-safi-gath] The city never recovered, and it was never again a leading Philistine city.[^steinmeyer-2021-destruction-of-gath][^wikipedia-gath-city]",
+        "A smaller town lived on into the late 700s BC, when Sargon II's records name its capture, after which Gath disappears from history.[^maeir-2001-tell-es-safi-gath][^wikipedia-philistia] Much later the Crusaders built Blanchegarde on the hill, and an Arab village, Tell es-Safi, grew there; its people were driven out by Jewish forces on 9 and 10 July 1948.[^wikipedia-tell-es-safi]"
+      ],
+      "events": [
+        "Joshua's wars left some of the Anakim, a people of great size, “only in Gaza, Gath, and Ashdod” (Joshua 11:22).",
+        "When the Philistines captured the ark, they moved it to Gath, “the LORD's hand was also against that city,” and they sent it on to Ekron (1 Samuel 5:8-10).",
+        "Then “a champion named Goliath, who was from Gath,” came out against Israel in the Valley of Elah (1 Samuel 17:4). Later battles were fought at Gath with other champions “descendants of Rapha in Gath” (2 Samuel 21:20, 22).",
+        "Fleeing Saul, David “went to Achish king of Gath” (1 Samuel 21:10). Recognized, he “feigned madness” to escape (1 Samuel 21:13). Psalms 34 and 56 are headed as written at this time. Later he returned with “his six hundred men” and served Achish, who gave him Ziklag (1 Samuel 27:2-6).",
+        "After Saul's death David sang, “Tell it not in Gath” (2 Samuel 1:20), and Micah echoed the line centuries later (Micah 1:10).",
+        "“Hazael king of Aram marched up and fought against Gath and captured it” (2 Kings 12:17). Later Uzziah of Judah “tore down the walls of Gath” (2 Chronicles 26:6), and Amos used the fallen city as a warning: “go down to Gath of the Philistines. Are you better than these kingdoms?” (Amos 6:2)."
+      ],
+      "people": [
+        "Goliath (1 Samuel 17:4). Achish, its king, called son of Maoch (1 Samuel 27:2) and, in Solomon's day, son of Maacah (1 Kings 2:39); whether these are one king or more is debated.[^wikipedia-achish][^wikipedia-gath-city]",
+        "Ittai the Gittite, who led “six hundred Gittites who had followed him from Gath” and stayed loyal to David when Absalom rebelled (2 Samuel 15:18-21). Obed-edom the Gittite, at whose house the ark stayed three months (2 Samuel 6:10-11)."
+      ],
+      "stood": [
+        "Gath had strong walls with gates, and the dig found the gap the besiegers made in them.[^steinmeyer-2021-destruction-of-gath] Around the city on three sides ran a siege trench about 2.5 km long, 8 m wide and over 5 m deep, which Maeir calls the earliest siege system found on the ground anywhere.[^maeir-2001-tell-es-safi-gath][^steinmeyer-2021-destruction-of-gath]",
+        "Inside stood a Philistine temple.[^wikipedia-gath-city] A stone altar of the 800s BC, over a meter tall with two horns, is the earliest horned altar found in Philistia; Israelite altars had four (Exodus 27:2).[^wikipedia-tell-es-safi] On the hilltop the Crusaders later raised Blanchegarde, the White Guard.[^wikipedia-tell-es-safi]"
+      ],
+      "daily-life": [
+        "The destruction layer of the late 800s preserved whole homes: several hundred pots for storing, cooking and serving, ivory decorations and iron weapons.[^maeir-2001-tell-es-safi-gath] A workshop for bone tools has also been found.[^wikipedia-gath-city] Animal bones show that the Philistines of Gath ate pork and even dog.[^wikipedia-philistines]",
+        "In later times the hill was farmland. In 1596 the village had 88 Muslim households, and in 1945 it had 1,290 people with 27,794 dunams of land.[^wikipedia-tell-es-safi]"
+      ],
+      "archaeology": [
+        "F. J. Bliss and R. A. S. Macalister dug here for the Palestine Exploration Fund for three seasons from 1899. Moshe Dayan made illegal digs in the 1950s and 1960s.[^wikipedia-tell-es-safi] Since 1996 Aren Maeir of Bar-Ilan University has led the Tell es-Safi/Gath Project, which by 2021 had run 25 seasons.[^wikipedia-tell-es-safi][^steinmeyer-2021-destruction-of-gath]",
+        "In 2005 the team found a potsherd of the 900s BC scratched with two names, ALWT and WLT, related to the name Goliath, though it does not prove he lived.[^wikipedia-gath-city][^ap-2005-goliath-shard] They have also found the siege works, the temple and signs of a strong earthquake that Maeir dates to the mid-700s BC, which some link to the earthquake of Amos 1:1.[^wikipedia-gath-city] An ivory cylinder seal of about 2700 to 2350 BC shows a crouching lion.[^wikipedia-tell-es-safi]"
+      ],
+      "visiting": [
+        "Tell es-Safi is the Tel Tzafit national park. Visitors can walk the mound and see the ruins of the Crusader fort and of the Arab village.[^wikipedia-tell-es-safi][^wikipedia-gath-city]"
+      ]
+    },
+    "hover": {
+      "today": "Tell es-Safi ruins, Israel",
+      "events": "Goliath's home; David feigns madness"
+    },
+    "eras": {
+      "exodus": "Canaanite Gimti, Amarna letters",
+      "conquest-judges": "Philistine city; the ark sent here",
+      "kingdom": "Goliath's home; David with Achish",
+      "divided-kingdom": "Taken by Hazael, about 830 BC",
+      "after-the-bible": "Blanchegarde; now Tel Tzafit park"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~8 km",
+          "label": "from Ekron at Tel Miqne",
+          "source": "wikipedia-tell-es-safi"
+        },
+        {
+          "value": "~35 km",
+          "label": "northwest of Hebron",
+          "source": "wikipedia-tell-es-safi"
+        }
+      ],
+      "size": [
+        {
+          "value": "~40 ha",
+          "label": "the whole mound",
+          "source": "maeir-2001-tell-es-safi-gath"
+        },
+        {
+          "value": "~10,000",
+          "label": "people at its height, an estimate",
+          "source": "steinmeyer-2021-destruction-of-gath"
+        }
+      ],
+      "stood": [
+        {
+          "value": "2.5 km",
+          "label": "siege trench around three sides",
+          "source": "maeir-2001-tell-es-safi-gath"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1899",
+          "label": "Bliss and Macalister's first season",
+          "source": "wikipedia-tell-es-safi"
+        },
+        {
+          "value": "1996",
+          "label": "Aren Maeir's dig begins",
+          "source": "wikipedia-tell-es-safi"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "For decades Gath was placed at Tel Erani, named Tel Gat in 1953, because Albright thought Tell es-Safi too close to Ekron. The great Philistine city found at Tell es-Safi since 1996 has swung most scholars back.[^wikipedia-gath-city][^wikipedia-tell-es-safi]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "The trench dug around Gath, about 2.5 km long and 8 m wide, is called the earliest siege system found on the ground anywhere in the world.[^maeir-2001-tell-es-safi-gath][^steinmeyer-2021-destruction-of-gath]"
+      },
+      "archaeology": {
+        "kind": "look-closer",
+        "text": "A potsherd from Gath of the 900s BC is scratched with two names, ALWT and WLT, close to the name Goliath. It does not name the giant, but it shows such names were used there.[^wikipedia-gath-city][^ap-2005-goliath-shard]"
+      }
+    }
+  }
 }

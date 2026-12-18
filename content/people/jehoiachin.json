@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "יְהוֹיָכִין",
-    "translit": "Yehoyakhin"
+    "translit": "Yehoyakhin",
+    "meaning": "the LORD has established"
   },
   "aliases": ["Jeconiah", "Coniah"],
   "placeholder": "king-young",
@@ -17,28 +18,195 @@
     {
       "text": "Jehoiachin was eighteen and reigned three months in Jerusalem.",
       "certainty": "scripture",
-      "refs": ["2Kgs 24:8"]
+      "refs": ["2Kgs 24:8"],
+      "section": "when-where"
     },
     {
       "text": "He surrendered, and Nebuchadnezzar carried him off to Babylon.",
       "certainty": "scripture",
-      "refs": ["2Kgs 24:12-15"]
+      "refs": ["2Kgs 24:12-15"],
+      "section": "story"
     },
     {
       "text": "In the thirty-seventh year of his exile, Evil-merodach released him and gave him a daily allowance.",
       "certainty": "scripture",
-      "refs": ["2Kgs 25:27-30"]
+      "refs": ["2Kgs 25:27-30"],
+      "section": "end"
     },
     {
       "text": "Clay tablets from Babylon list oil rations for Jehoiachin, king of Judah, and his sons.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jehoiachins-rations-tablets", "wikipedia-jeconiah"]
+      "sources": [
+        "wikipedia-jehoiachins-rations-tablets",
+        "wikipedia-jeconiah"
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "Whether Jeremiah's word that none of Jehoiachin's descendants would rule was later lifted is read in different ways.",
+      "certainty": "debated",
+      "refs": ["Jer 22:30", "Hag 2:23", "Matt 1:12"],
+      "sources": ["wikipedia-jeconiah", "wikipedia-zerubbabel"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "Lifted",
+          "text": "Rabbinic tradition says he repented in prison and God revoked the decree, so that he became an ancestor of the Messiah; Haggai's signet ring promise to his grandson is often read the same way.",
+          "sources": ["wikipedia-jeconiah", "wikipedia-zerubbabel"]
+        },
+        {
+          "label": "It held",
+          "text": "Others note that no descendant of his ever ruled Judah as king: his grandson Zerubbabel was a Persian governor, and scholars differ on whether Haggai promised more.",
+          "sources": ["wikipedia-zerubbabel"]
+        }
+      ]
+    },
+    {
+      "text": "Whether 1 Chronicles 3:17 names a son called Assir or calls Jeconiah the captive is read both ways.",
+      "certainty": "debated",
+      "refs": ["1Chr 3:17-18"],
+      "sources": ["wikipedia-jeconiah"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A son, Assir",
+          "text": "Some lists take the Hebrew word assir as a name, giving him eight sons with Assir first.",
+          "sources": ["wikipedia-jeconiah"]
+        },
+        {
+          "label": "The captive",
+          "text": "Others, the BSB among them, read the word as a description, “Jeconiah the captive” (1 Chronicles 3:17), giving seven sons.",
+          "sources": ["bsb"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["2Kgs 24:6-17", "2Kgs 25:27-30"],
-    "people": ["nebuchadnezzar", "evil-merodach", "zedekiah"],
+    "passages": [
+      "2Kgs 24:6-17",
+      "2Kgs 25:27-30",
+      "2Chr 36:8-10",
+      "Jer 22:24-30",
+      "Jer 24:1-10",
+      "Jer 52:31-34",
+      "1Chr 3:16-18",
+      "Matt 1:11-12"
+    ],
+    "people": [
+      "nebuchadnezzar",
+      "evil-merodach",
+      "zedekiah",
+      "jehoiakim",
+      "jeremiah",
+      "zerubbabel",
+      "ezekiel"
+    ],
     "places": ["jerusalem", "babylon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jehoiachin, also called Jeconiah and Coniah, was a king of Judah for only three months. In 597 BC, at eighteen, he surrendered Jerusalem to Nebuchadnezzar and was taken to Babylon with his family and thousands of his people.[^wikipedia-jeconiah] He spent thirty-seven years as a captive before a new king of Babylon set him free and gave him a seat at his table (2 Kings 25:27-30). Clay tablets from Babylon still list his rations.[^wikipedia-jehoiachins-rations-tablets]"
+      ],
+      "when-where": [
+        "Jehoiachin was born in Jerusalem near the end of the 600s BC, the son of King Jehoiakim. He was eighteen when he became king (2 Kings 24:8). One reading places the start of his reign in December 598 BC; it lasted three months and ten days (2 Chronicles 36:9).[^wikipedia-jeconiah]",
+        "The Babylonian Chronicle dates the capture of Jerusalem to the second day of Adar, 16 March 597 BC.[^wikipedia-jeconiah] He lived the rest of his life in Babylon, first as a prisoner and, from about 562 BC, as a guest at the court.[^wikipedia-jeconiah][^wikipedia-amel-marduk]"
+      ],
+      "family": [
+        "His father was Jehoiakim and his grandfather Josiah. His mother was “Nehushta daughter of Elnathan; she was from Jerusalem” (2 Kings 24:8). His uncle Mattaniah, renamed Zedekiah, became king after him (2 Kings 24:17). He had wives, for they went into exile with him (2 Kings 24:15).",
+        "Chronicles lists his sons: Shealtiel, Malchiram, Pedaiah, Shenazzar, Jekamiah, Hoshama and Nedabiah (1 Chronicles 3:17-18). Some lists add an eighth, Assir, where the BSB reads “Jeconiah the captive” (1 Chronicles 3:17).[^wikipedia-jeconiah] Through Shealtiel, or through Pedaiah in one reading, he was the grandfather of Zerubbabel, who led the exiles home (Matthew 1:12).[^wikipedia-jeconiah][^wikipedia-zerubbabel]"
+      ],
+      "role": [
+        "He was the king of Judah between his father Jehoiakim and his uncle Zedekiah, and so one of the last kings of David's line to sit in Jerusalem (2 Kings 24:6, 17).",
+        "Even in exile he stayed a king to many. Babylon's own tablets still call him “king of the land of Yahudu,”[^wikipedia-jehoiachins-rations-tablets] and the prophet Ezekiel counted the years from his captivity: “it was the fifth year of the exile of King Jehoiachin” (Ezekiel 1:2). The false prophet Hananiah promised that God would bring him home (Jeremiah 28:4)."
+      ],
+      "story": [
+        "His father died while Babylon was turning on Judah, and Jehoiachin “reigned in his place” (2 Kings 24:6). Within weeks “the servants of Nebuchadnezzar king of Babylon marched up to Jerusalem, and the city came under siege” (2 Kings 24:10), and Nebuchadnezzar came to the city himself.",
+        "Jehoiachin gave up. He, “his mother, his servants, his commanders, and his officials all surrendered to the king of Babylon” (2 Kings 24:12). Nebuchadnezzar took the treasures of the temple and the palace, and carried off the leaders, the soldiers and “the craftsmen and metalsmiths” (2 Kings 24:13-16). Kings counts “ten thousand captives in all” (2 Kings 24:14), while Jeremiah's list gives 3,023 Jews for Nebuchadnezzar's seventh year (Jeremiah 52:28).",
+        "Esther places Mordecai's family, or Mordecai himself, among those taken with him (Esther 2:6), and the priest Ezekiel, an exile “in the land of the Chaldeans” (Ezekiel 1:3), dated his visions by this exile (Ezekiel 1:2). Jeremiah, left behind in Jerusalem, saw two baskets of figs and was told that the exiles who went with Jeconiah were the good figs (Jeremiah 24:1, 5).",
+        "Thirty-seven years later, “in the year Evil-merodach became king of Babylon, he released King Jehoiachin of Judah from prison” (2 Kings 25:27). The new king “set his throne above the thrones of the other kings who were with him in Babylon” (2 Kings 25:28)."
+      ],
+      "character": [
+        "The Bible gives him one line of judgment: “he did evil in the sight of the LORD, just as his father had done” (2 Kings 24:9). It records no words of his own and no deeds beyond his surrender.",
+        "Jeremiah's words about him are sad more than angry: “Is this man Coniah a despised and shattered pot, a jar that no one wants?” (Jeremiah 22:28). He reigned only three months, at eighteen, with an army at his gates, and much of what the text says about him is about what was done to him."
+      ],
+      "allies-rivals": [
+        "Nebuchadnezzar II took him captive, and Nebuchadnezzar's son Evil-merodach, Amel-Marduk in Babylonian, set him free soon after coming to the throne in 562 BC.[^wikipedia-amel-marduk][^wikipedia-jeconiah] His uncle Zedekiah ruled in his place and was the last king of Judah (2 Kings 24:17).",
+        "The prophets disagreed about him. Hananiah promised, “I will restore to this place Jeconiah son of Jehoiakim” (Jeremiah 28:4). Jeremiah said the opposite: “You will never return to the land for which you long” (Jeremiah 22:27)."
+      ],
+      "end": [
+        "He did not die in prison. After his release “he dined regularly at the king's table for the rest of his life,” and the king gave him a daily portion “until the day of his death” (Jeremiah 52:33-34). When and where he died is not recorded. The books of Kings end with him, still alive in Babylon (2 Kings 25:30)."
+      ],
+      "later": [
+        "Jeremiah's hardest word was about his line: “Enroll this man as childless, a man who will not prosper in his lifetime. None of his descendants will prosper to sit on the throne of David or to rule again in Judah” (Jeremiah 22:30). God had said that even if Coniah “were a signet ring on My right hand, I would pull you off” (Jeremiah 22:24).",
+        "Haggai later turns that picture around for his grandson: “I will make you like My signet ring, for I have chosen you” (Haggai 2:23). Matthew lists him in Jesus' family tree: “After the exile to Babylon: Jeconiah was the father of Shealtiel” (Matthew 1:12). How the curse and the promise fit together is read in different ways.[^wikipedia-jeconiah][^wikipedia-zerubbabel]"
+      ],
+      "outside": [
+        "Between 1899 and 1917 Robert Koldewey's dig at Babylon found clay tablets in a vaulted building near the Ishtar Gate. Written in Akkadian cuneiform, they list oil rations for captives and craftsmen at the court, and they name Ya'u-kīnu, “king of the land of Yahudu,” with five royal sons.[^wikipedia-jehoiachins-rations-tablets] One line reads “2½ sila for the five sons of the Judean king,” a sila being about 800 ml.[^wikipedia-jehoiachins-rations-tablets]",
+        "The tablets are usually dated about 592 BC, though the archive runs from about 595 to 570 BC.[^wikipedia-jeconiah][^wikipedia-jehoiachins-rations-tablets] One of them, VAT 16378, is in the Pergamon Museum in Berlin.[^wikipedia-jehoiachins-rations-tablets] The Babylonian Chronicle, a separate record, gives the date Jerusalem fell to Nebuchadnezzar in 597 BC.[^wikipedia-jeconiah][^wikipedia-babylonian-chronicles]",
+        "Later Jewish tradition tells more: that his wife was later allowed to join him in prison, and that he repented there. These stories come from rabbinic writings and are not in the Bible.[^wikipedia-jeconiah]"
+      ],
+      "art": [
+        "Michelangelo painted him in one of the lunettes of the Sistine Chapel, among Jesus' ancestors, with Josiah and Shealtiel. Guillaume Rouillé's book of portraits, published in 1553, gave him an imagined face, and William Hole later drew his surrender to Nebuchadnezzar.[^wikipedia-jeconiah]"
+      ],
+      "questions": [
+        "Was Jehoiachin right to surrender the city?",
+        "Why does Kings end with a captive king eating at Babylon's table?",
+        "How can Jeremiah's curse on his line fit with his place in Jesus' family tree?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judah for three months",
+      "when-where": "Jerusalem, then Babylon, 597 BC",
+      "story": "Surrendered; freed after 37 years"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "3 months",
+          "label": "and ten days on the throne",
+          "source": "wikipedia-jeconiah"
+        },
+        {
+          "value": "16 Mar 597 BC",
+          "label": "Jerusalem taken, by the Babylonian Chronicle",
+          "source": "wikipedia-jeconiah"
+        }
+      ],
+      "story": [
+        {
+          "value": "37 years",
+          "label": "a captive before his release",
+          "source": "wikipedia-jeconiah"
+        }
+      ],
+      "outside": [
+        {
+          "value": "VAT 16378",
+          "label": "a rations tablet, Pergamon Museum, Berlin",
+          "source": "wikipedia-jehoiachins-rations-tablets"
+        },
+        {
+          "value": "~800 ml",
+          "label": "one sila of oil, the tablets' unit",
+          "source": "wikipedia-jehoiachins-rations-tablets"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "look-closer",
+        "text": "Was he eight or eighteen? 2 Kings 24:8 says eighteen. The traditional Hebrew text of 2 Chronicles 36:9 says eight. The BSB, like many translations, reads eighteen in both places.[^wikipedia-jeconiah]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Jehoiachin is one of the few kings of Judah named in a Babylonian record. A ration list found near the Ishtar Gate gives oil to “the king of Judah” and his five sons, alongside other captives and craftsmen at the court.[^wikipedia-jehoiachins-rations-tablets]"
+      },
+      "later": {
+        "kind": "in-dispute",
+        "text": "Jeremiah says none of his descendants would sit on David's throne (Jeremiah 22:30), yet Matthew traces Jesus' line through him. Rabbinic tradition says he repented and the decree was lifted; others say no son of his ever reigned, and the promise passed in another way.[^wikipedia-jeconiah]"
+      }
+    }
+  }
 }

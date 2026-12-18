@@ -8,35 +8,94 @@
   "original": {
     "lang": "hebrew",
     "text": "צִידוֹן",
-    "translit": "Tsidon"
+    "translit": "Tsidon",
+    "meaning": "probably fishery or fishing town"
   },
-  "aliases": [],
+  "aliases": ["Saida", "Greater Sidon"],
   "placeholder": "place-levant-large",
   "summary": "A Phoenician port city north of Tyre. Jezebel was the daughter of its king, and Zarephath belonged to it.",
   "claims": [
     {
       "text": "Jezebel was the daughter of Ethbaal king of the Sidonians.",
       "certainty": "scripture",
-      "refs": ["1Kgs 16:31"]
+      "refs": ["1Kgs 16:31"],
+      "section": "rulers"
     },
     {
       "text": "God sent Elijah to Zarephath of Sidon.",
       "certainty": "scripture",
-      "refs": ["1Kgs 17:9"]
+      "refs": ["1Kgs 17:9"],
+      "section": "events"
     },
     {
       "text": "Sidon was one of the oldest Phoenician cities; it is in modern Lebanon.",
       "certainty": "consensus",
-      "sources": ["wikipedia-sidon"]
+      "sources": ["wikipedia-sidon"],
+      "section": "today"
+    },
+    {
+      "text": "Whether Ethbaal, Jezebel's father, ruled Sidon itself or Tyre is debated.",
+      "certainty": "debated",
+      "refs": ["1Kgs 16:31"],
+      "sources": [
+        "wikipedia-ithobaal-i",
+        "josephus-against-apion-1-18",
+        "wikipedia-phoenicia"
+      ],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "King of Tyre",
+          "text": "Josephus, quoting the Phoenician writer Menander, lists Ithobaal, a priest of Astarte, among the kings of Tyre, and many take him to be the Bible's Ethbaal; by then Tyre and Sidon seem to have been one kingdom, and its kings were called kings of the Sidonians.",
+          "sources": [
+            "wikipedia-ithobaal-i",
+            "josephus-against-apion-1-18",
+            "wikipedia-phoenicia"
+          ]
+        },
+        {
+          "label": "King of the Sidonians",
+          "text": "1 Kings calls him only king of the Sidonians, and read on its own the title points to Sidon.",
+          "sources": ["wikipedia-ithobaal-i"]
+        }
+      ]
+    },
+    {
+      "text": "Readers differ on whether Jacob's blessing stretches Zebulun's land to the city of Sidon.",
+      "certainty": "debated",
+      "refs": ["Gen 49:13"],
+      "sources": ["wikipedia-sidon"],
+      "section": "setting",
+      "positions": [
+        {
+          "label": "Not the city",
+          "text": "Rashi and Radak read the verse as not placing the city of Sidon inside Zebulun's territory.",
+          "sources": ["wikipedia-sidon"]
+        },
+        {
+          "label": "To the city",
+          "text": "Elazar Rokeach of Worms understood the border to reach Sidon itself.",
+          "sources": ["wikipedia-sidon"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": [
-      "Gen 10:19",
-      "1Kgs 11:1",
+      "Gen 10:15-19",
+      "Gen 49:13",
+      "Judg 18:7",
+      "1Kgs 5:6",
+      "1Kgs 11:1-5",
       "1Kgs 16:31",
-      "1Kgs 17:9",
-      "Luke 4:26"
+      "1Kgs 17:8-24",
+      "Isa 23:1-12",
+      "Ezek 28:20-23",
+      "Matt 15:21-28",
+      "Mark 7:24-31",
+      "Luke 4:26",
+      "Acts 12:20",
+      "Acts 27:3"
     ],
     "people": ["jezebel", "elijah"],
     "places": ["tyre", "zarephath"]
@@ -47,5 +106,140 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Sidon was one of the great port cities of the Phoenicians, on the coast of what is now Lebanon, and it may have been the oldest of them.[^wikipedia-sidon] Genesis calls Sidon the firstborn of Canaan. Jezebel was the daughter of a king of the Sidonians, and Elijah was sent to a widow in a Sidonian village. Jesus traveled through its region, and Paul visited friends there on his way to Rome. Today it is the Lebanese city of Saida.[^wikipedia-sidon]"
+      ],
+      "today": [
+        "Sidon, Saida in Arabic, is a city on the coast of southern Lebanon, about 40 km south of Beirut and about 40 km north of Tyre.[^wikipedia-sidon] About 80,000 people live within the city limits, and more than a quarter of a million in the wider area.[^wikipedia-sidon]",
+        "Among its registered voters in 2014, about 72 percent were Sunni Muslims, 11 percent Shia Muslims and 16 percent Christians. The Palestinian refugee camps of Ein el-Hilweh and Mieh Mieh, settled in 1948, lie at its edge, and the city is the seat of the Melkite Greek Catholic Archbishop of Sidon.[^wikipedia-sidon]"
+      ],
+      "size": [
+        "Sidon was a city from early in its history. Isaiah calls it “the stronghold of the sea” (Isaiah 23:4), and Joshua speaks of “Greater Sidon” (Joshua 11:8). No count of its ancient people survives.",
+        "The modern city covers about 7.8 km², and its wider urban area about 25 km².[^wikipedia-sidon] It was a fishing town of about 10,000 people in 1900, and it has grown many times over since.[^wikipedia-sidon]"
+      ],
+      "setting": [
+        "Sidon sits on a low stretch of the Mediterranean coast with the mountains of Lebanon behind it. Ancient Sidon had two harbors, and a small island just offshore, now joined to the shore by a causeway about 80 m long, once held a temple of Melqart.[^wikipedia-sidon][^wikipedia-sidon-sea-castle] The Awali River reaches the sea just to the north, and the sanctuary of Eshmun stands on its bank about 2 km northeast of the city.[^wikipedia-temple-of-eshmun]",
+        "Behind it lay the cedar forests the Sidonians were famous for cutting. Solomon wrote to Hiram that “there are none among us as skilled in logging as the Sidonians” (1 Kings 5:6). Its people even had their own name for Mount Hermon: “the Sidonians call Sirion” (Deuteronomy 3:9).",
+        "In the Bible Sidon marks the north end of Canaan: “the borders of Canaan extended from Sidon toward Gerar as far as Gaza” (Genesis 10:19). Asher's land ran “as far as Greater Sidon” (Joshua 19:28), and Jacob's blessing says Zebulun's “border shall extend to Sidon” (Genesis 49:13), though readers differ on whether that means the city itself.[^wikipedia-sidon]"
+      ],
+      "rulers": [
+        "Bronze Age: about 1350 BC part of Egypt's empire, under a local ruler named Zimredda.[^wikipedia-sidon] 800s BC: Ithobaal, the Bible's “Ethbaal king of the Sidonians” (1 Kings 16:31), ruled a kingdom that by then joined Tyre and Sidon; Josephus counts him among the kings of Tyre.[^wikipedia-ithobaal-i][^josephus-against-apion-1-18]",
+        "Assyria: Sennacherib took Sidon by force in 701 BC, and Esarhaddon captured it in 677 BC after its king Abdi-Milkutti rebelled, made it an Assyrian province and carried off many of its people.[^wikipedia-sennacheribs-campaign-in-the-levant][^wikipedia-esarhaddon] Babylon: Nebuchadnezzar II brought it into his empire.[^wikipedia-sidon] Persia: one of four Phoenician kingdoms under the Great King, with its own kings, until a failed revolt against Artaxerxes III in the mid-300s BC.[^wikipedia-phoenicia]",
+        "Alexander the Great took the city in 333 BC; it opened its gates to him, unlike Tyre.[^wikipedia-sidon][^wikipedia-phoenicia] Under his successors and then Rome it kept some self-rule, and the emperor Elagabalus made it a Roman colony.[^wikipedia-sidon] Muslim rule came in 636. The Crusaders took it in 1110, lost it to Saladin in 1187 and won it back in 1197. From the early 1500s the Ottomans ruled it, as the capital of the province of Sidon, then the French Mandate, and now Lebanon.[^wikipedia-sidon]"
+      ],
+      "history": [
+        "People lived at Sidon very early: stone tools from the Old Stone Age have been found there, and layers from the Early Bronze Age, about 3200 BC.[^wikipedia-sidon] By the Middle Bronze Age it was a port trading with Egypt.[^wikipedia-sidon]",
+        "In the Iron Age it was one of the leading Phoenician cities, and its fleet sailed with the Persians at Salamis in 480 BC.[^wikipedia-sidon] It was struck hard twice: by Esarhaddon in 677 BC, who built a new city on its ruins, and after the revolt against Artaxerxes III in the 300s BC.[^wikipedia-esarhaddon][^wikipedia-phoenicia]",
+        "After an earthquake in AD 551 the famous law school of Beirut moved to Sidon for a time.[^wikipedia-sidon] Under the Crusaders it was the center of the Lordship of Sidon, a vassal state of the Kingdom of Jerusalem, until the Ayyubids in 1249 and the Mongols in 1260 left it in ruins. In the 1700s it lived on the cotton trade, and in 1840 a British fleet under Admiral Charles Napier shelled it.[^wikipedia-sidon]"
+      ],
+      "events": [
+        "Genesis lists Sidon as Canaan's “firstborn” (Genesis 10:15). In the time of the judges the Israelites served “the gods of Aram, Sidon, and Moab” (Judges 10:6), and God reminds them that “Sidonians, Amalekites, and Maonites oppressed you” (Judges 10:12). The Danites took Laish because it was “far from Sidon and had no alliance with anyone” (Judges 18:28).",
+        "Sidonians cut cedar for the temple: “the Sidonians and Tyrians had brought a large quantity of cedar logs to David” (1 Chronicles 22:4). Solomon loved foreign women, among them women of Sidon, and “followed Ashtoreth the goddess of the Sidonians” (1 Kings 11:1, 5).",
+        "King Ahab married “Jezebel the daughter of Ethbaal king of the Sidonians” and began to worship Baal (1 Kings 16:31). In the drought, God sent Elijah to “Zarephath of Sidon,” where a widow fed him (1 Kings 17:9).",
+        "The prophets spoke against it. Isaiah calls on “you merchants of Sidon, whose traders have crossed the sea” (Isaiah 23:2), and Ezekiel is told, “set your face against Sidon and prophesy against her” (Ezekiel 28:21). After the exile, the returning Jews paid “the people of Sidon and Tyre to bring cedar logs from Lebanon to Joppa by sea” for the second temple (Ezra 3:7).",
+        "Crowds from “the vicinity of Tyre and Sidon” came to hear Jesus (Mark 3:8). He went to “the district of Tyre and Sidon,” where a Canaanite woman begged him to heal her daughter (Matthew 15:21-22), and he went back “through Sidon to the Sea of Galilee” (Mark 7:31). He said it would be “more bearable for Tyre and Sidon on the day of judgment” than for the towns that saw his miracles (Matthew 11:22).",
+        "The people of Tyre and Sidon made peace with Herod Agrippa “because their region depended on the king's country for food” (Acts 12:20). On his voyage to Rome, Paul “landed at Sidon,” and the centurion let him “visit his friends and receive their care” (Acts 27:3)."
+      ],
+      "people": [
+        "Kings of Sidon known from its own stones include Eshmunazar II, who reigned about 539 to 525 BC, and Bodashtart, who built at the temple of Eshmun;[^wikipedia-eshmunazar-ii-sarcophagus][^wikipedia-temple-of-eshmun] Tabnit, who reigned about 549 to 539 BC;[^wikipedia-phoenicia] and Abdalonymus in the 300s BC.[^wikipedia-sidon]",
+        "In the Bible, Jezebel was the daughter of “Ethbaal king of the Sidonians” (1 Kings 16:31). The widow who fed Elijah lived in “Zarephath of Sidon” (1 Kings 17:9), and Jesus pointed to her: Elijah was sent “to the widow of Zarephath in Sidon” (Luke 4:26). The mother whose daughter Jesus healed in the region of Tyre was “a Greek woman of Syrophoenician origin” (Mark 7:26)."
+      ],
+      "stood": [
+        "The sanctuary of Eshmun, the god of healing, stands on the Awali River. The site was in use from the 600s BC; Eshmunazar II built the temple, and Bodashtart and later kings enlarged it. Its podium stands 22 m high, a granite seat called the Throne of Astarte stands in its chapel, and basins fed by canals from the river held water for washing.[^wikipedia-temple-of-eshmun]",
+        "On the offshore island stood a temple of Melqart, the god of Tyre.[^wikipedia-sidon-sea-castle] Herod the Great built a theater here, and finds from an underground Mithraeum, a shrine of the god Mithras, are kept in the Louvre.[^wikipedia-sidon]",
+        "The Crusaders built the Sea Castle on the island in 1228; the Mamluks rebuilt it and added the long causeway, and Fakhr al-Din II restored it in the 1600s.[^wikipedia-sidon-sea-castle] In the old city stands the Khan al-Franj, a 1500s inn with a large courtyard and a central fountain, where French merchants once lodged.[^wikipedia-sidon]"
+      ],
+      "daily-life": [
+        "Sidon lived by the sea. Isaiah speaks of its traders crossing the sea (Isaiah 23:2), and Ezekiel says “the men of Sidon and Arvad” rowed Tyre's ships (Ezekiel 27:8). Its people cut and shipped cedar (1 Kings 5:6; Ezra 3:7), and it relied on inland farms for food (Acts 12:20).",
+        "It made fine goods. Homer praised its craftsmen's glass, purple dyes and embroidery, and its glass was made on a large scale. A large mound of discarded murex shells near the southern harbor shows where purple dye was made.[^wikipedia-sidon] Olive oil was pressed in its farmland at Chhim.[^wikipedia-sidon]",
+        "The old basin is now a fishing port, and a new fish market auctions the catch every morning. The Soap Museum in the old city shows how the region's soap was made.[^wikipedia-sidon]"
+      ],
+      "archaeology": [
+        "On 19 January 1855 workmen digging southeast of the city found the black stone coffin of Eshmunazar II. Its lid carries 22 lines of Phoenician, the second longest Phoenician inscription known, and it is now in the Louvre.[^wikipedia-eshmunazar-ii-sarcophagus] From 1887 the Ottomans dug the royal burial ground at Ayaa and took its coffins to Istanbul, among them the Alexander Sarcophagus, which was probably made for King Abdalonymus rather than for Alexander.[^wikipedia-sidon]",
+        "French teams dug at the castle of St Louis from 1914 to 1920. Maurice Dunand excavated the sanctuary of Eshmun from 1963 until the Lebanese civil war in 1975.[^wikipedia-sidon][^wikipedia-temple-of-eshmun] Since 1998 a British Museum team led by Claude Doumet-Serhal has dug the College Site in the city, finding Early Bronze Age remains and Bronze Age burials.[^wikipedia-sidon]"
+      ],
+      "visiting": [
+        "Sidon is a living city, and its old sites are in and around it. The Sea Castle has two towers joined by a wall, with a stair to a roof that looks over the old city and the fishing harbor.[^wikipedia-sidon-sea-castle] The Khan al-Franj and the Soap Museum are in the old city.[^wikipedia-sidon]",
+        "The sanctuary of Eshmun, 2 km northeast, is open to visitors, though sources differ on whether it charges a fee. Its finest altar, the Tribune of Eshmun, is in the National Museum of Beirut. In 2024 UNESCO gave the site enhanced protection.[^wikipedia-temple-of-eshmun]"
+      ]
+    },
+    "hover": {
+      "today": "Saida, on Lebanon's south coast",
+      "events": "Jezebel's home; Elijah's widow"
+    },
+    "eras": {
+      "patriarchs": "Canaan's firstborn; its north end",
+      "exodus": "Port under Egypt, about 1350 BC",
+      "conquest-judges": "Sidonians oppress Israel",
+      "kingdom": "Its loggers cut Solomon's cedar",
+      "divided-kingdom": "Ethbaal's city; Jezebel's home",
+      "exile": "Under Nebuchadnezzar's Babylon",
+      "return": "Persian port shipping temple cedar",
+      "jesus": "Crowds come from Tyre and Sidon",
+      "early-church": "Paul lands and sees friends",
+      "after-the-bible": "Saida, a port city in Lebanon"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~80,000",
+          "label": "people in the city itself",
+          "source": "wikipedia-sidon"
+        },
+        {
+          "value": "~40 km",
+          "label": "south of Beirut, and north of Tyre",
+          "source": "wikipedia-sidon"
+        }
+      ],
+      "size": [
+        {
+          "value": "7.8 km²",
+          "label": "area of the modern city",
+          "source": "wikipedia-sidon"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "677 BC",
+          "label": "Esarhaddon makes Sidon an Assyrian province",
+          "source": "wikipedia-esarhaddon"
+        },
+        {
+          "value": "1110",
+          "label": "taken by the Crusaders",
+          "source": "wikipedia-sidon"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1855",
+          "label": "Eshmunazar II's coffin found",
+          "source": "wikipedia-eshmunazar-ii-sarcophagus"
+        },
+        {
+          "value": "22 lines",
+          "label": "of Phoenician on its lid",
+          "source": "wikipedia-eshmunazar-ii-sarcophagus"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "The Bible calls Jezebel's father “Ethbaal king of the Sidonians” (1 Kings 16:31), yet Josephus lists the same king, Ithobaal, among the kings of Tyre. By his day the two cities seem to have been one kingdom, so the title may name the people of the whole coast rather than the city.[^wikipedia-ithobaal-i][^josephus-against-apion-1-18]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "Homer knew Sidon for its glass, its purple dye and its women's embroidery, and in the Odyssey the swineherd Eumaeus says he was stolen away as a child from Sidon, where his father was king.[^wikipedia-sidon]"
+      },
+      "archaeology": {
+        "kind": "look-closer",
+        "text": "Ezra says cedar for the second temple came by sea from Sidon and Tyre to Joppa (Ezra 3:7). Eshmunazar II's coffin, from about the same years, boasts that the Persian “Lord of Kings” gave Sidon Dor and Joppa, in the plain of Sharon.[^wikipedia-eshmunazar-ii-sarcophagus]"
+      }
+    }
+  }
 }

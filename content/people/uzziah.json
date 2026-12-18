@@ -17,32 +17,75 @@
     {
       "text": "Azariah son of Amaziah became king of Judah at sixteen and reigned fifty-two years in Jerusalem.",
       "certainty": "scripture",
-      "refs": ["2Kgs 15:1-2"]
+      "refs": ["2Kgs 15:1-2"],
+      "section": "role"
     },
     {
       "text": "The LORD afflicted the king with leprosy, and his son Jotham governed the people.",
       "certainty": "scripture",
-      "refs": ["2Kgs 15:5"]
+      "refs": ["2Kgs 15:5"],
+      "section": "story"
     },
     {
       "text": "Amos dates his words to the days when Uzziah was king of Judah.",
       "certainty": "scripture",
-      "refs": ["Amos 1:1"]
+      "refs": ["Amos 1:1"],
+      "section": "later"
     },
     {
       "text": "Zechariah remembers people fleeing from the earthquake in the days of Uzziah.",
       "certainty": "scripture",
-      "refs": ["Zech 14:5"]
+      "refs": ["Zech 14:5"],
+      "section": "later"
     },
     {
       "text": "Uzziah reigned in the first half of the 8th century BC. Edwin Thiele dates his sole rule from about 768 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-uzziah"]
+      "sources": ["wikipedia-uzziah"],
+      "section": "when-where"
     },
     {
       "text": "A stone tablet from about the 1st century AD says the bones of Uzziah king of Judah were brought there, which may point to a later reburial.",
       "certainty": "consensus",
-      "sources": ["wikipedia-uzziah"]
+      "sources": ["wikipedia-uzziah"],
+      "section": "outside"
+    },
+    {
+      "text": "Whether Tiglath-pileser III's annals name Uzziah, as “Azriyau of Yaudi,” is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-uzziah", "wikipedia-tiglath-pileser-iii"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Uzziah",
+          "text": "Older scholars, and Thiele after them, read the annals as naming Uzziah, who would then have led a western alliance against Assyria about 739 BC.",
+          "sources": ["wikipedia-uzziah"]
+        },
+        {
+          "label": "Someone else",
+          "text": "Nadav Na'aman placed the key fragment in Sennacherib's time, where it would concern Hezekiah, and other Azriyau lines are not tied to Judah, so many now think the match doubtful.",
+          "sources": ["wikipedia-uzziah"]
+        }
+      ]
+    },
+    {
+      "text": "Josephus says the great earthquake struck at the moment Uzziah went in to burn incense, but the Bible does not link the two, and the quake is usually dated about 760 BC, years before his leprosy by Thiele's dates.",
+      "certainty": "debated",
+      "refs": ["Amos 1:1", "2Chr 26:16-21"],
+      "sources": ["josephus-antiquities-9", "wikipedia-uzziah"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "One day",
+          "text": "Josephus, and the Talmud with him, tell of the temple splitting open and the sun's rays striking the king's face as the leprosy broke out.",
+          "sources": ["josephus-antiquities-9", "wikipedia-uzziah"]
+        },
+        {
+          "label": "Two events",
+          "text": "Most historians treat them as separate: the earthquake layers at Hazor, Gezer and Lachish point to about 760 BC, while Thiele dates the leprosy to about 751 BC.",
+          "sources": ["wikipedia-uzziah"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -50,5 +93,110 @@
     "people": ["amos", "isaiah", "jeroboam-ii"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Uzziah, also called Azariah, became king of Judah at sixteen and reigned fifty-two years, one of the longest reigns in Jerusalem (2 Kings 15:2). He won wars, built towers and loved farming, and Judah grew strong under him. Then, in his pride, he went into the temple to burn incense, which only priests could do, and he was struck with leprosy (2 Chronicles 26:16-19). Isaiah saw his great vision of God “In the year that King Uzziah died” (Isaiah 6:1)."
+      ],
+      "when-where": [
+        "Uzziah ruled Judah from Jerusalem in the first half of the 700s BC. Dates differ by scholar. Edwin Thiele has him reign beside his father Amaziah from about 792 BC, alone from about 768 BC, and die about 740 BC; William Albright gave 783 to 742 BC.[^wikipedia-uzziah] The fifty-two years of 2 Kings 15:2 likely count the years he shared the throne.[^wikipedia-uzziah]",
+        "His reign overlapped that of Jeroboam II in Israel, a time of peace and wealth for both kingdoms before Assyria pressed west.[^wikipedia-jeroboam-ii] Judah's reach ran from the Philistine plain to Elath on the Red Sea, which he rebuilt (2 Kings 14:22)."
+      ],
+      "family": [
+        "He was the son of King Amaziah, and his mother was Jecoliah of Jerusalem (2 Kings 15:2). Kings mostly calls him Azariah and Chronicles Uzziah. The names are close in Hebrew, and some think “Azariah” arose from a copying slip.[^wikipedia-uzziah] Uzziah means “my strength is the LORD.”[^wikipedia-uzziah]",
+        "His wife was Jerusha daughter of Zadok, mother of his son and heir Jotham (2 Kings 15:33). Through Jotham, Ahaz and Hezekiah, Uzziah stands in the royal line of David that Matthew traces to Jesus (Matthew 1:9)."
+      ],
+      "role": [
+        "Uzziah came to the throne young, after his father Amaziah was killed in a plot.[^wikipedia-amaziah-of-judah] Then “all the people of Judah took Azariah, who was sixteen years old, and made him king in place of his father Amaziah” (2 Kings 14:21).",
+        "Chronicles shows him as soldier, builder and farmer. He fortified Jerusalem's gates, equipped his army with “shields, spears, helmets, armor, bows, and slingstones” (2 Chronicles 26:14), and set up machines on the towers “to shoot arrows and catapult large stones” (2 Chronicles 26:15). He ruled the largest Judah since the split from Israel.[^wikipedia-uzziah]"
+      ],
+      "story": [
+        "He began well. “He sought God throughout the days of Zechariah, who instructed him in the fear of God. And as long as he sought the LORD, God gave him success” (2 Chronicles 26:5).",
+        "He fought the Philistines and tore down the walls of Gath, Jabneh and Ashdod. He beat the Arabs and the Meunites, the Ammonites paid him tribute, and “his fame spread as far as the border of Egypt” (2 Chronicles 26:6-8). He also loved the land: “he built towers in the desert and dug many cisterns,” and kept farmers and vinedressers, for “he was a lover of the soil” (2 Chronicles 26:10).",
+        "Then came the turn. “But when Uzziah became powerful, his arrogance led to his own destruction” (2 Chronicles 26:16). He went into the temple to burn incense on the altar of incense. Azariah the priest and eighty priests followed him in to stop him. As he raged at them with a censer in his hand, “leprosy broke out on his forehead” (2 Chronicles 26:19).",
+        "He hurried out and lived “in isolation, leprous and cut off from the house of the LORD,” while his son Jotham ran the palace and governed the people (2 Chronicles 26:21). Kings tells the leprosy in one verse and gives no reason (2 Kings 15:5). The word for his illness covered many skin diseases, not only what we call leprosy today.[^wikipedia-tzaraath]",
+        "Amos dates his words “two years before the earthquake” in Uzziah's days (Amos 1:1). It was remembered for centuries, and digs at Hazor, Gezer and Lachish point to a great quake about 760 BC.[^wikipedia-uzziah] In 2021 excavators in the City of David in Jerusalem reported collapsed walls and broken pots from the mid-700s BC, which they linked to it.[^bas-jerusalem-earthquake-2021]"
+      ],
+      "words": [
+        "The Bible gives no words of Uzziah himself. The words remembered from his story are the priests' challenge in the temple: “Uzziah, you have no right to offer incense to the LORD. Only the priests, the descendants of Aaron, are consecrated to burn incense” (2 Chronicles 26:18)."
+      ],
+      "character": [
+        "Both Kings and Chronicles say “he did what was right in the eyes of the LORD” (2 Kings 15:3), though Kings adds that the high places were not removed (2 Kings 15:4). Chronicles makes his life a lesson: he was “helped tremendously until he became powerful” (2 Chronicles 26:15), and then his strength became his downfall.[^wikipedia-uzziah]",
+        "He was able and hard-working, a builder of cities and wells and a lover of farming. Yet when the priests stood in his way he “was enraged” (2 Chronicles 26:19), and his last years were spent cut off from the temple he had tried to serve in."
+      ],
+      "allies-rivals": [
+        "In his early years he was guided by Zechariah, who “instructed him in the fear of God” (2 Chronicles 26:5), not the later prophet of that name. In the temple his opponent was Azariah the chief priest with eighty priests, who “took their stand against King Uzziah” (2 Chronicles 26:18).",
+        "Abroad, he fought the Philistines, the Arabs of Gur-baal and the Meunites, and took tribute from the Ammonites (2 Chronicles 26:6-8). In the north, Jeroboam II ruled Israel through much of his reign (Amos 1:1). The prophets Isaiah, Hosea and Amos all began their work in his days (Isaiah 1:1; Hosea 1:1)."
+      ],
+      "end": [
+        "Uzziah lived his last years in a separate house, and Jotham governed for him from about 751 BC.[^wikipedia-uzziah] He died about 740 BC, at about sixty-eight by the Bible's numbers.[^wikipedia-uzziah] Josephus gives the same age.[^josephus-antiquities-9]",
+        "He was buried “near them in a field of burial that belonged to the kings,” set apart because the people said he was a leper (2 Chronicles 26:23). Kings says simply that he was buried with his fathers in the City of David (2 Kings 15:7). Josephus says he was buried alone in his own gardens.[^josephus-antiquities-9]"
+      ],
+      "later": [
+        "Isaiah dates his call by the king's death: “In the year that King Uzziah died, I saw the Lord seated on a throne, high and exalted” (Isaiah 6:1), about 740 BC.[^wikipedia-isaiah-6] In the temple where Uzziah had been struck, the prophet cries, “my eyes have seen the King, the LORD of Hosts” (Isaiah 6:5). Chronicles adds that Isaiah wrote down “the rest of the acts of Uzziah” (2 Chronicles 26:22).",
+        "The earthquake in his days was still remembered two centuries later: “You will flee as you fled from the earthquake in the days of Uzziah king of Judah” (Zechariah 14:5).[^wikipedia-uzziah] Matthew lists him among Jesus' ancestors (Matthew 1:8-9)."
+      ],
+      "outside": [
+        "Two stamp seals of unknown origin, which came to light in the 1800s, each belonged to a “minister of Uzziah,” one named Abiyah and the other Shubnayah. Scholars take them as the first real records of the king from his own time.[^wikipedia-uzziah]",
+        "In 1931 the scholar Eleazar Sukenik found a stone tablet in the collection of a Russian convent on the Mount of Olives. Written in Aramaic in a script of about AD 30 to 70, it reads: “Hither were brought the bones of Uzziah, king of Judah. Not to be opened.” It may mark a reburial some 700 years after his death; where it first came from is unknown.[^wikipedia-uzziah]",
+        "Tiglath-pileser III of Assyria lists an “Azriyau” among his enemies about 739 BC. Some scholars think this is Uzziah; others doubt it.[^wikipedia-uzziah][^wikipedia-tiglath-pileser-iii] Josephus retells his story with the temple torn open by the earthquake and a ray of sun striking the king's face.[^josephus-antiquities-9]"
+      ],
+      "art": [
+        "Rembrandt painted King Uzziah Stricken with Leprosy in 1635. Uzziah appears with Jotham and Ahaz in one of Michelangelo's lunettes of Jesus' ancestors on the Sistine Chapel ceiling, and among the kings in the north rose window of Chartres Cathedral.[^wikipedia-uzziah] Guillaume Rouillé's 1553 book of portraits gave him an imagined face.[^wikipedia-uzziah]"
+      ],
+      "questions": [
+        "Why do you think success led Uzziah to go where only priests could go?",
+        "What does Isaiah gain by dating his vision to the year Uzziah died?",
+        "Kings tells his leprosy in one verse; Chronicles tells why. What does each telling want readers to see?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judah for fifty-two years",
+      "when-where": "Jerusalem, about 790 to 740 BC",
+      "story": "Strong king, struck with leprosy"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "16",
+          "label": "his age when he became king",
+          "source": "wikipedia-uzziah"
+        },
+        {
+          "value": "52 years",
+          "label": "his reign, counting years beside his father",
+          "source": "wikipedia-uzziah"
+        }
+      ],
+      "story": [
+        {
+          "value": "about 760 BC",
+          "label": "the great earthquake, from the digs",
+          "source": "wikipedia-uzziah"
+        }
+      ],
+      "outside": [
+        {
+          "value": "AD 30 to 70",
+          "label": "date of the script on the Uzziah tablet",
+          "source": "wikipedia-uzziah"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "in-dispute",
+        "text": "Josephus says the earthquake struck the very moment Uzziah offered incense: the temple split, and a ray of sun fell on his face as the leprosy appeared. The Bible does not join the two, and the digs date the quake about 760 BC.[^josephus-antiquities-9][^wikipedia-uzziah]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "A stone tablet from Jesus' century says: “Hither were brought the bones of Uzziah, king of Judah. Not to be opened.” His bones seem to have been moved some 700 years after he died.[^wikipedia-uzziah]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Isaiah's call opens with a date, “In the year that King Uzziah died” (Isaiah 6:1), about 740 BC. The king who had pushed into the temple was gone, and there Isaiah cries, “my eyes have seen the King” (Isaiah 6:5).[^wikipedia-isaiah-6]"
+      }
+    }
+  }
 }

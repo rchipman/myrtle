@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "הָמָן",
-    "translit": "Haman"
+    "translit": "Haman",
+    "meaning": "uncertain; perhaps from a Persian word"
   },
   "aliases": ["Haman the Agagite", "Haman son of Hammedatha"],
   "placeholder": "babylonian",
@@ -17,27 +18,70 @@
     {
       "text": "Haman son of Hammedatha, the Agagite, was raised above all the king's princes, and the royal servants bowed to him.",
       "certainty": "scripture",
-      "refs": ["Esth 3:1-2"]
+      "refs": ["Esth 3:1-2"],
+      "section": "role"
     },
     {
       "text": "Enraged at Mordecai, he cast the Pur and won the king's decree to destroy the Jews on 13 Adar.",
       "certainty": "scripture",
-      "refs": ["Esth 3:5-13"]
+      "refs": ["Esth 3:5-13"],
+      "section": "story"
     },
     {
       "text": "Esther named him as her people's enemy, and he was hanged on the gallows he had built for Mordecai.",
       "certainty": "scripture",
-      "refs": ["Esth 7:6", "Esth 7:10"]
+      "refs": ["Esth 7:6", "Esth 7:10"],
+      "section": "end"
     },
     {
       "text": "Agagite links him to Agag, king of Amalek, whom Saul spared. In the Greek Additions he is called a Macedonian.",
       "certainty": "consensus",
-      "sources": ["wikipedia-haman", "wikipedia-agag"]
+      "sources": ["wikipedia-haman", "wikipedia-agag"],
+      "section": "family"
     },
     {
       "text": "At Purim his name is drowned out with noisemakers each time the scroll says it, and three-cornered pastries called hamantaschen are named for him.",
       "certainty": "consensus",
-      "sources": ["wikipedia-haman", "wikipedia-purim"]
+      "sources": ["wikipedia-haman", "wikipedia-purim"],
+      "section": "later"
+    },
+    {
+      "text": "Was Haman really descended from Agag?",
+      "certainty": "debated",
+      "refs": ["Esth 3:1", "1Sam 15:8"],
+      "sources": ["wikipedia-haman", "wikipedia-agag"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A family line",
+          "text": "Jewish tradition and Josephus take Agagite as descent from Agag, king of the Amalekites, which sets Haman against Mordecai, a descendant of Saul's family.",
+          "sources": ["wikipedia-agag", "josephus-antiquities-11"]
+        },
+        {
+          "label": "A label",
+          "text": "Some commentators read Agagite as a symbol, naming Haman an Amalekite in spirit, Israel's ancient enemy, rather than by birth.",
+          "sources": ["wikipedia-haman"]
+        }
+      ]
+    },
+    {
+      "text": "Was Haman hanged or impaled?",
+      "certainty": "debated",
+      "refs": ["Esth 7:9-10"],
+      "sources": ["wikipedia-haman"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "Hanged",
+          "text": "The King James Version and the BSB speak of gallows and hanging.",
+          "sources": ["wikipedia-haman"]
+        },
+        {
+          "label": "Set on a pole",
+          "text": "The Hebrew word is simply a tree or piece of wood, so the NIV, NLT and CEB say he was impaled on a pole.",
+          "sources": ["wikipedia-haman"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -46,5 +90,111 @@
     "places": ["susa"],
     "themes": ["nations"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Haman was the king's chief official in the book of Esther, raised by the Persian king Xerxes above all his princes. When Mordecai the Jew would not bow to him, he plotted to destroy every Jew in the empire on a single day. Queen Esther exposed him at her banquet, and he died on the gallows he had built for Mordecai. At the feast of Purim, Jews still drown out his name with noise each time it is read.[^wikipedia-haman][^wikipedia-purim]"
+      ],
+      "when-where": [
+        "The story is set in Susa, a royal city of Persia in what is now southwestern Iran, under Xerxes I, who ruled from 486 to 465 BC. Many Bibles call him Ahasuerus.[^wikipedia-xerxes-i][^wikipedia-haman] Haman's lot was cast “In the twelfth year of King Xerxes, in the first month” (Esther 3:7), about 474 BC, and his fall came within the same year.",
+        "Haman lived in Susa with his wife and sons (Esther 5:10-11), close to the palace and the king's gate, where Mordecai sat (Esther 5:13)."
+      ],
+      "family": [
+        "He is “Haman son of Hammedatha, the Agagite” (Esther 3:1). Agagite links him to Agag, the king of the Amalekites whom Saul spared (1 Samuel 15:8). Mordecai's family went back to Kish, the name of Saul's father, so many readers see an old feud returning. Some commentators take the label as a symbol rather than a family line, so this point is debated.[^wikipedia-haman][^wikipedia-agag] The Greek version of Esther calls him “a Macedonian” and adds other foreign labels.[^wikipedia-haman]",
+        "His wife was Zeresh, and he boasted of “his many sons” (Esther 5:10-11). Ten are named in Esther 9:7-10. The meaning of his name is uncertain: suggestions include Persian words for illustrious or for good thoughts, while an old link to the Elamite god Humban has been set aside.[^wikipedia-haman]"
+      ],
+      "role": [
+        "King Xerxes “honored Haman son of Hammedatha, the Agagite, elevating him to a position above all the princes who were with him” (Esther 3:1). The king commanded the royal servants at the gate to bow to him (Esther 3:2).",
+        "He held the king's signet ring, so his orders carried the king's own seal. The royal scribes wrote his decree “exactly as Haman commanded” to satraps, governors and officials, in every script and language of the empire (Esther 3:10-12). He offered “ten thousand talents of silver” to the royal treasury to pay for the killing, though the king told him to keep his money (Esther 3:9, 11)."
+      ],
+      "story": [
+        "Mordecai would not bow to him. Haman “was filled with rage,” and when he learned that Mordecai was a Jew he set out to destroy all of Mordecai's people (Esther 3:5-6).",
+        "Lots were cast before him to pick the day, “the lot fell on the twelfth month, the month of Adar” (Esther 3:7). He told the king of “a certain people scattered and dispersed” whose laws were different, and won a decree to destroy every Jew on the thirteenth of Adar (Esther 3:8-13).",
+        "Esther invited him to two banquets with the king. Proud of the honor but still angry at Mordecai, he took the advice of Zeresh and his friends and built a gallows “fifty cubits high” (Esther 5:9-14).",
+        "That night the king could not sleep and learned that Mordecai had saved his life. In the morning the king asked Haman what to do for “the man whom the king is delighted to honor.” Thinking it meant himself, Haman described a royal robe and horse, and then had to lead Mordecai through the city in them (Esther 6:1-11).",
+        "At the second banquet Esther begged for her life and her people's, and named him: “The adversary and enemy is this wicked man” (Esther 7:3-6). The king had him put to death on his own gallows (Esther 7:9-10)."
+      ],
+      "words": [
+        "His case against the Jews: “There is a certain people scattered and dispersed among the peoples of every province of your kingdom. Their laws are different from everyone else's, and they do not obey the king's laws” (Esther 3:8).",
+        "And his complaint at home, after every honor: “Yet none of this satisfies me as long as I see Mordecai the Jew sitting at the king's gate” (Esther 5:13)."
+      ],
+      "character": [
+        "The book draws Haman as a picture of pride. He recounted “his glorious wealth, his many sons, and all the ways the king had honored and promoted him” (Esther 5:11), yet one man's refusal to bow spoiled it all. His thought on hearing the king's question shows him plainly: “Whom would the king be delighted to honor more than me?” (Esther 6:6).",
+        "His anger grew from one man to a whole people (Esther 3:6), and he used flattery, money and the king's seal to get his way. The story turns on him at every step: the robe he wanted went to Mordecai, and the gallows he built was used for him.[^wikipedia-book-of-esther]"
+      ],
+      "allies-rivals": [
+        "His closest advisers were his wife Zeresh and his friends, who first urged the gallows and later warned him, “surely you will fall before him” (Esther 5:14; 6:13). King Xerxes trusted him for a time and gave him his ring (Esther 3:10).",
+        "His great enemy was Mordecai the Jew, and in the end Queen Esther, who named him before the king (Esther 7:6). Harbonah, one of the king's eunuchs, pointed out the gallows at his house (Esther 7:9)."
+      ],
+      "end": [
+        "When the king came back from the garden and found Haman pleading at Esther's couch, his anger was sealed. Harbonah told of the gallows, “fifty cubits high at Haman's house,” and the king said, “Hang him on it!” (Esther 7:8-9). “So they hanged Haman on the gallows he had prepared for Mordecai” (Esther 7:10). English Bibles differ on whether he was hanged or set on a pole, since the Hebrew word means a tree or wood.[^wikipedia-haman]",
+        "The king gave his estate to Esther and his signet ring to Mordecai (Esther 8:1-2). His ten sons died when the Jews defended themselves on the thirteenth of Adar, and at Esther's request their bodies were hanged on the gallows (Esther 9:10, 13-14)."
+      ],
+      "later": [
+        "No other book of the Bible names Haman. He lives on in Purim, kept on the fourteenth of Adar, when the book of Esther is read aloud. Each time his name comes up, listeners swing noisemakers called graggers or stamp their feet to blot it out.[^wikipedia-purim][^wikipedia-haman] Three-cornered pastries called hamantaschen, “Haman's pockets” in Yiddish, are eaten at the feast, and in Hebrew they are called “Haman's ears.”[^wikipedia-haman]",
+        "The Talmud says one should drink at Purim until one cannot tell “cursed is Haman” from “blessed is Mordecai.”[^esther-rec-talmud-megillah-7b] Rabbinic legends made him an emblem of evil; one says he had once been a barber in a village called Kefar Karzum for twenty-two years.[^wikipedia-haman]"
+      ],
+      "outside": [
+        "No Persian record names Haman. The historian Josephus retells his story in the first century AD and calls him an Amalekite by birth.[^josephus-antiquities-11] The Greek version of Esther calls him a Macedonian and gives the text of his decree in full.[^wikipedia-haman][^wikipedia-additions-to-esther]",
+        "A Haman appears six times in the Quran, as an official of Pharaoh told to build a high tower of burnt brick. Some scholars link that name to an Egyptian title; others see it as the same name as the Haman of Esther.[^wikipedia-haman]"
+      ],
+      "art": [
+        "Michelangelo painted his punishment in a corner of the Sistine Chapel ceiling, showing him on a tree in the manner of a crucifixion. Dante, in the Purgatorio, also sees him in a vision as a man crucified.[^wikipedia-haman]",
+        "He is the villain of every retelling of Esther, from Handel's oratorio to the Purim plays acted each year at the feast, and of the 2006 film “One Night with the King.”[^esther-rec-wikipedia-esther-handel][^esther-rec-wikipedia-purim-spiel][^wikipedia-haman]"
+      ],
+      "questions": [
+        "Haman had wealth, sons and the king's favor, yet said that none of it satisfied him. Why do you think one man's refusal to bow mattered so much?",
+        "Haman described the honor he wanted, and it went to his enemy. What does the story say about pride?",
+        "Why do you think Jews remember Haman at Purim by making noise rather than staying silent?"
+      ]
+    },
+    "hover": {
+      "role": "Xerxes' chief official",
+      "when-where": "Susa, under Xerxes, about 474 BC",
+      "story": "Plotted to destroy the Jews"
+    },
+    "stats": {
+      "end": [
+        {
+          "value": "50 cubits",
+          "label": "the height of the gallows he built",
+          "source": "wikipedia-haman"
+        }
+      ],
+      "later": [
+        {
+          "value": "14 Adar",
+          "label": "Purim in most places",
+          "source": "wikipedia-purim"
+        },
+        {
+          "value": "365",
+          "label": "his counselors in a rabbinic legend",
+          "source": "wikipedia-haman"
+        }
+      ],
+      "outside": [
+        {
+          "value": "6",
+          "label": "times a Haman is named in the Quran",
+          "source": "wikipedia-haman"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Haman is an Agagite and Mordecai comes from Kish's family. Many readers see Saul's old war with Agag of Amalek fought again in Persia. Others think Agagite just labels Haman as an enemy, not a family tree.[^wikipedia-haman][^wikipedia-agag]"
+      },
+      "end": {
+        "kind": "look-closer",
+        "text": "Was it a gallows? The Hebrew word for it simply means a tree or wood. Older English Bibles say Haman was hanged; the NIV, NLT and CEB say he was impaled on a pole.[^wikipedia-haman]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "The three-cornered Purim pastries are called hamantaschen, “Haman's pockets” in Yiddish, while in Hebrew they are oznei Haman, “Haman's ears.”[^wikipedia-haman]"
+      }
+    }
+  }
 }

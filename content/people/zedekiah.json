@@ -17,34 +17,44 @@
     {
       "text": "Nebuchadnezzar made Mattaniah king and changed his name to Zedekiah.",
       "certainty": "scripture",
-      "refs": ["2Kgs 24:17"]
+      "refs": ["2Kgs 24:17"],
+      "section": "role"
     },
     {
       "text": "Zedekiah rebelled against the king of Babylon.",
       "certainty": "scripture",
-      "refs": ["2Kgs 24:20"]
+      "refs": ["2Kgs 24:20"],
+      "section": "story"
     },
     {
       "text": "He was caught near Jericho, his sons were killed before him at Riblah, and his eyes were put out.",
       "certainty": "scripture",
-      "refs": ["2Kgs 25:5-7"]
+      "refs": ["2Kgs 25:5-7"],
+      "section": "end"
     },
     {
       "text": "Jerusalem fell to Babylon in his eleventh year, about 587 or 586 BC.",
       "certainty": "debated",
-      "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+      "sources": ["wikipedia-siege-of-jerusalem-587-bc", "wikipedia-zedekiah"],
       "positions": [
         {
           "label": "587 BC",
-          "text": "Some historians date the fall to the summer of 587 BC.",
-          "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+          "text": "Some historians, following William F. Albright, date the fall to the summer of 587 BC, counting his years from the start of his reign.",
+          "sources": [
+            "wikipedia-siege-of-jerusalem-587-bc",
+            "wikipedia-zedekiah"
+          ]
         },
         {
           "label": "586 BC",
-          "text": "Others date it to the summer of 586 BC.",
-          "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+          "text": "Others, following Edwin R. Thiele, count from his first full year and date it to the summer of 586 BC.",
+          "sources": [
+            "wikipedia-siege-of-jerusalem-587-bc",
+            "wikipedia-zedekiah"
+          ]
         }
-      ]
+      ],
+      "section": "end"
     }
   ],
   "tags": {
@@ -52,5 +62,113 @@
     "people": ["nebuchadnezzar", "jehoiachin"],
     "places": ["jerusalem", "riblah", "babylon", "jericho"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Zedekiah was the last king of Judah. He was a son of Josiah, and Nebuchadnezzar of Babylon put him on the throne in March 597 BC in place of his young nephew Jehoiachin. He was torn between Jeremiah, who told him to submit to Babylon, and officials who wanted to rebel with Egypt's help. He rebelled. After a long siege Jerusalem fell, the temple was burned, and Zedekiah was taken to Babylon as a blind prisoner.[^wikipedia-zedekiah]"
+      ],
+      "when-where": [
+        "Zedekiah reigned in Jerusalem for eleven years, from 597 BC to the fall of the city in 587 or 586 BC.[^wikipedia-zedekiah] He was twenty-one when he became king (2 Kings 24:18).",
+        "Babylon was then the great power of the Near East, and Judah was a small vassal kingdom between it and Egypt. Many of Judah's leaders had already been taken to Babylon with Jehoiachin that same year (2 Kings 24:15). The prophets Jeremiah in Jerusalem and Ezekiel among the exiles in Babylon both spoke about him.[^wikipedia-zedekiah]"
+      ],
+      "family": [
+        "He was born Mattaniah, a son of King Josiah (1 Chronicles 3:15). His mother was Hamutal daughter of Jeremiah, from Libnah, so he was a full brother of King Jehoahaz and a half-brother of King Jehoiakim (2 Kings 23:31, 36; 24:18). Jehoiachin, the king he replaced, was his nephew (2 Kings 24:17).[^wikipedia-zedekiah]",
+        "He had wives, sons and daughters (Jeremiah 38:23). The only son the Bible may name is Malchiah, “the king's son,” in whose cistern Jeremiah was dropped (Jeremiah 38:6).[^wikipedia-zedekiah]"
+      ],
+      "role": [
+        "Nebuchadnezzar made him king and changed his name from Mattaniah, “gift of God,” to Zedekiah, “the LORD is righteousness” (2 Kings 24:17).[^wikipedia-zedekiah] Jeremiah's promise of a coming king of David's line whose name would be “The LORD Our Righteousness” (Jeremiah 23:6) uses the same words.",
+        "He was a vassal king who had sworn loyalty to Babylon by God's name (2 Chronicles 36:13; Ezekiel 17:13). He reigned beside officials who often overruled him. When they demanded Jeremiah's death, he told them, “He is in your hands, since the king can do nothing to stop you” (Jeremiah 38:5)."
+      ],
+      "story": [
+        "Early in his reign envoys from Edom, Moab, Ammon, Tyre and Sidon met in Jerusalem, and Jeremiah came wearing a yoke to warn against revolt (Jeremiah 27:2-3, 12). The prophet Hananiah broke the yoke and promised Babylon's fall within two years (Jeremiah 28:10-11). In his fourth year his quartermaster Seraiah went with him to Babylon (Jeremiah 51:59).",
+        "Later he turned to Egypt for horses and soldiers (Ezekiel 17:15) and rebelled. In his ninth year, on the tenth day of the tenth month, Nebuchadnezzar's army came and built a siege wall around Jerusalem (2 Kings 25:1), about December 589 BC.[^wikipedia-zedekiah] The siege lasted about thirty months.[^wikipedia-zedekiah]",
+        "During the siege Zedekiah made a covenant with the people to free their Hebrew slaves, and they did. Then they took them back (Jeremiah 34:8-11). When an Egyptian army marched out, the Babylonians drew back for a time (Jeremiah 37:5). Jeremiah ties the broken covenant to the days when Babylon's army “had withdrawn from you,” and warns that it will return (Jeremiah 34:21-22).[^wikipedia-zedekiah]",
+        "Again and again he sent for Jeremiah. He jailed the prophet, then asked him in secret, “Is there a word from the LORD?” (Jeremiah 37:17). He let officials drop Jeremiah into a muddy cistern, then let Ebed-melech pull him out (Jeremiah 38:6-13). In their last talk Jeremiah told him that if he surrendered he would live and the city would not be burned (Jeremiah 38:17).",
+        "He did not surrender. When the wall was broken, he fled at night by the gate between the two walls near the king's garden, toward the Arabah (2 Kings 25:4). The Babylonians caught him in the plains of Jericho, and his army scattered (2 Kings 25:5)."
+      ],
+      "words": [
+        "His most revealing words are a private fear. When Jeremiah urged him to surrender, he answered, “I am afraid of the Jews who have deserted to the Chaldeans, for the Chaldeans may deliver me into their hands to abuse me” (Jeremiah 38:19).",
+        "His questions to the prophet show a man looking for a way out. Through his messengers he asked, “Perhaps the LORD will perform for us something like all His past wonders, so that Nebuchadnezzar will withdraw from us” (Jeremiah 21:2)."
+      ],
+      "character": [
+        "The Bible's verdict is short: he “did evil in the sight of the LORD, just as Jehoiakim had done” (2 Kings 24:19), and he “did not humble himself before Jeremiah the prophet” (2 Chronicles 36:12).",
+        "Yet Jeremiah's book shows a more divided man than Jehoiakim. He kept asking for God's word and protected Jeremiah more than once, giving him bread “until all the bread in the city was gone” (Jeremiah 37:21). He swore secretly not to kill him (Jeremiah 38:16). But he could not stand up to his officials and would not take the prophet's advice.[^wikipedia-zedekiah]",
+        "Ezekiel stresses a broken promise: he had sworn by God to serve Babylon and then sent to Egypt (Ezekiel 17:15-16). In Jeremiah's vision of two baskets, Zedekiah and his officials are the bad figs, “so bad they cannot be eaten” (Jeremiah 24:8)."
+      ],
+      "allies-rivals": [
+        "His overlord was Nebuchadnezzar, who made him king and later judged him (2 Kings 24:17; 25:6). His hoped-for ally was Pharaoh Hophra, also called Apries, whose army briefly drew the Babylonians away (Jeremiah 37:5; 44:30).[^wikipedia-apries]",
+        "Jeremiah warned him for his whole reign; the officials who wanted the prophet dead pushed for war (Jeremiah 38:4). Ebed-melech the Cushite, a palace official, stood for Jeremiah, and the false prophet Hananiah promised peace that did not come (Jeremiah 28:11; 38:7-10)."
+      ],
+      "end": [
+        "At Riblah in Syria, Nebuchadnezzar passed judgment on him. His sons were killed in front of him, and then he was blinded and taken to Babylon in bronze shackles (2 Kings 25:6-7). Jeremiah 52:11 adds that he was kept in custody “until his dying day.” Ezekiel had said he would be brought to Babylon, “yet he will not see it, and there he will die” (Ezekiel 12:13). Jeremiah had also told him, “You will not die by the sword” (Jeremiah 34:4).",
+        "A month later Nebuzaradan, captain of Babylon's guard, burned the temple, the palace and the houses of Jerusalem and broke down its walls (2 Kings 25:8-10). Judah became a Babylonian province, governed from Mizpah by Gedaliah.[^wikipedia-zedekiah] Whether the fall came in 587 or 586 BC is still argued.[^wikipedia-siege-of-jerusalem-587-bc]"
+      ],
+      "later": [
+        "Jeremiah's book uses his fate as a warning to Egypt: God would hand over Pharaoh Hophra “just as I delivered Zedekiah king of Judah into the hand of Nebuchadnezzar” (Jeremiah 44:30). The book's last chapter retells his fall in full (Jeremiah 52:1-11).",
+        "In Jewish tradition he is the broken-down “stone wall” of Proverbs 24:31, the king in whose days the temple was destroyed. One story says that Evil-merodach, the next king of Babylon, set him free together with Jehoiachin, and that Zedekiah died soon after.[^wikipedia-zedekiah]"
+      ],
+      "outside": [
+        "No inscription names Zedekiah, but the Babylonian Chronicle records his rise. On 2 Adar, 16 March 597 BC, Nebuchadnezzar took Jerusalem, seized its king and appointed a king of his own choice, which matches 2 Kings 24:17.[^wikipedia-babylonian-chronicles][^wikipedia-zedekiah]",
+        "The Lachish letters, written on pottery about 590 BC, come from his last years. In one, an officer says he is watching for the fire signals of Lachish “because we cannot see Azeqah.”[^wikipedia-lachish-letters] Jeremiah names Lachish and Azekah as the last fortified cities left in Judah (Jeremiah 34:7). Seventeen of the letters are in the British Museum.[^wikipedia-lachish-letters]",
+        "Under Jerusalem's Old City lies a quarry known as Zedekiah's Cave, about 200 meters long. A medieval tradition repeated by Rashi says the king fled through a cave toward Jericho. The American missionary James Turner Barclay found its entrance in 1854, and it is open to visitors today.[^wikipedia-zedekiahs-cave]"
+      ],
+      "art": [
+        "Gustave Doré drew the judgment at Riblah, and the Belgian painter Joseph Stallaert painted Jeremiah foretelling the fall of Jerusalem to him. At Zwiefalten Abbey in Germany, a Baroque carving shows Nebuchadnezzar confronting Zedekiah with a plan of Jerusalem.[^wikipedia-zedekiah]",
+        "The Book of Mormon tells of a son, Mulek, who escaped and sailed to the Americas. On screen he was played by Vincent Regan in Jeremiah (1998) and by Samuel Collings in The Bible (2013).[^wikipedia-zedekiah]"
+      ],
+      "questions": [
+        "Why did Zedekiah keep asking Jeremiah for God's word but not follow it?",
+        "What does the freeing and re-enslaving of the slaves show about Jerusalem under siege?",
+        "How was Zedekiah's fear in Jeremiah 38:19 different from the fear of God?"
+      ]
+    },
+    "hover": {
+      "role": "The last king of Judah",
+      "when-where": "Jerusalem, 597 to about 586 BC",
+      "story": "Rebelled, and Jerusalem fell"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "21",
+          "label": "his age when Nebuchadnezzar made him king",
+          "source": "wikipedia-zedekiah"
+        },
+        {
+          "value": "11 years",
+          "label": "his reign, Judah's last",
+          "source": "wikipedia-zedekiah"
+        }
+      ],
+      "story": [
+        {
+          "value": "30 months",
+          "label": "about how long Babylon's siege lasted",
+          "source": "wikipedia-zedekiah"
+        }
+      ],
+      "outside": [
+        {
+          "value": "200 m",
+          "label": "about how far Zedekiah's Cave runs",
+          "source": "wikipedia-zedekiahs-cave"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "look-closer",
+        "text": "Two kings in a row took their names from foreign masters. Pharaoh Neco renamed Eliakim as Jehoiakim, and Nebuchadnezzar renamed Mattaniah as Zedekiah (2 Kings 23:34; 24:17). Naming the king showed who held the power.[^wikipedia-zedekiah][^wikipedia-jehoiakim]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "Did Jerusalem fall in 587 or 586 BC? The month is clear, but scholars count Zedekiah's years differently. Albright argued for 587, Thiele for 586.[^wikipedia-zedekiah][^wikipedia-siege-of-jerusalem-587-bc]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Freemasons have held ceremonies in Zedekiah's Cave since the 1860s. The quarry is also called Solomon's Quarries, though most of what has been found there is Roman and Byzantine.[^wikipedia-zedekiahs-cave]"
+      }
+    }
+  }
 }

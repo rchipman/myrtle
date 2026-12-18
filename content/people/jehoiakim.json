@@ -17,27 +17,51 @@
     {
       "text": "Pharaoh Neco made Eliakim son of Josiah king and changed his name to Jehoiakim.",
       "certainty": "scripture",
-      "refs": ["2Kgs 23:34"]
+      "refs": ["2Kgs 23:34"],
+      "section": "role"
     },
     {
       "text": "Jehoiakim was twenty-five when he became king and reigned eleven years in Jerusalem.",
       "certainty": "scripture",
-      "refs": ["2Kgs 23:36"]
+      "refs": ["2Kgs 23:36"],
+      "section": "end"
     },
     {
       "text": "Jehoiakim had the prophet Uriah brought back from Egypt and put to the sword.",
       "certainty": "scripture",
-      "refs": ["Jer 26:23"]
+      "refs": ["Jer 26:23"],
+      "section": "story"
     },
     {
       "text": "As the scroll of Jeremiah's words was read to him, Jehoiakim cut off the columns and threw them into the firepot.",
       "certainty": "scripture",
-      "refs": ["Jer 36:23"]
+      "refs": ["Jer 36:23"],
+      "section": "story"
     },
     {
       "text": "Jehoiakim reigned from about 609 to 598 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jeremiah-26"]
+      "sources": ["wikipedia-jehoiakim", "wikipedia-jeremiah-26"],
+      "section": "when-where"
+    },
+    {
+      "text": "How did Jehoiakim die?",
+      "certainty": "debated",
+      "refs": ["2Kgs 24:6", "2Chr 36:6", "Jer 22:18-19", "Jer 36:30"],
+      "sources": ["wikipedia-jehoiakim", "josephus-antiquities-10"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "In Jerusalem, in 598 BC",
+          "text": "Kings says only that he “rested with his fathers,” and most historians think he died in Jerusalem late in 598 BC, before the city surrendered.",
+          "sources": ["wikipedia-jehoiakim"]
+        },
+        {
+          "label": "Taken or killed by Babylon",
+          "text": "Chronicles says Nebuchadnezzar bound him to take him to Babylon, and Josephus says Nebuchadnezzar had him killed and left unburied, as Jeremiah had warned.",
+          "sources": ["wikipedia-jehoiakim", "josephus-antiquities-10"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -56,5 +80,109 @@
       "jehoiachin"
     ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jehoiakim was a son of the good king Josiah. Pharaoh Neco of Egypt put him on Judah's throne in about 609 BC, and he ruled eleven years, first under Egypt and then under Babylon. He taxed the land hard, built himself a fine palace, and fought the prophets. He cut up and burned Jeremiah's scroll and had another prophet, Uriah son of Shemaiah, put to death. He rebelled against Babylon and died just before Jerusalem fell in 597 BC.[^wikipedia-jehoiakim]"
+      ],
+      "when-where": [
+        "Jehoiakim reigned in Jerusalem from 609 to 598 BC, in the last years of the kingdom of Judah.[^wikipedia-jehoiakim] He came to the throne at twenty-five and reigned eleven years (2 Kings 23:36).",
+        "His reign sat on a fault line between empires. Egypt held Judah when he began. In his fourth year, about 605 BC, Nebuchadnezzar of Babylon beat Pharaoh Neco at Carchemish on the Euphrates (Jeremiah 46:2), and Judah passed to Babylon.[^wikipedia-battle-of-carchemish][^wikipedia-jehoiakim] Jeremiah's book dates many of its messages to “the days of Jehoiakim” (Jeremiah 1:3)."
+      ],
+      "family": [
+        "He was born Eliakim, a son of King Josiah and Zebidah daughter of Pedaiah, from Rumah (2 Kings 23:34, 36). 1 Chronicles 3:15 names four sons of Josiah: Johanan, Jehoiakim, Zedekiah and Shallum. Shallum, also called Jehoahaz, was two years younger, yet “the people of the land” made him king first (2 Kings 23:30-31). Zedekiah, Judah's last king, was another brother.[^wikipedia-zedekiah]",
+        "His wife Nehushta was the daughter of Elnathan, from Jerusalem, and their son Jehoiachin, also called Jeconiah or Coniah, followed him on the throne at eighteen (2 Kings 24:8; Jeremiah 22:24). The king sent “Jerahmeel, a son of the king” to arrest Jeremiah and Baruch (Jeremiah 36:26)."
+      ],
+      "role": [
+        "Jehoiakim was a king of Judah in David's line, and a vassal king for his whole reign, first of Egypt and then of Babylon.[^wikipedia-jehoiakim] Neco set him up and changed his name from Eliakim to Jehoiakim (2 Kings 23:34), “he whom the LORD has raised up.”[^wikipedia-jehoiakim] In renaming him, the overlord showed who had made the king.",
+        "To pay Neco's levy of a hundred talents of silver and a talent of gold, he “taxed the land” and took the silver from each man “according to his wealth” (2 Kings 23:33, 35). After Carchemish he paid tribute to Babylon instead, for three years, and then rebelled (2 Kings 24:1)."
+      ],
+      "story": [
+        "Early in his reign Jeremiah stood in the temple court and warned that the temple could become like ruined Shiloh. The priests and prophets seized him, shouting, “You must surely die!” (Jeremiah 26:6, 8). Some elders spoke up for him, and Ahikam son of Shaphan protected him (Jeremiah 26:17-24).",
+        "Another prophet, Uriah son of Shemaiah from Kiriath-jearim, preached the same message. Jehoiakim sought his life, and Uriah fled to Egypt. The king sent Elnathan son of Achbor to bring him back, and had him “put to the sword” (Jeremiah 26:20-23).",
+        "Meanwhile the king built. Jeremiah condemned a man who builds “his palace by unrighteousness” and makes his countrymen work without pay, panelling it with cedar and painting it with vermilion (Jeremiah 22:13-14). He set Jehoiakim beside his father Josiah, who “took up the cause of the poor and needy” (Jeremiah 22:15-16).",
+        "In his fourth year Jeremiah dictated his messages to the scribe Baruch, who read them in the temple on a fast day the next winter (Jeremiah 36:1-10). Royal officials heard it, hid Baruch and Jeremiah, and took the scroll to the king. He sat in his winter room by a fire, and as each three or four columns were read he cut them off with a scribe's knife and threw them into the firepot (Jeremiah 36:22-23). Jeremiah dictated the whole scroll again, with more added (Jeremiah 36:32).",
+        "Nebuchadnezzar came west, and Jehoiakim served him three years before turning against him (2 Kings 24:1). Raiders from Babylon, Aram, Moab and Ammon then troubled Judah (2 Kings 24:2). Jehoiakim died as the Babylonian army returned, and his son surrendered the city three months later (2 Kings 24:6-12).[^wikipedia-jehoiakim][^wikipedia-siege-of-jerusalem-597-bc]"
+      ],
+      "words": [
+        "The Bible gives Jehoiakim few words of his own. Jeremiah puts in his mouth the boast of a builder: “I will build myself a great palace, with spacious upper rooms” (Jeremiah 22:14).",
+        "After he burned the scroll, God quoted his complaint back to him: “Why have you written on it that the king of Babylon would surely come and destroy this land and deprive it of man and beast?” (Jeremiah 36:29). His answer to the word of God was the knife and the fire."
+      ],
+      "character": [
+        "Kings gives the usual verdict: “he did evil in the sight of the LORD, just as his fathers had done” (2 Kings 23:37). Jeremiah is sharper. He says the king's eyes and heart are set on “dishonest gain,” on “shedding innocent blood,” and on “extortion and oppression” (Jeremiah 22:17).",
+        "The scroll scene shows him cool and in control. As the words were read, the king and his servants “did not become frightened or tear their garments” (Jeremiah 36:24), the very thing his father Josiah had done when a scroll of the law was read to him (2 Kings 22:11).[^wikipedia-jeremiah-36] Three of his own officials begged him not to burn it, and he would not listen (Jeremiah 36:25).",
+        "Later Jewish tradition made him one of the worst of the kings. The Talmud tells of his many sins, yet the Babylonian Talmud does not list him among those who lose their place in the world to come.[^wikipedia-jehoiakim]"
+      ],
+      "allies-rivals": [
+        "His overlords were first Pharaoh Neco and then Nebuchadnezzar (2 Kings 23:34; 24:1). Elnathan son of Achbor served him, fetching Uriah from Egypt, yet he also pleaded with the king not to burn the scroll (Jeremiah 26:22; 36:25).",
+        "His great rival was Jeremiah, with the scribe Baruch at his side. Officials of the house of Shaphan, Ahikam and Gemariah, quietly sheltered them (Jeremiah 26:24; 36:10-19). Uriah son of Shemaiah was the prophet who did not escape him (Jeremiah 26:23)."
+      ],
+      "end": [
+        "Kings closes his reign plainly: “Jehoiakim rested with his fathers, and his son Jehoiachin reigned in his place” (2 Kings 24:6). He died about 598 BC, as Babylon's army came to punish his revolt; the city fell to Nebuchadnezzar on 16 March 597 BC, in his son's third month.[^wikipedia-jehoiakim][^wikipedia-babylonian-chronicles]",
+        "Other accounts are harder. Chronicles says Nebuchadnezzar bound him in bronze shackles “to take him to Babylon” (2 Chronicles 36:6), and Josephus says the Babylonian king had him killed and his body left outside the walls.[^josephus-antiquities-10] Jeremiah had said, “He will be buried like a donkey, dragged away and thrown outside the gates of Jerusalem” (Jeremiah 22:19). Which happened is debated.[^wikipedia-jehoiakim]"
+      ],
+      "later": [
+        "Jeremiah said Jehoiakim would have “no one to sit on David's throne” (Jeremiah 36:30). His son reigned only three months before he was taken to Babylon (2 Kings 24:8, 12), and the throne went to Jehoiakim's brother Zedekiah (2 Kings 24:17).",
+        "Daniel opens “In the third year of the reign of Jehoiakim king of Judah,” when Nebuchadnezzar came to Jerusalem and the temple vessels were carried off (Daniel 1:1-2). Matthew's family tree of Jesus leaves him out, passing straight from Josiah to “Jeconiah and his brothers” (Matthew 1:11)."
+      ],
+      "outside": [
+        "No inscription found so far names Jehoiakim. The Babylonian Chronicle, a clay tablet in the British Museum, records the end of his revolt: in Nebuchadnezzar's seventh year the king of Babylon took “the city of Judah” on 2 Adar, 16 March 597 BC, seized its king and set up a king of his own choice.[^wikipedia-babylonian-chronicles][^wikipedia-jehoiakim]",
+        "The Lachish letters, written on pottery a few years later, mention a warning sent “from the prophet.” Harry Torczyner, who first published them in 1938, linked it to the Uriah story of Jeremiah 26, but the letters are usually dated to about 590 BC, in Zedekiah's reign.[^wikipedia-lachish-letters]",
+        "Clay seal impressions, called bullae, carry the names of men from the scroll story. One reads “Jerahmeel the king's son,” and another, found in Jerusalem in 1983, “belonging to Gemariah, son of Saphan.” Bullae naming Baruch have also been found, though some of those have been questioned.[^wikipedia-jeremiah-36][^wikipedia-baruch-ben-neriah]",
+        "Rabbinic stories go further than the Bible. One says the scroll Jehoiakim burned held the book of Lamentations, and that he first cut out the names of God.[^wikipedia-jehoiakim]"
+      ],
+      "art": [
+        "Artists have drawn him mainly at the fire. A 1904 Bible card from the Providence Lithograph Company shows him burning Jeremiah's scroll, and Guillaume Rouillé's book of portraits, printed in 1553, gave him an imagined face.[^wikipedia-jehoiakim]",
+        "On screen, Andrea Occhipinti played him in the 1998 television film Jeremiah.[^wikipedia-jehoiakim]"
+      ],
+      "questions": [
+        "Why might Jehoiakim have burned the scroll a few columns at a time instead of all at once?",
+        "How is Jehoiakim's answer to God's word different from his father Josiah's?",
+        "What does Jeremiah 22:13-16 say it means to know God?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judah under Egypt, Babylon",
+      "when-where": "Jerusalem, 609 to 598 BC",
+      "story": "Cut up and burned Jeremiah's scroll"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "11 years",
+          "label": "his reign, from 609 to 598 BC",
+          "source": "wikipedia-jehoiakim"
+        }
+      ],
+      "role": [
+        {
+          "value": "100 talents",
+          "label": "of silver, Neco's levy on Judah",
+          "source": "wikipedia-jehoiakim"
+        }
+      ],
+      "end": [
+        {
+          "value": "16 March 597",
+          "label": "Jerusalem taken, by the Babylonian Chronicle",
+          "source": "wikipedia-babylonian-chronicles"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "When Josiah heard a scroll of the law read, he tore his clothes (2 Kings 22:11). When his son heard Jeremiah's scroll, he and his servants “did not become frightened or tear their garments” (Jeremiah 36:24). Some scholars see the two scenes as written to be read side by side.[^wikipedia-jeremiah-36]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "How did he die? Kings says he “rested with his fathers.” Chronicles says Nebuchadnezzar bound him to take to Babylon, and Josephus says he was killed and left unburied, as Jeremiah warned.[^wikipedia-jehoiakim][^josephus-antiquities-10]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Babylonian Chronicle gives the day Jerusalem fell after Jehoiakim's revolt: 2 Adar, or 16 March 597 BC. It matches the surrender told in 2 Kings 24:10-12.[^wikipedia-babylonian-chronicles][^wikipedia-siege-of-jerusalem-597-bc]"
+      }
+    }
+  }
 }

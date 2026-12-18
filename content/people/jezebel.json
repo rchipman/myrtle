@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "אִיזֶבֶל",
-    "translit": "ʾIzevel"
+    "translit": "ʾIzevel",
+    "meaning": "perhaps \"Where is the prince?\", a cry from Baal worship"
   },
   "aliases": [],
   "placeholder": "queen",
@@ -17,17 +18,93 @@
     {
       "text": "Jezebel was the daughter of Ethbaal king of the Sidonians.",
       "certainty": "scripture",
-      "refs": ["1Kgs 16:31"]
+      "refs": ["1Kgs 16:31"],
+      "section": "family"
     },
     {
       "text": "She killed the prophets of the LORD, and 450 prophets of Baal ate at her table.",
       "certainty": "scripture",
-      "refs": ["1Kgs 18:4", "1Kgs 18:19"]
+      "refs": ["1Kgs 18:4", "1Kgs 18:19"],
+      "section": "role"
     },
     {
       "text": "She wrote letters in Ahab's name so that Naboth would be falsely accused and stoned.",
       "certainty": "scripture",
-      "refs": ["1Kgs 21:8-13"]
+      "refs": ["1Kgs 21:8-13"],
+      "section": "story"
+    },
+    {
+      "text": "Did the seal inscribed yzbl belong to Queen Jezebel?",
+      "certainty": "debated",
+      "sources": ["bas-where-is-jezebel", "wikipedia-jezebel"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Her royal seal",
+          "text": "Marjo Korpel argued in 2006 and 2008 that the seal is ninth century and that the lost top once held the letter that would spell her name.",
+          "sources": ["bas-where-is-jezebel", "wikipedia-jezebel"]
+        },
+        {
+          "label": "Someone else's",
+          "text": "Nahman Avigad, who published it in 1964, did not tie it to the queen. Ryan Byrne and Christopher Rollston date it to the eighth century and note that the name has no title and the seal no known findspot.",
+          "sources": ["bas-where-is-jezebel"]
+        }
+      ]
+    },
+    {
+      "text": "What does the name Jezebel mean?",
+      "certainty": "debated",
+      "sources": ["wikipedia-jezebel", "bas-where-is-jezebel"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Where is the prince?",
+          "text": "Many scholars read it as a cry from Baal worship, asking where the god had gone in the dry season, as Byrne and Jo Ann Hackett explain.",
+          "sources": ["bas-where-is-jezebel", "wikipedia-jezebel"]
+        },
+        {
+          "label": "A changed name",
+          "text": "Others note that Israelite writers often bent foreign names that honored other gods, so the Hebrew spelling may be a mocking twist on her real name.",
+          "sources": ["wikipedia-jezebel"]
+        }
+      ]
+    },
+    {
+      "text": "Was Jezebel the mother of Queen Athaliah of Judah?",
+      "certainty": "debated",
+      "refs": ["2Kgs 8:18", "2Kgs 8:26"],
+      "sources": ["wikipedia-athaliah"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Perhaps",
+          "text": "Second Kings calls Athaliah's husband the man who married a daughter of Ahab, so many readers take Jezebel as her mother.",
+          "sources": ["wikipedia-athaliah"]
+        },
+        {
+          "label": "Not said",
+          "text": "The text never names her mother, and another verse calls her a granddaughter (literally a daughter) of Omri, so some think she was Ahab's sister.",
+          "sources": ["wikipedia-athaliah"]
+        }
+      ]
+    },
+    {
+      "text": "How much of Jezebel's story is history?",
+      "certainty": "debated",
+      "sources": ["wikipedia-jezebel"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A shaped story",
+          "text": "Israel Finkelstein and Neil Asher Silberman called the Kings account closer to a historical novel, and Janet Howe Gaines finds the Naboth story hard to credit.",
+          "sources": ["wikipedia-jezebel"]
+        },
+        {
+          "label": "Plausible",
+          "text": "Brian Doak and others find the core of the account historically plausible, and the marriage itself fits what is known of Tyre and Israel at the time.",
+          "sources": ["wikipedia-jezebel", "wikipedia-ithobaal-i"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -35,5 +112,107 @@
     "people": ["ahab", "elijah", "naboth"],
     "places": ["sidon", "jezreel", "samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jezebel was a princess from Phoenicia, on the coast north of Israel, who married King Ahab of Israel in the 800s BC. She brought the worship of Baal with her, had many of the LORD's prophets killed, threatened Elijah, and arranged the death of Naboth so that Ahab could take his vineyard. She fell when Jehu overthrew her family at Jezreel. Her name became an insult, though some readers today see her as a bold queen loyal to her own gods.[^wikipedia-jezebel]"
+      ],
+      "when-where": [
+        "Jezebel lived in the ninth century BC. Her husband Ahab reigned in Samaria from about 874 to 853 BC, give or take a year or two, and kept a second palace at Jezreel, beside Naboth's vineyard (1 Kings 21:1).[^wikipedia-ahab] She outlived him through the reigns of her sons Ahaziah, who ruled two years, and Jehoram, who ruled twelve (1 Kings 22:51; 2 Kings 3:1).",
+        "She grew up in Tyre, the great Phoenician port, where her father became king in about 883 BC.[^wikipedia-ithobaal-i] Her death at Jezreel is usually dated to about 842 BC, the year Jehu took the throne.[^wikipedia-jezebel]"
+      ],
+      "family": [
+        "Ahab “married Jezebel the daughter of Ethbaal king of the Sidonians” (1 Kings 16:31). Ethbaal is Ithobaal I, king of Tyre, who then also ruled Sidon. The historian Menander, as quoted by Josephus, says he had been a priest of Astarte, took the throne by killing the king before him, reigned 32 years and lived to 68.[^josephus-against-apion-1-18][^wikipedia-ithobaal-i] The marriage tied Israel to the richest trading city on the coast.",
+        "Her sons Ahaziah and Jehoram both became kings of Israel, and the text links each to “his father and mother” (1 Kings 22:52; 2 Kings 3:2). Jehu speaks to Jehoram of “your mother Jezebel” (2 Kings 9:22). Athaliah, who later seized the throne of Judah, was “a daughter of Ahab” (2 Kings 8:18), but whether Jezebel was her mother is not said.[^wikipedia-athaliah]",
+        "The meaning of her name is debated. Many scholars read it as “Where is the prince?”, a cry from Baal worship for the god thought to be away in the dry season. Others think the Hebrew spelling bends her real name to mock it.[^bas-where-is-jezebel][^wikipedia-jezebel]"
+      ],
+      "role": [
+        "Jezebel was queen of Israel beside Ahab, and later the queen mother; a visiting party from Judah came to greet “the sons of the king and of the queen mother” (2 Kings 10:13). She had real power at court. She fed “the four hundred and fifty prophets of Baal and the four hundred prophets of Asherah who eat at Jezebel's table” (1 Kings 18:19), and she could send letters under the king's seal (1 Kings 21:8).",
+        "Geoffrey Bromiley notes that Phoenician royal women often served as priestesses, which may explain why she led the worship of Baal so openly.[^wikipedia-jezebel] The writer of Kings puts the blame on her too: there was “never one like Ahab, who sold himself to do evil in the sight of the LORD, incited by his wife Jezebel” (1 Kings 21:25)."
+      ],
+      "story": [
+        "Ahab married her and then “proceeded to serve and worship Baal,” building him a temple and altar in Samaria (1 Kings 16:31-32).",
+        "Jezebel “slaughtered the prophets of the LORD,” and Ahab's steward Obadiah hid a hundred of them, “fifty men per cave,” and fed them (1 Kings 18:4).",
+        "After Elijah's contest on Mount Carmel, when her prophets of Baal were put to death, she sent Elijah a threat to take his life by the next day. “Elijah was afraid and ran for his life” (1 Kings 19:1-3).",
+        "When Naboth would not sell his family vineyard, she told the sulking Ahab, “I will get you the vineyard” (1 Kings 21:7). She wrote letters in Ahab's name so that two false witnesses accused Naboth of cursing God and the king, and he was stoned (1 Kings 21:8-13). Elijah then foretold that dogs would devour her “by the wall of Jezreel” (1 Kings 21:23).",
+        "Years later the prophet Elisha sent a young prophet to anoint Jehu king (2 Kings 9:1-6). Jehu killed her son Jehoram and rode to Jezreel, where Jezebel met him at her window (2 Kings 9:24, 30-31)."
+      ],
+      "words": [
+        "Her message to Elijah: “May the gods deal with me, and ever so severely, if by this time tomorrow I have not made your life like the lives of those you killed!” (1 Kings 19:2).",
+        "To Ahab, over Naboth's vineyard: “Do you not reign over Israel? Get up, eat some food, and be cheerful, for I will get you the vineyard of Naboth the Jezreelite” (1 Kings 21:7). And her last words, to Jehu at the gate: “Have you come in peace, O Zimri, murderer of your master?” (2 Kings 9:31). Zimri had killed his king and then reigned just seven days (1 Kings 16:10, 15)."
+      ],
+      "character": [
+        "The text shows a woman of strong will and quick action. Where Ahab sulked, she acted; where he hesitated, she wrote the letters (1 Kings 21:4-8). She was loyal to the gods of her homeland and fierce against those who opposed them (1 Kings 18:4; 19:2). She also used the law itself to kill an innocent man, with a fast, a seat of honor and two witnesses (1 Kings 21:9-10), which commentators note made the killing look lawful.[^wikipedia-jezebel]",
+        "She met her end with nerve. She dressed and painted her eyes, then mocked the man who came to kill her (2 Kings 9:30-31). Bromiley reads this as a queen mother's public defiance, not an attempt to charm, and Isaac Asimov as a queen keeping her dignity in death.[^wikipedia-jezebel]"
+      ],
+      "allies-rivals": [
+        "Her allies were her husband Ahab, her sons Ahaziah and Jehoram, and the hundreds of prophets of Baal and Asherah she kept at her table (1 Kings 18:19). The elders and nobles of Naboth's town did as her letters told them (1 Kings 21:11).",
+        "Her great rival was Elijah, who called Israel to choose between the LORD and Baal (1 Kings 18:21). Obadiah quietly worked against her by hiding the prophets (1 Kings 18:13). Naboth refused to give up “the inheritance of my fathers” (1 Kings 21:3). In the end Elisha and Jehu brought her house down, and Jehu “eradicated Baal from Israel” (2 Kings 10:28)."
+      ],
+      "end": [
+        "When Jehu came to Jezreel, “she painted her eyes, adorned her head, and looked down from a window” (2 Kings 9:30). Jehu called up, “Who is on my side? Who?”, and two or three palace officials threw her down from the window, and she died (2 Kings 9:32-33). Jehu went in to eat, then ordered, “bury her, for she was the daughter of a king” (2 Kings 9:34). By the time his men went out, almost nothing was left to bury, as Elijah had foretold (2 Kings 9:35-36).",
+        "Her death is usually dated to about 842 BC, at Tel Jezreel in the valley below Mount Gilboa.[^wikipedia-jezebel][^wikipedia-tel-jezreel]"
+      ],
+      "later": [
+        "In the Old Testament her family's story goes on in Judah, where Athaliah, a daughter of Ahab, took the throne and ruled for six years (2 Kings 11:1-3).[^wikipedia-athaliah]",
+        "In the New Testament the risen Jesus warns the church at Thyatira: “You tolerate that woman Jezebel, who calls herself a prophetess” (Revelation 2:20). Most readers take the name as a label for a false teacher in that church, borrowed from the queen.[^wikipedia-jezebel]"
+      ],
+      "outside": [
+        "No inscription certainly names Jezebel. A gray quartz seal published by Nahman Avigad in 1964 carries the letters yzbl, with Egyptian-style signs such as cobras and a sun disc. Marjo Korpel argued in 2006 and 2008 that it was the queen's own seal. Ryan Byrne and Christopher Rollston answer that the seal has no known findspot, no title and likely an eighth-century date, so the link is debated.[^bas-where-is-jezebel][^wikipedia-jezebel]",
+        "Her father appears outside the Bible: Menander of Ephesus, as quoted by Josephus, names Ithobaal as king of Tyre.[^josephus-against-apion-1-18] Israel Finkelstein called Ahab's marriage to her “a brilliant stroke of international diplomacy,” though he and others read the stories about her as more novel than chronicle. Brian Doak counts them plausible. How far the account is history is debated.[^wikipedia-jezebel]"
+      ],
+      "art": [
+        "Painters have shown her at the window or in her last hour: Frederic Leighton about 1863, Byam Shaw in 1896, and Gustave Doré in his “Death of Jezebel.”[^wikipedia-jezebel] Her name became an insult for a scheming or immoral woman. In the 1200s Matthew Paris wrote that the English queen Isabella was “more Jezebel than Isabel.”[^wikipedia-jezebel]",
+        "In the United States the label was used against enslaved Black women to excuse their abuse, which scholars such as Tamura Lomax have studied.[^wikipedia-jezebel] The name has also carried films and songs, from William Wyler's “Jezebel” of 1938 with Bette Davis to Frankie Laine's 1951 hit and Sade's 1985 song. Lesley Hazleton's 2004 book retells her as a capable queen opposed to Elijah.[^wikipedia-jezebel]"
+      ],
+      "questions": [
+        "Jezebel was loyal to the gods of her homeland. Where does loyalty become something harmful in her story?",
+        "Ahab wanted the vineyard, but Jezebel got it for him. Who do you think was more to blame?",
+        "Why do you think her name became an insult that lasted nearly three thousand years?"
+      ]
+    },
+    "hover": {
+      "role": "Queen of Israel, Ahab's wife",
+      "when-where": "Samaria and Jezreel, 800s BC",
+      "story": "Hunted the LORD's prophets"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "32 years",
+          "label": "her father Ithobaal's reign at Tyre",
+          "source": "josephus-against-apion-1-18"
+        }
+      ],
+      "end": [
+        {
+          "value": "about 842 BC",
+          "label": "her death at Jezreel",
+          "source": "wikipedia-jezebel"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1964",
+          "label": "the yzbl seal published by Avigad",
+          "source": "bas-where-is-jezebel"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Her name may be a question: “Where is the prince?” Worshippers of Baal cried out for their god when he was thought to be gone in the dry season, and a Hebrew boy's name, Ichabod, “Where is the glory?”, is built the same way.[^bas-where-is-jezebel]"
+      },
+      "end": {
+        "kind": "look-closer",
+        "text": "Why did she paint her eyes before Jehu came? Some read it as an attempt to charm him, but scholars such as Geoffrey Bromiley see a queen mother dressing for one last public act of defiance.[^wikipedia-jezebel]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "A small quartz seal reads yzbl. Marjo Korpel thinks it was Queen Jezebel's own seal; Ryan Byrne and Christopher Rollston doubt it, since it has no title, no known findspot and probably dates a century too late.[^bas-where-is-jezebel]"
+      }
+    }
+  }
 }

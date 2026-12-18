@@ -16,17 +16,163 @@
     {
       "text": "After fifteen days in Jerusalem, Paul went into the regions of Syria and Cilicia.",
       "certainty": "scripture",
-      "refs": ["Gal 1:21"]
+      "refs": ["Gal 1:21"],
+      "section": "events"
     },
     {
       "text": "The letter from the Jerusalem council was addressed to the Gentile believers in Antioch, Syria and Cilicia.",
       "certainty": "scripture",
-      "refs": ["Acts 15:23"]
+      "refs": ["Acts 15:23"],
+      "section": "events"
+    },
+    {
+      "text": "Luke dates Jesus' birth to the first census taken while Quirinius was governor of Syria, but Josephus puts Quirinius's census in AD 6, about ten years after Herod the Great died. How the two fit is debated.",
+      "certainty": "debated",
+      "refs": ["Luke 2:1-2", "Matt 2:1"],
+      "sources": ["wikipedia-census-of-quirinius"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "Luke is mistaken",
+          "text": "Most critical scholars think Luke placed the well-known census of AD 6 too early, perhaps to explain why Joseph and Mary went to Bethlehem.",
+          "sources": ["wikipedia-census-of-quirinius"]
+        },
+        {
+          "label": "An earlier census",
+          "text": "Others read Luke's Greek as “before Quirinius was governor,” or argue for an earlier census or an earlier post held by Quirinius, as I. Howard Marshall and Wayne Brindle have proposed.",
+          "sources": ["wikipedia-census-of-quirinius"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Gal 1:21", "Acts 15:23", "Acts 15:41"],
     "places": ["antioch", "cilicia", "damascus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "In the New Testament, Syria is the large Roman province north of Judea, with Antioch as its capital.[^wikipedia-roman-syria] News of Jesus “spread all over Syria” (Matthew 4:24), and after his first visit to Jerusalem Paul went into “the regions of Syria and Cilicia” (Galatians 1:21). The church at Antioch, where the disciples were first called Christians, sent Paul out on his journeys. In the Old Testament the same land is Aram, the kingdom of the Arameans, ruled from Damascus."
+      ],
+      "today": [
+        "The name lives on in the Syrian Arab Republic, whose capital is Damascus. It covers 185,180 km² and had about 26.7 million people by a 2026 estimate. It borders Turkey, Iraq, Jordan, Israel and Lebanon, and has a short coast on the Mediterranean.[^wikipedia-syria] After a long civil war that began with protests in 2011, the Assad government fell on 8 December 2024, and the country is now led by a transitional government.[^wikipedia-syria]",
+        "The Roman province was not the same shape as the modern state. Its capital, Antioch, now lies under Antakya in southern Turkey, and its coastal cities Tyre, Sidon and Berytus are in today's Lebanon.[^wikipedia-roman-syria][^wikipedia-antioch]"
+      ],
+      "size": [
+        "Syria was a province, not a city, and one of Rome's most important. In the early empire three legions guarded it against Parthia, and by AD 125 there were four.[^wikipedia-roman-syria] No total count of its people survives. Estimates for the whole Levant in the 1st century run from about 3.5 million to 6 million people.[^wikipedia-roman-syria]",
+        "Its cities were large. Antioch and Palmyra may each have reached 200,000 to 250,000 people, and Apamea counted 117,000 free citizens about AD 6.[^wikipedia-roman-syria] Antioch, at its peak, may have been the third city of the empire after Rome and Alexandria.[^wikipedia-antioch]"
+      ],
+      "setting": [
+        "In late antiquity “Syria” meant the land between the Mediterranean and the Euphrates, and between the Arabian Desert and the Taurus Mountains, roughly the Levant.[^wikipedia-syria-region] The coast held the old Phoenician ports. Inland ran the Orontes valley, where Antioch and Apamea stood, and further east the desert, with the trading city of Palmyra.[^wikipedia-roman-syria]",
+        "Antioch lay on the Orontes, about 22 km from the sea,[^wikipedia-antakya] and its seaport was Seleucia, where the Orontes meets the sea: Barnabas and Saul “went down to Seleucia and sailed from there to Cyprus” (Acts 13:4). Damascus, at the edge of the desert, drew its water from the rivers Naaman called “the Abanah and Pharpar, the rivers of Damascus” (2 Kings 5:12)."
+      ],
+      "rulers": [
+        "Iron Age: Aramean kingdoms rise across the land, among them Aram-Damascus.[^wikipedia-syria-region] Genesis already calls Laban “the Aramean” (Genesis 31:20). About 965 BC: Rezon takes Damascus, and Aram becomes Israel's rival to the north (1 Kings 11:24).[^wikipedia-damascus] About 732 BC: Tiglath-pileser III of Assyria takes Damascus (2 Kings 16:9).[^wikipedia-aram-damascus] Then Babylon, Persia and Alexander the Great.[^wikipedia-damascus]",
+        "312 BC: Seleucus I founds the Seleucid kingdom, whose later kings writers called “the Syrian kings.” In 200 BC they won Coele-Syria from the Ptolemies at the battle of Panium.[^wikipedia-seleucid-empire] 83 BC: Tigranes of Armenia takes Syria. 64 BC: Pompey makes it a Roman province, ruled by a legate from Antioch.[^wikipedia-roman-syria][^wikipedia-seleucid-empire]",
+        "AD 6: Judea, Samaria and Idumea are placed under the legate of Syria, then Quirinius.[^wikipedia-roman-syria] About AD 198: Septimius Severus splits the province in two.[^wikipedia-roman-syria] 634 to 638: Arab armies take the land after the battle of Yarmouk, and it becomes Bilad al-Sham.[^wikipedia-syria-region] 1516: the Ottomans. 1920: French rule. 1946: an independent Syrian Republic.[^wikipedia-syria-region]"
+      ],
+      "history": [
+        "The name Syria comes from Assyria. Its oldest known use is an inscription of the 700s BC in Luwian and Phoenician, and in Greek usage Syria and Assyria were long used almost interchangeably.[^wikipedia-syria-region] The Hebrew Bible does not use the word. It speaks of Aram and the Arameans, whose kingdoms, led by Aram-Damascus, fought Israel through much of the 800s BC until Assyria swallowed them.[^wikipedia-aram-damascus]",
+        "Under the Seleucid kings, Greek cities rose across the land: Antioch, Seleucia, Apamea and Laodicea. The same kings ruled Judea after 200 BC, and the policies of Antiochus IV set off the Maccabean revolt of 167 BC.[^wikipedia-seleucid-empire] Rome took over in 64 BC.[^wikipedia-roman-syria]",
+        "Roman Syria was a frontier province facing Parthia, and later Persia. The Persians held it from 609 to 628 before Heraclius won it back, and soon after, it passed to the Arab caliphs, whose Umayyad rulers made Damascus their capital.[^wikipedia-roman-syria][^wikipedia-syria-region]"
+      ],
+      "events": [
+        "In the Old Testament Aram is a constant neighbor. David “placed garrisons in Aram of Damascus” (2 Samuel 8:6). Elisha healed the Aramean commander Naaman (2 Kings 5:1-14), and Elijah was sent to anoint Hazael “as king over Aram” (1 Kings 19:15). Rezin of Aram and Pekah of Israel marched on Jerusalem in the days of Ahaz (Isaiah 7:1).",
+        "In the Gospels, Luke dates Jesus' birth by “the first census to take place while Quirinius was governor of Syria” (Luke 2:2), which is debated. Early in Jesus' work, “News about Him spread all over Syria” and the sick were brought to him (Matthew 4:24). Jesus also met a woman “of Syrophoenician origin,” from the coast of the province (Mark 7:26).",
+        "In Acts, Saul met the risen Jesus on the road to Damascus (Acts 9:3). Believers scattered after Stephen's death preached at Antioch, and “The disciples were first called Christians at Antioch” (Acts 11:26). From there the church sent Barnabas and Saul on their first journey (Acts 13:2-3).",
+        "The council in Jerusalem wrote “To the brothers among the Gentiles in Antioch, Syria, and Cilicia” (Acts 15:23), and Paul later “traveled through Syria and Cilicia, strengthening the churches” (Acts 15:41). He sailed for Syria again at the end of his second and third journeys (Acts 18:18; 21:3)."
+      ],
+      "people": [
+        "From the Old Testament: Laban, Jacob's uncle, called “the Aramean” (Genesis 25:20); the commander Naaman, healed in the Jordan, whom Jesus calls “Naaman the Syrian” (Luke 4:27); and the kings of Damascus, Ben-hadad, Hazael and Rezin. Israel's own creed began, “My father was a wandering Aramean” (Deuteronomy 26:5).",
+        "From the New Testament: the prophets and teachers of Antioch, “Barnabas, Simeon called Niger, Lucius of Cyrene, Manaen,” and Saul (Acts 13:1), and the Syrophoenician woman (Mark 7:26). After the New Testament, Ignatius, bishop of Antioch, wrote letters to the churches early in the 100s, on his way to Rome, where he was put to death.[^wikipedia-ignatius-of-antioch]"
+      ],
+      "stood": [
+        "Syria's great cities were Greek and Roman in plan. Antioch had two great colonnaded streets, a theater, baths and aqueducts, and homes and villas whose floor mosaics survive.[^wikipedia-antioch][^wikipedia-antioch-mosaics] Damascus had its long Roman main street, the “Straight Street” of Acts 9:11.[^wikipedia-street-called-straight]",
+        "In later centuries churches rose across the province, among them the great church built around the pillar of Simeon Stylites.[^wikipedia-roman-syria]"
+      ],
+      "daily-life": [
+        "Most country people spoke Aramaic, while Greek was the language of the cities and of government; along the Phoenician coast, Phoenician was still spoken into the late 2nd century.[^wikipedia-roman-syria] “Syrian” was mostly a label for where someone lived, not a single people.[^wikipedia-roman-syria]",
+        "The province was rich in farming and trade. Palmyra grew wealthy from the caravans that crossed the desert, and the ports of Tyre and Sidon shipped goods across the sea; Paul's ship landed at Tyre “to unload its cargo” (Acts 21:3).[^wikipedia-roman-syria] Jews lived in its cities too, and Saul preached in the synagogues of Damascus (Acts 9:20)."
+      ],
+      "archaeology": [
+        "Syria holds some of the most important digs of the ancient Near East. At Ugarit, on the coast, tablets in an early alphabet were found from 1928 on, and their stories of Baal and El shed light on the gods the Bible names.[^wikipedia-ugaritic-texts] At Mari, on the Euphrates, palace archives of thousands of clay tablets describe the world of the early 2nd millennium BC.[^wikipedia-mari-syria]",
+        "From the Roman province, the digs at Antioch from 1932 to 1939 uncovered more than 300 mosaic floors, now shared between the Hatay museum in Antakya and museums in the United States.[^wikipedia-antioch][^wikipedia-antioch-mosaics]"
+      ],
+      "visiting": [
+        "Syria has six UNESCO World Heritage Sites.[^wikipedia-syria] The Old City of Damascus, on the list since 1979, can be walked along Straight Street, past the Umayyad Mosque and the Chapel of Saint Ananias.[^wikipedia-damascus][^wikipedia-chapel-of-saint-ananias] The country is still recovering from its war, so visitors should check current travel advice.",
+        "Antioch's remains are in Antakya, Turkey. The Hatay Archaeology Museum holds about half of its mosaics, and the cave Church of Saint Peter stands on the mountainside; both were touched by the earthquakes of February 2023.[^wikipedia-hatay-archaeology-museum][^wikipedia-church-of-saint-peter-antakya][^wikipedia-antakya]"
+      ]
+    },
+    "hover": {
+      "today": "Mostly Syria, Lebanon, south Turkey",
+      "events": "Christians first named at Antioch"
+    },
+    "eras": {
+      "patriarchs": "Aram, home of Laban the Aramean",
+      "kingdom": "Aramean kingdoms; David's garrisons",
+      "divided-kingdom": "Aram, ruled from Damascus",
+      "exile": "Under Assyria, then Babylon",
+      "return": "Under Persia",
+      "jesus": "Roman province, ruled from Antioch",
+      "early-church": "Antioch's church sends out Paul",
+      "after-the-bible": "Arab conquest, 634 to 638"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "185,180 km²",
+          "label": "area of the Syrian Arab Republic",
+          "source": "wikipedia-syria"
+        },
+        {
+          "value": "~26.7 million",
+          "label": "people in Syria, 2026 estimate",
+          "source": "wikipedia-syria"
+        }
+      ],
+      "size": [
+        {
+          "value": "3 to 4",
+          "label": "legions guarding the province",
+          "source": "wikipedia-roman-syria"
+        },
+        {
+          "value": "200,000+",
+          "label": "people in Antioch and in Palmyra at their peak",
+          "source": "wikipedia-roman-syria"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "64 BC",
+          "label": "Pompey makes Syria a Roman province",
+          "source": "wikipedia-roman-syria"
+        },
+        {
+          "value": "AD 6",
+          "label": "Judea placed under Syria's legate",
+          "source": "wikipedia-roman-syria"
+        }
+      ]
+    },
+    "callouts": {
+      "short": {
+        "kind": "look-closer",
+        "text": "Most English Bibles keep the word “Syria” for the New Testament. In the Old Testament the same land is Aram, and its people the Arameans. Greek writers used “Syria,” a name that comes from Assyria.[^wikipedia-syria-region]"
+      },
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "Luke dates Jesus' birth to a census under Quirinius, governor of Syria (Luke 2:2). Josephus puts that census in AD 6, about ten years after Herod died. Most critical scholars think Luke erred; others read his Greek as “before Quirinius” or argue for an earlier census.[^wikipedia-census-of-quirinius]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "The name “Christian” was born in Syria. Acts says the disciples were first called Christians at Antioch, the province's capital (Acts 11:26), the city that also sent Paul out on his journeys.[^wikipedia-antioch]"
+      },
+      "daily-life": {
+        "kind": "did-you-know",
+        "text": "Aramean kingdoms fell to Assyria, but their language did not. In Roman Syria most country people still spoke Aramaic, while the cities spoke Greek and the coast Phoenician.[^wikipedia-roman-syria]"
+      }
+    }
+  }
 }

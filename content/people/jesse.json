@@ -18,22 +18,69 @@
     {
       "text": "Jesse of Bethlehem was Obed's son and Ruth's grandson.",
       "certainty": "scripture",
-      "refs": ["Ruth 4:17"]
+      "refs": ["Ruth 4:17"],
+      "section": "family"
     },
     {
       "text": "Jesse made seven of his sons pass before Samuel, and then David was brought in from the sheep.",
       "certainty": "scripture",
-      "refs": ["1Sam 16:10-12"]
+      "refs": ["1Sam 16:10-12"],
+      "section": "story"
     },
     {
       "text": "David took his father and mother to Moab for safety.",
       "certainty": "scripture",
-      "refs": ["1Sam 22:3-4"]
+      "refs": ["1Sam 22:3-4"],
+      "section": "story"
     },
     {
       "text": "David is sometimes called simply the son of Jesse. Christian art shows Jesus' family line as the Tree of Jesse.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jesse-biblical-figure"]
+      "sources": ["wikipedia-jesse-biblical-figure"],
+      "section": "art"
+    },
+    {
+      "text": "Samuel gives Jesse eight sons, while Chronicles names only seven, with David as the seventh.",
+      "certainty": "debated",
+      "refs": ["1Sam 17:12", "1Chr 2:13-15", "1Chr 27:18"],
+      "sources": ["wikipedia-jesse-biblical-figure"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A missing son",
+          "text": "Chronicles also names an Elihu as one of David's brothers (1 Chronicles 27:18), who may be the eighth son, left out of its list.",
+          "sources": ["wikipedia-jesse-biblical-figure"]
+        },
+        {
+          "label": "Another name for Eliab",
+          "text": "Others take Elihu as another form of Eliab, the eldest, so the two books simply count the family differently.",
+          "sources": ["wikipedia-jesse-biblical-figure"]
+        }
+      ]
+    },
+    {
+      "text": "2 Samuel 17:25 calls Abigail, Jesse's daughter in Chronicles, “the daughter of Nahash,” and who Nahash was is debated.",
+      "certainty": "debated",
+      "refs": ["2Sam 17:25", "1Chr 2:16"],
+      "sources": ["talmud-shabbat-55b", "wikipedia-nahash-of-ammon"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A name for Jesse",
+          "text": "The Talmud reads Nahash, “serpent,” as a hint about Jesse himself: he died only because of the serpent's part in Adam's sin, not for any sin of his own.",
+          "sources": ["talmud-shabbat-55b"]
+        },
+        {
+          "label": "Another father",
+          "text": "The Jewish Encyclopedia suggested Nahash was the Ammonite king, making Abigail David's half-sister through their mother.",
+          "sources": ["wikipedia-nahash-of-ammon"]
+        },
+        {
+          "label": "A copying slip",
+          "text": "Julius Wellhausen thought the verse first named Jesse and that “Nahash” crept in by a scribal error.",
+          "sources": ["wikipedia-nahash-of-ammon"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -41,5 +88,108 @@
     "people": ["david", "samuel"],
     "places": ["bethlehem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jesse was a sheep farmer of Bethlehem and the father of King David. He was the grandson of Ruth and Boaz (Ruth 4:17). When Samuel came to anoint a new king, Jesse showed him seven sons, but God chose the youngest, David, who was out with the sheep (1 Samuel 16:10-12). Isaiah later spoke of “a shoot” from “the stump of Jesse” (Isaiah 11:1), and Christians came to read it as a promise of Jesus."
+      ],
+      "when-where": [
+        "Jesse lived at Bethlehem in Judah at the end of the time of the judges and in the reign of Saul, when he was already “old and well along in years” (1 Samuel 17:12). His son David's reign is usually dated about 1010 to 970 BC.[^wikipedia-david]",
+        "He was “an Ephrathite from Bethlehem of Judah” (1 Samuel 17:12), and he farmed and kept sheep there.[^wikipedia-jesse-biblical-figure] His last known home was in Moab, where David took him and his wife for safety (1 Samuel 22:3-4)."
+      ],
+      "family": [
+        "Jesse was the son of Obed and the grandson of Boaz and Ruth the Moabite, from the tribe of Judah (Ruth 4:21-22).[^wikipedia-jesse-biblical-figure] His name, Yishai in Hebrew, may mean “God exists” or “gift of God.”[^wikipedia-jesse-biblical-figure]",
+        "Samuel says he had eight sons, and names the three eldest as Eliab, Abinadab and Shammah (1 Samuel 17:12-13). Chronicles lists seven: Eliab, Abinadab, Shimea, Nethanel, Raddai, Ozem and David, “and David seventh” (1 Chronicles 2:13-15). Scholars still discuss the difference.[^wikipedia-jesse-biblical-figure]",
+        "He also had two daughters, Zeruiah and Abigail (1 Chronicles 2:16). Their sons became David's soldiers: Zeruiah's sons Abishai, Joab and Asahel, and Abigail's son Amasa.[^wikipedia-jesse-biblical-figure] His wife is never named."
+      ],
+      "role": [
+        "Jesse held no office. He was a farmer and sheep owner, the head of a family of Bethlehem.[^wikipedia-jesse-biblical-figure] His place in the Bible comes from being the father of David and a link in the family line that runs from Ruth to the kings of Judah (Ruth 4:22)."
+      ],
+      "story": [
+        "God told Samuel, “I am sending you to Jesse of Bethlehem, for I have selected from his sons a king for Myself” (1 Samuel 16:1). Samuel invited Jesse and his sons to a sacrifice in the town.",
+        "One by one Jesse presented his sons. Samuel thought the tall eldest, Eliab, must be the one, but God told him, “man sees the outward appearance, but the LORD sees the heart” (1 Samuel 16:7). “Thus Jesse made seven of his sons pass before Samuel” (1 Samuel 16:10), and none was chosen. Jesse had not even called the youngest. David was sent for from the sheep and anointed “in the presence of his brothers” (1 Samuel 16:13).",
+        "When King Saul wanted a harp player, Jesse sent David to him with “a donkey loaded with bread, a skin of wine, and one young goat” (1 Samuel 16:20). Later, with his three eldest sons in Saul's army, he sent David to the Valley of Elah with grain, bread and cheese for them. That errand brought David face to face with Goliath (1 Samuel 17:17-23).",
+        "When David was on the run from Saul, his family joined him at the cave of Adullam (1 Samuel 22:1). David then asked the king of Moab, “Please let my father and mother stay with you until I learn what God will do for me” (1 Samuel 22:3). Moab was the homeland of Jesse's grandmother Ruth (Ruth 1:4)."
+      ],
+      "words": [
+        "Only a few of Jesse's words are kept. When Samuel asked if these were all his sons, “There is still the youngest,” Jesse replied, “but he is tending the sheep” (1 Samuel 16:11).",
+        "Later he sent David to the front with food: “Check on the welfare of your brothers and bring back an assurance from them” (1 Samuel 17:18)."
+      ],
+      "character": [
+        "Jesse comes across as a respected, practical father. He gathers his sons for the prophet, sends gifts to the king, and worries about the sons at war. Yet he overlooked his youngest. Only when Samuel asked “Are these all the sons you have?” (1 Samuel 16:11) did David come in from the field.",
+        "Later Jewish teaching thought very highly of him. The Talmud counts him among four people who never sinned and died only because death came into the world through Adam.[^talmud-shabbat-55b]"
+      ],
+      "allies-rivals": [
+        "Samuel came to his house as God's prophet and anointed his son (1 Samuel 16:13). Saul first sent for David through Jesse, saying, “Let David remain in my service, for I am pleased with him” (1 Samuel 16:22). Later, as Saul turned against David, he sneered at him as “the son of Jesse” (1 Samuel 20:30-31), and so did Nabal: “Who is this son of Jesse?” (1 Samuel 25:10).",
+        "When the family was in danger, the king of Moab sheltered Jesse and his wife “the whole time David was in the stronghold” (1 Samuel 22:4)."
+      ],
+      "end": [
+        "The Bible does not tell how or when Jesse died. His last appearance is in Moab, under its king's protection (1 Samuel 22:3-4).",
+        "Since at least the 1200s, Jewish visitors have honored a grave of Jesse in Hebron. Today the Tomb of Jesse and Ruth at Tel Rumeida holds a small synagogue, much visited at Shavuot, when the book of Ruth is read.[^wikipedia-tomb-of-jesse-and-ruth] The link to the site rests on tradition."
+      ],
+      "later": [
+        "Jesse's name became a way to speak of David's family. Psalm 72 ends, “Thus conclude the prayers of David son of Jesse” (Psalm 72:20), and David's last words begin, “The oracle of David son of Jesse” (2 Samuel 23:1). When the northern tribes broke away, they cried, “What portion do we have in David, and what inheritance in the son of Jesse?” (1 Kings 12:16).",
+        "Isaiah looked past a fallen royal house: “Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit” (Isaiah 11:1), and “the Root of Jesse will stand as a banner for the peoples” (Isaiah 11:10). Paul quotes this of Jesus (Romans 15:12), Christians have long read it so, and Jesse stands in both of Jesus' family lines (Matthew 1:5-6; Luke 3:32).[^wikipedia-jesse-biblical-figure]"
+      ],
+      "outside": [
+        "Jesse is not named in any inscription. He lives on in Jewish writing. The Talmud, in tractate Shabbat, names four who died without any sin of their own: Benjamin, Amram the father of Moses, Jesse, and David's son Kilab. It reads the puzzling “Nahash” of 2 Samuel 17:25 as a hint about Jesse.[^talmud-shabbat-55b]",
+        "The Tomb of Jesse and Ruth in Hebron is mentioned by Jewish travelers from 1235 on, among them Moses Bassola in 1522. The first written record naming both Jesse and Ruth there is from 1835.[^wikipedia-tomb-of-jesse-and-ruth]"
+      ],
+      "art": [
+        "Jesse is best known in art as the root of the Tree of Jesse, a picture of Jesus' family line drawn from Isaiah 11:1. Jesse lies asleep, and a tree grows from him with kings such as David and Solomon in its branches, rising to Mary and Jesus.[^wikipedia-tree-of-jesse] The Latin Bible's word for the shoot, virga, sounds like virgo, “virgin,” which helped tie the image to Mary.[^wikipedia-tree-of-jesse]",
+        "The earliest firmly dated example is in the Vyšehrad Codex of Bohemia, from 1086. The great window at Chartres Cathedral, from about 1145, follows one made for Abbot Suger at Saint-Denis about 1140, and Dorchester Abbey in England carves the tree into the stone of its window.[^wikipedia-tree-of-jesse] Some churches keep a “Jesse tree” in Advent, and the carol “Lo, how a rose e'er blooming” sings of the same shoot.[^wikipedia-tree-of-jesse][^wikipedia-jesse-biblical-figure]"
+      ],
+      "questions": [
+        "Why do you think Jesse did not call David in to meet Samuel?",
+        "What does “the LORD sees the heart” say about how people are chosen?",
+        "Isaiah speaks of a shoot from a stump. What hope does that picture give?"
+      ]
+    },
+    "hover": {
+      "role": "Bethlehem farmer, David's father",
+      "when-where": "Bethlehem, in Saul's day",
+      "story": "Seven sons passed; David chosen"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "8 or 7",
+          "label": "his sons, in Samuel and in Chronicles",
+          "source": "wikipedia-jesse-biblical-figure"
+        },
+        {
+          "value": "2",
+          "label": "daughters, Zeruiah and Abigail",
+          "source": "wikipedia-jesse-biblical-figure"
+        }
+      ],
+      "art": [
+        {
+          "value": "1086",
+          "label": "the earliest firmly dated Tree of Jesse",
+          "source": "wikipedia-tree-of-jesse"
+        },
+        {
+          "value": "about 1145",
+          "label": "the Jesse window at Chartres",
+          "source": "wikipedia-tree-of-jesse"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "2 Samuel 17:25 calls Abigail “the daughter of Nahash,” though Chronicles makes her Jesse's daughter. The Talmud reads Nahash, “serpent,” as a hint about Jesse; others suggest a different father or a copying slip.[^talmud-shabbat-55b][^wikipedia-nahash-of-ammon]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "David's great-grandmother Ruth came from Moab (Ruth 1:4).[^wikipedia-ruth-biblical-figure] So when David needed a safe place for Jesse and his wife, he took them to the king of Moab (1 Samuel 22:3-4)."
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "In Latin, Isaiah's “shoot” from Jesse is virga, close to virgo, “virgin.” Medieval artists took the hint, and the Tree of Jesse often rises through Mary to Jesus at its top.[^wikipedia-tree-of-jesse]"
+      }
+    }
+  }
 }
