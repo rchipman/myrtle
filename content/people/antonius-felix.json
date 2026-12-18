@@ -18,18 +18,179 @@
     {
       "text": "Felix heard Paul's accusers and Paul's defense, then adjourned the hearing.",
       "certainty": "scripture",
-      "refs": ["Acts 24:1-22"]
+      "refs": ["Acts 24:1-22"],
+      "section": "story"
     },
     {
       "text": "Felix hoped Paul would give him money, and he left Paul in prison for two years.",
       "certainty": "scripture",
-      "refs": ["Acts 24:26-27"]
+      "refs": ["Acts 24:26-27"],
+      "section": "story"
+    },
+    {
+      "text": "Felix was the brother of Pallas, a Greek freedman who ran the treasury under the emperor Claudius, and won his post through Pallas.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-antonius-felix", "tacitus-annals-12b"],
+      "section": "family"
+    },
+    {
+      "text": "Felix's wife Drusilla, a daughter of Herod Agrippa I, left her husband Azizus, king of Emesa, to marry him.",
+      "certainty": "consensus",
+      "refs": ["Acts 24:24"],
+      "sources": ["josephus-antiquities-20", "wikipedia-antonius-felix"],
+      "section": "family"
+    },
+    {
+      "text": "Did Felix follow Cumanus as governor, or rule beside him?",
+      "certainty": "debated",
+      "sources": [
+        "josephus-antiquities-20",
+        "tacitus-annals-12b",
+        "ellicott-acts-24"
+      ],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "After Cumanus",
+          "text": "Josephus says Claudius sent Felix to take charge of Judea after Cumanus, and Ellicott's Commentary dates the change to AD 52 or 53.",
+          "sources": ["josephus-antiquities-20", "ellicott-acts-24"]
+        },
+        {
+          "label": "Beside Cumanus",
+          "text": "Tacitus says Felix had already governed for some time, with Samaria under Felix and Galilee under Cumanus, before Cumanus was condemned.",
+          "sources": ["tacitus-annals-12b"]
+        }
+      ]
+    },
+    {
+      "text": "Josephus says Felix had the former high priest Jonathan murdered, and attacked the followers of an Egyptian prophet on the Mount of Olives.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-20"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "After Festus replaced him, the Jews of Caesarea accused Felix at Rome, and he escaped punishment only because his brother Pallas pleaded with Nero.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-20", "wikipedia-antonius-felix"],
+      "section": "end"
+    },
+    {
+      "text": "Tacitus wrote that Felix wielded the power of a king with the instincts of a slave.",
+      "certainty": "consensus",
+      "sources": ["tacitus-histories-5a"],
+      "section": "character"
+    },
+    {
+      "text": "Felix's son Agrippa died in the eruption of Mount Vesuvius in AD 79.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-antonius-felix", "ellicott-acts-24"],
+      "section": "family"
     }
   ],
   "tags": {
-    "passages": ["Acts 24:1-22", "Acts 24:26-27"],
-    "people": ["paul"],
-    "places": ["caesarea"]
+    "passages": ["Acts 23:23-35", "Acts 24:1-27", "Acts 25:14"],
+    "people": ["paul", "porcius-festus"],
+    "places": ["caesarea", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Felix was the Roman governor of Judea when Paul was arrested in Jerusalem. Paul was sent to him at Caesarea under guard, and Felix heard the case but would not decide it (Acts 24:22). He kept Paul in custody for two years, hoping for a bribe, and left him in prison when he was replaced (Acts 24:26-27). Roman and Jewish writers remembered him as a harsh and greedy ruler.[^wikipedia-antonius-felix][^tacitus-histories-5a]"
+      ],
+      "when-where": [
+        "Felix governed Judea in the 50s AD, under the emperors Claudius and Nero. His term is usually given as AD 52 to 60, though some reckonings end it in 58. Ellicott's Commentary has him take over from Cumanus in AD 52 or 53 and his successor Festus arrive in AD 60.[^wikipedia-antonius-felix][^ellicott-acts-24]",
+        "The sources do not agree on how he came to power. Josephus says Claudius sent him to take charge of Judea after Cumanus.[^josephus-antiquities-20] Tacitus says Felix had already governed for some time, with Samaria under Felix and Galilee under Cumanus, until Cumanus was condemned.[^tacitus-annals-12b]",
+        "He ruled from Caesarea, on the coast, where Paul was kept “under guard in Herod's Praetorium” (Acts 23:35)."
+      ],
+      "family": [
+        "Felix was the younger brother of Pallas, a Greek freedman who served Claudius as secretary of the treasury. Tacitus reports that the brothers claimed descent from the old kings of Arcadia, in Greece.[^wikipedia-antonius-felix] His full name may have been Tiberius Claudius Antonius Felix.[^wikipedia-antonius-felix]",
+        "The historian Suetonius says he became “the husband of three queens.”[^suetonius-claudius] Tacitus says he married a Drusilla who was “the grand-daughter of Cleopatra and Antony.”[^tacitus-histories-5a] That was probably his first wife, Drusilla of Mauretania. His second wife was a different Drusilla, a daughter of Herod Agrippa I, and the name of the third is not known.[^wikipedia-antonius-felix]",
+        "The second Drusilla is the one in Acts, “who was a Jewess” (Acts 24:24). Josephus says Felix fell in love with her and sent a Jewish friend from Cyprus, who claimed to be a magician, to persuade her to leave her husband Azizus, king of Emesa.[^josephus-antiquities-20] Their son Agrippa died in the eruption of Mount Vesuvius in AD 79.[^wikipedia-antonius-felix]"
+      ],
+      "role": [
+        "Felix was procurator, or governor, of Judea, appointed by Claudius at his brother's request.[^wikipedia-antonius-felix] Suetonius says Claudius gave him command of cohorts and cavalry as well as the province.[^suetonius-claudius]",
+        "In Acts he is “Governor Felix,” and the commander Claudius Lysias writes to him as “His Excellency” (Acts 23:24, 26). Paul tells him, “you have been a judge over this nation for many years” (Acts 24:10). Ellicott's Commentary notes he had ruled about six years by then, longer than most governors.[^ellicott-acts-24]"
+      ],
+      "story": [
+        "After a plot against Paul's life in Jerusalem, the commander sent Paul by night to Felix at Caesarea with a strong guard (Acts 23:23-24). Felix read the letter, asked what province Paul was from, and said he would hear the case when the accusers arrived (Acts 23:34-35).",
+        "Five days later the high priest Ananias came with elders and a lawyer named Tertullus (Acts 24:1). Tertullus began with praise: “Because of you, we have enjoyed a lasting peace” (Acts 24:2). Ellicott's Commentary notes that Felix had put down bands of robbers, but calls the speech flattery.[^ellicott-acts-24] Paul answered the charges, and Felix, “who was well informed about the Way,” adjourned the hearing (Acts 24:22).",
+        "A few days later Felix and his wife Drusilla sent for Paul to hear him speak about faith in Christ. When Paul spoke of “righteousness, self-control, and the coming judgment,” Felix became frightened and sent him away (Acts 24:24-25).",
+        "Felix kept sending for Paul, hoping for a bribe (Acts 24:26). Two years passed. When Porcius Festus took his place, Felix, “wishing to do the Jews a favor,” left Paul in prison (Acts 24:27)."
+      ],
+      "words": [
+        "Felix speaks twice in Acts, and both times he puts off a decision. To the court: “When Lysias the commander comes, I will decide your case” (Acts 24:22). To Paul: “You may go for now. When I find the time, I will call for you” (Acts 24:25).",
+        "Ellicott's Commentary observes that nothing shows that time ever came.[^ellicott-acts-24]"
+      ],
+      "character": [
+        "Acts shows a man who knew about the Christian Way, was shaken by Paul's words, and still let money and politics decide (Acts 24:22-27). Ellicott's Commentary reads his fear as a conscience that was alive but silenced, and calls greed the root of his character.[^ellicott-acts-24]",
+        "Roman writers were harsher. Tacitus says he “practised every kind of cruelty and lust, wielding the power of king with all the instincts of a slave.”[^tacitus-histories-5a] In the Annals he writes that Felix thought that, with such friends behind him, any wrong would be forgiven.[^tacitus-annals-12b]",
+        "Josephus tells of broken faith. Felix promised the bandit leader Eleazar that he would come to no harm, then had him bound and sent to Rome.[^josephus-antiquities-20]"
+      ],
+      "allies-rivals": [
+        "His great protector was his brother Pallas, whose favor with the emperors won Felix his post and later saved him from punishment.[^wikipedia-antonius-felix][^josephus-antiquities-20]",
+        "Josephus says the former high priest Jonathan often urged Felix to govern better. Felix resented this and had Jonathan's friend Doras arrange his murder in Jerusalem.[^josephus-antiquities-20] Felix also attacked the crowd that followed an Egyptian prophet to the Mount of Olives, killing about four hundred and capturing two hundred, though the Egyptian himself escaped.[^josephus-antiquities-20]",
+        "When fighting broke out between the Jews and Syrians of Caesarea, Felix sent in soldiers and let them plunder some houses.[^josephus-antiquities-20] The leaders of the Jews there later became his accusers."
+      ],
+      "end": [
+        "After two years with Paul in custody, “Felix was succeeded by Porcius Festus” (Acts 24:27). Ellicott's Commentary dates Festus's arrival to AD 60 and says Nero recalled Felix after Jewish complaints.[^ellicott-acts-24]",
+        "The Jews of Caesarea went to Rome to accuse him. Josephus says Felix would have been punished “unless Nero had yielded to the importunate sollicitations of his brother Pallas.”[^josephus-antiquities-20] Nothing is known of how or when he died."
+      ],
+      "later": [
+        "Felix is named once more in the Bible. When King Agrippa came to Caesarea, Festus told him, “There is a certain man whom Felix left in prison” (Acts 25:14)."
+      ],
+      "outside": [
+        "Felix is known from other writers as well as from Acts. Josephus describes his rule in his Antiquities, Tacitus mentions him in both the Annals and the Histories, and Suetonius names him in his Life of Claudius.[^josephus-antiquities-20][^tacitus-annals-12b][^tacitus-histories-5a][^suetonius-claudius]",
+        "Bronze coins were struck in Judea while he governed. One small coin bears the name of Nero and the date year 3, that is AD 56 or 57, with a palm branch on the other side.[^wikipedia-antonius-felix]"
+      ],
+      "art": [
+        "No portrait of Felix survives. A 16th-century book of famous faces, Guillaume Rouillé's Promptuarii Iconum Insigniorum, gave him an imagined portrait medal.[^wikipedia-antonius-felix]"
+      ],
+      "questions": [
+        "Felix was frightened by Paul's words. Why do you think he still did not change?",
+        "Why would a Roman governor keep an innocent man in prison for two years?",
+        "What do Josephus and Tacitus add to the picture of Felix that Acts leaves out?"
+      ]
+    },
+    "hover": {
+      "role": "Roman governor of Judea",
+      "when-where": "Caesarea, about AD 52 to 60",
+      "story": "Kept Paul two years for a bribe"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "470",
+          "label": "soldiers and horsemen who escorted Paul to Felix",
+          "source": "bsb"
+        },
+        {
+          "value": "2 years",
+          "label": "Paul was kept in custody under Felix",
+          "source": "bsb"
+        }
+      ],
+      "family": [
+        {
+          "value": "3",
+          "label": "queens Felix married, says Suetonius",
+          "source": "suetonius-claudius"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "Josephus says Felix took over Judea after Cumanus. Tacitus says the two governed side by side for a time, Felix in Samaria and Cumanus in Galilee.[^josephus-antiquities-20][^tacitus-annals-12b]"
+      },
+      "allies-rivals": {
+        "kind": "look-closer",
+        "text": "When Paul was arrested, the commander asked whether he was “the Egyptian who incited a rebellion some time ago” (Acts 21:38). Josephus tells how Felix had attacked that Egyptian's followers on the Mount of Olives, and the Egyptian escaped.[^josephus-antiquities-20]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "Felix and Drusilla's son Agrippa died when Mount Vesuvius erupted in AD 79, the eruption that buried Pompeii.[^wikipedia-antonius-felix]"
+      }
+    }
+  }
 }

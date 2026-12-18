@@ -17,17 +17,93 @@
     {
       "text": "Jabin king of Hazor called the kings of the north to fight Israel.",
       "certainty": "scripture",
-      "refs": ["Josh 11:1-5"]
+      "refs": ["Josh 11:1-5"],
+      "section": "story"
+    },
+    {
+      "text": "The kings camped together at the waters of Merom with a great number of horses and chariots.",
+      "certainty": "scripture",
+      "refs": ["Josh 11:4-5"],
+      "section": "when-where"
+    },
+    {
+      "text": "Hazor was formerly the head of all these kingdoms.",
+      "certainty": "scripture",
+      "refs": ["Josh 11:10"],
+      "section": "role"
     },
     {
       "text": "Joshua captured Hazor, killed its king and burned the city.",
       "certainty": "scripture",
-      "refs": ["Josh 11:10-11"]
+      "refs": ["Josh 11:10-11"],
+      "section": "end"
+    },
+    {
+      "text": "The king of Hazor is counted among the thirty-one kings Joshua defeated.",
+      "certainty": "scripture",
+      "refs": ["Josh 12:19", "Josh 12:24"],
+      "section": "later"
     },
     {
       "text": "Judges names another Jabin, king of Hazor, in the time of Deborah.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jabin"]
+      "refs": ["Judg 4:2"],
+      "sources": ["wikipedia-jabin"],
+      "section": "later"
+    },
+    {
+      "text": "One Jabin or two?",
+      "certainty": "debated",
+      "refs": ["Josh 11:1", "Judg 4:2"],
+      "sources": [
+        "ellicott-judges-4",
+        "bar-voices-from-hazor-endnote-13",
+        "wikipedia-jabin"
+      ],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A royal name",
+          "text": "Ellicott's Commentary suggests Jabin may have been a dynastic name, like Pharaoh, taken again by a later king of a rebuilt Hazor. Amnon Ben-Tor and Maria Teresa Rubiato note that a king of Hazor named Ibni ruled some five hundred years before Joshua.",
+          "sources": ["ellicott-judges-4", "bar-voices-from-hazor-endnote-13"]
+        },
+        {
+          "label": "One war, two memories",
+          "text": "Ellicott's Commentary also allows that, if the age of the judges was shorter, the battles of Joshua and Barak may have been parts of one campaign, each remembered by different tribes.",
+          "sources": ["ellicott-judges-4"]
+        }
+      ]
+    },
+    {
+      "text": "Who burned Late Bronze Age Hazor?",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-tel-hazor",
+        "archaeology-burning-of-hazor-1998",
+        "wikipedia-jabin"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "The Israelites",
+          "text": "Yigael Yadin and Amnon Ben-Tor tie the great fire to Joshua's conquest. Ben-Tor argues that smashed statues of Egyptian kings rule out Egypt, and that no nearby city was strong enough.",
+          "sources": [
+            "archaeology-burning-of-hazor-1998",
+            "wikipedia-tel-hazor"
+          ]
+        },
+        {
+          "label": "Strife or collapse",
+          "text": "Sharon Zuckerman blames fighting between factions inside the city. Israel Finkelstein points to civil strife, the Sea Peoples or the wider Bronze Age collapse, and Norman Gottwald holds that Joshua had nothing to do with it.",
+          "sources": ["wikipedia-tel-hazor", "wikipedia-jabin"]
+        }
+      ]
+    },
+    {
+      "text": "Josephus puts the northern kings' camp at Beroth in Upper Galilee and gives their army as 300,000 foot soldiers, 10,000 horsemen and 20,000 chariots.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-5"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -35,5 +111,100 @@
     "people": ["joshua"],
     "places": ["hazor"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jabin was the king of Hazor, the greatest city in the north of Canaan, when Joshua led Israel into the land. When he heard of Joshua's victories in the south, he called the kings of the north to join him. Their armies, with many horses and chariots, camped at the waters of Merom. Joshua attacked them by surprise and won. Then he took Hazor, put its king to death, and burned the city (Joshua 11:1-11).[^wikipedia-jabin] A later king of Hazor in the days of Deborah was also called Jabin.[^wikipedia-jabin]"
+      ],
+      "when-where": [
+        "Jabin belongs to the time of Joshua's conquest (Joshua 11:1). Archaeologists date the great fire that ended Late Bronze Age Hazor to the 13th century BC, but whether it belongs to Joshua's war is debated.[^wikipedia-tel-hazor]",
+        "Hazor stood in Upper Galilee, near Kedesh.[^ellicott-joshua-11] It was huge for its day: the site covers about 80 hectares, and from about 1750 BC to the 9th century BC it was the largest fortified city in the region.[^wikipedia-tel-hazor]",
+        "Jabin's allies gathered “at the waters of Merom” (Joshua 11:5). Ellicott's Commentary takes Merom to be the most northerly of the three lakes along the Jordan, and the Wikipedia article on Jabin places the battle at Lake Hula.[^ellicott-joshua-11][^wikipedia-jabin]"
+      ],
+      "family": [
+        "The Bible names no parents, wife or children for Jabin. His name, Yavin in Hebrew, is usually explained as discerning or wise.[^wikipedia-jabin][^ellicott-judges-4]",
+        "The name may have run in Hazor's royal family. Records from Mari mention Hazor and its king, and a letter is addressed to a king of Hazor named Ibni-Addu, about 1770 to 1765 BC.[^wikipedia-tel-hazor] Amnon Ben-Tor and Maria Teresa Rubiato note that Ibni comes from the same root as Jabin, and suggest that Hazor's rulers may have carried the name for hundreds of years.[^bar-voices-from-hazor-endnote-13]"
+      ],
+      "role": [
+        "Jabin was “king of Hazor” (Joshua 11:1), and his city “was formerly the head of all these kingdoms” (Joshua 11:10). Ellicott's Commentary compares his place in the north with that of Adoni-zedek of Jerusalem in the south.[^ellicott-joshua-11]",
+        "Hazor's power is clear from outside records too. In the Amarna letters of about 1350 BC, a king of Hazor named Abdi-Tirshi writes to the pharaoh as a loyal vassal.[^wikipedia-tel-hazor] More cuneiform tablets have been found at Hazor than at any other site in the southern Levant.[^wikipedia-tel-hazor]"
+      ],
+      "story": [
+        "When Jabin heard what Joshua had done in the south, “he sent word to Jobab king of Madon; to the kings of Shimron and Achshaph” (Joshua 11:1). His call went out to kings in the hills, the Arabah, the foothills and Naphoth-dor, and to Canaanites, Amorites, Hittites, Perizzites, Jebusites and Hivites (Joshua 11:2-3).",
+        "They came “with all their armies, a multitude as numerous as the sand on the seashore, along with a great number of horses and chariots” (Joshua 11:4), and camped together at the waters of Merom (Joshua 11:5).",
+        "The LORD told Joshua, “Do not be afraid of them,” and commanded him to hamstring their horses and burn their chariots (Joshua 11:6). Joshua's army “came upon them suddenly” and drove them as far as Greater Sidon and the Valley of Mizpeh (Joshua 11:7-8).",
+        "Then Joshua “turned back and captured Hazor and put its king to the sword” (Joshua 11:10)."
+      ],
+      "allies-rivals": [
+        "Jabin's allies were the kings of the north. The Bible names only one of them, Jobab king of Madon, and lists the rest by their cities and peoples (Joshua 11:1-3). Ellicott's Commentary places Madon west of the Sea of Galilee and Shimron west of Nazareth.[^ellicott-joshua-11]",
+        "His rival was Joshua, who had already beaten the southern kings led by Adoni-zedek of Jerusalem (Joshua 10:1-5). The Wikipedia article on Jabin calls his defeat the crowning act of the conquest, the first time Israel faced horses and chariots in battle.[^wikipedia-jabin]"
+      ],
+      "end": [
+        "Jabin died when Joshua took his city (Joshua 11:10). Hazor alone was singled out for burning: “Israel did not burn any of the cities built on their mounds, except Hazor, which Joshua burned” (Joshua 11:13).",
+        "Ellicott's Commentary notes that the text does not record how the horses were disabled, only that the order came from the LORD.[^ellicott-joshua-11]"
+      ],
+      "later": [
+        "Joshua 12 lists “the king of Hazor, one” among the thirty-one kings Israel defeated west of the Jordan (Joshua 12:19, 24).",
+        "Hazor rose again. In the days of Deborah, Israel was sold “into the hand of Jabin king of Canaan, who reigned in Hazor” (Judges 4:2). That king is a different man, defeated by Barak, and it is he whom Psalm 83:9 recalls “at the River Kishon.”[^wikipedia-jabin] Ellicott's Commentary notes how closely the two stories resemble each other.[^ellicott-judges-4]"
+      ],
+      "outside": [
+        "No inscription yet names a king Jabin of Joshua's day. But Hazor itself has been dug since John Garstang's soundings in 1926, by Yigael Yadin from 1955 to 1958 and in 1968, and by Amnon Ben-Tor from 1990.[^wikipedia-tel-hazor] In 2012 the team found a burned 13th-century palace with scorched crops still in its storerooms.[^wikipedia-tel-hazor]",
+        "Who set the fire is argued. Ben-Tor sees the Israelites behind it, since statues of Egyptian kings were deliberately smashed and no nearby city seems strong enough.[^archaeology-burning-of-hazor-1998] Sharon Zuckerman blames fighting between factions inside the city, and Israel Finkelstein points to civil strife, the Sea Peoples or the wider collapse of the Bronze Age.[^wikipedia-tel-hazor] Norman Gottwald holds that Joshua had nothing to do with it.[^wikipedia-jabin]",
+        "Josephus does not name Jabin in his account of this war. He places the kings' camp at Beroth in Upper Galilee, not far from Kedesh, and numbers their army at 300,000 foot soldiers, 10,000 horsemen and 20,000 chariots.[^josephus-antiquities-5]"
+      ],
+      "questions": [
+        "Why would the king of the strongest city in Canaan fear an army without chariots?",
+        "Why was Hazor the only city of the northern league that Joshua burned?",
+        "Was there one Jabin or two? What might a royal name passed down for centuries explain?"
+      ]
+    },
+    "hover": {
+      "role": "King of Hazor, head of the north",
+      "when-where": "Hazor and Merom, Joshua's day",
+      "story": "Defeated by Joshua; Hazor burned"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "80 hectares",
+          "label": "area of the ancient city of Hazor",
+          "source": "wikipedia-tel-hazor"
+        }
+      ],
+      "outside": [
+        {
+          "value": "20,000",
+          "label": "chariots in the northern army, per Josephus",
+          "source": "josephus-antiquities-5"
+        },
+        {
+          "value": "300,000",
+          "label": "foot soldiers, per Josephus",
+          "source": "josephus-antiquities-5"
+        }
+      ],
+      "later": [
+        {
+          "value": "31",
+          "label": "kings Joshua defeated west of the Jordan",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Some five hundred years before Joshua, a letter from the Mari archive was addressed to a king of Hazor named Ibni-Addu. Ibni and Jabin share a root, and Hazor's kings may have handed the name down.[^wikipedia-tel-hazor][^bar-voices-from-hazor-endnote-13]"
+      },
+      "end": {
+        "kind": "look-closer",
+        "text": "Joshua 11:13 says Hazor was the only city of the northern league that Israel burned. Archaeologists did find a great burn layer at Hazor from the 13th century BC, but they disagree about who set the fire.[^wikipedia-tel-hazor]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Israelites, rivals inside the walls, or the Bronze Age collapse? Amnon Ben-Tor links Hazor's fire to Joshua, while Sharon Zuckerman and Israel Finkelstein look to strife and wider collapse.[^wikipedia-tel-hazor]"
+      }
+    }
+  }
 }

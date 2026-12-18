@@ -18,17 +18,78 @@
     {
       "text": "Elimelech, from Bethlehem in Judah, moved with his wife Naomi and two sons to Moab during a famine, and died there.",
       "certainty": "scripture",
-      "refs": ["Ruth 1:1-3"]
+      "refs": ["Ruth 1:1-3"],
+      "section": "story"
+    },
+    {
+      "text": "Elimelech and his family were Ephrathites from Bethlehem in Judah.",
+      "certainty": "scripture",
+      "refs": ["Ruth 1:2"],
+      "section": "when-where"
+    },
+    {
+      "text": "Boaz was a relative from the clan of Elimelech.",
+      "certainty": "scripture",
+      "refs": ["Ruth 2:1", "Ruth 2:3"],
+      "section": "family"
     },
     {
       "text": "Boaz bought the property that had belonged to Elimelech, Chilion and Mahlon.",
       "certainty": "scripture",
-      "refs": ["Ruth 4:9"]
+      "refs": ["Ruth 4:3", "Ruth 4:9"],
+      "section": "later"
     },
     {
       "text": "The name Elimelech is usually explained as meaning “My God is King”.",
       "certainty": "consensus",
-      "sources": ["wikipedia-book-of-ruth"]
+      "sources": ["wikipedia-book-of-ruth", "wikipedia-elimelech"],
+      "section": "family"
+    },
+    {
+      "text": "Why did Elimelech and his sons die in Moab?",
+      "certainty": "debated",
+      "refs": ["Ruth 1:1-5"],
+      "sources": [
+        "talmud-bava-batra-91a",
+        "talmud-bava-batra-91b",
+        "ruth-rabbah-1-4",
+        "ellicott-ruth-1"
+      ],
+      "section": "end",
+      "positions": [
+        {
+          "label": "He left the land",
+          "text": "Rabbi Shimon ben Yohai, in the Talmud, says Elimelech and his sons were leaders of their generation and were punished for leaving the land of Israel.",
+          "sources": ["talmud-bava-batra-91a"]
+        },
+        {
+          "label": "He did not pray for his people",
+          "text": "Rabbi Yehoshua ben Korha answers that they would not have left if they could find even bran; their fault was that they did not ask God's mercy for their generation.",
+          "sources": ["talmud-bava-batra-91b"]
+        },
+        {
+          "label": "He fled from the poor",
+          "text": "Ruth Rabbah says Elimelech was a leading man who fled so that the hungry would not come to his door, and so he discouraged all Israel.",
+          "sources": ["ruth-rabbah-1-4"]
+        },
+        {
+          "label": "The text does not say",
+          "text": "Ellicott's Commentary doubts that his flight was justified, but will not say whether the deaths were a punishment.",
+          "sources": ["ellicott-ruth-1"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud makes Elimelech, Salmon the father of Boaz, the nearer redeemer and Naomi's father all descendants of Nahshon son of Amminadab.",
+      "certainty": "tradition",
+      "sources": ["talmud-bava-batra-91a", "wikipedia-elimelech"],
+      "section": "family"
+    },
+    {
+      "text": "Josephus sets the story in the time when Eli the high priest governed Israel.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-5"],
+      "section": "when-where"
     }
   ],
   "tags": {
@@ -37,5 +98,85 @@
     "places": ["bethlehem", "moab"],
     "themes": []
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Elimelech was a man of Bethlehem in Judah who lived in the time of the judges. When famine came, he took his wife Naomi and their two sons, Mahlon and Chilion, to the land of Moab. He died there, and later his sons died too (Ruth 1:1-5). His widow Naomi came home with Ruth, and Boaz, a man of Elimelech's clan, bought his land and married Ruth (Ruth 4:9-10). His name is usually explained as “My God is King.”[^wikipedia-elimelech]"
+      ],
+      "when-where": [
+        "The Book of Ruth opens “in the days when the judges ruled” (Ruth 1:1). Ellicott's Commentary calls this “by no means definite,” but uses the family line of Boaz to place the story fairly early in that period.[^ellicott-ruth-1] Josephus sets it when Eli the high priest governed Israel.[^josephus-antiquities-5]",
+        "Elimelech's family were “Ephrathites from Bethlehem in Judah” (Ruth 1:2). Ephrath was the old name of Bethlehem, and “in Judah” marks it off from another Bethlehem in the tribe of Zebulun.[^ellicott-ruth-1]",
+        "From there the family went east to Moab. Ellicott's Commentary describes Moab as an unusually rich and fertile land, and suggests a road past Jericho, across the Jordan, and through Reuben's land to the Arnon.[^ellicott-ruth-1]"
+      ],
+      "family": [
+        "Elimelech's wife was Naomi, and their sons were Mahlon and Chilion (Ruth 1:2). The sons married Moabite women, Orpah and Ruth (Ruth 1:4). Ellicott's Commentary says the sons' names mean sickness and wasting, and takes Mahlon to be the elder, since he is named first.[^ellicott-ruth-1]",
+        "His clan was large enough to include Boaz, “a prominent man of noble character from the clan of Elimelech” (Ruth 2:1), and an even nearer kinsman who stood ahead of Boaz as redeemer (Ruth 4:3-4). He belonged to the tribe of Judah.[^wikipedia-elimelech]",
+        "Jewish tradition gave him a famous ancestry. The Talmud says Elimelech, Salmon the father of Boaz, the unnamed nearer redeemer and Naomi's father were all descendants of Nahshon son of Amminadab, the head of the tribe of Judah.[^talmud-bava-batra-91a]"
+      ],
+      "role": [
+        "The Bible gives Elimelech no title. He was the head of a household and a landowner in Bethlehem, since a “piece of land that belonged to our brother Elimelech” was still his family's to sell when Naomi came home (Ruth 4:3).",
+        "Later tradition made him much more. The Talmud calls Elimelech and his sons prominent men and leaders of their generation.[^talmud-bava-batra-91a] Ruth Rabbah reads “Ephrathites” as a mark of rank, and one rabbi there calls him a nobleman.[^ruth-rabbah-2-5]"
+      ],
+      "story": [
+        "“There was a famine in the land,” and a man of Bethlehem went “to reside in the land of Moab” with his wife and two sons (Ruth 1:1). They “entered the land of Moab and settled there” (Ruth 1:2).",
+        "Then “Naomi's husband Elimelech died, and she was left with her two sons” (Ruth 1:3). The sons married Moabite women, and after about ten years they died too (Ruth 1:4-5).",
+        "Elimelech's name returns at the end of the book. At the town gate, Boaz tells the nearer kinsman that Naomi “is selling the piece of land that belonged to our brother Elimelech” (Ruth 4:3). Boaz buys “all that belonged to Elimelech, Chilion, and Mahlon” and takes Ruth as his wife, so that the dead man's name would not disappear (Ruth 4:9-10)."
+      ],
+      "character": [
+        "The Bible says nothing about what Elimelech was like. He never speaks, and the story moves on from him in three verses (Ruth 1:1-3).",
+        "Ellicott's Commentary doubts that his flight to Moab was justified, calling it a low view of the promised land, though it notes that God overruled it for good.[^ellicott-ruth-1] Rabbi Yehoshua ben Korha in the Talmud took the kinder view that he left only because there was not even bran to eat.[^talmud-bava-batra-91b]"
+      ],
+      "end": [
+        "Elimelech died in Moab, and the Bible gives no cause (Ruth 1:3). His death left Naomi a widow in a foreign land, and the deaths of her sons left her “without her two sons and without her husband” (Ruth 1:5).",
+        "The rabbis asked why. Rabbi Shimon ben Yohai said Elimelech and his sons were punished for leaving the land of Israel.[^talmud-bava-batra-91a] Rabbi Yehoshua ben Korha said their fault was failing to pray for their generation.[^talmud-bava-batra-91b] Ruth Rabbah says Elimelech fled so that the hungry would not come to his door.[^ruth-rabbah-1-4]"
+      ],
+      "later": [
+        "Elimelech's name lived on through his land. Boaz redeemed “all that belonged to Elimelech, Chilion, and Mahlon” (Ruth 4:9), and Ruth's son Obed became “the father of Jesse, the father of David” (Ruth 4:17). In this way the family that seemed to end in Moab joined the line of Israel's great king.",
+        "No later book of the Bible names Elimelech."
+      ],
+      "outside": [
+        "No record outside the Bible names Elimelech. Josephus retold the story, saying that in a famine “Elimelech of Bethlehem” moved to Moab, and that he died there with his sons a little after.[^josephus-antiquities-5]",
+        "The rabbis found meaning even in his name. Ruth Rabbah plays on it as “to me the kingdom will come,” and reads the names of his sons as being wiped out and ended.[^ruth-rabbah-2-5] It also draws a lesson from the words “Naomi's husband died”: when a man dies, it is his wife who misses him most.[^ruth-rabbah-2-7]"
+      ],
+      "questions": [
+        "Was Elimelech wrong to leave Bethlehem in a famine, or simply caring for his family?",
+        "Why does the Book of Ruth keep his name alive at the end, when he died in its first verses?",
+        "What does the name “My God is King” add to a story about a family that left home?"
+      ]
+    },
+    "hover": {
+      "role": "Naomi's husband, of Bethlehem",
+      "when-where": "Bethlehem and Moab, judges' era",
+      "story": "Went to Moab in famine; died there"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "3 verses",
+          "label": "about him before he dies, in Ruth 1",
+          "source": "bsb"
+        },
+        {
+          "value": "10 years",
+          "label": "the family stayed on in Moab",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "Why did Elimelech die? The Bible does not say. In the Talmud, Rabbi Shimon ben Yohai blames his leaving the land, while Rabbi Yehoshua ben Korha says he would never have left if there had been even bran to eat.[^talmud-bava-batra-91a][^talmud-bava-batra-91b]"
+      },
+      "role": {
+        "kind": "look-closer",
+        "text": "Ruth Rabbah pictures Elimelech as a leading man his town relied on. When famine came, it says, he fled so that the hungry would not line up at his door with their baskets.[^ruth-rabbah-1-4]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "Elimelech died in Moab, but his land in Bethlehem was redeemed by Boaz, and Boaz's son by Ruth was the grandfather of King David (Ruth 4:9, 17). The Talmud even makes both men descendants of Nahshon, the head of Judah.[^talmud-bava-batra-91a]"
+      }
+    }
+  }
 }

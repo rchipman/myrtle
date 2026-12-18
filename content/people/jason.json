@@ -17,17 +17,69 @@
     {
       "text": "A mob raided Jason's house looking for Paul and Silas, then dragged Jason and some other brothers before the city officials, who took bond from them and released them.",
       "certainty": "scripture",
-      "refs": ["Acts 17:5-9"]
+      "refs": ["Acts 17:5-9"],
+      "section": "story"
     },
     {
       "text": "Paul passes on greetings from a Jason, one of his countrymen, in Romans. He may be the same man.",
       "certainty": "scripture",
-      "refs": ["Rom 16:21"]
+      "refs": ["Rom 16:21"],
+      "section": "later"
     },
     {
       "text": "Tradition counts Jason among the Seventy and tells of him preaching on Corfu with Sosipater. His feast is kept on 12 July in the Catholic Church and in late April in Slavic and Greek churches.",
       "certainty": "tradition",
-      "sources": ["wikipedia-jason-of-thessalonica"]
+      "sources": ["wikipedia-jason-of-thessalonica"],
+      "section": "outside"
+    },
+    {
+      "text": "Jason's accusers charged that he had welcomed men who said there is another king, named Jesus.",
+      "certainty": "scripture",
+      "refs": ["Acts 17:7"],
+      "section": "role"
+    },
+    {
+      "text": "Paul came to Thessalonica about AD 50, on his second missionary journey. The city was then the capital of the Roman province of Macedonia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thessaloniki"],
+      "section": "when-where"
+    },
+    {
+      "text": "Jason is the Greek form of the name Joshua or Jesus, according to Ellicott's Commentary.",
+      "certainty": "consensus",
+      "sources": ["ellicott-acts-17"],
+      "section": "family"
+    },
+    {
+      "text": "Is the Jason of Romans 16:21 the same man as Paul's host in Thessalonica?",
+      "certainty": "debated",
+      "refs": ["Rom 16:21", "Acts 17:5-9"],
+      "sources": ["wikipedia-jason-of-thessalonica", "ellicott-romans-16"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "Very probably the same",
+          "text": "Many readers take both passages to name one man, a Jewish believer who later stayed close to Paul.",
+          "sources": ["wikipedia-jason-of-thessalonica"]
+        },
+        {
+          "label": "Only a slight argument",
+          "text": "Ellicott's Commentary treats the link as possible but weak. It would be stronger if Paul's word for countrymen meant close family, which would explain why Paul lodged with him.",
+          "sources": ["ellicott-romans-16"]
+        }
+      ]
+    },
+    {
+      "text": "The title Acts uses for the city officials, politarchs, is found on an inscription from the Vardar Gate in Thessaloniki, now in the British Museum.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-politarch", "ellicott-acts-17"],
+      "section": "outside"
+    },
+    {
+      "text": "Vlatades Monastery in Thessaloniki is believed to stand where Jason's house once stood.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jason-of-thessalonica"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -35,5 +87,91 @@
     "people": ["paul", "silas"],
     "places": ["thessalonica"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jason was a believer in Thessalonica, a large city in Macedonia, who took Paul and Silas into his home about AD 50. When some of the city's Jews stirred up a mob, it raided his house looking for the missionaries. Not finding them, the crowd dragged Jason before the city officials and accused him of hosting men who said there was “another king, named Jesus” (Acts 17:7). He had to post bond before he was let go.[^wikipedia-jason-of-thessalonica][^wikipedia-thessaloniki]"
+      ],
+      "when-where": [
+        "Paul came to Thessalonica about AD 50, on his second missionary journey, and spoke in the city's chief synagogue on three Sabbaths (Acts 17:1-2).[^wikipedia-thessaloniki] Jason's house is where the missionaries were staying when the trouble began (Acts 17:5).",
+        "Thessalonica had been the capital of the Roman province of Macedonia since 128 BC and was made a free city in 41 BC. It was a trade hub on the Via Egnatia, the road that linked Dyrrhachium with Byzantium.[^wikipedia-thessaloniki] Ellicott's Commentary explains that, as a free Greek city, it had its own assembly of the people, which is why the mob wanted to bring the missionaries “out to the people” (Acts 17:5).[^ellicott-acts-17]"
+      ],
+      "family": [
+        "The Bible names no parents, wife or children for Jason. He is usually taken to be a Jewish convert.[^wikipedia-jason-of-thessalonica] If he is the Jason of Romans 16:21, Paul counts him among “my fellow countrymen,” a phrase most scholars read as fellow Jews.[^wikipedia-jason-of-thessalonica]",
+        "His name was well known among Greeks, as the name of the hero of the Argonauts. Ellicott's Commentary notes that Jews also used it as the Greek equivalent of Joshua or Jesus, and that Paul probably first lodged with a Jewish host.[^ellicott-acts-17]"
+      ],
+      "role": [
+        "Jason's role in Acts is that of host. His accusers say, “Jason has welcomed them into his home” (Acts 17:7), and the crowd treats him as answerable for his guests. Acts counts him with “some other brothers” (Acts 17:6), so he was one of the new believers in the city.",
+        "The bond the officials took from him (Acts 17:9) was, as Ellicott's Commentary explains, a legal surety: a sum that guaranteed his guests' good conduct and their readiness to answer the charge.[^ellicott-acts-17]"
+      ],
+      "story": [
+        "Paul reasoned in the synagogue that the Christ had to suffer and rise from the dead, and some Jews joined Paul and Silas, along with many God-fearing Greeks and leading women (Acts 17:2-4).",
+        "“The Jews, however, became jealous” (Acts 17:5). They gathered “troublemakers from the marketplace,” set the city in an uproar, and “raided Jason’s house in search of Paul and Silas” (Acts 17:5). Ellicott's Commentary describes these men as idle loungers of the forum, always ready for a riot.[^ellicott-acts-17]",
+        "Not finding the missionaries, they “dragged Jason and some other brothers before the city officials” (Acts 17:6). The charge was serious: the visitors were “defying Caesar’s decrees, saying that there is another king, named Jesus!” (Acts 17:7). Ellicott's Commentary reads this as a charge of treason.[^ellicott-acts-17]",
+        "The officials were “greatly disturbed” (Acts 17:8), but they “collected bond from Jason and the others and then released them” (Acts 17:9). That same night the believers sent Paul and Silas away to Berea (Acts 17:10)."
+      ],
+      "allies-rivals": [
+        "Jason's allies were Paul and Silas, whom he sheltered, and the other believers who stood trial with him (Acts 17:6). Some accounts add Timothy to the guests at his house, though Acts names only Paul and Silas there.[^wikipedia-jason-of-thessalonica]",
+        "His opponents were the synagogue leaders who “became jealous” and the crowd they gathered from the marketplace (Acts 17:5). Paul later reminded the Thessalonian believers that they had suffered from their own countrymen (1 Thessalonians 2:14), and Ellicott's Commentary links that suffering to this uproar.[^ellicott-acts-17]"
+      ],
+      "end": [
+        "Acts last shows Jason released on bond (Acts 17:9). The Bible does not say how his life ended. If he is the Jason of Romans 16:21, he was later with Paul when Paul wrote to the church in Rome.[^wikipedia-jason-of-thessalonica]"
+      ],
+      "later": [
+        "At the close of Romans, Paul writes that “Lucius, Jason, and Sosipater, my fellow countrymen” send their greetings (Romans 16:21). One reference work judges that both passages very probably name the same man.[^wikipedia-jason-of-thessalonica] Ellicott's Commentary is more careful. It sees only a slight argument for the link.[^ellicott-romans-16]",
+        "Ellicott's Commentary also suggests that Sosipater, named beside him, may be Sopater of Berea. Sopater later travelled with Paul (Acts 20:4).[^ellicott-romans-16]"
+      ],
+      "outside": [
+        "No record outside the Bible names Jason. The setting of his trial, though, has left a trace. Acts calls the city officials politarchs, a rare title.[^ellicott-acts-17] An inscription from the Vardar Gate in Thessaloniki, from the 2nd century AD, uses the title. The gate was pulled down in 1876, and the inscription is now in the British Museum.[^wikipedia-politarch] Inscriptions show five politarchs in the city under Augustus and six under later emperors.[^wikipedia-politarch] Ellicott's Commentary took Luke's use of the exact local title as a mark of his care.[^ellicott-acts-17]",
+        "Later church tradition grew up around Jason. It counts him among the Seventy, makes him bishop of Tarsus, and says he sailed with Sosipater to Corfu, built a church there, and preached until old age. These stories come from saints' legends, not the New Testament.[^wikipedia-jason-of-thessalonica]",
+        "Vlatades Monastery in Thessaloniki is believed to stand on the site of his house. His relics are kept chiefly at the monastery of Hosios Loukas in Greece and at the Church of Saints Jason and Sosipatros in Corfu. His feast falls on 12 July in the Catholic Church, on 28 April in Slavic churches and on 29 April in Greek churches.[^wikipedia-jason-of-thessalonica]"
+      ],
+      "questions": [
+        "What did it cost Jason to open his home to Paul and Silas?",
+        "Why would the charge of “another king” alarm officials in a Roman city?",
+        "Is the Jason of Romans the same man, and what would that say about him?"
+      ]
+    },
+    "hover": {
+      "role": "Believer who hosted Paul and Silas",
+      "when-where": "Thessalonica, about AD 50",
+      "story": "Dragged before the city officials"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "3 Sabbaths",
+          "label": "Paul reasoned in the synagogue",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "5 or 6",
+          "label": "politarchs ruling Thessalonica at a time",
+          "source": "wikipedia-politarch"
+        },
+        {
+          "value": "1876",
+          "label": "the Vardar Gate, with its inscription, came down",
+          "source": "wikipedia-politarch"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Jason was a famous Greek name, borne by the hero of the Argonauts. Ellicott's Commentary notes that Jews used it as the Greek form of Joshua or Jesus.[^ellicott-acts-17]"
+      },
+      "later": {
+        "kind": "in-dispute",
+        "text": "Is the Jason who greets the Romans the same man? Wikipedia's article calls it very probable, while Ellicott's Commentary sees only a slight argument, resting on how close a kinsman Paul meant.[^wikipedia-jason-of-thessalonica][^ellicott-romans-16]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "Acts calls the city's officials politarchs. Ellicott's Commentary says no classical writer uses that title. Yet a stone from the city's Vardar Gate, now in the British Museum, bears it.[^ellicott-acts-17][^wikipedia-politarch]"
+      }
+    }
+  }
 }

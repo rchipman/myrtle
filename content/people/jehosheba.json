@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "יְהוֹשֶׁבַע",
+    "text": "יְהוֹשֶׁבַע",
     "translit": "Yehoshevaʿ"
   },
   "aliases": ["Jehoshabeath"],
@@ -17,13 +17,177 @@
     {
       "text": "Jehosheba stole Joash away from the king's sons who were being murdered and hid him with his nurse.",
       "certainty": "scripture",
-      "refs": ["2Kgs 11:2"]
+      "refs": ["2Kgs 11:2"],
+      "section": "story"
+    },
+    {
+      "text": "Joash stayed hidden in the house of the LORD for six years while Athaliah ruled the land.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:3", "2Chr 22:12"],
+      "section": "story"
+    },
+    {
+      "text": "Chronicles calls her Jehoshabeath and says she was the wife of Jehoiada the priest.",
+      "certainty": "scripture",
+      "refs": ["2Chr 22:11"],
+      "section": "family"
+    },
+    {
+      "text": "Her name means Yahweh is an oath.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehosheba"],
+      "section": "family"
+    },
+    {
+      "text": "Was Athaliah Jehosheba's mother?",
+      "certainty": "debated",
+      "refs": ["2Kgs 8:18", "2Kgs 8:26", "2Kgs 11:2"],
+      "sources": ["wikipedia-jehosheba", "ellicott-2-kings-11"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A different mother",
+          "text": "Ellicott's Commentary, citing Josephus, says she was Ahaziah's sister by a different mother, which would make her his half-sister.",
+          "sources": ["ellicott-2-kings-11"]
+        },
+        {
+          "label": "Left open",
+          "text": "The Bible calls her the daughter of the king and sister of Ahaziah but never names her mother. She was a daughter of the king, but not necessarily of Athaliah.",
+          "sources": ["wikipedia-jehosheba"]
+        }
+      ]
+    },
+    {
+      "text": "Was Jehosheba really the wife of Jehoiada?",
+      "certainty": "debated",
+      "refs": ["2Chr 22:11"],
+      "sources": ["ellicott-2-kings-11", "ellicott-2-chronicles-22"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Doubted",
+          "text": "The scholar Thenius questioned the marriage, which only Chronicles states, as a traditional reading.",
+          "sources": ["ellicott-2-kings-11", "ellicott-2-chronicles-22"]
+        },
+        {
+          "label": "Historical",
+          "text": "Ewald held it to be genuinely historical, and Ellicott's Commentary saw not the smallest reason to doubt it, noting that Josephus agrees.",
+          "sources": ["ellicott-2-chronicles-22"]
+        }
+      ]
+    },
+    {
+      "text": "The Otzar Midrashim lists Jehosheba among the 23 great righteous women of Israel.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jehosheba"],
+      "section": "outside"
+    },
+    {
+      "text": "As Josabet, wife of the high priest Joad, she is a leading role in Racine's tragedy Athalie (1691) and in Handel's oratorio Athalia (1733).",
+      "certainty": "consensus",
+      "sources": ["wikipedia-athalie", "wikipedia-athalia-handel"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["2Kgs 11:2-3"],
-    "people": ["joash", "athaliah", "ahaziah"],
+    "passages": ["2Kgs 11:2-3", "2Chr 22:10-12"],
+    "people": ["joash", "athaliah", "ahaziah", "jehoiada", "jehoram"],
     "places": ["jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jehosheba was a princess of Judah, the daughter of King Jehoram and the sister of King Ahaziah. When Ahaziah died, his mother Athaliah set out to kill every royal heir. Jehosheba stole away Ahaziah's baby son Joash and hid him with his nurse, and he stayed hidden in the temple for six years. Her husband, the priest Jehoiada, later crowned the boy king.[^wikipedia-jehosheba]"
+      ],
+      "when-where": [
+        "Jehosheba lived in the 9th century BC, when Israel and Judah were two kingdoms. Athaliah ruled Judah for about six years, usually dated about 841 to 835 BC. William F. Albright placed her reign at 842 to 837 BC and Edwin R. Thiele at 842/841 to 836/835 BC.[^wikipedia-athaliah]",
+        "The story takes place in Jerusalem, first in the royal palace and then in the temple. Ellicott's Commentary explains that the bedroom where she first hid the child was the palace room where mattresses and coverlets were stored, an unused room close at hand. The boy was then taken in secret into the temple courts, probably to the priests' rooms.[^ellicott-2-kings-11]"
+      ],
+      "family": [
+        "Jehosheba was the “daughter of King Joram, the sister of Ahaziah” (2 Kings 11:2). Chronicles calls her Jehoshabeath and her father Jehoram (2 Chronicles 22:11). He was the son of Jehoshaphat and married a daughter of Ahab (2 Kings 8:16-18). That wife was Athaliah, the mother of Ahaziah (2 Kings 8:26).",
+        "The Bible does not say whether Athaliah was also Jehosheba's mother. Ellicott's Commentary, following Josephus, says she was Ahaziah's sister by a different mother.[^ellicott-2-kings-11] Others leave the question open: she was a daughter of the king, but not necessarily of Athaliah.[^wikipedia-jehosheba]",
+        "Only Chronicles adds that she was “the wife of Jehoiada the priest” (2 Chronicles 22:11). Ellicott's Commentary saw in this marriage of a king's sister to the high priest a sign of the almost royal standing of his office.[^ellicott-2-kings-11] Her name means Yahweh is an oath.[^wikipedia-jehosheba] Ellicott's Commentary compares it with Elisheba, the wife of Aaron, and with Elisabeth in Luke.[^ellicott-2-chronicles-22]"
+      ],
+      "role": [
+        "Jehosheba held no office of her own. She was a member of the royal house and, according to Chronicles, the wife of the chief priest (2 Chronicles 22:11). Her place in both households shaped the rescue: the child was first hidden in a palace storeroom and then taken in secret into the temple courts.[^ellicott-2-kings-11]"
+      ],
+      "story": [
+        "King Ahaziah of Judah reigned only one year (2 Kings 8:26) before Jehu's men shot him and he died at Megiddo (2 Kings 9:27). “When Athaliah the mother of Ahaziah saw that her son was dead, she proceeded to annihilate all the royal heirs” (2 Kings 11:1).",
+        "Jehosheba “took Joash son of Ahaziah and stole him away from among the sons of the king who were being murdered” (2 Kings 11:2). Joash was about one year old, the only one to survive.[^wikipedia-jehosheba]",
+        "“She put him and his nurse in a bedroom to hide him from Athaliah, and he was not killed” (2 Kings 11:2). Then “Joash remained hidden with his nurse in the house of the LORD for six years while Athaliah ruled the land” (2 Kings 11:3). Chronicles says he was hidden “with them” (2 Chronicles 22:12), which Ellicott's Commentary reads as with Jehoiada and his wife.[^ellicott-2-chronicles-22]",
+        "“Then in the seventh year” Jehoiada brought the guards into the temple and showed them the king's son (2 Kings 11:4). He crowned and anointed Joash, and the people cried, “Long live the king!” (2 Kings 11:12)."
+      ],
+      "character": [
+        "The text gives Jehosheba no words and does not say what she thought. It shows her only in action: quick, secret and brave, saving a child under the eyes of a ruler who was killing his family (2 Kings 11:2).",
+        "Alice L. Laffey points out that the line of David was preserved through the courage of two women, Jehosheba and the unnamed nurse.[^wikipedia-jehosheba]"
+      ],
+      "allies-rivals": [
+        "Her closest ally was her husband Jehoiada, who kept the secret for six years and led the plot that made Joash king (2 Chronicles 22:11; 2 Kings 11:4). The nurse who hid with the child shared the danger (2 Kings 11:2).",
+        "Her rival was Athaliah, queen mother and then ruler of Judah, from whom the child was hidden (2 Kings 11:2-3)."
+      ],
+      "end": [
+        "The Bible last mentions Jehosheba in the hiding of Joash (2 Chronicles 22:11-12). It does not record her death. Her husband Jehoiada lived to be 130 and was buried with the kings in the City of David (2 Chronicles 24:15-16)."
+      ],
+      "later": [
+        "Chronicles, written later than Kings, retells her deed with a longer form of her name, Jehoshabeath, and adds that she was married to Jehoiada (2 Chronicles 22:11). No other book of the Bible names her."
+      ],
+      "outside": [
+        "No inscription or record outside the Bible names Jehosheba. The Jewish historian Josephus retold the story and, according to Ellicott's Commentary, gave her a different mother from Ahaziah and agreed that she was Jehoiada's wife.[^ellicott-2-kings-11][^ellicott-2-chronicles-22]",
+        "Rabbinic tradition debated where she hid the boy. Rabbi Eleazar said it was behind the Holy of Holies, and Rabbi Samuel bar Nahman said it was in an upper room.[^wikipedia-jehoash-of-judah] The Otzar Midrashim lists her among the 23 great righteous women of Israel.[^wikipedia-jehosheba]"
+      ],
+      "art": [
+        "Harmen Jansz Muller made a print of Joash being rescued by his aunt Jehosheba, about 1565 to 1569.[^wikipedia-jehosheba]",
+        "Jean Racine's last tragedy, Athalie (1691), gives her a leading part as Josabet, the wife of the high priest Joad. In the first act she agrees with him to reveal that Joash is alive.[^wikipedia-athalie] Felix Mendelssohn wrote music for the play, first performed in Berlin in 1845.[^wikipedia-athaliah]",
+        "Handel's oratorio Athalia, based on Racine, was first performed at the Sheldonian Theatre in Oxford on 10 July 1733. The soprano Anna Maria Strada created the role of Josabeth.[^wikipedia-athalia-handel]"
+      ],
+      "questions": [
+        "What did Jehosheba risk by hiding the king's son from Athaliah?",
+        "Why does the Bible give a rescue that saved the royal line to a woman it barely names?",
+        "How could a child stay hidden in the temple for six years?"
+      ]
+    },
+    "hover": {
+      "role": "Princess who saved the infant Joash",
+      "when-where": "Jerusalem, about 841 BC",
+      "story": "Hid Joash from Athaliah"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "6 years",
+          "label": "Joash hidden in the house of the LORD",
+          "source": "bsb"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "841 to 835 BC",
+          "label": "Athaliah's reign, by the usual dating",
+          "source": "wikipedia-athaliah"
+        }
+      ],
+      "art": [
+        {
+          "value": "1733",
+          "label": "Handel's Athalia, first sung in Oxford",
+          "source": "wikipedia-athalia-handel"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Did Jehosheba save the grandson of her own mother? The Bible never says who her mother was. Ellicott's Commentary, following Josephus, says she was born of a different mother from Ahaziah.[^ellicott-2-kings-11][^wikipedia-jehosheba]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "The bedroom where Jehosheba first hid Joash was, in Hebrew, the chamber of the beds. Ellicott's Commentary explains it as the palace storeroom for mattresses and coverlets, an empty room close at hand.[^ellicott-2-kings-11]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "Voltaire called Racine's Athalie, in which Jehosheba appears as Josabet, perhaps the masterpiece of mankind.[^wikipedia-athalie]"
+      }
+    }
+  }
 }

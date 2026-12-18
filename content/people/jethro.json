@@ -18,23 +18,190 @@
     {
       "text": "Moses married Zipporah, the daughter of the priest of Midian.",
       "certainty": "scripture",
-      "refs": ["Exod 2:16-21"]
+      "refs": ["Exod 2:16-21"],
+      "section": "family"
     },
     {
       "text": "Jethro advised Moses to appoint capable men to judge the people.",
       "certainty": "scripture",
-      "refs": ["Exod 18:13-26"]
+      "refs": ["Exod 18:13-26"],
+      "section": "story"
     },
     {
       "text": "The Druze identify Jethro with the prophet Shuaib and honor him as their most important prophet.",
       "certainty": "tradition",
-      "sources": ["wikipedia-jethro"]
+      "sources": ["wikipedia-jethro"],
+      "section": "outside"
+    },
+    {
+      "text": "Jethro blessed the LORD for rescuing Israel, offered a burnt offering and sacrifices, and ate with Aaron and the elders in the presence of God.",
+      "certainty": "scripture",
+      "refs": ["Exod 18:9-12"],
+      "section": "story"
+    },
+    {
+      "text": "How many names did Moses' father-in-law have?",
+      "certainty": "debated",
+      "refs": ["Exod 2:18", "Exod 3:1", "Num 10:29", "Judg 4:11"],
+      "sources": ["wikipedia-jethro", "ellicott-exodus-18"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "One man, several names",
+          "text": "Some modern scholars hold that Jethro was a title meaning His Excellency and Reuel his personal name. Jewish tradition gave him seven names, Hobab among them.",
+          "sources": ["wikipedia-jethro"]
+        },
+        {
+          "label": "Hobab was his son",
+          "text": "Numbers 10:29 calls Hobab the son of Reuel, which scholars consider more likely than Judges 4:11. Ellicott's Commentary adds that Jethro went home while Hobab stayed, so they were not one man.",
+          "sources": ["wikipedia-jethro", "ellicott-exodus-18"]
+        }
+      ]
+    },
+    {
+      "text": "Did Moses learn the worship of the LORD from Jethro?",
+      "certainty": "debated",
+      "refs": ["Exod 18:10-12"],
+      "sources": ["wikipedia-kenite-hypothesis", "ellicott-exodus-18"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "The Kenite hypothesis",
+          "text": "Scholars from Friedrich Ghillany in 1862 to Karl Budde, and later Joseph Blenkinsopp, argued that the LORD was first worshipped in the south by Midianites and Kenites, and that Exodus 18 shows Israel's leaders joining Jethro's worship.",
+          "sources": ["wikipedia-kenite-hypothesis"]
+        },
+        {
+          "label": "Jethro came to know the LORD",
+          "text": "The usual reading is that Jethro learned the LORD was greater than his own gods. Ellicott's Commentary thought he took the name of the LORD from Moses, and many scholars, among them Martin Buber and Roland de Vaux, rejected the hypothesis.",
+          "sources": ["wikipedia-kenite-hypothesis", "ellicott-exodus-18"]
+        }
+      ]
+    },
+    {
+      "text": "Muslim tradition almost always identifies Jethro with Shuaib, the prophet the Quran says was sent to Midian, though some scholars, Ibn Kathir among them, reject the link.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-shuaib"],
+      "section": "outside"
+    },
+    {
+      "text": "Every year on 25 April the Druze hold a pilgrimage to Nabi Shu'ayb at Hittin in Lower Galilee, the shrine they honor as his tomb.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jethro", "wikipedia-shuaib"],
+      "section": "outside"
     }
   ],
   "tags": {
     "passages": ["Exod 2:15-22", "Exod 3:1", "Exod 18:1-27"],
-    "people": ["moses"],
+    "people": ["moses", "aaron"],
     "places": ["midian"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jethro was a priest of Midian who took Moses into his home when Moses fled from Egypt, and gave him his daughter Zipporah as a wife. He is also called Reuel. After the exodus he brought Zipporah and her sons to Moses in the wilderness and praised the LORD for rescuing Israel. Then he saw Moses judging the people from morning to evening and taught him to share the work.[^wikipedia-jethro]"
+      ],
+      "when-where": [
+        "Jethro belongs to the time of Moses and the exodus. No firm date can be given: most scholars doubt that Moses can be dated as a figure of history, and they place the writing of the Exodus story to about 600 to 400 BC, long after the events it tells.[^wikipedia-kenite-hypothesis]",
+        "He lived in Midian, the land Moses fled to (Exodus 2:15). Biblical Midian is usually placed on the east shore of the Gulf of Aqaba, in what is now northwest Saudi Arabia.[^wikipedia-midian] Moses was keeping Jethro's flock when he came to “Horeb, the mountain of God” (Exodus 3:1), and Jethro later met Israel at the same mountain (Exodus 18:5)."
+      ],
+      "family": [
+        "The priest of Midian “had seven daughters” (Exodus 2:16). He gave one of them, Zipporah, to Moses in marriage (Exodus 2:21). Her sons Gershom and Eliezer were his grandsons (Exodus 18:3-4).",
+        "He is called by more than one name. He is Reuel when Moses first meets his daughters (Exodus 2:18) and Jethro from Exodus 3:1 on. The Hebrew of Exodus 4:18 also uses the form Jether. Judges 4:11 calls Moses' father-in-law Hobab, while Numbers 10:29 calls Hobab the son of Reuel, which scholars consider more likely.[^wikipedia-jethro] Ellicott's Commentary gives Reuel the meaning friend of God.[^ellicott-exodus-2]",
+        "His family was later counted among the Kenites. Judges speaks of “the descendants of Moses’ father-in-law, the Kenite” (Judges 1:16), and of the Kenites as “the descendants of Hobab the father-in-law of Moses” (Judges 4:11)."
+      ],
+      "role": [
+        "Jethro was “the priest of Midian” (Exodus 3:1). Ellicott's Commentary suggests he was both priest and prince of his people, like Melchizedek, holding an early kind of priesthood as head of his tribe.[^ellicott-exodus-2][^ellicott-exodus-18]",
+        "He was also a flock owner. His daughters watered “their father’s flock” (Exodus 2:16), and Moses spent his years in Midian “shepherding the flock of his father-in-law Jethro” (Exodus 3:1)."
+      ],
+      "story": [
+        "Moses fled from Pharaoh to Midian and sat down by a well. When shepherds drove off the priest's daughters, Moses “rose up to help them and watered their flock” (Exodus 2:15-17). Their father invited him in, and Moses stayed and married Zipporah (Exodus 2:20-21).",
+        "Years later, after the LORD called him at the burning bush (Exodus 3), Moses asked Jethro's leave to return to Egypt. Jethro answered, “Go in peace” (Exodus 4:18).",
+        "After the exodus, Jethro heard “all that God had done for Moses and His people Israel” (Exodus 18:1). He brought Zipporah and her two sons to Moses at the mountain of God, and Moses went out, “bowed down and kissed him” (Exodus 18:5-7).",
+        "Jethro rejoiced at what Moses told him and blessed the LORD. He “brought a burnt offering and sacrifices to God,” and Aaron and the elders came “to eat bread with Moses’ father-in-law in the presence of God” (Exodus 18:9-12).",
+        "The next day he watched the people stand around Moses “from morning until evening” (Exodus 18:13). He told Moses to choose capable men as leaders “of thousands, of hundreds, of fifties, and of tens,” bringing only the hard cases to him. Moses did so (Exodus 18:21-26). Then “Jethro returned to his own land” (Exodus 18:27)."
+      ],
+      "words": [
+        "Jethro's best known words are a confession: “Now I know that the LORD is greater than all other gods, for He did this when they treated Israel with arrogance” (Exodus 18:11).",
+        "His advice is plain and kind: “What you are doing is not good. Surely you and these people with you will wear yourselves out, because the task is too heavy for you. You cannot handle it alone” (Exodus 18:17-18)."
+      ],
+      "character": [
+        "The text shows a generous host. When his daughters came home and told of the Egyptian who helped them, his first words were, “Why did you leave the man behind? Invite him to have something to eat” (Exodus 2:20).",
+        "He is also shown as a practical, clear-sighted adviser. He sees that Moses is wearing himself out and proposes a working system of judges (Exodus 18:17-23). Ellicott's Commentary notes that a system of this kind was already common in Egypt and Arabia, and that he asked for judges who were God-fearing, truthful and free of greed.[^ellicott-exodus-18]"
+      ],
+      "allies-rivals": [
+        "Jethro's closest tie was to Moses, who treated him with great honor, bowing and kissing him and telling him all the LORD had done (Exodus 18:7-8). Aaron and the elders of Israel shared a sacred meal with him (Exodus 18:12).",
+        "The only people set against him in the story are the shepherds who drove his daughters from the well (Exodus 2:17). Ellicott's Commentary notes that his question, “Why have you returned so early today?” (Exodus 2:18), suggests this rudeness happened often.[^ellicott-exodus-2]"
+      ],
+      "end": [
+        "The Bible's last scene with Jethro is his parting: “Moses sent his father-in-law on his way, and Jethro returned to his own land” (Exodus 18:27). It does not record his death. The Druze mark the anniversary of his death each year at the shrine of Nabi Shu'ayb in Galilee.[^wikipedia-jethro]"
+      ],
+      "later": [
+        "When Israel was about to leave Sinai, Moses asked Hobab, “the son of Moses’ father-in-law Reuel the Midianite,” to come with them and be their guide (Numbers 10:29-31).",
+        "Moses later recalls appointing leaders “of thousands, of hundreds, of fifties, and of tens” (Deuteronomy 1:15) without naming Jethro. Ellicott's Commentary notes that there Moses let the people choose the men themselves (Deuteronomy 1:13).[^ellicott-exodus-18]",
+        "Jethro's descendants, the Kenites, went up with Judah into the Negev (Judges 1:16). Saul spared the Kenites because they “showed kindness to all the Israelites when they came up out of Egypt” (1 Samuel 15:6)."
+      ],
+      "outside": [
+        "No inscription names Jethro, but he plays a key part in a modern theory, the Kenite hypothesis. Friedrich Wilhelm Ghillany proposed it in 1862, Bernhard Stade developed it in 1887, and Karl Budde gave it its usual form. It holds that the LORD was first worshipped by Midianites and Kenites in the south, and reads Exodus 18 as Israel's leaders joining Jethro's worship.[^wikipedia-kenite-hypothesis]",
+        "Supporters point to an Egyptian list from Rameses II that names a Shasu of Yhw. Joseph Blenkinsopp (2008) judged it the best explanation available, while Martin Buber, Roland de Vaux and others rejected it.[^wikipedia-kenite-hypothesis]",
+        "In Jewish practice the Torah reading Yitro (Exodus 18:1 to 20:23) bears his name, and the rabbis explained his many names by giving him seven: Reuel, Jether, Jethro, Hobab, Heber, Keni and Putiel.[^wikipedia-jethro]",
+        "Muslim tradition almost always identifies him with Shuaib, a prophet the Quran names 11 times and says was sent to Midian to call its people to worship God alone and to give just measure and weight. Some scholars, Ibn Kathir among them, reject the identification.[^wikipedia-shuaib] For the Druze, Shuaib is the most important prophet. Their holiest shrine, Nabi Shu'ayb at Hittin in Lower Galilee, is honored as his tomb, and they gather there every 25 April.[^wikipedia-jethro]"
+      ],
+      "art": [
+        "James Tissot painted the meeting of Jethro and Moses in a watercolor of about 1900.[^wikipedia-jethro]"
+      ],
+      "questions": [
+        "Why does the Bible give Moses' father-in-law more than one name?",
+        "Was Jethro a worshipper of the LORD before he met Israel, or did he come to faith through Moses?",
+        "Why would Moses take advice on leading Israel from a Midianite priest?"
+      ]
+    },
+    "hover": {
+      "role": "Midianite priest, Moses' in-law",
+      "when-where": "Midian, time of Moses",
+      "story": "Taught Moses to share the judging"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "7",
+          "label": "daughters, one of them Zipporah",
+          "source": "bsb"
+        }
+      ],
+      "story": [
+        {
+          "value": "4",
+          "label": "ranks of leaders: thousands to tens",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "11 times",
+          "label": "Shuaib is named in the Quran",
+          "source": "wikipedia-shuaib"
+        },
+        {
+          "value": "25 April",
+          "label": "yearly Druze pilgrimage to his shrine",
+          "source": "wikipedia-jethro"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Reuel, Jethro, Jether or Hobab? Some scholars think Jethro was a title, His Excellency, and Reuel his own name. Ellicott's Commentary argued Hobab was a different man, since Hobab stayed with Israel while Jethro went home.[^wikipedia-jethro][^ellicott-exodus-18]"
+      },
+      "character": {
+        "kind": "look-closer",
+        "text": "Jethro wanted judges who were “averse to dishonest gain” (Exodus 18:21). Ellicott's Commentary says the plan of leaders over thousands, hundreds, fifties and tens was already used in Egypt and Arabia.[^ellicott-exodus-18]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "To the Druze, Jethro is the most important prophet of all. Each 25 April they gather at his shrine at Hittin in Galilee to talk over community affairs and remember him with song and feasting.[^wikipedia-jethro]"
+      }
+    }
+  }
 }

@@ -19,18 +19,168 @@
     {
       "text": "The Lord told Ananias in a vision to go to Straight Street and find Saul of Tarsus.",
       "certainty": "scripture",
-      "refs": ["Acts 9:10-12"]
+      "refs": ["Acts 9:10-12"],
+      "section": "story"
     },
     {
       "text": "Ananias laid his hands on Saul, something like scales fell from his eyes, and he was baptized.",
       "certainty": "scripture",
-      "refs": ["Acts 9:17-18", "Acts 22:12-16"]
+      "refs": ["Acts 9:17-18", "Acts 22:12-16"],
+      "section": "story"
+    },
+    {
+      "text": "Paul later described Ananias as a devout observer of the law, highly regarded by all the Jews living in Damascus.",
+      "certainty": "scripture",
+      "refs": ["Acts 22:12"],
+      "section": "character"
+    },
+    {
+      "text": "Ananias at first objected, because he had heard of the harm Saul had done to believers in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:13-14"],
+      "section": "story"
+    },
+    {
+      "text": "Was Ananias a prophet, or an ordinary disciple?",
+      "certainty": "debated",
+      "refs": ["Acts 9:10"],
+      "sources": ["wikipedia-ananias-of-damascus", "cambridge-acts-9"],
+      "section": "role",
+      "positions": [
+        {
+          "label": "A prophet",
+          "text": "Roderick L. Evans holds that Ananias was a prophet, since he received a message from God, and Edward Carus Selwyn counted him a prophet, one of the Seventy and an apostle sent on a special task.",
+          "sources": ["wikipedia-ananias-of-damascus"]
+        },
+        {
+          "label": "A disciple",
+          "text": "Luke calls him simply a disciple. The Cambridge Bible treats him as a believer of Damascus known only from Acts 9 and Acts 22.",
+          "sources": ["cambridge-acts-9"]
+        }
+      ]
+    },
+    {
+      "text": "Hippolytus of Rome and others list Ananias among the Seventy whom Jesus sent out in Luke 10:1.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ananias-of-damascus"],
+      "section": "outside"
+    },
+    {
+      "text": "Late records say Ananias died a martyr in Damascus, while another tradition places his death at Eleutheropolis in Judea.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ananias-of-damascus"],
+      "section": "end"
+    },
+    {
+      "text": "An underground chapel on Straight Street in Damascus is said to be the remains of Ananias's house, and digs in 1921 found a Byzantine church there.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-chapel-of-saint-ananias"],
+      "section": "outside"
+    },
+    {
+      "text": "Pietro da Cortona painted Ananias restoring the sight of Saint Paul in 1631.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ananias-of-damascus"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Acts 9:10-12", "Acts 9:17-18", "Acts 22:12-16"],
+    "passages": ["Acts 9:10-19", "Acts 22:12-16"],
     "people": ["paul"],
-    "places": ["damascus"]
+    "places": ["damascus", "tarsus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ananias was a follower of Jesus who lived in Damascus, in Syria, in the early years of the church. Saul of Tarsus had set out for Damascus to arrest believers, but on the road a light from heaven left him blind (Acts 9:1-9). The Lord told Ananias in a vision to go and lay hands on Saul. Ananias was afraid, but he went, Saul's sight came back, and Saul was baptized (Acts 9:10-18).[^wikipedia-ananias-of-damascus]"
+      ],
+      "when-where": [
+        "Ananias lived in Damascus at the time Saul was still “breathing out murderous threats against the disciples of the Lord” (Acts 9:1). The Bible gives no date for him.",
+        "The Lord sent him to “the house of Judas on Straight Street” (Acts 9:11). The Cambridge Bible notes that a long straight street still runs through Damascus, and it is probably the one meant.[^cambridge-acts-9] An old underground chapel near the Bab Sharqi, the city's eastern gate, is said to stand on the site of Ananias's own house.[^wikipedia-chapel-of-saint-ananias]"
+      ],
+      "family": [
+        "The Bible names no parents, wife or children for Ananias. He was a Jew, and Paul says he was “highly regarded by all the Jews living there” (Acts 22:12).",
+        "His name is the Greek form of the Hebrew Hananiah, and in Aramaic it is Ḥananyō. It is usually taken to mean favored or graced by the LORD.[^wikipedia-ananias-of-damascus] The Cambridge Bible notes that his name marks him as a Hebrew.[^cambridge-acts-9] He is a different man from the Ananias who lied with his wife Sapphira (Acts 5:1) and from the high priest Ananias who had Paul struck (Acts 23:2)."
+      ],
+      "role": [
+        "Luke calls Ananias simply “a disciple” (Acts 9:10). His one recorded task was to restore Saul's sight, pass on the Lord's message, and baptize him (Acts 9:17-18; 22:14-16). The Cambridge Bible notes that the call to be baptized was part of the message he was given, so he was sent by God to receive Saul into the church.[^cambridge-acts-9]",
+        "Some writers give him a higher place. Roderick L. Evans holds that he was a prophet, because he received a message from God and spoke of what was to come. Edward Carus Selwyn counted him a prophet, one of the Seventy and an apostle sent on a special task.[^wikipedia-ananias-of-damascus]"
+      ],
+      "story": [
+        "After Saul was struck blind, he spent three days in Damascus without sight, food or drink (Acts 9:9). The Lord spoke to Ananias in a vision and sent him to Judas's house to find “a man from Tarsus named Saul, for he is praying” (Acts 9:11). Saul in turn had seen a vision of Ananias coming to heal him (Acts 9:12).",
+        "Ananias pushed back. He had heard about “all the harm he has done to Your saints in Jerusalem” (Acts 9:13), and he knew Saul had come with authority to arrest believers (Acts 9:14). The Cambridge Bible suggests that hearing this “from many” points to Ananias having lived in Damascus for some time.[^cambridge-acts-9]",
+        "The Lord answered, “This man is My chosen instrument to carry My name before the Gentiles and their kings, and before the people of Israel” (Acts 9:15). The Cambridge Bible notes that the Gentiles being named first would have been new to a devout Jew like Ananias.[^cambridge-acts-9]",
+        "Ananias went. He placed his hands on Saul, and “something like scales fell from Saul's eyes, and his sight was restored” (Acts 9:18). Saul was baptized, ate, and stayed several days with the disciples in Damascus (Acts 9:18-19)."
+      ],
+      "words": [
+        "His first words in the story are a ready answer: “Here I am, Lord” (Acts 9:10). His first words to Saul greet an enemy as family: “Brother Saul,” he said, “the Lord Jesus, who appeared to you on the road as you were coming here, has sent me so that you may see again and be filled with the Holy Spirit” (Acts 9:17).",
+        "In Paul's retelling, Ananias ends with a summons: “And now what are you waiting for? Get up, be baptized, and wash your sins away, calling on His name” (Acts 22:16). The Cambridge Bible notes that “Brother Saul” uses the Hebrew form of the name, which would be most natural on his lips.[^cambridge-acts-9]"
+      ],
+      "character": [
+        "The text shows Ananias as honest and obedient. He answers the Lord at once, tells Him plainly that he is afraid of Saul, and then goes anyway (Acts 9:10-17).",
+        "Paul remembered him as “a devout observer of the law who was highly regarded by all the Jews living there” (Acts 22:12). F. F. Bruce takes this to mean Ananias was not one of the believers who had fled the persecution in Jerusalem (Acts 8:1), and says he “has an honoured place in sacred history.”[^wikipedia-ananias-of-damascus]"
+      ],
+      "allies-rivals": [
+        "Saul came to Damascus as an enemy, with letters to arrest “any men or women belonging to the Way” (Acts 9:2), and Ananias knew it (Acts 9:13-14). He is the first believer in Acts to welcome Saul as a brother.",
+        "Ananias found Saul at the house of Judas, of whom nothing more is told (Acts 9:11). After his baptism Saul stayed with “the disciples in Damascus” (Acts 9:19), the community Ananias belonged to."
+      ],
+      "end": [
+        "The Bible does not tell how Ananias's life ended. His last scene is the baptism of Saul (Acts 9:18), retold by Paul years later (Acts 22:12-16).",
+        "Later traditions fill the gap in different ways. Late records say he died a martyr in Damascus, and another tradition places his death at Eleutheropolis in Judea, about AD 60. A tomb said to be his lies beneath the Zoravor Church in Yerevan, Armenia.[^wikipedia-ananias-of-damascus]"
+      ],
+      "later": [
+        "Ananias appears again only in Paul's own telling of his conversion. Speaking to a crowd in Jerusalem, Paul names him and repeats his words: “The God of our fathers has appointed you to know His will and to see the Righteous One and to hear His voice” (Acts 22:14).",
+        "When Paul tells the story a third time, before King Agrippa, he leaves Ananias out and gives the Lord's charge as spoken to him directly (Acts 26:12-18)."
+      ],
+      "outside": [
+        "No record outside the Bible names Ananias. Hippolytus of Rome and others list him among the Seventy whom Jesus sent out (Luke 10:1, where the BSB reads seventy-two), a tradition the New Testament itself does not state.[^wikipedia-ananias-of-damascus]",
+        "In Damascus, an underground chapel on Straight Street is said to be the remains of his house, where he baptized Saul. Digs there in 1921 found remains of a Byzantine church from the 5th or 6th century AD.[^wikipedia-chapel-of-saint-ananias]",
+        "Churches still remember him. The Roman Martyrology lists him on 25 January, the feast of the Conversion of Saint Paul, and the Eastern Orthodox Church keeps his day on 1 October.[^wikipedia-ananias-of-damascus]"
+      ],
+      "art": [
+        "Artists have shown Ananias at two moments: when Saul sees again, and when Saul is baptized. Pietro da Cortona painted the first in 1631. A mosaic in the Cappella Palatina shows the second.[^wikipedia-ananias-of-damascus]"
+      ],
+      "questions": [
+        "Why do you think the Lord sent an ordinary disciple, and not an apostle, to Saul?",
+        "Ananias told the Lord he was afraid. What does the Lord's answer show?",
+        "What would it have meant to Saul to be called “Brother” by the man he came to arrest?"
+      ]
+    },
+    "hover": {
+      "role": "Disciple who baptized Saul",
+      "when-where": "Damascus, the early church",
+      "story": "Sent to restore Saul's sight"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "3 days",
+          "label": "Saul was without sight before Ananias came",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "5th-6th c. AD",
+          "label": "Byzantine church found under his chapel",
+          "source": "wikipedia-chapel-of-saint-ananias"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "in-dispute",
+        "text": "Disciple or prophet? Luke calls him only a disciple, but Roderick L. Evans argues that anyone who carries a message from God counts as a prophet, and Edward Carus Selwyn also made him one of the Seventy.[^wikipedia-ananias-of-damascus]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "The Greek word for the “scales” that fell from Saul's eyes is a medical term used by Hippocrates. The Cambridge Bible wonders whether Saul's eyes stayed weak, since he later wrote with “large letters” (Galatians 6:11).[^cambridge-acts-9]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Chapel of Saint Ananias in Damascus is below street level, on Straight Street near the eastern gate. It is said to be his house, and a Byzantine church was found there in 1921.[^wikipedia-chapel-of-saint-ananias]"
+      }
+    }
+  }
 }

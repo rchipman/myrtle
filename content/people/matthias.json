@@ -17,12 +17,187 @@
     {
       "text": "Two men were put forward, Joseph called Barsabbas and Matthias. The lot fell to Matthias, and he was added to the eleven.",
       "certainty": "scripture",
-      "refs": ["Acts 1:23-26"]
+      "refs": ["Acts 1:23-26"],
+      "section": "story"
+    },
+    {
+      "text": "Judas's replacement had to be one of the men who had been with the apostles from John's baptism until Jesus was taken up, to be a witness of the resurrection.",
+      "certainty": "scripture",
+      "refs": ["Acts 1:21-22"],
+      "section": "role"
+    },
+    {
+      "text": "Peter put the choice to a gathering of about a hundred and twenty believers in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Acts 1:15"],
+      "section": "when-where"
+    },
+    {
+      "text": "Eusebius reports that Matthias was said to be one of the seventy disciples Jesus sent out.",
+      "certainty": "tradition",
+      "sources": ["eusebius-church-history-1-12"],
+      "section": "later"
+    },
+    {
+      "text": "Clement of Alexandria wrote that Matthias was not chosen with the first apostles but put in Judas's place after showing himself worthy.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-matthias"],
+      "section": "character"
+    },
+    {
+      "text": "Was Matthias known by another name?",
+      "certainty": "debated",
+      "sources": ["wikipedia-matthias"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Zacchaeus",
+          "text": "A remark of Clement of Alexandria suggests some identified him with Zacchaeus the tax collector.",
+          "sources": ["wikipedia-matthias"]
+        },
+        {
+          "label": "Barnabas or Nathanael",
+          "text": "The Clementine Recognitions identify him with Barnabas, and Adolf Hilgenfeld thought he was Nathanael of John's Gospel.",
+          "sources": ["wikipedia-matthias"]
+        },
+        {
+          "label": "Simply Matthias",
+          "text": "Acts gives no other name, and the Syriac version of Eusebius calls him Tolmai, not to be confused with Bartholomew.",
+          "sources": ["wikipedia-matthias"]
+        }
+      ]
+    },
+    {
+      "text": "Where and how did Matthias die?",
+      "certainty": "debated",
+      "sources": ["wikipedia-matthias"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "In Jerusalem",
+          "text": "One tradition says he was stoned and then beheaded in Jerusalem; Hippolytus of Rome says he died there of old age.",
+          "sources": ["wikipedia-matthias"]
+        },
+        {
+          "label": "By the Black Sea",
+          "text": "Greek traditions send him to Cappadocia and the Caspian coast or to Colchis, in today's Georgia, and a marker at Gonio in Adjara claims his grave.",
+          "sources": ["wikipedia-matthias"]
+        }
+      ]
+    },
+    {
+      "text": "His relics are said to have been brought west by the Empress Helena and are kept at Padua and at the Abbey of St. Matthias in Trier.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-matthias"],
+      "section": "outside"
+    },
+    {
+      "text": "Peter Paul Rubens painted St Matthias about 1611, and the axe is his usual symbol.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-matthias"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Acts 1:23-26"],
+    "passages": ["Acts 1:15-26"],
+    "people": ["peter", "judas-iscariot", "john-the-baptist"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "aliases": [],
+  "sheet": {
+    "sections": {
+      "short": [
+        "Matthias was the disciple chosen to take the place of Judas Iscariot among the twelve apostles. He had followed Jesus from the time of John's baptism until the ascension. Between the ascension and Pentecost, the believers in Jerusalem put forward two men, prayed, and cast lots, and the lot fell to Matthias (Acts 1:23-26). Acts never mentions him again, and later traditions disagree about where he preached and how he died.[^wikipedia-matthias]"
+      ],
+      "when-where": [
+        "Matthias lived in the first century AD. He was chosen in Jerusalem in the days after Jesus was taken up into heaven and before the Holy Spirit came at Pentecost.[^wikipedia-matthias]",
+        "The choice was made in a gathering of “about a hundred and twenty” believers (Acts 1:15), who met with the apostles in the upper room where they were staying (Acts 1:13-14). Ellicott's Commentary thought this number probably included the seventy sent out in Luke 10.[^ellicott-acts-1]"
+      ],
+      "family": [
+        "The Bible names no family for Matthias and says nothing of where he came from. His name is a short form of Mattathias and means given by the LORD; Ellicott's Commentary notes it was popular because of Mattathias, the father of the Maccabees.[^ellicott-acts-1]",
+        "Early writers tried to match him with other figures. A remark of Clement of Alexandria suggests some took him for Zacchaeus, the Clementine Recognitions make him Barnabas, and Adolf Hilgenfeld thought he was Nathanael. The Syriac version of Eusebius calls him Tolmai.[^wikipedia-matthias]"
+      ],
+      "role": [
+        "Matthias became the twelfth apostle. Peter set out what the post required: one of the men “who have accompanied us the whole time the Lord Jesus went in and out among us, beginning from John's baptism until the day Jesus was taken up,” who could be “a witness with us of His resurrection” (Acts 1:21-22). Ellicott's Commentary explains “went in and out” as a Hebrew way of speaking of a whole life.[^ellicott-acts-1]",
+        "With his choice the apostles were again twelve. At Pentecost Peter stood up “with the Eleven” (Acts 2:14), and soon after, “the Twelve” called the disciples together (Acts 6:2)."
+      ],
+      "story": [
+        "After Jesus was taken up, Peter told the believers that Scripture had foretold Judas's fall. He quoted the Psalms: “May his place be deserted” and “May another take his position” (Acts 1:20; see Psalm 69:25; 109:8).",
+        "They proposed two men, “Joseph called Barsabbas (also known as Justus) and Matthias” (Acts 1:23). They prayed, “Lord, You know everyone's heart. Show us which of these two You have chosen” (Acts 1:24).",
+        "“Then they cast lots, and the lot fell to Matthias. So he was added to the eleven apostles” (Acts 1:26). Ellicott's Commentary describes the usual way: names were written on tablets, put in an urn and shaken until one fell out. It links the practice to Proverbs, “The lot is cast into the lap, but its every decision is from the LORD” (Proverbs 16:33).[^ellicott-acts-1]"
+      ],
+      "character": [
+        "Acts gives Matthias no words and no deeds after he was chosen. What we know of him is what made him fit for the post: he had stayed with Jesus and the apostles through the whole of the ministry (Acts 1:21-22). Ellicott's Commentary notes that the believers treated the two men as equals and left the choice to God, who knows every heart.[^ellicott-acts-1]",
+        "Clement of Alexandria wrote that Matthias was not chosen with the first apostles. He was put in Judas's place later, once he had shown he was worthy.[^wikipedia-matthias]"
+      ],
+      "allies-rivals": [
+        "His fellow candidate was Joseph called Barsabbas, also known as Justus (Acts 1:23). Nothing more is known of Joseph, and Ellicott's Commentary notes that Eusebius counted him too among the seventy.[^ellicott-acts-1] The two were not rivals in any sense the text shows; the believers prayed and accepted the lot.",
+        "Peter led the choosing (Acts 1:15). The man Matthias replaced was Judas Iscariot, who, Peter said, “became a guide for those who arrested Jesus” and abandoned his ministry “to go to his rightful place” (Acts 1:16, 25)."
+      ],
+      "end": [
+        "The Bible does not say how Matthias died. After Acts 1 he is never named again in the New Testament.[^wikipedia-matthias]",
+        "Traditions disagree. One says he was stoned in Jerusalem and then beheaded, and Hippolytus of Rome says he died there of old age. Greek tradition sends him to Cappadocia and the coasts of the Caspian Sea. Nicephorus says he preached in Judea and then in an Aethiopia near Colchis, in today's Georgia, and was crucified there, and a marker at the Roman fort of Gonio in Adjara claims his grave.[^wikipedia-matthias]"
+      ],
+      "later": [
+        "No later book of the Bible names Matthias, but he stands behind every later mention of “the Twelve” (Acts 6:2; 1 Corinthians 15:5). Revelation pictures the wall of the new Jerusalem with “twelve foundations bearing the names of the twelve apostles of the Lamb” (Revelation 21:14).",
+        "Eusebius reports that Matthias and the other man put forward with him “are likewise said” to have been among the seventy disciples Jesus sent out.[^eusebius-church-history-1-12] The BSB counts that group as seventy-two (Luke 10:1)."
+      ],
+      "outside": [
+        "No inscription or record from his own time names Matthias. A lost Gospel of Matthias, known only from fragments, was later attached to his name, and early church writers counted it among heretical books.[^wikipedia-matthias]",
+        "Tradition says the Empress Helena brought his remains to the West. Part rests in the Abbey of Santa Giustina in Padua and the rest in the Abbey of St. Matthias in Trier, Germany, though the scholar Bollandus doubted that relics shown in Rome were his.[^wikipedia-matthias]"
+      ],
+      "art": [
+        "In art Matthias usually holds an axe, a sign of martyrdom. Peter Paul Rubens painted St Matthias about 1611, and Hermann Schievelbein's statue of him stands on Helsinki Cathedral.[^wikipedia-matthias]",
+        "His feast was kept on 24 February until the Roman calendar of 1969 moved it to 14 May, away from Lent and near the Ascension. The Eastern Orthodox Church keeps 9 August. He is a patron saint of Trier, of carpenters and tailors, and of alcoholics.[^wikipedia-matthias]"
+      ],
+      "questions": [
+        "Why did the apostles cast lots instead of voting?",
+        "Why was it important to make the Twelve whole again before Pentecost?",
+        "Acts never mentions Matthias again. Why does it tell his choosing so carefully?"
+      ]
+    },
+    "hover": {
+      "role": "Apostle chosen to replace Judas",
+      "when-where": "Jerusalem, before Pentecost",
+      "story": "Chosen by lot over Joseph Barsabbas"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "About 120",
+          "label": "believers gathered when he was chosen",
+          "source": "bsb"
+        }
+      ],
+      "role": [
+        {
+          "value": "12th",
+          "label": "apostle, in place of Judas Iscariot",
+          "source": "bsb"
+        }
+      ],
+      "art": [
+        {
+          "value": "14 May",
+          "label": "his feast day in the Roman calendar since 1969",
+          "source": "wikipedia-matthias"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Ellicott's Commentary insists Acts 1:26 speaks of lots, not votes. Names were written on tablets, shaken in an urn, and the one that fell out was taken as God's answer.[^ellicott-acts-1]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "Stoned in Jerusalem, dead of old age in Jerusalem, or crucified by the Black Sea? Early traditions give Matthias at least three different deaths, and a Roman fort in Georgia claims his grave.[^wikipedia-matthias]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Abbey of St. Matthias in Trier, Germany, claims to hold his remains, said to have been brought west by the Empress Helena. Part of them rests in Padua, Italy.[^wikipedia-matthias]"
+      }
+    }
+  }
 }

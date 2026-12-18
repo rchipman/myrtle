@@ -18,23 +18,196 @@
     {
       "text": "Mary sat at the Lord's feet listening to his message, and Jesus said she had chosen the good portion.",
       "certainty": "scripture",
-      "refs": ["Luke 10:39-42"]
+      "refs": ["Luke 10:39-42"],
+      "section": "story"
     },
     {
       "text": "Mary was the sister of Lazarus, whom Jesus raised.",
       "certainty": "scripture",
-      "refs": ["John 11:1-2"]
+      "refs": ["John 11:1-2"],
+      "section": "family"
     },
     {
       "text": "She anointed Jesus' feet with about a pint of costly nard and wiped them with her hair.",
       "certainty": "scripture",
-      "refs": ["John 12:3"]
+      "refs": ["John 12:3"],
+      "section": "story"
+    },
+    {
+      "text": "When Mary came to Jesus after Lazarus died, she fell at his feet, and seeing her weep, Jesus was deeply moved.",
+      "certainty": "scripture",
+      "refs": ["John 11:32-35"],
+      "section": "story"
+    },
+    {
+      "text": "Jesus said she had kept the perfume for the day of his burial.",
+      "certainty": "scripture",
+      "refs": ["John 12:7"],
+      "section": "end"
+    },
+    {
+      "text": "Was Mary of Bethany the same woman as Mary Magdalene and the sinful woman of Luke 7?",
+      "certainty": "debated",
+      "refs": ["Luke 7:36-50", "John 12:1-8"],
+      "sources": ["wikipedia-mary-of-bethany", "wikipedia-anointing-of-jesus"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "One woman",
+          "text": "Medieval Western tradition, largely through a sermon of Pope Gregory the Great in 591, made the three one woman. Hugh Pope still argued for it in the Catholic Encyclopedia of 1910.",
+          "sources": ["wikipedia-mary-of-bethany"]
+        },
+        {
+          "label": "Three women",
+          "text": "The Greek Fathers generally kept them apart, Eastern churches never joined them, and the Roman calendar has treated them as three since 1969. Most modern scholars agree.",
+          "sources": [
+            "wikipedia-mary-of-bethany",
+            "wikipedia-anointing-of-jesus"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Are the anointings in Matthew, Mark, Luke and John one event or more?",
+      "certainty": "debated",
+      "refs": ["Matt 26:6-13", "Mark 14:3-9", "Luke 7:36-50", "John 12:1-8"],
+      "sources": ["ellicott-john-12", "wikipedia-anointing-of-jesus"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "Bethany is one supper",
+          "text": "Ellicott's Commentary calls Matthew's and Mark's accounts clearly the same supper as John's, with John alone naming the woman.",
+          "sources": ["ellicott-john-12"]
+        },
+        {
+          "label": "Luke is another",
+          "text": "Luke's anointing by a sinful woman in a Pharisee's house is generally taken as a separate event, though J. K. Elliott sees one tradition shaped by each writer.",
+          "sources": ["wikipedia-anointing-of-jesus"]
+        }
+      ]
+    },
+    {
+      "text": "Since 2021 the Roman calendar keeps 29 July for Martha, Mary and Lazarus together.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mary-of-bethany"],
+      "section": "later"
+    },
+    {
+      "text": "Traditions differ on her later life: one takes her to Ephesus with John, another to Gaul with Lazarus and Martha.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-mary-of-bethany"],
+      "section": "end"
+    },
+    {
+      "text": "Johannes Vermeer painted Christ in the House of Martha and Mary in the 1650s.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mary-of-bethany"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Luke 10:38-42", "John 11", "John 12:1-8"],
-    "people": ["jesus", "martha", "lazarus"],
+    "passages": ["Luke 10:38-42", "John 11:1-45", "John 12:1-8"],
+    "people": ["jesus", "martha", "lazarus", "judas-iscariot"],
     "places": ["bethany"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Mary of Bethany was the sister of Martha and Lazarus, a family Jesus loved, in a village just outside Jerusalem. She is remembered for two scenes. She sat at Jesus' feet to listen while Martha worked, and Jesus said she had chosen the better part. Days before his death, she poured costly perfume on his feet and wiped them with her hair. In the West she was long confused with Mary Magdalene, but most scholars and churches now treat them as different women.[^wikipedia-mary-of-bethany]"
+      ],
+      "when-where": [
+        "Mary lived in the first century AD, in the years of Jesus' ministry. Her home was Bethany, a village in Judea on the far side of the Mount of Olives from Jerusalem.[^wikipedia-mary-of-bethany] John says Bethany was “a little less than two miles” from the city (John 11:18).",
+        "Luke tells the first story of the sisters in “a village” he does not name (Luke 10:38). Most Christian commentators take his Martha and Mary to be the sisters of Bethany in John.[^wikipedia-mary-of-bethany]"
+      ],
+      "family": [
+        "Mary's sister was Martha and her brother was Lazarus (John 11:1-2). John says, “Jesus loved Martha and her sister and Lazarus” (John 11:5). The Gospels name no parents, husband or children for her.",
+        "Her name is the Greek form of the Hebrew Miriam, explained in various ways as wished-for child, bitter or rebellious.[^wikipedia-mary-of-bethany] Several women in the New Testament bear the name Mary, which helped lead to confusion between them.[^wikipedia-anointing-of-jesus]"
+      ],
+      "role": [
+        "Mary held no office. She was a disciple in the plain sense, a learner who sat “at the Lord's feet listening to His message” (Luke 10:39). A 2017 article in L'Osservatore Romano, citing Barbara E. Reid, presented her as a model of listening.[^wikipedia-mary-of-bethany]",
+        "In the Philippines she is honored as patroness of spiritual studies, lectors and commentators.[^wikipedia-mary-of-bethany]"
+      ],
+      "story": [
+        "When Jesus came to the sisters' home, Martha was busy serving, but Mary “sat at the Lord's feet listening to His message” (Luke 10:39). Martha asked Jesus to send her to help. He answered, “Mary has chosen the good portion, and it will not be taken away from her” (Luke 10:42).",
+        "When Lazarus fell ill, the sisters sent for Jesus, but he came after Lazarus had died. Martha went out to meet him while Mary stayed home. Called by her sister, Mary went quickly, “fell at His feet” and said, “Lord, if You had been here, my brother would not have died” (John 11:20, 28-32). Seeing her weep, Jesus was deeply moved, and he went on to raise Lazarus from the tomb (John 11:33-44).",
+        "Six days before the Passover, the family gave a dinner for Jesus in Bethany. Mary “took about a pint of expensive perfume, made of pure nard,” anointed his feet and wiped them with her hair. “And the house was filled with the fragrance of the perfume” (John 12:1-3). Ellicott's Commentary notes that such ointment was sold in sealed flasks, so opening one let the scent fill the house.[^ellicott-john-12]",
+        "Matthew and Mark tell of a woman who poured perfume on Jesus' head at the home of Simon the Leper in Bethany, without giving her name (Matthew 26:6-7; Mark 14:3). Ellicott's Commentary takes these as the same supper, with John alone naming Mary.[^ellicott-john-12] Luke's anointing by “a sinful woman” in a Pharisee's house (Luke 7:36-38) is generally treated as a separate event.[^wikipedia-anointing-of-jesus]"
+      ],
+      "words": [
+        "Only one sentence of Mary's is recorded, and it is the same one her sister spoke first: “Lord, if You had been here, my brother would not have died” (John 11:32; see John 11:21). Her other great moments are told without a word from her, by what she did."
+      ],
+      "character": [
+        "The Gospels show Mary as still, devoted and unashamed. She sits and listens while others work, and when she grieves she weeps openly at Jesus' feet. Each time she appears, she is at his feet (Luke 10:39; John 11:32; John 12:3).",
+        "Her anointing was lavish. Judas said the perfume could have been sold “for three hundred denarii” (John 12:5), and Ellicott's Commentary notes that Mark's figure is more than a working man's wages for a year.[^ellicott-john-12] Easton's Bible Dictionary took the cost, and the family's own tomb, as signs that they were well off.[^wikipedia-mary-of-bethany]"
+      ],
+      "allies-rivals": [
+        "Jesus defended Mary twice. When Martha complained, he said Mary's choice would not be taken from her (Luke 10:42). When Judas objected to the waste of the perfume, Jesus said, “Leave her alone” (John 12:7).",
+        "John adds, “Judas did not say this because he cared about the poor, but because he was a thief” (John 12:6). Matthew and Mark say the disciples or some of those present were indignant (Matthew 26:8; Mark 14:4)."
+      ],
+      "end": [
+        "Mary's last scene in the Gospels is the anointing. Jesus said, “She has kept this perfume in preparation for the day of My burial” (John 12:7). Ellicott's Commentary reads her act as an early start on the preparations for his grave.[^ellicott-john-12] The Bible says nothing of her later life or death.",
+        "Later traditions fill the gap in different ways. One takes her to Ephesus with the apostle John. Another sends her with Lazarus and Martha to Gaul, where she is still honored at Tarascon. Orthodox tradition says the family left Jerusalem after the death of Stephen, and Cypriot tradition makes Lazarus the first bishop of Kition, now Larnaca.[^wikipedia-mary-of-bethany]"
+      ],
+      "later": [
+        "No later book of the Bible names Mary of Bethany. In Mark and Matthew Jesus says of the anointing woman, “what she has done will also be told in memory of her” (Mark 14:9; Matthew 26:13).",
+        "In the church calendar the Eastern churches remember Mary and Martha on 4 June and count Mary among the myrrh-bearing women. In 2021 the Roman Catholic Church added Mary and Lazarus to Martha's day, 29 July.[^wikipedia-mary-of-bethany]"
+      ],
+      "outside": [
+        "No record outside the Bible names Mary of Bethany. Her story outside it is mostly the story of a mix-up. In a sermon of 21 September 591, as Victor Saxer dates it, Pope Gregory the Great treated Mary of Bethany, Mary Magdalene and the sinful woman of Luke 7 as one person. Jane Schaberg holds that Gregory only fixed a story that was already taking shape.[^wikipedia-mary-of-bethany]",
+        "The Greek Fathers generally kept the three apart, and Eastern churches never joined them. The Western calendar followed Gregory until 1969, when the Catholic Church began treating them as three women.[^wikipedia-mary-of-bethany] Most modern scholars treat them as different people, and no Bible text names Mary Magdalene as the woman who anointed Jesus.[^wikipedia-anointing-of-jesus]"
+      ],
+      "art": [
+        "Painters often set the two sisters side by side. Joachim Beuckelaer showed Martha at work in a kitchen with Mary at Jesus' feet behind her in 1566, and Johannes Vermeer painted Christ in the House of Martha and Mary before about 1655.[^wikipedia-mary-of-bethany]",
+        "Because of Gregory's reading, many paintings of the anointing call the woman Mary Magdalene. Dieric Bouts painted Christ in the House of Simon in the 1440s, and James Tissot's The Ointment of the Magdalene dates from about 1900.[^wikipedia-anointing-of-jesus] In the Philippines her processional images still carry perfume jars and long hair, which tie her to the sinful woman.[^wikipedia-mary-of-bethany]"
+      ],
+      "questions": [
+        "Was Mary wrong to leave Martha to serve alone?",
+        "Why did Jesus defend a gift that cost a year's wages?",
+        "Were Mary of Bethany and Mary Magdalene the same woman?"
+      ]
+    },
+    "hover": {
+      "role": "Disciple; sister of Martha, Lazarus",
+      "when-where": "Bethany, near Jerusalem",
+      "story": "Anointed Jesus' feet with nard"
+    },
+    "stats": {
+      "character": [
+        {
+          "value": "300 denarii",
+          "label": "what Judas said the perfume was worth",
+          "source": "bsb"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "Under 2 miles",
+          "label": "from Bethany to Jerusalem",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "591",
+          "label": "Gregory's sermon joining the three women",
+          "source": "wikipedia-mary-of-bethany"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "in-dispute",
+        "text": "One woman or three? From Gregory the Great's sermon in 591 the West joined Mary of Bethany, Mary Magdalene and the sinful woman of Luke 7. The Eastern churches never did, and since 1969 the Catholic calendar treats them as three.[^wikipedia-mary-of-bethany]"
+      },
+      "character": {
+        "kind": "look-closer",
+        "text": "Judas priced the perfume at three hundred denarii (John 12:5). Ellicott's Commentary notes that Mark's figure is more than a working man's wages for a whole year, poured out in one evening.[^ellicott-john-12]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "For centuries Martha had her feast day alone. In 2021 the Vatican added Mary and Lazarus, so 29 July now honors all three siblings of Bethany.[^wikipedia-mary-of-bethany]"
+      }
+    }
+  }
 }

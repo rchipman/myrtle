@@ -17,17 +17,20 @@
     {
       "text": "On the road to Emmaus, Jesus joined two followers. One of them, named Cleopas, asked whether he was the only visitor who did not know what had happened.",
       "certainty": "scripture",
-      "refs": ["Luke 24:13-18"]
+      "refs": ["Luke 24:13-18"],
+      "section": "story"
     },
     {
       "text": "At the table Jesus broke the bread, and their eyes were opened. They hurried back to Jerusalem to tell the Eleven.",
       "certainty": "scripture",
-      "refs": ["Luke 24:30-35"]
+      "refs": ["Luke 24:30-35"],
+      "section": "story"
     },
     {
       "text": "Whether Cleopas is the same man as Clopas, named in John 19:25, is debated.",
       "certainty": "debated",
       "sources": ["wikipedia-cleopas"],
+      "section": "family",
       "positions": [
         {
           "label": "The same man",
@@ -40,13 +43,171 @@
           "sources": ["wikipedia-cleopas"]
         }
       ]
+    },
+    {
+      "text": "Who was Cleopas's companion on the road?",
+      "certainty": "debated",
+      "refs": ["Luke 24:13", "Luke 24:18"],
+      "sources": ["wikipedia-road-to-emmaus-appearance", "cambridge-luke-24"],
+      "section": "allies-rivals",
+      "positions": [
+        {
+          "label": "A named person",
+          "text": "Early writers and manuscripts proposed a man named Simon or Symeon, Nathanael, Nicodemus, Luke, Philip or James, and some suggest Mary, the wife or daughter of Clopas.",
+          "sources": ["wikipedia-road-to-emmaus-appearance"]
+        },
+        {
+          "label": "Left unnamed",
+          "text": "The Cambridge Bible calls the companion unknown and beyond guessing, and John Gillman suggests Luke left the name out so readers could put themselves in that place.",
+          "sources": [
+            "cambridge-luke-24",
+            "wikipedia-road-to-emmaus-appearance"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Where was Emmaus?",
+      "certainty": "debated",
+      "refs": ["Luke 24:13"],
+      "sources": ["wikipedia-emmaus", "cambridge-luke-24"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Emmaus Nicopolis",
+          "text": "Eusebius and the Church Fathers placed it at Emmaus Nicopolis (Imwas), about 160 stadia from Jerusalem, the distance some manuscripts of Luke give.",
+          "sources": ["wikipedia-emmaus"]
+        },
+        {
+          "label": "A nearer village",
+          "text": "Most manuscripts give 60 stadia, about seven miles. That fits nearer sites such as al-Qubeiba, Abu Ghosh or Motza, and the Cambridge Bible doubts the pair could have walked 160 stadia and back in one evening.",
+          "sources": ["wikipedia-emmaus", "cambridge-luke-24"]
+        }
+      ]
+    },
+    {
+      "text": "Hegesippus, quoted by Eusebius, says Clopas was a brother of Joseph, and that his son Simeon led the church in Jerusalem after James.",
+      "certainty": "tradition",
+      "sources": ["eusebius-church-history-3", "wikipedia-cleopas"],
+      "section": "outside"
+    },
+    {
+      "text": "The Roman Catholic Church remembers Cleopas on 25 September and the Eastern Orthodox Church on 30 October.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cleopas"],
+      "section": "outside"
+    },
+    {
+      "text": "Caravaggio painted the Supper at Emmaus in 1601 and again in 1606, and Rembrandt painted it in 1648.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-road-to-emmaus-appearance"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Luke 24:13-35"],
-    "people": ["jesus"],
+    "passages": ["Luke 24:13-35", "Mark 16:12-13"],
+    "people": ["jesus", "peter"],
     "places": ["emmaus", "jerusalem"],
     "themes": ["resurrection"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Cleopas was a follower of Jesus who walked from Jerusalem to the village of Emmaus on the day Jesus rose. A stranger joined him and a friend on the road and explained the Scriptures to them. At supper the stranger broke the bread, and they saw that he was Jesus (Luke 24:13-31). They hurried back to Jerusalem that same night to tell the others.[^wikipedia-road-to-emmaus-appearance]"
+      ],
+      "when-where": [
+        "Cleopas's walk took place on the Sunday of the resurrection, “that same day” the women found the tomb empty (Luke 24:13), and he says it was “the third day” since the crucifixion (Luke 24:21). They set out for a village called Emmaus, “about seven miles from Jerusalem” (Luke 24:13).",
+        "No one is sure where Emmaus was. Most manuscripts of Luke give the distance as 60 stadia, about 11 kilometers, but some, including Codex Sinaiticus, give 160.[^wikipedia-emmaus] Eusebius and the early Church Fathers placed it at Emmaus Nicopolis, about 160 stadia away. Nearer sites such as al-Qubeiba, Abu Ghosh and Motza have also been proposed.[^wikipedia-emmaus]",
+        "The Cambridge Bible reckons the walk at about six and a half miles and notes that a trip of 160 stadia would hardly have let them get back to Jerusalem the same evening.[^cambridge-luke-24]"
+      ],
+      "family": [
+        "Luke gives only his name. Cleopas is Greek, and Richard Losch takes it as a short form of Cleopatros, meaning glory of the father.[^wikipedia-cleopas]",
+        "Many have linked him with Clopas, whose wife Mary stood near the cross (John 19:25). Catholic and Eastern Orthodox traditions hold they are the same man, and an early writer, Hegesippus, said Clopas was a brother of Joseph, the husband of Mary.[^wikipedia-cleopas] Others note that Clopas may come from a different, Aramaic name, so the two may not be the same.[^wikipedia-cleopas] The Cambridge Bible says the names differ but the men may have been one.[^cambridge-luke-24]",
+        "If the two are one man, his son was Simeon, who led the church in Jerusalem after James and was said to be a cousin of Jesus.[^eusebius-church-history-3]"
+      ],
+      "role": [
+        "Cleopas was one of the wider circle of Jesus' followers. Luke calls the pair “two of them” (Luke 24:13), and the Cambridge Bible notes that the story itself shows they were not apostles, since they found “the Eleven” when they returned (Luke 24:33).[^cambridge-luke-24]"
+      ],
+      "story": [
+        "As the two walked and talked about all that had happened, “Jesus Himself came up and walked along with them. But their eyes were kept from recognizing Him” (Luke 24:15-16).",
+        "When the stranger asked what they were discussing, they stood still, sad. Cleopas answered, “Are You the only visitor to Jerusalem who does not know the things that have happened there in recent days?” (Luke 24:17-18). They told him about Jesus, the empty tomb, and the women's vision of angels (Luke 24:19-24).",
+        "Jesus called them “slow of heart to believe,” and “beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself” (Luke 24:25-27).",
+        "At Emmaus they urged him to stay. At the table “He took bread, spoke a blessing and broke it, and gave it to them. Then their eyes were opened and they recognized Jesus,” and he vanished (Luke 24:30-31). The Cambridge Bible notes the phrase “the breaking of the bread” (Luke 24:35) gives the moment a sacramental sense.[^cambridge-luke-24]",
+        "They went back to Jerusalem “that very hour” and found the Eleven saying, “The Lord has indeed risen and has appeared to Simon!” Then the two told their own story (Luke 24:33-35)."
+      ],
+      "words": [
+        "Cleopas's words to the stranger hold the grief of that weekend: “But we were hoping He was the One who would redeem Israel” (Luke 24:21).",
+        "As evening comes, the pair plead with him, “Stay with us, for it is nearly evening and the day is almost over” (Luke 24:29). After he is gone, they ask each other, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?” (Luke 24:32)."
+      ],
+      "character": [
+        "The text shows Cleopas as a man whose hopes had been broken. He knew the facts, even the report of the empty tomb, but had not taken them in (Luke 24:21-24). The Cambridge Bible reads the pair as cautious rather than quick to believe.[^cambridge-luke-24]",
+        "He was also hospitable. When the stranger seemed to be going on, the two pleaded with him to stay (Luke 24:28-29). Jan Lambrecht argues that this welcome is what let them see past their own sadness.[^wikipedia-road-to-emmaus-appearance]"
+      ],
+      "allies-rivals": [
+        "Cleopas walked with a companion whom Luke never names. Early writers proposed a man named Simon or Symeon, Nathanael, Nicodemus, Luke himself, Philip or James, and some suggest Mary, the wife or daughter of Clopas.[^wikipedia-road-to-emmaus-appearance] The Cambridge Bible calls the companion unknown and beyond guessing.[^cambridge-luke-24]",
+        "In Jerusalem the two joined “the Eleven and those with them” (Luke 24:33), the circle of disciples to whom Jesus then appeared (Luke 24:36)."
+      ],
+      "end": [
+        "The Bible's last word on Cleopas is his report to the disciples in Jerusalem, “how they had recognized Jesus in the breaking of the bread” (Luke 24:35). Nothing is told of his later life or death."
+      ],
+      "later": [
+        "Mark's Gospel gives a short account of the same kind: Jesus “appeared in a different form to two of them as they walked along in the country,” and when they reported it, the others “did not believe them either” (Mark 16:12-13). It names neither the disciples nor the village.[^wikipedia-road-to-emmaus-appearance]",
+        "The appearance to Simon that greeted them in Jerusalem (Luke 24:34) is also named by Paul (1 Corinthians 15:5).[^cambridge-luke-24]"
+      ],
+      "outside": [
+        "No record outside the Bible names the Cleopas of Emmaus for certain. Early writers wrote about Clopas, and many take him to be the same man. Hegesippus, quoted by Eusebius, said Clopas was a brother of Joseph, and that after James was killed, Simeon the son of Clopas was chosen to lead the church in Jerusalem.[^eusebius-church-history-3] Hegesippus adds that Simeon died a martyr under the emperor Trajan, at the age of 120.[^eusebius-church-history-3]",
+        "Churches still keep his day. The Roman Catholic Church remembers him on 25 September, the Eastern Orthodox Church on 30 October, and the Coptic Church on 10 November.[^wikipedia-cleopas]"
+      ],
+      "art": [
+        "The supper at Emmaus became one of the great subjects of Western painting. Titian painted it in 1535, Caravaggio in 1601 and again in 1606, Velázquez in 1620, and Rembrandt in 1648. Medieval art more often showed the walk itself, with Jesus in a large pilgrim's hat.[^wikipedia-road-to-emmaus-appearance] In the 20th century Han van Meegeren forged a supper at Emmaus in the style of Vermeer.[^wikipedia-road-to-emmaus-appearance]",
+        "In music, Bach wrote the Easter Monday cantata Bleib bei uns (Stay with us), BWV 6, in 1725, and Josef Rheinberger set the same words in his motet Abendlied in 1855.[^wikipedia-road-to-emmaus-appearance]"
+      ],
+      "questions": [
+        "Why do you think Cleopas and his friend did not recognize Jesus on the road?",
+        "Why might Luke name Cleopas but leave his companion unnamed?",
+        "What changed for the two between leaving Jerusalem and going back that same night?"
+      ]
+    },
+    "hover": {
+      "role": "Follower of Jesus, not an apostle",
+      "when-where": "Road to Emmaus, Easter Sunday",
+      "story": "Knew Jesus when he broke the bread"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "60 stadia",
+          "label": "Jerusalem to Emmaus, in most manuscripts",
+          "source": "wikipedia-emmaus"
+        },
+        {
+          "value": "160 stadia",
+          "label": "the distance in Codex Sinaiticus",
+          "source": "wikipedia-emmaus"
+        }
+      ],
+      "outside": [
+        {
+          "value": "120",
+          "label": "years Simeon son of Clopas lived, per Hegesippus",
+          "source": "eusebius-church-history-3"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Cleopas or Clopas? Catholic and Orthodox tradition makes them one man, a brother of Joseph, the husband of Mary. Others think the names come from different roots, Greek and Aramaic.[^wikipedia-cleopas]"
+      },
+      "when-where": {
+        "kind": "look-closer",
+        "text": "Luke's distance depends on the manuscript. Most say 60 stadia, but Codex Sinaiticus says 160, which would fit Emmaus Nicopolis but makes a same-night return to Jerusalem hard.[^wikipedia-emmaus][^cambridge-luke-24]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "Caravaggio's 1601 Supper at Emmaus, in London, was criticized in its day. The fruit on the table is out of season, and the innkeeper keeps his hat on.[^wikipedia-road-to-emmaus-appearance]"
+      }
+    }
+  }
 }

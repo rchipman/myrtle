@@ -18,18 +18,222 @@
     {
       "text": "Laban gave Jacob Leah instead of Rachel and then gave him Rachel for seven more years of work.",
       "certainty": "scripture",
-      "refs": ["Gen 29:18-30"]
+      "refs": ["Gen 29:18-30"],
+      "section": "story"
     },
     {
       "text": "Jacob served in Laban's household for twenty years.",
       "certainty": "scripture",
-      "refs": ["Gen 31:41"]
+      "refs": ["Gen 31:41"],
+      "section": "role"
+    },
+    {
+      "text": "Laban was the son of Bethuel the Aramean of Paddan-aram, the brother of Rebekah, and the grandson of Nahor.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:20", "Gen 28:5", "Gen 29:5"],
+      "section": "family"
+    },
+    {
+      "text": "Laban spoke for his father's house when Abraham's servant came to ask for Rebekah as a wife for Isaac.",
+      "certainty": "scripture",
+      "refs": ["Gen 24:29-60"],
+      "section": "story"
+    },
+    {
+      "text": "Laban said he had learned by divination that the LORD had blessed him because of Jacob.",
+      "certainty": "scripture",
+      "refs": ["Gen 30:27"],
+      "section": "character"
+    },
+    {
+      "text": "Laban pursued Jacob for seven days and overtook him in the hill country of Gilead.",
+      "certainty": "scripture",
+      "refs": ["Gen 31:22-23"],
+      "section": "story"
+    },
+    {
+      "text": "Laban named the heap of stones Jegar-sahadutha in Aramaic, and Jacob called it Galeed; both mean heap of witness.",
+      "certainty": "scripture",
+      "refs": ["Gen 31:47"],
+      "sources": ["ellicott-genesis-31"],
+      "section": "words"
+    },
+    {
+      "text": "Why did Rachel take Laban's household gods?",
+      "certainty": "debated",
+      "refs": ["Gen 31:19", "Gen 31:30-35"],
+      "sources": [
+        "selman-themelios-patriarchal",
+        "wikipedia-teraphim",
+        "wikipedia-rachel"
+      ],
+      "section": "story",
+      "positions": [
+        {
+          "label": "A claim to the estate",
+          "text": "Cyrus Gordon read the Nuzi tablets to mean that holding the household gods gave a claim to inheritance. Martin Selman argues the Nuzi texts no longer support this.",
+          "sources": ["selman-themelios-patriarchal"]
+        },
+        {
+          "label": "Protection or divination",
+          "text": "Others suggest Rachel wanted protection on the journey, or wanted to keep Laban from using the idols to divine where the family had gone.",
+          "sources": ["selman-themelios-patriarchal", "wikipedia-teraphim"]
+        },
+        {
+          "label": "Her unpaid share",
+          "text": "Tikva Frymer-Kensky links the theft to the daughters' complaint that their father had kept their inheritance.",
+          "sources": ["wikipedia-rachel"]
+        }
+      ]
+    },
+    {
+      "text": "How should Laban be judged?",
+      "certainty": "debated",
+      "sources": ["ellicott-genesis-31", "wikipedia-laban-bible"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "A mixed man",
+          "text": "Ellicott's Commentary calls his character a mixture of good and evil: he cared for his daughters and grandchildren, but his selfishness was stronger.",
+          "sources": ["ellicott-genesis-31"]
+        },
+        {
+          "label": "An arch-enemy",
+          "text": "The Passover Haggadah says Laban sought to uproot all, and some Jewish traditions even identify him with Balaam.",
+          "sources": ["wikipedia-laban-bible"]
+        }
+      ]
+    },
+    {
+      "text": "Laban and Jacob made a covenant by a mound of stones and agreed that neither would pass it to harm the other.",
+      "certainty": "scripture",
+      "refs": ["Gen 31:44-53"],
+      "section": "end"
+    },
+    {
+      "text": "Laban kissed his grandchildren and daughters, blessed them and went home.",
+      "certainty": "scripture",
+      "refs": ["Gen 31:55"],
+      "section": "end"
+    },
+    {
+      "text": "Rabbinic sources make Laban the father of Bilhah and Zilpah, though Genesis does not say so.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-laban-bible"],
+      "section": "outside"
+    },
+    {
+      "text": "Laban's words at Mizpah, the LORD keep watch between you and me, later became a token between parted loved ones on split pendants and on headstones.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mizpah-emotional-bond"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Gen 24:29-31:55"],
+    "passages": ["Gen 24:29-60", "Gen 29:13-30", "Gen 30:25-43", "Gen 31:1-55"],
     "people": ["jacob", "leah", "rachel", "rebekah"],
-    "places": ["haran"]
+    "places": ["haran", "gilead"]
   },
-  "status": "draft"
+  "status": "draft",
+  "aliases": [],
+  "sheet": {
+    "sections": {
+      "short": [
+        "Laban was Rebekah's brother and Jacob's uncle, a herdsman of Haran in Paddan-aram. When Jacob came to him, Laban promised him Rachel for seven years of work, then gave him Leah on the wedding night. Jacob served him twenty years in all, and Laban kept changing his wages. When Jacob fled, Laban chased him to Gilead, and the two made a covenant of peace over a heap of stones.[^wikipedia-laban-bible]"
+      ],
+      "when-where": [
+        "Laban belongs to the age of the patriarchs, in the generation of his sister Rebekah and her husband Isaac (Genesis 24:29; 25:20). Genesis gives no dates for him.",
+        "He lived at Haran in Paddan-aram, also called Aram-Naharaim, in upper Mesopotamia near the modern town of Harran in Turkey.[^wikipedia-laban-bible] Genesis calls him “Laban the Aramean” (Genesis 31:20).",
+        "His last scene is far to the south, in the hill country of Gilead, east of the Jordan, where he caught up with Jacob (Genesis 31:23). Ellicott's Commentary reckons Haran to northern Gilead at about 300 miles.[^ellicott-genesis-31]"
+      ],
+      "family": [
+        "Laban was the son of Bethuel and the grandson of Nahor, Abraham's brother (Genesis 22:20-23; 29:5). His sister Rebekah married Isaac, which made Laban the uncle of Jacob and Esau (Genesis 28:5).[^wikipedia-laban-bible]",
+        "He had two daughters, Leah and Rachel, who both became Jacob's wives (Genesis 29:16, 28). He gave each a servant girl, Zilpah to Leah and Bilhah to Rachel (Genesis 29:24, 29). He also had sons, who grumbled that Jacob had grown rich at their father's expense (Genesis 31:1).",
+        "Genesis does not name Laban's wife. Later rabbinic writings call her Adinah, make Laban the father of Bilhah and Zilpah, and one book, Sefer haYashar, gives him a son Beor, the father of Balaam.[^wikipedia-laban-bible]"
+      ],
+      "role": [
+        "Laban was the head of a herding household, rich in sheep and goats. When Jacob arrived, Laban asked him to name his wages (Genesis 29:15), and for twenty years Jacob kept his flocks: “fourteen years for your two daughters and six years for your flocks” (Genesis 31:41).",
+        "His name means white.[^wikipedia-laban-bible] Ellicott's Commentary says that in Jacob's later years with him Laban had grown stingy and grasping.[^ellicott-genesis-31]"
+      ],
+      "story": [
+        "Laban first appears as a young man who “rushed out” to Abraham's servant at the spring when he saw the gold ring and bracelets his sister wore (Genesis 24:29-30). He spoke for the family and agreed to send Rebekah to Isaac (Genesis 24:50-51).",
+        "Years later her son Jacob came to Haran, and Laban embraced him as “my own flesh and blood” (Genesis 29:14). Jacob served seven years for Rachel, but on the wedding night Laban gave him Leah. “It is not our custom here to give the younger daughter in marriage before the older,” Laban said, and he made Jacob work seven more years for Rachel (Genesis 29:25-27).",
+        "When Jacob asked to leave, Laban begged him to stay and agreed to pay him in spotted and speckled animals, then quietly removed all such animals from the flock (Genesis 30:27-36). Jacob said Laban “changed my wages ten times” (Genesis 31:7). Ellicott's Commentary reads ten as a round number for many times.[^ellicott-genesis-31]",
+        "Jacob fled while Laban was shearing his sheep, and Rachel took her father's household idols (Genesis 31:19). Laban chased them for seven days and searched every tent, but Rachel hid the idols in her camel's saddlebag and sat on them (Genesis 31:23, 33-35). Why she took them is debated; Cyrus Gordon tied it to inheritance customs in the Nuzi tablets, a view Martin Selman and others reject.[^selman-themelios-patriarchal][^wikipedia-teraphim]"
+      ],
+      "words": [
+        "Laban's most famous words were spoken at the parting. At the heap of stones he said, “May the LORD keep watch between you and me when we are absent from each other” (Genesis 31:49). He named the heap in his own Aramaic, Jegar-sahadutha, while Jacob gave it the Hebrew name Galeed; both mean heap of witness.[^ellicott-genesis-31]",
+        "A little earlier he had claimed everything in sight: “These daughters are my daughters, these sons are my sons, and these flocks are my flocks! Everything you see is mine!” (Genesis 31:43)."
+      ],
+      "character": [
+        "Genesis shows Laban as warm in greeting and hard in bargaining. He welcomed Jacob with a kiss, but he tricked him over his bride and his wages. He also told Jacob, “I have learned by divination that the LORD has blessed me because of you” (Genesis 30:27). His own daughters said he had “sold us” and spent what was paid for them (Genesis 31:15).",
+        "Ellicott's Commentary calls his character a mixture of good and evil: he seems to have loved his daughters and grandchildren, but his selfishness was stronger. It notes that Laban knew the name of the LORD and was not a mere idolater, though he called the household idols his gods.[^ellicott-genesis-31] Jewish tradition is harsher, and the Passover Haggadah says Laban “sought to uproot all.”[^wikipedia-laban-bible]"
+      ],
+      "allies-rivals": [
+        "Laban's rival was Jacob, his nephew and son-in-law. Each outwitted the other: Laban with the switched bride and the changed wages, Jacob with the peeled branches that made the flocks bear streaked young (Genesis 30:37-43) and with his secret flight. Genesis says Jacob “deceived Laban the Aramean” (Genesis 31:20).",
+        "God stepped in on Jacob's side. The night before Laban caught up, God came to “Laban the Aramean in a dream” and warned him to say nothing to Jacob, “either good or bad” (Genesis 31:24). Laban admitted, “I have power to do you great harm,” but he obeyed (Genesis 31:29)."
+      ],
+      "end": [
+        "The quarrel ended in a treaty. Jacob set up a stone pillar, the men piled a mound of stones, and they ate together beside it (Genesis 31:45-46). Laban made Jacob promise not to mistreat his daughters or take other wives, and each swore not to pass the mound to harm the other (Genesis 31:50-52). Ellicott's Commentary links the name Mizpah, watchtower, to the pillar set up there.[^ellicott-genesis-31]",
+        "“Early the next morning, Laban got up and kissed his grandchildren and daughters and blessed them. Then he left to return home” (Genesis 31:55). The Bible does not mention him again or say how he died."
+      ],
+      "later": [
+        "Genesis keeps Laban's name in its later lists. When Jacob's family goes down to Egypt, the sons of Zilpah and Bilhah are counted as born to the servant girls “whom Laban gave” to Leah and Rachel (Genesis 46:18, 25). No later book of the Bible names Laban the man; the Laban of Deuteronomy 1:1 is a place.",
+        "Deuteronomy has Israel confess, “My father was a wandering Aramean” (Deuteronomy 26:5). The Passover Haggadah reads the same words as “an Aramean destroyed my father” and applies them to Laban.[^wikipedia-laban-bible]"
+      ],
+      "outside": [
+        "No record outside the Bible names Laban. In Jewish tradition he lived on as a villain. Some writers say he was Kushan-rishathaim, who oppressed Israel in the days of the judges. Others say he was Balaam. One midrash says the wall that crushed Balaam's foot was the very heap of stones Laban and Jacob had set up.[^wikipedia-laban-bible]",
+        "Scholars once read his story beside the Nuzi tablets, old legal texts from Mesopotamia. Cyrus Gordon said the tales of Jacob and Laban took on “an entirely new meaning” in their light. Martin Selman, following Moshe Greenberg, argues that the Nuzi texts do not show that household gods passed on a family's land.[^selman-themelios-patriarchal]"
+      ],
+      "art": [
+        "Laban's words at Mizpah took on a life of their own. The verse came to be used for the bond between people who are parted, cut into coin-shaped pendants split in two and carved on headstones, and several cemeteries bear the name Mizpah.[^wikipedia-mizpah-emotional-bond]",
+        "Laban first said it at a boundary that he and Jacob each swore not to cross to harm the other (Genesis 31:52)."
+      ],
+      "questions": [
+        "Why does Genesis let Laban's trick on Jacob echo Jacob's own trick on his father?",
+        "Was Laban a villain, or a father who lost his daughters to a clever son-in-law?",
+        "Why did Rachel take her father's household gods?"
+      ]
+    },
+    "hover": {
+      "role": "Jacob's uncle and father-in-law",
+      "when-where": "Haran in Paddan-aram, patriarchs",
+      "story": "Swapped Leah for Rachel"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "20 years",
+          "label": "Jacob served in Laban's household",
+          "source": "bsb"
+        },
+        {
+          "value": "10 times",
+          "label": "Jacob said Laban changed his wages",
+          "source": "bsb"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "About 300 mi",
+          "label": "from Haran to northern Gilead",
+          "source": "ellicott-genesis-31"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "in-dispute",
+        "text": "Why did Rachel steal the household gods? Cyrus Gordon saw an inheritance claim in the Nuzi tablets, but Martin Selman argues those texts do not support it, and others suggest she wanted protection on the road.[^selman-themelios-patriarchal][^wikipedia-teraphim]"
+      },
+      "words": {
+        "kind": "look-closer",
+        "text": "Genesis 31:47 gives the same heap two names in two languages: Laban says it in Aramaic, Jegar-sahadutha, and Jacob in Hebrew, Galeed. Both mean heap of witness.[^ellicott-genesis-31]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "“May the LORD keep watch between you and me” was said by two men who did not trust each other. Yet the words became a keepsake for friends and lovers who were apart. They were cut on split pendants and carved on headstones.[^wikipedia-mizpah-emotional-bond]"
+      }
+    }
+  }
 }

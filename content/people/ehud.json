@@ -17,22 +17,66 @@
     {
       "text": "Ehud son of Gera, a left-handed Benjamite, was raised up as a deliverer against Eglon king of Moab.",
       "certainty": "scripture",
-      "refs": ["Judg 3:15"]
+      "refs": ["Judg 3:15"],
+      "section": "role"
+    },
+    {
+      "text": "Eglon of Moab, with the Ammonites and Amalekites, took the City of Palms and ruled Israel for eighteen years.",
+      "certainty": "scripture",
+      "refs": ["Judg 3:12-14"],
+      "section": "when-where"
+    },
+    {
+      "text": "Ehud hid a double-edged sword a cubit long on his right thigh and killed Eglon alone in his upper room.",
+      "certainty": "scripture",
+      "refs": ["Judg 3:16-23"],
+      "section": "story"
+    },
+    {
+      "text": "Ehud rallied Israel in the hill country of Ephraim, seized the fords of the Jordan and defeated Moab.",
+      "certainty": "scripture",
+      "refs": ["Judg 3:27-29"],
+      "section": "story"
     },
     {
       "text": "After Ehud's victory the land had rest for eighty years.",
       "certainty": "scripture",
-      "refs": ["Judg 3:30"]
+      "refs": ["Judg 3:30"],
+      "section": "end"
+    },
+    {
+      "text": "What does it mean that Ehud was left-handed?",
+      "certainty": "debated",
+      "refs": ["Judg 3:15", "Judg 20:16"],
+      "sources": [
+        "ellicott-judges-3",
+        "josephus-antiquities-5",
+        "wikipedia-ehud"
+      ],
+      "section": "family",
+      "positions": [
+        {
+          "label": "A hindered right hand",
+          "text": "Ellicott's Commentary reads the Hebrew as a right hand that was shut or hindered, which would have made the king's guards less wary of him.",
+          "sources": ["ellicott-judges-3"]
+        },
+        {
+          "label": "A skilled left hand",
+          "text": "Josephus says Ehud was strong and best skilled with his left hand. Judges 20:16 tells of seven hundred left-handed Benjamite slingers, and the Wikipedia article notes the surprise a left-handed fighter brings.",
+          "sources": ["josephus-antiquities-5", "wikipedia-ehud"]
+        }
+      ]
     },
     {
       "text": "Scholars read the Ehud story in different ways.",
       "certainty": "debated",
-      "sources": ["wikipedia-ehud"],
+      "sources": ["wikipedia-ehud", "jewish-encyclopedia-ehud"],
+      "section": "outside",
       "positions": [
         {
           "label": "A local folk tale",
-          "text": "Michael Coogan reads it as a local folk tale that the editors of the history later shaped.",
-          "sources": ["wikipedia-ehud"]
+          "text": "Michael Coogan reads it as a local folk tale that the editors of the history later shaped, and the Jewish Encyclopedia counts it among the oldest stories in Judges.",
+          "sources": ["wikipedia-ehud", "jewish-encyclopedia-ehud"]
         },
         {
           "label": "An unlikely hero",
@@ -40,6 +84,24 @@
           "sources": ["wikipedia-ehud"]
         }
       ]
+    },
+    {
+      "text": "Samuel later recalled that God had sold Israel into the hand of the king of Moab.",
+      "certainty": "scripture",
+      "refs": ["1Sam 12:9"],
+      "section": "later"
+    },
+    {
+      "text": "Josephus says Ehud lived at Jericho, won Eglon's favor with gifts, and told him he had a dream from God.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-5"],
+      "section": "outside"
+    },
+    {
+      "text": "Ford Madox Brown drew Ehud killing Eglon, and a 14th-century Weltchronik of Rudolf von Ems pictures the scene.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ehud"],
+      "section": "art"
     }
   ],
   "tags": {
@@ -47,5 +109,114 @@
     "people": [],
     "places": ["moab"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ehud was a man from the tribe of Benjamin who freed Israel from Moab in the time of the judges. Eglon, king of Moab, had ruled over Israel for eighteen years. Ehud was left-handed, and he hid a short sword on his right thigh, where no one would look for it. He killed the king in private, escaped, and led Israel to victory. Then the land had rest for eighty years (Judges 3:12-30).[^wikipedia-ehud]"
+      ],
+      "when-where": [
+        "Ehud's story comes second in the Book of Judges, after Othniel.[^wikipedia-ehud] Eglon, his enemy, is dated by some to about the 13th century BC, though dates for this period are uncertain.[^wikipedia-eglon-king]",
+        "Eglon joined with the Ammonites and Amalekites, beat Israel, and took “the City of Palms” (Judges 3:13). Ellicott's Commentary takes this to be Jericho, near the Jordan, and thinks Moab's rule did not reach past the borders of Ephraim.[^ellicott-judges-3] Josephus says Ehud himself lived at Jericho.[^josephus-antiquities-5]",
+        "The story moves between Eglon's court, “the idols near Gilgal” (Judges 3:19), Seirah, and the hill country of Ephraim (Judges 3:26-27). Ellicott's Commentary notes that the Jordan valley is one of the hottest places in the world, which is why the king sat in a cool upper room.[^ellicott-judges-3]"
+      ],
+      "family": [
+        "Ehud was “son of Gera, a left-handed Benjamite” (Judges 3:15). Gera is the name of a son of Benjamin in Genesis 46:21 and of a son of Bela in 1 Chronicles 8:3. Ellicott's Commentary notes that “son” here can mean descendant.[^ellicott-judges-3] If this is the Gera of 1 Chronicles 8, Ehud came from a leading Benjamite family, says the Encyclopaedia Judaica.[^encyclopaedia-judaica-ehud]",
+        "There is a play on words here. Benjamin means son of the right hand, yet this Benjamite was left-handed.[^ellicott-judges-3] The Hebrew phrase may describe a right hand that was hindered, as Ellicott's Commentary reads it, or simply a skilled left hand, as Josephus says.[^ellicott-judges-3][^josephus-antiquities-5] Benjamin was known for left-handed fighters: Judges 20:16 counts “700 select left-handers, each of whom could sling a stone at a hair without missing.”",
+        "The Bible names no wife or children for Ehud."
+      ],
+      "role": [
+        "Judges calls Ehud a “deliverer” whom the LORD “raised up” (Judges 3:15). The Encyclopaedia Judaica notes that he is not actually called a judge, though he is usually counted among the judges.[^encyclopaedia-judaica-ehud]",
+        "He was also the man Israel trusted to carry its tribute to Moab (Judges 3:15). Ellicott's Commentary notes that the Hebrew word used for it, minchah, means a gift and was a polite name for tribute.[^ellicott-judges-3] After the king's death, Ehud became Israel's leader in war (Judges 3:27)."
+      ],
+      "story": [
+        "Israel cried out to the LORD after eighteen years under Moab, and the LORD raised up Ehud (Judges 3:14-15). He made himself “a double-edged sword a cubit long” and strapped it to his right thigh under his cloak (Judges 3:16). A cubit is about eighteen inches.[^wikipedia-ehud]",
+        "Ehud brought the tribute to Eglon and sent the carriers home. Then, at “the idols near Gilgal,” he turned back alone and told the king, “I have a secret message for you, O king” (Judges 3:19). Eglon sent his attendants away.",
+        "In the king's cool upper room Ehud said, “I have a word from God for you,” and the king rose from his seat (Judges 3:20). Ehud drew the sword with his left hand and struck him. He locked the doors behind him and left (Judges 3:21-23).",
+        "The servants thought the king was relieving himself and waited a long time before they opened the doors (Judges 3:24-25). By then Ehud had escaped to Seirah (Judges 3:26).",
+        "There he blew the ram's horn in the hill country of Ephraim. Israel followed him down, seized the fords of the Jordan, and let no Moabite cross. About ten thousand Moabites fell (Judges 3:27-29)."
+      ],
+      "words": [
+        "Ehud's words are few and carefully chosen. To get the king alone he says, “I have a secret message for you, O king” (Judges 3:19), and then, “I have a word from God for you” (Judges 3:20). Ellicott's Commentary notes that the king rose, perhaps out of respect.[^ellicott-judges-3]",
+        "To the men of Israel he says, “Follow me,” and then, “for the LORD has delivered your enemies the Moabites into your hand” (Judges 3:28)."
+      ],
+      "character": [
+        "The text shows Ehud as bold, quick and cunning. He plans ahead, makes his own weapon, hides it where guards would not look, and uses the king's own wish for secrecy against him (Judges 3:16-20). Josephus describes him as a man of very great courage and a strong body.[^josephus-antiquities-5]",
+        "Readers have long been uneasy about the deed. Ellicott's Commentary praised his courage and his willingness to risk his life, but called the act itself unjustifiable, and warned against using it to defend killing rulers.[^ellicott-judges-3] Barry Webb sees in Ehud a most unlikely hero, used by the LORD to rescue a people who did not deserve it.[^wikipedia-ehud]"
+      ],
+      "allies-rivals": [
+        "His enemy was Eglon king of Moab, whom the LORD had strengthened against Israel, with the Ammonites and Amalekites as his allies (Judges 3:12-13). Josephus says Ehud had made himself familiar to Eglon with gifts before the day of the tribute.[^josephus-antiquities-5]",
+        "His allies were the men of the hill country of Ephraim, who came down with him at the sound of the ram's horn (Judges 3:27). Ellicott's Commentary calls that hill country a stronghold of Israel's freedom.[^ellicott-judges-3]"
+      ],
+      "end": [
+        "Ehud's work ended in victory: “Moab was subdued under the hand of Israel that day, and the land had rest for eighty years” (Judges 3:30). That is the longest rest recorded in the book. Josephus says Ehud held the government for those eighty years.[^josephus-antiquities-5]",
+        "The Bible does not tell how he died, only that he did: “After Ehud died, the Israelites again did evil in the sight of the LORD” (Judges 4:1). The Greek Septuagint adds that Ehud judged them until he died.[^ellicott-judges-3]"
+      ],
+      "later": [
+        "No later book names Ehud the judge. When Samuel looks back over the judges, he recalls that God sold Israel into the hand of “the king of Moab” (1 Samuel 12:9), and Ellicott's Commentary takes this as a reference to Eglon.[^ellicott-judges-3]",
+        "1 Chronicles lists “the descendants of Ehud” among Benjamite families living in Geba (1 Chronicles 8:6), and another Ehud appears in a Benjamite list at 1 Chronicles 7:10. Whether either means the judge is not said."
+      ],
+      "outside": [
+        "No inscription names Ehud or Eglon. The Jewish Encyclopedia counted the story among the oldest in Judges, possibly a folk tale before it was written down, and said that critics of its day accepted Ehud as a real person.[^jewish-encyclopedia-ehud] Michael Coogan likewise reads it as a local tale later shaped by the editors of the history.[^wikipedia-ehud]",
+        "Josephus retold the story in his Antiquities. In his version Ehud lived at Jericho, became friendly with Eglon through gifts, and told him he had a dream to share from God. Eglon leaped from his throne for joy before Ehud struck.[^josephus-antiquities-5]",
+        "Jewish tradition also took up Eglon's rising at the word of God. The Talmud's folklore says that, as a reward, King David would descend from him, and some rabbis made Ruth his daughter.[^wikipedia-eglon-king]"
+      ],
+      "art": [
+        "Ehud and Eglon appear in medieval books such as the Morgan Bible and the Speculum Humanae Salvationis of 1360. A late 14th-century copy of Rudolf von Ems's Weltchronik shows the scene too.[^wikipedia-eglon-king][^wikipedia-ehud]",
+        "Later artists who drew the story include Teofilo Torri, about 1608, the Dutch engraver Jan Luyken, and the English painter Ford Madox Brown.[^wikipedia-eglon-king][^wikipedia-ehud]"
+      ],
+      "questions": [
+        "Why would God choose a left-handed man, and why does the story point it out?",
+        "Ehud told the king, “I have a word from God for you.” Was that true?",
+        "How should we read a rescue story that uses a trick and a hidden sword?"
+      ]
+    },
+    "hover": {
+      "role": "Left-handed deliverer from Benjamin",
+      "when-where": "Jericho region, time of the judges",
+      "story": "Killed Eglon; routed Moab"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "18 years",
+          "label": "Israel served Eglon king of Moab",
+          "source": "bsb"
+        }
+      ],
+      "story": [
+        {
+          "value": "1 cubit",
+          "label": "length of his double-edged sword",
+          "source": "bsb"
+        },
+        {
+          "value": "10,000",
+          "label": "Moabites who fell at the Jordan fords",
+          "source": "bsb"
+        }
+      ],
+      "end": [
+        {
+          "value": "80 years",
+          "label": "of rest, the longest in Judges",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Benjamin means son of the right hand, yet Ehud the Benjamite was left-handed. Ellicott's Commentary saw a play on words in the Hebrew, and read the phrase as a right hand that was hindered.[^ellicott-judges-3]"
+      },
+      "story": {
+        "kind": "did-you-know",
+        "text": "Ehud wore his sword on his right thigh. Because he was left-handed, that was where no guard would look for a weapon, notes the Encyclopaedia Judaica.[^encyclopaedia-judaica-ehud]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Folk tale or history? The Jewish Encyclopedia called it one of the oldest stories in Judges, perhaps a folk tale first, yet said critics accepted Ehud as a real man. Michael Coogan sees a local tale later shaped by editors.[^jewish-encyclopedia-ehud][^wikipedia-ehud]"
+      }
+    }
+  }
 }
