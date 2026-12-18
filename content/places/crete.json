@@ -12,7 +12,7 @@
   },
   "aliases": ["Cretans"],
   "placeholder": "place-water",
-  "summary": "A long, mountainous Greek island in the Mediterranean Sea. Rome conquered it in 66 BC. Paul sailed along its coast as a prisoner, and he left Titus there to lead its churches.",
+  "summary": "A mountainous Greek island that Rome took in the 60s BC. Paul sailed along its coast as a prisoner and left Titus there.",
   "claims": [
     {
       "text": "Paul says he left Titus in Crete to set in order what was unfinished and to appoint elders in every town.",
@@ -30,9 +30,13 @@
       "refs": ["Acts 27:7-15"]
     },
     {
-      "text": "Quintus Caecilius Metellus conquered Crete for Rome in 66 BC after a three-year campaign, and it was joined with Cyrenaica in North Africa as one province with its capital at Gortyn.",
+      "text": "Quintus Caecilius Metellus conquered Crete for Rome after a hard campaign, finishing in 66 BC (ISBE gives 67 BC), and it was joined with Cyrenaica in North Africa as one province with its capital at Gortyn.",
       "certainty": "consensus",
-      "sources": ["wikipedia-crete-and-cyrenaica", "wikipedia-gortyn"]
+      "sources": [
+        "wikipedia-crete-and-cyrenaica",
+        "wikipedia-gortyn",
+        "rp41b-isbe-crete"
+      ]
     }
   ],
   "tags": {
@@ -45,5 +49,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

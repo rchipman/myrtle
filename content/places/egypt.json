@@ -19,9 +19,10 @@
       "refs": ["Gen 41:41"]
     },
     {
-      "text": "Pharaoh let Jacob's family live in the land of Goshen.",
+      "text": "Pharaoh let Jacob's family live in the land of Goshen, on the eastern border of the Delta.",
       "certainty": "scripture",
       "refs": ["Gen 47:5-6"],
+      "sources": ["rp41b-isbe-egypt"],
       "section": "israel"
     },
     {
@@ -76,6 +77,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
@@ -92,16 +94,16 @@
       ],
       "capital": [
         "Egypt's capital moved with its dynasties. Memphis was the early capital, Thebes (modern Luxor) was the heart of the New Kingdom and of Amun's temples, and Tanis ruled the north after Ramesses XI died in about 1078 BC.[^wikipedia-ancient-egypt] The Saite kings ruled from Sais, and the Ptolemies built Alexandria on the coast.[^wikipedia-ancient-egypt][^wikipedia-ptolemaic-kingdom]",
-        "Alexandria became a centre of learning and trade, with a famous library and a lighthouse that guided ships into harbor.[^wikipedia-ancient-egypt] Jews living there made the Septuagint, the earliest Greek translation of the Hebrew Bible, in the third and second centuries BC.[^wikipedia-septuagint] Pithom and Rameses, the store cities built by Israel's forced labor, were in the eastern Delta (Exodus 1:11)."
+        "Alexandria became a centre of learning and trade, with a famous library and a lighthouse that guided ships into harbor.[^wikipedia-ancient-egypt] Jews living there made the Septuagint, the earliest Greek translation of the Hebrew Bible, in the third and second centuries BC.[^wikipedia-septuagint] Pithom and Rameses, the store cities built by Israel's forced labor, were in the eastern Delta (Exodus 1:11).[^rp41b-isbe-egypt]"
       ],
       "rulers": [
         "Ramesses II (about 1279 BC) built more temples and statues than any other pharaoh and fought the Hittites at Kadesh.[^wikipedia-ancient-egypt] Hatshepsut was a queen who ruled as pharaoh and sent trading expeditions to Punt.[^wikipedia-ancient-egypt] Akhenaten, about 1350 BC, tried to make the sun disk Aten the only god; his reforms were reversed after his death.[^wikipedia-ancient-egypt]",
         "The Bible usually names Egyptian kings only as “Pharaoh,” a title. A few have a personal name, among them Shishak, who raided Judah, Necho, who killed Josiah, and Hophra, whom Jeremiah names (1 Kings 14:25; 2 Kings 23:29; Jeremiah 44:30). Shishak is generally identified with Shoshenq I (about 943 to 922 BC), whose raid is carved at Karnak.[^wikipedia-shoshenq-i] Necho II (610 to 595 BC) tried to stop Babylon's westward march and was beaten.[^wikipedia-necho-ii]"
       ],
       "israel": [
-        "Egypt appears at every stage of Israel's story. Abram went down to Egypt “because the famine was severe” (Genesis 12:10). Joseph was sold there, and Pharaoh said, “I hereby place you over all the land of Egypt” (Genesis 41:41). Pharaoh settled Jacob's family in Goshen (Genesis 47:6). Then “a new king, who did not know Joseph, came to power in Egypt,” and the Egyptians “appointed taskmasters over the Israelites to oppress them with forced labor” (Exodus 1:8, 11).",
+        "Egypt appears at every stage of Israel's story. Abram went down to Egypt “because the famine was severe” (Genesis 12:10). Joseph was sold there, and Pharaoh said, “I hereby place you over all the land of Egypt” (Genesis 41:41). Pharaoh settled Jacob's family in Goshen, on the eastern edge of the Delta (Genesis 47:6).[^rp41b-isbe-egypt] Then “a new king, who did not know Joseph, came to power in Egypt,” and the Egyptians “appointed taskmasters over the Israelites to oppress them with forced labor” (Exodus 1:8, 11).",
         "God sent Moses “to Pharaoh to bring My people the Israelites out of Egypt” (Exodus 3:10). The plagues, the Passover and the crossing of the sea are Israel's founding story, and the prophets look back to it again and again: “out of Egypt I called My son” (Hosea 11:1). Scholars do not agree on when the exodus happened or which pharaoh ruled.[^wikipedia-plagues-of-egypt]",
-        "The Merneptah Stele, carved in the reign of Merneptah (1213 to 1203 BC), is the earliest text outside the Bible to name Israel, as a people in Canaan.[^wikipedia-merneptah-stele] Solomon later allied himself with Egypt by marrying Pharaoh's daughter (1 Kings 3:1). In the fifth year of Rehoboam, “Shishak king of Egypt attacked Jerusalem” and took the temple treasures (1 Kings 14:25-26).[^wikipedia-shoshenq-i]",
+        "The Merneptah Stele, carved in the reign of Merneptah (1213 to 1203 BC), is the earliest known text outside the Bible to name Israel, as a people in Canaan.[^wikipedia-merneptah-stele] Solomon later allied himself with Egypt by marrying Pharaoh's daughter (1 Kings 3:1). In the fifth year of Rehoboam, “Shishak king of Egypt attacked Jerusalem” and took the temple treasures (1 Kings 14:25-26).[^wikipedia-shoshenq-i]",
         "Later the kings of Judah looked to Egypt for help against Assyria and Babylon. The Assyrian field commander called Egypt a “splintered reed of a staff that will pierce the hand of anyone who leans on it” (2 Kings 18:21). Isaiah warned, “Pharaoh’s protection will become your shame” (Isaiah 30:3). Necho killed Josiah at Megiddo (2 Kings 23:29), and after Babylon took Jerusalem, some survivors fled to Egypt against Jeremiah's word (Jeremiah 43:6-7). Ezekiel said Egypt would be “the lowliest of kingdoms” (Ezekiel 29:15).",
         "The promise ends in welcome: “Blessed be Egypt My people” (Isaiah 19:25). In the New Testament, Joseph took Mary and the child Jesus to Egypt to escape Herod, and Matthew sees Hosea's words fulfilled: “Out of Egypt I called My Son” (Matthew 2:13-15).[^wikipedia-flight-into-egypt] Stephen says Moses “was educated in all the wisdom of the Egyptians” (Acts 7:22), and Apollos, a Jew from Alexandria, taught in Ephesus (Acts 18:24)."
       ],
@@ -114,7 +116,7 @@
         "Egyptians believed a person had a body, a shadow, a ba (personality), a ka (life-force) and a name.[^wikipedia-ancient-egypt] The heart, not the brain, was the seat of thought.[^wikipedia-ancient-egypt] Burial customs, including mummification, aimed to keep the dead alive in the next world.[^wikipedia-ancient-egypt] The Bible's plagues are read as a contest with gods such as the Nile and the sun, though the Bible itself names only “the gods of Egypt” (Exodus 12:12)."
       ],
       "language": [
-        "The Egyptians wrote in hieroglyphs from about 3000 BC. They used hundreds of signs, each of which could stand for a word, a sound or a silent marker.[^wikipedia-ancient-egypt] Scribes wrote everyday texts in a cursive script called hieratic, and later in Demotic.[^wikipedia-ancient-egypt] From about the first century AD the Egyptian language was written in the Coptic alphabet, a Greek alphabet with some Demotic signs added.[^wikipedia-ancient-egypt]",
+        "The Egyptians wrote in hieroglyphs from about 3000 BC. They used hundreds of signs, each of which could stand for a word, a sound or a silent marker.[^wikipedia-ancient-egypt] Scribes wrote everyday texts in a cursive script called hieratic, and later in Demotic.[^wikipedia-ancient-egypt] Later all three scripts were replaced by the more phonetic Coptic alphabet, which is still used in the liturgy of the Egyptian Orthodox Church.[^wikipedia-ancient-egypt]",
         "Hieroglyphs were still used for ceremony until the fourth century, and then forgotten. The Rosetta Stone, found in 1799, carries one decree in hieroglyphs, Demotic and Greek, and it led Jean-François Champollion to announce the decipherment in 1822.[^wikipedia-rosetta-stone][^wikipedia-ancient-egypt]"
       ],
       "trade": [
@@ -129,7 +131,7 @@
         "Egypt gave the world monumental stone building, a system of mathematics, a working system of medicine, irrigation, the first known planked boats, and faience and glass.[^wikipedia-ancient-egypt] Its treaty with the Hittites is the oldest peace treaty whose words survive.[^wikipedia-ancient-egypt] Its writing and religion also shaped the Kingdom of Kush, whose Meroitic script is the oldest written language in Africa after Egyptian.[^wikipedia-ancient-egypt]"
       ],
       "fall": [
-        "Egypt fell slowly. After the New Kingdom, rival rulers split the country, and Assyria invaded between 671 and 667 BC, and sacked Thebes and its temples in about 663 BC.[^wikipedia-ancient-egypt] Persia conquered it in 525 BC. Alexander took it without a fight in 332 BC, and Rome took it in 30 BC, after Octavian defeated Cleopatra VII at Actium.[^wikipedia-ancient-egypt]",
+        "Egypt fell slowly. After the New Kingdom, rival rulers split the country, and Assyria invaded between 671 and 667 BC, and sacked Thebes and its temples in about 663 BC.[^wikipedia-ancient-egypt][^wikipedia-sack-of-thebes] Persia conquered it in 525 BC. Alexander took it without a fight in 332 BC, and Rome took it in 30 BC, after Octavian defeated Cleopatra VII at Actium.[^wikipedia-ancient-egypt]",
         "Egyptian culture lasted under foreign rule. Mummification and worship of the old gods went on, and the Ptolemies had themselves shown as pharaohs. The Arab conquest in AD 642 ended the Greco-Roman period.[^wikipedia-ancient-egypt]"
       ],
       "today": [
@@ -197,7 +199,7 @@
     "callouts": {
       "israel": {
         "kind": "look-closer",
-        "text": "The Merneptah Stele has the oldest known mention of Israel outside the Bible, more than three centuries before the next ones. Most scholars read it as naming a people of the central hill country of Canaan.[^wikipedia-merneptah-stele]"
+        "text": "The Merneptah Stele has the oldest known mention of Israel outside the Bible. Most scholars read it as naming a people of the central hill country of Canaan, not a nation.[^wikipedia-merneptah-stele]"
       },
       "army": {
         "kind": "did-you-know",

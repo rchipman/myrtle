@@ -62,9 +62,9 @@
       "section": "reputation"
     },
     {
-      "text": "Cyprus is the third-largest island in the Mediterranean, about 240 km long, and its highest point, Mount Olympus in the Troodos Mountains, is 1,952 m.",
+      "text": "Cyprus is the third-largest island in the Mediterranean, more than 200 km long, and its highest point, Mount Olympus in the Troodos Mountains, is 1,952 m.",
       "certainty": "consensus",
-      "sources": ["wikipedia-cyprus"],
+      "sources": ["wikipedia-cyprus", "rp41b-isbe-cyprus"],
       "section": "landscape"
     },
     {
@@ -92,7 +92,7 @@
       "section": "peoples"
     },
     {
-      "text": "Cypriot tradition says Barnabas was martyred at Salamis, and that Archbishop Anthemios found his tomb in 478 with a copy of Matthew's Gospel.",
+      "text": "Cypriot tradition says Barnabas was killed for his faith at Salamis, and that Archbishop Anthemios found his tomb in 478 with a copy of Matthew's Gospel.",
       "certainty": "tradition",
       "sources": ["wikipedia-barnabas"],
       "section": "towns"
@@ -175,22 +175,23 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
       "short": [
-        "Cyprus is a large island in the eastern Mediterranean, south of Turkey and west of Syria. In the Bible it is the home of Barnabas, “a Levite from Cyprus” (Acts 4:36), and the first stop on Paul's first journey. Barnabas and Paul crossed it from Salamis to Paphos, where the Roman governor believed (Acts 13:4-12). For a thousand years before that it was famous for copper, and Rome had ruled it since 58 BC.[^wikipedia-cyprus][^wikipedia-history-of-cyprus]"
+        "Cyprus is a large island in the eastern Mediterranean, south of Turkey and west of Syria. In the Bible it is the home of Barnabas, “a Levite from Cyprus” (Acts 4:36), and the first stop on Paul's first journey. Barnabas and Paul crossed it from Salamis to Paphos, where the Roman governor believed (Acts 13:4-12). For centuries before that it was famous for copper, and Rome had ruled it since 58 BC.[^wikipedia-cyprus][^wikipedia-history-of-cyprus]"
       ],
       "today": [
         "Cyprus is still an island nation, with its capital at Nicosia, and it joined the European Union in 2004.[^wikipedia-cyprus] Since 1974 it has been divided by a United Nations buffer zone. The Republic of Cyprus holds the south, and the north is held by the Turkish Republic of Northern Cyprus, which only Turkey recognises. Britain keeps two military bases on the south coast.[^wikipedia-cyprus]",
         "Most Greek Cypriots are Greek Orthodox, and most Turkish Cypriots are Sunni Muslims.[^wikipedia-cyprus] The Church of Cyprus has governed itself since the Council of Ephesus in 431, and it honours Barnabas as its founder and the island's patron saint.[^wikipedia-history-of-cyprus][^wikipedia-barnabas]"
       ],
       "landscape": [
-        "Cyprus is the third-largest island in the Mediterranean, after Sicily and Sardinia. It is about 240 km long and 100 km wide.[^wikipedia-cyprus] Two mountain ranges shape it. The Troodos Mountains cover about half the island in the south and west, and rise to Mount Olympus at 1,952 m. The narrow Kyrenia Range runs along the north coast.[^wikipedia-cyprus]",
+        "Cyprus is the third-largest island in the Mediterranean, after Sicily and Sardinia. It is more than 200 km long and about 100 km across at its widest.[^rp41b-isbe-cyprus] Two mountain ranges shape it. The Troodos Mountains cover about half the island in the south and west, and rise to Mount Olympus at 1,952 m. The narrow Kyrenia Range runs along the north coast.[^wikipedia-cyprus]",
         "Between the two ranges lies a broad central plain, the Mesaoria.[^wikipedia-cyprus] Salamis stood on the east coast where the plain meets the sea, and Paphos near the western tip. A traveller from Salamis to Paphos, as in Acts 13:6, crossed the whole length of the island."
       ],
       "borders": [
-        "The sea is the only border. Turkey lies about 75 km to the north, Syria and Lebanon a little over 100 km to the east, Israel about 200 km to the southeast, and Egypt about 380 km to the south.[^wikipedia-cyprus] From Antioch, Barnabas and Paul went down to the port of Seleucia “and sailed from there to Cyprus” (Acts 13:4).",
+        "The sea is the only border. Turkey lies about 75 km to the north, Syria and Lebanon a little over 100 km to the east, Israel about 200 km to the southeast, and Egypt about 380 km to the south.[^wikipedia-cyprus][^rp41b-isbe-cyprus] From Antioch, Barnabas and Paul went down to the port of Seleucia “and sailed from there to Cyprus” (Acts 13:4).",
         "Ships between the Aegean and Syria passed close by. On his way to Jerusalem, Paul's ship came in sight of Cyprus and passed “south of it” to Tyre (Acts 21:3). On his way to Rome as a prisoner, it sailed “to the lee of Cyprus because the winds were against us” (Acts 27:4)."
       ],
       "peoples": [
@@ -199,11 +200,11 @@
       ],
       "rulers": [
         "In the late Bronze Age, Cyprus, or part of it, was probably the kingdom the Egyptians called Alashiya, whose king wrote letters to Pharaoh.[^wikipedia-history-of-cyprus] Later the island held several small city-kingdoms. Assyria ruled them from 708 BC, then Egypt briefly, then Persia from 545 BC. After Alexander the Great, the Ptolemies of Egypt held it.[^wikipedia-cyprus]",
-        "Rome took Cyprus in 58 BC and sent Cato to govern it.[^wikipedia-roman-cyprus] Cicero later governed it together with Cilicia. Antony gave the island back to Cleopatra, but after her defeat in 31 BC it returned to Rome, and from 22 BC it was a province run by the Senate.[^wikipedia-history-of-cyprus][^wikipedia-roman-cyprus] Its governors, from Cato on, were proconsuls, the title Acts gives Sergius Paulus (Acts 13:7).[^wikipedia-roman-cyprus][^wikipedia-sergius-paulus]"
+        "Rome took Cyprus in 58 BC and sent Cato to govern it.[^wikipedia-roman-cyprus] Cicero later governed it together with Cilicia. Antony gave the island to Cleopatra and her sister, but after their defeat in 31 BC it returned to Rome, and from 22 BC it was a province run by the Senate.[^wikipedia-history-of-cyprus][^wikipedia-roman-cyprus] Its governors, from Cato on, were proconsuls, the title Acts gives Sergius Paulus (Acts 13:7).[^wikipedia-roman-cyprus][^wikipedia-sergius-paulus]"
       ],
       "towns": [
         "Under Rome the island had four districts, based on Salamis, Paphos, Amathus and Lapethos.[^wikipedia-roman-cyprus] Paphos, on the west coast, was the capital. Salamis, on the east coast, was the great harbour city, and the first place Barnabas and Paul preached (Acts 13:5).[^wikipedia-roman-cyprus] Other towns included Kition, Kourion, Soli and Tamassos.[^wikipedia-roman-cyprus]",
-        "Salamis was wrecked by earthquakes in the 4th century, rebuilt as Constantia in 346, and destroyed in Arab raids after 649, never to be rebuilt.[^wikipedia-roman-cyprus][^wikipedia-cyprus] Tradition says Barnabas was stoned to death there. The Cypriot church tells how in 478 Barnabas showed Archbishop Anthemios his tomb in a dream. Anthemios found it under a carob tree, with a copy of Matthew's Gospel on the body's breast.[^wikipedia-barnabas]"
+        "Salamis was wrecked by earthquakes in the 4th century, rebuilt as Constantia in 346, and destroyed in Arab raids after 649, never to be rebuilt.[^wikipedia-roman-cyprus][^wikipedia-cyprus] Tradition says Barnabas was killed there. The Cypriot church tells how in 478 Barnabas showed Archbishop Anthemios his tomb in a dream. Anthemios found it under a carob tree, with a copy of Matthew's Gospel on the body's breast.[^wikipedia-barnabas]"
       ],
       "events": [
         "The gospel reached Cyprus early. Believers scattered after Stephen's death “traveled as far as Phoenicia, Cyprus, and Antioch,” and some “men from Cyprus and Cyrene” began preaching to Greeks at Antioch (Acts 11:19-20). Later the church at Antioch sent Barnabas and Saul out. They sailed to Cyprus, with John Mark “as their helper” (Acts 13:4-5).",
@@ -234,9 +235,9 @@
     "stats": {
       "landscape": [
         {
-          "value": "~240 km",
+          "value": "200+ km",
           "label": "length of the island",
-          "source": "wikipedia-cyprus"
+          "source": "rp41b-isbe-cyprus"
         },
         {
           "value": "1,952 m",

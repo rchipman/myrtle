@@ -12,7 +12,7 @@
   },
   "aliases": ["Ethiopia", "Kush", "Nubia"],
   "placeholder": "place-river",
-  "summary": "The land up the Nile south of Egypt, in what is now Sudan. Its kings ruled Egypt for a time, and Nahum names Cush as Thebes' great strength.",
+  "summary": "The land up the Nile south of Egypt, now mostly Sudan. Its kings ruled Egypt for a time, and Nahum names Cush Thebes' strength.",
   "claims": [
     {
       "text": "The Gihon river of Eden winds through the whole land of Cush.",
@@ -43,6 +43,13 @@
       "certainty": "consensus",
       "sources": ["wikipedia-taharqa", "wikipedia-sack-of-thebes"],
       "section": "rulers"
+    },
+    {
+      "text": "Cush, Ethiopia in the Greek, lay south of Egypt, from Syene at the First Cataract to beyond the meeting of the White and Blue Nile.",
+      "certainty": "consensus",
+      "refs": ["Ezek 29:10"],
+      "sources": ["rp41b-easton-ethiopia"],
+      "section": "borders"
     },
     {
       "text": "Is the Cush of Genesis 2:13 the land up the Nile?",
@@ -149,6 +156,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
@@ -164,7 +172,7 @@
         "Rain is scarce. The Kushites dug great reservoirs, called hafirs, to store the water of the short rainy season, and the Butana plain near Meroë, rich in hardwood for iron working, was stripped of its forests.[^wikipedia-kingdom-of-kush][^wikipedia-meroe] Genesis says the Gihon, a river of Eden, “winds through the whole land of Cush” (Genesis 2:13), though whether that Cush is this land is debated.[^wikipedia-cush-bible]"
       ],
       "borders": [
-        "On the north Cush met Egypt. Egyptians counted Kush as the land south of the First Cataract, at Elephantine, and Ezekiel speaks of Egypt's ruin “from Migdol to Syene, and as far as the border of Cush” (Ezekiel 29:10).[^wikipedia-kingdom-of-kush] On the south the Nubian lands reached to the meeting of the Blue and White Nile near Khartoum.[^wikipedia-nubia]",
+        "On the north Cush met Egypt. Egyptians counted Kush as the land south of the First Cataract, at Elephantine, and Ezekiel speaks of Egypt's ruin “from Migdol to Syene, and as far as the border of Cush” (Ezekiel 29:10).[^wikipedia-kingdom-of-kush][^rp41b-easton-ethiopia] On the south the Nubian lands reached to the meeting of the Blue and White Nile near Khartoum.[^wikipedia-nubia]",
         "In the Bible the name sometimes stretches further. Some older scholars, among them Johann Michaelis, noted that Cush was used for lands on both sides of the Red Sea, in Arabia as well as Africa.[^wikipedia-cush-bible] For Esther, Cush is the far southwest edge of the Persian world: Xerxes “reigned over 127 provinces from India to Cush” (Esther 1:1)."
       ],
       "peoples": [
@@ -179,7 +187,7 @@
       ],
       "towns": [
         "Kerma was the first capital, then Napata, then Meroë.[^wikipedia-kingdom-of-kush] Napata lay under Jebel Barkal, a flat-topped hill 104 m high, about 400 km north of Khartoum near modern Karima. The mountain was sacred, and its temples centered on Amun of Napata, a ram-headed form of the god of Thebes. At least 13 temples were built there over more than 1,500 years.[^wikipedia-jebel-barkal]",
-        "Meroë lay on the east bank of the Nile about 200 km northeast of Khartoum and about 35 km northeast of Shendi. Its royal cemeteries hold more than two hundred pyramids. Herodotus called it “a great city,” said to be “the mother city of the other Ethiopians.”[^wikipedia-meroe] Taharqa's own pyramid, at Nuri, is the largest in Nubia, about 52 m square at its base.[^wikipedia-taharqa]"
+        "Meroë lay on the east bank of the Nile, about 35 km northeast of Shendi. Its royal cemeteries hold more than two hundred pyramids. Herodotus called it “a great city,” said to be “the mother city of the other Ethiopians.”[^wikipedia-meroe] Taharqa's own pyramid, at Nuri, is the largest in Nubia, about 52 m square at its base.[^wikipedia-taharqa]"
       ],
       "events": [
         "Cush first enters the story with Eden's Gihon (Genesis 2:13) and the list of nations (Genesis 10:6-8). Later, “Zerah the Cushite” marched against King Asa of Judah with a vast army and was routed near Mareshah (2 Chronicles 14:9-13); who he was is not known.[^wikipedia-zerah]",
@@ -190,11 +198,11 @@
       "reputation": [
         "The prophets speak of Cush as far away, rich and strong. Nahum says of Thebes, “Cush and Egypt were her boundless strength” (Nahum 3:9), and Isaiah speaks of “the merchandise of Cush” (Isaiah 45:14). Job says that “Topaz from Cush” cannot compare with wisdom (Job 28:19). Yet those “who made Cush their hope” would be ashamed (Isaiah 20:5).",
         "Cush also stands for the ends of the earth coming to God. “Cush will stretch out her hands to God” (Psalm 68:31), and a psalm counts Cush among those of whom God says, “This one was born in Zion” (Psalm 87:4). Zephaniah foresees worshipers coming “From beyond the rivers of Cush” (Zephaniah 3:10). Through Amos God asks Israel, “Are you not like the Cushites to Me?” (Amos 9:7).",
-        "Jeremiah uses the Cushite's skin, with the leopard's spots, as a picture of what cannot change: “Can the Ethiopian change his skin?” (Jeremiah 13:23). Irenaeus, writing in the 100s, says the official went home to preach, and the Ethiopian Orthodox Church honors him as a founding figure.[^wikipedia-ethiopian-eunuch]"
+        "Jeremiah uses the Cushite's skin, with the leopard's spots, as a picture of what cannot change: “Can the Ethiopian change his skin?” (Jeremiah 13:23). Irenaeus, writing in the 100s, says the official went home to preach, and several churches keep a feast day for him.[^wikipedia-ethiopian-eunuch]"
       ],
       "living": [
         "Kush lived by the Nile, by trade and by iron. It traded iron, gold, ivory and enslaved people, and iron working was a major industry; the scholar Archibald Sayce called Meroë “the Birmingham of Africa,” though how much iron it really made is debated.[^wikipedia-kingdom-of-kush][^wikipedia-meroe] Ivory from Nubia was among the treasures Darius used to build his palace at Susa.[^wikipedia-palace-of-darius-in-susa]",
-        "Its kings worshiped Amun at Jebel Barkal and built temples to their own gods, such as Apedemak at Naqa.[^wikipedia-jebel-barkal][^wikipedia-kingdom-of-kush] At Meroë the Kushites wrote in their own script of 23 signs. Francis Griffith deciphered the script, but only a few words of the language are understood.[^wikipedia-kingdom-of-kush]"
+        "Its kings worshiped Amun at Jebel Barkal and built temples to their own gods, such as Apedemak at Naqa.[^wikipedia-jebel-barkal][^wikipedia-kingdom-of-kush] The Kushites wrote in their own Meroitic script. It has been deciphered, by Griffith, but only a few words of the language are understood.[^wikipedia-kingdom-of-kush]"
       ]
     },
     "hover": {
@@ -246,8 +254,8 @@
       ],
       "living": [
         {
-          "value": "23",
-          "label": "signs in the Meroitic script",
+          "value": "1,278",
+          "label": "known texts in cursive Meroitic",
           "source": "wikipedia-kingdom-of-kush"
         }
       ]
@@ -255,7 +263,7 @@
     "callouts": {
       "today": {
         "kind": "look-closer",
-        "text": "Older English Bibles turn Cush into Ethiopia, after the Greek Aethiopia. The Ethiopian of Acts 8 came from Kush, in today's Sudan, not from the Ethiopian highlands, which were then the kingdom of Aksum.[^wikipedia-ethiopian-eunuch]"
+        "text": "Older English Bibles turn Cush into Ethiopia, after the Greek Aethiopia. The Ethiopian of Acts 8 came from Kush, in today's Sudan, not from the highland kingdom of Aksum, which later conquered Kush.[^wikipedia-ethiopian-eunuch]"
       },
       "rulers": {
         "kind": "did-you-know",
@@ -267,7 +275,7 @@
       },
       "living": {
         "kind": "look-closer",
-        "text": "The Kushites wrote in their own Meroitic script. Francis Griffith worked out how to read its 23 signs, but scholars still understand only a few words of the language it records.[^wikipedia-kingdom-of-kush]"
+        "text": "The Kushites wrote in their own Meroitic script. Griffith worked out how to read it, but scholars still understand only a few words of the language it records.[^wikipedia-kingdom-of-kush]"
       }
     }
   }

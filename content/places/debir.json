@@ -28,6 +28,12 @@
       "text": "Joshua took Debir in the southern campaign.",
       "certainty": "scripture",
       "refs": ["Josh 10:38-39"]
+    },
+    {
+      "text": "Debir lay in the hill country of Judah, west of Hebron, and is usually identified with a site south of Hebron.",
+      "certainty": "consensus",
+      "refs": ["Josh 15:48-49"],
+      "sources": ["rp41b-easton-debir"]
     }
   ],
   "tags": {
@@ -40,5 +46,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

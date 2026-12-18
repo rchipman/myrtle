@@ -32,11 +32,11 @@
     {
       "text": "Where Cana stood is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-cana"],
+      "sources": ["wikipedia-cana", "rp41a-easton-cana"],
       "positions": [
         {
           "label": "Khirbet Qana",
-          "text": "Recent excavations have made this ruin north of Nazareth the most likely site to many researchers. The map shows it here.",
+          "text": "Recent excavations have made this ruin, about 8 miles (13 km) from Nazareth, the most likely site to many researchers. The map shows it here.",
           "sources": ["wikipedia-khirbet-qana"]
         },
         {
@@ -63,5 +63,6 @@
     "confidence": "uncertain",
     "sources": ["wikipedia-khirbet-qana"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

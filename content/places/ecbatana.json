@@ -13,7 +13,7 @@
   },
   "aliases": ["Achmetha", "Hamadan"],
   "placeholder": "place-mesopotamian-large",
-  "summary": "The old capital of Media and a summer home of the Persian kings, in the mountains of western Iran. Cyrus's decree about the temple was found in its fortress. It is the modern city of Hamadan.",
+  "summary": "Capital of Media and summer home of the Persian kings, now Hamadan in Iran. Cyrus's decree about the temple was found in its fortress.",
   "claims": [
     {
       "text": "A scroll recording Cyrus's decree about the house of God was found in the fortress of Ecbatana, in the province of Media.",
@@ -23,7 +23,7 @@
     {
       "text": "Ecbatana, Hagmatana in Old Persian, was the capital of the Medes and later the summer capital of the Persian kings. It is identified with Hamadan in Iran.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ecbatana"]
+      "sources": ["wikipedia-ecbatana", "rp41b-isbe-achmetha"]
     }
   ],
   "tags": {
@@ -37,5 +37,6 @@
     "confidence": "certain",
     "sources": ["wikipedia-ecbatana"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -12,7 +12,7 @@
   },
   "aliases": ["Laish"],
   "placeholder": "place-levant-medium",
-  "summary": "A city at the foot of Mount Hermon, by one of the springs of the Jordan. It was called Laish until the Danites took it, and from Dan to Beersheba became a way of saying all Israel.",
+  "summary": "A city at the foot of Mount Hermon, called Laish until the Danites took it. From Dan to Beersheba came to mean all Israel.",
   "claims": [
     {
       "text": "The Danites burned Laish, rebuilt it and named it Dan.",
@@ -23,6 +23,12 @@
       "text": "Israel came out from Dan to Beersheba.",
       "certainty": "scripture",
       "refs": ["Judg 20:1"]
+    },
+    {
+      "text": "Six hundred Danites marched north to the foot of Hermon and took the town from the Sidonians.",
+      "certainty": "scripture",
+      "refs": ["Judg 18:11", "Judg 18:27-28"],
+      "sources": ["rp41b-easton-dan"]
     },
     {
       "text": "The site, Tel Dan, was lived in from the Early Bronze Age through the Iron Age. Its mudbrick gate is dated to about 1750 BC.",
@@ -41,5 +47,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -11,12 +11,17 @@
     "translit": "Dalmatia"
   },
   "placeholder": "place-greco-roman-small",
-  "summary": "A Roman region on the eastern coast of the Adriatic Sea, in today's Croatia and its neighbors. Titus went there while Paul was in prison in Rome.",
+  "summary": "A Roman region on the eastern Adriatic coast, in today's Croatia and its neighbors. Titus went there when Paul wrote 2 Timothy from prison.",
   "claims": [
     {
-      "text": "Titus left Paul in Rome and went to Dalmatia.",
+      "text": "Paul says Titus has gone to Dalmatia.",
       "certainty": "scripture",
       "refs": ["2Tim 4:10"]
+    },
+    {
+      "text": "Dalmatia was a district of the Roman empire on the eastern shore of the Adriatic. Its name first meant the land of the Dalmatae, an Illyrian tribe, and later covered the whole province.",
+      "certainty": "consensus",
+      "sources": ["rp41b-isbe-dalmatia"]
     }
   ],
   "tags": {
@@ -29,5 +34,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
