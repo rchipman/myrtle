@@ -17,28 +17,183 @@
     {
       "text": "Amaziah sent word to Jeroboam that Amos had conspired against him.",
       "certainty": "scripture",
-      "refs": ["Amos 7:10"]
+      "refs": ["Amos 7:10"],
+      "section": "story"
     },
     {
       "text": "He told Amos to flee to Judah and never prophesy at Bethel again, because it was the king's sanctuary.",
       "certainty": "scripture",
-      "refs": ["Amos 7:12-13"]
+      "refs": ["Amos 7:12-13"],
+      "section": "words"
     },
     {
       "text": "Amos answered with a word of judgment on Amaziah and his family.",
       "certainty": "scripture",
-      "refs": ["Amos 7:16-17"]
+      "refs": ["Amos 7:16-17"],
+      "section": "end"
     },
     {
       "text": "The Lives of the Prophets says Amaziah tortured Amos and that his son later killed him. This story is found only in that later writing.",
       "certainty": "tradition",
-      "sources": ["wikipedia-lives-of-the-prophets", "wikipedia-amos-prophet"]
+      "sources": ["wikipedia-lives-of-the-prophets", "wikipedia-amos-prophet"],
+      "section": "outside"
+    },
+    {
+      "text": "Amos's vision spoke of the sword against the house of Jeroboam; Amaziah's report to the king said Jeroboam himself would die by the sword.",
+      "certainty": "scripture",
+      "refs": ["Amos 7:9", "Amos 7:11"],
+      "section": "story"
+    },
+    {
+      "text": "Bethel had been a royal shrine since Jeroboam son of Nebat set up a golden calf there and installed priests for it.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:29-32"],
+      "section": "role"
+    },
+    {
+      "text": "Amos was active about 760 to 755 BC, in the reigns of Jeroboam II and Uzziah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amos-prophet", "wikipedia-book-of-amos"],
+      "section": "when-where"
+    },
+    {
+      "text": "Bethel is identified with the village of Beitin, about 5 km northeast of Ramallah in the West Bank.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bethel"],
+      "section": "when-where"
+    },
+    {
+      "text": "Other men named Amaziah, among them the king of Judah and men in the lists of Simeon and the Levites, are different men.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:1", "1Chr 4:34", "1Chr 6:45"],
+      "section": "family"
+    },
+    {
+      "text": "Jeroboam himself rested with his fathers, but his son Zechariah was struck down after six months as king.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:29", "2Kgs 15:8-10"],
+      "section": "later"
+    },
+    {
+      "text": "Josiah later pulled down the altar at Bethel and burned the high place there.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 23:15", "1Kgs 13:1-2"],
+      "section": "later"
+    },
+    {
+      "text": "Did the clash at Bethel happen as Amos 7 tells it?",
+      "certainty": "debated",
+      "refs": ["Amos 7:10-17"],
+      "sources": ["wikipedia-book-of-amos", "wikipedia-amos-prophet"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A real expulsion",
+          "text": "Some take the story as it stands: the head priest of Bethel denounced Amos to the king, and there is no reason to doubt that Amos was forced to leave the north.",
+          "sources": ["wikipedia-amos-prophet"]
+        },
+        {
+          "label": "A later story",
+          "text": "Others note that the book's heading and the Amaziah story are more and more seen as late additions, which casts doubt on them as history.",
+          "sources": ["wikipedia-book-of-amos"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Amos 7:10-17"],
-    "people": ["amos", "jeroboam-ii"],
-    "places": ["bethel"]
+    "passages": [
+      "Amos 7:10-17",
+      "Amos 7:9",
+      "1Kgs 12:29-33",
+      "2Kgs 14:23-29",
+      "2Kgs 23:15"
+    ],
+    "people": ["amos", "jeroboam-ii", "jeroboam", "josiah", "hosea"],
+    "places": ["bethel", "tekoa", "samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Amaziah was the priest of Bethel, the royal shrine of the northern kingdom of Israel, in the days of King Jeroboam II. When the shepherd Amos came from Judah and spoke against Israel, Amaziah reported him to the king as a traitor and ordered him home. Amos answered with a hard word for Amaziah's own family.[^wikipedia-amos-prophet] He is not Amaziah king of Judah, whose reign overlapped Jeroboam's early years (2 Kings 14:23)."
+      ],
+      "when-where": [
+        "The story is set when “Uzziah was king of Judah and Jeroboam son of Jehoash was king of Israel” (Amos 1:1). Amos is usually dated to about 760 to 755 BC.[^wikipedia-amos-prophet] Edwin Thiele dates Jeroboam's reign 793 to 753 BC, counting years shared with his father, and William F. Albright 786 to 746 BC.[^wikipedia-jeroboam-ii]",
+        "Bethel lay 12 Roman miles north of Jerusalem by the count of Eusebius and Jerome. It is identified with the village of Beitin, about 5 km northeast of Ramallah in the West Bank.[^wikipedia-bethel]"
+      ],
+      "family": [
+        "The Bible gives Amaziah no father, tribe or line, only his post. Amos's word against him names a wife, sons and daughters (Amos 7:17). The Lives of the Prophets, a writing from long after, says a son of his killed Amos, but gives the son no name.[^wikipedia-lives-of-the-prophets][^wikipedia-amos-prophet]",
+        "Several other men in the Bible share his name: Amaziah king of Judah (2 Kings 14:1), a man in the line of Simeon (1 Chronicles 4:34) and one in a family of Levite singers (1 Chronicles 6:45). They are different men."
+      ],
+      "role": [
+        "Amos calls him “Amaziah the priest of Bethel” (Amos 7:10), and he seems to have been its head priest.[^wikipedia-amos-prophet] Bethel had been a royal shrine since Jeroboam son of Nebat set up a golden calf there and “installed priests in Bethel for the high places he had set up” (1 Kings 12:29, 32). Kings says those priests were chosen from every class of people and “were not Levites” (1 Kings 12:31).",
+        "Amaziah's own words show how he saw his post. The shrine was “the sanctuary of the king and the temple of the kingdom” (Amos 7:13), and a threat spoken there was a matter for the king."
+      ],
+      "story": [
+        "Amos, a herdsman from Tekoa in Judah, had been sent north to prophesy to Israel (Amos 1:1; 7:15). In his third vision God set a plumb line among His people and said, “I will rise up against the house of Jeroboam with My sword” (Amos 7:8-9).",
+        "Then Amaziah sent word to the king: “Amos has conspired against you in the midst of the house of Israel. The land cannot bear all his words” (Amos 7:10). He summed up the message this way: “Jeroboam will die by the sword, and Israel will surely go into exile” (Amos 7:11). Amos had spoken of the sword against Jeroboam's house; Amaziah's report aimed it at the king himself.",
+        "Amaziah then turned on Amos: “Go away, you seer! Flee to the land of Judah” (Amos 7:12). The Bible does not say whether the king ever answered his message.",
+        "Amos replied that he had not been a prophet by trade but “a herdsman and a tender of sycamore-fig trees,” whom the LORD had taken from following the flock (Amos 7:14-15). Then he spoke the LORD's word against Amaziah himself (Amos 7:16-17).",
+        "What happened next is not told. F. E. Gigot thought it probable that Amos obeyed and went back to Judah,[^wikipedia-amos-7] and others see no reason to doubt that he was forced to leave the north.[^wikipedia-amos-prophet]"
+      ],
+      "words": [
+        "The Bible gives Amaziah two short speeches. To the king: “Amos has conspired against you in the midst of the house of Israel. The land cannot bear all his words” (Amos 7:10). To Amos: “Go away, you seer! Flee to the land of Judah; earn your bread there and do your prophesying there. But never prophesy at Bethel again, because it is the sanctuary of the king and the temple of the kingdom” (Amos 7:12-13).",
+        "Gary Rendsburg notes that the verb for flee here always means fleeing one's own country for a foreign one. He suggests that Amos's Tekoa may have been a town in the north, not the one south of Jerusalem.[^wikipedia-amos-7]"
+      ],
+      "character": [
+        "Amaziah comes across as a loyal servant of the crown. He treats Amos's words as treason against the king, and the shrine as the king's own (Amos 7:10, 13). He tells Amos to earn his bread in Judah, as if prophecy were a living, and Amos's answer, that he was a herdsman before the LORD took him, meets that charge head on (Amos 7:12, 14-15).",
+        "Amos quotes him as saying, “Do not prophesy against Israel” (Amos 7:16). Earlier Amos had charged Israel with having “commanded the prophets not to prophesy” (Amos 2:12). Amaziah's order fits that charge."
+      ],
+      "allies-rivals": [
+        "His master was Jeroboam son of Jehoash, the king whose sanctuary he kept (Amos 7:10, 13). His opponent was Amos, a man of Judah prophesying in the north. The Bible names no other priest or official beside him.",
+        "Hosea, who prophesied in Jeroboam's day too (Hosea 1:1), also spoke against Bethel. He called it Beth-aven and said the calf there would be carried off while its “idolatrous priests” mourned (Hosea 4:15; 10:5)."
+      ],
+      "end": [
+        "The Bible never says how Amaziah's life ended. Amos told him that his wife would be disgraced in the city, his sons and daughters would fall by the sword, his land would be divided up, and “you yourself will die on pagan soil” (Amos 7:17). Whether this came about is not recorded.",
+        "Amos's last line to him was the same warning he had given all along: “Israel will surely go into exile, away from their homeland” (Amos 7:17). In 722 BC Assyria took Samaria, though the shrine at Bethel seems to have escaped destruction (2 Kings 17:6).[^wikipedia-bethel]"
+      ],
+      "later": [
+        "Kings does not say Jeroboam died by the sword. He “rested with his fathers,” and it was his son Zechariah who was struck down after six months as king (2 Kings 14:29; 15:8-10).",
+        "After the exile, the king of Assyria sent one of the priests back to Bethel. He was to teach the new settlers how to worship the LORD (2 Kings 17:27-28). Later Josiah of Judah, who reigned about 640 to 609 BC, pulled down the altar at Bethel and burned the high place. A man of God from Judah had foretold it in the first Jeroboam's day (2 Kings 23:15; 1 Kings 13:1-2).[^wikipedia-bethel]"
+      ],
+      "outside": [
+        "No record outside the Bible names Amaziah of Bethel. The Lives of the Prophets says Amos was tortured by Amaziah, priest of Bethel, and killed by his son, then buried in his homeland. Scholars date that work anywhere from the early 1st century AD to the 4th or 5th century, and it survives only in Christian copies.[^wikipedia-lives-of-the-prophets]",
+        "Scholars also differ on the story in Amos 7. Some take it as it stands, but Couey notes that the book's heading and the Amaziah story are more and more seen as late additions.[^wikipedia-book-of-amos][^wikipedia-amos-prophet] Michael Coogan points out that the story interrupts the run of Amos's visions.[^wikipedia-amos-7]"
+      ],
+      "questions": [
+        "Was Amaziah wrong to tell the king what Amos had said?",
+        "Why did Amaziah call Bethel the king's sanctuary, and what does that say about who he served?",
+        "Amos's word against Amaziah is harsh. Why might the Bible keep it?"
+      ]
+    },
+    "hover": {
+      "role": "Priest of Bethel, the king's shrine",
+      "when-where": "Bethel in Israel, about 760 BC",
+      "story": "Reported Amos and sent him away"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "12 Roman miles",
+          "label": "from Jerusalem north to Bethel",
+          "source": "wikipedia-bethel"
+        },
+        {
+          "value": "2 years",
+          "label": "before the earthquake, Amos's visions",
+          "source": "wikipedia-amos-prophet"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Did it happen as told? Some see no reason to doubt that Amos was forced out of the north, but the Amaziah story is more and more seen as a late addition to the book.[^wikipedia-amos-prophet][^wikipedia-book-of-amos]"
+      },
+      "when-where": {
+        "kind": "did-you-know",
+        "text": "Amos's visions came “two years before the earthquake” (Amos 1:1). Digs in Jerusalem's City of David found a layer from an 8th-century BC earthquake that seems to fit.[^wikipedia-book-of-amos]"
+      }
+    }
+  }
 }
