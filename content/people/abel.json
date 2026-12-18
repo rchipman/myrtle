@@ -11,7 +11,7 @@
     "translit": "Hevel"
   },
   "placeholder": "young-man",
-  "summary": "The second son of Adam and Eve, a shepherd whose offering God accepted. His brother Cain killed him in anger. Hebrews names him first in its roll of faith.",
+  "summary": "Second son of Adam and Eve, a shepherd whose offering God accepted. His brother Cain killed him. Hebrews names him first among the faithful.",
   "claims": [
     {
       "text": "Abel kept flocks and brought an offering from the firstborn of his flock, and the LORD looked with favor on it. Cain then rose up against him and killed him.",
@@ -24,12 +24,29 @@
       "refs": ["Heb 11:4", "Heb 12:24"]
     },
     {
-      "text": "Jesus spoke of the blood of righteous Abel as the first of the innocent blood shed in Scripture.",
+      "text": "Jesus began his list of righteous blood shed with the blood of righteous Abel.",
       "certainty": "scripture",
       "refs": ["Matt 23:35", "Luke 11:51"]
     },
     {
-      "text": "His Hebrew name, hevel, means breath or vapor, a word many readers link to his short life. Christians have long called him the first martyr.",
+      "text": "The origin of the name Abel is unclear. It may be Hebrew hevel, breath or vapor, a word many readers link to his short life, or Akkadian aplu, son.",
+      "certainty": "debated",
+      "sources": ["ej-abel", "wikipedia-cain-and-abel"],
+      "positions": [
+        {
+          "label": "Breath or vapor",
+          "text": "Hebrew hevel means breath or vapor, a word many readers link to his short life.",
+          "sources": ["ej-abel", "wikipedia-cain-and-abel"]
+        },
+        {
+          "label": "Son",
+          "text": "The Encyclopaedia Judaica also notes the Akkadian word aplu or ablu, meaning son.",
+          "sources": ["ej-abel"]
+        }
+      ]
+    },
+    {
+      "text": "Christians have long called Abel the first martyr.",
       "certainty": "consensus",
       "sources": ["wikipedia-cain-and-abel"]
     }
@@ -38,5 +55,6 @@
     "passages": ["Gen 4:1-16", "Heb 11:4", "Heb 12:24"],
     "people": ["cain", "adam", "eve"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

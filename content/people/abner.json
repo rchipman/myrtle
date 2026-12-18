@@ -28,6 +28,11 @@
       "text": "Joab killed Abner at Hebron, and David wept aloud at his tomb.",
       "certainty": "scripture",
       "refs": ["2Sam 3:27", "2Sam 3:32"]
+    },
+    {
+      "text": "The Encyclopaedia Judaica reads Joab’s killing of Abner as partly revenge for his brother Asahel and partly the removal of a rival. Chronicles suggests Abner may have been Saul’s uncle.",
+      "certainty": "consensus",
+      "sources": ["ej-abner"]
     }
   ],
   "tags": {
@@ -35,5 +40,6 @@
     "people": ["saul", "joab", "david"],
     "places": ["mahanaim", "hebron", "gibeon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

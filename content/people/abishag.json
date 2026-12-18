@@ -23,11 +23,29 @@
       "text": "Solomon treated Adonijah's request for Abishag as a bid for the throne.",
       "certainty": "scripture",
       "refs": ["1Kgs 2:22"]
+    },
+    {
+      "text": "Scholars have read Abishag as a concubine, a companion or a housekeeper. Daniel Bodi reads her title in 1 Kings 1 as a feminine form of “administrator” and sees a trusted confidante in David’s last years.",
+      "certainty": "debated",
+      "sources": ["bas-who-is-abishag"],
+      "positions": [
+        {
+          "label": "Concubine, companion or housekeeper",
+          "text": "Many scholars have read Abishag as a concubine, a companion or a housekeeper in David’s household.",
+          "sources": ["bas-who-is-abishag"]
+        },
+        {
+          "label": "Trusted administrator",
+          "text": "Daniel Bodi reads her title as a feminine form of “administrator” and sees a confidante with a political role in David’s last years.",
+          "sources": ["bas-who-is-abishag"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["1Kgs 1:1-4", "1Kgs 2:13-25"],
     "people": ["david", "adonijah", "solomon", "bathsheba"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

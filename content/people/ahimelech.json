@@ -35,9 +35,15 @@
       "section": "later"
     },
     {
-      "text": "He came from the family of Eli. In Mark the high priest is named as Abiathar, his son.",
+      "text": "He came from the family of Eli, through Ahitub.",
       "certainty": "consensus",
       "sources": ["wikipedia-ahimelech"],
+      "section": "family"
+    },
+    {
+      "text": "Mark has Jesus place the bread episode “during the high priesthood of Abiathar,” Ahimelech's son.",
+      "certainty": "scripture",
+      "refs": ["Mark 2:26"],
       "section": "family"
     },
     {
@@ -135,9 +141,9 @@
       ]
     },
     {
-      "text": "The Talmud (Sanhedrin 95b) ties the later killing of David's royal line to Saul's killing of the priests of Nob, and the rescue of Joash to the escape of Abiathar.",
+      "text": "The Talmud (Sanhedrin 95b) says that Abiathar's escape at Nob left a survivor of David's line, Joash, alive when Athaliah destroyed the royal family.",
       "certainty": "tradition",
-      "sources": ["wikipedia-ahimelech"],
+      "sources": ["sefaria-sanhedrin-95b"],
       "section": "later"
     },
     {
@@ -153,6 +159,7 @@
     "places": ["nob"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -199,10 +206,10 @@
         "When the Pharisees complained that Jesus' disciples picked grain on the Sabbath, Jesus asked, “Have you never read what David did when he and his companions were hungry and in need?” (Mark 2:25). Matthew and Luke tell it too (Matthew 12:3-4; Luke 6:3-4).",
         "Mark says it happened “During the high priesthood of Abiathar” (Mark 2:26), naming the son, not the father. Some think a copyist slipped. Others think Abiathar was already a priest and handed David the bread himself.[^cambridge-mark-2]",
         "Two lists name “Ahimelech son of Abiathar” among David's priests (2 Samuel 8:17; 1 Chronicles 18:16). This may be a grandson with the same name, or the two names may have been swapped by mistake.[^wikipedia-ahimelech]",
-        "The Talmud links Saul's killing of the priests of Nob to the later killing of David's royal heirs by Athaliah, and Abiathar's escape to the rescue of the boy Joash.[^wikipedia-ahimelech]"
+        "The Talmud (Sanhedrin 95b) says that because Abiathar survived the killing at Nob, a remnant of David's line survived too: the boy Joash, when Athaliah destroyed the royal family.[^sefaria-sanhedrin-95b]"
       ],
       "art": [
-        "The Dutch painter Aert de Gelder painted Ahimelech handing Goliath's sword to David. A statue in a Czech monastery shows the other gift. It was carved in 1734 by Josef Winterhalder the Elder, and it shows David taking the bread from the priest. It stands in the ceremonial hall of Hradisko Monastery in Olomouc.[^wikipedia-ahimelech]"
+        "The Dutch painter Aert de Gelder painted Ahimelech handing Goliath's sword to David. A statue in a Czech monastery shows the other gift. It was carved in 1734 by Josef Winterhalder the Elder, and it shows David taking the bread from the priest. The monastery is Hradisko, in Olomouc.[^wikipedia-ahimelech]"
       ],
       "questions": [
         "Was Ahimelech right to give the holy bread to hungry men?",
@@ -218,8 +225,8 @@
     "stats": {
       "story": [
         {
-          "value": "8 verses",
-          "label": "of 1 Samuel 21 and 22 name him",
+          "value": "2 chapters",
+          "label": "of 1 Samuel tell his story",
           "source": "bsb"
         }
       ],
@@ -234,7 +241,7 @@
     "callouts": {
       "story": {
         "kind": "look-closer",
-        "text": "Goliath's sword was kept “wrapped in a cloth behind the ephod” (1 Samuel 21:9), a treasured trophy in the sanctuary. David said, “There is none like it; give it to me.”[^ellicott-1-samuel-21]"
+        "text": "Goliath's sword was kept “wrapped in a cloth behind the ephod” (1 Samuel 21:9). Ellicott's Commentary calls it a place of honour behind the sacred ephod. David said, “There is none like it; give it to me.”[^ellicott-1-samuel-21]"
       },
       "later": {
         "kind": "in-dispute",

@@ -11,8 +11,14 @@
     "translit": "ʾAmon"
   },
   "placeholder": "king-young",
-  "summary": "Manasseh's son, king of Judah for two years. He served his father's idols but never humbled himself as his father had, and his own servants killed him.",
+  "summary": "Manasseh's son, king of Judah for two years. He served his father's idols, never humbled himself as Manasseh had, and his servants killed him.",
   "claims": [
+    {
+      "text": "He was twenty-two when he became king and reigned two years in Jerusalem. He did evil like Manasseh and sacrificed to the carved images Manasseh had made.",
+      "certainty": "scripture",
+      "refs": ["2Chr 33:21-22", "2Kgs 21:19-21"],
+      "sources": ["ellicott-2-chronicles-33"]
+    },
     {
       "text": "He did not humble himself before the LORD as his father Manasseh had done.",
       "certainty": "scripture",
@@ -24,7 +30,7 @@
       "refs": ["2Chr 33:24-25"]
     },
     {
-      "text": "He reigned about 642 to 640 BC.",
+      "text": "He reigned about 643 to 640 BC on E. R. Thiele's chronology.",
       "certainty": "consensus",
       "sources": ["wikipedia-amon-of-judah"]
     }
@@ -34,5 +40,6 @@
     "people": ["king-manasseh", "josiah"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -27,7 +27,12 @@
     {
       "text": "His name may first have meant Zedek is lord, later read as my lord is righteous.",
       "certainty": "consensus",
-      "sources": ["wikipedia-adonizedek"]
+      "sources": ["wikipedia-adonizedek", "ej-adoni-zedek"]
+    },
+    {
+      "text": "Some scholars identify Adoni-zedek with Adoni-bezek of Judges 1, because the Septuagint reads Adoni-bezek where the Hebrew text has Adoni-zedek.",
+      "certainty": "speculative",
+      "sources": ["ej-adoni-zedek"]
     }
   ],
   "tags": {
@@ -35,5 +40,6 @@
     "people": ["joshua"],
     "places": ["jerusalem", "gibeon", "makkedah"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -29,7 +29,7 @@
       "refs": ["Exod 32:1-4"]
     },
     {
-      "text": "Jewish, Christian and Islamic traditions all honor Aaron as a prophet and as Israel's first high priest.",
+      "text": "Judaism, Christianity and Islam all honor Aaron. Jewish and Christian tradition call him Israel's first high priest, and Islam counts him a prophet.",
       "certainty": "tradition",
       "sources": ["wikipedia-aaron"]
     },
@@ -76,7 +76,7 @@
       "section": "later"
     },
     {
-      "text": "Many historians think Aaron's family did not control the priesthood before the exile, and that Aaron's prominence in the Torah reflects the Persian period.",
+      "text": "Many historians think Aaron's family did not control the priesthood before the exile, and that Aaron's prominence in the Torah reflects the period after it.",
       "certainty": "debated",
       "sources": ["wikipedia-aaron"],
       "section": "outside",
@@ -92,6 +92,12 @@
           "sources": ["wikipedia-aaron"]
         }
       ]
+    },
+    {
+      "text": "The Pentateuch's sources picture Aaron differently: most scholars doubt he stood in the oldest (Yahwist) strand, the Elohist strand makes him Moses' deputy, and the priestly writers make him a central religious leader. This is an older Catholic reference, and later scholarship has revised the source model.",
+      "certainty": "consensus",
+      "sources": ["nce-aaron"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -100,13 +106,14 @@
     "places": ["egypt", "mount-sinai", "mount-hor"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Aaron was Moses' older brother and Israel's first high priest. God made him Moses' spokesman before Pharaoh, and later set him and his sons apart to serve as priests at the tabernacle. He is also the man who made the golden calf while Moses was on Mount Sinai. He died on Mount Hor, at 123, and was not allowed into the promised land.[^wikipedia-aaron]"
       ],
       "when-where": [
-        "Aaron lived in the time of the exodus. Like Moses he was a Levite, and he was three years older: “Moses was eighty years old and Aaron was eighty-three when they spoke to Pharaoh” (Exodus 7:7). Unlike Moses, who grew up in the Egyptian court, Aaron stayed with his kinsmen in the land of Goshen.[^wikipedia-aaron]",
+        "Aaron lived in the time of the exodus. Like Moses he was a Levite, and he was three years older: “Moses was eighty years old and Aaron was eighty-three when they spoke to Pharaoh” (Exodus 7:7). Tradition says that unlike Moses, who grew up in the Egyptian court, Aaron stayed with his kinsmen in the land of Goshen.[^wikipedia-aaron]",
         "From Egypt he went with the people to Sinai, and then through the wilderness. He died “on the first day of the fifth month, in the fortieth year after the Israelites had come out of the land of Egypt” (Numbers 33:38)."
       ],
       "family": [
@@ -132,7 +139,7 @@
       ],
       "character": [
         "Aaron is shown as loyal and gentle, and weak under pressure. He stood beside Moses before Pharaoh, held up his arms at Amalek, and ran into the plague with incense when Moses told him to. He also gave way to the crowd at Sinai, and sided with Miriam against his brother.",
-        "Later Jewish writers took this softness as peace-making. The sage Hillel said, “Be of the disciples of Aaron, loving peace and pursuing peace.”[^wikipedia-aaron] The rabbis praised the love between the two brothers, since neither was jealous of the other's place.[^wikipedia-aaron] The psalm about brothers living together in harmony pictures fine oil “running down Aaron’s beard over the collar of his robes” (Psalm 133:1-2)."
+        "Later Jewish writers took this softness as peace-making. The sage Hillel said, “be of the disciples of Aaron, loving peace and pursuing peace.”[^mishnah-avot-1-12] The rabbis praised the love between the two brothers, since neither was jealous of the other's place.[^wikipedia-aaron] The psalm about brothers living together in harmony pictures fine oil “running down Aaron’s beard over the collar of his robes” (Psalm 133:1-2)."
       ],
       "end": [
         "The LORD told Moses that Aaron “will be gathered to his people; he will not enter the land,” because he and Moses “rebelled against My command at the waters of Meribah” (Numbers 20:24). Moses took Aaron and his son Eleazar up Mount Hor “in the sight of the whole congregation,” removed Aaron's priestly garments and put them on Eleazar, and “Aaron died there on top of the mountain” (Numbers 20:27-28). He was 123 years old (Numbers 33:39).",
@@ -144,7 +151,7 @@
         "In Islam, Aaron (Harun) is a prophet who preached beside Moses to Pharaoh. The Quran does not blame him for the calf and gives that role to a man called Samiri.[^wikipedia-aaron] In art he is shown in priestly robes with a censer or a flowering staff, and in Poussin's The Adoration of the Golden Calf.[^wikipedia-aaron]"
       ],
       "outside": [
-        "Scholars disagree about how old Aaron's priesthood is. The books of Judges, Samuel and Kings mention priests and Levites but not Aaron's descendants as a group, and Ezekiel speaks of the priests as Zadokites. Many historians conclude that Aaron's family did not control the priesthood before the exile, and that the stress on Aaron in Exodus, Leviticus and Numbers fits the Persian period, when the Torah took its final form.[^wikipedia-aaron]",
+        "Scholars disagree about how old Aaron's priesthood is. The books of Judges, Samuel and Kings mention priests and Levites but seldom name Aaron's descendants as a group, and Ezekiel speaks of the priests as Zadokites. Many historians conclude that Aaron's family did not control the priesthood before the exile, and that the stress on Aaron in Exodus, Leviticus and Numbers reflects the later Second Temple period, when high priests claiming Aaron's line led Judah.[^wikipedia-aaron]",
         "Thomas Römer reads the Pentateuch as marking a long argument between a lay group behind Moses, a priestly group behind Aaron, and the Levites, with the stories of Moses and Aaron working together as a compromise.[^wikipedia-aaron] The Bible itself places Aaron's priesthood at Sinai, and tradition accepts that."
       ],
       "questions": [
@@ -181,7 +188,7 @@
       },
       "outside": {
         "kind": "in-dispute",
-        "text": "Did Aaron's family hold the priesthood from Sinai, or only later? The Torah places it at Sinai, but Judges, Samuel and Kings speak of priests and Levites without calling them Aaron's descendants as a group (Judges 20:28 names only Phinehas), and many historians date their rise to after the exile.[^wikipedia-aaron]"
+        "text": "Did Aaron's family hold the priesthood from Sinai, or only later? The Torah places it at Sinai, but Judges, Samuel and Kings speak of priests and Levites and seldom call them Aaron's descendants as a group (Judges 20:28 names Phinehas as Aaron's grandson), and many historians date their rise to after the exile.[^wikipedia-aaron]"
       }
     }
   }

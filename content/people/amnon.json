@@ -17,7 +17,8 @@
     {
       "text": "Amnon was David's firstborn, by Ahinoam of Jezreel.",
       "certainty": "scripture",
-      "refs": ["2Sam 3:2"]
+      "refs": ["2Sam 3:2"],
+      "sources": ["amnon-ellicott-2-samuel-13"]
     },
     {
       "text": "Amnon forced himself on Tamar and then hated her.",
@@ -25,14 +26,33 @@
       "refs": ["2Sam 13:14-15"]
     },
     {
+      "text": "Tamar was his half-sister, a daughter of David by Maacah; Jonadab advised him to feign illness.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:1-5"],
+      "sources": ["amnon-ellicott-2-samuel-13"]
+    },
+    {
+      "text": "David was furious when he heard of it, but the text records no punishment of Amnon.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:21"],
+      "sources": ["amnon-cambridge-2-samuel-13"]
+    },
+    {
       "text": "Absalom's young men killed Amnon at a feast on Absalom's orders.",
       "certainty": "scripture",
       "refs": ["2Sam 13:28-29"]
+    },
+    {
+      "text": "Absalom waited two full years, then invited the king's sons to a sheep-shearing feast.",
+      "certainty": "scripture",
+      "refs": ["2Sam 13:23-27"],
+      "sources": ["amnon-ellicott-2-samuel-13"]
     }
   ],
   "tags": {
     "passages": ["2Sam 13"],
     "people": ["david", "tamar-daughter-of-david", "absalom"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

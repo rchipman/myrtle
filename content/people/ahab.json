@@ -27,7 +27,11 @@
     {
       "text": "An Assyrian monument, the Kurkh Monolith, lists Ahab the Israelite with 2,000 chariots at the battle of Qarqar in about 853 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-kurkh-monoliths", "wikipedia-ahab"]
+      "sources": [
+        "wikipedia-kurkh-monoliths",
+        "steinmeyer-kurkh-monolith",
+        "wikipedia-ahab"
+      ]
     },
     {
       "text": "Ahab reigned twenty-two years in Samaria.",
@@ -80,7 +84,11 @@
     {
       "text": "How many Israelite chariots fought at Qarqar is an open question, since the Kurkh Monolith's figures may be inflated.",
       "certainty": "debated",
-      "sources": ["wikipedia-kurkh-monoliths", "wikipedia-ahab"],
+      "sources": [
+        "wikipedia-kurkh-monoliths",
+        "steinmeyer-kurkh-monolith",
+        "wikipedia-ahab"
+      ],
       "section": "outside",
       "positions": [
         {
@@ -111,17 +119,18 @@
     "places": ["samaria", "jezreel", "mount-carmel", "ramoth-gilead"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Ahab was king of Israel, the northern kingdom, for twenty-two years. The book of Kings gives him more space than almost any other king of Israel and judges him harshly: “Ahab son of Omri did evil in the sight of the LORD, more than all who were before him” (1 Kings 16:30). He married Jezebel, served Baal, took Naboth's vineyard and died in battle at Ramoth-gilead. An Assyrian monument names him as a major military power of his day.[^wikipedia-ahab]"
       ],
       "when-where": [
-        "Ahab became king “in the thirty-eighth year of Asa's reign over Judah” and “reigned in Samaria twenty-two years” (1 Kings 16:29). Most scholars date his reign to about 874 to 853 BC, though the exact dates vary by a year or two.[^wikipedia-ahab]",
+        "Ahab became king “in the thirty-eighth year of Asa's reign over Judah” and “reigned in Samaria twenty-two years” (1 Kings 16:29). Most scholars date his reign to about 874 to 853 BC, though scholars' dates vary by several years.[^wikipedia-ahab]",
         "He ruled from Samaria, the city his father Omri built. He kept a second palace at Jezreel, where Naboth's vineyard was. In his time Assyria was pushing west, and Israel, Damascus and other small kingdoms had to decide whether to fight each other or Assyria together.[^wikipedia-ahab]"
       ],
       "family": [
-        "Ahab was the son of Omri, who founded the dynasty that held Samaria. He married “Jezebel the daughter of Ethbaal king of the Sidonians” (1 Kings 16:31), a marriage that tied Israel to Phoenicia.",
+        "Ahab was the son of Omri, who founded the dynasty that held Samaria. He married “Jezebel the daughter of Ethbaal king of the Sidonians” (1 Kings 16:31), a marriage that tied Israel to the Phoenician coast.",
         "His son Ahaziah reigned after him, “and his son Ahaziah reigned in his place” (1 Kings 22:40), and then another son, Jehoram (2 Kings 3:1). Their sister married the king of Judah: Jehoram of Judah “married a daughter of Ahab” (2 Kings 8:18). Second Kings says Ahab had seventy sons in Samaria (2 Kings 10:1)."
       ],
       "role": [
@@ -145,13 +154,13 @@
       ],
       "end": [
         "At Ramoth-gilead “a certain man drew his bow without taking special aim, and he struck the king of Israel between the joints of his armor” (1 Kings 22:34). Ahab was propped up in his chariot facing the Arameans all day, and “that evening he died” (1 Kings 22:35). He was buried in Samaria, and the chariot was washed in the pool of Samaria, where “the dogs licked up Ahab's blood, according to the word that the LORD had spoken” (1 Kings 22:37-38).",
-        "His son Ahaziah followed him. After his death Moab rebelled (2 Kings 3:5), and the whole family was destroyed later by Jehu (2 Kings 9:7)."
+        "His son Ahaziah followed him. After his death Moab rebelled (2 Kings 3:5), and the whole family was destroyed later by Jehu (2 Kings 9:7; 10:11)."
       ],
       "later": [
         "Ahab's name becomes shorthand for the kind of rule Israel's prophets condemned. Second Kings uses “the house of Ahab” as the standard of a bad reign: Jehoram of Judah “walked in the ways of the kings of Israel, just as the house of Ahab had done” (2 Kings 8:18)."
       ],
       "outside": [
-        "Ahab is one of the few Israelite kings named in Assyrian records. The Kurkh Monolith, an Assyrian stone set up by Shalmaneser III, describes the battle of Qarqar in about 853 BC and lists “Ahab the Israelite” among the allies who faced him, with 2,000 chariots and 10,000 soldiers.[^wikipedia-kurkh-monoliths][^wikipedia-ahab]",
+        "Ahab is one of the few Israelite kings named in Assyrian records. The Kurkh Monolith, an Assyrian stone set up by Shalmaneser III, describes the battle of Qarqar in about 853 BC and lists “Ahab the Israelite” among the allies who faced him, with 2,000 chariots and 10,000 soldiers.[^wikipedia-kurkh-monoliths][^steinmeyer-kurkh-monolith]",
         "The Bible does not mention the battle. The monolith does not mention the Bible's story of Ahab either, but together they show that Israel was a strong enough kingdom to stand with Damascus against Assyria.[^wikipedia-ahab]"
       ],
       "questions": [
@@ -195,7 +204,7 @@
       },
       "outside": {
         "kind": "in-dispute",
-        "text": "Did Israel really field 2,000 chariots at Qarqar? Some historians think Assyrian scribes inflated the numbers.[^wikipedia-kurkh-monoliths]"
+        "text": "Did Israel really field 2,000 chariots at Qarqar? Many scholars think the Assyrian figures were inflated, and Wikipedia says the real count was probably in the hundreds.[^steinmeyer-kurkh-monolith][^wikipedia-ahab]"
       }
     }
   }

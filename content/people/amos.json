@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "prophet",
-  "summary": "A shepherd and fig grower from Tekoa in Judah who was sent north to preach to Israel in the days of Jeroboam II. His book is the third of the twelve Minor Prophets.",
+  "summary": "A shepherd and fig grower from Tekoa in Judah, sent north to preach to Israel in Jeroboam II's day. His book is third of the twelve Minor Prophets.",
   "claims": [
     {
       "text": "Amos was among the sheepherders of Tekoa and saw his visions two years before the earthquake.",
@@ -30,14 +30,24 @@
       "refs": ["Amos 7:12-13"]
     },
     {
-      "text": "Amos was active about 760 to 755 BC, in the reigns of Jeroboam II and Uzziah.",
+      "text": "Amos was active about 760 to 755 BC, in the reigns of Jeroboam II and Uzziah. Other dates are given: the book article says c. 750 BC, and Smith puts the book in the middle of the eighth century.",
       "certainty": "consensus",
-      "sources": ["wikipedia-amos-prophet", "wikipedia-book-of-amos"]
+      "sources": [
+        "wikipedia-amos-prophet",
+        "wikipedia-book-of-amos",
+        "smith-twelve-prophets-amos"
+      ]
     },
     {
       "text": "The Lives of the Prophets, a later writing outside the Bible, says Amos was killed by the son of Amaziah and buried in his home town.",
       "certainty": "tradition",
       "sources": ["wikipedia-amos-prophet", "wikipedia-lives-of-the-prophets"]
+    },
+    {
+      "text": "The Cambridge Bible reads Amaziah's “eat bread” in Judah as “make your living,” and Amos' answer, “I was not a prophet,” as a denial that he belonged to a guild of prophets.",
+      "certainty": "consensus",
+      "sources": ["cambridge-bible-amos-7"],
+      "section": "story"
     },
     {
       "text": "Amos saw visions of locusts, a plumb line and a basket of summer fruit, each showing that Israel's end was coming.",
@@ -64,7 +74,7 @@
       "section": "later"
     },
     {
-      "text": "Amos is the first prophet whose messages were written down, and what we know of him comes only from his book.",
+      "text": "Amos is widely regarded as the first prophet to write down all his messages, though a 2021 scholarly source questions whether there were any \"writing prophets\". What we know of him comes almost only from his book.",
       "certainty": "consensus",
       "sources": ["wikipedia-amos-prophet"],
       "section": "character"
@@ -108,26 +118,27 @@
     ]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Amos was a shepherd and fig farmer from Tekoa, in the days of Jeroboam II of Israel and Uzziah of Judah. He was not a trained prophet. God sent him north to Bethel and Samaria to say that rich, comfortable Israel would fall, because it sold the poor and offered feasts and songs without justice. He is the first prophet whose words were written down, and his book is the third of the Twelve.[^wikipedia-amos-prophet]"
+        "Amos was a shepherd and fig farmer from Tekoa, in the days of Jeroboam II of Israel and Uzziah of Judah. He was not a trained prophet. God sent him north to Bethel and Samaria to say that rich, comfortable Israel would fall, because it sold the poor and offered feasts and songs without justice. He is widely regarded as the first prophet to write down his messages, and his book is the third of the Twelve.[^wikipedia-amos-prophet]"
       ],
       "when-where": [
         "Amos spoke about 760 to 755 BC, “two years before the earthquake,” in the days “when Uzziah was king of Judah and Jeroboam son of Jehoash was king of Israel” (Amos 1:1). Zechariah recalls that quake centuries later.[^wikipedia-amos-prophet]",
-        "Israel was rich. Jeroboam II had won back land from Syria to the Dead Sea, and there was a long peace and trade; but corruption and the oppression of the poor were common.[^wikipedia-amos-prophet] Amos preached in the north, in Samaria and at Bethel, though he came from Judah.[^wikipedia-amos-prophet]"
+        "Israel was secure and rich. George Adam Smith describes growing wealth, fine buildings, an elaborate ritual, and carelessness and pride among the upper classes.[^smith-twelve-prophets-amos] Amos preached in the north, in Samaria and at Bethel, though he came from Judah.[^wikipedia-amos-prophet]"
       ],
       "family": [
         "Nothing is known of Amos' family. The Bible says only that he was “among the sheepherders of Tekoa” (Amos 1:1). He called himself “a herdsman and a tender of sycamore-fig trees” (Amos 7:14), so he worked the land, not the temple.[^wikipedia-amos-prophet]"
       ],
       "role": [
         "Amos' work was to speak God's word to a nation that thought itself safe. He opens, “The LORD roars from Zion and raises His voice from Jerusalem” (Amos 1:2), and he pronounces judgment on Israel's neighbors before turning on Israel itself: “For three transgressions of Israel, even four, I will not revoke My judgment, because they sell the righteous for silver and the needy for a pair of sandals” (Amos 2:6).",
-        "His main charge is injustice. The rich “trample on the heads of the poor as on the dust of the earth” (Amos 2:7), and merchants ask, “When will the Sabbath end, that we may market wheat?” while they “cheat with dishonest scales” (Amos 8:5). Worship cannot cover it: “I hate, I despise your feasts” (Amos 5:21).[^wikipedia-amos-prophet]"
+        "His main charge is injustice. The rich “trample on the heads of the poor as on the dust of the earth” (Amos 2:7), and merchants ask, “When will the Sabbath end, that we may market wheat?” while they “cheat with dishonest scales” (Amos 8:5). Worship cannot cover it: “I hate, I despise your feasts” (Amos 5:21)."
       ],
       "story": [
         "Amos' book holds five visions. In the first two he saw locusts and fire. He begged, “Lord GOD, please forgive!” and later, “Lord GOD, please stop!” and each time “the LORD relented” (Amos 7:2-6). In the third God stood by a wall with a plumb line: “I am setting a plumb line among My people Israel; I will no longer spare them” (Amos 7:7-8). In the fourth Amos saw “a basket of summer fruit,” and God said, “The end has come for My people Israel” (Amos 8:1-2).",
         "At Bethel the priest Amaziah told King Jeroboam, “Amos has conspired against you,” then told Amos, “Go away, you seer! Flee to the land of Judah... But never prophesy at Bethel again, because it is the sanctuary of the king” (Amos 7:10-13). Amos answered, “I was not a prophet,” “nor was I the son of a prophet; rather, I was a herdsman and a tender of sycamore-fig trees.” But the LORD “took me from following the flock” and sent him to prophesy to Israel (Amos 7:14-15).",
-        "Amos then told Amaziah he would die on pagan soil and Israel would go into exile (Amos 7:16-17). The Bible does not say what happened next. Scholars think Amos was driven back to Judah and wrote his messages down, so that if his hearers refused them, later readers might read them.[^wikipedia-amos-prophet]"
+        "Amos then told Amaziah he would die on pagan soil and Israel would go into exile (Amos 7:16-17). The Bible does not say what happened next. A common view is that Amos was forced out of the north, went home to Judah and wrote his message down.[^wikipedia-amos-prophet] The Cambridge Bible reads Amaziah's “eat bread” as “make your living,” as if prophecy were a paid trade, and reads Amos' answer as a denial that he belonged to a guild of prophets.[^cambridge-bible-amos-7]"
       ],
       "words": [
         "Amos' best-known words are God's: “But let justice roll on like a river, and righteousness like an ever-flowing stream” (Amos 5:24). Martin Luther King Jr. quoted them in his I Have a Dream speech.[^wikipedia-amos-prophet]",
@@ -135,10 +146,10 @@
       ],
       "character": [
         "Amos is blunt, practical and close to the ground. He draws his pictures from sheep, lions, locusts and summer fruit, and he does not flatter. He is also a man who pleads for his people: twice he asked God to forgive and to stop, and God relented (Amos 7:2-6).",
-        "Scholars say that for Amos religion is not ritual but righteousness, and that he is one of the most uncompromising monotheists among the prophets.[^wikipedia-amos-prophet] Isaiah seems to have known his book and echoed it.[^wikipedia-amos-prophet]"
+        "His book rejects feasts and songs without justice (Amos 5:21-24). Isaiah seems to have known his book and echoed it.[^wikipedia-amos-prophet]"
       ],
       "end": [
-        "The Bible does not tell how Amos died. The Lives of the Prophets, a later writing outside the Bible, says Amaziah's son killed him and that he was buried in his own country.[^wikipedia-amos-prophet] Scholars find no reason to doubt that he was forced to leave the north.[^wikipedia-amos-prophet]"
+        "The Bible does not tell how Amos died. The Lives of the Prophets, a later writing outside the Bible, says Amaziah's son killed him and that he was buried in his own country.[^wikipedia-amos-prophet] One account sees no reason to doubt that he was forced to leave the north.[^wikipedia-amos-prophet]"
       ],
       "later": [
         "Amos ends his book with hope. God says, “In that day I will restore the fallen tent of David,” and “I will restore My people Israel from captivity” (Amos 9:11, 14). At the council in Jerusalem, James quoted this to show that Gentiles could join the people of God: “so that the remnant of men may seek the Lord, and all the Gentiles who are called by My name” (Acts 15:16-17). Stephen quoted Amos' question about sacrifices in the wilderness (Acts 7:42-43).",
@@ -146,7 +157,7 @@
       ],
       "outside": [
         "Amos' biography comes almost only from his own book, and in recent years many scholars have grown more doubtful of its picture of him.[^wikipedia-amos-prophet] Some argue the book was shaped by editors after his time. Even where Tekoa lay is argued: the usual view says Judah, but Gary Rendsburg thinks it was a Galilean town.[^wikipedia-amos-prophet]",
-        "The book's date is clearer. Its mention of an earthquake in Uzziah's reign, one that Zechariah 14:5 recalls, ties it to the middle of the eighth century BC.[^wikipedia-amos-prophet]"
+        "The book's date is clearer. Its mention of an earthquake in Uzziah's reign, which Zechariah 14:5 probably recalls, and its setting under Jeroboam II tie it to about the middle of the eighth century BC.[^wikipedia-amos-prophet][^smith-twelve-prophets-amos]"
       ],
       "questions": [
         "Amos said worship without justice was a noise God would not hear. What would count as the justice that goes with a song?",

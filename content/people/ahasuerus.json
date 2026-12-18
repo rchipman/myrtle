@@ -14,7 +14,7 @@
   "aliases": ["Ahasuerus", "Xerxes I"],
   "placeholder": "babylonian",
   "standInTake": "placeholder-babylonian",
-  "summary": "The Persian king of the book of Esther, called Ahasuerus in Hebrew. Most take him to be Xerxes I, who ruled from 486 to 465 BC and invaded Greece.",
+  "summary": "The Persian king of Esther, called Ahasuerus in Hebrew. Most take him to be Xerxes I, who ruled 486 to 465 BC and invaded Greece.",
   "claims": [
     {
       "text": "He reigned over 127 provinces from India to Cush, from his throne in the citadel of Susa.",
@@ -29,9 +29,9 @@
       "section": "story"
     },
     {
-      "text": "Xerxes I, son of Darius I, ruled Persia from October 486 to August 465 BC. He put down revolts in Egypt and Babylon, invaded Greece in 480 BC, and was murdered by Artabanus.",
+      "text": "Xerxes I, son of Darius I, ruled Persia from late 486 to August 465 BC. He put down revolts in Egypt and Babylon, invaded Greece in 480 BC, and was murdered.",
       "certainty": "consensus",
-      "sources": ["wikipedia-xerxes-i"],
+      "sources": ["wikipedia-xerxes-i", "livius-xerxes-i"],
       "section": "when-where"
     },
     {
@@ -140,13 +140,14 @@
     "themes": ["nations"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Xerxes I was king of Persia from 486 to 465 BC, ruling an empire that stretched from India to Africa. Many Bibles call him Ahasuerus, the Hebrew form of his name. In the book of Esther he puts aside Queen Vashti, makes Esther queen, lets Haman order the Jews destroyed, and then turns on Haman when Esther pleads for her people. Outside the Bible he is best known for invading Greece in the spring of 480 BC.[^wikipedia-xerxes-i][^wikipedia-book-of-esther]"
       ],
       "when-where": [
-        "Xerxes was born about 518 BC and took the throne in late 486 BC, at about 32, on the death of his father Darius I. He ruled until he was murdered in August 465 BC.[^wikipedia-xerxes-i] His palaces stood at Susa, in what is now southwestern Iran, and at Persepolis, and as a prince he had lived in the royal palace at Babylon.[^wikipedia-xerxes-i][^wikipedia-susa]",
+        "Xerxes was born about 518 BC and took the throne in late 486 BC, at about 32, on the death of his father Darius I. He ruled until he was murdered in August 465 BC.[^wikipedia-xerxes-i][^livius-xerxes-i] His palaces stood at Susa, in what is now southwestern Iran, and at Persepolis, and as a prince he had lived in the royal palace at Babylon.[^wikipedia-xerxes-i][^wikipedia-susa]",
         "Esther's story is set in Susa and dated by the years of his reign: a great feast in his third year, about 483 BC; Esther made queen in his seventh, about 479 BC; and Haman's lot cast in his twelfth, about 474 BC (Esther 1:3; 2:16; 3:7). His seventh year came just after his return from Greece.[^wikipedia-xerxes-i]"
       ],
       "family": [

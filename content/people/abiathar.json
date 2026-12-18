@@ -36,9 +36,14 @@
       "refs": ["1Kgs 2:26-27"]
     },
     {
-      "text": "He was the last of Eli's family to serve as high priest.",
+      "text": "Solomon banished Abiathar from the priesthood, which the text says fulfilled the word spoken at Shiloh against the house of Eli, and appointed Zadok in his place. Abiathar had backed Adonijah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:26-27", "1Kgs 2:35"]
+    },
+    {
+      "text": "The Encyclopaedia Judaica describes Abiathar as a son of Ahimelech of the priestly house of Eli of Shiloh, and as one of David’s two chief priests beside Zadok.",
       "certainty": "consensus",
-      "sources": ["wikipedia-abiathar"]
+      "sources": ["ej-abiathar", "wikipedia-abiathar"]
     }
   ],
   "tags": {
@@ -46,5 +51,6 @@
     "people": ["ahimelech", "david"],
     "places": ["nob", "keilah"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

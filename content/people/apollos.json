@@ -12,7 +12,7 @@
   },
   "placeholder": "greek",
   "standInTake": "placeholder-greek-b",
-  "summary": "A Jew from Alexandria, learned and skilled in the Scriptures, who taught about Jesus in Ephesus. Priscilla and Aquila explained the way of God to him more accurately.",
+  "summary": "A learned Jew from Alexandria, skilled in the Scriptures, who taught about Jesus in Ephesus. Priscilla and Aquila explained the way of God to him more accurately.",
   "claims": [
     {
       "text": "Apollos, a native of Alexandria, was an eloquent man well versed in the Scriptures.",
@@ -116,6 +116,13 @@
       "certainty": "tradition",
       "sources": ["wikipedia-apollos"],
       "section": "later"
+    },
+    {
+      "text": "Ellicott's Commentary, an old work, thought Apollos was a learned Alexandrian whose teaching was accurate but incomplete, because he knew only John's baptism, and offered him as a possible author of Hebrews, as a guess and not a settled fact.",
+      "certainty": "speculative",
+      "refs": ["Acts 18:24-26"],
+      "sources": ["ellicott-acts-18"],
+      "section": "role"
     }
   ],
   "tags": {
@@ -141,6 +148,7 @@
     "places": ["ephesus", "corinth", "achaia", "crete"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -156,7 +164,7 @@
       ],
       "role": [
         "Apollos was a teacher and debater. “He had been instructed in the way of the Lord and was fervent in spirit. He spoke and taught accurately about Jesus, though he knew only the baptism of John” (Acts 18:25).",
-        "How he first learned of Jesus is not told. Some scholars suggest a pilgrimage to Jerusalem, or followers of Jesus and John reaching Alexandria.[^wikipedia-apollos] In Corinth his gift was public argument: “proving from the Scriptures that Jesus is the Christ” (Acts 18:28)."
+        "How he first learned of Jesus is not told. Ellicott's Commentary, an old work, took his knowledge of John's baptism as a sign that John's influence had reached Alexandria.[^ellicott-acts-18] In Corinth his gift was public argument: “proving from the Scriptures that Jesus is the Christ” (Acts 18:28)."
       ],
       "story": [
         "In Ephesus “he began to speak boldly in the synagogue.” Priscilla and Aquila heard him, and “they took him aside and explained to him the way of God more accurately” (Acts 18:26). Acts does not say what they added, or whether he was baptized again.",
@@ -177,7 +185,7 @@
       ],
       "end": [
         "Apollos last appears in Paul's letter to Titus in Crete: “Do your best to equip Zenas the lawyer and Apollos, so that they will have everything they need” (Titus 3:13). He was still on the road, still trusted by Paul.",
-        "The Bible does not tell how or where he died. Tradition places his death in Corinth.[^wikipedia-apollos]"
+        "The Bible does not tell how or where he died."
       ],
       "later": [
         "Jerome says Apollos left Corinth for Crete with Zenas because of the divisions, and returned once Paul's letters had healed them. Less likely traditions make him a bishop of Duras, Iconium or Caesarea.[^wikipedia-apollos]",

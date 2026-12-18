@@ -25,9 +25,14 @@
       "refs": ["Josh 15:18-19", "Judg 1:12-15"]
     },
     {
-      "text": "Her name comes from the Hebrew word for an anklet.",
+      "text": "Her name is linked to a Hebrew root for an anklet or bangle, as in Isaiah 3:18.",
       "certainty": "consensus",
-      "sources": ["wikipedia-achsah"]
+      "sources": ["wikipedia-achsah", "ej-achsah"]
+    },
+    {
+      "text": "The Encyclopaedia Judaica ties her story to the allotment of land in Judah. On the critical view it describes, Caleb stands for families absorbed into Judah, and the story explains how Othniel’s Kenaz family came to settle in a Calebite region.",
+      "certainty": "speculative",
+      "sources": ["ej-achsah"]
     }
   ],
   "tags": {
@@ -35,5 +40,6 @@
     "people": ["caleb", "othniel"],
     "places": ["debir"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

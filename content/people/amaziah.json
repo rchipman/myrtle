@@ -12,7 +12,7 @@
     "meaning": "the LORD is mighty"
   },
   "placeholder": "king",
-  "summary": "A king of Judah, son of Joash. He beat Edom, then brought home Edom's gods and bowed to them, and his pride led him into a war with Israel that he lost.",
+  "summary": "A king of Judah, son of Joash. He beat Edom, then worshiped Edom's gods, and his pride led him into a war with Israel that he lost.",
   "claims": [
     {
       "text": "He did what was right in the eyes of the LORD, but not wholeheartedly.",
@@ -98,6 +98,25 @@
       "certainty": "tradition",
       "sources": ["josephus-antiquities-9"],
       "section": "later"
+    },
+    {
+      "text": "Ellicott's Commentary, an old work, judged Chronicles harsher on Amaziah than Kings and thought the figure of 100,000 hired men has probably suffered in copying.",
+      "certainty": "debated",
+      "refs": ["2Chr 25:2", "2Chr 25:6"],
+      "sources": ["amaziah-ellicott-2-chronicles-25"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "A copying slip",
+          "text": "Ellicott thought the number has probably suffered in transmission.",
+          "sources": ["amaziah-ellicott-2-chronicles-25"]
+        },
+        {
+          "label": "As written",
+          "text": "Chronicles gives the figure as 100,000 for a hundred talents of silver, and the text offers no sign of error.",
+          "sources": ["amaziah-ellicott-2-chronicles-25"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -120,10 +139,11 @@
     ]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Amaziah was a king of Judah, son of Joash, who reigned in Jerusalem twenty-nine years in the early 700s BC. He won a great victory over Edom, then set up Edom's gods and bowed to them. Proud of his win, he challenged Jehoash of Israel, was beaten and captured at Beth-shemesh, and saw Jerusalem's wall broken. He was later killed by conspirators at Lachish.[^wikipedia-amaziah-of-judah]"
+        "Amaziah was a king of Judah, son of Joash, who reigned in Jerusalem twenty-nine years, from about 797 to 768 BC on one widely used count. He won a great victory over Edom, then set up Edom's gods and bowed to them. Proud of his win, he challenged Jehoash of Israel, was beaten and captured at Beth-shemesh, and saw Jerusalem's wall broken. He was later killed by conspirators at Lachish.[^wikipedia-amaziah-of-judah]"
       ],
       "when-where": [
         "Amaziah ruled Judah from Jerusalem. He “was twenty-five years old when he became king, and he reigned in Jerusalem twenty-nine years” (2 Kings 14:2). On Edwin Thiele's widely used dates that is about 797 to 768 BC.[^wikipedia-amaziah-of-judah]",
@@ -138,7 +158,7 @@
         "He organized Judah's army by families and counted 300,000 men of twenty and older, “able to serve in the army, bearing the spear and shield” (2 Chronicles 25:5)."
       ],
       "story": [
-        "To make his army larger he “hired 100,000 mighty men of valor from Israel for a hundred talents of silver” (2 Chronicles 25:6). A man of God told him to send them back. Amaziah worried about the money. The answer came: “The LORD is able to give you much more than this” (2 Chronicles 25:9). He sent them home, and on the way they raided Judah's towns in anger (2 Chronicles 25:10, 13).",
+        "To make his army larger he “hired 100,000 mighty men of valor from Israel for a hundred talents of silver” (2 Chronicles 25:6). A man of God told him to send them back. Amaziah worried about the money. The answer came: “The LORD is able to give you much more than this” (2 Chronicles 25:9). He sent them home, and on the way they raided Judah's towns in anger (2 Chronicles 25:10, 13). Ellicott's Commentary, an old work, thought the 100,000 has probably suffered in copying.[^amaziah-ellicott-2-chronicles-25]",
         "Then he marched on Edom. “Amaziah struck down 10,000 Edomites in the Valley of Salt. He took Sela in battle and called it Joktheel” (2 Kings 14:7). Chronicles adds that 10,000 more were thrown from a cliff (2 Chronicles 25:12).",
         "Coming home, “he brought back the gods of the Seirites, set them up as his own gods, bowed before them, and burned sacrifices to them” (2 Chronicles 25:14). A prophet asked why he would seek gods that “could not deliver them from your hand” (2 Chronicles 25:15)."
       ],
@@ -166,7 +186,7 @@
         "No inscription or record outside the Bible names Amaziah, and his dates rest on the Bible's own reign lengths and its cross-references to Israel's kings.[^wikipedia-amaziah-of-judah] Sela, the Edomite stronghold he took, is placed by most scholars at es-Sela in southern Jordan.[^wikipedia-sela-edom]"
       ],
       "art": [
-        "Amaziah is rarely painted on his own. He appears with other kings of Judah in church art, such as a relief beside Jehoshaphat on a fountain in Hildesheim, Germany.[^wikipedia-amaziah-of-judah]"
+        "Amaziah is rarely painted on his own. He appears with other kings of Judah in church art, such as a fountain in Hildesheim that shows him beside Jehoshaphat, Germany.[^wikipedia-amaziah-of-judah]"
       ],
       "questions": [
         "Why might a victory make Amaziah more likely to bow to the gods he had just defeated?",

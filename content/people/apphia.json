@@ -11,7 +11,7 @@
     "translit": "Apphia"
   },
   "placeholder": "woman-wealthy",
-  "summary": "A believer whom Paul greets as “our sister” in his letter to Philemon. She was part of the church that met in Philemon's house, and early readers took her to be his wife.",
+  "summary": "A believer Paul greets as “our sister” in Philemon. She was part of the church in Philemon's house, and early readers took her to be his wife.",
   "claims": [
     {
       "text": "Paul greets “Apphia our sister” together with Philemon, Archippus and the church that meets at Philemon's house.",
@@ -24,6 +24,11 @@
       "sources": ["wikipedia-apphia"]
     },
     {
+      "text": "Ellicott's Commentary, an old work, notes that the name Apphia turns up in many Phrygian inscriptions, so it may be a native name. It judged that she was probably Philemon's wife, but says this rests on tradition and the letter's tone, not on any statement in the letter.",
+      "certainty": "tradition",
+      "sources": ["apphia-ellicott-philemon-1"]
+    },
+    {
       "text": "Orthodox tradition says she died as a martyr at Colossae under Nero, and remembers her with Philemon on 22 November.",
       "certainty": "tradition",
       "sources": ["wikipedia-apphia", "wikipedia-philemon-biblical-figure"]
@@ -34,5 +39,6 @@
     "people": ["philemon", "archippus", "paul"],
     "places": ["colossae"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

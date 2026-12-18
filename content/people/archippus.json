@@ -24,6 +24,27 @@
       "refs": ["Phlm 2"]
     },
     {
+      "text": "Ellicott's Commentary, an old work, takes “fellow soldier” as hinting at a ministerial office, and guesses Archippus was Philemon's son. It says it is uncertain whether his ministry was at Colossae or Laodicea.",
+      "certainty": "debated",
+      "refs": ["Col 4:17", "Phlm 2"],
+      "sources": [
+        "archippus-ellicott-colossians-4",
+        "archippus-ellicott-philemon-1"
+      ],
+      "positions": [
+        {
+          "label": "Colossae",
+          "text": "He served in his home church, in the town where Philemon lived.",
+          "sources": ["archippus-ellicott-colossians-4"]
+        },
+        {
+          "label": "Laodicea",
+          "text": "Later tradition makes him a bishop of Laodicea.",
+          "sources": ["archippus-ellicott-colossians-4"]
+        }
+      ]
+    },
+    {
       "text": "His name means “master of the horse.” The Apostolic Constitutions, from the 300s, name him the first bishop of Laodicea.",
       "certainty": "tradition",
       "sources": ["wikipedia-archippus"]
@@ -34,5 +55,6 @@
     "people": ["paul"],
     "places": ["colossae", "laodicea"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

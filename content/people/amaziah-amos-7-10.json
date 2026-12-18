@@ -12,13 +12,20 @@
   },
   "aliases": [],
   "placeholder": "priest",
-  "summary": "The priest of Bethel who reported Amos to King Jeroboam II and ordered him to go back to Judah. Not the same man as Amaziah king of Judah.",
+  "summary": "The priest of Bethel who reported Amos to King Jeroboam II and told him to go back to Judah. Not Amaziah king of Judah.",
   "claims": [
     {
       "text": "Amaziah sent word to Jeroboam that Amos had conspired against him.",
       "certainty": "scripture",
       "refs": ["Amos 7:10"],
       "section": "story"
+    },
+    {
+      "text": "Amos 7 calls him “the priest of Bethel,” the northern kingdom's main shrine under the king's patronage. He told Amos to “eat bread” in Judah, which the old Cambridge Bible commentary hears as a sneer that Amos prophesied for pay.",
+      "certainty": "consensus",
+      "refs": ["Amos 7:10", "Amos 7:12-13"],
+      "sources": ["cambridge-bible-amos-7"],
+      "section": "role"
     },
     {
       "text": "He told Amos to flee to Judah and never prophesy at Bethel again, because it was the king's sanctuary.",
@@ -84,13 +91,17 @@
       "text": "Did the clash at Bethel happen as Amos 7 tells it?",
       "certainty": "debated",
       "refs": ["Amos 7:10-17"],
-      "sources": ["wikipedia-book-of-amos", "wikipedia-amos-prophet"],
+      "sources": [
+        "wikipedia-book-of-amos",
+        "wikipedia-amos-prophet",
+        "jewish-encyclopedia-amos"
+      ],
       "section": "outside",
       "positions": [
         {
           "label": "A real expulsion",
-          "text": "Some take the story as it stands: the head priest of Bethel denounced Amos to the king, and there is no reason to doubt that Amos was forced to leave the north.",
-          "sources": ["wikipedia-amos-prophet"]
+          "text": "Some take the story as it stands: the head priest of Bethel denounced Amos to the king, and there is no reason to doubt that Amos was forced to leave the north. The Jewish Encyclopedia of 1906 says the same, so the view is old.",
+          "sources": ["wikipedia-amos-prophet", "jewish-encyclopedia-amos"]
         },
         {
           "label": "A later story",
@@ -112,6 +123,7 @@
     "places": ["bethel", "tekoa", "samaria"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -126,7 +138,7 @@
         "Several other men in the Bible share his name: Amaziah king of Judah (2 Kings 14:1), a man in the line of Simeon (1 Chronicles 4:34) and one in a family of Levite singers (1 Chronicles 6:45). They are different men."
       ],
       "role": [
-        "Amos calls him “Amaziah the priest of Bethel” (Amos 7:10), and he seems to have been its head priest.[^wikipedia-amos-prophet] Bethel had been a royal shrine since Jeroboam son of Nebat set up a golden calf there and “installed priests in Bethel for the high places he had set up” (1 Kings 12:29, 32). Kings says those priests were chosen from every class of people and “were not Levites” (1 Kings 12:31).",
+        "Amos calls him “Amaziah the priest of Bethel” (Amos 7:10), and the old Cambridge Bible commentary takes him to be priest of the north's main shrine, under the king's patronage.[^cambridge-bible-amos-7] The Jewish Encyclopedia of 1906 calls him its head priest.[^jewish-encyclopedia-amos] Bethel had been a royal shrine since Jeroboam son of Nebat set up a golden calf there and “installed priests in Bethel for the high places he had set up” (1 Kings 12:29, 32). Kings says they came from every class and “were not Levites” (1 Kings 12:31).",
         "Amaziah's own words show how he saw his post. The shrine was “the sanctuary of the king and the temple of the kingdom” (Amos 7:13), and a threat spoken there was a matter for the king."
       ],
       "story": [
@@ -141,7 +153,7 @@
         "Gary Rendsburg notes that the verb for flee here always means fleeing one's own country for a foreign one. He suggests that Amos's Tekoa may have been a town in the north, not the one south of Jerusalem.[^wikipedia-amos-7]"
       ],
       "character": [
-        "Amaziah comes across as a loyal servant of the crown. He treats Amos's words as treason against the king, and the shrine as the king's own (Amos 7:10, 13). He tells Amos to earn his bread in Judah, as if prophecy were a living, and Amos's answer, that he was a herdsman before the LORD took him, meets that charge head on (Amos 7:12, 14-15).",
+        "Amaziah comes across as a loyal servant of the crown. He treats Amos's words as treason against the king, and the shrine as the king's own (Amos 7:10, 13). He tells Amos to earn his bread in Judah, as if prophecy were a paid trade (the old Cambridge Bible commentary hears sarcasm in it),[^cambridge-bible-amos-7] and Amos's answer, that he was a herdsman before the LORD took him, meets that charge head on (Amos 7:12, 14-15).",
         "Amos quotes him as saying, “Do not prophesy against Israel” (Amos 7:16). Earlier Amos had charged Israel with having “commanded the prophets not to prophesy” (Amos 2:12). Amaziah's order fits that charge."
       ],
       "allies-rivals": [

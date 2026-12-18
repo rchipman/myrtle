@@ -49,7 +49,11 @@
     {
       "text": "Whether Abraham was a historical figure, and when he lived, is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-abraham", "wikipedia-patriarchal-age"],
+      "sources": [
+        "wikipedia-abraham",
+        "wikipedia-patriarchal-age",
+        "mccarter-hendel-patriarchal-age"
+      ],
       "positions": [
         {
           "label": "Second-millennium setting",
@@ -71,6 +75,7 @@
     "themes": ["covenant", "promise", "blessing", "faith"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -78,10 +83,10 @@
       ],
       "when-where": [
         "The story starts at Ur of the Chaldeans, moves to Haran, then to Canaan: Shechem, Bethel, Hebron and Beersheba, with stays in Egypt and Gerar (Genesis 11:31-12:10; 20:1). The text says he was seventy-five when he left Haran (Genesis 12:4).",
-        "When he lived is debated. The patriarchal stories are usually set early in the second millennium BC, but no outside record names him and the dating rests on the text alone.[^wikipedia-abraham]"
+        "When he lived is debated. The Bible's own numbers would put him in the early second millennium BC, but McCarter and Hendel judge that those numbers give no usable date, and no outside record from that time is known to name him.[^mccarter-hendel-patriarchal-age]"
       ],
       "family": [
-        "His father was Terah, and he first appears as Abram, “exalted father.” His wife Sarai, later Sarah, was barren for decades. Lot, his nephew, travelled with him until their herds forced a parting (Genesis 13:8-9).",
+        "His father was Terah, and he first appears as Abram, “exalted father” in one common reading. His wife Sarai, later Sarah, was barren for decades. Lot, his nephew, travelled with him until their herds forced a parting (Genesis 13:8-9).",
         "Hagar, Sarah's servant, bore Ishmael. Sarah bore Isaac when Abraham was a hundred. After Sarah died he took Keturah and had more sons (Genesis 25:1-2). Isaac and Ishmael buried him together (Genesis 25:9).[^wikipedia-hagar]"
       ],
       "role": [
@@ -109,11 +114,11 @@
         "In Islam Ibrahim is a prophet and a friend of God, and the one who built the Kaaba with Ismail. Muslims keep the Eid al-Adha in memory of his test.[^wikipedia-abraham-in-islam]"
       ],
       "outside": [
-        "No outside text from his time names Abraham. Some scholars place the stories in the Middle Bronze Age; others see them as later traditions shaped in the time of the kings or the exile. The text itself puts them early.[^wikipedia-abraham]",
+        "No outside text from his supposed time is known to name Abraham. Mid-twentieth-century scholars such as William Albright set the stories in the early second millennium BC, but that confidence has faded. Many scholars now read them as traditions written down in the time of the kings and after the exile, so that Abraham is hard to reach as a historical person.[^mccarter-hendel-patriarchal-age][^wikipedia-abraham] The text itself puts him early.",
         "Excavations at Ur found a rich city in the third and early second millennium BC, but nothing points to him by name. Some think the Ur in the story is a different place.[^wikipedia-ur-kasdim]"
       ],
       "art": [
-        "Painters return to the near-sacrifice: Caravaggio and Rembrandt each show the angel seizing Abraham's arm. The three visitors at Mamre fill a mosaic at San Vitale in Ravenna.",
+        "Painters return to the near-sacrifice: Caravaggio and Rembrandt each painted the angel stopping him. The three visitors at Mamre fill a mosaic at San Vitale in Ravenna.",
         "In Christian art the three visitors at his tent (Genesis 18) often stand for the Trinity. The best-known icon is Rublev's, though it shows only the three angels."
       ],
       "questions": [
@@ -146,7 +151,7 @@
     "callouts": {
       "outside": {
         "kind": "in-dispute",
-        "text": "Did Abraham live? Some scholars see a real person behind the stories; others think the patriarchs are later traditions. No outside source names him, so the question stays open.[^wikipedia-abraham]"
+        "text": "Did Abraham live? Some scholars see a real person behind the stories; others think the patriarchs are later traditions. No outside source from his time is known to name him, so the question stays open.[^wikipedia-abraham]"
       },
       "end": {
         "kind": "did-you-know",

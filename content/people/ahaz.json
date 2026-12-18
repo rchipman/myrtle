@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "king",
-  "summary": "King of Judah who sacrificed his son in the fire and called on Assyria for help against Aram and Israel. He copied an altar he saw in Damascus.",
+  "summary": "King of Judah who sacrificed his son in the fire and turned to Assyria for help against Aram and Israel. He copied a Damascus altar.",
   "claims": [
     {
       "text": "Ahaz sacrificed his son in the fire.",
@@ -33,9 +33,9 @@
       "section": "story"
     },
     {
-      "text": "The annals of Tiglath-Pileser III record tribute paid by Ahaz, king of Judah.",
+      "text": "The annals of Tiglath-Pileser III record tribute paid by Ahaz, king of Judah, written Jehoahaz in Summary Inscription 7.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ahaz"],
+      "sources": ["wikipedia-ahaz", "cojs-tiglath-pileser-summary-7"],
       "section": "outside"
     },
     {
@@ -83,6 +83,7 @@
     "places": ["jerusalem", "damascus"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -93,7 +94,7 @@
         "Taken at face value, the ages make Ahaz about eleven when his son Hezekiah was born (2 Kings 18:2), one sign that the numbers are hard to fit. It was the age of Assyria's great king Tiglath-pileser III, who ruled from 745 to 727 BC.[^wikipedia-tiglath-pileser-iii][^wikipedia-ahaz]"
       ],
       "family": [
-        "Ahaz was the son of Jotham and the grandson of Uzziah (Isaiah 7:1). His wife Abi, daughter of Zechariah, was the mother of Hezekiah, who followed him as king (2 Kings 18:2). Kings says he sacrificed “his son” and Chronicles “his sons” (2 Kings 16:3; 2 Chronicles 28:3).[^wikipedia-ahaz]",
+        "Ahaz was the son of Jotham and the grandson of Uzziah (Isaiah 7:1). His wife Abi, daughter of Zechariah, was the mother of Hezekiah, who followed him as king (2 Kings 18:2).[^wikipedia-ahaz]",
         "His name is a short form of Jehoahaz, which means “the LORD has held.” Assyrian records call him by the longer name.[^wikipedia-ahaz]"
       ],
       "role": [
@@ -127,7 +128,7 @@
         "Matthew lists him in the family line of Jesus (Matthew 1:9), and quotes the sign given to Ahaz at Jesus' birth (Matthew 1:23). What that sign first meant is debated.[^wikipedia-isaiah-7-14]"
       ],
       "outside": [
-        "Ahaz is one of the kings of Judah named in Assyrian records. Tiglath-pileser III lists tribute from him among other kings of the west, under the name Jehoahaz.[^wikipedia-ahaz][^wikipedia-tiglath-pileser-iii]",
+        "Ahaz is one of the kings of Judah named in Assyrian records. Tiglath-pileser III lists tribute from him among other kings of the west, under the longer name Jehoahaz, in Summary Inscription 7. It does not say when the payment was made.[^cojs-tiglath-pileser-summary-7][^wikipedia-tiglath-pileser-iii]",
         "A clay seal impression about 10 mm wide reads “Belonging to Ahaz (son of) Yehotam, King of Judah.” It surfaced on the antiquities market in the 1990s, so where it was found is unknown, but most scholars accept it as genuine.[^wikipedia-ahaz] A later Talmud story says his wife saved young Hezekiah from the fire.[^wikipedia-ahaz]"
       ],
       "art": [

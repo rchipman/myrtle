@@ -13,7 +13,7 @@
   },
   "aliases": [],
   "placeholder": "king-young",
-  "summary": "Son of Ahab and king of Israel. Injured in a fall, he sent to ask Baal-zebub of Ekron if he would recover, and Elijah said he would die.",
+  "summary": "Son of Ahab and king of Israel. After a fall he asked Baal-zebub of Ekron if he would recover, and Elijah said he would die.",
   "claims": [
     {
       "text": "Ahaziah fell through the lattice of his upper room in Samaria and was injured.",
@@ -52,9 +52,8 @@
       "section": "story"
     },
     {
-      "text": "Baal-zebub may mean lord of the flies. Many scholars think it mocks a title such as Baal-zebul, Baal the prince.",
+      "text": "Baal-zebub may mean lord of the flies. Some scholars think it mocks a title such as Baal-zebul, Baal the prince; the old Jewish Encyclopedia (1906) doubted that change.",
       "certainty": "debated",
-      "refs": ["2Kgs 1:2"],
       "sources": ["wikipedia-beelzebub", "je-baal-zebub"],
       "section": "later",
       "positions": [
@@ -77,6 +76,7 @@
     "places": ["samaria", "ekron", "moab", "ezion-geber"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -154,7 +154,7 @@
       },
       "later": {
         "kind": "did-you-know",
-        "text": "Baal-zebub, the god Ahaziah asked about his injury, may mean “lord of the flies.” Many scholars think the name mocks the god, and it lives on in the Gospels as Beelzebul.[^wikipedia-beelzebub][^je-baal-zebub]"
+        "text": "Baal-zebub, the god Ahaziah asked about his injury, may mean “lord of the flies.” Some scholars think the name was bent from Baal-zebul to mock the god, though the 1906 Jewish Encyclopedia kept the simple reading “Baal of flies” and doubted that change. The name lives on in the Gospels as Beelzebul.[^wikipedia-beelzebub][^je-baal-zebub]"
       }
     }
   }

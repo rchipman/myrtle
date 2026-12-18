@@ -25,9 +25,14 @@
       "refs": ["1Sam 15:32-33"]
     },
     {
-      "text": "Agag may have been a title for the kings of Amalek, as Pharaoh was for Egypt. Haman in Esther is called an Agagite.",
+      "text": "Agag may have been a recurring name or title for Amalekite chiefs, as Pharaoh was for Egypt. Haman in Esther is called an Agagite.",
       "certainty": "speculative",
-      "sources": ["wikipedia-agag", "wikipedia-amalek"]
+      "sources": ["wikipedia-agag", "wikipedia-amalek", "ej-agag"]
+    },
+    {
+      "text": "The Encyclopaedia Judaica notes that Balaam’s oracle says Israel’s king “will be greater than Agag” (Numbers 24:7), and suggests that calling Haman an Agagite may be a nickname linking him to Amalek.",
+      "certainty": "speculative",
+      "sources": ["ej-agag"]
     }
   ],
   "tags": {
@@ -35,5 +40,6 @@
     "people": ["saul", "samuel"],
     "places": ["gilgal"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -13,7 +13,7 @@
   "aliases": ["Azariah"],
   "placeholder": "young-man",
   "standInTake": "placeholder-young-man",
-  "summary": "The Babylonian name of Azariah, one of Daniel's three friends from Judah. He refused to bow to the king's golden statue and walked unharmed in the furnace.",
+  "summary": "Babylonian name of Azariah, one of Daniel’s three friends. He refused to worship the king’s golden statue and came out of the furnace unharmed.",
   "claims": [
     {
       "text": "Azariah was one of the young men of Judah taken to Babylon, and the chief official named him Abednego.",
@@ -34,6 +34,11 @@
       "text": "Thrown into the blazing furnace, they came out unharmed, and the king saw a fourth figure walking with them.",
       "certainty": "scripture",
       "refs": ["Dan 3:25-26"]
+    },
+    {
+      "text": "Azariah is a Hebrew name, “the Lord helped.” Abednego may be a variant of Abed-Nebo, “servant of Nabu,” a Babylonian god; there is no certain explanation for Shadrach or Meshach.",
+      "certainty": "speculative",
+      "sources": ["ej-shadrach"]
     }
   ],
   "tags": {
@@ -41,5 +46,6 @@
     "people": ["daniel", "nebuchadnezzar", "shadrach", "meshach"],
     "places": ["babylon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

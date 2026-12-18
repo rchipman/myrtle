@@ -17,7 +17,14 @@
     {
       "text": "Ahithophel the Gilonite, David's counselor, joined Absalom's conspiracy.",
       "certainty": "scripture",
-      "refs": ["2Sam 15:12"]
+      "refs": ["2Sam 15:12"],
+      "sources": ["ahithophel-cambridge-2-samuel-15"]
+    },
+    {
+      "text": "His town Giloh lay in the hill country of Judah, south or southwest of Hebron, according to the old Cambridge Bible commentary.",
+      "certainty": "consensus",
+      "refs": ["Josh 15:51"],
+      "sources": ["ahithophel-cambridge-2-samuel-15"]
     },
     {
       "text": "David prayed that the LORD would turn Ahithophel's counsel into foolishness.",
@@ -25,19 +32,44 @@
       "refs": ["2Sam 15:31"]
     },
     {
-      "text": "His advice was regarded like the word of God by both David and Absalom.",
+      "text": "His advice was regarded like the word of God by both David and Absalom. The old Cambridge Bible commentary reads this as asking God by the Urim and Thummim.",
       "certainty": "scripture",
-      "refs": ["2Sam 16:23"]
+      "refs": ["2Sam 16:23"],
+      "sources": ["ahithophel-cambridge-2-samuel-16"]
+    },
+    {
+      "text": "The LORD had ordained to defeat Ahithophel's good advice, so that Absalom chose Hushai's plan instead.",
+      "certainty": "scripture",
+      "refs": ["2Sam 17:14"]
     },
     {
       "text": "When his advice was not followed, he went home, put his affairs in order and hanged himself.",
       "certainty": "scripture",
       "refs": ["2Sam 17:23"]
+    },
+    {
+      "text": "Why did Ahithophel end his life?",
+      "certainty": "debated",
+      "refs": ["2Sam 17:23"],
+      "sources": ["ahithophel-ellicott-2-samuel-17"],
+      "positions": [
+        {
+          "text": "The text ties it to his advice being set aside; he went home, put his house in order and died.",
+          "label": "Wounded by rejection",
+          "sources": ["ahithophel-ellicott-2-samuel-17"]
+        },
+        {
+          "text": "Ellicott's Commentary, an old work, suggests he saw that Absalom's delay would doom the revolt and that he would face a traitor's death.",
+          "label": "He foresaw defeat",
+          "sources": ["ahithophel-ellicott-2-samuel-17"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["2Sam 15-17"],
     "people": ["absalom", "david", "hushai"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
