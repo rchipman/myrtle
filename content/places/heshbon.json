@@ -40,5 +40,91 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Heshbon was a city on the high plateau east of the Jordan, in what is now Jordan. The Bible remembers it as the royal city of Sihon, king of the Amorites, whom Israel defeated on the way to the plains of Moab (Numbers 21:21-26). It is usually placed at Tell Hesban, southwest of Amman, though digs there found little from Sihon's time, so some look for his Heshbon nearby.[^wikipedia-tell-hesban][^wikipedia-heshbon-expedition]"
+      ],
+      "today": [
+        "Tell Hesban is about 20 km southwest of Amman and 9 km north of Madaba, in Jordan.[^wikipedia-tell-hesban] The ruins are being made into an archaeological park, with paths, viewing platforms and signs for visitors.[^madabaplains-hisban-phase-iii]"
+      ],
+      "setting": [
+        "The town stood on one of the highest summits of the hills of Moab.[^wikipedia-tell-hesban] ISBE gives the two hills of the ruins heights of about 2,930 and 2,954 feet, about 16 miles east of the Jordan and across from Jericho.[^isbe-heshbon]",
+        "A spring in the valley below, ʿAin Hesban, runs into a series of pools. ISBE links these with “the pools of Heshbon” in the Song of Songs (Song 7:4). A large ruined reservoir lies east of the site.[^isbe-heshbon][^wikipedia-tell-hesban]"
+      ],
+      "rulers": [
+        "Numbers says Sihon had fought the former king of Moab and taken his land as far as the Arnon (Numbers 21:26). After Israel took it, Heshbon was listed in Reuben's land and on Gad's border, and given to the Merarite clan of Levites (Joshua 13:17, 26; 21:39).",
+        "Later prophets speak of Heshbon as a town of Moab (Isaiah 15:4; Jeremiah 48:2). Jeremiah 49:3 links it with the Ammonites.[^wikipedia-tell-hesban] Josephus says the Jewish king Alexander Jannaeus took it, and Herod the Great later held it and its district.[^isbe-heshbon]"
+      ],
+      "history": [
+        "The Romans called the town Esbus. In Byzantine times it was a notable town of the province of Arabia and the seat of a bishop. A bishop of Esbus, Gennadius, is listed at the Council of Nicaea, and another, Zosys, signed at Ephesus in AD 431.[^wikipedia-tell-hesban]",
+        "Excavators say the town was abandoned after the 800s or 900s AD and settled again in the 1300s. Under the Mamluk sultans it was a centre of government for about fifty years, from AD 1308 to 1356, probably as capital of the Balqa district.[^bonn-tall-hisban]"
+      ],
+      "events": [
+        "Near the end of the wilderness years, Israel sent messengers asking to pass through Sihon's land on the King's Highway. Sihon refused and came out to fight at Jahaz. Israel defeated him and took his land from the Arnon to the Jabbok, including Heshbon and its villages (Numbers 21:21-25).",
+        "Deuteronomy, telling the same war, says Israel destroyed the people of every city, women and children included (Deuteronomy 2:34). The book frames this as the LORD's judgment, saying he hardened Sihon's spirit “that He might deliver him into your hand” (Deuteronomy 2:30).",
+        "Numbers 21:27-30 keeps an old poem: “Come to Heshbon, let it be rebuilt.” Ellicott reads it as remembering two wins: Sihon's over Moab, then Israel's over Sihon.[^ellicott-numbers-21] Later the tribes of Reuben and Gad asked for this cattle country, and the Reubenites rebuilt Heshbon (Numbers 32:1-5, 37)."
+      ],
+      "people": [
+        "Sihon, king of the Amorites, ruled from Heshbon (Numbers 21:26). Moses led the war against him (Deuteronomy 2:26-33). Centuries later the judge Jephthah pointed to it, telling the Ammonite king that Israel had lived in Heshbon for three hundred years (Judges 11:26)."
+      ],
+      "archaeology": [
+        "Andrews University dug at Tell Hesban in five seasons between 1968 and 1976, led first by Siegfried Horn and Roger Boraas and later by Lawrence Geraty. They found nineteen layers of settlement.[^wikipedia-heshbon-expedition] Work began again in 1996 under the Madaba Plains Project.[^wikipedia-tell-hesban]",
+        "Finds include a Hellenistic fortress with Hasmonean coins, two Byzantine churches with mosaic floors, and an Iron Age reservoir that was filled in by the end of that age.[^wikipedia-tell-hesban][^madabaplains-hisban-phase-iii] An Iron Age seal turned up while it was cleared.[^madabaplains-hisban-phase-iii]"
+      ]
+    },
+    "hover": {
+      "today": "Tell Hesban, near Madaba, Jordan",
+      "events": "Sihon's royal city taken by Israel"
+    },
+    "eras": {
+      "exodus": "Sihon's city falls to Israel",
+      "after-the-bible": "Roman Esbus; a bishop's seat"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~20 km",
+          "label": "Tell Hesban from Amman",
+          "source": "wikipedia-tell-hesban"
+        },
+        {
+          "value": "9 km",
+          "label": "north of Madaba",
+          "source": "wikipedia-tell-hesban"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1968",
+          "label": "Heshbon Expedition begins",
+          "source": "wikipedia-heshbon-expedition"
+        },
+        {
+          "value": "19",
+          "label": "layers of settlement found",
+          "source": "wikipedia-heshbon-expedition"
+        }
+      ],
+      "short": [
+        {
+          "value": "38",
+          "label": "times the Old Testament names Heshbon",
+          "source": "wikipedia-heshbon-expedition"
+        }
+      ]
+    },
+    "callouts": {
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Was Tell Hesban Sihon's Heshbon? The dig found no clear trace of Sihon there, and William Dever says the town was founded only in a later part of the Iron Age. Øystein LaBianca and Bethany Walker answer that earlier remains were there but were moved about by later building. Some scholars look for Sihon's Heshbon at another site nearby.[^wikipedia-tell-hesban][^wikipedia-heshbon-expedition]"
+      },
+      "setting": {
+        "kind": "did-you-know",
+        "text": "The Song of Songs uses Heshbon in a love poem: “your eyes are like the pools of Heshbon by the gate of Bath-rabbim” (Song 7:4). ISBE describes a chain of pools in the valley below the town, fed by its spring.[^isbe-heshbon]"
+      }
+    }
+  }
 }

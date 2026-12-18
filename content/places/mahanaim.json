@@ -45,5 +45,82 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Mahanaim was a town east of the Jordan River, near the Jabbok River in Gilead.[^wikipedia-mahanaim][^biblehub-topical-mahanaim] Its Hebrew name means “two camps.”[^wikipedia-mahanaim] Jacob named it when the angels of God met him there (Genesis 32:1-2). Later Saul's son Ish-bosheth reigned from it, and David took refuge in it when his son Absalom rebelled (2 Samuel 2:8; 17:24). Its exact site is not known."
+      ],
+      "today": [
+        "No ruin is certainly Mahanaim. The site most often proposed is Tulul adh-Dhahab, twin hills on the Zarqa River, the biblical Jabbok, in Jerash Governorate, Jordan.[^wikipedia-tulul-adh-dhahab] Since 1970 most scholars have placed Mahanaim there.[^wikipedia-tulul-adh-dhahab] Some narrow it to the larger western hill, Tell edh-Dhahab el-Gharbi.[^wikipedia-mahanaim][^biblehub-topical-mahanaim]"
+      ],
+      "setting": [
+        "The proposed site is two hills that rise about 120 m above the riverbed and force the Zarqa into a winding loop around them. Until the Romans built a road near Zarqa, the hills blocked the way east along the river, which made the spot important.[^wikipedia-tulul-adh-dhahab] Deir Alla, often taken as biblical Succoth, lies about 6.5 km to the west.[^wikipedia-tulul-adh-dhahab]"
+      ],
+      "rulers": [
+        "Joshua uses Mahanaim as a marker for both the land of Gad and the land of the half tribe of Manasseh (Joshua 13:26, 30). It was one of the towns that Gad gave to the Levites (Joshua 21:38).",
+        "After Saul died, his army commander Abner “took Saul’s son Ish-bosheth, moved him to Mahanaim,” and made him king over Israel, while Judah followed David (2 Samuel 2:8-10). Under Solomon, Ahinadab son of Iddo was the governor at Mahanaim, one of twelve who supplied food for the king's household (1 Kings 4:7, 14)."
+      ],
+      "history": [
+        "The site has long been argued over. Writing in the ISBE, W. Ewing lists proposals by Conder near es-Salt, by Merrill at Khirbet Saleikhat, by Buhl at Michneh, and by Cheyne at ʿAjlun, and concludes that the site “remains in doubt.”[^biblehub-topical-mahanaim]",
+        "Until 1970, scholars mostly took Tulul adh-Dhahab for Penuel, where Jacob wrestled. After that most placed Mahanaim there instead.[^wikipedia-tulul-adh-dhahab] An Egyptian list records a place read as Maʿhanemaʿ. Gaston Maspero and others took it for Mahanaim, among the towns plundered by the Egyptian king Shishak.[^wikipedia-mahanaim]"
+      ],
+      "events": [
+        "After Jacob parted from Laban, “the angels of God met him.” Jacob said, “This is the camp of God,” and named the place Mahanaim (Genesis 32:1-2). Then, afraid of his brother Esau, he “divided his people into two camps” (Genesis 32:7).",
+        "Ish-bosheth reigned two years (2 Samuel 2:10). Abner set out from Mahanaim to fight David's men at Gibeon. He was beaten, and marched back to Mahanaim through the night (2 Samuel 2:12, 17, 29).",
+        "Years later, when Absalom seized the throne, “David went to Mahanaim” (2 Samuel 17:24). Friends brought beds, food and supplies, because the people were “hungry, exhausted, and thirsty in the wilderness” (2 Samuel 17:27-29). David waited by the city gate for news of the battle, and wept when he heard that Absalom was dead (2 Samuel 18:24-33)."
+      ],
+      "people": [
+        "Three men met David at Mahanaim: Shobi son of Nahash from the Ammonite city of Rabbah, Machir son of Ammiel from Lo-debar, and Barzillai the Gileadite from Rogelim (2 Samuel 17:27). Barzillai was eighty and very wealthy, and “he had provided for the king while he stayed in Mahanaim” (2 Samuel 19:32).",
+        "Shimei son of Gera cursed David “on the day I went to Mahanaim,” as David recalled at the end of his life (1 Kings 2:8)."
+      ],
+      "archaeology": [
+        "If Mahanaim is Tulul adh-Dhahab, digs there tell its story. Thomas Pola of the University of Dortmund has dug the western hill each year since 2005, with the Jordanian Department of Antiquities.[^wikipedia-tulul-adh-dhahab] Radiocarbon dates put the first settlement at about 1300 to 970 BC, and carved stones may come from a shrine of the Iron Age.[^wikipedia-tulul-adh-dhahab]",
+        "On the top stood a palace of about 30 by 30 m with two courtyards, from late Hellenistic (late Greek) times or the early years of Herod the Great. It burned, probably some time after about 50 to 25 BC.[^wikipedia-tulul-adh-dhahab]"
+      ]
+    },
+    "hover": {
+      "today": "Site unsure; Tulul adh-Dhahab?",
+      "events": "Jacob's angels; David's refuge"
+    },
+    "eras": {
+      "patriarchs": "Jacob meets the angels of God",
+      "kingdom": "Ish-bosheth's seat; David's refuge",
+      "after-the-bible": "Sought at Tulul adh-Dhahab, Jordan"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~120 m",
+          "label": "hills above the Zarqa riverbed",
+          "source": "wikipedia-tulul-adh-dhahab"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "2 years",
+          "label": "Ish-bosheth's reign (2 Samuel 2:10)",
+          "source": "bsb-berean-standard-bible"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "~1300–970 BC",
+          "label": "first settlement on the western hill",
+          "source": "wikipedia-tulul-adh-dhahab"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "in-dispute",
+        "text": "Where was Mahanaim? Older writers proposed several spots, and the ISBE left it in doubt. Today most scholars favour Tulul adh-Dhahab. Israel Finkelstein reads its two hills as two towns, the western Mahanaim and the eastern Penuel.[^biblehub-topical-mahanaim][^wikipedia-tulul-adh-dhahab]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "The Hebrew name is a dual, “two camps,” and the proposed site is a pair of hills facing each other across a bend in the river. Scholars who place Mahanaim there point to that fit.[^wikipedia-tulul-adh-dhahab]"
+      }
+    }
+  }
 }

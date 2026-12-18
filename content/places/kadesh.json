@@ -45,5 +45,89 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Kadesh, also called Kadesh-barnea, was an oasis on the far southern edge of Canaan where Israel camped during its years in the wilderness. The spies came back to it (Numbers 13:26), Miriam died there (Numbers 20:1), and Moses struck the rock at the waters of Meribah (Numbers 20:11-13). Most modern scholars place it at the spring of Ain el-Qudeirat in northern Sinai, though a few think the Bible speaks of two places called Kadesh.[^wikipedia-kadesh-biblical]"
+      ],
+      "today": [
+        "Ain el-Qudeirat lies in Egypt's North Sinai Governorate.[^wikipedia-kadesh-biblical] It is one of four springs in the area, which run from Ain Qedeis in the east to el-Muweilah in the west, about 50 miles southwest of Beersheba. The Encyclopedia of the Bible calls Ain el-Qudeirat the largest spring between Suez and Beersheba.[^eob-kadesh-barnea]",
+        "Across the border, an Israeli village in the Negev, Nitzanei Sinai, is also known as Kadesh Barnea.[^wikipedia-kadesh-biblical]"
+      ],
+      "setting": [
+        "The name comes from the Hebrew root for “holy.”[^wikipedia-kadesh-biblical] Genesis gives an older name, En-mishpat (Genesis 14:7), which the Encyclopedia of the Bible renders “spring of judgment.”[^eob-kadesh-barnea]",
+        "Deuteronomy puts Kadesh-barnea an eleven-day journey from Horeb by way of Mount Seir (Deuteronomy 1:2). Numbers places it in the Wilderness of Paran (Numbers 13:26) and in the Wilderness of Zin (Numbers 20:1). Moses described it to the king of Edom as “a city on the edge of your territory” (Numbers 20:16). Later the southern border of the land was drawn south of it (Numbers 34:4)."
+      ],
+      "history": [
+        "Kadesh is named long before Moses. The well where Hagar met the angel lay “between Kadesh and Bered” (Genesis 16:14), and Abraham settled for a time “between Kadesh and Shur” (Genesis 20:1). After the conquest, Joshua's campaign is said to reach “from Kadesh-barnea to Gaza” (Joshua 10:41).",
+        "Finding the place took a long time. By the 1880s as many as eighteen sites had been proposed.[^wikipedia-kadesh-biblical] Henry Clay Trumbull's book Kadesh-Barnea argued for the small spring of Ain Qedeis, which keeps the old name.[^cambridge-bible-numbers-20][^eob-kadesh-barnea] Since about 1905 most scholars have preferred the larger spring of Ain el-Qudeirat nearby.[^wikipedia-kadesh-biblical]"
+      ],
+      "events": [
+        "Moses sent twelve spies from the Wilderness of Paran, and after forty days they came back “at Kadesh” with fruit from the land (Numbers 13:3, 13:25-26). Caleb urged the people to go up, but the other men said, “We cannot go up against the people” (Numbers 13:30-31). Only Joshua and Caleb stood against that report (Numbers 14:6).",
+        "The people wept and grumbled, and the LORD said they would bear their guilt forty years, “a year for each day” of spying (Numbers 14:1-2, 14:34). Deuteronomy looks back: “you stayed in Kadesh for a long time—a very long time” (Deuteronomy 1:46). It counts thirty-eight years from Kadesh-barnea to the Brook of Zered (Deuteronomy 2:14).",
+        "Numbers then tells of Israel at Kadesh again “in the first month,” when Miriam died and was buried (Numbers 20:1). It does not say which year. The Cambridge commentary places this near the end of the forty years, since Aaron died soon after, in the fortieth year (Numbers 33:38).[^cambridge-bible-numbers-20]",
+        "There was no water, and the people quarreled with Moses (Numbers 20:2-5). The LORD told Moses and Aaron to speak to the rock (Numbers 20:8). Instead Moses said, “Listen now, you rebels, must we bring you water out of this rock?” and struck it twice (Numbers 20:10-11). Water gushed out, but the LORD said the two brothers would not lead the people into the land (Numbers 20:12).",
+        "“These were the waters of Meribah,” the text says (Numbers 20:13). The name means “strife” or “quarrel.”[^cambridge-bible-numbers-20] From Kadesh Moses asked the king of Edom to let Israel pass along the King's Highway. Edom refused and came out with a large army, so Israel turned away and went on to Mount Hor (Numbers 20:14-22)."
+      ],
+      "people": [
+        "Moses, Aaron and their sister Miriam all appear here; Miriam died and was buried at Kadesh (Numbers 20:1). Caleb later reminded Joshua that he was forty years old when Moses sent him “from Kadesh-barnea to spy out the land” (Joshua 14:7).",
+        "Joshua son of Nun was the other spy who tore his clothes at the bad report and told the people not to be afraid, for “the LORD is with us” (Numbers 14:6-9)."
+      ],
+      "archaeology": [
+        "Leonard Woolley and T. E. Lawrence surveyed Ain el-Qudeirat for the Palestine Exploration Fund in 1914 and found a fortress on the mound. Moshe Dothan dug soundings in 1956, and Rudolph Cohen led the first large excavation from 1976 to 1982.[^wikipedia-kadesh-biblical]",
+        "Cohen found a series of forts. The oldest, a small oval building, dates to about the 900s BC; later forts came in the 700s BC, and the last was destroyed about 600 BC.[^wikipedia-kadesh-biblical] The main fort had casemate walls, about 60 by 41 m, with eight towers.[^eob-kadesh-barnea] Two Hebrew ostraca, inscribed pottery pieces, point to Israelite occupation.[^wikipedia-kadesh-biblical]",
+        "No permanent buildings from the time of the Exodus have been found at any of the four springs.[^eob-kadesh-barnea] Earlier studies found nothing from the Late Bronze Age at the mound, but newer work suggests people were there from at least the 1100s BC.[^wikipedia-kadesh-biblical]"
+      ]
+    },
+    "hover": {
+      "today": "Likely Ain el-Qudeirat, North Sinai",
+      "events": "Spies, Meribah, Miriam's death"
+    },
+    "eras": {
+      "patriarchs": "Abraham settles near Kadesh",
+      "exodus": "Israel's long camp; Meribah",
+      "divided-kingdom": "Forts guard the oasis",
+      "after-the-bible": "Sought at Ain el-Qudeirat, Sinai"
+    },
+    "stats": {
+      "history": [
+        {
+          "value": "18",
+          "label": "sites proposed by the 1880s",
+          "source": "wikipedia-kadesh-biblical"
+        }
+      ],
+      "today": [
+        {
+          "value": "~50 miles",
+          "label": "southwest of Beersheba",
+          "source": "eob-kadesh-barnea"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "60 × 41 m",
+          "label": "main fort, with eight towers",
+          "source": "eob-kadesh-barnea"
+        },
+        {
+          "value": "1976–1982",
+          "label": "Rudolph Cohen's excavation",
+          "source": "wikipedia-kadesh-biblical"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "in-dispute",
+        "text": "One Kadesh or two? Numbers puts Kadesh in both the Wilderness of Paran and the Wilderness of Zin. Josephus linked Miriam's burial with Petra, and Eusebius identified Kadesh-barnea with Petra too. Medieval Jewish scholars such as Ibn Ezra and Nahmanides proposed two sites, and a minority of modern writers agree. Most scholars treat it as one place.[^wikipedia-kadesh-biblical]"
+      },
+      "events": {
+        "kind": "in-dispute",
+        "text": "What exactly was Moses' sin? The Cambridge commentary says the text does not define it clearly. Was it his anger, striking the rock twice, or striking it when told to speak? The LORD calls it not trusting Him to show His holiness (Numbers 20:12).[^cambridge-bible-numbers-20]"
+      }
+    }
+  }
 }

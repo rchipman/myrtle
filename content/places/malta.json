@@ -33,5 +33,90 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Malta is an island in the Mediterranean, about 80 km from southern Italy.[^wikipedia-malta] The ship taking Paul to Italy as a prisoner was wrecked there after two weeks adrift in a storm (Acts 27:1, 27, 41; 28:1). The islanders were kind, Paul healed the sick, and the travellers stayed three months before sailing on (Acts 28:2-11). Tradition places the wreck near St Paul's Islands, in about AD 60.[^wikipedia-christianity-in-malta]"
+      ],
+      "today": [
+        "Malta is now an island republic. It became independent from Britain in 1964 and joined the European Union in 2004. Its capital is Valletta, and its official languages are Maltese and English.[^wikipedia-malta]",
+        "The town of St Paul's Bay, San Pawl il-Baħar in Maltese, on the northeast coast takes its name from the shipwreck.[^wikipedia-st-pauls-bay] Paul is honoured as Malta's patron saint.[^wikipedia-christianity-in-malta]"
+      ],
+      "setting": [
+        "The country covers 316 square km and lies across the Malta Channel, about 80 km from southern Italy.[^wikipedia-malta] Its Greek name, Melitē, is usually read as “place of honey.” Some scholars instead trace it to a Phoenician word for “haven.”[^wikipedia-malta]",
+        "Its chief town, Melite, stood on a plateau in the west of the island, where Mdina and Rabat are now.[^wikipedia-melite-ancient-city]"
+      ],
+      "rulers": [
+        "Phoenician traders settled the islands about 1000 BC, and Carthage later ruled them.[^wikipedia-malta] In 218 BC a Roman consul sailed over from Sicily and the Carthaginian commander gave up the island with little fight.[^wikipedia-melite-ancient-city]",
+        "In Paul's day Malta belonged to the Roman province of Sicily. Acts calls Publius “the chief official of the island” (Acts 28:7). The Cambridge commentary notes that inscriptions show this Greek title, protos (“first man”), was the official title of Malta's governor, and thinks Publius was probably the deputy of the governor of Sicily.[^cambridge-acts-28]"
+      ],
+      "history": [
+        "Tradition says Publius became the first bishop of Malta and was later moved to Athens.[^wikipedia-saint-publius] He is said to have died as a martyr around AD 125, though sources give several dates.[^wikipedia-saint-publius] Tradition also holds that Mdina's cathedral stands where his house once stood.[^wikipedia-melite-ancient-city]",
+        "Since 1844 a statue of Paul has stood on St Paul's Island, a small islet about 100 m off the coast of Mellieħa, near St Paul's Bay.[^wikipedia-st-pauls-island]"
+      ],
+      "events": [
+        "On the fourteenth night of the storm the sailors sensed land and dropped four anchors. At daybreak they made for a bay with a sandy beach, but the ship struck a sandbar and the waves broke up the stern (Acts 27:27-41). The soldiers planned to kill the prisoners so none could escape. The centurion stopped them to save Paul, and all 276 people reached land (Acts 27:37, 42-44).",
+        "“Once we were safely ashore, we learned that the island was called Malta” (Acts 28:1). The islanders lit a fire in the rain and cold. A viper fastened on Paul's hand. They took him for a murderer, then, when he was unharmed, “said he was a god” (Acts 28:2-6).",
+        "Publius welcomed them for three days. Paul prayed for his father, who had fever and dysentery, and healed him, and then “the rest of the sick on the island came and were cured as well” (Acts 28:7-9). After three months they sailed on in an Alexandrian ship with “the Twin Brothers as a figurehead” (Acts 28:11)."
+      ],
+      "people": [
+        "Paul was a prisoner in the care of Julius, a centurion of the Imperial Regiment. Aristarchus of Thessalonica sailed with him, and so did the writer of Acts, who says “we” (Acts 27:1-2). Publius is the only islander Acts names (Acts 28:7).",
+        "The Twin Brothers on the ship's figurehead were Castor and Pollux, gods believed to protect sailors.[^cambridge-acts-28]"
+      ],
+      "stood": [
+        "The best-kept building of Roman Melite is the Domus Romana. It is a townhouse from the first century BC, with fine mosaics and statues, and it is now a museum.[^wikipedia-melite-ancient-city] Rabat, just outside the old walls, has many catacombs and old tombs. Some of the catacombs belonged to a Jewish community.[^wikipedia-melite-ancient-city]"
+      ],
+      "archaeology": [
+        "Four Roman anchors from the traditional wreck site are kept at the Malta Maritime Museum in Birgu.[^wikipedia-acts-27] Divers have found more off Qawra Point, outside Salina Bay. One is the largest Roman lead anchor stock known. Another bears the Egyptian gods Isis and Sarapis.[^wikipedia-st-pauls-island]"
+      ]
+    },
+    "hover": {
+      "today": "Republic of Malta; St Paul's Bay",
+      "events": "Paul shipwrecked; the viper"
+    },
+    "eras": {
+      "early-church": "Paul shipwrecked; three months",
+      "after-the-bible": "Publius, first bishop, by tradition"
+    },
+    "stats": {
+      "events": [
+        {
+          "value": "276",
+          "label": "people on board, all saved",
+          "source": "bsb-berean-standard-bible"
+        },
+        {
+          "value": "3 months",
+          "label": "stay on the island",
+          "source": "bsb-berean-standard-bible"
+        }
+      ],
+      "setting": [
+        {
+          "value": "316 km²",
+          "label": "area of the country",
+          "source": "wikipedia-malta"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "218 BC",
+          "label": "Rome takes the island",
+          "source": "wikipedia-melite-ancient-city"
+        }
+      ]
+    },
+    "callouts": {
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Where did the ship run aground? Tradition says St Paul's Bay, and the soundings and landmarks in Acts are said to fit it. Others argue for Salina Bay, where Roman anchors lie, or St Thomas Bay in the southeast. Some, from Constantine Porphyrogenitus on, put Melite at Meleda (Mljet) in the Adriatic, which the Cambridge commentary rejects.[^wikipedia-acts-27][^wikipedia-st-pauls-island][^cambridge-acts-28]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Malta has no vipers today, and some have used that against the story. The Cambridge commentary answers that farming and a change of climate have wiped out deadly snakes in other places too. It cites Farrar, who said vipers have also gone from the Scottish island of Arran.[^cambridge-acts-28]"
+      }
+    }
+  }
 }

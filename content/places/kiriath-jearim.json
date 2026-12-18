@@ -45,5 +45,94 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Kiriath-jearim, “city of forests,” was a hill town west of Jerusalem on the border between Judah and Benjamin.[^biblehub-topical-kiriath-jearim] When the Philistines sent back the captured ark, it was brought here to the house of Abinadab and stayed for “a long time … twenty years in all” (1 Samuel 7:1-2). David later carried it up to Jerusalem (1 Chronicles 13:5-6). The town is usually placed on the hill of Deir el-Azar, above Abu Ghosh.[^wikipedia-kiriath-jearim]"
+      ],
+      "today": [
+        "Deir el-Azar rises over the village of Abu Ghosh, about 10 km west of Jerusalem on the highway to Tel Aviv. The village lies between 610 and 720 m above sea level.[^wikipedia-abu-ghosh]",
+        "On the hilltop stands the Church of Our Lady of the Ark of the Covenant, built in 1924 and marked by a statue of Mary holding the infant Jesus on its roof. It is said to stand where Abinadab's house stood, on the site of a Byzantine church of the 400s AD whose mosaic floor survives.[^wikipedia-abu-ghosh]"
+      ],
+      "setting": [
+        "The town went by several names: Baalah (Joshua 15:9), Kiriath-baal (Joshua 15:60) and Baale of Judah (2 Samuel 6:2). These may point to earlier worship of Baal. Israel Finkelstein and Thomas Römer suggest instead that Israel's God may once have been called Baal, before that title took on a bad sense.[^wikipedia-kiriath-jearim]",
+        "A psalm remembers the ark being found “in the fields of Jaar” (Psalm 132:6). Jaar, “forest,” is the singular of the jearim in the town's name.[^cambridge-bible-1-samuel-7] Eusebius placed the town about nine Roman miles from Jerusalem.[^wikipedia-kiriath-jearim]"
+      ],
+      "history": [
+        "Kiriath-jearim was one of four towns of the Gibeonites, who won a peace treaty from Joshua by pretending to come from a distant land (Joshua 9:6, 9:15-17). It marked the line between Judah and Benjamin (Joshua 15:9; 18:14). The tribe of Dan camped there on its way north, and the place “west of Kiriath-jearim” was called Mahaneh-dan (Judges 18:12).",
+        "Uriah son of Shemaiah, a prophet from Kiriath-jearim, warned Jerusalem as Jeremiah did. He fled to Egypt, but King Jehoiakim had him brought back and killed (Jeremiah 26:20-23). After the exile, 743 men of Kiriath-jearim, Chephirah and Beeroth came home (Ezra 2:25; Nehemiah 7:29).",
+        "In the 1st century AD, Rome's Tenth Legion turned the flat hilltop into a camp.[^wikipedia-abu-ghosh] The Crusaders believed the village below was Emmaus from Luke's Gospel, and the Hospitallers built a church there around 1140, before later Crusaders moved Emmaus elsewhere.[^wikipedia-abu-ghosh]"
+      ],
+      "events": [
+        "The Philistines had captured the ark and then sent it back to Beth-shemesh. When God struck down seventy men there for looking inside it, the town sent word to Kiriath-jearim: “The Philistines have returned the ark of the LORD. Come down and take it up with you” (1 Samuel 6:19-21).",
+        "“Then the men of Kiriath-jearim came for the ark of the LORD and took it into Abinadab's house on the hill” (1 Samuel 7:1). They set apart his son Eleazar to guard it. The Cambridge commentary takes “the hill” as a rise in or near the town, and thinks Abinadab was probably a Levite, as Josephus says.[^cambridge-bible-1-samuel-7]",
+        "Years later David gathered all Israel to bring the ark from Kiriath-jearim (1 Chronicles 13:5-6). They set it on a new cart from Abinadab's house, with his sons Uzzah and Ahio guiding it (2 Samuel 6:3). When the oxen stumbled, Uzzah took hold of the ark, and God struck him down (2 Samuel 6:6-7)."
+      ],
+      "people": [
+        "Abinadab kept the ark in his house, and his son Eleazar guarded it (1 Samuel 7:1). His sons Uzzah and Ahio later guided the cart that carried it away (2 Samuel 6:3).",
+        "Chronicles calls Shobal, of the family of Caleb, “the father of Kiriath-jearim” (1 Chronicles 2:50), which may mean he founded it.[^wikipedia-kiriath-jearim] The prophet Uriah son of Shemaiah came from the town (Jeremiah 26:20)."
+      ],
+      "archaeology": [
+        "Kiriath-jearim was the only major biblical site in ancient Judah never dug before 2017.[^wikipedia-kiriath-jearim] That year Israel Finkelstein of Tel Aviv University, with Christophe Nicolle and Thomas Römer of the Collège de France, began work on Deir el-Azar.[^wikipedia-abu-ghosh]",
+        "They found a stone platform about 110 by 150 m on the summit, held up by retaining walls 3 m thick and 6 to 7 m high. It dates to the first half of the 700s BC.[^wikipedia-abu-ghosh] Finkelstein credits it to Jeroboam II, king of the northern kingdom of Israel, and suggests it may have held a temple for the ark. That is his proposal, not a settled finding.[^wikipedia-abu-ghosh]",
+        "The hilltop was rebuilt between about 700 and 586 BC, and again in late Hellenistic times, perhaps by the Seleucid general Bacchides. The team also found remains of a Byzantine basilica, perhaps of the 400s AD.[^wikipedia-abu-ghosh]"
+      ]
+    },
+    "hover": {
+      "today": "Deir el-Azar, Abu Ghosh, Israel",
+      "events": "The ark waits twenty years here"
+    },
+    "eras": {
+      "conquest-judges": "Gibeonite town; Danites camp here",
+      "kingdom": "The ark in Abinadab's house",
+      "divided-kingdom": "Hometown of the prophet Uriah",
+      "return": "Its people come home from exile",
+      "after-the-bible": "Deir el-Azar above Abu Ghosh"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~10 km",
+          "label": "west of Jerusalem",
+          "source": "wikipedia-abu-ghosh"
+        },
+        {
+          "value": "1924",
+          "label": "Church of the Ark built",
+          "source": "wikipedia-abu-ghosh"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "110 × 150 m",
+          "label": "hilltop platform",
+          "source": "wikipedia-abu-ghosh"
+        },
+        {
+          "value": "3 m",
+          "label": "thickness of its retaining walls",
+          "source": "wikipedia-abu-ghosh"
+        }
+      ],
+      "history": [
+        {
+          "value": "743",
+          "label": "men of three towns home from exile",
+          "source": "biblehub-topical-kiriath-jearim"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "How long did the ark stay? First Samuel 7:2 says twenty years, but the ark stayed on until David came for it (2 Samuel 6:2-3). The Cambridge commentary reads the twenty years as the time until Samuel called Israel back to the LORD, not the whole stay.[^cambridge-bible-1-samuel-7]"
+      },
+      "history": {
+        "kind": "in-dispute",
+        "text": "Where was it? Since Edward Robinson, most have placed Kiriath-jearim at Deir el-Azar near Abu Ghosh. Conder and Henderson argued for Khirbet ʿErma, about 6 km east of Beth-shemesh, and Easton's dictionary thought ʿErma better supported.[^wikipedia-kiriath-jearim][^biblehub-topical-kiriath-jearim]"
+      }
+    }
+  }
 }

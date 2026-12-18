@@ -40,5 +40,93 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Mount Ebal is the northern of the two mountains above Shechem, today's Nablus, with Mount Gerizim facing it across the valley.[^wikipedia-mount-ebal] Moses told Israel to proclaim the curse from Ebal and the blessing from Gerizim. He also told them to set up stones written with the law and build an altar on Ebal (Deuteronomy 11:29; 27:4-5). Joshua did so (Joshua 8:30-35). A stone structure found on its slope in 1980 has been argued over ever since.[^wikipedia-mount-ebal-site]"
+      ],
+      "today": [
+        "Ebal lies in the West Bank and forms the north side of the valley in which Nablus stands.[^wikipedia-mount-ebal] Its Arabic name is Jabal ʿAybāl.[^wikipedia-mount-ebal] The Iron Age site on its northeast spur is in ruins, and visits to it are restricted.[^wikipedia-mount-ebal-site]"
+      ],
+      "setting": [
+        "Ebal rises to 935 m above sea level, a little higher than Gerizim, and is mostly limestone.[^wikipedia-mount-ebal] Large caves, probably old quarries, mark its slopes, and there are tombs at its northern foot.[^wikipedia-mount-ebal] ISBE describes gardens and orchards on the lower slopes and rough, rocky terraces above.[^biblehub-topical-ebal]",
+        "The valley between Ebal and Gerizim is narrow. The American Tract Society's dictionary gives it as about 500 yards wide and three miles long.[^biblehub-topical-ebal] The old dictionaries differ on what the name means: “bare” in ISBE and Smith's, “stony” in Easton's.[^biblehub-topical-ebal]"
+      ],
+      "history": [
+        "Deuteronomy 27:4 is a well-known puzzle of the Hebrew text. The Masoretic text, which the BSB follows, puts the stones and altar on Ebal. The Samaritan Pentateuch, and a fragment found at Qumran, have Gerizim, the mountain the Samaritans hold holy.[^wikipedia-mount-ebal]",
+        "Some scholars think Gerizim is the older reading, and that Ebal came in later through quarrels with the Samaritans; a 2018 study argues this.[^wikipedia-mount-ebal] Ellicott, reading the Hebrew text, takes the altar standing on the mountain of the curse as a sign that the blessing comes through the one who bore the curse.[^ellicott-deuteronomy-27]",
+        "ISBE reports the ruins of a massive fortress on the summit and of a church on the mountain.[^biblehub-topical-ebal]"
+      ],
+      "events": [
+        "Moses set before Israel “a blessing and a curse” and told them to proclaim “the blessing on Mount Gerizim and the curse on Mount Ebal” once they entered the land (Deuteronomy 11:26-29).",
+        "In Deuteronomy 27, Moses commanded them to set up large stones on Ebal, coat them with plaster, and write on them all the words of the law. There they were to build an altar of uncut stones, with no iron tool, and offer burnt offerings and peace offerings (Deuteronomy 27:2-8). Six tribes were to stand on Ebal for the curse: Reuben, Gad, Asher, Zebulun, Dan and Naphtali (Deuteronomy 27:13).",
+        "Joshua built the altar on Ebal, wrote a copy of the law of Moses on the stones, and read aloud “all the words of the law—the blessings and the curses” (Joshua 8:30-34). Half the people stood in front of Gerizim and half in front of Ebal, with the ark between them, women, children and foreigners among them (Joshua 8:33-35). Ellicott ties this to the days just after Ai was taken.[^ellicott-deuteronomy-27]",
+        "The Bible names the mountain five times (Deuteronomy 11:29; 27:4, 13; Joshua 8:30, 33). Two men named Ebal appear in family lists (Genesis 36:23; 1 Chronicles 1:40)."
+      ],
+      "people": [
+        "Ellicott notes who stood on Ebal: Reuben, the firstborn who lost his birthright, with Zebulun and the four tribes descended from Jacob's servant wives Bilhah and Zilpah. He sees them as the tribes on the outer edges of Israel's land, to the east and north.[^ellicott-deuteronomy-27]"
+      ],
+      "archaeology": [
+        "In 1980 the archaeologist Adam Zertal found a large stone structure on Ebal's northeast spur, about 785 m up. The University of Haifa and the Israel Exploration Society dug it in eight seasons, from 1982 to 1989.[^wikipedia-mount-ebal-site] Its pottery dates to about 1220 to 1000 BC, and two Egyptian scarabs to the late 1200s BC.[^wikipedia-mount-ebal-site]",
+        "The first-phase building measured about 9 by 7 m, with no door and a sloping ramp. It was filled with stones, earth and ash, including a thick layer of burnt bone. The bones were of young bulls, goats and fallow deer, all animals Jewish law counts as clean.[^wikipedia-mount-ebal-site]",
+        "In 2019 a team led by Scott Stripling found a folded lead sheet about 2 cm across while wet-sifting soil from the site. In 2023 Gershon Galil and others published a reading of it as a curse naming the God of Israel, dated to about 1200 BC.[^wikipedia-mount-ebal-lead-object] In 2021 municipal workers took stones from one wall of the structure to pave a nearby road.[^wikipedia-mount-ebal-site]"
+      ]
+    },
+    "hover": {
+      "today": "North of Nablus, West Bank",
+      "events": "The mountain of the curse"
+    },
+    "eras": {
+      "exodus": "Moses names it the mount of curse",
+      "conquest-judges": "Joshua's altar and the law read",
+      "after-the-bible": "Zertal's dig; still debated"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "935 m",
+          "label": "highest point above sea level",
+          "source": "wikipedia-mount-ebal"
+        },
+        {
+          "value": "~500 yards",
+          "label": "valley width, per the ATS dictionary",
+          "source": "biblehub-topical-ebal"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1982–89",
+          "label": "eight seasons of digging",
+          "source": "wikipedia-mount-ebal-site"
+        },
+        {
+          "value": "9 × 7 m",
+          "label": "first-phase structure",
+          "source": "wikipedia-mount-ebal-site"
+        },
+        {
+          "value": "2 cm",
+          "label": "the folded lead object",
+          "source": "wikipedia-mount-ebal-lead-object"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Is Zertal's structure Joshua's altar? Zertal argued it was, pointing to its ramp and its ash-filled core, and Zvi Gal agrees. Many other archaeologists see an early Israelite place of worship, but not Joshua's altar. Israel Finkelstein thinks Joshua's account reflects a later time, and Aharon Kempinski read the building as a watchtower.[^wikipedia-mount-ebal-site]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Is the lead object a curse tablet? Galil read 48 letters on scans of the folded sheet. Christopher Rollston and Aren Maeir see no writing at all, only bumps and scratches. Amihai Mazar takes it for a fishing-net weight, and the lead matches a Greek mine worked much later than 1200 BC.[^wikipedia-mount-ebal-lead-object]"
+      },
+      "setting": {
+        "kind": "did-you-know",
+        "text": "Could the tribes on two mountains really hear the law read across the valley? ISBE says the acoustics have been tested more than once, and they support it.[^biblehub-topical-ebal]"
+      }
+    }
+  }
 }

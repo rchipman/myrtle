@@ -36,5 +36,75 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Marah was the first place Israel found water after crossing the sea, and the water was too bitter to drink. The people grumbled, and the LORD showed Moses a log that made the water sweet when he threw it in (Exodus 15:23-25). The name means “bitter.”[^wikipedia-marah-bible] Where Marah was is not known for sure. The spring most often named is ʿAin Hawarah, on the Sinai side of the Gulf of Suez.[^wikipedia-marah-bible][^ellicott-exodus-15]"
+      ],
+      "today": [
+        "No ruin or inscription marks Marah. Like Elim and the Desert of Shur, its place is uncertain, and much depends on where one puts Mount Sinai.[^wikipedia-marah-bible] The traditional site, ʿAin Hawarah, is a salty spring about 47 miles southeast of Suez, in Egypt's Sinai Peninsula.[^wikipedia-marah-bible]"
+      ],
+      "setting": [
+        "Exodus says Israel reached Marah through the Desert of Shur, and Numbers calls the same three days' march the Wilderness of Etham (Exodus 15:22; Numbers 33:8). Ellicott and the Pulpit Commentary treat these as two names for one stretch of desert east of the sea.[^ellicott-exodus-15][^pulpit-exodus-15] The Pulpit Commentary calls it almost wholly without water.[^pulpit-exodus-15]",
+        "Travellers agree that the springs at the south end of this desert are very bitter. Ellicott notes that ʿAin Hawarah has the most water of them, though it is not the bitterest.[^ellicott-exodus-15] From the springs of ʿAyun Musa, near the likely crossing, to ʿAin Hawarah is about 36 miles. At about twelve miles a day, that fits three days without water.[^ellicott-exodus-15][^pulpit-exodus-15]"
+      ],
+      "history": [
+        "Most older writers placed Marah at ʿAin Hawarah. The Pulpit Commentary calls this uncertain, because several springs nearby are bitter too, and one is even more bitter.[^pulpit-exodus-15] Some scholars, James Hoffmeier among them, point instead to Bir el-Mura, because its Arabic name sounds like the Hebrew one.[^wikipedia-marah-bible]",
+        "Jewish tradition gives Marah a place in the story of the law. The Talmud (Sanhedrin 56b) reads the “statute and ordinance” given there as three laws Israel received before Sinai: setting up courts of justice, honouring parents, and keeping the Sabbath.[^wikipedia-marah-bible]"
+      ],
+      "events": [
+        "Moses led Israel from the sea into the desert, for three days they found no water (Exodus 15:22). At Marah, “they could not drink the water there because it was bitter” (Exodus 15:23). The people grumbled against Moses, “What are we to drink?” (Exodus 15:24).",
+        "Moses cried out to the LORD, and the LORD showed him a log. When Moses threw it into the water, the water turned sweet (Exodus 15:25). There, the text says, the LORD gave them a statute and an ordinance and tested them. He promised to keep from them the diseases He had brought on Egypt if they listened to Him: “For I am the LORD who heals you” (Exodus 15:25-26).",
+        "From Marah they went on to Elim, where there were twelve springs and seventy palm trees (Exodus 15:27; Numbers 33:9). The Bible names Marah four times, all in these two passages (Exodus 15:23; Numbers 33:8-9)."
+      ]
+    },
+    "hover": {
+      "today": "Site unsure; ʿAin Hawarah?",
+      "events": "Bitter water made sweet"
+    },
+    "eras": {
+      "exodus": "Bitter water made sweet",
+      "after-the-bible": "Sought at ʿAin Hawarah, Sinai"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~47 miles",
+          "label": "ʿAin Hawarah southeast of Suez",
+          "source": "wikipedia-marah-bible"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~36 miles",
+          "label": "ʿAyun Musa to ʿAin Hawarah",
+          "source": "pulpit-exodus-15"
+        },
+        {
+          "value": "~12 miles",
+          "label": "a day's march on that route",
+          "source": "ellicott-exodus-15"
+        }
+      ],
+      "history": [
+        {
+          "value": "3",
+          "label": "laws the Talmud ties to Marah",
+          "source": "wikipedia-marah-bible"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "How did the log sweeten the water? Some early Church writers held that it had no natural power and stood for the cross. Ellicott thinks God used nature as far as it would go and then added His own power. The Pulpit Commentary suggests a plant with real cleansing power that has since died out.[^ellicott-exodus-15][^pulpit-exodus-15]"
+      },
+      "setting": {
+        "kind": "did-you-know",
+        "text": "The explorer Burckhardt guessed the berries of a thorny shrub that grows around ʿAin Hawarah. The Pulpit Commentary doubts it: Moses threw in wood, not berries, and the berries ripen in June, not April. Local Bedouin know no way to make that water drinkable.[^pulpit-exodus-15]"
+      }
+    }
+  }
 }

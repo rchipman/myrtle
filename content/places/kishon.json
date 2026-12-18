@@ -41,5 +41,73 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "The Kishon is a river in northern Israel. It drains the Jezreel Valley and flows west-northwest into Haifa Bay on the Mediterranean.[^wikipedia-kishon-river] The Bible names it six times.[^wikipedia-kishon-river] It is where Sisera's chariots were beaten in Deborah's day, and where Elijah killed the prophets of Baal after the contest on Mount Carmel (Judges 4:13; 1 Kings 18:40)."
+      ],
+      "today": [
+        "The river is about 70 km long and reaches the sea at Haifa.[^wikipedia-kishon-river] In Hebrew it is Nahal HaKishon. Its Arabic name, Nahr al-Muqattaʿ, is glossed by Wikipedia as “the intermittent river.”[^wikipedia-kishon-river]",
+        "For more than 40 years chemical plants beside the lower river poured mercury, other metals and other chemicals into it, and several government bodies have called it Israel's most polluted river.[^wikipedia-kishon-river] A cleanup costing NIS 220 million began in 2012, largely paid for by the firms that caused the pollution.[^wikipedia-kishon-river]"
+      ],
+      "setting": [
+        "The Kishon rises on the slopes of Mount Gilboa and drains about 1,100 square km, including much of the Jezreel Valley and parts of Mount Carmel.[^wikipedia-kishon-river] The ISBE adds a strong spring at Jenin and springs near Megiddo. Near the sea the river runs through a gorge at the northeast foot of Carmel and then through marsh.[^biblehub-topical-kishon]",
+        "In summer the upper river soon dries up, and its bed lies about 20 feet deep in the soft soil of the plain. Heavy winter rain can fill that trench fast and turn the plain to mud. The ISBE suggests this explains how Sisera's chariots came to grief.[^biblehub-topical-kishon] The traveller Van de Velde called it the most dangerous river in the land because of its quicksands.[^ellicott-judges-5]"
+      ],
+      "history": [
+        "After the First World War, Jewish immigrants were held in tent quarantine camps at the river's mouth, an area known for malaria, and many caught it. Under British rule the area became Haifa's industrial zone, with a power station, railway workshops and an oil refinery.[^wikipedia-kishon-river]",
+        "Veterans of Israel's naval commando unit, who trained in the polluted river and Haifa Bay, began to show high cancer rates. An inquiry finished in 2022 found that they had been exposed to high levels of toxic chemicals. Compensation was then offered to those who had trained there and fallen ill.[^wikipedia-kishon-river]"
+      ],
+      "events": [
+        "In the days of the judges, Israel was under Jabin, a king of Canaan who reigned in Hazor, and his commander Sisera (Judges 4:2). Deborah the prophetess passed on God's word to Barak (Judges 4:4-6): “I will draw out Sisera the commander of Jabin’s army, his chariots, and his troops to the River Kishon, and I will deliver him into your hand” (Judges 4:7).",
+        "Sisera brought “all nine hundred of his iron chariots” to the river (Judges 4:13). Barak came down from Mount Tabor with ten thousand men, and the LORD routed Sisera's army. Sisera left his chariot and ran away on foot (Judges 4:14-15).",
+        "Deborah's song looks back on the battle: “The River Kishon swept them away, the ancient river, the River Kishon” (Judges 5:21). Ellicott takes the stars that “fought against Sisera” in the verse before as a picture of the storms that won the battle.[^ellicott-judges-5]",
+        "Centuries later, after “the fire of the LORD fell” on Elijah's offering on Mount Carmel (1 Kings 18:38), Elijah had the prophets of Baal seized, “brought them down to the Kishon Valley and slaughtered them there” (1 Kings 18:40). A psalm later asks God to treat Israel's enemies “as to Sisera and Jabin at the River Kishon” (Psalm 83:9)."
+      ]
+    },
+    "hover": {
+      "today": "Flows into Haifa Bay, Israel",
+      "events": "Sisera's chariots swept away"
+    },
+    "eras": {
+      "conquest-judges": "Sisera's army swept away",
+      "divided-kingdom": "Elijah and the prophets of Baal",
+      "after-the-bible": "Haifa's industrial river"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "70 km",
+          "label": "length of the river",
+          "source": "wikipedia-kishon-river"
+        }
+      ],
+      "setting": [
+        {
+          "value": "1,100 km²",
+          "label": "area the river drains",
+          "source": "wikipedia-kishon-river"
+        }
+      ],
+      "events": [
+        {
+          "value": "6",
+          "label": "times the Bible names the Kishon",
+          "source": "wikipedia-kishon-river"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Why “the ancient river”? Easton lists three ideas: it had flowed for ages, the Targum calls it the torrent of old signs and wonders, or it recalls older Canaanite deeds in the region. Ellicott notes that no earlier fame of the Kishon is known. The ISBE calls the Hebrew phrase hard and cites G. A. Smith's “torrent of spates.”[^biblehub-topical-kishon][^ellicott-judges-5]"
+      },
+      "setting": {
+        "kind": "did-you-know",
+        "text": "In 1799, during the French campaign in the Holy Land, men fleeing a battle near Mount Tabor drowned in the swollen Kishon. Nineteenth-century writers compared it to Sisera's defeat.[^biblehub-topical-kishon][^ellicott-judges-5]"
+      }
+    }
+  }
 }

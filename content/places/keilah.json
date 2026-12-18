@@ -40,5 +40,92 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Keilah was a walled town of Judah in the Shephelah, the low hills between the Judean highlands and the Philistine plain (Joshua 15:44).[^eob-keilah] When Philistines raided its threshing floors, David drove them off and saved its people (1 Samuel 23:1-5). But when Saul came after him, the LORD told David the citizens would hand him over, so he and his men left (1 Samuel 23:12-13). The site is generally placed at Khirbet Qila, near Hebron.[^wikipedia-keilah]"
+      ],
+      "today": [
+        "The ruin is called Khirbet Qila. It lies next to the village of Qila, in the West Bank. That is about 11 km northwest of Hebron and 3 km west of Kharas.[^wikipedia-keilah] The Israel Antiquities Authority accepts this site.[^wikipedia-keilah] Easton's dictionary notes that some chose another place, Khuweilfeh, south of Beit Jibrin.[^biblehub-topical-keilah]"
+      ],
+      "setting": [
+        "Older dictionaries read the name as “citadel” or “fortress.”[^biblehub-topical-keilah] The International Standard Bible Encyclopedia puts the hill at about 1,575 feet above sea level, in the upper Wadi es-Sur, about 7 miles from Mareshah.[^biblehub-topical-keilah] The Cambridge commentary describes a steep hill above the valley of Elah, about three miles south of Adullam.[^cambridge-bible-1-samuel-23]",
+        "The Shephelah was a buffer zone between Judah's hill country and the Philistines.[^biblehub-topical-keilah] That made Keilah a border town, within reach of raiders from the plain once its harvest lay on the threshing floors.[^cambridge-bible-1-samuel-23]"
+      ],
+      "history": [
+        "Keilah is older than Israel. In the Amarna letters, written to the pharaoh of Egypt in the 1300s BC, it appears as Qilti.[^wikipedia-keilah][^eob-keilah] According to the Encyclopedia of the Bible, the rulers of Jerusalem and Hebron each complained to Pharaoh Akhenaten that the other had seized it.[^eob-keilah] The International Standard Bible Encyclopedia counts the name in five of the tablets.[^biblehub-topical-keilah]",
+        "Joshua lists Keilah among the lowland towns of Judah, with Achzib and Mareshah (Joshua 15:44). After the exile it was settled again. When Nehemiah rebuilt Jerusalem's wall, Hashabiah, “ruler of a half-district of Keilah,” and Binnui son of Henadad, ruler of the other half, each repaired a section (Nehemiah 3:17-18).",
+        "Later writers still knew it. Eusebius put Keilah about eight milestones east of Eleutheropolis, on the road to Hebron.[^wikipedia-keilah] An early Christian tradition held that the prophet Habakkuk was buried there.[^eob-keilah][^biblehub-topical-keilah] Victor Guérin, and then Conder and Kitchener in 1883, matched it with Khirbet Qila.[^wikipedia-keilah]"
+      ],
+      "events": [
+        "News came to David: “Look, the Philistines are fighting against Keilah and looting the threshing floors” (1 Samuel 23:1). The Cambridge commentary explains that the raid came just after harvest, when the grain lay stacked for threshing.[^cambridge-bible-1-samuel-23] David asked the LORD whether to go. His men were afraid, so he asked a second time, and the answer was, “Go at once to Keilah” (1 Samuel 23:2-4).",
+        "David and his men fought the Philistines and carried off their livestock. “So David saved the people of Keilah” (1 Samuel 23:5). The priest Abiathar, who had escaped Saul's killing of the priests at Nob, had brought the ephod with him, which David used to ask the LORD's guidance (1 Samuel 22:18-20; 23:6, 23:9).",
+        "Saul saw his chance. David, he said, “has trapped himself by entering a town with gates and bars” (1 Samuel 23:7). David asked the LORD two questions: would Saul come, and would the citizens of Keilah surrender him? To both the answer was yes (1 Samuel 23:10-12).",
+        "So David and his men, “about six hundred strong,” left Keilah and moved from place to place, and Saul gave up the march (1 Samuel 23:13). David went on to the Wilderness of Ziph, where Saul's son Jonathan came to encourage him (1 Samuel 23:14-16). The Cambridge commentary calls the readiness of Keilah's leaders to give David up “the cowardice and ingratitude of thorough selfishness.”[^cambridge-bible-1-samuel-23]"
+      ],
+      "people": [
+        "David led the rescue, with Abiathar the priest beside him (1 Samuel 23:5-6). Saul came close to trapping David here (1 Samuel 23:7-8).",
+        "Hashabiah and Binnui son of Henadad each ruled half of the Keilah district in Nehemiah's day (Nehemiah 3:17-18). Chronicles also names a person, “Keilah the Garmite,” in the family lists of Judah (1 Chronicles 4:19); the International Standard Bible Encyclopedia says no one knows why he is called a Garmite.[^biblehub-topical-keilah]"
+      ],
+      "stood": [
+        "Saul's words show a walled town with gates that could be barred (1 Samuel 23:7). The Cambridge commentary suggests it may have been an old Canaanite fortress, or a town walled later as an outpost against the Philistines.[^cambridge-bible-1-samuel-23]"
+      ],
+      "archaeology": [
+        "The site covers about 50 dunams, roughly 12 acres, on a terraced, dome-shaped hill. Pottery found there shows people living on it almost without a break from the Bronze Age to the Crusader and Mamluk periods.[^wikipedia-keilah]",
+        "Visible remains include parts of the walls, a ramped city gate on the north, and burial caves at the foot of the mound. Guérin also recorded an underground round vault and tombs cut into the rock.[^wikipedia-keilah]"
+      ]
+    },
+    "hover": {
+      "today": "Khirbet Qila, near Hebron",
+      "events": "David saves the town, then must flee"
+    },
+    "eras": {
+      "conquest-judges": "A lowland town of Judah",
+      "kingdom": "David saves it from the Philistines",
+      "return": "Two half-districts rebuild the wall",
+      "after-the-bible": "Khirbet Qila, West Bank"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~11 km",
+          "label": "northwest of Hebron",
+          "source": "wikipedia-keilah"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~1,575 ft",
+          "label": "height of the hill above sea level",
+          "source": "biblehub-topical-keilah"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "~12 acres",
+          "label": "area of the site",
+          "source": "wikipedia-keilah"
+        }
+      ],
+      "history": [
+        {
+          "value": "5",
+          "label": "Amarna tablets that name it",
+          "source": "biblehub-topical-keilah"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "When did Abiathar join David? First Samuel 23:6 says he fled to David “at Keilah,” but the story before suggests he had already joined him (1 Samuel 22:20-23). The Cambridge commentary suggests dropping “to Keilah” or following the older Greek translation, the Septuagint.[^cambridge-bible-1-samuel-23]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "The Jerusalem Talmud says the dried fig cakes of Keilah were accepted at the Temple as an offering of firstfruits.[^wikipedia-keilah]"
+      }
+    }
+  }
 }

@@ -33,5 +33,100 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Miletus was a great Greek port on the west coast of what is now Turkey, south of Ephesus.[^wikipedia-miletus][^biblehub-topical-miletus] On his last journey to Jerusalem, Paul stopped here and sent for the elders of the church at Ephesus. He told them they would not see him again, and they wept as they walked him to the ship (Acts 20:17-38). Its harbours have long since silted up, and the ruins now stand inland.[^wikipedia-miletus]"
+      ],
+      "today": [
+        "The ruins lie near the village of Balat, in the Didim district of Aydın Province, Turkey.[^wikipedia-miletus] Silt from the Maeander River filled the old bay, and the site is now about 10 km from the sea.[^wikipedia-miletus] Ruhr University Bochum runs the excavations today.[^wikipedia-miletus]"
+      ],
+      "setting": [
+        "In ancient times Miletus stood at the southern mouth of a wide bay, and the small island of Lade sheltered its harbour.[^wikipedia-miletus] Smith's dictionary reports that the geographer Strabo counted four harbours.[^biblehub-topical-miletus] Mud carried down by the Maeander slowly filled the bay, and by the early Christian centuries Miletus was becoming an inland town.[^wikipedia-miletus]",
+        "Easton and Smith put Miletus about 36 miles south of Ephesus; the Cambridge commentary says 20 or 30 miles by land.[^biblehub-topical-miletus][^cambridge-bible-acts-20] The same commentary reads the elders' walk to the ship as a sign that the harbour then lay some way from the town (Acts 20:38).[^cambridge-bible-acts-20]"
+      ],
+      "rulers": [
+        "Minoan settlers from Crete were living here by about 2000 BC, and Miletus was a Mycenaean Greek stronghold from about 1450 to 1100 BC. Hittite records call it Millawanda.[^wikipedia-miletus]",
+        "Miletus led the Ionian Revolt against Persia in 499 BC. After the Persians won the sea battle of Lade in 494 BC, they killed the men and enslaved the women and children.[^wikipedia-miletus] Alexander the Great took the city in 334 BC, and in 133 BC it became part of Rome's province of Asia.[^wikipedia-miletus]"
+      ],
+      "history": [
+        "Miletus was once the leading city of Ionia, the Greek coast of Asia Minor, and ISBE says its merchants founded 75 colonies.[^biblehub-topical-miletus] By Paul's day its fame had been eclipsed by Ephesus, the Cambridge commentary notes.[^cambridge-bible-acts-20]",
+        "Christians and bishops lived here from the 400s to the 700s, and the see later became an archbishopric.[^biblehub-topical-miletus][^wikipedia-miletus] Turks took the city in the late 1200s. The Ottomans still used its harbour in the 1300s and 1400s, but when it silted up the town was abandoned.[^wikipedia-miletus]"
+      ],
+      "events": [
+        "Paul's ship passed Chios and Samos and came to Miletus, because Paul had decided to sail past Ephesus. He was hurrying to reach Jerusalem by Pentecost (Acts 20:15-16). “From Miletus, Paul sent to Ephesus for the elders of the church” (Acts 20:17). The Cambridge commentary reckons that sending for them and waiting meant a stay of more than one day.[^cambridge-bible-acts-20]",
+        "When the elders came, Paul reminded them how he had lived among them and warned that “savage wolves” would come in among the flock (Acts 20:18-31). He quoted the Lord Jesus: “It is more blessed to give than to receive” (Acts 20:35). Then he knelt and prayed with them. “They all wept openly as they embraced Paul and kissed him” (Acts 20:37), and they went with him to the ship (Acts 20:38).",
+        "The Bible names Miletus three times: twice in this story (Acts 20:15, 17), and once in a later letter, where Paul writes, “Trophimus I left sick in Miletus” (2 Timothy 4:20)."
+      ],
+      "people": [
+        "The elders of Ephesus walked down to meet Paul here. He called them overseers and shepherds of the church of God (Acts 20:17, 28). Trophimus, from the province of Asia, was in Paul's party on this voyage (Acts 20:4), and was later left at Miletus sick (2 Timothy 4:20).",
+        "Long before Paul, three of the first Greek philosophers, Thales, Anaximander and Anaximenes, lived at Miletus in the 600s and 500s BC. Hippodamus of Miletus, a town planner, gave his name to the grid of straight streets laid out across the city.[^wikipedia-miletus]"
+      ],
+      "stood": [
+        "Most of the ruins seen today date from Roman times.[^wikipedia-miletus] ISBE calls the theatre the largest in Asia Minor.[^biblehub-topical-miletus] By the Lion Harbour stood the Delphinion, a sanctuary of Apollo from the 500s BC, rebuilt after the Persian sack.[^wikipedia-miletus]",
+        "A Sacred Way ran about 18 km south to Apollo's temple at Didyma, whose oracle was second in fame only to Delphi.[^wikipedia-miletus]"
+      ],
+      "archaeology": [
+        "The Frenchman Olivier Rayet made the first dig in 1873. German teams under Theodor Wiegand and Julius Hülsen worked here from 1899 to 1931.[^wikipedia-miletus] The Roman Market Gate was taken to Germany piece by piece and rebuilt in the Pergamon Museum in Berlin.[^wikipedia-miletus]",
+        "Seats in the theatre carry carved reservations for groups such as the goldsmiths and the younger men. One reads “place of the Judeans who are also god-fearers.” It is dated between the 100s and 400s AD.[^harland-agrw-183][^holylandphotos-miletus-god-fearer]"
+      ]
+    },
+    "hover": {
+      "today": "Ruins near Balat, Aydın, Turkey",
+      "events": "Paul's farewell to the elders"
+    },
+    "eras": {
+      "early-church": "Paul's farewell to Ephesian elders",
+      "after-the-bible": "Harbour silted; ruins near Balat"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~10 km",
+          "label": "from the sea today",
+          "source": "wikipedia-miletus"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~36 miles",
+          "label": "south of Ephesus, per Easton",
+          "source": "biblehub-topical-miletus"
+        }
+      ],
+      "history": [
+        {
+          "value": "75",
+          "label": "colonies founded, per ISBE",
+          "source": "biblehub-topical-miletus"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "494 BC",
+          "label": "sacked by Persia",
+          "source": "wikipedia-miletus"
+        }
+      ],
+      "stood": [
+        {
+          "value": "~18 km",
+          "label": "Sacred Way to Didyma",
+          "source": "wikipedia-miletus"
+        }
+      ]
+    },
+    "callouts": {
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Who sat in that theatre row? Read as written, the seats were for Jews who were also called God-fearers. Some scholars think two words were swapped, so the row was for two groups: Jews, and Gentiles who worshipped Israel's God. Acts mentions such Gentile worshippers too (Acts 13:16; 17:4).[^holylandphotos-miletus-god-fearer]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "Some of the theatre seat reservations at Miletus are for the “blue” goldsmiths. The word most likely marks fans of a team of competitors who wore blue.[^harland-agrw-183]"
+      }
+    }
+  }
 }

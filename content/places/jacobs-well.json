@@ -46,5 +46,85 @@
     "confidence": "likely",
     "sources": ["wikipedia-jacobs-well"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Jacob's well is a deep well near ancient Shechem, in the hill country of Samaria. Here Jesus, tired from the road, sat down and asked a Samaritan woman for a drink, and spoke to her of “living water” (John 4:5-10). The well shown today, in Balata by Nablus in the West Bank, has been honoured as this well since at least the 300s AD.[^wikipedia-jacobs-well]"
+      ],
+      "today": [
+        "The well sits in a crypt under the Greek Orthodox church and monastery of Bir Yaʿqub, in the village of Balata, a suburb of Nablus.[^wikipedia-jacobs-well] It lies about 76 m from Tell Balata, the mound traditionally identified as Shechem.[^wikipedia-jacobs-well]"
+      ],
+      "setting": [
+        "The well lies in the valley at the foot of Mount Gerizim, near the eastern opening of the pass at Shechem.[^isbe-jacobs-well] When the woman spoke of “this mountain” (John 4:20), she meant Gerizim, where Samaritans worshipped and still do.[^cambridge-bible-john-4]",
+        "No spring feeds the well. It fills from rain soaking through the ground, and it usually ran dry from about the end of May until the rains came back.[^isbe-jacobs-well] There were springs nearby, at ʿAin ʿAskar and Balata. ISBE suggests Jacob dug his own well so as not to quarrel with other herdsmen over water.[^isbe-jacobs-well]"
+      ],
+      "history": [
+        "By the 330s AD Christians honoured the well as the place of Jesus' talk with the Samaritan woman, and by about AD 384 a cross-shaped church stood over it. The emperor Justinian rebuilt it. Crusaders built another church in 1175, which was probably destroyed after Saladin's victory in 1187.[^wikipedia-jacobs-well]",
+        "The Greek Orthodox Patriarchate bought the site in 1860. Its church of 1893 fell in the Jericho earthquake of 1927. In 1979 the keeper, Archimandrite Philoumenos, was killed inside the crypt; the church later declared him a saint. A new church has since been built, modelled on the Crusader one.[^wikipedia-jacobs-well]"
+      ],
+      "events": [
+        "Jacob came back from Paddan-aram and camped outside Shechem, where he bought the plot of ground for his tent for a hundred pieces of silver (Genesis 33:18-19). Joseph's bones were later buried in that plot (Joshua 24:32).",
+        "Going from Judea to Galilee by way of Samaria, Jesus came to Sychar, near the plot Jacob had given Joseph (John 4:3-5). Jacob's well was there, and Jesus, “weary from His journey, sat down by the well” (John 4:6). His disciples had gone into town for food (John 4:8).",
+        "A Samaritan woman came to draw water, and she was surprised that a Jew would ask her for a drink (John 4:7-9). Jesus told her the water he gave would become “a fount of water springing up to eternal life” (John 4:14). She went back to town and told people. Many Samaritans believed, and Jesus stayed two days (John 4:28-30, 39-40).",
+        "John says it was “about the sixth hour” (John 4:6). The Cambridge commentary weighs noon against six in the evening, finds no strong reason to depart from noon, and notes that noon was an unusual time to draw water.[^cambridge-bible-john-4]"
+      ],
+      "people": [
+        "The woman is not named in John. She said Jacob “gave us this well” and drank from it himself, with his sons and his livestock (John 4:12). In the talk that followed, Jesus told her he was the Messiah she was waiting for (John 4:25-26)."
+      ],
+      "stood": [
+        "Nineteenth-century visitors found a narrow mouth and a round shaft about 7½ feet across.[^wikipedia-jacobs-well] A stone found in 1881 may have been the well's first cover.[^isbe-jacobs-well]"
+      ]
+    },
+    "hover": {
+      "today": "Balata, by Nablus, West Bank",
+      "events": "Jesus and the Samaritan woman"
+    },
+    "eras": {
+      "patriarchs": "Jacob buys land by Shechem",
+      "jesus": "Jesus talks with a Samaritan woman",
+      "after-the-bible": "A church stands over the well"
+    },
+    "stats": {
+      "stood": [
+        {
+          "value": "41 m",
+          "label": "depth measured in 1935",
+          "source": "wikipedia-jacobs-well"
+        },
+        {
+          "value": "~7½ ft",
+          "label": "width of the shaft",
+          "source": "wikipedia-jacobs-well"
+        }
+      ],
+      "history": [
+        {
+          "value": "AD 384",
+          "label": "church built over the well by then",
+          "source": "wikipedia-jacobs-well"
+        },
+        {
+          "value": "1175",
+          "label": "Crusader church built",
+          "source": "wikipedia-jacobs-well"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where was Sychar? It may have stood on the eastern slopes of Mount Ebal, or it may be another name for Shechem itself. The Cambridge commentary favours the village of ʿAskar, near Shechem, but says certainty is impossible.[^cambridge-bible-john-4][^wikipedia-jacobs-well]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "The Torah never mentions a well of Jacob's. The link comes from the land he bought near Shechem (Genesis 33:19).[^wikipedia-jacobs-well] Yet ISBE notes that Jews, Samaritans, Muslims and Christians all tie this well to him.[^isbe-jacobs-well] Wikipedia also cites the view that Judaism gives the site no religious significance.[^wikipedia-jacobs-well]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "How deep is it? Henry Maundrell measured 35 feet in 1697. The Cambridge commentary says earlier travellers called it over 100 feet deep and later ones about 75, as rubble fell in. A measurement in 1935 gave 41 m, about 135 feet.[^wikipedia-jacobs-well][^cambridge-bible-john-4][^isbe-jacobs-well]"
+      }
+    }
+  }
 }
