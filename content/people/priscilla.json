@@ -13,7 +13,7 @@
   "aliases": ["Prisca"],
   "placeholder": "woman-first-century",
   "standInTake": "placeholder-woman-first-century-g",
-  "summary": "A Jewish Christian and tentmaker, wife of Aquila. Paul greets her in Romans 16 as a fellow worker who risked her life for him. Paul calls her Prisca.",
+  "summary": "A Jewish Christian tentmaker, wife of Aquila. Paul, who calls her Prisca, names them fellow workers who risked their necks for him.",
   "claims": [
     {
       "text": "Paul greets Prisca and Aquila as fellow workers who risked their lives for him, and mentions a church that meets at their house.",
@@ -82,7 +82,7 @@
         },
         {
           "label": "Someone else",
-          "text": "Most scholars do not hold this view. The writer refers to himself with a masculine word form, which Hoppin has to explain as a later change or a neutral usage.",
+          "text": "Wikipedia calls this view not widely held, and the author is generally considered unknown. The writer refers to himself with a masculine word form, which Hoppin explains as a later scribal change or a neutral usage.",
           "sources": [
             "wikipedia-authorship-of-hebrews",
             "wikipedia-priscilla-and-aquila"
@@ -95,6 +95,13 @@
       "certainty": "tradition",
       "sources": ["wikipedia-priscilla-and-aquila"],
       "section": "end"
+    },
+    {
+      "text": "Easton's old dictionary notes that Aquila is never mentioned without Priscilla, that her name sometimes comes first (Romans 16:3; 2 Timothy 4:19), and that she shared with him in instructing Apollos.",
+      "certainty": "consensus",
+      "refs": ["Rom 16:3", "2Tim 4:19", "Acts 18:26"],
+      "sources": ["rp241a-easton-priscilla"],
+      "section": "character"
     }
   ],
   "tags": {
@@ -110,6 +117,7 @@
     "themes": ["discipleship", "jews-and-gentiles"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -117,7 +125,7 @@
       ],
       "when-where": [
         "Priscilla lived in the middle of the first century AD and moved more than most people of her day. Acts first finds her in Corinth, newly arrived from Italy with Aquila, who came from Pontus on the Black Sea (Acts 18:2). They had left Rome because the emperor Claudius ordered the Jews out of the city.",
-        "The Roman writer Suetonius also mentions the expulsion, saying the Jews kept making trouble at the prompting of one Chrestus, which many read as a garbled form of Christ.[^suetonius-claudius][^wikipedia-suetonius-on-christians] Its date is debated: the usual date is about AD 49, but some put it as early as about AD 41. It was over when Claudius died in 54.[^wikipedia-priscilla-and-aquila]",
+        "The Roman writer Suetonius also mentions the expulsion, saying the Jews kept making trouble at the prompting of one Chrestus, which some read as a garbled form of Christ.[^suetonius-claudius][^wikipedia-suetonius-on-christians] Its date is debated: the usual date is about AD 49, but some put it as early as about AD 41. It was over when Claudius died in 54.[^wikipedia-priscilla-and-aquila]",
         "From Corinth the couple moved to Ephesus (Acts 18:18-19). When Paul wrote 1 Corinthians from Asia, a church met in their house there (1 Corinthians 16:19). When Paul wrote Romans, perhaps in AD 56 or 57, Paul greets them among believers in Rome (Romans 16:3). 2 Timothy greets them again, apparently back in Asia (2 Timothy 4:19).[^wikipedia-priscilla-and-aquila]"
       ],
       "family": [
@@ -125,23 +133,23 @@
         "Priscilla is the friendly, shorter form of her formal name, Prisca. Luke uses Priscilla in Acts, and Paul uses Prisca in his letters (Romans 16:3).[^wikipedia-priscilla-and-aquila] Her husband is not the Aquila who translated the Hebrew Bible into Greek in the second century.[^wikipedia-aquila-of-sinope]"
       ],
       "role": [
-        "By trade Priscilla and Aquila made tents, and Paul “stayed and worked with them because they were tentmakers by trade, just as he was” (Acts 18:3). The word may also cover leatherwork, and the work let Paul support himself in a new city.[^wikipedia-tentmaker]",
+        "By trade Priscilla and Aquila made tents, and Paul “stayed and worked with them because they were tentmakers by trade, just as he was” (Acts 18:3). Working at the same trade let Paul stay with them and support himself in a new city.[^wikipedia-priscilla-and-aquila]",
         "In the church they were teachers and hosts. They opened their home for the believers to meet in, both in Asia and in Rome (1 Corinthians 16:19; Romans 16:5). Paul calls them “my fellow workers in Christ Jesus” (Romans 16:3), the same words he uses for Timothy and Titus (Romans 16:21; 2 Corinthians 8:23)."
       ],
       "story": [
         "Paul came to Corinth from Athens and found Aquila and Priscilla, newly arrived from Italy. He moved in, worked at their trade, and reasoned in the synagogue every Sabbath (Acts 18:1-4). He stayed in Corinth a year and a half (Acts 18:11).",
         "When Paul left, the couple went with him as far as Ephesus and stayed there while he sailed on to Syria (Acts 18:18-19). In Ephesus they heard Apollos, a learned Jew from Alexandria, speaking boldly in the synagogue. He taught about Jesus accurately but “knew only the baptism of John” (Acts 18:25).",
-        "So Priscilla and Aquila “took him aside and explained to him the way of God more accurately” (Acts 18:26). Apollos went on to Achaia and was “a great help” to the believers there (Acts 18:27). Some time later the couple was back in Rome, where Paul greets them first in the long list of names that closes his letter (Romans 16:3-5)."
+        "So Priscilla and Aquila “took him aside and explained to him the way of God more accurately” (Acts 18:26). Apollos went on to Achaia and was “a great help” to the believers there (Acts 18:27). Paul's greeting in Romans 16:3-5 puts them first in the long list of names that closes his letter. That places them in Rome, unless the chapter was meant for Ephesus."
       ],
       "words": [
         "The Bible gives no words of Priscilla's own. What it keeps is what she did, and what Paul said about her and her husband: “who have risked their lives for me. Not only I but all the churches of the Gentiles are grateful to them” (Romans 16:4). Paul never says when or how they put their lives at risk."
       ],
       "character": [
         "Priscilla comes across as steady and open-handed. Twice uprooted, she set up home and work again in a new city, and opened that home to the church (Acts 18:2; 1 Corinthians 16:19). She and Aquila corrected Apollos in private, taking him “aside” rather than challenging him in the synagogue (Acts 18:26).",
-        "Of the six times the couple is named in the Greek text most editions follow, Priscilla comes first in four (the BSB also writes “Priscilla and Aquila” at Acts 18:19, where the Greek says only “them”).[^wikipedia-priscilla-and-aquila] The text does not say why, and readers have offered more than one answer: that she was the better known of the two in the church's work, or that she came from a higher rank."
+        "Of the six times the couple is named in the Greek text most editions follow, Priscilla comes first in four (the BSB also writes “Priscilla and Aquila” at Acts 18:19, where the Greek says only “them”).[^wikipedia-priscilla-and-aquila] The text does not say why."
       ],
       "allies-rivals": [
-        "Her closest partner was Aquila, and after him Paul, who lived and worked with them and later sent them greetings in three letters. They also knew Apollos, whom they taught, and Timothy, to whom 2 Timothy sends their greeting (2 Timothy 4:19).",
+        "Her closest partner was Aquila, and after him Paul, who lived and worked with them and later sent them greetings in three letters (Romans, 1 Corinthians and 2 Timothy). They also knew Apollos, whom they taught, and Timothy, to whom 2 Timothy sends their greeting (2 Timothy 4:19).",
         "The only opponents the record hints at are those behind the danger in which they “risked their lives” for Paul (Romans 16:4), and the authorities who drove the Jews out of Rome (Acts 18:2)."
       ],
       "end": [
@@ -154,7 +162,7 @@
       ],
       "outside": [
         "No writing outside the New Testament names Priscilla. Suetonius's note about the expulsion of the Jews from Rome under Claudius is the nearest outside echo of her story.[^suetonius-claudius]",
-        "In 1900 Adolf von Harnack suggested that she wrote the letter to the Hebrews, whose author is not named. A few scholars, such as Ruth Hoppin, have followed him, but most have not.[^wikipedia-authorship-of-hebrews]"
+        "In 1900 Adolf von Harnack suggested that she wrote the letter to the Hebrews, whose author is not named. Ruth Hoppin has argued the case since, but the view is not widely held and the author is generally considered unknown.[^wikipedia-authorship-of-hebrews]"
       ],
       "art": [
         "In the 1600s Jan van de Venne painted Paul at home with Aquila and Priscilla. Paul writes, Priscilla spins, and Aquila works at a loom. The couple also appears in a small painting in an old Greek book of saints, the Menologion of Basil II. Harold Copping drew them for a book on the women of the Bible.[^wikipedia-priscilla-and-aquila]"
@@ -193,11 +201,11 @@
       },
       "when-where": {
         "kind": "did-you-know",
-        "text": "The Roman writer Suetonius says Claudius drove the Jews from Rome over trouble stirred up by “Chrestus.” Many think this is a garbled reference to Christ.[^suetonius-claudius][^wikipedia-suetonius-on-christians]"
+        "text": "The Roman writer Suetonius says Claudius drove the Jews from Rome over trouble stirred up by “Chrestus.” Some think this is a garbled reference to Christ.[^suetonius-claudius][^wikipedia-suetonius-on-christians]"
       },
       "outside": {
         "kind": "in-dispute",
-        "text": "Could Priscilla have written Hebrews? Harnack suggested it in 1900, and Ruth Hoppin has argued for it, but most scholars think the author was someone else.[^wikipedia-authorship-of-hebrews]"
+        "text": "Could Priscilla have written Hebrews? Harnack suggested it in 1900, and Ruth Hoppin has argued for it, but the author is generally considered unknown.[^wikipedia-authorship-of-hebrews]"
       }
     }
   }

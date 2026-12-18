@@ -30,9 +30,15 @@
       "refs": ["Matt 1:5", "Heb 11:31", "Jas 2:25"]
     },
     {
-      "text": "The Hebrew calls her a prostitute; some rabbinic sources, following the Targum, call her an innkeeper, and the Talmud says she later married Joshua.",
+      "text": "The Hebrew calls her a prostitute. Some rabbinic sources, following the Targum, call her an innkeeper, and a midrash (Ecclesiastes Rabbah) says she married Joshua. Joshua itself reports no such marriage.",
       "certainty": "tradition",
-      "sources": ["wikipedia-rahab", "talmud-megillah-14b"]
+      "sources": ["wikipedia-rahab"]
+    },
+    {
+      "text": "Matthew’s genealogy has Salmon father Boaz by Rahab. Easton’s old dictionary takes her to have married Salmon, a prince of Judah.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:5"],
+      "sources": ["rp241b-easton-rahab"]
     }
   ],
   "tags": {
@@ -40,5 +46,6 @@
     "people": ["joshua"],
     "places": ["jericho"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

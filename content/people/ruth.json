@@ -79,6 +79,11 @@
           "sources": ["asbury-ruth-date"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Ruth married Mahlon, returned with Naomi to Bethlehem, married Boaz and bore Obed, the grandfather of David.",
+      "certainty": "consensus",
+      "sources": ["rp241b-easton-ruth"]
     }
   ],
   "tags": {
@@ -88,6 +93,7 @@
     "themes": ["loyalty", "redemption"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -129,8 +135,8 @@
       ],
       "outside": [
         "No independent writing from her own time mentions Ruth. Later Jewish and Christian writers comment on her, but what we know of her world comes from the law and from the book itself. Customs behind the story are the gleaning law, the kinsman-redeemer who buys back family land, and the duty of a brother to marry a dead brother's widow and “carry on the name of the dead brother” (Deuteronomy 25:5-6).[^wikipedia-book-of-ruth]",
-        "Scholars note that the book is not a plain case of any single law. Boaz is not Mahlon's brother, so the match is sometimes called 'levirate-like,' and it is not clear how much of the book's practice was ever common.[^wikipedia-book-of-ruth]",
-        "Another puzzle is the law of Deuteronomy: “No Ammonite or Moabite or any of their descendants may enter the assembly of the LORD, even to the tenth generation” (Deuteronomy 23:3). Yet Ruth is welcomed. Scholars offer different answers.[^wikipedia-book-of-ruth]"
+        "Scholars note that the book is not a plain case of any single law. Boaz is not Mahlon's brother, so scholars call the match “levirate-like.”[^wikipedia-book-of-ruth]",
+        "Another puzzle is the law of Deuteronomy: “No Ammonite or Moabite or any of their descendants may enter the assembly of the LORD, even to the tenth generation” (Deuteronomy 23:3). Yet Ruth is welcomed. One old answer, in the Mishnah, is that only male Moabites are barred.[^wikipedia-book-of-ruth]"
       ],
       "questions": [
         "Naomi told Ruth to go home, and Ruth stayed. What does it take to keep a promise when someone gives you a reason to break it?",
@@ -166,7 +172,7 @@
       },
       "outside": {
         "kind": "in-dispute",
-        "text": "A law kept Moabites out of the assembly of the LORD (Deuteronomy 23:3), yet Ruth the Moabite is welcomed and named in David’s line. How the two fit is debated.[^wikipedia-book-of-ruth]"
+        "text": "A law kept Moabites out of the assembly of the LORD (Deuteronomy 23:3), yet Ruth the Moabite is welcomed and named in David’s line. One old rabbinic answer is that only male Moabites were barred.[^wikipedia-book-of-ruth]"
       }
     }
   }

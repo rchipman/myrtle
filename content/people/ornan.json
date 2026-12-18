@@ -12,7 +12,7 @@
     "translit": "ʾOrnan"
   },
   "placeholder": "farmer",
-  "summary": "A Jebusite who was threshing wheat when he saw the angel. David bought his threshing floor for an altar, and the temple was later built there.",
+  "summary": "A Jebusite threshing wheat when he saw the angel. David bought his threshing floor for an altar, and the temple was later built there.",
   "claims": [
     {
       "text": "Ornan offered David the threshing floor, oxen and wheat for free, but David insisted on paying full price.",
@@ -91,6 +91,11 @@
       "certainty": "tradition",
       "sources": ["josephus-antiquities-7"],
       "section": "later"
+    },
+    {
+      "text": "Ellicott's old commentary notes that the Greek spells the name Orna and finds the two prices hard to reconcile; Cambridge suggests two purchases, the floor and oxen first, the whole temple site later.",
+      "certainty": "consensus",
+      "sources": ["ellicott-1-chronicles-21", "cambridge-bible-2-samuel-24"]
     }
   ],
   "tags": {
@@ -99,13 +104,14 @@
     "places": ["jerusalem", "moriah", "jerusalem-temple", "gibeon"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Ornan, called Araunah in 2 Samuel, was a Jebusite of Jerusalem who owned a threshing floor on the hill above David's city. When a plague struck Israel after David's census, the angel of the LORD stopped beside his floor. David bought the floor to build an altar, and the plague ended. Solomon later built the temple on that same spot (2 Chronicles 3:1).[^wikipedia-araunah]"
       ],
       "when-where": [
-        "Ornan lived in Jerusalem late in King David's reign. His threshing floor stood on the higher ground north of the old city, the hill now called the Temple Mount.[^wikipedia-temple-mount] Chronicles names the hill Mount Moriah (2 Chronicles 3:1).",
+        "Ornan lived in Jerusalem late in King David's reign. His threshing floor stood on the hill now called the Temple Mount.[^wikipedia-temple-mount] Chronicles names the hill Mount Moriah (2 Chronicles 3:1).",
         "2 Samuel spells his name Araunah, and Chronicles spells it Ornan. Even the Hebrew of Samuel spells it more than one way, and the Greek has Orna. The mix is probably because it was a foreign, non-Hebrew name.[^cambridge-bible-2-samuel-24][^ellicott-1-chronicles-21]"
       ],
       "family": [
@@ -113,7 +119,7 @@
       ],
       "role": [
         "Ornan was a farmer with land of his own. A threshing floor was a flat, hard open space where grain was beaten and tossed so the wind could carry off the chaff. He was at work on it, “threshing wheat,” when the angel appeared (1 Chronicles 21:20).",
-        "Some scholars think he was more than a farmer. Araunah may be a Hurrian title meaning “the lord,” and he may have been the city's local ruler.[^wikipedia-araunah] Others call that idea a misreading of one verse, 2 Samuel 24:23, where the King James Version says he gave “as a king.”[^cambridge-bible-2-samuel-24]"
+        "Some scholars think he was more than a farmer. Araunah may be a Hurrian title meaning “the lord,” and he may have been the city's local ruler.[^wikipedia-araunah] The old Cambridge commentary calls that idea a misunderstanding of one verse, 2 Samuel 24:23, where the King James Version says he gave “as a king.”[^cambridge-bible-2-samuel-24]"
       ],
       "story": [
         "David counted his fighting men, then saw it as a sin, and a plague swept Israel (2 Samuel 24:10, 15). As the angel reached out to destroy Jerusalem, the LORD said, “Enough! Withdraw your hand now!” The angel was then “by the threshing floor of Araunah the Jebusite” (2 Samuel 24:16).",
@@ -150,7 +156,7 @@
       "questions": [
         "Why would David refuse a gift and insist on paying?",
         "Why do Samuel and Chronicles give such different prices?",
-        "Was Araunah a farmer, or the last Jebusite ruler of Jerusalem?"
+        "Was Araunah a farmer, or the local ruler of Jebusite Jerusalem?"
       ]
     },
     "hover": {
@@ -174,7 +180,7 @@
       },
       "role": {
         "kind": "look-closer",
-        "text": "One old commentary notes that the Hebrew of 2 Samuel 24:23 can be read “the whole did king Araunah give unto the king.” Some scholars think he was Jerusalem's last Jebusite ruler; others think he only gave like a king.[^cambridge-bible-2-samuel-24][^wikipedia-araunah]"
+        "text": "One old commentary notes that the Hebrew of 2 Samuel 24:23 can be read “the whole did king Araunah give unto the king.” Some scholars think he may have been the local king; others think he only gave like a king.[^cambridge-bible-2-samuel-24][^wikipedia-araunah]"
       },
       "later": {
         "kind": "did-you-know",

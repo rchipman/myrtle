@@ -11,7 +11,7 @@
     "translit": "Philēmōn"
   },
   "placeholder": "greek",
-  "summary": "A believer in Colossae, probably well off, whose house was a meeting place for the church. Paul's shortest letter is written to him about Onesimus, who had been his slave.",
+  "summary": "A wealthy Colossian believer whose house hosted the church. Paul's shortest letter to him concerns Onesimus, who may have been his slave.",
   "claims": [
     {
       "text": "Paul writes to Philemon as “our beloved fellow worker,” and greets the church that meets at his house.",
@@ -24,13 +24,13 @@
       "refs": ["Phlm 1:7", "Phlm 1:15-17"]
     },
     {
-      "text": "Paul hints that Philemon owes him his very self, which most readers take to mean that Philemon came to faith through Paul.",
+      "text": "Paul reminds Philemon that he owes him his very self. Easton's old dictionary takes this to mean Philemon became a Christian through Paul, and calls him respected and generous.",
       "certainty": "consensus",
       "refs": ["Phlm 1:19"],
-      "sources": ["wikipedia-philemon-biblical-figure"]
+      "sources": ["rp241a-easton-philemon"]
     },
     {
-      "text": "Because Onesimus and Archippus are linked with Colossae in Colossians, most scholars place Philemon's house there.",
+      "text": "Because Onesimus and Archippus are linked with Colossae in Colossians, Philemon is generally assumed to have lived there.",
       "certainty": "consensus",
       "refs": ["Col 4:9", "Col 4:17"],
       "sources": [
@@ -49,5 +49,6 @@
     "people": ["paul", "onesimus", "apphia", "archippus"],
     "places": ["colossae"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

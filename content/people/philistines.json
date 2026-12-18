@@ -12,7 +12,7 @@
   },
   "aliases": ["Philistine"],
   "placeholder": "group-sea-peoples",
-  "summary": "A people who settled the southern coast of Canaan about 1175 BC, probably from the Aegean, and ruled five cities there. In the Bible they are Israel's great rival from Samson to David.",
+  "summary": "Probably Aegean settlers on Canaan's southern coast about 1175 BC, ruling five cities. In the Bible they are Israel's great rival from Samson to David.",
   "claims": [
     {
       "text": "The Philistines were ruled by five lords, of Gaza, Ashdod, Ashkelon, Gath and Ekron.",
@@ -43,6 +43,13 @@
       "certainty": "consensus",
       "sources": ["wikipedia-philistines"],
       "section": "where-when"
+    },
+    {
+      "text": "Easton's old dictionary says the Philistines came from Caphtor, usually taken as Crete, and were probably not Semitic, though after settling in Canaan they took up the Semitic language of the country.",
+      "certainty": "consensus",
+      "refs": ["Amos 9:7"],
+      "sources": ["rp241a-easton-philistines"],
+      "section": "language"
     }
   ],
   "tags": {
@@ -70,15 +77,16 @@
     "places": ["philistia", "gaza", "ashdod", "ashkelon", "ekron", "gath"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "people-group",
     "sections": {
       "short": [
-        "The Philistines were newcomers to Canaan. They sailed in from the Greek islands and the lands around them about 1175 BC and settled on the southern coast. They built five strong cities, Gaza, Ashdod, Ashkelon, Gath and Ekron. In the Bible they are Israel's toughest neighbor, the people of Delilah and Goliath. Over time they mixed with the people around them, and after Babylon conquered them they faded away. Their name lives on in the word Palestine."
+        "The Philistines were newcomers to Canaan. They sailed in from the Greek islands and the lands around them about 1175 BC and settled on the southern coast. They built five strong cities, Gaza, Ashdod, Ashkelon, Gath and Ekron. In the Bible they are Israel's toughest neighbor, the people of Delilah and Goliath. Over time they mixed with the people around them, and after Babylon conquered them they faded away. Their name lives on in the word Palestine.[^rp241a-easton-philistines]"
       ],
       "where-when": [
         "The Philistines settled the southern coastal plain of Canaan about 1175 BC, in the years when the great powers of the Late Bronze Age were collapsing.[^wikipedia-philistines] Their land, Philistia, ran from Wadi Gaza in the south to the Yarqon River in the north, with no fixed border to the east.[^wikipedia-philistines]",
-        "Most scholars think the first Philistines came from the Aegean world, the Greek islands and coasts. Their earliest pottery, buildings and burials follow Aegean patterns, and DNA from a cemetery at Ashkelon shows newcomers with southern European ancestry arriving in the 1100s BC.[^wikipedia-philistines] They kept a separate identity for about six centuries, until the Babylonians conquered them in 604 BC.[^wikipedia-philistines]"
+        "Most scholars think the first Philistines came from the Aegean world, the Greek islands and coasts. Their earliest pottery, buildings and burials follow Aegean patterns, and DNA from a cemetery at Ashkelon shows newcomers with southern European ancestry arriving in the 1100s BC.[^wikipedia-philistines] Their culture stayed distinct for about six centuries, and Babylon destroyed their main cities in 604 BC.[^wikipedia-philistines]"
       ],
       "family-line": [
         "Genesis 10, the Table of Nations, lists the Philistines among the descendants of Mizraim, or Egypt, and says they \"came forth\" from the Casluhim (Genesis 10:13-14). Interpreters disagree whether the verse means they came from the Casluhim or from the Caphtorim named beside them.[^wikipedia-philistines]",
@@ -89,7 +97,7 @@
         "By the 600s BC the Philistines wrote in a Semitic language. The first connected text identified as Philistine, a stone from a temple at Ekron, is written in a dialect close to Phoenician, so close that its finders called it \"something of an enigma.\"[^wikipedia-ekron-royal-dedicatory-inscription] It begins: \"The temple built by Achish, son of Padi.\"[^wikipedia-ekron-royal-dedicatory-inscription] No one speaks any form of Philistine today."
       ],
       "way-of-life": [
-        "The Philistines were city people. Their towns were carefully planned, with zones set aside for industry.[^wikipedia-philistines] Ekron alone had about 200 olive oil installations, and diggers have found breweries, wineries and shops that sold beer and wine.[^wikipedia-philistines]",
+        "The Philistines were city people. Their towns were carefully planned, with zones set aside for industry.[^wikipedia-philistines] Ekron alone had about 200 olive oil installations, and diggers have found breweries and wineries.[^wikipedia-philistines]",
         "Their diet set them apart from their neighbors. Bones from Ashkelon, Ekron and Gath show that they ate pigs and even dogs.[^wikipedia-philistines] The whole Philistine population was probably about 25,000 in the 1100s BC, rising to about 30,000 in the 1000s BC.[^wikipedia-philistines]"
       ],
       "dress": [
@@ -98,15 +106,15 @@
       ],
       "culture": [
         "The first Philistine pottery copied Mycenaean Greek ware made on the spot. It grew into Philistine Bichrome ware, painted in black and red on a white coat.[^wikipedia-philistines] Beer mugs and wine mixing bowls are among the commonest finds.[^wikipedia-philistines]",
-        "Their buildings show the same roots. A large hall at Ekron has a round hearth paved with pebbles in the floor, as in the great halls of Mycenaean Greece, and loom weights like those of Mycenaean sites in Greece have been found too.[^wikipedia-philistines]"
+        "Their buildings show the same roots. A large hall at Ekron has a round hearth paved with pebbles in the floor, as in the great halls of Mycenaean Greece.[^wikipedia-philistines]"
       ],
       "government": [
         "Each of the five cities had its own ruler. The Bible calls them the \"lords of the Philistines\", using the word seren (Joshua 13:3), and they act together in its stories.[^wikipedia-philistines] Achish of Gath is called a king (1 Samuel 21:10).",
         "Later rulers are known by name from Assyrian records and from their own stones. The Ekron inscription names five of Ekron's rulers, including Padi and his son Ikausu, or Achish. Assyrian annals mention Padi in 701 BC and Ikausu around 673 and 667 BC.[^wikipedia-ekron-royal-dedicatory-inscription]"
       ],
       "religion": [
-        "The Bible names Dagon as the Philistines' chief god, with temples at Gaza (Judges 16:23) and Ashdod (1 Samuel 5:2), but no evidence outside the Bible confirms this.[^wikipedia-dagon] The Bible also names Baal-zebub as the god of Ekron (2 Kings 1:2).[^wikipedia-beelzebub]",
-        "What the ground shows is different. The commonest religious objects at Philistine sites are small clay figures of a goddess seated on a chair, sometimes called Ashdoda.[^wikipedia-philistines] The Ekron inscription is dedicated to a goddess whose name is partly broken, PT[-]YH; some scholars read it as Potnia, a title of a Mycenaean goddess.[^wikipedia-philistines]"
+        "The Bible names Dagon as the Philistines' god, with temples at Gaza (Judges 16:23) and Ashdod (1 Samuel 5:2), but no sign of Dagon worship has been found at Philistine sites.[^wikipedia-philistines] The Bible also names Baal-zebub as the god of Ekron (2 Kings 1:2).[^wikipedia-beelzebub]",
+        "What the ground shows is different. The commonest religious objects at Philistine sites are small clay figures of a goddess seated on a chair, sometimes called Ashdoda.[^wikipedia-philistines] The Ekron inscription is dedicated to a goddess whose name is damaged. One proposal reads it as Potnia, Greek for “mistress,” though scholars dispute the reading.[^wikipedia-ekron-royal-dedicatory-inscription]"
       ],
       "israel": [
         "The Philistines appear more than 250 times in the Bible, most often in the books from Joshua to Kings. There they are among Israel's chief enemies, a serious and recurring threat until David subdues them.[^wikipedia-philistines]",

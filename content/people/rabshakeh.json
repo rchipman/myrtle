@@ -25,9 +25,15 @@
       "refs": ["2Kgs 18:26"]
     },
     {
-      "text": "Rabshakeh is a title, not a personal name. It is usually taken to mean chief cupbearer or a similar high officer.",
+      "text": "Rabshakeh is a title, not a personal name. It means a chief cupbearer or a similar high officer of the Assyrian court.",
       "certainty": "consensus",
-      "sources": ["wikipedia-rabshakeh"]
+      "sources": ["wikipedia-rabshakeh", "rp241b-easton-rabshakeh"]
+    },
+    {
+      "text": "Standing by Jerusalem's wall, the Rabshakeh called out to the people in Hebrew so they could all hear him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:17", "2Kgs 18:26-28"],
+      "sources": ["rp241b-easton-rabshakeh"]
     }
   ],
   "tags": {
@@ -36,5 +42,6 @@
     "places": ["jerusalem", "lachish", "libnah"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "portrait": "sketch-rabshakeh"
 }

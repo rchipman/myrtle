@@ -7,8 +7,8 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "מַלְכָּה",
-    "translit": "Malkat Sheva"
+    "text": "מַלְכַּת־שְׁבָא",
+    "translit": "Malkat-Sheva"
   },
   "aliases": [],
   "placeholder": "queen",
@@ -28,6 +28,17 @@
       "text": "Jesus said the queen of the South would rise at the judgment, since she came from the ends of the earth to hear Solomon.",
       "certainty": "scripture",
       "refs": ["Matt 12:42"]
+    },
+    {
+      "text": "The Bible does not name her. Modern historians place Sheba in South Arabia, in what is now Yemen, though no trace of the queen herself has been found and her existence is disputed.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-queen-of-sheba"]
+    },
+    {
+      "text": "Easton's old dictionary places Sheba in southern Arabia, identifies it with the Sabaeans who traded spices, and notes that Jesus calls her the queen of the south.",
+      "certainty": "consensus",
+      "refs": ["Matt 12:42"],
+      "sources": ["rp241a-easton-sheba"]
     }
   ],
   "tags": {
@@ -35,5 +46,6 @@
     "people": ["solomon"],
     "places": ["sheba", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -72,7 +72,7 @@
       "section": "words"
     },
     {
-      "text": "Phinehas owned a town, Gibeah, in the hill country of Ephraim, and his father Eleazar was buried there.",
+      "text": "Eleazar was buried at Gibeah, in the hill country of Ephraim, a place given to his son Phinehas.",
       "certainty": "scripture",
       "refs": ["Josh 24:33"],
       "section": "end"
@@ -84,25 +84,25 @@
       "section": "later"
     },
     {
-      "text": "Phinehas became a model of zeal for later Jews. First Maccabees presents Mattathias as a latter-day Phinehas, and the Zealots of the first century looked to him.",
+      "text": "Phinehas became a model of zeal for later Jews. First Maccabees presents Mattathias as a latter-day Phinehas, and zealotry in Judea took him as its great role model.",
       "certainty": "consensus",
       "sources": ["wikipedia-zealots-judea"],
       "section": "later"
     },
     {
-      "text": "Samaritan high priests long traced their line from Aaron through Eleazar and Phinehas. Historians dispute the claim.",
+      "text": "Samaritan high priests long traced their line from Aaron through Eleazar and Phinehas. Whether the line was truly unbroken is disputed.",
       "certainty": "debated",
       "sources": ["wikipedia-samaritan-high-priest"],
       "section": "outside",
       "positions": [
         {
           "label": "The Samaritan tradition",
-          "text": "Samaritan tradition holds that the office has run unbroken since Aaron, through Eleazar and Phinehas, until that line died out in 1624.",
+          "text": "Samaritan tradition holds that the office has run unbroken since Aaron, through Eleazar and Phinehas, until that line was broken in the early 1600s, when the high priest died in 1624 with no male heir.",
           "sources": ["wikipedia-samaritan-high-priest"]
         },
         {
-          "label": "Historians' doubts",
-          "text": "Historians treat the unbroken line as a claim that cannot be proved, and its historicity is disputed.",
+          "label": "A disputed claim",
+          "text": "The article calls the historicity of the claim disputed. Descendants of Aaron's other son Ithamar took over the office.",
           "sources": ["wikipedia-samaritan-high-priest"]
         }
       ]
@@ -115,7 +115,7 @@
       "positions": [
         {
           "label": "“The Nubian”",
-          "text": "The Oxford Companion to the Bible links it to the Egyptian Pa-nehasi, from a word for southerners that came to mean “the Nubian.”",
+          "text": "The Oxford Companion to the Bible links it to an Egyptian name, Pa-nehas, from a root that later meant “the Nubian.”",
           "sources": ["wikipedia-phinehas"]
         },
         {
@@ -124,6 +124,12 @@
           "sources": ["wikipedia-phinehas"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Phinehas's zeal stayed the plague at Shittim, which had killed 24,000, and that he later led the delegation to the eastern tribes about their altar.",
+      "certainty": "consensus",
+      "refs": ["Num 25:7-9", "Josh 22:13-14"],
+      "sources": ["rp241a-easton-phinehas"]
     }
   ],
   "tags": {
@@ -140,6 +146,7 @@
     "places": ["shiloh", "shittim", "gilead", "jordan-river", "bethel"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -148,7 +155,7 @@
       ],
       "when-where": [
         "Phinehas lived at the end of Israel's years in the wilderness and in the time of Joshua and the judges. His first recorded act is at Shittim on the plains of Moab, across the Jordan from Jericho, where Israel camped before entering Canaan (Numbers 25:1).",
-        "In Joshua he works from Shiloh, where the tabernacle stood (Joshua 22:9-13), and he later held a town of his own, Gibeah “in the hill country of Ephraim” (Joshua 24:33). The Bible gives no dates for his life, and the date of the exodus and conquest is itself debated."
+        "In Joshua he works from Shiloh, where the tabernacle stood (Joshua 22:9-13), and Gibeah “in the hill country of Ephraim” was given to him (Joshua 24:33). The Bible gives no dates for his life, and the date of the exodus and conquest is itself debated."
       ],
       "family": [
         "Phinehas was the son of Eleazar, Aaron's son, and his mother was one of the daughters of Putiel (Exodus 6:25). Eleazar became high priest after Aaron, so Phinehas grew up in the family that served at the altar.",
@@ -184,12 +191,12 @@
         "Jewish tradition says Eleazar and Phinehas wrote the last verses of the book of Joshua.[^wikipedia-eleazar]"
       ],
       "later": [
-        "Phinehas became the great example of zeal. First Maccabees tells of Mattathias, who began the Maccabean revolt, as a latter-day Phinehas, zealous for the law as Phinehas had been against Zimri, and the Jewish Zealots of the first century took him as a model.[^wikipedia-zealots-judea]",
-        "Some Jewish traditions, the Targum Pseudo-Jonathan among them, say Phinehas and Elijah were the same man, both burning with zeal for God. The idea seems to have arisen in the first century AD.[^wikipedia-phinehas] The Roman Catholic Church remembers him on July 1 and the Eastern Orthodox Church on March 12.[^wikipedia-phinehas]"
+        "Phinehas became the great example of zeal. First Maccabees tells of Mattathias, who began the Maccabean revolt, as a latter-day Phinehas, zealous for the law as Phinehas had been against Zimri, and later zealotry in Judea took him as its great role model.[^wikipedia-zealots-judea]",
+        "Some Jewish traditions, the Targum Pseudo-Jonathan among them, say Phinehas and Elijah were the same man, both burning with zeal for God. The idea seems to have arisen in the first century AD.[^wikipedia-phinehas] The Roman Catholic Church remembers him on July 1 and March 1, and the Eastern Orthodox Church on March 12.[^wikipedia-phinehas]"
       ],
       "outside": [
         "No record from outside the Bible names Phinehas from his own time. Josephus retells the story of Peor in his Antiquities of the Jews, in the first century AD.[^wikipedia-phinehas]",
-        "The Samaritans kept high priests who traced their line from Aaron through Eleazar and Phinehas. That line ended in 1624, and a family tracing itself to Aaron's son Ithamar took over. Historians dispute the claim to an unbroken line.[^wikipedia-samaritan-high-priest]"
+        "The Samaritans kept high priests who traced their line from Aaron through Eleazar and Phinehas. That line was broken in the early 1600s, and a family tracing itself to Aaron's son Ithamar took over. The claim to an unbroken line is disputed.[^wikipedia-samaritan-high-priest]"
       ],
       "questions": [
         "Phinehas acted at Peor without stopping to talk, but in Joshua he stopped a war by asking questions first. When is it right to act at once, and when is it right to ask first?",
@@ -222,7 +229,7 @@
       },
       "outside": {
         "kind": "did-you-know",
-        "text": "Samaritan high priests said they came from Phinehas. That line ended in 1624, when the last of them died with no son.[^wikipedia-samaritan-high-priest]"
+        "text": "Samaritan high priests said they came from Phinehas. That line was broken in 1624, when the high priest died with no male heir.[^wikipedia-samaritan-high-priest]"
       }
     }
   }

@@ -20,9 +20,15 @@
       "refs": ["Joel 1:1"]
     },
     {
-      "text": "Pethuel is named only once, as the father of the prophet Joel.",
+      "text": "Pethuel appears only in Joel 1:1, as the father of the prophet Joel, who is himself named only in that book's opening. The Bible gives nothing more about him.",
       "certainty": "consensus",
-      "sources": ["wikipedia-joel-prophet"]
+      "refs": ["Joel 1:1"],
+      "sources": ["wikipedia-joel-prophet", "rp241a-easton-pethuel"]
+    },
+    {
+      "text": "Easton's old dictionary glosses the name as \"vision of God.\"",
+      "certainty": "consensus",
+      "sources": ["rp241a-easton-pethuel"]
     }
   ],
   "tags": {
@@ -30,5 +36,6 @@
     "people": ["joel-joel-1-1"],
     "places": []
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -11,7 +11,7 @@
     "translit": "Onēsimos"
   },
   "placeholder": "disciple-young",
-  "summary": "A slave from Colossae who came to faith through Paul while Paul was in prison. Paul sent him home to his master Philemon as “a beloved brother,” and Colossians says he traveled with Tychicus.",
+  "summary": "A slave of Philemon who came to faith through Paul in prison. Paul sent him home “as a beloved brother”; Colossians says he travelled with Tychicus.",
   "claims": [
     {
       "text": "Colossians says Paul sent Onesimus, “our faithful and beloved brother, who is one of you,” with Tychicus to tell the church all the news.",
@@ -29,14 +29,23 @@
       "refs": ["Phlm 11"]
     },
     {
-      "text": "Onesimus may be the same man whom Ignatius of Antioch, writing in the early 100s, named as bishop of Ephesus, but this cannot be proven.",
+      "text": "Onesimus may be the same man whom Ignatius of Antioch, who died around 107, named as bishop of Ephesus, but the identification is questioned and cannot be proven.",
       "certainty": "tradition",
       "sources": ["wikipedia-onesimus"]
     },
     {
-      "text": "The letter to Philemon about Onesimus was used both by defenders of slavery and by abolitionists.",
+      "text": "Paul's letter to Philemon about Onesimus was an important text for both defenders of slavery and abolitionists.",
       "certainty": "consensus",
       "sources": ["wikipedia-christian-views-on-slavery"]
+    },
+    {
+      "text": "Easton's old dictionary reads the letter as the story of a slave who robbed or wronged his master, fled to Rome, was converted by Paul and sent back with an offer to repay. The letter itself does not say what he took; some scholars doubt he was a runaway at all.",
+      "certainty": "consensus",
+      "sources": [
+        "rp241a-easton-onesimus",
+        "rp241a-cambridge-philemon-1",
+        "wikipedia-epistle-to-philemon"
+      ]
     }
   ],
   "tags": {
@@ -44,5 +53,6 @@
     "people": ["paul", "tychicus"],
     "places": ["colossae"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

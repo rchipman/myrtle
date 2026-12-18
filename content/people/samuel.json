@@ -13,7 +13,7 @@
   "aliases": [],
   "portrait": "stage-samuel-old",
   "placeholder": "man",
-  "summary": "Hannah's son, raised at the shrine in Shiloh. He was a prophet and the last judge of Israel, and he anointed both Saul and David as king.",
+  "summary": "Hannah's son, raised at Shiloh. A prophet and the last judge of Israel, he anointed both Saul and David as king.",
   "claims": [
     {
       "text": "Hannah named him Samuel, because she had asked the LORD for him.",
@@ -44,6 +44,12 @@
       "text": "Samuel is honored as a prophet in Judaism, Christianity and Islam.",
       "certainty": "consensus",
       "sources": ["wikipedia-samuel"]
+    },
+    {
+      "text": "Paul says God gave Israel judges until the time of Samuel the prophet. Easton's old dictionary says Samuel judged on a circuit from Ramah, where he was born and died.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:20", "1Sam 7:15-17"],
+      "sources": ["rp241b-easton-samuel"]
     }
   ],
   "tags": {
@@ -52,6 +58,7 @@
     "places": ["ramah", "shiloh", "mizpah"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -88,15 +95,14 @@
       ],
       "later": [
         "The New Testament counts him first of the prophets from his time on: “all the prophets from Samuel on... have proclaimed these days” (Acts 3:24). Hebrews lists him among the heroes of faith (Hebrews 11:32).",
-        "Judaism and Islam honor him as a prophet. In Jewish tradition a tomb at Nabi Samwil north of Jerusalem is held to be his.[^wikipedia-samuel]"
+        "Judaism and Islam honor him as a prophet. A tradition links his burial place with a tomb in the village of Nabi Samwil in the West Bank.[^wikipedia-samuel]"
       ],
       "outside": [
-        "No outside inscription names him. The books of Samuel were put in their present form long after the events, and scholars see older sources blended with later editing.[^wikipedia-samuel]",
-        "The shrine at Shiloh is real: excavations found a large settlement of the period, which was destroyed, and Jeremiah later points to it as a warning (Jeremiah 7:12).[^wikipedia-shiloh]"
+        "No outside inscription names him. Scholars who study the sources think the accounts of Samuel come from different sources that were later spliced together.[^wikipedia-samuel]",
+        "Shiloh is a real site. Excavations found a pillared public building and storage silos from the early Iron Age, and the settlement was destroyed in the second half of the eleventh century BC. Jeremiah later points to it as a warning (Jeremiah 7:12).[^wikipedia-shiloh]"
       ],
       "art": [
-        "Painters like the call in the night: Reynolds's The Infant Samuel shows a praying child in a pose still copied on greeting cards. Salvator Rosa painted the witch of Endor scene.",
-        "The visit to Jesse's house, where Samuel looks along a line of brothers, is a common scene in illuminated Bibles."
+        "Salvator Rosa painted Samuel's apparition to Saul at Endor in 1668.[^wikipedia-samuel]"
       ],
       "questions": [
         "Samuel did not recognize God's voice at first. How do we learn to?",
@@ -121,11 +127,11 @@
     "callouts": {
       "end": {
         "kind": "in-dispute",
-        "text": "Did Samuel really speak from the dead at Endor? The text says the woman saw “a god coming up” and that Samuel spoke. Readers split on whether it was Samuel, a trick, or something else; the passage itself does not explain.[^wikipedia-samuel]"
+        "text": "Did Samuel really speak from the dead at Endor? The text says the woman saw a spirit rising from the earth and that Samuel spoke to Saul. The passage itself does not explain how.[^wikipedia-samuel]"
       },
       "story": {
         "kind": "did-you-know",
-        "text": "Ebenezer means “stone of help.” The name survives in the line of the hymn “Here I raise my Ebenezer,” a nod to Samuel's stone.[^wikipedia-samuel]"
+        "text": "After the victory at Mizpah, Samuel set up a stone and named it Ebenezer, saying “Thus far the LORD has helped us” (1 Samuel 7:12).[^rp241b-easton-samuel]"
       }
     }
   }

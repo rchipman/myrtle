@@ -32,7 +32,7 @@
       "refs": ["Rom 15:24-25"]
     },
     {
-      "text": "Paul wrote Romans, probably from Corinth, in the mid-50s AD. The date is debated.",
+      "text": "Paul wrote Romans, probably from Corinth, in the mid to late 50s AD. Most scholars favor late 55 to early 57; one scholar argues for the early 50s.",
       "certainty": "consensus",
       "sources": ["wikipedia-epistle-to-the-romans", "asbury-romans-origin"]
     },
@@ -60,10 +60,11 @@
       "section": "family"
     },
     {
-      "text": "Paul worked as a tentmaker.",
+      "text": "Paul worked as a tentmaker, a trade Easton's old dictionary says was common in Tarsus.",
       "certainty": "scripture",
       "refs": ["Acts 18:3"],
-      "section": "role"
+      "section": "role",
+      "sources": ["rp241a-easton-paul"]
     },
     {
       "text": "Acts ends with Paul under guard in Rome for two years, still preaching.",
@@ -72,9 +73,9 @@
       "section": "end"
     },
     {
-      "text": "Early Christian writers held that Paul was put to death in Rome under Nero; later writers said he was beheaded.",
+      "text": "Eusebius places Paul's death in Rome in the persecution under Nero, and Jerome says he was beheaded. Wikipedia calls his execution in Rome probable but undocumented.",
       "certainty": "tradition",
-      "sources": ["wikipedia-paul-the-apostle"],
+      "sources": ["wikipedia-paul-the-apostle", "rp241a-easton-paul"],
       "section": "end"
     },
     {
@@ -103,6 +104,7 @@
     }
   ],
   "status": "draft",
+  "checked": "2026-12-18",
   "tags": {
     "passages": [
       "Rom 1:1-7",
@@ -120,10 +122,10 @@
       ],
       "when-where": [
         "Paul was born in Tarsus, a city in what is now southern Turkey (Acts 22:3). He was probably born between 5 BC and AD 5. His conversion is usually dated between 31 and 36.[^wikipedia-paul-the-apostle]",
-        "Acts follows him on three long journeys through Syria, Asia Minor, Greece and the islands, then to Rome as a prisoner. He probably died there about the year 64 or 65.[^wikipedia-paul-the-apostle]"
+        "Acts follows him on three long journeys through Syria, Asia Minor, Greece and the islands, then to Rome as a prisoner. Tradition puts his death there about the year 64 or 65.[^wikipedia-paul-the-apostle]"
       ],
       "family": [
-        "Paul called himself “of the tribe of Benjamin; a Hebrew of Hebrews” and a Pharisee (Philippians 3:5). He studied in Jerusalem “at the feet of Gamaliel” (Acts 22:3). He told a Roman officer, “I was born a citizen” (Acts 22:28), and most scholars accept that he held Roman citizenship.[^wikipedia-paul-the-apostle]",
+        "Paul called himself “of the tribe of Benjamin; a Hebrew of Hebrews” and a Pharisee (Philippians 3:5). He studied in Jerusalem “at the feet of Gamaliel” (Acts 22:3). He told a Roman officer, “I was born a citizen” (Acts 22:28), and scholars largely accept that he held Roman citizenship, though the evidence is Acts.[^wikipedia-paul-the-apostle]",
         "Acts says his sister's son once warned him of a plot (Acts 23:16). His Hebrew name was Saul, and Paulus is a Latin name meaning “small”. He likely carried both names from the start, rather than changing names when he converted.[^wikipedia-paul-the-apostle]"
       ],
       "role": [
@@ -144,12 +146,12 @@
         "An early text, the Acts of Paul, pictures him as “A man of small stature, with a bald head” and crooked legs. It was written long after his death.[^wikipedia-paul-the-apostle]"
       ],
       "end": [
-        "The Bible does not tell how Paul died. The letter of Clement of Rome most likely means that he was martyred, and Eusebius placed his death under Nero. Jerome and others said he was beheaded.[^wikipedia-paul-the-apostle]",
-        "He is honored at the Basilica of Saint Paul Outside the Walls in Rome. In 2009 Pope Benedict XVI said bone fragments in the tomb there dated to the 1st or 2nd century. That fits the tradition, but it cannot prove whose bones they are.[^wikipedia-paul-the-apostle]"
+        "The Bible does not tell how Paul died. Clement of Rome says only that he “departed from the world.” Eusebius placed his death under Nero, and Jerome said he was beheaded.[^wikipedia-paul-the-apostle]",
+        "He is honored at the Basilica of Saint Paul Outside the Walls in Rome. In 2009 Pope Benedict XVI said bone fragments in the tomb there dated to the 1st or 2nd century. That fits the tradition, but the Vatican scientist said it neither confirms nor rules it out.[^wikipedia-paul-the-apostle]"
       ],
       "later": [
         "Paul's letters were gathered and read across the churches early on. 2 Peter already speaks of “all his letters” and admits that some parts are “hard to understand” (2 Peter 3:16).",
-        "Churches honor him together with Peter on 29 June.[^wikipedia-paul-the-apostle] The Vatican has said it found the earliest known image of Paul, from the early 4th century, in a catacomb in Rome.[^wikipedia-paul-the-apostle]"
+        "Churches honor him together with Peter on 29 June.[^wikipedia-paul-the-apostle] The Vatican confirmed the earliest known image of Paul, from the early 4th century, in the Catacomb of Saint Thekla in Rome.[^wikipedia-paul-the-apostle]"
       ],
       "art": [
         "Caravaggio painted The Conversion on the Way to Damascus in 1601 for the Cerasi Chapel in Santa Maria del Popolo, Rome. It faces his Crucifixion of Saint Peter across the same chapel.[^wikipedia-crucifixion-of-saint-peter-caravaggio] Artists often show Paul with a sword and a book.[^wikipedia-paul-the-apostle]"

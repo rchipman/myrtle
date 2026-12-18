@@ -14,7 +14,7 @@
   },
   "placeholder": "woman-wealthy",
   "standInTake": "placeholder-woman-wealthy",
-  "summary": "A woman Paul commends in Romans 16 as a servant of the church in Cenchrea and a great help to many. Many readers think she carried his letter to Rome.",
+  "summary": "A servant of the church in Cenchrea whom Paul commends as a great help to many. Many think she carried his letter to Rome.",
   "claims": [
     {
       "text": "Paul commends Phoebe as a servant of the church in Cenchrea and asks the Romans to help her.",
@@ -48,7 +48,7 @@
         },
         {
           "label": "A servant in a general sense",
-          "text": "The word means servant in nearly all its New Testament uses. There is no scholarly consensus that it names a lasting office here, and it may mean she served without holding one.",
+          "text": "Translations differ: servant, deacon, deaconess or leader. There is no scholarly consensus that the word names a lasting office here, and it may mean she served without holding one.",
           "sources": ["wikipedia-deaconess"]
         }
       ]
@@ -97,7 +97,7 @@
       "section": "later"
     },
     {
-      "text": "Early in the 2nd century, Pliny the Younger wrote of two maidservants who were called deacons, which shows women serving as deacons in parts of the eastern empire.",
+      "text": "Early in the 2nd century, Pliny the Younger wrote of two maidservants who were called deacons, whom he tortured to learn about the Christians. The article offers this as outside evidence of women in the role.",
       "certainty": "consensus",
       "sources": ["wikipedia-deaconess"],
       "section": "outside"
@@ -109,6 +109,7 @@
     "places": ["cenchreae", "corinth", "rome"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -116,14 +117,14 @@
       ],
       "when-where": [
         "Phoebe lived in the middle of the first century AD. Paul wrote Romans in Corinth in the mid-50s AD, probably between the years 56 and 58.[^wikipedia-phoebe] Near the end he sends greetings from his host and from Erastus, the city treasurer (Romans 16:23).",
-        "Her church was at Cenchrea, the port of Corinth on its eastern gulf, about nine miles from the city.[^ellicott-romans-16] Cenchrea was a small but well-off Roman harbour town, home to the worship of Aphrodite, Isis, Poseidon and other gods.[^wikipedia-cenchreae] Paul knew the place: there he had his head shaved to keep a vow before he sailed for Syria (Acts 18:18)."
+        "Her church was at Cenchrea, the port of Corinth on its eastern gulf, about nine miles from the city.[^ellicott-romans-16] Cenchrea was a small but prosperous Roman harbour town, home to the worship of Aphrodite, Isis, Poseidon and other gods.[^wikipedia-cenchreae] Paul knew the place: there he had his head shaved to keep a vow before he sailed for Syria (Acts 18:18)."
       ],
       "family": [
         "The Bible names no husband, parents or children for Phoebe. Paul calls her “our sister” (Romans 16:1), meaning a fellow believer, not a relative.[^ellicott-romans-16]",
         "Her name means bright or radiant. It was also the name of a Titan, one of the elder gods of Greek religion.[^wikipedia-phoebe]"
       ],
       "role": [
-        "Paul calls her “a servant of the church in Cenchrea” (Romans 16:1). The Greek word is diakonos, which can mean a servant or a deacon. Some English Bibles say servant, others deacon or deaconess.[^wikipedia-romans-16] She is the only person in the Bible called a diakonos of a named church.[^wikipedia-deaconess]",
+        "Paul calls her “a servant of the church in Cenchrea” (Romans 16:1). The Greek word is diakonos. English Bibles render it differently: servant, deacon, deaconess or leader.[^wikipedia-romans-16] She is the only person in the Bible called a diakonos of a named church.[^wikipedia-deaconess]",
         "He also calls her a prostatis, which the BSB translates as “a great help” (Romans 16:2). The word could mean a leader, a protector or a patron. It suggests a woman of means who supported Paul's work and probably hosted the church at Cenchrea in her home.[^wikipedia-phoebe]"
       ],
       "story": [
@@ -183,7 +184,7 @@
     "callouts": {
       "role": {
         "kind": "in-dispute",
-        "text": "Servant, deacon or deaconess? The Greek word diakonos can mean any of them, and there is no scholarly consensus that it names an office here.[^wikipedia-deaconess]"
+        "text": "Servant, deacon or deaconess? English Bibles render the Greek word diakonos each of these ways, and there is no scholarly consensus that it names an office here.[^wikipedia-deaconess]"
       },
       "story": {
         "kind": "look-closer",
@@ -191,7 +192,7 @@
       },
       "outside": {
         "kind": "did-you-know",
-        "text": "Over a hundred glass panels from the 4th century were found at Cenchrea still packed in their crates, never put up.[^wikipedia-cenchreae]"
+        "text": "Over a hundred glass panels from the 4th century were found at Cenchrea still packed in their crates, apparently waiting to be installed.[^wikipedia-cenchreae]"
       }
     }
   }

@@ -13,7 +13,7 @@
   },
   "aliases": ["Pilate", "Pontius Pilatus"],
   "placeholder": "roman",
-  "summary": "The Roman prefect of Judea who handed Jesus over to be crucified. A Roman historian, Josephus and a stone inscription found in 1961 all mention him.",
+  "summary": "The Roman prefect of Judea who handed Jesus over to be crucified. A Roman historian, Josephus and a stone inscription all name him.",
   "claims": [
     {
       "text": "Pilate served as prefect of Judea from about AD 26 to 36.",
@@ -81,7 +81,11 @@
     {
       "text": "Josephus says Pilate brought army standards bearing the emperor's image into Jerusalem, and removed them after days of protest; he also used temple money to build an aqueduct, and his troops beat the protesters.",
       "certainty": "consensus",
-      "sources": ["wikipedia-pontius-pilate", "wikipedia-josephus"],
+      "sources": [
+        "josephus-antiquities-18",
+        "wikipedia-pontius-pilate",
+        "wikipedia-josephus"
+      ],
       "section": "outside"
     },
     {
@@ -103,7 +107,7 @@
       "section": "outside"
     },
     {
-      "text": "A copper-alloy ring from Herodium, read in 2018, bears the Greek word for \"of Pilate\"; it may have belonged to someone on his staff or to another Pilate.",
+      "text": "A copper-alloy ring from Herodium, uncovered in 2018, bears the Greek word for \"of Pilate\"; it may have belonged to someone on his staff or to another Pilate.",
       "certainty": "speculative",
       "sources": ["wikipedia-pontius-pilate"],
       "section": "outside"
@@ -115,9 +119,9 @@
       "section": "end"
     },
     {
-      "text": "How Pilate died is unknown. Eusebius reports a tradition that he took his own life; other early writers suggest he simply retired.",
+      "text": "How Pilate died is unknown. Eusebius reports that he was forced to take his own life, but no other surviving record supports it, and one modern scholar thinks he more likely retired.",
       "certainty": "tradition",
-      "sources": ["wikipedia-pontius-pilate"],
+      "sources": ["eusebius-church-history-2", "wikipedia-pontius-pilate"],
       "section": "end"
     },
     {
@@ -127,7 +131,7 @@
       "section": "later"
     },
     {
-      "text": "The Apostles' Creed says Jesus “suffered under Pontius Pilate,” and the Nicene Creed says he was crucified under him.",
+      "text": "The Apostles' Creed says Jesus “suffered under Pontius Pilate.",
       "certainty": "consensus",
       "sources": ["wikipedia-apostles-creed", "wikipedia-pontius-pilate"],
       "section": "later"
@@ -193,6 +197,7 @@
     }
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -200,7 +205,7 @@
       ],
       "when-where": [
         "Pilate governed Judea for about ten years, from about AD 26 to 36, under the emperor Tiberius.[^wikipedia-pontius-pilate] Luke uses his rule as a time marker, setting John the Baptist's call “while Pontius Pilate was governor of Judea” (Luke 3:1).",
-        "Roman governors lived at Caesarea, the port city on the coast, and came up to Jerusalem at the big festivals, when crowds and the risk of trouble were greatest.[^wikipedia-pontius-pilate] That is why he was in Jerusalem at the Passover when Jesus was arrested."
+        "Roman governors lived at Caesarea, the port city on the coast, and came up to Jerusalem at the big festivals, when crowds and the risk of trouble were greatest.[^wikipedia-pontius-pilate] That is probably why he was in Jerusalem at the Passover when Jesus was arrested."
       ],
       "family": [
         "Nothing is known of Pilate's parents or birthplace. His family name, Pontius, may point to ancestors from the Samnites of central Italy, and he probably belonged to the equestrian order, Rome's second rank of nobility.[^wikipedia-pontius-pilate]",
@@ -208,7 +213,7 @@
       ],
       "role": [
         "Pilate was a prefect, a military governor sent by Rome to keep order, collect taxes and judge serious cases. The Pilate Stone gives him this title, while later writers such as Tacitus call him procurator, the title used for the office after his time.[^wikipedia-pontius-pilate][^wikipedia-pilate-stone]",
-        "Only the governor could order a crucifixion. In John the Jewish leaders tell him, “We are not permitted to execute anyone” (John 18:31), which is why they brought Jesus to him."
+        "In John the Jewish leaders tell him, “We are not permitted to execute anyone” (John 18:31), which is why they brought Jesus to him."
       ],
       "story": [
         "Early in the morning the chief priests brought Jesus to Pilate, bound (Mark 15:1). Pilate asked, “Are You the King of the Jews?” and Jesus answered, “You have said so” (Mark 15:2). When Jesus gave no answer to the many charges, Pilate was amazed (Mark 15:5).",
@@ -231,19 +236,19 @@
       ],
       "end": [
         "The Bible does not say what became of Pilate. According to Josephus, his troops attacked a crowd of Samaritans at Mount Gerizim, and Vitellius, the governor of Syria, sent him to Rome to answer for it. Tiberius died before he arrived, and Pilate drops out of the record.[^wikipedia-pontius-pilate]",
-        "Later stories filled the gap. The church historian Eusebius reports that Pilate took his own life, but no earlier record supports it, and other early writers suggest he simply retired.[^wikipedia-pontius-pilate]"
+        "Later stories filled the gap. The church historian Eusebius reports that Pilate was driven to take his own life, but no other surviving record supports it, and one modern scholar thinks he more likely lived out his years as a retired official.[^wikipedia-pontius-pilate]"
       ],
       "later": [
         "The first Christian preachers named Pilate when they told the story. Peter said Jesus was handed over “before Pilate, even though he had decided to release Him” (Acts 3:13), and a prayer in Acts names “Herod and Pontius Pilate” together (Acts 4:27). Paul's letter to Timothy recalls the “good confession” Jesus made before Pontius Pilate (1 Timothy 6:13).",
-        "Through the creeds his name became one of the best known in history. The Apostles' Creed says Jesus “suffered under Pontius Pilate,” and the Nicene Creed says he was crucified under him, fixing the story to a real time and place.[^wikipedia-apostles-creed][^wikipedia-pontius-pilate]"
+        "Through the creeds his name became one of the best known in history. The Apostles' Creed says Jesus “suffered under Pontius Pilate,” fixing the story to a real time and place.[^wikipedia-apostles-creed][^wikipedia-pontius-pilate]"
       ],
       "outside": [
-        "In 1961, Italian archaeologists digging at the old theater in Caesarea found a block of stone that names “Pontius Pilatus” as “prefect of Judea.” It was once part of a building he gave in honor of Tiberius. Today it is in the Israel Museum in Jerusalem.[^wikipedia-pilate-stone]",
+        "In 1961, Italian archaeologists digging at the old theater in Caesarea found a block of stone that names “Pontius Pilatus” as “prefect of Judea.” The text mentions a Tiberieum, a building named for Tiberius. Today it is in the Israel Museum in Jerusalem.[^wikipedia-pilate-stone]",
         "The Jewish writers Josephus and Philo tell stories of him. He brought army flags with the emperor's image into Jerusalem. He spent temple money on an aqueduct. He hung gold shields in Herod's palace. Each time, the people protested.[^wikipedia-pontius-pilate][^wikipedia-josephus][^wikipedia-philo]",
         "The Roman historian Tacitus, writing some eighty years later, says Christ was executed in the reign of Tiberius by sentence of Pontius Pilate.[^tacitus-annals-15][^wikipedia-pontius-pilate] Small coins made in Jerusalem in his time still survive. A ring from Herodium reads “of Pilate,” but no one knows whose it was.[^wikipedia-pontius-pilate]"
       ],
       "art": [
-        "The trial has been painted for centuries. Well-known works include Mihály Munkácsy's “Christ before Pilate” (1881), Antonio Ciseri's “Ecce Homo” (about 1860) and Nikolai Ge's “What Is Truth?” (1890), which Russian censors banned from display.[^wikipedia-pontius-pilate]",
+        "The trial has been painted for centuries. Well-known works include Mihály Munkácsy's “Christ before Pilate” (1881) and Nikolai Ge's “What Is Truth?” (1890), which Russian censors banned from display.[^wikipedia-pontius-pilate]",
         "Mikhail Bulgakov made Pilate a main character of his novel “The Master and Margarita,” published in 1966. Pilate's hand-washing gave English the phrase “to wash your hands of” something. The Ethiopian Church even honors him as a saint.[^wikipedia-pontius-pilate]"
       ],
       "questions": [
@@ -281,7 +286,7 @@
     "callouts": {
       "outside": {
         "kind": "did-you-know",
-        "text": "Until 1961 there was no stone carving with Pilate's name. The one found at Caesarea had been reused as a step in a later stairway behind the theater's stage.[^wikipedia-pilate-stone]"
+        "text": "The Pilate Stone is the only record of Pilate made in his own lifetime. It had been reused in the 4th century as a building block in stairs behind the theater's stage.[^wikipedia-pilate-stone]"
       },
       "character": {
         "kind": "in-dispute",

@@ -13,7 +13,7 @@
   },
   "aliases": ["Sanballat the Horonite"],
   "placeholder": "official",
-  "summary": "Sanballat the Horonite led the opposition to Nehemiah's wall. Letters from Elephantine in Egypt, from about 407 BC, name his sons and call him governor of Samaria.",
+  "summary": "Sanballat the Horonite led the opposition to Nehemiah's wall. A letter from Elephantine in Egypt, from 407 BC, names his sons.",
   "claims": [
     {
       "text": "Sanballat mocked the builders, plotted to attack them, and tried four times to lure Nehemiah to a meeting at Ono.",
@@ -26,23 +26,23 @@
       "refs": ["Neh 13:28"]
     },
     {
-      "text": "A letter of about 407 BC from the Jewish community at Elephantine in Egypt was also sent to Delaiah and Shelemiah, sons of Sanballat governor of Samaria. Most scholars take him to be Nehemiah's Sanballat.",
+      "text": "A letter of 407 BC from the Jewish community at Elephantine in Egypt, asking to rebuild their temple, also appealed to Delaiah and Shelemiah, the sons of Sanballat of Samaria. He is generally taken to be Nehemiah's Sanballat.",
       "certainty": "consensus",
       "sources": ["wikipedia-elephantine-papyri", "wikipedia-sanballat"]
     },
     {
-      "text": "'Horonite' may mean he came from Beth-horon, or from Horonaim in Moab. His name is Babylonian, though his sons' names honor the LORD.",
+      "text": "“Horonite” may mean he came from Horonaim or from one of the two Beth-horons. His name is Babylonian, Sin-uballit, “Sin gave life.”",
       "certainty": "debated",
-      "sources": ["wikipedia-sanballat"],
+      "sources": ["wikipedia-sanballat", "rp241b-easton-horonite"],
       "positions": [
         {
-          "label": "From Beth-horon",
-          "text": "Many think Horonite points to Beth-horon, a town northwest of Jerusalem.",
-          "sources": ["wikipedia-sanballat"]
+          "label": "Horonaim or Beth-horon",
+          "text": "Easton's old dictionary says Horonite means a native of Horonaim or of the upper or lower Beth-horon (Joshua 16:3, 5).",
+          "sources": ["rp241b-easton-horonite"]
         },
         {
-          "label": "Another place",
-          "text": "Others link the name to Horonaim in Moab or to a town near Shechem.",
+          "label": "Horon in Samaria",
+          "text": "Others identify Horon with present-day Huwara in the hills of Samaria.",
           "sources": ["wikipedia-sanballat"]
         }
       ]
@@ -59,5 +59,6 @@
     "people": ["nehemiah", "tobiah", "geshem"],
     "places": ["samaria", "ono", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

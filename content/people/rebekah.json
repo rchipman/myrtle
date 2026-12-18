@@ -114,7 +114,7 @@
       "section": "later"
     },
     {
-      "text": "Rabbinic tradition adds that Rebekah's arrival brought back the blessings of Sarah's tent: a lamp that stayed lit, blessing in the dough, and a cloud over the tent.",
+      "text": "The medieval commentator Rashi adds that Rebekah's arrival brought back the blessings of Sarah's tent: a lamp that stayed lit, blessing in the dough, and a cloud over the tent.",
       "certainty": "tradition",
       "sources": ["wikipedia-rebecca"],
       "section": "later"
@@ -136,6 +136,12 @@
           "sources": ["wikipedia-rebecca"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Rebekah was Bethuel's daughter, found by Abraham's servant in the city of Nahor in Padan-aram, and buried at Machpelah.",
+      "certainty": "consensus",
+      "refs": ["Gen 22:23", "Gen 24:67", "Gen 49:31"],
+      "sources": ["rp241b-easton-rebekah"]
     }
   ],
   "tags": {
@@ -145,6 +151,7 @@
     "themes": ["blessing"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -182,7 +189,7 @@
       ],
       "later": [
         "Paul points to her pregnancy as evidence that God's choice does not depend on what people do: “Rebecca's children were conceived by one man, our father Isaac … ‘The older will serve the younger’” (Romans 9:10-12).",
-        "Jewish tradition remembers her as the one who brought back what Sarah's tent had held: a lamp that burned from one Sabbath eve to the next, a blessing in the dough, and a cloud over the tent.[^wikipedia-rebecca]"
+        "The medieval commentator Rashi says she brought back what Sarah's tent had held: a lamp that burned from one Sabbath eve to the next, a blessing in the dough, and a cloud over the tent.[^wikipedia-rebecca]"
       ],
       "outside": [
         "Most scholars think Rebekah's historicity is uncertain.[^wikipedia-rebecca]"
@@ -217,7 +224,7 @@
     "callouts": {
       "family": {
         "kind": "did-you-know",
-        "text": "Genesis never says how old Rebekah was when she married. The Book of Jubilees says twenty, and later rabbis argued for fourteen or even three.[^wikipedia-rebecca]"
+        "text": "Genesis never says how old Rebekah was when she married. The Book of Jubilees says twenty, and later Jewish writers gave fourteen or even three.[^wikipedia-rebecca]"
       }
     }
   }

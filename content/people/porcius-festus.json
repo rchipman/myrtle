@@ -12,7 +12,7 @@
   },
   "aliases": ["Porcius Festus"],
   "placeholder": "roman",
-  "summary": "The Roman governor who took over from Felix in about the year 60. When Festus wanted a trial in Jerusalem, Paul appealed to Caesar, so Festus sent him to Rome.",
+  "summary": "The Roman governor who succeeded Felix about AD 59. When he proposed trying Paul in Jerusalem, Paul appealed to Caesar and was sent to Rome.",
   "claims": [
     {
       "text": "Porcius Festus succeeded Felix as governor.",
@@ -80,6 +80,7 @@
     "places": ["caesarea", "jerusalem", "rome"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -91,7 +92,7 @@
       ],
       "role": [
         "Festus was the procurator, the Roman governor of Judea, answerable to the emperor. He sat on “the judgment seat” to hear cases (Acts 25:6) and conferred with his council before he ruled (Acts 25:12).",
-        "Like the governors before him, he struck small bronze coins. His prutah carries Nero's name in a wreath on one side and, on the other, the word Caesar, the date year 5 (AD 58/59) and a palm branch.[^wikipedia-porcius-festus]"
+        "Festus struck small bronze coins. His prutah carries Nero's name in a wreath on one side and, on the other, the word Caesar, the date year 5 (AD 58/59) and a palm branch.[^wikipedia-porcius-festus]"
       ],
       "story": [
         "Felix had left Paul in prison, “wishing to do the Jews a favor” (Acts 24:27). When Festus reached Jerusalem, the chief priests asked him to bring Paul there, planning to ambush him on the road. Festus refused: Paul was held in Caesarea, and his accusers could come there (Acts 25:2-5).",
@@ -119,11 +120,11 @@
       ],
       "later": [
         "Because of Festus's ruling, Paul sailed for Italy as a prisoner in the care of “a centurion named Julius” (Acts 27:1), and Acts ends with him in Rome. Ellicott's Commentary notes that once Paul had appealed, the authorities could not safely set him free, so the appeal carried him to the city he had long hoped to reach.[^ellicott-acts-26]",
-        "In Judea, trouble grew. Jewish anger at Roman rule kept rising under Festus and the governors after him, on the road to the great revolt of AD 66.[^wikipedia-porcius-festus]"
+        "The dispute over the civic standing of Jews in Caesarea, which Festus inherited, inflamed Jewish hostility to Rome and played a part in the revolt of AD 66.[^wikipedia-porcius-festus]"
       ],
       "outside": [
         "Festus is one of the New Testament officials whom Josephus also describes. He says that when Festus came, Judea was plagued by bandits, and the sicarii, the dagger-men, were growing in number. Festus sent horsemen and foot soldiers against a crowd that a man had led out by promising them relief “if they would but follow him as far as the wilderness.”[^josephus-antiquities-20]",
-        "Early in his term, a letter from Nero took away the Jews' equal standing as citizens of Caesarea. Josephus counts that letter as the start of the miseries that followed for his nation.[^josephus-antiquities-20] Festus's bronze coins, dated to Nero's fifth year, survive as well.[^wikipedia-porcius-festus]"
+        "Josephus places a letter from Nero at the time Festus succeeded Felix: it took away the Jews' equal standing as citizens of Caesarea, and Josephus counts it as the cause of the miseries that followed for his nation. He does not say which governor was in office when it was issued.[^josephus-antiquities-20] Festus's bronze coins, dated to Nero's fifth year, survive as well.[^wikipedia-porcius-festus]"
       ],
       "questions": [
         "Why did Festus offer Paul a trial in Jerusalem when he had found no crime?",
@@ -153,8 +154,8 @@
       ],
       "end": [
         {
-          "value": "About 2 years",
-          "label": "Festus governed before he died",
+          "value": "2nd year",
+          "label": "of his term when he died, by Ellicott",
           "source": "ellicott-acts-24"
         }
       ]

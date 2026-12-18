@@ -12,7 +12,7 @@
     "meaning": "bringing profit"
   },
   "placeholder": "disciple-old",
-  "summary": "A believer from Ephesus who came to Rome, searched until he found Paul in prison, and was not ashamed of his chains. Paul prays for mercy on him and greets his household.",
+  "summary": "A believer from Ephesus who found Paul in a Roman prison and was not ashamed of his chains. Paul prays for mercy on his household.",
   "claims": [
     {
       "text": "Onesiphorus often refreshed Paul, was not ashamed of his chains, and searched diligently in Rome until he found him.",
@@ -31,20 +31,26 @@
       "positions": [
         {
           "label": "He had died",
-          "text": "Because Paul speaks of him in the past tense and greets only his household, some scholars think he had died. Catholics cite 1:16-18, with 2 Maccabees 12:40-46, as an early example of prayer for the dead.",
+          "text": "Because Paul speaks of his help in the past tense and greets only his household, some readers think he had died. Catholics cite Paul's words about him, with 2 Maccabees 12:40-46, as an early example of prayer for the dead.",
           "sources": ["wikipedia-onesiphorus"]
         },
         {
           "label": "Not a prayer for the dead",
-          "text": "Some Protestants who oppose prayer for the dead reject this reading, and the passage does not say that he had died.",
+          "text": "Protestants who oppose prayer for the dead reject this reading, and the passage does not say that he had died.",
           "sources": ["wikipedia-onesiphorus"]
         }
       ]
     },
     {
-      "text": "Later tradition says Onesiphorus was martyred at Parium, in what is now northwest Turkey; the Orthodox count him among the Seventy sent out by Jesus.",
+      "text": "Later tradition says Onesiphorus was martyred at Parium, on the Hellespont in what is now northwest Turkey; Orthodox tradition counts him among the Seventy sent out by Jesus.",
       "certainty": "tradition",
       "sources": ["wikipedia-onesiphorus"]
+    },
+    {
+      "text": "Easton's old dictionary says his name means “bringing profit,” that he was a Christian from Ephesus, and that he often comforted Paul in Rome.",
+      "certainty": "consensus",
+      "refs": ["2Tim 1:16-18", "2Tim 4:19"],
+      "sources": ["rp241a-easton-onesiphorus"]
     }
   ],
   "tags": {
@@ -52,5 +58,6 @@
     "people": ["paul", "timothy"],
     "places": ["rome", "ephesus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

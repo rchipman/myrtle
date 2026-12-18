@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "king-foreign",
-  "summary": "King of Aram, ruling from Damascus. With Pekah of Israel he marched on Jerusalem in the days of Ahaz, and Assyria later took Damascus and put him to death.",
+  "summary": "King of Aram in Damascus. With Pekah of Israel he marched on Jerusalem in Ahaz's day. Assyria later took Damascus and put him to death.",
   "claims": [
     {
       "text": "Rezin king of Aram marched up to wage war against Jerusalem with Pekah.",
@@ -27,6 +27,11 @@
     {
       "text": "Rezin was an Aramean king who ruled from Damascus in the 8th century BC.",
       "certainty": "consensus",
+      "sources": ["wikipedia-rezin", "rp241b-easton-rezin"]
+    },
+    {
+      "text": "Tiglath-pileser III's own inscription calls him Rahianu and says he shut Rezin up in Damascus “like a bird in a cage” during a siege of 45 days.",
+      "certainty": "consensus",
       "sources": ["wikipedia-rezin"]
     }
   ],
@@ -35,5 +40,6 @@
     "people": ["pekah", "ahaz"],
     "places": ["damascus", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

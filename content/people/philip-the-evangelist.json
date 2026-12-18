@@ -13,7 +13,7 @@
   },
   "aliases": ["Philip", "Philip the Deacon"],
   "placeholder": "disciple-young",
-  "summary": "One of the seven chosen to serve in Jerusalem, not the apostle Philip. He preached in Samaria and told an Ethiopian official about Jesus. Later he lived in Caesarea with four daughters who prophesied.",
+  "summary": "One of the Seven, not the apostle. He preached in Samaria, baptized an Ethiopian official, and later lived in Caesarea with four prophesying daughters.",
   "claims": [
     {
       "text": "Philip was the second of the seven chosen to serve the widows.",
@@ -62,7 +62,7 @@
         },
         {
           "label": "Leaders, not yet deacons",
-          "text": "The New Testament never calls the Seven deacons. The two whose work is told, Stephen and Philip, preached and baptized, so others see them as leaders of the Greek-speaking believers, later taken as forerunners of the deacons.",
+          "text": "The New Testament never calls the Seven deacons. The two whose work is told, Stephen and Philip, preached and baptized, so others see them as ministers to the Jerusalem believers with a wider role, later taken as forerunners of the deacons.",
           "sources": ["wikipedia-seven-deacons"]
         }
       ]
@@ -76,7 +76,7 @@
       "positions": [
         {
           "label": "A Gentile",
-          "text": "Eusebius, Bede and Luther took him for a Gentile, which would make him one of the first Gentiles to believe, before Cornelius in Acts 10.",
+          "text": "Eusebius, Bede and Luther took him for a Gentile, which some count as making him the first Gentile convert, ahead of Cornelius in Acts 10.",
           "sources": ["wikipedia-ethiopian-eunuch"]
         },
         {
@@ -103,7 +103,7 @@
       "positions": [
         {
           "label": "The apostle",
-          "text": "Polycrates, a bishop of Ephesus in the 2nd century, names “Philip, one of the twelve apostles,” buried at Hierapolis with two of his daughters, and Eusebius follows him.",
+          "text": "Polycrates, a bishop of Ephesus in the 2nd century, names “Philip, one of the twelve apostles,” buried at Hierapolis with two of his daughters, and Eusebius quotes him.",
           "sources": ["eusebius-church-history-3"]
         },
         {
@@ -115,6 +115,13 @@
           ]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Philip went to Samaria after Stephen's death, preached there with much success, and was still at Caesarea about twenty years later when Paul passed through.",
+      "certainty": "consensus",
+      "refs": ["Acts 8:5", "Acts 21:8"],
+      "sources": ["rp241a-easton-philip"],
+      "section": "story"
     }
   ],
   "tags": {
@@ -131,6 +138,7 @@
     ]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -142,8 +150,8 @@
         "Caesarea was the port city Herod the Great built between about 22 and 10 BC and named for Caesar Augustus. It was the seat of the Roman governors of Judea, Pontius Pilate among them. Its ruins are in Caesarea National Park in Israel, on the coast south of Haifa.[^wikipedia-caesarea-maritima]"
       ],
       "family": [
-        "The Bible names no parents or wife for Philip. His name is Greek, as are the names of all the Seven, and he may have been one of the Greek-speaking Jews whose widows were being overlooked (Acts 6:1).[^wikipedia-philip-the-evangelist]",
-        "Luke records that “He had four unmarried daughters who prophesied” (Acts 21:9). Papias, a bishop of Hierapolis, is said to have heard stories from the daughters of Philip, among them that a dead man was raised in his day.[^eusebius-church-history-3]"
+        "The Bible names no parents or wife for Philip. His name is Greek, as are the names of all the Seven, and he may have been among the Greek-speaking believers, the Hellenists, whose widows were being overlooked (Acts 6:1).",
+        "Luke records that “He had four unmarried daughters who prophesied” (Acts 21:9). Papias, a bishop of Hierapolis, is said to have heard stories from the daughters of Philip, and Eusebius says Papias reported that someone rose from the dead in his own time.[^eusebius-church-history-3]"
       ],
       "role": [
         "Philip was one of the Seven. When the Greek-speaking believers complained that their widows were overlooked “in the daily distribution of food,” the Twelve asked the church to choose seven men “full of the Spirit and wisdom” for the work (Acts 6:1-3). Philip is named second, after Stephen (Acts 6:5).",

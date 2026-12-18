@@ -30,9 +30,15 @@
       "sources": ["wikipedia-shebna"]
     },
     {
-      "text": "An inscription over a tomb door at Silwan, near Jerusalem, found in 1870 and now in the British Museum, is thought by some to be from Shebna's tomb.",
+      "text": "A lintel inscription over a tomb door at Silwan, near Jerusalem, found in 1870 and now in the British Museum, names an official “over the house.” The owner's name is broken, and a link to Shebna is only a conjecture.",
       "certainty": "speculative",
       "sources": ["wikipedia-royal-steward-inscription"]
+    },
+    {
+      "text": "Easton's old dictionary says Shebna means “tender youth,” that he was treasurer over Hezekiah's household and lost his post for pride, and that Shebna the scribe may be a different man.",
+      "certainty": "consensus",
+      "refs": ["Isa 22:15-25"],
+      "sources": ["rp241b-easton-shebna"]
     }
   ],
   "tags": {
@@ -40,5 +46,6 @@
     "people": ["hezekiah", "eliakim", "isaiah"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

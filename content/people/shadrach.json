@@ -12,7 +12,7 @@
   },
   "aliases": ["Hananiah"],
   "placeholder": "young-man",
-  "summary": "The Babylonian name of Hananiah, one of Daniel's three friends from Judah. He refused to bow to the king's golden statue and walked unharmed in the furnace.",
+  "summary": "Hananiah's Babylonian name. A friend of Daniel taken from Judah, he refused to bow to the king's statue and came out of the furnace unharmed.",
   "claims": [
     {
       "text": "Hananiah was one of the young men of Judah taken to Babylon, and the chief official named him Shadrach.",
@@ -33,6 +33,11 @@
       "text": "Thrown into the blazing furnace, they came out unharmed, and the king saw a fourth figure walking with them.",
       "certainty": "scripture",
       "refs": ["Dan 3:25-26"]
+    },
+    {
+      "text": "His Hebrew name Hananiah means “Yah is gracious.” Scholars read the furnace story as a legend that may rest on a real event, and a proposed link to officials on a Babylonian tablet is doubted. Easton's old dictionary says the furnace stood on the plain of Dura.",
+      "certainty": "consensus",
+      "sources": ["rp241b-wikipedia-shadrach", "rp241b-easton-shadrach"]
     }
   ],
   "tags": {
@@ -40,5 +45,6 @@
     "people": ["daniel", "nebuchadnezzar", "meshach", "abednego"],
     "places": ["babylon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

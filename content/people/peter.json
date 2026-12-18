@@ -14,7 +14,7 @@
   "portrait": "peter",
   "aliases": ["Simon", "Simon Peter", "Cephas"],
   "placeholder": "man",
-  "summary": "A Galilean fisherman, first of the Twelve in Mark's list. He says Jesus is the Christ, then denies him three times. Tradition links him to Mark's Gospel.",
+  "summary": "A Galilean fisherman, first of the Twelve. He called Jesus the Christ, then denied him three times, and later led the church in Jerusalem.",
   "claims": [
     {
       "text": "Mark lists Simon first among the twelve Jesus appointed and says Jesus gave him the name Peter.",
@@ -60,7 +60,7 @@
       "positions": [
         {
           "label": "Peter wrote it",
-          "text": "Some scholars, such as Simon Kistemaker, hold that Peter wrote both letters. Jerome first suggested that Peter used different secretaries, which would explain why the Greek differs from 1 Peter.",
+          "text": "Some scholars, such as Simon Kistemaker, hold that one author wrote both letters. Jerome noted that many doubted 2 Peter because its style differs from 1 Peter; Wikipedia says he suggested Peter used different interpreters for each.",
           "sources": [
             "wikipedia-second-epistle-of-peter",
             "jerome-lives-of-illustrious-men"
@@ -104,9 +104,13 @@
       "section": "story"
     },
     {
-      "text": "Origen, quoted by Eusebius, said Peter was crucified at Rome head downward, as he himself had asked.",
+      "text": "Origen, quoted by Eusebius, said Peter was crucified at Rome head downward, as he himself had asked. Jerome puts his death in Nero's fourteenth year, and some modern scholars say AD 64-68.",
       "certainty": "tradition",
-      "sources": ["wikipedia-saint-peter", "eusebius-church-history-3"],
+      "sources": [
+        "wikipedia-saint-peter",
+        "eusebius-church-history-3",
+        "jerome-lives-of-illustrious-men"
+      ],
       "section": "end"
     },
     {
@@ -140,7 +144,7 @@
       "positions": [
         {
           "label": "His bones",
-          "text": "Margherita Guarducci identified bones from a wall niche as Peter's, and Pope Paul VI said in 1968 they had been identified convincingly.",
+          "text": "Margherita Guarducci identified bones from a wall niche as Peter's, and Pope Paul VI said in 1968 they had been identified in a manner considered convincing.",
           "sources": ["wikipedia-saint-peters-tomb"]
         },
         {
@@ -149,6 +153,11 @@
           "sources": ["wikipedia-saint-peters-tomb"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Peter's death place and date are not certainly known, probably between AD 64 and 67, and that it finds no satisfactory evidence he was ever at Rome.",
+      "certainty": "consensus",
+      "sources": ["rp241a-easton-peter"]
     }
   ],
   "tags": {
@@ -166,6 +175,7 @@
     "places": ["babylon", "rome"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -177,7 +187,7 @@
       ],
       "family": [
         "His given name was Simon, son of Jonah or John (John 1:42). His brother Andrew brought him to Jesus. Peter was married: Jesus healed his mother-in-law, and Paul says Cephas took a believing wife on his travels (Mark 1:30; 1 Corinthians 9:5). The gospels say nothing more about his wife.[^wikipedia-saint-peter]",
-        "Jesus gave him the name Cephas, from the Aramaic for “rock”; Peter is the Greek form (John 1:42).[^wikipedia-saint-peter]"
+        "Jesus gave him the name Cephas, Aramaic for “rock” or “stone”; Peter is the Greek form (John 1:42). The exact meaning is disputed.[^wikipedia-saint-peter]"
       ],
       "role": [
         "Peter is a disciple, an apostle and a leader. He heads every list of the Twelve, and with James and John he saw the Transfiguration (Mark 9:2). When he called Jesus “the Christ, the Son of the living God”, Jesus answered, “on this rock I will build My church” (Matthew 16:16-18).",
@@ -198,7 +208,7 @@
       ],
       "end": [
         "Jesus told Peter that when he was old someone would lead him “where you do not want to go” (John 21:18). The New Testament does not tell how he died.",
-        "Origen, quoted by Eusebius, said Peter was crucified at Rome “with his head downwards”, as he himself had asked.[^wikipedia-saint-peter] Jerome and Eusebius dated his death to about the year 67 or 68.[^wikipedia-saint-peter] The story of Quo vadis, in which Peter meets Jesus while fleeing Rome, comes from the 2nd-century Acts of Peter.[^wikipedia-saint-peter]"
+        "Origen, quoted by Eusebius, said Peter was crucified at Rome “with his head downwards”, as he himself had asked.[^wikipedia-saint-peter] Jerome puts his death in the fourteenth year of Nero, about AD 67 or 68; some modern scholars say any time from 64 to 68.[^wikipedia-saint-peter][^jerome-lives-of-illustrious-men] The story of Quo vadis, in which Peter meets Jesus while fleeing Rome, comes from the 2nd-century Acts of Peter.[^wikipedia-saint-peter]"
       ],
       "later": [
         "The Catholic Church sees the pope as Peter's successor as bishop of Rome. Orthodox churches give Peter a primacy of honor. Many Protestants read the rock as his confession of faith.[^wikipedia-primacy-of-peter]",
@@ -206,7 +216,7 @@
       ],
       "outside": [
         "Tradition places Peter's grave under the high altar of Saint Peter's Basilica. In 1939 workmen found an ancient burial area beneath the church, which was dug for ten years.[^wikipedia-saint-peters-tomb]",
-        "Pius XII said in 1950 that no bones could be confirmed as Peter's with certainty. Later, Margherita Guarducci identified bones from a wall niche, and in 1968 Paul VI said they had been identified convincingly. Antonio Ferrua, who led the dig, was not convinced.[^wikipedia-saint-peters-tomb]"
+        "Pius XII said in 1950 that no bones could be confirmed as Peter's with certainty. Later, Margherita Guarducci identified bones from a wall niche, and in 1968 Paul VI said they had been identified in a manner considered convincing. Antonio Ferrua, who led the dig, was not convinced.[^wikipedia-saint-peters-tomb]"
       ],
       "art": [
         "Caravaggio painted the Crucifixion of Saint Peter in 1601 for the Cerasi Chapel in Santa Maria del Popolo, Rome. It shows three men straining to raise the cross with Peter upside down.[^wikipedia-crucifixion-of-saint-peter-caravaggio] Artists often show Peter with keys, and sometimes with a rooster.[^wikipedia-saint-peter]"
@@ -250,7 +260,7 @@
       },
       "outside": {
         "kind": "in-dispute",
-        "text": "Are the bones under Saint Peter's really his? Paul VI said in 1968 they had been identified convincingly. Antonio Ferrua, who led the dig, was not convinced. Many accept the site itself as his first burial place.[^wikipedia-saint-peters-tomb]"
+        "text": "Are the bones under Saint Peter's really his? Paul VI said in 1968 they had been identified in a manner considered convincing. Antonio Ferrua, who led the dig, was not convinced. The clear modern consensus is that the site was his original burial place, though the bones themselves are unproven.[^wikipedia-saint-peters-tomb]"
       }
     }
   }

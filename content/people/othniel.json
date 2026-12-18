@@ -12,12 +12,30 @@
     "translit": "ʿOtniʾel"
   },
   "placeholder": "soldier",
-  "summary": "Caleb's nephew, who captured Debir and married Acsah. He later became the first of the judges of Israel.",
+  "summary": "Caleb's kinsman, usually read as his nephew, who captured Debir and married Acsah. Judges presents him as Israel's first judge.",
   "claims": [
     {
-      "text": "Othniel son of Kenaz captured Debir and married Caleb's daughter Acsah.",
+      "text": "Othniel son of Kenaz, called the brother of Caleb, captured Debir and married Caleb's daughter Acsah.",
       "certainty": "scripture",
       "refs": ["Josh 15:17"]
+    },
+    {
+      "text": "The Hebrew \"brother of Caleb\" is ambiguous: it can mean Kenaz was Caleb's brother, making Othniel his nephew, or that Othniel was Caleb's brother. Wikipedia notes the Talmud takes the second reading; Easton's old dictionary calls him Caleb's younger brother.",
+      "certainty": "debated",
+      "refs": ["Josh 15:17", "Judg 1:13"],
+      "sources": ["wikipedia-othniel", "rp241a-easton-othniel"],
+      "positions": [
+        {
+          "label": "Nephew",
+          "text": "Othniel was the son of Kenaz, who was Caleb's brother. Acsah would then be his cousin.",
+          "sources": ["wikipedia-othniel"]
+        },
+        {
+          "label": "Younger brother",
+          "text": "Othniel was Caleb's younger brother, and Acsah his niece.",
+          "sources": ["rp241a-easton-othniel"]
+        }
+      ]
     },
     {
       "text": "The Spirit of the LORD came on Othniel, and he rescued Israel from the king of Aram.",
@@ -25,9 +43,10 @@
       "refs": ["Judg 3:9-11"]
     },
     {
-      "text": "Othniel is presented as the first judge of Israel.",
+      "text": "Judges presents Othniel as the first judge of Israel; the land had rest forty years after he delivered it from the king of Aram.",
       "certainty": "consensus",
-      "sources": ["wikipedia-othniel"]
+      "refs": ["Judg 3:9-11"],
+      "sources": ["wikipedia-othniel", "rp241a-easton-othniel"]
     }
   ],
   "tags": {
@@ -35,5 +54,6 @@
     "people": ["caleb", "achsah"],
     "places": ["debir"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

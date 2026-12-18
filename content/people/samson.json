@@ -12,7 +12,7 @@
     "translit": "Shimshon"
   },
   "placeholder": "nazirite-strongman",
-  "summary": "A Nazirite from Zorah with great strength, who fought the Philistines alone. Delilah betrayed his secret, and he died pulling down the temple of Dagon in Gaza.",
+  "summary": "A Nazirite from Zorah with great strength who fought the Philistines. Delilah betrayed his secret, and he died pulling down a Philistine temple in Gaza.",
   "claims": [
     {
       "text": "An angel told his mother that he would be a Nazirite from the womb.",
@@ -27,12 +27,17 @@
     {
       "text": "He died when the temple of Dagon fell on the Philistines.",
       "certainty": "scripture",
-      "refs": ["Judg 16:29-30"]
+      "refs": ["Judg 16:21-30"]
     },
     {
-      "text": "His name is linked to the Hebrew word for sun. Most scholars today read him as a folk hero rather than a sun myth.",
+      "text": "His name comes from the Hebrew word for sun. The old idea that he was a sun myth has largely fallen out of favor, and a folk-hero reading is more popular among scholars.",
       "certainty": "consensus",
       "sources": ["wikipedia-samson"]
+    },
+    {
+      "text": "Easton's old dictionary calls him the first Nazirite named in Scripture, a son of Manoah of Zorah, and suggests his twenty years as judge may overlap Eli's last twenty.",
+      "certainty": "consensus",
+      "sources": ["rp241b-easton-samson"]
     }
   ],
   "tags": {
@@ -40,5 +45,6 @@
     "people": ["delilah"],
     "places": ["zorah", "gaza"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

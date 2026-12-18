@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "king",
-  "summary": "Son of Remaliah and king of Israel in Samaria. He joined Rezin of Aram against King Ahaz of Judah, the crisis behind Isaiah's Immanuel sign.",
+  "summary": "Son of Remaliah and king of Israel in Samaria. He joined Rezin of Aram against Ahaz of Judah, the crisis of Isaiah's Immanuel sign.",
   "claims": [
     {
       "text": "Pekah son of Remaliah became king of Israel and reigned in Samaria.",
@@ -30,9 +30,33 @@
       "refs": ["Isa 7:4"]
     },
     {
-      "text": "Pekah allied with Rezin of Damascus against Judah, and Ahaz appealed to Tiglath-Pileser III of Assyria. William F. Albright dated his reign to about 737 to 732 BC.",
+      "text": "Pekah allied with Rezin of Damascus against Judah, and Ahaz appealed to Tiglath-Pileser III of Assyria.",
       "certainty": "consensus",
       "sources": ["wikipedia-pekah", "wikipedia-syro-ephraimite-war"]
+    },
+    {
+      "text": "Kings gives Pekah a twenty-year reign, but that does not fit the Assyrian and other biblical dates, so scholars date it differently. Albright has 737-732 BC. Thiele proposed a rival reign in Gilead from about 752 BC, with sole rule from about 740 BC.",
+      "certainty": "debated",
+      "refs": ["2Kgs 15:27"],
+      "sources": ["wikipedia-pekah"],
+      "positions": [
+        {
+          "label": "A short reign",
+          "text": "Albright dates it to 737-732 BC.",
+          "sources": ["wikipedia-pekah"]
+        },
+        {
+          "label": "A rival reign first",
+          "text": "Thiele reads the twenty years as starting with a rival reign in Gilead, an inference critics dispute.",
+          "sources": ["wikipedia-pekah"]
+        }
+      ]
+    },
+    {
+      "text": "Pekah had been a captain under King Pekahiah, killed him with a band of Gileadites and took the throne. Hoshea son of Elah later killed Pekah and became king.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 15:25", "2Kgs 15:30"],
+      "sources": ["rp241a-easton-pekah"]
     }
   ],
   "tags": {
@@ -40,5 +64,6 @@
     "people": ["ahaz", "rezin", "isaiah"],
     "places": ["samaria", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

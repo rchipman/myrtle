@@ -12,26 +12,30 @@
   },
   "aliases": ["Osnappar", "Asnapper", "Ashurbanipal"],
   "placeholder": "babylonian",
-  "summary": "The last great king of Assyria, who ruled from Nineveh while Nahum spoke against it. He sacked Thebes in Egypt, gathered a famous library, and had his lion hunts carved in stone.",
+  "summary": "The last great king of Assyria. He sacked Thebes in Egypt, gathered a famous library, and had his lion hunts carved in stone.",
   "claims": [
     {
-      "text": "Ezra remembers the great and honorable Ashurbanipal, who deported peoples and settled them in Samaria.",
+      "text": "Ezra 4:10 names “the great and noble Osnappar,” who deported peoples and settled them in the cities of Samaria.",
       "certainty": "scripture",
       "refs": ["Ezra 4:10"]
     },
     {
-      "text": "He ruled the Neo-Assyrian Empire from 669 BC until his death in 631 BC. He is almost certainly the Osnappar of Ezra 4:10.",
+      "text": "Ashurbanipal ruled the Neo-Assyrian Empire from 669 BC until his death, usually dated 631 BC. Osnappar is usually identified with him, though Ellicott's old commentary doubted it.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ashurbanipal"]
+      "sources": [
+        "wikipedia-ashurbanipal",
+        "rp241a-easton-asnapper",
+        "rp241a-ellicott-ezra-4"
+      ]
     },
     {
-      "text": "His army sacked Thebes in 663 BC, the event Nahum points to in Nahum 3:8-10.",
+      "text": "His army sacked Thebes in 663 BC. Scholars link this to Nahum's mention of No-Amon (Thebes), whose people went into captivity.",
       "certainty": "consensus",
       "refs": ["Nah 3:8-10"],
-      "sources": ["wikipedia-sack-of-thebes"]
+      "sources": ["wikipedia-sack-of-thebes", "rp241a-cambridge-nahum-3"]
     },
     {
-      "text": "His older brother Shamash-shum-ukin, king of Babylon, rebelled in 652 BC and died when Ashurbanipal took Babylon in 648 BC.",
+      "text": "His older brother Shamash-shum-ukin, king of Babylon, rebelled in 652 BC. Babylon fell in 648 BC, and the brother's fate is uncertain.",
       "certainty": "consensus",
       "sources": ["wikipedia-ashurbanipal"]
     },
@@ -41,12 +45,14 @@
       "sources": ["wikipedia-ashurbanipal", "wikipedia-library-of-ashurbanipal"]
     },
     {
-      "text": "Stone reliefs from his palace show him hunting lions, a display of his power to protect his land.",
+      "text": "Stone reliefs from his North Palace at Nineveh, made about 645 to 635 BC, show him killing lions, a royal privilege in Mesopotamia with a possible religious side.",
       "certainty": "consensus",
-      "sources": [
-        "wikipedia-lion-hunt-of-ashurbanipal",
-        "wikipedia-ashurbanipal"
-      ]
+      "sources": ["wikipedia-lion-hunt-of-ashurbanipal"]
+    },
+    {
+      "text": "Easton's old dictionary calls him luxurious, ambitious and cruel, yet a generous patron of learning, and says his brother's rebellion in Babylon shook his empire.",
+      "certainty": "consensus",
+      "sources": ["rp241a-easton-asnapper"]
     }
   ],
   "tags": {
@@ -54,5 +60,6 @@
     "people": ["nahum-nah-1-1", "sennacherib"],
     "places": ["nineveh", "assyria", "thebes", "samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

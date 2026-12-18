@@ -33,6 +33,12 @@
       "text": "When David heard what she had done, he gave Saul and Jonathan an honored burial.",
       "certainty": "scripture",
       "refs": ["2Sam 21:11-14"]
+    },
+    {
+      "text": "Abner's taking of Rizpah, Saul's concubine, led to his quarrel with Ish-bosheth and his turn to David. Her two sons were Armoni and Mephibosheth.",
+      "certainty": "scripture",
+      "refs": ["2Sam 3:7-12", "2Sam 21:8"],
+      "sources": ["rp241b-easton-rizpah", "rp241b-wikipedia-rizpah"]
     }
   ],
   "tags": {
@@ -40,5 +46,6 @@
     "people": ["saul", "david"],
     "places": ["gibeon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
