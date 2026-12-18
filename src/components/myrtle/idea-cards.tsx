@@ -195,15 +195,20 @@ export function IdeaCards({
                   : (idea.heads?.[card.index - 1] ?? idea.title)}
               </h3>
             )}
-            {picture}
-            <div className="prose-myrtle">
-              {card.index === 0 ? (
-                <DropCapParagraph rest={body(0)}>
-                  {idea.body[0]}
-                </DropCapParagraph>
-              ) : (
-                <p>{body(card.index)}</p>
-              )}
+            {/* flow-root holds the floated medallion inside this block, so
+                whatever follows (the scripture divider, the quote) starts
+                below it, never under it. */}
+            <div className="flow-root">
+              {picture}
+              <div className="prose-myrtle">
+                {card.index === 0 ? (
+                  <DropCapParagraph rest={body(0)}>
+                    {idea.body[0]}
+                  </DropCapParagraph>
+                ) : (
+                  <p>{body(card.index)}</p>
+                )}
+              </div>
             </div>
             {verses?.[card.index] && (
               <QuoteBlock
@@ -222,7 +227,7 @@ export function IdeaCards({
               {/* The rule's icon or medallion rises above the figure; the
                   deck's track clips above its cards, so leave it room. */}
               <WorkQuoteBlock
-                className="mt-5 max-w-(--read-measure)"
+                className="mt-5 flow-root max-w-(--read-measure)"
                 quote={q}
                 credit={credits?.[q.source]}
                 portrait={q.person ? portraits?.[q.person] : undefined}
@@ -243,8 +248,10 @@ export function IdeaCards({
         return (
           <>
             {picture}
+            {/* flow-root: the quote and its divider sit beside the
+                medallion, never under it. */}
             <QuoteStack
-              className="mt-5 max-w-(--read-measure)"
+              className="mt-5 flow-root max-w-(--read-measure)"
               quotes={[card.index, ...(card.also ?? [])].map(view)}
             />
           </>
