@@ -1,5 +1,15 @@
 import { describe as group, expect, it } from "vitest";
-import { article, breadcrumbs, describe, jsonLd } from "./seo";
+import {
+  article,
+  bookTitle,
+  breadcrumbs,
+  describe,
+  entityTitle,
+  idQualifier,
+  eraTitle,
+  jsonLd,
+  referenceTitle,
+} from "./seo";
 
 const parse = (p: { dangerouslySetInnerHTML: { __html: string } }) =>
   JSON.parse(p.dangerouslySetInnerHTML.__html);
@@ -56,5 +66,43 @@ group("breadcrumbs", () => {
 group("describe", () => {
   it("cuts at a word with an ellipsis", () => {
     expect(describe("one two three four", 12)).toBe("one two…");
+  });
+});
+
+group("search titles", () => {
+  it("say what a sheet is, and stay within a result's width", () => {
+    expect(entityTitle("person", "Aaron")).toBe(
+      "Aaron in the Bible: life and story",
+    );
+    expect(entityTitle("place", "Babylon")).toBe(
+      "Babylon in the Bible: where it was",
+    );
+    expect(entityTitle("theme", "Covenant")).toBe(
+      "Covenant in the Bible: what it means",
+    );
+    expect(entityTitle("power", "Egypt")).toBe("Egypt in the Bible");
+    expect(entityTitle("person", "Nebuchadnezzar of Babylon the Great")).toBe(
+      "Nebuchadnezzar of Babylon the Great in the Bible",
+    );
+    expect(referenceTitle("cubit")).toBe("Cubit in the Bible: then and now");
+    expect(bookTitle("Genesis")).toBe("Genesis: summary and key ideas");
+    expect(eraTitle("The Age of the Patriarchs")).toBe(
+      "The Age of the Patriarchs: people, places and story",
+    );
+    expect(eraTitle("The Age of the Patriarchs and Judges Long")).toBe(
+      "The Age of the Patriarchs and Judges Long",
+    );
+  });
+
+  it("tells two sheets of one name apart by their ids", () => {
+    expect(idQualifier("zechariah-father-of-john", "Zechariah")).toBe(
+      "father of John",
+    );
+    expect(idQualifier("amaziah-amos-7-10", "Amaziah")).toBe("Amos 7:10");
+    expect(idQualifier("ahaziah-of-israel", "Ahaziah")).toBe("of Israel");
+    expect(idQualifier("amaziah", "Amaziah")).toBeUndefined();
+    expect(
+      entityTitle("person", "Micah", idQualifier("micah-jer-26-18", "Micah")),
+    ).toBe("Micah (Jer 26:18) in the Bible: life and story");
   });
 });

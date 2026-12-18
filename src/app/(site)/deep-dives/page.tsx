@@ -14,7 +14,7 @@ import { PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
-  title: "Deep dives",
+  title: "Bible deep dives: long reads on people and places",
   ...canonical("/deep-dives"),
   description:
     "Long looks at the Bible's main people, places, objects and ideas: in Scripture, in history, on the map and in the world since.",

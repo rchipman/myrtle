@@ -83,3 +83,87 @@ export function describe(text: string, max = 160): string {
   const at = cut.lastIndexOf(" ");
   return `${(at > max / 2 ? cut.slice(0, at) : cut).replace(/[\s,;:.]+$/, "")}…`;
 }
+
+/**
+ * Search titles (seo-titles, 2026-12-18): what a searcher types is "who was
+ * Aaron", "Babylon in the Bible", "what is a cubit", so a sheet's title says
+ * what it is as well as its name. The site's " · Myrtle" is added by the
+ * root template; a title is kept under 52 characters so the whole stays in
+ * the 60 a result shows, and falls back to "X in the Bible" when the tail
+ * would not fit.
+ */
+const TITLE_TAILS: Record<string, string> = {
+  person: "life and story",
+  place: "where it was",
+  theme: "what it means",
+  object: "what it was",
+};
+const TITLE_ROOM = 52;
+
+export function entityTitle(
+  kind: string,
+  name: string,
+  qualifier?: string,
+): string {
+  const base = `${qualifier ? `${name} (${qualifier})` : name} in the Bible`;
+  const tail = TITLE_TAILS[kind];
+  const full = tail ? `${base}: ${tail}` : base;
+  return full.length <= TITLE_ROOM ? full : base;
+}
+
+/** A Then & Now entry: "Cubit in the Bible: then and now". */
+export function referenceTitle(term: string): string {
+  const name = term.charAt(0).toUpperCase() + term.slice(1);
+  const full = `${name} in the Bible: then and now`;
+  return full.length <= TITLE_ROOM ? full : `${name}: then and now`;
+}
+
+/** A book page: "Genesis: summary and key ideas". */
+export function bookTitle(title: string): string {
+  const full = `${title}: summary and key ideas`;
+  return full.length <= TITLE_ROOM ? full : title;
+}
+
+/** An era's front door: "The Age of the Patriarchs: people, places, story". */
+export function eraTitle(title: string): string {
+  const full = `${title}: people, places and story`;
+  return full.length <= TITLE_ROOM ? full : title;
+}
+
+const LOWER = new Set([
+  "of",
+  "the",
+  "a",
+  "an",
+  "and",
+  "in",
+  "father",
+  "mother",
+  "son",
+  "wife",
+  "king",
+  "queen",
+  "prophet",
+  "priest",
+  "high",
+  "judge",
+  "daughter",
+]);
+
+/**
+ * What tells apart two sheets of one name, read from the id: "zechariah" and
+ * "zechariah-father-of-john" give "father of John"; "amaziah-amos-7-10" gives
+ * "Amos 7:10". Undefined for the plain id.
+ */
+export function idQualifier(id: string, name: string): string | undefined {
+  const own = name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  if (!id.startsWith(`${own}-`)) return undefined;
+  const rest = id.slice(own.length + 1).split("-");
+  const num = rest.findIndex((w) => /^\d+$/.test(w));
+  if (num > 0 && rest.slice(num).every((w) => /^\d+$/.test(w)))
+    return `${cap(rest[0])}${rest.length > 1 && num > 1 ? ` ${rest.slice(1, num).join(" ")}` : ""} ${rest.slice(num).join(":")}`;
+  return rest
+    .map((w, i) => (LOWER.has(w) && (i > 0 || rest.length > 1) ? w : cap(w)))
+    .join(" ");
+}
+const cap = (w: string) => w.charAt(0).toUpperCase() + w.slice(1);

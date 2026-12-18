@@ -8,7 +8,7 @@ import { visiblePaths, type VisiblePath } from "@/lib/content/paths";
 import { journeyAwards } from "@/lib/content/site-content";
 
 export const metadata: Metadata = {
-  title: "Paths",
+  title: "Bible reading paths: the whole story and more",
   ...canonical("/paths"),
   description:
     "Guided paths through the Bible: the whole story, shorter paths on one theme, and paths that follow one person, place or thing, each with its own award.",

@@ -6,10 +6,10 @@ import { bibleHref } from "@/lib/bible/bible-href";
 import { ChapterGrid } from "@/components/bible/chapter-grid";
 
 export const metadata: Metadata = {
-  title: "The Bible",
+  title: "Read the Bible online, chapter by chapter",
   ...canonical("/bible"),
   description:
-    "Read the whole Bible chapter by chapter, with every person and place named in the text explained.",
+    "Read the whole Bible chapter by chapter. Every chapter is read aloud, free, and every person and place named in the text is explained.",
 };
 
 const TESTAMENTS: Array<{ id: Testament; title: string }> = [

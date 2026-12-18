@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonical, describe } from "@/lib/seo";
+import { canonical, describe, eraTitle } from "@/lib/seo";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
@@ -44,8 +44,10 @@ export async function generateMetadata({
   const door = doorFor((await params).era);
   if (!door) return {};
   return {
-    title: door.title,
-    description: describe(door.dek),
+    title: eraTitle(door.title),
+    description: describe(
+      `${door.dek} Its people, places, key ideas and the books it is read in.`,
+    ),
     ...canonical(`/eras/${(await params).era}`),
     ...shareCard(door.cover?.image),
   };

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonical, describe } from "@/lib/seo";
+import { canonical, describe, entityTitle, idQualifier } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { Fragment } from "react";
 import { EraArt } from "@/components/atlas/atlas-timeline";
@@ -92,7 +92,15 @@ export async function generateMetadata({
   const e = byKey(key);
   return e
     ? {
-        title: e.name,
+        title: entityTitle(
+          e.kind,
+          e.name,
+          visible().some(
+            (o) => o.kind === e.kind && o.name === e.name && o.id !== e.id,
+          )
+            ? idQualifier(e.id, e.name)
+            : undefined,
+        ),
         description: describe(e.summary),
         ...canonical(`/glossary/${key}`),
       }

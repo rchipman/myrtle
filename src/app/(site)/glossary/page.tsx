@@ -8,7 +8,7 @@ import {
 } from "@/lib/glossary";
 
 export const metadata: Metadata = {
-  title: "Glossary",
+  title: "Bible glossary: people, places and terms",
   ...canonical("/glossary"),
   description:
     "Every person, place, object and idea in Myrtle, and the old measures, money, times and customs, from A to Z.",
