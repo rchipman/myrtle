@@ -2043,6 +2043,19 @@ export function useLeaves(n: number, openAt = 0, openTo?: number, keys = true) {
   return { open, moving, go };
 }
 
+/**
+ * When a turning leaf is edge-on: the turn runs .7s on cubic-bezier(.3,.1,.25,1),
+ * which is at its half (90 degrees) after about .22s. A face's visibility flips
+ * then, not later: at .35s the leaf was drawn by neither face for about a
+ * tenth of a second, and the book (the cover, at its opening) blinked out
+ * mid-turn (opening-book-phone).
+ */
+export const LEAF_TURN_S = 0.7;
+export const LEAF_EASE = [0.3, 0.1, 0.25, 1] as const;
+/** Seconds into the turn at which a face's visibility flips (test: it is the edge-on moment). */
+export const EDGE_ON_S = 0.22;
+const EDGE_ON = `visibility 0s linear ${EDGE_ON_S}s`;
+
 /** The leaves themselves: each a right-hand page on its front and the next left-hand page on its back. */
 export function Leaves({
   leaves,
@@ -2120,7 +2133,7 @@ export function Leaves({
                     transformOrigin: "left center",
                     transformStyle: "preserve-3d",
                     transform: `rotateY(${turned ? -180 : 0}deg)`,
-                    transition: "transform .7s cubic-bezier(.3,.1,.25,1)",
+                    transition: `transform ${LEAF_TURN_S}s cubic-bezier(${LEAF_EASE.join(",")})`,
                     zIndex: moving === i ? 100 : turned ? i + 1 : n - i,
                   }}
                 >
@@ -2134,7 +2147,7 @@ export function Leaves({
                       // WebKit stops culling back faces under the phone's
                       // clipping window, so each face also hides once it has
                       // turned away: halfway through the turn, edge-on
-                      transition: "visibility 0s linear .35s",
+                      transition: EDGE_ON,
                     }}
                   >
                     {front}
@@ -2146,7 +2159,7 @@ export function Leaves({
                         background:
                           "linear-gradient(to right, rgba(60,40,10,.04), rgba(60,40,10,.32))",
                         opacity: turned ? 1 : 0,
-                        transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                        transition: `opacity ${LEAF_TURN_S}s cubic-bezier(${LEAF_EASE.join(",")})`,
                       }}
                     />
                   </Face>
@@ -2158,7 +2171,7 @@ export function Leaves({
                       backfaceVisibility: "hidden",
                       transform: "rotateY(180deg)",
                       visibility: turned ? "visible" : "hidden",
-                      transition: "visibility 0s linear .35s",
+                      transition: EDGE_ON,
                     }}
                   >
                     {back}
@@ -2170,7 +2183,7 @@ export function Leaves({
                         background:
                           "linear-gradient(to left, rgba(60,40,10,.04), rgba(60,40,10,.32))",
                         opacity: turned ? 0 : 1,
-                        transition: "opacity .7s cubic-bezier(.3,.1,.25,1)",
+                        transition: `opacity ${LEAF_TURN_S}s cubic-bezier(${LEAF_EASE.join(",")})`,
                       }}
                     />
                   </Face>
