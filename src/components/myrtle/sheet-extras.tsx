@@ -7,6 +7,8 @@ import {
   type SheetSectionView,
 } from "@/lib/content/one-sheet-view";
 import { Footnote } from "./footnote";
+import { ClaimLine } from "./claim-line";
+import { OutsidePicture } from "./outside-picture";
 import { PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
@@ -39,6 +41,58 @@ export function SheetStats({
         </div>
       ))}
     </dl>
+  );
+}
+
+/**
+ * One section of a sheet, the same on a glossary sheet and a Then & Now
+ * term's: its heading, quick facts, prose, callout, sourced facts and
+ * picture. `para` renders the section's next paragraph (prose, then the
+ * callout's text) with its marked names and footnotes.
+ */
+export function SheetSection({
+  s,
+  notes,
+  para,
+  heading,
+}: {
+  s: SheetSectionView;
+  notes: Notes;
+  para: (key: string) => ReactNode;
+  heading: string;
+}) {
+  return (
+    <section aria-labelledby={`s-${s.key}`} className="mt-8">
+      <h2 id={`s-${s.key}`} className={heading}>
+        {s.title}
+      </h2>
+      <SheetStats stats={s.stats} notes={notes} />
+      {s.paragraphs.length > 0 && (
+        <div className="prose-myrtle">
+          {s.paragraphs.map((_, i) => (
+            <p key={i}>{para(s.key)}</p>
+          ))}
+        </div>
+      )}
+      {s.callout && (
+        <SheetCallout kind={s.callout.kind}>{para(s.key)}</SheetCallout>
+      )}
+      {s.claims.length > 0 && (
+        <div className="mt-3 space-y-4">
+          {s.claims.map((c) => (
+            <ClaimLine key={c.text} claim={c} notes={notes} />
+          ))}
+        </div>
+      )}
+      {s.figure && (
+        <OutsidePicture
+          img={s.figure}
+          sizes="(min-width: 768px) 42rem, 100vw"
+          aspect="aspect-[16/9]"
+          className="mt-6"
+        />
+      )}
+    </section>
   );
 }
 

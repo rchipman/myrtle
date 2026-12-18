@@ -301,6 +301,10 @@ export function sheetTypeOf(
   }
 }
 
+/** A Then & Now entry's sheet: the term outline unless it names another. */
+export const termSheetType = (t: { sheet?: { type?: SheetType } }) =>
+  t.sheet?.type ?? "term";
+
 /** The section keys a sheet type allows. */
 export const sectionKeys = (t: SheetType) =>
   new Set(SHEETS[t].sections.map((x) => x.key));

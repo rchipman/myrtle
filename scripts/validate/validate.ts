@@ -32,6 +32,7 @@ import {
   PLACEHOLDER_KINDS,
   isWorkQuote,
   type Claim,
+  type Entity,
   type GospelView,
   type Quote,
   type WorkQuote,
@@ -46,6 +47,8 @@ import {
   THEN,
   sectionKeys,
   sheetTypeOf,
+  termSheetType,
+  type SheetType,
 } from "../../src/lib/one-sheet";
 import { siteTarget } from "../../src/lib/content/targets";
 import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
@@ -431,6 +434,98 @@ export function validate(
     });
   }
 
+  // One sheet (an entity's or a Then & Now term's): sections, facts, callouts,
+  // figures, era lines and hover lines all name sections of its outline,
+  // and every footnote cites a real source.
+  const sheetChecks = (
+    file: string,
+    type: SheetType,
+    sheet: Entity["sheet"],
+    claims: Claim[],
+  ) => {
+    const keys = sectionKeys(type);
+    for (const [key, paras] of Object.entries(sheet?.sections ?? {})) {
+      if (!keys.has(key))
+        err(
+          file,
+          `sheet.sections.${key}`,
+          `"${key}" is not a section of the ${type} sheet`,
+        );
+      prose(file, `sheet.sections.${key}`, paras.map(stripCites));
+      // footnotes cite real sources (src/lib/content/footnotes.ts)
+      paras.forEach((p, i) =>
+        citedIds(p).forEach((id) =>
+          source(file, `sheet.sections.${key}.${i}`, id),
+        ),
+      );
+    }
+    // quick facts and callouts: on a real section, sourced (Rob, 2026-12-08)
+    for (const [key, stats] of Object.entries(sheet?.stats ?? {})) {
+      if (!keys.has(key))
+        err(
+          file,
+          `sheet.stats.${key}`,
+          `"${key}" is not a section of the ${type} sheet`,
+        );
+      stats.forEach((x, i) =>
+        source(file, `sheet.stats.${key}.${i}`, x.source),
+      );
+    }
+    for (const [key, c] of Object.entries(sheet?.callouts ?? {})) {
+      if (!keys.has(key))
+        err(
+          file,
+          `sheet.callouts.${key}`,
+          `"${key}" is not a section of the ${type} sheet`,
+        );
+      prose(file, `sheet.callouts.${key}`, [stripCites(c.text)]);
+      if (citedIds(c.text).length === 0)
+        err(
+          file,
+          `sheet.callouts.${key}`,
+          "a callout cites its source with [^source-id]",
+        );
+      citedIds(c.text).forEach((id) =>
+        source(file, `sheet.callouts.${key}`, id),
+      );
+    }
+    for (const [key, img] of Object.entries(sheet?.figures ?? {})) {
+      picture(file, `sheet.figures.${key}`, img);
+      if (!keys.has(key))
+        err(
+          file,
+          `sheet.figures.${key}`,
+          `"${key}" is not a section of the ${type} sheet`,
+        );
+    }
+    if (
+      Object.keys(sheet?.eras ?? {}).length > 0 &&
+      !SHEETS[type].hover.some(([k]) => k === THEN)
+    )
+      err(
+        file,
+        "sheet.eras",
+        `the ${type} sheet has no "Then" line; era lines are for places, peoples and powers`,
+      );
+    for (const line of Object.values(sheet?.eras ?? {}))
+      prose(file, "sheet.eras", [line]);
+    for (const key of Object.keys(sheet?.hover ?? {}))
+      if (!SHEETS[type].hover.some(([k]) => k === key))
+        err(
+          file,
+          `sheet.hover.${key}`,
+          `"${key}" is not a hover section of the ${type} sheet (${SHEETS[type].hover.map(([k]) => k).join(", ")})`,
+        );
+    claims.forEach((c, i) => {
+      if (c.section && !keys.has(c.section))
+        err(
+          file,
+          `claims.${i}.section`,
+          `"${c.section}" is not a section of the ${type} sheet`,
+        );
+    });
+  };
+
   // ---- entities
   for (const e of content.entities) {
     if (e.portrait && !portraitIds.has(e.portrait))
@@ -438,94 +533,11 @@ export function validate(
     e.claims.forEach((c, i) => claim(e.file, `claims.${i}`, c));
     tags(e.file, e.tags);
     // its one sheet: sections and claims name sections of its outline
-    {
-      const type = sheetTypeOf(e);
-      const keys = sectionKeys(type);
-      for (const [key, paras] of Object.entries(e.sheet?.sections ?? {})) {
-        if (!keys.has(key))
-          err(
-            e.file,
-            `sheet.sections.${key}`,
-            `"${key}" is not a section of the ${type} sheet`,
-          );
-        prose(e.file, `sheet.sections.${key}`, paras.map(stripCites));
-        // footnotes cite real sources (src/lib/content/footnotes.ts)
-        paras.forEach((p, i) =>
-          citedIds(p).forEach((id) =>
-            source(e.file, `sheet.sections.${key}.${i}`, id),
-          ),
-        );
-      }
-      // quick facts and callouts: on a real section, sourced (Rob, 2026-12-08)
-      for (const [key, stats] of Object.entries(e.sheet?.stats ?? {})) {
-        if (!keys.has(key))
-          err(
-            e.file,
-            `sheet.stats.${key}`,
-            `"${key}" is not a section of the ${type} sheet`,
-          );
-        stats.forEach((x, i) =>
-          source(e.file, `sheet.stats.${key}.${i}`, x.source),
-        );
-      }
-      for (const [key, c] of Object.entries(e.sheet?.callouts ?? {})) {
-        if (!keys.has(key))
-          err(
-            e.file,
-            `sheet.callouts.${key}`,
-            `"${key}" is not a section of the ${type} sheet`,
-          );
-        prose(e.file, `sheet.callouts.${key}`, [stripCites(c.text)]);
-        if (citedIds(c.text).length === 0)
-          err(
-            e.file,
-            `sheet.callouts.${key}`,
-            "a callout cites its source with [^source-id]",
-          );
-        citedIds(c.text).forEach((id) =>
-          source(e.file, `sheet.callouts.${key}`, id),
-        );
-      }
-      for (const [key, img] of Object.entries(e.sheet?.figures ?? {})) {
-        picture(e.file, `sheet.figures.${key}`, img);
-        if (!keys.has(key))
-          err(
-            e.file,
-            `sheet.figures.${key}`,
-            `"${key}" is not a section of the ${type} sheet`,
-          );
-      }
-      // every person and place sheet says how to say its name (Rob, 2026-12-08:
-      // "one sheets should always have pronunciation")
-      if ((e.kind === "person" || e.kind === "place") && !e.say)
-        err(e.file, "say", "people and places need a pronunciation (`say`)");
-      if (
-        Object.keys(e.sheet?.eras ?? {}).length > 0 &&
-        !SHEETS[type].hover.some(([k]) => k === THEN)
-      )
-        err(
-          e.file,
-          "sheet.eras",
-          `the ${type} sheet has no "Then" line; era lines are for places, peoples and powers`,
-        );
-      for (const line of Object.values(e.sheet?.eras ?? {}))
-        prose(e.file, "sheet.eras", [line]);
-      for (const key of Object.keys(e.sheet?.hover ?? {}))
-        if (!SHEETS[type].hover.some(([k]) => k === key))
-          err(
-            e.file,
-            `sheet.hover.${key}`,
-            `"${key}" is not a hover section of the ${type} sheet (${SHEETS[type].hover.map(([k]) => k).join(", ")})`,
-          );
-      e.claims.forEach((c, i) => {
-        if (c.section && !keys.has(c.section))
-          err(
-            e.file,
-            `claims.${i}.section`,
-            `"${c.section}" is not a section of the ${type} sheet`,
-          );
-      });
-    }
+    sheetChecks(e.file, sheetTypeOf(e), e.sheet, e.claims);
+    // every person and place sheet says how to say its name (Rob, 2026-12-08:
+    // "one sheets should always have pronunciation")
+    if ((e.kind === "person" || e.kind === "place") && !e.say)
+      err(e.file, "say", "people and places need a pronunciation (`say`)");
     if (e.kind === "place")
       e.location?.sources.forEach((s, i) =>
         source(e.file, `location.sources.${i}`, s),
@@ -1093,6 +1105,8 @@ export function validate(
     t.refs.forEach((r, i) => ref(t.file, `refs.${i}`, r));
     t.claims.forEach((c, i) => claim(t.file, `claims.${i}`, c));
     prose(t.file, "body", t.body);
+    // its full sheet, written to the term outline (full-sheets)
+    sheetChecks(t.file, termSheetType(t), t.sheet, t.claims);
     for (const f of [t.term, ...t.forms]) {
       const key = f.toLowerCase();
       const prev = terms.get(key);

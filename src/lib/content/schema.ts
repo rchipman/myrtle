@@ -1157,6 +1157,8 @@ export const ThenNow = z.object({
   refs: z.array(Ref).min(1),
   claims: z.array(Claim).min(1),
   status: Status,
+  /** Its full sheet, the term outline (full-sheets), shown on /reference/[id]. */
+  sheet: entityBase.sheet,
 });
 export type ThenNow = z.infer<typeof ThenNow>;
 

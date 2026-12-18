@@ -241,7 +241,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/segmented.tsx`: `Segmented`. One choice from a few.
 - `myrtle/settings-nav.tsx`: `SettingsNav`. The Settings page's contents.
 - `myrtle/sheet-atlas.tsx`: `SheetAtlas`. A sheet's map of the places around it.
-- `myrtle/sheet-extras.tsx`: `SheetStats`, `SheetCallout`. A sheet section's quick facts and callout.
+- `myrtle/sheet-extras.tsx`: `SheetStats`, `SheetCallout`, `SheetSection`. A sheet section's quick facts and callout; one whole section (heading, facts, prose, callout, claims, figure), shared by the glossary and Then & Now sheets.
 - `myrtle/sheet-rail.tsx`: `SheetRail`. A sheet's right-hand rail: contents and related links.
 - `myrtle/side-sketch.tsx`: `SideSketch`. A page beside a tall sketch.
 - `myrtle/skeleton.tsx`: `SkLine`, `SkBlock`, `SkCircle`, `SkPill`, `Skeleton`, `SkHeading`, `SkParagraph`, `SkCard`, `SkRow`, `SkVerses`, `SkChoices`. The skeleton atoms.

@@ -36,8 +36,10 @@ export type SheetView = {
 
 export type HoverFact = { label: string; text: string };
 
-export function sheetView(e: Entity): SheetView {
-  const type = sheetTypeOf(e);
+export function sheetView(
+  e: Pick<Entity, "sheet" | "claims">,
+  type: SheetType = sheetTypeOf(e as Entity),
+): SheetView {
   const outline = SHEETS[type];
   const written = e.sheet?.sections ?? {};
   const sections = outline.sections

@@ -25,8 +25,7 @@ import { ReadingSurface } from "@/components/myrtle/reading-surface";
 import { OriginalName, SayName } from "@/components/myrtle/say-name";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Cited } from "@/components/myrtle/footnote";
-import { SheetCallout, SheetStats } from "@/components/myrtle/sheet-extras";
-import { OutsidePicture } from "@/components/myrtle/outside-picture";
+import { SheetSection } from "@/components/myrtle/sheet-extras";
 import { citedIds, numberNotes, stripCites } from "@/lib/content/footnotes";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { CountOpen } from "@/components/progress/count-open";
@@ -688,39 +687,12 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
 
             {rest.map((s) => (
               <Fragment key={s.key}>
-                <section aria-labelledby={`s-${s.key}`} className="mt-8">
-                  <h2 id={`s-${s.key}`} className={HEADING}>
-                    {s.title}
-                  </h2>
-                  <SheetStats stats={s.stats} notes={notes} />
-                  {s.paragraphs.length > 0 && (
-                    <div className="prose-myrtle">
-                      {s.paragraphs.map((_, i) => (
-                        <p key={i}>{para(s.key)}</p>
-                      ))}
-                    </div>
-                  )}
-                  {s.callout && (
-                    <SheetCallout kind={s.callout.kind}>
-                      {para(s.key)}
-                    </SheetCallout>
-                  )}
-                  {s.claims.length > 0 && (
-                    <div className="mt-3 space-y-4">
-                      {s.claims.map((c) => (
-                        <ClaimLine key={c.text} claim={c} notes={notes} />
-                      ))}
-                    </div>
-                  )}
-                  {s.figure && (
-                    <OutsidePicture
-                      img={s.figure}
-                      sizes="(min-width: 768px) 42rem, 100vw"
-                      aspect="aspect-[16/9]"
-                      className="mt-6"
-                    />
-                  )}
-                </section>
+                <SheetSection
+                  s={s}
+                  notes={notes}
+                  para={para}
+                  heading={HEADING}
+                />
                 {s.key === duringAfter && times}
               </Fragment>
             ))}

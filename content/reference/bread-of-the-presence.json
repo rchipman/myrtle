@@ -6,7 +6,7 @@
   "forms": ["consecrated bread", "showbread", "holy bread"],
   "summary": "Twelve loaves kept on a table before the LORD in the tabernacle and changed every Sabbath. David ate some when he fled from Saul.",
   "body": [
-    "The Bread of the Presence was twelve loaves set out in two rows on a gold-covered table in the tabernacle. Each Sabbath fresh loaves replaced the old ones, and the priests ate the old bread in a holy place. Older English Bibles call it showbread.",
+    "The Bread of the Presence was twelve loaves set out in two rows on a gold table in the tabernacle. Each Sabbath fresh loaves replaced the old ones, and the priests ate the old bread in a holy place. Older English Bibles call it showbread.",
     "At Nob, the priest Ahimelech had nothing else to give David's hungry men, so he gave them this holy bread (1 Samuel 21:6). Jesus later pointed to the story when people complained that his disciples picked grain on the Sabbath (Mark 2:25-26)."
   ],
   "refs": ["Lev 24:5-9", "1Sam 21:1-6", "Mark 2:25-26"],
@@ -24,9 +24,82 @@
     {
       "text": "Twelve loaves of fine flour were set in two rows, and the priests ate them each week. Presence bread is a closer translation than showbread.",
       "certainty": "consensus",
-      "sources": ["wikipedia-showbread", "rrf-easton-shewbread"]
+      "sources": ["wikipedia-showbread"]
     }
   ],
   "status": "draft",
-  "checked": "2026-12-18"
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "The Bread of the Presence was twelve loaves of bread kept on a gold-covered table in the tabernacle, and later in the temple, “before the LORD.” Every Sabbath the priests set out fresh loaves and ate the old ones in a holy place. Older Bibles call it showbread. Once, when David was on the run and hungry, a priest gave him this holy bread, and Jesus later told that story to make a point about the Sabbath."
+      ],
+      "kind": [
+        "The Bread of the Presence was a standing offering: bread kept before God at all times. God tells Moses, “place the Bread of the Presence on the table before Me at all times” (Exodus 25:30).",
+        "Its Hebrew name, lechem ha-panim, means “bread of the faces,” and “presence bread” is a closer English rendering. The King James Version calls it “shewbread,” which is where the older name showbread comes from.[^wikipedia-showbread]"
+      ],
+      "how": [
+        "The priests baked twelve loaves of fine flour, “using two-tenths of an ephah for each loaf,” and set them “in two rows—six per row—on the table of pure gold before the LORD,” with pure frankincense beside each row (Leviticus 24:5-7). The bread belonged to Aaron and his sons, “who are to eat it in a holy place” (Leviticus 24:9).",
+        "The table was made of acacia wood overlaid with gold, two cubits long, a cubit wide and a cubit and a half high, with rings and poles for carrying it (Exodus 25:23-28). It stood in the Holy Place on the north side, outside the veil (Exodus 40:22). Chronicles says the Kohathites, a family of Levites, prepared the rows of bread every Sabbath (1 Chronicles 9:32).",
+        "Later Jewish writers add details. Josephus says the loaves were unleavened and baked the day before the Sabbath, and the Talmud says one priestly family, the House of Garmu, baked them and kept their method secret.[^wikipedia-showbread]"
+      ],
+      "today-terms": [
+        "In today’s terms, think of a table that is never cleared: a small table about a yard long, always set with twelve large loaves, with the bread changed once a week.[^wikipedia-showbread] Its name pointed to God’s presence: the loaves lay “before the LORD” (Leviticus 24:6)."
+      ],
+      "why": [
+        "The bread comes into the story at Nob. David, running from King Saul, asks the priest Ahimelech for food. “There is no common bread on hand,” the priest says, “but there is some consecrated bread.” So he gives David the Bread of the Presence, “which had been removed from before the LORD and replaced with hot bread on the day it was taken away” (1 Samuel 21:4-6).[^wikipedia-ahimelech]",
+        "Jesus uses that story when Pharisees complain that his disciples are picking grain on the Sabbath. David “entered the house of God and ate the consecrated bread, which was lawful only for the priests,” he says, and then, “The Sabbath was made for man, not man for the Sabbath” (Mark 2:26-27). In Matthew he adds, “One greater than the temple is here” (Matthew 12:6)."
+      ],
+      "kept": [
+        "The bread was kept first in the tabernacle and then in Solomon’s temple, which had “the golden table on which was placed the Bread of the Presence” (1 Kings 7:48). Chronicles speaks of several tables there (2 Chronicles 4:19). When the tabernacle moved, the table was covered with a blue cloth and “the regular bread offering is to remain on it” (Numbers 4:7).",
+        "The table went on into the second temple. When the Greek king Antiochus IV Epiphanes plundered the temple, he carried the table off, and Judas Maccabeus later had a new one made.[^wikipedia-showbread]"
+      ],
+      "changed": [
+        "When the Romans destroyed the temple in AD 70, the bread stopped. The Arch of Titus, built in Rome around AD 81, shows the temple’s spoils carried through Rome in triumph, and the table of showbread is among them, along with the great lampstand.[^wikipedia-arch-of-titus]",
+        "Christians kept the memory. Hebrews describes the first room of the tabernacle, with “the lampstand, the table, and the consecrated bread” (Hebrews 9:2). Some Christian writers have compared the priests’ eating of the holy bread with the Lord’s Supper.[^wikipedia-showbread]"
+      ],
+      "today": [
+        "No Bread of the Presence has been set out since the temple fell. The best-known picture of its table is still the carving on the Arch of Titus, which still stands on the Sacred Way beside the Roman Forum.[^wikipedia-arch-of-titus]"
+      ]
+    },
+    "hover": {
+      "today-terms": "A table never cleared",
+      "why": "David ate it; Jesus retold it"
+    },
+    "stats": {
+      "how": [
+        {
+          "value": "12",
+          "label": "loaves, in two rows of six",
+          "source": "wikipedia-showbread"
+        },
+        {
+          "value": "Weekly",
+          "label": "fresh loaves every Sabbath",
+          "source": "wikipedia-showbread"
+        }
+      ],
+      "changed": [
+        {
+          "value": "c. AD 81",
+          "label": "the Arch of Titus shows the table",
+          "source": "wikipedia-arch-of-titus"
+        }
+      ]
+    },
+    "callouts": {
+      "why": {
+        "kind": "in-dispute",
+        "text": "Which priest? 1 Samuel names Ahimelech as the priest at Nob, but in Mark, Jesus speaks of “the high priesthood of Abiathar,” Ahimelech’s son. Some scholars suggest father and son shared both names; others that Abiathar was already serving beside his father. Neither answer has satisfied everyone.[^wikipedia-abiathar]"
+      },
+      "kind": {
+        "kind": "did-you-know",
+        "text": "“Showbread” comes from the King James Version’s “shewbread.” The Hebrew is closer to “bread of the faces,” or bread kept in God’s presence, which is why many newer Bibles say Bread of the Presence.[^wikipedia-showbread]"
+      },
+      "changed": {
+        "kind": "look-closer",
+        "text": "On the inside of the Arch of Titus in Rome, a carved panel shows the spoils of Jerusalem carried in triumph. The seven-branched lampstand dominates, but look also for the table of the showbread and the gold trumpets.[^wikipedia-arch-of-titus]"
+      }
+    }
+  }
 }

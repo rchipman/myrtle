@@ -24,7 +24,13 @@ import { ProseText } from "./prose-text";
 export function glossed(
   texts: string[],
   idPrefix: string,
-  opts: { self?: string; selfTerm?: string; passages?: string[] } = {},
+  opts: {
+    self?: string;
+    selfTerm?: string;
+    passages?: string[];
+    /** Renders each plain run, e.g. with its footnotes (`Cited`). */
+    text?: (t: string, key: number) => ReactNode;
+  } = {},
 ): ReactNode[] {
   const { mentions, views } = textMentions(texts, {}, opts.self, opts.passages);
   const marked = visibleReference().filter((t) => t.id !== opts.selfTerm);
@@ -38,6 +44,7 @@ export function glossed(
       mentions={views}
       idPrefix={`${idPrefix}-${i}`}
       plain
+      text={opts.text}
     />
   ));
 }
