@@ -58,6 +58,8 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
   if (!entry) notFound();
 
   const modern = entry.modern && describeModern(entry.modern);
+  // the breadcrumb names it as the title does: "Baptism", not "baptism"
+  const name = entry.term.charAt(0).toUpperCase() + entry.term.slice(1);
   // A term with a full sheet (full-sheets) reads like a glossary sheet: In
   // short, then its outline's sections, footnoted; without one, its body.
   const sheet = entry.sheet ? sheetView(entry, termSheetType(entry)) : null;
@@ -118,10 +120,10 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
       <script
         {...breadcrumbs([
           ["Then & Now", "/glossary"],
-          [entry.term, `/reference/${entry.id}`],
+          [name, `/reference/${entry.id}`],
         ])}
       />
-      <Breadcrumb items={[{ label: "Then & Now" }, { label: entry.term }]} />
+      <Breadcrumb items={[{ label: "Then & Now" }, { label: name }]} />
 
       <div className="mt-6 xl:grid xl:grid-cols-[minmax(0,48rem)_14rem] xl:gap-16">
         <article className="min-w-0 max-w-3xl">
