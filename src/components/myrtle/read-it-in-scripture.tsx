@@ -31,8 +31,8 @@ export function ReadItInScripture({
         Read it in Scripture
       </ButtonLink>
       <p className="font-ui text-sm text-ink-muted">
-        Open {first.book} in the reader, at this passage. Your place on the Path
-        waits for you.
+        Open {first.book} in the reader, at this passage.
+        {onPath && " Your place on the Path waits for you."}
       </p>
       {more.length > 0 && (
         <ul className="flex w-full flex-wrap gap-2 font-ui text-sm">
