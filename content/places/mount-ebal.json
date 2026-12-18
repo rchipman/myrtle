@@ -12,12 +12,13 @@
     "translit": "Eival"
   },
   "placeholder": "place-mountain",
-  "summary": "The northern of two mountains above Shechem. Moses named it the mountain of the curse, and Joshua built an altar there.",
+  "summary": "The northern of two mountains above Shechem. Moses had the curse proclaimed from it, and Joshua built an altar there.",
   "claims": [
     {
       "text": "Israel was to proclaim the blessing on Mount Gerizim and the curse on Mount Ebal.",
       "certainty": "scripture",
-      "refs": ["Deut 11:29"]
+      "refs": ["Deut 11:29"],
+      "sources": ["biblehub-topical-ebal"]
     },
     {
       "text": "Moses commanded that stones coated with plaster and written with the law be set up on Mount Ebal.",
@@ -41,6 +42,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -71,7 +73,7 @@
       "archaeology": [
         "In 1980 the archaeologist Adam Zertal found a large stone structure on Ebal's northeast spur, about 785 m up. The University of Haifa and the Israel Exploration Society dug it in eight seasons, from 1982 to 1989.[^wikipedia-mount-ebal-site] Its pottery dates to about 1220 to 1000 BC, and two Egyptian scarabs to the late 1200s BC.[^wikipedia-mount-ebal-site]",
         "The first-phase building measured about 9 by 7 m, with no door and a sloping ramp. It was filled with stones, earth and ash, including a thick layer of burnt bone. The bones were of young bulls, goats and fallow deer, all animals Jewish law counts as clean.[^wikipedia-mount-ebal-site]",
-        "In 2019 a team led by Scott Stripling found a folded lead sheet about 2 cm across while wet-sifting soil from the site. In 2023 Gershon Galil and others published a reading of it as a curse naming the God of Israel, dated to about 1200 BC.[^wikipedia-mount-ebal-lead-object] In 2021 municipal workers took stones from one wall of the structure to pave a nearby road.[^wikipedia-mount-ebal-site]"
+        "In 2019 a team led by Scott Stripling found a folded lead sheet about 2 cm across while wet-sifting soil from the site. In 2023 Gershon Galil and others published a reading of it as a curse naming the God of Israel, dated to about 1200 BC.[^wikipedia-mount-ebal-lead-object] In 2021 municipal workers damaged part of the site and used its stones to pave a nearby road.[^wikipedia-mount-ebal-site]"
       ]
     },
     "hover": {
@@ -79,7 +81,7 @@
       "events": "The mountain of the curse"
     },
     "eras": {
-      "exodus": "Moses names it the mount of curse",
+      "exodus": "Moses sets the curse here",
       "conquest-judges": "Joshua's altar and the law read",
       "after-the-bible": "Zertal's dig; still debated"
     },
@@ -121,7 +123,7 @@
       },
       "archaeology": {
         "kind": "in-dispute",
-        "text": "Is the lead object a curse tablet? Galil read 48 letters on scans of the folded sheet. Christopher Rollston and Aren Maeir see no writing at all, only bumps and scratches. Amihai Mazar takes it for a fishing-net weight, and the lead matches a Greek mine worked much later than 1200 BC.[^wikipedia-mount-ebal-lead-object]"
+        "text": "Is the lead object a curse tablet? Galil claimed 48 letters on scans of the folded sheet. Christopher Rollston and Aren Maeir see no writing at all, only bumps and scratches. Amihai Mazar takes it for a fishing-net weight, and the lead matches a Greek mine worked much later than 1200 BC.[^wikipedia-mount-ebal-lead-object]"
       },
       "setting": {
         "kind": "did-you-know",

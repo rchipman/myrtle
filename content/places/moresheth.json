@@ -17,7 +17,8 @@
     {
       "text": "Micah is called the Moreshite, a man of Moresheth.",
       "certainty": "scripture",
-      "refs": ["Mic 1:1", "Jer 26:18"]
+      "refs": ["Mic 1:1", "Jer 26:18"],
+      "sources": ["rpg-isbe-moresheth-gath"]
     },
     {
       "text": "Micah tells Judah to send farewell gifts to Moresheth-gath.",
@@ -25,9 +26,9 @@
       "refs": ["Mic 1:14"]
     },
     {
-      "text": "Moresheth-gath has been tentatively placed at Tell ej-Judeideh, about 2 kilometers north of Beit Guvrin.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-moresheth-gath"]
+      "text": "Moresheth-gath has been tentatively placed at Tell ej-Judeideh, about 2 kilometers north of Beit Guvrin, though other sites near Maresha have also been proposed.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-moresheth-gath", "rpg-isbe-moresheth-gath"]
     },
     {
       "text": "The Aramaic Targum on Micah 1:1 reads Micah the Moreshite as Micah of Maresha.",
@@ -50,5 +51,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

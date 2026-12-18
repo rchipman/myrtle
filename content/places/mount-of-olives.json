@@ -18,6 +18,7 @@
       "text": "David went up the Mount of Olives weeping as he fled from Absalom.",
       "certainty": "scripture",
       "refs": ["2Sam 15:30"],
+      "sources": ["rpg-smith-mount-of-olives"],
       "section": "events"
     },
     {
@@ -127,6 +128,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -138,7 +140,7 @@
         "Jordan held East Jerusalem from 1948 to 1967. Israel took it in 1967 and extended its law there, and its 1980 Jerusalem Law, naming the whole city its capital, was declared null and void by UN Security Council Resolution 478. The area's status remains disputed.[^wikipedia-mount-of-olives]"
       ],
       "size": [
-        "The Mount of Olives is a ridge, not a town. It runs about 3.5 km from north to south and has three peaks: Mount Scopus to the north, the central summit, and the Mount of Corruption to the south. Its highest point is about 826 m above sea level.[^wikipedia-mount-of-olives]",
+        "The Mount of Olives is a ridge, not a town. It runs about 3.5 km from north to south and has three peaks: Mount Scopus to the north, the central summit, and the Mount of Corruption to the south. Its highest point, at Mount Scopus, is about 826 m above sea level.[^wikipedia-mount-of-olives]",
         "Its largest feature is the Jewish cemetery on the western slope, with an estimated 150,000 graves.[^wikipedia-mount-of-olives] In Jesus' day the villages of Bethphage and Bethany lay on or near its slopes (Mark 11:1), and Bethany was “a little less than two miles” from Jerusalem (John 11:18)."
       ],
       "setting": [
@@ -148,7 +150,7 @@
       ],
       "rulers": [
         "The ridge has always shared the rule of Jerusalem: the kings of Judah, then the empires and kingdoms that held the city. Roman soldiers of the 10th Legion camped on it during the siege of AD 70.[^wikipedia-mount-of-olives] Byzantine Christians filled it with churches; Persian forces under Khosrow II destroyed them in 614.[^wikipedia-chapel-of-the-ascension-jerusalem]",
-        "Crusaders rebuilt the churches in the 1100s. After Saladin took Jerusalem in 1187, the Chapel of the Ascension became a mosque, and in 1189 the sultan gave the mount to two of his commanders.[^wikipedia-chapel-of-the-ascension-jerusalem][^wikipedia-mount-of-olives] Jordan held it from 1948 to 1967, and Israel has held it since 1967.[^wikipedia-mount-of-olives]"
+        "Crusaders rebuilt the churches in the 1100s. After Saladin took Jerusalem in 1187, the Chapel of the Ascension became a mosque, and in 1188 or 1189 the sultan gave the mount to two of his commanders.[^wikipedia-chapel-of-the-ascension-jerusalem][^wikipedia-mount-of-olives] Jordan held it from 1948 to 1967, and Israel has held it since 1967.[^wikipedia-mount-of-olives]"
       ],
       "history": [
         "Jerusalem's leading families were buried on the ridge in the time of the kings of Judah, in the tombs of the Silwan necropolis on its southern end.[^wikipedia-mount-of-olives] 1 Kings puts Solomon's high places for foreign gods on “a hill east of Jerusalem” (1 Kings 11:7), and 2 Kings places them south of the Mount of Corruption (2 Kings 23:13). The ridge's southern peak is still called by that name.[^wikipedia-mount-of-olives]",
@@ -207,7 +209,7 @@
         },
         {
           "value": "826 m",
-          "label": "its highest point above sea level",
+          "label": "its highest point (Mount Scopus) above sea level",
           "source": "wikipedia-mount-of-olives"
         },
         {

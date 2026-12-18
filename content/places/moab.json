@@ -118,6 +118,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
@@ -125,7 +126,7 @@
         "Moab was a small kingdom in the hills east of the Dead Sea, in what is now southern Jordan.[^wikipedia-moab] Genesis traces its people to Lot, Abraham's nephew, and their chief god was Chemosh.[^wikipedia-moab][^wikipedia-chemosh] Moab was Israel's close neighbor and frequent rival, yet Ruth, the great-grandmother of King David, came from there.[^wikipedia-moab] Its king Mesha set up the Mesha Stele, now in the Louvre, which names Omri king of Israel.[^louvre-mesha-stele][^wikipedia-mesha-stele]"
       ],
       "period": [
-        "Scholars date the beginnings of the kingdom of Moab to about the 13th century BC.[^wikipedia-moab] A colossal statue that Ramesses II set up at Luxor in that century lists a land called “Mu'ab” among his conquests, and Egyptian texts of his reign may name Moab again, though scholars do not all agree on the readings.[^wikipedia-moab]",
+        "The earliest possible mention of Moab comes from the 13th century BC.[^wikipedia-moab] A colossal statue that Ramesses II set up at Luxor in that century lists a land called “Mu'ab” among his conquests, and Egyptian texts of his reign may name Moab again, though scholars do not all agree on the readings.[^wikipedia-moab]",
         "Moab's best-known king, Mesha, threw off Israel's rule in the 800s BC.[^wikipedia-mesha-stele] From the late 700s BC Moab paid tribute to Assyria as a vassal state.[^wikipedia-moab] The Jewish historian Josephus says Babylon conquered it in 582 or 581 BC, and after the Roman general Pompey took the region in 63 BC the Moabites slowly lost their separate identity.[^wikipedia-moab]"
       ],
       "height": [
@@ -162,7 +163,7 @@
       ],
       "religion": [
         "Chemosh was Moab's chief god, and the Bible calls the Moabites the “people of Chemosh” (Numbers 21:29).[^wikipedia-chemosh] On his stele, Mesha says Omri ruled Moab because Chemosh was angry with his land, and he credits Chemosh with his own victories. He also built a high place for Chemosh at Dibon.[^wikipedia-chemosh][^wikipedia-mesha-stele] The stele also names Ashtar-Chemosh. Some scholars read this as a goddess paired with Chemosh, while others take it as another name for Chemosh himself.[^wikipedia-moab][^wikipedia-chemosh]",
-        "Chemosh's main sanctuary was probably at Kerioth.[^wikipedia-chemosh] In the Bible, Jephthah speaks to the Ammonite king of “your god Chemosh” (Judges 11:24), and Josiah later defiled the high place Solomon had built for Chemosh east of Jerusalem (2 Kings 23:13). Second Kings says Mesha offered his son in sacrifice, but no Moabite inscription mentions it, so it cannot be checked.[^wikipedia-chemosh]"
+        "Chemosh's main sanctuary was probably at Kerioth.[^wikipedia-chemosh] In the Bible, Jephthah speaks to the Ammonite king of “your god Chemosh” (Judges 11:24), and Josiah later defiled the high place Solomon had built for Chemosh east of Jerusalem (2 Kings 23:13)."
       ],
       "language": [
         "The Moabites spoke Moabite, a Canaanite language very close to Biblical Hebrew, Ammonite and Edomite.[^wikipedia-moabite-language] They wrote it from right to left in a form of the Phoenician alphabet, much like the old Hebrew script.[^wikipedia-moabite-language][^wikipedia-mesha-stele] The language died out long ago.[^wikipedia-moabite-language]",
@@ -178,7 +179,7 @@
       ],
       "survives": [
         "The Mesha Stele is in the Louvre in Paris, which bought it in 1873. It is a basalt slab with a rounded top, 125 cm tall, carved with 34 lines of writing.[^louvre-mesha-stele] The missionary Frederick Augustus Klein saw it whole at Dibon in 1868. Local Bedouin broke it in 1869, but a paper impression taken earlier let scholars restore much of the lost text. The surviving pieces hold 613 of about a thousand letters.[^wikipedia-mesha-stele]",
-        "A replica stands in the Jordan Archaeological Museum in Amman, and since 2014 Jordan has asked for the original's return.[^wikipedia-mesha-stele] The El-Kerak inscription, a few seals, the Al-Balu' Stele in the Jordan Museum and a Moabite sarcophagus in Amman also survive.[^wikipedia-moab]"
+        "A replica stands in the Jordan Archaeological Museum in Amman, and since 2014 Jordan has asked for the original's return.[^wikipedia-mesha-stele] The El-Kerak inscription, a few seals and a Moabite sarcophagus in Amman also survive.[^wikipedia-moab]"
       ],
       "today": [
         "Moab's land lies in southern Jordan, along the Dead Sea's eastern shore.[^wikipedia-moab] Dibon is the modern town of Dhiban, the Arnon is the Wadi Mujib, and the town of al-Karak probably carries the old name of Kir, though the match rests mostly on the name.[^wikipedia-mesha-stele][^wikipedia-moab][^wikipedia-kir-of-moab]"
@@ -202,7 +203,7 @@
       "period": [
         {
           "value": "13th c. BC",
-          "label": "the kingdom's beginnings, by most dates",
+          "label": "earliest possible mention of Moab, on a statue",
           "source": "wikipedia-moab"
         },
         {
@@ -234,7 +235,7 @@
     "callouts": {
       "israel": {
         "kind": "look-closer",
-        "text": "Lines 5 and 6 of the Mesha Stele read, in translation, that Omri, king of Israel, oppressed Moab for many days, and that his son did the same. It is a rare view of Israel's kings from an enemy's side, and it fits the Bible's picture of Omri's house ruling Moab.[^wikipedia-mesha-stele][^wikipedia-omri]"
+        "text": "The Mesha Stele says, in translation, that Omri, king of Israel, oppressed Moab for many days, and that his son did the same. It is a rare view of Israel's kings from an enemy's side, and it fits the Bible's picture of Omri's house ruling Moab.[^wikipedia-mesha-stele][^wikipedia-omri]"
       },
       "religion": {
         "kind": "did-you-know",

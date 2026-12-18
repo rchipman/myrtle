@@ -22,7 +22,8 @@
     {
       "text": "Esau, that is, Edom, settled in the hill country of Seir.",
       "certainty": "scripture",
-      "refs": ["Gen 36:8"]
+      "refs": ["Gen 36:8"],
+      "sources": ["rpg-easton-seir"]
     },
     {
       "text": "In the Iron Age the Petra area was occupied by the Edomites, and its mountains held water that made it a stop for traders.",
@@ -41,5 +42,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

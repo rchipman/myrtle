@@ -19,6 +19,7 @@
       "text": "Israel gathered at Mizpah, and Samuel prayed for them.",
       "certainty": "scripture",
       "refs": ["1Sam 7:5-6"],
+      "sources": ["rpg-easton-mizpah"],
       "section": "events"
     },
     {
@@ -35,7 +36,7 @@
       "positions": [
         {
           "label": "Tell en-Nasbeh",
-          "text": "A mound about 7.5 miles north of Jerusalem, the site most often named.",
+          "text": "A mound about 7.5 miles north of Jerusalem, one of the three leading candidates.",
           "sources": ["wikipedia-mizpah-in-benjamin"]
         },
         {
@@ -144,18 +145,19 @@
   "location": {
     "lat": 31.885136,
     "lon": 35.216417,
-    "confidence": "certain",
+    "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Mizpah, “watchtower,” was a town of Benjamin a few miles north of Jerusalem. Israel gathered there in the days of the judges and of Samuel, and there Saul was chosen king by lot (1 Samuel 10:17-24). King Asa of Judah fortified it. After Babylon destroyed Jerusalem, it became the seat of the governor Gedaliah, who was murdered there (Jeremiah 41:1-3). Most scholars place it at Tell en-Nasbeh.[^wikipedia-mizpah-in-benjamin]"
+        "Mizpah, “watchtower,” was a town of Benjamin a few miles north of Jerusalem. Israel gathered there in the days of the judges and of Samuel, and there Saul was chosen king by lot (1 Samuel 10:17-24). King Asa of Judah fortified it. After Babylon destroyed Jerusalem, it became the seat of the governor Gedaliah, who was murdered there (Jeremiah 41:1-3). Many scholars place it at Tell en-Nasbeh.[^wikipedia-mizpah-in-benjamin]"
       ],
       "today": [
-        "Most scholars place Mizpah at Tell en-Nasbeh, a mound about 12 km (7.5 mi) north of Jerusalem in the West Bank, beside the old road from Jerusalem into the northern hills.[^wikipedia-tell-en-nasbeh] Others prefer Nabi Samwil, the highest hill near Jerusalem, or the village of Shuafat.[^wikipedia-mizpah-in-benjamin]"
+        "Many scholars place Mizpah at Tell en-Nasbeh, a mound about 12 km (7.5 mi) north of Jerusalem in the West Bank, beside the old road from Jerusalem into the northern hills.[^wikipedia-tell-en-nasbeh] Others prefer Nabi Samwil, the highest hill near Jerusalem, or the village of Shuafat.[^wikipedia-mizpah-in-benjamin] Easton's old dictionary also put Mizpah at Nabi Samwil.[^rpg-easton-mizpah]"
       ],
       "size": [
         "Tell en-Nasbeh is a small mound of about 3.2 hectares (8 acres) on a low plateau.[^wikipedia-tell-en-nasbeh] William Dever estimates 500 to 1,000 people there in the Iron Age, the time of the kings.[^wikipedia-tell-en-nasbeh]"
@@ -176,14 +178,14 @@
         "After the crime at Gibeah, “the congregation assembled as one man before the LORD at Mizpah” (Judges 20:1). There the tribes swore, “Not one of us will give his daughter in marriage to a Benjamite” (Judges 21:1).",
         "Samuel called Israel to Mizpah to turn back to the LORD. The people “drew water and poured it out before the LORD,” fasted and confessed their sin (1 Samuel 7:6). When the Philistines attacked, “the LORD thundered loudly against the Philistines,” and Samuel set up the stone Ebenezer, “Thus far the LORD has helped us” (1 Samuel 7:10-12).",
         "Samuel summoned the people again to choose a king. The lot fell on Benjamin, then on Saul son of Kish, who had “hidden himself among the baggage.” The people shouted, “Long live the king!” (1 Samuel 10:20-24).",
-        "After Jerusalem fell, Jeremiah stayed with Gedaliah at Mizpah (Jeremiah 40:6). Ishmael son of Nethaniah, of the royal family, ate with Gedaliah there and killed him, then filled with bodies “a large one that King Asa had made,” a cistern (Jeremiah 41:1-9). Fearing Babylon, the survivors fled to Egypt (2 Kings 25:26)."
+        "After Jerusalem fell, Jeremiah stayed with Gedaliah at Mizpah (Jeremiah 40:6). Ishmael son of Nethaniah, of the royal family, ate with Gedaliah there and killed him and others (Jeremiah 41:1-3). Fearing Babylon, the survivors fled to Egypt (2 Kings 25:26)."
       ],
       "people": [
         "Samuel, who judged Israel there, and Saul, chosen king there (1 Samuel 7:6; 10:21). Asa, who fortified it (1 Kings 15:22).",
         "Gedaliah, Babylon's governor, and the prophet Jeremiah, who stayed with him (Jeremiah 40:6). Ishmael son of Nethaniah, who murdered him, and Johanan son of Kareah, who won back the captives (Jeremiah 41:2, 14). Shallun and Ezer, rulers of Mizpah in Nehemiah's day (Nehemiah 3:15, 19)."
       ],
       "stood": [
-        "Tell en-Nasbeh had a massive wall and a great city gate, built like other Israelite gates of the time.[^wikipedia-tell-en-nasbeh] Many link these walls to Asa's building in the early 800s BC.[^wikipedia-mizpah-in-benjamin]",
+        "Tell en-Nasbeh had a massive wall and a great city gate, built like other Israelite gates of the time.[^wikipedia-tell-en-nasbeh] The fortification system fits well with Asa's building in the early 800s BC.[^wikipedia-mizpah-in-benjamin]",
         "Jeremiah remembers a large cistern “that King Asa had made for fear of Baasha king of Israel” (Jeremiah 41:9). Later remains include a tower, tombs outside the town and the floor of a Byzantine church.[^wikipedia-tell-en-nasbeh]"
       ],
       "daily-life": [
@@ -237,7 +239,7 @@
     "callouts": {
       "today": {
         "kind": "in-dispute",
-        "text": "Where was Mizpah? Most say Tell en-Nasbeh, which has rich remains from the judges' time and from the 500s BC, both times Mizpah mattered. Some prefer Nabi Samwil or Shuafat, and one reading of Ishmael's flight past Gibeon (Jeremiah 41:12) argues against Tell en-Nasbeh.[^wikipedia-mizpah-in-benjamin]"
+        "text": "Where was Mizpah? Many say Tell en-Nasbeh, which has rich remains from the judges' time and from the 500s BC, both times Mizpah mattered. Some prefer Nabi Samwil or Shuafat, and one reading of Ishmael's flight past Gibeon (Jeremiah 41:12) argues against Tell en-Nasbeh.[^wikipedia-mizpah-in-benjamin]"
       },
       "archaeology": {
         "kind": "did-you-know",

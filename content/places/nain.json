@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-levant-small",
-  "summary": "A village in Galilee where Jesus raised a widow's only son as his funeral left the town gate. It lies about two miles south of Mount Tabor.",
+  "summary": "A village near Mount Tabor where Jesus raised a widow's only son as his funeral left the town gate.",
   "claims": [
     {
       "text": "Near the gate of Nain, Jesus met the funeral of a widow's only son. He touched the coffin, told the young man to get up, and gave him back to his mother.",
@@ -25,12 +25,15 @@
       "refs": ["Luke 7:16-17"]
     },
     {
-      "text": "The village of Nain lies about two miles (3.2 km) south of Mount Tabor.",
+      "text": "Nain lies a few miles from Mount Tabor. Wikipedia gives about two miles (3.2 km) south; Easton's old dictionary says about four miles, on the slope of the hill Moreh above the plain of Esdraelon.",
       "certainty": "consensus",
-      "sources": ["wikipedia-raising-of-the-son-of-the-widow-of-nain"]
+      "sources": [
+        "wikipedia-raising-of-the-son-of-the-widow-of-nain",
+        "rpg-easton-nain"
+      ]
     },
     {
-      "text": "Some writers see an echo of Elijah and Elisha, who each raised a mother's son. Nain lies very close to Shunem, where Elisha raised a boy.",
+      "text": "Some writers see an echo of Elijah and Elisha. Elijah raised the son of the widow of Zarephath, and Elisha raised the son of the woman of Shunem, a town very close to Nain.",
       "certainty": "speculative",
       "sources": ["wikipedia-raising-of-the-son-of-the-widow-of-nain"]
     }
@@ -46,5 +49,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -16,7 +16,8 @@
     {
       "text": "After Assos they came to Mitylene.",
       "certainty": "scripture",
-      "refs": ["Acts 20:14"]
+      "refs": ["Acts 20:14"],
+      "sources": ["rpg-easton-mitylene"]
     }
   ],
   "tags": {
@@ -28,5 +29,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
