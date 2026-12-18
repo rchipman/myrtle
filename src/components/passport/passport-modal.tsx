@@ -138,8 +138,11 @@ export function LiftBook({
   below = under ? 72 : 0,
   pages,
   openPage,
+  underOnPhone,
   openOnHash,
 }: {
+  /** One page at a time only: a link set under the page arrows, at its own size (the book's scale never shrinks it onto them). */
+  underOnPhone?: ReactNode;
   /** Opens by itself when the address ends in this hash. */
   openOnHash?: string;
   /** Its page count, cover to back cover: given, a phone shows one page at
@@ -435,6 +438,23 @@ export function LiftBook({
                 shown={settled}
                 top={(h * scale) / 2 + 20}
               />
+            )}
+            {single && underOnPhone && (
+              <div
+                className={cn(
+                  "absolute inset-x-0 flex justify-center transition-opacity duration-300",
+                  !settled && "pointer-events-none",
+                )}
+                style={{
+                  opacity: settled ? 1 : 0,
+                  top: `calc(50% + ${(h * scale) / 2 + 20 + 44 + 16}px)`,
+                }}
+                onClick={(e) => {
+                  if ((e.target as Element).closest("a")) hide();
+                }}
+              >
+                {underOnPhone}
+              </div>
             )}
             <ModalClose shown={lifted} label="Close" onClose={hide} />
           </div>,

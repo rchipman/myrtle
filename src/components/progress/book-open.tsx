@@ -425,12 +425,8 @@ export function OpenBook({
         )}
         style={{ opacity: settled ? 1 : 0 }}
       >
-        {/* on a phone the lift hangs its own 44px arrows here, so the link sits under them */}
-        {single ? (
-          <div className="mt-17">{under}</div>
-        ) : (
-          <LeafNav open={open} n={leaves.length} go={go} onDark />
-        )}
+        {/* on a phone the lift hangs its own 44px arrows and the link, unscaled */}
+        {!single && <LeafNav open={open} n={leaves.length} go={go} onDark />}
         {!single && under}
       </div>
     </div>
@@ -514,6 +510,7 @@ export function OpeningBook({
         />
       }
       pages={total}
+      underOnPhone={under}
       openPage={read === 0 ? 1 : Math.max(0, page) + 2}
       book={(turn, settled, single) => (
         <OpenBook
