@@ -157,8 +157,30 @@ export function SessionSteps({
       if (i >= 0) setIndex(i);
     };
     fromHash();
+    // Landing on a #step anchor (coming back from the reader) makes the
+    // browser scroll the card's overflow-hidden frame to reveal the step,
+    // shifting the whole card up and sideways. The frame never scrolls on
+    // its own, so put it back.
+    const settle = () => {
+      // the step's own scroller opens at its top, the way the card did before
+      if (!moved.current && scroller.current) scroller.current.scrollTop = 0;
+      for (
+        let el = scroller.current?.parentElement;
+        el && el !== document.body;
+        el = el.parentElement
+      ) {
+        if (el.scrollTop) el.scrollTop = 0;
+        if (el.scrollLeft) el.scrollLeft = 0;
+      }
+    };
+    const raf = requestAnimationFrame(settle);
+    const late = window.setTimeout(settle, 150);
     window.addEventListener("hashchange", fromHash);
-    return () => window.removeEventListener("hashchange", fromHash);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(late);
+      window.removeEventListener("hashchange", fromHash);
+    };
   }, [steps, allSteps, skipped]);
 
   useEffect(() => {

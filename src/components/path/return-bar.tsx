@@ -1,6 +1,8 @@
 "use client";
 import { ArrowLeft, X } from "lucide-react";
 import Link from "@/components/myrtle/link";
+import { ButtonLink } from "@/components/myrtle/button";
+import { PANEL_FLOATING } from "@/lib/ui";
 import { clearReturn, returnHref, useReturn } from "@/lib/path-return";
 
 /**
@@ -35,5 +37,55 @@ export function ReturnBar() {
         </button>
       </div>
     </nav>
+  );
+}
+
+/**
+ * The end of a chapter read from a Path (Rob, 2026-12-18): scrolling, a
+ * Return to the path button sits in the End of the chapter card; narrating,
+ * the same way back pops up as a card when the reading ends. Both go to the
+ * step the reader left.
+ */
+export function ReturnButton({
+  className,
+  variant = "secondary",
+}: {
+  className?: string;
+  variant?: "primary" | "secondary";
+}) {
+  const back = useReturn();
+  if (!back) return null;
+  return (
+    <ButtonLink href={returnHref(back)} variant={variant} className={className}>
+      <ArrowLeft aria-hidden className="size-4" />
+      Return to {back.title}
+    </ButtonLink>
+  );
+}
+
+export function ReturnCard({ onClose }: { onClose: () => void }) {
+  const back = useReturn();
+  if (!back) return null;
+  return (
+    <div className="pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3 print:hidden">
+      <div
+        role="region"
+        aria-label="Back to your step on the path"
+        className={`${PANEL_FLOATING} pointer-events-auto flex max-w-full items-center gap-3 p-3 pl-4 font-ui`}
+      >
+        <p className="type-ui-caption text-ink-muted max-sm:hidden">
+          That&apos;s the chapter.
+        </p>
+        <ReturnButton variant="primary" className="min-w-0" />
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close"
+          className="grid size-9 shrink-0 cursor-pointer place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        >
+          <X aria-hidden className="size-4" />
+        </button>
+      </div>
+    </div>
   );
 }

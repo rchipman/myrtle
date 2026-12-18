@@ -4,6 +4,7 @@ import Link from "@/components/myrtle/link";
 import { BookOpenCheck, Check, Headphones } from "lucide-react";
 import { BookAward, type SealTier } from "@/components/myrtle/book-stamp";
 import { Button } from "@/components/myrtle/button";
+import { ReturnButton } from "@/components/path/return-bar";
 import { Flower } from "@/components/myrtle/brand";
 import { GuidedReflection } from "@/components/bible/guided-reflection";
 import type { GuidedSet } from "@/lib/content/reflection-sets";
@@ -158,6 +159,8 @@ export function ChapterDone({
             {here ? "Read" : `Mark ${title} read`}
           </Button>
         </div>
+        {/* sent here by a Path: the way back, under the card's heading */}
+        <ReturnButton className="mt-4" />
         <BookStrip
           chapters={p.chapters}
           read={read}
