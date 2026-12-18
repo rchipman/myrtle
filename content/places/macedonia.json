@@ -17,7 +17,8 @@
       "text": "A vision of a man of Macedonia calling for help led Paul to cross from Asia into Europe.",
       "certainty": "scripture",
       "refs": ["Acts 16:9-10"],
-      "section": "events"
+      "section": "events",
+      "sources": ["rpc-easton-macedonia"]
     },
     {
       "text": "Paul told the Corinthians he would come to them after passing through Macedonia.",
@@ -50,7 +51,7 @@
         },
         {
           "label": "Philip III",
-          "text": "Studies by Antonis Bartsiokas in 2023, and another in 2025, assign it to Philip III Arrhidaeus, Alexander's half-brother.",
+          "text": "A study led by Antonis Bartsiokas in 2023 assigned it to Philip III, Alexander's half-brother.",
           "sources": ["wikipedia-vergina"]
         }
       ]
@@ -102,6 +103,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "aliases": ["Macedon", "Macedonians"],
   "sheet": {
     "type": "land",
@@ -114,7 +116,7 @@
         "The wider geographic region of Macedonia runs north beyond Greece, which holds about 51% of it; Greek Macedonia borders Albania, North Macedonia and Bulgaria.[^wikipedia-macedonia-greece] The Roman province stretched farther still, west to the Adriatic coast of today's Albania.[^wikipedia-macedonia-roman-province]"
       ],
       "landscape": [
-        "Macedonia is a land of mountains ringing broad river plains that open onto the Thermaic Gulf. Mount Olympus, 2,917 m, stands at its southern edge.[^wikipedia-macedonia-greece] Its rivers include the Haliacmon, the longest river entirely within Greece, the Axios, the Loudias and the Strymon.[^wikipedia-macedonia-greece]",
+        "Macedonia is a land of mountains ringing broad river plains that open onto the Thermaic Gulf. Mount Olympus, 2,917 m, stands at its southern edge.[^wikipedia-macedonia-greece] Its rivers include the Haliacmon, the longest river in Greece, the Axios, the Loudias and the Strymon.[^wikipedia-macedonia-greece]",
         "Most of it has a Mediterranean climate, colder on the heights.[^wikipedia-macedonia-greece] Its forests gave timber and pitch that Athens wanted for its warships, and its hills gave gold and silver.[^wikipedia-macedonia-ancient-kingdom][^wikipedia-philippi]"
       ],
       "borders": [
@@ -143,8 +145,8 @@
         "The Thessalonians became “an example to all the believers in Macedonia and Achaia” (1 Thessalonians 1:7). Luke calls the Bereans “more noble-minded than the Thessalonians” for the way they checked Paul's teaching against the Scriptures (Acts 17:11)."
       ],
       "living": [
-        "Macedonia's wealth was in timber, farmland and metals. Its kings sold timber and naval gear to Athens and controlled the gold and silver that paid for their coins and armies.[^wikipedia-macedonia-ancient-kingdom] Today the region grows most of Greece's farm produce.[^wikipedia-macedonia-greece]",
-        "The Via Egnatia, built from about 146 BC and finished across Macedonia by 120 BC, ran 3 to 6 m wide from Dyrrhachium on the Adriatic through Thessalonica toward the Hebrus, and later on to Byzantium.[^wikipedia-macedonia-roman-province][^wikipedia-via-egnatia] Paul used it on his second journey, from Philippi through Amphipolis and Apollonia to Thessalonica (Acts 17:1).[^wikipedia-via-egnatia]"
+        "Macedonia's wealth was in timber, farmland and metals. Its kings supplied timber and naval gear to Athens in exchange for naval support and controlled the gold and silver of their lands.[^wikipedia-macedonia-ancient-kingdom] Today the region grows most of Greece's farm produce.[^wikipedia-macedonia-greece]",
+        "The Via Egnatia, begun some time after 146 BC and finished across Macedonia by 120 BC, ran 3 to 6 m wide from Dyrrhachium on the Adriatic through Thessalonica toward the Hebrus, and later on to Byzantium.[^wikipedia-macedonia-roman-province][^wikipedia-via-egnatia] Paul used it on his second journey, from Philippi through Amphipolis and Apollonia to Thessalonica (Acts 17:1).[^wikipedia-via-egnatia]"
       ]
     },
     "hover": {
@@ -196,11 +198,11 @@
       },
       "towns": {
         "kind": "in-dispute",
-        "text": "In 1977 Manolis Andronikos opened an untouched royal tomb at Vergina, ancient Aigai, with a gold chest bearing the Vergina Sun, and named it Philip II's. Studies in 2023 and 2025 argue instead for Philip III, Alexander's half-brother.[^wikipedia-vergina]"
+        "text": "In 1977 Manolis Andronikos opened an untouched royal tomb at Vergina, ancient Aigai, with a gold chest bearing the Vergina Sun, and named it Philip II's. A 2023 study led by Antonis Bartsiokas argues instead for Philip III, Alexander's half-brother.[^wikipedia-vergina]"
       },
       "reputation": {
         "kind": "did-you-know",
-        "text": "Macedonia's first Christians include several named in the New Testament: Lydia of Thyatira at Philippi, Epaphroditus, and Aristarchus of Thessalonica, who sailed with Paul toward Rome (Acts 27:2).[^wikipedia-macedonia-roman-province]"
+        "text": "Among the people the New Testament connects with Macedonia are Lydia of Thyatira, who believed at Philippi (Acts 16:14), Epaphroditus (Philippians 2:25), and Aristarchus of Thessalonica, who sailed with Paul toward Rome (Acts 27:2).[^wikipedia-macedonia-roman-province]"
       }
     }
   }

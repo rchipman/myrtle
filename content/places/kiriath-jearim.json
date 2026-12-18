@@ -30,7 +30,7 @@
       "refs": ["2Sam 6:2"]
     },
     {
-      "text": "Its name means city of forests. It is placed near Abu Ghosh.",
+      "text": "Its name means city of woods. It is usually placed near Abu Ghosh.",
       "certainty": "consensus",
       "sources": ["wikipedia-kiriath-jearim"]
     }
@@ -46,15 +46,16 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Kiriath-jearim, “city of forests,” was a hill town west of Jerusalem on the border between Judah and Benjamin.[^biblehub-topical-kiriath-jearim] When the Philistines sent back the captured ark, it was brought here to the house of Abinadab and stayed for “a long time … twenty years in all” (1 Samuel 7:1-2). David first set out to bring it to Jerusalem (1 Chronicles 13:5-6) and later carried it up there (2 Samuel 6:12-15). The town is usually placed on the hill of Deir el-Azar, above Abu Ghosh.[^wikipedia-kiriath-jearim]"
+        "Kiriath-jearim, “city of woods,” was a town west of Jerusalem on the border between Judah and Benjamin (Joshua 15:9; 18:14).[^biblehub-topical-kiriath-jearim] When the Philistines sent back the captured ark, it was brought here to the house of Abinadab and stayed for “a long time … twenty years in all” (1 Samuel 7:1-2). David first set out to bring it to Jerusalem (1 Chronicles 13:5-6) and later carried it up there (2 Samuel 6:12-15). The town is usually placed on the hill of Deir el-Azar, above Abu Ghosh.[^wikipedia-kiriath-jearim]"
       ],
       "today": [
         "Deir el-Azar rises over the village of Abu Ghosh, about 10 km west of Jerusalem on the highway to Tel Aviv. The village lies between 610 and 720 m above sea level.[^wikipedia-abu-ghosh]",
-        "On the hilltop stands the Church of Our Lady of the Ark of the Covenant, built in 1924 and marked by a statue of Mary holding the infant Jesus on its roof. It is said to stand where Abinadab's house stood, on the site of a Byzantine church of the 400s AD whose mosaic floor survives.[^wikipedia-abu-ghosh]"
+        "On the hilltop stands the Church of Our Lady of the Ark of the Covenant, built in 1924 and marked by a statue of Mary holding the infant Jesus on its roof. It stands on the site of a Byzantine church of the 400s AD whose mosaic floor survives.[^wikipedia-abu-ghosh]"
       ],
       "setting": [
         "The town went by several names: Baalah (Joshua 15:9), Kiriath-baal (Joshua 15:60) and Baale of Judah (2 Samuel 6:2). These may point to earlier worship of Baal. Israel Finkelstein and Thomas Römer suggest instead that Israel's God may once have been called Baal, before that title took on a bad sense.[^wikipedia-kiriath-jearim]",
@@ -76,7 +77,7 @@
       ],
       "archaeology": [
         "Kiriath-jearim was the only major biblical site in ancient Judah never dug before 2017.[^wikipedia-kiriath-jearim] That year Israel Finkelstein of Tel Aviv University, with Christophe Nicolle and Thomas Römer of the Collège de France, began work on Deir el-Azar.[^wikipedia-abu-ghosh]",
-        "They found a stone platform about 110 by 150 m on the summit, held up by retaining walls 3 m thick and 6 to 7 m high. It dates to the first half of the 700s BC.[^wikipedia-abu-ghosh] Finkelstein credits it to Jeroboam II, king of the northern kingdom of Israel, and suggests it may have held a temple for the ark. That is his proposal, not a settled finding.[^wikipedia-abu-ghosh]",
+        "They found a stone platform about 110 by 150 m on the summit, held up by retaining walls 6 to 7 m high. It dates to the first half of the 700s BC.[^wikipedia-abu-ghosh] Finkelstein credits it to Jeroboam II, king of the northern kingdom of Israel, and suggests it may have held a temple for the ark. That is his proposal, not a settled finding.[^wikipedia-abu-ghosh]",
         "The hilltop was rebuilt between about 700 and 586 BC, and again in late Hellenistic times, perhaps by the Seleucid general Bacchides. The team also found remains of a Byzantine basilica, perhaps of the 400s AD.[^wikipedia-abu-ghosh]"
       ]
     },
@@ -111,8 +112,8 @@
           "source": "wikipedia-abu-ghosh"
         },
         {
-          "value": "3 m",
-          "label": "thickness of its retaining walls",
+          "value": "6–7 m",
+          "label": "height of its retaining walls",
           "source": "wikipedia-abu-ghosh"
         }
       ],

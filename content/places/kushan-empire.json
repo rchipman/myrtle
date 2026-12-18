@@ -7,12 +7,17 @@
   },
   "aliases": ["Kushans", "Kushana"],
   "placeholder": "king-foreign",
-  "summary": "An empire founded by the Yuezhi people that ruled from Bactria into northern India, from about AD 30 to 375. Its kings backed Buddhism and linked the trade of Rome and China.",
+  "summary": "An empire of the Yuezhi, from Bactria into northern India, about AD 30 to 375. Its kings backed Buddhism and stood between Rome and China.",
   "claims": [
     {
       "text": "The Kushan Empire was founded in the 1st century AD by the Yuezhi, a people who had been driven west by the Xiongnu.",
       "certainty": "consensus",
       "sources": ["wikipedia-kushan-empire"]
+    },
+    {
+      "text": "Kanishka began to reign about AD 127. His empire reached from the Oxus to Varanasi, and he sponsored a great Buddhist council.",
+      "certainty": "consensus",
+      "sources": ["ebsco-kanishka", "wikipedia-kushan-empire"]
     }
   ],
   "years": {
@@ -27,6 +32,7 @@
     "sources": []
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
@@ -37,22 +43,22 @@
         "The Yuezhi were pushed west by the Xiongnu between about 176 and 160 BC and settled in Bactria.[^wikipedia-kushan-empire] Kujula Kadphises, chief of the Kushans, brought the other Yuezhi clans under his rule and founded the empire.[^wikipedia-kushan-empire]"
       ],
       "height": [
-        "The empire was greatest under Kanishka, who began to reign about AD 127.[^wikipedia-kushan-empire][^ebsco-kanishka] It then reached from the Oxus River in Central Asia to Varanasi on the Ganges.[^ebsco-kanishka] Huvishka ruled from about 150 for some thirty years, and Vasudeva I was the last great king.[^wikipedia-kushan-empire]"
+        "The empire was greatest under Kanishka, who began to reign about AD 127.[^wikipedia-kushan-empire][^ebsco-kanishka] It then reached from the Oxus River in Central Asia to Varanasi on the Ganges.[^ebsco-kanishka] Huvishka followed him from about 150, and Vasudeva I was the last of the great Kushan kings.[^wikipedia-kushan-empire]"
       ],
       "capital": [
         "Under Kanishka the empire had two capitals.[^wikipedia-kushan-empire] One was Purushapura, now Peshawar in Pakistan. The other was Mathura in northern India, used in winter.[^wikipedia-kushan-empire][^ebsco-kanishka] The summer capital was Kapisa, near Bagram in Afghanistan. A hoard of art from as far away as Greece and China was found there.[^wikipedia-kushan-empire]"
       ],
       "trade": [
-        "Kushan lands were a vital link in the trade between the Roman Empire and China.[^ebsco-kanishka] The Kushans had dealings with Rome, Persia, Aksum and Han China.[^wikipedia-kushan-empire]"
+        "The Kushans held crossroads of major trade routes, with access to Arabian Sea ports, a vital link between the Roman Empire and China.[^ebsco-kanishka] The Kushans had dealings with Rome, Persia, Aksum and Han China.[^wikipedia-kushan-empire]"
       ],
       "religion": [
-        "Kanishka backed Buddhism, and a great council of Buddhist monks met in his reign.[^ebsco-kanishka] Some of the earliest known images of the Buddha were made in Kushan times, in Gandhara with a Greek and Roman look and at Mathura in an Indian style.[^uw-silkroad-kushan-buddha][^ebsco-kanishka] Kushan coins show more than thirty gods, Greek, Iranian and Indian, and the Buddha himself.[^wikipedia-kushan-empire]"
+        "Kanishka backed Buddhism, and a great council of Buddhist monks met in his reign.[^ebsco-kanishka] Some of the earliest known images of the Buddha were made in Kushan times, in Gandhara with a Greek and Roman look and at Mathura in an Indian style. Scholars do not agree on which came first.[^uw-silkroad-kushan-buddha][^ebsco-kanishka] Kushan coins show more than thirty gods, Greek, Iranian and Indian, and the Buddha himself.[^wikipedia-kushan-empire]"
       ],
       "language": [
-        "At first the Kushans wrote in Greek. An inscription found at Rabatak in Afghanistan in 1993 says Kanishka changed the language of government from Greek to Bactrian.[^wikipedia-kushan-empire] Most of what we know comes from inscriptions, coins and the reports of foreign writers.[^wikipedia-kushan-empire]"
+        "At first the Kushans wrote in Greek. The Rabatak inscription, found in Afghanistan in 1993, records that Kanishka discarded Greek as the language of administration, and under him the language of the coinage changes to Bactrian.[^wikipedia-kushan-empire] Most of what we know comes from inscriptions, coins and the reports of foreign writers.[^wikipedia-kushan-empire]"
       ],
       "fall": [
-        "The empire broke apart in the 3rd century.[^wikipedia-kushan-empire] The Sasanian kings of Persia took Bactria in the west, the Gupta Empire took Mathura in the east, and small Kushan kingdoms lingered on in the Punjab.[^wikipedia-kushan-empire]"
+        "The empire broke apart in the 3rd century.[^wikipedia-kushan-empire] The Sasanian kings of Persia took Bactria in the west, the Gupta Empire took Mathura in the east.[^wikipedia-kushan-empire]"
       ]
     },
     "hover": {

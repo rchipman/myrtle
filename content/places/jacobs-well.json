@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-spring",
-  "summary": "A well near the town of Sychar in Samaria, on land Jacob gave to Joseph. Jesus sat by it and talked with a Samaritan woman about living water.",
+  "summary": "A well near Sychar in Samaria, on land Jacob gave Joseph. Jesus sat by it and talked with a Samaritan woman about living water.",
   "claims": [
     {
       "text": "Jacob bought a plot of ground near Shechem and camped there.",
@@ -30,7 +30,7 @@
       "refs": ["John 4:12"]
     },
     {
-      "text": "The well shown to visitors today is in Balata, by Nablus in the West Bank, in the crypt of a Greek Orthodox church. It is about 41 meters deep.",
+      "text": "The well shown to visitors today is in Balata, by Nablus in the West Bank, in the crypt of a Greek Orthodox church. A 1935 measurement gave its depth as about 41 meters.",
       "certainty": "tradition",
       "sources": ["wikipedia-jacobs-well"]
     }
@@ -47,6 +47,7 @@
     "sources": ["wikipedia-jacobs-well"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -57,24 +58,24 @@
         "The well sits in a crypt under the Greek Orthodox church and monastery of Bir Yaʿqub, in the village of Balata, a suburb of Nablus.[^wikipedia-jacobs-well] It lies about 76 m from Tell Balata, the mound traditionally identified as Shechem.[^wikipedia-jacobs-well]"
       ],
       "setting": [
-        "The well lies in the valley at the foot of Mount Gerizim, near the eastern opening of the pass at Shechem.[^isbe-jacobs-well] When the woman spoke of “this mountain” (John 4:20), she meant Gerizim, where Samaritans worshipped and still do.[^cambridge-bible-john-4]",
-        "No spring feeds the well. It fills from rain soaking through the ground, and it usually ran dry from about the end of May until the rains came back.[^isbe-jacobs-well] There were springs nearby, at ʿAin ʿAskar and Balata. ISBE suggests Jacob dug his own well so as not to quarrel with other herdsmen over water.[^isbe-jacobs-well]"
+        "The well lies close to the foot of Mount Gerizim, across the valley from the pass at Shechem.[^isbe-jacobs-well] When the woman spoke of “this mountain” (John 4:20), she meant Gerizim, where Samaritans worshipped and still do.[^cambridge-bible-john-4]",
+        "No spring feeds the well. It fills from rain soaking through the ground, and it usually ran dry from about the end of May until the rains came back.[^isbe-jacobs-well] There were springs nearby, at ʿAin ʿAskar and Balata. ISBE (1915) suggests Jacob may have dug his own well to avoid strife with rival herdsmen.[^isbe-jacobs-well]"
       ],
       "history": [
         "By the 330s AD Christians honoured the well as the place of Jesus' talk with the Samaritan woman, and by about AD 384 a cross-shaped church stood over it. The emperor Justinian rebuilt it. Crusaders built another church in 1175, which was probably destroyed after Saladin's victory in 1187.[^wikipedia-jacobs-well]",
-        "The Greek Orthodox Patriarchate bought the site in 1860. Its church of 1893 fell in the Jericho earthquake of 1927. In 1979 the keeper, Archimandrite Philoumenos, was killed inside the crypt; the church later declared him a saint. A new church has since been built, modelled on the Crusader one.[^wikipedia-jacobs-well]"
+        "The Greek Orthodox Patriarchate obtained the site in 1860. Its church of 1893 fell in the Jericho earthquake of 1927. In 1979 the keeper, Archimandrite Philoumenos, was killed, and the church declared him a saint in 2009. A new church has since been built, modelled on the Crusader one.[^wikipedia-jacobs-well]"
       ],
       "events": [
         "Jacob came back from Paddan-aram and camped outside Shechem, where he bought the plot of ground for his tent for a hundred pieces of silver (Genesis 33:18-19). Joseph's bones were later buried in that plot (Joshua 24:32).",
         "Going from Judea to Galilee by way of Samaria, Jesus came to Sychar, near the plot Jacob had given Joseph (John 4:3-5). Jacob's well was there, and Jesus, “weary from His journey, sat down by the well” (John 4:6). His disciples had gone into town for food (John 4:8).",
         "A Samaritan woman came to draw water, and she was surprised that a Jew would ask her for a drink (John 4:7-9). Jesus told her the water he gave would become “a fount of water springing up to eternal life” (John 4:14). She went back to town and told people. Many Samaritans believed, and Jesus stayed two days (John 4:28-30, 39-40).",
-        "John says it was “about the sixth hour” (John 4:6). The Cambridge commentary weighs noon against six in the evening, finds no strong reason to depart from noon, and notes that noon was an unusual time to draw water.[^cambridge-bible-john-4]"
+        "John says it was “about the sixth hour” (John 4:6). The Cambridge commentary (old) weighs noon against six in the evening. It calls noon an unusual hour for drawing water and says the evidence is not decisive.[^cambridge-bible-john-4]"
       ],
       "people": [
         "The woman is not named in John. She said Jacob “gave us this well” and drank from it himself, with his sons and his livestock (John 4:12). In the talk that followed, Jesus told her he was the Messiah she was waiting for (John 4:25-26)."
       ],
       "stood": [
-        "Nineteenth-century visitors found a narrow mouth and a round shaft about 7½ feet across.[^wikipedia-jacobs-well] A stone found in 1881 may have been the well's first cover.[^isbe-jacobs-well]"
+        "A visitor in 1866 gave the shaft's width as about 7½ feet.[^wikipedia-jacobs-well] A stone found in 1881 may have been the well's first cover.[^isbe-jacobs-well]"
       ]
     },
     "hover": {
@@ -95,7 +96,7 @@
         },
         {
           "value": "~7½ ft",
-          "label": "width of the shaft",
+          "label": "width of the shaft, as given in 1866",
           "source": "wikipedia-jacobs-well"
         }
       ],
@@ -115,15 +116,15 @@
     "callouts": {
       "today": {
         "kind": "in-dispute",
-        "text": "Where was Sychar? It may have stood on the eastern slopes of Mount Ebal, or it may be another name for Shechem itself. The Cambridge commentary favours the village of ʿAskar, near Shechem, but says certainty is impossible.[^cambridge-bible-john-4][^wikipedia-jacobs-well]"
+        "text": "Where was Sychar? It may have stood on the eastern slopes of Mount Ebal, or it may be another name for Shechem itself. The Cambridge commentary (old) prefers the village of ʿAskar, near Shechem, but says certainty is impossible.[^cambridge-bible-john-4][^wikipedia-jacobs-well]"
       },
       "events": {
         "kind": "did-you-know",
-        "text": "The Torah never mentions a well of Jacob's. The link comes from the land he bought near Shechem (Genesis 33:19).[^wikipedia-jacobs-well] Yet ISBE notes that Jews, Samaritans, Muslims and Christians all tie this well to him.[^isbe-jacobs-well] Wikipedia also cites the view that Judaism gives the site no religious significance.[^wikipedia-jacobs-well]"
+        "text": "The Torah has no specific mention of a well owned by Jacob. The link comes from the land he bought near Shechem (Genesis 33:19).[^wikipedia-jacobs-well] ISBE notes that Jews, Samaritans, Muslims and Christians have all tied this well to him,[^isbe-jacobs-well] though one source Wikipedia cites says Judaism gives the site no religious significance.[^wikipedia-jacobs-well]"
       },
       "stood": {
         "kind": "did-you-know",
-        "text": "How deep is it? Henry Maundrell measured 35 yards, about 105 feet, in 1697. The Cambridge commentary says earlier travellers called it over 100 feet deep and later ones about 75, as rubble fell in. A measurement in 1935 gave 41 m, about 135 feet.[^wikipedia-jacobs-well][^cambridge-bible-john-4][^isbe-jacobs-well]"
+        "text": "How deep is it? The Cambridge commentary says earlier travellers called it over 100 feet deep and that it was about 75 feet in its day, and ISBE says rubble had filled it. A measurement in 1935 gave 41 m, about 135 feet. The figures do not agree.[^wikipedia-jacobs-well][^cambridge-bible-john-4][^isbe-jacobs-well]"
       }
     }
   }

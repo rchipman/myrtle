@@ -12,17 +12,35 @@
   },
   "aliases": [],
   "placeholder": "place-levant-large",
-  "summary": "A fortress city overlooking the Jezreel Valley. Solomon rebuilt it, and its ruins are among the most dug sites in Israel.",
+  "summary": "A fortress city overlooking the Jezreel Valley. The Bible says Solomon built it up, and its mound has been dug since 1903.",
   "claims": [
     {
       "text": "Solomon used forced labor to build Hazor, Megiddo and Gezer.",
       "certainty": "scripture",
-      "refs": ["1Kgs 9:15"]
+      "refs": ["1Kgs 9:15"],
+      "sources": ["rpc-easton-megiddo"]
     },
     {
-      "text": "Tel Megiddo has more than twenty layers of settlement and is a World Heritage Site.",
+      "text": "Excavations at Tel Megiddo have uncovered about twenty strata of ruins. It was inscribed as a World Heritage Site in 2005, as part of the Biblical Tells.",
       "certainty": "consensus",
       "sources": ["wikipedia-tel-megiddo"]
+    },
+    {
+      "text": "Whether the six-chambered gate at Megiddo was built by Solomon is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-tel-megiddo"],
+      "positions": [
+        {
+          "label": "Solomon",
+          "text": "Some archaeologists consider the gate to be Solomon's work.",
+          "sources": ["wikipedia-tel-megiddo"]
+        },
+        {
+          "label": "Later",
+          "text": "Israel Finkelstein dates it to the Omride dynasty instead.",
+          "sources": ["wikipedia-tel-megiddo"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -36,5 +54,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

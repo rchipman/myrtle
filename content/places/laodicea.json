@@ -11,7 +11,7 @@
     "translit": "Laodikeia"
   },
   "placeholder": "place-greco-roman-medium",
-  "summary": "A rich trading city in the Lycus valley of the province of Asia, a few miles from Colossae. Paul mentions a letter to the Laodiceans, and Revelation has a message for its church.",
+  "summary": "A rich trading city in the Lycus valley, about 17 km from Colossae. Paul mentions a letter from Laodicea, and Revelation addresses its church.",
   "claims": [
     {
       "text": "Paul asks that Colossians be read in the church of the Laodiceans, and that the Colossians also read the letter from Laodicea.",
@@ -38,7 +38,7 @@
       "positions": [
         {
           "label": "It is Ephesians",
-          "text": "Marcion in the 2nd century called this letter the letter to the Laodiceans, and some modern scholars think a circular letter would have reached Laodicea.",
+          "text": "Tertullian says Marcion's followers gave Ephesians the title “to the Laodiceans,” and some modern scholars think a circular letter would have reached Laodicea.",
           "sources": [
             "wikipedia-epistle-to-the-ephesians",
             "tertullian-against-marcion-5"
@@ -46,7 +46,7 @@
         },
         {
           "label": "A lost letter",
-          "text": "Others think Paul's letter to Laodicea is simply lost, and that Ephesians was sent to Ephesus, as church tradition held.",
+          "text": "Others think Paul's letter to Laodicea is simply lost, and that Ephesians was sent to Ephesus, as Tertullian says church tradition held.",
           "sources": ["wikipedia-epistle-to-the-laodiceans"]
         }
       ]
@@ -62,5 +62,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

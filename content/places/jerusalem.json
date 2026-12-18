@@ -13,7 +13,7 @@
   "portrait": "jerusalem",
   "aliases": ["The Holy City"],
   "placeholder": "place-roman",
-  "summary": "David's city in the Judean hills, Judah's capital and the site of the temple. Jesus was crucified there and the church began there. It is holy to Jews, Christians and Muslims.",
+  "summary": "David's capital, with Solomon's temple, in the Judean hills. Jesus was crucified there and the church began there. Holy to Jews, Christians and Muslims.",
   "claims": [
     {
       "text": "Jesus told the Twelve on the road that they were going up to Jerusalem, where the Son of Man would be handed over.",
@@ -29,6 +29,7 @@
       "text": "David captured the fortress of Zion from the Jebusites and called it the City of David.",
       "certainty": "scripture",
       "refs": ["2Sam 5:6-9"],
+      "sources": ["rpc-easton-jerusalem"],
       "section": "events"
     },
     {
@@ -78,19 +79,20 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Jerusalem sits on a plateau in the Judean hills, between the Mediterranean and the Dead Sea, and it is one of the oldest cities in the world.[^wikipedia-jerusalem] In the Bible it is the city David took from the Jebusites, the capital of Judah, and the place of Solomon's temple. Babylon burned it, the returning exiles rebuilt it, and Jesus was crucified outside its walls. The church began there, and today the city is holy to Jews, Christians and Muslims.[^wikipedia-jerusalem]"
+        "Jerusalem sits on a plateau in the Judean hills, between the Mediterranean and the Dead Sea, and it is one of the oldest cities in the world.[^wikipedia-jerusalem] In the Bible it is the city David took from the Jebusites, the capital of Judah, and the place of Solomon's temple. Babylon burned it, the returning exiles rebuilt it, and Jesus was crucified outside its walls. The church began there, and today the city is holy to Jews, Christians and Muslims.[^wikipedia-jerusalem][^rpc-easton-jerusalem]"
       ],
       "today": [
-        "Jerusalem is a living city of about 1.05 million people (2024), about 60 km east of Tel Aviv and the Mediterranean, and about 35 km from the Dead Sea.[^wikipedia-jerusalem] Its walled Old City covers about 0.9 square kilometers and is divided into four uneven quarters: Muslim, Christian, Armenian and Jewish.[^wikipedia-old-city-of-jerusalem] The Old City has been a UNESCO World Heritage Site since 1981, and on the list of World Heritage in Danger since 1982.[^wikipedia-old-city-of-jerusalem]",
+        "Jerusalem is a living city of about 1.05 million people (2024), about 60 km east of Tel Aviv and the Mediterranean, and about 35 km from the Dead Sea.[^wikipedia-jerusalem] Its walled Old City covers about 0.9 square kilometers and is divided by a 19th-century convention into four uneven quarters: Muslim, Christian, Armenian and Jewish.[^wikipedia-old-city-of-jerusalem] The Old City has been a UNESCO World Heritage Site since 1981, and on the list of World Heritage in Danger since 1982.[^wikipedia-old-city-of-jerusalem]",
         "The city's status is disputed. Israel and the Palestinians both claim it as their capital, and Israel's main government institutions sit there. Israel took East Jerusalem, with the Old City, in 1967 and annexed it; most of the international community regards East Jerusalem as occupied Palestinian territory and largely recognizes neither claim.[^wikipedia-jerusalem] The ridge David captured, the City of David, lies just outside the Old City walls to the south, in the Palestinian neighborhood of Wadi Hilweh in Silwan.[^wikipedia-city-of-david]"
       ],
       "size": [
-        "The first walled city was small. The City of David, on its narrow ridge, covers about 50 dunams, roughly 5 hectares.[^wikipedia-city-of-david] Estimates for the time of David and Solomon are low and much debated; one minimal estimate, by the archaeologist Hillel Geva, is about 2,000 people.[^wikipedia-jerusalem-during-the-iron-age]",
-        "By the late 8th century BC, in Hezekiah's day, the walled city had spread onto the Western Hill and covered about 650 dunams (about 65 hectares), some fourteen times its earlier size. Geva estimates 7,000 to 8,000 residents; many archaeologists link the growth partly to refugees from the north after Samaria fell.[^wikipedia-jerusalem-during-the-iron-age] In the late Second Temple period, the time of Jesus, estimates run from 70,000 to 100,000 people, a peak not passed again until the 20th century.[^wikipedia-history-of-jerusalem]"
+        "The first walled city was small. The City of David, on its narrow ridge, covers about 50 dunams, roughly 5 hectares.[^wikipedia-city-of-david] Estimates for the time of David and Solomon are low and much debated; one minimal estimate, by the archaeologist Hillel Geva, is about 2,000 people in Solomon's reign.[^wikipedia-jerusalem-during-the-iron-age]",
+        "By the late 8th century BC, in Hezekiah's day, the walled city had spread onto the Western Hill and covered about 650 dunams (about 65 hectares), some fourteen times its earlier size. Geva estimates 7,000 to 8,000 residents. Many archaeologists link the growth to refugees from the north after Samaria fell; others stress growth from within.[^wikipedia-jerusalem-during-the-iron-age] In the late Second Temple period, the time of Jesus, estimates run from 70,000 to 100,000 people, a peak not passed again until the 20th century.[^wikipedia-history-of-jerusalem]"
       ],
       "setting": [
         "Jerusalem stands about 754 m above sea level in the Judean Mountains.[^wikipedia-jerusalem] Three valleys, the Kidron, the Hinnom and the Tyropoeon, meet just south of the Old City.[^wikipedia-jerusalem] The psalmist uses the shape of the land as a picture: “As the mountains surround Jerusalem, so the LORD surrounds His people” (Psalm 125:2).",
@@ -98,12 +100,12 @@
       ],
       "rulers": [
         "A Canaanite town under Egypt's oversight in the 14th century BC, when its ruler Abdi-Heba wrote to the pharaoh.[^wikipedia-history-of-jerusalem] Jebusite, then taken by David, by the Bible's dating about 1000 BC.[^wikipedia-history-of-jerusalem] Capital of the kings of Judah until Babylon destroyed it in 587 or 586 BC.[^wikipedia-history-of-jerusalem]",
-        "Persian from 539 BC; Greek kings after Alexander; the Hasmoneans, who restored temple worship in 164 BC; Herod, from 37 BC; then Rome, which rebuilt it as Aelia Capitolina after the Bar Kokhba revolt.[^wikipedia-history-of-jerusalem] Byzantine, with a brief Sasanian Persian rule from 614 to 629; Muslim from 637 or 638; Crusader from 1099; Saladin from 1187; Ottoman from 1517; British from 1917.[^wikipedia-history-of-jerusalem] Divided between Israel and Jordan after 1948, and under Israeli control since 1967.[^wikipedia-jerusalem]"
+        "Persian from 539 BC; Greek kings after Alexander; the Hasmoneans, who restored temple worship in 164 BC; Herod, from 37 BC; then Rome, which made it the colony of Aelia Capitolina around the time of the Bar Kokhba revolt.[^wikipedia-history-of-jerusalem] Byzantine, with a brief Sasanian Persian rule from 614 to 629; Muslim from 637 or 638; Crusader from 1099; Saladin from 1187; Ottoman from 1517; British from 1917.[^wikipedia-history-of-jerusalem] Divided between Israel and Jordan after 1948, and under Israeli control since 1967.[^wikipedia-jerusalem]"
       ],
       "history": [
-        "The first settlement grew near the Gihon Spring between about 3000 and 2800 BC, and shepherds camped on the ridge earlier still.[^wikipedia-history-of-jerusalem][^wikipedia-jerusalem] Egyptian curse texts of the early 2nd millennium BC name a place called Rushalimum, which may be Jerusalem, and the Amarna letters of the 1330s BC name Urushalim.[^wikipedia-jerusalem] The name is often read as “foundation of Shalem,” after a Canaanite god, though other meanings have been proposed.[^wikipedia-jerusalem]",
+        "The first settlement grew near the Gihon Spring between about 3000 and 2800 BC, and the City of David shows signs of settlement from the 4th millennium BC.[^wikipedia-jerusalem][^wikipedia-city-of-david] Egyptian curse texts of about 2000 BC name a place called Rushalimum, which may be Jerusalem, and the Amarna letters of the 14th century BC name Urushalim.[^wikipedia-jerusalem] The name is often read as “foundation of Shalem,” after a Canaanite god, though others have been proposed, such as “possession of peace” (old Easton).[^wikipedia-jerusalem][^rpc-easton-jerusalem]",
         "Sennacherib of Assyria besieged the city in 701 BC but did not take it; his own annals say he shut Hezekiah up there “like a caged bird.”[^wikipedia-history-of-jerusalem][^wikipedia-sennacheribs-annals] Babylon burned the city and the temple in 587 or 586 BC (sources differ on the year). After Cyrus took Babylon in 539 BC the exiles began to return, and the Second Temple was finished in 516 BC.[^wikipedia-history-of-jerusalem]",
-        "Herod the Great rebuilt the temple on a vast platform, from about 19 BC.[^wikipedia-temple-mount] In AD 70, in the revolt against Rome, Titus destroyed the temple and much of the city (Masada held out a few years more). After the Bar Kokhba revolt (132 to 136), Hadrian refounded it as a Roman city, barring Jews from it except on one day a year.[^wikipedia-history-of-jerusalem] Christian pilgrims came after the Church of the Holy Sepulchre was dedicated in 335, and the Dome of the Rock was built in about 691 to 692.[^wikipedia-history-of-jerusalem]"
+        "Herod the Great rebuilt the temple on a vast platform, from about 19 BC.[^wikipedia-temple-mount] In AD 70, in the revolt against Rome, Titus destroyed the temple and much of the city. Hadrian planned the Roman city of Aelia Capitolina there; whether it came before or after the Bar Kokhba revolt (132 to 136) is unclear, but afterward he barred Jews from it except on one day a year.[^wikipedia-history-of-jerusalem] The Church of the Holy Sepulchre was dedicated in 335, and the Dome of the Rock built in about 691 to 692.[^wikipedia-history-of-jerusalem]"
       ],
       "events": [
         "Melchizedek, “king of Salem,” brought out bread and wine to Abram (Genesis 14:18). Salem has long been identified with Jerusalem, though some early sources placed it near Shechem.[^wikipedia-jerusalem] Abraham was sent to “the land of Moriah” to offer Isaac (Genesis 22:2), and 2 Chronicles 3:1 later names the temple hill Mount Moriah; Jewish tradition joins the two places, while many modern scholars treat them as distinct.[^wikipedia-temple-mount]",
@@ -120,15 +122,15 @@
       ],
       "stood": [
         "The oldest part of the city is the City of David, on the spur south of the Temple Mount.[^wikipedia-city-of-david] North of it, the temple stood on the hill. Herod enclosed that hill with four huge retaining walls and filled them in, making a platform of about 150,000 square meters; the Western Wall is one of those retaining walls.[^wikipedia-temple-mount] The Dome of the Rock, finished in 692, and the al-Aqsa compound now stand on the platform.[^wikipedia-temple-mount]",
-        "Hezekiah's tunnel runs about 533 m through the rock from the Gihon Spring to the Pool of Siloam, and its two ends differ in height by only about 30 cm.[^wikipedia-siloam-tunnel] The walls that ring the Old City today are much later: the Ottoman sultan Suleiman the Magnificent built them between about 1535 and 1542, about 4.5 km long, with seven gates in use.[^wikipedia-old-city-of-jerusalem]"
+        "Hezekiah's tunnel runs about 533 m through the rock from the Gihon Spring to the Pool of Siloam, and its two ends differ in height by only about 30 cm.[^wikipedia-siloam-tunnel] The walls that ring the Old City today are much later: the Ottoman sultan Suleiman the Magnificent built them between about 1535 and 1542, about 4.5 km long, with gates still in use.[^wikipedia-old-city-of-jerusalem]"
       ],
       "daily-life": [
-        "Jerusalem was first of all a royal and temple city. Archives of clay seal impressions found in burned houses show royal officials and trade at work in the 7th century BC.[^wikipedia-jerusalem-during-the-iron-age] The temple drew pilgrims at the great feasts, as Jesus' family came each Passover (Luke 2:41). A later Jewish text, the Jerusalem Talmud, describes pilgrims setting out from the Pool of Siloam and climbing on foot to the Temple Mount.[^wikipedia-pool-of-siloam]",
-        "Water shaped life on the ridge. Hezekiah stopped up “the waters of the springs outside the city” so that an attacker would find none (2 Chronicles 32:3-4), and the Pool of Siloam may have served as a ritual bath for those going up to worship.[^wikipedia-pool-of-siloam] Jesus sent a blind man to “wash in the Pool of Siloam” (John 9:7)."
+        "Jerusalem was first of all a royal and temple city. Archives of clay seal impressions, baked hard when houses burned, show royal officials and trade at work in the last years of the kingdom.[^wikipedia-jerusalem-during-the-iron-age] The temple drew pilgrims at the great feasts, as Jesus' family came each Passover (Luke 2:41). A later Jewish text, the Jerusalem Talmud, describes pilgrims setting out from the Pool of Siloam and climbing on foot to the Temple Mount.[^wikipedia-pool-of-siloam]",
+        "Water shaped life on the ridge. Hezekiah stopped up “the waters of the springs outside the city” so that an attacker would find none (2 Chronicles 32:3-4), and some scholars think the Pool of Siloam served as a ritual bath for those going up to worship.[^wikipedia-pool-of-siloam] Jesus sent a blind man to “wash in the Pool of Siloam” (John 9:7)."
       ],
       "archaeology": [
         "Charles Warren began digging in 1867, and a natural shaft he found still carries his name.[^wikipedia-city-of-david] Raymond Weill was the first archaeologist to identify the City of David, in 1913; Kathleen Kenyon dug there from 1961 to 1967, and Yigal Shiloh from 1978 to 1985.[^wikipedia-city-of-david] In 2005 Eilat Mazar announced a Large Stone Structure that she dated to the 10th century BC, the time of David; Israel Finkelstein and others argue that much of it is far later.[^wikipedia-city-of-david]",
-        "In 1880 a 16-year-old student found the Siloam inscription inside Hezekiah's tunnel. It tells how two teams of stonecutters met in the middle, and it is now in the Istanbul Archaeology Museum.[^wikipedia-siloam-inscription] In 2004 workers repairing a sewer uncovered steps of the Pool of Siloam from the time of Jesus, which Eli Shukron and Ronny Reich then excavated.[^wikipedia-pool-of-siloam] Two tiny silver scrolls found at Ketef Hinnom in 1979, from about 600 BC, carry the Priestly Blessing.[^wikipedia-ketef-hinnom]"
+        "In 1880 a 16-year-old student found the Siloam inscription inside Hezekiah's tunnel. It tells how two teams of stonecutters dug toward each other and met, and it is now in the Istanbul Archaeology Museum.[^wikipedia-siloam-inscription] In 2004 workers repairing a sewer uncovered steps of the Pool of Siloam from the time of Jesus, which Eli Shukron and Ronny Reich then excavated.[^wikipedia-pool-of-siloam] Two tiny silver scrolls found at Ketef Hinnom in 1979, from about 600 BC, carry the Priestly Blessing.[^wikipedia-ketef-hinnom]"
       ],
       "visiting": [
         "The Old City is open and lived in, and visitors walk its quarters, the Western Wall plaza and the Church of the Holy Sepulchre.[^wikipedia-old-city-of-jerusalem] The Temple Mount is run by the Islamic Waqf under Jordanian custodianship, with Israeli security; non-Muslims may not pray there.[^wikipedia-temple-mount]",
@@ -199,7 +201,7 @@
     "callouts": {
       "history": {
         "kind": "did-you-know",
-        "text": "Over its long history Jerusalem has been destroyed completely at least twice, besieged 23 times, captured and recaptured 44 times, and attacked 52 times.[^wikipedia-jerusalem]"
+        "text": "By one count, Jerusalem has been destroyed completely at least twice, besieged 23 times, captured and recaptured 44 times, and attacked 52 times.[^wikipedia-jerusalem]"
       },
       "events": {
         "kind": "in-dispute",
@@ -207,7 +209,7 @@
       },
       "stood": {
         "kind": "in-dispute",
-        "text": "Hezekiah's tunnel has long been dated to his reign, and radiocarbon tests seemed to agree. Digs in 2011 led Ronny Reich and Eli Shukron to argue it was begun a century or so earlier, so the question is open.[^wikipedia-siloam-tunnel]"
+        "text": "Hezekiah's tunnel has long been dated to his reign, and radiocarbon tests seemed to agree. Digs in 2011 led Ronny Reich and Eli Shukron to argue it was begun several decades earlier, so the question is open.[^wikipedia-siloam-tunnel]"
       },
       "archaeology": {
         "kind": "look-closer",

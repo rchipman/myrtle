@@ -23,6 +23,23 @@
       "text": "Joshua captured Makkedah the same day.",
       "certainty": "scripture",
       "refs": ["Josh 10:28"]
+    },
+    {
+      "text": "Where Makkedah stood is uncertain. Easton's old dictionary lists two proposals.",
+      "certainty": "debated",
+      "sources": ["rpc-easton-makkedah"],
+      "positions": [
+        {
+          "label": "Sumeil",
+          "text": "A village about seven miles northwest of Beit Jibrin, with ancient remains and a large cave.",
+          "sources": ["rpc-easton-makkedah"]
+        },
+        {
+          "label": "El-Mughar",
+          "text": "A place of caves about three miles from Jabneh, favored by the Palestine Exploration surveyors because caves still exist there.",
+          "sources": ["rpc-easton-makkedah"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -35,5 +52,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

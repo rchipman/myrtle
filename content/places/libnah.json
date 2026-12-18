@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-levant-small",
-  "summary": "A town in the lowlands of Judah. It revolted against King Jehoram, and Sennacherib fought against it after taking Lachish.",
+  "summary": "A town in the lowlands of Judah. It revolted against King Jehoram, and Sennacherib fought against it after leaving Lachish.",
   "claims": [
     {
       "text": "Libnah revolted at the same time as Edom.",
@@ -23,6 +23,11 @@
       "text": "The Rabshakeh found the king of Assyria fighting against Libnah.",
       "certainty": "scripture",
       "refs": ["2Kgs 19:8"]
+    },
+    {
+      "text": "The site is not certain. Easton's old dictionary suggests Arak el-Menshiyeh, near Lachish, but this is only a proposal.",
+      "certainty": "speculative",
+      "sources": ["rpc-easton-libnah"]
     }
   ],
   "tags": {
@@ -35,5 +40,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -28,6 +28,12 @@
       "text": "It is the village of Mukhmas, which keeps the old name. The Mishnah says its fine wheat was brought to the Temple.",
       "certainty": "consensus",
       "sources": ["wikipedia-michmas"]
+    },
+    {
+      "text": "Michmash stood on the north side of a steep ravine, now Wadi es-Suweinit, which 1 Samuel 13:23 calls the pass of Michmash. Geba lies across it.",
+      "certainty": "consensus",
+      "refs": ["1Sam 13:23"],
+      "sources": ["wikipedia-michmas", "rpc-easton-michmash"]
     }
   ],
   "tags": {
@@ -40,5 +46,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

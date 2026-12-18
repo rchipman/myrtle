@@ -30,9 +30,25 @@
       "refs": ["2Sam 17:24", "2Sam 17:27-29"]
     },
     {
-      "text": "Its exact site is uncertain. It was near the Jabbok River, and one proposal is Tell edh-Dhahab el-Gharbi in Jordan.",
-      "certainty": "speculative",
-      "sources": ["wikipedia-mahanaim"]
+      "text": "Its exact site is uncertain. It was east of the Jordan, near the Jabbok River.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-mahanaim",
+        "biblehub-topical-mahanaim",
+        "rpc-easton-mahanaim"
+      ],
+      "positions": [
+        {
+          "label": "Tulul adh-Dhahab",
+          "text": "Since 1970 most scholars place it at these twin hills on the Zarqa (Jabbok); one proposal is the western hill, Tell edh-Dhahab el-Gharbi. Israel Finkelstein reads the hills as two towns, Mahanaim in the west and Penuel in the east.",
+          "sources": ["wikipedia-tulul-adh-dhahab", "wikipedia-mahanaim"]
+        },
+        {
+          "label": "Older proposals",
+          "text": "The ISBE lists proposals near Khirbet Saleikhat, Michneh and ʿAjlun, and concludes the site “remains in doubt.” Easton's old dictionary named a ruin south of the Jabbok.",
+          "sources": ["biblehub-topical-mahanaim", "rpc-easton-mahanaim"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -46,11 +62,12 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Mahanaim was a town east of the Jordan River, near the Jabbok River in Gilead.[^wikipedia-mahanaim][^biblehub-topical-mahanaim] Its Hebrew name means “two camps.”[^wikipedia-mahanaim] Jacob named it when the angels of God met him there (Genesis 32:1-2). Later Saul's son Ish-bosheth reigned from it, and David took refuge in it when his son Absalom rebelled (2 Samuel 2:8; 17:24). Its exact site is not known."
+        "Mahanaim was a town east of the Jordan River, near the Jabbok River.[^wikipedia-mahanaim][^biblehub-topical-mahanaim] Its Hebrew name means “two camps.”[^wikipedia-mahanaim] Jacob named it when the angels of God met him there (Genesis 32:1-2). Later Saul's son Ish-bosheth reigned from it, and David took refuge in it when his son Absalom rebelled (2 Samuel 2:8; 17:24). Its exact site is not known."
       ],
       "today": [
         "No ruin is certainly Mahanaim. The site most often proposed is Tulul adh-Dhahab, twin hills on the Zarqa River, the biblical Jabbok, in Jerash Governorate, Jordan.[^wikipedia-tulul-adh-dhahab] Since 1970 most scholars have placed Mahanaim there.[^wikipedia-tulul-adh-dhahab] Some narrow it to the larger western hill, Tell edh-Dhahab el-Gharbi.[^wikipedia-mahanaim][^biblehub-topical-mahanaim]"
@@ -76,7 +93,7 @@
         "Shimei son of Gera cursed David “on the day I went to Mahanaim,” as David recalled at the end of his life (1 Kings 2:8)."
       ],
       "archaeology": [
-        "If Mahanaim is Tulul adh-Dhahab, digs there tell its story. Thomas Pola of the University of Dortmund has dug the western hill each year since 2005, with the Jordanian Department of Antiquities.[^wikipedia-tulul-adh-dhahab] Radiocarbon dates put the first settlement at about 1300 to 970 BC, and carved stones may come from a shrine of the Iron Age.[^wikipedia-tulul-adh-dhahab]",
+        "If Mahanaim is Tulul adh-Dhahab, digs there tell its story. Thomas Pola of the University of Dortmund has dug the western hill each year since 2005, with the Jordanian Department of Antiquities.[^wikipedia-tulul-adh-dhahab] Radiocarbon dates put the first settlement at about 1300 to 970 BC, and carved stones may come from a cult building of the Iron Age.[^wikipedia-tulul-adh-dhahab]",
         "On the top stood a palace of about 30 by 30 m with two courtyards, from late Hellenistic (late Greek) times or the early years of Herod the Great. It burned, probably some time after about 50 to 25 BC.[^wikipedia-tulul-adh-dhahab]"
       ]
     },
@@ -119,7 +136,7 @@
       },
       "archaeology": {
         "kind": "did-you-know",
-        "text": "The Hebrew name is a dual, “two camps,” and the proposed site is a pair of hills facing each other across a bend in the river. Scholars who place Mahanaim there point to that fit.[^wikipedia-tulul-adh-dhahab]"
+        "text": "The Hebrew name is a dual, “two camps,” and the proposed site is a pair of hills facing each other across a bend in the river.[^wikipedia-tulul-adh-dhahab]"
       }
     }
   }
