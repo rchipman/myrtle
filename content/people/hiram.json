@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "חִירָם",
-    "translit": "Ḥiram"
+    "translit": "Ḥiram",
+    "meaning": "my brother is exalted"
   },
   "aliases": [],
   "placeholder": "king-foreign",
@@ -17,23 +18,211 @@
     {
       "text": "Hiram king of Tyre sent cedar and cypress logs, and Solomon gave him wheat and olive oil each year.",
       "certainty": "scripture",
-      "refs": ["1Kgs 5:10-11"]
+      "refs": ["1Kgs 5:10-11"],
+      "section": "story"
     },
     {
       "text": "Hiram and Solomon made a treaty.",
       "certainty": "scripture",
-      "refs": ["1Kgs 5:12"]
+      "refs": ["1Kgs 5:12"],
+      "section": "role"
     },
     {
       "text": "Josephus, quoting older Tyrian records, names Hiram as a king of Tyre; most historians think he ruled in the 10th century BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hiram-i", "josephus-antiquities-8"]
+      "sources": ["wikipedia-hiram-i", "josephus-antiquities-8"],
+      "section": "outside"
+    },
+    {
+      "text": "Hiram sent envoys to David with cedar logs, carpenters and stonemasons, and they built David a palace.",
+      "certainty": "scripture",
+      "refs": ["2Sam 5:11", "1Chr 14:1"],
+      "section": "story"
+    },
+    {
+      "text": "Solomon gave Hiram twenty towns in Galilee; Hiram was not pleased with them and called them the Land of Cabul.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 9:11-13"],
+      "section": "story"
+    },
+    {
+      "text": "Hiram's sailors served in Solomon's fleet from Ezion-geber and brought gold from Ophir.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 9:26-28", "2Chr 8:18"],
+      "section": "story"
+    },
+    {
+      "text": "The bronze worker Huram, also called Huram-abi, whom Solomon brought from Tyre, is a different man from King Hiram.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 7:13-14", "2Chr 2:13-14"],
+      "sources": ["josephus-antiquities-8"],
+      "section": "family"
+    },
+    {
+      "text": "Hiram succeeded his father Abibaal and was followed by his son Baal-Eser I.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hiram-i", "josephus-antiquities-8"],
+      "section": "family"
+    },
+    {
+      "text": "Under Hiram, Tyre grew from a dependency of Sidon into the leading Phoenician city.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hiram-i"],
+      "section": "role"
+    },
+    {
+      "text": "Josephus, citing the historians Menander and Dius, says Hiram and Solomon traded riddles, with money riding on the answers.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-8"],
+      "section": "outside"
+    },
+    {
+      "text": "What does the name Cabul mean?",
+      "certainty": "debated",
+      "refs": ["1Kgs 9:13"],
+      "sources": ["wikipedia-cabul", "josephus-antiquities-8"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "What does not please",
+          "text": "Josephus read it as a Phoenician word meaning what does not please, which fits Hiram's complaint.",
+          "sources": ["josephus-antiquities-8", "wikipedia-cabul"]
+        },
+        {
+          "label": "Uncertain",
+          "text": "Scholars have questioned that reading, and other roots have been proposed, so the meaning is still unsure.",
+          "sources": ["wikipedia-cabul"]
+        }
+      ]
+    },
+    {
+      "text": "The monument near Tyre called the Tomb of Hiram was built in the Persian period, centuries after Hiram lived.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hiram-i"],
+      "section": "end"
     }
   ],
   "tags": {
-    "passages": ["2Sam 5:11", "1Kgs 5", "1Kgs 9:10-14", "1Kgs 9:26-28"],
+    "passages": [
+      "2Sam 5:11",
+      "1Kgs 5",
+      "1Kgs 9:10-14",
+      "1Kgs 9:26-28",
+      "1Kgs 10:11",
+      "1Kgs 10:22",
+      "1Chr 14:1",
+      "2Chr 2:3-16",
+      "2Chr 8:18"
+    ],
     "people": ["david", "solomon"],
-    "places": ["tyre"]
+    "places": ["tyre", "lebanon", "joppa", "ezion-geber", "galilee"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Hiram was king of Tyre, a Phoenician port city on the coast of today's Lebanon. He was a friend of King David and a partner of Solomon. He sent cedar logs and skilled builders for David's palace and for the temple in Jerusalem, and Solomon paid him in wheat and olive oil. Their ships sailed together to bring back gold, and under Hiram, Tyre became the leading Phoenician city.[^wikipedia-hiram-i]"
+      ],
+      "when-where": [
+        "Some scholars date Hiram's reign to about 980 to 947 BC.[^wikipedia-hiram-i] Josephus, quoting the Tyrian historian Menander, says he lived 53 years and reigned 34.[^josephus-antiquities-8]",
+        "He ruled from Tyre, which then stood on an island just off the coast.[^josephus-antiquities-8] His woodcutters worked in the forests of Lebanon, and his men floated the logs south by sea, to Joppa in the Chronicles account (2 Chronicles 2:16)."
+      ],
+      "family": [
+        "The Bible names none of his family. Josephus, quoting Menander, says Hiram came to the throne when his father Abibaal died, and the throne later passed to his son, Baal-Eser I.[^josephus-antiquities-8][^wikipedia-hiram-i]",
+        "His Phoenician name, Hirom, is explained as my brother is exalted.[^wikipedia-hiram-i] He should not be confused with the bronze worker Solomon brought from Tyre, whom the BSB calls Huram and Huram-abi (1 Kings 7:13-14; 2 Chronicles 2:13). That man was “the son of a widow from the tribe of Naphtali” (1 Kings 7:14), and Josephus also treats him as a different person.[^josephus-antiquities-8]"
+      ],
+      "role": [
+        "Hiram was a king and a trader. Under him Tyre rose from a dependency of Sidon to the head of a wide trading network.[^wikipedia-hiram-i] Israel had grain and oil; Tyre had timber, craftsmen and sailors. The two kingdoms met each other's needs.",
+        "Kings tells us that “Hiram had always been a friend of David” (1 Kings 5:1). With Solomon he went further: “There was peace between Hiram and Solomon, and the two of them made a treaty” (1 Kings 5:12)."
+      ],
+      "story": [
+        "Hiram first appears helping David: he “sent envoys to David, along with cedar logs, carpenters, and stonemasons, and they built a palace for David” (2 Samuel 5:11). When Solomon became king, Hiram sent envoys again, and Solomon asked him for cedar for the temple (1 Kings 5:1-6).",
+        "Hiram agreed. His men hauled the logs to the sea and floated them as rafts (1 Kings 5:9). In return, “year after year Solomon would provide Hiram with 20,000 cors of wheat as food for his household, as well as 20,000 baths of pure olive oil” (1 Kings 5:11). Hiram's builders worked beside Solomon's on the stone and timber (1 Kings 5:18).",
+        "After twenty years of building, Solomon gave Hiram twenty towns in Galilee. Hiram went to look and “was not pleased with them” (1 Kings 9:12). The two kings also sent ships from Ezion-geber on the Red Sea. Hiram supplied “sailors who knew the sea,” and they brought back 420 talents of gold from Ophir (1 Kings 9:27-28)."
+      ],
+      "words": [
+        "When Solomon's message reached him, Hiram “rejoiced greatly” and said, “Blessed be the LORD this day! He has given David a wise son over this great people!” (1 Kings 5:7). In Chronicles his letter begins, “Because the LORD loves His people, He has set you over them as king” (2 Chronicles 2:11).",
+        "His other famous line is a complaint about Solomon's gift: “What are these towns you have given me, my brother?” (1 Kings 9:13)."
+      ],
+      "character": [
+        "The Bible shows Hiram as generous and loyal. He sought out both David and Solomon, and he praised Israel's God by name, though nothing says he worshipped the LORD himself. He was also a hard bargainer: he named his price in food (1 Kings 5:9), and he did not hide his disappointment with the towns of Cabul.",
+        "Josephus adds a playful side. Quoting the historians Menander and Dius, he says Hiram and Solomon sent each other riddles and bet money on them. Hiram lost at first, then won his money back with the help of a young Tyrian named Abdemon.[^josephus-antiquities-8]"
+      ],
+      "allies-rivals": [
+        "Hiram's great allies were David and Solomon, whom he called “my brother” (1 Kings 9:13). The Gebalites, men of the coastal city of Gebal, worked with both kings' builders (1 Kings 5:18).",
+        "The Bible names no enemy of his. According to Josephus, citing Menander, Hiram put down a revolt by Utica, Tyre's first colony, near the later site of Carthage.[^wikipedia-hiram-i]"
+      ],
+      "end": [
+        "Hiram's last appearance is his fleet. Solomon's “ships of Tarshish at sea with Hiram's fleet” came home every three years with “gold, silver, ivory, apes, and peacocks” (1 Kings 10:22). The Bible does not record his death.",
+        "Near the village of Hanaouay, about 6 km southeast of Tyre, a large stone tomb on a high base is called the Tomb of Hiram. It was built in the Persian period, several centuries after his time.[^wikipedia-hiram-i]"
+      ],
+      "later": [
+        "Chronicles retells Hiram's part in its own words. Solomon's letter asks for “cedar, cypress, and algum logs” (2 Chronicles 2:8), and Hiram's reply praises the God “who made the heavens and the earth” (2 Chronicles 2:12).",
+        "Chronicles also tells the gift of towns the other way round: “Solomon rebuilt the cities Hiram had given him and settled Israelites there” (2 Chronicles 8:2). No later book of the Bible names him again."
+      ],
+      "outside": [
+        "No inscription found so far certainly names Hiram, though the Baal Lebanon inscription is thought to mention him.[^wikipedia-hiram-i] Most of what is known outside the Bible comes from Josephus, who quotes Menander of Ephesus and Dius, writers who drew on Tyre's own records.[^josephus-antiquities-8]",
+        "According to Menander, Hiram cut cedar from Lebanon, set up a golden pillar in a temple, and built temples to the gods Greek writers called Hercules and Astarte. Dius says he enlarged the eastern part of the city.[^josephus-antiquities-8] Josephus even claims copies of his letters with Solomon were kept in Tyre's public records.[^josephus-antiquities-8]",
+        "The Galilee towns may be traced on the ground. The Arab village of Kabul lies about 14 to 16 km east of Acre, and at nearby Khirbet Rosh Zayit diggers found a Phoenician fort from the 10th century BC, which the excavator links to Solomon's gift.[^wikipedia-cabul]"
+      ],
+      "art": [
+        "Hiram turns up in modern fiction. One example is Poul Anderson's time-travel story Ivory, and Apes, and Peacocks (1983). The town of Tyre, New York, founded in 1829, is named in connection with him. In Tyre, Lebanon, a neighborhood, a hospital and a street carry his name.[^wikipedia-hiram-i]"
+      ],
+      "questions": [
+        "Why would a Phoenician king praise the God of Israel?",
+        "What does Hiram's complaint about the towns of Cabul show about the two kings' friendship?",
+        "How did trade with Tyre help Solomon build the temple?"
+      ]
+    },
+    "hover": {
+      "role": "King of Tyre, Solomon's ally",
+      "when-where": "Tyre, about 980 to 947 BC",
+      "story": "Sent cedar for the temple"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "34 years",
+          "label": "his reign, according to Menander",
+          "source": "josephus-antiquities-8"
+        },
+        {
+          "value": "53 years",
+          "label": "his age at death, according to Menander",
+          "source": "josephus-antiquities-8"
+        }
+      ],
+      "story": [
+        {
+          "value": "20,000 cors",
+          "label": "of wheat a year from Solomon",
+          "source": "bsb"
+        },
+        {
+          "value": "20 towns",
+          "label": "in Galilee given to Hiram",
+          "source": "bsb"
+        },
+        {
+          "value": "420 talents",
+          "label": "of gold brought from Ophir",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Two men from Tyre worked on the temple. King Hiram sent the timber, while a bronze worker the BSB calls Huram made the bronze pillars and the great basin called the Sea (2 Chronicles 4:11-16). Josephus also keeps them apart.[^josephus-antiquities-8]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Kings says Solomon gave Hiram twenty towns. Chronicles says Solomon rebuilt “the cities Hiram had given him” (2 Chronicles 8:2). The King James translators guessed Hiram handed them back; the Cambridge Bible thinks the two books follow different traditions.[^cambridge-bible-2-chronicles-8]"
+      },
+      "character": {
+        "kind": "did-you-know",
+        "text": "Josephus says Hiram and Solomon held a riddle contest with money on it. Hiram lost at first, then a young Tyrian named Abdemon solved Solomon's riddles and won the money back.[^josephus-antiquities-8]"
+      }
+    }
+  }
 }

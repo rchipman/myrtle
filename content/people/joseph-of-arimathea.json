@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "greek",
-    "text": "Ἰωσήφ",
+    "text": "Ἰωσήφ",
     "translit": "Iōsēph"
   },
   "aliases": [],
@@ -18,17 +18,87 @@
     {
       "text": "Joseph of Arimathea, a prominent council member waiting for the kingdom of God, boldly asked Pilate for the body of Jesus.",
       "certainty": "scripture",
-      "refs": ["Mark 15:43"]
+      "refs": ["Mark 15:43"],
+      "section": "role"
     },
     {
       "text": "John says he was a disciple, but secretly, for fear of the Jewish leaders.",
       "certainty": "scripture",
-      "refs": ["John 19:38"]
+      "refs": ["John 19:38"],
+      "section": "character"
     },
     {
       "text": "Matthew says he was rich and laid Jesus in his own new tomb cut in the rock.",
       "certainty": "scripture",
-      "refs": ["Matt 27:57-60"]
+      "refs": ["Matt 27:57-60"],
+      "section": "story"
+    },
+    {
+      "text": "Luke calls him a good and righteous man who had not agreed with the council's decision and action against Jesus.",
+      "certainty": "scripture",
+      "refs": ["Luke 23:50-51"],
+      "section": "character"
+    },
+    {
+      "text": "Pilate was surprised that Jesus was already dead, checked with the centurion, and then granted the body to Joseph.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:44-45"],
+      "section": "story"
+    },
+    {
+      "text": "Nicodemus brought about seventy-five pounds of myrrh and aloes, and the two men wrapped the body in linen with the spices and laid it in a new tomb in a nearby garden.",
+      "certainty": "scripture",
+      "refs": ["John 19:39-42"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Where was Arimathea?",
+      "certainty": "debated",
+      "refs": ["Luke 23:51"],
+      "sources": ["wikipedia-arimathea"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Ramathaim near Lod",
+          "text": "Eusebius took Arimathea to be Ramathaim-zophim, Samuel's home town, and placed it near Diospolis, today's Lod.",
+          "sources": ["wikipedia-arimathea"]
+        },
+        {
+          "label": "Ramla",
+          "text": "The Crusaders seem to have identified it with Ramla.",
+          "sources": ["wikipedia-arimathea"]
+        },
+        {
+          "label": "Bani Zeid",
+          "text": "Some match the Harmatheme of the 6th-century Madaba Map with the village of Bani Zeid al-Gharbia in the West Bank.",
+          "sources": ["wikipedia-arimathea"]
+        }
+      ]
+    },
+    {
+      "text": "An almost complete first-century Jewish rock-cut tomb lies behind the Aedicule in the Church of the Holy Sepulchre, and some believe Joseph of Arimathea and Nicodemus were buried there.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-church-of-the-holy-sepulchre"],
+      "section": "outside"
+    },
+    {
+      "text": "The Gospel of Nicodemus, also called the Acts of Pilate, tells that the elders shut Joseph in a sealed cell after the burial, and that he was found gone.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-joseph-of-arimathea"],
+      "section": "end"
+    },
+    {
+      "text": "Robert de Boron's poem Joseph d'Arimathie, from the late 12th century, first linked Joseph with the Holy Grail; Glastonbury Abbey's records first name him in a note of 1247.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-joseph-of-arimathea"],
+      "section": "art"
+    },
+    {
+      "text": "Many Christians read Joseph's part in the burial as fulfilling Isaiah 53:9, where the servant is buried with a rich man.",
+      "certainty": "tradition",
+      "refs": ["Isa 53:9"],
+      "sources": ["wikipedia-joseph-of-arimathea"],
+      "section": "later"
     }
   ],
   "tags": {
@@ -38,8 +108,105 @@
       "Luke 23:50-53",
       "John 19:38-42"
     ],
-    "people": ["jesus", "pontius-pilate", "nicodemus"],
+    "people": ["jesus", "pontius-pilate", "nicodemus", "mary-magdalene"],
     "places": ["jerusalem", "golgotha"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Joseph of Arimathea was a rich and respected member of the Jewish council in Jerusalem. He followed Jesus in secret, but after the crucifixion he went boldly to Pilate and asked for Jesus' body. With Nicodemus he wrapped the body in linen and spices and laid it in a new tomb cut in the rock. All four Gospels tell this, and it is the only time he appears in the Bible.[^wikipedia-joseph-of-arimathea]"
+      ],
+      "when-where": [
+        "Joseph lived in the time of Jesus, when Pontius Pilate governed Judea for Rome, from about AD 26 to 36.[^wikipedia-pontius-pilate] The burial took place on the evening of the crucifixion, which scholars date to AD 30 or AD 33.[^wikipedia-crucifixion-of-jesus] It was Preparation Day, “the day before the Sabbath” (Mark 15:42).",
+        "Luke says he came “from the Judean town of Arimathea” (Luke 23:51), a place named nowhere else in the Bible. Eusebius took it to be Ramathaim, Samuel's home town, near today's Lod; the Crusaders linked it with Ramla, and others look to a West Bank village on the 6th-century Madaba Map.[^wikipedia-arimathea]",
+        "The tomb was in Jerusalem. John says there was “a garden in the place where Jesus was crucified” with a new tomb in it, close enough to use before the Sabbath began (John 19:41-42)."
+      ],
+      "family": [
+        "The Bible names no parents, wife or children for Joseph. Matthew calls him “a rich man from Arimathea” (Matthew 27:57), and the new rock tomb he owned fits a man of means.",
+        "Medieval genealogies later made him a relative of Jesus, in some versions as the uncle of his mother Mary. The Bible says nothing of it.[^wikipedia-joseph-of-arimathea]"
+      ],
+      "role": [
+        "Mark calls him “a prominent Council member” who was “waiting for the kingdom of God” (Mark 15:43). The council was the Sanhedrin, the Jewish court in Jerusalem that tried Jesus. Three of the four Gospels name him as a member.[^wikipedia-joseph-of-arimathea]",
+        "Luke adds that he “had not consented to their decision or action” (Luke 23:51). Matthew and John call him a disciple of Jesus, and John says he kept it secret (Matthew 27:57; John 19:38)."
+      ],
+      "story": [
+        "Jesus died in the afternoon, at about the ninth hour, on the day before the Sabbath (Mark 15:34-37, 42). The Law said a hanged man's body must not be left “on the tree overnight” (Deuteronomy 21:23), and the leaders wanted no bodies on the crosses during the Sabbath (John 19:31). That evening Joseph “boldly went to Pilate to ask for the body of Jesus” (Mark 15:43).",
+        "Pilate was surprised that Jesus had died so soon. He called the centurion, and once he had confirmed it, “he granted the body to Joseph” (Mark 15:44-45).",
+        "Joseph bought a linen cloth and took the body down (Mark 15:46). Nicodemus came with about seventy-five pounds of myrrh and aloes, and together they wrapped the body “according to the Jewish burial custom” (John 19:39-40).",
+        "They laid it in a tomb “where no one had yet been laid” (Luke 23:53). Matthew says it was Joseph's own, cut into the rock, and that he “rolled a great stone across the entrance” and went away (Matthew 27:60).",
+        "Women from Galilee watched. Mary Magdalene and another woman sat facing the tomb, and the women saw “how His body was placed” before going home to prepare spices (Matthew 27:61; Luke 23:55-56). The same tomb is the one they found empty on the first day of the week (Mark 16:1-6)."
+      ],
+      "character": [
+        "The Gospels show a man who changed from caution to courage. For a time he followed Jesus “secretly for fear of the Jews” (John 19:38). Yet after the disciples had fled (Mark 14:50), he went to the Roman governor in person, and Mark marks it with the word “boldly” (Mark 15:43).",
+        "Luke calls him “a good and righteous man” who did not go along with the council's verdict (Luke 23:50-51). He also gave freely: his linen, his time on the eve of the Sabbath, and a costly tomb cut from the rock."
+      ],
+      "allies-rivals": [
+        "His partner in the burial was Nicodemus, another leader of the Jews, “who had previously come to Jesus at night” (John 19:39). Nicodemus had once spoken up for Jesus before the chief priests and Pharisees (John 7:50-51). Both are honoured on the same feast day, 31 August, in the Roman Catholic calendar.[^wikipedia-nicodemus]",
+        "Pilate granted his request. The council Joseph sat on had condemned Jesus (Mark 14:64), and the next day the chief priests and Pharisees asked Pilate to seal and guard the tomb Joseph had given (Matthew 27:62-66)."
+      ],
+      "end": [
+        "Joseph's last act in the Bible is rolling the stone into place and going away (Matthew 27:60). The Bible does not say what became of him.",
+        "Later writers filled the gap. The Gospel of Nicodemus, also called the Acts of Pilate, tells that the elders shut him in a sealed cell after the burial and found it empty; he had gone home to Arimathea.[^wikipedia-joseph-of-arimathea] Medieval English stories brought him to Glastonbury."
+      ],
+      "later": [
+        "No later book of the Bible names Joseph. In Acts, Paul sums up the burial in a line: “they took Him down from the tree and laid Him in a tomb” (Acts 13:29). Paul's early summary of the faith includes “that He was buried” (1 Corinthians 15:4).",
+        "Many Christians see Joseph's part as fulfilling Isaiah's words about the suffering servant: he was assigned a grave “with the wicked, and with a rich man in His death” (Isaiah 53:9). Scholars such as Ben Witherington III and Andreas Köstenberger read it this way.[^wikipedia-joseph-of-arimathea]"
+      ],
+      "outside": [
+        "No inscription or record from his own time names Joseph. Arimathea itself is known only from the Gospels and from later attempts to place it.[^wikipedia-arimathea]",
+        "In the Church of the Holy Sepulchre, behind the shrine over Jesus' tomb, is an almost complete first-century Jewish tomb with shafts for six burials. It bears no names, but some believe Joseph and Nicodemus were buried there. Because Jews buried their dead outside the city, the tomb also suggests the site lay outside the walls in Jesus' day.[^wikipedia-church-of-the-holy-sepulchre]"
+      ],
+      "art": [
+        "Joseph appears in almost every painting of the Descent from the Cross and the Entombment. Medieval artists often showed him and Nicodemus taking the body down with a ladder.[^wikipedia-nicodemus] In Michelangelo's late marble Pietà in Florence, carved between 1547 and 1555, a hooded figure holds the body. Most take him to be Nicodemus, some Joseph, and his face is thought to be Michelangelo's own.[^wikipedia-the-deposition-michelangelo]",
+        "In the late 12th century, Robert de Boron's poem Joseph d'Arimathie made him the keeper of the Holy Grail, who sent it to Britain. Glastonbury Abbey first names him in a note of 1247, and the story of the Glastonbury Thorn, his staff that took root and bloomed, first appears in print in 1520.[^wikipedia-joseph-of-arimathea]",
+        "Churches remember him on several days: 31 August for Roman Catholics, the third Sunday of Easter and 31 July for the Orthodox, 31 July for Lutherans and 1 August for Episcopalians.[^wikipedia-joseph-of-arimathea]"
+      ],
+      "questions": [
+        "Why would a council member risk his name to bury a man the council had condemned?",
+        "Was it braver to follow Jesus in public while he lived, or to claim his body after he died?",
+        "Why do all four Gospels take care to say where Jesus was buried and who saw it?"
+      ]
+    },
+    "hover": {
+      "role": "Council member, secret disciple",
+      "when-where": "Jerusalem, about AD 30 or 33",
+      "story": "Laid Jesus in a new rock tomb"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "75 lb",
+          "label": "of myrrh and aloes brought by Nicodemus",
+          "source": "bsb"
+        },
+        {
+          "value": "4",
+          "label": "Gospels that tell of the burial",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "6",
+          "label": "burial shafts in the first-century tomb",
+          "source": "wikipedia-church-of-the-holy-sepulchre"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "look-closer",
+        "text": "Each Gospel adds a detail. Mark says he was a prominent council member, Luke that he did not agree with its verdict, Matthew that he was rich, and John that he was a secret disciple.[^wikipedia-joseph-of-arimathea]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "A first-century Jewish tomb still lies inside the Church of the Holy Sepulchre, a few steps behind the shrine over Jesus' tomb. Some believe Joseph and Nicodemus were buried in it.[^wikipedia-church-of-the-holy-sepulchre]"
+      },
+      "art": {
+        "kind": "in-dispute",
+        "text": "Is the hooded man in Michelangelo's Florentine Pietà Joseph of Arimathea or Nicodemus? Most say Nicodemus, but scholars still debate it. Either way, the face is thought to be Michelangelo's own.[^wikipedia-the-deposition-michelangelo]"
+      }
+    }
+  }
 }

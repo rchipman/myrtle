@@ -9,7 +9,8 @@
   "original": {
     "lang": "hebrew",
     "text": "לְמוּאֵל",
-    "translit": "Lemuel"
+    "translit": "Lemuel",
+    "meaning": "belonging to God"
   },
   "placeholder": "king-foreign",
   "summary": "A king known only from Proverbs 31. His mother taught him to keep away from wine and from women who ruin kings. She told him to speak up for those who have no voice.",
@@ -17,12 +18,14 @@
     {
       "text": "Proverbs 31 gives the words of King Lemuel, which his mother taught him.",
       "certainty": "scripture",
-      "refs": ["Prov 31:1"]
+      "refs": ["Prov 31:1"],
+      "section": "words"
     },
     {
       "text": "His mother tells him to open his mouth for those with no voice and defend the poor and needy.",
       "certainty": "scripture",
-      "refs": ["Prov 31:8-9"]
+      "refs": ["Prov 31:8-9"],
+      "section": "story"
     },
     {
       "text": "Who Lemuel was is debated.",
@@ -33,6 +36,7 @@
         "wikipedia-proverbs-30",
         "rashi-on-proverbs-31-1"
       ],
+      "section": "outside",
       "positions": [
         {
           "label": "A king outside Israel",
@@ -45,12 +49,129 @@
           "sources": ["rashi-on-proverbs-31-1"]
         }
       ]
+    },
+    {
+      "text": "Massa is also the name of one of the sons of Ishmael.",
+      "certainty": "scripture",
+      "refs": ["Gen 25:13-14", "1Chr 1:30"],
+      "section": "when-where"
+    },
+    {
+      "text": "Lemuel is named only twice, in Proverbs 31:1 and 31:4, and this is the only place in Proverbs that speaks directly to a king.",
+      "certainty": "consensus",
+      "refs": ["Prov 31:1", "Prov 31:4"],
+      "sources": ["wikipedia-lemuel-biblical-king"],
+      "section": "role"
+    },
+    {
+      "text": "Verse 2 uses bar, an Aramaic word for son, rather than the usual Hebrew ben.",
+      "certainty": "consensus",
+      "refs": ["Prov 31:2"],
+      "sources": ["pulpit-proverbs-31"],
+      "section": "family"
+    },
+    {
+      "text": "Do verses 10 to 31, the poem of the wife of noble character, belong to Lemuel's mother's words?",
+      "certainty": "debated",
+      "refs": ["Prov 31:10-31"],
+      "sources": ["pulpit-proverbs-31", "wikipedia-lemuel-biblical-king"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "A separate poem",
+          "text": "Many commentators divide the chapter in two. The Pulpit Commentary treats verses 10 to 31 as a separate appendix, an acrostic poem from a different source.",
+          "sources": ["pulpit-proverbs-31", "wikipedia-lemuel-biblical-king"]
+        },
+        {
+          "label": "Still her teaching",
+          "text": "Others allow that the mother's speech may run on to the end of the book.",
+          "sources": ["wikipedia-lemuel-biblical-king"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Prov 31:1-9"],
-    "people": ["solomon"],
+    "people": ["solomon", "agur"],
     "places": []
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Lemuel was a king, known only from the opening of Proverbs 31. The chapter gives the teaching his mother passed on to him: keep away from wine and from women who ruin kings, and speak up for the poor and those who have no voice. No king of that name ruled Israel or Judah, so who he was is an open question. Some think he ruled an Arabian people called Massa; Jewish tradition says he was Solomon.[^wikipedia-lemuel-biblical-king]"
+      ],
+      "when-where": [
+        "The Bible gives no date or kingdom for Lemuel. No king of Israel or Judah bears the name.[^wikipedia-proverbs-31] The Pulpit Commentary says plainly that we have no information on his country, his reign or his mother.[^pulpit-proverbs-31]",
+        "One clue may be in verse 1. The Hebrew word the BSB translates “burden” is massa. It can mean an inspired saying, but some scholars read it as Massa, a tribe or place in northern Arabia, and so make Lemuel king of Massa.[^wikipedia-lemuel-biblical-king][^wikipedia-proverbs-30] Genesis lists a Massa among the sons of Ishmael (Genesis 25:13-14)."
+      ],
+      "family": [
+        "His mother is the teacher in Proverbs 31, but she is not named.[^wikipedia-proverbs-31] She calls him “son of my womb” and “son of my vows” (Proverbs 31:2), which suggests he was born in answer to prayer, as Samuel was to Hannah.[^wikipedia-proverbs-31]",
+        "His name probably means “belonging to God” or “for God.” The Pulpit Commentary compares it to Lael in Numbers 3:24.[^wikipedia-lemuel-biblical-king][^pulpit-proverbs-31] Nothing is said of his father, wife or children."
+      ],
+      "role": [
+        "Lemuel was a king, and his mother's words are about how a king should rule. Kenneth Aitken sums them up as a charge to do justice.[^wikipedia-proverbs-31] He is named only twice, and this is the only place in Proverbs that speaks directly to a king.[^wikipedia-lemuel-biblical-king]",
+        "The book tells sons to heed their mothers as well as their fathers: “do not forsake the teaching of your mother” (Proverbs 1:8)."
+      ],
+      "story": [
+        "Lemuel has no story in the usual sense, only one lesson. It comes in three parts. First, a warning: “Do not spend your strength on women or your vigor on those who ruin kings” (Proverbs 31:3).",
+        "Second, wine. “It is not for kings, O Lemuel, it is not for kings to drink wine” (Proverbs 31:4), in case they “forget what is decreed” and deny the oppressed justice (Proverbs 31:5). Strong drink, she says, is better given to the dying and the bitter in soul (Proverbs 31:6-7).",
+        "Third, the heart of it: “Open your mouth for those with no voice, for the cause of all the dispossessed” (Proverbs 31:8). He is to “judge righteously, and defend the cause of the poor and needy” (Proverbs 31:9)."
+      ],
+      "words": [
+        "The chapter opens, “These are the words of King Lemuel” (Proverbs 31:1), yet the words are his mother's. Verse 1 says they are what “his mother taught him.” The Hebrew word for taught can also mean corrected.[^wikipedia-lemuel-biblical-king]",
+        "So the king's words are a lesson he learned and handed on, ending with her call: “Open your mouth, judge righteously” (Proverbs 31:9)."
+      ],
+      "end": [
+        "Lemuel's mother's speech appears to end at verse 9.[^wikipedia-lemuel-biblical-king] After that the Bible never mentions him again, and nothing is known of his reign or death."
+      ],
+      "later": [
+        "No later book names Lemuel. The next verse begins the famous poem of the wife of noble character: “A wife of noble character, who can find?” (Proverbs 31:10). Many commentators treat it as a separate piece, though some allow that his mother's words run on to the end.[^pulpit-proverbs-31][^wikipedia-lemuel-biblical-king]",
+        "The notes of one Catholic translation link his mother's advice in verse 6, strong drink for the one who is perishing, with the wine mixed with gall offered to Jesus on the cross (Matthew 27:34).[^wikipedia-lemuel-biblical-king]"
+      ],
+      "outside": [
+        "No inscription or record outside the Bible names a King Lemuel. Scholars have made several guesses. Some see a king of Massa in Arabia.[^wikipedia-lemuel-biblical-king] The Pulpit Commentary floats Hezekiah but thinks Lemuel is best taken as a symbolic name for an ideal king.[^pulpit-proverbs-31]",
+        "Jewish tradition makes him Solomon. Rashi reads Lemuel as “for God” and says Solomon's mother scolded him on the night he married Pharaoh's daughter, when he slept late with the temple keys under his head.[^rashi-on-proverbs-31-1] The Pulpit Commentary notes that nothing in the passage itself confirms this.[^pulpit-proverbs-31]",
+        "The passage uses bar, an Aramaic word, for son in verse 2, not the usual Hebrew ben. The Pulpit Commentary notes this as one of the Aramaic forms in the last two chapters of Proverbs.[^pulpit-proverbs-31]"
+      ],
+      "questions": [
+        "Why would a book of Israel's wisdom keep the teaching of a foreign king's mother?",
+        "What does it mean for a leader to open their mouth for those with no voice?",
+        "Why might the chapter call these the king's words when his mother spoke them?"
+      ]
+    },
+    "hover": {
+      "role": "A king taught by his mother",
+      "when-where": "Date and kingdom unknown",
+      "story": "Speak up for those with no voice"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "9 verses",
+          "label": "of his mother's teaching",
+          "source": "bsb"
+        },
+        {
+          "value": "2",
+          "label": "times Lemuel is named",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "In verse 2 his mother calls him bar, the Aramaic word for son, not the Hebrew ben. It is one of several Aramaic touches in the last chapters of Proverbs.[^pulpit-proverbs-31]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Who was Lemuel? A king of Massa in Arabia, Solomon under another name as Rashi held, or a symbolic name for the ideal king? The text does not say, and no record outside the Bible names him.[^wikipedia-lemuel-biblical-king][^rashi-on-proverbs-31-1][^pulpit-proverbs-31]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "His mother tells him to give strong drink to one who is perishing (Proverbs 31:6). The notes of one Catholic translation link this with the wine mixed with gall offered to Jesus at the cross.[^wikipedia-lemuel-biblical-king]"
+      }
+    }
+  }
 }

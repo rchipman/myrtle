@@ -18,27 +18,184 @@
     {
       "text": "Saul's daughter Michal loved David.",
       "certainty": "scripture",
-      "refs": ["1Sam 18:20"]
+      "refs": ["1Sam 18:20"],
+      "section": "story"
     },
     {
       "text": "Michal warned David of her father's plot and let him down through a window.",
       "certainty": "scripture",
-      "refs": ["1Sam 19:11-12"]
+      "refs": ["1Sam 19:11-12"],
+      "section": "story"
     },
     {
       "text": "David demanded her back, and she was taken from her husband Paltiel, who followed her weeping.",
       "certainty": "scripture",
-      "refs": ["2Sam 3:13-16"]
+      "refs": ["2Sam 3:13-16"],
+      "section": "story"
     },
     {
       "text": "Michal despised David when she saw him dancing before the ark, and she had no children to the day of her death.",
       "certainty": "scripture",
-      "refs": ["2Sam 6:16", "2Sam 6:20-23"]
+      "refs": ["2Sam 6:16", "2Sam 6:20-23"],
+      "section": "end"
+    },
+    {
+      "text": "Michal was the younger of Saul's two daughters; Merab was the firstborn, and their mother was Ahinoam daughter of Ahimaaz.",
+      "certainty": "scripture",
+      "refs": ["1Sam 14:49-50"],
+      "section": "family"
+    },
+    {
+      "text": "While David was on the run, Saul gave Michal to Palti son of Laish, from Gallim.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:44"],
+      "section": "family"
+    },
+    {
+      "text": "1 Chronicles keeps only one moment of Michal's story: looking down from a window as the ark entered the City of David, and despising David in her heart.",
+      "certainty": "scripture",
+      "refs": ["1Chr 15:29"],
+      "section": "later"
+    },
+    {
+      "text": "Whose five sons were handed to the Gibeonites in 2 Samuel 21:8?",
+      "certainty": "debated",
+      "refs": ["2Sam 21:8", "2Sam 6:23"],
+      "sources": ["wikipedia-michal", "talmud-sanhedrin-19b"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Merab's sons",
+          "text": "Most Hebrew manuscripts read Michal, but she had no children and it was Merab who married Adriel. The BSB, with the NIV, ESV, NASB and NRSV, reads Merab.",
+          "sources": ["wikipedia-michal"]
+        },
+        {
+          "label": "Merab bore, Michal raised",
+          "text": "The Talmud keeps the name Michal and explains that Merab bore the sons and died, and Michal raised them, so they were counted as hers. John Gill later took the same view.",
+          "sources": ["talmud-sanhedrin-19b", "wikipedia-michal"]
+        }
+      ]
+    },
+    {
+      "text": "Rabbinic tradition identifies Michal with Eglah, the wife named as the mother of David's sixth son, and says she bore that child on the day she died.",
+      "certainty": "tradition",
+      "refs": ["2Sam 3:5", "2Sam 6:23"],
+      "sources": ["talmud-sanhedrin-21a"],
+      "section": "outside"
+    },
+    {
+      "text": "The Talmud says Michal wore tefillin, the small prayer boxes, and that the sages did not object.",
+      "certainty": "tradition",
+      "sources": ["talmud-eruvin-96a"],
+      "section": "outside"
     }
   ],
   "tags": {
-    "passages": ["1Sam 18:20-28", "1Sam 19:11-17", "2Sam 6:16-23"],
-    "people": ["saul", "david"]
+    "passages": [
+      "1Sam 14:49",
+      "1Sam 18:17-29",
+      "1Sam 19:11-17",
+      "1Sam 25:44",
+      "2Sam 3:13-16",
+      "2Sam 6:16-23",
+      "1Chr 15:29"
+    ],
+    "people": ["saul", "david", "jonathan", "abner"],
+    "places": ["hebron", "jerusalem"],
+    "themes": ["love", "loyalty"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Michal was the younger daughter of King Saul and the first wife of David. The Bible says she loved David, and she risked her father's anger to save David's life. While David was on the run, Saul gave her to another husband, and later David took her back for political reasons. Her story ends in a bitter quarrel when the ark came to Jerusalem.[^wikipedia-michal]"
+      ],
+      "when-where": [
+        "Michal lived at the turn from Saul's reign to David's. Saul's reign is placed in the late eleventh century BC.[^wikipedia-saul] Scholars place David in the tenth or ninth century BC, and the traditional date for him is about 1000 BC.[^wikipedia-david]",
+        "She grew up in Saul's household, and after her marriage she lived with David in his own house (1 Samuel 19:11). Her second husband came from Gallim (1 Samuel 25:44). She was brought back to David while he reigned at Hebron (2 Samuel 3:14-20), and she watched the ark enter the City of David in Jerusalem (2 Samuel 6:16)."
+      ],
+      "family": [
+        "Her father was Saul, Israel's first king, and her mother was Ahinoam daughter of Ahimaaz. Her brothers included Jonathan, and her older sister was Merab (1 Samuel 14:49-50). Another brother, Ish-bosheth, ruled Israel for two years after Saul died (2 Samuel 2:10).",
+        "She was married twice. Saul first gave her to David (1 Samuel 18:27). Then, while David was a fugitive, Saul gave her to “Palti son of Laish, who was from Gallim” (1 Samuel 25:44), who is also called Paltiel (2 Samuel 3:15). The Bible says she “had no children to the day of her death” (2 Samuel 6:23)."
+      ],
+      "role": [
+        "Michal was a king's daughter, and her marriages were part of the politics of the throne. Saul offered her to David hoping it would get him killed, since the bride price was a raid on the Philistines (1 Samuel 18:21, 25).",
+        "Later David made her return a condition of his covenant with Abner, Saul's general (2 Samuel 3:13). The scholar Robert Alter reads David's insistence on the bride price he had paid as a legal claim with a political goal.[^wikipedia-michal]"
+      ],
+      "story": [
+        "Saul first promised his older daughter Merab to David, but gave her to another man. Then, “Saul’s daughter Michal loved David,” and Saul was pleased, thinking she could be “a snare to him” (1 Samuel 18:19-21). David paid the bride price by fighting the Philistines, and they married (1 Samuel 18:27).",
+        "When Saul sent men to kill David at home, Michal warned him and let him down through a window. She laid a household idol in the bed with goat hair on its head, and told the messengers he was ill (1 Samuel 19:11-14). The trick suggests the idol was about the size of a man.[^wikipedia-teraphim]",
+        "While David was in hiding, Saul gave her to Palti (1 Samuel 25:44). Years later David demanded her back, and her brother Ish-bosheth took her from her husband, who “followed her, weeping all the way to Bahurim” until Abner sent him home (2 Samuel 3:14-16).",
+        "When David brought the ark to Jerusalem, Michal “looked down from a window and saw King David leaping and dancing before the LORD, and she despised him in her heart” (2 Samuel 6:16). She met him with scorn, and he answered her sharply (2 Samuel 6:20-22)."
+      ],
+      "words": [
+        "To save David, she warned him: “If you do not run for your life tonight, tomorrow you will be dead!” (1 Samuel 19:11). When Saul caught her out, she claimed David had threatened her: “He said to me, ‘Help me get away, or I will kill you!’” (1 Samuel 19:17).",
+        "Her last recorded words mock her husband: “How the king of Israel has distinguished himself today!” (2 Samuel 6:20)."
+      ],
+      "character": [
+        "Michal was brave and quick-witted. She acted against her own father to save David, and she lied to cover herself when Saul confronted her (1 Samuel 19:12-17). She is also proud, a king's daughter who thought dancing in the street was beneath a king (2 Samuel 6:20).",
+        "The text says twice that she loved David (1 Samuel 18:20, 28), but never says David loved her. The scholar J. Cheryl Exum notes that after she risked her life for him, David never contacted her.[^wikipedia-michal] By the time she sees him dancing, the narrator calls her “Saul’s daughter” rather than David's wife (2 Samuel 6:16)."
+      ],
+      "allies-rivals": [
+        "Her first loyalty in the story is to David, against her father Saul (1 Samuel 19:11-17). Her second husband, Palti, is the only one shown grieving for her (2 Samuel 3:16).",
+        "In the end David himself stands against her. When she mocked him, he reminded her that the LORD “chose me over your father and all his house” (2 Samuel 6:21)."
+      ],
+      "end": [
+        "After the quarrel over the dancing, the narrator closes her story in one line: “And Michal the daughter of Saul had no children to the day of her death” (2 Samuel 6:23). The Bible does not say whether this was God's judgment, David's choice to stay away from her, or simply what happened.",
+        "Her death is not described, and the quarrel of 2 Samuel 6 is her last scene in the story."
+      ],
+      "later": [
+        "Only 1 Chronicles mentions Michal again, and it keeps just one moment: she “looked down from a window and saw King David dancing and celebrating, and she despised him in her heart” (1 Chronicles 15:29).",
+        "In 2 Samuel 21:8 most Hebrew manuscripts name Michal as the mother of five sons, though she had no children. The BSB, like most modern translations, reads Merab, who had married Adriel.[^wikipedia-michal] The Talmud keeps Michal and says she raised her sister's sons after Merab died.[^talmud-sanhedrin-19b]"
+      ],
+      "outside": [
+        "No inscription or record outside the Bible names Michal.",
+        "Jewish tradition says much more about her. The Talmud says she wore tefillin, the small prayer boxes, and that the sages did not object.[^talmud-eruvin-96a] One rabbi identified her with Eglah, the mother of David's sixth son, and another said she had no child until the day she died, when she bore one.[^talmud-sanhedrin-21a] The rabbis also praised her beauty, though the Bible does not describe it.[^wikipedia-michal]"
+      ],
+      "art": [
+        "Virginio Grana painted David and Michal in 1865. Michal sings soprano in Handel's oratorio Saul, first performed in London in 1739, where she loves David while her sister scorns him.[^wikipedia-saul-handel][^wikipedia-michal]",
+        "The Hebrew poet Rachel Bluwstein wrote a poem to her, comparing herself to Michal. The Shaker hymn “Come Life, Shaker Life” points to David's dancing before the ark to defend Shaker worship. Today Michal is a common girl's name in Israel.[^wikipedia-michal]"
+      ],
+      "questions": [
+        "Why does the Bible tell us Michal loved David but not that David loved her?",
+        "Was Michal wrong to despise David's dancing, or was her anger understandable?",
+        "What does Michal's life show about the cost of being caught between two kings?"
+      ]
+    },
+    "hover": {
+      "role": "Saul's daughter, David's first wife",
+      "when-where": "Saul's court, about 1000 BC",
+      "story": "Lowered David from a window"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "2",
+          "label": "husbands: David, then Palti son of Laish",
+          "source": "bsb"
+        }
+      ],
+      "story": [
+        {
+          "value": "2",
+          "label": "times the text says Michal loved David",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Michal laid a household idol in David's bed. The trick suggests it was the size and shape of a man, while Rachel hid hers under a camel's saddle, so they could be small too.[^wikipedia-teraphim]"
+      },
+      "character": {
+        "kind": "did-you-know",
+        "text": "The text says twice that Michal loved David, but never that he loved her. J. Cheryl Exum notes that after she risked her life for him, he never contacted her.[^wikipedia-michal]"
+      },
+      "later": {
+        "kind": "in-dispute",
+        "text": "Most Hebrew manuscripts of 2 Samuel 21:8 call five sons Michal's, though she had none. Modern versions read Merab; the Talmud says Michal raised her sister's boys.[^wikipedia-michal][^talmud-sanhedrin-19b]"
+      }
+    }
+  }
 }

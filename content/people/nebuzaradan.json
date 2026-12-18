@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "נְבוּזַרְאֲדָן",
-    "translit": "Nevuzarʾadan"
+    "translit": "Nevuzarʾadan",
+    "meaning": "Nabu has given a seed"
   },
   "aliases": [],
   "placeholder": "babylonian",
@@ -17,28 +18,186 @@
     {
       "text": "Nebuzaradan burned the house of the LORD, the royal palace and every great house in Jerusalem.",
       "certainty": "scripture",
-      "refs": ["2Kgs 25:8-9"]
+      "refs": ["2Kgs 25:8-9"],
+      "section": "story"
     },
     {
       "text": "He carried away the people left in the city.",
       "certainty": "scripture",
-      "refs": ["2Kgs 25:11"]
+      "refs": ["2Kgs 25:11"],
+      "section": "story"
     },
     {
       "text": "He brought the chief priests to the king at Riblah.",
       "certainty": "scripture",
-      "refs": ["2Kgs 25:18-20"]
+      "refs": ["2Kgs 25:18-20"],
+      "section": "story"
     },
     {
       "text": "In one Talmudic story, Nebuzaradan repents and becomes a convert.",
       "certainty": "tradition",
-      "sources": ["talmud-gittin-57b"]
+      "sources": ["talmud-gittin-57b"],
+      "section": "later"
+    },
+    {
+      "text": "Nebuchadnezzar gave orders through Nebuzaradan that Jeremiah be looked after, and Nebuzaradan freed Jeremiah from his chains at Ramah and let him choose where to go.",
+      "certainty": "scripture",
+      "refs": ["Jer 39:11-14", "Jer 40:1-5"],
+      "section": "story"
+    },
+    {
+      "text": "Nebuzaradan left some of the poorest people in Judah to tend the vineyards and fields, and placed those who remained under Gedaliah at Mizpah.",
+      "certainty": "scripture",
+      "refs": ["Jer 39:10", "Jer 41:10"],
+      "section": "role"
+    },
+    {
+      "text": "In Nebuchadnezzar's twenty-third year, Nebuzaradan carried away 745 more Jews.",
+      "certainty": "scripture",
+      "refs": ["Jer 52:30"],
+      "section": "end"
+    },
+    {
+      "text": "A clay prism of Nebuchadnezzar II in the Istanbul Archaeology Museums (EŞ 7834), found at Babylon, lists more than fifty of the king's officials and names a Nabuzeriddinam, the Babylonian form of Nebuzaradan.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-nebuchadnezzar-ii-prism",
+        "bas-nebuchadnezzar-prism-officials",
+        "wikipedia-nebuzaradan"
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "When was the prism that names him written?",
+      "certainty": "debated",
+      "sources": ["wikipedia-nebuchadnezzar-ii-prism"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Before the fall of Jerusalem",
+          "text": "The text points to Nebuchadnezzar's seventh year, and Rocío Da Riva dates it to 598 BC at the latest.",
+          "sources": ["wikipedia-nebuchadnezzar-ii-prism"]
+        },
+        {
+          "label": "Later",
+          "text": "William Shea put it in 593 BC or soon after, and Critchlow later still.",
+          "sources": ["wikipedia-nebuchadnezzar-ii-prism"]
+        }
+      ]
+    },
+    {
+      "text": "2 Kings 25:8 dates his entry into Jerusalem to the seventh day of the fifth month, and Jeremiah 52:12 to the tenth. The Talmud reads the two together: the enemy entered on the seventh, set fire to the temple near nightfall on the ninth, and it burned through the tenth.",
+      "certainty": "tradition",
+      "refs": ["2Kgs 25:8", "Jer 52:12"],
+      "sources": ["talmud-taanit-29a", "wikipedia-tisha-bav"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["2Kgs 25:8-21"],
-    "people": ["nebuchadnezzar"],
-    "places": ["jerusalem", "riblah"]
+    "passages": [
+      "2Kgs 25:8-21",
+      "Jer 39:9-14",
+      "Jer 40:1-6",
+      "Jer 41:10",
+      "Jer 43:6",
+      "Jer 52:12-30"
+    ],
+    "people": ["nebuchadnezzar", "jeremiah", "gedaliah", "zedekiah"],
+    "places": [
+      "jerusalem",
+      "jerusalem-temple",
+      "riblah",
+      "ramah",
+      "mizpah",
+      "babylon"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Nebuzaradan was the captain of the guard of Nebuchadnezzar, king of Babylon. After Jerusalem fell, he was the officer sent to finish the job: he burned the temple, the palace and the city's great houses and led its people into exile. Yet he also freed the prophet Jeremiah and left the poorest people to farm the land. A clay prism from Babylon seems to name him among the king's officials.[^wikipedia-nebuzaradan][^bas-nebuchadnezzar-prism-officials]"
+      ],
+      "when-where": [
+        "Nebuzaradan served Nebuchadnezzar II, who ruled Babylon from 605 to 562 BC.[^wikipedia-nebuchadnezzar-ii] He came to Jerusalem “in the nineteenth year of Nebuchadnezzar’s reign over Babylon” (2 Kings 25:8), the year the city fell, which historians place in 587 or 586 BC.[^wikipedia-siege-of-jerusalem-587-bc]",
+        "His work took him between Jerusalem, the king's camp at Riblah in Syria (2 Kings 25:20), Ramah, where the captives were gathered (Jeremiah 40:1), and back to Babylon."
+      ],
+      "family": [
+        "The Bible gives no family for Nebuzaradan. His name is Babylonian, from Nabu-zar-iddin, “Nabu has given a seed.”[^wikipedia-nebuzaradan]"
+      ],
+      "role": [
+        "The Bible calls him “captain of the guard, a servant of the king of Babylon” (2 Kings 25:8). He commanded the king's bodyguard, and at Jerusalem the whole Chaldean army worked under him (2 Kings 25:10).[^wikipedia-nebuzaradan]",
+        "His task after the city fell was to carry out the king's sentence on it. He oversaw the burning, the breaking of the walls, the taking of the temple's bronze, gold and silver, and the march of the captives (2 Kings 25:9-15). He also decided who stayed. He left “some of the poor people who had no property” and “gave them vineyards and fields” (Jeremiah 39:10), under the governor Gedaliah (Jeremiah 41:10)."
+      ],
+      "story": [
+        "Jerusalem was breached after a long siege, and Zedekiah was captured and judged at Riblah (2 Kings 25:1-7). About a month later Nebuzaradan entered the city (2 Kings 25:8). He burned the house of the LORD, the royal palace and “all the houses of Jerusalem” (2 Kings 25:9), and the army broke down the walls.",
+        "He carried the survivors and the deserters into exile (2 Kings 25:11). The bronze pillars, the stands and the great bronze basin called the Sea were broken up and taken to Babylon (2 Kings 25:13). He took the chief priest Seraiah, the second priest Zephaniah and other leaders to Nebuchadnezzar at Riblah, where the king had them put to death (2 Kings 25:18-21).",
+        "Nebuchadnezzar had told him to protect Jeremiah: “Take him, look after him, and do not let any harm come to him” (Jeremiah 39:12). Nebuzaradan found the prophet in chains among the captives at Ramah, set him free, and let him choose between Babylon and staying with Gedaliah. He sent him off with food and a gift (Jeremiah 40:1-5)."
+      ],
+      "words": [
+        "His one recorded speech is to Jeremiah, and it sounds strange from a Babylonian officer: “The LORD your God decreed this disaster on this place, and now the LORD has fulfilled it” (Jeremiah 40:2-3).",
+        "Then he set the prophet free: “Look, the whole land is before you. Wherever it seems good and right to you, go there” (Jeremiah 40:4)."
+      ],
+      "character": [
+        "The text shows Nebuzaradan as a thorough and obedient officer. He carried out every part of the king's order, from the burning to the lists of captives (2 Kings 25:8-20).",
+        "Yet he also showed some care. He spoke to Jeremiah with respect, gave him a free choice and a gift (Jeremiah 40:4-5), and left land to the poor (Jeremiah 39:10). His words to Jeremiah even speak of the fall as the LORD's doing (Jeremiah 40:2-3)."
+      ],
+      "allies-rivals": [
+        "He served Nebuchadnezzar. At Jerusalem he worked with other Babylonian officers, among them Nebushazban the Rabsaris and Nergal-sharezer the Rabmag (Jeremiah 39:13). He left the people of the land in the care of Gedaliah, whom Babylon made governor (Jeremiah 41:10; 43:6).",
+        "His enemies were the people of Jerusalem who had rebelled against Babylon. To Jeremiah, who had urged them to surrender, he was a protector (Jeremiah 39:11-14)."
+      ],
+      "end": [
+        "His last appearance in the Bible is a short line in Jeremiah: “in Nebuchadnezzar’s twenty-third year, Nebuzaradan captain of the guard carried away 745 Jews” (Jeremiah 52:30). That was four years after the fall of the city. The Bible says nothing about how he died."
+      ],
+      "later": [
+        "No later book of the Bible names him. The two accounts of his coming differ by three days: “the seventh day of the fifth month” (2 Kings 25:8) and “the tenth day of the fifth month” (Jeremiah 52:12). The Talmud joins them: the enemy entered on the seventh, set fire to the temple near nightfall on the ninth, and it burned through the tenth.[^talmud-taanit-29a]",
+        "Jews mourn the first temple's fall on Tisha B'Av, the ninth of Av, the same day they mourn the second temple's fall to Rome.[^wikipedia-tisha-bav] The Talmud also tells a story in which Nebuzaradan is overcome by the guilt of what he did in Jerusalem, flees, and becomes a convert to Judaism.[^talmud-gittin-57b]"
+      ],
+      "outside": [
+        "A clay prism of Nebuchadnezzar II, found at Babylon and now in the Istanbul Archaeology Museums (EŞ 7834), lists more than fifty officials of his court.[^wikipedia-nebuchadnezzar-ii-prism] Among them is Nabuzeriddinam, whom scholars match with Nebuzaradan.[^bas-nebuchadnezzar-prism-officials] The title beside his name has been read as “chief cook” and as a high court office.[^wikipedia-nebuzaradan][^wikipedia-nebuchadnezzar-ii-prism]",
+        "When the prism was written is debated. Rocío Da Riva dates it to 598 BC at the latest, which would mean he was a senior official more than ten years before he burned Jerusalem; others date it later.[^wikipedia-nebuchadnezzar-ii-prism]"
+      ],
+      "questions": [
+        "Why would a Babylonian officer tell Jeremiah that the LORD had brought this disaster?",
+        "Why did Babylon leave the poorest people in the land and give them fields?",
+        "How can the same man burn the temple and set a prophet free?"
+      ]
+    },
+    "hover": {
+      "role": "Captain of Babylon's royal guard",
+      "when-where": "Jerusalem, 587 or 586 BC",
+      "story": "Burned the temple, freed Jeremiah"
+    },
+    "stats": {
+      "end": [
+        {
+          "value": "745",
+          "label": "Jews he took away in Nebuchadnezzar's 23rd year",
+          "source": "bsb"
+        },
+        {
+          "value": "4,600",
+          "label": "people taken away in all, by Jeremiah's count",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "50+",
+          "label": "officials listed on Nebuchadnezzar's prism",
+          "source": "wikipedia-nebuchadnezzar-ii-prism"
+        }
+      ]
+    },
+    "callouts": {
+      "later": {
+        "kind": "look-closer",
+        "text": "2 Kings says he entered Jerusalem on the seventh of the month, Jeremiah says the tenth. The Talmud joins them: the temple was set on fire on the ninth and burned through the tenth, and Tisha B'Av, the fast for the temples, falls on the ninth of Av.[^talmud-taanit-29a][^wikipedia-tisha-bav]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "A list of Nebuchadnezzar's officials on a clay prism in Istanbul names a Nabuzeriddinam, the man the Bible calls Nebuzaradan.[^bas-nebuchadnezzar-prism-officials][^wikipedia-nebuchadnezzar-ii-prism]"
+      }
+    }
+  }
 }

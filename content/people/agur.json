@@ -18,12 +18,14 @@
     {
       "text": "Proverbs 30 opens with “the words of Agur son of Jakeh,” spoken to Ithiel.",
       "certainty": "scripture",
-      "refs": ["Prov 30:1"]
+      "refs": ["Prov 30:1"],
+      "section": "family"
     },
     {
       "text": "Agur asks God to give him neither poverty nor riches.",
       "certainty": "scripture",
-      "refs": ["Prov 30:8"]
+      "refs": ["Prov 30:8"],
+      "section": "words"
     },
     {
       "text": "Who Agur was is debated.",
@@ -34,6 +36,7 @@
         "wikipedia-proverbs-30",
         "rashi-on-proverbs-30-1"
       ],
+      "section": "family",
       "positions": [
         {
           "label": "A sage from Massa",
@@ -46,12 +49,145 @@
           "sources": ["wikipedia-agur", "rashi-on-proverbs-30-1"]
         }
       ]
+    },
+    {
+      "text": "Agur says he has not learned wisdom and has no knowledge of the Holy One, then asks who has gone up to heaven and come down.",
+      "certainty": "scripture",
+      "refs": ["Prov 30:2-4"],
+      "section": "story"
+    },
+    {
+      "text": "Agur's sayings include four lists that name three things and then a fourth, where the last item is usually the high point.",
+      "certainty": "consensus",
+      "refs": ["Prov 30:15-31"],
+      "sources": ["wikipedia-proverbs-30"],
+      "section": "role"
+    },
+    {
+      "text": "Proverbs 30 and 31 read as appendices to the book, and no one can date the sayings in Proverbs precisely; some scholars count these chapters among the latest parts.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-proverbs", "wikipedia-proverbs-30"],
+      "section": "when-where"
+    },
+    {
+      "text": "Where do Agur's words end?",
+      "certainty": "debated",
+      "refs": ["Prov 30:1-33"],
+      "sources": ["wikipedia-proverbs-30"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "The whole chapter",
+          "text": "The Hebrew chapter runs on under his name to verse 33, and Michael Fox reads it as his words followed by a set of epigrams.",
+          "sources": ["wikipedia-proverbs-30"]
+        },
+        {
+          "label": "Sooner",
+          "text": "The Greek Septuagint splits the chapter after verse 14, and some suggest his words were only verses 1 to 6, as the NABRE editors propose.",
+          "sources": ["wikipedia-proverbs-30"]
+        }
+      ]
+    },
+    {
+      "text": "Christian readers have linked Agur's question about who went up to heaven and came down with John 3:13, Romans 10:6-7 and Ephesians 4:9-10, and some read Proverbs 30:4 as pointing to Christ.",
+      "certainty": "tradition",
+      "refs": ["Prov 30:4", "John 3:13", "Rom 10:6-7", "Eph 4:9-10"],
+      "sources": ["wikipedia-proverbs-30", "wikipedia-agur"],
+      "section": "later"
     }
   ],
   "tags": {
     "passages": ["Prov 30:1-33"],
-    "people": ["solomon"],
+    "people": ["solomon", "lemuel"],
     "places": []
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Agur son of Jakeh is the wise man behind Proverbs 30. He is named in one verse and nowhere else in the Bible. He opens by saying how little he knows of God, then asks God for neither poverty nor riches. Much of his chapter is made of lists, such as three things too wonderful for him, four he cannot understand.[^wikipedia-agur][^wikipedia-proverbs-30]"
+      ],
+      "when-where": [
+        "The Bible gives no date or home for Agur. It is impossible to date the sayings in Proverbs precisely. Chapters 30 and 31 read as appendices, quite different in style from the rest of the book, and some scholars count them among its latest parts, with the book probably finished in the Persian or Greek period.[^wikipedia-book-of-proverbs][^wikipedia-proverbs-30]",
+        "His home may be named in his first line. The Hebrew word the BSB translates “burden” in Proverbs 30:1 can also be read as Massa, a tribe descended from Ishmael (Genesis 25:14). If so, Agur may have come from northern Arabia, and been a wise man from outside Israel.[^wikipedia-proverbs-30]"
+      ],
+      "family": [
+        "The Bible names only his father, Jakeh, who appears nowhere else (Proverbs 30:1). Of a wife or children it says nothing.",
+        "Older translations read two more names in verse 1: Agur spoke “unto Ithiel, even unto Ithiel and Ucal,” as the King James Version has it. Some take those two as his sons or students. Many modern scholars, such as Leo Perdue, read the same Hebrew letters as words instead, so the BSB has “I am weary, O God, and worn out.”[^wikipedia-agur][^wikipedia-proverbs-30]",
+        "The rabbis took Agur, Jakeh, Ithiel and Ucal all as names for Solomon. Rashi explains Agur as the one who “gathered” understanding.[^wikipedia-agur][^rashi-on-proverbs-30-1]"
+      ],
+      "role": [
+        "Agur was a sage, a teacher of wisdom, and the compiler of Proverbs 30, which some call the Sayings of Agur.[^wikipedia-agur] His sayings are one of several collections the book names, beside Solomon's, “the wise,” Hezekiah's men and King Lemuel.[^wikipedia-book-of-proverbs]",
+        "He teaches through number lists. Four of his sayings name three things and then a fourth, and the last item is usually the high point (Proverbs 30:15-16, 18-19, 21-23, 29-31). Others group what they list by a theme or a repeated opening word.[^wikipedia-proverbs-30]"
+      ],
+      "story": [
+        "Agur has no story in the usual sense. His chapter moves through a set of beats instead. He opens weary and humble. He has not learned wisdom, he says, and “I have no knowledge of the Holy One” (Proverbs 30:3).",
+        "Then come questions much like those of Isaiah 40:12-14: “Who has ascended to heaven and come down?” Who has gathered the wind in his hands (Proverbs 30:4)?[^wikipedia-agur] His answer is to trust what God has said: “Every word of God is flawless,” and God shields all who take refuge in him (Proverbs 30:5).",
+        "Next is his one prayer, for two things before he dies: keep lies far away, and give him only the bread he needs (Proverbs 30:7-9).",
+        "Then he looks at people and nature. He lists four kinds of proud and cruel people, each opening “There is a generation” (Proverbs 30:11-14). He names small creatures that are wise, the ants, rock badgers, locusts and lizard (Proverbs 30:24-28).",
+        "He ends with a warning to anyone who has puffed himself up: “put your hand over your mouth” (Proverbs 30:32)."
+      ],
+      "words": [
+        "His best-known words are his prayer: “Give me neither poverty nor riches.” He asks only for “the bread that is my portion” (Proverbs 30:8). He explains why. Too much might lead him to “deny You, saying, ‘Who is the LORD?’” and too little might lead him to steal (Proverbs 30:9).",
+        "Another of his lines is a list of wonders: the way of an eagle in the sky, of a snake on a rock, of a ship at sea, “and the way of a man with a maiden” (Proverbs 30:19)."
+      ],
+      "character": [
+        "Agur comes across as humble and honest about his limits. “Surely I am the most ignorant of men,” he says (Proverbs 30:2). Readers have compared his confession with Psalm 73, where the singer says, “I was senseless and ignorant” (Psalm 73:22), and his weariness with the end of Ecclesiastes.[^wikipedia-proverbs-30]",
+        "He is also a close watcher of the world. He notices ants storing food in summer and locusts that “have no king, yet they all advance in formation” (Proverbs 30:25, 27). Wonder runs through the chapter: some things, he says, are “too wonderful for me” (Proverbs 30:18)."
+      ],
+      "end": [
+        "The Bible says nothing of Agur's life beyond his sayings, or of how he died. The chapter under his name ends at Proverbs 30:33, and the words of King Lemuel follow (Proverbs 31:1).",
+        "Where his own words stop is debated. The Greek Septuagint splits his chapter after verse 14, and some scholars think his words were only verses 1 to 6.[^wikipedia-proverbs-30]"
+      ],
+      "later": [
+        "No later book of the Bible names Agur. His lines do echo older ones. “Every word of God is flawless” (Proverbs 30:5) is close to “the word of the LORD is flawless” (Psalm 18:30), and “Do not add to His words” (Proverbs 30:6) recalls Deuteronomy 4:2.",
+        "Christian readers link his question about who went up to heaven and came down with Jesus' words in John 3:13 and with Romans 10:6-7 and Ephesians 4:9-10. Some read his question about God's Son (Proverbs 30:4) as pointing ahead to Christ.[^wikipedia-proverbs-30][^wikipedia-agur]"
+      ],
+      "outside": [
+        "No inscription or record outside the Bible names Agur. Later Jewish teachers wrote about him. The rabbis, and Rashi after them, read him as Solomon under another name, and read verse 1 as Solomon admitting he had trusted his own wisdom too far.[^wikipedia-agur][^rashi-on-proverbs-30-1]",
+        "Many modern readers take him as a sage otherwise unknown, perhaps not an Israelite. Some think he is a foreign sage quoted only to be corrected by the lines that follow.[^wikipedia-agur][^wikipedia-proverbs-30]"
+      ],
+      "questions": [
+        "Why would a wise man begin by saying how little he knows?",
+        "Why might having too much be as risky as having too little?",
+        "What can small creatures like ants and locusts teach about wisdom?"
+      ]
+    },
+    "hover": {
+      "role": "Sage behind Proverbs 30",
+      "when-where": "Date unknown; perhaps from Massa",
+      "story": "Asked for neither poverty nor riches"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "4",
+          "label": "sayings that name three things, then a fourth",
+          "source": "wikipedia-proverbs-30"
+        }
+      ],
+      "story": [
+        {
+          "value": "33 verses",
+          "label": "in the chapter under his name",
+          "source": "bsb"
+        },
+        {
+          "value": "1",
+          "label": "verse in the Bible that names him",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "The King James Version has Agur speak “unto Ithiel and Ucal.” Read another way, the same Hebrew letters can mean “I am weary, O God,” which is how the BSB takes them.[^wikipedia-agur][^wikipedia-proverbs-30]"
+      },
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "Was Agur an Israelite? The word in verse 1 may name Massa, a tribe of Ishmael's line in Arabia, making him a foreign sage. The rabbis read him as Solomon himself.[^wikipedia-proverbs-30][^wikipedia-agur]"
+      }
+    }
+  }
 }

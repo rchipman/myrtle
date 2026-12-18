@@ -8,8 +8,9 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "בָּרוּךְ",
-    "translit": "Barukh"
+    "text": "בָּרוּךְ",
+    "translit": "Barukh",
+    "meaning": "blessed"
   },
   "aliases": [],
   "placeholder": "official",
@@ -18,27 +19,32 @@
     {
       "text": "Baruch wrote on a scroll all the words the LORD had spoken to Jeremiah, at Jeremiah's dictation.",
       "certainty": "scripture",
-      "refs": ["Jer 36:4"]
+      "refs": ["Jer 36:4"],
+      "section": "role"
     },
     {
       "text": "Baruch read the scroll in the house of the LORD from the chamber of Gemariah.",
       "certainty": "scripture",
-      "refs": ["Jer 36:10"]
+      "refs": ["Jer 36:10"],
+      "section": "story"
     },
     {
       "text": "Jeremiah gave the deed for the field at Anathoth to Baruch son of Neriah.",
       "certainty": "scripture",
-      "refs": ["Jer 32:12"]
+      "refs": ["Jer 32:12"],
+      "section": "story"
     },
     {
       "text": "Baruch was taken to Egypt with Jeremiah.",
       "certainty": "scripture",
-      "refs": ["Jer 43:6"]
+      "refs": ["Jer 43:6"],
+      "section": "end"
     },
     {
       "text": "A clay seal impression naming Berechyahu son of Neriyahu the scribe appeared on the antiquities market in 1975; its authenticity has been disputed.",
       "certainty": "debated",
       "sources": ["wikipedia-baruch-ben-neriah"],
+      "section": "outside",
       "positions": [
         {
           "label": "Possibly his",
@@ -51,12 +57,179 @@
           "sources": ["wikipedia-baruch-ben-neriah"]
         }
       ]
+    },
+    {
+      "text": "Jehoiakim ordered Baruch the scribe and Jeremiah the prophet seized, but the LORD had hidden them.",
+      "certainty": "scripture",
+      "refs": ["Jer 36:26"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Azariah, Johanan and others claimed that Baruch was turning Jeremiah against them.",
+      "certainty": "scripture",
+      "refs": ["Jer 43:2-3"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "The LORD told Baruch not to seek great things for himself, and promised him his life wherever he went.",
+      "certainty": "scripture",
+      "refs": ["Jer 45:5"],
+      "section": "character"
+    },
+    {
+      "text": "Seraiah son of Neriah, son of Mahseiah, the quartermaster who went to Babylon with Zedekiah, was Baruch's brother.",
+      "certainty": "consensus",
+      "refs": ["Jer 32:12", "Jer 51:59"],
+      "sources": ["je-baruch", "wikipedia-baruch-ben-neriah"],
+      "section": "family"
+    },
+    {
+      "text": "Jerome reports that Baruch died soon after reaching Egypt; two other traditions say Nebuchadnezzar later took him to Babylon.",
+      "certainty": "tradition",
+      "sources": ["je-baruch", "wikipedia-baruch-ben-neriah"],
+      "section": "end"
+    },
+    {
+      "text": "Rabbinic tradition says Ezra studied the Torah with Baruch in Babylon, and counts Baruch among the prophets.",
+      "certainty": "tradition",
+      "sources": ["je-baruch", "wikipedia-baruch-ben-neriah"],
+      "section": "outside"
+    },
+    {
+      "text": "Who wrote the Book of Baruch, and when?",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-baruch", "catholic-encyclopedia-baruch"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "Baruch himself",
+          "text": "Tradition credits Jeremiah's scribe, and the Catholic Encyclopedia held that he could have compiled its first five chapters.",
+          "sources": [
+            "catholic-encyclopedia-baruch",
+            "wikipedia-book-of-baruch"
+          ]
+        },
+        {
+          "label": "A much later writer",
+          "text": "Critical scholars think it was written about 200 to 100 BC, long after the exile, by someone writing in Baruch's name.",
+          "sources": ["wikipedia-book-of-baruch"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["Jer 32:12-16", "Jer 36:1-32", "Jer 43:3-7", "Jer 45:1-5"],
-    "people": ["jeremiah", "jehoiakim"],
-    "places": ["jerusalem-temple", "egypt"]
+    "people": ["jeremiah", "jehoiakim", "johanan"],
+    "places": ["jerusalem-temple", "anathoth", "egypt", "tahpanhes"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Baruch son of Neriah was the scribe who wrote down the words of the prophet Jeremiah. He read Jeremiah's scroll aloud at the temple, and when King Jehoiakim burned it, he wrote it all out again. He kept Jeremiah's land deed safe, shared his dangers, and was taken with him to Egypt. Later Jewish and Christian writers honored him, and the Book of Baruch bears his name.[^wikipedia-baruch-ben-neriah]"
+      ],
+      "when-where": [
+        "Baruch worked in Jerusalem in the last years of the kingdom of Judah. His first dated scene is “in the fourth year of Jehoiakim son of Josiah king of Judah” (Jeremiah 36:1), about 605 or 604 BC. The public reading came in the ninth month of the next year, probably December 604 BC.[^wikipedia-jeremiah-36]",
+        "He was with Jeremiah in the tenth year of King Zedekiah, while Babylon's army besieged the city (Jeremiah 32:1-2). Jerusalem fell the next year (Jeremiah 39:2). Afterward Baruch was taken to Egypt with the people who fled there, and they “went as far as Tahpanhes” (Jeremiah 43:7)."
+      ],
+      "family": [
+        "Jeremiah gives his line as “Baruch son of Neriah, the son of Mahseiah” (Jeremiah 32:12). The same father and grandfather belong to “the quartermaster Seraiah son of Neriah, the son of Mahseiah” (Jeremiah 51:59), who went to Babylon with King Zedekiah. So Seraiah was very likely his brother.[^je-baruch] Josephus describes the family as one of high standing.[^je-baruch]",
+        "The Bible names no wife or children. His name means blessed.[^wikipedia-baruch-ben-neriah] Later rabbis called him a priest and a relative of Jeremiah, which the Bible itself does not say.[^je-baruch]"
+      ],
+      "role": [
+        "Baruch was a scribe, a trained writer of documents and records. The Bible calls him “Baruch the scribe” (Jeremiah 36:26). He wrote at the prophet's dictation, as he told the royal officials: “He recited all these words to me and I wrote them in ink on the scroll” (Jeremiah 36:18).",
+        "He also stood in for Jeremiah. When the prophet said, “I am restricted; I cannot enter the house of the LORD” (Jeremiah 36:5), Baruch went and read the scroll in his place. The Catholic Encyclopedia calls him Jeremiah's faithful disciple and secretary.[^catholic-encyclopedia-baruch]"
+      ],
+      "story": [
+        "In Jehoiakim's fourth year the LORD told Jeremiah to write down every word he had been given. Jeremiah called Baruch, who wrote it all on a scroll (Jeremiah 36:2-4). On a fast day Baruch read it to the crowds from the chamber of Gemariah son of Shaphan at the temple (Jeremiah 36:9-10). The royal officials then had him read it to them. Afraid, they told him, “You and Jeremiah must hide yourselves and tell no one where you are” (Jeremiah 36:19).",
+        "The scroll was read to the king beside his winter fire. Each time “three or four columns” were read, Jehoiakim cut them off “with a scribe's knife” and threw them in the firepot (Jeremiah 36:23). He ordered Baruch and Jeremiah seized, “But the LORD had hidden them” (Jeremiah 36:26). Baruch wrote the whole scroll again, “And many similar words were added to them” (Jeremiah 36:32).",
+        "During the siege Jeremiah bought a family field at Anathoth and gave the deed to Baruch, telling him to “put them in a clay jar to preserve them for a long time” (Jeremiah 32:14). It was a sign that “Houses, fields, and vineyards will again be bought in this land” (Jeremiah 32:15). After Jerusalem fell, Baruch was accused of turning Jeremiah against the people and was taken with him to Egypt (Jeremiah 43:3-6)."
+      ],
+      "words": [
+        "Baruch's answer to the officials is his only direct speech: “It was at his dictation,” he said (Jeremiah 36:18). One other line of his is quoted back to him by the LORD: “Woe is me because the LORD has added sorrow to my pain! I am worn out with groaning and have found no rest” (Jeremiah 45:3).",
+        "The reply was short and personal: “But as for you, do you seek great things for yourself? Stop seeking!” Then came a promise: “wherever you go, I will grant your life as a spoil of war” (Jeremiah 45:5)."
+      ],
+      "character": [
+        "Baruch was loyal and brave. He read a message of judgment in public when the prophet could not, and he stayed with Jeremiah through the burning of the scroll, the siege and the flight to Egypt. The Jewish Encyclopedia notes that he stayed faithful despite times of deep discouragement.[^je-baruch]",
+        "Jeremiah 45 shows his weak side as well. He was worn out and grieving, and the LORD's question suggests he hoped for “great things” for himself (Jeremiah 45:5). Some of Jeremiah's opponents believed Baruch had real sway over the prophet (Jeremiah 43:3).[^je-baruch]"
+      ],
+      "allies-rivals": [
+        "Jeremiah was his master and partner. At the temple he had friends among the officials: he read from the room of Gemariah son of Shaphan, and Gemariah's son Micaiah first reported the reading (Jeremiah 36:10-13). Elnathan, Delaiah and Gemariah “urged the king not to burn the scroll” (Jeremiah 36:25).",
+        "His chief enemy was King Jehoiakim, who sent men to seize him (Jeremiah 36:26). After the fall of Jerusalem, Azariah son of Hoshaiah and Johanan son of Kareah blamed him: “Baruch son of Neriah is inciting you against us” (Jeremiah 43:3)."
+      ],
+      "end": [
+        "The Bible last places Baruch among the people taken to Egypt with Jeremiah (Jeremiah 43:6-7). It does not say how or where he died.",
+        "Later writers filled the gap in different ways. Jerome reported that Baruch died soon after reaching Egypt, while two other traditions say Nebuchadnezzar later carried him to Babylon.[^je-baruch] The Syriac Apocalypse of Baruch says he was taken up to paradise without dying.[^wikipedia-baruch-ben-neriah] The Catholic Encyclopedia judged that these traditions do not settle the date, place or manner of his death.[^catholic-encyclopedia-baruch]"
+      ],
+      "later": [
+        "No later book of the Hebrew Bible names Baruch son of Neriah. Three other men called Baruch appear in Nehemiah (Nehemiah 3:20; 10:6; 11:5); the Jewish Encyclopedia treats them as different men from this scribe.[^je-baruch]",
+        "The Book of Baruch, set among the exiles in Babylon, carries his name. Catholic and Orthodox Christians count it as Scripture, many Protestant Bibles place it in the Apocrypha, and Judaism does not include it.[^wikipedia-book-of-baruch] The Council of Trent defined it as sacred and canonical for Catholics.[^catholic-encyclopedia-baruch] Critical scholars date it to about 200 to 100 BC.[^wikipedia-book-of-baruch]"
+      ],
+      "outside": [
+        "In 1975 a small clay seal impression, about 17 by 16 mm, appeared on the antiquities market. It names Berachyahu son of Neriyahu, the scribe, and Nahman Avigad published it. It is now in the Israel Museum. A second impression, with a fingerprint, surfaced in 1996.[^wikipedia-baruch-ben-neriah]",
+        "Hershel Shanks and others wondered whether the print was Baruch's own. But both pieces came through the antiquities market, and Karel van der Toorn reported in 2009 that most scholars consider them forgeries.[^wikipedia-baruch-ben-neriah]",
+        "Rabbinic writers honored him. The Seder Olam and the Talmud count him among the prophets, and tradition says Ezra studied the Torah with him in Babylon. One midrash even identifies him with Ebed-melech, the Cushite official who rescued Jeremiah.[^je-baruch][^wikipedia-baruch-ben-neriah] A shrine in Al-Kifl, Iraq, near the tomb of Ezekiel, is dedicated to him.[^wikipedia-baruch-ben-neriah]"
+      ],
+      "art": [
+        "Baruch appears in a 1553 book of woodcut portraits, the Promptuarii Iconum Insigniorum. The Brazilian sculptor Aleijadinho carved a statue of him, and Gustave Doré drew him for La Grande Bible de Tours.[^wikipedia-baruch-ben-neriah]"
+      ],
+      "questions": [
+        "Why would Baruch risk his life to read another man's message?",
+        "What do you make of the LORD's answer to his complaint in Jeremiah 45?",
+        "Why do you think Jeremiah wanted a land deed kept safe while the city was about to fall?"
+      ]
+    },
+    "hover": {
+      "role": "Jeremiah's scribe",
+      "when-where": "Jerusalem, from about 605 BC",
+      "story": "Wrote Jeremiah's scroll twice"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "604 BC",
+          "label": "probable winter of the temple reading",
+          "source": "wikipedia-jeremiah-36"
+        }
+      ],
+      "story": [
+        {
+          "value": "3 or 4",
+          "label": "columns read before each cut into the fire",
+          "source": "bsb"
+        },
+        {
+          "value": "2",
+          "label": "times he wrote the scroll",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1975",
+          "label": "the Berachyahu seal impression appears",
+          "source": "wikipedia-baruch-ben-neriah"
+        },
+        {
+          "value": "17 × 16 mm",
+          "label": "size of the clay impression",
+          "source": "wikipedia-baruch-ben-neriah"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "How long was the burned scroll? Hicks of Yale estimated about 18 to 24 chapters of today's Jeremiah. Since Hebrew scrolls of the time were usually leather, not papyrus, he thought the king cut it sheet by sheet at the seams.[^wikipedia-jeremiah-36]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "A clay seal mark naming Berachyahu son of Neriyahu, the scribe, even has a fingerprint on it. Hershel Shanks wondered if the print was his. But the pieces came from dealers, not from a recorded dig, and most scholars now think they are fakes.[^wikipedia-baruch-ben-neriah]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "One rabbinic tradition says Ezra studied the Torah with Baruch in Babylon and stayed there while Baruch lived, since Baruch was too old to make the journey home.[^je-baruch]"
+      }
+    }
+  }
 }

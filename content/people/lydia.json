@@ -8,7 +8,8 @@
   "original": {
     "lang": "greek",
     "text": "Λυδία",
-    "translit": "Lydia"
+    "translit": "Lydia",
+    "meaning": "the Lydian woman"
   },
   "placeholder": "woman-wealthy",
   "standInTake": "placeholder-woman-wealthy",
@@ -17,18 +18,155 @@
     {
       "text": "Lydia, a dealer in purple cloth from Thyatira, listened to Paul by the river, and the Lord opened her heart.",
       "certainty": "scripture",
-      "refs": ["Acts 16:14"]
+      "refs": ["Acts 16:14"],
+      "section": "story"
     },
     {
       "text": "She and her household were baptized, and she urged Paul and his friends to stay at her house.",
       "certainty": "scripture",
-      "refs": ["Acts 16:15", "Acts 16:40"]
+      "refs": ["Acts 16:15", "Acts 16:40"],
+      "section": "story"
+    },
+    {
+      "text": "Paul and his companions met the women at a customary place of prayer outside the city gate, along the river.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:13"],
+      "section": "when-where"
+    },
+    {
+      "text": "After their release from prison, Paul and Silas went to Lydia's house to see and encourage the believers before leaving Philippi.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:40"],
+      "section": "end"
+    },
+    {
+      "text": "Thyatira, in the region of Lydia in western Asia Minor, was known for dyeing and the purple cloth trade, and inscriptions from the city mention a guild of dyers.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thyatira", "wikipedia-lydia-of-thyatira"],
+      "section": "role"
+    },
+    {
+      "text": "What was Lydia's standing in society?",
+      "certainty": "debated",
+      "refs": ["Acts 16:14-15"],
+      "sources": ["wikipedia-lydia-of-thyatira"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "A free woman of means",
+          "text": "She heads a household, hosts a team of travelers and trades in a costly product. Richard Ascough notes well-born women named Lydia in the first and second centuries, which makes it less likely the name marks a slave.",
+          "sources": ["wikipedia-lydia-of-thyatira"]
+        },
+        {
+          "label": "A former slave or agent",
+          "text": "Some scholars have suggested she was of servant rank, working as an agent for a dye business, rather than an owner in her own right.",
+          "sources": ["wikipedia-lydia-of-thyatira"]
+        }
+      ]
+    },
+    {
+      "text": "Lydia is honored as a saint. The Roman Catholic Church keeps her day on 20 May, many Orthodox churches on 20 May, and the Episcopal Church on 21 May; Orthodox churches call her Equal to the Apostles.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-lydia-of-thyatira"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["Acts 16:14", "Acts 16:15", "Acts 16:40"],
-    "people": ["paul"],
-    "places": ["philippi"]
+    "passages": ["Acts 16:11-15", "Acts 16:40", "Rev 2:18-29"],
+    "people": ["paul", "silas", "timothy"],
+    "places": ["philippi", "thyatira", "macedonia", "neapolis"],
+    "themes": ["faith", "discipleship", "jews-and-gentiles"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Lydia was a businesswoman from Thyatira in Asia who sold purple cloth in the Roman city of Philippi. She already worshiped the God of Israel and met with other women to pray by the river on the Sabbath. When Paul spoke there, Acts says, “The Lord opened her heart” (Acts 16:14). She was baptized with her household, and her home became the first meeting place of the church in Philippi.[^wikipedia-lydia-of-thyatira]"
+      ],
+      "when-where": [
+        "Lydia lived in the middle of the first century AD. She came from Thyatira, a city in the region of Lydia in western Asia Minor, today Akhisar in Turkey's Manisa province.[^wikipedia-thyatira] Acts meets her far from home, in Philippi in Macedonia, on Paul's second journey (Acts 16:12-14).",
+        "Philippi was a Roman colony, a small copy of Rome on the road from the port of Neapolis.[^wikipedia-philippi] It seems to have had few Jews and no synagogue.[^bibleplaces-philippi] So on the Sabbath Paul's team went “outside the city gate along the river, where it was customary to find a place of prayer” (Acts 16:13)."
+      ],
+      "family": [
+        "The Bible names no parents, husband or children for Lydia. It speaks only of “her household,” who were baptized with her, and of “my house,” which she offered to Paul (Acts 16:15). A household then could include relatives, servants and workers.",
+        "Because no husband is mentioned, many readers have guessed she was a widow. Others say that guess reads too much into the silence; what the text shows is a woman running her own house.[^wikipedia-lydia-of-thyatira]"
+      ],
+      "role": [
+        "Acts calls Lydia “a dealer in purple cloth” (Acts 16:14). Purple was a costly color in the Roman world. The famous sea-snail purple took thousands of snails to make a single gram of dye, and purple-edged clothing marked high office in Rome.[^wikipedia-tyrian-purple] It is not clear whether Lydia traded in dye, in dyed cloth or both.[^wikipedia-lydia-of-thyatira]",
+        "Her home town was known for this trade. Thyatira was famous for dyeing in the first century AD, and inscriptions found there mention a guild of dyers.[^wikipedia-thyatira] Her name itself probably means “the Lydian woman,” after the region she came from.[^wikipedia-lydia-of-thyatira]",
+        "In faith she was “a worshiper of God” (Acts 16:14). The phrase probably marks her as a Gentile drawn to Israel's God who had not fully converted to Judaism.[^wikipedia-lydia-of-thyatira]"
+      ],
+      "story": [
+        "Paul had tried to preach in Asia and been stopped by the Holy Spirit. Then, at Troas, he saw a vision of a man of Macedonia saying, “Come over to Macedonia and help us” (Acts 16:6-9). The team sailed to Neapolis and walked inland to Philippi (Acts 16:11-12).",
+        "On the Sabbath they found women gathered for prayer by the river and sat down to talk with them. Lydia was listening, and “The Lord opened her heart to respond to Paul’s message” (Acts 16:14). She and her household were baptized.",
+        "Then she pressed them to stay with her, and Acts adds, “And she persuaded us” (Acts 16:15). Her house became their base. After Paul and Silas were beaten, jailed and released, they went back to her house to encourage the believers before they left the city (Acts 16:40)."
+      ],
+      "words": [
+        "Only one sentence of Lydia's is recorded, her invitation after her baptism: “If you consider me a believer in the Lord, come and stay at my house” (Acts 16:15). It is both a welcome and a quiet test: if they accept her faith, they should accept her hospitality."
+      ],
+      "character": [
+        "Acts shows Lydia as devout before she met Paul, since she was already praying on the Sabbath, and as open to what she heard (Acts 16:13-14). She was also persistent. She did not just offer her home; she “urged” and “persuaded” them (Acts 16:15).",
+        "Her standing in society is debated. Her trade, her household and her home suggest a free woman of means, and Richard Ascough notes high-born women with the same name. Others have thought she may have been of servant rank, working as an agent for a dye business.[^wikipedia-lydia-of-thyatira]"
+      ],
+      "allies-rivals": [
+        "Her allies were Paul and his companions: Silas, Timothy and the writer who says “we” in this part of Acts (Acts 16:10-15). She also belonged to the first circle of believers at Philippi, called “the brothers” who met at her house (Acts 16:40).",
+        "The story names no rival of hers. The trouble at Philippi came from the owners of a fortune-telling slave girl, who had Paul and Silas dragged before the magistrates (Acts 16:19-22)."
+      ],
+      "end": [
+        "Lydia's last appearance is Acts 16:40, when Paul and Silas visit her house after leaving prison. Then they move on through Amphipolis and Apollonia to Thessalonica (Acts 17:1). The Bible does not say what happened to her later, or how she died.",
+        "Paul's letter to the Philippians, written to the church she helped begin, does not mention her by name. Paul does thank them for their “partnership in the gospel from the first day until now” (Philippians 1:5)."
+      ],
+      "later": [
+        "No later book of the Bible names Lydia. Her home city appears again in Revelation, where one of the seven letters begins, “To the angel of the church in Thyatira write” (Revelation 2:18).",
+        "In Christian memory she became a saint. Orthodox churches call her “Equal to the Apostles,” and the Catholic Church calls her a patron of dyers. Her day is 20 May in the Catholic and many Orthodox churches and 21 May in the Episcopal Church; some Lutherans remember her with Dorcas and Phoebe.[^wikipedia-lydia-of-thyatira]"
+      ],
+      "outside": [
+        "No record outside the New Testament names Lydia. The dyers' guild inscriptions from Thyatira show that the trade she followed was real and organized in her home town.[^wikipedia-thyatira]",
+        "At Krinides, near the ruins of Philippi, a modern open-air baptistery of the Greek Orthodox Church stands at what is said to be the place where Paul baptized her.[^wikipedia-lydia-of-thyatira]"
+      ],
+      "art": [
+        "Icons show Lydia with purple cloth, often a purple veil or shawl. Marie Ellenrieder painted her baptism in 1861, and Harold Copping drew her for a book on the women of the Bible.[^wikipedia-lydia-of-thyatira]"
+      ],
+      "questions": [
+        "Why does Acts say the Lord opened Lydia's heart, rather than that Paul persuaded her?",
+        "What can we learn from Lydia's quick move from belief to hospitality?",
+        "Why might the first believer Acts names in Europe have come from Asia?"
+      ]
+    },
+    "hover": {
+      "role": "Purple-cloth dealer, church host",
+      "when-where": "Philippi, mid-first century AD",
+      "story": "First named believer in Europe"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "12,000",
+          "label": "snails for 1.4 grams of pure sea-snail purple",
+          "source": "wikipedia-tyrian-purple"
+        }
+      ],
+      "later": [
+        {
+          "value": "20 May",
+          "label": "her feast in the Catholic Church",
+          "source": "wikipedia-lydia-of-thyatira"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "Lydia's name probably means “the Lydian woman,” after her home region. Her city, Thyatira, had a guild of dyers, and inscriptions naming it have been found there.[^wikipedia-lydia-of-thyatira][^wikipedia-thyatira]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "The Spirit had kept Paul from preaching in the province of Asia (Acts 16:6). Then the first believer Acts names in Europe turned out to be a woman from Thyatira, a city in the Roman province of Asia.[^wikipedia-thyatira]"
+      },
+      "character": {
+        "kind": "in-dispute",
+        "text": "Was Lydia a free woman of means, or of servant rank, working as an agent? Her household and home suggest standing, but scholars still differ.[^wikipedia-lydia-of-thyatira]"
+      }
+    }
+  }
 }

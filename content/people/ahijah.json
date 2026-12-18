@@ -7,8 +7,9 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "אֲחִיָּהוּ",
-    "translit": "ʾAḥiyyahu"
+    "text": "אֲחִיָּהוּ",
+    "translit": "ʾAḥiyyahu",
+    "meaning": "brother of Yah"
   },
   "aliases": [],
   "placeholder": "prophet",
@@ -18,18 +19,185 @@
     {
       "text": "Ahijah the Shilonite tore his new cloak into twelve pieces and gave ten to Jeroboam.",
       "certainty": "scripture",
-      "refs": ["1Kgs 11:29-31"]
+      "refs": ["1Kgs 11:29-31"],
+      "section": "story"
     },
     {
       "text": "When Ahijah was old and blind, Jeroboam's wife came to him in disguise, and he told her their son would die.",
       "certainty": "scripture",
-      "refs": ["1Kgs 14:4-12"]
+      "refs": ["1Kgs 14:4-12"],
+      "section": "story"
+    },
+    {
+      "text": "Ahijah promised Jeroboam a lasting dynasty if he kept God's commands as David had.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 11:38"],
+      "section": "role"
+    },
+    {
+      "text": "When Rehoboam would not listen to the people, Kings says this fulfilled the word the LORD had spoken through Ahijah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 12:15", "2Chr 10:15"],
+      "section": "later"
+    },
+    {
+      "text": "Baasha struck down the whole household of Jeroboam, according to the word the LORD had spoken through Ahijah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:29"],
+      "section": "later"
+    },
+    {
+      "text": "Chronicles names a “Prophecy of Ahijah the Shilonite” among its sources for Solomon's reign. No copy of it survives.",
+      "certainty": "consensus",
+      "refs": ["2Chr 9:29"],
+      "sources": ["wikipedia-ahijah-the-shilonite"],
+      "section": "role"
+    },
+    {
+      "text": "Shiloh is identified with Khirbet Seilun, about 31 kilometres north of Jerusalem in the West Bank. After its destruction in about 1050 BC it was only thinly settled again.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shiloh"],
+      "section": "when-where"
+    },
+    {
+      "text": "The Talmud names Ahijah in a chain of seven people whose lives spanned all of history, from Adam to Elijah, and says he was a Levite.",
+      "certainty": "tradition",
+      "sources": ["talmud-bava-batra-121b", "wikipedia-ahijah-the-shilonite"],
+      "section": "outside"
+    },
+    {
+      "text": "Maimonides calls Ahijah a disciple of Moses and the teacher of Elijah.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ahijah-the-shilonite"],
+      "section": "outside"
+    },
+    {
+      "text": "How do historians read Ahijah's words against Jeroboam's house?",
+      "certainty": "debated",
+      "refs": ["1Kgs 14:7-16"],
+      "sources": ["wikipedia-jeroboam"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Written after the events",
+          "text": "Some think the prophecies of doom were written down once Jeroboam's house had already fallen.",
+          "sources": ["wikipedia-jeroboam"]
+        },
+        {
+          "label": "A reading of the times",
+          "text": "Others see them as conclusions a shrewd observer could draw from the politics of the day.",
+          "sources": ["wikipedia-jeroboam"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Kgs 11:29-39", "1Kgs 14:1-18"],
-    "people": ["jeroboam", "solomon"],
-    "places": ["shiloh"]
+    "passages": [
+      "1Kgs 11:29-39",
+      "1Kgs 12:15",
+      "1Kgs 14:1-18",
+      "1Kgs 15:29",
+      "2Chr 9:29",
+      "2Chr 10:15"
+    ],
+    "people": ["jeroboam", "solomon", "rehoboam"],
+    "places": ["shiloh", "tirzah"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ahijah was a prophet from Shiloh in the last years of King Solomon. He met Jeroboam, one of Solomon's officials, on the road, tore his new cloak into twelve pieces and told him to take ten: God would give him ten of Israel's tribes. Years later, old and blind, Ahijah told Jeroboam's wife that their son would die and their royal house would fall.[^wikipedia-ahijah-the-shilonite]"
+      ],
+      "when-where": [
+        "Ahijah's story falls at the turn from Solomon's reign to the divided kingdom. He met Jeroboam while Solomon was still king, and he was still alive, though old, during Jeroboam's reign (1 Kings 11:29; 14:4). Jeroboam ruled the northern kingdom of Israel from about 931 to 910 BC on Edwin Thiele's dates, or 922 to 901 BC on William Albright's.[^wikipedia-jeroboam]",
+        "He lived at Shiloh, where Jeroboam's wife found him “at Ahijah's house” (1 Kings 14:4). The Tent of Meeting had once stood there, and the LORD spoke to Samuel there (Joshua 18:1; 1 Samuel 3:21). Shiloh is identified with Khirbet Seilun, about 31 kilometres (19 miles) north of Jerusalem. After its destruction in about 1050 BC it was only thinly settled again.[^wikipedia-shiloh]"
+      ],
+      "family": [
+        "The Bible names no parents, wife or children for Ahijah. He is called “the Shilonite,” the man from Shiloh (1 Kings 11:29). His name means “brother of Yah,” that is, of the LORD.[^wikipedia-ahijah]",
+        "Several other men in the Bible share his name, and they are not the prophet. Among them are a priest in Saul's army, one of Solomon's secretaries, one of David's warriors and the father of King Baasha (1 Samuel 14:3; 1 Kings 4:3; 15:27; 1 Chronicles 11:36).[^wikipedia-ahijah]",
+        "Later Jewish tradition says more. The Talmud makes him a Levite, and the Midrash identifies him with Ahijah the priest of Saul's day, which would explain why he was so old under Jeroboam.[^talmud-bava-batra-121b][^wikipedia-ahijah-the-shilonite]"
+      ],
+      "role": [
+        "Ahijah was a prophet, one who spoke the LORD's word to kings. Kings calls him “the prophet Ahijah the Shilonite” (1 Kings 11:29). His message to Jeroboam came with a condition: “If you listen to all that I command you,” God would build him “a lasting dynasty just as I built for David” (1 Kings 11:38).",
+        "He may also have been a writer. Chronicles lists the “Prophecy of Ahijah the Shilonite” beside the records of Nathan and the visions of Iddo as sources for Solomon's reign (2 Chronicles 9:29). That book is lost.[^wikipedia-ahijah-the-shilonite]"
+      ],
+      "story": [
+        "Ahijah met Jeroboam alone in an open field outside Jerusalem. He took off his new cloak, tore it into twelve pieces, and said, “Take ten pieces for yourself” (1 Kings 11:29-31). God would tear the kingdom from Solomon because of the worship of other gods, but leave one tribe for David's sake (1 Kings 11:32-33).",
+        "Solomon tried to kill Jeroboam, who fled to Shishak in Egypt until Solomon died (1 Kings 11:40). When Solomon's son Rehoboam refused to ease the people's burden, the northern tribes broke away, and Kings says this happened “to fulfill the word” spoken through Ahijah (1 Kings 12:14-16).",
+        "As king, Jeroboam set up golden calves at Bethel and Dan (1 Kings 12:28-29). Then his son Abijah fell ill. Jeroboam sent his wife to Shiloh in disguise with bread, cakes and honey to ask Ahijah what would happen (1 Kings 14:1-3).",
+        "Ahijah could no longer see, but the LORD had told him she was coming (1 Kings 14:4-5). He gave her hard news. The boy would die as soon as she entered the city, and Jeroboam's whole house would be cut off (1 Kings 14:10-12). She went back to Tirzah, and the boy died at the door (1 Kings 14:17)."
+      ],
+      "words": [
+        "His first recorded words were the sign of the torn cloak: “Take ten pieces for yourself” (1 Kings 11:31).",
+        "His last recorded message began as soon as he heard Jeroboam's wife at the door: “Come in, wife of Jeroboam! Why are you disguised?” He added, “I have been sent to you with bad news” (1 Kings 14:6)."
+      ],
+      "character": [
+        "Ahijah was bold. He named a new king while Solomon still reigned, and Solomon then tried to kill the man he had named (1 Kings 11:40). He then spoke just as plainly against the man he had once raised up.",
+        "He was also tender toward the sick boy. His message said all Israel would mourn him, because in him alone the LORD had “found any good in the house of Jeroboam” (1 Kings 14:13)."
+      ],
+      "allies-rivals": [
+        "Ahijah's story is bound up with Jeroboam. He first brought Jeroboam God's promise, then God's verdict on him: “You have done more evil than all who came before you” (1 Kings 14:9).",
+        "Solomon is the other king in his story, the one whose kingdom he said would be torn (1 Kings 11:31). Jeroboam's wife came to him for help, and Abijah, the son she came about, is the one member of Jeroboam's house promised a proper burial (1 Kings 14:13)."
+      ],
+      "end": [
+        "Ahijah's last scene is the visit of Jeroboam's wife, when he was old and blind (1 Kings 14:4-16). The Bible does not say when or how he died.",
+        "His words outlived him. Jeroboam's son Nadab reigned two years, then Baasha killed him and struck down Jeroboam's whole household, just as the LORD had said “through His servant Ahijah the Shilonite” (1 Kings 15:29)."
+      ],
+      "later": [
+        "Kings and Chronicles look back to Ahijah several times. The split of the kingdom fulfilled his word (1 Kings 12:15; 2 Chronicles 10:15), and so did the end of Jeroboam's family (1 Kings 15:29). Chronicles names his written prophecy as a record of Solomon's reign (2 Chronicles 9:29).",
+        "Ahijah had also warned that God would uproot Israel and scatter them “beyond the Euphrates” (1 Kings 14:15). Kings later tells how the king of Assyria carried the Israelites away, because they kept to “the sins that Jeroboam had committed” (2 Kings 17:6, 22)."
+      ],
+      "outside": [
+        "No inscription names Ahijah. Later Jewish writers gave him a remarkable place. The Talmud lists seven people whose lives spanned all of history: Methuselah saw Adam, Shem saw Methuselah, Jacob saw Shem, Amram saw Jacob, Ahijah saw Amram, and Elijah saw Ahijah. To fit that, it makes Ahijah a Levite who lived through the time in the wilderness.[^talmud-bava-batra-121b]",
+        "Maimonides, the medieval Jewish scholar, called him a disciple of Moses and the teacher of Elijah. Some rabbis read his blindness as spiritual, not only of the eyes.[^wikipedia-ahijah-the-shilonite]",
+        "Modern historians differ on his words of doom. Some think they were written after Jeroboam's house fell, others that they read the politics of the day. Thomas Römer has even doubted that Jeroboam I existed, a view Lester Grabbe finds unlikely.[^wikipedia-jeroboam]"
+      ],
+      "questions": [
+        "Why might God choose a torn cloak to show what would happen to the kingdom?",
+        "Why did Jeroboam send his wife in disguise to the prophet who had made him king?",
+        "What does Ahijah's story say about promises that come with conditions?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet of Shiloh",
+      "when-where": "Shiloh, end of Solomon's reign",
+      "story": "Tore his cloak into twelve pieces"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "12",
+          "label": "pieces of the torn cloak",
+          "source": "bsb"
+        },
+        {
+          "value": "10",
+          "label": "pieces given to Jeroboam, one for each tribe",
+          "source": "bsb"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "31 km",
+          "label": "from Jerusalem north to Shiloh",
+          "source": "wikipedia-shiloh"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Talmud makes Ahijah one link in a chain of seven lives from Adam to Elijah. On that reckoning he saw Amram, the father of Moses, and lived to teach Elijah.[^talmud-bava-batra-121b][^wikipedia-ahijah-the-shilonite]"
+      },
+      "role": {
+        "kind": "look-closer",
+        "text": "Chronicles cites a book called the Prophecy of Ahijah the Shilonite for Solomon's reign (2 Chronicles 9:29). It is one of several books the Bible names that no longer survive.[^wikipedia-ahijah-the-shilonite]"
+      },
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was he the priest Ahijah of Saul's day (1 Samuel 14:3)? The Midrash says so, which would make him very old under Jeroboam. The text of Kings never links the two.[^wikipedia-ahijah-the-shilonite]"
+      }
+    }
+  }
 }

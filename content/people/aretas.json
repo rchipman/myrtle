@@ -14,19 +14,22 @@
   "summary": "Aretas IV, king of the Nabataeans, the Arab kingdom whose capital was Petra. Paul says the governor under King Aretas tried to arrest him in Damascus, and he escaped in a basket.",
   "claims": [
     {
-      "text": "In Damascus, the governor under King Aretas guarded the city to arrest Paul, but Paul was let down in a basket through a window in the wall.",
+      "text": "In Damascus, the governor under King Aretas secured the city to arrest Paul, but Paul was let down in a basket through a window in the wall.",
       "certainty": "scripture",
-      "refs": ["2Cor 11:32-33"]
+      "refs": ["2Cor 11:32-33"],
+      "section": "story"
     },
     {
       "text": "Aretas IV ruled the Nabataeans from about 9 BC to AD 40, from his capital at Petra. His daughter was the first wife of Herod Antipas, who divorced her, and Aretas later defeated Herod's army.",
       "certainty": "consensus",
-      "sources": ["wikipedia-aretas-iv", "wikipedia-nabataean-kingdom"]
+      "sources": ["wikipedia-aretas-iv", "wikipedia-nabataean-kingdom"],
+      "section": "when-where"
     },
     {
       "text": "How Aretas's officer came to hold power in Damascus is debated.",
       "certainty": "debated",
       "sources": ["wikipedia-aretas-iv"],
+      "section": "role",
       "positions": [
         {
           "label": "Aretas held the city",
@@ -35,16 +38,153 @@
         },
         {
           "label": "A leader of the Nabataeans in town",
-          "text": "Others think the officer led the Nabataean community living in Damascus, not the whole city, and watched the gates from outside.",
+          "text": "Others think the officer led the Nabataean community living in Damascus, not the whole city.",
           "sources": ["wikipedia-aretas-iv"]
         }
       ]
+    },
+    {
+      "text": "Acts tells the same escape: the Jews of Damascus plotted to kill Saul and watched the gates, and his disciples lowered him in a basket through a window in the wall.",
+      "certainty": "scripture",
+      "refs": ["Acts 9:23-25"],
+      "section": "later"
+    },
+    {
+      "text": "Aretas took the throne in about 9 BC without the emperor Augustus's approval. Augustus accepted him only after long hesitation, and Syllaeus, who had opposed him, was executed in Rome in about 6 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-aretas-iv"],
+      "section": "story"
+    },
+    {
+      "text": "Josephus writes that Herod Antipas's wife, the daughter of Aretas, fled to her father when Herod planned to marry Herodias; Aretas's army destroyed Herod's, and some Jews saw the defeat as God's punishment for Herod's killing of John the Baptist.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-18", "wikipedia-herod-antipas"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "The emperor Tiberius ordered Vitellius, governor of Syria, to march on Aretas, but the campaign stopped when news came of Tiberius's death in AD 37.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-18", "wikipedia-aretas-iv"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Ben Witherington suggests that by Arabia Paul meant Aretas's kingdom, and that the king wanted him arrested for preaching there.",
+      "certainty": "speculative",
+      "refs": ["Gal 1:17", "2Cor 11:32"],
+      "sources": ["bar-paul-in-arabia"],
+      "section": "story"
+    },
+    {
+      "text": "Al-Khazneh, the Treasury at Petra, is thought to have been built as a tomb during Aretas's reign, and is often said to be his own.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-al-khazneh",
+        "wikipedia-aretas-iv",
+        "wikipedia-petra"
+      ],
+      "section": "end"
     }
   ],
   "tags": {
-    "passages": ["2Cor 11:32-33"],
-    "people": ["paul", "herod-antipas"],
-    "places": ["damascus"]
+    "passages": ["2Cor 11:32-33", "Acts 9:23-25", "Gal 1:17"],
+    "people": ["paul", "herod-antipas", "john-the-baptist"],
+    "places": ["damascus", "arabia"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Aretas IV was king of the Nabataeans, an Arab people whose capital was Petra, in what is now Jordan. He ruled for about fifty years, at the height of Petra's wealth. The Bible names him once: Paul writes that the governor under King Aretas tried to arrest him in Damascus, and he escaped over the wall in a basket. Outside the Bible, he is the father-in-law Herod Antipas cast aside, and the king who then beat Herod in battle.[^wikipedia-aretas-iv][^wikipedia-petra]"
+      ],
+      "when-where": [
+        "Aretas IV ruled from about 9 BC to AD 40, so his reign spans the whole life of Jesus and the first years of the church.[^wikipedia-aretas-iv] His capital, Petra, lies in the south of modern Jordan. In the 1st century AD it was at its peak, with perhaps 20,000 people.[^wikipedia-petra]",
+        "His kingdom reached south as far as Hegra, in what is now Saudi Arabia, which Aretas made his second capital.[^wikipedia-hegra] Paul's run-in with his governor happened in Damascus, in Syria (2 Corinthians 11:32)."
+      ],
+      "family": [
+        "His first wife was Huldu, a daughter of the king before him, Obodas. Her portrait appears on his coins until about AD 16. After her death he married Shaqilath, who also appears on his coins.[^wikipedia-aretas-iv]",
+        "Malichus II and Shaqilath II followed him on the throne. His daughter, known today as Phasaelis, married Herod Antipas, the ruler of Galilee.[^wikipedia-aretas-iv]",
+        "In Nabataean Aramaic his name was Haritat. On his coins he is called King of the Nabataeans and Lover of his People. In Arabic the name is al-Harith.[^wikipedia-aretas-iv]"
+      ],
+      "role": [
+        "Aretas was a king. The Nabataeans grew rich on the incense trade, with caravans running through their land to the port of Gaza. Rome did not take over their kingdom until about AD 106.[^wikipedia-nabataean-kingdom]",
+        "Paul calls his officer in Damascus a governor, in Greek an ethnarch, a ruler of a people (2 Corinthians 11:32). Whether that man ruled the city or only its Nabataean community is debated. Several historians propose that Aretas held Damascus for a short time after AD 37; others doubt it.[^wikipedia-aretas-iv]"
+      ],
+      "story": [
+        "Aretas came to the throne in about 9 BC, when Obodas died, without first asking the emperor Augustus. Syllaeus, a powerful Nabataean minister, opposed him and was put to death in Rome in about 6 BC. Augustus accepted Aretas as king only after long hesitation.[^wikipedia-aretas-iv]",
+        "When Herod the Great died in 4 BC, Aretas sent troops to help Varus, the Roman governor of Syria, restore order in Judea.[^wikipedia-aretas-iv]",
+        "Years later, Herod Antipas planned to put away Aretas's daughter and marry Herodias, the wife of his brother (Mark 6:17). The daughter fled to her father. Aretas, who also had a border quarrel with Antipas, went to war and destroyed Herod's army, probably in about AD 36.[^josephus-antiquities-18][^wikipedia-herod-antipas]",
+        "Paul's escape probably came within a few years of that war. In Damascus, he writes, “the governor under King Aretas” guarded the city “in order to arrest me,” but he was lowered “in a basket through a window in the wall” (2 Corinthians 11:32-33). Ben Witherington suggests the king wanted him because Paul had preached in Arabia, Aretas's land (Galatians 1:17).[^bar-paul-in-arabia]"
+      ],
+      "character": [
+        "His court seems to have had little ceremony. The Greek geographer Strabo says the Nabataean king often gave an account of his rule in the popular assembly.[^wikipedia-aretas-iv]",
+        "He could also be bold. He took the throne without Rome's blessing, and he went to war against Herod Antipas to avenge his daughter's treatment.[^wikipedia-aretas-iv][^josephus-antiquities-18]"
+      ],
+      "allies-rivals": [
+        "His great rival was Herod Antipas, who had cast off his daughter. After Aretas's victory, Antipas wrote to the emperor Tiberius. Tiberius ordered Vitellius, the governor of Syria, to make war on Aretas. Vitellius set out with two legions, but at Jerusalem he heard that Tiberius had died, and the war was never fought.[^josephus-antiquities-18][^wikipedia-aretas-iv]",
+        "Josephus adds that some Jews thought the loss of Herod's army “came from God,” as punishment for Herod's killing of John the Baptist.[^josephus-antiquities-18] Mark tells how John had told Herod, “It is not lawful for you to have your brother's wife!” (Mark 6:18).",
+        "Paul was not his rival in any real sense, but his governor treated the apostle as a man to be caught (2 Corinthians 11:32)."
+      ],
+      "end": [
+        "Aretas IV died in about AD 40, and Malichus II followed him.[^wikipedia-aretas-iv] Paul names him as king at the time of his escape, so it seems to have come before then (2 Corinthians 11:32).",
+        "His tomb may still stand. Al-Khazneh, the Treasury at Petra, is thought to have been built as a tomb during his reign, and is often said to be his own.[^wikipedia-al-khazneh][^wikipedia-aretas-iv] Rome took over the Nabataean kingdom in about AD 106 and made it the province of Arabia Petraea.[^wikipedia-nabataean-kingdom]"
+      ],
+      "later": [
+        "No other book of the Bible names Aretas. Acts tells the same escape from Damascus without him: there “the Jews conspired to kill” Saul and “watched the city gates,” and his disciples lowered him in a basket through a window in the wall (Acts 9:23-25).",
+        "Paul's own telling ends his list of hardships in 2 Corinthians 11. He gives it as an example of the things that “show my weakness” (2 Corinthians 11:30)."
+      ],
+      "outside": [
+        "Aretas is well known outside the Bible. The Jewish historian Josephus tells the story of his daughter, his war with Herod Antipas and the march of Vitellius.[^josephus-antiquities-18] His coins carry his portrait, and some show his queens.[^wikipedia-aretas-iv]",
+        "The tombs of Hegra, in Saudi Arabia, carry Nabataean inscriptions dated by the years of the kings.[^wikipedia-hegra] Petra itself, with its temples and rock-cut tombs, flourished under him; the Temple of the Winged Lions dates from his reign.[^wikipedia-petra]"
+      ],
+      "art": [
+        "Al-Khazneh, the carved front perhaps of his tomb, is about 39 metres high. Its name, the Treasury, comes from an old story that treasure was hidden in its stone urn, which is in fact solid rock. The building appears in the film Indiana Jones and the Last Crusade (1989).[^wikipedia-al-khazneh]",
+        "In Damascus, the Chapel of Saint Paul at Bab Kisan is held to be the place where Paul was let down over the wall.[^wikipedia-2-corinthians-11]"
+      ],
+      "questions": [
+        "Why would a desert king's officer want to arrest Paul?",
+        "Why do you think Paul boasted of escaping in a basket, of all things?",
+        "How does knowing about Aretas help us date events in Paul's life?"
+      ]
+    },
+    "hover": {
+      "role": "King of the Nabataeans at Petra",
+      "when-where": "Petra, about 9 BC to AD 40",
+      "story": "His governor tried to arrest Paul"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 48",
+          "label": "years on the throne, about 9 BC to AD 40",
+          "source": "wikipedia-aretas-iv"
+        },
+        {
+          "value": "20,000",
+          "label": "people in Petra at its height, an estimate",
+          "source": "wikipedia-petra"
+        }
+      ],
+      "art": [
+        {
+          "value": "39 m",
+          "label": "height of Al-Khazneh, the Treasury",
+          "source": "wikipedia-al-khazneh"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "in-dispute",
+        "text": "Did Aretas rule Damascus? Some think he held it briefly after AD 37. Others think his governor only led the Nabataeans living there.[^wikipedia-aretas-iv]"
+      },
+      "allies-rivals": {
+        "kind": "did-you-know",
+        "text": "Josephus says some Jews saw Aretas's victory over Herod Antipas as God's judgment for the death of John the Baptist.[^josephus-antiquities-18]"
+      },
+      "end": {
+        "kind": "look-closer",
+        "text": "The Treasury at Petra, perhaps Aretas's tomb, got its name from an old story of treasure hidden in the urn at the top. The urn is solid stone.[^wikipedia-al-khazneh]"
+      }
+    }
+  }
 }

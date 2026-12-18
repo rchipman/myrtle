@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "יְהוֹיָדָע",
-    "translit": "Yehoyadaʿ"
+    "translit": "Yehoyadaʿ",
+    "meaning": "the LORD knows"
   },
   "aliases": [],
   "placeholder": "high-priest-old",
@@ -17,28 +18,212 @@
     {
       "text": "Jehoiada brought out the king's son, crowned him and anointed him.",
       "certainty": "scripture",
-      "refs": ["2Kgs 11:12"]
+      "refs": ["2Kgs 11:12"],
+      "section": "story"
     },
     {
       "text": "He made a covenant that they would be the LORD's people.",
       "certainty": "scripture",
-      "refs": ["2Kgs 11:17"]
+      "refs": ["2Kgs 11:17"],
+      "section": "story"
     },
     {
       "text": "He set up a chest to collect money for repairing the temple.",
       "certainty": "scripture",
-      "refs": ["2Kgs 12:9"]
+      "refs": ["2Kgs 12:9"],
+      "section": "story"
     },
     {
       "text": "Chronicles adds that Jehoiada lived 130 years.",
+      "certainty": "scripture",
+      "refs": ["2Chr 24:15"],
+      "sources": ["wikipedia-jehoiada"],
+      "section": "end"
+    },
+    {
+      "text": "Jehoiada's wife Jehoshabeath (Jehosheba) was the daughter of King Jehoram and the sister of Ahaziah.",
+      "certainty": "scripture",
+      "refs": ["2Chr 22:11"],
+      "section": "family"
+    },
+    {
+      "text": "Joash did what was right all the days Jehoiada the priest instructed him.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 12:2", "2Chr 24:2"],
+      "section": "role"
+    },
+    {
+      "text": "Jehoiada was buried with the kings in the City of David, while Joash was buried in the City of David but not in the tombs of the kings.",
+      "certainty": "scripture",
+      "refs": ["2Chr 24:16", "2Chr 24:25"],
+      "sources": ["cambridge-bible-2-chronicles-24"],
+      "section": "end"
+    },
+    {
+      "text": "After Jehoiada died, Joash turned away and had Jehoiada's son Zechariah stoned in the temple court.",
+      "certainty": "scripture",
+      "refs": ["2Chr 24:17-22"],
+      "section": "end"
+    },
+    {
+      "text": "Was Jehoiada the high priest?",
+      "certainty": "debated",
+      "refs": ["2Kgs 11:9", "2Chr 24:6"],
+      "sources": ["wikipedia-jehoiada"],
+      "section": "role",
+      "positions": [
+        {
+          "label": "High priest",
+          "text": "Josephus calls him high priest, and the medieval Seder Olam Zutta lists him among the high priests.",
+          "sources": ["wikipedia-jehoiada"]
+        },
+        {
+          "label": "Left open",
+          "text": "Kings mostly calls him simply the priest, and Josephus leaves him out of his own list of high priests.",
+          "sources": ["wikipedia-jehoiada"]
+        }
+      ]
+    },
+    {
+      "text": "Is the Zechariah of Jesus' words in Matthew 23:35 and Luke 11:51 Jehoiada's son?",
+      "certainty": "debated",
+      "refs": ["Matt 23:35", "Luke 11:51", "2Chr 24:20-22"],
+      "sources": [
+        "wikipedia-zechariah-ben-jehoiada",
+        "cambridge-bible-2-chronicles-24"
+      ],
+      "section": "later",
+      "positions": [
+        {
+          "label": "Jehoiada's son",
+          "text": "Most modern Christian commentators think so; Matthew's son of Berechiah is explained as a mix-up with the prophet Zechariah, or by making Jehoiada his grandfather.",
+          "sources": [
+            "wikipedia-zechariah-ben-jehoiada",
+            "cambridge-bible-2-chronicles-24"
+          ]
+        },
+        {
+          "label": "Another Zechariah",
+          "text": "Others take Matthew's words at face value and look to a different man, such as the prophet Zechariah son of Berechiah.",
+          "sources": ["wikipedia-zechariah-ben-jehoiada"]
+        }
+      ]
+    },
+    {
+      "text": "Racine's tragedy Athalie (1691) makes Jehoiada, as Joad the high priest, its hero, and Handel's oratorio Athalia is based on it.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jehoiada"]
+      "sources": ["wikipedia-athalie"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["2Kgs 11:4-12:16"],
-    "people": ["joash", "athaliah", "jehosheba"],
-    "places": ["jerusalem-temple"]
+    "passages": ["2Kgs 11:4-12:16", "2Chr 22:11-24:22"],
+    "people": [
+      "joash",
+      "athaliah",
+      "jehosheba",
+      "zechariah-2chr-24-20",
+      "ahaziah",
+      "jehoram"
+    ],
+    "places": ["jerusalem-temple", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jehoiada was a priest at the temple in Jerusalem in the 800s BC. When Queen Athaliah tried to wipe out the royal family, he and his wife Jehosheba hid the baby Joash in the temple for six years. Then he crowned the boy and led the overthrow of Athaliah. He made a covenant that the nation would be the LORD's people, and he guided the young king for the rest of his long life.[^wikipedia-jehoiada]"
+      ],
+      "when-where": [
+        "Jehoiada served in the kingdom of Judah. Athaliah ruled about 841 to 835 BC, and Joash, the king Jehoiada set on the throne, reigned about 836 to 796 BC.[^wikipedia-jehoiada] His work centered on the temple in Jerusalem, where he hid Joash, gathered the guards and crowned the king.",
+        "He was still active in “the twenty-third year of the reign of Joash” (2 Kings 12:6), when the king pressed the priests about the temple repairs. Chronicles says he died “at the age of 130” (2 Chronicles 24:15)."
+      ],
+      "family": [
+        "His wife was a princess. Chronicles calls her “Jehoshabeath, the daughter of King Jehoram and the wife of Jehoiada the priest” (2 Chronicles 22:11); Kings calls her Jehosheba. She was the sister of King Ahaziah, which made Jehoiada the uncle by marriage of the boy he saved.[^wikipedia-jehoiada]",
+        "His sons stood with him at the crowning (2 Chronicles 23:11), and one son, Zechariah, became a prophet of judgment after his death (2 Chronicles 24:20). His name means the LORD knows.[^wikipedia-jehoiada] He is a different man from Jehoiada the father of Benaiah, David's captain (2 Samuel 8:18)."
+      ],
+      "role": [
+        "Kings calls him “Jehoiada the priest” (2 Kings 11:9), and Chronicles calls him “Jehoiada the high priest” (2 Chronicles 24:6). Josephus also calls him high priest, though he leaves him out of his list of high priests; the medieval Seder Olam Zutta does count him as one.[^wikipedia-jehoiada]",
+        "He was also the young king's guardian and teacher. “Joash did what was right in the eyes of the LORD all the days he was instructed by Jehoiada the priest” (2 Kings 12:2). He even chose Joash's two wives (2 Chronicles 24:3), a duty that normally fell to a father.[^cambridge-bible-2-chronicles-24]"
+      ],
+      "story": [
+        "When Athaliah's son King Ahaziah died, she set out to destroy every heir to the throne. Jehosheba rescued the baby Joash, and “Joash remained hidden with his nurse in the house of the LORD for six years while Athaliah ruled the land” (2 Kings 11:3).",
+        "In the seventh year Jehoiada called in the commanders of the royal guard, put them under oath and “showed them the king's son” (2 Kings 11:4). He armed them with “the spears and shields of King David” kept in the temple (2 Kings 11:10). Then he brought out Joash, crowned him, and the people cried, “Long live the king!” (2 Kings 11:12).",
+        "Athaliah came to the temple crying “Treason! Treason!” (2 Kings 11:14). Jehoiada had her led out and put to death away from the temple. He made a covenant for the nation, and the people tore down the temple of Baal (2 Kings 11:17-18). Years later he set up a chest with a hole in its lid beside the altar to collect money for temple repairs (2 Kings 12:9)."
+      ],
+      "words": [
+        "His rallying cry to the assembly in Chronicles: “Behold, the king's son! … He must reign, just as the LORD promised concerning the descendants of David” (2 Chronicles 23:3).",
+        "In the middle of the uprising he still guarded the holiness of the temple: “She must not be put to death in the house of the LORD” (2 Kings 11:15)."
+      ],
+      "character": [
+        "Jehoiada was patient and bold. He kept the child hidden for six years, then moved at the right moment with a careful plan. Matthew Henry, the 18th-century Bible commentator, praised his management as very discreet and the good order he kept among the guards.[^matthew-henry-2-kings-11]",
+        "His loyalty ran first to God and to David's line. He made sure the king and the people bound themselves to the LORD, and he set guards so that “no one who was in any way unclean could enter” the temple (2 Chronicles 23:19). Chronicles sums up his life: “he had done what was good in Israel for God and His temple” (2 Chronicles 24:16)."
+      ],
+      "allies-rivals": [
+        "His closest ally was his wife Jehosheba. Chronicles names five commanders who joined his covenant, among them Azariah son of Jeroham and Ishmael son of Jehohanan (2 Chronicles 23:1), and says the Levites from all Judah came to Jerusalem to stand with them (2 Chronicles 23:2).",
+        "His great rival was Athaliah. Mattan, the priest of Baal, was killed when the people tore down Baal's temple (2 Kings 11:18). Even Joash once rebuked him, asking, “Why have you not repaired the damage to the temple?” (2 Kings 12:7)."
+      ],
+      "end": [
+        "“When Jehoiada was old and full of years, he died at the age of 130” (2 Chronicles 24:15). Some historians doubt the figure, since it would make him very old at the time of the coup.[^wikipedia-jehoiada] He was buried “with the kings in the City of David” (2 Chronicles 24:16).",
+        "His death was a turning point. Joash listened to new advisers, and when Zechariah son of Jehoiada spoke out, the king had him stoned in the temple court. Chronicles says Joash “failed to remember the kindness that Zechariah's father Jehoiada had extended to him” (2 Chronicles 24:22)."
+      ],
+      "later": [
+        "Jesus spoke of the blood of the righteous “from the blood of Abel to the blood of Zechariah, who was killed between the altar and the sanctuary” (Luke 11:51). Most modern Christian commentators take this to be Jehoiada's son. Because Chronicles stands last in the Hebrew Bible, the phrase may span the whole of it.[^wikipedia-zechariah-ben-jehoiada]",
+        "Matthew calls this Zechariah “son of Berechiah” (Matthew 23:35). Some explain this as a mix-up with the later prophet Zechariah; others make Jehoiada the grandfather.[^cambridge-bible-2-chronicles-24][^wikipedia-zechariah-ben-jehoiada] Jeremiah 29:26 also mentions a priest named Jehoiada in charge of the temple; the text does not say whether he is the same man."
+      ],
+      "outside": [
+        "No inscription names Jehoiada. Josephus retells his story and calls him high priest, and the medieval Seder Olam Zutta puts him in its list of high priests.[^wikipedia-jehoiada]",
+        "The two biblical accounts differ in their emphasis. Where Kings has the Carites and the royal guards surround the king, Chronicles has the priests and Levites (2 Kings 11:4; 2 Chronicles 23:4-7). Chronicles also adds the wives Jehoiada chose for Joash and the proclamation for the temple tax. The Cambridge Bible reads the two accounts of the money chest as filling each other out rather than clashing.[^cambridge-bible-2-chronicles-24]"
+      ],
+      "art": [
+        "Jehoiada is the hero of Jean Racine's tragedy Athalie (1691), where he appears as Joad the high priest. He backs the rightful heir, Joash, against the queen. Handel's oratorio Athalia, with words by Samuel Humphreys, is based on Racine's play.[^wikipedia-athalie]",
+        "A 16th-century woodcut portrait of him appears in the Promptuarii Iconum Insigniorum.[^wikipedia-jehoiada]"
+      ],
+      "questions": [
+        "What risks did Jehoiada and Jehosheba take by hiding Joash for six years?",
+        "Why did Jehoiada insist that Athaliah not be killed in the temple?",
+        "Why do you think Joash changed so much after Jehoiada died?"
+      ]
+    },
+    "hover": {
+      "role": "Priest who crowned Joash",
+      "when-where": "Jerusalem, about 841 BC",
+      "story": "Hid the boy king for six years"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "6 years",
+          "label": "Joash hidden in the temple",
+          "source": "bsb"
+        },
+        {
+          "value": "7",
+          "label": "Joash's age when Jehoiada crowned him",
+          "source": "bsb"
+        }
+      ],
+      "end": [
+        {
+          "value": "130",
+          "label": "his age at death, according to Chronicles",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "look-closer",
+        "text": "The priest was buried among the kings, but the king was not. Jehoiada lay “with the kings in the City of David,” while Joash was buried “not in the tombs of the kings” (2 Chronicles 24:16, 25).[^cambridge-bible-2-chronicles-24]"
+      },
+      "role": {
+        "kind": "did-you-know",
+        "text": "Jehoiada chose the young king's two wives. The Cambridge Bible notes that this was a father's duty, so the priest was acting as the boy's parent.[^cambridge-bible-2-chronicles-24]"
+      },
+      "later": {
+        "kind": "in-dispute",
+        "text": "Jesus named a murdered Zechariah. Luke gives no father; Matthew says “son of Berechiah” (Matthew 23:35). Most commentators still think he meant Jehoiada's son, stoned in the temple court.[^wikipedia-zechariah-ben-jehoiada]"
+      }
+    }
+  }
 }
