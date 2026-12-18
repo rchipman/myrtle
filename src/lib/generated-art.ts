@@ -279,6 +279,7 @@ export function portraitUses(): Map<string, ArtUses> {
 /** A portrait's subject, or a stand-in's kind in plain words. */
 export function nameOfPortrait(p: PortraitAsset): string {
   // a named sketch is a stand-in by its look, but has a subject
+  if (p.likeness) return p.likeness.name;
   if (!p.placeholder || p.id.startsWith("sketch-")) {
     const [kind, id] = p.entity.split(":");
     const name =

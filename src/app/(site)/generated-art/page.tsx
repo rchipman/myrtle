@@ -1,3 +1,4 @@
+import type { PortraitAsset } from "@/lib/content/schema";
 import { bibleHref } from "@/lib/bible/bible-href";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -196,6 +197,7 @@ export default async function Page() {
         id: p.id,
         name: nameOfPortrait(p),
         draft: p.review !== "approved",
+        likeness: p.likeness,
         uses: portraitWhere.get(p.id) ?? { links: [], counts: [] },
       }))
       .sort((a, b) => a.name.localeCompare(b.name));
@@ -203,6 +205,7 @@ export default async function Page() {
   const proStandIns = by("pro-stand-ins");
   const people = by("people");
   const namedSketches = by("named-sketches");
+  const likenesses = by("likenesses");
   const stages = by("stages");
   const poses = speakingPoses()
     .map(({ pose, of }) => ({
@@ -394,6 +397,19 @@ export default async function Page() {
           note="The main people and places drawn in the sketch style, each recognisable by dress and emblem, faceless like the rest. They stand in for the paintings when only sketches show."
         >
           <Medallions items={namedSketches} />
+        </Group>
+      ),
+    },
+    {
+      model: "flash",
+      images: likenesses.length,
+      node: (
+        <Group
+          id="flash-likenesses"
+          title="Real faces"
+          note="People whose face survives from their own lifetime, or a close copy: the sketch takes its features from that likeness, named under it with its licence. Everyone else stays faceless."
+        >
+          <Medallions items={likenesses} />
         </Group>
       ),
     },
@@ -688,13 +704,25 @@ function Fold<T>({
 function Medallions({
   items,
 }: {
-  items: { id: string; name: string; draft: boolean; uses: ArtUses }[];
+  items: {
+    id: string;
+    name: string;
+    draft: boolean;
+    likeness?: PortraitAsset["likeness"];
+    uses: ArtUses;
+  }[];
 }) {
   return <Fold items={items} shown={6} list={MedallionList} />;
 }
 
 function MedallionList(
-  items: { id: string; name: string; draft: boolean; uses: ArtUses }[],
+  items: {
+    id: string;
+    name: string;
+    draft: boolean;
+    likeness?: PortraitAsset["likeness"];
+    uses: ArtUses;
+  }[],
 ) {
   return (
     <ul className="grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2">
@@ -706,6 +734,20 @@ function MedallionList(
               {p.name}
               <Draft draft={p.draft} />
             </h4>
+            {p.likeness && (
+              <p className="type-ui-caption text-ink-muted">
+                {p.likeness.caption} (
+                <a
+                  href={p.likeness.url}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="link-underline"
+                >
+                  Wikimedia Commons
+                </a>
+                , {p.likeness.licence})
+              </p>
+            )}
             <Uses uses={p.uses} />
           </div>
         </li>

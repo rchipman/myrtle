@@ -610,6 +610,8 @@ export const PortraitAsset = z.object({
    */
   likeness: z
     .object({
+      /** Shown on the generated art page while the person has no sheet. */
+      name: z.string().min(2),
       caption: z.string().min(10),
       url: z.string().url(),
       licence: z.string().min(3),
