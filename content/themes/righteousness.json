@@ -7,16 +7,168 @@
     {
       "text": "Paul says the gospel reveals the righteousness of God that comes by faith.",
       "certainty": "scripture",
-      "refs": ["Rom 1:17"]
+      "refs": ["Rom 1:17"],
+      "section": "grows"
     },
     {
       "text": "Paul says God's righteousness comes through faith in Jesus Christ to all who believe.",
       "certainty": "scripture",
-      "refs": ["Rom 3:21-22"]
+      "refs": ["Rom 3:21-22"],
+      "section": "grows"
+    },
+    {
+      "text": "Abram believed the LORD, and it was credited to him as righteousness.",
+      "certainty": "scripture",
+      "refs": ["Gen 15:6"],
+      "section": "starts"
+    },
+    {
+      "text": "Noah is called a righteous man, blameless in his generation.",
+      "certainty": "scripture",
+      "refs": ["Gen 6:9"],
+      "section": "starts"
+    },
+    {
+      "text": "The Hebrew root tsedeq appears over five hundred times in the Hebrew Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-righteousness"],
+      "section": "words"
+    },
+    {
+      "text": "Tzedakah means righteousness but is commonly used in Jewish life for charity, understood as a duty of justice.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tzedakah"],
+      "section": "words"
+    },
+    {
+      "text": "Christian traditions read what Paul means by being made righteous in different ways.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-justification-theology",
+        "breck-gods-righteousness"
+      ],
+      "positions": [
+        {
+          "label": "Credited righteousness",
+          "text": "Luther and the Protestant tradition hold that Christ's righteousness is credited to the believer, who is declared righteous through faith.",
+          "sources": ["wikipedia-justification-theology"]
+        },
+        {
+          "label": "Made righteous",
+          "text": "Catholic teaching holds that justification, received in baptism, makes a person inwardly righteous as well as forgiven.",
+          "sources": ["wikipedia-justification-theology"]
+        },
+        {
+          "label": "Healing and union",
+          "text": "Eastern Orthodox writers place it within theosis, a lifelong union with Christ, and read God's righteousness as love and mercy.",
+          "sources": [
+            "wikipedia-justification-theology",
+            "breck-gods-righteousness"
+          ]
+        }
+      ],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Rom 1:17", "Rom 3:21-26"]
+    "passages": [
+      "Rom 1:17",
+      "Rom 3:21-26",
+      "Gen 6:9",
+      "Gen 15:6",
+      "Gen 38:26",
+      "Job 1:1",
+      "Amos 5:24",
+      "Mic 6:8",
+      "Hab 2:4",
+      "Matt 5:20",
+      "Matt 6:33",
+      "Rom 4:1-5",
+      "Jas 2:14-26"
+    ],
+    "people": [
+      "noah",
+      "abraham",
+      "judah",
+      "job",
+      "amos",
+      "habakkuk",
+      "jesus",
+      "paul",
+      "james-brother-of-jesus"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Righteousness means being right: right with God, and right in how you treat other people. In the Bible it is first of all something about God, who is just and keeps faith with his people. It is also what God asks of people, fair dealing and loyal living. The prophets join it to justice for the poor. Paul says God gives his righteousness as a gift, through faith in Jesus, and Christians have long discussed what he meant."
+      ],
+      "words": [
+        "The Hebrew root is tsedeq, which appears over five hundred times in the Hebrew Bible. William Tyndale used the English word \"righteousness\" to translate it.[^wikipedia-righteousness] A righteous person is a tsaddiq, and the related word tzedakah means righteousness. In Jewish life tzedakah is the usual word for charity, understood as a duty of justice more than a feeling of generosity.[^wikipedia-tzedakah]",
+        "The Greek New Testament word is dikaiosune. It can also mean justice, and some translations use \"justice\" in a few places.[^wikipedia-righteousness] In Greek the words for righteous, righteousness and to justify all come from the same family, which is why Paul can move between them so easily."
+      ],
+      "starts": [
+        "Noah is the first person Genesis calls righteous: \"Noah was a righteous man, blameless in his generation; Noah walked with God\" (Genesis 6:9). Then comes a verse that will matter for thousands of years. God promises Abram children as many as the stars, and \"Abram believed the LORD, and it was credited to him as righteousness\" (Genesis 15:6).",
+        "Righteousness here is not about having done nothing wrong. Abram has simply trusted God's promise. Later in Genesis, Judah admits that his daughter-in-law Tamar acted more rightly than he did: \"She is more righteous than I\" (Genesis 38:26). Being righteous means doing right by others, even when it costs."
+      ],
+      "grows": [
+        "In the Law and the Psalms, righteousness is how God's people should live, and one of God's own main traits.[^wikipedia-righteousness] \"For the LORD guards the path of the righteous, but the way of the wicked will perish\" (Psalm 1:6). Job is the model of a blameless, upright man.[^wikipedia-righteousness]",
+        "The prophets tie it to justice for the weak. \"Let justice roll on like a river, and righteousness like an ever-flowing stream\" (Amos 5:24). Habakkuk hears that \"the righteous will live by faith\" (Habakkuk 2:4); the Hebrew word there can mean faith or faithfulness.[^wikipedia-book-of-habakkuk] Jeremiah promises a king called \"The LORD Our Righteousness\" (Jeremiah 23:6).",
+        "Jesus tells his followers that their righteousness must exceed \"that of the scribes and Pharisees\" (Matthew 5:20), and to \"seek first the kingdom of God and His righteousness\" (Matthew 6:33).[^wikipedia-righteousness] Paul quotes Habakkuk and says the gospel \"reveals the righteousness of God that comes by faith from start to finish\" (Romans 1:17), and that it comes \"through faith in Jesus Christ to all who believe\" (Romans 3:22)."
+      ],
+      "passages": [
+        "Genesis 15:6, Abram's faith credited as righteousness. Psalm 1, the two ways. Amos 5:24 and Micah 6:8, justice and righteousness. Habakkuk 2:4, \"the righteous will live by faith.\"",
+        "Matthew 5-6, righteousness in the Sermon on the Mount. Romans 1:16-17 and 3:21-26, God's righteousness through faith. Romans 4, Abraham as the pattern. James 2:14-26, faith that shows itself in deeds. 2 Corinthians 5:21, \"that in Him we might become the righteousness of God.\""
+      ],
+      "people": [
+        "Noah and Abraham are the first righteous people in Genesis, one for how he lived, the other for trusting God. Judah learns righteousness from Tamar. Job is a blameless man who suffers anyway, and his book asks whether the righteous are always rewarded.",
+        "Amos and Habakkuk are prophets of righteousness, one demanding justice, the other asking how the righteous can live when evil seems to win. Paul builds his letter to the Romans around God's righteousness. The letter of James insists that real faith shows in what you do."
+      ],
+      "mix-ups": [
+        "Righteousness is not the same as being self-righteous. In Luke, Jesus tells of a Pharisee who boasts of his goodness and a tax collector who only asks for mercy, and says the tax collector \"went home justified\" (Luke 18:14).",
+        "Paul and James can sound opposed. Paul points to faith, and James says \"a man is justified by his deeds and not by faith alone\" (James 2:24).[^wikipedia-righteousness] Many readers think they use \"faith\" and \"works\" in different senses and are answering different problems.",
+        "What Paul means by God's righteousness is one of the oldest debates in Christian thought. Luther read it as Christ's righteousness credited to the believer. In recent decades scholars of the New Perspective on Paul, such as E. P. Sanders, James Dunn and N. T. Wright, have argued that Paul has been read too much through the Reformation and too little through the Judaism of his day.[^wikipedia-justification-theology]"
+      ],
+      "think": [
+        "Abram is called righteous for believing a promise, not for anything he did. What does that suggest about what God values?",
+        "Amos puts righteousness next to justice for the poor. Can a person be right with God and careless about others?",
+        "Tzedakah, the Jewish word for charity, means righteousness. What changes if giving is a matter of justice, not just kindness?"
+      ],
+      "related": [
+        "Righteousness is the other side of sin, and the hoped-for answer to it. It sits close to justice and to faith, and Paul links it to grace, a gift not earned. It also ties to covenant, since being righteous often means keeping faith with God and neighbor, and to redemption and salvation."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew tsedeq, right and just",
+      "starts": "With Noah and Abram's faith"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "500+",
+          "label": "uses of the root tsedeq in the Hebrew Bible",
+          "source": "wikipedia-righteousness"
+        }
+      ],
+      "mix-ups": [
+        {
+          "value": "1999",
+          "label": "Catholic-Lutheran declaration on justification",
+          "source": "wikipedia-justification-theology"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "Is a believer declared righteous or made righteous? Luther and the Protestant tradition stress that Christ's righteousness is credited to us. Catholic teaching holds that justification also makes a person inwardly just. Orthodox writers speak of healing and union with God. In 1999 Catholics and Lutherans agreed that sinners are justified by faith in God's saving action in Christ.[^wikipedia-justification-theology]"
+      },
+      "words": {
+        "kind": "did-you-know",
+        "text": "The Jewish word for giving to the poor, tzedakah, comes from the same root as righteousness. Maimonides ranked giving in eight levels. The highest is helping someone become self-supporting, with a loan, a partnership or a job.[^wikipedia-tzedakah]"
+      }
+    }
+  }
 }

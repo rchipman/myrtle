@@ -2,23 +2,170 @@
   "kind": "theme",
   "id": "messiah",
   "name": "Messiah",
-  "aliases": [],
+  "aliases": ["Christ", "anointed one"],
   "summary": "The 'anointed one': in Jewish expectation, a coming king from David's line. 'Christ' is the Greek word. Mark asks what kind of Messiah Jesus is.",
   "claims": [
     {
       "text": "'Messiah' comes from the Hebrew mashiach, 'anointed'; the Greek Christos gives us 'Christ'.",
       "certainty": "consensus",
-      "sources": ["wikipedia-messiah"]
+      "sources": ["wikipedia-messiah"],
+      "section": "words"
     },
     {
       "text": "In Mark, Peter answers Jesus' question about who he is with the words 'You are the Christ.'",
       "certainty": "scripture",
-      "refs": ["Mark 8:29"]
+      "refs": ["Mark 8:29"],
+      "section": "passages"
+    },
+    {
+      "text": "Priests were anointed with oil, and the law speaks of 'the anointed priest'.",
+      "certainty": "scripture",
+      "refs": ["Exod 29:7", "Lev 4:3"],
+      "section": "starts"
+    },
+    {
+      "text": "Samuel anointed Saul and then David as king, and David refused to harm Saul because he was 'the LORD's anointed'.",
+      "certainty": "scripture",
+      "refs": ["1Sam 10:1", "1Sam 16:13", "1Sam 24:6"],
+      "section": "starts"
+    },
+    {
+      "text": "God promised David that his throne would be established forever.",
+      "certainty": "scripture",
+      "refs": ["2Sam 7:12-16"],
+      "section": "grows"
+    },
+    {
+      "text": "Isaiah calls the Persian king Cyrus the LORD's anointed.",
+      "certainty": "scripture",
+      "refs": ["Isa 45:1"],
+      "section": "grows"
+    },
+    {
+      "text": "Whether the prophets were already speaking of a single future Messiah, or that hope grew later, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-messiah-in-judaism", "wikipedia-messiah"],
+      "positions": [
+        {
+          "label": "A later hope",
+          "text": "Many scholars hold that a sharp hope for one coming Messiah developed in the Second Temple period, so reading it back into Isaiah, Jeremiah and Ezekiel is anachronistic.",
+          "sources": ["wikipedia-messiah-in-judaism"]
+        },
+        {
+          "label": "Foretold by the prophets",
+          "text": "Christians read the prophecies about David's line as promises fulfilled in Jesus.",
+          "sources": ["wikipedia-messiah"]
+        }
+      ],
+      "section": "mix-ups"
+    },
+    {
+      "text": "In traditional Jewish belief the Messiah is a human king from David's line, not God.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-messiah"],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Mark 8:27-33"],
-    "people": ["jesus", "peter", "david"]
+    "passages": [
+      "1Sam 2:10",
+      "1Sam 16:1-13",
+      "1Sam 24:1-10",
+      "2Sam 7:8-16",
+      "Ps 2:1-7",
+      "Isa 9:6-7",
+      "Isa 11:1-10",
+      "Isa 45:1",
+      "Jer 23:5-6",
+      "Dan 9:25-26",
+      "Zech 9:9",
+      "Mark 8:27-33",
+      "Mark 14:61-62",
+      "Luke 24:26",
+      "John 1:41",
+      "John 4:25-26",
+      "Acts 2:36"
+    ],
+    "people": [
+      "jesus",
+      "peter",
+      "david",
+      "samuel",
+      "saul",
+      "hannah",
+      "cyrus",
+      "andrew",
+      "isaiah"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Messiah means \"anointed one\", someone marked out by God with oil for a task. In Israel, kings and priests were anointed. Over time, the word came to name the king God would send from David's family to set things right. \"Christ\" is the same word in Greek. When Christians call Jesus \"Christ\", they are saying he is that king. The Gospels ask what kind of Messiah he would be."
+      ],
+      "words": [
+        "The Hebrew word is mashiach, \"anointed\", from a verb that means to rub with oil.[^wikipedia-messiah] When the Old Testament was put into Greek, all 39 uses of mashiach were turned into christos, also meaning \"anointed\". That is where the English title \"Christ\" comes from.[^wikipedia-messiah]",
+        "So \"Messiah\" and \"Christ\" are two names for one idea. John's Gospel shows it: Andrew tells his brother, \"We have found the Messiah\" (which is translated as Christ) (John 1:41). Christos appears 529 times in the New Testament.[^wikipedia-messiah]"
+      ],
+      "starts": [
+        "It starts with oil. Anointing set a person apart for God's work. Moses anoints Aaron by pouring oil on his head (Exodus 29:7), and the law speaks of \"the anointed priest\" (Leviticus 4:3). Kings, priests and prophets could all be anointed, and so could the altar and its vessels.[^wikipedia-messiah]",
+        "With the kings, the word takes on weight. Samuel pours oil on Saul's head (1 Samuel 10:1), then later anoints the shepherd boy David (1 Samuel 16:13). Even when Saul is hunting him, David will not harm him: \"he is the LORD's anointed\" (1 Samuel 24:6). Hannah's song had already looked ahead: the LORD \"will exalt the horn of His anointed\" (1 Samuel 2:10)."
+      ],
+      "grows": [
+        "God promises David a lasting family line: \"Your house and kingdom will endure forever before Me, and your throne will be established forever\" (2 Samuel 7:16). When later kings failed and the kingdom fell, that promise turned into hope. The prophets speak of \"a shoot\" from \"the stump of Jesse\" (Isaiah 11:1) and \"a righteous Branch\" for David (Jeremiah 23:5).",
+        "In a surprise, Isaiah calls a foreign king, the Persian Cyrus, the LORD's \"anointed\" (Isaiah 45:1), because he would let the temple be rebuilt.[^wikipedia-messiah] In the centuries before Jesus, the hope came to center on one coming savior. Writings of that time, including the Dead Sea Scrolls, look for a Messiah, or Messiahs, who would end the present age of injustice. The Scrolls also use titles like \"Branch of David\".[^wikipedia-messiah-in-judaism]",
+        "In the New Testament, the question is not whether a Messiah will come, but whether Jesus is he, and what kind. Peter says, \"You are the Christ\" (Mark 8:29). Then Jesus teaches that he \"must suffer many things\" and be killed (Mark 8:31), and Peter cannot accept it. At his trial Jesus answers the high priest, \"I am\" (Mark 14:62)."
+      ],
+      "passages": [
+        "1 Samuel 16, David anointed. 2 Samuel 7, the promise of a lasting throne. Psalm 2, the LORD \"and His Anointed One\". Isaiah 9 and 11, the child and the shoot of Jesse. Isaiah 45:1, Cyrus. Daniel 9:25-26, \"the Messiah, the Prince\".",
+        "Mark 8:27-33, Peter's answer and Jesus' warning. Mark 14:61-62, the high priest's question. John 4:25-26, where a Samaritan woman says, \"I know that Messiah\" is coming, and Jesus answers, \"I who speak to you am He.\" Luke 24:26, \"Was it not necessary for the Christ to suffer these things and then to enter His glory?\""
+      ],
+      "people": [
+        "Saul and David are the first anointed kings, and Samuel is the prophet who anoints them. Hannah, Samuel's mother, sings of the LORD's \"anointed\" king before Israel has any king at all (1 Samuel 2:10). Cyrus is the outsider God calls his anointed.",
+        "In the Gospels, Andrew and Peter are among the first to say it out loud about Jesus (John 1:41, Mark 8:29). Jesus himself is careful with the title: after Peter's answer, he \"warned them not to tell anyone about Him\" (Mark 8:30)."
+      ],
+      "mix-ups": [
+        "\"Christ\" is not Jesus' surname. It is a title, \"the anointed one\", and \"Jesus Christ\" is a short way of saying \"Jesus is the Messiah\".[^wikipedia-messiah]",
+        "Jews and Christians mean different things by Messiah. In traditional Jewish belief the Messiah is a human king from David's line, not God, who will gather the exiles, rebuild the temple and bring peace to the world. Christians believe Jesus is the Messiah, and most hold that he is the Son of God, and that what is still unfulfilled will come when he returns.[^wikipedia-messiah] Judaism has never accepted the claim that Jesus fulfilled the prophecies.[^wikipedia-messiah-in-judaism]"
+      ],
+      "think": [
+        "Peter was right that Jesus was the Christ, but wrong about what that would mean. What do you think he expected?",
+        "Why might God choose oil, poured on the head, as the sign that someone was chosen?",
+        "Isaiah calls a foreign king God's anointed. What does that say about who God can use?"
+      ],
+      "related": [
+        "The Messiah grows out of God's covenant and promise to David, so those themes come first. The Messiah's work is tied to the kingdom of God, redemption and resurrection. Hope for the Messiah is a large part of the theme of hope, and Isaiah's servant who is \"a light for the nations\" links it to the nations."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew mashiach, Greek christos",
+      "starts": "Oil poured on priests and kings"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "39",
+          "label": "uses of mashiach in the Hebrew Bible",
+          "source": "wikipedia-messiah"
+        },
+        {
+          "value": "529",
+          "label": "uses of christos in the New Testament",
+          "source": "wikipedia-messiah"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "Did the prophets already expect one coming Messiah? Many scholars think that hope took clear shape later, in the years before Jesus. If so, it is reading back to find it in Isaiah, Jeremiah and Ezekiel. Christians read those words about David's line as promises Jesus kept.[^wikipedia-messiah-in-judaism][^wikipedia-messiah]"
+      },
+      "grows": {
+        "kind": "did-you-know",
+        "text": "Isaiah gives the title \"anointed\" to someone who was not an Israelite at all: Cyrus, king of Persia. The Jewish Encyclopedia of 1906 went as far as calling Cyrus \"the promised Messiah\", because he decreed that the temple be rebuilt.[^wikipedia-messiah]"
+      }
+    }
+  }
 }

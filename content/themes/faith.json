@@ -6,12 +6,35 @@
   "tags": {
     "passages": [
       "Gen 15:6",
-      "Heb 11:1",
+      "Exod 14:31",
+      "Isa 7:9",
+      "Hab 2:4",
+      "Mark 4:40",
       "Mark 5:34",
-      "Rom 10:17",
+      "Mark 9:24",
+      "Luke 7:9",
+      "John 20:29",
       "Rom 1:17",
+      "Rom 4:3",
       "Rom 4:20-22",
-      "Rom 4:3"
+      "Rom 10:17",
+      "Gal 2:16",
+      "Eph 2:8-9",
+      "Heb 11:1",
+      "Heb 11:1-40",
+      "Jas 2:14-26"
+    ],
+    "people": [
+      "abraham",
+      "moses",
+      "abel",
+      "noah",
+      "rahab",
+      "habakkuk",
+      "thomas",
+      "peter",
+      "paul",
+      "jesus"
     ]
   },
   "status": "draft",
@@ -19,22 +42,126 @@
     {
       "text": "Paul says the righteous will live by faith, quoting the prophet Habakkuk.",
       "certainty": "scripture",
-      "refs": ["Rom 1:17", "Hab 2:4"]
+      "refs": ["Rom 1:17", "Hab 2:4"],
+      "section": "grows"
     },
     {
       "text": "Paul says Abraham believed God, and it was credited to him as righteousness, before he was circumcised.",
       "certainty": "scripture",
-      "refs": ["Rom 4:3", "Rom 4:10", "Gen 15:6"]
+      "refs": ["Rom 4:3", "Rom 4:10", "Gen 15:6"],
+      "section": "grows"
     },
     {
       "text": "Paul says faith comes by hearing, and hearing by the word of Christ.",
       "certainty": "scripture",
-      "refs": ["Rom 10:17"]
+      "refs": ["Rom 10:17"],
+      "section": "mix-ups"
     },
     {
       "text": "The Joint Declaration on the Doctrine of Justification states that Lutherans and Catholics together confess faith that is active in love.",
       "certainty": "consensus",
-      "sources": ["jddj-1999"]
+      "sources": ["jddj-1999"],
+      "section": "mix-ups"
+    },
+    {
+      "text": "Abram believed the LORD, and it was credited to him as righteousness.",
+      "certainty": "scripture",
+      "refs": ["Gen 15:6"],
+      "section": "starts"
+    },
+    {
+      "text": "Jesus told the woman who touched his cloak that her faith had healed her.",
+      "certainty": "scripture",
+      "refs": ["Mark 5:34"],
+      "section": "grows"
+    },
+    {
+      "text": "Hebrews calls faith the assurance of what we hope for and the certainty of what we do not see.",
+      "certainty": "scripture",
+      "refs": ["Heb 11:1"],
+      "section": "grows"
+    },
+    {
+      "text": "James says faith that does not result in action is dead.",
+      "certainty": "scripture",
+      "refs": ["Jas 2:17", "Jas 2:24"],
+      "section": "mix-ups"
+    },
+    {
+      "text": "Paul's phrase pistis Christou can be read as faith in Christ or as the faithfulness of Christ, and interpreters disagree over which he means.",
+      "certainty": "consensus",
+      "sources": ["crossway-pistis-christou"],
+      "section": "words"
     }
-  ]
+  ],
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Faith in the Bible is trust: leaning your whole weight on God and on what he has promised. It is more than agreeing that God exists. Abraham trusts God's promise of a son when it seems impossible, and the Bible holds him up as the model. Jesus praises the faith of people who come to him for help. Paul teaches that people are put right with God through faith, and Hebrews calls faith the certainty of what we do not see."
+      ],
+      "words": [
+        "The Hebrew noun emunah means firmness or steadiness, and so faithfulness and trust. It comes from the root aman, to be firm, the root the word amen also comes from.[^biblehub-strongs-530] When Aaron and Hur hold up Moses' tired arms, his hands stay \"steady\" (Exodus 17:12), and the Hebrew there is emunah. Habakkuk 2:4 uses the same word: \"the righteous will live by faith.\"[^biblehub-strongs-530]",
+        "The Greek noun is pistis, which can mean faith, trust, belief or faithfulness. It comes 243 times in the New Testament.[^biblehub-strongs-4102] Its verb, pisteuo, is usually translated believe. Several scholars think faithfulness, in the sense of firm loyalty, is often the best English for pistis.[^wikipedia-faith-in-christianity]"
+      ],
+      "starts": [
+        "Faith starts with Abraham. God promises the old, childless man descendants as many as the stars, and \"Abram believed the LORD, and it was credited to him as righteousness\" (Genesis 15:6). He had already trusted God enough to leave home for a land he had never seen: \"By faith Abraham ... obeyed and went, without knowing where he was going\" (Hebrews 11:8).",
+        "At the Red Sea, Israel sees God's power, and \"the people feared the LORD and believed in Him and in His servant Moses\" (Exodus 14:31)."
+      ],
+      "grows": [
+        "The prophets call for faith when everything is shaking. With enemy armies coming, Isaiah tells King Ahaz, \"If you do not stand firm in your faith, then you will not stand at all\" (Isaiah 7:9). Habakkuk, waiting for God to act, hears that \"the righteous will live by faith\" (Habakkuk 2:4).",
+        "In the gospels Jesus looks for faith. He tells a woman who touched his cloak, \"Daughter, your faith has healed you\" (Mark 5:34). He marvels at a Roman centurion's faith (Luke 7:9) and asks his frightened disciples in the storm, \"Do you still have no faith?\" (Mark 4:40). A father cries out to him, \"I do believe; help my unbelief!\" (Mark 9:24).",
+        "Paul builds on Abraham and Habakkuk. He quotes, \"The righteous will live by faith\" (Romans 1:17), and argues that Abraham was counted righteous for believing, before he was circumcised (Romans 4:3-10). \"For it is by grace you have been saved through faith\" (Ephesians 2:8). James adds that \"faith by itself, if it does not result in action, is dead\" (James 2:17).",
+        "Hebrews 11 opens, \"Now faith is the assurance of what we hope for and the certainty of what we do not see.\" Then it walks through a long line of people who trusted God, from Abel and Noah to Abraham, Moses, Gideon and David,[^wikipedia-hebrews-11] and even Rahab of Jericho (Hebrews 11:31)."
+      ],
+      "passages": [
+        "Genesis 15:1-6, Abraham believes. Exodus 14:31, at the Red Sea. Isaiah 7:9, stand firm in faith. Habakkuk 2:4, the righteous will live by faith. Mark 5:25-34 and 9:14-29, faith in Jesus' healings. John 20:24-29, Thomas.",
+        "Romans 4, Abraham's faith. Galatians 2:16, justified by faith. Ephesians 2:8-9, saved through faith. Hebrews 11, the great roll call of faith. James 2:14-26, faith and works."
+      ],
+      "people": [
+        "Abraham is the Bible's great example of faith. Moses leads Israel by trusting God. Abel and Noah head the list of the faithful in Hebrews 11, and Rahab, a Canaanite woman of Jericho, is named there for welcoming the spies (Hebrews 11:31). Habakkuk learns to wait for God in faith.",
+        "In the gospels, Thomas will not believe until he sees, and Jesus tells him, \"blessed are those who have not seen and yet have believed\" (John 20:29). Peter's faith wavers, and Jesus prays that it will not fail (Luke 22:32). Paul makes faith the center of his letters."
+      ],
+      "mix-ups": [
+        "Faith is not believing something with no reason at all. In the Bible it is trust in someone who has made promises, and it often rests on what God has already done, as at the Red Sea (Exodus 14:31). Paul says that \"faith comes by hearing, and hearing by the word of Christ\" (Romans 10:17).",
+        "Do Paul and James disagree? Paul says a person is \"not justified by works of the law, but by faith\" (Galatians 2:16). James says \"a man is justified by his deeds and not by faith alone\" (James 2:24). The Reformers taught salvation by faith alone, while other traditions hold that faith and good works go together.[^wikipedia-faith-in-christianity][^wikipedia-sola-fide] In 1999 Lutherans and Catholics together confessed a faith that is active in love.[^jddj-1999]"
+      ],
+      "think": [
+        "Abraham left home \"without knowing where he was going.\" What makes it possible to trust someone when you cannot see the way ahead?",
+        "The father in Mark 9 says, \"I do believe; help my unbelief!\" Can faith and doubt live side by side?",
+        "James says faith without action is dead. What would your trust in God look like in what you do this week?"
+      ],
+      "related": [
+        "Faith is closely tied to righteousness and grace, as Paul reads Abraham's story. It rests on God's promise and covenant, and it shows itself in love and in discipleship. Hope is its partner: Hebrews 11:1 joins faith to \"what we hope for.\""
+      ]
+    },
+    "hover": {
+      "words": "Hebrew emunah, Greek pistis",
+      "starts": "Abraham believed the LORD"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "243",
+          "label": "uses of pistis, faith, in the New Testament",
+          "source": "biblehub-strongs-4102"
+        },
+        {
+          "value": "8",
+          "label": "uses of the phrase pistis Christou in Paul",
+          "source": "crossway-pistis-christou"
+        }
+      ]
+    },
+    "callouts": {
+      "words": {
+        "kind": "in-dispute",
+        "text": "Paul's Greek phrase pistis Christou can mean \"faith in Christ\" or \"the faithfulness of Christ.\" Most interpreters through history, and translations like the ESV, read faith in Christ. Richard Hays and others argue Paul means Christ's own faithfulness, especially in going to the cross, and the NET Bible reads it that way.[^crossway-pistis-christou]"
+      },
+      "grows": {
+        "kind": "did-you-know",
+        "text": "Hebrews 11:1 calls faith \"the assurance\" of what we hope for. The Greek word, hypostasis, turns up in ancient business papers, so some translators render it \"title deed.\" Faith, on that reading, is like holding the deed to a house you have not yet moved into.[^wikipedia-faith-in-christianity]"
+      }
+    }
+  }
 }

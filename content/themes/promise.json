@@ -2,22 +2,170 @@
   "kind": "theme",
   "id": "promise",
   "name": "Promise",
+  "aliases": ["promises", "Promised Land"],
   "summary": "God's pledge to Abraham and his family of land, descendants and blessing, repeated to Isaac, Jacob and Joseph.",
   "claims": [
     {
       "text": "God promised Abram a great nation, blessing and a land.",
       "certainty": "scripture",
-      "refs": ["Gen 12:1-3", "Gen 12:7"]
+      "refs": ["Gen 12:1-3", "Gen 12:7"],
+      "section": "starts"
     },
     {
       "text": "God renewed the promise to Jacob at Bethel.",
       "certainty": "scripture",
-      "refs": ["Gen 28:13-15"]
+      "refs": ["Gen 28:13-15"],
+      "section": "grows"
+    },
+    {
+      "text": "God confirmed to Isaac the oath he swore to Abraham.",
+      "certainty": "scripture",
+      "refs": ["Gen 26:3-4"],
+      "section": "grows"
+    },
+    {
+      "text": "After the binding of Isaac, God swore by himself to bless Abraham and multiply his descendants.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:16-18"],
+      "section": "words"
+    },
+    {
+      "text": "The LORD did for Sarah what he had promised, and she bore Isaac.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:1-2"],
+      "section": "grows"
+    },
+    {
+      "text": "Joshua says that not one of the LORD's good promises to Israel had failed.",
+      "certainty": "scripture",
+      "refs": ["Josh 21:45"],
+      "section": "grows"
+    },
+    {
+      "text": "Paul reads the promised 'seed' of Abraham as Christ, and says those who belong to Christ are Abraham's heirs.",
+      "certainty": "scripture",
+      "refs": ["Gal 3:16", "Gal 3:29"],
+      "section": "mix-ups"
+    },
+    {
+      "text": "Mainstream Jewish tradition holds that the promise of the land belongs to the Jewish people, converts included.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-promised-land"],
+      "section": "mix-ups"
+    },
+    {
+      "text": "Who the woman's 'seed' in Genesis 3:15 is, and whether the verse is a promise of a Messiah, is read in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-seed-of-the-woman"],
+      "section": "starts",
+      "positions": [
+        {
+          "label": "The first gospel",
+          "text": "Christians call the verse the protevangelium, the first gospel; Irenaeus, in the second century, read the seed as Jesus.",
+          "sources": ["wikipedia-seed-of-the-woman"]
+        },
+        {
+          "label": "All humankind",
+          "text": "Later rabbinic Judaism read the seed as plural, humankind in general, with no messianic meaning.",
+          "sources": ["wikipedia-seed-of-the-woman"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 12:1-3", "Gen 15:1-21", "Gen 22:15-18", "Gen 28:13-15"],
-    "people": ["abraham", "isaac", "jacob"]
+    "passages": [
+      "Gen 3:15",
+      "Gen 12:1-3",
+      "Gen 12:7",
+      "Gen 15:1-21",
+      "Gen 21:1-2",
+      "Gen 22:15-18",
+      "Gen 26:3-4",
+      "Gen 28:13-15",
+      "Josh 21:43-45",
+      "2Sam 7:12-16",
+      "2Cor 1:20",
+      "Gal 3:16-29",
+      "Heb 11:8-16",
+      "Heb 11:39-40",
+      "Heb 6:13-18",
+      "Gen 50:24-25"
+    ],
+    "people": [
+      "abraham",
+      "sarah",
+      "isaac",
+      "jacob",
+      "joseph",
+      "moses",
+      "joshua",
+      "david",
+      "paul"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "A promise is a word given about the future, and the Bible's story runs on God's promises. God promises Abraham a land, a family as many as the stars, and that through him all the families of the earth will be blessed. He says it again to Isaac and to Jacob. Much of the Bible is about waiting for those promises, doubting them, and seeing them kept, often slowly and in surprising ways."
+      ],
+      "words": [
+        "In the Old Testament, God's promises are usually simply his word: \"I will give this land to your offspring\" (Genesis 12:7). Sometimes God goes further and swears an oath. After Abraham is ready to give up Isaac, the LORD says, \"By Myself I have sworn\" (Genesis 22:16). Hebrews explains why: \"since He had no one greater to swear by, He swore by Himself\" (Hebrews 6:13).",
+        "The New Testament's Greek has a word for it, epangelia, \"promise\". Paul uses it often, especially for the promise to Abraham: \"The promises were spoken to Abraham and to his seed\" (Galatians 3:16)."
+      ],
+      "starts": [
+        "The promise story starts in Genesis 12. God tells Abram to leave his country and says, \"I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing\" (Genesis 12:2). When Abram reaches Canaan, God adds, \"I will give this land to your offspring\" (Genesis 12:7). Land, family and blessing are the three strands of the promise.",
+        "Christians often look back even further, to Genesis 3:15, where God tells the serpent that the woman's offspring \"will crush your head.\" They have called it the protevangelium, the \"first gospel\". In later rabbinic Judaism the woman's seed was read as humankind in general.[^wikipedia-seed-of-the-woman]"
+      ],
+      "grows": [
+        "The promise is repeated again and again. God shows Abram the stars: \"So shall your offspring be\" (Genesis 15:5), and seals it with a covenant setting out the land's borders. He renews it to Isaac (Genesis 26:3) and to Jacob at Bethel (Genesis 28:13).[^wikipedia-promised-land] Abraham and Sarah wait years for a son, until \"the LORD did for Sarah what He had promised\" (Genesis 21:1).",
+        "Deuteronomy presents Israel entering the land as the promise kept.[^wikipedia-promised-land] After the conquest, Joshua says, \"Not one of all the LORD's good promises to the house of Israel had failed; everything was fulfilled\" (Joshua 21:45). Then God makes a new promise to David, that his throne \"will be established forever\" (2 Samuel 7:16), and the prophets carry that hope through exile.",
+        "The New Testament says, \"all the promises of God are 'Yes' in Christ\" (2 Corinthians 1:20). Hebrews looks back at Abraham and the others and says they \"died in faith, without having received the things they were promised. However, they saw them and welcomed them from afar\" (Hebrews 11:13)."
+      ],
+      "passages": [
+        "Genesis 12:1-7, the first call and promise. Genesis 15, the stars and the covenant. Genesis 22:15-18, God's oath after the binding of Isaac. Genesis 28:13-15, Jacob's dream at Bethel. Joshua 21:43-45, every promise kept.",
+        "2 Samuel 7, the promise to David. Galatians 3, Paul on the promise to Abraham. Hebrews 11, those who waited for what was promised."
+      ],
+      "people": [
+        "Abraham is the man of promise. He \"believed the LORD, and it was credited to him as righteousness\" (Genesis 15:6), even before he saw any of it. Sarah laughed at the idea of a son in her old age (Genesis 18:12), and then gave birth to Isaac. Jacob hears the promise in a dream while running from his brother.",
+        "Joseph, dying in Egypt, trusts the promise of the land so much that he asks for his bones to be carried there (Genesis 50:24-25). Moses leads the people toward the land but only sees it from a mountain (Deuteronomy 34:4), and Joshua brings them in. Paul is the great New Testament reader of the promise to Abraham."
+      ],
+      "mix-ups": [
+        "Who inherits the promise? Mainstream Jewish tradition holds that it belongs to the Jewish people, converts included. Paul reads the promised \"seed\" as Christ and extends the promise to everyone who belongs to Christ by faith (Galatians 3:16, 3:29).[^wikipedia-promised-land] Muslims generally hold that Abraham's son Ishmael and his Arab descendants share in it too.[^wikipedia-promised-land]",
+        "A promise kept late is not a promise broken. Many of the Bible's promises take generations. Hebrews admits that the people it praises \"did not receive what was promised\" in their own lifetimes (Hebrews 11:39)."
+      ],
+      "think": [
+        "Abraham waited many years for Isaac. What do you think kept him trusting, and what made him doubt?",
+        "Why might God swear an oath when his word should be enough?",
+        "Hebrews says the faithful \"welcomed\" the promises \"from afar\". What does it look like to live by a promise you may not see kept?"
+      ],
+      "related": [
+        "Promise is closely tied to covenant, which makes a promise binding, and to blessing, its content. Trusting the promise is what the Bible means by faith, and waiting for it is hope. The promise to David leads to the Messiah, and the blessing for all families of the earth leads to the nations."
+      ]
+    },
+    "hover": {
+      "words": "God's word, and sometimes his oath",
+      "starts": "Abram called out of his country"
+    },
+    "stats": {
+      "grows": [
+        {
+          "value": "3",
+          "label": "generations who heard it: Abraham, Isaac, Jacob",
+          "source": "wikipedia-promised-land"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "Who are Abraham's heirs? Jewish tradition gives the promise of the land to the Jewish people, converts included. Paul reads \"seed\" as one person, Christ, and says all who belong to Christ are heirs. Many Muslims hold that Ishmael's descendants share in it. The same verses are read in very different ways.[^wikipedia-promised-land]"
+      },
+      "starts": {
+        "kind": "look-closer",
+        "text": "Genesis 3:15 has often been called the first promise. Irenaeus, in the second century, is the earliest writer known to read the woman's \"seed\" as Jesus. Early Jewish readers recorded in the Aramaic Targum also read it as about the Messiah, but later rabbis took the seed to be all humankind.[^wikipedia-seed-of-the-woman]"
+      }
+    }
+  }
 }

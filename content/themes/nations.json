@@ -2,23 +2,167 @@
   "kind": "theme",
   "id": "nations",
   "name": "Nations",
+  "aliases": ["Gentiles", "peoples"],
   "summary": "The peoples of the earth, listed in Genesis 10 and scattered at Babel, for whom Abraham's family is to be a blessing.",
   "claims": [
     {
       "text": "Genesis 10 lists the nations descended from Noah's sons.",
       "certainty": "scripture",
-      "refs": ["Gen 10:1-32"]
+      "refs": ["Gen 10:1-32"],
+      "section": "starts"
     },
     {
       "text": "All the families of the earth are to be blessed through Abram.",
       "certainty": "scripture",
-      "refs": ["Gen 12:3"]
+      "refs": ["Gen 12:3"],
+      "section": "starts"
+    },
+    {
+      "text": "The Hebrew goy means a people or nation and is used of Israel too; its plural goyim came to mean the non-Israelite nations.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gentile"],
+      "section": "words"
+    },
+    {
+      "text": "The Table of Nations in Genesis 10 has 70 names; Ronald Hendel reads the number as standing for the whole.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-generations-of-noah"],
+      "section": "starts"
+    },
+    {
+      "text": "Scholars date the Table of Nations very differently, from parts as early as the 10th century BC to as late as the 3rd century BC.",
+      "certainty": "debated",
+      "sources": ["wikipedia-generations-of-noah"],
+      "section": "mix-ups",
+      "positions": [
+        {
+          "label": "Early, then revised",
+          "text": "Some scholars think parts go back to the 10th century BC, with later additions and priestly revisions.",
+          "sources": ["wikipedia-generations-of-noah"]
+        },
+        {
+          "label": "Late",
+          "text": "Others date it no earlier than the 7th or 6th century BC, and Russell Gmirkin as late as the 3rd century BC.",
+          "sources": ["wikipedia-generations-of-noah"]
+        }
+      ]
+    },
+    {
+      "text": "Solomon prays that God will hear the foreigner who prays toward the temple, so that all the peoples of the earth will know his name.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 8:41-43"],
+      "section": "grows"
+    },
+    {
+      "text": "Jesus sends his disciples to make disciples of all nations.",
+      "certainty": "scripture",
+      "refs": ["Matt 28:19"],
+      "section": "grows"
+    },
+    {
+      "text": "Peter tells Cornelius' household that God welcomes those from every nation who fear him and do what is right.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:34-35"],
+      "section": "people"
     }
   ],
   "tags": {
-    "passages": ["Gen 10:1-32", "Gen 11:1-9", "Gen 12:3"],
-    "people": ["noah"],
+    "passages": [
+      "Gen 10:1-32",
+      "Gen 11:1-9",
+      "Gen 12:3",
+      "Exod 19:5-6",
+      "1Kgs 8:41-43",
+      "2Kgs 5:1-15",
+      "Ps 117:1-2",
+      "Isa 2:2-4",
+      "Isa 49:6",
+      "Isa 56:7",
+      "Jonah 4:11",
+      "Amos 9:7",
+      "Matt 28:19",
+      "Acts 2:1-11",
+      "Acts 10:34-35",
+      "Rev 7:9",
+      "Rev 22:2"
+    ],
+    "people": [
+      "noah",
+      "nimrod",
+      "abraham",
+      "solomon",
+      "ruth",
+      "naaman",
+      "jonah",
+      "cornelius",
+      "peter",
+      "paul"
+    ],
     "places": ["babel"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "The nations are all the peoples of the earth. The Bible starts with one human family that spreads out into many peoples and languages. Then God chooses one family, Abraham's, and says that through it all the families of the earth will be blessed. The rest of the story keeps asking what that means for everyone else. It ends with a crowd \"from every nation and tribe and people and tongue\" (Revelation 7:9)."
+      ],
+      "words": [
+        "The Hebrew word is goy, meaning a people or nation. It can be used of Israel too. God tells Abraham, \"I will make you into a great nation,\" and that word is goy.[^wikipedia-gentile] The plural, goyim, came to mean the other nations, the peoples who were not Israel.[^wikipedia-gentile]",
+        "The New Testament's Greek uses ethnos, \"nation\" or \"people\", and its plural is sometimes translated \"Gentiles\". The English word Gentile comes from the Latin gentilis, from gens, \"clan\" or \"people\". Today it usually means someone who is not Jewish.[^wikipedia-gentile]"
+      ],
+      "starts": [
+        "After the flood, Genesis 10 lists the families that came from Noah's three sons, Shem, Ham and Japheth. It is often called the Table of Nations. It ends: \"From these the nations of the earth spread out after the flood\" (Genesis 10:32). The table has 70 names, and scholars read the number as standing for all the world.[^wikipedia-generations-of-noah]",
+        "Genesis 11 tells how the people at Babel tried to stay together and \"make a name for ourselves\", and God scattered them (Genesis 11:4, 11:9). Right after, God calls Abram and promises, \"all the families of the earth will be blessed through you\" (Genesis 12:3). From the start, Israel's story is meant for the nations."
+      ],
+      "grows": [
+        "At Sinai, Israel is called to be \"a kingdom of priests and a holy nation\" (Exodus 19:6), a people set apart to show the others who God is. Solomon prays at the new temple for \"the foreigner who is not of Your people Israel\", so that \"all the peoples of the earth will know Your name\" (1 Kings 8:41-43). The psalms call out, \"Praise the LORD, all you nations!\" (Psalm 117:1).",
+        "The prophets speak to the nations and about them. Amos opens with judgments on Israel's neighbors, then turns on Israel. Jonah is sent to Nineveh, and God asks him, \"should I not care about the great city of Nineveh?\" (Jonah 4:11). Isaiah sees a day when \"all nations will stream\" to God's mountain (Isaiah 2:2), and hears God tell his servant, \"I will also make You a light for the nations\" (Isaiah 49:6).",
+        "Jesus sends his followers to \"make disciples of all nations\" (Matthew 28:19). At Pentecost, Jews \"from every nation under heaven\" hear the good news in their own languages (Acts 2:5-6). Many readers see that as Babel turned around. The early church then argued over whether Gentile believers must keep the law of Moses (Acts 15). In Revelation, the leaves of the tree of life are \"for the healing of the nations\" (Revelation 22:2)."
+      ],
+      "passages": [
+        "Genesis 10-12, the Table of Nations, Babel and the call of Abram. 1 Kings 8:41-43, Solomon's prayer for the foreigner. 2 Kings 5, Naaman healed. Isaiah 49:6 and 56:7, a light for the nations and \"a house of prayer for all the nations\". Jonah 4, God's care for Nineveh.",
+        "Matthew 28:19, the command to make disciples of all nations. Acts 2, Pentecost. Acts 10, Peter and Cornelius. Revelation 7:9, the great crowd, and Revelation 22:2, the healing of the nations."
+      ],
+      "people": [
+        "Many outsiders turn to Israel's God. Ruth, a Moabite, says to Naomi, \"your people will be my people, and your God will be my God\" (Ruth 1:16). Naaman, an Aramean army commander, is healed in the Jordan and says, \"there is no God in all the earth except in Israel\" (2 Kings 5:15). Jonah, sent to Israel's enemies, is the unwilling messenger to a nation.",
+        "In Acts, Cornelius, a Roman officer, sends for Peter. Peter tells his household, \"God does not show favoritism, but welcomes those from every nation who fear Him and do what is right\" (Acts 10:34-35). Paul calls himself sent \"to call all those among the Gentiles to the obedience that comes from faith\" (Romans 1:5)."
+      ],
+      "mix-ups": [
+        "In the Bible, \"nations\" means peoples, not modern countries with borders and governments. The names in Genesis 10 are mostly names of peoples and places, set out like a family tree to map the known world.[^wikipedia-generations-of-noah]",
+        "God's choice of Israel was never meant to shut the nations out. Through Abraham's family \"all nations of the earth will be blessed\" (Genesis 22:18). Paul reads that promise as the gospel told ahead of time to Abraham (Galatians 3:8)."
+      ],
+      "think": [
+        "Why do you think God chose one family to bless all the others, rather than speaking to every nation at once?",
+        "Jonah did not want God to spare Nineveh. Are there people you would find it hard to see God welcome?",
+        "Babel ends with scattered languages, and Pentecost with many languages hearing one message. What has changed between the two?"
+      ],
+      "related": [
+        "The nations are close to the theme of Jews and Gentiles, which follows how the early church learned to welcome outsiders. The promise and blessing to Abraham are for the nations. Isaiah's light for the nations ties to the Messiah, and the hope of all peoples gathered in ties to the kingdom of God."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew goy, Greek ethnos",
+      "starts": "Noah's sons and the 70 names"
+    },
+    "stats": {
+      "starts": [
+        {
+          "value": "70",
+          "label": "names in the Table of Nations",
+          "source": "wikipedia-generations-of-noah"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "When was the Table of Nations written? Scholars disagree widely. Some think parts go back to the 10th century BC, with later revisions. Others put its earliest possible date in the 7th or 6th century BC, and Russell Gmirkin dates it as late as the 3rd century BC. Many see two sources woven together.[^wikipedia-generations-of-noah]"
+      },
+      "starts": {
+        "kind": "look-closer",
+        "text": "Genesis 10 already has the nations spreading out \"according to their languages\" (Genesis 10:5), before Babel in chapter 11 explains how languages divided. Many scholars have held that the two chapters come from different sources, though that theory is now debated.[^wikipedia-tower-of-babel]"
+      }
+    }
+  }
 }

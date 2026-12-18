@@ -2,18 +2,156 @@
   "kind": "theme",
   "id": "providence",
   "name": "Providence",
+  "aliases": ["God's care", "divine providence"],
   "summary": "The belief that God works through human choices, even harmful ones, to carry out his purposes. Joseph states it in Genesis 50:20.",
   "claims": [
     {
       "text": "Joseph said that what his brothers intended for evil, God intended for good.",
       "certainty": "scripture",
-      "refs": ["Gen 50:20"]
+      "refs": ["Gen 50:20"],
+      "section": "starts"
+    },
+    {
+      "text": "Joseph told his brothers that God, not they, had sent him to Egypt to save lives.",
+      "certainty": "scripture",
+      "refs": ["Gen 45:5-8"],
+      "section": "starts"
+    },
+    {
+      "text": "'Providence' comes from the Latin providentia, 'foresight', from words meaning to see ahead.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-divine-providence"],
+      "section": "words"
+    },
+    {
+      "text": "Abraham named the mountain 'The LORD Will Provide'; the Greek and Latin versions render the phrase as 'the Lord sees'.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:14"],
+      "sources": ["wikipedia-jehovah-jireh"],
+      "section": "words"
+    },
+    {
+      "text": "The Hebrew book of Esther does not mention God explicitly.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-esther"],
+      "section": "grows"
+    },
+    {
+      "text": "Jesus said not one sparrow falls to the ground apart from the Father's will, and that the hairs of his hearers' heads are all numbered.",
+      "certainty": "scripture",
+      "refs": ["Matt 10:29-31"],
+      "section": "grows"
+    },
+    {
+      "text": "Christians disagree about how God's providence relates to human choice, for example Reformed and Arminian theology.",
+      "certainty": "debated",
+      "sources": ["wikipedia-divine-providence"],
+      "positions": [
+        {
+          "label": "God governs all",
+          "text": "Reformed theology holds that God governs all events, human acts included, without being the author of sin.",
+          "sources": ["wikipedia-divine-providence"]
+        },
+        {
+          "label": "Based on foreknowledge",
+          "text": "Jacobus Arminius held a more limited view of providence, basing predestination on God's foreknowledge.",
+          "sources": ["wikipedia-divine-providence"]
+        }
+      ],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Gen 39:2-4", "Gen 45:4-8", "Gen 50:19-20"],
-    "people": ["joseph"],
+    "passages": [
+      "Gen 22:8-14",
+      "Gen 39:2-4",
+      "Gen 45:4-8",
+      "Gen 50:19-20",
+      "Ruth 2:3",
+      "Esth 4:14",
+      "Esth 6:1-3",
+      "Prov 16:9",
+      "Prov 16:33",
+      "Dan 4:17",
+      "Matt 10:29-31",
+      "Acts 4:27-28",
+      "Rom 8:28"
+    ],
+    "people": [
+      "joseph",
+      "abraham",
+      "ruth",
+      "boaz",
+      "esther",
+      "mordecai",
+      "nebuchadnezzar",
+      "paul"
+    ],
     "places": ["egypt"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Providence is the belief that God cares for his world and guides what happens in it, often quietly, through ordinary events and human choices. The Bible rarely uses a single word for it, but it tells many stories about it. Joseph's brothers sell him as a slave, and years later he tells them, \"what you intended against me for evil, God intended for good\" (Genesis 50:20). Providence does not make evil good. It says evil does not get the last word."
+      ],
+      "words": [
+        "The English word comes from the Latin providentia, \"foresight\", from words meaning to see ahead.[^wikipedia-divine-providence] Theologians speak of general providence, God keeping the world and its natural order going, and special providence, God acting in a particular life or moment.[^wikipedia-divine-providence] Jewish writers speak of hashgacha pratit, God's watch over each individual.[^wikipedia-divine-providence]",
+        "The Bible has a close match in Genesis 22. Abraham tells Isaac, \"God Himself will provide the lamb\" (Genesis 22:8), and names the place \"The LORD Will Provide\" (Genesis 22:14). The Greek and Latin versions render that name as \"the Lord sees\".[^wikipedia-jehovah-jireh] To provide, in this sense, is to see ahead and see to it."
+      ],
+      "starts": [
+        "The clearest early picture is Joseph. Sold by his brothers, he ends up in Egypt, and even there \"the LORD was with him\" (Genesis 39:3). When he finally makes himself known to his brothers, he says, \"it was to save lives that God sent me before you\" and \"it was not you who sent me here, but God\" (Genesis 45:5, 45:8).",
+        "After their father dies, the brothers fear revenge. Joseph answers, \"As for you, what you intended against me for evil, God intended for good\" (Genesis 50:20). God meant it, he says, to save many lives. The brothers are still responsible for what they did, and God is still at work in it."
+      ],
+      "grows": [
+        "Other stories show it quietly. In Ruth, the widow goes out to glean, \"and she happened to come to the part of the field belonging to Boaz\" (Ruth 2:3). The word is \"happened\", but the reader knows better. Proverbs puts it plainly: \"A man's heart plans his course, but the LORD determines his steps\" (Proverbs 16:9).",
+        "The book of Esther never names God at all.[^wikipedia-book-of-esther] Yet Mordecai tells Esther that help \"will arise from another place\" and asks, \"who knows if perhaps you have come to the kingdom for such a time as this?\" (Esther 4:14). One night \"sleep escaped the king\" (Esther 6:1), and everything turns. Jewish tradition reads the book as God working through what look like coincidences.[^wikipedia-book-of-esther]",
+        "Jesus teaches that \"not one\" sparrow \"will fall to the ground apart from the will of your Father,\" and \"even the very hairs of your head are all numbered\" (Matthew 10:29-30). The early church sees even Jesus' death as within God's plan (Acts 4:28), and Paul writes, \"God works all things together for the good of those who love Him\" (Romans 8:28)."
+      ],
+      "passages": [
+        "Genesis 22:1-14, The LORD Will Provide. Genesis 45:4-8 and 50:19-20, Joseph and his brothers. Ruth 2, the field that \"happened\" to be Boaz's. Esther 4-6, \"for such a time as this\" and the sleepless night. Proverbs 16:9 and 16:33, plans and the lot.",
+        "Daniel 4, where the king of Babylon learns \"that the Most High rules over the kingdom of mankind\" (Daniel 4:17). Matthew 10:29-31, the sparrows. Romans 8:28, all things worked together for good."
+      ],
+      "people": [
+        "Joseph is the great example, seeing God's hand in years of slavery and prison. Ruth and Boaz meet by what looks like chance, and their great-grandson is King David (Ruth 4:17). Esther and Mordecai act bravely in a book where God is never named.",
+        "Nebuchadnezzar, the most powerful king of his day, learns the hard way that God rules over kings (Daniel 4). Paul, writing to the Romans, gives the theme one of its best-known lines (Romans 8:28)."
+      ],
+      "mix-ups": [
+        "Providence is not fate. The Bible holds people responsible for their choices, even while saying God works through them. Joseph's brothers \"intended\" evil, and God \"intended\" good, in the same events (Genesis 50:20). Nor does it mean God is the cause of sin. Reformed theology, for example, says God governs all events, human acts included, \"without being the author of sin.\"[^wikipedia-divine-providence]",
+        "Christians disagree about how far God's control goes. Reformed theology says God governs everything. Jacobus Arminius held a more limited view, basing predestination on God's foreknowledge.[^wikipedia-divine-providence] Deism, by contrast, held that God leaves the world to run like a machine.[^wikipedia-divine-providence]"
+      ],
+      "think": [
+        "Joseph could only see God's purpose looking back, years later. Have you ever understood something only long after it happened?",
+        "Why might the book of Esther tell its story without once naming God?",
+        "If God works through people's choices, does it still matter what we choose? Why?"
+      ],
+      "related": [
+        "Providence is close to the themes of promise and faith, since trusting God's care is how people live while they wait. It touches sin and forgiveness in Joseph's story, where the wrong is named and then forgiven. Esther's hidden God links it to redemption and the nations, and Daniel's to the kingdom of God."
+      ]
+    },
+    "hover": {
+      "words": "Latin providentia, foresight",
+      "starts": "Joseph: God meant it for good"
+    },
+    "stats": {
+      "grows": [
+        {
+          "value": "0",
+          "label": "times God is named in the Hebrew Esther",
+          "source": "wikipedia-book-of-esther"
+        }
+      ]
+    },
+    "callouts": {
+      "grows": {
+        "kind": "look-closer",
+        "text": "Esther and the Song of Songs are the only books in the Hebrew Bible that never name God. Jewish tradition sees this as the point of Esther: God works through hidden ways and ordinary choices. The Vilna Gaon said its miracle comes in hidden form, through what look like natural events.[^wikipedia-book-of-esther]"
+      },
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "How much does God decide? Reformed theology holds that God governs all events, human acts included, without being the author of sin. Jacobus Arminius held a more limited view, basing predestination on God's foreknowledge. Deists went further and held that God leaves the world to run like a machine.[^wikipedia-divine-providence]"
+      }
+    }
+  }
 }

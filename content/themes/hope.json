@@ -7,16 +7,129 @@
     {
       "text": "Paul says suffering produces perseverance, perseverance produces character, and character produces hope.",
       "certainty": "scripture",
-      "refs": ["Rom 5:3-5"]
+      "refs": ["Rom 5:3-5"],
+      "section": "grows"
     },
     {
       "text": "Paul says the creation itself waits in hope to be set free from decay.",
       "certainty": "scripture",
-      "refs": ["Rom 8:19-21"]
+      "refs": ["Rom 8:19-21"],
+      "section": "grows"
+    },
+    {
+      "text": "Against all hope, Abraham in hope believed that he would become the father of many nations.",
+      "certainty": "scripture",
+      "refs": ["Rom 4:18", "Gen 15:5-6"],
+      "section": "starts"
+    },
+    {
+      "text": "The exiles said their hope had perished, and God answered with the vision of the dry bones.",
+      "certainty": "scripture",
+      "refs": ["Ezek 37:1-14"],
+      "section": "grows"
+    },
+    {
+      "text": "Paul names faith, hope and love as the three things that remain.",
+      "certainty": "scripture",
+      "refs": ["1Cor 13:13"],
+      "section": "mix-ups"
+    },
+    {
+      "text": "Christian tradition counts hope as one of the three theological virtues, with faith and love.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-theological-virtues"],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Rom 5:1-5", "Rom 8:18-25"]
+    "passages": [
+      "Gen 15:5-6",
+      "Job 19:25-26",
+      "Ps 42:5",
+      "Jer 29:11",
+      "Lam 3:21-24",
+      "Ezek 37:1-14",
+      "Rom 4:18",
+      "Rom 5:1-5",
+      "Rom 8:18-25",
+      "Rom 15:13",
+      "1Cor 13:13",
+      "1Thess 4:13",
+      "Heb 6:19",
+      "1Pet 1:3"
+    ],
+    "people": ["abraham", "sarah", "job", "jeremiah", "ezekiel", "ezra", "paul"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Hope in the Bible is not wishful thinking. It is confident waiting for something God has promised but not yet done. Abraham hoped for a child, and Israel hoped to come home from exile. Christians hope for the resurrection and for a world made new. Paul names hope with faith and love as the three things that last."
+      ],
+      "words": [
+        "The usual Hebrew word is tiqvah, hope or expectation. It comes from qavah, a verb meaning to wait.[^strongs-hebrew-8615] The same spelling names the scarlet cord Rahab tied in her window (Joshua 2:18), though the Brown-Driver-Briggs lexicon lists cord and hope as two separate entries.[^strongs-hebrew-8615]",
+        "The Greek word is elpis. In the Greek poet Hesiod's story of Pandora, Elpis, hope, is what stays behind when the evils escape.[^wikipedia-hope] In the New Testament, hope always looks toward what is not yet here: \"hope that is seen is no hope at all\" (Romans 8:24)."
+      ],
+      "starts": [
+        "Hope starts with a promise to Abraham. God took him outside and said, \"Now look to the heavens and count the stars, if you are able. ... So shall your offspring be\" (Genesis 15:5). He and Sarah were old and had no child. Paul later sums it up: \"Against all hope, Abraham in hope believed\" (Romans 4:18).",
+        "From then on, hope in the Old Testament rests on who God is, not on how things look. The psalmist argues with his own sadness: \"Why are you downcast, O my soul? ... Put your hope in God\" (Psalm 42:5)."
+      ],
+      "grows": [
+        "Hope grows strongest in the dark. In Babylon the exiles said, \"Our bones are dried up, and our hope has perished\" (Ezekiel 37:11), and God answered with a vision of dry bones coming back to life. Jeremiah wrote to them of God's plans \"to give you a future and a hope\" (Jeremiah 29:11). After Jerusalem fell, the writer of Lamentations still said, \"therefore I will hope in Him\" (Lamentations 3:24).",
+        "In the New Testament, hope fixes on Jesus rising from the dead. Peter writes of \"a living hope through the resurrection of Jesus Christ from the dead\" (1 Peter 1:3). Paul tells grieving believers they need not grieve \"like the rest, who are without hope\" (1 Thessalonians 4:13).",
+        "In Romans, hope grows through hard things: suffering produces perseverance, perseverance character, \"and character, hope\" (Romans 5:3-4). The whole creation waits to be set free from decay (Romans 8:19-21). Paul closes with a prayer to \"the God of hope\" (Romans 15:13)."
+      ],
+      "passages": [
+        "Genesis 15:5-6, count the stars. Psalm 42, put your hope in God. Jeremiah 29:11, a future and a hope. Lamentations 3:21-24, new every morning. Ezekiel 37, the valley of dry bones. Romans 5:1-5 and 8:18-25, hope that does not disappoint. 1 Corinthians 13:13, faith, hope and love.",
+        "Hebrews gives hope its best-known picture: \"We have this hope as an anchor for the soul, firm and secure\" (Hebrews 6:19). And it ties hope to faith: \"Now faith is the assurance of what we hope for and the certainty of what we do not see\" (Hebrews 11:1)."
+      ],
+      "people": [
+        "Abraham and Sarah waited decades for the child God promised. Job lost his children, his wealth and his health, and still said, \"I know that my Redeemer lives\" (Job 19:25). Jeremiah, during the siege of Jerusalem, bought a field as a sign that \"houses, fields, and vineyards will again be bought in this land\" (Jeremiah 32:15).",
+        "Ezekiel spoke hope to the exiles, and Ezra led some of them home to rebuild. Paul wrote much of what the New Testament says about hope, above all in Romans."
+      ],
+      "mix-ups": [
+        "Biblical hope is not the same as optimism, a feeling that things will probably work out. It is trust that God will do what he said. Bible dictionaries define it as trustful expectation of a good outcome under God's guidance.[^wikipedia-hope]",
+        "Hope is not only about heaven later. Christian tradition counts it as one of three theological virtues, with faith and love, a settled habit of the will for life now.[^wikipedia-theological-virtues] In that tradition its opposite is despair.[^wikipedia-theological-virtues] Paul does rank love above it, though: \"the greatest of these is love\" (1 Corinthians 13:13)."
+      ],
+      "think": [
+        "Paul says suffering can lead to hope. Have you seen hard times make someone more hopeful instead of less?",
+        "The exiles said, \"our hope has perished.\" What would you say to someone who feels that way?",
+        "Why do you think Hebrews pictures hope as an anchor? What does an anchor do in a storm?"
+      ],
+      "related": [
+        "Hope rests on promise and covenant, since it waits for what God has pledged. It walks with faith and love, the other two of Paul's three. Its great object is resurrection, and in Romans it reaches out to the renewal of creation. The hope of a coming king ties it to the messiah and the kingdom of God."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew tiqvah, Greek elpis",
+      "starts": "Abraham counting the stars"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "34",
+          "label": "uses of tiqvah in the Hebrew Bible",
+          "source": "strongs-hebrew-8615"
+        }
+      ],
+      "mix-ups": [
+        {
+          "value": "3",
+          "label": "theological virtues: faith, hope, love",
+          "source": "wikipedia-theological-virtues"
+        }
+      ]
+    },
+    "callouts": {
+      "grows": {
+        "kind": "look-closer",
+        "text": "The first Christian writing to name faith, hope and love together is Paul's first letter to the Thessalonians, where he remembers \"your work of faith, your labor of love, and your enduring hope\" (1 Thessalonians 1:3). He groups the three again in 1 Corinthians 13:13.[^wikipedia-theological-virtues]"
+      },
+      "words": {
+        "kind": "did-you-know",
+        "text": "Israel's national anthem is called Hatikvah, \"The Hope.\" Naftali Herz Imber wrote the first version of the poem in 1877. Its refrain may echo the exiles in Ezekiel's vision of dry bones, who said their hope was lost. It became the official anthem in 2004.[^wikipedia-hatikvah]"
+      }
+    }
+  }
 }

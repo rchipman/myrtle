@@ -7,13 +7,130 @@
     {
       "text": "The man and woman ate from the tree and were sent out of the garden.",
       "certainty": "scripture",
-      "refs": ["Gen 3:1-24"]
+      "refs": ["Gen 3:1-24"],
+      "section": "starts"
+    },
+    {
+      "text": "God told the man not to eat from the tree of the knowledge of good and evil, warning that in the day he ate of it he would surely die.",
+      "certainty": "scripture",
+      "refs": ["Gen 2:17"],
+      "section": "starts"
+    },
+    {
+      "text": "The phrase fall of man does not appear in the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-fall-of-man"],
+      "section": "words"
+    },
+    {
+      "text": "Genesis does not identify the serpent with Satan; later Christian readers did, and the identification is not held in Judaism.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-adam-and-eve"],
+      "section": "mix-ups"
+    },
+    {
+      "text": "The Bible does not say the forbidden fruit was an apple.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-forbidden-fruit"],
+      "section": "mix-ups"
+    },
+    {
+      "text": "Paul contrasts Adam's disobedience, through which the many were made sinners, with Christ's obedience, through which the many will be made righteous.",
+      "certainty": "scripture",
+      "refs": ["Rom 5:12-19"],
+      "section": "grows"
+    },
+    {
+      "text": "Augustine's reading of Romans 5:12 relied on a Latin rendering, introduced by Ambrosiaster, of 'in him all sinned' where the Greek says 'because all sinned'.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-original-sin"],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Gen 3:1-24", "Rom 5:12-21"],
-    "people": ["adam", "eve"],
+    "passages": [
+      "Gen 3:1-24",
+      "Rom 5:12-21",
+      "Gen 2:15-17",
+      "Gen 3:15",
+      "Gen 4:1-16",
+      "1Cor 15:21-22",
+      "Rev 12:9",
+      "Rev 22:1-5"
+    ],
+    "people": ["adam", "eve", "cain", "abel", "paul", "jesus"],
     "places": ["eden"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "The Fall is the name many Christians give to the story in Genesis 3. The first man and woman, living in God's garden, eat from the one tree God told them to leave alone. Their eyes are opened, they hide from God, and they are sent out of Eden into a harder life that ends in death. Christians have read it as the moment sin and death entered the world. Jewish readers take the story seriously but do not draw the same conclusions."
+      ],
+      "words": [
+        "The phrase \"the fall of man\" is not in the Bible. Easton's Bible Dictionary suggested it probably comes from the Book of Wisdom, a Greek Jewish work from around the time of Jesus.[^wikipedia-fall-of-man]",
+        "The names in the story are wordplay. The Hebrew for \"the man\" is ha-adam, and the ground he is formed from is adamah. Adam names his wife Eve, Hebrew Chavah, \"because she would be the mother of all the living\" (Genesis 3:20).[^wikipedia-adam-and-eve]"
+      ],
+      "starts": [
+        "God places the man in the garden and gives one command: \"you must not eat from the tree of the knowledge of good and evil; for in the day that you eat of it, you will surely die\" (Genesis 2:17). The serpent, \"more crafty than any beast of the field,\" asks the woman, \"Did God really say...?\" and promises, \"you will be like God, knowing good and evil\" (Genesis 3:1, 5).",
+        "She eats, and gives some to her husband \"who was with her, and he ate it\" (Genesis 3:6). Their eyes are opened, they sew fig leaves together, and they hide. God calls, \"Where are you?\" (Genesis 3:9). The man blames the woman, and the woman blames the serpent."
+      ],
+      "grows": [
+        "The consequences follow: pain in childbirth, hard work from cursed ground, and a return to dust. \"For dust you are, and to dust you shall return\" (Genesis 3:19). God clothes them with garments of skin, then sends them out, with cherubim guarding the way to the tree of life (Genesis 3:21-24). The next chapter brings the first murder.",
+        "Amid the curses comes a line Christians call the first gospel: the woman's offspring \"will crush your head, and you will strike his heel\" (Genesis 3:15).[^wikipedia-fall-of-man] Paul makes Adam the pattern for Christ: \"just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous\" (Romans 5:19). \"For as in Adam all die, so in Christ all will be made alive\" (1 Corinthians 15:22)."
+      ],
+      "passages": [
+        "Genesis 2:15-17, the one command. Genesis 3, the serpent, the fruit and the garden closed. Genesis 4, Cain and Abel, the story's first sequel.",
+        "Romans 5:12-21, Adam and Christ. 1 Corinthians 15:21-22. Revelation 12:9, where \"that ancient serpent\" is called \"the devil and Satan.\" Revelation 22, where the tree of life appears again in the new city."
+      ],
+      "people": [
+        "Adam and Eve are the story's two people, and their sons Cain and Abel carry it on. The serpent is the third voice in the garden.",
+        "Paul is the New Testament writer who leans on the story most, setting Adam beside Jesus as two heads of humanity. Later Christian thinkers built on him, above all Augustine, the first to use the phrase original sin.[^wikipedia-original-sin]"
+      ],
+      "mix-ups": [
+        "Genesis never says the fruit was an apple.[^wikipedia-forbidden-fruit] Jewish teachers suggested a grape, wheat or a fig. One explanation for the apple is a Latin pun, since the words for evil and apple are nearly the same. Another study traces the apple to French art of the 1100s, and a woodcut in a 1550 printing of Luther's Bible helped spread it across Europe.[^wikipedia-forbidden-fruit]",
+        "Genesis does not say the serpent is Satan. Later Christian readers identified them, and Revelation calls Satan \"that ancient serpent,\" but Judaism does not hold the identification.[^wikipedia-adam-and-eve]",
+        "Judaism has no doctrine of original sin, and Orthodox Christians accept the Fall but reject inherited guilt.[^wikipedia-fall-of-man] Augustine's view also leaned on a Latin rendering of Romans 5:12, \"in him all sinned,\" where the Greek says \"because all sinned.\"[^wikipedia-original-sin]"
+      ],
+      "think": [
+        "The serpent's first move is a question: \"Did God really say...?\" Why might doubt be where the trouble starts?",
+        "After they eat, God's first word is \"Where are you?\" What does that question suggest about God?",
+        "Before sending them out, God makes them clothes. Why might the writer include that detail?"
+      ],
+      "related": [
+        "The Fall is where the theme of sin begins, and where death enters the story. Paul's answer runs through redemption, righteousness and resurrection. The lost garden comes back in the hope of a new creation, and Genesis 3:15 is often read as the first hint of the messiah."
+      ]
+    },
+    "hover": {
+      "words": "A later name, not in Genesis",
+      "starts": "With one tree and a question"
+    },
+    "stats": {
+      "mix-ups": [
+        {
+          "value": "1100s",
+          "label": "apple appears in French art, by one study",
+          "source": "wikipedia-forbidden-fruit"
+        }
+      ],
+      "grows": [
+        {
+          "value": "Year 8",
+          "label": "the year of the Fall, by the Book of Jubilees",
+          "source": "wikipedia-fall-of-man"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "What did the Fall do to the rest of us? Catholic teaching says all human history is marked by the first parents' fault. The Orthodox speak of ancestral sin, inheriting death but not guilt, citing Ezekiel 18:20. Judaism has no concept of original sin. The Quran tells the story too, and Muslim scholars debate whether Adam's sin was freely chosen.[^wikipedia-fall-of-man]"
+      },
+      "starts": {
+        "kind": "did-you-know",
+        "text": "Genesis never names the fruit. Right after eating, the man and woman sew fig leaves together, and that is why one Jewish teacher argued the forbidden fruit was a fig. Others suggested a grape or wheat.[^wikipedia-forbidden-fruit]"
+      }
+    }
+  }
 }

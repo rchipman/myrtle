@@ -7,17 +7,167 @@
     {
       "text": "Esau embraced Jacob and they wept.",
       "certainty": "scripture",
-      "refs": ["Gen 33:4"]
+      "refs": ["Gen 33:4"],
+      "section": "starts"
     },
     {
       "text": "Joseph reassured his brothers and spoke kindly to them.",
       "certainty": "scripture",
-      "refs": ["Gen 50:19-21"]
+      "refs": ["Gen 50:19-21"],
+      "section": "starts"
+    },
+    {
+      "text": "The LORD proclaimed himself to Moses as compassionate and gracious, forgiving iniquity, transgression and sin.",
+      "certainty": "scripture",
+      "refs": ["Exod 34:6-7"],
+      "section": "grows"
+    },
+    {
+      "text": "When David confessed his sin, Nathan told him the LORD had taken it away.",
+      "certainty": "scripture",
+      "refs": ["2Sam 12:13"],
+      "section": "grows"
+    },
+    {
+      "text": "Jeremiah's new covenant promise ends with God forgiving his people's iniquities and remembering their sins no more.",
+      "certainty": "scripture",
+      "refs": ["Jer 31:34"],
+      "section": "grows"
+    },
+    {
+      "text": "When Jesus told a paralyzed man his sins were forgiven, some scribes asked who can forgive sins but God alone.",
+      "certainty": "scripture",
+      "refs": ["Mark 2:5-7"],
+      "section": "grows"
+    },
+    {
+      "text": "Jesus told Peter to forgive his brother not just seven times but seventy-seven times.",
+      "certainty": "scripture",
+      "refs": ["Matt 18:21-22"],
+      "section": "grows"
+    },
+    {
+      "text": "Stephen prayed as he died that the Lord would not hold this sin against those who stoned him.",
+      "certainty": "scripture",
+      "refs": ["Acts 7:60"],
+      "section": "people"
+    },
+    {
+      "text": "In Jewish teaching, God forgives sins against God, but a wrongdoer must also seek forgiveness from the person they harmed.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-forgiveness", "wikipedia-yom-kippur"],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Gen 33:1-17", "Gen 45:1-15", "Gen 50:15-21"],
-    "people": ["jacob", "esau", "joseph", "judah"]
+    "passages": [
+      "Gen 33:1-17",
+      "Gen 45:1-15",
+      "Gen 50:15-21",
+      "Exod 34:6-7",
+      "Lev 16:29-30",
+      "Num 14:17-20",
+      "2Sam 12:1-13",
+      "Ps 32:1-5",
+      "Ps 51",
+      "Ps 103:8-12",
+      "Ps 130:3-4",
+      "Isa 43:25",
+      "Jer 31:34",
+      "Mark 2:1-12",
+      "Matt 6:9-15",
+      "Matt 18:21-35",
+      "Luke 7:36-50",
+      "Luke 15:11-32",
+      "Luke 23:34",
+      "Acts 7:60",
+      "Eph 4:32"
+    ],
+    "people": [
+      "jacob",
+      "esau",
+      "joseph",
+      "judah",
+      "moses",
+      "david",
+      "nathan",
+      "jeremiah",
+      "peter",
+      "stephen",
+      "jesus"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Forgiveness means letting go of a wrong instead of making the wrongdoer pay. In the Bible God is the great forgiver, \"compassionate and gracious ... forgiving iniquity, transgression, and sin\" (Exodus 34:6-7). People are called to forgive each other too. Genesis tells how brothers who wronged each other were brought back together. Jesus forgives sins, teaches his followers to pray \"forgive us our debts,\" and prays for the people who crucify him."
+      ],
+      "words": [
+        "The main Hebrew verb for forgive is salach, to pardon. It is used 47 times, and every time God is the one who forgives.[^biblehub-strongs-5545] Other words picture what forgiveness does. Sins are \"covered\" (Psalm 32:1), \"blotted out\" (Isaiah 43:25), or removed \"as far as the east is from the west\" (Psalm 103:12).",
+        "The Greek verb is aphiemi, which means to send away, release or let go, as well as to forgive.[^biblehub-strongs-863] To forgive is to release someone from a debt they cannot pay, which is why Jesus can teach his followers to pray, \"forgive us our debts\" (Matthew 6:12)."
+      ],
+      "starts": [
+        "Forgiveness starts in Genesis, in a family. Jacob cheated his brother Esau and fled for his life. Twenty years later he comes home afraid, but \"Esau, however, ran to him and embraced him, threw his arms around his neck, and kissed him. And they both wept\" (Genesis 33:4).",
+        "Joseph's brothers sold him into slavery. When he meets them again in Egypt, he tells them not to be angry with themselves, \"because it was to save lives that God sent me before you\" (Genesis 45:5). After their father dies, they beg him to forgive them, and Joseph says, \"what you intended against me for evil, God intended for good\" (Genesis 50:20)."
+      ],
+      "grows": [
+        "At Sinai, after Israel worships the golden calf, God shows himself to Moses as the one who forgives \"iniquity, transgression, and sin\" (Exodus 34:6-7). The law sets aside a Day of Atonement to cleanse the people \"from all your sins before the LORD\" (Leviticus 16:30). In the wilderness Moses pleads for the people, and the LORD answers, \"I have pardoned them as you requested\" (Numbers 14:20).",
+        "When the prophet Nathan confronts David, the king confesses, \"I have sinned against the LORD,\" and Nathan answers, \"The LORD has taken away your sin\" (2 Samuel 12:13). The psalms sing of it: \"with You there is forgiveness\" (Psalm 130:4). Jeremiah's new covenant ends with God's promise, \"I will forgive their iniquities and will remember their sins no more\" (Jeremiah 31:34).",
+        "Jesus forgives sins himself. When he tells a paralyzed man, \"Son, your sins are forgiven,\" some scribes ask, \"Who can forgive sins but God alone?\" (Mark 2:5-7). He teaches his followers to pray, \"forgive us our debts, as we also have forgiven our debtors\" (Matthew 6:12). When Peter asks if seven times is enough, Jesus says, \"not just seven times, but seventy-seven times!\" (Matthew 18:22).",
+        "On the cross, Luke records Jesus praying, \"Father, forgive them, for they do not know what they are doing\" (Luke 23:34). Stephen prays in the same spirit as he is stoned (Acts 7:60). The apostles preach forgiveness of sins in Jesus' name (Acts 2:38), and Paul writes, \"forgiving each other just as in Christ God forgave you\" (Ephesians 4:32)."
+      ],
+      "passages": [
+        "Genesis 33, Jacob and Esau. Genesis 45 and 50:15-21, Joseph and his brothers. Exodus 34:6-7, the God who forgives. Leviticus 16, the Day of Atonement. 2 Samuel 12 and Psalm 51, David's sin and confession. Psalms 32, 103 and 130. Jeremiah 31:34.",
+        "Mark 2:1-12, the paralyzed man. Matthew 6:9-15, the Lord's Prayer. Matthew 18:21-35, the unforgiving servant. Luke 7:36-50, the woman who loved much. Luke 15:11-32, the prodigal son. Luke 23:34, the prayer from the cross. Ephesians 4:32."
+      ],
+      "people": [
+        "Esau forgives the brother who cheated him. Joseph forgives the brothers who sold him. Judah, who first suggested selling Joseph (Genesis 37:26-27), later offers to stay as a slave in place of his youngest brother (Genesis 44:33). Moses pleads for his people's pardon. David is forgiven after Nathan confronts him about Bathsheba and Uriah.",
+        "Peter, who denied Jesus three times, is called again. Stephen forgives the men who stone him. Jesus forgives people all through the gospels, from the paralyzed man to a woman whose \"many sins have been forgiven, for she has loved much\" (Luke 7:47)."
+      ],
+      "mix-ups": [
+        "Forgiving is not pretending nothing happened. Jesus says, \"If your brother sins, rebuke him; and if he repents, forgive him\" (Luke 17:3). Joseph tests his brothers before he makes himself known. Forgiveness names the wrong, then lets go of the debt.",
+        "Jewish and Christian teaching differ on who can forgive what. In Judaism, God forgives sins against God, but a wrongdoer must also go to the person they hurt. That is why Jews ask others' forgiveness before Yom Kippur.[^wikipedia-forgiveness][^wikipedia-yom-kippur] In Christian teaching, God can forgive sins against other people too.[^wikipedia-forgiveness]"
+      ],
+      "think": [
+        "Joseph said, \"what you intended against me for evil, God intended for good.\" How might seeing a wrong that way make forgiving possible?",
+        "In the Lord's Prayer, asking God's forgiveness is tied to forgiving others. Why might the two belong together?",
+        "Is there a difference between forgiving someone and trusting them again? What does the story of Joseph and his brothers suggest?"
+      ],
+      "related": [
+        "Forgiveness is God's answer to sin, and it flows from his grace and loyal love. The new covenant promises it, redemption pays for it, and love passes it on to others. Faith receives it, and the Lord's Prayer makes forgiving others part of discipleship."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew salach, Greek aphiemi",
+      "starts": "Esau runs to embrace Jacob"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "47",
+          "label": "uses of salach, to forgive; God always forgives",
+          "source": "biblehub-strongs-5545"
+        }
+      ],
+      "grows": [
+        {
+          "value": "600,000×",
+          "label": "the forgiven debt over the unforgiven one",
+          "source": "wikipedia-parable-of-the-unforgiving-servant"
+        }
+      ]
+    },
+    "callouts": {
+      "grows": {
+        "kind": "in-dispute",
+        "text": "Did Jesus pray \"Father, forgive them\"? Some early manuscripts of Luke do not have these words. The standard Greek editions bracket the prayer as a later addition, and some think Stephen's prayer in Acts 7:60 prompted copyists to add it. Others argue that some scribes left it out on purpose.[^burk-father-forgive-them-2011]"
+      },
+      "passages": {
+        "kind": "look-closer",
+        "text": "In Matthew 18:23-35 a servant is forgiven ten thousand talents, then chokes a fellow servant over a hundred denarii. A denarius was a day's wage, and the first debt was about 600,000 times the second. The point of the story is how much has been forgiven.[^wikipedia-parable-of-the-unforgiving-servant]"
+      }
+    }
+  }
 }

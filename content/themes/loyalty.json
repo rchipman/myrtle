@@ -9,7 +9,8 @@
       "text": "The Hebrew word hesed stands behind “loving devotion” and “kindness” in Ruth 1:8, 2:20 and 3:10.",
       "certainty": "scripture",
       "refs": ["Ruth 1:8", "Ruth 2:20", "Ruth 3:10"],
-      "sources": ["sefaria-ruth-hebrew"]
+      "sources": ["sefaria-ruth-hebrew"],
+      "section": "words"
     },
     {
       "text": "Writers describe hesed in different ways: as kindness given freely beyond duty, or as loyal love within a covenant bond.",
@@ -26,12 +27,131 @@
           "text": "Others stress its link to covenant. The political theorist Daniel Elazar said it means something like “loving covenant obligation”.",
           "sources": ["wikipedia-chesed"]
         }
-      ]
+      ],
+      "section": "mix-ups"
+    },
+    {
+      "text": "Hesed occurs 248 times in the Hebrew Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-chesed"],
+      "section": "words"
+    },
+    {
+      "text": "Abraham's servant asks God to show kindness to his master, and blesses God for not withholding his kindness and faithfulness.",
+      "certainty": "scripture",
+      "refs": ["Gen 24:12", "Gen 24:27"],
+      "section": "starts"
+    },
+    {
+      "text": "At Sinai the LORD describes himself as abounding in loving devotion and faithfulness, maintaining loving devotion to a thousand generations.",
+      "certainty": "scripture",
+      "refs": ["Exod 34:6-7"],
+      "section": "grows"
+    },
+    {
+      "text": "Jonathan asks David to keep showing loving devotion to his household, and David later shows kindness to Jonathan's son Mephibosheth, giving him a place at his table.",
+      "certainty": "scripture",
+      "refs": ["1Sam 20:14-15", "2Sam 9:1-7"],
+      "section": "people"
+    },
+    {
+      "text": "Hosea says God desires mercy, not sacrifice, and Jesus quotes the line in Matthew.",
+      "certainty": "scripture",
+      "refs": ["Hos 6:6", "Matt 9:13"],
+      "section": "grows"
     }
   ],
   "tags": {
-    "passages": ["Ruth 1:8", "Ruth 1:16-17", "Ruth 2:20", "Ruth 3:10"],
-    "people": ["ruth", "boaz", "naomi"]
+    "passages": [
+      "Gen 24:12-27",
+      "Exod 34:6-7",
+      "Ruth 1:8",
+      "Ruth 1:16-17",
+      "Ruth 2:20",
+      "Ruth 3:10",
+      "1Sam 20:14-17",
+      "2Sam 9:1-7",
+      "Ps 136:1-26",
+      "Lam 3:22-23",
+      "Hos 6:6",
+      "Mic 6:8",
+      "Matt 9:13"
+    ],
+    "people": [
+      "ruth",
+      "boaz",
+      "naomi",
+      "abraham",
+      "jonathan",
+      "david",
+      "mephibosheth",
+      "rizpah",
+      "hosea"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Loyal love is faithfulness that keeps going when it costs something. It is the love of someone who stays, keeps their word, and does more than they have to. The Bible's word for it is hesed. It describes how God treats his people, and how people are meant to treat each other. The book of Ruth is built around it: a widow who will not leave her mother-in-law, and a farmer who goes beyond what the law asks."
+      ],
+      "words": [
+        "The Hebrew word is hesed (also spelled chesed). It appears 248 times in the Hebrew Bible, and no single English word catches it.[^wikipedia-chesed] The King James Version used \"mercy\" most often, then \"kindness\", \"lovingkindness\" and \"goodness\". Some newer translations say \"steadfast love\".[^wikipedia-chesed] The Berean Standard Bible often uses \"loving devotion\".",
+        "A person who lives out hesed is called a hasid, someone faithful who goes above and beyond. Several Jewish movements across history took that name, the Hasidim.[^wikipedia-chesed] When the Old Testament was put into Greek, hesed was usually turned into eleos, \"mercy\".[^wikipedia-chesed]"
+      ],
+      "starts": [
+        "An early picture of it comes in Genesis 24. Abraham sends his servant to find a wife for Isaac. At the well the servant prays, \"show kindness to my master Abraham\" (Genesis 24:12). When Rebekah appears, he blesses the LORD \"who has not withheld His kindness and faithfulness from my master\" (Genesis 24:27).",
+        "From the start, hesed is tied to keeping faith with someone. God's kindness to Abraham means looking after his family, even when Abraham is far away and old."
+      ],
+      "grows": [
+        "At Mount Sinai, God names himself with it. He passes in front of Moses and calls out that he is \"compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness, maintaining loving devotion to a thousand generations\" (Exodus 34:6-7). Israel's songs come back to it again and again. Every verse of Psalm 136 ends, \"His loving devotion endures forever.\"",
+        "People are meant to show it too. In Ruth, Naomi prays that the LORD will show her daughters-in-law \"loving devotion, as you have shown to your dead and to me\" (Ruth 1:8). Jonathan and David swear loyalty to each other's families (1 Samuel 20:14-15). The prophets ask for it above ritual: \"I desire mercy, not sacrifice\" (Hosea 6:6), and Micah says the LORD asks us \"to act justly, to love mercy, and to walk humbly with your God\" (Micah 6:8).",
+        "In the New Testament, Jesus quotes Hosea's line twice. He tells his critics, \"go and learn what this means: 'I desire mercy, not sacrifice'\" (Matthew 9:13, see also 12:7). In the ruins of Jerusalem, Lamentations still holds on: \"Because of the loving devotion of the LORD we are not consumed\" (Lamentations 3:22)."
+      ],
+      "passages": [
+        "Exodus 34:6-7, God's own description of himself. Ruth 1-4, the whole book. 1 Samuel 20 and 2 Samuel 9, Jonathan, David and Mephibosheth. Psalm 136, the great refrain. Lamentations 3:22-23, hope in ruins. Hosea 6:6 and Micah 6:8, what God wants most.",
+        "Ruth's promise to Naomi is the best-known picture of loyal love: \"For wherever you go, I will go, and wherever you live, I will live; your people will be my people, and your God will be my God\" (Ruth 1:16)."
+      ],
+      "people": [
+        "Ruth stays with Naomi when she could go home, and Boaz praises her: \"You have shown more kindness now than before\" (Ruth 3:10). Boaz goes beyond the law to protect her, and Naomi blesses the LORD, \"who has not withdrawn His kindness from the living or the dead\" (Ruth 2:20).",
+        "David keeps his oath to Jonathan after Jonathan dies. He asks, \"Is there anyone left from the house of Saul to whom I can show kindness for the sake of Jonathan?\" and gives Jonathan's son Mephibosheth a place at his table (2 Samuel 9:1, 9:7). Rizpah, who guards the bodies of her sons and their kin from the beginning of the harvest until the rain, is another quiet picture of loyalty (2 Samuel 21:10)."
+      ],
+      "mix-ups": [
+        "English readers often miss hesed, because translators use so many words for it. The same Hebrew word stands behind \"loving devotion\" in Ruth 1:8, \"kindness\" in Ruth 2:20 and \"mercy\" in Hosea 6:6. When you see any of these words in the Old Testament, it may be hesed.[^wikipedia-chesed]",
+        "Loyal love is not only a warm feeling. It is shown in what people do: staying, keeping promises, feeding, protecting. Writers disagree about whether it is a gift beyond any duty or the loyalty a covenant asks for, and the Bible may hold both.[^hartman-zion-hesed][^wikipedia-chesed]"
+      ],
+      "think": [
+        "Ruth had every reason to go home to Moab. What do you think made her stay?",
+        "Why might God describe himself with loyal love before anything else when he passes in front of Moses?",
+        "Who has shown you loyalty that went beyond what they had to do? What did it cost them?"
+      ],
+      "related": [
+        "Loyal love is what covenant asks for, so the two themes go together. It sits close to love, grace and faithfulness, and to forgiveness, since God's loyal love is why he forgives. In Ruth it leads straight to redemption, through Boaz the kinsman-redeemer."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew hesed, loyal love",
+      "starts": "Abraham's servant at the well"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "248",
+          "label": "times hesed appears in the Hebrew Bible",
+          "source": "wikipedia-chesed"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "Is hesed a gift or a duty? Noam Zion describes it as loyal love given freely, with no obligation or hope of return. Others tie it to covenant: the political theorist Daniel Elazar said it means something like \"loving covenant obligation\".[^hartman-zion-hesed][^wikipedia-chesed]"
+      },
+      "words": {
+        "kind": "did-you-know",
+        "text": "The English word \"lovingkindness\" comes from Miles Coverdale's Bible of 1535, where it was used to translate hesed. It is now thought old-fashioned, and some newer Bibles say \"steadfast love\" instead.[^wikipedia-chesed]"
+      }
+    }
+  }
 }

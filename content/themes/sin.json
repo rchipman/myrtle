@@ -7,16 +7,157 @@
     {
       "text": "Paul says that Jews and Greeks alike are all under sin.",
       "certainty": "scripture",
-      "refs": ["Rom 3:9"]
+      "refs": ["Rom 3:9"],
+      "section": "grows"
     },
     {
       "text": "Paul says the wages of sin is death, but the gift of God is eternal life.",
       "certainty": "scripture",
-      "refs": ["Rom 6:23"]
+      "refs": ["Rom 6:23"],
+      "section": "grows"
+    },
+    {
+      "text": "The word sin first appears in God's warning to Cain that sin is crouching at his door.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-christian-views-on-sin"],
+      "section": "starts"
+    },
+    {
+      "text": "The Hebrew word chet comes from archery and describes an arrow that misses its target.",
+      "certainty": "consensus",
+      "sources": ["mjl-jewish-view-of-sin"],
+      "section": "words"
+    },
+    {
+      "text": "After Nathan confronted him, David said he had sinned against the LORD, and Nathan said the LORD had taken away his sin.",
+      "certainty": "scripture",
+      "refs": ["2Sam 12:13"],
+      "section": "people"
+    },
+    {
+      "text": "Jewish teaching does not hold that people are born carrying their ancestors' sin.",
+      "certainty": "consensus",
+      "sources": ["mjl-jewish-view-of-sin", "wikipedia-original-sin"],
+      "section": "mix-ups"
+    },
+    {
+      "text": "Christian traditions differ on what humans inherit from Adam's sin.",
+      "certainty": "debated",
+      "sources": ["wikipedia-original-sin", "wikipedia-christian-views-on-sin"],
+      "positions": [
+        {
+          "label": "Inherited guilt and corruption",
+          "text": "Augustine, followed in different ways by Luther and Calvin, taught that Adam's descendants inherit his sin and a corrupted nature.",
+          "sources": ["wikipedia-original-sin"]
+        },
+        {
+          "label": "A wounded nature, not personal guilt",
+          "text": "The Catholic Catechism says original sin does not have the character of a personal fault in Adam's descendants.",
+          "sources": ["wikipedia-original-sin"]
+        },
+        {
+          "label": "Inherited mortality",
+          "text": "The Eastern churches speak of ancestral sin: humans share the death that followed Adam's sin, but not his guilt.",
+          "sources": [
+            "wikipedia-original-sin",
+            "wikipedia-christian-views-on-sin"
+          ]
+        }
+      ],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Rom 3:9", "Rom 5:12", "Rom 6:23"]
+    "passages": [
+      "Rom 3:9",
+      "Rom 5:12",
+      "Rom 6:23",
+      "Gen 3:1-24",
+      "Gen 4:6-7",
+      "Exod 34:6-7",
+      "Lev 16:1-34",
+      "2Sam 12:1-13",
+      "Ps 51:1-17",
+      "Isa 1:18",
+      "Ezek 18:20",
+      "Rom 7:15-25",
+      "1John 1:8-9"
+    ],
+    "people": [
+      "adam",
+      "eve",
+      "cain",
+      "achan",
+      "saul",
+      "david",
+      "bathsheba",
+      "nathan",
+      "paul",
+      "jesus"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Sin is going wrong, against God and against other people. The Bible tells it as more than breaking a rule: it is trust broken, a turning away that hurts the one who does it and those around them. From the garden onward, the story keeps returning to sin and what God does about it. The Law offers ways to make things right, the prophets call people back, and the New Testament says God deals with sin once and for all through Jesus."
+      ],
+      "words": [
+        "The most common Hebrew word is chet. It comes from archery: an arrow that goes astray and misses its target. To sin is to stray from what is good and straight.[^mjl-jewish-view-of-sin] The Bible has other words too. God forgives \"iniquity, transgression, and sin\" (Exodus 34:7), three words for going wrong in one breath.",
+        "The New Testament word is hamartia. One standard Greek dictionary defines it as a departure from human or divine standards of uprightness.[^wikipedia-christian-views-on-sin]"
+      ],
+      "starts": [
+        "Genesis 3 tells of the first wrong, when the man and woman eat from the tree God had forbidden, but the word sin itself does not appear there. It first comes up in the next chapter.[^wikipedia-christian-views-on-sin] God warns Cain before he kills his brother: \"sin is crouching at your door; it desires you, but you must master it\" (Genesis 4:7).",
+        "So from the start sin is pictured as something like a wild animal waiting to pounce, and also as something a person can and should resist."
+      ],
+      "grows": [
+        "The Law gives Israel ways to deal with sin: offerings to make things right, and once a year the Day of Atonement, when the high priest makes atonement for the whole people (Leviticus 16). Jewish tradition still keeps Yom Kippur as the holiest day of the year.[^mjl-jewish-view-of-sin] The prophets call people back again and again. \"Though your sins are like scarlet, they will be as white as snow\" (Isaiah 1:18). Ezekiel insists each person answers for their own wrongs (Ezekiel 18:20).",
+        "Paul gives sin its sharpest description. \"All have sinned and fall short of the glory of God\" (Romans 3:23), Jews and Greeks alike (Romans 3:9). \"Sin entered the world through one man, and death through sin\" (Romans 5:12). He feels its pull himself: \"I do not do the good I want to do\" (Romans 7:19). But \"the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord\" (Romans 6:23)."
+      ],
+      "passages": [
+        "Genesis 3, the first disobedience. Genesis 4:7, sin crouching at the door. Exodus 34:6-7, God forgiving iniquity, transgression and sin. Leviticus 16, the Day of Atonement. 2 Samuel 11-12 and Psalm 51, David's sin and his prayer for a clean heart.",
+        "Isaiah 1:18 and Ezekiel 18. Romans 1-8, Paul's long argument about sin, death and grace. 1 John 1:9, \"If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.\""
+      ],
+      "people": [
+        "Adam and Eve disobey in the garden, and their son Cain kills his brother Abel. Achan steals from the plunder of Jericho and brings disaster on Israel. Saul disobeys God's command and loses his kingdom.",
+        "David's story is the Bible's fullest picture of sin and forgiveness. He takes Bathsheba and has her husband killed. The prophet Nathan tells him a story and then says, \"You are that man!\" (2 Samuel 12:7). David answers, \"I have sinned against the LORD,\" and Nathan replies, \"The LORD has taken away your sin\" (2 Samuel 12:13). Psalm 51 is headed as David's prayer from that time."
+      ],
+      "mix-ups": [
+        "Original sin is a Christian idea, not a Jewish one. Jewish teaching holds that people are not born carrying the sin of their ancestors. Instead the rabbis speak of two inclinations in every person, the yetzer ha-tov toward good and the yetzer ha-ra toward evil, which must be channeled.[^mjl-jewish-view-of-sin] Augustine was the first writer to use the phrase original sin.[^wikipedia-original-sin]",
+        "The seven deadly sins are not a Bible list. Pride, envy, wrath, sloth, greed, gluttony and lust were grouped later in church tradition. They are called deadly because they lead on to other sins.[^wikipedia-christian-views-on-sin] Catholic teaching also separates mortal sins, grave and done with full knowledge and consent, from lesser venial sins.[^wikipedia-christian-views-on-sin]"
+      ],
+      "think": [
+        "God tells Cain that sin is crouching at his door but that he must master it. What helps a person master it?",
+        "David's sin hurt Bathsheba, Uriah and many others, yet in Psalm 51 he says, \"Against You, You only, have I sinned.\" What might he mean?",
+        "The Hebrew word for sin is about missing a target. How does that picture change the way you think about sin?"
+      ],
+      "related": [
+        "Sin begins in the theme of the Fall, and the rest of the story answers it. Forgiveness, repentance and atonement deal with it. Righteousness is its opposite, grace and redemption God's response, and resurrection the defeat of the death Paul says sin brings."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew chet, missing the mark",
+      "starts": "With Cain: sin at the door"
+    },
+    "stats": {
+      "mix-ups": [
+        {
+          "value": "7",
+          "label": "deadly sins, a later church list",
+          "source": "wikipedia-christian-views-on-sin"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "What do we inherit from Adam? Augustine taught that his descendants share his guilt and a corrupted nature, and Luther and Calvin followed him closely. The Catholic Catechism says original sin is not a personal fault in each of us. The Eastern churches speak of ancestral sin: we inherit death, not guilt. Judaism has no doctrine of original sin.[^wikipedia-original-sin]"
+      },
+      "words": {
+        "kind": "did-you-know",
+        "text": "The Hebrew word chet was an archer's word for an arrow that missed its target.[^mjl-jewish-view-of-sin] One rabbi suggested the forbidden fruit was wheat, and readers have noticed that the Hebrew for wheat, chitah, sounds like chet.[^wikipedia-forbidden-fruit]"
+      }
+    }
+  }
 }

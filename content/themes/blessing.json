@@ -2,22 +2,165 @@
   "kind": "theme",
   "id": "blessing",
   "name": "Blessing",
+  "aliases": ["blessings"],
   "summary": "In Genesis, the gift of God's favor, passed from God to people and from parent to child. Abraham is to be a blessing to all families of the earth.",
   "claims": [
     {
       "text": "God said that all the families of the earth would be blessed through Abram.",
       "certainty": "scripture",
-      "refs": ["Gen 12:3"]
+      "refs": ["Gen 12:3"],
+      "section": "grows"
     },
     {
       "text": "Jacob received his father's blessing by deceit.",
       "certainty": "scripture",
-      "refs": ["Gen 27:35-36"]
+      "refs": ["Gen 27:35-36"],
+      "section": "grows"
+    },
+    {
+      "text": "God blessed the sea creatures and birds, then the man and woman, telling them to be fruitful and multiply, and then blessed the seventh day.",
+      "certainty": "scripture",
+      "refs": ["Gen 1:22", "Gen 1:28", "Gen 2:3"],
+      "section": "starts"
+    },
+    {
+      "text": "God gave Aaron and his sons words for blessing the Israelites, beginning \"May the LORD bless you and keep you.\"",
+      "certainty": "scripture",
+      "refs": ["Num 6:22-27"],
+      "section": "grows"
+    },
+    {
+      "text": "Balak brought Balaam to curse Israel, but Balaam blessed them instead.",
+      "certainty": "scripture",
+      "refs": ["Num 23:11"],
+      "section": "people"
+    },
+    {
+      "text": "Paul writes that Christ redeemed his people so that the blessing promised to Abraham would come to the Gentiles.",
+      "certainty": "scripture",
+      "refs": ["Gal 3:14"],
+      "section": "grows"
+    },
+    {
+      "text": "Jesus lifted up his hands and blessed his disciples, and while he was blessing them he was carried up into heaven.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:50-51"],
+      "section": "grows"
+    },
+    {
+      "text": "In Jewish practice, a blessing acknowledges God as the source of all blessing.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-berakhah"],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Gen 1:28", "Gen 12:1-3", "Gen 27:1-45", "Gen 48:14-19"],
-    "people": ["abraham", "jacob", "esau"]
+    "passages": [
+      "Gen 1:22-28",
+      "Gen 2:3",
+      "Gen 12:1-3",
+      "Gen 14:18-20",
+      "Gen 27:1-45",
+      "Gen 32:24-30",
+      "Gen 48:14-19",
+      "Gen 49:28",
+      "Num 6:22-27",
+      "Num 23:7-12",
+      "Deut 30:15-20",
+      "1Chr 4:10",
+      "Ps 103:1-5",
+      "Matt 5:3-12",
+      "Luke 6:20-28",
+      "Luke 24:50-51",
+      "Gal 3:6-14",
+      "Eph 1:3"
+    ],
+    "people": [
+      "abraham",
+      "melchizedek",
+      "isaac",
+      "jacob",
+      "esau",
+      "joseph",
+      "aaron",
+      "balaam",
+      "balak",
+      "moses",
+      "jabez",
+      "jesus"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "A blessing is God's favor given to someone: life, children, land, peace and God's own presence. The first blessing in the Bible comes during creation. God then promises to bless Abraham so that all the families of the earth will be blessed through him. Fathers pass blessings to their children, priests bless the people in God's name, and people bless God in return. Jesus blesses children and his friends, and calls the poor and the grieving blessed."
+      ],
+      "words": [
+        "The Hebrew verb for bless is barak, used about 330 times in the Hebrew Bible. Strong's lexicon traces it to a root meaning to kneel.[^biblehub-strongs-1288] The noun is berakhah, a blessing.[^wikipedia-berakhah] God blesses people, and people also bless God, which means to praise him: \"Bless the LORD, O my soul\" (Psalm 103:1).",
+        "The New Testament uses two Greek words. Eulogeo means to bless or praise, and literally to speak well of someone.[^biblehub-strongs-2127] Makarios means blessed, happy or fortunate. It is the word Jesus repeats in the Beatitudes: \"Blessed are the poor in spirit\" (Matthew 5:3).[^biblehub-strongs-3107]"
+      ],
+      "starts": [
+        "Blessing starts at creation. On the fifth day God blessed the sea creatures and the birds and said, \"Be fruitful and multiply\" (Genesis 1:22). On the sixth day he blessed the man and the woman with the same words and gave them the earth to care for (Genesis 1:28). Then he blessed the seventh day and set it apart (Genesis 2:3).",
+        "In these first chapters, blessing means life that grows and spreads. After the flood, God blessed Noah and his sons with the same charge: \"Be fruitful and multiply and fill the earth\" (Genesis 9:1)."
+      ],
+      "grows": [
+        "With Abraham, blessing becomes a mission. God tells him, \"I will bless you ... so that you will be a blessing,\" and \"all the families of the earth will be blessed through you\" (Genesis 12:2-3).[^wikipedia-blessing] Soon after, Melchizedek, priest of God Most High, blesses Abram (Genesis 14:19).",
+        "In Genesis a father's blessing is worth fighting for. Jacob tricks his blind father Isaac into blessing him instead of Esau, and Isaac cannot take it back. Esau weeps, \"Do you have only one blessing, my father?\" (Genesis 27:38). Years later Jacob wrestles through the night and will not let go \"unless you bless me\" (Genesis 32:26). Near his death he blesses Joseph's two sons and then each of his own twelve sons (Genesis 48-49).",
+        "At Sinai, God gives Aaron and his sons words to bless Israel: \"May the LORD bless you and keep you\" (Numbers 6:24).[^wikipedia-priestly-blessing] When King Balak hires Balaam to curse Israel, Balaam can only bless them (Numbers 23:11). Before Israel enters the land, Moses sets before them \"blessing and cursing\" and urges them to choose life (Deuteronomy 30:19).",
+        "In the New Testament, Paul writes that the blessing promised to Abraham comes \"to the Gentiles in Christ Jesus\" (Galatians 3:14). Jesus takes children in his arms and blesses them (Mark 10:16). He tells his followers to \"bless those who curse you\" (Luke 6:28). His last act with his disciples in Luke is to lift his hands and bless them (Luke 24:50-51)."
+      ],
+      "passages": [
+        "Genesis 1:22-28 and 2:3, the first blessings. Genesis 12:1-3, the call of Abraham. Genesis 27, Isaac's blessing taken by Jacob. Genesis 48-49, Jacob blesses his family. Numbers 6:22-27, the priestly blessing. Numbers 22-24, Balaam. Deuteronomy 28 and 30, blessing and curse.",
+        "Matthew 5:3-12 and Luke 6:20-26, the Beatitudes. Galatians 3:6-14, Abraham's blessing for the nations. Ephesians 1:3, where God \"has blessed us in Christ with every spiritual blessing in the heavenly realms.\""
+      ],
+      "people": [
+        "Abraham receives the great promise of blessing, and Melchizedek blesses him. Isaac blesses Jacob, though he meant the blessing for Esau. Jacob, renamed Israel, blesses Joseph's sons and his own. Aaron and the priests bless the people in God's name. Balaam is the prophet hired to curse who blesses instead, and Moses blesses the tribes before his death (Deuteronomy 33:1).",
+        "Jabez is remembered for one prayer: \"If only You would bless me and enlarge my territory!\" And God granted it (1 Chronicles 4:10). Jesus himself blesses, from the children in Mark to his last moments with his friends in Luke."
+      ],
+      "mix-ups": [
+        "Blessing is not the same as luck or wealth. In Luke, Jesus calls the poor, the hungry and the grieving blessed, and adds, \"But woe to you who are rich\" (Luke 6:20-24). Makarios describes being under God's favor more than having an easy life.[^biblehub-strongs-3107]",
+        "A blessing is not a magic spell. Isaac cannot undo his words to Jacob (Genesis 27:33), but the Bible keeps pointing past the one who speaks. After the priests bless the people, God says, \"I will bless them\" (Numbers 6:27). Jewish blessings still begin \"Blessed are You, Lord our God,\" and their purpose is to name God as the source of every blessing.[^wikipedia-berakhah]"
+      ],
+      "think": [
+        "God blesses Abraham \"so that you will be a blessing.\" What would it look like for a blessing to pass through you to someone else?",
+        "Esau asks, \"Do you have only one blessing, my father?\" Why do you think a parent's blessing mattered so much to him?",
+        "Jesus calls the poor and the grieving blessed. How does that change what you think a blessed life looks like?"
+      ],
+      "related": [
+        "Blessing begins in creation, and God's covenant with Abraham is a promise of blessing, so it sits close to covenant and promise. Paul reads Abraham's blessing through faith, and its reach to every family on earth ties into the themes of the nations and of Jews and Gentiles. Its opposite, the curse, comes into the story with the fall."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew barak, Greek eulogeo",
+      "starts": "At creation, on living things"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "330",
+          "label": "uses of barak, to bless, in the Hebrew Bible",
+          "source": "biblehub-strongs-1288"
+        }
+      ],
+      "mix-ups": [
+        {
+          "value": "100",
+          "label": "blessings a day, as Rabbi Meir taught",
+          "source": "wikipedia-berakhah"
+        }
+      ]
+    },
+    "callouts": {
+      "passages": {
+        "kind": "did-you-know",
+        "text": "The oldest Bible text ever found is the priestly blessing. It is written on two tiny silver scrolls, once worn as amulets, found in graves at Ketef Hinnom in Jerusalem and dated to the First Temple period.[^wikipedia-priestly-blessing]"
+      },
+      "grows": {
+        "kind": "look-closer",
+        "text": "Count the blessings in Genesis 12:2-3. Some form of the word bless comes five times in two verses. Abraham's blessing was never meant to stop with him. It is meant to pass through him to \"all the families of the earth.\"[^wikipedia-blessing]"
+      }
+    }
+  }
 }

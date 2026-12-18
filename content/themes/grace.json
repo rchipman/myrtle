@@ -7,16 +7,138 @@
     {
       "text": "Paul says people are justified freely by God's grace through the redemption in Christ Jesus.",
       "certainty": "scripture",
-      "refs": ["Rom 3:24"]
+      "refs": ["Rom 3:24"],
+      "section": "grows"
     },
     {
       "text": "Paul says that where sin increased, grace increased all the more.",
       "certainty": "scripture",
-      "refs": ["Rom 5:20-21"]
+      "refs": ["Rom 5:20-21"],
+      "section": "grows"
+    },
+    {
+      "text": "Noah found favor in the eyes of the LORD.",
+      "certainty": "scripture",
+      "refs": ["Gen 6:8"],
+      "section": "starts"
+    },
+    {
+      "text": "On Sinai the LORD proclaimed himself compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness.",
+      "certainty": "scripture",
+      "refs": ["Exod 34:6-7"],
+      "section": "starts"
+    },
+    {
+      "text": "Ephesians says believers are saved by grace through faith, as the gift of God and not by works.",
+      "certainty": "scripture",
+      "refs": ["Eph 2:8-9"],
+      "section": "passages"
+    },
+    {
+      "text": "The Council of Carthage condemned Pelagianism in 418, after Augustine had opposed Pelagius's teaching on grace and free will.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pelagianism"],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Rom 3:24", "Rom 5:20-21", "Rom 11:6"]
+    "passages": [
+      "Gen 6:8",
+      "Exod 34:6-7",
+      "Num 6:24-26",
+      "Jonah 4:2",
+      "Luke 15:11-32",
+      "John 1:14-17",
+      "Rom 3:24",
+      "Rom 5:20-21",
+      "Rom 6:1-2",
+      "Rom 11:6",
+      "1Cor 15:10",
+      "2Cor 12:9",
+      "Eph 2:8-9"
+    ],
+    "people": [
+      "noah",
+      "moses",
+      "jonah",
+      "ruth",
+      "boaz",
+      "zacchaeus",
+      "paul",
+      "jesus"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Grace is God's kindness given freely to people who have not earned it. In the Old Testament, God calls himself \"gracious,\" and people \"find favor\" in his eyes. In the New Testament, grace becomes one of Paul's great words: God puts people right with himself as a gift, through Jesus, not as a wage for good behavior. Christians have argued for centuries about how grace works, but they agree that it starts with God."
+      ],
+      "words": [
+        "The main Hebrew word is chen, favor or charm. The King James Version translates it \"grace\" 38 times and \"favour\" 26 times.[^wikipedia-divine-grace] A close cousin is chesed, the loyal, loving kindness God shows his people.[^wikipedia-chesed]",
+        "The New Testament word is charis. In ordinary Greek it meant something that brings delight or good fortune.[^wikipedia-grace-in-christianity] The old Greek translation of the Hebrew Bible already used charis for chen in the story of Noah.[^wikipedia-grace-in-christianity] The word for spiritual gifts, charismata, grows from the same root.[^wikipedia-divine-grace]"
+      ],
+      "starts": [
+        "Grace first shows up in the story of the flood. The world had gone wrong, but \"Noah, however, found favor in the eyes of the LORD\" (Genesis 6:8). That word favor is chen, the Hebrew word for grace, and the King James Version reads, \"Noah found grace.\"[^wikipedia-grace-in-christianity]",
+        "At Mount Sinai, right after Israel had worshiped the golden calf, God passed in front of Moses and named himself: \"The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness\" (Exodus 34:6). Jewish tradition reads these verses as the Thirteen Attributes of Mercy.[^wikipedia-thirteen-attributes-of-mercy]"
+      ],
+      "grows": [
+        "That picture of God echoes through the Old Testament. The priests' blessing asks that the LORD \"be gracious to you\" (Numbers 6:25). Jonah even complains about it when God spares Nineveh: \"I knew that You are a gracious and compassionate God, slow to anger, abounding in loving devotion\" (Jonah 4:2).",
+        "John's Gospel says the Word came \"full of grace and truth,\" and \"the law was given through Moses; grace and truth came through Jesus Christ\" (John 1:14, 17). Paul makes grace the center of his message. People \"are justified freely by His grace\" (Romans 3:24), and \"where sin increased, grace increased all the more\" (Romans 5:20). If it is by grace, he says, \"it is no longer by works\" (Romans 11:6).",
+        "Grace is also strength for everyday life. Paul says, \"by the grace of God I am what I am\" (1 Corinthians 15:10). When he begs to be rid of a weakness, he hears, \"My grace is sufficient for you, for My power is perfected in weakness\" (2 Corinthians 12:9)."
+      ],
+      "passages": [
+        "Genesis 6:8, Noah finds favor. Exodus 34:6-7, the LORD gracious and compassionate. Jonah 4:2, the prophet who knew God was gracious. John 1:14-17, full of grace and truth. Romans 3:21-26 and 5:15-21, justified freely by grace. Ephesians 2:8-9: \"For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God.\"",
+        "Jesus' parables show grace without using the word. In the story of the lost son, the father sees his son coming home \"and was filled with compassion. He ran to his son, embraced him, and kissed him\" (Luke 15:20). The son had rehearsed a speech, but the father welcomes him before he can earn anything."
+      ],
+      "people": [
+        "Noah is the first person said to find favor with God, and Moses hears God name himself gracious on Sinai. Jonah knew God was gracious and wished he were less so when that grace reached Nineveh. Ruth, a foreigner gleaning in Boaz's field, asks him, \"Why have I found such favor in your eyes?\" (Ruth 2:10).",
+        "Paul is grace's great witness. He had persecuted the church, and he says his whole life since was the grace of God (1 Corinthians 15:10). Zacchaeus, the tax collector, shows grace finding someone first: Jesus invites himself to his house, and only then does Zacchaeus promise to repay those he cheated (Luke 19:1-10)."
+      ],
+      "mix-ups": [
+        "Grace does not mean that what people do no longer matters. Paul raises the question himself: \"Shall we continue in sin so that grace may increase? Certainly not!\" (Romans 6:1-2).",
+        "Christians disagree about how grace and human choice fit together. In the early 400s Pelagius taught that people can keep God's commands by their own free will. Augustine called him \"the enemy of the grace of God,\" and a council at Carthage condemned his views in 418.[^wikipedia-pelagianism] Later, Calvinists taught that God's grace cannot be resisted by those he has chosen, John Wesley spoke of grace that goes before every person, and Orthodox Christians stress working together with grace.[^wikipedia-grace-in-christianity]",
+        "Grace is not only a Christian idea. Judaism speaks of God's grace and mercy too, and its prayers turn to them especially on Rosh Hashanah and Yom Kippur.[^wikipedia-divine-grace]"
+      ],
+      "think": [
+        "Jonah was angry that God was gracious to his enemies. Why might grace be hard to accept when it goes to someone else?",
+        "Paul says grace grew where sin grew. Does that make sin less serious, or grace more amazing?",
+        "In the story of the lost son, the father runs to meet him before he says a word. What does that tell you about how grace works?"
+      ],
+      "related": [
+        "Grace sits close to forgiveness and redemption, because it is how God deals with sin. Paul sets grace against works of the law, so law is both its partner and its contrast. Faith is how grace is received (Ephesians 2:8). The loyal love called chesed, under the theme of loyalty, is grace's Old Testament cousin, and covenant is the setting where both are given."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew chen, Greek charis",
+      "starts": "Noah found favor with God"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "38",
+          "label": "times the KJV renders chen as \"grace\"",
+          "source": "wikipedia-divine-grace"
+        }
+      ],
+      "mix-ups": [
+        {
+          "value": "418",
+          "label": "council at Carthage condemns Pelagianism",
+          "source": "wikipedia-pelagianism"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "Is a person saved by grace alone, or by grace that works through good deeds? Catholics and Protestants fought over this for centuries. In 1999 Catholic and Lutheran leaders signed a Joint Declaration that says, \"We confess together that all persons depend completely on the saving grace of God for their salvation.\"[^wikipedia-grace-in-christianity]"
+      },
+      "people": {
+        "kind": "did-you-know",
+        "text": "The hymn \"Amazing Grace\" was written by John Newton, who had worked in the Atlantic slave trade. In March 1748 a storm nearly sank his ship and he cried out for mercy. He became a clergyman and later an abolitionist, and the hymn was first printed in 1779.[^wikipedia-amazing-grace]"
+      }
+    }
+  }
 }

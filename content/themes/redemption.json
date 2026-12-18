@@ -8,22 +8,133 @@
     {
       "text": "Leviticus said a poor man's nearest relative could redeem property he had been forced to sell.",
       "certainty": "scripture",
-      "refs": ["Lev 25:25"]
+      "refs": ["Lev 25:25"],
+      "section": "starts"
     },
     {
       "text": "In Ruth, Boaz redeemed the land that had belonged to Elimelech, Chilion and Mahlon, and took Ruth as his wife so that her husband's name would not disappear.",
       "certainty": "scripture",
-      "refs": ["Ruth 4:9-10"]
+      "refs": ["Ruth 4:9-10"],
+      "section": "people"
     },
     {
       "text": "Later biblical writers describe God as Israel's redeemer.",
       "certainty": "scripture",
-      "refs": ["Exod 6:6", "Isa 41:14"]
+      "refs": ["Exod 6:6", "Isa 41:14"],
+      "section": "grows"
+    },
+    {
+      "text": "In Hebrew the go'el is the next of kin, who could redeem land, buy back a relative sold into slavery, and avenge a relative's blood.",
+      "certainty": "consensus",
+      "sources": ["je-goel"],
+      "section": "words"
+    },
+    {
+      "text": "Job says he knows that his Redeemer lives.",
+      "certainty": "scripture",
+      "refs": ["Job 19:25"],
+      "section": "passages"
+    },
+    {
+      "text": "Jesus says the Son of Man came to give his life as a ransom for many.",
+      "certainty": "scripture",
+      "refs": ["Mark 10:45"],
+      "section": "grows"
+    },
+    {
+      "text": "Origen's idea that the ransom was paid to Satan is rejected by most evangelical Protestant theologians.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-redemption-theology"],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Ruth 3:9-13", "Ruth 4:1-10", "Lev 25:25"],
-    "people": ["boaz", "ruth", "naomi"]
+    "passages": [
+      "Exod 6:6",
+      "Lev 25:23-55",
+      "Ruth 3:9-13",
+      "Ruth 4:1-10",
+      "Job 19:25-27",
+      "Isa 43:1",
+      "Mark 10:45",
+      "Gal 4:4-5",
+      "Eph 1:7",
+      "1Pet 1:18-19"
+    ],
+    "people": [
+      "boaz",
+      "ruth",
+      "naomi",
+      "elimelech",
+      "moses",
+      "job",
+      "jeremiah",
+      "jesus"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "To redeem something is to buy it back. In ancient Israel, when a family fell on hard times and had to sell its land, or even sell a member into slavery, a close relative was expected to step in and buy them back. The Bible takes that family duty and uses it as a picture of God. He rescues Israel from Egypt, and the prophets call him Israel's Redeemer. The New Testament uses the same language for what Jesus does."
+      ],
+      "words": [
+        "The Hebrew go'el means the next of kin, and so a redeemer.[^je-goel] The go'el had several jobs. He bought back family land a relative had been forced to sell, bought back a relative sold to a foreigner, and in early times avenged a relative who had been killed. That is why the same word also gives \"the avenger of blood\" (Numbers 35:19).[^je-goel]",
+        "The noun geulah covers a wide range: release of land, freedom from slavery, rescue from trouble and rescue from death.[^wikipedia-redemption-theology] In the Greek of the New Testament the usual word is apolutrosis, a release. The Latin redemptio, which gives us the English word, means buying back.[^wikipedia-redemption-theology]"
+      ],
+      "starts": [
+        "Redemption starts as family law. The land belonged to God, and each family held its share. \"If your brother becomes impoverished and sells some of his property, his nearest of kin may come and redeem what his brother has sold\" (Leviticus 25:25).[^je-goel] The nearest relative came first: a brother, then an uncle or a cousin (Leviticus 25:49).[^je-goel]",
+        "The same chapter lets a relative buy back a man who had sold himself to a foreigner, and sets the year of Jubilee, when land and people went free anyway.[^je-goel] Redemption was a way of keeping families whole and keeping the land in the family that had it from the start."
+      ],
+      "grows": [
+        "In Exodus God takes the role of the next of kin. \"I will redeem you with an outstretched arm and with mighty acts of judgment\" (Exodus 6:6). Israel's rescue from Egypt becomes the great act of redemption, and Moses' song after the sea says the same (Exodus 15:13).[^je-goel]",
+        "The prophet of Isaiah 40-55 returns to it again and again, calling the LORD Israel's Redeemer (Isaiah 41:14, 43:14, 44:6, 44:24).[^je-goel] \"Do not fear, for I have redeemed you; I have called you by your name; you are Mine!\" (Isaiah 43:1). In later Jewish writing, the word was used almost only in this sense, for God's rescue.[^je-goel]",
+        "In the New Testament, Jesus says he came \"to give His life as a ransom for many\" (Mark 10:45). Paul writes that God sent his Son \"to redeem those under the law\" (Galatians 4:5). Leon Morris argued that Paul uses the word mainly for the saving meaning of Jesus' death.[^wikipedia-redemption-theology] Peter says believers were redeemed \"with the precious blood of Christ, a lamb without blemish or spot\" (1 Peter 1:19)."
+      ],
+      "passages": [
+        "Leviticus 25, the law of redeeming land and people, and the Jubilee. Exodus 6:6, God's promise to redeem Israel from Egypt. Ruth 3-4, Boaz as kinsman-redeemer. Jeremiah 32:6-15, Jeremiah buys his cousin's field. Isaiah 43:1, \"I have redeemed you.\"",
+        "Job 19:25, \"But I know that my Redeemer lives, and in the end He will stand upon the earth.\" The Hebrew there is go'el.[^je-goel] In the New Testament: Mark 10:45, Galatians 4:4-5, Ephesians 1:7 and 1 Peter 1:18-19."
+      ],
+      "people": [
+        "The book of Ruth is the Bible's fullest picture of a go'el at work. Naomi has lost her husband Elimelech and her sons, and Boaz is \"one of our kinsman-redeemers\" (Ruth 2:20). On the threshing floor Ruth asks him to act as one (Ruth 3:9). A closer relative steps back, and at the town gate Boaz buys Elimelech's land and marries Ruth, so that her dead husband's name lives on (Ruth 4:9-10).[^je-goel]",
+        "Jeremiah buys his cousin Hanamel's field while Babylon besieges Jerusalem, a sign that land will be bought again in Judah (Jeremiah 32).[^je-goel] Job, in his suffering, reaches for the same word for God."
+      ],
+      "mix-ups": [
+        "Redemption is not only a spiritual idea. In the Old Testament it is mostly about land, debts, slaves and families, and in Jewish law it stays a legal act for people, property and things set apart for God.[^wikipedia-redemption-theology] Jewish sources generally treat God's redemption as something that happens in history, not only inside a person.[^wikipedia-redemption-theology]",
+        "If Jesus' life was a ransom, who was paid? The early writer Origen suggested the ransom was paid to Satan. Most evangelical Protestant theologians reject that idea.[^wikipedia-redemption-theology]"
+      ],
+      "think": [
+        "A go'el acts because he is family. What does it say about God that the Bible gives him a family duty?",
+        "The closer relative in Ruth 4 steps back because it would cost him. What does redemption cost the one who does it?",
+        "What in your own life feels like it needs buying back?"
+      ],
+      "related": [
+        "Redemption sits close to covenant, since a redeemer acts out of family loyalty, and to the Jubilee, when land and people were set free. In Ruth it ties into loyal kindness, chesed. In the New Testament it overlaps with forgiveness, grace and atonement, and it answers the theme of sin, the slavery redemption frees people from."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew go'el, the next of kin",
+      "starts": "With land sold in hard times"
+    },
+    "stats": {
+      "mix-ups": [
+        {
+          "value": "12th",
+          "label": "of Maimonides' 13 principles: redemption",
+          "source": "wikipedia-redemption-theology"
+        }
+      ]
+    },
+    "callouts": {
+      "people": {
+        "kind": "look-closer",
+        "text": "Boaz was not Naomi's nearest relative. Another man had the first right to redeem Elimelech's land, but when he heard that Ruth came with it, he said, \"I cannot redeem it myself, or I would jeopardize my own inheritance\" (Ruth 4:6). Boaz took on what the nearer man would not.[^je-goel]"
+      },
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "How does Jesus' death redeem? Christians agree it frees people from slavery to sin and death, but read the picture differently. Some stress a price paid; others stress the release itself. Origen's idea of a ransom paid to Satan is rejected by most evangelical Protestants today.[^wikipedia-redemption-theology]"
+      }
+    }
+  }
 }

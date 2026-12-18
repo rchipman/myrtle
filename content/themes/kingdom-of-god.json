@@ -8,7 +8,8 @@
     {
       "text": "Mark's Jesus proclaims that the time is fulfilled and the kingdom of God is near.",
       "certainty": "scripture",
-      "refs": ["Mark 1:14-15"]
+      "refs": ["Mark 1:14-15"],
+      "section": "grows"
     },
     {
       "text": "Christian traditions describe the kingdom's relation to the church and to the future in different ways.",
@@ -43,11 +44,126 @@
           "text": "Protestant views vary, from equating the kingdom with the church to seeing it as a future event. The Westminster Confession, for example, calls the visible church “the kingdom of the Lord Jesus Christ”.",
           "sources": ["wcf-ch-25", "wikipedia-kingdom-of-god-christianity"]
         }
-      ]
+      ],
+      "section": "mix-ups"
+    },
+    {
+      "text": "The phrase kingdom of heaven appears 32 times in Matthew and nowhere else in the New Testament.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kingdom-of-god-christianity"],
+      "section": "words"
+    },
+    {
+      "text": "Daniel foresees that the God of heaven will set up a kingdom that will never be destroyed.",
+      "certainty": "scripture",
+      "refs": ["Dan 2:44"],
+      "section": "grows"
+    },
+    {
+      "text": "Jesus taught his disciples to pray for God's kingdom to come and his will to be done on earth as in heaven.",
+      "certainty": "scripture",
+      "refs": ["Matt 6:10"],
+      "section": "grows"
     }
   ],
   "tags": {
-    "passages": ["Mark 1:14-15", "Mark 4:26-32"]
+    "passages": [
+      "Exod 15:18",
+      "Exod 19:6",
+      "1Sam 8:7",
+      "1Chr 29:11",
+      "Ps 145:13",
+      "Isa 52:7",
+      "Dan 2:44",
+      "Dan 7:13-14",
+      "Mark 1:14-15",
+      "Mark 4:26-32",
+      "Matt 6:10",
+      "Luke 11:20",
+      "Luke 17:20-21",
+      "John 18:36",
+      "Rom 14:17",
+      "Rev 11:15"
+    ],
+    "people": [
+      "moses",
+      "david",
+      "daniel",
+      "john-the-baptist",
+      "jesus",
+      "nicodemus",
+      "paul"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "The kingdom of God means God ruling as king. It is the main subject of Jesus' preaching: in Mark his first words are \"The time is fulfilled, and the kingdom of God is near.\" Jesus describes it in parables, shows it in healings, and teaches his followers to pray for it to come. Christians believe it is present already in some way and still to come in full, and they differ on the balance."
+      ],
+      "words": [
+        "The Greek phrase is basileia tou theou, and basileia means kingdom. The word kingdom appears 162 times in the New Testament, mostly in the phrases \"kingdom of God\" and \"kingdom of heaven,\" and mostly in Matthew, Mark and Luke.[^wikipedia-kingdom-of-god-christianity]",
+        "Only Matthew says \"kingdom of heaven,\" 32 times. Scholars generally agree that Jesus himself said \"kingdom of God.\" A common explanation is that Matthew, writing for Jewish readers, used \"heaven\" to avoid naming God too often.[^wikipedia-kingdom-of-god-christianity] Both phrases mean the same thing."
+      ],
+      "starts": [
+        "The exact phrase \"kingdom of God\" never appears in the Old Testament, but the idea is there from early on.[^wikipedia-kingdom-of-god-christianity] After crossing the Red Sea, Moses and Israel sing, \"The LORD will reign forever and ever!\" (Exodus 15:18). At Sinai, God calls Israel to be \"a kingdom of priests and a holy nation\" (Exodus 19:6).",
+        "When Israel later asked for a human king, God told Samuel, \"they have rejected Me as their king\" (1 Samuel 8:7). From the start, God was meant to be Israel's true king."
+      ],
+      "grows": [
+        "David's kingdom was meant to show God's rule. At its height David prays, \"Yours, O LORD, is the kingdom\" (1 Chronicles 29:11). The psalms sing that God's \"kingdom is an everlasting kingdom\" (Psalm 145:13), and a group of psalms, such as 93 and 96 to 99, celebrate that the LORD is king.[^wikipedia-kingdom-of-god-christianity]",
+        "When Israel's own kingdom fell, the hope moved forward. Daniel foresees that \"the God of heaven will set up a kingdom that will never be destroyed\" (Daniel 2:44), and in a vision one \"like the Son of Man\" is given a kingdom that \"will never be destroyed\" (Daniel 7:13-14). Isaiah pictures a messenger bringing good news to Zion: \"Your God reigns!\" (Isaiah 52:7).",
+        "Jesus announces that this kingdom is near (Mark 1:15). If he drives out demons \"by the finger of God, then the kingdom of God has come upon you\" (Luke 11:20). He teaches his disciples to pray, \"Your kingdom come, Your will be done, on earth as it is in heaven\" (Matthew 6:10). Acts ends with Paul in Rome, boldly proclaiming \"the kingdom of God\" (Acts 28:31)."
+      ],
+      "passages": [
+        "Exodus 15:18, the LORD will reign. Daniel 2 and 7, a kingdom that will never be destroyed. Mark 1:14-15, the kingdom is near. Matthew 6:10, your kingdom come. Romans 14:17: \"the kingdom of God is not a matter of eating and drinking, but of righteousness, peace, and joy in the Holy Spirit.\" Revelation 11:15, the kingdom of the world becomes the kingdom of our Lord.",
+        "Many of Jesus' parables are about the kingdom. In Mark 4 it is like seed that grows while the farmer sleeps, and like a mustard seed, \"the smallest of all seeds,\" which grows into \"the largest of all garden plants\" (Mark 4:26-32). The picture is of something that starts small and hidden and becomes great."
+      ],
+      "people": [
+        "Jesus is the kingdom's herald and, in the gospels, its king. John the Baptist prepared for him, preaching, \"Repent, for the kingdom of heaven is near\" (Matthew 3:2). Jesus told Nicodemus that \"no one can see the kingdom of God unless he is born again\" (John 3:3).",
+        "In the Old Testament, Moses sang of the LORD's reign, David prayed \"Yours, O LORD, is the kingdom,\" and Daniel saw God's kingdom outlast every empire. In the New, Paul kept preaching the kingdom to the end of Acts. A thief dying beside Jesus asked, \"Jesus, remember me when You come into Your kingdom!\" (Luke 23:42)."
+      ],
+      "mix-ups": [
+        "The kingdom of God is not simply heaven after death. Jesus' prayer asks for God's will to be done \"on earth as it is in heaven\" (Matthew 6:10). Nor is it a country with borders: Jesus told Pilate, \"My kingdom is not of this world\" (John 18:36).",
+        "Translations differ on Luke 17:21. The King James Version says \"the kingdom of God is within you,\" while the Berean Standard Bible has \"the kingdom of God is in your midst.\" The Greek can be read either way, so one points to the heart and the other to Jesus standing among them.",
+        "When does the kingdom come? Scholars give three main answers. One says it is wholly future. Another, realized eschatology, says it arrived in Jesus' ministry. A third, inaugurated eschatology, says it has begun but is not yet complete, \"already and not yet.\"[^wikipedia-kingdom-of-god-christianity] Geerhardus Vos developed that third view, and George Eldon Ladd made it popular.[^wikipedia-inaugurated-eschatology]"
+      ],
+      "think": [
+        "Jesus compared the kingdom to a tiny mustard seed. Where might you see something small and hidden that is growing into something great?",
+        "What would it look like for God's will to be done \"on earth as it is in heaven\" where you live?",
+        "Jesus said the kingdom belongs to little children (Mark 10:14). What do children have that grown-ups might need?"
+      ],
+      "related": [
+        "The kingdom is bound up with the messiah, the king God promised from David's line, and with covenant. It is the great object of hope, and its full coming is tied to resurrection. Jesus' call to follow him into the kingdom is the theme of discipleship, and its welcome to outsiders links to the nations and to grace."
+      ]
+    },
+    "hover": {
+      "words": "Greek basileia, kingdom or reign",
+      "starts": "\"The LORD will reign forever\""
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "162",
+          "label": "uses of \"kingdom\" in the New Testament",
+          "source": "wikipedia-kingdom-of-god-christianity"
+        },
+        {
+          "value": "32",
+          "label": "times Matthew says \"kingdom of heaven\"",
+          "source": "wikipedia-kingdom-of-god-christianity"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "Is the church the kingdom? The Catholic Catechism calls the Church on earth \"the seed and the beginning\" of the kingdom. An Orthodox Church in America text calls the Church the kingdom of God on earth. Protestant views range from equating the kingdom with the church to seeing it as mainly future.[^ccc-kingdom-and-return][^oca-kingdom-of-god][^wikipedia-kingdom-of-god-christianity]"
+      },
+      "grows": {
+        "kind": "did-you-know",
+        "text": "The theologian Oscar Cullmann explained the \"already and not yet\" with the end of World War II. Jesus' death and resurrection were like D-Day, when the war was decided; his return will be like V-Day, when the victory is complete.[^wikipedia-inaugurated-eschatology]"
+      }
+    }
+  }
 }

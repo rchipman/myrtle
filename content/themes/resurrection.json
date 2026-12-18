@@ -8,17 +8,160 @@
     {
       "text": "Mark reports that a young man at the empty tomb said Jesus had risen.",
       "certainty": "scripture",
-      "refs": ["Mark 16:6"]
+      "refs": ["Mark 16:6"],
+      "section": "passages"
     },
     {
       "text": "Mark's Jesus predicts three times that he will rise after three days.",
       "certainty": "scripture",
-      "refs": ["Mark 8:31", "Mark 9:31", "Mark 10:34"]
+      "refs": ["Mark 8:31", "Mark 9:31", "Mark 10:34"],
+      "section": "grows"
+    },
+    {
+      "text": "Daniel says many who sleep in the dust of the earth will awake, some to everlasting life and others to everlasting contempt.",
+      "certainty": "scripture",
+      "refs": ["Dan 12:2"],
+      "section": "starts"
+    },
+    {
+      "text": "Acts says the Sadducees denied the resurrection, while the Pharisees accepted it.",
+      "certainty": "scripture",
+      "refs": ["Acts 23:8"],
+      "section": "grows"
+    },
+    {
+      "text": "Paul passes on a list of people to whom the risen Christ appeared, ending with himself.",
+      "certainty": "scripture",
+      "refs": ["1Cor 15:3-8"],
+      "section": "grows"
+    },
+    {
+      "text": "The creed in 1 Corinthians 15:3-5 is widely held to be older than Paul's letter.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-resurrection-of-jesus"],
+      "section": "grows"
+    },
+    {
+      "text": "Whether the resurrection can be judged as a historical event, and what happened, is argued among scholars.",
+      "certainty": "debated",
+      "sources": ["wikipedia-resurrection-of-jesus"],
+      "positions": [
+        {
+          "label": "Real empty tomb and appearances",
+          "text": "N. T. Wright argues at length for the empty tomb and the appearances; Raymond Brown judged the evidence for a bodily resurrection strong.",
+          "sources": ["wikipedia-resurrection-of-jesus"]
+        },
+        {
+          "label": "Faith rose from visions",
+          "text": "Bart Ehrman argues that an empty tomb would not have produced faith, and that belief came from experiences of seeing Jesus.",
+          "sources": ["wikipedia-resurrection-of-jesus"]
+        },
+        {
+          "label": "Beyond history",
+          "text": "Many historical Jesus scholars leave the resurrection aside as a matter of faith.",
+          "sources": ["wikipedia-resurrection-of-jesus"]
+        }
+      ],
+      "section": "mix-ups"
     }
   ],
   "tags": {
-    "passages": ["Mark 16:1-8"],
-    "people": ["jesus", "mary-magdalene"]
+    "passages": [
+      "Mark 16:1-8",
+      "1Kgs 17:17-24",
+      "Isa 26:19",
+      "Ezek 37:1-14",
+      "Dan 12:2",
+      "John 11:1-44",
+      "Matt 28:1-10",
+      "Luke 24:1-49",
+      "John 20:1-29",
+      "1Cor 15:1-58"
+    ],
+    "people": [
+      "jesus",
+      "mary-magdalene",
+      "elijah",
+      "elisha",
+      "ezekiel",
+      "daniel",
+      "lazarus",
+      "martha",
+      "peter",
+      "thomas",
+      "paul"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "Resurrection means rising from the dead to life. The Hebrew Bible has a few stories of people brought back to life, and later prophets speak of the dead rising. By the time of Jesus, many Jews expected God to raise the dead at the end of the age. The New Testament makes a bolder claim: God has already raised Jesus, the first of many. Christians have told this as the center of their faith ever since."
+      ],
+      "words": [
+        "The Greek word is anastasis, a standing up again. The phrase \"resurrection of the dead\" is anastasis nekron, the standing up again of the dead.[^wikipedia-resurrection-of-the-dead] The Gospels also use a plain verb for being raised or getting up, the same word used for waking from sleep.",
+        "Later Jewish teaching speaks of techiyat ha-metim, the giving of life to the dead.[^wikipedia-resurrection-of-the-dead] The Bible often calls death a kind of sleep, so rising is like waking: \"many who sleep in the dust of the earth will awake\" (Daniel 12:2)."
+      ],
+      "starts": [
+        "The first stories are of single people brought back. Elijah prays over a widow's son, \"and the child's life returned to him, and he lived\" (1 Kings 17:22). Elisha raises the Shunammite woman's son, and a dead man thrown into Elisha's tomb stands up when he touches the prophet's bones (2 Kings 4:32-37, 13:21).[^wikipedia-resurrection-of-the-dead]",
+        "Then the prophets widen the hope. \"Your dead will live; their bodies will rise\" (Isaiah 26:19). Ezekiel sees a valley of dry bones come to life, a picture of Israel restored (Ezekiel 37).[^wikipedia-ezekiel-37] Daniel speaks most plainly of the dead waking, \"some to everlasting life, but others to shame and everlasting contempt\" (Daniel 12:2). Many scholars think a clear belief in a personal afterlife came late in Israel's history.[^wikipedia-resurrection-of-the-dead]"
+      ],
+      "grows": [
+        "Between the Testaments the hope grows. In 2 Maccabees, Jewish martyrs die trusting that God will give their bodies back.[^wikipedia-resurrection-of-the-dead] By Jesus' day Jews disagreed. \"The Sadducees say that there is neither a resurrection nor angels nor spirits, but the Pharisees acknowledge them all\" (Acts 23:8).[^wikipedia-resurrection-of-the-dead] In Mark, Jesus says three times that he will be killed and rise after three days (Mark 8:31, 9:31, 10:34).",
+        "Paul passes on what he calls a teaching \"of first importance\": that Christ died, was buried, was raised on the third day, and appeared to Peter, the Twelve, more than five hundred at once, James, all the apostles, and last to Paul himself (1 Corinthians 15:3-8). This creed is widely held to be older than the letter, perhaps formed within a few years of Jesus' death.[^wikipedia-resurrection-of-jesus]",
+        "For Paul, Jesus' rising is the start of something larger. He is \"the firstfruits of those who have fallen asleep\" (1 Corinthians 15:20). \"For as in Adam all die, so in Christ all will be made alive\" (1 Corinthians 15:22). The Nicene Creed carries the hope on: \"We look for the resurrection of the dead, and the life of the world to come.\"[^wikipedia-resurrection-of-the-dead]"
+      ],
+      "passages": [
+        "1 Kings 17:17-24, Elijah and the widow's son. Isaiah 26:19. Ezekiel 37, the dry bones. Daniel 12:2. John 11, the raising of Lazarus, where Jesus says, \"I am the resurrection and the life.\"",
+        "The Easter accounts: Matthew 28, Mark 16:1-8, Luke 24 and John 20-21. None of them describes the moment of rising itself, only the empty tomb and what came after.[^wikipedia-resurrection-of-jesus] Then 1 Corinthians 15, Paul's long chapter on the resurrection of Jesus and of the dead."
+      ],
+      "people": [
+        "Mary Magdalene is among the women who find the tomb empty in every Gospel. In Mark a young man tells the women, \"He has risen! He is not here!\" (Mark 16:6). Peter is named first in Paul's list of witnesses. Thomas doubts until he sees, then says, \"My Lord and my God!\" (John 20:28).",
+        "Before Easter, Lazarus is called out of his tomb, still wrapped in linen (John 11:43-44), and his sister Martha hears Jesus say he is the resurrection. Elijah and Elisha raise children in the Old Testament, and Ezekiel and Daniel give the hope its strongest words. Paul, who had seen the risen Jesus last of all, becomes its great explainer."
+      ],
+      "mix-ups": [
+        "Resurrection is not the same as the soul living on after death. In the Bible it means life given back to a body. Jesus in Luke says, \"a spirit does not have flesh and bones, as you see I have\" (Luke 24:39). Paul says the raised body is changed: \"It is sown a natural body; it is raised a spiritual body\" (1 Corinthians 15:44). Readers discuss what a spiritual body is.",
+        "Mark's Gospel in the oldest manuscripts ends at 16:8, with the women running from the tomb afraid and saying nothing. The appearances in verses 9-20 were added later.[^wikipedia-mark-16] So Mark tells of the empty tomb and the promise of Galilee, but no meeting with the risen Jesus."
+      ],
+      "think": [
+        "Why might it matter to the Gospel writers that Jesus could be touched and could eat, and was not a ghost?",
+        "Paul says that if Christ has not been raised, \"our preaching is worthless, and so is your faith\" (1 Corinthians 15:14). Why would he stake so much on it?",
+        "Mark ends with frightened women saying nothing. Why might a writer end a story that way?"
+      ],
+      "related": [
+        "Resurrection is the turn at the heart of salvation, and the hope that answers sin and death. It links to the new creation, where death is no more, and to the theme of hope. Easter, the Christian feast of the resurrection, grew out of Passover. The hope of the dead rising also ties into the kingdom of God and judgment."
+      ]
+    },
+    "hover": {
+      "words": "Greek anastasis, standing up again",
+      "starts": "With Elijah and a widow's son"
+    },
+    "stats": {
+      "grows": [
+        {
+          "value": "40",
+          "label": "days of appearances, by Acts",
+          "source": "wikipedia-resurrection-of-jesus"
+        }
+      ],
+      "words": [
+        {
+          "value": "13th",
+          "label": "of Maimonides' principles: the dead will live",
+          "source": "wikipedia-resurrection-of-the-dead"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "Can a historian say what happened at Easter? Scholars differ. N. T. Wright argues strongly for a real empty tomb and appearances. Bart Ehrman argues that an empty tomb alone would not create faith, and that belief came from people seeing Jesus. Many historical Jesus scholars leave the question to faith.[^wikipedia-resurrection-of-jesus]"
+      },
+      "grows": {
+        "kind": "look-closer",
+        "text": "Paul says Christ was raised \"on the third day according to the Scriptures.\" Many readers hear an echo of Hosea 6:2: \"on the third day He will raise us up, that we may live in His presence.\"[^wikipedia-resurrection-of-jesus]"
+      }
+    }
+  }
 }

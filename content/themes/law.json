@@ -7,16 +7,170 @@
     {
       "text": "Paul says love is the fulfillment of the law.",
       "certainty": "scripture",
-      "refs": ["Rom 13:8-10"]
+      "refs": ["Rom 13:8-10"],
+      "section": "grows"
     },
     {
       "text": "Paul says Christ is the end of the law, to bring righteousness to everyone who believes.",
       "certainty": "scripture",
-      "refs": ["Rom 10:4"]
+      "refs": ["Rom 10:4"],
+      "section": "grows"
+    },
+    {
+      "text": "The Ten Commandments open with God naming himself as the one who brought Israel out of slavery in Egypt.",
+      "certainty": "scripture",
+      "refs": ["Exod 20:2"],
+      "section": "starts"
+    },
+    {
+      "text": "Jesus said he came not to abolish the Law or the Prophets but to fulfill them.",
+      "certainty": "scripture",
+      "refs": ["Matt 5:17"],
+      "section": "grows"
+    },
+    {
+      "text": "Rabbinic tradition counts 613 commandments in the Torah, 248 positive and 365 negative, a number first recorded from Rabbi Simlai.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-613-commandments"],
+      "section": "grows"
+    },
+    {
+      "text": "Christians disagree about which parts of the law of Moses still apply.",
+      "certainty": "debated",
+      "sources": ["wikipedia-law-of-moses"],
+      "section": "mix-ups",
+      "positions": [
+        {
+          "label": "Moral law only",
+          "text": "Some Christians hold that only the moral law still applies, not the ceremonial law.",
+          "sources": ["wikipedia-law-of-moses"]
+        },
+        {
+          "label": "Fulfilled, not ended",
+          "text": "Orthodox Christians regard the law as still in effect, but transformed and fulfilled.",
+          "sources": ["wikipedia-law-of-moses"]
+        },
+        {
+          "label": "None applies",
+          "text": "Others hold that none of the law of Moses applies to Christians.",
+          "sources": ["wikipedia-law-of-moses"]
+        },
+        {
+          "label": "Dual covenant",
+          "text": "Dual-covenant theologians hold that the law remains valid for Jews.",
+          "sources": ["wikipedia-law-of-moses"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Rom 3:20", "Rom 7:7-12", "Rom 13:8-10"]
+    "passages": [
+      "Gen 26:5",
+      "Exod 20:1-17",
+      "Lev 19:18",
+      "Deut 4:8",
+      "Deut 6:4-9",
+      "Deut 30:11-14",
+      "Ps 1:2",
+      "Ps 19:7",
+      "Ps 119:97",
+      "2Kgs 22:8-13",
+      "Neh 8:1-8",
+      "Jer 31:33",
+      "Matt 5:17-18",
+      "Rom 3:20",
+      "Rom 7:7-12",
+      "Rom 10:4",
+      "Rom 13:8-10",
+      "Gal 3:24",
+      "Gal 5:14"
+    ],
+    "people": [
+      "moses",
+      "josiah",
+      "ezra",
+      "nehemiah",
+      "jesus",
+      "stephen",
+      "paul"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "theme",
+    "sections": {
+      "short": [
+        "The law in the Bible is God's instruction to Israel, given through Moses at Mount Sinai and written in the first five books. It covers worship, food, justice, family, and how to treat neighbors and strangers. Israel's poets called it a delight. Jesus said he came to fulfill it. Paul wrestled with what it means for those who follow Christ, and concluded that love fulfills it."
+      ],
+      "words": [
+        "The Hebrew word is torah. It comes from a root meaning to guide or teach, so it means teaching or instruction, and \"law\" is often called a poor translation.[^wikipedia-torah] The Greek translators of the Hebrew Bible chose nomos, and from then on Greek and Latin Bibles called the five books of Moses \"the Law.\"[^wikipedia-torah]",
+        "The phrase \"the law of Moses\" appears 15 times in the Hebrew Bible and seven times in the New Testament.[^wikipedia-law-of-moses] Today Torah can mean the five books, all their commandments, the whole Hebrew Bible, or Jewish teaching handed down by word of mouth as well.[^wikipedia-law-of-moses]"
+      ],
+      "starts": [
+        "The law starts with a rescue. The Ten Commandments open, \"I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery\" (Exodus 20:2). God frees Israel first, and then shows them how to live as his free people.",
+        "Genesis already says that Abraham \"kept My charge, My commandments, My statutes, and My laws\" (Genesis 26:5), long before Sinai. And the law was meant to be within reach: \"the word is very near you; it is in your mouth and in your heart\" (Deuteronomy 30:14)."
+      ],
+      "grows": [
+        "Moses calls the law a gift no other nation has: \"what nation is great enough to have righteous statutes and ordinances like this entire law?\" (Deuteronomy 4:8). The psalms delight in it: \"The Law of the LORD is perfect, reviving the soul\" (Psalm 19:7), and \"Oh, how I love Your law!\" (Psalm 119:97).",
+        "Israel often forgot it. In King Josiah's day the priest Hilkiah found \"the Book of the Law\" in the temple, and Josiah led a renewal (2 Kings 22-23). After the exile, Ezra read the law aloud while the Levites explained it, \"so that the people could understand\" (Nehemiah 8:8). Jeremiah looked ahead to a day when God would \"inscribe it on their hearts\" (Jeremiah 31:33).",
+        "Jewish teachers went on to study the law closely. They counted 613 commandments in it, 248 positive and 365 negative. The number is first recorded from Rabbi Simlai in the 200s AD, and the medieval scholar Maimonides wrote the most famous list.[^wikipedia-613-commandments]",
+        "Jesus said, \"Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them\" (Matthew 5:17). Paul says the law is \"holy, righteous, and good\" (Romans 7:12), yet it \"merely brings awareness of sin\" (Romans 3:20) and cannot put anyone right with God. He calls Christ \"the end of the law\" (Romans 10:4) and love \"the fulfillment of the law\" (Romans 13:10)."
+      ],
+      "passages": [
+        "Exodus 20, the Ten Commandments. Deuteronomy 6:4-9, the Shema. Leviticus 19, love your neighbor. Psalm 1, 19 and 119, delight in the law. Nehemiah 8, Ezra reads the law. Jeremiah 31:31-34, the law on hearts. Matthew 5:17-48, Jesus and the law. Romans 7, the law and sin. Galatians 3:24, the law as \"our guardian to lead us to Christ.\"",
+        "Paul sums the whole law in one line, quoting Leviticus: \"The entire law is fulfilled in a single decree: 'Love your neighbor as yourself'\" (Galatians 5:14). He says the same in Romans 13:8-10."
+      ],
+      "people": [
+        "Moses is the lawgiver, the go-between at Sinai. Josiah renewed the covenant when the lost book of the law was found. Ezra the scribe and Nehemiah the governor gathered the people to hear it read and explained (Nehemiah 8).",
+        "Jesus taught the law with his own authority, and named loving God and neighbor as its greatest commands. Stephen was killed after false witnesses said he never stopped speaking \"against this holy place and against the law\" (Acts 6:13).[^wikipedia-law-of-moses] Paul, trained in the law, spent much of Romans and Galatians working out what it means after Christ."
+      ],
+      "mix-ups": [
+        "Torah is not only rules. Its word means teaching, and the five books hold stories, from creation to the death of Moses, as well as commands.[^wikipedia-torah] It is also wrong to picture the Judaism of Paul's day as a religion of earning salvation; E. P. Sanders argued in 1977 that it was not.[^wikipedia-new-perspective-on-paul]",
+        "Christians disagree about which parts of the law still apply. Some hold that only the moral law still binds, and not the rules for worship and sacrifice. Others say none of it applies. Orthodox Christians say it is still in force but fulfilled and changed. Dual-covenant theologians say it remains valid for Jews.[^wikipedia-law-of-moses]"
+      ],
+      "think": [
+        "The Ten Commandments begin with a rescue before any rule. Why might the order matter?",
+        "The psalmist says, \"Oh, how I love Your law!\" Have you ever thought of rules as something to love?",
+        "Paul says love fulfills the whole law. Can you think of a commandment that love would keep without being told?"
+      ],
+      "related": [
+        "The law is the heart of the covenant at Sinai. Paul sets it beside grace and faith, and says it shows what sin is. Love is its fulfillment, and righteousness is what it points toward. Whether Gentile believers had to keep it is the great question in the theme of Jews and Gentiles."
+      ]
+    },
+    "hover": {
+      "words": "Hebrew torah, teaching",
+      "starts": "Given after the rescue"
+    },
+    "stats": {
+      "grows": [
+        {
+          "value": "613",
+          "label": "commandments, by the rabbis' count",
+          "source": "wikipedia-613-commandments"
+        },
+        {
+          "value": "248 + 365",
+          "label": "positive and negative commands",
+          "source": "wikipedia-613-commandments"
+        }
+      ],
+      "words": [
+        {
+          "value": "15",
+          "label": "times \"law of Moses\" is in the Hebrew Bible",
+          "source": "wikipedia-law-of-moses"
+        }
+      ]
+    },
+    "callouts": {
+      "mix-ups": {
+        "kind": "in-dispute",
+        "text": "What does Paul mean when he calls Christ \"the end of the law\" (Romans 10:4)? The Greek word telos can mean end or goal. Thomas Schreiner notes that reading it as the law's end, now set aside, has been strong in Lutheran circles. John Chrysostom read it as the goal the law was always heading for.[^schreiner-romans-10-4][^chrysostom-romans-17]"
+      },
+      "grows": {
+        "kind": "did-you-know",
+        "text": "Tradition links the 365 negative commandments to the days of the solar year and the 248 positive ones to the parts of the human body. Not every rabbi accepted the count: Abraham ibn Ezra wrote that there is no end to the number of commandments.[^wikipedia-613-commandments]"
+      }
+    }
+  }
 }
