@@ -6,10 +6,10 @@
   "forms": ["Feast of Booths", "booths", "Sukkot", "Feast of Tabernacles"],
   "summary": "A week-long autumn harvest festival when Israel lived in shelters made of branches, to remember the years in the wilderness.",
   "body": [
-    "The Law told Israel to live in booths for seven days each autumn, so later generations would know God made them live in booths after Egypt (Leviticus 23:42-43). In Nehemiah 8 the people read this, gathered branches and built booths on roofs and in courtyards.",
+    "The Law told Israel to live in booths for seven days each autumn, so later generations would know God made them live in booths after Egypt (Leviticus 23:42-43). It was also the autumn harvest festival, called the Feast of Ingathering in Exodus 23:16. In Nehemiah 8 the people read this, gathered branches and built booths on roofs and in courtyards.",
     "In Hebrew the festival is Sukkot. Jews still keep it each fall, building a sukkah, a small hut with a roof of branches, and eating meals in it. Some Christians call it the Feast of Tabernacles."
   ],
-  "refs": ["Lev 23:39-43", "Neh 8:14-17"],
+  "refs": ["Lev 23:39-43", "Neh 8:14-17", "Exod 23:16"],
   "claims": [
     {
       "text": "The Israelites were to dwell in booths for seven days, so their descendants would know God made them live in booths when he brought them out of Egypt.",
@@ -20,7 +20,18 @@
       "text": "Sukkot is a Jewish autumn festival in which people build and eat in a temporary booth called a sukkah, recalling the wilderness years.",
       "certainty": "consensus",
       "sources": ["wikipedia-sukkot"]
+    },
+    {
+      "text": "Sukkot began as an agricultural festival, the Feast of Ingathering, at the end of the harvest; scholars see its link to the wilderness booths as a later, historical meaning, which Leviticus 23:43 states.",
+      "certainty": "consensus",
+      "sources": ["rrf2-je-sukkot", "rrf2-encyc-booths"]
+    },
+    {
+      "text": "After the exile the people gathered branches and made booths on their roofs and in their courts, as Nehemiah 8 describes.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:14-17"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

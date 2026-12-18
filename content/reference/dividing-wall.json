@@ -5,8 +5,8 @@
   "forms": ["dividing wall of hostility", "middle wall"],
   "summary": "A barrier that splits people into two groups. In the Jerusalem temple, a low stone wall kept Gentiles out of the inner courts.",
   "body": [
-    "Herod's temple had a wide outer court where anyone could come. A low stone barrier set off the inner courts, and signs in Greek and Latin warned foreigners that if they went past it, they had only themselves to blame for their death.",
-    "Ephesians says Christ “has torn down the dividing wall of hostility” between Jews and Gentiles (Ephesians 2:14). Many readers hear an echo of that temple barrier, though the letter itself speaks mostly of the law as the thing that divided them."
+    "Herod's temple had a wide outer court where anyone could come. A stone barrier set off the inner courts, and notices in Greek and Latin warned foreigners that if they went past it, they had only themselves to blame for their death.",
+    "Ephesians says Christ “has torn down the dividing wall of hostility” between Jews and Gentiles (Ephesians 2:14). Many readers hear an echo of that temple barrier, though the letter itself goes on to name the law as the thing that divided them (Ephesians 2:15)."
   ],
   "refs": ["Eph 2:14-16", "Acts 21:28-29"],
   "claims": [
@@ -16,10 +16,16 @@
       "refs": ["Eph 2:14"]
     },
     {
-      "text": "Warning stones found in Jerusalem forbade foreigners to pass the barrier around the temple's inner courts, on pain of death.",
+      "text": "Two warning stones found in Jerusalem forbade foreigners to pass the barrier around the temple's inner courts, on pain of death, and Josephus describes such notices in Greek and Latin. Scholars debate whether “foreigner” meant all Gentiles.",
       "certainty": "consensus",
       "sources": ["wikipedia-temple-warning-inscription"]
+    },
+    {
+      "text": "One old reference work takes the “middle wall” in Ephesians 2:14 as this temple barrier, which separated the Court of the Gentiles from the inner courts.",
+      "certainty": "consensus",
+      "sources": ["rrf2-isbe-middle-wall"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

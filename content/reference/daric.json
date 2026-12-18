@@ -4,11 +4,11 @@
   "placeholder": "artifact-coins",
   "term": "daric",
   "forms": ["darics"],
-  "summary": "A Persian gold coin of about 8.4 grams (0.3 oz), worth twenty silver coins, first struck by King Darius I.",
+  "summary": "A Persian gold coin of about 8.4 grams (0.3 oz), worth twenty silver coins, introduced by King Darius I.",
   "body": [
-    "The daric was the gold coin of the Persian empire. Darius I brought it in before about 500 BC, and only the king could strike gold ones. It weighed about 8.4 grams, under a third of an ounce, and was almost pure gold. It showed the king running or kneeling with a bow.",
-    "When the exiles came home, the families gave 61,000 darics of gold toward rebuilding the temple (Ezra 2:69). Ezra later carried twenty gold bowls worth 1,000 darics (Ezra 8:27). That first gift is about 500 kg of gold, over half a ton.",
-    "Greeks thought the name came from Darius. Some scholars link it instead to an Old Persian word for gold. The Spartan king Agesilaus joked about the archer on the coin: he said thousands of Persian archers had driven him out of Asia, meaning the gold Persia paid his enemies."
+    "The daric was the gold coin of the Persian empire. Darius I, who ruled 521–486 BC, brought it in, and minting was a royal privilege. It weighed about 8.4 grams, under a third of an ounce, and was almost pure gold. It showed the king, or a warrior, with a bow.",
+    "When the exiles came home, the families gave 61,000 darics of gold toward rebuilding the temple (Ezra 2:69). Ezra later weighed out twenty gold bowls worth 1,000 darics (Ezra 8:27). That first gift is about 500 kg of gold, over half a ton.",
+    "Greeks thought the name came from Darius. Some scholars link it instead to an Old Persian word for gold. The Spartan king Agesilaus is said to have joked about the archer on the coin, saying thousands of archers had driven him out of Asia."
   ],
   "modern": {
     "quantity": "weight",
@@ -29,7 +29,7 @@
       "refs": ["Ezra 8:27"]
     },
     {
-      "text": "The daric was an Achaemenid gold coin of about 8.4 grams and 95.83% gold, worth twenty silver coins. Darius I introduced it, and it shows the king with a bow.",
+      "text": "The daric was an Achaemenid gold coin of about 8.4 grams and 95.8% gold, worth twenty silver coins. Darius I introduced it, minting was a royal privilege, and it shows the king or a warrior with a bow.",
       "certainty": "consensus",
       "sources": ["wikipedia-daric", "wikipedia-darius-the-great"]
     },
@@ -49,7 +49,18 @@
           "sources": ["wikipedia-daric"]
         }
       ]
+    },
+    {
+      "text": "The daric circulated among the Jews after their return from Babylon under Persian rule, and modern Bibles use “daric” where older ones read “dram” in Ezra 2:69 and 8:27.",
+      "certainty": "consensus",
+      "sources": ["rrf2-easton-daric"]
+    },
+    {
+      "text": "When the Spartan king Agesilaus II was recalled from Asia Minor, he is said to have remarked that thousands of archers had driven him out, a reference to the coin's image.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-daric"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

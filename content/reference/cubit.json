@@ -6,7 +6,7 @@
   "summary": "Elbow to fingertip. About 45 cm (18 in) for the common cubit, up to 52 cm for the long one. We assume 45 cm.",
   "body": [
     "A cubit was the length of a forearm, from the elbow to the tip of the middle finger. It was the everyday measure for buildings and boats. Genesis gives the ark as 300 cubits long, 50 wide and 30 high.",
-    "Two cubits were in use. The common (short) cubit was about 45 cm, or 18 inches. The long, or royal, cubit added a handbreadth (Ezekiel 43:13) and came to about 52 cm, or 20.5 inches. The Bible rarely says which one it means. We assume the common cubit, 45 cm, and show the range.",
+    "Two cubits were in use. The common (short) cubit was about 45 cm, or 18 inches. The long, or royal, cubit added a handbreadth (Ezekiel 40:5; 43:13) and came to about 52 cm, or 20.5 inches. The Bible rarely says which one it means. We assume the common cubit, 45 cm, and show the range.",
     "At 45 cm, the ark's measurements come to about 135 m long, 22.5 m wide and 13.5 m high. With the long cubit the length grows to about 157 m. These figures only translate the units. Readers take the story itself in different ways."
   ],
   "modern": {
@@ -15,7 +15,7 @@
     "max": 0.525,
     "assumed": 0.45
   },
-  "refs": ["Gen 6:15-16", "Gen 7:20", "Ezek 43:13"],
+  "refs": ["Gen 6:15-16", "Gen 7:20", "Ezek 40:5", "Ezek 43:13"],
   "claims": [
     {
       "text": "Genesis gives the ark's size in cubits: 300 long, 50 wide and 30 high.",
@@ -28,10 +28,11 @@
       "sources": ["bas-barkay-cubit", "ej-weights-and-measures"]
     },
     {
-      "text": "Later rabbinic authorities, who defined the cubit in handbreadths, put it longer, from about 48 cm to about 58 cm.",
+      "text": "Later Jewish authorities, who defined the cubit in handbreadths, put it longer: about 48 cm in one modern ruling, about 54 cm in the rabbinic standard of six handbreadths, and about 57.6 cm in another.",
       "certainty": "tradition",
       "sources": ["wikipedia-cubit"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
