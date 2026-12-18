@@ -16,7 +16,14 @@
     {
       "text": "Paul addresses his letter to all in Rome who are loved by God and called to be saints.",
       "certainty": "scripture",
-      "refs": ["Rom 1:7"]
+      "refs": ["Rom 1:7"],
+      "sources": ["rpd-easton-rome"]
+    },
+    {
+      "text": "Paul came to Rome under guard and stayed two years in his own rented house.",
+      "certainty": "scripture",
+      "refs": ["Acts 28:16", "Acts 28:30"],
+      "sources": ["rpd-easton-rome"]
     },
     {
       "text": "The Roman writer Suetonius reports that the emperor Claudius expelled Jews from Rome after disturbances at the instigation of “Chrestus”.",
@@ -34,11 +41,12 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
       "short": [
-        "Rome began as a settlement on the Tiber, traditionally dated to 753 BC, and grew into the power that ruled the Mediterranean world in Jesus' day.[^wikipedia-ancient-rome] Its Senate and generals built an empire; from 27 BC an emperor ruled it.[^wikipedia-roman-empire] Caesar Augustus ordered the census that brought Joseph and Mary to Bethlehem, a Roman governor sentenced Jesus, and Paul appealed to Caesar and reached Rome in chains. Many readers see Rome behind Revelation's “Babylon,” a city on “seven mountains” (Revelation 17:9).[^wikipedia-roman-empire]"
+        "Rome began as a settlement on the Tiber, traditionally dated to 753 BC, and grew into the power that ruled the Mediterranean world in Jesus' day.[^wikipedia-ancient-rome] Its Senate and generals built an empire; from 27 BC an emperor ruled it.[^wikipedia-roman-empire] Caesar Augustus ordered the census that brought Joseph and Mary to Bethlehem, a Roman governor sentenced Jesus, and Paul appealed to Caesar and reached Rome in chains. Many readers see Rome behind Revelation's “Babylon,” a city on “seven mountains” (Revelation 17:9).[^wikipedia-whore-of-babylon]"
       ],
       "period": [
         "Rome's own history is told in three parts: kings (753 to 509 BC), the Republic (509 to 27 BC) and the Empire, from 27 BC until the western half fell in AD 476.[^wikipedia-ancient-rome] In the Republic, annually elected magistrates ruled together with the Senate. Civil wars followed, and in 44 BC Julius Caesar was assassinated.[^wikipedia-roman-empire]",
@@ -49,7 +57,7 @@
         "The Mediterranean lay at its centre. The Romans called it mare nostrum, “our sea.” The Empire stretched from northern England to the Euphrates, and from the Rhine and Danube to the Nile.[^wikipedia-roman-empire]"
       ],
       "capital": [
-        "The city of Rome, on its seven hills, was the Empire's greatest city, with a population estimated from 450,000 to nearly a million.[^wikipedia-roman-empire] It had theatres, bath complexes, marketplaces and sewers, and hundreds of miles of aqueducts brought it fresh water.[^wikipedia-ancient-rome] The Colosseum, begun under Vespasian, still stands.[^wikipedia-ancient-rome]",
+        "The city of Rome, on its seven hills, was the Empire's greatest city, with a population estimated from 450,000 to close to a million.[^wikipedia-ancient-rome] It had theatres, bath complexes, marketplaces and sewers, and hundreds of miles of aqueducts brought it fresh water.[^wikipedia-ancient-rome] The Colosseum, begun under Vespasian, still stands.[^wikipedia-ancient-rome]",
         "The next two cities were Alexandria and Antioch, each nearly twice the size of any European city in the early seventeenth century.[^wikipedia-roman-empire] Antioch is where the followers of Jesus were first called Christians (Acts 11:26). Rome later moved its seat: Constantine renamed Byzantium as Constantinople in AD 330.[^wikipedia-roman-empire]"
       ],
       "rulers": [
@@ -64,27 +72,27 @@
       "government": [
         "Augustus kept the Republic's offices but held all the real power. The emperor was chief priest (pontifex maximus), could declare war and make treaties, and was backed by the army.[^wikipedia-roman-empire] The Senate gave his rule its blessing, and he used senators as generals and administrators.[^wikipedia-roman-empire]",
         "Provinces were of two kinds. Senatorial provinces were governed by proconsuls chosen each year by lot, as Gallio was in Achaia. Imperial provinces belonged to the emperor and were run by his legates.[^wikipedia-roman-empire] Rome could not rule by force alone, so it worked through local elites, and loyal communities kept their own laws and collected their own taxes.[^wikipedia-roman-empire] Tax and census records, and the land survey that made a territory a province, were the tools of its rule.[^wikipedia-roman-empire]",
-        "Citizenship was a real privilege. Citizens had legal protections that others lacked, and a freed slave of a citizen could become one.[^wikipedia-roman-empire] Paul used his: “Is it lawful for you to flog a Roman citizen without a trial?” (Acts 22:25). The commander said, “I paid a high price for my citizenship.” Paul replied, “But I was born a citizen” (Acts 22:28). In AD 212 citizenship was given to all free people of the Empire.[^wikipedia-roman-empire]"
+        "Citizenship was a real privilege. Citizens had legal protections that others lacked, and a freed slave of a citizen could become one.[^wikipedia-roman-empire] Paul used his: “Is it lawful for you to flog a Roman citizen without a trial?” (Acts 22:25). The commander said, “I paid a high price for my citizenship.” Paul replied, “But I was born a citizen” (Acts 22:28). In AD 212 citizenship was given to all freeborn people of the Empire.[^wikipedia-roman-empire]"
       ],
       "religion": [
         "Romans saw themselves as very religious, and believed their success came from their piety and good relations with the gods.[^wikipedia-roman-empire] Religion was practical, built on correct ritual and sacrifice rather than belief, and had no creed. The calendar held as many as 135 days of festivals and games.[^wikipedia-roman-empire] Conquered peoples' gods were absorbed, not stamped out, and the Empire welcomed cults such as Isis, Cybele and Mithras.[^wikipedia-roman-empire]",
         "Under the emperors, the state religion supported the ruler. Public vows were made for the emperor's well-being, and the Senate could vote a dead emperor a god. Rejecting the state cult was close to treason.[^wikipedia-roman-empire] Judaism got special exemptions and was called a religio licita, a “legitimate religion”; the early Christian writer Tertullian noted that Christianity was not.[^wikipedia-roman-empire]"
       ],
       "language": [
-        "The Empire was deliberately multilingual. Latin and Greek were its main languages: Latin for the army, government and law, and Greek for culture and everyday trade.[^wikipedia-roman-empire] Koine Greek served as the common tongue of the Mediterranean, and that is why the New Testament is in Greek and why Christianity spread so quickly.[^wikipedia-roman-empire]",
+        "The Empire was deliberately multilingual. Latin and Greek were its main languages. Knowing Latin helped a career in the army, government or law, and knowing Greek marked an educated person.[^wikipedia-roman-empire] Koine Greek served as the common tongue of the Mediterranean, which the source says enabled the spread of Christianity; the New Testament was written in it.[^wikipedia-roman-empire]",
         "Local languages lived on. Roman jurists took care over Aramaic, Punic and Gaulish in oaths and laws.[^wikipedia-roman-empire] Pilate's sign over the cross was written “in Hebrew, Latin, and Greek” (John 19:20)."
       ],
       "trade": [
-        "The early Empire was heavily monetized. The sestertius was the basic unit of account, and the silver denarius was worth four of them.[^wikipedia-roman-empire] A denarius is the coin Jesus asked to see in Matthew 22:19.[^wikipedia-roman-empire] The standard coinage helped trade across provinces.[^wikipedia-roman-empire]",
-        "Roman roads were built mainly for the army, but carried trade too. Augustus set up a state post, the cursus publicus, with relay stations every seven to twelve Roman miles.[^wikipedia-roman-empire] The roads and the sea lanes, which the navy guarded against pirates, were the highways of Paul's journeys."
+        "The early Empire was heavily monetized. The sestertius was the basic unit of account, and the silver denarius was worth four of them.[^wikipedia-roman-empire] A denarius is the coin shown to Jesus in Matthew 22:19. The standard coinage helped trade across provinces.[^wikipedia-roman-empire]",
+        "Roman roads were built mainly for the army, but carried trade too. Augustus set up a state post, the cursus publicus, with relay stations every seven to twelve Roman miles.[^wikipedia-roman-empire] The roads and the sea lanes were the highways of Paul's journeys."
       ],
       "army": [
         "The army was the base of every emperor's power. After the Punic Wars, soldiers were professionals who volunteered for twenty years of service.[^wikipedia-roman-empire] A legion of roughly 4,800 to 5,280 men was divided into ten cohorts, each of six centuries. A century, led by a centurion, was made of ten squads.[^wikipedia-roman-empire]",
-        "After the loss of three legions in the Teutoburg Forest in AD 9, there were about 30 legions, and about 300,000 soldiers in the first century. No more than 2% of adult men in the Empire served.[^wikipedia-roman-empire] Auxiliaries came from non-citizens, who got citizenship after 25 years. Augustus also formed the Praetorian Guard, nine cohorts kept near Rome.[^wikipedia-roman-empire]",
+        "After the loss of three legions in the Teutoburg Forest in AD 9, there were about 30 legions, and about 300,000 soldiers in the first century. No more than 2% of adult men in the Empire served.[^wikipedia-roman-empire] Auxiliaries came from non-citizens, who got citizenship after 25 years. Augustus also formed the Praetorian Guard, nine cohorts garrisoned in Italy.[^wikipedia-roman-empire]",
         "Soldiers are everywhere in the New Testament: the centurion at Capernaum, Cornelius at Caesarea, and the guard who watched Paul in Rome (Acts 28:16). Paul uses their gear to describe the armor of God (Ephesians 6:11-17)."
       ],
       "gifts": [
-        "Rome's institutions and culture shaped later language, religion, art, architecture, literature, philosophy, law and government.[^wikipedia-roman-empire] Latin gave rise to the Romance languages, and Roman republican ideas influenced later republics, including the United States.[^wikipedia-roman-empire] Roman engineering built aqueducts that moved water by gravity alone, with masonry channels on a careful gradient.[^wikipedia-ancient-rome]",
+        "Rome's institutions and culture shaped later language, religion, art, architecture, literature, philosophy, law and government.[^wikipedia-roman-empire] Latin gave rise to the Romance languages, and Roman republican ideas influenced later republics, including the United States.[^wikipedia-roman-empire] Roman engineers built aqueducts that moved water by gravity alone, with masonry channels on a precise gradient.[^wikipedia-roman-empire]",
         "For the Bible's story, its gift was a world open for travel and a shared language. Luke's account in Acts depends on both: Paul crosses the sea and the roads, and the gospel goes out in Greek to cities across many provinces."
       ],
       "fall": [
@@ -92,7 +100,7 @@
         "The western half fell in AD 476, when Odoacer removed the last western emperor, Romulus Augustulus.[^wikipedia-roman-empire] The eastern half, later called the Byzantine Empire, lasted until Constantinople fell to the Ottomans in 1453.[^wikipedia-roman-empire]"
       ],
       "today": [
-        "The city of Rome is the capital of Italy. The Roman Forum, the Colosseum and the Pantheon still stand, and Roman ruins lie across Europe, North Africa and the Middle East.[^wikipedia-ancient-rome] Hadrian's Wall in northern England is the main surviving monument of the Empire's frontiers.[^wikipedia-roman-empire] Latin lives on in the Romance languages and in the vocabulary of law, science and the church."
+        "The city of Rome is the capital of Italy. Hadrian's Wall in northern England is the main surviving monument of the Empire's frontiers.[^wikipedia-roman-empire] Latin gave rise to the Romance languages.[^wikipedia-roman-empire]"
       ]
     },
     "hover": {
@@ -135,7 +143,7 @@
         {
           "value": "~1 million",
           "label": "people in Rome, top estimate (low: 450,000)",
-          "source": "wikipedia-roman-empire"
+          "source": "wikipedia-ancient-rome"
         }
       ],
       "army": [
@@ -156,11 +164,11 @@
     "callouts": {
       "government": {
         "kind": "look-closer",
-        "text": "Paul's “I appeal to Caesar!” (Acts 25:11) sent his case to the emperor's court. The governor Festus replied, “To Caesar you will go!” (Acts 25:12). Luke ends Acts with Paul in Rome, “welcoming all who came to visit him” (Acts 28:30). Citizenship could also be bought, as the commander in Jerusalem had done (Acts 22:28).[^wikipedia-roman-empire]"
+        "text": "Paul's “I appeal to Caesar!” (Acts 25:11) sent his case to the emperor's court. The governor Festus replied, “To Caesar you will go!” (Acts 25:12). Luke ends Acts with Paul in Rome, “welcoming all who came to visit him” (Acts 28:30). Citizenship could also be bought, as the commander in Jerusalem had done (Acts 22:28).[^rpd-easton-rome]"
       },
       "israel": {
         "kind": "in-dispute",
-        "text": "Many readers take Revelation's “Babylon the great” to mean Rome, since the woman sits on “seven mountains” (Revelation 17:9), and Rome was famed as the city on seven hills. Others see a wider picture of any empire that opposes God. Revelation does not use the name Rome.[^wikipedia-roman-empire]"
+        "text": "Many readers take Revelation's “Babylon the great” to mean Rome, since the woman sits on “seven mountains” (Revelation 17:9), and Rome was famed as the city on seven hills. Others see a wider picture of any empire that opposes God. Revelation does not use the name Rome.[^wikipedia-whore-of-babylon]"
       },
       "capital": {
         "kind": "did-you-know",

@@ -35,7 +35,7 @@
     {
       "text": "Shinar occurs eight times in the Hebrew Bible, always meaning Babylonia. Where the name comes from is uncertain.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shinar"],
+      "sources": ["wikipedia-shinar", "rpd-smith-shinar"],
       "section": "short"
     },
     {
@@ -75,12 +75,12 @@
         },
         {
           "label": "A Kassite tribe",
-          "text": "Ran Zadok in 1984 and Gernot Wilhelm in 2009 traced the name to Šamharu, a Kassite tribe that ruled Babylonia in the second millennium BC.",
+          "text": "Another proposal derives the name from the Šamharu, a Kassite tribe whose name would later have been used for Babylonia in general.",
           "sources": ["wikipedia-shinar"]
         },
         {
           "label": "Sanhar",
-          "text": "A. H. Sayce in 1895 linked it with Sanhar in the Amarna letters, which others connect with Egyptian Sngr and Hittite Šanḫara.",
+          "text": "A. H. Sayce in 1895 linked it with names such as Sanhar in the Amarna letters and Sinjar in Upper Mesopotamia, and so placed Shinar in the north, though he admitted the Bible points to the south.",
           "sources": ["wikipedia-shinar"]
         }
       ]
@@ -162,19 +162,20 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
       "short": [
-        "Shinar is the Hebrew Bible's name for the flat, river-watered land of southern Mesopotamia, in what is now southern Iraq: the land the Babylonians ruled. The name appears eight times.[^wikipedia-shinar] Nimrod's kingdom began there, and people building the tower of Babel settled on “a plain in the land of Shinar” (Genesis 11:2). Centuries later Nebuchadnezzar carried the temple vessels from Jerusalem back to Shinar (Daniel 1:2). Across the Bible, Shinar stands for the great power to the east, rich and proud, and far from God's land."
+        "Shinar is the Hebrew Bible's name for the flat, river-watered land of southern Mesopotamia, in what is now southern Iraq: the land the Babylonians ruled. The name appears eight times.[^wikipedia-shinar] Nimrod's kingdom began there, and people building the tower of Babel settled on “a plain in the land of Shinar” (Genesis 11:2). Centuries later Nebuchadnezzar carried the temple vessels from Jerusalem back to Shinar (Daniel 1:2). Across the Bible, Shinar stands for Babylon and its power, far from God's land."
       ],
       "today": [
         "Shinar lies in southern Iraq, in the lowland that runs from around Baghdad down to the Persian Gulf.[^wikipedia-mesopotamia] The map point is the ruins of Babylon, which stand for the whole region.[^stepbible-tipnr][^openbible-geocoding] Those ruins lie near Hillah, about 85 km south of Baghdad.[^wikipedia-babylon]",
-        "The ancient name survives in no modern place. The Septuagint, the old Greek translation of the Hebrew Bible, spells it Sennaar.[^wikipedia-shinar]"
+        "The ancient name survives in no modern place. The Greek form of the name is Sennaar.[^wikipedia-shinar]"
       ],
       "landscape": [
         "Shinar is a plain. Genesis says the builders of Babel “found a plain in the land of Shinar” (Genesis 11:2), and southern Mesopotamia is just that: a flat land between the Tigris and Euphrates. Its name in Greek, Mesopotamia, means “land between rivers.”[^wikipedia-mesopotamia]",
-        "The region is semi-arid, so farming depends on irrigation from the two rivers. In the far south, wide marshes cover thousands of square kilometers.[^wikipedia-mesopotamia] The land lacks building stone, metal and good timber, so people built with mud brick and reeds.[^wikipedia-mesopotamia] That is why Genesis notes that at Babel “they used brick instead of stone, and tar instead of mortar” (Genesis 11:3)."
+        "The region is semi-arid, so farming depends on irrigation from the two rivers. In the far south, marshes, lagoons and reed banks cover about 15,000 square kilometers.[^wikipedia-mesopotamia] The land generally lacks building stone, precious metals and timber.[^wikipedia-mesopotamia] That is why Genesis notes that at Babel “they used brick instead of stone, and tar instead of mortar” (Genesis 11:3), and Smith's old Bible dictionary also ties this to the flat land.[^rpd-smith-shinar]"
       ],
       "borders": [
         "The Bible never draws Shinar's borders. It uses the name for the land of Babylon and the old cities around it, and every use points to the south of Mesopotamia.[^wikipedia-shinar]",
@@ -200,11 +201,10 @@
       ],
       "reputation": [
         "In the Bible, Shinar is the land of human pride. Babel was built there so its builders could “make a name for ourselves” (Genesis 11:4), and in Zechariah's vision wickedness itself is sent back there to live (Zechariah 5:11).",
-        "It was also known for riches. A cloak from Shinar was among the spoil that tempted Achan (Joshua 7:21). Jewish writers kept the name too: the Book of Jubilees says the builders of the tower used bitumen from the sea of Shinar.[^wikipedia-shinar]"
+        "A beautiful cloak from Shinar was among the spoil that tempted Achan (Joshua 7:21). Jewish writers kept the name too: the Book of Jubilees says the builders of the tower used bitumen from the sea of Shinar.[^wikipedia-shinar]"
       ],
       "living": [
-        "Life in Shinar depended on the rivers. Farmers watered their fields from canals, since rain alone could not raise crops.[^wikipedia-mesopotamia] With little stone or timber, people made houses and temples of sun-dried and baked brick, as Genesis describes (Genesis 11:3).",
-        "In the southern marshes people have built arched reed houses called mudhifs for at least 5,000 years.[^wikipedia-mesopotamia]"
+        "Life in Shinar depended on the rivers. In the south, irrigation was essential to farming.[^wikipedia-mesopotamia] Genesis describes builders who used brick instead of stone (Genesis 11:3)."
       ]
     },
     "hover": {
@@ -259,7 +259,7 @@
       },
       "today": {
         "kind": "did-you-know",
-        "text": "The Greek form of the name, Sennaar, gave its title to Chants of Sennaar, a 2023 video game about a tower whose peoples cannot understand one another.[^wikipedia-shinar]"
+        "text": "The Greek form of the name, Sennaar, gave its title to Chants of Sennaar, a video game that draws on the Tower of Babel story.[^wikipedia-shinar]"
       }
     }
   }

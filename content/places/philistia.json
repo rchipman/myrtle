@@ -12,7 +12,7 @@
   },
   "aliases": ["Land of the Philistines", "Philistines", "Cherethites"],
   "placeholder": "group-sea-peoples",
-  "summary": "The strip of coast in the southwest of Canaan where the Philistines lived, in the five cities of Gaza, Ashkelon, Ashdod, Ekron and Gath. Israel's old rivals, they fade from history after Babylon conquered them.",
+  "summary": "The coastal strip of southwest Canaan held by the Philistines in five cities: Gaza, Ashkelon, Ashdod, Ekron and Gath. Babylon conquered it in 604 BC.",
   "claims": [
     {
       "text": "Zephaniah warns the Philistine coast, naming Gaza, Ashkelon, Ashdod and Ekron and calling its people Cherethites.",
@@ -22,15 +22,16 @@
     {
       "text": "Philistia was made up of five city-states: Gaza, Ashkelon, Ashdod, Ekron and Gath.",
       "certainty": "scripture",
-      "refs": ["Josh 13:3", "1 Sam 6:17"]
+      "refs": ["Josh 13:3", "1 Sam 6:17"],
+      "sources": ["rpc-easton-philistines"]
     },
     {
-      "text": "Babylon's army under Nebuchadnezzar took Philistia in 604 BC and destroyed Ashkelon and Ekron. After that, the Philistines disappear from written records.",
+      "text": "Babylon's army under Nebuchadnezzar took Philistia in 604 BC and destroyed Ashkelon and Ekron. By the late 400s BC the Philistines no longer appear as a distinct group.",
       "certainty": "consensus",
-      "sources": ["wikipedia-philistia"]
+      "sources": ["wikipedia-philistia", "wikipedia-philistines"]
     },
     {
-      "text": "The Greek Bible translated Cherethites as Cretans, which matches an old tradition that the Philistines came from Crete.",
+      "text": "The Greek Bible connects the Cherethites with Crete, which fits the view that the Philistines came from Caphtor, usually taken to be Crete.",
       "certainty": "tradition",
       "sources": ["wikipedia-cherethites"]
     },
@@ -61,7 +62,7 @@
       "positions": [
         {
           "label": "Aegean newcomers",
-          "text": "Their early pottery, halls and food follow Aegean patterns, and ancient DNA shows newcomers with southern European ancestry, so most scholars place their homeland in the Aegean world.",
+          "text": "Their early pottery, halls and food follow Aegean patterns, and ancient DNA shows early newcomers with European-related ancestry, so many scholars place their homeland in the Aegean world.",
           "sources": ["wikipedia-philistines", "feldman-2019-philistine-dna"]
         },
         {
@@ -77,7 +78,7 @@
       ]
     },
     {
-      "text": "A Philistine cemetery found at Ashkelon in 2013 and announced in 2016 held more than 150 burials from the 1000s to the 700s BC, some cremated or in stone chambers.",
+      "text": "A Philistine cemetery found at Ashkelon in 2013 and announced in 2016 held more than 150 burials, mostly in simple pits, some in stone chambers and a few cremated.",
       "certainty": "consensus",
       "sources": [
         "wikipedia-philistines",
@@ -86,7 +87,7 @@
       "section": "survives"
     },
     {
-      "text": "Ancient DNA from Ashkelon shows newcomers with southern European-related ancestry in the early Iron Age, a share that faded within about two centuries.",
+      "text": "Ancient DNA from Ashkelon shows early Iron Age newcomers with European-related ancestry, which was no longer detectable within about two centuries.",
       "certainty": "consensus",
       "sources": ["feldman-2019-philistine-dna"],
       "section": "survives"
@@ -124,16 +125,17 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
       "short": [
-        "Philistia was the land of the Philistines, a strip of coast in southern Canaan, between the hills of Judah and the sea. It was not one kingdom but five city-states, Gaza, Ashkelon, Ashdod, Ekron and Gath, each with its own ruler. Most scholars think the first Philistines came about 1175 BC, probably from the Aegean world, and mixed with the people already there. In the Bible it is the home of Samson's enemies and of Goliath, and it lasted until Babylon conquered it in 604 BC.[^wikipedia-philistia][^wikipedia-philistines]"
+        "Philistia was the land of the Philistines, a strip of coast in southern Canaan, between the hills of Judah and the sea. It was not one kingdom but five city-states, Gaza, Ashkelon, Ashdod, Ekron and Gath, each with its own ruler.[^rpc-easton-philistines] Many scholars think the first Philistines came about 1175 BC, probably from the Aegean world, and mixed with the people already there. In the Bible it is the home of Samson's enemies and of Goliath, and it lasted until Babylon conquered it in 604 BC.[^wikipedia-philistia][^wikipedia-philistines]"
       ],
       "period": [
-        "Philistia's history runs from about 1175 BC, when the Philistines settled the southern coastal plain, to 604 BC, when Babylon annexed it.[^wikipedia-philistia] At its greatest it may have reached from Arish in the south to the Yarkon River in the north, and inland as far as Ekron and Gath.[^wikipedia-philistia] The whole population is estimated at about 25,000 in the 1100s BC, rising to a peak of about 30,000 in the 1000s BC.[^wikipedia-philistines]",
+        "Philistia's history runs from about 1175 BC, when the Philistines settled the southern coastal plain, to 604 BC, when Babylon annexed it.[^wikipedia-philistia] At its greatest it may have reached from Arish in the south to the Yarkon River in the north, and inland as far as Ekron and Gath.[^wikipedia-philistia] One estimate puts the whole population at about 25,000 in the 1100s BC, rising to a peak of about 30,000 in the 1000s BC.[^wikipedia-philistines]",
         "The Philistines are generally identified with the Peleset, one of the Sea Peoples whom Ramesses III of Egypt claims to have defeated in the eighth year of his reign, about 1175 BC. His temple at Medinet Habu shows the battle.[^wikipedia-philistines][^wikipedia-peleset][^wikipedia-sea-peoples] They arrived in the years when the great Bronze Age kingdoms of the eastern Mediterranean were breaking down.[^wikipedia-philistines]",
-        "Where they came from is still argued. The Bible links them to Caphtor (Amos 9:7; Jeremiah 47:4), usually taken to be Crete, and scholars also point to the wider Aegean, Cyprus and the coast of Anatolia.[^wikipedia-philistines] Their early pottery, buildings and food follow Aegean patterns, but local culture and place names suggest the newcomers were fewer than half the people, perhaps far fewer.[^wikipedia-philistines]",
+        "Where they came from is still argued. The Bible links them to Caphtor (Amos 9:7; Jeremiah 47:4), usually taken to be Crete.[^rpc-easton-philistines] Scholars also point to the wider Aegean, Cyprus and the coast of Anatolia.[^wikipedia-philistines] Their early pottery, buildings and food follow Aegean patterns, but local culture and place names suggest the newcomers were fewer than half the people, perhaps far fewer.[^wikipedia-philistines]",
         "Some scholars also doubt that Egypt would have settled an invading people on land it ruled, and no such settlement of the Peleset has been confirmed in the ground.[^wikipedia-philistia]"
       ],
       "capital": [
@@ -147,17 +149,17 @@
       ],
       "rulers": [
         "The Bible rarely names Philistine rulers. Genesis calls Abimelech of Gerar “king of the Philistines” in Isaac's day (Genesis 26:1). The best known is Achish king of Gath, to whom David fled from Saul (1 Samuel 21:10) and whom he later served (1 Samuel 27:6; 29:3).[^wikipedia-achish]",
-        "Assyrian and Babylonian records name later kings. Sennacherib's annals mention Padi king of Ekron, whom his own people had removed and handed to Hezekiah, and whom Sennacherib put back on his throne in 701 BC.[^wikipedia-ekron][^wikipedia-philistia] Padi's son Ikausu, or Achish, built the temple named in the Ekron inscription.[^wikipedia-ekron-royal-dedicatory-inscription] At Ashdod a usurper named Yamani fled when Sargon II's army came in 712 or 711 BC.[^wikipedia-tel-ashdod] Ashkelon's king, Aga, was taken into exile when Babylon burned the city in 604 BC.[^wikipedia-tel-ashkelon]"
+        "Assyrian and Babylonian records name later kings. Sennacherib's annals mention Padi king of Ekron, whom his own people had removed and handed to Hezekiah, and whom Sennacherib put back on his throne.[^wikipedia-ekron][^wikipedia-philistia] Padi's son Ikausu, or Achish, built the temple named in the Ekron inscription.[^wikipedia-ekron-royal-dedicatory-inscription] At Ashdod a usurper named Yamani fled when Sargon II's army came in 712 or 711 BC.[^wikipedia-tel-ashdod] Ashkelon's king, Aga, was taken into exile when Babylon burned the city in 604 BC.[^wikipedia-tel-ashkelon]"
       ],
       "figures": [
-        "Goliath, “the Philistine from Gath” (1 Samuel 17:23), is the most famous person from Philistia. In 2 Samuel 21:19 the Berean Standard Bible has Elhanan kill Goliath's brother, but the Hebrew there reads as Elhanan killing Goliath himself, and many scholars think that is the older account.[^wikipedia-goliath] A potsherd from Gath of the 900s BC carries two names, ALWT and WLT, that are related to the name Goliath, though it does not prove he lived.[^wikipedia-gath-city]",
+        "Goliath, “the Philistine from Gath” (1 Samuel 17:23), is the most famous person from Philistia. Second Samuel 21:19 says Elhanan killed Goliath the Gittite, while 1 Chronicles 20:5 says he killed Goliath's brother, a difference scholars have long discussed.[^wikipedia-goliath] A potsherd from Gath of the 900s BC carries two names, ALWT and WLT, that are related to the name Goliath, though it does not prove he lived.[^wikipedia-gath-city]",
         "Some people from Philistia sided with Israel. Ittai the Gittite, whom David calls “a foreigner and an exile from your homeland,” stayed with David when Absalom rebelled (2 Samuel 15:19), and David left the ark at the house of Obed-edom the Gittite (2 Samuel 6:10)."
       ],
       "israel": [
         "For much of the time of the judges and the first kings, Philistia was Israel's strongest neighbor. In Samson's day, “the Philistines were ruling over Israel” (Judges 14:4), and the angel said Samson would begin to deliver Israel from them (Judges 13:5). His story ends in Gaza, where the Philistine lords gathered “to offer a great sacrifice to their god Dagon,” and the temple fell (Judges 16:23-30).[^wikipedia-samson]",
         "The Philistines defeated Israel near Aphek, and the Bible says simply, “The ark of God was captured” (1 Samuel 4:11). They set it beside Dagon's statue at Ashdod, and the next morning Dagon was “fallen on his face before the ark” (1 Samuel 5:3). A plague followed the ark to Gath and Ekron. After seven months the rulers sent it back on a cart with five gold tumors and five gold rats, one for each ruler, and the cows took it to Beth-shemesh (1 Samuel 6:1-12).[^wikipedia-ark-of-the-covenant]",
         "Under Saul the Philistines held the upper hand: “no blacksmith could be found in all the land of Israel,” so Israelites went down to Philistine smiths to sharpen their tools (1 Samuel 13:19-20). David faced Goliath of Gath, saying, “I come against you in the name of the LORD of Hosts” (1 Samuel 17:45). Later, fleeing Saul, David lived among the Philistines under Achish (1 Samuel 27). Saul and his sons died when the Philistines won at Mount Gilboa (1 Samuel 31).",
-        "As king, David struck down the Philistines “from Gibeon to Gezer” (2 Samuel 5:25) and later “subdued them” (2 Samuel 8:1). In the divided kingdom, Uzziah “tore down the walls of Gath, Jabneh, and Ashdod” (2 Chronicles 26:6), and Hezekiah “defeated the Philistines as far as Gaza” (2 Kings 18:8). Assyrian records show a tangled picture at the same time: Sennacherib took land from Judah and gave it to the kings of Ashdod, Gaza and Ekron.[^wikipedia-philistia]"
+        "As king, David struck down the Philistines “from Geba to Gezer” (2 Samuel 5:25) and later “subdued them” (2 Samuel 8:1). In the divided kingdom, Uzziah “tore down the walls of Gath, Jabneh, and Ashdod” (2 Chronicles 26:6), and Hezekiah “defeated the Philistines as far as Gaza” (2 Kings 18:8). Assyrian records show a tangled picture at the same time: Sennacherib took land from Judah and gave it to the kings of Ashdod, Gaza and Ekron.[^wikipedia-philistia]"
       ],
       "government": [
         "Each city ruled itself. The Bible calls the five rulers by a special title, seren, usually translated “lords” or “rulers” (Joshua 13:3), and in the stories they meet and act together, as when “they called together all the rulers of the Philistines” about the ark (1 Samuel 5:8).[^wikipedia-philistia] The word may be related to the Greek tyrannos, a ruler.[^wikipedia-philistines]",
@@ -180,17 +182,17 @@
         "Ekron was a great olive oil town. Its 115 oil presses of the 600s BC could make 500 to 1,000 tons of oil.[^wikipedia-ekron] Ashkelon, the chief port, produced and shipped wine and olive oil.[^wikipedia-tel-ashkelon]"
       ],
       "army": [
-        "The first Philistines appear as warriors and sailors on the walls of Medinet Habu, where Ramesses III shows his war against the Sea Peoples on land and sea.[^wikipedia-peleset][^wikipedia-medinet-habu] In the Bible they gather “three thousand chariots, six thousand horsemen” against Saul at Michmash (1 Samuel 13:5) and keep metalworking out of Israel's hands (1 Samuel 13:19).",
+        "The first Philistines appear as warriors and sailors on the walls of Medinet Habu, where Ramesses III shows his war against the Sea Peoples on land and sea.[^wikipedia-peleset][^wikipedia-medinet-habu] In the Bible they gather a vast force of chariots and horsemen against Saul at Michmash (1 Samuel 13:5) and keep metalworking out of Israel's hands (1 Samuel 13:19).",
         "Gath itself fell to war: “Hazael king of Aram marched up and fought against Gath” and took it (2 Kings 12:17). At Tell es-Safi a trench and earth bank were dug around the city in the late 800s BC; they are the earliest siege system that archaeologists have found on the ground.[^wikipedia-gath-city] After that Gath was never again a leading Philistine city.[^wikipedia-gath-city]"
       ],
       "fall": [
-        "Assyria brought Philistia under its rule in the 700s BC, beginning with Tiglath-pileser III. The cities rebelled again and again, often urged on by Egypt, and each time were beaten and made to pay tribute.[^wikipedia-philistia] Sargon II's army took Ashdod in 712 or 711 BC (Isaiah 20:1) and recorded the capture of Gath, which then disappears from history.[^wikipedia-tel-ashdod][^wikipedia-philistia] In 701 BC Sennacherib sacked Ashkelon.[^wikipedia-philistia]",
-        "The end came from Babylon. In 604 BC, after more revolts, Nebuchadnezzar II annexed Philistia and destroyed Ashkelon and Ekron, which burned in a great fire.[^wikipedia-philistia][^wikipedia-ekron] The prophets had foretold it: “Gaza will be abandoned, and Ashkelon left in ruins” (Zephaniah 2:4). The exiles kept calling themselves men of Gaza or Ashkelon for about 150 years, and by the late 400s BC the Philistines had disappeared as a people.[^wikipedia-philistines]",
+        "Assyria brought Philistia under its rule in the 700s BC, beginning with Tiglath-pileser III. The cities rebelled again and again, often urged on by Egypt, and each time were beaten and made to pay tribute.[^wikipedia-philistia] Sargon II's army took Ashdod in 712 or 711 BC (Isaiah 20:1) and recorded the capture of Gath, which then disappears from history.[^wikipedia-tel-ashdod][^wikipedia-philistia] Sennacherib also sacked Ashkelon.[^wikipedia-philistia]",
+        "The end came from Babylon. In 604 BC, after more revolts, Nebuchadnezzar II annexed Philistia and destroyed Ashkelon and Ekron, which burned in a great fire.[^wikipedia-philistia][^wikipedia-ekron] The prophets had foretold it: “Gaza will be abandoned, and Ashkelon left in ruins” (Zephaniah 2:4). The exiles kept calling themselves men of Gaza or Ashkelon for about 150 years, and by the late 400s BC the Philistines no longer appear as a distinct group.[^wikipedia-philistines]",
         "The cities lived on under new peoples. Alexander the Great took Gaza in 332 BC after a siege of about two months, though ancient reports of its length vary.[^wikipedia-gaza-city][^josephus-antiquities-11][^wikipedia-batis-commander] In the time of the Maccabees, Ashdod appears under its Greek name Azotus.[^wikipedia-philistia]"
       ],
       "survives": [
         "Digs at the five cities have done more than any text to show who the Philistines were. Ashdod was excavated in nine seasons from 1962 to 1972, led for most of them by Moshe Dothan.[^wikipedia-tel-ashdod] At Ekron, Trude Dothan and Seymour Gitin dug for 14 seasons from 1981 to 1996 and found the royal inscription that names the city.[^wikipedia-ekron] At Gath, Aren Maeir of Bar-Ilan University has led excavations since 1996.[^wikipedia-gath-city]",
-        "The Leon Levy Expedition dug at Ashkelon from 1985 to 2016, led by Lawrence Stager and Daniel Master.[^wikipedia-tel-ashkelon][^harvard-gazette-2016-philistine-cemetery] In 2013 it found a Philistine cemetery, announced in 2016, with more than 150 burials from the 1000s to the 700s BC.[^harvard-gazette-2016-philistine-cemetery][^wikipedia-philistines] Most people lay in simple oval pits, a few in stone chamber tombs, and four had been cremated; many had jars, a small juglet, jewelry or weapons beside them, and perfume was placed near some.[^harvard-gazette-2016-philistine-cemetery][^wikipedia-philistines]",
+        "The Leon Levy Expedition dug at Ashkelon from 1985 to 2016, led by Lawrence Stager and Daniel Master.[^wikipedia-tel-ashkelon][^harvard-gazette-2016-philistine-cemetery] In 2013 it found a Philistine cemetery, announced in 2016, with more than 150 burials from the 1000s to the 700s BC.[^harvard-gazette-2016-philistine-cemetery][^wikipedia-philistines] Most people lay in simple oval pits, a few in stone chamber tombs, and four had been cremated; many had jars, a small juglet, jewelry or weapons beside them.[^harvard-gazette-2016-philistine-cemetery][^wikipedia-philistines]",
         "In 2019 a team including Michal Feldman published DNA from ten people buried at Ashkelon across the Bronze and Iron Ages. Four early Iron Age infants, buried under house floors, carried a share of ancestry from Europe, probably southern Europe, that the people before them did not have. Within about two centuries that share was no longer detectable, as the newcomers mixed with the local population.[^feldman-2019-philistine-dna] The sample is small, and the exact homeland is still open.[^feldman-2019-philistine-dna]"
       ],
       "today": [
@@ -266,7 +268,7 @@
     "callouts": {
       "period": {
         "kind": "in-dispute",
-        "text": "Were the Philistines invaders, or a few settlers? Most of the DNA from Ashkelon is local, and place names stayed Canaanite. So many scholars now see a small group of newcomers from the Aegean world who mixed with the people already living on the coast.[^wikipedia-philistines][^feldman-2019-philistine-dna]"
+        "text": "Were the Philistines invaders, or a few settlers? Most of the ancestry in the Ashkelon DNA is local, and place names stayed Canaanite. So many scholars now see a small group of newcomers from the Aegean world who mixed with the people already living on the coast.[^wikipedia-philistines][^feldman-2019-philistine-dna]"
       },
       "religion": {
         "kind": "did-you-know",
@@ -278,7 +280,7 @@
       },
       "survives": {
         "kind": "did-you-know",
-        "text": "The Ashkelon cemetery was the first Philistine cemetery ever found. Its burials, mostly in pits, with a few in stone chambers and four cremations, followed customs known in the Aegean world but not in Canaan.[^wikipedia-philistines][^harvard-gazette-2016-philistine-cemetery]"
+        "text": "The Ashkelon cemetery was the first Philistine burial ground ever excavated. Most of its burials were in pits, with a few in stone chambers and four cremations.[^wikipedia-philistines][^harvard-gazette-2016-philistine-cemetery]"
       }
     }
   }

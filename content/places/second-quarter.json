@@ -12,7 +12,7 @@
   },
   "aliases": ["Mishneh", "Second District", "New Quarter"],
   "placeholder": "place-levant-large",
-  "summary": "A newer part of Jerusalem where the prophetess Huldah lived. It was probably the suburb that grew up on the western hill in the 700s BC and was later walled in.",
+  "summary": "A newer part of Jerusalem where the prophetess Huldah lived, perhaps the suburb that grew on the southwestern hill in the 700s BC.",
   "claims": [
     {
       "text": "Zephaniah hears a wail from the Second Quarter on the Day of the LORD.",
@@ -25,7 +25,7 @@
       "refs": ["2 Kgs 22:14"]
     },
     {
-      "text": "Jerusalem spread onto its southwestern hill in the 700s BC, possibly the Second Quarter, and the new area was protected by the Broad Wall.",
+      "text": "Jerusalem spread onto its southwestern hill in the 700s BC, possibly the Second Quarter, and the new area was enclosed by new fortifications that included the Broad Wall.",
       "certainty": "consensus",
       "sources": [
         "wikipedia-jerusalem-during-the-iron-age",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "text": "Old translations read the Hebrew word differently. John Calvin noted that many understood it as the school, a place of learning.",
+      "text": "Old translators read the Hebrew word differently. John Calvin noted that most interpreters took it as the place where the priests explained and studied the law, though he himself read it as the second gate or part of the city.",
       "certainty": "tradition",
       "sources": ["calvin-haggai"]
     }
@@ -49,5 +49,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

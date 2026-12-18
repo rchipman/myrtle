@@ -11,7 +11,7 @@
     "translit": "Sardeis"
   },
   "placeholder": "place-greco-roman-medium",
-  "summary": "The old capital of Lydia, the kingdom of Croesus, in the Roman province of Asia, near Sart in Turkey. Revelation tells its church that it has a name for being alive, but is dead.",
+  "summary": "Old capital of Lydia, Croesus's kingdom, in western Turkey. Revelation tells its church it has a name for being alive but is dead.",
   "claims": [
     {
       "text": "The church in Sardis is told: “you have a reputation for being alive, yet you are dead. Wake up.”",
@@ -21,10 +21,10 @@
     {
       "text": "Sardis was the capital of the Lydian kingdom under kings like Croesus. Cyrus the Great took it in about 547 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-sardis"]
+      "sources": ["wikipedia-sardis", "rpd-easton-sardis"]
     },
     {
-      "text": "An earthquake struck Sardis in AD 17, and Rome helped it rebuild with ten million sesterces and a break from taxes.",
+      "text": "An earthquake struck Sardis in AD 17, and the city was granted ten million sesterces and a temporary tax exemption.",
       "certainty": "consensus",
       "sources": ["wikipedia-sardis"]
     }
@@ -39,5 +39,6 @@
     "confidence": "certain",
     "sources": ["wikipedia-sardis"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

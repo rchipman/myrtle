@@ -12,7 +12,7 @@
   },
   "aliases": ["Valley of Shittim", "Shittim Valley"],
   "placeholder": "place-plain",
-  "summary": "A dry valley named in Joel's last vision, where a spring from the house of the LORD will flow and bring water. Acacias grow in dry wadis.",
+  "summary": "A valley named in Joel's last vision, where a spring from the house of the LORD will flow and bring water.",
   "claims": [
     {
       "text": "A spring will flow from the house of the LORD to water the Valley of Acacias.",
@@ -25,7 +25,13 @@
       "refs": ["Ezek 47:1-8"]
     },
     {
-      "text": "Where the valley was is not known for certain; the map shows one proposed site in the dry country between Jerusalem and the Dead Sea.",
+      "text": "Shittim is the Hebrew word for acacia trees. A different place called Shittim, in Moab, was the Israelites' camp near the end of their wandering.",
+      "certainty": "consensus",
+      "refs": ["Josh 2:1"],
+      "sources": ["rpd-easton-shittim"]
+    },
+    {
+      "text": "Where the valley was is not known for certain; the map shows one proposed site east of Jerusalem, toward the Dead Sea.",
       "certainty": "tradition",
       "sources": ["openbible-geocoding"]
     }
@@ -40,5 +46,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -13,7 +13,7 @@
     "meaning": "sea of reeds"
   },
   "placeholder": "place-water",
-  "summary": "The sea Israel crossed on dry ground as it left Egypt. Its Hebrew name, Yam Suph, can mean sea of reeds. Where the crossing happened is still argued.",
+  "summary": "The sea Israel crossed on dry ground leaving Egypt. Its Hebrew name, Yam Suph, can mean sea of reeds; the crossing place is argued.",
   "claims": [
     {
       "text": "Israel crossed the sea on dry ground, and the waters covered Pharaoh's army.",
@@ -28,7 +28,7 @@
       "section": "route",
       "positions": [
         {
-          "label": "Gulf of Suez",
+          "label": "Lakes north of the Gulf of Suez",
           "text": "Some place the crossing at a lake or marsh near the Nile Delta, such as Lake Timsah, north of the Gulf of Suez.",
           "sources": ["wikipedia-crossing-the-red-sea"]
         },
@@ -79,7 +79,7 @@
     {
       "text": "What does Yam Suph mean?",
       "certainty": "debated",
-      "sources": ["wikipedia-yam-suph"],
+      "sources": ["wikipedia-yam-suph", "rpc-easton-red-sea"],
       "section": "facts",
       "positions": [
         {
@@ -165,6 +165,7 @@
     "sources": ["openbible-geocoding", "wikipedia-crossing-the-red-sea"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "landmark",
     "sections": {
@@ -173,14 +174,14 @@
       ],
       "today": [
         "The Red Sea is bordered by Egypt, Sudan, Eritrea, Djibouti, Yemen, Saudi Arabia, Jordan and Israel. Since November 1869 the Suez Canal has joined it to the Mediterranean.[^wikipedia-red-sea]",
-        "About 2,000 km of coral reef lines its coasts, with more than 200 kinds of coral.[^wikipedia-red-sea]"
+        "About 2,000 km of coral reef lines its coasts, with about 200 types of soft and hard coral.[^wikipedia-red-sea]"
       ],
       "facts": [
         "The sea is about 2,250 km (1,400 mi) long and up to 355 km (221 mi) wide. It averages 490 m deep and reaches about 2,730 m in the Suakin Trough. Its water averages about 40 parts per thousand of salt.[^wikipedia-red-sea]",
-        "The Hebrew Yam Suph means sea of reeds, or with other vowels sea at the end. The Greek Septuagint usually translated it “red sea,” and English followed.[^wikipedia-yam-suph] Why the sea is red is unknown: perhaps from seasonal red blooms in the water, perhaps because red stood for the south.[^wikipedia-red-sea]"
+        "The Hebrew Yam Suph means sea of reeds, or with other vowels sea at the end. The Greek Septuagint usually translated it “red sea,” and English followed.[^wikipedia-yam-suph][^rpc-easton-red-sea] Why the sea is called red is uncertain: perhaps from red blooms in the water, perhaps because red stood for the south.[^wikipedia-red-sea][^rpc-easton-red-sea]"
       ],
       "landscape": [
-        "At its north end the sea splits in two around the Sinai Peninsula. The Gulf of Suez runs up toward Egypt, and the Gulf of Aqaba toward Edom and Arabia.[^wikipedia-red-sea] North of Suez, a chain of shallow lakes and marshes once ran to the Mediterranean. Among them were the Ballah Lakes and Lake Timsah, which is now part of the canal.[^wikipedia-yam-suph]"
+        "At its north end the sea splits in two around the Sinai Peninsula. The Gulf of Suez runs up toward Egypt, and the Gulf of Aqaba toward Edom and Arabia.[^wikipedia-red-sea] North of Suez, a string of shallow lakes and marshes ran toward the Mediterranean. Proposed crossing sites include Lake Timsah and the Ballah Lakes.[^wikipedia-yam-suph][^wikipedia-crossing-the-red-sea]"
       ],
       "part-in-life": [
         "For Israel the sea was a far border: “I will establish your borders from the Red Sea to the Sea of the Philistines” (Exodus 23:31).",
@@ -245,7 +246,7 @@
     "callouts": {
       "route": {
         "kind": "in-dispute",
-        "text": "Where did Israel cross? Some point to the lakes and marshes north of the Gulf of Suez, such as Lake Timsah or the Ballah Lakes, which suit a sea of reeds. Others look to the Gulf of Aqaba, since 1 Kings 9:26 uses the same name for the sea at Ezion-geber.[^wikipedia-crossing-the-red-sea][^wikipedia-yam-suph]"
+        "text": "Where did Israel cross? Some point to the lakes and marshes north of the Gulf of Suez, such as Lake Timsah or the Ballah Lakes, which some think suit a sea of reeds. Others look to the Gulf of Aqaba, since 1 Kings 9:26 uses the same name for the sea at Ezion-geber.[^wikipedia-crossing-the-red-sea][^wikipedia-yam-suph]"
       },
       "facts": {
         "kind": "did-you-know",

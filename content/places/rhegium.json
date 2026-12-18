@@ -12,12 +12,13 @@
   },
   "aliases": ["Reggio Calabria"],
   "placeholder": "place-greco-roman-small",
-  "summary": "A port at the toe of Italy, across the strait from Sicily, where Paul's ship waited for a south wind.",
+  "summary": "A port at the toe of Italy, across the strait from Sicily, where Paul's ship stopped for a day before a south wind rose.",
   "claims": [
     {
-      "text": "From Syracuse they sailed around and arrived at Rhegium.",
+      "text": "From Syracuse they sailed around and arrived at Rhegium. After one day a south wind sprang up, and on the second day they came to Puteoli.",
       "certainty": "scripture",
-      "refs": ["Acts 28:13"]
+      "refs": ["Acts 28:13"],
+      "sources": ["cambridge-acts-28", "rpc-easton-rhegium"]
     }
   ],
   "tags": {
@@ -29,5 +30,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

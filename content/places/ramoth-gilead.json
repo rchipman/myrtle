@@ -12,8 +12,13 @@
   },
   "aliases": ["Ramoth"],
   "placeholder": "place-levant-medium",
-  "summary": "A walled town east of the Jordan in Gilead. Ahab died in battle trying to take it back from Aram.",
+  "summary": "A city of refuge east of the Jordan, in Gilead. Ahab died in battle trying to take it back from Aram.",
   "claims": [
+    {
+      "text": "Moses set apart Ramoth in Gilead as a city of refuge for the Gadites.",
+      "certainty": "scripture",
+      "refs": ["Deut 4:43"]
+    },
     {
       "text": "Ahab asked Jehoshaphat to go with him to fight for Ramoth-gilead.",
       "certainty": "scripture",
@@ -25,9 +30,9 @@
       "refs": ["1Kgs 22:34-35"]
     },
     {
-      "text": "Its site is debated; one common proposal is Tell er-Rumeith in northern Jordan.",
+      "text": "Its site is uncertain; proposals include Reimun near Jerash and Tell er-Rumeith in northern Jordan.",
       "certainty": "speculative",
-      "sources": ["wikipedia-ramoth-gilead"]
+      "sources": ["wikipedia-ramoth-gilead", "rpc-easton-ramoth-gilead"]
     }
   ],
   "tags": {
@@ -38,8 +43,9 @@
   "location": {
     "lat": 32.499852,
     "lon": 36.014988,
-    "confidence": "certain",
+    "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

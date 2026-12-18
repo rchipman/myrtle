@@ -27,7 +27,7 @@
     {
       "text": "Where Pi-hahiroth was is not known for certain; the map shows one proposed site.",
       "certainty": "tradition",
-      "sources": ["openbible-geocoding"]
+      "sources": ["openbible-geocoding", "rpc-easton-pi-hahiroth"]
     }
   ],
   "tags": {
@@ -41,5 +41,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
