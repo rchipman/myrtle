@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-levant-small",
-  "summary": "A town of priests in the land of Benjamin, northeast of Jerusalem. Jeremiah came from there, and he bought his cousin's field there while Jerusalem was under siege.",
+  "summary": "A priestly town in Benjamin, northeast of Jerusalem. Jeremiah came from there and bought his cousin's field while Jerusalem was under siege.",
   "claims": [
     {
       "text": "Anathoth was one of the towns given to the priests from the land of Benjamin.",
@@ -37,7 +37,7 @@
     {
       "text": "Anathoth is linked with the modern village of Anata, still known for its almonds.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jeremiah-1"]
+      "sources": ["wikipedia-jeremiah-1", "rpa-easton-anathoth"]
     }
   ],
   "tags": {
@@ -51,5 +51,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

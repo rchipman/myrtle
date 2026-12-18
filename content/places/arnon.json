@@ -29,7 +29,7 @@
     {
       "text": "The Arnon is the river now called Wadi Mujib in Jordan.",
       "certainty": "consensus",
-      "sources": ["openbible-geocoding"],
+      "sources": ["wikipedia-wadi-mujib", "isbe-arnon"],
       "section": "today"
     },
     {
@@ -39,7 +39,7 @@
       "section": "part-in-life"
     },
     {
-      "text": "The Arnon was not a fixed frontier: Moab held land north of it before Sihon, lost it to Israel under Omri and Ahab, and won it back under Mesha.",
+      "text": "The Arnon was not a fixed frontier: Moab held land north of it before Sihon, lost it to Sihon, then to Israel under Omri, and won it back under Mesha.",
       "certainty": "consensus",
       "sources": ["isbe-arnon", "wikipedia-wadi-mujib"],
       "section": "part-in-life"
@@ -106,6 +106,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "landmark",
     "sections": {
@@ -113,8 +114,8 @@
         "The Arnon is the river now called Wadi Mujib, in Jordan, which runs west through a great gorge into the Dead Sea.[^wikipedia-wadi-mujib][^isbe-arnon] In Numbers it is “the border between the Moabites and the Amorites” (Numbers 21:13). Israel crossed it on the way to the Jordan, and the land “from the Arnon to the Jabbok,” taken from Sihon, went to Reuben and Gad (Numbers 21:24; Deuteronomy 3:16)."
       ],
       "today": [
-        "The Arnon is now the Wadi Mujib.[^wikipedia-wadi-mujib] It runs through the Mujib Biosphere Reserve, about 90 km south of Amman, and meets the Dead Sea about 420 m below sea level.[^wikipedia-wadi-mujib]",
-        "The Mujib Dam, finished in 2004 at the bottom of the wadi where the modern road crosses it, holds back a large lake.[^wikipedia-wadi-mujib] UNESCO named the area a biosphere reserve in 2011.[^wikipedia-mujib-biosphere-reserve]"
+        "The Arnon is now the Wadi Mujib.[^wikipedia-wadi-mujib] It runs through the Mujib Biosphere Reserve, roughly 85 to 90 km south of Amman, and meets the Dead Sea about 420 m below sea level.[^wikipedia-wadi-mujib]",
+        "The Mujib Dam, finished in 2004 at the bottom of the wadi where the modern road crosses it, holds back a reservoir.[^wikipedia-wadi-mujib] UNESCO named the area a biosphere reserve in 2011.[^wikipedia-mujib-biosphere-reserve]"
       ],
       "facts": [
         "The river drains about 6,571 square km, fed by seven tributaries, and its basin falls about 1,708 m from the highlands to the Dead Sea.[^wikipedia-wadi-mujib] It enters the Dead Sea from the east, about 11 miles north of the Lisan peninsula.[^isbe-arnon]",
@@ -127,7 +128,7 @@
       ],
       "part-in-life": [
         "The Arnon was a border. Numbers calls it “the border between the Moabites and the Amorites” (Numbers 21:13), and Judges recalls that Israel “did not enter the territory of Moab, since the Arnon was its border” (Judges 11:18). When Moses gave the land north of it to Reuben and Gad, “the middle of the valley was the border” (Deuteronomy 3:16).",
-        "The border moved over time. Sihon had taken Moab's land “as far as the Arnon” (Numbers 21:26). Under Omri and Ahab, Moab was again held south of the river; after Mesha's revolt Moab took back the land to the north, which is why Isaiah places Heshbon in Moab (Isaiah 15:4).[^isbe-arnon] At times Moab reached well north of the Arnon.[^wikipedia-wadi-mujib]"
+        "The border moved over time. Sihon had taken Moab's land “as far as the Arnon” (Numbers 21:26). Under Omri and Ahab, Israel held land north of the river; Mesha's stone says Moab won it back, which is why Isaiah places Heshbon in Moab (Isaiah 15:4).[^isbe-arnon] At times Moab reached well north of the Arnon.[^wikipedia-wadi-mujib]"
       ],
       "events": [
         "On the way from the wilderness Israel “camped on the other side of the Arnon” (Numbers 21:13). Ellicott's Commentary notes that the Hebrew does not settle which side of the river the camp was on.[^ellicott-numbers-21] The poem quoted from “the Book of the Wars of the LORD” names “the wadis of the Arnon” (Numbers 21:14), a book about which nothing else is known.[^ellicott-numbers-21]",

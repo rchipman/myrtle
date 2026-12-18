@@ -25,18 +25,22 @@
       "refs": ["Josh 7:2-5", "Josh 8:18-28"]
     },
     {
-      "text": "Most scholars place Ai at et-Tell, a town abandoned from about 2400 BC until a small village after about 1200 BC; others place it at nearby Khirbet el-Maqatir.",
+      "text": "Most scholars place Ai at et-Tell, a fortified town until about 2400 BC that stood empty until an Iron Age I village was built there; others place it at nearby Khirbet el-Maqatir.",
       "certainty": "debated",
-      "sources": ["wikipedia-ai-canaan", "wikipedia-khirbet-el-maqatir"],
+      "sources": [
+        "wikipedia-ai-canaan",
+        "wikipedia-khirbet-el-maqatir",
+        "rpa-easton-ai"
+      ],
       "positions": [
         {
           "label": "Et-Tell",
-          "text": "Most scholars identify Ai with et-Tell, whose Arabic name also means the mound or ruin.",
+          "text": "Most scholars identify Ai with et-Tell, whose Arabic name means about the same as the Hebrew, the heap of ruins.",
           "sources": ["wikipedia-ai-canaan"]
         },
         {
           "label": "Khirbet el-Maqatir",
-          "text": "Bryant Wood identifies it with Khirbet el-Maqatir, where a small fortress stood until about 1400 BC.",
+          "text": "Bryant Wood identifies it with Khirbet el-Maqatir, where a small fortress was destroyed by fire in the later 15th century BC.",
           "sources": ["wikipedia-khirbet-el-maqatir"]
         }
       ]
@@ -52,5 +56,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -15,14 +15,15 @@
   "summary": "A valley and town west of Jerusalem. Joshua asked the moon to stand still over the Valley of Aijalon.",
   "claims": [
     {
-      "text": "Joshua said, O moon, over the Valley of Aijalon.",
+      "text": "Joshua said, “moon, in the Valley of Aijalon.”",
       "certainty": "scripture",
       "refs": ["Josh 10:12"]
     },
     {
       "text": "Aijalon was given to the Levites.",
       "certainty": "scripture",
-      "refs": ["Josh 21:24"]
+      "refs": ["Josh 21:24"],
+      "sources": ["rpa-easton-ajalon"]
     }
   ],
   "tags": {
@@ -35,5 +36,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -11,7 +11,7 @@
     "translit": "Bithynia"
   },
   "placeholder": "place-greco-roman-medium",
-  "summary": "A region on the northwest coast of Asia Minor, by the Black Sea, in today's Turkey. The Spirit kept Paul from going there, but 1 Peter is addressed to believers there.",
+  "summary": "A region on Asia Minor's Black Sea coast, in today's Turkey. The Spirit kept Paul out, but 1 Peter is addressed to believers there.",
   "claims": [
     {
       "text": "Paul and his companions tried to enter Bithynia, but the Spirit of Jesus did not permit them.",
@@ -24,12 +24,17 @@
       "refs": ["1Pet 1:1"]
     },
     {
-      "text": "King Nicomedes IV left Bithynia to Rome in his will in 74 BC. About 112, its governor Pliny the Younger wrote to the emperor Trajan asking how to deal with Christians there.",
+      "text": "King Nicomedes IV left Bithynia to Rome in his will in 74 BC. Around 110, its governor Pliny the Younger wrote to the emperor Trajan asking how to deal with Christians there.",
       "certainty": "consensus",
       "sources": [
         "wikipedia-bithynia-and-pontus",
         "wikipedia-pliny-the-younger-on-christians"
       ]
+    },
+    {
+      "text": "Bithynia lay south of the Black Sea and the Propontis, and its Christian congregations formed early.",
+      "certainty": "consensus",
+      "sources": ["rpb-easton-bithynia"]
     }
   ],
   "tags": {
@@ -42,5 +47,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

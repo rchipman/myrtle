@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-plain",
-  "summary": "A fertile land east of the Jordan and the Sea of Galilee, famous for its cattle and oaks. Israel defeated its king Og on the way to Canaan.",
+  "summary": "A rich land east of the Jordan, known in Scripture for its cattle and oaks. Israel defeated its king Og on the way to Canaan.",
   "claims": [
     {
       "text": "Og king of Bashan came out to fight Israel at Edrei and was defeated.",
@@ -30,9 +30,15 @@
       "refs": ["Ps 22:12", "Amos 4:1"]
     },
     {
+      "text": "Bashan stretched from Gilead in the south to Mount Hermon in the north. After the conquest it was given to the half-tribe of Manasseh.",
+      "certainty": "consensus",
+      "refs": ["Josh 13:29-31"],
+      "sources": ["rpb-easton-bashan"]
+    },
+    {
       "text": "Bashan lay in what is now Jordan and Syria; its western part is the Golan Heights.",
       "certainty": "consensus",
-      "sources": ["wikipedia-bashan"]
+      "sources": ["wikipedia-bashan", "rpb-easton-bashan"]
     }
   ],
   "tags": {
@@ -46,5 +52,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

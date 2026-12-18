@@ -11,12 +11,13 @@
     "translit": "Assos"
   },
   "placeholder": "place-greco-roman-small",
-  "summary": "A hilltop port on the northwest coast of Turkey. Paul walked here from Troas while his friends sailed, and then joined them on board.",
+  "summary": "A hilltop port on the northwest coast of Turkey. Paul went here by land from Troas while his friends sailed, then joined them on board.",
   "claims": [
     {
-      "text": "Paul planned to go on foot to Assos, where the others took him aboard.",
+      "text": "Paul planned to go by land, on foot in most translations, to Assos, where the others took him aboard.",
       "certainty": "scripture",
-      "refs": ["Acts 20:13-14"]
+      "refs": ["Acts 20:13-14"],
+      "sources": ["cambridge-bible-acts-20"]
     }
   ],
   "tags": {
@@ -31,6 +32,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -45,11 +47,11 @@
         "A Roman road ran from Troas through Assos, while ships from Troas had to go round Cape Lectum to reach it.[^cambridge-bible-acts-20] That is why Paul could go by land and still meet the ship (Acts 20:13)."
       ],
       "rulers": [
-        "Greek settlers from Lesbos founded Assos, by tradition from the town of Methymna, around 1000 to 900 BC.[^wikipedia-assos] In the 300s BC Hermias of Atarneus, a student of Plato, ruled Assos, the Troad and Lesbos, until the Persians captured him and tortured him to death.[^wikipedia-assos]",
+        "Greek settlers from Lesbos founded Assos, by tradition from the town of Methymna, around 1000 to 900 BC.[^wikipedia-assos] In the 300s BC Hermias of Atarneus, a student of Plato, ruled Assos, the Troad and Lesbos, until the Persians tortured him to death.[^wikipedia-assos]",
         "Alexander the Great drove out the Persians in 334 BC. The kings of Pergamon held Assos from 241 BC, and it passed to Rome in 133 BC.[^wikipedia-assos]"
       ],
       "history": [
-        "Aristotle came to Assos in 348 BC, married Hermias's niece Pythia, and founded a school there. After Hermias died he left for Macedonia, where he became tutor to the young Alexander.[^wikipedia-assos]",
+        "Aristotle came to Assos in 348 BC, married Hermias's niece Pythia, and founded a school there. He later left for Macedonia, where he became tutor to the young Alexander.[^wikipedia-assos]",
         "In Byzantine times the town was called Makhramion, after an officer named Makhram, which gave the modern name Behramkale. Turkish raids in the early 1300s drove its people across to Mitylene on Lesbos.[^wikipedia-assos]"
       ],
       "events": [
@@ -58,12 +60,12 @@
         "Luke does not say why Paul went alone. The Cambridge commentary lists the guesses people have made, from a wish for solitude to his health, and calls them all “valueless,” since the historian does not tell us.[^cambridge-bible-acts-20]"
       ],
       "people": [
-        "Paul's travelling party at this time included Sopater of Berea, Aristarchus and Secundus of Thessalonica, Gaius of Derbe, Timothy, Tychicus and Trophimus (Acts 20:4). Church tradition holds that Luke, the author of Acts, was among the “we” who sailed to Assos.",
+        "Paul's travelling party at this time included Sopater of Berea, Aristarchus and Secundus of Thessalonica, Gaius of Derbe, Timothy, Tychicus and Trophimus (Acts 20:4). The “we” in the story is usually taken to include the author of Acts.",
         "Before Paul, Assos was home to Hermias, who ruled it as a friend of philosophers, and for a few years to Aristotle.[^wikipedia-assos] Cleanthes, born at Assos, went on to succeed Zeno as head of the Stoic school in Athens.[^wikipedia-assos]"
       ],
       "stood": [
         "On top of the acropolis stood a temple of Athena of about 530 BC, described as the only Doric temple in Asia Minor. Six of its 38 columns remain, and much of its carved stone is in museums, among them the Louvre.[^wikipedia-assos]",
-        "The city wall and main gate of the 300s BC are well preserved, with towers 14 m high. The town also had a gymnasium, an agora and a council house of the 100s BC, and a theatre of the 200s BC that held about 5,000 people.[^wikipedia-assos] In Paul's day these buildings were already old."
+        "The city wall and main gate of the 300s BC are well preserved, with towers 14 m high. The town also had a gymnasium and an agora of the 100s BC, and a theatre of the 200s BC that held about 5,000 people.[^wikipedia-assos] In Paul's day these buildings were already old."
       ],
       "archaeology": [
         "Recent digs keep adding finds. In 2018 a Hellenistic family grave inscribed with the name Aristios held 21 people, one buried and twenty cremated. In 2019 diggers found a lion sculpture about 2,200 years old and a Byzantine stone oven.[^wikipedia-assos]"

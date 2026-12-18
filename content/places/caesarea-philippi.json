@@ -14,7 +14,7 @@
   },
   "aliases": ["Paneas", "Banias"],
   "placeholder": "place-levant-medium",
-  "summary": "A city at the foot of Mount Hermon, by a spring of the Jordan and an old shrine of Pan. In its region Peter says Jesus is the Christ, in the middle of Mark's Gospel.",
+  "summary": "A city at the foot of Mount Hermon, by a Jordan spring and a shrine of Pan. Near here Peter said Jesus is the Christ.",
   "claims": [
     {
       "text": "On the way to the villages around Caesarea Philippi, Jesus asked who people said he was.",
@@ -29,9 +29,9 @@
       "section": "events"
     },
     {
-      "text": "Philip the Tetrarch founded the city in 3 BC as his capital, at the old shrine of Pan called Paneas, and named it Caesarea. The ruins are at Banias, at the foot of Mount Hermon.",
+      "text": "Philip the Tetrarch founded the city about 3 BC (some give 2 or 1 BC) as his capital, at the old shrine of Pan called Paneas, and named it Caesarea. The ruins are at Banias, at the foot of Mount Hermon.",
       "certainty": "consensus",
-      "sources": ["wikipedia-banias"],
+      "sources": ["wikipedia-banias", "rpb-bibleodyssey-caesarea-philippi"],
       "section": "history"
     },
     {
@@ -72,6 +72,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -89,12 +90,12 @@
         "The stream from the spring, the Banias or Hermon stream, is one of the three main sources of the Jordan, with the Dan and the Hasbani.[^wikipedia-jordan-river] Dan, the old northern border town of Israel, lies a few kilometers to the west.[^wikipedia-tel-dan]"
       ],
       "rulers": [
-        "Ptolemaic Egypt and then the Seleucids, who won the region at the Battle of Panium, about 200 BC.[^wikipedia-banias] Herod the Great under Rome. Philip the Tetrarch, his son, from 4 BC, who founded the city in 3 BC.[^wikipedia-banias] Later Herod Agrippa II, who renamed it Neronias in AD 61, a name dropped in 68.[^wikipedia-banias]",
+        "Ptolemaic Egypt and then the Seleucids, who won the region at the Battle of Panium, about 200 BC.[^wikipedia-banias] Herod the Great under Rome. Philip the Tetrarch, his son, from 4 BC, who founded the city about 3 BC.[^wikipedia-banias][^rpb-bibleodyssey-caesarea-philippi] Later Herod Agrippa II, who renamed it Neronias in AD 61, a name dropped in 68.[^wikipedia-banias]",
         "Byzantine rule, then Muslim rule from 635. The Crusaders held it, as Belinas, in 1129 to 1132 and 1140 to 1164, until Nur ad-Din took it.[^wikipedia-banias]"
       ],
       "history": [
         "Before the Greeks came, people here honored a god at the spring; Baal-gad and Baal-hermon have both been suggested as its old name.[^wikipedia-banias] In Greek times the cave was given to Pan, and the place was called Paneion or Paneas. An inscription at one niche, dated 87 BC, speaks of Pan and Echo.[^wikipedia-banias]",
-        "Herod the Great built a temple of white marble for Augustus, his patron, near the springs; nearby Omrit is a strong rival for where it stood.[^wikipedia-banias] Philip built his city here in 3 BC and called it Caesarea, known as Philip's Caesarea to tell it from Caesarea on the coast.[^wikipedia-banias]",
+        "Herod the Great built a temple of white marble for Augustus, his patron, near the springs; nearby Omrit is a strong rival for where it stood.[^wikipedia-banias] Philip built his city here about 3 BC and called it Caesarea, known as Philip's Caesarea to tell it from Caesarea on the coast.[^wikipedia-banias]",
         "The Roman general Vespasian visited in AD 67. The city declined in the early Byzantine period, probably from heavy taxes, and surrendered to the Muslim army in 635. An earthquake in 1202 damaged it badly.[^wikipedia-banias]"
       ],
       "events": [
@@ -134,7 +135,7 @@
     "stats": {
       "history": [
         {
-          "value": "3 BC",
+          "value": "about 3 BC",
           "label": "Philip founds his Caesarea",
           "source": "wikipedia-banias"
         },

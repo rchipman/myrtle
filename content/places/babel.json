@@ -22,9 +22,15 @@
       "refs": ["Gen 11:9"]
     },
     {
-      "text": "Babel is the Hebrew form of Babylon. The Akkadian name Bab-ilim can mean 'gate of God'.",
+      "text": "Babel is the Hebrew form of Babylon. The Akkadian name Bab-ilim means 'gate of God', though that is now usually seen as a folk etymology of an older name.",
       "certainty": "consensus",
       "sources": ["wikipedia-tower-of-babel"]
+    },
+    {
+      "text": "Some scholars read the story as poking fun at cosmopolitan Babylon and its ziggurat to the god Marduk.",
+      "certainty": "consensus",
+      "refs": ["Gen 11:4"],
+      "sources": ["rpb-bibleodyssey-babylon"]
     }
   ],
   "tags": {
@@ -38,21 +44,22 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "landmark",
     "sections": {
       "short": [
-        "Babel is the place in the land of Shinar where, in Genesis 11, people tried to build “a city with a tower that reaches to the heavens” and God confused their language and scattered them. The name is the Hebrew form of Babylon.[^wikipedia-tower-of-babel] The words “Tower of Babel” never appear in the Bible, which says only “the city and the tower.”[^wikipedia-tower-of-babel] Many scholars link the story to Etemenanki, the great temple tower of Babylon.[^wikipedia-tower-of-babel][^wikipedia-etemenanki]"
+        "Babel is the place in the land of Shinar where, in Genesis 11, people tried to build “a city with a tower that reaches to the heavens” and God confused their language and scattered them. The name is the Hebrew form of Babylon.[^wikipedia-tower-of-babel] The words “Tower of Babel” never appear in the Bible, which says only “the city and the tower.”[^wikipedia-tower-of-babel] Many scholars link the story to Etemenanki, the great temple tower of Babylon.[^wikipedia-tower-of-babel][^wikipedia-etemenanki][^rpb-bibleodyssey-babylon]"
       ],
       "today": [
         "No tower stands at Babel today. Babylon's ruins lie on the Euphrates near Hillah in Iraq, about 85 km south of Baghdad.[^wikipedia-babylon] Etemenanki, the ziggurat most often linked to the story, is in ruins about 90 km south of Baghdad.[^wikipedia-etemenanki]"
       ],
       "facts": [
         "The story takes nine verses (Genesis 11:1-9).[^wikipedia-tower-of-babel] The Bible gives no height for the tower; “reaches to the heavens” was a way of saying very high.[^wikipedia-tower-of-babel]",
-        "A tablet from Uruk, copied in 229 BC from an older text, gives Etemenanki seven stages and a height of 91 m on a square base 91 m on each side. Robert Koldewey's digs after 1913 confirmed a mud-brick structure of that kind.[^wikipedia-etemenanki]"
+        "A tablet from Uruk, copied in 229 BC from an older text, gives Etemenanki seven stages and a height of 91 m on a square base 91 m on each side. Robert Koldewey's digs after 1913 confirmed a mud-brick structure of that kind, though modern scholars dispute the height.[^wikipedia-etemenanki]"
       ],
       "landscape": [
-        "Genesis puts the plain in “the land of Shinar,” which here means lower Mesopotamia, between the Tigris and the Euphrates.[^wikipedia-tower-of-babel] The builders used baked brick instead of stone and tar instead of mortar (Genesis 11:3).[^wikipedia-tower-of-babel]"
+        "Genesis puts the plain in “the land of Shinar,” which here means lower Mesopotamia.[^wikipedia-tower-of-babel] The builders used baked brick instead of stone and tar instead of mortar (Genesis 11:3).[^wikipedia-tower-of-babel]"
       ],
       "events": [
         "The story begins when “the whole world had one language and a common form of speech.” People journeyed eastward, found a plain in Shinar and settled there (Genesis 11:1-2).",
@@ -61,7 +68,7 @@
         "The story is set after the list of nations in Genesis 10, which already says the peoples spread “according to their languages” (Genesis 10:5). Augustine took chapter 11 as going back to tell how that came about.[^wikipedia-tower-of-babel]"
       ],
       "meaning": [
-        "Readers have long disagreed over what the builders did wrong. The Jewish historian Josephus, about AD 94, blamed Nimrod, whom he called a tyrant who wanted to turn people from the fear of God. Augustine read pride in the builders.[^wikipedia-tower-of-babel]",
+        "Readers have long disagreed over what the builders did wrong. The Jewish historian Josephus, about AD 94, blamed Nimrod, whom he called a tyrant who wanted to turn people from the fear of God.[^wikipedia-tower-of-babel]",
         "Others point to the builders' own words, which stress staying together and making a name, and read the story as an account of how peoples and languages came to differ.[^wikipedia-tower-of-babel] After Babel, God turns in Genesis 12 from all the nations to one man, Abram, and promises that “all the families of the earth will be blessed through you.”",
         "Later writers used the name for human pride and power. Revelation names “BABYLON THE GREAT” and announces, “Fallen, fallen is Babylon the great” (Revelation 17:5; 18:2). Many Christians also hear Babel answered at Pentecost, when each person in the crowd heard the apostles in his own language (Acts 2:6). The link is a Christian reading; Genesis does not draw it."
       ],
@@ -79,7 +86,7 @@
     },
     "eras": {
       "patriarchs": "Told as the world before Abram",
-      "exodus": "Babylon's ziggurat may be built",
+      "exodus": "Babylon's ziggurat may date from now",
       "conquest-judges": "Babylon under the Kassites",
       "kingdom": "Babylon weak; Arameans move in",
       "divided-kingdom": "Sennacherib razes Babylon, 689 BC",

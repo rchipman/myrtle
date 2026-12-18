@@ -42,6 +42,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -63,14 +64,14 @@
       ],
       "people": [
         "Jesus sent two disciples, whom the Gospels do not name, to fetch the colt (Mark 11:1). Its owners let them take it when they heard that the Lord needed it (Luke 19:33-34).",
-        "Later Christians linked the spot with Martha and Lazarus of nearby Bethany. A shrine of the 300s AD here marked, by tradition, where Martha met Jesus, and the Crusaders' painted stone shows that meeting and Lazarus raised from the dead.[^wikipedia-church-of-bethphage]"
+        "Later Christians linked the spot with Martha and Lazarus of nearby Bethany. A shrine of the 300s AD here marked, by tradition, where Martha met Jesus, and the Crusaders' decorated stone shows that meeting and Lazarus raised from the dead.[^wikipedia-church-of-bethphage]"
       ],
       "history": [
         "Christians have kept the Palm Sunday procession from Bethphage since at least the 1100s, as pilgrims still do today.[^wikipedia-church-of-bethphage] Catholics and Greek Orthodox each hold one, both starting at Bethphage. The two feasts rarely fall on the same day.[^wikipedia-bethphage]"
       ],
       "stood": [
         "The Crusaders built a chapel here in the 1100s on the remains of an earlier Byzantine shrine. Writers of the 1100s mention it but later ones do not, and it is thought to have been destroyed when Saladin took Jerusalem in 1187.[^wikipedia-church-of-bethphage]",
-        "A cube of stone from that chapel was found in 1867. The Crusaders plastered and painted it, with Latin words, scenes of the disciples bringing the donkey and colt, and a crowd waving palms. Tradition says Jesus used it to mount the donkey.[^wikipedia-church-of-bethphage]"
+        "A cube of stone from that chapel was found in 1867. The Crusaders plastered and decorated it, with Latin words, scenes of the disciples bringing the donkey and colt, and a crowd waving palms. Tradition says Jesus used it to mount the donkey.[^wikipedia-church-of-bethphage]"
       ]
     },
     "hover": {
@@ -97,7 +98,7 @@
       "stood": [
         {
           "value": "1867",
-          "label": "Crusader painted stone found",
+          "label": "Crusader decorated stone found",
           "source": "wikipedia-church-of-bethphage"
         },
         {
@@ -114,7 +115,7 @@
       },
       "stood": {
         "kind": "did-you-know",
-        "text": "The painted stone stands by the church's north wall, and a mirror behind it lets visitors see all four sides at once.[^wikipedia-church-of-bethphage]"
+        "text": "The decorated stone stands by the church's north wall, and a mirror behind it lets visitors see all four sides at once.[^wikipedia-church-of-bethphage]"
       }
     }
   }

@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-levant-small",
-  "summary": "A town above the Valley of Elah. David hid in a cave there, and his family and four hundred men joined him.",
+  "summary": "A town in the hills of Judah near the Valley of Elah. David hid in a cave there, and four hundred men joined him.",
   "claims": [
     {
       "text": "David escaped to the cave of Adullam.",
@@ -25,9 +25,21 @@
       "refs": ["1Sam 22:2"]
     },
     {
-      "text": "It is Khirbet esh-Sheikh Madhkur, on a hill above the Elah valley.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-adullam"]
+      "text": "The town is usually placed at Khirbet 'Id el-Minya, at the southern end of Wadi es-Sur, an extension of the Elah valley. Khirbet esh-Sheikh Madkur, on a hill above the Elah valley, may be an upper Adullam, but that is not settled.",
+      "certainty": "debated",
+      "sources": ["wikipedia-adullam", "rpa-easton-adullam"],
+      "positions": [
+        {
+          "label": "Khirbet 'Id el-Minya",
+          "text": "The lower site, at the southern end of Wadi es-Sur, is generally accepted as Adullam.",
+          "sources": ["wikipedia-adullam"]
+        },
+        {
+          "label": "Khirbet esh-Sheikh Madkur",
+          "text": "The hilltop above the Elah valley may be an upper Adullam, though this is still inconclusive.",
+          "sources": ["wikipedia-adullam"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -40,5 +52,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

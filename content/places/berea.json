@@ -12,7 +12,7 @@
   },
   "aliases": ["Beroea", "Veria"],
   "placeholder": "place-greco-roman-medium",
-  "summary": "A town in Macedonia, now Veria. Its Jews were called more noble-minded because they checked the Scriptures every day to see if Paul's message was true.",
+  "summary": "A town in Macedonia, now Veria. Its Jews were called more noble-minded for checking the Scriptures daily to test Paul's message.",
   "claims": [
     {
       "text": "The Bereans received the message eagerly and examined the Scriptures every day.",
@@ -95,6 +95,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -106,7 +107,7 @@
         "The old Jewish quarter of Barbuta is protected, and a 19th-century synagogue still stands there. About 12 km to the southeast lies Vergina, the site of Aigai, the first capital of the Macedonian kings.[^wikipedia-veria]"
       ],
       "size": [
-        "No count of Berea's people in Paul's day survives. By the time of the emperor Diocletian it was a large and populous city.[^wikipedia-veria] Today about 47,000 people live in the town, and about 63,000 in the wider municipality.[^wikipedia-veria]"
+        "No count of Berea's people in Paul's day survives. By the time of the emperor Diocletian it was a large and populous city.[^wikipedia-veria] Today about 47,000 people live in the municipal unit, and about 63,000 in the wider municipality.[^wikipedia-veria]"
       ],
       "setting": [
         "Veria sits on a plateau at the eastern foot of the Vermio Mountains, north of the Haliacmon River.[^wikipedia-veria]",
@@ -118,7 +119,7 @@
       ],
       "history": [
         "The town is first named by the Greek historian Thucydides, in his account of about 432 BC, and there are signs of settlement there from about 1000 BC. Its founder was said to be Beres, or Pheres.[^wikipedia-veria]",
-        "Paul came about AD 50 or 51, though some place his visit about AD 54 or 55.[^wikipedia-veria] In Byzantine times many churches were built. The Ottomans took the town about 1430 and called it Karaferye. In the Second World War the Nazis deported almost all of its Jews, who were murdered.[^wikipedia-veria]"
+        "Paul came about AD 50 or 51, though some place his visit about AD 54 or 55.[^wikipedia-veria] In Byzantine times many churches were built. The Ottomans took the town about 1430, and it later became known as Karaferye. In the Second World War the Nazis deported almost all of its Jews, who were murdered.[^wikipedia-veria]"
       ],
       "events": [
         "After the riot at Jason's house in Thessalonica, “the brothers sent Paul and Silas away to Berea” as soon as night fell. They went straight to the synagogue (Acts 17:10).",
@@ -155,7 +156,7 @@
         },
         {
           "value": "~47,000",
-          "label": "people in the town today",
+          "label": "people in the municipal unit today",
           "source": "wikipedia-veria"
         }
       ],
@@ -174,7 +175,7 @@
       },
       "people": {
         "kind": "look-closer",
-        "text": "Sopater of Berea (Acts 20:4) may be the Sosipater Paul calls one of his “fellow countrymen” in Romans 16:21. The Eastern Orthodox Church honors Sosipater as a saint.[^wikipedia-sopater]"
+        "text": "Sopater of Berea (Acts 20:4) may be the Sosipater Paul calls one of his “kinsmen” in Romans 16:21. The Eastern Orthodox Church honors Sosipater as a saint.[^wikipedia-sopater]"
       },
       "rulers": {
         "kind": "did-you-know",

@@ -12,12 +12,17 @@
   },
   "aliases": ["Antalya"],
   "placeholder": "place-greco-roman-small",
-  "summary": "A harbor on the south coast of Turkey, now Antalya. Paul and Barnabas sailed from here back to Antioch at the end of their first journey.",
+  "summary": "A harbor on Turkey's south coast, now Antalya. Paul and Barnabas sailed from here back to Antioch after their first journey.",
   "claims": [
     {
       "text": "They went down to Attalia and sailed from there to Antioch.",
       "certainty": "scripture",
       "refs": ["Acts 14:25-26"]
+    },
+    {
+      "text": "Attalia was a coast town of Pamphylia, founded by Attalus Philadelphus, king of Pergamum, and named for him. It is the modern Antalya.",
+      "certainty": "consensus",
+      "sources": ["rpb-smith-attalia"]
     }
   ],
   "tags": {
@@ -29,5 +34,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

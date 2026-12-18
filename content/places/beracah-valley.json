@@ -11,12 +11,18 @@
     "translit": "ʿEmeq Berakhah"
   },
   "placeholder": "place-plain",
-  "summary": "A valley near Tekoa where Jehoshaphat's people gathered to bless the LORD after their enemies destroyed one another. Beracah means blessing.",
+  "summary": "A valley in Judah, perhaps near Tekoa, where Jehoshaphat's people gathered to bless the LORD after their enemies destroyed one another. Beracah means blessing.",
   "claims": [
     {
       "text": "On the fourth day they assembled in the Valley of Beracah, where they blessed the LORD, and the place kept that name.",
       "certainty": "scripture",
       "refs": ["2Chr 20:26"]
+    },
+    {
+      "text": "An old dictionary links it with the valley of Bereikut, near Engedi. The site is not certain.",
+      "certainty": "tradition",
+      "refs": ["2Chr 20:20"],
+      "sources": ["rpb-easton-berachah"]
     }
   ],
   "tags": {
@@ -30,5 +36,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
