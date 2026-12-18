@@ -26,5 +26,85 @@
       "sources": ["wikipedia-birthright"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "A birthright was what the oldest son had a right to just by being born first. He got a double share of what his father left and became the head of the family. In Genesis, Esau comes home starving and sells his birthright to his younger twin Jacob for a bowl of stew. Again and again in the Bible, the younger son ends up ahead of the older one."
+      ],
+      "kind": [
+        "A birthright is a right someone has because of their birth, or because of the order in which they were born.[^wikipedia-birthright] In the Bible it belongs to the firstborn son, the one who has “the right of the firstborn” (Deuteronomy 21:17).[^wikipedia-firstborn-judaism]",
+        "In Hebrew the idea grows from the root b-k-r, which in several ancient Semitic languages has to do with being first, coming before others and ripening early.[^wikipedia-firstborn-judaism]"
+      ],
+      "how": [
+        "The Law of Moses sets out the firstborn’s share. A father must acknowledge his firstborn “by giving him a double portion of all that he has. For that son is the firstfruits of his father’s strength” (Deuteronomy 21:17). He could not hand that place to a younger son just because he loved the younger son’s mother more (Deuteronomy 21:15-16).[^wikipedia-firstborn-judaism]",
+        "Still, a birthright could be lost. Esau sold his (Genesis 25:33). Reuben, Jacob’s firstborn, lost his for sleeping with his father’s concubine Bilhah (Genesis 35:22), and it went to the sons of Joseph (1 Chronicles 5:1). When Jacob blessed Joseph’s two sons, he crossed his hands to put his right hand on Ephraim, the younger, “although Manasseh was the firstborn” (Genesis 48:14)."
+      ],
+      "today-terms": [
+        "In today’s terms, picture a will that gives the eldest son twice what each of his brothers gets, along with the job of running the family. The wider name for this is primogeniture: the right, by law or by custom, of the firstborn to inherit the main estate ahead of the others.[^wikipedia-birthright]"
+      ],
+      "why": [
+        "Genesis keeps turning the expected order upside down. Jacob gets Esau’s birthright, Joseph and then Ephraim are put ahead of older brothers, and God’s plans keep running through a younger son. A birthright was valuable, but these stories suggest that God is not bound by it.",
+        "The Esau story also became a warning. Hebrews says, “See to it that no one is sexually immoral, or is godless like Esau, who for a single meal sold his birthright” (Hebrews 12:16).[^wikipedia-esau] Esau himself later blamed his brother: “He took my birthright, and now he has taken my blessing” (Genesis 27:36)."
+      ],
+      "kept": [
+        "In Israel the firstborn son also belonged to God in a special way, because God spared Israel’s firstborn on the night of the last plague in Egypt (Exodus 13:14-15). So every firstborn son was to be bought back from God, “redeemed,” for five shekels of silver when he was a month old (Numbers 18:16).[^wikipedia-pidyon-haben]",
+        "Jewish families still keep this ceremony, called pidyon haben, “redemption of the son.” When a firstborn son is at least 30 days old, his father gives five silver coins to a kohen, a descendant of Aaron, who then blesses the child. It is not done if the first child was a girl or was born by caesarean section, or if the father is a priest or a Levite.[^wikipedia-pidyon-haben] By custom firstborn sons also fast on the day before Passover.[^wikipedia-firstborn-judaism]"
+      ],
+      "changed": [
+        "The firstborn’s role in worship passed to the tribe of Levi. God tells Moses, “I have taken the Levites from among the children of Israel in place of every firstborn Israelite” (Numbers 3:12).[^wikipedia-pidyon-haben]",
+        "The New Testament takes up the language of the firstborn for Jesus. Paul calls him “the firstborn among many brothers” (Romans 8:29), and Colossians calls him “the firstborn over all creation” (Colossians 1:15)."
+      ],
+      "today": [
+        "English still uses the word. A birthright can mean a citizenship someone holds because of where they were born or who their parents are, or simply anything a person is owed by birth.[^wikipedia-birthright] To trade away something precious for a quick reward is still called selling your birthright for a mess of pottage.[^wikipedia-mess-of-pottage]"
+      ]
+    },
+    "hover": {
+      "today-terms": "An eldest son’s double inheritance",
+      "why": "The younger son keeps winning"
+    },
+    "stats": {
+      "how": [
+        {
+          "value": "2×",
+          "label": "the firstborn’s share of the estate",
+          "source": "wikipedia-firstborn-judaism"
+        }
+      ],
+      "kept": [
+        {
+          "value": "5",
+          "label": "silver coins to redeem a firstborn son",
+          "source": "wikipedia-pidyon-haben"
+        },
+        {
+          "value": "30 days",
+          "label": "the son’s age, at least",
+          "source": "wikipedia-pidyon-haben"
+        }
+      ],
+      "today": [
+        {
+          "value": "1537",
+          "label": "“messe of potage” first heads Genesis 25",
+          "source": "wikipedia-mess-of-pottage"
+        }
+      ]
+    },
+    "callouts": {
+      "how": {
+        "kind": "look-closer",
+        "text": "Chronicles untangles who got what among Jacob’s sons. Reuben was the firstborn but lost the birthright, and it went to Joseph, whose two sons each became a tribe with its own land, a double share. Leadership went another way: “Judah prevailed over his brothers and a ruler came from him” (1 Chronicles 5:2).[^wikipedia-firstborn-judaism]"
+      },
+      "why": {
+        "kind": "did-you-know",
+        "text": "The Talmud fills in the scene. It places the sale on the day Abraham died, and says Jacob’s lentils were meant for their father Isaac, since lentils were a meal for mourners.[^wikipedia-esau]"
+      },
+      "today": {
+        "kind": "did-you-know",
+        "text": "“A mess of pottage” never appears in the text of Genesis in any English Bible. It came from a chapter heading. The Matthew Bible of 1537 summed up Genesis 25 as “Esau selleth his byrthright for a messe of potage,” and the Great Bible and the Geneva Bible kept the line.[^wikipedia-mess-of-pottage]"
+      }
+    }
+  }
 }
