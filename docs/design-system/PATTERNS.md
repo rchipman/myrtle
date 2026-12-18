@@ -205,6 +205,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/idea-page-parts.tsx`: `IdeaPage`, `PagePicture`. One page of an idea card, words first.
 - `myrtle/idea-sources-page.tsx`: `IdeaSourcesPage`. The card reader's sources page.
 - `myrtle/kofi-button.tsx`: `KofiButton`. The one way to tip.
+- `myrtle/support-note.tsx`: `SupportNote`, `SupportLine` (its line alone, for the specimen). The one quiet "Enjoying Myrtle?" line, under the caption of a finished book's stamp or a walked path (rules in src/lib/support-note.ts).
 - `myrtle/link.tsx`: `Link`. Myrtle's link, prefetching on intent.
 - `myrtle/loading.tsx`: `Loading`. The one loading line.
 - `myrtle/mark-glyph.tsx`: `MarkGlyph`. A marked name's glyph.

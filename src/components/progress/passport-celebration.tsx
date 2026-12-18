@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   finishLeaf,
   HandStamp,
@@ -41,6 +41,7 @@ export function PassportCelebration({
   arcs,
   to,
   caption,
+  note,
   onClose,
   origin,
   tilt = -2,
@@ -52,6 +53,8 @@ export function PassportCelebration({
   /** The Explorer stamp, or the tier of the path test's seal. */
   to: BookWon;
   caption: { title: string; line: string };
+  /** A quiet line under the caption (the support note). */
+  note?: ReactNode;
   onClose: () => void;
   origin?: HTMLElement | null;
   tilt?: number;
@@ -151,6 +154,7 @@ export function PassportCelebration({
       homeWidth={LEAF_W}
       fit={fit}
       caption={caption}
+      note={note}
       captionShown={at("done")}
       closeLabel={origin ? "Back to my passports" : "Close"}
       onClose={onClose}

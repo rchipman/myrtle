@@ -34,6 +34,7 @@ import { CloseButton } from "@/components/myrtle/close-button";
 import { SideSketch } from "@/components/myrtle/side-sketch";
 import { BackToTop } from "@/components/shell/back-to-top";
 import { KofiButton } from "@/components/myrtle/kofi-button";
+import { SupportLine } from "@/components/myrtle/support-note";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { Loading } from "@/components/myrtle/loading";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
@@ -1177,6 +1178,17 @@ export default function DesignPage() {
             <Both>
               <KofiButton />
             </Both>
+          </Section>
+
+          <Section
+            id="support-note"
+            title="Support note"
+            note="SupportNote: one quiet line under the caption of a finished book's stamp or a walked path, never a popup. Rules in lib/support-note.ts: 7 days of use, once in 30, never on a chapter page or while audio plays. Not now hides it 90 days, I have tipped a year."
+            height={120}
+          >
+            <div className="rounded-lg bg-ink px-6 pb-6 text-center">
+              <SupportLine from="book-end" />
+            </div>
           </Section>
 
           <Section

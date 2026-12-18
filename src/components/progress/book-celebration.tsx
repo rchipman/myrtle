@@ -60,6 +60,7 @@ export function BookCelebration({
   to,
   award,
   caption,
+  note,
   onClose,
   origin,
   tilt = -2,
@@ -76,6 +77,8 @@ export function BookCelebration({
   /** The stamp or seal for what has been won (null: none yet), at this size. */
   award: (won: BookWon | null, size: number) => ReactNode;
   caption: { title: string; line: string };
+  /** A quiet line under the caption (the support note). */
+  note?: ReactNode;
   onClose: () => void;
   /** The small book on the page it is lifted from and set back on (Rob, 2026-12-12); else it rises in the middle. */
   origin?: HTMLElement | null;
@@ -216,6 +219,7 @@ export function BookCelebration({
       homeWidth={W}
       fit={fit}
       caption={caption}
+      note={note}
       captionShown={step === "done"}
       closeLabel={origin ? "Back to my books" : "Close"}
       onClose={onClose}

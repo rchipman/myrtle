@@ -19,6 +19,7 @@ export function LiftShell({
   homeWidth,
   fit,
   caption,
+  note,
   captionShown,
   closeLabel,
   onClose,
@@ -34,6 +35,8 @@ export function LiftShell({
   /** The stage's scale in the middle of the screen. */
   fit: number;
   caption: { title: string; line: string };
+  /** A quiet line under the caption, shown with it (the support note). */
+  note?: ReactNode;
   captionShown: boolean;
   onClose: () => void;
   /** Sets itself back down on its own this many ms after it lifts. */
@@ -142,6 +145,7 @@ export function LiftShell({
               {caption.title}
             </p>
             <p className="mt-2 font-reading text-on-ink/75">{caption.line}</p>
+            {note && <div className="pointer-events-auto">{note}</div>}
           </div>
         </div>
       </div>

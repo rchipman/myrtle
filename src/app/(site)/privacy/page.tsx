@@ -43,9 +43,11 @@ const SECTIONS: LegalSection[] = [
           Keep Myrtle free
         </Link>{" "}
         page, Web Analytics counts one click, named kofi_click, with nothing
-        about you attached. If you leave a tip, Ko-fi and its payment providers
-        handle it under their own privacy policy; we see only what Ko-fi shows
-        us, such as the name and message you choose to give.
+        about you attached except which page sent you there (the Keep Myrtle
+        free page, a finished book or a walked path). If you leave a tip, Ko-fi
+        and its payment providers handle it under their own privacy policy; we
+        see only what Ko-fi shows us, such as the name and message you choose to
+        give.
       </>,
     ],
   },

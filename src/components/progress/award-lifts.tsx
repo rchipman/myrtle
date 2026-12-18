@@ -9,6 +9,7 @@
  * One at a time, before any toast.
  */
 import { useEffect } from "react";
+import { SupportNote } from "@/components/myrtle/support-note";
 import { BookAward } from "@/components/myrtle/book-stamp";
 import type { LiftData } from "@/app/api/journey/lifts/route";
 import { fullArcs } from "@/components/passport/path-arcs";
@@ -103,6 +104,11 @@ export function AwardLift({
                     : SEAL_LINE[to],
               }
         }
+        note={
+          to === "stamp" ? (
+            <SupportNote from="book-end" progress={j.progress} />
+          ) : undefined
+        }
         onClose={done}
       />
     );
@@ -143,6 +149,7 @@ export function AwardLift({
         title: `${title}, walked`,
         line: "Every step stamped. Its stamp is in the passport.",
       }}
+      note={<SupportNote from="path-end" progress={j.progress} />}
       onClose={done}
     />
   );
