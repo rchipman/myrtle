@@ -11,8 +11,8 @@
   ],
   "summary": "A worker, called a fuller in older Bibles, who scrubbed and pounded new wool cloth to clean it and make it thick and tight.",
   "body": [
-    "Fresh woven wool is full of natural oils and dirt. The fuller soaked it in a strong wash, often stale urine or a lye made from plant ashes, and pounded it with clubs, hands or feet. The cloth came out clean, shrunk and tightly matted. Later, fuller's earth, a kind of clay, and then soap did the cleaning. Ancient Rome even taxed the urine that fullers collected.",
-    "Fulling was smelly work, so it was done outside town. Isaiah meets King Ahaz on the road to the Launderer's Field outside Jerusalem (Isaiah 7:3). At the transfiguration Jesus' clothes turned brighter than any launderer on earth could bleach them (Mark 9:3). Malachi says the coming Lord will be like a launderer's soap (Malachi 3:2)."
+    "Fresh woven wool is full of natural oils and dirt. The fuller soaked it in a strong wash, such as stale urine, white clay or ashes of desert plants, and pounded it with clubs, hands or feet. The cloth came out clean, shrunk and tightly matted. Ancient Rome taxed urine.",
+    "Fulling was smelly work and needed room to dry cloth, so it was usually done outside town. Isaiah meets King Ahaz on the road to the Launderer's Field outside Jerusalem (Isaiah 7:3). At the transfiguration Jesus' clothes turned brighter than any launderer on earth could bleach them (Mark 9:3). Malachi says the coming Lord will be like a launderer's soap (Malachi 3:2)."
   ],
   "refs": ["Mal 3:2", "Isa 7:3", "Mark 9:3"],
   "claims": [
@@ -22,10 +22,16 @@
       "refs": ["Mal 3:2"]
     },
     {
-      "text": "Fulling cleans woven wool and thickens it by pounding. Urine was so widely used for it that Rome taxed urine, and fuller's earth and later soap took its place.",
+      "text": "Fulling cleans woven wool and thickens it by pounding. Stale urine was used for it, and urine was taxed in Rome.",
       "certainty": "consensus",
-      "sources": ["wikipedia-fulling"]
+      "sources": ["wikipedia-fulling", "rrf-bst-fuller"]
+    },
+    {
+      "text": "The fuller’s shop was usually outside the city, for room to spread and dry cloth and because of the odors.",
+      "certainty": "consensus",
+      "sources": ["rrf-bst-fuller"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

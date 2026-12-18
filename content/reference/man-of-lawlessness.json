@@ -11,7 +11,7 @@
   "summary": "The figure Paul says must be revealed before the day of the Lord. Readers have long argued about who he is.",
   "body": [
     "In 2 Thessalonians 2 Paul warns of “the man of lawlessness,” who will exalt himself above every god and sit in the temple of God. The King James Version, following most Greek copies, calls him “the man of sin” and “the son of perdition.” The two oldest complete copies read “lawlessness.”",
-    "Christians have linked him with Daniel's proud king, with the beast of Revelation and with John's word antichrist. Over the centuries readers have named Caligula, Nero, the papacy and a final world ruler. Others see a picture drawn from Daniel rather than one known person."
+    "Christians have linked him with Daniel's proud king, with the beast of Revelation and with John's word antichrist. Over the centuries readers have named Caligula, Nero, the papacy and a final world ruler. Some scholars think Paul was drawing on Daniel and the Antichrist ideas of his day rather than describing one known person."
   ],
   "refs": ["2Thess 2:3", "2Thess 2:8", "Dan 11:36"],
   "claims": [
@@ -21,10 +21,33 @@
       "refs": ["2Thess 2:3", "2Thess 2:8"]
     },
     {
-      "text": "The man of sin has been identified with Caligula, Nero, the papacy and an end-times Antichrist, and some scholars see the writer's own speculation drawn from Daniel. Codex Sinaiticus and Codex Vaticanus read “lawlessness” where most manuscripts read “sin.”",
-      "certainty": "consensus",
-      "sources": ["wikipedia-man-of-sin"]
+      "text": "Who the man of lawlessness is has long been debated. Codex Sinaiticus and Codex Vaticanus read “lawlessness” where most manuscripts read “sin.”",
+      "certainty": "debated",
+      "sources": ["wikipedia-man-of-sin", "rrg-ency-antichrist"],
+      "positions": [
+        {
+          "label": "A figure from Paul's own time",
+          "text": "Readers have named Caligula and Nero.",
+          "sources": ["wikipedia-man-of-sin", "rrg-ency-antichrist"]
+        },
+        {
+          "label": "The papacy",
+          "text": "Some medieval and Protestant writers applied it to the papacy.",
+          "sources": ["wikipedia-man-of-sin", "rrg-ency-antichrist"]
+        },
+        {
+          "label": "A final Antichrist",
+          "text": "Many readers expect a single figure at the end of the age.",
+          "sources": ["wikipedia-man-of-sin"]
+        },
+        {
+          "label": "A pattern drawn from Daniel",
+          "text": "Some scholars see Paul's own picture based on Daniel 8 and 11 and the Antichrist ideas of his day, not a prediction of one person.",
+          "sources": ["wikipedia-man-of-sin"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

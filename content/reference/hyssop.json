@@ -4,9 +4,9 @@
   "placeholder": "artifact-harvest",
   "term": "hyssop",
   "forms": [],
-  "summary": "A small bushy herb whose stems bunch into a brush. Israel used it to put the lamb’s blood on their doorframes at the first Passover.",
+  "summary": "A plant whose stems bunch into a brush, perhaps a wild herb like oregano. Israel used it to mark doorframes with lamb’s blood at Passover.",
   "body": [
-    "The Hebrew word is ezov. Jewish teachers such as Saadia Gaon and Maimonides identified it with a herb, Syrian oregano, that grows wild in Israel. It has a sharp smell and its stems tie easily into a little brush. Today it is the main herb in the spice mix za’atar. It is not the same plant sold as “hyssop” in garden shops.",
+    "The Hebrew word is ezov. Jewish teachers such as Saadia Gaon and Maimonides identified it with a herb, Syrian oregano, that grows wild in Israel. It is aromatic and its stems tie easily into a little brush. Today it is the main ingredient in the spice mix za’atar. Others differ: Easton (1897) thought the caper plant more likely, and some Christian traditions identify it with the garden herb called hyssop.",
     "At the first Passover each family dipped a bunch of hyssop into the lamb’s blood and brushed it on the top and sides of the door (Exodus 12:22). Later laws use it in the same way, for sprinkling in rites of cleansing."
   ],
   "refs": ["Exod 12:22"],
@@ -17,10 +17,28 @@
       "refs": ["Exod 12:22"]
     },
     {
-      "text": "Jewish commentators identified the biblical ezov with Origanum syriacum, an aromatic herb that grows wild in Israel and is easily bunched for sprinkling.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-ezov"]
+      "text": "The plant behind the Hebrew ezov is not certain.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ezov", "rrf-easton-hyssop"],
+      "positions": [
+        {
+          "label": "Syrian oregano",
+          "text": "Jewish commentators such as Saadia Gaon and Maimonides identified ezov with Origanum syriacum, an aromatic herb that grows wild in Israel and is easily bunched for sprinkling.",
+          "sources": ["wikipedia-ezov"]
+        },
+        {
+          "label": "Caper plant",
+          "text": "Easton (1897) thought the caper plant, Capparis spinosa, more probable than marjoram, and called the identity uncertain.",
+          "sources": ["rrf-easton-hyssop"]
+        },
+        {
+          "label": "Garden hyssop",
+          "text": "The Septuagint renders ezov as hyssopos, and some Christian groups identify it with garden hyssop, Hyssopus officinalis.",
+          "sources": ["wikipedia-ezov"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

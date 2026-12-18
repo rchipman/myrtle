@@ -6,7 +6,7 @@
   "summary": "An expert in law. Zenas “the lawyer” may have known Jewish law, like the lawyers in the Gospels, or Roman law. No one knows which.",
   "body": [
     "The Greek word is nomikos, someone skilled in law. In the Gospels it names experts in the Law of Moses, like the lawyer who asked Jesus which commandment is greatest (Matthew 22:35).",
-    "Paul's friend Zenas is the only Christian in the Bible called a lawyer (Titus 3:13). Some think he was trained in Roman law, the kind of man who drew up wills and contracts. Others think he was a teacher of Jewish law who had come to faith.",
+    "Zenas the lawyer is named only in Titus 3:13, where Paul asks that he and Apollos be sent on their way. Scholars debate whether he was trained in Roman law or was a teacher of Jewish law who had come to faith.",
     "The nearest match today might be a lawyer or a scholar of religious law, but it is not clear which one Zenas was."
   ],
   "refs": ["Titus 3:13", "Matt 22:35", "Luke 10:25"],
@@ -22,10 +22,23 @@
       "refs": ["Matt 22:35", "Luke 10:25"]
     },
     {
-      "text": "Whether Zenas was an expert in Jewish law or in Roman law is not known.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-zenas-the-lawyer"]
+      "text": "Whether Zenas was an expert in Jewish law or in Roman law is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-zenas-the-lawyer", "rrf-bst-lawyer"],
+      "positions": [
+        {
+          "label": "Jewish law",
+          "text": "Supporters point to his link with Apollos, a Jew, and to the word for “Law” earlier in Titus.",
+          "sources": ["wikipedia-zenas-the-lawyer"]
+        },
+        {
+          "label": "Roman law",
+          "text": "Opponents point to non-biblical uses of the word and to Paul’s attitude toward law experts in his other letters.",
+          "sources": ["wikipedia-zenas-the-lawyer"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

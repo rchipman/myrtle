@@ -3,10 +3,10 @@
   "kind": "custom",
   "term": "holy kiss",
   "forms": ["kiss of peace", "kiss of love"],
-  "summary": "A greeting among the first Christians, a kiss shared as family. It became the kiss of peace, still passed in many church services.",
+  "summary": "A greeting Paul tells early Christians to share. It became the kiss of peace, still passed in many church services.",
   "body": [
-    "Paul ends four letters by telling believers to greet one another with a holy kiss (1 Corinthians 16:20). In that world a kiss on the cheek was a greeting among family and close friends, so the custom said the church was one family.",
-    "By the middle of the 100s, Justin Martyr says Christians greeted one another with a kiss before the Lord's Supper. Many churches today still share the peace, often with a handshake or a hug instead."
+    "Paul ends four letters by telling believers to greet one another with a holy kiss (1 Corinthians 16:20), and Peter speaks of “the kiss of love” (1 Peter 5:14). Many scholars read this as part of worship, a sign of unity among believers.",
+    "By the middle of the 100s, Justin Martyr says that after the prayers Christians greeted one another with a kiss. Many churches today still share the peace, often with a handshake or a hug instead."
   ],
   "refs": ["1 Cor 16:20", "Rom 16:16", "1 Pet 5:14"],
   "claims": [
@@ -18,8 +18,13 @@
     {
       "text": "The holy kiss became the kiss of peace in Christian worship, described by Justin Martyr and still practiced in various forms.",
       "certainty": "consensus",
-      "sources": ["wikipedia-kiss-of-peace", "justin-first-apology"]
+      "sources": [
+        "wikipedia-kiss-of-peace",
+        "justin-first-apology",
+        "rrf-nce-kiss-of-peace"
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
