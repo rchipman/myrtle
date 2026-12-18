@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "אֲחִימֶלֶךְ",
-    "translit": "ʾAḥimelekh"
+    "translit": "ʾAḥimelekh",
+    "meaning": "brother of a king"
   },
   "aliases": [],
   "placeholder": "priest",
@@ -18,22 +19,132 @@
     {
       "text": "Ahimelech gave David the consecrated bread and the sword of Goliath.",
       "certainty": "scripture",
-      "refs": ["1Sam 21:1-9"]
+      "refs": ["1Sam 21:1-9"],
+      "section": "story"
     },
     {
       "text": "Doeg reported it, and Saul ordered the priests killed.",
       "certainty": "scripture",
-      "refs": ["1Sam 22:9-18"]
+      "refs": ["1Sam 22:9-18"],
+      "section": "end"
     },
     {
       "text": "Jesus pointed to the story when his disciples picked grain on the Sabbath.",
       "certainty": "scripture",
-      "refs": ["Mark 2:25-26"]
+      "refs": ["Mark 2:25-26", "Matt 12:3-4", "Luke 6:3-4"],
+      "section": "later"
     },
     {
       "text": "He came from the family of Eli. In Mark the high priest is named as Abiathar, his son.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ahimelech"]
+      "sources": ["wikipedia-ahimelech"],
+      "section": "family"
+    },
+    {
+      "text": "Ahimelech was the son of Ahitub, and his son Abiathar escaped the killing at Nob and fled to David.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:9", "1Sam 22:20"],
+      "section": "family"
+    },
+    {
+      "text": "Was Ahimelech the same man as Ahijah, the priest with the ephod in Saul's camp?",
+      "certainty": "debated",
+      "refs": ["1Sam 14:3", "1Sam 22:9"],
+      "sources": ["ellicott-1-samuel-21", "wikipedia-ahimelech"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Both are sons of Ahitub, so many take Ahijah to be another form of the name. Ellicott's Commentary thought this probable but not certain.",
+          "sources": ["ellicott-1-samuel-21", "wikipedia-ahimelech"]
+        },
+        {
+          "label": "Brothers",
+          "text": "Dean Payne Smith, quoted in Ellicott's Commentary, thought Ahijah was Ahimelech's younger brother, who served as priest at Saul's camp.",
+          "sources": ["ellicott-1-samuel-21"]
+        }
+      ]
+    },
+    {
+      "text": "The Bread of the Presence was set out each Sabbath and belonged to the priests, to eat in a holy place.",
+      "certainty": "scripture",
+      "refs": ["Lev 24:5-9"],
+      "section": "story"
+    },
+    {
+      "text": "Ahimelech told Saul that none of his servants was as faithful as David and that he knew nothing of any plot.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:14-15"],
+      "section": "words"
+    },
+    {
+      "text": "Doeg the Edomite killed eighty-five priests that day, and Nob was put to the sword.",
+      "certainty": "scripture",
+      "refs": ["1Sam 22:18-19"],
+      "section": "end"
+    },
+    {
+      "text": "His death was seen as part of the fulfilment of the word against Eli's house, that none of his line would reach old age.",
+      "certainty": "tradition",
+      "refs": ["1Sam 2:31-33"],
+      "sources": ["wikipedia-ahimelech"],
+      "section": "end"
+    },
+    {
+      "text": "The title of Psalm 52 sets it after Doeg told Saul that David had gone to Ahimelech's house.",
+      "certainty": "scripture",
+      "refs": ["Ps 52:1"],
+      "section": "later"
+    },
+    {
+      "text": "Why does Mark name Abiathar as high priest when 1 Samuel names Ahimelech?",
+      "certainty": "debated",
+      "refs": ["Mark 2:26", "1Sam 21:1"],
+      "sources": ["cambridge-mark-2"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "A copying slip",
+          "text": "Some suppose a scribe's error crept into the text.",
+          "sources": ["cambridge-mark-2"]
+        },
+        {
+          "label": "Abiathar was there",
+          "text": "Others think Abiathar, already a priest, had charge of the bread, urged his father to give it, and handed it to David himself.",
+          "sources": ["cambridge-mark-2"]
+        }
+      ]
+    },
+    {
+      "text": "Two lists name 'Ahimelech son of Abiathar' as David's priest. He may be a grandson with the same name, or the two names may have been swapped by mistake.",
+      "certainty": "debated",
+      "refs": ["2Sam 8:17", "1Chr 18:16", "1Chr 24:6"],
+      "sources": ["wikipedia-ahimelech"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "A grandson",
+          "text": "Abiathar may have had a son also named Ahimelech, who served under David.",
+          "sources": ["wikipedia-ahimelech"]
+        },
+        {
+          "label": "Names swapped",
+          "text": "Some think the names were turned around by accident in 2 Samuel 8:17.",
+          "sources": ["wikipedia-ahimelech"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud (Sanhedrin 95b) ties the later killing of David's royal line to Saul's killing of the priests of Nob, and the rescue of Joash to the escape of Abiathar.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-ahimelech"],
+      "section": "later"
+    },
+    {
+      "text": "Aert de Gelder painted Ahimelech giving Goliath's sword to David, and Josef Winterhalder the Elder carved David receiving the bread from him for a monastery in Olomouc in 1734.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ahimelech"],
+      "section": "art"
     }
   ],
   "tags": {
@@ -41,5 +152,98 @@
     "people": ["david", "saul", "doeg", "abiathar"],
     "places": ["nob"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ahimelech was the chief priest at Nob, the town of priests near Jerusalem, in the days of King Saul. When David fled from Saul, Ahimelech gave him holy bread and the sword of Goliath. Doeg the Edomite saw it and told Saul, and Saul had Ahimelech and the priests of Nob put to death. Only his son Abiathar escaped. Centuries later, Jesus pointed to the bread David ate that day.[^wikipedia-ahimelech]"
+      ],
+      "when-where": [
+        "Ahimelech served late in Saul's reign, while David was on the run and not yet king. The traditional date for David is about 1000 BC.[^wikipedia-david]",
+        "He was priest at Nob, which the Bible calls “the city of the priests” (1 Samuel 22:19). It lay between Anathoth and Jerusalem, about an hour's ride from the city.[^ellicott-1-samuel-21] Isaiah later pictures an enemy army halting at Nob, “shaking a fist” at Jerusalem (Isaiah 10:32)."
+      ],
+      "family": [
+        "Ahimelech was “son of Ahitub” (1 Samuel 22:9). Through Ahitub he came from the family of Eli, the old priest at Shiloh.[^wikipedia-ahimelech] His son Abiathar escaped Saul and became David's priest (1 Samuel 22:20).",
+        "Saul's camp earlier had a priest called Ahijah, also a son of Ahitub (1 Samuel 14:3). Many think he was the same man as Ahimelech. Ellicott's Commentary thought so too, but noted another view that Ahijah was his younger brother.[^ellicott-1-samuel-21]",
+        "A different Ahimelech, a Hittite, was one of David's men (1 Samuel 26:6)."
+      ],
+      "role": [
+        "He was the leading priest at Nob, where eighty-five priests served (1 Samuel 22:18). Ellicott's Commentary says the tabernacle stood there at that time.[^ellicott-1-samuel-21]",
+        "Part of his work was to ask God for guidance on behalf of others. Doeg said he “inquired of the LORD” for David, and Ahimelech said it was not the first time (1 Samuel 22:10, 15)."
+      ],
+      "story": [
+        "David came to Nob alone. Ahimelech “trembled” and asked, “Why are you alone? Why is no one with you?” (1 Samuel 21:1). David said the king had sent him on a secret mission, which was not true.[^ellicott-1-samuel-21]",
+        "David asked for five loaves. The only bread was the holy Bread of the Presence, which the Law kept for the priests (Leviticus 24:5-9). Ahimelech gave it to him, once David said his men had kept themselves ceremonially clean (1 Samuel 21:4-6).",
+        "Then David asked for a weapon. Ahimelech had only one: “The sword of Goliath the Philistine, whom you killed in the Valley of Elah, is here” (1 Samuel 21:9). David took it.",
+        "Someone was watching. Doeg the Edomite, Saul's chief shepherd, was there that day (1 Samuel 21:7). Later he told Saul, “I saw the son of Jesse come to Ahimelech son of Ahitub at Nob” (1 Samuel 22:9).",
+        "Saul summoned Ahimelech and all his father's family and accused them of plotting with David (1 Samuel 22:11-13)."
+      ],
+      "words": [
+        "Facing Saul, Ahimelech spoke up for David: “Who among all your servants is as faithful as David, the king’s son-in-law, the captain of your bodyguard and honored in your house?” (1 Samuel 22:14).",
+        "Then he pleaded his own innocence: “your servant knew nothing of this whole affair” (1 Samuel 22:15)."
+      ],
+      "character": [
+        "The text shows a careful priest. He was afraid when David arrived alone, and he would give the holy bread only if David's men were clean (1 Samuel 21:1, 4). Ellicott's Commentary reads his fear as unease at seeing the king's son-in-law turn up alone, when he knew Saul and David were at odds.[^ellicott-1-samuel-21]",
+        "He was also honest and brave. Before an angry king he did not blame David to save himself. He praised David's loyalty instead (1 Samuel 22:14)."
+      ],
+      "allies-rivals": [
+        "Ahimelech helped David, though he did not know David was fleeing. David later told Abiathar, “I myself am responsible for the lives of everyone in your father’s house” (1 Samuel 22:22).",
+        "Doeg the Edomite was the informer. Saul, the king Ahimelech served, turned on him."
+      ],
+      "end": [
+        "Saul answered, “You will surely die, Ahimelech, you and all your father’s house!” (1 Samuel 22:16). Saul's own guards would not lift a hand against the priests of the LORD, so Saul ordered Doeg to do it. Doeg killed eighty-five priests that day, and then attacked Nob itself (1 Samuel 22:17-19).",
+        "Only Abiathar escaped. He fled to David with the ephod and told him what had happened (1 Samuel 22:20-21; 23:6). Readers have seen these deaths as part of the word against Eli's house, that none of his line would “reach old age” (1 Samuel 2:31-33).[^wikipedia-ahimelech]"
+      ],
+      "later": [
+        "The title of Psalm 52 sets the psalm after Doeg told Saul, “David has gone to the house of Ahimelech” (Psalm 52:1).",
+        "When the Pharisees complained that Jesus' disciples picked grain on the Sabbath, Jesus asked, “Have you never read what David did when he and his companions were hungry and in need?” (Mark 2:25). Matthew and Luke tell it too (Matthew 12:3-4; Luke 6:3-4).",
+        "Mark says it happened “During the high priesthood of Abiathar” (Mark 2:26), naming the son, not the father. Some think a copyist slipped. Others think Abiathar was already a priest and handed David the bread himself.[^cambridge-mark-2]",
+        "Two lists name “Ahimelech son of Abiathar” among David's priests (2 Samuel 8:17; 1 Chronicles 18:16). This may be a grandson with the same name, or the two names may have been swapped by mistake.[^wikipedia-ahimelech]",
+        "The Talmud links Saul's killing of the priests of Nob to the later killing of David's royal heirs by Athaliah, and Abiathar's escape to the rescue of the boy Joash.[^wikipedia-ahimelech]"
+      ],
+      "art": [
+        "The Dutch painter Aert de Gelder painted Ahimelech handing Goliath's sword to David. A statue in a Czech monastery shows the other gift. It was carved in 1734 by Josef Winterhalder the Elder, and it shows David taking the bread from the priest. It stands in the ceremonial hall of Hradisko Monastery in Olomouc.[^wikipedia-ahimelech]"
+      ],
+      "questions": [
+        "Was Ahimelech right to give the holy bread to hungry men?",
+        "David knew Doeg was there. What does David's later sorrow tell us about him?",
+        "Why do Mark and 1 Samuel name different priests?"
+      ]
+    },
+    "hover": {
+      "role": "Chief priest at Nob",
+      "when-where": "Nob, near Jerusalem, in Saul's day",
+      "story": "Gave David holy bread and a sword"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "8 verses",
+          "label": "of 1 Samuel 21 and 22 name him",
+          "source": "bsb"
+        }
+      ],
+      "later": [
+        {
+          "value": "3 Gospels",
+          "label": "retell the bread he gave David",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Goliath's sword was kept “wrapped in a cloth behind the ephod” (1 Samuel 21:9), a treasured trophy in the sanctuary. David said, “There is none like it; give it to me.”[^ellicott-1-samuel-21]"
+      },
+      "later": {
+        "kind": "in-dispute",
+        "text": "1 Samuel names the priest Ahimelech. Mark says “During the high priesthood of Abiathar” (Mark 2:26). Was it a copying slip, or did Abiathar hand over the bread himself?[^cambridge-mark-2]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "His name means “brother of a king.” Yet a king ordered his death.[^wikipedia-ahimelech]"
+      }
+    }
+  }
 }
