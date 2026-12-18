@@ -1,5 +1,12 @@
 import type { Metadata } from "next";
-import { canonical, describe, entityTitle, idQualifier } from "@/lib/seo";
+import {
+  breadcrumbs,
+  canonical,
+  describe,
+  entityTitle,
+  idQualifier,
+  place,
+} from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { Fragment } from "react";
 import { EraArt } from "@/components/atlas/atlas-timeline";
@@ -544,6 +551,22 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
 
   return (
     <div className="pb-16">
+      <script
+        {...breadcrumbs([
+          ["Glossary", "/glossary"],
+          [e.name, `/glossary/${key}`],
+        ])}
+      />
+      {e.kind === "place" && (
+        <script
+          {...place({
+            name: e.name,
+            description: describe(e.summary),
+            path: `/glossary/${key}`,
+            location: e.location,
+          })}
+        />
+      )}
       <CountOpen kind="glossary" id={glossaryKey(e.kind, e.id)} />
       <Breadcrumb
         items={[

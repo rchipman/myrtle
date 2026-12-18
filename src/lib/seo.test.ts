@@ -9,6 +9,7 @@ import {
   idQualifier,
   eraTitle,
   jsonLd,
+  place,
   referenceTitle,
 } from "./seo";
 
@@ -119,5 +120,25 @@ group("search titles", () => {
       d.startsWith("Ruth is a history book of the Old Testament. In a dark"),
     ).toBe(true);
     expect(d.length).toBeLessThanOrEqual(160);
+  });
+
+  it("gives a Place its coordinates only when the pin is not uncertain", () => {
+    const base = {
+      name: "Babylon",
+      description: "A city.",
+      path: "/glossary/place-babylon",
+    };
+    const sure = parse(
+      place({
+        ...base,
+        location: { lat: 32.5, lon: 44.4, confidence: "certain" },
+      }),
+    );
+    expect(sure["@type"]).toBe("Place");
+    expect(sure.geo.latitude).toBe(32.5);
+    const unsure = parse(
+      place({ ...base, location: { lat: 1, lon: 2, confidence: "uncertain" } }),
+    );
+    expect(unsure.geo).toBeUndefined();
   });
 });

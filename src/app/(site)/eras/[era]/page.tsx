@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonical, describe, eraTitle } from "@/lib/seo";
+import { article, breadcrumbs, canonical, describe, eraTitle } from "@/lib/seo";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
@@ -101,6 +101,19 @@ export default async function EraDoorPage({
       {/* The cover (Rob, 2026-12-08): the era's sketch across the whole
           width from under the era bar, fading into the page at its foot,
           with the plate on it and the eras either side along the bottom. */}
+      <script
+        {...article({
+          headline: door.title,
+          description: describe(door.dek),
+          path: `/eras/${door.era}`,
+        })}
+      />
+      <script
+        {...breadcrumbs([
+          ["Home", "/"],
+          [door.title, `/eras/${door.era}`],
+        ])}
+      />
       <header>
         <div className="relative left-1/2 -mt-(--space-6) w-screen -translate-x-1/2 lg:-mt-(--space-7)">
           <div className="relative h-[22rem] sm:h-[30rem] lg:h-[34rem]">

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { bookDescription, bookTitle, canonical } from "@/lib/seo";
+import { bookDescription, bookTitle, breadcrumbs, canonical } from "@/lib/seo";
 import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
 import Image from "next/image";
@@ -192,6 +192,12 @@ export default async function BookOverviewPage({
 
   return (
     <div className="relative isolate pb-16">
+      <script
+        {...breadcrumbs([
+          ["Books", "/read"],
+          [book.title, `/read/${book.id}`],
+        ])}
+      />
       {/* The book's own sketch across the top, faint, fading out under the
           cover (Rob, 2026-12-08: "drop the blurred background and do a
           sketch for the book"); a book without one yet shows its era's.

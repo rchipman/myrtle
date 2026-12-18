@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonical, describe, referenceTitle } from "@/lib/seo";
+import { breadcrumbs, canonical, describe, referenceTitle } from "@/lib/seo";
 import { glossed } from "@/components/myrtle/glossed";
 import { notFound } from "next/navigation";
 import { ClaimLine } from "@/components/myrtle/claim-line";
@@ -60,6 +60,12 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
 
   return (
     <div className="pb-16">
+      <script
+        {...breadcrumbs([
+          ["Then & Now", "/glossary"],
+          [entry.term, `/reference/${entry.id}`],
+        ])}
+      />
       <Breadcrumb items={[{ label: "Then & Now" }, { label: entry.term }]} />
 
       <article className="mt-6 max-w-3xl">

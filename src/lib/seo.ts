@@ -192,3 +192,34 @@ export function bookDescription(b: {
   const of = b.testament === "OT" ? "the Old Testament" : "the New Testament";
   return describe(`${b.name} is ${kind} of ${of}. ${b.bigIdea}`);
 }
+
+/**
+ * A place on the map as a schema.org Place with its coordinates, only where
+ * the position is certain or likely (an uncertain pin is not data to give a
+ * search engine).
+ */
+export function place(p: {
+  name: string;
+  description: string;
+  path: string;
+  location?: { lat: number; lon: number; confidence: string };
+}) {
+  const geo =
+    p.location && p.location.confidence !== "uncertain"
+      ? {
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: p.location.lat,
+            longitude: p.location.lon,
+          },
+        }
+      : {};
+  return jsonLd({
+    "@type": "Place",
+    name: p.name,
+    description: p.description,
+    url: `${SITE_URL}${p.path}`,
+    ...geo,
+    isPartOf: WEBSITE,
+  });
+}
