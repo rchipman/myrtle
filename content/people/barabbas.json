@@ -8,7 +8,8 @@
   "original": {
     "lang": "greek",
     "text": "Βαραββᾶς",
-    "translit": "Barabbas"
+    "translit": "Barabbas",
+    "meaning": "son of the father"
   },
   "aliases": [],
   "placeholder": "man-first-century",
@@ -18,17 +19,20 @@
     {
       "text": "Mark says Pilate's custom was to release a prisoner at the feast. Barabbas was held with rebels who had committed murder, and the crowd asked for him.",
       "certainty": "scripture",
-      "refs": ["Mark 15:6-15"]
+      "refs": ["Mark 15:6-15"],
+      "section": "story"
     },
     {
       "text": "Luke says Barabbas had been put in prison for an uprising in the city and for murder. John calls him an insurrectionist.",
       "certainty": "scripture",
-      "refs": ["Luke 23:18-19", "John 18:40"]
+      "refs": ["Luke 23:18-19", "John 18:40"],
+      "section": "role"
     },
     {
       "text": "Some manuscripts of Matthew 27:16-17 give his full name as Jesus Barabbas.",
       "certainty": "consensus",
-      "sources": ["wikipedia-barabbas"]
+      "sources": ["wikipedia-barabbas"],
+      "section": "family"
     },
     {
       "text": "Whether the custom of releasing a prisoner at Passover is historical is debated.",
@@ -45,7 +49,75 @@
           "text": "Other writers, such as N. T. Wright, accept it and point to similar pardons in other ancient writings.",
           "sources": ["wikipedia-barabbas"]
         }
-      ]
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "Matthew and Mark say the chief priests stirred up the crowd to ask for Barabbas.",
+      "certainty": "scripture",
+      "refs": ["Matt 27:20", "Mark 15:11"],
+      "section": "story"
+    },
+    {
+      "text": "Pilate released Barabbas and handed Jesus over to be crucified.",
+      "certainty": "scripture",
+      "refs": ["Matt 27:26", "Mark 15:15", "Luke 23:25"],
+      "section": "end"
+    },
+    {
+      "text": "The name Barabbas comes from the Aramaic Bar Abba, son of Abba or son of the father, a name taken from a father. Abba is found as a personal name in a first-century burial in Jerusalem.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-barabbas", "ellicott-matthew-27"],
+      "section": "family"
+    },
+    {
+      "text": "Origen called the reading Jesus Barabbas a corruption, holding that no sinner would bear the name Jesus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-barabbas"],
+      "section": "family"
+    },
+    {
+      "text": "Ellicott's Commentary tentatively links Barabbas's uprising to the riot over Pilate's use of temple funds for an aqueduct.",
+      "certainty": "speculative",
+      "sources": ["ellicott-matthew-27"],
+      "section": "when-where"
+    },
+    {
+      "text": "The two men crucified with Jesus are called robbers, and Ellicott's Commentary guesses they belonged to the same band as Barabbas.",
+      "certainty": "speculative",
+      "refs": ["Matt 27:38", "Mark 15:27"],
+      "sources": ["ellicott-matthew-27"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Luke 23:17, which explains the release, is missing from the earliest manuscripts and may be a later addition.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-barabbas"],
+      "section": "story"
+    },
+    {
+      "text": "A few scholars, such as Hyam Maccoby and Stevan Davies, have argued that Barabbas and Jesus were once the same man in the story. Most scholars do not accept this.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-barabbas"],
+      "section": "outside"
+    },
+    {
+      "text": "The story has been used to blame the Jewish people for Jesus' death. Pope Benedict XVI rejected that reading in 2011, noting that the Greek word means a crowd, not a whole people.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-barabbas"],
+      "section": "outside"
+    },
+    {
+      "text": "Pär Lagerkvist's 1950 novel Barabbas imagines his life after his release. Lagerkvist won the Nobel Prize in Literature in 1951.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-barabbas-novel", "wikipedia-par-lagerkvist"],
+      "section": "art"
+    },
+    {
+      "text": "In the 1961 film Barabbas, with Anthony Quinn, the crucifixion scene was shot during a real total eclipse of the sun on 15 February 1961.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-barabbas-1961-film"],
+      "section": "art"
     }
   ],
   "tags": {
@@ -55,8 +127,93 @@
       "Luke 23:18-25",
       "John 18:39-40"
     ],
-    "people": ["jesus", "pontius-pilate"],
+    "people": ["jesus", "pontius-pilate", "caiaphas"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Barabbas was a prisoner in Jerusalem at the time of Jesus' trial. All four Gospels tell how Pilate offered to release a prisoner at the feast, and the crowd asked for Barabbas instead of Jesus. Mark and Luke say he had taken part in an uprising and committed murder. Pilate set him free, and the Bible never mentions him again.[^wikipedia-barabbas]"
+      ],
+      "when-where": [
+        "Barabbas lived in the first century AD.[^wikipedia-barabbas] He was held in Jerusalem while Pontius Pilate governed Judea, from about AD 26 to 36.[^wikipedia-pontius-pilate] His release came at the Passover feast, on the morning Jesus was tried (John 18:28, 18:39).",
+        "Luke places his crime in the city itself: he had been imprisoned “for an insurrection in the city, and for murder” (Luke 23:19). The Gospels do not say which uprising. Ellicott's Commentary wondered whether it was the riot over Pilate's use of temple money for an aqueduct, but this is a guess.[^ellicott-matthew-27]"
+      ],
+      "family": [
+        "The Gospels name no family for Barabbas. His name is itself a family name. It comes from the Aramaic Bar Abba, son of Abba or son of the father, like the names Bartimaeus and Bartholomew.[^ellicott-matthew-27] Abba is known as a personal name from a first-century burial in Jerusalem.[^wikipedia-barabbas]",
+        "Some old manuscripts of Matthew give his first name too: Jesus Barabbas (Matthew 27:16-17). Jesus was a common name then. Origen, in the 3rd century, thought the reading must be a mistake, but some modern scholars think it is original and that scribes later dropped the name.[^wikipedia-barabbas] Ellicott's Commentary called the evidence “considerable” but not decisive.[^ellicott-matthew-27]"
+      ],
+      "role": [
+        "The Gospels describe Barabbas only by his crimes. Matthew calls him “a notorious prisoner” (Matthew 27:16). Mark says he was “imprisoned with the rebels who had committed murder during the insurrection” (Mark 15:7). John calls him “an insurrectionist” (John 18:40).",
+        "John's Greek word, lēistēs, can mean a bandit. The historian Josephus uses the same word for rebels against Rome, and Robert Eisenman reads Barabbas as one of them.[^wikipedia-barabbas]"
+      ],
+      "story": [
+        "Pilate had a custom of releasing one prisoner at the feast, a prisoner the crowd chose (Mark 15:6). After questioning Jesus, he offered them a choice: “Which one do you want me to release to you: Barabbas, or Jesus who is called Christ?” (Matthew 27:17).",
+        "The chief priests and elders “persuaded the crowds to ask for Barabbas” (Matthew 27:20). In Luke they cry out together, “Away with this man! Release Barabbas to us!” (Luke 23:18). Pilate asked three times what evil Jesus had done, but the crowd kept shouting for him to be crucified (Luke 23:22-23).",
+        "Some Bibles print Luke 23:17, a verse that explains the custom. It is missing from the earliest manuscripts and may have been added later, which is why the BSB leaves it out.[^wikipedia-barabbas]"
+      ],
+      "allies-rivals": [
+        "Mark says Barabbas was held with a group of rebels (Mark 15:7). Matthew and Mark call the two men crucified beside Jesus “robbers” (Matthew 27:38; Mark 15:27). Ellicott's Commentary guessed they came from the same band and the same uprising, though the text does not say so.[^ellicott-matthew-27]"
+      ],
+      "end": [
+        "Pilate gave in. Mark says that, “wishing to satisfy the crowd, Pilate released Barabbas to them” (Mark 15:15). Luke sets the two men side by side: Pilate “released the one imprisoned for insurrection and murder, and he handed Jesus over to their will” (Luke 23:25).",
+        "That is the last the Bible says of him. Where he went and how his life ended are unknown."
+      ],
+      "outside": [
+        "No record outside the Gospels names Barabbas or mentions a custom of releasing a prisoner at Passover. Scholars disagree about the custom. Craig Evans and N. T. Wright accept it and point to pardons in other ancient writers. Geza Vermes, E. P. Sanders and Bart Ehrman doubt it. Raymond Brown thought the scene as told was not historical, but that a prisoner called Barabbas was probably freed around the time of the crucifixion.[^wikipedia-barabbas]",
+        "Some argue the scene must rest on a real memory, since an early Christian writer was unlikely to invent a criminal sharing Jesus' name. A few scholars, such as Hyam Maccoby and Stevan Davies, went further and argued that Barabbas and Jesus were once the same man in the story. Most scholars do not accept that view.[^wikipedia-barabbas]",
+        "The story has been used to blame the Jewish people as a whole for Jesus' death. Pope Benedict XVI rejected that reading in 2011, noting that the Gospel's Greek word means a crowd, not a nation.[^wikipedia-barabbas]"
+      ],
+      "art": [
+        "Samuel Crossman's hymn My Song Is Love Unknown (1684) mentions Barabbas without naming him, as the murderer the crowd chose.[^wikipedia-barabbas] James Tissot painted him in the late 1880s or early 1890s.[^wikipedia-barabbas]",
+        "The Swedish writer Pär Lagerkvist made him the hero of his 1950 novel Barabbas, which follows a man who cannot stop thinking about the one who died in his place. Lagerkvist won the Nobel Prize in Literature the next year.[^wikipedia-barabbas-novel][^wikipedia-par-lagerkvist] The novel was filmed in Sweden in 1953, in Italy in 1961 with Anthony Quinn, and for television in 2012.[^wikipedia-barabbas-novel] The 1961 film shot its crucifixion scene during a real total eclipse of the sun.[^wikipedia-barabbas-1961-film]"
+      ],
+      "questions": [
+        "Why might the crowd have chosen a rebel over Jesus?",
+        "Was Barabbas's first name really Jesus, and why might scribes have left it out?",
+        "Many Christians see Barabbas as a picture of someone set free while another dies in his place. Does the story invite that reading?"
+      ]
+    },
+    "hover": {
+      "role": "Prisoner freed instead of Jesus",
+      "when-where": "Jerusalem, Passover, under Pilate",
+      "story": "The crowd chose him over Jesus"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "4 Gospels",
+          "label": "tell of his release",
+          "source": "bsb"
+        },
+        {
+          "value": "11 verses",
+          "label": "name him",
+          "source": "bsb"
+        }
+      ],
+      "art": [
+        {
+          "value": "1951",
+          "label": "Nobel Prize for the novelist of Barabbas",
+          "source": "wikipedia-par-lagerkvist"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Some manuscripts of Matthew have Pilate ask, in effect, which Jesus the crowd wants: Jesus Barabbas, or Jesus who is called Christ. Scholars still debate which reading is original.[^wikipedia-barabbas]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was there really a custom of freeing a prisoner at Passover? No record outside the Gospels mentions one. Some scholars accept it, others think the scene was shaped to tell the story.[^wikipedia-barabbas]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "The crucifixion scene in the 1961 film Barabbas was shot during a real total eclipse of the sun, on 15 February 1961.[^wikipedia-barabbas-1961-film]"
+      }
+    }
+  }
 }
