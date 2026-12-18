@@ -12,7 +12,7 @@
   },
   "aliases": ["Agrippa", "King Agrippa", "Agrippa II", "Marcus Julius Agrippa"],
   "placeholder": "king-herodian",
-  "summary": "Son of Herod Agrippa I and the last king of Herod's family. With his sister Bernice he heard Paul's defense at Caesarea and said Paul could have been set free.",
+  "summary": "Last king of Herod's family. With his sister Bernice he heard Paul's defense at Caesarea and said Paul could have been freed.",
   "claims": [
     {
       "text": "King Agrippa and Bernice came to Caesarea to greet Festus and heard Paul speak.",
@@ -40,7 +40,7 @@
       "section": "family"
     },
     {
-      "text": "Agrippa was raised at the court of Emperor Claudius in Rome. He was about 17 when his father died, and Claudius kept him in Rome and sent a Roman governor to Judea.",
+      "text": "Agrippa was raised at the court of Emperor Claudius in Rome. He was about 17 when his father died, and Claudius kept him in Rome and sent a Roman procurator to Judea.",
       "certainty": "consensus",
       "sources": ["wikipedia-herod-agrippa-ii"],
       "section": "when-where"
@@ -70,7 +70,11 @@
       "text": "What did Agrippa mean when he asked whether Paul could persuade him so quickly to be a Christian?",
       "certainty": "debated",
       "refs": ["Acts 26:28"],
-      "sources": ["ellicott-acts-26", "cambridge-bible-acts-26"],
+      "sources": [
+        "ellicott-acts-26",
+        "cambridge-bible-acts-26",
+        "jewish-encyclopedia-agrippa-ii"
+      ],
       "section": "words",
       "positions": [
         {
@@ -80,25 +84,35 @@
         },
         {
           "label": "A dry put-off",
-          "text": "Most later commentators, Ellicott and the Cambridge Bible among them, say the Greek means “in a short time” or “with so little,” and hear a mocking or evasive reply.",
-          "sources": ["ellicott-acts-26", "cambridge-bible-acts-26"]
+          "text": "Ellicott and the Cambridge Bible, both old commentaries, say the Greek means “in a little time” or “with little effort,” and hear a sneer or a mocking reply. The Jewish Encyclopedia (old) takes it as a jest.",
+          "sources": [
+            "ellicott-acts-26",
+            "cambridge-bible-acts-26",
+            "jewish-encyclopedia-agrippa-ii"
+          ]
         }
       ]
     },
     {
       "text": "When did Agrippa die?",
       "certainty": "debated",
-      "sources": ["wikipedia-herod-agrippa-ii"],
+      "sources": [
+        "wikipedia-herod-agrippa-ii",
+        "jewish-encyclopedia-agrippa-ii"
+      ],
       "section": "end",
       "positions": [
         {
           "label": "About AD 100",
           "text": "Photius, a ninth-century patriarch of Constantinople, says he died childless at 70, in the third year of Trajan, about AD 100.",
-          "sources": ["wikipedia-herod-agrippa-ii"]
+          "sources": [
+            "wikipedia-herod-agrippa-ii",
+            "jewish-encyclopedia-agrippa-ii"
+          ]
         },
         {
           "label": "Before AD 93 or 94",
-          "text": "Most modern historians, Tessa Rajak among them, think he died before AD 93 or 94, judging from Josephus and inscriptions from his kingdom.",
+          "text": "The modern scholarly consensus, as the Wikipedia article reports it, is that he died before AD 93 or 94, judging from Josephus and inscriptions from his kingdom.",
           "sources": ["wikipedia-herod-agrippa-ii"]
         }
       ]
@@ -110,10 +124,11 @@
     "places": ["caesarea", "caesarea-philippi", "jerusalem", "rome"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Herod Agrippa II was the great-grandson of Herod the Great and the last king of his family. Rome let him rule lands north and east of Galilee and gave him charge of the Jerusalem temple's high priests. In Acts he and his sister Bernice hear Paul at Caesarea and judge him innocent. When the Jews revolted in AD 66 he sided with Rome, and he died about AD 92 or later.[^wikipedia-herod-agrippa-ii]"
+        "Herod Agrippa II was the great-grandson of Herod the Great and the last king of his family. Rome let him rule lands north and east of Galilee and gave him charge of the Jerusalem temple's high priests. In Acts he and his sister Bernice hear Paul at Caesarea and judge him innocent. When the Jews revolted in AD 66 he sided with Rome, and he died in the 90s or about AD 100.[^wikipedia-herod-agrippa-ii]"
       ],
       "when-where": [
         "Agrippa was born about AD 27 or 28 and raised in Rome at the court of the emperor Claudius. He was 17 when his father died in AD 44, and Claudius kept him in Rome and sent a governor to Judea.[^wikipedia-herod-agrippa-ii]",
@@ -121,11 +136,11 @@
       ],
       "family": [
         "His father was Herod Agrippa I, the “King Herod” of Acts 12, and his mother was Cypros. His sisters were Bernice, Mariamne and Drusilla.[^wikipedia-herod-agrippa-ii] Drusilla married the governor Felix, who heard Paul with her (Acts 24:24).",
-        "Bernice was widowed twice, lived at her brother's court and shared his rule. Gossip in Josephus and the Roman poet Juvenal said the two were lovers; it was never proven.[^wikipedia-berenice] Photius says Agrippa died childless.[^wikipedia-herod-agrippa-ii]"
+        "Bernice was widowed twice and spent much of her life at her brother's court, with great influence there. Gossip in Josephus and the Roman poet Juvenal said the two were lovers; it was never proven.[^wikipedia-berenice] Photius says Agrippa died childless.[^wikipedia-herod-agrippa-ii]"
       ],
       "role": [
         "Agrippa was a Jewish king under Rome, but not king of Judea, which a Roman governor ruled. He held the right to oversee the temple in Jerusalem and to name the high priest, and he changed high priests so often that many Jews disliked him.[^wikipedia-herod-agrippa-ii]",
-        "That is why Festus brought Paul to him: he was the expert in Jewish matters. Paul said so: “you are acquainted with all the Jewish customs and controversies” (Acts 26:3)."
+        "Festus hoped the king could help him decide what to write about Paul (Acts 25:26), and Paul called him an expert in Jewish matters: “you are acquainted with all the Jewish customs and controversies” (Acts 26:3)."
       ],
       "story": [
         "When Festus arrived as governor, “King Agrippa and Bernice came down to Caesarea to pay their respects to Festus” (Acts 25:13). Festus told them of a prisoner left by Felix, who had appealed to Caesar. Agrippa said, “I would like to hear this man myself” (Acts 25:22).",
@@ -137,19 +152,19 @@
         "His verdict was for Festus: “This man could have been released if he had not appealed to Caesar” (Acts 26:32)."
       ],
       "character": [
-        "Acts shows a polished, careful king. He knew Paul's world, listened through the speech and judged him innocent, yet gave nothing away about himself.",
-        "Outside Acts he was a builder and a loyal friend of Rome. He spent freely on Berytus, now Beirut, and renamed Paneas, Caesarea Philippi, for Nero, which did not endear him to his own people.[^wikipedia-herod-agrippa-ii][^wikipedia-banias]"
+        "Acts shows a king who knew Paul's world, listened to the whole speech and judged him innocent, yet said nothing of what he himself believed.",
+        "Outside Acts he was a builder and a loyal friend of Rome. He spent freely on Berytus, now Beirut, and renamed his capital Paneas, also called Caesarea Philippi, Neronias in honor of Nero.[^wikipedia-herod-agrippa-ii][^wikipedia-banias]"
       ],
       "allies-rivals": [
         "Rome was his patron, and he stayed loyal to it. In AD 66, under the governor Gessius Florus, he begged the people of Jerusalem to bear their wrongs and not fight Rome. They drove him and Bernice from the city.[^wikipedia-herod-agrippa-ii]",
-        "In the war that followed he sent Vespasian 2,000 archers and horsemen, went with Titus on campaign and was wounded at the siege of Gamla. He saw Jerusalem and its temple destroyed in AD 70.[^wikipedia-herod-agrippa-ii][^wikipedia-first-jewish-roman-war]"
+        "In the war that followed he sent Vespasian 2,000 archers and horsemen, went with Titus on campaign and was wounded at the siege of Gamla. The Jewish Encyclopedia (old) says he stayed with Titus until the temple was destroyed in AD 70.[^wikipedia-herod-agrippa-ii][^jewish-encyclopedia-agrippa-ii]"
       ],
       "end": [
         "After the war Agrippa went to Rome with Bernice, where he was made a praetor and given more land.[^wikipedia-herod-agrippa-ii]",
-        "Photius says he died at 70 in the third year of Trajan, about AD 100. Most historians now think he died earlier, before AD 93 or 94. Either way, the rule of Herod's family ended with him.[^wikipedia-herod-agrippa-ii]"
+        "Photius says he died at 70 in the third year of Trajan, about AD 100. Modern scholarship puts his death earlier, before AD 93 or 94. Either way he left no children.[^wikipedia-herod-agrippa-ii][^jewish-encyclopedia-agrippa-ii]"
       ],
       "later": [
-        "In the King James Version, following the Geneva Bible, his words read “Almost thou persuadest me to be a Christian.” Most modern versions read them differently.[^ellicott-acts-26]",
+        "In the King James Version, following the Geneva Bible, his words read “Almost thou persuadest me to be a Christian.” Ellicott (old) says “almost” must be abandoned.[^ellicott-acts-26]",
         "Paul's speech before him is the third time Acts tells of Paul's conversion, after Acts 9 and 22."
       ],
       "outside": [
@@ -196,15 +211,15 @@
     "callouts": {
       "words": {
         "kind": "in-dispute",
-        "text": "“Almost thou persuadest me,” says the King James Version. Ellicott and the Cambridge Bible say the Greek means “in a short time” or “with so little,” and hear not a king half won but a sneer or a dodge.[^ellicott-acts-26][^cambridge-bible-acts-26]"
+        "text": "“Almost thou persuadest me,” says the King James Version. The old commentaries Ellicott and the Cambridge Bible say the Greek means “in a short time” or “with so little,” and hear not a king half won but a sneer or a dodge.[^ellicott-acts-26][^cambridge-bible-acts-26]"
       },
       "allies-rivals": {
         "kind": "did-you-know",
-        "text": "Only a few years after hearing Paul, Agrippa stood before the crowds in Jerusalem and begged them not to fight Rome. They drove him out, and he ended up fighting on Rome's side.[^wikipedia-herod-agrippa-ii]"
+        "text": "About six years after hearing Paul, Agrippa stood before the crowds in Jerusalem and begged them not to fight Rome. They drove him out, and he ended up fighting on Rome's side.[^wikipedia-herod-agrippa-ii]"
       },
       "family": {
         "kind": "look-closer",
-        "text": "Don't mix up the Herods. Herod the Great is the king of Matthew 2, Antipas the Herod of the Gospels, and Agrippa I the “King Herod” of Acts 12. Acts calls his son, this king, Agrippa.[^wikipedia-herod-the-great][^wikipedia-herod-antipas][^wikipedia-herod-agrippa][^wikipedia-herod-agrippa-ii]"
+        "text": "Don't mix up the Herods. Herod the Great is the king of Matthew 2, Antipas the Herod of the Gospels, and Agrippa I, by the usual identification, the “King Herod” of Acts 12. Acts calls his son, this king, Agrippa.[^wikipedia-herod-the-great][^wikipedia-herod-antipas][^wikipedia-herod-agrippa][^wikipedia-herod-agrippa-ii]"
       }
     }
   }

@@ -68,14 +68,20 @@
         {
           "label": "A later invention",
           "text": "Thomas Römer has argued that Jeroboam I may not have existed and that the editors of Kings transferred the reign of Jeroboam II to Jeroboam I.",
-          "sources": ["wikipedia-jeroboam-ii"]
+          "sources": ["wikipedia-jeroboam", "wikipedia-jeroboam-ii"]
         },
         {
           "label": "Unlikely",
           "text": "Lester L. Grabbe finds this theory unlikely, and there is no consensus.",
-          "sources": ["wikipedia-jeroboam-ii", "wikipedia-jeroboam"]
+          "sources": ["wikipedia-jeroboam", "wikipedia-jeroboam-ii"]
         }
       ]
+    },
+    {
+      "text": "Ellicott's Commentary (old) takes Jeroboam's golden calves as a revival of the wilderness calf, probably suggested by animal worship in Egypt, and sees his priests as drawn from the whole mass of the people because the Levites had largely gone to Judah.",
+      "certainty": "speculative",
+      "sources": ["ellicott-1-kings-12-rp4"],
+      "section": "words"
     }
   ],
   "tags": {
@@ -87,15 +93,15 @@
   "sheet": {
     "sections": {
       "short": [
-        "Jeroboam son of Nebat was the first king of the northern kingdom of Israel, after ten tribes broke away from Rehoboam. Solomon had given him a post over forced labor, and a prophet had told him he would rule. Kings remembers him for the two golden calves he set up at Bethel and Dan, and again and again calls his deed 'the sin of Jeroboam.'[^wikipedia-jeroboam]"
+        "Jeroboam son of Nebat was the first king of the northern kingdom of Israel, after ten tribes broke away from Rehoboam. Solomon had given him a post over forced labor, and a prophet had told him he would rule. Kings remembers him for the two golden calves he set up at Bethel and Dan, and measures later kings of Israel against “the sins that Jeroboam son of Nebat had caused Israel to commit” (2 Kings 14:24).[^wikipedia-jeroboam]"
       ],
       "when-where": [
         "Jeroboam lived in the generation after Solomon, about the late tenth century BC. Scholars place his reign of twenty-two years in about 922 to 901 BC or 931 to 910 BC.[^wikipedia-jeroboam]",
-        "His story begins in Jerusalem, where he served Solomon, runs through Egypt, where he took refuge, and then moves to Shechem, where Israel made him king. After that he built up Shechem and Penuel and set up shrines at Bethel and Dan (1 Kings 12:25-29), and he lived at Tirzah (1 Kings 14:17)."
+        "His story begins in Jerusalem, where he served Solomon, runs through Egypt, where he took refuge, and then moves to Shechem, where Israel made him king. After that he built up Shechem and Penuel and set up shrines at Bethel and Dan (1 Kings 12:25-29), and his wife went home to Tirzah (1 Kings 14:17)."
       ],
       "family": [
         "“Jeroboam son of Nebat was an Ephraimite from Zeredah whose mother was a widow named Zeruah” (1 Kings 11:26). He was a servant of Solomon.",
-        "His son Abijah died young, and another son, Nadab, became king after him (1 Kings 14:17, 14:20). Jeroboam's wife is not named in Kings.[^wikipedia-jeroboam]"
+        "His son Abijah died young, and another son, Nadab, became king after him (1 Kings 14:17, 14:20). The Hebrew text of Kings does not name Jeroboam's wife; the Greek Septuagint calls her Ano.[^wikipedia-jeroboam]"
       ],
       "role": [
         "Solomon saw that Jeroboam was “industrious” and “put him in charge of the whole labor force of the house of Joseph” (1 Kings 11:28). That put him over the very tribes who were most unhappy with the work.",
@@ -109,7 +115,7 @@
       ],
       "words": [
         "Jeroboam's own recorded words are few. The most important are spoken to the people when he sets up the calves: “Here, O Israel, are your gods, who brought you up out of the land of Egypt” (1 Kings 12:28).",
-        "These words echo what Aaron's people said at Sinai, a likeness that Kings leaves for the reader to notice."
+        "These words echo what Aaron's people said at Sinai, a likeness that Kings leaves for the reader to notice (Exodus 32:4). Ellicott's Commentary (old) thought the calves were meant as images of the true God, probably suggested by the animal worship Jeroboam had seen in Egypt.[^ellicott-1-kings-12-rp4]"
       ],
       "character": [
         "Kings does not tell us much about Jeroboam's inner life, except what he said in his heart: he feared that the people would go back to Rehoboam and “kill me” (1 Kings 12:27). His politics came from fear more than faith.",
@@ -121,10 +127,10 @@
       ],
       "later": [
         "Writers of Kings use Jeroboam as a measure. Later kings of Israel are judged because they “did not turn away from all the sins that Jeroboam son of Nebat had caused Israel to commit” (2 Kings 14:24, about Jeroboam II). Centuries later King Josiah “pulled down the altar at Bethel, the high place set up by Jeroboam son of Nebat, who had caused Israel to sin” (2 Kings 23:15).",
-        "Rabbinic writers told many stories about him, and some of them tried to explain why a prophet like Ahijah had been sent to such a man.[^wikipedia-jeroboam]"
+        "Rabbinic writers told many stories about him, calling him learned and arrogant and shutting him out of the world to come.[^wikipedia-jeroboam]"
       ],
       "outside": [
-        "Jeroboam is not named in any inscription from his own time, and the main source is the Bible. Some scholars have questioned whether he existed and think he may be a reflection of the later king Jeroboam II, though there is no consensus.[^wikipedia-jeroboam]",
+        "The Bible is the main source for Jeroboam. Some scholars have questioned whether he existed and think he may be a reflection of the later king Jeroboam II, though there is no consensus.[^wikipedia-jeroboam]",
         "The later Jeroboam is the one with the evidence: a seal found at Megiddo reads 'Belonging to Shema, servant of Jeroboam,' which is usually linked to Jeroboam II.[^wikipedia-jeroboam-ii]"
       ],
       "questions": [
@@ -157,12 +163,13 @@
     "callouts": {
       "role": {
         "kind": "did-you-know",
-        "text": "Jeroboam kept a feast on the fifteenth day of the eighth month, a month 'of his own choosing,' a copy of the Jerusalem festival a month later than Judah's.[^wikipedia-jeroboam]"
+        "text": "Jeroboam kept a feast on the fifteenth day of the eighth month, a copy of Judah's festival a month later, “in the month which he had devised of his own heart” (1 Kings 12:33, old KJV wording).[^wikipedia-jeroboam][^ellicott-1-kings-12-rp4]"
       },
       "outside": {
         "kind": "in-dispute",
         "text": "Did Jeroboam I really exist, or is he a reflection of Jeroboam II? Some scholars say so, though others find that unlikely.[^wikipedia-jeroboam]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

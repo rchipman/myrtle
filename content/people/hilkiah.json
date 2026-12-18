@@ -51,19 +51,19 @@
       "section": "later"
     },
     {
-      "text": "Hilkiah found the book in Josiah's eighteenth year, about 622 BC.",
+      "text": "Hilkiah found the book in Josiah's eighteenth year, about 622 BC. Easton's old dictionary gave 624 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hilkiah"],
+      "sources": ["wikipedia-hilkiah", "easton-hilkiah"],
       "section": "when-where"
     },
     {
       "text": "Most scholars think the book Hilkiah found was a copy of Deuteronomy, or a text that became part of it.",
       "certainty": "consensus",
-      "sources": ["wikipedia-josiah", "wikipedia-hilkiah"],
+      "sources": ["wikipedia-josiah", "wikipedia-hilkiah", "easton-hilkiah"],
       "section": "outside"
     },
     {
-      "text": "A clay seal impression found in Jerusalem reads \"Azariah son of Hilkiah,\" and a seal ring reads \"Hanan son of Hilkiah the priest.\" Some link both to the high priest's sons.",
+      "text": "A clay seal impression found in Jerusalem in 1982, one of fifty-one from those excavations, reads \"Azariah son of Hilkiah,\" and a seal ring reads \"Hanan son of Hilkiah the priest.\" Some link both to the high priest's family.",
       "certainty": "consensus",
       "sources": ["wikipedia-hilkiah"],
       "section": "outside"
@@ -77,15 +77,21 @@
       "positions": [
         {
           "label": "An older book, found",
-          "text": "Many of its laws are older than the collection, and many scholars place the code's writing under Hezekiah or Manasseh, or trace its roots to the northern kingdom.",
+          "text": "Many of its laws are older than the collection. Many scholars place its writing in Hezekiah's reforms, some under Manasseh, and many trace its roots to the northern kingdom.",
           "sources": ["wikipedia-book-of-deuteronomy"]
         },
         {
           "label": "Written for the reform",
-          "text": "William Dever and others argue that priests wrote it in Moses' name and placed it in the temple to be found. Some recent scholars read the whole account as largely legend.",
+          "text": "William Dever argues that priests wrote it in Moses' name and placed it in the temple to be found. Recent scholarship often reads the whole account as largely legend.",
           "sources": ["wikipedia-josiah"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Hilkiah was the high priest under Josiah and found the book of the law while the temple was being cleansed. It lists other men named Hilkiah, among them the father of Eliakim and the father of Jeremiah.",
+      "certainty": "consensus",
+      "sources": ["easton-hilkiah"],
+      "section": "family"
     }
   ],
   "tags": {
@@ -101,7 +107,7 @@
       ],
       "when-where": [
         "Hilkiah served in the temple Solomon built in Jerusalem, during the reign of Josiah, about 640 to 609 BC.[^wikipedia-josiah]",
-        "The finding came “in the eighteenth year of his reign” (2 Kings 22:3), usually dated about 622 BC.[^wikipedia-hilkiah]"
+        "The finding came “in the eighteenth year of his reign” (2 Kings 22:3), usually dated about 622 BC.[^wikipedia-hilkiah] Easton's old dictionary gave 624 BC.[^easton-hilkiah]"
       ],
       "family": [
         "Chronicles places him in the priestly line of Zadok: “Shallum was the father of Hilkiah, Hilkiah was the father of Azariah” (1 Chronicles 6:13). His grandson Seraiah was the father of Jehozadak, who “went into captivity” when Nebuchadnezzar took Judah (1 Chronicles 6:14-15).",
@@ -137,8 +143,8 @@
         "After the exile, Ezra the scribe's line is given as “Ezra son of Seraiah, the son of Azariah, the son of Hilkiah” (Ezra 7:1). In 1805 W. M. L. de Wette argued that the book Hilkiah found was Deuteronomy's law code. Since then most scholars have dated that code to Jerusalem in the 7th century BC.[^wikipedia-book-of-deuteronomy]"
       ],
       "outside": [
-        "Most scholars think Hilkiah's book was a copy of Deuteronomy or a text that became part of it.[^wikipedia-josiah] Whether it was old or new is debated. Some trace its laws to the northern kingdom or to Hezekiah's reign; others, like William Dever, think priests wrote it in Moses' name and placed it to be found.[^wikipedia-book-of-deuteronomy][^wikipedia-josiah]",
-        "Among 51 clay seal impressions dug up in Jerusalem in 1982, one reads “Azariah son of Hilkiah.” A seal ring reads “Hanan son of Hilkiah the priest.” Some link these to the high priest's family.[^wikipedia-hilkiah]"
+        "Most scholars think Hilkiah's book was a copy of Deuteronomy or a text that became part of it.[^wikipedia-josiah] Whether it was old or new is debated. Some trace its laws to the northern kingdom or to Hezekiah's reign, and some to Manasseh's; others, like William Dever, think priests wrote it in Moses' name and placed it to be found.[^wikipedia-book-of-deuteronomy][^wikipedia-josiah]",
+        "One clay seal impression, found in Jerusalem in 1982 and one of fifty-one from those excavations, reads “Azariah son of Hilkiah.” A seal ring reads “Hanan son of Hilkiah the priest.” Some link these to the high priest's family.[^wikipedia-hilkiah]"
       ],
       "questions": [
         "How could a book of the Law be lost inside the temple?",
@@ -162,7 +168,7 @@
       "outside": [
         {
           "value": "51",
-          "label": "seal impressions in the 1982 Jerusalem find",
+          "label": "clay seals from Jerusalem, the Azariah find",
           "source": "wikipedia-hilkiah"
         }
       ]
@@ -181,5 +187,6 @@
         "text": "In 1805 W. M. L. de Wette argued that Hilkiah's book was Deuteronomy's law code. Since then most scholars have dated the code to Jerusalem in the 7th century BC.[^wikipedia-book-of-deuteronomy]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

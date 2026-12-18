@@ -47,7 +47,7 @@
       "positions": [
         {
           "label": "A different mother",
-          "text": "Ellicott's Commentary, citing Josephus, says she was Ahaziah's sister by a different mother, which would make her his half-sister.",
+          "text": "Ellicott's Commentary, citing Josephus, says she was Ahaziah's sister by a different mother; Josephus himself says only that she was his sister by the same father.",
           "sources": ["ellicott-2-kings-11"]
         },
         {
@@ -65,8 +65,8 @@
       "section": "family",
       "positions": [
         {
-          "label": "Doubted",
-          "text": "The scholar Thenius questioned the marriage, which only Chronicles states, as a traditional reading.",
+          "label": "Objected to",
+          "text": "Thenius objected, according to Ellicott's Commentary, that the high priest did not live in the Temple and that the chronicler seemed to contradict himself. Ellicott found neither objection convincing.",
           "sources": ["ellicott-2-kings-11", "ellicott-2-chronicles-22"]
         },
         {
@@ -87,6 +87,12 @@
       "certainty": "consensus",
       "sources": ["wikipedia-athalie", "wikipedia-athalia-handel"],
       "section": "art"
+    },
+    {
+      "text": "Josephus names her Jehosheba, calls her Ahaziah's sister by the same father, and says she was married to the high priest Jehoiada and raised Joash in secret in the temple for six years.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-9"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -133,7 +139,7 @@
         "Chronicles, written later than Kings, retells her deed with a longer form of her name, Jehoshabeath, and adds that she was married to Jehoiada (2 Chronicles 22:11). No other book of the Bible names her."
       ],
       "outside": [
-        "No inscription or record outside the Bible names Jehosheba. The Jewish historian Josephus retold the story and, according to Ellicott's Commentary, gave her a different mother from Ahaziah and agreed that she was Jehoiada's wife.[^ellicott-2-kings-11][^ellicott-2-chronicles-22]",
+        "No inscription or record outside the Bible names Jehosheba. The Jewish historian Josephus retold the story. He calls her Ahaziah's sister by the same father and agrees that she was Jehoiada's wife, and Ellicott's Commentary reads this as giving her a different mother from Ahaziah.[^josephus-antiquities-9][^ellicott-2-kings-11][^ellicott-2-chronicles-22]",
         "Rabbinic tradition debated where she hid the boy. Rabbi Eleazar said it was behind the Holy of Holies, and Rabbi Samuel bar Nahman said it was in an upper room.[^wikipedia-jehoash-of-judah] The Otzar Midrashim lists her among the 23 great righteous women of Israel.[^wikipedia-jehosheba]"
       ],
       "art": [
@@ -178,7 +184,7 @@
     "callouts": {
       "family": {
         "kind": "in-dispute",
-        "text": "Did Jehosheba save the grandson of her own mother? The Bible never says who her mother was. Ellicott's Commentary, following Josephus, says she was born of a different mother from Ahaziah.[^ellicott-2-kings-11][^wikipedia-jehosheba]"
+        "text": "Did Jehosheba save the grandson of her own mother? The Bible never says who her mother was. Ellicott's Commentary, citing Josephus, says she was born of a different mother from Ahaziah.[^ellicott-2-kings-11][^wikipedia-jehosheba]"
       },
       "story": {
         "kind": "look-closer",
@@ -189,5 +195,6 @@
         "text": "Voltaire called Racine's Athalie, in which Jehosheba appears as Josabet, perhaps the masterpiece of mankind.[^wikipedia-athalie]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

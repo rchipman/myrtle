@@ -25,9 +25,28 @@
       "refs": ["2Kgs 10:23"]
     },
     {
-      "text": "In Jeremiah, the Rechabites still refuse wine and live in tents because Jonadab their forefather commanded it.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-rechabites"]
+      "text": "In Jeremiah's day the Rechabites still refused wine and lived in tents, because their forefather Jonadab had commanded it.",
+      "certainty": "scripture",
+      "sources": ["wikipedia-rechabites"],
+      "refs": ["Jer 35:6-8"]
+    },
+    {
+      "text": "Was Jehonadab a Kenite?",
+      "certainty": "debated",
+      "refs": ["1Chr 2:55"],
+      "sources": ["jewish-encyclopedia-jehonadab-rp2", "wikipedia-rechabites"],
+      "positions": [
+        {
+          "label": "A Kenite",
+          "text": "The Jewish Encyclopedia calls him a Kenite and the founder of the Rechabites, reading 1 Chronicles 2:55, which names the Kenites as the father of the house of Rechab.",
+          "sources": ["jewish-encyclopedia-jehonadab-rp2"]
+        },
+        {
+          "label": "Unclear",
+          "text": "A modern reference says the Kenite link is one theory and that the sources are few and unclear.",
+          "sources": ["wikipedia-rechabites"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -35,5 +54,6 @@
     "people": ["jehu"],
     "places": ["samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

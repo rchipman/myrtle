@@ -39,15 +39,15 @@
       "section": "story"
     },
     {
-      "text": "Herod Antipas lived from about 20 BC to about AD 39. He was a son of Herod the Great and ruled Galilee and Perea as tetrarch, meaning \"ruler of a quarter.\"",
+      "text": "Herod Antipas was born about 20 BC and died after AD 39. He was a son of Herod the Great and ruled Galilee and Perea as tetrarch, meaning \"ruler of a quarter.\"",
       "certainty": "consensus",
-      "sources": ["wikipedia-herod-antipas"],
+      "sources": ["wikipedia-herod-antipas", "jewish-encyclopedia-antipas"],
       "section": "role"
     },
     {
-      "text": "He built Tiberias on the Sea of Galilee as his capital. According to Josephus, the emperor Caligula sent him into exile in Gaul in AD 39.",
+      "text": "He built Tiberias on the Sea of Galilee as his capital. Josephus says the emperor Caligula banished him to Lyons in Gaul in AD 39, though he names Spain in another work.",
       "certainty": "consensus",
-      "sources": ["wikipedia-herod-antipas"],
+      "sources": ["wikipedia-herod-antipas", "jewish-encyclopedia-antipas"],
       "section": "end"
     },
     {
@@ -69,9 +69,13 @@
       "section": "allies-rivals"
     },
     {
-      "text": "Antipas's first wife was a daughter of Aretas IV of Nabataea. She left him over his plan to marry Herodias, and Aretas later defeated his army, generally dated to AD 36.",
+      "text": "Antipas's first wife was a daughter of Aretas IV of Nabataea. She left him over his plan to marry Herodias, and Aretas later defeated his army, in the mid-30s AD.",
       "certainty": "consensus",
-      "sources": ["wikipedia-herod-antipas", "wikipedia-aretas-iv"],
+      "sources": [
+        "wikipedia-herod-antipas",
+        "wikipedia-aretas-iv",
+        "jewish-encyclopedia-antipas"
+      ],
       "section": "allies-rivals"
     },
     {
@@ -129,18 +133,19 @@
     "places": ["galilee", "sea-of-galilee"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Herod Antipas was a son of Herod the Great who ruled Galilee and Perea for Rome from 4 BC to AD 39, through all the years Jesus lived there. He imprisoned and beheaded John the Baptist, who had condemned his marriage to Herodias. Luke says Pilate sent Jesus to him on the day of the crucifixion. He built Tiberias on the Sea of Galilee, and he ended his days in exile in Gaul.[^wikipedia-herod-antipas]"
+        "Herod Antipas was a son of Herod the Great who ruled Galilee and Perea for Rome from 4 BC to AD 39, through the years of Jesus' ministry. He imprisoned and beheaded John the Baptist, who had condemned his marriage to Herodias. Luke says Pilate sent Jesus to him on the day of the crucifixion. He built Tiberias on the Sea of Galilee, and he ended his days in exile in Gaul.[^wikipedia-herod-antipas]"
       ],
       "when-where": [
         "When Herod the Great died in 4 BC, Rome divided his kingdom among three sons. Archelaus took Judea, Idumea and Samaria; Philip the lands north and east of the Sea of Galilee; Antipas took Galilee and Perea, the strip east of the Jordan.[^wikipedia-herod-antipas]",
         "So when Joseph feared Archelaus in Judea, he settled the family in Antipas's Galilee (Matthew 2:22). Luke dates John's preaching to the years when “Herod tetrarch of Galilee” ruled (Luke 3:1). Antipas held his land until AD 39.[^wikipedia-herod-antipas]"
       ],
       "family": [
-        "Antipas was a son of Herod the Great and Malthace, a Samaritan woman, and full brother of Archelaus. He was born before 20 BC.[^wikipedia-herod-antipas] His first wife was a daughter of Aretas IV, king of the Nabataeans.[^wikipedia-aretas-iv]",
-        "He then married Herodias, a granddaughter of Herod the Great who was married to one of his half brothers. Mark calls her “his brother Philip’s wife Herodias, whom Herod had married” (Mark 6:17). Josephus names that brother Herod, and says Philip married her daughter.[^josephus-antiquities-18][^wikipedia-herodias]"
+        "Antipas was a son of Herod the Great and Malthace, a Samaritan woman, and full brother of Archelaus. He was born about 20 BC or earlier.[^wikipedia-herod-antipas][^jewish-encyclopedia-antipas] His first wife was a daughter of Aretas IV, king of the Nabataeans.[^wikipedia-aretas-iv]",
+        "He then married his niece Herodias, who was married to one of his half brothers. Mark calls her “his brother Philip’s wife Herodias, whom Herod had married” (Mark 6:17). Josephus names that brother Herod, and says Philip married her daughter.[^josephus-antiquities-18][^wikipedia-herodias]"
       ],
       "role": [
         "Antipas was a tetrarch, “ruler of a quarter,” a client prince under Rome rather than a king.[^wikipedia-herod-antipas] Mark still calls him “King Herod” (Mark 6:14).",
@@ -148,7 +153,7 @@
       ],
       "story": [
         "John the Baptist “rebuked Herod the tetrarch regarding his brother’s wife Herodias and all the evils he had done” (Luke 3:19), and Herod locked him up. Herodias wanted John dead, but Herod protected him (Mark 6:19-20).",
-        "At Herod's birthday banquet, Herodias's daughter danced and pleased him. He swore, “Whatever you ask of me, I will give you, up to half my kingdom!” (Mark 6:23). Prompted by her mother, she asked for John's head on a platter. “The king was consumed with sorrow,” but kept his oath before his guests (Mark 6:26-28).",
+        "At Herod's birthday banquet, Herodias's daughter danced and pleased him. He swore, “Whatever you ask of me, I will give you, up to half my kingdom!” (Mark 6:23). Prompted by her mother, she asked for John the Baptist's death. The king was deeply grieved, but he kept his oath before his guests, and John was killed (Mark 6:26-28).",
         "Later some Pharisees warned Jesus, “Herod wants to kill You” (Luke 13:31). At the trial, Pilate learned that Jesus was a Galilean and sent him to Herod, who was in Jerusalem. “Herod questioned Jesus at great length, but He gave no answer” (Luke 23:9).",
         "Herod and his soldiers mocked Jesus, dressed him in a fine robe and sent him back. “That day Herod and Pilate became friends; before this time they had been enemies” (Luke 23:12). Only Luke tells this part."
       ],
@@ -158,10 +163,10 @@
       ],
       "character": [
         "Mark draws a torn man. Herod “feared John and protected him, knowing that he was a righteous and holy man. When he heard John’s words, he was greatly perplexed; yet he listened to him gladly” (Mark 6:20). Yet a careless oath before his guests cost John his life.",
-        "Jesus' word “fox” suggests a sly, small-time schemer rather than a lion. Josephus speaks of his “suspicious temper.”[^josephus-antiquities-18] At Jesus' trial he wanted only to “see Him perform a miracle” (Luke 23:8)."
+        "Jesus' word “fox” (Luke 13:32) is a sharp one. Josephus speaks of his “suspicious temper.”[^josephus-antiquities-18] At Jesus' trial he wanted only to “see Him perform a miracle” (Luke 23:8)."
       ],
       "allies-rivals": [
-        "His great rival abroad was Aretas IV, whose daughter he set aside for Herodias. Border quarrels followed, and in about AD 36 Aretas destroyed his army.[^wikipedia-herod-antipas][^wikipedia-aretas-iv] At home, Pilate was an enemy until the day of Jesus' trial (Luke 23:12).",
+        "His great rival abroad was Aretas IV, whose daughter he set aside for Herodias. Border quarrels followed, and in about AD 36 Aretas destroyed his army.[^wikipedia-herod-antipas][^wikipedia-aretas-iv] Pilate had been his enemy until the day of Jesus' trial (Luke 23:12).",
         "His own court reached into Jesus' circle. Jesus was supported by “Joanna the wife of Herod’s household manager Chuza” (Luke 8:3), and the church at Antioch had a teacher, Manaen, “who had been brought up with Herod the tetrarch” (Acts 13:1).[^wikipedia-joanna-wife-of-chuza]"
       ],
       "end": [
@@ -214,11 +219,11 @@
       },
       "role": {
         "kind": "did-you-know",
-        "text": "Tiberias was built over a graveyard, which made it unclean for observant Jews, so Antipas filled it with a mix of settlers: Galileans, outsiders, the poor and freed slaves, some made to move there.[^josephus-antiquities-18][^wikipedia-tiberias]"
+        "text": "Tiberias was built over a graveyard, which made it unclean for observant Jews, so Antipas filled it with a mixed crowd: Galileans, outsiders and poor people, some not quite free, and some made to move there.[^josephus-antiquities-18][^wikipedia-tiberias]"
       },
       "story": {
         "kind": "look-closer",
-        "text": "The Gospels never name the girl who danced. Josephus says Herodias had a daughter named Salome, and she is commonly taken to be the dancer, though not always called Salome until the 1800s.[^josephus-antiquities-18][^wikipedia-salome]"
+        "text": "The Gospels never name the girl who danced. Josephus says Herodias had a daughter named Salome, and she is commonly taken to be the dancer, though the Gospels do not name her.[^josephus-antiquities-18]"
       }
     }
   }

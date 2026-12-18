@@ -25,20 +25,25 @@
       "refs": ["1Chr 25:5-6"]
     },
     {
+      "text": "Chronicles calls Heman the king's seer in the words of God.",
+      "certainty": "scripture",
+      "refs": ["1Chr 25:5"]
+    },
+    {
       "text": "Whether this Heman is the Heman the Ezrahite named in Psalm 88 and 1 Kings 4:31 is debated.",
       "certainty": "debated",
       "refs": ["1Kgs 4:31", "Ps 88:1"],
-      "sources": ["wikipedia-heman"],
+      "sources": ["wikipedia-heman", "rp1-easton-heman"],
       "positions": [
         {
           "label": "The same man",
-          "text": "Some readers think the singer of Chronicles and the wise man of Kings are one person, so Psalm 88 is his song.",
-          "sources": ["wikipedia-heman"]
+          "text": "Some readers think the singer of Chronicles and the Heman of Psalm 88 are one man, a Levite and grandson of Samuel.",
+          "sources": ["wikipedia-heman", "rp1-easton-heman"]
         },
         {
           "label": "Two different men",
-          "text": "Others note that \"Ezrahite\" can mean \"of Zerah\", from Judah's family, while the singer was a Levite. Chronicles also lists a Heman among Zerah's sons.",
-          "sources": ["wikipedia-heman"]
+          "text": "Others note that \"Ezrahite\" can mean \"of Zerah\", from Judah's family, while the singer was a Levite. Chronicles and Kings both name a Heman among Zerah's sons, famed for wisdom.",
+          "sources": ["wikipedia-heman", "rp1-easton-heman"]
         }
       ]
     }
@@ -48,5 +53,6 @@
     "people": ["samuel", "asaph", "jeduthun"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

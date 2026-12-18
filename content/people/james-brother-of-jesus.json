@@ -11,7 +11,7 @@
     "translit": "Iakobos"
   },
   "placeholder": "disciple-old",
-  "summary": "A brother of Jesus who led the church in Jerusalem. Paul met him on his first visit there, and later James was one of the three “pillars” who shook Paul's hand. He is not James the son of Zebedee.",
+  "summary": "A brother of Jesus who led the Jerusalem church. Paul met him there and called him a “pillar.” He is not James son of Zebedee.",
   "claims": [
     {
       "text": "On his first visit to Jerusalem, Paul saw none of the other apostles except Peter and “James, the Lord's brother.”",
@@ -34,58 +34,82 @@
       "refs": ["Acts 15:13-21", "Acts 21:18"]
     },
     {
+      "text": "Christ appeared to James, and his brothers did not believe in him during his ministry.",
+      "certainty": "scripture",
+      "refs": ["1Cor 15:7", "John 7:5"]
+    },
+    {
       "text": "Christians differ on how James was Jesus's brother.",
       "certainty": "debated",
-      "sources": ["wikipedia-galatians-1"],
+      "sources": ["wikipedia-james-brother-of-jesus", "cambridge-galatians-1"],
       "positions": [
         {
           "label": "A brother by birth",
-          "text": "Many Protestants read “the Lord's brother” plainly, as a son of Mary and Joseph born after Jesus.",
-          "sources": ["wikipedia-galatians-1"]
+          "text": "Helvidius (about 380), with Tertullian before him, held that Mary had other children, so James was a son of Mary and Joseph born after Jesus.",
+          "sources": ["wikipedia-james-brother-of-jesus"]
         },
         {
-          "label": "A close relative",
-          "text": "Catholic tradition identifies him with James the son of Alphaeus, also called James the Less, a relative of Jesus rather than a son of Mary.",
-          "sources": ["wikipedia-galatians-1"]
+          "label": "A half-brother",
+          "text": "Epiphanius (about 375) held that James was Joseph's son by an earlier wife. The old Cambridge Bible judges this the likeliest view, though it calls the choice close.",
+          "sources": [
+            "wikipedia-james-brother-of-jesus",
+            "cambridge-galatians-1"
+          ]
+        },
+        {
+          "label": "A cousin",
+          "text": "Jerome held that the “brothers” were cousins, which supports Mary's perpetual virginity. He also took the Lord's brother to be James son of Alphaeus, and Catholic tradition agrees. The old Cambridge Bible calls that identification highly improbable and says Paul would have named two of the Twelve.",
+          "sources": [
+            "wikipedia-james-brother-of-jesus",
+            "cambridge-galatians-1"
+          ]
         }
       ]
     },
     {
-      "text": "Christians have long named him as the author of the letter of James, though scholars still debate who wrote it.",
+      "text": "James has long been named as the author of the letter of James, though scholars debate who wrote it.",
       "certainty": "debated",
       "sources": ["wikipedia-epistle-of-james"],
       "positions": [
         {
           "label": "James wrote it",
-          "text": "Many hold that the Lord's brother wrote it from Jerusalem before his death, which fits its Jewish tone and its closeness to the sayings of Jesus.",
+          "text": "The traditional view. Some hold that James had enough Greek education to write it, or that his sayings were gathered and edited by his disciples. The letter's Jewish character is widely recognized.",
           "sources": ["wikipedia-epistle-of-james"]
         },
         {
           "label": "Written in his name",
-          "text": "A common view among scholars is that a later writer used James's name, pointing to the letter's polished Greek and its late acceptance.",
+          "text": "Described as the prevalent scholarly view. Its supporters point to the letter's accomplished Greek, its apparent borrowing from 1 Peter, and its late acceptance, especially in the West.",
           "sources": ["wikipedia-epistle-of-james"]
         }
       ]
     },
     {
-      "text": "James died as a martyr, but the sources disagree on when and how. Josephus says the high priest Ananus had him stoned in 62. Hegesippus, a later Christian writer, places his death just before the Roman siege of Jerusalem.",
+      "text": "James died as a martyr, but the sources disagree on when and how. Josephus says the high priest Ananus had him stoned in 62, and modern scholarship generally trusts that account. Hegesippus, a later Christian writer, links his death to the Roman siege of Judea.",
       "certainty": "debated",
-      "sources": ["wikipedia-james-brother-of-jesus"],
+      "sources": [
+        "wikipedia-james-brother-of-jesus",
+        "eusebius-church-history-2"
+      ],
       "positions": [
         {
           "label": "Josephus",
-          "text": "The Jewish historian Josephus says the high priest Ananus had James stoned in 62, while Rome had no governor in Judea.",
+          "text": "The Jewish historian Josephus says the high priest Ananus had James stoned in 62, after the governor Festus died and before Albinus arrived.",
           "sources": ["wikipedia-james-brother-of-jesus"]
         },
         {
           "label": "Hegesippus",
-          "text": "Hegesippus, quoted by Eusebius, says James was thrown from the temple and then killed, and places it just before the Roman siege.",
+          "text": "Hegesippus, quoted by Eusebius, says James was thrown from the temple and then killed, and that Vespasian besieged the city immediately after. Some historians date this to 69, but Schaff argued Hegesippus gives no date.",
           "sources": [
             "wikipedia-james-brother-of-jesus",
             "eusebius-church-history-2"
           ]
         }
       ]
+    },
+    {
+      "text": "Jerome, followed by Catholic tradition, treats the Lord's brother, James the Less and James son of Alphaeus as one man. Easton's Bible Dictionary (old) does too, calling him head of the Jerusalem church.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-james-brother-of-jesus", "easton-james-rp1"]
     }
   ],
   "tags": {
@@ -101,5 +125,6 @@
     "people": ["peter", "john-son-of-zebedee", "paul", "jesus"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

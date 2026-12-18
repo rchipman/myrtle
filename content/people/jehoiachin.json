@@ -13,7 +13,7 @@
   },
   "aliases": ["Jeconiah", "Coniah"],
   "placeholder": "king-young",
-  "summary": "King of Judah for three months before he surrendered to Nebuchadnezzar and was taken to Babylon. In the thirty-seventh year of his exile he was set free.",
+  "summary": "King of Judah for three months, he surrendered to Nebuchadnezzar and was taken to Babylon. In the thirty-seventh year of his exile he was freed.",
   "claims": [
     {
       "text": "Jehoiachin was eighteen and reigned three months in Jerusalem.",
@@ -36,27 +36,32 @@
     {
       "text": "Clay tablets from Babylon list oil rations for Jehoiachin, king of Judah, and his sons.",
       "certainty": "consensus",
-      "sources": [
-        "wikipedia-jehoiachins-rations-tablets",
-        "wikipedia-jeconiah"
-      ],
+      "sources": ["wikipedia-jehoiachins-rations-tablets"],
       "section": "outside"
     },
     {
       "text": "Whether Jeremiah's word that none of Jehoiachin's descendants would rule was later lifted is read in different ways.",
       "certainty": "debated",
       "refs": ["Jer 22:30", "Hag 2:23", "Matt 1:12"],
-      "sources": ["wikipedia-jeconiah", "wikipedia-zerubbabel"],
+      "sources": [
+        "wikipedia-jeconiah",
+        "wikipedia-zerubbabel",
+        "jewish-encyclopedia-jehoiachin-rp2"
+      ],
       "section": "later",
       "positions": [
         {
           "label": "Lifted",
-          "text": "Rabbinic tradition says he repented in prison and God revoked the decree, so that he became an ancestor of the Messiah; Haggai's signet ring promise to his grandson is often read the same way.",
-          "sources": ["wikipedia-jeconiah", "wikipedia-zerubbabel"]
+          "text": "Rabbinic tradition says he repented and God revoked the decree, so that he became an ancestor of the Messiah; Haggai's signet-ring promise to his grandson is sometimes read as a sign the line was restored.",
+          "sources": [
+            "wikipedia-jeconiah",
+            "wikipedia-zerubbabel",
+            "jewish-encyclopedia-jehoiachin-rp2"
+          ]
         },
         {
           "label": "It held",
-          "text": "Others note that no descendant of his ever ruled Judah as king: his grandson Zerubbabel was a Persian governor, and scholars differ on whether Haggai promised more.",
+          "text": "Others note that no descendant of his ever ruled Judah as king: his grandson Zerubbabel was a Persian-appointed governor, and scholars differ on whether Haggai promised kingship.",
           "sources": ["wikipedia-zerubbabel"]
         }
       ]
@@ -104,14 +109,15 @@
     "places": ["jerusalem", "babylon"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Jehoiachin, also called Jeconiah and Coniah, was a king of Judah for only three months. In 597 BC, at eighteen, he surrendered Jerusalem to Nebuchadnezzar and was taken to Babylon with his family and thousands of his people.[^wikipedia-jeconiah] In the thirty-seventh year of his exile, about 562 BC, a new king of Babylon set him free and gave him a seat at his table (2 Kings 25:27-30). Clay tablets from Babylon still list his rations.[^wikipedia-jehoiachins-rations-tablets]"
       ],
       "when-where": [
-        "Jehoiachin was born in Jerusalem near the end of the 600s BC, the son of King Jehoiakim. He was eighteen when he became king (2 Kings 24:8). One reading places the start of his reign in December 598 BC; it lasted three months and ten days (2 Chronicles 36:9).[^wikipedia-jeconiah]",
-        "The Babylonian Chronicle dates the capture of Jerusalem to the second day of Adar, 16 March 597 BC.[^wikipedia-jeconiah] He lived the rest of his life in Babylon, first as a prisoner and, from about 562 BC, as a guest at the court.[^wikipedia-jeconiah][^wikipedia-amel-marduk]"
+        "He was the son of King Jehoiakim, and eighteen when he became king (2 Kings 24:8). One reading places the start of his reign in December 598 BC; it lasted three months and ten days (2 Chronicles 36:9).[^wikipedia-jeconiah]",
+        "The Babylonian Chronicle dates the capture of Jerusalem to the second day of Adar, 16 March 597 BC.[^wikipedia-jeconiah] He lived the rest of his life in Babylon. The Bible has him released in the first year of Amel-Marduk, Nebuchadnezzar's son, whose reign began in 562 BC.[^wikipedia-amel-marduk] Rabbinic tradition adds that he was held in solitary confinement before that.[^jewish-encyclopedia-jehoiachin-rp2]"
       ],
       "family": [
         "His father was Jehoiakim and his grandfather Josiah. His mother was “Nehushta daughter of Elnathan; she was from Jerusalem” (2 Kings 24:8). His uncle Mattaniah, renamed Zedekiah, became king after him (2 Kings 24:17). He had wives, for they went into exile with him (2 Kings 24:15).",
@@ -143,12 +149,12 @@
         "Haggai later turns that picture around for his grandson: “I will make you like My signet ring, for I have chosen you” (Haggai 2:23). Matthew lists him in Jesus' family tree: “After the exile to Babylon: Jeconiah was the father of Shealtiel” (Matthew 1:12). How the curse and the promise fit together is read in different ways.[^wikipedia-jeconiah][^wikipedia-zerubbabel]"
       ],
       "outside": [
-        "Between 1899 and 1917 Robert Koldewey's dig at Babylon found clay tablets in a vaulted building near the Ishtar Gate. Written in Akkadian cuneiform, they list oil rations for captives and craftsmen at the court, and they name Ya'u-kīnu, “king of the land of Yahudu,” with five royal sons.[^wikipedia-jehoiachins-rations-tablets] One line reads “2½ sila for the five sons of the Judean king,” a sila being about 800 ml.[^wikipedia-jehoiachins-rations-tablets]",
-        "The tablets are usually dated about 592 BC, though the archive runs from about 595 to 570 BC.[^wikipedia-jeconiah][^wikipedia-jehoiachins-rations-tablets] One of them, VAT 16378, is in the Pergamon Museum in Berlin.[^wikipedia-jehoiachins-rations-tablets] The Babylonian Chronicle, a separate record, gives the date Jerusalem fell to Nebuchadnezzar in 597 BC.[^wikipedia-jeconiah][^wikipedia-babylonian-chronicles]",
-        "Later Jewish tradition tells more: that his wife was later allowed to join him in prison, and that he repented there. These stories come from rabbinic writings and are not in the Bible.[^wikipedia-jeconiah]"
+        "Between 1899 and 1917 Robert Koldewey's dig at Babylon found clay tablets in a vaulted building near the Ishtar Gate. Written in Akkadian cuneiform, they list rations of oil for people at the court, and one names Ya'u-kīnu, “king of the land of Yahudu,” with five royal sons.[^wikipedia-jehoiachins-rations-tablets] One line reads “2½ sila for the five sons of the Judean king,” a sila being about 800 ml.[^wikipedia-jehoiachins-rations-tablets]",
+        "The archive is dated to the Neo-Babylonian period, about 595 to 570 BC.[^wikipedia-jehoiachins-rations-tablets] One of them, VAT 16378, is in the Pergamon Museum in Berlin.[^wikipedia-jehoiachins-rations-tablets] The Babylonian Chronicle, a separate record, gives the date Jerusalem fell to Nebuchadnezzar in 597 BC.[^wikipedia-jeconiah]",
+        "Later Jewish tradition tells more: that he repented in prison, that God lifted the decree against his line, and that his wife was allowed to share his cell. These stories come from rabbinic writings, not the Bible.[^jewish-encyclopedia-jehoiachin-rp2]"
       ],
       "art": [
-        "Michelangelo painted him in one of the lunettes of the Sistine Chapel, among Jesus' ancestors, with Josiah and Shealtiel. Guillaume Rouillé's book of portraits, published in 1553, gave him an imagined face, and William Hole later drew his surrender to Nebuchadnezzar.[^wikipedia-jeconiah]"
+        "Michelangelo painted him in one of the lunettes of the Sistine Chapel, among Jesus' ancestors, with Josiah and Shealtiel. Guillaume Rouillé's book of portraits, published in 1553, includes a portrait of him, and William Hole (1846-1917) drew his surrender to Nebuchadnezzar.[^wikipedia-jeconiah]"
       ],
       "questions": [
         "Was Jehoiachin right to surrender the city?",
@@ -197,15 +203,15 @@
     "callouts": {
       "when-where": {
         "kind": "look-closer",
-        "text": "Was he eight or eighteen? 2 Kings 24:8 says eighteen. The traditional Hebrew text of 2 Chronicles 36:9 says eight. The BSB, like many translations, reads eighteen in both places.[^wikipedia-jeconiah]"
+        "text": "Was he eight or eighteen? 2 Kings 24:8 says eighteen. The traditional Hebrew text of 2 Chronicles 36:9 says eight; the Greek and Syriac versions say eighteen, and scholars treat eight as a copying slip. The BSB reads eighteen in both places.[^wikipedia-jeconiah]"
       },
       "outside": {
         "kind": "did-you-know",
-        "text": "Jehoiachin is one of the few kings of Judah named in a Babylonian record. A ration list found near the Ishtar Gate gives oil to “the king of Judah” and his five sons, alongside other captives and craftsmen at the court.[^wikipedia-jehoiachins-rations-tablets]"
+        "text": "A Babylonian record names him. A ration list found near the Ishtar Gate gives oil to “Ya'u-kīnu, king of the land of Yahudu,” and to five royal sons.[^wikipedia-jehoiachins-rations-tablets]"
       },
       "later": {
         "kind": "in-dispute",
-        "text": "Jeremiah says none of his descendants would sit on David's throne (Jeremiah 22:30), yet Matthew traces Jesus' line through him. Rabbinic tradition says he repented and the decree was lifted; others say no son of his ever reigned, and the promise passed in another way.[^wikipedia-jeconiah]"
+        "text": "Jeremiah says none of his descendants would sit on David's throne (Jeremiah 22:30), yet Matthew traces Jesus' line through him. Rabbinic tradition says he repented and the decree was lifted; others say no son of his ever reigned, and the promise passed in another way.[^wikipedia-jeconiah][^jewish-encyclopedia-jehoiachin-rp2]"
       }
     }
   }

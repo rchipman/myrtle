@@ -15,7 +15,7 @@
   "summary": "A prophetess in Jerusalem in Josiah's day. When the book of the law was found, the king's men went to her to ask the LORD.",
   "claims": [
     {
-      "text": "Hilkiah, Shaphan and others went to Huldah the prophetess, who lived in the Second District of Jerusalem.",
+      "text": "Hilkiah, Ahikam, Achbor, Shaphan and Asaiah went to Huldah the prophetess, who lived in the Second District of Jerusalem.",
       "certainty": "scripture",
       "refs": ["2Kgs 22:14"]
     },
@@ -25,9 +25,14 @@
       "refs": ["2Kgs 22:16-20"]
     },
     {
-      "text": "In the Talmud, one teacher says Josiah sent to Huldah rather than Jeremiah because women are more compassionate.",
+      "text": "In the Talmud, the school of Rabbi Shila says Josiah sent to Huldah rather than Jeremiah because women are more compassionate, and he hoped her answer would not be too harsh.",
       "certainty": "tradition",
       "sources": ["talmud-megillah-14b"]
+    },
+    {
+      "text": "Besides Huldah, only Miriam and Deborah are plainly called prophetesses in the Old Testament.",
+      "certainty": "consensus",
+      "sources": ["rp1-easton-huldah"]
     },
     {
       "text": "The Huldah Gates in the south wall of the Temple Mount are named after her.",
@@ -40,5 +45,6 @@
     "people": ["josiah", "hilkiah", "shaphan"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

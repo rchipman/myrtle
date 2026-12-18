@@ -27,7 +27,7 @@
       "refs": ["Mark 1:9", "Mark 1:14-15"]
     },
     {
-      "text": "Jesus was crucified in Judea under the Roman prefect Pontius Pilate.",
+      "text": "Jesus was crucified in Judea under the Roman prefect Pontius Pilate. Tacitus says Christus was put to death in the reign of Tiberius by sentence of Pilate, whom he calls procurator.",
       "certainty": "consensus",
       "sources": [
         "tacitus-annals-15",
@@ -47,10 +47,15 @@
         },
         {
           "label": "AD 33",
-          "text": "Others prefer Friday 3 April AD 33, which also fits Pilate's years in office.",
+          "text": "Others prefer Friday 3 April AD 33. Both dates fall within Pilate's years in office, about AD 26 to 36.",
           "sources": ["wikipedia-crucifixion-of-jesus"]
         }
       ]
+    },
+    {
+      "text": "Jesus is the Greek form of the Hebrew name Joshua, and he was known as Jesus of Nazareth after his family settled in Nazareth.",
+      "certainty": "consensus",
+      "sources": ["easton-jesus-rp5"]
     },
     {
       "text": "Mark reports that women found Jesus' tomb empty and that a young man there said he had risen.",
@@ -64,5 +69,6 @@
     "places": ["nazareth", "galilee", "jerusalem"],
     "themes": ["kingdom-of-god", "messiah"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

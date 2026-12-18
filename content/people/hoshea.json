@@ -30,9 +30,9 @@
       "refs": ["2Kgs 17:6"]
     },
     {
-      "text": "Assyrian records say Tiglath-Pileser III put Hoshea on the throne.",
+      "text": "Assyrian records say Tiglath-Pileser III put Hoshea on the throne after Pekah was overthrown.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hoshea"]
+      "sources": ["wikipedia-hoshea", "rp1-easton-hoshea"]
     }
   ],
   "tags": {
@@ -40,5 +40,6 @@
     "people": ["shalmaneser"],
     "places": ["samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

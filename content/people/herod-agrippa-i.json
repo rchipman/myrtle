@@ -12,7 +12,7 @@
   },
   "aliases": ["Herod", "King Herod", "Agrippa I"],
   "placeholder": "king-herodian",
-  "summary": "A grandson of Herod the Great who ruled Judea as king for about three years. Acts calls him King Herod. He had James killed and Peter jailed, and died suddenly at Caesarea in about the year 44.",
+  "summary": "Grandson of Herod the Great, king of Judea AD 41 to 44. Acts says he had James killed, jailed Peter and died suddenly at Caesarea.",
   "claims": [
     {
       "text": "King Herod had James the brother of John put to death with the sword and arrested Peter.",
@@ -25,12 +25,12 @@
       "refs": ["Acts 12:21-23"]
     },
     {
-      "text": "Josephus also tells of Agrippa's sudden death at Caesarea in AD 44, after he was hailed as a god at a festival.",
+      "text": "Josephus also tells of Agrippa's sudden death at Caesarea in AD 44, at games in honor of the emperor, after the crowd hailed him as superior to a mortal.",
       "certainty": "consensus",
-      "sources": ["wikipedia-herod-agrippa"]
+      "sources": ["wikipedia-herod-agrippa", "jewish-encyclopedia-agrippa-i"]
     },
     {
-      "text": "Herod's brother Aristobulus Minor, his sister Herodias and his uncle Herod Antipas shaped his early life, and his wife Cypros bore Herod Agrippa II.",
+      "text": "Agrippa's sister Herodias was the wife of his uncle Herod Antipas, and his wife Cypros bore Herod Agrippa II.",
       "certainty": "consensus",
       "sources": ["wikipedia-herod-agrippa-i"],
       "section": "family"
@@ -48,25 +48,25 @@
       "section": "story"
     },
     {
-      "text": "Agrippa helped make his boyhood friend Claudius emperor in AD 41, and was rewarded with Judea, Idumea and Samaria, so he ruled a land as large as Herod the Great's.",
+      "text": "Agrippa helped Claudius become emperor in AD 41 and was rewarded with Judea, Idumea and Samaria, so he ruled a land as large as Herod the Great's.",
       "certainty": "consensus",
-      "sources": ["wikipedia-herod-agrippa-i"],
+      "sources": ["wikipedia-herod-agrippa-i", "jewish-encyclopedia-agrippa-i"],
       "section": "when-where"
     },
     {
       "text": "What killed Agrippa I is unknown.",
       "certainty": "debated",
-      "sources": ["wikipedia-herod-agrippa-i"],
+      "sources": ["wikipedia-herod-agrippa-i", "ellicott-acts-12"],
       "section": "end",
       "positions": [
         {
           "label": "A judgment from God",
-          "text": "Acts says an angel struck him down for not giving glory to God, and Josephus describes sudden pain in his belly after the crowd hailed him as a god.",
-          "sources": ["wikipedia-herod-agrippa-i"]
+          "text": "Acts says an angel struck him down for not giving glory to God, and Josephus describes sudden pain in his belly after the crowd hailed him as a god. Ellicott (old) says the disease was probably one read as divine punishment.",
+          "sources": ["wikipedia-herod-agrippa-i", "ellicott-acts-12"]
         },
         {
           "label": "Poison",
-          "text": "Several researchers think Romans worried about his ambitions, or the Syrian governor Marsus, may have poisoned him.",
+          "text": "Some researchers think Romans who worried about his ambitions, or the Syrian governor Marsus, may have poisoned him.",
           "sources": ["wikipedia-herod-agrippa-i"]
         }
       ]
@@ -78,48 +78,49 @@
     "places": ["caesarea", "jerusalem"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Herod Agrippa I was a grandson of Herod the Great, raised at the emperor's court in Rome, who ruled Judea as king from AD 41 to 44. Acts calls him simply King Herod. He killed James the brother of John and arrested Peter, and then died suddenly at Caesarea. He was the last client king to hold Herod the Great's whole kingdom.[^wikipedia-herod-agrippa-i]"
+        "Herod Agrippa I was a grandson of Herod the Great, raised in Rome with the emperor's family, who ruled Judea as king from AD 41 to 44. Acts calls him simply King Herod. He killed James the brother of John and arrested Peter, and then died suddenly at Caesarea. He ruled a land as large as Herod the Great's.[^wikipedia-herod-agrippa-i]"
       ],
       "when-where": [
-        "Agrippa was born in Caesarea about 11 BC and died about AD 44, so his whole life ran from Augustus to Claudius. He spent his boyhood and youth in Rome with the emperor's family, came back to Judea in debt, and then rose again under Caligula, who gave him the lands of Philip and Lysanias in 37 and Galilee and Perea in 40.[^wikipedia-herod-agrippa-i]",
+        "Agrippa was born in Caesarea about 11 BC and died about AD 44, so his whole life ran from Augustus to Claudius. He spent his boyhood and youth in Rome with the emperor's family, ran into debt there, and then rose again under Caligula, who gave him the lands of Philip and Lysanias in 37 and, after Antipas was banished in 39, Galilee and Perea.[^wikipedia-herod-agrippa-i]",
         "In 41 Claudius added Judea, Idumea and Samaria, so Agrippa ruled a territory as large as his grandfather's. He lived partly in Jerusalem, his holy city, and partly in Caesarea, his 'little Rome.'[^wikipedia-herod-agrippa-i]"
       ],
       "family": [
         "His father was Aristobulus IV, a son of Herod the Great and Mariamne the Hasmonean. Herod had Aristobulus executed in 7 BC, when Agrippa was about three or four. His mother was Berenice. This made Agrippa a descendant of both the Hasmonean and the Herodian families. His parents named him for Marcus Agrippa, a close helper of Augustus.[^wikipedia-herod-agrippa-i]",
-        "Around AD 26 he married his cousin Cypros, and they had a son, Herod Agrippa II. His daughter Berenice later married into a leading Jewish family of Alexandria. His sister Herodias was the wife of his uncle Herod Antipas, and his brother Herod of Chalcis shared the work of speaking for the Jews with Claudius.[^wikipedia-herod-agrippa-i]"
+        "Around AD 26 he married his cousin Cypros, and they had a son, Herod Agrippa II. His daughter Berenice later married into a leading Jewish family of Alexandria. His sister Herodias was the wife of his uncle Herod Antipas, and his brother Herod received the kingdom of Chalcis from Claudius at Agrippa's request.[^jewish-encyclopedia-agrippa-i][^wikipedia-herod-agrippa-i]"
       ],
       "role": [
         "Agrippa was a client king: a ruler under Rome's patronage, who held his throne because the emperors were his friends. Claudius gave him the title 'king, friend and ally of the Roman people.'[^wikipedia-herod-agrippa-i]",
-        "He won the loyalty of many Jews. Agrippa spoke up for the Jews with the Roman authorities, read the Law in the temple at the feast of Sukkot, and appointed three high priests during his short reign.[^wikipedia-herod-agrippa-i] But he also paid for theaters, baths and gladiator shows in Greek cities, and he started to raise the walls of Jerusalem until the Syrian governor Marsus stopped it.[^wikipedia-herod-agrippa-i]"
+        "He won the loyalty of many Jews. Agrippa spoke up for the Jews with the Roman authorities, read the Law in the temple at the feast of Sukkot, and appointed three high priests during his short reign.[^wikipedia-herod-agrippa-i] But he also paid for public buildings and shows in Greek cities such as Berytus, and he started to raise the walls of Jerusalem until the Syrian governor Marsus stopped it.[^wikipedia-herod-agrippa-i]"
       ],
       "story": [
-        "Acts brings Agrippa in at a single point, and he is known there only as King Herod. “About that time, King Herod reached out to harm some who belonged to the church. He had James, the brother of John, put to death with the sword” (Acts 12:1-2). James is the first of the Twelve whose death the New Testament records.",
+        "Acts brings Agrippa in at a single point, and he is known there only as King Herod. “About that time, King Herod reached out to harm some who belonged to the church. He had James, the brother of John, put to death with the sword” (Acts 12:1-2).",
         "“Seeing that this pleased the Jews, Herod proceeded to seize Peter during the Feast of Unleavened Bread” (Acts 12:3). He put Peter in prison, “handing him over to be guarded by four squads of four soldiers each,” and meant to bring him out to the people after the Passover (Acts 12:4). “So Peter was kept in prison, but the church was fervently praying to God for him” (Acts 12:5).",
         "An angel led Peter out in the night. Peter said, “Now I know for sure that the Lord has sent His angel and rescued me from Herod’s grasp” (Acts 12:11). When Herod could not find him, he “examined the guards and ordered that they be executed.” Then he went down to Caesarea (Acts 12:19).",
         "There he was in a “furious dispute” with Tyre and Sidon, whose people depended on his country for food, and they came to ask for peace (Acts 12:20). “On the appointed day, Herod donned his royal robes, sat on his throne, and addressed the people. And they began to shout, ‘This is the voice of a god, not a man!’” (Acts 12:21-22).",
         "“Immediately, because Herod did not give glory to God, an angel of the Lord struck him down, and he was eaten by worms and died. But the word of God continued to spread and multiply” (Acts 12:23-24)."
       ],
       "words": [
-        "Acts records no speech by Herod, only what the crowd shouted at him. Josephus, the Jewish historian, gives the crowd's words too: that they had honored the king as a man but would now call him more than mortal. He adds that Agrippa scolded his friends for the flattery and accepted that he would die.[^wikipedia-herod-agrippa-i]",
-        "A rabbinic story gives him a gentler voice. At the reading of the Law, when he reached the rule that Israel may not set a foreigner over itself, he wept, and the people told him he was their brother. That is told in the Mishnah, a Jewish text written long after.[^wikipedia-herod-agrippa-i]"
+        "Acts records no speech by Herod, only what the crowd shouted at him. Josephus, the Jewish historian, gives the crowd's words too: that they had honored the king as a man but would now call him more than mortal. He adds that Agrippa took the sight of an owl as an ill omen.[^wikipedia-herod-agrippa-i]",
+        "A rabbinic story gives him a gentler voice. At the reading of the Law, when he reached the rule that Israel may not set a foreigner over itself, he wept, and the sages reassured him. That is told in the Mishnah, a Jewish text written long after.[^wikipedia-herod-agrippa-i]"
       ],
       "character": [
-        "The sources paint a mixed man. Agrippa was clever and well connected, and as a young man in Rome he ran into debt through a costly lifestyle, borrowing money in several cities and fleeing when creditors came.[^wikipedia-herod-agrippa-i]",
-        "Once king, he tried to please both his Jewish and his Greek subjects. Jewish writers remembered him as pious, and pagan cities he had spent money on cheered when he died.[^wikipedia-herod-agrippa-i] Luke shows the other side: a king who had James killed, and then jailed Peter when he saw it pleased the crowd."
+        "The sources paint a mixed man. Agrippa was clever and well connected, and as a young man in Rome he ran into debt through a lavish lifestyle.[^wikipedia-herod-agrippa-i]",
+        "Once king, he tried to please both his Jewish and his Greek subjects. The Jewish Encyclopedia (old) says he honored the Law, celebrated the Feast of Tabernacles with the people, and was mourned when he died.[^jewish-encyclopedia-agrippa-i] Luke shows the other side: a king who had James killed, and then jailed Peter when he saw it pleased the crowd."
       ],
       "end": [
-        "Agrippa died in 44, after three years as king over Judea. Acts says he was struck down at Caesarea after the crowd hailed him as a god (Acts 12:23). Josephus has him at games in honor of the emperor, in dazzling silver robes. He saw an owl, took it as a bad sign, felt a sharp pain in his belly and died after five days, at 53.[^wikipedia-herod-agrippa-i]",
-        "Claudius did not give the kingdom to his son Agrippa II, who was still young. He made it a Roman province under the procurator Cuspius Fadus, and the hopes Jews had of a free kingdom may have helped lead to the revolt some twenty years later.[^wikipedia-herod-agrippa-i]"
+        "Agrippa died in 44, after three years as king over Judea. Acts says he was struck down at Caesarea after the crowd hailed him as a god (Acts 12:23). Josephus has him at games in honor of the emperor, in dazzling silver robes. He saw an owl, took it as a bad sign, felt a sharp pain in his belly and died within five days, at 53, according to Ellicott (old).[^ellicott-acts-12]",
+        "Claudius did not give the kingdom to his son Agrippa II, who was still young. He made it a Roman province under the procurator Cuspius Fadus.[^wikipedia-herod-agrippa-i]"
       ],
       "later": [
-        "Christian tradition has long taken the king named Herod in Acts 12 to be Agrippa I.[^wikipedia-herod-agrippa-i] His son Agrippa II became the king before whom Paul later spoke, and his line ended with him.[^wikipedia-herod-agrippa-i]",
-        "Agrippa's death was seen by some of his own time as a punishment for blasphemy. Josephus, like Luke, tells of it as a warning against pride.[^wikipedia-herod-agrippa-i]"
+        "Christian tradition has long taken the king named Herod in Acts 12 to be Agrippa I.[^wikipedia-herod-agrippa-i] His son Agrippa II became the king before whom Paul later spoke, who died childless.[^jewish-encyclopedia-agrippa-ii]",
+        "The Jewish Encyclopedia (old) says Christians saw his death as a judgment for his hostility to their community, citing Acts 12.[^jewish-encyclopedia-agrippa-i]"
       ],
       "outside": [
-        "We know much more about Agrippa from outside the Bible than from it. Josephus tells his life in the Antiquities of the Jews and the Jewish War, and the Roman historian Cassius Dio and the Jewish writer Philo also mention him. Philo's account shows him asking Caligula not to put a statue in the temple.[^wikipedia-herod-agrippa-i]",
+        "We know much more about Agrippa from outside the Bible than from it. Josephus tells his life in the Antiquities of the Jews and the Jewish War, and the Roman historian Cassius Dio and the Jewish writer Philo also mention him. The Jewish Encyclopedia (old) says he won a repeal of Caligula's order to set up a statue in the temple.[^wikipedia-herod-agrippa-i][^jewish-encyclopedia-agrippa-i]",
         "The two accounts of his death agree on the place and the crowd that hailed him as a god, but differ on the cause, and scholars do not know what killed him.[^wikipedia-herod-agrippa-i]"
       ],
       "questions": [
@@ -152,7 +153,7 @@
     "callouts": {
       "story": {
         "kind": "did-you-know",
-        "text": "When Caligula was killed in AD 41, Agrippa led a squad of the Praetorian Guard to find Claudius, his boyhood friend, and helped talk the Senate into accepting him as emperor.[^wikipedia-herod-agrippa-i]"
+        "text": "When Caligula was killed in AD 41, Agrippa led a squad of the Praetorian Guard to the palace to find Claudius, and helped him become emperor.[^wikipedia-herod-agrippa-i]"
       },
       "end": {
         "kind": "in-dispute",

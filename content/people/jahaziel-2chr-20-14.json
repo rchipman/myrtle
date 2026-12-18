@@ -11,15 +11,16 @@
     "translit": "Yaḥaziʾel"
   },
   "placeholder": "priest",
-  "summary": "A Levite singer of Asaph's line. When three armies came against Judah, the Spirit of the LORD came on him and he told King Jehoshaphat the battle was God's.",
+  "summary": "A Levite of Asaph's line. When armies came against Judah, the LORD's Spirit came on him and he told Jehoshaphat the battle was God's.",
   "claims": [
     {
-      "text": "The Spirit of the LORD came upon him as he stood in the assembly.",
+      "text": "Jahaziel, son of Zechariah, was a Levite of the sons of Asaph. The Spirit of the LORD came upon him as he stood in the assembly.",
       "certainty": "scripture",
-      "refs": ["2Chr 20:14"]
+      "refs": ["2Chr 20:14"],
+      "sources": ["rp1-easton-jahaziel"]
     },
     {
-      "text": "He said, \"the battle does not belong to you, but to God.\"",
+      "text": "He told the people that the battle was not theirs but God's.",
       "certainty": "scripture",
       "refs": ["2Chr 20:15"]
     }
@@ -29,5 +30,6 @@
     "people": ["jehoshaphat", "asaph"],
     "places": ["jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

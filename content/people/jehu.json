@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "king",
-  "summary": "An army commander anointed king of Israel at Elisha's word. He killed Joram, Ahaziah and Jezebel, wiped out Ahab's family and destroyed Baal worship in Israel.",
+  "summary": "An army commander anointed king of Israel at Elisha's word. He killed Joram, Ahaziah and Jezebel, wiped out Ahab's family and ended Baal worship.",
   "claims": [
     {
       "text": "A young prophet anointed Jehu king at Ramoth-gilead and told him to strike down the house of Ahab.",
@@ -30,17 +30,40 @@
       "refs": ["2Kgs 10:28-29"]
     },
     {
-      "text": "An Assyrian monument, the Black Obelisk of Shalmaneser III, shows a king named as Jehu (Yaua) bowing before the Assyrian king. It is thought to be the earliest surviving picture of a biblical figure, though some scholars read the name as Jehoram.",
-      "certainty": "consensus",
+      "text": "The Black Obelisk of Shalmaneser III shows a king named Jehu (Yaua) bowing before the Assyrian king, and calls him “son of Omri.” It is thought to be the earliest surviving picture of a biblical figure, though some scholars, including Thiele and McCarter, argue it names Jehoram of Israel instead.",
+      "certainty": "debated",
       "sources": [
         "wikipedia-black-obelisk-of-shalmaneser-iii",
         "wikipedia-jehu"
+      ],
+      "positions": [
+        {
+          "label": "It shows Jehu",
+          "text": "The panel is read as Jehu (Yaua) bowing to Shalmaneser, the earliest surviving picture of a biblical figure, though the caption calls him “son of Omri.”",
+          "sources": [
+            "wikipedia-black-obelisk-of-shalmaneser-iii",
+            "wikipedia-jehu"
+          ]
+        },
+        {
+          "label": "It names Jehoram",
+          "text": "Some scholars, including Thiele and McCarter, argue the caption refers to Jehoram of Israel instead.",
+          "sources": [
+            "wikipedia-black-obelisk-of-shalmaneser-iii",
+            "wikipedia-jehu"
+          ]
+        }
       ]
     },
     {
       "text": "Jehu reigned about 841 to 814 BC, on Edwin Thiele's dating.",
       "certainty": "consensus",
       "sources": ["wikipedia-jehu"]
+    },
+    {
+      "text": "Easton's old dictionary says Jehu was anointed in secret at Ramoth-gilead by a messenger from Elisha, that he purged the house of Ahab and the worshippers of Baal, and that he still tolerated the golden calves at Dan and Bethel.",
+      "certainty": "consensus",
+      "sources": ["easton-jehu-rp3"]
     }
   ],
   "tags": {
@@ -48,5 +71,6 @@
     "people": ["elisha", "joram", "ahaziah", "jezebel", "jehonadab"],
     "places": ["jezreel", "samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -11,7 +11,7 @@
     "translit": "Yemimah"
   },
   "placeholder": "woman-young",
-  "summary": "The first of the three daughters born to Job after his trials. With her sisters Keziah and Keren-happuch, she was the most beautiful woman in the land.",
+  "summary": "Eldest of the three daughters born to Job after his trials. With her sisters Keziah and Keren-happuch, she was unmatched in beauty in the land.",
   "claims": [
     {
       "text": "Job named his first daughter Jemimah, his second Keziah and his third Keren-happuch.",
@@ -19,12 +19,17 @@
       "refs": ["Job 42:14"]
     },
     {
+      "text": "Her name means “dove.”",
+      "certainty": "consensus",
+      "sources": ["easton-jemima-rp3"]
+    },
+    {
       "text": "No women as beautiful as Job's daughters could be found in all the land, and their father gave them an inheritance among their brothers.",
       "certainty": "scripture",
       "refs": ["Job 42:15"]
     },
     {
-      "text": "The Testament of Job, written about the first century BC or AD, gives the daughters colored cords that let them sing in the language of angels.",
+      "text": "The Testament of Job, written about the first century BC or AD, describes multicoloured cords that let women sing in the language of the angels.",
       "certainty": "consensus",
       "sources": ["wikipedia-testament-of-job"]
     }
@@ -33,5 +38,6 @@
     "passages": ["Job 42:13-15"],
     "people": ["job"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

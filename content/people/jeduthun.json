@@ -12,12 +12,13 @@
     "translit": "Yedutun"
   },
   "placeholder": "priest",
-  "summary": "A Levite singer of David's day who led music with Asaph and Heman. He prophesied with the harp, and three psalms carry his name.",
+  "summary": "A Levite musician of David's day who led temple music with Asaph and Heman. He prophesied with the harp; three psalm headings mention him.",
   "claims": [
     {
-      "text": "Jeduthun's sons prophesied with the harp, giving thanks and praise to the LORD.",
+      "text": "Jeduthun and his sons were set apart for the ministry of prophesying with harps, and Jeduthun himself prophesied with the harp in thanksgiving and praise to the LORD. “Prophesied” here means praising in song, not predicting.",
       "certainty": "scripture",
-      "refs": ["1Chr 25:3"]
+      "refs": ["1Chr 25:1-3"],
+      "sources": ["cambridge-1-chronicles-25-rp1"]
     },
     {
       "text": "Heman and Jeduthun served at Gibeon with trumpets and cymbals, to give thanks to the LORD.",
@@ -25,9 +26,48 @@
       "refs": ["1Chr 16:41-42"]
     },
     {
-      "text": "Psalms 39, 62 and 77 name Jeduthun in their headings. Many think he is the same man as Ethan, the singer of 1 Chronicles 15.",
+      "text": "Jeduthun was a Levite of the family of Merari and one of the three heads of David's temple music, with Asaph and Heman.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jeduthun"]
+      "sources": ["easton-jeduthun-rp1", "jewish-encyclopedia-jeduthun-rp1"]
+    },
+    {
+      "text": "The headings of Psalms 39, 62 and 77 mention Jeduthun, possibly as a musical direction, a tune or instrument, or a choir under his direction.",
+      "certainty": "speculative",
+      "sources": [
+        "jewish-encyclopedia-jeduthun-rp1",
+        "easton-jeduthun-rp1",
+        "wikipedia-jeduthun"
+      ]
+    },
+    {
+      "text": "Is Jeduthun the same man as Ethan, the singer of 1 Chronicles 15? In some passages Ethan seems to stand in for Jeduthun, and some scholars hold the names are the same, but this is not universally accepted.",
+      "certainty": "debated",
+      "refs": ["1Chr 15:17"],
+      "sources": [
+        "jewish-encyclopedia-jeduthun-rp1",
+        "jewish-encyclopedia-ethan-rp1",
+        "easton-jeduthun-rp1"
+      ],
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "In some passages Ethan seems to stand in for Jeduthun, and some scholars hold the names are one.",
+          "sources": [
+            "jewish-encyclopedia-jeduthun-rp1",
+            "jewish-encyclopedia-ethan-rp1",
+            "easton-jeduthun-rp1"
+          ]
+        },
+        {
+          "label": "Two men",
+          "text": "This is not universally accepted; Ethan and Jeduthun may be separate singers.",
+          "sources": [
+            "jewish-encyclopedia-jeduthun-rp1",
+            "jewish-encyclopedia-ethan-rp1",
+            "easton-jeduthun-rp1"
+          ]
+        }
+      ]
     }
   ],
   "tags": {
@@ -35,5 +75,6 @@
     "people": ["asaph", "heman", "obed-edom"],
     "places": ["gibeon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -12,7 +12,7 @@
     "translit": "Yehoram"
   },
   "placeholder": "king-young",
-  "summary": "Jehoshaphat's son and king of Judah for eight years. He married Ahab's daughter Athaliah, killed his brothers and walked in the ways of Israel's kings.",
+  "summary": "Jehoshaphat's son, king of Judah for eight years. He married Athaliah of Ahab's house, killed his brothers and followed Israel's kings.",
   "claims": [
     {
       "text": "When he had made his throne secure, he put all his brothers to the sword.",
@@ -39,7 +39,7 @@
       "section": "end"
     },
     {
-      "text": "He reigned alone about 849 to 842 BC, after some years ruling beside his father.",
+      "text": "He reigned alone about 849 to 842 BC, after some years ruling beside his father. Other scholars shift these dates by about a year.",
       "certainty": "consensus",
       "sources": ["wikipedia-jehoram-of-judah"],
       "section": "when-where"
@@ -51,7 +51,7 @@
       "section": "story"
     },
     {
-      "text": "Matthew lists him as Joram in Jesus' family tree and passes from him straight to Uzziah.",
+      "text": "Matthew lists him as Joram in Jesus' family tree and passes from him straight to Uzziah, leaving out Ahaziah, Joash and Amaziah.",
       "certainty": "scripture",
       "refs": ["Matt 1:8"],
       "sources": ["wikipedia-genealogy-of-jesus"],
@@ -97,6 +97,28 @@
           "sources": ["wikipedia-athaliah"]
         }
       ]
+    },
+    {
+      "text": "The Cambridge Bible, an old commentary, says the Philistines and Arabs did not enter Jerusalem but plundered the property of the royal house; Ellicott's old commentary reads the text as saying they broke into it.",
+      "certainty": "debated",
+      "refs": ["2Chr 21:16-17"],
+      "sources": [
+        "cambridge-bible-2-chronicles-21",
+        "ellicott-2-chronicles-21"
+      ],
+      "section": "story",
+      "positions": [
+        {
+          "label": "Plundered, not entered",
+          "text": "The Cambridge Bible (old) says the Philistines and Arabs did not enter Jerusalem but plundered the royal house’s property.",
+          "sources": ["cambridge-bible-2-chronicles-21"]
+        },
+        {
+          "label": "Broke into the city",
+          "text": "Ellicott (old) reads the text as saying they broke into Jerusalem.",
+          "sources": ["ellicott-2-chronicles-21"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -112,7 +134,7 @@
       ],
       "when-where": [
         "Jehoram ruled from Jerusalem in the ninth century BC, when Judah and the northern kingdom of Israel were allies under the house of Ahab. Kings gives him eight years (2 Kings 8:17). William F. Albright dated his reign 849 to 842 BC, and Edwin Thiele about 848 to 841 BC; such small gaps come from how each scholar counts the years.[^wikipedia-jehoram-of-judah]",
-        "The dates in Kings are hard to fit together. 2 Kings 1:17 says Joram of Israel came to the throne in Jehoram's second year, but 2 Kings 3:1 puts it in Jehoshaphat's eighteenth year. Thiele and others explain this by a co-regency: Jehoram began ruling beside his father about 853 BC, some years before he reigned alone.[^wikipedia-jehoram-of-judah]"
+        "The dates in Kings are hard to fit together. 2 Kings 1:17 says Joram of Israel came to the throne in Jehoram's second year, but 2 Kings 3:1 puts it in Jehoshaphat's eighteenth year. One explanation is a co-regency: Jehoram began ruling beside his father about 853 BC, some years before he reigned alone, so the two verses count from different starting points.[^wikipedia-jehoram-of-judah]"
       ],
       "family": [
         "He was the firstborn son of Jehoshaphat and grandson of Asa (2 Chronicles 21:3; 1 Kings 22:50). Chronicles names six brothers, among them two called Azariah (2 Chronicles 21:2). His wife was Athaliah. Kings calls Jehoram's wife “a daughter of Ahab” (2 Kings 8:18) and Athaliah “the granddaughter of Omri” (2 Kings 8:26). Most take her as Ahab's daughter; some scholars think she was Omri's.[^wikipedia-athaliah] Either way, the marriage made him kin to Joram of Israel.[^wikipedia-jehoram-of-israel]",
@@ -134,15 +156,15 @@
       ],
       "character": [
         "The text shows a ruler who made his throne safe by killing rivals, even his own brothers, and who turned from his father's ways (2 Chronicles 21:4, 12). Neither Kings nor Chronicles says anything good of him.",
-        "Both books tie his course to his marriage. Kings links his evil to the fact that “he married a daughter of Ahab” (2 Kings 8:18), and Chronicles says Athaliah later became her son's “counselor in wickedness” (2 Chronicles 22:3). The marriage was part of Jehoshaphat's alliance with Israel.[^wikipedia-jehoram-of-judah]"
+        "Both books tie his course to his marriage. Kings links his evil to the fact that “he married a daughter of Ahab” (2 Kings 8:18), and Chronicles says Athaliah later became her son's “counselor in wickedness” (2 Chronicles 22:3). Chronicles says Jehoshaphat “allied himself by marriage” with Ahab (2 Chronicles 18:1)."
       ],
       "allies-rivals": [
         "His closest ties ran north. His wife came from Ahab's house, and Joram son of Ahab was king in Samaria; Jehoram's son Ahaziah later fought beside Joram against Aram (2 Kings 8:28).[^wikipedia-jehoram-of-israel]",
         "His rivals were his own brothers, whom he killed, and the peoples who broke away or raided: Edom, Libnah, the Philistines and the Arabs (2 Chronicles 21:8-17). In Chronicles the prophet Elijah, through his letter, stands against him."
       ],
       "end": [
-        "Chronicles says the LORD struck him with a disease of the bowels, and after two years he “died in severe pain” (2 Chronicles 21:18-19). His people made no fire in his honor as they had for his fathers, and he died “to no one's regret” (2 Chronicles 21:19-20). Modern writers have guessed at the illness without agreeing.[^wikipedia-jehoram-of-judah]",
-        "The two books differ on his burial. Kings says he “was buried with them in the City of David” (2 Kings 8:24). Chronicles says he was buried there “but not in the tombs of the kings” (2 Chronicles 21:20).[^ellicott-2-chronicles-21]"
+        "Chronicles says the LORD struck him with a disease of the bowels, and after two years he “died in severe pain” (2 Chronicles 21:18-19). His people made no fire in his honor as they had for his fathers, and he died “to no one's regret” (2 Chronicles 21:19-20). Ellicott's old commentary took it for a violent dysentery, and modern writers still guess without agreeing.[^wikipedia-jehoram-of-judah]",
+        "Kings says he “was buried with them in the City of David” (2 Kings 8:24). Chronicles adds that it was “not in the tombs of the kings” (2 Chronicles 21:20).[^ellicott-2-chronicles-21]"
       ],
       "later": [
         "His son Ahaziah reigned one year and was killed in Jehu's revolt. Then Athaliah killed the royal heirs and ruled Judah for six years. Only the baby Joash, hidden by Jehoram's daughter, survived (2 Kings 8:25-26; 11:1-3).",
@@ -150,7 +172,7 @@
       ],
       "outside": [
         "No inscription names Jehoram for certain. The Tel Dan stele, a broken Aramaic stone found in 1993 and 1994, has a king, most likely Hazael of Damascus, claim to have killed a king of Israel and a king “of the House of David.”[^wikipedia-tel-dan-stele]",
-        "Many scholars restore the broken names as Joram son of Ahab and Ahaziah son of Joram, which would name Jehoram as the father. Others doubt the restorations.[^wikipedia-tel-dan-stele] Josephus retells his reign and adds that he was buried “like a private man,” without royal honors.[^josephus-antiquities-9]"
+        "The excavators restored the broken names as Joram son of Ahab and Ahaziah son of Joram, which would make Jehoram of Judah the father. Scholars are about evenly divided on this, and a minority doubt even the “House of David” reading.[^wikipedia-tel-dan-stele] Josephus retells his reign and adds that he was buried “like a private man,” without royal honors.[^josephus-antiquities-9]"
       ],
       "art": [
         "Jehoram appears in art mostly as one of Jesus' ancestors. Michelangelo painted him with Asa and Jehoshaphat among the ancestors of Christ in the Sistine Chapel, and he stands in the north rose window of Chartres Cathedral. Lucas van Leyden showed him with Uzziah and Jotham, and Guillaume Rouillé's 1553 book of portraits gave him an imagined face.[^wikipedia-jehoram-of-judah]"
@@ -201,5 +223,6 @@
         "text": "Kings says Jehoram was buried with his fathers in the City of David. Chronicles adds that it was not in the tombs of the kings, one more mark of dishonor that Kings does not mention.[^ellicott-2-chronicles-21]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }

@@ -12,7 +12,7 @@
     "translit": "Iakōbos ho tou Halphaiou"
   },
   "placeholder": "man-first-century",
-  "summary": "One of the Twelve, named in every list of the apostles. The Gospels tell us almost nothing else about him; he is sometimes called James the Less.",
+  "summary": "One of the Twelve, named in all four apostle lists. Almost nothing else is told of him; he is sometimes called James the Less.",
   "claims": [
     {
       "text": "James son of Alphaeus is named among the twelve apostles Jesus chose.",
@@ -23,6 +23,24 @@
       "text": "After the ascension he waited and prayed with the others in the upper room in Jerusalem.",
       "certainty": "scripture",
       "refs": ["Acts 1:13-14"]
+    },
+    {
+      "text": "Easton's Bible Dictionary (old) names Alphaeus as the father of James the Less, the apostle. Whether this James is also the Lord's brother is debated.",
+      "certainty": "debated",
+      "refs": ["Matt 10:3", "Mark 15:40"],
+      "sources": ["easton-alphaeus-rp1", "cambridge-galatians-1"],
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Jerome and Catholic tradition identify James son of Alphaeus with James the Lord's brother, taking “brother” to mean cousin.",
+          "sources": ["wikipedia-james-brother-of-jesus"]
+        },
+        {
+          "label": "Two men",
+          "text": "The old Cambridge Bible calls the identification highly improbable, since Paul would likely have said he met two of the Twelve.",
+          "sources": ["cambridge-galatians-1"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -30,5 +48,6 @@
     "people": ["jesus"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

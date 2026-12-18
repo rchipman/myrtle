@@ -30,14 +30,16 @@
       "refs": ["2Kgs 19:14-19"]
     },
     {
-      "text": "He made the pool and the tunnel that brought water into the city.",
+      "text": "He made the pool and the tunnel that brought water into the city. Ellicott's old commentary places the pool at the Birket-Hammam-el-Batrak.",
       "certainty": "scripture",
-      "refs": ["2Kgs 20:20"]
+      "refs": ["2Kgs 20:20"],
+      "sources": ["ellicott-2-kings-20"]
     },
     {
-      "text": "The LORD added fifteen years to his life.",
+      "text": "The LORD added fifteen years to his life. Ellicott's old commentary notes that in Jewish reckoning fourteen years and a fraction would count as fifteen.",
       "certainty": "scripture",
-      "refs": ["2Kgs 20:6"]
+      "refs": ["2Kgs 20:6"],
+      "sources": ["ellicott-2-kings-20"]
     },
     {
       "text": "Sennacherib's own annals say he shut Hezekiah up in Jerusalem like a bird in a cage, but do not claim to have taken the city.",
@@ -45,9 +47,9 @@
       "sources": ["wikipedia-sennacheribs-annals", "wikipedia-hezekiah"]
     },
     {
-      "text": "Hezekiah ruled about 716 to 687 BC, though his dates are debated.",
+      "text": "Hezekiah ruled about 716 to 687 BC, though his dates are debated. Easton's old dictionary gave 726 to 697 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hezekiah"]
+      "sources": ["wikipedia-hezekiah", "easton-hezekiah"]
     },
     {
       "text": "Hezekiah was the son of Ahaz and Abi, daughter of Zechariah, and succeeded to the throne at twenty-five.",
@@ -96,6 +98,12 @@
           "sources": ["wikipedia-hezekiah", "wikipedia-sennacheribs-annals"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Hezekiah worked a great reformation, destroyed the bronze serpent that had become an idol, stopped paying tribute to Assyria and allied with Egypt. Sennacherib invaded and Hezekiah agreed to pay heavy tribute.",
+      "certainty": "consensus",
+      "sources": ["easton-hezekiah"],
+      "section": "role"
     }
   ],
   "tags": {
@@ -118,7 +126,7 @@
         "Hezekiah was king of Judah for twenty-nine years and is remembered as a king who trusted in the LORD. He cleared away the shrines and idols, refused to go on serving Assyria, and prayed when Sennacherib's army stood at Jerusalem. He is one of the best-documented people in the Old Testament, because Assyrian inscriptions and objects found in Jerusalem tell of him as well.[^wikipedia-hezekiah]"
       ],
       "when-where": [
-        "Hezekiah was born about 741 BC and became sole ruler of Judah about 716 or 715 BC, though scholars date his reign differently, with the start placed anywhere from the late 720s to 715.[^wikipedia-hezekiah] Second Kings says he was twenty-five when he became king and “reigned in Jerusalem twenty-nine years” (2 Kings 18:2).",
+        "Hezekiah was born about 741 BC and became sole ruler of Judah about 716 or 715 BC, though scholars date his reign differently, with the start placed anywhere from the late 720s to 715.[^wikipedia-hezekiah] Easton's old dictionary gave 726 to 697 BC.[^easton-hezekiah] Second Kings says he was twenty-five when he became king and “reigned in Jerusalem twenty-nine years” (2 Kings 18:2).",
         "His world was ruled by Assyria. He saw the northern kingdom of Israel fall to Assyria when “the king of Assyria captured Samaria and carried away the Israelites to Assyria” (2 Kings 17:6), and he later faced Sennacherib's invasion of Judah in 701 BC.[^wikipedia-hezekiah]"
       ],
       "family": [
@@ -195,5 +203,6 @@
         "text": "Did the angel really strike down the Assyrian army? Sennacherib's own account does not say so, though it does not claim he took Jerusalem either.[^wikipedia-hezekiah]"
       }
     }
-  }
+  },
+  "checked": "2026-12-18"
 }
