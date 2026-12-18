@@ -12,7 +12,7 @@
   },
   "aliases": ["City of Palms"],
   "placeholder": "place-levant-medium",
-  "summary": "An oasis city in the Jordan Valley and one of the oldest towns on earth. Israel took it under Joshua, and Jesus passed through it on his way to Jerusalem.",
+  "summary": "An oasis city in the Jordan Valley, among the oldest towns on earth. Israel took it under Joshua; Jesus passed through on his way up.",
   "claims": [
     {
       "text": "Jericho was shut tight against Israel. When the rams' horns sounded and the people shouted, its wall collapsed.",
@@ -30,12 +30,12 @@
       "refs": ["Mark 10:46", "Luke 19:1-10", "Luke 10:30"]
     },
     {
-      "text": "People first settled at Jericho's spring about 9000 BC. At 258 meters (846 feet) below sea level, it is the lowest city in the world.",
+      "text": "People first settled at Jericho's spring about 9000 BC. The city lies 258 meters (846 feet) below sea level.",
       "certainty": "consensus",
       "sources": ["wikipedia-jericho"]
     },
     {
-      "text": "The ancient mound, Tell es-Sultan, became a UNESCO World Heritage Site in 2023. Most scholars do not accept the account of its fall in Joshua as history.",
+      "text": "The ancient mound, Tell es-Sultan, became a UNESCO World Heritage Site in 2023. Scholars do not generally accept the account of its fall in Joshua as history.",
       "certainty": "consensus",
       "sources": ["wikipedia-jericho"]
     },
@@ -56,7 +56,7 @@
         },
         {
           "label": "About 1550 BC",
-          "text": "Kathleen Kenyon dated the city's destruction to the end of the Middle Bronze Age, and radiocarbon dates put it in the late 1600s or the 1500s BC, before any likely date for Joshua.",
+          "text": "Kathleen Kenyon dated the city's destruction to the end of the Middle Bronze Age, about 1550 BC, and radiocarbon dates put it in the late 1600s or the 1500s BC, well before the usual dates for Joshua.",
           "sources": [
             "wikipedia-kathleen-kenyon",
             "bruins-van-der-plicht-jericho-1995"
@@ -88,42 +88,43 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Jericho is an oasis town in the Jordan Valley, about 258 meters below sea level, the lowest city on earth.[^wikipedia-jericho] People have lived by its spring for more than 11,000 years, which makes it one of the oldest towns anywhere.[^wikipedia-tell-es-sultan] The book of Joshua tells how it was the first city Israel took, when its wall fell (Joshua 6:20), though many scholars doubt this as history. Jesus later healed a blind man and met Zacchaeus here. Today it is a Palestinian city in the West Bank.[^wikipedia-jericho]"
+        "Jericho is an oasis town in the Jordan Valley, about 258 meters below sea level.[^wikipedia-jericho] People have lived by its spring for about 11,000 years, which makes it one of the oldest towns anywhere.[^wikipedia-tell-es-sultan] The book of Joshua tells how it was the first city Israel took, when its wall fell (Joshua 6:20), though scholars do not generally accept this as history. Jesus later healed a blind man and met Zacchaeus here. Today it is a Palestinian city in the West Bank.[^wikipedia-jericho]"
       ],
       "today": [
-        "Jericho is the capital of the Jericho Governorate in the West Bank, with 20,907 people at the 2017 census.[^wikipedia-jericho] It lies in the Jordan Valley, with Jerusalem up in the hills to the west and the Jordan River about 10 km to the east.[^wikipedia-jericho] Israel took the area in the 1967 war. In 1994, under the Oslo framework, Jericho became the first city handed over to Palestinian Authority control.[^wikipedia-jericho]",
+        "Jericho is the capital of the Jericho Governorate in the West Bank, with 20,907 people at the 2017 census.[^wikipedia-jericho] It lies in the Jordan Valley, with Jerusalem up in the hills to the west and the Jordan River about 10 km to the east.[^wikipedia-jericho] Israel occupied the area in 1967. In 1994, under the Oslo Accords, Jericho became the first city handed over to Palestinian Authority control.[^wikipedia-jericho]",
         "The ancient mound, Tell es-Sultan, lies about 2 km north of the modern centre, beside the spring. UNESCO listed it as a World Heritage Site in 2023 under the name Ancient Jericho/Tell es-Sultan.[^wikipedia-tell-es-sultan]"
       ],
       "size": [
-        "Jericho was never a large city, but it was a very early one. Around 9000 BC its first town covered about 4 hectares, and estimates of its people run from a few hundred to 2,000 or 3,000.[^wikipedia-jericho][^wikipedia-tell-es-sultan]",
-        "Later towns on the mound were small walled cities. Rahab's house was “built into the wall of the city” (Joshua 2:15), and the Bible counts Jericho among the towns of Benjamin (Joshua 18:21). The modern city covers about 58.7 km².[^wikipedia-jericho]"
+        "Jericho was a very early town. Around 9000 BC its first settlement covered about 4 hectares, and estimates of its people run from 200 or 300 up to 2,000 or 3,000.[^wikipedia-jericho][^wikipedia-tell-es-sultan]",
+        "Rahab's house was “built into the wall of the city” (Joshua 2:15), and the Bible counts Jericho among the towns of Benjamin (Joshua 18:21). The modern city covers about 58.7 km².[^wikipedia-jericho]"
       ],
       "setting": [
-        "Jericho sits in a hot desert, with about 204 mm of rain a year, most of it in winter, and average temperatures of 11 °C in January and 31 °C in July.[^wikipedia-jericho] Its spring, Ein es-Sultan, makes life possible: it gives about 3.8 cubic meters of water a minute and waters some 10 km² of land.[^wikipedia-jericho] Edward Robinson suggested it was the spring Elisha healed (2 Kings 2:19-22).[^wikipedia-tell-es-sultan]",
+        "Jericho is dry, with about 204 mm of rain a year, most of it in winter, and average temperatures of 11 °C in January and 31 °C in July.[^wikipedia-jericho] Its spring, Ein es-Sultan, makes life possible: it gives about 3.8 cubic meters of water a minute and waters some 10 km² of land.[^wikipedia-jericho] Edward Robinson suggested it was the spring Elisha healed (2 Kings 2:19-22).[^wikipedia-tell-es-sultan]",
         "Water and palms gave the place its biblical nickname, “the City of Palms” (Deuteronomy 34:3). It lay near the river crossings: Israel camped at Gilgal “on the eastern border of Jericho” (Joshua 4:19). From Jericho a road climbed west to Jerusalem, the road of Jesus' parable about a man “going down from Jerusalem to Jericho” (Luke 10:30)."
       ],
       "rulers": [
         "Bronze Age: a walled Canaanite city. Conquest: taken by Israel under Joshua, as the Bible tells it (Joshua 6), and given to Benjamin (Joshua 18:21). Judges: Eglon of Moab held “the City of Palms” (Judges 3:13). Divided kingdom: rebuilt in Ahab's day (1 Kings 16:34). The Babylonians caught King Zedekiah “in the plains of Jericho” (2 Kings 25:5), and after the exile “the men of Jericho, 345” came home (Ezra 2:34).",
-        "The Hasmonean kings built winter palaces here in about 100 BC.[^wikipedia-jericho] Mark Antony gave the Jericho estate to Cleopatra, and Herod at first leased it from her.[^wikipedia-jericho] Later came Rome, the Byzantines, the Umayyad caliphs and the empires after them. Israel has held the area since 1967, and the Palestinian Authority has run the city since 1994.[^wikipedia-jericho]"
+        "The Hasmonean kings built royal winter palaces here, and pools date to the reign of Alexander Jannaeus (about 103 to 76 BC).[^wikipedia-jericho] Mark Antony gave the Jericho estate to Cleopatra, and Herod at first leased it from her.[^wikipedia-jericho] Later came Rome, the Byzantines and the Umayyad caliphs. Israel occupied the area in 1967, and the Palestinian Authority took over the city in 1994.[^wikipedia-jericho]"
       ],
       "history": [
-        "Natufian hunters camped by the spring, and a lasting settlement began between about 9500 and 9000 BC.[^wikipedia-jericho] Around 8000 BC its people built a stone tower about 8.5 m tall, with 22 steps inside, and a wall more than 3.6 m high, among the oldest such works known.[^wikipedia-tell-es-sultan]",
-        "In the Middle Bronze Age Jericho was a walled Canaanite city. It was destroyed by fire in about 1550 BC, and radiocarbon dates fall between about 1617 and 1530 BC.[^wikipedia-jericho][^bruins-van-der-plicht-jericho-1995][^wood-jericho-bar-1990] The mound was lived on again, on a smaller scale, in the Late Bronze Age, and again from the 1000s BC.[^wikipedia-tell-es-sultan]",
-        "In Roman times the town spread off the old mound to the royal palaces and gardens nearby.[^wikipedia-jericho] Byzantine Jericho grew about 1.6 km east of the old town, and an earthquake in 659 destroyed it.[^wikipedia-jericho] In the first half of the 700s the Umayyads built the palace now called Hisham's Palace, about 3 km north of the centre.[^wikipedia-hishams-palace]"
+        "Natufian hunters camped by the spring, and the first permanent settlement began between about 9500 and 9000 BC.[^wikipedia-jericho] Around 8000 BC its people built a stone tower about 8.5 m tall, with 22 steps inside, and a wall more than 3.6 m high.[^wikipedia-tell-es-sultan]",
+        "In the Middle Bronze Age Jericho was a walled Canaanite city. It was destroyed in about 1550 BC, and its destruction layer dates between about 1617 and 1530 BC.[^wikipedia-jericho][^bruins-van-der-plicht-jericho-1995][^wood-jericho-bar-1990] The mound was lived on again in the Late Bronze Age, though little of that survives, and again from the 1000s BC.[^wikipedia-tell-es-sultan]",
+        "Byzantine Jericho grew about 1.6 km east of the old town, and an earthquake in 659 destroyed it.[^wikipedia-jericho] In the first half of the 700s the Umayyads built the palace now called Hisham's Palace, about 3 km north of the centre.[^wikipedia-hishams-palace]"
       ],
       "events": [
-        "Moses died on Mount Nebo, “which faces Jericho,” after seeing the land (Deuteronomy 34:1). Joshua sent two spies, who stayed in the house of Rahab. She let them down “by a rope through the window” and tied a scarlet cord there as a sign (Joshua 2:1, 15-18).",
-        "Israel crossed the Jordan and kept the Passover “on the plains of Jericho” (Joshua 5:10). The city “was tightly shut up because of the Israelites” (Joshua 6:1). The people marched around it for seven days (Hebrews 11:30), and “when the rams’ horns sounded, the people shouted,” and the wall collapsed (Joshua 6:20). Israel took the city and killed its people, devoting it to destruction (Joshua 6:21), but Rahab and her family were spared (Joshua 6:25), and Joshua laid a curse on anyone who rebuilt the city (Joshua 6:26).",
+        "Moses climbed Mount Nebo, “which faces Jericho,” and saw the land (Deuteronomy 34:1). Joshua sent two spies, who stayed in the house of Rahab. She let them down “by a rope through the window” and tied a scarlet cord there as a sign (Joshua 2:1, 15-18).",
+        "Israel crossed the Jordan and kept the Passover “on the plains of Jericho” (Joshua 5:10). The city “was tightly shut up because of the Israelites” (Joshua 6:1). The people marched around it for seven days (Hebrews 11:30), and “when the rams’ horns sounded, the people shouted,” and the wall collapsed (Joshua 6:20). Israel took the city and devoted it to destruction (Joshua 6:21), but Rahab and her family were spared (Joshua 6:25), and Joshua laid a curse on anyone who rebuilt the city (Joshua 6:26).",
         "Eglon of Moab took “the City of Palms” (Judges 3:13). David told his envoys, shamed by the Ammonites, to “Stay in Jericho until your beards have grown back” (2 Samuel 10:5). In Ahab's day Hiel the Bethelite rebuilt Jericho, at the cost of his eldest and youngest sons, as Joshua had said (1 Kings 16:34).",
         "Elijah and Elisha passed through, met by “the sons of the prophets at Jericho” (2 Kings 2:5). When the men of the city said “the water is bad,” Elisha threw salt into the spring and healed it (2 Kings 2:19-22).",
         "Jesus came through Jericho on his last journey to Jerusalem. Leaving the town, he healed a blind beggar named Bartimaeus (Mark 10:46-52). In the town, the tax collector Zacchaeus, “small in stature,” climbed a sycamore tree to see him, and Jesus said, “Zacchaeus, hurry down, for I must stay at your house today” (Luke 19:3-5)."
       ],
       "people": [
         "Rahab, who hid the spies and was spared with her family (Joshua 6:25). The New Testament names her in Jesus' family line and as an example of faith (Matthew 1:5; Hebrews 11:31). Zacchaeus, “a chief tax collector, who was very wealthy” (Luke 19:2). Bartimaeus, son of Timaeus, the blind beggar by the road (Mark 10:46). Hiel the Bethelite, who rebuilt the city (1 Kings 16:34).",
-        "Herod the Great kept winter palaces here and, according to Josephus, died at Jericho in about 4 BC.[^wikipedia-herod-the-great]"
+        "Herod the Great kept winter palaces here and died at Jericho. Most scholars date his death to 4 BC, though some argue for 1 BC.[^wikipedia-herod-the-great]"
       ],
       "stood": [
         "The oldest works are the Neolithic tower and wall. In the Middle Bronze Age a stone wall ringed the foot of the mound with a mudbrick wall above it; after the city's destruction, the Late Bronze people repaired the old wall with mudbrick on top.[^wikipedia-tell-es-sultan][^nigro-tell-es-sultan-2016]",
@@ -131,17 +132,17 @@
         "Hisham's Palace has a bath hall floor of about 825 to 850 m², one of the largest floor mosaics in the world, and a smaller Tree of Life mosaic with a fruit tree, gazelles and a lion.[^wikipedia-hishams-palace]"
       ],
       "daily-life": [
-        "Jericho has always lived by its spring. Ancient writers from Strabo to Pliny praised its date palms and its balsam, a prized scented resin, and Strabo describes a palm grove about 100 stadia long.[^wikipedia-jericho] That wealth helps explain why Mark Antony gave the estate to Cleopatra.[^wikipedia-jericho]",
-        "In the Gospels it is a place of crowds, beggars by the road and a rich tax collector (Mark 10:46; Luke 19:2). Today banana groves ring the city, and farming and visitors keep it going.[^wikipedia-jericho]"
+        "Jericho has always lived by its spring. Ancient writers praised its date palms: Strabo describes a palm grove 100 stadia long, and Pliny says the best palms grew at Jericho. Diodorus Siculus describes its balsam, a prized scented resin.[^wikipedia-jericho] ",
+        "In the Gospels it is a place of crowds, beggars by the road and a rich tax collector (Mark 10:46; Luke 19:2). Today farming is a source of income, with banana groves ringing the city.[^wikipedia-jericho]"
       ],
       "archaeology": [
         "Charles Warren made the first soundings in 1868. Ernst Sellin and Carl Watzinger dug in 1907 to 1909 and in 1911, John Garstang in 1930 to 1936, and Kathleen Kenyon in 1952 to 1958.[^wikipedia-tell-es-sultan][^wikipedia-kathleen-kenyon] An Italian and Palestinian team led by Lorenzo Nigro worked there from 1997 to 2000 and again from 2009.[^wikipedia-tell-es-sultan][^nigro-tell-es-sultan-2016]",
         "When the walls fell, and whether the story matches what is in the ground, is debated. Garstang dated fallen walls to about 1400 BC, and Bryant Wood has defended a date near that.[^wikipedia-john-garstang][^wood-jericho-bar-1990] Kenyon dated the destruction to the end of the Middle Bronze Age, and radiocarbon puts it in the late 1600s or the 1500s BC.[^wikipedia-kathleen-kenyon][^bruins-van-der-plicht-jericho-1995]",
-        "Nigro's team reports that the mound was lived on in the Late Bronze Age, though later building removed almost all of it.[^nigro-tell-es-sultan-2016] Most scholars read the story in Joshua mainly as theology written long after the events, while a minority treat it as history.[^wikipedia-fall-of-jericho][^kennedy-jericho-religions-2023]"
+        "Nigro's team reports that the mound was occupied in the Late Bronze Age, though later settlement and digging almost fully removed those remains.[^nigro-tell-es-sultan-2016] The strong majority view is that the book of Joshua holds little historical value here, though a minority of scholars treat the account as history.[^wikipedia-fall-of-jericho]"
       ],
       "visiting": [
-        "Tell es-Sultan is open to visitors, who can see the Neolithic tower in the trenches of the old digs.[^wikipedia-tell-es-sultan] A cable car runs up to the Greek Orthodox Monastery of the Temptation, built beside a cave where tradition says Jesus fasted for 40 days.[^wikipedia-jericho][^wikipedia-temptation-of-christ]",
-        "Hisham's Palace has shown its great mosaic under a shelter since 2021.[^wikipedia-hishams-palace] Two sycamore trees in the town are each pointed out as the one Zacchaeus climbed.[^wikipedia-jericho]"
+        "Tell es-Sultan is a protected World Heritage Site, and its managers aim to keep public access while guarding the exposed mound from erosion.[^wikipedia-tell-es-sultan] A cable car connects Jericho to the Greek Orthodox Monastery of the Temptation.[^wikipedia-jericho]",
+        "Hisham's Palace has shown its great mosaic to the public under a dome-shaped shelter since 2021.[^wikipedia-hishams-palace] Two sycamore trees in the town are each pointed out as the one Zacchaeus climbed.[^wikipedia-jericho]"
       ]
     },
     "hover": {
@@ -150,7 +151,7 @@
     },
     "eras": {
       "patriarchs": "A walled Canaanite city",
-      "exodus": "Small town after its fall; debated",
+      "exodus": "Debated; little Late Bronze left",
       "conquest-judges": "Joshua's conquest; City of Palms",
       "kingdom": "Where David's envoys waited",
       "divided-kingdom": "Rebuilt by Hiel; Elisha's spring",
@@ -169,7 +170,7 @@
         },
         {
           "value": "258 m",
-          "label": "below sea level, the lowest city",
+          "label": "below sea level",
           "source": "wikipedia-jericho"
         }
       ],
@@ -188,7 +189,7 @@
       "history": [
         {
           "value": "~9500 BC",
-          "label": "first lasting settlement by the spring",
+          "label": "first permanent settlement by the spring",
           "source": "wikipedia-jericho"
         },
         {
@@ -217,7 +218,7 @@
       },
       "history": {
         "kind": "did-you-know",
-        "text": "Jericho's stone tower, about 8.5 m tall with 22 steps inside, was built in about 8000 BC, and it is one of the oldest stone buildings known. Why it was built is still argued.[^wikipedia-tell-es-sultan]"
+        "text": "Jericho's stone tower, about 8.5 m tall with 22 steps inside, was built in about 8000 BC. Wikipedia says the wall it belongs to may have served defence or flood protection.[^wikipedia-tell-es-sultan]"
       },
       "events": {
         "kind": "look-closer",
@@ -225,7 +226,7 @@
       },
       "archaeology": {
         "kind": "in-dispute",
-        "text": "Garstang thought he had found Joshua's fallen walls from about 1400 BC. Kenyon redated them to about 1550 BC, and radiocarbon backs her. Bryant Wood argues for Garstang's date of about 1400 BC, and Nigro's team finds a smaller Late Bronze town, mostly worn away.[^wikipedia-john-garstang][^wikipedia-kathleen-kenyon][^bruins-van-der-plicht-jericho-1995][^wood-jericho-bar-1990][^nigro-tell-es-sultan-2016]"
+        "text": "Garstang thought he had found Joshua's fallen walls from about 1400 BC. Kenyon dated the destruction to about 1550 BC, and radiocarbon says the late 1600s or 1500s BC. Wood argues for Garstang's date of about 1400 BC. Nigro finds Late Bronze occupation, but little survives.[^wikipedia-john-garstang][^wikipedia-kathleen-kenyon][^bruins-van-der-plicht-jericho-1995][^wood-jericho-bar-1990][^nigro-tell-es-sultan-2016]"
       }
     }
   }

@@ -13,7 +13,7 @@
   },
   "aliases": ["Second Temple", "Herod's temple"],
   "placeholder": "place-levant-large",
-  "summary": "The center of Jewish worship in Jesus' day, rebuilt and enlarged by Herod. Roman forces destroyed it in the Jewish revolt, about forty years after Jesus' death.",
+  "summary": "The center of Jewish worship in Jesus' day, rebuilt and enlarged by Herod. Roman forces destroyed it in AD 70.",
   "claims": [
     {
       "text": "Herod began rebuilding and enlarging the temple around 20 or 19 BC, and work continued for decades.",
@@ -34,13 +34,13 @@
       "section": "events"
     },
     {
-      "text": "Solomon built the first temple on the hill north of the City of David, and Babylon burned it in 587 or 586 BC.",
+      "text": "Solomon built the first temple, and Babylon burned it in 587 or 586 BC.",
       "certainty": "scripture",
       "refs": ["1Kgs 6:1", "1Kgs 6:38", "2Kgs 25:9"],
       "section": "history"
     },
     {
-      "text": "The second temple, built by Jews returned from Babylon, was finished in 516 BC.",
+      "text": "The second temple, built by Jews returned from Babylon, was ready for use by 516 BC, as Ezra tells it.",
       "certainty": "consensus",
       "refs": ["Ezra 6:15"],
       "sources": ["wikipedia-second-temple"],
@@ -55,12 +55,12 @@
       "positions": [
         {
           "label": "Solomon, in the 900s BC",
-          "text": "Many scholars, among them the archaeologist William Dever, accept that Solomon built a temple in the 10th century BC, as 1 Kings says, and point to temples of the same plan at Ain Dara in Syria and Tel Motza near Jerusalem.",
+          "text": "Some scholars, among them the archaeologist William Dever, accept that Solomon built a temple in the 10th century BC, as 1 Kings says, though they call its biblical description exaggerated. They point to similar temples at Ain Dara in Syria and Tel Motza near Jerusalem.",
           "sources": ["wikipedia-solomons-temple"]
         },
         {
           "label": "Later, or grown over time",
-          "text": "Others think the temple as described belongs to a later king, perhaps in the 8th century BC, and was credited to Solomon afterward. No direct remains of it have been found, and the Temple Mount has never been dug.",
+          "text": "Others think the temple as described belongs to a later king, perhaps in the 8th century BC, and was credited to Solomon afterward. No direct remains of it have been found, and there have been no recent excavations on the Temple Mount.",
           "sources": ["wikipedia-solomons-temple"]
         }
       ]
@@ -73,7 +73,7 @@
       "positions": [
         {
           "label": "Over the Foundation Stone",
-          "text": "The most common view, going back to the Talmud, puts it over the rock under the Dome of the Rock.",
+          "text": "One view, found in the Talmud, puts it directly over the Foundation Stone under the Dome of the Rock.",
           "sources": ["wikipedia-holy-of-holies"]
         },
         {
@@ -150,6 +150,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -157,24 +158,24 @@
         "The temple in Jerusalem was the house of God at the center of Israel's worship. King Solomon built the first one, and the Babylonians burned it. Jews back from exile built a second one, and Herod the Great rebuilt it on a huge scale. Jesus taught in its courts and warned it would fall. The Romans destroyed it in AD 70, and it has never been rebuilt. Its great platform, the Temple Mount, still stands in Jerusalem.[^wikipedia-second-temple][^wikipedia-temple-mount]"
       ],
       "today": [
-        "The temple stood on the Temple Mount, in the southeast of the Old City of Jerusalem. The platform now holds the Dome of the Rock, finished in 692, and the Al-Aqsa Mosque, and it is run by an Islamic trust, the Waqf. Under the long-standing arrangement called the status quo, only Muslims may pray there.[^wikipedia-temple-mount]",
+        "The temple stood on the Temple Mount, in the eastern part of the Old City of Jerusalem. The platform now holds the Dome of the Rock, finished in 692, and the Al-Aqsa Mosque, and it is run by an Islamic trust, the Waqf. Under the long-standing arrangement called the status quo, only Muslims may pray there.[^wikipedia-temple-mount]",
         "The Western Wall, part of Herod's retaining wall, is the holiest place where Jews pray today, because the Holy of Holies is thought to have stood just above and behind it.[^wikipedia-western-wall] Jordan held the Old City from 1948 to 1967, and Israel has held it since 1967; who should control the site remains one of the most disputed questions in the world.[^wikipedia-temple-mount]"
       ],
       "size": [
-        "The temple building itself was not large. Solomon's house was “sixty cubits long, twenty cubits wide, and thirty cubits high” (1 Kings 6:2), about 27 by 9 m, with the Holy of Holies a 20-cubit cube at the back.[^wikipedia-solomons-temple]",
+        "The temple building itself was not large. Solomon's house was “sixty cubits long, twenty cubits wide, and thirty cubits high” (1 Kings 6:2), about 27 by 9 m if a cubit is taken as about 45 cm, with the Holy of Holies a 20-cubit cube at the back.[^wikipedia-solomons-temple]",
         "What was huge was Herod's platform around it. He about doubled the old temple area to some 14 ha, held up by massive retaining walls. Today's Temple Mount measures about 488 m on the west, 470 m on the east, 315 m on the north and 280 m on the south.[^wikipedia-second-temple][^wikipedia-temple-mount]"
       ],
       "setting": [
-        "The temple stood on the hill just north of the old City of David. Its top is about 740 m above sea level. The Kidron Valley lies to the east, with the Mount of Olives beyond.[^wikipedia-temple-mount][^wikipedia-mount-of-olives] To the west lay a smaller valley, the Tyropoeon. Herod's builders crossed it with great stairways and arches.[^wikipedia-robinsons-arch]",
+        "The temple stood on what is now the Temple Mount, whose top is about 740 m above sea level. The Kidron Valley lies to the east, with the Mount of Olives beyond.[^wikipedia-temple-mount][^wikipedia-mount-of-olives] To the west lay a smaller valley, the Tyropoeon. Herod's builders crossed it with great stairways and arches.[^wikipedia-robinsons-arch]",
         "Chronicles says Solomon built “on Mount Moriah,” on the threshing floor David had bought from Ornan the Jebusite (2 Chronicles 3:1). Many link the hill with the land of Moriah, where Abraham took Isaac (Genesis 22:2).[^wikipedia-temple-mount]"
       ],
       "rulers": [
-        "Solomon and the kings of Judah built, robbed, repaired and cleansed the first temple. Babylon burned it. Cyrus of Persia let the exiles return to rebuild it (Ezra 1:2), and Persian, then Greek, kings ruled the land around the second temple.[^wikipedia-second-temple]",
-        "In 167 BC the Greek king Antiochus IV set up an altar to Zeus there. The Maccabees retook and rededicated the temple in 164 BC, the feast Jews keep as Hanukkah. The Roman general Pompey walked into the Holy of Holies in 63 BC but left its treasures. Herod the Great, Rome's client king, rebuilt it, and Rome destroyed it in AD 70.[^wikipedia-second-temple][^wikipedia-hanukkah]",
-        "Since then the mount has been held by Rome, the Byzantines, the early Muslim rulers who built the Dome of the Rock, the Crusaders, the Ayyubids, Mamluks and Ottomans, Britain, Jordan and, since 1967, Israel, with the Waqf running the site.[^wikipedia-temple-mount][^wikipedia-history-of-jerusalem]"
+        "Solomon and the kings of Judah built, robbed, repaired and cleansed the first temple. Babylon burned it. Cyrus of Persia let the exiles return to rebuild it (Ezra 1:2), and Persian, then Ptolemaic and Seleucid, rulers governed the land around the second temple.[^wikipedia-second-temple]",
+        "In 167 BC the Greek king Antiochus IV set up an altar to Zeus there. The Maccabees retook and rededicated the temple in 164 BC, the feast Jews keep as Hanukkah. The Roman general Pompey went into the Holy of Holies in 63 BC, perhaps without meaning to, and the temple was not looted. Herod the Great, Rome's client king, rebuilt it, and Rome destroyed it in AD 70.[^wikipedia-second-temple][^wikipedia-hanukkah]",
+        "Since then the mount has changed hands many times. Muslims built the Dome of the Rock there, Jordan held it until 1967, and Israel has held it since, with the Waqf running the site.[^wikipedia-temple-mount]"
       ],
       "history": [
-        "1 Kings dates the start of the work to the fourth year of Solomon's reign (1 Kings 6:1) and says “he built the temple in seven years” (1 Kings 6:38). Scholars place it in the 10th century BC, though some think later (see below).[^wikipedia-solomons-temple] Nebuchadnezzar's army “burned down the house of the LORD” in 587 or 586 BC (2 Kings 25:9).[^wikipedia-solomons-temple]",
+        "1 Kings dates the start of the work to the fourth year of Solomon's reign (1 Kings 6:1) and says “he built the temple in seven years” (1 Kings 6:38). Many scholars accept the 10th century BC, though others think it later (see below).[^wikipedia-solomons-temple] Nebuchadnezzar's army “burned down the house of the LORD” in 587 or 586 BC (2 Kings 25:9).[^wikipedia-solomons-temple]",
         "Exiles who came back from Babylon laid new foundations about 535 BC. Work stalled, then started again under Darius, and the second temple was finished in 516 BC (Ezra 6:15). The Ark of the Covenant was no longer there.[^wikipedia-second-temple]",
         "Herod the Great began rebuilding about 20 or 19 BC. Josephus says the temple building took a year and a half and the porticoes eight more, but work on the whole went on until the 60s AD.[^wikipedia-second-temple] During the war with Rome, the temple burned in AD 70, on the day Jews remember as Tisha B'Av. The Arch of Titus in Rome still shows soldiers carrying away its golden lampstand.[^wikipedia-second-temple][^wikipedia-tisha-bav][^wikipedia-arch-of-titus]"
       ],
@@ -192,19 +193,19 @@
       "stood": [
         "Solomon's temple had a porch with two bronze pillars named Jachin and Boaz (1 Kings 7:21), a main hall, and the Holy of Holies, where two great cherubim stood over the Ark of the Covenant. In the court stood a huge bronze basin called the Sea.[^wikipedia-solomons-temple]",
         "Herod's temple rose in steps of courts. The outer Court of the Gentiles was open to all, and there the money changers sat. Stone signs in Greek and Latin on the barrier warned foreigners not to go further in.[^wikipedia-second-temple][^wikipedia-temple-warning-inscription] Ten gates led into the inner courts, and along the south side ran the Royal Stoa, a long hall with 162 columns in four rows. Jesus walked in Solomon's Colonnade (John 10:23).[^wikipedia-second-temple]",
-        "Inside, the Holy of Holies was empty, since the Ark was gone. Two curtains hung before it, and only the high priest went in, once a year, on the Day of Atonement.[^wikipedia-holy-of-holies] Josephus says the building was “covered all over with plates of gold,” so that from far away it looked “like a mountain covered with snow.”[^josephus-jewish-war-5]"
+        "Inside, the Holy of Holies no longer held the Ark. Two curtains hung before it, and only the high priest went in, once a year, on the Day of Atonement.[^wikipedia-holy-of-holies] Josephus says the building was “covered all over with plates of gold,” so that from far away it looked “like a mountain covered with snow.”[^josephus-jewish-war-5]"
       ],
       "daily-life": [
-        "Priests took turns serving. When Zechariah's turn came, he went in to burn incense while “the whole congregation was praying outside” (Luke 1:10). Ordinary Jews came to pray and bring offerings, like the poor widow who put in “two small copper coins” (Mark 12:42).[^je-temple-the-second]",
+        "Priests took turns serving. When Zechariah's turn came, he went in to burn incense while “the whole congregation was praying outside” (Luke 1:10). Ordinary Jews gave at the temple, like the poor widow who put in “two small copper coins” (Mark 12:42).",
         "At the great feasts the city filled with pilgrims. For Passover the crowds may have reached 300,000 to 400,000 people.[^wikipedia-second-temple] A pilgrim song begins, “I was glad when they said to me” (Psalm 122:1)."
       ],
       "archaeology": [
-        "No one has dug on the Temple Mount itself, and no direct remains of Solomon's temple have been found.[^wikipedia-solomons-temple] Much is known of Herod's work, though. Its retaining walls still stand; one stone in the Western Wall is about 13.6 m long and weighs an estimated 250 to 300 tonnes.[^wikipedia-western-wall]",
-        "In 1838 Edward Robinson identified the spring of a great arch on the western wall that once carried a stairway up to the Royal Stoa. Coins found under the street beneath it show it was finished after Herod's death.[^wikipedia-robinsons-arch]",
-        "In 1871 Charles Clermont-Ganneau found a complete warning stone from the temple barrier, now in Istanbul, and a broken copy was found later in Jerusalem.[^wikipedia-temple-warning-inscription] In 1968 Benjamin Mazar's dig by the southern wall turned up a stone carved in Hebrew “To the Trumpeting Place,” probably where a priest blew a trumpet to announce the Sabbath.[^wikipedia-trumpeting-place-inscription]"
+        "No recent excavations have been done on the Temple Mount itself, and no direct remains of Solomon's temple have been found.[^wikipedia-solomons-temple] Much is known of Herod's work, though. Its retaining walls still stand; one stone in the Western Wall is about 13.6 m long and weighs an estimated 250 to 300 tonnes.[^wikipedia-western-wall]",
+        "In 1838 Edward Robinson identified the remains of a great arch on the western wall that once carried a stairway up to the Royal Stoa. Coins found under the street beneath it show it was built after Herod's death.[^wikipedia-robinsons-arch]",
+        "In 1871 Charles Clermont-Ganneau found a complete warning stone from the temple barrier, now in Istanbul, and a broken copy, found in 1936, is in the Israel Museum.[^wikipedia-temple-warning-inscription] In 1968 Benjamin Mazar found a stone carved in Hebrew “To the Trumpeting Place,” believed to be a sign for priests who blew a trumpet to announce the Sabbath.[^wikipedia-trumpeting-place-inscription]"
       ],
       "visiting": [
-        "The Western Wall plaza is open to all. Of the Temple Mount's eleven gates, ten are for Muslims and one is for non-Muslims.[^wikipedia-temple-mount][^wikipedia-western-wall] Many religious Jews choose not to walk on the mount at all, for fear of treading where the Holy of Holies stood.[^wikipedia-temple-mount]",
+        "Of the Temple Mount's eleven gates, ten are for Muslims and one is for non-Muslims.[^wikipedia-temple-mount] Many religious Jews choose not to walk on the mount at all, for fear of treading where the Holy of Holies stood.[^wikipedia-temple-mount]",
         "Robinson's Arch and the southern walls can be seen in the Jerusalem Archaeological Park.[^wikipedia-robinsons-arch] The Trumpeting Place stone is in the Israel Museum,[^wikipedia-trumpeting-place-inscription] and the Arch of Titus stands in the Roman Forum.[^wikipedia-arch-of-titus]"
       ]
     },
@@ -268,15 +269,15 @@
       },
       "events": {
         "kind": "look-closer",
-        "text": "When Jesus cleared the temple, he quoted two prophets at once. “A house of prayer for all the nations” comes from Isaiah 56:7. “A den of robbers” comes from Jeremiah 7:11. There Jeremiah warned that the temple alone would not save a city that did wrong.[^wikipedia-cleansing-of-the-temple]"
+        "text": "When Jesus cleared the temple, he quoted two prophets at once. “A house of prayer for all the nations” comes from Isaiah 56:7. “A den of robbers” comes from Jeremiah 7:11. In that passage Jeremiah warned that trusting in the temple would not protect people who did wrong (Jeremiah 7:4-11).[^wikipedia-cleansing-of-the-temple]"
       },
       "daily-life": {
         "kind": "did-you-know",
-        "text": "A warning stone from the temple barrier survives. It tells foreigners not to go past the fence around the inner temple, and says anyone caught will have only himself to blame for his death. That rule explains the riot in Acts 21, when Paul was accused of bringing a Greek inside.[^wikipedia-temple-warning-inscription]"
+        "text": "A warning stone from the temple barrier survives. It tells foreigners not to go past the fence around the inner temple, and says anyone caught will have only himself to blame for his death. Acts 21:28-29 tells of a riot when Paul was accused of bringing a Greek into the temple.[^wikipedia-temple-warning-inscription]"
       },
       "archaeology": {
         "kind": "did-you-know",
-        "text": "A broken stone from the top of Herod's southern wall reads “To the Trumpeting Place.” It probably marked where a priest stood to blow a trumpet announcing the Sabbath. Benjamin Mazar's team found it by the southern wall in 1968.[^wikipedia-trumpeting-place-inscription]"
+        "text": "A broken stone reads “To the Trumpeting Place.” It is believed to have fallen from the southwest corner of the Temple Mount and to have been a sign for priests who blew a trumpet announcing the Sabbath. Benjamin Mazar found it in 1968.[^wikipedia-trumpeting-place-inscription]"
       }
     }
   }

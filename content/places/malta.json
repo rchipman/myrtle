@@ -21,7 +21,8 @@
     {
       "text": "Paul healed the father of Publius and many others on the island.",
       "certainty": "scripture",
-      "refs": ["Acts 28:8-9"]
+      "refs": ["Acts 28:8-9"],
+      "sources": ["cambridge-acts-28"]
     }
   ],
   "tags": {
@@ -34,6 +35,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -49,12 +51,12 @@
         "Its chief town, Melite, stood on a plateau in the west of the island, where Mdina and Rabat are now.[^wikipedia-melite-ancient-city]"
       ],
       "rulers": [
-        "Phoenician traders settled the islands about 1000 BC, and Carthage later ruled them.[^wikipedia-malta] In 218 BC a Roman consul sailed over from Sicily and the Carthaginian commander gave up the island with little fight.[^wikipedia-melite-ancient-city]",
+        "Phoenician traders settled the islands around 1000 BC, and Carthage later ruled them.[^wikipedia-malta] In 218 BC a Roman consul sailed over from Sicily and the Carthaginian commander gave up the island with little fight.[^wikipedia-melite-ancient-city]",
         "In Paul's day Malta belonged to the Roman province of Sicily. Acts calls Publius “the chief official of the island” (Acts 28:7). The Cambridge commentary notes that inscriptions show this Greek title, protos (“first man”), was the official title of Malta's governor, and thinks Publius was probably the deputy of the governor of Sicily.[^cambridge-acts-28]"
       ],
       "history": [
-        "Tradition says Publius became the first bishop of Malta and was later moved to Athens.[^wikipedia-saint-publius] He is said to have died as a martyr around AD 125, though sources give several dates.[^wikipedia-saint-publius] Tradition also holds that Mdina's cathedral stands where his house once stood.[^wikipedia-melite-ancient-city]",
-        "Since 1844 a statue of Paul has stood on St Paul's Island, a small islet about 100 m off the coast of Mellieħa, near St Paul's Bay.[^wikipedia-st-pauls-island]"
+        "Tradition says Publius became the first bishop of Malta and was later moved to Athens.[^wikipedia-saint-publius] He is said to have died as a martyr around AD 125, though sources give several dates.[^wikipedia-saint-publius] Tradition also holds that Mdina's cathedral stands on the site of the governor's residence.[^wikipedia-melite-ancient-city]",
+        "Since 1844 a statue of Paul has stood on St Paul's Island, a small islet about 100 m off the coast of Mellieħa.[^wikipedia-st-pauls-island]"
       ],
       "events": [
         "On the fourteenth night of the storm the sailors sensed land and dropped four anchors. At daybreak they made for a bay with a sandy beach, but the ship struck a sandbar and the waves broke up the stern (Acts 27:27-41). The soldiers planned to kill the prisoners so none could escape. The centurion stopped them to save Paul, and all 276 people reached land (Acts 27:37, 42-44).",
@@ -69,7 +71,7 @@
         "The best-kept building of Roman Melite is the Domus Romana. It is a townhouse from the first century BC, with fine mosaics and statues, and it is now a museum.[^wikipedia-melite-ancient-city] Rabat, just outside the old walls, has many catacombs and old tombs. Some of the catacombs belonged to a Jewish community.[^wikipedia-melite-ancient-city]"
       ],
       "archaeology": [
-        "Four Roman anchors from the traditional wreck site are kept at the Malta Maritime Museum in Birgu.[^wikipedia-acts-27] Divers have found more off Qawra Point, outside Salina Bay. One is the largest Roman lead anchor stock known. Another bears the Egyptian gods Isis and Sarapis.[^wikipedia-st-pauls-island]"
+        "Four Roman anchors from the traditional wreck site are kept at the Malta Maritime Museum in Birgu.[^wikipedia-acts-27] More anchors lie on the seabed outside Salina Bay, which some argue is the wreck site. One is the largest Roman lead anchor stock known. Another bears the Egyptian gods Isis and Sarapis.[^wikipedia-st-pauls-island]"
       ]
     },
     "hover": {
@@ -115,7 +117,7 @@
       },
       "events": {
         "kind": "did-you-know",
-        "text": "Malta has no vipers today, and some have used that against the story. The Cambridge commentary answers that farming and a change of climate have wiped out deadly snakes in other places too. It cites Farrar, who said vipers have also gone from the Scottish island of Arran.[^cambridge-acts-28]"
+        "text": "Malta is said to have no vipers today, and some have used that against the story. The Cambridge commentary answers that farming and a change of climate have wiped out deadly snakes in other places too. It cites Farrar, who said vipers have also gone from the Scottish island of Arran.[^cambridge-acts-28]"
       }
     }
   }

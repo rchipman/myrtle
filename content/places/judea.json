@@ -11,7 +11,7 @@
     "translit": "Ioudaia"
   },
   "placeholder": "place-levant-small",
-  "summary": "The hill country around Jerusalem, the old land of the tribe and kingdom of Judah. In Jesus' day it was ruled by Herod and then by Rome; Jesus was born in its town of Bethlehem, and the church began here.",
+  "summary": "The hill country around Jerusalem, old land of Judah's tribe and kingdom. Jesus was born at Bethlehem in Judea, and the church began there.",
   "claims": [
     {
       "text": "Paul planned to be sent on his way to Judea by the Corinthians after visiting them twice.",
@@ -31,12 +31,12 @@
       "positions": [
         {
           "label": "Essenes",
-          "text": "Most scholars, following Roland de Vaux, hold that a Jewish group, probably the Essenes, lived at Qumran and kept the scrolls.",
+          "text": "Many scholars have long held that a Jewish group, probably the Essenes, lived at Qumran and kept the scrolls, a view almost universal until the 1990s.",
           "sources": ["wikipedia-dead-sea-scrolls"]
         },
         {
           "label": "From Jerusalem",
-          "text": "Others, such as Norman Golb, argue that the scrolls came from libraries in Jerusalem and were hidden in the caves during the war with Rome.",
+          "text": "Others, such as Norman Golb, argue that the scrolls came from several libraries in Jerusalem, citing the variety of thought and handwriting among them.",
           "sources": ["wikipedia-dead-sea-scrolls"]
         }
       ]
@@ -65,18 +65,19 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Judea is the hill country around Jerusalem, the old heartland of the tribe and kingdom of Judah, whose name it carries in Greek and Latin form.[^wikipedia-judea] In Jesus' day it was ruled first by Herod and then by Roman governors such as Pontius Pilate (Luke 3:1). Jesus was born in Bethlehem of Judea (Matthew 2:1), and the church began here before it spread “to the ends of the earth” (Acts 1:8). Today the area lies mostly in the southern West Bank.[^wikipedia-judea]"
+        "Judea is the hill country around Jerusalem, the old heartland of the tribe and kingdom of Judah, whose name it carries in Greek and Latin form.[^wikipedia-judea] In Jesus' day it was ruled first by Herod and then by Roman governors such as Pontius Pilate (Luke 3:1). Jesus was born in Bethlehem of Judea (Matthew 2:1), and the church began here before it spread “to the ends of the earth” (Acts 1:8). Today the area roughly matches the southern West Bank.[^wikipedia-judea]"
       ],
       "today": [
         "There is no country or city called Judea today. The name now refers roughly to the southern West Bank, which Israel has held since the 1967 war and calls part of the Judea and Samaria Area; its status is disputed.[^wikipedia-judea] Its main towns include Jerusalem, Bethlehem, Hebron and Jericho.[^wikipedia-judea]",
-        "The land is high in the west and low in the east. Its highest point, at about 1,020 m, is in the hills near Hebron, about 30 km southwest of Jerusalem, and in the east the land falls to about 400 m below sea level at the Dead Sea.[^wikipedia-judea]"
+        "The land is high in the west and low in the east. Its highest point, at about 1,020 m, is in the hills near Hebron, about 30 km southwest of Jerusalem, and in the east the land falls to about 400 m below sea level.[^wikipedia-judea]"
       ],
       "size": [
-        "Judea was a region, not a town, and its size changed with its rulers. The Persian province of Yehud was small, centred on Jerusalem.[^wikipedia-yehud-medinata] Under the Hasmoneans, Herod and Rome the name grew to cover much more, sometimes even lands across the Jordan.[^wikipedia-judea] From AD 6 the Roman province took in Judea, Samaria and Idumea, and after AD 44 Galilee and Peraea as well.[^wikipedia-judaea-roman-province]",
-        "Josephus divided Judea into eleven districts, called toparchies, among them Jericho, Herodium, Engaddi and Idumea, with Jerusalem at the centre.[^wikipedia-judea]"
+        "Judea was a region, not a town, and its size changed with its rulers. The Persian province of Yehud was small; its early capital was Mizpah, and Jerusalem became the main city by about 445 BC.[^wikipedia-yehud-medinata] In Christ's day it was the southern of three regions, by old Easton's account.[^rpc-easton-judea] Under the Hasmoneans, Herod and Rome the name grew to cover much more, sometimes even lands across the Jordan.[^wikipedia-judea] From AD 6 the Roman province took in Judea, Samaria and Idumea, and after AD 44 Galilee and Peraea as well.[^wikipedia-judaea-roman-province]",
+        "Josephus divided Judea into districts called toparchies, ten or eleven by his and Pliny's counts (the list is disputed), among them Jericho, Herodium, Engaddi and Idumea.[^wikipedia-judea]"
       ],
       "setting": [
         "Judea has three faces. Down the middle runs the ridge of the Judean hills, where Jerusalem, Bethlehem and Hebron stand.[^wikipedia-judea] To the west the hills step down toward the coastal plain. To the east lies the Judean Desert, cut by deep ravines that drop toward the Dead Sea.[^wikipedia-judaean-desert]",
@@ -103,18 +104,18 @@
       ],
       "stood": [
         "Herod built all over Judea. He rebuilt the temple in Jerusalem. Near Bethlehem he built Herodium, a palace and fort, where his tomb was probably found. Above the Dead Sea he built the fort of Masada, and at Jericho he had winter palaces.[^wikipedia-herod-the-great][^wikipedia-herodium][^wikipedia-jericho]",
-        "At Qumran, near the Dead Sea, a small settlement stood beside the caves where the Dead Sea Scrolls were found. Many scholars link it to the Essenes, though this is debated.[^wikipedia-dead-sea-scrolls][^wikipedia-judaean-desert] Later, monks built monasteries in the desert, such as Mar Saba near Bethlehem and St George near Jericho.[^wikipedia-judaean-desert]"
+        "At Qumran, near the Dead Sea, a small settlement stood beside the caves where the Dead Sea Scrolls were found. Many scholars have linked it to the Essenes, though this is now challenged.[^wikipedia-dead-sea-scrolls][^wikipedia-judaean-desert] Later, monks built monasteries in the desert, such as Mar Saba near Bethlehem and St George near Jericho.[^wikipedia-judaean-desert]"
       ],
       "daily-life": [
         "Most people in Judea farmed and herded. Amos was a sheepherder of Tekoa (Amos 1:1), and shepherds near Bethlehem were “keeping watch over their flocks by night” (Luke 2:8). The oasis of Jericho grew dates and balsam, among the richest crops of the land.[^wikipedia-jericho]",
         "Jerusalem and its temple were the centre of Judean life, drawing pilgrims at the feasts. Each year Jesus' family went up for the Passover (Luke 2:41)."
       ],
       "archaeology": [
-        "Some of the most famous finds in biblical archaeology come from Judea. The Dead Sea Scrolls were found in caves near Qumran from 1947.[^wikipedia-dead-sea-scrolls] In the Cave of Letters at Nahal Hever, searchers found letters of Simon bar Kokhba and the papers of a woman named Babatha.[^wikipedia-judaean-desert][^wikipedia-simon-bar-kokhba]",
-        "In 2007 Ehud Netzer announced that he had found Herod's tomb at Herodium, though not every scholar agrees.[^wikipedia-herodium] Near En-gedi, a cave yielded a cache of Roman weapons.[^wikipedia-judaean-desert]"
+        "Some of the most famous finds in biblical archaeology come from Judea. The first Dead Sea Scrolls were found in caves near Qumran in 1946–47.[^wikipedia-dead-sea-scrolls] In the Cave of Letters at Nahal Hever, searchers found letters of Simon bar Kokhba and the papers of a woman named Babatha.[^wikipedia-judaean-desert][^wikipedia-simon-bar-kokhba]",
+        "In 2007 Ehud Netzer identified Herod's tomb at Herodium, though later studies have questioned it.[^wikipedia-herodium] Near En-gedi, a cave yielded a cache of Roman weapons.[^wikipedia-judaean-desert]"
       ],
       "visiting": [
-        "Many of Judea's old sites are open to visitors. The land is split between Israeli and Palestinian rule, so a trip can mean checkpoints.[^wikipedia-judea] Visitors go to Jerusalem, Bethlehem, Hebron and Jericho. By the Dead Sea they see Qumran, Masada and En-gedi.[^wikipedia-judaean-desert] Herodium stands near Bethlehem, and old monasteries still cling to the desert cliffs.[^wikipedia-herodium][^wikipedia-judaean-desert]"
+        "Judea's old sites lie in territory whose status is disputed.[^wikipedia-judea] They include Jerusalem, Bethlehem, Hebron and Jericho, and, toward the Dead Sea, Qumran, Masada and En-gedi.[^wikipedia-judea][^wikipedia-judaean-desert] Herodium stands near Bethlehem, and old monasteries such as Mar Saba and St George's are in the desert.[^wikipedia-herodium][^wikipedia-judaean-desert]"
       ]
     },
     "hover": {
@@ -140,7 +141,7 @@
         },
         {
           "value": "−400 m",
-          "label": "the land in the east, at the Dead Sea",
+          "label": "the land in the east of the region",
           "source": "wikipedia-judea"
         }
       ],
@@ -164,7 +165,7 @@
         },
         {
           "value": "AD 26–36",
-          "label": "Pontius Pilate governs",
+          "label": "Pontius Pilate governs, by the usual dating",
           "source": "wikipedia-judea"
         }
       ],
@@ -188,15 +189,15 @@
       },
       "size": {
         "kind": "look-closer",
-        "text": "Judea could mean two things. It could mean the hill country around Jerusalem, as in “the wilderness of Judea” (Matthew 3:1). Or it could mean the whole Roman province, which from AD 44 took in Samaria and Galilee too.[^wikipedia-judaea-roman-province]"
+        "text": "Judea could mean two things. It could mean the hill country around Jerusalem, as in “the wilderness of Judea” (Matthew 3:1). Or it could mean the Roman province, which from AD 6 took in Samaria and Idumea and from AD 44 Galilee and Peraea as well.[^wikipedia-judaea-roman-province]"
       },
       "history": {
         "kind": "did-you-know",
-        "text": "After the Bar Kokhba revolt, Hadrian took the name Judea off the map. He called the province Syria Palaestina. He also rebuilt Jerusalem as a Roman town with a new name, Aelia Capitolina.[^wikipedia-judaea-roman-province]"
+        "text": "After the Bar Kokhba revolt, Hadrian took the name Judea off the map. He called the province Syria Palaestina. He also made Jerusalem a Roman colony, Aelia Capitolina, a plan some say helped set off the revolt.[^wikipedia-judaea-roman-province]"
       },
       "stood": {
         "kind": "in-dispute",
-        "text": "Who kept the Dead Sea Scrolls? Most scholars think a Jewish group, probably the Essenes, lived at Qumran beside the caves. Others, such as Norman Golb, argue the scrolls came from Jerusalem's libraries and were hidden during the war with Rome.[^wikipedia-dead-sea-scrolls]"
+        "text": "Who kept the Dead Sea Scrolls? Many scholars have long thought a Jewish group, probably the Essenes, lived at Qumran beside the caves, but that view is now challenged. Others, such as Norman Golb, argue the scrolls came from several libraries in Jerusalem.[^wikipedia-dead-sea-scrolls]"
       }
     }
   }

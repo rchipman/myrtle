@@ -13,7 +13,7 @@
   },
   "aliases": ["The Jordan"],
   "placeholder": "place-river",
-  "summary": "The river that runs south from the springs below Mount Hermon, through the Sea of Galilee, down to the Dead Sea. Israel crossed it into the land, and John baptized Jesus in it.",
+  "summary": "The river from Mount Hermon through the Sea of Galilee to the Dead Sea. Israel crossed it into the land, and John baptized Jesus there.",
   "claims": [
     {
       "text": "People from Judea and Jerusalem were baptized by John in the Jordan River.",
@@ -40,9 +40,13 @@
       "section": "events"
     },
     {
-      "text": "The Jordan is about 251 km long. It rises from the Dan, Banias and Hasbani springs, flows through the Hula Valley and the Sea of Galilee, and ends in the Dead Sea, the lowest place on land.",
+      "text": "The Jordan is about 251 km long. It rises from the Dan, Banias and Hasbani headwaters, flows through the Hula Valley and the Sea of Galilee, and ends in the Dead Sea, the lowest place on land.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jordan-river", "wikipedia-dead-sea"],
+      "sources": [
+        "wikipedia-jordan-river",
+        "wikipedia-dead-sea",
+        "rpc-easton-jordan"
+      ],
       "section": "facts"
     },
     {
@@ -73,8 +77,11 @@
         },
         {
           "label": "Not settled",
-          "text": "John 1:28 names a Bethany beyond the Jordan that no one could find by the 3rd century; Origen read Bethabara instead, and some place it further north, in Batanaea. UNESCO's advisers said other sites make similar claims.",
-          "sources": ["wikipedia-al-maghtas"]
+          "text": "John 1:28 names a Bethany beyond the Jordan that Origen could not find in the 3rd century; he proposed reading Bethabara instead, and one scholar suggested it lay further north, in Batanaea. UNESCO's advisers said other sites make similar claims. The archaeologist Jodi Magness says no site shows unbroken veneration from the first century, while Rami Khouri argues that “beyond” in John means east of the river.",
+          "sources": [
+            "wikipedia-al-maghtas",
+            "bas-bethany-beyond-the-jordan-unesco"
+          ]
         }
       ]
     }
@@ -132,6 +139,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "landmark",
     "sections": {
@@ -143,9 +151,9 @@
         "The lower river is a shadow of what it was. Up to 95% of its water is now taken for homes and farms, and the stretch above the Dead Sea is badly polluted.[^wikipedia-jordan-river] In 2007 an environmental group named it one of the world's 100 most endangered ecological sites.[^wikipedia-jordan-river]"
       ],
       "facts": [
-        "The Jordan is about 251 km long.[^wikipedia-jordan-river] Its three main sources are springs at Dan, Banias and Hasbani, fed by the snow and rain of Mount Hermon.[^wikipedia-jordan-river][^wikipedia-mount-hermon] The Dan gives the most water, roughly 240 million cubic meters a year.[^wikipedia-jordan-river]",
+        "The Jordan is about 251 km long.[^wikipedia-jordan-river] It is fed by headwater streams at Dan, Banias and Hasbani, supplied by the snow and rain of Mount Hermon; the Banias joins the Dan, and the Hasbani and Dan merge to form the river.[^wikipedia-jordan-river][^wikipedia-mount-hermon] The Dan gives the most water, roughly 240 million cubic meters a year.[^wikipedia-jordan-river][^rpc-easton-jordan]",
         "From the Sea of Galilee, about 210 m below sea level, the river winds some 120 km south and drops another 210 m to the Dead Sea.[^wikipedia-jordan-river] Its largest tributary in this stretch is the Yarmouk; the other is the Zarqa, the Jabbok of the Bible.[^wikipedia-jordan-river]",
-        "The name may come from the Hebrew root yarad, “to go down,” fitting a river that falls the whole way.[^wikipedia-jordan-river]"
+        "One proposal derives the name from the Hebrew root yarad, “to go down,” fitting a river that falls the whole way; others have been suggested.[^wikipedia-jordan-river]"
       ],
       "landscape": [
         "The Jordan runs down a deep rift valley. Above the Sea of Galilee it crosses the Hula Valley; below, it twists through a hot, dry valley floor toward the Dead Sea.[^wikipedia-jordan-river] Lot saw “the whole plain of the Jordan” as “well watered like the garden of the LORD” (Genesis 13:10).",
@@ -196,7 +204,7 @@
         },
         {
           "value": "3",
-          "label": "main sources: Dan, Banias and Hasbani",
+          "label": "headwater streams: Dan, Banias and Hasbani",
           "source": "wikipedia-jordan-river"
         }
       ],
@@ -227,11 +235,11 @@
       },
       "visiting": {
         "kind": "in-dispute",
-        "text": "Where was Jesus baptized? Pilgrims since Byzantine times have pointed to the fords near Jericho, now Al-Maghtas and Qasr al-Yahud. But John's “Bethany beyond the Jordan” was already lost by Origen's day, and UNESCO's advisers noted that other sites make the same claim.[^wikipedia-al-maghtas]"
+        "text": "Where was Jesus baptized? Pilgrims since Byzantine times have pointed to the fords near Jericho, now Al-Maghtas and Qasr al-Yahud. But in the 3rd century Origen could not find John's “Bethany beyond the Jordan,” and UNESCO's advisers noted that other sites make similar claims.[^wikipedia-al-maghtas]"
       },
       "events": {
         "kind": "look-closer",
-        "text": "Joshua 4 has two piles of twelve stones: one set up at Gilgal, and one Joshua set up in the middle of the river where the priests stood (Joshua 4:9, 20). Elijah too went from Jericho down to the Jordan before he was taken up (2 Kings 2:4-11). Byzantine pilgrims later honored a hill on the east bank as the place he rose.[^wikipedia-al-maghtas]"
+        "text": "Joshua 4 has two piles of twelve stones: one set up at Gilgal, and one Joshua set up in the middle of the river where the priests stood (Joshua 4:9, 20). Elijah too went from Jericho down to the Jordan before he was taken up (2 Kings 2:4-11). Byzantines later built a monastery on a hill on the east bank honored as the place he rose.[^wikipedia-al-maghtas]"
       }
     }
   }

@@ -25,9 +25,21 @@
       "refs": ["Num 11:34"]
     },
     {
-      "text": "Where the camp was is not known for certain; the map shows one proposed site in the Sinai.",
-      "certainty": "tradition",
-      "sources": ["openbible-geocoding"]
+      "text": "Where the camp stood is not known. Easton's old dictionary identified it with Erweis el-Ebeirig in the Sinai, and another reference says only that it lay about a day's journey from the wilderness of Sinai.",
+      "certainty": "debated",
+      "sources": ["rpd-easton-kibroth-hattaavah", "openbible-geocoding"],
+      "positions": [
+        {
+          "label": "Erweis el-Ebeirig",
+          "text": "Easton's Bible Dictionary (old) places it at Erweis el-Ebeirig, about 30 miles northeast of Sinai.",
+          "sources": ["rpd-easton-kibroth-hattaavah"]
+        },
+        {
+          "label": "Somewhere in the Sinai",
+          "text": "The International Standard Bible Encyclopedia says only that it lay about a day's journey from the wilderness of Sinai.",
+          "sources": ["rpd-easton-kibroth-hattaavah"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -40,5 +52,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

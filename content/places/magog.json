@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-mountain",
-  "summary": "The land of Gog, chief prince of Meshech and Tubal, who comes from the far north against Israel in Ezekiel 38 and 39. Where it was, or whether it is a real place at all, is debated.",
+  "summary": "The land of Gog, who comes from the far north against Israel in Ezekiel 38-39. Whether it was a real place is debated.",
   "claims": [
     {
       "text": "Magog is named as a son of Japheth in the table of nations.",
@@ -32,21 +32,26 @@
     {
       "text": "Readers disagree on what Magog stands for.",
       "certainty": "debated",
-      "sources": ["wikipedia-gog-and-magog"],
+      "sources": ["wikipedia-gog-and-magog", "rpc-easton-magog"],
       "positions": [
         {
           "label": "A real land in Anatolia",
-          "text": "Many link it to the Assyrian name for the land of Gyges, that is, Lydia in what is now Turkey, near Meshech and Tubal.",
+          "text": "Some link it to the Assyrian name for the land of Gyges, that is, Lydia in what is now Turkey. Easton's old dictionary cites this idea too.",
           "sources": ["wikipedia-gog-and-magog"]
         },
         {
+          "label": "Scythians",
+          "text": "Josephus and later writers such as Jerome equated Magog with the Scythians, who lived to the north.",
+          "sources": ["wikipedia-gog-and-magog", "rpc-easton-magog"]
+        },
+        {
           "label": "A symbol of the enemy",
-          "text": "Daniel Block and others read these far-off, warlike peoples as symbols of the archetypal enemy rising against God and his people.",
+          "text": "Daniel Block suggests their remoteness and reputation for violence made Gog and his allies fitting symbols of the archetypal enemy rising against God and his people.",
           "sources": ["wikipedia-gog-and-magog"]
         },
         {
           "label": "A code name",
-          "text": "A minority view takes Magog as a cipher for Babylon.",
+          "text": "Several scholars take Magog as a code name for Babylon.",
           "sources": ["wikipedia-gog-and-magog"]
         }
       ]
@@ -63,5 +68,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding", "wikipedia-gog-and-magog"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

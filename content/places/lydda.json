@@ -18,6 +18,12 @@
       "text": "At Lydda Peter said to Aeneas, Jesus Christ heals you. Get up.",
       "certainty": "scripture",
       "refs": ["Acts 9:32-35"]
+    },
+    {
+      "text": "Lydda is the New Testament name of Lod, which the Old Testament names in 1 Chronicles 8:12. It lay on the road from Joppa to Jerusalem, about nine miles east of Joppa.",
+      "certainty": "consensus",
+      "refs": ["1Chr 8:12"],
+      "sources": ["rpc-easton-lydda"]
     }
   ],
   "tags": {
@@ -30,5 +36,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
