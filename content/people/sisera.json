@@ -17,17 +17,20 @@
     {
       "text": "Sisera commanded Jabin's army and had nine hundred chariots of iron.",
       "certainty": "scripture",
-      "refs": ["Judg 4:2-3"]
+      "refs": ["Judg 4:2-3"],
+      "section": "role"
     },
     {
       "text": "Deborah's song pictures his mother waiting at the window for him to come home.",
       "certainty": "scripture",
-      "refs": ["Judg 5:28"]
+      "refs": ["Judg 5:28"],
+      "section": "end"
     },
     {
       "text": "The Song of Deborah, which tells of Sisera's death, may be very old, but its date is debated.",
       "certainty": "debated",
       "sources": ["wikipedia-deborah"],
+      "section": "outside",
       "positions": [
         {
           "label": "Very early",
@@ -40,12 +43,192 @@
           "sources": ["wikipedia-deborah"]
         }
       ]
+    },
+    {
+      "text": "Sisera lived in Harosheth-hagoyim and led his chariots from there to the River Kishon.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:2", "Judg 4:13"],
+      "section": "when-where"
+    },
+    {
+      "text": "Where was Harosheth-hagoyim?",
+      "certainty": "debated",
+      "refs": ["Judg 4:2"],
+      "sources": ["wikipedia-sisera", "ellicott-judges-4"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "A dig at el-Ahwat",
+          "text": "Adam Zertal and Oren Cohen proposed that the site they dug at el-Ahwat, near Wadi Ara, was Sisera's base.",
+          "sources": ["wikipedia-sisera"]
+        },
+        {
+          "label": "No one place",
+          "text": "No agreement has been reached. Susan Niditch suggests the name could point to any wooded place, and Ellicott's Commentary links it to wood-cutting.",
+          "sources": ["wikipedia-sisera", "ellicott-judges-4"]
+        }
+      ]
+    },
+    {
+      "text": "Where does the name Sisera come from?",
+      "certainty": "debated",
+      "sources": ["wikipedia-sisera"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "One of the Sea Peoples",
+          "text": "Adam Zertal linked Sisera to the Sherden, one of the Sea Peoples, and argued that he came from Sardinia.",
+          "sources": ["wikipedia-sisera"]
+        },
+        {
+          "label": "Another foreign root",
+          "text": "Others have traced the name to Philistine, Hittite, Hurrian or Egyptian roots. Its origin is unclear.",
+          "sources": ["wikipedia-sisera"]
+        }
+      ]
+    },
+    {
+      "text": "The LORD routed Sisera's army before Barak, and Sisera left his chariot and fled on foot.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:14-16"],
+      "section": "story"
+    },
+    {
+      "text": "Sisera fled to Jael's tent because there was peace between Jabin and the house of Heber the Kenite, and she killed him while he slept.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:17-21"],
+      "section": "story"
+    },
+    {
+      "text": "Samuel and Psalm 83 look back on God's victory over Sisera.",
+      "certainty": "scripture",
+      "refs": ["1Sam 12:9", "Ps 83:9-10"],
+      "section": "later"
+    },
+    {
+      "text": "A family called the descendants of Sisera were among the temple servants who came back from exile.",
+      "certainty": "scripture",
+      "refs": ["Ezra 2:43", "Ezra 2:53", "Neh 7:55"],
+      "section": "later"
+    },
+    {
+      "text": "The Talmud says descendants of Sisera taught children in Jerusalem, and a later tradition makes Rabbi Akiva one of them.",
+      "certainty": "tradition",
+      "sources": [
+        "talmud-gittin-57b",
+        "talmud-sanhedrin-96b",
+        "wikipedia-sisera",
+        "ellicott-judges-4"
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "A Jewish tradition says Sisera's mother cried a hundred cries when he did not come home, and ties this to the hundred notes of the shofar blown on Rosh Hashanah.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-sisera"],
+      "section": "outside"
+    },
+    {
+      "text": "Pietro Alessandro Guglielmi wrote the oratorio Debora e Sisera for Naples in 1788.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sisera"],
+      "section": "art"
     }
   ],
   "tags": {
     "passages": ["Judg 4:2-22", "Judg 5:20-30"],
     "people": ["barak", "jael", "deborah"],
-    "places": ["kishon"]
+    "places": ["kishon", "mount-tabor"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Sisera was the commander of the army of Jabin, a Canaanite king who ruled from Hazor and oppressed Israel for twenty years. He had nine hundred iron chariots (Judges 4:2-3). When Deborah and Barak led Israel against him, his army was routed by the River Kishon and he fled on foot. He hid in the tent of Jael, and she killed him while he slept.[^wikipedia-sisera]"
+      ],
+      "when-where": [
+        "Sisera lived in the time of the judges, before Israel had a king. Some date his death to about 1200 BC, though the dates of this period are uncertain.[^wikipedia-sisera]",
+        "He “lived in Harosheth-hagoyim” (Judges 4:2), which means Harosheth of the nations, a town of mixed peoples in the north.[^ellicott-judges-4] No one is sure where it was. Adam Zertal and Oren Cohen proposed a site they dug at el-Ahwat, near Wadi Ara, but Susan Niditch suggests the name could point to any wooded place.[^wikipedia-sisera]",
+        "The battle was fought in the Jezreel Valley, between Mount Tabor and the River Kishon (Judges 4:6-7, 13).[^wikipedia-sisera]"
+      ],
+      "family": [
+        "The Bible names no father, wife or children for Sisera. It does give one family member: his mother, who waits at her window for him in Deborah's song (Judges 5:28).",
+        "Where his name comes from is unclear. Scholars have linked it to Philistine, Hittite, Hurrian or Egyptian roots. Adam Zertal tied Sisera to the Sherden, one of the Sea Peoples, and argued he came from Sardinia.[^wikipedia-sisera]"
+      ],
+      "role": [
+        "Sisera was “the commander of his forces” for Jabin king of Canaan (Judges 4:2). His strength was “nine hundred chariots of iron” (Judges 4:3), and with them Jabin “harshly oppressed the Israelites for twenty years.”",
+        "Samuel later calls him “the commander of the army of Hazor” (1 Samuel 12:9). The Jewish historian Josephus gives him even more chariots, three thousand.[^ellicott-judges-4]"
+      ],
+      "story": [
+        "When Sisera heard that Barak had gone up Mount Tabor, he called out all nine hundred of his chariots and brought them to the River Kishon (Judges 4:12-13). God had said through Deborah, “I will draw out Sisera” (Judges 4:7).",
+        "Barak came down the mountain, and “the LORD routed” Sisera, “all his charioteers, and all his army” (Judges 4:15). Deborah's song says, “From the heavens the stars fought” and the Kishon swept his army away (Judges 5:20-21).",
+        "Sisera “abandoned his chariot and fled on foot” (Judges 4:15). He ran to the tent of Jael, the wife of Heber the Kenite, because Heber's house was at peace with his king (Judges 4:17).",
+        "Jael welcomed him, covered him and gave him milk. Worn out, he fell asleep, and she killed him with a tent peg (Judges 4:18-21). Barak arrived to find him dead (Judges 4:22)."
+      ],
+      "words": [
+        "Sisera's only recorded words are those of a hunted man. He asks Jael, “Please give me a little water to drink, for I am thirsty” (Judges 4:19). Then he tells her to stand at the tent door: “if anyone comes and asks you, ‘Is there a man here?’ say, ‘No’” (Judges 4:20)."
+      ],
+      "allies-rivals": [
+        "His lord was Jabin, “who reigned in Hazor” (Judges 4:2). He counted on the peace between Jabin and the house of Heber the Kenite, and that is why he went to Jael's tent (Judges 4:17).",
+        "His enemies were Deborah the prophetess and Barak, who led ten thousand men of Naphtali and Zebulun against him (Judges 4:6, 10). Deborah warned that God would sell Sisera “into the hand of a woman” (Judges 4:9), and it was Jael who ended his life."
+      ],
+      "end": [
+        "Sisera died in Jael's tent, far from his army, which had fallen “by the sword; not a single man was left” (Judges 4:16). When Barak came, Jael showed him the body (Judges 4:22). After that, Israel pressed on against Jabin “until they destroyed him” (Judges 4:24).",
+        "The song ends with his mother. She looks through the lattice and asks, “Why is his chariot so long in coming?” (Judges 5:28). Her ladies tell her he must be dividing the spoil (Judges 5:29-30). The reader knows he is not coming home. Ellicott's Commentary notes how her worry grows from impatience to fear.[^ellicott-judges-5]"
+      ],
+      "later": [
+        "Later books remember Sisera as an enemy God defeated. Samuel says Israel fell into his hand because “they forgot the LORD their God” (1 Samuel 12:9). Psalm 83 asks God to deal with Israel's foes “as to Sisera and Jabin at the River Kishon” (Psalm 83:9).",
+        "His name turns up again in a surprising place. Among the temple servants who returned from exile in Babylon were “the descendants of Sisera” (Ezra 2:53; Nehemiah 7:55). Ellicott's Commentary notes the name was carried on by this family.[^ellicott-judges-4]"
+      ],
+      "outside": [
+        "No inscription or record outside the Bible names Sisera. The Song of Deborah, which tells of his defeat, is often called one of the oldest poems in the Bible, but scholars date it anywhere from the 12th century BC to well after 700 BC.[^wikipedia-deborah]",
+        "Jewish tradition gave Sisera an unexpected legacy. The Talmud says that descendants of Sisera taught children in Jerusalem.[^talmud-gittin-57b][^talmud-sanhedrin-96b] A later tradition counts the great Rabbi Akiva among them.[^ellicott-judges-4]",
+        "Another tradition says his mother cried a hundred cries when he did not come home. It is linked to the hundred notes of the shofar, the ram's horn, blown on Rosh Hashanah, the Jewish New Year.[^wikipedia-sisera]"
+      ],
+      "art": [
+        "Sisera's death drew many artists. Artemisia Gentileschi, James Northcote (1787), Gustave Doré and James Tissot all painted or drew the scene, and Lucas van Leyden made a woodcut of it.[^wikipedia-sisera]",
+        "Pietro Alessandro Guglielmi wrote the oratorio Debora e Sisera for the Lenten season of 1788 in Naples, and Simon Mayr wrote another in Venice in 1793. Agatha Christie's 1948 radio play Butter in a Lordly Dish takes its title from the story.[^wikipedia-sisera]"
+      ],
+      "questions": [
+        "Why would a commander with nine hundred chariots lose to an army on foot?",
+        "Why does Deborah's song end with Sisera's mother waiting at the window?",
+        "What do you make of a Jewish tradition that Sisera's descendants became teachers of the Law?"
+      ]
+    },
+    "hover": {
+      "role": "Commander of Jabin's Canaanite army",
+      "when-where": "Northern Israel, time of the judges",
+      "story": "Routed by Barak; killed by Jael"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "900",
+          "label": "chariots of iron",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "100",
+          "label": "cries of his mother, in Jewish tradition",
+          "source": "wikipedia-sisera"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was Sisera a Canaanite at all? Adam Zertal argued he was one of the Sea Peoples, from Sardinia. Others trace the name to Hittite, Hurrian or Egyptian roots.[^wikipedia-sisera]"
+      },
+      "role": {
+        "kind": "look-closer",
+        "text": "“Chariots of iron” probably did not mean chariots made all of iron. Ellicott's Commentary thought they were not iron all through, since Joshua had burned the chariots of an earlier Canaanite army (Joshua 11:9).[^ellicott-judges-4]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "In the courts of that world a great man's mother held high rank, says Ellicott's Commentary. So the song pictures Sisera's mother with her wisest ladies around her, waiting for a chariot that never comes (Judges 5:28-29).[^ellicott-judges-5]"
+      }
+    }
+  }
 }
