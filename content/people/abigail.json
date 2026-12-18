@@ -17,28 +17,209 @@
     {
       "text": "Abigail was intelligent and beautiful, but her husband Nabal was harsh.",
       "certainty": "scripture",
-      "refs": ["1Sam 25:3"]
+      "refs": ["1Sam 25:3"],
+      "section": "character"
     },
     {
       "text": "She met David on the road with food and turned him back from bloodshed.",
       "certainty": "scripture",
-      "refs": ["1Sam 25:18-35"]
+      "refs": ["1Sam 25:18-35"],
+      "section": "story"
     },
     {
       "text": "After Nabal died, David took her as his wife.",
       "certainty": "scripture",
-      "refs": ["1Sam 25:39-42"]
+      "refs": ["1Sam 25:39-42"],
+      "section": "story"
     },
     {
       "text": "Her son with David is named Chileab in Samuel and Daniel in Chronicles.",
       "certainty": "consensus",
-      "sources": ["wikipedia-abigail"]
+      "refs": ["2Sam 3:3", "1Chr 3:1"],
+      "sources": ["wikipedia-abigail", "wikipedia-chileab"],
+      "section": "family"
+    },
+    {
+      "text": "One of Nabal's young men told Abigail that David's men had been a wall around the shepherds, and that disaster loomed over the household.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:14-17"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Abigail told David the LORD would make him a lasting dynasty and appoint him ruler over Israel.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:28-30"],
+      "section": "words"
+    },
+    {
+      "text": "Abigail went with David to Gath, was taken captive when the Amalekites raided Ziklag, was rescued, and went with him to Hebron.",
+      "certainty": "scripture",
+      "refs": ["1Sam 27:3", "1Sam 30:5", "1Sam 30:18", "2Sam 2:2"],
+      "section": "end"
+    },
+    {
+      "text": "Jon Levenson saw her words about a lasting dynasty as a clear foreshadowing of Nathan's promise to David in 2 Samuel 7.",
+      "certainty": "speculative",
+      "refs": ["1Sam 25:28", "2Sam 7:16"],
+      "sources": ["wikipedia-abigail"],
+      "section": "later"
+    },
+    {
+      "text": "Was Abigail of Carmel the same woman as Abigail the sister of David and mother of Amasa?",
+      "certainty": "debated",
+      "refs": ["1Chr 2:16-17", "2Sam 17:25"],
+      "sources": ["wikipedia-abigail"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Two different women",
+          "text": "Richard M. Davidson argues that the Bible's references describe two different Abigails: David's wife from Carmel and his sister, the mother of Amasa.",
+          "sources": ["wikipedia-abigail"]
+        },
+        {
+          "label": "Possibly one woman",
+          "text": "Jon Levenson and Baruch Halpern suggested that she may be the same person as Abigail the mother of Amasa.",
+          "sources": ["wikipedia-abigail"]
+        }
+      ]
+    },
+    {
+      "text": "Why did David marry Abigail?",
+      "certainty": "debated",
+      "refs": ["1Sam 25:39-42"],
+      "sources": ["wikipedia-abigail"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "For politics",
+          "text": "Jon Levenson and Baruch Halpern studied the political weight of David's marriages, and read this one in that light.",
+          "sources": ["wikipedia-abigail"]
+        },
+        {
+          "label": "Unclear, perhaps both",
+          "text": "Adele Berlin notes the text does not say whether David married her because he was drawn to her, for political reasons, or both.",
+          "sources": ["wikipedia-abigail"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud counts Abigail among seven prophetesses, with Sarah, Miriam, Deborah, Hannah, Huldah and Esther.",
+      "certainty": "tradition",
+      "sources": ["talmud-megillah-14a"],
+      "section": "outside"
+    },
+    {
+      "text": "In the Talmud's retelling, David called Nabal a rebel against the throne, and Abigail answered that Saul was still king, so David had no right to judge him.",
+      "certainty": "tradition",
+      "refs": ["1Sam 25:33"],
+      "sources": ["talmud-megillah-14b"],
+      "section": "outside"
+    },
+    {
+      "text": "Because she called herself a servant, Abigail became an English word for a lady's maid, used by Beaumont and Fletcher, Swift, Fielding and others.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-abigail"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["1Sam 25", "1Sam 30:5", "2Sam 3:3"],
-    "people": ["david", "nabal"],
-    "places": ["carmel"]
+    "passages": ["1Sam 25", "1Sam 27:3", "1Sam 30:5", "2Sam 2:2", "2Sam 3:3"],
+    "people": ["david", "nabal", "michal"],
+    "places": ["carmel", "gath", "ziklag", "hebron"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Abigail was the wife of Nabal, a rich sheep owner of Carmel in Judah. When Nabal insulted David and David set out for revenge, Abigail rode out with food, met him on the road, and talked him out of bloodshed. Nabal died about ten days later, and David asked her to be his wife. She bore David his second son.[^wikipedia-abigail]"
+      ],
+      "when-where": [
+        "Abigail lived in the days when David was hiding from King Saul, before David became king. Scholars place David in the tenth or ninth century BC, and the traditional date for him is about 1000 BC.[^wikipedia-david]",
+        "Her home was in the hill country of Judah, south of Hebron. Nabal lived at Maon, and his flocks and business were at Carmel nearby, a small town and not the famous Mount Carmel in the north (1 Samuel 25:2).[^ellicott-1-samuel-25] After she married David she lived with him at Gath, at Ziklag and then at Hebron (1 Samuel 27:3; 30:5; 2 Samuel 2:2)."
+      ],
+      "family": [
+        "Her first husband was Nabal, “a Calebite” (1 Samuel 25:3), a man of the house of Caleb, whose family had settled around Hebron.[^cambridge-bible-1-samuel-25] The Bible names no children from that marriage.",
+        "Her second husband was David. She was one of his wives along with Ahinoam of Jezreel (1 Samuel 25:43). At Hebron she bore his second son, called Chileab in 2 Samuel 3:3 and Daniel in 1 Chronicles 3:1.[^wikipedia-chileab]",
+        "Her name may mean “my father's joy.”[^wikipedia-abigail] David also had a sister named Abigail, the mother of Amasa (1 Chronicles 2:16-17), and scholars disagree about whether the two could be one woman.[^wikipedia-abigail]"
+      ],
+      "role": [
+        "Abigail held no office. She ran a rich household well enough that a servant came to her, not to her husband, when trouble came (1 Samuel 25:14-17). She later became one of the wives of the king, and the mother of one of his sons (2 Samuel 3:3)."
+      ],
+      "story": [
+        "David and his men had guarded Nabal's shepherds in the wilderness. At shearing time David sent ten young men to ask for food. Nabal turned them away with insults, and David told his men, “Strap on your swords!” (1 Samuel 25:5-13).",
+        "A servant told Abigail what had happened. She quickly loaded donkeys with two hundred loaves, wine, five sheep, roasted grain, raisins and two hundred cakes of figs, and rode out, but “she did not tell her husband Nabal” (1 Samuel 25:18-19).",
+        "She met David coming down a mountain ravine, got off her donkey and bowed to the ground (1 Samuel 25:20, 23). She took the blame on herself, offered the gift, and warned him not to stain his future with needless bloodshed (1 Samuel 25:24-31).",
+        "David listened. “Blessed is your discernment,” he said, “because today you kept me from bloodshed” (1 Samuel 25:33). He sent her home in peace (1 Samuel 25:35).",
+        "When she told Nabal the next morning, “his heart failed within him,” and about ten days later the LORD struck him dead (1 Samuel 25:37-38). David then sent word asking her to become his wife, and she went with his messengers, attended by five of her maidens (1 Samuel 25:39-42)."
+      ],
+      "words": [
+        "Abigail opens her plea to David, “My lord, may the blame be on me alone” (1 Samuel 25:24), and calls her husband a man who “lives up to his name” (1 Samuel 25:25).",
+        "Then she looks ahead. The LORD will make “a lasting dynasty” for David, she says, “because he fights the LORD’s battles” (1 Samuel 25:28). If anyone hunts him, his life will be kept safe “in the bundle of the living” (1 Samuel 25:29). She ends, “may you remember your servant” (1 Samuel 25:31)."
+      ],
+      "character": [
+        "The Bible calls her “an intelligent and beautiful woman” (1 Samuel 25:3), and the story shows both quick thinking and courage. She acted at once, rode out to meet four hundred armed men, and spoke to their angry leader with tact and respect (1 Samuel 25:13, 18-31).",
+        "She also knew when to wait. Finding Nabal drunk at his feast, “she told him nothing until morning light” (1 Samuel 25:36). Abraham Kuyper praised her conduct as showing an appealing character and unwavering faith.[^wikipedia-abigail]"
+      ],
+      "allies-rivals": [
+        "Her first ally was an unnamed young man of Nabal's household. He told her David's men “were a wall around us, both day and night,” and that his master was “such a scoundrel that nobody can speak to him!” (1 Samuel 25:16-17).",
+        "Her husband Nabal was the man she had to work around. David, whom she calmed, became her husband. Ahinoam of Jezreel was her fellow wife, and the two are named together from then on (1 Samuel 25:43; 27:3; 30:5)."
+      ],
+      "end": [
+        "Abigail followed David into exile among the Philistines at Gath (1 Samuel 27:3). While David was away, the Amalekites raided Ziklag and took captive the women, Abigail among them, but “They had not killed anyone” (1 Samuel 30:2, 5). David pursued them and “recovered everything,” including his two wives (1 Samuel 30:18).",
+        "She went with David to Hebron, where he was made king over Judah (2 Samuel 2:2-4). She is last named as the mother of his second son (2 Samuel 3:3; 1 Chronicles 3:1). The Bible does not record her death."
+      ],
+      "later": [
+        "No later book looks back to her story. Her son Chileab, or Daniel, appears only in the lists of David's sons, and was never a contender for the throne.[^wikipedia-chileab]",
+        "Readers have noticed how her promise of “a lasting dynasty” (1 Samuel 25:28) runs ahead of the LORD's promise to David through Nathan: “your throne will be established forever” (2 Samuel 7:16). Jon Levenson called it a clear foreshadowing, and thought she sensed where history was going through her own good sense rather than a special revelation.[^wikipedia-abigail]"
+      ],
+      "outside": [
+        "No record outside the Bible names Abigail. Jewish tradition says much more. The Talmud counts her among the seven prophetesses of Israel, with Sarah, Miriam, Deborah, Hannah, Huldah and Esther.[^talmud-megillah-14a] It also lists her with Sarah, Rahab and Esther as one of the four most beautiful women.[^wikipedia-abigail]",
+        "In the Talmud's retelling she argues law with David. He calls Nabal a rebel against the throne, and she answers that Saul is still king and David's kingship is not yet known, so he has no right to judge. Rav Nahman read her parting words, “remember your servant,” as a sign she was looking ahead even while she pleaded.[^talmud-megillah-14b] Rashi passed on a story that God made her son look just like David, to silence doubts about whose child he was.[^wikipedia-chileab]"
+      ],
+      "art": [
+        "European painters often showed Abigail meeting David, from the Renaissance on. Peter Paul Rubens, Antonio Molinari and Juan Antonio Escalante all painted her. Julius Schnorr von Carolsfeld made a woodcut of the scene for his picture Bible of 1860. Her name is also on the floor of Judy Chicago's artwork The Dinner Party.[^wikipedia-abigail]",
+        "She called herself David's servant, so “abigail” became an old English word for a lady's maid. It is in a play by Beaumont and Fletcher printed in 1616. Swift, Fielding and Charlotte Brontë used it too.[^wikipedia-abigail]"
+      ],
+      "questions": [
+        "Was Abigail right to act behind her husband's back?",
+        "How did Abigail's words change David's mind?",
+        "What do her words about a lasting dynasty show about what she understood of David?"
+      ]
+    },
+    "hover": {
+      "role": "Wife of Nabal, then of David",
+      "when-where": "Carmel in Judah, about 1000 BC",
+      "story": "Talked David out of revenge"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "200 loaves",
+          "label": "of bread in the food she brought David",
+          "source": "bsb"
+        }
+      ],
+      "character": [
+        {
+          "value": "About 400",
+          "label": "men followed David on his way to Nabal",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "words": {
+        "kind": "look-closer",
+        "text": "The “bundle of the living” pictures valuables tied up in a bag to keep them safe. Its first sense is that God would keep David alive, and Ellicott's Commentary saw in it an early hint of life with God beyond this one.[^ellicott-1-samuel-25]"
+      },
+      "family": {
+        "kind": "in-dispute",
+        "text": "The Bible names two Abigails near David: his wife from Carmel and his sister, the mother of Amasa. Most read them as two women, but Levenson and Halpern suggested they may be one.[^wikipedia-abigail]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "Abigail's own humble words, “Here is your servant” (1 Samuel 25:41), turned her name into an old English word for a lady's maid.[^wikipedia-abigail]"
+      }
+    }
+  }
 }
