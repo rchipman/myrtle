@@ -16,17 +16,118 @@
     {
       "text": "When Gallio was proconsul of Achaia, the Jews of Corinth brought Paul before the judgment seat, and Gallio refused to judge the case.",
       "certainty": "scripture",
-      "refs": ["Acts 18:12-16"]
+      "refs": ["Acts 18:12-16"],
+      "section": "story"
     },
     {
       "text": "An inscription found at Delphi, a letter from the emperor Claudius, names Gallio as proconsul and dates his term to about AD 51 to 52. It is one of the fixed points for dating Paul's life.",
       "certainty": "consensus",
-      "sources": ["wikipedia-gallio-inscription", "wikipedia-gallio"]
+      "sources": ["wikipedia-gallio-inscription", "wikipedia-gallio"],
+      "section": "outside"
     },
     {
       "text": "Gallio was the older brother of the Stoic philosopher Seneca the Younger.",
       "certainty": "consensus",
-      "sources": ["wikipedia-gallio"]
+      "sources": ["wikipedia-gallio"],
+      "section": "family"
+    },
+    {
+      "text": "Gallio was born Annaeus Novatus, a son of the teacher of speech Seneca the Elder, and took the name Gallio when the speaker Lucius Junius Gallio adopted him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gallio", "ellicott-acts-18"],
+      "section": "family"
+    },
+    {
+      "text": "After Achaia, Gallio served as a consul in Rome in the mid-50s AD; sources differ on the year.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gallio"],
+      "section": "role"
+    },
+    {
+      "text": "The Jews charged that Paul was persuading people to worship God in ways contrary to the law. Gallio called it a dispute about words, names and their own law and drove them from the judgment seat.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:13-16"],
+      "section": "words"
+    },
+    {
+      "text": "The crowd beat Sosthenes, the synagogue leader, in front of the judgment seat, and Gallio did nothing.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:17"],
+      "section": "story"
+    },
+    {
+      "text": "Who beat Sosthenes?",
+      "certainty": "debated",
+      "refs": ["Acts 18:17"],
+      "sources": ["ellicott-acts-18"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "The Greeks",
+          "text": "Some later copies of Acts say \"all the Greeks\" seized him, which would make it a crowd of Corinthians turning on the Jewish leader.",
+          "sources": ["ellicott-acts-18"]
+        },
+        {
+          "label": "The Jews",
+          "text": "Ellicott's Commentary notes that the better manuscripts leave out \"Greeks\", so the attackers were likely Jews who blamed their leader for losing the case.",
+          "sources": ["ellicott-acts-18"]
+        }
+      ]
+    },
+    {
+      "text": "What does it mean that none of this was of concern to Gallio?",
+      "certainty": "debated",
+      "refs": ["Acts 18:17"],
+      "sources": ["ellicott-acts-18", "wikipedia-gallio"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "Careless about faith",
+          "text": "The phrase became a saying for a worldly person who does not care about religion.",
+          "sources": ["ellicott-acts-18"]
+        },
+        {
+          "label": "A careful judge",
+          "text": "Ellicott's Commentary thought Luke meant that Gallio saw through the uproar and would not step into a quarrel among the Jews. Bruce Winter has argued for a kinder view of his judgment.",
+          "sources": ["ellicott-acts-18", "wikipedia-gallio"]
+        }
+      ]
+    },
+    {
+      "text": "Seneca dedicated his books On Anger and On the Happy Life to Gallio and praised his calm, gentle temper.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gallio", "ellicott-acts-18"],
+      "section": "character"
+    },
+    {
+      "text": "Seneca wrote that when Gallio began to feel a fever in Achaia, he took a ship at once, saying the sickness came from the place, not from his body.",
+      "certainty": "consensus",
+      "sources": ["seneca-letter-104", "ellicott-acts-18"],
+      "section": "end"
+    },
+    {
+      "text": "How did Gallio die?",
+      "certainty": "debated",
+      "sources": ["wikipedia-gallio", "ellicott-acts-18"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "By his own hand",
+          "text": "After his brothers Seneca and Mela died, Gallio seems to have taken his own life, perhaps on orders, in about AD 65.",
+          "sources": ["wikipedia-gallio"]
+        },
+        {
+          "label": "Put to death by Nero",
+          "text": "Another tradition says that Nero had him put to death.",
+          "sources": ["ellicott-acts-18"]
+        }
+      ]
+    },
+    {
+      "text": "Rudyard Kipling wrote a poem called \"Gallio's Song\", and Anatole France and F. L. Lucas both wrote stories about Gallio.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gallio"],
+      "section": "art"
     }
   ],
   "tags": {
@@ -34,5 +135,93 @@
     "people": ["paul", "sosthenes"],
     "places": ["corinth", "achaia"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Gallio was the Roman governor of Achaia, the province of southern Greece, when Paul was teaching in Corinth. The Jews of the city brought Paul to his court, but Gallio refused to hear the case, calling it a quarrel about their own law (Acts 18:12-15). He was the older brother of the philosopher Seneca. An inscription found at Delphi names him, and it helps date Paul's travels.[^wikipedia-gallio]"
+      ],
+      "when-where": [
+        "Gallio governed Achaia in about the years 51 and 52 AD, near the end of the emperor Claudius's reign. He held court in Corinth, the capital of the province.[^wikipedia-gallio]",
+        "Paul had been in Corinth for a year and a half when he was brought to the judgment seat (Acts 18:11-12). Roman governors often held court in the open marketplace on set days, so anyone could bring a case.[^ellicott-acts-18]",
+        "Gallio was not a Greek. He was born in about 5 BC in Corduba, today Córdoba in Spain.[^wikipedia-gallio]"
+      ],
+      "family": [
+        "Gallio was born Annaeus Novatus, a son of Seneca the Elder, a well-known teacher of speech. He took the name Gallio when the speaker Lucius Junius Gallio adopted him.[^wikipedia-gallio][^ellicott-acts-18]",
+        "His younger brother was Seneca, the Stoic philosopher who taught the young Nero. Another brother was Mela, and the poet Lucan was his nephew.[^wikipedia-gallio]"
+      ],
+      "role": [
+        "Acts calls him the “proconsul of Achaia” (Acts 18:12). A proconsul governed a province for the Roman Senate. Achaia had only recently been made a Senate province.[^wikipedia-gallio]",
+        "Ill health seems to have ended his time in Greece early. Back in Rome he served as a consul in the mid-50s AD, though sources differ on the year.[^wikipedia-gallio]"
+      ],
+      "story": [
+        "While Gallio was proconsul, the Jews of Corinth “coordinated an attack on Paul” and brought him to the judgment seat (Acts 18:12). They charged that he was “persuading the people to worship God” in ways “contrary to the law” (Acts 18:13).",
+        "Paul was about to answer, but Gallio spoke first. He said he would hear a case of crime, but not a dispute about their own law, and “he drove them away from the judgment seat” (Acts 18:14-16).",
+        "Then “the crowd seized Sosthenes the synagogue leader” and beat him in front of the court (Acts 18:17). Gallio did nothing. Paul stayed on in Corinth “for quite some time” before he sailed for Syria (Acts 18:18)."
+      ],
+      "words": [
+        "Gallio's one speech in the Bible sets out where Rome drew the line. A “wrongdoing or vicious crime” he would hear. “But since it is a dispute about words and names and your own law, settle it yourselves,” he said. “I refuse to be a judge of such things” (Acts 18:14-15).",
+        "Ellicott's Commentary reads “words and names” as the question of whether Jesus was the Christ, which a Roman judge did not think was his business.[^ellicott-acts-18]"
+      ],
+      "character": [
+        "His brother Seneca dedicated two books to him, On Anger and On the Happy Life. Seneca praised his calm temper and said even people who loved no one else loved him.[^ellicott-acts-18][^wikipedia-gallio]",
+        "Acts ends the scene with the line “none of this was of concern to Gallio” (Acts 18:17). The phrase became a saying for someone who does not care about religion. Ellicott's Commentary thought Luke meant something kinder: a judge who saw through the noise and kept out of a quarrel that was not his.[^ellicott-acts-18]"
+      ],
+      "allies-rivals": [
+        "The emperor Claudius called him “my friend and proconsul” in the letter found at Delphi.[^wikipedia-gallio]",
+        "In Acts, Gallio was neither Paul's friend nor his enemy. By refusing the case, he let Paul go on teaching. The losing side was led by Sosthenes, the synagogue leader (Acts 18:17), and a Sosthenes later joins Paul in writing 1 Corinthians (1 Corinthians 1:1).[^ellicott-acts-18]"
+      ],
+      "end": [
+        "Seneca tells how Gallio caught a fever in Achaia and took a ship at once, saying the sickness came from the place, not from his body.[^seneca-letter-104]",
+        "His end came under Nero. After Seneca's death, a senator attacked Gallio in the Senate as a public enemy. Gallio then seems to have died by his own hand, perhaps on orders, in about the year 65. Another tradition says Nero had him put to death.[^wikipedia-gallio][^ellicott-acts-18]"
+      ],
+      "outside": [
+        "Early in the 1900s, nine pieces of a stone letter from Claudius were found at the Temple of Apollo in Delphi. The letter names Gallio as the emperor's friend and proconsul. Claudius's titles in it date it to the year 52.[^wikipedia-gallio-inscription]",
+        "Because the stone dates Gallio's year in office, scholars date Paul's trial to about the years 51 and 52. It is the most firmly known date in Paul's life, and a fixed point for dating the rest of his travels.[^wikipedia-gallio]"
+      ],
+      "art": [
+        "Rudyard Kipling wrote a poem called “Gallio's Song.” Anatole France brought him back to life in the novel Sur la pierre blanche, and F. L. Lucas set a short story, “The Hydra,” at Paul's trial before him.[^wikipedia-gallio]"
+      ],
+      "questions": [
+        "Was Gallio fair to Paul, or did he just not care?",
+        "Why would a Roman judge refuse to rule on a question about Jewish law?",
+        "How does one stone from Delphi help date the whole of Paul's life?"
+      ]
+    },
+    "hover": {
+      "role": "Roman proconsul of Achaia",
+      "when-where": "Corinth, about AD 51 to 52",
+      "story": "Refused to judge Paul's case"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "18 months",
+          "label": "Paul had taught in Corinth before the trial",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "9",
+          "label": "pieces of Claudius's letter found at Delphi",
+          "source": "wikipedia-gallio-inscription"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "in-dispute",
+        "text": "Who beat Sosthenes? Some later copies of Acts say the Greeks did. Ellicott's Commentary notes the better manuscripts leave that word out, which points to his own people.[^ellicott-acts-18]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Seneca tells the story of the fever to explain why he too left home when he fell ill: like Gallio, he blamed the place, not the body.[^seneca-letter-104]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "The Delphi letter is not about Paul at all. Claudius was worried that Delphi was running short of citizens, and he names Gallio as the one who told him.[^wikipedia-gallio-inscription]"
+      }
+    }
+  }
 }
