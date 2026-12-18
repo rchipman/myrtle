@@ -58,7 +58,6 @@ describe("each path's stamps land in their own slots", () => {
             } as never),
           );
         const p = pathProgress(getProgress(), path);
-        const arcs = passportArcs(vp.id, p.sessions, []);
         const got = flat(passportArcs(vp.id, p.sessions, [])).map((x) => x.got);
         expect(got).toEqual(path.sessions.map((_, j) => j <= i));
       });
