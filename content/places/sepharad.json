@@ -12,7 +12,7 @@
   },
   "aliases": ["Sefarad", "Sfarad"],
   "placeholder": "place-mesopotamian-small",
-  "summary": "A far place where exiles from Jerusalem lived, named once in the Bible, in Obadiah 20. Where it was is unknown. Later Jewish tradition took it as Spain, and Sephardic Jews take their name from it.",
+  "summary": "A far place where exiles from Jerusalem lived, named once in Obadiah 20. Its location is unknown; later Jewish tradition took it as Spain.",
   "claims": [
     {
       "text": "Obadiah says the exiles from Jerusalem who are in Sepharad will possess the cities of the Negev.",
@@ -26,7 +26,7 @@
       "positions": [
         {
           "label": "Spain",
-          "text": "Targum Jonathan, the old Aramaic translation, renders Sepharad as Ispamia, Spain, and Rashi follows it. By the 800s AD Jews used Sepharad as the name for Spain and Portugal.",
+          "text": "Targum Jonathan, the old Aramaic translation, renders Sepharad as Ispamia, Spain, and Rashi notes that rendering. By the 9th century AD Jews used Sepharad as the name for the Iberian Peninsula.",
           "sources": [
             "wikipedia-sepharad",
             "targum-jonathan-obadiah-1-20",
@@ -35,18 +35,22 @@
         },
         {
           "label": "Sardis",
-          "text": "Many modern scholars think of Sardis in western Turkey, the capital of Lydia, whose old name was close to Sepharad. The map shows this site.",
+          "text": "Sardis, the Lydian capital in western Turkey, is also proposed, and the map shows this site. The sources checked here do not settle it.",
           "sources": ["openbible-geocoding"]
         },
         {
           "label": "Unknown",
-          "text": "Other readers have suggested a land in Media, and the Latin Vulgate has Bosphorus. The Jerusalem Bible notes simply that Sepharad is unknown.",
-          "sources": ["wikipedia-sepharad", "jewish-encyclopedia-obadiah"]
+          "text": "Schrader linked it with Saparda, a town in Media, and others with a Saparda that Darius lists as a province between Cappadocia and Ionia. The Latin Vulgate has Bosphorus, and the Jerusalem Bible notes simply that Sepharad is unknown.",
+          "sources": [
+            "wikipedia-sepharad",
+            "jewish-encyclopedia-obadiah",
+            "rpd-smith-sepharad"
+          ]
         }
       ]
     },
     {
-      "text": "Sephardic Jews, whose families lived in Spain and Portugal until the expulsions that began in 1492, are named after Sepharad.",
+      "text": "Sephardic Jews, whose ancestors lived in the Iberian Peninsula until the expulsions that began in 1492, are named after Sepharad.",
       "certainty": "consensus",
       "sources": ["wikipedia-sepharad"]
     }
@@ -62,5 +66,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

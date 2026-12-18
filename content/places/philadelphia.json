@@ -11,7 +11,7 @@
     "translit": "Philadelpheia"
   },
   "placeholder": "place-greco-roman-medium",
-  "summary": "A city of the Roman province of Asia, today Alaşehir in Turkey. The risen Jesus has nothing against its church, and sets before it an open door no one can shut.",
+  "summary": "A city of Roman Asia, today Alaşehir, Turkey. The risen Jesus has no rebuke for its church and sets before it an open door.",
   "claims": [
     {
       "text": "The church in Philadelphia has “only a little strength,” yet has kept Jesus' word. He sets before it an open door that no one can shut.",
@@ -41,6 +41,7 @@
     "sources": ["wikipedia-philadelphia-lydia"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -56,10 +57,10 @@
       ],
       "rulers": [
         "Two accounts of its founding are given. One says Eumenes II of Pergamon founded it in 189 BC and named it for his brother Attalus II, called Philadelphus, “lover of his brother”; the other credits Attalus II himself, who reigned from 159 to 138 BC.[^wikipedia-philadelphia-lydia]",
-        "Under the emperors Caligula and Claudius the city was briefly called Neocaesarea, and under Vespasian it took the name Flavia.[^wikipedia-philadelphia-lydia] Under Caracalla, in the early 200s, it had a temple of the imperial cult.[^wikipedia-philadelphia-lydia]"
+        "Under the emperors Caligula and Claudius the city was briefly called Neocaesarea, and under Vespasian it took the name Flavia.[^wikipedia-philadelphia-lydia] Under Caracalla, in the early 200s, it housed an imperial cult.[^wikipedia-philadelphia-lydia]"
       ],
       "history": [
-        "In AD 17 an earthquake in the night wrecked twelve cities of Asia, Philadelphia among them. The emperor freed the city from tribute for five years, and a senator, Marcus Ateius, was sent to see the damage and bring relief.[^tacitus-annals-2c]",
+        "In AD 17 an earthquake wrecked Philadelphia.[^wikipedia-philadelphia-lydia] Tacitus says twelve important cities of Asia fell in one night's earthquake, Philadelphia among them. Tiberius freed the city from tribute for five years, and a former praetor, Marcus Ateius, was sent to see the damage and bring relief.[^tacitus-annals-2c]",
         "By the 500s it was called “little Athens” for its festivals and temples.[^wikipedia-philadelphia-lydia] The Seljuk Turks took it in 1074 and again in 1093–94, and the Byzantines won it back in 1098. It held out as the last Byzantine Greek stronghold in Asia Minor until the Ottoman sultan Bayezid I took it in 1390.[^wikipedia-philadelphia-lydia]",
         "During the Greco-Turkish War, fires set by retreating Greek troops killed about 3,000 people and destroyed 4,300 of the town's 4,500 buildings.[^wikipedia-philadelphia-lydia]"
       ],
@@ -96,7 +97,7 @@
         {
           "value": "AD 17",
           "label": "earthquake wrecks the city",
-          "source": "tacitus-annals-2c"
+          "source": "wikipedia-philadelphia-lydia"
         },
         {
           "value": "1390",
@@ -115,7 +116,7 @@
     "callouts": {
       "events": {
         "kind": "in-dispute",
-        "text": "What is the “open door” of Revelation 3:8? It is often read as a chance to spread the gospel. The Expositor's Greek Testament prefers Christ himself as the door to God.[^egt-revelation-3] The Cambridge commentary sees a way into the kingdom that Jewish opponents had tried to deny the church.[^cambridge-bible-revelation-3]"
+        "text": "What is the “open door” of Revelation 3:8? It is often read as a chance to spread the gospel. The Expositor's Greek Testament prefers Christ himself as the door to God.[^egt-revelation-3] The Cambridge commentary reads it as an opening into the kingdom, granted to a church whose standing its Jewish opponents had denied.[^cambridge-bible-revelation-3]"
       },
       "history": {
         "kind": "did-you-know",

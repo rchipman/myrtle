@@ -17,7 +17,8 @@
     {
       "text": "The queen of Sheba came to Jerusalem with camels carrying spices, gold and precious stones.",
       "certainty": "scripture",
-      "refs": ["1Kgs 10:1-2"]
+      "refs": ["1Kgs 10:1-2"],
+      "sources": ["rpd-easton-sheba"]
     },
     {
       "text": "Where Sheba was is debated.",
@@ -26,8 +27,8 @@
       "positions": [
         {
           "label": "Southern Arabia",
-          "text": "Many historians link Sheba with the kingdom of Saba in what is now Yemen, known for the incense trade.",
-          "sources": ["wikipedia-sheba"]
+          "text": "Many historians link Sheba with the kingdom of Saba in what is now Yemen, whose people traded in spices, especially frankincense and myrrh. Easton's old dictionary also places it in southern Arabia.",
+          "sources": ["wikipedia-sheba", "rpd-easton-sheba"]
         },
         {
           "label": "Ethiopia",
@@ -41,5 +42,6 @@
     "passages": ["1Kgs 10:1-13", "Matt 12:42"],
     "people": ["queen-of-sheba", "solomon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

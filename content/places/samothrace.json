@@ -11,12 +11,17 @@
     "translit": "Samothrakē"
   },
   "placeholder": "place-water",
-  "summary": "A mountainous island in the northern Aegean where Paul's ship stopped for the night on the way from Troas to Macedonia.",
+  "summary": "A mountainous island in the northern Aegean that Paul's ship passed on the way from Troas to Macedonia.",
   "claims": [
     {
       "text": "Sailing from Troas, they ran a straight course to Samothrace.",
       "certainty": "scripture",
       "refs": ["Acts 16:11"]
+    },
+    {
+      "text": "Samothrace is an island in the Aegean Sea, about 32 miles off the coast of Thrace.",
+      "certainty": "consensus",
+      "sources": ["rpd-easton-samothracia"]
     }
   ],
   "tags": {
@@ -28,5 +33,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

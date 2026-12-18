@@ -16,7 +16,8 @@
     {
       "text": "Paul's ship sailed from Cos to Rhodes and then to Patara.",
       "certainty": "scripture",
-      "refs": ["Acts 21:1"]
+      "refs": ["Acts 21:1"],
+      "sources": ["rpc-easton-rhodes", "cambridge-bible-acts-21"]
     }
   ],
   "tags": {
@@ -31,11 +32,12 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Rhodes is the largest of the Dodecanese islands, in the southeast Aegean just off the coast of Turkey, and its city on the northern tip was one of the great ports of the Greek world.[^wikipedia-rhodes] Paul's ship called there on his last voyage to Jerusalem, sailing from Cos to Rhodes and on to Patara (Acts 21:1). The island was famous for the Colossus, a giant bronze statue of the sun god.[^wikipedia-colossus-of-rhodes]"
+        "Rhodes is the largest of the Dodecanese islands, in the southeast Aegean just off the coast of Turkey, and its city on the northern tip was one of the great ports of the Greek world.[^wikipedia-rhodes] Paul's ship called there on his last voyage to Jerusalem, sailing from Cos to Rhodes and on to Patara (Acts 21:1).[^rpc-easton-rhodes] The island was famous for the Colossus, a giant bronze statue of the sun god.[^wikipedia-colossus-of-rhodes]"
       ],
       "today": [
         "Rhodes belongs to Greece, in the South Aegean region. About 125,000 people lived on the island in 2022, some 56,000 of them in the city of Rhodes.[^wikipedia-rhodes][^wikipedia-rhodes-city]",
@@ -51,7 +53,7 @@
       ],
       "history": [
         "In 305 BC Demetrius Poliorcetes besieged the city with huge machines, among them a siege tower called the Helepolis. When he gave up in 304, the Rhodians sold the gear he left behind and paid for the Colossus.[^wikipedia-rhodes]",
-        "Rhodes was known for its teachers of rhetoric, and the future emperor Tiberius spent a time of exile there.[^wikipedia-rhodes] By Paul's day it was a privileged city under Roman rule.[^cambridge-bible-acts-21]",
+        "Rhodes was known for its teachers of rhetoric, and the future emperor Tiberius spent a time of exile there.[^wikipedia-rhodes] Roman emperors granted it many privileges.[^cambridge-bible-acts-21]",
         "The Knights Hospitaller held the island from about 1310 until Suleiman the Magnificent took it in December 1522 after a six-month siege. It was Ottoman for nearly four centuries, Italian from 1912, and joined Greece in 1947.[^wikipedia-rhodes]"
       ],
       "events": [

@@ -25,9 +25,9 @@
       "refs": ["John 5:8-9"]
     },
     {
-      "text": "Its remains are in the Muslim Quarter of Jerusalem's Old City, near the Church of St. Anne. Digs in the 19th century found the site, which had two large pools.",
+      "text": "Its remains are usually placed in the Muslim Quarter of Jerusalem's Old City, near the Church of St. Anne. In the 19th century Conrad Schick found a large tank there, and later digs found twin pools. Its exact site was still debated in 1897.",
       "certainty": "consensus",
-      "sources": ["wikipedia-pool-of-bethesda"]
+      "sources": ["wikipedia-pool-of-bethesda", "rpc-easton-bethesda"]
     }
   ],
   "tags": {
@@ -41,5 +41,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

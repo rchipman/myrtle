@@ -12,7 +12,7 @@
   },
   "aliases": ["the plain of Sharon"],
   "placeholder": "place-plain",
-  "summary": "The wide coastal plain of Israel north of Joppa, once thick with oak woods and famous for its flowers and pastures.",
+  "summary": "The wide coastal plain of Israel north of Joppa, once thick with oak woods and known in the Bible for its pastures and beauty.",
   "claims": [
     {
       "text": "David’s herds grazed in Sharon, and the prophets used its beauty as a picture of a land in bloom.",
@@ -25,9 +25,14 @@
       "refs": ["Song 2:1"]
     },
     {
-      "text": "The Sharon plain runs about 90 kilometers along the Mediterranean coast, from Nahal Taninim south to the Yarkon River. Its name probably comes from a word for a thick forest.",
+      "text": "The Sharon plain runs about 90 kilometers along the Mediterranean coast, from Nahal Taninim south to the Yarkon River. Its name is said to come from an Akkadian word meaning a thick forest, and before the 20th century it was open woodland of Mount Tabor oak.",
       "certainty": "consensus",
       "sources": ["wikipedia-sharon-plain"]
+    },
+    {
+      "text": "The Sharon is a broad, rich tract between the central hills and the Mediterranean.",
+      "certainty": "consensus",
+      "sources": ["rpd-smith-sharon"]
     }
   ],
   "tags": {
@@ -40,5 +45,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

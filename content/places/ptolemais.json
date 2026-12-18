@@ -12,12 +12,18 @@
   },
   "aliases": ["Acco", "Acre"],
   "placeholder": "place-greco-roman-medium",
-  "summary": "The Greek name of old Acco, a port north of Mount Carmel. Paul greeted the believers there for a day on his way to Caesarea.",
+  "summary": "The Greek name of old Acco, a coastal port. Paul and his companions greeted the believers there and stayed a day.",
   "claims": [
     {
       "text": "From Tyre they came to Ptolemais, greeted the brothers and stayed with them one day.",
       "certainty": "scripture",
-      "refs": ["Acts 21:7"]
+      "refs": ["Acts 21:7"],
+      "sources": ["cambridge-bible-acts-21"]
+    },
+    {
+      "text": "Ptolemais is the name given to the city anciently called Accho (Acre) under Macedonian and Roman rule.",
+      "certainty": "consensus",
+      "sources": ["cambridge-bible-acts-21", "rpc-easton-ptolemais"]
     }
   ],
   "tags": {
@@ -29,5 +35,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
