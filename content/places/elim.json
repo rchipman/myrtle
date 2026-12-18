@@ -26,9 +26,10 @@
     }
   ],
   "tags": {
-    "passages": ["Exod 15:27", "Exod 16:1"],
-    "people": ["moses"],
-    "themes": ["providence"]
+    "passages": ["Exod 15:22-27", "Exod 16:1-3", "Num 33:8-10"],
+    "people": ["moses", "aaron"],
+    "themes": ["providence"],
+    "places": ["marah", "red-sea", "mount-sinai"]
   },
   "location": {
     "lat": 29.254722,
@@ -36,5 +37,68 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Elim was an oasis where Israel camped soon after crossing the sea, just after the bitter water of Marah. It had “twelve springs of water and seventy palm trees” (Exodus 15:27). Where it was is not known for sure. Older Bible dictionaries mostly place it at Wadi Gharandel, an oasis about 100 km southeast of Suez.[^wikipedia-elim-bible][^biblehub-topical-elim]"
+      ],
+      "today": [
+        "No ruin or inscription marks Elim. The site most often proposed, Wadi Gharandel, is a valley oasis on the Sinai side of the Gulf of Suez, in Egypt.[^wikipedia-elim-bible][^biblehub-topical-elim] Another proposal, the springs of ʿUyun Musa (“springs of Moses”), lies in Egypt's South Sinai Governorate.[^wikipedia-elim-bible]"
+      ],
+      "setting": [
+        "The name Elim is read as “trees” or “strong trees” in the older dictionaries, and as “terebinths” in the International Standard Bible Encyclopedia.[^biblehub-topical-elim] Easton calls Wadi Gharandel the best known of four valleys that run down from the desert range of et-Tih toward the sea.[^biblehub-topical-elim]",
+        "Ellicott describes a brook there that feeds grass, acacias and tamarisks through the year.[^ellicott-exodus-15] The Pulpit Commentary says the winter stream shrinks to a small brook and dries up in autumn.[^pulpit-exodus-15] Both quote the traveller Arthur Stanley, who found the palms dwarf or shaggy, not the tall trees of pictures.[^ellicott-exodus-15][^pulpit-exodus-15]"
+      ],
+      "history": [
+        "Writers have argued over the site for a long time. The Pulpit Commentary says three valleys, Gharandel, Useit and Tayibeh, have each been put forward, and that most writers favour Gharandel.[^pulpit-exodus-15]",
+        "In 1968 Menashe Har-El of Tel Aviv University proposed ʿUyun Musa instead. He pointed out that the geologist Thomas Barron had seen twelve springs and date palms there in 1907.[^wikipedia-elim-bible] James Hoffmeier answers that ʿUyun Musa is too close to the stop before it. That would squeeze the next four camps of the Numbers list into only 38 km.[^wikipedia-elim-bible]"
+      ],
+      "events": [
+        "Moses led Israel from the sea into the Desert of Shur. For three days they found no water, and at Marah the water was bitter until the LORD showed Moses a log to throw in (Exodus 15:22-25). Then they came to Elim “and they camped there by the waters” (Exodus 15:27).",
+        "Exodus does not say how long they stayed. The Pulpit Commentary guesses more than two weeks.[^pulpit-exodus-15] They left Elim on the fifteenth day of the second month, and came to the Desert of Sin, “which is between Elim and Sinai” (Exodus 16:1). There the people grumbled against Moses and Aaron that they would starve (Exodus 16:2-3).",
+        "The list of camps in Numbers adds a stop. After Elim, “they camped by the Red Sea,” and only then came to the Desert of Sin (Numbers 33:9-10)."
+      ]
+    },
+    "hover": {
+      "today": "Site unsure; Wadi Gharandel?",
+      "events": "Twelve springs, seventy palms"
+    },
+    "eras": {
+      "exodus": "Oasis camp after Marah",
+      "after-the-bible": "Sought at Wadi Gharandel, Sinai"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~100 km",
+          "label": "Wadi Gharandel southeast of Suez",
+          "source": "wikipedia-elim-bible"
+        }
+      ],
+      "history": [
+        {
+          "value": "1968",
+          "label": "ʿUyun Musa proposed as Elim",
+          "source": "wikipedia-elim-bible"
+        },
+        {
+          "value": "38 km",
+          "label": "left for four camps, if Elim is ʿUyun Musa",
+          "source": "wikipedia-elim-bible"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "in-dispute",
+        "text": "Where was Elim? Most older writers chose Wadi Gharandel. Menashe Har-El argued for ʿUyun Musa, where twelve springs and date palms were seen in 1907. James Hoffmeier says that spot is only about seven miles from the stop before it, too close to fit the journey.[^wikipedia-elim-bible][^pulpit-exodus-15]"
+      },
+      "setting": {
+        "kind": "did-you-know",
+        "text": "Do not picture tall, neat palms. Travellers to Wadi Gharandel found them dwarf, with no trunk, or with shaggy trunks and untidy branches. Ellicott adds that the springs and palms there can no longer be counted as twelve and seventy.[^ellicott-exodus-15]"
+      }
+    }
+  }
 }

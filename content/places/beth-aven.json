@@ -36,8 +36,36 @@
     }
   ],
   "tags": {
-    "passages": ["Josh 7:2", "Josh 18:12", "Hos 4:15", "Hos 5:8", "Hos 10:5"],
-    "people": ["hosea"]
+    "passages": [
+      "Josh 7:2",
+      "Josh 18:12",
+      "1Sam 13:5",
+      "1Sam 14:23",
+      "1Kgs 12:28-29",
+      "Hos 4:15",
+      "Hos 5:8",
+      "Hos 10:5",
+      "Hos 10:8",
+      "Amos 5:5"
+    ],
+    "people": [
+      "hosea",
+      "joshua",
+      "saul",
+      "jonathan",
+      "jeroboam",
+      "jeroboam-ii"
+    ],
+    "places": [
+      "bethel",
+      "ai",
+      "michmash",
+      "gilgal",
+      "gibeah",
+      "ramah",
+      "samaria",
+      "jericho"
+    ]
   },
   "location": {
     "lat": 31.922778,
@@ -45,5 +73,66 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Beth-aven was a place in the hill country of Benjamin, near Ai and east of Bethel (Joshua 7:2). Its name means “house of nothingness,” that is, of idols.[^easton-beth-aven] Benjamin's border ran to “the wilderness of Beth-aven” (Joshua 18:12), and Saul's war with the Philistines passed it (1 Samuel 14:23). Later the prophet Hosea used the name to mock Bethel, “house of God,” where Israel worshipped a golden calf.[^cambridge-bible-hosea-4]"
+      ],
+      "today": [
+        "No one knows for sure where Beth-aven was. Proposals vary, and none is confirmed.[^wikipedia-minor-biblical-places] OpenBible lists nine suggested sites. Its best guess, Tell Maryam, gets only a 25% rating; Burqa, Beitin and et-Tell are among the others.[^openbible-beth-aven] In 1869 the surveyor Charles Wilson suggested Khirbet An, west of Michmash.[^isbe-beth-aven]"
+      ],
+      "setting": [
+        "The Bible places Beth-aven by its neighbours. Ai was “near Beth-aven to the east of Bethel” (Joshua 7:2), and Michmash lay “east of Beth-aven” (1 Samuel 13:5). That puts it on the northern edge of Benjamin's land, east of Bethel, near Ai and west of Michmash.[^isbe-beth-aven]",
+        "Benjamin's northern border began at the Jordan, climbed past Jericho, crossed the hill country and “came out at the wilderness of Beth-aven” (Joshua 18:12). Easton's dictionary places it in the mountains of Benjamin, east of Bethel.[^easton-beth-aven]"
+      ],
+      "history": [
+        "In Hebrew, Beth-aven means “house of vanity,” a way of saying idolatry. The encyclopedia of 1915 suggests it may once have been beth-'on, “house of wealth,” changed to a word of scorn.[^isbe-beth-aven]",
+        "After the kingdom split, Jeroboam set up two golden calves for the north: “One calf he set up in Bethel, and the other in Dan” (1 Kings 12:29). Bethel's name means “house of God.” Hosea called it Beth-aven instead, because it was no longer God's house but a house of idols.[^easton-beth-aven]"
+      ],
+      "events": [
+        "Joshua sent spies from Jericho to Ai, “which is near Beth-aven” (Joshua 7:2). Later, under Saul, the Philistines camped at Michmash, east of Beth-aven, with a huge army (1 Samuel 13:5). After Jonathan's bold attack on their outpost, “the battle moved on beyond Beth-aven” (1 Samuel 14:23).",
+        "Hosea warned Judah not to copy the north: “Do not journey to Gilgal, do not go up to Beth-aven” (Hosea 4:15). He called for an alarm there as war came near (Hosea 5:8). He said the people of Samaria “will fear for the calf of Beth-aven,” since it would be carried off into exile (Hosea 10:5).",
+        "Hosea even shortens the name to Aven: “The high places of Aven will be destroyed” (Hosea 10:8). Amos makes a similar warning about the same shrine: “Bethel will come to nothing” (Amos 5:5).[^isbe-beth-aven]"
+      ],
+      "people": [
+        "Joshua's spies passed this way on the road to Ai (Joshua 7:2). Saul and his son Jonathan fought the Philistines nearby, and the chase ran past Beth-aven (1 Samuel 14:23).",
+        "Jeroboam, the first king of the northern kingdom, made the golden calf that stood at Bethel (1 Kings 12:28-29). Hosea, who prophesied while Jeroboam son of Jehoash ruled Israel (Hosea 1:1), gave Bethel its mocking name.[^cambridge-bible-hosea-4]"
+      ]
+    },
+    "hover": {
+      "then": "Hosea's nickname for Bethel",
+      "today": "Site unknown; near Bethel and Ai"
+    },
+    "eras": {
+      "conquest-judges": "Landmark on Benjamin's border",
+      "kingdom": "Saul's battle sweeps past it",
+      "divided-kingdom": "Hosea's mocking name for Bethel"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "9",
+          "label": "sites proposed",
+          "source": "openbible-beth-aven"
+        },
+        {
+          "value": "25%",
+          "label": "rating of the best guess, Tell Maryam",
+          "source": "openbible-beth-aven"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "One place or two? Joshua and Samuel describe Beth-aven as a place east of Bethel, so it seems to have been its own small town.[^isbe-beth-aven] In Hosea the name stands for Bethel itself.[^easton-beth-aven] A few have even proposed Beitin, the village usually taken as Bethel, as the site.[^openbible-beth-aven]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "Beth-el means “house of God”; Beth-aven means “house of vanity” or “of wickedness.” The Cambridge commentary calls Hosea's use of it “a keenly sarcastic substitute” for Bethel's name.[^cambridge-bible-hosea-4]"
+      }
+    }
+  }
 }

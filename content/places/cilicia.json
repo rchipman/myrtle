@@ -25,8 +25,103 @@
     }
   ],
   "tags": {
-    "passages": ["Gal 1:21", "Acts 21:39", "Acts 15:41"],
-    "places": ["tarsus", "syria"]
+    "passages": [
+      "Gal 1:21",
+      "Acts 21:39",
+      "Acts 15:41",
+      "Acts 6:9",
+      "Acts 9:30",
+      "Acts 11:25-26",
+      "Acts 15:23",
+      "Acts 22:3",
+      "Acts 23:34",
+      "Acts 27:5",
+      "Gal 1:22-23"
+    ],
+    "places": ["tarsus", "syria", "antioch", "jerusalem", "myra"],
+    "people": ["paul", "barnabas", "silas", "stephen"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Cilicia was the southeast corner of Asia Minor, now part of southern Turkey, shut in between the Taurus Mountains and the Mediterranean.[^wikipedia-cilicia][^isbe-cilicia] Its chief city was Tarsus, where Paul was born (Acts 22:3). After he became a follower of Jesus, Paul went to “the regions of Syria and Cilicia” (Galatians 1:21), and he later came back to strengthen the churches there (Acts 15:41)."
+      ],
+      "today": [
+        "Cilicia now lies in Turkey, in the provinces of Mersin, Adana, Osmaniye and Hatay. Adana is its largest city, and most people live on the Çukurova plain.[^wikipedia-cilicia] About 6.4 million people lived in the region in 2022.[^wikipedia-cilicia]"
+      ],
+      "setting": [
+        "Cilicia had two parts. Rough Cilicia, in the west, was mountains running down to a rocky coast. Plain Cilicia, in the east, was a hot and fertile lowland watered by the Cydnus, Sarus and Pyramus rivers.[^wikipedia-cilicia][^isbe-cilicia] The Taurus Mountains closed it in on the north and the Amanus Mountains on the east.[^wikipedia-cilicia]",
+        "Mountain passes made it a highway. The Cilician Gates led north through the Taurus into central Asia Minor, and the Syrian Gates led to Antioch. Armies, traders and pilgrims came through both.[^isbe-cilicia]"
+      ],
+      "rulers": [
+        "In the late Bronze Age the kingdom of Kizzuwatna held the plain, until the Hittites took it over. The Assyrians conquered the region in the 700s BC. Their name for part of it, Hilakku, gave the name Cilicia.[^wikipedia-cilicia]",
+        "Later kings ruling from Tarsus became vassals of Persia in about 542 BC. Alexander the Great came through the Cilician Gates about 333 BC.[^wikipedia-cilicia] Greeks settled there in numbers after his conquest.[^easton-cilicia]",
+        "Pirates from Rough Cilicia troubled the seas until the Roman general Pompey defeated them in 67 BC.[^wikipedia-cilicia] Rome then ruled Cilicia, and Easton's dictionary dates the province from that year.[^easton-cilicia] In Paul's day, parts of it were given to a client king and the rest was joined to the province of Syria. Later in the first century the emperor Vespasian made it one province again, with Tarsus as its capital.[^wikipedia-cilicia]"
+      ],
+      "history": [
+        "Christianity came to Cilicia early. Acts names the region six times and Galatians once.[^wikipedia-cilicia]",
+        "In the Middle Ages, Armenians founded a kingdom in Cilicia, around 1080 by most accounts. Under Levon II, who reigned from 1187 to 1219, its capital was Sis.[^wikipedia-cilicia] The Mamluks of Egypt took Adana and Tarsus in 1359, and the Ottomans later ruled the region.[^wikipedia-cilicia]"
+      ],
+      "events": [
+        "Jews from Cilicia had a synagogue in Jerusalem, and men from it argued with Stephen (Acts 6:9).",
+        "After Paul's conversion, believers in Jerusalem sent him off to Tarsus (Acts 9:30). He went to “the regions of Syria and Cilicia,” and the churches of Judea knew him only by report (Galatians 1:21-23). Later Barnabas went to Tarsus to look for him and brought him to Antioch (Acts 11:25-26).",
+        "The apostles in Jerusalem sent their letter to the Gentile believers “in Antioch, Syria, and Cilicia” (Acts 15:23). Paul then took Silas and went through Syria and Cilicia, “strengthening the churches” (Acts 15:40-41).",
+        "Years later, when arrested in Jerusalem, Paul said, “I am a Jew from Tarsus in Cilicia” (Acts 21:39). Governor Felix asked which province he came from (Acts 23:34). On the voyage to Rome his ship sailed off the coast of Cilicia (Acts 27:5)."
+      ],
+      "people": [
+        "Paul is the region's best-known son: “I am a Jew, born in Tarsus of Cilicia” (Acts 22:3). The ISBE calls him the province's foremost citizen.[^isbe-cilicia]",
+        "Cilicia also had Jews in Jerusalem, who disputed with Stephen (Acts 6:9), and Gentile believers, to whom the apostles wrote (Acts 15:23). Silas travelled through it with Paul (Acts 15:40-41)."
+      ]
+    },
+    "hover": {
+      "today": "Mersin and Adana, southern Turkey",
+      "events": "Paul's home region"
+    },
+    "eras": {
+      "early-church": "Paul's home; churches strengthened",
+      "after-the-bible": "Armenian kingdom of Cilicia"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~38,600 km²",
+          "label": "area of the region",
+          "source": "wikipedia-cilicia"
+        }
+      ],
+      "today": [
+        {
+          "value": "~6.4 million",
+          "label": "people in the region, 2022",
+          "source": "wikipedia-cilicia"
+        }
+      ],
+      "events": [
+        {
+          "value": "6",
+          "label": "times Acts names Cilicia",
+          "source": "wikipedia-cilicia"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "333 BC",
+          "label": "Alexander crosses the Cilician Gates",
+          "source": "wikipedia-cilicia"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "look-closer",
+        "text": "Galatians names Syria before Cilicia, but Acts sends Paul first to Tarsus. The Cambridge Bible says the phrase should not be read as the order of his travels.[^cambridge-galatians-1]"
+      },
+      "people": {
+        "kind": "did-you-know",
+        "text": "Cilicia was famous for a goat-hair cloth called cilicium. Easton's dictionary suggests Paul learned to make tents of it as a boy. Acts says only that he was a tentmaker by trade (Acts 18:3).[^easton-cilicia]"
+      }
+    }
+  }
 }

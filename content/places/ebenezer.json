@@ -31,8 +31,22 @@
     }
   ],
   "tags": {
-    "passages": ["1Sam 4:1", "1Sam 5:1", "1Sam 7:12"],
-    "people": ["samuel"]
+    "passages": [
+      "1Sam 4:1",
+      "1Sam 5:1",
+      "1Sam 7:12",
+      "1Sam 4:1-22",
+      "1Sam 7:2-14"
+    ],
+    "people": ["samuel", "eli"],
+    "places": [
+      "aphek",
+      "shiloh",
+      "mizpah",
+      "ashdod",
+      "kiriath-jearim",
+      "beth-shemesh"
+    ]
   },
   "location": {
     "lat": 32.1046,
@@ -40,5 +54,80 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Ebenezer means “stone of help.”[^isbe-eben-ezer] In 1 Samuel it is first the camp where Israel lost to the Philistines and lost the ark of the covenant (1 Samuel 4:1-11). Later Samuel set up a stone after a victory and named it Ebenezer, saying, “Thus far the LORD has helped us” (1 Samuel 7:12). Neither place has been found for sure.[^wikipedia-eben-ezer][^isbe-eben-ezer]"
+      ],
+      "today": [
+        "Many Israeli archaeologists place the battle camp near Kafr Qasim, close to ancient Aphek, later called Antipatris.[^wikipedia-eben-ezer] The site they point to is the mound of Izbet Sartah, north of Rosh HaAyin and about 3 km east of Aphek.[^wikipedia-izbet-sartah] Scholars often make this link, but other sites have been proposed.[^wikipedia-eben-ezer]"
+      ],
+      "setting": [
+        "Israel camped at Ebenezer while the Philistines camped at Aphek (1 Samuel 4:1). A runner reached Shiloh with the news the same day (1 Samuel 4:12), so the camp lay less than a day's walk from Shiloh.[^wikipedia-eben-ezer]",
+        "Samuel's stone stood “between Mizpah and Shen” (1 Samuel 7:12). Shen means “the tooth.”[^cambridge-bible-1-samuel-7] ISBE suggests Shen may be 'Ain Sinia, north of Bethel. It says the district can be traced, but not the stone itself.[^isbe-eben-ezer]"
+      ],
+      "rulers": [
+        "In these years Israel had no king. Eli the priest at Shiloh “had judged Israel forty years” (1 Samuel 4:18). After him Samuel led the people and “judged the Israelites at Mizpah” (1 Samuel 7:6)."
+      ],
+      "events": [
+        "In the first battle the Philistines killed about four thousand Israelites (1 Samuel 4:2). The elders asked, “Why has the LORD brought defeat on us” (1 Samuel 4:3)? They sent to Shiloh for the ark of the covenant, the sacred chest that stood for God's presence, so that it might “save us from the hand of our enemies” (1 Samuel 4:3).",
+        "Eli's sons Hophni and Phinehas came with the ark. Israel's shout made the ground shake and frightened the Philistines, but they fought on. Israel was routed and thirty thousand foot soldiers fell. The ark was captured, and Eli's two sons died (1 Samuel 4:4-11). The Philistines took the ark “from Ebenezer to Ashdod” (1 Samuel 5:1).",
+        "At Shiloh, old Eli heard the news, fell from his chair and died. His daughter-in-law died after giving birth, and she named the boy Ichabod, saying, “The glory has departed from Israel” (1 Samuel 4:12-22).",
+        "The ark stayed twenty years at Kiriath-jearim. Then Samuel gathered Israel at Mizpah to turn back to the LORD (1 Samuel 7:2-6). The Philistines attacked while he was offering a sacrifice, but “the LORD thundered loudly against the Philistines” and they fled (1 Samuel 7:10). Samuel set up a stone and named it Ebenezer, saying, “Thus far the LORD has helped us” (1 Samuel 7:12).",
+        "The Philistines were “subdued,” and towns they had taken were given back (1 Samuel 7:13-14). The Cambridge commentary notes that the word means brought low, not wholly conquered. Later chapters show the Philistines strong again.[^cambridge-bible-1-samuel-7]"
+      ],
+      "people": [
+        "Eli, his sons Hophni and Phinehas, and Phinehas's wife all die in the wake of the first Ebenezer (1 Samuel 4:11-20). Her son Ichabod carries the loss in his name. A Benjamite runner carries the news to Shiloh (1 Samuel 4:12). Samuel, who prays at Mizpah, gives the place its meaning by naming the stone (1 Samuel 7:5-12)."
+      ],
+      "history": [
+        "Eusebius, in his Onomasticon, a list of Bible places, put Ebenezer near Beth-shemesh, between Jerusalem and Ashkelon. Epiphanius of Salamis agreed.[^wikipedia-eben-ezer] In the 1870s and 1880s C. R. Conder suggested Deir Aban, east of Beth-shemesh, for the battle site.[^isbe-eben-ezer][^wikipedia-eben-ezer]",
+        "A painting of the battle appears in the synagogue at Dura-Europos in Syria, made in the 200s AD.[^wikipedia-eben-ezer] The hymn “Come Thou Fount of Every Blessing” refers to Samuel's stone.[^wikipedia-eben-ezer]"
+      ],
+      "archaeology": [
+        "Izbet Sartah is a small unfortified site, dug in the 1970s under Moshe Kochavi. It had three short-lived levels of settlement. The earliest is dated to the 1100s BC, when Israel's first villages spread through the hill country.[^wikipedia-izbet-sartah]",
+        "In a grain silo beside a large four-room house, diggers found a potsherd with five lines of writing in an early alphabet. It ends with the letters in order, an abecedary. It may date to the 1100s or early 1000s BC, the time of the Judges.[^wikipedia-izbet-sartah]"
+      ]
+    },
+    "hover": {
+      "today": "Site unknown; perhaps Izbet Sartah",
+      "events": "Ark lost; stone of help raised"
+    },
+    "eras": {
+      "conquest-judges": "Ark lost; later Samuel's stone",
+      "after-the-bible": "Painted at Dura-Europos, before 244"
+    },
+    "stats": {
+      "events": [
+        {
+          "value": "~4,000",
+          "label": "Israelites killed in the first battle",
+          "source": "isbe-eben-ezer"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "3",
+          "label": "short-lived levels at Izbet Sartah",
+          "source": "wikipedia-izbet-sartah"
+        },
+        {
+          "value": "~3 km",
+          "label": "Izbet Sartah east of Aphek",
+          "source": "wikipedia-izbet-sartah"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where was Ebenezer? Many place the battle camp at Izbet Sartah, near Aphek. Eusebius put it near Beth-shemesh, and Conder at Deir Aban. Others suggest Beit Iksa. Some scholars think there was more than one Aphek, which makes the question harder.[^wikipedia-eben-ezer][^isbe-eben-ezer]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "The camp is called Ebenezer in chapter 4, before Samuel names the stone in chapter 7. One view is that the writer used the later name in advance.[^wikipedia-eben-ezer] The Cambridge commentary goes further and puts Samuel's victory at the very spot of the earlier defeat, though it grants the exact place is unknown.[^cambridge-bible-1-samuel-7]"
+      }
+    }
+  }
 }

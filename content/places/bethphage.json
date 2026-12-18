@@ -31,9 +31,9 @@
     }
   ],
   "tags": {
-    "passages": ["Matt 21:1-11", "Mark 11:1-11", "Luke 19:28-40"],
-    "people": ["jesus"],
-    "places": ["mount-of-olives", "bethany", "jerusalem"]
+    "passages": ["Matt 21:1-11", "Mark 11:1-11", "Luke 19:28-40", "Zech 9:9"],
+    "people": ["jesus", "martha", "lazarus"],
+    "places": ["mount-of-olives", "bethany", "jerusalem", "jericho"]
   },
   "location": {
     "lat": 31.777619,
@@ -41,5 +41,81 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Bethphage was a small village on the Mount of Olives, just east of Jerusalem. Its name comes from Aramaic and means “house of unripe figs.”[^wikipedia-bethphage] From here Jesus sent two disciples to bring the colt he rode into Jerusalem, the ride Christians remember on Palm Sunday (Matthew 21:1-2). Each year Palm Sunday processions still start here.[^wikipedia-bethphage]"
+      ],
+      "today": [
+        "The place now called Bethphage is in at-Tur, a neighbourhood of East Jerusalem on the Mount of Olives, about 2 km northwest of al-Azariya, the old Bethany.[^wikipedia-bethphage]",
+        "A Franciscan church, the Church of Bethphage, was built there in 1883 on the foundations of a Crusader chapel. Its tower, by the architect Antonio Barluzzi, was added in a renovation finished in 1954.[^wikipedia-church-of-bethphage] Just up the hill stands a Greek Orthodox monastery.[^wikipedia-bethphage]"
+      ],
+      "setting": [
+        "The village lay on the Mount of Olives, probably on the road from Jericho to Jerusalem.[^wikipedia-bethphage] The Cambridge commentary calls it “a little hamlet” on that road.[^cambridge-mark-11] Mark and Luke name Bethphage together with Bethany (Mark 11:1; Luke 19:29).",
+        "From the top of the ridge the road ran down toward the city. Luke says the crowd began to praise God “as He approached the descent from the Mount of Olives” (Luke 19:37)."
+      ],
+      "events": [
+        "As they came near Jerusalem, they reached “Bethphage on the Mount of Olives,” and Jesus sent two disciples ahead (Matthew 21:1). He told them they would find a donkey tied up in the village ahead, with her colt. If anyone asked, they were to say “that the Lord needs them” (Matthew 21:3).",
+        "Mark and Luke speak only of a colt “on which no one has ever sat” (Mark 11:2). The disciples found it tied at a doorway in the street, and when its owners asked why they were untying it, they gave Jesus' answer (Mark 11:4-6; Luke 19:33-34). Unused animals were set apart for sacred uses in the Law.[^cambridge-mark-11]",
+        "Matthew says this fulfilled the prophet: “See, your King comes to you, gentle and riding on a donkey” (Matthew 21:5; Zechariah 9:9). The crowd spread cloaks and branches on the road and shouted, “Hosanna to the Son of David!” (Matthew 21:8-9). That evening Jesus went back out to Bethany with the Twelve (Mark 11:11)."
+      ],
+      "people": [
+        "Jesus sent two disciples, whom the Gospels do not name, to fetch the colt (Mark 11:1). Its owners let them take it when they heard that the Lord needed it (Luke 19:33-34).",
+        "Later Christians linked the spot with Martha and Lazarus of nearby Bethany. A shrine of the 300s AD here marked, by tradition, where Martha met Jesus, and the Crusaders' painted stone shows that meeting and Lazarus raised from the dead.[^wikipedia-church-of-bethphage]"
+      ],
+      "history": [
+        "Christians have kept the Palm Sunday procession from Bethphage since at least the 1100s, as pilgrims still do today.[^wikipedia-church-of-bethphage] Catholics and Greek Orthodox each hold one, both starting at Bethphage. The two feasts rarely fall on the same day.[^wikipedia-bethphage]"
+      ],
+      "stood": [
+        "The Crusaders built a chapel here in the 1100s on the remains of an earlier Byzantine shrine. Writers of the 1100s mention it but later ones do not, and it is thought to have been destroyed when Saladin took Jerusalem in 1187.[^wikipedia-church-of-bethphage]",
+        "A cube of stone from that chapel was found in 1867. The Crusaders plastered and painted it, with Latin words, scenes of the disciples bringing the donkey and colt, and a crowd waving palms. Tradition says Jesus used it to mount the donkey.[^wikipedia-church-of-bethphage]"
+      ]
+    },
+    "hover": {
+      "today": "at-Tur, East Jerusalem",
+      "events": "Jesus sends for the colt"
+    },
+    "eras": {
+      "jesus": "Jesus sends two disciples for a colt",
+      "after-the-bible": "Crusader chapel; Palm Sunday start"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~2 km",
+          "label": "northwest of al-Azariya (Bethany)",
+          "source": "wikipedia-bethphage"
+        },
+        {
+          "value": "1883",
+          "label": "Franciscan church built",
+          "source": "wikipedia-church-of-bethphage"
+        }
+      ],
+      "stood": [
+        {
+          "value": "1867",
+          "label": "Crusader painted stone found",
+          "source": "wikipedia-church-of-bethphage"
+        },
+        {
+          "value": "1187",
+          "label": "chapel likely destroyed",
+          "source": "wikipedia-church-of-bethphage"
+        }
+      ]
+    },
+    "callouts": {
+      "setting": {
+        "kind": "in-dispute",
+        "text": "Where exactly was Bethphage? The Cambridge note on Matthew says no remains have been found and it lay probably west of Bethany.[^cambridge-matthew-21] The Cambridge note on Mark reads the order of the names as putting it east of Bethany.[^cambridge-mark-11] Today's site rests on a church tradition going back to the 300s.[^wikipedia-church-of-bethphage]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "The painted stone stands by the church's north wall, and a mirror behind it lets visitors see all four sides at once.[^wikipedia-church-of-bethphage]"
+      }
+    }
+  }
 }

@@ -25,8 +25,16 @@
     }
   ],
   "tags": {
-    "passages": ["Acts 18:18", "Rom 16:1"],
-    "people": ["paul", "phoebe"]
+    "passages": [
+      "Acts 18:18",
+      "Rom 16:1",
+      "Acts 18:1-3",
+      "Acts 18:11",
+      "Acts 18:19",
+      "Rom 16:2"
+    ],
+    "people": ["paul", "phoebe", "priscilla", "aquila"],
+    "places": ["corinth", "syria", "ephesus", "achaia"]
   },
   "location": {
     "lat": 37.884335,
@@ -34,5 +42,82 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Cenchreae was the eastern harbour of Corinth, in southern Greece, and the outlet for the city's trade with the coasts of Asia.[^easton-cenchrea] Paul “had his head shaved in Cenchrea to keep a vow he had made” before he sailed for Syria (Acts 18:18). A few years later he called Phoebe “a servant of the church in Cenchrea” (Romans 16:1)."
+      ],
+      "today": [
+        "The site lies at the small village of Kechries, in the municipality of Corinth. It is about 8 km southeast of modern Corinth, near the eastern end of the Corinth Canal.[^wikipedia-cenchreae] Finds from the digs are kept in the Archaeological Museum of Isthmia, where some are on show.[^wikipedia-cenchreae]"
+      ],
+      "setting": [
+        "Cenchreae sits on a broad bay at the western end of the Saronic Gulf, with a deep natural harbour.[^wikipedia-cenchreae] Corinth had two ports. Cenchreae, about 9 miles east of the city, faced the Aegean and Asia. Lechaeum, about a mile and a half from the city, faced west toward Italy.[^easton-cenchrea]",
+        "The coast here lies on the Corinth Fault. Earthquakes have made it sink a little since ancient times.[^wikipedia-cenchreae]"
+      ],
+      "history": [
+        "No one knows when Cenchreae was founded, though its harbour probably drew people very early. The oldest written mention is a grave inscription from the late 500s or early 400s BC. Later writers describe a town with a fortified naval station.[^wikipedia-cenchreae] The name seems to come from the Greek word for millet.[^easton-cenchrea][^wikipedia-cenchreae]",
+        "The port did well under Rome. The travel writer Pausanias, in the 100s AD, knew of cults of Aphrodite and Isis there.[^wikipedia-cenchreae] Trade went on into the 600s AD, when shipping and settlement seem to have dwindled.[^wikipedia-cenchreae]"
+      ],
+      "events": [
+        "Paul stayed in Corinth “for a year and a half” on his second journey (Acts 18:11). He lived and worked with Priscilla and Aquila, who were tentmakers like him (Acts 18:2-3). When he left, he had his head shaved at Cenchreae because of a vow, and sailed for Syria with the couple (Acts 18:18). They went first to Ephesus (Acts 18:19).",
+        "Acts does not say what the vow was. Ellicott's commentary takes it as a short-term Nazirite vow, a promise to leave the hair uncut for a set time (Numbers 6). It notes that the hair cut off was to be burnt at the Temple, which would explain why Paul was hurrying to Jerusalem.[^ellicott-acts-18]",
+        "Some years later Paul commended Phoebe as “a servant of the church in Cenchrea” (Romans 16:1). So by then there was a church in the port.[^easton-cenchrea]"
+      ],
+      "people": [
+        "Phoebe served the church at Cenchreae. Paul asked the Romans to welcome her and help her, “For she has been a great help to many people, including me” (Romans 16:2). Many readers think she carried his letter to Rome, though the text does not say so.[^wikipedia-phoebe]",
+        "Priscilla and Aquila were a Jewish couple who had left Rome when Claudius ordered the Jews out (Acts 18:2). They sailed with Paul from Cenchreae and stayed on at Ephesus (Acts 18:18-19)."
+      ],
+      "stood": [
+        "Digs at the harbour found warehouses near the water, fish tanks, mosaic floors and wall paintings, and a Christian church building.[^wikipedia-cenchreae] Large buildings at the north and south ends of the harbour, finished in carved marble, may have been shrines of Aphrodite and Isis, or rich seaside houses.[^wikipedia-cenchreae] Massive concrete breakwaters enclosed the curved harbour.[^wikipedia-cenchreae]"
+      ],
+      "archaeology": [
+        "A team from the American School of Classical Studies at Athens, led by Robert Scranton, dug part of the harbour from 1962 to 1969. They published six volumes on its buildings, glass, pottery, coins and lamps.[^wikipedia-cenchreae] Since 2002 Greek and American teams have also worked on Koutsongila, a ridge north of the harbour, where there are Early Roman chamber tombs.[^wikipedia-cenchreae] Joseph L. Rife now directs the American Excavations at Kenchreai.[^wikipedia-cenchreae]"
+      ]
+    },
+    "hover": {
+      "today": "Kechries, near Corinth, Greece",
+      "events": "Paul cuts his hair for a vow"
+    },
+    "eras": {
+      "early-church": "Paul's vow; Phoebe serves the church",
+      "after-the-bible": "Glass panels left in their crates"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~9 miles",
+          "label": "east of Corinth",
+          "source": "easton-cenchrea"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1962–69",
+          "label": "first digs at the harbour",
+          "source": "wikipedia-cenchreae"
+        },
+        {
+          "value": "100+",
+          "label": "glass panels found in crates",
+          "source": "wikipedia-cenchreae"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Whose head was shaved? The Greek of Acts 18:18 could refer to Aquila as well as Paul. Ellicott's commentary holds that Paul is meant, as most translations, the BSB among them, take it.[^ellicott-acts-18]"
+      },
+      "people": {
+        "kind": "in-dispute",
+        "text": "Was Phoebe a deacon? Paul calls her a diakonos of the church. Some take the word as a church office, and Ellicott's commentary renders it “deaconess.” Others read it in its common sense of servant, with no fixed office meant.[^ellicott-romans-16][^wikipedia-deaconess]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "The diggers found over a hundred glass picture panels from the 300s AD still in their packing crates, never put up. They may have been meant for a shrine of Isis, whose yearly festival ends the Roman writer Apuleius's novel about a man turned into a donkey.[^wikipedia-cenchreae]"
+      }
+    }
+  }
 }

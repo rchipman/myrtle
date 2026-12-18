@@ -20,7 +20,16 @@
     }
   ],
   "tags": {
-    "passages": ["Acts 14:20-21"]
+    "passages": [
+      "Acts 14:20-21",
+      "Acts 14:6",
+      "Acts 14:19-23",
+      "Acts 16:1",
+      "Acts 20:4",
+      "2Tim 3:11"
+    ],
+    "people": ["paul", "barnabas", "timothy"],
+    "places": ["lystra", "iconium", "antioch-of-pisidia", "galatia", "cilicia"]
   },
   "location": {
     "lat": 37.348569,
@@ -28,5 +37,85 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Derbe was a town of Lycaonia, on a plain in what is now south-central Turkey. It was the farthest point of Paul and Barnabas's first journey. They came there the day after Paul was stoned at Lystra, and they “preached the gospel to that city and made many disciples” (Acts 14:21). Its exact site is debated. The mound of Kerti Hüyük, northeast of Karaman, is thought the most likely.[^wikipedia-derbe]"
+      ],
+      "today": [
+        "Most now place Derbe at Kerti Hüyük, a mound standing out in the middle of a plain about 24 km north-northeast of Karaman, in Turkey.[^holylandphotos-derbe] Michael Ballance proposed the site in 1956, on the strength of an inscription from the mid-100s AD. It is still disputed, but it is counted the most likely site.[^wikipedia-derbe]"
+      ],
+      "setting": [
+        "Derbe lay in the far southeast corner of the Lycaonian plain, near the foothills of the Taurus Mountains.[^isbe-derbe] It was east of Lystra.[^cambridge-bible-acts-14] A main Roman road passed by. It ran from Pisidian Antioch through Iconium, Derbe and Laranda toward the Cilician Gates, the road into Cilicia.[^isbe-derbe]",
+        "Acts calls Lystra and Derbe “Lycaonian cities” (Acts 14:6), naming the region. In Roman terms both lay in the province of Galatia.[^isbe-derbe]"
+      ],
+      "rulers": [
+        "In the last years of the Roman Republic, Derbe was the seat of a local ruler named Antipater. He hosted the orator Cicero when Cicero governed Cilicia.[^isbe-derbe] Amyntas, king of Galatia, killed Antipater and added Derbe to his lands.[^wikipedia-derbe] When Amyntas died in 25 BC, his kingdom passed to Rome as the province of Galatia, with Derbe in it.[^isbe-derbe]",
+        "The emperor Claudius honoured the town, and its coins call it Claudio-Derbe.[^isbe-derbe] For about four years in the late 30s AD, nearby Laranda was given to a client king. That left Derbe as the last Roman town on the road east, where traders paid customs.[^isbe-derbe]"
+      ],
+      "history": [
+        "A church lasted at Derbe for centuries. Its bishops came under the bishop of Iconium, and four are known by name, from the late 300s to the late 600s AD.[^wikipedia-derbe] A tombstone of the 300s AD from the area names Michael, a bishop of Derbe.[^holylandphotos-derbe] The Catholic Church still keeps Derbe as a titular see, a bishop's title with no local church.[^wikipedia-derbe]"
+      ],
+      "events": [
+        "On their first journey, Paul and Barnabas were driven from Iconium. They “fled to the Lycaonian cities of Lystra and Derbe” and the country around (Acts 14:6). At Lystra, Jews from Antioch and Iconium won over the crowds, who stoned Paul and dragged him out of the city, thinking he was dead. He got up and went back in, “and the next day he left with Barnabas for Derbe” (Acts 14:19-20).",
+        "At Derbe they “preached the gospel to that city and made many disciples” (Acts 14:21). Acts tells of no trouble there. Then they turned back the way they had come, through Lystra, Iconium and Antioch, encouraging the new believers and appointing elders in each church (Acts 14:21-23).",
+        "On the second journey Paul came overland from the east this time: “Paul came to Derbe and then to Lystra” (Acts 16:1). ISBE thinks it highly probable that he passed through again on the third journey, on his way to the churches of Galatia.[^isbe-derbe]"
+      ],
+      "people": [
+        "Gaius of Derbe was one of the men who went with Paul toward Jerusalem on his last journey (Acts 20:4). ISBE says the group carried the churches' gifts for the poor there.[^isbe-derbe] The Cambridge commentary suggests Gaius may have been one of the disciples won at Derbe on the first visit.[^cambridge-bible-acts-14]",
+        "Timothy came from Lystra or Derbe. Acts 16:1 names both towns before it says Paul found him there, so readers differ.[^wikipedia-derbe] Before Paul's time, the town's best-known figure was Antipater, its ruler and Cicero's friend.[^wikipedia-derbe]"
+      ],
+      "archaeology": [
+        "The key find at Kerti Hüyük is an inscription that names “the gods of Derbe” and the council and people of the town.[^holylandphotos-derbe] News reports tell of digs at Derbe in 2013 and 2014.[^wikipedia-derbe]"
+      ]
+    },
+    "hover": {
+      "today": "Kerti Hüyük, near Karaman, Turkey",
+      "events": "End of Paul's first journey"
+    },
+    "eras": {
+      "early-church": "Paul and Barnabas make disciples",
+      "after-the-bible": "Seat of bishops into the 600s"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~24 km",
+          "label": "Kerti Hüyük from Karaman",
+          "source": "holylandphotos-derbe"
+        },
+        {
+          "value": "1956",
+          "label": "site proposed by Michael Ballance",
+          "source": "wikipedia-derbe"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "25 BC",
+          "label": "Derbe passes to Rome",
+          "source": "isbe-derbe"
+        }
+      ],
+      "history": [
+        {
+          "value": "4",
+          "label": "bishops of Derbe known by name",
+          "source": "wikipedia-derbe"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where was Derbe? Kerti Hüyük is the most likely site, but it is still disputed. The name may mean “narrow gate,” a pass, so more than one town may have carried it.[^wikipedia-derbe] Earlier, W. M. Ramsay placed Derbe nearby, at Gudelisin.[^isbe-derbe]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Derbe is missing from Paul's list of places where he suffered: “Antioch, Iconium, and Lystra” (2 Timothy 3:11). Ramsay took this as a sign that the work at Derbe went well.[^isbe-derbe]"
+      }
+    }
+  }
 }

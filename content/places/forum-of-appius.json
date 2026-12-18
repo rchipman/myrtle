@@ -20,7 +20,9 @@
     }
   ],
   "tags": {
-    "passages": ["Acts 28:15"]
+    "passages": ["Acts 28:11-16"],
+    "people": ["paul", "luke"],
+    "places": ["three-taverns", "rome", "puteoli", "rhegium", "malta"]
   },
   "location": {
     "lat": 41.46639,
@@ -28,5 +30,84 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "The Forum of Appius was a market town and road station on the Appian Way, 43 Roman miles southeast of Rome.[^wikipedia-forum-appii] As Paul came to Rome as a prisoner, believers from the city walked out this far to meet him (Acts 28:15). The town was probably named for Appius, the Roman official who built the road.[^ellicott-acts-28][^cambridge-acts-28]"
+      ],
+      "today": [
+        "The site lies at Borgo Faiti, a village built partly over the Roman one after the Pontine Marshes were drained in the 1920s and 1930s. The ancient area is split between the towns of Latina and Sezze, in Italy's province of Latina.[^wikipedia-it-forum-appii]"
+      ],
+      "setting": [
+        "The town stood at the edge of the Pontine Marshes, south of Rome. Here the Appian Way crossed the swamp on a raised road about 31 km long.[^wikipedia-appian-way] Alongside it ran a canal, which began at the Forum. That is why the town was full of boatmen.[^wikipedia-forum-appii] Mules towed the barges along it.[^biblegateway-encyclopedia-forum-of-appius]",
+        "Ellicott says the road and the canal met again at the Forum, so a traveller coming north by either way would pass through it. That made it a natural place to wait for Paul.[^ellicott-acts-28] Three Taverns, the next station, lay about 10 miles nearer Rome.[^ellicott-acts-28]"
+      ],
+      "rulers": [
+        "The Appian Way is named after Appius Claudius Caecus, who began it as a military road to the south in about 312 BC.[^wikipedia-appian-way] The Cambridge commentary says the Romans gave the name “Forum” to places like market towns.[^cambridge-acts-28] Ellicott adds that it served as a local centre for courts.[^ellicott-acts-28]"
+      ],
+      "history": [
+        "The poet Horace stopped here at the end of the first day out from Rome on a journey south. He described a town full of boatmen and cheating innkeepers.[^wikipedia-forum-appii] He also complained of gnats and frogs from the marshes.[^biblegateway-encyclopedia-forum-of-appius]",
+        "Under the emperors Nerva and Trajan the road near the town was repaved.[^wikipedia-forum-appii] The site was abandoned in the Middle Ages, along with the road across the marshes.[^wikipedia-it-forum-appii] In the late 1700s Pope Pius VI put a post station here when the road was rebuilt.[^wikipedia-forum-appii]"
+      ],
+      "events": [
+        "Paul reached Italy after his shipwreck on Malta. He landed at Puteoli, where believers invited him to stay a week, “and so we came to Rome” (Acts 28:14). The Cambridge commentary notes that news travelled often between Puteoli and Rome, so the church there had time to hear he was coming.[^cambridge-acts-28]",
+        "The believers in Rome heard about Paul and came out as far as the Forum of Appius and the Three Taverns to meet him. When Paul saw them, he “was encouraged and gave thanks to God” (Acts 28:15). In Rome he was allowed to live on his own, “with a soldier to guard him” (Acts 28:16)."
+      ],
+      "people": [
+        "Paul came as a prisoner on his way to be tried by Caesar. The writer of Acts, by tradition Luke, says “we,” so he walked this road too (Acts 28:14-16).",
+        "Acts does not name the believers who came out. The Cambridge commentary warns that it is unsafe to assume they were the people Paul greets in Romans 16.[^cambridge-acts-28]"
+      ],
+      "archaeology": [
+        "Only a few ancient remains have been found.[^wikipedia-forum-appii] They include the plans of small buildings, walls, inscriptions, milestones and stretches of the old paving. A Roman bridge over the Cavata river, partly restored in the 1800s, still carries one lane of the modern main road.[^wikipedia-it-forum-appii]"
+      ]
+    },
+    "hover": {
+      "today": "Borgo Faiti, near Latina, Italy",
+      "events": "Believers from Rome meet Paul"
+    },
+    "eras": {
+      "early-church": "Roman believers meet Paul here",
+      "after-the-bible": "Now Borgo Faiti, near Latina"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "43 Roman mi",
+          "label": "from Rome on the Appian Way",
+          "source": "wikipedia-forum-appii"
+        },
+        {
+          "value": "~31 km",
+          "label": "road across the Pontine Marshes",
+          "source": "wikipedia-appian-way"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "312 BC",
+          "label": "Appian Way begun",
+          "source": "wikipedia-appian-way"
+        }
+      ],
+      "events": [
+        {
+          "value": "~10 miles",
+          "label": "on to Three Taverns, nearer Rome",
+          "source": "ellicott-acts-28"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "look-closer",
+        "text": "Two groups came out. Ellicott reads Acts 28:15 as one party waiting at the Forum and a second at Three Taverns, ten miles nearer Rome. He thinks “encouraged” hints that Paul had been anxious about how Rome's believers would receive him.[^ellicott-acts-28]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "Horace summed up the town in one line, quoted by Ellicott: “Differtum nautis, cauponibus atque malignis,” crammed with sailors and crooked innkeepers. This is where the believers from Rome stood waiting for Paul.[^ellicott-acts-28]"
+      }
+    }
+  }
 }

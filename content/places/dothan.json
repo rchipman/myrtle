@@ -20,14 +20,15 @@
       "refs": ["2Kgs 6:13-14"]
     },
     {
-      "text": "Dothan is identified with Tel Dothan, a large mound in the hills north of Samaria.",
+      "text": "Dothan is identified with Tel Dothan, a mound southwest of Jenin in the hills north of Samaria.",
       "certainty": "consensus",
-      "sources": ["wikipedia-dothan"]
+      "sources": ["wikipedia-tel-dothan", "isbe-dothan"]
     }
   ],
   "tags": {
-    "passages": ["2Kgs 6:13-23", "Gen 37:17"],
-    "people": ["elisha"]
+    "passages": ["2Kgs 6:13-23", "Gen 37:17", "Gen 37:12-28", "2Kgs 6:8-23"],
+    "people": ["elisha", "joseph", "jacob", "judah"],
+    "places": ["shechem", "samaria", "gilead", "egypt"]
   },
   "location": {
     "lat": 32.413528,
@@ -35,5 +36,90 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Dothan was a town in the hills north of Shechem and Samaria. Joseph found his brothers there with the flocks, and there they sold him to traders bound for Egypt (Genesis 37:17-28). Centuries later the army of Aram surrounded the town to seize the prophet Elisha (2 Kings 6:13-14). It is identified with Tel Dothan, a mound southwest of Jenin in the West Bank.[^wikipedia-tel-dothan]"
+      ],
+      "today": [
+        "Tel Dothan sits next to Bir al-Basha, a Palestinian town. It is about 10 km by road southwest of Jenin, near Dotan Junction on Route 60.[^wikipedia-tel-dothan] The Israeli settlement of Mevo Dotan takes its name from the old city. So does Dothan, Alabama.[^wikipedia-tel-dothan]"
+      ],
+      "setting": [
+        "The plain around Dothan and the slopes nearby have good pasture.[^isbe-dothan] That fits Jacob's sons moving their flocks there from Shechem (Genesis 37:17). The site has one large spring and traces of two old cisterns.[^isbe-dothan] Dothan stood on a rise, so an army could ring it on every side.[^cambridge-bible-2-kings-6]",
+        "An ancient road ran past it, from Gilead across the Jezreel plain to the coast and on to Egypt.[^isbe-dothan] The traders who bought Joseph were “coming from Gilead” and heading “down to Egypt” (Genesis 37:25). Jerome put Dothan twelve Roman miles north of Samaria.[^cambridge-bible-2-kings-6]"
+      ],
+      "rulers": [
+        "In Elisha's day Dothan belonged to the northern kingdom of Israel, whose king sat at Samaria (2 Kings 6:19-21). It served as one of the kingdom's administrative centres.[^wikipedia-tel-dothan]"
+      ],
+      "history": [
+        "People lived at Dothan from very early times. In the Early Bronze Age, about 3700 to 2300 BC, it was a heavily fortified Canaanite city. It then lay empty for a time and was settled again in the Middle Bronze Age, from about 1750 BC.[^wikipedia-tel-dothan] William Dever estimates that about 1,200 people lived there in the 800s and 700s BC.[^wikipedia-tel-dothan]",
+        "The Book of Judith mentions a plain near Dothan.[^cambridge-bible-2-kings-6] In the Byzantine period a mosaic floor at Rehov listed Dothan among the Jewish villages of the Sebaste district. Crusaders built a tower on the mound in 1156 and handed it to the Knights Hospitaller in 1187.[^wikipedia-tel-dothan]"
+      ],
+      "events": [
+        "Jacob sent Joseph to check on his brothers near Shechem. A man there told him he had heard them say, “Let us go to Dothan.” So Joseph “found them at Dothan” (Genesis 37:17). They saw him coming and plotted to kill him. Reuben talked them into throwing him into an empty pit instead, meaning to rescue him later (Genesis 37:18-24).",
+        "While they ate, a caravan of Ishmaelites came by on its way to Egypt. Judah said, “Come, let us sell him to the Ishmaelites” (Genesis 37:27). They sold Joseph for twenty shekels of silver, and he was taken to Egypt (Genesis 37:28).",
+        "In Elisha's time the king of Aram was at war with Israel, but Elisha kept warning Israel's king where Aram's troops would be (2 Kings 6:8-12). Told that “Elisha is in Dothan,” the king “sent horses, chariots, and a great army.” They came by night and surrounded the city (2 Kings 6:13-14).",
+        "At dawn Elisha's servant saw the army and was afraid. “Do not be afraid,” Elisha answered, for “those who are with us are more than those who are with them” (2 Kings 6:16). He prayed, and the young man saw that “the hills were full of horses and chariots of fire” all around Elisha (2 Kings 6:17).",
+        "Then the Arameans were struck blind, and Elisha led them to Samaria. There he told the king of Israel not to kill them but to feed them and send them home. After that, the Aramean raiders stopped coming into Israel (2 Kings 6:18-23)."
+      ],
+      "people": [
+        "Two of Jacob's sons shape Joseph's story at Dothan. Reuben tries to save him, and Judah proposes selling him (Genesis 37:21-27). In the later story the servant of Elisha is not named, and neither are the kings of Aram and Israel (2 Kings 6:8-23)."
+      ],
+      "archaeology": [
+        "Joseph Free led digs at Tel Dothan from 1953 to 1964. Daniel Master and colleagues published the finds from the mound in 2005.[^wikipedia-tel-dothan] Earlier, Crusaders and medieval travellers had placed Dothan at another village. Van de Velde, who visited the mound in 1851, is counted its first modern visitor.[^wikipedia-tel-dothan]",
+        "Finds include a clay seal impression in Hebrew naming Abisur, from the late 800s or early 700s BC. There is also a broken potsherd with writing in Aramaic script from the 600s BC, and a four-horned altar of the 800s BC, identified in 2013.[^wikipedia-tel-dothan]"
+      ]
+    },
+    "hover": {
+      "today": "Tel Dothan, near Jenin, West Bank",
+      "events": "Joseph sold; Elisha surrounded"
+    },
+    "eras": {
+      "patriarchs": "Joseph sold to traders here",
+      "divided-kingdom": "Aram's army rings Elisha's town",
+      "after-the-bible": "Crusader tower built on the mound"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~10 km",
+          "label": "by road from Jenin",
+          "source": "wikipedia-tel-dothan"
+        }
+      ],
+      "setting": [
+        {
+          "value": "12 Roman miles",
+          "label": "north of Samaria, per Jerome",
+          "source": "cambridge-bible-2-kings-6"
+        }
+      ],
+      "history": [
+        {
+          "value": "~1,200",
+          "label": "people in the 800s–700s BC, Dever's estimate",
+          "source": "wikipedia-tel-dothan"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1953–1964",
+          "label": "Joseph Free's digs",
+          "source": "wikipedia-tel-dothan"
+        }
+      ]
+    },
+    "callouts": {
+      "setting": {
+        "kind": "did-you-know",
+        "text": "The name Dothan has been explained as “two wells” or “two cisterns.”[^isbe-dothan] Joseph's brothers threw him into a pit that had “no water in it” (Genesis 37:24)."
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Were the soldiers truly blind? They still followed Elisha all the way to Samaria (2 Kings 6:19). The Cambridge commentary reads the blindness as a confusion that kept them from seeing rightly what was in front of them.[^cambridge-bible-2-kings-6]"
+      }
+    }
+  }
 }

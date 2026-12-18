@@ -31,9 +31,19 @@
     }
   ],
   "tags": {
-    "passages": ["Ezek 1:1-3", "Ezek 3:15", "Ezek 10:15", "Ezek 43:3"],
-    "people": ["ezekiel"],
-    "places": ["tel-abib", "babylon"]
+    "passages": [
+      "Ezek 1:1-3",
+      "Ezek 3:15",
+      "Ezek 10:15",
+      "Ezek 43:3",
+      "Ezek 1:4-28",
+      "Ezek 3:23",
+      "Ezek 10:20",
+      "2Kgs 24:15",
+      "2Kgs 17:6"
+    ],
+    "people": ["ezekiel", "jehoiachin", "nebuchadnezzar"],
+    "places": ["tel-abib", "babylon", "chaldea"]
   },
   "location": {
     "lat": 32.126944,
@@ -41,5 +51,81 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding", "wikipedia-chebar"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "The Kebar was a waterway in Babylonia, in what is now southern Iraq, where exiles from Judah were settled. Beside it the priest Ezekiel saw “visions of God” (Ezekiel 1:1). Recent scholars place it as a canal near the city of Nippur, the ka-ba-ru waterway named in business records of the 400s BC.[^wikipedia-chebar]"
+      ],
+      "today": [
+        "The Kebar canal is generally placed near the ruins of Nippur, in Iraq.[^wikipedia-chebar] Tel-abib, the exiles' town on its banks, has never been found.[^wikipedia-chebar] The map pin marks the area, not a known site."
+      ],
+      "setting": [
+        "Ezekiel places the Kebar “in the land of the Chaldeans” (Ezekiel 1:3), that is, Babylonia. Around Nippur a web of canals carried water to the fields and boats between towns, and the ka-ba-ru was one of them.[^wikipedia-chebar] The ISBE notes an ancient mention of the kabaru as a canal large enough for boats, east of Nippur.[^isbe-chebar]"
+      ],
+      "rulers": [
+        "When Ezekiel lived there, the land belonged to Babylon. Nebuchadnezzar had carried King Jehoiachin, his officials and the leading men of Judah into exile (2 Kings 24:15).",
+        "Babylon fell to the Persian king Cyrus in about 539 BC, and he let the Jews go home.[^wikipedia-murashu-family] The Murashu records that name the canal come from the reigns of the Persian kings Artaxerxes I and Darius II.[^wikipedia-murashu-family]"
+      ],
+      "history": [
+        "Ezekiel dates his visions by the years of Jehoiachin's exile (Ezekiel 1:2). The Cambridge Bible dates that exile to 597 BC and Ezekiel's first vision to 592 BC.[^cambridge-bible-ezekiel-1]",
+        "More than a century later, the Murashu, a family of moneylenders at Nippur, kept their accounts on clay tablets in Akkadian and Aramaic. Their dealings reached about 100 Jewish families, descendants of exiles who had stayed in Babylonia.[^wikipedia-murashu-family] The tablets were found in 1893 by a University of Pennsylvania team digging at Nippur.[^wikipedia-murashu-family]"
+      ],
+      "events": [
+        "In the fifth year of the exile, “the heavens opened” over the Kebar (Ezekiel 1:1-2). Ezekiel saw a storm from the north full of fire and light (Ezekiel 1:4). In it were four living creatures with wheels beside them, and above them “the likeness of a throne” (Ezekiel 1:26). Ezekiel calls it “the likeness of the glory of the LORD” (Ezekiel 1:28).",
+        "Then he went to the exiles at Tel-abib by the Kebar, and “for seven days I sat where they sat” (Ezekiel 3:15).",
+        "The Kebar stayed his point of reference. When he saw God's glory again on the plain, in the temple, and in the vision of the new temple, he said it was like what he had seen by the River Kebar (Ezekiel 3:23; 10:15, 20; 43:3)."
+      ],
+      "people": [
+        "Ezekiel was “the priest, the son of Buzi” (Ezekiel 1:3), taken to Babylon with the exiles. The elders of Judah came to sit before him in his house (Ezekiel 8:1).",
+        "Jehoiachin was the young king of Judah whose exile marks Ezekiel's dates (Ezekiel 1:2). Later, Jewish families along the canals did business with the Murashu, and their names appear in the family's records.[^wikipedia-murashu-family]"
+      ]
+    },
+    "hover": {
+      "today": "Lost canal near Nippur, Iraq",
+      "events": "Ezekiel sees the glory of God"
+    },
+    "eras": {
+      "exile": "Ezekiel's visions by the canal",
+      "return": "Nippur records name the canal",
+      "after-the-bible": "Tel-abib gives Tel Aviv its name"
+    },
+    "stats": {
+      "events": [
+        {
+          "value": "592 BC",
+          "label": "Ezekiel's first vision (Cambridge Bible)",
+          "source": "cambridge-bible-ezekiel-1"
+        },
+        {
+          "value": "8",
+          "label": "times Ezekiel names the river",
+          "source": "wikipedia-chebar"
+        }
+      ],
+      "history": [
+        {
+          "value": "1893",
+          "label": "Murashu tablets found",
+          "source": "wikipedia-murashu-family"
+        },
+        {
+          "value": "~100",
+          "label": "Jewish families in the Murashu records",
+          "source": "wikipedia-murashu-family"
+        }
+      ]
+    },
+    "callouts": {
+      "setting": {
+        "kind": "in-dispute",
+        "text": "Which river was it? Older commentaries took the Kebar for the Khabur, the Habor of 2 Kings 17:6, a river of northern Mesopotamia. Easton's dictionary leaned to Nebuchadnezzar's royal canal. The Cambridge Bible and the ISBE look further south, since Ezekiel puts it in the land of the Chaldeans, and recent scholars place it near Nippur.[^easton-chebar][^cambridge-bible-ezekiel-1][^isbe-chebar][^wikipedia-chebar]"
+      },
+      "today": {
+        "kind": "did-you-know",
+        "text": "Tel Aviv takes its name from Tel-abib on the Kebar. Nahum Sokolow used it as the Hebrew title of his translation of Theodor Herzl's novel Altneuland, and the founders of a new Jewish town near Jaffa chose it.[^wikipedia-chebar]"
+      }
+    }
+  }
 }

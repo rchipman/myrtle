@@ -36,8 +36,16 @@
     }
   ],
   "tags": {
-    "passages": ["1Sam 6:9-21"],
-    "people": []
+    "passages": [
+      "1Sam 6:9-21",
+      "Josh 15:10",
+      "Josh 21:16",
+      "1Kgs 4:9",
+      "2Kgs 14:11-13",
+      "2Chr 28:18"
+    ],
+    "people": ["amaziah", "ahaz", "samson"],
+    "places": ["ekron", "kiriath-jearim", "philistia", "jerusalem"]
   },
   "location": {
     "lat": 31.750621,
@@ -45,5 +53,92 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Beth-shemesh, “house of the sun,” was a town on Judah's western border, in the Sorek Valley facing Philistine country.[^wikipedia-tel-beit-shemesh] When the Philistines sent the captured ark of the covenant back, two cows pulled it “straight up the road toward Beth-shemesh” (1 Samuel 6:12). Later two kings of Judah and Israel fought a battle there (2 Kings 14:11-13). The site is Tel Beit Shemesh, west of Jerusalem.[^wikipedia-tel-beit-shemesh]"
+      ],
+      "today": [
+        "The mound lies northwest of the modern Israeli city of Beit Shemesh. Edward Robinson matched it with the biblical town in the late 1830s, when the spot was called Ain Shams.[^wikipedia-tel-beit-shemesh]",
+        "Highway 38 crosses the mound. After archaeologists warned of the damage, the road company agreed to make the road much narrower there. The city has backed plans for a visitor centre and park.[^wikipedia-tel-beit-shemesh]"
+      ],
+      "setting": [
+        "The town stood on a low plateau where two plains meet, about 12 miles southeast of the Philistine city of Ekron.[^cambridge-bible-1-samuel-6] It guarded the Sorek Valley in the Shephelah, the low hills between the coast and the Judean highlands. The valley was a shield for Jerusalem against armies from the coast.[^wikipedia-tel-beit-shemesh]",
+        "The valley floor was farmland. The ark came back while the people “were harvesting wheat in the valley” (1 Samuel 6:13), which points to the end of May or early June.[^cambridge-bible-1-samuel-6]"
+      ],
+      "rulers": [
+        "In the Late Bronze Age, Beth-shemesh was a Canaanite city-state with its own ruler, known from the Amarna letters, the diplomatic letters found in Egypt.[^wikipedia-tel-beit-shemesh] Joshua's survey puts it on Judah's border (Joshua 15:10), and it was one of the towns given to the priests, Aaron's descendants (Joshua 21:16).",
+        "Under Solomon it was part of a tax district run by Ben-deker (1 Kings 4:9). In the time of King Ahaz the Philistines raided Judah's foothills and took it (2 Chronicles 28:18)."
+      ],
+      "events": [
+        "The Philistines had captured the ark in battle. Plagued while they kept it, they put it on a new cart pulled by two milk cows and watched which way the cows would go (1 Samuel 5-6). The cows went home to Israel, “never straying to the right or to the left” (1 Samuel 6:12).",
+        "The cart stopped in the field of Joshua of Beth-shemesh by a large rock. The people broke up the cart for firewood and offered the cows to the LORD, and the Levites set the ark on the rock (1 Samuel 6:14-15).",
+        "Then joy turned to grief. God struck down seventy men of Beth-shemesh “because they looked inside the ark” (1 Samuel 6:19). The men asked, “Who can stand in the presence of the LORD, this holy God?” (1 Samuel 6:20). They sent word to Kiriath-jearim to take the ark away (1 Samuel 6:21).",
+        "Generations later, King Amaziah of Judah challenged Jehoash of Israel to battle (2 Kings 14:8). They met at Beth-shemesh, Judah's army fled, and Jehoash captured Amaziah there, then broke down part of Jerusalem's wall (2 Kings 14:11-13)."
+      ],
+      "people": [
+        "Joshua of Beth-shemesh owned the field where the cart stopped, a different man from Moses' successor (1 Samuel 6:14). The five rulers of the Philistines followed the cart to the border, watched, and went back to Ekron the same day (1 Samuel 6:12, 16).",
+        "Ben-deker oversaw the district for Solomon (1 Kings 4:9). Amaziah of Judah lost his battle and his freedom here (2 Kings 14:13)."
+      ],
+      "stood": [
+        "The large rock where the ark was set down still stood “to this day” when 1 Samuel was written (1 Samuel 6:18).",
+        "In the Middle Bronze Age, about the 1600s BC, a massive wall and a southern gate ringed the town.[^wikipedia-tel-beit-shemesh] In Judah's day a large underground reservoir held the town's water. It was cut around the 900s BC and repaired in the 600s BC.[^wikipedia-tel-beit-shemesh]"
+      ],
+      "archaeology": [
+        "Duncan Mackenzie dug here from 1911 to 1913, and Elihu Grant from 1928 to 1933. Shlomo Bunimovitz and Zvi Lederman began new digs in 1990.[^wikipedia-tel-beit-shemesh] A destruction layer has been dated to the first half of the 700s BC, which fits the time of the battle between Amaziah and Jehoash.[^wikipedia-tel-beit-shemesh]",
+        "The town was long thought to have been ruined for good by the Assyrians about 701 BC. The newer digs suggest it was rebuilt on the eastern slope as a centre of Judah's government and trade. Finds include 14 olive oil installations and more than 44 royal seal marks from Hezekiah's time.[^wikipedia-tel-beit-shemesh] The reservoir was sealed after the Babylonian conquest of the 580s BC and found again in 2004.[^wikipedia-tel-beit-shemesh]",
+        "Other finds include a small stone seal of the 1100s BC. The diggers do not say its figure is Samson, but they think it reflects a tale of a hero who fought a lion, like the one later told of him.[^wikipedia-tel-beit-shemesh] A Byzantine compound with mosaic floors and wine and olive presses stood nearby.[^wikipedia-tel-beit-shemesh]"
+      ]
+    },
+    "hover": {
+      "today": "Tel Beit Shemesh, Israel",
+      "events": "The ark comes home on a cart"
+    },
+    "eras": {
+      "conquest-judges": "Border town where the ark returns",
+      "kingdom": "Town in Solomon's tax district",
+      "divided-kingdom": "Amaziah captured in battle here",
+      "after-the-bible": "Byzantine compound nearby"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~12 miles",
+          "label": "southeast of Ekron",
+          "source": "cambridge-bible-1-samuel-6"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "2004",
+          "label": "water reservoir uncovered",
+          "source": "wikipedia-tel-beit-shemesh"
+        },
+        {
+          "value": "14",
+          "label": "olive oil installations",
+          "source": "wikipedia-tel-beit-shemesh"
+        }
+      ],
+      "today": [
+        {
+          "value": "1830s",
+          "label": "Robinson identifies the site",
+          "source": "wikipedia-tel-beit-shemesh"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Seventy men, or 50,070? Almost all Hebrew manuscripts and old versions of 1 Samuel 6:19 give 50,070, and the NET Bible keeps that number reluctantly.[^net-bible-1-samuel-6-19] The Cambridge commentary thinks the text was miscopied, since a village could not hold so many, and follows Josephus and a few Hebrew manuscripts, which have seventy.[^cambridge-bible-1-samuel-6] The BSB reads seventy."
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "Some time in the 1000s BC, the people of Beth-shemesh seem to have stopped eating pork. The digger Shlomo Bunimovitz thinks they did it to set themselves apart from their Philistine neighbours.[^wikipedia-tel-beit-shemesh]"
+      }
+    }
+  }
 }
