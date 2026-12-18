@@ -16,18 +16,208 @@
     {
       "text": "Cornelius was a centurion of the Italian Regiment, devout and God-fearing with all his household.",
       "certainty": "scripture",
-      "refs": ["Acts 10:1-2"]
+      "refs": ["Acts 10:1-2"],
+      "section": "role"
     },
     {
       "text": "While Peter preached at his house, the Holy Spirit fell on all who heard, and they were baptized.",
       "certainty": "scripture",
-      "refs": ["Acts 10:44-48"]
+      "refs": ["Acts 10:44-48"],
+      "section": "story"
+    },
+    {
+      "text": "An angel told Cornelius in a vision to send to Joppa for Simon called Peter.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:3-8"],
+      "section": "story"
+    },
+    {
+      "text": "Cornelius had gathered his relatives and close friends to hear Peter, and he fell at Peter's feet when he arrived.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:24-26"],
+      "section": "family"
+    },
+    {
+      "text": "His messengers said he had a good reputation among the whole Jewish nation.",
+      "certainty": "scripture",
+      "refs": ["Acts 10:22"],
+      "section": "character"
+    },
+    {
+      "text": "Believers in Jerusalem took issue with Peter for eating with uncircumcised men, and Peter answered by telling the whole story.",
+      "certainty": "scripture",
+      "refs": ["Acts 11:1-18"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "At the council in Jerusalem, Peter pointed back to the day God gave the Holy Spirit to the Gentiles as he had to the Jewish believers.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:7-9"],
+      "section": "later"
+    },
+    {
+      "text": "Ellicott's Commentary calls the ninth hour, when Cornelius prayed, one of the Jewish hours of prayer, at the time of the evening sacrifice.",
+      "certainty": "consensus",
+      "sources": ["ellicott-acts-10"],
+      "section": "character"
+    },
+    {
+      "text": "A cohort called the Second Italian Cohort of Roman Citizens is recorded in Syria by an inscription of AD 157.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cohors-ii-italica"],
+      "section": "role"
+    },
+    {
+      "text": "Was Cornelius the first Gentile to become a Christian?",
+      "certainty": "debated",
+      "refs": ["Acts 8:26-39", "Acts 10:44-48"],
+      "sources": ["wikipedia-cornelius"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "Cornelius came first",
+          "text": "Many Christians count him the first Gentile convert, since Acts presents his household as the opening of the church to the nations.",
+          "sources": ["wikipedia-cornelius", "wikipedia-caesarea-maritima"]
+        },
+        {
+          "label": "The Ethiopian came first",
+          "text": "A competing tradition gives that place to the Ethiopian official whom Philip baptized in Acts 8.",
+          "sources": ["wikipedia-cornelius"]
+        }
+      ]
+    },
+    {
+      "text": "Was Cornelius a real man, and were God-fearers a real group?",
+      "certainty": "debated",
+      "sources": ["wikipedia-god-fearer"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A real class of people",
+          "text": "Many scholars count Cornelius a God-fearer, one of the Gentiles who kept some Jewish practices without fully converting. An inscription found at Aphrodisias in 1975 uses the word for such people.",
+          "sources": ["wikipedia-god-fearer"]
+        },
+        {
+          "label": "Figures of Luke's story",
+          "text": "A. Thomas Kraabel argued in 1981 that the God-fearers in Acts, Cornelius among them, are characters of the story rather than history.",
+          "sources": ["wikipedia-god-fearer"]
+        }
+      ]
+    },
+    {
+      "text": "Later traditions make Cornelius a bishop, either of Caesarea or of Scepsis in Mysia.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-cornelius", "wikipedia-caesarea-maritima"],
+      "section": "end"
+    },
+    {
+      "text": "Churches remember him on different days: 20 October in the Catholic and Episcopal calendars, and 13 September in the Orthodox calendar.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cornelius"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Acts 10:1-2", "Acts 10:44-48"],
-    "people": ["peter"],
-    "places": ["caesarea"]
+    "passages": ["Acts 10:1-8", "Acts 10:24-48", "Acts 11:1-18", "Acts 15:7-9"],
+    "people": ["peter", "philip-the-evangelist"],
+    "places": ["caesarea", "joppa", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Cornelius was a Roman army officer, a centurion, stationed at Caesarea on the coast of Judea. He was not a Jew, but he and his household worshipped Israel's God, prayed and gave to the poor. An angel told him to send for Peter, and while Peter was speaking in his house, the Holy Spirit came on everyone listening. Acts tells his story as the moment the church opened its doors to the Gentiles.[^wikipedia-cornelius]"
+      ],
+      "when-where": [
+        "Cornelius lived at Caesarea (Acts 10:1). Herod the Great built the city between about 22 and 10 BC and named it after the emperor Augustus. When Judea became a Roman province in AD 6, Caesarea became its capital, and Roman governors such as Pontius Pilate lived there.[^wikipedia-caesarea-maritima] Ellicott's Commentary describes it as a mixed city of Greeks, Jews and Romans, with a Roman garrison.[^ellicott-acts-10]",
+        "Acts does not give a year. It places his story after Saul's conversion and Peter's travels to Lydda and Joppa (Acts 9:32-43). His messengers walked to Joppa, down the coast, and reached it the next day at about the sixth hour, around noon (Acts 10:9)."
+      ],
+      "family": [
+        "Acts names no wife or children, but it says “He and all his household were devout and God-fearing” (Acts 10:2). When Peter came, Cornelius “had called together his relatives and close friends” to hear him (Acts 10:24). He also had servants and a devout soldier who served him (Acts 10:7).",
+        "His name was a Roman one. Ellicott's Commentary links it to the Cornelian clan, an old family of Rome.[^ellicott-acts-10]"
+      ],
+      "role": [
+        "He was “a centurion in what was called the Italian Regiment” (Acts 10:1). A centurion commanded about a hundred men.[^wikipedia-centurion] Ellicott's Commentary puts it as a sixth of a cohort, and notes that most troops in the province were drawn from the local region rather than from Italy.[^ellicott-acts-10]",
+        "A unit called the Second Italian Cohort of Roman Citizens was raised in Italy from Roman citizens. An inscription places it in Syria in AD 157, and Acts may refer to it. Josephus says most of the soldiers at Caesarea were Syrians, which leaves some question about when an Italian unit served there.[^wikipedia-cohors-ii-italica]"
+      ],
+      "story": [
+        "One afternoon at about the ninth hour, Cornelius had a vision of an angel who told him, “Your prayers and gifts to the poor have ascended as a memorial offering before God” (Acts 10:4). The angel told him to send to Joppa for Simon called Peter, and Cornelius sent two servants and a soldier (Acts 10:5-8).",
+        "The next day in Joppa, Peter saw a vision of a sheet full of animals and heard a voice say, “Do not call anything impure that God has made clean” (Acts 10:15). While he was puzzling over it, the men from Cornelius arrived (Acts 10:17).",
+        "Peter went to Caesarea. He told the household that a Jew was not supposed to visit a foreigner, “But God has shown me that I should not call any man impure or unclean” (Acts 10:28). He began to speak of Jesus, and while he was still speaking, “the Holy Spirit fell upon all who heard his message” (Acts 10:44). Peter's Jewish companions were astounded, and Peter had the household baptized (Acts 10:45-48).",
+        "Many Christians count Cornelius the first Gentile to become a Christian. A competing tradition gives that place to the Ethiopian official whom Philip baptized earlier (Acts 8:26-39).[^wikipedia-cornelius]"
+      ],
+      "words": [
+        "When Peter arrived, Cornelius told him about the angel. He was ready to listen. Then he said, “Now then, we are all here in the presence of God to listen to everything the Lord has instructed you to tell us” (Acts 10:33)."
+      ],
+      "character": [
+        "Acts paints Cornelius in warm colours. He and his household “were devout and God-fearing. He gave generously to the people and prayed to God regularly” (Acts 10:2). His messengers said he had “a good reputation among the whole Jewish nation” (Acts 10:22).",
+        "He prayed at the ninth hour, the time of the evening sacrifice in the temple, which Ellicott's Commentary reads as a sign that he had taken up Jewish ways of prayer.[^ellicott-acts-10] He was eager, too. He gathered his family and friends before Peter came, and when Peter arrived he fell at his feet. Peter helped him up and said, “I am only a man myself” (Acts 10:26)."
+      ],
+      "allies-rivals": [
+        "His great ally in the story is Peter, who came, ate with his household and stayed on for a few days at their request (Acts 10:48; 11:3).",
+        "Not everyone was pleased. When Peter returned to Jerusalem, “the circumcised believers took issue with him” for eating with uncircumcised men (Acts 11:2-3). Peter told them the whole story, and they praised God, saying that God had “granted even the Gentiles repentance unto life” (Acts 11:18)."
+      ],
+      "end": [
+        "Acts last mentions Cornelius when his household asked Peter to stay for a few days (Acts 10:48). It does not say how his life ended.",
+        "Later traditions make him a bishop. Some say he led the church at Caesarea, others that he became bishop of Scepsis in Mysia, in what is now Turkey.[^wikipedia-cornelius] The Apostolic Constitutions list a Cornelius among the early bishops of Caesarea, who may be the same man.[^wikipedia-caesarea-maritima]"
+      ],
+      "later": [
+        "Peter told the story again in Jerusalem, almost word for word (Acts 11:4-17). Years later, at the council in Jerusalem, he pointed back to it: God gave the Gentiles the Holy Spirit “just as He did to us” (Acts 15:8). James summed it up: “Simon has told us how God first visited the Gentiles” (Acts 15:14).",
+        "That council decided that Gentiles could follow Jesus without first being circumcised.[^wikipedia-cornelius]"
+      ],
+      "outside": [
+        "No record outside the Bible names Cornelius. Many scholars count him a God-fearer, one of the Gentiles in the Roman world who worshipped Israel's God and kept some Jewish practices without fully converting. A large inscription found at Aphrodisias, in Turkey, in 1975 uses a word for such people.[^wikipedia-god-fearer]",
+        "Not every scholar agrees. A. Thomas Kraabel argued in 1981 that the God-fearers of Acts, Cornelius among them, are characters in Luke's story rather than history. Since the Aphrodisias inscription was published in 1987, many studies assume such people did exist.[^wikipedia-god-fearer]"
+      ],
+      "art": [
+        "Painters have shown the angel coming to Cornelius. Gerbrand van den Eeckhout's painting of the scene hangs in the Walters Art Museum in Baltimore, and Zanobi Rosi painted the Vision of the Centurion Cornelius in the 17th century.[^wikipedia-cornelius]",
+        "Churches remember him on different days. The Catholic Church and the Episcopal Church in the United States keep 20 October, and the Orthodox Church keeps 13 September.[^wikipedia-cornelius]"
+      ],
+      "questions": [
+        "Why did God send an angel to Cornelius and a vision to Peter, instead of just one of them?",
+        "What did it cost Peter to walk into a Gentile soldier's house?",
+        "Was Cornelius the first Gentile Christian, or was the Ethiopian official?"
+      ]
+    },
+    "hover": {
+      "role": "Roman centurion at Caesarea",
+      "when-where": "Caesarea, Judea's Roman capital",
+      "story": "Spirit fell on his Gentile household"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "4 days",
+          "label": "from his vision to Peter's sermon",
+          "source": "bsb"
+        },
+        {
+          "value": "10 verses",
+          "label": "name him, all in Acts 10",
+          "source": "bsb"
+        }
+      ],
+      "role": [
+        {
+          "value": "AD 157",
+          "label": "an Italian cohort is recorded in Syria",
+          "source": "wikipedia-cohors-ii-italica"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "in-dispute",
+        "text": "Was Cornelius the first Gentile Christian? Many say yes, but a competing tradition gives the honour to the Ethiopian official Philip baptized on the desert road in Acts 8.[^wikipedia-cornelius]"
+      },
+      "character": {
+        "kind": "look-closer",
+        "text": "Cornelius fell at Peter's feet, the deepest bow of the East. Ellicott's Commentary notes that Peter would not take honour that belongs to God alone.[^ellicott-acts-10]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Some scholars once doubted that God-fearers existed at all. Then a large stone found at Aphrodisias in 1975 turned out to use the very word for them.[^wikipedia-god-fearer]"
+      }
+    }
+  }
 }
