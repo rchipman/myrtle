@@ -302,6 +302,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   const links = connected(e);
   const ideas = readIn(e);
   const portrait = getPortrait(e.portrait) ? e.portrait : undefined;
+  const likeness = getPortrait(portrait)?.likeness;
   const short = sheet.sections.find((s) => s.key === "short");
   const rest = sheet.sections.filter((s) => s.key !== "short");
   const spot = e.kind === "place" ? e.location : undefined;
@@ -570,6 +571,20 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                 {e.aliases.length > 0 && (
                   <p className="mt-2 font-sans text-sm text-ink-muted">
                     Also called {e.aliases.join(", ")}
+                  </p>
+                )}
+                {likeness && (
+                  <p className="mt-2 type-ui-caption text-ink-muted">
+                    {likeness.caption} (
+                    <a
+                      href={likeness.url}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="link-underline"
+                    >
+                      Wikimedia Commons
+                    </a>
+                    , {likeness.licence}). A sketch, not a photograph.
                   </p>
                 )}
               </div>

@@ -22,6 +22,7 @@ type Entry = {
   kind?: string;
   placeholder?: boolean;
   pose?: boolean;
+  likeness?: object;
 };
 type Manifest = {
   defaults: {
@@ -53,12 +54,13 @@ const lean = (f: number, c: number) =>
   c + Math.max(-LEAN, Math.min(LEAN, f - c));
 
 for (const p of manifest.portraits) {
-  // stand-ins, life stages and speaking poses are cropped while still in
+  // stand-ins, real faces, life stages and speaking poses are cropped while still in
   // review (SHOW_DRAFTS)
   if (
     p.review !== "approved" &&
     !p.placeholder &&
     !p.pose &&
+    !p.likeness &&
     !p.id.startsWith("stage-")
   )
     continue;

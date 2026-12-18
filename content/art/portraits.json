@@ -7004,6 +7004,405 @@
       "review": "pending",
       "pose": true,
       "notes": "Speaking pose of sketch-peter: same sketch, one hand raised (Rob, 2026-12-12). Candidate 2 of 2."
+    },
+    {
+      "id": "likeness-augustus",
+      "entity": "person:augustus",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-augustus-sketch-v1.jpg",
+      "accent": "#6B3F8C",
+      "accentName": "imperial purple",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a marble statue, the Augustus of Prima Porta, about AD 14-20 (Vatican Museums)",
+        "url": "https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta.jpg",
+        "licence": "CC BY-SA 4.0"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-tiberius",
+      "entity": "person:tiberius",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-tiberius-sketch-v1.jpg",
+      "accent": "#6B3F8C",
+      "accentName": "imperial purple",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a relief of Tiberius on the Ara Pacis, 13-9 BC (Rome)",
+        "url": "https://commons.wikimedia.org/wiki/File:8095_-_Roma_-_Ara_Pacis_-_Tiberio_-_Foto_Giovanni_Dall%27Orto_-_28-Mar-2008.jpg",
+        "licence": "CC BY 2.5"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-claudius",
+      "entity": "person:claudius",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-claudius-sketch-v1.jpg",
+      "accent": "#6B3F8C",
+      "accentName": "imperial purple",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a marble portrait made in his reign, AD 41-54 (Vatican Museums)",
+        "url": "https://commons.wikimedia.org/wiki/File:Claudius_crop.jpg",
+        "licence": "CC BY 2.5"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 2 of 2."
+    },
+    {
+      "id": "likeness-nero",
+      "entity": "person:nero",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-nero-sketch-v1.jpg",
+      "accent": "#6B3F8C",
+      "accentName": "imperial purple",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a marble head of Nero, about AD 55-60 (Glyptothek, Munich)",
+        "url": "https://commons.wikimedia.org/wiki/File:Nero_Glyptothek_Munich_321.jpg",
+        "licence": "public domain"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-vespasian",
+      "entity": "person:vespasian",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-vespasian-sketch-v1.jpg",
+      "accent": "#A63A2E",
+      "accentName": "Roman red",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a marble head of Vespasian, about AD 70 (Ny Carlsberg Glyptotek)",
+        "url": "https://commons.wikimedia.org/wiki/File:Vespasian,_from_Naples,_c._AD_70,_Ny_Carlsberg_Glyptotek,_Copenhagen_(13646730625).jpg",
+        "licence": "CC BY-SA 2.0"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-titus",
+      "entity": "person:titus-the-emperor",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-titus-sketch-v1.jpg",
+      "accent": "#A63A2E",
+      "accentName": "Roman red",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a marble head of Titus, about AD 79-81 (Ny Carlsberg Glyptotek)",
+        "url": "https://commons.wikimedia.org/wiki/File:Titus_Ny_Carlsberg_Glyptotek_IN3159.jpg",
+        "licence": "public domain"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-domitian",
+      "entity": "person:domitian",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-domitian-sketch-v1.jpg",
+      "accent": "#6B3F8C",
+      "accentName": "imperial purple",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a marble bust of Domitian, about AD 90 (Albani collection, Rome)",
+        "url": "https://commons.wikimedia.org/wiki/File:Domiziano_da_collezione_albani,_fine_del_I_sec._dc._02.JPG",
+        "licence": "CC BY 2.5"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-aretas",
+      "entity": "person:aretas",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-aretas-sketch-v1.jpg",
+      "accent": "#B66A50",
+      "accentName": "rose sandstone",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a bronze Nabataean coin of Aretas IV, 3 BC",
+        "url": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Aretas_IV_from_3_BC.jpg",
+        "licence": "CC BY-SA 3.0"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-seneca",
+      "entity": "person:seneca",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-seneca-sketch-v1.jpg",
+      "accent": "#7A7468",
+      "accentName": "warm grey",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after the Berlin double herm of Socrates and Seneca, a Roman copy of the first century AD (Altes Museum)",
+        "url": "https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg",
+        "licence": "CC BY-SA 3.0"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 2 of 2."
+    },
+    {
+      "id": "likeness-antiochus",
+      "entity": "person:antiochus-iv",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-antiochus-sketch-v1.jpg",
+      "accent": "#6B3F8C",
+      "accentName": "Seleucid purple",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a marble head of Antiochus IV, a Roman copy of a portrait made in his reign (Altes Museum, Berlin)",
+        "url": "https://commons.wikimedia.org/wiki/File:Antiochus_IV_Epiphanes_-_Altes_Museum_-_Berlin_-_Germany_2017.jpg",
+        "licence": "CC BY-SA 4.0"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-alexander",
+      "entity": "person:alexander-the-great",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-alexander-sketch-v1.jpg",
+      "accent": "#A63A2E",
+      "accentName": "battle red",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after the Alexander Mosaic from Pompeii, a Roman copy of a Greek painting of about 300 BC (Naples)",
+        "url": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
+        "licence": "public domain"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 2 of 2."
+    },
+    {
+      "id": "likeness-ptolemy",
+      "entity": "person:ptolemy-ii",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-ptolemy-sketch-v1.jpg",
+      "accent": "#3F5F8C",
+      "accentName": "Ptolemaic blue",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a bronze bust identified as Ptolemy II, from Herculaneum (Naples Archaeological Museum)",
+        "url": "https://commons.wikimedia.org/wiki/File:Ptolemy_II_MAN_Napoli_Inv5600.jpg",
+        "licence": "CC BY 2.5"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 2 of 2."
+    },
+    {
+      "id": "likeness-cleopatra",
+      "entity": "person:cleopatra",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-cleopatra-sketch-v1.jpg",
+      "accent": "#3F5F8C",
+      "accentName": "Ptolemaic blue",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a marble head identified as Cleopatra VII by her coins, 40-30 BC (Altes Museum, Berlin)",
+        "url": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+        "licence": "public domain"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-ramesses",
+      "entity": "person:ramesses-ii",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-ramesses-sketch-v1.jpg",
+      "accent": "#B88A2E",
+      "accentName": "Egyptian gold",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a granite bust of Ramesses II, about 1250 BC (British Museum); whether he was the pharaoh of the Exodus is debated",
+        "url": "https://commons.wikimedia.org/wiki/File:Ramses_II_British_Museum.jpg",
+        "licence": "CC BY-SA 3.0"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-taharqa",
+      "entity": "person:tirhakah",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-taharqa-sketch-v1.jpg",
+      "accent": "#4F7A52",
+      "accentName": "Nile green",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a granite statue of Taharqa, about 680 BC (Louvre)",
+        "url": "https://commons.wikimedia.org/wiki/File:Taharqa,_Louvre_Museum.jpg",
+        "licence": "public domain"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-constantine",
+      "entity": "person:constantine",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-constantine-sketch-v1.jpg",
+      "accent": "#6B3F8C",
+      "accentName": "imperial purple",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after the colossal marble head of Constantine, about AD 312 (Capitoline Museums, Rome)",
+        "url": "https://commons.wikimedia.org/wiki/File:Statua_di_Costantino_ai_musei_capitolini.jpg",
+        "licence": "CC BY-SA 4.0"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-erasmus",
+      "entity": "person:erasmus",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-erasmus-sketch-v1.jpg",
+      "accent": "#2E2E2E",
+      "accentName": "scholar's black",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after Hans Holbein the Younger, portrait of Erasmus, 1523, painted from life",
+        "url": "https://commons.wikimedia.org/wiki/File:Holbein-erasmus.jpg",
+        "licence": "public domain"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-luther",
+      "entity": "person:martin-luther",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-luther-sketch-v1.jpg",
+      "accent": "#8E3B2E",
+      "accentName": "Reformation red",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after Lucas Cranach the Elder, portrait of Martin Luther, 1528, painted from life (Veste Coburg)",
+        "url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+        "licence": "public domain"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
+    },
+    {
+      "id": "likeness-tischendorf",
+      "entity": "person:tischendorf",
+      "kind": "person",
+      "source": "docs/art/reference/likeness-tischendorf-sketch-v1.jpg",
+      "accent": "#7A5A3A",
+      "accentName": "manuscript brown",
+      "focus": [
+        0.5,
+        0.33
+      ],
+      "scale": 1.3,
+      "model": "flash",
+      "review": "pending",
+      "likeness": {
+        "caption": "Face after a photograph of Tischendorf, about 1870",
+        "url": "https://commons.wikimedia.org/wiki/File:Tischendorf_um_1870.jpg",
+        "licence": "public domain"
+      },
+      "notes": "A real face: drawn from a likeness made in the person's lifetime or a close copy (docs/plans/likenesses.md). Candidate 1 of 2."
     }
   ]
 }

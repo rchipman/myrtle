@@ -603,6 +603,19 @@ export const PortraitAsset = z.object({
   /** A stand-in medallion, not anyone's portrait (see PLACEHOLDER_KINDS). */
   placeholder: z.boolean().optional(),
   /**
+   * A real face (Rob, 2026-12-09): the sketch was drawn from a likeness made
+   * in the person's lifetime, or a close copy. The caption says which, as
+   * "Face after ..."; url is the source's Commons page, licence its licence
+   * (docs/plans/likenesses.md).
+   */
+  likeness: z
+    .object({
+      caption: z.string().min(10),
+      url: z.string().url(),
+      licence: z.string().min(3),
+    })
+    .optional(),
+  /**
    * A finished Pro painting taken off the site (Rob, 2026-12-09: one sketch
    * style; "take out the high fidelity hero images and medallions"). Kept
    * for the record; its image files are gone. Its id still works and gives its `sketch`, or

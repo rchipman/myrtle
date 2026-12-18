@@ -88,3 +88,23 @@ life.
    the portrait manifest (schema change), shown in the caption.
 3. Prompt each sketch with the likeness reference attached; Flash, batch.
 4. How we built this: one line on the rule.
+
+## Done 2026-12-18 (real-faces)
+
+Sources verified on Commons (each in content/art/portraits.json under
+`likeness`: caption, Commons page, licence) and 19 sketches made on Flash by
+Batch, one candidate of two picked by eye against its source: Augustus,
+Tiberius, Claudius, Nero, Vespasian, Titus, Domitian, Aretas IV, Seneca,
+Antiochus IV, Alexander, Ptolemy II, Cleopatra VII, Ramesses II, Taharqa,
+Constantine, Erasmus, Luther, Tischendorf.
+
+- Dropped: Herod Agrippa I (the Commons coin is too worn to read a face from).
+  Andrewes and Coverdale stay faceless: the portraits we found are later.
+  Tischendorf (photograph from life) took the nineteenth place.
+- Caption shows on the person's sheet ("Face after ... Wikimedia Commons,
+  licence. A sketch, not a photograph."). Only Aretas and Tirhakah (Taharqa)
+  have a sheet today; the other 17 portraits wait on a sheet for their
+  entity (Titus here is the emperor, id `titus-the-emperor`; the sheet
+  `titus` is Paul's companion).
+- The source photographs are in docs/art/reference/ locally and not
+  committed (art leaves git, DECISIONS 2026-12-15); the sketches are.

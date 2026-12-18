@@ -263,7 +263,7 @@ export function portraitShelf(p: PortraitAsset): PortraitShelf | undefined {
   if (p.model !== "flash") return undefined;
   if (p.pose) return "speaking";
   if (p.id.startsWith("stage-")) return "stages";
-  if (p.id.startsWith("sketch-")) return "named-sketches";
+  if (p.id.startsWith("sketch-") || p.likeness) return "named-sketches";
   if (!p.placeholder) return undefined;
   const kind = /^placeholder-(place|theme|canon|hub)-/.exec(p.id)?.[1];
   return (kind as PortraitShelf | undefined) ?? "people";
