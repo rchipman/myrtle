@@ -30,5 +30,92 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Neapolis, “new city,” was a Greek harbour town on the coast of Macedonia and the port for Philippi, which lay inland.[^cambridge-bible-acts-16][^biblehub-topical-neapolis] After his vision of a man of Macedonia, Paul sailed from Troas and landed here, his first step into Europe (Acts 16:9-11). The town is now Kavala, in northern Greece.[^cambridge-bible-acts-16][^wikipedia-kavala]"
+      ],
+      "today": [
+        "Kavala is a port city on the Bay of Kavala, facing the island of Thasos, and the capital of the Kavala regional unit in Greece. The 2021 census counted 66,376 people in the municipality.[^wikipedia-kavala]",
+        "The church of St Nicholas near the harbour was built in 1530 as a mosque for Ibrahim Pasha, vizier to Suleiman the Magnificent, and became a church in the 1920s. On its eastern side a mural shows Paul arriving at the port.[^wikipedia-st-nicholas-church-kavala] Local tradition places his landing here, though the Bible names no spot."
+      ],
+      "setting": [
+        "The town looked out across the water to the island of Thasos.[^wikipedia-kavala] Behind it a mountain ridge, which ISBE names Symbolum, cut the plain of Philippi off from the sea, and the road climbed over it to Philippi, some 10 Roman miles away.[^biblehub-topical-neapolis]",
+        "The Via Egnatia, the Roman road across Macedonia, ran through Neapolis and brought it trade.[^wikipedia-kavala] A traveller landing here could walk straight on to Philippi, as Paul did (Acts 16:12)."
+      ],
+      "rulers": [
+        "Settlers from Thasos founded the town in the late 600s BC, one of several Thasian colonies set up to work the gold and silver mines of the mainland, Mount Pangaion among them.[^wikipedia-kavala]",
+        "Neapolis sided with Athens. In 411 BC Spartan and Thasian forces besieged it, but it held firm, and Athens passed decrees honouring it in 410 and 407 BC.[^wikipedia-kavala] It came under Rome in 168 BC.[^wikipedia-kavala]"
+      ],
+      "history": [
+        "In 42 BC Brutus and Cassius, the killers of Julius Caesar, used Neapolis as their base, and their fleet lay in its harbour, before they lost the battle of Philippi to Antony and Octavian.[^wikipedia-kavala][^biblehub-topical-neapolis]",
+        "In Byzantine times the town took the name Christoupolis, “city of Christ”; the name first appears in a record of the early 800s. Ottoman forces took it in 1387 and held it until 1912.[^wikipedia-kavala] Muhammad Ali, who later ruled Egypt, grew up here; his family's house is now a museum.[^wikipedia-kavala]"
+      ],
+      "events": [
+        "At Troas, Paul saw a man of Macedonia in the night, “standing and pleading with him, ‘Come over to Macedonia and help us’” (Acts 16:9). The writer of Acts then says “we,” and tells the crossing in one line: “We sailed from Troas straight to Samothrace, and the following day on to Neapolis” (Acts 16:11).",
+        "Acts says nothing of the town itself. The party went on at once: “From there we went to the Roman colony of Philippi” (Acts 16:12). There Lydia heard Paul by the river and was baptized (Acts 16:13-15).",
+        "Paul probably came back this way. On a later journey he left Ephesus for Macedonia (Acts 20:1), and at the end of it “we sailed from Philippi, and five days later we rejoined them in Troas” (Acts 20:6). Smith and ISBE take it that he sailed from Neapolis, the port of Philippi.[^biblehub-topical-neapolis] The voyage out had taken two days; this one took five."
+      ],
+      "people": [
+        "Paul crossed with Silas, who had set out with him from Antioch, and Timothy, who joined them at Lystra (Acts 15:40; 16:1-3). The “we” of Acts 16:10-11 shows the writer was with them too; church tradition holds that this was Luke."
+      ],
+      "stood": [
+        "The town's goddess was Parthenos, “the maiden,” worshipped here from early times. A few decades after Neapolis began minting silver coins with a Gorgon's head, at the end of the 500s BC, a large Ionic temple of Thasian marble replaced her older shrine.[^wikipedia-kavala]",
+        "The arches of Kavala's great aqueduct were rebuilt in the 1500s under Ibrahim Pasha, along the line of an earlier water supply.[^wikipedia-kavala] They are much later than Paul."
+      ],
+      "archaeology": [
+        "Pieces of the Parthenos temple are shown in the Archaeological Museum of Kavala, along with a painted funeral banquet scene of the 300s BC.[^wikipedia-kavala] Byzantine inscriptions date a tower to 830 to 840 and record the general Vasilios Klaudon restoring the walls in 926. The remains of an early Byzantine church lie under an Ottoman mosque.[^wikipedia-kavala]"
+      ]
+    },
+    "hover": {
+      "today": "Kavala, northern Greece",
+      "events": "Paul lands in Europe"
+    },
+    "eras": {
+      "early-church": "Paul's first landing in Europe",
+      "after-the-bible": "Byzantine Christoupolis; now Kavala"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~10 Roman mi",
+          "label": "road to Philippi, per ISBE",
+          "source": "biblehub-topical-neapolis"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "late 600s BC",
+          "label": "founded from Thasos",
+          "source": "wikipedia-kavala"
+        }
+      ],
+      "history": [
+        {
+          "value": "42 BC",
+          "label": "base for Brutus and Cassius",
+          "source": "wikipedia-kavala"
+        }
+      ],
+      "today": [
+        {
+          "value": "66,376",
+          "label": "people in the municipality, 2021",
+          "source": "wikipedia-kavala"
+        }
+      ]
+    },
+    "callouts": {
+      "setting": {
+        "kind": "in-dispute",
+        "text": "Most writers place Neapolis at Kavala, and the Cambridge commentary says it is generally identified there. ISBE notes that some have put the old town at Eski Kavalla instead, with its people later moving east to the medieval Christopolis.[^cambridge-bible-acts-16][^biblehub-topical-neapolis]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "The town that welcomed the first Christian missionary to Europe was later renamed Christoupolis, “city of Christ.”[^wikipedia-kavala]"
+      }
+    }
+  }
 }

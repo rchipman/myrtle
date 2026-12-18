@@ -45,5 +45,94 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Mount Gilboa is a ridge of hills on the eastern side of the Jezreel Valley in northern Israel, looking north over the Harod Valley.[^wikipedia-mount-gilboa] It is remembered for one terrible day. Saul camped here against the Philistines, and on its slopes he and three of his sons died (1 Samuel 28:4; 31:1-6). David's lament for them begins its curse with “O mountains of Gilboa” (2 Samuel 1:21)."
+      ],
+      "today": [
+        "The ridge lies in Israel's Northern District, and its Arabic names are Jabal Jalbūʿ and Jabal Fuqqāʿa.[^wikipedia-mount-gilboa] Two religious kibbutzim, Ma'ale Gilboa and Meirav, sit on the mountain.[^wikipedia-mount-gilboa]",
+        "Much of it is nature reserve. The Gilboa iris reserve was declared in 1970, and an Eastern Gilboa reserve followed in 2005. The Gilboa iris flowers from late February to late March.[^wikipedia-mount-gilboa]"
+      ],
+      "setting": [
+        "Gilboa runs north out of the hill country of Samaria and then bends to the northwest, so that from above it has the shape of a boomerang. It divides the Jezreel Valley from the valleys of Beit She'an and Ein Harod.[^wikipedia-mount-gilboa] Its highest point is 496 m.[^wikipedia-mount-gilboa] The upper slopes are rough and bare, while the lower western slopes are greener.[^biblehub-topical-gilboa]",
+        "Across the valley to the north stood Shunem, on the slope of the hill now called Little Hermon, with Endor on that hill's far side.[^cambridge-bible-1-samuel-28] Beth-shan lay to the northeast, where the valley drops toward the Jordan.[^biblehub-topical-gilboa][^cambridge-bible-1-samuel-31]",
+        "No one is sure what the name means. Smith's and Easton's dictionaries take it as “bubbling” or “boiling spring”; Wikipedia says the meaning is unknown and may come from an older, non-Semitic word in which “gil” meant mountain.[^biblehub-topical-gilboa][^wikipedia-mount-gilboa]"
+      ],
+      "history": [
+        "Long after Saul, the valley at the mountain's foot saw other armies. A small battle between the Crusaders and Saladin was fought there in 1183. In 1260 the Mamluks of Egypt beat the Mongols at Ain Jalut, below the mountain, and halted the Mongol advance west.[^wikipedia-mount-gilboa]",
+        "The spring of Ain Jalut, now called Ma'ayan Harod, rises on the northwest corner of the ridge. It is the largest of the springs on Gilboa's northern slopes.[^wikipedia-maayan-harod] In the 1920s Yehoshua Hankin bought the land around it, and pioneers founded Kibbutz Ein Harod nearby.[^wikipedia-maayan-harod]"
+      ],
+      "events": [
+        "The Philistines gathered their army and camped at Shunem, “while Saul gathered all Israel and camped at Gilboa” (1 Samuel 28:4). Afraid, Saul went by night in disguise to a medium at Endor (1 Samuel 28:7-8). The Cambridge commentary works out that he had to cross the shoulder of the hill where the Philistines lay, a trip of at least ten or twelve miles.[^cambridge-bible-1-samuel-28] There he heard that he and his sons would die the next day (1 Samuel 28:19).",
+        "“Now the Philistines fought against Israel, and the men of Israel fled before them, and many fell slain on Mount Gilboa” (1 Samuel 31:1). The Cambridge commentary thinks the battle began in the plain, and that the Israelites were driven back to their camp and up the heights.[^cambridge-bible-1-samuel-31] Jonathan, Abinadab and Malchishua were killed. Saul, badly wounded by archers, asked his armor-bearer to kill him; when the man refused, Saul fell on his own sword (1 Samuel 31:2-5).",
+        "The next day the Philistines found the bodies on the mountain. They cut off Saul's head, put his armor in the temple of the Ashtoreths, and hung his body on the wall of Beth-shan (1 Samuel 31:8-10). The men of Jabesh-gilead walked all night to take the bodies down, burned them at Jabesh, buried the bones under a tamarisk, and fasted seven days (1 Samuel 31:11-13). Years later David moved the bones of Saul and Jonathan to the tomb of Saul's father Kish (2 Samuel 21:12-14).",
+        "When the news reached David, he sang a lament: “How the mighty have fallen!” (2 Samuel 1:19). In it he turns on the mountain itself: “O mountains of Gilboa, may you have no dew or rain, no fields yielding offerings of grain. For there the shield of the mighty was defiled, the shield of Saul, no longer anointed with oil” (2 Samuel 1:21).",
+        "The Bible names Gilboa in eight verses, every one about Saul's death (1 Samuel 28:4; 31:1, 8; 2 Samuel 1:6, 21; 21:12; 1 Chronicles 10:1, 8)."
+      ],
+      "people": [
+        "Saul, Israel's first king, died here with three sons and his armor-bearer (1 Samuel 31:6). Jonathan, David's close friend, was among the sons. Chronicles gives its own verdict: Saul died for his unfaithfulness, because he did not keep the word of the LORD and consulted a medium (1 Chronicles 10:13).",
+        "The men of Jabesh-gilead had good reason to be loyal. Early in his reign Saul had rescued their town from the Ammonites (1 Samuel 11:1-11). The Cambridge commentary reckons their night march to Beth-shan at not much under twenty miles each way.[^cambridge-bible-1-samuel-31]"
+      ]
+    },
+    "hover": {
+      "today": "Ridge and reserves, northern Israel",
+      "events": "Saul and his sons die in battle"
+    },
+    "eras": {
+      "kingdom": "Saul and three sons fall here",
+      "after-the-bible": "Ain Jalut, 1260; now nature reserves"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "496 m",
+          "label": "highest point",
+          "source": "wikipedia-mount-gilboa"
+        }
+      ],
+      "events": [
+        {
+          "value": "3",
+          "label": "sons of Saul killed with him",
+          "source": "wikipedia-saul"
+        },
+        {
+          "value": "~20 miles",
+          "label": "night march from Jabesh to Beth-shan",
+          "source": "cambridge-bible-1-samuel-31"
+        }
+      ],
+      "history": [
+        {
+          "value": "1260",
+          "label": "Battle of Ain Jalut",
+          "source": "wikipedia-mount-gilboa"
+        }
+      ],
+      "today": [
+        {
+          "value": "728 ha",
+          "label": "Gilboa iris reserve, declared 1970",
+          "source": "wikipedia-mount-gilboa"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "How did Saul die? In 1 Samuel 31 he falls on his own sword. In 2 Samuel 1 an Amalekite tells David he found Saul leaning on his spear and killed him at his request. Josephus joined the two accounts. Others, among them the Cambridge commentary and Bill Arnold, think the Amalekite made it up to win a reward.[^wikipedia-saul][^cambridge-bible-2-samuel-1]"
+      },
+      "history": {
+        "kind": "in-dispute",
+        "text": "Did Gideon choose his three hundred men at this spring (Judges 7:4-7)? Gideon camped “beside the spring of Harod” (Judges 7:1), and Ma'ayan Harod is sometimes called Gideon's Fountain. But Wikipedia notes that no proposed site for the spring is agreed, and recent research rejects them all.[^wikipedia-maayan-harod]"
+      },
+      "setting": {
+        "kind": "did-you-know",
+        "text": "The spring below Gilboa has carried the Arabic name Ain Jalut, “Spring of Goliath,” since the 1100s, though Goliath fell far to the south, in the Valley of Elah (1 Samuel 17:2, 49-50).[^wikipedia-maayan-harod]"
+      }
+    }
+  }
 }

@@ -58,5 +58,70 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Mount Paran is named only in two old poems, where God comes out of the southern desert to meet his people. Moses sings, “He shone forth from Mount Paran” (Deut 33:2), and Habakkuk, “the Holy One from Mount Paran” (Habakkuk 3:3). It takes its name from the Wilderness of Paran, where Israel camped after leaving Sinai (Numbers 10:12). Which height it was, no one can say for sure; the Cambridge commentary thinks the poem means the hills of the region as a whole, not one peak.[^cambridge-bible-deuteronomy-33]"
+      ],
+      "today": [
+        "Where Paran lay is debated.[^wikipedia-desert-of-paran] One candidate is the oasis of Wadi Feiran in southern Sinai, Egypt, which the geographer Ptolemy called Paran. The wadi runs about 130 km from the mountains around St Catherine's Monastery down to the Gulf of Suez.[^wikipedia-wadi-feiran] Others look east of the Gulf of Aqaba, or, in Islamic tradition, to the hills near Mecca.[^wikipedia-desert-of-paran]"
+      ],
+      "setting": [
+        "Easton's dictionary describes the Wilderness of Paran as the northeastern part of the Sinai peninsula, between the Arabah on the east and the wilderness of Shur on the west, three days' march from Sinai.[^biblehub-topical-paran] ISBE matches it with the high limestone plateau of et-Tih, which runs from southwest of the Dead Sea toward Sinai on the west side of the Arabah.[^biblehub-topical-paran]",
+        "The Cambridge commentary calls Paran a high region between Kadesh and Sinai, and reads Sinai, Paran and Edom together as the scene where God showed himself, coming from the south.[^cambridge-bible-habakkuk-3]"
+      ],
+      "history": [
+        "The wider wilderness turns up across the Old Testament. The eastern kings reached “as far as El-paran, which is near the desert” (Genesis 14:6). Ishmael grew up in the Wilderness of Paran, and his mother found him a wife from Egypt (Genesis 21:20-21).",
+        "Israel camped there on the way from Sinai (Numbers 10:12; 12:16), and Moses sent the twelve spies out from Paran. They came back to him “in the Wilderness of Paran at Kadesh” (Numbers 13:3, 26). Later David went down to the Wilderness of Paran after Samuel died (1 Samuel 25:1), and Hadad the Edomite passed through Paran on his flight to Egypt (1 Kings 11:18)."
+      ],
+      "events": [
+        "Moses' blessing on the tribes opens with God coming to them like the sunrise: “The LORD came from Sinai and dawned upon us from Seir; He shone forth from Mount Paran and came with myriads of holy ones, with flaming fire at His right hand” (Deut 33:2). The Cambridge commentary notes that the verb can also mean “flashed.”[^cambridge-bible-deuteronomy-33]",
+        "Centuries later Habakkuk's prayer uses the same picture: “God came from Teman, and the Holy One from Mount Paran. Selah His glory covered the heavens, and His praise filled the earth” (Habakkuk 3:3). Teman was a district of Edom.[^cambridge-bible-habakkuk-3] The song of Deborah has the same thought: “O LORD, when You went out from Seir, when You marched from the land of Edom, the earth trembled” (Judges 5:4)."
+      ],
+      "people": [
+        "Moses spoke the blessing that names Mount Paran (Deut 33:1-2), and the prophet Habakkuk sang of it in his prayer (Habakkuk 3:1-3). In the wider wilderness lived Ishmael and his mother Hagar (Genesis 21:20-21); David and Hadad the Edomite also passed through it (1 Samuel 25:1; 1 Kings 11:18)."
+      ],
+      "archaeology": [
+        "No dig has found a mountain called Paran. The archaeologist Uzi Avner argued in 2021 that Paran was the mountain country of southern Sinai, pointing to inscriptions from the Nabataean period that use the name.[^wikipedia-desert-of-paran]"
+      ]
+    },
+    "hover": {
+      "today": "Debated; perhaps southern Sinai",
+      "events": "God shines forth from Paran"
+    },
+    "eras": {
+      "patriarchs": "Ishmael grows up in Paran's desert",
+      "exodus": "Israel camps in Paran's wilderness",
+      "kingdom": "David goes down to Paran",
+      "divided-kingdom": "Habakkuk sings of God from Paran"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "3 days",
+          "label": "march from Sinai, per Easton",
+          "source": "biblehub-topical-paran"
+        }
+      ],
+      "today": [
+        {
+          "value": "~130 km",
+          "label": "length of Wadi Feiran",
+          "source": "wikipedia-wadi-feiran"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where was Mount Paran? ISBE gives two guesses: Jebel Maqrah, about 29 miles south of Kadesh, or the higher range west of the Gulf of Aqaba.[^biblehub-topical-paran] Ptolemy put Paran at Wadi Feiran in Sinai.[^wikipedia-wadi-feiran] Eusebius, in the 300s AD, put a town of Paran three days east of Aila, near modern Aqaba, and some Islamic writers placed the Paran hills near Mecca.[^wikipedia-desert-of-paran]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "The “myriads of holy ones” in Deut 33:2 come from a small change to the Hebrew, which as written reads like a place name, Meribath-kadesh. The Cambridge commentary calls the change a probable guess, and says the reading helped shape the later Jewish belief that angels were present when God gave the Law.[^cambridge-bible-deuteronomy-33]"
+      }
+    }
+  }
 }

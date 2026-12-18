@@ -40,5 +40,100 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Mount Nebo is a ridge in the hills of Moab, in what is now Jordan, part of the range the Bible calls Abarim.[^wikipedia-mount-nebo] God told Moses to climb it and look across the Jordan at the land of Canaan, which he would see but not enter (Deut 32:49-52). Moses went up “to the top of Pisgah, which faces Jericho,” saw the whole land, and died there in Moab (Deut 34:1-5)."
+      ],
+      "today": [
+        "The peak shown to visitors, Siyagha, lies in Jordan's Madaba Governorate.[^wikipedia-mount-nebo] On top stands a Franciscan church built as a shelter over the ruins of a Byzantine one. Work on it began in December 2007, and it reopened on 15 October 2016.[^wikipedia-mount-nebo]",
+        "Pope John Paul II came on 20 March 2000 and planted an olive tree beside the chapel as a sign of peace, and Pope Benedict XVI visited in 2009.[^wikipedia-mount-nebo] Outside, a bronze serpent sculpture by the Italian artist Gian Paolo Fantoni recalls the serpent Moses lifted up in the wilderness (Numbers 21:4-9) and the words of Jesus in John 3:14.[^wikipedia-mount-nebo]"
+      ],
+      "setting": [
+        "The ridge has two main peaks: Siyagha, about 710 m high, and el-Mukhayyat to the southeast, about 790 m.[^wikipedia-mount-nebo] Easton's dictionary puts it about 5 miles southwest of Heshbon, near the north end of the Dead Sea.[^biblehub-topical-nebo] From the top, Jericho can usually be seen across the Jordan valley, and on a very clear day Jerusalem.[^wikipedia-mount-nebo]",
+        "The Cambridge commentary describes Pisgah as a headland running west off the Moabite plateau and ending in the promontory of Ras Siaghah. From there the Jordan valley lies open from at least En-gedi northward, and in fine weather Mount Hermon has been seen over Gilead. Dan itself is out of sight, and the hills of Judah hide the Mediterranean, so it reads “as far as the Western Sea” (Deut 34:2) as a natural way of naming the land's far edge.[^cambridge-bible-deuteronomy-34]"
+      ],
+      "rulers": [
+        "Below the mountain lay a town also called Nebo. It was one of the Moabite towns that the tribe of Reuben asked for and rebuilt (Numbers 32:3, 38). Its site is thought to be Khirbet al-Mukhayyat, about 3.5 km from the summit.[^wikipedia-mount-nebo]",
+        "Around 840 BC, King Mesha of Moab set up a stone at Dibon boasting that his god Chemosh told him to take Nebo from Israel. He says he attacked by night, fought from dawn until noon, killed its people and carried off the vessels of the LORD.[^wikipedia-mesha-stele] Isaiah and Jeremiah later name Nebo among the towns of Moab (Isaiah 15:2; Jeremiah 48:1)."
+      ],
+      "history": [
+        "Christians built a church on Siyagha in the second half of the 300s AD to remember Moses' death. It was enlarged in the late 400s and rebuilt in AD 597.[^wikipedia-mount-nebo] The first mention of it comes from a pilgrim woman, Egeria, who made her pilgrimage around AD 394.[^wikipedia-mount-nebo]",
+        "A later Jewish tradition in 2 Maccabees 2:4-7 tells that the prophet Jeremiah hid the tabernacle and the ark of the covenant in a cave on this mountain.[^wikipedia-mount-nebo] The Bible itself says nothing of this."
+      ],
+      "events": [
+        "Israel's long march brought them “to the valley in Moab where the top of Pisgah overlooks the wasteland” (Numbers 21:20), and they camped “in the mountains of Abarim facing Nebo” (Numbers 33:47). Moses begged to cross the Jordan, but the LORD said no. “Go to the top of Pisgah and look to the west and north and south and east. See the land with your own eyes, for you will not cross this Jordan” (Deut 3:25-27).",
+        "The reason goes back to Meribah-kadesh, where Moses and Aaron did not treat God as holy before the people (Deut 32:50-52). So Moses climbed Nebo, and the LORD showed him the land from Gilead to Dan, from Naphtali down to the Negev and Zoar (Deut 34:1-3). “I have let you see it with your own eyes, but you will not cross into it” (Deut 34:4).",
+        "“So Moses the servant of the LORD died there in the land of Moab, as the LORD had said” (Deut 34:5). God buried him in a valley facing Beth-peor, “and no one to this day knows the location of his grave” (Deut 34:6). He was 120 years old, his eyes still strong, and Israel mourned him for thirty days in the plains of Moab (Deut 34:7-8)."
+      ],
+      "people": [
+        "Nebo is Moses' mountain. His brother Aaron had died on another mountain, Mount Hor (Deut 32:50). After Moses died, Joshua son of Nun was “filled with the spirit of wisdom because Moses had laid his hands on him” and led Israel on (Deut 34:9).",
+        "Jude's letter, in the New Testament, recalls that the archangel Michael “disputed with the devil over the body of Moses” (Jude 1:9)."
+      ],
+      "stood": [
+        "The Byzantine church on Siyagha followed a basilica plan, with chapels and a monastery around it. Six tombs cut in the rock lie beneath its mosaic floor.[^wikipedia-mount-nebo]",
+        "Pieces of mosaic from several periods are on show in the modern church. The oldest is a panel with a braided cross. Others show a peacock and a humped ox, and one inscription names a donor, Caesarion, in the time of two priests, Alexios and Theophilos.[^wikipedia-mount-nebo]"
+      ],
+      "archaeology": [
+        "Franciscan scholars began digging in 1933, when Sylvester Saller found the church and monastery on the summit. He worked there until 1938, and Bellarmino Bagatti joined him in 1935. The mosaics were then covered with soil to keep them safe.[^wikipedia-mount-nebo]",
+        "In 1963 Virgilio Corbo began restoring the floors. The work stopped in the 1967 war, started again in 1976, turned up a new mosaic in the baptistery, and was finished by 1984. Michele Piccirillo, who led much of the later project, died in October 2008 and is buried at the site.[^wikipedia-mount-nebo]"
+      ]
+    },
+    "hover": {
+      "today": "Siyagha, Madaba Governorate, Jordan",
+      "events": "Moses sees the land and dies"
+    },
+    "eras": {
+      "exodus": "Moses sees the land, dies in Moab",
+      "divided-kingdom": "Mesha of Moab takes the town of Nebo",
+      "after-the-bible": "Byzantine church; Franciscans today"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~710 m",
+          "label": "height of Siyagha peak",
+          "source": "wikipedia-mount-nebo"
+        },
+        {
+          "value": "~5 miles",
+          "label": "southwest of Heshbon, per Easton",
+          "source": "biblehub-topical-nebo"
+        }
+      ],
+      "history": [
+        {
+          "value": "AD 597",
+          "label": "church rebuilt",
+          "source": "wikipedia-mount-nebo"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "~840 BC",
+          "label": "Mesha's stone set up",
+          "source": "wikipedia-mesha-stele"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1933",
+          "label": "first Franciscan dig",
+          "source": "wikipedia-mount-nebo"
+        }
+      ]
+    },
+    "callouts": {
+      "setting": {
+        "kind": "in-dispute",
+        "text": "Which peak is Nebo, and which is Pisgah? The Bible joins them: Moses climbed “to Mount Nebo, to the top of Pisgah” (Deut 34:1). Smith reports the view that Jebel Nebbah is Nebo and Siaghah is Pisgah; ISBE gives Nebo to the flat ridge and calls Siaghah its summit.[^biblehub-topical-nebo] The Cambridge commentary takes them as two names for one height.[^cambridge-bible-deuteronomy-34]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Deuteronomy says no one knows where Moses was buried (Deut 34:6). Even so, a shrine called Maqam El-Nabi Musa, west of the Jordan about 11 km south of Jericho, has long been honoured by tradition as his tomb.[^wikipedia-mount-nebo]"
+      }
+    }
+  }
 }

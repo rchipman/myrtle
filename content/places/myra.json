@@ -28,5 +28,90 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Myra was a city of Lycia, on the south coast of what is now Turkey.[^wikipedia-myra] Paul came here as a prisoner on his way to Rome. At Myra the centurion in charge of him found an Alexandrian ship bound for Italy and put his prisoners aboard (Acts 27:5-6). That ship was later wrecked off Malta (Acts 27:41; 28:1). Centuries later Myra's bishop was Saint Nicholas, the man behind Santa Claus.[^wikipedia-myra][^wikipedia-st-nicholas-church-demre]"
+      ],
+      "today": [
+        "The ruins lie at the town of Demre, in Antalya Province, Turkey.[^wikipedia-myra] Much of the Lycian and Roman city is buried under river silt.[^wikipedia-myra] The church of St Nicholas in Demre is on UNESCO's tentative list for World Heritage, and Orthodox services are sometimes held there on his feast day, 6 December.[^wikipedia-st-nicholas-church-demre]"
+      ],
+      "setting": [
+        "Myra stood on the river Myros, now the Demre Çayı, in a plain between the Massikytos mountains and the sea.[^wikipedia-myra] Easton's dictionary and ISBE put it about 2½ miles from the coast, and ISBE adds that it sat on a hill where two valleys open out.[^biblehub-topical-myra]",
+        "Its harbour was Andriake, which has since silted up too.[^wikipedia-myra] ISBE says Myra was at first less important than its neighbour Patara, but later grew into a busy port for ships from Egypt and Cyprus.[^biblehub-topical-myra]"
+      ],
+      "rulers": [
+        "The city was probably founded by the Lycians and had taken on Greek ways by the 200s BC.[^wikipedia-myra] It belonged to the Lycian League, which lasted from 168 BC to AD 43. The geographer Strabo counted Myra among the League's largest towns, and it was one of six cities with three votes in the League's council.[^wikipedia-myra]",
+        "Under Rome, Lycia became a province of its own in 325 with Myra as its capital.[^wikipedia-myra] Abbasid troops besieged and sacked Myra in 809, and Seljuk Turks overran it in the reign of the emperor Alexius I Comnenus (1081 to 1118).[^wikipedia-myra]"
+      ],
+      "history": [
+        "In the early Roman Empire, Myra may have had about 5,000 people.[^wikipedia-myra] The Acts of Paul, a writing from outside the Bible, probably shows that a church was here in the 100s AD.[^wikipedia-myra]",
+        "Nicholas was bishop of Myra in the early 300s.[^wikipedia-myra][^wikipedia-st-nicholas-church-demre] In 1087 sailors from Bari, in Italy, took his bones from his tomb and carried them home.[^wikipedia-myra] Myra's last Greek Christians left in 1923, in the population exchange between Greece and Turkey.[^wikipedia-myra]"
+      ],
+      "events": [
+        "Paul sailed as a prisoner, handed over with others to “a centurion named Julius, who belonged to the Imperial Regiment” (Acts 27:1). Their first ship came from Adramyttium and was bound for ports along the coast of Asia (Acts 27:2). With the winds against them, they kept to the lee of Cyprus, then “sailed across the open sea off the coast of Cilicia and Pamphylia,” and “came to Myra in Lycia” (Acts 27:4-5).",
+        "“There the centurion found an Alexandrian ship sailing for Italy and put us on board” (Acts 27:6). It carried grain, which the crew later threw into the sea (Acts 27:38), and 276 people were on board (Acts 27:37). From Myra they sailed slowly for many days to Cnidus, then on to Crete (Acts 27:7-8), and the storm that followed ended on the shore of Malta (Acts 28:1)."
+      ],
+      "people": [
+        "With Paul on this voyage were the centurion Julius and Aristarchus, a Macedonian from Thessalonica (Acts 27:1-2). The “we” of the story shows that the writer of Acts was on board too.",
+        "Nicholas, bishop of Myra in the early 300s, is the city's best-known bishop. His church and tomb drew pilgrims for centuries, and the stories told of him later grew into the figure of Santa Claus.[^wikipedia-st-nicholas-church-demre]"
+      ],
+      "stood": [
+        "Lycian tombs carved into the cliff faces form two cemeteries, one above the river and one facing the sea. The best known is the Lion's Tomb, also called the Painted Tomb, about 1.5 km up the river from the theatre.[^wikipedia-myra] The Roman theatre was wrecked in an earthquake in 141 and rebuilt; ISBE notes that its decoration is unusually well kept.[^wikipedia-myra][^biblehub-topical-myra]",
+        "At the harbour of Andriake stands a granary built under the emperor Hadrian (AD 117 to 138), with seven rooms, about 56 m by 32 m.[^wikipedia-myra] The first church of St Nicholas was built in the 500s, and most of the present building dates from the 700s on.[^wikipedia-myra]"
+      ],
+      "archaeology": [
+        "When the explorer Charles Fellows saw the rock tombs in 1840, they still showed traces of red, yellow and blue paint.[^wikipedia-myra] Excavations at the church of St Nicholas began in 1988 under S. Yıldız Ötüken of Hacettepe University. They found chapels with frescoes of the saint's life and a broken sarcophagus thought to be his first tomb.[^wikipedia-st-nicholas-church-demre]",
+        "Digging at Andriake began in 2009, and Hadrian's granary is now the Museum of Lycian Civilizations. A great heap of murex shells nearby shows that purple dye was made there.[^wikipedia-myra] In February 2021 a team from Akdeniz University led by Nevzat Çevik announced dozens of terracotta figures about 2,200 years old.[^wikipedia-myra]"
+      ]
+    },
+    "hover": {
+      "today": "Demre, Antalya Province, Turkey",
+      "events": "Paul changes to a grain ship"
+    },
+    "eras": {
+      "early-church": "Paul boards a ship bound for Italy",
+      "after-the-bible": "Saint Nicholas's city; now Demre"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~2½ miles",
+          "label": "from the coast, per Easton",
+          "source": "biblehub-topical-myra"
+        }
+      ],
+      "history": [
+        {
+          "value": "~5,000",
+          "label": "people in early Roman times",
+          "source": "wikipedia-myra"
+        },
+        {
+          "value": "1087",
+          "label": "Nicholas's bones taken to Bari",
+          "source": "wikipedia-myra"
+        }
+      ],
+      "stood": [
+        {
+          "value": "56 × 32 m",
+          "label": "Hadrian's granary at Andriake",
+          "source": "wikipedia-myra"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Why was a ship from Alexandria at Myra? The Cambridge commentary says Myra was “certainly out of the way” for ships from Africa to Italy, and guesses that the same westerly winds that slowed Paul had pushed this ship across to the Asian coast.[^cambridge-bible-acts-27] ISBE, though, describes Myra as a regular port for ships from Egypt.[^biblehub-topical-myra]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "Pliny the Elder wrote of a spring of Apollo at Myra where fish gave oracles. They were called up by three notes on a pipe.[^wikipedia-myra]"
+      }
+    }
+  }
 }

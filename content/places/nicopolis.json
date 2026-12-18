@@ -34,5 +34,89 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Nicopolis, “city of victory,” was a Roman city on the west coast of Greece, built by Octavian, the future emperor Augustus, after he beat Antony and Cleopatra at Actium.[^wikipedia-nicopolis] Writing to Titus on Crete, Paul asked him to come to Nicopolis, where he planned to spend the winter (Titus 3:12). Most scholars think he meant this city, though not all agree.[^cambridge-bible-titus-3]"
+      ],
+      "today": [
+        "The ruins, known locally as Palaea Preveza, “Old Preveza,” lie about 5 km north of the town of Preveza in Epirus, Greece. The Archaeological Museum of Nikopolis stands nearby.[^wikipedia-nicopolis]"
+      ],
+      "setting": [
+        "The city filled the narrow neck of land between the Ambracian Gulf, now the Gulf of Arta, and the Ionian Sea, on the southern tip of Epirus. Actium lay just across the mouth of the gulf.[^wikipedia-nicopolis] ISBE says Octavian camped on this spot the night before the battle.[^biblehub-topical-nicopolis]",
+        "The Cambridge commentary points to its good harbour and its nearness to the churches of Achaia as reasons Paul might choose it for a winter.[^cambridge-bible-titus-3]"
+      ],
+      "rulers": [
+        "Octavian founded the city in 29 BC, two years after his sea victory at Actium in 31 BC. From 27 BC it was the capital of southern Epirus, and people from Ambracia, Kassopaia, Acarnania and western Aetolia were moved in to fill it.[^wikipedia-nicopolis]",
+        "It was a free city bound to Rome by treaty, though its exact status is debated. Around AD 110 Trajan made Epirus a province run from Nicopolis, and under Diocletian, in 293, it became the capital of Epirus Vetus.[^wikipedia-nicopolis]"
+      ],
+      "history": [
+        "Herod the Great contributed to the new city. Germanicus marked his second consulship here in AD 18, and in AD 66 Nero won the chariot race at its games.[^wikipedia-nicopolis] When Domitian drove philosophers out of Rome around 94, Epictetus settled at Nicopolis and opened a school; the historian Arrian studied there.[^wikipedia-nicopolis]",
+        "The city's first known bishop, Isidoros, attended the Council of Sardica in 343. Vandals captured Nicopolis in 474, and afterwards its people numbered about a sixth of what they had been. Justinian repaired the walls around 555. After 787 the bishop's seat moved to Naupactus, and in the Middle Ages Preveza took the city's place.[^wikipedia-nicopolis]"
+      ],
+      "events": [
+        "Near the end of the letter to Titus, Paul writes: “As soon as I send Artemas or Tychicus to you, make every effort to come to me at Nicopolis, because I have decided to winter there” (Titus 3:12). Paul had left Titus on Crete to set things in order and appoint elders (Titus 1:5).",
+        "The Bible does not say whether Paul reached Nicopolis or whether Titus came. The Cambridge commentary reads the plan as a sign that Paul was free, between a first and a second imprisonment.[^cambridge-bible-titus-3] ISBE suggests he was arrested here and taken to Rome, but calls this only probable.[^biblehub-topical-nicopolis] Later, 2 Timothy says “Titus to Dalmatia” (2 Timothy 4:10)."
+      ],
+      "people": [
+        "Titus is the one Paul hoped to see here. Artemas and Tychicus were to relieve him on Crete (Titus 3:12). Paul also asked Titus to help Zenas the lawyer and Apollos on their way (Titus 3:13).",
+        "Epictetus, a former slave and one of the best-known Stoic teachers, taught at Nicopolis from about 94 and died there around 135.[^wikipedia-nicopolis] His sayings survive in the notes of his pupil Arrian.[^wikipedia-epictetus]"
+      ],
+      "stood": [
+        "On a hill north of the city Octavian raised a monument to Apollo, decorated with the rams of the warships he had captured. He also founded the Actian Games, held every four years in Apollo's honour.[^wikipedia-nicopolis]",
+        "Within about five years of the founding the city had its walls, theatre, stadium, gymnasium and odeion. The theatre had 77 rows of seats, and the stadium probably held at least 10,000 people.[^wikipedia-nicopolis] An aqueduct about 50 km long brought water from the Louros River; recent research dates it to Hadrian's reign.[^wikipedia-nicopolis]"
+      ],
+      "archaeology": [
+        "French troops looted graves and ruins here in 1798. John Papadimitriou dug briefly in 1940.[^wikipedia-nicopolis] Visitors today see long stretches of the walls, the theatre and odeion, baths, a nymphaeum, a Roman villa with mosaics, and six churches built from about 460, among them a five-aisled cathedral enlarged under Bishop Alcison around 500.[^wikipedia-nicopolis]"
+      ]
+    },
+    "hover": {
+      "today": "Ruins north of Preveza, Greece",
+      "events": "Paul plans to winter here"
+    },
+    "eras": {
+      "early-church": "Paul plans a winter here",
+      "after-the-bible": "Epictetus teaches; ruins by Preveza"
+    },
+    "stats": {
+      "rulers": [
+        {
+          "value": "29 BC",
+          "label": "founded by Octavian",
+          "source": "wikipedia-nicopolis"
+        }
+      ],
+      "stood": [
+        {
+          "value": "77",
+          "label": "rows of seats in the theatre",
+          "source": "wikipedia-nicopolis"
+        },
+        {
+          "value": "~50 km",
+          "label": "length of the aqueduct",
+          "source": "wikipedia-nicopolis"
+        }
+      ],
+      "today": [
+        {
+          "value": "~5 km",
+          "label": "north of Preveza",
+          "source": "wikipedia-nicopolis"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Several towns were called Nicopolis. The Cambridge commentary and older Bible dictionaries favour this one in Epirus; Greek commentators preferred one in Thrace, and a late note at the end of some manuscripts says “Nicopolis in Macedonia,” which the commentary says has no authority.[^cambridge-bible-titus-3][^biblehub-topical-nicopolis] Some scholars doubt Paul wrote Titus at all.[^wikipedia-epistle-to-titus]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "The city was a war memorial. Octavian decked his victory monument with the rams of Antony's and Cleopatra's captured ships.[^wikipedia-nicopolis]"
+      }
+    }
+  }
 }

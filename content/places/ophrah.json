@@ -36,5 +36,73 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Ophrah was the home town of Gideon, in the land of the tribe of Manasseh. Here the angel of the LORD found him threshing wheat in a winepress, and here he built an altar he called The LORD Is Peace (Judges 6:11, 24). No one knows for sure where it was.[^cambridge-bible-judges-6]"
+      ],
+      "today": [
+        "The site has not been found. The map pin is a best guess at Afula in the Jezreel Valley, the candidate that the OpenBible atlas ranks highest of seven.[^openbible-geocoding] Afula was once widely taken to be Gideon's Ophrah, but most scholars now doubt it.[^wikipedia-afula]"
+      ],
+      "setting": [
+        "The Bible calls it “Ophrah of the Abiezrites,” after Gideon's clan, to set it apart from another Ophrah in Benjamin (Judges 6:24; Joshua 18:23).[^cambridge-bible-judges-6] The Cambridge commentary thinks it lay south of the great plain of Jezreel, not far from Shechem.[^cambridge-bible-judges-6]",
+        "Two clues pull in different directions. The Midianites camped in the Valley of Jezreel when Gideon rallied his men (Judges 6:33-34), which suggests a town near the valley. Abimelech went from Shechem to Ophrah to kill his brothers (Judges 9:1, 5), which suggests one near Shechem.[^biblehub-topical-ophrah]"
+      ],
+      "rulers": [
+        "In Gideon's day Israel had no king. The Midianites held the land for seven years, and people hid in caves and strongholds in the hills (Judges 6:1-2). After his victory the Israelites asked Gideon to rule them, but he said, “I will not rule over you, nor will my son. The LORD shall rule over you” (Judges 8:22-23).",
+        "His son Abimelech did not hold back. He made himself king at Shechem and reigned three years (Judges 9:6, 22)."
+      ],
+      "events": [
+        "“The angel of the LORD came and sat down under the oak in Ophrah that belonged to Joash the Abiezrite, where his son Gideon was threshing wheat in a winepress to hide it from the Midianites” (Judges 6:11). A winepress was a trough cut into rock, out of sight, where only a little grain could be beaten at a time.[^cambridge-bible-judges-6]",
+        "Gideon brought out a young goat and bread, and fire sprang from the rock and burned them up (Judges 6:19-21). He built an altar there and called it The LORD Is Peace; “To this day it stands in Ophrah of the Abiezrites” (Judges 6:24).",
+        "That night Gideon and ten servants tore down his father's altar to Baal and cut down the Asherah pole beside it, working in the dark because he feared his family and the men of the town (Judges 6:25-27). The townsmen demanded his death, but Joash answered, “If Baal is a god, let him contend for himself” (Judges 6:30-31), and Gideon was called Jerubbaal (Judges 6:32).",
+        "After the war Gideon made an ephod from the captured gold and placed it in Ophrah, “his hometown. But soon all Israel prostituted themselves by worshiping it there, and it became a snare to Gideon and his household” (Judges 8:27). He was buried in his father's tomb there (Judges 8:32). Then Abimelech came to Ophrah “and on one stone murdered his seventy brothers”; only Jotham, the youngest, escaped by hiding (Judges 9:5)."
+      ],
+      "people": [
+        "Gideon son of Joash, of the clan of Abiezer in Manasseh, called his clan “the weakest in Manasseh” and himself “the youngest in my father's house” (Judges 6:15). His father Joash stood up for him against the town (Judges 6:31).",
+        "Gideon had seventy sons, and a concubine in Shechem bore him Abimelech (Judges 8:30-31). Jotham, the son who survived, later told the men of Shechem the fable of the trees (Judges 9:7-15)."
+      ],
+      "stood": [
+        "The Bible names several landmarks: the oak where the angel sat, the rock of the offering, Gideon's altar, his father's altar to Baal with its Asherah pole, and a new altar on “the top of this stronghold” (Judges 6:11, 20, 24-26). Later came Gideon's ephod and the family tomb (Judges 8:27, 32).",
+        "The ephod was made from 1,700 shekels of gold earrings, besides other plunder (Judges 8:26)."
+      ],
+      "archaeology": [
+        "Nothing has been dug up that can be tied to Gideon's town. At Afula, the leading candidate, a 2012 dig found Iron Age I pottery, the period of the judges, though building in the 1950s had largely destroyed the layers.[^wikipedia-afula]"
+      ]
+    },
+    "hover": {
+      "today": "Site unknown; perhaps near Afula",
+      "events": "Gideon is called; Baal's altar falls"
+    },
+    "eras": {
+      "conquest-judges": "Gideon's call and his altar",
+      "after-the-bible": "Site lost; Afula a leading guess"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "7",
+          "label": "candidate sites, per OpenBible",
+          "source": "openbible-geocoding"
+        },
+        {
+          "value": "~6 miles",
+          "label": "Fer'ata, west of Nablus",
+          "source": "biblehub-topical-ophrah"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where was Ophrah? Proposals include Afula in the Jezreel Valley, et-Taiyibeh, and Fer'ata, about 6 miles west of Nablus, which Conder put forward from a Samaritan chronicle. ISBE thought Fer'ata too far south and said no identification was quite satisfactory.[^biblehub-topical-ophrah][^openbible-geocoding][^wikipedia-afula]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Gideon threshed in a winepress because an open threshing floor would have shown the Midianite raiders where the grain was.[^cambridge-bible-judges-6]"
+      }
+    }
+  }
 }

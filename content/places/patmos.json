@@ -39,5 +39,94 @@
     "confidence": "certain",
     "sources": ["wikipedia-patmos"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Patmos is a small, rocky Greek island in the Aegean Sea, one of the northernmost of the Dodecanese, off the west coast of Turkey.[^wikipedia-patmos] John says he was there “because of the word of God and my testimony about Jesus” when he saw the visions he wrote down as the book of Revelation (Rev 1:9)."
+      ],
+      "today": [
+        "Patmos has belonged to Greece since 1948. In 2021 it had 3,283 people. Chora is the main town and Skala is the only commercial port.[^wikipedia-patmos] Chora is about 4 km from Skala.[^wikipedia-cave-of-the-apocalypse]",
+        "In 1999 UNESCO listed Chora, the Monastery of Saint John and the Cave of the Apocalypse together as a World Heritage Site. Summer visitors and pilgrims keep the island going.[^wikipedia-patmos]"
+      ],
+      "setting": [
+        "The island covers about 34 km², and its highest point, Profitis Ilias, rises 269 m.[^wikipedia-patmos] The Cambridge commentary places it among the Sporades, the southeastern group of Aegean islands.[^cambridge-bible-revelation-1]",
+        "John was told to write what he saw and send it to seven churches on the mainland across the sea: Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia and Laodicea (Rev 1:11)."
+      ],
+      "rulers": [
+        "An old story says the island was first called Letois, after the goddess Artemis. In the 200s BC its settlement became a walled acropolis with towers.[^wikipedia-patmos]",
+        "In 1088 the Byzantine emperor Alexios I Komnenos gave the island to the monk Christodoulos. Under the Ottomans it was held for a time by Venice (1659 to 1669) and by Russia (1770 to 1774). Italy took it in 1912, Germany in 1943, and in 1948 it joined Greece with the rest of the Dodecanese.[^wikipedia-patmos]"
+      ],
+      "history": [
+        "Raids by Muslim fleets from the 600s to the 800s largely ended Christian life on the island for a time.[^wikipedia-patmos] It revived with the monastery Christodoulos founded in 1088, which he fortified against pirates and Seljuk Turks.[^wikipedia-monastery-of-saint-john-the-theologian]",
+        "Newcomers arrived from Constantinople after it fell in 1453, and later from Crete.[^wikipedia-patmos]"
+      ],
+      "events": [
+        "“I, John, your brother and partner in the tribulation and kingdom and perseverance that are in Jesus, was on the island of Patmos because of the word of God and my testimony about Jesus” (Rev 1:9). “On the Lord’s day I was in the Spirit,” he goes on, and he heard behind him a loud voice like a trumpet (Rev 1:10).",
+        "John does not say he was a prisoner, but early tradition holds that the Roman authorities banished him there, in a time of persecution under the emperor Domitian late in the first century.[^wikipedia-john-of-patmos] Revelation is commonly dated to about 95 AD.[^wikipedia-book-of-revelation] The Cambridge commentary reads his words as meaning he was there because he was a Christian, not to preach.[^cambridge-bible-revelation-1]"
+      ],
+      "people": [
+        "The writer calls himself simply John. Christian tradition took him to be John the apostle, son of Zebedee. Others doubted it early on, including Dionysius of Alexandria and Eusebius, who saw how different its Greek and thought are from the Gospel of John. Many scholars today think the author was another John, a Christian prophet.[^wikipedia-john-of-patmos]",
+        "A tradition shown in the cave names John's disciple Prochorus as his scribe.[^wikipedia-cave-of-the-apocalypse] The monk Christodoulos, who founded the monastery, is the island's other great figure.[^wikipedia-monastery-of-saint-john-the-theologian]"
+      ],
+      "stood": [
+        "From the 200s BC the island's settlement was a walled hilltop with towers.[^wikipedia-patmos] The Cave of the Apocalypse, about halfway up the hill between Skala and Chora, is where tradition says he saw his visions. Visitors are shown a ledge for the scroll, Prochorus's lectern, and a threefold crack in the rock through which, the story goes, John heard God's voice.[^wikipedia-cave-of-the-apocalypse]",
+        "Above it the Monastery of Saint John looks like a fortress. Its church and refectory are from the 1000s, and its library holds at least 330 manuscripts, 82 of them of the New Testament.[^wikipedia-monastery-of-saint-john-the-theologian]"
+      ]
+    },
+    "hover": {
+      "today": "Dodecanese island, Greece",
+      "events": "John sees the visions of Revelation"
+    },
+    "eras": {
+      "early-church": "John's visions of Revelation",
+      "after-the-bible": "Monastery of St John, founded 1088"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~34 km²",
+          "label": "area of the island",
+          "source": "wikipedia-patmos"
+        },
+        {
+          "value": "269 m",
+          "label": "highest point, Profitis Ilias",
+          "source": "wikipedia-patmos"
+        }
+      ],
+      "today": [
+        {
+          "value": "3,283",
+          "label": "people in 2021",
+          "source": "wikipedia-patmos"
+        }
+      ],
+      "events": [
+        {
+          "value": "~95 AD",
+          "label": "common date for Revelation",
+          "source": "wikipedia-book-of-revelation"
+        }
+      ],
+      "stood": [
+        {
+          "value": "330+",
+          "label": "manuscripts in the monastery library",
+          "source": "wikipedia-monastery-of-saint-john-the-theologian"
+        }
+      ]
+    },
+    "callouts": {
+      "people": {
+        "kind": "in-dispute",
+        "text": "Which John? Tradition says the apostle, but the book never claims it, and scholars have argued the point since early times. Many now think he was a different John, perhaps the “John the Elder” whom the early writer Papias mentions.[^wikipedia-john-of-patmos]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Victorinus, a bishop who suffered in Diocletian's persecution, wrote that John was sent to work in the mines. Patmos has no real mines, so the Cambridge commentary thinks that, if true, it meant the stone quarries.[^cambridge-bible-revelation-1]"
+      }
+    }
+  }
 }

@@ -20,7 +20,9 @@
     }
   ],
   "tags": {
-    "passages": ["Acts 13:6-12"]
+    "passages": ["Acts 13:4-13"],
+    "people": ["paul", "barnabas", "john-mark"],
+    "places": ["salamis", "cyprus", "seleucia", "perga"]
   },
   "location": {
     "lat": 34.755667,
@@ -28,5 +30,98 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Paphos lies on the southwest coast of Cyprus. In Paul's day the city was Nea Paphos, a harbour town that served as the island's Roman capital.[^wikipedia-nea-paphos] Barnabas and Saul crossed the island to reach it on their first journey, and there the proconsul Sergius Paulus believed after the sorcerer Elymas was struck blind (Acts 13:6-12)."
+      ],
+      "today": [
+        "Paphos is now a coastal city and the seat of Paphos District, about 50 km west of Limassol, with 37,297 people in the 2021 count. Tourism drives its economy, and in 2017 it was a European Capital of Culture.[^wikipedia-paphos]",
+        "The ancient town lies in the harbour quarter of Kato Paphos. It has been a UNESCO World Heritage Site since 1980, together with the Tombs of the Kings and Old Paphos at Kouklia.[^wikipedia-nea-paphos]"
+      ],
+      "setting": [
+        "There were two towns called Paphos. Old Paphos, or Palaepaphos, sat on a hill at what is now Kouklia, home to the chief shrine of Aphrodite in the ancient world. New Paphos grew up about 12 km to the northwest, beside a natural harbour.[^wikipedia-paphos]",
+        "Salamis, at the eastern end of Cyprus, was the nearest port for anyone sailing from Seleucia.[^cambridge-bible-acts-13] So Barnabas and Saul landed there and then went “through the whole island as far as Paphos” (Acts 13:4-6), from one end of Cyprus to the other."
+      ],
+      "rulers": [
+        "Nicocles, the last king of Old Paphos, founded the new town in the late 300s BC as a deep-water port. Under the Ptolemies of Egypt it became a shipbuilding centre, and in the 100s BC it took over from Salamis as the island's capital.[^wikipedia-nea-paphos]",
+        "Rome took Cyprus in 58 BC and set it up as a province in 22 BC, and Paphos stayed the capital.[^wikipedia-nea-paphos] Augustus first kept the island under his own control and then handed it to the Senate, whose provinces were ruled by a proconsul. Luke calls Sergius Paulus by exactly that title, and the Cambridge commentary counts this as one more sign of his accuracy.[^cambridge-bible-acts-13]"
+      ],
+      "history": [
+        "The historian Cassius Dio says Augustus restored the town and renamed it Augusta, a name that turns up on inscriptions but never replaced the old one. The emperor Vespasian rebuilt the shrine of Aphrodite after an earthquake, and its worship carried on until 391 AD, when Theodosius I banned pagan cults.[^wikipedia-paphos]",
+        "After a run of earthquakes in the 300s AD the capital went back to Salamis, and Paphos was rebuilt as the seat of a bishop.[^wikipedia-nea-paphos] It faded further once Nicosia rose. The harbour fort, first Byzantine, was rebuilt by the Lusignan kings in the 1200s, and the castle called Saranta Kolones fell in the earthquake of 1222.[^wikipedia-paphos]"
+      ],
+      "events": [
+        "At Paphos the missionaries met “a Jewish sorcerer and false prophet named Bar-Jesus, an attendant of the proconsul, Sergius Paulus” (Acts 13:6-7). The proconsul sent for Barnabas and Saul because he wanted to hear the word of God, but Elymas opposed them and tried to turn him from the faith (Acts 13:7-8).",
+        "“Then Saul, who was also called Paul, filled with the Holy Spirit, looked directly at Elymas” and told him that the hand of the Lord was against him and he would be blind for a time. At once mist and darkness came over him, and he groped about for someone to lead him by the hand (Acts 13:9-11).",
+        "“When the proconsul saw what had happened, he believed, for he was astonished at the teaching about the Lord” (Acts 13:12). From Paphos, Paul and his companions set sail for Perga (Acts 13:13). From this point on Luke calls him Paul, not Saul.[^cambridge-bible-acts-13]"
+      ],
+      "people": [
+        "Sergius Paulus was the Roman governor, “a man of intelligence” (Acts 13:7). Some scholars link him with men of the same name on inscriptions, among them a family of senators from Pisidian Antioch, but none of these links is certain.[^wikipedia-sergius-paulus]",
+        "Bar-Jesus was his Jewish name. Elymas, the Cambridge commentary suggests, was a self-chosen title from an Arabic word for a wise man.[^cambridge-bible-acts-13] Barnabas himself was “a Levite from Cyprus” (Acts 4:36), and John Mark travelled with the two as their helper (Acts 13:5)."
+      ],
+      "stood": [
+        "When Paul came, Paphos already had a theatre from the end of the 300s BC and a large market square, about 150 by 160 m at its widest, one of the biggest of its age in the eastern Mediterranean. Outside the town lay the rock-cut graves now called the Tombs of the Kings.[^wikipedia-nea-paphos]",
+        "Most of what visitors see today came later: a small concert theatre of the 100s AD for about 1,200 people, the great houses of Dionysos and Theseus from the 200s AD with their floor mosaics, and the church of Panagia Limeniotissa from the early 400s.[^wikipedia-nea-paphos] A stone column known as St Paul's Pillar is shown as the place where Paul was tied and whipped, but that is a local tradition and Acts says nothing of it.[^wikipedia-paphos]"
+      ],
+      "archaeology": [
+        "A Polish team led by Kazimierz Michałowski began digging at Nea Paphos in June 1965. The mosaic of the House of Aion came to light in 1983, and the University of Sydney has worked on the theatre since 1995.[^wikipedia-nea-paphos] The mosaics found across the site date from the 200s to the 400s AD.[^wikipedia-paphos]"
+      ]
+    },
+    "hover": {
+      "today": "Kato Paphos, Cyprus",
+      "events": "A proconsul believes; Elymas blinded"
+    },
+    "eras": {
+      "early-church": "Sergius Paulus believes",
+      "after-the-bible": "Bishopric; capital moves to Salamis"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "~12 km",
+          "label": "Old Paphos to New Paphos",
+          "source": "wikipedia-paphos"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "22 BC",
+          "label": "Roman province of Cyprus set up",
+          "source": "wikipedia-nea-paphos"
+        }
+      ],
+      "stood": [
+        {
+          "value": "150 × 160 m",
+          "label": "the market square at its largest",
+          "source": "wikipedia-nea-paphos"
+        },
+        {
+          "value": "~1,200",
+          "label": "seats in the Odeon",
+          "source": "wikipedia-nea-paphos"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1965",
+          "label": "Polish excavations begin",
+          "source": "wikipedia-nea-paphos"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Why does Saul become Paul here? In the 300s Jerome guessed that he took the name of his convert, Sergius Paulus.[^wikipedia-sergius-paulus] The Cambridge commentary thinks that unlike him, and notes that Jews often used a second name among Gentiles. It suggests he may have liked the Latin paullus, “little,” as one who called himself the least of the apostles.[^cambridge-bible-acts-13]"
+      },
+      "setting": {
+        "kind": "did-you-know",
+        "text": "The Greek writers Strabo and Pausanias tell a story that Paphos was founded by Agapenor, a hero of the Trojan War, after a storm blew his fleet from Arcadia onto Cyprus.[^wikipedia-paphos]"
+      }
+    }
+  }
 }
