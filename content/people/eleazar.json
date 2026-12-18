@@ -17,22 +17,64 @@
     {
       "text": "Eleazar became high priest when Aaron died on Mount Hor.",
       "certainty": "scripture",
-      "refs": ["Num 20:25-28"]
+      "refs": ["Num 20:25-28"],
+      "section": "role"
     },
     {
       "text": "Eleazar and Joshua distributed the land to the tribes.",
       "certainty": "scripture",
-      "refs": ["Josh 14:1", "Josh 19:51"]
+      "refs": ["Josh 14:1", "Josh 19:51"],
+      "section": "story"
     },
     {
       "text": "Eleazar died and was buried at Gibeah, the town of his son Phinehas.",
       "certainty": "scripture",
-      "refs": ["Josh 24:33"]
+      "refs": ["Josh 24:33"],
+      "section": "end"
     },
     {
       "text": "Jewish tradition says Eleazar and Phinehas added the last verses of the book of Joshua.",
       "certainty": "tradition",
-      "sources": ["wikipedia-eleazar", "wikipedia-joshua-24"]
+      "sources": ["wikipedia-eleazar", "wikipedia-joshua-24"],
+      "section": "later"
+    },
+    {
+      "text": "Numbers places Aaron's death, and Eleazar's taking of his garments, on Mount Hor; Deuteronomy says Aaron died at Moserah, where Eleazar succeeded him.",
+      "certainty": "debated",
+      "refs": ["Num 20:25-28", "Num 33:38", "Deut 10:6"],
+      "sources": ["wikipedia-aaron"],
+      "section": "role",
+      "positions": [
+        {
+          "label": "One event, two places",
+          "text": "The rabbis explained that Aaron died on Mount Hor, and that Israel then fell back seven stations to Moserah and mourned him there.",
+          "sources": ["wikipedia-aaron"]
+        },
+        {
+          "label": "Two accounts",
+          "text": "Others note that Numbers 33 lists seven stages between Moseroth and Mount Hor, so the two books name different places for the same handover.",
+          "sources": ["wikipedia-aaron"]
+        }
+      ]
+    },
+    {
+      "text": "Where was Eleazar buried? Joshua 24:33 says at Gibeah, his son Phinehas's town in the hill country of Ephraim, but the site is not known for certain.",
+      "certainty": "debated",
+      "refs": ["Josh 24:33"],
+      "sources": ["wikipedia-eleazar"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "Awarta",
+          "text": "Jewish, Samaritan, Christian and Arab traditions place his tomb at Awarta, southeast of Nablus, where a shrine to Eleazar and Phinehas has been recorded since the late 1800s.",
+          "sources": ["wikipedia-eleazar"]
+        },
+        {
+          "label": "Elsewhere",
+          "text": "Another suggestion places the tomb at Jibia, north of Jerusalem, and no ancient tomb can be proven to be his. Some Muslims link the Awarta shrine to the prophet Uzeir instead.",
+          "sources": ["wikipedia-eleazar"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -40,5 +82,92 @@
     "people": ["phinehas", "joshua", "moses"],
     "places": ["shiloh"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Eleazar was the third son of Aaron, Moses' brother. When his two older brothers died for offering “unauthorized fire,” he and his brother Ithamar carried on the priesthood. On Mount Hor, Moses took Aaron's priestly garments and put them on Eleazar, and he became Israel's high priest. He served beside Moses and then beside Joshua, and with Joshua he divided the land of Canaan among the tribes by lot.[^wikipedia-eleazar]",
+        "He is not the same man as the other Eleazars in the Bible, such as Abinadab's son who guarded the ark or Dodo's son, one of David's mighty men."
+      ],
+      "when-where": [
+        "Eleazar's life runs through the exodus and the wilderness years into the first years in Canaan. He was made a priest with his father at Sinai (Exodus 28:1), became high priest at Mount Hor “in the fortieth year after the Israelites had come out of the land of Egypt” (Numbers 33:38), and lived on into Joshua's day.",
+        "The Bible gives no date for these events. The story's apparent setting is the late Bronze Age, around the 13th century BC, and many historians think the books were written down centuries later.[^wikipedia-joshua][^wikipedia-israelite-conquest-of-canaan] He took part in the census on “the plains of Moab by the Jordan, across from Jericho” (Numbers 26:3), and in the land he cast lots “at Shiloh before the LORD” (Joshua 19:51)."
+      ],
+      "family": [
+        "Eleazar's parents were Aaron and Elisheba, “the daughter of Amminadab and sister of Nahshon” (Exodus 6:23), so his mother came from Judah's leading family. His brothers were Nadab, Abihu and Ithamar, and Moses was his uncle.[^wikipedia-eleazar]",
+        "He married “one of the daughters of Putiel, and she bore him Phinehas” (Exodus 6:25). Phinehas succeeded him. The line went on through Abishua (1 Chronicles 6:4) to Zadok, David's and Solomon's priest, and to Ezra the scribe (Ezra 7:5).",
+        "Several other men share the name, which means “God has helped.”[^wikipedia-eleazar] Eleazar son of Abinadab was set apart “to guard the ark of the LORD” at Kiriath-jearim (1 Samuel 7:1). Eleazar son of Dodo fought until “his hand grew weary and stuck to his sword” (2 Samuel 23:10). An Eleazar son of Phinehas helped weigh the temple treasure in Ezra's day (Ezra 8:33), and Matthew names an Eleazar among Joseph's ancestors (Matthew 1:15). This sheet is about Aaron's son."
+      ],
+      "role": [
+        "While Aaron lived, Eleazar was “the chief of the leaders of the Levites” and oversaw “those responsible for the duties of the sanctuary” (Numbers 3:32). He had charge of “the oil for the light, the fragrant incense, the daily grain offering, and the anointing oil,” and oversight of “the entire tabernacle and everything in it” (Numbers 4:16).",
+        "As high priest he asked the LORD's will for Israel's leader. Joshua was to “stand before Eleazar the priest, who will seek counsel for him before the LORD by the judgment of the Urim” (Numbers 27:21). He stood beside Moses, and then Joshua, at every turn. He helped count the people and heard the daughters of Zelophehad. He took orders about Reuben and Gad, and he was named to give out the land (Numbers 26:63; 27:2; 32:28; 34:17)."
+      ],
+      "story": [
+        "Soon after the priests were ordained, fire from the LORD consumed Nadab and Abihu, Eleazar's older brothers, for offering fire “contrary to His command” (Leviticus 10:1-2). Moses told Aaron, Eleazar and Ithamar not to tear their garments or let their hair hang loose in mourning (Leviticus 10:6). Later that day Moses was angry with Eleazar and Ithamar for burning a sin offering they should have eaten. Aaron answered for them, and Moses “was satisfied” (Leviticus 10:16-20).",
+        "After Korah's rebellion, Eleazar gathered the censers of the men who had died and had them hammered into a covering for the altar, “a reminder to the Israelites that no outsider who is not a descendant of Aaron should approach to offer incense before the LORD” (Numbers 16:39-40). He also oversaw the burning of the red heifer, whose ashes made the water for cleansing (Numbers 19:3-4).[^wikipedia-red-heifer]",
+        "Near the end of the wilderness years, the LORD told Moses to take Aaron and Eleazar up Mount Hor. “After Moses had removed Aaron’s garments and put them on his son Eleazar, Aaron died there on top of the mountain. Then Moses and Eleazar came down from the mountain” (Numbers 20:28).",
+        "On the plains of Moab, Moses had Joshua “stand before Eleazar the priest and the whole congregation” and laid hands on him (Numbers 27:22-23). After the war with Midian, Eleazar and Moses received the gold the commanders gave and brought it “into the Tent of Meeting as a memorial” (Numbers 31:54).",
+        "In Canaan, Eleazar, Joshua and the heads of the tribes gave out the land “by lot to the tribes of Israel at Shiloh before the LORD” (Joshua 19:51)."
+      ],
+      "words": [
+        "Eleazar has one speech of his own. After the war with Midian he told the soldiers how to cleanse what they had taken: “everything that can withstand the fire—must be put through the fire, and it will be clean. But it must still be purified with the water of purification” (Numbers 31:23). He began by naming his authority: “This is the statute of the law which the LORD has commanded Moses” (Numbers 31:21)."
+      ],
+      "character": [
+        "Eleazar is a quiet figure. He seldom speaks, and he almost always appears in a pair, with Moses or with Joshua. His work is careful and faithful: keeping the holy things, carrying out the cleansing rites, and seeking God's word for the leader.",
+        "He came to the priesthood through loss. He saw his older brothers die at the altar and his father die on the mountain, and he took up the work each time. His son Phinehas, by contrast, is best remembered for one fierce deed (Numbers 25:7-11)."
+      ],
+      "allies-rivals": [
+        "His closest partners were Moses and then Joshua, whom he helped commission and with whom he divided the land (Numbers 27:22; Joshua 14:1). His brother Ithamar served beside him (Numbers 3:4).",
+        "His priesthood was challenged by Korah, a Levite who claimed the right to offer incense. The covering Eleazar made for the altar from the rebels' censers was meant as a lasting answer (Numbers 16:40).[^wikipedia-korah]"
+      ],
+      "end": [
+        "The book of Joshua ends with three burials: Joshua, Joseph's bones, and Eleazar (Joshua 24:29-33). “Eleazar son of Aaron also died, and they buried him at Gibeah, which had been given to his son Phinehas in the hill country of Ephraim” (Joshua 24:33). His age is not given.",
+        "Jewish, Samaritan, Christian and Arab traditions place his tomb at the village of Awarta, southeast of Nablus, in a shrine recorded since the late 1800s. Another suggestion puts it at Jibia, north of Jerusalem, and no ancient tomb can be proven to be his.[^wikipedia-eleazar]"
+      ],
+      "later": [
+        "Jewish tradition says Eleazar and Phinehas wrote the last verses of the book of Joshua.[^wikipedia-eleazar][^wikipedia-joshua-24]",
+        "The high priesthood stayed with Eleazar's family until Eli, a descendant of Ithamar. It came back to Eleazar's line in Zadok, after Solomon removed Abiathar.[^wikipedia-eleazar] When David organized the priests, “there were sixteen heads of families from the descendants of Eleazar and eight from the descendants of Ithamar” (1 Chronicles 24:4)."
+      ],
+      "outside": [
+        "No record outside the Bible names Eleazar from his own time. The Samaritans kept high priests who traced their line from Aaron through Eleazar and Phinehas until 1624, when that line ended.[^wikipedia-samaritan-high-priest]",
+        "The shrine at Awarta is honored as the tomb of Eleazar and Phinehas, though some Muslims attribute it to the prophet Uzeir, usually identified with Ezra.[^wikipedia-eleazar]"
+      ],
+      "art": [
+        "Eleazar is remembered more in church calendars than in paintings. The Orthodox and Catholic churches keep his day as a saint on September 2. The Armenian Church honors him on July 30 as one of the Holy Forefathers.[^wikipedia-eleazar]"
+      ],
+      "questions": [
+        "What might it have been like for Eleazar to put on his father's garments on Mount Hor?",
+        "Why does the Bible so often name Eleazar beside Moses or Joshua rather than alone?",
+        "What does the altar covering made from the rebels' censers teach?"
+      ]
+    },
+    "hover": {
+      "role": "Aaron's son, second high priest",
+      "when-where": "Sinai to Shiloh, Joshua's day",
+      "story": "Took Aaron's garments on Mount Hor"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "2nd",
+          "label": "high priest of Israel, after his father Aaron",
+          "source": "wikipedia-eleazar"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "There are several Eleazars in the Bible. Aaron's son is the high priest; others include Abinadab's son who guarded the ark and Dodo's son, one of David's mighty men.[^wikipedia-eleazar]"
+      },
+      "role": {
+        "kind": "in-dispute",
+        "text": "Where did Aaron die and Eleazar take his place? Numbers says Mount Hor; Deuteronomy 10:6 says Moserah. The rabbis said Israel fell back to Moserah to mourn him.[^wikipedia-aaron]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Gibeah of Phinehas, where Eleazar was buried, has been linked with the village of Awarta near Nablus, where a shrine to father and son still stands.[^wikipedia-eleazar]"
+      }
+    }
+  }
 }

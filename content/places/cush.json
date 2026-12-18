@@ -17,33 +17,130 @@
     {
       "text": "The Gihon river of Eden winds through the whole land of Cush.",
       "certainty": "scripture",
-      "refs": ["Gen 2:13"]
+      "refs": ["Gen 2:13"],
+      "section": "landscape"
     },
     {
       "text": "Tirhakah king of Cush marched out against Sennacherib in Hezekiah's day.",
       "certainty": "scripture",
-      "refs": ["2Kgs 19:9"]
+      "refs": ["2Kgs 19:9"],
+      "section": "events"
     },
     {
       "text": "Cush and Egypt were Thebes' boundless strength, Nahum says, but they could not save it.",
       "certainty": "scripture",
-      "refs": ["Nah 3:9-10"]
+      "refs": ["Nah 3:9-10"],
+      "section": "reputation"
     },
     {
       "text": "Xerxes ruled from India to Cush, and in Acts an Ethiopian official reads Isaiah on his way home.",
       "certainty": "scripture",
-      "refs": ["Esth 1:1", "Acts 8:27-28"]
+      "refs": ["Esth 1:1", "Acts 8:27-28"],
+      "section": "events"
     },
     {
       "text": "Kushite kings ruled Egypt as its Twenty-fifth Dynasty. Taharqa, the Bible's Tirhakah, was one of them, and Assyria drove them out of Egypt by 663 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-taharqa", "wikipedia-sack-of-thebes"]
+      "sources": ["wikipedia-taharqa", "wikipedia-sack-of-thebes"],
+      "section": "rulers"
+    },
+    {
+      "text": "Is the Cush of Genesis 2:13 the land up the Nile?",
+      "certainty": "debated",
+      "refs": ["Gen 2:13", "Gen 10:8"],
+      "sources": ["wikipedia-cush-bible"],
+      "section": "landscape",
+      "positions": [
+        {
+          "label": "The Nile's Cush",
+          "text": "Most readers, from Josephus on, take Cush as the land south of Egypt, the Kush of Egyptian records, so that the Gihon would be a river of Africa.",
+          "sources": ["wikipedia-cush-bible", "wikipedia-kingdom-of-kush"]
+        },
+        {
+          "label": "A land in Asia",
+          "text": "Because Eden's other rivers are the Tigris and Euphrates, and Cush is Nimrod's father, some place this Cush in Asia. Francis Brown took Asian Cushites to be the Kassites, a view archaeologists such as Juris Zarins have supported; Kevin Burrell links Cush with Meluhha, east of Mesopotamia; and some suggest the city of Kish lies behind the name.",
+          "sources": ["wikipedia-cush-bible"]
+        }
+      ]
+    },
+    {
+      "text": "Who was Moses' Cushite wife?",
+      "certainty": "debated",
+      "refs": ["Num 12:1", "Exod 2:21"],
+      "sources": ["wikipedia-cush-bible"],
+      "section": "peoples",
+      "positions": [
+        {
+          "label": "Zipporah",
+          "text": "Some take her as Zipporah, the Midianite wife of Exodus 2, calling her Cushite for her skin or as a foreigner. A Jewish play of the 100s BC, Ezekiel the Tragedian's Exagoge, already has Zipporah call her father a ruler of dark-skinned “Aethiopians.”",
+          "sources": ["wikipedia-cush-bible"]
+        },
+        {
+          "label": "A second wife",
+          "text": "Others read her as a second wife from Cush, since Midian lay in northwest Arabia, not in Cush.",
+          "sources": ["wikipedia-cush-bible"]
+        }
+      ]
+    },
+    {
+      "text": "Who was Zerah the Cushite?",
+      "certainty": "debated",
+      "refs": ["2Chr 14:9-13"],
+      "sources": ["wikipedia-zerah"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "An Egyptian king",
+          "text": "Older scholars matched him with the pharaoh Osorkon I or Osorkon II, though the dates fit poorly and most scholars no longer accept Osorkon II.",
+          "sources": ["wikipedia-zerah"]
+        },
+        {
+          "label": "A commander",
+          "text": "William F. Albright thought him the governor of a Cushite colony left by Shishak, and Krystal Pierce a commander under Osorkon I. Many biblical scholars doubt that the battle, as told, is history.",
+          "sources": ["wikipedia-zerah"]
+        }
+      ]
+    },
+    {
+      "text": "Could Tirhakah have marched against Sennacherib in 701 BC?",
+      "certainty": "debated",
+      "refs": ["2Kgs 19:9", "Isa 37:9"],
+      "sources": ["wikipedia-taharqa"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "Yes, as a prince",
+          "text": "Taharqa became king only about 690 BC, but the Egyptologist Jeremy Pope estimates he was 25 to 33 in 701 BC and could have led the army, the title king being the one he later held.",
+          "sources": ["wikipedia-taharqa"]
+        },
+        {
+          "label": "Doubted",
+          "text": "Others dispute this, so that the verse may name the best-known Kushite king of the age rather than the man who led the army in 701.",
+          "sources": ["wikipedia-taharqa"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 2:13", "2Kgs 19:9", "Nah 3:9", "Acts 8:27"],
-    "people": ["tirhakah"],
-    "places": ["egypt", "thebes"]
+    "passages": [
+      "Gen 2:13",
+      "Gen 10:6-8",
+      "Num 12:1",
+      "2Kgs 19:9",
+      "2Chr 14:9-15",
+      "Esth 1:1",
+      "Ps 68:31",
+      "Isa 18:1-7",
+      "Isa 20:3-5",
+      "Jer 38:7-13",
+      "Ezek 29:10",
+      "Amos 9:7",
+      "Nah 3:9",
+      "Zeph 3:10",
+      "Acts 8:26-39"
+    ],
+    "people": ["tirhakah", "ebed-melech", "nimrod", "philip-the-evangelist"],
+    "places": ["egypt", "thebes", "gihon", "kingdom-of-kush", "kerma-culture"]
   },
   "location": {
     "lat": 16.935139,
@@ -51,5 +148,127 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Cush was the land up the Nile, south of Egypt, in what is now northern Sudan and the far south of Egypt. Its people built one of Africa's great kingdoms, and for about a century its kings ruled Egypt as pharaohs.[^wikipedia-kingdom-of-kush] The Bible knows it as a far, powerful land, the home of Tirhakah, of Ebed-melech who saved Jeremiah, and of the official Philip baptized. Older English Bibles call it Ethiopia, but it is not the modern country of that name.[^wikipedia-ethiopian-eunuch]"
+      ],
+      "today": [
+        "The land of Cush matches the region later called Nubia, along the Nile from the First Cataract south of Aswan, in Egypt, up to where the Blue and White Nile meet near Khartoum, in Sudan. Today it is divided between Egypt and Sudan.[^wikipedia-nubia] Its old heartland, with the royal cities of Napata and Meroë, lies in northern Sudan.[^wikipedia-kingdom-of-kush]",
+        "Much of its northern part, Lower Nubia, is now under Lake Nasser, made by the dams at Aswan, and many Nubians were moved from their villages in the early 1970s.[^wikipedia-nubia] Since 15 April 2023 Sudan has been torn by civil war between its army and the Rapid Support Forces; by July 2026 more than 14 million people had been forced from their homes.[^wikipedia-sudanese-civil-war-2023]"
+      ],
+      "landscape": [
+        "Cush was a land of the Nile. The river runs through it over a series of cataracts, stretches of rapids and rocks, and the region is described by them: Lower Nubia between the First and Second Cataracts, and Upper Nubia south of the Third.[^wikipedia-nubia] Isaiah calls it a land “along the rivers of Cush,” “whose land is divided by rivers,” sending envoys “in papyrus vessels on the waters” (Isaiah 18:1-2).",
+        "Rain is scarce. The Kushites dug great reservoirs, called hafirs, to store the water of the short rainy season, and the Butana plain near Meroë, rich in hardwood for iron working, was stripped of its forests.[^wikipedia-kingdom-of-kush][^wikipedia-meroe] Genesis says the Gihon, a river of Eden, “winds through the whole land of Cush” (Genesis 2:13), though whether that Cush is this land is debated.[^wikipedia-cush-bible]"
+      ],
+      "borders": [
+        "On the north Cush met Egypt. Egyptians counted Kush as the land south of the First Cataract, at Elephantine, and Ezekiel speaks of Egypt's ruin “from Migdol to Syene, and as far as the border of Cush” (Ezekiel 29:10).[^wikipedia-kingdom-of-kush] On the south the Nubian lands reached to the meeting of the Blue and White Nile near Khartoum.[^wikipedia-nubia]",
+        "In the Bible the name sometimes stretches further. Some older scholars, among them Johann Michaelis, noted that Cush was used for lands on both sides of the Red Sea, in Arabia as well as Africa.[^wikipedia-cush-bible] For Esther, Cush is the far southwest edge of the Persian world: Xerxes “reigned over 127 provinces from India to Cush” (Esther 1:1)."
+      ],
+      "peoples": [
+        "Genesis makes Cush a son of Ham and the father of Nimrod (Genesis 10:6-8). The Egyptians called the land kꜣš, probably from a local people's name, and the Greeks called it Aethiopia.[^wikipedia-kingdom-of-kush] Isaiah describes its people as “tall and smooth-skinned,” “a people widely feared, a powerful nation of strange speech” (Isaiah 18:2).",
+        "Kushites appear across Israel's story. Moses married “a Cushite woman” (Numbers 12:1). A Cushite runner carried the news of Absalom's death to David (2 Samuel 18:21). Ebed-melech the Cushite, “a court official in the royal palace,” drew Jeremiah out of the cistern (Jeremiah 38:7-13). The prophet Zephaniah was the son of a man named Cushi (Zephaniah 1:1).",
+        "Today the old land of the Nubians is divided between Egypt and Sudan. Most Nubians speak Arabic as well as a Nubian language, such as Nobiin, Kenzi or Dongolawi.[^wikipedia-nubia]"
+      ],
+      "rulers": [
+        "Kerma: from about 2450 to 1450 BC the kingdom of Kerma held the Nile between the First and Fourth Cataracts.[^wikipedia-kingdom-of-kush] Egypt: Thutmose I destroyed Kerma, and from about 1504 BC Egypt ruled the land through a Viceroy of Kush.[^wikipedia-kingdom-of-kush][^wikipedia-nubia]",
+        "Kingdom of Kush: after Egypt's New Kingdom broke up, about 1070 BC, a Kushite kingdom grew at Napata. Its first named king, Alara, ruled about 800 to 760 BC. Kashta became king of Upper Egypt, and Piye seized Lower Egypt about 727 BC. His line ruled Egypt for more than a century as the Twenty-fifth Dynasty, until Assyria drove it out; Taharqa, the Bible's Tirhakah, reigned from about 690 to 664 BC.[^wikipedia-kingdom-of-kush][^wikipedia-taharqa]",
+        "Meroë: after Psamtik II of Egypt sacked Napata, the capital moved south to Meroë, about 591 BC. Under Kandake Amanirenas Kush fought Rome, and a peace treaty kept the frontier quiet for most of the next three centuries. The kingdom ended about AD 350, after Aksum's attacks.[^wikipedia-kingdom-of-kush] After the Bible: three Christian kingdoms, Nobatia, Makuria and Alodia; Ottoman and Sennar rule from the 1500s; Egypt's khedives in the 1800s; and today Egypt and Sudan.[^wikipedia-nubia]"
+      ],
+      "towns": [
+        "Kerma was the first capital, then Napata, then Meroë.[^wikipedia-kingdom-of-kush] Napata lay under Jebel Barkal, a flat-topped hill 104 m high, about 400 km north of Khartoum near modern Karima. The mountain was sacred, and its temples centered on Amun of Napata, a ram-headed form of the god of Thebes. At least 13 temples were built there over more than 1,500 years.[^wikipedia-jebel-barkal]",
+        "Meroë lay on the east bank of the Nile about 200 km northeast of Khartoum and about 35 km northeast of Shendi. Its royal cemeteries hold more than two hundred pyramids. Herodotus called it “a great city,” said to be “the mother city of the other Ethiopians.”[^wikipedia-meroe] Taharqa's own pyramid, at Nuri, is the largest in Nubia, about 52 m square at its base.[^wikipedia-taharqa]"
+      ],
+      "events": [
+        "Cush first enters the story with Eden's Gihon (Genesis 2:13) and the list of nations (Genesis 10:6-8). Later, “Zerah the Cushite” marched against King Asa of Judah with a vast army and was routed near Mareshah (2 Chronicles 14:9-13); who he was is not known.[^wikipedia-zerah]",
+        "When Sennacherib of Assyria threatened Jerusalem in 701 BC, he heard that “Tirhakah king of Cush” had “set out to fight against you” (2 Kings 19:9).[^wikipedia-taharqa] Isaiah, for his part, went barefoot for three years “as a sign and omen against Egypt and Cush” to warn Judah against trusting them (Isaiah 20:3-5). Assyria then drove the Kushite kings from Egypt and sacked Thebes in 663 BC, as Nahum recalls (Nahum 3:8-10).[^wikipedia-sack-of-thebes]",
+        "In Jerusalem's last days, Ebed-melech the Cushite pleaded with King Zedekiah and drew Jeremiah out of the cistern with ropes (Jeremiah 38:7-13).",
+        "In Acts, Philip met “an Ethiopian eunuch, a court official in charge of the entire treasury of Candace, queen of the Ethiopians,” reading Isaiah in his chariot on the road from Jerusalem (Acts 8:27-28). Candace was the Meroitic title kandake, and this official came from Kush.[^wikipedia-ethiopian-eunuch] After hearing about Jesus, he asked, “What is there to prevent me from being baptized?” and “went on his way rejoicing” (Acts 8:36, 39)."
+      ],
+      "reputation": [
+        "The prophets speak of Cush as far away, rich and strong. Nahum says of Thebes, “Cush and Egypt were her boundless strength” (Nahum 3:9), and Isaiah speaks of “the merchandise of Cush” (Isaiah 45:14). Job says that “Topaz from Cush” cannot compare with wisdom (Job 28:19). Yet those “who made Cush their hope” would be ashamed (Isaiah 20:5).",
+        "Cush also stands for the ends of the earth coming to God. “Cush will stretch out her hands to God” (Psalm 68:31), and a psalm counts Cush among those of whom God says, “This one was born in Zion” (Psalm 87:4). Zephaniah foresees worshipers coming “From beyond the rivers of Cush” (Zephaniah 3:10). Through Amos God asks Israel, “Are you not like the Cushites to Me?” (Amos 9:7).",
+        "Jeremiah uses the Cushite's skin, with the leopard's spots, as a picture of what cannot change: “Can the Ethiopian change his skin?” (Jeremiah 13:23). Irenaeus, writing in the 100s, says the official went home to preach, and the Ethiopian Orthodox Church honors him as a founding figure.[^wikipedia-ethiopian-eunuch]"
+      ],
+      "living": [
+        "Kush lived by the Nile, by trade and by iron. It traded iron, gold, ivory and enslaved people, and iron working was a major industry; the scholar Archibald Sayce called Meroë “the Birmingham of Africa,” though how much iron it really made is debated.[^wikipedia-kingdom-of-kush][^wikipedia-meroe] Ivory from Nubia was among the treasures Darius used to build his palace at Susa.[^wikipedia-palace-of-darius-in-susa]",
+        "Its kings worshiped Amun at Jebel Barkal and built temples to their own gods, such as Apedemak at Naqa.[^wikipedia-jebel-barkal][^wikipedia-kingdom-of-kush] At Meroë the Kushites wrote in their own script of 23 signs. Francis Griffith deciphered the script, but only a few words of the language are understood.[^wikipedia-kingdom-of-kush]"
+      ]
+    },
+    "hover": {
+      "today": "North Sudan and far south Egypt",
+      "events": "Tirhakah; Ebed-melech; Acts 8"
+    },
+    "eras": {
+      "creation": "The land the Gihon winds through",
+      "patriarchs": "The kingdom of Kerma on the Nile",
+      "exodus": "Ruled by Egypt's Viceroy of Kush",
+      "divided-kingdom": "Kushite kings rule Egypt",
+      "exile": "Capital moves south to Meroë",
+      "return": "Persia's far edge: India to Cush",
+      "jesus": "Meroë, under its kandakes",
+      "early-church": "The kandake's treasurer baptized",
+      "after-the-bible": "Nubia, in Sudan and south Egypt"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "14 million+",
+          "label": "forced from home in Sudan's war, by July 2026",
+          "source": "wikipedia-sudanese-civil-war-2023"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "about 727 BC",
+          "label": "Piye seizes Lower Egypt",
+          "source": "wikipedia-kingdom-of-kush"
+        },
+        {
+          "value": "about AD 350",
+          "label": "the kingdom of Kush ends",
+          "source": "wikipedia-kingdom-of-kush"
+        }
+      ],
+      "towns": [
+        {
+          "value": "200+",
+          "label": "pyramids at Meroë",
+          "source": "wikipedia-meroe"
+        },
+        {
+          "value": "104 m",
+          "label": "Jebel Barkal, Amun's mountain",
+          "source": "wikipedia-jebel-barkal"
+        }
+      ],
+      "living": [
+        {
+          "value": "23",
+          "label": "signs in the Meroitic script",
+          "source": "wikipedia-kingdom-of-kush"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "look-closer",
+        "text": "Older English Bibles turn Cush into Ethiopia, after the Greek Aethiopia. The Ethiopian of Acts 8 came from Kush, in today's Sudan, not from the Ethiopian highlands, which were then the kingdom of Aksum.[^wikipedia-ethiopian-eunuch]"
+      },
+      "rulers": {
+        "kind": "did-you-know",
+        "text": "For about a century the pharaohs of Egypt were Kushites from the south. The best known, Taharqa, is the Tirhakah of 2 Kings 19:9, and he was buried under the largest pyramid in Nubia, at Nuri.[^wikipedia-taharqa][^wikipedia-kingdom-of-kush]"
+      },
+      "towns": {
+        "kind": "did-you-know",
+        "text": "Pyramids are not only Egyptian. The royal cemeteries of Meroë, in Sudan, hold more than two hundred of them in three groups, and the Island of Meroë became a UNESCO World Heritage Site in 2011.[^wikipedia-meroe]"
+      },
+      "living": {
+        "kind": "look-closer",
+        "text": "The Kushites wrote in their own Meroitic script. Francis Griffith worked out how to read its 23 signs, but scholars still understand only a few words of the language it records.[^wikipedia-kingdom-of-kush]"
+      }
+    }
+  }
 }

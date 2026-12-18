@@ -17,28 +17,102 @@
     {
       "text": "King David crossed the Kidron Valley as he fled from Absalom.",
       "certainty": "scripture",
-      "refs": ["2Sam 15:23"]
+      "refs": ["2Sam 15:23"],
+      "section": "events"
     },
     {
       "text": "King Josiah burned the objects made for Baal and Asherah in the fields of Kidron.",
       "certainty": "scripture",
-      "refs": ["2Kgs 23:4"]
+      "refs": ["2Kgs 23:4"],
+      "section": "events"
     },
     {
       "text": "Jesus went out with his disciples across the Kidron Valley to a garden.",
       "certainty": "scripture",
-      "refs": ["John 18:1"]
+      "refs": ["John 18:1"],
+      "section": "events"
     },
     {
       "text": "The valley separates the Temple Mount from the Mount of Olives and runs southeast through the Judean Desert to the Dead Sea. The monument called the Tomb of Absalom stands in it.",
       "certainty": "consensus",
-      "sources": ["wikipedia-kidron-valley"]
+      "sources": ["wikipedia-kidron-valley"],
+      "section": "setting"
+    },
+    {
+      "text": "Is Joel's Valley of Jehoshaphat the Kidron?",
+      "certainty": "debated",
+      "refs": ["Joel 3:2", "Joel 3:12", "Joel 3:14"],
+      "sources": [
+        "wikipedia-valley-of-jehoshaphat",
+        "jewish-encyclopedia-valley-of-jehoshaphat"
+      ],
+      "section": "events",
+      "positions": [
+        {
+          "label": "The Kidron",
+          "text": "From the 300s AD, beginning with the Bordeaux Pilgrim in 333, Christians, and later Jews and Muslims, have placed the valley of judgment in the Kidron, below the Temple Mount.",
+          "sources": [
+            "wikipedia-valley-of-jehoshaphat",
+            "jewish-encyclopedia-valley-of-jehoshaphat"
+          ]
+        },
+        {
+          "label": "A symbol, or elsewhere",
+          "text": "The name means “the LORD judges,” and Joel also calls it “the valley of decision,” so many read it as a picture, not a place. A Jewish midrash says no valley of that name exists, and one view looks for it in the desert near Tekoa.",
+          "sources": [
+            "wikipedia-valley-of-jehoshaphat",
+            "jewish-encyclopedia-valley-of-jehoshaphat"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Whose tomb is the monument called Absalom's Tomb?",
+      "certainty": "debated",
+      "refs": ["2Sam 18:18"],
+      "sources": ["wikipedia-tomb-of-absalom"],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "Absalom's pillar",
+          "text": "Tradition joined it to the pillar Absalom set up for himself “in the King's Valley” (2 Samuel 18:18), and Josephus knew a monument of Absalom near Jerusalem.",
+          "sources": ["wikipedia-tomb-of-absalom"]
+        },
+        {
+          "label": "A later tomb",
+          "text": "Its Greek columns and frieze date it to about the 1st century AD, a thousand years after Absalom. It was long thought the tomb of the Hasmonean king Alexander Jannaeus, and a 2013 conference suggested Herod Agrippa.",
+          "sources": ["wikipedia-tomb-of-absalom"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["2Sam 15:23", "1Kgs 2:37", "2Kgs 23:4-6", "John 18:1"],
-    "people": ["david", "josiah", "jesus"],
-    "places": ["jerusalem", "mount-of-olives", "gethsemane"]
+    "passages": [
+      "2Sam 15:23",
+      "1Kgs 2:37",
+      "1Kgs 15:13",
+      "2Kgs 23:4-12",
+      "2Chr 29:16",
+      "2Chr 30:14",
+      "Jer 31:40",
+      "John 18:1"
+    ],
+    "people": [
+      "david",
+      "shimei",
+      "asa",
+      "hezekiah",
+      "josiah",
+      "absalom",
+      "jesus"
+    ],
+    "places": [
+      "jerusalem",
+      "mount-of-olives",
+      "gethsemane",
+      "gihon",
+      "pool-of-siloam"
+    ]
   },
   "location": {
     "lat": 31.780278,
@@ -46,5 +120,120 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "The Kidron is the valley on the east side of Jerusalem, between the Temple Mount and the Mount of Olives. David crossed it weeping when his son Absalom rose against him, and kings of Judah burned idols there. On the night of his arrest, Jesus crossed it with his disciples to a garden on the far side. Its slopes are lined with old tombs, and from Jerusalem it runs on through the desert to the Dead Sea.[^wikipedia-kidron-valley]"
+      ],
+      "today": [
+        "The valley begins just northeast of the Old City of Jerusalem, passes between the Temple Mount and the Mount of Olives, then turns southeast through the Judean Desert in the West Bank and reaches the Dead Sea.[^wikipedia-kidron-valley] In Hebrew it is Nahal Kidron. Arabic names it by its parts: Wadi el-Joz, “valley of the walnut,” near the Old City, and Wadi en-Nar, “valley of fire,” for the rest of its course.[^wikipedia-kidron-valley]",
+        "Its upper part lies in East Jerusalem, beside the Palestinian neighborhood of Silwan, in land Israel has held since 1967 and whose status is disputed.[^wikipedia-kidron-valley][^wikipedia-mount-of-olives] Sewage from East Jerusalem and the West Bank now runs down the stream bed toward the Dead Sea. A restoration plan led by Jerusalem's water company, Hagihon, budgeted at close to a billion shekels, would pipe it away for treatment.[^wikipedia-kidron-valley]"
+      ],
+      "size": [
+        "The Kidron is a valley, not a town. It runs about 32 km and drops about 1,200 m from Jerusalem to the Dead Sea.[^wikipedia-kidron-valley] Beside the Old City it is narrow; the Mount of Olives rises straight up on one side and the Temple Mount on the other.[^wikipedia-mount-of-olives]",
+        "There was never a town called Kidron. The valley mattered for what lay in it: the city's spring, its fields, its graves and its road east."
+      ],
+      "setting": [
+        "Jerusalem's oldest water source, the Gihon Spring, rises in the Kidron below the City of David. Before modern pumping it gushed several times a day in winter, and its name is thought to come from the Hebrew for “gushing forth.”[^wikipedia-gihon-spring] South of the City of David the Kidron meets the Hinnom Valley.[^wikipedia-kidron-valley]",
+        "The Hebrew name probably comes from a word meaning “to be dark,” so it may mean something like “dusky.”[^wikipedia-kidron-valley] The Bible speaks of “the fields of Kidron” (2 Kings 23:4), and the upper valley, east of the old royal palace, may be the “King's Valley” and the king's garden of other passages (2 Samuel 18:18; Nehemiah 3:15).[^wikipedia-kidron-valley]",
+        "The valley was a boundary and a way out. To cross it was to leave the city for the Mount of Olives and the wilderness road beyond (2 Samuel 15:23)."
+      ],
+      "rulers": [
+        "The valley has always shared the rule of Jerusalem: the Jebusites, the kings of Judah, then Babylon, Persia, the Greek kings, the Hasmoneans, Herod and Rome.[^wikipedia-history-of-jerusalem] Later came Byzantine, Muslim, Crusader, Mamluk and Ottoman rule, and the British from 1917.[^wikipedia-history-of-jerusalem]",
+        "Jordan held its upper part from 1948 to 1967, and Israel has held it since 1967; its lower course runs through the West Bank.[^wikipedia-mount-of-olives][^wikipedia-kidron-valley]"
+      ],
+      "history": [
+        "People used the valley long before David. Archaeologists have dug a farmstead of the Middle Bronze Age in it, and towers of about the same age, or later, guarded the Gihon Spring.[^wikipedia-kidron-valley][^wikipedia-gihon-spring]",
+        "In the time of the kings, the cliffs across from the City of David became a burial ground. The rock-cut tombs of the Silwan necropolis, from the 800s to the 600s BC, were probably made for high officials.[^wikipedia-kidron-valley] In the last two centuries before Jesus and in his own day, wealthy families cut grand tombs at the foot of the Mount of Olives, and hundreds of tombs of that age survive.[^wikipedia-kidron-valley][^wikipedia-tomb-of-benei-hezir]",
+        "From the 300s AD, Christians named the valley after Joel's Valley of Jehoshaphat, and Christians, Jews and Muslims came to see it as the place of the Last Judgment.[^wikipedia-valley-of-jehoshaphat] Monks of the Byzantine period lived in some of its old tombs, and in 483 Sabbas founded the monastery of Mar Saba on its lower course, in the desert.[^wikipedia-kidron-valley][^wikipedia-mar-saba]"
+      ],
+      "events": [
+        "When Absalom rebelled, David left Jerusalem on foot. “Everyone in the countryside was weeping loudly as all the people passed by. And as the king crossed the Kidron Valley, all the people also passed toward the way of the wilderness” (2 Samuel 15:23). The priests set down the ark there until the people had passed, and David went on up the Mount of Olives weeping (2 Samuel 15:24, 30).",
+        "Solomon warned Shimei, who had cursed David on that flight, to stay in Jerusalem: “On the day you go out and cross the Kidron Valley, know for sure that you will die” (1 Kings 2:37). Solomon himself had been anointed king at Gihon, the spring in the valley (1 Kings 1:38-39).",
+        "The valley became the place where kings who cleaned out false worship destroyed it. Asa cut down his grandmother's Asherah pole “and burned it in the Kidron Valley” (1 Kings 15:13). Under Hezekiah the Levites carried “all the unclean things” out of the temple to the Kidron, and the people threw the city's altars into it (2 Chronicles 29:16; 30:14). Josiah burned the objects made for Baal and Asherah “in the fields of Kidron” and threw the dust of the altars into the valley (2 Kings 23:4, 12).",
+        "Jeremiah looked ahead to a rebuilt city in which “all the fields as far as the Kidron Valley” would be “holy to the LORD” (Jeremiah 31:40). Joel saw the nations gathered for judgment in “the Valley of Jehoshaphat” (Joel 3:2), which later tradition placed here (see below).",
+        "After the Last Supper, Jesus “went out with His disciples across the Kidron Valley, where they entered a garden” (John 18:1). There he was arrested."
+      ],
+      "people": [
+        "David, who crossed it fleeing Absalom (2 Samuel 15:23). Shimei, forbidden to cross it (1 Kings 2:37). Asa, Hezekiah and Josiah, who burned or threw idols and altars into it. Jesus and his disciples, who crossed it to Gethsemane (John 18:1).",
+        "The Hezir family of priests, whose names are cut over their tomb in the valley. The Bible names a priest Hezir among David's priestly divisions and another who signed Nehemiah's covenant (1 Chronicles 24:15; Nehemiah 10:20), but whether the family is linked to either is unknown.[^wikipedia-tomb-of-benei-hezir]"
+      ],
+      "stood": [
+        "The valley's best-known monuments stand at the foot of the Mount of Olives, across from the Temple Mount. The oldest is the Tomb of Benei Hezir, from the 2nd century BC, with two Doric columns on its face and a Hebrew inscription naming the priestly family of Hezir.[^wikipedia-tomb-of-benei-hezir] Beside it stands the Tomb of Zechariah, which may be the family's grave monument.[^wikipedia-tomb-of-benei-hezir][^wikipedia-kidron-valley]",
+        "Nearby stands the Tomb of Absalom, about 20 m tall. Its lower part is a single block cut from the hillside, about 6 m square, with a small burial chamber inside; above it rises a cone-shaped roof topped by a lotus flower. It is dated to the 1st century AD and was probably made with the cave behind it, the Tomb of Jehoshaphat, as one plan.[^wikipedia-tomb-of-absalom]",
+        "Farther south, the Gihon Spring fed Hezekiah's tunnel, about 533 m long, which carries its water under the City of David to the Pool of Siloam.[^wikipedia-siloam-tunnel][^wikipedia-gihon-spring] Across the valley lies Gethsemane, where the Church of All Nations now stands.[^wikipedia-church-of-all-nations]"
+      ],
+      "daily-life": [
+        "For Jerusalem the Kidron was a place of water, fields and graves. The Gihon Spring gave the city its water, and Josiah's reforms speak of “the fields of Kidron” and of “the graves of the common people” in the valley (2 Kings 23:4, 6).",
+        "The valley has been the city's great cemetery since the days of the kings of Judah, which helps explain why it was linked with the Last Judgment.[^wikipedia-valley-of-jehoshaphat] The Jewish cemetery on the Mount of Olives above it holds an estimated 150,000 graves.[^wikipedia-mount-of-olives]"
+      ],
+      "archaeology": [
+        "Charles Warren explored the water systems by the Gihon Spring in the 1800s, and in 1997 diggers found two large towers guarding the spring and the shaft above it. They were first dated to the Middle Bronze Age; a 2017 study put part of the work in the late 800s BC, and Ronny Reich has defended the earlier date.[^wikipedia-gihon-spring][^wikipedia-city-of-david]",
+        "In 1989 the Akeldama tombs were found where the Kidron meets the Hinnom.[^wikipedia-kidron-valley] In 2003 Joe Zias and Émile Puech read two faded inscriptions of the mid-300s AD on the Tomb of Absalom. One names Zechariah, “the father of John,” and the other names Simeon, in words that match Luke 2:25, showing that Byzantine Christians tied the monument to these two men of Luke's first two chapters.[^wikipedia-tomb-of-absalom]"
+      ],
+      "visiting": [
+        "The Tomb of Benei Hezir, run by the Israel Antiquities Authority, is open to the public, entered by a tunnel from the courtyard of the Tomb of Zechariah.[^wikipedia-tomb-of-benei-hezir] Gethsemane and the Church of All Nations stand on the far side of the valley, at the foot of the Mount of Olives.[^wikipedia-church-of-all-nations]",
+        "Far down the valley, in the desert, the Greek Orthodox monastery of Mar Saba clings to the cliffs above the Kidron. Women are not allowed inside the compound, apart from the Women's Tower.[^wikipedia-mar-saba] Anyone walking the lower valley should check current travel advice for the West Bank first."
+      ]
+    },
+    "hover": {
+      "today": "East of Jerusalem's Old City",
+      "events": "David flees; Jesus goes to a garden"
+    },
+    "eras": {
+      "kingdom": "David crosses it, fleeing Absalom",
+      "divided-kingdom": "Kings burn idols and altars here",
+      "jesus": "Jesus crosses it to Gethsemane",
+      "after-the-bible": "Tombs, Silwan and Mar Saba"
+    },
+    "stats": {
+      "size": [
+        {
+          "value": "~32 km",
+          "label": "from Jerusalem to the Dead Sea",
+          "source": "wikipedia-kidron-valley"
+        },
+        {
+          "value": "~1,200 m",
+          "label": "drop along its course",
+          "source": "wikipedia-kidron-valley"
+        }
+      ],
+      "stood": [
+        {
+          "value": "20 m",
+          "label": "height of the Tomb of Absalom",
+          "source": "wikipedia-tomb-of-absalom"
+        },
+        {
+          "value": "~533 m",
+          "label": "Hezekiah's tunnel from the Gihon Spring",
+          "source": "wikipedia-siloam-tunnel"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "2003",
+          "label": "inscriptions read on the Tomb of Absalom",
+          "source": "wikipedia-tomb-of-absalom"
+        }
+      ]
+    },
+    "callouts": {
+      "stood": {
+        "kind": "in-dispute",
+        "text": "Absalom's Tomb is, it seems, not Absalom's. Its Greek-style columns and frieze belong to about the 1st century AD, a thousand years after David's son, who by the Bible's own account was buried under a heap of stones in a forest (2 Samuel 18:17). Scholars have proposed King Alexander Jannaeus or Herod Agrippa instead.[^wikipedia-tomb-of-absalom]"
+      },
+      "daily-life": {
+        "kind": "did-you-know",
+        "text": "For centuries Jews, Christians and Muslims alike threw stones at the monument called Absalom's Tomb, a custom tied to the story of a son who rebelled against his father.[^wikipedia-tomb-of-absalom]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "David and Jesus crossed the same valley about a thousand years apart, both in an hour of betrayal. David had just learned that his adviser Ahithophel had joined Absalom (2 Samuel 15:31). Jesus went to a garden that Judas knew well, and Judas brought soldiers there (John 18:2-3).[^wikipedia-kidron-valley]"
+      }
+    }
+  }
 }

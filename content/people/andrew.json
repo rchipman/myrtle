@@ -8,38 +8,183 @@
   },
   "original": {
     "lang": "greek",
-    "text": "Ἀνδρέας",
-    "translit": "Andreas"
+    "text": "Ἀνδρέας",
+    "translit": "Andreas",
+    "meaning": "manly, brave"
   },
-  "aliases": [],
+  "aliases": ["Saint Andrew", "Andrew the First-Called"],
   "placeholder": "fisherman",
   "summary": "A fisherman from Bethsaida, brother of Simon Peter and one of the Twelve. In John he is the first to bring someone to Jesus: his brother.",
   "claims": [
     {
       "text": "Andrew and his brother Simon were fishermen casting nets in the Sea of Galilee when Jesus saw them.",
       "certainty": "scripture",
-      "refs": ["Mark 1:16"]
+      "refs": ["Mark 1:16"],
+      "section": "story"
     },
     {
       "text": "Andrew followed Jesus after hearing John's testimony, then found his brother Simon and brought him to Jesus.",
       "certainty": "scripture",
-      "refs": ["John 1:40-42"]
+      "refs": ["John 1:40-42"],
+      "section": "story"
     },
     {
       "text": "Andrew pointed out the boy with five barley loaves and two fish.",
       "certainty": "scripture",
-      "refs": ["John 6:8-9"]
+      "refs": ["John 6:8-9"],
+      "section": "words"
+    },
+    {
+      "text": "Andrew is named in all four lists of the Twelve, and with Peter, James and John he asked Jesus privately about the end on the Mount of Olives.",
+      "certainty": "scripture",
+      "refs": ["Matt 10:2", "Mark 3:18", "Luke 6:14", "Acts 1:13", "Mark 13:3"],
+      "section": "role"
     },
     {
       "text": "Tradition holds that Andrew was crucified at Patras in Greece, later said to be on an X-shaped cross. He is the patron saint of Scotland.",
       "certainty": "tradition",
-      "sources": ["wikipedia-andrew-the-apostle"]
+      "sources": ["wikipedia-andrew-the-apostle"],
+      "section": "later"
+    },
+    {
+      "text": "What shape was the cross Andrew died on?",
+      "certainty": "debated",
+      "sources": ["wikipedia-andrew-the-apostle"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "An upright cross",
+          "text": "Early texts, among them the Acts of Andrew as Gregory of Tours knew it, say he was bound, not nailed, to an ordinary Latin cross.",
+          "sources": ["wikipedia-andrew-the-apostle"]
+        },
+        {
+          "label": "An X-shaped cross",
+          "text": "A later tradition says he asked for an X-shaped cross because he felt unworthy to die on a cross like Jesus'. The X became standard in art only in the later Middle Ages.",
+          "sources": ["wikipedia-andrew-the-apostle"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["John 1:35-42", "John 6:8-9", "John 12:20-22", "Mark 1:16-18"],
-    "people": ["peter", "jesus", "philip"],
-    "places": ["sea-of-galilee"]
+    "passages": [
+      "John 1:35-42",
+      "John 6:8-9",
+      "John 12:20-22",
+      "Mark 1:16-18",
+      "Mark 1:29",
+      "Mark 13:3-4"
+    ],
+    "people": [
+      "peter",
+      "jesus",
+      "philip",
+      "john-the-baptist",
+      "james-son-of-zebedee",
+      "john-son-of-zebedee"
+    ],
+    "places": ["sea-of-galilee", "bethsaida", "capernaum"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Andrew was a fisherman from Galilee and the brother of Simon Peter. He had been a follower of John the Baptist, and in John's Gospel he is one of the first two to follow Jesus. The first thing he did was bring his brother. He became one of the Twelve. Later tradition says he preached around the Black Sea and in Greece and was crucified at Patras. He is the patron saint of Scotland, and the white X on its flag is his cross.[^wikipedia-andrew-the-apostle]"
+      ],
+      "when-where": [
+        "Andrew came from Bethsaida, “the same town as Andrew and Peter” (John 1:44), a fishing village at the north end of the Sea of Galilee.[^wikipedia-bethsaida] When Jesus began to preach, Andrew and Simon shared a home in Capernaum, a few miles along the shore (Mark 1:29).",
+        "He was probably born between the years 5 and 10. His time with Jesus was spent in Galilee and Judea under Roman rule.[^wikipedia-andrew-the-apostle]"
+      ],
+      "family": [
+        "Andrew was the brother of Simon, whom Jesus named Peter (Matthew 10:2). Their father was John: Jesus greets Peter as “Simon son of John” (John 1:42). The Gospels do not say which brother was older, and they name no wife or children for Andrew.",
+        "His name is Greek and means manly or brave. It was a common name among Jews of the time, and no Hebrew or Aramaic name for him is recorded.[^wikipedia-andrew-the-apostle]"
+      ],
+      "role": [
+        "Andrew was one of the twelve apostles and is named in all four lists of them (Matthew 10:2; Mark 3:18; Luke 6:14; Acts 1:13). Matthew and Luke set him second, beside his brother. Mark and Acts put him fourth, after Peter, James and John.",
+        "Those four sometimes stand apart from the rest. On the Mount of Olives, “Peter, James, John, and Andrew asked Him privately” when the temple would fall (Mark 13:3). Yet at the raising of a girl, the Transfiguration and Gethsemane, Jesus takes only the other three (Mark 5:37; 9:2; 14:33)."
+      ],
+      "story": [
+        "John's Gospel tells his call first. Andrew was a disciple of John the Baptist. When John saw Jesus pass and said, “Look, the Lamb of God!”, Andrew and another disciple followed Jesus and spent the day with him (John 1:36-39). Then Andrew “first found his brother Simon and told him, ‘We have found the Messiah’” (John 1:41).",
+        "Matthew and Mark tell a call by the lake. Jesus saw Simon and Andrew “casting a net into the sea, for they were fishermen.” “Come, follow Me,” Jesus said, “and I will make you fishers of men.” At once they left their nets (Mark 1:16-18). Luke's version does not name Andrew at all (Luke 5:1-11).[^wikipedia-andrew-the-apostle]",
+        "When five thousand people needed food, Andrew found a boy with five barley loaves and two fish and brought him to Jesus (John 6:8-9). Later, some Greeks at the feast came to Philip asking to see Jesus. Philip told Andrew, “and both of them went and told Jesus” (John 12:22).",
+        "Andrew is named for the last time among the eleven in the upper room after Jesus was taken up (Acts 1:13). The Bible says nothing more about him."
+      ],
+      "words": [
+        "Only two sayings of Andrew are recorded. The first is his news to his brother: “We have found the Messiah” (John 1:41).",
+        "The second is at the feeding of the five thousand: “Here is a boy with five barley loaves and two small fish. But what difference will these make among so many?” (John 6:9). He brings what little there is, and also says out loud that it is not enough."
+      ],
+      "character": [
+        "In each scene John gives him, Andrew brings someone to Jesus: his brother, a boy with a lunch, and Greeks who want to meet him (John 1:42; 6:9; 12:22). He stands mostly in the background, and is often called “Simon Peter's brother” (John 1:40; 6:8).",
+        "Because John has him follow Jesus before anyone else, the Eastern Orthodox Church calls him Protokletos, “the First-Called.”[^wikipedia-andrew-the-apostle]"
+      ],
+      "allies-rivals": [
+        "His closest companion was his brother Peter, with whom he shared a home and a trade (Mark 1:16, 29). Philip came from the same town, and the two of them appear together more than once in John (John 1:44; 6:7-8; 12:22). James and John, the sons of Zebedee, were fellow fishermen and joined him in the private question on the Mount of Olives (Mark 13:3).",
+        "Before Jesus, his teacher was John the Baptist, whose words sent him after Jesus (John 1:35-37). The Bible names no enemies of his own."
+      ],
+      "end": [
+        "The Bible does not say how Andrew died. Tradition says he was crucified at Patras in Achaea, in Greece, about the year 60.[^wikipedia-andrew-the-apostle]",
+        "The oldest accounts, such as the Acts of Andrew, a work from about the middle of the 2nd century, say he was bound rather than nailed to the cross, which they describe as an ordinary cross. The story that he asked for an X-shaped cross came later, and the X became standard in art only in the later Middle Ages.[^wikipedia-andrew-the-apostle]"
+      ],
+      "later": [
+        "Early writers sent Andrew far. Eusebius, quoting Origen, says he preached in Scythia, north of the Black Sea, and Hippolytus of Rome says Thrace. A 12th-century chronicle from Kyiv has him visit the Black Sea coast, and a later story has him foretell a great Christian city where Kyiv now stands.[^wikipedia-andrew-the-apostle]",
+        "A tradition holds that he founded the church of Byzantium in the year 38, with Stachys as its bishop, so the Ecumenical Patriarch of Constantinople is counted his successor. Benedict XVI called him “the Apostle of the Greek world.”[^wikipedia-andrew-the-apostle]",
+        "Most of his relics were moved to Constantinople about the year 357. After crusaders sacked the city in the early 1200s, many went to Amalfi in Italy, where most remain. Pope Paul VI had his skull given back to Patras in 1964.[^wikipedia-andrew-the-apostle]"
+      ],
+      "outside": [
+        "The Acts of Andrew, an early Christian story about his travels and death, shows signs of coming from the middle of the 2nd century. Eusebius rejected it as the work of a heretic.[^wikipedia-andrew-the-apostle]",
+        "Scotland's link to him is old. One story says Regulus brought relics to Fife, at the place now called St Andrews; relics were more likely brought there in 732 by Bishop Acca of Hexham. Accounts from the 1500s add that King Óengus II saw a white X of clouds in the sky before a battle in 832 and vowed to make Andrew Scotland's saint. Andrew was honored in Scotland before that story was written down.[^wikipedia-andrew-the-apostle]",
+        "The Qur'an speaks of Jesus' disciples but gives none of their names. Muslim interpreters have broadly followed the New Testament list, Andrew included.[^wikipedia-andrew-the-apostle]"
+      ],
+      "art": [
+        "Artists often show the call by the lake. Caravaggio painted “The Calling of Saints Peter and Andrew” in the early 1600s. Masaccio's panel of Andrew from 1426 is in the Getty Center in Los Angeles, and Rubens painted him about 1611. A 6th-century mosaic of him survives in the Basilica of San Vitale in Ravenna.[^wikipedia-andrew-the-apostle]",
+        "His X-shaped cross, the saltire, is on the flag of Scotland. He is also honored as patron of Greece, Ukraine, Russia, Romania, Cyprus, Barbados and Patras. His feast is November 30 in East and West, and St Andrew's Day is a bank holiday in Scotland.[^wikipedia-andrew-the-apostle]"
+      ],
+      "questions": [
+        "In John, Andrew's first act after meeting Jesus is to fetch his brother. What does that say about him?",
+        "Andrew offered five loaves while asking what use they were. Is that faith, doubt, or both?",
+        "Why might Andrew be left out when Jesus took only Peter, James and John?"
+      ]
+    },
+    "hover": {
+      "role": "Fisherman, one of the Twelve",
+      "when-where": "Bethsaida and Capernaum, in Galilee",
+      "story": "Brought his brother Peter to Jesus"
+    },
+    "stats": {
+      "end": [
+        {
+          "value": "about AD 60",
+          "label": "his death at Patras, by tradition",
+          "source": "wikipedia-andrew-the-apostle"
+        }
+      ],
+      "later": [
+        {
+          "value": "1964",
+          "label": "his skull given back to Patras",
+          "source": "wikipedia-andrew-the-apostle"
+        }
+      ],
+      "art": [
+        {
+          "value": "30 Nov",
+          "label": "his feast day, East and West",
+          "source": "wikipedia-andrew-the-apostle"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "did-you-know",
+        "text": "The Orthodox call Andrew the First-Called, because in John's Gospel he follows Jesus before Peter or anyone else.[^wikipedia-andrew-the-apostle]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "Did Andrew die on an X-shaped cross? The oldest accounts describe an ordinary cross he was tied to. The X comes from later tradition, and became standard in art only in the later Middle Ages.[^wikipedia-andrew-the-apostle]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "The white X on the blue flag of Scotland is Andrew's cross. A story told since the 1500s says it appeared in the sky as clouds before a battle in 832.[^wikipedia-andrew-the-apostle]"
+      }
+    }
+  }
 }

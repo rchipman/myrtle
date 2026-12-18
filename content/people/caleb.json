@@ -16,22 +16,64 @@
     {
       "text": "Caleb quieted the people and said they could certainly take the land.",
       "certainty": "scripture",
-      "refs": ["Num 13:30"]
+      "refs": ["Num 13:30"],
+      "section": "story"
     },
     {
       "text": "God said Caleb had a different spirit and followed him fully, so he would enter the land.",
       "certainty": "scripture",
-      "refs": ["Num 14:24"]
+      "refs": ["Num 14:24"],
+      "section": "character"
     },
     {
       "text": "Caleb and Joshua were the only two left from the first census.",
       "certainty": "scripture",
-      "refs": ["Num 26:65"]
+      "refs": ["Num 26:65"],
+      "section": "later"
     },
     {
       "text": "Caleb was the son of Jephunneh, of the tribe of Judah, and is also called a Kenizzite.",
       "certainty": "consensus",
-      "sources": ["wikipedia-caleb"]
+      "sources": ["wikipedia-caleb"],
+      "section": "family"
+    },
+    {
+      "text": "Joshua 15:17 and Judges 1:13 call Othniel the son of Kenaz, Caleb's brother, and the Hebrew can be read two ways.",
+      "certainty": "debated",
+      "refs": ["Josh 15:17", "Judg 1:13", "1Chr 4:13"],
+      "sources": ["wikipedia-othniel"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Caleb's nephew",
+          "text": "Kenaz was Caleb's brother, so Othniel was Caleb's nephew as well as his son-in-law. The BSB reads it this way.",
+          "sources": ["wikipedia-othniel"]
+        },
+        {
+          "label": "Caleb's brother",
+          "text": "Othniel himself was Caleb's brother. The Talmud argues for this reading.",
+          "sources": ["wikipedia-othniel"]
+        }
+      ]
+    },
+    {
+      "text": "Caleb is called a Kenizzite, a name Genesis gives to a people outside Israel, yet Numbers counts him a leader of Judah.",
+      "certainty": "debated",
+      "refs": ["Num 32:12", "Josh 14:6", "Gen 15:19", "Num 13:6"],
+      "sources": ["wikipedia-caleb", "wikipedia-kenizzites"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "A family joined to Judah",
+          "text": "The Calebites were likely a mixed people, of Edomite as well as Judean roots, who lived in southern Judah and the Negev and became part of the tribe.",
+          "sources": ["wikipedia-caleb", "wikipedia-kenizzites"]
+        },
+        {
+          "label": "A man of Judah",
+          "text": "Numbers 13:6 makes him Judah's own leader, and 1 Chronicles 4 lists his sons among the families of Judah, with a Kenaz among his grandsons (1 Chronicles 4:15).",
+          "sources": ["wikipedia-caleb"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -39,5 +81,100 @@
     "people": ["joshua", "moses"],
     "places": ["kadesh", "canaan"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Caleb son of Jephunneh was the spy from the tribe of Judah who told Israel it could take the land of Canaan. Ten of the twelve spies said it could not be done, and the people believed them. Only Caleb and Joshua lived through the forty years in the wilderness to enter the land. At eighty-five Caleb asked for the hill country of Hebron, still held by the giant Anakim, and took it.[^wikipedia-caleb][^wikipedia-twelve-spies]"
+      ],
+      "when-where": [
+        "Caleb belongs to the wilderness years after the exodus from Egypt. He was forty when Moses sent him from Kadesh-barnea to spy out the land, and eighty-five when he claimed Hebron (Joshua 14:7, 10). The story's apparent setting is the late Bronze Age, around the 13th century BC, but the Bible gives no date that settles it, and many historians think the account was written down centuries later.[^wikipedia-joshua][^wikipedia-israelite-conquest-of-canaan]",
+        "His land lay in the south of Judah: Hebron and the hill country around it, with Debir nearby and land in the Negev (Joshua 15:13-19). A later story names a stretch of desert “the Negev of Caleb” (1 Samuel 30:14), and Nabal, Abigail's first husband, was “a Calebite” (1 Samuel 25:3).[^wikipedia-caleb]"
+      ],
+      "family": [
+        "His father was Jephunneh, called “the Kenizzite” (Numbers 32:12). Genesis lists the Kenizzites among the peoples of the land promised to Abraham (Genesis 15:19), and some link them to Kenaz, a grandson of Esau (Genesis 36:11), which would make them an Edomite clan.[^wikipedia-kenizzites][^wikipedia-caleb] Yet Numbers counts Caleb as the leader of the tribe of Judah (Numbers 13:6).",
+        "Chronicles names his sons “Iru, Elah, and Naam” (1 Chronicles 4:15). His daughter Acsah married Othniel, who won her by taking the city of Debir (Joshua 15:16-17). The Hebrew calls Othniel “son of Kenaz, the brother of Caleb,” which may make Othniel his nephew or his younger brother.[^wikipedia-othniel]",
+        "He is not the same man as Caleb son of Hezron, a much earlier member of Judah's family (1 Chronicles 2:18-19). How the two lists fit together is unclear.[^wikipedia-caleb] His name sounds like the Hebrew word for “dog,” keleb.[^wikipedia-caleb]"
+      ],
+      "role": [
+        "Caleb was one of twelve leaders, one from each tribe, whom Moses sent to explore Canaan for forty days (Numbers 13:2, 6, 25). He stood for Judah. Joshua, from Ephraim, is the other spy who stands with him.[^wikipedia-twelve-spies]",
+        "Forty years later the LORD named him again as Judah's leader for dividing the land (Numbers 34:19). Moses' promise made him the holder of Hebron, and he became the head of a clan, the Calebites, who lived in southern Judah and the northern Negev.[^wikipedia-caleb]"
+      ],
+      "story": [
+        "The spies came to Hebron, where the descendants of Anak lived (Numbers 13:22). In the Valley of Eshcol they cut a cluster of grapes so large “which they carried on a pole between two men” (Numbers 13:23).",
+        "Back at camp ten of the spies said the people were too strong, and called themselves “like grasshoppers” beside them (Numbers 13:33). “Then Caleb quieted the people before Moses and said, ‘We must go up and take possession of the land, for we can certainly conquer it!’” (Numbers 13:30). That night the people wept and talked of going back to Egypt (Numbers 14:1-4).",
+        "Joshua and Caleb tore their clothes and pleaded with them, but “the whole congregation threatened to stone Joshua and Caleb” (Numbers 14:6-10). The LORD said that none of that generation would enter the land, except Caleb and Joshua (Numbers 14:30). The ten other spies died by a plague (Numbers 14:37-38).",
+        "After the wilderness years and the wars in Canaan, Caleb came to Joshua at Gilgal and asked for the hill country he had been promised. Joshua blessed him and gave him Hebron (Joshua 14:6-13). Caleb drove out “the three sons of Anak” and moved against Debir (Joshua 15:14-15). Other verses give the capture of Hebron to Joshua (Joshua 11:21) and to the men of Judah (Judges 1:10), whom Caleb led.",
+        "He offered his daughter Acsah to the man who took Debir, and Othniel won her. When Acsah asked her father for springs of water to go with her dry land in the Negev, “Caleb gave her both the upper and lower springs” (Joshua 15:16-19)."
+      ],
+      "words": [
+        "At Kadesh, against the other spies: “We must go up and take possession of the land, for we can certainly conquer it!” (Numbers 13:30). With Joshua he added, “If the LORD delights in us, He will bring us into this land, a land flowing with milk and honey, and He will give it to us” (Numbers 14:8), and “do not be afraid of the people of the land, for they will be like bread for us” (Numbers 14:9).",
+        "Forty-five years later he told Joshua, “So here I am today, eighty-five years old, still as strong today as I was the day Moses sent me out” (Joshua 14:10-11). And: “Perhaps with the LORD’s help I will drive them out, as the LORD has spoken” (Joshua 14:12)."
+      ],
+      "character": [
+        "The LORD's own word on Caleb is that he “has a different spirit and has followed Me wholeheartedly” (Numbers 14:24). The same praise comes back again and again: he “followed the LORD wholeheartedly” (Deuteronomy 1:36), he “wholly followed the LORD” (Joshua 14:14).",
+        "He was not reckless. He saw the same walled cities and giants as the others, and he still said the land could be taken because the LORD was with them. At eighty-five he asked for the hardest ground, the hill country where the Anakim lived. Even then he spoke with a “perhaps” (Joshua 14:12).",
+        "Jewish stories add to his courage. One says he went alone to Hebron to pray at the graves of the patriarchs; another says he drew his sword to make the other spies carry fruit home.[^wikipedia-caleb]"
+      ],
+      "allies-rivals": [
+        "His closest ally was Joshua son of Nun. The two stood together against the crowd and are almost always named together (Numbers 14:6, 30, 38). Moses made the promise of Hebron to him (Joshua 14:9).",
+        "His opponents were the ten other spies, who “made the hearts of the people melt with fear” (Joshua 14:8), and later the Anakim of Hebron, Sheshai, Ahiman and Talmai (Joshua 15:14)."
+      ],
+      "end": [
+        "The Bible does not tell how or when Caleb died. Judges, which opens after Joshua's death, still speaks of Hebron given to Caleb (Judges 1:20), but nothing about his own end.",
+        "Jewish tradition places his tomb, with those of Joshua and Nun, at the village of Kifl Haris in the West Bank.[^wikipedia-kifl-haris]"
+      ],
+      "later": [
+        "Numbers counts the people again after the wilderness years: “Not one was left except Caleb son of Jephunneh and Joshua son of Nun” (Numbers 26:65). Hebron stayed with Caleb's family; when it became a Levite town, “the fields and villages around the city” stayed with his family (Joshua 21:12).",
+        "His son-in-law Othniel became the first of the judges (Judges 3:9). Rabbinic tradition ties the night the people wept after the spies' report to the ninth of Av, later a day of fasting and mourning (Mishnah Taanit 4:6).[^wikipedia-twelve-spies][^wikipedia-tisha-bav]"
+      ],
+      "outside": [
+        "No record outside the Bible names Caleb. The Quran tells of two God-fearing men who urged Israel to enter the land (Al-Ma'idah 5:20-26) without naming them, and the commentator Ibn Kathir took them as Caleb and Joshua. Some scholars count Caleb among the prophets of Islam; others do not.[^wikipedia-caleb]",
+        "Some Jewish traditions identify Caleb with Mered of 1 Chronicles 4:17-18, whose wife Bithiah was Pharaoh's daughter, and make her the princess who saved Moses from the river.[^wikipedia-caleb]"
+      ],
+      "art": [
+        "Artists painted the grapes more than the man. Nicolas Poussin's “Autumn,” painted in Rome between 1660 and 1664 and now in the Louvre, shows two spies carrying an enormous cluster on a pole.[^wikipedia-four-seasons-poussin] James Tissot painted the same scene as “The Grapes of Canaan.”[^wikipedia-twelve-spies] Numbers does not say which two spies carried it."
+      ],
+      "questions": [
+        "Caleb and the ten saw the same land. Why did they come back with such different reports?",
+        "What does it mean to follow the LORD “wholeheartedly”?",
+        "Why might an eighty-five-year-old ask for the hardest piece of land?"
+      ]
+    },
+    "hover": {
+      "role": "Spy for Judah, holder of Hebron",
+      "when-where": "Wilderness to Canaan, tribe of Judah",
+      "story": "Said Israel could take the land"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "2 of 12",
+          "label": "spies who said the land could be taken",
+          "source": "wikipedia-twelve-spies"
+        }
+      ],
+      "role": [
+        {
+          "value": "40 days",
+          "label": "the spies spent exploring Canaan",
+          "source": "wikipedia-caleb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was Othniel Caleb's nephew or his brother? “Othniel son of Kenaz, the brother of Caleb” can be read either way in Hebrew. The Talmud says brother.[^wikipedia-othniel]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "Same land, same forty days, two reports. The ten said the land “devours its inhabitants” (Numbers 13:32). Joshua and Caleb called it “an exceedingly good land” (Numbers 14:7).[^wikipedia-twelve-spies]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "Jewish tradition says the night Israel wept over the spies' report was the ninth of Av, later the fast day of Tisha B'Av that mourns the temple's fall.[^wikipedia-twelve-spies][^wikipedia-tisha-bav]"
+      }
+    }
+  }
 }

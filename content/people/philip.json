@@ -18,27 +18,172 @@
     {
       "text": "Jesus found Philip and said, \"Follow Me.\" Philip was from Bethsaida, the town of Andrew and Peter.",
       "certainty": "scripture",
-      "refs": ["John 1:43-44"]
+      "refs": ["John 1:43-44"],
+      "section": "when-where"
     },
     {
       "text": "Philip told Nathanael they had found the one Moses wrote about, and said, \"Come and see.\"",
       "certainty": "scripture",
-      "refs": ["John 1:45-46"]
+      "refs": ["John 1:45-46"],
+      "section": "words"
     },
     {
       "text": "Jesus tested Philip by asking where they could buy bread for the crowd.",
       "certainty": "scripture",
-      "refs": ["John 6:5-7"]
+      "refs": ["John 6:5-7"],
+      "section": "character"
     },
     {
       "text": "Philip asked Jesus to show them the Father.",
       "certainty": "scripture",
-      "refs": ["John 14:8-9"]
+      "refs": ["John 14:8-9"],
+      "section": "words"
+    },
+    {
+      "text": "Early writers place a Philip and his daughters at Hierapolis, but they may have mixed up the apostle with Philip the evangelist, who had four daughters who prophesied.",
+      "certainty": "debated",
+      "refs": ["Acts 21:8-9"],
+      "sources": [
+        "eusebius-church-history-3",
+        "wikipedia-philip-the-evangelist",
+        "wikipedia-philip-the-apostle"
+      ],
+      "section": "end",
+      "positions": [
+        {
+          "label": "The apostle",
+          "text": "Polycrates, a second-century bishop of Ephesus, wrote that “Philip, one of the twelve apostles,” was buried at Hierapolis with two of his daughters, and a third lay at Ephesus.",
+          "sources": ["eusebius-church-history-3"]
+        },
+        {
+          "label": "The evangelist",
+          "text": "Another early writer, Proclus, spoke of Philip's four prophetess daughters at Hierapolis, which matches the evangelist of Acts 21. The two Philips were confused very early.",
+          "sources": [
+            "eusebius-church-history-3",
+            "wikipedia-philip-the-evangelist"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "How Philip died is told only in later tradition, and the accounts differ.",
+      "certainty": "debated",
+      "sources": ["wikipedia-philip-the-apostle", "wikipedia-acts-of-philip"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "Crucified",
+          "text": "The Acts of Philip, from the fourth century, says he was crucified upside down at Hierapolis after the proconsul's wife became a believer.",
+          "sources": [
+            "wikipedia-philip-the-apostle",
+            "wikipedia-acts-of-philip"
+          ]
+        },
+        {
+          "label": "Beheaded",
+          "text": "Another tradition says he was beheaded in the same city.",
+          "sources": ["wikipedia-philip-the-apostle"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": ["John 1:43-51", "John 6:5-7", "John 12:20-22", "John 14:8-11"],
     "people": ["jesus", "nathanael", "andrew"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Philip was one of the twelve apostles, from the fishing town of Bethsaida in Galilee. Jesus called him with the words “Follow Me,” and Philip at once brought his friend Nathanael. He appears most in John's Gospel: tested over bread for the crowd, a go-between for Greeks who wanted to see Jesus, and the one who asked at the Last Supper, “Lord, show us the Father.” Later tradition says he preached in Asia Minor and died at Hierapolis.[^wikipedia-philip-the-apostle]",
+        "He is not Philip the evangelist, one of the seven chosen in Acts 6, who preached in Samaria. The two were confused very early.[^wikipedia-philip-the-evangelist]"
+      ],
+      "when-where": [
+        "Philip lived in the first century AD. He was from Bethsaida, a town near where the Jordan runs into the Sea of Galilee: “Now Philip was from Bethsaida, the same town as Andrew and Peter” (John 1:44).[^wikipedia-bethsaida] Jesus found him when He was about to set out for Galilee (John 1:43).",
+        "He followed Jesus in Galilee and to Jerusalem, and after the resurrection he was with the others in the upper room there (Acts 1:13). Christian tradition sends him on to preach in Greece, Syria and Asia Minor, and links his last years with Hierapolis, near modern Denizli in Turkey.[^wikipedia-philip-the-apostle][^wikipedia-hierapolis]"
+      ],
+      "family": [
+        "The Gospels name no parents, wife or children for Philip. He came from the same town as the brothers Andrew and Peter (John 1:44).",
+        "Later writers fill the gap. Clement of Alexandria, quoted by Eusebius, said that Philip had children and gave his daughters in marriage, and Polycrates spoke of his daughters buried at Hierapolis and Ephesus.[^eusebius-church-history-3] The Acts of Philip gives him a sister, Mariamne, who travels and preaches with him.[^wikipedia-acts-of-philip]"
+      ],
+      "role": [
+        "Philip was one of the Twelve. Every list in Matthew, Mark, Luke and Acts names him fifth, after the two pairs of brothers, and Matthew and Luke pair him with Bartholomew (Matthew 10:3; Luke 6:14).[^wikipedia-philip-the-apostle]",
+        "In John's Gospel he is a bringer. He brought Nathanael to Jesus (John 1:45-46), and when Greeks came to the feast it was Philip they asked (John 12:21). He had a Greek name, and may have spoken Greek.[^wikipedia-philip-the-apostle]"
+      ],
+      "story": [
+        "Jesus found Philip and told him, “Follow Me” (John 1:43). Philip found Nathanael: “We have found the One Moses wrote about in the Law, the One the prophets foretold—Jesus of Nazareth, the son of Joseph” (John 1:45). When Nathanael asked whether anything good could come from Nazareth, Philip answered, “Come and see” (John 1:46).",
+        "When a great crowd came, Jesus asked Philip, “Where can we buy bread for these people to eat?” John adds, “He was asking this to test him, for He knew what He was about to do.” Philip counted the cost: “Two hundred denarii would not buy enough bread for each of them to have a small piece” (John 6:5-7). Then Jesus fed the crowd from five loaves and two fish.",
+        "At the Passover in Jerusalem some Greeks came to Philip and said, “Sir, we want to see Jesus.” Philip told Andrew, and the two went and told Jesus (John 12:21-22).",
+        "At the Last Supper Philip said, “Lord, show us the Father, and that will be enough for us.” Jesus answered, “Philip, I have been with you all this time, and still you do not know Me? Anyone who has seen Me has seen the Father” (John 14:8-9).",
+        "Philip's last appearance in the Bible is in the upper room after Jesus' ascension, praying with the other apostles, the women and Jesus' mother and brothers (Acts 1:13-14)."
+      ],
+      "words": [
+        "Philip's words in John are few and plain. To Nathanael: “Come and see” (John 1:46). To Jesus, over the hungry crowd: “Two hundred denarii would not buy enough bread for each of them to have a small piece” (John 6:7). At the supper: “Lord, show us the Father, and that will be enough for us” (John 14:8)."
+      ],
+      "character": [
+        "Philip comes across as eager to share and quick to count. He did not argue with Nathanael's doubt; he invited him. Faced with five thousand people, he worked out the cost in wages, and Jesus used the moment to test him (John 6:6).",
+        "His request at the supper shows a man who had followed Jesus for years and still wanted more to be shown. Jesus' answer to him, “Anyone who has seen Me has seen the Father” (John 14:9), gave Him the occasion to teach that He and the Father are one in this way.[^wikipedia-philip-the-apostle]"
+      ],
+      "allies-rivals": [
+        "Philip is often found with Andrew, who came from the same town. The two go together to bring the Greeks to Jesus (John 12:22), and both speak up at the feeding of the crowd (John 6:7-9). His friend Nathanael, whom he brought to Jesus, is often identified with Bartholomew, the apostle named beside Philip in the lists.[^wikipedia-philip-the-apostle]",
+        "The Gospels give him no enemies by name. In the Acts of Philip, his opponent is the proconsul of Hierapolis.[^wikipedia-acts-of-philip]"
+      ],
+      "end": [
+        "The New Testament does not say how Philip died. The Acts of Philip, a book from the fourth century, says he was crucified upside down at Hierapolis. He would not let the crowd take him down. Another story says he was beheaded there.[^wikipedia-philip-the-apostle]",
+        "Polycrates, a second-century bishop of Ephesus, wrote that “Philip, one of the twelve apostles” lay buried at Hierapolis.[^eusebius-church-history-3] Others think the early writers confused him with Philip the evangelist.[^wikipedia-philip-the-evangelist] In 2011 the Italian archaeologist Francesco D'Andria said he had found Philip's tomb in a church at Hierapolis; it was empty.[^wikipedia-philip-the-apostle]"
+      ],
+      "later": [
+        "Pilgrims came to Hierapolis for centuries, and the marble floors of the church over the tomb were worn down by their feet. In 2012 the Ecumenical Patriarch Bartholomew led the liturgy there.[^wikipedia-philip-the-apostle]",
+        "Some of his relics are kept in the crypt of the Basilica of the Twelve Apostles in Rome. The Roman Catholic Church keeps his feast with James the Less on May 3; the Eastern Orthodox Church keeps it on November 14, the day before the Nativity Fast, which is sometimes called Philip's Fast.[^wikipedia-philip-the-apostle]"
+      ],
+      "outside": [
+        "No record outside Christian writings names Philip. The early writers on his later life include Clement of Alexandria and Polycrates, both quoted by Eusebius in the fourth century.[^eusebius-church-history-3]",
+        "The Acts of Philip, best known from a fourteenth-century manuscript found on Mount Athos in 1974, tells of miracles and preaching with Bartholomew and Mariamne.[^wikipedia-acts-of-philip] The Nag Hammadi books found in 1945 include a Gospel of Philip and a Letter of Peter to Philip, which asks him to rejoin the other apostles.[^wikipedia-philip-the-apostle]"
+      ],
+      "art": [
+        "Philip is shown with a cross, sometimes with two loaves, after his answer about bread in John 6. A sixth-century bread stamp from Hierapolis shows him holding bread.[^wikipedia-philip-the-apostle]",
+        "Jusepe de Ribera's “The Martyrdom of Saint Philip,” painted in 1639 and now in the Prado in Madrid, was long thought to show Bartholomew. Only in 1953 was the subject shown to be Philip.[^wikipedia-the-martyrdom-of-saint-philip] He is also the patron saint of hatters.[^wikipedia-philip-the-apostle]"
+      ],
+      "questions": [
+        "Why do you think Philip answered Nathanael's doubt with “Come and see” instead of an argument?",
+        "What was Jesus testing when He asked Philip where to buy bread?",
+        "What did Jesus mean by “Anyone who has seen Me has seen the Father”?"
+      ]
+    },
+    "hover": {
+      "role": "One of the Twelve, from Bethsaida",
+      "when-where": "Galilee, first century AD",
+      "story": "Brought Nathanael: “Come and see”"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "5th",
+          "label": "his place in every list of the Twelve",
+          "source": "wikipedia-philip-the-apostle"
+        }
+      ],
+      "end": [
+        {
+          "value": "2011",
+          "label": "an empty tomb at Hierapolis named as his",
+          "source": "wikipedia-philip-the-apostle"
+        }
+      ]
+    },
+    "callouts": {
+      "short": {
+        "kind": "look-closer",
+        "text": "There are two Philips. The apostle was one of the Twelve, from Bethsaida. Philip the evangelist was one of the seven in Acts 6. He lived in Caesarea and had four daughters who prophesied (Acts 21:8-9).[^wikipedia-philip-the-apostle][^wikipedia-philip-the-evangelist]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "Which Philip was buried at Hierapolis? Polycrates calls him one of the Twelve, but another early writer gives him the four prophetess daughters of Philip the evangelist.[^eusebius-church-history-3]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "In the Orthodox Church, the forty-day fast before Christmas begins the day after Philip's feast, so it is sometimes called Philip's Fast.[^wikipedia-philip-the-apostle]"
+      }
+    }
+  }
 }

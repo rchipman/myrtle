@@ -19,16 +19,183 @@
     {
       "text": "Acts says Aquila was a native of Pontus who had come from Italy with his wife Priscilla, and that Paul stayed and worked with them as a tentmaker.",
       "certainty": "scripture",
-      "refs": ["Acts 18:2-3"]
+      "refs": ["Acts 18:2-3"],
+      "section": "when-where"
+    },
+    {
+      "text": "Priscilla and Aquila sailed with Paul from Corinth to Ephesus and there explained the way of God more accurately to Apollos.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:18-19", "Acts 18:26"],
+      "section": "story"
     },
     {
       "text": "Paul greets Aquila and Prisca as his fellow workers in Christ Jesus.",
       "certainty": "scripture",
-      "refs": ["Rom 16:3-5"]
+      "refs": ["Rom 16:3-5"],
+      "section": "role"
+    },
+    {
+      "text": "Paul sends greetings from Aquila and Prisca and the church that meets at their house.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:19"],
+      "section": "role"
+    },
+    {
+      "text": "The Roman writer Suetonius says Claudius expelled the Jews from Rome because they kept rioting at the instigation of one Chrestus. Most scholars take this to be the expulsion Acts mentions.",
+      "certainty": "consensus",
+      "sources": ["suetonius-claudius", "wikipedia-suetonius-on-christians"],
+      "section": "outside"
+    },
+    {
+      "text": "When did Claudius order the Jews out of Rome?",
+      "certainty": "debated",
+      "refs": ["Acts 18:2"],
+      "sources": [
+        "wikipedia-priscilla-and-aquila",
+        "wikipedia-suetonius-on-christians"
+      ],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "About the year 49",
+          "text": "Most scholars, Joseph Fitzmyer among them, date the expulsion to about 49 or 50, which fits Acts' “recently come from Italy” and Gallio's years in Corinth.",
+          "sources": [
+            "wikipedia-priscilla-and-aquila",
+            "wikipedia-suetonius-on-christians"
+          ]
+        },
+        {
+          "label": "About the year 41",
+          "text": "Jerome Murphy-O'Connor and others prefer an earlier date, early in Claudius's reign.",
+          "sources": ["wikipedia-priscilla-and-aquila"]
+        }
+      ]
+    },
+    {
+      "text": "Who was the Chrestus whom Suetonius blamed for the riots?",
+      "certainty": "debated",
+      "sources": ["wikipedia-suetonius-on-christians"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Christ",
+          "text": "Most scholars think Chrestus is a slip for Christus, and that the riots came from arguments among Rome's Jews about Jesus.",
+          "sources": ["wikipedia-suetonius-on-christians"]
+        },
+        {
+          "label": "Someone else",
+          "text": "A growing number take Chrestus as a local agitator. It was a common name in Rome, where over a hundred people called Chrestus are known.",
+          "sources": ["wikipedia-suetonius-on-christians"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Rom 16:3-5", "Acts 18:2-3"]
+    "passages": [
+      "Acts 18:1-3",
+      "Acts 18:18-19",
+      "Acts 18:24-28",
+      "Rom 16:3-5",
+      "1Cor 16:19",
+      "2Tim 4:19"
+    ],
+    "people": ["priscilla", "paul", "apollos"],
+    "places": ["pontus", "rome", "corinth", "ephesus", "cenchreae"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Aquila was a Jewish tentmaker from Pontus, on the Black Sea coast of what is now Turkey. With his wife Priscilla he left Rome when the emperor Claudius ordered the Jews out. In Corinth they took in Paul, who worked beside them at the same trade. They went on with him to Ephesus, taught the gifted preacher Apollos, and held a church in their home. Paul says they risked their lives for him.[^wikipedia-priscilla-and-aquila]"
+      ],
+      "when-where": [
+        "Aquila was “a native of Pontus” (Acts 18:2), a Roman province along the southern shore of the Black Sea.[^wikipedia-pontus-region] He had lived in Rome until Claudius “had ordered all the Jews to leave Rome” (Acts 18:2). Most scholars date that order to about the year 49, though some place it earlier.[^wikipedia-suetonius-on-christians][^wikipedia-priscilla-and-aquila]",
+        "Paul met him in Corinth, and Acts says Gallio was governor there while Paul stayed (Acts 18:12). An inscription found at Delphi dates Gallio's time in office to about 51 and 52.[^wikipedia-gallio-inscription] Aquila later lived in Ephesus (Acts 18:19; 1 Corinthians 16:8, 19), and Paul's letter to Rome greets him in Rome (Romans 16:3)."
+      ],
+      "family": [
+        "His wife was Priscilla, whom Paul calls by the fuller form of her name, Prisca (Acts 18:2; Romans 16:3). Every time the Bible names either of them, it names both. No parents or children are mentioned.[^wikipedia-priscilla-and-aquila]",
+        "Aquila is a Latin name that means eagle. Acts calls him “a Jew named Aquila” (Acts 18:2) and does not say when he came to believe in Jesus."
+      ],
+      "role": [
+        "Aquila earned his living making tents, and Paul “stayed and worked with them because they were tentmakers by trade, just as he was” (Acts 18:3). Their home and workshop gave Paul a base in Corinth.",
+        "Paul counts Aquila and Prisca as “my fellow workers in Christ Jesus” (Romans 16:3). In two cities a church met in their house (1 Corinthians 16:19; Romans 16:5)."
+      ],
+      "story": [
+        "Expelled from Rome, Aquila and Priscilla settled in Corinth. When Paul arrived from Athens, he found them, moved in, and worked with them while he preached in the synagogue each Sabbath (Acts 18:1-4). He stayed in Corinth a year and a half (Acts 18:11).",
+        "When Paul left, the couple sailed with him for Syria. At Ephesus he left them and went on (Acts 18:18-19). There they heard Apollos, a learned speaker from Alexandria who “knew only the baptism of John.” They “took him aside and explained to him the way of God more accurately” (Acts 18:25-26). Apollos went on to Corinth and was “a great help” to the believers there (Acts 18:27).",
+        "When Paul wrote 1 Corinthians from Ephesus, Aquila and Prisca sent greetings with the church in their house (1 Corinthians 16:19). By the time he wrote Romans, it seems they were back in Rome, since he greets them and the church that meets at their house (Romans 16:3-5).",
+        "At some point they put themselves in danger for Paul: they “risked their lives for me,” he says. “Not only I but all the churches of the Gentiles are grateful to them” (Romans 16:4). The Bible does not say what happened. The last mention of them is a greeting in 2 Timothy (2 Timothy 4:19)."
+      ],
+      "words": [
+        "The Bible records no words spoken by Aquila. What he is remembered for is what he and Priscilla did: they made a home for Paul, taught Apollos in private, and opened their house to a church (Acts 18:3, 26; 1 Corinthians 16:19)."
+      ],
+      "character": [
+        "Aquila comes across as hard-working, generous and willing to move. He and Priscilla were uprooted from Rome, then settled in Corinth, Ephesus and Rome again, opening their home each time.",
+        "Their teaching of Apollos was done quietly. They did not correct him in the synagogue but “took him aside” (Acts 18:26). In the Greek text the couple is named six times; the names in Acts 18:19 are added by translators. Priscilla comes first four times, and Aquila only twice (Acts 18:2; 1 Corinthians 16:19). The Bible does not explain why.[^wikipedia-priscilla-and-aquila]"
+      ],
+      "allies-rivals": [
+        "His partner in everything was Priscilla. Paul was their guest, workmate and friend, and Apollos their pupil for a time (Acts 18:3, 26).",
+        "Acts names no personal enemy of Aquila's. The danger he faced came through his ties to Paul, whose preaching stirred trouble in both Corinth and Ephesus (Acts 18:12; 19:23-29)."
+      ],
+      "end": [
+        "The Bible does not say how or when Aquila died. A later tradition says he and Priscilla died as martyrs together.[^wikipedia-priscilla-and-aquila]",
+        "Another tradition says Paul made Aquila a bishop in Asia Minor, and an early church order, the Apostolic Constitutions, lists him among the first bishops there.[^wikipedia-priscilla-and-aquila]"
+      ],
+      "later": [
+        "Churches still remember the couple together. Catholics and Anglicans keep their feast on July 8. The Greek Orthodox remember them together on February 13, and Aquila alone, as an apostle, on July 14.[^wikipedia-priscilla-and-aquila]",
+        "Some scholars, such as Ruth Hoppin, have even proposed that Priscilla wrote the letter to the Hebrews, perhaps with her name left off. It is one of many guesses about a letter that does not name its author.[^wikipedia-priscilla-and-aquila][^wikipedia-authorship-of-hebrews]"
+      ],
+      "outside": [
+        "The Roman historian Suetonius, writing early in the 2nd century, says of Claudius: “Since the Jews constantly made disturbances at the instigation of Chrestus, he expelled them from Rome.” Most scholars think this is the order that drove Aquila and Priscilla to Corinth.[^suetonius-claudius][^wikipedia-suetonius-on-christians]",
+        "Whether Chrestus means Christ is debated. Many think the quarrels were over Jesus among Rome's Jews; others think Chrestus was simply a troublemaker with a common name.[^wikipedia-suetonius-on-christians]",
+        "Aquila should not be confused with Aquila of Sinope, also from Pontus, who made a Greek translation of the Hebrew Bible about the year 130.[^wikipedia-aquila-of-sinope]"
+      ],
+      "art": [
+        "In the 1600s Jan van de Venne painted Paul writing while Priscilla spins and Aquila works at a loom. The couple also appear in an old Greek book of saints made for the emperor Basil II, and in a Bible picture by Harold Copping.[^wikipedia-priscilla-and-aquila]"
+      ],
+      "questions": [
+        "How might a shared trade have helped Paul's work in Corinth?",
+        "Why do you think Priscilla is usually named before Aquila?",
+        "What can we learn from the way they corrected Apollos?"
+      ]
+    },
+    "hover": {
+      "role": "Tentmaker and Paul's fellow worker",
+      "when-where": "Rome, Corinth and Ephesus, about 50",
+      "story": "Taught Apollos with Priscilla"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 49",
+          "label": "Claudius orders the Jews out of Rome",
+          "source": "wikipedia-suetonius-on-christians"
+        }
+      ],
+      "character": [
+        {
+          "value": "2 of 6",
+          "label": "times Aquila is named before Priscilla",
+          "source": "wikipedia-priscilla-and-aquila"
+        }
+      ],
+      "later": [
+        {
+          "value": "8 July",
+          "label": "the couple's feast, Catholic and Anglican",
+          "source": "wikipedia-priscilla-and-aquila"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "look-closer",
+        "text": "Aquila and Priscilla never appear apart. In four of the six places the Greek names them, Priscilla comes first.[^wikipedia-priscilla-and-aquila]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Suetonius blamed riots in Rome on a man called Chrestus. Was that Christ, garbled, or a local troublemaker? Scholars are divided, though most lean to Christ.[^wikipedia-suetonius-on-christians]"
+      }
+    }
+  }
 }

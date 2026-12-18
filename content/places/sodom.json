@@ -17,27 +17,93 @@
     {
       "text": "Lot pitched his tent toward Sodom, whose people were very wicked.",
       "certainty": "scripture",
-      "refs": ["Gen 13:12-13"]
+      "refs": ["Gen 13:12-13"],
+      "section": "events"
     },
     {
       "text": "The LORD rained burning sulfur on Sodom and Gomorrah.",
       "certainty": "scripture",
-      "refs": ["Gen 19:24-25"]
+      "refs": ["Gen 19:24-25"],
+      "section": "events"
     },
     {
       "text": "Lamentations says Jerusalem's punishment was greater than Sodom's, which was overthrown in an instant.",
       "certainty": "scripture",
-      "refs": ["Lam 4:6"]
+      "refs": ["Lam 4:6"],
+      "section": "events"
     },
     {
       "text": "Its site is unknown. Some place it beside the Dead Sea at sites such as Bab edh-Dhra, or under the sea's southern basin, but the evidence is inconclusive.",
       "certainty": "consensus",
-      "sources": ["wikipedia-sodom-and-gomorrah"]
+      "sources": ["wikipedia-sodom-and-gomorrah"],
+      "section": "today"
+    },
+    {
+      "text": "Where was Sodom?",
+      "certainty": "debated",
+      "refs": ["Gen 13:10-12", "Gen 14:3"],
+      "sources": [
+        "wikipedia-sodom-and-gomorrah",
+        "wikipedia-bab-edh-dhra",
+        "wikipedia-tall-el-hammam"
+      ],
+      "section": "today",
+      "positions": [
+        {
+          "label": "South of the Dead Sea",
+          "text": "Some scholars, among them Bryant Wood, place the cities of the plain at the Early Bronze Age towns on the sea's southeast shore, Bab edh-Dhra for Sodom and Numeira for Gomorrah. Critics answer that Bab edh-Dhra is small, lies outside the area Genesis 13 describes, and was abandoned about 2350 BC, before most scholars date the patriarchs.",
+          "sources": ["wikipedia-bab-edh-dhra", "wikipedia-numeira"]
+        },
+        {
+          "label": "North of the Dead Sea",
+          "text": "Steven Collins of Trinity Southwest University, who has dug at Tall el-Hammam in Jordan since the 2000s, argues that Lot's view over “the whole plain of the Jordan” (Genesis 13:10) points to the north end of the sea. Many scholars reject the link, and archaeologists warn that the Sodom label encourages looting.",
+          "sources": ["wikipedia-tall-el-hammam"]
+        },
+        {
+          "label": "Under the water, or unknown",
+          "text": "Some think the cities lie flooded beneath the southern basin of the sea. Many scholars hold that no site can yet be named.",
+          "sources": ["wikipedia-sodom-and-gomorrah"]
+        }
+      ]
+    },
+    {
+      "text": "What was the sin of Sodom?",
+      "certainty": "debated",
+      "refs": ["Gen 19:4-9", "Ezek 16:49-50", "Jude 1:7"],
+      "sources": ["wikipedia-sodom-and-gomorrah"],
+      "section": "daily-life",
+      "positions": [
+        {
+          "label": "Pride and cruelty",
+          "text": "Ezekiel names pride, plenty and neglect of the poor (Ezekiel 16:49). Rabbinic writings tell of a city that punished kindness to the poor and cheated strangers, and Jon Levenson links it to the Mishnah's saying “What is mine is mine; what is yours is yours.” On this view the mob at Lot's door broke the law of hospitality.",
+          "sources": ["wikipedia-sodom-and-gomorrah"]
+        },
+        {
+          "label": "Sexual sin",
+          "text": "Jude says the cities “indulged in sexual immorality and pursued strange flesh” (Jude 1:7), and many Christian interpreters have read the story chiefly as about sexual sin, a reading that grew dominant in the Middle Ages. Others, such as Jay Michaelson, see the mob's threatened assault as the way the city broke hospitality, not the heart of its sin.",
+          "sources": ["wikipedia-sodom-and-gomorrah"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 13:10-13", "Gen 19:1-29", "Lam 4:6"],
-    "people": ["abraham"]
+    "passages": [
+      "Gen 10:19",
+      "Gen 13:10-13",
+      "Gen 14:1-24",
+      "Gen 18:16-33",
+      "Gen 19:1-29",
+      "Deut 29:23",
+      "Isa 1:9-10",
+      "Ezek 16:46-56",
+      "Lam 4:6",
+      "Matt 11:23-24",
+      "Luke 17:28-32",
+      "2Pet 2:6-8",
+      "Jude 1:7"
+    ],
+    "people": ["abraham", "melchizedek"],
+    "places": ["admah", "zeboiim"]
   },
   "location": {
     "lat": 31.20849,
@@ -45,5 +111,127 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Sodom was one of the “cities of the plain” in the Jordan Valley, near the Dead Sea, where Abraham's nephew Lot chose to live (Genesis 13:12). Genesis tells how God destroyed it with Gomorrah by “sulfur and fire” (Genesis 19:24), and only Lot and his two daughters survived. Its ruins have never been found for certain.[^wikipedia-sodom-and-gomorrah] Ever after, the prophets and Jesus used its name as the picture of sudden, total judgment."
+      ],
+      "today": [
+        "No one knows where Sodom stood. The Bible places it in “the whole plain of the Jordan” (Genesis 13:10) by the Salt Sea, the Dead Sea of today.[^wikipedia-sodom-and-gomorrah][^wikipedia-dead-sea] Proposals include Bab edh-Dhra near the southeast shore in Jordan, Tall el-Hammam about 12.6 km northeast of the sea, also in Jordan, and the flooded southern basin. None is proven.[^wikipedia-bab-edh-dhra][^wikipedia-tall-el-hammam][^wikipedia-sodom-and-gomorrah]",
+        "The name lives on in the landscape. Mount Sodom, Har Sedom in Hebrew, is a ridge of salt on the southwest shore in Israel. The Talmud calls the lake the Sea of Sodom, and its Arabic name, Birket Lut, means the Sea of Lot.[^wikipedia-mount-sodom][^wikipedia-dead-sea] The sea itself is shrinking: its surface was about 440 m below sea level in 2025 and drops more than 1 m a year, and its southern end is now cut off and diked into salt pans.[^wikipedia-dead-sea]"
+      ],
+      "size": [
+        "The Bible gives no size or population. Sodom had a king and a gate, so it was probably a walled town ruling its own district, one of five allied cities with Gomorrah, Admah, Zeboiim and Bela, also called Zoar (Genesis 14:2). The Greek geographer Strabo heard from locals that there had once been thirteen towns in the region, “of which Sodom was the metropolis.”[^wikipedia-sodom-and-gomorrah]",
+        "The candidate sites differ a great deal. Bab edh-Dhra covers about 10 acres, about 4 hectares, a figure critics use against it.[^wikipedia-bab-edh-dhra] Tall el-Hammam covers about 36 hectares, about 26 of them inside its walls.[^wikipedia-tall-el-hammam]"
+      ],
+      "setting": [
+        "Before its fall the plain was rich. Lot saw that it was “well watered like the garden of the LORD, like the land of Egypt” (Genesis 13:10). Genesis also marks it as the edge of Canaan, whose borders ran “toward Sodom, Gomorrah, Admah, and Zeboiim” (Genesis 10:19).",
+        "Nearby lay the Valley of Siddim, which Genesis identifies with the Salt Sea, and it “was full of tar pits” (Genesis 14:3, 10). Greek and Latin writers called the lake Asphaltites for the bitumen that floats on it, and Josephus placed it near ancient Sodom.[^wikipedia-dead-sea][^wikipedia-sodom-and-gomorrah] The lake is one of the saltiest in the world, about 34 percent salt in 2011, nearly ten times saltier than the ocean.[^wikipedia-dead-sea]"
+      ],
+      "rulers": [
+        "Genesis names one king, Bera king of Sodom (Genesis 14:2). For twelve years he and his allies served Chedorlaomer king of Elam, then rebelled in the thirteenth year (Genesis 14:4). After Abram's rescue the king of Sodom offered him the goods, but Abram refused “even a thread, or a strap of a sandal” (Genesis 14:23)."
+      ],
+      "history": [
+        "The Bible tells Sodom's story in three steps: Lot settles there (Genesis 13), its king is defeated and its people carried off in the war of the four kings against five (Genesis 14), and the city is destroyed (Genesis 19). Genesis gives no date, and the story cannot be placed on a calendar.[^wikipedia-sodom-and-gomorrah]",
+        "The proposed sites end at very different times. Bab edh-Dhra was abandoned about 2350 BC, though Kris Udd has argued for a later date, about 2000 to 1950 BC.[^wikipedia-bab-edh-dhra] Tall el-Hammam was largest in the Middle Bronze Age and was lived in, on and off, into Roman times.[^wikipedia-tall-el-hammam] Neither fits the story exactly, which is why the question stays open.[^wikipedia-bab-edh-dhra][^wikipedia-tall-el-hammam]"
+      ],
+      "events": [
+        "Lot chose the plain and “pitched his tent toward Sodom,” though “the men of Sodom were wicked, sinning greatly against the LORD” (Genesis 13:12-13). When four kings from the east defeated Sodom's king, they carried Lot off, “since Lot was living in Sodom,” and Abram rescued him (Genesis 14:12-16).",
+        "The LORD told Abraham, “The outcry against Sodom and Gomorrah is great” (Genesis 18:20). Abraham pleaded for the city: “Will not the Judge of all the earth do what is right?” (Genesis 18:25). He asked God to spare it for fifty righteous people, then forty-five, forty, thirty, twenty and ten, and God answered, “On account of the ten, I will not destroy it” (Genesis 18:32).",
+        "Two angels came to Sodom in the evening, and Lot took them into his house. The men of the city surrounded the house and demanded the visitors, and the angels struck them blind (Genesis 19:1-11). At daybreak the angels led Lot, his wife and his two daughters out, but his sons-in-law “thought he was joking” (Genesis 19:14-16).",
+        "Then “the LORD rained down sulfur and fire on Sodom and Gomorrah” (Genesis 19:24). Lot's wife looked back, “and she became a pillar of salt” (Genesis 19:26). In the morning Abraham looked toward the plain “and he saw the smoke rising from the land like smoke from a furnace” (Genesis 19:28)."
+      ],
+      "people": [
+        "Lot, Abraham's nephew, who lived in the city and “was sitting in the gateway” when the angels came (Genesis 19:1). His wife, who looked back, and his two daughters, who escaped with him to Zoar (Genesis 19:15-23). Bera, king of Sodom (Genesis 14:2).",
+        "Second Peter calls Lot “a righteous man distressed by the depraved conduct of the lawless” (2 Peter 2:7)."
+      ],
+      "stood": [
+        "Genesis mentions a city gateway, where Lot sat, a public square where the visitors offered to spend the night, and houses with doors that could be shut and barred (Genesis 19:1-2, 6-10).",
+        "The candidate sites show what towns of the region were like. Bab edh-Dhra was walled, and beside it lies a vast cemetery, with shaft tombs, charnel houses of mudbrick and later stone mound tombs.[^wikipedia-bab-edh-dhra] Tall el-Hammam had a high upper mound about 30 m above the plain and a large walled lower town.[^wikipedia-tall-el-hammam]"
+      ],
+      "daily-life": [
+        "The Bible pictures ordinary town life on a fertile plain. Jesus said that in Lot's day “People were eating and drinking, buying and selling, planting and building” (Luke 17:28). The Valley of Siddim's tar pits (Genesis 14:10) point to bitumen, which was later gathered from the lake and used in Egypt for mummies.[^wikipedia-dead-sea]",
+        "Ezekiel gives the city's character: “She and her daughters were arrogant, overfed, and complacent; they did not help the poor and needy” (Ezekiel 16:49). Jewish tradition expanded this into stories of a city that cheated strangers and made it a crime to give bread to the poor.[^wikipedia-sodom-and-gomorrah] What Sodom's sin chiefly was is still argued, as the debated claim below sets out."
+      ],
+      "archaeology": [
+        "William F. Albright found Bab edh-Dhra in 1924. Paul Lapp dug its cemetery from 1965 to 1967, and Walter Rast and Thomas Schaub dug the town from 1975 to 1981 and surveyed other Early Bronze sites on the southeast shore, among them Numeira.[^wikipedia-bab-edh-dhra][^wikipedia-sodom-and-gomorrah] The cemetery is estimated to hold some 20,000 shaft tombs and over half a million burials.[^wikipedia-bab-edh-dhra] Numeira was a small walled town, about half a hectare, burned at the end of its life and never lived in again.[^wikipedia-numeira]",
+        "At Tall el-Hammam, digs led by Steven Collins have run since the 2000s.[^wikipedia-tall-el-hammam] In 2021 a paper in Scientific Reports claimed the city was destroyed by an exploding meteor, an airburst. Critics called it pseudoscience, and the journal retracted it on 24 April 2025, citing errors in its methods and data.[^wikipedia-tall-el-hammam]",
+        "In 1976 Giovanni Pettinato claimed that a tablet from Ebla in Syria listed the five cities of the plain. Alfonso Archi showed in 1981 that the names belonged to places in northern Syria, and scholars now agree that Ebla has no bearing on Sodom.[^wikipedia-sodom-and-gomorrah]"
+      ],
+      "visiting": [
+        "There is no site of Sodom to visit. Mount Sodom, in Israel's Judaean Desert Nature Reserve on the southwest shore of the Dead Sea, is a ridge of salt about 8 km long, and one of its salt pillars is named Lot's Wife.[^wikipedia-mount-sodom] Bab edh-Dhra and Tall el-Hammam are archaeological sites in Jordan.[^wikipedia-bab-edh-dhra][^wikipedia-tall-el-hammam]"
+      ]
+    },
+    "hover": {
+      "today": "Site unknown, by the Dead Sea",
+      "events": "Lot, Abraham's plea, fire and salt"
+    },
+    "eras": {
+      "patriarchs": "Lot's city, destroyed in Genesis 19",
+      "exodus": "Gone; Moses' picture of ruin",
+      "divided-kingdom": "The prophets' byword for judgment",
+      "exile": "Ezekiel's sister of Jerusalem",
+      "jesus": "Jesus' warning to unrepentant towns",
+      "after-the-bible": "Site unknown; Mount Sodom keeps name"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~440 m",
+          "label": "Dead Sea surface below sea level, 2025",
+          "source": "wikipedia-dead-sea"
+        }
+      ],
+      "size": [
+        {
+          "value": "~4 ha",
+          "label": "Bab edh-Dhra, one candidate",
+          "source": "wikipedia-bab-edh-dhra"
+        },
+        {
+          "value": "~36 ha",
+          "label": "Tall el-Hammam, another candidate",
+          "source": "wikipedia-tall-el-hammam"
+        }
+      ],
+      "setting": [
+        {
+          "value": "34.2%",
+          "label": "salt in the Dead Sea, 2011",
+          "source": "wikipedia-dead-sea"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "~20,000",
+          "label": "shaft tombs estimated at Bab edh-Dhra",
+          "source": "wikipedia-bab-edh-dhra"
+        },
+        {
+          "value": "2025",
+          "label": "the airburst paper retracted",
+          "source": "wikipedia-tall-el-hammam"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "The city is lost, but its name is not. English once called the Dead Sea the Lake of Sodom, the Talmud calls it the Sea of Sodom, and in Arabic it is the Sea of Lot.[^wikipedia-dead-sea]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Genesis says only that Lot's wife looked back. Later tellings fill in why: the Book of Jasher says she resented her husband's guests and gave them away by asking the neighbors for salt, and the Quran says she stayed behind with those who were destroyed.[^wikipedia-sodom-and-gomorrah]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "A 2021 paper claimed an exploding meteor flattened Tall el-Hammam, and it was widely reported as the end of Sodom. Critics found altered images and unmet criteria, and Scientific Reports retracted the paper in April 2025.[^wikipedia-tall-el-hammam]"
+      },
+      "visiting": {
+        "kind": "did-you-know",
+        "text": "Mount Sodom is about 80 percent rock salt and is still being pushed upward, about 3.5 mm a year. Weather carves pillars out of it, and one of them is called Lot's Wife.[^wikipedia-mount-sodom]"
+      }
+    }
+  }
 }

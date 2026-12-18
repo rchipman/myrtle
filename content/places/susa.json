@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "שׁוּשַׁן",
+    "text": "שׁוּשַׁן",
     "translit": "Shushan"
   },
   "aliases": ["Shushan"],
@@ -17,27 +17,109 @@
     {
       "text": "Daniel saw himself in a vision in the citadel of Susa, in the province of Elam.",
       "certainty": "scripture",
-      "refs": ["Dan 8:2"]
+      "refs": ["Dan 8:2"],
+      "section": "events"
     },
     {
       "text": "Nehemiah was in the citadel of Susa when he heard about Jerusalem.",
       "certainty": "scripture",
-      "refs": ["Neh 1:1"]
+      "refs": ["Neh 1:1"],
+      "section": "events"
     },
     {
       "text": "King Xerxes sat on his royal throne in the citadel of Susa.",
       "certainty": "scripture",
-      "refs": ["Esth 1:2"]
+      "refs": ["Esth 1:2"],
+      "section": "events"
     },
     {
       "text": "Susa was the winter capital of the Achaemenid Persian Empire, where Darius the Great built a palace. Its ruins lie by the town of Shush and became a UNESCO World Heritage Site in 2015.",
       "certainty": "consensus",
-      "sources": ["wikipedia-susa"]
+      "sources": ["wikipedia-susa"],
+      "section": "today"
+    },
+    {
+      "text": "Is the story of Esther at Susa history?",
+      "certainty": "debated",
+      "refs": ["Esth 1:1-2"],
+      "sources": ["wikipedia-book-of-esther"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "A historical novella",
+          "text": "Most scholars read Esther as a story set in a real empire and a real court but told to explain the feast of Purim. John Barton calls it a kind of novella, and Jon Levenson a historical novella set in the Persian empire. They point to its neat symmetry, its large numbers and its silence about known events, while Herodotus names Amestris as Xerxes' queen.",
+          "sources": ["wikipedia-book-of-esther"]
+        },
+        {
+          "label": "History",
+          "text": "Others, among them Tremper Longman and Raymond Dillard, and Karen Jobes, hold that its problems can be resolved and that it presents itself as history. They note that the writer knows Persian customs, palaces and month names well.",
+          "sources": ["wikipedia-book-of-esther"]
+        }
+      ]
+    },
+    {
+      "text": "Which river was the Ulai of Daniel 8?",
+      "certainty": "debated",
+      "refs": ["Dan 8:2", "Dan 8:16"],
+      "sources": ["wikipedia-karkheh-river"],
+      "section": "setting",
+      "positions": [
+        {
+          "label": "The Karkheh",
+          "text": "The archaeologist Daniel Potts identifies the Ulai with the modern Karkheh, which flows a kilometre or two west of the ruins.",
+          "sources": ["wikipedia-karkheh-river"]
+        },
+        {
+          "label": "Not certain",
+          "text": "Rivers near Susa have shifted their beds, and a second stream, the Shaur, runs close by, so the ancient names Ulai, Eulaeus and Choaspes cannot be matched to today's rivers with certainty.",
+          "sources": ["wikipedia-karkheh-river"]
+        }
+      ]
+    },
+    {
+      "text": "Is Daniel buried at Susa?",
+      "certainty": "debated",
+      "sources": ["wikipedia-tomb-of-daniel"],
+      "section": "visiting",
+      "positions": [
+        {
+          "label": "Jewish and Muslim tradition",
+          "text": "A shrine at Shush has long been honored as Daniel's tomb. Arab writers of the 800s and 900s tell of a coffin found at Susa in AD 638, and Benjamin of Tudela was shown the tomb in the 1160s.",
+          "sources": ["wikipedia-tomb-of-daniel"]
+        },
+        {
+          "label": "Not known",
+          "text": "The Book of Daniel does not say where he died, and other towns, among them Kirkuk, Mosul and Samarkand, also claim his grave. The Susa tomb is a tradition, not a proven site.",
+          "sources": ["wikipedia-tomb-of-daniel"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Dan 8:2", "Neh 1:1", "Esth 1:2"],
-    "people": ["daniel"]
+    "passages": [
+      "Ezra 4:9",
+      "Neh 1:1-4",
+      "Neh 2:1-8",
+      "Esth 1:1-8",
+      "Esth 2:3-8",
+      "Esth 3:15",
+      "Esth 4:16",
+      "Esth 8:14-15",
+      "Esth 9:11-18",
+      "Dan 8:1-2",
+      "Dan 8:16"
+    ],
+    "people": [
+      "daniel",
+      "nehemiah",
+      "esther",
+      "mordecai",
+      "ahasuerus",
+      "vashti",
+      "haman",
+      "artaxerxes"
+    ],
+    "places": ["persia"]
   },
   "location": {
     "lat": 32.18922,
@@ -45,5 +127,142 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Susa was one of the oldest cities in the world and a royal capital of the Persian kings, on the plain of what is now southwest Iran. The Bible calls it Shushan. Daniel saw a vision there, Nehemiah served the king there as cupbearer, and the whole story of Esther takes place in its palace. Its ruins, by the town of Shush, are a UNESCO World Heritage Site.[^wikipedia-susa]"
+      ],
+      "today": [
+        "The ruins of Susa lie beside the town of Shush in Khuzestan Province, southwest Iran, at the foot of the Zagros Mountains and about 250 km east of the Tigris River.[^wikipedia-susa] The ancient city itself is no longer lived in. Shush, the capital of Shush County, had 64,960 people in 2005.[^wikipedia-susa]",
+        "UNESCO listed Susa as a World Heritage Site in July 2015.[^wikipedia-susa] The site has suffered from the spread of the modern town, erosion, illegal digging, and shelling from Iraq during the border conflict of 1974 and 1975.[^wikipedia-palace-of-darius-in-susa]"
+      ],
+      "size": [
+        "Susa began as two mounds, the Acropolis of about 7 hectares and the Apadana of about 6.3 hectares, which grew together into a town of about 18 hectares. It was largest much later: in the Sasanian period, after the Bible, it spread over more than 400 hectares.[^wikipedia-susa] No population figure survives for the city of Esther and Nehemiah.",
+        "As a capital it ruled far more than its own walls. Esther pictures Xerxes reigning “over 127 provinces from India to Cush” (Esther 1:1), and Susa was one of four capitals of the Persian Empire.[^wikipedia-susa]"
+      ],
+      "setting": [
+        "Susa stood on the plain between the Karkheh and Dez rivers, at the edge of the Zagros Mountains.[^wikipedia-susa] The Karkheh, which the Greeks probably knew as the Choaspes, flows a kilometre or two west of the ruins, and its water was said to be so sweet that it was kept for the Persian kings to drink.[^wikipedia-karkheh-river]",
+        "The Bible places it “in the province of Elam,” beside “the Ulai Canal” (Daniel 8:2). Which river or channel the Ulai was is uncertain, as the debated claim below sets out.[^wikipedia-karkheh-river] The Persian palace stood on a raised platform about 15 m high.[^wikipedia-palace-of-darius-in-susa]"
+      ],
+      "rulers": [
+        "Elamite: founded as early as 4200 BC, Susa became the capital of Elam, whose kings in its heyday called themselves “king of Anshan and Susa.”[^wikipedia-susa][^wikipedia-elam] Assyrian: Ashurbanipal leveled the city in 647 BC. The Medes took it in 617 BC.[^wikipedia-susa]",
+        "Persian: Cyrus the Great took Susa in 540 or 539 BC, and Darius the Great built his palace there. Greek: Alexander's forces took it after the satrap surrendered, and under the Seleucid kings it was renamed Seleucia on the Eulaeus. Parthian: it broke away from the Seleucids about 147 BC.[^wikipedia-susa][^wikipedia-palace-of-darius-in-susa]",
+        "After the Bible: the Sasanian kings destroyed it twice, the second time rebuilding it, Arab Muslim armies took it in the 600s, and the Mongols razed it in 1218. In the 1400s much of its population moved to Dezful.[^wikipedia-susa]"
+      ],
+      "history": [
+        "Carbon dating puts the first settlement as early as 4200 BC.[^wikipedia-susa] For centuries Susa passed between the powers of Mesopotamia and the highlands of Elam, and in the Middle Elamite period it was the region's capital.[^wikipedia-elam] Elamite kings brought home war trophies from Mesopotamia, among them the stone of Hammurabi's laws, carried to Susa about 1175 BC.[^wikipedia-susa][^wikipedia-elam]",
+        "In 647 BC Ashurbanipal of Assyria wrote, “I destroyed the ziggurat of Susa.”[^wikipedia-susa] The city rose again under Persia. Darius the Great made it a favored capital and built a great palace, which his successors added to. It burned in the reign of Artaxerxes I and was partly restored by Artaxerxes II.[^wikipedia-palace-of-darius-in-susa]",
+        "Alexander's Macedonians plundered the palace in December 330 BC, and in 324 BC Alexander held a mass wedding of Macedonians and Persians at Susa.[^wikipedia-palace-of-darius-in-susa][^wikipedia-susa] The city lived on under Seleucids, Parthians and Sasanians, then slowly declined after the Mongols.[^wikipedia-susa]"
+      ],
+      "events": [
+        "Daniel, in the third year of Belshazzar, “saw himself in the citadel of Susa, in the province of Elam,” beside the Ulai (Daniel 8:2). There he heard a voice “calling from between the banks of the Ulai: ‘Gabriel, explain the vision to this man’” (Daniel 8:16).",
+        "Nehemiah was “in the citadel of Susa” when his brother Hanani brought news that “The wall of Jerusalem is broken down” (Nehemiah 1:1-3). He wept, fasted and prayed. Some months later, serving wine to King Artaxerxes, he asked to be sent to rebuild the city, and the king agreed (Nehemiah 2:1-8). That was the king's twentieth year, 445 or 444 BC.[^wikipedia-nehemiah]",
+        "The book of Esther is set here. Xerxes “sat on his royal throne in the citadel of Susa” (Esther 1:2) and held a feast in “the garden court of the royal palace” (Esther 1:5). Vashti was put aside, and Esther, the cousin Mordecai had raised, was taken into the palace (Esther 2:5-8).",
+        "When Haman's decree against the Jews went out, “the city of Susa was in confusion” (Esther 3:15). Esther asked the Jews of Susa to fast for her before she went to the king: “And if I perish, I perish!” (Esther 4:16). When the decree was turned, “the city of Susa shouted and rejoiced” (Esther 8:15).",
+        "The Jews of Susa defended themselves for two days, the thirteenth and fourteenth of Adar, and rested on the fifteenth (Esther 9:18). For that reason Purim is kept on the fifteenth, called Shushan Purim, in cities walled since Joshua's time, which today in practice means Jerusalem.[^wikipedia-purim]",
+        "Earlier, “the Elamites of Susa” were among the peoples who wrote to the Persian king against the rebuilding of Jerusalem (Ezra 4:9)."
+      ],
+      "people": [
+        "Daniel, in his vision (Daniel 8:2). Nehemiah, cupbearer to Artaxerxes I (Nehemiah 1:11).[^wikipedia-nehemiah] Mordecai, “a Jewish man from the tribe of Benjamin” at the citadel (Esther 2:5), and Esther, who became queen. Xerxes, the Ahasuerus of the Hebrew, who reigned 486 to 465 BC, and his queen Vashti.[^wikipedia-book-of-esther] Haman, and Hegai, the king's eunuch in charge of the women (Esther 2:3).",
+        "Outside the Bible: Darius the Great, who built the palace, and Alexander the Great, who held his mass wedding here.[^wikipedia-palace-of-darius-in-susa][^wikipedia-susa]"
+      ],
+      "stood": [
+        "The Elamite city had a ziggurat, the one Ashurbanipal boasted of destroying.[^wikipedia-susa] The Persian city had Darius's palace on its high platform, with an Apadana, a great columned hall like the one at Persepolis, its columns topped by pairs of bulls.[^wikipedia-palace-of-darius-in-susa] Its walls were faced with glazed bricks, among them the Frieze of Archers.[^wikipedia-susa]",
+        "Darius's building inscription lists where everything came from: cedar from Lebanon, gold from Sardis and Bactria, silver and ebony from Egypt, ivory from Nubia, Sind and Arachosia, and craftsmen from Babylonia, Ionia, Media and Egypt.[^wikipedia-palace-of-darius-in-susa] Esther describes the palace court with “marble pillars” and couches of gold and silver on “a mosaic pavement of porphyry, marble, mother-of-pearl, and other costly stones” (Esther 1:6).",
+        "Today a castle stands on the Acropolis mound. It was built under Jacques de Morgan, the French excavator, from ancient bricks taken from the site.[^wikipedia-susa]"
+      ],
+      "daily-life": [
+        "Susa was a city of trade long before Persia. Digs on its Acropolis found carnelian beads, seals and shell bracelets from the Indus Valley, from about 2600 to 1700 BC.[^wikipedia-elam]",
+        "Under Persia it was a court city, and the Bible shows that world: the king's cupbearer (Nehemiah 1:11), royal scribes writing “to each province in its own script, to every people in their own language” (Esther 8:9), and couriers who “rode out in haste on their royal horses” (Esther 8:14). Few clay tablets have been found at Susa, unlike the great archive at Persepolis, so much of its everyday life is unknown.[^wikipedia-palace-of-darius-in-susa]"
+      ],
+      "archaeology": [
+        "Henry Rawlinson looked at the site in 1836, and William Loftus dug there in 1851 and identified it as Susa. Marcel and Jane Dieulafoy began the French excavations in 1885 and 1886. Jacques de Morgan dug from 1897 to 1911, Roman Ghirshman from 1946 to 1967 and Jean Perrot from 1969 to 1979.[^wikipedia-susa]",
+        "De Morgan's team found the victory stele of Naram-Sin, the bronze statue of Queen Napir-Asu, and, in 1901, the stone stele carved with the Code of Hammurabi, which Elamites had carried to Susa about 1175 BC.[^wikipedia-susa][^wikipedia-code-of-hammurabi] From the Persian palace came glazed brick reliefs, among them the Frieze of Archers. Many of these finds are now in the Louvre in Paris.[^wikipedia-susa]"
+      ],
+      "visiting": [
+        "The ruins lie beside the town of Shush and are a UNESCO World Heritage Site, with the castle built by de Morgan standing on the Acropolis mound.[^wikipedia-susa] The shrine known as the Tomb of Daniel is in the town and is visited by local Muslims and by Iran's Jewish community.[^wikipedia-tomb-of-daniel] Many of Susa's best finds are in the Louvre.[^wikipedia-susa] Travelers should check current advice before visiting Iran."
+      ]
+    },
+    "hover": {
+      "today": "Ruins at Shush, southwest Iran",
+      "events": "Esther's palace; Nehemiah's news"
+    },
+    "eras": {
+      "divided-kingdom": "Capital of Elam; Assyria sacks it",
+      "exile": "Daniel's vision by the Ulai",
+      "return": "Persian capital of Esther, Nehemiah",
+      "jesus": "A Parthian city, once Seleucid",
+      "early-church": "A Parthian city of Iran",
+      "after-the-bible": "Ruins at Shush; UNESCO site"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "64,960",
+          "label": "people in Shush, 2005",
+          "source": "wikipedia-susa"
+        },
+        {
+          "value": "2015",
+          "label": "a UNESCO World Heritage Site",
+          "source": "wikipedia-susa"
+        }
+      ],
+      "size": [
+        {
+          "value": "~18 ha",
+          "label": "the early town, two mounds joined",
+          "source": "wikipedia-susa"
+        },
+        {
+          "value": "400+ ha",
+          "label": "at its largest, Sasanian times",
+          "source": "wikipedia-susa"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~250 km",
+          "label": "east of the Tigris",
+          "source": "wikipedia-susa"
+        },
+        {
+          "value": "15 m",
+          "label": "the palace platform's height",
+          "source": "wikipedia-palace-of-darius-in-susa"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1851",
+          "label": "Loftus identifies the site",
+          "source": "wikipedia-susa"
+        },
+        {
+          "value": "1901",
+          "label": "Hammurabi's law stele found",
+          "source": "wikipedia-susa"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "did-you-know",
+        "text": "Because the Jews of Susa fought on the fourteenth of Adar and rested on the fifteenth, Purim is kept a day late in cities walled since Joshua's time. Today, in practice, only Jerusalem keeps this Shushan Purim.[^wikipedia-purim]"
+      },
+      "stood": {
+        "kind": "look-closer",
+        "text": "Darius's foundation text reads like a map of his empire: cedar from Lebanon, gold from Sardis and Bactria, turquoise from Chorasmia, ivory from Nubia and India, and stone columns from a village in Elam.[^wikipedia-palace-of-darius-in-susa]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "Hammurabi's law code, one of the most famous texts from Babylon, was found not in Babylon but at Susa in 1901. Elamite raiders had carried it off as a trophy about 1175 BC.[^wikipedia-susa][^wikipedia-code-of-hammurabi]"
+      },
+      "visiting": {
+        "kind": "in-dispute",
+        "text": "The Bible never says where Daniel died. The shrine at Shush is one of several places that claim his tomb, alongside sites in Kirkuk, Mosul and Samarkand, and Benjamin of Tudela, shown it in the 1160s, wrote that it did not hold his remains.[^wikipedia-tomb-of-daniel]"
+      }
+    }
+  }
 }

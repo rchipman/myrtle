@@ -17,27 +17,90 @@
     {
       "text": "Carmel was one of the towns in the hill country of Judah.",
       "certainty": "scripture",
-      "refs": ["Josh 15:55"]
+      "refs": ["Josh 15:55"],
+      "section": "setting"
     },
     {
       "text": "Saul set up a monument for himself at Carmel.",
       "certainty": "scripture",
-      "refs": ["1Sam 15:12"]
+      "refs": ["1Sam 15:12"],
+      "section": "events"
     },
     {
       "text": "Nabal lived in Maon but kept his business and his flocks in Carmel.",
       "certainty": "scripture",
-      "refs": ["1Sam 25:2"]
+      "refs": ["1Sam 25:2"],
+      "section": "events"
     },
     {
       "text": "Abigail, David's wife, came from Carmel.",
       "certainty": "scripture",
-      "refs": ["1Sam 27:3"]
+      "refs": ["1Sam 27:3"],
+      "section": "people"
+    },
+    {
+      "text": "Carmel is generally identified with Khirbet al-Karmil, a Palestinian village about 12 km south of Hebron.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-carmel-biblical-settlement",
+        "wikipedia-al-karmil"
+      ],
+      "section": "today"
+    },
+    {
+      "text": "Does 2 Chronicles 26:10 mean that King Uzziah kept vineyards at Carmel?",
+      "certainty": "debated",
+      "refs": ["2Chr 26:10"],
+      "sources": ["jvl-ej-carmel", "bdb-karmel-3759"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "The town",
+          "text": "The Encyclopaedia Judaica reads the verse's Hebrew word karmel as this town, and says Uzziah still had vineyards at Carmel.",
+          "sources": ["jvl-ej-carmel"]
+        },
+        {
+          "label": "Fertile land",
+          "text": "The Hebrew word karmel also means a planted field or garden land. Brown, Driver and Briggs list this verse under that sense, set against “the hills,” and the BSB reads “the fertile fields.”",
+          "sources": ["bdb-karmel-3759"]
+        }
+      ]
+    },
+    {
+      "text": "Why did the Jewish town at Carmel fade in late Roman times?",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-al-karmil",
+        "wikipedia-carmel-biblical-settlement"
+      ],
+      "section": "history",
+      "positions": [
+        {
+          "label": "A move to Susiya",
+          "text": "The archaeologist Avraham Negev proposed that Rome garrisoned Carmel only after the Bar Kokhba revolt, and that most of its Jewish people moved between about AD 150 and 300 to Khirbet Susiya, about 2 km away.",
+          "sources": ["wikipedia-al-karmil"]
+        },
+        {
+          "label": "A slow decline",
+          "text": "Others hold that the Jewish settlement went on prospering until the Persian invasion of the early 600s, then shrank as the market for its wine fell away.",
+          "sources": ["wikipedia-carmel-biblical-settlement"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Sam 15:12", "1Sam 25:2-40"],
-    "people": ["nabal", "abigail", "david", "saul"]
+    "passages": [
+      "Josh 15:55",
+      "1Sam 15:12",
+      "1Sam 25:2-42",
+      "1Sam 27:3",
+      "1Sam 30:5",
+      "2Sam 2:2",
+      "2Sam 3:3",
+      "2Sam 23:35"
+    ],
+    "people": ["nabal", "abigail", "david", "saul", "samuel"],
+    "places": ["hebron", "ziph", "mount-carmel"]
   },
   "location": {
     "lat": 31.422876,
@@ -45,5 +108,111 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Carmel was a small town in the hill country of Judah, south of Hebron, and not the famous Mount Carmel by the sea in the north. Saul set up a monument to himself here after his war with the Amalekites. It is best known as the home of Nabal, a rich sheep owner, and his wife Abigail, who later married David. Its ruins lie at the village of al-Karmil, in the West Bank.[^wikipedia-carmel-biblical-settlement][^wikipedia-al-karmil]"
+      ],
+      "today": [
+        "Carmel is generally identified with Khirbet al-Karmil, a Palestinian village about 12 km south of Hebron in the Hebron Governorate of the West Bank. The village is in Area A, under Palestinian control.[^wikipedia-al-karmil][^wikipedia-carmel-biblical-settlement] Distances given for it vary a little, from about 11 km in one count to about 15 km in the Encyclopaedia Judaica.[^wikipedia-carmel-biblical-settlement][^jvl-ej-carmel]",
+        "An Israeli settlement close by, also called Carmel, took the biblical name.[^wikipedia-al-karmil] The Palestinian Central Bureau of Statistics counted 9,740 people under the village in 2017; a Jordanian count in 1961 had found 146.[^wikipedia-al-karmil]"
+      ],
+      "size": [
+        "Carmel was a town, not a city. Joshua lists it among a group of hill-country towns with Maon, Ziph and Juttah (Joshua 15:55). No count of its people in Bible times survives.",
+        "In late Roman times Eusebius called it a village, and the Encyclopaedia Judaica notes his description of it as a large Jewish village with a Roman garrison.[^wikipedia-al-karmil][^jvl-ej-carmel] By the Byzantine period it had room for at least two churches, and perhaps three.[^jvl-ej-carmel][^wikipedia-al-karmil]"
+      ],
+      "setting": [
+        "The town sat on the southeastern edge of the Hebron hills, toward the wilderness where David hid from Saul (1 Samuel 25:4).[^wikipedia-carmel-biblical-settlement] It was a land for sheep and goats. Nabal, who lived at nearby Maon, kept his business at Carmel, “a thousand goats and three thousand sheep, which he was shearing in Carmel” (1 Samuel 25:2).",
+        "Water made the place. Carmel had the only steady spring in the area, and its water was gathered in a built pool.[^wikipedia-carmel-biblical-settlement] The British survey of 1874 measured a fine masonry reservoir about 117 by 74 feet, fed by a rock-cut tunnel from a spring in a cave, and found it full in October.[^wikipedia-al-karmil] An old road ran north from it to Jerusalem.[^wikipedia-al-karmil]"
+      ],
+      "rulers": [
+        "Iron Age: a town of Judah (Joshua 15:55), near Hebron, which Joshua gave to Caleb (Joshua 15:13); Nabal himself was “a Calebite” (1 Samuel 25:3). Whether Uzziah kept vineyards here is debated (see below).",
+        "Roman: a garrison post by the early 300s AD; the Notitia Dignitatum, a Roman list of the late 300s, places a unit of Illyrian cavalry at “Chermula,” part of the frontier line of Palaestina.[^wikipedia-al-karmil][^jvl-ej-carmel] Byzantine rule followed. Crusader: a castle, first named in 1175 and destroyed in 1187.[^wikipedia-al-karmil] By the 1220s the geographer Yaqut knew “Kirmil” as a village in the Hebron district.[^wikipedia-al-karmil] Jordan counted the village in its census of 1961 and Israel in 1967; today it is in Area A, under Palestinian control.[^wikipedia-al-karmil]"
+      ],
+      "history": [
+        "Carmel enters history in the Bible, in the days of Saul and David. The Bible says little more of it after David's day.",
+        "In Roman times it was a Jewish village with a Roman garrison.[^jvl-ej-carmel] When and why the Jewish town faded is debated: Avraham Negev proposed a move to nearby Susiya after the Bar Kokhba revolt, while another view has it prospering until the Persian invasion of the early 600s.[^wikipedia-al-karmil][^wikipedia-carmel-biblical-settlement] Churches were built in the Byzantine period.[^wikipedia-al-karmil]",
+        "In 1172 or 1173 King Amalric of Jerusalem gathered his army at Carmel beside its large reservoir, and the Crusaders raised a castle that fell in 1187.[^wikipedia-al-karmil] Edward Robinson came in 1838 and described wide ruins, with at least two churches and the castle; Victor Guérin followed in 1863.[^wikipedia-al-karmil]"
+      ],
+      "events": [
+        "After his war against the Amalekites, Saul came here. Samuel was told, “Saul has gone to Carmel, and behold, he has set up a monument for himself and has turned and gone down to Gilgal” (1 Samuel 15:12). When Samuel caught up with him, he told Saul that the LORD “has rejected you as king over Israel” (1 Samuel 15:26).",
+        "Hiding from Saul in the wilderness, David's band had guarded Nabal's shepherds. At shearing time David sent ten young men to Carmel to ask for food (1 Samuel 25:5-8). Nabal refused: “Who is David? Who is this son of Jesse?” (1 Samuel 25:10). One of Nabal's own servants told Abigail that David's men “were a wall around us, both day and night” (1 Samuel 25:16).",
+        "David set out with about four hundred men (1 Samuel 25:13). Abigail met him on the road with bread, wine, sheep, raisins and figs, and talked him out of revenge (1 Samuel 25:18-31). David answered, “Blessed is your discernment, and blessed are you, because today you kept me from bloodshed” (1 Samuel 25:33).",
+        "When Nabal heard what had happened, “his heart failed within him, and he became like a stone,” and about ten days later he died (1 Samuel 25:37-38). David's servants then came “to Abigail at Carmel” to ask her to be his wife, and she went with them (1 Samuel 25:40-42)."
+      ],
+      "people": [
+        "Nabal, “a very wealthy man” whose business was in Carmel (1 Samuel 25:2). Abigail, “an intelligent and beautiful woman” (1 Samuel 25:3), afterward called “Abigail of Carmel” (1 Samuel 27:3) and the mother of David's second son, Chileab, also called Daniel (2 Samuel 3:3; 1 Chronicles 3:1).",
+        "Hezro the Carmelite, one of David's mighty warriors (2 Samuel 23:35; 1 Chronicles 11:37); the Encyclopaedia Judaica takes him to be from this town.[^jvl-ej-carmel]"
+      ],
+      "stood": [
+        "The Bible names one structure: the monument that Saul set up for himself (1 Samuel 15:12). The Bible does not describe it.",
+        "What can be seen today is later. The big reservoir, Birkat al-Karmil, still holds water.[^wikipedia-al-karmil] The ruins of a Crusader castle stand on the site, with Byzantine churches and tomb caves.[^jvl-ej-carmel] One church stood on the town's west side, built about the 500s or 600s, with the outlines of two more just to its north and south, and a monastery church lay south of the town.[^wikipedia-carmel-biblical-settlement][^wikipedia-al-karmil] In about 1860 the French traveler Guillaume-Rey saw a large square building with four corner towers, which he took for a travelers' inn.[^wikipedia-al-karmil]"
+      ],
+      "daily-life": [
+        "Carmel lived by its flocks. Shearing was a feast: David's men came “on the day of a feast,” and Nabal had bread, water and meat ready for his shearers (1 Samuel 25:8, 11). Abigail's gift shows what the farms gave: loaves, wine, sheep, roasted grain, raisins and cakes of figs (1 Samuel 25:18).",
+        "In Roman times the Jewish town made wine, and the loss of its wine markets is one reason given for its decline.[^wikipedia-carmel-biblical-settlement] The people of al-Karmil today, many from nearby Yatta, still live by sheep herding, dry farming and orchards.[^wikipedia-al-karmil]"
+      ],
+      "archaeology": [
+        "Edward Robinson recorded its ruins in 1838, and Claude Conder and Herbert Kitchener of the Survey of Western Palestine measured the reservoir in 1874.[^wikipedia-al-karmil] The scholar A. E. Mader surveyed it between 1911 and 1914 and watched villagers from Yatta cutting the old stones for building; one house used half of an inscribed Byzantine lintel.[^wikipedia-al-karmil]",
+        "A relief of the Greek hero Hercules was found just north of the reservoir during the British Mandate, and Byzantine pottery has been found there.[^wikipedia-al-karmil]"
+      ],
+      "visiting": [
+        "Al-Karmil is a living village in Area A of the West Bank. The old reservoir is now a public park with a swimming pool, terraces and a spring.[^wikipedia-al-karmil] Anyone planning a visit should check current travel advice for the area first."
+      ]
+    },
+    "hover": {
+      "today": "Al-Karmil village, south of Hebron",
+      "events": "Nabal's shearing; Abigail and David"
+    },
+    "eras": {
+      "conquest-judges": "A hill town of Judah",
+      "kingdom": "Saul's monument; Nabal and Abigail",
+      "divided-kingdom": "Uzziah's vineyards? (debated)",
+      "after-the-bible": "Al-Karmil village, West Bank"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~12 km",
+          "label": "south of Hebron",
+          "source": "wikipedia-al-karmil"
+        },
+        {
+          "value": "9,740",
+          "label": "people in the village, 2017 census",
+          "source": "wikipedia-al-karmil"
+        }
+      ],
+      "setting": [
+        {
+          "value": "117 × 74 ft",
+          "label": "the masonry reservoir, measured 1874",
+          "source": "wikipedia-al-karmil"
+        }
+      ],
+      "history": [
+        {
+          "value": "1175–1187",
+          "label": "the Crusader castle, first named then destroyed",
+          "source": "wikipedia-al-karmil"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "The Bible has two Carmels. This one is a town in the dry south of Judah. The other is Mount Carmel, the ridge in the north where Elijah faced the prophets of Baal (1 Kings 18:19-20). When Isaiah speaks of “the splendor of Carmel” (Isaiah 35:2), he means the mountain, not Nabal's town.[^jvl-ej-carmel]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Abigail calls her husband a fool, punning on his name: “he lives up to his name: His name means Fool, and folly accompanies him” (1 Samuel 25:25). The Hebrew word nabal means a fool, someone who acts senselessly.[^bdb-nabal-5036]"
+      },
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "2 Chronicles 26:10 says Uzziah had vinedressers in the hill country and in karmel. The Encyclopaedia Judaica reads that as this town, where Uzziah kept vineyards. The lexicon of Brown, Driver and Briggs lists the verse under the plain word for garden land, and the BSB reads “the fertile fields.”[^jvl-ej-carmel][^bdb-karmel-3759]"
+      }
+    }
+  }
 }
