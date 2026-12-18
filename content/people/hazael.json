@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "חֲזָהאֵל",
-    "translit": "Ḥazaʾel"
+    "translit": "Ḥazaʾel",
+    "meaning": "probably God sees"
   },
   "aliases": [],
   "placeholder": "king-foreign",
@@ -17,28 +18,212 @@
     {
       "text": "Elisha wept, telling Hazael of the evil he would do to the Israelites.",
       "certainty": "scripture",
-      "refs": ["2Kgs 8:12"]
+      "refs": ["2Kgs 8:12"],
+      "section": "words"
     },
     {
       "text": "Hazael smothered Ben-hadad with a wet cloth and reigned in his place.",
       "certainty": "scripture",
-      "refs": ["2Kgs 8:15"]
+      "refs": ["2Kgs 8:15"],
+      "section": "story"
     },
     {
       "text": "Hazael defeated Israel throughout its territory.",
       "certainty": "scripture",
-      "refs": ["2Kgs 10:32"]
+      "refs": ["2Kgs 10:32"],
+      "section": "story"
     },
     {
       "text": "Many scholars think Hazael set up the Tel Dan stele, which claims a victory over the kings of Israel and of the house of David.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hazael", "wikipedia-tel-dan-stele"]
+      "sources": ["wikipedia-hazael", "wikipedia-tel-dan-stele"],
+      "section": "outside"
+    },
+    {
+      "text": "The LORD told Elijah to anoint Hazael king over Aram, beside Jehu over Israel.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 19:15-17"],
+      "section": "role"
+    },
+    {
+      "text": "Hazael captured Gath and turned toward Jerusalem, and Joash of Judah paid him off with the temple and palace treasures.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 12:17-18"],
+      "section": "story"
+    },
+    {
+      "text": "When Hazael died, his son Ben-hadad reigned, and Jehoash of Israel took back the cities Hazael had taken.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 13:24-25"],
+      "section": "end"
+    },
+    {
+      "text": "Assyrian records call Hazael a son of a nobody, a phrase for a usurper with no royal father.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-son-of-a-nobody", "wikipedia-hadadezer"],
+      "section": "family"
+    },
+    {
+      "text": "In 841 BC Shalmaneser III of Assyria shut Hazael inside Damascus and wasted his land, but could not take the city.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shalmaneser-iii"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Bronze horse pieces found at Samos and Eretria in Greece, and ivories from Arslan Tash in Syria, carry Hazael's name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hazael"],
+      "section": "outside"
+    },
+    {
+      "text": "Who killed Joram and Ahaziah?",
+      "certainty": "debated",
+      "refs": ["2Kgs 9:24-27"],
+      "sources": ["wikipedia-tel-dan-stele", "wesolowski-jehu-or-hazael"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Jehu",
+          "text": "Kings says Jehu and his men killed both kings. Some scholars think Hazael's stele claims credit for Jehu's coup, as kings often did.",
+          "sources": ["wikipedia-ahaziah-of-judah", "wesolowski-jehu-or-hazael"]
+        },
+        {
+          "label": "Hazael, or both",
+          "text": "The Tel Dan stele seems to boast that its author killed both kings. Some think Jehu acted as Hazael's ally; others doubt how the broken lines are restored.",
+          "sources": [
+            "wikipedia-tel-dan-stele",
+            "wesolowski-jehu-or-hazael",
+            "snl-tel-dan-stele"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Josephus says the people of Damascus still honored Ben-hadad and Hazael as gods in his day.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-9"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["2Kgs 8:7-15", "2Kgs 10:32", "2Kgs 12:17-18", "2Kgs 13:3-24"],
-    "people": ["elisha", "ben-hadad", "jehu", "joash"],
-    "places": ["damascus"]
+    "passages": [
+      "1Kgs 19:15-17",
+      "2Kgs 8:7-15",
+      "2Kgs 8:28-29",
+      "2Kgs 10:32-33",
+      "2Kgs 12:17-18",
+      "2Kgs 13:3-25",
+      "Amos 1:3-5"
+    ],
+    "people": [
+      "elisha",
+      "elijah",
+      "ben-hadad",
+      "joram",
+      "ahaziah",
+      "jehu",
+      "joash"
+    ],
+    "places": [
+      "damascus",
+      "ramoth-gilead",
+      "gilead",
+      "bashan",
+      "gath",
+      "jerusalem"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Hazael was an officer of the king of Aram who took the throne in Damascus about 842 BC and ruled for more than forty years. Elisha wept when he met him, foreseeing the harm he would do to Israel. He took Israel's land east of the Jordan, captured the Philistine city of Gath and threatened Jerusalem. Assyrian texts and finds as far off as Greece name him, and he probably set up the Tel Dan stele.[^wikipedia-hazael]"
+      ],
+      "when-where": [
+        "Hazael ruled Aram-Damascus, the Aramean kingdom centred on Damascus, from about 842 to about 796 BC.[^wikipedia-hazael][^wikipedia-aram-damascus] His birthplace is unknown; historians suggest the Bashan region east of Galilee or the Beqaa Valley in Lebanon.[^wikipedia-hazael]",
+        "His reign covers the time of Joram, Jehu and Jehoahaz in Israel, and Ahaziah, Athaliah and Joash in Judah. Under him Aram grew into a small empire that ruled much of Syria and the land of Israel.[^wikipedia-hazael]"
+      ],
+      "family": [
+        "The Bible gives Hazael no father. Assyrian records call him a “son of a nobody,” a phrase they used for usurpers and men of no royal descent.[^wikipedia-son-of-a-nobody] He served the king the Bible calls Ben-hadad, who was possibly Hadadezer of the Assyrian records.[^wikipedia-hadadezer]",
+        "His son was also named Ben-hadad. He took the throne after him and lost many of his father's conquests to Israel (2 Kings 13:24-25).[^wikipedia-aram-damascus]"
+      ],
+      "role": [
+        "Before he was king, Hazael was a trusted officer, sent by the sick king to consult Elisha (2 Kings 8:8). The LORD had already named him to Elijah: “When you arrive, you are to anoint Hazael as king over Aram” (1 Kings 19:15). The Bible never tells of Elijah doing this, and Elisha's meeting with Hazael is usually read as its fulfilment.",
+        "In Kings he is a tool of judgment: “In those days the LORD began to reduce the size of Israel. Hazael defeated the Israelites throughout their territory” (2 Kings 10:32)."
+      ],
+      "story": [
+        "When Elisha came to Damascus, the sick Ben-hadad sent Hazael with a gift of “forty camel loads of every good thing from Damascus” to ask if he would recover (2 Kings 8:9). Elisha's answer was double: “Go and tell him, 'You will surely recover.' But the LORD has shown me that in fact he will die” (2 Kings 8:10). One Hebrew reading instead has Elisha say the king will not recover.",
+        "Elisha stared at him “until Hazael became uncomfortable,” then wept and told him he would be king (2 Kings 8:11-13). Hazael reported only the good news. “But the next day Hazael took a thick cloth, dipped it in water, and spread it over the king's face. So Ben-hadad died, and Hazael reigned in his place” (2 Kings 8:15).",
+        "As king he fought Joram of Israel and Ahaziah of Judah at Ramoth-gilead, and Joram was wounded (2 Kings 8:28-29). He took Gilead and Bashan east of the Jordan (2 Kings 10:33). He captured Gath, then turned on Jerusalem, and Joash of Judah sent him the temple's gold to make him leave (2 Kings 12:17-18).",
+        "Under Jehoahaz of Israel he pressed harder still, until Israel had “fifty horsemen, ten chariots, and ten thousand foot soldiers” left (2 Kings 13:7). “Hazael king of Aram oppressed Israel throughout the reign of Jehoahaz” (2 Kings 13:22)."
+      ],
+      "words": [
+        "Hazael's question to Elisha is the Bible's only window on his mind: “Why is my lord weeping?” Elisha told him: “You will set fire to their fortresses, kill their young men with the sword, dash their little ones to pieces, and rip open their pregnant women” (2 Kings 8:12).",
+        "Hazael answered, “But how could your servant, a mere dog, do such a monstrous thing?” (2 Kings 8:13). It may be shock or false modesty; the text does not say. Then he went home and told his master, “He told me that you would surely recover” (2 Kings 8:14)."
+      ],
+      "character": [
+        "Hazael is ambitious and quick to act. The day after Elisha told him he would be king, the old king was dead. The Bible reports the deed without comment, and some readers ask whether Elisha's words pushed him to it.",
+        "As a ruler he was a capable soldier. He held off Assyria and built Aram into a small empire.[^wikipedia-hazael] Amos remembers his armies' cruelty in Gilead: “they threshed Gilead with sledges of iron” (Amos 1:3)."
+      ],
+      "allies-rivals": [
+        "His chief rivals were the kings of Israel: Joram, then Jehu and Jehoahaz (2 Kings 8:28; 10:32; 13:22). Judah's Joash bought him off rather than fight (2 Kings 12:18).",
+        "His great outside enemy was Assyria. In 841 BC Shalmaneser III forced him to shelter behind the walls of Damascus and wasted his land, but could not take the city.[^wikipedia-shalmaneser-iii] About the same time Jehu paid tribute to Assyria, a scene shown on the Black Obelisk.[^wikipedia-shalmaneser-iii][^wikipedia-black-obelisk-of-shalmaneser-iii]"
+      ],
+      "end": [
+        "Kings says simply, “When Hazael king of Aram died, his son Ben-hadad reigned in his place” (2 Kings 13:24). His death is usually dated about 796 BC.[^wikipedia-hazael]",
+        "His gains did not last. Jehoash of Israel “defeated Ben-hadad three times, and so recovered the cities of Israel” (2 Kings 13:25). Kings explains the turn by the LORD's mercy: “He turned toward them because of His covenant with Abraham, Isaac, and Jacob” (2 Kings 13:23)."
+      ],
+      "later": [
+        "Amos gave the LORD's word against his dynasty: “So I will send fire upon the house of Hazael to consume the citadels of Ben-hadad” (Amos 1:4). Assyrian texts sometimes called the kingdom itself “the house of Hazael.”[^wikipedia-aram-damascus] Damascus fell to Tiglath-pileser III in 733 or 732 BC.[^wikipedia-hazael]",
+        "Josephus, writing in the first century AD, says the people of Damascus still honoured Ben-hadad and Hazael as gods “by reason of their benefactions.”[^josephus-antiquities-9]"
+      ],
+      "outside": [
+        "Hazael is one of the best-attested Aramean kings. Assyrian texts name him as Hadadezer's successor.[^wikipedia-hadadezer] Most scholars think he set up the Tel Dan stele, an Aramaic victory inscription that mentions “the house of David.”[^wikipedia-hazael][^wikipedia-tel-dan-stele]",
+        "Bronze horse pieces, found as offerings at Samos and Eretria in Greece, say “that which Hadad gave to our lord Hazael” in the year he crossed the river. Ivories from Arslan Tash in Syria bear his name.[^wikipedia-hazael] At Gath, now Tell es-Safi, a destruction about 830 BC is linked to his siege, though no inscription names him.[^steinmeyer-2021-destruction-of-gath][^maeir-2001-tell-es-safi-gath]"
+      ],
+      "art": [
+        "Hazael is rarely painted. The closest thing to his likeness are the objects of his court: the ivories that decorated a bed bearing his name, and the bronze horse pieces with a “master of animals” between beasts. They were likely taken as loot when Assyria sacked Damascus, and later reached Greece.[^wikipedia-hazael]"
+      ],
+      "questions": [
+        "Why do you think Elisha wept when he looked at Hazael?",
+        "Did Elisha's words cause Hazael's deed, or only foresee it?",
+        "How can a foreign king be part of God's dealings with Israel in Kings?"
+      ]
+    },
+    "hover": {
+      "role": "King of Aram in Damascus",
+      "when-where": "Damascus, about 842 to 796 BC",
+      "story": "Seized the throne, struck Israel"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 46 years",
+          "label": "his reign, about 842 to 796 BC",
+          "source": "wikipedia-hazael"
+        }
+      ],
+      "allies-rivals": [
+        {
+          "value": "841 BC",
+          "label": "Shalmaneser III shut him inside Damascus",
+          "source": "wikipedia-shalmaneser-iii"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Assyrian scribes called Hazael a “son of a nobody,” their phrase for a usurper with no royal father. The Bible agrees he was no prince: he was the king's servant.[^wikipedia-son-of-a-nobody]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Who killed Joram of Israel and Ahaziah of Judah? Kings says Jehu. The Tel Dan stele, probably Hazael's, seems to claim the deed for its author. Some think Jehu was Hazael's ally.[^wikipedia-tel-dan-stele][^wesolowski-jehu-or-hazael]"
+      },
+      "role": {
+        "kind": "look-closer",
+        "text": "Elijah was told to anoint Hazael (1 Kings 19:15), but the Bible never shows him doing it. Instead Elisha meets Hazael in Damascus and weeps (2 Kings 8:11).[^wikipedia-hazael]"
+      }
+    }
+  }
 }

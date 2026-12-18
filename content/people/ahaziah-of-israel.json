@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "אֲחַזְיָהוּ",
-    "translit": "ʾAḥazyahu"
+    "translit": "ʾAḥazyahu",
+    "meaning": "the LORD has grasped"
   },
   "aliases": [],
   "placeholder": "king-young",
@@ -17,28 +18,144 @@
     {
       "text": "Ahaziah fell through the lattice of his upper room in Samaria and was injured.",
       "certainty": "scripture",
-      "refs": ["2Kgs 1:2"]
+      "refs": ["2Kgs 1:2"],
+      "section": "story"
     },
     {
       "text": "Elijah told him he would not get up from his bed.",
       "certainty": "scripture",
-      "refs": ["2Kgs 1:16"]
+      "refs": ["2Kgs 1:16"],
+      "section": "words"
     },
     {
       "text": "He died, and since he had no son, Jehoram succeeded him.",
       "certainty": "scripture",
-      "refs": ["2Kgs 1:17"]
+      "refs": ["2Kgs 1:17"],
+      "section": "end"
     },
     {
       "text": "He reigned briefly, about 853 to 852 BC, on Edwin Thiele's dating.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ahaziah-of-israel"]
+      "sources": ["wikipedia-ahaziah-of-israel"],
+      "section": "when-where"
+    },
+    {
+      "text": "He followed his father and mother and served Baal, and the writer of Kings judges that he did evil.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 22:52-53"],
+      "section": "role"
+    },
+    {
+      "text": "Twice Elijah called down fire on a captain and fifty men sent to bring him to the king; the third captain begged for mercy.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 1:9-15"],
+      "section": "story"
+    },
+    {
+      "text": "Baal-zebub may mean lord of the flies. Many scholars think it mocks a title such as Baal-zebul, Baal the prince.",
+      "certainty": "debated",
+      "refs": ["2Kgs 1:2"],
+      "sources": ["wikipedia-beelzebub", "je-baal-zebub"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "A mocking name",
+          "text": "Many think Israelite writers changed zebul, prince, to zebub, fly, to scorn the god.",
+          "sources": ["wikipedia-beelzebub"]
+        },
+        {
+          "label": "A real title",
+          "text": "Others take lord of the flies as the god's own title, perhaps for a god who sent away flies and the sickness they carried.",
+          "sources": ["je-baal-zebub", "wikipedia-beelzebub"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Kgs 22:51-53", "2Kgs 1"],
-    "people": ["ahab", "elijah", "joram"],
-    "places": ["samaria", "ekron"]
+    "passages": ["1Kgs 22:40", "1Kgs 22:49-53", "2Kgs 1", "2Chr 20:35-37"],
+    "people": ["ahab", "jezebel", "elijah", "joram", "jehoshaphat", "baal"],
+    "places": ["samaria", "ekron", "moab", "ezion-geber"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ahaziah son of Ahab was king of Israel for about two years, around 853 to 852 BC. He kept up his parents' worship of Baal. After a fall through the lattice of an upper room in Samaria, he sent to ask Baal-zebub, the god of Ekron, if he would recover. Elijah met his messengers and said he would die. He did, and with no son to follow him, his brother Jehoram became king.[^wikipedia-ahaziah-of-israel]"
+      ],
+      "when-where": [
+        "Ahaziah became king “in the seventeenth year of Jehoshaphat's reign over Judah” and “reigned in Samaria two years” (1 Kings 22:51). Kings often counts part of a year as a year, so his reign may have been little more than one. Edwin Thiele dates it 853 to 852 BC; William Albright put it about 850 to 849 BC.[^wikipedia-ahaziah-of-israel]",
+        "He ruled from Samaria, the hill capital built by his grandfather Omri. His kingdom had just lost Ahab in battle against Aram at Ramoth-gilead (1 Kings 22:35-37), and Moab to the east was breaking away (2 Kings 1:1)."
+      ],
+      "family": [
+        "He was the son of Ahab, and the Bible says he walked “in the ways of his father and mother” (1 Kings 22:52), which points to Jezebel as his mother.[^wikipedia-ahaziah-of-israel] His younger brother Jehoram, also called Joram, followed him on the throne (2 Kings 1:17; 3:1).",
+        "Athaliah, a daughter of Ahab, married Jehoram of Judah (2 Kings 8:18), so she was probably Ahaziah's sister. Her son, his nephew, was also named Ahaziah and became king of Judah. Ahaziah of Israel himself “had no son” (2 Kings 1:17)."
+      ],
+      "role": [
+        "Ahaziah was the eighth king of the northern kingdom and the third of Omri's line.[^wikipedia-ahaziah-of-israel] The writer of Kings sums up his reign in religious terms: “Ahaziah served and worshiped Baal, provoking the LORD, the God of Israel, to anger, just as his father had done” (1 Kings 22:53).",
+        "His name, like his brother Jehoram's, carries the name of the LORD: it probably means “the LORD has grasped.”[^wikipedia-ahaziah-of-israel] Yet in a crisis he turned to another god."
+      ],
+      "story": [
+        "Ahaziah “had fallen through the lattice of his upper room in Samaria and injured himself” (2 Kings 1:2). He sent messengers to Ekron, a Philistine city, to ask Baal-zebub whether he would get well. The angel of the LORD sent Elijah to meet them on the road with a question: “Is it because there is no God in Israel that you are on your way to inquire of Baal-zebub?” (2 Kings 1:3).",
+        "The messengers came back early with Elijah's word that the king would not leave his bed. From their description, “a hairy man... with a leather belt around his waist,” Ahaziah knew who it was (2 Kings 1:8).",
+        "He sent a captain with fifty men to bring Elijah down from a hilltop. Twice Elijah called down fire from heaven, and two captains and their men died (2 Kings 1:9-12). The third captain fell on his knees and begged for his life. The angel told Elijah, “Go down with him. Do not be afraid of him” (2 Kings 1:15).",
+        "Elijah went to the king and told him to his face that he would die (2 Kings 1:16). “So Ahaziah died according to the word of the LORD that Elijah had spoken” (2 Kings 1:17)."
+      ],
+      "words": [
+        "Ahaziah's first recorded words are a request to Jehoshaphat: “Let my servants sail with your servants” (1 Kings 22:49). Jehoshaphat said no.",
+        "From his sickbed he gave the order that defines his story: “Go inquire of Baal-zebub, the god of Ekron, whether I will recover from this injury” (2 Kings 1:2). When he heard the stranger described, he said only, “It was Elijah the Tishbite” (2 Kings 1:8). The words aimed at him are sharper: “Is there really no God in Israel for you to inquire of His word?” (2 Kings 1:16)."
+      ],
+      "character": [
+        "Ahaziah appears only in a crisis, and he meets it as his parents might have. Hurt and afraid, he looks abroad for an answer rather than to the God of Israel. Told he will die, he does not repent; he sends soldiers.",
+        "The story is less a portrait of him than a contest between two kinds of power. The king's captains come with orders, “Come down!” (2 Kings 1:9), and the one who survives is the one who kneels."
+      ],
+      "allies-rivals": [
+        "Elijah was his great opponent, as he had been his father's. Abroad, Moab rebelled after Ahab's death (2 Kings 1:1; 3:5), and nothing says Ahaziah put the revolt down; his brother Jehoram later marched against Moab (2 Kings 3:6-7).",
+        "His one known ally was Jehoshaphat of Judah. Kings says Jehoshaphat refused to share his ships with Ahaziah (1 Kings 22:49). Chronicles says they built ships together at Ezion-geber, and the prophet Eliezer told Jehoshaphat, “Because you have allied yourself with Ahaziah, the LORD has destroyed your works” (2 Chronicles 20:37). Readers explain the two accounts in different ways."
+      ],
+      "end": [
+        "Ahaziah died of his injury in Samaria, as Elijah said. “And since he had no son, Jehoram succeeded him” (2 Kings 1:17). The usual closing notice sends readers to “the Book of the Chronicles of the Kings of Israel” (2 Kings 1:18), a record now lost.",
+        "The dating is tangled. 2 Kings 1:17 puts Jehoram's start in the second year of Jehoram of Judah, while 2 Kings 3:1 puts it in Jehoshaphat's eighteenth year. Many scholars explain this with a period when Jehoshaphat and his son reigned together.[^wikipedia-ahaziah-of-israel][^wikipedia-jehoram-of-israel]"
+      ],
+      "later": [
+        "The fire on the captains echoed into the New Testament. When a Samaritan village turned Jesus away, James and John asked, “Lord, do You want us to call down fire from heaven to consume them?” Jesus “turned and rebuked them” (Luke 9:54-55). Some later manuscripts add “as Elijah did.”",
+        "The god Ahaziah consulted also lived on. In the Gospels, Jesus' critics say he drives out demons by “Beelzebul, the prince of demons” (Matthew 12:24), a name most scholars link to Baal-zebub of Ekron.[^wikipedia-beelzebub]"
+      ],
+      "outside": [
+        "No inscription names Ahaziah. Moab's own account of throwing off Israel's rule survives on the Mesha stele, found in 1868, though it names Omri and his son, not Ahaziah.[^wikipedia-mesha-stele][^wikipedia-ahaziah-of-israel]",
+        "Josephus retells the story in his Antiquities. He says Ahaziah fell “as he was coming down from the top of his house” and sent to “the Fly, which was the god of Ekron.”[^josephus-antiquities-9]"
+      ],
+      "art": [
+        "Ahaziah has few pictures of his own. A 1553 book of royal portraits by Guillaume Rouillé gave him an imagined face, and an illustration by Henry Pierce Bone shows him on his sickbed as Elijah foretells his death.[^wikipedia-ahaziah-of-israel] Illustrated Bibles more often show the fire falling on the captains."
+      ],
+      "questions": [
+        "Why might a king of Israel send to a Philistine god for an answer?",
+        "What changed with the third captain?",
+        "Why do you think Jesus rebuked James and John for wanting to call down fire?"
+      ]
+    },
+    "hover": {
+      "role": "King of Israel, son of Ahab",
+      "when-where": "Samaria, about 853 to 852 BC",
+      "story": "Asked Baal-zebub if he would live"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 2 years",
+          "label": "his reign, about 853 to 852 BC",
+          "source": "wikipedia-ahaziah-of-israel"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Two kings named Ahaziah reigned within about twelve years. This one ruled Israel from Samaria. Athaliah's son Ahaziah, probably his nephew, ruled Judah from Jerusalem and was killed in Jehu's revolt.[^wikipedia-ahaziah-of-israel][^wikipedia-ahaziah-of-judah]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "Baal-zebub, the god Ahaziah asked about his injury, may mean “lord of the flies.” Many scholars think the name mocks the god, and it lives on in the Gospels as Beelzebul.[^wikipedia-beelzebub][^je-baal-zebub]"
+      }
+    }
+  }
 }

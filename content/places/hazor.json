@@ -12,27 +12,120 @@
   },
   "aliases": [],
   "placeholder": "place-levant-large",
-  "summary": "The great Canaanite city north of the Sea of Galilee, head of the northern kingdoms. Joshua burned it, and archaeologists found it burned.",
+  "summary": "The great Canaanite city north of the Sea of Galilee, “the head of all these kingdoms.” Joshua burned it, Solomon rebuilt it, and Assyria took it. Who burned its palace is still argued.",
   "claims": [
     {
       "text": "Hazor was the head of all the northern kingdoms, and Joshua burned it.",
       "certainty": "scripture",
-      "refs": ["Josh 11:10-13"]
+      "refs": ["Josh 11:10-13"],
+      "section": "events"
     },
     {
       "text": "Solomon later rebuilt Hazor along with Megiddo and Gezer.",
       "certainty": "scripture",
-      "refs": ["1Kgs 9:15"]
+      "refs": ["1Kgs 9:15"],
+      "section": "rulers"
     },
     {
       "text": "From about 1750 BC to the 9th century BC Hazor was the largest fortified city in the region; its 13th century BC palace was destroyed by fire.",
       "certainty": "consensus",
-      "sources": ["wikipedia-tel-hazor"]
+      "sources": ["wikipedia-tel-hazor"],
+      "section": "size"
+    },
+    {
+      "text": "Jabin king of Canaan, who reigned in Hazor, oppressed Israel for twenty years; his commander was Sisera.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:2-3"],
+      "section": "events"
+    },
+    {
+      "text": "Tiglath-pileser king of Assyria captured Hazor and took the people of Naphtali captive in the days of Pekah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 15:29"],
+      "section": "events"
+    },
+    {
+      "text": "Hazor appears in the Mari letters of the 1700s BC and in the Amarna letters of the 1300s BC, where its king Abdi-Tirshi swears loyalty to Egypt.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-hazor"],
+      "section": "history"
+    },
+    {
+      "text": "Tiglath-pileser III captured Hazor in 732 BC, deported its people and burned the city.",
+      "certainty": "consensus",
+      "refs": ["2Kgs 15:29"],
+      "sources": ["wikipedia-tel-hazor"],
+      "section": "history"
+    },
+    {
+      "text": "Who burned Late Bronze Age Hazor?",
+      "certainty": "debated",
+      "refs": ["Josh 11:10-13"],
+      "sources": [
+        "wikipedia-tel-hazor",
+        "archaeology-burning-of-hazor-1998",
+        "zuckerman-hazor-destruction-2007"
+      ],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Israel",
+          "text": "Yigael Yadin and Amnon Ben-Tor read the great fire as Israel's work. Ben-Tor rules out Egypt, since statues of Egyptian kings were smashed, and the Sea Peoples, whose pottery is missing here.",
+          "sources": [
+            "wikipedia-tel-hazor",
+            "archaeology-burning-of-hazor-1998"
+          ]
+        },
+        {
+          "label": "From within",
+          "text": "Sharon Zuckerman argues the city was already in crisis and that the fire came from inside, by its own people. Israel Finkelstein points to civil strife, the Sea Peoples or the wider collapse of the age.",
+          "sources": ["zuckerman-hazor-destruction-2007", "wikipedia-tel-hazor"]
+        }
+      ]
+    },
+    {
+      "text": "Is Hazor's six-chambered gate Solomon's work, or a century later?",
+      "certainty": "debated",
+      "refs": ["1Kgs 9:15"],
+      "sources": ["wikipedia-tel-hazor"],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "Solomon",
+          "text": "Many archaeologists date the gate and public buildings of Stratum X to Solomon in the 10th century BC.",
+          "sources": ["wikipedia-tel-hazor"]
+        },
+        {
+          "label": "The Omrides",
+          "text": "Israel Finkelstein's low chronology moves them to the early 9th century BC, under the house of Omri.",
+          "sources": ["wikipedia-tel-hazor"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Josh 11:1-13", "Judg 4:2", "1Kgs 9:15"],
-    "people": ["joshua", "jabin-josh-11-1"]
+    "passages": [
+      "Josh 11:1-13",
+      "Josh 12:19",
+      "Josh 19:32-36",
+      "Judg 4:2-3",
+      "Judg 4:17",
+      "Judg 4:23-24",
+      "1Sam 12:9",
+      "1Kgs 9:15",
+      "2Kgs 15:29"
+    ],
+    "people": [
+      "joshua",
+      "jabin-josh-11-1",
+      "sisera",
+      "deborah",
+      "barak",
+      "solomon",
+      "pekah",
+      "tiglath-pileser"
+    ],
+    "places": ["megiddo", "gezer", "canaan", "galilee", "sea-of-galilee"]
   },
   "location": {
     "lat": 33.018333,
@@ -40,5 +133,116 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Hazor was the largest city of Canaan, a high mound with a great lower town, north of the Sea of Galilee. The book of Joshua calls it “the head of all these kingdoms” and says Joshua burned it (Joshua 11:10-11). Its palace did burn in the 1200s BC, though who set the fire is still argued.[^wikipedia-tel-hazor] Solomon rebuilt it, and the Assyrian king Tiglath-pileser took it. The ruins are Tel Hazor, a national park in Israel.[^wikipedia-tel-hazor]"
+      ],
+      "today": [
+        "Hazor is Tel Hazor, in the Upper Galilee of northern Israel, on the northern Korazim plateau, north of the Sea of Galilee.[^wikipedia-tel-hazor] It is a national park.[^wikipedia-tel-hazor]",
+        "In 2005 UNESCO listed it with Megiddo and Beersheba as one World Heritage site, the “Biblical Tels.”[^wikipedia-tel-hazor]"
+      ],
+      "size": [
+        "Hazor was the largest fortified city in the region from about 1750 BC until the 9th century BC.[^wikipedia-tel-hazor] The whole site covers about 80 hectares: an upper city of about 12 hectares, rising some 40 m, and a lower city of more than 70.[^wikipedia-tel-hazor]",
+        "The Israelite town that followed was far smaller. William Dever estimates 500 to 1,000 people in the 9th and 8th centuries BC.[^wikipedia-tel-hazor]"
+      ],
+      "setting": [
+        "Hazor stood in the far north of the land, on the trade roads between Egypt, Syria and Mesopotamia. Letters from Mari, on the Euphrates, already place it on a route linking Hazor, Qatna and Mari.[^wikipedia-tel-hazor]",
+        "The waters of Merom, where Jabin's allies camped (Joshua 11:5), lay somewhere in this northern country; their exact place is not known. When the land was shared out, Hazor fell to the tribe of Naphtali (Joshua 19:32, 36)."
+      ],
+      "rulers": [
+        "Canaanite kings, who wrote to Mari in the 1700s BC and later served Egypt: Abdi-Tirshi swore loyalty to Pharaoh about 1350 BC.[^wikipedia-tel-hazor] Joshua names Jabin as king (Joshua 11:1), and Judges names a Jabin “who reigned in Hazor” in Deborah's day (Judges 4:2).",
+        "Israel, from Solomon, who rebuilt it (1 Kings 9:15). Aram-Damascus in the later 9th century BC, then Israel again, prospering under Jeroboam II.[^wikipedia-tel-hazor] Assyria, from about 732 BC (2 Kings 15:29).[^wikipedia-tel-hazor]"
+      ],
+      "history": [
+        "Egyptian curse texts of the Middle Kingdom already name Hazor, and about 15 letters in the archives of Mari, from about 1775 to 1761 BC, speak of it, its king or its people.[^wikipedia-tel-hazor] In the Amarna letters of the 1300s BC its king is pressed by the Habiru.[^wikipedia-tel-hazor]",
+        "A great fire ended the Canaanite city in the 13th century BC.[^wikipedia-tel-hazor] Later a royal Israelite town with a six-chambered gate rose on the upper mound. An earthquake damaged it in the 8th century BC, perhaps the one Amos 1:1 remembers.[^williams-hazor-stratum-vi] Tiglath-pileser III took it, deported its people and burned it.[^wikipedia-tel-hazor]"
+      ],
+      "events": [
+        "Jabin king of Hazor called the kings of the north, and they “encamped at the waters of Merom to fight against Israel” (Joshua 11:1-5). Joshua defeated them. Then he “captured Hazor and put its king to the sword” (Joshua 11:10). Israel burned none of the cities on their mounds, “except Hazor, which Joshua burned” (Joshua 11:13).",
+        "In Deborah's day the LORD sold Israel to “Jabin king of Canaan, who reigned in Hazor.” Jabin “had nine hundred chariots of iron” and oppressed Israel for twenty years (Judges 4:2-3). Barak routed his commander Sisera, and Israel pressed on “until they destroyed him” (Judges 4:24).",
+        "Solomon used forced labor to build Hazor, Megiddo and Gezer (1 Kings 9:15). In Pekah's day Tiglath-pileser king of Assyria captured Hazor with all the land of Naphtali, “and he took the people as captives to Assyria” (2 Kings 15:29)."
+      ],
+      "people": [
+        "Jabin, its king in Joshua's day (Joshua 11:1), and the Jabin of Deborah's day with his commander Sisera (Judges 4:2). Abdi-Tirshi, its king under Egypt in the Amarna letters.[^wikipedia-tel-hazor]",
+        "Solomon, who rebuilt it (1 Kings 9:15). Pekah, Israel's king when Assyria took it, and Tiglath-pileser III, who took it (2 Kings 15:29)."
+      ],
+      "stood": [
+        "The Canaanite upper city held a palace with a raised courtyard behind massive retaining walls, a grand entrance between two pillars, and walls still standing over 2 m high in places.[^archaeology-burning-of-hazor-1998] The lower city spread over more than 70 hectares below it.[^wikipedia-tel-hazor]",
+        "The Israelite town had the six-chambered gate and public buildings of Stratum X, a citadel on the west, and a water system cut down to the water table. Yadin gave the water system to Ahab, but his date leaned on a Solomonic date for the gate.[^wikipedia-tel-hazor]"
+      ],
+      "daily-life": [
+        "Canaanite Hazor lived by trade and by its farmland. The Mari letters show it in touch with cities as far as the Euphrates.[^wikipedia-tel-hazor] Its scribes wrote in cuneiform, and Hazor has given up more cuneiform tablets than any other site in the southern Levant.[^wikipedia-tel-hazor]",
+        "The later Israelite town was a royal stronghold on the northern frontier, with perhaps 500 to 1,000 people.[^wikipedia-tel-hazor]"
+      ],
+      "archaeology": [
+        "John Garstang made soundings in 1926. Yigael Yadin dug for the Hebrew University from 1955 to 1958 and again in 1968, and Amnon Ben-Tor has led the dig since 1990.[^wikipedia-tel-hazor]",
+        "Ben-Tor's team uncovered the burned Canaanite palace and smashed statues, among them statues of Egyptian kings. He rules out Egypt, the Sea Peoples and rival cities as the attackers, which leaves Israel.[^archaeology-burning-of-hazor-1998] Sharon Zuckerman reads the same ruin as the end of a city in crisis, burned from within.[^zuckerman-hazor-destruction-2007] In 2010 fragments of a cuneiform law code, akin to Hammurabi's, came to light.[^wikipedia-tel-hazor]"
+      ],
+      "visiting": [
+        "Tel Hazor National Park shows the upper city: the Canaanite palace, the Israelite gate and public buildings, and the water system.[^wikipedia-tel-hazor] It is listed with Megiddo, the other great tel of the north, as part of the Biblical Tels.[^wikipedia-tel-hazor]"
+      ]
+    },
+    "hover": {
+      "today": "Tel Hazor, northern Israel",
+      "events": "Burned by Joshua; Jabin's city"
+    },
+    "eras": {
+      "patriarchs": "Greatest city of Canaan",
+      "exodus": "A Canaanite city under Egypt",
+      "conquest-judges": "Burned; Jabin and Sisera",
+      "kingdom": "Rebuilt by Solomon",
+      "divided-kingdom": "Israel's fort; taken by Assyria",
+      "after-the-bible": "Tel Hazor National Park"
+    },
+    "stats": {
+      "size": [
+        {
+          "value": "~80 ha",
+          "label": "the whole site, upper and lower city",
+          "source": "wikipedia-tel-hazor"
+        },
+        {
+          "value": "~12 ha",
+          "label": "the upper city",
+          "source": "wikipedia-tel-hazor"
+        }
+      ],
+      "history": [
+        {
+          "value": "732 BC",
+          "label": "taken and burned by Tiglath-pileser III",
+          "source": "wikipedia-tel-hazor"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1955",
+          "label": "Yadin's first season",
+          "source": "wikipedia-tel-hazor"
+        },
+        {
+          "value": "1990",
+          "label": "Ben-Tor's dig begins",
+          "source": "wikipedia-tel-hazor"
+        }
+      ]
+    },
+    "callouts": {
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Who burned Hazor? The book of Joshua says Joshua did. Amnon Ben-Tor agrees, since Egyptian royal statues were smashed and Sea Peoples' pottery is absent. Sharon Zuckerman sees a city that fell to its own people, and Israel Finkelstein points to strife or the wider collapse of the age.[^archaeology-burning-of-hazor-1998][^zuckerman-hazor-destruction-2007][^wikipedia-tel-hazor]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Joshua kills Jabin king of Hazor and burns the city, yet in Judges another Jabin reigns in Hazor. The Bible does not link the two. Norman Gottwald thought Joshua had no part in the burning, and that a group later counted as Naphtali destroyed the city late in the 1200s BC.[^wikipedia-jabin]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "1 Kings 9:15 names Hazor, Megiddo and Gezer together as Solomon's building work, and Hazor's gate has six chambers, three on each side. Whether that gate is Solomon's or a century younger is debated.[^wikipedia-tel-hazor]"
+      }
+    }
+  }
 }

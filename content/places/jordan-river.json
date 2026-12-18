@@ -13,21 +13,118 @@
   },
   "aliases": ["The Jordan"],
   "placeholder": "place-river",
-  "summary": "The river that runs south from Galilee to the Dead Sea. In Mark, John baptized people in it, and Jesus was baptized here.",
+  "summary": "The river that runs south from the springs below Mount Hermon, through the Sea of Galilee, down to the Dead Sea. Israel crossed it into the land, and John baptized Jesus in it.",
   "claims": [
     {
       "text": "People from Judea and Jerusalem were baptized by John in the Jordan River.",
       "certainty": "scripture",
-      "refs": ["Mark 1:5"]
+      "refs": ["Mark 1:5"],
+      "section": "events"
     },
     {
       "text": "Jesus was baptized by John in the Jordan.",
       "certainty": "scripture",
-      "refs": ["Mark 1:9"]
+      "refs": ["Mark 1:9"],
+      "section": "events"
+    },
+    {
+      "text": "When the priests carrying the ark stepped into the Jordan, the water stood still upstream at Adam, and Israel crossed opposite Jericho on dry ground.",
+      "certainty": "scripture",
+      "refs": ["Josh 3:15-17"],
+      "section": "events"
+    },
+    {
+      "text": "Elisha told Naaman to wash seven times in the Jordan, and his flesh was restored.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 5:10-14"],
+      "section": "events"
+    },
+    {
+      "text": "The Jordan is about 251 km long. It rises from the Dan, Banias and Hasbani springs, flows through the Hula Valley and the Sea of Galilee, and ends in the Dead Sea, the lowest place on land.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jordan-river", "wikipedia-dead-sea"],
+      "section": "facts"
+    },
+    {
+      "text": "About 1.3 billion cubic meters a year once flowed down the lower Jordan; by 2010 only some 20 to 30 million reached the Dead Sea, since most of its water is taken for people and farms.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jordan-river"],
+      "section": "facts"
+    },
+    {
+      "text": "Where on the river was Jesus baptized?",
+      "certainty": "debated",
+      "refs": ["John 1:28", "Mark 1:9"],
+      "sources": [
+        "wikipedia-al-maghtas",
+        "wikipedia-qasr-al-yahud",
+        "bas-bethany-beyond-the-jordan-unesco"
+      ],
+      "section": "visiting",
+      "positions": [
+        {
+          "label": "Near Jericho",
+          "text": "Byzantine churches and pilgrims point to the lower river near Jericho: Al-Maghtas on the east bank, which UNESCO listed in 2015 as Bethany beyond the Jordan, and Qasr al-Yahud facing it on the west.",
+          "sources": [
+            "wikipedia-al-maghtas",
+            "wikipedia-qasr-al-yahud",
+            "bas-bethany-beyond-the-jordan-unesco"
+          ]
+        },
+        {
+          "label": "Not settled",
+          "text": "John 1:28 names a Bethany beyond the Jordan that no one could find by the 3rd century; Origen read Bethabara instead, and some place it further north, in Batanaea. UNESCO's advisers said other sites make similar claims.",
+          "sources": ["wikipedia-al-maghtas"]
+        }
+      ]
     }
   ],
   "tags": {
-    "people": ["john-the-baptist", "jesus"]
+    "passages": [
+      "Gen 13:10-11",
+      "Num 34:12",
+      "Deut 3:27",
+      "Josh 1:2",
+      "Josh 3:14-17",
+      "Josh 4:1-24",
+      "Josh 22:25",
+      "Judg 12:5-6",
+      "2Sam 17:22",
+      "2Kgs 2:6-14",
+      "2Kgs 5:10-14",
+      "2Kgs 6:1-7",
+      "Ps 114:3-5",
+      "Jer 12:5",
+      "Matt 3:13-17",
+      "Mark 1:4-11",
+      "Luke 3:3",
+      "John 1:28",
+      "John 10:40"
+    ],
+    "people": [
+      "john-the-baptist",
+      "jesus",
+      "joshua",
+      "moses",
+      "jacob",
+      "jephthah",
+      "david",
+      "elijah",
+      "elisha",
+      "naaman"
+    ],
+    "places": [
+      "mount-hermon",
+      "sea-of-galilee",
+      "jericho",
+      "gilgal",
+      "dan",
+      "caesarea-philippi",
+      "galilee",
+      "bethany",
+      "mount-nebo",
+      "moab"
+    ]
   },
   "location": {
     "lat": 31.761389,
@@ -35,5 +132,108 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "The Jordan is the river of the Bible's land. It rises in springs at the foot of Mount Hermon, flows through the Sea of Galilee, and ends in the Dead Sea, the lowest place on land.[^wikipedia-jordan-river][^wikipedia-dead-sea] Israel crossed it into the promised land under Joshua (Joshua 3:17). Elijah and Elisha parted it, Naaman washed in it, and John the Baptist baptized Jesus in it (Mark 1:9). Today it marks the line between Israel and the West Bank on one side and Jordan on the other.[^wikipedia-jordan-river]"
+      ],
+      "today": [
+        "The river runs through Israel, the Golan Heights, the West Bank and Jordan. South of the Sea of Galilee it forms the border, with Israel and the West Bank to the west and the kingdom of Jordan to the east.[^wikipedia-jordan-river]",
+        "The lower river is a shadow of what it was. Up to 95% of its water is now taken for homes and farms, and the stretch above the Dead Sea is badly polluted.[^wikipedia-jordan-river] In 2007 an environmental group named it one of the world's 100 most endangered ecological sites.[^wikipedia-jordan-river]"
+      ],
+      "facts": [
+        "The Jordan is about 251 km long.[^wikipedia-jordan-river] Its three main sources are springs at Dan, Banias and Hasbani, fed by the snow and rain of Mount Hermon.[^wikipedia-jordan-river][^wikipedia-mount-hermon] The Dan gives the most water, roughly 240 million cubic meters a year.[^wikipedia-jordan-river]",
+        "From the Sea of Galilee, about 210 m below sea level, the river winds some 120 km south and drops another 210 m to the Dead Sea.[^wikipedia-jordan-river] Its largest tributary in this stretch is the Yarmouk; the other is the Zarqa, the Jabbok of the Bible.[^wikipedia-jordan-river]",
+        "The name may come from the Hebrew root yarad, “to go down,” fitting a river that falls the whole way.[^wikipedia-jordan-river]"
+      ],
+      "landscape": [
+        "The Jordan runs down a deep rift valley. Above the Sea of Galilee it crosses the Hula Valley; below, it twists through a hot, dry valley floor toward the Dead Sea.[^wikipedia-jordan-river] Lot saw “the whole plain of the Jordan” as “well watered like the garden of the LORD” (Genesis 13:10).",
+        "The river floods in spring; it “overflows its banks” at harvest (Joshua 3:15). Its banks were thick with growth, and Jeremiah could speak of “the thickets of the Jordan” as a wild, dangerous place (Jeremiah 12:5)."
+      ],
+      "part-in-life": [
+        "The Jordan was a border. Moses' land of promise ran “down along the Jordan” to the Salt Sea (Numbers 34:12), and the tribes east of it feared the river would cut them off: “the LORD has made the Jordan a border between us and you” (Joshua 22:25).",
+        "It was also a crossing. Its fords were held in war (Judges 12:5-6), and kings and armies crossed there (2 Samuel 17:22). It watered the farms of the valley, and in modern times plans to divert its water have stirred conflict between the nations along it.[^wikipedia-jordan-river]"
+      ],
+      "events": [
+        "Jacob crossed it “with only my staff” and came back rich (Genesis 32:10). Moses saw the land from Pisgah but was told, “you will not cross this Jordan” (Deuteronomy 3:27).",
+        "When the priests with the ark stepped into the river, “the flowing water stood still,” backed up as far as Adam, and Israel crossed “opposite Jericho” (Joshua 3:15-17). Twelve stones from the riverbed were set up at Gilgal (Joshua 4:20).",
+        "Elijah struck the water with his cloak and it parted; Elisha did the same after Elijah was taken up (2 Kings 2:8, 14). Naaman “dipped himself in the Jordan seven times” and was healed (2 Kings 5:14).",
+        "John went preaching “into all the region around the Jordan” (Luke 3:3), and crowds were baptized “in the Jordan River” (Mark 1:5). Jesus came from Nazareth “and was baptized by John in the Jordan” (Mark 1:9). As he came up, the Spirit came down like a dove (Mark 1:10)."
+      ],
+      "meaning": [
+        "Crossing the Jordan became the picture of entering the promise. God told Joshua, “cross over the Jordan into the land that I am giving” (Joshua 1:2), and the stones at Gilgal were a sign for later children (Joshua 4:7). A psalm sings, “the Jordan turned back” (Psalm 114:3).",
+        "For Christians it is above all the river of Jesus' baptism, where the heavens opened and a voice said, “You are My beloved Son” (Mark 1:11).[^wikipedia-baptism-of-jesus]"
+      ],
+      "people": [
+        "Lot, who chose the plain of the Jordan (Genesis 13:11). Joshua and the priests who carried the ark (Joshua 3). Jephthah's men at the fords (Judges 12:6). David, crossing in flight and returning (2 Samuel 17:22; 19:15).",
+        "Elijah and Elisha, who parted it (2 Kings 2), and Naaman the Aramean, healed in it (2 Kings 5). John the Baptist, who baptized there, and Jesus, who was baptized by him and later went back “to the place where John had first been baptizing” (John 10:40)."
+      ],
+      "visiting": [
+        "Two baptism sites face each other on the lower river near Jericho. On the east bank is Al-Maghtas, in Jordan, with the ruins of Byzantine churches and pools; UNESCO listed it in 2015 as Bethany beyond the Jordan.[^wikipedia-al-maghtas][^bas-bethany-beyond-the-jordan-unesco] On the west bank is Qasr al-Yahud, in the West Bank, closed after 1967 and reopened in 2011.[^wikipedia-qasr-al-yahud]",
+        "Whether either is where Jesus was baptized cannot be shown. John 1:28 names “Bethany beyond the Jordan,” and where that was is debated.[^wikipedia-al-maghtas]"
+      ]
+    },
+    "hover": {
+      "today": "The Israel–Jordan border river",
+      "meaning": "Crossing into the promise; baptism"
+    },
+    "eras": {
+      "patriarchs": "Lot chooses the plain of the Jordan",
+      "exodus": "Moses sees it but may not cross",
+      "conquest-judges": "Israel crosses on dry ground",
+      "kingdom": "David crosses, fleeing Absalom",
+      "divided-kingdom": "Elijah, Elisha and Naaman",
+      "jesus": "John baptizes; Jesus baptized",
+      "after-the-bible": "Byzantine churches at the fords"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "~251 km",
+          "label": "length, Hermon springs to the Dead Sea",
+          "source": "wikipedia-jordan-river"
+        },
+        {
+          "value": "3",
+          "label": "main sources: Dan, Banias and Hasbani",
+          "source": "wikipedia-jordan-river"
+        }
+      ],
+      "today": [
+        {
+          "value": "1.3 bn m³",
+          "label": "water a year in the lower river, once",
+          "source": "wikipedia-jordan-river"
+        },
+        {
+          "value": "20–30 mn m³",
+          "label": "reaching the Dead Sea a year, by 2010",
+          "source": "wikipedia-jordan-river"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "2015",
+          "label": "Al-Maghtas listed by UNESCO",
+          "source": "bas-bethany-beyond-the-jordan-unesco"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "The Jordan once carried about 1.3 billion cubic meters of water a year to the Dead Sea. By 2010 only some 20 to 30 million arrived, around 2% of the old flow, because most is taken upstream.[^wikipedia-jordan-river]"
+      },
+      "visiting": {
+        "kind": "in-dispute",
+        "text": "Where was Jesus baptized? Pilgrims since Byzantine times have pointed to the fords near Jericho, now Al-Maghtas and Qasr al-Yahud. But John's “Bethany beyond the Jordan” was already lost by Origen's day, and UNESCO's advisers noted that other sites make the same claim.[^wikipedia-al-maghtas]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Joshua 4 has two piles of twelve stones: one set up at Gilgal, and one Joshua set up in the middle of the river where the priests stood (Joshua 4:9, 20). Elijah too went from Jericho down to the Jordan before he was taken up (2 Kings 2:4-11). Byzantine pilgrims later honored a hill on the east bank as the place he rose.[^wikipedia-al-maghtas]"
+      }
+    }
+  }
 }

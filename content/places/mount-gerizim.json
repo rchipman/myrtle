@@ -12,33 +12,81 @@
     "translit": "Gerizim"
   },
   "placeholder": "place-mountain",
-  "summary": "The southern mountain above Shechem, where half the tribes stood to bless. Samaritans still hold it holy.",
+  "summary": "The southern mountain above Shechem, today's Nablus, where half the tribes stood to bless. The Samaritans built their temple there and still hold it holy.",
   "claims": [
     {
       "text": "Six tribes were to stand on Mount Gerizim to bless the people, and six on Mount Ebal for the curse.",
       "certainty": "scripture",
-      "refs": ["Deut 27:12-13"]
+      "refs": ["Deut 27:12-13"],
+      "section": "events"
     },
     {
       "text": "Jotham shouted his parable to Shechem from the top of Mount Gerizim.",
       "certainty": "scripture",
-      "refs": ["Judg 9:7"]
+      "refs": ["Judg 9:7"],
+      "section": "events"
     },
     {
       "text": "A Samaritan woman told Jesus her fathers worshiped on this mountain, while Jews said Jerusalem.",
       "certainty": "scripture",
-      "refs": ["John 4:20"]
+      "refs": ["John 4:20"],
+      "section": "events"
+    },
+    {
+      "text": "When the Samaritan temple on Gerizim was first built is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mount-gerizim", "wikipedia-samaritans"],
+      "section": "part-in-life",
+      "positions": [
+        {
+          "label": "Mid-400s BC",
+          "text": "The excavations led by Yitzhak Magen found a sacred precinct by the Persian period and date the first temple to about the mid-400s BC, in the time of Sanballat.",
+          "sources": ["wikipedia-mount-gerizim", "wikipedia-samaritans"]
+        },
+        {
+          "label": "Josephus's later account",
+          "text": "Josephus, writing about six centuries later, gives his own story of its building, modeled on Jerusalem's temple; a minority view even looks for an origin back in the Iron Age.",
+          "sources": ["wikipedia-mount-gerizim"]
+        }
+      ]
+    },
+    {
+      "text": "The Hasmonean ruler John Hyrcanus destroyed the Samaritan temple on Gerizim around 110 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-samaritans", "wikipedia-mount-gerizim"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "Whether Deuteronomy 27:4 first named Mount Ebal or Mount Gerizim for the altar is debated.",
+      "certainty": "debated",
+      "refs": ["Deut 27:4"],
+      "sources": ["wikipedia-samaritan-pentateuch", "wikipedia-mount-gerizim"],
+      "section": "meaning",
+      "positions": [
+        {
+          "label": "Ebal",
+          "text": "The Masoretic Hebrew text, which the BSB follows, has Mount Ebal.",
+          "sources": ["wikipedia-mount-gerizim"]
+        },
+        {
+          "label": "Gerizim",
+          "text": "The Samaritan Pentateuch and a Dead Sea Scroll fragment read Gerizim, and some scholars, from Benjamin Kennicott on, think that was the original reading.",
+          "sources": ["wikipedia-samaritan-pentateuch"]
+        }
+      ]
     }
   ],
   "tags": {
     "passages": [
       "Deut 11:29",
-      "Deut 27:12",
+      "Deut 27:4",
+      "Deut 27:12-13",
       "Josh 8:33",
-      "Judg 9:7",
-      "John 4:20"
+      "Judg 9:7-21",
+      "John 4:19-24"
     ],
-    "people": ["moses", "joshua", "jesus"]
+    "people": ["moses", "joshua", "jesus", "sanballat"],
+    "places": ["shechem", "mount-ebal", "samaria"]
   },
   "location": {
     "lat": 32.199444,
@@ -46,5 +94,106 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "Mount Gerizim is the southern of the two mountains above Shechem, today's Nablus, facing Mount Ebal across the valley. Moses told Israel to proclaim the blessing from Gerizim and the curse from Ebal, and Jotham shouted his parable of the trees from its top. The Samaritans built a temple there, and they still call it the place God chose. When the Samaritan woman at the well said, “Our fathers worshiped on this mountain” (John 4:20), this is the mountain she meant."
+      ],
+      "today": [
+        "Gerizim rises on the south side of the valley in which Nablus lies, in the West Bank; Mount Ebal forms the north side.[^wikipedia-mount-gerizim] On its ridge is Kiryat Luza, the main village of the Samaritans.[^wikipedia-mount-gerizim]",
+        "The Samaritan community numbered about 900 people in 2024. Most live either in Kiryat Luza on the mountain or in Holon, near Tel Aviv.[^wikipedia-samaritans] The summit, with its excavated ruins, is kept as Mount Gerizim National Park.[^wikipedia-mount-gerizim]"
+      ],
+      "facts": [
+        "Gerizim stands 881 m above sea level, about 70 m lower than Mount Ebal across the valley.[^wikipedia-mount-gerizim] Its Arabic names are Jabal Jarizīm and Jabal at-Ṭūr.[^wikipedia-mount-gerizim]",
+        "The pass between the two mountains held ancient Shechem, at a crossing of the main roads through the hill country.[^wikipedia-shechem]"
+      ],
+      "landscape": [
+        "The two mountains face each other across a narrow valley, close enough that the Bible pictures the tribes standing on both at once. “Half of the people stood in front of Mount Gerizim and half of them in front of Mount Ebal” (Joshua 8:33). Jotham could stand on the top and cry out, “Listen to me, O leaders of Shechem” (Judges 9:7).",
+        "From the summit the view runs over Nablus below and the hills of Samaria around it.[^wikipedia-mount-gerizim]"
+      ],
+      "part-in-life": [
+        "Gerizim became the Samaritans' holy place. Excavations from 1983 to 2006, led by Yitzhak Magen, found a sacred precinct from the Persian period and dated the first temple to about the mid-400s BC, in the time of Sanballat; Josephus, writing much later, tells the story differently.[^wikipedia-mount-gerizim][^wikipedia-samaritans]",
+        "The digs turned up tens of thousands of finds: pottery, burned bones of sheep, goats, cattle and doves, and stones inscribed with God's four-letter name.[^wikipedia-mount-gerizim] Antiochus IV set up a temple of Zeus Xenios on the mountain in 168 BC, and the Hasmonean ruler John Hyrcanus destroyed it around 110 BC.[^wikipedia-mount-gerizim][^wikipedia-samaritans]",
+        "Christians built a church on the summit, and in 484 Emperor Zeno raised an eight-sided church to Mary, the Theotokos. Justinian walled it in 529 and added a fort in 533.[^wikipedia-mount-gerizim]"
+      ],
+      "events": [
+        "Moses told Israel, “you are to proclaim the blessing on Mount Gerizim and the curse on Mount Ebal” (Deuteronomy 11:29). Simeon, Levi, Judah, Issachar, Joseph and Benjamin were to stand on Gerizim “to bless the people” (Deuteronomy 27:12). Joshua carried it out, reading “the blessings and the curses” with the ark between the mountains (Joshua 8:33-34).",
+        "After Abimelech killed his seventy brothers, Jotham “climbed to the top of Mount Gerizim” and told the leaders of Shechem a parable of trees choosing a king, ending with a curse of fire, before running away (Judges 9:7-21).[^wikipedia-jothams-parable]",
+        "At Jacob's well in Sychar, the Samaritan woman told Jesus, “Our fathers worshiped on this mountain, but you Jews say that the place where one must worship is in Jerusalem.” He answered, “a time is coming when you will worship the Father neither on this mountain nor in Jerusalem” (John 4:20-21).",
+        "In AD 36 a Samaritan prophet led a crowd up the mountain, promising to show sacred vessels Moses had buried there. Pontius Pilate's troops blocked them, and the clash led to Pilate's removal.[^wikipedia-mount-gerizim]"
+      ],
+      "meaning": [
+        "For Samaritans, Gerizim is the place God chose for his temple, not Jerusalem. They hold it to be the oldest mountain in the world, the first land after the flood, and the place where Abraham bound Isaac.[^wikipedia-mount-gerizim] Their Torah adds a commandment to build an altar on Gerizim.[^wikipedia-samaritan-pentateuch]",
+        "For Jews it stood for the split. Kings traces the people of Samaria to settlers Assyria brought in (2 Kings 17:24), and the returning exiles refused their help with the temple (Ezra 4:1-3). John's Gospel notes, “Jews do not associate with Samaritans” (John 4:9). Jesus' answer points past both mountains: worshipers “must worship Him in spirit and in truth” (John 4:24)."
+      ],
+      "people": [
+        "Moses named it the mountain of blessing, and Joshua read the law before it (Deuteronomy 27:12; Joshua 8:33). Jotham, Gideon's youngest son, spoke his parable from its top (Judges 9:7). Sanballat, governor of Samaria and Nehemiah's rival, is linked with the founding of its temple.[^wikipedia-mount-gerizim][^wikipedia-sanballat]",
+        "The Samaritan woman pointed to it while she talked with Jesus (John 4:20).[^wikipedia-samaritan-woman-at-the-well] Others include John Hyrcanus, who destroyed the temple; Pontius Pilate; Zeno and Justinian; and the Samaritan high priests, who still lead worship on it.[^wikipedia-samaritans][^wikipedia-samaritan-high-priest]"
+      ],
+      "visiting": [
+        "The summit is a national park, with the excavated sacred precinct and the ruins of Zeno's church and Justinian's fort.[^wikipedia-mount-gerizim] Samaritans go up the mountain three times a year, at Passover, Shavuot and Sukkot.[^wikipedia-mount-gerizim] The Passover sacrifice there is the best known of these pilgrimages.[^wikipedia-samaritans]"
+      ]
+    },
+    "hover": {
+      "today": "Samaritans' mountain above Nablus",
+      "meaning": "Mount of blessing; the place chosen"
+    },
+    "eras": {
+      "exodus": "Named the mount of blessing",
+      "conquest-judges": "Blessing read; Jotham's parable",
+      "return": "Samaritan temple built, about 450 BC",
+      "jesus": "The mountain of John 4",
+      "early-church": "Pilate's troops on it, AD 36",
+      "after-the-bible": "Samaritans' holy mountain, Nablus"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "881 m",
+          "label": "above sea level",
+          "source": "wikipedia-mount-gerizim"
+        },
+        {
+          "value": "~70 m",
+          "label": "lower than Mount Ebal",
+          "source": "wikipedia-mount-gerizim"
+        }
+      ],
+      "today": [
+        {
+          "value": "~900",
+          "label": "Samaritans in 2024",
+          "source": "wikipedia-samaritans"
+        }
+      ],
+      "part-in-life": [
+        {
+          "value": "1983–2006",
+          "label": "years of excavation on the summit",
+          "source": "wikipedia-mount-gerizim"
+        },
+        {
+          "value": "about 110 BC",
+          "label": "John Hyrcanus destroys the temple",
+          "source": "wikipedia-samaritans"
+        }
+      ]
+    },
+    "callouts": {
+      "part-in-life": {
+        "kind": "in-dispute",
+        "text": "How old was the Samaritan temple? Josephus, writing centuries later, tells of its building in his own way. The excavations found a sacred precinct by the Persian period and date the temple to about the mid-400s BC, and a few scholars look for roots in the Iron Age. Even its end is dated differently, from 112 to 110 BC.[^wikipedia-mount-gerizim][^wikipedia-samaritans]"
+      },
+      "meaning": {
+        "kind": "look-closer",
+        "text": "In the Hebrew Masoretic text, and so in the BSB, Deuteronomy 27:4 puts the altar on Mount Ebal. The Samaritan Torah and a Dead Sea Scroll fragment read Gerizim instead, and some scholars think that was the original wording.[^wikipedia-samaritan-pentateuch][^wikipedia-mount-gerizim]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Roman coins struck at Nablus between AD 138 and 161 seem to show the temple complex on Gerizim, with a long staircase climbing to it from the city.[^wikipedia-mount-gerizim]"
+      }
+    }
+  }
 }

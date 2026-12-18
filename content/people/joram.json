@@ -18,27 +18,68 @@
     {
       "text": "Jehoram son of Ahab became king over Israel in Samaria.",
       "certainty": "scripture",
-      "refs": ["2Kgs 3:1"]
+      "refs": ["2Kgs 3:1"],
+      "section": "role"
     },
     {
       "text": "He marched with Judah and Edom against Moab.",
       "certainty": "scripture",
-      "refs": ["2Kgs 3:6-9"]
+      "refs": ["2Kgs 3:6-9"],
+      "section": "story"
     },
     {
       "text": "He was wounded by the Arameans and went to Jezreel to recover.",
       "certainty": "scripture",
-      "refs": ["2Kgs 8:29"]
+      "refs": ["2Kgs 8:29"],
+      "section": "story"
     },
     {
       "text": "Jehu shot him between the shoulders.",
       "certainty": "scripture",
-      "refs": ["2Kgs 9:24"]
+      "refs": ["2Kgs 9:24"],
+      "section": "end"
     },
     {
       "text": "He reigned about 852 to 841 BC, on Edwin Thiele's dating.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jehoram-of-israel"]
+      "sources": ["wikipedia-jehoram-of-israel"],
+      "section": "when-where"
+    },
+    {
+      "text": "He removed the sacred pillar of Baal that his father had made, but kept to the sins of Jeroboam.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 3:2-3"],
+      "section": "role"
+    },
+    {
+      "text": "Josephus names Joram as the king of Israel in the siege of Samaria, where Kings leaves the king unnamed.",
+      "certainty": "tradition",
+      "refs": ["2Kgs 6:24-33"],
+      "sources": ["josephus-antiquities-9"],
+      "section": "story"
+    },
+    {
+      "text": "Who killed Joram? Kings says Jehu; the Tel Dan stele's author, probably Hazael of Aram, seems to claim it for himself.",
+      "certainty": "debated",
+      "refs": ["2Kgs 9:24"],
+      "sources": [
+        "wikipedia-tel-dan-stele",
+        "wikipedia-jehoram-of-israel",
+        "wesolowski-jehu-or-hazael"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Jehu killed him",
+          "text": "2 Kings 9 says Jehu shot Joram at Jezreel as part of his revolt against Ahab's house.",
+          "sources": ["wikipedia-jehoram-of-israel"]
+        },
+        {
+          "label": "Hazael claims the kill",
+          "text": "Many restore the Tel Dan stele's broken names as Joram and Ahaziah, killed by its author. Some think Jehu acted as Hazael's ally; others doubt the restorations.",
+          "sources": ["wikipedia-tel-dan-stele", "wesolowski-jehu-or-hazael"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -46,5 +87,97 @@
     "people": ["ahab", "jezebel", "jehu", "elisha"],
     "places": ["samaria", "jezreel"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Joram, also called Jehoram, was a son of Ahab and Jezebel and the last king of Omri's family in Israel. He ruled from Samaria for about twelve years, roughly 852 to 841 BC. He fought Moab with Elisha's help and held off Aram, but Jehu rose against him and shot him at Jezreel. He is not Jehoram of Judah, his brother-in-law, who ruled in Jerusalem at the same time.[^wikipedia-jehoram-of-israel]"
+      ],
+      "when-where": [
+        "Joram ruled the northern kingdom of Israel from its capital, Samaria, in the ninth century BC. Kings gives him twelve years (2 Kings 3:1). Edwin Thiele dated his reign about 852 to 841 BC, and William F. Albright 849 to 842 BC.[^wikipedia-jehoram-of-israel]",
+        "His wars took him by way of the Desert of Edom to Moab (2 Kings 3:8), and to Ramoth-gilead, east of the Jordan, against Aram (2 Kings 8:28). He was recovering at the royal town of Jezreel when he died (2 Kings 9:15-16)."
+      ],
+      "family": [
+        "He was a son of Ahab, and Jehu speaks of Jezebel as his mother (2 Kings 9:22). He followed his brother Ahaziah, who died with no son (2 Kings 1:17). The Bible names no wife or children of his.",
+        "His sister Athaliah, or by some readings his aunt, was married to Jehoram of Judah, so the two kings with the same name were kin by marriage.[^wikipedia-athaliah][^wikipedia-jehoram-of-israel] The Bible uses both forms of the name, Joram and Jehoram, for both men. 2 Kings 1:17 even names them in one verse."
+      ],
+      "role": [
+        "Joram was king of Israel, the fourth of Omri's line. Kings judges him less harshly than his parents: he “did evil in the sight of the LORD, but not as his father and mother had done” (2 Kings 3:2). He removed the sacred pillar of Baal that Ahab had made, but he held on to the sins of Jeroboam, the calf shrines of the north (2 Kings 3:2-3).",
+        "Baal worship did not end under him. Jehu still found a temple of Baal in Samaria, with a sacred pillar, and tore it down (2 Kings 10:26-27)."
+      ],
+      "story": [
+        "When Mesha king of Moab stopped paying tribute, Joram called Jehoshaphat of Judah and the king of Edom to march with him. After seven days in the wilderness the armies ran out of water (2 Kings 3:4-9). For Jehoshaphat's sake Elisha promised water and victory, and by morning the valley was filled (2 Kings 3:14-20).",
+        "Israel overran Moab and besieged Kir-haraseth. Then Mesha sacrificed his firstborn son on the wall, “there was great fury against the Israelites,” and they went home (2 Kings 3:25-27). The text does not say whose fury it was.",
+        "Kings often leaves the king of Israel unnamed in Elisha's stories (2 Kings 5-8). Josephus and many readers take him to be Joram, at least in the siege of Samaria.[^josephus-antiquities-9] During that siege a mother cried to the king that she had eaten her son. He tore his clothes, showing sackcloth beneath, and swore to have Elisha beheaded (2 Kings 6:26-31). The Arameans fled the next day (2 Kings 7:6-7).",
+        "Later Joram fought Hazael of Aram at Ramoth-gilead, was wounded, and went to Jezreel to recover. Ahaziah of Judah, Athaliah's son, came to visit him there (2 Kings 8:28-29)."
+      ],
+      "words": [
+        "In the wilderness, out of water, he cried out that the LORD had summoned “these three kings to deliver them into the hand of Moab” (2 Kings 3:10). Elisha answered him coldly: “Go to the prophets of your father and of your mother!” (2 Kings 3:13).",
+        "His last words come as Jehu's chariot reaches him. He asks, “Have you come in peace, Jehu?” and on hearing Jehu's answer turns to flee, calling out, “Treachery, Ahaziah!” (2 Kings 9:22-23)."
+      ],
+      "character": [
+        "The Joram of the text swings between faith and despair. If he is the unnamed king of 2 Kings 6, he called Elisha “My father” and spared the Aramean captives at the prophet's word (2 Kings 6:21-23). In the famine he wore sackcloth, yet blamed Elisha and said, “This calamity is from the LORD. Why should I wait for the LORD any longer?” (2 Kings 6:33).",
+        "Kings gives him credit for pulling down Baal's pillar (2 Kings 3:2). Elisha's sharp words to him (2 Kings 3:13-14) and Jehu's taunt about Jezebel's idolatry (2 Kings 9:22) show that he could not shake off his parents' name."
+      ],
+      "allies-rivals": [
+        "His allies were in the south: Jehoshaphat of Judah and the king of Edom marched with him against Moab (2 Kings 3:9), and Athaliah's son Ahaziah of Judah fought beside him against Aram (2 Kings 8:28). Elisha, though no friend, gave him help against Moab (2 Kings 3:16-18), and in the stories where the king goes unnamed, warnings against Aram (2 Kings 6:9).",
+        "His enemies were Mesha of Moab, who broke free of Israel, and the kings of Aram, Ben-hadad and then Hazael (2 Kings 3:5; 6:24; 8:28). The last was his own commander Jehu, whom a young prophet sent by Elisha anointed at Ramoth-gilead (2 Kings 9:1-6)."
+      ],
+      "end": [
+        "Jehu drove to Jezreel “like a madman” (2 Kings 9:20). Joram and Ahaziah rode out to meet him on the land of Naboth the Jezreelite. As Joram turned to flee, Jehu “shot Joram between the shoulders,” and he slumped down in his chariot (2 Kings 9:21-24).",
+        "Jehu had his body thrown onto Naboth's field. He said this fulfilled the LORD's word against Ahab for Naboth's blood (2 Kings 9:25-26; 1 Kings 21:19, 29). Ahaziah was shot as he fled and died at Megiddo (2 Kings 9:27). Jehu then wiped out Ahab's house, and Omri's line ended with Joram.[^wikipedia-jehoram-of-israel]"
+      ],
+      "later": [
+        "Jehu's deed was not the last word. Kings says the LORD praised Jehu for what he did to Ahab's house (2 Kings 10:30). About a century later, Hosea heard God say He would “bring the bloodshed of Jezreel upon the house of Jehu” (Hosea 1:4). Readers differ on how the two verdicts fit together.",
+        "Joram's sister's line nearly ended David's house too. After Ahaziah's death, Athaliah killed the royal heirs of Judah and ruled for six years (2 Kings 11:1-3)."
+      ],
+      "outside": [
+        "The Tel Dan stele, a broken Aramaic stone found in 1993 and 1994, has a king, most likely Hazael of Damascus, claim to have killed a king of Israel and a king of the House of David. Many scholars restore the names as Joram son of Ahab and Ahaziah, though others doubt the restorations.[^wikipedia-tel-dan-stele] If they are right, Hazael takes credit for a death Kings gives to Jehu.[^wesolowski-jehu-or-hazael]",
+        "The Mesha stele, Moab's own account from about 840 BC, boasts of freedom from Omri and “his son.” It does not name Joram, and scholars differ on which king it means.[^wikipedia-jehoram-of-israel][^wikipedia-mesha-stele] On Shalmaneser III's Black Obelisk, a few read the king usually taken as Jehu as Jehoram.[^wikipedia-black-obelisk-of-shalmaneser-iii]"
+      ],
+      "art": [
+        "Joram has no famous portrait. Guillaume Rouillé's 1553 book of portraits gave him an imagined face.[^wikipedia-jehoram-of-israel] Josephus retold his death for later readers: Jehu's arrow went through his heart, and he “fell down immediately on his knee.”[^josephus-antiquities-9]"
+      ],
+      "questions": [
+        "Is Joram of Israel the same man as Jehoram of Judah?",
+        "Was Joram the king in Elisha's stories?",
+        "Who really killed Joram, Jehu or Hazael?"
+      ]
+    },
+    "hover": {
+      "role": "King of Israel, son of Ahab",
+      "when-where": "Samaria, about 852 to 841 BC",
+      "story": "Shot by Jehu at Jezreel"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "12 years",
+          "label": "his reign in Samaria",
+          "source": "wikipedia-jehoram-of-israel"
+        }
+      ],
+      "outside": [
+        {
+          "value": "1993 and 1994",
+          "label": "the Tel Dan stele's pieces found",
+          "source": "wikipedia-tel-dan-stele"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Two kings named Jehoram, or Joram, ruled at the same time: this one in Samaria and Jehoshaphat's son in Jerusalem. They were kin by marriage, and the Bible uses both spellings for both men.[^wikipedia-jehoram-of-israel][^wikipedia-jehoram-of-judah]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "Kings often calls him only “the king of Israel” in Elisha's stories. Josephus names him as the king in the siege of Samaria, who feared the hungry city would be betrayed and turned his anger on Elisha.[^josephus-antiquities-9]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Kings says Jehu shot Joram. The Tel Dan stele, probably Hazael's, seems to claim the same death for its author. Some think Jehu was Hazael's ally; others doubt the broken names.[^wikipedia-tel-dan-stele][^wesolowski-jehu-or-hazael]"
+      }
+    }
+  }
 }

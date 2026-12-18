@@ -12,18 +12,58 @@
     "translit": "Kaisareia hē Philippou",
     "meaning": "Philip's Caesarea"
   },
-  "aliases": [],
+  "aliases": ["Paneas", "Banias"],
   "placeholder": "place-levant-medium",
-  "summary": "A city in the far north of the Holy Land. In its villages Peter says Jesus is the Christ, in the middle of Mark's Gospel.",
+  "summary": "A city at the foot of Mount Hermon, by a spring of the Jordan and an old shrine of Pan. In its region Peter says Jesus is the Christ, in the middle of Mark's Gospel.",
   "claims": [
     {
       "text": "On the way to the villages around Caesarea Philippi, Jesus asked who people said he was.",
       "certainty": "scripture",
-      "refs": ["Mark 8:27-29"]
+      "refs": ["Mark 8:27-29"],
+      "section": "events"
+    },
+    {
+      "text": "In the region of Caesarea Philippi, Simon Peter said, “You are the Christ, the Son of the living God,” and Jesus answered, “on this rock I will build My church.”",
+      "certainty": "scripture",
+      "refs": ["Matt 16:13-18"],
+      "section": "events"
+    },
+    {
+      "text": "Philip the Tetrarch founded the city in 3 BC as his capital, at the old shrine of Pan called Paneas, and named it Caesarea. The ruins are at Banias, at the foot of Mount Hermon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-banias"],
+      "section": "history"
+    },
+    {
+      "text": "Herod Agrippa II renamed the city Neronias in AD 61, a name dropped in AD 68; the Roman general Vespasian visited in AD 67.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-banias"],
+      "section": "rulers"
+    },
+    {
+      "text": "Did Jesus speak of “the gates of Hades” with the cave of Pan in view?",
+      "certainty": "debated",
+      "refs": ["Matt 16:18", "Mark 8:27"],
+      "sources": ["wikipedia-banias", "robinson-gates-of-hell-2024"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "The cave in view",
+          "text": "Many tour guides and preachers say Jesus stood before the cave of Pan, which locals saw as a door to the underworld, and that the setting gives “the gates of Hades” its force.",
+          "sources": ["robinson-gates-of-hell-2024"]
+        },
+        {
+          "label": "No such link",
+          "text": "Laura Robinson finds no ancient writing or find that calls any shrine here the gates of Hades, and Mark sets the talk on the road to the villages around the city, not at the shrine.",
+          "sources": ["robinson-gates-of-hell-2024"]
+        }
+      ]
     }
   ],
   "tags": {
-    "people": ["peter", "jesus"]
+    "passages": ["Matt 16:13-20", "Mark 8:27-30", "Luke 9:18-20"],
+    "people": ["peter", "jesus"],
+    "places": ["mount-hermon", "jordan-river", "dan", "galilee"]
   },
   "location": {
     "lat": 33.246111,
@@ -31,5 +71,107 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Caesarea Philippi stood at the foot of Mount Hermon, beside a spring that feeds the Jordan River and a cave long sacred to the god Pan. Herod's son Philip made it his capital and named it for Caesar.[^wikipedia-banias] In the villages around it, Jesus asked his disciples, “Who do you say I am?” and Peter answered, “You are the Christ” (Mark 8:29). The ruins are at Banias, a nature reserve in the Golan Heights.[^wikipedia-banias]"
+      ],
+      "today": [
+        "The site is Banias, at the foot of Mount Hermon in the north of the Golan Heights, the part held by Israel since 1967.[^wikipedia-banias] The Arabic name Banias keeps the old Greek name Paneas, from Pan. The village that stood there was emptied in the 1967 war and razed, though its mosque, church and shrines were spared.[^wikipedia-banias]",
+        "Since 1977 the springs, the ruins and the waterfall downstream have been the Hermon Stream (Banias) Nature Reserve.[^wikipedia-banias]"
+      ],
+      "size": [
+        "Caesarea Philippi was a small capital: the seat of Philip's tetrarchy, a city of temples and public buildings around a spring, not a great trading city.[^wikipedia-banias] The Gospels speak of “the region” and “the villages around” it (Matthew 16:13; Mark 8:27), a ring of farming villages that looked to the city. No reliable figure for its population has come down to us."
+      ],
+      "setting": [
+        "The city lay at the foot of Mount Hermon, the snowy mountain whose water feeds the springs of the Jordan.[^wikipedia-mount-hermon] At its edge a spring once gushed from a large cave. An earthquake later moved the outflow down to the foot of the terrace, and it now runs much weaker.[^wikipedia-banias]",
+        "The stream from the spring, the Banias or Hermon stream, is one of the three main sources of the Jordan, with the Dan and the Hasbani.[^wikipedia-jordan-river] Dan, the old northern border town of Israel, lies a few kilometers to the west.[^wikipedia-tel-dan]"
+      ],
+      "rulers": [
+        "Ptolemaic Egypt and then the Seleucids, who won the region at the Battle of Panium, about 200 BC.[^wikipedia-banias] Herod the Great under Rome. Philip the Tetrarch, his son, from 4 BC, who founded the city in 3 BC.[^wikipedia-banias] Later Herod Agrippa II, who renamed it Neronias in AD 61, a name dropped in 68.[^wikipedia-banias]",
+        "Byzantine rule, then Muslim rule from 635. The Crusaders held it, as Belinas, in 1129 to 1132 and 1140 to 1164, until Nur ad-Din took it.[^wikipedia-banias]"
+      ],
+      "history": [
+        "Before the Greeks came, people here honored a god at the spring; Baal-gad and Baal-hermon have both been suggested as its old name.[^wikipedia-banias] In Greek times the cave was given to Pan, and the place was called Paneion or Paneas. An inscription at one niche, dated 87 BC, speaks of Pan and Echo.[^wikipedia-banias]",
+        "Herod the Great built a temple of white marble for Augustus, his patron, near the springs; nearby Omrit is a strong rival for where it stood.[^wikipedia-banias] Philip built his city here in 3 BC and called it Caesarea, known as Philip's Caesarea to tell it from Caesarea on the coast.[^wikipedia-banias]",
+        "The Roman general Vespasian visited in AD 67. The city declined in the early Byzantine period, probably from heavy taxes, and surrendered to the Muslim army in 635. An earthquake in 1202 damaged it badly.[^wikipedia-banias]"
+      ],
+      "events": [
+        "Jesus and his disciples went “to the villages around Caesarea Philippi,” and on the way he asked them, “Who do people say I am?” They answered John the Baptist, Elijah, or one of the prophets. “But what about you?” he asked, and Peter answered, “You are the Christ” (Mark 8:27-29).",
+        "In Matthew, Peter says, “You are the Christ, the Son of the living God.” Jesus calls him Peter and says, “on this rock I will build My church,” and “the gates of Hades will not prevail against it” (Matthew 16:16-18). He promises Peter “the keys of the kingdom of heaven” (Matthew 16:19).",
+        "Jesus told them not to tell anyone (Mark 8:30). Then he began to teach that “the Son of Man must suffer many things” and be killed and rise again (Mark 8:31). Six days later came the Transfiguration on “a high mountain,” which the Gospels do not name (Mark 9:2).[^wikipedia-mount-of-transfiguration]",
+        "The Gospels place the talk in the region and on the road, not at the cave. The idea that Jesus pointed to Pan's shrine as “the gates of Hades” is a modern one, and has no ancient support.[^robinson-gates-of-hell-2024]"
+      ],
+      "people": [
+        "Philip the Tetrarch, son of Herod the Great, who founded the city and made it his capital.[^wikipedia-banias] Herod Agrippa II, who renamed it for Nero.[^wikipedia-banias]",
+        "Jesus and his disciples, and above all Peter, whose answer here is a turning point in Mark (Mark 8:29). Luke tells the same question and answer, “The Christ of God,” without naming the place (Luke 9:18-20)."
+      ],
+      "stood": [
+        "Beside the cave, on a terrace about 80 m long, stood the sanctuary of Pan: a temple at the cave's mouth, courtyards, and niches cut in the cliff for statues.[^wikipedia-banias] The niches can still be seen.",
+        "The city below had its civic center, and in the Middle Ages a town that the Crusaders held and fought over.[^wikipedia-banias] The Bible describes none of its buildings."
+      ],
+      "daily-life": [
+        "The Gospels tell nothing of daily life in the city itself. The spring and its stream watered the land, and the villages of the region (Mark 8:27) farmed it.[^wikipedia-banias] The shrine of Pan drew worshippers for centuries: an inscription at one niche is dated 87 BC, and an altar to “Pan Heliopolitanos” turned up in 2020, reused in a church wall.[^wikipedia-banias]"
+      ],
+      "archaeology": [
+        "Zvi Ma'oz dug the sanctuary and Vassilios Tzaferis the civic center of the city.[^wikipedia-banias] They uncovered Pan's courts and niches and the heart of the town, and showed a sharp fall in town life in the early Byzantine period, which the evidence best explains by heavy taxes.[^wikipedia-banias]",
+        "In 2020 an altar dedicated to “Pan Heliopolitanos” was found reused in the wall of a 7th century church, and in 2022 diggers found 44 gold coins about 1,400 years old.[^wikipedia-banias]"
+      ],
+      "visiting": [
+        "The Hermon Stream (Banias) Nature Reserve has two parts: the springs with the cave, Pan's niches and the ruins, and downstream the Banias waterfall with a hanging walkway.[^wikipedia-banias] Tel Dan, with its springs and old gate, is a short drive west.[^wikipedia-tel-dan]"
+      ]
+    },
+    "hover": {
+      "today": "Banias, a reserve on the Golan",
+      "events": "Peter: “You are the Christ”"
+    },
+    "eras": {
+      "jesus": "Philip's capital; Peter's confession",
+      "early-church": "Neronias under Agrippa II",
+      "after-the-bible": "Belinas, held by Crusaders"
+    },
+    "stats": {
+      "history": [
+        {
+          "value": "3 BC",
+          "label": "Philip founds his Caesarea",
+          "source": "wikipedia-banias"
+        },
+        {
+          "value": "87 BC",
+          "label": "inscription to Pan and Echo at a niche",
+          "source": "wikipedia-banias"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "AD 61–68",
+          "label": "named Neronias, after Nero",
+          "source": "wikipedia-banias"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "1977",
+          "label": "made a nature reserve",
+          "source": "wikipedia-banias"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Did Jesus point at Pan's cave when he spoke of “the gates of Hades”? Tour guides often say so. Laura Robinson finds no ancient source calling the shrine that, and Mark puts the question on the road to the villages around the city.[^robinson-gates-of-hell-2024]"
+      },
+      "setting": {
+        "kind": "did-you-know",
+        "text": "The spring once poured straight out of the cave. An earthquake shifted it to the foot of the terrace, and today far less water comes out, but it still runs down to join the Jordan.[^wikipedia-banias]"
+      },
+      "history": {
+        "kind": "look-closer",
+        "text": "Two Caesareas appear in the New Testament. Caesarea on the coast was Herod's port and Rome's seat of government; Caesarea Philippi, “Philip's Caesarea,” was his son's inland capital at the foot of Hermon.[^wikipedia-banias]"
+      }
+    }
+  }
 }

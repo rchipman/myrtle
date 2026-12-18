@@ -17,27 +17,86 @@
     {
       "text": "When he had made his throne secure, he put all his brothers to the sword.",
       "certainty": "scripture",
-      "refs": ["2Chr 21:4"]
+      "refs": ["2Chr 21:4"],
+      "section": "story"
     },
     {
       "text": "He married a daughter of Ahab and did evil in the sight of the LORD.",
       "certainty": "scripture",
-      "refs": ["2Chr 21:6"]
+      "refs": ["2Chr 21:6"],
+      "section": "role"
     },
     {
       "text": "A letter came to him from Elijah the prophet, warning of judgment.",
       "certainty": "scripture",
-      "refs": ["2Chr 21:12-15"]
+      "refs": ["2Chr 21:12-15"],
+      "section": "words"
     },
     {
       "text": "He died to no one's regret and was not buried in the tombs of the kings.",
       "certainty": "scripture",
-      "refs": ["2Chr 21:20"]
+      "refs": ["2Chr 21:20"],
+      "section": "end"
     },
     {
       "text": "He reigned alone about 849 to 842 BC, after some years ruling beside his father.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jehoram-of-judah"]
+      "sources": ["wikipedia-jehoram-of-judah"],
+      "section": "when-where"
+    },
+    {
+      "text": "In his days Edom and Libnah broke away from Judah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 8:20-22", "2Chr 21:8-10"],
+      "section": "story"
+    },
+    {
+      "text": "Matthew lists him as Joram in Jesus' family tree and passes from him straight to Uzziah.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:8"],
+      "sources": ["wikipedia-genealogy-of-jesus"],
+      "section": "later"
+    },
+    {
+      "text": "How Elijah could send him a letter is debated, since Kings seems to show Elisha already in Elijah's place under Jehoshaphat.",
+      "certainty": "debated",
+      "refs": ["2Chr 21:12", "2Kgs 3:11"],
+      "sources": [
+        "ellicott-2-chronicles-21",
+        "cambridge-bible-2-chronicles-21"
+      ],
+      "section": "words",
+      "positions": [
+        {
+          "label": "Elijah wrote it",
+          "text": "Ellicott thought the old prophet may still have been alive, or left the words in writing to be sent on later, perhaps by Elisha.",
+          "sources": ["ellicott-2-chronicles-21"]
+        },
+        {
+          "label": "Elijah's words applied later",
+          "text": "The Cambridge Bible found the letter unlikely and wondered whether older words of Elijah were fitted to Jehoram by another hand.",
+          "sources": ["cambridge-bible-2-chronicles-21"]
+        }
+      ]
+    },
+    {
+      "text": "Kings calls his wife a daughter of Ahab and Athaliah a granddaughter of Omri; most take her as Ahab's daughter, while some scholars make her Omri's.",
+      "certainty": "debated",
+      "refs": ["2Kgs 8:18", "2Kgs 8:26"],
+      "sources": ["wikipedia-athaliah"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Ahab's daughter",
+          "text": "Most readers follow 2 Kings 8:18 and take Athaliah as the daughter of Ahab, and so likely of Jezebel.",
+          "sources": ["wikipedia-athaliah"]
+        },
+        {
+          "label": "Omri's daughter",
+          "text": "Some scholars take the Hebrew of 2 Kings 8:26 to mean she was Omri's daughter, raised at Ahab's court.",
+          "sources": ["wikipedia-athaliah"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -45,5 +104,102 @@
     "people": ["jehoshaphat", "athaliah", "ahab", "elijah"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jehoram, also called Joram, was the son of King Jehoshaphat and king of Judah for eight years, about 849 to 842 BC. He married Athaliah of Ahab's house and followed the ways of Israel's kings. He killed his brothers, lost Edom and Libnah, and died of a long illness, to no one's regret. He is not Joram of Israel, Ahab's son, who ruled in Samaria at the same time.[^wikipedia-jehoram-of-judah]"
+      ],
+      "when-where": [
+        "Jehoram ruled from Jerusalem in the ninth century BC, when Judah and the northern kingdom of Israel were allies under the house of Ahab. Kings gives him eight years (2 Kings 8:17). William F. Albright dated his reign 849 to 842 BC, and Edwin Thiele about 848 to 841 BC; such small gaps come from how each scholar counts the years.[^wikipedia-jehoram-of-judah]",
+        "The dates in Kings are hard to fit together. 2 Kings 1:17 says Joram of Israel came to the throne in Jehoram's second year, but 2 Kings 3:1 puts it in Jehoshaphat's eighteenth year. Thiele and others explain this by a co-regency: Jehoram began ruling beside his father about 853 BC, some years before he reigned alone.[^wikipedia-jehoram-of-judah]"
+      ],
+      "family": [
+        "He was the firstborn son of Jehoshaphat and grandson of Asa (2 Chronicles 21:3; 1 Kings 22:50). Chronicles names six brothers, among them two called Azariah (2 Chronicles 21:2). His wife was Athaliah. Kings calls Jehoram's wife “a daughter of Ahab” (2 Kings 8:18) and Athaliah “the granddaughter of Omri” (2 Kings 8:26). Most take her as Ahab's daughter; some scholars think she was Omri's.[^wikipedia-athaliah] Either way, the marriage made him kin to Joram of Israel.[^wikipedia-jehoram-of-israel]",
+        "His son Ahaziah reigned after him (2 Kings 8:24). Chronicles calls the same youngest son Jehoahaz in one verse and Ahaziah in the next, the same name with its two parts reversed (2 Chronicles 21:17; 22:1). His daughter Jehosheba, called Jehoshabeath in Chronicles, later hid her nephew Joash from Athaliah and saved David's line (2 Kings 11:2; 2 Chronicles 22:11)."
+      ],
+      "role": [
+        "Jehoram was king of Judah, of David's line. Kings and Chronicles both judge him harshly: he “walked in the ways of the kings of Israel, just as the house of Ahab had done” (2 Kings 8:18). Chronicles adds that he built high places on the hills of Judah and “led Judah astray” (2 Chronicles 21:11).",
+        "Yet both books say the LORD held back from destroying Judah for David's sake, since He had promised to keep “a lamp for David and his descendants forever” (2 Kings 8:19; 2 Chronicles 21:7). Many readers see his reign as a test of that promise."
+      ],
+      "story": [
+        "Once he held the throne, Jehoram “strengthened himself by putting to the sword all his brothers along with some of the princes of Israel” (2 Chronicles 21:4). Kings does not tell this.",
+        "In his days Edom “rebelled against the hand of Judah and appointed their own king” (2 Kings 8:20). Jehoram went out with his chariots and broke out of an Edomite ring by night, but Edom stayed free, and the town of Libnah revolted too (2 Kings 8:21-22). Chronicles gives the reason: “because Jehoram had forsaken the LORD” (2 Chronicles 21:10).",
+        "Then, Chronicles says, a letter came from Elijah the prophet. It charged him with following Ahab's house and killing “your brothers, your father's family, who were better than you,” and it warned of a blow on his people and a severe illness (2 Chronicles 21:12-15).",
+        "Philistines and Arabs invaded Judah and carried off the goods of the king's house, with his sons and wives, all but his youngest son (2 Chronicles 21:16-17). The Cambridge Bible, an older commentary, doubts the raiders took Jerusalem itself.[^cambridge-bible-2-chronicles-21]"
+      ],
+      "words": [
+        "The Bible gives no words spoken by Jehoram. The words that sum up his reign are spoken to him, in Elijah's letter: “You have not walked in the ways of your father Jehoshaphat or of Asa king of Judah, but you have walked in the ways of the kings of Israel” (2 Chronicles 21:12-13).",
+        "How Elijah could write to him is a puzzle, since Kings seems to show Elisha already in Elijah's place under Jehoshaphat (2 Kings 3:11). Ellicott thought the old prophet may still have been alive, or left the words to be sent later.[^ellicott-2-chronicles-21] The Cambridge Bible wondered whether older words of Elijah were applied to Jehoram by another hand.[^cambridge-bible-2-chronicles-21]"
+      ],
+      "character": [
+        "The text shows a ruler who made his throne safe by killing rivals, even his own brothers, and who turned from his father's ways (2 Chronicles 21:4, 12). Neither Kings nor Chronicles says anything good of him.",
+        "Both books tie his course to his marriage. Kings links his evil to the fact that “he married a daughter of Ahab” (2 Kings 8:18), and Chronicles says Athaliah later became her son's “counselor in wickedness” (2 Chronicles 22:3). The marriage was part of Jehoshaphat's alliance with Israel.[^wikipedia-jehoram-of-judah]"
+      ],
+      "allies-rivals": [
+        "His closest ties ran north. His wife came from Ahab's house, and Joram son of Ahab was king in Samaria; Jehoram's son Ahaziah later fought beside Joram against Aram (2 Kings 8:28).[^wikipedia-jehoram-of-israel]",
+        "His rivals were his own brothers, whom he killed, and the peoples who broke away or raided: Edom, Libnah, the Philistines and the Arabs (2 Chronicles 21:8-17). In Chronicles the prophet Elijah, through his letter, stands against him."
+      ],
+      "end": [
+        "Chronicles says the LORD struck him with a disease of the bowels, and after two years he “died in severe pain” (2 Chronicles 21:18-19). His people made no fire in his honor as they had for his fathers, and he died “to no one's regret” (2 Chronicles 21:19-20). Modern writers have guessed at the illness without agreeing.[^wikipedia-jehoram-of-judah]",
+        "The two books differ on his burial. Kings says he “was buried with them in the City of David” (2 Kings 8:24). Chronicles says he was buried there “but not in the tombs of the kings” (2 Chronicles 21:20).[^ellicott-2-chronicles-21]"
+      ],
+      "later": [
+        "His son Ahaziah reigned one year and was killed in Jehu's revolt. Then Athaliah killed the royal heirs and ruled Judah for six years. Only the baby Joash, hidden by Jehoram's daughter, survived (2 Kings 8:25-26; 11:1-3).",
+        "1 Chronicles 3:11 lists him as Joram, and so does Matthew's family tree of Jesus. Matthew goes straight from him to Uzziah, leaving out Ahaziah, Joash and Amaziah (Matthew 1:8).[^wikipedia-genealogy-of-jesus]"
+      ],
+      "outside": [
+        "No inscription names Jehoram for certain. The Tel Dan stele, a broken Aramaic stone found in 1993 and 1994, has a king, most likely Hazael of Damascus, claim to have killed a king of Israel and a king “of the House of David.”[^wikipedia-tel-dan-stele]",
+        "Many scholars restore the broken names as Joram son of Ahab and Ahaziah son of Joram, which would name Jehoram as the father. Others doubt the restorations.[^wikipedia-tel-dan-stele] Josephus retells his reign and adds that he was buried “like a private man,” without royal honors.[^josephus-antiquities-9]"
+      ],
+      "art": [
+        "Jehoram appears in art mostly as one of Jesus' ancestors. Michelangelo painted him with Asa and Jehoshaphat among the ancestors of Christ in the Sistine Chapel, and he stands in the north rose window of Chartres Cathedral. Lucas van Leyden showed him with Uzziah and Jotham, and Guillaume Rouillé's 1553 book of portraits gave him an imagined face.[^wikipedia-jehoram-of-judah]"
+      ],
+      "questions": [
+        "Is Jehoram of Judah the same man as Joram of Israel?",
+        "How could Elijah send him a letter?",
+        "Why did God spare Judah under such a king?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judah, Ahab's son-in-law",
+      "when-where": "Jerusalem, about 849 to 842 BC",
+      "story": "Killed his brothers, lost Edom"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "8 years",
+          "label": "his reign in Jerusalem",
+          "source": "wikipedia-jehoram-of-judah"
+        },
+        {
+          "value": "about 853 BC",
+          "label": "when he began ruling beside his father",
+          "source": "wikipedia-jehoram-of-judah"
+        }
+      ],
+      "end": [
+        {
+          "value": "2 years",
+          "label": "his illness before he died",
+          "source": "wikipedia-jehoram-of-judah"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Two kings named Jehoram, or Joram, ruled at the same time: this one in Jerusalem and Ahab's son in Samaria. They were kin by marriage, and the Bible uses both spellings for both men.[^wikipedia-jehoram-of-judah][^wikipedia-jehoram-of-israel]"
+      },
+      "words": {
+        "kind": "in-dispute",
+        "text": "A letter from Elijah? Kings seems to show Elisha in Elijah's place before Jehoram reigned alone. Ellicott thought Elijah may still have been alive; the Cambridge Bible wondered if his older words were applied to Jehoram.[^ellicott-2-chronicles-21][^cambridge-bible-2-chronicles-21]"
+      },
+      "end": {
+        "kind": "look-closer",
+        "text": "Kings says Jehoram was buried with his fathers in the City of David. Chronicles adds that it was not in the tombs of the kings, one more mark of dishonor that Kings does not mention.[^ellicott-2-chronicles-21]"
+      }
+    }
+  }
 }

@@ -8,37 +8,218 @@
   "original": {
     "lang": "hebrew",
     "text": "אֲחַזְיָהוּ",
-    "translit": "ʾAḥazyahu"
+    "translit": "ʾAḥazyahu",
+    "meaning": "the LORD has grasped"
   },
-  "aliases": [],
+  "aliases": ["Jehoahaz"],
   "placeholder": "king-young",
   "summary": "King of Judah, son of Athaliah, who reigned only one year. He was visiting Joram of Israel when Jehu rebelled, and Jehu's men killed him.",
   "claims": [
     {
       "text": "Ahaziah was twenty-two and reigned one year in Jerusalem. His mother was Athaliah.",
       "certainty": "scripture",
-      "refs": ["2Kgs 8:26"]
+      "refs": ["2Kgs 8:26"],
+      "section": "family"
     },
     {
       "text": "He went down to Jezreel to see Joram, who was wounded.",
       "certainty": "scripture",
-      "refs": ["2Kgs 8:29"]
+      "refs": ["2Kgs 8:29"],
+      "section": "story"
     },
     {
       "text": "Jehu's men shot him, and he died at Megiddo.",
       "certainty": "scripture",
-      "refs": ["2Kgs 9:27"]
+      "refs": ["2Kgs 9:27"],
+      "section": "end"
     },
     {
       "text": "He reigned for about a year, around 841 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ahaziah-of-judah"]
+      "sources": ["wikipedia-ahaziah-of-judah"],
+      "section": "when-where"
+    },
+    {
+      "text": "Raiders had carried off his older brothers, so the people of Jerusalem made him, the youngest son, king.",
+      "certainty": "scripture",
+      "refs": ["2Chr 21:16-17", "2Chr 22:1"],
+      "section": "family"
+    },
+    {
+      "text": "After his death his mother Athaliah killed the royal heirs, but his sister Jehosheba hid his infant son Joash.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:1-3"],
+      "section": "later"
+    },
+    {
+      "text": "How old was Ahaziah when he became king?",
+      "certainty": "debated",
+      "refs": ["2Kgs 8:26", "2Chr 22:2"],
+      "sources": ["wikipedia-ahaziah-of-judah"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Twenty-two",
+          "text": "Kings gives 22, and so do some ancient versions of Chronicles. Most translations, the BSB among them, read 22 in both places.",
+          "sources": ["wikipedia-ahaziah-of-judah"]
+        },
+        {
+          "label": "Forty-two",
+          "text": "The standard Hebrew text of 2 Chronicles 22:2 says 42. Since his father died at 40, most scholars take this as a copying slip.",
+          "sources": ["wikipedia-ahaziah-of-judah"]
+        }
+      ]
+    },
+    {
+      "text": "Where and how did Ahaziah die?",
+      "certainty": "debated",
+      "refs": ["2Kgs 9:27-28", "2Chr 22:9"],
+      "sources": ["wikipedia-ahaziah-of-judah"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "Shot in flight",
+          "text": "Kings says Jehu's men shot him in his chariot near Ibleam and he fled to Megiddo and died there.",
+          "sources": ["wikipedia-ahaziah-of-judah"]
+        },
+        {
+          "label": "Found in hiding",
+          "text": "Chronicles says he was caught hiding in Samaria, brought to Jehu and put to death. Readers either combine the two accounts or take them as separate traditions.",
+          "sources": ["wikipedia-ahaziah-of-judah"]
+        }
+      ]
+    },
+    {
+      "text": "Who killed Ahaziah and Joram?",
+      "certainty": "debated",
+      "refs": ["2Kgs 9:24-27"],
+      "sources": [
+        "wikipedia-tel-dan-stele",
+        "wikipedia-ahaziah-of-judah",
+        "wesolowski-jehu-or-hazael"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Jehu",
+          "text": "Kings says Jehu shot Joram and his men shot Ahaziah. Some scholars think Hazael's stele simply claims credit for a coup Jehu carried out.",
+          "sources": ["wikipedia-ahaziah-of-judah", "wesolowski-jehu-or-hazael"]
+        },
+        {
+          "label": "Hazael, or both",
+          "text": "The Tel Dan stele, probably Hazael's, seems to boast that its author killed both kings. Some think Jehu acted as Hazael's ally; others doubt how the broken lines are restored.",
+          "sources": [
+            "wikipedia-tel-dan-stele",
+            "wesolowski-jehu-or-hazael",
+            "snl-tel-dan-stele"
+          ]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["2Kgs 8:24-29", "2Kgs 9:16-29"],
-    "people": ["athaliah", "joram", "jehu"],
-    "places": ["jezreel", "megiddo", "jerusalem"]
+    "passages": [
+      "2Kgs 8:24-29",
+      "2Kgs 9:16-29",
+      "2Kgs 10:12-14",
+      "2Kgs 11:1-3",
+      "2Chr 22:1-12"
+    ],
+    "people": [
+      "jehoram",
+      "athaliah",
+      "joram",
+      "jehu",
+      "jehosheba",
+      "joash",
+      "hazael",
+      "jehoshaphat"
+    ],
+    "places": ["jerusalem", "jezreel", "megiddo", "ramoth-gilead", "samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ahaziah son of Jehoram was king of Judah for one year, about 841 BC. His mother was Athaliah, from Ahab's family in Israel, and the Bible says he followed that family's ways. He fought beside Joram of Israel, probably his uncle, against Hazael of Aram. Visiting the wounded Joram at Jezreel, he was caught up in Jehu's revolt and killed. His death opened the way for Athaliah to seize Judah's throne.[^wikipedia-ahaziah-of-judah]"
+      ],
+      "when-where": [
+        "Ahaziah “was twenty-two years old when he became king, and he reigned in Jerusalem one year” (2 Kings 8:26). Edwin Thiele dates his reign to 841 BC, and William Albright to 842 BC.[^wikipedia-ahaziah-of-judah]",
+        "Two verses disagree by a year on when he began, the twelfth year of Joram of Israel (2 Kings 8:25) or the eleventh (2 Kings 9:29). Leslie McFall suggested a short time when he reigned beside his sick father; Thiele explained it by different ways of counting years.[^wikipedia-ahaziah-of-judah]"
+      ],
+      "family": [
+        "His father was Jehoram of Judah, son of Jehoshaphat. His mother was Athaliah, “the granddaughter of Omri king of Israel” (2 Kings 8:26); elsewhere Jehoram is said to have married “a daughter of Ahab” (2 Kings 8:18). Ahaziah was the first king of Judah descended from both David and Omri.[^wikipedia-ahaziah-of-judah]",
+        "He was the youngest son. Raiders had taken all his older brothers, so “the people of Jerusalem made Ahaziah, the youngest son of Jehoram, king” (2 Chronicles 22:1). Chronicles also calls him Jehoahaz (2 Chronicles 21:17), the same two parts of the name in the other order. His sister Jehosheba married the priest Jehoiada, and his son Joash's mother was Zibiah of Beersheba (2 Chronicles 22:11; 2 Kings 12:1)."
+      ],
+      "role": [
+        "Ahaziah was the sixth king of Judah after the split of the kingdom.[^wikipedia-ahaziah-of-judah] Kings judges him briefly: he “walked in the ways of the house of Ahab... for he was a son-in-law of the house of Ahab” (2 Kings 8:27).",
+        "Chronicles lays the blame on his advisers: “his mother was his counselor in wickedness” (2 Chronicles 22:3), and after his father died, Ahab's family “were his counselors” to his ruin (2 Chronicles 22:4). Under them Judah drew close to Israel in both war and worship."
+      ],
+      "story": [
+        "Ahaziah “went with Joram son of Ahab to fight against Hazael king of Aram at Ramoth-gilead” (2 Kings 8:28). The Arameans wounded Joram, who went home to Jezreel to recover, and Ahaziah went down to visit him (2 Kings 8:29).",
+        "Meanwhile a young prophet sent by Elisha anointed the army commander Jehu as king (2 Kings 9:1-6). Jehu drove his chariot toward Jezreel “like a madman” (2 Kings 9:20). Joram and Ahaziah rode out, “each in his own chariot,” and met him on the field of Naboth the Jezreelite (2 Kings 9:21).",
+        "When Jehu answered Joram with words about Jezebel's idolatry, Joram turned and fled, “calling out to Ahaziah, 'Treachery, Ahaziah!'” (2 Kings 9:23). Jehu shot Joram through the heart (2 Kings 9:24). Ahaziah fled toward Beth-haggan, with Jehu shouting, “Shoot him too!” (2 Kings 9:27)."
+      ],
+      "words": [
+        "The Bible gives Ahaziah no words of his own. His story is told through what others say to him and about him. Joram's last cry was to him: “Treachery, Ahaziah!” (2 Kings 9:23). Jehu's order about him was “Shoot him too!” (2 Kings 9:27).",
+        "Later Jehu met his relatives on the road. “We are relatives of Ahaziah,” they answered, “and we have come down to greet the sons of the king and of the queen mother” (2 Kings 10:13). Jehu had all forty-two of them killed (2 Kings 10:14)."
+      ],
+      "character": [
+        "Ahaziah comes across as a young king pulled along by his mother's family. Both books explain him by his family ties more than by his own choices, and Chronicles calls the visit to Jezreel his “downfall” that “came from God” (2 Chronicles 22:7).",
+        "His loyalty to his uncle Joram was real enough to take him to war and to a sickbed, and it cost him his life."
+      ],
+      "allies-rivals": [
+        "His closest ally was Joram of Israel, his mother's brother if Athaliah was Ahab's daughter. Together they faced Hazael of Aram at Ramoth-gilead (2 Kings 8:28).",
+        "His killer was Jehu, anointed to wipe out Ahab's house (2 Kings 9:6-7). Because Ahaziah was Ahab's grandson through Athaliah, Jehu's purge reached him and many of his relatives (2 Kings 10:13-14; 2 Chronicles 22:8)."
+      ],
+      "end": [
+        "Kings says Jehu's men shot Ahaziah “in his chariot on the Ascent of Gur, near Ibleam, and he fled to Megiddo and died there.” His servants carried him to Jerusalem and buried him in the City of David (2 Kings 9:27-28).",
+        "Chronicles tells it differently: Jehu's soldiers “captured him while he was hiding in Samaria,” and he was put to death. He was buried because “He is the grandson of Jehoshaphat, who sought the LORD with all his heart” (2 Chronicles 22:9). Scholars differ on how the two accounts fit.[^wikipedia-ahaziah-of-judah]"
+      ],
+      "later": [
+        "When Athaliah “saw that her son was dead, she proceeded to annihilate all the royal heirs” (2 Kings 11:1). His sister Jehosheba stole away his baby son Joash and hid him in the temple for six years (2 Kings 11:2-3). Joash was later crowned, and David's line went on.",
+        "Matthew's family tree of Jesus leaves Ahaziah out. It runs “Joram the father of Uzziah” (Matthew 1:8), skipping Ahaziah, Joash and Amaziah, all of whom 1 Chronicles 3:11-12 lists."
+      ],
+      "outside": [
+        "The Tel Dan stele, an Aramaic inscription found in 1993 and 1994, seems to claim that its author killed the king of Israel and a king of “the house of David.” Many scholars restore the broken names as Joram son of Ahab and Ahaziah son of Jehoram, and think Hazael set it up.[^wikipedia-tel-dan-stele][^wikipedia-ahaziah-of-judah]",
+        "If so, it is the only text outside the Bible that names him, and it gives Hazael, not Jehu, the credit. Scholars debate whether Jehu worked with Hazael, or whether the king simply claimed the deed.[^wesolowski-jehu-or-hazael][^snl-tel-dan-stele] Josephus retells the Bible's account.[^josephus-antiquities-9]"
+      ],
+      "art": [
+        "Ahaziah of Judah is rarely painted on his own. A 1553 book of royal portraits by Guillaume Rouillé gave him an imagined face.[^wikipedia-ahaziah-of-judah] He appears more often in pictures of Jehu's wild chariot ride to Jezreel, or of the rescue of his son Joash."
+      ],
+      "questions": [
+        "How much is Ahaziah to blame, and how much his advisers?",
+        "Why might Kings and Chronicles tell his death differently?",
+        "What did it mean for David's line that one baby, Joash, was saved?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judah, son of Athaliah",
+      "when-where": "Jerusalem, about 841 BC",
+      "story": "Killed in Jehu's revolt"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "1 year",
+          "label": "his reign, about 841 BC",
+          "source": "wikipedia-ahaziah-of-judah"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Two kings named Ahaziah reigned within about twelve years. This one ruled Judah from Jerusalem. Ahaziah son of Ahab, probably his mother's brother, ruled Israel from Samaria and died after a fall.[^wikipedia-ahaziah-of-judah][^wikipedia-ahaziah-of-israel]"
+      },
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "How old was he? 2 Kings 8:26 says 22. The standard Hebrew text of 2 Chronicles 22:2 says 42, which would make him older than his own father, so most translations follow Kings there.[^wikipedia-ahaziah-of-judah]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "The Tel Dan stele may name Ahaziah, and it seems to give Hazael of Aram, not Jehu, the credit for his death.[^wikipedia-tel-dan-stele][^wesolowski-jehu-or-hazael]"
+      }
+    }
+  }
 }

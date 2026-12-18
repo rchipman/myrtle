@@ -11,27 +11,87 @@
     "translit": "Midyan"
   },
   "placeholder": "group-desert",
-  "summary": "The desert land east of the Sinai where Moses fled from Pharaoh, married Zipporah and kept Jethro's sheep.",
+  "summary": "The desert land of the Midianites, most likely in northwest Arabia east of the Gulf of Aqaba, where Moses fled from Pharaoh, married Zipporah and kept Jethro's sheep.",
   "claims": [
     {
       "text": "Moses fled from Pharaoh to the land of Midian.",
       "certainty": "scripture",
-      "refs": ["Exod 2:15"]
+      "refs": ["Exod 2:15"],
+      "section": "events"
     },
     {
       "text": "Genesis traces the Midianites to Midian, a son of Abraham and Keturah.",
       "certainty": "scripture",
-      "refs": ["Gen 25:1-2"]
+      "refs": ["Gen 25:1-2"],
+      "section": "peoples"
     },
     {
       "text": "In the days of the judges, Gideon delivered Israel from Midian.",
       "certainty": "scripture",
-      "refs": ["Judg 6:1-14"]
+      "refs": ["Judg 6:1-14"],
+      "section": "events"
+    },
+    {
+      "text": "Where Midian lay, and whether it was a land or a league of tribes, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-midian", "wikipedia-al-bad"],
+      "section": "borders",
+      "positions": [
+        {
+          "label": "Northwest Arabia",
+          "text": "Most place its homeland in northwest Arabia, east of the Gulf of Aqaba, in today's Tabuk Province; William Dever puts it on the east shore of the gulf, and classical and Islamic writers linked it with al-Bad'.",
+          "sources": ["wikipedia-midian", "wikipedia-al-bad"]
+        },
+        {
+          "label": "A league of tribes",
+          "text": "Others, following Paul Haupt in 1909, think Midian first named a confederation of tribes, not a fixed place, which would explain Midianites turning up from Moab to the Jezreel Valley.",
+          "sources": ["wikipedia-midian"]
+        }
+      ]
+    },
+    {
+      "text": "Whether Israel's worship of the LORD first came from Midian, through Jethro and the Kenites, is debated.",
+      "certainty": "debated",
+      "refs": ["Exod 18:10-12", "Judg 1:16"],
+      "sources": ["wikipedia-kenite-hypothesis"],
+      "section": "reputation",
+      "positions": [
+        {
+          "label": "Kenite hypothesis",
+          "text": "From Ghillany in 1862 to Joseph Blenkinsopp, who in 2008 called it the best explanation of the data, some scholars hold that the LORD was first worshipped by Midianites and Kenites in the south.",
+          "sources": ["wikipedia-kenite-hypothesis"]
+        },
+        {
+          "label": "Rejected",
+          "text": "Many scholars reject it outright, noting how little evidence there is of contact between the far south and the central hill country when Israel's faith took shape.",
+          "sources": ["wikipedia-kenite-hypothesis"]
+        }
+      ]
+    },
+    {
+      "text": "At Timna, Midianites turned an Egyptian mining temple of Hathor into a tent shrine, where a small bronze snake with a gilded head was found.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-midian", "wikipedia-timna-valley"],
+      "section": "living"
     }
   ],
   "tags": {
-    "passages": ["Exod 2:15-22", "Exod 18:1-27", "Judg 6:1-8:28"],
-    "people": ["moses", "jethro"]
+    "passages": [
+      "Gen 25:1-4",
+      "Gen 37:25-36",
+      "Exod 2:15-22",
+      "Exod 3:1",
+      "Exod 18:1-27",
+      "Num 10:29-32",
+      "Num 22:4-7",
+      "Num 25:6-18",
+      "Num 31:1-12",
+      "Judg 6:1-8:28",
+      "Isa 9:4",
+      "Isa 60:6",
+      "Acts 7:29"
+    ],
+    "people": ["moses", "jethro", "gideon", "balaam"]
   },
   "location": {
     "lat": 28.4947,
@@ -39,5 +99,99 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Midian was the land of the Midianites, desert herders and traders who, Genesis says, came from Abraham's son Midian. Moses fled there from Pharaoh, married Zipporah, the daughter of Jethro, “the priest of Midian,” and was keeping Jethro's flock when God spoke from the burning bush (Exodus 3:1). Later the Midianites became Israel's enemies, until Gideon routed them. Most scholars place Midian in northwest Arabia, east of the Gulf of Aqaba, though its edges are uncertain.[^wikipedia-midian]"
+      ],
+      "today": [
+        "The land most scholars call Midian is now in Tabuk Province, in the northwest of Saudi Arabia, along the east side of the Gulf of Aqaba.[^wikipedia-midian] The town of al-Bad', which classical and Islamic writers linked with Midian, is a governorate there with 17,973 people at the 2022 count.[^wikipedia-al-bad][^wikipedia-midian]",
+        "About 2 km south of al-Bad' are rock-cut tombs known as Maghā'ir Shu'ayb, the “Caves of Jethro.” Archaeologists date them to the 1st century AD, as Nabataean tombs, long after Moses' day.[^wikipedia-al-bad]"
+      ],
+      "landscape": [
+        "This is a land of bare mountains and dry valleys. The Midian Mountains run through northwest Saudi Arabia, with a part reaching into Jordan near Aqaba, and may be part of the Hijaz range.[^wikipedia-midian] East of al-Bad' rise the Sarawat Mountains, and to its northeast Jabal al-Lawz, one of Saudi Arabia's highest peaks.[^wikipedia-al-bad]",
+        "Water meant life. Moses “sat down beside a well,” where Jethro's seven daughters came “to draw water and fill the troughs to water their father's flock” (Exodus 2:15-16). From there he led the flock “to the far side of the wilderness” and came to Horeb (Exodus 3:1)."
+      ],
+      "borders": [
+        "Midian has no fixed borders in the Bible. Its people turn up in many places: trading on the road to Egypt (Genesis 37:28), allied with Moab (Numbers 22:4), and camped in the Valley of Jezreel (Judges 6:33). Hadad of Edom fled “from Midian” to Paran and then Egypt (1 Kings 11:18), so the text sets Midian on the way from Edom toward Paran.",
+        "Scholars debate what the name meant. Most place a homeland east of the Gulf of Aqaba; William Dever puts it on the gulf's east shore.[^wikipedia-midian] Others, following Paul Haupt in 1909, think Midian first named a league of tribes, not a single place.[^wikipedia-midian]"
+      ],
+      "peoples": [
+        "Genesis traces the Midianites to Midian, a son of Abraham and Keturah, whose sons were “Ephah, Epher, Hanoch, Abida, and Eldaah” (Genesis 25:2-4). The Bible sometimes uses “Midianites” and “Ishmaelites” for the same traders (Genesis 37:25-28; Judges 8:24).[^wikipedia-midian]",
+        "Moses' father-in-law is called Reuel and Jethro, “the priest of Midian” (Exodus 2:18; 3:1), and Hobab is “the son of Moses' father-in-law Reuel the Midianite” (Numbers 10:29). Judges calls the same family Kenites (Judges 1:16; 4:11). In the Gideon story, Amalekites and “other people of the east” come with them (Judges 6:3)."
+      ],
+      "rulers": [
+        "Midian had no single king. Numbers speaks of “the elders of Midian” (Numbers 22:4), and of Zur, “a tribal chief of a Midianite family” (Numbers 25:15). It names “Evi, Rekem, Zur, Hur, and Reba” as “the five kings of Midian” (Numbers 31:8); Joshua 13:21 calls them princes of Sihon.",
+        "In Gideon's war the leaders are “Oreb and Zeeb, the two princes of Midian” (Judges 7:25) and the kings Zebah and Zalmunna (Judges 8:21). Outside the Bible, a mention of Midian has been found in a Taymanitic inscription from northwest Arabia, dated before the 800s BC.[^wikipedia-midian]"
+      ],
+      "towns": [
+        "The Bible names no Midianite city. Numbers speaks only of “the cities where the Midianites had lived” and “their encampments” (Numbers 31:10). Archaeology has found at least 14 sites in the area that were lived in during the Late Bronze and early Iron Ages.[^wikipedia-midian]",
+        "Qurayyah, in northwest Saudi Arabia, is thought to be where the painted pottery called Midianite ware was first made.[^wikipedia-midian] Al-Bad', near the coast, has been lived in since the 4th millennium BC and later became a large Nabataean town.[^wikipedia-midian][^wikipedia-al-bad]"
+      ],
+      "events": [
+        "Midianite traders carried Joseph to Egypt and sold him to Potiphar (Genesis 37:28, 36). Centuries later Moses fled Pharaoh “and settled in the land of Midian,” where he helped Jethro's daughters at a well and married Zipporah (Exodus 2:15-21). He named his son Gershom: “I have become a foreigner in a foreign land” (Exodus 2:22).",
+        "While keeping Jethro's flock, Moses came to Horeb, where God called him from the bush (Exodus 3:1-4). Then the LORD said to him in Midian, “Go back to Egypt” (Exodus 4:19). After the exodus Jethro came to meet him, offered sacrifices to God, and taught him to share the work of judging (Exodus 18:1-27).",
+        "Later the elders of Midian joined Moab in hiring Balaam (Numbers 22:4-7). After Israel sinned at Peor, the LORD ordered war, and Numbers says Israel killed the five kings and Balaam, took the women, children and herds, and burned their towns (Numbers 31:7-10).",
+        "In the time of the judges, Midian oppressed Israel “for seven years” (Judges 6:1), until Gideon, hiding his wheat in a winepress, was called (Judges 6:11-14). With three hundred men, horns, jars and torches, he routed their camp (Judges 7:20-22). “Midian was subdued before the Israelites and did not raise its head again” (Judges 8:28)."
+      ],
+      "reputation": [
+        "Gideon's victory became a byword. Isaiah promises rescue “as in the day of Midian” (Isaiah 9:4), and a psalm prays, “Do to them as You did to Midian” (Psalm 83:9). Habakkuk sees “the curtains of Midian” trembling before God (Habakkuk 3:7). Yet Isaiah also pictures “young camels of Midian” bringing gold and frankincense to Zion (Isaiah 60:6).",
+        "The Qur'an names Midian, as Madyan, ten times. Moses flees there, and the prophet Shu'ayb warns its people against false weights and measures.[^wikipedia-midian] Some scholars go further and hold, in the Kenite hypothesis, that Israel first learned to worship the LORD from Midianites and Kenites; many others reject it.[^wikipedia-kenite-hypothesis]"
+      ],
+      "living": [
+        "The Midianites lived by herds, caravans and raids. In Gideon's day they came “with their livestock and their tents like a great swarm of locusts,” with camels beyond counting (Judges 6:5). Their kings' camels wore crescent ornaments, and the plunder included gold earrings weighing 1,700 shekels and purple robes (Judges 8:21, 26).",
+        "They also worked copper. At Timna, about 30 km north of the Gulf of Aqaba, Egypt mined copper from the late 1300s BC. Midianites later turned its temple of Hathor into a tent shrine, where a small bronze snake with a gilded head was found.[^wikipedia-midian][^wikipedia-timna-valley] Their painted pottery reaches from the southern Levant to the Hejaz.[^wikipedia-midian]"
+      ]
+    },
+    "hover": {
+      "today": "Tabuk Province, Saudi Arabia",
+      "events": "Moses' exile; Gideon's victory"
+    },
+    "eras": {
+      "patriarchs": "Midian, son of Keturah; Joseph sold",
+      "exodus": "Moses' refuge; Jethro's land",
+      "conquest-judges": "Oppresses Israel; Gideon routs it",
+      "kingdom": "Hadad of Edom passes through",
+      "after-the-bible": "Tabuk Province, Saudi Arabia"
+    },
+    "stats": {
+      "towns": [
+        {
+          "value": "14+",
+          "label": "sites lived in, Late Bronze and early Iron Ages",
+          "source": "wikipedia-midian"
+        }
+      ],
+      "today": [
+        {
+          "value": "17,973",
+          "label": "people in al-Bad' governorate, 2022",
+          "source": "wikipedia-al-bad"
+        }
+      ],
+      "living": [
+        {
+          "value": "~30 km",
+          "label": "Timna's copper mines, north of the Gulf of Aqaba",
+          "source": "wikipedia-timna-valley"
+        }
+      ]
+    },
+    "callouts": {
+      "borders": {
+        "kind": "in-dispute",
+        "text": "Was Midian a place or a people? Most put its home in northwest Arabia, east of the Gulf of Aqaba. But Paul Haupt argued in 1909 that the name first meant a league of tribes, and the idea has been widely taken up. That would explain why Midianites appear in so many places in the Bible.[^wikipedia-midian]"
+      },
+      "living": {
+        "kind": "did-you-know",
+        "text": "Michael Homan counts the Midianite tent shrine at Timna among the closest known parallels to the tabernacle. Rothenberg, who dug there, said it is hard to tell which god was worshipped in it.[^wikipedia-midian]"
+      },
+      "reputation": {
+        "kind": "in-dispute",
+        "text": "Did Israel's faith begin in Midian? The Kenite hypothesis says the LORD was first worshipped in the south, and points to Jethro's sacrifice in Exodus 18. Joseph Blenkinsopp called it the best explanation available; many scholars reject it outright.[^wikipedia-kenite-hypothesis]"
+      }
+    }
+  }
 }

@@ -16,12 +16,14 @@
     {
       "text": "After God revealed his Son to him, Paul went away into Arabia and then returned to Damascus.",
       "certainty": "scripture",
-      "refs": ["Gal 1:17"]
+      "refs": ["Gal 1:17"],
+      "section": "events"
     },
     {
       "text": "Paul calls Sinai a mountain in Arabia.",
       "certainty": "scripture",
-      "refs": ["Gal 4:25"]
+      "refs": ["Gal 4:25"],
+      "section": "borders"
     },
     {
       "text": "By “Arabia”, Paul most likely meant the Nabataean kingdom, ruled in those years by King Aretas IV.",
@@ -30,13 +32,160 @@
         "wikipedia-galatians-4",
         "wikipedia-nabataean-kingdom",
         "bar-paul-in-arabia"
+      ],
+      "section": "rulers"
+    },
+    {
+      "text": "Where Paul went in Arabia, and why, is debated; Galatians gives neither.",
+      "certainty": "debated",
+      "refs": ["Gal 1:17-18"],
+      "sources": ["bar-paul-in-arabia", "cambridge-galatians-1"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "To preach",
+          "text": "Ben Witherington thinks Paul most likely tried out his gospel in Nabataea, perhaps at Petra, and so came to King Aretas's notice.",
+          "sources": ["bar-paul-in-arabia"]
+        },
+        {
+          "label": "To pray",
+          "text": "The older Cambridge Bible commentary took Arabia to mean the Sinai peninsula and the visit as a quiet retreat for prayer, like Elijah's at Horeb.",
+          "sources": ["cambridge-galatians-1"]
+        }
       ]
+    },
+    {
+      "text": "An Arab king, Gindibu, brought a thousand camel troops to the battle of Qarqar against Assyria in 853 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kedarites"],
+      "section": "peoples"
+    },
+    {
+      "text": "Rome annexed the Nabataean kingdom in AD 106 and made it the province of Arabia Petraea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-arabia-petraea", "wikipedia-nabataean-kingdom"],
+      "section": "rulers"
     }
   ],
   "tags": {
-    "passages": ["Gal 1:17", "Gal 4:25", "2Cor 11:32"],
+    "passages": [
+      "Gal 1:17",
+      "Gal 4:25",
+      "2Cor 11:32",
+      "Acts 2:11",
+      "Isa 21:13",
+      "Ezek 27:21",
+      "Neh 2:19",
+      "2Chr 17:11"
+    ],
     "people": ["paul", "aretas"],
     "places": ["damascus", "mount-sinai"]
   },
-  "status": "draft"
+  "location": {
+    "lat": 27.4,
+    "lon": 37.7,
+    "confidence": "uncertain",
+    "sources": ["stepbible-tipnr"]
+  },
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Arabia is the great desert land south and east of Israel. In the Old Testament its people are traders and herders who bring flocks, gold and spices. In the New Testament, Paul says that after he met Jesus he “went into Arabia and later returned to Damascus” (Galatians 1:17). In his day the name most likely meant the Nabataean kingdom of King Aretas, whose capital was Petra, in what is now southern Jordan.[^wikipedia-nabataean-kingdom][^bar-paul-in-arabia]"
+      ],
+      "today": [
+        "Most of the Arabian Peninsula is now Saudi Arabia, with Yemen, Oman, the United Arab Emirates, Qatar, Bahrain and Kuwait around its edges. The Arabia that Paul knew lay further north: the Nabataean lands covered parts of today's Jordan, southern Syria, the Negev in Israel, Egypt's Sinai and northwest Saudi Arabia.[^wikipedia-nabataean-kingdom]",
+        "Its two great cities are ruins now. Petra is in southern Jordan, and Hegra, the kingdom's second city, lies about 20 km north of AlUla in Saudi Arabia.[^wikipedia-petra][^wikipedia-hegra]"
+      ],
+      "landscape": [
+        "This is dry country: sand and gravel plains and bare mountains, broken by oases where wells and springs make farming possible. Isaiah's oracle tells the caravans of Dedan, “In the thickets of Arabia you must lodge” (Isaiah 21:13).",
+        "The Nabataeans mastered the little water there was. The Greek historian Diodorus says they dug cisterns and hid them, marking them with signs only they knew.[^wikipedia-nabataean-kingdom] The Romans called the old Nabataean land Arabia Petraea, “rocky Arabia,” and the desert interior beyond it Arabia Deserta.[^wikipedia-arabia-petraea]"
+      ],
+      "borders": [
+        "“Arabia” never had fixed edges. Herodotus, in the 400s BC, used it for land reaching to eastern Egypt, the Sinai and the Negev.[^wikipedia-pre-islamic-arabia] Rome later spoke of three Arabias: Felix in the south, Deserta in the interior, and Petraea in the northwest.[^wikipedia-arabia-petraea]",
+        "Paul's own usage puts Sinai inside it: “Hagar stands for Mount Sinai in Arabia” (Galatians 4:25). That fits the Nabataean kingdom, which at its height reached from the Hejaz north toward Damascus and west into the Sinai.[^wikipedia-galatians-4][^wikipedia-nabataean-kingdom]"
+      ],
+      "peoples": [
+        "Arabia held many tribes. Genesis traces some of them to Abraham, through Ishmael and through Keturah, whose sons included Midian (Genesis 25:1-4). Kedar was one of Ishmael's sons, and the Kedarites, a confederation of tribes, are known from Assyrian records from the 800s BC.[^wikipedia-kedarites]",
+        "In 853 BC an Arab king, Gindibu, brought a thousand camel troops to fight Assyria at Qarqar, alongside Israel and Damascus.[^wikipedia-kedarites] Later the Nabataeans built a kingdom of their own, from the 200s BC, with Petra at its heart.[^wikipedia-nabataean-kingdom]"
+      ],
+      "rulers": [
+        "Tribal kings and queens ruled the north Arabian oases; Assyria and then Persia took tribute from them.[^wikipedia-kedarites][^wikipedia-pre-islamic-arabia] In Nehemiah's day the Kedarite leader was Geshem, “Geshem the Arab” (Nehemiah 2:19), who held an important post under Persia.[^wikipedia-kedarites]",
+        "The Nabataean kingdom was independent from the 200s BC to AD 106.[^wikipedia-nabataean-kingdom] Aretas IV ruled it from about 9 BC to AD 40, through the time of Jesus and Paul's conversion.[^wikipedia-aretas-iv] When the last king, Rabbel II, died, Trajan annexed it as the province of Arabia Petraea, and Bostra soon became its capital.[^wikipedia-arabia-petraea]"
+      ],
+      "towns": [
+        "Petra, carved into red sandstone in southern Jordan, was the Nabataean capital.[^wikipedia-petra] Hegra, in the Hejaz, was its second city; Aretas IV made it a second capital, and over a hundred tombs are cut into its rocks.[^wikipedia-hegra]",
+        "Bostra, in the Hauran of southern Syria, became the Roman capital after 106.[^wikipedia-arabia-petraea] Further south lay the old oasis towns that the prophets name, such as Dedan and Tema (Isaiah 21:13-14).[^wikipedia-pre-islamic-arabia]"
+      ],
+      "events": [
+        "Arabian kings brought gold and silver to Solomon (1 Kings 10:15), and the Arabs paid Jehoshaphat tribute of “7,700 rams and 7,700 goats” (2 Chronicles 17:11). Later Arabs raided Judah in Jehoram's day (2 Chronicles 21:16-17), and Geshem mocked Nehemiah's wall (Nehemiah 6:1).",
+        "At Pentecost, “Cretans and Arabs” heard the apostles in their own tongues (Acts 2:11). Soon after, Paul “went into Arabia and later returned to Damascus”; only after three years did he go up to Jerusalem (Galatians 1:17-18). Back in Damascus, King Aretas's governor watched the city to arrest him, and Paul escaped in a basket (2 Corinthians 11:32-33).",
+        "Where Paul went in Arabia, and why, Galatians does not say. Ben Witherington thinks he most likely preached in Nabataea, perhaps at Petra, and so drew the king's notice.[^bar-paul-in-arabia] An older view took it as a quiet retreat for prayer in the Sinai, like Elijah's at Horeb.[^cambridge-galatians-1]"
+      ],
+      "reputation": [
+        "To Israel, Arabia was the land the riches came from. Ezekiel lists “Arabia and all the princes of Kedar” among Tyre's customers, “trading in lambs, rams, and goats” (Ezekiel 27:21). The prophets also count its kings among the nations under judgment: “all the kings of Arabia” drink the cup in Jeremiah 25:24.",
+        "For Paul, Arabia was the land of Sinai and so of the old covenant, the place Hagar stands for (Galatians 4:24-25). Some translations render the verse instead, “For Sinai is a mountain in Arabia.”[^wikipedia-galatians-4]"
+      ],
+      "living": [
+        "People lived by herding sheep, goats and camels, by farming the oases, and above all by trade. Frankincense and myrrh came north from South Arabia along the Incense Route, through Hegra and Petra, to the Mediterranean.[^wikipedia-nabataean-kingdom][^wikipedia-pre-islamic-arabia]",
+        "Under Persia the Arabs paid a yearly tribute of a thousand talents of frankincense.[^wikipedia-pre-islamic-arabia] After Rome took the kingdom, Trajan built the Via Nova Traiana, a road of about 430 km from Bostra to the Red Sea at Aila, modern Aqaba.[^wikipedia-arabia-petraea]"
+      ]
+    },
+    "hover": {
+      "today": "Jordan, Saudi Arabia and the Sinai",
+      "events": "Paul's years after Damascus"
+    },
+    "eras": {
+      "patriarchs": "Land of Ishmael's and Keturah's sons",
+      "kingdom": "Arabian kings bring Solomon gold",
+      "divided-kingdom": "Arabs pay tribute and raid Judah",
+      "return": "Geshem the Arab mocks Nehemiah",
+      "jesus": "Nabataea, under King Aretas IV",
+      "early-church": "Paul goes there; Rome annexes, 106",
+      "after-the-bible": "Saudi Arabia, Jordan and neighbors"
+    },
+    "stats": {
+      "peoples": [
+        {
+          "value": "1,000",
+          "label": "camel troops Gindibu brought to Qarqar, 853 BC",
+          "source": "wikipedia-kedarites"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "9 BC–AD 40",
+          "label": "reign of Aretas IV",
+          "source": "wikipedia-aretas-iv"
+        },
+        {
+          "value": "AD 106",
+          "label": "Rome makes it the province of Arabia",
+          "source": "wikipedia-arabia-petraea"
+        }
+      ],
+      "living": [
+        {
+          "value": "~430 km",
+          "label": "Trajan's road from Bostra to the Red Sea",
+          "source": "wikipedia-arabia-petraea"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "What did Paul do in Arabia? Galatians gives one line. Ben Witherington thinks he preached, perhaps at Petra, which would explain why King Aretas's man wanted him arrested in Damascus. An older reading, in the Cambridge Bible, saw a time of prayer near Sinai instead.[^bar-paul-in-arabia][^cambridge-galatians-1]"
+      },
+      "rulers": {
+        "kind": "look-closer",
+        "text": "Did Aretas IV really hold Damascus when Paul escaped? It is uncertain. His official there may only have overseen the Nabataean community in the city, or Aretas may have held Damascus briefly after AD 37.[^wikipedia-aretas-iv]"
+      },
+      "towns": {
+        "kind": "did-you-know",
+        "text": "The famous carved front at Petra called the Khazneh, “the Treasury,” is believed to be the tomb of Aretas IV, the king whose governor tried to arrest Paul.[^wikipedia-aretas-iv]"
+      }
+    }
+  }
 }
