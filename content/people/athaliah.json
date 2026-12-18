@@ -17,22 +17,147 @@
     {
       "text": "When her son Ahaziah died, Athaliah tried to wipe out the royal family.",
       "certainty": "scripture",
-      "refs": ["2Kgs 11:1"]
+      "refs": ["2Kgs 11:1"],
+      "section": "story"
     },
     {
       "text": "Her grandson Joash was hidden from her for six years while she ruled the land.",
       "certainty": "scripture",
-      "refs": ["2Kgs 11:2-3"]
+      "refs": ["2Kgs 11:2-3"],
+      "section": "story"
     },
     {
       "text": "When Joash was crowned, she cried, Treason! Treason! and was put to death.",
       "certainty": "scripture",
-      "refs": ["2Kgs 11:14-16"]
+      "refs": ["2Kgs 11:14-16"],
+      "section": "end"
     },
     {
       "text": "Athaliah ruled Judah as queen in her own right, about 841 to 835 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-athaliah"]
+      "sources": ["wikipedia-athaliah", "ej-athaliah"],
+      "section": "when-where"
+    },
+    {
+      "text": "Scholars date her reign a little differently: William F. Albright to 842 to 837 BC, and Edwin R. Thiele to 842/841 to 836/835 BC.",
+      "certainty": "debated",
+      "sources": ["wikipedia-athaliah"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Albright",
+          "text": "William F. Albright dated her reign 842 to 837 BC.",
+          "sources": ["wikipedia-athaliah"]
+        },
+        {
+          "label": "Thiele",
+          "text": "Edwin R. Thiele dated it 842/841 to 836/835 BC, though his date for Ahaziah's death does not quite fit that start.",
+          "sources": ["wikipedia-athaliah"]
+        }
+      ]
+    },
+    {
+      "text": "Was Athaliah the daughter of Ahab or of Omri?",
+      "certainty": "debated",
+      "refs": ["2Kgs 8:18", "2Kgs 8:26", "2Chr 22:2"],
+      "sources": ["wikipedia-athaliah", "ej-athaliah"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Ahab's daughter",
+          "text": "Kings says Jehoram married a daughter of Ahab, and the usual view makes her the daughter of Ahab and, perhaps, Jezebel.",
+          "sources": ["wikipedia-athaliah", "ej-athaliah"]
+        },
+        {
+          "label": "Omri's daughter",
+          "text": "The Hebrew of 2 Kings 8:26 calls her a daughter of Omri, Ahab's father. Some scholars think she was Omri's daughter, raised at Ahab's court.",
+          "sources": ["wikipedia-athaliah"]
+        }
+      ]
+    },
+    {
+      "text": "Her marriage to Jehoram of Judah sealed an alliance between Israel and Judah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-athaliah", "ej-athaliah"],
+      "section": "family"
+    },
+    {
+      "text": "Chronicles says she was her son Ahaziah's counselor in doing wrong.",
+      "certainty": "scripture",
+      "refs": ["2Chr 22:3"],
+      "section": "character"
+    },
+    {
+      "text": "Jehosheba, Ahaziah's sister and the wife of Jehoiada the priest, hid the baby Joash in the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:2-3", "2Chr 22:11-12"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "After her death the people tore down the temple of Baal and killed Mattan its priest.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 11:18", "2Chr 23:17"],
+      "section": "end"
+    },
+    {
+      "text": "Chronicles says her sons broke into the house of God and used its holy objects for the Baals.",
+      "certainty": "scripture",
+      "refs": ["2Chr 24:7"],
+      "section": "role"
+    },
+    {
+      "text": "Was the boy Joash really in danger from her?",
+      "certainty": "debated",
+      "refs": ["2Kgs 11:1-3"],
+      "sources": ["ej-athaliah"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "As the Bible tells it",
+          "text": "Kings and Chronicles say she set out to kill all the royal heirs and that Joash survived only because his aunt hid him.",
+          "sources": ["ej-athaliah"]
+        },
+        {
+          "label": "A guardian, not a hunter",
+          "text": "Hanoch Reviv, in the Encyclopaedia Judaica, sees some reason to doubt it, since a boy king would have made her rule look lawful. She may even have placed him in the high priest's care.",
+          "sources": ["ej-athaliah"]
+        }
+      ]
+    },
+    {
+      "text": "The Tel Dan stele's author claims to have killed Joram king of Israel and Ahaziah of the house of David, though the names are partly restored and debated.",
+      "certainty": "debated",
+      "refs": ["2Kgs 9:24", "2Kgs 9:27"],
+      "sources": ["wikipedia-tel-dan-stele"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Her son is named",
+          "text": "Avraham Biran and Joseph Naveh restored the broken text to name Joram son of Ahab and Ahaziah son of Joram. Most scholars think Hazael of Damascus set the stone up.",
+          "sources": ["wikipedia-tel-dan-stele"]
+        },
+        {
+          "label": "The reading is unsure",
+          "text": "The names rest on partly legible letters and on how the fragments fit together, and scholars are split on both.",
+          "sources": ["wikipedia-tel-dan-stele"]
+        }
+      ]
+    },
+    {
+      "text": "A rabbinic tradition counts Athaliah among four women who held power in the world, with Jezebel, Vashti and Semiramis.",
+      "certainty": "tradition",
+      "sources": ["ej-athaliah"],
+      "section": "later"
+    },
+    {
+      "text": "Racine's tragedy Athalie (1691), Handel's oratorio Athalia (1733) and Mendelssohn's music for Racine's play (1845) all tell her story.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-athalie",
+        "wikipedia-athalia-handel",
+        "wikipedia-athaliah"
+      ],
+      "section": "art"
     }
   ],
   "tags": {
@@ -40,5 +165,99 @@
     "people": ["ahaziah", "joash", "jehoiada", "jehosheba"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Athaliah came from the royal house of Ahab in Israel and married into the royal house of David in Judah. When her son King Ahaziah was killed, she set out to destroy the rest of the royal family and took the throne herself. She ruled Judah for six years, the only queen to reign over Judah in her own right. Then the priest Jehoiada crowned her hidden grandson Joash, and she was put to death.[^wikipedia-athaliah][^ej-athaliah]"
+      ],
+      "when-where": [
+        "Athaliah lived in the 9th century BC and ruled from Jerusalem for six years (2 Kings 11:3), about 841 to 835 BC. Scholars give slightly different dates: William F. Albright put her reign at 842 to 837 BC, and Edwin R. Thiele at 842/841 to 836/835 BC.[^wikipedia-athaliah]",
+        "She grew up at the court of Israel, the northern kingdom, and came south to Judah as a bride.[^wikipedia-athaliah]"
+      ],
+      "family": [
+        "Her family is a puzzle. Kings says her husband Jehoram “married a daughter of Ahab” (2 Kings 8:18), and most readers take her to be the daughter of Ahab and, perhaps, Jezebel. But the Hebrew of 2 Kings 8:26 calls her a daughter of Omri, Ahab's father; the BSB gives “granddaughter of Omri.” Some scholars think she was Omri's daughter, raised at Ahab's court.[^wikipedia-athaliah][^ej-athaliah]",
+        "Her marriage to Jehoram, son of King Jehoshaphat of Judah, sealed an alliance between the two kingdoms.[^wikipedia-athaliah] Their son Ahaziah became king at twenty-two and reigned one year (2 Kings 8:26). Joash, the baby who escaped her, was Ahaziah's son and so her own grandson (2 Kings 11:2).",
+        "Her name may mean “the LORD is lord,” perhaps linked to an Akkadian word for lord.[^ej-athaliah] Two men in the Bible share it (1 Chronicles 8:26; Ezra 8:7)."
+      ],
+      "role": [
+        "Athaliah was first a queen, then the queen mother when her son ruled.[^wikipedia-athaliah] After his death she “ruled the land” (2 Kings 11:3). The Encyclopaedia Judaica calls her the sole reigning queen of Judah.[^ej-athaliah]",
+        "Under her, the worship of Baal had its own temple and priest, Mattan, in Jerusalem (2 Kings 11:18).[^ej-athaliah] Chronicles says “the sons of that wicked woman Athaliah” had broken into the house of God and used its holy objects for the Baals (2 Chronicles 24:7)."
+      ],
+      "story": [
+        "Athaliah's husband Jehoram “walked in the ways of the kings of Israel, just as the house of Ahab had done” (2 Kings 8:18). Their son Ahaziah followed, “for his mother was his counselor in wickedness” (2 Chronicles 22:3).",
+        "Ahaziah was visiting Joram, king of Israel, when Jehu rose up against Ahab's house. Jehu killed both kings (2 Kings 9:24, 27), then wiped out Ahab's family, Jezebel included.[^wikipedia-athaliah]",
+        "“When Athaliah the mother of Ahaziah saw that her son was dead, she proceeded to annihilate all the royal heirs” (2 Kings 11:1). But Ahaziah's sister Jehosheba hid the baby Joash and his nurse, and he stayed hidden in the house of the LORD for six years (2 Kings 11:2-3).",
+        "In the seventh year Jehoiada the priest gathered the guards, showed them the boy, and crowned him by the temple. The people clapped and shouted, “Long live the king!” (2 Kings 11:4-12)."
+      ],
+      "words": [
+        "Only two words of hers are recorded. Hearing the noise, she came to the temple, saw the boy king by the pillar, tore her clothes and screamed, “Treason! Treason!” (2 Kings 11:14)."
+      ],
+      "character": [
+        "The Bible paints her as ruthless and set on power. She tried to destroy her own son's children to keep the throne (2 Kings 11:1). Chronicles calls her “that wicked woman” (2 Chronicles 24:7) and says she steered her son toward evil (2 Chronicles 22:3).",
+        "She may have been acting to save herself. Jehu had just wiped out her whole family in Israel, and the Encyclopaedia Judaica suggests the priests and royal guard hated her as a foreign usurper.[^ej-athaliah] Some think she struck first so that David's line would not outlast her own.[^wikipedia-athaliah]"
+      ],
+      "allies-rivals": [
+        "Her ally was Mattan, the priest of Baal (2 Kings 11:18). Her great enemy outside Judah was Jehu, who destroyed Ahab's house and killed her son.[^wikipedia-athaliah]",
+        "Inside Judah her rivals were Jehoiada the priest and his wife Jehosheba, who hid Joash in the temple and raised him there (2 Chronicles 22:11). When the moment came, the guards and “all the people of the land” sided with the boy (2 Kings 11:14)."
+      ],
+      "end": [
+        "Jehoiada would not let her be killed in the temple. “She must not be put to death in the house of the LORD,” he said (2 Kings 11:15). So she was led out and put to death where the horses entered the palace grounds, at the Horse Gate (2 Kings 11:16; 2 Chronicles 23:15).",
+        "The people then tore down the temple of Baal and killed Mattan (2 Kings 11:18). Kings says that “the city was quiet” once she was gone (2 Kings 11:20). Joash was seven years old when he became king (2 Kings 11:21)."
+      ],
+      "later": [
+        "No later book of the Bible looks back to her, except the reminder in Chronicles of what her sons did to the house of God (2 Chronicles 24:7).",
+        "The rabbis remembered her as one of four women who held power in the world, alongside Jezebel, Vashti and Semiramis.[^ej-athaliah] The Talmud also sets the rescue of Joash beside the escape of Abiathar, the one priest who survived Saul's killing of the priests at Nob.[^wikipedia-ahimelech]"
+      ],
+      "outside": [
+        "No inscription names Athaliah. But the Tel Dan stele, a broken stone found at Dan in 1993 and 1994, seems to claim the death of her son. Its author says he killed Joram king of Israel and Ahaziah of “the House of David.” Most scholars think Hazael of Damascus set it up. The names are partly restored, and scholars are split on the reading.[^wikipedia-tel-dan-stele] Kings gives the credit to Jehu (2 Kings 9:24, 27).",
+        "Some historians question parts of the story. Hanoch Reviv, in the Encyclopaedia Judaica, sees reason to doubt that the boy Joash was ever in real danger, since a child king would have made her rule look lawful.[^ej-athaliah]"
+      ],
+      "art": [
+        "Jean Racine's last tragedy, Athalie (1691), is set in the temple, where the high priest has raised the hidden boy Joash. Voltaire called it perhaps the masterpiece of mankind.[^wikipedia-athalie]",
+        "Handel's oratorio Athalia was first sung at the Sheldonian Theatre in Oxford in 1733, with a libretto based on Racine.[^wikipedia-athalia-handel] Felix Mendelssohn wrote music for Racine's play in 1845, including the War March of the Priests, and Hugo Weisgall's opera Athaliah followed in 1964.[^wikipedia-athaliah]",
+        "Earlier, Boccaccio and Christine de Pizan both wrote about her in their books on famous women.[^wikipedia-athaliah]"
+      ],
+      "questions": [
+        "Why would a grandmother try to kill her own grandchildren?",
+        "How did Jehoiada and Jehosheba keep a boy hidden for six years?",
+        "Was Athaliah a villain, a survivor, or both?"
+      ]
+    },
+    "hover": {
+      "role": "Queen who seized Judah's throne",
+      "when-where": "Jerusalem, about 841 to 835 BC",
+      "story": "Killed the heirs; one boy escaped"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "6 years",
+          "label": "she ruled the land",
+          "source": "bsb"
+        }
+      ],
+      "end": [
+        {
+          "value": "7",
+          "label": "the age of Joash when he was crowned",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Daughter of Ahab, or of Omri? Kings says Jehoram “married a daughter of Ahab” (2 Kings 8:18), but the Hebrew of 2 Kings 8:26 calls her a daughter of Omri.[^wikipedia-athaliah]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "If the usual reading is right, the Tel Dan stele names “the House of David” and records the death of Athaliah's son, with a different killer than Kings gives.[^wikipedia-tel-dan-stele]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "About 3,700 people were reported at the first performance of Handel's Athalia in Oxford, where he had been offered an honorary doctorate. He turned it down.[^wikipedia-athalia-handel]"
+      }
+    }
+  }
 }
