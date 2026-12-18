@@ -4,10 +4,10 @@
   "placeholder": "artifact-altar",
   "term": "standing stone",
   "forms": ["a large stone", "memorial", "pillar"],
-  "summary": "A stone set upright to mark a promise or a meeting with God. Jacob set one up at Bethel, and Joshua set one at Shechem as a witness.",
+  "summary": "A stone set upright to mark a promise or a meeting with God. Jacob set one up at Bethel; Joshua set one up at Shechem.",
   "body": [
     "The Hebrew word is matzevah, from a root meaning to stand. Jacob sets up the stone he slept on as a pillar at Bethel, and Laban and Jacob set one up as a witness to their treaty. Joshua stacks twelve stones from the Jordan at Gilgal as a memorial, and at Shechem he sets up a large stone under an oak, saying it will be a witness against the people.",
-    "Archaeologists use the same word for the plain standing stones found in shrines across ancient Canaan. Deuteronomy later forbids Israel to set up sacred pillars. Today matzevah is the Hebrew word for a gravestone."
+    "Archaeologists use the same word for plain standing stones found in shrines of ancient Canaan and Israel. Deuteronomy later forbids Israel to set up sacred pillars. Today matzevah is the Hebrew word for a gravestone."
   ],
   "refs": ["Gen 28:18", "Josh 4:20-24", "Josh 24:26-27", "Deut 16:22"],
   "claims": [
@@ -25,7 +25,14 @@
       "text": "In Jewish practice today, matzevah is the word for a grave marker.",
       "certainty": "consensus",
       "sources": ["wikipedia-matzevah"]
+    },
+    {
+      "text": "A maẓẓebah was an upright stone set up as a memorial or as a witness to a treaty, and the Deuteronomic code forbade setting one up beside the altar of the Lord.",
+      "certainty": "consensus",
+      "refs": ["Gen 31:44-54", "Deut 16:21-22"],
+      "sources": ["rr164a-je-pillar"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

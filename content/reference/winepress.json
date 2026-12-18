@@ -4,7 +4,7 @@
   "placeholder": "artifact-harvest",
   "term": "winepress",
   "forms": ["winepresses", "wine press", "winevat"],
-  "summary": "A pit or vat where grapes were crushed, often by treading them underfoot, to press out the juice for wine.",
+  "summary": "A vat, often cut from stone, where grapes were crushed to press out the juice for wine.",
   "body": [
     "To make wine, the grapes were crushed to press out their juice. In the Bible this was done in a winepress, where workers trod the grapes underfoot until their clothes were stained (Isa 63:2-3).",
     "In Isaiah's song of the vineyard, the owner digs out a winepress, expecting a good harvest (Isa 5:2). Later Isaiah pictures one coming from Edom with garments stained red, who has trodden the winepress alone (Isa 63:3). Gideon threshed wheat in a winepress to hide it from the Midianites (Judg 6:11)."
@@ -27,10 +27,11 @@
       "refs": ["Judg 6:11"]
     },
     {
-      "text": "A winepress is a device used to extract juice from crushed grapes.",
+      "text": "A winepress is a device used to extract juice from crushed grapes; the Hebrew gat or purah was the press, and a vat (often stone) caught the juice.",
       "certainty": "consensus",
-      "sources": ["wikipedia-winepress"]
+      "sources": ["wikipedia-winepress", "rr164b-je-wine"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -4,10 +4,10 @@
   "placeholder": "artifact-altar",
   "term": "Urim and Thummim",
   "forms": [],
-  "summary": "Objects kept in the high priest's breastpiece and used to ask God a question, perhaps by giving a yes-or-no answer. No one today knows exactly what they were.",
+  "summary": "Objects in the high priest's breastpiece used to ask God a question, perhaps with a yes-or-no answer. No one today knows exactly what they were.",
   "body": [
-    "The names probably mean lights and perfection. Aaron carries them in the breastpiece over his heart. In Numbers 27, Joshua is to stand before Eleazar the priest, who will ask God's guidance for him by means of the Urim.",
-    "Some scholars think they were lots, drawn or cast, while others think the priest simply waited for a sign. They appear in the stories of Saul and then fall out of use; after the exile, some priestly questions had to wait \"until there was a priest to consult the Urim and Thummim.\""
+    "Ancient Greek translators took the names to mean lights and perfections, though scholars doubt anyone later knew their original sense. Aaron carries them in the breastpiece over his heart. In Numbers 27, Joshua is to stand before Eleazar the priest, who will ask God's guidance for him by means of the Urim.",
+    "Some scholars think they were lots, drawn or cast, while others think the priest simply waited for a sign. The Old Testament does not mention them after David's day; after the exile, some priestly questions had to wait \"until there was a priest to consult the Urim and Thummim.\""
   ],
   "refs": ["Num 27:21", "Exod 28:30", "1 Sam 14:41", "Ezra 2:63"],
   "claims": [
@@ -24,12 +24,12 @@
     {
       "text": "How the Urim and Thummim gave an answer is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-urim-and-thummim"],
+      "sources": ["wikipedia-urim-and-thummim", "rr164b-je-urim"],
       "positions": [
         {
           "label": "Cast as lots",
           "text": "Some scholars connect them with casting lots, a yes-or-no answer drawn or thrown.",
-          "sources": ["wikipedia-urim-and-thummim"]
+          "sources": ["wikipedia-urim-and-thummim", "rr164b-je-urim"]
         },
         {
           "label": "A sign awaited",
@@ -39,5 +39,6 @@
       ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -3,10 +3,10 @@
   "kind": "money",
   "term": "small copper coin",
   "forms": ["small copper coins", "copper coins"],
-  "summary": "Two tiny coins, the least valuable in Judea: together roughly 1/60 of a day's wage, or about twelve minutes of a labourer's pay.",
+  "summary": "Two tiny coins, among the smallest in Judea: together about twelve minutes of a labourer's pay, by one estimate.",
   "body": [
-    "The widow in Mark 12 puts in “two small copper coins,” which Mark says “amounted to a small fraction of a denarius.” The Greek word for each coin is lepton, the smallest coin in circulation in Judea. Older English Bibles call them “mites.”",
-    "Mark's Greek adds that the two coins together equal a quadrans, a small Roman coin. A reference work puts one lepton at about six minutes of an average day's wage, so two come to about twelve minutes. We show that as a range of 1/100 to 1/50 of a day.",
+    "The widow in Mark 12 puts in “two small copper coins,” which Mark says make a quadrans, a small Roman coin. The Greek word for each coin is lepton, the smallest coin in circulation in Judea. Older English Bibles call them “mites.”",
+    "Easton (old) says two mites made one quadrans, a quarter of a Roman as. Another reference work puts one lepton at about six minutes of an average day's wage, so two come to about twelve minutes. We show that as a range of 1/100 to 1/50 of a day.",
     "Jesus says she “has put in all she had to live on” (Mark 12:44). Her gift is tiny in money, but it is everything she had."
   ],
   "modern": {
@@ -25,7 +25,7 @@
     {
       "text": "The lepton was the smallest and least valuable coin in circulation in Judea; Mark's Greek says two lepta were worth a quadrans.",
       "certainty": "consensus",
-      "sources": ["wikipedia-widows-mite"]
+      "sources": ["wikipedia-widows-mite", "rr164b-easton-mite"]
     },
     {
       "text": "One lepton was worth about six minutes of an average daily wage.",
@@ -33,5 +33,6 @@
       "sources": ["wikipedia-widows-mite"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

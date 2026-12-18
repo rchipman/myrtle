@@ -5,8 +5,8 @@
   "forms": ["triumphantly", "triumphal procession"],
   "summary": "A Roman victory parade through the city, with the general, his soldiers, the treasure he had won and his captives.",
   "body": [
-    "When a Roman general won a great war, the Senate could grant him a triumph. He rode through Rome in a chariot to the temple of Jupiter, with his army, the treasure he had taken and the captive leaders behind him. Some captives were led off to be killed.",
-    "Paul writes that God “always leads us triumphantly as captives in Christ” (2 Corinthians 2:14). The Berean Standard Bible reads him as one of the captives on display; the King James says God “causeth us to triumph,” as if Paul shares the win. Today we keep the word in the triumphal arch and the victory parade."
+    "When a Roman general won a great war, the Senate could grant him a triumph. He rode through Rome in a four-horse chariot to the temple of Jupiter, with his army, the treasure he had taken and the captive leaders in the procession. Some captive leaders were put to death at the end.",
+    "Paul writes that God “always leads us triumphantly as captives in Christ” (2 Corinthians 2:14). The Berean Standard Bible reads him as one of the captives on display; the King James says God “causeth us to triumph,” as if Paul shares the win. Ellicott (old) judged that the Greek means “leads us in his triumph,” not “makes us triumph.” Today we keep the word in the triumphal arch and the victory parade."
   ],
   "refs": ["2 Cor 2:14"],
   "claims": [
@@ -18,8 +18,27 @@
     {
       "text": "A Roman triumph was a procession through Rome to the temple of Jupiter with the general, his army, spoils and captives, some of whom were executed.",
       "certainty": "consensus",
-      "sources": ["wikipedia-roman-triumph"]
+      "sources": ["wikipedia-roman-triumph", "rr164b-smith-triumphus"]
+    },
+    {
+      "text": "Ellicott read 2 Corinthians 2:14 as “who always leads us in His triumph,” saying the English sense of “causes to triumph” has no basis in the Greek.",
+      "certainty": "debated",
+      "sources": ["rr164b-ellicott-2cor2"],
+      "refs": ["2 Cor 2:14"],
+      "positions": [
+        {
+          "label": "Leads us in His triumph",
+          "text": "Ellicott read 2 Corinthians 2:14 as God leading Paul in His triumph.",
+          "sources": ["rr164b-ellicott-2cor2"]
+        },
+        {
+          "label": "Causes us to triumph",
+          "text": "The English sense of \"causes to triumph\" is the reading Ellicott said has no basis in the Greek.",
+          "sources": ["rr164b-ellicott-2cor2"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

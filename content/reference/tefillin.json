@@ -6,8 +6,8 @@
   "forms": ["phylacteries", "bind them on your foreheads"],
   "summary": "Small leather boxes holding Torah verses, strapped to the arm and forehead at weekday morning prayer. The New Testament calls them phylacteries.",
   "body": [
-    "Deuteronomy tells Israel to tie God's words as reminders on their hands and bind them on their foreheads. The verses do not say what to tie or how, and readers have long asked whether this was meant as a picture of remembering or as a real object.",
-    "Jewish tradition made it real. Tefillin hold the passages that give the command, and are worn by observant Jewish men at weekday morning prayer. Tefillin from about the 1st century AD were found at Qumran near the Dead Sea, and Jesus mentions them when he faults those who broaden their phylacteries to be seen."
+    "Deuteronomy tells Israel to tie God's words as reminders on their hands and bind them on their foreheads. The verses do not say what to tie or how, and readers have long asked whether this was meant as a picture of remembering or as a real object. Karaite Jews still read it as a picture.",
+    "Rabbinic tradition made it real. Tefillin hold four passages (Exodus 13:1-16; Deuteronomy 6:4-9; 11:13-21), and are worn by observant Jewish men at weekday morning prayer. Tefillin from the 1st century were found at Qumran near the Dead Sea, and Jesus mentions them when he faults those who broaden their phylacteries to be seen."
   ],
   "refs": ["Deut 6:8", "Deut 11:18", "Exod 13:9", "Matt 23:5"],
   "claims": [
@@ -22,10 +22,16 @@
       "refs": ["Matt 23:5"]
     },
     {
-      "text": "Tefillin are small leather boxes with straps holding Torah verses on parchment, worn during weekday morning prayer; tefillin dating from the 1st century were found at Qumran.",
+      "text": "Tefillin are small leather boxes with straps holding four Torah passages on parchment; the prevailing custom is to wear them at weekday morning prayer. Tefillin from the 1st century were found at Qumran.",
       "certainty": "consensus",
-      "sources": ["wikipedia-tefillin"]
+      "sources": ["wikipedia-tefillin", "rr164b-je-tefillin"]
+    },
+    {
+      "text": "The Jewish Encyclopedia lists the four passages (Exodus 13:1-10, 13:11-16; Deuteronomy 6:4-9, 11:13-21), says the name phylacteries occurs in the New Testament (Matthew 23:5), and notes a critical view that the Deuteronomy wording was figurative before later exegesis made it literal.",
+      "certainty": "consensus",
+      "sources": ["rr164b-je-tefillin"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

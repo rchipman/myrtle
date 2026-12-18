@@ -4,10 +4,10 @@
   "placeholder": "artifact",
   "term": "signet ring",
   "forms": ["signet rings"],
-  "summary": "A ring carved with its owner's seal, pressed into clay or wax to sign and seal a document. Whoever held the king's ring could act in his name.",
+  "summary": "A ring carved with its owner's seal, pressed into clay or wax to sign. Whoever held the king's ring could act in his name.",
   "body": [
     "When King Xerxes took off his signet ring and gave it to Haman, he gave him power to write orders in the king's name (Esther 3:10-12). Later he gave the same ring to Mordecai (Esther 8:2, 8-10). Pharaoh did the same for Joseph (Genesis 41:42).",
-    "A seal pressed into soft clay or wax left the owner's mark, so it worked like a signature and showed that a letter had not been opened. Today the nearest thing might be a signature, a company stamp or a password that lets someone act for you."
+    "A seal pressed into soft clay or wax left the owner's mark, so it worked like a signature. Today the nearest thing might be a signature, a company stamp or a password that lets someone act for you."
   ],
   "refs": ["Esth 3:10-12", "Esth 8:2", "Esth 8:8-10", "Gen 41:42"],
   "claims": [
@@ -17,13 +17,19 @@
       "refs": ["Esth 3:10", "Esth 8:2", "Esth 8:8"]
     },
     {
-      "text": "Seals, including seal rings, were pressed into clay or wax to authenticate documents in the ancient Near East. Thousands of seal impressions survive on the Persepolis tablets.",
+      "text": "Seals, including seal rings, were pressed into clay or wax to authenticate documents in the ancient Near East. More than 2,200 distinct seals have been identified on the Persepolis tablets.",
       "certainty": "consensus",
       "sources": [
         "wikipedia-seal-emblem",
         "wikipedia-persepolis-administrative-archives"
       ]
+    },
+    {
+      "text": "A signet was a seal used to attest documents, and the word can mean a ring; actual signet rings of Egyptian kings have been found.",
+      "certainty": "consensus",
+      "sources": ["rr164a-easton-signet"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

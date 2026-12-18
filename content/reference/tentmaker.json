@@ -3,10 +3,10 @@
   "kind": "role",
   "term": "tentmaker",
   "forms": ["tentmakers"],
-  "summary": "A craftsman who made tents, and likely other goods from leather or woven cloth. Paul worked at this trade to support himself.",
+  "summary": "A craftsman who made tents, and perhaps other goods from goat-hair cloth or leather. Paul worked at this trade to support himself.",
   "body": [
     "At Corinth, Paul stays with Priscilla and Aquila “because they were tentmakers by trade, just as he was” (Acts 18:3). He later reminds the Ephesian elders that his own hands supplied his needs (Acts 20:34).",
-    "The Greek word may cover leatherwork as well as tents. Jewish teachers were expected to learn a trade, so a scholar like Paul could also work with his hands. A workshop also gave him a place to talk with customers about his message.",
+    "Scholars are not sure what the Greek word covered. Ellicott (old) thought goat-hair cloth, the rough Cilician cloth of Paul’s home city Tarsus, was more likely than leather. A rabbinic saying he cites says a father who teaches his son no trade teaches him to steal, so a teacher like Paul could also work with his hands. Paying his own way also kept anyone from thinking he preached for gain.",
     "Today people still say tentmaker for someone who works an ordinary job to support their ministry or mission."
   ],
   "refs": ["Acts 18:3", "Acts 20:34"],
@@ -17,10 +17,29 @@
       "refs": ["Acts 18:3"]
     },
     {
-      "text": "The word may have covered leatherwork, and the modern phrase tentmaking ministry comes from Paul's example.",
+      "text": "The modern phrase tentmaking ministry comes from Paul's example of supporting himself by making tents at Corinth.",
       "certainty": "consensus",
       "sources": ["wikipedia-tentmaker"]
+    },
+    {
+      "text": "Ellicott judged the trade more likely goat-hair cloth than leather, noted a rabbinic saying that every father should teach his son a trade, and said Paul’s trade kept him clear of suspicion that he preached for gain.",
+      "certainty": "debated",
+      "sources": ["rr164b-ellicott-acts18"],
+      "refs": ["Acts 18:3"],
+      "positions": [
+        {
+          "label": "Goat-hair cloth",
+          "text": "Ellicott judged the trade more likely goat-hair cloth work.",
+          "sources": ["rr164b-ellicott-acts18"]
+        },
+        {
+          "label": "Leather",
+          "text": "Ellicott judged leather work the less likely trade.",
+          "sources": ["rr164b-ellicott-acts18"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

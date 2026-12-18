@@ -4,7 +4,7 @@
   "placeholder": "artifact",
   "term": "tribute",
   "forms": [],
-  "summary": "Wealth a weaker king paid to a stronger one as a sign that he submitted. In 2 Kings, Israel and Judah pay it to Assyria, Egypt and Babylon.",
+  "summary": "Wealth a weaker king paid a stronger one as a sign he submitted. In 2 Kings, Israel and Judah pay it to Assyria and Egypt.",
   "body": [
     "Tribute was not an ordinary tax. It was silver, gold, animals or goods that one ruler handed to another to show he was under him. Paying it bought peace. Stopping it was a way of saying you were free, and big empires treated that as rebellion.",
     "Mesha of Moab paid Israel in lambs and wool (2 Kings 3:4). Menahem paid Assyria a thousand talents of silver (2 Kings 15:19). Hoshea stopped paying, and Samaria fell (2 Kings 17:4). Hezekiah paid three hundred talents of silver and thirty of gold (2 Kings 18:14). Today the word mostly means praise given to honor someone."
@@ -25,7 +25,14 @@
       "text": "Tribute differs from a tax: it was paid as a sign of submission or allegiance, not collected as a routine levy.",
       "certainty": "consensus",
       "sources": ["wikipedia-tribute"]
+    },
+    {
+      "text": "Assyrian records list Menahem of Samaria among the kings who paid tribute in 738 BC, though it is questioned whether this is the same event as the payment in 2 Kings. The Jewish Encyclopedia says Hezekiah first refused the usual tribute, and Sennacherib then set it at 300 talents of silver and 30 of gold.",
+      "certainty": "consensus",
+      "sources": ["rr164b-ec-menahem", "rr164b-je-hezekiah"],
+      "refs": ["2Kgs 15:19", "2Kgs 18:14"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
