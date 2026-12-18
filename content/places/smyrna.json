@@ -11,7 +11,7 @@
     "translit": "Smyrna"
   },
   "placeholder": "place-greco-roman-medium",
-  "summary": "A great port city of the Roman province of Asia, today İzmir in Turkey. The risen Jesus tells its poor, persecuted church to be faithful even to death.",
+  "summary": "A great port city of Roman Asia, near today's İzmir. The risen Jesus tells its poor, persecuted church to be faithful even to death.",
   "claims": [
     {
       "text": "The church in Smyrna is told that it is poor yet rich, that some will be thrown into prison, and to be faithful even unto death to receive the crown of life.",
@@ -19,14 +19,26 @@
       "refs": ["Rev 2:8-11"]
     },
     {
-      "text": "The ancient city lies inside today's İzmir, the official name of the city since 1930.",
+      "text": "Two sites of the ancient city lie inside today's İzmir, the official name of the city since 1930.",
       "certainty": "consensus",
-      "sources": ["wikipedia-smyrna"]
+      "sources": ["wikipedia-smyrna", "rpa-easton-smyrna"]
     },
     {
-      "text": "Polycarp, bishop of the church in Smyrna, was put to death there in the middle of the 100s.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-smyrna"]
+      "text": "Polycarp, bishop of the church in Smyrna, was martyred in the middle of the 100s; Wikipedia dates it to AD 153 and Easton to 155.",
+      "certainty": "debated",
+      "sources": ["wikipedia-smyrna", "rpa-easton-smyrna"],
+      "positions": [
+        {
+          "label": "AD 153",
+          "text": "Wikipedia dates his martyrdom to AD 153.",
+          "sources": ["wikipedia-smyrna"]
+        },
+        {
+          "label": "AD 155",
+          "text": "Easton, an old dictionary, gives 155.",
+          "sources": ["rpa-easton-smyrna"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -36,8 +48,9 @@
   "location": {
     "lat": 38.41861,
     "lon": 27.13917,
-    "confidence": "certain",
+    "confidence": "likely",
     "sources": ["wikipedia-smyrna"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

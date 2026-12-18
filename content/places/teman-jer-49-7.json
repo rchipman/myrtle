@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-desert",
-  "summary": "A town or district of Edom, home of Job's friend Eliphaz. The prophets speak of it as a place known for wise men.",
+  "summary": "A town or district of Edom, home of Job's friend Eliphaz. Jeremiah asks whether wisdom has left it.",
   "claims": [
     {
       "text": "Eliphaz the Temanite came to comfort Job.",
@@ -27,7 +27,31 @@
     {
       "text": "Genesis names Teman as a grandson of Esau, son of Eliphaz.",
       "certainty": "scripture",
-      "refs": ["Gen 36:11"]
+      "refs": ["Gen 36:11"],
+      "sources": ["rpa-easton-teman"]
+    },
+    {
+      "text": "Teman was known for wisdom in the Old Testament world; Easton's old dictionary lists Jeremiah 49:7 among the passages.",
+      "certainty": "tradition",
+      "refs": ["Jer 49:7"],
+      "sources": ["rpa-easton-teman"]
+    },
+    {
+      "text": "Where Teman lay is unknown. Eusebius's Onomasticon puts a district and a garrison town called Theman near Petra, and modern Ma'an has been suggested; neither is settled.",
+      "certainty": "debated",
+      "sources": ["rpa-wikipedia-teman-edom", "openbible-geocoding"],
+      "positions": [
+        {
+          "label": "Near Petra",
+          "text": "Eusebius places a district and a town with a Roman garrison, about 15 miles from Petra.",
+          "sources": ["rpa-wikipedia-teman-edom"]
+        },
+        {
+          "label": "Near Ma'an",
+          "text": "A modern suggestion is the Jordanian town of Ma'an, on weak support.",
+          "sources": ["rpa-wikipedia-teman-edom"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -40,5 +64,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

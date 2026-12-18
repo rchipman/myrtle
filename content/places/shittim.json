@@ -31,8 +31,20 @@
     },
     {
       "text": "Where Shittim was is not known for certain; the map shows one proposed site east of the Jordan.",
-      "certainty": "tradition",
-      "sources": ["openbible-geocoding"]
+      "certainty": "debated",
+      "sources": ["openbible-geocoding", "wikipedia-tall-el-hammam"],
+      "positions": [
+        {
+          "label": "Tall el-Hammam",
+          "text": "Nelson Glueck linked this mound with Abel-shittim.",
+          "sources": ["wikipedia-tall-el-hammam"]
+        },
+        {
+          "label": "Khirbet el-Kafrayn",
+          "text": "The later town of Abila, tied to Abel-shittim, is identified with this site about 12 km northeast of the Dead Sea.",
+          "sources": ["wikipedia-abila-peraea"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -64,6 +76,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -71,19 +84,19 @@
         "Shittim, also called Abel-shittim, was the camp on the plains of Moab, across from Jericho, from which Israel set out for the Jordan (Numbers 33:48-49; Joshua 3:1). There many Israelites joined in the worship of Baal of Peor, and from there Joshua sent two spies to Jericho (Numbers 25:1-3; Joshua 2:1). The name means “acacias,” and Abel-shittim “meadow of the acacias.”[^wikipedia-abila-peraea] Where it stood is debated."
       ],
       "today": [
-        "No site is agreed. Many scholars place Abel-shittim at or near Tall el-Hammam, a large mound in Jordan's Amman Governorate, which is where the map puts it.[^wikipedia-abila-peraea][^wikipedia-tall-el-hammam] The mound lies in the lower Jordan Valley, 11.7 km east of the river and 12.6 km northeast of the Dead Sea.[^wikipedia-tall-el-hammam]",
-        "The later town of Abila, which Josephus tied to this camp, is identified with Khirbet el-Kafrayn, about 12 km northeast of the Dead Sea's north shore.[^wikipedia-abila-peraea]"
+        "No site is agreed. Nelson Glueck linked Abel-shittim with Tall el-Hammam, a large mound in Jordan's Amman Governorate, which is where the map puts it, but the link is not settled.[^wikipedia-tall-el-hammam] The mound lies in the lower Jordan Valley, 11.7 km east of the river and 12.6 km northeast of the Dead Sea.[^wikipedia-tall-el-hammam]",
+        "The later town of Abila, which Josephus connects with Moses' speeches in Deuteronomy, is identified with Khirbet el-Kafrayn, about 12 km northeast of the Dead Sea's north shore.[^wikipedia-abila-peraea]"
       ],
       "setting": [
         "Numbers spreads the camp along the Jordan on the plains of Moab, “from Beth-jeshimoth to Abel-shittim” (Numbers 33:49). The Pulpit Commentary takes Abel-shittim as the northern end of that camp and the people's headquarters until the crossing.[^pulpit-numbers-25]",
-        "Josephus describes Abila in his day as a town full of palm trees, sixty stadia (about 9 km) from the Jordan. In 1906 an acacia grove still grew nearby, though the palms were gone.[^wikipedia-abila-peraea] The camp lay across the river from Jericho (Numbers 22:1)."
+        "Josephus is said to describe Abila in his day as a town full of palm trees, sixty stadia from the Jordan (Wikipedia marks this as needing a better citation). In 1906 an acacia grove still grew nearby, though the palms were gone.[^wikipedia-abila-peraea] The camp lay across the river from Jericho (Numbers 22:1)."
       ],
       "rulers": [
         "In Numbers the plains belong to Moab. Its king, Balak son of Zippor, was so afraid of Israel that he sent for Balaam son of Beor to curse them (Numbers 22:2-6).",
         "The annals of the Assyrian king Tiglath-pileser III name a place “a-bi-il-šiṭ-ṭi” next to Gilead, as the border of Israel.[^wikipedia-abila-peraea] In the first Jewish revolt against Rome the Roman army took Abila and used it to settle deserters who had come over to its side.[^wikipedia-abila-peraea]"
       ],
       "history": [
-        "The Jewish historian Josephus says Moses gave the speeches of Deuteronomy near Abila.[^wikipedia-abila-peraea] Abila appears on the Madaba mosaic map of the 500s AD as an unnamed town, in an area drawn with date palms.[^wikipedia-abila-peraea]",
+        "The Jewish historian Josephus describes Abila as the spot where Moses gave the speeches of Deuteronomy; that is his claim, not something the text of Deuteronomy says.[^wikipedia-abila-peraea] Abila appears on the Madaba mosaic map of the 500s AD as an unnamed town, in an area drawn with date palms.[^wikipedia-abila-peraea]",
         "Long after the conquest, Micah told Israel to “remember your journey from Shittim to Gilgal” (Micah 6:5). Gilgal was Israel's first camp across the river (Joshua 4:19)."
       ],
       "events": [
@@ -96,8 +109,8 @@
         "Balak of Moab and the prophet Balaam stand behind the story, the one paying and the other advising (Numbers 22:5-6; 31:16). Zimri, a leader of a Simeonite family, and Cozbi, daughter of a Midianite chief, are named as the couple Phinehas killed (Numbers 25:14-15). Joshua sent his spies from here to Rahab's house in Jericho (Joshua 2:1)."
       ],
       "archaeology": [
-        "Kay Prag surveyed Tall el-Hammam for the British Institute at Amman in 1975–1976 and 1990. Steven Collins of Trinity Southwest University directed digs there from about 2005 to 2016.[^wikipedia-tall-el-hammam]",
-        "The mound covers about 36 hectares and was lived in from the 3000s BC into Roman, Byzantine and Umayyad times. Nelson Glueck visited in 1941, found much Iron Age pottery and described an Iron Age fortress on the summit.[^wikipedia-tall-el-hammam] Glueck tied the site to Abel-shittim, but the claim that its Late Bronze Age town was a stop on the Exodus has been challenged.[^wikipedia-tall-el-hammam]"
+        "Kay Prag surveyed Tall el-Hammam for the British Institute at Amman in 1975–1976 and 1990. Steven Collins, with Trinity Southwest University, has directed digs there since the mid-2000s.[^wikipedia-tall-el-hammam]",
+        "The mound covers about 36 hectares. People lived there from the Late Chalcolithic period into the Iron Age, then in Hellenistic and Roman times, and it was largest in the Middle Bronze Age. Nelson Glueck visited in 1941 and found an Iron Age fortress on the high mound.[^wikipedia-tall-el-hammam] Glueck tied the site to Abel-shittim, but the claim that it was a station of the Exodus has been challenged.[^wikipedia-tall-el-hammam]"
       ]
     },
     "hover": {
@@ -142,11 +155,11 @@
     "callouts": {
       "events": {
         "kind": "in-dispute",
-        "text": "Numbers counts 24,000 dead (Numbers 25:9), while Paul writes that “in one day twenty-three thousand of them died” (1 Corinthians 10:8). The Pulpit Commentary notes that the Greek Old Testament also says 24,000. It and Ellicott suggest the other thousand died on another day, or at the judges' hands.[^pulpit-numbers-25][^ellicott-numbers-25]"
+        "text": "Numbers counts 24,000 dead (Numbers 25:9), while Paul writes “twenty-three thousand” in one day (1 Corinthians 10:8). The Greek Old Testament also says 24,000. Pulpit and Ellicott offer ways to reconcile them: the judges' share, or Paul's “in one day.”[^pulpit-numbers-25][^ellicott-numbers-25]"
       },
       "archaeology": {
         "kind": "in-dispute",
-        "text": "Which place was Tall el-Hammam? Glueck linked it with Abel-shittim, and some ancient writers counted it part of Livias. Its recent excavators argue it was Sodom, a view scientists and other Bible-believing scholars have rejected. A 2021 paper claiming a cosmic airburst destroyed the city was retracted in April 2025.[^wikipedia-tall-el-hammam]"
+        "text": "Which place was Tall el-Hammam? Glueck linked it with Abel-shittim, and some think it was part of the Roman town of Livias. Its recent excavators argue it was Sodom, a view scientists and other biblical literalists have rejected. A 2021 paper claiming a cosmic airburst destroyed the city was retracted in April 2025.[^wikipedia-tall-el-hammam]"
       }
     }
   }

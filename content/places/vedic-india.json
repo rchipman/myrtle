@@ -7,7 +7,7 @@
   },
   "aliases": ["Vedic period", "Vedic age", "Kuru kingdom", "Indo-Aryans"],
   "placeholder": "crowd",
-  "summary": "The people of the Vedas in northern India, from about 1500 to 500 BC: herders and farmers whose hymns, still chanted today, are among the oldest texts of Hinduism.",
+  "summary": "The people of the Vedas in northern India, about 1500 to 500 BC: herders and farmers whose hymns, still chanted, are among Hinduism's oldest texts.",
   "years": {
     "from": -1500,
     "to": -500
@@ -34,33 +34,34 @@
     "sources": []
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
       "short": [
-        "Vedic India was a culture, not one state: the world of the people who composed the Vedas, the oldest sacred texts of Hinduism, in northern India from about 1500 to 500 BC.[^wikipedia-vedic-period] They were herders and farmers who lived in tribes led by chiefs, and they counted wealth in cattle.[^wikipedia-vedic-period]",
-        "In time the Kuru tribes formed the first Vedic kingdom, and their priests gathered the hymns into collections.[^wikipedia-kuru-kingdom] The hymns are still chanted today, learned by heart as they were three thousand years ago.[^unesco-vedic-chanting]"
+        "Vedic India was a culture, not one state: the world of the people who composed the Vedas, the oldest sacred texts of Hinduism, in northern India from about 1500 to 500 BC.[^wikipedia-vedic-period] They were herders and farmers who lived in tribes led by chiefs, and they used cattle as a unit of currency, though war booty was also a main source of wealth.[^wikipedia-vedic-period]",
+        "In time the Kuru tribes formed the first Vedic kingdom, and their kings and Brahmin priests arranged the hymns into collections.[^wikipedia-kuru-kingdom] The hymns are still chanted today, learned by heart in a tradition UNESCO dates back over 3,500 years.[^unesco-vedic-chanting]"
       ],
       "period": [
-        "Historians split the age in two: the early Vedic period, about 1500 to 1000 BC, in the Punjab, and the later Vedic period, about 1000 to 500 BC, on the plain of the Ganges River.[^wikipedia-vedic-period] It spans the late Bronze Age and the early Iron Age.[^wikipedia-vedic-period]",
+        "Historians split the age in two: the early Vedic period, from about 1500 BC, centred in the Punjab, and the later Vedic period, beginning between about 1100 and 1000 BC, on the plain of the Ganges River. Sources draw the line a little differently.[^wikipedia-vedic-period] It spans the late Bronze Age and the early Iron Age.[^wikipedia-vedic-period]",
         "Most scholars think speakers of Indo-Aryan languages moved into northwest India after the Indus civilization declined, about 1900 BC.[^wikipedia-vedic-period] The idea that the Vedic people began in India itself is outside the mainstream of scholarship.[^wikipedia-vedic-period]"
       ],
       "government": [
-        "Early on, each tribe had a chief called a rajan, whose power was limited by councils called the sabha and the samiti.[^wikipedia-vedic-period] The Kuru kingdom, formed about 1200 to 900 BC in what is now Haryana and Delhi, joined many tribes under one king and is called the first Vedic state.[^wikipedia-kuru-kingdom] Its first capital was Āsandīvat, and later Hastinapura.[^wikipedia-kuru-kingdom]",
+        "Early on, each tribe had a chief called a rajan, whose power was limited by councils called the sabha and the samiti.[^wikipedia-vedic-period] The Kuru kingdom, formed about 1200 to 900 BC in what is now Haryana, Delhi and part of western Uttar Pradesh, is the first recorded state-level society in the subcontinent and the first political centre of the Vedic age.[^wikipedia-kuru-kingdom] Its first capital was Āsandīvat; later literature names Indraprastha and Hastinapura as its main cities.[^wikipedia-kuru-kingdom]",
         "In the later period society was divided into four classes, or varnas: priests (Brahmins), warriors (Kshatriyas), farmers and traders (Vaishyas) and servants (Shudras).[^wikipedia-vedic-period]"
       ],
       "religion": [
-        "The Rigveda praises many gods, among them Indra the warrior god, Agni the god of fire, Soma the sacred drink, and Ushas the dawn.[^wikipedia-rigveda] Worship centred on fire sacrifices led by priests, and the Kuru kings shaped these into the great public rites called Śrauta rituals.[^wikipedia-kuru-kingdom] The Upanishads, the last of the Vedic texts, belong to the final part of the age.[^wikipedia-vedic-period]"
+        "The Rigveda praises many gods, among them Indra the warrior god, Agni the god of fire, Soma the sacred drink, and Ushas the dawn.[^wikipedia-rigveda] Worship centred on fire sacrifices led by priests, and the Kuru kings shaped these into the great public rites called Śrauta rituals.[^wikipedia-kuru-kingdom] The older Upanishads belong to the final phase of the age.[^wikipedia-vedic-period]"
       ],
       "gifts": [
-        "The Rigveda has ten books and 1,028 hymns, about 10,600 verses.[^wikipedia-rigveda] It was passed down by mouth with great care for many centuries; the oldest written copies are only about a thousand years old.[^wikipedia-rigveda]",
+        "The Rigveda has ten books and 1,028 hymns, about 10,600 verses.[^wikipedia-rigveda] It was passed down by mouth with great care for many centuries; the oldest surviving manuscripts, found in Nepal, date only to about AD 1040.[^wikipedia-rigveda]",
         "There are four Vedas: the Rigveda of hymns, the Samaveda of musical settings, the Yajurveda of words for the sacrifice and the Atharvaveda of spells and charms.[^unesco-vedic-chanting] Iron appears in the later texts, and after about 1000 BC iron tools helped clear the forests of the Ganges plain.[^wikipedia-vedic-period]"
       ],
       "fall": [
         "By the 6th century BC the tribes had grown into larger kingdoms called the mahajanapadas, and new movements such as Jainism and Buddhism challenged the Vedic priests.[^wikipedia-vedic-period] The Kuru kingdom faded into a backwater.[^wikipedia-kuru-kingdom]"
       ],
       "today": [
-        "Vedic chanting is still taught, from childhood, by memory; UNESCO added it to its list of the world's living heritage in 2008.[^unesco-vedic-chanting] Of more than a thousand old schools of recitation, only 13 survive.[^unesco-vedic-chanting]"
+        "Vedic chanting is still taught, from childhood, by memory; UNESCO put it on its Representative List of the Intangible Cultural Heritage of Humanity in 2008.[^unesco-vedic-chanting] Of more than a thousand old branches of recitation, only 13 survive.[^unesco-vedic-chanting]"
       ]
     },
     "hover": {
@@ -91,7 +92,7 @@
       "today": [
         {
           "value": "13",
-          "label": "of over 1,000 old recitation schools survive",
+          "label": "of over 1,000 old recitation branches survive",
           "source": "unesco-vedic-chanting"
         }
       ]
@@ -103,7 +104,7 @@
       },
       "gifts": {
         "kind": "did-you-know",
-        "text": "For thousands of years the Vedas were kept without books. Chanters learned them by heart from childhood, in special ways that kept every word and sound right.[^unesco-vedic-chanting][^wikipedia-rigveda]"
+        "text": "For a very long time the Vedas were passed on by voice rather than in books. Chanters were taught from childhood in special ways that kept every word and sound right.[^unesco-vedic-chanting][^wikipedia-rigveda]"
       }
     },
     "figures": {

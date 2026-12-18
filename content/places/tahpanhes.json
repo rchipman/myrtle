@@ -25,14 +25,14 @@
       "refs": ["Jer 43:9"]
     },
     {
-      "text": "Tahpanhes is the site now called Tell Defenneh, near Lake Manzala.",
+      "text": "Tahpanhes is the site now called Tell Defenneh, on the Tanitic branch of the Nile near Lake Manzala, about 26 km from Pelusium.",
       "certainty": "consensus",
-      "sources": ["wikipedia-tahpanhes"]
+      "sources": ["wikipedia-tahpanhes", "rpa-easton-tahpanhes"]
     },
     {
-      "text": "Flinders Petrie dug there in 1886 and tentatively linked a brick platform to the pavement in Jeremiah 43.",
+      "text": "Flinders Petrie dug there, found a massive fort and enclosure, and tentatively linked a brick platform to the pavement in Jeremiah 43.",
       "certainty": "speculative",
-      "sources": ["wikipedia-tahpanhes"]
+      "sources": ["wikipedia-tahpanhes", "rpa-easton-tahpanhes"]
     }
   ],
   "tags": {
@@ -46,5 +46,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

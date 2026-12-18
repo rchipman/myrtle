@@ -15,7 +15,7 @@
   "summary": "Joshua's own town in the hill country of Ephraim, which he asked for and rebuilt, and where he was buried.",
   "claims": [
     {
-      "text": "Israel gave Joshua Timnath-serah, and he rebuilt it.",
+      "text": "The Israelites gave Joshua the town he asked for, Timnath-serah in the hill country of Ephraim, and he rebuilt it.",
       "certainty": "scripture",
       "refs": ["Josh 19:49-50"]
     },
@@ -25,23 +25,23 @@
       "refs": ["Josh 24:30"]
     },
     {
-      "text": "Judges calls the place Timnath-heres.",
+      "text": "Joshua 19:50 and 24:30 call the place Timnath-serah; Judges 2:9 calls it Timnath-heres.",
       "certainty": "scripture",
       "refs": ["Judg 2:9"]
     },
     {
-      "text": "It has been identified with two sites, Kifl Haris and Khirbet Tibnah.",
+      "text": "Two sites are proposed for it, Kifl Hares and Khirbet Tibnah.",
       "certainty": "debated",
-      "sources": ["wikipedia-timnath-heres"],
+      "sources": ["wikipedia-timnath-heres", "rpb-easton-timnath-serah"],
       "positions": [
         {
-          "label": "Kifl Haris",
-          "text": "A village in the hill country of Ephraim, where Jewish tradition places the tomb of Joshua and also of Caleb.",
-          "sources": ["wikipedia-timnath-heres"]
+          "label": "Kifl Hares",
+          "text": "A village about 6 km west of Salfit, where a grave marker is attributed to Caleb and Jewish tradition places Caleb's tomb. Easton (1897) places the modern village here and notes a tomb on the hill opposite traditionally called Joshua's.",
+          "sources": ["wikipedia-timnath-heres", "rpb-easton-timnath-serah"]
         },
         {
           "label": "Khirbet Tibnah",
-          "text": "A hilltop ruin commonly identified as Timnath, where excavations began in 2022.",
+          "text": "A hilltop ruin near Halamish, settled from the Bronze Age to the early Ottoman period, where Israeli excavations began in 2022. The site is in the West Bank.",
           "sources": ["wikipedia-timnath-heres"]
         }
       ]
@@ -57,5 +57,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

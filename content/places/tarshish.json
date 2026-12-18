@@ -26,8 +26,20 @@
     },
     {
       "text": "Where Tarshish was is debated, and several places across the Mediterranean have been proposed.",
-      "certainty": "tradition",
-      "sources": ["wikipedia-tarshish"]
+      "certainty": "debated",
+      "sources": ["wikipedia-tarshish", "bas-locating-biblical-tarshish"],
+      "positions": [
+        {
+          "label": "Tartessos, Spain",
+          "text": "Tartessos in southern Spain is a common answer, backed by its silver mines.",
+          "sources": ["wikipedia-tarshish", "bas-locating-biblical-tarshish"]
+        },
+        {
+          "label": "Elsewhere",
+          "text": "Others argue for Sardinia, or follow Josephus in choosing Tarsus.",
+          "sources": ["wikipedia-tarshish"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -41,6 +53,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -49,7 +62,7 @@
         "Many scholars look west, to the Tartessos region of southern Spain or to Sardinia; others have proposed Tarsus in Cilicia, Carthage and lands further still.[^wikipedia-tarshish][^bas-locating-biblical-tarshish]"
       ],
       "today": [
-        "No one place can be pointed to as Tarshish today.[^wikipedia-tarshish] If it was the Tartessos country, as many think, it lay in what is now Andalusia in southwest Spain, along the lower Guadalquivir River between Seville and the coast north of Cádiz.[^bas-locating-biblical-tarshish] The map pin here marks that guess, not a known site."
+        "No one place can be pointed to as Tarshish today.[^wikipedia-tarshish] If it was the Tartessos country, as many think, it lay in what is now Andalusia in southwest Spain, along the Guadalquivir River valley, from around Córdoba and Seville to the coast just north of Cádiz.[^bas-locating-biblical-tarshish] The map pin here marks that guess, not a known site."
       ],
       "setting": [
         "In the Bible Tarshish stands for the far edge of the sea. Jonah went down to Joppa on the coast to find a ship for it (Jonah 1:3), and Isaiah names it first among the distant nations, with Put and the archers of Lud, to which God will send messengers to proclaim his glory (Isaiah 66:19).",
@@ -61,7 +74,7 @@
       ],
       "history": [
         "Genesis lists Tarshish among the sons of Javan, beside Elishah, the Kittites and the Rodanites (Genesis 10:4; 1 Chronicles 1:7). Like many names in that table, it probably stands for a people as well as a person, here one of the Mediterranean.[^biblegateway-encyclopedia-tarshish]",
-        "Outside the Bible, a fragmentary Phoenician inscription found in Sardinia in 1773, the Nora Stone, dated to about 800 BC, is read by some as naming Tarshish; the reading is disputed.[^biblegateway-encyclopedia-tarshish][^wikipedia-tarshish] An inscription of the Assyrian king Esarhaddon, who died in 669 BC, claims that kings of the sea lands, Cyprus among them, submitted to him as far as Tarsisi. Some read that as Tarsus, others as a large island in the west.[^wikipedia-tarshish]",
+        "Outside the Bible, a fragmentary Phoenician inscription found in Sardinia in 1773, the Nora Stone, dated to about 800 BC, is read by some as naming Tarshish; Frank Cross reads it as naming Tarshish as Sardinia.[^biblegateway-encyclopedia-tarshish][^wikipedia-tarshish] An inscription of the Assyrian king Esarhaddon, who died in 669 BC, claims that kings of the sea lands, Cyprus among them, submitted to him as far as Tarsisi. Some read that as Tarsus; others take it as an island.[^wikipedia-tarshish]",
         "Ancient readers already disagreed. Josephus, in the first century AD, took Tarshish to be Tarsus in Cilicia, while the Greek Septuagint, the Latin Vulgate and an Aramaic Targum render it as Carthage in several places.[^wikipedia-tarshish] In 1646 the French scholar Samuel Bochart argued for Tartessos in Spain, a view many still hold.[^wikipedia-tarshish]",
         "The Tartessian coast fell into crisis in the 500s BC, and its culture moved inland. Afterwards Greek myth made Tartessos a land at the edge of the world.[^bas-locating-biblical-tarshish]"
       ],
@@ -79,7 +92,7 @@
         "Because no site is agreed, no building can be called Tarshish's. In the Tartessos region, wealthy graves mix local goods with goods from the Levant, and at El Carambolo near Seville a sanctuary served both Phoenician traders and local people.[^bas-locating-biblical-tarshish]"
       ],
       "archaeology": [
-        "Hoards of cut silver found in Israel and the Palestinian territories, dated between 1200 and 586 BC, include one of 26 kg at Eshtemoa. Studies of the lead in this silver match it to ores from Sardinia and Spain.[^wikipedia-tarshish] Some scholars use this to argue for a western Tarshish; others doubt that Phoenicians traded so far west before about 800 BC.[^wikipedia-tarshish]"
+        "Hoards of cut silver found west of the Jordan, dated between 1200 and 586 BC, include one of 26 kg at Eshtemoa. Studies of the lead in this silver match it to ores from Sardinia and Spain.[^wikipedia-tarshish] Some scholars use this to argue for a western Tarshish; others doubt that Phoenicians traded so far west before about 800 BC.[^wikipedia-tarshish]"
       ]
     },
     "hover": {
@@ -96,7 +109,7 @@
       "events": [
         {
           "value": "3 years",
-          "label": "between visits of Solomon's ships",
+          "label": "between arrivals of Solomon's Tarshish fleet",
           "source": "wikipedia-tarshish"
         }
       ],
@@ -123,11 +136,11 @@
     "callouts": {
       "short": {
         "kind": "in-dispute",
-        "text": "Where was Tarshish? Tartessos in southern Spain is a common answer, backed by its silver mines. Others argue for Sardinia, where some read the Nora Stone as naming Tarshish, or follow Josephus in choosing Tarsus. Ancient translations said Carthage. Many commentators think “ships of Tarshish” came to mean any big ocean-going ship, wherever it sailed.[^wikipedia-tarshish][^biblegateway-encyclopedia-tarshish]"
+        "text": "Where was Tarshish? Tartessos in southern Spain is a common answer, backed by its silver mines. Others argue for Sardinia, or follow Josephus in choosing Tarsus. Ancient translations said Carthage. Some think “ships of Tarshish” meant large trading ships built for long voyages.[^wikipedia-tarshish][^biblegateway-encyclopedia-tarshish]"
       },
       "events": {
         "kind": "did-you-know",
-        "text": "Tarshish is also the Hebrew name of a gemstone on the high priest's breastplate (Exodus 28:20), usually translated “beryl,” as in the BSB.[^wikipedia-tarshish]"
+        "text": "Tarshish is also the Hebrew name of a gemstone on the high priest's breastplate (Exodus 28:20), translated “beryl” in older versions, though which stone it was is disputed.[^wikipedia-tarshish]"
       }
     }
   }

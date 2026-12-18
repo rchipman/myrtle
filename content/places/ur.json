@@ -12,12 +12,34 @@
     "translit": "ʾUr"
   },
   "placeholder": "place-mesopotamian-large",
-  "summary": "Ur of the Chaldeans, the city from which Genesis says Terah's family set out for Canaan. The text gives no further details about it.",
+  "summary": "Ur of the Chaldeans, where Genesis says Terah's family set out for Canaan. The usual site is in southern Iraq, but this is debated.",
   "claims": [
     {
       "text": "Terah took Abram, Sarai and Lot from Ur of the Chaldeans toward Canaan.",
       "certainty": "scripture",
       "refs": ["Gen 11:31"]
+    },
+    {
+      "text": "The Lord later reminded Abram that he had brought him out of Ur of the Chaldeans.",
+      "certainty": "scripture",
+      "refs": ["Gen 15:7"]
+    },
+    {
+      "text": "Most identify Ur of the Chaldeans with Tell el-Muqayyar in southern Iraq, but this is not settled.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ur", "rpb-easton-ur"],
+      "positions": [
+        {
+          "label": "Tell el-Muqayyar, southern Iraq",
+          "text": "The great city of Ur, dug by Woolley from 1922 to 1934, stood here. Easton's old dictionary took it as Abraham's Ur, and linked it with Haran through the worship of the moon-god Sin.",
+          "sources": ["wikipedia-ur", "rpb-easton-ur"]
+        },
+        {
+          "label": "Another site",
+          "text": "Wikipedia notes that the Chaldeans are not known in Mesopotamia in the 2nd millennium BC, when Abraham is traditionally set. Some therefore propose other places, such as Urfa (Şanlıurfa) in the north.",
+          "sources": ["wikipedia-ur"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -28,8 +50,9 @@
   "location": {
     "lat": 30.962222,
     "lon": 46.104444,
-    "confidence": "certain",
+    "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

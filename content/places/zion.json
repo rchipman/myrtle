@@ -17,7 +17,8 @@
     {
       "text": "David captured the fortress of Zion, which became the City of David.",
       "certainty": "scripture",
-      "refs": ["2Sam 5:6-7"]
+      "refs": ["2Sam 5:6-7"],
+      "sources": ["rpb-cambridge-2-samuel-5"]
     },
     {
       "text": "The Psalms and the prophets use Zion for God's holy mountain and for Jerusalem itself.",
@@ -46,21 +47,22 @@
     "places": ["jerusalem", "jerusalem-temple"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "landmark",
     "sections": {
       "short": [
-        "Zion began as a Jebusite fortress on the ridge south of today's Old City of Jerusalem, which David captured and made his own city (2 Samuel 5:7). In the Psalms and the prophets the name grows: it stands for the temple hill, for all Jerusalem, and for God's people. Where the word comes from is uncertain.[^wikipedia-zion] The hill that carries the name Mount Zion today is a different one, on the Western Hill.[^wikipedia-zion][^wikipedia-mount-zion]"
+        "Zion began as a Jebusite fortress on the southeastern hill of Jerusalem, southeast of the Temple Mount, which David captured and made his own city (2 Samuel 5:7). In the Psalms and the prophets the name grows: it stands for the temple hill, for all Jerusalem, and for God's people. Where the word comes from is uncertain.[^wikipedia-zion] The hill that carries the name Mount Zion today is a different one, on the Western Hill.[^wikipedia-zion][^wikipedia-mount-zion]"
       ],
       "today": [
-        "Mount Zion today is the hill just south of the Old City walls of Jerusalem, outside the Zion Gate.[^wikipedia-mount-zion] The ridge David took is the City of David, on the southeastern hill, a short walk to the east and south.[^wikipedia-zion]"
+        "Mount Zion today is the hill just outside the Old City walls of Jerusalem, to the south.[^wikipedia-mount-zion] The ridge David took is the City of David, on the southeastern hill, southeast of the Temple Mount.[^wikipedia-zion]"
       ],
       "facts": [
         "Mount Zion rises to about 765 m above sea level.[^wikipedia-mount-zion] The first mention in the Bible is 2 Samuel 5:7, “David captured the fortress of Zion (that is, the City of David).”",
-        "The word “Zionism” for the movement to return to the land dates only from 1890, when it was coined in Vienna.[^wikipedia-zion]"
+        "The word “Zionism” for the movement to return to the land dates only from 1890, when Nathan Birnbaum used it in his journal.[^wikipedia-zion]"
       ],
       "landscape": [
-        "Jerusalem lies on a limestone ridge in the Judean hills, with valleys on three sides. The City of David sits on a narrow spur above the Kidron Valley and the Spring of Gihon, its water source.[^wikipedia-zion] The Western Hill that now bears the name Zion is higher and broader, and lies across the Tyropoeon Valley.[^wikipedia-mount-zion]"
+        "Jerusalem stands on a rocky plateau in the hills, with deep ravines on three sides, a natural fortress of great strength.[^rpb-cambridge-2-samuel-5] The Western Hill that now bears the name Zion is higher and broader, and lies across the Tyropoeon Valley.[^wikipedia-mount-zion]"
       ],
       "part-in-life": [
         "For the Jebusites the fortress was a stronghold on high ground that Israel had not taken. David captured it, “built it up all the way around,” and lived there (2 Samuel 5:7, 9). Solomon later moved the ark to the temple he built on the hill to the north, and from then on the name followed the ark, the temple and the worship of God."
@@ -68,7 +70,7 @@
       "events": [
         "David captured the fortress and called it the City of David (2 Samuel 5:6-9).",
         "The psalmist says God has “installed My King on Zion, upon My holy mountain” (Psalm 2:6). Zion is “the city of the great King” (Psalm 48:2).",
-        "In exile the people mourned for Zion. Their captors asked, “Sing us a song of Zion” (Psalm 137:3).",
+        "In exile the people mourned for Zion. Their captors asked, “Sing us one of the songs of Zion” (Psalm 137:3).",
         "Zechariah called, “Rejoice greatly, O Daughter of Zion!” because her king was coming on a donkey (Zechariah 9:9)."
       ],
       "meaning": [
@@ -79,7 +81,7 @@
         "David captured Zion and built there.[^wikipedia-zion] Solomon brought the ark up to the temple (1 Kings 8:1). Isaiah, Micah and Zechariah all speak of Zion's future, and Jesus enters Jerusalem on a donkey in the way Zechariah 9:9 describes (Matthew 21:5)."
       ],
       "visiting": [
-        "Mount Zion is easy to visit on foot from the Old City. The Dormition Abbey, finished in 1910, and the Room of the Last Supper, called the Cenacle, stand there; both rest on later tradition, not on anything the Bible places on the hill.[^wikipedia-mount-zion] The City of David and its tunnels are a separate site, farther east.[^wikipedia-zion]"
+        "Mount Zion is easy to visit on foot from the Old City. The Dormition Abbey and the traditional Room of the Last Supper, called the Cenacle, stand there; the Bible does not place either on this hill by name.[^wikipedia-mount-zion] The City of David and its tunnels are a separate site, farther east.[^wikipedia-zion]"
       ]
     },
     "hover": {
@@ -112,15 +114,11 @@
     "callouts": {
       "meaning": {
         "kind": "in-dispute",
-        "text": "Which hill is Zion? In the Bible it is David's fortress in the City of David. From the early centuries Christians placed it on the Western Hill, and the name stayed there.[^wikipedia-zion][^wikipedia-mount-zion]"
+        "text": "Which hill is Zion? In the Bible it is David's fortress in the City of David. By the first century AD the name had moved to the Western Hill, which Josephus called Mount Zion, and it stayed there.[^wikipedia-zion][^wikipedia-mount-zion]"
       },
       "facts": {
         "kind": "did-you-know",
         "text": "The name moved, but the meaning stayed. A reader in Isaiah's day and a reader in Hebrews both hear the same thing: the place where God lives with his people.[^wikipedia-zion]"
-      },
-      "visiting": {
-        "kind": "look-closer",
-        "text": "Zion Gate, in the Old City wall, has a pocked face. The marks are bullet and shell damage from the fighting of 1948.[^wikipedia-mount-zion]"
       }
     }
   }

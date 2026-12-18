@@ -11,12 +11,17 @@
     "translit": "Syrakousai"
   },
   "placeholder": "place-greco-roman-large",
-  "summary": "The chief city of Sicily, where Paul's ship stayed three days on the way to Italy.",
+  "summary": "A large Greek city on the southeast coast of Sicily, where Paul's ship stayed three days on the way to Rome.",
   "claims": [
     {
       "text": "Putting in at Syracuse, they stayed there three days.",
       "certainty": "scripture",
       "refs": ["Acts 28:12"]
+    },
+    {
+      "text": "Syracuse lay on the south-east coast of Sicily and was known in the ancient world for its size and splendour.",
+      "certainty": "consensus",
+      "sources": ["rpa-easton-syracuse"]
     }
   ],
   "tags": {
@@ -28,5 +33,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
