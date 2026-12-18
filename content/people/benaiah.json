@@ -15,9 +15,20 @@
   "summary": "Son of Jehoiada, one of David's mighty warriors and captain of his bodyguard. He backed Solomon and became commander of the army.",
   "claims": [
     {
-      "text": "Benaiah son of Jehoiada was over David's Cherethites and Pelethites.",
+      "text": "Benaiah son of Jehoiada, from Kabzeel, was one of David's mighty men, and was over David's Cherethites and Pelethites.",
       "certainty": "scripture",
-      "refs": ["2Sam 8:18"]
+      "refs": ["2Sam 8:18", "2Sam 23:20-23"]
+    },
+    {
+      "text": "When Adonijah set himself up as king, Benaiah was not among his guests. He went with Solomon when Solomon was anointed king.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:8", "1Kgs 1:38-39"]
+    },
+    {
+      "text": "On Solomon's orders Benaiah carried out the deaths of Adonijah, Joab and Shimei.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 2:25", "1Kgs 2:34", "1Kgs 2:46"],
+      "sources": ["wikipedia-benaiah", "easton-benaiah"]
     },
     {
       "text": "Solomon put Benaiah over the army in place of Joab.",
@@ -29,5 +40,6 @@
     "passages": ["2Sam 23:20-23", "1Kgs 1-2"],
     "people": ["david", "solomon", "joab", "adonijah", "shimei"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

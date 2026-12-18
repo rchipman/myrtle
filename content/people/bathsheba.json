@@ -53,12 +53,12 @@
       "positions": [
         {
           "label": "A victim of the king",
-          "text": "Many scholars, among them Lawrence O. Richards, David J. Zucker and Andrew Schmutzer, say she could not refuse a king who sent for her, and that the text lays the blame on David.",
+          "text": "Some scholars, among them Lawrence O. Richards, David J. Zucker and Andrew Schmutzer, say she could not refuse a king who sent for her, and that the text lays the blame on David.",
           "sources": ["wikipedia-bathsheba"]
         },
         {
           "label": "Not wholly innocent",
-          "text": "A few, such as Kenneth E. Bailey, suggest she let herself be seen on purpose.",
+          "text": "Kenneth E. Bailey suggests she let herself be seen on purpose, since David's rooftop and her house may have been very close.",
           "sources": ["wikipedia-bathsheba"]
         }
       ]
@@ -72,15 +72,21 @@
       "positions": [
         {
           "label": "Probably",
-          "text": "Her father Eliam may be the Eliam son of Ahithophel among David's mighty men. Many scholars and Jewish tradition take them as one man.",
+          "text": "Her father Eliam may be the Eliam son of Ahithophel among David's mighty men. Several scholars and the Talmud take them as one man.",
           "sources": ["wikipedia-bathsheba"]
         },
         {
           "label": "Unproven",
-          "text": "Others note that Chronicles names her father Ammiel, and question whether the ages fit.",
+          "text": "Others note that Chronicles names her father Ammiel, and question whether Ahithophel was old enough to have a granddaughter.",
           "sources": ["wikipedia-bathsheba"]
         }
       ]
+    },
+    {
+      "text": "Easton, an older reference work, says she was the daughter of Eliam or Ammiel, that her first child died, and that she helped secure the throne for Solomon.",
+      "certainty": "scripture",
+      "refs": ["2Sam 11:3", "1Chr 3:5", "2Sam 12:15-19", "1Kgs 1:11-21"],
+      "sources": ["easton-bath-sheba"]
     }
   ],
   "tags": {
@@ -89,6 +95,7 @@
     "places": ["jerusalem"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -99,7 +106,7 @@
         "Her story begins “in the spring, at the time when kings march out to war,” while David's army besieged Rabbah of the Ammonites, today Amman in Jordan (2 Samuel 11:1)."
       ],
       "family": [
-        "She was “the daughter of Eliam and the wife of Uriah the Hittite” (2 Samuel 11:3). Chronicles calls her father Ammiel (1 Chronicles 3:5). An Eliam son of Ahithophel the Gilonite is listed among David's mighty men (2 Samuel 23:34), and if he was her father, she was the granddaughter of David's counselor. That link is likely but debated.[^wikipedia-bathsheba]",
+        "She was “the daughter of Eliam and the wife of Uriah the Hittite” (2 Samuel 11:3). Chronicles calls her father Ammiel (1 Chronicles 3:5). An Eliam son of Ahithophel the Gilonite is listed among David's mighty men (2 Samuel 23:34), and if he was her father, she was the granddaughter of David's counselor. That link is possible but debated.[^wikipedia-bathsheba]",
         "With David she had a son who died as a baby, then four more sons: “Shimea, Shobab, Nathan, and Solomon” (1 Chronicles 3:5). The LORD sent word through Nathan to name Solomon Jedidiah, “because the LORD loved him” (2 Samuel 12:25). Her own name is usually explained as “daughter of an oath” or “daughter of Sheba.”[^wikipedia-bathsheba]"
       ],
       "role": [
@@ -132,12 +139,12 @@
         "Matthew's family tree of Jesus does not use her name but says “David was the father of Solomon by Uriah's wife” (Matthew 1:6). She is one of four women from the Old Testament in that list, with Tamar, Rahab and Ruth (Matthew 1:3, 5)."
       ],
       "outside": [
-        "No record from her own time names Bathsheba.[^wikipedia-bathsheba] The rabbis told many stories about her. One says Satan, in the form of a bird, led David to see her. Another says she was meant for David from the beginning, but he took her too soon.[^wikipedia-bathsheba]",
-        "She is not named in the Quran. Some Muslim teachers rejected the story of David and Uriah's wife, because they held that prophets do not commit such sins.[^wikipedia-bathsheba]"
+        "No record from her own time names Bathsheba.[^wikipedia-bathsheba] The rabbis told many stories about her. One says Satan, in the form of a bird, led David to see her. Another says she was destined from creation to be David's wife, but the match came too soon.[^wikipedia-bathsheba]",
+        "She is not named in the Quran. Some Islamic tradition views the Bible's story of David and Uriah's wife as incompatible with the belief that prophets do not sin.[^wikipedia-bathsheba]"
       ],
       "art": [
         "Artists have painted her many times, most often bathing. Hans Memling painted her about 1485, Rubens about 1635, and Artemisia Gentileschi in 1637.[^wikipedia-bathsheba] Rembrandt's “Bathsheba at Her Bath,” finished in 1654 and now in the Louvre in Paris, shows her holding a letter from David, thinking over what to do.[^wikipedia-bathsheba-at-her-bath]",
-        "Susan Hayward played her in the 1951 film “David and Bathsheba,” and Leonard Cohen's song “Hallelujah” recalls the king who saw her on the roof.[^wikipedia-bathsheba]"
+        "Susan Hayward played her in the 1951 film “David and Bathsheba,” and Leonard Cohen's song “Hallelujah” (1985) recalls the king who saw her bathing on the roof.[^wikipedia-bathsheba]"
       ],
       "questions": [
         "The story tells us what David did, but almost nothing about what Bathsheba felt. Why might the writer have told it that way?",
@@ -173,7 +180,7 @@
       },
       "art": {
         "kind": "did-you-know",
-        "text": "Samuel never says David wrote to Bathsheba. The letter in her hand in Rembrandt's painting comes from painters, not the text: Rubens had already shown her receiving one, and it was not in Rembrandt's first plan for the picture.[^wikipedia-bathsheba-at-her-bath]"
+        "text": "Samuel never mentions a letter from David. The letter in Bathsheba's hand in Rembrandt's painting comes from painters, not the text; Rubens had already shown her receiving one.[^wikipedia-bathsheba-at-her-bath][^wikipedia-bathsheba]"
       }
     }
   }

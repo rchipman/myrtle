@@ -20,14 +20,31 @@
       "refs": ["1Kgs 15:18"]
     },
     {
-      "text": "Ben-hadad besieged Samaria and was defeated by Ahab, who then spared him.",
+      "text": "Ben-hadad king of Aram gathered his army and besieged Samaria, was defeated by Ahab, and was then spared and sent away under a treaty.",
       "certainty": "scripture",
       "refs": ["1Kgs 20:1", "1Kgs 20:21", "1Kgs 20:34"]
     },
     {
-      "text": "Historians debate whether the Ben-hadads of Kings are one king or several, and how they fit Aramean and Assyrian records.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-ben-hadad-i"]
+      "text": "The Ben-hadad who fought Ahab is possibly the king Hadadezer (Akkadian Adad-idri), who fought Shalmaneser III of Assyria at Qarqar. Kings and the Assyrian records are hard to line up exactly.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-hadadezer", "easton-ben-hadad"]
+    },
+    {
+      "text": "Does the Melqart stele belong to Ben-hadad I?",
+      "certainty": "debated",
+      "sources": ["wikipedia-ben-hadad-i"],
+      "positions": [
+        {
+          "label": "Yes",
+          "text": "William Foxwell Albright argued the Melqart stele should be attributed to Ben-hadad I.",
+          "sources": ["wikipedia-ben-hadad-i"]
+        },
+        {
+          "label": "No evidence",
+          "text": "Kenneth Kitchen says nothing actually connects that stele to this king.",
+          "sources": ["wikipedia-ben-hadad-i"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -35,5 +52,6 @@
     "people": ["asa", "ahab"],
     "places": ["damascus", "samaria", "aphek"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -13,7 +13,7 @@
   },
   "aliases": ["Artaxerxes I", "Artaxerxes Longimanus"],
   "placeholder": "babylonian",
-  "summary": "The Persian king who sent Ezra to teach the Law in Jerusalem and let his cupbearer Nehemiah rebuild its walls. Most scholars take him to be Artaxerxes I, who ruled from about 465 to 424 BC.",
+  "summary": "The Persian king who sent Ezra to Jerusalem and let his cupbearer Nehemiah rebuild its walls, most likely Artaxerxes I (about 465 to 424 BC).",
   "claims": [
     {
       "text": "In answer to a letter from officials west of the Euphrates, Artaxerxes ordered the rebuilding of Jerusalem to stop.",
@@ -34,7 +34,7 @@
       "section": "story"
     },
     {
-      "text": "Artaxerxes I, son of Xerxes I, ruled Persia from about 465 to 424 BC. Greek writers called him Longimanus, long-handed, said to be because one hand was longer than the other. He is buried at Naqsh-e Rustam.",
+      "text": "Artaxerxes I, third son of Xerxes I, ruled Persia from about 465 to 424 BC. Greek writers called him Longimanus, long-handed, allegedly because one hand was longer than the other. He is buried at Naqsh-e Rustam.",
       "certainty": "consensus",
       "sources": ["wikipedia-artaxerxes-i"],
       "section": "when-where"
@@ -82,6 +82,13 @@
           "sources": ["ezra-rec-wikipedia-book-of-ezra"]
         }
       ]
+    },
+    {
+      "text": "Easton, an older reference work, took the Artaxerxes of Ezra 4:7 to be the usurper Smerdis, and the Artaxerxes of Ezra 7 to be Longimanus. The Bible does not say which king Ezra 4:7 means.",
+      "certainty": "speculative",
+      "refs": ["Ezra 4:7", "Ezra 7:1"],
+      "sources": ["easton-artaxerxes"],
+      "section": "when-where"
     }
   ],
   "tags": {
@@ -90,6 +97,7 @@
     "places": ["persia", "susa", "jerusalem"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -131,15 +139,15 @@
       ],
       "later": [
         "Ezra 6:14 lists Artaxerxes with Cyrus and Darius among the kings whose decrees helped the work, though the temple was finished under Darius (Ezra 6:15), before his reign.",
-        "Josephus and some other ancient writers took Artaxerxes I to be King Ahasuerus of the book of Esther. Most historians now think that was a mistake. Much later, Roger Williams praised him as a good king who stood outside God's covenant but let the Jews be.[^wikipedia-artaxerxes-i]"
+        "Josephus and some other ancient writers took Artaxerxes I to be King Ahasuerus of the book of Esther. Most historians now think that was a mistake.[^wikipedia-artaxerxes-i] Much later, Roger Williams, the 17th-century founder of Rhode Island, used Artaxerxes as an example of a good king outside God's covenant who tolerated the Jews.[^wikipedia-artaxerxes-i]"
       ],
       "outside": [
-        "Greek writers called Artaxerxes I “Long-handed,” Longimanus in Latin. Plutarch says it was because his right hand was longer than his left. He gave shelter to Themistocles, the Athenian general who had fought his father, and granted him cities to live on.[^wikipedia-artaxerxes-i]",
+        "Greek writers called Artaxerxes I “Long-handed,” Longimanus in Latin, allegedly because his right hand was longer than his left. He gave shelter to Themistocles, the Athenian general who had fought his father, and granted him cities to live on.[^wikipedia-artaxerxes-i]",
         "Artaxerxes II is known from Xenophon, who marched with the king's rebel brother, Cyrus the Younger. Cyrus was defeated and killed at Cunaxa in the year 401 BC. Plutarch wrote his life, the only surviving ancient life of a Persian king, though a modern historian calls it hardly reliable.[^wikipedia-artaxerxes-ii]",
         "Scholars also debate whether the letter in Ezra 7 copies a real Persian decree. Some think it genuine; others think it was written later.[^ezra-rec-wikipedia-book-of-ezra]"
       ],
       "art": [
-        "No portrait of Artaxerxes survives. His tomb at Naqsh-e Rustam is carved with a relief of the king above figures standing for the peoples of his empire. An alabaster vase bearing his name in four languages, Old Persian, Elamite, Babylonian and Egyptian, is kept in Tehran.[^wikipedia-artaxerxes-i]"
+        "No portrait of Artaxerxes survives. His tomb at Naqsh-e Rustam is carved with a relief of the king above figures standing for the peoples of his empire. A quadrilingual inscription bearing his name, in Old Persian, Elamite, Babylonian and Egyptian, survives on an alabaster vase.[^wikipedia-artaxerxes-i]"
       ],
       "questions": [
         "The same king stopped the work on Jerusalem and then helped it. What changed?",

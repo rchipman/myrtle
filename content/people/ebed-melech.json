@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "cushite",
-  "summary": "A Cushite official in King Zedekiah's palace who spoke up for Jeremiah and pulled him out of a muddy cistern with ropes and old rags.",
+  "summary": "A Cushite court official who told King Zedekiah that Jeremiah would starve in a cistern, then had him lifted out with ropes.",
   "claims": [
     {
       "text": "Ebed-melech the Cushite, a court official in the palace, heard that Jeremiah had been put into the cistern.",
@@ -25,6 +25,11 @@
       "refs": ["Jer 38:9"]
     },
     {
+      "text": "The king told him to take thirty men and pull Jeremiah out of the cistern before he died.",
+      "certainty": "scripture",
+      "refs": ["Jer 38:10"]
+    },
+    {
       "text": "He lowered old rags with ropes so that Jeremiah could pad the ropes under his arms.",
       "certainty": "scripture",
       "refs": ["Jer 38:11-12"]
@@ -35,9 +40,21 @@
       "refs": ["Jer 39:16-18"]
     },
     {
-      "text": "The name Ebed-melech is made of the Hebrew words for servant and king; whether it is a title or a personal name is debated.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-ebed-melech"]
+      "text": "The name Ebed-melech joins the Hebrew words for servant and king. Whether it is an official title or a personal name is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ebed-melech", "easton-ebed-melech"],
+      "positions": [
+        {
+          "label": "A title",
+          "text": "Easton's old dictionary takes it as probably an official title, “a servant of the king.”",
+          "sources": ["easton-ebed-melech"]
+        },
+        {
+          "label": "A personal name",
+          "text": "Others read it as the man's own name; scholars disagree.",
+          "sources": ["wikipedia-ebed-melech"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -45,5 +62,6 @@
     "people": ["jeremiah", "zedekiah"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

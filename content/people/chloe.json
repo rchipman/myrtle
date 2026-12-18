@@ -16,7 +16,13 @@
     {
       "text": "Some from Chloe's household told Paul that there were quarrels among the Corinthians.",
       "certainty": "scripture",
-      "refs": ["1Cor 1:11"]
+      "refs": ["1Cor 1:11"],
+      "sources": ["easton-chloe"]
+    },
+    {
+      "text": "Nothing else is known of Chloe.",
+      "certainty": "consensus",
+      "sources": ["easton-chloe"]
     }
   ],
   "tags": {
@@ -24,5 +30,6 @@
     "people": ["paul"],
     "places": ["corinth"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

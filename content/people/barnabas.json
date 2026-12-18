@@ -14,7 +14,7 @@
   },
   "aliases": ["Joseph", "Joses"],
   "placeholder": "disciple-old",
-  "summary": "A Levite from Cyprus named Joseph, nicknamed Barnabas, son of encouragement. He sold a field for the poor, vouched for Saul in Jerusalem and led the church at Antioch with him.",
+  "summary": "A Levite from Cyprus nicknamed Barnabas, son of encouragement. He sold a field, vouched for Saul, and taught with him at Antioch.",
   "claims": [
     {
       "text": "Joseph, a Levite from Cyprus whom the apostles called Barnabas, sold a field and laid the money at the apostles' feet.",
@@ -30,6 +30,17 @@
       "text": "Barnabas and Paul parted ways over whether to take John Mark on their second journey.",
       "certainty": "scripture",
       "refs": ["Acts 15:36-39"]
+    },
+    {
+      "text": "Easton, an older reference work, calls Barnabas a Levite and native of Cyprus who sold land, introduced Saul to the apostles, and was sent with him as a missionary.",
+      "certainty": "scripture",
+      "refs": ["Acts 4:36-37", "Acts 9:27", "Acts 13:2-3"],
+      "sources": ["easton-barnabas"]
+    },
+    {
+      "text": "Paul mentions Barnabas in 1 Corinthians as still working for his living like Paul himself.",
+      "certainty": "scripture",
+      "refs": ["1Cor 9:5-6"]
     }
   ],
   "tags": {
@@ -38,17 +49,18 @@
     "places": ["cyprus", "antioch"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Barnabas was a Levite from Cyprus, named Joseph, whom the apostles nicknamed Barnabas, “Son of Encouragement.” He sold a field to help the poor, vouched for Saul when the church feared him, and led the church at Antioch with him. He then travelled with Paul on the first journey and later split with him over John Mark.[^wikipedia-barnabas]"
+        "Barnabas was a Levite from Cyprus, named Joseph, whom the apostles nicknamed Barnabas, “Son of Encouragement.” He sold a field to help the poor, vouched for Saul when the church feared him, and taught with him at Antioch. He then travelled with Paul on the first journey and later split with him over John Mark.[^wikipedia-barnabas]"
       ],
       "when-where": [
         "Barnabas lived in the middle of the first century AD. He was born on Cyprus, lived in Jerusalem, worked at Antioch in Syria and travelled through Cyprus and what is now southern Turkey (Acts 4:36; 11:22; 13:2-14:28).",
         "Tradition places his death at Salamis on Cyprus.[^wikipedia-salamis-cyprus]"
       ],
       "family": [
-        "Acts names no wife or children. He was a Levite, from the priestly tribe (Acts 4:36), and his cousin was John Mark (Colossians 4:10).",
+        "Acts names no wife or children. He was a Levite, of the tribe set apart for service at the temple (Acts 4:36), and Colossians calls John Mark his cousin (Colossians 4:10).",
         "His cousin Mark's mother, Mary, kept a house in Jerusalem where believers prayed (Acts 12:12)."
       ],
       "role": [
@@ -69,20 +81,19 @@
         "He could be pulled both ways. At Antioch Paul says that “even Barnabas was led astray” by the hypocrisy of the others when Peter and others pulled back from eating with Gentiles (Galatians 2:13).[^wikipedia-incident-at-antioch]"
       ],
       "end": [
-        "Acts follows Paul after the split and never says what happened to Barnabas. Paul still writes of him warmly in 1 Corinthians 9:6, which suggests they were at peace.",
-        "Tradition says he was stoned to death at Salamis on Cyprus, around AD 61, and that his tomb was found in the fifth century with a copy of Matthew's Gospel on his chest. Those stories are late.[^wikipedia-barnabas]"
+        "Acts follows Paul after the split and never says what happened to Barnabas. Paul mentions him in 1 Corinthians 9:5-6, probably in the mid-50s AD, as still at work and, like Paul, earning his own living.[^wikipedia-barnabas]",
+        "Tradition says he was stoned at Salamis on Cyprus, and that his tomb was found in the fifth century with a copy of Matthew's Gospel on his chest. Those stories are late and come from outside the New Testament.[^wikipedia-barnabas]"
       ],
       "later": [
         "The Church of Cyprus counts Barnabas as its founder. It traces its independence from Antioch to the finding of his tomb in the fifth century.[^wikipedia-barnabas]",
-        "A letter called the Epistle of Barnabas was circulated early, but most scholars think it was written later by someone else.[^wikipedia-epistle-of-barnabas] A Gospel of Barnabas also exists, but it is a late work."
+        "A letter called the Epistle of Barnabas, written between about AD 70 and 135, was ascribed to him by Clement of Alexandria and others and is included in Codex Sinaiticus. Only a minority of modern scholars accept that he wrote it.[^wikipedia-epistle-of-barnabas][^wikipedia-barnabas]"
       ],
       "outside": [
         "No outside source from his own time names Barnabas. What we know comes from Acts, Paul's letters, and the church's later tradition.[^wikipedia-barnabas]",
-        "Some early writers, such as Tertullian, thought Barnabas wrote the letter to the Hebrews. Most scholars today say that is only a guess.[^wikipedia-barnabas]"
+        "Some early writers, such as Tertullian, thought Barnabas wrote the letter to the Hebrews. Scholars today call that conjecture; the letter does not name its writer.[^wikipedia-barnabas]"
       ],
       "art": [
-        "He is painted at Lystra, in the moment the crowd takes him for Zeus. Raphael's cartoon of the scene, drawn for a set of Vatican tapestries, is among the best known.[^wikipedia-raphael-cartoons]",
-        "His emblem is often a stone or a copy of Matthew's Gospel, from the tradition of his death and burial."
+        "He is painted at Lystra, in the moment the crowd takes him for Zeus. Raphael's cartoon of the scene, drawn for a set of Vatican tapestries, is among the best known.[^wikipedia-raphael-cartoons]"
       ],
       "questions": [
         "Barnabas stood by Saul when everyone else feared him. Who has done that for you, or who might you do it for?",
@@ -107,7 +118,7 @@
     "callouts": {
       "end": {
         "kind": "in-dispute",
-        "text": "Who wrote Hebrews? Tertullian said Barnabas, and the idea that a Levite like him would know the temple so well has appealed to some readers. Most scholars call it a guess; the letter does not name its writer.[^wikipedia-barnabas]"
+        "text": "Who wrote Hebrews? Tertullian said Barnabas, but this and other attributions are conjecture, and the letter does not name its writer.[^wikipedia-barnabas]"
       }
     }
   }

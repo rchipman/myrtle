@@ -12,10 +12,10 @@
   },
   "aliases": [],
   "placeholder": "babylonian",
-  "summary": "The ruler of Babylon on its last night in Daniel 5. At his feast a hand wrote on the wall, Daniel read it, and he was killed that night.",
+  "summary": "Daniel 5's king of Babylon, at whose feast a hand wrote on the wall. Babylonian records call him Nabonidus's crown prince and regent.",
   "claims": [
     {
-      "text": "Belshazzar drank at a great feast from the vessels taken from the temple in Jerusalem, and Daniel's text calls Nebuchadnezzar his father.",
+      "text": "Belshazzar made a great feast and drank from the vessels taken from the temple in Jerusalem. Daniel's text calls Nebuchadnezzar his father.",
       "certainty": "scripture",
       "refs": ["Dan 5:1-2"]
     },
@@ -30,9 +30,14 @@
       "refs": ["Dan 5:30"]
     },
     {
-      "text": "Babylonian records name Belshazzar as the son of King Nabonidus. He ruled Babylon for his father during a long absence but never took the title of king.",
+      "text": "Babylonian records name Belshazzar as the son and crown prince of King Nabonidus. He ran Babylon for his father during Nabonidus's long absence but never took the title of king, and his own fate is not recorded.",
       "certainty": "consensus",
       "sources": ["wikipedia-belshazzar"]
+    },
+    {
+      "text": "An older reference work, Easton, notes that Belshazzar's name was missing from the monuments until an inscription of Nabonidus naming his eldest son was found in 1854.",
+      "certainty": "consensus",
+      "sources": ["easton-belshazzar"]
     }
   ],
   "tags": {
@@ -40,5 +45,6 @@
     "people": ["daniel", "nebuchadnezzar"],
     "places": ["babylon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

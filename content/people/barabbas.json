@@ -23,7 +23,7 @@
       "section": "story"
     },
     {
-      "text": "Luke says Barabbas had been put in prison for an uprising in the city and for murder. John calls him an insurrectionist.",
+      "text": "Luke says Barabbas had been put in prison for an uprising in the city and for murder. John calls him a robber or insurrectionist.",
       "certainty": "scripture",
       "refs": ["Luke 23:18-19", "John 18:40"],
       "section": "role"
@@ -41,7 +41,7 @@
       "positions": [
         {
           "label": "Questioned",
-          "text": "No record outside the Gospels mentions such a custom, which leads some to question it.",
+          "text": "No record outside the Gospels mentions such a custom, which leads some to question it. Geza Vermes says the Mishnah shows no established Roman custom.",
           "sources": ["wikipedia-barabbas"]
         },
         {
@@ -83,7 +83,7 @@
       "section": "when-where"
     },
     {
-      "text": "The two men crucified with Jesus are called robbers, and Ellicott's Commentary guesses they belonged to the same band as Barabbas.",
+      "text": "The two men crucified with Jesus are called robbers, and Ellicott's Commentary guesses they belonged to the same band as Barabbas. The text does not say so.",
       "certainty": "speculative",
       "refs": ["Matt 27:38", "Mark 15:27"],
       "sources": ["ellicott-matthew-27"],
@@ -114,7 +114,7 @@
       "section": "art"
     },
     {
-      "text": "In the 1961 film Barabbas, with Anthony Quinn, the crucifixion scene was shot during a real total eclipse of the sun on 15 February 1961.",
+      "text": "In the 1961 film Barabbas, with Anthony Quinn, the crucifixion scene was shot during an actual total solar eclipse.",
       "certainty": "consensus",
       "sources": ["wikipedia-barabbas-1961-film"],
       "section": "art"
@@ -131,10 +131,11 @@
     "places": ["jerusalem"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Barabbas was a prisoner in Jerusalem at the time of Jesus' trial. All four Gospels tell how Pilate offered to release a prisoner at the feast, and the crowd asked for Barabbas instead of Jesus. Mark and Luke say he had taken part in an uprising and committed murder. Pilate set him free, and the Bible never mentions him again.[^wikipedia-barabbas]"
+        "Barabbas was a prisoner in Jerusalem at the time of Jesus' trial. All four Gospels tell how Pilate offered to release a prisoner at the feast, and the crowd asked for Barabbas instead of Jesus. Mark and Luke say he had taken part in an uprising and committed murder. Pilate set him free, and the Gospels never name him again.[^wikipedia-barabbas]"
       ],
       "when-where": [
         "Barabbas lived in the first century AD.[^wikipedia-barabbas] He was held in Jerusalem while Pontius Pilate governed Judea, from about AD 26 to 36.[^wikipedia-pontius-pilate] His release came at the Passover feast, on the morning Jesus was tried (John 18:28, 18:39).",
@@ -158,16 +159,17 @@
       ],
       "end": [
         "Pilate gave in. Mark says that, “wishing to satisfy the crowd, Pilate released Barabbas to them” (Mark 15:15). Luke sets the two men side by side: Pilate “released the one imprisoned for insurrection and murder, and he handed Jesus over to their will” (Luke 23:25).",
-        "That is the last the Bible says of him. Where he went and how his life ended are unknown."
+        "That is the last the Gospels say of him by name. Where he went and how his life ended are unknown."
       ],
       "outside": [
-        "No record outside the Gospels names Barabbas or mentions a custom of releasing a prisoner at Passover. Scholars disagree about the custom. Craig Evans and N. T. Wright accept it and point to pardons in other ancient writers. Geza Vermes, E. P. Sanders and Bart Ehrman doubt it. Raymond Brown thought the scene as told was not historical, but that a prisoner called Barabbas was probably freed around the time of the crucifixion.[^wikipedia-barabbas]",
+        "No record outside the Gospels names Barabbas or mentions a custom of releasing a prisoner at Passover. Scholars disagree about the custom. Craig Evans and N. T. Wright accept it and point to pardons in other ancient writers. Geza Vermes says the Mishnah shows no established Roman custom, only Jewish hopes of a general release.",
+        "E. P. Sanders thought the writers took a kernel of reality, a prisoner freed for a holiday, and made it a dramatic trial scene. Raymond Brown thought the scene as told was not historical, but that a prisoner called Barabbas was probably freed around the time of the crucifixion.[^wikipedia-barabbas]",
         "Some argue the scene must rest on a real memory, since an early Christian writer was unlikely to invent a criminal sharing Jesus' name. A few scholars, such as Hyam Maccoby and Stevan Davies, went further and argued that Barabbas and Jesus were once the same man in the story. Most scholars do not accept that view.[^wikipedia-barabbas]",
         "The story has been used to blame the Jewish people as a whole for Jesus' death. Pope Benedict XVI rejected that reading in 2011, noting that the Gospel's Greek word means a crowd, not a nation.[^wikipedia-barabbas]"
       ],
       "art": [
-        "Samuel Crossman's hymn My Song Is Love Unknown (1684) mentions Barabbas without naming him, as the murderer the crowd chose.[^wikipedia-barabbas] James Tissot painted him in the late 1880s or early 1890s.[^wikipedia-barabbas]",
-        "The Swedish writer Pär Lagerkvist made him the hero of his 1950 novel Barabbas, which follows a man who cannot stop thinking about the one who died in his place. Lagerkvist won the Nobel Prize in Literature the next year.[^wikipedia-barabbas-novel][^wikipedia-par-lagerkvist] The novel was filmed in Sweden in 1953, in Italy in 1961 with Anthony Quinn, and for television in 2012.[^wikipedia-barabbas-novel] The 1961 film shot its crucifixion scene during a real total eclipse of the sun.[^wikipedia-barabbas-1961-film]"
+        "Samuel Crossman's hymn My Song Is Love Unknown (1684) alludes to Barabbas without naming him, as “a murderer” the crowd saved.[^wikipedia-barabbas]",
+        "The Swedish writer Pär Lagerkvist made him the hero of his 1950 novel Barabbas, which follows a man who cannot stop thinking about the one who died in his place. Lagerkvist won the Nobel Prize in Literature the next year.[^wikipedia-barabbas-novel][^wikipedia-par-lagerkvist] The novel was filmed in Sweden in 1953, in Italy in 1961 with Anthony Quinn, and for American-Italian television in 2012.[^wikipedia-barabbas-novel] The 1961 film shot its crucifixion scene during an actual total solar eclipse.[^wikipedia-barabbas-1961-film]"
       ],
       "questions": [
         "Why might the crowd have chosen a rebel over Jesus?",
@@ -188,7 +190,7 @@
           "source": "bsb"
         },
         {
-          "value": "11 verses",
+          "value": "10 verses",
           "label": "name him",
           "source": "bsb"
         }
@@ -212,7 +214,7 @@
       },
       "art": {
         "kind": "did-you-know",
-        "text": "The crucifixion scene in the 1961 film Barabbas was shot during a real total eclipse of the sun, on 15 February 1961.[^wikipedia-barabbas-1961-film]"
+        "text": "The crucifixion scene in the 1961 film Barabbas was shot during an actual total solar eclipse.[^wikipedia-barabbas-1961-film]"
       }
     }
   }
