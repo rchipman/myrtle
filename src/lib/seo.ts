@@ -167,3 +167,28 @@ export function idQualifier(id: string, name: string): string | undefined {
     .join(" ");
 }
 const cap = (w: string) => w.charAt(0).toUpperCase() + w.slice(1);
+
+const GENRE_KIND: Record<string, string> = {
+  letters: "a letter",
+  prophets: "a prophetic book",
+  history: "a history book",
+  wisdom: "a wisdom book",
+  law: "a book of the Law",
+  "gospels-acts": "a narrative book",
+  apocalypse: "an apocalyptic book",
+};
+
+/**
+ * A book page's description opens on what the book is, the question a
+ * searcher asks ("what is Ruth"), then its big idea (seo-answer-first).
+ */
+export function bookDescription(b: {
+  name: string;
+  genre: string;
+  testament: "OT" | "NT";
+  bigIdea: string;
+}): string {
+  const kind = GENRE_KIND[b.genre] ?? "a book";
+  const of = b.testament === "OT" ? "the Old Testament" : "the New Testament";
+  return describe(`${b.name} is ${kind} of ${of}. ${b.bigIdea}`);
+}

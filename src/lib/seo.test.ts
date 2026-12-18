@@ -1,6 +1,7 @@
 import { describe as group, expect, it } from "vitest";
 import {
   article,
+  bookDescription,
   bookTitle,
   breadcrumbs,
   describe,
@@ -104,5 +105,19 @@ group("search titles", () => {
     expect(
       entityTitle("person", "Micah", idQualifier("micah-jer-26-18", "Micah")),
     ).toBe("Micah (Jer 26:18) in the Bible: life and story");
+  });
+
+  it("opens a book's description on what the book is", () => {
+    const d = bookDescription({
+      name: "Ruth",
+      genre: "history",
+      testament: "OT",
+      bigIdea:
+        "In a dark time, ordinary loyalty and kindness carry a foreign widow into Israel's story, and into the family line of King David.",
+    });
+    expect(
+      d.startsWith("Ruth is a history book of the Old Testament. In a dark"),
+    ).toBe(true);
+    expect(d.length).toBeLessThanOrEqual(160);
   });
 });
