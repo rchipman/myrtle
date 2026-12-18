@@ -66,18 +66,23 @@
       "text": "Matthew says Jesus' move to Nazareth fulfilled the prophets' word, “He will be called a Nazarene,” but no such line stands in the Old Testament, and what he had in mind is debated. The town's name itself may come from netzer, “branch,” or from naṣar, “to watch,” perhaps for a lookout; that is a separate question.",
       "certainty": "debated",
       "refs": ["Matt 2:23", "Isa 11:1", "John 1:46"],
-      "sources": ["wikipedia-nazareth"],
+      "sources": ["wikipedia-nazareth", "rpg-cambridge-matthew-2"],
       "section": "events",
       "positions": [
         {
           "label": "The Branch",
-          "text": "Many hear in “Nazarene” the Hebrew netzer, “branch,” and so Isaiah's “Branch from his roots” (Isaiah 11:1).",
-          "sources": ["wikipedia-nazareth"]
+          "text": "The Cambridge commentary says “Nazarene” recalls the Hebrew netzer, “branch,” a title of the Messiah in Isaiah 11:1.",
+          "sources": ["rpg-cambridge-matthew-2"]
+        },
+        {
+          "label": "To save or protect",
+          "text": "The same commentary also links it with the Hebrew natsar, “to save or protect.”",
+          "sources": ["rpg-cambridge-matthew-2"]
         },
         {
           "label": "The despised one",
-          "text": "Others think Matthew meant the prophets' picture of a scorned Messiah, since Nazareth was a scorned village (John 1:46).",
-          "sources": ["wikipedia-nazareth"]
+          "text": "Others read “Nazarene” as “lowly,” from the village's humble standing (John 1:46); the commentary calls this perhaps the least probable explanation.",
+          "sources": ["rpg-cambridge-matthew-2"]
         }
       ]
     }
@@ -110,6 +115,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -117,23 +123,23 @@
         "Nazareth was the small Jewish village in Lower Galilee where Jesus grew up. Luke says the angel Gabriel came to Mary there, and Jesus was so tied to it that people called him “Jesus of Nazareth.” Its own people turned him away when he preached in their synagogue. Today Nazareth is a busy city in northern Israel, the largest Arab city in the country.[^wikipedia-nazareth]"
       ],
       "today": [
-        "Nazareth is the largest city in Israel's Northern District, with 75,704 people in 2024. About 69 percent are Muslim and 31 percent Christian, and it is often called the Arab capital of Israel.[^wikipedia-nazareth] It lies about 25 km west of the Sea of Galilee and about 146 km north of Jerusalem.[^wikipedia-nazareth]",
+        "Nazareth is the largest city in Israel's Northern District, with 75,704 people in 2024. About 69 percent are Muslim and 31 percent Christian, and it is often called the Arab capital of Israel.[^wikipedia-nazareth] It lies about 25 km from the Sea of Galilee and about 146 km from Jerusalem.[^wikipedia-nazareth]",
         "Beside it on the hills is the Jewish town once called Nazareth Illit, built on land the state took in 1957.[^wikipedia-nazareth]"
       ],
       "size": [
-        "In Jesus' day Nazareth was small. Luke calls it a “town” (Luke 1:26), but scholars think of a village of a few hundred people. James F. Strange first suggested 1,600 to 2,000 people, then lowered it to a maximum of about 480.[^wikipedia-nazareth] Most of the ancient village lies under the modern city, so the figures remain estimates.",
+        "In Jesus' day Nazareth was small. Luke calls it a “town” (Luke 1:26), but scholars think of a village of a few hundred people. James F. Strange first suggested 1,600 to 2,000 people, then lowered it to a maximum of about 480.[^wikipedia-nazareth] The figures remain estimates.",
         "The modern city covers about 14 km².[^wikipedia-nazareth]"
       ],
       "setting": [
         "Nazareth sits in a bowl among the hills of the Nazareth Range, the southernmost of the ranges of Lower Galilee. The ground rises from about 320 m to crests of about 488 m.[^wikipedia-nazareth] Luke speaks of “the brow of the hill on which the town was built” (Luke 4:29).",
-        "Its one spring, now called Mary's Well, was the village's water source.[^wikipedia-greek-orthodox-church-of-the-annunciation] To the south the hills drop to the Jezreel Valley; Mount Precipice, about 2 km southwest of the center, rises to 395 m.[^wikipedia-mount-precipice] The city of Sepphoris lay only about 6 km to the north-northwest.[^wikipedia-sepphoris]"
+        "The spring beneath St Gabriel's church, which also feeds Mary's Well, was the village's only water supply.[^wikipedia-greek-orthodox-church-of-the-annunciation] To the south the hills drop to the Jezreel Valley; Mount Precipice, about 2 km southwest of the center, rises to 395 m.[^wikipedia-mount-precipice] The city of Sepphoris lay only about 6 km to the north-northwest.[^wikipedia-sepphoris]"
       ],
       "rulers": [
-        "In Jesus' boyhood Galilee passed from Herod the Great to his son Herod Antipas, “tetrarch of Galilee” (Luke 3:1), under Rome. Antipas rebuilt nearby Sepphoris as his base.[^wikipedia-sepphoris]",
-        "Later the town was held by Byzantine Rome, by the Arab caliphates from the 630s, then by the Crusaders. Their leader Tancred made it the capital of the Principality of Galilee after 1099. Saladin took it in 1187, and the Mamluk sultan Baybars destroyed its Christian buildings in 1263. The Ottomans ruled it from 1517 and the British from 1918. On 16 July 1948 the city surrendered to Israel.[^wikipedia-nazareth]"
+        "In Jesus' boyhood Galilee passed from Herod the Great to his son Herod Antipas, “tetrarch of Galilee” (Luke 3:1), under Rome. Antipas rebuilt nearby Sepphoris as the “Ornament of the Galilee.”[^wikipedia-sepphoris]",
+        "Later the town was held by Byzantine Rome, by Arab Muslim rulers after 638, then by the Crusaders. Their leader Tancred made it the capital of the Principality of Galilee after 1099. Saladin took it in 1187, and the Mamluk sultan Baybars destroyed its Christian buildings in 1263. Ottoman rule followed, then British. On 16 July 1948 the city surrendered to Israel.[^wikipedia-nazareth]"
       ],
       "history": [
-        "Nazareth is not named in the Old Testament, and it is not mentioned in Jewish writings earlier than the third century AD.[^wikipedia-nazareth] The first non-Christian mention is a marble fragment from a synagogue at Caesarea, about AD 300, that lists the priestly families and where they lived.[^wikipedia-nazareth]",
+        "Nazareth is not named in the Old Testament, and it is not mentioned in Jewish writings earlier than the third century AD.[^wikipedia-nazareth][^rpg-easton-nazareth] The first non-Christian mention is a marble fragment from a synagogue at Caesarea, about AD 300, that lists the priestly families and where they lived.[^wikipedia-nazareth]",
         "About 570 a pilgrim from Piacenza visited and described the synagogue.[^wikipedia-nazareth] The Crusaders made the town a capital, and Baybars destroyed its churches in 1263. In 1620 Fakhr al-Din II let Franciscans build a small church at the grotto, and in the 1700s Daher al-Umar drew settlers and turned the village into a large town.[^wikipedia-nazareth]"
       ],
       "events": [
@@ -148,21 +154,21 @@
         "Jesus, “where He had been brought up” (Luke 4:16); Mary and Joseph; and his brothers “James, Joses, Judas, and Simon,” with his sisters (Mark 6:3). The town gave Jesus his name in the Gospels and Acts, and his followers were called “the sect of the Nazarenes” (Acts 24:5)."
       ],
       "stood": [
-        "The Gospels name a synagogue in Nazareth (Luke 4:16). The village was a cluster of houses on the hillside around its spring, with tombs cut into the rock round about.[^wikipedia-nazareth]",
+        "The Gospels name a synagogue in Nazareth (Luke 4:16). The village stood on a hillside, with rock-cut tombs around it.[^wikipedia-nazareth]",
         "Today the Basilica of the Annunciation, built in 1960 to 1969 to designs by Giovanni Muzio, rises over the grotto many Christians honor as Mary's home. Its dome is 55 m high. Byzantine and Crusader churches, and one of 1730, stood on the site before it.[^wikipedia-basilica-of-the-annunciation]",
-        "The Greek Orthodox Church of the Annunciation, St Gabriel's, built about 1750, stands over the spring, where Orthodox tradition says the angel greeted Mary as she drew water.[^wikipedia-greek-orthodox-church-of-the-annunciation]"
+        "The Greek Orthodox Church of the Annunciation, St Gabriel's, begun in 1750, stands over the spring, where Orthodox tradition says the angel greeted Mary as she drew water.[^wikipedia-greek-orthodox-church-of-the-annunciation]"
       ],
       "daily-life": [
         "Nazareth's people farmed the terraced hillsides and pressed their own grapes. The last first-century wine press found in the area survives, with its terraces and a quarry, at the open-air museum Nazareth Village.[^wikipedia-nazareth-village]",
-        "People called Jesus “the carpenter” (Mark 6:3) and “the carpenter’s son” (Matthew 13:55). Several scholars suggest he and his family found building work in nearby Sepphoris; others answer that this is possible but cannot be shown.[^wikipedia-sepphoris] Today the city lives on trade, tourism and a growing technology industry.[^wikipedia-nazareth]"
+        "People called Jesus “the carpenter” (Mark 6:3) and “the carpenter’s son” (Matthew 13:55). Some suggest that Jesus, working as a craftsman, may have gone to nearby Sepphoris for work with his father and brothers; Maurice Casey calls this entirely possible but impossible to verify.[^wikipedia-sepphoris] Today tourism and a growing technology industry are part of its economy.[^wikipedia-nazareth]"
       ],
       "archaeology": [
         "Excavations near the Basilica of the Annunciation, led by Bellarmino Bagatti, found Roman and Byzantine remains. In 2009 Yardenna Alexandre of the Israel Antiquities Authority dug a house of the early Roman period beside the basilica; its finds were few, mostly broken pottery.[^wikipedia-nazareth]",
-        "About two dozen rock tombs of the kokh type have been found in the Nazareth basin. This kind of tomb probably reached Galilee in the first century AD. Workers also found an old bathhouse near Mary's Well in the 1990s.[^wikipedia-nazareth] The stone from Caesarea naming Nazareth was found in 1962.[^wikipedia-nazareth]"
+        "About two dozen post-Iron Age tombs in the Nazareth basin are of the kokh type or later types. The kokh type probably first appeared in Galilee in the middle of the first century AD. In the mid-1990s a shopkeeper found tunnels under his shop near Mary's Well; they were identified as the heating system of a bathhouse.[^wikipedia-nazareth] The stone from Caesarea naming Nazareth was found in 1962.[^wikipedia-nazareth]"
       ],
       "visiting": [
         "The Basilica of the Annunciation, St Gabriel's church with its spring, Mary's Well and the Synagogue Church are all in or near the old city.[^wikipedia-nazareth][^wikipedia-greek-orthodox-church-of-the-annunciation] Nazareth Village shows a rebuilt first-century farm and houses.[^wikipedia-nazareth-village]",
-        "On Mount Precipice, one traditional site of Luke 4:29, Pope Benedict XVI said Mass for about 40,000 people in 2009.[^wikipedia-mount-precipice] The Jesus Trail, a walking route of about 60 km, starts in Nazareth and ends in Capernaum.[^wikipedia-nazareth]"
+        "Mount Precipice is believed by some to be the site of Luke 4:29, though Easton's old dictionary thought the northern cliff more likely and said none of the traditional sites can be traced early.[^wikipedia-mount-precipice][^rpg-easton-nazareth] In 2009 Pope Benedict XVI said Mass there for about 40,000 people.[^wikipedia-mount-precipice] The Jesus Trail, a walking route of about 60 km, starts in Nazareth and ends in Capernaum.[^wikipedia-nazareth]"
       ]
     },
     "hover": {
@@ -221,7 +227,7 @@
       },
       "events": {
         "kind": "in-dispute",
-        "text": "Matthew says Jesus would “be called a Nazarene” (Matthew 2:23), yet no such words stand in the Old Testament. Many link his words to netzer, “branch” (Isaiah 11:1). The town's name itself may come from that word or from one meaning “to watch.”[^wikipedia-nazareth]"
+        "text": "Matthew says Jesus would “be called a Nazarene” (Matthew 2:23), yet no such words stand in the Old Testament. Many link his words to netzer, “branch” (Isaiah 11:1). The town's name itself may come from that word or from one meaning “to watch.”[^wikipedia-nazareth][^rpg-cambridge-matthew-2]"
       },
       "stood": {
         "kind": "look-closer",

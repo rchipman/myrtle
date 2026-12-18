@@ -18,6 +18,7 @@
       "text": "Six tribes were to stand on Mount Gerizim to bless the people, and six on Mount Ebal for the curse.",
       "certainty": "scripture",
       "refs": ["Deut 27:12-13"],
+      "sources": ["rpg-easton-gerizim"],
       "section": "events"
     },
     {
@@ -45,7 +46,7 @@
         },
         {
           "label": "Josephus's later account",
-          "text": "Josephus, writing about six centuries later, gives his own story of its building, modeled on Jerusalem's temple; a minority view even looks for an origin back in the Iron Age.",
+          "text": "Josephus, writing about six centuries later, gives his own story of its building, modeled on Jerusalem's temple; an alternative view dates its origin to the Iron Age.",
           "sources": ["wikipedia-mount-gerizim"]
         }
       ]
@@ -95,6 +96,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "landmark",
     "sections": {
@@ -129,7 +131,7 @@
         "For Jews it stood for the split. Kings traces the people of Samaria to settlers Assyria brought in (2 Kings 17:24), and the returning exiles refused their help with the temple (Ezra 4:1-3). John's Gospel notes, “Jews do not associate with Samaritans” (John 4:9). Jesus' answer points past both mountains: worshipers “must worship Him in spirit and in truth” (John 4:24)."
       ],
       "people": [
-        "Moses named it the mountain of blessing, and Joshua read the law before it (Deuteronomy 27:12; Joshua 8:33). Jotham, Gideon's youngest son, spoke his parable from its top (Judges 9:7). Sanballat, governor of Samaria and Nehemiah's rival, is linked with the founding of its temple.[^wikipedia-mount-gerizim][^wikipedia-sanballat]",
+        "Moses told Israel to proclaim the blessing from it, and Joshua read the law before it (Deuteronomy 27:12; Joshua 8:33). Jotham, Gideon's youngest son, spoke his parable from its top (Judges 9:7). Sanballat, governor of Samaria and Nehemiah's rival, is linked with the founding of its temple.[^wikipedia-mount-gerizim][^wikipedia-sanballat]",
         "The Samaritan woman pointed to it while she talked with Jesus (John 4:20).[^wikipedia-samaritan-woman-at-the-well] Others include John Hyrcanus, who destroyed the temple; Pontius Pilate; Zeno and Justinian; and the Samaritan high priests, who still lead worship on it.[^wikipedia-samaritans][^wikipedia-samaritan-high-priest]"
       ],
       "visiting": [
@@ -141,7 +143,7 @@
       "meaning": "Mount of blessing; the place chosen"
     },
     "eras": {
-      "exodus": "Named the mount of blessing",
+      "exodus": "Moses sets the blessing here",
       "conquest-judges": "Blessing read; Jotham's parable",
       "return": "Samaritan temple built, about 450 BC",
       "jesus": "The mountain of John 4",
@@ -184,7 +186,7 @@
     "callouts": {
       "part-in-life": {
         "kind": "in-dispute",
-        "text": "How old was the Samaritan temple? Josephus, writing centuries later, tells of its building in his own way. The excavations found a sacred precinct by the Persian period and date the temple to about the mid-400s BC, and a few scholars look for roots in the Iron Age. Even its end is dated differently, from 112 to 110 BC.[^wikipedia-mount-gerizim][^wikipedia-samaritans]"
+        "text": "How old was the Samaritan temple? Josephus, writing centuries later, tells of its building in his own way. The excavations found a sacred precinct by the Persian period and date the temple to about the mid-400s BC, and another study dates it to the Iron Age. Even its end is dated differently, from 112 to 110 BC.[^wikipedia-mount-gerizim][^wikipedia-samaritans]"
       },
       "meaning": {
         "kind": "look-closer",

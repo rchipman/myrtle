@@ -11,7 +11,7 @@
     "translit": "Ono"
   },
   "placeholder": "place-levant-small",
-  "summary": "A town on the coastal plain near Lod, about a day's walk northwest of Jerusalem. Sanballat and Geshem tried four times to lure Nehemiah to a meeting in its villages.",
+  "summary": "A town near Lod on the coastal plain. Sanballat and Geshem tried four times to lure Nehemiah to a meeting in its villages.",
   "claims": [
     {
       "text": "Sanballat and Geshem invited Nehemiah to meet them in one of the villages on the plain of Ono, planning to harm him. He refused four times.",
@@ -22,6 +22,11 @@
       "text": "Men of Lod, Hadid and Ono were among the exiles who returned, and Benjamites later lived there.",
       "certainty": "scripture",
       "refs": ["Neh 7:37", "Neh 11:35"]
+    },
+    {
+      "text": "Easton's old dictionary identifies Ono with Kefr 'Ana, about 5 miles north of Lydda and about 30 miles northwest of Jerusalem.",
+      "certainty": "consensus",
+      "sources": ["rpg-easton-ono"]
     }
   ],
   "tags": {
@@ -35,5 +40,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

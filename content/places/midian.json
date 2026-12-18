@@ -11,18 +11,20 @@
     "translit": "Midyan"
   },
   "placeholder": "group-desert",
-  "summary": "The desert land of the Midianites, most likely in northwest Arabia east of the Gulf of Aqaba, where Moses fled from Pharaoh, married Zipporah and kept Jethro's sheep.",
+  "summary": "The desert land of the Midianites, most likely in northwest Arabia, where Moses fled from Pharaoh, married Zipporah and kept Jethro's sheep.",
   "claims": [
     {
       "text": "Moses fled from Pharaoh to the land of Midian.",
       "certainty": "scripture",
       "refs": ["Exod 2:15"],
+      "sources": ["rpg-isbe-midian"],
       "section": "events"
     },
     {
       "text": "Genesis traces the Midianites to Midian, a son of Abraham and Keturah.",
       "certainty": "scripture",
       "refs": ["Gen 25:1-2"],
+      "sources": ["rpg-easton-midian"],
       "section": "peoples"
     },
     {
@@ -44,7 +46,7 @@
         },
         {
           "label": "A league of tribes",
-          "text": "Others, following Paul Haupt in 1909, think Midian first named a confederation of tribes, not a fixed place, which would explain Midianites turning up from Moab to the Jezreel Valley.",
+          "text": "Others, following Paul Haupt in 1909, think Midian first named a confederation of tribes, not a fixed place,.",
           "sources": ["wikipedia-midian"]
         }
       ]
@@ -69,7 +71,7 @@
       ]
     },
     {
-      "text": "At Timna, Midianites turned an Egyptian mining temple of Hathor into a tent shrine, where a small bronze snake with a gilded head was found.",
+      "text": "At Timna, the excavator Beno Rothenberg found that Midianites turned an Egyptian mining temple of Hathor into a tent shrine, where a small bronze snake with a gilded head was found.",
       "certainty": "consensus",
       "sources": ["wikipedia-midian", "wikipedia-timna-valley"],
       "section": "living"
@@ -100,6 +102,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
@@ -182,11 +185,11 @@
     "callouts": {
       "borders": {
         "kind": "in-dispute",
-        "text": "Was Midian a place or a people? Most put its home in northwest Arabia, east of the Gulf of Aqaba. But Paul Haupt argued in 1909 that the name first meant a league of tribes, and the idea has been widely taken up. That would explain why Midianites appear in so many places in the Bible.[^wikipedia-midian]"
+        "text": "Was Midian a place or a people? Most put its home in northwest Arabia, east of the Gulf of Aqaba. But Paul Haupt argued in 1909 that the name first meant a league of tribes, and the idea has since been widely taken up.[^wikipedia-midian]"
       },
       "living": {
         "kind": "did-you-know",
-        "text": "Michael Homan counts the Midianite tent shrine at Timna among the closest known parallels to the tabernacle. Rothenberg, who dug there, said it is hard to tell which god was worshipped in it.[^wikipedia-midian]"
+        "text": "Michael Homan counts the Midianite tent shrine at Timna among the closest known parallels to the tabernacle. Rothenberg, who dug there, thought offerings were made to Hathor, but which god was worshipped in it is hard to tell.[^wikipedia-midian]"
       },
       "reputation": {
         "kind": "in-dispute",

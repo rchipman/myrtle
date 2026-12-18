@@ -13,12 +13,12 @@
     "Ilkhanate"
   ],
   "placeholder": "king-foreign",
-  "summary": "The largest joined-up land empire in history, founded by Genghis Khan in 1206. At its height it ran from China and Korea to Russia, Persia and the edge of Europe.",
+  "summary": "The largest joined-up land empire in history, founded by Genghis Khan in 1206 and stretching from China and Korea to Russia and Persia.",
   "claims": [
     {
       "text": "The Mongol Empire began in 1206, when a council of the Mongol tribes on the steppe of Central Asia proclaimed Temüjin their ruler, and he took the title Genghis Khan.",
       "certainty": "consensus",
-      "sources": ["wikipedia-mongol-empire"]
+      "sources": ["wikipedia-mongol-empire", "natgeo-who-were-the-mongols"]
     }
   ],
   "years": {
@@ -33,6 +33,7 @@
     "sources": []
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "power",
     "sections": {
@@ -41,7 +42,7 @@
       ],
       "period": [
         "Genghis Khan was born in about 1162 and died in 1227.[^wikipedia-mongol-empire] His successors kept the conquests going: Ögedei ruled from 1229 to 1241, Möngke from 1251 to 1259, and Kublai from 1260 to 1294.[^wikipedia-mongol-empire]",
-        "In 1258 a Mongol army took and sacked Baghdad after the caliph refused to submit.[^wikipedia-mongol-empire] Two years later, in 1260, the Mamluks of Egypt beat a Mongol force at Ain Jalut, the farthest the Mongols ever reached in the Middle East.[^wikipedia-mongol-empire]"
+        "In 1258 a Mongol army took and sacked Baghdad after the caliph refused to submit.[^wikipedia-mongol-empire] Two years later, in 1260, the Mamluks of Egypt beat a Mongol force at Ain Jalut, the western limit of Mongol expansion in the Middle East.[^wikipedia-mongol-empire]"
       ],
       "height": [
         "The empire grew from about 4 million square kilometers in 1206 to 13.5 million in 1227 and some 23.5 million by 1294.[^wikipedia-mongol-empire] It is the largest single stretch of land ever ruled as one empire.[^wikipedia-mongol-empire][^natgeo-who-were-the-mongols]",
