@@ -6,15 +6,15 @@
   "forms": ["apostles", "Apostle", "Apostles"],
   "summary": "One who is sent with a message. Jesus chose twelve and sent them out to preach; Paul calls himself the apostle to the Gentiles.",
   "body": [
-    "The Greek word means someone sent off, an envoy. Jesus chose twelve and “designated as apostles” to be with him and to be sent out to preach (Mark 3:14).",
+    "The Greek word means someone sent off, an envoy. Jesus appointed twelve to be with him and to be sent out to preach (Mark 3:14), and Luke says he named them apostles (Luke 6:13).",
     "Paul was not one of the Twelve, but he opens Romans by calling himself “called to be an apostle,” and later “the apostle to the Gentiles” (Romans 1:1; 11:13)."
   ],
-  "refs": ["Mark 3:14", "Mark 6:30", "Rom 1:1", "Rom 11:13"],
+  "refs": ["Mark 3:14", "Mark 6:30", "Rom 1:1", "Rom 11:13", "Luke 6:13"],
   "claims": [
     {
-      "text": "Jesus designated twelve as apostles, to be with him and to be sent out to preach.",
+      "text": "Jesus appointed twelve to be with him and to be sent out to preach, and named them apostles.",
       "certainty": "scripture",
-      "refs": ["Mark 3:14"]
+      "refs": ["Mark 3:14", "Luke 6:13"]
     },
     {
       "text": "Paul calls himself an apostle, and the apostle to the Gentiles.",
@@ -25,7 +25,13 @@
       "text": "The word apostle comes from the Greek apostolos, one who is sent off.",
       "certainty": "consensus",
       "sources": ["wikipedia-apostle"]
+    },
+    {
+      "text": "Easton's Bible Dictionary defines an apostle as someone sent by another, a messenger or envoy, usually the disciples Jesus chose, and counts Saul of Tarsus later added to them.",
+      "certainty": "consensus",
+      "sources": ["rrf-easton-apostle"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

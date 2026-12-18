@@ -4,9 +4,9 @@
   "placeholder": "artifact-measure",
   "term": "cor",
   "forms": ["cors"],
-  "summary": "The largest dry measure in the Bible, the same as a homer: ten ephahs, about 220 litres (58 US gal). Older tables give up to about 364 litres.",
+  "summary": "A dry measure equal to a homer: ten ephahs, about 220 litres. An older table gives about 364 litres.",
   "body": [
-    "A cor was a measure for grain and flour, the same size as a homer. Ezekiel spells it out: a cor is ten baths, or one homer (Ezekiel 45:14). On the usual estimate it held about 220 litres, roughly what a large household trash can holds today.",
+    "A cor was a measure for grain and flour, the same size as a homer. Ezekiel spells it out: a cor is ten baths, or one homer (Ezekiel 45:14). On the usual estimate it held about 220 litres.",
     "Solomon's palace went through thirty cors of fine flour and sixty cors of meal in a single day (1 Kings 4:22). Each year he paid Hiram of Tyre 20,000 cors of wheat for timber (1 Kings 5:11). That is about 4.4 million litres of wheat a year on the 220-litre estimate."
   ],
   "modern": {
@@ -28,9 +28,9 @@
       "refs": ["1Kgs 4:22"]
     },
     {
-      "text": "The homer, also called the kor, equals ten baths, about 220 litres.",
+      "text": "The cor is the same as the homer, ten baths of liquid or ten ephahs of dry goods, about 220 litres.",
       "certainty": "consensus",
-      "sources": ["wikipedia-homer-unit"]
+      "sources": ["wikipedia-homer-unit", "rrf-easton-cor"]
     },
     {
       "text": "Estimates of the cor's size differ.",
@@ -50,5 +50,6 @@
       ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

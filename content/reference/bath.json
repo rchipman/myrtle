@@ -3,11 +3,11 @@
   "kind": "volume",
   "term": "bath",
   "forms": ["baths"],
-  "summary": "A liquid measure for wine and oil, the same size as the ephah: about 22 litres (5.8 US gal) on the best estimate. Older tables say up to 36 litres.",
+  "summary": "A liquid measure, the same size as the ephah: about 22 litres (5.8 US gal) on one estimate. An older table says 36 litres.",
   "body": [
-    "The bath measured liquids, such as wine drawn from a winepress or oil from an olive press. In Haggai 2:16 a man comes to the winepress to draw fifty baths and finds only twenty.",
-    "Ezekiel says the bath and the ephah held the same amount, each a tenth of a homer (Ezekiel 45:11). Archaeologists estimate it at about 22 litres. Older reference tables give about 36 litres. We assume 22 litres and show the range.",
-    "So fifty baths was about 1,100 litres of wine, enough to fill five or six bathtubs. Twenty baths was less than half that."
+    "The bath measured liquids such as wine and oil. One verse says ten acres of vineyard would yield only one bath of wine (Isaiah 5:10), and Ezekiel speaks of a bath of oil (Ezekiel 45:14).",
+    "Ezekiel says the bath and the ephah held the same amount, each a tenth of a homer (Ezekiel 45:11). The Encyclopaedia Judaica gives about 22 litres, following W. F. Albright. The 1906 Jewish Encyclopedia gives about 36 litres. We assume 22 litres and show the range.",
+    "First Kings says the bronze “sea” in Solomon's temple held two thousand baths (1 Kings 7:26), but the Encyclopaedia Judaica calls estimates from it unreliable."
   ],
   "modern": {
     "quantity": "volume",
@@ -15,17 +15,12 @@
     "max": 36.4,
     "assumed": 22
   },
-  "refs": ["Hag 2:16", "Ezek 45:11", "1 Kgs 7:26"],
+  "refs": ["Isa 5:10", "Ezek 45:11", "Ezek 45:14", "1 Kgs 7:26"],
   "claims": [
     {
       "text": "The bath and the ephah were the same quantity, each a tenth of a homer.",
       "certainty": "scripture",
       "refs": ["Ezek 45:11"]
-    },
-    {
-      "text": "A man who came to the winepress for fifty baths found only twenty.",
-      "certainty": "scripture",
-      "refs": ["Hag 2:16"]
     },
     {
       "text": "Estimates of the bath's size differ.",
@@ -45,5 +40,6 @@
       ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

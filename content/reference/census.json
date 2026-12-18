@@ -4,10 +4,10 @@
   "placeholder": "man",
   "term": "census",
   "forms": [],
-  "summary": "A count of the people. The Book of Numbers is named after its two counts of Israel’s fighting men. The word itself is Latin, from “to assess.”",
+  "summary": "A count of the people. The Book of Numbers is named after its counts of Israel. The word is Latin, from “to assess.”",
   "body": [
     "God tells Moses to count every man twenty years old or more who could serve in the army, clan by clan (Numbers 1:2-3). Forty years later, after the generation that left Egypt has died in the wilderness, a second count is taken on the plains of Moab (Numbers 26).",
-    "The English title Numbers comes, through Latin, from the Greek name for these counts. The Hebrew title is Bemidbar, “In the wilderness.” The word census is Latin: in Rome it was a list of men fit to serve, much like the count here."
+    "The English title Numbers refers to these counts. The word census is Latin: in the Roman Republic it was a list of adult men fit for military service, much like the count here."
   ],
   "refs": ["Num 1:1-3", "Num 26:1-4"],
   "claims": [
@@ -17,10 +17,16 @@
       "refs": ["Num 1:2-3"]
     },
     {
-      "text": "The word census comes from the Latin censere, “to assess”; the Book of Numbers is named after the counting of the Israelites after the exodus.",
+      "text": "The word census comes from the Latin censere, “to assess.” The Book of Numbers is named after the counting of the Israelites after the exodus.",
       "certainty": "consensus",
       "sources": ["wikipedia-census"]
+    },
+    {
+      "text": "Easton lists five biblical counts of Israel, including 603,550 men at Sinai and 601,730 before Canaan.",
+      "certainty": "consensus",
+      "sources": ["rrf-easton-census"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

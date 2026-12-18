@@ -4,9 +4,9 @@
   "placeholder": "artifact-measure",
   "term": "boundary stone",
   "forms": ["boundary stones", "boundary marker"],
-  "summary": "A stone set up to mark where one family's land ended and the next began. Moving it in the night stole land and cheated the heirs.",
+  "summary": "A stone set up to mark where one family's land ended and the next began. Moving it stole land and cheated the heirs.",
   "body": [
-    "In Israel land passed from parents to children, and a family's fields were their living. A stone at the edge of the field showed the line. Shifting it a few steps took a little of a neighbor's inheritance every year, often from those least able to object.",
+    "In Israel land passed from parents to children, and a family's fields were their living. A stone at the edge of the field showed the line. Shifting it a few steps would take some of a neighbor's inheritance.",
     "Deuteronomy forbids it, and the curses read out at Mount Ebal include whoever moves a neighbor's boundary stone. Proverbs and Job repeat the warning. Babylon had its own boundary stones, the kudurrus, carved with land grants and kept in temples."
   ],
   "refs": ["Deut 19:14", "Deut 27:17", "Prov 22:28", "Prov 23:10", "Job 24:2"],
@@ -22,10 +22,16 @@
       "refs": ["Deut 27:17"]
     },
     {
+      "text": "A landmark is a boundary line marked by a stone or stake, and landmarks could not be removed without God's severe displeasure.",
+      "certainty": "consensus",
+      "sources": ["rrf-easton-landmark"]
+    },
+    {
       "text": "In Babylonia between about the 16th and 7th centuries BC, stone documents called kudurrus served as boundary stones and records of land grants.",
       "certainty": "consensus",
       "sources": ["wikipedia-kudurru"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
