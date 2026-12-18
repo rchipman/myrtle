@@ -12,7 +12,7 @@
   },
   "aliases": ["Geshem the Arab", "Gashmu"],
   "placeholder": "desert-chief",
-  "summary": "Geshem the Arab joined Sanballat and Tobiah in mocking Nehemiah's wall. A silver bowl from Egypt names 'Qaynu son of Gashmu, king of Qedar', likely his son.",
+  "summary": "Arab opponent of Nehemiah's wall, with Sanballat and Tobiah. A silver bowl from Egypt names Qaynu son of Geshem, king of Qedar, perhaps his son.",
   "claims": [
     {
       "text": "Geshem joined in mocking the builders and in the plot to lure Nehemiah to Ono. Sanballat's letter says Geshem confirms the rumor of revolt.",
@@ -20,9 +20,15 @@
       "refs": ["Neh 2:19", "Neh 6:1-6"]
     },
     {
-      "text": "An Aramaic inscription on a silver bowl found in Egypt, from the 400s BC, names 'Qaynu son of Gashmu, king of Qedar'. Many think Gashmu is Nehemiah's Geshem, a powerful Arab ruler.",
+      "text": "An Aramaic inscription on a silver bowl said to come from Tell el-Maskhuta in Egypt, from the late 400s BC, names Qaynu son of Geshem, king of Qedar. Many scholars identify this Geshem with Nehemiah's opponent. It is an identification, not proven.",
       "certainty": "consensus",
-      "sources": ["wikipedia-geshem"]
+      "sources": ["ec-geshem-gashmu", "cojs-maskhuta-bowl", "wikipedia-geshem"]
+    },
+    {
+      "text": "The old Ellicott commentary says Geshem was not an independent chief but probably led an Arabian company mostly in Sanballat's service.",
+      "certainty": "speculative",
+      "refs": ["Neh 2:19"],
+      "sources": ["ellicott-nehemiah-2"]
     }
   ],
   "tags": {
@@ -30,5 +36,6 @@
     "people": ["nehemiah", "sanballat", "tobiah"],
     "places": []
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

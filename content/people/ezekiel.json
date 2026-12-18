@@ -14,7 +14,7 @@
   "aliases": [],
   "placeholder": "prophet",
   "standInTake": "placeholder-prophet-b",
-  "summary": "A priest, the son of Buzi, taken to Babylon with King Jehoiachin. By the River Kebar he saw the glory of God and spoke for him to the exiles for over twenty years.",
+  "summary": "A priest, son of Buzi, taken to Babylon with King Jehoiachin. By the River Kebar he saw God's glory and spoke to the exiles.",
   "claims": [
     {
       "text": "Ezekiel was a priest, the son of Buzi, and the word of the LORD came to him among the exiles by the River Kebar.",
@@ -34,12 +34,12 @@
     {
       "text": "His name is usually explained as God strengthens, or may God strengthen.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ezekiel"]
+      "sources": ["wikipedia-ezekiel", "ej-ezekiel"]
     },
     {
       "text": "A tomb said to be Ezekiel's stands at al-Kifl in Iraq, near Babylon. It was long a Jewish pilgrimage site, and a mosque was later built over it.",
       "certainty": "tradition",
-      "sources": ["wikipedia-ezekiel"]
+      "sources": ["wikipedia-ezekiel", "ej-ezekiel"]
     },
     {
       "text": "Ezekiel's first vision came in the fifth year of King Jehoiachin's exile, by the River Kebar.",
@@ -78,10 +78,11 @@
       "section": "story"
     },
     {
-      "text": "Ezekiel's last dated vision, of a new temple and city, came in the twenty-fifth year of the exile.",
+      "text": "Ezekiel's vision of a new temple and city came in the twenty-fifth year of the exile, and the last dated message in the book is from the twenty-seventh year, in April 571 BC.",
       "certainty": "scripture",
-      "refs": ["Ezek 40:1-2", "Ezek 48:35"],
-      "section": "end"
+      "refs": ["Ezek 40:1-2", "Ezek 48:35", "Ezek 29:17"],
+      "section": "end",
+      "sources": ["wikipedia-ezekiel", "ej-ezekiel"]
     },
     {
       "text": "God promised to give His people a new heart and a new spirit, taking away their heart of stone.",
@@ -107,7 +108,7 @@
       "certainty": "debated",
       "section": "outside",
       "refs": ["Ezek 1:1"],
-      "sources": ["wikipedia-ezekiel"],
+      "sources": ["wikipedia-ezekiel", "ej-ezekiel"],
       "positions": [
         {
           "label": "His age",
@@ -133,6 +134,7 @@
     "places": ["chebar", "tel-abib", "babylon"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -140,11 +142,11 @@
       ],
       "when-where": [
         "Ezekiel lived among the exiles “by the River Kebar” at Tel-abib, in the land of the Chaldeans (Ezekiel 1:1-3; 3:15). The elders of Judah came and sat in his house to hear him (Ezekiel 8:1).",
-        "His first vision came in the fifth year of King Jehoiachin's exile, which is about 593 BC. His last dated message is from April 571 BC, so his work spans about 22 years.[^wikipedia-ezekiel]"
+        "His first vision came in the fifth year of King Jehoiachin's exile, which is about 593 BC. His last dated message is from April 571 BC, so his work spans about 22 years.[^wikipedia-ezekiel] The Encyclopaedia Judaica puts the book's dates between July 593 and April 571 BC and says the Kebar was a large canal that left the Euphrates near Babylon and passed through Nippur.[^ej-ezekiel]"
       ],
       "family": [
-        "Ezekiel was “the priest, the son of Buzi” (Ezekiel 1:3). His name means “God strengthens,” or “may God strengthen.”[^wikipedia-ezekiel]",
-        "He had a wife, and the LORD told him she would die suddenly and that he must not mourn aloud (Ezekiel 24:15-18). The book does not mention children.[^wikipedia-ezekiel]"
+        "Ezekiel was “the priest, the son of Buzi” (Ezekiel 1:3). His name means “God strengthens,” or “may God strengthen.”[^wikipedia-ezekiel][^ej-ezekiel]",
+        "He had a wife, and the LORD told him she would die suddenly and that he must not mourn aloud (Ezekiel 24:15-18). The Encyclopaedia Judaica reads this as an acted sign of the shock the exiles would feel when they heard Jerusalem had fallen.[^ej-ezekiel] The book does not mention children.[^wikipedia-ezekiel]"
       ],
       "role": [
         "Ezekiel is a priest and a prophet. The LORD named him a watchman: “Whenever you hear a word from My mouth, give them a warning from Me” (Ezekiel 3:17). God keeps calling him “son of man,” which here means a human being.",
@@ -165,15 +167,15 @@
         "The people liked to listen but did not act. God said he was to them “like a singer of love songs with a beautiful voice” (Ezekiel 33:32)."
       ],
       "end": [
-        "The Bible does not say how or when Ezekiel died. People believe he died around 570 BC.[^wikipedia-ezekiel]",
-        "His tomb is shown at al-Kifl in Iraq, near Babylon, long a place of Jewish pilgrimage, with a mosque built over it. Another tomb at Ergani in Turkey is also thought to be his.[^wikipedia-ezekiel]"
+        "The Bible does not say how or when Ezekiel died. His last dated message is from April 571 BC, and nothing is known after that.[^wikipedia-ezekiel][^ej-ezekiel]",
+        "His tomb is shown at al-Kifl in Iraq, near Babylon, long a place of Jewish pilgrimage, with a mosque built over it. The Encyclopaedia Judaica says the tomb is first mentioned about AD 986, by Sherira Gaon, and that pilgrims prayed there, mostly in late spring around Shavuot. Another tomb at Ergani in Turkey is also thought to be his.[^wikipedia-ezekiel][^ej-ezekiel]"
       ],
       "later": [
         "Revelation draws on his four living creatures, the war with Gog of Magog and the river that flows from the temple (Revelation 4:6; 20:7-8; 22:1).[^wikipedia-ezekiel] Paul draws on his promise of a new heart in 2 Corinthians 3:3.[^wikipedia-ezekiel]",
         "Later Jewish mystics built on the vision of the throne, or merkabah, in Ezekiel 1.[^wikipedia-merkabah-mysticism] Islam counts Ezekiel a prophet, and some identify him with Dhu al-Kifl.[^wikipedia-ezekiel]"
       ],
       "outside": [
-        "Ezekiel's “thirtieth year” is not explained in the text. It may be his own age, or a count from the year the Book of the Law was found in the temple in 622 BC.[^wikipedia-ezekiel]",
+        "Ezekiel's “thirtieth year” is not explained in the text, and the Encyclopaedia Judaica calls it enigmatic. It may be his own age, or a count from the year the Book of the Law was found in the temple in 622 BC.[^wikipedia-ezekiel][^ej-ezekiel]",
         "Jewish tradition says the book was collected by the Great Assembly, not written by Ezekiel himself, and that he was a descendant of Joshua and Rahab.[^wikipedia-ezekiel]"
       ],
       "art": [

@@ -24,6 +24,17 @@
       "text": "Once the wall was finished, Nehemiah put his brother Hanani in charge of Jerusalem, with Hananiah the commander of the fortress.",
       "certainty": "scripture",
       "refs": ["Neh 7:2"]
+    },
+    {
+      "text": "Ellicott takes Hanani as Nehemiah's own brother and thinks he probably went back to Jerusalem with Nehemiah from Susa.",
+      "certainty": "consensus",
+      "sources": ["ellicott-nehemiah-1", "ellicott-nehemiah-7"]
+    },
+    {
+      "text": "Hananiah, Hanani's fellow officer, is called the governor of the fortress, the castle beside the temple.",
+      "certainty": "scripture",
+      "refs": ["Neh 7:2"],
+      "sources": ["cambridge-bible-nehemiah-7"]
     }
   ],
   "tags": {
@@ -31,5 +42,6 @@
     "people": ["nehemiah"],
     "places": ["susa", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

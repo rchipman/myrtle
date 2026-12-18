@@ -12,7 +12,7 @@
   },
   "placeholder": "woman-wealthy",
   "standInTake": "placeholder-woman-wealthy",
-  "summary": "A woman of the church in Philippi who had worked beside Paul for the gospel. Paul urges her and Syntyche to agree with each other in the Lord.",
+  "summary": "A woman of the church in Philippi who worked beside Paul for the gospel. Paul urges her and Syntyche to agree in the Lord.",
   "claims": [
     {
       "text": "Paul urges Euodia and Syntyche to agree with each other in the Lord, and asks his “true yokefellow” to help these women who contended at his side for the gospel.",
@@ -22,12 +22,17 @@
     {
       "text": "The King James Version spelled her name Euodias, a man's name, but the Greek says “these women,” so modern Bibles name her Euodia.",
       "certainty": "consensus",
-      "sources": ["wikipedia-euodia-and-syntyche"]
+      "sources": ["wikipedia-euodia-and-syntyche", "ellicott-philippians-4"]
     },
     {
-      "text": "An old theory made “Euodias” the Philippian jailer of Acts 16 and Syntyche his wife. Modern scholars reject it, since the Greek makes both of them women.",
+      "text": "Ellicott calls them women of note and probably leaders at Philippi, where the gospel was first preached to women and the church first met in a woman's house. Nothing else is known of either of them.",
       "certainty": "consensus",
-      "sources": ["wikipedia-euodia-and-syntyche"]
+      "sources": ["ellicott-philippians-4"]
+    },
+    {
+      "text": "An old theory made “Euodias” the Philippian jailer of Acts 16 and Syntyche his wife. The Greek makes both of them women, so the theory does not hold.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-euodia-and-syntyche", "ellicott-philippians-4"]
     },
     {
       "text": "How much of a leading role Euodia and Syntyche had in the church is not said, and readers differ.",
@@ -36,8 +41,8 @@
       "positions": [
         {
           "label": "Church leaders",
-          "text": "Commentators such as William Barclay and Peter Toon see two women playing a leading part in the church, since Paul names them, says they worked beside him for the gospel and treats their quarrel as a matter for the whole church.",
-          "sources": ["wikipedia-euodia-and-syntyche"]
+          "text": "William Barclay sees two women playing a leading part in an early congregation; Peter Toon points out that they worked with Paul in spreading the gospel. Ellicott likewise calls them leaders.",
+          "sources": ["wikipedia-euodia-and-syntyche", "ellicott-philippians-4"]
         },
         {
           "label": "Fellow workers, role unclear",
@@ -52,5 +57,6 @@
     "people": ["paul", "syntyche"],
     "places": ["philippi"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -17,15 +17,17 @@
     {
       "text": "Eli was priest at Shiloh, where his sons Hophni and Phinehas served.",
       "certainty": "scripture",
-      "refs": ["1Sam 1:3", "1Sam 1:9"]
+      "refs": ["1Sam 1:3", "1Sam 1:9"],
+      "sources": ["ej-eli"]
     },
     {
-      "text": "Eli's sons treated the LORD's offering with contempt, and he did not stop them.",
+      "text": "Eli's sons treated the LORD's offering with contempt, and he did not restrain them.",
       "certainty": "scripture",
-      "refs": ["1Sam 2:12-17", "1Sam 3:13"]
+      "refs": ["1Sam 2:12-17", "1Sam 3:13"],
+      "sources": ["ej-eli"]
     },
     {
-      "text": "Eli told the boy Samuel to answer, Speak, for Your servant is listening.",
+      "text": "Eli told the boy Samuel to answer if the LORD called again, saying his servant was listening.",
       "certainty": "scripture",
       "refs": ["1Sam 3:9"]
     },
@@ -35,9 +37,9 @@
       "refs": ["1Sam 4:18"]
     },
     {
-      "text": "He is usually dated to about the 11th century BC.",
+      "text": "Eli is placed around the 11th century BC, in the time of the judges.",
       "certainty": "consensus",
-      "sources": ["wikipedia-eli-biblical-figure"]
+      "sources": ["wikipedia-eli-biblical-figure", "ej-eli"]
     }
   ],
   "tags": {
@@ -45,5 +47,6 @@
     "people": ["samuel", "hannah"],
     "places": ["shiloh"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

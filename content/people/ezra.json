@@ -13,12 +13,13 @@
   },
   "aliases": [],
   "placeholder": "priest",
-  "summary": "A priest and scribe who knew the Law of Moses well. He came from Babylon to Jerusalem with a letter from the Persian king. He taught God's Law and set the people's worship in order.",
+  "summary": "A priest and scribe skilled in the Law of Moses. He came from Babylon to Jerusalem with a Persian king's letter and taught God's Law.",
   "claims": [
     {
       "text": "Ezra was a priest descended from Aaron and a scribe skilled in the Law of Moses.",
       "certainty": "scripture",
-      "refs": ["Ezra 7:1-6"]
+      "refs": ["Ezra 7:1-6"],
+      "sources": ["ej-ezra-and-nehemiah-books-of"]
     },
     {
       "text": "Ezra had set his heart to study the Law of the LORD, to practice it, and to teach it in Israel.",
@@ -31,14 +32,14 @@
       "refs": ["Neh 8:1-8"]
     },
     {
-      "text": "Jewish tradition credits Ezra with leading the Great Assembly and with ten rulings, among them reading the Torah on Mondays and Thursdays. His name is probably short for Azaryahu, Yah helps.",
+      "text": "Jewish tradition credits Ezra with founding the Great Assembly and, in the Talmud, with ten standing rules, among them opening the courts on Mondays and Thursdays. His name is probably short for Azaryahu, Yah helps.",
       "certainty": "tradition",
       "sources": ["wikipedia-ezra", "je-ezra-the-scribe"]
     },
     {
       "text": "A shrine at al-Uzair on the Tigris in southern Iraq is popularly held to be his tomb, though Josephus says he was buried in Jerusalem.",
       "certainty": "tradition",
-      "sources": ["wikipedia-ezras-tomb"]
+      "sources": ["wikipedia-ezras-tomb", "wikipedia-ezra"]
     },
     {
       "text": "Ezra left Babylon on the first day of the first month and reached Jerusalem on the first day of the fifth month of the king's seventh year.",
@@ -73,7 +74,7 @@
     {
       "text": "Many scholars date Ezra's mission to the seventh year of Artaxerxes I, about 457 BC. Others propose Artaxerxes II or a scribal error.",
       "certainty": "debated",
-      "sources": ["wikipedia-ezra"],
+      "sources": ["wikipedia-ezra", "ej-ezra-and-nehemiah-books-of"],
       "refs": ["Ezra 7:7"],
       "section": "outside",
       "positions": [
@@ -96,13 +97,14 @@
     "places": ["babylon", "jerusalem", "ahava"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Ezra was a priest and scribe of Aaron's line who led a company of exiles from Babylon to Jerusalem, in the seventh year of King Artaxerxes of Persia, to teach God's Law to Israel. He is best known for reading the Book of the Law aloud to the whole people at the Water Gate, from daybreak until noon, so that “they understood the words.” Later Jewish tradition honors him as a second Moses.[^wikipedia-ezra]"
       ],
       "when-where": [
-        "Ezra lived in the Persian Empire. He came up from Babylon “in the seventh year of King Artaxerxes” (Ezra 7:7), about 457 BC if the king is Artaxerxes I, which most scholars hold.[^wikipedia-ezra] The journey began on the first day of the first month and ended on the first day of the fifth month, four months later (Ezra 7:9).",
+        "Ezra lived in the Persian Empire. He came up from Babylon “in the seventh year of King Artaxerxes” (Ezra 7:7), about 457 BC if the king is Artaxerxes I, which most scholars hold.[^wikipedia-ezra] The Encyclopaedia Judaica dates it to 458 BC and calls the journey of four months a first-person memoir.[^ej-ezra-and-nehemiah-books-of] The journey began on the first day of the first month and ended on the first day of the fifth month, four months later (Ezra 7:9).",
         "He gathered the exiles at the canal that flows to Ahava and camped there three days (Ezra 8:15). They set out on the twelfth day of the first month and, once in Jerusalem, rested three days (Ezra 8:31-32). His public work was in Jerusalem, in the square before the Water Gate (Nehemiah 8:1)."
       ],
       "family": [
@@ -121,22 +123,22 @@
       ],
       "words": [
         "Ezra's prayer in Ezra 9 is his longest speech: “O my God, I am ashamed and embarrassed to lift up my face to You, my God, because our iniquities are higher than our heads, and our guilt has reached the heavens” (Ezra 9:6). He ends it, “O LORD, God of Israel, You are righteous! For we remain this day as a remnant” (Ezra 9:15).",
-        "To the assembly he said, “Make a confession to the LORD, the God of your fathers, and do His will. Separate yourselves from the people of the land and from your foreign wives” (Ezra 10:11). From Ezra 7:27 to 9:15 the book is told in the first person, in his own voice: “I took courage and gathered the leaders of Israel to return with me” (Ezra 7:28)."
+        "To the assembly he said, “Make a confession to the LORD, the God of your fathers, and do His will. Separate yourselves from the people of the land and from your foreign wives” (Ezra 10:11). Much of the book from Ezra 7:27 to 9:15 is told in the first person, in his own voice: “I took courage and gathered the leaders of Israel to return with me” (Ezra 7:28)."
       ],
       "character": [
         "Ezra is a man of study first. “Ezra had set his heart to study the Law of the LORD, to practice it, and to teach its statutes and ordinances in Israel” (Ezra 7:10). The order is study, then practice, then teaching.",
         "He is also shown as dependent on God. The book says again and again that “the hand of the LORD his God was upon him” (Ezra 7:6, 9, 28). In his prayer he says “our iniquities” and “our guilt,” counting himself among the people (Ezra 9:6). Others urged him on: “Be strong and take action!” (Ezra 10:4)."
       ],
       "end": [
-        "The Bible does not say how Ezra died. His last appearance is leading the procession at the dedication of the wall (Nehemiah 12:36). Several places claim his tomb. A shrine at al-Uzair on the Tigris near Basra is popularly held to be it.[^wikipedia-ezras-tomb] Another tradition puts it in Tadef near Aleppo in Syria, and Josephus wrote that he was buried “in a magnificent manner in Jerusalem.”[^wikipedia-ezra]"
+        "The Bible does not say how Ezra died. His last appearance is leading the procession at the dedication of the wall (Nehemiah 12:36). Several places claim his tomb. A shrine at al-Uzair on the Tigris near Basra is popularly held to be it.[^wikipedia-ezras-tomb] Another tradition puts it in Tadef near Aleppo in Syria, and Josephus wrote that he was buried “in a magnificent manner in Jerusalem.”[^wikipedia-ezra] A tomb in Iraq was first claimed only around the year 1050, long after Josephus.[^wikipedia-ezras-tomb]"
       ],
       "later": [
-        "Jewish tradition gives Ezra a large place. He is credited with founding the Great Assembly, the forerunner of the Sanhedrin, and with ten standing rules for the community, among them courts sitting on Mondays and Thursdays.[^wikipedia-ezra] Many rabbis made him the writer of Chronicles, and some the prophet Malachi; Jerome, the Latin Church Father, held the Malachi view.[^wikipedia-ezra]",
-        "Around AD 100 an apocalypse, 4 Ezra, had Ezra receive visions, dictate 24 books for everyone and 70 more for the wise alone, and be taken up to heaven like Enoch and Elijah.[^wikipedia-ezra] In Islam he is Uzair, named in the Quran, and some Muslim scholars count him a prophet.[^wikipedia-ezra] The Roman Catholic Church keeps his feast on 13 July, and the Orthodox on the Sunday of the Holy Forefathers.[^wikipedia-ezra]"
+        "Jewish tradition gives Ezra a large place. He is credited with founding the Great Assembly, the forerunner of the Sanhedrin, and with ten standing rules for the community, according to the Babylonian Talmud, among them courts sitting on Mondays and Thursdays.[^wikipedia-ezra] Many rabbis made him the writer of Chronicles, and some the prophet Malachi; Jerome, the Latin Church Father, held the Malachi view.[^wikipedia-ezra]",
+        "A later apocalypse, 4 Ezra, has Ezra receive visions, dictate 24 books for everyone and 70 more for the wise alone, and be taken up to heaven like Enoch and Elijah.[^wikipedia-ezra] In Islam he is Uzair, named in the Quran, and some Muslim scholars count him a prophet.[^wikipedia-ezra] The Roman Catholic Church keeps his feast on 13 July, and the Orthodox on the Sunday of the Holy Forefathers.[^wikipedia-ezra]"
       ],
       "outside": [
-        "Scholars disagree on when Ezra came. The text says only “the seventh year of King Artaxerxes” (Ezra 7:7). Most scholars choose Artaxerxes I (465 to 424 BC), but because Ezra and Nehemiah seem not to know each other, some propose Artaxerxes II, about fifty years after Nehemiah, or a scribal error in the year.[^wikipedia-ezra]",
-        "Whether Ezra is historical is also debated, since nothing outside the Bible mentions him. Some scholars doubt the king's letter, because it is written with Hebrew idioms and grants him very wide power.[^wikipedia-ezra] Others, such as Gösta Ahlström, say the inconsistencies are not enough to make him a later invention, and Tova Ganzel finds that a priest-scribe fits fifth-century Babylonian temple scribes.[^wikipedia-ezra]"
+        "Scholars disagree on when Ezra came. The text says only “the seventh year of King Artaxerxes” (Ezra 7:7). Most scholars choose Artaxerxes I (465 to 424 BC), but because Ezra and Nehemiah seem not to know each other, some propose Artaxerxes II, about fifty years after Nehemiah, or a scribal error in the year.[^wikipedia-ezra] The Encyclopaedia Judaica notes the two men are named together only in Nehemiah 8:9 and 12:26, 36.[^ej-ezra-and-nehemiah-books-of]",
+        "Whether Ezra is historical is also debated, since nothing outside the Bible mentions him. Some scholars doubt the king's letter, because it is written with Hebrew idioms and grants him very wide power.[^wikipedia-ezra] The old Jewish Encyclopedia (1906) saw no reason to doubt it, and the Encyclopaedia Judaica says whether Persia authorized Jewish law is still debated.[^je-ezra-the-scribe][^ej-ezra-and-nehemiah-books-of] Others, such as Gösta Ahlström, say the inconsistencies are not enough to make him a later invention, and Tova Ganzel finds that a priest-scribe fits fifth-century Babylonian temple scribes.[^wikipedia-ezra]"
       ],
       "questions": [
         "Ezra set his heart to study the Law, to practice it, and then to teach it. What happens when one of those three is missing?",

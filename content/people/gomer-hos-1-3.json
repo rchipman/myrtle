@@ -30,14 +30,50 @@
       "refs": ["Hos 3:1"]
     },
     {
-      "text": "Translations describe her as a promiscuous woman, a harlot or a prostitute.",
-      "certainty": "consensus",
+      "text": "The LORD told Hosea to marry a woman that English translations call a promiscuous woman, a harlot, a prostitute or a whore, and the text says Hosea married Gomer.",
+      "certainty": "scripture",
+      "refs": ["Hos 1:2-3"],
       "sources": ["wikipedia-gomer-wife-of-hosea"]
     },
     {
-      "text": "Her name may mean complete.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-book-of-hosea"]
+      "text": "In chapter 3 Hosea bought back a woman loved by another, for fifteen shekels of silver and some barley, and told her to live with him many days. Commentators such as Ellicott take her to be Gomer.",
+      "certainty": "scripture",
+      "refs": ["Hos 3:1-3"],
+      "sources": ["ellicott-hosea-3", "wikipedia-gomer-wife-of-hosea"]
+    },
+    {
+      "text": "Her name may mean complete or perfect, though whether this points to beauty or to wickedness of character is hard to say.",
+      "certainty": "debated",
+      "sources": ["ellicott-hosea-1"],
+      "positions": [
+        {
+          "label": "Beauty",
+          "text": "If the name means complete or perfect, it may point to her beauty.",
+          "sources": ["ellicott-hosea-1"]
+        },
+        {
+          "label": "Wickedness",
+          "text": "It may instead point to the completeness of her wickedness.",
+          "sources": ["ellicott-hosea-1"]
+        }
+      ]
+    },
+    {
+      "text": "Ellicott took the marriage as history, not allegory, and thought her unfaithfulness may have come after the wedding; the text does not say.",
+      "certainty": "debated",
+      "sources": ["ellicott-hosea-1"],
+      "positions": [
+        {
+          "label": "Faithless from the start",
+          "text": "She was a woman of ill repute when Hosea married her at God's command, which Ellicott found harsh as a divine command.",
+          "sources": ["ellicott-hosea-1"]
+        },
+        {
+          "label": "Faithless later",
+          "text": "Her wickedness appeared after the marriage, and Hosea came to see his suffering as an image of God's wronged love for Israel.",
+          "sources": ["ellicott-hosea-1"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -45,5 +81,6 @@
     "people": ["hosea", "jezreel-hos-1-4", "lo-ruhamah", "lo-ammi"],
     "places": []
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

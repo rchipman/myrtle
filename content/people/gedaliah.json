@@ -20,14 +20,48 @@
       "refs": ["2Kgs 25:22"]
     },
     {
+      "text": "Gedaliah was the son of Ahikam and the grandson of Shaphan. Ahikam had stood by Jeremiah.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:12", "2Kgs 25:22", "Jer 26:24"],
+      "sources": ["wikipedia-gedaliah", "ec-gedaliah"]
+    },
+    {
+      "text": "Judeans who had scattered came back to him at Mizpah, and he told them to settle, serve the Babylonians and farm the land.",
+      "certainty": "scripture",
+      "refs": ["Jer 40:5-12"]
+    },
+    {
       "text": "Ishmael came with ten men and struck Gedaliah down at Mizpah.",
       "certainty": "scripture",
       "refs": ["2Kgs 25:25"]
     },
     {
-      "text": "Jews remember his death with a fast day, the Fast of Gedaliah, on 3 Tishrei.",
+      "text": "Jews remember his death with a fast day, the Fast of Gedaliah, on 3 Tishrei. The Bible calls it the fast of the seventh month.",
       "certainty": "consensus",
-      "sources": ["wikipedia-fast-of-gedaliah", "wikipedia-gedaliah"]
+      "refs": ["Zech 7:5", "Zech 8:19"],
+      "sources": ["wikipedia-fast-of-gedaliah", "ec-gedaliah"]
+    },
+    {
+      "text": "When he was killed is uncertain. The Bible gives the month, not the year or day.",
+      "certainty": "debated",
+      "refs": ["Jer 41:1"],
+      "sources": [
+        "ec-gedaliah",
+        "wikipedia-gedaliah",
+        "wikipedia-fast-of-gedaliah"
+      ],
+      "positions": [
+        {
+          "label": "Soon after 586 BC",
+          "text": "The Encyclopedia.com entry says the biblical account implies a short rule, ending around the seventh month of 587/6 or 586/5 BC.",
+          "sources": ["ec-gedaliah"]
+        },
+        {
+          "label": "About 582 BC",
+          "text": "Wikipedia says the killing probably fell around 582/1 BC.",
+          "sources": ["wikipedia-gedaliah"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -35,5 +69,6 @@
     "people": ["shaphan", "nebuchadnezzar"],
     "places": ["mizpah"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

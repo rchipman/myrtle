@@ -22,13 +22,17 @@
     {
       "text": "An inscription found at Delphi, a letter from the emperor Claudius, names Gallio as proconsul and dates his term to about AD 51 to 52. It is one of the fixed points for dating Paul's life.",
       "certainty": "consensus",
-      "sources": ["wikipedia-gallio-inscription", "wikipedia-gallio"],
+      "sources": [
+        "wikipedia-gallio-inscription",
+        "wikipedia-gallio",
+        "seneca-letter-104"
+      ],
       "section": "outside"
     },
     {
       "text": "Gallio was the older brother of the Stoic philosopher Seneca the Younger.",
       "certainty": "consensus",
-      "sources": ["wikipedia-gallio"],
+      "sources": ["wikipedia-gallio", "seneca-letter-104"],
       "section": "family"
     },
     {
@@ -124,7 +128,7 @@
       ]
     },
     {
-      "text": "Rudyard Kipling wrote a poem called \"Gallio's Song\", and Anatole France and F. L. Lucas both wrote stories about Gallio.",
+      "text": "Rudyard Kipling wrote a poem called \"Gallio's Song\", Anatole France gives a reconstruction of Gallio in a novel, and F. L. Lucas set a short story at Paul's trial.",
       "certainty": "consensus",
       "sources": ["wikipedia-gallio"],
       "section": "art"
@@ -136,13 +140,14 @@
     "places": ["corinth", "achaia"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Gallio was the Roman governor of Achaia, the province of southern Greece, when Paul was teaching in Corinth. The Jews of the city brought Paul to his court, but Gallio refused to hear the case, calling it a quarrel about their own law (Acts 18:12-15). He was the older brother of the philosopher Seneca. An inscription found at Delphi names him, and it helps date Paul's travels.[^wikipedia-gallio]"
       ],
       "when-where": [
-        "Gallio governed Achaia in about the years 51 and 52 AD, near the end of the emperor Claudius's reign. He held court in Corinth, the capital of the province.[^wikipedia-gallio]",
+        "Gallio governed Achaia in about the years 51 and 52 AD, near the end of the emperor Claudius's reign.[^wikipedia-gallio] Luke places his court in Corinth (Acts 18:12). A note in the Gummere translation of Seneca's letters dates his year as 1 July 51 to 1 July 52.[^seneca-letter-104]",
         "Paul had been in Corinth for a year and a half when he was brought to the judgment seat (Acts 18:11-12). Roman governors often held court in the open marketplace on set days, so anyone could bring a case.[^ellicott-acts-18]",
         "Gallio was not a Greek. He was born in about 5 BC in Corduba, today Córdoba in Spain.[^wikipedia-gallio]"
       ],
@@ -151,7 +156,7 @@
         "His younger brother was Seneca, the Stoic philosopher who taught the young Nero. Another brother was Mela, and the poet Lucan was his nephew.[^wikipedia-gallio]"
       ],
       "role": [
-        "Acts calls him the “proconsul of Achaia” (Acts 18:12). A proconsul governed a province for the Roman Senate. Achaia had only recently been made a Senate province.[^wikipedia-gallio]",
+        "Acts calls him the “proconsul of Achaia” (Acts 18:12). A proconsul governed a province for the Roman Senate. Achaia had only recently been made a Senate province again, after being run by the emperor.[^ellicott-acts-18]",
         "Ill health seems to have ended his time in Greece early. Back in Rome he served as a consul in the mid-50s AD, though sources differ on the year.[^wikipedia-gallio]"
       ],
       "story": [
@@ -164,23 +169,23 @@
         "Ellicott's Commentary reads “words and names” as the question of whether Jesus was the Christ, which a Roman judge did not think was his business.[^ellicott-acts-18]"
       ],
       "character": [
-        "His brother Seneca dedicated two books to him, On Anger and On the Happy Life. Seneca praised his calm temper and said even people who loved no one else loved him.[^ellicott-acts-18][^wikipedia-gallio]",
-        "Acts ends the scene with the line “none of this was of concern to Gallio” (Acts 18:17). The phrase became a saying for someone who does not care about religion. Ellicott's Commentary thought Luke meant something kinder: a judge who saw through the noise and kept out of a quarrel that was not his.[^ellicott-acts-18]"
+        "His brother Seneca dedicated two books to him, On Anger and On the Happy Life. Seneca praised his calm temper and said he was loved even by those with little capacity for loving, a line Ellicott takes from Seneca's Letter 104.[^ellicott-acts-18][^wikipedia-gallio]",
+        "Acts ends the scene with the line “none of this was of concern to Gallio” (Acts 18:17). The phrase became a saying for someone who does not care about religion. Ellicott's Commentary doubted this and thought Luke meant something kinder: a judge clear-sighted enough to pay no heed to Paul's accusers.[^ellicott-acts-18]"
       ],
       "allies-rivals": [
         "The emperor Claudius called him “my friend and proconsul” in the letter found at Delphi.[^wikipedia-gallio]",
-        "In Acts, Gallio was neither Paul's friend nor his enemy. By refusing the case, he let Paul go on teaching. The losing side was led by Sosthenes, the synagogue leader (Acts 18:17), and a Sosthenes later joins Paul in writing 1 Corinthians (1 Corinthians 1:1).[^ellicott-acts-18]"
+        "In Acts, Gallio was neither Paul's friend nor his enemy. By refusing the case, he let Paul go on teaching. Sosthenes, the synagogue leader, was beaten before the court (Acts 18:17). Ellicott's Commentary takes him to be the Sosthenes who later joins Paul in writing 1 Corinthians (1 Corinthians 1:1), perhaps by then a believer.[^ellicott-acts-18]"
       ],
       "end": [
         "Seneca tells how Gallio caught a fever in Achaia and took a ship at once, saying the sickness came from the place, not from his body.[^seneca-letter-104]",
-        "His end came under Nero. After Seneca's death, a senator attacked Gallio in the Senate as a public enemy. Gallio then seems to have died by his own hand, perhaps on orders, in about the year 65. Another tradition says Nero had him put to death.[^wikipedia-gallio][^ellicott-acts-18]"
+        "His end came under Nero. After Seneca's death, a senator attacked Gallio in the Senate as a public enemy, though the Senate rejected the charge. Gallio seems to have taken his own life, perhaps on orders, in about the year 65.[^wikipedia-gallio] Ellicott's Commentary notes that one tradition says Nero had him put to death, and that Tacitus says only that he begged Nero for his life.[^ellicott-acts-18]"
       ],
       "outside": [
-        "Early in the 1900s, nine pieces of a stone letter from Claudius were found at the Temple of Apollo in Delphi. The letter names Gallio as the emperor's friend and proconsul. Claudius's titles in it date it to the year 52.[^wikipedia-gallio-inscription]",
-        "Because the stone dates Gallio's year in office, scholars date Paul's trial to about the years 51 and 52. It is the most firmly known date in Paul's life, and a fixed point for dating the rest of his travels.[^wikipedia-gallio]"
+        "Early in the 1900s, nine pieces of a stone letter from Claudius were found at the Temple of Apollo in Delphi. The letter names Gallio as the emperor's friend and proconsul, and is dated to the year 52.[^wikipedia-gallio-inscription]",
+        "Because the letter names Gallio as proconsul in 52, scholars date Paul's trial to about the years 51 and 52. It is the most firmly known date in Paul's life, and a fixed point for dating the rest of his travels.[^wikipedia-gallio]"
       ],
       "art": [
-        "Rudyard Kipling wrote a poem called “Gallio's Song.” Anatole France brought him back to life in the novel Sur la pierre blanche, and F. L. Lucas set a short story, “The Hydra,” at Paul's trial before him.[^wikipedia-gallio]"
+        "Rudyard Kipling wrote a poem called “Gallio's Song.” Anatole France gives a reconstruction of him in Sur la pierre blanche, and F. L. Lucas set a short story, “The Hydra (A.D. 53),” at the time of Paul's trial before him.[^wikipedia-gallio]"
       ],
       "questions": [
         "Was Gallio fair to Paul, or did he just not care?",

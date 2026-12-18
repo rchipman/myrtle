@@ -15,14 +15,19 @@
   "summary": "Son of Hilkiah, palace administrator under King Hezekiah. Isaiah says God will put the key of the house of David on his shoulder.",
   "claims": [
     {
-      "text": "God says he will clothe his servant Eliakim son of Hilkiah with Shebna's robe and place the key of the house of David on his shoulder.",
+      "text": "God says he will call his servant Eliakim son of Hilkiah, clothe him with Shebna's robe and belt, and lay the key of the house of David on his shoulder.",
       "certainty": "scripture",
       "refs": ["Isa 22:20-22"]
     },
     {
-      "text": "Eliakim the palace administrator went out to meet the Rabshakeh.",
+      "text": "Eliakim, who was over the household, went out with Shebna and Joah to meet the Rabshakeh, the Assyrian envoy.",
       "certainty": "scripture",
       "refs": ["Isa 36:3"]
+    },
+    {
+      "text": "The key on his shoulder stands for the chamberlain's or vizier's office: the keys to the king's treasure rooms and palace gates.",
+      "certainty": "consensus",
+      "sources": ["ellicott-isaiah-22"]
     },
     {
       "text": "Revelation speaks of the one who holds the key of David, using Isaiah's words.",
@@ -30,9 +35,9 @@
       "refs": ["Rev 3:7"]
     },
     {
-      "text": "Isaiah 22 says Shebna was to be replaced as steward by Eliakim son of Hilkiah.",
+      "text": "Isaiah 22 says Shebna would be removed from office and replaced by Eliakim son of Hilkiah. By Isaiah 36 Eliakim holds the office and Shebna is only the scribe.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shebna"]
+      "sources": ["wikipedia-shebna", "ellicott-isaiah-36"]
     }
   ],
   "tags": {
@@ -40,5 +45,6 @@
     "people": ["hezekiah", "shebna", "isaiah"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

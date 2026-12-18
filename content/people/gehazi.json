@@ -25,7 +25,7 @@
       "refs": ["2Kgs 5:20-24"]
     },
     {
-      "text": "Elisha said Naaman's leprosy would cling to him, and he left white as snow.",
+      "text": "Elisha said Naaman's skin disease, usually translated leprosy, would cling to Gehazi, and he left white as snow.",
       "certainty": "scripture",
       "refs": ["2Kgs 5:27"]
     },
@@ -37,7 +37,25 @@
     {
       "text": "The Talmud lists Gehazi among those with no share in the world to come.",
       "certainty": "tradition",
-      "sources": ["talmud-sanhedrin-107b", "wikipedia-gehazi"]
+      "sources": ["talmud-sanhedrin-107b", "ec-gehazi", "wikipedia-gehazi"]
+    },
+    {
+      "text": "In 2 Kings 8 Gehazi speaks with the king, though he has been struck with leprosy. The Encyclopedia.com entry takes this to mean the stories are not in time order.",
+      "certainty": "debated",
+      "refs": ["2Kgs 8:4-5"],
+      "sources": ["ec-gehazi"],
+      "positions": [
+        {
+          "label": "Not in time order",
+          "text": "The story of the king's talk with Gehazi comes before his skin disease in time, though it is told after it.",
+          "sources": ["ec-gehazi"]
+        },
+        {
+          "label": "In the order told",
+          "text": "Read as written, the king speaks with Gehazi after he has been struck, which the entry finds hard to explain.",
+          "sources": ["ec-gehazi"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -45,5 +63,6 @@
     "people": ["elisha", "naaman"],
     "places": ["shunem", "samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

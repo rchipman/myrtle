@@ -13,7 +13,7 @@
   },
   "aliases": ["Haman the Agagite", "Haman son of Hammedatha"],
   "placeholder": "babylonian",
-  "summary": "The Agagite official whom Xerxes raised above all his princes. Angered that Mordecai would not bow, he plotted to destroy all the Jews and fell by his own plan.",
+  "summary": "Persian official raised above all princes by Xerxes. Mordecai refused to bow, so he plotted to destroy the Jews and died on his own gallows.",
   "claims": [
     {
       "text": "Haman son of Hammedatha, the Agagite, was raised above all the king's princes, and the royal servants bowed to him.",
@@ -36,7 +36,12 @@
     {
       "text": "Agagite links him to Agag, king of Amalek, whom Saul spared. In the Greek Additions he is called a Macedonian.",
       "certainty": "consensus",
-      "sources": ["wikipedia-haman", "wikipedia-agag"],
+      "sources": [
+        "wikipedia-haman",
+        "wikipedia-agag",
+        "ellicott-esther-3",
+        "cambridge-bible-esther-3"
+      ],
       "section": "family"
     },
     {
@@ -49,18 +54,31 @@
       "text": "Was Haman really descended from Agag?",
       "certainty": "debated",
       "refs": ["Esth 3:1", "1Sam 15:8"],
-      "sources": ["wikipedia-haman", "wikipedia-agag"],
+      "sources": [
+        "wikipedia-haman",
+        "wikipedia-agag",
+        "ellicott-esther-3",
+        "cambridge-bible-esther-3"
+      ],
       "section": "family",
       "positions": [
         {
           "label": "A family line",
-          "text": "Jewish tradition and Josephus take Agagite as descent from Agag, king of the Amalekites, which sets Haman against Mordecai, a descendant of Saul's family.",
-          "sources": ["wikipedia-agag", "josephus-antiquities-11"]
+          "text": "Jewish tradition, the Targum and Josephus take Agagite as descent from Agag, king of the Amalekites, which sets Haman against Mordecai, a descendant of Kish, Saul's father.",
+          "sources": [
+            "wikipedia-agag",
+            "josephus-antiquities-11",
+            "cambridge-bible-esther-3"
+          ]
         },
         {
           "label": "A label",
-          "text": "Some commentators read Agagite as a symbol, naming Haman an Amalekite in spirit, Israel's ancient enemy, rather than by birth.",
-          "sources": ["wikipedia-haman"]
+          "text": "Some commentators read Agagite as a symbol, naming Haman an Amalekite in spirit, Israel's ancient enemy, rather than by birth. Others think it names a place or family otherwise unknown. Ellicott doubts a line of Amalekite kings could last that long, and notes that Haman's name is Persian.",
+          "sources": [
+            "wikipedia-haman",
+            "ellicott-esther-3",
+            "cambridge-bible-esther-3"
+          ]
         }
       ]
     },
@@ -91,18 +109,19 @@
     "themes": ["nations"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Haman was the king's chief official in the book of Esther, raised by the Persian king Xerxes above all his princes. When Mordecai the Jew would not bow to him, he plotted to destroy every Jew in the empire on a single day. Queen Esther exposed him at her banquet, and he died on the gallows he had built for Mordecai. At the feast of Purim, Jews still drown out his name with noise each time it is read.[^wikipedia-haman][^wikipedia-purim]"
       ],
       "when-where": [
-        "The story is set in Susa, a royal city of Persia in what is now southwestern Iran, under Xerxes I, who ruled from 486 to 465 BC. Many Bibles call him Ahasuerus.[^wikipedia-xerxes-i][^wikipedia-haman] Haman's lot was cast “In the twelfth year of King Xerxes, in the first month” (Esther 3:7), about 474 BC, and his fall came within the same year.",
+        "The story is set in Susa, a royal city of Persia in what is now southwestern Iran, under Xerxes I, who ruled from 486 to 465 BC. Many Bibles call him Ahasuerus.[^wikipedia-xerxes-i][^wikipedia-haman] Haman's lot was cast “In the twelfth year of King Xerxes, in the first month” (Esther 3:7), about 474 BC, and his fall came within the following months (Esther 3:12; 8:9).[^cambridge-bible-esther-3]",
         "Haman lived in Susa with his wife and sons (Esther 5:10-11), close to the palace and the king's gate, where Mordecai sat (Esther 5:13)."
       ],
       "family": [
-        "He is “Haman son of Hammedatha, the Agagite” (Esther 3:1). Agagite links him to Agag, the king of the Amalekites whom Saul spared (1 Samuel 15:8). Mordecai's family went back to Kish, the name of Saul's father, so many readers see an old feud returning. Some commentators take the label as a symbol rather than a family line, so this point is debated.[^wikipedia-haman][^wikipedia-agag] The Greek version of Esther calls him “a Macedonian” and adds other foreign labels.[^wikipedia-haman]",
-        "His wife was Zeresh, and he boasted of “his many sons” (Esther 5:10-11). Ten are named in Esther 9:7-10. The meaning of his name is uncertain: suggestions include Persian words for illustrious or for good thoughts, while an old link to the Elamite god Humban has been set aside.[^wikipedia-haman]"
+        "He is “Haman son of Hammedatha, the Agagite” (Esther 3:1). Agagite links him to Agag, the king of the Amalekites whom Saul spared (1 Samuel 15:8). Mordecai's family went back to Kish, Saul's father, so many see an old feud returning. Some take the label as a symbol, and the old Cambridge Bible says it may name a place or family otherwise unknown. Ellicott notes that his name, his father's and his sons' are Persian.[^wikipedia-haman][^wikipedia-agag][^ellicott-esther-3][^cambridge-bible-esther-3] The Greek version of Esther calls him “a Macedonian” and adds other foreign labels.[^wikipedia-haman]",
+        "His wife was Zeresh, and he boasted of “his many sons” (Esther 5:10-11). Ten are named in Esther 9:7-10. The meaning of his name is uncertain: suggestions include Persian words for illustrious or for good thoughts, while an old link to the Elamite god Humban, once held by Cambridge Bible, was later dismissed.[^wikipedia-haman][^cambridge-bible-esther-3]"
       ],
       "role": [
         "King Xerxes “honored Haman son of Hammedatha, the Agagite, elevating him to a position above all the princes who were with him” (Esther 3:1). The king commanded the royal servants at the gate to bow to him (Esther 3:2).",
@@ -132,11 +151,11 @@
         "The king gave his estate to Esther and his signet ring to Mordecai (Esther 8:1-2). His ten sons died when the Jews defended themselves on the thirteenth of Adar, and at Esther's request their bodies were hanged on the gallows (Esther 9:10, 13-14)."
       ],
       "later": [
-        "No other book of the Bible names Haman. He lives on in Purim, kept on the fourteenth of Adar, when the book of Esther is read aloud. Each time his name comes up, listeners swing noisemakers called graggers or stamp their feet to blot it out.[^wikipedia-purim][^wikipedia-haman] Three-cornered pastries called hamantaschen, “Haman's pockets” in Yiddish, are eaten at the feast, and in Hebrew they are called “Haman's ears.”[^wikipedia-haman]",
-        "The Talmud says one should drink at Purim until one cannot tell “cursed is Haman” from “blessed is Mordecai.”[^esther-rec-talmud-megillah-7b] Rabbinic legends made him an emblem of evil; one says he had once been a barber in a village called Kefar Karzum for twenty-two years.[^wikipedia-haman]"
+        "No other book of the Bible names Haman. He lives on in Purim, kept in most places on the fourteenth of Adar, when the book of Esther is read aloud. Each time his name comes up, listeners swing noisemakers called graggers or stamp their feet to blot it out.[^wikipedia-purim][^wikipedia-haman] Three-cornered pastries called hamantaschen, “Haman's pockets” in Yiddish, are eaten at the feast, and in Hebrew they are called “Haman's ears.”[^wikipedia-haman]",
+        "The Talmud says one should drink at Purim until one cannot tell “cursed is Haman” from “blessed is Mordecai.”[^esther-rec-talmud-megillah-7b][^wikipedia-purim] Rabbinic legends made him an emblem of evil; one says he had once been a barber in a village called Kefar Karzum for twenty-two years.[^wikipedia-haman]"
       ],
       "outside": [
-        "No Persian record names Haman. The historian Josephus retells his story in the first century AD and calls him an Amalekite by birth.[^josephus-antiquities-11] The Greek version of Esther calls him a Macedonian and gives the text of his decree in full.[^wikipedia-haman][^wikipedia-additions-to-esther]",
+        "Nothing is known of Haman outside the book of Esther; Ellicott's old commentary says as much, and no Persian record names him.[^ellicott-esther-3] The historian Josephus retells his story in the first century AD and calls him an Amalekite by birth.[^josephus-antiquities-11] The Greek version of Esther calls him a Macedonian.[^wikipedia-haman][^ellicott-esther-3]",
         "A Haman appears six times in the Quran, as an official of Pharaoh told to build a high tower of burnt brick. Some scholars link that name to an Egyptian title; others see it as the same name as the Haman of Esther.[^wikipedia-haman]"
       ],
       "art": [
