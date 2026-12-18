@@ -1445,6 +1445,125 @@ export const TraditionView = z.object({
 });
 export type TraditionView = z.infer<typeof TraditionView>;
 
+/**
+ * Something set among a section's paragraphs, after paragraph `after`
+ * (0 is before the first). Keeps a sitting a magazine feature: no run of more
+ * than about three paragraphs (about 250 words) without one of these.
+ */
+const InsertAfter = z.number().int().min(0).max(12);
+export const DiveInsert = z.discriminatedUnion("kind", [
+  /** A picture set in the text: full width, or beside it. */
+  z.object({
+    kind: z.literal("figure"),
+    after: InsertAfter,
+    layout: z.enum(["wide", "side"]).default("wide"),
+    art: DiveArt,
+    /** A line of caption, under the picture. */
+    caption: z.string().min(10).max(220),
+  }),
+  /** A line worth stopping at, from the text or a quoted source. */
+  z.object({
+    kind: z.literal("pull"),
+    after: InsertAfter,
+    text: z.string().min(15).max(220),
+    /** Who or what says it ("Josephus, Antiquities 1.7"). */
+    by: z.string().max(100).optional(),
+  }),
+  /** A Did you know, set in the margin on desktop. */
+  z.object({
+    kind: z.literal("fact"),
+    after: InsertAfter,
+    title: z.string().min(3).max(60),
+    text: z.string().min(30).max(420),
+    sources: z.array(Id).min(1),
+  }),
+  /** A short excerpt of an ancient text, in its own block, word for word. */
+  z.object({
+    kind: z.literal("primary"),
+    after: InsertAfter,
+    /** The work and place ("Jubilees 12:12-14"). */
+    cite: z.string().min(3).max(100),
+    /** The translation or edition the words are from. */
+    edition: z.string().min(3).max(120),
+    text: z.string().min(30).max(700),
+    /** What to notice. */
+    note: z.string().min(20).max(300).optional(),
+    sources: z.array(Id).min(1),
+  }),
+  /** A small piece the reader works: the early and late date, side by side. */
+  z.object({
+    kind: z.literal("dating"),
+    after: InsertAfter,
+    title: z.string().min(3).max(80),
+    /** The two (or three) readings, each placed on a date line. */
+    positions: z
+      .array(
+        z.object({
+          label: z.string().min(3).max(60),
+          /** The years the reading puts him in, negative for BC. */
+          from: z.number().int(),
+          to: z.number().int(),
+          text: z.string().min(30).max(360),
+          sources: z.array(Id).min(1),
+        }),
+      )
+      .min(2)
+      .max(3),
+  }),
+  /** A family tree that opens: names, with a line on each. */
+  z.object({
+    kind: z.literal("tree"),
+    after: InsertAfter,
+    title: z.string().min(3).max(80),
+    people: z
+      .array(
+        z.object({
+          id: Id,
+          name: z.string().min(2).max(40),
+          /** The id of the parent in this tree; absent for the root. */
+          parent: Id.optional(),
+          text: z.string().min(20).max(260),
+          refs: z.array(Ref).default([]),
+        }),
+      )
+      .min(4)
+      .max(16),
+  }),
+  /** A gallery: pictures of one subject through time, each with its history. */
+  z.object({
+    kind: z.literal("gallery"),
+    after: InsertAfter,
+    title: z.string().min(3).max(80),
+    items: z
+      .array(
+        z.object({
+          art: DiveArt,
+          year: z.string().min(2).max(30),
+          caption: z.string().min(20).max(300),
+        }),
+      )
+      .min(3)
+      .max(10),
+  }),
+]);
+export type DiveInsert = z.infer<typeof DiveInsert>;
+
+/** One sitting of a deep dive: a page of its own, 10 to 15 minutes. */
+export const DiveSitting = z.object({
+  id: Id,
+  title: z.string().min(3).max(60),
+  /** Minutes to read it. */
+  minutes: z.number().int().min(5).max(30),
+  /** The question the dive carries, as this sitting meets it. */
+  question: z.string().min(10).max(200),
+  /** What the sitting shows, ending on the bridge to the next. */
+  bridge: z.string().min(20).max(320),
+  hero: DiveArt,
+  /** The ids of its sections, in order. */
+  sections: z.array(Id).min(2).max(5),
+});
+export type DiveSitting = z.infer<typeof DiveSitting>;
+
 /** One section of a deep dive, ending in a short check. */
 export const DeepDiveSection = z.object({
   /** Its anchor on the page, unique within the dive. */
@@ -1464,6 +1583,8 @@ export const DeepDiveSection = z.object({
   ideas: z.array(z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/)).default([]),
   /** A picture for the section (a placeholder until generated). */
   art: DiveArt.optional(),
+  /** Pictures, pull quotes, sidebars and small pieces set among the paragraphs. */
+  inserts: z.array(DiveInsert).default([]),
   /** The subject through time; exactly one section of each dive has it. */
   timeline: DiveTimeline.optional(),
   /** How traditions read it; a concept's dive needs at least three. */
@@ -1489,6 +1610,10 @@ export const DeepDive = z.object({
   hero: DiveArt,
   /** Who and what else to mark in the prose (the subject is always marked). */
   tags: Tags.default(Tags.parse({})),
+  /** The one question the dive carries, answered by its last sitting. */
+  question: z.string().min(10).max(200).optional(),
+  /** Sittings, each its own page; absent, the dive is one page of sections. */
+  sittings: z.array(DiveSitting).min(2).max(5).optional(),
   sections: z.array(DeepDiveSection).min(4),
   status: Status,
 });

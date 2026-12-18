@@ -1386,6 +1386,67 @@ export function validate(
       s.quotes.forEach((q, j) => quote(d.file, `${at}.quotes.${j}`, q));
       s.claims.forEach((c, j) => claim(d.file, `${at}.claims.${j}`, c));
       if (s.art) art(`${at}.art`, s.art);
+      // Inserts: placed within the body, sourced, and no long bare run.
+      const cuts = new Set<number>([0, s.body.length]);
+      s.inserts.forEach((x, j) => {
+        const iat = `${at}.inserts.${j}`;
+        if (x.after > s.body.length)
+          err(
+            d.file,
+            `${iat}.after`,
+            `after ${x.after} but the section has ${s.body.length} paragraphs`,
+          );
+        cuts.add(x.after);
+        if (x.kind === "figure") {
+          art(`${iat}.art`, x.art);
+          prose(d.file, `${iat}.caption`, [x.caption]);
+        }
+        if (x.kind === "gallery")
+          x.items.forEach((it, k) => {
+            art(`${iat}.items.${k}.art`, it.art);
+            prose(d.file, `${iat}.items.${k}.caption`, [it.caption]);
+          });
+        if (x.kind === "pull") prose(d.file, `${iat}.text`, [x.text]);
+        if (x.kind === "fact" || x.kind === "primary") {
+          // an ancient text is quoted word for word, so it is not held to our prose limits
+          if (x.kind === "fact") prose(d.file, `${iat}.text`, [x.text]);
+          else prose(d.file, `${iat}.note`, x.note ? [x.note] : []);
+          x.sources.forEach((id, k) =>
+            source(d.file, `${iat}.sources.${k}`, id),
+          );
+        }
+        if (x.kind === "dating")
+          x.positions.forEach((p, k) => {
+            prose(d.file, `${iat}.positions.${k}`, [p.text]);
+            p.sources.forEach((id, m) =>
+              source(d.file, `${iat}.positions.${k}.sources.${m}`, id),
+            );
+          });
+        if (x.kind === "tree") {
+          const ids = new Set(x.people.map((p) => p.id));
+          x.people.forEach((p, k) => {
+            if (p.parent && !ids.has(p.parent))
+              err(d.file, `${iat}.people.${k}.parent`, `unknown "${p.parent}"`);
+            p.refs.forEach((r, m) =>
+              ref(d.file, `${iat}.people.${k}.refs.${m}`, r),
+            );
+          });
+        }
+      });
+      // The magazine rule: about three paragraphs (250 words) at most between things to look at.
+      {
+        const marks = [...cuts].sort((a, b) => a - b);
+        for (let m = 1; m < marks.length; m++) {
+          const run = s.body.slice(marks[m - 1], marks[m]);
+          const words = run.join(" ").split(/\s+/).length;
+          if (run.length > 3 || words > 280)
+            warn(
+              d.file,
+              `${at}.body`,
+              `${run.length} paragraphs (${words} words) in a row without a picture, pull quote or sidebar`,
+            );
+        }
+      }
       if (s.timeline) {
         const ev = s.timeline.events;
         ev.forEach((e, j) => {
@@ -1439,6 +1500,23 @@ export function validate(
         ref(d.file, `${at}.questions.${j}.ref`, q.ref);
       });
     });
+    if (d.sittings) {
+      const seen = new Set<string>();
+      d.sittings.forEach((si, i) => {
+        art(`sittings.${i}.hero`, si.hero);
+        prose(d.file, `sittings.${i}`, [si.title, si.question, si.bridge]);
+        si.sections.forEach((id) => {
+          if (!sectionIds.has(id))
+            err(d.file, `sittings.${i}.sections`, `unknown section "${id}"`);
+          if (seen.has(id))
+            err(d.file, `sittings.${i}.sections`, `"${id}" is in two sittings`);
+          seen.add(id);
+        });
+      });
+      for (const id of sectionIds)
+        if (!seen.has(id))
+          err(d.file, "sittings", `section "${id}" is in no sitting`);
+    }
     const awards = content.awards.filter(
       (a) => a.rule.type === "deep-dive-complete" && a.rule.dive === d.id,
     );

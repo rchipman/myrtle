@@ -549,3 +549,38 @@ there has none. Beyond ideas share that file but are not counted here.
 | Jonah (Jesus in the OT 14; Jonah 2): Pieter Lastman, 1621 | public/art/chapters/jonah-2.webp |
 | The king on a donkey (Jesus in the OT 15; Matt 21): Giotto, Scrovegni, border trimmed (Jesus' portrait still leads the stop) | public/art/chapters/matt-21.webp |
 | The road to Emmaus (Jesus in the OT 16; Luke 24): Caravaggio, 1601 | public/art/chapters/luke-24.webp |
+
+
+## Abraham deep dive (abraham-dive-rebuild, 2026-12-18)
+
+Slots in content/deep-dives/abraham.json, shown as hatched placeholders until filled. Batch sketches Flash only, on Rob's go; Commons photos and paintings are free and can go in once a file and licence are checked (art.image).
+
+- sitting the-story hero: Abram, Sarai and young Lot leaving the walls of Haran at first light with donkeys and goats, road bending southwest (Batch sketch)
+- sitting the-world hero: the ziggurat of Ur alone on the desert plain of southern Iraq in evening light (Commons photo)
+- story-covenant figure after 6: Abraham alone on a hilltop at dawn, seen from behind, looking over a hazy plain toward the Dead Sea, thin smoke far off; no fire, no figures (Batch sketch)
+- world-road figure after 2: the restored ziggurat of Ur at Tell el-Muqayyar, stairway and lower terrace (Commons photo)
+- world-road figure after 6: parchment map of the Fertile Crescent, dotted route Ur to Haran to Shechem and Bethel (Batch sketch)
+- world-tablets figure after 2: a cuneiform tablet from the Mari palace archive, Zimri-Lim's reign, museum photo (Commons photo)
+- world-dating figure after 2: the Timna Valley, red sandstone cliffs and ancient copper-mining spoil heaps (Commons photo)
+- sittings.the-readings.hero: three books open on one table under a lamp, Torah scroll, codex of Paul, Qur'an manuscript (Batch sketch)
+- sittings.the-legacy.hero: Hebron at dusk, Herodian walls of the Cave of the Patriarchs with minarets (Commons photo)
+- readings-jewish.art: idol shop at lamplight, all idols smashed but the largest holding a club, a boy beside it (Batch sketch)
+- readings-jewish.inserts.0: young Abram and Terah across a table of household idols, Terah's finger to his lips (Batch sketch)
+- readings-new-testament.art: a letter-writer's table, papyrus half written, reed pen, oil lamp (Batch sketch)
+- readings-new-testament.inserts.1: Abraham's goat-hair tents on a hillside at dusk, a walled town on the ridge (Batch sketch)
+- readings-ibrahim.art: the Kaaba at night ringed by pilgrims in white, from an upper gallery (Commons photo)
+- readings-ibrahim.inserts.1: Hajar running between two rocky hills, baby in the shade of a thorn bush (Batch sketch)
+- legacy-hebron.art: Herodian enclosure of the Cave of the Patriarchs in late light (Commons photo)
+- legacy-hebron.inserts.0: Herodian wall with pilasters and minarets from the street (Commons photo)
+- legacy-hebron.inserts.3: cenotaph of Abraham inside the Ibrahimi Mosque (Commons photo)
+- legacy-in-art.art: a gallery wall with three pictures of the same mountain scene (Batch sketch)
+- legacy-in-art.gallery.0: Dura-Europos synagogue Binding of Isaac, cropped to the figures, leave out the hand above (Commons photo)
+- legacy-in-art.gallery.1: Beth Alpha mosaic Binding of Isaac panel, cropped to the figures, leave out the hand above (Commons photo)
+- legacy-in-art.gallery.2: Ghiberti's 1401 competition panel, Bargello (Commons photo)
+- legacy-in-art.gallery.3: Brunelleschi's 1401 competition panel, Bargello (Commons photo)
+- legacy-in-art.gallery.4: Persian manuscript painting, Ibrahim and Ismail with the angel and ram, NYPL Spencer Collection 1577 (Commons photo if found, else Batch sketch in that style)
+- legacy-in-art.gallery.5: Caravaggio, The Sacrifice of Isaac, 1603, Uffizi (Commons photo)
+- legacy-in-art.gallery.6: Rembrandt, The Sacrifice of Isaac, 1635, Hermitage (Commons photo)
+- legacy-in-art.gallery.7: George Segal, Abraham and Isaac, Princeton campus (Commons photo; check licence, modern work)
+- legacy-father-of-many.art: old Abraham outside his tent at night under the stars, from behind (Batch sketch)
+- legacy-father-of-many.inserts.0: Isaac and Ishmael at the mouth of the cave, heads bowed (Batch sketch)

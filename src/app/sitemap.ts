@@ -52,7 +52,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
   for (const e of eraDoorIds()) paths.push(`/eras/${e}`);
   if (visibleFourGospels()) paths.push(FOUR_GOSPELS_HREF);
-  for (const d of visibleDives()) paths.push(`/deep-dives/${d.id}`);
+  for (const d of visibleDives()) {
+    paths.push(`/deep-dives/${d.id}`);
+    for (const si of d.sittings ?? [])
+      paths.push(`/deep-dives/${d.id}/${si.id}`);
+  }
   for (const t of visibleReference()) paths.push(`/reference/${t.id}`);
   for (const e of getContent().entities.filter(isVisible))
     paths.push(`/glossary/${glossaryKey(e.kind, e.id)}`);

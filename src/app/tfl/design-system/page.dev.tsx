@@ -2119,7 +2119,7 @@ export default function DesignPage() {
           <Section
             id="deep-dive-pages"
             title="Deep dives"
-            note="The dives, and one dive: its views, timeline, art, progress line and section ticks, and its finish (DiveViews, DiveTimelineView, DiveArtFigure, DiveProgressLine, SectionTick, DiveFinish). Live; here Abraham."
+            note="The dives, and one dive: its views, timeline, art, progress line and section ticks, and its finish (DiveViews, DiveTimelineView, DiveArtFigure, DiveProgressLine, SectionTick, DiveFinish), and a sitting's magazine inserts (DiveInsertView, DiveDating, DiveTree, DiveSection). Live; here Abraham."
             height={120}
           >
             <ScreenSpecimen
@@ -2127,6 +2127,11 @@ export default function DesignPage() {
               screens={[
                 { id: "index", label: "Deep dives", src: "/deep-dives" },
                 { id: "abraham", label: "Abraham", src: "/deep-dives/abraham" },
+                {
+                  id: "abraham-sitting",
+                  label: "A sitting",
+                  src: "/deep-dives/abraham/the-world",
+                },
               ]}
             />
           </Section>
