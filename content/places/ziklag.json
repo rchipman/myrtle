@@ -37,7 +37,8 @@
   ],
   "tags": {
     "passages": ["1Sam 27:6", "1Sam 30", "2Sam 1:1", "2Sam 4:10"],
-    "people": ["david", "saul"]
+    "people": ["david", "saul", "achish", "abigail", "abiathar"],
+    "places": ["gath", "hebron", "aphek", "lachish", "beersheba"]
   },
   "location": {
     "lat": 31.3912,
@@ -45,5 +46,86 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Ziklag was a town in the Negev, on the edge of Philistine land, that Achish king of Gath gave to David while he was hiding from Saul (1 Samuel 27:6). David lived there with his men and their families until the Amalekites burned it, and he was there when a messenger brought news that Saul was dead (2 Samuel 1:1-4). Where it stood is still argued over; most scholars place it at Tel Sera, in the western Negev.[^bibleplaces-ziklag]"
+      ],
+      "today": [
+        "Tel Sera, called Tell esh-Shari'a in Arabic, is a large mound on the north bank of Nahal Gerar, about 20 km northwest of Beersheba. Dirt roads reach it from Rahat, Mishmar HaNegev and Moshav Ta'ashur.[^biblewalks-tel-sera]",
+        "The other leading candidate, Khirbet al-Ra'i, is a hilltop ruin about 4 km west of Tel Lachish, in the Shephelah.[^wikipedia-khirbet-al-rai] Near a third proposed site, Tel Halif, Kibbutz Lahav was once officially named Tzekleg, after Ziklag.[^wikipedia-ziklag]"
+      ],
+      "setting": [
+        "Joshua lists Ziklag among Judah's southernmost towns, in the Negev “toward the border of Edom” (Joshua 15:21, 31). Scholars put it on the eastern fringe of Philistine territory, in the dry country between the Philistine plain and the hills of Judah.[^wikipedia-ziklag]",
+        "Tel Sera lies midway between Beersheba and Gaza. Its mound is shaped like a horseshoe, steep on every side but the west, with about 2 hectares on top.[^bibleplaces-ziklag] Springs along the stream below gave the town water and guarded it on the east and south.[^biblewalks-tel-sera]"
+      ],
+      "rulers": [
+        "Joshua gives Ziklag to Judah and again to Simeon (Joshua 15:31; 19:5). Chronicles names it among Simeon's towns and adds, “These were their cities until the reign of David” (1 Chronicles 4:30-31).",
+        "By Saul's day the Philistines held it.[^bibleplaces-ziklag] When Achish gave it to David, the writer of Samuel notes, “to this day it still belongs to the kings of Judah” (1 Samuel 27:6). Some scholars, B. Mazar among them, link the name to the Sikels, one of the Sea Peoples shown on reliefs of Ramesses III.[^biblewalks-tel-sera]",
+        "After the exile, people of Judah settled again “in Ziklag” (Nehemiah 11:28)."
+      ],
+      "events": [
+        "David had fled to Achish at Gath with six hundred men and their households. He asked for a home in one of the outlying towns rather than the “royal city” (1 Samuel 27:5). He lived in Philistine territory “a year and four months” (1 Samuel 27:7). From Ziklag he raided the Geshurites, Girzites and Amalekites, while telling Achish he had raided the Negev of Judah (1 Samuel 27:8-10).",
+        "When the Philistines sent David home from Aphek, he reached Ziklag on the third day and found it burned and the families gone (1 Samuel 30:1-3). His men spoke of stoning him. “But David found strength in the LORD his God” (1 Samuel 30:6). He chased the raiders, left two hundred exhausted men at the Brook of Besor, and won everything back (1 Samuel 30:9-19).",
+        "Back at Ziklag he sent some of the plunder to the elders of Judah (1 Samuel 30:26). Two days later a man came from Saul's camp to say that Saul and Jonathan were dead (2 Samuel 1:1-4). David had him put to death there (2 Samuel 4:10), then went up to Hebron, where Judah anointed him king (2 Samuel 2:1-4)."
+      ],
+      "people": [
+        "David's wives Ahinoam of Jezreel and Abigail lived with him at Ziklag and were among the captives (1 Samuel 30:5). Abiathar the priest brought him the ephod there before the chase (1 Samuel 30:7).",
+        "Men kept joining David at Ziklag: archers from Saul's own tribe of Benjamin, and later chiefs from Manasseh (1 Chronicles 12:1-2, 20). An Egyptian slave abandoned by his Amalekite master led David to the raiders' camp (1 Samuel 30:11-16)."
+      ],
+      "archaeology": [
+        "Eliezer Oren of Ben-Gurion University dug Tel Sera in six seasons between 1972 and 1979. He found thirteen layers, from the Chalcolithic to the Byzantine period. A Philistine town of the 1100s and 1000s BC gave way to one with Israelite-style houses, and no burnt layer lies between them. Later came an Assyrian fort, a Persian fort, a Roman villa and a Byzantine monastery.[^biblewalks-tel-sera]",
+        "Since 2015 Yosef Garfinkel and Saar Ganor have dug Khirbet al-Ra'i. They found a Philistine-era settlement under a village of the early 900s BC.[^toi-ziklag-debate-2019] Tel Halif, another candidate, is mostly Bronze Age, with nothing from David's time.[^bibleplaces-ziklag] Volkmar Fritz pointed out that none of the proposed sites shows a fire from David's day.[^wikipedia-ziklag]"
+      ]
+    },
+    "hover": {
+      "today": "Probably Tel Sera, Negev, Israel",
+      "events": "David's base; the Amalekites burn it"
+    },
+    "eras": {
+      "conquest-judges": "A Negev town of Judah and Simeon",
+      "kingdom": "Achish gives it to David",
+      "return": "Resettled by people of Judah"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~20 km",
+          "label": "Tel Sera from Beersheba",
+          "source": "biblewalks-tel-sera"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~2 ha",
+          "label": "top of the Tel Sera mound",
+          "source": "bibleplaces-ziklag"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1972–1979",
+          "label": "Oren's digs at Tel Sera",
+          "source": "biblewalks-tel-sera"
+        },
+        {
+          "value": "13",
+          "label": "layers at Tel Sera",
+          "source": "biblewalks-tel-sera"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "did-you-know",
+        "text": "A rule made at Ziklag became law. Some of David's men wanted to keep the plunder from the two hundred who had stayed with the supplies. David said, “They will share alike,” and made it a “statute and ordinance for Israel” (1 Samuel 30:24-25).[^wikipedia-ziklag]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Where was Ziklag? Most scholars say Tel Sera, and the map pin marks that mound.[^bibleplaces-ziklag] In 2019 Garfinkel and Ganor proposed Khirbet al-Ra'i near Lachish. Israel Finkelstein and Aren Maeir rejected it: the old name does not survive there, and Joshua lists Ziklag among the Negev towns, while Khirbet al-Ra'i lies in the Shephelah.[^toi-ziklag-debate-2019]"
+      }
+    }
+  }
 }
