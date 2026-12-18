@@ -9,7 +9,8 @@
   "original": {
     "lang": "hebrew",
     "text": "יָעֵל",
-    "translit": "Yaʿel"
+    "translit": "Yaʿel",
+    "meaning": "ibex, a mountain goat"
   },
   "placeholder": "woman-patriarchs",
   "summary": "The wife of Heber the Kenite. When Sisera fled to her tent, she killed him, and Deborah's song calls her most blessed of women in tents.",
@@ -17,17 +18,20 @@
     {
       "text": "Jael killed Sisera in her tent with a tent peg.",
       "certainty": "scripture",
-      "refs": ["Judg 4:17-21"]
+      "refs": ["Judg 4:17-21"],
+      "section": "story"
     },
     {
       "text": "Deborah's song calls Jael most blessed among women.",
       "certainty": "scripture",
-      "refs": ["Judg 5:24"]
+      "refs": ["Judg 5:24"],
+      "section": "later"
     },
     {
       "text": "Readers have judged Jael very differently.",
       "certainty": "debated",
-      "sources": ["wikipedia-jael"],
+      "sources": ["wikipedia-jael", "ellicott-judges-4"],
+      "section": "character",
       "positions": [
         {
           "label": "A heroine",
@@ -38,14 +42,192 @@
           "label": "A survivor",
           "text": "Carol Newsom and Sharon Ringe see her as a survivor caught up in her husband's politics.",
           "sources": ["wikipedia-jael"]
+        },
+        {
+          "label": "A betrayer of a guest",
+          "text": "C. E. Schenk argues that Sisera, as her guest, was under the laws of hospitality. Ellicott's Commentary called the act terrible and treacherous, and said God's use of it does not make it right.",
+          "sources": ["wikipedia-jael", "ellicott-judges-4"]
         }
       ]
+    },
+    {
+      "text": "Heber the Kenite had moved away from the other Kenites, the descendants of Hobab the father-in-law of Moses, and pitched his tent near Kedesh.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:11"],
+      "section": "when-where"
+    },
+    {
+      "text": "There was peace between Jabin king of Hazor and the house of Heber the Kenite.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:17"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Jael means ibex, a nimble mountain goat, and Yael is one of the most common girls' names in Israel today.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jael"],
+      "section": "family"
+    },
+    {
+      "text": "Was Jael the wife of Heber, or a woman of the Kenite clan?",
+      "certainty": "debated",
+      "refs": ["Judg 4:17", "Judg 5:24"],
+      "sources": ["wikipedia-jael"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "Heber's wife",
+          "text": "The usual reading, followed by the BSB, is that Jael was the wife of Heber the Kenite.",
+          "sources": ["wikipedia-jael"]
+        },
+        {
+          "label": "A Kenite woman",
+          "text": "The Hebrew words could also mean a woman of the Kenite group, without naming a husband.",
+          "sources": ["wikipedia-jael"]
+        }
+      ]
+    },
+    {
+      "text": "Why did Jael kill Sisera?",
+      "certainty": "debated",
+      "refs": ["Judg 4:17-21"],
+      "sources": ["wikipedia-jael"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "For Israel",
+          "text": "Albert Barnes thought she took Israel's side after twenty years of harsh rule under Jabin.",
+          "sources": ["wikipedia-jael"]
+        },
+        {
+          "label": "To survive",
+          "text": "Herbert Lockyer suggests she acted out of need: Sisera would die if caught, and killing him would win the victors' friendship.",
+          "sources": ["wikipedia-jael"]
+        }
+      ]
+    },
+    {
+      "text": "Jael invited Sisera in, covered him, and gave him milk when he asked for water.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:18-19", "Judg 5:25"],
+      "section": "story"
+    },
+    {
+      "text": "Jael went out to meet Barak and showed him the man he was looking for.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:22"],
+      "section": "end"
+    },
+    {
+      "text": "The song names the troubled years before the battle as the days of Shamgar and the days of Jael.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:6"],
+      "section": "later"
+    },
+    {
+      "text": "Pseudo-Philo's Biblical Antiquities, an early Jewish retelling, expands Jael's story.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jael"],
+      "section": "outside"
+    },
+    {
+      "text": "In Renaissance art Jael was one of the Power of Women figures with Judith and Delilah, and Artemisia Gentileschi painted Jael and Sisera about 1620.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jael"],
+      "section": "art"
     }
   ],
   "tags": {
     "passages": ["Judg 4:17-22", "Judg 5:24-27"],
-    "people": ["sisera", "deborah"],
+    "people": ["sisera", "deborah", "barak"],
     "places": []
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jael was a Kenite woman, the wife of Heber, who lived in a tent in northern Israel in the time of the judges. After Barak routed the Canaanite army, its commander Sisera fled on foot to her tent. She welcomed him, gave him milk, and killed him while he slept (Judges 4:17-21). Deborah had said the LORD would hand Sisera over to a woman, and Deborah's song calls Jael “most blessed of tent-dwelling women” (Judges 5:24).[^wikipedia-jael]"
+      ],
+      "when-where": [
+        "Jael lived in the time of the judges, before Israel had a king, when Jabin of Hazor had ruled Israel harshly for twenty years (Judges 4:2-3). The Song of Deborah remembers those years as “the days of Jael,” when the roads were empty (Judges 5:6).",
+        "Her husband Heber had moved away from the other Kenites and “pitched his tent by the great tree of Zaanannim” near Kedesh (Judges 4:11), in the north, not far from where Barak gathered his army. Ellicott's Commentary notes that wandering clans often split up in this way.[^ellicott-judges-4]"
+      ],
+      "family": [
+        "Jael was the wife of Heber the Kenite (Judges 4:17). The Kenites were a wandering clan descended from Hobab, the father-in-law of Moses (Judges 4:11), and some of them had come into the land with the tribe of Judah (Judges 1:16). The Hebrew words could also mean simply a woman of the Kenite group.[^wikipedia-jael]",
+        "Her name means ibex, a sure-footed mountain goat of the Levant.[^wikipedia-jael] The Bible names no children for her."
+      ],
+      "story": [
+        "When Barak routed Sisera's army, Sisera left his chariot and ran. He “fled on foot to the tent of Jael,” because there was peace between his king and Heber's house (Judges 4:17).",
+        "Jael went out to meet him. “Come in, my lord. Come in with me. Do not be afraid,” she said, and covered him with a blanket (Judges 4:18). Ellicott's Commentary notes that he would not have entered a woman's tent without her asking.[^ellicott-judges-4]",
+        "He asked for water. She “opened a container of milk,” gave him a drink, and “covered him again” (Judges 4:19). The song adds that she brought curds “in a magnificent bowl” (Judges 5:25). He told her to stand at the door and say no one was there (Judges 4:20).",
+        "But “as he lay sleeping from exhaustion,” Jael took a tent peg and a hammer, crept to him, and killed him (Judges 4:21)."
+      ],
+      "words": [
+        "Jael's two short speeches mirror each other. To Sisera she says, “Come in, my lord. Come in with me. Do not be afraid” (Judges 4:18). To Barak, a little later, she says, “Come, and I will show you the man you are seeking” (Judges 4:22)."
+      ],
+      "character": [
+        "The text shows Jael as quick, calm and bold. She makes her choice alone, with no word from God or from her husband, and the story does not say what she was thinking.",
+        "Readers have judged her very differently. The song blesses her, and the Talmud says she acted for the sake of Heaven. C. E. Schenk points out that Sisera was her guest, under the laws of hospitality, and Ellicott's Commentary called the act terrible and treacherous. Carol Newsom and Sharon Ringe see a survivor caught in her husband's politics.[^wikipedia-jael][^ellicott-judges-4]"
+      ],
+      "allies-rivals": [
+        "Her household had a peace with Jabin, Sisera's king (Judges 4:17), so Sisera came to her as to a friend. Her deed turned that peace against him.",
+        "Without ever meeting her in the story, Deborah foretold her part: “the LORD will be selling Sisera into the hand of a woman” (Judges 4:9). Barak, who led the army, arrived to find the work done (Judges 4:22)."
+      ],
+      "end": [
+        "Jael's last scene is at her tent door. When Barak came after Sisera, she “went out to greet him” and showed him the man he was seeking (Judges 4:22). The Bible never mentions her again, and does not say how her life ended."
+      ],
+      "later": [
+        "Deborah and Barak's song, sung “on that day” (Judges 5:1), gives Jael its longest blessing: “Most blessed among women is Jael, the wife of Heber the Kenite, most blessed of tent-dwelling women” (Judges 5:24). Ellicott's Commentary notes that the song praises her as a hero of her people and does not stop to judge her means.[^ellicott-judges-5]",
+        "No later book of the Bible names her. When Psalm 83 and 1 Samuel 12 look back, they name Sisera, not Jael (Psalm 83:9; 1 Samuel 12:9)."
+      ],
+      "outside": [
+        "No record outside the Bible names Jael. Early Jewish writers retold her story. Pseudo-Philo's Biblical Antiquities expands the scene, and the Talmud praises her deed as done for the sake of Heaven.[^wikipedia-jael]",
+        "Ellicott's Commentary notes that the Hebrew word for her hammer is related to the name Maccabee.[^ellicott-judges-4]"
+      ],
+      "art": [
+        "In medieval Bibles Jael was drawn as a defender of Israel and sometimes as a picture of the Virgin Mary. In the Renaissance she joined Judith and Delilah in the Power of Women theme.[^wikipedia-jael]",
+        "Artemisia Gentileschi painted Jael and Sisera about 1620, and it hangs in Budapest. James Tissot painted Jael showing the dead Sisera to Barak between 1896 and 1902. Chaucer's Wife of Bath also alludes to her story.[^wikipedia-jael]"
+      ],
+      "questions": [
+        "Why does Deborah's song call Jael blessed for breaking a guest's trust?",
+        "Deborah said the honor would go to a woman. Why do you think it went to Jael?",
+        "How should we read a story the Bible tells without saying whether it was right?"
+      ]
+    },
+    "hover": {
+      "role": "Kenite woman who killed Sisera",
+      "when-where": "Near Kedesh, time of the judges",
+      "story": "Killed Sisera in her tent"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "6 verses",
+          "label": "about her in Judges 4",
+          "source": "bsb"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "20 years",
+          "label": "Jabin had oppressed Israel",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "in-dispute",
+        "text": "Hero, survivor or betrayer of a guest? The song calls her most blessed, while Ellicott's Commentary called the deed treacherous and said God's use of it does not make it right.[^wikipedia-jael][^ellicott-judges-4]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "Sisera asked for water and got milk (Judges 4:19). Ellicott's Commentary, following Josephus, thought it was probably buttermilk, a rich drink for a tired man, and the song says it came in a bowl fit for nobles.[^ellicott-judges-4][^ellicott-judges-5]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Jael's name lives on. As Yael, it is one of the most common girls' names in Israel today.[^wikipedia-jael]"
+      }
+    }
+  }
 }
