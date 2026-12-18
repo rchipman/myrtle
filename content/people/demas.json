@@ -21,12 +21,14 @@
     {
       "text": "Paul calls Demas a fellow worker in Philemon.",
       "certainty": "scripture",
-      "refs": ["Phlm 24"]
+      "refs": ["Phlm 24"],
+      "sources": ["easton-demas"]
     },
     {
-      "text": "Second Timothy says Demas deserted Paul “because he loved this world” and went to Thessalonica.",
+      "text": "Second Timothy says Demas deserted Paul “in his love of this world” and went to Thessalonica.",
       "certainty": "scripture",
-      "refs": ["2Tim 4:10"]
+      "refs": ["2Tim 4:10"],
+      "sources": ["easton-demas"]
     },
     {
       "text": "His name is probably a short form of Demetrios. In John Bunyan's The Pilgrim's Progress, Demas calls pilgrims to a silver mine at the Hill Lucre.",
@@ -39,5 +41,6 @@
     "people": ["paul", "luke"],
     "places": ["thessalonica"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -63,23 +63,24 @@
       "text": "Boaz is also the name of the pillar Solomon set on the north side of the temple porch.",
       "certainty": "scripture",
       "refs": ["1Kgs 7:21", "2Chr 3:17"],
-      "section": "later"
+      "section": "later",
+      "sources": ["easton-boaz"]
     },
     {
-      "text": "Matthew's list calls Boaz's mother Rahab, and many readers take her to be Rahab of Jericho. The Hebrew Bible does not say so, and scholars differ.",
+      "text": "Matthew's list calls Boaz's mother Rahab, and readers have long taken her to be Rahab of Jericho. The Old Testament never reports the marriage.",
       "certainty": "debated",
-      "sources": ["wikipedia-genealogy-of-jesus"],
+      "sources": ["ellicott-matthew-1", "wikipedia-genealogy-of-jesus"],
       "section": "family",
       "positions": [
         {
           "label": "Rahab of Jericho",
-          "text": "Matthew's list places Rahab in the line of David, and Jewish and Christian readers have long taken her to be the woman who sheltered the spies at Jericho.",
-          "sources": ["wikipedia-genealogy-of-jesus"]
+          "text": "Matthew's list places Rahab in the line of David, and Ellicott's Commentary reads her as the woman of Jericho who saved the spies, guessing that Salmon was one of them.",
+          "sources": ["ellicott-matthew-1", "wikipedia-genealogy-of-jesus"]
         },
         {
-          "label": "Not stated, perhaps another woman",
-          "text": "Neither Ruth nor 1 Chronicles names Boaz's mother, and the timing between Jericho and Boaz is hard to fit, so some scholars leave the question open.",
-          "sources": ["wikipedia-genealogy-of-jesus"]
+          "label": "Not stated in the Old Testament",
+          "text": "Ruth and 1 Chronicles name Salmon as Boaz's father but not his mother, and Ellicott notes that the Old Testament is silent on Salmon's marriage to Rahab, so the link rests on Matthew's list.",
+          "sources": ["ellicott-matthew-1"]
         }
       ]
     }
@@ -91,6 +92,7 @@
     "themes": ["loyalty", "redemption"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -102,7 +104,7 @@
       ],
       "family": [
         "Boaz was “a relative on her husband's side, a prominent man of noble character from the clan of Elimelech” (Ruth 2:1). Ruth 4 gives his line: his son was Obed, who was the father of Jesse, the father of David.",
-        "Matthew's genealogy says Boaz's father was Salmon and his mother was Rahab (Matthew 1:5). Ruth 4:21 names Salmon as his father, but the Book of Ruth does not name his mother, and readers have long asked whether this was Rahab of Jericho.[^wikipedia-genealogy-of-jesus]"
+        "Matthew's genealogy says Boaz's father was Salmon and his mother was Rahab (Matthew 1:5). Ruth 4:21 names Salmon as his father, but the Old Testament does not name his mother or report Salmon's marriage, and readers have long asked whether this was Rahab of Jericho.[^ellicott-matthew-1]"
       ],
       "role": [
         "Boaz was a landowner who employed harvesters and servant girls. He was also a kinsman-redeemer, a close relative with the duty to buy back family land that had been sold, so that it would stay in the family (Leviticus 25:25).",
@@ -128,13 +130,10 @@
       ],
       "later": [
         "Boaz appears in the genealogies. Matthew lists him: “Salmon was the father of Boaz by Rahab, Boaz the father of Obed by Ruth” (Matthew 1:5). Luke names him too (Luke 3:32).",
-        "His name also stands in Solomon's temple. The pillar on the north side of the porch was named Boaz (1 Kings 7:21)."
+        "His name also stands in Solomon's temple. The pillar on the north side of the porch was named Boaz (1 Kings 7:21). Easton's old dictionary says the reason for the name is unknown.[^easton-boaz]"
       ],
       "outside": [
-        "No record outside the Bible names Boaz. What can be checked from other sources is the world of the story: laws on gleaning and on redeeming land, and customs of the gate. The harvest law left the edges of the field for the poor (Leviticus 19:9).[^wikipedia-book-of-ruth]"
-      ],
-      "art": [
-        "Ruth in the field, with Boaz watching the harvest, is a favourite subject in European painting, and the scene appears in many illustrated Bibles.[^wikipedia-book-of-ruth]"
+        "No record outside the Bible names Boaz. What can be checked from other sources is the world of the story: laws on gleaning and on redeeming land, and customs of the gate. The harvest law left the edges of the field for the poor (Leviticus 19:9).[^bsb]"
       ],
       "questions": [
         "Boaz protected Ruth before he owed her anything. What does his kindness at the field show about him?",
@@ -166,11 +165,11 @@
     "callouts": {
       "later": {
         "kind": "did-you-know",
-        "text": "One of the two bronze pillars in front of Solomon's temple was named Boaz (1 Kings 7:21).[^wikipedia-book-of-ruth]"
+        "text": "One of the two bronze pillars in front of Solomon's temple was named Boaz (1 Kings 7:21).[^easton-boaz]"
       },
       "family": {
         "kind": "in-dispute",
-        "text": "Was Boaz's mother Rahab of Jericho? Matthew names Rahab, but the Book of Ruth does not, and scholars differ.[^wikipedia-genealogy-of-jesus]"
+        "text": "Was Boaz's mother Rahab of Jericho? Matthew names Rahab, but the Old Testament never says so, and readers have long asked.[^ellicott-matthew-1]"
       }
     }
   }

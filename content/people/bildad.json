@@ -20,7 +20,7 @@
       "refs": ["Job 2:11"]
     },
     {
-      "text": "He asked, \"Does God pervert justice?\" and said Job's sons were punished for their sin.",
+      "text": "He asked, \"Does God pervert justice?\" and suggested that if Job's sons sinned, God had left them to their sin.",
       "certainty": "scripture",
       "refs": ["Job 8:3-4"]
     },
@@ -30,15 +30,22 @@
       "refs": ["Job 8:8"]
     },
     {
-      "text": "His last speech is only six verses long, one sign that the third round of speeches is broken or rearranged.",
+      "text": "His third speech is only six verses long. The third round of speeches in Job is incomplete, with Zophar's expected speech missing, and the older Jewish Encyclopedia thought the round had been altered or rearranged.",
       "certainty": "consensus",
       "refs": ["Job 25:1-6"],
       "sources": ["wikipedia-book-of-job", "je-job-the-book-of"]
+    },
+    {
+      "text": "Easton, an older reference work, says he is called the Shuhite probably from Shuah, an Arabian district, and that his three speeches are stern but less violent than Zophar's.",
+      "certainty": "consensus",
+      "refs": ["Job 8:1", "Job 18:1", "Job 25:1"],
+      "sources": ["easton-bildad"]
     }
   ],
   "tags": {
     "passages": ["Job 8", "Job 18", "Job 25"],
     "people": ["job", "eliphaz-job-2-11", "zophar"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

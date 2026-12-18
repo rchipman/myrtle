@@ -12,7 +12,7 @@
   },
   "placeholder": "greek",
   "standInTake": "placeholder-greek",
-  "summary": "A Macedonian from Thessalonica who traveled with Paul. He was dragged into the theater in the riot at Ephesus, sailed with Paul toward Rome, and is called Paul's fellow prisoner in Colossians.",
+  "summary": "A Macedonian of Thessalonica and companion of Paul. Seized in the Ephesus riot, he later sailed with Paul from Caesarea. Paul calls him fellow prisoner.",
   "claims": [
     {
       "text": "During the riot in Ephesus, the crowd seized Gaius and Aristarchus, Macedonians who traveled with Paul, and rushed them into the theater.",
@@ -20,19 +20,25 @@
       "refs": ["Acts 19:29"]
     },
     {
-      "text": "Aristarchus, a Macedonian from Thessalonica, was with Paul when he set sail from Caesarea for Rome.",
+      "text": "Aristarchus, a Macedonian from Thessalonica, was with Paul when they set sail from Caesarea on the voyage to Italy.",
       "certainty": "scripture",
       "refs": ["Acts 27:2"]
     },
     {
-      "text": "Colossians calls him Paul's fellow prisoner, and Philemon calls him a fellow worker.",
+      "text": "Colossians calls him Paul's fellow prisoner, and Philemon calls him a fellow worker. The letters do not say where or why he was held.",
       "certainty": "scripture",
       "refs": ["Col 4:10", "Phlm 24"]
     },
     {
-      "text": "Eastern tradition counts Aristarchus among the Seventy and makes him a bishop of Apamea in Syria.",
+      "text": "Eastern Orthodox and Eastern Catholic tradition counts Aristarchus among the Seventy and makes him a bishop of Apamea. The New Testament does not say this.",
       "certainty": "tradition",
       "sources": ["wikipedia-aristarchus-of-thessalonica"]
+    },
+    {
+      "text": "Easton, an older reference work, lists him as a Thessalonian companion of Paul who is also named in Acts 20:4.",
+      "certainty": "scripture",
+      "refs": ["Acts 20:4"],
+      "sources": ["easton-aristarchus"]
     }
   ],
   "tags": {
@@ -40,5 +46,6 @@
     "people": ["paul"],
     "places": ["ephesus", "thessalonica", "rome"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

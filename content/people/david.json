@@ -24,7 +24,8 @@
       "text": "Samuel anointed David, the youngest son of Jesse of Bethlehem, as the future king.",
       "certainty": "scripture",
       "refs": ["1Sam 16:11-13"],
-      "section": "story"
+      "section": "story",
+      "sources": ["easton-david"]
     },
     {
       "text": "David killed the Philistine champion Goliath with a sling and a stone.",
@@ -57,7 +58,7 @@
       "section": "end"
     },
     {
-      "text": "The Tel Dan stele, found in 1993 and 1994 and usually dated to the 9th century BC, holds the earliest widely accepted mention of the house of David outside the Bible.",
+      "text": "The Tel Dan stele, found in 1993 and usually dated to the 9th century BC, holds one of the earliest mentions of the house of David outside the Bible.",
       "certainty": "consensus",
       "sources": ["wikipedia-tel-dan-stele", "wikipedia-david"],
       "section": "outside"
@@ -94,6 +95,7 @@
     "themes": []
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -101,11 +103,11 @@
       ],
       "when-where": [
         "David came from Bethlehem in Judah (1 Samuel 17:12). He reigned seven and a half years in Hebron and thirty-three in Jerusalem (2 Samuel 5:4-5).",
-        "Scholars place him in the 10th or 9th century BC. Apart from the Bible, little points to the traditional date of about 1000 BC.[^wikipedia-david]"
+        "Tradition dates his reign to about 1000 BC, but the timeframe of his reign and the extent of his kingdom are disputed, and most of what is known of him comes from the Bible.[^wikipedia-david]"
       ],
       "family": [
-        "David was the youngest of Jesse's eight sons and a great-grandson of Ruth and Boaz (Ruth 4:17, 22). He married at least eight wives, among them Michal, Abigail and Bathsheba, and had at least eighteen children.[^wikipedia-david]",
-        "His sons brought him grief. Amnon forced himself on his half-sister Tamar, and Absalom later rose against his father (2 Samuel 13 to 18). Solomon, Bathsheba's son, took the throne after him (2 Samuel 12:24). His name is usually read as “beloved”.[^wikipedia-david]"
+        "David was the youngest of Jesse's eight sons and a great-grandson of Ruth and Boaz (Ruth 4:17, 22). He married several women, among them Michal, Abigail and Bathsheba, and had many children.[^wikipedia-david]",
+        "His sons brought him grief. Amnon assaulted his half-sister Tamar, and Absalom later rose against his father (2 Samuel 13 to 18). Solomon, Bathsheba's son, took the throne after him (1 Kings 1:28-40). His name is usually read as “beloved”.[^wikipedia-david]"
       ],
       "role": [
         "David is the shepherd king, a warrior, a poet and a musician. He united the tribes, took Jerusalem, and brought the ark there with dancing (2 Samuel 6:14).",
@@ -130,10 +132,10 @@
       ],
       "later": [
         "The prophets spoke of a coming king from David's line. Matthew opens by calling Jesus “the son of David” (Matthew 1:1), and both Matthew and Luke trace Jesus to him.[^wikipedia-david] Paul quotes God calling David “a man after My own heart” (Acts 13:22).",
-        "In Islam Dawud is a prophet and king to whom God gave the Psalms, the Zabur.[^wikipedia-david] In medieval Europe he was one of the Nine Worthies, the model heroes of chivalry.[^wikipedia-nine-worthies]"
+        "In Islam Dawud is a prophet and king to whom God gave the Psalms, the Zabur.[^wikipedia-david] In medieval Europe he was one of the Nine Worthies, a group of heroes who stood for the ideals of chivalry.[^wikipedia-nine-worthies]"
       ],
       "outside": [
-        "The Tel Dan stele, found in 1993 and 1994, is an Aramaic victory stone from the 9th century BC. Most scholars read a line on it as “House of David”, the earliest widely accepted mention of his name outside the Bible.[^wikipedia-tel-dan-stele] A similar reading on the Mesha stele is less certain.[^wikipedia-david]",
+        "The Tel Dan stele, found in 1993, is an Aramaic victory stone from the 9th century BC. Most scholars read a line on it as “House of David”, one of the earliest mentions of his dynasty outside the Bible.[^wikipedia-tel-dan-stele] A similar reading on the Mesha stele was proposed but was less certain, and a 2019 study of new images argued against it.[^wikipedia-david]",
         "How large his kingdom was is debated. Israel Finkelstein sees a small chiefdom. Amihai Mazar sees a state taking shape, and the town found at Khirbet Qeiyafa is argued both ways.[^wikipedia-david]"
       ],
       "art": [

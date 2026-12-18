@@ -12,7 +12,7 @@
     "translit": "ʿAzaryahu"
   },
   "placeholder": "prophet",
-  "summary": "A prophet who met King Asa after his victory. He told him that the LORD is with you when you are with him, and Asa took courage and began a reform.",
+  "summary": "A prophet who told King Asa the LORD is with you when you are with him. Asa took courage and began a reform.",
   "claims": [
     {
       "text": "The Spirit of God came upon Azariah son of Oded.",
@@ -20,14 +20,20 @@
       "refs": ["2Chr 15:1"]
     },
     {
-      "text": "He told Asa, \"If you seek Him, He will be found by you.\"",
+      "text": "He told Asa, \"If you seek Him, He will be found by you; but if you forsake Him, He will forsake you.\"",
       "certainty": "scripture",
       "refs": ["2Chr 15:2"]
     },
     {
-      "text": "When Asa heard the prophecy, he took courage and removed the idols from the land.",
+      "text": "When Asa heard these words and the prophecy, he took courage and removed the idols from the land of Judah and Benjamin.",
       "certainty": "scripture",
       "refs": ["2Chr 15:8"]
+    },
+    {
+      "text": "Easton, an older reference work, calls him a remarkable prophet in Asa's days who stirred the king and people to a national reformation.",
+      "certainty": "scripture",
+      "refs": ["2Chr 15:1-8"],
+      "sources": ["easton-azariah"]
     }
   ],
   "tags": {
@@ -35,5 +41,6 @@
     "people": ["asa"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

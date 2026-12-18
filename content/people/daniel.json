@@ -12,7 +12,7 @@
   },
   "aliases": ["Belteshazzar"],
   "placeholder": "young-man",
-  "summary": "A young man of Judah taken to Babylon, renamed Belteshazzar. He served its kings, read dreams and the writing on the wall, and survived the lions' den.",
+  "summary": "A young man of Judah taken to Babylon and renamed Belteshazzar. He read dreams and the writing on the wall, and survived the lions' den.",
   "claims": [
     {
       "text": "Daniel was among the young men of Judah brought to serve in the Babylonian court, where he was given the name Belteshazzar.",
@@ -38,7 +38,7 @@
       "text": "Daniel's name means “God is my judge.” He was taken to Babylon as one of the young men of royal or noble family chosen for training at the king's court.",
       "certainty": "consensus",
       "refs": ["Dan 1:3", "Dan 1:6"],
-      "sources": ["wikipedia-daniel-biblical-figure"],
+      "sources": ["wikipedia-daniel-biblical-figure", "easton-daniel"],
       "section": "family"
     },
     {
@@ -105,7 +105,7 @@
         },
         {
           "label": "A later book",
-          "text": "Most scholars think the court tales were gathered in the 3rd or early 2nd century BC, and the visions were added between 167 and 164 BC, when Antiochus IV threatened Jewish worship in Jerusalem.",
+          "text": "Most scholars think the Daniel of the book was drawn from an older legendary Daniel, that the court tales were gathered in the 3rd or early 2nd century BC, and that the visions were added between 167 and 164 BC, when Antiochus IV threatened Jewish worship in Jerusalem.",
           "sources": [
             "wikipedia-daniel-biblical-figure",
             "wikipedia-book-of-daniel"
@@ -128,6 +128,7 @@
     "places": ["babylon", "susa", "jerusalem"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "portrait": "sketch-daniel",
   "sheet": {
     "sections": {
@@ -139,7 +140,7 @@
         "One vision finds him in the citadel of Susa, beside the Ulai Canal (Daniel 8:2). The last message comes in “the third year of Cyrus king of Persia” (Daniel 10:1)."
       ],
       "family": [
-        "Daniel's name means “God is my judge.” The king asked for “Israelites from the royal family and the nobility” to be trained at his court, and Daniel was among them (Daniel 1:3-6). The book names no parents, wife or children.[^wikipedia-daniel-biblical-figure]",
+        "Daniel's name means “God is my judge.” The king asked for “Israelites from the royal family and the nobility” to be trained at his court, and Daniel was among them (Daniel 1:3-6).[^easton-daniel] The book names no parents, wife or children.[^wikipedia-daniel-biblical-figure]",
         "The chief official renamed him Belteshazzar and gave his friends the names Shadrach, Meshach and Abednego (Daniel 1:7). They were Hananiah, Mishael and Azariah, who stand with him in the tales."
       ],
       "role": [

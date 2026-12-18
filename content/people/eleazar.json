@@ -18,7 +18,8 @@
       "text": "Eleazar became high priest when Aaron died on Mount Hor.",
       "certainty": "scripture",
       "refs": ["Num 20:25-28"],
-      "section": "role"
+      "section": "role",
+      "sources": ["easton-eleazar"]
     },
     {
       "text": "Eleazar and Joshua distributed the land to the tribes.",
@@ -30,7 +31,8 @@
       "text": "Eleazar died and was buried at Gibeah, the town of his son Phinehas.",
       "certainty": "scripture",
       "refs": ["Josh 24:33"],
-      "section": "end"
+      "section": "end",
+      "sources": ["easton-eleazar"]
     },
     {
       "text": "Jewish tradition says Eleazar and Phinehas added the last verses of the book of Joshua.",
@@ -39,20 +41,20 @@
       "section": "later"
     },
     {
-      "text": "Numbers places Aaron's death, and Eleazar's taking of his garments, on Mount Hor; Deuteronomy says Aaron died at Moserah, where Eleazar succeeded him.",
+      "text": "Numbers places Aaron's death, and Eleazar's taking of his garments, on Mount Hor; Deuteronomy says Aaron died at Moserah, where Eleazar served as priest in his place. How the two fit together is debated.",
       "certainty": "debated",
       "refs": ["Num 20:25-28", "Num 33:38", "Deut 10:6"],
       "sources": ["wikipedia-aaron"],
       "section": "role",
       "positions": [
         {
-          "label": "One event, two places",
-          "text": "The rabbis explained that Aaron died on Mount Hor, and that Israel then fell back seven stations to Moserah and mourned him there.",
+          "label": "Two accounts",
+          "text": "Aaron's death is told in two separate accounts in the Torah, and Numbers 33 records seven stages between Moseroth and Mount Hor, so the two places are far apart.",
           "sources": ["wikipedia-aaron"]
         },
         {
-          "label": "Two accounts",
-          "text": "Others note that Numbers 33 lists seven stages between Moseroth and Mount Hor, so the two books name different places for the same handover.",
+          "label": "One handover",
+          "text": "Both accounts agree that Eleazar took over the priesthood when Aaron died, whatever the place.",
           "sources": ["wikipedia-aaron"]
         }
       ]
@@ -83,6 +85,7 @@
     "places": ["shiloh"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -162,7 +165,7 @@
       },
       "role": {
         "kind": "in-dispute",
-        "text": "Where did Aaron die and Eleazar take his place? Numbers says Mount Hor; Deuteronomy 10:6 says Moserah. The rabbis said Israel fell back to Moserah to mourn him.[^wikipedia-aaron]"
+        "text": "Where did Aaron die and Eleazar take his place? Numbers says Mount Hor; Deuteronomy 10:6 says Moserah. Numbers 33 lists seven stages between the two places.[^wikipedia-aaron]"
       },
       "end": {
         "kind": "did-you-know",

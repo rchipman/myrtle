@@ -12,7 +12,7 @@
   },
   "aliases": ["Baals"],
   "placeholder": "idol-canaanite",
-  "summary": "The storm and rain god of the Canaanites and Phoenicians, whose name means lord or owner. The prophets fought his worship in Israel, most famously Elijah on Mount Carmel.",
+  "summary": "A Canaanite storm and rain god whose name means lord or owner. Prophets fought his worship in Israel, most famously Elijah on Mount Carmel.",
   "claims": [
     {
       "text": "Ahab married Jezebel, daughter of the king of the Sidonians, served Baal, and built a house and altar for Baal in Samaria.",
@@ -33,7 +33,7 @@
       "section": "clashes"
     },
     {
-      "text": "Jehu gathered the worshippers of Baal into his temple in Samaria, killed them, and destroyed the temple.",
+      "text": "Jehu called the worshippers of Baal together in Baal's temple in Samaria, had them put to death, and destroyed the temple.",
       "certainty": "scripture",
       "refs": ["2Kgs 10:18-28"],
       "section": "clashes"
@@ -49,6 +49,19 @@
       "certainty": "consensus",
       "sources": ["wikipedia-baal"],
       "section": "domain"
+    },
+    {
+      "text": "Older reference works called Baal the sun god of the Canaanites, but inscriptions have since shown that the name belonged above all to the storm and fertility god Hadad.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-baal", "easton-baal"],
+      "section": "domain"
+    },
+    {
+      "text": "Easton, an older reference work, notes that each place had its own Baal, and that the local Baals were gathered under the plural Baalim, which the Bible uses.",
+      "certainty": "consensus",
+      "refs": ["Judg 2:11", "1Kgs 18:18"],
+      "sources": ["easton-baal"],
+      "section": "worshippers"
     }
   ],
   "tags": {
@@ -72,11 +85,12 @@
     "places": ["mount-carmel", "samaria", "tyre", "sidon", "shechem"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "other-god",
     "sections": {
       "short": [
-        "Baal was the storm god of Israel's neighbors. His name simply means lord or owner. People in a dry land prayed to him for rain and good harvests. Queen Jezebel brought his worship to Israel's capital, and the prophet Elijah faced his prophets on Mount Carmel. The prophets saw Baal as Israel's great temptation. Old clay tablets from the city of Ugarit tell his stories in his worshippers' own words."
+        "Baal was the storm god of Israel's neighbors. His name simply means lord or owner. People in a dry land prayed to him for rain and good harvests. King Ahab and Queen Jezebel brought his worship to Israel's capital, and the prophet Elijah faced his prophets on Mount Carmel. The prophets saw Baal as Israel's great temptation. Old clay tablets from the city of Ugarit tell his stories in his worshippers' own words."
       ],
       "worshippers": [
         "Baal was worshipped across the Levant, the lands along the eastern Mediterranean. The Phoenicians carried him to Egypt and around the Mediterranean, and in Carthage he became Baal Hammon.[^wikipedia-baal] The Lebanese city of Baalbek is named after him.[^wikipedia-baal]",
@@ -100,11 +114,11 @@
       ],
       "verdict": [
         "The prophets treated Baal as a rival who drew Israel away from the LORD. Hosea pictures Israel as an unfaithful wife and promises a day when she will call God \"my husband\" and no longer \"my Baal\" (Hosea 2:16). Brad E. Kelle suggests that Hosea 2 reflects a real situation, in which Israelites were giving up the LORD for Baal or blending the two.[^wikipedia-baal]",
-        "The name itself became shameful. As the struggle went on, names built with Baal were rewritten with bosheth, \"shame\": Saul's son Eshbaal became Ish-bosheth, and Jonathan's son Meribaal became Mephibosheth.[^wikipedia-baal]"
+        "The name itself became shameful. As the struggle went on, names built with Baal were rewritten with bosheth, \"shame\": Saul's son Eshbaal became Ish-bosheth, and Jonathan's son Meribaal became Mephibosheth. Scholars are not sure that all such names ever pointed to the god Baal rather than to the LORD.[^wikipedia-baal]"
       ],
       "outside": [
         "Baal's own stories survive on clay tablets found at Ugarit, on the coast of Syria, beginning in 1928.[^wikipedia-ugaritic-texts] The Baal Cycle, written about 1300 to 1100 BC on six tablets, tells how Baal defeats Yam, the sea, wins a palace from the gods, is killed by Mot, death, and returns to rule again.[^wikipedia-baal-cycle]",
-        "These texts changed how scholars read the Bible. Lotan, the twisting serpent Baal fights, is the Bible's Leviathan, and his battle with the sea is seen as a model for the vision in Daniel 7.[^wikipedia-baal]"
+        "These texts changed how scholars read the Bible. Lotan, the twisting serpent Baal fights, is the Bible's Leviathan, and his battle with the sea is seen as a model for the vision in Daniel 7.[^wikipedia-baal] Older reference works, such as Easton, took Baal to be a sun god; inscriptions have since tied the name above all to the storm god Hadad.[^easton-baal][^wikipedia-baal]"
       ],
       "fate": [
         "Baal's worship faded with the peoples who kept it. In Carthage, Baal Hammon was the supreme god.[^wikipedia-baal] Christians and Muslims remembered Baal as a false god. Baal-zebub of Ekron became Beelzebub, a prince of demons, and the Quran tells how Elijah warned his people against Baal.[^wikipedia-baal]",

@@ -53,17 +53,29 @@
       "section": "words"
     },
     {
-      "text": "In 1 Samuel 12:11 the Hebrew reads Bedan, a name not found in Judges; the Greek and Syriac read Barak, and the BSB follows them.",
+      "text": "In 1 Samuel 12:11 the Hebrew reads Bedan, a name not found in Judges. The Greek and Syriac read Barak, and the Cambridge Bible thought a copyist's slip for Barak more likely than an unnamed judge; the BSB follows Barak.",
       "certainty": "consensus",
       "refs": ["1Sam 12:11"],
       "sources": ["cambridge-bible-1-samuel-12"],
       "section": "later"
     },
     {
-      "text": "Many scholars count the Song of Deborah in Judges 5 among the oldest Hebrew poems, from around the 12th century BC.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-song-of-deborah"],
-      "section": "outside"
+      "text": "When was the Song of Deborah written?",
+      "certainty": "debated",
+      "sources": ["wikipedia-song-of-deborah", "wikipedia-deborah"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "About the 12th century BC",
+          "text": "Many scholars count the poem among the oldest Hebrew writing, from about the 12th century BC, near the time it describes.",
+          "sources": ["wikipedia-song-of-deborah", "wikipedia-deborah"]
+        },
+        {
+          "label": "Much later",
+          "text": "Others estimate it was written between about 700 and 450 BC, or even as late as the 3rd century BC.",
+          "sources": ["wikipedia-deborah"]
+        }
+      ]
     },
     {
       "text": "When did Barak fight Sisera?",
@@ -73,12 +85,12 @@
       "positions": [
         {
           "label": "The 1100s BC",
-          "text": "William F. Albright placed the battle in the second half of the 12th century BC.",
+          "text": "Some scholars, going by the archaeology, place the war with Sisera in the second half of the 12th century BC.",
           "sources": ["wikipedia-deborah"]
         },
         {
           "label": "The 1000s BC",
-          "text": "A. D. H. Mayes placed it a century later, in the second half of the 11th century BC. The Jewish chronicle Seder Olam Rabbah dates Deborah's judging to 1107 to 1067 BC.",
+          "text": "Others place it a century later, in the second half of the 11th century BC. The Jewish chronicle Seder Olam Rabbah dates Deborah's judging to 1107 to 1067 BC.",
           "sources": ["wikipedia-deborah"]
         }
       ]
@@ -97,7 +109,7 @@
         },
         {
           "label": "A wise request",
-          "text": "Others, such as Johanna van Wijk-Bos, see a sensible choice: he wanted the prophet who spoke for God at his side.",
+          "text": "Others see a sensible choice, since Deborah was seen as a go-between for God and people and he wanted her at his side.",
           "sources": ["wikipedia-barak"]
         }
       ]
@@ -122,7 +134,7 @@
       ]
     },
     {
-      "text": "1 Meqabyan, a book in the Ethiopian Orthodox Bible, mentions Barak, and a grave near Tel Kedesh is shown as the tomb of Barak or Deborah.",
+      "text": "1 Meqabyan, a book in the Ethiopian Orthodox Bible, mentions Barak.",
       "certainty": "tradition",
       "sources": ["wikipedia-barak"],
       "section": "later"
@@ -134,18 +146,19 @@
     "places": ["mount-tabor", "kishon", "megiddo"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Barak was the commander who led Israel against the Canaanite general Sisera in the time of the judges. Deborah the prophetess called him to the fight, and he would not go without her. From Mount Tabor he led ten thousand men down against Sisera's chariots and routed them by the River Kishon. Jael, not Barak, killed Sisera, but Hebrews still names Barak among the heroes of faith.[^wikipedia-barak]"
+        "Barak was the commander who led Israel against the Canaanite general Sisera in the time of the judges. Deborah the prophetess called him to the fight, and he would not go without her. From Mount Tabor he led ten thousand men down against Sisera's chariots and routed them by the River Kishon. Jael, not Barak, ended Sisera, but Hebrews still names Barak among the heroes of faith.[^wikipedia-barak]"
       ],
       "when-where": [
-        "Barak's story is set in the period of the judges, before Israel had kings. Scholars date the battle anywhere from the later 1100s to the later 1000s BC.[^wikipedia-deborah] He came from “Kedesh in Naphtali” in Galilee (Judges 4:6).",
+        "Barak's story is set in the period of the judges, before Israel had kings. Scholars date the battle in the second half of the 1100s BC or the second half of the 1000s BC.[^wikipedia-deborah] He came from “Kedesh in Naphtali” in Galilee (Judges 4:6).",
         "The fighting ranged across the Jezreel Valley, from Mount Tabor at its northeast corner to “Taanach by the waters of Megiddo” (Judges 5:19). Sisera's base was Harosheth-hagoyim, and his king Jabin “reigned in Hazor” (Judges 4:2)."
       ],
       "family": [
         "The Bible names only his father: he is “Barak son of Abinoam” (Judges 4:6). Of a wife or children it says nothing.",
-        "His name means lightning.[^wikipedia-barak] He was not related to Deborah, who is called “the wife of Lappidoth” (Judges 4:4)."
+        "His name means lightning.[^wikipedia-barak] The Bible gives no sign that he was related to Deborah, who is called “the wife of Lappidoth” (Judges 4:4)."
       ],
       "role": [
         "Barak was a military leader, not a judge in the courtroom sense. That role belonged to Deborah, who “was judging Israel at that time” (Judges 4:4). She passed him the LORD's order: “Go and march to Mount Tabor, taking with you ten thousand men of Naphtali and Zebulun” (Judges 4:6).",
@@ -161,7 +174,7 @@
         "After the battle, “Deborah and Barak son of Abinoam sang this song” (Judges 5:1). It calls on him by name: “Arise, O Barak, and take hold of your captives, O son of Abinoam!” (Judges 5:12)."
       ],
       "character": [
-        "Barak is cautious. He trusted Deborah's word enough to raise an army, yet not enough to march without her. Readers have long argued over whether that was weakness or good sense.[^wikipedia-barak]",
+        "Barak is cautious. He trusted Deborah's word enough to raise an army, yet not enough to march without her. Some readers call that weakness, others good sense.[^wikipedia-barak]",
         "Once in the field he acted quickly. At Deborah's word he led his men off the mountain against chariots, and he kept up the pursuit until Sisera's army was gone (Judges 4:14-16)."
       ],
       "allies-rivals": [
@@ -173,15 +186,15 @@
         "The song ends with the land at rest “for forty years” (Judges 5:31). The Bible does not tell how or when Barak died."
       ],
       "later": [
-        "Samuel, in his farewell, lists those the LORD sent to save Israel: “Jerubbaal, Barak, Jephthah, and Samuel” (1 Samuel 12:11). The Hebrew there reads Bedan, which many take as a copyist's slip for Barak.[^cambridge-bible-1-samuel-12]",
+        "Samuel, in his farewell, lists those the LORD sent to save Israel: “Jerubbaal, Barak, Jephthah, and Samuel” (1 Samuel 12:11). The Hebrew there reads Bedan. The Cambridge Bible thought it more probably a copyist's slip for Barak, as the Greek and Syriac read, than an unnamed judge.[^cambridge-bible-1-samuel-12]",
         "Hebrews names him beside Gideon, Samson and Jephthah, those who “became mighty in battle, and put foreign armies to flight” (Hebrews 11:32-34). He is also mentioned in 1 Meqabyan, part of the Ethiopian Orthodox Bible.[^wikipedia-barak]"
       ],
       "outside": [
-        "No inscription names Barak. Most of what is known comes from two tellings of one battle: the prose of Judges 4 and the poem of Judges 5. Many scholars count the poem among the oldest Hebrew writing, from about the 12th century BC, near the time it describes.[^wikipedia-song-of-deborah]",
+        "No inscription names Barak. Most of what is known comes from two tellings of one battle: the prose of Judges 4 and the poem of Judges 5. Many scholars count the poem among the oldest Hebrew writing, from about the 12th century BC, near the time it describes, though others date it much later.[^wikipedia-song-of-deborah][^wikipedia-deborah]",
         "The two accounts differ in detail. The poem names more tribes and tells of the Kishon in flood; the prose gives Barak's call and Jael's deed at length."
       ],
       "art": [
-        "Barak usually appears in pictures of Deborah or Jael. James Tissot painted Jael showing the slain Sisera to Barak, from Judges 4:22.[^wikipedia-barak] Near Tel Kedesh in Galilee a grave is honored as the tomb of Barak or Deborah.[^wikipedia-barak]"
+        "Barak usually appears in pictures of Deborah or Jael, where Jael shows him the slain Sisera (Judges 4:22).[^wikipedia-barak]"
       ],
       "questions": [
         "Was Barak wrong to want Deborah beside him?",
@@ -222,11 +235,11 @@
       },
       "character": {
         "kind": "in-dispute",
-        "text": "“If you will not go with me, I will not go.” Some hear a failure of nerve; others, such as Johanna van Wijk-Bos, hear a wise commander who wanted God's prophet at his side.[^wikipedia-barak]"
+        "text": "“If you will not go with me, I will not go.” Some hear a failure of nerve; others hear a sensible commander who wanted God's prophet at his side.[^wikipedia-barak]"
       },
       "later": {
         "kind": "look-closer",
-        "text": "In 1 Samuel 12:11 the Hebrew lists a deliverer named Bedan, unknown in Judges. The Greek and Syriac read Barak, and the BSB follows them; the two names look alike in Hebrew letters.[^cambridge-bible-1-samuel-12]"
+        "text": "In 1 Samuel 12:11 the Hebrew lists a deliverer named Bedan, unknown in Judges. The Greek and Syriac read Barak, and the BSB follows them; the Cambridge Bible thought a copyist's slip more likely than an unnamed judge.[^cambridge-bible-1-samuel-12]"
       }
     }
   }
