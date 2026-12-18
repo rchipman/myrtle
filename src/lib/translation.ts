@@ -5,6 +5,8 @@
  * version stay in that version. Stored per device; `data-bible` on <html>
  * drives the CSS (`.tr-pair` in globals.css), so nothing flashes.
  */
+import { count } from "@/lib/analytics";
+
 export type BibleTranslation = "BSB" | "KJV";
 export const TRANSLATION_STORAGE_KEY = "myrtle-translation";
 const EVENT = "myrtle-translation-change";
@@ -23,6 +25,7 @@ export function readTranslation(): BibleTranslation {
 }
 
 export function applyTranslation(t: BibleTranslation) {
+  if (t !== readTranslation()) count("translation_switched", { to: t });
   try {
     if (t === "BSB") localStorage.removeItem(TRANSLATION_STORAGE_KEY);
     else localStorage.setItem(TRANSLATION_STORAGE_KEY, t);

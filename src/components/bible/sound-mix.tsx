@@ -8,6 +8,7 @@
  */
 import { useRef } from "react";
 import { Waves } from "lucide-react";
+import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
 import { BED_KEY, MIX_KEY } from "./sound-bed";
 import { setAiArt, useAiArt } from "@/lib/prefs";
@@ -145,6 +146,8 @@ export function SoundMix({
                       if (v > 0) {
                         was.current[k] = v;
                         onLevel(k, 0);
+                        if (k === "music" || k === "sound")
+                          count("sound_off", { layer: k });
                       } else onLevel(k, was.current[k] || DEFAULT[k]);
                     }}
                     className={cn(

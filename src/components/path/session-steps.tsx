@@ -14,6 +14,7 @@ import {
 import { FocusCard } from "@/components/myrtle/focus-card";
 import { usePath } from "./path-context";
 import { PathPassportButton } from "./path-passport-button";
+import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
 import type { Backdrop } from "@/components/myrtle/art-swap";
 import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
@@ -173,6 +174,21 @@ export function SessionSteps({
     sec?.addEventListener(FLOW_CHANGE, read);
     return () => sec?.removeEventListener(FLOW_CHANGE, read);
   }, [index]);
+
+  // the last part of the step shown: one count a visit
+  const counted = useRef(false);
+  useEffect(() => {
+    if (
+      index !== total - 1 ||
+      total < 1 ||
+      counted.current ||
+      !path ||
+      !session
+    )
+      return;
+    counted.current = true;
+    count("path_step_done", { path: path.id, step: session });
+  }, [index, total, path, session]);
 
   const turn = (dir: 1 | -1) => sendFlow(sections.current[index], dir);
   const moreInside = !!flow?.more;

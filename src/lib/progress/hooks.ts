@@ -5,6 +5,7 @@
  * same for everyone and never read the clock or storage at build time (which
  * cacheComponents forbids outside Suspense).
  */
+import { count, pageTestament } from "@/lib/analytics";
 import {
   useEffect,
   useMemo,
@@ -228,6 +229,10 @@ export function useReadCredit(
 export function useTimeSpent(kind: TimeUse, running: boolean) {
   useEffect(() => {
     if (!running) return;
+    // one count each time it starts playing (reader-analytics)
+    if (kind === "listen")
+      count("listen_started", { testament: pageTestament() });
+    else count("watch_started");
     let since = Date.now();
     const tick = () => {
       const now = Date.now();

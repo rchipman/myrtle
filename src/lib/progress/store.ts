@@ -11,9 +11,11 @@
  * old value is copied to `myrtle-progress-corrupt` before anything overwrites
  * it, so it can still be recovered by hand.
  */
+import { count, currentText } from "@/lib/analytics";
 import { localDay, type Day } from "./dates";
 import {
   EMPTY_PROGRESS,
+  echoId,
   PROGRESS_KEY,
   mergeProgress,
   normalize,
@@ -35,7 +37,12 @@ import {
   type TimeUse,
   type ViewRecord,
 } from "./model";
-import { chapterOpenedKey, dueReviewsFor, type ReviewCard } from "./rules";
+import {
+  chapterOpenedKey,
+  dueReviewsFor,
+  isPass,
+  type ReviewCard,
+} from "./rules";
 
 export const CORRUPT_BACKUP_KEY = "myrtle-progress-corrupt";
 const CHANGE_EVENT = "myrtle-progress-change";
@@ -151,6 +158,8 @@ export function recordMilestoneReview(
   const at = sitting.at ?? Date.now();
   const record: MilestoneRecord = { ...sitting, at, day: localDay(at) };
   update((p) => ({ ...p, milestones: [...p.milestones, record] }));
+  if (record.milestone.startsWith("test:"))
+    count("book_test_taken", { passed: isPass(record) });
 }
 
 /**
@@ -193,6 +202,8 @@ export function markChapter(
     ...(how && read ? { how: [how] } : {}),
   };
   update((p) => normalize({ ...p, chapters: [...p.chapters, record] }));
+  if (read)
+    count("chapter_finished", { how: how ?? "marked", text: currentText() });
 }
 
 /**
@@ -309,7 +320,14 @@ export function saveEcho(
     at,
     day: localDay(at),
   };
+  const was = (getProgress().echoes ?? [])
+    .filter((e) => echoId(e) === echoId(record))
+    .sort((x, y) => x.at - y.at)
+    .at(-1);
+  const kept = !!was && !was.gone;
   update((p) => normalize({ ...p, echoes: [...(p.echoes ?? []), record] }));
+  // only a new echo counts, not an edit of its note
+  if (!kept) count("echo_saved");
 }
 
 /** Lets an echo go (kept as removed, so a merge can't bring it back). */
@@ -373,15 +391,18 @@ export function markSeen(keys: string[], at: number = Date.now()) {
 /** Adds an imported copy to what's here (records are combined, nothing is lost). */
 export function combineProgress(incoming: ProgressState) {
   update((p) => mergeProgress(p, incoming));
+  count("progress_imported", { how: "combine" });
 }
 
 /** Replaces this browser's progress with an imported copy. */
 export function replaceProgress(incoming: ProgressState) {
   write(normalize(incoming));
+  count("progress_imported", { how: "replace" });
 }
 
 /** Everything this browser has stored, as a downloadable JSON file's text. */
 export function exportProgress(now: number = Date.now()): string {
+  count("progress_exported");
   return toExportFile(getProgress(), now);
 }
 

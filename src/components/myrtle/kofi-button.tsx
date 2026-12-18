@@ -1,6 +1,6 @@
 "use client";
 
-import { track } from "@vercel/analytics";
+import { count } from "@/lib/analytics";
 import { ExternalLink } from "lucide-react";
 import { buttonClass } from "@/components/myrtle/button";
 
@@ -16,14 +16,14 @@ export function KofiButton() {
   // /support?from=book-end or path-end names where the reader came from
   const where = () => {
     const f = new URLSearchParams(window.location.search).get("from");
-    return f === "book-end" || f === "path-end" ? f : "support";
+    return f === "book-end" || f === "path-end" ? f : ("support" as const);
   };
   return (
     <a
       href={KOFI_URL}
       target="_blank"
       rel="noopener"
-      onClick={() => track("kofi_click", { from: where() })}
+      onClick={() => count("kofi_click", { from: where() })}
       className={buttonClass("primary", "lg")}
     >
       Leave a tip on Ko-fi

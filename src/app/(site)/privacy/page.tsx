@@ -30,6 +30,7 @@ const SECTIONS: LegalSection[] = [
     body: [
       "Myrtle is hosted by Vercel. Like any website host, Vercel's servers receive your IP address and basic browser details when your browser asks for a page, and keep them briefly in server logs to run and protect the service.",
       "We use Vercel Web Analytics and Speed Insights to count page visits and see how fast pages load. They set no cookies and do not follow you across other websites. We see totals, such as how many people opened a page, never who you are.",
+      "Web Analytics also counts a few moments, each a bare count with fixed labels and nothing about you: a chapter finished (read, listened or marked, in BSB or KJV), a reading started (Old or New Testament), a sound layer turned off (music or the sound of the scene), a progress file exported or imported, the last part of a Path step shown (which path and step), the Bible text switched, Atlas Watch started, an echo saved (the count only, never your note), a book test taken (passed or not) and the Ko-fi click below. No count carries your name, your notes or anything you wrote.",
     ],
   },
   {
