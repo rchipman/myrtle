@@ -30,9 +30,12 @@
       "refs": ["Hos 2:23"]
     },
     {
-      "text": "Her name means not loved or unpitied.",
+      "text": "Her name means not loved or unpitied. Easton's takes it as a sign of the LORD's temporary rejection of his people.",
       "certainty": "consensus",
-      "sources": ["wikipedia-minor-hebrew-bible-figures-l-z"]
+      "sources": [
+        "wikipedia-minor-hebrew-bible-figures-l-z",
+        "rp3b-easton-lo-ruhamah"
+      ]
     }
   ],
   "tags": {
@@ -40,5 +43,6 @@
     "people": ["hosea", "gomer-hos-1-3"],
     "places": []
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

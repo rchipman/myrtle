@@ -11,15 +11,16 @@
     "translit": "Lōis"
   },
   "placeholder": "woman-old",
-  "summary": "Timothy's grandmother. Paul says the sincere faith in Timothy first lived in Lois, then in her daughter Eunice. She is named only once in the Bible.",
+  "summary": "Timothy's grandmother. Paul says the sincere faith in Timothy first lived in Lois, then in her daughter Eunice. She is named only once.",
   "claims": [
     {
       "text": "Paul says Timothy's sincere faith first dwelt in his grandmother Lois.",
       "certainty": "scripture",
-      "refs": ["2Tim 1:5"]
+      "refs": ["2Tim 1:5"],
+      "sources": ["rp3b-easton-lois"]
     },
     {
-      "text": "Lois is named only in 2 Timothy 1:5. It has been suggested that her family were relatives of Paul.",
+      "text": "Lois is named only in 2 Timothy 1:5. Her family may have been relatives of Paul, which would explain his knowledge of their faith.",
       "certainty": "consensus",
       "sources": ["wikipedia-lois-biblical-figure"]
     }
@@ -29,5 +30,6 @@
     "people": ["timothy", "eunice", "paul"],
     "places": ["lystra"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

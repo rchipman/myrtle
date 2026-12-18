@@ -17,7 +17,8 @@
     {
       "text": "Judah proposed selling Joseph to the Ishmaelites.",
       "certainty": "scripture",
-      "refs": ["Gen 37:26-27"]
+      "refs": ["Gen 37:26-27"],
+      "sources": ["rp3b-easton-judah"]
     },
     {
       "text": "Judah offered to stay as Joseph's slave in place of Benjamin.",
@@ -41,10 +42,11 @@
     "themes": ["forgiveness"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Judah was the fourth son of Jacob and Leah. He first suggested selling his brother Joseph, and years later offered to stay in Egypt as a slave so his brother Benjamin could go home. His family became the tribe of Judah. King David and Jesus both came from it, and the words Jew and Judea come from the name.[^wikipedia-judah-son-of-jacob]"
+        "Judah was the fourth son of Jacob and Leah. He first suggested selling his brother Joseph, and years later offered to stay in Egypt as a slave so his brother Benjamin could go home. His family became the tribe of Judah. King David and Jesus both came from it, and the words Jew and Judea come from the name.[^wikipedia-judah-son-of-jacob][^rp3b-easton-judah]"
       ],
       "when-where": [
         "Judah's story is set in the patriarch age, usually dated to the early second millennium BC, though the Bible gives no exact dates. He was born in Paddan-aram, in the region of Haran, where Jacob worked for Laban (Genesis 29:35).",
@@ -65,11 +67,11 @@
       ],
       "words": [
         "“What profit will we gain if we kill our brother and cover up his blood?” (Genesis 37:26). Later, to Joseph: “God has exposed the iniquity of your servants,” and “please let your servant stay here as my lord's slave in place of the boy” (Genesis 44:16, 44:33).",
-        "His speech in Genesis 44:18-34 is the longest in the Joseph story. It pleads for Benjamin by quoting what their father Jacob said and feared."
+        "His speech in Genesis 44:18-34 pleads for Benjamin by quoting what their father Jacob said and feared."
       ],
       "character": [
-        "Judah is shown changing. The man who sold a brother for silver later offers himself for another brother. Genesis does not explain the change, but between the two scenes his own failure with Tamar is exposed.[^wikipedia-judah-son-of-jacob]",
-        "He is practical and a leader among the brothers, and he is also willing to admit a fault in public, which is rare in the stories of the patriarchs."
+        "Judah is shown changing. The man who sold a brother for silver later offers himself for another brother. Genesis does not explain the change, but between the two scenes his own failure with Tamar is exposed, and Jewish tradition says Judah learned a lesson from it.[^wikipedia-judah-son-of-jacob]",
+        "He is practical and a leader among the brothers, and he is also willing to admit a fault in public."
       ],
       "end": [
         "Genesis does not record Judah's death. It ends his story with Jacob's blessing, which calls him a lion's cub and says his brothers will praise him and bow before him (Genesis 49:8-9).",
@@ -80,7 +82,7 @@
         "Hebrews says plainly that “our Lord descended from Judah” (Hebrews 7:14). Revelation calls the risen Jesus “the Lion of the tribe of Judah” (Revelation 5:5).[^wikipedia-lion-of-judah]"
       ],
       "outside": [
-        "No record outside the Bible mentions the patriarch Judah himself, and scholars differ on how to read the patriarch stories as history.[^wikipedia-judah-son-of-jacob] The name does appear in records of the tribe and the kingdom named for him.",
+        "None of the outside records cited here names the patriarch Judah himself. The name does appear in records of the tribe and the kingdom named for him.",
         "Assyria's king Sennacherib, about 701 BC, wrote of Hezekiah of Judah, shut up like a bird in a cage in Jerusalem.[^fordham-sennacherib-prism] The Tel Dan stele, about the ninth century BC, names the “house of David” and a king of Israel.[^wikipedia-tel-dan-stele]"
       ],
       "art": [
@@ -103,7 +105,7 @@
         {
           "value": "20 silver",
           "label": "price paid for Joseph (Genesis 37:28)",
-          "source": "wikipedia-judah-son-of-jacob"
+          "source": "bsb"
         }
       ],
       "role": [
@@ -117,7 +119,7 @@
     "callouts": {
       "end": {
         "kind": "in-dispute",
-        "text": "What does “until Shiloh comes” mean in Genesis 49:10? Some translations read “until he comes to whom it belongs.” Both Jewish and Christian readers have long seen a promise of a king from Judah, but the Hebrew word shiloh is unclear.[^wikipedia-judah-son-of-jacob]"
+        "text": "What does “until Shiloh comes” mean in Genesis 49:10? Some translations read “until he comes to whom it belongs.” Easton's notes that it is generally understood as the Messiah, glossing shiloh as \"the peaceful one,\" and that the Vulgate, the Septuagint and the Revised Version margin each read the verse differently.[^rp3b-easton-shiloh]"
       }
     }
   }

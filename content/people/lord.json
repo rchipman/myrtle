@@ -14,12 +14,13 @@
   "aliases": ["Yahweh", "YHWH"],
   "portrait": "god-mark",
   "placeholder": "concept",
-  "summary": "The God of Israel, whose personal name YHWH most English Bibles print as \"the LORD.\" Jews and Christians worship him as the one God, maker of heaven and earth.",
+  "summary": "The God of Israel, whose name YHWH most Bibles print as \"the LORD.\" Jews and Christians worship him as maker of heaven and earth.",
   "claims": [
     {
       "text": "From the burning bush, God told Moses his name: \"I AM THAT I AM.\"",
       "certainty": "scripture",
       "refs": ["Exod 3:13-15"],
+      "sources": ["rp3b-easton-jehovah", "rp3b-je-tetragrammaton"],
       "section": "names"
     },
     {
@@ -41,7 +42,7 @@
       "section": "known"
     },
     {
-      "text": "The doctrine of the Trinity, one God in three persons, was set out by the councils of Nicaea in 325 and Constantinople in 381.",
+      "text": "The doctrine of the Trinity, one God in three persons, was firmly established by the councils of Nicaea in 325 and Constantinople in 381.",
       "certainty": "consensus",
       "sources": ["wikipedia-trinity"],
       "section": "trinity"
@@ -63,6 +64,7 @@
     "places": ["mount-sinai"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "god",
     "sections": {
@@ -70,8 +72,8 @@
         "The Bible is the story of one God and the people he chose. His own name in Hebrew is four letters, YHWH. Out of respect, Jews do not say it aloud, and most English Bibles print it as \"the LORD.\" The Bible says he made the world, freed Israel from Egypt, and speaks to people. It calls him holy, faithful and merciful. Christians believe he showed himself most fully in Jesus."
       ],
       "names": [
-        "God's personal name in the Hebrew Bible is YHWH, four Hebrew letters known as the Tetragrammaton. It may come from a verb meaning \"to be\" or \"to come to pass,\" though scholars do not agree.[^wikipedia-tetragrammaton] When Moses asks God's name at the burning bush, the answer is \"I AM THAT I AM\" (Exodus 3:14), which can also mean \"I will be what I will be.\"[^wikipedia-i-am-that-i-am] Scholars now almost all write it Yahweh,[^wikipedia-tetragrammaton] but the original sound was forgotten after Jerusalem was destroyed in AD 70.[^wikipedia-yahweh]",
-        "Jews who keep the old tradition do not say the name. In prayer they read Adonai, \"my Lord,\" in its place, and in ordinary speech they say HaShem, \"the Name.\"[^wikipedia-tetragrammaton] Most English Bibles follow the same custom and print \"the LORD\" in capital letters wherever the Hebrew has YHWH.[^wikipedia-names-of-god-in-judaism]",
+        "God's personal name in the Hebrew Bible is YHWH, four Hebrew letters known as the Tetragrammaton. It may come from a verb meaning \"to be\" or \"to come to pass,\" though scholars do not agree.[^wikipedia-tetragrammaton] When Moses asks God's name at the burning bush, the answer is \"I AM THAT I AM\" (Exodus 3:14), which can also mean \"I will be what I will be.\"[^wikipedia-i-am-that-i-am] Most scholars write it Yahweh,[^wikipedia-tetragrammaton] but the original sound was lost, perhaps after AD 70 or much earlier.[^wikipedia-yahweh][^rp3b-je-tetragrammaton]",
+        "Jews who keep the old tradition do not say the name. In prayer they read Adonai, \"my Lord,\" in its place, and in ordinary speech they say HaShem, \"the Name.\"[^wikipedia-tetragrammaton][^rp3b-easton-jehovah] Most English Bibles follow the same custom and print \"the LORD\" in capital letters wherever the Hebrew has YHWH.[^wikipedia-names-of-god-in-judaism]",
         "The Bible uses other names too. Elohim, the common Hebrew word for God, is plural in form but is used for the one God. El Shaddai, usually translated \"God Almighty,\" is the name God uses with Abraham (Genesis 17:1); its meaning is still debated, and some scholars link it to a word for mountain.[^wikipedia-el-shaddai] Tzevaot, \"of hosts,\" gives the title \"the LORD of hosts.\"[^wikipedia-names-of-god-in-judaism]"
       ],
       "described": [
@@ -102,7 +104,7 @@
       "names": [
         {
           "value": "6,828",
-          "label": "times YHWH appears in the Hebrew Bible",
+          "label": "times YHWH appears in one Hebrew Bible edition",
           "source": "wikipedia-names-of-god-in-judaism"
         }
       ],

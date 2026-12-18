@@ -12,12 +12,13 @@
   },
   "aliases": [],
   "placeholder": "king-young",
-  "summary": "A king of Judah who came to the throne at eight. When a book of the law was found in the temple, he read it to the people and led a sweeping reform.",
+  "summary": "Josiah became king of Judah at eight. When a law book was found in the temple, he read it aloud and led a reform.",
   "claims": [
     {
       "text": "Josiah became king at eight and reigned thirty-one years in Jerusalem.",
       "certainty": "scripture",
-      "refs": ["2Kgs 22:1-2"]
+      "refs": ["2Kgs 22:1-2"],
+      "sources": ["rp3b-easton-josiah"]
     },
     {
       "text": "During temple repairs the high priest Hilkiah found the Book of the Law.",
@@ -35,7 +36,7 @@
       "refs": ["2Kgs 23:29"]
     },
     {
-      "text": "He reigned from about 640 to 609 BC.",
+      "text": "He reigned from about 640 to 609 BC; some lists give 641 to 610.",
       "certainty": "consensus",
       "sources": ["wikipedia-josiah"]
     },
@@ -51,7 +52,7 @@
         },
         {
           "label": "A later account",
-          "text": "More recent scholarship often treats the story of the find as a later account of how the Deuteronomistic writings began.",
+          "text": "More recent scholarship often treats the story of the find as largely legendary, a later account of how the Deuteronomistic writings began.",
           "sources": ["wikipedia-josiah"]
         }
       ]
@@ -105,10 +106,11 @@
     "places": ["jerusalem", "jerusalem-temple", "kidron-valley"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Josiah became king of Judah when he was eight years old and reigned thirty-one years (2 Kings 22:1). In his eighteenth year the high priest found the Book of the Law in the temple. Josiah tore his clothes, read the book to all the people and led the biggest cleanup of idol worship in Judah's history. Kings says no king before or after turned to the LORD as he did (2 Kings 23:25). He died in 609 BC after going out to fight Pharaoh Neco at Megiddo.[^wikipedia-josiah]"
+        "Josiah became king of Judah when he was eight years old and reigned thirty-one years (2 Kings 22:1). In his eighteenth year the high priest found the Book of the Law in the temple. Josiah tore his clothes, read the book to all the people and led the biggest cleanup of idol worship in Judah's history. Kings says no king before or after turned to the LORD as he did (2 Kings 23:25). He died in 609 BC after going out to fight Pharaoh Neco at Megiddo.[^wikipedia-josiah][^rp3b-easton-josiah]"
       ],
       "when-where": [
         "Josiah ruled from Jerusalem from about 640 to 609 BC. Assyria, which had held Judah as its vassal for generations, was weakening, and Egypt and Babylon were rising. His death came a little over twenty years before Babylon took Jerusalem in 586 BC.[^wikipedia-josiah]"
@@ -118,11 +120,11 @@
         "Josiah had at least four sons: Johanan, Jehoiakim, Zedekiah and Shallum (1 Chronicles 3:15). Shallum is the king called Jehoahaz in Kings (Jeremiah 22:11; 2 Kings 23:30). Three of the sons took the throne after him, and the last of them, Zedekiah, was king when Jerusalem fell. The family line itself goes on in the genealogies (1 Chronicles 3:15-19; Matthew 1:11-12)."
       ],
       "role": [
-        "Josiah was the sixteenth king of Judah, counting from David's son Solomon's successors, and the last one the Bible calls fully faithful. He was also a reformer: the book of Kings gives more space to what he cleared out than to any other part of his reign.",
+        "Josiah was a king of Judah in the line of David, and Kings gives him its highest praise (2 Kings 23:25). He was also a reformer: Kings spends most of its account of him on what he cleared out of the temple and the land (2 Kings 23:4-20).",
         "A man of God from Judah had named him by name about three hundred years earlier, in a word against the altar at Bethel: “A son named Josiah will be born to the house of David” (1 Kings 13:2). Kings shows that word coming true (2 Kings 23:15-16)."
       ],
       "story": [
-        "Genesis-length stories of boyhood are not given. Chronicles says the young king chose his path early: “In the eighth year of his reign, while he was still young, Josiah began to seek the God of his father David, and in the twelfth year he began to cleanse Judah and Jerusalem of the high places, the Asherah poles, the carved idols, and the cast images” (2 Chronicles 34:3). That puts his first steps at about sixteen and the cleanup at about twenty.",
+        "The Bible gives no stories of his boyhood. Chronicles says the young king chose his path early: “In the eighth year of his reign, while he was still young, Josiah began to seek the God of his father David, and in the twelfth year he began to cleanse Judah and Jerusalem of the high places, the Asherah poles, the carved idols, and the cast images” (2 Chronicles 34:3). That puts his first steps at about sixteen and the cleanup at about twenty.",
         "In his eighteenth year Josiah sent Shaphan the scribe to pay for repairs on the temple. There the high priest said, “I have found the Book of the Law in the house of the LORD!” (2 Kings 22:8). When Shaphan read it to the king, “he tore his clothes” (2 Kings 22:11). He sent his officials to Huldah the prophetess, who lived in Jerusalem (2 Kings 22:14).",
         "She said disaster was coming on the city for its people's unfaithfulness. But to Josiah she said that because his heart was tender and he humbled himself, he would be gathered to his grave in peace and would not see the calamity (2 Kings 22:16-20).",
         "Josiah then gathered the people. “In their hearing he read all the words of the Book of the Covenant that had been found in the house of the LORD” (2 Kings 23:2). He stood by the pillar and “made a covenant before the LORD to follow the LORD and to keep His commandments, decrees, and statutes with all his heart and all his soul,” and all the people joined him (2 Kings 23:3).",
@@ -149,7 +151,7 @@
         "Later writers kept his memory as the model of a king who listened to the written word. The idea that the book found in his day shaped what became Deuteronomy runs through modern study of how the Old Testament took form.[^wikipedia-josiah]"
       ],
       "outside": [
-        "No Babylonian or Egyptian record is known that names Josiah. What outside records do show is the setting. In 609 BC the Egyptians marched to northern Syria to support the last Assyrian king against Babylon, which matches the reason Kings gives for Neco's march.[^wikipedia-necho-ii]",
+        "No contemporary Egyptian or Babylonian text names Josiah, and no inscription bearing his name has been found.[^wikipedia-josiah] What outside records do show is the setting. In 609 BC Necho led an Egyptian force to support the Assyrian remnant under Ashur-uballit II against Babylon, which matches the reason Kings gives for his march.[^wikipedia-necho-ii]",
         "How far the reform reached is argued. Some scholars see it as a sweeping change that fits the Bible's report. Others think it was smaller than Kings describes, or that the story was shaped later to explain Judah's fall.[^wikipedia-josiah]"
       ],
       "questions": [
@@ -186,7 +188,7 @@
       },
       "end": {
         "kind": "in-dispute",
-        "text": "How did Josiah die? Kings says Neco killed him at Megiddo; Chronicles says archers wounded him and he died in Jerusalem. Many readers take the two as the same event told with different detail.[^wikipedia-josiah]"
+        "text": "How did Josiah die? Kings says Neco killed him at Megiddo; Chronicles says archers wounded him and he died in Jerusalem. Many readers take the two as the same event told with different detail, while some scholars doubt the Chronicles version.[^wikipedia-josiah]"
       }
     }
   }

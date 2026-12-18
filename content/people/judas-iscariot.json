@@ -27,7 +27,7 @@
       "refs": ["Mark 14:43-46"]
     },
     {
-      "text": "Judas is named last in every list of the Twelve, each time with a note that he betrayed Jesus.",
+      "text": "Judas is named last in each Gospel list of the Twelve, each time with a note that he betrayed Jesus.",
       "certainty": "scripture",
       "refs": ["Matt 10:4", "Mark 3:19", "Luke 6:16"],
       "section": "role"
@@ -39,9 +39,10 @@
       "section": "role"
     },
     {
-      "text": "John calls Judas the son of Simon Iscariot.",
+      "text": "John calls Judas the son of Simon Iscariot. Easton's reads Iscariot as a man of Kerioth.",
       "certainty": "scripture",
       "refs": ["John 6:71", "John 13:26"],
+      "sources": ["rp3b-easton-judas"],
       "section": "family"
     },
     {
@@ -100,8 +101,8 @@
         },
         {
           "label": "Disappointment",
-          "text": "Some modern writers guess Judas hoped Jesus would lead a revolt against Rome, or thought he would escape arrest. The Gospels do not say this.",
-          "sources": ["wikipedia-judas-iscariot"]
+          "text": "Some modern writers guess Judas hoped Jesus would lead a revolt against Rome, or thought he would escape arrest. The Gospels do not say this, and Easton's says the motive cannot be confidently known.",
+          "sources": ["wikipedia-judas-iscariot", "rp3b-easton-judas"]
         }
       ]
     },
@@ -114,8 +115,8 @@
       "positions": [
         {
           "label": "The accounts fit together",
-          "text": "Since Augustine, some readers have combined them: Judas hanged himself, then fell, and the field bought with his money became a place of blood.",
-          "sources": ["wikipedia-judas-iscariot"]
+          "text": "Since Augustine, some readers have combined them: Judas hanged himself, then the rope gave way and he fell, and the field bought with his money became a place of blood.",
+          "sources": ["wikipedia-judas-iscariot", "rp3b-easton-judas"]
         },
         {
           "label": "Two separate traditions",
@@ -125,7 +126,7 @@
       ]
     },
     {
-      "text": "Most historians accept that Judas was a real follower of Jesus who handed him over.",
+      "text": "Most secular historians accept that Judas was a real follower of Jesus who handed him over, though not without challenge.",
       "certainty": "consensus",
       "sources": ["wikipedia-judas-iscariot"],
       "section": "outside"
@@ -137,7 +138,7 @@
       "section": "outside"
     },
     {
-      "text": "Giotto painted The Kiss of Judas in about 1305, and Dante's Inferno places Judas in the lowest circle of hell.",
+      "text": "Giotto painted The Kiss of Judas between 1304 and 1306, and Dante's Inferno places Judas in the ninth circle of hell.",
       "certainty": "consensus",
       "sources": ["wikipedia-judas-iscariot"],
       "section": "art"
@@ -171,14 +172,15 @@
     "places": ["gethsemane", "jerusalem", "bethany"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Judas Iscariot was one of the Twelve, the disciples Jesus chose to be with him. He handed Jesus over to the chief priests and pointed him out with a kiss in the garden of Gethsemane. Soon after, full of regret, he died, and his name became a byword for a traitor.[^wikipedia-judas-iscariot]"
+        "Judas Iscariot was one of the Twelve, the disciples Jesus chose to be with him. He handed Jesus over to the chief priests and pointed him out with a kiss in the garden of Gethsemane. Soon after, full of regret, he died, and his name became a byword for a traitor.[^wikipedia-judas-iscariot][^rp3b-easton-judas]"
       ],
       "when-where": [
-        "Judas lived in the first century AD and followed Jesus in Galilee and Judea. His betrayal took place in Jerusalem at Passover, the week Jesus was crucified, probably in the year 30 or 33.[^wikipedia-judas-iscariot]",
-        "The name Iscariot is most often read as “man of Kerioth,” a town in southern Judea. If that is right, Judas may have been the only one of the Twelve not from Galilee, but the meaning is not certain.[^wikipedia-judas-iscariot]"
+        "Judas lived in the first century AD and followed Jesus in Galilee and Judea. His betrayal took place in Jerusalem at Passover, the week Jesus was crucified, in the early AD 30s.[^wikipedia-judas-iscariot]",
+        "The name Iscariot is most often read as “man of Kerioth,” a town in southern Judea. If that is right, Judas came from Judea rather than Galilee, but the meaning is not certain.[^wikipedia-judas-iscariot][^rp3b-easton-judas]"
       ],
       "family": [
         "John calls him “Judas, the son of Simon Iscariot” (John 6:71). Nothing else is said of his family. Judas was the Greek form of Judah, one of the most common Jewish names of the time, which is why the Gospels add “Iscariot” to tell him apart from another apostle, “Judas son of James” (Luke 6:16).[^wikipedia-judas-iscariot]"
@@ -214,12 +216,12 @@
         "Before the Holy Spirit came at Pentecost, Peter said that Judas “was one of our number and shared in this ministry” (Acts 1:17). The believers prayed and cast lots, and Matthias took his place among the Twelve (Acts 1:23-26).[^wikipedia-matthias]"
       ],
       "outside": [
-        "No record outside the New Testament names Judas from his own time. Most historians still accept that he was a real disciple who handed Jesus over, partly because early Christians would hardly have invented a traitor among the Twelve.[^wikipedia-judas-iscariot]",
-        "The Gospel of Judas, a Coptic text found in Egypt in the 1970s and published in English in 2006, is read by some interpreters as showing Judas acting on Jesus's secret orders, though scholars disagree over whether it honors him or condemns him. It was probably copied in the 200s or 300s from a Greek work of the 100s. Scholars read it as a window on later beliefs, not as history about Judas himself.[^wikipedia-gospel-of-judas]"
+        "No record outside the New Testament names Judas from his own time. Most secular historians still accept that he was a real disciple who handed Jesus over. Bart Ehrman argues that early Christians were unlikely to invent a betrayal that reflects badly on Jesus's judgment.[^wikipedia-judas-iscariot]",
+        "The Gospel of Judas, a Coptic text found in Egypt in the 1970s and published in English in 2006, is read by some interpreters as showing Judas acting on Jesus's secret orders, though scholars such as April DeConick read him there as a deceptive figure. The papyrus was radiocarbon-dated to AD 220 to 340 and is a copy of a Greek work from before about 180. Scholars read it as a window on second-century belief, not as history about Judas himself.[^wikipedia-gospel-of-judas]"
       ],
       "art": [
-        "The kiss in the garden is one of the most painted scenes of the Passion. Giotto's The Kiss of Judas, from about 1305, and Caravaggio's The Taking of Christ, from about 1602, are among the best known.[^wikipedia-judas-iscariot]",
-        "In Dante's Inferno, Judas is in the lowest circle of hell. In everyday speech, “a Judas” means a traitor, and a “Judas kiss” is a show of friendship that hides betrayal.[^wikipedia-judas-iscariot]"
+        "The kiss in the garden is one of the most painted scenes of the Passion. Giotto's The Kiss of Judas, from about 1305 (dated 1304 to 1306), and Caravaggio's The Taking of Christ, from about 1602, are among the best known.[^wikipedia-judas-iscariot]",
+        "In Dante's Inferno, Judas is in the ninth and innermost circle of hell. In everyday speech, “a Judas” still means a traitor.[^wikipedia-judas-iscariot]"
       ],
       "questions": [
         "Judas was close to Jesus and still betrayed him. What does that say about the people we trust, and about ourselves?",
@@ -260,7 +262,7 @@
       },
       "outside": {
         "kind": "did-you-know",
-        "text": "A bishop named Irenaeus warned against a “Gospel of Judas” around the year 180. A copy of a text by that name turned up in Egypt in the 1970s.[^wikipedia-gospel-of-judas]"
+        "text": "The bishop Irenaeus called a “Gospel of Judas” fictitious around the year 180. A codex with a text by that name turned up in Egypt in the 1970s, though it is uncertain that it is the same work.[^wikipedia-gospel-of-judas]"
       }
     }
   }

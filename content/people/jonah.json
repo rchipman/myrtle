@@ -13,7 +13,7 @@
     "meaning": "dove"
   },
   "placeholder": "prophet",
-  "summary": "A prophet from Gath-hepher in Galilee who ran from God's call to Nineveh, spent three days in a great fish, and sulked when the city was spared.",
+  "summary": "A prophet from Gath-hepher who fled God's call to Nineveh, spent three days in a great fish, and sulked when the city was spared.",
   "claims": [
     {
       "text": "Jonah son of Amittai was a prophet from Gath-hepher in the days of King Jeroboam of Israel.",
@@ -77,12 +77,19 @@
           "sources": ["wikipedia-book-of-jonah", "wikipedia-jonah"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Jonah was the son of Amittai of Gath-hepher, whose name means dove, and that he prophesied very early in the reign of Jeroboam II, perhaps the oldest prophet whose writings survive.",
+      "certainty": "consensus",
+      "refs": ["2Kgs 14:25"],
+      "sources": ["rp3a-easton-jonah"]
     }
   ],
   "tags": {
     "people": ["jesus"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -116,7 +123,7 @@
       ],
       "end": [
         "The book does not say how Jonah's life ended. It stops with God speaking: “So should I not care about the great city of Nineveh, which has more than 120,000 people who cannot tell their right hand from their left, and many cattle as well?” (Jonah 4:11). Jonah does not answer. The question is for the reader.",
-        "Later tradition names a tomb of Jonah at Nineveh, in the hill known as Nabi Yunus, though the Bible does not say he was buried there.[^wikipedia-jonah]"
+        "Later tradition names a tomb of Jonah at Nineveh, in the hill known as Nabi Yunus, though the Bible does not say he was buried there. Other places also claim his tomb, and scholars are divided on whether the Nineveh one is his.[^wikipedia-jonah]"
       ],
       "later": [
         "Jesus spoke of Jonah twice. When asked for a sign, he said, “none will be given it except the sign of the prophet Jonah. For as Jonah was three days and three nights in the belly of the great fish, so the Son of Man will be three days and three nights in the heart of the earth” (Matthew 12:39-40).",
@@ -157,7 +164,7 @@
     "callouts": {
       "story": {
         "kind": "did-you-know",
-        "text": "The book says “a great fish,” not a whale. The Hebrew uses the word for any big fish, and Jesus calls it “the great fish” in the Gospel of Matthew too (Matthew 12:40).[^wikipedia-book-of-jonah]"
+        "text": "The book says “a great fish,” not a whale. The Hebrew, dag gadol, names no species. In Matthew 12:40 the Greek word is kētos, a large sea creature, which older English Bibles rendered “whale.”[^wikipedia-jonah]"
       },
       "outside": {
         "kind": "in-dispute",

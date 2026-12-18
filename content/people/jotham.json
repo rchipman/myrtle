@@ -13,7 +13,7 @@
   "aliases": [],
   "placeholder": "king-young",
   "standInTake": "placeholder-king-young-b",
-  "summary": "King of Judah after his father Uzziah, whom he served as regent while Uzziah was sick. Isaiah, Hosea and Micah all date their work to his reign.",
+  "summary": "King of Judah after Uzziah, whom he served as regent during Uzziah's illness. Isaiah, Hosea and Micah all date their work to his reign.",
   "claims": [
     {
       "text": "Jotham son of Uzziah became king at twenty-five and reigned sixteen years in Jerusalem.",
@@ -23,7 +23,8 @@
     {
       "text": "While Uzziah had a skin disease, his son Jotham governed the people of the land.",
       "certainty": "scripture",
-      "refs": ["2Kgs 15:5"]
+      "refs": ["2Kgs 15:5"],
+      "sources": ["rp3b-easton-jotham"]
     },
     {
       "text": "He rebuilt the Upper Gate of the house of the LORD.",
@@ -36,14 +37,14 @@
       "refs": ["Hos 1:1"]
     },
     {
-      "text": "Jotham was the eleventh king of Judah. William F. Albright dated his reign to about 742 to 735 BC.",
+      "text": "Jotham is counted as the eleventh king of Judah. Dates for his reign differ: William F. Albright put it at about 742 to 735 BC, and Easton's at about 759 to 743 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jotham-of-judah"]
+      "sources": ["wikipedia-jotham-of-judah", "rp3b-easton-jotham"]
     },
     {
       "text": "Jotham is listed in the genealogy of Jesus in Matthew's Gospel.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-jotham-of-judah"]
+      "certainty": "scripture",
+      "refs": ["Matt 1:9"]
     }
   ],
   "tags": {
@@ -58,5 +59,6 @@
     "people": ["uzziah", "ahaz", "hosea"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

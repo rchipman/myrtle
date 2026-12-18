@@ -30,14 +30,15 @@
       "refs": ["2Kgs 21:16"]
     },
     {
-      "text": "Assyrian records list Manasseh of Judah among the kings who paid tribute to Esarhaddon and Ashurbanipal.",
+      "text": "Assyrian records list Manasseh of Judah among twenty-two kings who supplied materials for Esarhaddon's building projects, and among vassals who helped Ashurbanipal's campaign against Egypt.",
       "certainty": "consensus",
       "sources": ["wikipedia-manasseh-of-judah"]
     },
     {
       "text": "Chronicles adds that he was taken in chains to Babylon, humbled himself and was restored to his throne.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-manasseh-of-judah"]
+      "certainty": "scripture",
+      "refs": ["2Chr 33:11-13"],
+      "sources": ["rp3b-easton-manasseh"]
     },
     {
       "text": "Manasseh was the son of Hezekiah, and his mother was Hephzibah. His son Amon reigned after him.",
@@ -82,25 +83,25 @@
       "section": "end"
     },
     {
-      "text": "A short prayer called the Prayer of Manasseh is included in some Bibles as a later text. It is not part of the Hebrew Bible and was not written by the king.",
+      "text": "A short penitential prayer called the Prayer of Manasseh is attributed to him and included in some Christian Bibles. Jews, Catholics and Protestants all treat it as apocryphal, not part of the Hebrew Bible.",
       "certainty": "consensus",
       "sources": ["wikipedia-manasseh-of-judah"],
       "section": "later"
     },
     {
-      "text": "Chronicles tells of Manasseh's capture and turning back to God, but Kings does not mention it, and historians differ over what lies behind the account.",
+      "text": "Chronicles tells of Manasseh's capture and turning back to God, but Kings does not mention it, so readers differ over what lies behind the account.",
       "certainty": "debated",
       "sources": ["wikipedia-manasseh-of-judah"],
       "section": "end",
       "positions": [
         {
           "label": "A real event, kept only in Chronicles",
-          "text": "Manasseh's name appears in Assyrian lists of kings who paid tribute, and Assyria ruled over Judah in his day, so some historians accept that he was taken to Babylon and later released.",
+          "text": "Manasseh's name appears in Assyrian lists of vassal kings, and Assyria ruled over Judah in his day, so some readers accept that he was taken to Babylon, perhaps for suspected disloyalty, and later released.",
           "sources": ["wikipedia-manasseh-of-judah"]
         },
         {
           "label": "The Chronicler's lesson",
-          "text": "Others read the story as the Chronicler's way of showing that a king who turns back is restored, since Kings gives no sign of it, and note that the Assyrian texts do not record a capture.",
+          "text": "Others read the story as the Chronicler's way of showing that a king who turns back is restored, since Kings gives no sign of it.",
           "sources": ["wikipedia-manasseh-of-judah"]
         }
       ]
@@ -112,10 +113,11 @@
     "places": ["jerusalem"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Manasseh was a king of Judah, the son of Hezekiah, and he reigned for fifty-five years, longer than any other king of Judah (2 Kings 21:1). Kings remembers him for one thing above all: he undid his father's reforms and filled Jerusalem with idols and innocent blood. Writers after him held his reign up as the reason Judah fell.[^wikipedia-manasseh-of-judah]"
+        "Manasseh was a king of Judah, the son of Hezekiah, and he reigned for fifty-five years, longer than any other king of Judah (2 Kings 21:1).[^rp3b-easton-manasseh] Kings remembers him for one thing above all: he undid his father's reforms and filled Jerusalem with idols and innocent blood. Writers after him held his reign up as the reason Judah fell.[^wikipedia-manasseh-of-judah]"
       ],
       "when-where": [
         "Manasseh ruled from Jerusalem in the 600s BC, in the long years when Assyria was the great power over Judah. The exact dates differ from one list of kings to another.[^wikipedia-manasseh-of-judah]",
@@ -137,7 +139,7 @@
       ],
       "words": [
         "The Bible quotes no speech of Manasseh himself. Chronicles says his prayer and how God received it were written down in the Records of the Seers (2 Chronicles 33:18-19), but that book has not survived.",
-        "A short Prayer of Manasseh is included in some Bibles. It comes from long after his time, and scholars do not think he wrote it.[^wikipedia-manasseh-of-judah]"
+        "A short Prayer of Manasseh is attributed to him and included in some Christian Bibles, but it is not part of the Hebrew Bible.[^wikipedia-manasseh-of-judah] Chronicles itself says his prayer was written in the Records of the Seers."
       ],
       "character": [
         "Kings paints Manasseh as the worst king Judah had, worse than the nations God had driven out. Its judgment is not just on his own acts but on the people he led: “the people did not listen and Manasseh led them astray, so that they did greater evil than the nations” (2 Kings 21:9).",
@@ -153,10 +155,10 @@
         "Jeremiah names him too: Judah would be “a horror to all the kingdoms of the earth because of what Manasseh son of Hezekiah king of Judah did in Jerusalem” (Jeremiah 15:4)."
       ],
       "outside": [
-        "Assyrian records name a king of Judah called Manasseh. He appears among the kings who sent building materials for the palace of Esarhaddon, and later among those who served Ashurbanipal.[^wikipedia-manasseh-of-judah] That fits Kings's picture of Judah as a small kingdom under Assyria, though the records say nothing of a capture in Babylon."
+        "Assyrian records name a king of Judah called Manasseh. He appears among twenty-two kings required to provide materials for Esarhaddon's building projects, and later among vassals who helped Ashurbanipal's campaign against Egypt.[^wikipedia-manasseh-of-judah] That fits Kings's picture of Judah as a small kingdom under Assyria. The sources used here cite no Assyrian record of a capture in Babylon."
       ],
       "art": [
-        "Manasseh is rarely painted. He is best known in the Western church through the Prayer of Manasseh, a short penitent prayer set in some Bibles and sung in some church services.[^wikipedia-manasseh-of-judah]"
+        "In the Western church Manasseh is best known through the Prayer of Manasseh, a short penitential prayer attributed to him and set in some Christian Bibles.[^wikipedia-manasseh-of-judah]"
       ],
       "questions": [
         "Kings and Chronicles tell Manasseh's life in very different ways. What does each book want its readers to learn from him?",
@@ -192,7 +194,7 @@
       },
       "end": {
         "kind": "in-dispute",
-        "text": "Was Manasseh really taken to Babylon and brought back? Only Chronicles says so, and the Assyrian records do not mention it.[^wikipedia-manasseh-of-judah]"
+        "text": "Was Manasseh really taken to Babylon and brought back? Only Chronicles tells of it, and Kings is silent. Easton's dates a capture to about 681 BC under Esarhaddon, Wikipedia to 677 BC.[^wikipedia-manasseh-of-judah][^rp3b-easton-manasseh]"
       }
     }
   }

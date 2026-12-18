@@ -17,17 +17,20 @@
     {
       "text": "Joshua son of Jehozadak was high priest in the second year of Darius.",
       "certainty": "scripture",
-      "refs": ["Hag 1:1"]
+      "refs": ["Hag 1:1"],
+      "sources": ["rp3a-easton-jeshua"]
     },
     {
       "text": "Jeshua son of Jozadak and Zerubbabel began building the altar of the God of Israel.",
       "certainty": "scripture",
-      "refs": ["Ezra 3:2"]
+      "refs": ["Ezra 3:2"],
+      "sources": ["rp3a-easton-jeshua"]
     },
     {
       "text": "In a vision Joshua stood before the angel of the LORD with Satan accusing him; his filthy garments were removed and a clean turban put on his head.",
       "certainty": "scripture",
-      "refs": ["Zech 3:1-5"]
+      "refs": ["Zech 3:1-5"],
+      "sources": ["rp3a-cambridge-zechariah-3"]
     },
     {
       "text": "Zechariah was told to set a crown on Joshua's head.",
@@ -40,5 +43,6 @@
     "people": ["zerubbabel", "zechariah-the-prophet", "haggai"],
     "places": ["jerusalem", "jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -82,6 +82,12 @@
       "certainty": "scripture",
       "refs": ["2Sam 21:7"],
       "section": "later"
+    },
+    {
+      "text": "Easton's old dictionary says Jonathan was about thirty when first named and skilled with bow and sling, that he died at Gilboa with his father and two brothers, and that his bones were later moved with Saul's from Jabesh-gilead to Zelah.",
+      "certainty": "consensus",
+      "refs": ["1Sam 13:2", "1Sam 31:2", "2Sam 21:12-14"],
+      "sources": ["rp3a-easton-jonathan"]
     }
   ],
   "tags": {
@@ -89,10 +95,11 @@
     "people": ["saul", "david", "mephibosheth"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
-        "Jonathan was the eldest son of King Saul, and he gave up a throne he might have inherited for the sake of a friend. He was a soldier who beat Philistines with a handful of men and a trusted armor-bearer. He is best known for his friendship with David, whom he loved “as himself” (1 Samuel 18:1), and for the covenant that kept David's family kind to his own."
+        "Jonathan was the eldest son of King Saul, and he stood by a friend he knew would be king. He was a soldier who beat Philistines with a handful of men and a trusted armor-bearer. He is best known for his friendship with David, whom he loved “as himself” (1 Samuel 18:1), and for the covenant that kept David's family kind to his own."
       ],
       "when-where": [
         "Jonathan lived in the time of Saul, the first king of Israel, in the hill country of Benjamin north of Jerusalem. He commanded part of his father's army from Gibeah of Benjamin, where Saul had his base (1 Samuel 13:2).",
@@ -103,12 +110,12 @@
         "Second Samuel tells how he became lame. He was five years old when news of the battle reached the family, and “his nurse picked him up and fled, but as she was hurrying to escape, he fell and became lame” (2 Samuel 4:4)."
       ],
       "role": [
-        "Jonathan was a commander and the prince. When Saul sent most of his men home, a thousand remained “with Jonathan in Gibeah of Benjamin” (1 Samuel 13:2). He was also the heir by birth, a fact he himself seems to have understood when he told David that David would be king (1 Samuel 23:17)."
+        "Jonathan was a commander and the prince. When Saul sent most of his men home, a thousand remained “with Jonathan in Gibeah of Benjamin” (1 Samuel 13:2). As Saul's eldest son he would have been the natural heir, as Saul's own words suggest (1 Samuel 20:31), yet he told David that David would be king (1 Samuel 23:17)."
       ],
       "story": [
         "Jonathan first appears as a fighter. One day he said to the young man carrying his armor, “Come, let us cross over to the Philistine outpost on the other side,” and did not tell his father (1 Samuel 14:1). He went on, “Perhaps the LORD will work on our behalf. Nothing can hinder the LORD from saving, whether by many or by few” (1 Samuel 14:6). His attack began a general rout.",
         "When Saul swore an oath that no one should eat that day, Jonathan had not heard it and tasted a little honey. Saul said he must die. The people said, “Must Jonathan die—he who accomplished such a great deliverance for Israel? Never!” and “the people rescued Jonathan” (1 Samuel 14:43-45).",
-        "After David killed Goliath, “the souls of Jonathan and David were knit together, and Jonathan loved him as himself” (1 Samuel 18:1). He made a covenant with David and gave him his robe, tunic, sword, bow and belt (1 Samuel 18:3-4). Those were the signs of a prince, given away to a shepherd.",
+        "After David killed Goliath, “the souls of Jonathan and David were knit together, and Jonathan loved him as himself” (1 Samuel 18:1). He made a covenant with David and gave him his robe, tunic, sword, bow and belt (1 Samuel 18:3-4). He gave them to a shepherd who was not yet a king.",
         "When Saul set out to kill David, Jonathan warned him and spoke up for him to Saul (1 Samuel 19:1-4). Later Jonathan arranged a signal with David, with arrows, to learn whether it was safe to come to the table. Saul was furious, called him a son of “a perverse and rebellious woman,” and “hurled his spear at Jonathan to kill him” (1 Samuel 20:30-33).",
         "Jonathan and David parted in the open country outside the city. Jonathan said, “Go in peace, for the two of us have sworn in the name of the LORD, saying, ‘May the LORD be a witness between you and me, and between your descendants and mine forever’” (1 Samuel 20:42). They met one last time in Horesh, where Jonathan “strengthened his hand in God” and they made a covenant before the LORD (1 Samuel 23:16-18)."
       ],
@@ -122,7 +129,8 @@
       ],
       "end": [
         "Jonathan died in the battle at Mount Gilboa. “The Philistines hotly pursued Saul and his sons, and they killed Saul's sons Jonathan, Abinadab, and Malchishua” (1 Samuel 31:2). The next day they “found Saul and his three sons fallen on Mount Gilboa” (1 Samuel 31:8).",
-        "David wept for him and wrote a lament: “Saul and Jonathan, beloved and delightful in life, were not divided in death. They were swifter than eagles; they were stronger than lions” (2 Samuel 1:23)."
+        "David wept for him and wrote a lament: “Saul and Jonathan, beloved and delightful in life, were not divided in death. They were swifter than eagles; they were stronger than lions” (2 Samuel 1:23).",
+        "Easton's old dictionary adds that his body was first buried at Jabesh-gilead, and that David later moved his bones and Saul's to Zelah in Benjamin (2 Samuel 21:12-14).[^rp3a-easton-jonathan]"
       ],
       "later": [
         "Jonathan's covenant outlived him. David asked, “Is there anyone left from the house of Saul to whom I can show kindness for the sake of Jonathan?” (2 Samuel 9:1). He found Mephibosheth, and gave him a place at his own table. Later “the king spared Mephibosheth son of Jonathan, the son of Saul, because of the oath before the LORD between David and Jonathan” (2 Samuel 21:7).",
@@ -143,7 +151,7 @@
     "callouts": {
       "story": {
         "kind": "did-you-know",
-        "text": "Jonathan's name means “the LORD has given.” He gave David his robe, tunic, sword, bow and belt (1 Samuel 18:4), the things that marked him as a prince.[^wikipedia-jonathan-son-of-saul]"
+        "text": "Jonathan's name means “the LORD has given.” He gave David his robe, tunic, sword, bow and belt (1 Samuel 18:4), his own robe and weapons.[^wikipedia-jonathan-son-of-saul]"
       }
     }
   }

@@ -12,12 +12,19 @@
   },
   "aliases": [],
   "placeholder": "soldier",
-  "summary": "Son of Kareah, an army officer who warned Gedaliah of a plot, rescued the captives from Ishmael, and then led the survivors to Egypt against Jeremiah's word.",
+  "summary": "Son of Kareah, an army officer who warned Gedaliah of a plot, rescued the captives from Ishmael, then led the survivors to Egypt against Jeremiah's word.",
   "claims": [
     {
       "text": "Johanan son of Kareah warned Gedaliah that Ishmael son of Nethaniah had been sent to kill him.",
       "certainty": "scripture",
-      "refs": ["Jer 40:13-14"]
+      "refs": ["Jer 40:13-14"],
+      "sources": ["rp3a-easton-johanan", "rp3a-cambridge-jeremiah-40"]
+    },
+    {
+      "text": "Johanan offered to kill Ishmael in secret, but Gedaliah would not believe the warning.",
+      "certainty": "scripture",
+      "refs": ["Jer 40:15-16"],
+      "sources": ["rp3a-cambridge-jeremiah-40"]
     },
     {
       "text": "Johanan and the commanders went after Ishmael when they heard of his crimes.",
@@ -32,7 +39,8 @@
     {
       "text": "Johanan took the remnant of Judah, with Jeremiah and Baruch, into Egypt.",
       "certainty": "scripture",
-      "refs": ["Jer 43:5-7"]
+      "refs": ["Jer 43:5-7"],
+      "sources": ["rp3a-easton-johanan"]
     }
   ],
   "tags": {
@@ -40,5 +48,6 @@
     "people": ["gedaliah", "jeremiah", "baruch"],
     "places": ["mizpah", "egypt", "tahpanhes"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

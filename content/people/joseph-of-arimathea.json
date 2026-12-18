@@ -25,13 +25,15 @@
       "text": "John says he was a disciple, but secretly, for fear of the Jewish leaders.",
       "certainty": "scripture",
       "refs": ["John 19:38"],
-      "section": "character"
+      "section": "character",
+      "sources": ["cambridge-john-19"]
     },
     {
       "text": "Matthew says he was rich and laid Jesus in his own new tomb cut in the rock.",
       "certainty": "scripture",
       "refs": ["Matt 27:57-60"],
-      "section": "story"
+      "section": "story",
+      "sources": ["rp3a-easton-joseph"]
     },
     {
       "text": "Luke calls him a good and righteous man who had not agreed with the council's decision and action against Jesus.",
@@ -49,7 +51,8 @@
       "text": "Nicodemus brought about seventy-five pounds of myrrh and aloes, and the two men wrapped the body in linen with the spices and laid it in a new tomb in a nearby garden.",
       "certainty": "scripture",
       "refs": ["John 19:39-42"],
-      "section": "allies-rivals"
+      "section": "allies-rivals",
+      "sources": ["cambridge-john-19"]
     },
     {
       "text": "Where was Arimathea?",
@@ -112,6 +115,7 @@
     "places": ["jerusalem", "golgotha"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -133,7 +137,7 @@
       "story": [
         "Jesus died in the afternoon, at about the ninth hour, on the day before the Sabbath (Mark 15:34-37, 42). The Law said a hanged man's body must not be left “on the tree overnight” (Deuteronomy 21:23), and the leaders wanted no bodies on the crosses during the Sabbath (John 19:31). That evening Joseph “boldly went to Pilate to ask for the body of Jesus” (Mark 15:43).",
         "Pilate was surprised that Jesus had died so soon. He called the centurion, and once he had confirmed it, “he granted the body to Joseph” (Mark 15:44-45).",
-        "Joseph bought a linen cloth and took the body down (Mark 15:46). Nicodemus came with about seventy-five pounds of myrrh and aloes, and together they wrapped the body “according to the Jewish burial custom” (John 19:39-40).",
+        "Joseph bought a linen cloth and took the body down (Mark 15:46). Nicodemus came with about seventy-five pounds of myrrh and aloes, and together they wrapped the body “according to the Jewish burial custom” (John 19:39-40). The Greek gives a hundred Roman pounds, which comes to about seventy-five of ours.[^cambridge-john-19]",
         "They laid it in a tomb “where no one had yet been laid” (Luke 23:53). Matthew says it was Joseph's own, cut into the rock, and that he “rolled a great stone across the entrance” and went away (Matthew 27:60).",
         "Women from Galilee watched. Mary Magdalene and another woman sat facing the tomb, and the women saw “how His body was placed” before going home to prepare spices (Matthew 27:61; Luke 23:55-56). The same tomb is the one they found empty on the first day of the week (Mark 16:1-6)."
       ],

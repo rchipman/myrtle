@@ -13,7 +13,7 @@
   "aliases": ["Joseph, husband of Mary", "Saint Joseph"],
   "placeholder": "man-first-century",
   "standInTake": "placeholder-man-first-century-d",
-  "summary": "Mary’s husband, of the house of David, who took her as his wife after a dream and brought up Jesus. Matthew tells the story largely through his eyes.",
+  "summary": "Mary’s husband, of David’s house, who took her as his wife after a dream and raised Jesus. Matthew tells the story largely through his eyes.",
   "claims": [
     {
       "text": "Matthew calls Joseph a righteous man who planned to divorce Mary quietly, until an angel spoke to him in a dream.",
@@ -98,7 +98,7 @@
         },
         {
           "label": "Joseph's earlier children",
-          "text": "Epiphanius and Eusebius saw them as Joseph's children by an earlier wife, still the Eastern Orthodox position; that tradition names her Salome.",
+          "text": "The Protoevangelium of James, Origen and Epiphanius saw them as Joseph's children by an earlier wife, still the Eastern Orthodox position; that tradition names her Salome.",
           "sources": [
             "wikipedia-saint-joseph",
             "wikipedia-mary-mother-of-jesus"
@@ -181,6 +181,12 @@
       "certainty": "consensus",
       "sources": ["wikipedia-saint-joseph"],
       "section": "art"
+    },
+    {
+      "text": "Easton's old dictionary calls Joseph a just man and a carpenter of Nazareth, last named when Jesus was twelve, and infers that he died before the ministry because only Mary is at Cana and his name is absent at the cross.",
+      "certainty": "consensus",
+      "refs": ["Matt 1:19", "Luke 2:41-51", "John 2:1"],
+      "sources": ["rp3a-easton-joseph"]
     }
   ],
   "tags": {
@@ -208,6 +214,7 @@
     "places": ["nazareth", "bethlehem", "egypt", "jerusalem", "galilee"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [

@@ -13,7 +13,7 @@
   },
   "aliases": [],
   "placeholder": "boy",
-  "summary": "Isaiah's second son, given the longest name in the Bible as a sign. It means quick to the plunder: Assyria would soon carry off Damascus and Samaria.",
+  "summary": "Isaiah's son, whose sign-name is often counted the longest in the Bible. It means quick to the plunder: Assyria would soon take Damascus and Samaria.",
   "claims": [
     {
       "text": "God told Isaiah to name his son Maher-shalal-hash-baz.",
@@ -26,9 +26,12 @@
       "refs": ["Isa 8:4"]
     },
     {
-      "text": "The name means roughly quickly to the plunder, pointing to Assyria's plunder of Samaria and Damascus under Tiglath-Pileser III.",
+      "text": "The name means roughly quickly to the plunder, pointing to Assyria's plunder of Samaria and Damascus under Tiglath-Pileser III, about 734 to 732 BC. Easton's reads it as a sign of a sudden Assyrian attack on Damascus.",
       "certainty": "consensus",
-      "sources": ["wikipedia-maher-shalal-hash-baz"]
+      "sources": [
+        "wikipedia-maher-shalal-hash-baz",
+        "rp3b-easton-maher-shalal-hash-baz"
+      ]
     }
   ],
   "tags": {
@@ -36,5 +39,6 @@
     "people": ["isaiah"],
     "places": ["damascus", "samaria", "assyria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
