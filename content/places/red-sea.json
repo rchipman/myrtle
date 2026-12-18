@@ -13,17 +13,19 @@
     "meaning": "sea of reeds"
   },
   "placeholder": "place-water",
-  "summary": "The sea Israel crossed on dry ground as it left Egypt. Its Hebrew name, Yam Suph, can mean sea of reeds.",
+  "summary": "The sea Israel crossed on dry ground as it left Egypt. Its Hebrew name, Yam Suph, can mean sea of reeds. Where the crossing happened is still argued.",
   "claims": [
     {
       "text": "Israel crossed the sea on dry ground, and the waters covered Pharaoh's army.",
       "certainty": "scripture",
-      "refs": ["Exod 14:21-28"]
+      "refs": ["Exod 14:21-28"],
+      "section": "events"
     },
     {
       "text": "Where Israel crossed is unknown. Proposals range from lakes and marshes near the Nile Delta to the Gulf of Aqaba.",
       "certainty": "debated",
-      "sources": ["wikipedia-crossing-the-red-sea"],
+      "sources": ["wikipedia-crossing-the-red-sea", "wikipedia-yam-suph"],
+      "section": "route",
       "positions": [
         {
           "label": "Gulf of Suez",
@@ -36,12 +38,124 @@
           "sources": ["wikipedia-crossing-the-red-sea"]
         }
       ]
+    },
+    {
+      "text": "God led Israel out of Egypt by the way of the wilderness toward the Red Sea, not by the shorter road through Philistine land.",
+      "certainty": "scripture",
+      "refs": ["Exod 13:17-18"],
+      "section": "route"
+    },
+    {
+      "text": "Moses and Israel sang of Pharaoh's army drowned in the Red Sea, and Miriam led the women in answer.",
+      "certainty": "scripture",
+      "refs": ["Exod 15:1-21"],
+      "section": "events"
+    },
+    {
+      "text": "Solomon built a fleet at Ezion-geber, near Eloth in Edom, on the shore of the Red Sea.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 9:26"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "In 1 Kings 9:26 the Yam Suph lies by Ezion-geber and Eloth, which points to the Gulf of Aqaba.",
+      "certainty": "consensus",
+      "refs": ["1Kgs 9:26"],
+      "sources": ["wikipedia-yam-suph"],
+      "section": "facts"
+    },
+    {
+      "text": "The Red Sea is about 2,250 km long and up to 355 km wide, with a greatest depth of about 2,730 m.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-red-sea"],
+      "section": "facts"
+    },
+    {
+      "text": "The Greek Septuagint usually renders Yam Suph as “red sea,” which English Bibles followed.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-yam-suph", "wikipedia-red-sea"],
+      "section": "facts"
+    },
+    {
+      "text": "What does Yam Suph mean?",
+      "certainty": "debated",
+      "sources": ["wikipedia-yam-suph"],
+      "section": "facts",
+      "positions": [
+        {
+          "label": "Sea of reeds",
+          "text": "Suph means reeds, as Rashi noted. James Hoffmeier links the name to the Egyptian pa-tjufy, lakes of the eastern Nile Delta.",
+          "sources": ["wikipedia-yam-suph"]
+        },
+        {
+          "label": "Red Sea, or sea at the end",
+          "text": "The Septuagint and long tradition read the Red Sea. Read with other vowels, sof means end, giving a sea at the end of the land.",
+          "sources": ["wikipedia-yam-suph"]
+        }
+      ]
+    },
+    {
+      "text": "Psalms, Nehemiah, Stephen and Hebrews all look back to the crossing of the Red Sea.",
+      "certainty": "scripture",
+      "refs": [
+        "Ps 106:7-9",
+        "Ps 136:13-15",
+        "Neh 9:9-11",
+        "Acts 7:36",
+        "Heb 11:29"
+      ],
+      "section": "meaning"
+    },
+    {
+      "text": "How did the sea part?",
+      "certainty": "debated",
+      "refs": ["Exod 14:21"],
+      "sources": ["wikipedia-crossing-the-red-sea"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "As told",
+          "text": "Exodus tells it as the LORD's act, driving the sea back all night with a strong east wind so Israel crossed on dry ground.",
+          "sources": ["wikipedia-crossing-the-red-sea"]
+        },
+        {
+          "label": "Natural or doubted",
+          "text": "Some researchers propose a wind setdown, a volcanic eruption or a mirage; others doubt the event, since no clear archaeological evidence for it has been found.",
+          "sources": ["wikipedia-crossing-the-red-sea"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Exod 13:17-15:21"],
-    "people": ["moses", "miriam"],
-    "places": ["egypt"],
+    "passages": [
+      "Exod 10:19",
+      "Exod 13:17-15:22",
+      "Exod 23:31",
+      "Num 14:25",
+      "Num 21:4",
+      "Num 33:10-11",
+      "Deut 11:4",
+      "Josh 2:10",
+      "Josh 4:23",
+      "1Kgs 9:26",
+      "Neh 9:9-11",
+      "Ps 106:7-9",
+      "Ps 136:13-15",
+      "Acts 7:36",
+      "1Cor 10:1-2",
+      "Heb 11:29"
+    ],
+    "people": ["moses", "miriam", "aaron", "rahab", "solomon", "stephen"],
+    "places": [
+      "egypt",
+      "pi-hahiroth",
+      "etham",
+      "elim",
+      "marah",
+      "edom",
+      "ezion-geber",
+      "mount-sinai"
+    ],
     "themes": ["redemption"]
   },
   "location": {
@@ -50,5 +164,97 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding", "wikipedia-crossing-the-red-sea"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "The Red Sea is the long, narrow sea between Africa and Arabia, which splits at its north end into the Gulfs of Suez and Aqaba.[^wikipedia-red-sea] In the Bible it is the sea Israel crossed on dry ground as it left Egypt (Exodus 14:21-22). Its Hebrew name, Yam Suph, can mean sea of reeds, and where Israel crossed is still argued.[^wikipedia-yam-suph][^wikipedia-crossing-the-red-sea]"
+      ],
+      "today": [
+        "The Red Sea is bordered by Egypt, Sudan, Eritrea, Djibouti, Yemen, Saudi Arabia, Jordan and Israel. Since November 1869 the Suez Canal has joined it to the Mediterranean.[^wikipedia-red-sea]",
+        "About 2,000 km of coral reef lines its coasts, with more than 200 kinds of coral.[^wikipedia-red-sea]"
+      ],
+      "facts": [
+        "The sea is about 2,250 km (1,400 mi) long and up to 355 km (221 mi) wide. It averages 490 m deep and reaches about 2,730 m in the Suakin Trough. Its water averages about 40 parts per thousand of salt.[^wikipedia-red-sea]",
+        "The Hebrew Yam Suph means sea of reeds, or with other vowels sea at the end. The Greek Septuagint usually translated it “red sea,” and English followed.[^wikipedia-yam-suph] Why the sea is red is unknown: perhaps from seasonal red blooms in the water, perhaps because red stood for the south.[^wikipedia-red-sea]"
+      ],
+      "landscape": [
+        "At its north end the sea splits in two around the Sinai Peninsula. The Gulf of Suez runs up toward Egypt, and the Gulf of Aqaba toward Edom and Arabia.[^wikipedia-red-sea] North of Suez, a chain of shallow lakes and marshes once ran to the Mediterranean. Among them were the Ballah Lakes and Lake Timsah, which is now part of the canal.[^wikipedia-yam-suph]"
+      ],
+      "part-in-life": [
+        "For Israel the sea was a far border: “I will establish your borders from the Red Sea to the Sea of the Philistines” (Exodus 23:31).",
+        "It was also a road to trade. “King Solomon also assembled a fleet of ships at Ezion-geber, which is near Eloth in Edom, on the shore of the Red Sea” (1 Kings 9:26)."
+      ],
+      "events": [
+        "With Pharaoh's chariots behind them, Moses told the people, “The LORD will fight for you; you need only to be still” (Exodus 14:14). Moses stretched out his hand, and “all that night the LORD drove back the sea with a strong east wind that turned it into dry land” (Exodus 14:21). Israel went through “with walls of water on their right and on their left” (Exodus 14:22).",
+        "At daybreak the sea returned and covered “the entire army of Pharaoh that had chased the Israelites into the sea. Not one of them survived” (Exodus 14:28).",
+        "Then Moses and Israel sang, “The horse and rider He has thrown into the sea” (Exodus 15:1). Miriam took a tambourine, and all the women followed her with tambourines and dancing (Exodus 15:20-21)."
+      ],
+      "meaning": [
+        "The crossing became Israel's great memory of rescue. Rahab had heard “how the LORD dried up the waters of the Red Sea before you” (Joshua 2:10), and Joshua set the crossing of the Jordan beside it (Joshua 4:23). The psalms sing it: “He divided the Red Sea in two” (Psalm 136:13).",
+        "Isaiah calls it a road “for the redeemed to cross over” (Isaiah 51:10). In the New Testament Stephen and Hebrews recall it (Acts 7:36; Hebrews 11:29), and Paul says Israel was “baptized into Moses in the cloud and in the sea” (1 Corinthians 10:2)."
+      ],
+      "people": [
+        "Moses, who stretched out his hand over the sea, and Miriam, who led the women's song (Exodus 14:21; 15:20). Pharaoh and his army, drowned in it (Exodus 15:4).",
+        "Rahab, who had heard of it in Jericho (Joshua 2:10), and Solomon, whose fleet sailed from its shore (1 Kings 9:26)."
+      ],
+      "route": [
+        "God did not take Israel by the short road through Philistine land but “led the people around by the way of the wilderness toward the Red Sea” (Exodus 13:17-18). They camped by the sea before Pi-hahiroth, “between Migdol and the sea” (Exodus 14:2), crossed, and went on into the Desert of Shur (Exodus 15:22).",
+        "Later they camped by the Red Sea again after Elim (Numbers 33:10), and took “the route to the Red Sea” to go around Edom (Numbers 21:4). The sites of these camps are not known for sure, so the crossing place is argued: lakes near the Delta, the Gulf of Suez, or the Gulf of Aqaba.[^wikipedia-crossing-the-red-sea][^wikipedia-yam-suph]"
+      ]
+    },
+    "hover": {
+      "today": "Between Africa and Arabia",
+      "meaning": "Rescue from Egypt; a way through"
+    },
+    "eras": {
+      "exodus": "Crossed; Pharaoh's army drowned",
+      "conquest-judges": "Rahab has heard of it",
+      "kingdom": "Solomon's fleet at Ezion-geber",
+      "return": "Remembered in Nehemiah's prayer",
+      "early-church": "Stephen and Hebrews recall it",
+      "after-the-bible": "Suez Canal opens, 1869"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "~2,250 km",
+          "label": "long, from Suez to the Bab-el-Mandeb",
+          "source": "wikipedia-red-sea"
+        },
+        {
+          "value": "~2,730 m",
+          "label": "at its deepest, in the Suakin Trough",
+          "source": "wikipedia-red-sea"
+        },
+        {
+          "value": "~438,000 km²",
+          "label": "surface area",
+          "source": "wikipedia-red-sea"
+        }
+      ],
+      "today": [
+        {
+          "value": "1869",
+          "label": "the Suez Canal opens",
+          "source": "wikipedia-red-sea"
+        }
+      ]
+    },
+    "callouts": {
+      "route": {
+        "kind": "in-dispute",
+        "text": "Where did Israel cross? Some point to the lakes and marshes north of the Gulf of Suez, such as Lake Timsah or the Ballah Lakes, which suit a sea of reeds. Others look to the Gulf of Aqaba, since 1 Kings 9:26 uses the same name for the sea at Ezion-geber.[^wikipedia-crossing-the-red-sea][^wikipedia-yam-suph]"
+      },
+      "facts": {
+        "kind": "did-you-know",
+        "text": "The name Red Sea comes through Greek, Erythra Thalassa. The Hebrew Bible says Yam Suph, which most read as sea of reeds.[^wikipedia-red-sea][^wikipedia-yam-suph]"
+      },
+      "meaning": {
+        "kind": "did-you-know",
+        "text": "The crossing kept its hold long after the Bible. Eusebius of Caesarea cast the emperor Maxentius, drowned in the Tiber, as a new Pharaoh, and Muslims fast two days in the month of Muharram in memory of it.[^wikipedia-crossing-the-red-sea]"
+      }
+    }
+  }
 }

@@ -10,35 +10,180 @@
     "text": "אָכִישׁ",
     "translit": "ʾAkhish"
   },
-  "aliases": ["Abimelech"],
+  "aliases": [],
   "placeholder": "king-philistine",
-  "summary": "The Philistine king of Gath. David twice fled to him from Saul, and Achish gave him the town of Ziklag.",
+  "summary": "The Philistine king of Gath. David twice fled to him from Saul, and Achish gave him the town of Ziklag and trusted him, until the Philistine lords sent David home before Gilboa.",
   "claims": [
     {
       "text": "David fled to Achish king of Gath and pretended to be insane.",
       "certainty": "scripture",
-      "refs": ["1Sam 21:10-15"]
+      "refs": ["1Sam 21:10-15"],
+      "section": "story"
     },
     {
       "text": "Later Achish son of Maoch gave David Ziklag.",
       "certainty": "scripture",
-      "refs": ["1Sam 27:2-6"]
+      "refs": ["1Sam 27:2-6"],
+      "section": "story"
     },
     {
       "text": "Achish trusted David, but the Philistine commanders sent him away before Gilboa.",
       "certainty": "scripture",
-      "refs": ["1Sam 29:6-11"]
+      "refs": ["1Sam 29:6-11"],
+      "section": "end"
     },
     {
       "text": "The heading of Psalm 34 calls him Abimelech. The name Achish may be a Philistine royal name.",
       "certainty": "consensus",
-      "sources": ["wikipedia-achish", "wikipedia-psalm-34"]
+      "refs": ["Ps 34:1"],
+      "sources": ["wikipedia-achish", "wikipedia-psalm-34"],
+      "section": "later"
+    },
+    {
+      "text": "David told Achish he had raided the Negev of Judah, while in fact he raided the Geshurites, Girzites and Amalekites and left no one alive to tell.",
+      "certainty": "scripture",
+      "refs": ["1Sam 27:8-11"],
+      "section": "story"
+    },
+    {
+      "text": "Achish took David to war with him and named him his bodyguard for life.",
+      "certainty": "scripture",
+      "refs": ["1Sam 28:1-2"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Was there one King Achish of Gath or more?",
+      "certainty": "debated",
+      "refs": ["1Sam 21:10", "1Sam 27:2", "1Kgs 2:39"],
+      "sources": ["wikipedia-achish", "wikipedia-gath-city"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "One long reign",
+          "text": "The Achish of 1 Samuel 21 and Achish son of Maoch are probably the same king; Achish son of Maacah may be him too, if he reigned a very long time.",
+          "sources": ["wikipedia-achish"]
+        },
+        {
+          "label": "More than one",
+          "text": "Achish son of Maoch may be the namesake son of the first, and Achish son of Maacah, in Solomon's day, probably a grandson; the name may have run in the royal house.",
+          "sources": ["wikipedia-achish", "wikipedia-gath-city"]
+        }
+      ]
+    },
+    {
+      "text": "A 7th century BC temple inscription from Ekron names a king ʾkyš, the Ikausu of Assyrian records; scholars ask how this later king of Ekron bears on Achish of Gath.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-achish",
+        "wikipedia-ekron-royal-dedicatory-inscription"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A royal name",
+          "text": "Achish was a common Philistine royal name, used by kings at Gath and, centuries later, at Ekron.",
+          "sources": ["wikipedia-achish"]
+        },
+        {
+          "label": "A later name",
+          "text": "Joseph Naveh suggested the name of a late Iron Age king of Ekron was given to the earlier kings of Gath when the stories were written.",
+          "sources": ["wikipedia-achish"]
+        }
+      ]
+    },
+    {
+      "text": "Gath is usually placed at Tell es-Safi in Israel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-achish", "wikipedia-tell-es-safi"],
+      "section": "when-where"
     }
   ],
   "tags": {
-    "passages": ["1Sam 21:10-15", "1Sam 27-29"],
-    "people": ["david"],
-    "places": ["gath", "ziklag"]
+    "passages": ["1Sam 21:10-15", "1Sam 27-29", "Ps 34:1", "Ps 56:1"],
+    "people": ["david", "saul", "abigail"],
+    "places": ["gath", "ziklag", "aphek", "jezreel", "philistia"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Achish was the Philistine king of Gath in the days of Saul and David. David fled to him twice. The first time he faked madness to escape (1 Samuel 21:13). The second time Achish took him in, gave him the town of Ziklag and trusted him completely, while David deceived him (1 Samuel 27:6-12). The other Philistine lords would not let David fight beside him at Gilboa. The heading of Psalm 34 calls him Abimelech.[^wikipedia-achish]"
+      ],
+      "when-where": [
+        "Achish ruled Gath, one of the five chief cities of the Philistines, late in Saul's reign. Gath is usually placed at Tell es-Safi, in the low hills between Philistia and Judah.[^wikipedia-tell-es-safi][^wikipedia-achish]",
+        "His story falls at the end of 1 Samuel: David's flight from Saul and the year and four months David lived in Philistine land (1 Samuel 27:7)."
+      ],
+      "family": [
+        "The Bible names his father once: “Achish son of Maoch, the king of Gath” (1 Samuel 27:2). In Solomon's third year a king of Gath appears as “Achish son of Maacah” (1 Kings 2:39). Whether these are one long-lived king, or a son and grandson of the same name, is debated.[^wikipedia-achish][^wikipedia-gath-city]"
+      ],
+      "role": [
+        "Achish was a king of Gath, called “the king of Gath” (1 Samuel 21:12). In war he marched with the other Philistine leaders, and they could overrule him: “you are not good in the sight of the leaders” (1 Samuel 29:6).",
+        "In David's story he plays the friendly foreign king, a refuge from Saul who never sees through his guest."
+      ],
+      "story": [
+        "David first fled to Gath alone. The servants of Achish knew him: “Is this not David, the king of the land?” David “was very much afraid of Achish,” so he “feigned madness,” scratching on the gate doors and drooling down his beard (1 Samuel 21:11-13). Achish asked his servants, “Am I in need of madmen, that you have brought this man to rave in my presence?” (1 Samuel 21:15).",
+        "Later David came back with six hundred men and their families. He asked for a town of his own: “That day Achish gave him Ziklag” (1 Samuel 27:2-6).",
+        "From Ziklag David raided the Geshurites, Girzites and Amalekites, leaving no one alive. When Achish asked where he had been, David named the Negev of Judah (1 Samuel 27:8-10). “So Achish trusted David,” thinking he had made himself hated by Israel (1 Samuel 27:12)."
+      ],
+      "words": [
+        "Of the madman: “Look, you can see that the man is insane! Why have you brought him to me?” (1 Samuel 21:14).",
+        "To David, as the Philistines gathered for war: “I will make you my bodyguard for life” (1 Samuel 28:2). And sending him home: “I know that you are as pleasing in my sight as an angel of God” (1 Samuel 29:9)."
+      ],
+      "character": [
+        "Achish is generous and trusting. He gives a fugitive a town, believes his reports and defends him to his own commanders: “from the day he defected until today I have found no fault in him” (1 Samuel 29:3).",
+        "He even swears by Israel's God: “As surely as the LORD lives, you have been upright” (1 Samuel 29:6). The story lets the reader see what he cannot: David is deceiving him."
+      ],
+      "allies-rivals": [
+        "Saul was his enemy, and David, Saul's enemy, became his vassal. Achish planned to take David into battle against Israel and made him his bodyguard (1 Samuel 28:1-2).",
+        "His fellow Philistine commanders distrusted David. They remembered the song “Saul has slain his thousands, and David his tens of thousands” and feared he would turn on them to win back Saul's favor (1 Samuel 29:4-5)."
+      ],
+      "end": [
+        "The Philistines gathered at Aphek for the battle that would end Saul's life. David and his men marched at the rear with Achish (1 Samuel 29:1-2). The commanders were angry and demanded David go back.",
+        "Achish gave way and told David to leave at dawn: “go as soon as it is light” (1 Samuel 29:10). David returned south, and the Philistines went up to Jezreel (1 Samuel 29:11). The Bible does not say how Achish died."
+      ],
+      "later": [
+        "Psalm 34 is headed “Of David, when he pretended to be insane before Abimelech,” and Psalm 56 “when the Philistines seized him in Gath.” The name Abimelech, “father of the king,” may be a title rather than a personal name.[^wikipedia-achish][^wikipedia-psalm-34]",
+        "Ziklag stayed with David's line: “to this day it still belongs to the kings of Judah” (1 Samuel 27:6). Early in Solomon's reign Shimei's runaway slaves fled “to Achish son of Maacah, king of Gath” (1 Kings 2:39), the same king or a later one."
+      ],
+      "outside": [
+        "No inscription names Achish of Gath. But a temple inscription from Ekron, of the 600s BC, names a king ʾkyš, the Ikausu of Assyrian records, son of Padi.[^wikipedia-achish][^wikipedia-ekron-royal-dedicatory-inscription] Some think Achish was a usual Philistine royal name. Joseph Naveh suggested the later Ekron king's name was given to the earlier kings of Gath.[^wikipedia-achish]"
+      ],
+      "art": [
+        "Achish appears in the 17th-century opera David et Jonathas, in the 1985 film King David with Richard Gere, and in the series House of David.[^wikipedia-achish]"
+      ],
+      "questions": [
+        "Was David right to deceive a king who trusted him?",
+        "Why would a Philistine king swear by the LORD?",
+        "How might things have gone if David had marched to Gilboa with Achish?"
+      ]
+    },
+    "hover": {
+      "role": "Philistine king of Gath",
+      "when-where": "Gath, late in Saul's reign",
+      "story": "Sheltered David; gave him Ziklag"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "16 months",
+          "label": "David's time in Philistine land under him",
+          "source": "wikipedia-achish"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "One Achish or more? 1 Samuel calls him son of Maoch, and in Solomon's third year, more than forty years later, a king of Gath is “Achish son of Maacah” (1 Kings 2:39). He may be the same king, or a grandson with the family name.[^wikipedia-achish][^wikipedia-gath-city]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "Psalm 34's heading names the king Abimelech, not Achish. Abimelech, “father of the king,” may be a title, like Pharaoh. This Abimelech is not Gideon's son, nor the king of Gerar in Genesis.[^wikipedia-achish][^wikipedia-psalm-34]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "A king of Ekron in the 600s BC bore the same name, written ʾkyš in his temple inscription and Ikausu by the Assyrians. The two are taken as one man.[^wikipedia-achish][^wikipedia-ekron-royal-dedicatory-inscription]"
+      }
+    }
+  }
 }

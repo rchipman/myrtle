@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "גׇּלְיַת",
+    "text": "גׇּלְיַת",
     "translit": "Golyat"
   },
   "aliases": [],
@@ -17,31 +17,48 @@
     {
       "text": "Goliath of Gath came out from the Philistine camp as their champion.",
       "certainty": "scripture",
-      "refs": ["1Sam 17:4"]
+      "refs": ["1Sam 17:4"],
+      "section": "role"
     },
     {
       "text": "He defied the armies of Israel for forty days.",
       "certainty": "scripture",
-      "refs": ["1Sam 17:10", "1Sam 17:16"]
+      "refs": ["1Sam 17:10", "1Sam 17:16"],
+      "section": "story"
     },
     {
       "text": "David struck him in the forehead with a stone from his sling.",
       "certainty": "scripture",
-      "refs": ["1Sam 17:49"]
+      "refs": ["1Sam 17:49"],
+      "section": "end"
     },
     {
-      "text": "Another verse says Elhanan of Bethlehem killed Goliath the Gittite.",
+      "text": "Goliath challenged Israel to send one man to fight him, with the losing side to serve the winners.",
       "certainty": "scripture",
-      "refs": ["2Sam 21:19"]
+      "refs": ["1Sam 17:8-9"],
+      "section": "words"
+    },
+    {
+      "text": "David cut off Goliath's head with Goliath's own sword, and the Philistines fled.",
+      "certainty": "scripture",
+      "refs": ["1Sam 17:51"],
+      "section": "end"
+    },
+    {
+      "text": "Goliath's sword was later kept at Nob, wrapped in a cloth behind the ephod, and the priest gave it to David.",
+      "certainty": "scripture",
+      "refs": ["1Sam 21:9"],
+      "section": "later"
     },
     {
       "text": "The Hebrew text makes him six cubits and a span tall, about 9 feet 9 inches. The Dead Sea Scrolls, the Septuagint and Josephus give four cubits and a span, about 6 feet 9 inches.",
       "certainty": "debated",
-      "sources": ["wikipedia-goliath"],
+      "sources": ["wikipedia-goliath", "josephus-antiquities-6"],
+      "section": "when-where",
       "positions": [
         {
           "label": "Smaller number first",
-          "text": "Many scholars think the smaller height is older, and the larger number grew as the text was copied.",
+          "text": "Many scholars think the smaller height is older, and the larger number grew as the text was copied, perhaps after a scribe's eye caught the six of verse 7.",
           "sources": ["wikipedia-goliath"]
         },
         {
@@ -50,12 +67,181 @@
           "sources": ["wikipedia-goliath"]
         }
       ]
+    },
+    {
+      "text": "Who killed Goliath?",
+      "certainty": "debated",
+      "refs": ["1Sam 17:50", "2Sam 21:19", "1Chr 20:5"],
+      "sources": [
+        "wikipedia-goliath",
+        "sefaria-rashi-on-ii-samuel-21-19",
+        "sefaria-targum-jonathan-ii-samuel-21-19"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Goliath's brother",
+          "text": "1 Chronicles 20:5 says Elhanan killed Lahmi, Goliath's brother. Many translations, the BSB among them, read 2 Samuel 21:19 the same way.",
+          "sources": ["wikipedia-goliath", "bsb"]
+        },
+        {
+          "label": "Elhanan was David",
+          "text": "The Aramaic Targum and Rashi read Elhanan as another name for David himself.",
+          "sources": [
+            "sefaria-rashi-on-ii-samuel-21-19",
+            "sefaria-targum-jonathan-ii-samuel-21-19"
+          ]
+        },
+        {
+          "label": "Two traditions",
+          "text": "Many critical scholars, Baruch Halpern among them, think the brief Elhanan note is older and the deed was later told of David; they read Chronicles' Lahmi as a harmonization.",
+          "sources": ["wikipedia-goliath"]
+        }
+      ]
+    },
+    {
+      "text": "A potsherd from Tell es-Safi, probably Gath, from the 900s or 800s BC, bears two names, ALWT and WLT, related to the name Goliath.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-goliath", "ap-2005-goliath-shard"],
+      "section": "outside"
+    },
+    {
+      "text": "The name Goliath is not Semitic. Scholars have compared it to the Lydian king's name Alyattes and to Uliat in Carian inscriptions.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-goliath"],
+      "section": "family"
+    },
+    {
+      "text": "The Babylonian Talmud makes Goliath a son of Orpah, Ruth's sister-in-law, so that David, Ruth's descendant, fought a kinsman.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-goliath"],
+      "section": "family"
+    },
+    {
+      "text": "The Quran tells of Goliath, called Jalut, in its account of Saul and David against the Philistines.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-goliath"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["1Sam 17", "1Sam 21:9", "2Sam 21:19"],
+    "passages": [
+      "1Sam 17",
+      "1Sam 21:9",
+      "1Sam 22:10",
+      "2Sam 21:19",
+      "1Chr 20:5"
+    ],
     "people": ["david", "saul"],
-    "places": ["gath", "elah-valley"]
+    "places": ["gath", "elah-valley", "nob", "ekron"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Goliath was the Philistine champion from Gath who challenged Israel's army in the Valley of Elah. For forty days no one in Saul's army would face him, until the young shepherd David went out with a sling and killed him with one stone. Ancient copies disagree about his height, and another verse credits a man named Elhanan with killing a Goliath. His name has become a byword for any giant opponent.[^wikipedia-goliath]"
+      ],
+      "when-where": [
+        "The story is set in Saul's reign, when David was still a youth. Scholars place David in the 10th or 9th century BC, and the traditional date is about 1000 BC.[^wikipedia-david]",
+        "The armies camped in the Valley of Elah, in the low hills west of Bethlehem. “The Philistines stood on one hill and the Israelites stood on another, with the valley between them” (1 Samuel 17:3).[^wikipedia-valley-of-elah] Goliath came from Gath, one of the five Philistine cities.[^wikipedia-gath-city]"
+      ],
+      "family": [
+        "1 Samuel names no parents. Later battles in 2 Samuel 21 and 1 Chronicles 20 tell of other giants from Gath “descended from Rapha,” one of them Lahmi, “the brother of Goliath” (1 Chronicles 20:5).",
+        "His name is not Hebrew or Semitic. Scholars have compared it to Alyattes, a king of Lydia, and to Uliat in Carian inscriptions from western Asia Minor.[^wikipedia-goliath] The rabbis later gave him a mother: Orpah, Ruth's sister-in-law.[^wikipedia-goliath]"
+      ],
+      "role": [
+        "Goliath was a “champion,” a man who fought a single combat on behalf of a whole army (1 Samuel 17:4). He offered a duel in place of a battle: “If he is able to fight me and kill me, then we will be your servants” (1 Samuel 17:9).",
+        "He was armed in bronze from head to foot. His coat of mail weighed “five thousand shekels,” and “the shaft of his spear was like a weaver's beam, and its iron point weighed six hundred shekels” (1 Samuel 17:5, 7). A shield bearer walked in front of him."
+      ],
+      "story": [
+        "“For forty days the Philistine came forward every morning and evening to take his stand” (1 Samuel 17:16). Saul and his men “were dismayed and greatly afraid” (1 Samuel 17:11). Saul promised riches and his daughter to whoever killed him.",
+        "David, sent to the camp with food for his brothers, heard the challenge. Saul said, “You are just a boy, and he has been a warrior from his youth” (1 Samuel 17:33). David answered that he had killed lions and bears, and the LORD would save him again.",
+        "David went out with his staff, his sling and “five smooth stones from the brook” (1 Samuel 17:40). Goliath came on, “with his shield-bearer before him” (1 Samuel 17:41)."
+      ],
+      "words": [
+        "Goliath's challenge was a taunt: “I defy the ranks of Israel this day! Give me a man to fight!” (1 Samuel 17:10).",
+        "When he saw David he scorned him: “Am I a dog,” he said, “that you come at me with sticks?” He cursed David by his gods and said, “I will give your flesh to the birds of the air and the beasts of the field!” (1 Samuel 17:43-44). David turned it back on him: “You come against me with sword and spear and javelin, but I come against you in the name of the LORD of Hosts” (1 Samuel 17:45)."
+      ],
+      "character": [
+        "The Bible shows Goliath only from outside: his size, his armor and his boasting. He trusts in his weapons and scorns a boy who comes without them.",
+        "The story turns on that trust. David's words name the lesson: “it is not by sword or spear that the LORD saves; for the battle is the LORD's” (1 Samuel 17:47)."
+      ],
+      "allies-rivals": [
+        "Goliath stood for the Philistines, Israel's great rival in Saul's day. Saul, who stood a head taller than any of his people (1 Samuel 9:2), might have answered him; instead David came out to meet him.",
+        "When he fell, the Philistines ran, and Israel “pursued the Philistines to the entrance of Gath and to the gates of Ekron” (1 Samuel 17:52)."
+      ],
+      "end": [
+        "David “slung it, striking the Philistine on the forehead. The stone sank into his forehead, and he fell facedown on the ground” (1 Samuel 17:49). Then David took Goliath's own sword, killed him and cut off his head (1 Samuel 17:51).",
+        "“David took the head of the Philistine and brought it to Jerusalem, and he put Goliath's weapons in his own tent” (1 Samuel 17:54)."
+      ],
+      "later": [
+        "His sword turns up again at the shrine of Nob, “wrapped in a cloth behind the ephod.” David, fleeing Saul, said, “There is none like it; give it to me” (1 Samuel 21:9).",
+        "Later Jewish writers told more of him: the Talmud makes his mother Orpah, and Pseudo-Philo has David greet him as a kinsman. The Quran tells of him as Jalut, and Muslim tradition often counts him an Amalekite.[^wikipedia-goliath] Today “David and Goliath” names any contest of the small against the mighty."
+      ],
+      "outside": [
+        "No record outside the Bible names Goliath. At Tell es-Safi, probably ancient Gath, the excavators found in 2005 a potsherd of the 900s or 800s BC scratched with two names, ALWT and WLT, related to the name. It shows such names were used there, not that he lived.[^ap-2005-goliath-shard][^wikipedia-gath-city]",
+        "The texts themselves differ. The Hebrew of 2 Samuel 21:19 says Elhanan of Bethlehem killed “Goliath the Gittite”; the BSB, following 1 Chronicles 20:5, reads “the brother of Goliath.” The Greek also tells a shorter form of 1 Samuel 17, and scholars disagree whether the Hebrew added scenes or the Greek dropped them.[^wikipedia-goliath][^net-note-1-samuel-17]"
+      ],
+      "art": [
+        "Goliath appears wherever David does. Michelangelo painted the fight on the Sistine Chapel ceiling in 1509, and Peter Paul Rubens painted it in 1616. Painters such as Andrea Vaccaro showed David holding the giant's head, and Gustave Doré engraved the scene in 1866.[^wikipedia-goliath]"
+      ],
+      "questions": [
+        "Why do you think no one in Saul's army would face Goliath?",
+        "What did Goliath trust in, and what did David trust in?",
+        "How might the Elhanan verse and David's story fit together?"
+      ]
+    },
+    "hover": {
+      "role": "Philistine champion from Gath",
+      "when-where": "Valley of Elah, Saul's reign",
+      "story": "Killed by David's sling"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "6 cubits",
+          "label": "and a span tall in the Hebrew text",
+          "source": "bsb"
+        },
+        {
+          "value": "4 cubits",
+          "label": "and a span in the Scrolls and Septuagint",
+          "source": "wikipedia-goliath"
+        }
+      ],
+      "role": [
+        {
+          "value": "5,000",
+          "label": "shekels, the weight of his coat of mail",
+          "source": "bsb"
+        },
+        {
+          "value": "600",
+          "label": "shekels, the weight of his spear's iron point",
+          "source": "bsb"
+        }
+      ],
+      "story": [
+        {
+          "value": "40 days",
+          "label": "of challenges, morning and evening",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "How tall was Goliath? The Hebrew says six cubits and a span, about 9 feet 9 inches. The Dead Sea Scroll, the Septuagint and Josephus say four cubits and a span, about 6 feet 9 inches.[^wikipedia-goliath]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "2 Samuel 21:19 in Hebrew says Elhanan of Bethlehem killed Goliath the Gittite. Chronicles says it was Goliath's brother, the Targum says Elhanan was David, and many scholars think the Elhanan note is older.[^wikipedia-goliath][^sefaria-targum-jonathan-ii-samuel-21-19]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "The Talmud makes Goliath a son of Orpah, Ruth's sister-in-law who turned back to Moab. On that telling, David, Ruth's great-grandson, fought his own distant cousin.[^wikipedia-goliath]"
+      }
+    }
+  }
 }

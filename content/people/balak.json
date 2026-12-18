@@ -17,28 +17,192 @@
     {
       "text": "Balak son of Zippor saw what Israel had done to the Amorites.",
       "certainty": "scripture",
-      "refs": ["Num 22:2"]
+      "refs": ["Num 22:2"],
+      "section": "when-where"
     },
     {
       "text": "Balak asked Balaam to come and curse Israel, because they were too mighty for him.",
       "certainty": "scripture",
-      "refs": ["Num 22:6"]
+      "refs": ["Num 22:6"],
+      "section": "story"
     },
     {
       "text": "Balak complained that Balaam had blessed Israel three times instead of cursing them.",
       "certainty": "scripture",
-      "refs": ["Num 24:10"]
+      "refs": ["Num 24:10"],
+      "section": "words"
     },
     {
       "text": "Micah tells Israel to remember what Balak king of Moab counseled and what Balaam answered.",
       "certainty": "scripture",
-      "refs": ["Mic 6:5"]
+      "refs": ["Mic 6:5"],
+      "section": "later"
+    },
+    {
+      "text": "Moab turned to the elders of Midian, and the elders of both peoples carried Balak's fees for divination to Balaam.",
+      "certainty": "scripture",
+      "refs": ["Num 22:4-7"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "At three places, Bamoth-baal, the top of Pisgah and the top of Peor, Balak built seven altars and offered a bull and a ram on each.",
+      "certainty": "scripture",
+      "refs": ["Num 22:41", "Num 23:1-2", "Num 23:14", "Num 23:28-30"],
+      "section": "story"
+    },
+    {
+      "text": "Joshua and Jephthah both recall Balak son of Zippor, king of Moab, as one who set himself against Israel.",
+      "certainty": "scripture",
+      "refs": ["Josh 24:9-10", "Judg 11:25"],
+      "section": "later"
+    },
+    {
+      "text": "Revelation says Balaam taught Balak to put a stumbling block before Israel, leading them to idol feasts and sexual immorality.",
+      "certainty": "scripture",
+      "refs": ["Rev 2:14"],
+      "section": "later"
+    },
+    {
+      "text": "Rashi, following the midrash, says Balak was a Midianite prince whom the Moabites made king after Sihon's death.",
+      "certainty": "tradition",
+      "sources": ["rashi-numbers-22-4"],
+      "section": "family"
+    },
+    {
+      "text": "The Talmud teaches that as a reward for Balak's forty-two offerings, Ruth came from his line, and one rabbi calls her the daughter of Eglon, son of Balak.",
+      "certainty": "tradition",
+      "sources": ["talmud-sotah-47a"],
+      "section": "later"
+    },
+    {
+      "text": "Is Balak named on the Mesha Stele?",
+      "certainty": "debated",
+      "sources": ["wikipedia-mesha-stele", "wikipedia-balak"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Perhaps Balak",
+          "text": "In 2019 Israel Finkelstein, Nadav Na'aman and Thomas Römer read a damaged name in line 31 as starting with B, most likely Balak.",
+          "sources": ["wikipedia-mesha-stele", "wikipedia-balak"]
+        },
+        {
+          "label": "The house of David",
+          "text": "André Lemaire reads the line as the house of David, and newer imaging has been offered in support. Ronald Hendel notes Balak lived long before the stele. Others call the evidence inconclusive.",
+          "sources": ["wikipedia-mesha-stele"]
+        }
+      ]
+    },
+    {
+      "text": "The Zohar reads Zippor, which means bird, as a magic bird that whispered warnings to Balak.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-balak"],
+      "section": "family"
     }
   ],
   "tags": {
-    "passages": ["Num 22:1-6", "Num 24:10", "Mic 6:5"],
-    "people": ["balaam"],
-    "places": ["moab"]
+    "passages": [
+      "Num 21:26-29",
+      "Num 22:1-41",
+      "Num 23:1-30",
+      "Num 24:1-25",
+      "Josh 24:9-10",
+      "Judg 11:25",
+      "Mic 6:5",
+      "Rev 2:14"
+    ],
+    "people": ["balaam", "moses", "ruth"],
+    "places": ["moab", "midian", "arnon", "shittim", "jericho"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Balak son of Zippor was king of Moab when Israel camped on its border near the end of the wilderness years. Afraid of them, he hired the famous seer Balaam to curse Israel. Three times he built altars and offered sacrifices, and three times Balaam blessed Israel instead. The Bible remembers him as the king who tried to curse God's people and failed.[^wikipedia-balak]"
+      ],
+      "when-where": [
+        "Balak ruled Moab, the land east of the Dead Sea. Israel had just beaten the Amorite kings Sihon and Og and “camped in the plains of Moab near the Jordan, across from Jericho” (Numbers 22:1). The Bible sets the story at the end of the forty years in the wilderness; it gives no date that historians can fix.",
+        "Moab had recently lost land to Sihon, “who had fought against the former king of Moab and taken all his land as far as the Arnon” (Numbers 21:26). Now the people who had beaten Sihon were next door. “Moab dreaded the Israelites” (Numbers 22:3)."
+      ],
+      "family": [
+        "The Bible names only his father, Zippor, whose name means “bird” (Numbers 22:2; Joshua 24:9).[^wikipedia-balak] It notes that Balak “was king of Moab at that time” (Numbers 22:4).",
+        "Jewish readers found meaning in that phrase. Rashi, following the midrash, says Balak was a Midianite prince whom Moab made king after Sihon's death.[^rashi-numbers-22-4] The Zohar turns Zippor into a magic bird that whispered warnings in Balak's ear.[^wikipedia-balak]"
+      ],
+      "role": [
+        "As king, Balak acted to protect his people. His plan was not to fight first but to curse first. He told Balaam, “Perhaps I may be able to defeat them and drive them out of the land; for I know that those you bless are blessed, and those you curse are cursed” (Numbers 22:6).",
+        "Joshua's summary treats this as war by other means: “Balak son of Zippor, the king of Moab, set out to fight against Israel. He sent for Balaam son of Beor to curse you” (Joshua 24:9)."
+      ],
+      "story": [
+        "Balak's first messengers came back without Balaam, so he sent “other princes, more numerous and more distinguished” with a promise: “I will honor you richly and do whatever you say” (Numbers 22:15-17). Balaam came, and Balak met him at the Arnon, on Moab's border (Numbers 22:36).",
+        "Balak took him to Bamoth-baal, where he could see Israel's camp. They built seven altars, and “Balak and Balaam offered a bull and a ram on each altar” (Numbers 23:2). Balaam blessed Israel. Balak tried again on the top of Pisgah, then on the top of Peor, each time with seven altars (Numbers 23:14, 28-30).",
+        "Each time the answer was a blessing. After the third, Balaam went home, “and Balak also went on his way” (Numbers 24:25)."
+      ],
+      "words": [
+        "Balak's words show his rising frustration. After the first oracle: “What have you done to me? I brought you here to curse my enemies, and behold, you have only blessed them!” (Numbers 23:11). After the second: “Then neither curse them at all nor bless them at all!” (Numbers 23:25).",
+        "After the third, “Balak's anger burned against Balaam, and he struck his hands together” (Numbers 24:10). He sent him away without the reward he had promised: “the LORD has denied your reward” (Numbers 24:11)."
+      ],
+      "character": [
+        "Balak is a frightened king who trusts in curses and sacrifices. He thinks a better view, a new hilltop or more offerings might change the outcome. Balaam has to tell him: “God is not a man, that He should lie, or a son of man, that He should change His mind” (Numbers 23:19).",
+        "He is also persistent. He keeps paying, building and hoping long after the answer is clear."
+      ],
+      "allies-rivals": [
+        "Balak's ally was Midian. The Moabites told the elders of Midian, “This horde will devour everything around us, as an ox licks up the grass of the field” (Numbers 22:4). Elders of both peoples took the fees to Balaam (Numbers 22:7).",
+        "His hired man, Balaam, became his problem. Balaam warned him from the start that he could “speak only the word that God puts in my mouth” (Numbers 22:38). The enemy he feared, Israel, never attacked him; Jephthah later asked, “Did he ever contend with Israel or fight against them?” (Judges 11:25)."
+      ],
+      "end": [
+        "The Bible does not record Balak's death. He simply goes “on his way” (Numbers 24:25). Soon after, Israel fell into sin with the women of Moab at Peor (Numbers 25:1-3).",
+        "Numbers later blames that sin on “the counsel of Balaam” (Numbers 31:16), and Balaam died in Israel's war on Midian (Numbers 31:8). Balak himself is not mentioned again in Numbers."
+      ],
+      "later": [
+        "Balak became a byword for failed opposition. Micah told Israel, “remember what Balak king of Moab counseled and what Balaam son of Beor answered” (Micah 6:5). In Revelation, Balaam “taught Balak to place a stumbling block before the Israelites” (Revelation 2:14).",
+        "The Talmud adds a surprising reward. For the forty-two offerings Balak made, seven bulls and seven rams at three places, Ruth came from his line. One rabbi makes her the daughter of Eglon, son of Balak.[^talmud-sotah-47a] The Torah reading for Numbers 22:2 to 25:9 bears his name.[^wikipedia-balak]"
+      ],
+      "outside": [
+        "No text outside the Bible certainly names Balak. In 2019 three scholars read a damaged name on the Mesha Stele, a Moabite inscription of about 840 BC, as Balak. Others read “the house of David” there, and the question is still open.[^wikipedia-mesha-stele]",
+        "His hired seer is better attested: a wall text found at Deir Alla in Jordan speaks of “Balaam son of Beor,” a seer of the gods.[^wikipedia-deir-alla-inscription]"
+      ],
+      "art": [
+        "Balak is seldom the subject of a painting. Artists have mostly chosen the scene on the road to Moab, Balaam and his donkey meeting the angel, as in Rembrandt's Balaam and the Ass.[^wikipedia-balaam-and-the-ass-rembrandt]"
+      ],
+      "questions": [
+        "Why did Balak think a curse would work better than an army?",
+        "What did Balak hope to gain by moving Balaam to a new hilltop each time?",
+        "Why do you think Micah told Israel to remember Balak?"
+      ]
+    },
+    "hover": {
+      "role": "King of Moab who hired Balaam",
+      "when-where": "Moab, end of the wilderness years",
+      "story": "Paid for a curse, got blessings"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "42 offerings",
+          "label": "7 bulls and 7 rams at each of 3 altars",
+          "source": "talmud-sotah-47a"
+        }
+      ],
+      "outside": [
+        {
+          "value": "about 840 BC",
+          "label": "the Mesha Stele, which some read as his name",
+          "source": "wikipedia-mesha-stele"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Balak keeps changing the view: a hilltop that shows only the edge of Israel's camp, then Pisgah, then Peor. He hopes a new angle will bring a new answer. Each time it is still a blessing.[^wikipedia-balaam]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Is Balak on the Mesha Stele? Finkelstein, Na'aman and Römer read line 31 as his name. Lemaire reads “the house of David,” and some find the evidence inconclusive.[^wikipedia-mesha-stele]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "The Talmud says Balak's forty-two offerings earned him a descendant he never expected: Ruth the Moabite, great-grandmother of King David.[^talmud-sotah-47a]"
+      }
+    }
+  }
 }

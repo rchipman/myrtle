@@ -8,8 +8,9 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "בָּרָק",
-    "translit": "Baraq"
+    "text": "בָּרָק",
+    "translit": "Baraq",
+    "meaning": "lightning"
   },
   "placeholder": "soldier",
   "standInTake": "placeholder-soldier-b",
@@ -18,23 +19,215 @@
     {
       "text": "Barak said he would go only if Deborah went with him.",
       "certainty": "scripture",
-      "refs": ["Judg 4:8"]
+      "refs": ["Judg 4:8"],
+      "section": "words"
     },
     {
       "text": "Barak came down from Mount Tabor with ten thousand men and routed Sisera's army.",
       "certainty": "scripture",
-      "refs": ["Judg 4:14-16"]
+      "refs": ["Judg 4:14-16"],
+      "section": "story"
     },
     {
       "text": "Hebrews names Barak among those who acted by faith.",
       "certainty": "scripture",
-      "refs": ["Heb 11:32"]
+      "refs": ["Heb 11:32"],
+      "section": "later"
+    },
+    {
+      "text": "Deborah summoned Barak son of Abinoam from Kedesh in Naphtali and told him the LORD was commanding him to march to Mount Tabor.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:6"],
+      "section": "role"
+    },
+    {
+      "text": "When Barak arrived in pursuit of Sisera, Jael showed him Sisera lying dead in her tent.",
+      "certainty": "scripture",
+      "refs": ["Judg 4:22"],
+      "section": "end"
+    },
+    {
+      "text": "Deborah and Barak sang the song of victory together.",
+      "certainty": "scripture",
+      "refs": ["Judg 5:1"],
+      "section": "words"
+    },
+    {
+      "text": "In 1 Samuel 12:11 the Hebrew reads Bedan, a name not found in Judges; the Greek and Syriac read Barak, and the BSB follows them.",
+      "certainty": "consensus",
+      "refs": ["1Sam 12:11"],
+      "sources": ["cambridge-bible-1-samuel-12"],
+      "section": "later"
+    },
+    {
+      "text": "Many scholars count the Song of Deborah in Judges 5 among the oldest Hebrew poems, from around the 12th century BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-song-of-deborah"],
+      "section": "outside"
+    },
+    {
+      "text": "When did Barak fight Sisera?",
+      "certainty": "debated",
+      "sources": ["wikipedia-deborah"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "The 1100s BC",
+          "text": "William F. Albright placed the battle in the second half of the 12th century BC.",
+          "sources": ["wikipedia-deborah"]
+        },
+        {
+          "label": "The 1000s BC",
+          "text": "A. D. H. Mayes placed it a century later, in the second half of the 11th century BC. The Jewish chronicle Seder Olam Rabbah dates Deborah's judging to 1107 to 1067 BC.",
+          "sources": ["wikipedia-deborah"]
+        }
+      ]
+    },
+    {
+      "text": "Was Barak weak or wise to insist that Deborah come?",
+      "certainty": "debated",
+      "refs": ["Judg 4:8-9"],
+      "sources": ["wikipedia-barak"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "A failure of nerve",
+          "text": "Some readers see a commander who would not trust God's word, which is why the honor passed to a woman.",
+          "sources": ["wikipedia-barak"]
+        },
+        {
+          "label": "A wise request",
+          "text": "Others, such as Johanna van Wijk-Bos, see a sensible choice: he wanted the prophet who spoke for God at his side.",
+          "sources": ["wikipedia-barak"]
+        }
+      ]
+    },
+    {
+      "text": "Which woman did Deborah mean when she said Sisera would fall into a woman's hand?",
+      "certainty": "debated",
+      "refs": ["Judg 4:9"],
+      "sources": ["wikipedia-barak"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "Jael",
+          "text": "Most commentators think Deborah foretold Jael, who killed Sisera in her tent.",
+          "sources": ["wikipedia-barak"]
+        },
+        {
+          "label": "Deborah",
+          "text": "Some think she meant herself, since the victory came at her word and with her beside him.",
+          "sources": ["wikipedia-barak"]
+        }
+      ]
+    },
+    {
+      "text": "1 Meqabyan, a book in the Ethiopian Orthodox Bible, mentions Barak, and a grave near Tel Kedesh is shown as the tomb of Barak or Deborah.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-barak"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["Judg 4:6-5:15", "Heb 11:32"],
-    "people": ["deborah", "sisera"],
-    "places": ["mount-tabor", "kishon"]
+    "passages": ["Judg 4:6-5:15", "1Sam 12:11", "Heb 11:32"],
+    "people": ["deborah", "sisera", "jael"],
+    "places": ["mount-tabor", "kishon", "megiddo"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Barak was the commander who led Israel against the Canaanite general Sisera in the time of the judges. Deborah the prophetess called him to the fight, and he would not go without her. From Mount Tabor he led ten thousand men down against Sisera's chariots and routed them by the River Kishon. Jael, not Barak, killed Sisera, but Hebrews still names Barak among the heroes of faith.[^wikipedia-barak]"
+      ],
+      "when-where": [
+        "Barak's story is set in the period of the judges, before Israel had kings. Scholars date the battle anywhere from the later 1100s to the later 1000s BC.[^wikipedia-deborah] He came from “Kedesh in Naphtali” in Galilee (Judges 4:6).",
+        "The fighting ranged across the Jezreel Valley, from Mount Tabor at its northeast corner to “Taanach by the waters of Megiddo” (Judges 5:19). Sisera's base was Harosheth-hagoyim, and his king Jabin “reigned in Hazor” (Judges 4:2)."
+      ],
+      "family": [
+        "The Bible names only his father: he is “Barak son of Abinoam” (Judges 4:6). Of a wife or children it says nothing.",
+        "His name means lightning.[^wikipedia-barak] He was not related to Deborah, who is called “the wife of Lappidoth” (Judges 4:4)."
+      ],
+      "role": [
+        "Barak was a military leader, not a judge in the courtroom sense. That role belonged to Deborah, who “was judging Israel at that time” (Judges 4:4). She passed him the LORD's order: “Go and march to Mount Tabor, taking with you ten thousand men of Naphtali and Zebulun” (Judges 4:6).",
+        "God promised the victory in advance: “I will draw out Sisera the commander of Jabin's army, his chariots, and his troops to the River Kishon, and I will deliver him into your hand” (Judges 4:7)."
+      ],
+      "story": [
+        "Jabin of Canaan had “nine hundred chariots of iron” and had oppressed Israel for twenty years (Judges 4:3). When Deborah summoned Barak, he agreed to go only if she came. She went, but warned that “the LORD will be selling Sisera into the hand of a woman” (Judges 4:9).",
+        "Barak gathered Zebulun and Naphtali at Kedesh and climbed Mount Tabor. When Sisera brought his chariots to the Kishon, Deborah said, “Arise, for this is the day that the LORD has delivered Sisera into your hand” (Judges 4:14).",
+        "Barak came down with his ten thousand, and the LORD routed Sisera's army. Sisera left his chariot and fled on foot. Barak chased the army back to Harosheth-hagoyim, “and the whole army of Sisera fell by the sword; not a single man was left” (Judges 4:16). The song adds that “the River Kishon swept them away” (Judges 5:21)."
+      ],
+      "words": [
+        "Barak's one recorded saying is his condition: “If you will go with me, I will go; but if you will not go with me, I will not go” (Judges 4:8).",
+        "After the battle, “Deborah and Barak son of Abinoam sang this song” (Judges 5:1). It calls on him by name: “Arise, O Barak, and take hold of your captives, O son of Abinoam!” (Judges 5:12)."
+      ],
+      "character": [
+        "Barak is cautious. He trusted Deborah's word enough to raise an army, yet not enough to march without her. Readers have long argued over whether that was weakness or good sense.[^wikipedia-barak]",
+        "Once in the field he acted quickly. At Deborah's word he led his men off the mountain against chariots, and he kept up the pursuit until Sisera's army was gone (Judges 4:14-16)."
+      ],
+      "allies-rivals": [
+        "Deborah was his partner and guide. Ten thousand men of Zebulun and Naphtali followed him (Judges 4:10), and the song adds that “Issachar was with Barak, rushing into the valley at his heels” (Judges 5:15). Reuben, Gilead, Dan and Asher held back, and the town of Meroz was cursed for not coming (Judges 5:23).",
+        "His enemy was Sisera, Jabin's commander. The decisive blow fell to Jael, wife of Heber the Kenite, whose clan was at peace with Jabin (Judges 4:17)."
+      ],
+      "end": [
+        "Barak's last scene is at Jael's tent. “Come, and I will show you the man you are seeking,” she told him, and there Sisera lay dead (Judges 4:22). Israel kept pressing Jabin “until they destroyed him” (Judges 4:24).",
+        "The song ends with the land at rest “for forty years” (Judges 5:31). The Bible does not tell how or when Barak died."
+      ],
+      "later": [
+        "Samuel, in his farewell, lists those the LORD sent to save Israel: “Jerubbaal, Barak, Jephthah, and Samuel” (1 Samuel 12:11). The Hebrew there reads Bedan, which many take as a copyist's slip for Barak.[^cambridge-bible-1-samuel-12]",
+        "Hebrews names him beside Gideon, Samson and Jephthah, those who “became mighty in battle, and put foreign armies to flight” (Hebrews 11:32-34). He is also mentioned in 1 Meqabyan, part of the Ethiopian Orthodox Bible.[^wikipedia-barak]"
+      ],
+      "outside": [
+        "No inscription names Barak. Most of what is known comes from two tellings of one battle: the prose of Judges 4 and the poem of Judges 5. Many scholars count the poem among the oldest Hebrew writing, from about the 12th century BC, near the time it describes.[^wikipedia-song-of-deborah]",
+        "The two accounts differ in detail. The poem names more tribes and tells of the Kishon in flood; the prose gives Barak's call and Jael's deed at length."
+      ],
+      "art": [
+        "Barak usually appears in pictures of Deborah or Jael. James Tissot painted Jael showing the slain Sisera to Barak, from Judges 4:22.[^wikipedia-barak] Near Tel Kedesh in Galilee a grave is honored as the tomb of Barak or Deborah.[^wikipedia-barak]"
+      ],
+      "questions": [
+        "Was Barak wrong to want Deborah beside him?",
+        "Why do you think the honor went to a woman, and to Jael rather than Barak?",
+        "Why might Hebrews list Barak, and not Deborah, among the heroes of faith?"
+      ]
+    },
+    "hover": {
+      "role": "Israel's commander under Deborah",
+      "when-where": "Kedesh and Mount Tabor, judges era",
+      "story": "Routed Sisera's chariots"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "10,000",
+          "label": "men of Naphtali and Zebulun",
+          "source": "bsb"
+        },
+        {
+          "value": "900",
+          "label": "iron chariots of Sisera",
+          "source": "bsb"
+        }
+      ],
+      "end": [
+        {
+          "value": "40 years",
+          "label": "of rest for the land after the battle",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Barak means lightning. Barca, the surname of the Carthaginian general Hamilcar Barca, is the same name in Punic.[^wikipedia-barak]"
+      },
+      "character": {
+        "kind": "in-dispute",
+        "text": "“If you will not go with me, I will not go.” Some hear a failure of nerve; others, such as Johanna van Wijk-Bos, hear a wise commander who wanted God's prophet at his side.[^wikipedia-barak]"
+      },
+      "later": {
+        "kind": "look-closer",
+        "text": "In 1 Samuel 12:11 the Hebrew lists a deliverer named Bedan, unknown in Judges. The Greek and Syriac read Barak, and the BSB follows them; the two names look alike in Hebrew letters.[^cambridge-bible-1-samuel-12]"
+      }
+    }
+  }
 }

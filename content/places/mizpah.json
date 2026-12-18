@@ -7,27 +7,31 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "מִצְפָּה",
-    "translit": "Mitspah"
+    "text": "מִצְפָּה",
+    "translit": "Mitspah",
+    "meaning": "watchtower"
   },
   "aliases": [],
   "placeholder": "place-levant-small",
-  "summary": "A town of Benjamin where Israel gathered. Samuel prayed there, and there Saul was chosen king by lot.",
+  "summary": "A town of Benjamin where Israel gathered. Samuel prayed there and Saul was chosen king by lot; after Jerusalem fell, Gedaliah governed Judah from it.",
   "claims": [
     {
       "text": "Israel gathered at Mizpah, and Samuel prayed for them.",
       "certainty": "scripture",
-      "refs": ["1Sam 7:5-6"]
+      "refs": ["1Sam 7:5-6"],
+      "section": "events"
     },
     {
       "text": "Samuel called the people to Mizpah, and Saul was chosen by lot.",
       "certainty": "scripture",
-      "refs": ["1Sam 10:17-21"]
+      "refs": ["1Sam 10:17-21"],
+      "section": "events"
     },
     {
       "text": "Its name means watchtower. Three sites near Jerusalem are often proposed for it.",
       "certainty": "debated",
       "sources": ["wikipedia-mizpah-in-benjamin"],
+      "section": "today",
       "positions": [
         {
           "label": "Tell en-Nasbeh",
@@ -40,11 +44,102 @@
           "sources": ["wikipedia-mizpah-in-benjamin"]
         }
       ]
+    },
+    {
+      "text": "Mizpah is listed among the towns of Benjamin, as Mizpeh.",
+      "certainty": "scripture",
+      "refs": ["Josh 18:21-26"],
+      "section": "setting"
+    },
+    {
+      "text": "The tribes of Israel assembled before the LORD at Mizpah to deal with the crime at Gibeah, and swore an oath there against Benjamin.",
+      "certainty": "scripture",
+      "refs": ["Judg 20:1-3", "Judg 21:1"],
+      "section": "events"
+    },
+    {
+      "text": "King Asa of Judah built up Geba and Mizpah with the stones Baasha had used to fortify Ramah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:22", "2Chr 16:6"],
+      "section": "rulers"
+    },
+    {
+      "text": "After Jerusalem fell, Babylon's governor Gedaliah ruled from Mizpah, and Ishmael son of Nethaniah murdered him there.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 25:22-25", "Jer 40:6", "Jer 41:1-3"],
+      "section": "events"
+    },
+    {
+      "text": "Men of Mizpah and its rulers helped rebuild Jerusalem's walls under Nehemiah.",
+      "certainty": "scripture",
+      "refs": ["Neh 3:7", "Neh 3:15", "Neh 3:19"],
+      "section": "history"
+    },
+    {
+      "text": "Tell en-Nasbeh was dug in five seasons from 1926 to 1935 by William Frederic Badè of the Pacific School of Religion.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tell-en-nasbeh"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Tell en-Nasbeh came through the Babylonian campaign and served as the chief town of the region in the 500s BC, which fits Mizpah's place in Gedaliah's story.",
+      "certainty": "consensus",
+      "refs": ["2Kgs 25:23"],
+      "sources": ["wikipedia-tell-en-nasbeh"],
+      "section": "history"
+    },
+    {
+      "text": "A seal found at Tell en-Nasbeh reads “belonging to Jaazaniah the servant of the king.” It may have belonged to the Jaazaniah who came to Gedaliah at Mizpah.",
+      "certainty": "debated",
+      "refs": ["2Kgs 25:23"],
+      "sources": ["wikipedia-jaazaniah"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "The seal dates to the 500s BC or a little later, and the officer of 2 Kings 25:23 fits that time and place.",
+          "sources": ["wikipedia-jaazaniah"]
+        },
+        {
+          "label": "Not proven",
+          "text": "Nothing on the seal names Gedaliah or Mizpah's officers, so the link stays a possibility, not a proven match.",
+          "sources": ["wikipedia-jaazaniah"]
+        }
+      ]
+    },
+    {
+      "text": "1 Maccabees says Judas Maccabeus gathered his army at Mizpah before the battle of Emmaus.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-mizpah-in-benjamin"],
+      "section": "history"
     }
   ],
   "tags": {
-    "passages": ["Judg 20:1", "1Sam 7:5-16", "1Sam 10:17"],
-    "people": ["samuel", "saul"]
+    "passages": [
+      "Josh 18:26",
+      "Judg 20:1-3",
+      "Judg 21:1-8",
+      "1Sam 7:5-16",
+      "1Sam 10:17-25",
+      "1Kgs 15:22",
+      "2Chr 16:6",
+      "2Kgs 25:22-26",
+      "Jer 40:6-41:18",
+      "Neh 3:7",
+      "Neh 3:15",
+      "Neh 3:19"
+    ],
+    "people": [
+      "samuel",
+      "saul",
+      "asa",
+      "gedaliah",
+      "jeremiah",
+      "johanan",
+      "nebuzaradan",
+      "nehemiah"
+    ],
+    "places": ["gibeon", "ramah", "bethel", "gilgal", "ebenezer", "jerusalem"]
   },
   "location": {
     "lat": 31.885136,
@@ -52,5 +147,106 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Mizpah, “watchtower,” was a town of Benjamin a few miles north of Jerusalem. Israel gathered there in the days of the judges and of Samuel, and there Saul was chosen king by lot (1 Samuel 10:17-24). King Asa of Judah fortified it. After Babylon destroyed Jerusalem, it became the seat of the governor Gedaliah, who was murdered there (Jeremiah 41:1-3). Most scholars place it at Tell en-Nasbeh.[^wikipedia-mizpah-in-benjamin]"
+      ],
+      "today": [
+        "Most scholars place Mizpah at Tell en-Nasbeh, a mound about 12 km (7.5 mi) north of Jerusalem in the West Bank, beside the old road from Jerusalem into the northern hills.[^wikipedia-tell-en-nasbeh] Others prefer Nabi Samwil, the highest hill near Jerusalem, or the village of Shuafat.[^wikipedia-mizpah-in-benjamin]"
+      ],
+      "size": [
+        "Tell en-Nasbeh is a small mound of about 3.2 hectares (8 acres) on a low plateau.[^wikipedia-tell-en-nasbeh] William Dever estimates 500 to 1,000 people there in the Iron Age, the time of the kings.[^wikipedia-tell-en-nasbeh]"
+      ],
+      "setting": [
+        "Mizpah lay in the land of Benjamin, listed with Gibeon, Ramah and Beeroth among its towns (Joshua 18:25-26). It stood on the road north from Jerusalem, near the line between Judah and Israel after the kingdom split.[^wikipedia-tell-en-nasbeh]",
+        "It was one stop on Samuel's yearly round: “Every year he would go on a circuit from Bethel to Gilgal to Mizpah, judging Israel in all these places” (1 Samuel 7:16)."
+      ],
+      "rulers": [
+        "In the time of the judges it was a meeting place of all the tribes (Judges 20:1). Under the divided kingdom it was a frontier town. When Baasha of Israel fortified Ramah, Asa of Judah carried off his stones and timbers: “And with these materials King Asa built up Geba of Benjamin, as well as Mizpah” (1 Kings 15:22).",
+        "After 586 BC Babylon ruled Judah from Mizpah through Gedaliah (2 Kings 25:22-23). In Nehemiah's day it was a district of the Persian province, with its own ruler (Nehemiah 3:15)."
+      ],
+      "history": [
+        "A small village stood on Tell en-Nasbeh in the Early Bronze Age, then the site lay empty until the Iron Age. By the 900s BC it was a sizable farming village, and in the 800s and 700s BC a walled town on the border between Judah and Israel.[^wikipedia-tell-en-nasbeh]",
+        "The land north of Jerusalem seems to have yielded to Babylon without a battle. Tell en-Nasbeh came through, and in the 500s BC it was the chief town of the district of Benjamin.[^wikipedia-tell-en-nasbeh] Its men later helped rebuild Jerusalem's walls (Nehemiah 3:7). 1 Maccabees remembers Judas Maccabeus gathering his army there before the battle of Emmaus.[^wikipedia-mizpah-in-benjamin]"
+      ],
+      "events": [
+        "After the crime at Gibeah, “the congregation assembled as one man before the LORD at Mizpah” (Judges 20:1). There the tribes swore, “Not one of us will give his daughter in marriage to a Benjamite” (Judges 21:1).",
+        "Samuel called Israel to Mizpah to turn back to the LORD. The people “drew water and poured it out before the LORD,” fasted and confessed their sin (1 Samuel 7:6). When the Philistines attacked, “the LORD thundered loudly against the Philistines,” and Samuel set up the stone Ebenezer, “Thus far the LORD has helped us” (1 Samuel 7:10-12).",
+        "Samuel summoned the people again to choose a king. The lot fell on Benjamin, then on Saul son of Kish, who had “hidden himself among the baggage.” The people shouted, “Long live the king!” (1 Samuel 10:20-24).",
+        "After Jerusalem fell, Jeremiah stayed with Gedaliah at Mizpah (Jeremiah 40:6). Ishmael son of Nethaniah, of the royal family, ate with Gedaliah there and killed him, then filled with bodies “a large one that King Asa had made,” a cistern (Jeremiah 41:1-9). Fearing Babylon, the survivors fled to Egypt (2 Kings 25:26)."
+      ],
+      "people": [
+        "Samuel, who judged Israel there, and Saul, chosen king there (1 Samuel 7:6; 10:21). Asa, who fortified it (1 Kings 15:22).",
+        "Gedaliah, Babylon's governor, and the prophet Jeremiah, who stayed with him (Jeremiah 40:6). Ishmael son of Nethaniah, who murdered him, and Johanan son of Kareah, who won back the captives (Jeremiah 41:2, 14). Shallun and Ezer, rulers of Mizpah in Nehemiah's day (Nehemiah 3:15, 19)."
+      ],
+      "stood": [
+        "Tell en-Nasbeh had a massive wall and a great city gate, built like other Israelite gates of the time.[^wikipedia-tell-en-nasbeh] Many link these walls to Asa's building in the early 800s BC.[^wikipedia-mizpah-in-benjamin]",
+        "Jeremiah remembers a large cistern “that King Asa had made for fear of Baasha king of Israel” (Jeremiah 41:9). Later remains include a tower, tombs outside the town and the floor of a Byzantine church.[^wikipedia-tell-en-nasbeh]"
+      ],
+      "daily-life": [
+        "Mizpah was a farming town. In Gedaliah's time the people were told to “gather wine grapes, summer fruit, and oil, place them in your storage jars,” and that year “they gathered an abundance of wine grapes and summer fruit” (Jeremiah 40:10-12)."
+      ],
+      "archaeology": [
+        "William Frederic Badè of the Pacific School of Religion dug Tell en-Nasbeh in five seasons from 1926 to 1935. After his death in 1936 his colleagues published the final report, and Jeffrey Zorn later reworked the records.[^wikipedia-tell-en-nasbeh]",
+        "An onyx seal from the site reads “(belonging) to Jaazaniah the servant of the king” and shows a fighting cock. It may have belonged to the Jaazaniah who came to Gedaliah at Mizpah (2 Kings 25:23), though that is not proven.[^wikipedia-jaazaniah]"
+      ]
+    },
+    "hover": {
+      "today": "Probably Tell en-Nasbeh, West Bank",
+      "events": "Saul chosen king; Gedaliah's seat"
+    },
+    "eras": {
+      "conquest-judges": "Tribes gather against Benjamin",
+      "kingdom": "Samuel's prayer; Saul chosen",
+      "divided-kingdom": "Asa's border fortress",
+      "exile": "Gedaliah's seat; his murder",
+      "return": "Its men rebuild Jerusalem's wall",
+      "after-the-bible": "Likely Tell en-Nasbeh, West Bank"
+    },
+    "stats": {
+      "size": [
+        {
+          "value": "~3.2 ha",
+          "label": "the mound of Tell en-Nasbeh",
+          "source": "wikipedia-tell-en-nasbeh"
+        },
+        {
+          "value": "500–1,000",
+          "label": "people in the time of the kings, by one estimate",
+          "source": "wikipedia-tell-en-nasbeh"
+        }
+      ],
+      "today": [
+        {
+          "value": "~12 km",
+          "label": "north of Jerusalem, if Tell en-Nasbeh",
+          "source": "wikipedia-tell-en-nasbeh"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1926–1935",
+          "label": "Badè's five seasons",
+          "source": "wikipedia-tell-en-nasbeh"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Where was Mizpah? Most say Tell en-Nasbeh, which has rich remains from the judges' time and from the 500s BC, both times Mizpah mattered. Some prefer Nabi Samwil or Shuafat, and one reading of Ishmael's flight past Gibeon (Jeremiah 41:12) argues against Tell en-Nasbeh.[^wikipedia-mizpah-in-benjamin]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "The Jaazaniah seal from Tell en-Nasbeh carries a fighting cock, among the earliest pictures of a rooster from ancient Israel.[^wikipedia-jaazaniah]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Mizpah is where Israel chose its first king, and centuries later where the last remnant of Judah's rule ended, with Gedaliah's murder. The same small town frames the whole age of the kings (1 Samuel 10:24; Jeremiah 41:2).[^wikipedia-mizpah-in-benjamin]"
+      }
+    }
+  }
 }

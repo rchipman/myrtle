@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "אֲמַצְיָ֫הוּ",
-    "translit": "ʾAmatsyahu"
+    "translit": "ʾAmatsyahu",
+    "meaning": "the LORD is mighty"
   },
   "placeholder": "king",
   "summary": "A king of Judah, son of Joash. He beat Edom, then brought home Edom's gods and bowed to them, and his pride led him into a war with Israel that he lost.",
@@ -16,28 +17,195 @@
     {
       "text": "He did what was right in the eyes of the LORD, but not wholeheartedly.",
       "certainty": "scripture",
-      "refs": ["2Chr 25:2"]
+      "refs": ["2Chr 25:2"],
+      "section": "character"
     },
     {
       "text": "He sent home 100,000 hired soldiers from Israel when a man of God warned him.",
       "certainty": "scripture",
-      "refs": ["2Chr 25:6-10"]
+      "refs": ["2Chr 25:6-10"],
+      "section": "story"
     },
     {
       "text": "After defeating the Edomites he set up the gods of Seir as his own gods.",
       "certainty": "scripture",
-      "refs": ["2Chr 25:14"]
+      "refs": ["2Chr 25:14"],
+      "section": "story"
     },
     {
       "text": "He reigned about 797 to 768 BC on Edwin Thiele's widely used chronology.",
       "certainty": "consensus",
-      "sources": ["wikipedia-amaziah-of-judah"]
+      "sources": ["wikipedia-amaziah-of-judah"],
+      "section": "when-where"
+    },
+    {
+      "text": "He put to death the servants who had killed his father, but spared their sons, as the Law of Moses commanded.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:5-6", "2Chr 25:3-4"],
+      "section": "role"
+    },
+    {
+      "text": "He struck down 10,000 Edomites in the Valley of Salt and took Sela, renaming it Joktheel.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:7"],
+      "section": "story"
+    },
+    {
+      "text": "Jehoash king of Israel defeated and captured him at Beth-shemesh, broke down part of Jerusalem's wall and took the temple's gold and silver.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:11-14", "2Chr 25:21-24"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Conspirators drove him from Jerusalem and killed him at Lachish, and his son Azariah, also called Uzziah, became king at sixteen.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 14:19-21", "2Chr 26:1"],
+      "section": "end"
+    },
+    {
+      "text": "Matthew's family line of Jesus passes over Amaziah, going from Joram straight to Uzziah.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:8"],
+      "section": "later"
+    },
+    {
+      "text": "How long did Amaziah rule alone?",
+      "certainty": "debated",
+      "refs": ["2Kgs 14:2", "2Kgs 14:17", "2Kgs 15:1-2"],
+      "sources": ["wikipedia-amaziah-of-judah", "wikipedia-uzziah"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "A long co-regency",
+          "text": "Edwin Thiele has Uzziah reign beside his father from about 792 BC, so most of Amaziah's twenty-nine years were shared. This is how he fits the reign lengths to Israel's kings.",
+          "sources": ["wikipedia-amaziah-of-judah", "wikipedia-uzziah"]
+        },
+        {
+          "label": "Other counts",
+          "text": "Other historians count the reigns differently. William Albright dated Uzziah's reign 783 to 742 BC, and the dates of Judah's kings in this period still differ by a decade or more between scholars.",
+          "sources": ["wikipedia-uzziah"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud's rabbis held that the prophet Amoz was Amaziah's brother, which would make Isaiah a member of the royal family.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-amaziah-of-judah"],
+      "section": "family"
+    },
+    {
+      "text": "Josephus says Amaziah lived fifty-four years and was killed for his changes in worship and his contempt for God.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-9"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["2Chr 25:1-28", "2Kgs 14:1-20"],
-    "people": ["joash", "uzziah"],
-    "places": ["jerusalem", "lachish", "beth-shemesh"]
+    "passages": [
+      "2Kgs 12:21",
+      "2Kgs 14:1-22",
+      "2Chr 24:27",
+      "2Chr 25:1-28",
+      "2Chr 26:1-4"
+    ],
+    "people": ["joash", "uzziah", "obed-edom"],
+    "places": [
+      "jerusalem",
+      "lachish",
+      "beth-shemesh",
+      "sela",
+      "edom",
+      "samaria",
+      "lebanon"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Amaziah was a king of Judah, son of Joash, who reigned in Jerusalem twenty-nine years in the early 700s BC. He won a great victory over Edom, then set up Edom's gods and bowed to them. Proud of his win, he challenged Jehoash of Israel, was beaten and captured at Beth-shemesh, and saw Jerusalem's wall broken. He was later killed by conspirators at Lachish.[^wikipedia-amaziah-of-judah]"
+      ],
+      "when-where": [
+        "Amaziah ruled Judah from Jerusalem. He “was twenty-five years old when he became king, and he reigned in Jerusalem twenty-nine years” (2 Kings 14:2). On Edwin Thiele's widely used dates that is about 797 to 768 BC.[^wikipedia-amaziah-of-judah]",
+        "Thiele also has his son Uzziah reign beside him from about 792 BC, so most of those years were shared. Other scholars count the reigns differently, and the dates of this period still vary by a decade or more.[^wikipedia-uzziah] In Israel his reign overlaps Jehoash and then Jeroboam II (2 Kings 14:1, 17)."
+      ],
+      "family": [
+        "His father was King Joash, who had been killed by his own servants (2 Kings 12:20-21). “His mother's name was Jehoaddan; she was from Jerusalem” (2 Kings 14:2). His son Azariah, called Uzziah in Chronicles, reigned after him (2 Kings 14:21; 2 Chronicles 26:1).",
+        "The Talmud's rabbis held that the prophet Amoz was Amaziah's brother. If so, Amoz's son Isaiah was of the royal family.[^wikipedia-amaziah-of-judah]"
+      ],
+      "role": [
+        "As king, his first act was justice for his father: “As soon as the kingdom was firmly in his grasp, Amaziah executed the servants who had murdered his father the king” (2 Kings 14:5). Yet he spared their sons, keeping the Law: “each is to die for his own sin” (2 Kings 14:6).",
+        "He organized Judah's army by families and counted 300,000 men of twenty and older, “able to serve in the army, bearing the spear and shield” (2 Chronicles 25:5)."
+      ],
+      "story": [
+        "To make his army larger he “hired 100,000 mighty men of valor from Israel for a hundred talents of silver” (2 Chronicles 25:6). A man of God told him to send them back. Amaziah worried about the money. The answer came: “The LORD is able to give you much more than this” (2 Chronicles 25:9). He sent them home, and on the way they raided Judah's towns in anger (2 Chronicles 25:10, 13).",
+        "Then he marched on Edom. “Amaziah struck down 10,000 Edomites in the Valley of Salt. He took Sela in battle and called it Joktheel” (2 Kings 14:7). Chronicles adds that 10,000 more were thrown from a cliff (2 Chronicles 25:12).",
+        "Coming home, “he brought back the gods of the Seirites, set them up as his own gods, bowed before them, and burned sacrifices to them” (2 Chronicles 25:14). A prophet asked why he would seek gods that “could not deliver them from your hand” (2 Chronicles 25:15)."
+      ],
+      "words": [
+        "Amaziah cut the prophet off: “Have we made you the counselor to the king? Stop! Why be struck down?” (2 Chronicles 25:16). The prophet stopped, but warned that God had decided to destroy him.",
+        "Then he challenged Israel's king: “Come, let us meet face to face” (2 Kings 14:8). Jehoash answered with a story of a thistle in Lebanon that asked a cedar for its daughter and was trampled by a wild beast. “You have indeed defeated Edom, and your heart has become proud. Glory in that and stay at home” (2 Kings 14:9-10)."
+      ],
+      "character": [
+        "Both histories give him a mixed verdict. Kings says “he did what was right in the eyes of the LORD, but not as his father David had done” (2 Kings 14:3). Chronicles says the same, “but not wholeheartedly” (2 Chronicles 25:2).",
+        "He could listen: he gave up a hundred talents of silver at a prophet's word. But success made him proud, and he would not listen to the next prophet, or to Jehoash. Chronicles reads his stubbornness as God's judgment on Judah for seeking the gods of Edom: “this had come from God” (2 Chronicles 25:20)."
+      ],
+      "allies-rivals": [
+        "His enemies were Edom, which he beat, and Israel, which beat him. The hired troops from Israel he sent home turned on Judah's towns “from Samaria to Beth-horon” (2 Chronicles 25:13).",
+        "At Beth-shemesh “Judah was routed before Israel, and every man fled to his home” (2 Kings 14:12). Jehoash captured Amaziah, broke down four hundred cubits of Jerusalem's wall, and took the gold and silver of the temple and palace, with hostages, back to Samaria (2 Kings 14:13-14)."
+      ],
+      "end": [
+        "Amaziah “lived for fifteen years after the death of Jehoash” (2 Kings 14:17). Then “conspirators plotted against Amaziah in Jerusalem, and he fled to Lachish. But men were sent after him to Lachish, and they killed him there” (2 Kings 14:19). Chronicles dates the plot from “the time that Amaziah turned from following the LORD” (2 Chronicles 25:27).",
+        "“They carried him back on horses” and buried him with his fathers (2 Kings 14:20). Like his father Joash, he died at his own people's hands. The people made his sixteen-year-old son king (2 Kings 14:21)."
+      ],
+      "later": [
+        "Matthew's family line of Jesus leaves out Amaziah, with Ahaziah and Joash: “Joram the father of Uzziah” (Matthew 1:8).",
+        "Josephus, writing in the first century AD, retells the story and adds that Amaziah lived fifty-four years. He says Amaziah was killed for his changes in worship and his contempt for God.[^josephus-antiquities-9]"
+      ],
+      "outside": [
+        "No inscription or record outside the Bible names Amaziah, and his dates rest on the Bible's own reign lengths and its cross-references to Israel's kings.[^wikipedia-amaziah-of-judah] Sela, the Edomite stronghold he took, is placed by most scholars at es-Sela in southern Jordan.[^wikipedia-sela-edom]"
+      ],
+      "art": [
+        "Amaziah is rarely painted on his own. He appears with other kings of Judah in church art, such as a relief beside Jehoshaphat on a fountain in Hildesheim, Germany.[^wikipedia-amaziah-of-judah]"
+      ],
+      "questions": [
+        "Why might a victory make Amaziah more likely to bow to the gods he had just defeated?",
+        "Amaziah listened to one prophet and silenced the next. What changed?",
+        "What does Jehoash's story of the thistle and the cedar say about pride?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judah, son of Joash",
+      "when-where": "Jerusalem, about 797 to 768 BC",
+      "story": "Beat Edom, then lost to Israel"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "29 years",
+          "label": "his reign in Jerusalem, from age 25",
+          "source": "wikipedia-amaziah-of-judah"
+        },
+        {
+          "value": "about 792 BC",
+          "label": "Uzziah shares the throne, on Thiele's dates",
+          "source": "wikipedia-uzziah"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Amaziah won his battle, then bowed to the gods of the people he had beaten. The prophet's question is pointed: why seek gods “which could not deliver them from your hand” (2 Chronicles 25:15)?[^wikipedia-amaziah-of-judah]"
+      },
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "Did Amaziah rule alone? Edwin Thiele has his son Uzziah share the throne from about 792 BC. Other historians count the reigns differently, and the dates of this period still vary.[^wikipedia-amaziah-of-judah][^wikipedia-uzziah]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "A Talmudic tradition makes the prophet Amoz Amaziah's brother, which would make Isaiah his nephew and a prince of Judah.[^wikipedia-amaziah-of-judah]"
+      }
+    }
+  }
 }

@@ -7,7 +7,7 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "חִלְקִיָּהוּ",
+    "text": "חִלְקִיָּהוּ",
     "translit": "Ḥilqiyyahu"
   },
   "aliases": [],
@@ -17,23 +17,169 @@
     {
       "text": "Hilkiah the high priest found the Book of the Law in the house of the LORD and gave it to Shaphan the scribe.",
       "certainty": "scripture",
-      "refs": ["2Kgs 22:8"]
+      "refs": ["2Kgs 22:8"],
+      "section": "story"
     },
     {
       "text": "Hilkiah was among those sent to ask the prophetess Huldah about the book.",
       "certainty": "scripture",
-      "refs": ["2Kgs 22:14"]
+      "refs": ["2Kgs 22:14"],
+      "section": "allies-rivals"
     },
     {
       "text": "Josiah ordered Hilkiah to remove from the temple everything made for Baal and Asherah.",
       "certainty": "scripture",
-      "refs": ["2Kgs 23:4"]
+      "refs": ["2Kgs 23:4"],
+      "section": "story"
+    },
+    {
+      "text": "Josiah sent Shaphan to have Hilkiah count the money brought into the temple and pay it out for the repairs.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 22:3-7", "2Chr 34:8-11"],
+      "section": "role"
+    },
+    {
+      "text": "Chronicles lists Hilkiah in the high priestly line from Zadok: son of Shallum and father of Azariah.",
+      "certainty": "scripture",
+      "refs": ["1Chr 6:12-13"],
+      "section": "family"
+    },
+    {
+      "text": "Ezra the scribe's descent is traced through Seraiah and Azariah to Hilkiah.",
+      "certainty": "scripture",
+      "refs": ["Ezra 7:1"],
+      "section": "later"
+    },
+    {
+      "text": "Hilkiah found the book in Josiah's eighteenth year, about 622 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hilkiah"],
+      "section": "when-where"
+    },
+    {
+      "text": "Most scholars think the book Hilkiah found was a copy of Deuteronomy, or a text that became part of it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josiah", "wikipedia-hilkiah"],
+      "section": "outside"
+    },
+    {
+      "text": "A clay seal impression found in Jerusalem reads \"Azariah son of Hilkiah,\" and a seal ring reads \"Hanan son of Hilkiah the priest.\" Some link both to the high priest's sons.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hilkiah"],
+      "section": "outside"
+    },
+    {
+      "text": "Was the book truly found, or written for the reform?",
+      "certainty": "debated",
+      "refs": ["2Kgs 22:8"],
+      "sources": ["wikipedia-josiah", "wikipedia-book-of-deuteronomy"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "An older book, found",
+          "text": "Many of its laws are older than the collection, and many scholars place the code's writing under Hezekiah or Manasseh, or trace its roots to the northern kingdom.",
+          "sources": ["wikipedia-book-of-deuteronomy"]
+        },
+        {
+          "label": "Written for the reform",
+          "text": "William Dever and others argue that priests wrote it in Moses' name and placed it in the temple to be found. Some recent scholars read the whole account as largely legend.",
+          "sources": ["wikipedia-josiah"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["2Kgs 22-23", "2Chr 34"],
-    "people": ["josiah"],
-    "places": ["jerusalem-temple"]
+    "passages": ["2Kgs 22-23", "2Chr 34", "2Chr 35:8", "1Chr 6:13", "Ezra 7:1"],
+    "people": ["josiah", "shaphan", "huldah", "ezra"],
+    "places": ["jerusalem-temple", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Hilkiah was high priest in Jerusalem under King Josiah. In Josiah's eighteenth year, about 622 BC, while money was being paid out to repair the temple, he found “the Book of the Law” there and gave it to Shaphan the scribe (2 Kings 22:8). Its words shook the king, Hilkiah went to ask the prophetess Huldah about it, and he then cleared the temple of everything made for Baal and Asherah.[^wikipedia-hilkiah]"
+      ],
+      "when-where": [
+        "Hilkiah served in the temple Solomon built in Jerusalem, during the reign of Josiah, about 640 to 609 BC.[^wikipedia-josiah]",
+        "The finding came “in the eighteenth year of his reign” (2 Kings 22:3), usually dated about 622 BC.[^wikipedia-hilkiah]"
+      ],
+      "family": [
+        "Chronicles places him in the priestly line of Zadok: “Shallum was the father of Hilkiah, Hilkiah was the father of Azariah” (1 Chronicles 6:13). His grandson Seraiah was the father of Jehozadak, who “went into captivity” when Nebuchadnezzar took Judah (1 Chronicles 6:14-15).",
+        "The name was common, and the Bible has several Hilkiahs. Eliakim's father in Hezekiah's day and Jeremiah's father, “one of the priests in Anathoth” (Jeremiah 1:1), are named Hilkiah too. Some have linked Jeremiah's father with the high priest, but Chronicles does not, and he may be another man.[^wikipedia-hilkiah]"
+      ],
+      "role": [
+        "As high priest Hilkiah kept the temple's money. The king told Shaphan, “Go up to Hilkiah the high priest and have him count the money that has been brought into the house of the LORD” (2 Kings 22:4). The money paid carpenters, builders and masons for timber and stone.",
+        "At Josiah's great Passover, “Hilkiah, Zechariah, and Jehiel, the chief officials of the house of God,” gave the priests 2,600 Passover offerings and 300 bulls (2 Chronicles 35:8)."
+      ],
+      "story": [
+        "Chronicles says the book turned up “While they were bringing out the money that had been taken into the house of the LORD” (2 Chronicles 34:14). Hilkiah gave it to Shaphan, who read it, then read it to the king. Josiah “tore his clothes” (2 Kings 22:11).",
+        "The king sent Hilkiah, Shaphan and three others to ask the LORD. They went to Huldah, who said calamity would come on Jerusalem, but not in Josiah's days (2 Kings 22:14-20). Josiah read the book to the people and made a covenant.",
+        "Then “the king commanded Hilkiah the high priest, the priests second in rank, and the doorkeepers to remove from the temple of the LORD all the articles made for Baal, Asherah, and all the host of heaven” (2 Kings 23:4). Josiah burned them in the Kidron fields."
+      ],
+      "words": [
+        "Only one sentence of Hilkiah's is recorded, his news to the scribe: “I have found the Book of the Law in the house of the LORD!” (2 Kings 22:8). Chronicles calls it “the Book of the Law of the LORD given by Moses” (2 Chronicles 34:14).",
+        "Shaphan passed it on to the king in plain words: “Hilkiah the priest has given me a book” (2 Kings 22:10)."
+      ],
+      "character": [
+        "The Bible gives Hilkiah no speeches and no inner life. What it shows is a priest who handled the temple's money, saw at once what he had found, and passed it on to the king's scribe rather than keeping it in the priests' hands.",
+        "When the king sent him to ask the LORD, he went with royal officials to a woman prophet, Huldah, and brought back a hard answer. When the king ordered the temple cleansed, he did it."
+      ],
+      "allies-rivals": [
+        "His partners were the king's men: “Hilkiah the priest, Ahikam son of Shaphan, Achbor son of Micaiah, Shaphan the scribe, and Asaiah the servant of the king” (2 Kings 22:12). Together they went to Huldah, who lived “in the Second District” of Jerusalem (2 Kings 22:14).",
+        "The Bible names no personal rival. What he worked against were the objects of other worship in the LORD's own house: things made for Baal, for Asherah and for “all the host of heaven” (2 Kings 23:4)."
+      ],
+      "end": [
+        "The Bible does not tell how or when Hilkiah died. His son Azariah is listed after him in the high priestly line (1 Chronicles 6:13), and “Azariah son of Hilkiah” is called “the chief official of God’s temple” (1 Chronicles 9:11). Azariah probably succeeded him.[^wikipedia-hilkiah]",
+        "Josiah died at Megiddo (2 Kings 23:29), about 609 BC, and about 586 BC Babylon destroyed the temple where the book was found.[^wikipedia-josiah][^wikipedia-hilkiah]"
+      ],
+      "later": [
+        "Kings remembers him as the finder. Josiah's reform was done “to carry out the words of the law written in the book that Hilkiah the priest had found in the house of the LORD” (2 Kings 23:24).",
+        "After the exile, Ezra the scribe's line is given as “Ezra son of Seraiah, the son of Azariah, the son of Hilkiah” (Ezra 7:1). In 1805 W. M. L. de Wette argued that the book Hilkiah found was Deuteronomy's law code. Since then most scholars have dated that code to Jerusalem in the 7th century BC.[^wikipedia-book-of-deuteronomy]"
+      ],
+      "outside": [
+        "Most scholars think Hilkiah's book was a copy of Deuteronomy or a text that became part of it.[^wikipedia-josiah] Whether it was old or new is debated. Some trace its laws to the northern kingdom or to Hezekiah's reign; others, like William Dever, think priests wrote it in Moses' name and placed it to be found.[^wikipedia-book-of-deuteronomy][^wikipedia-josiah]",
+        "Among 51 clay seal impressions dug up in Jerusalem in 1982, one reads “Azariah son of Hilkiah.” A seal ring reads “Hanan son of Hilkiah the priest.” Some link these to the high priest's family.[^wikipedia-hilkiah]"
+      ],
+      "questions": [
+        "How could a book of the Law be lost inside the temple?",
+        "Why do you think Josiah tore his clothes on hearing it?",
+        "What does it take to hear an old word as if for the first time?"
+      ]
+    },
+    "hover": {
+      "role": "High priest under Josiah",
+      "when-where": "Jerusalem, about 622 BC",
+      "story": "Found the Book of the Law"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 622 BC",
+          "label": "the book found, Josiah's eighteenth year",
+          "source": "wikipedia-hilkiah"
+        }
+      ],
+      "outside": [
+        {
+          "value": "51",
+          "label": "seal impressions in the 1982 Jerusalem find",
+          "source": "wikipedia-hilkiah"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Several Hilkiahs appear in the Bible. Jeremiah's father was a priest named Hilkiah from Anathoth (Jeremiah 1:1). Some link him with the high priest; Chronicles does not, and he may be another man.[^wikipedia-hilkiah]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was the book found or written for the reform? Many think its laws are older, from Hezekiah's day or the north; others, like William Dever, think priests wrote it in Moses' name to be found.[^wikipedia-book-of-deuteronomy][^wikipedia-josiah]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "In 1805 W. M. L. de Wette argued that Hilkiah's book was Deuteronomy's law code. Since then most scholars have dated the code to Jerusalem in the 7th century BC.[^wikipedia-book-of-deuteronomy]"
+      }
+    }
+  }
 }

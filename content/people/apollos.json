@@ -17,18 +17,218 @@
     {
       "text": "Apollos, a native of Alexandria, was an eloquent man well versed in the Scriptures.",
       "certainty": "scripture",
-      "refs": ["Acts 18:24-25"]
+      "refs": ["Acts 18:24-25"],
+      "section": "when-where"
     },
     {
       "text": "Priscilla and Aquila took him aside and explained the way of God more accurately.",
       "certainty": "scripture",
-      "refs": ["Acts 18:26"]
+      "refs": ["Acts 18:26"],
+      "section": "story"
+    },
+    {
+      "text": "He taught accurately about Jesus, though he knew only the baptism of John.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:25"],
+      "section": "role"
+    },
+    {
+      "text": "In Achaia he was a great help to the believers, proving from the Scriptures in public debate that Jesus is the Christ.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:27-28"],
+      "section": "story"
+    },
+    {
+      "text": "Paul wrote, “I planted the seed and Apollos watered it, but God made it grow.”",
+      "certainty": "scripture",
+      "refs": ["1Cor 3:6"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Some in Corinth said “I follow Apollos,” and Paul answered that he and Apollos were only servants.",
+      "certainty": "scripture",
+      "refs": ["1Cor 1:12", "1Cor 3:4-5"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Paul urged Apollos to go back to Corinth, but he was not inclined to go then.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:12"],
+      "section": "words"
+    },
+    {
+      "text": "Paul asked Titus to equip Zenas the lawyer and Apollos for their journey.",
+      "certainty": "scripture",
+      "refs": ["Titus 3:13"],
+      "section": "end"
+    },
+    {
+      "text": "He probably reached Ephesus about AD 52 or 53, and Paul wrote 1 Corinthians about AD 55.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-apollos"],
+      "section": "when-where"
+    },
+    {
+      "text": "Did Apollos write Hebrews?",
+      "certainty": "debated",
+      "sources": ["wikipedia-authorship-of-hebrews", "wikipedia-apollos"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "Perhaps Apollos",
+          "text": "Martin Luther proposed Apollos, a learned Alexandrian skilled in the Scriptures, and some later scholars have agreed. No early writer names him.",
+          "sources": ["wikipedia-authorship-of-hebrews", "wikipedia-apollos"]
+        },
+        {
+          "label": "Someone else, or unknown",
+          "text": "Tradition long named Paul; Tertullian suggested Barnabas, and Harnack Priscilla. Many critics follow Origen: only God knows who wrote it.",
+          "sources": ["wikipedia-authorship-of-hebrews"]
+        }
+      ]
+    },
+    {
+      "text": "How many parties were there in Corinth?",
+      "certainty": "debated",
+      "refs": ["1Cor 1:12"],
+      "sources": ["wikipedia-apollos"],
+      "section": "allies-rivals",
+      "positions": [
+        {
+          "label": "Four",
+          "text": "Paul names four slogans, for Paul, Apollos, Cephas and Christ, and many read them as four groups.",
+          "sources": ["wikipedia-apollos"]
+        },
+        {
+          "label": "Really two",
+          "text": "Ronald Knox argued there were only two parties, one for Paul and one for Apollos, whose followers claimed to be simply for Christ.",
+          "sources": ["wikipedia-apollos"]
+        }
+      ]
+    },
+    {
+      "text": "Jerome says Apollos withdrew to Crete with Zenas over the divisions in Corinth, and came back once they were healed.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-apollos"],
+      "section": "later"
+    },
+    {
+      "text": "The Orthodox church counts him among the Seventy and keeps his feast on December 8.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-apollos"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["Acts 18:24-25", "Acts 18:26"],
-    "people": ["priscilla", "aquila"],
-    "places": ["ephesus", "corinth"]
+    "passages": [
+      "Acts 18:24-28",
+      "Acts 19:1",
+      "1Cor 1:12",
+      "1Cor 3:4-9",
+      "1Cor 3:22",
+      "1Cor 4:6",
+      "1Cor 16:12",
+      "Titus 3:13"
+    ],
+    "people": [
+      "priscilla",
+      "aquila",
+      "paul",
+      "peter",
+      "john-the-baptist",
+      "zenas",
+      "titus"
+    ],
+    "places": ["ephesus", "corinth", "achaia", "crete"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Apollos was a Jewish teacher from Alexandria in Egypt, eloquent and well versed in the Scriptures. In Ephesus he taught about Jesus while knowing only John's baptism, until Priscilla and Aquila taught him more fully. He went on to Corinth, where he became so admired that some believers rallied behind his name. Paul counted him a fellow worker: “I planted the seed and Apollos watered it” (1 Corinthians 3:6).[^wikipedia-apollos]"
+      ],
+      "when-where": [
+        "Acts calls him “a native of Alexandria,” the great Greek-speaking city of Egypt with a large Jewish community (Acts 18:24). He probably came to Ephesus about AD 52 or 53, while Paul was away travelling.[^wikipedia-apollos]",
+        "From Ephesus he crossed to Achaia, the Roman province of southern Greece, and worked in Corinth, its capital (Acts 18:27; 19:1). Paul wrote 1 Corinthians about AD 55, from Ephesus, with Apollos close enough to be urged to visit Corinth again (1 Corinthians 16:8, 12).[^wikipedia-apollos]"
+      ],
+      "family": [
+        "The New Testament says nothing of his family, only that he was “a Jew named Apollos” (Acts 18:24). Pope Benedict XVI suggested his name was probably a short form of Apollonius or Apollodorus.[^wikipedia-apollos]",
+        "His spiritual family is clearer. Priscilla and Aquila became his teachers, and Paul calls him “our brother Apollos” (1 Corinthians 16:12)."
+      ],
+      "role": [
+        "Apollos was a teacher and debater. “He had been instructed in the way of the Lord and was fervent in spirit. He spoke and taught accurately about Jesus, though he knew only the baptism of John” (Acts 18:25).",
+        "How he first learned of Jesus is not told. Some scholars suggest a pilgrimage to Jerusalem, or followers of Jesus and John reaching Alexandria.[^wikipedia-apollos] In Corinth his gift was public argument: “proving from the Scriptures that Jesus is the Christ” (Acts 18:28)."
+      ],
+      "story": [
+        "In Ephesus “he began to speak boldly in the synagogue.” Priscilla and Aquila heard him, and “they took him aside and explained to him the way of God more accurately” (Acts 18:26). Acts does not say what they added, or whether he was baptized again.",
+        "When he wanted to cross to Achaia, the believers in Ephesus wrote ahead to welcome him. “On his arrival, he was a great help to those who by grace had believed. For he powerfully refuted the Jews in public debate” (Acts 18:27-28).",
+        "Right after, Paul found disciples in Ephesus who knew only “the baptism of John” and baptized them in Jesus' name (Acts 19:1-5). Acts sets the two stories side by side without linking them."
+      ],
+      "words": [
+        "No words of Apollos are recorded. What we have is Paul's report: “I strongly urged him to go to you with the brothers. He was not at all inclined to go now, but he will go when he has the opportunity” (1 Corinthians 16:12).",
+        "Paul does not explain the refusal, and he shows no ill feeling over it: in the same breath he calls him “our brother Apollos.”"
+      ],
+      "character": [
+        "Luke describes him with warm words: “an eloquent man, well versed in the Scriptures” and “fervent in spirit” (Acts 18:24-25). Some scholars think an educated Alexandrian Jew would have learned the allegorical style of Philo, the Jewish philosopher of that city.[^wikipedia-apollos]",
+        "He was also teachable. A gifted public speaker, he let a tentmaking couple take him aside and correct him (Acts 18:26)."
+      ],
+      "allies-rivals": [
+        "Apollos and Paul were partners, not rivals, but the church in Corinth set them against each other. Some said “I follow Paul,” others “I follow Apollos,” “I follow Cephas,” or “I follow Christ” (1 Corinthians 1:12). Scholars debate whether these were four parties or really two.[^wikipedia-apollos]",
+        "Paul's answer was to put both men in their place: “What then is Apollos? And what is Paul? They are servants through whom you believed” (1 Corinthians 3:5). He applied the lesson to “myself and Apollos,” so they would not “take pride in one man over another” (1 Corinthians 4:6)."
+      ],
+      "end": [
+        "Apollos last appears in Paul's letter to Titus in Crete: “Do your best to equip Zenas the lawyer and Apollos, so that they will have everything they need” (Titus 3:13). He was still on the road, still trusted by Paul.",
+        "The Bible does not tell how or where he died. Tradition places his death in Corinth.[^wikipedia-apollos]"
+      ],
+      "later": [
+        "Jerome says Apollos left Corinth for Crete with Zenas because of the divisions, and returned once Paul's letters had healed them. Less likely traditions make him a bishop of Duras, Iconium or Caesarea.[^wikipedia-apollos]",
+        "Martin Luther thought Apollos might have written Hebrews. Some later scholars have agreed. But no early writer names him, so the question stays open.[^wikipedia-authorship-of-hebrews] The Orthodox church counts him among the Seventy and keeps his feast on December 8. Some Lutherans remember him with Priscilla and Aquila on February 13.[^wikipedia-apollos]"
+      ],
+      "outside": [
+        "No writing by Apollos survives, and no source outside the New Testament from his own time mentions him. All we know of him comes from Acts, 1 Corinthians and Titus.[^wikipedia-apollos]"
+      ],
+      "art": [
+        "Apollos is seldom shown on his own in art. The churches that honour him do so mostly in their calendars: the Orthodox count him among the Seventy, and he is not to be confused with Saint Apollo of Egypt, a monk who died in 395.[^wikipedia-apollos]"
+      ],
+      "questions": [
+        "What does it say about Apollos that he let Priscilla and Aquila correct him?",
+        "Why do you think the Corinthians wanted to line up behind favourite teachers?",
+        "What did Paul mean by “I planted the seed and Apollos watered it”?"
+      ]
+    },
+    "hover": {
+      "role": "Teacher from Alexandria",
+      "when-where": "Ephesus and Corinth, about AD 52",
+      "story": "Taught by Priscilla and Aquila"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about AD 52",
+          "label": "he arrives in Ephesus, or AD 53",
+          "source": "wikipedia-apollos"
+        }
+      ],
+      "allies-rivals": [
+        {
+          "value": "4 slogans",
+          "label": "Paul, Apollos, Cephas and Christ in Corinth",
+          "source": "wikipedia-apollos"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Apollos already “taught accurately about Jesus” (Acts 18:25). Priscilla and Aquila did not shame him in public: they “took him aside” and taught him “more accurately.”[^wikipedia-apollos]"
+      },
+      "later": {
+        "kind": "in-dispute",
+        "text": "Did Apollos write Hebrews? Martin Luther thought so, as have some later scholars. Others name Paul, Barnabas or Priscilla, and many follow Origen: only God knows.[^wikipedia-authorship-of-hebrews]"
+      },
+      "allies-rivals": {
+        "kind": "did-you-know",
+        "text": "Paul never criticizes Apollos. His complaint is with the Corinthians, who turned two co-workers into team captains (1 Corinthians 3:4-5).[^wikipedia-apollos]"
+      }
+    }
+  }
 }
