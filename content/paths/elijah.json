@@ -84,7 +84,10 @@
           "section": "world"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "bridge": {
+        "after": "So the prophet begins by being fed, first by ravens and then by a widow with almost nothing. He has been sent out, and he has learned where his bread comes from. Next, the drought that he announced comes to a head."
+      }
     },
     {
       "id": "elijah-on-carmel",
@@ -158,7 +161,11 @@
           "section": "world"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "bridge": {
+        "before": "Elijah has spent the drought hidden and fed. Now God sends him out of hiding, back to the king who has been hunting him, and the whole country is waiting to see whose word holds.",
+        "after": "The fire has fallen and the rain has come, and it looks like the story's high point. It is not. Right after it, the one who stood alone against 450 prophets hears a threat from a queen and runs."
+      }
     },
     {
       "id": "a-whisper-at-horeb",
@@ -250,7 +257,11 @@
           ]
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "bridge": {
+        "before": "The victory on Carmel changed the sky but not Jezebel. Elijah, who stood so firmly, is now alone and afraid, as far from the mountain crowd as he can get.",
+        "after": "God did not answer Elijah's despair with another fire. He gave him food, a mountain, a whisper and new work. A man who thought he was finished is sent back, not alone after all."
+      }
     },
     {
       "id": "the-vineyard-at-jezreel",
@@ -336,7 +347,11 @@
           ]
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "bridge": {
+        "before": "Elijah goes back to the work he wanted to quit, and this time it is not about fire or rain. It is about a man named Naboth and a vineyard, a small thing that shows what the throne is willing to do.",
+        "after": "Ahab tears his clothes and God delays the disaster. Even here the story leans toward mercy: a king who has done wrong is heard when he humbles himself. The prophet has spoken, and the next king will test it."
+      }
     },
     {
       "id": "elijah-and-the-god-of-ekron",
@@ -404,7 +419,11 @@
           "section": "world"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "bridge": {
+        "before": "Ahab's reign has ended, but the question Elijah carried through it has not. A new king is hurt and asks the wrong god what will happen to him.",
+        "after": "Elijah's work with kings is nearly done. The road now turns toward a quieter ending, with a friend walking beside him who will not turn back."
+      }
     },
     {
       "id": "elijah-taken-up",
@@ -484,7 +503,11 @@
           "section": "world"
         }
       ],
-      "minutes": 10
+      "minutes": 10,
+      "bridge": {
+        "before": "The last stretch of Elijah's journey has no king in it, only Elisha, who will not leave his side, and a river the two of them have to cross.",
+        "after": "The prophet is gone, but the story is not. Elisha picks up the cloak and the work. And Israel keeps watching for Elijah, which is where the last stop goes."
+      }
     },
     {
       "id": "elijah-comes-back",
@@ -602,8 +625,17 @@
           ]
         }
       ],
-      "minutes": 14
+      "minutes": 14,
+      "bridge": {
+        "before": "Elijah did not die, so Israel kept waiting for him to return. The story that seemed to end on the far side of the Jordan has one more road to walk.",
+        "after": "Elijah, who began by being sent into a drought, ends on a mountain beside Jesus. The journey comes round to where it points."
+      }
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "structure": {
+    "name": "The hero's journey",
+    "why": "His life has the old shape of a call, trials, a low point and a return: sent out, tested on Carmel, broken at Horeb, then back at the work."
+  },
+  "lesson": "Elijah's story is not about a man who never wavered. God feeds him by ravens, answers him in fire, and then meets him, worn out and afraid, in a still, small voice. The same God who sends the fire also sends rest, a friend and a next task. What holds the story together is God's faithfulness, to the prophet and to the people, and the promise it leaves open for Jesus."
 }

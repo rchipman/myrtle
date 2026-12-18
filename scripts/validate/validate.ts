@@ -1124,6 +1124,20 @@ export function validate(
   for (const p of content.paths) {
     const arcIds = new Set(p.arcs.map((a) => a.id));
     const roadIds = new Set(p.sessions.map((s) => s.id));
+    // The bar for a path told as a story (path-own-content): a named
+    // structure, a lesson, and a bridge into every stop but the first.
+    if (p.lesson && !p.structure)
+      err(p.file, "lesson", "a lesson needs the path's structure");
+    if (p.structure) {
+      if (!p.lesson)
+        err(p.file, "lesson", "a path with a structure closes on its lesson");
+      p.sessions.forEach((s, i) => {
+        if (i > 0 && !s.bridge?.before)
+          err(p.file, `sessions.${i}.bridge.before`, "bridge into this stop");
+      });
+      prose(p.file, "structure", [p.structure.why]);
+      if (p.lesson) prose(p.file, "lesson", [p.lesson]);
+    }
     p.arcs.forEach((a, i) => {
       if (a.award && !content.awards.some((w) => w.id === a.award))
         err(p.file, `arcs.${i}.award`, `unknown award "${a.award}"`);
@@ -1215,6 +1229,12 @@ export function validate(
       }
       prose(p.file, `${at}.recap`, [s.recap]);
       if (s.world) prose(p.file, `${at}.world`, [s.world]);
+      if (s.bridge)
+        prose(
+          p.file,
+          `${at}.bridge`,
+          [s.bridge.before, s.bridge.after].filter((t): t is string => !!t),
+        );
       // Its own facts from outside the Bible are sourced claims, held to the
       // key ideas' standard, each naming the field it backs (Rob, 2026-12-11).
       s.claims.forEach((c, j) => {

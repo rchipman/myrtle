@@ -1266,6 +1266,19 @@ export const Session = z.object({
         .optional(),
     })
     .optional(),
+  /**
+   * Optional: the path's connective tissue (path-own-content, Rob 2026-12-18).
+   * `before` opens the stop: it carries the thread from the last stop and sets
+   * up this one, so the ideas read as one story; shown under "Where we are".
+   * `after` closes it: what this stop changed and what it leaves open, shown
+   * at Reflect. Plain story words from the text; outside facts go in `world`.
+   */
+  bridge: z
+    .object({
+      before: z.string().min(30).max(420).optional(),
+      after: z.string().min(30).max(420).optional(),
+    })
+    .optional(),
   /** "Check": quiz ids. Spaced review from earlier sessions is added at runtime. */
   quizzes: z.array(Id).default([]),
   /** "Reflect": one optional question; the answer stays in the browser. */
@@ -1311,6 +1324,21 @@ export const Path = z.object({
   /** A painted scene (content/art/scenes.json) for the path's card. */
   scene: Id.optional(),
   sessions: z.array(Session).min(1),
+  /**
+   * Optional: the story shape the path is told in (three acts, the hero's
+   * journey, a countdown, a braid...), named with one line on why it fits what
+   * the path is trying to convey (path-own-content). A path with a structure
+   * also has a `lesson`, the thing it set out to show, said as what the story
+   * shows, never a moral bolted on.
+   */
+  structure: z
+    .object({
+      name: z.string().min(3).max(40),
+      why: z.string().min(20).max(240),
+    })
+    .optional(),
+  /** What the path set out to show; closes the last stop. Needs `structure`. */
+  lesson: z.string().min(40).max(500).optional(),
   /**
    * Optional: the path's arcs, in order (The Whole Story's seven). Each
    * session names its arc; an arc can earn its own award.

@@ -63,4 +63,17 @@ describe("sessionText", () => {
       ["seeIt", "Moab, across the Jordan."],
     ]);
   });
+
+  it("includes a stop's bridge under its own field", () => {
+    expect(
+      sessionText({
+        recap: "Last time, Ruth stayed.",
+        bridge: { before: "Before text.", after: "After text." },
+      }),
+    ).toEqual([
+      ["recap", "Last time, Ruth stayed."],
+      ["bridge", "Before text."],
+      ["bridge", "After text."],
+    ]);
+  });
 });

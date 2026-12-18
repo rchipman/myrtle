@@ -63,6 +63,7 @@ export const SESSION_TEXT_FIELDS = [
   "world",
   "seeIt",
   "reflect",
+  "bridge",
 ] as const;
 export type SessionTextField = (typeof SESSION_TEXT_FIELDS)[number];
 
@@ -73,11 +74,14 @@ export function sessionText(s: {
   world?: string;
   seeIt?: { caption: string };
   reflect?: string;
+  bridge?: { before?: string; after?: string };
 }): [SessionTextField, string][] {
   const out: [SessionTextField, string][] = [["recap", s.recap]];
   if (s.when) out.push(["when", s.when]);
   if (s.world) out.push(["world", s.world]);
   if (s.seeIt) out.push(["seeIt", s.seeIt.caption]);
   if (s.reflect) out.push(["reflect", s.reflect]);
+  if (s.bridge?.before) out.push(["bridge", s.bridge.before]);
+  if (s.bridge?.after) out.push(["bridge", s.bridge.after]);
   return out;
 }

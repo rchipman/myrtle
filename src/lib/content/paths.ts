@@ -103,6 +103,8 @@ function buildVisiblePath(id: string): VisiblePath | null {
     ...(path.follows && { follows: path.follows }),
     status: path.status,
     ...(path.scene && { scene: path.scene }),
+    ...(path.structure && { structure: path.structure }),
+    ...(path.lesson && { lesson: path.lesson }),
     arcs: path.arcs,
     sessions,
     sideStops: withIdeas(path.sideStops),

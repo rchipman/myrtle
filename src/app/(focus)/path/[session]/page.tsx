@@ -428,6 +428,11 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               {session.recap}
             </DropCapParagraph>
           </div>
+          {session.bridge?.before && (
+            <p className="mt-(--space-4) border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
+              {session.bridge.before}
+            </p>
+          )}
         </>
       ),
     },
@@ -609,6 +614,19 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       title: "A moment to reflect",
       content: (
         <>
+          {session.bridge?.after && (
+            <p className="mb-(--space-4) border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
+              {session.bridge.after}
+            </p>
+          )}
+          {!side && n === path.sessions.length && path.lesson && (
+            <section className="mb-(--space-5)">
+              <h3 className="type-ui-label text-ink-muted">
+                What the story showed
+              </h3>
+              <p className="mt-(--space-2)">{path.lesson}</p>
+            </section>
+          )}
           <p className="mb-(--space-4) type-ui-caption text-ink-muted">
             Optional. Write as much or as little as you like.
           </p>
