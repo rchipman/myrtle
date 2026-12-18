@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "יוֹאָשׁ",
-    "translit": "Yoʾash"
+    "translit": "Yoʾash",
+    "meaning": "given by the LORD"
   },
   "aliases": ["Jehoash"],
   "placeholder": "boy",
@@ -17,38 +18,208 @@
     {
       "text": "His aunt Jehosheba hid him in the house of the LORD for six years.",
       "certainty": "scripture",
-      "refs": ["2Kgs 11:2-3"]
+      "refs": ["2Kgs 11:2-3"],
+      "section": "story"
     },
     {
       "text": "Jehoiada brought him out, crowned him and proclaimed him king.",
       "certainty": "scripture",
-      "refs": ["2Kgs 11:12"]
+      "refs": ["2Kgs 11:12"],
+      "section": "story"
     },
     {
       "text": "Joash did what was right all the days Jehoiada the priest instructed him.",
       "certainty": "scripture",
-      "refs": ["2Kgs 12:2"]
+      "refs": ["2Kgs 12:2"],
+      "section": "character"
     },
     {
       "text": "Jehoiada set a chest with a hole in its lid beside the altar to collect money for the repairs.",
       "certainty": "scripture",
-      "refs": ["2Kgs 12:9"]
+      "refs": ["2Kgs 12:9"],
+      "section": "story"
+    },
+    {
+      "text": "After Jehoiada died, Joash had Jehoiada's son Zechariah stoned in the temple courtyard.",
+      "certainty": "scripture",
+      "refs": ["2Chr 24:20-22"],
+      "section": "story"
     },
     {
       "text": "His own servants killed him.",
       "certainty": "scripture",
-      "refs": ["2Kgs 12:20-21"]
+      "refs": ["2Kgs 12:20-21"],
+      "section": "end"
     },
     {
       "text": "He is also called Jehoash. His reign is dated about 835 to 796 BC on Thiele's dating.",
       "certainty": "consensus",
-      "sources": ["wikipedia-jehoash-of-judah"]
+      "sources": ["wikipedia-jehoash-of-judah"],
+      "section": "when-where"
+    },
+    {
+      "text": "A midrash says the officials of Judah told Joash he must be a god, since he had lived in the Holy of Holies and come out alive.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-jehoash-of-judah"],
+      "section": "later"
+    },
+    {
+      "text": "Is the Jehoash Inscription, a stone tablet describing temple repairs like those of 2 Kings 12, genuine?",
+      "certainty": "debated",
+      "refs": ["2Kgs 12:4-16"],
+      "sources": ["wikipedia-jehoash-inscription"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A modern forgery",
+          "text": "An Israel Antiquities Authority commission declared it a forgery in 2003, citing spelling errors, mixed letter forms and a coating that wiped off by hand. Frank Cross, Ed Greenstein and Christopher Rollston also judged the writing wrong for the period.",
+          "sources": ["wikipedia-jehoash-inscription"]
+        },
+        {
+          "label": "Possibly genuine",
+          "text": "Some geologists, among them Wolfgang Krumbein, found the coating continuous in the letters and radiocarbon dated it to before Christ. Ronny Reich doubted a forger could be so skilled, and Victor Sasson suggested it could be a later copy of a real text.",
+          "sources": ["wikipedia-jehoash-inscription"]
+        }
+      ]
+    },
+    {
+      "text": "Is the “Zechariah son of Berechiah” of Matthew 23:35 the Zechariah whom Joash had stoned?",
+      "certainty": "debated",
+      "refs": ["Matt 23:35", "Luke 11:50-51", "2Chr 24:20-22", "Zech 1:1"],
+      "sources": ["wikipedia-zechariah-ben-jehoiada"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "Yes, Jehoiada's son",
+          "text": "Most modern Christian commentators think so. Chronicles is the last book of the Hebrew Bible, so a list from Abel to Zechariah would run from the first murder in the Bible to the last. Jerome reports that one early gospel read “son of Jehoiada.”",
+          "sources": ["wikipedia-zechariah-ben-jehoiada"]
+        },
+        {
+          "label": "Another Zechariah",
+          "text": "The prophet Zechariah was the son of Berechiah (Zechariah 1:1), and some take Matthew to mean him. Orthodox tradition names Zechariah the father of John the Baptist, and Adam Clarke pointed to a Zacharias killed in the temple in the late AD 60s.",
+          "sources": ["wikipedia-zechariah-ben-jehoiada"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["2Kgs 11-12"],
-    "people": ["jehoiada", "jehosheba", "athaliah", "hazael"],
-    "places": ["jerusalem", "jerusalem-temple"]
+    "passages": [
+      "2Kgs 11-12",
+      "2Chr 22:10-12",
+      "2Chr 23",
+      "2Chr 24",
+      "Matt 23:35"
+    ],
+    "people": [
+      "jehoiada",
+      "jehosheba",
+      "athaliah",
+      "hazael",
+      "zechariah-2chr-24-20",
+      "amaziah"
+    ],
+    "places": ["jerusalem", "jerusalem-temple", "beersheba", "gath", "damascus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Joash became king of Judah at seven. As a baby he was the only royal son to escape when his grandmother Athaliah seized the throne. His aunt hid him in the temple for six years, and then the priest Jehoiada crowned him in a sudden coup. While Jehoiada lived, Joash ruled well and repaired the temple. After Jehoiada died, he turned away, had Jehoiada's son stoned, and was himself killed by his own servants.[^wikipedia-jehoash-of-judah]"
+      ],
+      "when-where": [
+        "Joash reigned in Jerusalem for forty years (2 Kings 12:1). Edwin Thiele dated his reign about 835 to 796 BC, and William Albright about 837 to 800 BC. He was born in Jerusalem about 843 BC.[^wikipedia-jehoash-of-judah]",
+        "His world was the palace and the temple in Jerusalem. Work there points to a growing city in his time. Carbon dates put a great dam wall at the Pool of Siloam about 800 to 795 BC.[^wikipedia-jehoash-of-judah] He was killed at Beth-millo, “on the road down to Silla” (2 Kings 12:20)."
+      ],
+      "family": [
+        "His father was Ahaziah king of Judah, and his mother was Zibiah from Beersheba (2 Kings 12:1). His grandmother was Athaliah, “the granddaughter of Omri king of Israel,” from the royal house of Ahab in the north, who tried to wipe out the royal line (2 Kings 8:18, 26; 11:1). His aunt Jehosheba, Ahaziah's sister, was married to Jehoiada the priest (2 Chronicles 22:11).",
+        "Jehoiada chose two wives for him, and he had sons and daughters (2 Chronicles 24:3). One wife, Jehoaddan of Jerusalem, was the mother of his son and heir Amaziah (2 Kings 14:2). The Talmud adds that the prophet Amoz was Amaziah's brother, which would make Isaiah of royal blood.[^wikipedia-jehoash-of-judah]",
+        "He is not Jehoash son of Jehoahaz, king of Israel in the north, who began to reign in Joash's thirty-seventh year (2 Kings 13:10). The two kings had the same name."
+      ],
+      "role": [
+        "Joash was the eighth king of Judah.[^wikipedia-jehoash-of-judah] His survival kept David's royal line alive: for six years Athaliah ruled and he was the last hidden heir (2 Kings 11:3).",
+        "He was also a temple builder. Under him the house of the LORD was repaired after years of neglect, and Chronicles says Athaliah's sons had broken into it and used its holy things for the Baals (2 Chronicles 24:7)."
+      ],
+      "story": [
+        "When her son Ahaziah died, Athaliah set out to kill all the royal heirs. Jehosheba “stole him away” with his nurse and hid him in a bedroom, then in the house of the LORD for six years (2 Kings 11:1-3).",
+        "In the seventh year Jehoiada gathered the guards, armed them with King David's spears and shields from the temple, and brought out the boy. He “put the crown on him,” gave him the Testimony and “proclaimed him king,” and the people shouted, “Long live the king!” Athaliah cried “Treason!” and was taken out and killed (2 Kings 11:4-16). The people tore down the temple of Baal (2 Kings 11:18).",
+        "Joash ordered the priests to use the temple gifts for repairs. By his twenty-third year nothing had been done, so Jehoiada set a chest with a hole in its lid beside the altar, and the money went straight to the carpenters, masons and stonecutters (2 Kings 12:4-12). Chronicles tells it as a tax from Moses' day, gladly paid until the chest was full (2 Chronicles 24:5-11).",
+        "Jehoiada died old, and the officials of Judah won Joash over. They turned to Asherah poles and idols. Jehoiada's son Zechariah warned them, and “by order of the king,” they stoned him in the temple courtyard (2 Chronicles 24:17-21).",
+        "Then Hazael king of Aram took Gath and turned toward Jerusalem. Kings says Joash bought him off with all the temple and palace gold (2 Kings 12:17-18). Chronicles says a small Aramean army beat Judah's great one and left Joash badly wounded (2 Chronicles 24:23-25)."
+      ],
+      "words": [
+        "Only one speech of Joash is recorded, and it is about the temple. To the priests who had let the repairs slide, he said, “Why have you not repaired the damage to the temple?” Then he told them to stop taking money from their own donors, “but hand it over for the repair of the temple” (2 Kings 12:7).",
+        "The most remembered words in his story are not his own. As Zechariah lay dying at the king's order, he said, “May the LORD see this and call you to account” (2 Chronicles 24:22)."
+      ],
+      "character": [
+        "Both accounts split his life in two. Kings says he did right “all the days he was instructed by Jehoiada the priest” (2 Kings 12:2), and Chronicles says the same (2 Chronicles 24:2). His goodness seems to have leaned on one man.",
+        "Chronicles is the harsher judge. It says Joash “failed to remember the kindness” Jehoiada had shown him (2 Chronicles 24:22), and it ties his defeat, wounds and death to that killing. Kings does not mention Zechariah. It notes that even in his good years “the high places were not removed” (2 Kings 12:3)."
+      ],
+      "allies-rivals": [
+        "Jehoiada the priest was his rescuer, guardian and guide, and Jehosheba his aunt saved his life (2 Kings 11:2-4). Athaliah, his grandmother, was his first enemy (2 Kings 11:1).",
+        "After Jehoiada, the officials of Judah were the voices he listened to (2 Chronicles 24:17). Zechariah son of Jehoiada became his victim. Hazael of Aram was the foreign threat (2 Kings 12:17). At the end two of his own servants, Jozabad and Jehozabad, turned on him (2 Kings 12:21)."
+      ],
+      "end": [
+        "His servants formed a conspiracy and killed him at Beth-millo (2 Kings 12:20-21). Chronicles says they killed him on his bed “for shedding the blood of the son of Jehoiada the priest,” and that one killer was the son of an Ammonite woman and the other of a Moabite woman (2 Chronicles 24:25-26). He died at about forty-seven.[^wikipedia-jehoash-of-judah]",
+        "Kings says he was buried “with his fathers in the City of David” (2 Kings 12:21). Chronicles adds that he was buried there “but not in the tombs of the kings” (2 Chronicles 24:25), while Jehoiada the priest had been buried among the kings (2 Chronicles 24:16). His son Amaziah reigned after him."
+      ],
+      "later": [
+        "Matthew's family tree of Jesus leaves out Joash, with Ahaziah and Amaziah: it goes from Joram straight to Uzziah (Matthew 1:8).[^wikipedia-jehoash-of-judah]",
+        "Jesus spoke of “the blood of Zechariah,” killed “between the temple and the altar” (Matthew 23:35; Luke 11:51). Many read this as Jehoiada's son, the last murder in the Hebrew Bible's order, though Matthew's “son of Berechiah” has puzzled readers (see below).[^wikipedia-zechariah-ben-jehoiada]",
+        "Rabbinic writers told more. One says the crown fit his head exactly, a sign he was the true heir. Another says the officials told him that only a god could have lived in the Holy of Holies and come out alive.[^wikipedia-jehoash-of-judah] A story told in the Talmud has Zechariah's blood seething in the temple court until the Babylonians came, centuries later.[^wikipedia-zechariah-ben-jehoiada]"
+      ],
+      "outside": [
+        "No ancient record certainly names Joash. In 2001 a black stone tablet of unknown origin, with fifteen lines of Hebrew, was published.[^wikipedia-jehoash-of-judah] It describes repairs to a public building, perhaps the temple, paid for by gifts, much like 2 Kings 12. It does not name the king, but it is called the Jehoash Inscription.[^wikipedia-jehoash-inscription]",
+        "Israeli experts declared it a forgery, and its owner, the collector Oded Golan, was tried. In 2012 the judge ruled that forgery had not been proven beyond reasonable doubt, but said he could not call the tablet genuine either. Scholars remain divided (see below).[^wikipedia-jehoash-inscription]"
+      ],
+      "art": [
+        "Joash's story has drawn painters to its most dramatic moment. Antoine Coypel painted “Athaliah Expelled from the Temple” in 1699, and Francesco Hayez painted the coronation of Joash about 1840.[^wikipedia-jehoash-of-judah]",
+        "On stage, the hidden boy king is the center of Jean Racine's tragedy “Athalie,” first played in 1691. Voltaire called it perhaps the masterpiece of mankind, and Handel based his oratorio “Athalia” of 1733 on it.[^wikipedia-athalie][^wikipedia-athaliah]"
+      ],
+      "questions": [
+        "Joash did well while Jehoiada guided him. Is goodness that leans on someone else real goodness?",
+        "Why might Kings leave out the killing of Zechariah, while Chronicles makes it the turning point?",
+        "Joash was saved by a priest and turned against that priest's son. What does the story say about gratitude?"
+      ]
+    },
+    "hover": {
+      "role": "King of Judah, crowned at seven",
+      "when-where": "Jerusalem, about 835 to 796 BC",
+      "story": "Hidden six years in the temple"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "7",
+          "label": "his age when crowned",
+          "source": "wikipedia-jehoash-of-judah"
+        },
+        {
+          "value": "40 years",
+          "label": "his reign in Jerusalem",
+          "source": "wikipedia-jehoash-of-judah"
+        }
+      ],
+      "outside": [
+        {
+          "value": "2012",
+          "label": "court ruling on the Jehoash tablet",
+          "source": "wikipedia-jehoash-inscription"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "look-closer",
+        "text": "Chronicles notes a reversal at the two funerals. Jehoiada the priest was buried among the kings “because he had done what was good in Israel,” but King Joash was buried in the City of David “but not in the tombs of the kings” (2 Chronicles 24:16, 25).[^wikipedia-jehoash-of-judah]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "A tablet that seemed to record Joash's temple repairs was published in 2001. Israel's antiquities authority called it a fake in 2003, yet a 2012 trial could not prove forgery. Scholars still argue over it.[^wikipedia-jehoash-of-judah][^wikipedia-jehoash-inscription]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "The boy hidden in the temple is the heart of Racine's play “Athalie” of 1691, which Voltaire called perhaps the masterpiece of mankind. Mendelssohn later wrote music for it.[^wikipedia-athalie][^wikipedia-athaliah]"
+      }
+    }
+  }
 }

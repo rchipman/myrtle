@@ -7,37 +7,119 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "גִּבְעוֹן",
+    "text": "גִּבְעוֹן",
     "translit": "Givʿon"
   },
-  "aliases": [],
+  "aliases": ["al-Jib", "el-Jib"],
   "placeholder": "place-levant-medium",
   "summary": "A town of Benjamin whose people tricked Joshua into a treaty. Its pool saw a deadly contest in David's day, and Solomon dreamed there.",
   "claims": [
     {
       "text": "The people of Gibeon tricked Joshua into making a treaty with them.",
       "certainty": "scripture",
-      "refs": ["Josh 9:3-15"]
+      "refs": ["Josh 9:3-15"],
+      "section": "events"
     },
     {
       "text": "Joab's and Abner's men met by the pool of Gibeon.",
       "certainty": "scripture",
-      "refs": ["2Sam 2:12-13"]
+      "refs": ["2Sam 2:12-13"],
+      "section": "events"
     },
     {
       "text": "At Gibeon the LORD appeared to Solomon in a dream.",
       "certainty": "scripture",
-      "refs": ["1Kgs 3:4-5"]
+      "refs": ["1Kgs 3:4-5"],
+      "section": "events"
     },
     {
       "text": "Its remains lie in the village of al-Jib in the West Bank. Excavations led by James Pritchard found wine jar handles inscribed with the town's name and a huge pool cut into the rock.",
       "certainty": "consensus",
-      "sources": ["wikipedia-gibeon-ancient-city"]
+      "sources": [
+        "wikipedia-gibeon-ancient-city",
+        "penn-pritchard-bible-reports-gibeon-1961"
+      ],
+      "section": "archaeology"
+    },
+    {
+      "text": "Is the great rock-cut pool at al-Jib the “pool of Gibeon” of 2 Samuel 2:13?",
+      "certainty": "debated",
+      "refs": ["2Sam 2:13", "Jer 41:12"],
+      "sources": [
+        "wikipedia-gibeon-ancient-city",
+        "penn-pritchard-bible-reports-gibeon-1961"
+      ],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "The same pool",
+          "text": "Pritchard's own report captions the rock-cut shaft “The pool of Gibeon,” the pool where Joab's and Abner's men met.",
+          "sources": ["penn-pritchard-bible-reports-gibeon-1961"]
+        },
+        {
+          "label": "Unproven",
+          "text": "The link is possible but unproven. The town also had a spring, and Pritchard himself said the waters of Jeremiah 41:12 could mean either the pool or the spring.",
+          "sources": [
+            "wikipedia-gibeon-ancient-city",
+            "penn-pritchard-bible-reports-gibeon-1961"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Were the Gibeonites Hivites or Amorites?",
+      "certainty": "debated",
+      "refs": ["Josh 9:7", "Josh 11:19", "2Sam 21:2"],
+      "sources": ["wikipedia-gibeonites"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "Hivites",
+          "text": "Joshua calls the people of Gibeon Hivites (Joshua 9:7; 11:19), and the Jewish Encyclopedia counts Gibeon among four Hivite cities.",
+          "sources": [
+            "wikipedia-gibeonites",
+            "jewish-encyclopedia-gibeon-and-gibeonites"
+          ]
+        },
+        {
+          "label": "Amorites",
+          "text": "Second Samuel calls them “a remnant of the Amorites” (2 Samuel 21:2), so the two books name them differently.",
+          "sources": ["wikipedia-gibeonites"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Josh 9-10", "2Sam 2:12-17", "2Sam 21:1-9", "1Kgs 3:4-15"],
-    "people": ["joshua", "abner", "joab", "solomon"]
+    "passages": [
+      "Josh 9-10",
+      "Josh 11:19",
+      "Josh 18:25",
+      "Josh 21:17",
+      "2Sam 2:12-17",
+      "2Sam 20:8-10",
+      "2Sam 21:1-9",
+      "1Kgs 3:4-15",
+      "1Chr 9:35-39",
+      "1Chr 16:39",
+      "2Chr 1:3-13",
+      "Isa 28:21",
+      "Jer 28:1",
+      "Jer 41:11-16",
+      "Neh 3:7"
+    ],
+    "people": [
+      "joshua",
+      "adoni-zedek",
+      "saul",
+      "abner",
+      "joab",
+      "david",
+      "zadok",
+      "solomon",
+      "shishak",
+      "hananiah-jer-28-1"
+    ],
+    "places": ["gilgal", "aijalon", "ai", "jericho", "mahanaim", "mizpah"]
   },
   "location": {
     "lat": 31.847451,
@@ -45,5 +127,140 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Gibeon was a hill town about 10 km northwest of Jerusalem, in the land of Benjamin.[^wikipedia-al-jib] Its people tricked Joshua into a peace treaty, and Joshua then fought for them, the day the sun stood still (Joshua 10:12-13). Later David's and Saul's men fought by its pool, and young King Solomon asked God for wisdom here. The site lies in the village of al-Jib, where diggers found the town's name on dozens of wine jar handles.[^wikipedia-gibeon-ancient-city][^wikipedia-al-jib-jar-handles]"
+      ],
+      "today": [
+        "Gibeon's ruins lie in the south of al-Jib, a Palestinian village in the Jerusalem Governorate of the West Bank, in Area C.[^wikipedia-gibeon-ancient-city][^wikipedia-al-jib] Al-Jib is about 10 km northwest of Jerusalem and borders the village of an-Nabi Samwil to the south. It had 3,862 people at the 2017 census, down from about 4,700 in 2006.[^wikipedia-al-jib]",
+        "The American scholar Edward Robinson first matched al-Jib with Gibeon in 1838.[^wikipedia-al-jib] The match was confirmed in the 1950s, when the town's name turned up written on jar handles in the ruins.[^penn-pritchard-bible-reports-gibeon-1961]"
+      ],
+      "size": [
+        "The Bible calls Gibeon “a great city, like one of the royal cities,” larger than Ai (Joshua 10:2). No excavated figure for its area has been published in the sources we checked, and no count of its ancient people survives.",
+        "After the exile, Nehemiah lists 95 “descendants of Gibeon” among the returning families (Nehemiah 7:25). The village of al-Jib today covers about 9.9 km².[^wikipedia-al-jib]"
+      ],
+      "setting": [
+        "Gibeon sits on a low hill in the central highlands, about 739 m above sea level.[^wikipedia-al-jib][^jewish-encyclopedia-gibeon-and-gibeonites] The historian Josephus placed it 40 furlongs from Jerusalem.[^wikipedia-gibeon-ancient-city] To the west a road dropped toward the coastal plain by “the ascent to Beth-horon,” the way Joshua chased the five kings (Joshua 10:10).",
+        "Water made the town. The townspeople cut stairways and tunnels through the rock down to a spring.[^wikipedia-gibeon-ancient-city][^penn-pritchard-bible-reports-gibeon-1961] The Bible names “the pool of Gibeon” (2 Samuel 2:13), “the great pool in Gibeon” (Jeremiah 41:12), “the great stone in Gibeon” (2 Samuel 20:8) and “the Valley of Gibeon” (Isaiah 28:21)."
+      ],
+      "rulers": [
+        "Before Israel: a town of Hivites, one of four allied cities, who made peace with Joshua (Joshua 9:17; 11:19).[^jewish-encyclopedia-gibeon-and-gibeonites] Under Joshua: given to the tribe of Benjamin, and then to the priests as one of their towns (Joshua 18:25; 21:17). Saul's family had roots here, for “Jeiel the father of Gibeon lived in Gibeon,” and Saul was his descendant (1 Chronicles 9:35-39).",
+        "About 925 BC Pharaoh Shoshenq I, the Bible's Shishak, listed Gibeon among the places he struck in his campaign, on a wall at Karnak in Egypt.[^wikipedia-gibeon-ancient-city][^penn-pritchard-bible-reports-gibeon-1961] In the time of the kings it lay in the kingdom of Judah. After the exile its men rebuilt part of Jerusalem's wall under Persian rule (Nehemiah 3:7). During the Jewish revolt in the 60s AD, the Roman general Cestius Gallus camped there.[^wikipedia-gibeon-ancient-city]"
+      ],
+      "history": [
+        "People first lived here in the Early Bronze Age, after about 3300 BC; storage jars from that time were found under a later wall.[^wikipedia-gibeon-ancient-city] A lasting town grew up in the Middle Bronze Age. Oddly, no trace of a Late Bronze Age city has been found, the time when many date Joshua; only seven tombs from that age are known.[^wikipedia-gibeon-ancient-city]",
+        "In the early Iron Age a massive wall ringed the hilltop and the great pool was cut. The town flourished in the 700s and 600s BC as a center of wine making, and it was probably destroyed about 600 BC.[^wikipedia-gibeon-ancient-city][^wikipedia-al-jib-jar-handles] Afterward it was a small, probably unwalled place, and in Roman times it had stepped baths and water channels.[^wikipedia-gibeon-ancient-city]"
+      ],
+      "events": [
+        "Hearing what Joshua had done to Jericho and Ai, the Gibeonites came to his camp in worn-out clothes, with dry and moldy bread, and said, “We have come from a distant land,” asking for a treaty (Joshua 9:3-6). Joshua agreed, and three days later Israel learned they were neighbors (Joshua 9:15-16). Israel kept the oath but made them “woodcutters and water carriers” (Joshua 9:21).",
+        "Five Amorite kings led by Adoni-zedek of Jerusalem then attacked Gibeon, and Joshua marched all night to save it. Hailstones struck the fleeing armies, and Joshua cried, “O sun, stand still over Gibeon” (Joshua 10:12). The day lasted until the battle was won (Joshua 10:13).",
+        "After Saul died, Abner's men and Joab's men faced each other across the pool of Gibeon. Twelve young men from each side fought and all of them were killed, and a full battle followed that David's side won (2 Samuel 2:12-17). Abner killed Joab's brother Asahel that day (2 Samuel 3:30). Years later, at the great stone in Gibeon, Joab killed his rival Amasa (2 Samuel 20:8-10).",
+        "Saul had tried to wipe out the Gibeonites despite Israel's oath. In David's reign a three-year famine came, and the LORD said it was for this. David handed seven of Saul's descendants to the Gibeonites, who put them to death (2 Samuel 21:1-9). He spared Jonathan's son Mephibosheth (2 Samuel 21:7).",
+        "Gibeon became “the great high place,” where the tabernacle that Moses made stood for a time (1 Kings 3:4; 1 Chronicles 16:39). Solomon offered a thousand burnt offerings there, and in a dream God said, “Ask, and I will give it to you!” Solomon asked for “an understanding heart” (1 Kings 3:5, 9).",
+        "Later, the false prophet Hananiah, “who was from Gibeon,” opposed Jeremiah (Jeremiah 28:1). After Gedaliah's murder, Johanan caught up with the killer Ishmael “near the great pool in Gibeon” and freed his captives (Jeremiah 41:12-14)."
+      ],
+      "people": [
+        "Jeiel, called “the father of Gibeon,” and his line, which led to Saul (1 Chronicles 9:35-39). Ishmaiah the Gibeonite, “a mighty man among the Thirty” in David's band (1 Chronicles 12:4). Hananiah son of Azzur, the prophet who opposed Jeremiah (Jeremiah 28:1). Melatiah the Gibeonite, who repaired Jerusalem's wall with “the men of Gibeon and Mizpah” (Nehemiah 3:7).",
+        "The Gibeonites themselves served at the altar as woodcutters and water carriers “to this day” (Joshua 9:27). Many more came through: Joshua, Abner, Joab, Asahel, Amasa, David, Zadok the priest and Solomon."
+      ],
+      "stood": [
+        "The best-known work is the great pool, a round shaft cut into the rock just inside the city wall. In its first phase it was about 11.8 m across and 10.8 m deep, with a spiral stairway of 79 steps. Later it was cut deeper, down to a water room about 24 m below the city, and a second tunnel of 93 steps reached the spring.[^wikipedia-gibeon-ancient-city] Pritchard gave the total depth as 82 feet, about 25 m.[^penn-pritchard-bible-reports-gibeon-1961]",
+        "The digs also found the Iron Age city wall, dozens of rock-cut wine cellars and a large cemetery.[^wikipedia-gibeon-ancient-city] The Bible's high place and the tabernacle that stood there (1 Chronicles 21:29) have not been found."
+      ],
+      "daily-life": [
+        "Gibeon lived by wine. Pritchard found thirty-eight cellars cut into the rock, with room for about 40,000 gallons, about 150,000 liters, stored in jars that each held eight to ten gallons.[^penn-pritchard-wine-industry-gibeon-1959] Cut into the cool rock, the cellars held a steady 65°F, about 18°C, through the summer heat.[^penn-pritchard-wine-industry-gibeon-1959] Later counts of the cellars run higher, to 63.[^wikipedia-gibeon-ancient-city]",
+        "Many jar handles were stamped “gb'n gdr” with a man's name, such as Amariah or Hananiah. Pritchard read gdr as a walled vineyard, though that reading is debated.[^wikipedia-al-jib-jar-handles] In the Bible's picture the Gibeonites also cut wood and drew water for the sanctuary (Joshua 9:27)."
+      ],
+      "archaeology": [
+        "James B. Pritchard of the University of Pennsylvania led six seasons at al-Jib from 1956 to 1962.[^wikipedia-gibeon-ancient-city] In the first season a jar handle turned up bearing the four Hebrew letters of Gibeon's name; twenty-nine more followed in the next three seasons.[^penn-pritchard-bible-reports-gibeon-1961] More than 60 named handles came from the rubble that filled the great pool.[^wikipedia-al-jib-jar-handles]",
+        "The handles settled an old question. The church historian Eusebius had placed Gibeon about 4 miles west of Bethel, which did not fit al-Jib.[^wikipedia-gibeon-ancient-city] In the 1960 season the team also opened twelve richly furnished Bronze Age tombs.[^penn-pritchard-bible-reports-gibeon-1961]"
+      ],
+      "visiting": [
+        "Gibeon's ruins lie on the southern edge of the living village of al-Jib, in Area C of the West Bank, and visitors have written about walking down into the water system.[^wikipedia-gibeon-ancient-city] The sources we checked do not say whether the site is formally open, so check local travel advice before going. The village of an-Nabi Samwil borders al-Jib to the south.[^wikipedia-al-jib]"
+      ]
+    },
+    "hover": {
+      "today": "Ruins in al-Jib, West Bank",
+      "events": "Joshua's treaty; Solomon's dream"
+    },
+    "eras": {
+      "conquest-judges": "Hivite town that tricked Joshua",
+      "kingdom": "Pool fight; Solomon's dream",
+      "divided-kingdom": "Wine town of Judah",
+      "exile": "Ishmael caught at the great pool",
+      "return": "Its men rebuild Jerusalem's wall",
+      "early-church": "Cestius Gallus camps here",
+      "after-the-bible": "Ruins in al-Jib, West Bank"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~10 km",
+          "label": "northwest of Jerusalem",
+          "source": "wikipedia-al-jib"
+        },
+        {
+          "value": "3,862",
+          "label": "people in al-Jib, 2017 census",
+          "source": "wikipedia-al-jib"
+        }
+      ],
+      "stood": [
+        {
+          "value": "79 steps",
+          "label": "down the spiral stair of the great pool",
+          "source": "wikipedia-gibeon-ancient-city"
+        },
+        {
+          "value": "~25 m",
+          "label": "total depth of the pool and its shaft",
+          "source": "penn-pritchard-bible-reports-gibeon-1961"
+        }
+      ],
+      "daily-life": [
+        {
+          "value": "38",
+          "label": "rock-cut wine cellars found by 1959",
+          "source": "penn-pritchard-wine-industry-gibeon-1959"
+        },
+        {
+          "value": "40,000 gal",
+          "label": "the cellars' total capacity",
+          "source": "penn-pritchard-wine-industry-gibeon-1959"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1956–1962",
+          "label": "Pritchard's six seasons of digging",
+          "source": "wikipedia-gibeon-ancient-city"
+        },
+        {
+          "value": "60+",
+          "label": "jar handles naming the town",
+          "source": "wikipedia-al-jib-jar-handles"
+        }
+      ]
+    },
+    "callouts": {
+      "history": {
+        "kind": "in-dispute",
+        "text": "Joshua 10 calls Gibeon a great city, yet the digs found no trace of a Late Bronze Age city, only seven tombs from that age with pottery from Cyprus. Scholars still weigh what that gap means for the story of Joshua.[^wikipedia-gibeon-ancient-city]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Joshua says more of the kings' men died from hailstones than by Israel's swords (Joshua 10:11). For the day the sun stood still it quotes the Book of Jashar, a lost book also named in 2 Samuel 1:18.[^wikipedia-battle-of-gibeon]"
+      },
+      "daily-life": {
+        "kind": "did-you-know",
+        "text": "Gibeon kept its wine underground. Pritchard measured the rock cellars at a steady 65°F, about 18°C, in late summer, the same temperature a modern winery at nearby Latrun used for its own stores.[^penn-pritchard-wine-industry-gibeon-1959]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "The town signed its own name. Jar handles from the pool read gb'n, Gibeon, which one scholar called as strong a site identification as anyone is likely to find in biblical archaeology.[^wikipedia-al-jib-jar-handles]"
+      }
+    }
+  }
 }

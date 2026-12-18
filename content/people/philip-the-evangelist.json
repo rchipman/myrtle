@@ -11,29 +11,224 @@
     "translit": "Philippos",
     "meaning": "lover of horses"
   },
-  "aliases": ["Philip"],
+  "aliases": ["Philip", "Philip the Deacon"],
   "placeholder": "disciple-young",
   "summary": "One of the seven chosen to serve in Jerusalem, not the apostle Philip. He preached in Samaria and told an Ethiopian official about Jesus. Later he lived in Caesarea with four daughters who prophesied.",
   "claims": [
     {
       "text": "Philip was the second of the seven chosen to serve the widows.",
       "certainty": "scripture",
-      "refs": ["Acts 6:5"]
+      "refs": ["Acts 6:5"],
+      "section": "role"
     },
     {
       "text": "Philip preached Christ in Samaria and baptized an Ethiopian official on the desert road to Gaza.",
       "certainty": "scripture",
-      "refs": ["Acts 8:5-6", "Acts 8:35-38"]
+      "refs": ["Acts 8:5-6", "Acts 8:35-38"],
+      "section": "story"
     },
     {
       "text": "Paul stayed at Philip's house in Caesarea; he had four unmarried daughters who prophesied.",
       "certainty": "scripture",
-      "refs": ["Acts 21:8-9"]
+      "refs": ["Acts 21:8-9"],
+      "section": "family"
+    },
+    {
+      "text": "Simon, who had practiced sorcery in Samaria, believed, was baptized and followed Philip.",
+      "certainty": "scripture",
+      "refs": ["Acts 8:9-13"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "A late tradition makes Philip bishop of Tralles in Asia Minor. Several churches keep his feast on 11 October.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-philip-the-evangelist"],
+      "section": "end"
+    },
+    {
+      "text": "Were the Seven the first deacons?",
+      "certainty": "debated",
+      "refs": ["Acts 6:1-6"],
+      "sources": ["wikipedia-seven-deacons", "wikipedia-philip-the-evangelist"],
+      "section": "role",
+      "positions": [
+        {
+          "label": "The first deacons",
+          "text": "Many churches see the Seven as the first deacons, since they were set apart to serve tables. The Orthodox call Philip a Protodeacon, and some churches name him Philip the Deacon.",
+          "sources": [
+            "wikipedia-philip-the-evangelist",
+            "wikipedia-seven-deacons"
+          ]
+        },
+        {
+          "label": "Leaders, not yet deacons",
+          "text": "The New Testament never calls the Seven deacons. The two whose work is told, Stephen and Philip, preached and baptized, so others see them as leaders of the Greek-speaking believers, later taken as forerunners of the deacons.",
+          "sources": ["wikipedia-seven-deacons"]
+        }
+      ]
+    },
+    {
+      "text": "Was the Ethiopian official a Jew, a Gentile, or in between?",
+      "certainty": "debated",
+      "refs": ["Acts 8:27-28"],
+      "sources": ["wikipedia-ethiopian-eunuch"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "A Gentile",
+          "text": "Eusebius, Bede and Luther took him for a Gentile, which would make him one of the first Gentiles to believe, before Cornelius in Acts 10.",
+          "sources": ["wikipedia-ethiopian-eunuch"]
+        },
+        {
+          "label": "A Jew or convert",
+          "text": "Irenaeus took him for a Jew, and Calvin and Wesley for a convert to Judaism. He had gone to Jerusalem to worship.",
+          "sources": ["wikipedia-ethiopian-eunuch"]
+        },
+        {
+          "label": "In between",
+          "text": "Jerome and many modern scholars place him between Jew and Gentile, a God-fearer. Ernst Haenchen argued that Acts leaves it unclear on purpose.",
+          "sources": ["wikipedia-ethiopian-eunuch"]
+        }
+      ]
+    },
+    {
+      "text": "Which Philip was buried at Hierapolis with his daughters?",
+      "certainty": "debated",
+      "refs": ["Acts 21:8-9"],
+      "sources": [
+        "eusebius-church-history-3",
+        "wikipedia-philip-the-evangelist"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "The apostle",
+          "text": "Polycrates, a bishop of Ephesus in the 2nd century, names “Philip, one of the twelve apostles,” buried at Hierapolis with two of his daughters, and Eusebius follows him.",
+          "sources": ["eusebius-church-history-3"]
+        },
+        {
+          "label": "The evangelist",
+          "text": "Proclus speaks of four prophetesses, the daughters of Philip, at Hierapolis, which matches the four daughters of Acts 21:9. Many think early writers mixed the two Philips up.",
+          "sources": [
+            "eusebius-church-history-3",
+            "wikipedia-philip-the-evangelist"
+          ]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 6:5", "Acts 8:5-6", "Acts 8:35-38", "Acts 21:8-9"],
-    "places": ["samaria", "caesarea", "gaza"]
+    "passages": ["Acts 6:1-7", "Acts 8:4-13", "Acts 8:26-40", "Acts 21:8-9"],
+    "people": ["stephen", "peter", "john-son-of-zebedee", "paul", "philip"],
+    "places": [
+      "jerusalem",
+      "samaria",
+      "gaza",
+      "ashdod",
+      "caesarea",
+      "kingdom-of-kush",
+      "hierapolis"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Philip was one of seven men the first church in Jerusalem chose to share out food fairly. When persecution scattered the believers, he took the message about Jesus to Samaria, and then to an official of the queen of Kush whom he met on a desert road. He settled in the port of Caesarea, where Paul stayed with him years later. He had four daughters who prophesied.[^wikipedia-philip-the-evangelist]",
+        "He is not Philip the apostle, one of the Twelve. Early writers sometimes mixed the two up.[^wikipedia-philip-the-evangelist]"
+      ],
+      "when-where": [
+        "Philip lived in the first century AD, in the first years of the church. He first appears in Jerusalem (Acts 6:5). After Stephen's death he went to “a city in Samaria” (Acts 8:5), then south to the desert road to Gaza, then up the coast from Azotus, the old Philistine city of Ashdod, to Caesarea (Acts 8:26, 40).[^wikipedia-philip-the-evangelist]",
+        "Caesarea was the port city Herod the Great built between about 22 and 10 BC and named for Caesar Augustus. It was the seat of the Roman governors of Judea, Pontius Pilate among them. Its ruins are in Caesarea National Park in Israel, on the coast south of Haifa.[^wikipedia-caesarea-maritima]"
+      ],
+      "family": [
+        "The Bible names no parents or wife for Philip. His name is Greek, as are the names of all the Seven, and he may have been one of the Greek-speaking Jews whose widows were being overlooked (Acts 6:1).[^wikipedia-philip-the-evangelist]",
+        "Luke records that “He had four unmarried daughters who prophesied” (Acts 21:9). Papias, a bishop of Hierapolis, is said to have heard stories from the daughters of Philip, among them that a dead man was raised in his day.[^eusebius-church-history-3]"
+      ],
+      "role": [
+        "Philip was one of the Seven. When the Greek-speaking believers complained that their widows were overlooked “in the daily distribution of food,” the Twelve asked the church to choose seven men “full of the Spirit and wisdom” for the work (Acts 6:1-3). Philip is named second, after Stephen (Acts 6:5).",
+        "Acts 21:8 calls him “Philip the evangelist,” someone who tells the good news. The New Testament uses that word only twice more (Ephesians 4:11; 2 Timothy 4:5).[^wikipedia-philip-the-evangelist] Whether the Seven were the first deacons is debated (see below)."
+      ],
+      "story": [
+        "The apostles prayed and laid their hands on the Seven (Acts 6:6). Soon after, Stephen was killed, and a great persecution broke out against the church in Jerusalem (Acts 8:1). The scattered believers spread the message as they went (Acts 8:4).",
+        "Philip went to a city in Samaria. Crowds listened, many were healed, and “there was great joy in that city” (Acts 8:5-8). Many were baptized, among them Simon, a well-known sorcerer (Acts 8:12-13). The apostles sent Peter and John, and the Samaritans received the Holy Spirit (Acts 8:14-17).",
+        "An angel sent Philip to the desert road from Jerusalem to Gaza. There he met a eunuch, the treasurer of “Candace, queen of the Ethiopians,” reading Isaiah in his chariot (Acts 8:26-28). Philip explained the passage and “told him the good news about Jesus,” and when they came to water he baptized him (Acts 8:35-38).",
+        "Candace was not a name but the title of the queens of Kush, whose capital was Meroë in modern Sudan. Acts 8:37, a confession of faith in the King James Version, is not in the better early manuscripts, so most modern versions, the BSB among them, leave it out.[^wikipedia-ethiopian-eunuch]",
+        "Then “the Spirit of the Lord carried Philip away.” He was next seen at Azotus and preached in every town up the coast to Caesarea (Acts 8:39-40). Many years later Paul and his companions, on the way to Jerusalem, “stayed at the home of Philip the evangelist,” and there the prophet Agabus warned Paul he would be bound (Acts 21:8-11)."
+      ],
+      "words": [
+        "Only one saying of Philip's is recorded. Running up to the chariot, he asked the official, “Do you understand what you are reading?” (Acts 8:30). “How can I,” he said, “unless someone guides me?” And he invited Philip up (Acts 8:31).",
+        "Everything else Philip says is reported, not quoted: he “proclaimed the Christ” in Samaria and, beginning with Isaiah's words, “told him the good news about Jesus” (Acts 8:5, 35)."
+      ],
+      "character": [
+        "In Acts Philip goes where he is sent, and quickly. Told to go to the desert road, “he started out”; told to go to the chariot, he “ran up” (Acts 8:27, 30). He takes the message to people a Jerusalem believer might have kept at a distance: Samaritans, a sorcerer, a foreign official and a eunuch.",
+        "He began as a man chosen to wait on tables and ended as the only person in the New Testament called an evangelist. His home in Caesarea was open to travelers, and his daughters were known as prophets (Acts 21:8-9)."
+      ],
+      "allies-rivals": [
+        "Stephen, named first of the Seven, was his closest fellow worker; his death sent Philip out of Jerusalem (Acts 6:5; 8:1-5). Peter and John came to confirm his work in Samaria (Acts 8:14). Paul, who as Saul had approved of Stephen's death and set out to destroy the church, later stayed in Philip's house (Acts 8:1-3; 21:8).",
+        "Simon of Samaria believed and followed Philip closely, amazed at the signs. When Simon offered the apostles money for the power to give the Spirit, it was Peter, not Philip, who rebuked him (Acts 8:13, 18-24). Later Christian writers made this Simon, Simon Magus, the first great false teacher.[^wikipedia-simon-magus]"
+      ],
+      "end": [
+        "Acts last shows Philip at home in Caesarea with his daughters (Acts 21:8-9). The Bible does not say how or when he died.",
+        "A late tradition says he settled at Tralles in Asia Minor and became its bishop. Other accounts link him and his daughters with Hierapolis, also in Asia Minor. The Orthodox Church, the Roman rite, Lutherans and Anglicans keep his feast on 11 October; the Orthodox also honor him on 4 January among the Seventy.[^wikipedia-philip-the-evangelist]"
+      ],
+      "later": [
+        "No later book of the Bible names him. Acts 21:8 looks back to his first calling when it introduces him as “one of the Seven.”",
+        "Ethiopian Christians trace the start of their church to the official Philip baptized.[^wikipedia-philip-the-evangelist] Irenaeus, late in the 2nd century, wrote that the man went home to preach. Ethiopian Orthodox tradition calls him Bachos.[^wikipedia-ethiopian-eunuch]"
+      ],
+      "outside": [
+        "Nothing outside early Christian writing names Philip. The church historian Eusebius keeps the oldest reports. Clement of Alexandria said Philip had children and gave his daughters in marriage. Polycrates of Ephesus placed “Philip, one of the twelve apostles” at Hierapolis with two daughters, and a third at Ephesus. Proclus spoke of “four prophetesses, the daughters of Philip, at Hierapolis.”[^eusebius-church-history-3]",
+        "The four prophesying daughters belong to the evangelist in Acts, and the two Philips were probably confused very early.[^wikipedia-philip-the-evangelist]"
+      ],
+      "art": [
+        "The baptism on the road is the scene of his life that artists have painted. Rembrandt's “The Baptism of the Eunuch” dates from about 1626.[^wikipedia-ethiopian-eunuch] A painting of about 1625 to 1630 is credited to Hendrick van Balen and Jan Brueghel the Younger, and the scene is in the Menologion of Basil II, an illuminated Byzantine book.[^wikipedia-ethiopian-eunuch]",
+        "A stained-glass window in the Cathedral of the Incarnation in Garden City, New York, sets Philip baptizing the official beside John baptizing Jesus.[^wikipedia-philip-the-evangelist]"
+      ],
+      "questions": [
+        "Philip was chosen to hand out food and became known for preaching. What does that say about small jobs?",
+        "The official said he could not understand Isaiah “unless someone guides me.” Who has guided you in reading?",
+        "Why do you think the early church mixed up the two Philips?"
+      ]
+    },
+    "hover": {
+      "role": "One of the Seven, an evangelist",
+      "when-where": "Samaria, Gaza road, Caesarea",
+      "story": "Baptized an official of Kush"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "7",
+          "label": "chosen to serve the widows",
+          "source": "wikipedia-seven-deacons"
+        },
+        {
+          "value": "3",
+          "label": "times the New Testament says evangelist",
+          "source": "wikipedia-philip-the-evangelist"
+        }
+      ],
+      "end": [
+        {
+          "value": "11 Oct",
+          "label": "his feast day in East and West",
+          "source": "wikipedia-philip-the-evangelist"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "The “Ethiopian” was not from modern Ethiopia. Candace was the title of the queens of Kush, ruled from Meroë in what is now Sudan. Ethiopia's own old kingdom, Aksum, conquered Kush in the 4th century.[^wikipedia-ethiopian-eunuch]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "Philip's four daughters were remembered long after Acts. Papias, a bishop of Hierapolis, is said to have heard stories from them, and Eusebius passed the report on.[^eusebius-church-history-3]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "An early bishop placed “Philip, one of the twelve apostles” and his daughters at Hierapolis. But the daughters who prophesied belong to Philip the evangelist in Acts, so the two may have been merged in memory.[^eusebius-church-history-3][^wikipedia-philip-the-evangelist]"
+      }
+    }
+  }
 }

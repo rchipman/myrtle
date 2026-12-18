@@ -17,17 +17,20 @@
     {
       "text": "Silas was one of the leading men sent with the Jerusalem letter to Antioch.",
       "certainty": "scripture",
-      "refs": ["Acts 15:22", "Acts 15:32"]
+      "refs": ["Acts 15:22", "Acts 15:32"],
+      "section": "role"
     },
     {
       "text": "Paul chose Silas for his second journey, and the two were beaten and jailed at Philippi.",
       "certainty": "scripture",
-      "refs": ["Acts 15:40", "Acts 16:22-25"]
+      "refs": ["Acts 15:40", "Acts 16:22-25"],
+      "section": "story"
     },
     {
       "text": "He is usually taken to be the Silvanus named in Paul's letters and in 1 Peter.",
       "certainty": "consensus",
-      "sources": ["wikipedia-silas"]
+      "sources": ["wikipedia-silas"],
+      "section": "later"
     },
     {
       "text": "1 Peter says it was written “through Silvanus,” whom the writer calls a faithful brother. Some read this as naming the secretary who wrote it down, and others as naming the man who carried it.",
@@ -45,19 +48,155 @@
           "text": "John Elliott argues that the phrase names Silvanus as the one who carried the letter, not the one who wrote it.",
           "sources": ["wikipedia-first-epistle-of-peter"]
         }
+      ],
+      "section": "later"
+    },
+    {
+      "text": "Which form of his name came first, Silas or Silvanus?",
+      "certainty": "debated",
+      "sources": ["wikipedia-silas"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "From Aramaic",
+          "text": "Joseph Fitzmyer takes Silas as the Greek form of the Aramaic Seila, a form of the Hebrew name Saul, and Silvanus as a Roman name chosen to sound like it.",
+          "sources": ["wikipedia-silas"]
+        },
+        {
+          "label": "A Roman name first",
+          "text": "James Dunn notes that Silas may instead be a Greek nickname for the Latin Silvanus, the name Paul always uses.",
+          "sources": ["wikipedia-silas"]
+        }
       ]
+    },
+    {
+      "text": "Later tradition counts Silas among the Seventy sent out by Jesus, makes him a bishop, and says he died in Macedonia.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-silas"],
+      "section": "end"
     }
   ],
   "tags": {
     "passages": [
-      "Acts 15:22",
-      "Acts 15:32",
-      "Acts 15:40",
-      "Acts 16:22-25",
+      "Acts 15:22-33",
+      "Acts 15:40-41",
+      "Acts 16:19-40",
+      "Acts 17:1-15",
+      "Acts 18:5",
+      "2Cor 1:19",
+      "1Thess 1:1",
+      "2Thess 1:1",
       "1Pet 5:12"
     ],
-    "people": ["paul", "peter"],
-    "places": ["philippi"]
+    "people": ["paul", "peter", "timothy", "barnabas", "jason", "lydia"],
+    "places": [
+      "jerusalem",
+      "antioch",
+      "philippi",
+      "thessalonica",
+      "berea",
+      "corinth"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Silas was a leader and prophet in the church at Jerusalem. He carried the letter from the meeting of apostles and elders to the believers in Antioch, and then went with Paul on his second journey. At Philippi the two were beaten and jailed, and they sang hymns at midnight. In his letters Paul calls him Silvanus, and he is also named at the end of 1 Peter.[^wikipedia-silas]"
+      ],
+      "when-where": [
+        "Silas lived in the first generation of the church, in the Roman Empire. Acts first names him at Jerusalem after the meeting of apostles and elders about Gentile believers (Acts 15:22). He and Paul reached Corinth about the year 50, a date worked out from Gallio, the Roman governor named in Acts 18:12.[^wikipedia-silas]",
+        "His travels ran from Jerusalem to Antioch in Syria, then with Paul through Syria and Cilicia, into Macedonia at Philippi, Thessalonica and Berea, and on to Corinth in Greece (Acts 15:30, 41; 16:12; 17:1, 10; 18:5)."
+      ],
+      "family": [
+        "The Bible names no parents, wife or children for Silas. Like Paul, he was a Roman citizen: the magistrates at Philippi “were alarmed to hear that Paul and Silas were Roman citizens” (Acts 16:38).",
+        "Acts always calls him Silas, while Paul and 1 Peter call him Silvanus, a Roman name linked to the word for forest. Scholars differ on which form came first. Joseph Fitzmyer traces Silas to the Aramaic Seila, a form of Saul; James Dunn notes it may instead be a Greek nickname for Silvanus.[^wikipedia-silas]"
+      ],
+      "role": [
+        "Acts calls Silas and Judas Barsabbas “two leaders among the brothers” (Acts 15:22) and says they “themselves were prophets” who “said much to encourage and strengthen the brothers” (Acts 15:32). The church at Jerusalem trusted them to explain its letter in person (Acts 15:27).",
+        "He then became Paul's travelling partner and fellow preacher. Paul names him with Timothy as one of those who first preached Jesus at Corinth (2 Corinthians 1:19), and both letters to the Thessalonians open with “Paul, Silvanus, and Timothy” (1 Thessalonians 1:1; 2 Thessalonians 1:1)."
+      ],
+      "story": [
+        "After the meeting at Jerusalem, the apostles and elders chose Judas and Silas to go to Antioch with Paul and Barnabas, carrying a letter that freed Gentile believers from most of the law of Moses (Acts 15:22-29). The church there “rejoiced at its encouraging message” (Acts 15:31).",
+        "Paul and Barnabas parted over whether to take Mark along. Then “Paul chose Silas and left, commended by the brothers to the grace of the Lord” (Acts 15:39-40). Timothy joined them soon after (Acts 16:1-3).",
+        "At Philippi, Paul drove a spirit out of a slave girl whose owners made money from her fortune-telling. The owners dragged Paul and Silas to the magistrates, who had them beaten with rods and thrown into prison (Acts 16:16-23). “About midnight Paul and Silas were praying and singing hymns to God” when an earthquake opened the doors. The jailer and his household believed and were baptized (Acts 16:25-33).",
+        "In Thessalonica a mob looked for Paul and Silas at the house of Jason, so the believers sent them by night to Berea (Acts 17:5-10). When trouble followed, Paul went on to Athens, while Silas and Timothy stayed and later joined him at Corinth (Acts 17:14-15; 18:5)."
+      ],
+      "words": [
+        "No saying is given to Silas alone. With Paul he answered the jailer at Philippi: “Believe in the Lord Jesus and you will be saved, you and your household” (Acts 16:31).",
+        "Acts sums up his preaching at Antioch rather than quoting it: he and Judas “said much to encourage and strengthen the brothers” (Acts 15:32)."
+      ],
+      "character": [
+        "Acts shows Silas as steady and trusted. The church at Jerusalem picked him to carry its letter, and Paul picked him for a hard journey after the split with Barnabas (Acts 15:22, 40). The writer of 1 Peter calls him “a faithful brother” (1 Peter 5:12).",
+        "His best-known moment is one of calm under pressure: beaten and locked in stocks, he prayed and sang with Paul while the other prisoners listened (Acts 16:24-25). Acts gives no failings of his."
+      ],
+      "allies-rivals": [
+        "His closest partner was Paul, and Timothy travelled with them both (Acts 16:1-3; 17:14). Judas Barsabbas was his fellow messenger to Antioch (Acts 15:22). Lydia and Jason opened their homes to the group at Philippi and Thessalonica (Acts 16:40; 17:5-7). 1 Peter links him to Peter as well (1 Peter 5:12).",
+        "His opponents were the slave girl's owners and the magistrates at Philippi, and the crowd stirred up against the preachers at Thessalonica and Berea (Acts 16:19-22; 17:5, 13)."
+      ],
+      "end": [
+        "Acts last names Silas at Corinth, when he and Timothy came down from Macedonia (Acts 18:5). After that he appears only in the letters, as Silvanus. The Bible does not say how or where he died.",
+        "Later tradition counts him among the Seventy whom Jesus sent out, calls him a bishop, and places his death in Macedonia sometime between the years 65 and 100. None of this can be checked.[^wikipedia-silas]"
+      ],
+      "later": [
+        "The Silvanus of Paul's letters is usually taken to be the same man as the Silas of Acts.[^wikipedia-silas] Paul names him in 2 Corinthians 1:19 and at the head of both letters to the Thessalonians. That makes him a co-sender of 1 Thessalonians, one of the first books of the New Testament to be written.[^wikipedia-first-thessalonians]",
+        "1 Peter closes: “Through Silvanus, whom I regard as a faithful brother, I have written to you briefly” (1 Peter 5:12). Some take this to mean Silvanus wrote the letter down for Peter. Others, such as John Elliott, read it as naming the man who carried the letter.[^wikipedia-first-epistle-of-peter]"
+      ],
+      "outside": [
+        "No inscription or record outside the New Testament names Silas. Everything known of him comes from Acts and from four letters.[^wikipedia-silas]",
+        "One small trace sits in the manuscripts. The King James Version has a verse that the BSB leaves out: “Notwithstanding it pleased Silas to abide there still” (Acts 15:34, KJV). It explains how Silas was still at Antioch for Paul to choose a few verses later. Many modern Bibles drop it or move it to a footnote."
+      ],
+      "art": [
+        "Artists most often show Silas with Paul in the jail at Philippi. Sometimes he holds broken chains. Michael Václav Halbax painted the two in prison about 1700, and the work now hangs in the National Gallery Prague. A mosaic from the 1100s in Monreale Cathedral, in Sicily, shows Paul handing letters to Timothy and Silas.[^wikipedia-silas]",
+        "Churches keep his day on different dates. The Roman Martyrology has July 13. The Orthodox Church keeps July 30, with others of the Seventy. The Episcopal Church and the Evangelical Lutheran Church in America remember him on January 26, with Timothy and Titus.[^wikipedia-silas]"
+      ],
+      "questions": [
+        "Silas sang hymns in a prison cell after a beating. What makes that possible?",
+        "Paul chose Silas after a sharp split with Barnabas. What does a good partner bring to hard work?",
+        "If Silvanus wrote 1 Peter down, how much of the letter's wording might be his?"
+      ]
+    },
+    "hover": {
+      "role": "Prophet, Paul's partner",
+      "when-where": "Jerusalem to Corinth, about AD 50",
+      "story": "Sang hymns in a Philippi jail"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about AD 50",
+          "label": "Paul and Silas at Corinth, dated by Gallio",
+          "source": "wikipedia-silas"
+        }
+      ],
+      "later": [
+        {
+          "value": "4",
+          "label": "letters that name him as Silvanus",
+          "source": "wikipedia-silas"
+        }
+      ],
+      "art": [
+        {
+          "value": "13 July",
+          "label": "his feast in the Roman Martyrology",
+          "source": "wikipedia-silas"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Silas had two names. Acts calls him Silas and Paul calls him Silvanus, and like Paul he was a Roman citizen, which alarmed the magistrates who had beaten him at Philippi.[^wikipedia-silas]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "Art often shows Silas holding broken chains, after the midnight earthquake at Philippi that opened the prison doors while he and Paul were singing hymns.[^wikipedia-silas]"
+      },
+      "later": {
+        "kind": "in-dispute",
+        "text": "Did Silvanus write 1 Peter down for Peter, or only carry it? The letter says it was written “through Silvanus,” and scholars read those words both ways.[^wikipedia-first-epistle-of-peter]"
+      }
+    }
+  }
 }

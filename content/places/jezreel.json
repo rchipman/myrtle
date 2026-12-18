@@ -8,32 +8,124 @@
   "original": {
     "lang": "hebrew",
     "text": "יִזְרְעֶאל",
-    "translit": "Yizreʿel"
+    "translit": "Yizreʿel",
+    "meaning": "God sows"
   },
-  "aliases": ["Jezreel Valley", "Valley of Jezreel"],
+  "aliases": ["Jezreel Valley", "Valley of Jezreel", "Tel Jezreel", "Zir'in"],
   "placeholder": "place-plain",
   "summary": "A town on the edge of the Jezreel Valley where King Ahab had a palace. Naboth's vineyard was there.",
   "claims": [
     {
       "text": "Elijah ran ahead of Ahab's chariot all the way to Jezreel.",
       "certainty": "scripture",
-      "refs": ["1Kgs 18:46"]
+      "refs": ["1Kgs 18:46"],
+      "section": "events"
     },
     {
       "text": "Naboth the Jezreelite had a vineyard in Jezreel, beside Ahab's palace.",
       "certainty": "scripture",
-      "refs": ["1Kgs 21:1"]
+      "refs": ["1Kgs 21:1"],
+      "section": "events"
     },
     {
       "text": "Excavations at Tel Jezreel uncovered a royal enclosure that the diggers dated to the time of the Omride kings.",
       "certainty": "consensus",
-      "sources": ["wikipedia-tel-jezreel"]
+      "sources": ["wikipedia-tel-jezreel", "neaehl-jezreel"],
+      "section": "archaeology"
+    },
+    {
+      "text": "What was the walled enclosure at Jezreel?",
+      "certainty": "debated",
+      "refs": ["1Kgs 21:1", "2Kgs 9:17"],
+      "sources": ["wikipedia-tel-jezreel", "neaehl-jezreel", "bas-jezreel"],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "A chariot base",
+          "text": "David Ussishkin and John Woodhead, who led the 1990s digs, held that the enclosure was a central military base, the home of King Ahab's chariots and cavalry.",
+          "sources": ["wikipedia-tel-jezreel", "neaehl-jezreel"]
+        },
+        {
+          "label": "A royal residence",
+          "text": "The Bible speaks of Ahab's palace here (1 Kings 21:1), and others describe the site as one of the royal residences of Israel's kings, where Ahab and Jezebel had a palace.",
+          "sources": ["wikipedia-tel-jezreel", "bas-jezreel"]
+        }
+      ]
+    },
+    {
+      "text": "Who destroyed the royal enclosure?",
+      "certainty": "debated",
+      "sources": ["bas-jezreel", "wikipedia-tel-jezreel"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "Jehu",
+          "text": "It may have been abandoned or destroyed in Jehu's time, when he overthrew Ahab's family (2 Kings 9–10).",
+          "sources": ["bas-jezreel"]
+        },
+        {
+          "label": "The Arameans",
+          "text": "It may instead have fallen to the Arameans of Damascus in the late 800s BC, perhaps in Hazael's campaigns.",
+          "sources": ["bas-jezreel", "wikipedia-tel-jezreel"]
+        }
+      ]
+    },
+    {
+      "text": "Was the winepress below Tel Jezreel Naboth's?",
+      "certainty": "debated",
+      "refs": ["1Kgs 21:1-3"],
+      "sources": ["winespectator-jezreel-winery-2020", "bas-jezreel"],
+      "section": "daily-life",
+      "positions": [
+        {
+          "label": "It may fit",
+          "text": "Jennie Ebeling and Norma Franklin, who dug it, suggest the press may fit the time and place of Naboth's story, or may have inspired the writer.",
+          "sources": ["winespectator-jezreel-winery-2020"]
+        },
+        {
+          "label": "Cannot be tied",
+          "text": "Its date is hard to fix, so no one can say whose it was. Only some scholars connect it with Naboth's vineyard.",
+          "sources": ["winespectator-jezreel-winery-2020", "bas-jezreel"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Josh 19:18", "1Kgs 18:45-46", "1Kgs 21", "2Kgs 9"],
-    "people": ["ahab", "jezebel", "naboth", "elijah"],
-    "places": ["mount-carmel", "samaria"]
+    "passages": [
+      "Josh 17:16",
+      "Josh 19:18",
+      "Judg 6:33",
+      "1Sam 29:1-11",
+      "2Sam 2:8-9",
+      "2Sam 4:4",
+      "1Kgs 18:45-46",
+      "1Kgs 21",
+      "2Kgs 8:29",
+      "2Kgs 9",
+      "2Kgs 10:1-11",
+      "Hos 1:4-5",
+      "Hos 1:11"
+    ],
+    "people": [
+      "ahab",
+      "jezebel",
+      "naboth",
+      "elijah",
+      "ahaziah",
+      "joram",
+      "jehu",
+      "saul",
+      "gideon",
+      "jezreel-hos-1-4"
+    ],
+    "places": [
+      "mount-carmel",
+      "samaria",
+      "megiddo",
+      "mount-gilboa",
+      "shunem",
+      "beth-shean"
+    ]
   },
   "location": {
     "lat": 32.5559631396043,
@@ -41,5 +133,133 @@
     "confidence": "uncertain",
     "sources": ["stepbible-tipnr"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Jezreel was a hilltop town at the foot of Mount Gilboa, looking over the wide valley that shares its name. The name means “God sows,” a fit for one of the richest farm plains in the land.[^wikipedia-jezreel-valley] King Ahab had a palace here, and next to it lay the vineyard of Naboth, whom Jezebel had killed (1 Kings 21). Here too Jehu ended Ahab's line. Its ruins, Tel Jezreel, stand in northern Israel.[^wikipedia-tel-jezreel]"
+      ],
+      "today": [
+        "The site is Tel Jezreel, an archaeological mound in northern Israel on the eastern side of the Jezreel Valley, where it narrows into the Harod Valley.[^wikipedia-tel-jezreel] It sits on the western edge of the Gilboa ridge, southeast of the city of Afula, and rises about 100 m above the valley floor.[^biblewalks-tel-yizreel][^bas-jezreel]",
+        "Until 1948 the Palestinian village of Zir'in stood on the mound, about 11 km north of Jenin; its name carried on the ancient one. It had 1,420 people in 1945 and was emptied when Israeli forces took it on 28 May 1948.[^wikipedia-zirin] Kibbutz Yizre'el was founded on the village's lands that August and moved a little northwest in 1950. It had 627 people in 2024.[^wikipedia-yizreel]"
+      ],
+      "size": [
+        "In the time of the kings, Jezreel was a walled royal compound, not a great city. Its wall enclosed a space about 289 m long and 157 m wide, about 4.5 hectares, or 11 acres.[^neaehl-jezreel][^biblewalks-tel-yizreel] With the moat around it the whole work measured about 332 by 184 m, about 6 hectares.[^biblewalks-tel-yizreel]",
+        "No count of its people survives. Zir'in, the village on the mound, had 727 people in 1922 and 1,420 in 1945.[^wikipedia-zirin]"
+      ],
+      "setting": [
+        "Jezreel commanded the old highway between Megiddo and Beth-shean, the main way from the coast to the Jordan Valley.[^neaehl-jezreel] Below it spread the Jezreel Valley, a large and fertile inland plain; Afula, near its center, is the valley's largest town today.[^wikipedia-jezreel-valley] The tribes of Joseph feared the Canaanites who lived in the valley, for they had “iron chariots” (Joshua 17:16).",
+        "The spring of Ein Jezreel lies in the valley northeast of the mound. In summer it can run low, and cisterns inside the walls probably supplied the town.[^neaehl-jezreel][^biblewalks-tel-yizreel] Saul's army “camped by the spring in Jezreel” before its last battle (1 Samuel 29:1)."
+      ],
+      "rulers": [
+        "Joshua lists Jezreel among the towns of Issachar (Joshua 19:18). After Saul's death, Abner made Saul's son Ish-bosheth king over Jezreel and other lands (2 Samuel 2:9), and under Solomon it lay in the district of Baana son of Ahilud (1 Kings 4:12).",
+        "In the 800s BC the kings of the northern kingdom of Israel made it a royal seat. Many credit the building to Omri or to his son Ahab, and Ahab, Jezebel and their son Joram all lived there.[^wikipedia-tel-jezreel][^biblewalks-tel-yizreel] Jehu seized the throne here (2 Kings 9–10).",
+        "Much later the Crusaders called the place Parvum Gerinum, Little Gerin, and the Knights Templar had a castle there by the 1180s.[^wikipedia-zirin] In 1260 the Mamluks defeated the Mongols at the Battle of Ain Jalut, just west of the village.[^wikipedia-zirin][^wikipedia-jezreel-valley] The village of Zir'in lasted until 1948.[^wikipedia-zirin]"
+      ],
+      "history": [
+        "People lived on the hill very early; the earliest finds date to the 5th millennium BC.[^wikipedia-tel-jezreel] Late Bronze Age pottery mixed into later fills points to a Canaanite settlement before Israel's kings.[^neaehl-jezreel]",
+        "The royal compound was built in the 800s BC, perhaps about 880 BC, and the diggers dated it to the Omride kings largely from the Bible's account.[^biblewalks-tel-yizreel][^neaehl-jezreel] It did not last long. It was abandoned or destroyed soon after, and who brought it down is debated (see below).[^bas-jezreel][^wikipedia-tel-jezreel]",
+        "A village went on living at the site. In the late 300s AD the pilgrim Egeria wrote that everyone still threw stones at the “tomb of Jezebel.” In 1165 the traveler Benjamin of Tudela found a Jewish dyer living there.[^wikipedia-tel-jezreel]"
+      ],
+      "events": [
+        "Gideon's enemies, the Midianites and Amalekites, “camped in the Valley of Jezreel” (Judges 6:33). Before Saul's last battle on Mount Gilboa, Israel camped by the spring in Jezreel (1 Samuel 29:1), and the news of Saul's and Jonathan's deaths “came from Jezreel” (2 Samuel 4:4).",
+        "After the contest on Mount Carmel, rain began to fall and Ahab drove to Jezreel. Elijah tucked his cloak into his belt and “ran ahead of Ahab” the whole way (1 Kings 18:46).",
+        "Naboth owned a vineyard “next to the palace of Ahab” and would not sell “the inheritance of my fathers” (1 Kings 21:1-3). Jezebel had false witnesses accuse him, and he was stoned to death (1 Kings 21:8-13). Elijah met Ahab in the vineyard with God's judgment, and Ahab humbled himself (1 Kings 21:17-29).",
+        "Years later King Joram lay at Jezreel healing from his wounds. From the tower a watchman saw Jehu's troops coming (2 Kings 9:17). Jehu shot Joram on “the property of Naboth the Jezreelite” (2 Kings 9:21-24). Jezebel looked down from a window, and at Jehu's order she was thrown down and killed (2 Kings 9:30-33). Jehu then killed everyone left of Ahab's house in Jezreel (2 Kings 10:11).",
+        "A century later the prophet Hosea named his son Jezreel, a sign that God would punish Jehu's house for “the bloodshed of Jezreel” (Hosea 1:4). Hosea also turns the name to hope, for “great will be the day of Jezreel” (Hosea 1:11)."
+      ],
+      "people": [
+        "Naboth the Jezreelite, who would not sell his family's vineyard (1 Kings 21:1-3). Ahinoam of Jezreel, one of David's wives (1 Samuel 25:43); Joshua 15:56 lists a second Jezreel in Judah, so she may have come from there instead.",
+        "Many more lived or died here: Ahab, Jezebel, their son Joram, Ahaziah king of Judah, who had come to visit him (2 Kings 8:29), and Jehu. The prophet Elijah came and went."
+      ],
+      "stood": [
+        "The Bible names Ahab's palace (1 Kings 21:1), “the wall of Jezreel” (1 Kings 21:23), a watchtower (2 Kings 9:17), a city gate (2 Kings 9:31; 10:8) and the window where Jezebel stood (2 Kings 9:30).",
+        "The digs found a large rectangular enclosure with a casemate wall, a double wall with rooms inside it, and four projecting towers.[^neaehl-jezreel][^wikipedia-tel-jezreel] Around it ran a rock-cut moat about 8 to 12 m wide and about 6 m deep, which the excavators called unique for its time.[^biblewalks-tel-yizreel][^neaehl-jezreel] A vaulted building from the Templar castle still survives.[^wikipedia-zirin]"
+      ],
+      "daily-life": [
+        "Jezreel lived from its valley, which is still farmed for wheat, watermelons, melons and oranges.[^wikipedia-jezreel-valley] The town's story turns on a vineyard (1 Kings 21), and Norma Franklin holds that Jezreel probably had both a vineyard and a winery.[^wikipedia-tel-jezreel]",
+        "In 2013 diggers uncovered a winepress cut into the bedrock outside the ruins, with a treading floor about 3.2 m square and a vat that held about 2,150 liters of juice. Comparisons with other presses point to the Iron Age, perhaps as early as 1000 BC.[^winespectator-jezreel-winery-2020] Whether it has any link to Naboth is debated, as the claim below sets out."
+      ],
+      "archaeology": [
+        "In 1987 a bulldozer working on the mound uncovered ancient walls. David Ussishkin of Tel Aviv University and John Woodhead of the British School of Archaeology in Jerusalem then led seven seasons of digging, from 1990 to 1996.[^wikipedia-tel-jezreel] They found the royal enclosure, its moat and towers, and read it as a central military base.[^neaehl-jezreel]",
+        "In 2012 Norma Franklin of the University of Haifa and Jennie Ebeling of the University of Evansville began new work. Their work includes the rock-cut winepress outside the ruins.[^wikipedia-tel-jezreel][^winespectator-jezreel-winery-2020]"
+      ],
+      "visiting": [
+        "Tel Jezreel is open to the public, with parking on its south side, and visitors use it for walks and picnics.[^biblewalks-tel-yizreel] From the top there is a wide view over the Jezreel Valley toward Mount Gilboa and the hills of Galilee.[^biblewalks-tel-yizreel]"
+      ]
+    },
+    "hover": {
+      "today": "Tel Jezreel, northern Israel",
+      "events": "Naboth's vineyard; Jehu's coup"
+    },
+    "eras": {
+      "conquest-judges": "Issachar's town above the valley",
+      "kingdom": "Saul's camp by the spring",
+      "divided-kingdom": "Ahab's palace; Naboth's vineyard",
+      "after-the-bible": "Tel Jezreel, northern Israel"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~100 m",
+          "label": "above the valley floor",
+          "source": "biblewalks-tel-yizreel"
+        },
+        {
+          "value": "1948",
+          "label": "the village of Zir'in emptied",
+          "source": "wikipedia-zirin"
+        }
+      ],
+      "size": [
+        {
+          "value": "289 × 157 m",
+          "label": "the royal enclosure inside its wall",
+          "source": "neaehl-jezreel"
+        },
+        {
+          "value": "~4.5 ha",
+          "label": "area inside the wall, about 11 acres",
+          "source": "biblewalks-tel-yizreel"
+        }
+      ],
+      "daily-life": [
+        {
+          "value": "~2,150 L",
+          "label": "held by the winepress vat",
+          "source": "winespectator-jezreel-winery-2020"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1990–1996",
+          "label": "seven seasons of the first dig",
+          "source": "wikipedia-tel-jezreel"
+        },
+        {
+          "value": "2012",
+          "label": "the Jezreel Expedition begins",
+          "source": "wikipedia-tel-jezreel"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "did-you-know",
+        "text": "The Crusaders knew Jezreel as Parvum Gerinum, Little Gerin, and the Knights Templar had a castle there by the 1180s. A vaulted building from it still stands.[^wikipedia-zirin]"
+      },
+      "history": {
+        "kind": "did-you-know",
+        "text": "Jezebel's story outlived her town. In the late 300s AD the pilgrim Egeria wrote that a “tomb of Jezebel” was shown at Jezreel, and that everyone who passed still threw a stone at it.[^wikipedia-tel-jezreel]"
+      },
+      "stood": {
+        "kind": "in-dispute",
+        "text": "The Bible speaks of Ahab's palace. But the diggers Ussishkin and Woodhead saw the walled compound as a base for Ahab's chariots and horsemen. Others still call it a royal home of Israel's kings.[^wikipedia-tel-jezreel][^neaehl-jezreel]"
+      },
+      "daily-life": {
+        "kind": "look-closer",
+        "text": "Ahab wanted Naboth's vineyard for “a vegetable garden” (1 Kings 21:2). A large winepress cut into the rock outside the ruins shows that wine was made here, and its diggers say it may have inspired the story.[^winespectator-jezreel-winery-2020]"
+      }
+    }
+  }
 }

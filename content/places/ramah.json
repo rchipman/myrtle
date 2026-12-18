@@ -10,58 +10,247 @@
     "text": "רָמָה",
     "translit": "Ramah"
   },
-  "aliases": ["Ramathaim-zophim"],
+  "aliases": ["Ramathaim-zophim", "Ramah of Benjamin", "al-Ram"],
   "placeholder": "place-levant-small",
-  "summary": "Samuel's hometown in the hills north of Jerusalem. He was born, judged Israel and was buried there.",
+  "summary": "A town of Benjamin a few miles north of Jerusalem, best known as Samuel's home, where he judged Israel and was buried. Several Bible towns share the name, which means “height.”",
   "claims": [
     {
       "text": "Elkanah and Hannah went home to Ramah.",
       "certainty": "scripture",
-      "refs": ["1Sam 1:19"]
+      "refs": ["1Sam 1:19"],
+      "section": "events"
     },
     {
       "text": "Samuel always returned to Ramah, where his home was.",
       "certainty": "scripture",
-      "refs": ["1Sam 7:17"]
+      "refs": ["1Sam 7:17"],
+      "section": "events"
     },
     {
       "text": "The elders of Israel came to Samuel at Ramah to ask for a king.",
       "certainty": "scripture",
-      "refs": ["1Sam 8:4"]
+      "refs": ["1Sam 8:4"],
+      "section": "events"
+    },
+    {
+      "text": "Baasha king of Israel fortified Ramah to cut off Judah, and Asa king of Judah carried its stones away to build Geba and Mizpah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 15:17", "1Kgs 15:22"],
+      "section": "rulers"
     },
     {
       "text": "Where Ramah stood is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-ramah-in-benjamin"],
+      "sources": ["wikipedia-ramah-in-benjamin", "wikipedia-ramathaim-zophim"],
+      "section": "today",
       "positions": [
         {
           "label": "al-Ram",
-          "text": "It is usually placed at al-Ram, about 5 miles north of Jerusalem.",
-          "sources": ["wikipedia-ramah-in-benjamin"]
+          "text": "Many historical geographers place Ramah of Benjamin at al-Ram, about 8 km north of Jerusalem. Eusebius put Ramah six Roman milestones north of Jerusalem, and the Survey of Western Palestine (1883) made the same match.",
+          "sources": [
+            "wikipedia-ramah-in-benjamin",
+            "wikipedia-ramathaim-zophim"
+          ]
         },
         {
           "label": "Nabi Samwil",
-          "text": "The historian Nadav Na'aman preferred Nabi Samwil.",
-          "sources": ["wikipedia-ramah-in-benjamin"]
+          "text": "The historian Nadav Na'aman preferred Nabi Samwil, the high hill a few kilometers northwest of Jerusalem where tradition has placed Samuel's tomb since the 6th century AD.",
+          "sources": ["wikipedia-ramah-in-benjamin", "wikipedia-nabi-samwil"]
+        }
+      ]
+    },
+    {
+      "text": "Was Samuel's Ramah the same town as Ramah of Benjamin?",
+      "certainty": "debated",
+      "refs": ["1Sam 1:1", "1Sam 1:19"],
+      "sources": ["wikipedia-ramathaim-zophim", "wikipedia-arimathea"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "The same town",
+          "text": "1 Samuel calls Elkanah's town Ramathaim-zophim once and Ramah after that, and McClintock and Strong argued that both names mean one place. On this view Samuel's home is the Ramah of Benjamin near Gibeah, at al-Ram or Nabi Samwil.",
+          "sources": ["wikipedia-ramathaim-zophim"]
+        },
+        {
+          "label": "A town in Ephraim",
+          "text": "1 Samuel 1:1 sets Ramathaim-zophim in the hill country of Ephraim, and Josephus counts Ramathaim as a city of Ephraim. Eusebius placed it near Lod and linked it with Arimathea, and in 2013 Eitan Klein and Hezki Bezalel proposed Khirbet esh-Shuna in the western hills of Ephraim.",
+          "sources": ["wikipedia-ramathaim-zophim", "wikipedia-arimathea"]
+        }
+      ]
+    },
+    {
+      "text": "Where did Rachel weep, and where was her tomb?",
+      "certainty": "debated",
+      "refs": ["Jer 31:15", "1Sam 10:2", "Gen 35:19", "Matt 2:18"],
+      "sources": ["wikipedia-ramah-in-benjamin", "wikipedia-rachels-tomb"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "North, near Ramah",
+          "text": "1 Samuel 10:2 puts Rachel's tomb at Zelzah on the border of Benjamin, and some scholars hold that the tomb lay to the north, near Ramah. R. A. S. Macalister thought the Bethlehem note in Genesis came from a copyist's mistake.",
+          "sources": ["wikipedia-rachels-tomb"]
+        },
+        {
+          "label": "South, at Bethlehem",
+          "text": "Genesis 35:19 places her burial on the way to Bethlehem, the site most widely recognized today. Rashi read 1 Samuel 10:2 to fit it, and Nahmanides read Jeremiah's “in Ramah” as a figure of speech; some English versions translate it “on high.”",
+          "sources": ["wikipedia-rachels-tomb", "wikipedia-ramah-in-benjamin"]
         }
       ]
     }
   ],
   "tags": {
     "passages": [
+      "Josh 18:25",
+      "Judg 4:5",
+      "Judg 19:13",
+      "1Sam 1:1",
       "1Sam 1:19",
+      "1Sam 2:11",
       "1Sam 7:17",
       "1Sam 8:4",
-      "1Sam 19:18",
-      "1Sam 25:1"
+      "1Sam 15:34",
+      "1Sam 16:13",
+      "1Sam 19:18-24",
+      "1Sam 25:1",
+      "1Sam 28:3",
+      "1Kgs 15:17-22",
+      "Isa 10:29",
+      "Hos 5:8",
+      "Jer 31:15",
+      "Jer 40:1",
+      "Ezra 2:26",
+      "Neh 11:33",
+      "Matt 2:18"
     ],
-    "people": ["samuel", "hannah", "elkanah", "david"]
+    "people": [
+      "samuel",
+      "hannah",
+      "elkanah",
+      "david",
+      "saul",
+      "asa",
+      "jeremiah",
+      "rachel"
+    ],
+    "places": ["gibeah", "mizpah", "bethel", "gibeon"]
   },
   "location": {
     "lat": 31.85434,
     "lon": 35.23161,
-    "confidence": "certain",
+    "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ramah, “height,” was a hilltop town of the tribe of Benjamin a few miles north of Jerusalem. It is best known as the home of the prophet Samuel, who judged Israel from here and was buried here (1 Samuel 25:1). Kings of Israel and Judah later fought over it as a border fort, and Jeremiah heard Rachel weeping there for her lost children. Several other Bible towns were also called Ramah, and which one a verse means is not always certain.[^wikipedia-ramah][^wikipedia-ramathaim-zophim]"
+      ],
+      "today": [
+        "Ramah of Benjamin is most often placed at al-Ram. It is a Palestinian town about 8 km north of Jerusalem, just outside the city line.[^wikipedia-ramah-in-benjamin][^wikipedia-al-ram] Some scholars, among them Nadav Na'aman, prefer Nabi Samwil. That is a hilltop village a few kilometers northwest of Jerusalem, where Samuel's tomb is shown.[^wikipedia-ramah-in-benjamin][^wikipedia-nabi-samwil]",
+        "The name was common, because it just means a high place. The Bible knows at least six towns with it.[^wikipedia-ramah] There was Ramah of Benjamin, and Samuel's Ramathaim-zophim. There was Ramoth-gilead east of the Jordan, and Ramah of the Negev in Simeon's land. Asher and Naphtali each had a Ramah too. This sheet follows Ramah of Benjamin and Samuel's town, and says where the two may differ."
+      ],
+      "size": [
+        "The Bible gives no size for Ramah. After the exile, the list of returning families counts “the men of Ramah and Geba, 621” together (Ezra 2:26). The hill at al-Ram was heavily settled in Iron Age II, the time of the kings, then shrank in the Persian period and grew again in the Hellenistic age.[^wikipedia-al-ram]",
+        "Modern al-Ram covers about 3.3 square kilometers. The 2017 Palestinian census counted 15,814 people, though the head of the village council estimates many more.[^wikipedia-al-ram]"
+      ],
+      "setting": [
+        "Ramah sat in the hills of Benjamin among a cluster of towns, with Gibeon and Mizpah to the west, Gibeah to the south and Geba to the east.[^wikipedia-ramah-in-benjamin] It stood near the main road north from Jerusalem. A traveler in Judges 19 hoped to reach “Gibeah or Ramah” by nightfall (Judges 19:13), and Deborah sat “between Ramah and Bethel in the hill country of Ephraim” to judge Israel (Judges 4:5).",
+        "That position made it a gate to Jerusalem. Isaiah pictured an army marching on the city from the north: “Ramah trembles; Gibeah of Saul flees” (Isaiah 10:29). Hosea named it among the towns where the alarm should sound (Hosea 5:8)."
+      ],
+      "rulers": [
+        "Tribe of Benjamin, in Joshua's list of its towns (Joshua 18:25). Border town between Israel and Judah after the kingdom split: Baasha of Israel fortified it, and Asa of Judah, with help bought from Ben-hadad of Aram, pulled the fort down (1 Kings 15:17-22).[^wikipedia-ramah-in-benjamin] Babylonian, then Persian rule, when men of Ramah came back from exile (Ezra 2:26; Nehemiah 11:33).",
+        "Much later, Godfrey of Bouillon, the first Crusader ruler of Jerusalem, gave al-Ram to the Church of the Holy Sepulchre. It came under Ottoman rule in 1517, under Jordan after 1948, and under Israeli occupation after 1967. Today the town is a Palestinian municipality in the West Bank, partly in Area B and partly in Area C.[^wikipedia-al-ram]"
+      ],
+      "history": [
+        "Ramah first appears in Joshua's list of Benjamin's towns (Joshua 18:25). Its great days came with Samuel, and its strategic worth showed when Baasha and Asa fought over it.[^wikipedia-ramah-in-benjamin] When Babylon took Jerusalem, Ramah was a holding point for captives on the way to exile (Jeremiah 40:1).",
+        "At al-Ram, burial boxes from the 1st centuries BC and AD carry Hebrew names such as Miriam and Yehohanan. The Crusaders founded a new town there by 1160, with a fortified tower and a parish church; the church later became a mosque.[^wikipedia-al-ram] Whether Samuel's birthplace, called Ramathaim-zophim in 1 Samuel 1:1, is the same Ramah is still argued, as the debated claim below sets out.[^wikipedia-ramathaim-zophim]"
+      ],
+      "events": [
+        "Elkanah came from Ramathaim-zophim, and after Hannah prayed at Shiloh the family “returned home to Ramah” (1 Samuel 1:1, 19). Samuel grew up to judge Israel on a yearly circuit from Bethel to Gilgal to Mizpah. Ramah was the end of each round: “Then he would return to Ramah because his home was there,” and he built an altar there (1 Samuel 7:16-17).",
+        "At Ramah the elders of Israel asked Samuel, “Now appoint a king to judge us like all the other nations” (1 Samuel 8:5). Later David fled from Saul to Samuel at Ramah, and they stayed at Naioth. Each group of men Saul sent began to prophesy, and in the end so did Saul himself (1 Samuel 19:18-24). When Samuel died, “they buried him at his home in Ramah” (1 Samuel 25:1).",
+        "In the divided kingdom, Baasha king of Israel went to war with Judah and “fortified Ramah” to close the road to Asa's land (1 Kings 15:17). Asa's men carried away its stones and timbers to build Geba and Mizpah (1 Kings 15:22).",
+        "After Jerusalem fell, the Babylonian commander Nebuzaradan freed Jeremiah at Ramah from among the captives (Jeremiah 40:1). Jeremiah had written of grief there: “A voice is heard in Ramah,” the voice of Rachel “weeping for her children” (Jeremiah 31:15). Rachel was the mother of Joseph and Benjamin, so the picture is of the tribes' mother mourning, not of a real woman at Ramah.[^wikipedia-ramah-in-benjamin] Matthew quotes the verse after Herod killed the boys of Bethlehem (Matthew 2:18)."
+      ],
+      "people": [
+        "Elkanah and Hannah, Samuel's parents, and Samuel himself, prophet and last of the judges (1 Samuel 1:19; 7:17). David found shelter with Samuel here (1 Samuel 19:18). Saul's home was nearby at Gibeah (1 Samuel 15:34).",
+        "If Ramathaim-zophim was the town later called Arimathea, as Eusebius thought, then Joseph of Arimathea, who buried Jesus, also came from Samuel's town (Matthew 27:57). That link is old but uncertain.[^wikipedia-arimathea]"
+      ],
+      "stood": [
+        "The Bible mentions Samuel's altar (1 Samuel 7:17), a place in or near Ramah called Naioth, and “the large cistern at Secu” on the way to it (1 Samuel 19:22). Baasha's fort was built of stone and timber, solid enough that Asa reused them for two other towns (1 Kings 15:22).",
+        "At al-Ram stand the remains of a Crusader building that grew out of a tower and served as the farm center of the Frankish town. The old village mosque was once its parish church, and a carved lintel from it was reused in a small shrine.[^wikipedia-al-ram] On Nabi Samwil a Crusader church over the traditional tomb of Samuel became a mosque in 1187, and a synagogue now shares the building.[^wikipedia-nabi-samwil]"
+      ],
+      "daily-life": [
+        "Little is written about daily life in Ramah. Elkanah's family went up each year “to worship and sacrifice to the LORD of Hosts at Shiloh” (1 Samuel 1:3), carrying a bull, flour and wine when they brought Samuel there (1 Samuel 1:24).",
+        "Later records show the same small farming life. An Ottoman tax register of 1596 lists 28 households at al-Ram, and the 1922 census counted 208 people.[^wikipedia-al-ram] In the early Islamic centuries, Nabi Samwil made pottery for Jerusalem, Ramla and Caesarea.[^wikipedia-nabi-samwil]"
+      ],
+      "archaeology": [
+        "Al-Ram has not been dug as a major biblical site. Finds there include 1st-century burial boxes with Hebrew names, and the Crusader tower and church.[^wikipedia-al-ram] In the late 19th century villagers sold a stone face mask from the Pre-Pottery Neolithic period, long before any town of Ramah; it is kept by the Palestine Exploration Fund in London.[^wikipedia-al-ram]",
+        "At Nabi Samwil, digs around the tomb have exposed the remains of the old village, which are now part of a national park.[^wikipedia-nabi-samwil] Edward Robinson, who visited in 1838, thought the hill was Mizpah rather than Ramah, and the question is still open.[^wikipedia-ramathaim-zophim][^wikipedia-nabi-samwil]"
+      ],
+      "visiting": [
+        "Al-Ram is a busy Palestinian town in the West Bank, just north of Jerusalem. Almost all of it lies outside Israel's separation barrier. Nothing there is set out for visitors as biblical Ramah.[^wikipedia-al-ram]",
+        "Nabi Samwil is an Israeli national park. Visitors can see the old building over the traditional tomb of Samuel. The tomb hall is now a synagogue, with separate areas for men and women, and the mosque is closed off. Entry to the Palestinian village beside it is limited, so check current travel advice.[^wikipedia-nabi-samwil]"
+      ]
+    },
+    "hover": {
+      "today": "Likely al-Ram, north of Jerusalem",
+      "events": "Samuel's home; Rachel weeping"
+    },
+    "eras": {
+      "conquest-judges": "A town of Benjamin; Deborah nearby",
+      "kingdom": "Samuel's home, altar and grave",
+      "divided-kingdom": "Baasha's border fort, torn down",
+      "exile": "Captives held; Jeremiah freed",
+      "return": "Men of Ramah home from Babylon",
+      "jesus": "Matthew hears Rachel weeping",
+      "after-the-bible": "Likely al-Ram, West Bank"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~8 km",
+          "label": "al-Ram, north of Jerusalem",
+          "source": "wikipedia-ramah-in-benjamin"
+        },
+        {
+          "value": "6",
+          "label": "ancient towns called Ramah",
+          "source": "wikipedia-ramah"
+        }
+      ],
+      "size": [
+        {
+          "value": "15,814",
+          "label": "people in al-Ram, 2017 census",
+          "source": "wikipedia-al-ram"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "6th c. AD",
+          "label": "first record of Samuel's tomb at Nabi Samwil",
+          "source": "wikipedia-nabi-samwil"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "Ramah means “height,” and hill towns all over Israel had the name. At least six are known, from Asher and Naphtali in the north to the Negev in the south, so a reader has to ask which Ramah a verse means.[^wikipedia-ramah]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Rachel had died long before Ramah was a town of her son Benjamin's tribe. Jeremiah pictures her as the mother of the tribes, weeping as her children go into exile, and Matthew hears the same grief in Bethlehem.[^wikipedia-ramah-in-benjamin]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "One of the oldest faces from the region came from al-Ram: a stone mask from the Pre-Pottery Neolithic, bought from villagers in the late 1800s and kept by the Palestine Exploration Fund in London. By 2018, fifteen such masks were known.[^wikipedia-al-ram]"
+      },
+      "visiting": {
+        "kind": "in-dispute",
+        "text": "Samuel's tomb has been shown at Nabi Samwil since the 6th century. Benjamin of Tudela wrote in 1173 that the Crusaders had brought the bones there from Ramla, which they took for Ramah, and C. R. Conder rejected the tradition.[^wikipedia-nabi-samwil][^wikipedia-ramathaim-zophim]"
+      }
+    }
+  }
 }

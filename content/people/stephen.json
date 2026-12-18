@@ -18,23 +18,198 @@
     {
       "text": "Stephen was one of seven men full of the Spirit and wisdom chosen to serve the daily food.",
       "certainty": "scripture",
-      "refs": ["Acts 6:3-5"]
+      "refs": ["Acts 6:3-5"],
+      "section": "role"
     },
     {
       "text": "Stephen was stoned outside Jerusalem, praying for those who killed him, while Saul watched their cloaks.",
       "certainty": "scripture",
-      "refs": ["Acts 7:58-60"]
+      "refs": ["Acts 7:58-60"],
+      "section": "end"
     },
     {
       "text": "Stephen is honored as the first Christian martyr, his feast kept on December 26 in the West and December 27 in the East.",
       "certainty": "tradition",
-      "sources": ["wikipedia-saint-stephen"]
+      "sources": ["wikipedia-saint-stephen"],
+      "section": "later"
+    },
+    {
+      "text": "Were the Seven the first deacons?",
+      "certainty": "debated",
+      "sources": ["wikipedia-seven-deacons", "wikipedia-saint-stephen"],
+      "section": "role",
+      "positions": [
+        {
+          "label": "The first deacons",
+          "text": "Church tradition has long seen the Seven as the first deacons, and the Orthodox call Stephen the archdeacon, the eldest of them.",
+          "sources": ["wikipedia-saint-stephen", "wikipedia-seven-deacons"]
+        },
+        {
+          "label": "Not called deacons",
+          "text": "The New Testament never calls the Seven deacons, and Acts shows Stephen and Philip preaching rather than serving tables.",
+          "sources": ["wikipedia-seven-deacons"]
+        }
+      ]
+    },
+    {
+      "text": "Is Stephen's speech in Acts 7 his own, or the work of the writer of Acts?",
+      "certainty": "debated",
+      "sources": ["wikipedia-saint-stephen"],
+      "section": "words",
+      "positions": [
+        {
+          "label": "His own voice",
+          "text": "David J. Williams argues that the speech has a distinct personality of its own, which points to a real speaker behind it.",
+          "sources": ["wikipedia-saint-stephen"]
+        },
+        {
+          "label": "Shaped by Acts",
+          "text": "Critics doubt a speech this long could be kept word for word, and S. G. F. Brandon held that its attack on the temple reflects the writer of Acts.",
+          "sources": ["wikipedia-saint-stephen"]
+        }
+      ]
+    },
+    {
+      "text": "Where was Stephen stoned?",
+      "certainty": "debated",
+      "sources": ["wikipedia-saint-stephen"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "North of the city",
+          "text": "The older tradition, which Vincent and Abel held to be ancient, places it near the northern gate, now the Damascus Gate, where the French church of Saint-Étienne stands.",
+          "sources": ["wikipedia-saint-stephen"]
+        },
+        {
+          "label": "East of the city",
+          "text": "A medieval tradition, no older than the 1100s, moved it to the eastern gate, now the Lions' Gate, also called St Stephen's Gate.",
+          "sources": ["wikipedia-saint-stephen"]
+        }
+      ]
+    },
+    {
+      "text": "In 415 a priest named Lucian reported a dream that led to bones said to be Stephen's, found at Beit Jimal and brought to Jerusalem on December 26.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-saint-stephen"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["Acts 6:3-5", "Acts 7:58-60"],
-    "people": ["paul"],
+    "passages": [
+      "Acts 6:1-15",
+      "Acts 7:1-53",
+      "Acts 7:54-60",
+      "Acts 8:1-4",
+      "Acts 11:19-20",
+      "Acts 22:20"
+    ],
+    "people": ["paul", "philip-the-evangelist"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Stephen was one of seven men chosen to make sure the widows of the Jerusalem church were fed fairly. He was also a bold preacher. Accused of speaking against the temple and the law, he gave the longest speech in Acts before the Jewish council, and a crowd stoned him outside the city. He died praying for his killers while a young man named Saul looked on. Christians honor him as the first martyr.[^wikipedia-saint-stephen]"
+      ],
+      "when-where": [
+        "Stephen lived in Jerusalem in the first years after Jesus' death and resurrection, while Judea was under Roman rule. His death is usually dated to about the year 34, with estimates from 33 to 36.[^wikipedia-saint-stephen]",
+        "All of his story takes place in Jerusalem: among the believers, in the synagogues of Greek-speaking Jews, before the Sanhedrin, and outside the city wall (Acts 6:1, 9, 12; 7:58)."
+      ],
+      "family": [
+        "Acts names no parents, wife, children or home town for Stephen. His name is Greek and means crown or wreath.[^wikipedia-saint-stephen]",
+        "He was most likely one of the Grecian Jews, Jews who spoke Greek, since the Seven were chosen to settle their complaint (Acts 6:1-5). Only Nicolas is called a convert, so scholars assume Stephen was born Jewish. Nothing else is known of his early life.[^wikipedia-saint-stephen]"
+      ],
+      "role": [
+        "When the Greek-speaking believers complained that their widows were overlooked in the daily food, the Twelve asked the church to choose “seven men confirmed to be full of the Spirit and wisdom” (Acts 6:1-3). Stephen is named first, “a man full of faith and of the Holy Spirit” (Acts 6:5). The apostles prayed and laid their hands on the Seven (Acts 6:6).",
+        "His work went beyond the tables. Stephen, “full of grace and power, was performing great wonders and signs among the people” (Acts 6:8), and he debated in the synagogues. Tradition calls him a deacon, though Acts never uses that word for the Seven.[^wikipedia-seven-deacons]"
+      ],
+      "story": [
+        "Men from the Synagogue of the Freedmen, with Jews from Cyrene, Alexandria, Cilicia and Asia, argued with Stephen, “but they could not stand up to his wisdom or the Spirit by whom he spoke” (Acts 6:9-10). So they found men to say he had spoken against Moses and God (Acts 6:11).",
+        "He was seized and brought before the Sanhedrin, the Jewish ruling council. False witnesses said he spoke against the temple and the law, and that Jesus would destroy the temple and change the customs of Moses (Acts 6:12-14). Everyone in the council “saw that his face was like the face of an angel” (Acts 6:15).",
+        "Asked if the charges were true, Stephen retold Israel's story from Abraham through Joseph, Moses, the tabernacle and Solomon's temple (Acts 7:1-50). He ended by accusing his hearers of resisting the Holy Spirit, as their fathers had done to the prophets (Acts 7:51-53).",
+        "The council was furious. Stephen looked up and said he saw Jesus standing at the right hand of God. They rushed at him, dragged him out of the city, and stoned him. The witnesses laid their cloaks at the feet of a young man named Saul (Acts 7:54-58)."
+      ],
+      "words": [
+        "His speech is the longest in Acts, filling almost all of chapter 7.[^wikipedia-saint-stephen] Its main point is that God is not shut up in one building: “the Most High does not dwell in houses made by human hands” (Acts 7:48). It ends sharply: “You stiff-necked people with uncircumcised hearts and ears!” (Acts 7:51).",
+        "His last words echo Jesus' own. “Lord Jesus, receive my spirit,” he said, and then, on his knees, “Lord, do not hold this sin against them” (Acts 7:59-60)."
+      ],
+      "character": [
+        "Acts describes Stephen with a run of strong words: full of faith, of the Holy Spirit, of grace and of power (Acts 6:5, 8). He was trusted with the care of widows and was also a bold, skilled debater whom his opponents could not answer (Acts 6:10).",
+        "He did not soften his message to save himself, yet he died forgiving. Many readers see Acts drawing his death close to Jesus': a trial before the council, false witnesses, a prayer to receive his spirit and a prayer for his killers. Some scholars think the writer shaped or stressed these parallels.[^wikipedia-saint-stephen]"
+      ],
+      "allies-rivals": [
+        "His allies were the believers in Jerusalem, the Twelve who laid hands on him, and his fellow members of the Seven, among them Philip, who preached in Samaria after Stephen died (Acts 6:5-6; 8:5).",
+        "His opponents were the men of the Synagogue of the Freedmen and those they stirred up, the false witnesses, and the council (Acts 6:9-13; 7:54). Saul, later the apostle Paul, stood by “giving approval to Stephen's death” (Acts 8:1)."
+      ],
+      "end": [
+        "Stephen was stoned to death outside Jerusalem, probably about the year 34. As he died he prayed for those killing him, and Acts says “he fell asleep” (Acts 7:58-60).[^wikipedia-saint-stephen] Then “God-fearing men buried Stephen and mourned deeply over him” (Acts 8:2). Acts does not say where.",
+        "Where he died is debated. An older tradition places it north of the city, near today's Damascus Gate. A medieval tradition moved it to the eastern gate, now the Lions' Gate, which is also called St Stephen's Gate.[^wikipedia-saint-stephen]"
+      ],
+      "later": [
+        "His death set off a wave of persecution, and all the believers except the apostles scattered through Judea and Samaria (Acts 8:1). Some went as far as Phoenicia, Cyprus and Antioch, and at Antioch they began telling Greeks about Jesus as well (Acts 11:19-20). So his death helped carry the message beyond Jerusalem.",
+        "Years later Paul remembered standing by at Stephen's death, approving and minding the cloaks (Acts 22:20). The Bible names Stephen nowhere outside Acts."
+      ],
+      "outside": [
+        "Acts is the only source for Stephen's life.[^wikipedia-saint-stephen] Scholars note that his speech differs from the Old Testament in at least five places. For example, it says Jacob's family was buried at Shechem, where Genesis names Hebron. Some call these errors, some condensed retelling, and some deliberate choices.[^wikipedia-saint-stephen]",
+        "In 415 a priest named Lucian reported a dream that led to bones said to be Stephen's at Beit Jimal, west of Jerusalem. They were carried into the city on December 26, which became his feast. Parts were later taken to Constantinople, and some to Rome, where they lie in San Lorenzo fuori le Mura with Saint Lawrence.[^wikipedia-saint-stephen]"
+      ],
+      "art": [
+        "Artists show Stephen as a young deacon, often with a palm, a crown and stones, the signs of his death. Rembrandt's first signed painting, made in 1625 when he was 19, is “The Stoning of Saint Stephen,” now in Lyon. One face in the crowd is thought to be his earliest surviving self-portrait.[^wikipedia-stoning-of-saint-stephen-rembrandt][^wikipedia-saint-stephen]",
+        "Western churches keep his day on December 26, the day after Christmas, and Eastern churches on December 27. The carol “Good King Wenceslas” begins “on the Feast of Stephen.” He is a patron saint of deacons and altar servers.[^wikipedia-saint-stephen]"
+      ],
+      "questions": [
+        "Stephen was chosen to serve food, but is remembered for preaching. What does that say about small jobs?",
+        "He prayed for those who were killing him. Is forgiveness like that possible?",
+        "Saul watched Stephen die and later became Paul. How might that day have stayed with him?"
+      ]
+    },
+    "hover": {
+      "role": "One of the Seven, first martyr",
+      "when-where": "Jerusalem, about AD 34",
+      "story": "Died praying for his killers"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about AD 34",
+          "label": "his death, by most estimates",
+          "source": "wikipedia-saint-stephen"
+        }
+      ],
+      "outside": [
+        {
+          "value": "415",
+          "label": "year his bones were reported found",
+          "source": "wikipedia-saint-stephen"
+        }
+      ],
+      "art": [
+        {
+          "value": "1625",
+          "label": "Rembrandt's first signed painting, of Stephen",
+          "source": "wikipedia-stoning-of-saint-stephen-rembrandt"
+        },
+        {
+          "value": "26 Dec",
+          "label": "his feast day in the West",
+          "source": "wikipedia-saint-stephen"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Stephen's Greek name, Stephanos, means crown or wreath, the prize given to a winner. Christians later spoke of martyrs as winning a crown, and art often shows Stephen holding one.[^wikipedia-saint-stephen]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "Where was Stephen killed? An old tradition says near the north gate of Jerusalem, today's Damascus Gate. A medieval one says the east gate, which is why the Lions' Gate is also called St Stephen's Gate.[^wikipedia-saint-stephen]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "Stephen's speech differs from the Old Testament in at least five places, such as naming Shechem rather than Hebron as the burial place of Jacob's family. Scholars still argue whether these are slips or choices.[^wikipedia-saint-stephen]"
+      }
+    }
+  }
 }

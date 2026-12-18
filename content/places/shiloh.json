@@ -10,34 +10,123 @@
     "text": "שִׁלֹה",
     "translit": "Shiloh"
   },
-  "aliases": [],
+  "aliases": ["Khirbet Seilun", "Tel Shiloh"],
   "placeholder": "place-levant-medium",
-  "summary": "A town in Ephraim where Israel set up the Tent of Meeting and cast lots for the land. It was Israel's center of worship until Samuel's day.",
+  "summary": "A town in Ephraim where Israel set up the Tent of Meeting and cast lots for the land. It was Israel's center of worship until the ark was lost in Samuel's day, and Jeremiah later pointed to its ruins as a warning.",
   "claims": [
     {
       "text": "The congregation set up the Tent of Meeting at Shiloh.",
       "certainty": "scripture",
-      "refs": ["Josh 18:1"]
+      "refs": ["Josh 18:1"],
+      "section": "events"
     },
     {
       "text": "Joshua cast lots for the land at Shiloh.",
       "certainty": "scripture",
-      "refs": ["Josh 18:10"]
+      "refs": ["Josh 18:10"],
+      "section": "events"
     },
     {
       "text": "Hannah prayed for a son at the house of the LORD in Shiloh.",
       "certainty": "scripture",
-      "refs": ["1Sam 1:9-11"]
+      "refs": ["1Sam 1:9-11"],
+      "section": "events"
     },
     {
       "text": "Shiloh is identified with Khirbet Seilun, north of Bethel.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shiloh"]
+      "sources": ["wikipedia-shiloh"],
+      "section": "today"
+    },
+    {
+      "text": "Who destroyed Shiloh, and when?",
+      "certainty": "debated",
+      "refs": ["1Sam 4:10-11", "Ps 78:60", "Jer 7:12"],
+      "sources": ["wikipedia-shiloh"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "The Philistines, after Aphek",
+          "text": "W. F. Albright proposed that the Philistines destroyed Shiloh after they took the ark. Radiocarbon dates put the Iron Age I destruction layer in the second half of the 11th century BC, and Israel Finkelstein dates the abandonment to about 1050 BC, which fits that view.",
+          "sources": ["wikipedia-shiloh"]
+        },
+        {
+          "label": "The Bible does not say",
+          "text": "1 Samuel tells of the ark's capture but not of an attack on the town, and some scholars dispute the Philistine link. Ahijah the prophet still lived at Shiloh under Jeroboam (1 Kings 14:2), and Jeremiah, centuries later, says only “see what I did to it” (Jeremiah 7:12).",
+          "sources": ["wikipedia-shiloh"]
+        }
+      ]
+    },
+    {
+      "text": "What does “until Shiloh comes” mean in Genesis 49:10?",
+      "certainty": "debated",
+      "refs": ["Gen 49:10"],
+      "sources": ["wikipedia-shiloh-biblical-figure"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "A title for a coming ruler",
+          "text": "Targum Onkelos and Rashi read Shiloh as a name for the Messiah, and the Church Fathers used the verse as a major prophecy of Christ. The King James Version keeps Shiloh as a title.",
+          "sources": ["wikipedia-shiloh-biblical-figure"]
+        },
+        {
+          "label": "The town, or another reading",
+          "text": "The Jewish Publication Society translation reads it as the town, while people still come to Shiloh. Other versions take the Hebrew another way: until the one comes to whom the scepter belongs, as in the Syriac Peshitta and the RSV, or until tribute comes to Judah, as in the ESV.",
+          "sources": ["wikipedia-shiloh-biblical-figure"]
+        }
+      ]
+    },
+    {
+      "text": "Do the new finds point to the tabernacle?",
+      "certainty": "debated",
+      "sources": ["toi-shiloh-stripling-2020", "toi-ap-ancient-shiloh-2019"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Signs of Israel's worship",
+          "text": "Scott Stripling, who has led digs at Shiloh since 2017, points to stone altar horns, ceramic pomegranates and animal bones mostly from the right side, the priests' portion in Leviticus 7. He says the tent itself could not survive, so his case rests on the things around it.",
+          "sources": ["toi-shiloh-stripling-2020"]
+        },
+        {
+          "label": "Worship, but not proven Israelite",
+          "text": "Israel Finkelstein, who dug at Shiloh in the 1980s, found signs of worship going back centuries before the early Iron Age, but said the nature of the cult and the place of any shrine remain unclear. No direct evidence of the tabernacle has been found.",
+          "sources": ["toi-ap-ancient-shiloh-2019"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Josh 18:1-10", "Josh 22:9-12", "1Sam 1:1-4:22"],
-    "people": ["joshua", "eleazar"]
+    "passages": [
+      "Gen 49:10",
+      "Josh 18:1-10",
+      "Josh 19:51",
+      "Josh 21:1-2",
+      "Josh 22:9-12",
+      "Judg 18:31",
+      "Judg 21:12-23",
+      "1Sam 1:1-4:22",
+      "1Sam 14:3",
+      "1Kgs 2:27",
+      "1Kgs 11:29",
+      "1Kgs 14:2-4",
+      "Ps 78:60",
+      "Jer 7:12-14",
+      "Jer 26:6-9",
+      "Jer 41:5"
+    ],
+    "people": [
+      "joshua",
+      "eleazar",
+      "eli",
+      "hannah",
+      "elkanah",
+      "samuel",
+      "phinehas",
+      "ahijah",
+      "jeroboam",
+      "jeremiah"
+    ],
+    "places": ["bethel", "shechem", "ramah"]
   },
   "location": {
     "lat": 32.055703,
@@ -45,5 +134,128 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Shiloh was a hill town in Ephraim, about 31 km north of Jerusalem, where Israel set up the Tent of Meeting after entering the land (Joshua 18:1).[^wikipedia-shiloh] For the time of the judges it was Israel's center of worship. Here Hannah prayed for a son, and the boy Samuel heard God call him. When the ark was taken from Shiloh to battle and lost to the Philistines, Shiloh's great days ended, and centuries later Jeremiah pointed to its ruins as a warning to Jerusalem."
+      ],
+      "today": [
+        "Shiloh is Khirbet Seilun, also called Tel Shiloh, in the West Bank. It lies about 31 km north of Jerusalem and about 16 km north of Bethel.[^wikipedia-shiloh] Edward Robinson made the match in 1838, and it fits the Bible's own directions in Judges 21:19.[^wikipedia-shiloh]",
+        "The mound lies west of the Israeli settlement of Shilo, founded in 1978, and north of the Palestinian town of Turmus Ayya.[^wikipedia-shiloh][^wikipedia-shilo-settlement] The international community regards Israeli settlements in the West Bank as illegal under international law, and Israel disputes this.[^wikipedia-shilo-settlement]"
+      ],
+      "size": [
+        "The Bible gives no size for Shiloh. The digs suggest a small settlement in the Late Bronze Age that grew in Iron Age I, the time of the judges.[^toi-shiloh-stripling-2020] Finds from that time include a two-story building with pillars, storage jars and more than 20 grain pits.[^wikipedia-shiloh]",
+        "Later the hill held a village. In Byzantine times it had three churches, one of them about 40 m long.[^wikipedia-shiloh] A Talmudic tradition says the tabernacle stood at Shiloh for 369 years.[^wikipedia-shiloh]"
+      ],
+      "setting": [
+        "Judges gives unusually exact directions. Shiloh is “north of Bethel,” east of the road from Bethel to Shechem, “and south of Lebonah” (Judges 21:19). Bethel is Beitin, Lebonah is al-Lubban ash-Sharqiya, and the road is the main route along the ridge of the hill country.[^wikipedia-shiloh]",
+        "The town sat on a hill among vineyards, where the young women came out to dance at the yearly feast (Judges 21:20-21). The meaning of the name is unclear; one proposal is “tranquility.”[^wikipedia-shiloh]"
+      ],
+      "rulers": [
+        "A walled Canaanite town in the Middle Bronze Age.[^wikipedia-shiloh] Israel's gathering place under Joshua and the judges, kept by the priests Eli and his sons (Joshua 18:1; 1 Samuel 1:3). A small town of the northern kingdom after its fall, home of the prophet Ahijah (1 Kings 14:2).",
+        "After Babylon took Jerusalem, men from Shiloh still came south with offerings (Jeremiah 41:5). The site was destroyed again in the mid-2nd century BC, perhaps in the Hasmonean wars, then became a Roman and Byzantine village and later a Muslim one.[^wikipedia-shiloh]"
+      ],
+      "history": [
+        "People lived and worshiped at Shiloh long before Israel. A massive wall and a sloping rampart guarded the Middle Bronze Age town, and a heap of pottery and animal bones outside the wall shows that offerings were made there.[^wikipedia-shiloh] In Iron Age I the hill became the center the Bible describes, until a destruction that radiocarbon dates to the second half of the 11th century BC.[^wikipedia-shiloh]",
+        "After that Shiloh never recovered its place. Israel Finkelstein dates its abandonment to about 1050 BC, with only a sparse settlement later in the Iron Age.[^wikipedia-shiloh] By Jeremiah's time, more than 300 years on, it was a ruin he could point to.[^wikipedia-shiloh] Jerome passed through in the early 390s, and a map of about 1300 wrongly placed Shiloh at Nabi Samwil.[^wikipedia-shiloh]"
+      ],
+      "events": [
+        "Under Joshua the whole people gathered at Shiloh “and set up the Tent of Meeting there” (Joshua 18:1). There Joshua cast lots for the seven remaining tribes (Joshua 18:10), and the Levites asked for their towns (Joshua 21:1-2). The tribes gathered at Shiloh again when they feared the eastern tribes had built a rival altar (Joshua 22:12).",
+        "At the end of Judges, the tribes let the men of Benjamin seize wives from the young women dancing at Shiloh's yearly feast (Judges 21:19-23). The book closes on its verdict: “everyone did what was right in his own eyes” (Judges 21:25).",
+        "Each year Elkanah went “to worship and sacrifice to the LORD of Hosts at Shiloh” (1 Samuel 1:3). There Hannah prayed for a son and later brought Samuel to serve before Eli (1 Samuel 1:9-28). Eli's sons, Hophni and Phinehas, abused their office (1 Samuel 2:12-17, 22). One night God called the boy, and Samuel answered, “Speak, for Your servant is listening” (1 Samuel 3:10).",
+        "When Israel lost a battle to the Philistines, the elders said, “Let us bring the ark” from Shiloh, to save them in battle (1 Samuel 4:3). The ark was captured and Hophni and Phinehas were killed. When the news reached Shiloh, Eli fell from his seat by the gate and died (1 Samuel 4:10-18). Later a psalm said God “abandoned the tabernacle of Shiloh” (Psalm 78:60), and Jeremiah warned Jerusalem, “go now to the place in Shiloh … and see what I did to it” (Jeremiah 7:12)."
+      ],
+      "people": [
+        "Eli the priest, who judged Israel forty years, and his sons Hophni and Phinehas (1 Samuel 1:3; 4:18). Elkanah and Hannah, who came every year, and their son Samuel, who grew up here (1 Samuel 1-3). Ahijah, Eli's great-grandson, who wore the priest's ephod in Saul's camp (1 Samuel 14:3).",
+        "Ahijah the Shilonite, the prophet who tore his cloak to give ten tribes to Jeroboam and who later foretold the end of Jeroboam's line (1 Kings 11:29-31; 14:2-16)."
+      ],
+      "stood": [
+        "The Bible first speaks of a tent, the Tent of Meeting (Joshua 18:1), but in 1 Samuel it is “the temple of the LORD,” with a doorpost where Eli sat, a lamp, and the ark inside (1 Samuel 1:9; 3:3). The town had a gate, where Eli waited for news (1 Samuel 4:18). Whether this was a tent, a building or both is not stated.",
+        "On the hill, diggers found the Middle Bronze wall, up to 7.3 m high and 5.5 m wide, and an Iron Age building of pillars.[^wikipedia-shiloh] Scott Stripling's team is digging a large building that runs east to west, which he thinks fits the tabernacle's layout, though he says he has not proved it.[^toi-shiloh-stripling-2020] Above the old town stand the remains of three Byzantine churches, one probably built in the late 4th or early 5th century, and two mosques.[^wikipedia-shiloh][^toi-ap-ancient-shiloh-2019]"
+      ],
+      "daily-life": [
+        "The Bible shows a town of vineyards and pilgrims. Its vineyards appear in Judges 21:20, and Elkanah's family brought a bull, flour and wine when they came (1 Samuel 1:24). The priests' servants took meat with “a three-pronged meat fork” from the pot as it boiled (1 Samuel 2:13).",
+        "The finds match a town of farmers and offerings. One grain pit still held burned wheat, and seeds of the seven species have been found nearby.[^wikipedia-shiloh][^toi-shiloh-stripling-2020] Pig bones make up less than 1 percent of the animal bones in the Israelite layers, against about 4 percent in the layer below.[^toi-shiloh-stripling-2020]"
+      ],
+      "archaeology": [
+        "Aage Schmidt made trial digs in 1922, and a Danish team led by Hans Kjær dug from 1926 to 1932. Israel Finkelstein led digs from 1981 to 1984 and found eight layers, and work has gone on since 2006.[^wikipedia-shiloh] Since 2017 Scott Stripling of the Associates for Biblical Research has led the dig.[^toi-shiloh-stripling-2020]",
+        "Stripling's team has found three stone altar horns from the Iron Age I area, two small clay pomegranates and a row of storerooms. By wet sifting the old spoil heaps they have also recovered coins, clay seal impressions and scarabs.[^toi-shiloh-stripling-2020] What these finds say about the tabernacle is debated, as the claim below sets out.",
+        "A Byzantine church floor has a Greek mosaic inscription naming the people of “Siloun,” which helps confirm the site's name.[^wikipedia-shiloh]"
+      ],
+      "visiting": [
+        "The site is open as “Ancient Shiloh,” with a visitor center opened in 2013, a film of the Bible story, a display of the tabernacle and a rebuilt Byzantine church used for events. About 120,000 people visited in 2018, more than half of them evangelical Christians.[^toi-ap-ancient-shiloh-2019]",
+        "Unlike most large sites in the West Bank, it is run by the local settler council and a private group, not by Israel's parks authority. Critics, among them the Israeli groups Emek Shaveh and Yesh Din, say it tells the biblical story and passes quickly over the Canaanite, Byzantine and Muslim periods.[^toi-ap-ancient-shiloh-2019] Check current travel advice before going."
+      ]
+    },
+    "hover": {
+      "today": "Tel Shiloh, West Bank",
+      "events": "Tabernacle, Hannah, Samuel's call"
+    },
+    "eras": {
+      "conquest-judges": "The Tent of Meeting; lots for land",
+      "kingdom": "Ark lost; Shiloh's day is over",
+      "divided-kingdom": "Ahijah's home; Jeremiah's warning",
+      "exile": "Pilgrims from Shiloh, Jeremiah 41",
+      "after-the-bible": "Tel Shiloh, north of Jerusalem"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~31 km",
+          "label": "north of Jerusalem",
+          "source": "wikipedia-shiloh"
+        }
+      ],
+      "history": [
+        {
+          "value": "~1050 BC",
+          "label": "abandoned, by Finkelstein's dating",
+          "source": "wikipedia-shiloh"
+        },
+        {
+          "value": "369 years",
+          "label": "the tabernacle at Shiloh, in the Talmud",
+          "source": "wikipedia-shiloh"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "3",
+          "label": "stone altar horns found since 2017",
+          "source": "toi-shiloh-stripling-2020"
+        },
+        {
+          "value": "1922",
+          "label": "first trial digs at Seilun",
+          "source": "wikipedia-shiloh"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "~120,000",
+          "label": "visitors in 2018",
+          "source": "toi-ap-ancient-shiloh-2019"
+        }
+      ]
+    },
+    "callouts": {
+      "setting": {
+        "kind": "look-closer",
+        "text": "Judges 21:19 gives Shiloh's location like a road sign: north of Bethel, east of the Bethel to Shechem road, south of Lebonah. That rare detail is one reason the match with Khirbet Seilun is so secure.[^wikipedia-shiloh]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Jeremiah made Shiloh a sermon. Standing at the temple in Jerusalem, he told the crowd to go and look at Shiloh's ruins, more than 300 years old by then, and warned that the same could happen to the temple they trusted in.[^wikipedia-shiloh]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Most of the animal bones from the Israelite layers come from the right side, the part Leviticus 7 gives to the priests, and pig bones nearly vanish. Stripling reads this as Israel's sacrifices; others say worship here is older than Israel.[^toi-shiloh-stripling-2020][^toi-ap-ancient-shiloh-2019]"
+      },
+      "visiting": {
+        "kind": "did-you-know",
+        "text": "A Greek mosaic in one of Shiloh's Byzantine churches names the people of “Siloun,” showing the old name was still in use in Christian times.[^wikipedia-shiloh]"
+      }
+    }
+  }
 }

@@ -10,24 +10,86 @@
     "text": "Θεσσαλονίκη",
     "translit": "Thessalonikē"
   },
-  "aliases": ["Thessaloniki"],
+  "aliases": ["Thessaloniki", "Salonica"],
   "placeholder": "place-greco-roman-medium",
-  "summary": "The capital of the Roman province of Macedonia, now Thessaloniki. Paul reasoned in its synagogue for three Sabbaths until a mob dragged Jason before the city officials.",
+  "summary": "Capital of Roman Macedonia, now Thessaloniki in Greece. Paul taught in its synagogue for three Sabbaths. Then a mob dragged his host Jason to the city officials. His letters to the church here are among his first.",
   "claims": [
     {
       "text": "For three Sabbaths Paul reasoned with them from the Scriptures.",
       "certainty": "scripture",
-      "refs": ["Acts 17:1-3"]
+      "refs": ["Acts 17:1-3"],
+      "section": "events"
     },
     {
       "text": "A crowd accused the believers of turning the world upside down.",
       "certainty": "scripture",
-      "refs": ["Acts 17:6"]
+      "refs": ["Acts 17:6"],
+      "section": "events"
+    },
+    {
+      "text": "Cassander founded Thessalonica about 315 BC and named it for his wife Thessalonike, a half-sister of Alexander the Great.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thessaloniki"],
+      "section": "history"
+    },
+    {
+      "text": "The title “politarchs,” which Acts uses for the city officials, appears on a Roman-era inscription from Thessalonica's Vardar Gate.",
+      "certainty": "consensus",
+      "refs": ["Acts 17:6", "Acts 17:8"],
+      "sources": ["wikipedia-politarch"],
+      "section": "rulers"
+    },
+    {
+      "text": "Was the church at Thessalonica mostly Gentile?",
+      "certainty": "debated",
+      "refs": ["Acts 17:4", "1Thess 1:9"],
+      "sources": ["wikipedia-first-thessalonians"],
+      "section": "people",
+      "positions": [
+        {
+          "label": "Mostly Gentile",
+          "text": "Paul says the believers “turned to God from idols” (1 Thessalonians 1:9), words that fit former pagans better than Jews. Many scholars read this as a mostly Gentile church.",
+          "sources": ["wikipedia-first-thessalonians"]
+        },
+        {
+          "label": "A mixed church",
+          "text": "Acts says some Jews believed along with many God-fearing Greeks, who already worshiped Israel's God (Acts 17:4). On this reading the church began among synagogue members, Jewish and Gentile, and scholars still weigh the two accounts.",
+          "sources": ["wikipedia-first-thessalonians"]
+        }
+      ]
+    },
+    {
+      "text": "Did Paul write 2 Thessalonians?",
+      "certainty": "debated",
+      "refs": ["2Thess 1:1", "2Thess 2:2"],
+      "sources": ["wikipedia-second-epistle-to-the-thessalonians"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "Yes, soon after the first",
+          "text": "Many scholars hold that Paul wrote it about AD 51 or 52, not long after 1 Thessalonians. In a 2011 poll of British New Testament scholars, 63 said it was authentic, 13 said it was not, and 35 were unsure.",
+          "sources": ["wikipedia-second-epistle-to-the-thessalonians"]
+        },
+        {
+          "label": "No, a later letter in his name",
+          "text": "Other scholars think a follower wrote it in Paul's name, perhaps between about AD 80 and 115. James Dunn described the field as roughly evenly split.",
+          "sources": ["wikipedia-second-epistle-to-the-thessalonians"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 17:1-3", "Acts 17:6"],
-    "people": ["paul", "silas"]
+    "passages": [
+      "Acts 17:1-15",
+      "Acts 20:4",
+      "Acts 27:2",
+      "Phil 4:16",
+      "1Thess 1:1-5:28",
+      "2Thess 1:1-3:18",
+      "2Tim 4:10"
+    ],
+    "people": ["paul", "silas", "timothy", "jason", "aristarchus", "demas"],
+    "places": ["philippi", "macedonia", "neapolis"]
   },
   "location": {
     "lat": 40.637771,
@@ -35,5 +97,120 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Thessalonica was the capital of the Roman province of Macedonia, a busy port on the great Roman road across the Balkans.[^wikipedia-thessaloniki] Paul came here after Philippi, around the year 50, and taught in the synagogue for three Sabbaths (Acts 17:1-3).[^wikipedia-thessaloniki] A mob soon forced him out, but the church he left behind received what may be the earliest Christian writing we have, Paul's first letter to the Thessalonians.[^wikipedia-first-thessalonians]"
+      ],
+      "today": [
+        "The city is Thessaloniki, the second largest city in Greece, on the Thermaic Gulf about 500 km north of Athens.[^wikipedia-thessaloniki] Its municipality had about 319,000 people in 2021, and its wider metro area about a million.[^wikipedia-thessaloniki]",
+        "Because the modern city grew on top of the old one, most ancient remains sit between busy streets: the Roman forum, the Arch of Galerius and the Rotunda. Its early Christian and Byzantine churches are a UNESCO World Heritage Site.[^wikipedia-roman-forum-thessaloniki][^wikipedia-arch-of-galerius-and-rotunda]"
+      ],
+      "size": [
+        "Acts gives no numbers, but Thessalonica was one of the larger cities Paul visited. It was a provincial capital and a seaport, and its council was led by a board of politarchs, five of them under Augustus.[^wikipedia-politarch]",
+        "The city kept growing after New Testament times. By the middle of the 12th century it may have held about 150,000 people, the second city of the Byzantine Empire after Constantinople.[^wikipedia-thessaloniki]"
+      ],
+      "setting": [
+        "Thessalonica sits at the head of the Thermaic Gulf, a sheltered bay of the Aegean Sea, and on a clear day Mount Olympus can be seen across the water, about 100 km away.[^wikipedia-thessaloniki] The old city climbs from the harbor up a hillside, now the Upper Town.[^wikipedia-thessaloniki]",
+        "The Via Egnatia, a Roman road of about 1,120 km, ran through the city from the Adriatic coast toward Byzantium.[^wikipedia-via-egnatia] Paul followed it from Philippi, passing through Amphipolis and Apollonia, to reach Thessalonica (Acts 17:1).[^wikipedia-via-egnatia]"
+      ],
+      "rulers": [
+        "The city was founded by the Macedonian king Cassander. After Rome conquered Macedonia, Thessalonica became the capital of the new province in the 2nd century BC.[^wikipedia-thessaloniki][^wikipedia-macedonia-roman-province] Mark Antony made it a free city in 41 BC, so it kept its own magistrates.[^wikipedia-thessaloniki][^wikipedia-macedonia-roman-province]",
+        "Acts calls those magistrates “city officials,” in Greek politarchs (Acts 17:6, 8). The same title appears on an inscription from the city's Vardar Gate, now in the British Museum.[^wikipedia-politarch] Later the emperor Galerius built a palace here, and the Ottomans held the city from 1430 until it became part of Greece in 1912.[^wikipedia-thessaloniki]"
+      ],
+      "history": [
+        "Cassander founded Thessalonica about 315 BC, joining the town of Therma and some 26 villages, and named it for his wife, a half-sister of Alexander the Great.[^wikipedia-thessaloniki] Rome made it the capital of Macedonia, and in the 4th century AD Galerius built a palace, a race track, an arch and a round tomb here.[^wikipedia-thessaloniki]",
+        "Under Byzantine rule it became the empire's second city, and its patron saint, Demetrius, gave his name to its greatest church.[^wikipedia-thessaloniki] After the Ottoman conquest, Jews expelled from Spain after 1492 settled here in large numbers. For centuries Thessalonica was the only European city with a Jewish majority.[^wikipedia-thessaloniki]",
+        "In 1917 a great fire burned much of the old city and left about 72,000 people homeless.[^wikipedia-thessaloniki] In 1943 the German occupiers deported the city's Jews to Auschwitz, and very few came back. About 1,200 to 1,300 Jews live in the city today.[^wikipedia-history-of-the-jews-in-thessaloniki]"
+      ],
+      "events": [
+        "Paul, Silas and Timothy arrived from Philippi, where they had been beaten and jailed (Acts 16:22-24; 1 Thessalonians 2:2). Paul went to the synagogue and for three Sabbaths explained from the Scriptures that the Christ had to suffer and rise (Acts 17:1-3). Some Jews believed, along with many God-fearing Greeks and “quite a few leading women” (Acts 17:4).",
+        "Others grew jealous, gathered a mob and raided the house of Jason, where Paul was staying. Not finding Paul, they dragged Jason before the politarchs, shouting that these men “have turned the world upside down” and were saying “there is another king, named Jesus!” (Acts 17:5-7). Jason posted bond, and that night the believers sent Paul and Silas to Berea (Acts 17:9-10).",
+        "The trouble followed them: Jews from Thessalonica came to Berea and stirred up the crowds there too (Acts 17:13). Paul could not return for a time and sent Timothy back to strengthen the church (1 Thessalonians 2:17-18; 3:1-2). Later he passed through Macedonia again, and two Thessalonians, Aristarchus and Secundus, traveled with him (Acts 20:4)."
+      ],
+      "people": [
+        "Jason, Paul's host, who was taken before the officials and had to post bond (Acts 17:5-9). He may be the Jason Paul calls his kinsman in Romans 16:21.[^wikipedia-jason-of-thessalonica] Aristarchus, a Thessalonian who traveled with Paul and sailed with him toward Rome (Acts 20:4; 27:2), and Secundus (Acts 20:4). Demas, who left Paul and went to Thessalonica (2 Timothy 4:10).",
+        "Acts says the first believers were some Jews and many God-fearing Greeks (Acts 17:4). Paul's letter says they “turned to God from idols” (1 Thessalonians 1:9), which suggests most were Gentiles. How Jewish or Gentile the church was is still debated.[^wikipedia-first-thessalonians]"
+      ],
+      "stood": [
+        "In Paul's day the city had a synagogue, a marketplace where the mob gathered, and the house of Jason (Acts 17:1, 5). The Roman forum visible today, with its colonnades on two terraces, a small theater and baths, was largely rebuilt in the 2nd century AD, after Paul.[^wikipedia-roman-forum-thessaloniki]",
+        "The Arch of Galerius, dedicated in 303, spanned the Via Egnatia, and its carved panels show the emperor's war against Persia.[^wikipedia-arch-of-galerius-and-rotunda] Nearby the Rotunda, a round building with walls more than 6 m thick, became a church, then a mosque from 1590 to 1912.[^wikipedia-arch-of-galerius-and-rotunda] The Church of Saint Demetrius, first built in the 5th century, is the largest basilica in Greece.[^wikipedia-thessaloniki]"
+      ],
+      "daily-life": [
+        "Paul supported himself while he was there. He worked with his hands there “night and day so that we would not be a burden to anyone” (1 Thessalonians 2:9), and the church at Philippi sent him help more than once (Philippians 4:16).",
+        "His letters urge the believers “to work with your own hands” (1 Thessalonians 4:11). Later, when some stopped working, he repeated his rule: “If anyone is unwilling to work, he shall not eat” (2 Thessalonians 3:10). Some of the church grieved members who had died, and Paul wrote to comfort them with the hope of the resurrection (1 Thessalonians 4:13-18)."
+      ],
+      "archaeology": [
+        "The Roman forum was found by accident in the 1960s, when the ground was being cleared for a courthouse.[^wikipedia-roman-forum-thessaloniki] Digs uncovered its terraces, colonnades, a small theater also used for gladiator shows, and baths, and a small museum now shows finds from the site.[^wikipedia-roman-forum-thessaloniki]",
+        "The Vardar Gate inscription, from the 2nd century AD, names the city's politarchs as its officials. The gate was pulled down in 1876, and the stone went to the British Museum.[^wikipedia-politarch] No remains of the synagogue Paul visited have been found, and there is little firm evidence of the city's 1st-century Jewish community outside Acts.[^wikipedia-history-of-the-jews-in-thessaloniki]"
+      ],
+      "visiting": [
+        "The Roman forum lies on the upper side of Aristotelous Square in the city center, with a small museum of finds.[^wikipedia-roman-forum-thessaloniki] The Arch of Galerius, the Rotunda and the Church of Saint Demetrius are all in the old center too.[^wikipedia-arch-of-galerius-and-rotunda][^wikipedia-thessaloniki]",
+        "Higher up the hill, the Upper Town keeps what remains of the old city walls.[^wikipedia-thessaloniki] The early Christian and Byzantine churches are on the UNESCO World Heritage list.[^wikipedia-arch-of-galerius-and-rotunda]"
+      ]
+    },
+    "hover": {
+      "today": "Thessaloniki, northern Greece",
+      "events": "Paul's three Sabbaths; Jason's house"
+    },
+    "eras": {
+      "jesus": "Capital of Roman Macedonia",
+      "early-church": "Paul's church; two letters to it",
+      "after-the-bible": "Byzantium's second city"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "319,045",
+          "label": "people in the municipality, 2021",
+          "source": "wikipedia-thessaloniki"
+        }
+      ],
+      "history": [
+        {
+          "value": "~315 BC",
+          "label": "founded by Cassander",
+          "source": "wikipedia-thessaloniki"
+        },
+        {
+          "value": "1430",
+          "label": "taken by the Ottomans",
+          "source": "wikipedia-thessaloniki"
+        }
+      ],
+      "setting": [
+        {
+          "value": "~1,120 km",
+          "label": "length of the Via Egnatia",
+          "source": "wikipedia-via-egnatia"
+        }
+      ],
+      "stood": [
+        {
+          "value": "24.5 m",
+          "label": "across the Rotunda",
+          "source": "wikipedia-arch-of-galerius-and-rotunda"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "look-closer",
+        "text": "Luke calls Thessalonica's leaders politarchs (Acts 17:6). An inscription from the city's Vardar Gate, now in the British Museum, uses the same title, and records show the city had five politarchs under Augustus and six in the 2nd century.[^wikipedia-politarch]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "Paul likely wrote his first letter to this church from Corinth, around the year 50. Many think it is the oldest Christian writing we still have. It is older than any of the Gospels.[^wikipedia-first-thessalonians]"
+      },
+      "history": {
+        "kind": "in-dispute",
+        "text": "Scholars still disagree over whether Paul wrote 2 Thessalonians. A 2011 poll of British New Testament scholars leaned toward Paul, but more than a third were unsure, and others date it decades after his death.[^wikipedia-second-epistle-to-the-thessalonians]"
+      },
+      "visiting": {
+        "kind": "look-closer",
+        "text": "The Arch of Galerius was built to straddle the Via Egnatia, the same Roman road Paul had followed into the city from Philippi a few centuries before.[^wikipedia-arch-of-galerius-and-rotunda][^wikipedia-via-egnatia]"
+      }
+    }
+  }
 }

@@ -18,18 +18,205 @@
     {
       "text": "Rehoboam rejected the counsel of the elders and followed the young men who grew up with him.",
       "certainty": "scripture",
-      "refs": ["1Kgs 12:8"]
+      "refs": ["1Kgs 12:8"],
+      "section": "story"
     },
     {
       "text": "In his fifth year Shishak king of Egypt attacked Jerusalem and carried off the treasures of the Temple.",
       "certainty": "scripture",
-      "refs": ["1Kgs 14:25-26"]
+      "refs": ["1Kgs 14:25-26"],
+      "section": "story"
+    },
+    {
+      "text": "Rehoboam had eighteen wives and sixty concubines, and twenty-eight sons and sixty daughters.",
+      "certainty": "scripture",
+      "refs": ["2Chr 11:21"],
+      "section": "family"
+    },
+    {
+      "text": "Shishak is generally identified with the pharaoh Shoshenq I, whose campaign into Canaan is commonly dated about 926 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shishak"],
+      "section": "outside"
+    },
+    {
+      "text": "How old was Rehoboam when he became king?",
+      "certainty": "debated",
+      "refs": ["1Kgs 14:21", "2Chr 12:13", "2Chr 13:7"],
+      "sources": ["wikipedia-rehoboam"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Forty-one",
+          "text": "The Hebrew text of both Kings and Chronicles says he was forty-one. Since Solomon reigned forty years (1 Kings 11:42), that would mean he was born before Solomon became king.",
+          "sources": ["wikipedia-rehoboam"]
+        },
+        {
+          "label": "Sixteen",
+          "text": "The Septuagint, the old Greek translation, gives sixteen in its version of 3 Kingdoms 12. Abijah later calls him “young” and “inexperienced” at the time of the split (2 Chronicles 13:7).",
+          "sources": ["wikipedia-rehoboam"]
+        }
+      ]
+    },
+    {
+      "text": "Was his favorite wife Maacah the daughter or the granddaughter of Absalom?",
+      "certainty": "debated",
+      "refs": ["2Chr 11:20", "1Kgs 15:2", "2Chr 13:2"],
+      "sources": ["wikipedia-rehoboam"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "His daughter",
+          "text": "Chronicles calls her “Maacah daughter of Absalom,” and Kings calls her the daughter of Abishalom, another spelling of the name.",
+          "sources": ["wikipedia-rehoboam"]
+        },
+        {
+          "label": "His granddaughter",
+          "text": "Chronicles also names Abijah's mother as Micaiah daughter of Uriel of Gibeah, so many read “daughter” in the wider sense of a descendant: Absalom's granddaughter through his daughter.",
+          "sources": ["wikipedia-rehoboam"]
+        }
+      ]
+    },
+    {
+      "text": "Why is Jerusalem missing from Shoshenq I's list of conquered towns at Karnak?",
+      "certainty": "debated",
+      "refs": ["1Kgs 14:25-26", "2Chr 12:2-9"],
+      "sources": ["wikipedia-shishak"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Jerusalem paid",
+          "text": "Rehoboam's payment of the treasures spared the city, so it was never conquered and never listed (Yigal Levin, 2012). Others suggest the name was erased, or that the list copied an older one.",
+          "sources": ["wikipedia-shishak"]
+        },
+        {
+          "label": "Jerusalem was too small",
+          "text": "Israel Finkelstein argues that 10th-century Jerusalem was a minor place without such treasure, and that the story of the looting is a later theological account rather than a record.",
+          "sources": ["wikipedia-shishak"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Kgs 11:43", "1Kgs 12:1-24", "1Kgs 14:21-31"],
-    "people": ["solomon", "jeroboam", "shishak"],
-    "places": ["shechem", "jerusalem", "egypt"]
+    "passages": ["1Kgs 11:43", "1Kgs 12:1-24", "1Kgs 14:21-31", "2Chr 10-12"],
+    "people": [
+      "solomon",
+      "jeroboam",
+      "shishak",
+      "ahijah",
+      "abijah",
+      "absalom",
+      "david"
+    ],
+    "places": [
+      "shechem",
+      "jerusalem",
+      "egypt",
+      "bethlehem",
+      "hebron",
+      "lachish",
+      "thebes"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Rehoboam was Solomon's son and David's grandson. When he went to Shechem to be made king, the northern tribes asked him to lighten the heavy load Solomon had laid on them. He took the advice of his young friends, answered harshly, and ten tribes broke away under Jeroboam. He ruled the smaller kingdom of Judah from Jerusalem for seventeen years. In his fifth year the pharaoh Shishak invaded and carried off the temple's gold.[^wikipedia-rehoboam]"
+      ],
+      "when-where": [
+        "Rehoboam reigned seventeen years in Jerusalem (1 Kings 14:21). On a common reckoning that is about 931 to 913 BC, and the split of the kingdom is dated about 931 BC; other schemes move these dates by a year or two.[^wikipedia-rehoboam]",
+        "His reign began at Shechem, in the hill country of Ephraim, where “all Israel had gone there to make him king” (1 Kings 12:1). After the break he ruled only Judah and Benjamin from Jerusalem (1 Kings 12:21), and built up fifteen towns as forts, from Bethlehem and Hebron to Lachish and Azekah (2 Chronicles 11:5-10).[^wikipedia-rehoboam]"
+      ],
+      "family": [
+        "His father was Solomon. His mother was “Naamah the Ammonite” (1 Kings 14:21), and Kings repeats her name and people when he dies (1 Kings 14:31). A Greek account makes her a daughter of Hanun, son of Nahash king of Ammon. The Talmud pairs her with Ruth the Moabite as two foreign women honored to be mothers in David's line.[^wikipedia-rehoboam]",
+        "He married Mahalath, a granddaughter of David on one side and of David's brother Eliab on the other, and then Maacah, “daughter of Absalom,” whom he loved most (2 Chronicles 11:18-21). In all “he had eighteen wives and sixty concubines,” with twenty-eight sons and sixty daughters (2 Chronicles 11:21).",
+        "He chose Maacah's son Abijah, called Abijam in Kings, as his heir (2 Chronicles 11:22; 1 Kings 14:31). Whether Maacah was Absalom's daughter or granddaughter is debated (see below)."
+      ],
+      "role": [
+        "Rehoboam was the last king to be offered the throne of all twelve tribes and the first king of Judah alone. His grandfather David and his father Solomon had ruled a united Israel; he lost the north within days of going to Shechem (1 Kings 12:5, 12-20).",
+        "Kings presents the split as more than a political mistake. The prophet Ahijah had already told Jeroboam that God would tear ten tribes from Solomon's house because they had turned to other gods, and Kings says the turn of events “was from the LORD” (1 Kings 11:29-33; 12:15)."
+      ],
+      "story": [
+        "At Shechem the people, with Jeroboam back from Egypt, said: “Your father put a heavy yoke on us,” and asked him to lighten it (1 Kings 12:3-4). The elders told him to answer kindly and the people would serve him forever. The young men he grew up with told him to say, “My little finger is thicker than my father's waist!” (1 Kings 12:6-10).",
+        "He followed the young men and answered harshly. The people replied, “To your tents, O Israel!” and “Look now to your own house, O David!” He sent Adoram, the chief of the forced labor, and the crowd stoned him to death; Rehoboam fled to Jerusalem in his chariot (1 Kings 12:13-18).",
+        "He gathered 180,000 warriors to win back the north, but the prophet Shemaiah brought God's word: “You are not to go up and fight against your brothers.” They listened and went home (1 Kings 12:21-24). Instead he fortified Judah's towns, and priests and Levites from the north came to him (2 Chronicles 11:5-17).",
+        "In his fifth year Shishak king of Egypt came up. Chronicles says he took Judah's fortified cities, and that when Shemaiah rebuked them, “the leaders of Israel and the king humbled themselves,” so Jerusalem was spared ruin but made to serve Egypt (2 Chronicles 12:2-8). Shishak took the treasures of the temple and palace and Solomon's gold shields, and Rehoboam made bronze shields to replace them (1 Kings 14:25-27).",
+        "There was war between Rehoboam and Jeroboam “throughout their days” (1 Kings 14:30)."
+      ],
+      "words": [
+        "His most famous words are his answer at Shechem, spoken just as his young friends advised: “Whereas my father made your yoke heavy,” he said, “I will add to your yoke.” Then: “Whereas my father scourged you with whips,” he said, “I will scourge you with scorpions” (1 Kings 12:14).",
+        "Under Shishak's threat, he and Judah's leaders said, “The LORD is righteous” (2 Chronicles 12:6)."
+      ],
+      "character": [
+        "The text shows a man who asked for advice and then picked the advice that flattered him. He asked the elders, “How do you advise me to respond to these people?” and then turned to his friends (1 Kings 12:6-8). Holbein called his drawing of the scene “The Arrogance of Rehoboam.”[^wikipedia-rehoboam]",
+        "Yet he listened when Shemaiah told him not to fight, and he humbled himself before God when Shishak came (1 Kings 12:24; 2 Chronicles 12:6). Chronicles says he “acted wisely” in placing his sons in the fortified towns, but its final word is that he “did evil because he did not set his heart to seek the LORD” (2 Chronicles 11:23; 12:14)."
+      ],
+      "allies-rivals": [
+        "Jeroboam son of Nebat was his great rival; the two kings were at war all their lives (1 Kings 12:20; 14:30). Shishak of Egypt, who had sheltered Jeroboam, was the foreign threat (1 Kings 11:40; 14:25).",
+        "The prophet Shemaiah was his counselor in two crises (1 Kings 12:22-24; 2 Chronicles 12:5-7). The elders who had served Solomon gave him advice he did not take, and the young men who grew up with him gave the advice he did (1 Kings 12:6-8). Priests and Levites driven out by Jeroboam strengthened his kingdom for three years (2 Chronicles 11:13-17)."
+      ],
+      "end": [
+        "Rehoboam “rested with his fathers” and was buried in the City of David, and his son Abijam, or Abijah, reigned after him (1 Kings 14:31; 2 Chronicles 12:16). The Bible gives no cause of death. A passage in the Talmud says he suffered from a running sore as a punishment tied to David's curse on Joab.[^wikipedia-rehoboam]",
+        "The split he could not heal outlasted him. The war between the two houses went on all the days of his son (1 Kings 15:6), and Kings writes that “to this day” Israel was in rebellion against David's house (1 Kings 12:19)."
+      ],
+      "later": [
+        "His name runs through the next chapters. Jeroboam set up golden calves at Bethel and Dan so his people would not go to Jerusalem and turn back to “their lord, Rehoboam king of Judah” (1 Kings 12:27-29). His son Abijah later told Israel that worthless men had rebelled against Rehoboam “when he was young, inexperienced” (2 Chronicles 13:7).",
+        "He is in Matthew's family tree of Jesus: “Rehoboam the father of Abijah” (Matthew 1:7)."
+      ],
+      "outside": [
+        "No ancient inscription names Rehoboam. The best outside link to his reign is Shoshenq I's record of his campaign carved on the Bubastite Portal at Karnak in Egypt, a long list of towns from the Negev to Galilee, some of them towns Chronicles says Rehoboam fortified. A broken stone with Shoshenq's name was also found at Megiddo.[^wikipedia-shishak]",
+        "Jerusalem, Rehoboam and Jeroboam are not in the list. Scholars explain the gap in different ways (see below).[^wikipedia-shishak] Some go further: Christian Frevel argues the evidence for a strong kingdom of Judah this early is thin, and that the paired kings Rehoboam and Jeroboam may be partly a later picture.[^wikipedia-rehoboam]"
+      ],
+      "art": [
+        "Hans Holbein the Younger painted Rehoboam's harsh answer for the town hall of Basel, in Switzerland; a fragment is now in the Kunstmuseum Basel. Michelangelo gave him a lunette with Abijah on the Sistine Chapel ceiling, and he stands in the north rose window of Chartres Cathedral. Lucas van Leyden made a work called “David, Solomon, and Rehoboam.”[^wikipedia-rehoboam]",
+        "On screen, Gino Leurini played him in “The Queen of Sheba” (1952) and Dexter Fletcher in “Solomon” (1997). In the third season of “Westworld,” an AI named Rehoboam follows systems named Solomon and David.[^wikipedia-rehoboam]"
+      ],
+      "questions": [
+        "Rehoboam asked two groups for advice and took the one he liked. How do you tell good advice from welcome advice?",
+        "The elders said that if he served the people they would serve him. What does that say about leading?",
+        "Kings calls the split both Rehoboam's choice and the LORD's doing. How can it be both?"
+      ]
+    },
+    "hover": {
+      "role": "Solomon's son, first king of Judah",
+      "when-where": "Jerusalem, about 931 to 913 BC",
+      "story": "Lost ten tribes at Shechem"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "17 years",
+          "label": "his reign in Jerusalem",
+          "source": "wikipedia-rehoboam"
+        },
+        {
+          "value": "15",
+          "label": "towns he fortified in Judah",
+          "source": "wikipedia-rehoboam"
+        }
+      ],
+      "outside": [
+        {
+          "value": "about 926 BC",
+          "label": "Shishak's campaign, commonly dated",
+          "source": "wikipedia-shishak"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "look-closer",
+        "text": "Solomon's gold shields were carried off by Shishak. Rehoboam replaced them with bronze ones, which the guards carried whenever he went to the temple. (1 Kings 14:26-28).[^wikipedia-shishak]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Pharaoh Shoshenq I carved his conquests on a temple gate at Karnak. Megiddo is on the list, but Jerusalem is not. Was the city spared by paying, or was it too small to matter? Scholars differ.[^wikipedia-shishak]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "Rehoboam's mother Naamah was an Ammonite, so every later king of Judah descended from an Ammonite mother. The Talmud pairs her with Ruth the Moabite as two foreign women honored in David's line.[^wikipedia-rehoboam]"
+      }
+    }
+  }
 }

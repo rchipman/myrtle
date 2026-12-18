@@ -19,22 +19,26 @@
     {
       "text": "He reigned over 127 provinces from India to Cush, from his throne in the citadel of Susa.",
       "certainty": "scripture",
-      "refs": ["Esth 1:1-2"]
+      "refs": ["Esth 1:1-2"],
+      "section": "role"
     },
     {
       "text": "He deposed Queen Vashti and made Esther queen, gave Haman his signet ring, and later gave it to Mordecai.",
       "certainty": "scripture",
-      "refs": ["Esth 1:19", "Esth 2:17", "Esth 3:10", "Esth 8:2"]
+      "refs": ["Esth 1:19", "Esth 2:17", "Esth 3:10", "Esth 8:2"],
+      "section": "story"
     },
     {
       "text": "Xerxes I, son of Darius I, ruled Persia from October 486 to August 465 BC. He put down revolts in Egypt and Babylon, invaded Greece in 480 BC, and was murdered by Artabanus.",
       "certainty": "consensus",
-      "sources": ["wikipedia-xerxes-i"]
+      "sources": ["wikipedia-xerxes-i"],
+      "section": "when-where"
     },
     {
       "text": "He built on a grand scale at Persepolis, including the Gate of All Nations, and completed work at Susa.",
       "certainty": "consensus",
-      "sources": ["wikipedia-xerxes-i"]
+      "sources": ["wikipedia-xerxes-i"],
+      "section": "outside"
     },
     {
       "text": "Which Persian king is Ahasuerus?",
@@ -54,15 +58,80 @@
             "wikipedia-antiquities-of-the-jews"
           ]
         }
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "What does Xerxes' Daiva inscription mean when he says he destroyed a house of the daivas and banned their worship?",
+      "certainty": "debated",
+      "sources": ["wikipedia-daiva-inscription"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A religious act",
+          "text": "On one reading, the daivas were false gods to be rejected, in line with Zoroastrian teaching.",
+          "sources": ["wikipedia-daiva-inscription"]
+        },
+        {
+          "label": "A political act",
+          "text": "On another, the daivas were the gods of people who might rebel, and the act was about order, not belief. Clarisse Herrenschmidt and Jean Kellens set out both readings.",
+          "sources": ["wikipedia-daiva-inscription"]
+        }
+      ]
+    },
+    {
+      "text": "Did Xerxes wreck Babylon's great temple and carry off the statue of Marduk?",
+      "certainty": "debated",
+      "sources": ["wikipedia-xerxes-i"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Classical writers",
+          "text": "Greek and Roman writers say that after the revolts he damaged the Esagila temple and took away a gold statue, perhaps to melt it down.",
+          "sources": ["wikipedia-xerxes-i"]
+        },
+        {
+          "label": "Doubted today",
+          "text": "Amélie Kuhrt thinks the temple's destruction unlikely and the story may come from anti-Persian feeling. Others doubt the statue was Marduk's, or that it was taken at all.",
+          "sources": ["wikipedia-xerxes-i"]
+        }
+      ]
+    },
+    {
+      "text": "The rock-cut tomb at Naqsh-e Rostam next to Darius I's is usually taken to be Xerxes', though no inscription names him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-xerxes-i"],
+      "section": "end"
+    },
+    {
+      "text": "Is the king of Esther drawn from history, or a figure in a story?",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-esther", "wikipedia-esther"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "History",
+          "text": "Tremper Longman, Raymond Dillard and Karen Jobes think the book's historical problems can be answered, and read it as history.",
+          "sources": ["wikipedia-book-of-esther"]
+        },
+        {
+          "label": "A historical novella",
+          "text": "John Barton and Jon Levenson describe Esther as a novella set in the Persian empire, using a real king as its backdrop.",
+          "sources": ["wikipedia-book-of-esther"]
+        }
       ]
     }
   ],
   "tags": {
     "passages": [
       "Esth 1:1-22",
-      "Esth 2:16-18",
-      "Esth 3:10-11",
+      "Esth 2:1-4",
+      "Esth 2:16-23",
+      "Esth 3:8-15",
+      "Esth 5:1-8",
       "Esth 6:1-11",
+      "Esth 7:1-10",
+      "Esth 8:1-8",
       "Esth 10:1-3",
       "Ezra 4:6"
     ],
@@ -70,5 +139,112 @@
     "places": ["susa", "persia", "media"],
     "themes": ["nations"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Xerxes I was king of Persia from 486 to 465 BC, ruling an empire that stretched from India to Africa. Many Bibles call him Ahasuerus, the Hebrew form of his name. In the book of Esther he puts aside Queen Vashti, makes Esther queen, lets Haman order the Jews destroyed, and then turns on Haman when Esther pleads for her people. Outside the Bible he is best known for invading Greece in the spring of 480 BC.[^wikipedia-xerxes-i][^wikipedia-book-of-esther]"
+      ],
+      "when-where": [
+        "Xerxes was born about 518 BC and took the throne in late 486 BC, at about 32, on the death of his father Darius I. He ruled until he was murdered in August 465 BC.[^wikipedia-xerxes-i] His palaces stood at Susa, in what is now southwestern Iran, and at Persepolis, and as a prince he had lived in the royal palace at Babylon.[^wikipedia-xerxes-i][^wikipedia-susa]",
+        "Esther's story is set in Susa and dated by the years of his reign: a great feast in his third year, about 483 BC; Esther made queen in his seventh, about 479 BC; and Haman's lot cast in his twelfth, about 474 BC (Esther 1:3; 2:16; 3:7). His seventh year came just after his return from Greece.[^wikipedia-xerxes-i]"
+      ],
+      "family": [
+        "His father was Darius I, and his mother was Atossa, a daughter of Cyrus the Great. Though not Darius's eldest son, Xerxes was the eldest born to Atossa, and Darius named him heir over his older half-brother Artobazanes.[^wikipedia-xerxes-i]",
+        "Greek writers name his queen as Amestris, mother of his sons Darius, Hystaspes and Artaxerxes I, and of two daughters.[^wikipedia-xerxes-i][^esther-rec-wikipedia-amestris] The Bible gives him two queens, Vashti and then Esther (Esther 1:9; 2:17). Vashti is often matched with Amestris, but that is hard to square, since Amestris kept her power into her son's reign.[^wikipedia-book-of-esther]"
+      ],
+      "role": [
+        "Xerxes was King of Kings over the Achaemenid Persian Empire, and also ruled as pharaoh of Egypt.[^wikipedia-xerxes-i] Esther says he “reigned over 127 provinces from India to Cush” from his throne in the citadel of Susa (Esther 1:1-2).",
+        "In the book his power works through words and a ring. His decrees go out to every province in its own script and language (Esther 1:22; 3:12). The signet ring that seals them passes from his finger to Haman and then to Mordecai (Esther 3:10; 8:2). And “a decree that is written in the name of the king and sealed with the royal signet ring cannot be revoked” (Esther 8:8)."
+      ],
+      "story": [
+        "In his third year Xerxes showed off his wealth for 180 days and then held a seven-day feast in Susa (Esther 1:3-5). On the last day he sent for Queen Vashti to show her beauty to his guests. She refused, and on his advisers' counsel he removed her as queen (Esther 1:10-21).",
+        "Young women were gathered from across the empire, and the king chose Esther: he “placed the royal crown upon her head and made her queen in place of Vashti” (Esther 2:17). Soon after, Mordecai uncovered a plot by two of the king's guards to kill him, and Esther reported it (Esther 2:21-22).",
+        "Haman, his chief official, asked leave to destroy a people he did not name. The king handed him his signet ring and let him write the decree (Esther 3:8-12). Then “the king and Haman sat down to drink, but the city of Susa was in confusion” (Esther 3:15).",
+        "Esther came to him uncalled, and he spared her and offered her “up to half the kingdom” (Esther 5:2-3). On a sleepless night he learned that Mordecai had never been thanked for saving his life, and ordered Haman to honor him (Esther 6:1-11). At Esther's second banquet she named Haman as her people's enemy, and the king had him hanged on the gallows Haman had built for Mordecai (Esther 7:5-10).",
+        "Since his first decree could not be undone, he let Esther and Mordecai write a second, allowing the Jews to defend themselves (Esther 8:7-11). The book ends with Xerxes laying tribute on his lands “even to its farthest shores” and Mordecai second only to him (Esther 10:1-3)."
+      ],
+      "words": [
+        "His reply to Haman's plan is short and careless: “Keep your money... These people are given to you to do with them as you please” (Esther 3:11).",
+        "To Esther he says three times, “What is your request? Even up to half the kingdom” (Esther 5:3, 6; 7:2). When she names the danger, he demands, “Who is this, and where is the one who would devise such a scheme?” (Esther 7:5)."
+      ],
+      "character": [
+        "In Esther the king is rich, generous and quick to anger. He “became furious” when Vashti refused him (Esther 1:12), and rose from his wine in a rage against Haman (Esther 7:7). He leans on advisers: he deposes Vashti on Memucan's word, signs Haman's decree without asking which people it targets, and later grants Esther and Mordecai what they ask (Esther 1:21; 3:10-11; 8:8).",
+        "Greek writers drew him harshly. The Persians, a play by Aeschylus from 472 BC, shows him as proud and weak. Herodotus tells many stories of his pride. Pierre Briant faults Herodotus for a stereotyped picture of Persians, while Richard Stoneman finds his portrait more tragic and nuanced.[^wikipedia-xerxes-i]"
+      ],
+      "allies-rivals": [
+        "In Esther his closest men are Haman, raised above all his officials, and then Mordecai, who takes Haman's place (Esther 3:1; 10:3). Memucan and his other advisers steer him in the matter of Vashti (Esther 1:14-21). Bigthan and Teresh, two of his guards, plotted to kill him (Esther 2:21).",
+        "In history, his cousin Mardonius pushed him to invade Greece and led the army left behind there. His enemies were the Greek cities, among them Leonidas of Sparta at Thermopylae and Themistocles of Athens at Salamis. Artabanus, the commander of his own bodyguard, killed him.[^wikipedia-xerxes-i]"
+      ],
+      "end": [
+        "The book of Esther leaves him at the height of his power, laying tribute on the land (Esther 10:1). It does not tell of his death.",
+        "In August 465 BC Xerxes was murdered by Artabanus, the commander of the royal bodyguard. His son Artaxerxes I, the king of Ezra and Nehemiah, took the throne after killing Artabanus.[^wikipedia-xerxes-i] The tomb cut into the cliff at Naqsh-e Rostam beside his father's is usually taken to be his, though that is an assumption.[^wikipedia-xerxes-i]"
+      ],
+      "later": [
+        "“At the beginning of the reign of Xerxes, an accusation was lodged against the people of Judah and Jerusalem” (Ezra 4:6). The chapter is arranged by theme, not by date, so it jumps ahead to Xerxes and his son Artaxerxes before returning to Darius.[^ezra-rec-wikipedia-book-of-ezra]",
+        "Daniel 9:1 names a different Xerxes, the father of Darius the Mede, who cannot be this king. Some suggest that name stands for Cyaxares, a Median king.[^wikipedia-darius-the-mede] Jews remember Xerxes each year at Purim, when the book of Esther is read aloud.[^wikipedia-purim]"
+      ],
+      "outside": [
+        "Xerxes is one of the best-recorded kings of his age. He finished his father's halls at Persepolis and built the Gate of All Nations there. He put down revolts in Egypt and twice in Babylon, then crossed into Greece in the spring of 480 BC on two bridges of boats over the Hellespont. He won at Thermopylae and burned Athens, but lost his fleet at Salamis, and his army was beaten at Plataea the next year.[^wikipedia-xerxes-i]",
+        "His own words survive in stone. In the Daiva inscription he says that, by the favor of Ahura Mazda, he destroyed a shrine of the daivas and banned their worship. Scholars read this both as a religious act and as a political one.[^wikipedia-daiva-inscription]",
+        "Most scholars take him to be the Ahasuerus of Esther, since the Hebrew name matches the Persian Xšayārša. The Greek Septuagint and Josephus instead call the king Artaxerxes.[^wikipedia-book-of-esther][^wikipedia-xerxes-i]"
+      ],
+      "art": [
+        "Painters have mostly shown him in the scene where Esther comes before him uncalled. Tintoretto and Artemisia Gentileschi both painted Esther before Ahasuerus.[^wikipedia-esther]",
+        "Handel's opera Serse, about Xerxes, opened in London on 15 April 1738 with the aria “Ombra mai fù.” In recent years he has been the villain of the films 300 (2007) and 300: Rise of an Empire (2014), a portrayal that drew protests in Iran.[^wikipedia-xerxes-i]"
+      ],
+      "questions": [
+        "Xerxes signed away a whole people without asking who they were. What does that say about power used carelessly?",
+        "The king never learns he is being steered, first by Haman and then by Esther. Who really holds power in this story?",
+        "Greek writers and the book of Esther both portray Xerxes. How do their pictures of him differ?"
+      ]
+    },
+    "hover": {
+      "role": "King of Persia, Esther's husband",
+      "when-where": "Susa, ruled 486 to 465 BC",
+      "story": "Gave Haman, then Mordecai, his ring"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "486 to 465 BC",
+          "label": "his reign over Persia",
+          "source": "wikipedia-xerxes-i"
+        }
+      ],
+      "outside": [
+        {
+          "value": "480 BC",
+          "label": "his invasion of Greece",
+          "source": "wikipedia-xerxes-i"
+        },
+        {
+          "value": "300",
+          "label": "lashes Herodotus says he gave the Hellespont",
+          "source": "wikipedia-xerxes-i"
+        }
+      ],
+      "art": [
+        {
+          "value": "1738",
+          "label": "Handel's opera Serse first staged",
+          "source": "wikipedia-xerxes-i"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "look-closer",
+        "text": "Esther is brought to the king in his seventh year, about 479 BC, just after his defeat in Greece. Herodotus writes that after that defeat Xerxes turned to the women of his palace.[^wikipedia-book-of-esther][^wikipedia-xerxes-i]"
+      },
+      "character": {
+        "kind": "did-you-know",
+        "text": "When a storm broke his first bridges over the Hellespont, Herodotus says Xerxes had the water whipped 300 times and chains thrown into it.[^wikipedia-xerxes-i]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Which Persian king is Ahasuerus? Most scholars say Xerxes I, whose Persian name matches the Hebrew. The Greek Septuagint and Josephus call him Artaxerxes, and others have proposed Cambyses II or later kings.[^wikipedia-book-of-esther]"
+      }
+    }
+  }
 }

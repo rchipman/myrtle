@@ -9,21 +9,201 @@
     "lang": "hebrew",
     "text": "עֵדֶן",
     "translit": "ʿEden",
-    "meaning": "delight"
+    "meaning": "delight; perhaps from a word for plain (debated)"
   },
+  "aliases": ["Garden of Eden", "Paradise"],
   "placeholder": "place-river",
   "summary": "The garden in Genesis 2–3 where God places the first man and woman. The text describes four rivers but gives no clear modern location.",
   "claims": [
     {
       "text": "God planted a garden in Eden and placed the man there.",
       "certainty": "scripture",
-      "refs": ["Gen 2:8-15"]
+      "refs": ["Gen 2:8-15"],
+      "section": "events"
+    },
+    {
+      "text": "After the man and woman ate from the forbidden tree, God sent them out and set cherubim east of the garden to guard the way to the tree of life.",
+      "certainty": "scripture",
+      "refs": ["Gen 3:22-24"],
+      "section": "events"
+    },
+    {
+      "text": "Where was Eden?",
+      "certainty": "debated",
+      "refs": ["Gen 2:8", "Gen 2:10-14"],
+      "sources": [
+        "wikipedia-garden-of-eden",
+        "wikipedia-juris-zarins",
+        "wikipedia-pishon"
+      ],
+      "section": "today",
+      "positions": [
+        {
+          "label": "Head of the Persian Gulf",
+          "text": "The archaeologist Juris Zarins placed Eden at the head of the Persian Gulf, where the Tigris and Euphrates reach the sea, near Kuwait today. Others place it more broadly in southern Mesopotamia.",
+          "sources": ["wikipedia-juris-zarins", "wikipedia-garden-of-eden"]
+        },
+        {
+          "label": "Armenian Highlands",
+          "text": "Some place it in the Armenian Highlands, the mountain country of eastern Turkey and Armenia where the Tigris and Euphrates rise.",
+          "sources": ["wikipedia-garden-of-eden", "wikipedia-tigris"]
+        },
+        {
+          "label": "Cannot be found",
+          "text": "Two of the four rivers, the Pishon and the Gihon, have never been clearly located, and many hold that the site cannot be fixed. Readers who take Genesis 2–3 as a literary or theological story do not look for it on a map.",
+          "sources": ["wikipedia-pishon", "wikipedia-garden-of-eden"]
+        }
+      ]
+    },
+    {
+      "text": "What does the name Eden mean?",
+      "certainty": "debated",
+      "sources": ["wikipedia-garden-of-eden"],
+      "section": "facts",
+      "positions": [
+        {
+          "label": "Plain or steppe",
+          "text": "Many trace it to the Akkadian edinnu, from a Sumerian word edin, meaning plain or steppe.",
+          "sources": ["wikipedia-garden-of-eden"]
+        },
+        {
+          "label": "Delight",
+          "text": "Others link it to a Hebrew word for pleasure or delight. The Latin Vulgate calls it paradisum voluptatis, a paradise of pleasure.",
+          "sources": ["wikipedia-garden-of-eden"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Gen 2:8-3:24"],
-    "people": ["adam", "eve"],
+    "passages": [
+      "Gen 2:8-3:24",
+      "Gen 4:16",
+      "Gen 13:10",
+      "Isa 51:3",
+      "Ezek 28:13-14",
+      "Ezek 31:8-9",
+      "Ezek 36:35",
+      "Joel 2:3",
+      "Rev 2:7",
+      "Rev 22:1-2"
+    ],
+    "people": ["adam", "eve", "cain"],
+    "places": ["assyria", "cush", "tyre"],
     "themes": ["the-fall", "creation"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "Eden is the land where, in Genesis 2 and 3, God plants a garden and places the first man and woman. A river flows out of it and splits into four, two of them the Tigris and the Euphrates (Genesis 2:10-14). After they eat from the one forbidden tree, God sends them out. No one knows where Eden was, and scholars have suggested many places.[^wikipedia-garden-of-eden] Later the garden became a picture of the world as it was meant to be, and of the paradise to come."
+      ],
+      "today": [
+        "Eden cannot be pointed to on a map. Genesis says only that the garden was “in Eden, in the east” (Genesis 2:8), and it names four rivers. The Tigris and Euphrates are known, but the Pishon “has never been clearly located,” and the Gihon has been matched with the Nile, the Oxus and the Karun in Iran.[^wikipedia-pishon][^wikipedia-gihon]",
+        "The most common guesses lie in Mesopotamia, the land of the two rivers in today's Iraq. Juris Zarins argued for the head of the Persian Gulf, near Kuwait, where the rivers meet the sea; others prefer the Armenian Highlands, where the rivers rise.[^wikipedia-juris-zarins][^wikipedia-garden-of-eden] Terje Stordalen reads Ezekiel as placing Eden in Lebanon. Over the centuries people have also named Iran, Missouri, Florida, England and western China.[^wikipedia-garden-of-eden]",
+        "The Tigris and the Euphrates still join today, near al-Qurnah in southern Iraq, to form the Shatt al-Arab, which flows into the Persian Gulf.[^wikipedia-tigris][^wikipedia-euphrates]"
+      ],
+      "facts": [
+        "The Bible gives Eden no size. Genesis names four rivers flowing from it: the Pishon, which winds through Havilah, “where there is gold”; the Gihon, which winds through Cush; the Tigris, “along the east side of Assyria”; and the Euphrates (Genesis 2:11-14).",
+        "The two rivers that can be traced are long. The Euphrates runs about 2,800 km, and the Tigris about 1,750 to 1,900 km; sources differ.[^wikipedia-euphrates][^wikipedia-tigris] Havilah's place is unknown. W. F. Albright put it in Sudan, Saadia Gaon in Somalia, and W. W. Müller in southwest Arabia.[^wikipedia-havilah]",
+        "The meaning of the name is debated, as the claim below sets out. A different Eden, Beth-eden, appears in Amos 1:5. Many scholars link it with Bit Adini, an Aramean kingdom in the bend of the Euphrates that Assyria conquered in 856 to 855 BC.[^wikipedia-bit-adini]"
+      ],
+      "landscape": [
+        "Genesis pictures a well-watered orchard. God made grow “every tree that is pleasing to the eye and good for food,” and in the middle stood the tree of life and the tree of the knowledge of good and evil (Genesis 2:9). A river watered the garden, and the land of Havilah had gold, bdellium and onyx (Genesis 2:10-12).",
+        "Ezekiel adds other pictures. He speaks of cedars, cypresses and plane trees in “the garden of God” (Ezekiel 31:8), and places the king of Tyre “in Eden, the garden of God” on “the holy mountain of God” (Ezekiel 28:13-14).[^wikipedia-garden-of-eden]",
+        "Some scholars compare the garden with the walled parks of Near Eastern kings. Mario Liverani thinks it was modeled on Persian royal gardens, while John Day holds that the story is older than the Persian period.[^wikipedia-garden-of-eden]"
+      ],
+      "part-in-life": [
+        "In the story, Eden is a source of water: “a river flowed out of Eden to water the garden” and then branched into four (Genesis 2:10). The garden was also a place of work. God put the man there “to cultivate and keep it” (Genesis 2:15).",
+        "The word paradise grew from this kind of garden. It comes from an old Iranian word for a walled enclosure. Greek writers used it for a royal park, and the Greek Septuagint used it for the garden in Genesis 2:8, which is how paradise became another name for Eden.[^wikipedia-paradise]"
+      ],
+      "events": [
+        "God planted the garden and placed the man in it, with one command: he must not eat from the tree of the knowledge of good and evil (Genesis 2:17). He then made the woman from one of the man's ribs (Genesis 2:21-22).",
+        "The serpent persuaded the woman to eat, and she gave some to her husband (Genesis 3:1-6). Then they heard God walking in the garden “in the breeze of the day,” and they hid among the trees (Genesis 3:8).",
+        "God sent the man out “to work the ground from which he had been taken” (Genesis 3:23). He stationed cherubim on the east side, with “a whirling sword of flame” to guard the way to the tree of life (Genesis 3:24). Later Cain settled “in the land of Nod, east of Eden” (Genesis 4:16)."
+      ],
+      "meaning": [
+        "In the rest of the Old Testament, Eden is the picture of land at its best. Lot saw the Jordan plain “well watered like the garden of the LORD” (Genesis 13:10). Isaiah promises that God will make Zion's wilderness “like Eden” (Isaiah 51:3), and Ezekiel says the ruined land will become “like the garden of Eden” (Ezekiel 36:35). Joel turns it around: before the locusts the land is like Eden, behind them a desert (Joel 2:3).",
+        "In Jewish thought, Gan Eden also came to mean the home of the righteous after death, with a lower and a higher garden in the Talmud and Kabbalah.[^wikipedia-garden-of-eden] In Islam, Jannah, “garden,” is the paradise of the righteous; it appears about 147 times in the Quran, and scholars differ on whether Adam's garden is the same place.[^wikipedia-jannah]",
+        "In the New Testament, Jesus tells the man on the cross beside him, “today you will be with Me in Paradise” (Luke 23:43). Revelation promises the right “to eat from the tree of life in the Paradise of God” (Revelation 2:7), and ends with a river and the tree of life in the new city (Revelation 22:1-2). Eastern Orthodox tradition reads the tree of life as a picture of the cross.[^wikipedia-tree-of-life-biblical]",
+        "The garden has long inspired art. Dante set it on top of Mount Purgatory, Hieronymus Bosch painted it on the left panel of The Garden of Earthly Delights, and John Milton told the whole story in Paradise Lost, published in 1667.[^wikipedia-garden-of-eden][^wikipedia-the-garden-of-earthly-delights][^wikipedia-paradise-lost]"
+      ],
+      "people": [
+        "Adam and Eve, the first man and woman, lived in the garden until they were sent out (Genesis 2–3). Their son Cain later settled east of Eden (Genesis 4:16).",
+        "The cherubim guarded its east side (Genesis 3:24). The Bible never fully explains their role, and their look is not described there; the chubby winged children of later Western art are a much later idea.[^wikipedia-cherub] Ezekiel pictures the king of Tyre as once in Eden, “anointed as a guardian cherub,” and then driven out (Ezekiel 28:13-16)."
+      ],
+      "visiting": [
+        "There is no site of Eden to visit. The place most often linked with it is southern Iraq, where the Tigris and Euphrates meet.[^wikipedia-garden-of-eden][^wikipedia-tigris] The Mesopotamian Marshes there once covered about 20,000 km². They were drained to about a tenth of that size before 2003, partly flooded again afterward, and listed by UNESCO in 2016.[^wikipedia-mesopotamian-marshes]"
+      ]
+    },
+    "hover": {
+      "today": "Site unknown; many theories",
+      "meaning": "The world as it was meant to be"
+    },
+    "eras": {
+      "creation": "The garden; the first two sent out",
+      "patriarchs": "Lot's plain, like the garden",
+      "exile": "Ezekiel's garden of God",
+      "return": "Ruined land to become like Eden",
+      "jesus": "Paradise promised from the cross",
+      "early-church": "Revelation's tree of life again",
+      "after-the-bible": "Site unknown; many theories"
+    },
+    "stats": {
+      "facts": [
+        {
+          "value": "~2,800 km",
+          "label": "length of the Euphrates",
+          "source": "wikipedia-euphrates"
+        },
+        {
+          "value": "1,750–1,900 km",
+          "label": "length of the Tigris; sources differ",
+          "source": "wikipedia-tigris"
+        }
+      ],
+      "meaning": [
+        {
+          "value": "~147",
+          "label": "times the Quran speaks of Jannah, the Garden",
+          "source": "wikipedia-jannah"
+        },
+        {
+          "value": "1667",
+          "label": "Milton's Paradise Lost first published",
+          "source": "wikipedia-paradise-lost"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "~20,000 km²",
+          "label": "original size of Iraq's marshes",
+          "source": "wikipedia-mesopotamian-marshes"
+        },
+        {
+          "value": "2016",
+          "label": "the marshes listed by UNESCO",
+          "source": "wikipedia-mesopotamian-marshes"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Juris Zarins argued that Eden lay at the head of the Persian Gulf and that the Pishon was a dried riverbed in Arabia. Farouk El-Baz traced such a channel, the Wadi al-Batin system, from satellite photos. Others match the Pishon with the Ganges or the Nile, and the question is still hotly debated.[^wikipedia-juris-zarins][^wikipedia-pishon]"
+      },
+      "part-in-life": {
+        "kind": "did-you-know",
+        "text": "Paradise began as a Persian word for a walled park. Hebrew borrowed it as pardes, “orchard,” which appears three times in the Bible: Song of Songs 4:13, Ecclesiastes 2:5 and Nehemiah 2:8.[^wikipedia-paradise]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Genesis never says the fruit was an apple. The idea may have begun with a Latin pun, since malum means both apple and evil. Jewish sources suggest a fig, a grape, wheat or a citron, and Shia Muslim tradition says wheat or barley.[^wikipedia-tree-of-the-knowledge-of-good-and-evil]"
+      },
+      "visiting": {
+        "kind": "did-you-know",
+        "text": "Iraq's marshes lie near where the Tigris and Euphrates meet. Saddam Hussein's government drained them, and one study on bringing them back was called “Restoring the Garden of Eden.”[^wikipedia-mesopotamian-marshes]"
+      }
+    }
+  }
 }
