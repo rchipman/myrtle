@@ -17,23 +17,209 @@
     {
       "text": "Gamaliel told the council that if this work was from God, they would not be able to stop it.",
       "certainty": "scripture",
-      "refs": ["Acts 5:34-39"]
+      "refs": ["Acts 5:34-39"],
+      "section": "story"
     },
     {
       "text": "Paul says he was educated at the feet of Gamaliel.",
       "certainty": "scripture",
-      "refs": ["Acts 22:3"]
+      "refs": ["Acts 22:3"],
+      "section": "later"
     },
     {
       "text": "Jewish tradition remembers him as Rabban Gamaliel the Elder, a leading teacher of the Sanhedrin.",
       "certainty": "tradition",
-      "sources": ["wikipedia-gamaliel"]
+      "sources": ["wikipedia-gamaliel"],
+      "section": "role"
+    },
+    {
+      "text": "Gamaliel was a Pharisee and a teacher of the law, honored by all the people, and sat in the Sanhedrin.",
+      "certainty": "scripture",
+      "refs": ["Acts 5:34"],
+      "section": "role"
+    },
+    {
+      "text": "The council took his advice. They had the apostles flogged, ordered them not to speak in Jesus' name, and let them go.",
+      "certainty": "scripture",
+      "refs": ["Acts 5:40"],
+      "section": "story"
+    },
+    {
+      "text": "Gamaliel was the son of Simeon and the grandson of Hillel the Elder, and his son Simeon ben Gamaliel followed him.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-gamaliel", "cambridge-acts-5"],
+      "section": "family"
+    },
+    {
+      "text": "An earlier Gamaliel, son of Pedahzur, led the tribe of Manasseh in the wilderness.",
+      "certainty": "scripture",
+      "refs": ["Num 1:10", "Num 7:54"],
+      "section": "family"
+    },
+    {
+      "text": "The Mishnah says that when Gamaliel the Elder died, honor for the law and purity passed away with him.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-gamaliel", "cambridge-acts-5"],
+      "section": "end"
+    },
+    {
+      "text": "The Cambridge Bible dates his death 18 years before the temple was destroyed, about AD 52.",
+      "certainty": "speculative",
+      "sources": ["cambridge-acts-5"],
+      "section": "end"
+    },
+    {
+      "text": "Gamaliel names Theudas before Judas the Galilean, but Josephus dates a rebel named Theudas to about AD 44 to 46, after Gamaliel's speech. How to explain this is debated.",
+      "certainty": "debated",
+      "refs": ["Acts 5:36-37"],
+      "sources": ["wikipedia-theudas", "cambridge-acts-5"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A different Theudas",
+          "text": "Some scholars, such as Colin Hemer and the Cambridge Bible, think Gamaliel meant an earlier rebel with a common name.",
+          "sources": ["wikipedia-theudas", "cambridge-acts-5"]
+        },
+        {
+          "label": "Separate sources",
+          "text": "F. F. Bruce held that Luke and Josephus used different sources, and the Pulpit Commentary suggests Josephus may have placed the event wrongly.",
+          "sources": ["wikipedia-theudas"]
+        },
+        {
+          "label": "A slip in Acts",
+          "text": "Others, such as Barbara Shellard, think the author of Acts misread or misremembered the order.",
+          "sources": ["wikipedia-theudas"]
+        }
+      ]
+    },
+    {
+      "text": "Did Paul really study under Gamaliel?",
+      "certainty": "debated",
+      "refs": ["Acts 22:3"],
+      "sources": ["wikipedia-gamaliel"],
+      "section": "allies-rivals",
+      "positions": [
+        {
+          "label": "Doubted",
+          "text": "Helmut Koester doubted it, since Paul hunted the church while Gamaliel urged patience.",
+          "sources": ["wikipedia-gamaliel"]
+        },
+        {
+          "label": "Accepted",
+          "text": "Richard Bauckham argued that Paul and Gamaliel were connected as Acts says.",
+          "sources": ["wikipedia-gamaliel"]
+        }
+      ]
+    },
+    {
+      "text": "Christian tradition says Gamaliel became a believer, and the Orthodox Church remembers him on 2 August. Some scholars think these traditions are not reliable, and Acts does not say he converted.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-gamaliel"],
+      "section": "art"
+    },
+    {
+      "text": "The Cambridge Bible notes that a Pharisee might feel some sympathy for the apostles, since both taught the resurrection.",
+      "certainty": "speculative",
+      "refs": ["Acts 23:6"],
+      "sources": ["cambridge-acts-5"],
+      "section": "character"
     }
   ],
   "tags": {
-    "passages": ["Acts 5:34-39", "Acts 22:3"],
-    "people": ["paul"],
+    "passages": ["Acts 5:34-40", "Acts 22:3"],
+    "people": ["paul", "peter", "caiaphas"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Gamaliel was a leading Pharisee and teacher of the law in Jerusalem in the years after Jesus. When the council wanted to put the apostles to death, he stood up and told them to wait: if this movement was only human, it would fail, but if it came from God, no one could stop it. Paul later said he had been trained at Gamaliel's feet. Jewish tradition remembers him as Rabban Gamaliel the Elder, one of the great teachers of his age.[^wikipedia-gamaliel]"
+      ],
+      "when-where": [
+        "Gamaliel lived and taught in Jerusalem in the first half of the first century AD. Jewish tradition places him at the head of the Sanhedrin, the high council, from about AD 30 to 50.[^wikipedia-gamaliel]",
+        "He spoke in Acts 5, in the early days of the church, when the apostles were preaching in the temple courts (Acts 5:20-21). The Cambridge Bible places his death about 18 years before the temple was destroyed in AD 70.[^cambridge-acts-5]"
+      ],
+      "family": [
+        "Jewish tradition makes him the son of Simeon and the grandson of Hillel the Elder, one of the most famous teachers in Jewish history. His son Simeon ben Gamaliel led after him, and a daughter married a priest.[^wikipedia-gamaliel]",
+        "His name is an old one in Israel. In the wilderness, “Gamaliel son of Pedahzur” led the tribe of Manasseh (Numbers 1:10)."
+      ],
+      "role": [
+        "Acts calls him “a Pharisee named Gamaliel, a teacher of the law who was honored by all the people” (Acts 5:34). The Pharisees were a party known for close study of the law and belief in the resurrection.[^wikipedia-pharisees] He sat in the Sanhedrin, the council led by the high priest (Acts 5:21, 5:34).",
+        "The Talmud gives him the titles Nasi, prince, and Rabban, our master. The rabbis remember his rulings. He argued that the law should protect women in divorce, and he allowed a single witness to prove a husband's death, so a widow could marry again. He also sent letters to Jews in Galilee, in the south and abroad.[^wikipedia-gamaliel]"
+      ],
+      "story": [
+        "The high priest and the Sadducees had arrested the apostles and ordered them to stop teaching about Jesus. Peter answered, “We must obey God rather than men” (Acts 5:29). The council was enraged and wanted to kill them (Acts 5:33).",
+        "Gamaliel had the apostles sent out and spoke to the council. He reminded them of two earlier leaders. Theudas had gathered “about four hundred men” (Acts 5:36), and Judas the Galilean had drawn people after him in the days of the census. Both were killed, and their followers scattered (Acts 5:36-37).",
+        "His advice was to wait and see. “Leave these men alone. Let them go!” (Acts 5:38). The council listened: “At this, they yielded to Gamaliel” (Acts 5:40). They had the apostles flogged and warned, then released them, and the apostles went on teaching every day (Acts 5:40-42)."
+      ],
+      "words": [
+        "His speech ends with the line he is known for: “But if it is from God, you will not be able to stop them. You may even find yourselves fighting against God” (Acts 5:39).",
+        "The Mishnah keeps a saying credited to him in Pirkei Avot, Sayings of the Fathers. In it he tells students to find themselves a teacher, to steer clear of doubt, and not to give a tenth by guesswork.[^wikipedia-gamaliel]"
+      ],
+      "character": [
+        "In Acts, Gamaliel is calm and careful when others are angry. The Cambridge Bible reads his advice as a policy of waiting rather than of support for the apostles.[^cambridge-acts-5] He trusted that time would show whether something came from God.",
+        "He may also have felt some sympathy for them. Like the apostles, the Pharisees believed in the resurrection of the dead, which the Sadducees denied (Acts 23:6-8).[^cambridge-acts-5]"
+      ],
+      "allies-rivals": [
+        "In Acts 5 he stands against the high priest and his associates, who were Sadducees (Acts 5:17). His most famous student, by Paul's own account, was Paul himself: “I was educated at the feet of Gamaliel in strict conformity to the law of our fathers” (Acts 22:3).",
+        "Scholars debate how close the two really were. Helmut Koester doubted the link, since Paul went on to hunt the church while Gamaliel urged patience. Richard Bauckham argued that the link is real.[^wikipedia-gamaliel]"
+      ],
+      "end": [
+        "Acts does not mention Gamaliel after Paul's speech in Acts 22. He died in the middle of the first century.[^wikipedia-gamaliel] The Cambridge Bible dates his death about 18 years before the temple fell, which would be about AD 52.[^cambridge-acts-5]",
+        "The Mishnah marks his death as the end of an age. It says that when he died, honour for the law and purity passed away with him.[^wikipedia-gamaliel]"
+      ],
+      "later": [
+        "Gamaliel is named once more in the Bible, when Paul defends himself before a crowd in Jerusalem and says he was trained at Gamaliel's feet (Acts 22:3). Paul also calls himself “a Pharisee, the son of a Pharisee” (Acts 23:6)."
+      ],
+      "outside": [
+        "The Mishnah and the Talmud remember Gamaliel the Elder as a great teacher and leader. Two stories even show a king and queen, usually taken to be one of the Herod Agrippas and his family, asking his advice on the law.[^wikipedia-gamaliel]",
+        "His speech raises a puzzle about dates. The historian Josephus tells of a rebel named Theudas around AD 44 to 46, years after Gamaliel spoke, and after Judas the Galilean, not before. Some scholars, among them Colin Hemer, think Gamaliel meant an earlier man with a common name. F. F. Bruce held that Luke and Josephus drew on different sources. Others, such as Barbara Shellard, think Acts has the order wrong.[^wikipedia-theudas][^cambridge-acts-5]"
+      ],
+      "art": [
+        "Christian tradition later made Gamaliel a believer. Photios, a 9th-century bishop of Constantinople, said Peter and John baptized him, and the Clementine Recognitions say he kept his faith secret and stayed on the council. Some scholars think these stories are not reliable, and Acts does not say he converted.[^wikipedia-gamaliel]",
+        "The Orthodox Church remembers him on 2 August, the day his bones were said to have been found along with those of Stephen and Nicodemus. Tradition says his body was later brought to Pisa Cathedral in Italy.[^wikipedia-gamaliel]"
+      ],
+      "questions": [
+        "Was Gamaliel's advice wise, or only cautious?",
+        "How can people tell whether something is from God, as Gamaliel put it?",
+        "Paul trained under Gamaliel. Why might he have treated the church so differently from his teacher?"
+      ]
+    },
+    "hover": {
+      "role": "Pharisee teacher on the council",
+      "when-where": "Jerusalem, mid-first century AD",
+      "story": "Told the council to let them go"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "about 400",
+          "label": "men followed Theudas, Gamaliel says",
+          "source": "bsb"
+        }
+      ],
+      "end": [
+        {
+          "value": "18 years",
+          "label": "before the temple fell, he died",
+          "source": "cambridge-acts-5"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "did-you-know",
+        "text": "Gamaliel's name is far older than he is. Centuries earlier, in the wilderness, Gamaliel son of Pedahzur was the leader of the tribe of Manasseh (Numbers 1:10).[^bsb]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Gamaliel names Theudas before Judas the Galilean, but Josephus places a rebel Theudas decades after Judas. Was this a different man, or a slip in Acts or in Josephus? Scholars still argue it.[^wikipedia-theudas]"
+      },
+      "end": {
+        "kind": "look-closer",
+        "text": "The Mishnah treats his death as the end of an age. When he died, it says, honour for the law and purity died with him.[^wikipedia-gamaliel]"
+      }
+    }
+  }
 }
