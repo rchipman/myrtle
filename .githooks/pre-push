@@ -7,7 +7,15 @@
 # passed here first (Rob, 2026-12-10, after a build that failed on Vercel for
 # an hour). Build and mark a commit with: npm run build:main
 # Skip once in an emergency with: git push --no-verify
-npm run check --silent || exit 1
+# scripts/push.sh runs the check before git opens the connection (a long check
+# after the connection opens gets it dropped, exit 141) and stamps the commit
+# it checked. Here the check runs only for a commit that stamp doesn't cover.
+gd=$(git rev-parse --git-dir)
+checked=$(cat "$gd/myrtle-checked" 2>/dev/null)
+head_sha=$(git rev-parse HEAD)
+if [ -z "$checked" ] || [ "$checked" != "$head_sha" ]; then
+  npm run check --silent || exit 1
+fi
 
 built=$(cat "$(git rev-parse --git-dir)/myrtle-built" 2>/dev/null)
 while read -r _local_ref local_sha remote_ref _remote_sha; do
