@@ -4,12 +4,12 @@
   "placeholder": "man",
   "term": "disciple",
   "forms": ["disciples", "disciples'", "Disciples"],
-  "summary": "A follower who learns from a teacher by living with them. In Mark, Jesus calls disciples to follow him, and names twelve of them apostles.",
+  "summary": "A follower who learns from a teacher by living with them. In Mark, Jesus calls disciples to follow him and names twelve apostles.",
   "body": [
     "A disciple is a student, but one who learns by following a teacher and sharing his life, not only by hearing lessons. Jesus calls fishermen with the words “Come, follow Me” (Mark 1:17).",
-    "In Mark the disciples are often slow to understand, and at the arrest they all run away (Mark 14:50). The word is not only for the Twelve: anyone who follows Jesus is his disciple."
+    "In Mark the disciples are often slow to understand, and at the arrest they all run away (Mark 14:50). The word is not only for the Twelve: Luke tells of seventy others sent out, and anyone who follows Jesus is his disciple."
   ],
-  "refs": ["Mark 1:16-20", "Mark 3:13-19", "Mark 14:50"],
+  "refs": ["Mark 1:16-20", "Mark 3:13-19", "Mark 14:50", "Luke 10:1"],
   "claims": [
     {
       "text": "Jesus called fishermen to follow him, and his disciples fled when he was arrested.",
@@ -20,7 +20,13 @@
       "text": "In Christianity a disciple is a dedicated follower of Jesus, after the ancient pattern of a student following a teacher.",
       "certainty": "consensus",
       "sources": ["wikipedia-disciple-christianity"]
+    },
+    {
+      "text": "The Greek mathetes means a learner or pupil, and a disciple of Christ is one who trusts his teaching and follows his example. Luke also tells of seventy (or seventy-two) others sent out in pairs.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-disciple-christianity", "rrf2-easton-disciple"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

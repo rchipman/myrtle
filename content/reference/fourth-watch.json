@@ -3,11 +3,11 @@
   "kind": "time",
   "term": "fourth watch of the night",
   "forms": ["fourth watch"],
-  "summary": "The last part of the night, about 3 to 6 a.m. Mark uses the Roman four-watch night, not the older Jewish three watches.",
+  "summary": "The last part of the night, about 3 to 6 a.m. Mark counts it the Roman way, in four watches, not three.",
   "body": [
     "Night was divided into watches, named for the shifts of guards. “About the fourth watch of the night,” Mark says, Jesus went out to the disciples, walking on the sea (Mark 6:48).",
-    "The older Jewish system had three watches of the night. Under Roman rule, four watches were used, matching the changes of the Roman guard, and Mark counts the Roman way. The fourth watch was the last stretch before dawn, roughly 3 to 6 a.m.",
-    "Because the night is longer in winter, the watches shifted with the season. We assume the middle of the fourth watch, about 4:30 a.m., within a range of 3 to 6 a.m."
+    "Jewish counting is usually given as three watches of the night, though the Talmud speaks of the night in “three or four” parts. Under Roman rule four watches were used, matching the changes of the Roman guard, and Mark's “fourth watch” counts the Roman way. The fourth watch was the last stretch before dawn, roughly 3 to 6 a.m.",
+    "The watches are usually given as three-hour blocks, so the clock times are approximate. We assume the middle of the fourth watch, about 4:30 a.m., within a range of 3 to 6 a.m."
   ],
   "modern": {
     "quantity": "hours",
@@ -25,13 +25,14 @@
     {
       "text": "Under Roman rule the night was divided into four watches, with the fourth running from about 3 a.m. to about 6 a.m.",
       "certainty": "consensus",
-      "sources": ["wikipedia-watches-of-the-night", "je-horology"]
+      "sources": ["wikipedia-watches-of-the-night"]
     },
     {
-      "text": "Jewish tradition from before the Roman period counts three watches of the night; a Talmud-era teaching says the night consists of three watches.",
+      "text": "Jewish counting is given as three watches of the night (first, middle, morning); the Talmud speaks of the night as divided into “three or four” parts.",
       "certainty": "tradition",
-      "sources": ["wikipedia-watches-of-the-night"]
+      "sources": ["wikipedia-watches-of-the-night", "je-horology"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

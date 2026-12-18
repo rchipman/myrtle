@@ -6,9 +6,15 @@
   "summary": "The eldest son. Israel's law gave him a double share of his father's estate, and said every firstborn belonged to God.",
   "body": [
     "The firstborn son held a special place. Israel's law gave him “a double portion” of all his father had, even if his mother was the less loved wife (Deuteronomy 21:15-17).",
-    "God also claimed every firstborn: every firstborn of Israel, he said, “belongs to Me” (Exodus 13:2). Genesis keeps overturning the rule, though. Again and again a younger son is chosen: Abel, Isaac, Jacob, Joseph."
+    "God also claimed every firstborn: every firstborn of Israel, he said, “belongs to Me” (Exodus 13:2). A firstborn son was bought back, or redeemed, for five silver shekels (Numbers 18:16). Genesis often passes over the eldest, though. A younger son is chosen again and again: Abel, Isaac, Jacob, Joseph."
   ],
-  "refs": ["Deut 21:15-17", "Exod 13:2", "Gen 25:23", "Col 1:15-18"],
+  "refs": [
+    "Deut 21:15-17",
+    "Exod 13:2",
+    "Gen 25:23",
+    "Col 1:15-18",
+    "Num 18:16"
+  ],
   "claims": [
     {
       "text": "The law gave the firstborn son a double portion of his father's estate.",
@@ -23,8 +29,19 @@
     {
       "text": "The firstborn son's double share of the inheritance and his redemption are important ideas in Judaism.",
       "certainty": "consensus",
-      "sources": ["wikipedia-firstborn-judaism"]
+      "sources": ["wikipedia-firstborn-judaism", "rrf2-encyc-firstborn"]
+    },
+    {
+      "text": "A human firstborn son was redeemed from a priest for five silver shekels.",
+      "certainty": "scripture",
+      "refs": ["Num 18:16"]
+    },
+    {
+      "text": "The firstborn did not always inherit the family headship; Isaac was preferred to Ishmael and Jacob to Esau.",
+      "certainty": "consensus",
+      "sources": ["rrf2-encyc-firstborn"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -3,13 +3,20 @@
   "kind": "word",
   "term": "Hades",
   "forms": [],
-  "summary": "The Greek name for the world of the dead. The Greek Old Testament used it for Sheol, the grave. Older English Bibles often translate it “hell.”",
+  "summary": "The Greek name for the world of the dead, used in the Greek Old Testament for Sheol. Older English Bibles often render it “hell.”",
   "body": [
     "In Greek stories Hades was both the god of the dead and the gloomy place where the dead went. When Jews translated their Scriptures into Greek, they used Hades for Sheol, the shadowy place of the dead in the Hebrew Bible.",
     "In Revelation, Death and Hades go together like a pair of jailers. The risen Jesus holds their keys (1:18), Hades rides behind Death on the pale horse (6:8), and at the end both give up their dead and are thrown into the lake of fire (20:13-14).",
-    "The King James Version translated Hades as “hell,” but most modern Bibles keep the word Hades, since it means the realm of the dead, not the place of final punishment."
+    "The King James Version usually translated Hades as “hell,” but most modern Bibles keep the word Hades, since it names the realm of the dead. Gehenna is the New Testament word for punishment, though in Luke 16:23 a rich man suffers in Hades."
   ],
-  "refs": ["Rev 1:18", "Rev 6:8", "Rev 20:13-14", "Ps 16:10", "Acts 2:27"],
+  "refs": [
+    "Rev 1:18",
+    "Rev 6:8",
+    "Rev 20:13-14",
+    "Ps 16:10",
+    "Acts 2:27",
+    "Luke 16:23"
+  ],
   "claims": [
     {
       "text": "Revelation says the risen Jesus holds the keys of Death and Hades, and that Death and Hades are at last thrown into the lake of fire.",
@@ -17,10 +24,16 @@
       "refs": ["Rev 1:18", "Rev 20:14"]
     },
     {
-      "text": "The Septuagint translates the Hebrew Sheol as Hades almost every time, and the King James Version renders Hades as “hell.”",
+      "text": "The Septuagint translates the Hebrew Sheol as Hades in almost all instances, the King James Version generally renders Hades as “hell,” and modern translations generally keep “Hades.”",
       "certainty": "consensus",
-      "sources": ["wikipedia-hades-in-christianity"]
+      "sources": ["wikipedia-hades-in-christianity", "rrf2-encyc-hades"]
+    },
+    {
+      "text": "Hades means “that which is out of sight,” the state or place of the dead, and translates Sheol.",
+      "certainty": "consensus",
+      "sources": ["rrf2-easton-hades"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

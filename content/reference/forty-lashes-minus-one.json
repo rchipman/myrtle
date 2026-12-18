@@ -3,10 +3,10 @@
   "kind": "custom",
   "term": "forty lashes minus one",
   "forms": ["forty lashes"],
-  "summary": "A synagogue punishment of thirty-nine strokes. The law set forty as the most, so judges stopped one short.",
+  "summary": "A Jewish court's punishment of thirty-nine strokes. The law set forty as the most, so judges stopped one short.",
   "body": [
     "The law of Moses allowed a judge to have a guilty man beaten, but never more than forty strokes, so that he would not be shamed (Deuteronomy 25:3). Later Jewish law set the count at thirty-nine, one less than the limit, so no one would go over it by mistake.",
-    "Paul says that five times he received “the forty lashes minus one” from Jewish courts (2 Corinthians 11:24). It shows he kept going to synagogues and accepting their discipline, even while they punished him for preaching about Jesus. Courts today do not whip people in most countries."
+    "Paul says that five times he received “the forty lashes minus one” from the Jews (2 Corinthians 11:24). He counts it among the hardships he suffered for preaching Jesus. Courts today do not whip people in most countries."
   ],
   "refs": ["2 Cor 11:24", "Deut 25:3"],
   "claims": [
@@ -16,10 +16,16 @@
       "refs": ["Deut 25:3"]
     },
     {
-      "text": "The Mishnah sets the number of lashes at forty less one, reading Deuteronomy 25:2-3 together.",
+      "text": "The Mishnah gives forty less one, reading “by number, forty” in Deuteronomy 25:2-3 as a number just short of forty; Rabbi Judah disagrees and says forty.",
       "certainty": "consensus",
       "sources": ["mishnah-makkot-3-10"]
+    },
+    {
+      "text": "The maximum was thirty-nine, one fewer than the biblical number, to prevent a mistake in giving one more than the lawful number; three judges had to be present.",
+      "certainty": "consensus",
+      "sources": ["rrf2-je-corporal-punishment"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
