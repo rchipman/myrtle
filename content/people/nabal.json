@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "נָבָל",
-    "translit": "Naval"
+    "translit": "Naval",
+    "meaning": "fool"
   },
   "aliases": [],
   "placeholder": "man",
@@ -18,22 +19,96 @@
     {
       "text": "Nabal had three thousand sheep and a thousand goats.",
       "certainty": "scripture",
-      "refs": ["1Sam 25:2"]
+      "refs": ["1Sam 25:2"],
+      "section": "role"
     },
     {
       "text": "He refused food to David's men and asked, Who is this David?",
       "certainty": "scripture",
-      "refs": ["1Sam 25:10-11"]
+      "refs": ["1Sam 25:10-11"],
+      "section": "words"
     },
     {
       "text": "Abigail said his name means fool, and folly goes with him.",
       "certainty": "scripture",
-      "refs": ["1Sam 25:25"]
+      "refs": ["1Sam 25:25"],
+      "section": "character"
     },
     {
       "text": "About ten days later the LORD struck Nabal dead.",
       "certainty": "scripture",
-      "refs": ["1Sam 25:38"]
+      "refs": ["1Sam 25:38"],
+      "section": "end"
+    },
+    {
+      "text": "Nabal lived in Maon, and his business and flocks were at Carmel nearby.",
+      "certainty": "scripture",
+      "refs": ["1Sam 25:2"],
+      "section": "when-where"
+    },
+    {
+      "text": "The Bible calls Nabal a Calebite, of the house of Caleb, whose family settled around Hebron.",
+      "certainty": "consensus",
+      "refs": ["1Sam 25:3"],
+      "sources": ["cambridge-bible-1-samuel-25", "ellicott-1-samuel-25"],
+      "section": "family"
+    },
+    {
+      "text": "After his death Abigail is called the widow of Nabal again and again.",
+      "certainty": "scripture",
+      "refs": ["1Sam 27:3", "1Sam 30:5", "2Sam 2:2", "2Sam 3:3"],
+      "section": "later"
+    },
+    {
+      "text": "What made Nabal's heart fail?",
+      "certainty": "debated",
+      "refs": ["1Sam 25:37-38"],
+      "sources": ["cambridge-bible-1-samuel-25", "ellicott-1-samuel-25"],
+      "section": "end",
+      "positions": [
+        {
+          "label": "Rage",
+          "text": "The Cambridge Bible thought his rage at learning his will had been crossed brought on a stroke, and that he lay senseless until he died, though the death was still God's judgment.",
+          "sources": ["cambridge-bible-1-samuel-25"]
+        },
+        {
+          "label": "Fear",
+          "text": "Ellicott's Commentary thought fear at how close he had come to ruin caused a first stroke, and a second one killed him ten days later.",
+          "sources": ["ellicott-1-samuel-25"]
+        }
+      ]
+    },
+    {
+      "text": "Was Nabal his real name?",
+      "certainty": "debated",
+      "refs": ["1Sam 25:25"],
+      "sources": ["ellicott-1-samuel-25", "wikipedia-nabal"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A nickname",
+          "text": "Ellicott's Commentary thought Nabal, fool, was probably a nickname for his stubborn folly rather than the name he was given at birth.",
+          "sources": ["ellicott-1-samuel-25"]
+        },
+        {
+          "label": "A changed name",
+          "text": "Cheyne and Black, writing in 1902, suggested it may be a mocking twist of the name Nadab.",
+          "sources": ["wikipedia-nabal"]
+        }
+      ]
+    },
+    {
+      "text": "Some old versions and Josephus read Calebite as dog-like, a picture of his temper.",
+      "certainty": "speculative",
+      "refs": ["1Sam 25:3"],
+      "sources": ["ellicott-1-samuel-25"],
+      "section": "family"
+    },
+    {
+      "text": "In the Talmud's retelling, David called Nabal a rebel against the throne, since Samuel had already anointed David.",
+      "certainty": "tradition",
+      "sources": ["talmud-megillah-14b"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -41,5 +116,98 @@
     "people": ["abigail", "david"],
     "places": ["carmel"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Nabal was a very rich sheep owner of Maon and Carmel in Judah. David and his men had guarded his shepherds in the wilderness, but when David asked for food at shearing time, Nabal sent his men away with insults. His wife Abigail quietly made peace with David. When Nabal heard what she had done, his heart failed, and about ten days later he died.[^wikipedia-nabal]"
+      ],
+      "when-where": [
+        "Nabal lived in the days when David was hiding from King Saul, just after Samuel died (1 Samuel 25:1). Scholars place David in the tenth or ninth century BC, and the traditional date for him is about 1000 BC.[^wikipedia-david]",
+        "He was “a man in Maon whose business was in Carmel” (1 Samuel 25:2). Both were small towns in the hill country of Judah, south of Hebron, about a mile apart.[^cambridge-bible-1-samuel-25] This Carmel is not the famous Mount Carmel in the north.[^ellicott-1-samuel-25]"
+      ],
+      "family": [
+        "His wife was Abigail (1 Samuel 25:3). The Bible names no children for them. He is called “a Calebite” (1 Samuel 25:3), which most read as a man of the house of Caleb, the clan that held the land around Hebron.[^cambridge-bible-1-samuel-25]",
+        "The Hebrew word for Calebite looks like the word for dog. Josephus and some early versions read it as dog-like, a picture of his temper, though Ellicott's Commentary thought “of the house of Caleb” the likelier meaning.[^ellicott-1-samuel-25]"
+      ],
+      "role": [
+        "Nabal was a landowner and sheep master. He was “a very wealthy man,” with a thousand goats and three thousand sheep (1 Samuel 25:2), with shepherds, young men and servants to work for him (1 Samuel 25:7, 14).",
+        "Sheep-shearing on a large estate was a time of feasting, and guests and neighbours expected a share.[^cambridge-bible-1-samuel-25] Nabal held a feast “fit for a king” (1 Samuel 25:36)."
+      ],
+      "story": [
+        "David's band had camped near Nabal's shepherds and kept them safe. “When your shepherds were with us, we did not harass them,” David's messengers told Nabal (1 Samuel 25:7). At shearing time David sent ten young men to greet Nabal and ask for whatever he could spare (1 Samuel 25:5-8).",
+        "Nabal refused and mocked David as a runaway servant (1 Samuel 25:10-11). David told four hundred men to strap on their swords and set out (1 Samuel 25:13).",
+        "One of Nabal's servants warned Abigail, and she rode out with food and turned David back (1 Samuel 25:14-35). She did not tell her husband (1 Samuel 25:19).",
+        "She came home to find Nabal feasting, “in high spirits and very drunk,” so she waited until morning to tell him (1 Samuel 25:36). Then “his heart failed within him, and he became like a stone” (1 Samuel 25:37)."
+      ],
+      "words": [
+        "Nabal speaks once in the story, and his words are an insult: “Who is David? Who is this son of Jesse?” Then he hints that David is a runaway: “Many servants these days are breaking away” (1 Samuel 25:10).",
+        "He goes on, “Why should I take my bread and water,” and the meat he had slaughtered “for my shearers,” and give them to strangers? (1 Samuel 25:11). He says “my” again and again."
+      ],
+      "character": [
+        "The narrator calls him “harsh and evil in his dealings” (1 Samuel 25:3). His own servant says, “he is such a scoundrel that nobody can speak to him!” (1 Samuel 25:17). He screamed at David's messengers (1 Samuel 25:14), and that night he drank until he was “very drunk” (1 Samuel 25:36).",
+        "Even his wife says he lives up to his name: “His name means Fool, and folly accompanies him” (1 Samuel 25:25). The same Hebrew word is used in Psalm 14:1: “The fool says in his heart” that there is no God.[^cambridge-bible-1-samuel-25]"
+      ],
+      "allies-rivals": [
+        "Nabal had no friends in the story. His rival was David, whose men had protected his flocks and whom he turned away (1 Samuel 25:21).",
+        "His own household turned from him. A servant went to Abigail instead of to his master, and Abigail went behind his back to make peace (1 Samuel 25:14-19)."
+      ],
+      "end": [
+        "When Nabal heard the next morning how near he had come to ruin, “his heart failed within him, and he became like a stone.” “About ten days later, the LORD struck Nabal dead” (1 Samuel 25:37-38). Commentators have read this as a stroke, and they differ over whether rage or fear brought it on.[^cambridge-bible-1-samuel-25][^ellicott-1-samuel-25]",
+        "David said the LORD “has brought the wickedness of Nabal down upon his own head,” and asked Abigail to marry him (1 Samuel 25:39)."
+      ],
+      "later": [
+        "Nabal is never named again for anything he did. From then on Abigail is called “the widow of Nabal” (1 Samuel 27:3; 30:5; 2 Samuel 2:2; 3:3).",
+        "The next chapter echoes his story. David spares Saul a second time and says, “the LORD Himself will strike him down” (1 Samuel 26:10). The Cambridge Bible notes that the same verb is used for Nabal's death.[^cambridge-bible-1-samuel-25]"
+      ],
+      "outside": [
+        "No record outside the Bible names Nabal. Some scholars have asked whether his name is real. Ellicott's Commentary thought it a nickname, and Cheyne and Black suggested a mocking twist of the name Nadab.[^ellicott-1-samuel-25][^wikipedia-nabal]",
+        "Some critical scholars also compare the story with David's raid on the Amalekites in 1 Samuel 30. Both have four hundred men who go and two hundred who stay behind, and a feast in the camp of David's foe.[^wikipedia-nabal]",
+        "In the Talmud's retelling, David calls Nabal a rebel against the throne, since Samuel had already anointed David king. Abigail answers that Saul is still king, so David may not judge him.[^talmud-megillah-14b]"
+      ],
+      "art": [
+        "A 14th-century illuminated manuscript, now in the Fitzwilliam Museum in Cambridge, shows Abigail tending Nabal.[^wikipedia-nabal]"
+      ],
+      "questions": [
+        "Was David's request to Nabal fair, or was it a kind of threat?",
+        "Why do you think Nabal's servant went to Abigail and not to Nabal?",
+        "What does Nabal's story say about the danger of pride and greed?"
+      ]
+    },
+    "hover": {
+      "role": "Rich sheep owner of Carmel",
+      "when-where": "Maon and Carmel, about 1000 BC",
+      "story": "Insulted David; died ten days later"
+    },
+    "stats": {
+      "role": [
+        {
+          "value": "3,000 sheep",
+          "label": "and 1,000 goats",
+          "source": "bsb"
+        }
+      ],
+      "end": [
+        {
+          "value": "About 10 days",
+          "label": "from his heart failing to his death",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "look-closer",
+        "text": "Nabal was of the house of Caleb. Josephus and some early versions heard a different word in “Calebite,” and read it as dog-like.[^ellicott-1-samuel-25]"
+      },
+      "end": {
+        "kind": "in-dispute",
+        "text": "Was it rage or fear that struck Nabal down? The Cambridge Bible blamed rage at being crossed. Ellicott's Commentary blamed fear at how near he had come to ruin.[^cambridge-bible-1-samuel-25][^ellicott-1-samuel-25]"
+      },
+      "story": {
+        "kind": "did-you-know",
+        "text": "David was not asking for a bribe, the Cambridge Bible argues. His men had kept Nabal's flocks safe from raiders, and a share in the shearing feast was the custom.[^cambridge-bible-1-samuel-25]"
+      }
+    }
+  }
 }
