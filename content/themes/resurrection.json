@@ -3,7 +3,7 @@
   "id": "resurrection",
   "name": "Resurrection",
   "aliases": [],
-  "summary": "The Christian claim that God raised Jesus from the dead. Mark reports an empty tomb and the message 'He has risen', and its oldest manuscripts stop before any appearance.",
+  "summary": "God raised Jesus from the dead, say Christians. Mark reports an empty tomb and 'He has risen', but its oldest manuscripts end before any appearance.",
   "claims": [
     {
       "text": "Mark reports that a young man at the empty tomb said Jesus had risen.",
@@ -93,6 +93,7 @@
     ]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "theme",
     "sections": {
@@ -105,7 +106,7 @@
       ],
       "starts": [
         "The first stories are of single people brought back. Elijah prays over a widow's son, \"and the child's life returned to him, and he lived\" (1 Kings 17:22). Elisha raises the Shunammite woman's son, and a dead man thrown into Elisha's tomb stands up when he touches the prophet's bones (2 Kings 4:32-37, 13:21).[^wikipedia-resurrection-of-the-dead]",
-        "Then the prophets widen the hope. \"Your dead will live; their bodies will rise\" (Isaiah 26:19). Ezekiel sees a valley of dry bones come to life, a picture of Israel restored (Ezekiel 37).[^wikipedia-ezekiel-37] Daniel speaks most plainly of the dead waking, \"some to everlasting life, but others to shame and everlasting contempt\" (Daniel 12:2). Many scholars think a clear belief in a personal afterlife came late in Israel's history.[^wikipedia-resurrection-of-the-dead]"
+        "Then the prophets widen the hope. \"Your dead will live; their bodies will rise\" (Isaiah 26:19), though scholars debate its meaning.[^rth-b-ej-resurrection] Ezekiel sees a valley of dry bones come to life, a picture of Israel restored (Ezekiel 37).[^wikipedia-ezekiel-37] Daniel speaks most plainly of the dead waking, \"some to everlasting life, but others to shame and everlasting contempt\" (Daniel 12:2). Many scholars think a clear belief in resurrection came late in Israel's history; the Encyclopaedia Judaica calls Daniel 12:2-3 its first clear and datable appearance.[^rth-b-ej-resurrection]"
       ],
       "grows": [
         "Between the Testaments the hope grows. In 2 Maccabees, Jewish martyrs die trusting that God will give their bodies back.[^wikipedia-resurrection-of-the-dead] By Jesus' day Jews disagreed. \"The Sadducees say that there is neither a resurrection nor angels nor spirits, but the Pharisees acknowledge them all\" (Acts 23:8).[^wikipedia-resurrection-of-the-dead] In Mark, Jesus says three times that he will be killed and rise after three days (Mark 8:31, 9:31, 10:34).",
@@ -149,7 +150,7 @@
         {
           "value": "13th",
           "label": "of Maimonides' principles: the dead will live",
-          "source": "wikipedia-resurrection-of-the-dead"
+          "source": "rth-b-ej-resurrection"
         }
       ]
     },

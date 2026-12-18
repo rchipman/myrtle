@@ -2,7 +2,7 @@
   "kind": "theme",
   "id": "sin",
   "name": "Sin",
-  "summary": "Turning away from God, and the harm that follows. Romans says that Jews and Gentiles alike are under sin, and sets sin and death against grace and life.",
+  "summary": "Turning away from God, and the harm that follows. Paul says Jews and Gentiles alike are under sin; grace and life answer sin and death.",
   "claims": [
     {
       "text": "Paul says that Jews and Greeks alike are all under sin.",
@@ -47,7 +47,7 @@
       "positions": [
         {
           "label": "Inherited guilt and corruption",
-          "text": "Augustine, followed in different ways by Luther and Calvin, taught that Adam's descendants inherit his sin and a corrupted nature.",
+          "text": "Augustine, built on in different ways by Luther and Calvin, taught that Adam's descendants inherit his sin and a corrupted nature.",
           "sources": ["wikipedia-original-sin"]
         },
         {
@@ -97,6 +97,7 @@
     ]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "theme",
     "sections": {
@@ -105,7 +106,7 @@
       ],
       "words": [
         "The most common Hebrew word is chet. It comes from archery: an arrow that goes astray and misses its target. To sin is to stray from what is good and straight.[^mjl-jewish-view-of-sin] The Bible has other words too. God forgives \"iniquity, transgression, and sin\" (Exodus 34:7), three words for going wrong in one breath.",
-        "The New Testament word is hamartia. One standard Greek dictionary defines it as a departure from human or divine standards of uprightness.[^wikipedia-christian-views-on-sin]"
+        "The New Testament word is hamartia. Bauer's lexicon of New Testament Greek defines it as a departure from either human or divine standards of uprightness.[^wikipedia-christian-views-on-sin]"
       ],
       "starts": [
         "Genesis 3 tells of the first wrong, when the man and woman eat from the tree God had forbidden, but the word sin itself does not appear there. It first comes up in the next chapter.[^wikipedia-christian-views-on-sin] God warns Cain before he kills his brother: \"sin is crouching at your door; it desires you, but you must master it\" (Genesis 4:7).",
@@ -152,7 +153,7 @@
     "callouts": {
       "mix-ups": {
         "kind": "in-dispute",
-        "text": "What do we inherit from Adam? Augustine taught that his descendants share his guilt and a corrupted nature, and Luther and Calvin followed him closely. The Catholic Catechism says original sin is not a personal fault in each of us. The Eastern churches speak of ancestral sin: we inherit death, not guilt. Judaism has no doctrine of original sin.[^wikipedia-original-sin]"
+        "text": "What do we inherit from Adam? Augustine taught that his descendants share his guilt and a corrupted nature, and Luther and Calvin built on him, in some ways going further. The Catholic Catechism says original sin is not a personal fault in each of us. The Eastern churches speak of ancestral sin: we inherit death, not guilt. Judaism has no doctrine of original sin.[^wikipedia-original-sin]"
       },
       "words": {
         "kind": "did-you-know",
