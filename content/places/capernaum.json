@@ -19,34 +19,103 @@
     {
       "text": "Capernaum lay on the northern shore of the Sea of Galilee; the site is now called Tell Hum and has been excavated, notably by Franciscan archaeologists.",
       "certainty": "consensus",
-      "sources": ["wikipedia-capernaum"]
+      "sources": ["wikipedia-capernaum"],
+      "section": "today"
+    },
+    {
+      "text": "Matthew says that Jesus left Nazareth and went to live in Capernaum, by the sea.",
+      "certainty": "scripture",
+      "refs": ["Matt 4:13"],
+      "section": "events"
     },
     {
       "text": "Mark places Jesus teaching in the synagogue and healing a paralytic in Capernaum.",
       "certainty": "scripture",
-      "refs": ["Mark 1:21-28", "Mark 2:1-12"]
+      "refs": ["Mark 1:21-28", "Mark 2:1-12"],
+      "section": "events"
+    },
+    {
+      "text": "Jesus healed the servant of a centurion at Capernaum, a man said to have built the town's synagogue.",
+      "certainty": "scripture",
+      "refs": ["Luke 7:1-10"],
+      "section": "events"
+    },
+    {
+      "text": "Jesus spoke the words about the bread of life in the synagogue at Capernaum.",
+      "certainty": "scripture",
+      "refs": ["John 6:59"],
+      "section": "events"
+    },
+    {
+      "text": "Jesus warned Capernaum, with Chorazin and Bethsaida, for not repenting after his miracles.",
+      "certainty": "scripture",
+      "refs": ["Matt 11:20-24", "Luke 10:13-15"],
+      "section": "events"
+    },
+    {
+      "text": "Capernaum was founded as a fishing village in the 2nd century BC and lived in until the 11th century AD.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-capernaum"],
+      "section": "history"
+    },
+    {
+      "text": "The white limestone synagogue that stands on the site was built around the 4th or 5th century AD.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-capernaum"],
+      "section": "stood"
+    },
+    {
+      "text": "Whether the basalt foundation under the later synagogue belongs to the synagogue of Jesus' day is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-capernaum"],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "First-century synagogue",
+          "text": "Stanislao Loffreda suggests that the basalt foundation is that of a 1st-century synagogue, perhaps the one the Gospels mention.",
+          "sources": ["wikipedia-capernaum"]
+        },
+        {
+          "label": "Not shown",
+          "text": "The foundation lies under a building of the 4th or 5th century, and its date and purpose are not settled.",
+          "sources": ["wikipedia-capernaum"]
+        }
+      ]
     },
     {
       "text": "Whether an excavated first-century house was Peter's home, later made a house church, is debated.",
       "certainty": "debated",
-      "sources": ["wikipedia-capernaum"],
+      "sources": ["wikipedia-capernaum", "bas-house-of-peter-2011"],
+      "section": "archaeology",
       "positions": [
         {
           "label": "Linked to Peter",
           "text": "Some excavators and scholars read the first-century house under the octagonal church as a gathering place for early believers, perhaps Peter's house.",
-          "sources": ["wikipedia-capernaum"]
+          "sources": ["wikipedia-capernaum", "bas-house-of-peter-2011"]
         },
         {
           "label": "Not demonstrated",
           "text": "Other scholars point out that few legible graffiti name Peter, so the identification is not shown.",
-          "sources": ["wikipedia-capernaum"]
+          "sources": ["wikipedia-capernaum", "bas-house-of-peter-2011"]
         }
       ]
     }
   ],
   "tags": {
-    "people": ["peter", "jesus"],
-    "places": ["sea-of-galilee", "galilee"]
+    "passages": [
+      "Matt 4:12-17",
+      "Matt 8:5-13",
+      "Matt 11:20-24",
+      "Matt 17:24-27",
+      "Mark 1:21-34",
+      "Mark 2:1-12",
+      "Mark 9:33-37",
+      "Luke 7:1-10",
+      "John 4:46-54",
+      "John 6:22-59"
+    ],
+    "people": ["peter", "andrew", "jesus", "matthew-the-apostle"],
+    "places": ["sea-of-galilee", "galilee", "bethsaida", "chorazin"]
   },
   "location": {
     "lat": 32.881111,
@@ -54,5 +123,129 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Capernaum was a fishing village on the north shore of the Sea of Galilee.[^wikipedia-capernaum] When Jesus left Nazareth he “went and lived in Capernaum, which is by the sea” (Matthew 4:13). He taught in its synagogue, healed people in its houses, and called fishermen and a tax collector nearby. Later he warned the town for not turning back to God. Its ruins, called Tell Hum, lie in northern Israel, shared between a Franciscan site and a Greek Orthodox one.[^wikipedia-capernaum]"
+      ],
+      "today": [
+        "The ruins lie on the northwest shore of the Sea of Galilee in northern Israel, about 2.5 km from Tabgha.[^wikipedia-capernaum] The ground is split in two. The western part belongs to the Franciscans, who bought much of it in 1894; it holds the restored white synagogue and a modern church raised over an ancient house. The eastern part belongs to the Greek Orthodox Monastery of the Holy Apostles, whose church has red domes.[^wikipedia-capernaum][^wikipedia-monastery-of-the-holy-apostles]",
+        "In Arabic the ruins were called Tell Hum, and the British explorer Charles Wilson identified them as Capernaum in 1866.[^wikipedia-capernaum] In Hebrew the place is Kfar Nahum, “Nahum's village.” Which Nahum gave it the name is unknown, and there is apparently no link with the prophet Nahum.[^wikipedia-capernaum]"
+      ],
+      "size": [
+        "Capernaum was a village, not a city. Scholars estimate about 1,500 people in the 1st century AD.[^wikipedia-capernaum] The houses stretched along the shore, and there was no defensive wall. The graves lay about 200 m north of the synagogue, outside the area where people lived.[^wikipedia-capernaum]",
+        "Luke calls it “a town in Galilee” (Luke 4:31), and Mark pictures it small enough that “the whole town gathered at the door” of one house (Mark 1:33)."
+      ],
+      "setting": [
+        "Capernaum stood on the northern shore of the lake, in the old tribal lands that Matthew names as “Zebulun and Naphtali” (Matthew 4:13). Bethsaida lay a short way to the east and Chorazin in the hills to the north, and the Gospels link the three towns in one warning (Matthew 11:21-23).[^wikipedia-bethsaida][^wikipedia-chorazin]",
+        "The town faced the water. An ancient harbor has been found west of the modern Franciscan one,[^wikipedia-capernaum] and in John the disciples set out by boat “across the sea to Capernaum” (John 6:17). In the 6th century a writer named Theodosius placed it two miles beyond Tabgha going north from Tiberias, and six miles short of Bethsaida.[^wikipedia-capernaum]"
+      ],
+      "rulers": [
+        "The village began under the Hasmoneans, the Jewish rulers of the 2nd century BC.[^wikipedia-capernaum] In Jesus' day Galilee was ruled by Herod Antipas under Rome. John mentions a royal official whose son lay sick there (John 4:46), and Luke a Roman centurion whom the town's elders praised because “he loves our nation and has built our synagogue” (Luke 7:5).",
+        "Later the village lived under Byzantine and then early Muslim rule.[^wikipedia-capernaum] It was abandoned in the 11th century, before the First Crusade.[^wikipedia-capernaum]"
+      ],
+      "history": [
+        "Capernaum was one of several fishing villages that sprang up around the lake in the 2nd century BC, and people lived there without a break until the 11th century AD.[^wikipedia-capernaum] No source ties it to the Jewish revolts against Rome. Josephus, a Jewish commander in the first revolt, may have been carried to a place he calls Kepharnokon after falling from his horse near Bethsaida.[^wikipedia-capernaum]",
+        "By the 4th century the houses were built with good mortar and the town used fine pottery. A large synagogue of white limestone went up in the 4th or 5th century, and an octagonal church was built over an old house in the 5th.[^wikipedia-capernaum] Later the people moved to the northeast part of the site, perhaps after the earthquake of 749 or some event of the 7th or 8th century.[^wikipedia-monastery-of-the-holy-apostles]",
+        "In 1838 the American explorer Edward Robinson found the synagogue ruins, though he did not link them to Capernaum. Charles Wilson made the identification in 1866, and the Franciscans bought much of the land in 1894.[^wikipedia-capernaum]"
+      ],
+      "events": [
+        "Matthew says Jesus left Nazareth and settled here (Matthew 4:13), and later calls it “His own town” (Matthew 9:1). On a Sabbath he taught in the synagogue, and the people were astonished, because “He taught as one who had authority, and not as the scribes” (Mark 1:22). He then went to the home of Simon and Andrew and healed Simon's mother-in-law of a fever (Mark 1:29-31).",
+        "When Jesus came back, so many crowded into the house that four men carrying a paralyzed friend could not get in. So they “uncovered the roof above Him, made an opening,” and let their friend down on his mat (Mark 2:4). Soon after, by the lake, he called Levi from his tax booth (Mark 2:14), the man Matthew's Gospel names Matthew (Matthew 9:9).",
+        "A centurion's servant was healed here at a distance, and Jesus said, “not even in Israel have I found such great faith” (Luke 7:9). A royal official's son was healed from Cana (John 4:46-53). Collectors asked Peter here, “Does your Teacher pay the two drachmas?” (Matthew 17:24), and in a house here the disciples argued about who was the greatest (Mark 9:33-34).",
+        "In the synagogue Jesus spoke of himself as the bread of life (John 6:59). Yet the town did not repent, and he warned it: “will you be lifted up to heaven?” Instead, “you will be brought down to Hades!” (Matthew 11:23)."
+      ],
+      "people": [
+        "Simon Peter and his brother Andrew had a home in Capernaum (Mark 1:29). James and John, the sons of Zebedee, were mending nets in a boat close by when Jesus called them (Mark 1:19-20). Levi, called Matthew in Matthew's Gospel, sat at a tax booth by the lake (Mark 2:13-14).",
+        "Two officials appear in the Gospels: a Roman centurion who had built the synagogue (Luke 7:2-5), and a royal official whose son lay ill (John 4:46). Jesus' mother and brothers also stayed here for a few days (John 2:12)."
+      ],
+      "stood": [
+        "The best-known building is the synagogue. It was built almost entirely of white limestone brought from distant quarries, and it stood out among the plain black basalt houses around it. Its prayer hall measures about 24.4 by 18.65 m, and two inscriptions, one Greek and one Aramaic, thank those who paid for it. It dates from around the 4th or 5th century.[^wikipedia-capernaum]",
+        "Under it lies an older foundation of basalt. Stanislao Loffreda suggests it belonged to a 1st-century synagogue, perhaps the one where Jesus taught, but this is not proven.[^wikipedia-capernaum]",
+        "Nearby is the “sacred insula,” a block of houses from about the 1st century BC. One house was reworked into a place of worship in the 4th century, and in the middle of the 5th an octagonal church was built over it, with a mosaic of a peacock at its center. A modern church on pillars, dedicated in 1990, now covers the remains.[^wikipedia-capernaum]"
+      ],
+      "daily-life": [
+        "Most people fished or farmed. Excavators found fish hooks, net weights, weaving bobbins and basalt mills for grinding grain and pressing olives.[^wikipedia-capernaum] Houses were built of rough basalt stones with no mortar, around shared courtyards where extended families cooked and worked. Stone stairs led up to roofs of light beams, thatch and mud.[^wikipedia-capernaum]",
+        "Such roofs help explain how friends could dig through one to lower a sick man (Mark 2:4). Money changed hands too: Levi collected taxes by the lake (Mark 2:14), and collectors of the two-drachma temple tax came asking for Jesus' share (Matthew 17:24)."
+      ],
+      "archaeology": [
+        "Heinrich Kohl and Carl Watzinger studied the synagogue in 1905. The Franciscans Vendelin von Benden (1905–1915) and Gaudenzio Orfali (1921–1926) uncovered the synagogue and the octagonal church, and Orfali began restoring the synagogue in 1926.[^wikipedia-capernaum]",
+        "From 1968 Virgilio Corbo and Stanislao Loffreda dug the Franciscan western half, and showed that the town was founded in the 2nd century BC and abandoned in the 11th century AD. On the Greek Orthodox eastern half, Vassilios Tzaferis uncovered parts of the Byzantine and early Arab village.[^wikipedia-capernaum]",
+        "The most argued-over find is the house under the octagonal church. In the later 1st century its main room was plastered, and its pottery changed to storage jars and oil lamps. The excavators read this as an early Christian meeting place, perhaps Peter's house.[^bas-house-of-peter-2011] Others have found very little legible writing among the graffiti said to name Peter.[^wikipedia-capernaum]"
+      ],
+      "visiting": [
+        "At the Franciscan site, visitors walk through the restored synagogue and past the black basalt houses. From the modern church they can look down through a glass floor at the old house and the octagonal church below.[^wikipedia-capernaum] A short walk east stands the red-domed Greek Orthodox Church of the Holy Apostles.[^wikipedia-monastery-of-the-holy-apostles]"
+      ]
+    },
+    "hover": {
+      "today": "Tell Hum ruins, northern Israel",
+      "events": "Jesus' home base by the lake"
+    },
+    "eras": {
+      "jesus": "Jesus' base; synagogue and healings",
+      "early-church": "A fishing village by the lake",
+      "after-the-bible": "Synagogue and octagonal church"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "2.5 km",
+          "label": "from Tabgha",
+          "source": "wikipedia-capernaum"
+        },
+        {
+          "value": "1866",
+          "label": "identified as Capernaum by Charles Wilson",
+          "source": "wikipedia-capernaum"
+        }
+      ],
+      "size": [
+        {
+          "value": "~1,500",
+          "label": "people in the 1st century AD",
+          "source": "wikipedia-capernaum"
+        },
+        {
+          "value": "200 m",
+          "label": "from the synagogue to the cemetery",
+          "source": "wikipedia-capernaum"
+        }
+      ],
+      "stood": [
+        {
+          "value": "24.4 × 18.65 m",
+          "label": "the synagogue's prayer hall",
+          "source": "wikipedia-capernaum"
+        },
+        {
+          "value": "1990",
+          "label": "modern church over the house dedicated",
+          "source": "wikipedia-capernaum"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1968",
+          "label": "Corbo and Loffreda's digs begin",
+          "source": "wikipedia-capernaum"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "Capernaum's Hebrew name, Kfar Nahum, means “Nahum's village,” and the Arabic Tell Hum is thought to mean the ruin of Hum, perhaps short for Nahum. Who this Nahum was is unknown; there is apparently no link with the prophet of that name.[^wikipedia-capernaum]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Mark says the friends “uncovered the roof” and dug through it (Mark 2:4), which suits the thatch-and-mud roofs found at Capernaum. Luke tells the same story but has the man lowered “through the tiles” (Luke 5:19), a different kind of roof.[^wikipedia-capernaum]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Was this Peter's house? The excavators point to the plastered room, the change to lamps and storage jars, and more than a hundred graffiti, and say Peter's name appears among them. Many scholars dispute those readings, and one study argues the space was a courtyard, not a room.[^bas-house-of-peter-2011][^wikipedia-capernaum]"
+      }
+    }
+  }
 }

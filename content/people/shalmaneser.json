@@ -10,24 +10,27 @@
     "text": "שַׁלְמַנְאֶסֶר",
     "translit": "Shalmanʾeser"
   },
-  "aliases": [],
+  "aliases": ["Shalmaneser V", "Ululayu"],
   "placeholder": "babylonian",
-  "summary": "King of Assyria who made Hoshea his vassal, then besieged Samaria for three years.",
+  "summary": "King of Assyria, usually taken as Shalmaneser V, who made Hoshea his vassal, then besieged Samaria for three years.",
   "claims": [
     {
       "text": "Shalmaneser came up against Hoshea, who became his servant and paid tribute.",
       "certainty": "scripture",
-      "refs": ["2Kgs 17:3"]
+      "refs": ["2Kgs 17:3"],
+      "section": "story"
     },
     {
       "text": "He marched against Samaria and besieged it for three years.",
       "certainty": "scripture",
-      "refs": ["2Kgs 18:9-10"]
+      "refs": ["2Kgs 18:9-10"],
+      "section": "story"
     },
     {
       "text": "Shalmaneser V ruled Assyria from about 727 to 722 BC.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shalmaneser-v"]
+      "sources": ["wikipedia-shalmaneser-v"],
+      "section": "when-where"
     },
     {
       "text": "Which Assyrian king took Samaria is debated.",
@@ -44,13 +47,158 @@
           "text": "His successor Sargon II claimed in his own inscriptions to have taken the city and deported its people.",
           "sources": ["wikipedia-sargon-ii"]
         }
+      ],
+      "section": "end"
+    },
+    {
+      "text": "The king of Assyria found that Hoshea had sent envoys to So king of Egypt and stopped paying tribute, and put him in prison.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:4"],
+      "section": "story"
+    },
+    {
+      "text": "Samaria fell in Hoshea's ninth year, and the Israelites were settled in Halah, in Gozan by the Habor River and in the cities of the Medes.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 17:6", "2Kgs 18:10-11"],
+      "section": "story"
+    },
+    {
+      "text": "Shalmaneser V was a son of Tiglath-pileser III, and Ululayu was probably his own name before he took the throne.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shalmaneser-v", "ej-shalmaneser-v"],
+      "section": "family"
+    },
+    {
+      "text": "The Babylonian Chronicle says he ravaged Samaria and died in his fifth year, when Sargon II took the throne.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shalmaneser-v", "ej-shalmaneser-v"],
+      "section": "outside"
+    },
+    {
+      "text": "Menander of Tyre, quoted by Josephus, tells of an Assyrian siege of Tyre that lasted years without success, usually placed in his reign.",
+      "certainty": "consensus",
+      "sources": ["ej-shalmaneser-v", "wikipedia-shalmaneser-v"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Hosea's Shalman, who devastated Beth-arbel, may be Shalmaneser or Salamanu, a king of Moab.",
+      "certainty": "debated",
+      "refs": ["Hos 10:14"],
+      "sources": ["wikipedia-hosea-10"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "Shalmaneser",
+          "text": "Shalman is generally taken as a short form of Shalmaneser king of Assyria.",
+          "sources": ["wikipedia-hosea-10"]
+        },
+        {
+          "label": "Salamanu of Moab",
+          "text": "Some, such as André Lemaire, point to Salamanu, a king of Moab who paid tribute to Tiglath-pileser III.",
+          "sources": ["wikipedia-hosea-10"]
+        }
       ]
+    },
+    {
+      "text": "The Black Obelisk showing Jehu's tribute belongs to an earlier king, Shalmaneser III, about a century before.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-shalmaneser-iii",
+        "wikipedia-black-obelisk-of-shalmaneser-iii"
+      ],
+      "section": "outside"
     }
   ],
   "tags": {
-    "passages": ["2Kgs 17:3-6", "2Kgs 18:9-11"],
-    "people": ["hoshea"],
-    "places": ["samaria"]
+    "passages": ["2Kgs 17:3-6", "2Kgs 18:9-11", "Hos 10:14"],
+    "people": ["hoshea", "tiglath-pileser", "hezekiah"],
+    "places": ["samaria", "assyria", "tyre", "babylon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Shalmaneser V was king of Assyria from about 727 to 722 BC, the son of Tiglath-pileser III. Israel's last king, Hoshea, became his vassal and paid him tribute, then rebelled and looked to Egypt. Shalmaneser put Hoshea in prison and laid siege to Samaria for three years. The city fell about 722 BC, and the northern kingdom of Israel came to an end.[^wikipedia-shalmaneser-v]"
+      ],
+      "when-where": [
+        "Shalmaneser ruled the Neo-Assyrian Empire, and Babylonia with it, for about five years, from 727 to 722 BC.[^wikipedia-shalmaneser-v] Few records of his reign survive, and no royal inscriptions of his have been found, so much of what is known comes from others.[^ej-shalmaneser-v]",
+        "The Bible places his siege of Samaria in the fourth to sixth years of Hezekiah of Judah, the seventh to ninth of Hoshea (2 Kings 18:9-10)."
+      ],
+      "family": [
+        "He was the son and heir of Tiglath-pileser III, the king the Bible also calls Pul. As crown prince he went by the name Ululayu, probably his birth name, and signed letters to his father “your servant Ululayu.”[^wikipedia-shalmaneser-v]",
+        "A queen named Banitu is known from a tomb at Nimrud, though scholars debate whether she was the same woman as another queen buried there. Whether his successor, Sargon II, was his brother is also unclear; many historians doubt it.[^wikipedia-shalmaneser-v]"
+      ],
+      "role": [
+        "As king of Assyria, Shalmaneser was overlord of the small kingdoms to the west, which paid him yearly tribute. Hoshea of Israel was one of them: “Hoshea became his vassal and paid him tribute” (2 Kings 17:3).",
+        "He also ruled Babylon. The Babylonian King List gives him five years there, under the name Ululayu.[^wikipedia-shalmaneser-v]"
+      ],
+      "story": [
+        "“Shalmaneser king of Assyria attacked him, and Hoshea became his vassal” (2 Kings 17:3). But Hoshea plotted. He sent envoys to “King So of Egypt” and stopped paying the yearly tribute, so the king of Assyria arrested him and put him in prison (2 Kings 17:4).",
+        "Then the king “invaded the whole land, marched up to Samaria, and besieged it for three years” (2 Kings 17:5). Kings names him again in the retelling: “Shalmaneser king of Assyria marched against Samaria and besieged it” (2 Kings 18:9).",
+        "Kings says that “at the end of three years, the Assyrians captured it” (2 Kings 18:10). The Israelites were taken away and settled “in Halah, in Gozan by the Habor River, and in the cities of the Medes” (2 Kings 17:6). Kings does not say whether Shalmaneser himself was still king when the city fell, and historians debate it.[^wikipedia-shalmaneser-v]"
+      ],
+      "character": [
+        "The Bible says nothing of what Shalmaneser was like. It shows only what he did. Kings tells the fall of Samaria as God's judgment, “because they did not listen to the voice of the LORD their God” (2 Kings 18:12), not as the work of one king.",
+        "The only Assyrian portrait of him is hostile. One of Sargon II's inscriptions calls him a godless ruler who wronged the city of Assur, though some of the wrongs it lists date from his father's reign.[^wikipedia-shalmaneser-v]"
+      ],
+      "allies-rivals": [
+        "In the Bible his rival is Hoshea, who looked to Egypt for help (2 Kings 17:4). Who “So” was is unclear; one view makes him a king of Sais in the Nile delta. Further north, Menander of Tyre, quoted by Josephus, tells of an Assyrian siege of Tyre that lasted years, probably in his reign.[^ej-shalmaneser-v][^wikipedia-shalmaneser-v]",
+        "His most important rival may have been at home. Sargon II took the throne when he died, and Sargon's records speak of more than six thousand “guilty Assyrians” he had to punish, a sign of a hard struggle for power.[^wikipedia-shalmaneser-v]"
+      ],
+      "end": [
+        "The Babylonian Chronicle says he died in the month of Tebeth in his fifth year, about 722 BC, and that Sargon II took the throne that same month.[^wikipedia-shalmaneser-v] Most historians think he was overthrown, probably by force.[^wikipedia-shalmaneser-v]",
+        "That leaves a question for Samaria. Kings and the Babylonian Chronicle credit Shalmaneser with its fall, but Sargon claimed it too. Some think Sargon ended a siege Shalmaneser began; others think Sargon crushed a later revolt there.[^wikipedia-shalmaneser-v][^ej-shalmaneser-v]"
+      ],
+      "later": [
+        "The Bible does not name Shalmaneser again after 2 Kings 18. Hosea may remember him: “as Shalman devastated Beth-arbel in the day of battle” (Hosea 10:14). Many take Shalman as a short form of Shalmaneser, but some think he was Salamanu, a king of Moab.[^wikipedia-hosea-10]"
+      ],
+      "outside": [
+        "The Babylonian Chronicle names him and records only one event of his reign: the ravaging of Samaria, written “Shamarain.” Lion-shaped weights inscribed with his name also survive.[^wikipedia-shalmaneser-v][^ej-shalmaneser-v]",
+        "He should not be confused with Shalmaneser III, who ruled about a century earlier. That king's Black Obelisk shows Jehu of Israel, or his envoy, bowing with tribute. The Bible never names Shalmaneser III.[^wikipedia-shalmaneser-iii][^wikipedia-black-obelisk-of-shalmaneser-iii]"
+      ],
+      "art": [
+        "No sure picture of Shalmaneser V survives. A figure on one of his father's carved panels may show him as crown prince, but the match is uncertain. A 1553 book of portraits gave him an imagined face.[^wikipedia-shalmaneser-v]"
+      ],
+      "questions": [
+        "Did Shalmaneser or Sargon II take Samaria?",
+        "Why did Hoshea turn to Egypt when he was Assyria's vassal?",
+        "How does Kings explain the fall of Samaria?"
+      ]
+    },
+    "hover": {
+      "role": "King of Assyria",
+      "when-where": "Assyria, about 727 to 722 BC",
+      "story": "Besieged Samaria for three years"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 5 years",
+          "label": "his reign, 727 to 722 BC",
+          "source": "wikipedia-shalmaneser-v"
+        }
+      ],
+      "story": [
+        {
+          "value": "nearly 30,000",
+          "label": "deported from Samaria, by Assyrian count",
+          "source": "wikipedia-shalmaneser-v"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "Who took Samaria? Kings and the Babylonian Chronicle point to Shalmaneser V. His successor Sargon II claimed the conquest in his own inscriptions. Some think Sargon finished the siege or put down a later revolt.[^wikipedia-shalmaneser-v][^ej-shalmaneser-v]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "The Black Obelisk, with Jehu bowing before an Assyrian king, belongs to Shalmaneser III, about a century earlier, not to the Shalmaneser of Kings.[^wikipedia-black-obelisk-of-shalmaneser-iii]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "Before he was king he was Ululayu, a name tied to the month Ulūlu. As crown prince he wrote to his father as “your servant Ululayu.”[^wikipedia-shalmaneser-v]"
+      }
+    }
+  }
 }

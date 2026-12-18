@@ -10,23 +10,92 @@
     "text": "Γαλατία",
     "translit": "Galatia"
   },
+  "aliases": ["Gallograecia"],
   "placeholder": "place-greco-roman-small",
   "summary": "A region of central Asia Minor, in today's Turkey. Paul wrote a letter to its churches and gave them the same directions for the collection as the Corinthians.",
   "claims": [
     {
       "text": "Paul passed through the region of Phrygia and Galatia on his journeys.",
       "certainty": "scripture",
-      "refs": ["Acts 16:6"]
+      "refs": ["Acts 16:6", "Acts 18:23"],
+      "section": "events"
     },
     {
       "text": "Paul told the Corinthians to set aside money for the collection just as he had directed the churches of Galatia.",
       "certainty": "scripture",
-      "refs": ["1Cor 16:1"]
+      "refs": ["1Cor 16:1"],
+      "section": "events"
+    },
+    {
+      "text": "Galatia is among the regions where the believers addressed in 1 Peter lived.",
+      "certainty": "scripture",
+      "refs": ["1Pet 1:1"],
+      "section": "events"
+    },
+    {
+      "text": "Galatia took its name from Celts who crossed into Asia Minor in 278–277 BC as hired soldiers of Nicomedes I of Bithynia and settled around Ancyra.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-galatia", "wikipedia-galatians-people"],
+      "section": "peoples"
+    },
+    {
+      "text": "After its last king, Amyntas, died in 25 BC, Augustus made Galatia a Roman province with its capital at Ancyra, now Ankara.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-galatia", "wikipedia-galatia-roman-province"],
+      "section": "rulers"
+    },
+    {
+      "text": "Whether Paul's letter went to the Celtic north or the province's southern cities is debated.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-epistle-to-the-galatians",
+        "hemer-acts-galatians-reconsidered"
+      ],
+      "section": "events",
+      "positions": [
+        {
+          "label": "North Galatia",
+          "text": "The older view, held from the early church fathers through J. B. Lightfoot and by Helmut Koester, takes Galatia as the Celtic lands around Ancyra, Pessinus and Gordium, reached in Acts 16:6 and 18:23, and dates the letter to the 50s.",
+          "sources": [
+            "hemer-acts-galatians-reconsidered",
+            "wikipedia-epistle-to-the-galatians"
+          ]
+        },
+        {
+          "label": "South Galatia",
+          "text": "William Ramsay, and later scholars such as F. F. Bruce and Colin Hemer, argued that Paul wrote to the churches of Pisidian Antioch, Iconium, Lystra and Derbe, all in the Roman province, perhaps about AD 48 or 49.",
+          "sources": [
+            "hemer-acts-galatians-reconsidered",
+            "wikipedia-epistle-to-the-galatians"
+          ]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 16:6", "1Cor 16:1", "Gal 1:2"],
-    "people": ["paul"]
+    "passages": [
+      "Acts 13:13-14:23",
+      "Acts 16:6",
+      "Acts 18:23",
+      "1Cor 16:1",
+      "Gal 1:2",
+      "Gal 3:1",
+      "Gal 4:13-15",
+      "2Tim 4:10",
+      "1Pet 1:1"
+    ],
+    "people": ["paul", "barnabas", "timothy"],
+    "places": [
+      "antioch-of-pisidia",
+      "iconium",
+      "lystra",
+      "derbe",
+      "phrygia",
+      "bithynia",
+      "pontus",
+      "cappadocia",
+      "asia"
+    ]
   },
   "location": {
     "lat": 39.266667,
@@ -34,5 +103,106 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Galatia was a highland region in central Asia Minor, around today's Ankara in Turkey. It was named for Celtic warriors, called Galatians, who settled there in the 200s BC.[^wikipedia-galatia] In 25 BC Rome made it a province that reached much farther south. Paul wrote a letter “To the churches of Galatia” (Galatians 1:2), but whether he meant the old Celtic north or the province's southern cities is still debated.[^hemer-acts-galatians-reconsidered]"
+      ],
+      "today": [
+        "The old Celtic Galatia lay in the highlands of central Anatolia, roughly today's provinces of Ankara and Eskişehir in Turkey.[^wikipedia-galatia] Its chief city, Ancyra, is Ankara, the capital of modern Turkey.[^wikipedia-galatia]",
+        "In Ankara the walls of the Temple of Augustus and Rome still stand. Cut into them is the most complete surviving copy of Augustus's own account of his deeds, the Res Gestae, in Latin with a Greek translation.[^wikipedia-temple-of-augustus-and-rome] The southern cities of the Roman province, such as Pisidian Antioch, Iconium and Lystra, are also in Turkey; Iconium is the modern city of Konya.[^wikipedia-konya]"
+      ],
+      "landscape": [
+        "Galatia sits on the high plateau of central Anatolia. Between its northern lands around Ancyra and the southern towns of the Roman province lies dry steppe and salt marsh that floods with the seasons, bordering the great salt lake in the low middle of the plateau.[^hemer-acts-galatians-reconsidered]",
+        "Colin Hemer calls this some of the emptiest country in Asia Minor.[^hemer-acts-galatians-reconsidered]"
+      ],
+      "borders": [
+        "At its height Celtic Galatia had Bithynia and Paphlagonia to the north, Pontus and Cappadocia to the east, Cilicia and Lycaonia to the south, and Phrygia to the west.[^wikipedia-galatia]",
+        "The Roman province was larger and shifted often. Augustus built it from the lands of King Amyntas, which reached south to the Pisidian mountains, and its borders were changed again and again in the first 150 years of the empire.[^hemer-acts-galatians-reconsidered] From AD 70 to 111 it was joined with Cappadocia. Around 398 it was split into Galatia Prima, with Ancyra, and Galatia Secunda, or Salutaris, with Pessinus.[^wikipedia-galatia-roman-province]"
+      ],
+      "peoples": [
+        "The Galatians were Celts of the same stock as the Gauls of France, and Galatia is simply the Greek for Gaul.[^hemer-acts-galatians-reconsidered] Three tribes held the land: the Tectosages around Ancyra, the Tolistobogii around Pessinus, and the Trocmi around Tavium. Each tribe had four cantons, each under a chief, and the twelve chiefs met with a council of three hundred at a place called Drynemeton.[^wikipedia-galatians-people]",
+        "The Celts ruled as a warrior class from fortified farmsteads, while the older population kept the towns and most of the land and paid them a tithe.[^wikipedia-galatians-people] The southern part of the province had no Celts. Its culture was mostly Phrygian, with Roman colonists and Jewish communities too (Acts 13:14), and at Lystra the crowd shouted “in the Lycaonian language” (Acts 14:11).[^hemer-acts-galatians-reconsidered]"
+      ],
+      "rulers": [
+        "Nicomedes I of Bithynia hired 20,000 Celtic fighters, who crossed into Asia Minor in 278–277 BC under leaders named Leonnorius and Lutarius.[^wikipedia-galatians-people] They soon slipped his control and raided widely, until Attalus I of Pergamon defeated them in about 230 BC.[^hemer-acts-galatians-reconsidered] Rome sent Gnaeus Manlius Vulso against them in 189 BC, and they came under Roman sway.[^wikipedia-galatians-people]",
+        "In 64 BC Galatia became a client kingdom of Rome. One tribal chief, Deiotarus, a contemporary of Cicero and Julius Caesar, made himself king over all three tribes. The last king, Amyntas, died in 25 BC fighting the hill tribes of Pisidia, and Augustus then made Galatia a province, governed from Ancyra.[^wikipedia-galatians-people][^hemer-acts-galatians-reconsidered]"
+      ],
+      "towns": [
+        "In the north lay Ancyra, the capital; Pessinus, sacred to the mother goddess Cybele; Tavium; and Gordion, famous for the Gordian knot.[^wikipedia-galatians-people][^wikipedia-epistle-to-the-galatians]",
+        "In the south, inside the Roman province, lay Pisidian Antioch, which Augustus made a Roman colony and fortress, and a chain of colonies east to Lystra, linked by a military road. Iconium and Antioch grew prosperous from the road.[^hemer-acts-galatians-reconsidered]"
+      ],
+      "events": [
+        "On his first journey Paul and Barnabas founded churches at Pisidian Antioch, Iconium, Lystra and Derbe, all in the Roman province, though Acts does not call them Galatia (Acts 13:14-14:23). Later Paul traveled “through the region of Phrygia and Galatia” (Acts 16:6), and again “throughout the region of Galatia and Phrygia,” strengthening the disciples (Acts 18:23).",
+        "Paul says he first preached to the Galatians because of an illness, and that they welcomed him “as if I were an angel of God” (Galatians 4:13-14). He later wrote them a sharp letter, “O foolish Galatians! Who has bewitched you?” (Galatians 3:1), and told the Corinthians to give to the collection “as I directed the churches of Galatia” (1 Corinthians 16:1).",
+        "Later still, “Crescens has gone to Galatia” (2 Timothy 4:10), and 1 Peter is addressed to believers in “Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1)."
+      ],
+      "reputation": [
+        "To the Greek cities of Asia Minor, the Galatians were raiders. Attalus I of Pergamon dealt them a heavy defeat. A famous statue displayed at Pergamon, known today from a Roman copy as the Dying Gaul, shows a Galatian warrior wearing a neck ring called a torc.[^wikipedia-galatians-people]",
+        "Their language lasted a long time. Jerome, writing in the late 300s, said the Galatians of Ancyra spoke the same language as the Treveri around Trier in Gaul.[^wikipedia-galatia]"
+      ],
+      "living": [
+        "In the Celtic north, each canton's chief had a judge and a general under him. The Greek geographer Strabo says their power was unlimited except in murder cases, which were tried by the council at Drynemeton.[^wikipedia-galatians-people] The lords kept apart from the towns, which stayed in local hands.[^wikipedia-galatians-people]",
+        "Life in the south turned on Augustus's road. Military colonies were set along it, and it brought trade and prosperity to the main towns.[^hemer-acts-galatians-reconsidered] In Antioch and Iconium, Paul began in the synagogues (Acts 13:14; 14:1)."
+      ]
+    },
+    "hover": {
+      "today": "Central Turkey, around Ankara",
+      "events": "Paul's letter to its churches"
+    },
+    "eras": {
+      "jesus": "Roman province, capital Ancyra",
+      "early-church": "Paul's churches and his letter",
+      "after-the-bible": "Split into two provinces, about 398"
+    },
+    "stats": {
+      "peoples": [
+        {
+          "value": "3",
+          "label": "Celtic tribes",
+          "source": "wikipedia-galatians-people"
+        },
+        {
+          "value": "300",
+          "label": "council members at Drynemeton",
+          "source": "wikipedia-galatians-people"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "20,000",
+          "label": "Celtic soldiers hired by Nicomedes I",
+          "source": "wikipedia-galatians-people"
+        },
+        {
+          "value": "25 BC",
+          "label": "Galatia becomes a Roman province",
+          "source": "wikipedia-galatia-roman-province"
+        }
+      ],
+      "borders": [
+        {
+          "value": "AD 70–111",
+          "label": "joined with Cappadocia",
+          "source": "wikipedia-galatia-roman-province"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Which Galatians? The church fathers read Galatia as the Celtic north, and so did Lightfoot. Ramsay argued that Paul meant the Roman province, with its southern churches at Antioch, Iconium, Lystra and Derbe. The answer changes the letter's date, from about AD 48 to the 50s.[^hemer-acts-galatians-reconsidered][^wikipedia-epistle-to-the-galatians]"
+      },
+      "today": {
+        "kind": "look-closer",
+        "text": "Augustus's account of his own reign was set up on bronze pillars in Rome, now lost. The best copy to survive is the one carved on the temple walls at Ancyra, the capital of his new province of Galatia.[^wikipedia-temple-of-augustus-and-rome]"
+      },
+      "reputation": {
+        "kind": "did-you-know",
+        "text": "The Gauls of France and the Galatians of Turkey shared a name and a people. Hundreds of years after the Celts settled in Asia Minor, Jerome could still say they spoke like the Treveri of Trier.[^wikipedia-galatia][^hemer-acts-galatians-reconsidered]"
+      }
+    }
+  }
 }

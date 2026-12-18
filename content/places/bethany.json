@@ -12,22 +12,107 @@
   },
   "aliases": [],
   "placeholder": "place-levant-small",
-  "summary": "A village near the Mount of Olives, close to Jerusalem. During his last week Jesus lodges here, and a woman anoints him here.",
+  "summary": "A village on the Mount of Olives, less than two miles from Jerusalem, home of Martha, Mary and Lazarus. Jesus raised Lazarus here and stayed here in his last week.",
   "claims": [
     {
       "text": "Jesus went out to Bethany with the Twelve in the evening and came back to Jerusalem the next day.",
       "certainty": "scripture",
-      "refs": ["Mark 11:11-12"]
+      "refs": ["Mark 11:11-12"],
+      "section": "events"
     },
     {
       "text": "A woman poured perfume on Jesus' head at a meal in Bethany.",
       "certainty": "scripture",
-      "refs": ["Mark 14:3"]
+      "refs": ["Mark 14:3"],
+      "section": "events"
+    },
+    {
+      "text": "Bethany was the village of Mary and Martha, where Lazarus lived, a little less than two miles from Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["John 11:1", "John 11:18"],
+      "section": "setting"
+    },
+    {
+      "text": "Jesus called Lazarus out of his tomb at Bethany four days after he died.",
+      "certainty": "scripture",
+      "refs": ["John 11:17", "John 11:38-44"],
+      "section": "events"
+    },
+    {
+      "text": "Luke says Jesus led the disciples out as far as Bethany, blessed them and was carried up into heaven.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:50-51"],
+      "section": "events"
+    },
+    {
+      "text": "Bethany is the Palestinian town of al-Eizariya, “place of Lazarus,” on the southeastern slope of the Mount of Olives in the West Bank.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bethany", "wikipedia-al-eizariya"],
+      "section": "today"
+    },
+    {
+      "text": "What the name Bethany means is uncertain.",
+      "certainty": "debated",
+      "sources": ["wikipedia-bethany"],
+      "section": "history",
+      "positions": [
+        {
+          "label": "House of figs",
+          "text": "It may come from Beit Hini, a place near Jerusalem named in the Talmud.",
+          "sources": ["wikipedia-bethany"]
+        },
+        {
+          "label": "House of affliction",
+          "text": "Jerome's version of Eusebius' list of places gives “house of affliction,” and Brian Capper links this to a house for the poor and sick.",
+          "sources": ["wikipedia-bethany"]
+        },
+        {
+          "label": "House of Ananiah",
+          "text": "Others link it to Ananiah, a village of Benjamin named in Nehemiah 11:32, which William F. Albright placed here.",
+          "sources": ["wikipedia-bethany"]
+        }
+      ]
+    },
+    {
+      "text": "Whether the woman who anointed Jesus at Simon's house in Bethany is Mary, Lazarus's sister, who anointed his feet in John, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-anointing-of-jesus"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "One woman",
+          "text": "Matthew, Mark and John tell of the same woman, whom John names as Mary of Bethany.",
+          "sources": ["wikipedia-anointing-of-jesus"]
+        },
+        {
+          "label": "Separate accounts",
+          "text": "The accounts differ in timing and detail, two days or six before Passover, head or feet, and many scholars treat them as separate events.",
+          "sources": ["wikipedia-anointing-of-jesus"]
+        }
+      ]
     }
   ],
   "tags": {
-    "people": ["jesus"],
-    "places": ["jerusalem"]
+    "passages": [
+      "Luke 10:38-42",
+      "John 11:1-53",
+      "John 12:1-11",
+      "Matt 21:17",
+      "Matt 26:6-13",
+      "Mark 11:1",
+      "Mark 11:11-12",
+      "Mark 14:3-9",
+      "Luke 19:29",
+      "Luke 24:50-51"
+    ],
+    "people": [
+      "jesus",
+      "lazarus",
+      "martha",
+      "mary-of-bethany",
+      "judas-iscariot"
+    ],
+    "places": ["jerusalem", "mount-of-olives", "bethphage", "jericho"]
   },
   "location": {
     "lat": 31.771661,
@@ -35,5 +120,110 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Bethany was a village on the Mount of Olives, “a little less than two miles” from Jerusalem (John 11:18). It was the home of Martha, Mary and their brother Lazarus, whom Jesus raised from the dead (John 11). In his last week Jesus went out to Bethany each evening, and a woman anointed him there with costly perfume (Mark 11:11; 14:3). The site is the Palestinian town of al-Eizariya, in the West Bank.[^wikipedia-bethany]"
+      ],
+      "today": [
+        "Bethany is al-Eizariya, a Palestinian town in the Jerusalem Governorate of the West Bank, less than 3.2 km from Jerusalem on the southeastern slope of the Mount of Olives.[^wikipedia-al-eizariya] Its Arabic name means “place of Lazarus.”[^wikipedia-al-eizariya] It had 21,175 people at the 2017 census.[^wikipedia-al-eizariya]",
+        "The Israeli West Bank barrier surrounds the town on the north, east and west. It was built across the main road in 2004, which hurt the strip of shops along it.[^wikipedia-bethany][^wikipedia-al-eizariya]"
+      ],
+      "size": [
+        "In Jesus' day Bethany was a village (John 11:1, 30). No count of its people survives. Much later, Ottoman tax records of 1596 list 67 households, and Edward Robinson found about 20 families there in 1838.[^wikipedia-al-eizariya] Today's town is far larger, with more than 21,000 people.[^wikipedia-al-eizariya]"
+      ],
+      "setting": [
+        "The village lay on the far side of the Mount of Olives from Jerusalem, near Bethphage (Mark 11:1).[^wikipedia-bethany] The road from Jericho came up out of the Jordan valley and passed it on the way to the city, so for pilgrims from Galilee, Bethany was, in Brian Capper's words, “the last station on their route to Jerusalem.”[^wikipedia-bethany]",
+        "Bethphage lay about 2 km to the northwest.[^wikipedia-bethphage] Digs in the village found cisterns for storing water, as well as wine presses and storage pits.[^wikipedia-bethany]"
+      ],
+      "rulers": [
+        "Jesus' day: a village of Judea, under Roman rule. Crusader period: King Fulk and Queen Melisende bought the village about 1138, and the queen founded an abbey there.[^wikipedia-bethany] After 1187 the nuns left and the abbey fell to ruin.[^wikipedia-al-eizariya][^wikipedia-bethany]",
+        "Ottoman rule from 1517.[^wikipedia-al-eizariya] Today most of the town's land is in Area C, under Israeli control, and the rest in Area B, under Palestinian civil rule.[^wikipedia-al-eizariya]"
+      ],
+      "history": [
+        "Pottery from the Persian and Hellenistic periods has been found, and the site is believed to have been lived in from about the 500s BC.[^wikipedia-bethany] Some scholars, such as William F. Albright, identify it with Ananiah, a town of Benjamin after the exile (Nehemiah 11:32); others put Ananiah at Beit Hanina.[^wikipedia-bethany]",
+        "Christians remembered Lazarus's tomb here from at least the 300s. Eusebius named it about 330, and a pilgrim from Bordeaux about 333; Jerome wrote of a church called the Lazarium.[^wikipedia-bethany] Crusaders built an abbey. By 1384 a small mosque stood at the tomb, and in the 1500s the Ottomans built the larger al-Uzair Mosque, named for Lazarus.[^wikipedia-bethany]"
+      ],
+      "events": [
+        "Luke tells of a village where Martha welcomed Jesus and Mary “sat at the Lord's feet” (Luke 10:38-39); he does not name it, but John places the sisters in Bethany (John 11:1).",
+        "When Lazarus died, Jesus came and found that he “had already spent four days in the tomb” (John 11:17). He told Martha, “I am the resurrection and the life” (John 11:25). At the tomb “Jesus wept” (John 11:35), then called out, “Lazarus, come out!” (John 11:43). From that day the council plotted to kill him (John 11:53).",
+        "“Six days before the Passover, Jesus came to Bethany” (John 12:1). At a dinner there Martha served, and Mary anointed his feet with pure nard and wiped them with her hair (John 12:2-3). Crowds came to see Lazarus, and the chief priests planned to kill him too (John 12:9-10).",
+        "From Bethany and Bethphage Jesus sent for the colt he rode into Jerusalem (Mark 11:1-2), and he went back to Bethany at night (Matthew 21:17). At the home of Simon the Leper a woman poured perfume on his head, and he said, “She has done a beautiful deed to Me” (Mark 14:3, 6). Luke ends his Gospel here: Jesus led the disciples “as far as Bethany,” blessed them and was carried up into heaven (Luke 24:50-51)."
+      ],
+      "people": [
+        "Martha, Mary and their brother Lazarus, whom “Jesus loved” (John 11:5). Simon the Leper, who hosted the meal where Jesus was anointed (Mark 14:3; Matthew 26:6).",
+        "Many came out from Jerusalem to comfort the sisters (John 11:19), and Jesus' disciples were often here with him, among them Judas Iscariot, who objected to the cost of the perfume (John 12:4-5)."
+      ],
+      "stood": [
+        "John describes Lazarus's tomb as “a cave with a stone laid across the entrance” (John 11:38). The tomb shown today is reached by 24 steps down from the street to a small prayer room, with more steps to a lower chamber.[^wikipedia-al-eizariya]",
+        "Beside it stand the al-Uzair Mosque, the Franciscan Church of Saint Lazarus, built in 1952 to 1955, and a Greek Orthodox church of 1965.[^wikipedia-al-eizariya] Of Melisende's abbey, only the tomb and some vaulting survived.[^wikipedia-bethany]"
+      ],
+      "daily-life": [
+        "Digs here found houses, wine presses, cisterns, storage pits and rock-cut tombs, the marks of a farming village.[^wikipedia-bethany] Lazarus was laid in a cave tomb, and four days later friends were still with his sisters “to console them in the loss of their brother” (John 11:19).",
+        "The meal in John 12 shows a village home welcoming a guest: Martha served, Lazarus reclined at the table and Mary poured out about a pint of perfume worth, Judas said, three hundred denarii (John 12:2-5)."
+      ],
+      "archaeology": [
+        "From 1949 to 1953 Father Sylvester Saller dug here for the Franciscans of the Holy Land.[^wikipedia-bethany] East of the tomb he found four churches built one over another, the earliest from the 300s or 400s AD, along with houses, wine presses, cisterns and tombs.[^wikipedia-bethany] Names carved on bone boxes (ossuaries) have also been found, and work goes on at a site near the so-called House of Martha and Mary.[^wikipedia-bethany]"
+      ],
+      "visiting": [
+        "The Tomb of Lazarus is a pilgrimage site, holy to both Christians and Muslims, and stands beside the Franciscan church and the mosque.[^wikipedia-al-eizariya] The barrier now crosses the old main road from Jerusalem.[^wikipedia-al-eizariya]"
+      ]
+    },
+    "hover": {
+      "today": "al-Eizariya, West Bank",
+      "events": "Lazarus raised; Jesus anointed"
+    },
+    "eras": {
+      "jesus": "Village of Martha, Mary, Lazarus",
+      "after-the-bible": "al-Eizariya, West Bank"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "< 3.2 km",
+          "label": "from Jerusalem",
+          "source": "wikipedia-al-eizariya"
+        },
+        {
+          "value": "21,175",
+          "label": "people in al-Eizariya, 2017 census",
+          "source": "wikipedia-al-eizariya"
+        }
+      ],
+      "stood": [
+        {
+          "value": "24",
+          "label": "steps down into the Tomb of Lazarus",
+          "source": "wikipedia-al-eizariya"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1949–1953",
+          "label": "Saller's digs for the Franciscans",
+          "source": "wikipedia-bethany"
+        }
+      ]
+    },
+    "callouts": {
+      "stood": {
+        "kind": "in-dispute",
+        "text": "Is this really Lazarus's tomb? Christians have pointed to it since at least the 300s, but the Catholic Encyclopedia of 1913 called the match “merely possible,” and noted that some believe the modern village does not stand on the ancient one.[^wikipedia-bethany]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Two Bethanys appear in John. Lazarus's Bethany is near Jerusalem (John 11:18), but John the Baptist was baptizing at “Bethany beyond the Jordan” (John 1:28), a different place whose site is debated.[^wikipedia-al-maghtas]"
+      },
+      "today": {
+        "kind": "did-you-know",
+        "text": "The town's Arabic name, al-Eizariya, comes from el-'Azir, the Arabic form of Lazarus, so the village is still named after the man Jesus raised.[^wikipedia-al-eizariya]"
+      },
+      "daily-life": {
+        "kind": "in-dispute",
+        "text": "Brian Capper and others conclude that Bethany had a house for the poor and sick, reading the name as “house of affliction,” and Capper suggests the Essenes ran it. The Gospels do not say so, and the Essene link is his inference.[^wikipedia-bethany]"
+      }
+    }
+  }
 }

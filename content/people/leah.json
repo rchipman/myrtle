@@ -8,25 +8,205 @@
   "original": {
     "lang": "hebrew",
     "text": "לֵאָה",
-    "translit": "Leʾah"
+    "translit": "Leʾah",
+    "meaning": "uncertain; perhaps weary, or cow"
   },
+  "aliases": [],
   "placeholder": "woman-patriarchs",
-  "summary": "Jacob's first wife and Laban's older daughter. Genesis says God saw she was unloved. She is the mother of Judah.",
+  "summary": "Jacob's first wife and Laban's older daughter, given to Jacob in place of Rachel. Genesis says God saw she was unloved. She bore six of Jacob's sons, Judah and Levi among them.",
   "claims": [
     {
       "text": "The LORD saw that Leah was unloved and opened her womb.",
       "certainty": "scripture",
-      "refs": ["Gen 29:31"]
+      "refs": ["Gen 29:31"],
+      "section": "story"
     },
     {
       "text": "Leah's sons were Reuben, Simeon, Levi, Judah, Issachar and Zebulun.",
       "certainty": "scripture",
-      "refs": ["Gen 35:23"]
+      "refs": ["Gen 35:23"],
+      "section": "family"
+    },
+    {
+      "text": "On the wedding night Laban gave Leah to Jacob in place of Rachel, saying it was not their custom to marry off the younger daughter before the older.",
+      "certainty": "scripture",
+      "refs": ["Gen 29:23-26"],
+      "section": "story"
+    },
+    {
+      "text": "Leah gave her servant Zilpah to Jacob, and Zilpah bore Gad and Asher. Leah also bore a daughter, Dinah.",
+      "certainty": "scripture",
+      "refs": ["Gen 30:9-13", "Gen 30:21"],
+      "section": "family"
+    },
+    {
+      "text": "Leah and Rachel agreed together to leave their father with Jacob, saying Laban had sold them.",
+      "certainty": "scripture",
+      "refs": ["Gen 31:14-16"],
+      "section": "words"
+    },
+    {
+      "text": "Jacob buried Leah in the cave of Machpelah, where Abraham, Sarah, Isaac and Rebekah were buried.",
+      "certainty": "scripture",
+      "refs": ["Gen 49:29-31"],
+      "section": "end"
+    },
+    {
+      "text": "The elders of Bethlehem blessed Ruth to be like Rachel and Leah, who together built up the house of Israel.",
+      "certainty": "scripture",
+      "refs": ["Ruth 4:11"],
+      "section": "later"
+    },
+    {
+      "text": "In the Cave of the Patriarchs in Hebron, Leah's cenotaph stands beside Jacob's in the northwest of the building.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cave-of-the-patriarchs"],
+      "section": "end"
+    },
+    {
+      "text": "What were Leah's weak eyes?",
+      "certainty": "debated",
+      "refs": ["Gen 29:17"],
+      "sources": ["wikipedia-leah"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "Weak or weary",
+          "text": "Many translations read the Hebrew rakkot as weak, a plain contrast with Rachel's beauty.",
+          "sources": ["wikipedia-leah"]
+        },
+        {
+          "label": "Soft or tender",
+          "text": "Other scholars read it as delicate or soft, perhaps even a compliment, and some translations suggest light-colored eyes.",
+          "sources": ["wikipedia-leah"]
+        },
+        {
+          "label": "Worn by weeping",
+          "text": "A rabbinic story told by Rashi says Leah wept and prayed because people expected the older daughter to marry Esau, the older son.",
+          "sources": ["wikipedia-leah"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud (Megillah 13b) says Rachel told Leah the secret signs she and Jacob had agreed on for the wedding night.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-leah"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Medieval Christian writers took Leah as a figure of the active life and Rachel of the life of prayer, and Dante dreams of Leah in Purgatorio 27.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-leah"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Gen 29:16-35:26"],
-    "people": ["jacob", "rachel", "laban", "judah"]
+    "passages": [
+      "Gen 29:16-35",
+      "Gen 30:9-21",
+      "Gen 31:4-16",
+      "Gen 33:1-7",
+      "Gen 49:29-31",
+      "Ruth 4:11"
+    ],
+    "people": ["jacob", "rachel", "laban", "judah", "esau", "ruth"],
+    "places": ["haran", "hebron"],
+    "themes": ["love", "providence", "blessing"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Leah was Laban's older daughter and Jacob's first wife. On the wedding night her father gave her to Jacob in place of her sister Rachel, whom Jacob loved. Genesis says God saw that she was unloved and gave her children. She bore six of Jacob's twelve sons, Judah and Levi among them, and was buried in the family tomb at Machpelah.[^wikipedia-leah]"
+      ],
+      "when-where": [
+        "Leah grew up in Haran, in the land Genesis calls Paddan-aram, where her father Laban kept his flocks (Genesis 28:2; 29:4-5). She left with Jacob for Canaan and was buried in the cave of Machpelah, near Mamre, which Genesis says is Hebron (Genesis 23:19; 49:30-31).",
+        "Genesis gives no dates that can be checked. Older scholars placed the patriarchs early in the 2nd millennium BC. Many scholars today think the stories were written much later, while others say that does not make them untrue.[^wikipedia-jacob]"
+      ],
+      "family": [
+        "Leah was the older daughter of Laban, the brother of Jacob's mother Rebekah, so she was Jacob's cousin (Genesis 29:10, 16). On her wedding day her father gave her a servant, Zilpah (Genesis 29:24). Her younger sister Rachel became Jacob's second wife a week later (Genesis 29:27-28).",
+        "She bore six sons, Reuben, Simeon, Levi, Judah, Issachar and Zebulun, and a daughter, Dinah (Genesis 30:21; 35:23). Zilpah, whom she gave to Jacob, bore Gad and Asher, and Genesis counts them with Leah's line (Genesis 30:9-13; 46:18).",
+        "The meaning of her name is uncertain. It has been tied to a Hebrew word for being weary, and to an old Semitic word for cow, which some scholars link with fertility.[^wikipedia-leah]"
+      ],
+      "role": [
+        "Leah held no office. Her place in the Bible is as a mother of Israel. From her son Judah came Perez, and from Perez came King David (Genesis 38:29; Ruth 4:18-22). From her son Levi came the tribe set apart to serve at the tabernacle (Numbers 3:6).",
+        "In Jacob's household she was the first wife but not the favored one. When Jacob went to meet Esau, he put the servants and their children in front, “Leah and her children next, and Rachel and Joseph at the rear” (Genesis 33:2)."
+      ],
+      "story": [
+        "Jacob served Laban seven years for Rachel. At the wedding feast Laban brought Leah instead: “When morning came, there was Leah!” (Genesis 29:25). Laban said, “It is not our custom here to give the younger daughter in marriage before the older” (Genesis 29:26). A week later Jacob married Rachel too, and “he loved Rachel more than Leah” (Genesis 29:30).",
+        "“When the LORD saw that Leah was unloved, He opened her womb; but Rachel was barren” (Genesis 29:31). Leah bore Reuben, Simeon, Levi and Judah, and with each name she spoke of her hope (Genesis 29:32-35).",
+        "The sisters' rivalry grew. Rachel gave Jacob her servant Bilhah, and Leah gave him Zilpah (Genesis 30:3, 9). When Reuben found mandrakes, a plant thought to help childbearing, Rachel traded a night with Jacob for them. Leah then bore Issachar, Zebulun and Dinah (Genesis 30:14-21).[^wikipedia-mandrake]",
+        "After twenty years with Laban, Jacob called Rachel and Leah to the field and told them he meant to leave. They agreed, and the family set out for Canaan (Genesis 31:4, 14-17, 41). When Laban caught up and searched for his stolen idols, he went through Leah's tent and found nothing (Genesis 31:33).",
+        "In Canaan her daughter Dinah was taken by force by Shechem, a local prince, and her sons Simeon and Levi took revenge on his city (Genesis 34:2, 25-26). Jacob rebuked them, fearing the people of the land (Genesis 34:30)."
+      ],
+      "words": [
+        "Leah's words in Genesis are mostly the names she gave her sons. At Reuben's birth she said, “The LORD has seen my affliction. Surely my husband will love me now” (Genesis 29:32). At Judah's: “This time I will praise the LORD” (Genesis 29:35).",
+        "She could also speak sharply. When Rachel asked for the mandrakes, Leah answered, “Is it not enough that you have taken away my husband?” (Genesis 30:15). With Rachel she told Jacob that their father had treated them as outsiders: “Not only has he sold us, but he has certainly squandered what was paid for us” (Genesis 31:15)."
+      ],
+      "character": [
+        "Genesis says “Leah had weak eyes, but Rachel was shapely and beautiful” (Genesis 29:17). What the Hebrew word rakkot means is debated: weak, weary, or soft and delicate. A rabbinic story told by Rashi says she had wept and prayed, because people expected the older daughter to marry Esau, the older son.[^wikipedia-leah]",
+        "The text shows her longing to be loved. Her words over her sons move from “Surely my husband will love me now” to “This time I will praise the LORD” (Genesis 29:32, 35). Yet after Zebulun she still hoped, “This time my husband will honor me” (Genesis 30:20)."
+      ],
+      "allies-rivals": [
+        "Her rival was her sister. Rachel envied her, and at the birth of Naphtali said, “I have wrestled with my sister and won” (Genesis 30:1, 8). Still, the two stood together against their father when it was time to leave (Genesis 31:14-16). The Talmud adds that Rachel gave Leah the secret signs she and Jacob had agreed on for the wedding night.[^wikipedia-leah]",
+        "Her father Laban used her to keep Jacob working for him (Genesis 29:26-27). Jacob loved Rachel more, but at the end he buried Leah in the family tomb and asked to be buried there with her (Genesis 49:29-31)."
+      ],
+      "end": [
+        "Genesis does not tell how or when Leah died. It only says she died before Jacob and was buried in Canaan. Dying in Egypt, Jacob said of the family tomb at Machpelah, “there I buried Leah” (Genesis 49:31). Rachel, by contrast, was buried on the way to Bethlehem (Genesis 35:19).",
+        "The Cave of the Patriarchs in Hebron is honored as that tomb. Its cenotaphs for Jacob and Leah stand in the northwest of the building, inside an enclosure built by Herod the Great between 31 and 4 BC. The caves below are not generally open.[^wikipedia-cave-of-the-patriarchs]"
+      ],
+      "later": [
+        "Outside Genesis the Bible names Leah once. When Boaz married Ruth, the elders at Bethlehem's gate prayed, “May the LORD make the woman entering your home like Rachel and Leah, who together built up the house of Israel” (Ruth 4:11).",
+        "Her line runs through the rest of the Bible in the tribes of Judah and Levi, the kings of David's house and the priests. Jacob's blessing over Judah says, “The scepter will not depart from Judah” (Genesis 49:10)."
+      ],
+      "outside": [
+        "No record outside the Bible names Leah. Jewish tradition has much to say about her. Louis Ginzberg's Legends of the Jews retells a story that Rachel envied Leah's tearful prayers, by which she earned six of Jacob's twelve sons, and Hasidic writers read the sisters' rivalry as a contest to draw near to Jacob in spirit.[^wikipedia-leah]",
+        "Medieval Christian writers made the sisters a pair of symbols: Leah for the active life of work in the world, Rachel for the quiet life of prayer.[^wikipedia-leah]"
+      ],
+      "art": [
+        "Dante took up that pairing. In Purgatorio, canto 27, he dreams of Leah, who tells him her name. Dante Gabriel Rossetti painted “Dante's Vision of Rachel and Leah” in 1855.[^wikipedia-leah]",
+        "Michelangelo carved a statue of Leah for the tomb of Pope Julius II in the church of San Pietro in Vincoli in Rome.[^wikipedia-leah]"
+      ],
+      "questions": [
+        "Was Leah a willing part of her father's trick, or was she used by it?",
+        "Genesis says God saw that she was unloved. What does that say about whom God notices?",
+        "How did the less-loved wife become the mother of Israel's kings and priests?"
+      ]
+    },
+    "hover": {
+      "role": "Jacob's first wife, mother of Judah",
+      "when-where": "Haran and Canaan, no fixed date",
+      "story": "Given to Jacob in Rachel's place"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "6",
+          "label": "sons of her own, and a daughter, Dinah",
+          "source": "wikipedia-leah"
+        }
+      ],
+      "end": [
+        {
+          "value": "3",
+          "label": "couples honored in the Cave of the Patriarchs",
+          "source": "wikipedia-cave-of-the-patriarchs"
+        }
+      ]
+    },
+    "callouts": {
+      "character": {
+        "kind": "in-dispute",
+        "text": "Were Leah's eyes weak, soft or tired? The Hebrew word can be read several ways, and a rabbinic story says she had wept over being expected to marry Esau.[^wikipedia-leah]"
+      },
+      "story": {
+        "kind": "did-you-know",
+        "text": "Mandrakes, which Leah traded for a night with Jacob, were thought in the ancient world to help a woman have children.[^wikipedia-mandrake]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Leah, not Rachel, lies beside Jacob. The Cave of the Patriarchs honors three couples: Abraham and Sarah, Isaac and Rebekah, Jacob and Leah.[^wikipedia-cave-of-the-patriarchs]"
+      }
+    }
+  }
 }

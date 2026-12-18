@@ -17,23 +17,169 @@
     {
       "text": "Ornan offered David the threshing floor, oxen and wheat for free, but David insisted on paying full price.",
       "certainty": "scripture",
-      "refs": ["1Chr 21:20-25"]
+      "refs": ["1Chr 21:20-25"],
+      "section": "story"
     },
     {
       "text": "Solomon built the temple on Mount Moriah, on the threshing floor of Ornan.",
       "certainty": "scripture",
-      "refs": ["2Chr 3:1"]
+      "refs": ["2Chr 3:1"],
+      "section": "later"
     },
     {
       "text": "2 Samuel calls him Araunah. Chronicles uses the spelling Ornan.",
       "certainty": "consensus",
-      "sources": ["wikipedia-araunah"]
+      "sources": ["wikipedia-araunah"],
+      "section": "when-where"
+    },
+    {
+      "text": "Ornan was threshing wheat when he turned and saw the angel, and his four sons with him hid.",
+      "certainty": "scripture",
+      "refs": ["1Chr 21:20"],
+      "section": "family"
+    },
+    {
+      "text": "The angel of the LORD stood by Araunah's threshing floor when the LORD told him to withdraw his hand from Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["2Sam 24:16"],
+      "section": "story"
+    },
+    {
+      "text": "Araunah asked the LORD to accept David.",
+      "certainty": "scripture",
+      "refs": ["2Sam 24:23"],
+      "section": "words"
+    },
+    {
+      "text": "Samuel gives the price as fifty shekels of silver for the threshing floor and oxen; Chronicles gives six hundred shekels of gold for the site.",
+      "certainty": "scripture",
+      "refs": ["2Sam 24:24", "1Chr 21:25"],
+      "section": "story"
+    },
+    {
+      "text": "The LORD answered David with fire from heaven on the altar, and David named the place for the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["1Chr 21:26", "1Chr 22:1"],
+      "section": "end"
+    },
+    {
+      "text": "Araunah is probably not a personal name but a Hurrian title meaning the lord.",
+      "certainty": "debated",
+      "sources": ["wikipedia-araunah"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A title",
+          "text": "Some scholars read Araunah as a Hurrian word for lord, and think he may have been the city's local ruler.",
+          "sources": ["wikipedia-araunah"]
+        },
+        {
+          "label": "A name",
+          "text": "Older commentators read Araunah as a foreign personal name, spelled several ways, and doubt that he was ever a king.",
+          "sources": ["cambridge-bible-2-samuel-24"]
+        }
+      ]
+    },
+    {
+      "text": "Josephus says David spared Araunah when he took Jerusalem, because of his goodwill to the Hebrews and to the king.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-7"],
+      "section": "later"
+    },
+    {
+      "text": "Josephus says Abraham offered Isaac at that very place.",
+      "certainty": "tradition",
+      "sources": ["josephus-antiquities-7"],
+      "section": "later"
     }
   ],
   "tags": {
-    "passages": ["1Chr 21:15-28", "2Sam 24:16-25"],
-    "people": ["david"],
-    "places": ["jerusalem", "moriah"]
+    "passages": ["1Chr 21:15-28", "2Sam 24:16-25", "1Chr 22:1", "2Chr 3:1"],
+    "people": ["david", "solomon", "joab"],
+    "places": ["jerusalem", "moriah", "jerusalem-temple", "gibeon"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Ornan, called Araunah in 2 Samuel, was a Jebusite of Jerusalem who owned a threshing floor on the hill above David's city. When a plague struck Israel after David's census, the angel of the LORD stopped beside his floor. David bought the floor to build an altar, and the plague ended. Solomon later built the temple on that same spot (2 Chronicles 3:1).[^wikipedia-araunah]"
+      ],
+      "when-where": [
+        "Ornan lived in Jerusalem late in King David's reign. His threshing floor stood on the higher ground north of the old city, the hill now called the Temple Mount.[^wikipedia-temple-mount] Chronicles names the hill Mount Moriah (2 Chronicles 3:1).",
+        "2 Samuel spells his name Araunah, and Chronicles spells it Ornan. Even the Hebrew of Samuel spells it more than one way, and the Greek has Orna. The mix is probably because it was a foreign, non-Hebrew name.[^cambridge-bible-2-samuel-24][^ellicott-1-chronicles-21]"
+      ],
+      "family": [
+        "Ornan was a Jebusite, one of the people who held Jerusalem, then called Jebus, before David took it (1 Chronicles 11:4). The Bible names no parents or wife. Chronicles says only that “his four sons who were with him hid themselves” when they saw the angel (1 Chronicles 21:20)."
+      ],
+      "role": [
+        "Ornan was a farmer with land of his own. A threshing floor was a flat, hard open space where grain was beaten and tossed so the wind could carry off the chaff. He was at work on it, “threshing wheat,” when the angel appeared (1 Chronicles 21:20).",
+        "Some scholars think he was more than a farmer. Araunah may be a Hurrian title meaning “the lord,” and he may have been the city's local ruler.[^wikipedia-araunah] Others call that idea a misreading of one verse, 2 Samuel 24:23, where the King James Version says he gave “as a king.”[^cambridge-bible-2-samuel-24]"
+      ],
+      "story": [
+        "David counted his fighting men, then saw it as a sin, and a plague swept Israel (2 Samuel 24:10, 15). As the angel reached out to destroy Jerusalem, the LORD said, “Enough! Withdraw your hand now!” The angel was then “by the threshing floor of Araunah the Jebusite” (2 Samuel 24:16).",
+        "The prophet Gad told David to build an altar on that floor (2 Samuel 24:18). Chronicles adds that Ornan, threshing wheat, “turned and saw the angel” (1 Chronicles 21:20). When David came up, Ornan left the floor and bowed with his face to the ground (1 Chronicles 21:21).",
+        "Ornan offered everything for free: the floor, the oxen for the offering, the sledges for firewood and the wheat for a grain offering (1 Chronicles 21:23). David refused. “I insist on paying the full price,” he said (1 Chronicles 21:24).",
+        "The two books give different prices. Samuel says David paid “fifty shekels of silver” for the floor and the oxen (2 Samuel 24:24). Chronicles says he paid “six hundred shekels of gold for the site” (1 Chronicles 21:25). David built the altar there, and the plague stopped (2 Samuel 24:25)."
+      ],
+      "words": [
+        "Ornan's first words are a polite question: “Why has my lord the king come to his servant?” (2 Samuel 24:21). Then he offers it all: “Take it! May my lord the king do whatever seems good to him” (1 Chronicles 21:23).",
+        "He closes with a blessing on the king who has come to buy his land: “May the LORD your God accept you” (2 Samuel 24:23)."
+      ],
+      "character": [
+        "Ornan comes across as generous and quick to help. He gave up his work, bowed to the king, and offered his land, his animals and his wheat without being asked. The text gives no hint of a bargain or a grudge.",
+        "His words call the LORD “your God” (2 Samuel 24:23). The Bible does not say whether he worshipped the God of Israel himself; it shows only that he wished David's offering to be accepted."
+      ],
+      "allies-rivals": [
+        "Ornan's dealings are all with David and his men. Gad the seer sent David to him (2 Samuel 24:18), and the king came with his servants (2 Samuel 24:20). He had no quarrel with them; in the story he is a willing seller.",
+        "Josephus, writing in the first century AD, says David had spared him when he took Jerusalem, because Araunah had goodwill toward the Hebrews and a special friendship with the king himself.[^josephus-antiquities-7]"
+      ],
+      "end": [
+        "The Bible does not tell how Ornan's life ended. His story closes with the sale. On his floor the LORD “answered him with fire from heaven on the altar” (1 Chronicles 21:26), and David said, “Here shall be the house of the LORD God” (1 Chronicles 22:1)."
+      ],
+      "later": [
+        "His name lives on as a place. When Solomon built the temple, it rose “in Jerusalem on Mount Moriah,” on “the threshing floor of Ornan the Jebusite” (2 Chronicles 3:1). Moriah is also the land where Abraham was sent to offer Isaac (Genesis 22:2).",
+        "Josephus draws the link plainly: Abraham, he writes, offered Isaac “at that very place.”[^josephus-antiquities-7] Many modern scholars regard the two Moriahs as distinct places.[^wikipedia-temple-mount]"
+      ],
+      "outside": [
+        "No inscription or record outside the Bible names Ornan. His name is the clue to his world. Araunah does not look like a Hebrew name, and it may be a Hurrian title meaning “the lord,” used by several peoples of the region.[^wikipedia-araunah]",
+        "Scholars also notice an echo of Abraham. David's insistence on the full price recalls Abraham buying the cave of Machpelah for four hundred shekels of silver (Genesis 23:16). Chronicles' six hundred shekels of gold may be meant to show the site's greater worth.[^wikipedia-araunah][^wikipedia-1-chronicles-21]"
+      ],
+      "art": [
+        "Ornan shows up in paintings and Bible pictures of David's purchase. A painting from the 1600s, made by an artist close to the Dutch painter Lambert Jacobsz, shows David and Araunah at the altar. Later Bible pictures show the king buying the floor.[^wikipedia-araunah]"
+      ],
+      "questions": [
+        "Why would David refuse a gift and insist on paying?",
+        "Why do Samuel and Chronicles give such different prices?",
+        "Was Araunah a farmer, or the last Jebusite ruler of Jerusalem?"
+      ]
+    },
+    "hover": {
+      "role": "Jebusite who sold David his floor",
+      "when-where": "Jerusalem, late in David's reign",
+      "story": "Sold the floor where the temple rose"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "50 or 600",
+          "label": "shekels: silver in Samuel, gold in Chronicles",
+          "source": "wikipedia-araunah"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "in-dispute",
+        "text": "How much did David pay? Samuel says fifty shekels of silver for the floor and oxen; Chronicles, six hundred shekels of gold for the site. Some think these were two sales, the floor first and the whole site later. Others think a number was miscopied.[^cambridge-bible-2-samuel-24][^ellicott-1-chronicles-21]"
+      },
+      "role": {
+        "kind": "look-closer",
+        "text": "One old commentary notes that the Hebrew of 2 Samuel 24:23 can be read “the whole did king Araunah give unto the king.” Some scholars think he was Jerusalem's last Jebusite ruler; others think he only gave like a king.[^cambridge-bible-2-samuel-24][^wikipedia-araunah]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "Chronicles names the temple hill Mount Moriah, the name of the land where Abraham went to offer Isaac. Josephus says the two were the very same place.[^josephus-antiquities-7]"
+      }
+    }
+  }
 }

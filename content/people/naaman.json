@@ -8,7 +8,8 @@
   "original": {
     "lang": "hebrew",
     "text": "נַעֲמָן",
-    "translit": "Naʿaman"
+    "translit": "Naʿaman",
+    "meaning": "pleasantness"
   },
   "aliases": [],
   "placeholder": "commander",
@@ -17,33 +18,182 @@
     {
       "text": "Naaman, commander of the army of the king of Aram, was highly regarded and a mighty man of valor, but he had leprosy.",
       "certainty": "scripture",
-      "refs": ["2Kgs 5:1"]
+      "refs": ["2Kgs 5:1"],
+      "section": "role"
     },
     {
       "text": "Elisha told him to wash seven times in the Jordan. Naaman was angry at first, but his servants persuaded him, and his flesh was restored.",
       "certainty": "scripture",
-      "refs": ["2Kgs 5:10-14"]
+      "refs": ["2Kgs 5:10-14"],
+      "section": "story"
     },
     {
       "text": "Naaman returned and declared there was no God in all the earth except in Israel.",
       "certainty": "scripture",
-      "refs": ["2Kgs 5:15"]
+      "refs": ["2Kgs 5:15"],
+      "section": "words"
     },
     {
       "text": "Jesus named Naaman the Syrian as the only leper cleansed in Elisha's time.",
       "certainty": "scripture",
-      "refs": ["Luke 4:27"]
+      "refs": ["Luke 4:27"],
+      "section": "later"
     },
     {
       "text": "The Hebrew word for his disease is tzaraath, a skin disease often translated as leprosy.",
       "certainty": "consensus",
-      "sources": ["wikipedia-naaman"]
+      "sources": ["wikipedia-naaman", "wikipedia-tzaraath"],
+      "section": "character"
+    },
+    {
+      "text": "A young girl taken captive from Israel served Naaman's wife and told her of the prophet in Samaria.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 5:2-3"],
+      "section": "family"
+    },
+    {
+      "text": "Naaman asked for as much soil as a pair of mules could carry, and for pardon when he bowed beside his master in the temple of Rimmon.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 5:17-18"],
+      "section": "words"
+    },
+    {
+      "text": "Elisha refused Naaman's gift, but his servant Gehazi ran after Naaman, took silver and clothing by a lie, and was struck with Naaman's leprosy.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 5:16", "2Kgs 5:20-27"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Rabbinic tradition names Naaman as the archer who mortally wounded Ahab, a reading Josephus seems to follow.",
+      "certainty": "tradition",
+      "refs": ["1Kgs 22:34"],
+      "sources": ["wikipedia-naaman"],
+      "section": "outside"
+    },
+    {
+      "text": "The Talmud treats Naaman as a resident foreigner who kept some of the commandments, not a full convert.",
+      "certainty": "tradition",
+      "sources": ["talmud-gittin-57b", "wikipedia-naaman"],
+      "section": "outside"
+    },
+    {
+      "text": "Ambrose of Milan taught that Naaman's washing pictures baptism, where grace, not water, cleanses.",
+      "certainty": "tradition",
+      "sources": ["ambrose-on-the-mysteries"],
+      "section": "later"
+    },
+    {
+      "text": "Which kings did Naaman serve and visit?",
+      "certainty": "debated",
+      "refs": ["2Kgs 5:1", "2Kgs 5:5-7"],
+      "sources": ["wikipedia-naaman"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "Joram and Hadadezer",
+          "text": "The general view takes the king of Israel as Joram son of Ahab. Rabbinic tradition makes Naaman's master Hadadezer of Damascus, and George Rawlinson linked the victory of 2 Kings 5:1 to the battle of Qarqar against Assyria.",
+          "sources": ["wikipedia-naaman"]
+        },
+        {
+          "label": "A later king",
+          "text": "Heinrich Ewald proposed Jehoahaz as the king Naaman visited, and Daniel Schenkel proposed Jehu.",
+          "sources": ["wikipedia-naaman"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["2Kgs 5:1-19", "Luke 4:27"],
-    "people": ["elisha"],
-    "places": ["jordan-river"]
+    "passages": ["2Kgs 5:1-19", "2Kgs 5:20-27", "Luke 4:27"],
+    "people": ["elisha", "gehazi"],
+    "places": ["jordan-river", "damascus", "samaria"],
+    "themes": ["grace", "faith", "nations"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Naaman was the top general of Aram, Israel's neighbor and enemy to the north, and he had a skin disease. A captive Israelite girl sent him to the prophet Elisha, who told him to wash seven times in the Jordan. He went away angry, then did it and was healed. He went home vowing to worship only Israel's God, and Jesus later named him in his first sermon at Nazareth.[^wikipedia-naaman]"
+      ],
+      "when-where": [
+        "Naaman lived in the 800s BC, in the days of the prophet Elisha.[^wikipedia-elisha] His home was Aram, the Aramean kingdom ruled from Damascus, in what is now Syria. His journey took him to Samaria, the capital of Israel, then to Elisha's house and down to the Jordan River (2 Kings 5:3-14).[^wikipedia-aram-damascus]",
+        "Chapter 5 names neither king. Most take the king of Israel to be Joram son of Ahab. Later chapters call the king of Aram in Elisha's day Ben-hadad (2 Kings 6:24; 8:7), and rabbinic tradition names Naaman's master as Hadadezer, who may be the same man.[^wikipedia-naaman][^wikipedia-hadadezer]"
+      ],
+      "family": [
+        "The Bible names no parents, wife or children for Naaman. His household included a wife, a young girl the Arameans had taken from Israel on a raid, and servants who called him “My father” (2 Kings 5:2-3, 13).",
+        "His name is said to mean pleasantness.[^wikipedia-naaman] The same name belongs to a man of Benjamin's line in Genesis 46:21 and Numbers 26:40, a different person."
+      ],
+      "role": [
+        "Naaman was “the commander of the army of the king of Aram.” He was “a great man in his master's sight and highly regarded, for through him the LORD had given victory to Aram” (2 Kings 5:1). The verse credits Israel's God with an enemy general's wins.",
+        "He also stood close to his king. His master leaned on his arm when he went to worship in the temple of Rimmon (2 Kings 5:18)."
+      ],
+      "story": [
+        "The captive girl told her mistress, “If only my master would go to the prophet who is in Samaria, he would cure him of his leprosy” (2 Kings 5:3). The king of Aram sent Naaman to the king of Israel with a letter and a great gift: ten talents of silver, six thousand shekels of gold and ten sets of clothing (2 Kings 5:5-6).",
+        "The king of Israel tore his clothes, fearing a trap: “Am I God, killing and giving life?” (2 Kings 5:7). Elisha sent word to let the man come to him. When Naaman arrived with his horses and chariots, Elisha did not come out. He sent a messenger: wash seven times in the Jordan (2 Kings 5:8-10).",
+        "Naaman left in a rage. He had expected the prophet to call on his God and wave a hand over him, and he thought Damascus had better rivers (2 Kings 5:11-12). His servants talked him round, and he dipped seven times, and “his flesh was restored and became like that of a little child, and he was clean” (2 Kings 5:13-14).",
+        "He went back to Elisha and confessed Israel's God. Elisha would take no gift. Naaman asked for two mule loads of soil and for pardon when he had to bow beside his king, and Elisha said, “Go in peace” (2 Kings 5:15-19).",
+        "Elisha's servant Gehazi ran after him and asked for silver and clothing in his master's name. Naaman gave him double. When Gehazi lied about it, Elisha said Naaman's leprosy would cling to him, and he left “as white as snow” (2 Kings 5:20-27)."
+      ],
+      "words": [
+        "His confession is the heart of the story: “Now I know for sure that there is no God in all the earth except in Israel” (2 Kings 5:15).",
+        "His next words show what that cost him. He asked for soil, “For your servant will never again make a burnt offering or a sacrifice to any other god but the LORD.” Yet when his master bowed in the temple of Rimmon, he would have to bow too, and he asked, “may the LORD forgive your servant in this matter” (2 Kings 5:17-18)."
+      ],
+      "character": [
+        "Naaman was brave and honored, and proud. He wanted a cure that matched his rank, and he was angry that a prophet would not even come to the door (2 Kings 5:9-12). Rabbinic writers called him vain and haughty and said that was why he was struck.[^wikipedia-naaman]",
+        "He could be persuaded, though, even by servants and a slave girl, and once healed he was generous and humble, calling himself “your servant” (2 Kings 5:13-17). His disease, tzaraath in Hebrew, covered many skin conditions and was not the disease now called leprosy.[^wikipedia-tzaraath]"
+      ],
+      "allies-rivals": [
+        "Naaman's unlikely helpers were the girl from Israel and his own servants. Elisha treated him as a seeker, not an enemy, and sent him home in peace (2 Kings 5:3, 13, 19).",
+        "The king of Israel saw him as a threat: “Surely you can see that he is seeking a quarrel with me!” (2 Kings 5:7). Gehazi saw him as a chance for gain: “I will run after him and get something from him” (2 Kings 5:20)."
+      ],
+      "end": [
+        "In 2 Kings the last we see of Naaman is Elisha's “Go in peace” and his kind meeting with Gehazi on the road (2 Kings 5:19-23). He drops out of the story after that, and how and when he died is not told.",
+        "His earth from Israel and his bow in Rimmon's temple leave his later life open. The text does not say how he kept faith back in Damascus."
+      ],
+      "later": [
+        "In his first sermon at Nazareth Jesus said there were many lepers in Israel in Elisha's time, “Yet not one of them was cleansed,” only “Naaman the Syrian” (Luke 4:27). The crowd was enraged (Luke 4:28).",
+        "Christians soon read his washing as a picture of baptism. The Greek Old Testament uses baptizein for his dipping.[^wikipedia-naaman] Ambrose of Milan, in the late 300s AD, taught new believers that it is grace, not the water, that cleanses.[^ambrose-on-the-mysteries]"
+      ],
+      "outside": [
+        "No record outside the Bible names Naaman. Rabbinic tradition makes him the archer whose arrow, shot “without taking special aim,” killed Ahab (1 Kings 22:34), and Josephus seems to follow it.[^wikipedia-naaman]",
+        "The rabbis did not agree on his faith. The Talmud counts him a resident foreigner who kept only some commandments (Gittin 57b), while the Mekhilta of Rabbi Ishmael ranks his conversion above Jethro's.[^talmud-gittin-57b][^wikipedia-naaman]"
+      ],
+      "art": [
+        "Pieter de Grebber, a Dutch painter, painted Elisha refusing Naaman's gifts.[^wikipedia-naaman]",
+        "Michael Costa, an Italian-born conductor in England, wrote an oratorio, “Naaman,” for Birmingham in 1864.[^wikipedia-michael-costa]"
+      ],
+      "questions": [
+        "Why did Elisha send a messenger instead of coming out himself?",
+        "Was Naaman wrong to ask pardon for bowing in the temple of Rimmon, and why did Elisha say “Go in peace”?",
+        "Why did Jesus' mention of Naaman make the crowd at Nazareth so angry?"
+      ]
+    },
+    "hover": {
+      "role": "Army commander of Aram",
+      "when-where": "Damascus and Israel, 800s BC",
+      "story": "Washed seven times in the Jordan"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "7",
+          "label": "times he dipped in the Jordan",
+          "source": "wikipedia-naaman"
+        }
+      ]
+    },
+    "callouts": {
+      "words": {
+        "kind": "look-closer",
+        "text": "Why carry dirt home? Naaman asked for two mule loads of Israel's soil so he could worship Israel's God on it in Damascus, and never again offer to any other god.[^wikipedia-naaman]"
+      },
+      "character": {
+        "kind": "did-you-know",
+        "text": "The Hebrew word behind leprosy, tzaraath, covered many skin conditions. It was not the disease now called leprosy.[^wikipedia-tzaraath]"
+      },
+      "later": {
+        "kind": "did-you-know",
+        "text": "The Greek Old Testament uses baptizein, the word behind baptize, for Naaman's dipping in the Jordan.[^wikipedia-naaman]"
+      }
+    }
+  }
 }

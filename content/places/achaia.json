@@ -11,28 +11,80 @@
     "translit": "Achaia"
   },
   "placeholder": "place-greco-roman-large",
-  "summary": "The Roman province of southern Greece. Its capital was Corinth, where its governor, the proconsul, held court.",
+  "summary": "The Roman province of southern Greece, with its capital at Corinth. Paul preached in its cities of Athens and Corinth, and its governor Gallio heard the case against him.",
   "claims": [
     {
       "text": "Gallio was proconsul of Achaia when the Jews of Corinth brought Paul before him.",
       "certainty": "scripture",
-      "refs": ["Acts 18:12"]
+      "refs": ["Acts 18:12"],
+      "section": "events"
     },
     {
       "text": "Paul calls the household of Stephanas the first converts in Achaia.",
       "certainty": "scripture",
-      "refs": ["1Cor 16:15"]
+      "refs": ["1Cor 16:15"],
+      "section": "peoples"
     },
     {
       "text": "After Julius Caesar refounded Corinth as a Roman colony in 44 BC, it became the capital of the province of Achaea.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ancient-corinth"]
+      "sources": ["wikipedia-ancient-corinth"],
+      "section": "rulers"
+    },
+    {
+      "text": "Apollos crossed over to Achaia with a letter of welcome from the believers in Ephesus.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:27"],
+      "section": "events"
+    },
+    {
+      "text": "Macedonia and Achaia gave to a collection for the poor among the believers in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["Rom 15:26", "2Cor 9:2"],
+      "section": "reputation"
+    },
+    {
+      "text": "Rome took Greece in 146 BC and at first ruled it as part of Macedonia; Augustus made Achaia a province of its own in 27 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-achaea-roman-province"],
+      "section": "rulers"
+    },
+    {
+      "text": "Tiberius put Achaia under imperial control in AD 15, and Claudius gave it back to the Senate in AD 44, so in Paul's day it was ruled by a proconsul.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-achaea-roman-province"],
+      "section": "rulers"
     }
   ],
   "tags": {
-    "passages": ["Acts 18:12", "1Cor 16:15"],
-    "people": ["paul", "gallio", "stephanas"],
-    "places": ["corinth"]
+    "passages": [
+      "Acts 17:15-34",
+      "Acts 18:1-18",
+      "Acts 18:27-28",
+      "Acts 19:21",
+      "Acts 20:2-3",
+      "Rom 15:26",
+      "Rom 16:1",
+      "1Cor 16:15",
+      "2Cor 1:1",
+      "2Cor 9:2",
+      "2Cor 11:10",
+      "1Thess 1:7-8"
+    ],
+    "people": [
+      "paul",
+      "gallio",
+      "stephanas",
+      "apollos",
+      "aquila",
+      "priscilla",
+      "crispus",
+      "sosthenes",
+      "phoebe",
+      "silas",
+      "timothy"
+    ],
+    "places": ["corinth", "athens", "cenchreae", "macedonia"]
   },
   "location": {
     "lat": 38.72,
@@ -40,5 +92,104 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "aliases": [],
+  "sheet": {
+    "type": "land",
+    "sections": {
+      "short": [
+        "Achaia was the Roman province of southern Greece, with its capital at Corinth.[^wikipedia-achaea-roman-province] Paul spent much of his second journey there, speaking in Athens and then staying a year and a half in Corinth, where the governor of Achaia, Gallio, threw out the case against him (Acts 18:12-16). Paul's letters greet “all the saints throughout Achaia” (2 Corinthians 1:1), and its churches gave to his collection for Jerusalem."
+      ],
+      "today": [
+        "The province covered most of what is now southern and central Greece: the whole Peloponnese, Attica around Athens, Boeotia, the island of Euboea and the Cyclades in the Aegean.[^wikipedia-achaea-roman-province] Its capital, Corinth, lies about 80 km west of Athens.[^wikipedia-ancient-corinth]",
+        "The name lives on in a smaller area. Achaea is now a regional unit in the northwest Peloponnese, with Patras, the third largest city in Greece, as its capital. It covers 3,272 km² and had 305,979 people in 2021.[^wikipedia-achaea]"
+      ],
+      "landscape": [
+        "Most of Achaia was mountain and sea. The Peloponnese, its largest part, covers about 21,550 km² and is joined to the mainland only by the narrow Isthmus of Corinth.[^wikipedia-peloponnese] Its highest peak, Taygetus in the south, reaches 2,407 m.[^wikipedia-peloponnese]",
+        "Most of the land has hot, dry summers, with more rain on the west coast and less in the east.[^wikipedia-peloponnese] A ship crossing from east to west had to sail around the peninsula, or be hauled over the isthmus at Corinth on a stone track; the canal there opened only in 1893.[^wikipedia-ancient-corinth][^wikipedia-corinth-canal]"
+      ],
+      "borders": [
+        "To the north Achaia met Epirus and Macedonia, the province of northern Greece.[^wikipedia-achaea-roman-province] On every other side it was bounded by the sea, and many of its people lived on islands or on the coast.",
+        "Paul often names the two Greek provinces together, as when he planned to go to Jerusalem “passing through Macedonia and Achaia” (Acts 19:21). Across the Aegean to the east lay the province of Asia, with Ephesus, from where Apollos “resolved to cross over to Achaia” (Acts 18:27)."
+      ],
+      "peoples": [
+        "Most people in Achaia were Greeks, and Greek was the common language of the eastern empire.[^wikipedia-achaea-roman-province] Corinth was different: Caesar had refounded it as a Roman colony, and many of its settlers were freed slaves from Italy.[^wikipedia-ancient-corinth]",
+        "There were Jews here too. Paul spoke in synagogues at Athens and Corinth (Acts 17:17; 18:4), and in Corinth he met Aquila and Priscilla, Jews lately come from Italy “because Claudius had ordered all the Jews to leave Rome” (Acts 18:2). In Athens he also met Epicurean and Stoic philosophers (Acts 17:18). Stephanas and his household were, Paul says, “the first converts in Achaia” (1 Corinthians 16:15)."
+      ],
+      "rulers": [
+        "Before Rome, southern Greece was a patchwork of city-states and leagues. One of them, the Achaean League, was founded about 280 BC by cities of Achaea in the northern Peloponnese.[^wikipedia-achaea] In 146 BC the Roman general Mummius beat the league and destroyed Corinth, and Rome ruled Greece as part of Macedonia.[^wikipedia-achaea-roman-province]",
+        "In 27 BC Augustus made Achaia a province of its own, with Corinth as its capital.[^wikipedia-achaea-roman-province] It was a senatorial province, with no legions, ruled by a proconsul. Tiberius took it under the emperor in AD 15, and Claudius gave it back to the Senate in AD 44.[^wikipedia-achaea-roman-province] That is why Luke calls Gallio “proconsul of Achaia” (Acts 18:12). Athens and Delphi were free cities, outside the governor's rule.[^wikipedia-achaea-roman-province]",
+        "After Paul's day, Nero proclaimed the Greeks free while touring Greece, about AD 67, but Vespasian took the gift back.[^wikipedia-achaea-roman-province] Later emperors folded the province into larger regions, and in the 600s Slav invasions broke up the old order.[^wikipedia-achaea-roman-province]"
+      ],
+      "towns": [
+        "Corinth, the capital, was a rich Roman colony on the isthmus, where Paul founded a church and stayed a year and a half (Acts 18:11).[^wikipedia-ancient-corinth] Cenchrea was its eastern port, home to a church served by Phoebe (Romans 16:1).",
+        "Athens, the old center of Greek learning, was a free city in Paul's day.[^wikipedia-achaea-roman-province] Paul found it “full of idols” and spoke before the council of the Areopagus (Acts 17:16, 22). Delphi was a free city too, and an inscription found there names Gallio as proconsul.[^wikipedia-achaea-roman-province][^wikipedia-gallio]"
+      ],
+      "events": [
+        "Escorted out of Macedonia, Paul came to Athens and waited for Silas and Timothy (Acts 17:15-16). He spoke at the Areopagus about an altar inscribed “TO AN UNKNOWN GOD,” and a few believed, among them Dionysius the Areopagite and a woman named Damaris (Acts 17:23, 34). Even so, Paul later calls the household of Stephanas “the first converts in Achaia” (1 Corinthians 16:15), and the text does not say how the two fit.",
+        "From Athens Paul went to Corinth (Acts 18:1). When the Jews brought him before Gallio, the proconsul refused to judge “a dispute about words and names and your own law” (Acts 18:15). After a long stay Paul sailed from Cenchrea for Syria (Acts 18:18).",
+        "Apollos came next and “was a great help to those who by grace had believed” (Acts 18:27). On his third journey Paul came back to Greece and stayed three months, then turned back through Macedonia to escape a plot (Acts 20:2-3)."
+      ],
+      "reputation": [
+        "Paul was proud of Achaia's giving. He told the Corinthians he had been boasting to the Macedonians “that since last year you in Achaia were prepared to give” (2 Corinthians 9:2). Both provinces “were pleased to make a contribution for the poor” among the believers in Jerusalem (Romans 15:26).",
+        "He also refused to take their money for himself, and vowed his boasting “will not be silenced in the regions of Achaia” (2 Corinthians 11:10). The faith of the Thessalonians became “an example to all the believers in Macedonia and Achaia” (1 Thessalonians 1:7)."
+      ],
+      "living": [
+        "Achaia mined copper, lead and silver, though less than other Roman lands, and its marble was prized.[^wikipedia-achaea-roman-province] It sold olives and olive oil, and made furniture, pottery, cosmetics and linen. Greek doctors and teachers were in demand in Rome.[^wikipedia-achaea-roman-province]",
+        "Corinth lived on trade and harbor fees, and the Isthmian Games, held near the city every two years, drew crowds.[^wikipedia-ancient-corinth] Paul himself earned his keep there as a tentmaker (Acts 18:3)."
+      ]
+    },
+    "hover": {
+      "today": "Southern and central Greece",
+      "events": "Paul at Athens and Corinth"
+    },
+    "eras": {
+      "jesus": "Roman province; capital Corinth",
+      "early-church": "Paul at Athens and Corinth",
+      "after-the-bible": "Southern and central Greece"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "3,272 km²",
+          "label": "Achaea regional unit today",
+          "source": "wikipedia-achaea"
+        }
+      ],
+      "landscape": [
+        {
+          "value": "21,550 km²",
+          "label": "the Peloponnese",
+          "source": "wikipedia-peloponnese"
+        },
+        {
+          "value": "2,407 m",
+          "label": "Mount Taygetus",
+          "source": "wikipedia-peloponnese"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "146 BC",
+          "label": "Rome takes Greece; Corinth destroyed",
+          "source": "wikipedia-achaea-roman-province"
+        },
+        {
+          "value": "27 BC",
+          "label": "Achaia a province of its own",
+          "source": "wikipedia-achaea-roman-province"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "did-you-know",
+        "text": "Luke's title for Gallio is exact. Achaia was ruled by the emperor's men from AD 15 to 44, and only after Claudius handed it back to the Senate did it again have a proconsul, as Gallio was when Paul stood before him.[^wikipedia-achaea-roman-province][^wikipedia-gallio]"
+      },
+      "today": {
+        "kind": "look-closer",
+        "text": "Do not mix up the two Achaeas. The Roman province took in nearly all of southern Greece. The modern regional unit of Achaea, around Patras, is only a small part of the northern Peloponnese.[^wikipedia-achaea-roman-province][^wikipedia-achaea]"
+      }
+    }
+  }
 }

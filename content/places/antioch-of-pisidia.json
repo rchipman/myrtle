@@ -12,22 +12,109 @@
   },
   "aliases": ["Pisidian Antioch"],
   "placeholder": "place-greco-roman-medium",
-  "summary": "A Roman colony in the hills of central Turkey, not the same as Antioch in Syria. Paul's first long sermon in Acts was given in its synagogue.",
+  "summary": "A Roman colony in the hills of central Turkey, not the same as Antioch in Syria. In its synagogue Paul gave his first long sermon in Acts, and then he turned to the Gentiles.",
   "claims": [
     {
       "text": "In the synagogue at Pisidian Antioch Paul told Israel's story from Egypt to David and Jesus.",
       "certainty": "scripture",
-      "refs": ["Acts 13:14-41"]
+      "refs": ["Acts 13:14-41"],
+      "section": "events"
     },
     {
       "text": "There Paul and Barnabas said they were turning to the Gentiles.",
       "certainty": "scripture",
-      "refs": ["Acts 13:46-48"]
+      "refs": ["Acts 13:46-48"],
+      "section": "events"
+    },
+    {
+      "text": "Leading women and men of the city were stirred up against Paul and Barnabas, who were driven out and went on to Iconium.",
+      "certainty": "scripture",
+      "refs": ["Acts 13:50-51"],
+      "section": "events"
+    },
+    {
+      "text": "Jews from Antioch and Iconium followed Paul to Lystra, where he was stoned; afterward he and Barnabas came back through Antioch and appointed elders.",
+      "certainty": "scripture",
+      "refs": ["Acts 14:19-23"],
+      "section": "events"
+    },
+    {
+      "text": "The ruins lie about 1 km northeast of Yalvaç, in Isparta Province, Turkey.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-antioch-of-pisidia"],
+      "section": "today"
+    },
+    {
+      "text": "Augustus made Antioch a Roman colony, Colonia Caesarea, in the province of Galatia, set up in 25 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-antioch-of-pisidia", "madain-antioch-of-pisidia"],
+      "section": "rulers"
+    },
+    {
+      "text": "A Latin copy of the Res Gestae, Augustus' own account of his deeds, was found in front of the city's temple of Augustus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-antioch-of-pisidia"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Whether a synagogue lies beneath the great basilica, the Church of St Paul, is unsettled.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-antioch-of-pisidia",
+        "madain-antioch-of-pisidia",
+        "dailysabah-st-paul-church-pisidia-2018"
+      ],
+      "section": "stood",
+      "positions": [
+        {
+          "label": "A synagogue below",
+          "text": "Mehmet Taşlıalan, who led digs here, and later the dig head Mehmet Özhanlı have said that remains under or beside the church belong to a synagogue, perhaps the one where Paul preached.",
+          "sources": [
+            "wikipedia-antioch-of-pisidia",
+            "dailysabah-st-paul-church-pisidia-2018"
+          ]
+        },
+        {
+          "label": "Not shown",
+          "text": "Other accounts treat this only as a belief: a first-century building lies there that may have been a synagogue, but they stop short of naming it Paul's.",
+          "sources": [
+            "wikipedia-antioch-of-pisidia",
+            "madain-antioch-of-pisidia"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Whether Paul's letter to the Galatians was written to the churches of southern Galatia, Antioch among them, or to the north is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-epistle-to-the-galatians"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "South Galatia",
+          "text": "The letter went to the churches Paul founded on his first journey through southern Galatia, which would include Antioch, Iconium, Lystra and Derbe.",
+          "sources": ["wikipedia-epistle-to-the-galatians"]
+        },
+        {
+          "label": "North Galatia",
+          "text": "The letter went to the old Galatian heartland around Ancyra, Pessinus and Gordium, which Helmut Koester and others favor.",
+          "sources": ["wikipedia-epistle-to-the-galatians"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Acts 13:14-41", "Acts 13:46-48"],
-    "people": ["paul", "barnabas"]
+    "passages": ["Acts 13:13-52", "Acts 14:19-23", "2Tim 3:10-11"],
+    "people": ["paul", "barnabas", "john-mark"],
+    "places": [
+      "perga",
+      "iconium",
+      "lystra",
+      "derbe",
+      "galatia",
+      "paphos",
+      "antioch"
+    ]
   },
   "location": {
     "lat": 38.306111,
@@ -35,5 +122,112 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Pisidian Antioch was a Roman colony high in the hills of central Turkey, about 1 km from the modern town of Yalvaç.[^wikipedia-antioch-of-pisidia] It is not the Antioch in Syria that sent Paul out. On his first journey Paul spoke in its synagogue, telling Israel's story from Egypt to Jesus (Acts 13:16-41). When some opposed him, he and Barnabas said, “we now turn to the Gentiles” (Acts 13:46), and the word spread through the region."
+      ],
+      "today": [
+        "The ruins lie about 1 km northeast of Yalvaç, in Isparta Province, in Turkey's Lakes Region.[^wikipedia-antioch-of-pisidia] Yalvaç is about 105 km from the city of Isparta and about 180 km from Konya, the Iconium of Acts.[^wikipedia-antioch-of-pisidia]"
+      ],
+      "size": [
+        "No count of its ancient people survives. The city's farmland and villages covered about 1,400 km², and the center of Yalvaç today has about 35,000 people.[^wikipedia-antioch-of-pisidia] Acts says that on Paul's second Sabbath “nearly the whole city” came out to hear him (Acts 13:44)."
+      ],
+      "setting": [
+        "The city sat on a hill, with its highest point at 1,236 m, and its acropolis rose about 60 m above the plain.[^wikipedia-antioch-of-pisidia] Water came by aqueduct from springs about 11 km away in the Sultan Mountains to a fountain house that, by one estimate, gave out 3,000 cubic meters a day.[^wikipedia-antioch-of-pisidia][^madain-antioch-of-pisidia]",
+        "A Roman road, the Via Sebaste, finished about 6 BC, linked Antioch with Perga on the south coast, and Paul may have walked it from Perga (Acts 13:14).[^wikipedia-via-sebaste]"
+      ],
+      "rulers": [
+        "Seleucid kings: by tradition the city was founded in the 200s BC, most likely by Antiochus I, with settlers from Magnesia on the Maeander.[^wikipedia-antioch-of-pisidia] Rome: part of the province of Galatia from 25 BC, and made a colony by Augustus, Colonia Caesarea, with the rights of a city in Italy.[^wikipedia-antioch-of-pisidia][^madain-antioch-of-pisidia]",
+        "Later it was the chief city of the province of Pisidia and the seat of a metropolitan bishop. After the city's decline, Seljuk Turks settled in the valley below, the town that became Yalvaç.[^wikipedia-antioch-of-pisidia]"
+      ],
+      "history": [
+        "The Seleucids probably planted the city as a military base against the Galatians.[^wikipedia-antioch-of-pisidia] Under Augustus it became the leading colony of Pisidia, and a temple to the emperor crowned its highest point.[^madain-antioch-of-pisidia][^wikipedia-antioch-of-pisidia]",
+        "In the 500s AD the city lost its importance and declined. Arab raids followed, and after an Umayyad attack in 713 it never recovered.[^wikipedia-antioch-of-pisidia] The Turkish name Yalvaç is often said to mean “prophet,” perhaps remembering Paul.[^wikipedia-antioch-of-pisidia]"
+      ],
+      "events": [
+        "Sailing from Paphos, Paul and his companions came to Perga, where John Mark left them, and then went inland to Pisidian Antioch (Acts 13:13-14). On the Sabbath the synagogue leaders invited them to speak, and Paul stood up: “Men of Israel and you Gentiles who fear God, listen to me!” (Acts 13:16).",
+        "He traced God's work from Egypt to David to Jesus, raised from the dead, and said, “through Jesus the forgiveness of sins is proclaimed to you” (Acts 13:38). On the next Sabbath “nearly the whole city gathered to hear the word of the Lord” (Acts 13:44).",
+        "When some opposed them, Paul and Barnabas answered, “we now turn to the Gentiles” (Acts 13:46). The Gentiles rejoiced, but the leading women and men of the city drove the two out, and they “shook the dust off their feet” and went on to Iconium (Acts 13:50-51).",
+        "Jews from Antioch later followed Paul to Lystra, where he was stoned (Acts 14:19). Even so, he and Barnabas came back through Antioch, “strengthening the souls of the disciples,” and appointed elders in each church (Acts 14:21-23). Years later Paul still remembered “the sufferings that came upon me in Antioch, Iconium, and Lystra” (2 Timothy 3:11)."
+      ],
+      "people": [
+        "No one in the Bible is named as coming from here. Acts speaks of “devout converts to Judaism” who followed Paul and Barnabas, and of “religious women of prominence and the leading men of the city” who turned against them (Acts 13:43, 50).",
+        "Outside the Bible, a family of Roman senators named Lucius Sergius Paullus is linked with Antioch, and the proconsul Sergius Paulus whom Paul met on Cyprus may have been the first of them.[^wikipedia-sergius-paulus]"
+      ],
+      "stood": [
+        "On the highest point of the city stood a temple to Augustus, on a podium about 26 by 15 m.[^madain-antioch-of-pisidia] It was begun while Augustus lived and finished after his death.[^wikipedia-antioch-of-pisidia] A grand gateway, the Propylon, honored his sea victory at Actium.[^wikipedia-antioch-of-pisidia]",
+        "There was also a theater, enlarged in about AD 311 to 313 over a street that ran through a tunnel 55 m long, and an aqueduct and fountain house.[^wikipedia-antioch-of-pisidia] A great basilica, about 70 by 27 m, is known as the Church of St Paul; a mosaic in it names Bishop Optimus, who sat at a church council in 381.[^dailysabah-st-paul-church-pisidia-2018][^wikipedia-antioch-of-pisidia]",
+        "On a hill to the southeast lay a sanctuary of the moon god Men Askaenos, with inscriptions from about the 300s BC to the 300s AD.[^wikipedia-antioch-of-pisidia]"
+      ],
+      "daily-life": [
+        "As a Roman colony, Antioch kept its public records in Latin: its copy of Augustus' own account of his deeds was carved in Latin, not Greek.[^wikipedia-antioch-of-pisidia] The worship of the emperor stood at the city's heart, beside the older worship of the god Men on a hill nearby.[^wikipedia-antioch-of-pisidia]",
+        "There was a Jewish community with a synagogue, where the Law and the Prophets were read each Sabbath, and Gentiles “who fear God” came to listen (Acts 13:15-16)."
+      ],
+      "archaeology": [
+        "Francis Arundell identified the site in the early 1800s, and William Ramsay worked here from the 1880s; his team dug the temple of Augustus in 1913.[^wikipedia-antioch-of-pisidia] In 1924 a University of Michigan team uncovered the great basilica, the Propylon and the west gate, until a quarrel between Ramsay and the team's director ended the work.[^wikipedia-antioch-of-pisidia]",
+        "Stephen Mitchell and Marc Waelkens surveyed the city in 1982 and 1983. Mehmet Taşlıalan, director of the Yalvaç Museum, led later digs, and work under Mehmet Özhanlı has gone on at the basilica and the temple of Men.[^wikipedia-antioch-of-pisidia][^dailysabah-st-paul-church-pisidia-2018]"
+      ],
+      "visiting": [
+        "Visitors walk among the ruins of the temple of Augustus, the theater, the streets and the Church of St Paul.[^wikipedia-antioch-of-pisidia] The dig head reported that of about 20,000 pilgrims to the site in 2018, some 15,000 visited the church.[^dailysabah-st-paul-church-pisidia-2018] The Yalvaç Museum in town, built in 1963 to 1966, shows finds from the city in its halls and garden.[^wikipedia-antioch-of-pisidia]"
+      ]
+    },
+    "hover": {
+      "today": "Ruins by Yalvaç, Turkey",
+      "events": "Paul's synagogue sermon"
+    },
+    "eras": {
+      "jesus": "Roman colony in Galatia",
+      "early-church": "Paul's sermon; turned to Gentiles",
+      "after-the-bible": "Ruins by Yalvaç, Turkey"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "1,236 m",
+          "label": "highest point of the city's hill",
+          "source": "wikipedia-antioch-of-pisidia"
+        },
+        {
+          "value": "~11 km",
+          "label": "aqueduct from the Sultan Mountains",
+          "source": "wikipedia-antioch-of-pisidia"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "25 BC",
+          "label": "province of Galatia set up",
+          "source": "wikipedia-antioch-of-pisidia"
+        }
+      ],
+      "stood": [
+        {
+          "value": "70 × 27 m",
+          "label": "the Church of St Paul",
+          "source": "dailysabah-st-paul-church-pisidia-2018"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Paul's letter to the Galatians may have been written to this church. Some think it went to the cities of his first journey in southern Galatia, Antioch among them; others, Helmut Koester among them, think it went to the north, around Ancyra.[^wikipedia-epistle-to-the-galatians]"
+      },
+      "stood": {
+        "kind": "in-dispute",
+        "text": "Was Paul's synagogue under the Church of St Paul? Excavators have said that a building under or beside it was a synagogue, but other accounts call it only a belief, and nothing found names it.[^wikipedia-antioch-of-pisidia][^madain-antioch-of-pisidia][^dailysabah-st-paul-church-pisidia-2018]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "Augustus' own record of his deeds, the Res Gestae, survives in three copies. One was found here, in front of the temple of Augustus, carved in Latin.[^wikipedia-antioch-of-pisidia]"
+      },
+      "people": {
+        "kind": "look-closer",
+        "text": "Paul came here straight from Cyprus, where the proconsul Sergius Paulus had believed (Acts 13:12-14). A family of later senators named Sergius Paullus is linked to Antioch, and the proconsul may have been the first of them. Acts does not say whether the two facts are connected.[^wikipedia-sergius-paulus]"
+      }
+    }
+  }
 }

@@ -18,23 +18,209 @@
     {
       "text": "Omri bought the hill of Samaria for two talents of silver and built a city on it.",
       "certainty": "scripture",
-      "refs": ["1Kgs 16:24"]
+      "refs": ["1Kgs 16:24"],
+      "section": "story"
     },
     {
       "text": "Omri did evil in the eyes of the LORD, more than all who were before him.",
       "certainty": "scripture",
-      "refs": ["1Kgs 16:25"]
+      "refs": ["1Kgs 16:25"],
+      "section": "character"
     },
     {
       "text": "The Mesha Stele says Omri oppressed Moab, and Assyrian texts call Israel the land of the House of Omri.",
       "certainty": "consensus",
-      "sources": ["wikipedia-omri", "wikipedia-mesha-stele"]
+      "sources": ["wikipedia-omri", "wikipedia-mesha-stele"],
+      "section": "outside"
+    },
+    {
+      "text": "When Zimri killed King Elah, the army camped at Gibbethon made its commander Omri king, and Omri besieged Tirzah.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:15-17"],
+      "section": "story"
+    },
+    {
+      "text": "Half the people followed Tibni son of Ginath, but Omri's followers proved stronger, and Tibni died.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:21-22"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Omri reigned twelve years, six of them in Tirzah, and was buried in Samaria. His son Ahab reigned after him.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 16:23", "1Kgs 16:28"],
+      "section": "end"
+    },
+    {
+      "text": "Athaliah, queen mother and later ruler of Judah, is called the granddaughter of Omri.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 8:26", "2Chr 22:2"],
+      "section": "family"
+    },
+    {
+      "text": "Micah rebuked Jerusalem for keeping the statutes of Omri and the practices of Ahab's house.",
+      "certainty": "scripture",
+      "refs": ["Mic 6:16"],
+      "section": "later"
+    },
+    {
+      "text": "When did Omri reign?",
+      "certainty": "debated",
+      "refs": ["1Kgs 16:15", "1Kgs 16:23"],
+      "sources": ["wikipedia-omri"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "About 885 to 874 BC",
+          "text": "A common dating puts the struggle with Tibni at about 885 to 880 BC and Omri's sole reign at about 880 to 874 BC. Edwin Thiele's count also ends his sole reign in 874 BC.",
+          "sources": ["wikipedia-omri"]
+        },
+        {
+          "label": "A little later",
+          "text": "William F. Albright dated his reign to 876 to 869 BC, and Paul L. Maier to 881 to 873 BC.",
+          "sources": ["wikipedia-omri"]
+        }
+      ]
+    },
+    {
+      "text": "Where did Omri come from?",
+      "certainty": "debated",
+      "sources": ["wikipedia-omri"],
+      "section": "family",
+      "positions": [
+        {
+          "label": "An Israelite",
+          "text": "Some scholars suggest he was of the tribe of Issachar, linking him to the royal estate at Jezreel, though this is unproven. His name could be Hebrew, perhaps a short form of a name meaning servant of the LORD.",
+          "sources": ["wikipedia-omri"]
+        },
+        {
+          "label": "Origin unknown",
+          "text": "Others note that the Bible gives him no father or tribe, and that his name could as well be Amorite or Arabic, so his origin is uncertain.",
+          "sources": ["wikipedia-omri"]
+        }
+      ]
+    },
+    {
+      "text": "Does the Black Obelisk call Jehu Omri's son?",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-omri",
+        "wikipedia-black-obelisk-of-shalmaneser-iii"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "Son of Omri",
+          "text": "Some read the Assyrian caption over Jehu as calling him son of Omri, though in the Bible Jehu ended Omri's line.",
+          "sources": ["wikipedia-omri"]
+        },
+        {
+          "label": "An Omride",
+          "text": "Others take the phrase as a name for the kingdom or the royal house, meaning a king of the land Assyria called the House of Omri.",
+          "sources": ["wikipedia-omri"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Kgs 16:15-28"],
-    "people": ["ahab"],
+    "passages": ["1Kgs 16:15-28", "2Kgs 8:26", "Mic 6:16"],
+    "people": ["ahab", "athaliah", "mesha", "jehu", "asa", "jeroboam"],
     "places": ["samaria", "tirzah", "moab"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Omri was an army commander who took the throne of northern Israel after a murder, a siege and a civil war. He built Samaria, which stayed Israel's capital until Assyria took it.[^wikipedia-samaria-ancient-city] Kings gives him only a few verses and calls him wicked, but his enemies remembered him: Moab's king wrote that Omri had oppressed his land, and Assyria called Israel the House of Omri.[^wikipedia-omri][^wikipedia-mesha-stele]"
+      ],
+      "when-where": [
+        "Omri “became king of Israel” in the thirty-first year of Asa of Judah and “reigned twelve years, six of them in Tirzah” (1 Kings 16:23). Most date his reign to about 885 to 874 BC, counting his struggle with a rival, though Albright and others put it a few years later.[^wikipedia-omri]",
+        "His first capital, Tirzah, is usually placed at Tell el-Farah North, near Nablus.[^wikipedia-tirzah] Samaria, the city he built, is the village of Sebastia, about 11 km northwest of Nablus, in the northern West Bank.[^wikipedia-samaria-ancient-city]"
+      ],
+      "family": [
+        "The Bible names no father or tribe for Omri, which is unusual for a king. Some suggest Issachar, others a foreign family; his name could be Hebrew, Amorite or Arabic.[^wikipedia-omri] Other men named Omri appear in the lists of Benjamin, Judah and Issachar (1 Chronicles 7:8; 9:4; 27:18).",
+        "His son Ahab reigned after him (1 Kings 16:28), and two of Ahab's sons, Ahaziah and Joram, followed (1 Kings 22:40; 2 Kings 3:1). Ahab married Jezebel, daughter of the king of the Sidonians (1 Kings 16:31).",
+        "Athaliah, who married Jehoram of Judah, is called “the granddaughter of Omri” (2 Kings 8:26). The Hebrew says daughter, which can mean granddaughter, and some think she was Omri's own daughter rather than Ahab's.[^wikipedia-omri]"
+      ],
+      "role": [
+        "Omri was “the commander of the army” under King Elah (1 Kings 16:16). He became the sixth king of the northern kingdom of Israel and founded a dynasty that held the throne through his son and two grandsons.[^wikipedia-omri]",
+        "Historians credit his house with peace with Judah, ties with Sidon and power east of the Jordan in Moab. Lester Grabbe goes further and sees Omri's kingdom as the first true state in the land, with Judah becoming one later.[^wikipedia-omri]"
+      ],
+      "story": [
+        "Elah son of Baasha was drinking in Tirzah when Zimri, “the commander of half his chariots,” killed him and took the throne (1 Kings 16:8-10). The army was then besieging Gibbethon, a Philistine town, and “there in the camp that very day, all Israel proclaimed Omri, the commander of the army, king over Israel” (1 Kings 16:15-16).",
+        "Omri marched on Tirzah. When Zimri saw the city taken, he set the palace on fire around himself, after a reign of seven days (1 Kings 16:15, 17-18).",
+        "Then “the people of Israel were divided.” Half followed Tibni son of Ginath and half followed Omri, but “the followers of Omri proved stronger,” and Tibni died (1 Kings 16:21-22). Counting from Asa's twenty-seventh year to his thirty-first, the struggle seems to have lasted about four years (1 Kings 16:15, 23).",
+        "Omri “bought the hill of Samaria from Shemer for two talents of silver and built a city there,” naming it after Shemer (1 Kings 16:24). Israel's kings ruled from it for roughly 150 years.[^wikipedia-samaria-ancient-city]"
+      ],
+      "words": [
+        "The Bible records no words of Omri. What survives is what others said of him. Mesha, king of Moab, had carved on his stone: “Omri was king of Israel, and oppressed Moab during many days, and Chemosh was angry with his aggressions” (an old translation).[^wikipedia-mesha-stele]",
+        "The prophet Micah used his name as a byword: “You have kept the statutes of Omri and all the practices of Ahab's house” (Micah 6:16)."
+      ],
+      "character": [
+        "Kings judges him harshly: “Omri did evil in the sight of the LORD and acted more wickedly than all who were before him,” walking in the sins of Jeroboam (1 Kings 16:25-26). It says nothing else about his faith.",
+        "The same passage hints at a strong ruler, pointing to “his accomplishments and the might he exercised,” written in a chronicle now lost (1 Kings 16:27). Historians describe him as a successful campaigner who enlarged the kingdom.[^wikipedia-omri]"
+      ],
+      "allies-rivals": [
+        "His rivals for the throne were Zimri and then Tibni, who held half the people for several years (1 Kings 16:18, 21-22). Abroad, Moab was under his hand, as Mesha's stone says.[^wikipedia-mesha-stele]",
+        "Aram may have pressed him. Ben-hadad later told Ahab, “I will restore the cities my father took from your father; you may set up your own marketplaces in Damascus, as my father did in Samaria” (1 Kings 20:34). The verse does not name either father, so whether Omri lost those cities is uncertain."
+      ],
+      "end": [
+        "“Omri rested with his fathers and was buried in Samaria, and his son Ahab reigned in his place” (1 Kings 16:28). How he died is not told.",
+        "His house lasted through Ahab, Ahaziah and Joram. Jehu shot Joram and then destroyed what remained of Ahab's family in Jezreel and Samaria (2 Kings 9:24; 10:11, 17)."
+      ],
+      "later": [
+        "Omri's name lived on through his granddaughter. Athaliah, “the granddaughter of Omri,” was mother of King Ahaziah of Judah and later ruled Judah herself for six years (2 Kings 8:26; 11:1-3; 2 Chronicles 22:2).",
+        "More than a century later the prophet Micah still named him, charging Jerusalem with keeping “the statutes of Omri” and following the counsel of Ahab's house, and warning of ruin (Micah 6:16)."
+      ],
+      "outside": [
+        "The Mesha Stele, a Moabite stone of about 840 BC found at Dibon in 1868 and now in the Louvre, names Omri. In an old translation it says “Omri took the land of Madeba, and occupied it in his day, and in the days of his son, forty years.”[^wikipedia-mesha-stele][^louvre-mesha-stele]",
+        "Assyrian kings called Israel “the House of Omri” (Bit Humri) long after his line had fallen. The Black Obelisk of Shalmaneser III, about 841 BC, names Jehu in a phrase some read as son of Omri and others as a king of Omri's land.[^wikipedia-omri][^wikipedia-black-obelisk-of-shalmaneser-iii]"
+      ],
+      "art": [
+        "Guillaume Rouillé's book of portraits of 1553 includes one of Omri, drawn from imagination like the rest of its ancient kings.[^wikipedia-omri]",
+        "In 1569 Philips Galle made engravings after Maarten van Heemskerck showing Omri taking Tirzah and Israel divided between Omri and Tibni.[^wikipedia-omri]"
+      ],
+      "questions": [
+        "Why does Kings give so little space to a king other nations remembered so well?",
+        "What does it mean that Omri did more evil than all before him, when the text names no new sin?",
+        "Micah blamed Jerusalem for keeping “the statutes of Omri.” What might those have been?"
+      ]
+    },
+    "hover": {
+      "role": "King of Israel, founder of a dynasty",
+      "when-where": "Tirzah and Samaria, about 880 BC",
+      "story": "Bought a hill and built Samaria"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "2 talents",
+          "label": "of silver paid for the hill of Samaria",
+          "source": "wikipedia-omri"
+        },
+        {
+          "value": "7 days",
+          "label": "Zimri reigned before Omri took Tirzah",
+          "source": "wikipedia-omri"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "12 years",
+          "label": "his reign in Kings, six of them in Tirzah",
+          "source": "wikipedia-omri"
+        }
+      ]
+    },
+    "callouts": {
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Kings gives Omri a few verses, but Assyrian kings went on calling Israel “the House of Omri” long after his family had lost the throne.[^wikipedia-omri]"
+      },
+      "family": {
+        "kind": "in-dispute",
+        "text": "Where did Omri come from? The Bible gives him no father or tribe. Some scholars suggest Issachar; his name could be Hebrew, Amorite or Arabic.[^wikipedia-omri]"
+      }
+    }
+  }
 }

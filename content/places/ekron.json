@@ -10,29 +10,118 @@
     "text": "עֶקְרוֹן",
     "translit": "ʿEqron"
   },
-  "aliases": [],
+  "aliases": ["Accaron", "Tel Miqne"],
   "placeholder": "place-levant-medium",
   "summary": "A Philistine city. When the ark came there, its people cried out to send it back to Israel.",
   "claims": [
     {
+      "text": "Ekron was one of the five cities of the Philistine rulers.",
+      "certainty": "scripture",
+      "refs": ["Josh 13:3", "1Sam 6:17"],
+      "section": "rulers"
+    },
+    {
       "text": "The people of Ekron cried out when the ark arrived.",
       "certainty": "scripture",
-      "refs": ["1Sam 5:10"]
+      "refs": ["1Sam 5:10"],
+      "section": "events"
     },
     {
       "text": "The Israelites chased the Philistines as far as the gates of Ekron.",
       "certainty": "scripture",
-      "refs": ["1Sam 17:52"]
+      "refs": ["1Sam 17:52"],
+      "section": "events"
+    },
+    {
+      "text": "King Ahaziah of Israel sent messengers to ask Baal-zebub, the god of Ekron, whether he would recover, and Elijah turned them back.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 1:2-16"],
+      "section": "events"
+    },
+    {
+      "text": "Amos, Jeremiah, Zephaniah and Zechariah all name Ekron among the Philistine cities facing judgment.",
+      "certainty": "scripture",
+      "refs": ["Amos 1:8", "Jer 25:20", "Zeph 2:4", "Zech 9:5-7"],
+      "section": "events"
     },
     {
       "text": "It is Tel Miqne. An inscription found there in 1996 made the match stronger.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ekron"]
+      "sources": [
+        "wikipedia-ekron",
+        "wikipedia-ekron-royal-dedicatory-inscription"
+      ],
+      "section": "today"
+    },
+    {
+      "text": "Ekron was besieged by Sargon II of Assyria and later taken by Sennacherib, who put its king Padi back on the throne.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-ekron",
+        "dothan-gitin-1990-ekron-of-the-philistines"
+      ],
+      "section": "rulers"
+    },
+    {
+      "text": "In the 7th century BC Ekron held the largest center for making olive oil yet found from the ancient world, with 115 presses.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ekron"],
+      "section": "daily-life"
+    },
+    {
+      "text": "The goddess named in the Ekron dedication is read in different ways.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ekron-royal-dedicatory-inscription"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Ptgyh",
+          "text": "Read as Ptgyh, the name may be a goddess otherwise unknown, perhaps a Greek one, though no Semitic goddess of that name is known.",
+          "sources": ["wikipedia-ekron-royal-dedicatory-inscription"]
+        },
+        {
+          "label": "Pidray",
+          "text": "Read with a different letter, the name may be a form of Pidray, a daughter of Baal in Canaanite myth.",
+          "sources": ["wikipedia-ekron-royal-dedicatory-inscription"]
+        },
+        {
+          "label": "Potnia",
+          "text": "Aaron Demsky read it as the Greek word potnia, “mistress” or “lady,” a title for goddesses; others answer that potnia is not known as a name.",
+          "sources": ["wikipedia-ekron-royal-dedicatory-inscription"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["1Sam 5:10-12", "1Sam 6:16-17", "1Sam 17:52"],
-    "people": []
+    "passages": [
+      "Josh 13:2-3",
+      "Josh 15:45-46",
+      "Josh 19:43",
+      "Judg 1:18",
+      "1Sam 5:10-12",
+      "1Sam 6:16-17",
+      "1Sam 7:14",
+      "1Sam 17:52",
+      "2Kgs 1:2-16",
+      "Amos 1:8",
+      "Zeph 2:4",
+      "Zech 9:5-7"
+    ],
+    "people": [
+      "ahaziah-of-israel",
+      "elijah",
+      "hezekiah",
+      "sennacherib",
+      "philistines"
+    ],
+    "places": [
+      "philistia",
+      "gath",
+      "ashdod",
+      "gaza",
+      "ashkelon",
+      "beth-shemesh"
+    ]
   },
   "location": {
     "lat": 31.7775,
@@ -40,5 +129,132 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Ekron was one of the five great cities of the Philistines, on the inland edge of their coastal plain.[^wikipedia-ekron] When the captured ark of God was brought there, its people cried out that it had come “to kill us and our people!” (1 Samuel 5:10). Later a king of Israel sent to ask Baal-zebub, “the god of Ekron,” if he would live (2 Kings 1:2). The ruins, called Tel Miqne, lie in Israel about 35 km west of Jerusalem.[^wikipedia-ekron]"
+      ],
+      "today": [
+        "Ekron is the mound of Tel Miqne, called Khirbet el-Muqanna in Arabic, on the grounds of Kibbutz Revadim at the eastern edge of Israel's coastal plain. It lies about 35 km west of Jerusalem and 18 km north of Tel es-Safi, almost certainly the Philistine city of Gath.[^wikipedia-ekron] The depopulated Arab village of Aqir stood nearby.[^wikipedia-ekron]",
+        "The match took time to find. Edward Robinson put Ekron at Aqir in 1838, Macalister and Albright proposed other sites, and Albright thought Tel Miqne was the small town of Eltekeh.[^wikipedia-ekron][^dothan-gitin-1990-ekron-of-the-philistines] In 1957 Joseph Naveh argued that so large a mound must be Ekron, and an inscription naming the city, found in 1996, settled the question for most scholars.[^wikipedia-ekron]"
+      ],
+      "size": [
+        "Ekron was large for its region. The mound covers about 50 acres (about 20 hectares): a raised upper city of 10 acres and a flat lower city of 40.[^dothan-gitin-1990-ekron-of-the-philistines] It is one of the largest Iron Age sites in Israel, though it rises only about 22 feet (7 m) above the plain, because soil washed down by the Sorek stream has built up around its base.[^dothan-gitin-1990-ekron-of-the-philistines]",
+        "Its size rose and fell. For long stretches only the upper city was lived in, and the lower city stood empty for about 270 years after about 975 BC.[^wikipedia-ekron]"
+      ],
+      "setting": [
+        "Ekron stood where the coastal plain meets the low hills, on the border between Philistia and Judah.[^wikipedia-ekron] It overlooked roads from Ashdod to Gezer, and the route up the Sorek valley to Beth-shemesh.[^dothan-gitin-1990-ekron-of-the-philistines] That road explains the ark story: the cows pulling the ark “headed straight up the road toward Beth-shemesh” (1 Samuel 6:12), and the Philistine rulers watched, then went back to Ekron the same day (1 Samuel 6:16).",
+        "In Joshua, Ekron marks the northern end of the Philistine land (Joshua 13:3) and a point on Judah's northern border (Joshua 15:11)."
+      ],
+      "rulers": [
+        "Canaanites built the first real city here, which burned in the 13th century BC. Philistines refounded it early in the Iron Age, about 1175 BC.[^wikipedia-ekron] The Bible counts it among the five cities of the Philistine rulers (Joshua 13:3). It was assigned to Judah (Joshua 15:45) and to Dan (Joshua 19:43), and Judges says Judah took it (Judges 1:18), yet in Samuel it is Philistine again.[^wikipedia-ekron]",
+        "Assyria came next. Sargon II besieged Ekron in 712 BC, and in 701 BC Sennacherib took it after its people handed their king Padi to Hezekiah of Judah. Sennacherib put Padi back and gave him towns taken from Judah.[^wikipedia-ekron][^dothan-gitin-1990-ekron-of-the-philistines] Padi's son Ikausu served the Assyrian kings Esarhaddon and Ashurbanipal.[^dothan-gitin-1990-ekron-of-the-philistines] A king named Adon, perhaps of Ekron, later begged Egypt for help against Babylon.[^wikipedia-ekron]"
+      ],
+      "history": [
+        "People lived lightly on the site from very early times. About 1600 BC the Canaanite city spread over both the upper and lower mounds, then shrank back to the upper city. It burned in the 13th century BC, in the wider collapse of the Late Bronze Age.[^wikipedia-ekron]",
+        "The Philistines who rebuilt it brought new ways, with pottery and hearths that recall the Aegean world and Cyprus.[^wikipedia-ekron] Early in the 10th century BC the lower city was destroyed and left empty. It was resettled in the 7th century BC, when Ekron grew rich under Assyria.[^wikipedia-ekron]",
+        "Nebuchadnezzar's Babylonian army burned the city in about 604 BC, and it was never again a large town.[^wikipedia-ekron] A Babylonian chronicle tells of a campaign against a city in Philistia, but does not clearly name it, so the link is an inference.[^dothan-gitin-1990-ekron-of-the-philistines] Alexander Balas gave “Accaron” to Jonathan the Hasmonean in 147 BC (1 Maccabees 10:89), and Eusebius in the 4th century AD knew it as a village.[^wikipedia-ekron]"
+      ],
+      "events": [
+        "After the Philistines captured the ark, it was moved from Ashdod to Gath and then to Ekron. As it arrived, the people cried out that it had been brought “in order to kill us and our people!” (1 Samuel 5:10). A deadly panic and tumors struck the city, and its leaders called for the ark to be sent home (1 Samuel 5:11-12). Ekron was one of the five cities that sent a gold offering with it (1 Samuel 6:17).",
+        "After David killed Goliath, the men of Israel and Judah chased the Philistines “to the gates of Ekron” (1 Samuel 17:52). Samuel records a time when the cities “from Ekron to Gath” were given back to Israel (1 Samuel 7:14).",
+        "When King Ahaziah of Israel fell and was hurt, he sent to ask “Baal-zebub, the god of Ekron,” whether he would recover. Elijah met the messengers and asked, “Is it because there is no God in Israel” (2 Kings 1:3), and told the king he would die. The prophets later named Ekron among Philistine cities under judgment: “Ekron will be uprooted” (Zephaniah 2:4; see also Amos 1:8 and Zechariah 9:5-7)."
+      ],
+      "people": [
+        "Padi was king of Ekron in 701 BC. His own people handed him to Hezekiah of Judah when they rebelled against Assyria, and Sennacherib restored him.[^wikipedia-ekron] His son Ikausu, whose name matches the Bible's Achish, built the city's great temple.[^wikipedia-ekron-royal-dedicatory-inscription] Ikausu may mean “the Achaean” or “the Greek.”[^wikipedia-ekron]",
+        "From the Bible come the Ekronites who feared the ark (1 Samuel 5:10), and King Ahaziah and the prophet Elijah, who argued over Ekron's god (2 Kings 1:2-16)."
+      ],
+      "stood": [
+        "The finest building found is Temple Complex 650 in the lower city, built in the 7th century BC on a Phoenician plan. In its inner room lay the inscription that names Ekron and five of its kings.[^wikipedia-ekron] Its side rooms held gold, silver and bronze objects, a gold cobra of Egyptian style, and ivories, one bearing the name of Pharaoh Merneptah and another that of Ramesses VIII.[^wikipedia-ekron]",
+        "The 7th-century lower city had a city wall and a gate with three entryways, like gates found at Timnah, Gezer, Lachish and Ashdod. East of the gate ran an 80 m row of stables or storehouses.[^wikipedia-ekron]"
+      ],
+      "daily-life": [
+        "In the 7th century BC Ekron was a factory town for olive oil. Its 115 oil presses, lined along the inside of the city wall, could make between 500 and 1,000 tons a year. It is the largest ancient olive oil center yet dug up.[^wikipedia-ekron] Oil from here likely went to Egypt and Mesopotamia as well as to local homes.[^wikipedia-ekron]",
+        "Religion was part of the work. Nine four-horned limestone altars were found in the city, and short inscriptions read “dedicated to Asherat” and “for the shrine.”[^wikipedia-ekron] Earlier, in Philistine times, a room held 20 round loom weights in the Aegean style.[^wikipedia-ekron]"
+      ],
+      "archaeology": [
+        "Trude Dothan and Seymour Gitin led 14 seasons of digging at Tel Miqne between 1981 and 1996, for the W. F. Albright Institute and the Hebrew University of Jerusalem.[^wikipedia-ekron] Before that the site had never been excavated, partly because it was hard to reach.[^dothan-gitin-1990-ekron-of-the-philistines]",
+        "The most famous find is the Ekron royal dedicatory inscription of 1996, a limestone block with five lines and 71 letters. It names Ikausu son of Padi as the king who built the temple for his goddess.[^wikipedia-ekron-royal-dedicatory-inscription] Its language is close to Phoenician, which its finders called “something of an enigma” in Philistia, and the goddess's name is read in different ways.[^wikipedia-ekron-royal-dedicatory-inscription]"
+      ]
+    },
+    "hover": {
+      "today": "Tel Miqne, Kibbutz Revadim, Israel",
+      "events": "The ark; Baal-zebub's oracle"
+    },
+    "eras": {
+      "patriarchs": "Canaanite town grows to both mounds",
+      "exodus": "Canaanite town, burned in the 1200s",
+      "conquest-judges": "Philistine city; the ark arrives",
+      "kingdom": "Philistines chased to its gates",
+      "divided-kingdom": "Baal-zebub; Assyria; olive oil",
+      "exile": "Burned by Babylon; nearly empty",
+      "after-the-bible": "Eusebius's village of Accaron"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "35 km",
+          "label": "west of Jerusalem",
+          "source": "wikipedia-ekron"
+        },
+        {
+          "value": "18 km",
+          "label": "north of Tel es-Safi (Gath)",
+          "source": "wikipedia-ekron"
+        }
+      ],
+      "size": [
+        {
+          "value": "50 acres",
+          "label": "upper and lower city together",
+          "source": "dothan-gitin-1990-ekron-of-the-philistines"
+        },
+        {
+          "value": "~270 years",
+          "label": "the lower city lay empty after about 975 BC",
+          "source": "wikipedia-ekron"
+        }
+      ],
+      "daily-life": [
+        {
+          "value": "115",
+          "label": "olive oil presses",
+          "source": "wikipedia-ekron"
+        },
+        {
+          "value": "500–1,000 t",
+          "label": "oil the presses could make",
+          "source": "wikipedia-ekron"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "14",
+          "label": "seasons of digging, 1981–1996",
+          "source": "wikipedia-ekron"
+        },
+        {
+          "value": "71",
+          "label": "letters in the royal dedication",
+          "source": "wikipedia-ekron-royal-dedicatory-inscription"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "did-you-know",
+        "text": "Tel Miqne was first taken for the small Danite town of Eltekeh. Then a member of Kibbutz Revadim, Natan Aidlin, noticed that the mound had a huge flat lower city as well, and Joseph Naveh argued in 1957 that a site of 50 acres had to be something bigger: Ekron.[^dothan-gitin-1990-ekron-of-the-philistines]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Baal-zebub means “lord of the flies.” Some scholars think the god's real name was Baal-zebul, “lord of the dwelling,” and that the Hebrew form is a mocking pun. The Gospels use Beelzebul for “the prince of demons” (Matthew 12:24).[^wikipedia-beelzebub][^je-baal-zebub]"
+      },
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Ikausu built his temple for a goddess whose name is damaged by one letter. Read one way she is Ptgyh, a goddess known nowhere else; another way, Pidray, a daughter of Baal; Aaron Demsky read the Greek potnia, “lady.” Each reading has critics.[^wikipedia-ekron-royal-dedicatory-inscription]"
+      }
+    }
+  }
 }

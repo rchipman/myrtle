@@ -17,17 +17,20 @@
     {
       "text": "Sennacherib attacked and captured all the fortified cities of Judah.",
       "certainty": "scripture",
-      "refs": ["2Kgs 18:13"]
+      "refs": ["2Kgs 18:13"],
+      "section": "story"
     },
     {
       "text": "He sent the Rabshakeh from Lachish to demand Jerusalem's surrender.",
       "certainty": "scripture",
-      "refs": ["2Kgs 18:17"]
+      "refs": ["2Kgs 18:17"],
+      "section": "story"
     },
     {
       "text": "He went home to Nineveh, and two of his sons killed him while he worshiped.",
       "certainty": "scripture",
-      "refs": ["2Kgs 19:36-37"]
+      "refs": ["2Kgs 19:36-37"],
+      "section": "end"
     },
     {
       "text": "Sennacherib ruled Assyria from about 705 to 681 BC. His campaign against Judah is dated to about 701 BC.",
@@ -35,18 +38,210 @@
       "sources": [
         "wikipedia-sennacherib",
         "wikipedia-sennacheribs-campaign-in-the-levant"
-      ]
+      ],
+      "section": "when-where"
     },
     {
       "text": "His palace at Nineveh had carved stone panels showing the siege of Lachish, now in the British Museum.",
       "certainty": "consensus",
-      "sources": ["wikipedia-lachish-reliefs"]
+      "sources": ["wikipedia-lachish-reliefs"],
+      "section": "outside"
+    },
+    {
+      "text": "Hezekiah sent word to Sennacherib at Lachish and paid three hundred talents of silver and thirty talents of gold.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:14-16"],
+      "section": "story"
+    },
+    {
+      "text": "The angel of the LORD struck down 185,000 men in the Assyrian camp, and Sennacherib went back to Nineveh.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:35-36"],
+      "section": "story"
+    },
+    {
+      "text": "Hezekiah spread Sennacherib's letter before the LORD and prayed against the words sent to defy the living God.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 19:14-19"],
+      "section": "words"
+    },
+    {
+      "text": "Before the campaign, Hezekiah stopped up the springs outside Jerusalem so the Assyrians would find no water.",
+      "certainty": "scripture",
+      "refs": ["2Chr 32:2-4"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Sennacherib was a son of Sargon II, and his son Esarhaddon followed him as king.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sennacherib"],
+      "section": "family"
+    },
+    {
+      "text": "His own annals say he shut Hezekiah up in Jerusalem like a bird in a cage and took tribute of thirty talents of gold and eight hundred of silver.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-sennacheribs-campaign-in-the-levant",
+        "wikipedia-sennacheribs-annals"
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "Sennacherib destroyed Babylon in 689 BC after a siege of more than fifteen months.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sennacherib"],
+      "section": "role"
+    },
+    {
+      "text": "Historians identify Adrammelech with Arda-Mulissu, the son Sennacherib had passed over as heir.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-arda-mulissu", "wikipedia-sennacherib"],
+      "section": "end"
+    },
+    {
+      "text": "Why did the Assyrians leave Jerusalem without taking it?",
+      "certainty": "debated",
+      "refs": ["2Kgs 19:35-36"],
+      "sources": ["wikipedia-sennacheribs-campaign-in-the-levant"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "The angel of the LORD",
+          "text": "Kings, Chronicles and Isaiah say the angel of the LORD struck the camp in one night.",
+          "sources": ["wikipedia-sennacheribs-campaign-in-the-levant"]
+        },
+        {
+          "label": "Sickness in the camp",
+          "text": "Some historians think a plague or other sickness broke out among the troops.",
+          "sources": ["wikipedia-sennacheribs-campaign-in-the-levant"]
+        },
+        {
+          "label": "Tribute was enough",
+          "text": "Others think Sennacherib took Hezekiah's tribute and went home, or that his army was worn out.",
+          "sources": ["wikipedia-sennacheribs-campaign-in-the-levant"]
+        }
+      ]
+    },
+    {
+      "text": "Herodotus tells that field mice gnawed the bows and quivers of Sanacharib's army in a night, so it fled.",
+      "certainty": "tradition",
+      "sources": ["herodotus-histories-2", "wikipedia-sennacherib"],
+      "section": "outside"
     }
   ],
   "tags": {
-    "passages": ["2Kgs 18:13-19:37"],
-    "people": ["hezekiah", "rabshakeh", "tirhakah", "isaiah"],
-    "places": ["nineveh", "lachish", "jerusalem", "libnah"]
+    "passages": ["2Kgs 18:13-19:37", "2Chr 32:1-23", "Isa 36-37"],
+    "people": [
+      "hezekiah",
+      "rabshakeh",
+      "tirhakah",
+      "isaiah",
+      "eliakim",
+      "merodach-baladan"
+    ],
+    "places": [
+      "assyria",
+      "nineveh",
+      "lachish",
+      "jerusalem",
+      "libnah",
+      "babylon",
+      "urartu"
+    ]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Sennacherib was king of Assyria from about 705 to 681 BC, at the height of its power. In about 701 BC he swept through Judah, took Lachish and shut King Hezekiah up in Jerusalem. The Bible says the angel of the LORD struck his camp, and he went home without taking the city. He rebuilt Nineveh as a great capital and was killed there by his own sons.[^wikipedia-sennacherib]"
+      ],
+      "when-where": [
+        "Sennacherib was born about 745 BC, probably at Nimrud, and became king when his father, Sargon II, died in battle in about 705 BC. He ruled the Neo-Assyrian Empire until 681 BC.[^wikipedia-sennacherib]",
+        "He made Nineveh, on the Tigris River in what is now northern Iraq, his capital. His march on Judah came in Hezekiah's fourteenth year (2 Kings 18:13), usually dated about 701 BC.[^wikipedia-sennacheribs-campaign-in-the-levant]"
+      ],
+      "family": [
+        "His father was Sargon II, the king who claimed the conquest of Samaria. His mother is uncertain; one stone from Assur names a woman called Ra'imâ as “mother of Sennacherib.” His queen for most of his reign was Tashmetu-sharrat, and another wife, Naqi'a, was the mother of Esarhaddon.[^wikipedia-sennacherib]",
+        "He had at least seven sons and one daughter. His eldest, Ashur-nadin-shumi, ruled Babylon for him until the Elamites captured him. Arda-Mulissu was next named heir, then set aside for the younger Esarhaddon, who did become king (2 Kings 19:37).[^wikipedia-sennacherib]"
+      ],
+      "role": [
+        "Sennacherib was “the great king, the king of Assyria,” as his officer called him (2 Kings 18:19). He spent much of his reign fighting to keep Babylon. When it rebelled again he besieged it, and in about 689 BC he destroyed the city and carried off the statue of its god Marduk.[^wikipedia-sennacherib]",
+        "Isaiah saw Assyria as the tool of God's anger: “Woe to Assyria, the rod of My anger” (Isaiah 10:5). The same chapter warns that the king of Assyria would be punished for his pride (Isaiah 10:12)."
+      ],
+      "story": [
+        "After Sargon died, Hezekiah of Judah “rebelled against the king of Assyria and refused to serve him” (2 Kings 18:7). Other kingdoms in the west rebelled too, trusting in Egypt.[^wikipedia-sennacheribs-campaign-in-the-levant] Sennacherib came west and “attacked and captured all the fortified cities of Judah” (2 Kings 18:13).",
+        "While he besieged Lachish, Hezekiah sent to him: “I have done wrong; withdraw from me, and I will pay whatever you demand from me.” Sennacherib demanded “three hundred talents of silver and thirty talents of gold” (2 Kings 18:14), and Hezekiah stripped the temple doors to pay.",
+        "Even so, he sent the Rabshakeh with an army from Lachish to Jerusalem (2 Kings 18:17). The officer stood outside the wall and called on the people in Hebrew to give up, mocking their trust in Egypt and in the LORD (2 Kings 18:19-35).",
+        "When Sennacherib heard that Tirhakah king of Cush was marching against him, he sent Hezekiah a letter (2 Kings 19:9). Hezekiah spread it out in the temple and prayed (2 Kings 19:14-19). Through Isaiah the LORD answered that the king “will not enter this city or shoot an arrow into it” (2 Kings 19:32).",
+        "“And that very night the angel of the LORD went out and struck down 185,000 men in the camp of the Assyrians” (2 Kings 19:35). Sennacherib “broke camp and withdrew. He returned to Nineveh and stayed there” (2 Kings 19:36). Historians still debate what made him leave.[^wikipedia-sennacheribs-campaign-in-the-levant]"
+      ],
+      "words": [
+        "The Bible gives Sennacherib's words through his messengers. “This is what Sennacherib king of Assyria says: What is the basis of your confidence, that you remain in Jerusalem under siege?” (2 Chronicles 32:10). His letter to Hezekiah warns: “Do not let your God, in whom you trust, deceive you” (2 Kings 19:10).",
+        "Isaiah's answer puts his boasts in his own mouth: “With my many chariots I have ascended to the heights of the mountains” (2 Kings 19:23). His own annals boast that he shut Hezekiah up in Jerusalem “like a bird in a cage.”[^wikipedia-sennacheribs-campaign-in-the-levant]"
+      ],
+      "character": [
+        "In the Bible Sennacherib is proud and sure of himself. His messengers asked, “Has the god of any nation ever delivered his land from the hand of the king of Assyria?” (2 Kings 18:33). Hezekiah prayed against words “sent to defy the living God” (2 Kings 19:16).",
+        "Historians judge him in different ways. Julian Reade called him “open-minded and far-sighted.” Another, Josette Elayi, thinks his worst flaw was an “irascible, vindictive and impatient character,” seen in his wrecking of Babylon.[^wikipedia-sennacherib]"
+      ],
+      "allies-rivals": [
+        "In the west his rivals were Hezekiah and the kings who rebelled with him, backed by Egypt and Cush (2 Kings 18:21; 19:9). Hezekiah stopped up the springs outside Jerusalem so that the Assyrians would not “find plenty of water” (2 Chronicles 32:4).",
+        "In the east his great enemy was Marduk-apla-iddina II, the Merodach-baladan who sent envoys to Hezekiah (2 Kings 20:12). He held Babylon against Assyria, with help from Elam.[^wikipedia-sennacherib] His trusted officers in Judah were the Tartan, the Rabsaris and the Rabshakeh (2 Kings 18:17)."
+      ],
+      "end": [
+        "Twenty years after the campaign, in about 681 BC, Sennacherib was killed in a temple at Nineveh.[^wikipedia-sennacherib] The Bible tells it in one verse: “while he was worshiping in the temple of his god Nisroch, his sons Adrammelech and Sharezer put him to the sword” (2 Kings 19:37).",
+        "Historians identify Adrammelech with Arda-Mulissu, the son passed over as heir. He and a brother fled north to Urartu, the Bible's “land of Ararat,” and Esarhaddon took the throne (2 Kings 19:37).[^wikipedia-arda-mulissu]"
+      ],
+      "later": [
+        "Chronicles retells his invasion and stresses Hezekiah's faith: “With him is only the arm of flesh, but with us is the LORD our God” (2 Chronicles 32:8). It says the Assyrian king “withdrew to his own land in disgrace” (2 Chronicles 32:21).",
+        "Isaiah 36 and 37 tell the story in nearly the same words as Kings. The Bible does not name Sennacherib again after these books."
+      ],
+      "outside": [
+        "Sennacherib told his side of the same war. Clay prisms with his annals, among them the Taylor Prism in the British Museum, claim forty-six walled towns of Judah taken and tribute of thirty talents of gold and eight hundred of silver. They do not claim Jerusalem fell.[^wikipedia-sennacheribs-annals][^wikipedia-sennacheribs-campaign-in-the-levant]",
+        "Stone panels from his palace at Nineveh show the siege of Lachish.[^wikipedia-lachish-reliefs] He called that palace the “Palace without Rival,” and built canals and an aqueduct at Jerwan to water the city.[^wikipedia-sennacherib][^wikipedia-jerwan] The Greek writer Herodotus told a different tale of the retreat: field mice gnawed the army's bows and quivers in the night.[^herodotus-histories-2]"
+      ],
+      "art": [
+        "Lord Byron's 1815 poem “The Destruction of Sennacherib” begins, “The Assyrian came down like the wolf on the fold.” Its galloping beat made it a favorite to learn by heart.[^wikipedia-the-destruction-of-sennacherib] Dante named him in his Purgatorio as an example of pride.[^wikipedia-sennacherib]",
+        "Later stories kept his name alive. Syriac Christian stories make a king named Sinharib the father of the saints Behnam and Sarah, and Jewish midrash cast his armies as Gog and Magog.[^wikipedia-sennacherib]"
+      ],
+      "questions": [
+        "Why did Hezekiah pay tribute and then still face a siege?",
+        "What made Sennacherib leave Jerusalem without taking it?",
+        "Why do Sennacherib's annals and the Bible tell the same war so differently?"
+      ]
+    },
+    "hover": {
+      "role": "King of Assyria",
+      "when-where": "Nineveh, about 705 to 681 BC",
+      "story": "Besieged Hezekiah in Jerusalem"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "about 24 years",
+          "label": "his reign, 705 to 681 BC",
+          "source": "wikipedia-sennacherib"
+        }
+      ],
+      "outside": [
+        {
+          "value": "46",
+          "label": "walled towns of Judah his annals claim",
+          "source": "wikipedia-sennacheribs-campaign-in-the-levant"
+        }
+      ]
+    },
+    "callouts": {
+      "story": {
+        "kind": "in-dispute",
+        "text": "Why did the Assyrians leave? The Bible says the angel of the LORD struck the camp. Some historians suggest a plague; others think Sennacherib was content with Hezekiah's tribute, or that his army was worn out.[^wikipedia-sennacheribs-campaign-in-the-levant]"
+      },
+      "outside": {
+        "kind": "look-closer",
+        "text": "Kings gives Hezekiah's tribute as thirty talents of gold and three hundred of silver (2 Kings 18:14). Sennacherib's annals agree on the gold but claim eight hundred talents of silver.[^wikipedia-sennacheribs-campaign-in-the-levant]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Kings tells of Sennacherib's murder right after his retreat, but it came about twenty years later.[^wikipedia-sennacherib]"
+      }
+    }
+  }
 }
