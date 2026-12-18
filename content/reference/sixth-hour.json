@@ -3,10 +3,10 @@
   "kind": "time",
   "term": "sixth hour",
   "forms": [],
-  "summary": "About noon. Counted from sunrise, the sixth hour is the middle of the day.",
+  "summary": "About noon. The sixth hour is the middle of the day.",
   "body": [
     "The “sixth hour” is the middle of the daylight, about noon. In Mark 15:33, from the sixth hour until the ninth hour, darkness “came over all the land.”",
-    "The Jewish Encyclopedia sets the sixth hour at noon. We use noon, within a range of about 11 to 1, because people spoke of hours loosely and the hour's length changed with the season. So the darkness in Mark lasted about three hours, from noon until about 3 p.m."
+    "The Jewish Encyclopedia sets the sixth hour at noon. We use noon, within a range of about 11 to 1, because the daytime hour was one twelfth of the daylight and so changed length with the season. So the darkness in Mark lasted about three hours, from noon until about 3 p.m."
   ],
   "modern": {
     "quantity": "hours",
@@ -24,8 +24,9 @@
     {
       "text": "The Jewish Encyclopedia equates the sixth hour with noon.",
       "certainty": "consensus",
-      "sources": ["je-horology"]
+      "sources": ["je-horology", "wikipedia-relative-hour"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

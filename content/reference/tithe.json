@@ -4,7 +4,7 @@
   "placeholder": "artifact-harvest",
   "term": "tithe",
   "forms": ["tithes"],
-  "summary": "A tenth of a crop or flock given to God. In Israel it supported the Levites and priests; many churches today still teach giving a tenth.",
+  "summary": "A tenth of a crop or flock given to God. In Israel it supported the Levites; many churches today still teach giving a tenth.",
   "body": [
     "Leviticus says a tenth of the grain, fruit, herds and flocks belongs to the LORD. Every tenth animal that passed under the shepherd’s rod was holy, whether good or bad, and could not be swapped (Leviticus 27:30-33). Numbers gives the tithe to the Levites, who had no land of their own.",
     "The English word is Old English for “a tenth.” Church councils of the 500s AD taught tithing, and for centuries it was a legal tax in parts of Europe. Today some churches teach it as a rule, while others treat it as a guide for generous giving."
@@ -17,10 +17,17 @@
       "refs": ["Lev 27:30"]
     },
     {
-      "text": "A tithe is a tenth part paid to a religious body or as a tax; it was taught at church councils including Tours in 567.",
+      "text": "A tithe is a tenth part paid to a religious body or as a tax; the English word comes from Old English for “tenth,” and tithing was taught at church councils including Tours in 567.",
       "certainty": "consensus",
       "sources": ["wikipedia-tithe"]
+    },
+    {
+      "text": "Produce of the land, fruit and cattle were tithed; every tenth animal that passed under the rod was the tithe, and the tenth went to the Levites (Num 18:21).",
+      "certainty": "consensus",
+      "sources": ["rr164b-je-tithe"],
+      "refs": ["Lev 27:32", "Num 18:21"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

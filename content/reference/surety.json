@@ -11,10 +11,10 @@
     "strikes hands in pledge",
     "gives pledges"
   ],
-  "summary": "Promising to pay someone else's debt if they could not. A handshake sealed the promise, and the one who made it could lose his own goods.",
+  "summary": "Promising to pay someone else's debt if they could not. A handshake sealed it, and the one who promised could lose his own goods.",
   "body": [
-    "When a man borrowed, the lender often wanted someone to stand behind the loan. That person put up security, and the deal was sealed by striking hands, a handshake in front of witnesses. If the borrower failed, the one who stood surety had to pay, and could lose his cloak, his land or even his freedom.",
-    "Proverbs warns against it again and again, above all for strangers. Get yourself free, the father says, before sleep. The practice was old: the laws of Hammurabi already deal with sureties, and the ancient Hebrews knew it well."
+    "When a man borrowed, the lender often wanted someone to stand behind the loan. That person put up security, sealed by striking hands, a handshake that guaranteed the pledge. If the borrower failed, the one who stood surety had to pay. Proverbs speaks of losing a garment or even a bed, and of poverty.",
+    "Proverbs warns against it again and again, above all for strangers. Get yourself free, the father says, and give your eyes no sleep until you are. In the first five books, surety appears only once: Judah offers to be surety for Benjamin (Genesis 43:9)."
   ],
   "refs": [
     "Prov 6:1-5",
@@ -36,9 +36,10 @@
       "refs": ["Prov 17:18"]
     },
     {
-      "text": "Surety arrangements are found in the Code of Hammurabi and among the ancient Hebrews.",
+      "text": "The Pentateuch mentions a surety only once, when Judah offers to be surety for Benjamin; Proverbs warns against taking on suretyship again and again.",
       "certainty": "consensus",
-      "sources": ["wikipedia-surety"]
+      "sources": ["rr164b-je-suretyship"],
+      "refs": ["Gen 43:9"]
     },
     {
       "text": "Striking hands in Proverbs refers to a handshake that guaranteed a pledge, and the one who gave it risked poverty or even slavery.",
@@ -46,5 +47,6 @@
       "sources": ["wikipedia-proverbs-6"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

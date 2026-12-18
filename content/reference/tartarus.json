@@ -3,10 +3,10 @@
   "kind": "word",
   "term": "Tartarus",
   "forms": [],
-  "summary": "In Greek myth, the deepest pit under the earth, where the gods locked away the Titans. 2 Peter borrows the word for the prison of angels who sinned.",
+  "summary": "In Greek myth, the deepest pit under the earth, where the Titans were locked away. 2 Peter borrows the word for the prison of angels.",
   "body": [
     "Greek poets told how Zeus and the other gods defeated the Titans and threw them down into Tartarus, a dark abyss far below the world of the dead. The word also appears a few times in the Greek translation of Job and Proverbs, and in the Book of Enoch, a Jewish writing that tells of fallen angels bound in the depths.",
-    "In 2 Peter 2:4 the Greek verb is tartaroō, “to throw into Tartarus.” It is the only place the word appears in the New Testament. English Bibles usually translate it as “hell.” Jude tells a similar story of angels kept in chains."
+    "In 2 Peter 2:4 the Greek verb is tartaroō, “to throw into Tartarus.” It is the only place this verb appears in the New Testament, and the noun Tartarus never does. English Bibles usually translate it as “hell.” Jude tells a similar story of angels kept in chains, and scholars link both to the Enoch tradition and to the Greek myth of the Titans."
   ],
   "refs": ["2Pet 2:4"],
   "claims": [
@@ -16,10 +16,16 @@
       "refs": ["2Pet 2:4"]
     },
     {
-      "text": "The noun Tartarus does not occur in the New Testament, but the verb tartaroō, “throw to Tartarus,” appears in 2 Peter 2:4. In classical texts the longer form of the verb is often used of the Titans being thrown down to Tartarus.",
+      "text": "The noun Tartarus does not occur in the New Testament, but the verb tartaroō, “throw to Tartarus,” appears in 2 Peter 2:4. It is a shortened form of the classical kata-tartaroō.",
       "certainty": "consensus",
       "sources": ["wikipedia-tartarus"]
+    },
+    {
+      "text": "Pearson notes that tartaroō is a once-only word in the New Testament, and argues that the Enoch story of fallen angels was itself shaped by Greek myths of Zeus and the Titans.",
+      "certainty": "consensus",
+      "sources": ["rr164b-pearson-2peter"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

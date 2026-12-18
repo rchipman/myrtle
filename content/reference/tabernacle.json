@@ -4,10 +4,10 @@
   "placeholder": "artifact-altar",
   "term": "tabernacle",
   "forms": ["tabernacles", "Tabernacle"],
-  "summary": "The tent Moses built as God’s dwelling among Israel: gold-covered boards hung with curtains, taken down and carried on the march.",
+  "summary": "The tent Moses built as God’s dwelling among Israel: acacia boards in silver sockets, hung with curtains, taken down and carried on the march.",
   "body": [
-    "The Hebrew word, mishkan, means “dwelling place.” The tabernacle stood in a courtyard fenced with linen curtains. Inside, a veil split it into two rooms: the Holy Place, with the lampstand, the table of bread and the incense altar, and the Most Holy Place, with the ark.",
-    "Exodus gives the plans in chapters 25 to 31 and tells of the building in chapters 35 to 40. When it was finished, the cloud covered it and the glory of the LORD filled it (Exodus 40:34). It went with Israel through the wilderness, and Solomon’s temple later took its place."
+    "The Hebrew word, mishkan, means “dwelling place.” The tabernacle stood in a courtyard fenced with curtains. Inside, a veil split it into two rooms: the Holy Place, with the lampstand, the table of bread and the incense altar, and the Most Holy Place, with the ark.",
+    "Exodus gives the plans in chapters 25 to 31 and tells of the building in chapters 35 to 40. When it was finished, the cloud covered it and the glory of the LORD filled it (Exodus 40:34). It went with Israel through the wilderness and into the early years in the land, until Solomon’s temple."
   ],
   "refs": ["Exod 25:8-9", "Exod 26:1-37", "Exod 40:34-38"],
   "claims": [
@@ -17,10 +17,28 @@
       "refs": ["Exod 25:9", "Exod 40:34"]
     },
     {
-      "text": "The Hebrew Bible describes the tabernacle (mishkan, “dwelling place”) as the portable dwelling of God that Israel carried from the Exodus until the conquest of Canaan.",
+      "text": "The Hebrew Bible describes the tabernacle (mishkan, “dwelling place”) as the portable dwelling of God that Israel used from the Exodus until the conquest of Canaan.",
       "certainty": "consensus",
       "sources": ["wikipedia-tabernacle"]
+    },
+    {
+      "text": "The Jewish Encyclopedia describes the tabernacle as a portable, tent-like sanctuary of acacia-wood boards set in silver sockets, used in the wilderness and the early years in Palestine, with a curtain (paroket) dividing the two chambers. Some scholars think it was a later priestly invention; the article finds this less convincing.",
+      "certainty": "debated",
+      "sources": ["rr164b-je-tabernacle"],
+      "positions": [
+        {
+          "label": "A real wilderness tent",
+          "text": "The Jewish Encyclopedia describes a portable, tent-like sanctuary of acacia-wood boards in silver sockets, used in the wilderness and the early years in Palestine.",
+          "sources": ["rr164b-je-tabernacle"]
+        },
+        {
+          "label": "A later priestly invention",
+          "text": "Some scholars think it was a later priestly invention; the article finds this less convincing.",
+          "sources": ["rr164b-je-tabernacle"]
+        }
+      ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

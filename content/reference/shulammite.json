@@ -5,20 +5,20 @@
   "forms": ["Shulamite", "Shulamith"],
   "summary": "The one name, or title, given to the woman of the Song of Songs. No one is sure what it means.",
   "body": [
-    "Only once in the whole Song is the woman given a name. Her friends call, “Come back, come back, O Shulammite!” (Song 6:13). The word has the Hebrew “the” in front of it, so it seems to be a title or a place she comes from, not a personal name.",
-    "Readers have suggested several meanings. It may mean a woman from Shunem, a village in the north, the home of Abishag, the young woman who cared for King David in old age. It may point to Salem, an old name for Jerusalem. Or it may be a female form of Solomon’s name, so that both names mean “peaceful,” and Shulammite is her married name. Later the name Shulamith became a girl’s name and a figure in art and poetry."
+    "Only in one verse of the Song is the woman given a name. Her friends call, “Come back, come back, O Shulammite!” (Song 6:13). The word has the Hebrew “the” in front of it, so it seems to be a title or a place she comes from, not a personal name.",
+    "Readers have suggested several meanings. It may mean a woman from Shunem, a village in the north, the home of Abishag, the young woman who cared for King David in old age. It may point to Salem, an old name for Jerusalem. Or it may be a female form of Solomon’s name, so that both names mean “peaceful,” and Shulammite is her married name."
   ],
   "refs": ["Song 6:13", "1Kgs 1:3"],
   "claims": [
     {
-      "text": "The woman is called the Shulammite only in Song 6:13.",
+      "text": "The woman is called the Shulammite only in Song 6:13 (7:1 in the Hebrew numbering).",
       "certainty": "scripture",
       "refs": ["Song 6:13"]
     },
     {
       "text": "The name may mean a woman of Shunem, a woman of Salem, or a female form of Solomon’s name. Scholars do not agree.",
       "certainty": "debated",
-      "sources": ["wikipedia-shulammite"],
+      "sources": ["wikipedia-shulammite", "rr164a-easton-shulamite"],
       "positions": [
         {
           "label": "A woman of Shunem",
@@ -38,5 +38,6 @@
       ]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -4,9 +4,9 @@
   "placeholder": "artifact-harvest",
   "term": "threshing floor",
   "forms": ["threshing floors", "threshing-floor"],
-  "summary": "A flat, hard patch of ground where harvested grain was beaten loose and tossed in the wind to blow the chaff away. Ruth meets Boaz there at night.",
+  "summary": "A flat, hard patch of ground where grain was beaten or trampled loose, then tossed up so wind blew the chaff away. Ruth meets Boaz.",
   "body": [
-    "After harvest, grain was carried to a threshing floor, a flat patch of hard ground or rock, often on a rise where the wind blew. There the stalks were beaten or trampled to loosen the grain, then tossed in the air so the chaff blew away: winnowing.",
+    "After harvest, grain was carried to a threshing floor, a hard, level patch of ground, usually in an open, windy spot, often on high ground. There the stalks were beaten with a stick or trampled by oxen to loosen the grain, then tossed in the air so the chaff blew away: winnowing.",
     "Naomi tells Ruth that Boaz “is winnowing barley on the threshing floor” that night (Ruth 3:2). He sleeps there after the work, which is how Ruth finds him lying down at the end of the grain pile (Ruth 3:7)."
   ],
   "refs": ["Ruth 3:2-7", "Ruth 3:14"],
@@ -17,10 +17,16 @@
       "refs": ["Ruth 3:2-7"]
     },
     {
-      "text": "A threshing floor is a place where grain is separated from the stalk by trampling or beating.",
+      "text": "A threshing floor is a flattened outdoor surface, usually outside the village in an open, windy spot, where grain is separated from the stalk by beating or trampling.",
       "certainty": "consensus",
       "sources": ["wikipedia-threshing-floor"]
+    },
+    {
+      "text": "The Jewish Encyclopedia says threshing was done by beating with a stick or trampling on a hard, level floor (goren), often by oxen, and the grain was then tossed into the air so the chaff blew away.",
+      "certainty": "consensus",
+      "sources": ["rr164b-je-agriculture"]
     }
   ],
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
