@@ -24,9 +24,9 @@
       "section": "words"
     },
     {
-      "text": "The Table of Nations in Genesis 10 has 70 names; Ronald Hendel reads the number as standing for the whole.",
+      "text": "The Table of Nations in Genesis 10 is counted as seventy peoples, though the text gives no total; Ronald Hendel reads the number as standing for the whole.",
       "certainty": "consensus",
-      "sources": ["wikipedia-generations-of-noah"],
+      "sources": ["wikipedia-generations-of-noah", "rth-b-ej-seventy-nations"],
       "section": "starts"
     },
     {
@@ -101,6 +101,7 @@
     "places": ["babel"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "theme",
     "sections": {
@@ -112,7 +113,7 @@
         "The New Testament's Greek uses ethnos, \"nation\" or \"people\", and its plural is sometimes translated \"Gentiles\". The English word Gentile comes from the Latin gentilis, from gens, \"clan\" or \"people\". Today it usually means someone who is not Jewish.[^wikipedia-gentile]"
       ],
       "starts": [
-        "After the flood, Genesis 10 lists the families that came from Noah's three sons, Shem, Ham and Japheth. It is often called the Table of Nations. It ends: \"From these the nations of the earth spread out after the flood\" (Genesis 10:32). The table has 70 names, and scholars read the number as standing for all the world.[^wikipedia-generations-of-noah]",
+        "After the flood, Genesis 10 lists the families that came from Noah's three sons, Shem, Ham and Japheth. It is often called the Table of Nations. It ends: \"From these the nations of the earth spread out after the flood\" (Genesis 10:32). The table is counted as seventy peoples, though the text gives no total and counts vary.[^rth-b-ej-seventy-nations] Ronald Hendel reads seventy as standing for the whole world.[^wikipedia-generations-of-noah]",
         "Genesis 11 tells how the people at Babel tried to stay together and \"make a name for ourselves\", and God scattered them (Genesis 11:4, 11:9). Right after, God calls Abram and promises, \"all the families of the earth will be blessed through you\" (Genesis 12:3). From the start, Israel's story is meant for the nations."
       ],
       "grows": [
@@ -143,13 +144,13 @@
     },
     "hover": {
       "words": "Hebrew goy, Greek ethnos",
-      "starts": "Noah's sons and the 70 names"
+      "starts": "Noah's sons and the seventy peoples"
     },
     "stats": {
       "starts": [
         {
           "value": "70",
-          "label": "names in the Table of Nations",
+          "label": "peoples in the Table of Nations, usual count",
           "source": "wikipedia-generations-of-noah"
         }
       ]

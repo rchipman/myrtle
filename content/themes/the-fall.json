@@ -62,6 +62,7 @@
     "places": ["eden"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "theme",
     "sections": {
@@ -89,8 +90,8 @@
         "Paul is the New Testament writer who leans on the story most, setting Adam beside Jesus as two heads of humanity. Later Christian thinkers built on him, above all Augustine, the first to use the phrase original sin.[^wikipedia-original-sin]"
       ],
       "mix-ups": [
-        "Genesis never says the fruit was an apple.[^wikipedia-forbidden-fruit] Jewish teachers suggested a grape, wheat or a fig. One explanation for the apple is a Latin pun, since the words for evil and apple are nearly the same. Another study traces the apple to French art of the 1100s, and a woodcut in a 1550 printing of Luther's Bible helped spread it across Europe.[^wikipedia-forbidden-fruit]",
-        "Genesis does not say the serpent is Satan. Later Christian readers identified them, and Revelation calls Satan \"that ancient serpent,\" but Judaism does not hold the identification.[^wikipedia-adam-and-eve]",
+        "Genesis never says the fruit was an apple.[^wikipedia-forbidden-fruit] Jewish teachers suggested a grape, wheat or a fig. One explanation for the apple is a Latin pun, since the words for evil and apple are nearly the same. One scholar traces the apple to French art of the 1100s, and a 1550 printing of Luther's Bible carried a woodcut showing one.[^wikipedia-forbidden-fruit]",
+        "Genesis does not say the serpent is Satan. Later writers linked them: Revelation calls Satan \"that ancient serpent,\" and later Jewish literature also joined or associated the two.[^wikipedia-adam-and-eve][^rth-b-satan-encyclopedia]",
         "Judaism has no doctrine of original sin, and Orthodox Christians accept the Fall but reject inherited guilt.[^wikipedia-fall-of-man] Augustine's view also leaned on a Latin rendering of Romans 5:12, \"in him all sinned,\" where the Greek says \"because all sinned.\"[^wikipedia-original-sin]"
       ],
       "think": [
@@ -110,14 +111,14 @@
       "mix-ups": [
         {
           "value": "1100s",
-          "label": "apple appears in French art, by one study",
+          "label": "apple appears in French art, by one scholar",
           "source": "wikipedia-forbidden-fruit"
         }
       ],
       "grows": [
         {
           "value": "Year 8",
-          "label": "the year of the Fall, by the Book of Jubilees",
+          "label": "year of Eve's temptation, in Jubilees",
           "source": "wikipedia-fall-of-man"
         }
       ]
@@ -129,7 +130,7 @@
       },
       "starts": {
         "kind": "did-you-know",
-        "text": "Genesis never names the fruit. Right after eating, the man and woman sew fig leaves together, and that is why one Jewish teacher argued the forbidden fruit was a fig. Others suggested a grape or wheat.[^wikipedia-forbidden-fruit]"
+        "text": "Genesis never names the fruit. Right after eating, the man and woman sew fig leaves together, and one Jewish teacher argued the forbidden fruit was a fig. Others suggested a grape or wheat.[^wikipedia-forbidden-fruit]"
       }
     }
   }
