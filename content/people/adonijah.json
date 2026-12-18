@@ -7,8 +7,9 @@
   },
   "original": {
     "lang": "hebrew",
-    "text": "אֲדֹנִיָּהוּ",
-    "translit": "ʾAdoniyyahu"
+    "text": "אֲדֹנִיָּהוּ",
+    "translit": "ʾAdoniyyahu",
+    "meaning": "my lord is Yah"
   },
   "aliases": [],
   "placeholder": "young-man",
@@ -18,12 +19,84 @@
     {
       "text": "Adonijah son of Haggith exalted himself and said he would be king.",
       "certainty": "scripture",
-      "refs": ["1Kgs 1:5"]
+      "refs": ["1Kgs 1:5"],
+      "section": "story"
     },
     {
       "text": "He asked Bathsheba to get him Abishag as a wife, and Solomon had Benaiah strike him down.",
       "certainty": "scripture",
-      "refs": ["1Kgs 2:17", "1Kgs 2:25"]
+      "refs": ["1Kgs 2:17", "1Kgs 2:25"],
+      "section": "end"
+    },
+    {
+      "text": "Adonijah was David's fourth son, born in Hebron to Haggith.",
+      "certainty": "scripture",
+      "refs": ["2Sam 3:2-5", "1Chr 3:1-2"],
+      "section": "family"
+    },
+    {
+      "text": "His father had never once corrected him, and he was very handsome, born next after Absalom.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:6"],
+      "section": "character"
+    },
+    {
+      "text": "Joab and Abiathar the priest backed him, while Zadok, Benaiah, Nathan and David's mighty men would not.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:7-8"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "When he heard Solomon had been made king, Adonijah took hold of the horns of the altar, and Solomon sent him home.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 1:49-53"],
+      "section": "story"
+    },
+    {
+      "text": "Did David really promise the throne to Solomon before Adonijah moved?",
+      "certainty": "debated",
+      "refs": ["1Kgs 1:13", "1Kgs 1:17", "1Kgs 1:30"],
+      "sources": ["wikipedia-adonijah"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "A real promise",
+          "text": "Bathsheba and Nathan both remind David of an oath, and David confirms it. Chronicles also has David name Solomon as his heir.",
+          "sources": ["wikipedia-adonijah"]
+        },
+        {
+          "label": "No earlier promise",
+          "text": "Lillian R. Klein argues that Nathan's need to back up Bathsheba's words suggests her claim needed support, and that there may have been no definite promise before.",
+          "sources": ["wikipedia-adonijah"]
+        }
+      ]
+    },
+    {
+      "text": "By the custom of the time, taking a dead king's women was a successor's right, so Solomon read the request for Abishag as a new claim to the crown.",
+      "certainty": "consensus",
+      "refs": ["1Kgs 2:22", "2Sam 16:21-22"],
+      "sources": ["ellicott-1-kings-2"],
+      "section": "end"
+    },
+    {
+      "text": "Ellicott's Commentary saw craft in Adonijah's request, perhaps with a hidden plan behind it.",
+      "certainty": "speculative",
+      "refs": ["1Kgs 2:13-17"],
+      "sources": ["ellicott-1-kings-2"],
+      "section": "character"
+    },
+    {
+      "text": "Some readers count Adonijah as the last of four sons David lost, matching the four lambs of Nathan's parable.",
+      "certainty": "tradition",
+      "refs": ["2Sam 12:6"],
+      "sources": ["wikipedia-adonijah"],
+      "section": "later"
+    },
+    {
+      "text": "Chronicles does not tell of Adonijah's bid. It says David made Solomon king and all David's sons pledged loyalty to him.",
+      "certainty": "scripture",
+      "refs": ["1Chr 23:1", "1Chr 29:24"],
+      "section": "later"
     }
   ],
   "tags": {
@@ -31,5 +104,93 @@
     "people": ["david", "solomon", "joab", "abiathar", "bathsheba", "abishag"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Adonijah was King David's fourth son. When David was old and weak, Adonijah declared himself king, with Joab and Abiathar the priest on his side. But David had Solomon anointed instead, and Adonijah's guests ran. Solomon spared him at first, but when Adonijah asked to marry Abishag, who had cared for David, Solomon had him put to death.[^wikipedia-adonijah]"
+      ],
+      "when-where": [
+        "Adonijah was born in Hebron, where David ruled Judah for seven and a half years before he took Jerusalem (2 Samuel 3:2-5; 5:5). Scholars place David in the tenth or ninth century BC, and the traditional date for him is about 1000 BC.[^wikipedia-david]",
+        "His bid for the throne took place in Jerusalem at the end of David's life. He held his feast by the stone of Zoheleth, next to En-rogel, a spring just outside the city (1 Kings 1:9)."
+      ],
+      "family": [
+        "His mother was Haggith, one of David's wives (2 Samuel 3:4). He was “born next after Absalom” (1 Kings 1:6). Amnon was the firstborn, then a son by Abigail, then Absalom, then Adonijah (1 Chronicles 3:1-2).",
+        "By the time David was old, Amnon and Absalom were dead, and the son by Abigail is never heard of again, so Adonijah saw himself as the next in line.[^wikipedia-adonijah] Solomon was his younger half-brother. His name means “my lord is Yah,” that is, the LORD.[^wikipedia-adonijah]",
+        "Other men named Adonijah appear later: a Levite sent to teach in Judah's towns, and a leader who sealed the covenant in Nehemiah's day (2 Chronicles 17:8; Nehemiah 10:16)."
+      ],
+      "role": [
+        "Adonijah was a prince who tried to be king. He “acquired chariots and horsemen and fifty men to run ahead of him” (1 Kings 1:5), just as Absalom had done before his own revolt (2 Samuel 15:1).",
+        "Nathan told David that the guests were already crying, “Long live King Adonijah!” (1 Kings 1:25). But David never made him king, and his reign lasted only as long as the feast."
+      ],
+      "story": [
+        "David was old and could not keep warm, and a young woman, Abishag the Shunammite, was brought to care for him (1 Kings 1:1-4). Adonijah began to say, “I will be king!” (1 Kings 1:5).",
+        "He sacrificed sheep, oxen and fattened calves at En-rogel and invited his royal brothers and the men of Judah. He left out Nathan the prophet, Benaiah, the mighty men “or his brother Solomon” (1 Kings 1:9-10).",
+        "Nathan warned Bathsheba, and the two of them reminded David that he had sworn Solomon would reign after him (1 Kings 1:11-27). David ordered Solomon anointed at once, and Zadok and Nathan anointed him at Gihon (1 Kings 1:32-40).",
+        "The feast was ending when the ram's horn sounded. Jonathan son of Abiathar ran in with the news, and “all the guests of Adonijah arose in terror and scattered” (1 Kings 1:49).",
+        "Adonijah ran to the altar and took hold of its horns. Solomon promised that if he proved a man of good character, “not a single hair of his will fall to the ground,” and sent him home (1 Kings 1:52-53)."
+      ],
+      "words": [
+        "His first recorded words are his claim: “I will be king!” (1 Kings 1:5).",
+        "His last are softer. “You know that the kingship was mine,” he told Bathsheba. “All Israel expected that I should reign, but the kingship has turned to my brother, for it has come to him from the LORD” (1 Kings 2:15). Then he asked for one thing: “Let him give me Abishag the Shunammite as my wife” (1 Kings 2:17)."
+      ],
+      "character": [
+        "The text gives a short sketch. David “had never once reprimanded him by saying, ‘Why do you act this way?’” and he “was also very handsome” (1 Kings 1:6). The same verse sets him beside Absalom, another handsome son who reached for the throne.",
+        "He was quick to act and quick to give way. He made his move while David still lived, and he bowed to Solomon as soon as he lost (1 Kings 1:53). Whether his last request was innocent is unclear. Ellicott's Commentary heard craft in his words and thought there was perhaps a hidden plan behind them.[^ellicott-1-kings-2]"
+      ],
+      "allies-rivals": [
+        "Two of David's oldest servants backed him: Joab, the army commander, and Abiathar the priest (1 Kings 1:7). His royal brothers and the men of Judah came to his feast (1 Kings 1:9).",
+        "Against him stood “Zadok the priest, Benaiah son of Jehoiada, Nathan the prophet, Shimei, Rei, and David’s mighty men” (1 Kings 1:8), along with Bathsheba. His great rival was Solomon, and Solomon's commander Benaiah carried out his death."
+      ],
+      "end": [
+        "After David died, Adonijah went to Bathsheba and asked her to ask Solomon for Abishag (1 Kings 2:13-18). Solomon heard it as a bid for the throne: “you might as well request the kingdom for him” (1 Kings 2:22).",
+        "Ellicott's Commentary explains why. In that world, taking a dead king's wives was the right of the man who took his place, as when Absalom took David's concubines (2 Samuel 16:21-22).[^ellicott-1-kings-2] Solomon swore that Adonijah would die that day and sent Benaiah, who “struck down Adonijah and he died” (1 Kings 2:25). There was no trial.[^ellicott-1-kings-2]",
+        "Abiathar was then sent home to Anathoth, and Joab, who “had conspired with Adonijah,” fled to the altar and was killed there too (1 Kings 2:26-34)."
+      ],
+      "later": [
+        "No later book looks back on Adonijah's revolt. Chronicles lists him among David's sons but leaves out his bid. It says only that David “installed his son Solomon as king” and that “all of King David’s sons” pledged loyalty to Solomon (1 Chronicles 23:1; 29:24).",
+        "Some readers link his death to Nathan's parable of the poor man's lamb, where David said the rich man “must pay for the lamb four times over” (2 Samuel 12:6). They count four sons David lost: Bathsheba's first child, Amnon, Absalom and Adonijah.[^wikipedia-adonijah]"
+      ],
+      "questions": [
+        "Was Adonijah wrong to think the throne should be his as the oldest living son?",
+        "Why might David's never correcting him matter to the story?",
+        "Was the request for Abishag a harmless wish or a new grab for the crown?"
+      ]
+    },
+    "hover": {
+      "role": "Prince who claimed David's throne",
+      "when-where": "Jerusalem, as David lay dying",
+      "story": "Made himself king; lost to Solomon"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "4th",
+          "label": "of David's sons born in Hebron",
+          "source": "bsb"
+        }
+      ],
+      "story": [
+        {
+          "value": "25 verses",
+          "label": "of 1 Kings 1 and 2 name him",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "look-closer",
+        "text": "Adonijah copied his brother. Absalom got “a chariot with horses and fifty men to run ahead of him” (2 Samuel 15:1). Adonijah got “chariots and horsemen and fifty men to run ahead of him” (1 Kings 1:5).[^bsb]"
+      },
+      "story": {
+        "kind": "in-dispute",
+        "text": "Had David already promised the throne to Solomon? Bathsheba and Nathan say so, and David agrees. Lillian R. Klein argues that Nathan's need to back her up hints there was no firm promise before.[^wikipedia-adonijah]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Abishag had cared for David, but the text says “he had no relations with her” (1 Kings 1:4). Even so, Solomon treated a request to marry her as a claim to the crown.[^ellicott-1-kings-2]"
+      }
+    }
+  }
 }
