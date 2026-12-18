@@ -12,12 +12,17 @@
   },
   "aliases": ["Kos"],
   "placeholder": "place-water",
-  "summary": "An island off southwest Turkey, home of the old medical school of Hippocrates, where Paul's ship stopped on the way to Jerusalem.",
+  "summary": "An island off southwest Turkey, famed for its medical school and as Hippocrates' birthplace. Paul's ship stopped there on the way to Jerusalem.",
   "claims": [
     {
       "text": "They sailed straight to Cos, and the next day to Rhodes.",
       "certainty": "scripture",
       "refs": ["Acts 21:1"]
+    },
+    {
+      "text": "Cos was an island off the coast of Caria in Asia Minor, with a famous hospital and medical school, and it was the birthplace of Hippocrates.",
+      "certainty": "consensus",
+      "sources": ["rp41b-isbe-cos"]
     }
   ],
   "tags": {
@@ -29,5 +34,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

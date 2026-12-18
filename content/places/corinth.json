@@ -11,7 +11,7 @@
     "translit": "Korinthos"
   },
   "placeholder": "place-greco-roman-large",
-  "summary": "A rich Roman colony on the narrow isthmus of Greece, between two seas. Paul founded a church there, stayed a year and a half, and later wrote it the letters 1 and 2 Corinthians.",
+  "summary": "A rich Roman city on the isthmus of Greece. Paul founded a church there and wrote it 1 and 2 Corinthians.",
   "claims": [
     {
       "text": "Acts says Paul went to Corinth and stayed with Aquila and Priscilla.",
@@ -21,7 +21,7 @@
     {
       "text": "Romans was probably written from Corinth.",
       "certainty": "consensus",
-      "sources": ["wikipedia-epistle-to-the-romans", "asbury-romans-origin"]
+      "sources": ["asbury-romans-origin", "wikipedia-epistle-to-the-romans"]
     },
     {
       "text": "Paul stayed in Corinth a year and a half, teaching the word of God.",
@@ -34,7 +34,7 @@
       "refs": ["1Cor 1:2"]
     },
     {
-      "text": "The Roman general Mummius destroyed Corinth in 146 BC. Julius Caesar refounded it as a Roman colony in 44 BC, and it became the capital of the province of Achaea.",
+      "text": "The Roman general Mummius destroyed Corinth in 146 BC. Julius Caesar rebuilt it in 44 BC, and it later became the capital of the province of Achaea.",
       "certainty": "consensus",
       "sources": ["wikipedia-ancient-corinth"]
     },
@@ -54,47 +54,48 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
       "short": [
-        "Corinth was a wealthy trading city on the narrow isthmus that joins the Peloponnese to the rest of Greece. Paul founded a church here on his second journey, stayed “a year and a half” (Acts 18:11), and wrote it at least two letters, 1 and 2 Corinthians. The city the Bible knows was Roman, refounded in 44 BC after Rome had destroyed it a century earlier.[^wikipedia-ancient-corinth]"
+        "Corinth was a wealthy trading city on the narrow isthmus that joins the Peloponnese to the rest of Greece. Paul founded a church here on his second journey, stayed “a year and a half” (Acts 18:11), and wrote it at least two letters, 1 and 2 Corinthians. The city the Bible knows was Roman, rebuilt in 44 BC after Rome had destroyed it a century earlier.[^wikipedia-ancient-corinth]"
       ],
       "today": [
-        "Ancient Corinth is a village and archaeological site on the Peloponnese, about 80 km west of Athens. The modern city of Corinth lies roughly 7 km to the northeast.[^wikipedia-ancient-corinth] Above the ruins stands the Acrocorinth, the steep hill that served as the city's fortress.[^wikipedia-acrocorinth]"
+        "Ancient Corinth is a village and archaeological site on the Peloponnese, roughly halfway between Athens and Sparta. The modern city of Corinth lies about 5 km to the northeast.[^wikipedia-ancient-corinth] Above the ruins stands the Acrocorinth, the steep hill that served as the city's fortress.[^wikipedia-acrocorinth]"
       ],
       "size": [
-        "Corinth was among the larger cities of Roman Greece. As the capital of the province of Achaea, it was a city of colonists, freedmen, traders and visitors, with a population in the tens of thousands.[^wikipedia-ancient-corinth] Paul's letters speak to a church of mixed background, with few of the rich and wise (1 Corinthians 1:26)."
+        "Corinth was among the larger cities of Greece, later the capital of the province of Achaea, and under Rome its people were a mixed population of Romans, Greeks and Jews.[^wikipedia-ancient-corinth] Paul tells the church that not many of them were wise, powerful or well-born by worldly standards (1 Corinthians 1:26)."
       ],
       "setting": [
-        "The isthmus is only a few kilometers wide. Corinth sat just south of it, with two harbors: Lechaeum on the Gulf of Corinth to the west, and Cenchreae on the Saronic Gulf to the east.[^wikipedia-ancient-corinth] Ships' cargoes, and sometimes the ships themselves, were dragged across on a stone track, the Diolkos.[^wikipedia-ancient-corinth] The Acrocorinth rises 575 m above the plain.[^wikipedia-acrocorinth] A canal cutting the isthmus, about 6.3 km long, opened only in 1893.[^wikipedia-corinth-canal]"
+        "The isthmus is only a few kilometers wide. Corinth sat just south of it, with two harbors: Lechaeum on the Gulf of Corinth to the west, and Cenchreae on the Saronic Gulf to the east.[^wikipedia-ancient-corinth] Ships' cargoes, and sometimes the ships themselves, were dragged across on a stone track, the Diolkos.[^wikipedia-ancient-corinth] The Acrocorinth, a great rock, rises steeply above the plain.[^wikipedia-acrocorinth] A canal cutting the isthmus, about 6 km long, opened only in 1893.[^wikipedia-corinth-canal]"
       ],
       "rulers": [
-        "Greek city-state, from the 8th century BC. Destroyed by the Roman general Mummius in 146 BC. Refounded by Julius Caesar in 44 BC as a Roman colony. From 27 BC the capital of the province of Achaea, governed by a proconsul, as Acts 18:12 notes.[^wikipedia-ancient-corinth]"
+        "Greek city-state, strongest under the tyrants of the 7th century BC. Destroyed by the Roman general Mummius in 146 BC. Rebuilt in 44 BC, under Julius Caesar, as a Roman city. Later the capital of the province of Achaea, governed by a proconsul, as Acts 18:12 notes.[^wikipedia-ancient-corinth]"
       ],
       "history": [
-        "Corinth rose in the 7th and 6th centuries BC as a trading and colonizing power and a rival of Athens and Sparta.[^wikipedia-ancient-corinth] After the Roman destruction the site lay mostly empty for a century.[^wikipedia-ancient-corinth] The new Roman city drew colonists, many of them freed slaves from Italy, and quickly grew rich again.[^wikipedia-ancient-corinth]"
+        "Corinth rose in the 7th and 6th centuries BC as a trading and colonizing power, and in classical times rivaled Athens and Thebes in wealth.[^wikipedia-ancient-corinth] After the Roman destruction the site stayed largely deserted until Caesar rebuilt it.[^wikipedia-ancient-corinth] Under Rome it became a major city again.[^wikipedia-ancient-corinth]"
       ],
       "events": [
         "Paul arrived, found Aquila and Priscilla, “and he stayed and worked with them because they were tentmakers by trade” (Acts 18:1-3).",
         "Crispus, the synagogue leader, believed with his whole household (Acts 18:8). The Lord spoke to Paul in a vision, “Do not be afraid; keep on speaking” (Acts 18:9).",
         "The Jews brought Paul before the judgment seat of Gallio, the proconsul, who dismissed the case (Acts 18:12-17).",
-        "Paul left from Cenchrea, bound for Syria (Acts 18:18). Romans was probably written from Corinth.[^wikipedia-epistle-to-the-romans]"
+        "Paul left from Cenchrea, bound for Syria (Acts 18:18). Romans was probably written from Corinth.[^asbury-romans-origin]"
       ],
       "people": [
         "Aquila and Priscilla, the tentmaker couple from Rome. Crispus and Sosthenes, synagogue leaders (Acts 18:8, 17). Titius Justus, Gaius and Stephanas, who hosted or served the church. Erastus, “the city treasurer” (Romans 16:23). Apollos, who preached here after Paul (Acts 18:27; 19:1; 1 Corinthians 1:12)."
       ],
       "stood": [
-        "The forum was a large open square, ringed by shops and temples. Near the middle of the forum stood a raised platform, the bema, a seat of judgment; Gallio may have sat there (Acts 18:12). The Temple of Apollo, from about 540 BC, still has seven of its stone columns standing. Fountains, a theater and a market (macellum) complete the picture.[^wikipedia-ancient-corinth]"
+        "The forum was a large open square, ringed by shops and temples. Near the middle of the forum stood a raised platform, the bema, a seat of judgment; Gallio may have sat there (Acts 18:12). The Temple of Apollo, from the mid-6th century BC, still has seven of its stone columns standing. Fountains and a theater complete the picture.[^wikipedia-ancient-corinth]"
       ],
       "daily-life": [
-        "Corinth lived on trade, harbor fees and crafts such as bronze and pottery. The Isthmian Games, held every two years nearby, drew crowds, and Paul uses their races as a picture: “in a race all the runners run, but only one receives the prize” (1 Corinthians 9:24).[^wikipedia-ancient-corinth] Paul himself worked at his trade here, as a tentmaker (Acts 18:3)."
+        "Corinth lived on the trade that crossed the isthmus. The Isthmian Games, founded near it in 581 BC, were a great Greek festival, and Paul uses their races as a picture: “in a race all the runners run, but only one receives the prize” (1 Corinthians 9:24).[^wikipedia-ancient-corinth] Paul himself worked at his trade here, as a tentmaker (Acts 18:3)."
       ],
       "archaeology": [
-        "The American School of Classical Studies at Athens has dug at Corinth since 1896, and its finds fill the museum on site.[^wikipedia-ancient-corinth] A paving inscription found in 1929 near the theater names Erastus, who paid for the pavement as an aedile, an official of the city; some think he is the man in Romans 16:23.[^wikipedia-erastus-of-corinth] An inscription at Delphi dates Gallio's term to about AD 51 to 52, which helps fix the date of Paul's stay.[^wikipedia-gallio]"
+        "The American School of Classical Studies at Athens has dug at Corinth since 1896, and its finds fill the museum on site.[^wikipedia-ancient-corinth] A paving inscription found in 1928 to 1929 near the theater names Erastus, who paid for the pavement as an aedile, an official of the city; some think he is the man in Romans 16:23.[^wikipedia-erastus-of-corinth] An inscription at Delphi dates Gallio's term to about AD 51 to 52, which helps fix the date of Paul's stay.[^wikipedia-gallio]"
       ],
       "visiting": [
-        "The site is open, with the forum, the bema, the Temple of Apollo and a museum, and the Acrocorinth can be climbed for a view over the isthmus.[^wikipedia-ancient-corinth][^wikipedia-acrocorinth] The canal, a short drive to the east, is a worthwhile stop.[^wikipedia-corinth-canal]"
+        "The site has the Temple of Apollo, the bema and a museum, and the Acrocorinth overlooks the isthmus.[^wikipedia-ancient-corinth][^wikipedia-acrocorinth] The canal lies to the east.[^wikipedia-corinth-canal]"
       ]
     },
     "hover": {
@@ -104,12 +105,7 @@
     "stats": {
       "setting": [
         {
-          "value": "575 m",
-          "label": "Acrocorinth above the plain",
-          "source": "wikipedia-acrocorinth"
-        },
-        {
-          "value": "6.3 km",
+          "value": "6 km",
           "label": "the canal across the isthmus, opened 1893",
           "source": "wikipedia-corinth-canal"
         }
@@ -117,7 +113,7 @@
       "rulers": [
         {
           "value": "146 / 44 BC",
-          "label": "destroyed by Rome; refounded by Caesar",
+          "label": "destroyed by Rome; rebuilt under Caesar",
           "source": "wikipedia-ancient-corinth"
         }
       ],
@@ -132,11 +128,11 @@
     "callouts": {
       "events": {
         "kind": "look-closer",
-        "text": "The Delphi inscription naming Gallio as proconsul gives one of the firmest dates in Paul's life, about AD 51 to 52, and with it the date of this stay.[^wikipedia-gallio]"
+        "text": "The Delphi inscription naming Gallio as proconsul gives a fixed point for Paul's life, about AD 51 to 52, and so helps date this stay.[^wikipedia-gallio]"
       },
       "daily-life": {
         "kind": "in-dispute",
-        "text": "Corinth's name for vice is old. The geographer Strabo says a thousand temple slaves served Aphrodite on the Acrocorinth, but he is describing the Greek city, and many scholars doubt that the practice carried on in Roman times.[^wikipedia-ancient-corinth]"
+        "text": "Corinth's name for vice is old. Our evidence for a temple of Aphrodite with about a thousand women attached to it comes from classical and earlier times, not from the Roman city Paul knew, which was rebuilt in 44 BC. What it shows for his day is unclear.[^wikipedia-ancient-corinth]"
       },
       "archaeology": {
         "kind": "did-you-know",

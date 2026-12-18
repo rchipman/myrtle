@@ -27,6 +27,13 @@
       "section": "events"
     },
     {
+      "text": "The Barada, probably the Abanah of 2 Kings 5:12, runs through Damascus and waters the fertile plain of the Ghouta around it; the Pharpar is taken to be the Nahr el-Awaj to the south.",
+      "certainty": "consensus",
+      "refs": ["2Kgs 5:12"],
+      "sources": ["rp41b-isbe-damascus"],
+      "section": "setting"
+    },
+    {
       "text": "Damascus is one of the oldest continuously inhabited cities in the world.",
       "certainty": "consensus",
       "sources": ["wikipedia-damascus"],
@@ -92,6 +99,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -106,7 +114,7 @@
         "In the time of Israel's kings it was the capital of a kingdom, and under Hazael it ruled much of Syria and the land of Israel.[^wikipedia-hazael]"
       ],
       "setting": [
-        "Damascus sits on a high plain at the eastern foot of the Anti-Lebanon mountains, with Mount Qasioun above it.[^wikipedia-damascus] The Barada River runs down from the mountains and waters the Ghouta, the irrigated oasis that surrounds the city.[^wikipedia-damascus] The Bible speaks of “the Desert of Damascus” (1 Kings 19:15).",
+        "Damascus sits on a high plain at the eastern foot of the Anti-Lebanon mountains, with Mount Qasioun above it.[^wikipedia-damascus] The Barada River runs down from the mountains and waters the Ghouta, the irrigated oasis that surrounds the city.[^wikipedia-damascus][^rp41b-isbe-damascus] The Bible speaks of “the Desert of Damascus” (1 Kings 19:15).",
         "The commander Naaman was proud of the water: “Are not the Abanah and Pharpar, the rivers of Damascus, better than all the waters of Israel?” (2 Kings 5:12)."
       ],
       "rulers": [

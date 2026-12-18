@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "place-mesopotamian-medium",
-  "summary": "A city and river crossing on the Euphrates, on today's border of Turkey and Syria. There Nebuchadnezzar defeated Pharaoh Neco in about 605 BC.",
+  "summary": "A city and river crossing on the Euphrates, near today's border of Turkey and Syria. There Nebuchadnezzar defeated Pharaoh Neco in about 605 BC.",
   "claims": [
     {
       "text": "Neco marched up to fight at Carchemish by the Euphrates, and Josiah went out to confront him.",
@@ -28,6 +28,11 @@
       "text": "At the battle of Carchemish in about 605 BC, the Babylonians under Nebuchadnezzar defeated Egypt and the last of the Assyrian army.",
       "certainty": "consensus",
       "sources": ["wikipedia-battle-of-carchemish"]
+    },
+    {
+      "text": "Carchemish was a very old Hittite city on the west bank of the Euphrates, identified with Jerablus.",
+      "certainty": "consensus",
+      "sources": ["rp41a-isbe-carchemish"]
     }
   ],
   "tags": {
@@ -41,5 +46,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

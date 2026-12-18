@@ -11,7 +11,7 @@
     "translit": "Cappadocia"
   },
   "placeholder": "place-greco-roman-small",
-  "summary": "A high inland region of central Asia Minor, in today's Turkey. People from Cappadocia were in Jerusalem at Pentecost, and 1 Peter is addressed to believers there.",
+  "summary": "A large inland region of eastern Asia Minor, in today's Turkey. Cappadocians were in Jerusalem at Pentecost, and 1 Peter is addressed to believers there.",
   "claims": [
     {
       "text": "Visitors from Cappadocia were in Jerusalem at Pentecost and heard the apostles in their own languages.",
@@ -27,6 +27,11 @@
       "text": "Cappadocia became a Roman province in AD 17 under the emperor Tiberius, after the death of its last king, Archelaus. Its capital was Caesarea.",
       "certainty": "consensus",
       "sources": ["wikipedia-cappadocia-roman-province"]
+    },
+    {
+      "text": "Cappadocia was a large province in the east of Asia Minor, and Christianity reached it early.",
+      "certainty": "consensus",
+      "sources": ["rp41a-easton-cappadocia"]
     }
   ],
   "tags": {
@@ -39,5 +44,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -20,9 +20,13 @@
       "refs": ["Matt 11:20-21", "Luke 10:13"]
     },
     {
-      "text": "Chorazin stood on the Korazim Plateau above the north shore of the Sea of Galilee, about 2.5 miles (4 km) from Capernaum. Its ruins, built mostly of black basalt, have a synagogue at the center.",
+      "text": "Chorazin stood on the Korazim Plateau above the north shore of the Sea of Galilee, about 2.5 miles (4 km) from Capernaum. Its surviving ruins, mostly from the 3rd and 4th centuries AD, are built of black basalt and have a synagogue at the center.",
       "certainty": "consensus",
-      "sources": ["wikipedia-chorazin"]
+      "sources": [
+        "wikipedia-chorazin",
+        "rp41a-isbe-chorazin",
+        "rp41a-easton-chorazin"
+      ]
     }
   ],
   "tags": {
@@ -36,5 +40,6 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

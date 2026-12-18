@@ -13,7 +13,7 @@
   },
   "aliases": ["Chaldeans", "Chaldees", "Kasdim", "Leb-kamai"],
   "placeholder": "place-mesopotamian-large",
-  "summary": "The marshy land of far southern Mesopotamia, home of the Chaldean tribes. In the Bible the Chaldeans often means the Babylonians, the empire that took Jerusalem.",
+  "summary": "The marshy far south of Mesopotamia, home of the Chaldean tribes. In the Bible “the Chaldeans” often means the Babylonians, who took Jerusalem.",
   "claims": [
     {
       "text": "God tells Habakkuk he is raising up the Chaldeans, a ruthless nation that seizes homes not its own.",
@@ -28,9 +28,9 @@
       "section": "events"
     },
     {
-      "text": "Chaldean tribes settled in the far south of Babylonia between about 1000 and 800 BC. Later, the Hebrew Bible used the name for all of Babylonia and its people.",
+      "text": "Chaldean tribes settled in the far south of Babylonia between about 940 and 855 BC. Later, the Hebrew Bible used the name for all of Babylonia and its people.",
       "certainty": "consensus",
-      "sources": ["wikipedia-chaldea"],
+      "sources": ["wikipedia-chaldea", "rp41a-easton-chaldea"],
       "section": "peoples"
     },
     {
@@ -120,6 +120,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
@@ -205,8 +206,8 @@
       "rulers": [
         {
           "value": "626–539 BC",
-          "label": "the Chaldean dynasty in Babylon",
-          "source": "wikipedia-chaldea"
+          "label": "the Neo-Babylonian, or “Chaldean,” empire",
+          "source": "wikipedia-neo-babylonian-empire"
         },
         {
           "value": "43 years",

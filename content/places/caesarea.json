@@ -12,7 +12,7 @@
   },
   "aliases": ["Caesarea Maritima", "Straton's Tower", "Qisarya"],
   "placeholder": "place-greco-roman-large",
-  "summary": "Herod the Great's harbor city on the coast of Israel, the seat of Rome's governors. Cornelius lived here, Philip settled here and Paul was held here for two years.",
+  "summary": "Herod the Great's harbor city on Israel's coast, seat of Rome's governors. Cornelius lived here, Philip settled here and Paul was held here two years.",
   "claims": [
     {
       "text": "Cornelius, a centurion, lived at Caesarea.",
@@ -27,7 +27,11 @@
     {
       "text": "Herod the Great built Caesarea and its harbor from about 22 to 10 BC and named it for Augustus.",
       "certainty": "consensus",
-      "sources": ["wikipedia-caesarea-maritima", "wikipedia-herod-the-great"],
+      "sources": [
+        "wikipedia-caesarea-maritima",
+        "wikipedia-herod-the-great",
+        "rp41a-easton-caesarea"
+      ],
       "section": "history"
     },
     {
@@ -49,13 +53,13 @@
       "section": "stood",
       "positions": [
         {
-          "label": "Herod's work",
-          "text": "The aqueduct was part of Herod's original building of the city.",
+          "label": "Probably Flavian",
+          "text": "The building style and plaster of its first channel point to a date after Herod's time, probably in the Flavian period (AD 69-96).",
           "sources": ["wikipedia-caesarea-maritima"]
         },
         {
-          "label": "Later, probably Flavian",
-          "text": "The building style and plaster of its first channel point to a date after Herod, probably in the late first century AD.",
+          "label": "Any time before Hadrian",
+          "text": "The first channel can be dated only to some point between the dedication of the city (about 10 BC) and Hadrian's reign (AD 117-138).",
           "sources": ["wikipedia-caesarea-maritima"]
         }
       ]
@@ -90,17 +94,18 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Caesarea was the harbor city that Herod the Great built on the coast of Judea and named for the emperor Augustus. It became the seat of Rome's governors, Pontius Pilate among them.[^wikipedia-caesarea-maritima] In Acts it is where Peter preached to Cornelius, the first Gentile household to receive the Spirit, and where Paul was held for two years before he appealed to Caesar (Acts 10; Acts 24:27)."
       ],
       "today": [
-        "The ruins lie on Israel's Mediterranean coast, on the western edge of the Sharon plain. Since 2011 they have been part of Caesarea National Park.[^wikipedia-caesarea-maritima] The modern town of Caesarea was founded in 1952, one to two kilometers north of the old city, and Kibbutz Sdot Yam lies just to the south.[^wikipedia-caesarea-maritima]",
+        "The ruins lie on Israel's Mediterranean coast, on the western edge of the Sharon plain. Since 2011 they have been part of Caesarea National Park.[^wikipedia-caesarea-maritima] The modern town of Caesarea was founded in 1952, just north of the old city, and Kibbutz Sdot Yam lies just to the south.[^wikipedia-caesarea-maritima]",
         "Before that the site held a small Arab fishing village called Qisarya, settled in 1880 by Muslim refugees from Bosnia. Its people left or were forced out in the 1948 war, and most of its houses were torn down.[^wikipedia-caesarea-maritima]"
       ],
       "size": [
-        "Caesarea was a city, not a town. It grew fast and became the largest city in Roman Judea, with an estimated 125,000 people living across about 3.7 square kilometers.[^wikipedia-caesarea-maritima] That figure is a modern estimate, not a count. By the time of the Crusades, the walled town had shrunk to less than a sixth of its Byzantine size.[^wikipedia-caesarea-maritima]"
+        "Caesarea was a city, not a town. It grew fast and became the largest city in Roman Judea, with an estimated 125,000 people living across about 3.7 square kilometers.[^wikipedia-caesarea-maritima] That figure is a rough modern estimate, not a count. By the Fatimid period the city's enclosed area had shrunk by more than 85 percent from its Byzantine size.[^wikipedia-caesarea-maritima]"
       ],
       "setting": [
         "Caesarea sits on a flat, open coast with no natural bay. Earlier there had been only a small Phoenician trading post called Straton's Tower.[^wikipedia-caesarea-maritima] To give ships a safe place to anchor, Herod had to build a harbor out into the open sea. Fresh water came from springs at the foot of Mount Carmel to the northeast, carried by long aqueducts.[^wikipedia-caesarea-maritima]",
@@ -123,11 +128,11 @@
       ],
       "people": [
         "Herod the Great built the city, and his grandson Herod Agrippa I died there.[^wikipedia-herod-the-great][^wikipedia-herod-agrippa-i] Roman governors such as Pontius Pilate, Felix and Festus ruled Judea from Caesarea.[^wikipedia-caesarea-maritima][^wikipedia-pontius-pilate] Cornelius the centurion and Philip the evangelist both lived there.[^wikipedia-cornelius][^wikipedia-philip-the-evangelist]",
-        "Later, the scholar Origen wrote much of his work in Caesarea. One book was the Hexapla, which set six versions of the Old Testament side by side.[^wikipedia-origen] Eusebius, the first great church historian, was bishop there. The priest Pamphilus built up its famous library.[^wikipedia-library-of-caesarea]"
+        "Later, the scholar Origen wrote much of his work in Caesarea. One book was the Hexapla, which set the Hebrew Old Testament and several Greek versions side by side.[^wikipedia-origen] Eusebius, the first great church historian, was bishop there.[^rp41a-isbe-caesarea] The priest Pamphilus built up its famous library.[^wikipedia-library-of-caesarea]"
       ],
       "stood": [
         "Herod's harbor, called Sebastos, was one of the great building feats of its age. Builders poured underwater concrete made with volcanic ash shipped from Italy to make two breakwaters, the southern one about 500 meters long.[^wikipedia-caesarea-maritima] Josephus said it was as large as Piraeus, the harbor of Athens. Today its broken breakwaters lie more than 5 meters underwater.[^wikipedia-caesarea-maritima]",
-        "Herod also built a temple to Roma and Augustus on a platform facing the harbor, a palace on a rocky point jutting into the sea, and a theater overlooking the Mediterranean.[^wikipedia-caesarea-maritima] There was a hippodrome for chariot races, markets, baths and wide streets. A high aqueduct brought water from Mount Carmel's springs, built by Herod or, as many now think, by later builders, and in Byzantine times an eight-sided church rose on the old temple's platform.[^wikipedia-caesarea-maritima]"
+        "Herod also built a temple to Roma and Augustus on a raised platform, a palace on a rocky point jutting into the sea, and a theater overlooking the Mediterranean.[^wikipedia-caesarea-maritima] There was a hippodrome for chariot races, markets, baths and wide streets. A high aqueduct brought water from Mount Carmel's springs, built after Herod's time, probably under the Flavian emperors, if the style and plaster of its first channel are a guide, and in Byzantine times an eight-sided church rose on the old temple's platform.[^wikipedia-caesarea-maritima]"
       ],
       "daily-life": [
         "Caesarea lived on trade. It was mainly a commercial city, and its harbor linked Judea with the whole Mediterranean.[^wikipedia-caesarea-maritima] It was also Rome's base in the region, so soldiers, officials and the governor's staff were a large part of city life. The governor worked from a praetorium, an official headquarters, like the one where Paul was held (Acts 23:35).[^wikipedia-caesarea-maritima]",
@@ -135,7 +140,7 @@
       ],
       "archaeology": [
         "Large-scale digs began in the 1950s and 1960s and still go on, led mostly by American and Israeli teams.[^wikipedia-caesarea-maritima] They have uncovered the theater, the temple platform, the hippodrome, the aqueducts, a governor's praetorium, Byzantine mosaics, and the walls and moat of the Crusader town.[^wikipedia-caesarea-maritima]",
-        "The most famous find came in June 1961. An Italian team digging in the theater found a reused limestone block bearing the name of Pontius Pilate. It is the only inscription from Pilate's own lifetime that names him.[^wikipedia-pilate-stone] In 2015 divers found about 2,000 gold coins on the seabed, probably from the Fatimid period.[^wikipedia-caesarea-maritima]"
+        "The most famous find came in June 1961. An Italian team digging in the theater found a reused limestone block bearing the name of Pontius Pilate. It is the only record of Pilate from his own lifetime.[^wikipedia-pilate-stone] In 2015 divers found about 2,000 gold coins on the seabed, probably from the Fatimid period.[^wikipedia-caesarea-maritima]"
       ],
       "visiting": [
         "Caesarea National Park takes in the Roman theater, Herod's palace by the sea, the hippodrome, the Crusader walls and moat, and the harbor.[^wikipedia-caesarea-maritima] The original Pilate Stone is in the Israel Museum in Jerusalem, and a replica stands in Caesarea.[^wikipedia-pilate-stone]",
@@ -194,7 +199,7 @@
     "callouts": {
       "archaeology": {
         "kind": "look-closer",
-        "text": "The Pilate Stone was not found where it was first set up. It had been reused in the 300s as a step in a stairway behind the theater. Its damaged words dedicate a building, probably a temple, to the emperor Tiberius, and name Pilate as prefect of Judea.[^wikipedia-pilate-stone]"
+        "text": "The Pilate Stone was not found where it was first set up. It had been reused in the 300s as a block in a stairway behind the theater. Its damaged words name a Tiberieum, probably a temple of Tiberius, dedicated to the Divine Augusti, and name Pilate as prefect of Judea.[^wikipedia-pilate-stone]"
       },
       "history": {
         "kind": "in-dispute",
@@ -202,11 +207,11 @@
       },
       "stood": {
         "kind": "in-dispute",
-        "text": "Who built the high aqueduct? Many once credited Herod. Studies of its first channel suggest it was built after his time, probably in the late first century AD, though the exact date is still debated.[^wikipedia-caesarea-maritima]"
+        "text": "When was the high aqueduct built? Studies of its first channel suggest it came after Herod's time, probably in the late first century AD, though the exact date is not settled.[^wikipedia-caesarea-maritima]"
       },
       "events": {
         "kind": "did-you-know",
-        "text": "Josephus also tells of Agrippa's sudden death at games in Caesarea. His account differs in details from Acts, but both say he fell ill after accepting praise as a god.[^wikipedia-herod-agrippa-i]"
+        "text": "Josephus also tells of Agrippa's sudden death at games in Caesarea. His account differs from Acts in details, but both place it after a crowd praised him as more than human.[^wikipedia-herod-agrippa-i]"
       }
     }
   }

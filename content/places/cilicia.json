@@ -11,7 +11,7 @@
     "translit": "Kilikia"
   },
   "placeholder": "place-plain",
-  "summary": "The coastal plain in the southeast corner of today's Turkey, between the Taurus Mountains and the sea. Its chief city was Tarsus, where Paul was born.",
+  "summary": "The coastal plain in the southeast corner of today's Turkey, between the Taurus Mountains and the sea. Its chief city was Tarsus, Paul's birthplace.",
   "claims": [
     {
       "text": "Paul told the Roman commander he was a Jew from Tarsus in Cilicia.",
@@ -42,6 +42,7 @@
     "people": ["paul", "barnabas", "silas", "stephen"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -57,11 +58,11 @@
       ],
       "rulers": [
         "In the late Bronze Age the kingdom of Kizzuwatna held the plain, until the Hittites took it over. The Assyrians conquered the region in the 700s BC. Their name for part of it, Hilakku, gave the name Cilicia.[^wikipedia-cilicia]",
-        "Later kings ruling from Tarsus became vassals of Persia in about 542 BC. Alexander the Great came through the Cilician Gates about 333 BC.[^wikipedia-cilicia] Greeks settled there in numbers after his conquest.[^easton-cilicia]",
+        "Later kings ruling from Tarsus became vassals of Persia in about 542 BC. Persian rule ended in 333 BC with the Macedonian conquest under Alexander the Great.[^wikipedia-cilicia] Many Greeks settled there afterward, drawn by its mild climate.[^easton-cilicia]",
         "Pirates from Rough Cilicia troubled the seas until the Roman general Pompey defeated them in 67 BC.[^wikipedia-cilicia] Rome then ruled Cilicia, and Easton's dictionary dates the province from that year.[^easton-cilicia] In Paul's day, parts of it were given to a client king and the rest was joined to the province of Syria. Later in the first century the emperor Vespasian made it one province again, with Tarsus as its capital.[^wikipedia-cilicia]"
       ],
       "history": [
-        "Christianity came to Cilicia early. Acts names the region seven times and Galatians once.[^wikipedia-cilicia]",
+        "Christianity came to Cilicia early. Both Acts and Galatians name the region.[^wikipedia-cilicia]",
         "In the Middle Ages, Armenians founded a kingdom in Cilicia, around 1080 by most accounts. Under Levon II, who reigned from 1187 to 1219, its capital was Sis.[^wikipedia-cilicia] The Mamluks of Egypt took Adana and Tarsus in 1359, and the Ottomans later ruled the region.[^wikipedia-cilicia]"
       ],
       "events": [
@@ -98,17 +99,10 @@
           "source": "wikipedia-cilicia"
         }
       ],
-      "events": [
-        {
-          "value": "7",
-          "label": "times Acts names Cilicia",
-          "source": "wikipedia-cilicia"
-        }
-      ],
       "rulers": [
         {
           "value": "333 BC",
-          "label": "Alexander crosses the Cilician Gates",
+          "label": "Persian rule in Cilicia ends",
           "source": "wikipedia-cilicia"
         }
       ]

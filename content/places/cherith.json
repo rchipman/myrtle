@@ -12,10 +12,10 @@
   },
   "aliases": [],
   "placeholder": "place-river",
-  "summary": "A brook east of the Jordan where Elijah hid during the drought and ravens brought him food. Its site is not known.",
+  "summary": "A brook by the Jordan where Elijah hid during the drought and ravens brought him food. Its site is not known.",
   "claims": [
     {
-      "text": "The LORD told Elijah to hide by the Brook of Cherith, east of the Jordan, and the ravens brought him bread and meat.",
+      "text": "The LORD told Elijah to hide by the Brook of Cherith, “east of the Jordan” (or “facing the Jordan”), and the ravens brought him bread and meat.",
       "certainty": "scripture",
       "refs": ["1Kgs 17:3-6"]
     },
@@ -25,9 +25,9 @@
       "refs": ["1Kgs 17:7"]
     },
     {
-      "text": "Its location is uncertain; one tradition links it with Wadi Qelt near Jericho.",
+      "text": "Its location is uncertain. Some identify it with Wadi Qelt near Jericho; others look for a ravine in Gilead, east of the Jordan.",
       "certainty": "speculative",
-      "sources": ["wikipedia-cherith"]
+      "sources": ["rp41a-easton-cherith"]
     }
   ],
   "tags": {
@@ -41,5 +41,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
