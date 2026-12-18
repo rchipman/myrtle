@@ -75,6 +75,28 @@
           "sources": ["wikipedia-balm-of-gilead"]
         }
       ]
+    },
+    {
+      "text": "Gilead's extent was disputed: broadly it covered central Transjordan on both sides of the Jabbok, narrowly only the part north of it.",
+      "certainty": "debated",
+      "sources": ["rpd-ej-gilead"],
+      "positions": [
+        {
+          "label": "Broad Gilead",
+          "text": "The name covered central Transjordan on both sides of the Jabbok.",
+          "sources": ["rpd-ej-gilead"]
+        },
+        {
+          "label": "Narrow Gilead",
+          "text": "The name covered only the part north of the Jabbok.",
+          "sources": ["rpd-ej-gilead"]
+        }
+      ]
+    },
+    {
+      "text": "In 733 BC Tiglath-pileser III of Assyria conquered Gilead and exiled many of its people.",
+      "certainty": "consensus",
+      "sources": ["rpd-ej-gilead", "wikipedia-gilead"]
     }
   ],
   "tags": {
@@ -100,6 +122,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
@@ -107,8 +130,8 @@
         "Gilead was the high hill country east of the Jordan River, in what is now northern Jordan.[^wikipedia-gilead] Jacob and Laban made peace there over a heap of stones, and the tribes of Reuben, Gad and half of Manasseh settled its pastures. It was home to Jephthah and to the prophet Elijah. It was famous for its balm, a healing resin that Jeremiah turned into a picture of the cure his people would not take (Jeremiah 8:22)."
       ],
       "today": [
-        "Gilead is the old name for the mountainous northern part of the land east of the Jordan, now in the Kingdom of Jordan. It roughly matches four modern governorates: Irbid, Ajloun, Jerash and Balqa.[^wikipedia-gilead] It never had a fixed eastern edge, and the Bible sometimes stretches the name to cover all the land east of the Jordan.[^wikipedia-gilead][^wikipedia-perea]",
-        "The Zarqa River, which rises at a spring just northeast of Amman, is the biblical Jabbok, the river that cut Gilead in two.[^wikipedia-zarqa-river][^wikipedia-gilead] Its basin holds the most crowded land east of the Jordan today.[^wikipedia-zarqa-river]"
+        "Gilead is the old name for the mountainous northern part of the land east of the Jordan, now in the Kingdom of Jordan. It roughly matches four modern governorates: Irbid, Ajloun, Jerash and Balqa.[^wikipedia-gilead] It never had a fixed eastern edge, and the Bible sometimes stretches the name to cover all the land east of the Jordan.[^wikipedia-gilead][^wikipedia-perea] In a narrow sense the name meant only the part north of the Jabbok, and scholars disagree about its original extent.[^rpd-ej-gilead]",
+        "The Zarqa River, which rises at a spring just northeast of Amman, is the biblical Jabbok, the river that cut Gilead in two.[^wikipedia-zarqa-river][^wikipedia-gilead] Its watershed holds the most densely populated land east of the Jordan today.[^wikipedia-zarqa-river]"
       ],
       "landscape": [
         "Gilead is hill country, cut by deep valleys that run west down to the Jordan. Its highest point, Maqta' al Qurmeya on Jabal Ajlun, stands about 1,200 m above sea level.[^wikipedia-gilead] The Bible calls it “the hill country of Gilead” (Genesis 31:21), and the Song of Songs pictures a flock of goats “streaming down Mount Gilead” (Song of Songs 4:1).",
@@ -122,19 +145,19 @@
       "peoples": [
         "Before Israel came, Amorite kings ruled it.[^wikipedia-gilead] Moses gave the land to Reuben, Gad and half the tribe of Manasseh (Deuteronomy 3:12-13). The clan of Machir son of Manasseh “went to Gilead, captured it, and drove out the Amorites who were there” (Numbers 32:39).",
         "Ammonites pressed on it from the east, and Arameans from the north; in some periods Ammon and Moab held parts of the south.[^wikipedia-gilead] Its own people were known as Gileadites, among them Jair, Jephthah and Barzillai (Judges 10:3; 11:1; 2 Samuel 17:27).",
-        "At Tell Deir Alla, in the Jordan Valley in the Balqa governorate, digs in 1967 found a text written in ink on a plaster wall between about 880 and 770 BC. It tells of visions of Balaam son of Beor, the seer of Numbers 22 to 24. Its language mixes Aramaic and Canaanite features, and the scholar Klaus Beyer has called it South Gileadite.[^wikipedia-deir-alla-inscription]"
+        "At Tell Deir Alla, in the Jordan Valley in the Balqa governorate, digs in 1967 found a text written in ink on a plaster wall, dated to roughly the 9th or 8th century BC. It tells of visions of Balaam son of Beor, the seer of Numbers 22 to 24. Its language mixes Aramaic and Canaanite features, and the scholar Klaus Beyer has called it South Gileadite.[^wikipedia-deir-alla-inscription]"
       ],
       "rulers": [
         "Before Israel: the Amorite kings Sihon and Og (Numbers 32:33).[^wikipedia-gilead] Judges and early kings: the tribes of Gad, Reuben and half of Manasseh. After Saul's death, Abner made Saul's son Ish-bosheth king at Mahanaim, “over Gilead” first in the list of the lands he ruled (2 Samuel 2:8-9).",
-        "Divided kingdom: part of the northern kingdom of Israel, often fought over with Aram. Ahab went to war to win back Ramoth-gilead (1 Kings 22:3-4), and Hazael of Aram struck Israel “through all the land of Gilead” (2 Kings 10:33). About 733 BC Tiglath-pileser III of Assyria took Gilead (2 Kings 15:29) and made it an Assyrian province, Gal'azu.[^wikipedia-gilead]",
+        "Divided kingdom: part of the northern kingdom of Israel, often fought over with Aram. Ahab went to war to win back Ramoth-gilead (1 Kings 22:3-4), and Hazael of Aram struck Israel “through all the land of Gilead” (2 Kings 10:33). About 733 BC Tiglath-pileser III of Assyria took Gilead (2 Kings 15:29) and made it an Assyrian province, Gal'azu.[^wikipedia-gilead][^rpd-ej-gilead]",
         "Later the land east of the Jordan passed to the Hasmonean kings in the 2nd and 1st centuries BC, then to Herod the Great. Its southern part, called Perea, went to his son Herod Antipas. Caligula gave it to Agrippa I in AD 39, and after AD 44 it was ruled as part of a Roman province again.[^wikipedia-perea]"
       ],
       "towns": [
-        "Gilead had no single capital. Ramoth-gilead was a walled town whose site is debated; Tell er-Rumeith in northern Jordan is one common proposal.[^wikipedia-ramoth-gilead] Mahanaim lay near the Jabbok, and David took refuge there (2 Samuel 17:24).[^wikipedia-mahanaim] Two mounds beside the Zarqa, at Tulul adh-Dhahab, are commonly matched with Mahanaim and Penuel.[^wikipedia-zarqa-river]",
-        "Jabesh was the town Saul rescued from the Ammonites (1 Samuel 11:1-11), and Mizpah of Gilead was where Jephthah set out from (Judges 11:29). Jair's thirty sons held “thirty towns in the land of Gilead” (Judges 10:4). In Roman times Gadara of Perea, near modern Al-Salt, was the chief town of the south, with Amathus another Jewish town and Gerasa to the east.[^wikipedia-perea]"
+        "Gilead had no single capital. Ramoth-gilead was a walled town whose exact site is uncertain; Tell er-Rumeith in northern Jordan is one proposal.[^wikipedia-ramoth-gilead] Mahanaim lay near the Jabbok, and David took refuge there (2 Samuel 17:24).[^wikipedia-mahanaim] Two mounds beside the Zarqa, at Tulul adh-Dhahab, are commonly matched with Mahanaim and Penuel.[^wikipedia-zarqa-river]",
+        "Jabesh was the town Saul rescued from the Ammonites (1 Samuel 11:1-11), and Mizpah of Gilead was where Jephthah set out from (Judges 11:29). Jair's thirty sons held “thirty towns in the land of Gilead” (Judges 10:4). In Roman times Gadara of Perea, identified with a site near modern Al-Salt, was the chief city of Perea, with Amathus another town of Perea, and Gerasa lay just to the east.[^wikipedia-perea]"
       ],
       "events": [
-        "Jacob, fleeing from Laban, “headed for the hill country of Gilead” (Genesis 31:21), and Laban caught up with him there. They set up a heap of stones as a witness between them: Laban called it Jegar-sahadutha, and Jacob called it Galeed (Genesis 31:47). Genesis ties the name Gilead to this heap of witness, though some scholars think the name simply meant rocky land.[^wikipedia-gilead]",
+        "Jacob, fleeing from Laban, “headed for the hill country of Gilead” (Genesis 31:21), and Laban caught up with him there. They set up a heap of stones as a witness between them: Laban called it Jegar-sahadutha, and Jacob called it Galeed (Genesis 31:47). Genesis ties the name Gilead to this heap of witness, though some scholars think the name simply meant rocky land.[^wikipedia-gilead][^rpd-ej-gilead]",
         "Reuben and Gad asked to settle east of the Jordan. Moses agreed, if their armed men crossed over and fought beside the other tribes first (Numbers 32:20-22).",
         "In the time of the judges the Ammonites “camped in Gilead” (Judges 10:17). The elders of Gilead turned to Jephthah, whom his brothers had driven away, and asked him to “become leader over all of us who live in Gilead” (Judges 11:8). After his victory the Gileadites held the fords of the Jordan against Ephraim and told each man who tried to cross, “Please say Shibboleth.” Those who could not say it were killed (Judges 12:5-6).",
         "When Nahash the Ammonite laid siege to Jabesh-gilead, Saul came to its rescue (1 Samuel 11:1-11), and years later the men of Jabesh repaid him by burying him and his sons (1 Samuel 31:11-13). David fled to Mahanaim when Absalom rebelled, and Barzillai the Gileadite and others brought beds, food and “cheese from the herd” for his tired people (2 Samuel 17:27-29).",

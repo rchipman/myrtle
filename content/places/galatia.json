@@ -12,7 +12,7 @@
   },
   "aliases": ["Gallograecia"],
   "placeholder": "place-greco-roman-small",
-  "summary": "A region of central Asia Minor, in today's Turkey. Paul wrote a letter to its churches and gave them the same directions for the collection as the Corinthians.",
+  "summary": "A region of central Asia Minor, in today's Turkey. Paul wrote a letter to its churches.",
   "claims": [
     {
       "text": "Paul passed through the region of Phrygia and Galatia on his journeys.",
@@ -47,27 +47,18 @@
     {
       "text": "Whether Paul's letter went to the Celtic north or the province's southern cities is debated.",
       "certainty": "debated",
-      "sources": [
-        "wikipedia-epistle-to-the-galatians",
-        "hemer-acts-galatians-reconsidered"
-      ],
+      "sources": ["hemer-acts-galatians-reconsidered"],
       "section": "events",
       "positions": [
         {
           "label": "North Galatia",
-          "text": "The older view, held from the early church fathers through J. B. Lightfoot and by Helmut Koester, takes Galatia as the Celtic lands around Ancyra, Pessinus and Gordium, reached in Acts 16:6 and 18:23, and dates the letter to the 50s.",
-          "sources": [
-            "hemer-acts-galatians-reconsidered",
-            "wikipedia-epistle-to-the-galatians"
-          ]
+          "text": "The older view, held from the early church fathers through J. B. Lightfoot, takes Galatia as the Celtic lands around Ancyra, Pessinus and Gordium, reached in Acts 16:6 and 18:23, and dates the letter to the 50s.",
+          "sources": ["hemer-acts-galatians-reconsidered"]
         },
         {
           "label": "South Galatia",
-          "text": "William Ramsay, and later scholars such as F. F. Bruce and Colin Hemer, argued that Paul wrote to the churches of Pisidian Antioch, Iconium, Lystra and Derbe, all in the Roman province, perhaps about AD 48 or 49.",
-          "sources": [
-            "hemer-acts-galatians-reconsidered",
-            "wikipedia-epistle-to-the-galatians"
-          ]
+          "text": "William Ramsay, and later scholars such as F. F. Bruce and Colin Hemer, argued that Paul wrote to the churches of Pisidian Antioch, Iconium, Lystra and Derbe, all in the Roman province, perhaps about AD 49 or 50.",
+          "sources": ["hemer-acts-galatians-reconsidered"]
         }
       ]
     }
@@ -104,6 +95,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "land",
     "sections": {
@@ -123,15 +115,15 @@
         "The Roman province was larger and shifted often. Augustus built it from the lands of King Amyntas, which reached south to the Pisidian mountains, and its borders were changed again and again in the first 150 years of the empire.[^hemer-acts-galatians-reconsidered] From AD 70 to 111 it was joined with Cappadocia. Around 398 it was split into Galatia Prima, with Ancyra, and Galatia Secunda, or Salutaris, with Pessinus.[^wikipedia-galatia-roman-province]"
       ],
       "peoples": [
-        "The Galatians were Celts of the same stock as the Gauls of France, and Galatia is simply the Greek for Gaul.[^hemer-acts-galatians-reconsidered] Three tribes held the land: the Tectosages around Ancyra, the Tolistobogii around Pessinus, and the Trocmi around Tavium. Each tribe had four cantons, each under a chief, and the twelve chiefs met with a council of three hundred at a place called Drynemeton.[^wikipedia-galatians-people]",
-        "The Celts ruled as a warrior class from fortified farmsteads, while the older population kept the towns and most of the land and paid them a tithe.[^wikipedia-galatians-people] The southern part of the province had no Celts. Its culture was mostly Phrygian, with Roman colonists and Jewish communities too (Acts 13:14), and at Lystra the crowd shouted “in the Lycaonian language” (Acts 14:11).[^hemer-acts-galatians-reconsidered]"
+        "The Galatians were Celts of the same stock as the Celts of Gaul.[^hemer-acts-galatians-reconsidered] Three tribes held the land: the Tectosages around Ancyra, the Tolistobogii around Pessinus, and the Trocmi around Tavium. Each tribe had four cantons, each under a chief, and the twelve chiefs met with a council of three hundred at a place called Drynemeton.[^wikipedia-galatians-people]",
+        "The Celts lived as an overlord class in fortified farmsteads, while the local population kept the towns and most of the land and paid them tithes.[^wikipedia-galatians-people] The southern part of the province lay outside the Celtic lands. Its culture was largely Phrygian under a thin Greek layer.[^hemer-acts-galatians-reconsidered] Jewish communities lived in its towns (Acts 13:14), and at Lystra the crowd shouted “in the Lycaonian language” (Acts 14:11)."
       ],
       "rulers": [
-        "Nicomedes I of Bithynia hired Celtic bands, about 20,000 people in all (Livy counts about 10,000 of them armed), who crossed into Asia Minor in 278–277 BC under leaders named Leonnorius and Lutarius.[^wikipedia-galatians-people] They soon slipped his control and raided widely, until Attalus I of Pergamon defeated them in about 230 BC.[^hemer-acts-galatians-reconsidered] Rome sent Gnaeus Manlius Vulso against them in 189 BC, and they came under Roman sway.[^wikipedia-galatians-people]",
-        "In 64 BC Galatia became a client kingdom of Rome. One tribal chief, Deiotarus, a contemporary of Cicero and Julius Caesar, made himself king over all three tribes. The last king, Amyntas, died in 25 BC fighting the hill tribes of Pisidia, and Augustus then made Galatia a province, governed from Ancyra.[^wikipedia-galatians-people][^hemer-acts-galatians-reconsidered]"
+        "Nicomedes I of Bithynia hired about 20,000 Celtic mercenaries, who crossed into Asia Minor in 278–277 BC under leaders named Leonnorius and Lutarius.[^wikipedia-galatians-people] They raided widely in Asia Minor, until Attalus I of Pergamon defeated them in about 230 BC.[^hemer-acts-galatians-reconsidered] Rome sent Gnaeus Manlius Vulso against them in 189 BC, and they came under Roman sway.[^wikipedia-galatians-people]",
+        "In 64 BC Galatia became a client kingdom of Rome. One tribal chief, Deiotarus, took control of the other tribal districts and was recognized as king. The last king, Amyntas, died in 25 BC fighting the hill tribes of Pisidia, and Augustus then made Galatia a province, governed from Ancyra.[^wikipedia-galatians-people][^hemer-acts-galatians-reconsidered]"
       ],
       "towns": [
-        "In the north lay Ancyra, the capital; Pessinus, sacred to the mother goddess Cybele; Tavium; and Gordion, famous for the Gordian knot.[^wikipedia-galatians-people][^wikipedia-epistle-to-the-galatians]",
+        "In the north lay Ancyra, the capital; Pessinus, sacred to the mother goddess Cybele; Tavium; and Gordion.[^wikipedia-galatians-people]",
         "In the south, inside the Roman province, lay Pisidian Antioch, which Augustus made a Roman colony and fortress, and a chain of colonies east to Lystra, linked by a military road. Iconium and Antioch grew prosperous from the road.[^hemer-acts-galatians-reconsidered]"
       ],
       "events": [
@@ -140,8 +132,8 @@
         "Later still, “Crescens has gone to Galatia” (2 Timothy 4:10), and 1 Peter is addressed to believers in “Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1)."
       ],
       "reputation": [
-        "To the Greek cities of Asia Minor, the Galatians were raiders. Attalus I of Pergamon dealt them a heavy defeat. A famous statue displayed at Pergamon, known today from a Roman copy as the Dying Gaul, shows a Galatian warrior wearing a neck ring called a torc.[^wikipedia-galatians-people]",
-        "Their language lasted a long time. Jerome, writing in the late 300s, said the Galatians of Ancyra spoke the same language as the Treveri around Trier in Gaul.[^wikipedia-galatia]"
+        "To the Greek cities of Asia Minor, the Galatians were raiders. Attalus I of Pergamon defeated them. The famous statue known today from a Roman copy as the Dying Gaul shows a Celtic warrior wearing a neck ring called a torc.[^wikipedia-galatians-people]",
+        "Their language lasted a long time. Jerome said the Galatians of Ancyra spoke the same language as the Treveri around Trier in Gaul.[^wikipedia-galatia]"
       ],
       "living": [
         "In the Celtic north, each canton's chief had a judge and a general under him. The Greek geographer Strabo says their power was unlimited except in murder cases, which were tried by the council at Drynemeton.[^wikipedia-galatians-people] The lords kept apart from the towns, which stayed in local hands.[^wikipedia-galatians-people]",
@@ -173,7 +165,7 @@
       "rulers": [
         {
           "value": "20,000",
-          "label": "Celts hired by Nicomedes I, half armed",
+          "label": "Celtic mercenaries hired by Nicomedes I",
           "source": "wikipedia-galatians-people"
         },
         {
@@ -193,7 +185,7 @@
     "callouts": {
       "events": {
         "kind": "in-dispute",
-        "text": "Which Galatians? The church fathers read Galatia as the Celtic north, and so did Lightfoot. Ramsay argued that Paul meant the Roman province, with its southern churches at Antioch, Iconium, Lystra and Derbe. The answer changes the letter's date, from about AD 48 to the 50s.[^hemer-acts-galatians-reconsidered][^wikipedia-epistle-to-the-galatians]"
+        "text": "Which Galatians? The church fathers read Galatia as the Celtic north, and so did Lightfoot. Ramsay argued that Paul meant the Roman province, with its southern churches at Antioch, Iconium, Lystra and Derbe. The answer changes the letter's date, from about AD 49-50 to the mid-50s.[^hemer-acts-galatians-reconsidered]"
       },
       "today": {
         "kind": "look-closer",
@@ -201,7 +193,7 @@
       },
       "reputation": {
         "kind": "did-you-know",
-        "text": "The Gauls of France and the Galatians of Turkey shared a name and a people. Hundreds of years after the Celts settled in Asia Minor, Jerome could still say they spoke like the Treveri of Trier.[^wikipedia-galatia][^hemer-acts-galatians-reconsidered]"
+        "text": "The Galatians of Turkey were Celts of the same stock as the Celts of Gaul. Hundreds of years after the Celts settled in Asia Minor, Jerome could still say they spoke like the Treveri of Trier.[^wikipedia-galatia][^hemer-acts-galatians-reconsidered]"
       }
     }
   }

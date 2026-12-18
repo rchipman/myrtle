@@ -123,6 +123,23 @@
       "certainty": "tradition",
       "sources": ["wikipedia-calvary"],
       "section": "meaning"
+    },
+    {
+      "text": "The name probably came from the look of the place, a low rounded knoll, though no one knows why it was called the Skull; Scripture never calls it a hill.",
+      "certainty": "debated",
+      "sources": ["cambridge-john-19", "rpd-easton-golgotha-calvary"],
+      "positions": [
+        {
+          "label": "Shape of a knoll",
+          "text": "The name probably came from the look of the place, a low rounded knoll.",
+          "sources": ["rpd-easton-golgotha-calvary"]
+        },
+        {
+          "label": "Reason unknown",
+          "text": "No one knows why it was called the Skull, and Scripture never calls it a hill.",
+          "sources": ["cambridge-john-19"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -163,7 +180,7 @@
       ],
       "facts": [
         "Golgotha is an Aramaic word for skull. Greek Bibles gave it as kranion and Latin ones as calvaria, which is where the English name Calvary comes from.[^wikipedia-calvary] Matthew, Mark and John use the name Golgotha; Luke calls it simply “the place called The Skull” (Luke 23:33).",
-        "No one knows why the place had that name. Jerome thought it was a place where criminals were beheaded, a poem once credited to Tertullian said the hill looked like a head, and Origen tied it to an old story that Adam's skull lay there.[^wikipedia-calvary] A Cambridge commentary thought the name came “probably on account of its shape.”[^cambridge-john-19]"
+        "No one knows why the place had that name. Jerome thought it was a place where criminals were beheaded, a later writer known as Pseudo-Tertullian described it as a place resembling a head, and Origen tied it to an old story that Adam's skull lay there.[^wikipedia-calvary] A Cambridge commentary thought the name came “probably on account of its shape.”[^cambridge-john-19] Easton's old dictionary agrees, picturing a low, bare, rounded knoll, and notes that Scripture never calls the place a hill.[^rpd-easton-golgotha-calvary]"
       ],
       "landscape": [
         "The Gospels place Golgotha outside the city but close to it. John says it “was near the city,” so that many could read the notice on the cross (John 19:20), and Hebrews says Jesus suffered “outside the city gate” (Hebrews 13:12). People who “passed by” mocked him (Matthew 27:39).",
@@ -171,7 +188,7 @@
       ],
       "part-in-life": [
         "Today the site lies well inside the Old City. In Jesus' day it was outside: the Third Wall, built between AD 41 and 44, brought it inside, and digs in the church have found six tombs from the 1st century.[^wikipedia-calvary]",
-        "About AD 135 the emperor Hadrian built a temple to Aphrodite over the spot. Under Constantine it was cleared about 326, and Constantine's church there was consecrated on 13 September 335.[^wikipedia-church-of-the-holy-sepulchre] Christian tradition credits his mother, Helena, with finding the place about 325.[^wikipedia-calvary]",
+        "About AD 135 the emperor Hadrian built a temple to Aphrodite over the spot. Under Constantine a church was built there, and it was consecrated on 13 September 335.[^wikipedia-church-of-the-holy-sepulchre] Christian tradition credits his mother, Helena, with finding the place about 325.[^wikipedia-calvary]",
         "The church has burned and been rebuilt many times. Persians set fire to it in 614; the caliph al-Hakim had it destroyed in 1009; it was rebuilt by 1048, and the Crusaders, who took Jerusalem in 1099, finished a renovation in 1149.[^wikipedia-church-of-the-holy-sepulchre]"
       ],
       "events": [
@@ -191,7 +208,7 @@
       "visiting": [
         "Six churches share the Church of the Holy Sepulchre. The Greek Orthodox, Roman Catholic and Armenian churches hold the main parts, and the Coptic, Ethiopian and Syriac churches smaller ones, under an agreement called the Status Quo, set in 1757 and fixed in 1853. Entry is generally free, and the church holds about 8,000 people.[^wikipedia-church-of-the-holy-sepulchre]",
         "Two Muslim families have long kept the church's door: the Joudeh family holds the key, and the Nuseibeh family opens and closes it. The small shrine over the tomb, the Aedicule, was restored in 2016 and 2017.[^wikipedia-church-of-the-holy-sepulchre]",
-        "The Garden Tomb draws hundreds of thousands of visitors a year, most of them Protestants. Archaeologists date its tomb long before Jesus, to the 8th or 7th century BC or to the Hellenistic era.[^wikipedia-garden-tomb]"
+        "The Garden Tomb draws hundreds of thousands of visitors a year, especially Evangelicals and other Protestants. Archaeologists date its tomb long before Jesus, to the 8th or 7th century BC or to the Hellenistic era.[^wikipedia-garden-tomb]"
       ]
     },
     "hover": {
@@ -255,5 +272,6 @@
       }
     }
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

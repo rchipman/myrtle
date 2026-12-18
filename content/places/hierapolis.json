@@ -11,27 +11,27 @@
     "translit": "Hierapolis"
   },
   "placeholder": "place-greco-roman-medium",
-  "summary": "A Greek city in the Lycus valley, across from Laodicea and near Colossae, famous for its hot springs and white stone terraces. Epaphras worked for the church there.",
+  "summary": "A Greek city in the Lycus valley, famous for hot springs and white terraces. Epaphras worked for the church there.",
   "claims": [
     {
-      "text": "Paul says Epaphras goes to great pains for the believers in Colossae, Laodicea and Hierapolis.",
+      "text": "Paul says Epaphras goes to hard work for the believers in Colossae, Laodicea and Hierapolis.",
       "certainty": "scripture",
       "refs": ["Col 4:13"]
     },
     {
       "text": "Hierapolis was founded in the time of Antiochus I, in the 200s BC, and was famous for its hot springs, its wool and dyes, and as the birthplace of the philosopher Epictetus.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hierapolis"]
+      "sources": ["wikipedia-hierapolis", "rpd-isbe-hierapolis-old"]
     },
     {
-      "text": "It had a large Jewish community, and a church was founded there during Paul's years at Ephesus.",
+      "text": "It had a large Jewish community, and a church was founded there through Paul's influence while he was at Ephesus.",
       "certainty": "consensus",
-      "sources": ["wikipedia-hierapolis"]
+      "sources": ["wikipedia-hierapolis", "rpd-isbe-hierapolis-old"]
     },
     {
-      "text": "Tradition says Philip, the apostle or the evangelist of that name, spent his last years at Hierapolis and was buried there. A martyrium in his honor was built in the 400s.",
+      "text": "Tradition says Philip, the apostle or the evangelist of that name, was buried at Hierapolis, and a martyrium said to mark the place of his death was built there in the 400s.",
       "certainty": "tradition",
-      "sources": ["wikipedia-hierapolis"]
+      "sources": ["wikipedia-hierapolis", "rpd-isbe-hierapolis-old"]
     },
     {
       "text": "Hierapolis and the white travertine terraces of Pamukkale became a UNESCO World Heritage Site in 1988.",
@@ -49,5 +49,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

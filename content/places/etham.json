@@ -20,9 +20,9 @@
       "refs": ["Exod 13:20"]
     },
     {
-      "text": "Where Etham was is not known for certain; the map shows one proposed site.",
-      "certainty": "tradition",
-      "sources": ["openbible-geocoding"]
+      "text": "Where Etham was is not known for certain; it lay on the edge of the wilderness, and the map shows one proposed site.",
+      "certainty": "consensus",
+      "sources": ["rpc-biblegateway-etham", "openbible-geocoding"]
     }
   ],
   "tags": {
@@ -36,5 +36,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

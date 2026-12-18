@@ -25,9 +25,21 @@
       "refs": ["1Kgs 22:48"]
     },
     {
-      "text": "Tell el-Kheleifeh near Aqaba was once identified as Ezion-geber, but the identification is now doubted.",
-      "certainty": "speculative",
-      "sources": ["wikipedia-ezion-geber"]
+      "text": "Tell el-Kheleifeh near Aqaba was identified as Ezion-geber in the 1930s, but later study dates its remains later and the site is still debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-ezion-geber", "rpc-biblegateway-ezion-geber"],
+      "positions": [
+        {
+          "label": "Tell el-Kheleifeh",
+          "text": "The site near Aqaba was identified as Ezion-geber in the 1930s.",
+          "sources": ["wikipedia-ezion-geber"]
+        },
+        {
+          "label": "Not settled",
+          "text": "Later study dates its remains later, so the site is still debated.",
+          "sources": ["wikipedia-ezion-geber", "rpc-biblegateway-ezion-geber"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -40,5 +52,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

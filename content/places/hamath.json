@@ -12,10 +12,15 @@
   },
   "aliases": ["Lebo-hamath"],
   "placeholder": "place-levant-large",
-  "summary": "A city on the Orontes River in Syria. Assyria took it, and some of its people were moved to Samaria.",
+  "summary": "A city on the Orontes River in Syria. Assyria conquered it, and the king of Assyria settled people from Hamath in Samaria.",
   "claims": [
     {
-      "text": "Jeroboam II recovered Hamath for Israel.",
+      "text": "Hamath was a city and kingdom on the Orontes River in Syria, where the modern city of Hama stands.",
+      "certainty": "consensus",
+      "sources": ["rpd-wikipedia-hamath", "rpd-easton-hamath"]
+    },
+    {
+      "text": "Second Kings 14:28 says Jeroboam II won back Damascus and Hamath for Israel; the Hebrew of this verse is hard to read.",
       "certainty": "scripture",
       "refs": ["2Kgs 14:28"]
     },
@@ -28,6 +33,11 @@
       "text": "The king of Assyria settled people from Hamath in the towns of Samaria.",
       "certainty": "scripture",
       "refs": ["2Kgs 17:24"]
+    },
+    {
+      "text": "Assyrian kings attacked Hamath in the 700s BC, and Sargon II destroyed the city about 720 BC.",
+      "certainty": "consensus",
+      "sources": ["rpd-wikipedia-hamath", "rpd-easton-hamath"]
     }
   ],
   "tags": {
@@ -40,5 +50,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

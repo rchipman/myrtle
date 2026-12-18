@@ -30,13 +30,17 @@
       "positions": [
         {
           "label": "Galilee",
-          "text": "Jerome said a village called Elcese was still shown in Galilee in his day. A modern Israeli village near the Lebanese border was named Elkosh in 1949 on the idea that it stood in that area.",
+          "text": "Jerome said a village called Elcese was still shown in Galilee in his day. A modern Israeli village near the Lebanese border was named Elkosh in 1949 on the idea that the ancient town may have stood in that area.",
           "sources": ["jewish-encyclopedia-nahum-book", "wikipedia-elkosh"]
         },
         {
           "label": "Alqosh",
-          "text": "A tomb of Nahum is shown at Alqosh, north of Mosul in Iraq. The traveler Austen Henry Layard heard there in 1847 that the tradition was very ancient.",
-          "sources": ["wikipedia-alqosh", "wikipedia-tomb-of-nahum"]
+          "text": "A tomb of Nahum is shown at Alqosh, north of Mosul in Iraq. The traveler Austen Henry Layard, visiting in 1847, was told the tradition was very ancient. The Jewish Encyclopedia doubts this and says the tradition does not seem older than the sixteenth century.",
+          "sources": [
+            "wikipedia-alqosh",
+            "wikipedia-tomb-of-nahum",
+            "jewish-encyclopedia-nahum-book"
+          ]
         },
         {
           "label": "Southern Judah",
@@ -46,18 +50,18 @@
       ]
     },
     {
-      "text": "Some have also tied Nahum to Capernaum, whose name means village of Nahum, but there is apparently no link with the prophet.",
+      "text": "Some have tied Nahum to Capernaum, whose name has been read as village of Nahum, but the link is doubtful.",
       "certainty": "debated",
       "sources": ["wikipedia-capernaum", "eb1911-nahum"],
       "positions": [
         {
           "label": "A link",
-          "text": "Older writers suggested Capernaum was named for the prophet.",
+          "text": "The 1911 Britannica says the name probably means village of Nahum.",
           "sources": ["eb1911-nahum"]
         },
         {
           "label": "No link",
-          "text": "Kfar Nahum means village of comfort, and the town was founded centuries after Nahum.",
+          "text": "Kfar Nahum is also glossed as village of comfort, and the town was founded in the 2nd century BC, long after Nahum.",
           "sources": ["wikipedia-capernaum"]
         }
       ]
@@ -74,5 +78,6 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -12,12 +12,13 @@
     "meaning": "fair harbors"
   },
   "placeholder": "place-water",
-  "summary": "A small bay on the south coast of Crete. Paul warned the crew not to sail on from here, but they did.",
+  "summary": "A small bay on the south coast of Crete. Paul advised against sailing on from here, but the ship's officers pressed on.",
   "claims": [
     {
       "text": "They came to a place called Fair Havens, near the town of Lasea.",
       "certainty": "scripture",
-      "refs": ["Acts 27:8"]
+      "refs": ["Acts 27:8"],
+      "sources": ["rpc-biblegateway-fair-havens"]
     },
     {
       "text": "Paul warned that the voyage would bring disaster, but the centurion followed the pilot and the owner.",
@@ -34,5 +35,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

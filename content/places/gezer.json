@@ -25,9 +25,21 @@
       "refs": ["1Kgs 9:15"]
     },
     {
-      "text": "Tel Gezer has a six-chambered gate that archaeologists date differently, which feeds the debate over Solomon's kingdom.",
-      "certainty": "consensus",
-      "sources": ["wikipedia-gezer"]
+      "text": "Tel Gezer has a six-chambered gate like those at Hazor and Megiddo. Archaeologists still disagree on its date, which feeds the debate over Solomon's kingdom.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gezer", "rpc-biblegateway-gezer"],
+      "positions": [
+        {
+          "label": "Solomon's time",
+          "text": "Some archaeologists link the gate to Solomon's building at Gezer.",
+          "sources": ["wikipedia-gezer"]
+        },
+        {
+          "label": "A different date",
+          "text": "Others date the gate differently, and so doubt that it shows a strong kingdom under Solomon.",
+          "sources": ["wikipedia-gezer"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -41,5 +53,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

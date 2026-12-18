@@ -25,9 +25,12 @@
       "refs": ["1Sam 24:3-4"]
     },
     {
-      "text": "Its name means spring of the young goat. It is now a nature reserve and an archaeological park.",
+      "text": "Its name means spring of the kid, and a spring with streams still flows from the cliffs there. The area is now a nature reserve with an archaeological park beside it.",
       "certainty": "consensus",
-      "sources": ["wikipedia-ein-gedi-archaeological-site"]
+      "sources": [
+        "wikipedia-ein-gedi-archaeological-site",
+        "rpc-biblegateway-en-gedi"
+      ]
     }
   ],
   "tags": {
@@ -40,5 +43,6 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

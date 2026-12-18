@@ -190,15 +190,16 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "landmark",
     "sections": {
       "short": [
-        "The Gihon Spring was the water source that made ancient Jerusalem possible. It rises in the Kidron Valley below the City of David, the oldest part of the city.[^wikipedia-gihon-spring][^wikipedia-city-of-david] Solomon was anointed king there (1 Kings 1:38-39). Later Hezekiah “blocked the upper outlet of the Spring of Gihon and channeled it down to the west side of the City of David” (2 Chronicles 32:30). His tunnel still carries the water to the Pool of Siloam.[^wikipedia-siloam-tunnel]"
+        "The Gihon Spring was the water source that made ancient Jerusalem possible. It rises in the Kidron Valley below the City of David, the oldest part of the city.[^wikipedia-gihon-spring][^wikipedia-city-of-david] Solomon was anointed king there (1 Kings 1:38-39). Later Hezekiah “blocked the upper outlet of the Spring of Gihon and channeled it down to the west side of the City of David” (2 Chronicles 32:30). His tunnel leads the water to the Pool of Siloam.[^wikipedia-siloam-tunnel]"
       ],
       "today": [
         "The spring still flows, in a cave at the foot of the eastern slope of the City of David, in the Kidron Valley.[^wikipedia-gihon-spring] It lies inside an archaeological park that takes in the spring, the tunnels and the Pools of Siloam.[^wikipedia-city-of-david] Because the water table has dropped, the spring no longer surges on its own as it once did, and it is now kept flowing by pumping.[^wikipedia-city-of-david]",
-        "Around the spring stand the remains of massive stone towers, found in 1997 while a visitor centre was being built.[^wikipedia-gihon-spring] When they were built is debated: the diggers dated them to the Middle Bronze Age, and a 2017 study to the late 9th century BC.[^wikipedia-gihon-spring] The spring is also known as the Fountain of the Virgin, from a story that Mary washed the infant Jesus' clothes there.[^wikipedia-gihon-spring]"
+        "Around the spring stand the remains of massive stone towers, found in 1997 while a visitor centre was being built.[^wikipedia-gihon-spring] When they were built is debated: the diggers dated them to the Middle Bronze Age, and a 2017 study to the late 9th century BC, a result Ronny Reich later questioned.[^wikipedia-gihon-spring] The spring is also known as the Fountain of the Virgin, from a story that Mary washed the infant Jesus' clothes there.[^wikipedia-gihon-spring]"
       ],
       "facts": [
         "The name Gihon is thought to come from the Hebrew for “gushing forth.”[^wikipedia-gihon-spring] It is one of the world's major intermittent springs. Before modern pumping lowered the water table, it gushed three to five times a day in winter, twice a day in summer and once a day in autumn, perhaps because its underground reservoir drains like a siphon.[^wikipedia-gihon-spring]",
@@ -214,7 +215,7 @@
       ],
       "events": [
         "When David was old, his son Adonijah made himself king. Nathan and Bathsheba warned David, and he ordered Solomon set on the king's mule and taken “down to Gihon” (1 Kings 1:33). There “Zadok the priest took the horn of oil from the tabernacle and anointed Solomon. Then they blew the ram's horn, and all the people proclaimed, ‘Long live King Solomon!’” (1 Kings 1:39).",
-        "Hezekiah turned the spring into a defence. Kings says he “constructed the pool and the tunnel to bring water into the city” (2 Kings 20:20), and Chronicles that he channeled the Gihon “down to the west side of the City of David” (2 Chronicles 32:30). This is usually taken as the Siloam tunnel, though some date the tunnel a few decades earlier.[^wikipedia-siloam-tunnel] Later Manasseh built a wall “from west of Gihon in the valley” (2 Chronicles 33:14)."
+        "Hezekiah made the spring a defence. Kings says he “constructed the pool and the tunnel to bring water into the city” (2 Kings 20:20), and Chronicles that he channeled the Gihon “down to the west side of the City of David” (2 Chronicles 32:30). This is usually taken as the Siloam tunnel, though some date it earlier. Radiometric tests on its plaster and stalactites, published in 2003, point to about 700 BC.[^wikipedia-siloam-tunnel][^physicsworld-siloam-dating] Later Manasseh built a wall “from west of Gihon in the valley” (2 Chronicles 33:14)."
       ],
       "meaning": [
         "Gihon is where a king was made. The anointing there settled who would follow David, and the joy was so loud “that the earth was split by the sound” (1 Kings 1:40).",
@@ -278,7 +279,7 @@
     "callouts": {
       "events": {
         "kind": "in-dispute",
-        "text": "Did Hezekiah dig the Siloam tunnel? Most say yes, as Kings and Chronicles tell it, and radiocarbon dating published in 2003 fits his time. Ronny Reich and Eli Shukron, who dug there, think it was cut several decades earlier.[^wikipedia-siloam-tunnel][^physicsworld-siloam-dating]"
+        "text": "Did Hezekiah dig the Siloam tunnel? Most say yes, as Kings and Chronicles tell it, and radiometric tests published in 2003 gave a date of about 700 BC, which fits his time. Ronny Reich and Eli Shukron, who dug there, think it was cut several decades earlier.[^wikipedia-siloam-tunnel][^physicsworld-siloam-dating]"
       },
       "landscape": {
         "kind": "did-you-know",
@@ -286,7 +287,7 @@
       },
       "people": {
         "kind": "look-closer",
-        "text": "Did David's men climb up from the spring? 2 Samuel 5:8 says, “Whoever attacks the Jebusites must use the water shaft.” One of Charles Warren's men climbed the shaft by the spring to show it could be done, but the Hebrew word may not mean a shaft at all.[^wikipedia-warrens-shaft]"
+        "text": "Did David's men climb up from the spring? 2 Samuel 5:8 says, “Whoever attacks the Jebusites must use the water shaft.” One of Charles Warren's men is said to have climbed the shaft by the spring to show it could be done, but the Hebrew word may not mean a shaft at all.[^wikipedia-warrens-shaft]"
       }
     }
   }

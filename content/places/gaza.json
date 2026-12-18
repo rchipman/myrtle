@@ -83,12 +83,12 @@
       "positions": [
         {
           "label": "The road",
-          "text": "Most read “desert” as describing the road, a lonely route south from Jerusalem, not the city at its end.",
+          "text": "The Cambridge Bible reads “desert” as describing the road, a lonely route south from Jerusalem, since Gaza was still an important city in Philip's time.",
           "sources": ["cambridge-bible-acts-8"]
         },
         {
           "label": "The old city",
-          "text": "Others take it as “Gaza the desert,” the old city left in ruins after Alexander Jannaeus destroyed it, as against the new Gaza rebuilt nearer the sea.",
+          "text": "Others take it as “Gaza the desert,” the old city left in ruins after Alexander Jannaeus destroyed it in 96 BC, as against the new Gaza rebuilt nearer the sea.",
           "sources": ["ej-gaza", "cambridge-bible-acts-8"]
         }
       ]
@@ -121,12 +121,12 @@
       "positions": [
         {
           "label": "Taken for a time",
-          "text": "Judges 1:18 says Judah captured Gaza, Ashkelon and Ekron, which some read as a brief early conquest later lost.",
+          "text": "Judges 1:18 says Judah captured Gaza, Ashkelon and Ekron.",
           "sources": ["cambridge-bible-judges-1"]
         },
         {
           "label": "Never taken",
-          "text": "Joshua 13 counts Gaza among the lands not taken, and the Greek Septuagint says Judah did not take these cities. Some also read the next verse, which says Judah could not drive out the people of the plains because of their iron chariots, as the reason, though it does not name Gaza.",
+          "text": "Joshua 13 counts Gaza among the lands not taken, and the Greek Septuagint reads that Judah did not dispossess these cities. The Cambridge Bible finds Judges 1:18 hard to reconcile with Judges 1:19, Judges 3:3 and Joshua 13, and thinks a late editor shaped it.",
           "sources": ["cambridge-bible-judges-1"]
         }
       ]
@@ -195,6 +195,7 @@
     "sources": ["openbible-geocoding"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "type": "settlement",
     "sections": {
@@ -219,7 +220,7 @@
       ],
       "history": [
         "Egyptian forts stood near Gaza by about 3000 BC, and the city appears in Egyptian records from the time of Thutmose III.[^wikipedia-history-of-gaza] It was Egypt's base in Canaan until the Philistines arrived in the 1100s BC.[^wikipedia-gaza-city]",
-        "Alexander the Great took Gaza about 332 BC after a long siege; ancient writers give its length as two months or five.[^wikipedia-history-of-gaza] About 96 BC Alexander Jannaeus destroyed it after a long siege.[^ej-gaza] Rome had it rebuilt about 57 BC, nearer the sea.[^ej-gaza][^cambridge-bible-acts-8]",
+        "Alexander the Great took Gaza about 332 BC after a long siege; ancient writers give its length as two months or five.[^wikipedia-history-of-gaza] About 96 BC Alexander Jannaeus destroyed it after a long siege.[^ej-gaza] Gabinius, a Roman governor, had it rebuilt about 57 BC, nearer the sea.[^ej-gaza][^cambridge-bible-acts-8]",
         "In Roman and Byzantine times Gaza was a rich city with a famous temple of its god Marnas, which stood until the early 400s AD.[^wikipedia-gaza-city][^ej-gaza] It became a Christian bishopric and a center of learning; one writer ranked it with the famous schools of the Greek world.[^wikipedia-gaza-city] Arab armies took it in the 630s, and it later passed to Crusaders, Mamluks and Ottomans.[^wikipedia-gaza-city]"
       ],
       "events": [
@@ -234,7 +235,7 @@
       ],
       "stood": [
         "The Philistine city had a gate with doors, posts and a bar, all of which Samson carried away (Judges 16:3). It had a temple of Dagon large enough for a crowd on its roof, held up by central pillars (Judges 16:26-29). Amos speaks of its walls and citadels (Amos 1:7).",
-        "In Roman times Gaza had a temple of Marnas, its chief god, which was pulled down in the early 400s and replaced by a church.[^wikipedia-gaza-city] A synagogue of the early 500s at the harbour had a floor mosaic of King David, paid for by two merchant brothers.[^wikipedia-history-of-gaza][^ej-gaza]"
+        "In Roman times Gaza had a temple of Marnas, its chief god, which was pulled down in the early 400s and replaced by a church.[^wikipedia-gaza-city] A synagogue at the harbour had a floor mosaic of King David playing a lyre, with a Greek inscription naming two donors, Menahem and Jesse.[^wikipedia-history-of-gaza][^ej-gaza]"
       ],
       "daily-life": [
         "Gaza lived by trade and farming. It sat where caravan routes from Egypt and Arabia met, and its plain grew wheat, grapes and fruit.[^cambridge-bible-jeremiah-47][^ej-gaza] Amos condemned it because “they exiled a whole population, delivering them up to Edom” (Amos 1:6).",
@@ -300,7 +301,7 @@
     "callouts": {
       "events": {
         "kind": "in-dispute",
-        "text": "Acts calls the road to Gaza “desert” (Acts 8:26). Most take the word to describe the lonely road south from Jerusalem. Others think it names old Gaza itself, left in ruins after Alexander Jannaeus destroyed it, as against the new city rebuilt nearer the sea.[^cambridge-bible-acts-8][^ej-gaza]"
+        "text": "Acts calls the road to Gaza “desert” (Acts 8:26). The Cambridge Bible takes the word to describe the lonely road south from Jerusalem. Others think it names old Gaza itself, left in ruins after Alexander Jannaeus destroyed it, as against the new city rebuilt nearer the sea.[^cambridge-bible-acts-8][^ej-gaza]"
       },
       "history": {
         "kind": "in-dispute",
@@ -308,7 +309,7 @@
       },
       "stood": {
         "kind": "did-you-know",
-        "text": "The floor of a synagogue at Gaza's harbour, given in the early 500s by two merchant brothers, showed King David. The mosaic was found in 1965, and the building around it was cleared a few years later, a sign of a Jewish community in Christian Gaza.[^wikipedia-history-of-gaza][^ej-gaza][^wikipedia-history-of-gaza][^ej-gaza]"
+        "text": "The floor of a synagogue at Gaza's harbour showed King David as a lyre player, in the dress of a Byzantine ruler. The mosaic was found in 1965, and the building around it was cleared a few years later, a sign of a Jewish community in Christian Gaza.[^ej-gaza]"
       }
     }
   }
