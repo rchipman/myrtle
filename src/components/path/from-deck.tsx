@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "@/components/myrtle/link";
+import { MetaBar } from "@/components/myrtle/meta-bar";
 import { useProgress } from "@/lib/progress/hooks";
 import { collectedCards, type CatalogBook } from "@/lib/progress/rules";
 
@@ -29,23 +30,32 @@ export function FromDeck({
   catalog: CatalogBook;
 }) {
   const progress = useProgress();
-  const held =
-    !!progress &&
-    collectedCards(progress, { books: [catalog] }).some((c) => c.idea === idea);
+  const mine = progress ? collectedCards(progress, { books: [catalog] }) : [];
+  const held = mine.some((c) => c.idea === idea);
+  const total = catalog.cards?.length ?? of;
   return (
-    <p className="mx-auto mb-(--space-4) flex max-w-(--read-measure) flex-wrap items-baseline gap-x-3 gap-y-1 font-ui type-ui-label-s text-ink-muted">
-      <Link href={href} className="link-underline hover:text-ink">
-        From the {bookTitle} deck · Idea {at} of {of}
-      </Link>
-      {held && (
-        <span className="text-ink">
-          You have this card
-          <span aria-hidden> · </span>
-          <a href="#reflect" className="link-underline hover:text-ink">
-            Skip to the reflection
-          </a>
+    <div className="mb-(--space-4) font-ui type-ui-label-s text-ink-muted">
+      <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <Link href={href} className="link-underline hover:text-ink">
+          From the {bookTitle} deck · Idea {at} of {of}
+        </Link>
+        {held && (
+          <span className="text-ink">
+            You have this card
+            <span aria-hidden> · </span>
+            <a href="#reflect" className="link-underline hover:text-ink">
+              Skip to the reflection
+            </a>
+          </span>
+        )}
+      </p>
+      {/* Always drawn, so the line holds its place while progress loads. */}
+      <div className="mt-1.5 flex items-center gap-3">
+        <MetaBar value={mine.length} max={total} className="mt-0 w-32" />
+        <span className="tabular-nums">
+          {mine.length} of {total} cards collected
         </span>
-      )}
-    </p>
+      </div>
+    </div>
   );
 }

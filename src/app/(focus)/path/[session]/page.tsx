@@ -146,7 +146,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           title: book.title,
           ideas: [],
           questions: [],
-          cards: [card],
+          cards: book.cards,
         }}
       />
     );
