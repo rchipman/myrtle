@@ -17,28 +17,89 @@
     {
       "text": "The Levite and his concubine stopped for the night in Gibeah.",
       "certainty": "scripture",
-      "refs": ["Judg 19:14-15"]
+      "refs": ["Judg 19:14-15"],
+      "section": "events"
     },
     {
       "text": "Israel fought Benjamin at Gibeah.",
       "certainty": "scripture",
-      "refs": ["Judg 20:19-48"]
+      "refs": ["Judg 20:19-48"],
+      "section": "events"
     },
     {
       "text": "Hosea speaks of the days of Gibeah as a byword for corruption.",
       "certainty": "scripture",
-      "refs": ["Hos 9:9"]
+      "refs": ["Hos 9:9"],
+      "section": "history"
     },
     {
       "text": "Gibeah was Saul's home.",
       "certainty": "scripture",
-      "refs": ["1Sam 10:26"]
+      "refs": ["1Sam 10:26"],
+      "section": "people"
+    },
+    {
+      "text": "Saul was returning from the field behind his oxen at Gibeah when news came of the threat to Jabesh.",
+      "certainty": "scripture",
+      "refs": ["1Sam 11:4-5"],
+      "section": "daily-life"
+    },
+    {
+      "text": "Seven of Saul's descendants were hanged at Gibeah of Saul, and Rizpah kept watch over their bodies.",
+      "certainty": "scripture",
+      "refs": ["2Sam 21:6-10"],
+      "section": "events"
+    },
+    {
+      "text": "Gibeah of Saul is usually identified with Tell el-Ful in northern Jerusalem, about 3 miles (4.8 km) north of the ancient city.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gibeah", "isbe-gibeah"],
+      "section": "today"
+    },
+    {
+      "text": "Whether Tell el-Ful is Gibeah is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-gibeah"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Tell el-Ful",
+          "text": "Its Iron Age fort, Josephus's distance and Jerome's description of the route north all fit, and most have accepted it.",
+          "sources": ["wikipedia-gibeah", "isbe-gibeah"]
+        },
+        {
+          "label": "Elsewhere",
+          "text": "Edward Robinson placed Gibeah at Jaba', now usually taken as Geba, and Israel Finkelstein challenged the Tell el-Ful identification in 2011.",
+          "sources": ["wikipedia-gibeah"]
+        }
+      ]
     }
   ],
   "tags": {
-    "passages": ["Judg 19:12-20:48", "Hos 9:9", "1Sam 10:26"],
-    "people": [],
-    "places": ["bethlehem"]
+    "passages": [
+      "Josh 18:28",
+      "Judg 19:12-20:48",
+      "1Sam 10:26",
+      "1Sam 11:4-5",
+      "1Sam 15:34",
+      "1Sam 22:6",
+      "2Sam 21:6-10",
+      "Isa 10:29",
+      "Hos 5:8",
+      "Hos 9:9",
+      "Hos 10:9"
+    ],
+    "people": ["saul", "jonathan", "rizpah", "samuel", "hosea", "isaiah"],
+    "places": [
+      "bethlehem",
+      "jerusalem",
+      "ramah",
+      "mizpah",
+      "bethel",
+      "jabesh",
+      "michmash",
+      "gibeon"
+    ]
   },
   "location": {
     "lat": 31.823113,
@@ -46,5 +107,102 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Gibeah, whose name means “hill,” was a town of Benjamin a few miles north of Jerusalem.[^wikipedia-gibeah] A crime there in the days of the judges set all Israel against the tribe of Benjamin (Judges 19-20). Later it was the home of Saul, Israel's first king, and was called “Gibeah of Saul” (1 Samuel 11:4). It is usually placed at Tell el-Ful, though that has been questioned.[^wikipedia-gibeah]"
+      ],
+      "today": [
+        "Most identify Gibeah with Tell el-Ful, a hill in northern Jerusalem near the neighbourhoods of Pisgat Ze'ev and Shuafat, about 3 miles (4.8 km) north of the ancient city.[^wikipedia-gibeah][^isbe-gibeah] The identification has been questioned, and other sites have been proposed.[^wikipedia-gibeah]",
+        "On the top stands the unfinished frame of a palace that King Hussein of Jordan began building there. Work stopped when the Six-Day War broke out in 1967, and it was never finished.[^wikipedia-gibeah]"
+      ],
+      "setting": [
+        "Tell el-Ful rises 839 m (2,754 ft) above sea level on the watershed ridge, close to the main road north from Jerusalem.[^wikipedia-gibeah][^isbe-gibeah] Josephus put Saul's town about 30 stadia from Jerusalem.[^wikipedia-gibeah]",
+        "Judges shows it on that road. A Levite coming north from Bethlehem would not stop in Jebus, “the city of foreigners,” but said, “We will go on to Gibeah” (Judges 19:12). As they went on, “the sun set as they neared Gibeah in Benjamin” (Judges 19:14). Isaiah traces an Assyrian army coming south along the same towns: “Ramah trembles; Gibeah of Saul flees” (Isaiah 10:29)."
+      ],
+      "rulers": [
+        "Joshua lists Gibeah among the cities of Benjamin, next to Jebus (Joshua 18:28). Before Saul was made king, Samuel told him he would come to “Gibeah of God, where the Philistines have an outpost” (1 Samuel 10:5), usually taken to be the same town.[^wikipedia-gibeah]",
+        "As king, Saul ruled from his home town. He went back there after he was chosen (1 Samuel 10:26), held court there “under the tamarisk tree on the hill at Gibeah, with his spear in hand” (1 Samuel 22:6), and returned there after his break with Samuel (1 Samuel 15:34)."
+      ],
+      "history": [
+        "The story of Gibeah was remembered for centuries. The prophet Hosea used it as a byword: “They have deeply corrupted themselves as in the days of Gibeah” (Hosea 9:9), and “Since the days of Gibeah you have sinned, O Israel” (Hosea 10:9).",
+        "Tell el-Ful was lived on again early in the Hellenistic period, its wall back in use and its citadel repaired in the 2nd century BC; by the end of that century it was abandoned.[^wikipedia-gibeah] Before the siege of Jerusalem in AD 70, Titus camped nearby, in a valley Josephus calls the Valley of Thorns.[^wikipedia-gibeah][^isbe-gibeah] By Jerome's time, around AD 400, the town had been destroyed to the ground.[^wikipedia-gibeah]"
+      ],
+      "events": [
+        "In Judges 19 a Levite and his concubine stopped for the night in Gibeah. No one took them in until an old man from Ephraim, who lived there, found them in the square (Judges 19:15-21). In the night “the wicked men of the city surrounded the house.” The Levite sent his concubine outside to them, and they abused her through the night. In the morning she lay collapsed at the doorway, dead (Judges 19:22-28; 20:5).",
+        "He cut her body into twelve pieces and sent them through Israel, and all who saw it said, “Nothing like this has been seen or done from the day the Israelites came out of the land of Egypt” (Judges 19:29-30). When Benjamin refused to hand over “the wicked men of Gibeah,” the other tribes went to war (Judges 20:13).",
+        "Twice the Benjamites came out of Gibeah and won. The third time Israel set an ambush around the town, took it and burned it, and Benjamin was nearly wiped out; only 600 men escaped to the rock of Rimmon (Judges 20:21-47). Then the people wept at Bethel: “Today in Israel one tribe is missing!” (Judges 21:3).",
+        "Years later, David handed seven of Saul's descendants to the Gibeonites, who hanged them “at Gibeah of Saul.” Rizpah, Saul's concubine and mother of two of them, spread sackcloth on a rock and kept the birds and beasts from their bodies from the barley harvest until the rain came (2 Samuel 3:7; 21:6-10)."
+      ],
+      "people": [
+        "Saul, son of Kish, was a Benjamite, and Gibeah was his home (1 Samuel 9:1; 10:26). His son Jonathan once commanded a thousand men there (1 Samuel 13:2).",
+        "The nameless people of Judges 19 belong to Gibeah's story too: the Levite, the concubine who died at the door, and the old man from Ephraim, living in Gibeah as an outsider, who alone took the travellers in (Judges 19:16-21)."
+      ],
+      "stood": [
+        "On the summit of Tell el-Ful excavators found a fortress. The first fort was square, with at least one rectangular tower at its southwest corner.[^wikipedia-gibeah] The excavations suggested that Saul built it and that it was later repaired, perhaps under Saul or David.[^wikipedia-gibeah]"
+      ],
+      "daily-life": [
+        "Gibeah was a farming town. The old man who took in the Levite “came in from his work in the field” at evening (Judges 19:16). When word came that Jabesh-gilead was in danger, Saul, already chosen king, “was returning from the field, behind his oxen” (1 Samuel 11:5).",
+        "The Levite's travel kit says something about the road: “straw and feed for our donkeys, and bread and wine” for the people (Judges 19:19). No one in the town would take them in for the night; only the old man did, telling them, “Only do not spend the night in the square” (Judges 19:15, 20-21)."
+      ],
+      "archaeology": [
+        "Charles Warren first dug at Tell el-Ful in 1868, and C. R. Conder described the remains in 1874. W. F. Albright excavated there in 1922 and 1923, and Paul Lapp ran a six-week salvage dig in 1964.[^wikipedia-gibeah] They found an Iron Age village followed by the fortress, which Albright tied to Saul. He also pointed to Jerome's account of the pilgrim Paula's route north as evidence that the place was still remembered.[^wikipedia-gibeah]",
+        "The identification is not settled. Edward Robinson thought Gibeah was at Jaba', a village about 5.7 miles (9.1 km) north of Jerusalem, now usually taken to be biblical Geba. In 2011 Israel Finkelstein reexamined Tell el-Ful and challenged its identification with Gibeah.[^wikipedia-gibeah]"
+      ]
+    },
+    "hover": {
+      "today": "Likely Tell el-Ful, north Jerusalem",
+      "events": "Judges 19's crime; Saul's home"
+    },
+    "eras": {
+      "conquest-judges": "Benjamite town; war over its crime",
+      "kingdom": "Saul's home and royal seat",
+      "divided-kingdom": "On Assyria's road to Jerusalem",
+      "after-the-bible": "Ruins; Hussein's palace unfinished"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~4.8 km",
+          "label": "north of ancient Jerusalem",
+          "source": "wikipedia-gibeah"
+        }
+      ],
+      "setting": [
+        {
+          "value": "839 m",
+          "label": "Tell el-Ful above sea level",
+          "source": "wikipedia-gibeah"
+        },
+        {
+          "value": "30 stadia",
+          "label": "from Jerusalem, says Josephus",
+          "source": "wikipedia-gibeah"
+        }
+      ],
+      "archaeology": [
+        {
+          "value": "1868",
+          "label": "first dig, by Charles Warren",
+          "source": "wikipedia-gibeah"
+        }
+      ]
+    },
+    "callouts": {
+      "archaeology": {
+        "kind": "in-dispute",
+        "text": "Is Tell el-Ful really Gibeah? Its fort, its distance from Jerusalem and Jerome's account of the road north have persuaded most. But Edward Robinson placed Gibeah at Jaba', and in 2011 Israel Finkelstein argued against Tell el-Ful.[^wikipedia-gibeah] The Bible's own names are close: Jonathan's men were at “Gibeah of Benjamin” and then at “Geba of Benjamin” (1 Samuel 13:2, 16)."
+      },
+      "history": {
+        "kind": "look-closer",
+        "text": "By Jerome's day, around AD 400, Gibeah of Saul had been destroyed to the ground. Yet his account of the pilgrim Paula's route north from Jerusalem is one of the clues that still points to Tell el-Ful.[^wikipedia-gibeah]"
+      },
+      "today": {
+        "kind": "did-you-know",
+        "text": "A king nearly lived on Saul's hill again. King Hussein of Jordan began a palace on Tell el-Ful, but building stopped when the Six-Day War broke out, and its unfinished frame still stands.[^wikipedia-gibeah]"
+      }
+    }
+  }
 }

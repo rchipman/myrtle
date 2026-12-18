@@ -20,7 +20,9 @@
     }
   ],
   "tags": {
-    "passages": ["Acts 20:13-14"]
+    "passages": ["Acts 20:13-14", "Acts 20:4-16"],
+    "people": ["paul", "timothy", "tychicus", "aristarchus"],
+    "places": ["troas", "mitylene", "miletus"]
   },
   "location": {
     "lat": 39.490556,
@@ -28,5 +30,95 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Assos was a Greek harbour town on a steep hill above the Aegean, on the northwest coast of what is now Turkey.[^wikipedia-assos] On his last journey to Jerusalem, Paul sent his companions ahead by ship from Troas and went to Assos by land; there they took him aboard and sailed on to Mitylene (Acts 20:13-14). Centuries earlier the philosopher Aristotle had lived and taught there.[^wikipedia-assos]"
+      ],
+      "today": [
+        "The ruins lie at the village of Behramkale, in the Ayvacık district of Çanakkale province, Turkey, on the southern shore of the Biga Peninsula.[^wikipedia-assos] The site was put on UNESCO's tentative list for World Heritage in 2017.[^wikipedia-assos]"
+      ],
+      "setting": [
+        "The acropolis stands 238 m above the sea.[^wikipedia-assos] The town looked south across the gulf of Adramyttium, and the island of Lesbos lay about seven miles offshore.[^cambridge-bible-acts-20] Its harbour was the only good one along some 80 km of coast.[^wikipedia-assos]",
+        "A Roman road ran from Troas through Assos, while ships from Troas had to go round Cape Lectum to reach it.[^cambridge-bible-acts-20] That is why Paul could go by land and still meet the ship (Acts 20:13)."
+      ],
+      "rulers": [
+        "Greek settlers from Lesbos founded Assos, by tradition from the town of Methymna, around 1000 to 900 BC.[^wikipedia-assos] In the 300s BC Hermias of Atarneus, a student of Plato, ruled Assos, the Troad and Lesbos, until the Persians captured him and tortured him to death.[^wikipedia-assos]",
+        "Alexander the Great drove out the Persians in 334 BC. The kings of Pergamon held Assos from 241 BC, and it passed to Rome in 133 BC.[^wikipedia-assos]"
+      ],
+      "history": [
+        "Aristotle came to Assos in 348 BC, married Hermias's niece Pythia, and founded a school there. After Hermias died he left for Macedonia, where he became tutor to the young Alexander.[^wikipedia-assos]",
+        "In Byzantine times the town was called Makhramion, after an officer named Makhram, which gave the modern name Behramkale. Turkish raids in the early 1300s drove its people across to Mitylene on Lesbos.[^wikipedia-assos]"
+      ],
+      "events": [
+        "Paul had spent a week at Troas and talked through the night before he left (Acts 20:6-11). Then the writer of Acts, speaking as “we,” tells what happened next: “We went on ahead to the ship and sailed to Assos, where we were to take Paul aboard. He had arranged this because he was going there on foot” (Acts 20:13).",
+        "“And when he met us at Assos, we took him aboard and went on to Mitylene” (Acts 20:14). From there they sailed on past Chios and Samos to Miletus, because Paul was hurrying to reach Jerusalem by Pentecost (Acts 20:15-16).",
+        "Luke does not say why Paul went alone. The Cambridge commentary lists the guesses people have made, from a wish for solitude to his health, and calls them all “valueless,” since the historian does not tell us.[^cambridge-bible-acts-20]"
+      ],
+      "people": [
+        "Paul's travelling party at this time included Sopater of Berea, Aristarchus and Secundus of Thessalonica, Gaius of Derbe, Timothy, Tychicus and Trophimus (Acts 20:4). Church tradition holds that Luke, the author of Acts, was among the “we” who sailed to Assos.",
+        "Before Paul, Assos was home to Hermias, who ruled it as a friend of philosophers, and for a few years to Aristotle.[^wikipedia-assos] Cleanthes, born at Assos, went on to succeed Zeno as head of the Stoic school in Athens.[^wikipedia-assos]"
+      ],
+      "stood": [
+        "On top of the acropolis stood a temple of Athena of about 530 BC, described as the only Doric temple in Asia Minor. Six of its 38 columns remain, and much of its carved stone is in museums, among them the Louvre.[^wikipedia-assos]",
+        "The city wall and main gate of the 300s BC are well preserved, with towers 14 m high. The town also had a gymnasium, an agora and a council house of the 100s BC, and a theatre of the 200s BC that held about 5,000 people.[^wikipedia-assos] In Paul's day these buildings were already old."
+      ],
+      "archaeology": [
+        "Recent digs keep adding finds. In 2018 a Hellenistic family grave inscribed with the name Aristios held 21 people, one buried and twenty cremated. In 2019 diggers found a lion sculpture about 2,200 years old and a Byzantine stone oven.[^wikipedia-assos]"
+      ]
+    },
+    "hover": {
+      "today": "Behramkale, Çanakkale, Turkey",
+      "events": "Paul goes by land to meet the ship"
+    },
+    "eras": {
+      "early-church": "Paul walks from Troas to the ship",
+      "after-the-bible": "Byzantine Makhramion; now Behramkale"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "238 m",
+          "label": "height of the acropolis",
+          "source": "wikipedia-assos"
+        },
+        {
+          "value": "~20 miles",
+          "label": "Troas to Assos by road",
+          "source": "cambridge-bible-acts-20"
+        }
+      ],
+      "stood": [
+        {
+          "value": "~530 BC",
+          "label": "temple of Athena built",
+          "source": "wikipedia-assos"
+        },
+        {
+          "value": "~5,000",
+          "label": "seats in the theatre",
+          "source": "wikipedia-assos"
+        }
+      ],
+      "history": [
+        {
+          "value": "348 BC",
+          "label": "Aristotle arrives",
+          "source": "wikipedia-assos"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Did Paul really walk? The Greek word in Acts 20:13 can mean simply “by land,” and the Cambridge commentary prefers that sense, since Troas to Assos is about 20 miles, a long walk after a night of talking. Most translations, the BSB among them, say “on foot.”[^cambridge-bible-acts-20]"
+      },
+      "archaeology": {
+        "kind": "did-you-know",
+        "text": "Assos gave English the word sarcophagus, Greek for “flesh-eater.” Pliny wrote that the stone of the coffins in its cemetery could eat flesh.[^wikipedia-assos]"
+      }
+    }
+  }
 }

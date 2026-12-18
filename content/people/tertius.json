@@ -18,16 +18,160 @@
     {
       "text": "Tertius says that he wrote down the letter and sends greetings in the Lord.",
       "certainty": "scripture",
-      "refs": ["Rom 16:22"]
+      "refs": ["Rom 16:22"],
+      "section": "words"
     },
     {
       "text": "Later tradition names Tertius as a bishop of Iconium, though the New Testament says nothing about this.",
       "certainty": "tradition",
-      "sources": ["wikipedia-tertius"]
+      "sources": ["wikipedia-tertius"],
+      "section": "end"
+    },
+    {
+      "text": "Paul wrote Romans in Corinth in the mid-50s AD.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-romans-16"],
+      "section": "when-where"
+    },
+    {
+      "text": "Paul closed several letters with a greeting in his own hand, which he calls his mark in every letter.",
+      "certainty": "scripture",
+      "refs": ["1Cor 16:21", "Col 4:18", "2Thess 3:17", "Gal 6:11"],
+      "section": "role"
+    },
+    {
+      "text": "Tertius's greeting stands among those of Timothy, Lucius, Jason, Sosipater, Gaius, Erastus and Quartus.",
+      "certainty": "scripture",
+      "refs": ["Rom 16:21-23"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "How did Tertius write the letter down?",
+      "certainty": "debated",
+      "refs": ["Rom 16:22"],
+      "sources": ["meyer-romans-16", "ellicott-romans-16", "gill-romans-16"],
+      "section": "story",
+      "positions": [
+        {
+          "label": "From Paul's dictation",
+          "text": "Meyer's Commentary and Ellicott's Commentary hold that Paul dictated the letter and Tertius wrote it as he spoke; Gill allows for notes or dictation.",
+          "sources": ["meyer-romans-16", "ellicott-romans-16", "gill-romans-16"]
+        },
+        {
+          "label": "A fair copy of Paul's draft",
+          "text": "Beza and Grotius held that Tertius made a clean copy from a draft Paul had written. Meyer's Commentary rejected this as groundless.",
+          "sources": ["meyer-romans-16"]
+        }
+      ]
+    },
+    {
+      "text": "Was Tertius the same man as Silas?",
+      "certainty": "debated",
+      "sources": ["gill-romans-16", "wikipedia-romans-16", "meyer-romans-16"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "The same man",
+          "text": "Gill reports that some took Tertius to be Silas, Paul's constant companion, because the Hebrew word answers to the name Tertius. Gill only mentions the idea.",
+          "sources": ["gill-romans-16", "wikipedia-romans-16"]
+        },
+        {
+          "label": "A different man",
+          "text": "Tertius is a Latin name, which suggests he may have been a Roman. Meyer's Commentary thought him probably an Italian whom the readers in Rome knew.",
+          "sources": ["wikipedia-romans-16", "meyer-romans-16"]
+        }
+      ]
+    },
+    {
+      "text": "A list of the Seventy Disciples credited to Hippolytus of Rome includes Tertius, and the Orthodox and Catholic churches keep feast days for him.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-tertius"],
+      "section": "outside"
+    },
+    {
+      "text": "The Menologion of Basil II pictures Tertius with Erastus, Olympas, Rhodion, Sosipater and Quartus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tertius"],
+      "section": "art"
     }
   ],
   "tags": {
-    "passages": ["Rom 16:22"]
+    "passages": ["Rom 16:22"],
+    "people": ["paul"],
+    "places": ["corinth"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Tertius was the scribe who wrote down Paul's letter to the Romans. Near the end, among the greetings from Paul's friends, he speaks for one line in his own name: “I, Tertius, who wrote down this letter, greet you in the Lord” (Romans 16:22). It is the only time the Bible names him. Later tradition made him one of the Seventy and a bishop of Iconium.[^wikipedia-tertius]"
+      ],
+      "when-where": [
+        "Paul wrote Romans while he was in Corinth, in the mid-50s AD.[^wikipedia-romans-16] Tertius was with him there and wrote the letter down.[^meyer-romans-16]",
+        "The greetings around his own place him among the believers of that city. The next verse sends greetings from Gaius, “who has hosted me and all the church,” and from Erastus, “the city treasurer” (Romans 16:23)."
+      ],
+      "role": [
+        "Tertius was Paul's amanuensis, the one who wrote down what Paul said.[^ellicott-romans-16] Meyer's Commentary notes that Paul was in the habit of dictating his letters.[^meyer-romans-16]",
+        "Paul often took the pen himself for the last line. “This greeting is in my own hand—Paul,” he writes (1 Corinthians 16:21; Colossians 4:18). In 2 Thessalonians he adds, “This is my mark in every letter; it is the way I write” (2 Thessalonians 3:17), and in Galatians, “See what large letters I am using to write to you with my own hand!” (Galatians 6:11). Ellicott's Commentary reads this habit as a sign of Paul's care for his readers and partly as a guard against forgery.[^ellicott-romans-16]"
+      ],
+      "story": [
+        "Tertius wrote the whole letter, from its opening greeting to the long list of friends in its last chapter. Ellicott's Commentary thought the long, sometimes broken sentences of Romans come from dictation, so that we have Paul's thoughts “as they came warm from his own mind.”[^ellicott-romans-16]",
+        "How Tertius worked is debated. Meyer's Commentary held that Paul dictated to him, and rejected the older view of Beza and Grotius that Tertius made a fair copy of a draft in Paul's hand.[^meyer-romans-16] Gill allowed for either notes or dictation.[^gill-romans-16]",
+        "After Paul's own greetings and a final warning, greetings come from Timothy, Lucius, Jason and Sosipater (Romans 16:21). Then Tertius adds his. Meyer's Commentary suggests that when Tertius asked to greet the readers, Paul left him to say it in his own words.[^meyer-romans-16] Many scholars think the letter first ended at 14:23 or with chapter 15, and that much of the last two chapters was added later; others take chapter 16 as part of the letter.[^wikipedia-romans-16]"
+      ],
+      "words": [
+        "His one sentence is “I, Tertius, who wrote down this letter, greet you in the Lord” (Romans 16:22). The words “in the Lord” most likely belong with the greeting rather than with the writing.[^wikipedia-romans-16] He greets the church in Rome as a fellow believer."
+      ],
+      "allies-rivals": [
+        "Tertius was one of Paul's friends in Corinth. Others sent greetings in the same place. Timothy was Paul's “fellow worker.” Lucius, Jason and Sosipater were his “fellow countrymen.” Gaius was his host, Erastus was “the city treasurer,” and Quartus was “our brother” (Romans 16:21-23).",
+        "Meyer's Commentary thought Tertius was probably an Italian whom the readers in Rome already knew.[^meyer-romans-16]"
+      ],
+      "end": [
+        "The Bible says nothing more about Tertius. Later tradition holds that he followed Sosipater as bishop of Iconium and died a martyr.[^wikipedia-tertius] Gill passed on the bishop tradition with caution.[^gill-romans-16]"
+      ],
+      "outside": [
+        "Tertius is a Latin name meaning third. Names like it, such as Secundus and Quartus, were common in Rome, so he may have been a Roman.[^wikipedia-romans-16] Gill mentions that some took him to be Silas, Paul's companion, because the Hebrew word answers to Tertius. Gill only reports the idea, and Meyer's Commentary treats him as a different man, probably an Italian.[^gill-romans-16][^meyer-romans-16]",
+        "A list of the Seventy Disciples credited to Hippolytus of Rome, and found in the margins of several ancient manuscripts, includes Tertius. The Orthodox and Catholic churches honour him on 30 October and 10 November, and the Orthodox also on 21 June.[^wikipedia-tertius]"
+      ],
+      "art": [
+        "The Menologion of Basil II is an old book of saints' days with pictures. It shows Tertius standing with Erastus, Olympas, Rhodion, Sosipater and Quartus. An Orthodox hymn praises the same six as holy apostles who pray for sins to be forgiven.[^wikipedia-tertius]"
+      ],
+      "questions": [
+        "Why did Tertius add his own greeting to Paul's letter?",
+        "How much does a scribe shape the words of a letter he writes down?",
+        "Was Tertius the same man as Silas?"
+      ]
+    },
+    "hover": {
+      "role": "Paul's scribe for Romans",
+      "when-where": "Corinth, mid-50s AD",
+      "story": "Wrote down the letter to Rome"
+    },
+    "stats": {
+      "words": [
+        {
+          "value": "1 verse",
+          "label": "the only place the Bible names him",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "3",
+          "label": "feast days kept for him",
+          "source": "wikipedia-tertius"
+        }
+      ]
+    },
+    "callouts": {
+      "role": {
+        "kind": "did-you-know",
+        "text": "Paul often wrote the last line himself. “This greeting is in my own hand—Paul. This is my mark in every letter; it is the way I write” (2 Thessalonians 3:17). Ellicott's Commentary saw this partly as a guard against forged letters.[^ellicott-romans-16]"
+      },
+      "outside": {
+        "kind": "in-dispute",
+        "text": "Was Tertius really Silas? Gill reports that some thought so, because the Hebrew word answers to Tertius. Others read the Latin name as a sign of a different man, perhaps a Roman.[^gill-romans-16][^wikipedia-romans-16]"
+      }
+    }
+  }
 }

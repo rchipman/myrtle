@@ -17,17 +17,38 @@
     {
       "text": "On the day of the resurrection, two followers walked to Emmaus, about seven miles from Jerusalem, and Jesus came up and walked with them.",
       "certainty": "scripture",
-      "refs": ["Luke 24:13-15"]
+      "refs": ["Luke 24:13-15"],
+      "section": "events"
     },
     {
       "text": "They recognized him when he broke the bread, and went straight back to Jerusalem.",
       "certainty": "scripture",
-      "refs": ["Luke 24:30-35"]
+      "refs": ["Luke 24:30-35"],
+      "section": "events"
     },
     {
       "text": "Luke gives the distance as 60 stadia. A few manuscripts, among them Codex Sinaiticus, read 160 stadia.",
       "certainty": "consensus",
-      "sources": ["wikipedia-emmaus"]
+      "sources": ["wikipedia-emmaus"],
+      "section": "setting"
+    },
+    {
+      "text": "One of the two walkers was named Cleopas; Luke does not name the other.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:18"],
+      "section": "people"
+    },
+    {
+      "text": "Emmaus Nicopolis, the town Eusebius named, was where Judas Maccabeus defeated a Seleucid army, and the Romans later renamed it Nicopolis.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-emmaus"],
+      "section": "history"
+    },
+    {
+      "text": "The Crusaders placed Emmaus at al-Qubeiba, where Franciscans built a church in 1902.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-emmaus"],
+      "section": "stood"
     },
     {
       "text": "Where Emmaus stood is debated.",
@@ -49,11 +70,12 @@
           "text": "The appearance was also remembered at Motza, about 4 miles (6 km) west of Jerusalem. The map point is in this area.",
           "sources": ["wikipedia-emmaus"]
         }
-      ]
+      ],
+      "section": "today"
     }
   ],
   "tags": {
-    "passages": ["Luke 24:13-35"],
+    "passages": ["Luke 24:13-35", "Mark 16:12-13"],
     "people": ["jesus", "cleopas"],
     "places": ["jerusalem"]
   },
@@ -63,5 +85,90 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Emmaus was the village two followers of Jesus were walking to on the day he rose. A stranger joined them on the road, and at supper, when he broke the bread, they saw it was Jesus (Luke 24:13-31). Luke puts it “about seven miles from Jerusalem” (Luke 24:13). Where it stood is not known for sure, and several places have been proposed.[^wikipedia-emmaus]"
+      ],
+      "today": [
+        "No one site is agreed. The oldest claim belongs to Emmaus Nicopolis, the Arab village of Imwas near Latrun in the Ayalon Valley, which Eusebius was probably the first to name. It is about 18.6 miles from Jerusalem by road, far more than Luke's seven.[^wikipedia-emmaus]",
+        "Nearer candidates have their own backers: al-Qubeiba, northwest of Jerusalem, chosen by the Crusaders; Abu Ghosh, on the road west; and Motza, about 4 miles (6 km) west of the city, near the later Roman Colonia, which some take for the Emmaus where Josephus says Vespasian settled veterans.[^wikipedia-emmaus] The map point is in the Motza area."
+      ],
+      "setting": [
+        "Luke says only that Emmaus was “a village” on a road from Jerusalem, about seven miles out (Luke 24:13, 28). His Greek gives the distance as 60 stadia, about 10 to 12 km depending on the stadion used. A few manuscripts, Codex Sinaiticus among them, read 160 stadia, which would fit Emmaus Nicopolis.[^wikipedia-emmaus]",
+        "The two walked out and came back the same day. They reached the village as “it is nearly evening,” then “got up that very hour and returned to Jerusalem” (Luke 24:29, 33). The Cambridge Bible points out that a village 160 stadia away would hardly have let them return that evening.[^cambridge-luke-24]"
+      ],
+      "history": [
+        "The town of Emmaus Nicopolis has a long history of its own. There, about 166 BC, Judas Maccabeus defeated a Seleucid army, and the Romans burned the town after Herod the Great died in 4 BC.[^wikipedia-emmaus] In AD 221 it was renamed Nicopolis, “City of Victory.” In 639 a plague that broke out at Emmaus is said to have killed up to 25,000 people.[^wikipedia-emmaus]",
+        "Josephus also mentions an Emmaus where Vespasian settled 800 veterans after the Jewish war. His text puts it 30 stadia from Jerusalem, and some editions read 60.[^wikipedia-emmaus] The Cambridge Bible thought this might be Luke's Emmaus, at Kulonieh.[^cambridge-luke-24]",
+        "The name itself probably comes from a word for a warm or hot spring, though that is uncertain.[^wikipedia-emmaus]"
+      ],
+      "events": [
+        "On the Sunday the tomb was found empty, two followers were walking to Emmaus and talking about all that had happened. “Jesus Himself came up and walked along with them. But their eyes were kept from recognizing Him” (Luke 24:15-16). They told him of their lost hope: “we were hoping He was the One who would redeem Israel” (Luke 24:21).",
+        "“And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself” (Luke 24:27). At the village he seemed to be going on, but they pleaded, “Stay with us, for it is nearly evening and the day is almost over” (Luke 24:29).",
+        "At the table “He took bread, spoke a blessing and broke it, and gave it to them. Then their eyes were opened and they recognized Jesus—and He disappeared from their sight” (Luke 24:30-31). They said to each other, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?” (Luke 24:32). That same hour they went back to Jerusalem and told the Eleven how they had known him “in the breaking of the bread” (Luke 24:33-35).",
+        "The longer ending of Mark has a short report of the same kind: Jesus “appeared in a different form to two of them as they walked along in the country” (Mark 16:12)."
+      ],
+      "people": [
+        "One of the two was Cleopas (Luke 24:18). The other is unnamed, and later writers guessed at many names, among them Simon, Nathanael and Luke himself; some have suggested a woman, the wife of Clopas.[^wikipedia-road-to-emmaus-appearance] The Cambridge Bible called the companion “unknown, and unconjecturable.”[^cambridge-luke-24]"
+      ],
+      "stood": [
+        "At Imwas, digging has uncovered a Hasmonean fortification, a Roman bathhouse of the 3rd century, Jewish burial caves of the 1st century, a Byzantine basilica of the 6th century with a baptistery and mosaics, and a Crusader church of the 12th century built into its ruins.[^wikipedia-emmaus]",
+        "At al-Qubeiba the Crusaders found a Roman fort in 1099 and called it Castellum Emmaus; Franciscans built a church there in 1902 on Crusader ruins.[^wikipedia-emmaus] Crusader-era pilgrims also took Abu Ghosh for Emmaus, and its church dates from that time.[^wikipedia-emmaus]"
+      ],
+      "archaeology": [
+        "Imwas has been dug many times: by Charles Clermont-Ganneau in 1874, by Vincent and Abel from 1924 to 1930, and by several teams since 1994.[^wikipedia-emmaus] Bellarmino Bagatti excavated at al-Qubeiba in 1940 to 1944.[^wikipedia-emmaus]",
+        "At Motza, Carsten Peter Thiede dug from 2001 to 2003 and found a Jewish village older than the Roman colony; his case for Motza as Emmaus is disputed.[^wikipedia-emmaus]"
+      ],
+      "visiting": [
+        "The ruins of Imwas lie in Canada Park. The village was razed in 1967, but the basilica's remains stand, with its three apses, baptistery and mosaics, and a French Catholic community, the Community of the Beatitudes, keeps the site.[^wikipedia-emmaus] At al-Qubeiba, the Franciscan church of 1902 stands on its Crusader ruins.[^wikipedia-emmaus]"
+      ]
+    },
+    "hover": {
+      "today": "Site debated; several candidates",
+      "events": "Jesus known in breaking the bread"
+    },
+    "eras": {
+      "jesus": "Village of the Easter evening meal",
+      "after-the-bible": "Nicopolis; churches at rival sites"
+    },
+    "stats": {
+      "setting": [
+        {
+          "value": "60 stadia",
+          "label": "Luke's distance, most manuscripts",
+          "source": "wikipedia-emmaus"
+        },
+        {
+          "value": "160 stadia",
+          "label": "the reading of Codex Sinaiticus",
+          "source": "wikipedia-emmaus"
+        }
+      ],
+      "today": [
+        {
+          "value": "~18.6 miles",
+          "label": "Imwas from Jerusalem by road",
+          "source": "wikipedia-emmaus"
+        },
+        {
+          "value": "~6 km",
+          "label": "Motza west of Jerusalem",
+          "source": "wikipedia-emmaus"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Which Emmaus? The Church Fathers placed it at Nicopolis, a real town with a long history, but it is about 160 stadia out, not 60. Nearer villages fit Luke's distance and a same-day walk back, but their claims are later. And a few manuscripts of Luke read 160 stadia.[^wikipedia-emmaus][^cambridge-luke-24]"
+      },
+      "events": {
+        "kind": "did-you-know",
+        "text": "The plea “Stay with us, for it is nearly evening” (Luke 24:29) lies behind Henry Francis Lyte's hymn Abide with Me, the Cambridge Bible notes, and Bach wrote a cantata on it for Easter Monday in 1725.[^cambridge-luke-24][^wikipedia-road-to-emmaus-appearance]"
+      }
+    }
+  }
 }

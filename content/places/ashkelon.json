@@ -31,8 +31,30 @@
     }
   ],
   "tags": {
-    "passages": ["Amos 1:8", "Judg 14:19", "1Sam 6:17"],
-    "people": ["amos", "samson"]
+    "passages": [
+      "Amos 1:8",
+      "Judg 14:19",
+      "1Sam 6:17",
+      "Josh 13:3",
+      "Judg 1:18",
+      "2Sam 1:20",
+      "Jer 25:20",
+      "Jer 47:5-7",
+      "Zeph 2:4-7",
+      "Zech 9:5"
+    ],
+    "people": [
+      "amos",
+      "samson",
+      "david",
+      "saul",
+      "jonathan",
+      "jeremiah",
+      "nebuchadnezzar",
+      "sennacherib",
+      "herod-the-great"
+    ],
+    "places": ["philistia", "gaza", "ashdod", "ekron", "gath"]
   },
   "location": {
     "lat": 31.663889,
@@ -40,5 +62,127 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Ashkelon was a seaport on the southern coast of Canaan, one of the five chief cities of the Philistines (1 Samuel 6:17).[^wikipedia-ashkelon] Samson went down there to strip thirty men of their clothes (Judges 14:19), and David's lament for Saul begged, “proclaim it not in the streets of Ashkelon” (2 Samuel 1:20). Prophet after prophet spoke against it, and Babylon burned it in 604 BC.[^wikipedia-tel-ashkelon] Its ruins lie in a national park beside the modern Israeli city of the same name.[^wikipedia-ashkelon]"
+      ],
+      "today": [
+        "The old city is now Tel Ashkelon, a national park on the edge of the modern city of Ashkelon in Israel's Southern District.[^wikipedia-ashkelon][^wikipedia-tel-ashkelon] The city lies on the Mediterranean about 50 km south of Tel Aviv and 13 km north of the Gaza Strip.[^wikipedia-ashkelon]",
+        "Modern Ashkelon grew from Majdal, the town that replaced the ruined seaport in the 1200s. Israel captured Majdal in November 1948, deported most of its remaining Arab residents to Gaza by 1950, and renamed the town Ashkelon in 1953. About 167,000 people lived there in 2024.[^wikipedia-ashkelon]"
+      ],
+      "size": [
+        "The site covers about 150 acres, a large city by the standards of the ancient coast.[^harvard-gazette-2016-philistine-cemetery] By the late 600s BC, the excavators estimate, some 10,000 to 12,000 people lived inside walls guarded by about 50 towers.[^wikipedia-tel-ashkelon]",
+        "In the Bible it is always counted among the great Philistine cities, with its own ruler and its own share of the guilt offering sent back with the ark (1 Samuel 6:17; Joshua 13:3)."
+      ],
+      "setting": [
+        "Ashkelon sits right on the sea, about 16 km north of Gaza City and 14 km south of Ashdod.[^wikipedia-tel-ashkelon] William of Tyre, who described it in the Crusader age, saw a city lying in a basin tilted toward the sea.[^wikipedia-tel-ashkelon] Zephaniah pictured the same coast given over to pasture, where shepherds of Judah would “lie down in the evening among the houses of Ashkelon” (Zephaniah 2:7).",
+        "The name may come from a Semitic root meaning “to weigh,” perhaps a sign of a trading town.[^wikipedia-ashkelon] It was called the oldest and largest seaport in Canaan.[^wikipedia-ashkelon]"
+      ],
+      "rulers": [
+        "Egyptian texts of the 1900s and 1800s BC already name Ashkelon.[^wikipedia-tel-ashkelon] Egypt ruled it after Thutmose III won at Megiddo in 1457 BC, and seven of the Amarna letters come from its ruler Yidya. Pharaoh Merneptah, putting down a revolt about 1208 BC, recorded: “Carried off is Asqaluni.”[^wikipedia-tel-ashkelon]",
+        "The excavators date the founding of Philistine Ashkelon to about 1170 BC.[^wikipedia-tel-ashkelon] Judges says that Judah “captured Gaza, Ashkelon, and Ekron” (Judges 1:18), yet in the stories that follow Ashkelon is a Philistine city. In 701 BC Sennacherib of Assyria exiled its king Sidqa and set another man on his throne.[^wikipedia-tel-ashkelon]",
+        "After Persia it passed among Alexander's heirs. Pompey made it a free city in 63 BC.[^wikipedia-tel-ashkelon] Muslim armies took it about 640, and it became the Fatimids' last stronghold on the coast until Crusaders under Baldwin III took it in 1153. Saladin, Richard the Lionheart and the Mamluks fought over it in turn.[^wikipedia-tel-ashkelon]"
+      ],
+      "history": [
+        "People lived here long before any city. A Neolithic settlement is dated to about 5880 BC, and by about 1800 BC the town was ringed by great earthen ramparts.[^wikipedia-ashkelon][^wikipedia-tel-ashkelon]",
+        "In the month of Kislev 604 BC, Nebuchadnezzar of Babylon burned the city and carried its king Aga into exile.[^wikipedia-tel-ashkelon] By one reckoning it then lay desolate for seventy years, until it was rebuilt under Persia around 520 to 510 BC.[^wikipedia-tel-ashkelon]",
+        "Josephus says the people of Ashkelon killed 2,500 Jews during the revolt against Rome.[^wikipedia-tel-ashkelon] A Christian bishop is known there by 321.[^wikipedia-tel-ashkelon] The Battle of Ascalon in 1099, fought outside its walls, closed the First Crusade.[^wikipedia-ashkelon]",
+        "In 1270 the Mamluk sultan Baybars had the walls and harbour destroyed, and the people moved to Majdal, about 3 km inland. The old seaport was never rebuilt.[^wikipedia-ashkelon]"
+      ],
+      "events": [
+        "After his wedding riddle was solved, Samson owed thirty sets of clothes. “Then the Spirit of the LORD came mightily upon him, and he went down to Ashkelon, killed thirty of their men, took their apparel, and gave their clothes to those who had solved the riddle” (Judges 14:19).",
+        "When the Philistines sent the ark back to Israel, they sent with it “one gold tumor for each city: Ashdod, Gaza, Ashkelon, Gath, and Ekron” (1 Samuel 6:17).",
+        "When Saul and Jonathan fell on Mount Gilboa, David did not want the Philistines to gloat: “Tell it not in Gath; proclaim it not in the streets of Ashkelon, lest the daughters of the Philistines rejoice” (2 Samuel 1:20).",
+        "The prophets spoke against it again and again. Amos heard the Lord promise to cut off “the one who wields the scepter in Ashkelon” (Amos 1:8). Zephaniah said Ashkelon would be “left in ruins” (Zephaniah 2:4). Jeremiah, in a word dated to the first year of Nebuchadnezzar, named Ashkelon among the Philistine kings who must drink the cup of God's wrath (Jeremiah 25:1, 17-20), and said, “Ashkelon will be silenced” (Jeremiah 47:5). After the exile Zechariah still said, “Ashkelon will be uninhabited” (Zechariah 9:5)."
+      ],
+      "people": [
+        "Samson's raid is the only time Ashkelon appears in a Bible story rather than a list or a prophecy (Judges 14:19). Its own kings are known from outside the Bible: Yidya in the Amarna letters, Sidqa whom Sennacherib exiled, and Aga, carried off to Babylon.[^wikipedia-tel-ashkelon]",
+        "Josephus says Herod the Great built bath houses, fountains and colonnades there. A later tradition, now discredited, made Ashkelon his birthplace.[^wikipedia-tel-ashkelon] The philosopher Antiochus of Ascalon, who lived from about 125 to 68 BC, came from the city.[^wikipedia-tel-ashkelon]"
+      ],
+      "stood": [
+        "On the north side the diggers found a mudbrick gate from about 1770 to 1740 BC, with a true arch over its passage. It may be the oldest monumental arch known anywhere.[^wikipedia-tel-ashkelon][^harvard-gazette-2016-philistine-cemetery] Earthen ramparts from the same age still curve around the site.[^wikipedia-ashkelon]",
+        "Most of what visitors see above ground is Roman, Byzantine and Crusader.[^wikipedia-ashkelon] A Fatimid shrine said to hold the head of Husayn, grandson of Muhammad, stood there from the 1000s until the Israeli army blew it up in 1950.[^wikipedia-ashkelon]"
+      ],
+      "daily-life": [
+        "Ashkelon lived by trade through its harbour. When Babylon burned the city in 604 BC, a marketplace was buried in the fire, and diggers found it in 1992 just as it was left.[^harvard-gazette-2016-philistine-cemetery]",
+        "Between the early 400s and late 300s BC, more than 800 dogs, most of them puppies, were buried one by one in shallow pits. They seem to have died naturally, and they may have been thought sacred.[^wikipedia-tel-ashkelon] The city also gave the shallot its name, from the Latin for the Ascalon onion.[^wikipedia-tel-ashkelon]"
+      ],
+      "archaeology": [
+        "Lady Hester Stanhope dug there for two weeks in 1815, keeping no proper records. John Garstang and W. J. Phythian-Adams excavated for the Palestine Exploration Fund in 1920 to 1922.[^wikipedia-tel-ashkelon] The Leon Levy Expedition, led by Lawrence Stager of Harvard and later with Daniel Master, began work in 1985.[^wikipedia-tel-ashkelon][^harvard-gazette-2016-philistine-cemetery]",
+        "In 1991 the team found a small bull calf of bronze, about 10 cm long, once coated in silver, inside a little pottery shrine.[^wikipedia-tel-ashkelon][^wikipedia-ashkelon] From 2013 they dug the first Philistine cemetery ever excavated, with burials in pits and stone tombs, some with storage jars, juglets and jewelry.[^harvard-gazette-2016-philistine-cemetery]"
+      ],
+      "visiting": [
+        "The ruins are in Ashkelon National Park, on the shore at the edge of the modern city. Visitors can walk the walls and the Canaanite earth ramparts, and see Roman, Byzantine and Crusader remains.[^wikipedia-ashkelon] A copy of the silvered calf is shown in the Ashkelon Khan Museum.[^wikipedia-ashkelon]"
+      ]
+    },
+    "hover": {
+      "today": "National park in Ashkelon, Israel",
+      "events": "Samson's raid; prophets' warnings"
+    },
+    "eras": {
+      "conquest-judges": "Philistine port; Samson's raid",
+      "kingdom": "“Proclaim it not in Ashkelon”",
+      "divided-kingdom": "Warned; burned by Babylon, 604 BC",
+      "return": "Rebuilt under Persia",
+      "jesus": "Free city where Herod built",
+      "after-the-bible": "Crusader fortress, razed in 1270"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~50 km",
+          "label": "south of Tel Aviv",
+          "source": "wikipedia-ashkelon"
+        }
+      ],
+      "size": [
+        {
+          "value": "~150 acres",
+          "label": "the ancient site",
+          "source": "harvard-gazette-2016-philistine-cemetery"
+        },
+        {
+          "value": "10,000–12,000",
+          "label": "people, late 600s BC (estimate)",
+          "source": "wikipedia-tel-ashkelon"
+        }
+      ],
+      "history": [
+        {
+          "value": "604 BC",
+          "label": "burned by Babylon",
+          "source": "wikipedia-tel-ashkelon"
+        },
+        {
+          "value": "1270",
+          "label": "walls and harbour destroyed",
+          "source": "wikipedia-ashkelon"
+        }
+      ],
+      "daily-life": [
+        {
+          "value": "800+",
+          "label": "dog burials, Persian era",
+          "source": "wikipedia-tel-ashkelon"
+        }
+      ]
+    },
+    "callouts": {
+      "rulers": {
+        "kind": "in-dispute",
+        "text": "Where the Philistines came from is still argued. The long-held view is that they were “sea peoples” from the west.[^harvard-gazette-2016-philistine-cemetery] DNA from Ashkelon burials found European-related ancestry in the early Iron Age that faded within about two centuries, and the authors say the best match was southern Europe, while noting that more data may change that.[^feldman-2019-philistine-dna]"
+      },
+      "stood": {
+        "kind": "did-you-know",
+        "text": "Ashkelon's Middle Bronze gate, built of mudbrick nearly four thousand years ago, has an arch over its passage. It is often called the oldest arched gateway known.[^harvard-gazette-2016-philistine-cemetery][^wikipedia-tel-ashkelon]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Jeremiah's word against the Philistine kings is dated to “the first year of Nebuchadnezzar” (Jeremiah 25:1). In the winter of 604 BC, a year after his win at Carchemish, Nebuchadnezzar burned Ashkelon and took its king away.[^wikipedia-tel-ashkelon]"
+      }
+    }
+  }
 }

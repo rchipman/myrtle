@@ -17,18 +17,165 @@
     {
       "text": "Naboth told Ahab the LORD forbid that he give up the inheritance of his fathers.",
       "certainty": "scripture",
-      "refs": ["1Kgs 21:3"]
+      "refs": ["1Kgs 21:3"],
+      "section": "words"
     },
     {
       "text": "Two scoundrels testified against him, and he was stoned outside the city.",
       "certainty": "scripture",
-      "refs": ["1Kgs 21:13"]
+      "refs": ["1Kgs 21:13"],
+      "section": "end"
+    },
+    {
+      "text": "Jehu said the LORD had seen the blood of Naboth and the blood of his sons, and he had Joram's body thrown onto Naboth's plot of ground.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 9:25-26"],
+      "section": "family"
+    },
+    {
+      "text": "Where was Naboth's vineyard?",
+      "certainty": "debated",
+      "refs": ["1Kgs 21:1", "1Kgs 21:18-19", "1Kgs 22:38", "2Kgs 9:21-26"],
+      "sources": [
+        "ellicott-1-kings-21",
+        "wikipedia-naboth",
+        "josephus-antiquities-8"
+      ],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "In Jezreel",
+          "text": "1 Kings 21:1 puts it in Jezreel beside Ahab's palace, and 2 Kings 9 sets Joram's death on Naboth's land there. Josephus has Ahab's chariot washed at the fountain of Jezreel, so the dogs lick his blood in the same place.",
+          "sources": ["josephus-antiquities-8"]
+        },
+        {
+          "label": "Near Samaria",
+          "text": "Elijah finds Ahab in the vineyard while Ahab is in Samaria, and Ahab's blood is licked at the pool of Samaria. Ellicott's Commentary allows that the vineyard may have been an outlying property, and Norma Franklin suggests Naboth was an aristocrat who probably lived in Samaria.",
+          "sources": ["ellicott-1-kings-21", "wikipedia-naboth"]
+        }
+      ]
+    },
+    {
+      "text": "Rabbinic tradition says Naboth's soul was the lying spirit that enticed Ahab to his death.",
+      "certainty": "tradition",
+      "refs": ["1Kgs 22:20-23"],
+      "sources": ["wikipedia-naboth"],
+      "section": "outside"
+    },
+    {
+      "text": "An Iron Age winery found below Tel Jezreel may fit the time and place of the story, but it cannot be shown to be Naboth's.",
+      "certainty": "speculative",
+      "sources": ["winespectator-jezreel-winery-2020", "wikipedia-naboth"],
+      "section": "outside"
     }
   ],
   "tags": {
-    "passages": ["1Kgs 21", "2Kgs 9:21-26"],
-    "people": ["ahab", "jezebel", "elijah"],
-    "places": ["jezreel"]
+    "passages": ["1Kgs 21", "1Kgs 22:37-38", "2Kgs 9:21-37"],
+    "people": ["ahab", "jezebel", "elijah", "jehu", "joram"],
+    "places": ["jezreel", "samaria"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Naboth was a man of Jezreel who owned a vineyard next to King Ahab's palace. When Ahab offered to buy it or trade it, Naboth refused, because it was the land his fathers had left him. Queen Jezebel then had two false witnesses accuse him of cursing God and the king, and he was stoned outside the city. Elijah was sent to tell Ahab that the LORD had seen it.[^wikipedia-naboth]"
+      ],
+      "when-where": [
+        "Naboth lived in the reign of Ahab king of Israel, which most scholars date to about 874 to 853 BC.[^wikipedia-ahab] His story comes late in that reign, between Ahab's wars with Aram (1 Kings 20) and the battle in which Ahab died (1 Kings 22).",
+        "He was a Jezreelite, and his vineyard lay in Jezreel “next to the palace of Ahab king of Samaria” (1 Kings 21:1). Jezreel looked out over the Jezreel Valley, the broad, fertile plain of northern Israel, and Ahab kept a second palace there besides his capital at Samaria.[^wikipedia-jezreel-valley][^wikipedia-ahab]",
+        "A few details point toward Samaria instead. Elijah is told that Ahab, “who is in Samaria,” is in the vineyard (1 Kings 21:18), and later the dogs lick Ahab's blood at the pool of Samaria (1 Kings 22:38). Ellicott's Commentary allows that the vineyard may have been an outlying property and admits the difficulty cannot be fully settled.[^ellicott-1-kings-21]"
+      ],
+      "family": [
+        "The Bible names no wife or parents for Naboth. It mentions his sons once. Years after his death, Jehu recalled the word of the LORD against Ahab: “As surely as I saw the blood of Naboth and the blood of his sons yesterday, declares the LORD, so will I repay you on this plot of ground” (2 Kings 9:26).",
+        "1 Kings 21 tells only of Naboth's own death, so readers have taken this verse to mean his sons were killed too. Ellicott's Commentary says they died with him, which left no heir to claim the vineyard. Emil G. Hirsch also read the verse to mean the sons were killed so that none could claim the inheritance.[^ellicott-1-kings-21][^wikipedia-naboth]"
+      ],
+      "role": [
+        "Naboth was a landowner, and his vineyard was “the inheritance of my fathers” (1 Kings 21:3), family land handed down through the generations. The law treated such land as the LORD's: “The land must not be sold permanently, because it is Mine” (Leviticus 25:23), and “each of the Israelites is to retain the inheritance of the tribe of his fathers” (Numbers 36:7). Ellicott's Commentary says his refusal rested on this law as well as on family feeling.[^ellicott-1-kings-21]",
+        "He may not have been a poor man. Josephus says he came of an illustrious family.[^josephus-antiquities-8] The archaeologist Norma Franklin suggests he was an aristocrat who probably lived in Samaria and owned more than one vineyard, which differs from the familiar picture of a poor man crushed by a rich king.[^wikipedia-naboth]"
+      ],
+      "story": [
+        "Ahab wanted Naboth's vineyard “to use as a vegetable garden, since it is next to my palace,” and offered “a better vineyard in its place” or its value in silver (1 Kings 21:2). Naboth said no. Ahab went home “sullen and angry,” lay on his bed, turned his face away and would not eat (1 Kings 21:4).",
+        "Jezebel took over. “Do you not reign over Israel?” she asked him. “I will get you the vineyard of Naboth the Jezreelite” (1 Kings 21:7). She wrote letters in Ahab's name, sealed them with his seal, and sent them to the elders and nobles of Naboth's city (1 Kings 21:8).",
+        "The town did as the letters said. They proclaimed a fast and gave Naboth “a seat of honor among the people,” and two scoundrels sat opposite him and testified, “Naboth has cursed both God and the king!” (1 Kings 21:12-13). The law forbade cursing God or the ruler (Exodus 22:28) and asked for two or three witnesses (Deuteronomy 19:15), so the plot wore the clothes of justice.[^wikipedia-naboth] Ellicott's Commentary suggests the fast hinted that some hidden sin had brought trouble on the city.[^ellicott-1-kings-21]",
+        "They took him outside the city and stoned him (1 Kings 21:13). Word went back to Jezebel, and she told Ahab, “Naboth is no longer alive, but dead.” Ahab went down to take the vineyard (1 Kings 21:15-16)."
+      ],
+      "words": [
+        "Naboth speaks one sentence in the Bible: “The LORD forbid that I should give you the inheritance of my fathers” (1 Kings 21:3). He put the LORD first, and he spoke of the land as an inheritance, not as property for sale.",
+        "When Ahab told Jezebel about it, his version was shorter: “I will not give you my vineyard!” (1 Kings 21:6). The LORD and the fathers had dropped out."
+      ],
+      "character": [
+        "The Bible gives Naboth neither praise nor blame. It shows him only in his refusal and then as a victim. Ellicott's Commentary judges his refusal “not only allowable, but right,” though it hears in it “a certain tone of harshness.”[^ellicott-1-kings-21]",
+        "Many readers have seen more in the story than one man's stubbornness. Francis Andersen notes that commentators find in it a clash between Israelite and Canaanite ideas of kingship, citizenship and property.[^wikipedia-naboth] Jezebel, the daughter of “Ethbaal king of the Sidonians” (1 Kings 16:31), speaks for one idea when she asks, “Do you not reign over Israel?” (1 Kings 21:7). Naboth speaks for the other."
+      ],
+      "allies-rivals": [
+        "Naboth's enemies were the king and queen. Ahab wanted the land, and Jezebel had Naboth killed for it. The elders and nobles “who lived with Naboth in his city” carried out her orders (1 Kings 21:8, 11). The two witnesses are sons of Belial in the Hebrew, which Ellicott's Commentary renders “children of lawlessness, or worthlessness.”[^ellicott-1-kings-21]",
+        "No one spoke for Naboth at his trial. His defender came afterward. The word of the LORD sent Elijah to meet Ahab in the vineyard with a question: “Have you not murdered a man and seized his land?” (1 Kings 21:19)."
+      ],
+      "end": [
+        "Naboth was stoned to death outside the city (1 Kings 21:13). Ellicott's Commentary notes that executions were held outside a town so as not to pollute it with blood, and suggests it may have been on Naboth's own land.[^ellicott-1-kings-21]",
+        "Elijah tied Ahab's end to Naboth's: “In the place where the dogs licked up the blood of Naboth, there also the dogs will lick up your blood—yes, yours!” (1 Kings 21:19). When Ahab tore his clothes and fasted, the LORD put off the disaster to the days of his son (1 Kings 21:27-29)."
+      ],
+      "later": [
+        "Ahab died of an arrow wound in battle. His chariot was washed at the pool of Samaria, “and the dogs licked up Ahab’s blood, according to the word that the LORD had spoken” (1 Kings 22:38).",
+        "Years later the story came back to Naboth's land. Jehu met Ahab's son Joram “on the property of Naboth the Jezreelite,” shot him, and had the body thrown “into the field of Naboth the Jezreelite” (2 Kings 9:21, 24-25). Jezebel was thrown from a window in Jezreel, and the dogs left little of her, as Elijah had said (2 Kings 9:33-36)."
+      ],
+      "outside": [
+        "Naboth is known from the Bible and from later retellings of it. Josephus tells his story with small changes: three men testify against him instead of two, and Ahab's chariot is washed in the fountain of Jezreel rather than at Samaria, so the dogs lick Ahab's blood in Jezreel itself.[^josephus-antiquities-8]",
+        "Rabbinic tradition says Naboth's soul was the “lying spirit” that came before the LORD and offered to entice Ahab to his death (1 Kings 22:21-22).[^wikipedia-naboth]",
+        "In 2012 and 2013 a team led by Jennie Ebeling and Norma Franklin found a winery cut into the bedrock below Tel Jezreel, with a treading floor and vats. It cannot be shown to be Naboth's, but Ebeling said the site “may have inspired the writer of this biblical story.”[^winespectator-jezreel-winery-2020][^wikipedia-naboth]"
+      ],
+      "art": [
+        "Painters were drawn to the vineyard. James Smetham's Naboth in his Vineyard (1856) hangs in Tate Britain. Frank Dicksee painted Elijah confronting Ahab and Jezebel in Naboth's Vineyard in 1875, and Thomas Matthews Rooke made two pictures of the story in 1879.[^wikipedia-naboth]",
+        "Naboth's vineyard became a byword for land the powerful want. Charles Sumner gave a speech called “Naboth's Vineyard” in 1870 against the annexation of the Dominican Republic. Roger Williams, founder of Rhode Island, used the story to argue against state force in matters of faith. An Israeli anti-settlement group founded in 2012 calls itself Kerem Navot, Naboth's Vineyard.[^wikipedia-naboth]",
+        "Not every retelling takes Naboth's side. Rudyard Kipling's 1886 story “Naboth” sides with the one who wants the land and makes the Naboth figure the unreasonable one.[^wikipedia-naboth]"
+      ],
+      "questions": [
+        "Was Naboth right to turn down a fair offer from the king?",
+        "Why did the elders of Jezreel go along with Jezebel's letters?",
+        "Why does the Bible give Naboth only one sentence to say?"
+      ]
+    },
+    "hover": {
+      "role": "Would not sell his vineyard",
+      "when-where": "Jezreel, in Ahab's reign",
+      "story": "Stoned on false charges"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "2",
+          "label": "scoundrels who testified against him",
+          "source": "bsb"
+        }
+      ],
+      "outside": [
+        {
+          "value": "2,150 liters",
+          "label": "held by the main vat of the winery below Jezreel",
+          "source": "winespectator-jezreel-winery-2020"
+        }
+      ],
+      "art": [
+        {
+          "value": "1870",
+          "label": "Charles Sumner's speech “Naboth's Vineyard”",
+          "source": "wikipedia-naboth"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "Was the vineyard in Jezreel or near Samaria? 1 Kings 21:1 says Jezreel, but Elijah finds Ahab there while Ahab is in Samaria, and the dogs lick Ahab's blood at Samaria's pool. Ellicott's Commentary leaves the question open, and Norma Franklin thinks Naboth probably lived in Samaria.[^ellicott-1-kings-21][^wikipedia-naboth]"
+      },
+      "words": {
+        "kind": "look-closer",
+        "text": "Compare Naboth's words with Ahab's report of them. Naboth said, “The LORD forbid that I should give you the inheritance of my fathers” (1 Kings 21:3). Ahab told Jezebel he had said, “I will not give you my vineyard!” (1 Kings 21:6). Naboth's reason, Ellicott's Commentary notes, was the law of family land, and Ahab's version leaves it out.[^ellicott-1-kings-21]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Archaeologists found an ancient winery just below Jezreel. Its main vat held about 2,150 liters of juice. No one can say it was Naboth's, but it shows that vineyards grew right there.[^winespectator-jezreel-winery-2020]"
+      }
+    }
+  }
 }

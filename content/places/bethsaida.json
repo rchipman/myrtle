@@ -17,22 +17,56 @@
     {
       "text": "Philip was from Bethsaida, the same town as Andrew and Peter.",
       "certainty": "scripture",
-      "refs": ["John 1:44"]
+      "refs": ["John 1:44"],
+      "section": "people"
     },
     {
       "text": "At Bethsaida, Jesus led a blind man out of the village and healed him.",
       "certainty": "scripture",
-      "refs": ["Mark 8:22-26"]
+      "refs": ["Mark 8:22-26"],
+      "section": "events"
     },
     {
       "text": "Jesus pronounced woe on Chorazin and Bethsaida because they did not repent after his miracles.",
       "certainty": "scripture",
-      "refs": ["Matt 11:20-21", "Luke 10:13"]
+      "refs": ["Matt 11:20-21", "Luke 10:13"],
+      "section": "events"
     },
     {
       "text": "The name means \"house of fishing.\" According to Josephus, Philip the tetrarch raised the village to a city in about AD 30 and renamed it Julias.",
       "certainty": "consensus",
-      "sources": ["wikipedia-bethsaida"]
+      "sources": ["wikipedia-bethsaida"],
+      "section": "rulers"
+    },
+    {
+      "text": "Jesus sent his disciples ahead of him by boat to Bethsaida after feeding the crowd.",
+      "certainty": "scripture",
+      "refs": ["Mark 6:45"],
+      "section": "events"
+    },
+    {
+      "text": "Luke sets the feeding of the five thousand near a town called Bethsaida.",
+      "certainty": "scripture",
+      "refs": ["Luke 9:10-17"],
+      "section": "events"
+    },
+    {
+      "text": "Josephus placed Bethsaida, then called Julias, in Lower Gaulanitis, east of the Jordan, and Pliny the Elder put it on the east side of the Sea of Galilee.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bethsaida", "isbe-bethsaida"],
+      "section": "setting"
+    },
+    {
+      "text": "The mound of et-Tell held a large Iron Age city, linked by its excavators with the kingdom of Geshur, destroyed in 734 to 732 BC under Tiglath-pileser III.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bethsaida"],
+      "section": "history"
+    },
+    {
+      "text": "The pilgrim Willibald, in the 720s, stayed a night at Bethsaida and saw a church said to stand where Peter and Andrew's house had been.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-bethsaida"],
+      "section": "stood"
     },
     {
       "text": "Where Bethsaida stood is debated.",
@@ -49,13 +83,30 @@
           "text": "This mound east of the Jordan was long the front-runner and is still promoted by its excavators. The map point is here.",
           "sources": ["wikipedia-bethsaida"]
         }
-      ]
+      ],
+      "section": "today"
     }
   ],
   "tags": {
-    "passages": ["John 1:44", "Mark 8:22-26", "Luke 9:10", "Matt 11:21"],
+    "passages": [
+      "Matt 11:20-24",
+      "Mark 6:45",
+      "Mark 8:22-26",
+      "Luke 9:10-17",
+      "Luke 10:13-15",
+      "John 1:44",
+      "John 12:21"
+    ],
     "people": ["peter", "andrew", "philip", "jesus"],
-    "places": ["sea-of-galilee", "galilee", "chorazin"]
+    "places": [
+      "sea-of-galilee",
+      "galilee",
+      "chorazin",
+      "capernaum",
+      "jordan-river",
+      "tyre",
+      "sidon"
+    ]
   },
   "location": {
     "lat": 32.91038,
@@ -63,5 +114,102 @@
     "confidence": "uncertain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Bethsaida, the “house of fishing,” was a village at the north end of the Sea of Galilee, near where the Jordan runs into the lake.[^wikipedia-bethsaida][^isbe-bethsaida] Peter, Andrew and Philip came from there (John 1:44). Jesus healed a blind man just outside it, and later grieved over it: “Woe to you, Bethsaida!” (Matthew 11:21). Just where it stood is still debated."
+      ],
+      "today": [
+        "Three sites near the mouth of the Jordan, between the river and the lower slopes of the Golan, have been put forward as Bethsaida.[^wikipedia-bethsaida] Et-Tell is a mound on the east bank of the Jordan, about 2 km (1.2 mi) from the lake. El-Araj, also called Beit HaBek, lies lower down, where the Jordan meets the lake. El-Mesydiah, once a Bedouin winter village about 1.5 mi (2.4 km) east of the river's mouth, is generally thought the least likely.[^wikipedia-bethsaida]",
+        "For years et-Tell was the front-runner, and its excavators still argue for it. Finds at el-Araj since 2017 have led many researchers to favour it instead.[^wikipedia-bethsaida] The map point here is at et-Tell."
+      ],
+      "size": [
+        "In the Gospels Bethsaida is a village: Jesus “led him out of the village” to heal the blind man (Mark 8:23). Luke calls it “a town called Bethsaida” (Luke 9:10). About AD 30, Josephus says, Philip the tetrarch raised it to the rank of a city and renamed it Julias.[^wikipedia-bethsaida]",
+        "The mound at et-Tell was much bigger in an earlier age. Its Iron Age city was “easily the largest and strongest city to the east of the Jordan Valley” in its day, but it lay in ruins centuries before Jesus.[^wikipedia-bethsaida]"
+      ],
+      "setting": [
+        "Bethsaida stood near the north shore of the lake, east of the Jordan's mouth. Josephus places it in Lower Gaulanitis, 120 stadia from Lake Semechonitis in the Hula Valley, and Pliny the Elder puts it on the east side of the Sea of Galilee.[^wikipedia-bethsaida] That put it in Philip's territory, not in Galilee proper, though John calls Philip a man “from Bethsaida in Galilee” (John 12:21).",
+        "Whether the Gospels speak of one Bethsaida or two has long been argued. The 1915 International Standard Bible Encyclopedia set out both cases: one town east of the Jordan, or a second Bethsaida on the Galilee shore near Capernaum.[^isbe-bethsaida]"
+      ],
+      "rulers": [
+        "Long before the Gospels, the Iron Age city on et-Tell is linked by its excavators with Geshur, a small kingdom east of the Jordan.[^wikipedia-bethsaida] David married Maacah, daughter of King Talmai of Geshur, and their son Absalom fled to his grandfather after killing his brother and “stayed there three years” (2 Samuel 3:3; 13:37-38). The Assyrians under Tiglath-pileser III destroyed the city in 734 to 732 BC.[^wikipedia-bethsaida]",
+        "In Jesus' day the town belonged to Philip the tetrarch, a son of Herod the Great, who ruled from 4 BC to AD 34. He made Bethsaida a city and named it Julias. Josephus says it honoured Julia; one passage reads as Livia, the wife of Augustus, who was also called Julia, and another as the emperor's daughter.[^wikipedia-bethsaida][^isbe-bethsaida]"
+      ],
+      "history": [
+        "Et-Tell was first settled in the 11th century BC. After the Assyrians destroyed it, the mound was settled again only in the 3rd century BC.[^wikipedia-bethsaida] In 2018 its excavator Rami Arav proposed that the Iron Age city was Zer, one of the fortified towns of Naphtali (Joshua 19:35).[^wikipedia-bethsaida]",
+        "At el-Araj, a Roman bathhouse lies under a Byzantine layer, with a band of mud and clay between them that points to a break in settlement between about AD 250 and 350.[^wikipedia-bethsaida]",
+        "Christian pilgrims kept visiting. The traveller Willibald, in the 720s, spent a night at Bethsaida and saw a church said to stand on the site of Peter and Andrew's house. During the Fifth Crusade in 1217, Oliver of Paderborn called it only “a small casale,” a hamlet.[^wikipedia-bethsaida]"
+      ],
+      "events": [
+        "When people brought a blind man to Jesus at Bethsaida, he “took the blind man by the hand and led him out of the village” (Mark 8:23). The healing came in two stages. At first the man said, “I can see the people, but they look like trees walking around” (Mark 8:24). Jesus touched his eyes again, and “he could see everything clearly.” Then Jesus sent him home and said, “Do not go back into the village” (Mark 8:25-26).",
+        "Luke says that after the Twelve came back from their mission Jesus “withdrew to a town called Bethsaida.” The crowds followed, and there in “a desolate place” he fed about five thousand men with five loaves and two fish (Luke 9:10-17). In Mark, after the feeding, Jesus sent the disciples ahead by boat “to Bethsaida, while He dismissed the crowd” (Mark 6:45).",
+        "For all it saw, the town did not change. “Woe to you, Chorazin! Woe to you, Bethsaida! For if the miracles that were performed in you had been performed in Tyre and Sidon, they would have repented long ago in sackcloth and ashes” (Matthew 11:21; Luke 10:13)."
+      ],
+      "people": [
+        "Bethsaida was home to three of the Twelve: “Now Philip was from Bethsaida, the same town as Andrew and Peter” (John 1:44). Jesus called Philip the day after Andrew brought his brother Simon to him (John 1:40-43).",
+        "Later, some Greeks at the Passover feast came to Philip, “who was from Bethsaida in Galilee,” and asked, “Sir, we want to see Jesus” (John 12:21)."
+      ],
+      "stood": [
+        "At el-Araj, digging in 2019 uncovered part of a Byzantine church with a mosaic floor, gilded glass tesserae and a marble chancel screen with a wreath. Some believe it is the church Willibald saw, over the house of Peter and Andrew.[^wikipedia-bethsaida] An inscription found in its floor in 2022 calls Peter “the chief and commander of the heavenly apostles” and names a donor, “Constantine, a servant of Christ.”[^wikipedia-bethsaida]",
+        "At et-Tell, the Iron Age city gate has been uncovered, with a small shrine of standing stones beside it. A stele found there, carved with a Canaanite god, is now in the Israel Museum.[^wikipedia-bethsaida]"
+      ],
+      "daily-life": [
+        "The name says it: this was a fishing town. Two of its sons, Peter and Andrew, fished the lake for a living (Mark 1:16; John 1:44). From the Hellenistic and Roman levels at et-Tell come lead net weights and sewing needles, for making and mending nets.[^wikipedia-bethsaida]",
+        "At el-Araj the pottery, coins and stone vessels are, in the words of excavator R. Steven Notley, “typical of first-century Jewish life.”[^wikipedia-bethsaida]"
+      ],
+      "archaeology": [
+        "Digging at et-Tell began in 1987 under the Golan Research Institute and continued for decades with the Bethsaida Excavations Project led by Rami Arav. Besides the Iron Age gate, it has turned up Hellenistic and Roman coins, including silver coins of 143 BC and a coin of Philip the tetrarch.[^wikipedia-bethsaida]",
+        "Since 2017 Mordechai Aviam of Kinneret College and R. Steven Notley have dug at el-Araj, finding the Roman bathhouse, the Byzantine church and its mosaics. After a wildfire in 2025, small mounds across the site are being dug as well.[^wikipedia-bethsaida] At el-Mesydiah, ground-penetrating radar and test digs found few remains older than the Byzantine period.[^wikipedia-bethsaida]"
+      ]
+    },
+    "hover": {
+      "today": "Debated: et-Tell or el-Araj",
+      "events": "Blind man healed; a woe pronounced"
+    },
+    "eras": {
+      "divided-kingdom": "Et-Tell's Iron Age city falls",
+      "jesus": "Philip's Julias; home of Peter",
+      "after-the-bible": "Byzantine church; site debated"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~2 km",
+          "label": "from et-Tell to the lake",
+          "source": "wikipedia-bethsaida"
+        },
+        {
+          "value": "3",
+          "label": "sites proposed for Bethsaida",
+          "source": "wikipedia-bethsaida"
+        }
+      ],
+      "setting": [
+        {
+          "value": "120 stadia",
+          "label": "from Lake Semechonitis, says Josephus",
+          "source": "wikipedia-bethsaida"
+        }
+      ],
+      "rulers": [
+        {
+          "value": "734–732 BC",
+          "label": "Assyria destroys et-Tell's city",
+          "source": "wikipedia-bethsaida"
+        }
+      ]
+    },
+    "callouts": {
+      "today": {
+        "kind": "in-dispute",
+        "text": "Which ruin is Bethsaida? Et-Tell has the bigger mound and Roman-era coins, but it sits about 2 km from the water, odd for a fishing town; some suggest the shore has moved. El-Araj is by the lake and has a Roman bath and a Byzantine church that may be the one Willibald saw. Its diggers say it is the town; et-Tell's still disagree.[^wikipedia-bethsaida]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Where did the five thousand sit down? Luke places the feeding near Bethsaida (Luke 9:10), and Mark has the crowd sit “on the green grass” (Mark 6:39). The 1915 International Standard Bible Encyclopedia pointed to the plain of el-Batihah, near the Jordan's mouth, where grass grew plentifully.[^isbe-bethsaida]"
+      }
+    }
+  }
 }

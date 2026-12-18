@@ -26,8 +26,18 @@
     }
   ],
   "tags": {
-    "passages": ["Josh 17:11", "1Sam 31:10-12"],
-    "people": ["saul"]
+    "passages": [
+      "Josh 17:11",
+      "1Sam 31:10-12",
+      "Josh 17:16",
+      "Judg 1:27",
+      "1Sam 31:8-13",
+      "2Sam 21:12-14",
+      "1Kgs 4:12",
+      "1Chr 10:10"
+    ],
+    "people": ["saul", "jonathan", "shishak"],
+    "places": ["jezreel", "mount-gilboa", "jabesh", "megiddo"]
   },
   "location": {
     "lat": 32.503611,
@@ -35,5 +45,113 @@
     "confidence": "likely",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "settlement",
+    "sections": {
+      "short": [
+        "Beth-shan, also spelled Beth-shean, stood where the Jezreel Valley opens onto the Jordan Valley, on a mound beside today's Beit She'an in Israel.[^ej-beth-shean] For centuries it was Egypt's base in Canaan.[^wikipedia-beit-shean] Manasseh could not drive out its people (Judges 1:27), and after Saul died on Mount Gilboa the Philistines “hung his body on the wall of Beth-shan” (1 Samuel 31:10). In Roman times, as Scythopolis, it became the chief city of the Decapolis.[^ej-beth-shean]"
+      ],
+      "today": [
+        "The mound and the Roman city at its foot lie inside Beit She'an National Park, beside the modern town of Beit She'an in Israel's Northern District.[^wikipedia-beit-shean] The town sits about 120 m below sea level on Highway 90, near one of the crossings into Jordan.[^wikipedia-beit-shean]",
+        "Jewish forces took the Arab town of Beisan on 12 May 1948, and most of its people fled or were expelled; Jewish immigrants then settled it.[^ej-beth-shean][^wikipedia-beit-shean] About 20,000 people lived there at the end of 2024.[^wikipedia-beit-shean]"
+      ],
+      "size": [
+        "In the Bible's time Beth-shean was small. The top of the mound covers about 4 hectares, and from the Middle Bronze Age to the Iron Age the town took up no more than about 2 of them.[^ej-beth-shean]",
+        "It grew far larger later. The Byzantine city spread over about 100 hectares inside a wall and held 30,000 to 40,000 people.[^ej-beth-shean]"
+      ],
+      "setting": [
+        "The mound rises on a plain near the Jezreel Valley, Mount Gilboa and the Jordan River. The Harod and Asi streams cut deep ravines on two sides, and the Arabic name Tell el-Husn means “mound of the fortress.”[^ej-beth-shean] The town lies above the Dead Sea Transform, a fault that has shaken it more than once.[^wikipedia-beit-shean]",
+        "It guarded the way between the valleys. Joseph's descendants complained that the Canaanites had “iron chariots, both in Beth-shean with its towns and in the Valley of Jezreel” (Joshua 17:16). From Mount Gilboa an aqueduct later brought water to the Roman city.[^wikipedia-beit-shean]"
+      ],
+      "rulers": [
+        "Thutmose III of Egypt lists Beth-shean among his conquests on a wall at Karnak, and one of the Amarna letters names it.[^ej-beth-shean] Under Egypt it became the centre of government for the region, with a small palace for the Egyptian governor.[^wikipedia-beit-shean] Stelae of Seti I and a monument of Ramesses II were found there, and a lintel of Ramesses III's day names a commander of troops.[^wikipedia-beit-shean][^ej-beth-shean]",
+        "Joshua gave the town to Manasseh, but “Manasseh failed to drive out the inhabitants of Beth-shean” (Judges 1:27). By Solomon's day it lay in the district of Baana son of Ahilud (1 Kings 4:12). Pharaoh Shishak listed it among his conquests about 925 BC, and Assyria under Tiglath-pileser III probably took it about 732 BC.[^ej-beth-shean][^wikipedia-beit-shean]",
+        "Later masters were the Ptolemies, the Seleucids, the Hasmonean John Hyrcanus in 107 BC, and Rome from 63 BC.[^ej-beth-shean][^wikipedia-beit-shean] Byzantine rulers made it a provincial capital. Muslim armies took it in the 630s, the Crusaders held it from 1099, and Saladin destroyed its fortress in 1183.[^wikipedia-beit-shean][^ej-beth-shean]"
+      ],
+      "history": [
+        "The excavations found at least eighteen towns, one above another, from the late Neolithic to the Middle Ages.[^ej-beth-shean][^wikipedia-beit-shean] About 1150 BC the Egyptian town burned, and Egypt lost its hold.[^wikipedia-beit-shean]",
+        "In Greek times it was renamed Scythopolis, “city of the Scythians.” The reason is unclear: it may have housed Scythian soldiers. A story told by Pliny tied it to the god Dionysus and his nurse Nysa, and an altar of AD 12 calls Dionysus its founder.[^ej-beth-shean]",
+        "It was the largest city of the Decapolis and the only one west of the Jordan.[^ej-beth-shean] Josephus says some 13,000 of its Jews were killed by their Gentile neighbours when the revolt against Rome began in AD 66.[^ej-beth-shean] The city reached its height in the 500s, until the earthquake of 18 January 749 brought it down. It never fully recovered, and its name went back to Beisan.[^wikipedia-beit-shean][^ej-beth-shean]"
+      ],
+      "events": [
+        "The Philistines found Saul and his three sons dead on Mount Gilboa. “They put his armor in the temple of the Ashtoreths and hung his body on the wall of Beth-shan” (1 Samuel 31:10).",
+        "When the people of Jabesh-gilead heard what had been done, “all their men of valor set out, journeyed all night, and retrieved the bodies of Saul and his sons from the wall of Beth-shan” (1 Samuel 31:12). They burned the bodies, buried the bones under the tamarisk at Jabesh, and fasted seven days (1 Samuel 31:12-13).",
+        "Years later David brought the bones of Saul and Jonathan from Jabesh-gilead, whose men had taken them “from the public square of Beth-shan where the Philistines had hung the bodies,” and buried them in the tomb of Saul's father Kish (2 Samuel 21:12-14)."
+      ],
+      "people": [
+        "Saul and Jonathan are the people most tied to Beth-shan in the Bible, though only in death (1 Samuel 31:10-12). Baana son of Ahilud governed it as one of Solomon's district officers (1 Kings 4:12).",
+        "A stele from the 1200s BC is dedicated “to Mekal, the god, the lord of Beth-Shean,” the only god known to have been worshipped there by name.[^ej-beth-shean]"
+      ],
+      "stood": [
+        "On the mound stood the Egyptian governor's small palace, known as Building 1500.[^wikipedia-beit-shean] From the 1000s BC come twin temples that many have linked with the “temple of the Ashtoreths” of 1 Samuel 31:10 and the “temple of Dagon” of 1 Chronicles 10:10.[^ej-beth-shean]",
+        "Below the mound the Roman and Byzantine city had a theatre, a colonnaded main street, a hippodrome and an aqueduct.[^wikipedia-beit-shean] The theatre seated up to 8,000.[^ej-beth-shean] The Crusaders later built a wall and gate on the summit.[^ej-beth-shean]"
+      ],
+      "daily-life": [
+        "The Talmud names linen-making and olives as the main trades of the city.[^ej-beth-shean] Under the Mamluks it was a relay station for the postal service and a place to process sugar cane.[^wikipedia-beit-shean]",
+        "Its people were mixed. In Byzantine times pagans, Jews, Samaritans and Christians lived side by side, and the House of Leontis, with its synagogue, is one of the finds from that age.[^ej-beth-shean]"
+      ],
+      "archaeology": [
+        "The University of Pennsylvania dug the mound from 1921 to 1933 under C. S. Fisher, Alan Rowe and G. M. FitzGerald.[^ej-beth-shean] Yigael Yadin spent a short season there in 1983, and Amihai Mazar of the Hebrew University led new digs from 1989 to 1996.[^ej-beth-shean] Large-scale work on Roman and Byzantine Scythopolis began in 1986.[^ej-beth-shean]",
+        "The Penn team found Seti I's stelae and the monument of Ramesses II.[^wikipedia-beit-shean] Its dating of the Crusader wall on the summit to Byzantine times was later shown to be wrong.[^ej-beth-shean]"
+      ],
+      "visiting": [
+        "The ancient city is protected in Beit She'an National Park, which opened in the 1990s.[^wikipedia-beit-shean]"
+      ]
+    },
+    "hover": {
+      "today": "Beit She'an, Israel",
+      "events": "Saul's body hung on its wall"
+    },
+    "eras": {
+      "conquest-judges": "Egyptian base Manasseh never took",
+      "kingdom": "Saul's body on its wall",
+      "divided-kingdom": "Taken by Assyria about 732 BC",
+      "jesus": "Scythopolis, chief Decapolis city",
+      "after-the-bible": "Byzantine capital; quake of 749"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~120 m",
+          "label": "below sea level",
+          "source": "wikipedia-beit-shean"
+        },
+        {
+          "value": "20,252",
+          "label": "residents, end of 2024",
+          "source": "wikipedia-beit-shean"
+        }
+      ],
+      "size": [
+        {
+          "value": "~4 ha",
+          "label": "top of the mound",
+          "source": "ej-beth-shean"
+        },
+        {
+          "value": "30,000–40,000",
+          "label": "people in Byzantine times",
+          "source": "ej-beth-shean"
+        }
+      ],
+      "history": [
+        {
+          "value": "18+",
+          "label": "towns built one on another",
+          "source": "ej-beth-shean"
+        }
+      ]
+    },
+    "callouts": {
+      "events": {
+        "kind": "in-dispute",
+        "text": "Did the Philistines hold Beth-shan? The Bible says they hung Saul's body on its wall, but digs have found no real sign of Philistines living there.[^ej-beth-shean][^wikipedia-beit-shean] And while most readers place the temple of the Ashtoreths in the town, the Encyclopaedia Judaica notes that the text leaves this unclear; it could have stood in Philistia.[^ej-beth-shean]"
+      },
+      "stood": {
+        "kind": "look-closer",
+        "text": "The Bible speaks of “the wall of Beth-shan” (1 Samuel 31:10), yet excavators found no city wall from the Bronze or Iron Age on the mound. One proposal is that Roman builders later quarried away part of the mound.[^ej-beth-shean]"
+      }
+    }
+  }
 }

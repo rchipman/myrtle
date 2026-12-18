@@ -17,22 +17,87 @@
     {
       "text": "Israel camped on the far side of the Arnon, the border between the Moabites and the Amorites.",
       "certainty": "scripture",
-      "refs": ["Num 21:13"]
+      "refs": ["Num 21:13"],
+      "section": "events"
     },
     {
       "text": "Israel took Sihon's land from the Arnon to the Jabbok.",
       "certainty": "scripture",
-      "refs": ["Num 21:24"]
+      "refs": ["Num 21:24"],
+      "section": "events"
     },
     {
       "text": "The Arnon is the river now called Wadi Mujib in Jordan.",
       "certainty": "consensus",
-      "sources": ["openbible-geocoding"]
+      "sources": ["openbible-geocoding"],
+      "section": "today"
+    },
+    {
+      "text": "Moses gave the land from Gilead to the Arnon to Reuben and Gad, with the middle of the valley as the border.",
+      "certainty": "scripture",
+      "refs": ["Deut 3:12", "Deut 3:16"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "The Arnon was not a fixed frontier: Moab held land north of it before Sihon, lost it to Israel under Omri and Ahab, and won it back under Mesha.",
+      "certainty": "consensus",
+      "sources": ["isbe-arnon", "wikipedia-wadi-mujib"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "Balak went out to meet Balaam at the Moabite city on the Arnon border.",
+      "certainty": "scripture",
+      "refs": ["Num 22:36"],
+      "section": "people"
+    },
+    {
+      "text": "The king of the Ammonites claimed the land from the Arnon to the Jabbok, and Jephthah answered that Israel had taken it from Sihon.",
+      "certainty": "scripture",
+      "refs": ["Judg 11:13-26"],
+      "section": "events"
+    },
+    {
+      "text": "On the Mesha Stele, about 840 BC, Mesha king of Moab says he built Aroer and made the road across the Arnon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mesha-stele", "wikipedia-wadi-mujib"],
+      "section": "route"
+    },
+    {
+      "text": "The prophets mourn Moab at the Arnon.",
+      "certainty": "scripture",
+      "refs": ["Isa 16:2", "Jer 48:20"],
+      "section": "meaning"
+    },
+    {
+      "text": "A Roman fort called Apud Arnona stood near where the Via Nova crossed the Arnon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-wadi-mujib"],
+      "section": "route"
+    },
+    {
+      "text": "The Mujib Biosphere Reserve, about 212 square km, is called the lowest nature reserve in the world.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mujib-biosphere-reserve"],
+      "section": "visiting"
     }
   ],
   "tags": {
-    "passages": ["Num 21:13-28", "Num 22:36"],
-    "people": ["moses"]
+    "passages": [
+      "Num 21:13-28",
+      "Num 22:36",
+      "Deut 2:24",
+      "Deut 2:36",
+      "Deut 3:8-16",
+      "Josh 12:1-2",
+      "Josh 13:9",
+      "Josh 13:16",
+      "Judg 11:13-26",
+      "2Kgs 10:33",
+      "Isa 16:2",
+      "Jer 48:20"
+    ],
+    "people": ["moses", "balak", "balaam", "jephthah", "mesha", "hazael"],
+    "places": ["moab", "heshbon", "gilead"]
   },
   "location": {
     "lat": 31.465833,
@@ -40,5 +105,111 @@
     "confidence": "certain",
     "sources": ["openbible-geocoding"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "type": "landmark",
+    "sections": {
+      "short": [
+        "The Arnon is the river now called Wadi Mujib, in Jordan, which runs west through a great gorge into the Dead Sea.[^wikipedia-wadi-mujib][^isbe-arnon] In Numbers it is “the border between the Moabites and the Amorites” (Numbers 21:13). Israel crossed it on the way to the Jordan, and the land “from the Arnon to the Jabbok,” taken from Sihon, went to Reuben and Gad (Numbers 21:24; Deuteronomy 3:16)."
+      ],
+      "today": [
+        "The Arnon is now the Wadi Mujib.[^wikipedia-wadi-mujib] It runs through the Mujib Biosphere Reserve, about 90 km south of Amman, and meets the Dead Sea about 420 m below sea level.[^wikipedia-wadi-mujib]",
+        "The Mujib Dam, finished in 2004 at the bottom of the wadi where the modern road crosses it, holds back a large lake.[^wikipedia-wadi-mujib] UNESCO named the area a biosphere reserve in 2011.[^wikipedia-mujib-biosphere-reserve]"
+      ],
+      "facts": [
+        "The river drains about 6,571 square km, fed by seven tributaries, and its basin falls about 1,708 m from the highlands to the Dead Sea.[^wikipedia-wadi-mujib] It enters the Dead Sea from the east, about 11 miles north of the Lisan peninsula.[^isbe-arnon]",
+        "The Bible calls it the Arnon and often “the Arnon Valley” (Deuteronomy 2:24). Its modern name is Wadi el-Mojib or Mujib.[^isbe-arnon][^wikipedia-wadi-mujib]"
+      ],
+      "landscape": [
+        "The Arnon gathers a wide net of smaller valleys, the “wadis of the Arnon” of Numbers 21:14. About 13 miles east of the Dead Sea the main streams meet “in the bottom of an enormous trench,” and from there the river cuts its way west to the sea.[^isbe-arnon]",
+        "The Bible speaks of the valley's “rim,” where Aroer stood, and of “the city in the valley” below it (Deuteronomy 2:36). The reserve around the lower river rises from the Dead Sea shore to about 800 m in the eastern highlands, with peaks near 900 m.[^wikipedia-mujib-biosphere-reserve]",
+        "Nubian ibex, rock hyrax, Eurasian badger and caracal live there, with more than 300 kinds of plants. White and black storks and other birds of prey pass through on migration.[^wikipedia-mujib-biosphere-reserve]"
+      ],
+      "part-in-life": [
+        "The Arnon was a border. Numbers calls it “the border between the Moabites and the Amorites” (Numbers 21:13), and Judges recalls that Israel “did not enter the territory of Moab, since the Arnon was its border” (Judges 11:18). When Moses gave the land north of it to Reuben and Gad, “the middle of the valley was the border” (Deuteronomy 3:16).",
+        "The border moved over time. Sihon had taken Moab's land “as far as the Arnon” (Numbers 21:26). Under Omri and Ahab, Moab was again held south of the river; after Mesha's revolt Moab took back the land to the north, which is why Isaiah places Heshbon in Moab (Isaiah 15:4).[^isbe-arnon] At times Moab reached well north of the Arnon.[^wikipedia-wadi-mujib]"
+      ],
+      "events": [
+        "On the way from the wilderness Israel “camped on the other side of the Arnon” (Numbers 21:13). Ellicott's Commentary notes that the Hebrew does not settle which side of the river the camp was on.[^ellicott-numbers-21] The poem quoted from “the Book of the Wars of the LORD” names “the wadis of the Arnon” (Numbers 21:14), a book about which nothing else is known.[^ellicott-numbers-21]",
+        "The LORD said, “Arise, set out, and cross the Arnon Valley. See, I have delivered into your hand Sihon the Amorite, king of Heshbon, and his land” (Deuteronomy 2:24). Israel defeated Sihon and “took possession of his land, from the Arnon to the Jabbok” (Numbers 21:24).",
+        "Centuries later an Ammonite king demanded that land back: “they seized my land, from the Arnon to the Jabbok” (Judges 11:13). Jephthah answered that Israel had taken it from Sihon, not from Ammon, and asked, “For three hundred years Israel has lived in Heshbon, Aroer, and their villages, as well as all the cities along the banks of the Arnon. Why did you not take them back during that time?” (Judges 11:26).",
+        "In the days of Jehu, Hazael of Aram struck Israel “from Aroer by the Arnon Valley through Gilead to Bashan” (2 Kings 10:33)."
+      ],
+      "meaning": [
+        "For Israel the Arnon marked the southern edge of the land it took east of the Jordan. Deuteronomy and Joshua measure the conquered land “from the Arnon Valley to Mount Hermon” (Joshua 12:1; Deuteronomy 3:8).",
+        "For the prophets it was where Moab's grief would be heard. Isaiah writes, “Like fluttering birds pushed out of the nest, so are the daughters of Moab at the fords of the Arnon” (Isaiah 16:2), and Jeremiah says, “Declare by the Arnon that Moab is destroyed” (Jeremiah 48:20)."
+      ],
+      "people": [
+        "Sihon king of the Amorites had pushed Moab back to the Arnon before Israel came (Numbers 21:26). Moses led Israel across it, and Reuben and Gad settled its northern side (Deuteronomy 3:16).",
+        "Balak king of Moab went to meet the prophet Balaam “at the Moabite city on the Arnon border, at the edge of his territory” (Numbers 22:36). Jephthah argued over its land with the king of the Ammonites (Judges 11:13-26).",
+        "Mesha king of Moab, who rebelled after Ahab's death (2 Kings 3:5), says on his stone that he built Aroer and made a road across the Arnon.[^wikipedia-mesha-stele]"
+      ],
+      "route": [
+        "Israel's road north passed through Moab's border “at Ar” and then across the Arnon Valley (Deuteronomy 2:18; Deuteronomy 2:24). Beyond it, Israel asked Sihon to let them keep to “the King’s Highway” (Numbers 21:22).",
+        "Mesha's stone, set up about 840 BC and found at Dibon in 1868, records the road he made across the Arnon.[^wikipedia-mesha-stele] The fords of Isaiah 16:2 were probably where that road crossed.[^isbe-arnon]",
+        "The Romans crossed here too. Traces of a Roman road and bridge lie just west of ancient Aroer, on the north rim.[^isbe-arnon] A fort called Apud Arnona, held by the Cohors III Alpinorum, stood near where the Via Nova crossed the river, and ruins of bridges and forts remain along it.[^wikipedia-wadi-mujib]"
+      ],
+      "visiting": [
+        "The lower Arnon lies within the Mujib Biosphere Reserve, about 212 square km on the eastern shore of the Dead Sea, called the lowest nature reserve in the world.[^wikipedia-mujib-biosphere-reserve] Its western part is popular for hiking and canyoning among striking rock formations.[^wikipedia-wadi-mujib]",
+        "The Mesha Stele, which names the Arnon, is in the Louvre in Paris, where it has been since 1873. Jordan has asked for its return since 2014.[^wikipedia-mesha-stele]"
+      ]
+    },
+    "hover": {
+      "today": "Wadi Mujib, a gorge in Jordan",
+      "meaning": "The border of Moab"
+    },
+    "eras": {
+      "exodus": "Moab's border; Israel crosses it",
+      "conquest-judges": "Reuben's border; Jephthah's claim",
+      "divided-kingdom": "Mesha builds a road across it",
+      "after-the-bible": "Roman fort Apud Arnona"
+    },
+    "stats": {
+      "today": [
+        {
+          "value": "~420 m",
+          "label": "below sea level where it meets the Dead Sea",
+          "source": "wikipedia-wadi-mujib"
+        },
+        {
+          "value": "2004",
+          "label": "the Mujib Dam finished",
+          "source": "wikipedia-wadi-mujib"
+        }
+      ],
+      "facts": [
+        {
+          "value": "6,571 km²",
+          "label": "drainage basin",
+          "source": "wikipedia-wadi-mujib"
+        },
+        {
+          "value": "7",
+          "label": "tributaries",
+          "source": "wikipedia-wadi-mujib"
+        }
+      ],
+      "visiting": [
+        {
+          "value": "~212 km²",
+          "label": "the Mujib Biosphere Reserve",
+          "source": "wikipedia-mujib-biosphere-reserve"
+        }
+      ]
+    },
+    "callouts": {
+      "part-in-life": {
+        "kind": "look-closer",
+        "text": "The Arnon is called Moab's border, yet Isaiah's lament for Moab names Heshbon, well north of it (Isaiah 15:4). The line moved: Sihon pushed Moab south to the river, and Mesha later won the northern land back.[^isbe-arnon]"
+      },
+      "route": {
+        "kind": "did-you-know",
+        "text": "A king of Moab left his own record of this river. On the Mesha Stele, set up about 840 BC, Mesha says he built Aroer and made the road across the Arnon. Found at Dibon in 1868, the stone was smashed the next year and pieced back together.[^wikipedia-mesha-stele]"
+      },
+      "events": {
+        "kind": "look-closer",
+        "text": "Numbers quotes a lost book, “the Book of the Wars of the LORD,” for a line about “the wadis of the Arnon” (Numbers 21:14). Ellicott's Commentary says nothing is known about the book.[^ellicott-numbers-21]"
+      }
+    }
+  }
 }

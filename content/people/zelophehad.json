@@ -17,22 +17,115 @@
     {
       "text": "Zelophehad had five daughters: Mahlah, Noah, Hoglah, Milcah and Tirzah.",
       "certainty": "scripture",
-      "refs": ["Num 27:1", "Josh 17:3"]
+      "refs": ["Num 27:1", "Josh 17:3"],
+      "section": "family"
     },
     {
       "text": "God said the daughters were right and should inherit their father's land.",
       "certainty": "scripture",
-      "refs": ["Num 27:5-8"]
+      "refs": ["Num 27:5-8"],
+      "section": "story"
     },
     {
       "text": "Joshua gave them land among their father's brothers.",
       "certainty": "scripture",
-      "refs": ["Josh 17:4"]
+      "refs": ["Josh 17:4"],
+      "section": "later"
     },
     {
       "text": "The daughters raised the case of a woman's right to inherit when there was no male heir.",
       "certainty": "consensus",
-      "sources": ["wikipedia-daughters-of-zelophehad"]
+      "sources": ["wikipedia-daughters-of-zelophehad"],
+      "section": "story"
+    },
+    {
+      "text": "Zelophehad died in the wilderness, before the census on the plains of Moab.",
+      "certainty": "scripture",
+      "refs": ["Num 26:33", "Num 26:63-65", "Num 27:3"],
+      "section": "when-where"
+    },
+    {
+      "text": "When the clan leaders of Gilead objected that the land could pass to another tribe, the daughters were told to marry within their father's tribe, and they married cousins.",
+      "certainty": "scripture",
+      "refs": ["Num 36:1-12"],
+      "section": "story"
+    },
+    {
+      "text": "Most scholars read his name as shadow from terror, following the Greek and Hebrew forms; some derive it from a Syriac word for a firstborn son.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-daughters-of-zelophehad"],
+      "section": "family"
+    },
+    {
+      "text": "What was the sin Zelophehad died for?",
+      "certainty": "debated",
+      "refs": ["Num 27:3", "Num 15:32-36", "Num 14:44-45"],
+      "sources": [
+        "ellicott-numbers-27",
+        "sefaria-shabbat-96b",
+        "sefaria-shabbat-97a",
+        "wikipedia-daughters-of-zelophehad"
+      ],
+      "section": "end",
+      "positions": [
+        {
+          "label": "Ordinary sin",
+          "text": "Ellicott's Commentary gives the common view that he sinned as all people do and died the death of his whole generation, with no part in Korah's revolt.",
+          "sources": ["ellicott-numbers-27"]
+        },
+        {
+          "label": "The man gathering wood",
+          "text": "Rabbi Akiva, in the Talmud, identified him with the man stoned for gathering wood on the Sabbath, and the Zohar agrees.",
+          "sources": [
+            "sefaria-shabbat-96b",
+            "wikipedia-daughters-of-zelophehad"
+          ]
+        },
+        {
+          "label": "One who went up the hill",
+          "text": "Rabbi Yehuda ben Beteira rebuked Akiva and said Zelophehad was among those who went up to the hill country against Moses' word.",
+          "sources": ["sefaria-shabbat-97a"]
+        },
+        {
+          "label": "Not knowable",
+          "text": "Sifre Zutta says it cannot be known whether he was the man gathering wood.",
+          "sources": ["wikipedia-daughters-of-zelophehad"]
+        }
+      ]
+    },
+    {
+      "text": "How should the story of Zelophehad's daughters be read?",
+      "certainty": "debated",
+      "sources": [
+        "sefaria-bava-batra-119b",
+        "ellicott-numbers-36",
+        "wikipedia-daughters-of-zelophehad"
+      ],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A real case",
+          "text": "The Talmud and Ellicott's Commentary read it as an actual case that became standing law for every heiress in Israel.",
+          "sources": ["sefaria-bava-batra-119b", "ellicott-numbers-36"]
+        },
+        {
+          "label": "A teaching story",
+          "text": "Shammai Feldman argues the family was invented to illustrate the inheritance rules, and textual scholars see the passages as later priestly additions.",
+          "sources": ["wikipedia-daughters-of-zelophehad"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud calls the daughters wise, interpreters of Scripture and righteous.",
+      "certainty": "tradition",
+      "sources": ["sefaria-bava-batra-119b"],
+      "section": "outside"
+    },
+    {
+      "text": "The Samaria ostraca, found in 1910, name clan districts of Manasseh, among them Hoglah and Noah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-samaria-ostraca"],
+      "section": "outside"
     }
   ],
   "tags": {
@@ -40,5 +133,91 @@
     "people": ["moses", "eleazar", "joshua"],
     "places": []
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Zelophehad was a man of the tribe of Manasseh who died in the wilderness and left five daughters and no sons. His daughters, Mahlah, Noah, Hoglah, Milcah and Tirzah, asked Moses for a share of land so that their father's name would not disappear from his clan. The LORD answered, “The daughters of Zelophehad speak correctly” (Numbers 27:7), and their case became the law for any man who died without a son (Numbers 27:8)."
+      ],
+      "when-where": [
+        "Zelophehad's story belongs to the forty years in the wilderness after the exodus.[^wikipedia-daughters-of-zelophehad] He died before the second census, taken “on the plains of Moab by the Jordan, across from Jericho” (Numbers 26:63). By then not one man counted at Sinai was left “except Caleb son of Jephunneh and Joshua son of Nun” (Numbers 26:65).",
+        "His daughters made their plea at “the entrance to the Tent of Meeting” (Numbers 27:2). After the conquest they received their land among the clans of Manasseh west of the Jordan, not in Gilead (Joshua 17:3-6).[^wikipedia-daughters-of-zelophehad]"
+      ],
+      "family": [
+        "Numbers traces his line in full: “Zelophehad son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh” (Numbers 27:1). His family belonged to the Hepherite clan (Numbers 26:32-33). Chronicles names him more loosely: “Another descendant was named Zelophehad, who had only daughters” (1 Chronicles 7:15). The Jewish Encyclopedia reconciled the lists by taking him as a descendant rather than a direct son.[^wikipedia-daughters-of-zelophehad]",
+        "His five daughters were Mahlah, Noah, Hoglah, Milcah and Tirzah (Numbers 27:1). Their names have been read as forgiven, movement, partridge, queen and pleasing.[^wikipedia-daughters-of-zelophehad] Their order changes in Numbers 36:11, and a teaching in the Talmud took this to mean they were equal in merit.[^wikipedia-daughters-of-zelophehad]",
+        "Most scholars read Zelophehad's own name as shadow from terror, following the Greek and Hebrew forms. Some derive it from a Syriac word for a firstborn son.[^wikipedia-daughters-of-zelophehad] The Talmud holds that he was Hepher's firstborn.[^sefaria-bava-batra-119b]"
+      ],
+      "story": [
+        "The story is his daughters'. They stood before Moses, Eleazar the priest, the leaders and the whole congregation and said, “Our father died in the wilderness, but he was not among the followers of Korah who gathered together against the LORD. Instead, he died because of his own sin, and he had no sons. Why should the name of our father disappear from his clan because he had no sons? Give us property among our father’s brothers” (Numbers 27:3-4).",
+        "“So Moses brought their case before the LORD” (Numbers 27:5). The answer granted their plea and made a law of it: a man's land would pass to his son, then to his daughter, then to his brothers, then to his father's brothers and then to the nearest kinsman of his clan (Numbers 27:8-11).",
+        "Later the clan leaders of Gilead raised a problem. If the daughters married outside the tribe, their land would go with them (Numbers 36:3). The ruling was this: “They may marry anyone they please, provided they marry within a clan of the tribe of their father” (Numbers 36:6). Ellicott's Commentary notes that this became the rule for every heiress in Israel.[^ellicott-numbers-36] The five “were married to cousins on their father’s side” (Numbers 36:11)."
+      ],
+      "end": [
+        "All the Bible says of his death is his daughters' words: “Our father died in the wilderness” and “he died because of his own sin” (Numbers 27:3). Ellicott's Commentary gives the common view that he sinned as all people do and died the death of all men.[^ellicott-numbers-27]",
+        "Rabbinic tradition looked for a particular sin. Rabbi Akiva said he was the man stoned for gathering wood on the Sabbath (Numbers 15:32-36).[^sefaria-shabbat-96b] Rabbi Yehuda ben Beteira rebuked him: if Akiva was right, he had revealed what the Torah hid, and if wrong, he had slandered a righteous man. He said Zelophehad was instead among those who “dared to go up to the ridge of the hill country” (Numbers 14:44).[^sefaria-shabbat-96b][^sefaria-shabbat-97a] Sifre Zutta says it cannot be known.[^wikipedia-daughters-of-zelophehad]"
+      ],
+      "later": [
+        "In Joshua the daughters came before Eleazar and Joshua and reminded them, “The LORD commanded Moses to give us an inheritance among our brothers” (Joshua 17:4). They received it, and “ten shares fell to Manasseh” west of the Jordan (Joshua 17:5). Ellicott's Commentary counts five for the clans named in Joshua 17:2, other than Hepher, and five for Hepher's five granddaughters.[^ellicott-joshua-17]",
+        "Chronicles remembers Zelophehad in one line, as the man “who had only daughters” (1 Chronicles 7:15). Job's daughters are another case: at the end of his book, Job “granted them an inheritance among their brothers” (Job 42:15). Textual scholars date that book to the 4th century BC.[^wikipedia-daughters-of-zelophehad]"
+      ],
+      "outside": [
+        "The Talmud calls the daughters wise, interpreters of Scripture and righteous. It says they spoke at the right moment, while Moses was teaching the law of a brother's widow, and argued from it: if we count as sons, give us a son's inheritance.[^sefaria-bava-batra-119b] It also says they waited to marry until fitting husbands could be found.[^wikipedia-daughters-of-zelophehad]",
+        "Later Jewish law kept working on their case. It set out a full order of heirs, which the Sadducees disputed in part, and the rule that heiresses must marry within the tribe was held to apply only to the generation that divided the land.[^wikipedia-daughters-of-zelophehad]",
+        "The Samaria ostraca, pottery notes found at Samaria in 1910 and dated to about 850 to 750 BC, name clan districts of Manasseh: Abiezer, Shemida, Helek, Asriel, Hoglah and Noah. Two of these are names of Zelophehad's daughters.[^wikipedia-samaria-ostraca]",
+        "Scholars differ on how to read the story. Shammai Feldman argues that the family was invented to illustrate the rules of inheritance, and textual scholars see the passages as later priestly additions.[^wikipedia-daughters-of-zelophehad] The Talmud and older commentators read it as a real case that set the law.[^sefaria-bava-batra-119b][^ellicott-numbers-36]"
+      ],
+      "art": [
+        "Old picture Bibles show the daughters. Two are Charles Foster's Bible Pictures and What They Teach Us (1897) and The Bible and Its Story (1908).[^wikipedia-daughters-of-zelophehad]",
+        "Jan Lisa Huttner, in Tevye's Daughters: No Laughing Matter (2014), links the five daughters of Zelophehad with Tevye's five daughters in Fiddler on the Roof.[^wikipedia-daughters-of-zelophehad]"
+      ],
+      "questions": [
+        "Why did the daughters say their father was not one of Korah's followers?",
+        "What did it mean for a man's name to disappear from his clan?",
+        "Why did a ruling that gave the daughters land also limit whom they could marry?"
+      ]
+    },
+    "hover": {
+      "role": "Manasseh man who left five daughters",
+      "when-where": "The wilderness, before Canaan",
+      "story": "His daughters won his land"
+    },
+    "stats": {
+      "family": [
+        {
+          "value": "5",
+          "label": "daughters, and no sons",
+          "source": "bsb"
+        }
+      ],
+      "when-where": [
+        {
+          "value": "52,700",
+          "label": "men of Manasseh in the census",
+          "source": "bsb"
+        }
+      ],
+      "later": [
+        {
+          "value": "10 shares",
+          "label": "fell to Manasseh west of the Jordan",
+          "source": "bsb"
+        }
+      ]
+    },
+    "callouts": {
+      "end": {
+        "kind": "in-dispute",
+        "text": "What was Zelophehad's sin? His daughters only say “he died because of his own sin” (Numbers 27:3). Rabbi Akiva made him the man gathering wood on the Sabbath; Rabbi Yehuda ben Beteira said he went up the hill against Moses' word. Ellicott's Commentary took it as ordinary sin.[^sefaria-shabbat-96b][^sefaria-shabbat-97a][^ellicott-numbers-27]"
+      },
+      "story": {
+        "kind": "look-closer",
+        "text": "When the LORD says “You certainly must give them property” (Numbers 27:7), the word them is masculine in Hebrew. Ellicott's Commentary says either their sons are meant, or the daughters are counted as sons.[^ellicott-numbers-27]"
+      },
+      "outside": {
+        "kind": "did-you-know",
+        "text": "Pottery notes from Samaria, dated to about 850 to 750 BC, name districts of Manasseh called Hoglah and Noah, the names of two of Zelophehad's daughters.[^wikipedia-samaria-ostraca]"
+      }
+    }
+  }
 }

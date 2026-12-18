@@ -17,33 +17,161 @@
     {
       "text": "Coming in from the country, Simon of Cyrene was forced by the soldiers to carry the cross of Jesus. Mark calls him the father of Alexander and Rufus.",
       "certainty": "scripture",
-      "refs": ["Mark 15:21"]
+      "refs": ["Mark 15:21"],
+      "section": "story"
     },
     {
       "text": "Matthew and Luke also tell how Simon was made to carry the cross. Luke says he carried it behind Jesus.",
       "certainty": "scripture",
-      "refs": ["Matt 27:32", "Luke 23:26"]
+      "refs": ["Matt 27:32", "Luke 23:26"],
+      "section": "story"
     },
     {
       "text": "Cyrene was a Greek city in what is now eastern Libya. It had a large Jewish community, and Cyrenian Jews had a synagogue in Jerusalem.",
       "certainty": "consensus",
-      "sources": ["wikipedia-simon-of-cyrene"]
+      "sources": ["wikipedia-simon-of-cyrene"],
+      "section": "when-where"
     },
     {
       "text": "Some have suggested that the Rufus greeted by Paul in Romans 16:13 was Simon's son. The text does not say so.",
       "certainty": "speculative",
-      "sources": ["wikipedia-simon-of-cyrene"]
+      "sources": ["wikipedia-simon-of-cyrene"],
+      "section": "family"
     },
     {
       "text": "Simon carrying the cross is the fifth of the Stations of the Cross, a prayer walk used in many churches.",
       "certainty": "tradition",
-      "sources": ["wikipedia-simon-of-cyrene"]
+      "sources": ["wikipedia-simon-of-cyrene"],
+      "section": "art"
+    },
+    {
+      "text": "John's Gospel does not mention Simon. It says Jesus went out carrying His own cross.",
+      "certainty": "scripture",
+      "refs": ["John 19:17"],
+      "section": "story"
+    },
+    {
+      "text": "Why was Simon chosen, and did he go willingly?",
+      "certainty": "debated",
+      "refs": ["Matt 27:32", "Mark 15:21"],
+      "sources": ["wikipedia-simon-of-cyrene", "ellicott-matthew-27"],
+      "section": "character",
+      "positions": [
+        {
+          "label": "Forced, by chance",
+          "text": "The Gospels say only that the soldiers forced him, so he had no choice and nothing is said of his feelings.",
+          "sources": ["wikipedia-simon-of-cyrene"]
+        },
+        {
+          "label": "Already a sympathizer",
+          "text": "Some read the scene to mean he was picked because he showed sympathy for Jesus. Ellicott's Commentary wonders if he was already suspected of being a secret disciple.",
+          "sources": ["wikipedia-simon-of-cyrene", "ellicott-matthew-27"]
+        }
+      ]
+    },
+    {
+      "text": "A burial cave of Cyrenian Jews in the Kidron Valley held an ossuary inscribed Alexander son of Simon. It may or may not be the same family.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-simon-of-cyrene"],
+      "section": "family"
+    },
+    {
+      "text": "Basilides, as Irenaeus reports him, taught that Simon was crucified in Jesus' place.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-simon-of-cyrene"],
+      "section": "outside"
     }
   ],
   "tags": {
-    "passages": ["Mark 15:21", "Matt 27:32", "Luke 23:26"],
+    "passages": ["Mark 15:21", "Matt 27:32", "Luke 23:26", "Rom 16:13"],
     "people": ["jesus"],
     "places": ["golgotha", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Simon came from Cyrene, a Greek city in North Africa. He was coming into Jerusalem from the country as Jesus was led out to be crucified, and the Roman soldiers forced him to carry the cross. Matthew, Mark and Luke all tell it, and Mark adds that Simon was the father of Alexander and Rufus, as if his first readers knew them.[^wikipedia-simon-of-cyrene][^ellicott-mark-15]"
+      ],
+      "when-where": [
+        "Simon appears on a single day: the day Jesus was crucified, on the way out to Golgotha, “The Place of the Skull” (Mark 15:22). Mark and Luke say he was “on his way in from the country” (Mark 15:21; Luke 23:26).",
+        "He came from Cyrene, a Greek city in Cyrenaica, in what is now eastern Libya.[^wikipedia-cyrene-libya] Cyrene had a large Jewish community; one report puts the number of Judean Jews settled there under Ptolemy I at 100,000.[^wikipedia-simon-of-cyrene] Visitors from “the parts of Libya near Cyrene” were in Jerusalem at Pentecost (Acts 2:10), and Cyrenians belonged to a synagogue in the city (Acts 6:9)."
+      ],
+      "family": [
+        "Only Mark names Simon's sons: he was “the father of Alexander and Rufus” (Mark 15:21). Ellicott's Commentary calls this one of the most striking signs of Mark's independence, and thinks the names had a special interest for Mark and his readers.[^ellicott-mark-15] Many take it to mean the sons were known in the early church.[^wikipedia-simon-of-cyrene]",
+        "Paul greets a Rufus in Rome: “Greet Rufus, chosen in the Lord, and his mother, who has been a mother to me as well” (Romans 16:13). Because Mark's Gospel is linked with the church in Rome, Ellicott's Commentary thinks this is probably Simon's son, and the mother Simon's wife. The names were common, though, and the link cannot be proved.[^ellicott-mark-15][^wikipedia-simon-of-cyrene]",
+        "In 1941 E. L. Sukenik found a burial cave in the Kidron Valley that belonged to Jews from Cyrene and dates from before AD 70. One ossuary in it is inscribed twice in Greek, “Alexander son of Simon.” No one can be sure it is the same family.[^wikipedia-simon-of-cyrene]"
+      ],
+      "role": [
+        "Simon had no part in the story until the soldiers gave him one. Matthew says they “forced him to carry the cross of Jesus” (Matthew 27:32). Ellicott's Commentary explains the word as a technical term for forced service, the same word Jesus used when he said, “if someone forces you to go one mile, go with him two miles” (Matthew 5:41).[^ellicott-matthew-27]",
+        "Whether Simon was Jewish is not settled. Simon was a common Jewish name, but the name alone does not prove it, and some link him with the men of Cyrene who later preached in Antioch.[^wikipedia-simon-of-cyrene] The Gospels do not say whether he was a pilgrim in the city for the feast or lived nearby."
+      ],
+      "story": [
+        "After the soldiers had mocked Jesus, they “led Him out to crucify Him” (Mark 15:20). On the way they seized Simon “and they put the cross on him to carry behind Jesus” (Luke 23:26). Ellicott's Commentary takes this to mean Jesus was sinking under the weight, and the soldiers feared he would die before they reached the place.[^ellicott-matthew-27]",
+        "John's Gospel does not mention Simon.[^wikipedia-simon-of-cyrene] It says of Jesus, “Carrying His own cross, He went out to The Place of the Skull” (John 19:17). The other three Gospels place Simon on the road before Golgotha, and then he drops out of the story. They do not say whether he stayed to watch."
+      ],
+      "character": [
+        "The Gospels say nothing about how Simon felt. Scholars differ. Some suggest he was singled out because he showed sympathy for Jesus, and Ellicott's Commentary wonders whether he was already suspected of being a secret disciple. Others point out that the text says only that he was forced, and that he had no choice.[^wikipedia-simon-of-cyrene][^ellicott-matthew-27]"
+      ],
+      "later": [
+        "Men from Cyrene appear again in Acts. After Stephen's death, some “men from Cyprus and Cyrene” went to Antioch and began speaking to Greeks “about the Lord Jesus” (Acts 11:20), and “Lucius of Cyrene” was among the church's prophets and teachers there (Acts 13:1). Ellicott's Commentary links Simon's family with these Cyrenian believers, though Acts never names Simon.[^ellicott-mark-15]"
+      ],
+      "outside": [
+        "Some Gnostic teachers made Simon the man who died in Jesus' place. Irenaeus reports that Basilides taught that Simon was crucified by mistake while Jesus stood by and laughed at them. The Second Treatise of the Great Seth tells a similar story. It fits the Gnostic belief that Jesus only seemed to have a body.[^wikipedia-simon-of-cyrene]",
+        "Churches East and West honor Simon as a saint, with feast days on 27 February and 1 December, and a chapel in Jerusalem bears his name.[^wikipedia-simon-of-cyrene]"
+      ],
+      "art": [
+        "In the Stations of the Cross, a prayer walk through the last hours of Jesus kept in many churches, Simon taking up the cross is the fifth station.[^wikipedia-simon-of-cyrene]",
+        "Ridgely Torrence's play Simon the Cyrenian was staged in 1920 with Paul Robeson. Sidney Poitier played Simon in the film The Greatest Story Ever Told (1965), and The Passion of the Christ shows him as a reluctant man who comes to pity Jesus.[^wikipedia-simon-of-cyrene]",
+        "His name lives on in work with homeless people: the Simon Community and the Cyrenians in Britain are named after him.[^wikipedia-simon-of-cyrene]"
+      ],
+      "questions": [
+        "Why does Mark stop to name Simon's sons?",
+        "What would it mean to carry someone else's cross without choosing to?",
+        "Was the Rufus Paul greets in Rome the son of Simon?"
+      ]
+    },
+    "hover": {
+      "role": "Passer-by made to carry the cross",
+      "when-where": "Cyrene; Jerusalem, at the cross",
+      "story": "Carried the cross of Jesus"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "3",
+          "label": "Gospels that tell of Simon",
+          "source": "bsb"
+        }
+      ],
+      "family": [
+        {
+          "value": "1941",
+          "label": "“Alexander son of Simon” ossuary found",
+          "source": "wikipedia-simon-of-cyrene"
+        }
+      ],
+      "art": [
+        {
+          "value": "5th",
+          "label": "of the Stations of the Cross",
+          "source": "wikipedia-simon-of-cyrene"
+        }
+      ]
+    },
+    "callouts": {
+      "family": {
+        "kind": "in-dispute",
+        "text": "Was the Rufus of Romans 16:13 Simon's son? Ellicott's Commentary thinks it probable, since Mark wrote with the church in Rome in mind. But Rufus was a common name, and the Bible never makes the link.[^ellicott-mark-15][^wikipedia-simon-of-cyrene]"
+      },
+      "role": {
+        "kind": "look-closer",
+        "text": "The word for “forced” in Matthew 27:32 is the one Jesus used for being forced to go a mile (Matthew 5:41). Simon was made to do exactly what Jesus had described.[^ellicott-matthew-27]"
+      },
+      "art": {
+        "kind": "did-you-know",
+        "text": "Paul Robeson acted in a 1920 staging of Ridgely Torrence's play Simon the Cyrenian, and Sidney Poitier played Simon in The Greatest Story Ever Told.[^wikipedia-simon-of-cyrene]"
+      }
+    }
+  }
 }

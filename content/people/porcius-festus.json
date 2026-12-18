@@ -17,18 +17,161 @@
     {
       "text": "Porcius Festus succeeded Felix as governor.",
       "certainty": "scripture",
-      "refs": ["Acts 24:27"]
+      "refs": ["Acts 24:27"],
+      "section": "role"
     },
     {
       "text": "When Paul said, I appeal to Caesar, Festus answered, To Caesar you will go.",
       "certainty": "scripture",
-      "refs": ["Acts 25:11-12"]
+      "refs": ["Acts 25:11-12"],
+      "section": "words"
+    },
+    {
+      "text": "When Paul spoke of the risen Christ, Festus shouted that his great learning was driving him to madness.",
+      "certainty": "scripture",
+      "refs": ["Acts 26:24-25"],
+      "section": "words"
+    },
+    {
+      "text": "When did Festus arrive in Judea?",
+      "certainty": "debated",
+      "refs": ["Acts 24:27"],
+      "sources": ["wikipedia-porcius-festus", "ellicott-acts-24"],
+      "section": "when-where",
+      "positions": [
+        {
+          "label": "About AD 59",
+          "text": "F. F. Bruce pointed to a change in the province's coinage in Nero's fifth year as a sign that Felix was replaced in 59.",
+          "sources": ["wikipedia-porcius-festus"]
+        },
+        {
+          "label": "AD 60",
+          "text": "Conybeare and Howson argued for 60, and Ellicott's Commentary dates his arrival to that year.",
+          "sources": ["wikipedia-porcius-festus", "ellicott-acts-24"]
+        },
+        {
+          "label": "Earlier or later",
+          "text": "Proposals run from about 55 to 61, though most scholars favor 58 to 60.",
+          "sources": ["wikipedia-porcius-festus"]
+        }
+      ]
+    },
+    {
+      "text": "Josephus says Festus ordered the priests to pull down a wall that blocked King Agrippa's view into the temple, then let them appeal to Nero, who let the wall stand.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-20"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "Festus died in office. Before his successor Albinus arrived, the high priest Ananus had James the brother of Jesus stoned.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-20"],
+      "section": "end"
     }
   ],
   "tags": {
-    "passages": ["Acts 24:27", "Acts 25:11-12"],
-    "people": ["paul", "antonius-felix", "herod-agrippa-ii"],
-    "places": ["caesarea"]
+    "passages": ["Acts 24:27", "Acts 25:1-27", "Acts 26:24-32"],
+    "people": [
+      "paul",
+      "antonius-felix",
+      "herod-agrippa-ii",
+      "james-brother-of-jesus"
+    ],
+    "places": ["caesarea", "jerusalem", "rome"]
   },
-  "status": "draft"
+  "status": "draft",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Porcius Festus was the Roman governor of Judea who took over from Felix and found Paul still in prison at Caesarea. When Festus asked Paul to stand trial in Jerusalem, Paul appealed to Caesar, and Festus sent him to Rome. Josephus remembers Festus as a governor who hunted down the bandits of the countryside. He died in office after only a short time.[^wikipedia-porcius-festus][^josephus-jewish-war-2][^josephus-antiquities-20]"
+      ],
+      "when-where": [
+        "Festus governed Judea under the emperor Nero. When he arrived is uncertain: proposals run from about AD 55 to 61, but most scholars favor 58 to 60. F. F. Bruce took a change in the province's coins in Nero's fifth year as a sign of AD 59, and Ellicott's Commentary dates his arrival to AD 60.[^wikipedia-porcius-festus][^ellicott-acts-24]",
+        "He ruled from Caesarea on the coast. “Three days after his arrival in the province,” he went up to Jerusalem, stayed “no more than eight or ten days,” and went back down to Caesarea to hear Paul's case (Acts 25:1, 6)."
+      ],
+      "role": [
+        "Festus was the procurator, the Roman governor of Judea, answerable to the emperor. He sat on “the judgment seat” to hear cases (Acts 25:6) and conferred with his council before he ruled (Acts 25:12).",
+        "Like the governors before him, he struck small bronze coins. His prutah carries Nero's name in a wreath on one side and, on the other, the word Caesar, the date year 5 (AD 58/59) and a palm branch.[^wikipedia-porcius-festus]"
+      ],
+      "story": [
+        "Felix had left Paul in prison, “wishing to do the Jews a favor” (Acts 24:27). When Festus reached Jerusalem, the chief priests asked him to bring Paul there, planning to ambush him on the road. Festus refused: Paul was held in Caesarea, and his accusers could come there (Acts 25:2-5).",
+        "At the hearing, Paul's accusers brought “many serious charges that they could not prove” (Acts 25:7). Festus, “wishing to do the Jews a favor,” asked Paul if he would go up to Jerusalem to be tried. Paul answered, “I appeal to Caesar!” (Acts 25:9-11). As a Roman citizen he could take his case to the emperor's own court.[^ellicott-acts-25]",
+        "Some days later King Agrippa and Bernice came to greet the new governor, and Festus laid the case before them. The charges, he said, were only about “their own religion and a certain Jesus who had died, but whom Paul affirmed to be alive” (Acts 25:19). He had to write to the emperor and had nothing definite to say, so he brought Paul before Agrippa (Acts 25:26).",
+        "Paul told the story of his life and his call, and Festus broke in (Acts 26:24). Afterward the governor and the king agreed, “This man has done nothing worthy of death or imprisonment” (Acts 26:31)."
+      ],
+      "words": [
+        "Festus answered Paul's appeal briskly: “You have appealed to Caesar. To Caesar you will go!” (Acts 25:12). Ellicott's Commentary hears “something like a sneer” in it.[^ellicott-acts-25]",
+        "As Paul spoke of the risen Christ, Festus called out, “You are insane, Paul! Your great learning is driving you to madness!” (Acts 26:24). Paul answered him with courtesy: “I am not insane, most excellent Festus; I am speaking words of truth and sobriety” (Acts 26:25).",
+        "He also spoke up for Roman law. He told Agrippa he had told the chief priests that “it is not the Roman custom to hand a man over before he has had an opportunity to face his accusers and defend himself against their charges” (Acts 25:16)."
+      ],
+      "character": [
+        "Acts shows a careful, practical official out of his depth in a Jewish dispute. He would not hand Paul over without a hearing, and he wanted charges he could write down: “it seems unreasonable to me to send on a prisoner without specifying the charges against him” (Acts 25:27). He admitted, “I was at a loss as to how to investigate these matters” (Acts 25:20).",
+        "He also wanted to keep the people he governed on his side, and Acts says so plainly (Acts 25:9). Ellicott's Commentary finds his conduct “not inconsistent” with his claim to be fair.[^ellicott-acts-25] To a Roman, a crucified man raised from the dead sounded like madness, and Ellicott thinks Festus forgot the dignity of his office and laughed in scorn.[^ellicott-acts-26]",
+        "Josephus thought well of him as a ruler. He says Festus caught most of the bandits and killed many of them, and that Albinus, who came next, did not govern as Festus had.[^josephus-jewish-war-2]"
+      ],
+      "allies-rivals": [
+        "His chief guests were King Herod Agrippa II and his sister Bernice, who came to Caesarea “to pay their respects to Festus” (Acts 25:13). Festus looked to Agrippa to help him frame his letter to the emperor (Acts 25:26). The two ended the hearing agreeing that Paul “could have been released if he had not appealed to Caesar” (Acts 26:32).",
+        "Josephus tells of a quarrel too. Agrippa built a large dining room in his Jerusalem palace that looked down into the temple, and the priests raised a wall to block the view. Festus ordered the wall pulled down, but let the Jews send ten leading men to Nero, with Ishmael the high priest. Nero let the wall stand to please his wife Poppaea, who kept Ishmael and the treasurer Helcias with her as hostages.[^josephus-antiquities-20]"
+      ],
+      "end": [
+        "Festus died in office, in his second year, by Ellicott's reckoning.[^ellicott-acts-24] Josephus says only that Nero heard of “the death of Festus” and sent Albinus to Judea as procurator. Neither Acts nor Josephus tells how he died.[^josephus-antiquities-20]",
+        "The weeks between governors mattered. While “Festus was now dead; and Albinus was but upon the road,” the high priest Ananus called the Sanhedrin and had “the brother of Jesus who was called Christ, whose name was James” stoned with some others.[^josephus-antiquities-20]"
+      ],
+      "later": [
+        "Because of Festus's ruling, Paul sailed for Italy as a prisoner in the care of “a centurion named Julius” (Acts 27:1), and Acts ends with him in Rome. Ellicott's Commentary notes that once Paul had appealed, the authorities could not safely set him free, so the appeal carried him to the city he had long hoped to reach.[^ellicott-acts-26]",
+        "In Judea, trouble grew. Jewish anger at Roman rule kept rising under Festus and the governors after him, on the road to the great revolt of AD 66.[^wikipedia-porcius-festus]"
+      ],
+      "outside": [
+        "Festus is one of the New Testament officials whom Josephus also describes. He says that when Festus came, Judea was plagued by bandits, and the sicarii, the dagger-men, were growing in number. Festus sent horsemen and foot soldiers against a crowd that a man had led out by promising them relief “if they would but follow him as far as the wilderness.”[^josephus-antiquities-20]",
+        "Early in his term, a letter from Nero took away the Jews' equal standing as citizens of Caesarea. Josephus counts that letter as the start of the miseries that followed for his nation.[^josephus-antiquities-20] Festus's bronze coins, dated to Nero's fifth year, survive as well.[^wikipedia-porcius-festus]"
+      ],
+      "questions": [
+        "Why did Festus offer Paul a trial in Jerusalem when he had found no crime?",
+        "Was Festus fair to Paul, or only careful?",
+        "Why did talk of a man raised from the dead sound like madness to a Roman governor?"
+      ]
+    },
+    "hover": {
+      "role": "Governor who sent Paul to Caesar",
+      "when-where": "Caesarea, about AD 59 to 62",
+      "story": "Heard Paul's appeal to Caesar"
+    },
+    "stats": {
+      "when-where": [
+        {
+          "value": "8 or 10 days",
+          "label": "Festus spent in Jerusalem before hearing Paul",
+          "source": "bsb"
+        }
+      ],
+      "allies-rivals": [
+        {
+          "value": "10",
+          "label": "leading men sent to Nero over the temple wall",
+          "source": "josephus-antiquities-20"
+        }
+      ],
+      "end": [
+        {
+          "value": "About 2 years",
+          "label": "Festus governed before he died",
+          "source": "ellicott-acts-24"
+        }
+      ]
+    },
+    "callouts": {
+      "when-where": {
+        "kind": "in-dispute",
+        "text": "When did Festus arrive? Proposals run from about AD 55 to 61. F. F. Bruce argued from the coinage for AD 59, while Ellicott's Commentary gives AD 60; most scholars settle on 58 to 60.[^wikipedia-porcius-festus][^ellicott-acts-24]"
+      },
+      "words": {
+        "kind": "look-closer",
+        "text": "Festus's “great learning” (Acts 26:24) is a plural in the Greek. Ellicott's Commentary renders it “Thy many writings are turning thee to madness”: Festus may have meant the Jewish scriptures Paul kept studying.[^ellicott-acts-26]"
+      },
+      "end": {
+        "kind": "did-you-know",
+        "text": "Festus's death opened a gap before the next governor arrived. In it, Josephus says, the high priest Ananus had James the brother of Jesus stoned.[^josephus-antiquities-20]"
+      }
+    }
+  }
 }
