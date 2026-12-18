@@ -11,7 +11,7 @@
     "translit": "Tychikos"
   },
   "placeholder": "disciple-young",
-  "summary": "A believer from the province of Asia who traveled with Paul and carried his letters. Ephesians and Colossians both say Paul sent him to bring news and encourage the church.",
+  "summary": "A believer from Asia who traveled with Paul and carried his letters. Ephesians and Colossians say Paul sent him with news and encouragement.",
   "claims": [
     {
       "text": "Tychicus, from the province of Asia, was one of the men who traveled with Paul from Greece toward Jerusalem.",
@@ -29,9 +29,16 @@
       "refs": ["2Tim 4:12", "Titus 3:12"]
     },
     {
-      "text": "Because Ephesians and Colossians describe Tychicus's errand in almost the same words, many scholars think he carried both letters on one trip into Asia.",
+      "text": "The Cambridge Bible notes that Colossians 4:7-8 nearly matches Ephesians 6:21-22 and says Tychicus carried both letters.",
       "certainty": "consensus",
-      "sources": ["wikipedia-tychicus", "wikipedia-epistle-to-the-colossians"]
+      "sources": ["rp281b-cambridge-colossians-4", "cambridge-bible-titus-3"],
+      "refs": ["Eph 6:21-22", "Col 4:7-8"]
+    },
+    {
+      "text": "Easton's old dictionary calls him a “faithful minister in the Lord” who went with Paul on part of his journey to Jerusalem and was probably sent to Ephesus to encourage the church.",
+      "certainty": "consensus",
+      "refs": ["Acts 20:4", "Eph 6:21", "2Tim 4:12"],
+      "sources": ["rp281b-easton-tychicus"]
     }
   ],
   "tags": {
@@ -45,5 +52,6 @@
     "people": ["paul"],
     "places": ["ephesus", "colossae"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

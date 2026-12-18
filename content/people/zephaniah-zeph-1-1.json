@@ -12,7 +12,7 @@
   },
   "aliases": ["Sophonias", "Sofonias", "Safanyah"],
   "placeholder": "prophet",
-  "summary": "The prophet who warned Judah of the great Day of the LORD in the days of King Josiah, called the humble to seek God, and ended with God singing over his people. He may have come from Judah's royal family.",
+  "summary": "The prophet who warned Judah of the LORD’s Day under Josiah, called the humble to seek God, and foresaw God singing over them.",
   "claims": [
     {
       "text": "Zephaniah was the son of Cushi, and his family line is traced back four generations to Hezekiah. He spoke in the days of Josiah king of Judah.",
@@ -74,14 +74,20 @@
       ]
     },
     {
-      "text": "Eastern Orthodox churches and the Roman Martyrology remember him on December 3, and the Armenian church on July 31. In Islamic tradition he is known as Safanyah.",
+      "text": "Eastern Orthodox churches and the Roman Martyrology remember him on December 3, and the Armenian church on July 31. Some Muslim scholars recognize him as a prophet under the name Safanyah, though the Quran does not name him.",
       "certainty": "tradition",
       "sources": ["wikipedia-zephaniah"]
     },
     {
-      "text": "A separate book, the Apocalypse of Zephaniah, written perhaps in the first or second century AD, tells of an angel showing him what happens to people after death. Only fragments survive.",
+      "text": "A separate book, the Apocalypse of Zephaniah, of uncertain date, written somewhere between about 100 BC and the second century AD, tells of an angel showing him what happens to people after death. Only fragments survive.",
       "certainty": "consensus",
       "sources": ["wikipedia-apocalypse-of-zephaniah"]
+    },
+    {
+      "text": "Easton's old dictionary says Zephaniah prophesied in the days of Josiah (about 641 to 610 BC) and was a contemporary of Jeremiah.",
+      "certainty": "consensus",
+      "refs": ["Zeph 1:1"],
+      "sources": ["rp281b-easton-zephaniah"]
     }
   ],
   "tags": {
@@ -89,5 +95,6 @@
     "people": ["josiah", "hezekiah", "jeremiah"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

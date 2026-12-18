@@ -69,10 +69,22 @@
       "section": "end"
     },
     {
-      "text": "A second-century text, the Protoevangelium of James, says Zechariah was killed for refusing to say where John was. Scholars do not treat it as history.",
+      "text": "A second-century text, the Protoevangelium of James, says Herod's soldiers murdered Zechariah for refusing to say where John was hidden. Scholars do not treat it as history.",
       "certainty": "tradition",
       "sources": ["wikipedia-zechariah-nt"],
       "section": "end"
+    },
+    {
+      "text": "Ellicott's Commentary says Abijah's was the eighth of David's twenty-four priestly courses, that duties were assigned by lot, and that the name Zacharias means roughly “he whom Jehovah remembers.”",
+      "certainty": "consensus",
+      "refs": ["Luke 1:5", "Luke 1:9", "1Chr 24:10"],
+      "sources": ["ellicott-luke-1"]
+    },
+    {
+      "text": "Easton's old dictionary says lots were drawn to choose who offered incense, an honor no priest could have more than once in his life.",
+      "certainty": "consensus",
+      "refs": ["Luke 1:9"],
+      "sources": ["rp281b-easton-zacharias"]
     }
   ],
   "tags": {
@@ -81,13 +93,14 @@
     "places": ["jerusalem-temple"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Zechariah was an elderly priest of Judea, the husband of Elizabeth and the father of John the Baptist. Luke opens his Gospel with him: chosen by lot to burn incense in the temple, told by an angel that he would have a son, and left unable to speak until the boy was named.[^wikipedia-zechariah-nt]"
       ],
       "when-where": [
-        "Zechariah lived “in the time of Herod king of Judea” (Luke 1:5), the last years before Jesus was born. He served in the temple in Jerusalem, and the family home was in the hill country of Judah (Luke 1:39).[^wikipedia-zechariah-nt]"
+        "Zechariah lived “in the time of Herod king of Judea” (Luke 1:5), the last years before Jesus was born. He served in the temple in Jerusalem, and the family home was in the hill country of Judah (Luke 1:39-40).[^wikipedia-zechariah-nt]"
       ],
       "family": [
         "Zechariah's wife was Elizabeth, “a descendant of Aaron” (Luke 1:5). Luke says “both of them were righteous in the sight of God” (Luke 1:6), but they had no children, “because Elizabeth was barren, and they were both well along in years” (Luke 1:7).",
@@ -95,7 +108,7 @@
       ],
       "role": [
         "Zechariah was a priest “the priestly division of Abijah” (Luke 1:5). The priests were divided into twenty-four divisions that took turns serving in the temple, and Abijah's was the eighth (1 Chronicles 24:10).",
-        "Within a division, a priest was picked by lot for each duty. Zechariah “was chosen by lot, according to the custom of the priesthood, to enter the temple of the Lord and burn incense” (Luke 1:9)."
+        "Within a division, a priest was picked by lot for each duty. Ellicott's Commentary says the course served in rotation, from Sabbath to Sabbath, and that offering incense was the most distinctive priestly act.[^ellicott-luke-1] Zechariah “was chosen by lot, according to the custom of the priesthood, to enter the temple of the Lord and burn incense” (Luke 1:9)."
       ],
       "story": [
         "While the people prayed outside, an angel appeared to Zechariah “at the right side of the altar of incense” (Luke 1:11). He told him that Elizabeth would bear a son, and that his name was to be John (Luke 1:13).",
@@ -107,15 +120,15 @@
         "The song goes on to speak of a horn of salvation in the house of David, and then turns to his own child, who will be called a prophet of the Most High (Luke 1:69-76). It is known as the Benedictus."
       ],
       "character": [
-        "Luke describes Zechariah as righteous and careful in keeping the law, yet slow to believe what the angel said. He has been held up ever since as a man who prayed for something for years and then found it hard to take in when it came.",
+        "Luke describes Zechariah as righteous and careful in keeping the law, yet slow to believe what the angel said. Ellicott's Commentary reads the angel's answer as granting a request for a sign that had shown a lack of faith.[^ellicott-luke-1]",
         "He is also a man who obeys: he writes the name the angel gave, John, and only then does his tongue loosen."
       ],
       "end": [
         "Luke does not say when Zechariah died. His last scene is the song at John's birth, and the next verse says John “lived in the wilderness until the time of his public appearance to Israel” (Luke 1:80).",
-        "A later text, the Protoevangelium of James, says Zechariah was killed in the temple for refusing to say where John was hidden. It was written in the second century and is not accepted as history.[^wikipedia-zechariah-nt]"
+        "A later text, the Protoevangelium of James, says Zechariah was murdered by Herod's soldiers for refusing to say where his son was hidden. It was written in the second century and is not accepted as history.[^wikipedia-zechariah-nt]"
       ],
       "later": [
-        "Zechariah's song, the Benedictus, has been sung in Christian morning prayer for centuries, and it takes its name from its first word in Latin, “blessed.”[^wikipedia-zechariah-nt]",
+        "Zechariah's song is known as the Benedictus, from its first word in Latin, “blessed.”[^wikipedia-zechariah-nt]",
         "His son John went on to baptize in the Jordan and to point to Jesus."
       ],
       "questions": [
@@ -132,7 +145,7 @@
     "callouts": {
       "later": {
         "kind": "did-you-know",
-        "text": "Zechariah and the prophet who wrote the book of Zechariah are different men with the same name, which means “the LORD remembers.”[^wikipedia-zechariah-nt]"
+        "text": "Zechariah and the prophet who wrote the book of Zechariah are different men with the same name, which Ellicott's Commentary glosses as “he whom Jehovah remembers.”[^ellicott-luke-1]"
       }
     }
   }

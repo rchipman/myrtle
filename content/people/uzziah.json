@@ -12,7 +12,7 @@
   },
   "aliases": ["Azariah"],
   "placeholder": "king-old",
-  "summary": "King of Judah for fifty-two years, also called Azariah. Amos and Isaiah both date their work to his reign, and a great earthquake struck in his days.",
+  "summary": "King of Judah for fifty-two years, also called Azariah. Amos and Isaiah date their work to his reign, and a great earthquake struck then.",
   "claims": [
     {
       "text": "Azariah son of Amaziah became king of Judah at sixteen and reigned fifty-two years in Jerusalem.",
@@ -86,6 +86,12 @@
           "sources": ["wikipedia-uzziah"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says his reign of about fifty-two years was the most prosperous since Solomon's, apart from Jehoshaphat's, and that pride led him to claim the priests' duty of burning incense.",
+      "certainty": "consensus",
+      "refs": ["2Kgs 15:2", "2Chr 26:16-19"],
+      "sources": ["rp281b-easton-uzziah"]
     }
   ],
   "tags": {
@@ -94,6 +100,7 @@
     "places": ["jerusalem"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -122,7 +129,7 @@
         "The Bible gives no words of Uzziah himself. The words remembered from his story are the priests' challenge in the temple: “Uzziah, you have no right to offer incense to the LORD. Only the priests, the descendants of Aaron, are consecrated to burn incense” (2 Chronicles 26:18)."
       ],
       "character": [
-        "Both Kings and Chronicles say “he did what was right in the eyes of the LORD” (2 Kings 15:3), though Kings adds that the high places were not removed (2 Kings 15:4). Chronicles makes his life a lesson: he was “helped tremendously until he became powerful” (2 Chronicles 26:15), and then his strength became his downfall.[^wikipedia-uzziah]",
+        "Easton's old dictionary calls his reign the most prosperous since Solomon's, apart from Jehoshaphat's, and says pride led him to take over the priests' duty.[^rp281b-easton-uzziah] Both Kings and Chronicles say “he did what was right in the eyes of the LORD” (2 Kings 15:3), though Kings adds that the high places were not removed (2 Kings 15:4). Chronicles makes his life a lesson: he was “helped tremendously until he became powerful” (2 Chronicles 26:15), and then his strength became his downfall.[^wikipedia-uzziah]",
         "He was able and hard-working, a builder of cities and wells and a lover of farming. Yet when the priests stood in his way he “was enraged” (2 Chronicles 26:19), and his last years were spent cut off from the temple he had tried to serve in."
       ],
       "allies-rivals": [

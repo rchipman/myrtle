@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "tax-collector",
-  "summary": "A wealthy chief tax collector in Jericho who climbed a sycamore tree to see Jesus. After Jesus came to his house, he gave half his goods to the poor.",
+  "summary": "A chief tax collector in Jericho who climbed a sycamore to see Jesus. After Jesus came to his house, he gave half his goods away.",
   "claims": [
     {
       "text": "Zacchaeus was a chief tax collector in Jericho and very wealthy. He was short, so he climbed a sycamore tree to see Jesus.",
@@ -33,6 +33,12 @@
       "text": "His story is told only in Luke's Gospel. His title, chief tax collector, translates the Greek word architelōnēs.",
       "certainty": "consensus",
       "sources": ["wikipedia-zacchaeus"]
+    },
+    {
+      "text": "Ellicott's Commentary says the name means “pure” or “innocent,” the tree was the fig-mulberry, and his fourfold promise was a new resolve rather than a habit.",
+      "certainty": "consensus",
+      "refs": ["Luke 19:2-8"],
+      "sources": ["ellicott-luke-19"]
     }
   ],
   "tags": {
@@ -41,5 +47,6 @@
     "places": ["jericho"],
     "themes": ["grace", "forgiveness"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

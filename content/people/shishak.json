@@ -25,9 +25,24 @@
       "refs": ["1Kgs 14:25-26"]
     },
     {
-      "text": "Shishak is usually identified with Shoshenq I, founder of Egypt's 22nd Dynasty, who ruled about 943 to 922 BC.",
+      "text": "Shishak is usually identified with Shoshenq I, founder of Egypt's 22nd Dynasty, who ruled about 945 to 925 BC; recent revisions give 943 to 922.",
       "certainty": "consensus",
-      "sources": ["wikipedia-shishak", "wikipedia-shoshenq-i"]
+      "sources": [
+        "wikipedia-shishak",
+        "wikipedia-shoshenq-i",
+        "steinmeyer-bhd-2022-shishak"
+      ]
+    },
+    {
+      "text": "Shoshenq's relief at Karnak lists about 150 places, but the surviving names do not include Jerusalem.",
+      "certainty": "consensus",
+      "sources": ["steinmeyer-bhd-2022-shishak", "wikipedia-shoshenq-i"]
+    },
+    {
+      "text": "Yigal Lavin suggests Rehoboam paid tribute to spare Jerusalem, so the Temple treasures were a payment and not spoil of war.",
+      "certainty": "speculative",
+      "refs": ["1Kgs 14:25-26"],
+      "sources": ["steinmeyer-bhd-2022-shishak"]
     }
   ],
   "tags": {
@@ -35,5 +50,6 @@
     "people": ["jeroboam", "rehoboam"],
     "places": ["egypt", "jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

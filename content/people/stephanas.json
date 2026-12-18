@@ -11,7 +11,7 @@
     "translit": "Stephanas"
   },
   "placeholder": "greek",
-  "summary": "One of the first believers in Achaia. Paul baptized his household, and Stephanas later came to Paul in Ephesus with Fortunatus and Achaicus.",
+  "summary": "One of the first believers in Achaia. Paul baptized his household, and Stephanas later came to Paul with Fortunatus and Achaicus.",
   "claims": [
     {
       "text": "Paul baptized the household of Stephanas.",
@@ -29,9 +29,9 @@
       "refs": ["1Cor 16:17-18"]
     },
     {
-      "text": "Stephanas and his two companions probably carried the Corinthians' letter to Paul, and perhaps carried 1 Corinthians back.",
+      "text": "Stephanas and his two companions probably came from Corinth to Ephesus carrying the Corinthians' letter to Paul.",
       "certainty": "consensus",
-      "sources": ["wikipedia-stephanas"]
+      "sources": ["wikipedia-stephanas", "rp281a-ellicott-1-corinthians-16"]
     }
   ],
   "tags": {
@@ -39,5 +39,6 @@
     "people": ["paul"],
     "places": ["corinth", "achaia", "ephesus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

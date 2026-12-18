@@ -52,7 +52,7 @@
         },
         {
           "label": "Anatolian: commander",
-          "text": "Others have looked to the languages of Anatolia; in 2018 Jouna Pyysalo proposed a Luwian word, uriia-, “commander.”",
+          "text": "Others have looked to the languages of Anatolia; in 2018 a Luwian word, uriia-, “commander,” was identified as a likely source.",
           "sources": ["wikipedia-uriah-the-hittite"]
         }
       ]
@@ -75,6 +75,12 @@
           "sources": ["wikipedia-uriah-the-hittite"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary counts Uriah among David's “mighty men” and speaks of the cruel wrong David did him.",
+      "certainty": "consensus",
+      "refs": ["2Sam 23:39", "2Sam 11:14-17"],
+      "sources": ["rp281b-easton-uriah"]
     }
   ],
   "tags": {
@@ -82,13 +88,14 @@
     "people": ["bathsheba", "david", "joab"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Uriah the Hittite was one of King David's best soldiers and the husband of Bathsheba. While he was away at war, David abused his power as king: he sent for Bathsheba and slept with her, and she became pregnant. David called Uriah home to cover it up, but Uriah would not rest while his fellow soldiers were in the field. So David sent him back with a letter telling Joab to put him where he would be killed. The prophet Nathan named it as David's great sin.[^wikipedia-uriah-the-hittite]"
       ],
       "when-where": [
-        "Uriah lived in the reign of David, about 1010 to 970 BC.[^wikipedia-david] He had a house in Jerusalem close enough to the palace that David could see it from his roof (2 Samuel 11:2-3, 8).",
+        "Uriah lived in the reign of David, about 1010 to 970 BC.[^wikipedia-david] David saw Bathsheba from his palace roof (2 Samuel 11:2-3), so the house probably stood near the palace, though the text does not say so outright (see 2 Samuel 11:8).",
         "He died at Rabbah, the Ammonite capital, while Joab's army besieged it (2 Samuel 11:1, 16-17). Rabbah lies under today's Amman, the capital of Jordan, about 70 km northeast of Jerusalem.[^wikipedia-amman]"
       ],
       "family": [
@@ -98,10 +105,10 @@
       ],
       "role": [
         "Uriah was one of David's “mighty men,” the warriors whose names were kept in lists of honor. His name ends the list in 2 Samuel 23:39, “and Uriah the Hittite. There were thirty-seven in all,” and appears again in 1 Chronicles 11:41.",
-        "The group may go back to the men who followed David when he fled from Saul, and it later grew to about eighty.[^wikipedia-uriah-the-hittite] His rank and his house near the palace suggest that a man of foreign roots could rise high in David's Israel.[^wikipedia-uriah-the-hittite]"
+        "The group of thirty-seven later grew to about eighty.[^wikipedia-uriah-the-hittite] Easton's old dictionary also counts him among David's “mighty men.”[^rp281b-easton-uriah] His place in the list suggests that a man of foreign roots could rise high in David's Israel."
       ],
       "story": [
-        "In the spring David sent Joab and the army against the Ammonites, but stayed in Jerusalem (2 Samuel 11:1). From his roof he saw Bathsheba and was told she was Uriah's wife. He sent messengers to get her and slept with her (2 Samuel 11:2-4). It was an abuse of royal power: she could not refuse her king, and her husband was away fighting his war. She sent word: “I am pregnant” (2 Samuel 11:5).",
+        "In the spring David sent Joab and the army against the Ammonites, but stayed in Jerusalem (2 Samuel 11:1). From his roof he saw Bathsheba and was told she was Uriah's wife. He sent messengers to get her and slept with her (2 Samuel 11:2-4). It was an abuse of royal power: she was summoned by the king, her husband was away fighting the king's war, and the text gives her no say. She sent word: “I am pregnant” (2 Samuel 11:5).",
         "David called Uriah back from Rabbah, asked how the war was going, and told him, “Go down to your house and wash your feet” (2 Samuel 11:7-8). Uriah slept at the palace door with the king's servants instead. The next night David got him drunk, but still he did not go home (2 Samuel 11:9-13).",
         "So David wrote to Joab and sent the letter by Uriah's own hand: “Put Uriah at the front of the fiercest battle; then withdraw from him, so that he may be struck down and killed” (2 Samuel 11:14-15). Joab placed him where the strongest defenders were. When the men of the city came out to fight, Uriah died with some of David's other soldiers (2 Samuel 11:16-17).",
         "Joab's messenger told David, “your servant Uriah the Hittite is dead as well” (2 Samuel 11:24). David sent back word that “the sword devours one as well as another” (2 Samuel 11:25). Bathsheba mourned her husband, and when the mourning was over David married her (2 Samuel 11:26-27)."
@@ -112,7 +119,7 @@
       ],
       "character": [
         "The text draws Uriah as the loyal man in a chapter of betrayal. A foreigner by name, he thinks first of the ark of God and of his comrades in the field, while Israel's king stays home (2 Samuel 11:1, 11). Even drunk he keeps his word (2 Samuel 11:13).",
-        "Readers have long asked whether Uriah guessed what had happened. The text does not say. Jonathan Magonet points out that Uriah calls Joab, not David, “my master,” and wonders whether David also feared Joab's power behind the scenes.[^wikipedia-uriah-the-hittite]",
+        "Readers have long asked whether Uriah guessed what had happened. The text does not say. Jonathan Magonet points out that Uriah calls Joab, not David, his lord, and suggests David may have seen Joab's power as a political threat.[^wikipedia-uriah-the-hittite]",
         "Later rabbis, who found it hard to fault David, turned the blame on Uriah. The Talmud (Shabbat 56a) says Uriah deserved death as a rebel against the king, because he spoke of “my master Joab” in front of David.[^talmud-shabbat-56a]"
       ],
       "allies-rivals": [
@@ -132,7 +139,7 @@
         "The question he raises outside the Bible is who “the Hittites” of Canaan were. The great Hittite empire of Anatolia had fallen about two centuries before David, but smaller Syro-Hittite kingdoms such as Carchemish and Hamath lived on in his day. Some scholars connect the Bible's Hittites with them; others think the name was used for a separate local people of Canaan.[^wikipedia-biblical-hittites]"
       ],
       "art": [
-        "Painters have shown Uriah chiefly with the fatal letter. Pieter Lastman painted “David handing over a letter to Uriah” in 1619, and a manuscript page at the Musée Condé in Chantilly shows David giving him the letter.[^wikipedia-uriah-the-hittite]",
+        "Painters have shown Uriah chiefly with the fatal letter. Pieter Lastman painted “David handing over a letter to Uriah” in 1619, and a folio at the Musée Condé in Chantilly shows David giving him the letter.[^wikipedia-uriah-the-hittite]",
         "On film he was played by Kieron Moore in David and Bathsheba (1951), by James Lister in King David (1985), and by Dhaffer L'Abidine in the 2013 miniseries The Bible.[^wikipedia-uriah-the-hittite]"
       ],
       "questions": [

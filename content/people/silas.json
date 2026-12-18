@@ -12,7 +12,7 @@
   },
   "aliases": ["Silvanus"],
   "placeholder": "disciple-old",
-  "summary": "A leader and prophet in the Jerusalem church who carried the council's letter to Antioch and then joined Paul's second journey. He sang hymns with Paul in the jail at Philippi.",
+  "summary": "Prophet of the Jerusalem church who carried its letter to Antioch, then joined Paul's second journey and sang hymns with him in the Philippi jail.",
   "claims": [
     {
       "text": "Silas was one of the leading men sent with the Jerusalem letter to Antioch.",
@@ -70,10 +70,17 @@
       ]
     },
     {
-      "text": "Later tradition counts Silas among the Seventy sent out by Jesus, makes him a bishop, and says he died in Macedonia.",
+      "text": "Later tradition counts Silas among the Seventy sent out by Jesus, calls him a bishop, and says he died in Macedonia. None of this can be checked.",
       "certainty": "tradition",
       "sources": ["wikipedia-silas"],
       "section": "end"
+    },
+    {
+      "text": "Ellicott's old commentary calls Silas and Judas Barsabbas “chief men among the brethren” and says the best manuscripts leave out Acts 15:34, the verse about Silas staying at Antioch.",
+      "certainty": "consensus",
+      "refs": ["Acts 15:22", "Acts 15:34"],
+      "sources": ["rp281a-ellicott-acts-15"],
+      "section": "role"
     }
   ],
   "tags": {
@@ -99,6 +106,7 @@
     ]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -113,7 +121,7 @@
         "Acts always calls him Silas, while Paul and 1 Peter call him Silvanus, a Roman name linked to the word for forest. Scholars differ on which form came first. Joseph Fitzmyer traces Silas to the Aramaic Seila, a form of Saul; James Dunn notes it may instead be a Greek nickname for Silvanus.[^wikipedia-silas]"
       ],
       "role": [
-        "Acts calls Silas and Judas Barsabbas “two leaders among the brothers” (Acts 15:22) and says they “themselves were prophets” who “said much to encourage and strengthen the brothers” (Acts 15:32). The church at Jerusalem trusted them to explain its letter in person (Acts 15:27).",
+        "Acts calls Silas and Judas Barsabbas “two leaders among the brothers” (Acts 15:22) and says they “themselves were prophets” who “said much to encourage and strengthen the brothers” (Acts 15:32). The church at Jerusalem trusted them to explain its letter in person (Acts 15:27). Ellicott's old commentary calls them “chief men among the brethren” and says sending them also guarded against any suspicion that Paul and Barnabas had forged the letter.[^rp281a-ellicott-acts-15]",
         "He then became Paul's travelling partner and fellow preacher. Paul names him with Timothy as one of those who first preached Jesus at Corinth (2 Corinthians 1:19), and both letters to the Thessalonians open with “Paul, Silvanus, and Timothy” (1 Thessalonians 1:1; 2 Thessalonians 1:1)."
       ],
       "story": [
@@ -144,7 +152,7 @@
       ],
       "outside": [
         "No inscription or record outside the New Testament names Silas. Everything known of him comes from Acts and from four letters.[^wikipedia-silas]",
-        "One small trace sits in the manuscripts. The King James Version has a verse that the BSB leaves out: “Notwithstanding it pleased Silas to abide there still” (Acts 15:34, KJV). It explains how Silas was still at Antioch for Paul to choose a few verses later. Many modern Bibles drop it or move it to a footnote."
+        "One small trace sits in the manuscripts. The King James Version has a verse that the BSB leaves out: “Notwithstanding it pleased Silas to abide there still” (Acts 15:34, KJV). It explains how Silas was still at Antioch for Paul to choose a few verses later. Many modern Bibles drop it or move it to a footnote, and Ellicott's old commentary says the better manuscripts omit it.[^rp281a-ellicott-acts-15]"
       ],
       "art": [
         "Artists most often show Silas with Paul in the jail at Philippi. Sometimes he holds broken chains. Michael Václav Halbax painted the two in prison about 1700, and the work now hangs in the National Gallery Prague. A mosaic from the 1100s in Monreale Cathedral, in Sicily, shows Paul handing letters to Timothy and Silas.[^wikipedia-silas]",

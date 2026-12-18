@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "prophet",
-  "summary": "A prophet to the Jews who came home from Babylon. Alongside Haggai he urged them to finish rebuilding the temple, and his book is full of night visions.",
+  "summary": "A prophet to the Jews home from Babylon. With Haggai he urged them to finish the temple, and his book is full of night visions.",
   "claims": [
     {
       "text": "The word of the LORD came to Zechariah son of Berechiah, son of Iddo, in the second year of Darius.",
@@ -95,6 +95,12 @@
           "sources": ["wikipedia-zechariah-prophet"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Zechariah came from a priestly family, that Iddo was probably his grandfather, and that his ministry began in 520 BC, with visions in chapters 1 to 8 and two “burdens” in chapters 9 to 14.",
+      "certainty": "consensus",
+      "refs": ["Zech 1:1", "Ezra 5:1"],
+      "sources": ["rp281b-easton-zechariah"]
     }
   ],
   "tags": {
@@ -103,6 +109,7 @@
     "places": ["jerusalem", "jerusalem-temple"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -114,7 +121,7 @@
       ],
       "family": [
         "Zechariah 1:1 calls him “son of Berechiah, the son of Iddo.” Ezra calls him “son of Iddo” (Ezra 5:1), and in Hebrew a grandson is often called a son. Iddo was the head of a priestly house that returned from Babylon, so Zechariah may have been a priest as well as a prophet (Nehemiah 12:4, 16).[^wikipedia-zechariah-prophet]",
-        "The Bible gives no wife or children for him. His name means “the LORD remembers.”[^wikipedia-zechariah-prophet]"
+        "Easton's old dictionary calls him a prophet of a priestly family, whose “son of Iddo” in Ezra probably means grandson, and dates his ministry from 520 BC.[^rp281b-easton-zechariah] The Bible gives no wife or children for him. His name means “the LORD remembers.”[^wikipedia-zechariah-prophet]"
       ],
       "role": [
         "Zechariah was a prophet of the rebuilding. Ezra says that “the prophets Haggai and Zechariah son of Iddo prophesied to the Jews in Judah and Jerusalem” (Ezra 5:1).",

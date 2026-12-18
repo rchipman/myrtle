@@ -11,7 +11,7 @@
     "translit": "Sōsthenēs"
   },
   "placeholder": "pharisee",
-  "summary": "A leader of the synagogue in Corinth who was beaten in front of Gallio's court. A Sosthenes joins Paul in sending 1 Corinthians; whether they are the same man is debated.",
+  "summary": "Synagogue leader in Corinth, beaten before Gallio's court. A Sosthenes joins Paul in sending 1 Corinthians; whether the same man is debated.",
   "claims": [
     {
       "text": "Sosthenes, the leader of the synagogue in Corinth, was seized and beaten in front of the judgment seat while Gallio paid no attention.",
@@ -39,6 +39,24 @@
           "sources": ["wikipedia-sosthenes"]
         }
       ]
+    },
+    {
+      "text": "Who beat Sosthenes is not clear. Acts says only that “they all” seized him.",
+      "certainty": "debated",
+      "refs": ["Acts 18:17"],
+      "sources": ["ellicott-acts-18", "wikipedia-sosthenes"],
+      "positions": [
+        {
+          "label": "The Jews",
+          "text": "Ellicott's old commentary says the better manuscripts omit “Greeks,” so the synagogue crowd probably beat its own leader, perhaps angry that he had become a Christian.",
+          "sources": ["ellicott-acts-18"]
+        },
+        {
+          "label": "The Greeks",
+          "text": "Some manuscripts name the Greeks as the crowd.",
+          "sources": ["wikipedia-sosthenes"]
+        }
+      ]
     }
   ],
   "tags": {
@@ -46,5 +64,6 @@
     "people": ["paul", "gallio"],
     "places": ["corinth"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

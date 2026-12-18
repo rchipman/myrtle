@@ -11,7 +11,7 @@
     "translit": "Zēnas"
   },
   "placeholder": "greek",
-  "summary": "A Christian lawyer whom Paul asks Titus to send on his way with everything he needs, together with Apollos. He is named only once in the Bible.",
+  "summary": "A Christian lawyer whom Paul asks Titus to send on his way with Apollos, with everything they need. He is named only once.",
   "claims": [
     {
       "text": "Paul asks Titus to do his best to equip Zenas the lawyer and Apollos for their journey.",
@@ -19,19 +19,26 @@
       "refs": ["Titus 3:13"]
     },
     {
-      "text": "Whether Zenas was an expert in Jewish law or a Roman lawyer is not known. His name is probably short for Zenodoros.",
+      "text": "Whether Zenas was an expert in Jewish law or a Roman lawyer is debated. The Cambridge Bible takes him as one of the Jewish scribes or lawyers. His name is probably short for Zenodoros.",
       "certainty": "consensus",
-      "sources": ["wikipedia-zenas-the-lawyer"]
+      "sources": ["wikipedia-zenas-the-lawyer", "cambridge-bible-titus-3"]
     },
     {
       "text": "Later Orthodox tradition counts Zenas among the Seventy disciples and makes him the first bishop of Lydda.",
       "certainty": "tradition",
       "sources": ["wikipedia-zenas-the-lawyer"]
+    },
+    {
+      "text": "Easton's old dictionary calls him a disciple known as “the lawyer” and says nothing more is known of him.",
+      "certainty": "consensus",
+      "refs": ["Titus 3:13"],
+      "sources": ["rp281b-easton-zenas"]
     }
   ],
   "tags": {
     "passages": ["Titus 3:13"],
     "people": ["apollos", "titus", "paul"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

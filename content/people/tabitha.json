@@ -13,7 +13,7 @@
   },
   "aliases": ["Dorcas"],
   "placeholder": "woman-first-century",
-  "summary": "A disciple at Joppa, also called Dorcas, known for her good works and the clothes she made for widows. Peter raised her from the dead.",
+  "summary": "A disciple at Joppa, also called Dorcas, known for good works and clothes she made for widows. Peter raised her from the dead.",
   "claims": [
     {
       "text": "Tabitha, called Dorcas in Greek, was always doing good and helping the poor.",
@@ -24,6 +24,12 @@
       "text": "Peter knelt, prayed and said, Tabitha, get up, and she sat up.",
       "certainty": "scripture",
       "refs": ["Acts 9:40-41"]
+    },
+    {
+      "text": "The Cambridge Bible notes that Tabitha is Aramaic for “gazelle” and Dorcas its Greek form. Peter sent everyone out before praying, as Jesus did for Jairus's daughter, and his Aramaic words are close to “Talitha cumi.”",
+      "certainty": "consensus",
+      "refs": ["Acts 9:36-41", "Mark 5:41"],
+      "sources": ["cambridge-acts-9"]
     }
   ],
   "tags": {
@@ -31,5 +37,6 @@
     "people": ["peter"],
     "places": ["joppa"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

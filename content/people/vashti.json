@@ -12,7 +12,7 @@
   },
   "aliases": ["Queen Vashti"],
   "placeholder": "queen",
-  "summary": "The queen of Xerxes who refused to come and be shown to his guests at a feast. By Memucan's advice she was removed, and Esther later took her place.",
+  "summary": "The queen of Xerxes who refused to come to his feast. On Memucan's advice she was removed, and Esther later took her place.",
   "claims": [
     {
       "text": "Queen Vashti gave a banquet for the women in the royal palace while the king feasted.",
@@ -45,6 +45,12 @@
           "sources": ["wikipedia-vashti"]
         }
       ]
+    },
+    {
+      "text": "The Cambridge Bible for Schools notes that men and women usually feasted apart, and suggests Vashti may have refused because of the insults she could expect at a drunken revel. It treats her identification with Xerxes' queen Amestris as a hypothesis.",
+      "certainty": "speculative",
+      "refs": ["Esth 1:9-12"],
+      "sources": ["rp281b-cambridge-esther-1"]
     }
   ],
   "tags": {
@@ -53,5 +59,6 @@
     "places": ["susa"],
     "themes": ["nations"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "woman-persian",
-  "summary": "The wife of Haman. She and his friends urged him to build a gallows for Mordecai, then warned him that he would surely fall before the Jew.",
+  "summary": "Haman's wife. She and his friends urged him to build a gallows for Mordecai, then warned he would surely fall before the Jew.",
   "claims": [
     {
       "text": "Zeresh and Haman's friends told him to build a gallows fifty cubits high and ask the king to hang Mordecai on it.",
@@ -40,6 +40,12 @@
           "sources": ["wikipedia-zeresh"]
         }
       ]
+    },
+    {
+      "text": "Ellicott's Commentary says her name is probably from an old Persian word for “gold,” and that the fifty-cubit height of the gallows, about 75 feet, was meant to draw attention to the execution.",
+      "certainty": "speculative",
+      "refs": ["Esth 5:14"],
+      "sources": ["rp281b-ellicott-esther-5"]
     }
   ],
   "tags": {
@@ -47,5 +53,6 @@
     "people": ["haman", "mordecai"],
     "places": ["susa"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

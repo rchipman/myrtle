@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "official",
-  "summary": "Governor of Judah after the exile and a descendant of King David's line. He led the work of rebuilding the temple with the high priest Joshua.",
+  "summary": "Governor of Judah after the exile and a descendant of David's line. He led the rebuilding of the temple with the high priest Joshua.",
   "claims": [
     {
       "text": "Zerubbabel son of Shealtiel was governor of Judah.",
@@ -56,6 +56,12 @@
           "sources": ["wikipedia-zerubbabel"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary reads Chronicles' “son of Pedaiah” as common usage for a grandson or nephew of Shealtiel, and takes Sheshbazzar as Zerubbabel's Persian name.",
+      "certainty": "consensus",
+      "refs": ["1Chr 3:19", "Ezra 1:8", "Ezra 3:2"],
+      "sources": ["rp281b-easton-zerubbabel"]
     }
   ],
   "tags": {
@@ -69,6 +75,7 @@
     "places": ["jerusalem", "jerusalem-temple"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -80,7 +87,7 @@
       ],
       "family": [
         "Most passages call him “Zerubbabel son of Shealtiel” (Ezra 3:2; Haggai 1:1; Matthew 1:12). Shealtiel was a son of Jeconiah, also called Jehoiachin, the king taken captive to Babylon (1 Chronicles 3:17). So Zerubbabel belonged to the royal line of David.",
-        "One list makes him the son of Pedaiah, Shealtiel's brother (1 Chronicles 3:19). The Greek Septuagint calls him Shealtiel's son there too, and many think the Hebrew has a copying slip.[^wikipedia-zerubbabel] The same verse names his children, including Meshullam, Hananiah and a daughter, Shelomith (1 Chronicles 3:19)."
+        "One list makes him the son of Pedaiah, Shealtiel's brother (1 Chronicles 3:19). The Greek Septuagint calls him Shealtiel's son there too, and many think the Hebrew has a copying slip.[^wikipedia-zerubbabel] Easton's old dictionary instead reads “son of Pedaiah” as a looser family tie, grandson or nephew.[^rp281b-easton-zerubbabel] The same verse names his children, including Meshullam, Hananiah and a daughter, Shelomith (1 Chronicles 3:19)."
       ],
       "role": [
         "Zerubbabel was “governor of Judah” (Haggai 1:14), a Persian official over a small province. He led the people's work while Joshua son of Jehozadak led the priests, and the two stand side by side again and again (Ezra 3:2; Haggai 2:4).",
@@ -91,7 +98,7 @@
         "When the foundation was laid, priests blew trumpets and Levites sang, “For He is good; for His loving devotion to Israel endures forever” (Ezra 3:11). Many older people who had seen the first temple “wept loudly” (Ezra 3:12), while others shouted for joy.",
         "Neighbors who said they worshipped the same God offered to help. Zerubbabel and the leaders refused (Ezra 4:2-3). The neighbors then worked to discourage the builders, and the work stopped for years (Ezra 4:4-5, 24).",
         "In 520 BC Haggai told the people that their own houses were finished while God's house lay in ruins (Haggai 1:4). The LORD “stirred the spirit of Zerubbabel” and the people, and they started again (Haggai 1:14). When the governor Tattenai questioned the work, Darius I backed it (Ezra 5:3; 6:7).",
-        "The temple was finished in the sixth year of Darius, about 516 BC (Ezra 6:15).[^wikipedia-zerubbabel] Oddly, Ezra's account of the dedication does not name Zerubbabel (Ezra 6:16-18)."
+        "The temple was finished in the sixth year of Darius (Ezra 6:15), usually dated about 516 BC. Oddly, Ezra's account of the dedication does not name Zerubbabel (Ezra 6:16-18)."
       ],
       "words": [
         "The only words the Bible gives Zerubbabel are spoken together with Jeshua and the family heads, as they turn down the neighbors' help. They say that “we alone must build it for the LORD, the God of Israel, as Cyrus king of Persia has commanded us” (Ezra 4:3).",
@@ -137,7 +144,7 @@
         {
           "value": "about 516 BC",
           "label": "the temple finished, Darius's sixth year",
-          "source": "wikipedia-zerubbabel"
+          "source": "bsb"
         }
       ],
       "when-where": [

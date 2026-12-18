@@ -13,7 +13,7 @@
   "aliases": ["Tattannu"],
   "placeholder": "babylonian",
   "standInTake": "placeholder-babylonian-b",
-  "summary": "A Persian governor west of the Euphrates. He asked who let the Jews rebuild the temple and wrote to King Darius. Then he did what the king told him.",
+  "summary": "A Persian governor west of the Euphrates. He asked who allowed the Jews to rebuild the temple, wrote to King Darius, and obeyed his reply.",
   "claims": [
     {
       "text": "Tattenai asked the builders who had authorized them to rebuild the temple and asked for their names.",
@@ -29,6 +29,12 @@
       "text": "A Babylonian clay tablet dated to 502 BC names a servant of Tattannu, governor of Across-the-River, which many take to be the same man.",
       "certainty": "consensus",
       "sources": ["wikipedia-tattenai"]
+    },
+    {
+      "text": "Ellicott's old commentary calls Tattenai the satrap of the province and Shethar-bozenai his secretary. The Jewish elders answered that they served the God of heaven and earth, and Tattenai asked Darius to search for Cyrus's decree.",
+      "certainty": "consensus",
+      "refs": ["Ezra 5:3-17"],
+      "sources": ["rp281a-ellicott-ezra-5"]
     }
   ],
   "tags": {
@@ -36,5 +42,6 @@
     "people": ["darius", "zerubbabel"],
     "places": ["jerusalem", "jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

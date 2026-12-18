@@ -12,7 +12,7 @@
     "translit": "Zeraḥ"
   },
   "placeholder": "cushite",
-  "summary": "A Cushite who led a huge army against King Asa and was routed near Mareshah. No record outside the Bible names him.",
+  "summary": "A Cushite who led a huge army against King Asa and was routed near Mareshah. Who he was is not known.",
   "claims": [
     {
       "text": "Zerah the Cushite came against Judah with an army of 1,000,000 men and 300 chariots.",
@@ -25,9 +25,13 @@
       "refs": ["2Chr 14:12-13"]
     },
     {
-      "text": "Who he was is not known. Proposals include the Egyptian pharaohs Osorkon I or II, or a commander from Egypt's Nubian south.",
+      "text": "Who he was is not known. Proposals include the Egyptian pharaohs Osorkon I or II, or a Nubian commander. The Cambridge Bible thought he might instead have been an Arabian leader with an Egyptian contingent, and read “thousand thousand” as meaning a host too great to number.",
       "certainty": "consensus",
-      "sources": ["wikipedia-zerah"]
+      "sources": [
+        "wikipedia-zerah",
+        "cambridge-bible-2-chronicles-14",
+        "rp281b-easton-zerah"
+      ]
     }
   ],
   "tags": {
@@ -35,5 +39,6 @@
     "people": ["asa"],
     "places": ["mareshah", "zephathah-valley"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

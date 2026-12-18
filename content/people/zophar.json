@@ -12,7 +12,7 @@
     "translit": "Tsofar"
   },
   "placeholder": "man-patriarchs",
-  "summary": "The third of Job's three friends and the bluntest. He tells Job that God has exacted less than his guilt deserves.",
+  "summary": "The third of Job's three friends to speak. He tells Job that God has exacted less than his guilt deserves.",
   "claims": [
     {
       "text": "Zophar the Naamathite came with Eliphaz and Bildad to comfort Job.",
@@ -30,27 +30,34 @@
       "refs": ["Job 11:7"]
     },
     {
-      "text": "Zophar has no speech in the third round of the debate in the received text, and some scholars move part of chapter 27 to him.",
+      "text": "Zophar has no speech in the third round of the debate in the received text. Scholars differ on why.",
       "certainty": "debated",
-      "refs": ["Job 27:13-23"],
+      "refs": ["Job 25:1-6", "Job 28:1-28"],
       "sources": ["wikipedia-book-of-job", "je-job-the-book-of"],
       "positions": [
         {
-          "label": "A speech was lost or moved",
-          "text": "Many scholars think the third round was disturbed in copying, and they give Job 27:13-23, which sounds like the friends, to Zophar.",
-          "sources": ["wikipedia-book-of-job", "je-job-the-book-of"]
+          "label": "The text was disturbed",
+          "text": "The Jewish Encyclopedia says the third series of dialogues has been altered by interpolations, and lists no Zophar speech in the Hebrew text.",
+          "sources": ["je-job-the-book-of"]
         },
         {
-          "label": "His silence is the point",
-          "text": "Others read the text as it stands: the friends run out of words, Bildad's last speech is short, and Zophar has nothing left to say.",
+          "label": "A poem takes his place",
+          "text": "The expected speech of Zophar is replaced by the wisdom poem of chapter 28, which some read as a deliberate choice.",
           "sources": ["wikipedia-book-of-job"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary says Zophar's name means “chirping,” that Naamathite points to an unknown place called Naamah, and that the Septuagint calls him “king of the Mineans.”",
+      "certainty": "consensus",
+      "refs": ["Job 2:11"],
+      "sources": ["rp281b-easton-zophar"]
     }
   ],
   "tags": {
     "passages": ["Job 11", "Job 20"],
     "people": ["job", "eliphaz-job-2-11", "bildad"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

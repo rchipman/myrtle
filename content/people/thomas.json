@@ -13,7 +13,7 @@
   },
   "aliases": ["Didymus"],
   "placeholder": "man-first-century",
-  "summary": "One of the Twelve, also called Didymus, the Twin. He would not believe Jesus had risen until he saw him, then said, \"My Lord and my God!\"",
+  "summary": "One of the Twelve, also called Didymus, the Twin. He doubted the resurrection until he saw Jesus, then said, “My Lord and my God!”",
   "claims": [
     {
       "text": "When Jesus set out for Bethany, Thomas said, \"Let us also go, so that we may die with Him.\"",
@@ -76,6 +76,12 @@
           "sources": ["wikipedia-thomas-the-apostle"]
         }
       ]
+    },
+    {
+      "text": "The Cambridge Bible reads “after eight days” as the Sunday after Easter. It argues Thomas did not use the test he had asked for, since sight alone convinced him.",
+      "certainty": "consensus",
+      "refs": ["John 20:26-29"],
+      "sources": ["cambridge-john-20"]
     }
   ],
   "tags": {
@@ -83,6 +89,7 @@
     "people": ["jesus"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
@@ -103,7 +110,7 @@
         "John gives Thomas three scenes. First, when Jesus decided to go back toward Bethany near Jerusalem, where he had been threatened, Thomas “said to his fellow disciples, ‘Let us also go, so that we may die with Him’” (John 11:16).",
         "Second, at the Last Supper Jesus told the disciples he was going to prepare a place for them. Thomas said, “Lord,” and then, “we do not know where You are going, so how can we know the way?” (John 14:5). Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me” (John 14:6).",
         "Third, Thomas “was not with the disciples when Jesus came” on the evening of the resurrection. The others told him, “We have seen the Lord!” He said, “Unless I see the nail marks in His hands, and put my finger where the nails have been, and put my hand into His side, I will never believe” (John 20:24-25).",
-        "Eight days later Jesus came again, with the doors locked, and told Thomas to look at his hands and reach into his side: “Stop doubting and believe.” Thomas answered, “My Lord and my God!” (John 20:26-28). John does not say whether Thomas actually touched him."
+        "Eight days later Jesus came again, with the doors locked, and told Thomas to look at his hands and reach into his side: “Stop doubting and believe.” Thomas answered, “My Lord and my God!” (John 20:26-28). John does not say whether Thomas actually touched him, and the Cambridge Bible reads the story as showing that sight alone convinced him.[^cambridge-john-20]"
       ],
       "words": [
         "Thomas's words are short and direct. “Let us also go, so that we may die with Him” (John 11:16) shows loyalty, even if it is gloomy. “how can we know the way?” (John 14:5) shows honesty about what he does not understand.",

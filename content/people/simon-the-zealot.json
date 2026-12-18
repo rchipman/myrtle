@@ -13,7 +13,7 @@
   },
   "aliases": ["Simon the Cananaean"],
   "placeholder": "man-first-century",
-  "summary": "One of the Twelve, called the Zealot to tell him apart from Simon Peter. The name may mean he was once zealous for the Law or for freeing Israel from Rome.",
+  "summary": "One of the Twelve, called the Zealot to tell him from Simon Peter. The name points to zeal, perhaps for the Law.",
   "claims": [
     {
       "text": "Simon is named among the twelve apostles, called the Zealot or the Cananaean.",
@@ -24,6 +24,12 @@
       "text": "He waited and prayed with the others in the upper room after the ascension.",
       "certainty": "scripture",
       "refs": ["Acts 1:13-14"]
+    },
+    {
+      "text": "Ellicott's old commentary says “Zealot” and “Cananaean” both express zeal: Cananaean comes from a Hebrew word for “to be hot” and does not name a town.",
+      "certainty": "consensus",
+      "refs": ["Matthew 10:4", "Mark 3:18"],
+      "sources": ["rp281a-ellicott-matthew-10"]
     }
   ],
   "tags": {
@@ -31,5 +37,6 @@
     "people": ["jesus"],
     "places": ["jerusalem"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

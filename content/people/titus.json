@@ -12,7 +12,7 @@
   },
   "placeholder": "greek",
   "standInTake": "placeholder-greek",
-  "summary": "A Greek believer and one of Paul's most trusted helpers. He carried Paul's hard words to Corinth, brought back good news, and led the collection for Jerusalem. Paul's letter to Titus is addressed to him.",
+  "summary": "A Greek believer and trusted helper of Paul. He carried Paul's hard words to Corinth, led the Jerusalem collection, and was left in Crete.",
   "claims": [
     {
       "text": "Titus was a Greek who went up to Jerusalem with Paul and Barnabas, and he was not made to be circumcised.",
@@ -38,26 +38,26 @@
       ]
     },
     {
-      "text": "Whether Titus and Timothy were two different men is debated by a few scholars.",
+      "text": "Whether Titus and Timothy were two different men has been debated.",
       "certainty": "debated",
       "sources": ["wikipedia-saint-titus"],
       "positions": [
         {
           "label": "Two companions",
-          "text": "The usual reading takes Titus and Timothy as two different helpers of Paul, each named in his own letters.",
+          "text": "The usual reading takes Titus and Timothy as two different helpers of Paul; Paul names both in 2 Corinthians (1:1; 2:13).",
           "sources": ["wikipedia-saint-titus"]
         },
         {
           "label": "One man, two names",
-          "text": "Some have argued that Titus was an informal name for Timothy, since the two never appear together in 2 Corinthians or Galatians and seem to make the same journeys.",
+          "text": "It has been argued that the name Titus in 2 Corinthians and Galatians was an informal name used by Timothy.",
           "sources": ["wikipedia-saint-titus"]
         }
       ]
     },
     {
-      "text": "Titus is never named in the Book of Acts. He appears only in Paul's letters.",
+      "text": "Titus is never named in the Book of Acts. Easton's old dictionary also says he seems to have been a Gentile, chiefly engaged in ministering to Gentiles.",
       "certainty": "consensus",
-      "sources": ["wikipedia-saint-titus"],
+      "sources": ["rp281b-easton-titus"],
       "section": "when-where"
     },
     {
@@ -104,16 +104,17 @@
     "places": ["corinth", "macedonia", "troas"]
   },
   "status": "draft",
+  "checked": "2026-12-18",
   "sheet": {
     "sections": {
       "short": [
         "Titus was a Greek follower of Jesus and one of Paul's most trusted helpers. Paul sent him to Corinth with hard words and to finish the collection for Jerusalem, and later left him in Crete to set the churches in order, as the letter to Titus tells it. Some scholars think that letter was written in Paul’s name after his death, so what it says about Crete is read with care. The New Testament letter to Titus is addressed to him.[^wikipedia-epistle-to-titus]"
       ],
       "when-where": [
-        "Titus lived in the first century AD and worked with Paul in the middle of the Roman world: Jerusalem, Corinth, Macedonia and Crete. He is never named in the Book of Acts, so everything the Bible says about him comes from Paul's letters.[^wikipedia-saint-titus]"
+        "Titus lived in the first century AD and worked with Paul in the middle of the Roman world: Jerusalem, Corinth, Macedonia and Crete. He is never named in the Book of Acts, so everything the Bible says about him comes from Paul's letters.[^rp281b-easton-titus]"
       ],
       "family": [
-        "The New Testament names no parents or wife for Titus. He was a Greek, not a Jew (Galatians 2:3). Paul calls him “my true child in our common faith” (Titus 1:4), which usually means Paul led him to faith.[^wikipedia-saint-titus]",
+        "The New Testament names no parents or wife for Titus. He was a Greek, not a Jew (Galatians 2:3); Easton's old dictionary calls him a Gentile.[^rp281b-easton-titus] Paul calls him “my true child in our common faith” (Titus 1:4), which suggests Paul had led him to faith.",
         "In 2 Corinthians Paul also calls him “my brother Titus” (2 Corinthians 2:13)."
       ],
       "role": [
@@ -136,14 +137,14 @@
       ],
       "end": [
         "The New Testament gives no account of Titus's death. His last mention is in 2 Timothy, which says that Titus went to Dalmatia (2 Timothy 4:10).",
-        "Later tradition made him the first bishop of Crete and says he died there, at Gortyna.[^wikipedia-saint-titus]"
+        "Later tradition made him the first bishop of Crete and says he died there, at Gortyna.[^wikipedia-saint-titus] Easton's old dictionary says there is no record of his death.[^rp281b-easton-titus]"
       ],
       "later": [
         "Before Dalmatia, Paul had asked Titus to join him at Nicopolis, where he planned to winter (Titus 3:12).",
-        "Jerome, in the fourth century, wrote that Titus served as Paul's interpreter or secretary for 2 Corinthians.[^wikipedia-saint-titus] The letter that bears his name is one of the three pastoral letters, with 1 and 2 Timothy.[^wikipedia-epistle-to-titus]"
+        "Jerome, in the fourth century, called Titus the scribe (amanuensis) of 2 Corinthians.[^wikipedia-saint-titus] The letter that bears his name is one of the three pastoral letters, with 1 and 2 Timothy.[^wikipedia-epistle-to-titus]"
       ],
       "outside": [
-        "No inscription or record outside the church names Titus in his own lifetime. What we know of Crete from outside, such as its many towns and its Jewish communities, fits the setting of the letter, but that tells us about the place, not about him.[^wikipedia-epistle-to-titus]"
+        "The sources used here know Titus only from Paul's letters and later church tradition."
       ],
       "art": [
         "Titus is honoured as a saint, and the island of Crete remembers him as its first bishop in later tradition.[^wikipedia-saint-titus]"
@@ -164,25 +165,25 @@
         {
           "value": "4",
           "label": "letters of Paul that name him",
-          "source": "wikipedia-saint-titus"
+          "source": "bsb"
         }
       ],
       "role": [
         {
           "value": "0",
           "label": "times Acts names him",
-          "source": "wikipedia-saint-titus"
+          "source": "rp281b-easton-titus"
         }
       ]
     },
     "callouts": {
       "when-where": {
         "kind": "did-you-know",
-        "text": "Titus is named in four of Paul’s letters (Galatians, 2 Corinthians, 2 Timothy and Titus) but never in Acts.[^wikipedia-saint-titus]"
+        "text": "Titus is named in four New Testament letters (Galatians, 2 Corinthians, 2 Timothy and Titus) but never in Acts.[^rp281b-easton-titus]"
       },
       "character": {
         "kind": "in-dispute",
-        "text": "Were Titus and Timothy two men or one? Most scholars say two, but a few have argued they were the same person.[^wikipedia-saint-titus]"
+        "text": "Were Titus and Timothy two men or one? Most readers take them as two, but it has been argued that “Titus” was an informal name used by Timothy.[^wikipedia-saint-titus]"
       }
     }
   }

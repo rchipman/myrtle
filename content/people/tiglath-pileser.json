@@ -33,6 +33,22 @@
       "text": "Tiglath-Pileser III ruled Assyria from about 745 to 727 BC and built it into a great empire.",
       "certainty": "consensus",
       "sources": ["wikipedia-tiglath-pileser-iii"]
+    },
+    {
+      "text": "Ahaz sent the silver and gold from the temple and the palace to the king of Assyria, who went up against Damascus, took it, and killed Rezin.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 16:8-9"]
+    },
+    {
+      "text": "An inscription from his palace at Kalah, dated about 729 BC, lists Jehoahaz (Ahaz) of Judah among the kings who paid him tribute.",
+      "certainty": "consensus",
+      "sources": ["cojs-tiglath-pileser-summary-7"]
+    },
+    {
+      "text": "Pul and Tiglath-pileser III were the same man; the Incirli inscription, published in 2007, confirmed it.",
+      "certainty": "consensus",
+      "refs": ["1Chr 5:26"],
+      "sources": ["wikipedia-tiglath-pileser-iii"]
     }
   ],
   "tags": {
@@ -40,5 +56,6 @@
     "people": ["ahaz"],
     "places": ["damascus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

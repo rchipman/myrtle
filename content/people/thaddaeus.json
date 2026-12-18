@@ -11,9 +11,9 @@
     "text": "Θαδδαῖος",
     "translit": "Thaddaios"
   },
-  "aliases": ["Judas son of James"],
+  "aliases": ["Judas son of James", "Lebbaeus"],
   "placeholder": "man-first-century",
-  "summary": "One of the Twelve. Matthew and Mark call him Thaddaeus; Luke and Acts seem to call the same man Judas son of James. In John he asks Jesus a question at the Last Supper.",
+  "summary": "One of the Twelve, called Thaddaeus in Matthew and Mark, and apparently Judas son of James in Luke and Acts.",
   "claims": [
     {
       "text": "Thaddaeus is named among the twelve apostles in Matthew and Mark.",
@@ -29,6 +29,12 @@
       "text": "Judas (not Iscariot) asked Jesus why he would show himself to the disciples and not to the world.",
       "certainty": "scripture",
       "refs": ["John 14:22"]
+    },
+    {
+      "text": "Ellicott's old commentary says Matthew's Lebbaeus, Mark's Thaddaeus and Luke's Judas are one man. It notes that “brother of James” is an inference: the Greek reads “of James,” usually “son of,” with “brother” drawn from Jude 1:1.",
+      "certainty": "consensus",
+      "refs": ["Luke 6:16", "Jude 1:1"],
+      "sources": ["rp281a-ellicott-matthew-10"]
     }
   ],
   "tags": {
@@ -41,5 +47,6 @@
     ],
     "people": ["jesus"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

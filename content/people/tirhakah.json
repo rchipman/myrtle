@@ -20,9 +20,15 @@
       "refs": ["2Kgs 19:9"]
     },
     {
-      "text": "Taharqa was a Kushite pharaoh of Egypt. The Kushites came to help Judah during Sennacherib's campaign, about 701 BC.",
+      "text": "Taharqa was a Kushite pharaoh of Egypt who ruled about 690 to 664 BC. In 701 BC he was probably a commander under his predecessor, so the Bible's “king” may look ahead to his later title. Kushite forces aided Judah during Sennacherib's campaign.",
       "certainty": "consensus",
       "sources": ["wikipedia-taharqa"]
+    },
+    {
+      "text": "Ellicott's old commentary says Egyptian inscriptions call him Taharka and Assyrian ones Tarqû, and places him in the 25th, Cushite dynasty.",
+      "certainty": "consensus",
+      "refs": ["2Kgs 19:9"],
+      "sources": ["rp281a-ellicott-2-kings-19"]
     }
   ],
   "tags": {
@@ -30,5 +36,6 @@
     "people": ["sennacherib", "hezekiah"],
     "places": ["egypt"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

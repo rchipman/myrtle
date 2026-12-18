@@ -12,7 +12,7 @@
   },
   "aliases": [],
   "placeholder": "man",
-  "summary": "A man of Saul's family who cursed David as he fled from Absalom. Solomon ordered him to stay in Jerusalem, and he died when he left.",
+  "summary": "A man of Saul's clan who cursed David as he fled Absalom. Solomon ordered him to stay in Jerusalem; he died when he left.",
   "claims": [
     {
       "text": "Shimei son of Gera cursed David and threw stones at him.",
@@ -23,6 +23,12 @@
       "text": "Solomon told Shimei he would die on the day he crossed the Kidron. Shimei went to Gath after runaway slaves, and Benaiah struck him down.",
       "certainty": "scripture",
       "refs": ["1Kgs 2:36-37", "1Kgs 2:39-46"]
+    },
+    {
+      "text": "Ellicott's old commentary places the cursing at Bahurim and reads the charge “man of blood” as anger over the fall of Saul's house, which many Benjamites resented. David told his men to let Shimei alone.",
+      "certainty": "consensus",
+      "refs": ["2Sam 16:5-13"],
+      "sources": ["rp281a-ellicott-2-samuel-16"]
     }
   ],
   "tags": {
@@ -30,5 +36,6 @@
     "people": ["david", "solomon", "benaiah"],
     "places": ["jerusalem", "kidron-valley", "gath"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }

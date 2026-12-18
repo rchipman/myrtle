@@ -13,7 +13,7 @@
   },
   "aliases": ["Tobiah the Ammonite"],
   "placeholder": "official",
-  "summary": "Tobiah the Ammonite official joined Sanballat against Nehemiah. He had family ties to leading Jews, and while Nehemiah was away he was given a room in the temple.",
+  "summary": "Tobiah the Ammonite official joined Sanballat against Nehemiah. Related by marriage to leading Jews, he was given a temple room while Nehemiah was away.",
   "claims": [
     {
       "text": "Tobiah mocked the wall, saying a fox could break it down, and wrote letters to frighten Nehemiah.",
@@ -31,21 +31,28 @@
       "refs": ["Neh 13:4-9"]
     },
     {
-      "text": "His name honors the LORD, so he may have been of Jewish descent and served as a Persian official over Ammon. A later wealthy Tobiad family east of the Jordan may descend from him, but the link is uncertain.",
+      "text": "Tobiah's name honors the LORD and his family married into Jewish families, yet Nehemiah calls him “the Ammonite.” The Cambridge Bible rejects the idea that he was a Jew, and it reads Eliashib's tie to him as a family connection by marriage.",
       "certainty": "debated",
-      "sources": ["wikipedia-tobiah"],
+      "refs": ["Neh 2:10", "Neh 13:4"],
+      "sources": ["cambridge-bible-nehemiah-13", "rp281b-easton-tobiah"],
       "positions": [
         {
-          "label": "A Jewish official over Ammon",
-          "text": "Some read 'the Ammonite' as his post or home region and think his family was Jewish.",
-          "sources": ["wikipedia-tobiah"]
+          "label": "Not a Jew",
+          "text": "The Cambridge Bible for Schools says Tobiah was not a Jew, and notes that Nehemiah's anger was aimed at Eliashib's alliance with him and at the Temple not being kept separate.",
+          "sources": ["cambridge-bible-nehemiah-13"]
         },
         {
-          "label": "An Ammonite",
-          "text": "Others take 'the Ammonite' simply as his people, which would explain why Nehemiah shut him out under Deuteronomy 23.",
-          "sources": ["wikipedia-tobiah"]
+          "label": "Jewish ties, foreign title",
+          "text": "His name means “the LORD is good,” and his son and he himself married into Jewish families (Neh 6:18), so some readers think his family had Jewish ties; the sources read here do not settle it.",
+          "sources": ["cambridge-bible-nehemiah-13"]
         }
       ]
+    },
+    {
+      "text": "Easton's old dictionary calls him a “servant” and an Ammonite who had influence and used it against the Jews, sending letters to put Nehemiah in fear.",
+      "certainty": "consensus",
+      "refs": ["Neh 2:10", "Neh 6:17-19"],
+      "sources": ["rp281b-easton-tobiah"]
     }
   ],
   "tags": {
@@ -53,5 +60,6 @@
     "people": ["nehemiah", "sanballat", "eliashib-neh-3-1"],
     "places": ["ammon", "jerusalem-temple"]
   },
-  "status": "draft"
+  "status": "draft",
+  "checked": "2026-12-18"
 }
