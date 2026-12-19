@@ -2705,6 +2705,10 @@ html[data-ai-art="off"] .read-scene {
 .read-scene.path-scene img[data-still][data-on] {
   opacity: 1;
 }
+/* A scene that never loaded at that stop stays unseen as it leaves. */
+.read-scene.path-scene img[data-unseen]:not([data-on]) {
+  opacity: 0;
+}
 @media (prefers-reduced-motion: reduce) {
   .path-scene img {
     transition: none;

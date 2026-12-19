@@ -212,8 +212,10 @@ export function PathJourney({
   // the next stop (path-step-transition). Read once, on the first render.
   // (A board kept alive by the router reads again each time it is shown.)
   const pending = useRef<Travel | null>(null);
+  // (Not under reduced motion: that is a plain cut, with no letterbox shown
+  // while the next stop loads.)
   const [move, setMove] = useState<Travel | null>(() =>
-    typeof window === "undefined" ? null : peekTravel(),
+    typeof window === "undefined" || reducedMotion() ? null : peekTravel(),
   );
   const [stageRef, { w: width, h: height }] = useSize();
   const narrow = width < 640;
@@ -1127,6 +1129,11 @@ function StopScene({
   // from below the map in one smooth slide, never painting partway up
   // (Rob, 2026-12-13: "snapping in partly slid up already").
   const [ready, setReady] = useState<ReadonlySet<string>>(() => new Set());
+  // The scenes that have been on screen: a scene leaving that never showed
+  // (it hadn't loaded) stays unseen, not popping in on its way out.
+  const showing = now?.band && ready.has(now.band) ? now.band : null;
+  const [shown, setShown] = useState<ReadonlySet<string>>(() => new Set());
+  if (showing && !shown.has(showing)) setShown(new Set(shown).add(showing));
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0">
       {look.weather && (
@@ -1158,6 +1165,7 @@ function StopScene({
               data-on={(k === now?.band && ready.has(k)) || undefined}
               // (a picture still loading fades in where it sits)
               data-still={(still && k === now?.band) || undefined}
+              data-unseen={(k !== now?.band && !shown.has(k)) || undefined}
             />
           ))}
         </div>
