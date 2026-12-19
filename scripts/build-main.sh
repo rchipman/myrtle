@@ -2,6 +2,13 @@
 # The production build, run here before main moves (see .githooks/pre-push).
 # On success it records the commit, so the hook lets main go to it.
 set -e
+# The sitemap's lastmod dates come from git, which Vercel's shallow clone
+# lacks: refresh them here on the full history and commit them when they moved
+# (seo-sitemap-split, 2026-12-18).
+node scripts/content/lastmod.mjs
+if ! git diff --quiet -- data/lastmod.json; then
+  git commit --quiet -m "Sitemap dates refreshed for the release (data/lastmod.json, build:main)" -- data/lastmod.json
+fi
 sha=$(git rev-parse HEAD)
 # The status must move with each release: mark what shipped, list what's next
 # (Rob, 2026-12-13). It lives in the studio repo now (Rob, 2026-12-14), so the

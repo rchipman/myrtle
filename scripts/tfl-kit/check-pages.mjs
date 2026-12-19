@@ -281,14 +281,18 @@ try {
     }
     await context.close();
   }
-  siteFiles = {
-    robots: await fetch(`${base}/robots.txt`).then((r) =>
-      r.ok ? r.text() : "",
-    ),
-    sitemap: await fetch(`${base}/sitemap.xml`).then((r) =>
-      r.ok ? r.text() : "",
-    ),
-  };
+  const text = (path) =>
+    fetch(`${base}${path}`).then((r) => (r.ok ? r.text() : ""));
+  let sitemap = await text("/sitemap.xml");
+  // A sitemap index (Myrtle's, one sitemap per page kind): read every sitemap
+  // it lists, on this server, as one.
+  if (sitemap.includes("<sitemapindex")) {
+    const maps = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(
+      (m) => new URL(m[1].trim()).pathname,
+    );
+    sitemap = (await Promise.all(maps.map(text))).join("\n");
+  }
+  siteFiles = { robots: await text("/robots.txt"), sitemap };
 } finally {
   await browser.close();
   stop();

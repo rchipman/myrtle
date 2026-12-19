@@ -65,10 +65,15 @@ async function get(path, method = "GET") {
 }
 
 // The sitemap's own host is the live site; crawl the same paths here.
-const sitemap = (await get("/sitemap.xml")).body;
-let pages = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(
-  (m) => new URL(m[1]).pathname,
-);
+// /sitemap.xml is an index of one sitemap per page kind (seo-sitemap-split).
+const locs = (xml) =>
+  [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+const index = (await get("/sitemap.xml")).body;
+let pages = index.includes("<sitemapindex")
+  ? (
+      await Promise.all(locs(index).map(async (p) => locs((await get(p)).body)))
+    ).flat()
+  : locs(index);
 if (!pages.length) throw new Error(`no pages in ${base}/sitemap.xml`);
 if (only) pages = pages.filter((p) => p.startsWith(only));
 if (limit) pages = pages.slice(0, limit);

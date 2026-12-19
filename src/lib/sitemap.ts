@@ -1,0 +1,211 @@
+import "server-only";
+import lastmod from "../../data/lastmod.json";
+import { bibleHref } from "@/lib/bible/bible-href";
+import { BOOKS } from "@/lib/bible/books";
+import { eraDoorIds } from "@/lib/content/era-door";
+import {
+  FOUR_GOSPELS_HREF,
+  visibleFourGospels,
+} from "@/lib/content/four-gospels";
+import { isVisible } from "@/lib/content/load";
+import { pathHref } from "@/lib/path-href";
+import { visiblePaths } from "@/lib/content/paths";
+import {
+  getContent,
+  visibleBooks,
+  visibleDives,
+  visibleIdeas,
+  visibleReference,
+} from "@/lib/content/site-content";
+import { glossaryKey } from "@/lib/glossary";
+import { SITE_URL } from "@/lib/site";
+
+/**
+ * The sitemap, one file per page kind under a sitemap index
+ * (seo-sitemap-split, 2026-12-18), so Search Console reports indexing per
+ * kind. Each page's lastmod is the last commit day of the content files it
+ * is made from (data/lastmod.json, refreshed by build:main); a page with no
+ * content file of its own (the section pages) has none rather than a made-up
+ * one. Public reading pages only: no journey (personal), status, design or
+ * test pages, no redirects (/scenes, /credits) and no back-office pages
+ * (/report, /generated-art).
+ */
+export const SITEMAP_KINDS = [
+  "pages",
+  "books",
+  "ideas",
+  "chapters",
+  "sheets",
+  "reference",
+  "dives",
+  "paths",
+] as const;
+export type SitemapKind = (typeof SITEMAP_KINDS)[number];
+export const sitemapHref = (kind: SitemapKind) => `/sitemaps/${kind}.xml`;
+
+type Entry = { path: string; files: string[] };
+
+const SECTIONS = [
+  "/",
+  "/bible",
+  "/read",
+  "/deep-dives",
+  "/glossary",
+  "/paths",
+  "/path",
+  "/atlas",
+  "/sounds",
+  "/sources",
+  "/beyond",
+  "/roadmap",
+  "/support",
+  "/how-we-built-this",
+];
+
+const ENTITY_DIR: Record<string, string> = {
+  person: "people",
+  place: "places",
+  object: "objects",
+  theme: "themes",
+};
+
+function entries(kind: SitemapKind): Entry[] {
+  switch (kind) {
+    case "pages": {
+      const out: Entry[] = SECTIONS.map((path) => ({ path, files: [] }));
+      out.push({
+        path: "/about/hard-stories",
+        files: ["content/hard-chapters.json"],
+      });
+      for (const e of eraDoorIds())
+        out.push({ path: `/eras/${e}`, files: ["content/era-doors.json"] });
+      if (visibleFourGospels())
+        out.push({
+          path: FOUR_GOSPELS_HREF,
+          files: ["content/four-gospels.json"],
+        });
+      return out;
+    }
+    case "books":
+      return visibleBooks().map((b) => ({
+        path: `/read/${b.id}`,
+        files: [`content/books/${b.id}/book.json`],
+      }));
+    case "ideas":
+      return visibleBooks().flatMap((b) =>
+        visibleIdeas(b.id).map((i) => ({
+          path: `/read/${b.id}/${i.id}`,
+          files: [`content/books/${b.id}/ideas/${i.id}.json`],
+        })),
+      );
+    case "chapters": {
+      const idOf = new Map(visibleBooks().map((b) => [b.osis, b.id]));
+      return BOOKS.flatMap((b) =>
+        Array.from({ length: b.chapters }, (_, n) => {
+          const c = n + 1;
+          const id = idOf.get(b.osis);
+          return {
+            path: bibleHref(b.osis, c),
+            files: id
+              ? [
+                  `content/books/${id}/chapters/${id}-chapter-${c}.json`,
+                  `content/books/${id}/cues/${c}.json`,
+                ]
+              : [],
+          };
+        }),
+      );
+    }
+    case "sheets":
+      return getContent()
+        .entities.filter(isVisible)
+        .map((e) => ({
+          path: `/glossary/${glossaryKey(e.kind, e.id)}`,
+          files: [`content/${ENTITY_DIR[e.kind]}/${e.id}.json`],
+        }));
+    case "reference":
+      return visibleReference().map((t) => ({
+        path: `/reference/${t.id}`,
+        files: [`content/reference/${t.id}.json`],
+      }));
+    case "dives":
+      return visibleDives().flatMap((d) => {
+        const files = [`content/deep-dives/${d.id}.json`];
+        return [
+          { path: `/deep-dives/${d.id}`, files },
+          ...(d.sittings ?? []).map((s) => ({
+            path: `/deep-dives/${d.id}/${s.id}`,
+            files,
+          })),
+        ];
+      });
+    case "paths":
+      return visiblePaths().flatMap((p) => {
+        const files = [`content/paths/${p.id}.json`];
+        return [
+          { path: pathHref(p.id), files },
+          ...[...p.sessions, ...p.sideStops].map((s) => ({
+            path: `/path/${s.id}`,
+            files,
+          })),
+        ];
+      });
+  }
+}
+
+const DATES = lastmod as Record<string, string>;
+
+/** The newest of the files' last commit days, if any is dated. */
+function newest(files: string[]): string | undefined {
+  let best: string | undefined;
+  for (const f of files) {
+    const d = DATES[f];
+    if (d && (!best || d > best)) best = d;
+  }
+  return best;
+}
+
+/** One kind's pages with their dates, each path once, in a stable order. */
+export function sitemapPages(kind: SitemapKind) {
+  const seen = new Set<string>();
+  const out: { url: string; lastmod?: string }[] = [];
+  for (const e of entries(kind)) {
+    if (seen.has(e.path)) continue;
+    seen.add(e.path);
+    out.push({ url: `${SITE_URL}${e.path}`, lastmod: newest(e.files) });
+  }
+  return out;
+}
+
+const xmlEscape = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+const XML = { "Content-Type": "application/xml; charset=utf-8" };
+
+export function sitemapXml(kind: SitemapKind): Response {
+  const urls = sitemapPages(kind)
+    .map(
+      (p) =>
+        `<url><loc>${xmlEscape(p.url)}</loc>${p.lastmod ? `<lastmod>${p.lastmod}</lastmod>` : ""}</url>`,
+    )
+    .join("\n");
+  return new Response(
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
+    { headers: XML },
+  );
+}
+
+/** The index: each kind's sitemap, dated by its newest page. */
+export function sitemapIndexXml(): Response {
+  const maps = SITEMAP_KINDS.map((kind) => {
+    const dates = sitemapPages(kind)
+      .map((p) => p.lastmod)
+      .filter(Boolean) as string[];
+    const latest = dates.sort().at(-1);
+    return `<sitemap><loc>${SITE_URL}${sitemapHref(kind)}</loc>${latest ? `<lastmod>${latest}</lastmod>` : ""}</sitemap>`;
+  }).join("\n");
+  return new Response(
+    `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${maps}\n</sitemapindex>\n`,
+    { headers: XML },
+  );
+}
