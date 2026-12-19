@@ -402,6 +402,15 @@ export default function Page() {
             </Link>
             .
           </p>
+          <p className={P}>
+            No cookies, so no cookie banner. Myrtle has no accounts and no ads;
+            your progress, notes and awards stay in your own browser, and the
+            visit counts we see come from cookie-free analytics.{" "}
+            <Link href="/privacy" className="text-ink link-underline">
+              Privacy
+            </Link>{" "}
+            has the details.
+          </p>
         </Section>
       </article>
     </SideSketch>
