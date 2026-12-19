@@ -41,21 +41,20 @@ export function FromDeck({
       <p className="flex items-center justify-between gap-3">
         <Link
           href={href}
-          className="min-w-0 truncate link-underline hover:text-ink"
+          className="min-w-0 shrink truncate link-underline hover:text-ink"
         >
           From the {bookTitle} deck · Idea {at} of {of}
         </Link>
-        {/* Always drawn, so the line holds its place while progress loads. */}
-        <span className="flex shrink-0 items-center gap-2 tabular-nums">
-          <MetaBar
-            value={mine.length}
-            max={total}
-            className="mt-0 w-12 sm:w-20"
-          />
-          <span>
-            {mine.length} of {total}
-            <span className="max-sm:sr-only"> cards collected</span>
-          </span>
+        {/* Always drawn, so the line holds its place while progress loads;
+        the bar fills the space between the deck and the count. */}
+        <MetaBar
+          value={mine.length}
+          max={total}
+          className="mt-0 min-w-8 max-w-none flex-1"
+        />
+        <span className="shrink-0 tabular-nums">
+          {mine.length} of {total}
+          <span className="max-sm:sr-only"> cards collected</span>
         </span>
       </p>
       {/* Its line is kept when empty, so nothing below shifts card to card. */}

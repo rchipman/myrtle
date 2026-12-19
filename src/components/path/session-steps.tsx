@@ -357,7 +357,7 @@ export function SessionSteps({
             <div className="shrink-0">{steps[0].lead}</div>
           )}
           {here.pin && (
-            <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-4) sm:px-7 md:px-0">
+            <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-2) sm:px-7 md:px-0">
               {here.pin}
             </div>
           )}
