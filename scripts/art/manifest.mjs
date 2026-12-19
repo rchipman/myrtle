@@ -101,7 +101,10 @@ export function check({ named, manifest, env = process.env, root = repoRoot }) {
   for (const p of dataFiles(dir, named)) {
     const f = listed.get(p);
     if (!f) errors.push(`${p}: on the data root, missing from ${MANIFEST}`);
-    else if (sha256(path.join(dir, p.slice(9))) !== f.sha256)
+    else if (
+      statSync(path.join(dir, p.slice(9))).size !== f.bytes ||
+      sha256(path.join(dir, p.slice(9))) !== f.sha256
+    )
       errors.push(`${p}: its contents differ from ${MANIFEST}`);
     listed.delete(p);
   }

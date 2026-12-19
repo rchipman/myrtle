@@ -46,12 +46,15 @@ for i, r in enumerate(lst):
     if not part:
         print(f"{name}: no image", json.dumps(r.get("error") or r)[:300], file=sys.stderr)
         continue
-    f = os.path.join(sys.argv[2], name + ".png")
-    # candidates are shared by every checkout, and some are prompt references: never overwrite
-    n = 2
-    while os.path.exists(f):
-        f = os.path.join(sys.argv[2], f"{name}-{n}.png"); n += 1
-    open(f, "wb").write(base64.b64decode(part["data"]))
+    # candidates are shared by every checkout, and some are prompt references:
+    # never overwrite; "xb" claims the name even against a fetch running beside this one
+    f, n = os.path.join(sys.argv[2], name + ".png"), 2
+    while True:
+        try:
+            with open(f, "xb") as fh: fh.write(base64.b64decode(part["data"]))
+            break
+        except FileExistsError:
+            f = os.path.join(sys.argv[2], f"{name}-{n}.png"); n += 1
     print("saved", f)
 stats = job.get("metadata", {}).get("batchStats")
 if stats: print("stats", json.dumps(stats))\nprint(state)
