@@ -100,7 +100,9 @@ export function Portrait({
         boxShadow: divine
           ? `0 0 0 ${divineRing(size)}px var(--speech)`
           : accentRing && !locked
-            ? `0 0 0 ${Math.max(1.5, size * 0.03)}px ${asset.accent}`
+            ? // a light tint of the ink, the same for everyone: a colour
+              // taken from the art put a navy ring on Miriam (Rob, 12-18)
+              `0 0 0 ${Math.max(1.5, size * 0.03)}px var(--medallion-ring)`
             : undefined,
       }}
     >
