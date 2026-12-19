@@ -81,6 +81,10 @@ export function Portrait({
   const ringWidth = !ring ? 0 : Math.max(1.5, Math.round(size * 0.035));
   // Jesus: the gold ring and the myrtle flower, always (divine-seal.tsx)
   const divine = DIVINE_IDS.has(id);
+  // A fixed size takes Next's 1x/2x srcset: `sizes` would list all 16
+  // widths, about 1.5 KB a medallion (1.2 MB on the glossary). Only a
+  // medallion that grows with the reading text needs `sizes`.
+  const sizes = readingScale ? `${Math.round(size * 1.5)}px` : undefined;
   return (
     <span
       className={cn("relative inline-block shrink-0 rounded-full", className)}
@@ -119,7 +123,7 @@ export function Portrait({
         preload={preload}
         data-locked={locked}
         className="reveal block size-full rounded-full object-cover"
-        sizes={`${readingScale ? Math.round(size * 1.5) : size}px`}
+        sizes={sizes}
       />
       {pose && (
         <Image
@@ -144,7 +148,7 @@ export function Portrait({
             height: `calc(100% - ${ringWidth * 2}px)`,
           }}
           className="absolute rounded-full object-cover opacity-0 transition-opacity duration-500 motion-reduce:transition-none data-speaking:opacity-100"
-          sizes={`${readingScale ? Math.round(size * 1.5) : size}px`}
+          sizes={sizes}
         />
       )}
       <KindIcon id={id} kind={kind ?? asset.kind} size={size} />

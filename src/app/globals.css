@@ -256,6 +256,55 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   --page: var(--medallion-canvas);
 }
 
+/* One entry on the glossary's A to Z (GlossaryBrowser's Entry). Its classes
+   live here, not in the markup: 834 entries each repeating ~1.5 KB of
+   utility names kept the page over the 2 MB a search engine reads
+   (seo-glossary-split). Same look as the utilities they replace. */
+.gloss-entry {
+  @apply relative isolate -mx-2 flex scroll-mt-48 items-start gap-(--space-3) rounded-md p-2;
+}
+.gloss-entry[data-more] {
+  @apply transition-colors hover:bg-surface-sunken;
+}
+.gloss-label {
+  @apply pr-6 type-ui-caption text-ink-muted tabular-nums;
+}
+.gloss-name {
+  @apply font-reading leading-snug text-ink;
+}
+/* the name's link stretches over the whole card */
+.gloss-name a {
+  @apply after:absolute after:inset-0 after:rounded-md focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-1 focus-visible:after:outline-focus;
+}
+.gloss-summary {
+  @apply mt-0.5 font-reading leading-snug text-ink-muted;
+}
+.gloss-read {
+  @apply mt-1.5 type-ui-caption text-ink-muted;
+}
+.gloss-read a {
+  @apply relative z-10 text-ink link-underline;
+}
+/* The arrow beside the medallion: Lucide's arrow-right drawn as a mask, so
+   it is one rule, not an SVG per entry. Fades in on hover; always shown
+   where there is no hover. */
+.gloss-arrow {
+  @apply pointer-events-none absolute top-7 right-3 size-4 bg-current text-ink-muted opacity-0 transition-[opacity,translate] duration-200;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+.gloss-entry:focus-within .gloss-arrow {
+  @apply opacity-100;
+}
+.gloss-entry:hover .gloss-arrow {
+  @apply translate-x-0.5 text-ink opacity-100;
+}
+@media (hover: none) {
+  .gloss-arrow {
+    @apply opacity-100;
+  }
+}
+
 /* A glossary entry linked to directly (/glossary#person-adam). */
 .glossary-entry:target {
   background: var(--surface-sunken);

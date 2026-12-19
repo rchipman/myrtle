@@ -205,7 +205,8 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
   return (
     <article
       id={e.key}
-      className={`glossary-entry group relative isolate -mx-2 flex scroll-mt-48 items-start gap-(--space-3) rounded-md p-2 ${e.more ? "transition-colors hover:bg-surface-sunken" : ""}`}
+      className="glossary-entry gloss-entry"
+      data-more={e.more ? "" : undefined}
     >
       <Portrait
         id={e.portrait ?? ""}
@@ -214,18 +215,15 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
         size={56}
       />
       <div className="min-w-0 flex-1">
-        <p className="pr-6 type-ui-caption text-ink-muted tabular-nums">
+        <p className="gloss-label">
           {e.label}
           {e.aliases.length > 0 && e.group !== "Measures and money" && (
             <span> · also {e.aliases.join(", ")}</span>
           )}
         </p>
-        <h3 className="font-reading text-[1.1875rem] leading-snug text-ink">
+        <h3 className="gloss-name text-[1.1875rem]">
           {e.more ? (
-            <Link
-              href={e.more}
-              className="after:absolute after:inset-0 after:rounded-md focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-offset-1 focus-visible:after:outline-focus"
-            >
+            <Link href={e.more}>
               {e.name}
               <span className="sr-only">
                 {e.more.startsWith("/reference/")
@@ -244,22 +242,15 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
         ) : (
           <span aria-hidden className="block h-4" />
         )}
-        <p className="mt-0.5 font-reading text-[0.9375rem] leading-snug text-ink-muted">
-          {e.summary}
-        </p>
+        <p className="gloss-summary text-[0.9375rem]">{e.summary}</p>
         {e.original && <OriginalName original={e.original} className="mt-1" />}
         {e.appears.length > 0 && (
-          <p className="mt-1.5 type-ui-caption text-ink-muted">
+          <p className="gloss-read">
             Read in{" "}
             {e.appears.slice(0, SHOWN).map((a, i) => (
               <span key={a.href}>
                 {i > 0 && ", "}
-                <Link
-                  href={a.href}
-                  className="relative z-10 text-ink link-underline"
-                >
-                  {a.title}
-                </Link>
+                <Link href={a.href}>{a.title}</Link>
               </span>
             ))}
             {rest > 0 && ` and ${rest} more`}
@@ -275,12 +266,7 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
           </Link>
         )}
       </div>
-      {e.more && (
-        <ArrowRight
-          aria-hidden
-          className="absolute top-7 right-3 size-4 text-ink-muted opacity-0 transition-[opacity,translate] duration-200 group-focus-within:opacity-100 group-hover:translate-x-0.5 group-hover:text-ink group-hover:opacity-100 [@media(hover:none)]:opacity-100"
-        />
-      )}
+      {e.more && <span aria-hidden className="gloss-arrow" />}
     </article>
   );
 }
