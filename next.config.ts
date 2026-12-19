@@ -72,7 +72,7 @@ const config = (phase: string): NextConfig => ({
     return [
       {
         source:
-          "/sitemap-:kind(pages|books|ideas|chapters|sheets|reference|dives|paths).xml",
+          "/sitemap-:kind(pages|books|ideas|chapters|sheets|reference|dives|paths|echoes).xml",
         destination: "/sitemaps/:kind.xml",
       },
     ];

@@ -20,6 +20,7 @@ import { SiteTranslationSwitch } from "@/components/myrtle/translation-switch";
 import { passageQuote } from "@/lib/content/quote-listen";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import {
+  ECHO_PAIR_MIN,
   echoCounts,
   pairEchoes,
   type EchoPassage,
@@ -82,6 +83,10 @@ export async function generateMetadata({
           `The verses of ${found.book.title} that readers linked to ${found.other.name}, side by side.`,
         ),
         ...canonical(`/read/${p.book}/echoes/${p.other}`),
+        // a pair of a few verses is too thin to stand as a search page
+        ...(found.rows.length < ECHO_PAIR_MIN
+          ? { robots: { index: false } }
+          : {}),
       }
     : {};
 }

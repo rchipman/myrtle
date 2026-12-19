@@ -174,6 +174,25 @@ export function pairEchoes(from: string, to: string): EchoRow[] {
  * on the echoes page's book pickers (Rob, 2026-12-13), read from the same list
  * as pairEchoes so a picked pair always has what its number says.
  */
+/**
+ * A book pair's echoes page is listed for search, and indexed, only with at
+ * least this many verses linked (r2-sitemap-echoes-sheets): 965 of the 2,381
+ * pairs; the rest hold a verse or four and stay reachable but noindex.
+ */
+export const ECHO_PAIR_MIN = 5;
+
+/** For each other book, how many verses of `from` link to it: the rows
+ * its echoes pair page shows (pairEchoes). */
+export function echoVerseCounts(from: string): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const links of Object.values(bookXrefs(from))) {
+    const to = new Set(links.map(([target]) => target.split(".")[0]));
+    to.delete(from);
+    for (const b of to) out[b] = (out[b] ?? 0) + 1;
+  }
+  return out;
+}
+
 export function echoCounts(from: string): Record<string, number> {
   const out: Record<string, number> = {};
   for (const links of Object.values(bookXrefs(from)))

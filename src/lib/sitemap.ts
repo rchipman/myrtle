@@ -1,7 +1,9 @@
 import "server-only";
 import { modifiedOn } from "@/lib/content-dates";
 import { bibleHref } from "@/lib/bible/bible-href";
-import { BOOKS } from "@/lib/bible/books";
+import { BOOKS, bookSlug } from "@/lib/bible/books";
+import { ECHO_PAIR_MIN, echoVerseCounts } from "@/lib/bible/xrefs";
+import { eventSheetHref, eventSheetIds } from "@/lib/content/event-sheet";
 import { eraDoorIds } from "@/lib/content/era-door";
 import {
   FOUR_GOSPELS_HREF,
@@ -39,6 +41,7 @@ export const SITEMAP_KINDS = [
   "reference",
   "dives",
   "paths",
+  "echoes",
 ] as const;
 export type SitemapKind = (typeof SITEMAP_KINDS)[number];
 /** Served from the root (a rewrite in next.config.ts), since a sitemap may
@@ -125,12 +128,30 @@ function entries(kind: SitemapKind): Entry[] {
       );
     }
     case "sheets":
-      return getContent()
-        .entities.filter(isVisible)
-        .map((e) => ({
-          path: `/glossary/${glossaryKey(e.kind, e.id)}`,
-          files: [`content/${ENTITY_DIR[e.kind]}/${e.id}.json`],
-        }));
+      return [
+        ...getContent()
+          .entities.filter(isVisible)
+          .map((e) => ({
+            path: `/glossary/${glossaryKey(e.kind, e.id)}`,
+            files: [`content/${ENTITY_DIR[e.kind]}/${e.id}.json`],
+          })),
+        // the world events' sheets, beside them under /glossary
+        ...[...eventSheetIds()].map((id) => ({
+          path: eventSheetHref(id),
+          files: [`content/event-sheets/${id}.json`],
+        })),
+      ];
+    case "echoes":
+      // the book pairs with enough linked verses to stand as a page; the
+      // thin ones are noindex (ECHO_PAIR_MIN)
+      return visibleBooks().flatMap((b) =>
+        Object.entries(echoVerseCounts(b.osis)).flatMap(([osis, n]) => {
+          const other = BOOKS.find((o) => o.osis === osis);
+          return other && n >= ECHO_PAIR_MIN
+            ? [{ path: `/read/${b.id}/echoes/${bookSlug(other)}`, files: [] }]
+            : [];
+        }),
+      );
     case "reference":
       return visibleReference().map((t) => ({
         path: `/reference/${t.id}`,
