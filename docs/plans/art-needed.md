@@ -525,6 +525,7 @@ there has none. Beyond ideas share that file but are not counted here.
 
 | Picture | File |
 | --- | --- |
+| Art fit fixes (r2-art-fit, 2026-12-19): Machpelah sketch for Abraham's last stop; Hagar at the spring and the split at Shechem redrawn without grid lines (Flash Batch puci40) | public/art/paths/sketch/{cave-of-machpelah,hagar-and-the-god-who-sees,a-lamp-in-jerusalem}.webp |
 | Path stop sketches (path-sketches-missing, 2026-12-18): every one of the 209 path stops now heads with a sketch. 38 new Flash Batch drafts (the five Line of David stops among them: Obed, Jesse's youngest, the split at Shechem, Joash, Zerubbabel's signet); 24 stops share a sketch already drawn for the same scene | public/art/paths/sketch/ |
 | Exodus, Leviticus, Numbers ideas (29 new, 2 reused): Poynter, Toeput, Dura-Europos, John Martin, Jordaens, Tissot, Rembrandt, Bourdon, Gérôme, Foster Bible Pictures, Hoet, Van Gogh, Oppenheim, Ketef Hinnom, William West, Wellcome, Botticelli, Bloemaert, Rubens, Pickersgill; ten also serve as chapter pictures | public/art/ideas/{exodus,leviticus,numbers}/ |
 | Numbers book slots: Holbein woodcut of Moses and Aaron counting the tribes (author; God's figure in the cloud cropped out), the Zin Valley by David Shankbone (setting), Ketef Hinnom silver scroll KH2 (manuscripts); facts: Deir Alla inscription drawing, *The first telegram* book illustration | public/art/books/numbers/, public/art/facts/{deir-alla,first-telegram}.webp |
