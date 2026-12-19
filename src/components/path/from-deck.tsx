@@ -58,15 +58,18 @@ export function FromDeck({
           </span>
         </span>
       </p>
-      {held && (
-        <p className="mt-1 text-ink">
-          You have this card
-          <span aria-hidden> · </span>
-          <a href="#reflect" className="link-underline hover:text-ink">
-            Skip to the reflection
-          </a>
-        </p>
-      )}
+      {/* Its line is kept when empty, so nothing below shifts card to card. */}
+      <p className="mt-1 min-h-[1lh] text-ink">
+        {held && (
+          <>
+            You have this card
+            <span aria-hidden> · </span>
+            <a href="#reflect" className="link-underline hover:text-ink">
+              Skip to the reflection
+            </a>
+          </>
+        )}
+      </p>
     </div>
   );
 }

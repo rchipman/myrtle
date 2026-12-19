@@ -361,7 +361,13 @@ export function SessionSteps({
               {here.pin}
             </div>
           )}
-          <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-5 pb-10 sm:px-7 md:px-0">
+          {/* A pinned step starts from the top, so no gap opens under its pin. */}
+          <div
+            className={cn(
+              "mx-auto flex w-full max-w-2xl flex-1 flex-col px-5 pb-10 sm:px-7 md:px-0",
+              here.pin ? "justify-start" : "justify-center",
+            )}
+          >
             <header className="pt-(--space-3)">
               <h1
                 className={cn(
