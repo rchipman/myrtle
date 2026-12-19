@@ -21,7 +21,6 @@ import {
   ListEnd,
   Pause,
   Play,
-  ChevronLeft,
   ChevronRight,
   Mic,
   PanelRight,
@@ -57,6 +56,10 @@ import { useSoundBed, type Bed, type BedKind } from "./sound-bed";
 import { SoundMix } from "./sound-mix";
 import * as soundCtl from "@/lib/sound/controller";
 import { MusicNote } from "./music-note";
+import {
+  PlayButton as IconButton,
+  PlayRing,
+} from "@/components/myrtle/play-ring";
 import { READ_SCENE, type ReadScene } from "./reading-scene";
 import {
   AUTOPLAY_KEY,
@@ -1104,67 +1107,18 @@ export function ReadAlong({
                       "starting:[clip-path:inset(0_calc(50%-1.4375rem)_round_999px)] *:starting:opacity-0",
                   )}
                 >
-                  {/* a verse at a time: chevrons, not the bar-and-triangle of a
-                  track skip, which reads as "to the start" or "the next
-                  chapter" (Rob, 2026-12-08) */}
-                  <IconButton label="Back a verse" onClick={() => step(-1)}>
-                    <ChevronLeft className="size-4" />
-                  </IconButton>
-                  {/* the way through the chapter, as a ring round the play
-                      button (Rob, 2026-12-08); a verse is a tap away in the
-                      text, so the slider went */}
-                  <span
-                    className="relative grid size-10 place-items-center"
-                    role="progressbar"
-                    aria-label="Where in the chapter"
-                    aria-valuemin={0}
-                    aria-valuemax={100}
-                    aria-valuenow={Math.round(done * 100)}
-                    aria-valuetext={`${clock(at)} of ${clock(audio.duration)}`}
-                    data-tip={`${clock(at)} of ${clock(audio.duration)}`}
-                  >
-                    <svg
-                      aria-hidden
-                      viewBox="0 0 40 40"
-                      className="pointer-events-none absolute inset-0 -rotate-90"
-                    >
-                      <circle
-                        cx="20"
-                        cy="20"
-                        r="18.5"
-                        fill="none"
-                        strokeWidth="2"
-                        className="stroke-rule"
-                      />
-                      <circle
-                        cx="20"
-                        cy="20"
-                        r="18.5"
-                        fill="none"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        pathLength={100}
-                        strokeDasharray={`${done * 100} 100`}
-                        className="stroke-(--speech) transition-[stroke-dasharray] duration-300 ease-linear motion-reduce:transition-none"
-                      />
-                    </svg>
-                    <IconButton
-                      label={playing ? "Pause" : "Play"}
-                      onClick={() =>
-                        playing ? player.current?.pause() : start()
-                      }
-                      strong
-                    >
-                      {playing ? (
-                        <Pause className="size-4" />
-                      ) : (
-                        <Play className="size-4" />
-                      )}
-                    </IconButton>
-                  </span>
-                  <IconButton label="Next verse" onClick={() => step(1)}>
-                    <ChevronRight className="size-4" />
-                  </IconButton>
+                  <PlayRing
+                    playing={playing}
+                    done={done}
+                    onPlay={start}
+                    onPause={() => player.current?.pause()}
+                    onPrev={() => step(-1)}
+                    onNext={() => step(1)}
+                    prevLabel="Back a verse"
+                    nextLabel="Next verse"
+                    where="Where in the chapter"
+                    time={`${clock(at)} of ${clock(audio.duration)}`}
+                  />
                   {failed && (
                     <span className="px-2 type-ui-caption text-ink-muted">
                       The reading did not load.
@@ -1548,35 +1502,6 @@ function MoreRow({
       >
         <span className="size-3 rounded-full bg-page" />
       </span>
-    </button>
-  );
-}
-
-function IconButton({
-  label,
-  onClick,
-  strong,
-  children,
-}: {
-  label: string;
-  onClick: () => void;
-  strong?: boolean;
-  children: ReactNode;
-}) {
-  return (
-    <button
-      type="button"
-      aria-label={label}
-      data-tip={label}
-      onClick={onClick}
-      className={cn(
-        "grid size-9 place-items-center rounded-full focus-visible:outline-2 focus-visible:outline-focus",
-        strong
-          ? "bg-ink text-page hover:bg-ink/85"
-          : "text-ink-muted hover:bg-ink/5 hover:text-ink",
-      )}
-    >
-      {children}
     </button>
   );
 }

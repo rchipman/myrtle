@@ -225,6 +225,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/passage-reader.tsx`: `PassageReader`. Read the full passage, inline, as a `QuoteBlock` (Listen, translation, gold words, notes, numbers, headings).
 - `myrtle/picture-lightbox.tsx`: `PictureLightbox`. A picture expanded to the whole screen.
 - `myrtle/place-map.tsx`: `PlaceMap`. A small map of a place in its era.
+- `myrtle/play-ring.tsx`: `PlayRing`, `PlayButton`. A player's play button in the ring of how far it has gone, between back and on chevrons: Read's docked controls, and a Path stop's narration.
 - `myrtle/portrait.tsx`: `Portrait`, `PortraitPlaceholder`. A ringed portrait, medallion or bust; the hatched slot.
 - `myrtle/progress-bar.tsx`: `ProgressBar`. The one bar.
 - `myrtle/prose-text.tsx`: `ProseText`. An idea paragraph with its key phrase and dialogue set.
