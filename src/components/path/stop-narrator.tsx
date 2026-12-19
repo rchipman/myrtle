@@ -116,10 +116,14 @@ export function StopNarrator({
 
   // the controller: now playing, and the road as its queue
   const player = useRef<soundCtl.Player>(null);
+  // a control elsewhere plays this render's start, not the first one's
+  const startNow = useRef(() => {});
+  const ours = (now: NonNullable<soundCtl.SoundState["now"]>) =>
+    now.source === "path" && now.label === label;
   player.current ??= {
     source: "path",
     label,
-    play: () => start(),
+    play: () => startNow.current(),
     pause: () => setPlaying(false),
   };
   useEffect(() => {
@@ -196,14 +200,15 @@ export function StopNarrator({
 
   const mix = soundCtl.useSound();
   const voiceLevel = soundCtl.level("voice", mix);
-  const ours = (now: NonNullable<typeof mix.now>) =>
-    now.source === "path" && now.label === label;
   // and when something else starts (a quote's Listen), the stop pauses
   const elsewhere = !!mix.now && !ours(mix.now);
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- following the controller, an outside store
     if (elsewhere) setPlaying(false);
   }, [elsewhere]);
+  useEffect(() => {
+    startNow.current = start;
+  });
 
   function nextStep() {
     const id = stepIds[index];
