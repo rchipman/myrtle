@@ -279,7 +279,7 @@
           "prompt": "What does Exodus leave out when it tells of Moses killing the Egyptian?",
           "choices": [
             "Where the body was hidden",
-            "Who saw it happen",
+            "What Pharaoh tried to do when he heard",
             "Why Moses fled",
             "Any verdict on whether the killing was right"
           ],
@@ -328,7 +328,7 @@
           "kind": "fact",
           "after": 2,
           "title": "Who hardened Pharaoh's heart?",
-          "text": "Exodus says it both ways. After several of the early plagues Pharaoh hardens his own heart, as in Exodus 8:15 and 8:32. From the sixth plague on, the text says the LORD hardened it, as in 9:12, which God had foretold in 4:21. Jewish and Christian interpreters have long argued over how a king can be judged for a choice God had a hand in.",
+          "text": "Exodus says it both ways. After several of the early plagues Pharaoh hardens his own heart, as in Exodus 8:15 and 8:32. From the sixth plague on, the text mostly says the LORD hardened it, as in 9:12, which God had foretold in 4:21, though after the hail Pharaoh hardens his own heart once more (9:34). Jewish and Christian interpreters have long argued over how a king can be judged for a choice God had a hand in.",
           "sources": ["bsb", "wikipedia-plagues-of-egypt"]
         },
         {
@@ -587,7 +587,7 @@
           "kind": "fact",
           "after": 4,
           "title": "What did Moses do wrong?",
-          "text": "Numbers 20:12 names a failure of trust and no more. Rashi, in 11th-century France, said Moses was told to speak to the rock and did not. Maimonides, in the 12th century, said the fault was his anger at the people. Others point to the word we, as if Moses and Aaron were the ones giving water. Psalm 106:33 says only that rash words came from his lips.",
+          "text": "Numbers 20:12 names only a failure of trust. Rashi, in 11th-century France, said Moses was told to speak to the rock and did not. Maimonides, in the 12th century, blamed his anger. Others point to the word we, as if Moses and Aaron were the ones giving water. Psalm 106:33 says only that rash words came from his lips. In Deuteronomy, Moses tells the people that God was angry with him because of them (1:37, 3:26).",
           "sources": [
             "rashi-numbers-20-12",
             "maimonides-eight-chapters-4",
@@ -710,8 +710,14 @@
           "kind": "fact",
           "after": 2,
           "title": "The city called Rameses",
-          "text": "Ramesses II ruled Egypt from about 1279 to 1213 BC. He built a new capital, Pi-Ramesses, in the eastern Delta. Exodus 1:11 says the Israelites built Rameses and Pithom. The Egyptian forms of Rameses, Pithom and Yam Suph turn up together only in texts from the age of the Ramesses kings. The name Pi-Ramesse fell out of use by about 1085 BC.",
-          "sources": ["wikipedia-pi-ramesses", "bas-exodus-fact-or-fiction"]
+          "text": "Ramesses II ruled Egypt from about 1279 to 1213 BC and built a new capital, Pi-Ramesses, in the eastern Delta. Exodus 1:11 says the Israelites built Rameses and Pithom. Kenneth Kitchen and James Hoffmeier argue these names fit the age of the Ramesses kings. Others reply that they fit a later age too: Pithom, at Tell el-Maskhuta, was built up about 600 BC.",
+          "sources": [
+            "wikipedia-pi-ramesses",
+            "bas-exodus-fact-or-fiction",
+            "kitchen-reliability-old-testament-2003",
+            "hoffmeier-israel-in-egypt-1997",
+            "wikipedia-pithom"
+          ]
         },
         {
           "kind": "figure",
@@ -826,11 +832,11 @@
       "title": "When, and whether",
       "body": [
         "The Bible gives two anchors, and they point to different centuries. First Kings says Solomon began the temple in the 480th year after Israel left Egypt. Solomon's fourth year is usually put at about 966 BC, which sets the exodus at about 1446 BC. Exodus, though, names the store city Rameses, and the kings called Ramesses belong to the 13th century BC and later.",
-        "Readers who take the 480 years as a plain count hold the early date. By the usual Egyptian chronology it falls in the reign of Thutmose III, the great conqueror of the 18th dynasty. On this view the name Rameses in Exodus is a later name for an older site. The main difficulty lies in Canaan. Excavations there have not found a wave of destruction about 1400 BC to match the book of Joshua.",
-        "The late date puts the exodus under Ramesses II in the 13th century BC. It rests on the city names, on the Ramesside setting of the place names in Exodus, and on the hundreds of small villages that appear in the hills of Canaan about 1200 BC. Some read the 480 years as a round figure, twelve generations of forty years. This date has a limit, and the limit is a stone.",
+        "Readers who take the 480 years as a plain count hold the early date. By the usual Egyptian chronology it falls under Thutmose III; some who hold it name his son Amenhotep II. On this view Rameses in Exodus is a later name for an older site. The main difficulty lies in Canaan: no wave of destruction about 1400 BC matches Joshua. Defenders answer that Joshua burns only three cities, Jericho, Ai and Hazor, and some date a fall of Jericho to about 1400 BC.",
+        "The late date puts the exodus under Ramesses II in the 13th century BC. It rests on the city names, on the Ramesside setting of the place names in Exodus, and on the hundreds of small villages that appear in the hills of Canaan about 1200 BC. Some read the 480 years as a round figure, twelve generations of forty years. This date has a firm limit: a stone from Egypt.",
         "In 1896 Flinders Petrie found a granite slab at Thebes set up by Merneptah, the son of Ramesses II. Most of it celebrates a victory over Libya in the king's fifth year, about 1208 BC. The closing lines turn to Canaan and name Ashkelon, Gezer, Yanoam and Israel. The hieroglyphs mark the first three as towns and Israel as a people. By then a group called Israel was in Canaan and known to Egypt. It is the earliest mention of Israel outside the Bible.",
         "A third position doubts that an exodus on the Bible's scale took place. Israel Finkelstein and Neil Asher Silberman argue that Israel arose mostly from within Canaan and that the story took its present shape in the 7th century BC. Others, such as Avraham Faust, think a small group did leave Egypt and that its memory became the story of the whole people. The prophets Amos and Hosea already refer to the exodus in the 8th century BC, so the tradition is older than its final written form.",
-        "The dating debate is tied to another: who wrote the Torah? Deuteronomy says Moses wrote down this law, and Jews and Christians long held that he wrote all five books. In the 12th century Abraham ibn Ezra hinted that a few lines came later, and in the 17th Baruch Spinoza said so outright. Most university scholars now see several sources joined over centuries and finished in the Persian period. Orthodox Jews and many conservative Christians hold that the Torah comes from Moses."
+        "The dating debate is tied to another: who wrote the Torah? Deuteronomy says Moses wrote down this law, and Jews and Christians long held that he wrote all five books. In the 12th century Abraham ibn Ezra hinted that a few lines came later, and in the 17th Baruch Spinoza argued that Moses did not write the books at all. Most university scholars now see several sources joined over centuries and finished in the Persian period. Orthodox Jews and many conservative Christians hold that the Torah comes from Moses."
       ],
       "quotes": [
         {
@@ -1047,7 +1053,7 @@
           "kind": "fact",
           "after": 4,
           "title": "Between Egypt and Arabia",
-          "text": "The oldest description outside the Bible comes from Josephus in the 1st century AD. He wrote that Moses went up a mountain that lay between Egypt and Arabia and was called Sinai, and that it was the highest in the region. Modern lists of candidates run to a dozen or more peaks in Egypt, Israel, Jordan and Saudi Arabia.",
+          "text": "An early description outside the Bible comes from Josephus in the 1st century AD. He wrote that Moses went up a mountain that lay between Egypt and Arabia and was called Sinai, and that it was the highest in the region. Modern lists of candidates run to a dozen or more peaks in Egypt, Israel, Jordan and Saudi Arabia.",
           "sources": [
             "wikipedia-mount-sinai-bible",
             "wikisource-whiston-antiquities-4"
@@ -1121,7 +1127,7 @@
             "Sea of the south"
           ],
           "answer": 2,
-          "explanation": "Yam Suph is sea of reeds. The Greek translation gave Red Sea, which is why the place of the crossing is still argued over.",
+          "explanation": "Yam Suph is sea of reeds. The Greek translation gave Red Sea. Whether Exodus means a reedy marsh or a gulf of the Red Sea is still argued.",
           "ref": "Exod 13:18"
         },
         {
@@ -1290,13 +1296,13 @@
         "luke/beginning-with-moses"
       ],
       "body": [
-        "Moses is named about 80 times in the New Testament, more than any other figure of the Hebrew Bible. Jesus speaks of him as a Jew who keeps the Torah. He says he has not come to abolish the Law or the Prophets but to fulfill them. Asked for the greatest commandment, he gives two lines of Moses: love God with all your heart, from Deuteronomy, and love your neighbor as yourself, from Leviticus. He tells his critics that Moses wrote about him.",
+        "Moses is named about 80 times in the New Testament, more than any other figure of the Hebrew Bible. Jesus, a Jew who kept the Torah, speaks of Moses with respect. He says he has not come to abolish the Law or the Prophets but to fulfill them. Asked for the greatest commandment, he gives two lines of Moses: love God with all your heart, from Deuteronomy, and love your neighbor as yourself, from Leviticus. He tells his critics that Moses wrote about him.",
         "Many scholars hear Moses in Matthew's story of Jesus. A king kills baby boys and one child escapes. The child comes up out of Egypt, passes through water, spends forty days in the wilderness and then teaches from a mountain. The first Christians read Jesus as the prophet like Moses promised in Deuteronomy 18. Peter quotes that verse in the temple courts, and Stephen quotes it at his trial.",
         "At the Transfiguration the two meet. On a mountain the face of Jesus shines like the sun, and Moses and Elijah appear and talk with him. Luke says they spoke of his departure, and the Greek word is exodos. A voice from the cloud says: listen to him.",
         "Origen, in the 3rd century, is the earliest writer known to say that the two visitors stand for the Law and the Prophets. Catholic and many Orthodox churches keep the feast on August 6. Orthodox churches on the old calendar keep the same day, which falls on August 19 by ours.",
         "Hebrews 3 sets the two side by side. Moses was faithful as a servant in all God's house, a phrase taken from Numbers 12. Christ is faithful as a son over the house. The comparison honors Moses, since it would mean little if the servant were not great. Paul uses the veil of Exodus 34 in a similar way: the glory on Moses' face was real, and Paul says a greater glory has come.",
-        "Christians have not agreed on what the law of Moses now asks of them. The council in Acts 15 did not require circumcision of Gentile believers. Catholic, Orthodox and Protestant catechisms all teach the Ten Commandments.",
-        "Luther drew a sharp line between law and gospel, and stressed how the law shows sin. Calvin put the most weight on the law as a guide for believers. The contrast of law and grace has at times been turned against Jews. In 1965 the Catholic Church, in Nostra Aetate, rejected the idea that the Jews are rejected by God."
+        "Christians have not agreed on what the law of Moses now asks of them. The council in Acts 15 did not require Gentile believers to be circumcised. Many teachers, from Thomas Aquinas to the Reformers, divided the law into moral, ceremonial and civil parts and held that the moral law still binds. Catholic, Orthodox and Protestant catechisms all teach the Ten Commandments.",
+        "Luther drew a sharp line between law and gospel, and stressed how the law shows sin. Calvin put the most weight on the law as a guide for believers. The contrast of law and grace has at times been turned against Jews. In 1965 the Catholic Church, in Nostra Aetate, taught that Jews should not be presented as rejected or accursed by God."
       ],
       "quotes": [
         {
@@ -1431,10 +1437,10 @@
       "body": [
         "The Qur'an names Musa about 136 times, more than any other person. It does not tell his life in one place. Episodes return across many surahs, each time for a purpose of its own, with the longest accounts in surahs 7, 20, 26 and 28. Muslims call him Kalim Allah, the one who spoke with God, from the Qur'an's words that God spoke directly to Moses. He is a prophet and a messenger, and he brings the Tawrat, the Torah, which the Qur'an calls guidance and light.",
         "In the Qur'an God inspires the mother of Musa to cast him on the river and promises to bring him back to her. Pharaoh's wife takes him in. As a young man he strikes a man and kills him, calls it the work of Satan, asks forgiveness and is forgiven. At the fire in the holy valley of Tuwa he is told to remove his sandals and to establish prayer. He asks God to ease his task and to loose the knot from his tongue.",
-        "Some details differ from Exodus. Pharaoh's magicians come to believe and hold to their faith under threat of death. Pharaoh himself declares belief as he drowns, and it comes too late; his body is kept as a sign for those after him. Harun, Aaron, does not make the calf. He tells his angry brother that the people judged him weak and nearly killed him, and the Qur'an lays the calf on a man it calls the Samiri.",
-        "Musa is also shown as one who has more to learn. He asks to see God and is told to watch the mountain; when God's glory appears, the mountain crumbles and Musa falls senseless, then repents.",
+        "The Qur'an tells some scenes its own way. Pharaoh's magicians come to believe and hold to their faith under threat of death. Pharaoh himself declares belief as he drowns, and it comes too late; his body is kept as a sign for those after him. Harun, Aaron, does not make the calf. He tells his angry brother that the people judged him weak and nearly killed him, and the Qur'an lays the calf on a man it calls the Samiri.",
+        "Musa is also shown as one who has more to learn. He asks to see God and is told to look at the mountain. When God's glory appears, the mountain crumbles and Musa falls senseless, then turns to God in repentance. Exodus 33 has its own version: Moses asks to see God's glory and is shown only his back.",
         "In surah 18 he follows a servant of God to learn from him. The Qur'an does not name him, and tradition calls him al-Khidr. Musa cannot keep quiet at three acts he does not understand, and at the parting the servant explains each. His people refuse to enter the holy land and tell him to go and fight with his Lord, and the land is closed to them for forty years.",
-        "Muslims read the life of Musa beside that of Muhammad: a prophet opposed by the powerful, leading a people out and bringing them a law. The Qur'an says the coming Prophet is described in the Torah and the Gospel.",
+        "Muslims read the life of Musa beside that of Muhammad: a prophet opposed by the powerful, leading a people out and bringing them a law. The Qur'an says the coming Prophet is described in the Torah and the Gospel. Many Muslim writers find him in Deuteronomy 18, the promise of a prophet like Moses from among Israel's brothers, reading those brothers as the children of Ishmael. Christians read the same verse of Jesus.",
         "Muslim teaching honors the Tawrat as revelation. Many Muslims hold that the Torah and Gospel in Jewish and Christian hands no longer match what God sent, an idea called tahrif. Some, such as Ibn Hazm in the 11th century, said the wording itself was changed. Others said the text was kept but misread. Jews and Christians do not accept the claim. On this the three faiths remain apart."
       ],
       "quotes": [
@@ -1592,9 +1598,9 @@
       "title": "The law after Moses",
       "ideas": ["exodus/book-of-the-covenant", "exodus/ten-words"],
       "body": [
-        "The Ten Commandments are the best-known words tied to Moses. The Bible gives them twice, in Exodus 20 and in Deuteronomy 5, and the two differ in small ways. Exodus roots the Sabbath in creation. Deuteronomy roots it in slavery: you were a slave in Egypt, so your servants must rest as you do. Jews, Catholics and Lutherans, and other Protestants and the Orthodox also divide the ten differently, so the same number can mean a different command.",
-        "Israel's laws were not the first in the region. The laws of Hammurabi of Babylon are older by centuries, and the Book of the Covenant in Exodus 21 to 23 shares cases with them, such as the ox that gores and the rule of an eye for an eye. Scholars also note differences. Hammurabi's penalties change with the rank of the victim. The Torah asks for one standard for the native and the foreigner, and it ties its laws to a memory.",
-        "Modern readers also meet laws in the Torah that trouble them. Slavery is limited but not ended. Death is the penalty for many offenses, and Deuteronomy commands wars of destruction in Canaan. Neither Jews nor Christians read these laws bare. Jewish practice reads them through the oral Torah, where the rabbis took an eye for an eye to mean payment in money. Christians read them through the teaching of Jesus.",
+        "The Ten Commandments are the best-known words tied to Moses. The Bible gives them twice, in Exodus 20 and in Deuteronomy 5, and the two differ in small ways. Exodus roots the Sabbath in creation. Deuteronomy roots it in slavery: you were a slave in Egypt, so your servants must rest as you do. Traditions also number the ten in three main ways: Jewish, Catholic and Lutheran, and Orthodox and Reformed. So the second commandment is not the same command for everyone.",
+        "Israel's laws were not the first in the region. The laws of Hammurabi of Babylon are older by centuries, and the Book of the Covenant in Exodus 21 to 23 shares cases with them, such as the ox that gores and the rule of an eye for an eye. Scholars also note differences. Hammurabi's penalties change with the rank of the victim. The Torah mostly asks for one standard for the native and the foreigner, and it ties its laws to a memory.",
+        "Modern readers also meet laws in the Torah that trouble them. Slavery is limited but not ended. Death is the penalty for many offenses, and Deuteronomy commands wars of destruction in Canaan. Neither Jews nor Christians read these laws on their own. The rabbis took an eye for an eye to mean payment in money, and hedged the death penalty so tightly that a court which executed once in seven years was called destructive. Christians read them through the teaching of Jesus.",
         "The reach of these laws is wide. The Sabbath is the best-known source of a weekly day of rest, now common far beyond Judaism and Christianity, though scholars still debate its own earliest roots. The line from Leviticus about proclaiming liberty through the land is cast on the Liberty Bell in Philadelphia. Synagogues and many churches still read or recite the Ten Commandments. In Jewish life the law of Moses is practiced daily, in food, prayer, rest and business, as the terms of a living covenant."
       ],
       "quotes": [
@@ -1619,7 +1625,7 @@
           "kind": "fact",
           "after": 2,
           "title": "An eye for an eye, in Babylon and in Israel",
-          "text": "The stone that carries Hammurabi's laws was carved about 1750 BC and stands in the Louvre. Its law 196 says that a man who puts out the eye of another free man loses his own eye. The next laws set a money fine if the victim is a commoner, and half the slave's value if he is a slave. Exodus 21:23 to 25 states the rule with no ranks named, and Leviticus 24:22 asks one standard for the foreigner and the native.",
+          "text": "Hammurabi's laws were carved about 1750 BC on a stone now in the Louvre. Law 196 says a man who puts out the eye of another free man loses his own eye. For a commoner the next laws set a fine; for a slave, half his value. Exodus 21:23 to 25 names no ranks, and Leviticus 24:22 sets one law for foreigner and native. Exodus does treat slaves apart: a slave whose owner puts out an eye goes free (21:26).",
           "sources": [
             "avalon-code-of-hammurabi",
             "wikipedia-code-of-hammurabi",
@@ -1666,6 +1672,11 @@
           "text": "Rabbinic law understands an eye for an eye as monetary compensation.",
           "certainty": "tradition",
           "sources": ["wikipedia-oral-torah", "wikipedia-covenant-code"]
+        },
+        {
+          "text": "The Mishnah calls a Sanhedrin that executes once in seven years destructive.",
+          "certainty": "tradition",
+          "sources": ["sefaria-mishnah-makkot-1-10"]
         }
       ],
       "questions": [
@@ -1718,8 +1729,8 @@
       "body": [
         "The exodus has given later peoples a way to tell their own story. In 1776 a committee of the American Congress was asked to design a national seal. Benjamin Franklin proposed Moses standing on the shore with his hand stretched over the sea as Pharaoh drowned. Thomas Jefferson suggested the children of Israel led by the cloud and the pillar of fire. Congress set the design aside, but the colonists had already cast the British king as Pharaoh.",
         "Enslaved African Americans read the same book from the other side. For them America was Egypt. The spiritual Go Down Moses was first written down in 1862 as a song of freed slaves at Fort Monroe in Virginia. Harriet Tubman, who escaped slavery and went back about thirteen times to lead some seventy people north, was called Moses. She told her biographer that she used the song as a signal on the road.",
-        "In 1879 and 1880 thousands of Black Southerners left for Kansas, one estimate says near 26,000. They were called Exodusters, from the Exodus. On April 3, 1968, in Memphis, Martin Luther King Jr. ended a speech with the view from Nebo. He said he had been to the mountaintop and seen the promised land, and that he might not get there with his people. He was shot the next day.",
-        "In Latin America in the 1970s, Catholic theologians such as Gustavo Gutiérrez read Exodus as proof that God takes the side of the poor. Critics inside the churches reply that the story is about worship as well as freedom: let my people go, so that they may serve me."
+        "In 1879 and 1880 thousands of Black Southerners, about 26,000 by one estimate, left for Kansas. They were called Exodusters, from the Exodus. On April 3, 1968, in Memphis, Martin Luther King Jr. ended a speech with the view from Nebo. He said he had been to the mountaintop and seen the promised land, and that he might not get there with his people. He was shot the next day.",
+        "Jews have taken up the story too. From the 1960s to the 1980s, campaigners for Soviet Jews refused the right to leave marched under the words Let my people go. In Latin America in the 1970s, Catholic theologians such as Gustavo Gutiérrez read Exodus as a sign that God takes the side of the poor. Critics inside the churches reply that the story is about worship as well as freedom: let my people go, so that they may serve me."
       ],
       "quotes": [
         {
@@ -1788,6 +1799,11 @@
             "wikipedia-liberation-theology",
             "firestone-gutierrez-exodus"
           ]
+        },
+        {
+          "text": "Let my people go was the main slogan of the movement for Soviet Jews' right to emigrate.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-soviet-jewry-movement"]
         }
       ],
       "questions": [
@@ -1837,7 +1853,7 @@
       "lens": "impact",
       "title": "Moses in art",
       "body": [
-        "The oldest surviving cycle of Moses pictures was painted by Jews. At Dura-Europos, a frontier town on the Euphrates, a synagogue finished about the year 244 had its walls covered with scenes from the Bible. Moses appears seven times on the west wall alone, at the bush, at the sea and with the scroll of the law. The paintings show that some ancient Jews did picture their story on the walls of a house of prayer.",
+        "The oldest surviving cycle of Moses pictures was painted by Jews. At Dura-Europos, a frontier town on the Euphrates, a synagogue finished about the year 244 had its walls covered with scenes from the Bible. Moses appears seven times on the west wall alone, at the bush, at the sea and with the scroll of the law. Many had assumed that ancient Jews avoided such images. The paintings show that some pictured their story on the walls of a house of prayer.",
         "The best-known Moses is Michelangelo's. Pope Julius II ordered a tomb in 1505, and the seated marble figure, 235 centimeters high, was carved about 1513 to 1515. It is in the church of San Pietro in Vincoli in Rome. The figure has two horns. Jerome's Latin Bible says the face of Moses was horned when he came down from Sinai. The Hebrew verb is related to the word for horn and is now usually taken to mean that his face sent out rays.",
         "Later ages made Moses over for their own uses. Rembrandt painted him lifting the tablets, and Victorian painters filled the Nile scenes with Egyptian detail. Arnold Schoenberg left an opera on Moses and Aaron unfinished. In 1956 the film The Ten Commandments drew huge crowds and shaped how many people picture the parting of the sea. Persian and other Islamic books show Musa as well, though many Muslims avoid images of the prophets."
       ],
@@ -1866,7 +1882,7 @@
                 "brief": "Photo of the Moses figure on Claus Sluter's Well of Moses at the Chartreuse de Champmol, Dijon: a heavy bearded prophet with small horns, holding a scroll."
               },
               "year": "1395 to 1405",
-              "caption": "Claus Sluter, Well of Moses, Dijon. Made about 1395 to 1403. Six prophets stand around the base of a crucifixion group, now mostly lost. The monument is known today as the Well of Moses."
+              "caption": "Claus Sluter, Well of Moses, Dijon. Moses is one of six prophets carved around the base of a crucifixion group, now mostly lost, and he gives the monument its name."
             },
             {
               "art": {
@@ -1958,7 +1974,7 @@
       "body": [
         "Each spring Jewish families sit down to the Seder and tell the story again. They drink four cups of wine, eat flat bread and bitter herbs, and lean back like free people. The youngest child asks why this night is different. The answer follows the command in Exodus to tell your child what the LORD did for me when I came out of Egypt. The Mishnah says that in every generation each person should see himself as one who came out.",
         "The Seder ends with the words next year in Jerusalem, first found in a Haggadah of about 1300. The small Samaritan community still offers lambs on Mount Gerizim at Passover. Christians place the Last Supper at Passover, and Paul calls Christ our Passover lamb. In Greek, Latin and most Romance languages, the word for Easter comes from Pesach, by way of Aramaic. English Easter is a different word.",
-        "The three faiths that honor Moses do not say the same thing about what he gave. For Jews it is a Torah that still binds. For Christians it is a law and a witness fulfilled in Christ. For Muslims it is a scripture that the Qur'an confirms and corrects. These differences are real. All three read of a man who argued with God for a people who wanted to stone him, and who died in sight of a land he did not enter."
+        "The three faiths that honor Moses do not say the same thing about what he gave. For Jews it is a Torah that still binds. For Christians it is a law and a witness fulfilled in Christ. For Muslims it is a scripture that the Qur'an confirms and guards. These differences are real. All three honor a prophet God spoke with, who stood before a tyrant and pleaded with God for a people that kept turning on him."
       ],
       "quotes": [
         {
@@ -2121,7 +2137,7 @@
           "choices": [
             "They do not differ",
             "Only Judaism holds that he gave a law",
-            "Jews hold a Torah still binding, Christians a law fulfilled in Christ, Muslims a scripture the Qur'an confirms and corrects",
+            "Jews hold a Torah still binding, Christians a law fulfilled in Christ, Muslims a scripture the Qur'an confirms and guards",
             "Only Islam counts him a prophet"
           ],
           "answer": 2,
