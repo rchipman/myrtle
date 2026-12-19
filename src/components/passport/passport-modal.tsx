@@ -340,6 +340,26 @@ export function LiftBook({
     return () => window.removeEventListener("keydown", onKey);
   });
 
+  // the screen changes height under an open book (Safari's bars come back
+  // after a scroll, a phone turns): fit it again so its top is never cut off
+  useEffect(() => {
+    if (phase !== "up") return;
+    const refit = () => {
+      const k = fit();
+      setScale(k);
+      setAt({ t: `translate(0px, 0px) rotate(0deg) scale(${k})`, ease: true });
+    };
+    const vv = window.visualViewport;
+    window.addEventListener("resize", refit);
+    vv?.addEventListener("resize", refit);
+    return () => {
+      window.removeEventListener("resize", refit);
+      vv?.removeEventListener("resize", refit);
+    };
+    // fit reads refs and the window only
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
+
   const lifted = phase === "up" && at.ease;
 
   return (
