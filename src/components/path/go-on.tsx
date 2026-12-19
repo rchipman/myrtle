@@ -2,6 +2,7 @@
 
 import { ArrowRight } from "lucide-react";
 import { useRouter } from "@/components/myrtle/nav-skeleton";
+import { useRouter as useNextRouter } from "next/navigation";
 import { useEffect, useRef, type MouseEvent } from "react";
 import { buttonClass } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";
@@ -25,9 +26,14 @@ const DOWN_MS = 420;
  */
 export function GoOnButton({ go }: { go: GoOn }) {
   const router = useRouter();
+  const nextRouter = useNextRouter();
   const sliding = useRef<Animation | null>(null);
   // Leaving (or the router keeping this stop aside): the deck comes back up.
   const timer = useRef(0);
+  // The board is fetched while the reader reflects, so it is there the
+  // moment the deck is down, never a loading page between
+  // (path-step-transition-settle); a phone has no hover to ask earlier.
+  useEffect(() => router.prefetch(go.boardHref), [router, go.boardHref]);
   useEffect(
     () => () => {
       sliding.current?.cancel();
@@ -60,7 +66,10 @@ export function GoOnButton({ go }: { go: GoOn }) {
     );
     timer.current = window.setTimeout(() => {
       timer.current = 0;
-      router.push(go.boardHref);
+      // Next's own push: with the deck down the stop's backdrop holds
+      // until the board is ready, never a skeleton between
+      // (path-step-transition-settle)
+      nextRouter.push(go.boardHref);
     }, DOWN_MS);
   };
   return (

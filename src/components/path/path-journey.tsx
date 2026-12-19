@@ -29,6 +29,8 @@ import { ArtSwap } from "@/components/myrtle/art-swap";
 import {
   useCallback,
   useEffect,
+  useId,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -54,7 +56,10 @@ import type {
   PathStop,
   SideStopCard,
 } from "@/lib/content/path-stops";
-import { useRouter } from "@/components/myrtle/nav-skeleton";
+// Next's own router, not nav-skeleton's: on the move to the next stop the
+// board stays, settled on it, until that stop's page is ready, never a
+// loading skeleton between (path-step-transition-settle).
+import { useRouter } from "next/navigation";
 import {
   useJourney,
   useProgress,
@@ -97,6 +102,21 @@ const KIND_LABEL: Record<CloudKind, string> = {
 const TRAVEL_MS = 1100;
 
 /** A trip of `steps` stops: how long it takes and how far the view pulls back. */
+/** The ease in on the stop just finished, as the board shows on a move. */
+const SETTLE_MS = 800;
+
+/** The stretch of dotted line a move draws in: from one stop to the next. */
+type Drawing = { from: number; to: number; on: boolean };
+function drawingFor(
+  stops: { id: string }[],
+  m: Travel,
+  on: boolean,
+): Drawing | null {
+  const from = stops.findIndex((s) => s.id === m.from);
+  const to = stops.findIndex((s) => s.id === m.to);
+  return from >= 0 && to > from ? { from, to, on } : null;
+}
+
 function trip(steps: number) {
   const extra = Math.min(4, Math.max(0, steps - 1));
   return {
@@ -117,13 +137,20 @@ function useReducedMotion() {
   return reduced;
 }
 
-/** The stage's size, measured; a sensible desktop guess before it is. */
+/**
+ * The stage's size, measured before the first paint, so the road, the
+ * medallion and the camera are drawn where they belong at once and never
+ * slide from a guess (path-step-transition-settle). The guess is only for
+ * the server's HTML.
+ */
 function useSize() {
   const ref = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({ w: 960, h: 560 });
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
+    const r = el.getBoundingClientRect();
+    setSize({ w: r.width, h: r.height });
     const ro = new ResizeObserver(([e]) =>
       setSize({ w: e.contentRect.width, h: e.contentRect.height }),
     );
@@ -178,6 +205,8 @@ export function PathJourney({
   const walked = usePathProgress();
   const reduced = useReducedMotion();
   const router = useRouter();
+  // for the road's mask; useId's punctuation would need escaping in url(#…)
+  const pathId = `road${useId().replace(/[^\w-]/g, "")}`;
   const j = useJourney(journey);
   // Arriving from a stop's Reflect button: this board carries the reader to
   // the next stop (path-step-transition). Read once, on the first render.
@@ -218,7 +247,17 @@ export function PathJourney({
     return at >= 0 ? at : null;
   });
   const sel = chosen ?? current;
-  const [fanned, setFanned] = useState<number | null>(null);
+  // Arriving on a move, the stop just finished is already drawn as the
+  // medallion, its cloud out: nothing grows or shifts once the board shows
+  // (path-step-transition-settle).
+  const [fanned, setFanned] = useState<number | null>(() =>
+    move ? chosen : null,
+  );
+  // The dotted line on a move: it stops at the stop just finished, then
+  // draws in to the next one as the camera travels.
+  const [drawing, setDrawing] = useState<Drawing | null>(() =>
+    move ? drawingFor(stops, move, false) : null,
+  );
   const [travelMs, setTravelMs] = useState(TRAVEL_MS);
   const timer = useRef<number | undefined>(undefined);
   const zoom = useRef<HTMLDivElement>(null);
@@ -262,9 +301,12 @@ export function PathJourney({
       reduced ? 0 : ms - 120,
     );
   };
-  // The move: bars close in, the marker travels to the next stop and its
-  // scene, then the next stop's deck slides up. A tap or key skips ahead.
-  useEffect(() => {
+  // The move (path-step-transition-settle): the board shows letterboxed and
+  // settled on the stop just finished, the camera eases in on it, then
+  // travels to the next stop while the dotted line draws in between, and
+  // the next stop's deck slides up. A tap or key skips ahead. Before the
+  // first paint, so the board never shows a frame of anything else.
+  useLayoutEffect(() => {
     // (kept until finished: a development double-run must not lose it)
     const m = takeTravel() ?? pending.current;
     if (!m) return;
@@ -281,7 +323,19 @@ export function PathJourney({
 
     setMove(m);
     setChosen(from);
-    const t1 = window.setTimeout(() => go(to, from), 900);
+    setFanned(from);
+    setDrawing(drawingFor(stops, m, false));
+    // the next stop's page is fetched while the board travels
+    router.prefetch(`/path/${m.to}`);
+    // settle: a slight ease in on the stop, already drawn
+    zoom.current?.animate([{ scale: 0.94 }, { scale: 1 }], {
+      duration: SETTLE_MS,
+      easing: "cubic-bezier(.2,.8,.3,1)",
+    });
+    const t1 = window.setTimeout(() => {
+      go(to, from);
+      setDrawing(drawingFor(stops, m, true));
+    }, 900);
     const t2 = window.setTimeout(
       finish,
       900 + trip(Math.abs(to - from)).ms + 900,
@@ -299,6 +353,7 @@ export function PathJourney({
       window.removeEventListener("pointerdown", skip);
       window.removeEventListener("keydown", skip);
       setMove(null);
+      setDrawing(null);
     };
     // runs when the board is shown; the request is read once
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -352,13 +407,20 @@ export function PathJourney({
     };
     // The road begins at the first stop and ends at the last: no road runs on
     // past either end.
+    // On a move the walked line stops at the stop just finished; the stretch
+    // to the next stop is drawn in on its own as the camera travels.
+    const walkedTo = drawing ? Math.min(lastOpen, drawing.from) : lastOpen;
     return {
       all: run(0, Math.max(0, stops.length - 1)),
-      walked: run(0, lastOpen),
+      walked: run(0, walkedTo),
+      drawn: drawing ? run(drawing.from, drawing.to) : null,
+      // the dots for it run from the first stop, so they fall in step with
+      // the walked line's
+      drawnDots: drawing ? run(0, drawing.to) : null,
     };
     // x depends on S only
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [S, cy, A, stops.length, lastOpen]);
+  }, [S, cy, A, stops.length, lastOpen, drawing?.from, drawing?.to]);
 
   const stop = stops[sel];
   const state = states[sel];
@@ -369,9 +431,13 @@ export function PathJourney({
   const panStep = Math.round(Math.min(56, Math.max(24, width * 0.04)));
   const pan = panStep * Math.max(0, stops.length - 1);
   const drift = -panStep * sel;
-  const travel = reduced
-    ? "none"
-    : `transform ${travelMs}ms cubic-bezier(.65,0,.35,1)`;
+  // Settling on the stop just finished, before the travel: the board holds
+  // still, and a late resize (a phone's page settling) moves it at once.
+  const still = !!drawing && !drawing.on;
+  const travel =
+    reduced || still
+      ? "none"
+      : `transform ${travelMs}ms cubic-bezier(.65,0,.35,1)`;
 
   const onKey = (e: KeyboardEvent) => {
     // Keys meant for something open over the map (the passport turning its
@@ -409,9 +475,10 @@ export function PathJourney({
         style={{
           width: `calc(100% + 140px + ${pan}px)`,
           translate: `calc(${drift}px + var(--px, 0) * -14px) calc(var(--py, 0) * -10px)`,
-          transition: reduced
-            ? "none"
-            : `translate ${travelMs + 400}ms cubic-bezier(.33,1,.68,1)`,
+          transition:
+            reduced || still
+              ? "none"
+              : `translate ${travelMs + 400}ms cubic-bezier(.33,1,.68,1)`,
         }}
       >
         <div ref={chartZoom} className="size-full">
@@ -420,7 +487,7 @@ export function PathJourney({
       </div>
 
       <div ref={stageRef} className="relative min-h-0 flex-1">
-        <StopScene stops={stops} sel={sel} settleMs={travelMs} />
+        <StopScene stops={stops} sel={sel} settleMs={travelMs} still={still} />
         {/* The road and every stop on it, panned so the chosen stop is centred,
             inside the camera's zoom (about the medallion's spot). */}
         <div
@@ -456,6 +523,38 @@ export function PathJourney({
                 strokeWidth={2}
                 strokeDasharray="2 9"
               />
+              {road.drawn && drawing && (
+                <>
+                  {/* The dots stay still; a solid stroke under a mask
+                      uncovers them from this stop to the next. */}
+                  <mask
+                    id={`${pathId}-draw`}
+                    maskUnits="userSpaceOnUse"
+                    style={{ maskType: "alpha" }}
+                  >
+                    <path
+                      d={road.drawn}
+                      stroke="currentColor"
+                      strokeWidth={8}
+                      pathLength={1}
+                      strokeDasharray="1 1"
+                      style={{
+                        strokeDashoffset: drawing.on ? 0 : 1,
+                        transition: drawing.on
+                          ? `stroke-dashoffset ${travelMs}ms cubic-bezier(.65,0,.35,1)`
+                          : "none",
+                      }}
+                    />
+                  </mask>
+                  <path
+                    d={road.drawnDots ?? road.drawn}
+                    stroke="var(--ink-muted)"
+                    strokeWidth={2}
+                    strokeDasharray="2 9"
+                    mask={`url(#${pathId}-draw)`}
+                  />
+                </>
+              )}
               {stops.map(
                 (s, i) =>
                   s.side && (
@@ -514,6 +613,7 @@ export function PathJourney({
               top={stop.side?.length ? SIDE_STRIP : 0}
               narrow={narrow}
               reduced={reduced}
+              still={still}
             />
           ))}
         </ul>
@@ -623,44 +723,24 @@ export function PathJourney({
           )
         }
       />
-      {move && <Letterbox reduced={reduced} line={journeyLine(j)} />}
+      {move && <Letterbox line={journeyLine(j)} />}
     </section>
   );
 }
 
-/** Bars over the top and foot of the board while the move runs; the journey line rides in the foot. */
-function Letterbox({
-  reduced,
-  line,
-}: {
-  reduced: boolean;
-  line: string | null;
-}) {
-  const [shown, setShown] = useState(false);
-  useEffect(() => {
-    const t = window.setTimeout(() => setShown(true), 30);
-    return () => window.clearTimeout(t);
-  }, []);
-  const bar = cn(
-    "pointer-events-none absolute inset-x-0 z-30 h-[11%] bg-ink",
-    reduced
-      ? "transition-opacity duration-300"
-      : "transition-transform duration-[600ms] ease-out",
-  );
-  const hide = (side: "top" | "bottom") =>
-    reduced
-      ? { opacity: shown ? 1 : 0 }
-      : {
-          transform: shown
-            ? "none"
-            : `translateY(${side === "top" ? "-100%" : "100%"})`,
-        };
+/**
+ * Bars over the top and foot of the board while the move runs; the journey
+ * line rides in the foot. They are in place from the board's first frame,
+ * never closing in over a board already shown (path-step-transition-settle:
+ * Rob saw it letterbox a second time).
+ */
+function Letterbox({ line }: { line: string | null }) {
+  const bar = "pointer-events-none absolute inset-x-0 z-30 h-[11%] bg-ink";
   return (
     <>
-      <div aria-hidden className={cn(bar, "top-0")} style={hide("top")} />
+      <div aria-hidden className={cn(bar, "top-0")} />
       <div
         className={cn(bar, "bottom-0 flex items-center justify-center px-4")}
-        style={hide("bottom")}
       >
         {line && (
           <p className="type-ui-caption text-on-ink/80" role="status">
@@ -754,6 +834,10 @@ function StopToken({
                 alt=""
                 fill
                 sizes={`${size}px`}
+                // the stop in the middle is there as the board shows, not
+                // painted in after (path-step-transition-settle)
+                loading={selected ? "eager" : undefined}
+                fetchPriority={selected ? "high" : undefined}
                 style={
                   pic.focus && {
                     objectPosition: `${pic.focus[0] * 100}% ${pic.focus[1] * 100}%`,
@@ -844,6 +928,7 @@ function CloudToken({
   top,
   narrow,
   reduced,
+  still = false,
 }: {
   item: CloudItem;
   index: number;
@@ -856,6 +941,9 @@ function CloudToken({
   top: number;
   narrow: boolean;
   reduced: boolean;
+  /** Arriving on a move: already in place; a late resize of the board
+   * moves it at once, never sliding (path-step-transition-settle). */
+  still?: boolean;
 }) {
   const size = (narrow ? [0, 34, 42, 52] : [0, 44, 56, 70])[item.weight];
   const [dx, dy] = placement(
@@ -883,9 +971,11 @@ function CloudToken({
         transform: shown
           ? `translate(${dx}px, ${dy}px) scale(1)`
           : "translate(0, 0) scale(0.3)",
-        transition: reduced
-          ? "opacity 150ms"
-          : `transform 600ms cubic-bezier(.2,.8,.25,1.1) ${shown ? 250 + index * 45 : 0}ms, opacity 300ms ${shown ? 250 + index * 45 : 0}ms`,
+        transition: still
+          ? "none"
+          : reduced
+            ? "opacity 150ms"
+            : `transform 600ms cubic-bezier(.2,.8,.25,1.1) ${shown ? 250 + index * 45 : 0}ms, opacity 300ms ${shown ? 250 + index * 45 : 0}ms`,
       }}
     >
       <span
@@ -913,6 +1003,8 @@ function CloudToken({
                 alt=""
                 width={size}
                 height={size}
+                // fanning out from the medallion: loaded with it
+                loading="eager"
                 className="size-full object-cover"
               />
             ) : (
@@ -1009,11 +1101,15 @@ function StopScene({
   stops,
   sel,
   settleMs,
+  still = false,
 }: {
   stops: PathStop[];
   sel: number;
   /** How long the road takes to bring the stop to the centre. */
   settleMs: number;
+  /** Arriving on a move: this stop's scene is already there, not rising or
+   * fading in (path-step-transition-settle). */
+  still?: boolean;
 }) {
   const look = useSceneLook();
   const now = stops[sel]?.scene;
@@ -1040,6 +1136,7 @@ function StopScene({
               key={k}
               className={`atlas-scene-${k}`}
               data-on={now?.weather === k || undefined}
+              style={still ? { transition: "none" } : undefined}
             />
           ))}
         </div>
@@ -1059,6 +1156,8 @@ function StopScene({
               loading="eager"
               onLoad={() => setReady((r) => (r.has(k) ? r : new Set(r).add(k)))}
               data-on={(k === now?.band && ready.has(k)) || undefined}
+              // (a picture still loading fades in where it sits)
+              data-still={(still && k === now?.band) || undefined}
             />
           ))}
         </div>

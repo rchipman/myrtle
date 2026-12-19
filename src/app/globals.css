@@ -2694,6 +2694,17 @@ html[data-ai-art="off"] .read-scene {
   transition: translate 1.1s cubic-bezier(0.2, 0.8, 0.3, 1)
     calc(var(--settle, 900ms) * 0.8);
 }
+/* Arriving on a move to the next stop, the stop just finished keeps its
+   scene in place: no rise, and a picture still loading fades in where it
+   sits (path-step-transition-settle). */
+.read-scene.path-scene img[data-still] {
+  translate: 0 0;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.read-scene.path-scene img[data-still][data-on] {
+  opacity: 1;
+}
 @media (prefers-reduced-motion: reduce) {
   .path-scene img {
     transition: none;
