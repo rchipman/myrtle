@@ -1,11 +1,10 @@
 "use client";
 /**
  * The Read shelf: all 66 books as spines in Bible order, grouped by genre,
- * on one shelf that scrolls sideways. A book Myrtle has written is a link:
- * taking it slides the spine up off the shelf, then the book opens full
- * screen in focus mode (/read/[book]/open), where the reader picks the key
- * ideas or the Bible text. Books without key ideas yet stand quieter on the
- * shelf and open straight into the Bible text, so the whole Bible is here.
+ * on one shelf that scrolls sideways. Every book is a link: taking it slides
+ * the spine up off the shelf, then the book opens full screen in focus mode
+ * (/read/[book]/open), where the reader picks the key ideas or the Bible text.
+ * All 66 books have both (Rob, 2026-12-18, shelf-caveat-line).
  *
  * Coming back from a book (/read#mark) brings its spine into view.
  * Pointing at a spine (or tabbing to it) shows a card of quick facts: its
@@ -50,14 +49,9 @@ const PLAIN: Record<string, [number, number]> = {
 };
 /** About how long a title runs at the spine's type size, in rem per letter. */
 const REM_PER_CHAR = 0.4;
-export function spineSketch(
-  osis: string,
-  name: string,
-  height: number,
-  written: boolean,
-) {
+export function spineSketch(osis: string, name: string, height: number) {
   const i = BOOKS.findIndex((x) => x.osis === osis);
-  const art = spineArt(osis, written);
+  const art = spineArt(osis, true);
   const [from, to] = PLAIN[art];
   return {
     sketch: `${art}${i % 2 ? "-flip" : ""}`,
@@ -193,39 +187,16 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
               >
                 <ul className="flex items-end gap-0.5 border-b-[6px] border-rule-strong px-1">
                   {g.books.map((b) => {
-                    const art = spineSketch(
-                      b.osis,
-                      b.name,
-                      b.size.height,
-                      !!b.id,
-                    );
+                    const art = spineSketch(b.osis, b.name, b.size.height);
                     const style = {
                       height: `${b.size.height}rem`,
                       width: `${b.size.width}rem`,
                       ...art.style,
                     };
-                    const id = b.id;
-                    if (!id)
-                      return (
-                        <li key={b.osis}>
-                          <Link
-                            href={bibleHref(b.osis, 1)}
-                            style={style}
-                            {...tipProps(b)}
-                            data-sketch={art.sketch}
-                            data-plate={art.plate || undefined}
-                            className="spine spine-unwritten"
-                          >
-                            <span className="spine-title">
-                              <span>{b.name}</span>
-                            </span>
-                            <span className="sr-only">
-                              : no key ideas yet, read the Bible text
-                            </span>
-                          </Link>
-                        </li>
-                      );
-                    const href = `/read/${id}`;
+                    // Only a build with drafts hidden leaves a book without
+                    // an id; it opens on its first chapter.
+                    const id = b.id ?? b.slug;
+                    const href = b.id ? `/read/${b.id}` : bibleHref(b.osis, 1);
                     return (
                       <li key={b.osis}>
                         <Link
@@ -297,10 +268,6 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
           onLeave={hideTip}
         />
       )}
-      <p className="mt-(--space-5) type-ui-body text-ink-muted">
-        The darker books have key ideas as well as the Bible text. The lighter
-        ones open straight into the text.
-      </p>
     </div>
   );
 }
@@ -416,11 +383,6 @@ function SpineFacts({
         <p className="mt-1">
           <span className="text-ink-muted">Themes: </span>
           {b.themes.join(", ")}
-        </p>
-      )}
-      {!b.id && (
-        <p className="mt-1.5 text-ink-muted">
-          No key ideas yet. Opens straight into the Bible text.
         </p>
       )}
       <div className="mt-2.5 space-y-1.5 border-t border-rule pt-2.5">

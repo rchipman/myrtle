@@ -808,19 +808,6 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   text-overflow: ellipsis;
   min-height: 0;
 }
-.spine-unwritten {
-  background: var(--surface-sunken);
-  border: 1px solid var(--rule-strong);
-  border-bottom: 0;
-  color: var(--ink-muted);
-  transition:
-    color 150ms,
-    border-color 150ms;
-}
-.spine-unwritten:hover {
-  color: var(--ink);
-  border-color: var(--ink);
-}
 .spine-written {
   --spine-bg: var(--ink);
   background: var(--spine-bg);
