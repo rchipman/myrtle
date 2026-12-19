@@ -98,9 +98,17 @@ export function monthName(month: string): string {
   });
 }
 
-/** How much of the month's costs tips covered, as a whole percent. */
+/** Tips paid the whole month, to the cent. */
+export function covered(m: LedgerMonth): boolean {
+  return m.cameInCents >= monthCost(m);
+}
+
+/**
+ * How much of the month's costs tips covered, as a whole percent, rounded
+ * down so a month a cent short never reads as 100.
+ */
 export function coveredPercent(m: LedgerMonth): number {
   const cost = monthCost(m);
   if (cost === 0) return 100;
-  return Math.round((m.cameInCents / cost) * 100);
+  return Math.floor((m.cameInCents / cost) * 100);
 }

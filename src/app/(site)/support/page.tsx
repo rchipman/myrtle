@@ -28,6 +28,7 @@ import { FEEDBACK_EMAIL } from "@/lib/feedback";
 import {
   LEDGER,
   SAMPLE_LEDGER,
+  covered,
   coveredPercent,
   dollars,
   latestMonth,
@@ -153,14 +154,16 @@ function Costs({ month, sample }: { month: LedgerMonth; sample: boolean }) {
               </dd>
             </div>
           </dl>
-          <ProgressBar
-            value={month.cameInCents}
-            max={cost}
-            label="Tips against this month's costs"
-            valueText={`${dollars(month.cameInCents)} of ${dollars(cost)}`}
-          />
+          {cost > 0 && (
+            <ProgressBar
+              value={Math.min(month.cameInCents, cost)}
+              max={cost}
+              label="Tips against this month's costs"
+              valueText={`${dollars(month.cameInCents)} of ${dollars(cost)}`}
+            />
+          )}
           <p className="font-ui text-sm text-ink-muted">
-            {pct >= 100
+            {covered(month)
               ? "Tips covered this month's costs."
               : `Tips covered about ${pct}% of this month's costs.`}{" "}
             Whatever comes in beyond the costs pays for building what is on the{" "}

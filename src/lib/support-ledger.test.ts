@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   LEDGER,
   SAMPLE_LEDGER,
+  covered,
   coveredPercent,
   dollars,
   latestMonth,
@@ -48,9 +49,16 @@ describe("totals", () => {
   });
 
   it("says how much tips covered", () => {
-    expect(coveredPercent(month("2026-12", [3656], 2400))).toBe(66);
+    expect(coveredPercent(month("2026-12", [3656], 2400))).toBe(65);
     expect(coveredPercent(month("2026-12", [1000], 2500))).toBe(250);
     expect(coveredPercent(month("2026-12", [], 0))).toBe(100);
+  });
+
+  it("never calls a month a cent short covered", () => {
+    const short = month("2026-12", [3656], 3655);
+    expect(covered(short)).toBe(false);
+    expect(coveredPercent(short)).toBe(99);
+    expect(covered(month("2026-12", [3656], 3656))).toBe(true);
   });
 
   it("names the month", () => {
