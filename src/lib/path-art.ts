@@ -31,7 +31,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
   bethel: {
     src: "/art/paths/bethel-path.webp",
     alt: "Jacob lies asleep on the bare ground under a broken tree, his head on his hand, as a shaft of golden light breaks through the clouds above him.",
-    title: "Jusepe de Ribera, Jacob's Dream, 1639. Museo del Prado, Madrid",
+    title: "Jusepe de Ribera, Jacob's Dream, 1639",
     credit: "Museo del Prado, Madrid. Public domain, via Wikimedia Commons",
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:El_sue%C3%B1o_de_Jacob,_by_Jos%C3%A9_de_Ribera,_from_Prado_in_Google_Earth.jpg",
@@ -42,8 +42,8 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
     src: "/art/paths/the-stone-rolled-away.webp",
     alt: "At dawn Peter and John run side by side toward the tomb, John in white with hands clasped and the grey-bearded Peter in dark robes.",
     title:
-      "Eugène Burnand, The Disciples Peter and John Running to the Tomb on the Morning of the Resurrection, 1898. Musée d'Orsay, Paris",
-    credit: "Public domain",
+      "Eugène Burnand, The Disciples Peter and John Running to the Tomb on the Morning of the Resurrection, 1898",
+    credit: "Musée d'Orsay, Paris. Public domain",
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Disciples_running_by_EB.jpg",
     focus: [0.45, 0.35],
@@ -55,7 +55,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
     src: "/art/paths/joseph-path.webp",
     alt: "Joseph, in a red robe and a feathered turban, embraces his young brother Benjamin while the older brothers kneel and stare around them.",
     title: "Gerbrand van den Eeckhout, Joseph and His Brothers, 1657",
-    credit: "Public domain, via Wikimedia Commons (Google Art Project)",
+    credit: "Skokloster Castle, Sweden. Public domain",
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Josef_and_his_brothers_-_Google_Art_Project.jpg",
     focus: [0.5, 0.3],

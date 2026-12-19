@@ -2,6 +2,7 @@ import Image from "next/image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import Link from "@/components/myrtle/link";
 import { ImageIcon } from "lucide-react";
+import { PictureCredit } from "@/components/myrtle/outside-picture";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { PathCardPassport } from "@/components/path/path-card-passport";
 import { PathChoiceProgress } from "@/components/path/path-choice-progress";
@@ -73,8 +74,10 @@ export function PathChoiceCard({
               )}
             </ArtSwap>
           </div>
-          <figcaption className="mt-(--space-1) type-ui-caption text-ink-muted">
-            <ArtSwap img={plain}>{(pic) => pic.title}</ArtSwap>
+          {/* Raised over the title's stretched link, so the source link
+              takes its own click; no lightbox, since the card is a link. */}
+          <figcaption className="relative z-2 mt-(--space-1) type-ui-caption text-ink-muted">
+            <PictureCredit img={plain} />
           </figcaption>
         </figure>
       )}
