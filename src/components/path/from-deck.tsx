@@ -39,11 +39,16 @@ export function FromDeck({
     <div className="font-ui type-ui-label-s text-ink-muted">
       {/* The deck and the reader's progress toward it on one line. */}
       <p className="flex items-center justify-between gap-3">
+        {/* On a narrow screen only the deck's name gives way, never the idea's number. */}
         <Link
           href={href}
-          className="min-w-0 shrink truncate link-underline hover:text-ink"
+          className="flex min-w-0 link-underline hover:text-ink"
         >
-          From the {bookTitle} deck · Idea {at} of {of}
+          <span className="-mb-1 truncate pb-1">From the {bookTitle} deck</span>
+          <span className="shrink-0 whitespace-pre">
+            {" "}
+            · Idea {at} of {of}
+          </span>
         </Link>
         {/* Always drawn, so the line holds its place while progress loads;
         the bar fills the space between the deck and the count. */}
