@@ -74,6 +74,18 @@ describe("the mix", () => {
     expect(level("music")).toBe(0.5);
     expect(localStorage.getItem(MUTE_KEY)).toBeNull();
   });
+
+  it("follows levels changed in another tab", () => {
+    let heard: ((e: { key: string | null }) => void) | undefined;
+    vi.stubGlobal("addEventListener", (_: string, fn: typeof heard) => {
+      heard = fn;
+    });
+    getSound();
+    localStorage.setItem(MIX_KEY, JSON.stringify({ sound: 0 }));
+    localStorage.setItem(MUTE_KEY, "on");
+    heard?.({ key: MIX_KEY });
+    expect(getSound()).toMatchObject({ muted: true, mix: { sound: 0 } });
+  });
 });
 
 describe("now playing", () => {

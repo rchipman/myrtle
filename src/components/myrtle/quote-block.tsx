@@ -3,8 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Headphones, Pause } from "lucide-react";
 import { useSoundBed, type Bed } from "@/components/bible/sound-bed";
-import type { Mix } from "@/components/bible/sound-mix";
-import { getSound } from "@/lib/sound/controller";
+import * as soundCtl from "@/lib/sound/controller";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { hasDivine, type SpeechSegment } from "@/lib/speech";
@@ -297,34 +296,42 @@ export function ListenButton({
 }) {
   const el = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState(false);
-  const [mix, setMix] = useState<Mix | null>(null);
+  // the shared levels, followed while it plays (a mute or a slider moved elsewhere)
+  const sounds = soundCtl.useSound();
   const layer = (kind: "music" | "sound") => ({
     kind,
     beds: listen.beds,
     verse: listen.verse,
     playing,
-    level: mix?.[kind] ?? 0,
+    level: sounds.mix[kind],
   });
   const music = useSoundBed(layer("music"));
   const sound = useSoundBed(layer("sound"));
 
+  // the narrator turned all the way down would leave nothing to hear
+  const voice = sounds.muted ? 0 : sounds.mix.voice > 0 ? sounds.mix.voice : 1;
+  useEffect(() => {
+    if (el.current) el.current.volume = voice;
+  }, [voice]);
+
+  // what plays is the controller's, so the widget can pause a quote
+  const ctl = useRef<soundCtl.Player | null>(null);
   function stop() {
     el.current?.pause();
     setPlaying(false);
     if (stopCurrent === stop) stopCurrent = null;
+    if (ctl.current) soundCtl.release(ctl.current);
+    ctl.current = null;
   }
 
   function play() {
     stopCurrent?.();
-    const m = getSound().mix;
-    setMix(m);
     // an iPhone opens audio only inside the tap
     music.prime();
     sound.prime();
     const a = (el.current ??= new Audio());
     a.preload = "auto";
-    // the narrator turned all the way down would leave nothing to hear
-    a.volume = getSound().muted ? 0 : m.voice > 0 ? m.voice : 1;
+    a.volume = voice;
     const from = listen.start / 1000;
     const to = listen.end / 1000;
     a.ontimeupdate = () => {
@@ -342,12 +349,20 @@ export function ListenButton({
     } else go();
     stopCurrent = stop;
     setPlaying(true);
+    ctl.current = {
+      source: "quote",
+      label,
+      play: () => play(),
+      pause: () => stop(),
+    };
+    soundCtl.claim(ctl.current);
   }
 
   // leaving the page stops it
   useEffect(
     () => () => {
       el.current?.pause();
+      if (ctl.current) soundCtl.release(ctl.current);
     },
     [],
   );

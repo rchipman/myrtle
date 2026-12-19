@@ -11,7 +11,11 @@ import { useRef } from "react";
 import { Waves } from "lucide-react";
 import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
-import { DEFAULT_MIX as DEFAULT, type Mix } from "@/lib/sound/controller";
+import {
+  DEFAULT_MIX as DEFAULT,
+  useOwnControls,
+  type Mix,
+} from "@/lib/sound/controller";
 import { setAiArt, useAiArt } from "@/lib/prefs";
 import { saveLook, useSceneLook, type SceneLook } from "@/lib/scene-look";
 import { PANEL_FLOATING } from "@/lib/ui";
@@ -70,6 +74,9 @@ export function SoundMix({
 }) {
   // where each layer was before it was turned off
   const was = useRef<Mix>({ ...DEFAULT });
+  // a mixer on screen is a view of the controller: the corner widget defers
+  const button = useRef<HTMLButtonElement>(null);
+  useOwnControls(button);
   useEdgeAware([id], { side: "above", align: end ? "end" : "center" });
   const on = playing && ((music && mix.music > 0) || (sound && mix.sound > 0));
   const shown = useSceneLook();
@@ -82,6 +89,7 @@ export function SoundMix({
   return (
     <>
       <button
+        ref={button}
         type="button"
         popoverTarget={id}
         aria-haspopup="dialog"

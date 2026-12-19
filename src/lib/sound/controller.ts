@@ -95,7 +95,15 @@ function readKept(): Pick<SoundState, "mix" | "muted"> {
 /** The controller's state now (the defaults on the server). */
 export function getSound(): SoundState {
   if (typeof window === "undefined") return SERVER;
-  state ??= { ...SERVER, ...readKept() };
+  if (!state) {
+    state = { ...SERVER, ...readKept() };
+    // levels changed in another tab reach this one too
+    if (typeof window.addEventListener === "function")
+      window.addEventListener("storage", (e) => {
+        if (e.key === null || [MIX_KEY, BED_KEY, MUTE_KEY].includes(e.key))
+          update(readKept());
+      });
+  }
   return state;
 }
 
@@ -263,6 +271,8 @@ export function showControls() {
 export function useOwnControls(
   ref?: RefObject<Element | null>,
   on: boolean = true,
+  /** Anything that swaps the element under the ref (the reader docking). */
+  moved?: unknown,
 ) {
   useEffect(() => {
     if (!on) return;
@@ -282,7 +292,7 @@ export function useOwnControls(
       io.disconnect();
       hide?.();
     };
-  }, [ref, on]);
+  }, [ref, on, moved]);
 }
 
 /** For tests: forget everything. */

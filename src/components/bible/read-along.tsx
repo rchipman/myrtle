@@ -513,7 +513,7 @@ export function ReadAlong({
   // it moves when the panel opens beside it
   const bar = useRef<HTMLDivElement>(null);
   // the player's own controls are on screen: the corner widget steps aside
-  soundCtl.useOwnControls(bar, open);
+  soundCtl.useOwnControls(bar, open, docked);
   useEffect(() => {
     const box = bar.current;
     const text = document
