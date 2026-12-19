@@ -207,8 +207,9 @@ with feedback asked for, since Rob can't review everything.
   the footer and How we built this carry it). Waiting on Rob: that the Ko-fi
   page exists at that address, whether the note is signed with his name
   (Myrtle's brand keeps it to a byline), and whether the one gentle mention
-  after finishing a book stays. The monthly cost beside what came in and the
-  sponsor section come later, once there is something to show.
+  after finishing a book stays. Built 2026-12-19: the monthly cost beside
+  what came in (src/lib/support-ledger.ts, empty and hidden until Rob's first
+  month's figures) and the sponsor section.
 
 ## Needs Rob
 

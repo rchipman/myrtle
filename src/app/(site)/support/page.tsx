@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
 import type { LucideIcon } from "lucide-react";
 import {
+  AtSign,
   AudioLines,
+  EyeOff,
   Flag,
   Footprints,
   Globe,
+  KeyRound,
+  Quote,
   Share2,
+  UserCheck,
   Users,
 } from "lucide-react";
 import { canonical } from "@/lib/seo";
@@ -14,10 +19,23 @@ import { SideSketch } from "@/components/myrtle/side-sketch";
 import { KofiButton } from "@/components/myrtle/kofi-button";
 import { GrowingSprig } from "@/components/myrtle/growing-sprig";
 import { SectionHeading } from "@/components/myrtle/section-heading";
-import { PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
+import { KICKER, PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { MAIN_PATH } from "@/lib/path-href";
 import { visiblePath } from "@/lib/content/paths";
+import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { FEEDBACK_EMAIL } from "@/lib/feedback";
+import {
+  LEDGER,
+  SAMPLE_LEDGER,
+  coveredPercent,
+  dollars,
+  latestMonth,
+  monthCost,
+  monthName,
+  type CostKind,
+  type LedgerMonth,
+} from "@/lib/support-ledger";
 import { LEGAL_LINK } from "../legal-page";
 
 export const metadata: Metadata = {
@@ -85,19 +103,174 @@ function Ring({ icon: Icon }: { icon: LucideIcon }) {
   );
 }
 
+const COST_ICON: Record<CostKind, LucideIcon> = {
+  hosting: Globe,
+  ai: AudioLines,
+  address: AtSign,
+  accounts: KeyRound,
+};
+
+/**
+ * The latest month's costs beside what came in: two figures, an ink bar
+ * (gold is never money) and one ledger row per cost, in the page's own
+ * ring rows split by hairlines. `sample` marks the dev server's made-up
+ * figures so nobody takes them for Rob's.
+ */
+function Costs({ month, sample }: { month: LedgerMonth; sample: boolean }) {
+  const cost = monthCost(month);
+  const pct = coveredPercent(month);
+  return (
+    <section aria-labelledby="costs" className="space-y-5">
+      <SectionHeading id="costs" title="What Myrtle costs" />
+      <div className="max-w-2xl space-y-5">
+        <p className="font-ui text-sm text-ink-muted">
+          {monthName(month.month)}
+          {month.partial ? " so far" : ""}, updated by hand at the end of each
+          month.
+          {sample && (
+            <strong className="font-medium text-ink">
+              {" "}
+              Sample figures on the dev server only, not real ones.
+            </strong>
+          )}
+        </p>
+        <div className="space-y-3">
+          <dl className="grid grid-cols-2 gap-(--space-5)">
+            <div>
+              <dt className="font-ui text-sm text-ink-muted">
+                Costs this month
+              </dt>
+              <dd className="font-reading text-4xl font-medium text-ink tabular-nums">
+                {dollars(cost)}
+              </dd>
+            </div>
+            <div>
+              <dt className="font-ui text-sm text-ink-muted">
+                Came in from tips
+              </dt>
+              <dd className="font-reading text-4xl font-medium text-ink tabular-nums">
+                {dollars(month.cameInCents)}
+              </dd>
+            </div>
+          </dl>
+          <ProgressBar
+            value={month.cameInCents}
+            max={cost}
+            label="Tips against this month's costs"
+            valueText={`${dollars(month.cameInCents)} of ${dollars(cost)}`}
+          />
+          <p className="font-ui text-sm text-ink-muted">
+            {pct >= 100
+              ? "Tips covered this month's costs."
+              : `Tips covered about ${pct}% of this month's costs.`}{" "}
+            Whatever comes in beyond the costs pays for building what is on the{" "}
+            <Link href="/roadmap" className={LEGAL_LINK}>
+              Roadmap
+            </Link>
+            .
+          </p>
+        </div>
+        <ul>
+          {month.costs.map((c) => (
+            <li
+              key={c.kind}
+              className="flex items-center gap-4 border-t border-rule py-(--space-3) last:border-b"
+            >
+              <Ring icon={COST_ICON[c.kind]} />
+              <div className="min-w-0 flex-1">
+                <h3 className={PANEL_HEADING}>{c.title}</h3>
+                <p className="font-ui text-sm text-ink-muted">{c.note}</p>
+              </div>
+              <span
+                className={cn(
+                  "font-ui whitespace-nowrap tabular-nums",
+                  c.cents === 0 ? "text-ink-muted" : "text-ink",
+                )}
+              >
+                {dollars(c.cents)}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+const SPONSOR_TERMS: Array<{ icon: LucideIcon; body: string }> = [
+  { icon: UserCheck, body: "One sponsor at a time, chosen by hand." },
+  { icon: Quote, body: "One plain credit line, and nothing else on the page." },
+  {
+    icon: EyeOff,
+    body: "No tracking, no ads, and no say over what Myrtle says.",
+  },
+];
+
+const SPONSOR_MAILTO = `mailto:${FEEDBACK_EMAIL}?subject=${encodeURIComponent(
+  "Sponsoring Myrtle",
+)}`;
+
+/**
+ * Want to sponsor Myrtle? (Rob, 2026-12-10; DECISIONS): one sponsor at a
+ * time, a plain credit line, no tracking, no say over content, no ad
+ * network. The ask is a text link to the support address, so the Ko-fi
+ * button stays the page's one filled button.
+ */
+function Sponsor() {
+  return (
+    <section aria-labelledby="sponsor" className="space-y-6">
+      <SectionHeading id="sponsor" title="Want to sponsor Myrtle?" />
+      <div className="grid items-start gap-(--space-6) lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)]">
+        <div className="space-y-5">
+          <p className="max-w-prose font-ui text-ink-muted">
+            A Bible society, publisher or church can cover a year of what Myrtle
+            costs. Myrtle takes one sponsor at a time, and there is none yet.
+          </p>
+          <ul className="space-y-4">
+            {SPONSOR_TERMS.map((t) => (
+              <li key={t.body} className="flex items-center gap-4">
+                <Ring icon={t.icon} />
+                <p className="font-ui text-ink-muted">{t.body}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className={cn(PANEL_INSET, "space-y-3 p-(--space-5)")}>
+          <p className={KICKER}>How the credit reads</p>
+          <p className="font-reading text-xl text-ink italic">
+            Narration this year supported by your society&rsquo;s name.
+          </p>
+          <p className="font-ui text-sm text-ink-muted">
+            Set once, at the foot of the pages it pays for, with no logo and no
+            link that tracks.
+          </p>
+          <p className="font-ui">
+            <a href={SPONSOR_MAILTO} className={LEGAL_LINK}>
+              Ask about sponsoring
+            </a>{" "}
+            <span className="text-sm text-ink-muted">({FEEDBACK_EMAIL})</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /**
  * Keep Myrtle free (Rob, 2026-12-14, keep-free-page; brief in
  * docs/plans/mvp.md; "lets make it a bit more visual", then "a side column
  * image, ideally the tip button is above the fold"): the note and the one
  * Ko-fi button beside a sprig, with the tall Creation sketch in a side
  * column on wide screens (hidden on phones, so the button stays high), then
- * where a tip goes beside it, then other ways to help. No popups,
- * banners or nags in the reader. Not signed: Myrtle keeps Rob's name to the
- * byline on How we built this. The monthly cost beside what came in, and
- * sponsors, come later.
+ * where a tip goes beside it and what Myrtle costs beside what came in
+ * (src/lib/support-ledger.ts, kept by hand), then other ways to help and
+ * Want to sponsor Myrtle?. No popups, banners or nags in the reader. Not
+ * signed: Myrtle keeps Rob's name to the byline on How we built this.
  */
 export default function Page() {
   const groups = visiblePath(MAIN_PATH) !== null;
+  const sample = LEDGER.length === 0 && process.env.NODE_ENV !== "production";
+  const month = latestMonth(sample ? SAMPLE_LEDGER : LEDGER);
   return (
     <article className="space-y-14 py-6">
       <SideSketch
@@ -131,9 +304,10 @@ export default function Page() {
             <div className="space-y-4">
               <KofiButton />
               <p className="font-ui text-sm text-ink-muted">
-                Tips are optional: every part of Myrtle stays free whether you
-                leave one or not. Ko-fi handles the payment; Myrtle never sees
-                your card details.
+                Tip once, or every month if you like: Ko-fi does both. Tips are
+                optional: every part of Myrtle stays free whether you leave one
+                or not. Ko-fi handles the payment; Myrtle never sees your card
+                details.
               </p>
             </div>
           </section>
@@ -153,6 +327,7 @@ export default function Page() {
               ))}
             </ul>
           </section>
+          {month && <Costs month={month} sample={sample} />}
         </div>
       </SideSketch>
 
@@ -169,6 +344,8 @@ export default function Page() {
           ))}
         </ul>
       </section>
+
+      <Sponsor />
 
       <p className={cn(P, "border-t border-rule pt-6 text-sm")}>
         Myrtle is made by one person, not a charity or a church, so tips are
