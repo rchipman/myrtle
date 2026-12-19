@@ -39,3 +39,7 @@ Read docs/design-system/RULES.md before any UI work: every design call Rob has m
   the checkout (157 MB, 3 s) and links them to this repo's copy, so builds,
   screenshots and `git status` work as usual. The links point at the main
   checkout: a job that generates or changes art needs a full worktree.
+- New source art (references, scenes, candidates) goes to the data root, not
+  git (art-out-of-git): `scripts/art/art-root.mjs` (`$MYRTLE_DATA`, default
+  `~/Library/Application Support/myrtle`). Run `npm run art:manifest` after adding
+  a file there; pre-commit refuses new images under docs/art.

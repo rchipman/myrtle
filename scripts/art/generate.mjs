@@ -5,9 +5,11 @@
 //   model:  default gemini-3.1-flash-image-preview. Pro image models are refused (Rob, 2026-12-09:
 //           Flash is much cheaper and good enough; no prompt goes out to Pro).
 //   Prefer scripts/art/batch.mjs: the same prompts at half price.
-// Outputs: docs/art/candidates/<figure>-<n>.png  — review, then copy keepers to docs/art/reference/.
+// Outputs: <data root>/art/candidates/<figure>-<n>.png (scripts/art/art-root.mjs) — review,
+// then move keepers to <data root>/art/reference/ and run scripts/art/manifest.mjs.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
+import { artPath, candidatesDir } from "./art-root.mjs";
 
 const key = process.env.GEMINI_API_KEY;
 if (!key) {
@@ -44,12 +46,13 @@ const refs = await Promise.all(
   refPaths.map(async (p) => ({
     inline_data: {
       mime_type: mime(p),
-      data: (await readFile(p)).toString("base64"),
+      data: (await readFile(artPath(p))).toString("base64"),
     },
   })),
 );
 
-await mkdir("docs/art/candidates", { recursive: true });
+const outDir = candidatesDir();
+await mkdir(outDir, { recursive: true });
 for (let i = 1; i <= count; i++) {
   const res = await fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
@@ -78,10 +81,7 @@ for (let i = 1; i <= count; i++) {
     continue;
   }
   const data = (part.inlineData || part.inline_data).data;
-  const out = path.join(
-    "docs/art/candidates",
-    `${figure}-${Date.now()}-${i}.png`,
-  );
+  const out = path.join(outDir, `${figure}-${Date.now()}-${i}.png`);
   await writeFile(out, Buffer.from(data, "base64"));
   console.log(`saved ${out}`);
 }

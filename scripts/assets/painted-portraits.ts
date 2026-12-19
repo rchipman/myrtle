@@ -13,6 +13,7 @@
 import { readFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
+import { artPath } from "../art/art-root.mjs";
 
 type Entry = {
   id: string;
@@ -60,7 +61,7 @@ function ground(data: Buffer): [number, number, number] {
 for (const p of portraits) {
   if (p.review !== "approved" && !p.placeholder) continue;
   if (only.length && !only.includes(p.id)) continue;
-  const { data } = await sharp(path.join(root, p.source))
+  const { data } = await sharp(artPath(p.source))
     .resize(SIZE, SIZE)
     .removeAlpha()
     .raw()

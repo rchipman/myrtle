@@ -6,7 +6,8 @@
 //   node --env-file=.env scripts/art/batch.mjs fetch <batches/ID>
 // Keys are figures or scenes in scripts/art/prompts.json. count: candidates
 // per key (default 2). model: default gemini-3.1-flash-image-preview.
-// `fetch` waits until the batch is done, then writes docs/art/candidates/<key>-batch-<n>.png.
+// `fetch` waits until the batch is done, then writes <data root>/art/candidates/<key>-batch-<n>.png
+// (scripts/art/art-root.mjs; never git). Reference paths resolve there first.
 // Reference images are shrunk to 1024px JPEG first, to keep the inline batch small.
 import { execFileSync } from "node:child_process";
 import { createWriteStream } from "node:fs";
@@ -15,6 +16,7 @@ import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import os from "node:os";
 import path from "node:path";
+import { artPath, candidatesDir } from "./art-root.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const key = process.env.GEMINI_API_KEY;
@@ -84,7 +86,10 @@ async function submit() {
     const refs = [];
     for (const p of fig.refs || cfg.references)
       refs.push({
-        inline_data: { mime_type: "image/jpeg", data: await shrink(p, tmp) },
+        inline_data: {
+          mime_type: "image/jpeg",
+          data: await shrink(artPath(p), tmp),
+        },
       });
     for (let i = 1; i <= count; i++)
       requests.push({
@@ -117,7 +122,8 @@ async function submit() {
 async function fetchResults() {
   if (!arg?.startsWith("batches/"))
     throw new Error("Give the batch name, batches/ID.");
-  await mkdir("docs/art/candidates", { recursive: true });
+  const outDir = candidatesDir();
+  await mkdir(outDir, { recursive: true });
   const dir = await mkdtemp(path.join(os.tmpdir(), "myrtle-batch-"));
   const raw = path.join(dir, "job.json");
   try {
@@ -129,7 +135,7 @@ async function fetchResults() {
       await pipeline(Readable.fromWeb(res.body), createWriteStream(raw));
       const state = execFileSync(
         "python3",
-        ["-I", "-c", EXTRACT, raw, "docs/art/candidates"],
+        ["-I", "-c", EXTRACT, raw, outDir],
         { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] },
       );
       process.stdout.write(state);

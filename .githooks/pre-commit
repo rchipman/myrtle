@@ -22,3 +22,16 @@ npx tsx scripts/check/design-patterns.ts || exit 1
 node scripts/check/status.mjs || exit 1
 # The browser's copy of the portrait manifest (fast-pages): no notes, no sources.
 npx tsx scripts/art/slim-portraits.ts --check || exit 1
+# Art leaves git (art-out-of-git, Rob 2026-12-15): new source images go to the
+# data root (scripts/art/art-root.mjs), listed in scripts/art/data-manifest.json.
+added_art=$(git diff --cached --name-only --diff-filter=A -- docs/art | grep -iE '\.(png|jpe?g|webp|gif|tiff?|avif)$')
+if [ -n "$added_art" ]; then
+  echo "pre-commit: new images under docs/art stay out of git. Move them to the data root" >&2
+  echo "(node scripts/art/move-to-data-root.mjs --go), run npm run art:manifest, and unstage:" >&2
+  echo "$added_art" >&2
+  exit 1
+fi
+# When the files that name source art change, every named path must resolve.
+if git diff --cached --name-only | grep -qE '^(scripts/art/prompts\.json|content/art/(portraits|scenes)\.json|scripts/art/data-manifest\.json)$'; then
+  node scripts/art/manifest.mjs --check || exit 1
+fi

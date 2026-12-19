@@ -18,6 +18,7 @@
 import { mkdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
+import { artPath } from "../art/art-root.mjs";
 import { SceneManifest } from "../../src/lib/content/schema";
 
 /** Fraction of width/height, from each edge, in which the canvas may be un-mixed. */
@@ -51,7 +52,7 @@ function canvasColour(data: Buffer, w: number, h: number) {
 
 for (const s of manifest.scenes) {
   if (s.review !== "approved") continue;
-  const { data, info } = await sharp(path.join(root, s.source))
+  const { data, info } = await sharp(artPath(s.source))
     .removeAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true });

@@ -12,6 +12,7 @@
 import { readFileSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
+import { artPath } from "../art/art-root.mjs";
 
 type Entry = {
   id: string;
@@ -64,7 +65,7 @@ for (const p of manifest.portraits) {
     !p.id.startsWith("stage-")
   )
     continue;
-  const src = path.join(root, p.source);
+  const src = artPath(p.source);
   const { width = 0, height = 0 } = await sharp(src).metadata();
   const m = manifest.defaults.medallion;
   const person = p.kind === "person";
