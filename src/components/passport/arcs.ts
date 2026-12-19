@@ -183,3 +183,16 @@ export const FRAME_OF: Record<string, Frame> = (() => {
       }
   return out;
 })();
+
+/**
+ * A blank page after the arcs when their count is even (Joseph has 2). The
+ * closing pages (the endpaper, the path's stamp page, the back cover) are
+ * laid out for an odd count, so the pad keeps them on the same sides and
+ * gives every leaf a back (r2-passport-even-arcs).
+ */
+export const arcsPad = (arcs: readonly unknown[]) =>
+  arcs.length % 2 === 0 ? 1 : 0;
+
+/** A passport's pages: cover, inside cover, one per arc, the pad, the endpaper, the last page and the back cover. */
+export const passportPages = (arcs: readonly unknown[]) =>
+  arcs.length + arcsPad(arcs) + 5;

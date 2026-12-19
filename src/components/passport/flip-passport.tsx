@@ -17,7 +17,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
 import { INK, PAPER, Stamp } from "./stamp";
 import { PathStamp, RibbonSeal, Visa, type SealTier } from "./awards";
-import { ARCS, FRAME_OF, type Arc, type Stop } from "./arcs";
+import { ARCS, FRAME_OF, arcsPad, type Arc, type Stop } from "./arcs";
 import { METAL } from "@/lib/tiers";
 
 /**
@@ -1597,6 +1597,11 @@ function DonePage({
   );
 }
 
+/** The blank right-hand page after an even count of arcs (arcsPad). */
+function padPage(arcs: Arc[]) {
+  return arcsPad(arcs) ? [<Endpaper key="pad" side="right" />] : [];
+}
+
 function BackCover() {
   return (
     <Leather side="left">
@@ -1759,6 +1764,7 @@ export function FlipPassport({
         visa={got.has(`visa-${a.n}`)}
       />
     )),
+    ...padPage(arcs),
     // home card (bare): the stamp's page is the last paper page, and only
     // the inside back cover facing it is leather (Rob, 2026-12-12)
     ...(bare
@@ -2316,9 +2322,7 @@ export function PassportFinish({
   /** The seal is coming down now. */
   sealDrop?: boolean;
 }) {
-  const L = arcs.length;
-  /** The last page is a right-hand page when it falls on a leaf's front. */
-  const doneSide = (L + 3) % 2 === 0 ? "right" : "left";
+  // the pad keeps the last page on the right for any count of arcs
   const pages: ReactNode[] = [
     cover,
     <InsideCover key="inside" arcs={arcs} />,
@@ -2332,7 +2336,8 @@ export function PassportFinish({
         visa
       />
     )),
-    <Endpaper key="notes" side={doneSide === "right" ? "left" : "right"}>
+    ...padPage(arcs),
+    <Endpaper key="notes" side="left">
       <p
         className="text-[0.95rem]"
         style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
@@ -2342,7 +2347,6 @@ export function PassportFinish({
     </Endpaper>,
     <DonePage
       key="done"
-      side={doneSide}
       done={stamped}
       fresh={fresh ? "done" : null}
       seal={
@@ -2401,8 +2405,6 @@ export function PassportStep({
   /** The arcs (by n) whose visa is stamped. */
   visas: Set<string>;
 }) {
-  const L = arcs.length;
-  const doneSide = (L + 3) % 2 === 0 ? "right" : "left";
   const pages: ReactNode[] = [
     cover,
     <InsideCover key="inside" arcs={arcs} />,
@@ -2416,7 +2418,8 @@ export function PassportStep({
         visa={visas.has(a.n)}
       />
     )),
-    <Endpaper key="notes" side={doneSide === "right" ? "left" : "right"}>
+    ...padPage(arcs),
+    <Endpaper key="notes" side="left">
       <p
         className="text-[0.95rem]"
         style={{ fontFamily: "var(--font-im-fell), Georgia, serif" }}
@@ -2424,7 +2427,7 @@ export function PassportStep({
         The story goes on.
       </p>
     </Endpaper>,
-    <DonePage key="done" side={doneSide} done={false} fresh={null} />,
+    <DonePage key="done" done={false} fresh={null} />,
     <BackCover key="back" />,
   ];
   const leaves: [ReactNode, ReactNode][] = [];

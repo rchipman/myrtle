@@ -19,7 +19,7 @@ import {
   useFollow,
 } from "@/components/progress/modal-chrome";
 import { FlipPassport, PlainCover } from "./flip-passport";
-import { ARCS, type Arc } from "./arcs";
+import { ARCS, passportPages, type Arc } from "./arcs";
 import { openingPage } from "./path-arcs";
 import type { SealTier } from "./awards";
 import { PassportCard, type BookWon } from "@/components/progress/journey-row";
@@ -78,9 +78,7 @@ export function MiniPassport({
       label={`Open your ${name} passport: ${got} of ${of} stamps`}
       title={`Your ${name} passport`}
       openAt={openAt}
-      // cover, inside cover, a page per arc, the last page, the endpaper and
-      // the back cover
-      pages={(arcs ?? ARCS).length + 5}
+      pages={passportPages(arcs ?? ARCS)}
       openPage={openPage ?? (arcs ? openingPage(arcs) : 2 * openAt)}
       openOnHash={openOnHash}
       tilt={tilt}

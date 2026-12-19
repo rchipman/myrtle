@@ -1,5 +1,5 @@
 import { INK } from "./ink";
-import { ARCS, FRAMES, type Arc, type Stop } from "./arcs";
+import { ARCS, FRAMES, arcsPad, type Arc, type Stop } from "./arcs";
 
 /**
  * Mock parts for the topic paths' passports (Rob, 2026-12-12: "im guessing
@@ -512,14 +512,15 @@ export function fullArcs(id: string): Arc[] | null {
 /** The spread a passport opens at: the part the reader is in, or the end once all are done. */
 export function openingSpread(arcs: Arc[]): number {
   const at = arcs.findIndex((a) => a.stops.some((x) => !x.got));
-  const i = at === -1 ? arcs.length : at;
+  // the last page comes after the arcs and their pad (arcsPad)
+  const i = at === -1 ? arcs.length + arcsPad(arcs) : at;
   return Math.floor((i + 1) / 2) + 1;
 }
 
 /** On a phone, one page at a time: the reader's arc's own page (the cover is 0, the summary 1, the first arc 2), or the last page once every stop is stamped. */
 export function openingPage(arcs: Arc[]): number {
   const at = arcs.findIndex((a) => a.stops.some((x) => !x.got));
-  return (at === -1 ? arcs.length : at) + 2;
+  return (at === -1 ? arcs.length + arcsPad(arcs) : at) + 2;
 }
 
 /** A reader done with Christmas and five steps into the Exodus. */
