@@ -2,7 +2,7 @@ import { BookOpen } from "lucide-react";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { readingQuote } from "@/lib/content/quote-listen";
 import { Disclosure } from "./disclosure";
-import { QuoteBlock, QuoteStack } from "./quote-block";
+import { QuoteBlock, QuoteStack, type QuoteView } from "./quote-block";
 
 /**
  * "Read the full passage": one expander per reference, loaded on the server.
@@ -36,54 +36,66 @@ export function PassageReader({
     const quote = isValidRef(ref) ? readingQuote(ref, label) : undefined;
     return { ref, label, quote };
   });
-  const plain = passages
-    .filter((p) => !p.quote)
-    .map((p) => (
-      <li key={p.ref} className="font-sans text-sm text-ink-muted">
-        {p.ref}
-      </li>
-    ));
-  const quoted = passages.flatMap((p) =>
-    p.quote ? [{ ...p, quote: p.quote }] : [],
+  const plain = (ref: string) => (
+    <li key={ref} className="font-sans text-sm text-ink-muted">
+      {ref}
+    </li>
   );
 
-  if (open)
+  if (open) {
+    // in the given order: each run of quoted passages one stack, a reference
+    // with no text listed where it falls
+    const runs: (string | QuoteView[])[] = [];
+    for (const p of passages) {
+      const last = runs.at(-1);
+      if (!p.quote) runs.push(p.ref);
+      else if (Array.isArray(last)) last.push(p.quote);
+      else runs.push([p.quote]);
+    }
     return (
       <div className="space-y-4">
-        {quoted.length > 0 && (
-          <QuoteStack
-            quotes={quoted.map((p) => p.quote)}
-            className="max-w-(--read-measure)"
-          />
+        {runs.map((run, i) =>
+          typeof run === "string" ? (
+            <ul key={run}>{plain(run)}</ul>
+          ) : (
+            <QuoteStack
+              key={i}
+              quotes={run}
+              className="max-w-(--read-measure)"
+            />
+          ),
         )}
-        {plain.length > 0 && <ul className="space-y-2">{plain}</ul>}
       </div>
     );
+  }
 
   return (
     <ul className="space-y-2">
-      {quoted.map((p) => (
-        <li key={p.ref}>
-          <Disclosure
-            title={
-              <span className="inline-flex items-center gap-2">
-                <BookOpen aria-hidden className="size-4 text-ink-muted" />
-                Read the full passage
-              </span>
-            }
-            hint={p.label}
-            flat={flat}
-            ruled
-          >
-            <QuoteBlock
-              quote={p.quote}
-              open
-              className="max-w-(--read-measure)"
-            />
-          </Disclosure>
-        </li>
-      ))}
-      {plain}
+      {passages.map((p) =>
+        !p.quote ? (
+          plain(p.ref)
+        ) : (
+          <li key={p.ref}>
+            <Disclosure
+              title={
+                <span className="inline-flex items-center gap-2">
+                  <BookOpen aria-hidden className="size-4 text-ink-muted" />
+                  Read the full passage
+                </span>
+              }
+              hint={p.label}
+              flat={flat}
+              ruled
+            >
+              <QuoteBlock
+                quote={p.quote}
+                open
+                className="max-w-(--read-measure)"
+              />
+            </Disclosure>
+          </li>
+        ),
+      )}
     </ul>
   );
 }
