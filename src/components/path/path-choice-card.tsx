@@ -74,9 +74,10 @@ export function PathChoiceCard({
               )}
             </ArtSwap>
           </div>
-          {/* Raised over the title's stretched link, so the source link
-              takes its own click; no lightbox, since the card is a link. */}
-          <figcaption className="relative z-2 mt-(--space-1) type-ui-caption text-ink-muted">
+          {/* Only the source link is raised over the title's stretched
+              link, so it takes its own click and the rest of the caption
+              still opens the path; no lightbox, since the card is a link. */}
+          <figcaption className="mt-(--space-1) type-ui-caption text-ink-muted [&_a]:relative [&_a]:z-2">
             <PictureCredit img={plain} />
           </figcaption>
         </figure>
