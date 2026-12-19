@@ -32,3 +32,10 @@ Read docs/design-system/RULES.md before any UI work: every design call Rob has m
 - The plan is the studio's `products/myrtle/status.yaml` (the hub's Myrtle
   page); there is no progress page here. Where each kind of doc lives:
   `~/Dev/studio/docs/where-docs-live.md`. Finished docs go to `docs/archive/`.
+- Worktrees are slim (slim-worktrees, 2026-12-19). `public/art`, `public/audio`
+  and `docs/art` are about 1.3 GB of the 1.5 GB a full worktree costs. For a job
+  that doesn't write art, run `node ~/Dev/studio/kit/slim-worktree.mjs <worktree>
+  public/art public/audio docs/art` on the new worktree: it leaves them out of
+  the checkout (157 MB, 3 s) and links them to this repo's copy, so builds,
+  screenshots and `git status` work as usual. The links point at the main
+  checkout: a job that generates or changes art needs a full worktree.
