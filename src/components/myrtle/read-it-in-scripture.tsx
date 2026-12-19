@@ -47,7 +47,7 @@ export function ReadItInScriptureButton({ refs }: { refs: string[] }) {
       href={first.href}
       variant="secondary"
       data-side-action
-      className="whitespace-nowrap"
+      className="whitespace-nowrap max-sm:px-4"
       aria-label={`Read it in Scripture: open ${first.ref} in the reader`}
     >
       <BookOpen aria-hidden className="size-4" />

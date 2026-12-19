@@ -15,6 +15,7 @@ import {
   useEffect,
   useId,
   useState,
+  useSyncExternalStore,
   type MouseEvent,
   type ReactNode,
 } from "react";
@@ -62,8 +63,32 @@ const stepOf = (p: ReturnType<typeof usePathProgress>, session: string) =>
   p?.sessions.find((x) => x.id === session) ??
   p?.sideStops.find((x) => x.id === session);
 
-/** Its children once this idea's card is earned on this stop, as Go further opens. */
-export function WhenEarned({
+/**
+ * Which ideas' Go further is on screen, so the step footer can show the
+ * card's side action only then: not while the quiz is being taken again.
+ */
+const furtherOpen = new Set<string>();
+const furtherSubs = new Set<() => void>();
+function onFurther(f: () => void) {
+  furtherSubs.add(f);
+  return () => void furtherSubs.delete(f);
+}
+
+/** Marks this idea's Go further as on screen while it is mounted. */
+function FurtherShown({ id }: { id: string }) {
+  useEffect(() => {
+    furtherOpen.add(id);
+    furtherSubs.forEach((f) => f());
+    return () => {
+      furtherOpen.delete(id);
+      furtherSubs.forEach((f) => f());
+    };
+  }, [id]);
+  return null;
+}
+
+/** Its children while this idea's Go further is on screen. */
+export function WhenFurtherOpen({
   session,
   idea,
   children,
@@ -72,8 +97,13 @@ export function WhenEarned({
   idea: string;
   children: ReactNode;
 }) {
-  const p = usePathProgress();
-  return stepOf(p, session)?.collected.includes(idea) ? children : null;
+  const id = `${session}/${idea}`;
+  const open = useSyncExternalStore(
+    onFurther,
+    () => furtherOpen.has(id),
+    () => false,
+  );
+  return open ? children : null;
 }
 
 /* ---------- the way back ---------- */
@@ -116,7 +146,11 @@ export function SessionFrame({
     if (url.origin !== location.origin || url.pathname === location.pathname)
       return;
     if (url.pathname.startsWith("/path")) return;
-    const step = a.closest("[data-step]")?.id;
+    // A link in the step footer (Read it in Scripture) sits outside every
+    // step: it returns to the step on screen.
+    const step =
+      a.closest("[data-step]")?.id ??
+      document.querySelector("[data-step]:not([hidden])")?.id;
     if (step) setReturn({ session, n, title, step });
   }
 
@@ -292,6 +326,7 @@ function CheckpointDone({
         {face && !earned && (
           <CollectibleCard face={face} collected={false} heading="h4" />
         )}
+        {earned && <FurtherShown id={`${session}/${idea}`} />}
         {earned && further && <div className="pt-(--space-4)">{further}</div>}
       </div>
     </>

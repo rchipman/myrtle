@@ -71,6 +71,8 @@ const PRIMARY = `${buttonClass()} whitespace-nowrap`;
 const QUIET = buttonClass("quiet");
 /** A footer button's words: hidden on a phone beside a side action. */
 const ARROW_ONLY = "max-sm:group-has-[[data-side-action]]/foot:sr-only";
+/** A footer button gone arrow-only: its padding narrows to match (320 fits). */
+const ARROW_PAD = "max-sm:group-has-[[data-side-action]]/foot:px-3";
 
 /**
  * A Path session, one step at a time, on a card like an idea's
@@ -305,7 +307,7 @@ export function SessionSteps({
               <button
                 type="button"
                 onClick={() => (backInside ? turn(-1) : go(index - 1))}
-                className={`${QUIET} min-w-11 justify-self-start`}
+                className={`${QUIET} -ml-3 min-w-11 justify-self-start`}
               >
                 <ArrowLeft aria-hidden className="size-4" />
                 <span className={ARROW_ONLY}>Back</span>
@@ -322,7 +324,7 @@ export function SessionSteps({
               <button
                 type="button"
                 onClick={() => turn(1)}
-                className={`${PRIMARY} justify-self-end`}
+                className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
               >
                 <span className={ARROW_ONLY}>
                   {flow!.label}
@@ -339,7 +341,7 @@ export function SessionSteps({
               <button
                 type="button"
                 onClick={() => go(index + 1)}
-                className={`${PRIMARY} justify-self-end`}
+                className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
               >
                 <span className={ARROW_ONLY}>
                   Continue
