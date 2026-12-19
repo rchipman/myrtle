@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
 import type { LucideIcon } from "lucide-react";
 import {
-  AtSign,
   AudioLines,
   EyeOff,
   Flag,
   Footprints,
   Globe,
-  KeyRound,
-  Quote,
+  Link as LinkIcon,
+  List,
   Share2,
-  UserCheck,
+  User,
   Users,
 } from "lucide-react";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
+import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { SideSketch } from "@/components/myrtle/side-sketch";
 import { KofiButton } from "@/components/myrtle/kofi-button";
 import { GrowingSprig } from "@/components/myrtle/growing-sprig";
@@ -107,8 +107,8 @@ function Ring({ icon: Icon }: { icon: LucideIcon }) {
 const COST_ICON: Record<CostKind, LucideIcon> = {
   hosting: Globe,
   ai: AudioLines,
-  address: AtSign,
-  accounts: KeyRound,
+  address: LinkIcon,
+  accounts: Users,
 };
 
 /**
@@ -201,8 +201,8 @@ function Costs({ month, sample }: { month: LedgerMonth; sample: boolean }) {
 }
 
 const SPONSOR_TERMS: Array<{ icon: LucideIcon; body: string }> = [
-  { icon: UserCheck, body: "One sponsor at a time, chosen by hand." },
-  { icon: Quote, body: "One plain credit line, and nothing else on the page." },
+  { icon: User, body: "One sponsor at a time, chosen by hand." },
+  { icon: List, body: "One plain credit line, and nothing else on the page." },
   {
     icon: EyeOff,
     body: "No tracking, no ads, and no say over what Myrtle says.",
@@ -238,21 +238,28 @@ function Sponsor() {
             ))}
           </ul>
         </div>
-        <div className={cn(PANEL_INSET, "space-y-3 p-(--space-5)")}>
-          <p className={KICKER}>How the credit reads</p>
-          <p className="font-reading text-xl text-ink italic">
-            Narration this year supported by your society&rsquo;s name.
-          </p>
-          <p className="font-ui text-sm text-ink-muted">
-            Set once, at the foot of the pages it pays for, with no logo and no
-            link that tracks.
-          </p>
-          <p className="font-ui">
-            <a href={SPONSOR_MAILTO} className={LEGAL_LINK}>
-              Ask about sponsoring
-            </a>{" "}
-            <span className="text-sm text-ink-muted">({FEEDBACK_EMAIL})</span>
-          </p>
+        <div className={cn(PANEL_INSET, "flex gap-5 p-(--space-5)")}>
+          <GrowingSprig
+            grown={1}
+            bloom={false}
+            size={56}
+            className="shrink-0"
+          />
+          <div className="min-w-0 space-y-3">
+            <p className={KICKER}>How the credit reads</p>
+            <p className="font-reading text-xl text-ink italic">
+              Narration this year supported by your society&rsquo;s name.
+            </p>
+            <p className="font-ui text-sm text-ink-muted">
+              Set once, at the foot of the pages it pays for, with no logo and
+              no link that tracks.
+            </p>
+            <p className="font-ui">
+              <a href={SPONSOR_MAILTO} className={LEGAL_LINK}>
+                Ask about sponsoring
+              </a>
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -282,9 +289,12 @@ export default function Page() {
       >
         <div className="space-y-8">
           <header>
-            <h1 className="font-reading text-4xl font-medium">
-              Keep Myrtle free
-            </h1>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <h1 className="font-reading text-4xl font-medium">
+                Keep Myrtle free
+              </h1>
+              <DraftBadge />
+            </div>
             <p className="mt-4 max-w-prose font-reading text-xl text-ink-muted">
               Myrtle is free for everyone, with no ads and no paywall, and it
               will stay that way. If it has helped you read the Bible, a tip
