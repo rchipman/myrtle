@@ -616,7 +616,7 @@
             {
               "label": "A northern Ur",
               "text": "Older Jewish and Muslim tradition placed Abraham's birthplace in the north, and a cave at Şanlıurfa is still shown as the site; a few scholars also look north. The Septuagint reads the land of the Chaldees, with no city.",
-              "sources": ["wikipedia-ur-kasdim"]
+              "sources": ["wikipedia-ur-kasdim", "wikipedia-sanliurfa"]
             }
           ]
         },
@@ -653,7 +653,7 @@
           "after": 4,
           "title": "A treaty in the moon temple",
           "text": "Haran's moon temple was used for more than worship. A letter found at Mari, from early in the second millennium BC, reports that local kings and the Yaminite tribes sealed a treaty in the moon temple at Haran. More than a thousand years later Nabonidus, the last king of Babylon, whose mother served the moon god at Haran, restored the same temple.",
-          "sources": ["wikipedia-harran"]
+          "sources": ["wikipedia-harran", "ej-haran", "wikipedia-adad-guppi"]
         },
         {
           "kind": "figure",
@@ -714,7 +714,7 @@
       "body": [
         "In the 1920s and 1930s two finds in clay seemed to bring Abraham's world into focus. At Nuzi, in northern Iraq, excavators dug from 1925 to 1931, and about 5,000 tablets are known today. Most are family and business records of a Hurrian town from about 1450 to 1350 BC: adoptions, sales, marriages and lawsuits. Nobody wrote them with later historians in mind, which is why historians prize them.",
         "Then in 1933, on the Euphrates in eastern Syria, Mari was found. André Parrot led its first 21 seasons. In the burnt palace of its last king, Zimri-Lim, lay over 20,000 tablets, many of them letters. Mari's kings were Amorites, speakers of a West Semitic language related to Hebrew. Hammurabi of Babylon razed the city in about 1759 BC, and the archive stayed sealed under the ruins.",
-        "William F. Albright and other scholars of the mid-20th century read these finds beside Genesis and saw a match. Nuzi records show a slave made heir, and a wife who cannot have children giving her husband a servant to bear one for her. That looked like Abram's complaint about Eliezer, and Sarai's plan with Hagar. Albright pictured Abraham as part of a movement of Amorite clans early in the second millennium BC. **The patriarchs**, the founding fathers of Genesis, seemed to have found their century.",
+        "William F. Albright and other scholars of the mid-20th century read these finds beside Genesis and saw a match. Nuzi records show a slave made heir, and a wife who cannot have children giving her husband a servant to bear one for her. That looked like Abram's complaint about Eliezer, and Sarai's plan with Hagar. Albright set Abraham in the Middle Bronze Age, about 1800 BC, in a world of Amorite herders and traders. **The patriarchs**, the founding fathers of Genesis, seemed to have found their century.",
         "Mari supplied the strongest part of that case. Its letters are full of herding tribes who move with their flocks between town and open steppe and make treaties with kings. One tribal group is the Yaminites, a name that means sons of the south and is built like the Hebrew name Benjamin. Personal names shaped like Jacob and Ishmael turn up in Amorite records of these centuries. Kenneth Kitchen has argued that names of this shape are far more common in the early second millennium than later.",
         "The parallels are real, and they turned out to show less than hoped. Nuzi's tablets were written four or five centuries after the date Albright gave Abraham. The customs were long-lived: Hammurabi's laws, in the 18th century BC, deal with a servant who bears a child for a childless wife, and similar arrangements went on into the first millennium BC. Names of the Amorite type also stayed in use later, though less often. Customs and names in use for so long cannot fix a date.",
         "Thomas Thompson made that case in The Historicity of the Patriarchal Narratives in 1974, and John Van Seters in Abraham in History and Tradition a year later. They went through the parallels one by one, judged many weaker than claimed, and pointed to details that fit the first millennium better. Kitchen replied at length, most fully in On the Reliability of the Old Testament (2003). Most scholars today doubt that Nuzi or Mari can date the stories. Many still use the tablets to picture the kind of world Genesis describes."
@@ -735,7 +735,7 @@
         {
           "text": "About 5,000 Nuzi tablets are known, mostly from the Hurrian period of about 1450 to 1350 BC; serious excavation ran from 1925 to 1931.",
           "certainty": "consensus",
-          "sources": ["wikipedia-nuzi-texts"]
+          "sources": ["wikipedia-nuzi-texts", "wikipedia-nuzi"]
         },
         {
           "text": "Mari was discovered in 1933; André Parrot led the first 21 seasons; over 20,000 tablets were found in Zimri-Lim's burnt palace; Hammurabi razed the city in about 1759 BC.",
@@ -745,7 +745,10 @@
         {
           "text": "The Mari letters describe herding tribes of the middle Euphrates, among them the Yaminites, and record many Amorite (West Semitic) personal names.",
           "certainty": "consensus",
-          "sources": ["wikipedia-mari-syria"]
+          "sources": [
+            "wikipedia-mari-syria",
+            "huffmon-amorite-personal-names-mari-1965"
+          ]
         },
         {
           "text": "Hammurabi's laws (§§144-146) deal with a wife who gives her husband a maid-servant to bear children.",
@@ -755,7 +758,11 @@
         {
           "text": "Whether the Nuzi and Mari parallels place the patriarchs in the second millennium BC is debated.",
           "certainty": "debated",
-          "sources": ["wikipedia-nuzi-texts", "wikipedia-patriarchal-age"],
+          "sources": [
+            "wikipedia-nuzi-texts",
+            "wikipedia-patriarchal-age",
+            "kitchen-reliability-old-testament-2003"
+          ],
           "positions": [
             {
               "label": "The parallels fit an early setting",
@@ -763,13 +770,20 @@
               "sources": [
                 "wikipedia-patriarchal-age",
                 "wikipedia-william-f-albright",
-                "kitchen-patriarchal-age-cojs"
+                "kitchen-patriarchal-age-cojs",
+                "kitchen-reliability-old-testament-2003"
               ]
             },
             {
               "label": "The parallels cannot date the stories",
               "text": "Thompson (1974) and Van Seters (1975) argued the parallels are weak or long-lived. The Nuzi tablets are centuries later than the proposed date, the customs continued into the first millennium, and most scholars now doubt the case.",
-              "sources": ["wikipedia-patriarchal-age", "wikipedia-nuzi-texts"]
+              "sources": [
+                "wikipedia-patriarchal-age",
+                "wikipedia-nuzi-texts",
+                "thompson-historicity-patriarchal-narratives-1974",
+                "van-seters-abraham-history-tradition-1975",
+                "hendel-where-kitchen-erred"
+              ]
             }
           ]
         }
@@ -897,12 +911,19 @@
             {
               "label": "Under Judah's kings",
               "text": "Israel Finkelstein and Neil Asher Silberman place the shaping of the patriarch stories in the 8th and 7th centuries BC.",
-              "sources": ["wikipedia-the-bible-unearthed"]
+              "sources": [
+                "wikipedia-the-bible-unearthed",
+                "finkelstein-silberman-bible-unearthed-2001"
+              ]
             },
             {
               "label": "Exile and Persian period",
               "text": "Van Seters and others date the Abraham stories to the exile of the 6th century BC or the Persian period after it.",
-              "sources": ["wikipedia-abraham", "wikipedia-patriarchal-age"]
+              "sources": [
+                "wikipedia-abraham",
+                "wikipedia-patriarchal-age",
+                "van-seters-abraham-history-tradition-1975"
+              ]
             }
           ]
         },
@@ -911,7 +932,8 @@
           "certainty": "debated",
           "sources": [
             "wikipedia-documentary-hypothesis",
-            "wikipedia-composition-of-the-torah"
+            "wikipedia-composition-of-the-torah",
+            "wikipedia-wife-sister-narratives"
           ],
           "positions": [
             {
@@ -919,7 +941,8 @@
               "text": "Many scholars since the 18th century have read the doubled stories as signs that Genesis combines older written sources or was added to in layers.",
               "sources": [
                 "wikipedia-documentary-hypothesis",
-                "wikipedia-composition-of-the-torah"
+                "wikipedia-composition-of-the-torah",
+                "wikipedia-wife-sister-narratives"
               ]
             },
             {
@@ -940,7 +963,8 @@
           "sources": [
             "wikipedia-patriarchal-age",
             "wikipedia-abraham",
-            "wikipedia-william-g-dever"
+            "wikipedia-william-g-dever",
+            "dever-what-did-biblical-writers-know-2001"
           ],
           "positions": [
             {
@@ -948,13 +972,20 @@
               "text": "John Bright and Kenneth Kitchen defended the patriarchs as historical people of the second millennium BC.",
               "sources": [
                 "wikipedia-patriarchal-age",
-                "kitchen-patriarchal-age-cojs"
+                "kitchen-patriarchal-age-cojs",
+                "kitchen-reliability-old-testament-2003"
               ]
             },
             {
               "label": "No recoverable setting",
               "text": "Thompson and Van Seters argued the stories reflect the first millennium; Dever reported in 2001 that most archaeologists had given up hope of recovering a context that would make the patriarchs historical figures.",
-              "sources": ["wikipedia-patriarchal-age", "wikipedia-abraham"]
+              "sources": [
+                "wikipedia-patriarchal-age",
+                "wikipedia-abraham",
+                "thompson-historicity-patriarchal-narratives-1974",
+                "van-seters-abraham-history-tradition-1975",
+                "dever-what-did-biblical-writers-know-2001"
+              ]
             }
           ]
         }
@@ -1061,7 +1092,7 @@
       "body": [
         "Genesis never says why God chose Abram. It gives a family list, a journey that stops halfway, and then a voice. Jewish readers in the centuries after asked who this man was before the call. The name they gave him points first to something else. He is **Avraham Avinu**, Abraham our father, and what he fathers is a people bound to God by covenant.",
         "In Genesis that covenant has three parts: a people descended from Abraham through Isaac and Jacob, a land promised to them, and a sign. The sign is circumcision. A Jewish boy is circumcised on the eighth day in a rite called brit milah, the covenant of circumcision, and Jewish tradition calls it the covenant of Abraham our father. A convert to Judaism is named a son or daughter of Abraham.",
-        "Abraham stands at the head of Jewish prayer as well. The Amidah, the prayer said standing three times a day, opens by calling on the God of Abraham, Isaac and Jacob, and its first blessing ends with the words Shield of Abraham. The rabbis taught that the good deeds of the ancestors still count in their children's favor, an idea called the merit of the fathers. They held up Abraham's welcome of three strangers at Mamre as the model of hospitality and kindness.",
+        "Abraham stands at the head of Jewish prayer as well. The Amidah, the prayer said standing three times a day, opens by calling on the God of Abraham, Isaac and Jacob, and its first blessing ends with the words Shield of Abraham. The rabbis taught that the good deeds of the patriarchs can still help their children, an idea called the merit of the fathers, though some teachers said that merit had run out. They held up Abraham's welcome of three strangers at Mamre as the model of hospitality.",
         "On the question of the call, one of the oldest answers is the Book of Jubilees, a retelling of Genesis from the second century BC. In Jubilees the young Abram tells his father Terah that the family's idols have no spirit in them. Terah agrees in private and tells him to keep quiet, or the people will kill them both. Abram holds his tongue, for a time. Years later, at sixty, he burns the house of the idols by night.",
         "The rabbis told it with more humor. In Genesis Rabbah, a collection of teaching on Genesis gathered in the land of Israel some centuries later, Terah sells idols and leaves Abraham to mind the shop. Abraham shames a customer of sixty for bowing to a thing made yesterday, then smashes every idol but the biggest and puts the club in its hand. Terah hands him over to King Nimrod, who has him thrown into a furnace. Abraham comes out unharmed. None of this is in Genesis.",
         "Later teaching gave Abraham's life a shape. The Mishnah, the first great code of Jewish law, counts ten tests that he faced and passed. The lists differ, but the binding of Isaac stands at or near the end of every one. Genesis 22 is read in synagogue on the second day of Rosh Hashanah, the Jewish new year. The ram's horn blown that day, the shofar, recalls the ram offered in Isaac's place, and the prayers ask God to remember the binding in his children's favor.",
@@ -1088,7 +1119,11 @@
         {
           "text": "The Amidah's first blessing calls on the God of Abraham, Isaac and Jacob and ends with the words Shield of Abraham; rabbinic teaching speaks of the merit of the fathers and holds up Abraham's hospitality as a model.",
           "certainty": "tradition",
-          "sources": ["wikipedia-amidah"]
+          "sources": [
+            "wikipedia-amidah",
+            "mjl-amidah-first-blessing",
+            "ej-zekhut-avot"
+          ]
         },
         {
           "text": "Terah and his family worshiped other gods beyond the Euphrates.",
@@ -1246,7 +1281,7 @@
       "title": "The father of all who believe",
       "body": [
         "The first followers of Jesus were Jews, and they called Abraham their father as other Jews did. The Gospels already argue over what that means. John the Baptist warns his hearers against relying on descent, since God can raise up children for Abraham from stones. Matthew opens by calling Jesus the son of Abraham.",
-        "The sharpest scene is in John 8. Jesus tells opponents who claim Abraham as father that Abraham's children would do what Abraham did. He says Abraham rejoiced to see his day, and then: before Abraham was born, I am. Christians read that as a claim to be greater than Abraham. The chapter has a painful history. Its hard words about Jesus' opponents were later used against Jews as a people, a use the Catholic Church and many other churches now reject.",
+        "The sharpest scene is in John 8. Jesus tells opponents who claim Abraham as father that Abraham's children would do what Abraham did. He says Abraham rejoiced to see his day, and then: before Abraham was born, I am. Christians read that as a claim to be greater than Abraham. The chapter has a painful history. Its hard words about Jesus' opponents were later used against Jews as a people, a use the Catholic Church now rejects.",
         "When Gentiles began joining the churches, some teachers said they must first be circumcised, as Abraham was. Paul said no, and Abraham was his chief witness. In Romans 4 he looks at the order of events in Genesis. Abram's faith was credited as righteousness in chapter 15, and he was circumcised in chapter 17, years later. So, Paul argues, Abraham is father of the uncircumcised who believe, and father too of the circumcised who walk in the same faith.",
         "Galatians makes the same move with sharper edges. Paul quotes the promise that all nations will be blessed through Abraham and calls it the gospel told in advance. He argues that the promises were made to Abraham's seed, a single heir, who is Christ, so that anyone who belongs to Christ is Abraham's seed too. Later he reads Sarah and Hagar as two covenants, a reading he himself calls an allegory. Jewish and Muslim tradition tell Hagar's story differently.",
         "James reads Genesis 15 from the other side. Abraham believed God, James agrees, but his faith was made complete when he offered Isaac on the altar. Christians have long differed over how Paul and James fit. Luther found James hard to square with Paul. Calvin read them as answering different questions. Catholic and Orthodox teaching, followed by most of the world's Christians, holds that faith and works belong together in being made right with God, and reads the two writers as agreeing.",
@@ -1320,7 +1355,8 @@
               "text": "Catholic teaching, set out at the Council of Trent, and Orthodox teaching hold that faith and works belong together in being made right with God, and read James and Paul as agreeing.",
               "sources": [
                 "council-of-trent-session-6",
-                "wikipedia-justification-theology"
+                "wikipedia-justification-theology",
+                "confession-of-dositheus-1672"
               ]
             }
           ]
@@ -1334,6 +1370,13 @@
           "text": "Stephen says God gave Abraham no inheritance in the land, not even a foot of ground.",
           "certainty": "scripture",
           "refs": ["Acts 7:5"]
+        },
+        {
+          "text": "A 1985 Vatican document asks teachers to explain that 'the Jews' in John's Gospel can mean Jesus' adversaries or the leaders, so as not to accuse the Jewish people as such.",
+          "certainty": "consensus",
+          "refs": [],
+          "sources": ["vatican-notes-jews-judaism-1985"],
+          "positions": []
         }
       ],
       "ideas": [
@@ -1437,7 +1480,7 @@
       "title": "Ibrahim, the friend of God",
       "body": [
         "In the Qur'an Abraham is Ibrahim, a prophet, and one sura bears his name. The Qur'an tells his life in scenes spread across many suras, and each scene teaches. It calls him a hanif, an upright man who turned from idols to the one God, and it says God took him as a friend. Muslims call him Khalil Allah, the friend of God. Islam does not see itself as beginning with him. It understands itself as the religion he already followed.",
-        "One scene is set under the night sky. Ibrahim sees a star and says, this is my Lord; it sets. Then the moon, then the sun, and each one goes down. He turns his face to the One who made the heavens and the earth. Some Muslim commentators read this as a young man's search. Many others hold that a prophet never worshiped anything but God, and that Ibrahim was arguing with his people in their own terms.",
+        "One scene is set under the night sky. Ibrahim sees a star and says, this is my Lord; it sets. Then the moon, then the sun, and each one goes down. He turns his face to the One who made the heavens and the earth. Some Muslim commentators read this as a young man's search. Others hold that a prophet never worshiped anything but God, and that Ibrahim was arguing with his people in their own terms.",
         "In another scene he breaks his people's idols, all but the chief one, and tells them to ask it who did this. They throw him into a fire, and God says: O fire, be coolness and peace for Abraham. Jewish midrash told of the smashed idols and the furnace centuries earlier. Muslims receive the Qur'an's account as revelation. Historians see one story shared across the late ancient Near East.",
         "Ibrahim's family story in Islam runs through Mecca. The Qur'an has him settle some of his family in a valley without crops, beside God's House. The hadith, the collected reports of Muhammad's words, name the mother Hajar, who is not named in the Qur'an. They tell how she ran seven times between the hills of Safa and Marwa looking for water until a spring, Zamzam, broke out beside the child Ismail. Later, the Qur'an says, Ibrahim and Ismail raised the foundations of the House, the Kaaba.",
         "Pilgrims on the Hajj walk in those steps. They pass seven times between Safa and Marwa, drink from Zamzam and pray at the Station of Ibrahim beside the Kaaba. In 2023 about 1.8 million people made the pilgrimage. At the feast of Eid al-Adha, Muslims who are able sacrifice an animal, or pay for one to be given to the poor, to remember Ibrahim and his son.",
@@ -1490,9 +1533,9 @@
           "sources": ["wikipedia-hagar-in-islam", "wikipedia-zamzam-well"]
         },
         {
-          "text": "Muslim commentators differ on the star, moon and sun scene: some read it as Ibrahim's own search, and many hold that he never worshiped them and was arguing with his people.",
+          "text": "Muslim commentators differ on the star, moon and sun scene: some read it as Ibrahim's own search, and others hold that he never worshiped them and was arguing with his people.",
           "certainty": "tradition",
-          "sources": ["wikipedia-abraham-in-islam"]
+          "sources": ["wikipedia-abraham-in-islam", "quranx-tafsir-6-76"]
         },
         {
           "text": "The story of Abraham breaking idols and surviving a furnace is told in Jewish midrash (Genesis Rabbah 38:13), compiled before the Qur'an.",
@@ -1960,12 +2003,18 @@
             {
               "label": "Early setting",
               "text": "Kenneth Kitchen argued that details such as slave prices and treaty forms fit the early second millennium BC better than later periods.",
-              "sources": ["kitchen-patriarchal-age-cojs"]
+              "sources": [
+                "kitchen-patriarchal-age-cojs",
+                "kitchen-reliability-old-testament-2003"
+              ]
             },
             {
               "label": "Late composition",
               "text": "Israel Finkelstein and Neil Asher Silberman argued that the stories reflect the world of the first millennium BC, when they were written down.",
-              "sources": ["wikipedia-the-bible-unearthed"]
+              "sources": [
+                "wikipedia-the-bible-unearthed",
+                "finkelstein-silberman-bible-unearthed-2001"
+              ]
             }
           ]
         },
@@ -1985,9 +2034,27 @@
           "sources": ["wikipedia-abraham-in-islam"]
         },
         {
-          "text": "Some scholars argue that the term Abrahamic religions can mislead, because it suggests a common ground in history and theology that does not hold up on closer study.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-abrahamic-religions"]
+          "text": "Whether the term Abrahamic religions helps or misleads is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-abrahamic-religions",
+            "levenson-inheriting-abraham-2012"
+          ],
+          "positions": [
+            {
+              "label": "A label that misleads",
+              "text": "Some scholars, Jon Levenson among them, argue that it suggests a shared Abraham and a common ground that each tradition, read closely, does not hold.",
+              "sources": [
+                "levenson-inheriting-abraham-2012",
+                "wikipedia-abrahamic-religions"
+              ]
+            },
+            {
+              "label": "A useful common name",
+              "text": "Others use it as a plain name for three faiths that each trace themselves to Abraham and worship one God.",
+              "sources": ["wikipedia-abrahamic-religions"]
+            }
+          ]
         },
         {
           "text": "Jewish tradition traces descent from Abraham through Isaac and Jacob; Arab tradition traces descent through Ishmael, and Islam counts both Ishmael and Isaac as prophets; Paul counts all who believe as Abraham's children.",
@@ -2089,12 +2156,15 @@
         {
           "text": "The enclosure over the traditional cave is generally credited to Herod the Great (ruled 37 to 4 BC) on the evidence of its masonry; the Byzantines built a church there, the Crusaders made it a church again, and Saladin made it a mosque in 1188.",
           "certainty": "consensus",
-          "sources": ["wikipedia-cave-of-the-patriarchs"]
+          "sources": [
+            "wikipedia-cave-of-the-patriarchs",
+            "wikipedia-herod-the-great"
+          ]
         },
         {
           "text": "The Mamluks barred Jews and Christians from the site, letting Jews climb only to the fifth and later the seventh step of an outside stair; after the Six-Day War the stair was destroyed.",
           "certainty": "consensus",
-          "sources": ["wikipedia-cave-of-the-patriarchs"]
+          "sources": ["wikipedia-cave-of-the-patriarchs", "wikipedia-hebron"]
         },
         {
           "text": "In 1929 Arab rioters killed some 64 to 67 Jews in Hebron.",
