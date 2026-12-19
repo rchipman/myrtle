@@ -277,12 +277,15 @@ export function LiftBook({
       return;
     }
     requestAnimationFrame(() =>
-      requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        // fit again: the screen may have changed height since rise began
+        const now = fit();
+        setScale(now);
         setAt({
-          t: `translate(0px, 0px) rotate(0deg) scale(${k})`,
+          t: `translate(0px, 0px) rotate(0deg) scale(${now})`,
           ease: true,
-        }),
-      ),
+        });
+      }),
     );
     turnRef.current = 0;
     const start = reduce() ? 0 : 560;
