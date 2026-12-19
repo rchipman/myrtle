@@ -8,6 +8,7 @@ import { KIND_LABEL } from "@/lib/entity-kind";
 import { todayLinks } from "@/lib/today-links";
 import type { MentionView } from "./mention-chip";
 import { HoverFacts } from "./hover-facts";
+import { MapCopy } from "./map-copy";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
 
@@ -79,7 +80,7 @@ export function MentionEntry({
         <OriginalName original={view.original} className="mt-2" />
       )}
       <HoverFacts facts={view.facts} className="mt-3" />
-      {map && <div className="mt-3">{map}</div>}
+      {map && <MapCopy className="mt-3">{map}</MapCopy>}
       {(view.glossary !== false || view.map) && (
         <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5">
           {view.glossary !== false && (

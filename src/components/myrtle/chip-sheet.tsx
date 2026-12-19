@@ -23,7 +23,9 @@ export function ChipSheet({
   const ref = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     const el = ref.current;
-    if (!el || shown) return;
+    // no popover support (Safari before 17): the chip can't open it anyway,
+    // and :popover-open would throw
+    if (!el || shown || !("showPopover" in el)) return;
     // opened before the page hydrated
     if (el.matches(":popover-open")) {
       setShown(true);

@@ -8,6 +8,7 @@ import { KIND_LABEL } from "@/lib/entity-kind";
 import { ChipHoverCard } from "./chip-hover-card";
 import { ChipSheet } from "./chip-sheet";
 import { HoverFacts } from "./hover-facts";
+import { MapCopy } from "./map-copy";
 import type { MentionView } from "./mention-chip";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
@@ -74,7 +75,7 @@ export function MentionCards({
         {!compact && view.original && (
           <OriginalName original={view.original} className="mt-2" />
         )}
-        {!compact && map && <span className="mt-2.5 block">{map}</span>}
+        {!compact && map && <MapCopy className="mt-2.5">{map}</MapCopy>}
         <span className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1.5">
           {view.glossary !== false && (
             <Link
