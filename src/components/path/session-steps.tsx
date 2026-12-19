@@ -23,6 +23,9 @@ import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
+import { useBoardSound } from "./board-sound";
+import { SoundMix } from "@/components/bible/sound-mix";
+import { MusicNote } from "@/components/bible/music-note";
 import type { StopScript } from "@/lib/content/stop-narration";
 import type { StopSound } from "@/lib/content/path-stops";
 
@@ -97,9 +100,13 @@ export function SessionSteps({
   overline,
   session,
   narration,
+  sound,
 }: {
   /** Where the path is narrated: the stop read aloud from its foot bar. */
-  narration?: { script: StopScript; sound?: StopSound; road: RoadStop[] };
+  narration?: { script: StopScript; road: RoadStop[] };
+  /** What plays under the stop: its music and scene, carried on from the
+   * board under the deck (path-sound-under-deck). */
+  sound?: StopSound;
   /** The stop's id: a deck that arrives from the board slides up. */
   session?: string;
   steps: SessionStep[];
@@ -133,6 +140,7 @@ export function SessionSteps({
     [allSteps, skipped],
   );
   const reviewShown = steps.some((s) => s.id === "review");
+  const beds = useBoardSound(sound, true);
   const [wanted, setIndex] = useState(0);
   // The records can arrive after the hash set the step (a reload on
   // #reflect), shortening the list under it: never point past the end.
@@ -244,13 +252,21 @@ export function SessionSteps({
 
   const here = steps[index];
   const after = steps[index + 1];
-  // What the arrow keys do: the same as the buttons showing.
+  // What the arrow keys do: the same as the buttons showing. The first move
+  // through the deck lets the stop's sound in (a tap or a key: the
+  // browser's rule), as the first move along the board does.
   const onForward = waiting
     ? null
     : moreInside
-      ? () => turn(1)
+      ? () => {
+          beds.start();
+          turn(1);
+        }
       : after
-        ? () => go(index + 1)
+        ? () => {
+            beds.start();
+            go(index + 1);
+          }
         : null;
   const onBack = backInside
     ? () => turn(-1)
@@ -330,7 +346,7 @@ export function SessionSteps({
               {narration && session && (
                 <StopNarrator
                   script={narration.script}
-                  sound={narration.sound}
+                  beds={beds}
                   road={narration.road}
                   stepIds={steps.map((st) => st.id)}
                   index={index}
@@ -341,12 +357,40 @@ export function SessionSteps({
                   label={title}
                 />
               )}
+              {!narration && (beds.music || beds.scene) && (
+                // a stop not read aloud: the levels alone, as on the board
+                <span className="flex items-center font-ui" data-side-action>
+                  <SoundMix
+                    id="stop-sound"
+                    heading="Under the stop"
+                    voice={false}
+                    end
+                    mix={beds.mix}
+                    onLevel={beds.setLevel}
+                    music={beds.music}
+                    sound={beds.scene}
+                    draft={beds.draft}
+                    playing={beds.started}
+                    className="size-11"
+                  />
+                </span>
+              )}
+              {!narration && beds.note && (
+                <MusicNote
+                  piece={beds.note.piece}
+                  shown={beds.note.shown}
+                  className="pointer-events-none fixed bottom-20 left-4 sm:absolute"
+                />
+              )}
               {here.foot}
             </span>
             {waiting ? null : moreInside ? (
               <button
                 type="button"
-                onClick={() => turn(1)}
+                onClick={() => {
+                  beds.start();
+                  turn(1);
+                }}
                 className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
               >
                 <span className={ARROW_ONLY}>
@@ -363,7 +407,10 @@ export function SessionSteps({
             ) : after ? (
               <button
                 type="button"
-                onClick={() => go(index + 1)}
+                onClick={() => {
+                  beds.start();
+                  go(index + 1);
+                }}
                 className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
               >
                 <span className={ARROW_ONLY}>

@@ -6,8 +6,9 @@
  * and turns to the next step as each ends, turning an idea's cards as its
  * clip goes; at the end of the stop it carries on to the next one, along the
  * board, and that stop starts by itself, its welcome left out. The beds are
- * the board's (useBoardSound): the stop's music and scene, quiet while the
- * narration pauses, handed on to the next stop. It all runs on the app's
+ * the stop page's (useBoardSound, path-sound-under-deck): the stop's music
+ * and scene, under the deck whether or not it is read aloud, lower while the
+ * narrator speaks, handed on to the next stop. It all runs on the app's
  * one sound controller: the levels, now playing and the queue of stops.
  *
  * One audio element for the whole visit: an iPhone lets a page play only
@@ -17,12 +18,11 @@ import { useEffect, useRef, useState } from "react";
 import { PlayRing } from "@/components/myrtle/play-ring";
 import { SoundMix } from "@/components/bible/sound-mix";
 import { MusicNote } from "@/components/bible/music-note";
-import { useBoardSound } from "./board-sound";
+import type { BoardSound } from "./board-sound";
 import * as soundCtl from "@/lib/sound/controller";
 import { useProgress } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
 import type { FlowSnapshot } from "@/lib/flow";
-import type { StopSound } from "@/lib/content/path-stops";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 
 /** The next stop to start by itself, kept for the move along the board. */
@@ -54,7 +54,7 @@ export function StopNarrator({
   go,
   flow,
   turn,
-  sound,
+  beds,
   session,
   label,
   road,
@@ -67,7 +67,8 @@ export function StopNarrator({
   /** The sequence inside the step showing (an idea's cards). */
   flow: FlowSnapshot | null;
   turn: (dir: 1 | -1) => void;
-  sound?: StopSound;
+  /** The stop's beds, kept by the page under the deck. */
+  beds: BoardSound;
   session: string;
   /** The stop's title, for now playing. */
   label: string;
@@ -80,7 +81,6 @@ export function StopNarrator({
   // (set on arrival, so the server's page and the first render agree)
   const [onward, setOnward] = useState(false);
   const [playing, setPlaying] = useState(false);
-  const beds = useBoardSound(sound, !playing);
   const [part, setPart] = useState(0);
   // how far into the part, in ms; a restart of the same part bumps `take`
   const [into, setInto] = useState(0);

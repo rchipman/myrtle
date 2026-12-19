@@ -710,11 +710,12 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     })),
     seeRef: session.seeIt?.ref,
   });
+  // what plays under the stop, narrated or not (path-sound-under-deck)
+  const sound =
+    pathStops(path.id).find((s) => s.id === session.id)?.sound ??
+    stopSound(ideas.flatMap((k) => k.verses ?? []));
   const narration = script && {
     script,
-    sound:
-      pathStops(path.id).find((s) => s.id === session.id)?.sound ??
-      stopSound(ideas.flatMap((k) => k.verses ?? [])),
     road: side
       ? []
       : path.sessions.map((s) => ({
@@ -738,6 +739,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             session={session.id}
             steps={steps}
             narration={narration}
+            sound={sound}
             backHref={pathHref(path.id)}
             backLabel={path.title}
             title={session.title}

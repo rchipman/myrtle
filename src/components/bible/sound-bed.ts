@@ -36,6 +36,8 @@ const LEVEL = 0.4;
 const FADE = 2.5;
 /** Seconds to follow a slider. */
 const NUDGE = 0.15;
+/** Seconds to sink under a page or a voice, or rise back (path-sound-under-deck). */
+const GLIDE = 1.2;
 
 type Track = {
   el: HTMLAudioElement;
@@ -61,6 +63,16 @@ const handing: Partial<Record<BedKind, number>> = {};
 const owner: Partial<Record<BedKind, symbol>> = {};
 /** How long the next chapter has to start before the bed fades out. */
 const HANDOFF_MS = 9000;
+/** How far each layer was last ducked, so a change of duck glides. */
+const ducked: Partial<Record<BedKind, number>> = {};
+
+/** A page that plays the beds is about to give way to another that may take
+ * them up (a Path stop's deck and its board): every layer playing waits for
+ * it, as one chapter's bed waits for the next. */
+export function handOffBeds() {
+  for (const kind of ["music", "sound"] as const)
+    if (lastClip[kind]) handing[kind] = Date.now() + HANDOFF_MS;
+}
 /**
  * So a long stretch doesn't wear one piece thin (Rob, 2026-12-08: "we dont
  * want one song to repeat more than 3 times maybe before it fades to
@@ -156,6 +168,7 @@ export function useSoundBed({
   verse,
   playing,
   level: slider,
+  duck = 1,
 }: {
   kind: BedKind;
   beds: Bed[];
@@ -163,6 +176,8 @@ export function useSoundBed({
   playing: boolean;
   /** The reader's slider for this layer; 0 is off. */
   level: number;
+  /** How far under the page it sits, 0 to 1 (1: as the slider says). */
+  duck?: number;
 }) {
   // the app-wide mute (lib/sound/controller.ts) quiets every bed
   const muted = useSound().muted;
@@ -205,20 +220,27 @@ export function useSoundBed({
       audioContext();
       track(want);
     }
-    // a new clip crossfades; the same clip follows the slider at once
-    const secs = lastClip[kind] === want?.id ? NUDGE : FADE;
+    // a new clip crossfades; the same clip follows the slider at once, and
+    // sinks or rises more slowly when only the duck changed
+    const secs =
+      lastClip[kind] !== want?.id
+        ? FADE
+        : (ducked[kind] ?? 1) !== duck
+          ? GLIDE
+          : NUDGE;
     lastClip[kind] = want?.id;
+    ducked[kind] = duck;
     setLayer(kind, want?.id);
     for (const [id, t] of tracks)
       if (t.kind === kind)
         fade(
           t,
-          id === want?.id ? Math.min(want.gain, 1.5) * LEVEL * level : 0,
+          id === want?.id ? Math.min(want.gain, 1.5) * LEVEL * level * duck : 0,
           secs,
         );
-    // the bed changes with the clip wanted and the slider, nothing else
+    // the bed changes with the clip wanted, the slider and the duck
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [want?.id, level, playing]);
+  }, [want?.id, level, playing, duck]);
 
   // count how long the piece has been heard; past its fill, move on in its mood
   useEffect(() => {
