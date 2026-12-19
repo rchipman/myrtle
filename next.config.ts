@@ -65,6 +65,18 @@ const config = (phase: string): NextConfig => ({
     "127.0.0.1",
     ...(process.env.DEV_TAILNET_HOST ? [process.env.DEV_TAILNET_HOST] : []),
   ],
+  // A child sitemap may only list pages at or below its own folder
+  // (sitemaps.org), so each kind's sitemap is served from the root as
+  // /sitemap-books.xml; the files live at /sitemaps/[kind] (seo-sitemap-split).
+  rewrites() {
+    return [
+      {
+        source:
+          "/sitemap-:kind(pages|books|ideas|chapters|sheets|reference|dives|paths).xml",
+        destination: "/sitemaps/:kind.xml",
+      },
+    ];
+  },
   // Threads became Paths (Rob, 2026-12-06): one theme, person or place
   // through the Bible, walked step by step.
   redirects() {

@@ -68,10 +68,24 @@ async function get(path, method = "GET") {
 // /sitemap.xml is an index of one sitemap per page kind (seo-sitemap-split).
 const locs = (xml) =>
   [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
-const index = (await get("/sitemap.xml")).body;
+async function sitemap(path) {
+  const r = await get(path);
+  if (r.status !== 200 || !/<(urlset|sitemapindex)/.test(r.body))
+    throw new Error(
+      `${base}${path}: ${r.status} ${r.error ?? "not a sitemap"}`,
+    );
+  return r.body;
+}
+const index = await sitemap("/sitemap.xml");
 let pages = index.includes("<sitemapindex")
   ? (
-      await Promise.all(locs(index).map(async (p) => locs((await get(p)).body)))
+      await Promise.all(
+        locs(index).map(async (p) => {
+          const found = locs(await sitemap(p));
+          if (!found.length) throw new Error(`no pages in ${base}${p}`);
+          return found;
+        }),
+      )
     ).flat()
   : locs(index);
 if (!pages.length) throw new Error(`no pages in ${base}/sitemap.xml`);

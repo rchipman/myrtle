@@ -41,7 +41,9 @@ export const SITEMAP_KINDS = [
   "paths",
 ] as const;
 export type SitemapKind = (typeof SITEMAP_KINDS)[number];
-export const sitemapHref = (kind: SitemapKind) => `/sitemaps/${kind}.xml`;
+/** Served from the root (a rewrite in next.config.ts), since a sitemap may
+ * only list pages at or below its own folder. */
+export const sitemapHref = (kind: SitemapKind) => `/sitemap-${kind}.xml`;
 
 type Entry = { path: string; files: string[] };
 
@@ -72,7 +74,11 @@ const ENTITY_DIR: Record<string, string> = {
 function entries(kind: SitemapKind): Entry[] {
   switch (kind) {
     case "pages": {
-      const out: Entry[] = SECTIONS.map((path) => ({ path, files: [] }));
+      // The main path's page (/path) is listed with the paths when visible.
+      const paths = new Set(visiblePaths().map((p) => pathHref(p.id)));
+      const out: Entry[] = SECTIONS.filter((path) => !paths.has(path)).map(
+        (path) => ({ path, files: [] }),
+      );
       out.push({
         path: "/about/hard-stories",
         files: ["content/hard-chapters.json"],
@@ -195,15 +201,12 @@ export function sitemapXml(kind: SitemapKind): Response {
   );
 }
 
-/** The index: each kind's sitemap, dated by its newest page. */
+/** The index: each kind's sitemap. Undated: an index lastmod means the
+ * sitemap file changed, which a dropped page changes without a new date. */
 export function sitemapIndexXml(): Response {
-  const maps = SITEMAP_KINDS.map((kind) => {
-    const dates = sitemapPages(kind)
-      .map((p) => p.lastmod)
-      .filter(Boolean) as string[];
-    const latest = dates.sort().at(-1);
-    return `<sitemap><loc>${SITE_URL}${sitemapHref(kind)}</loc>${latest ? `<lastmod>${latest}</lastmod>` : ""}</sitemap>`;
-  }).join("\n");
+  const maps = SITEMAP_KINDS.map(
+    (kind) => `<sitemap><loc>${SITE_URL}${sitemapHref(kind)}</loc></sitemap>`,
+  ).join("\n");
   return new Response(
     `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${maps}\n</sitemapindex>\n`,
     { headers: XML },
