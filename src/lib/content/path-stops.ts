@@ -92,6 +92,11 @@ export type StopSound = {
 export type PathScene = {
   band: string;
   weather?: "storm" | "underwater" | "waves" | "crowd";
+  /** The sound of the scene (a sound clip in data/audio/beds.json), where the
+   * stop's chapter has none or the wrong one. */
+  sound?: string;
+  /** The music, where the stop's chapter has none. */
+  music?: string;
 };
 const SCENES = pathScenes as unknown as Record<
   string,
@@ -252,7 +257,7 @@ export function pathStops(pathId?: string): PathStop[] {
       ...withSound(
         stopSound(
           s.ideaViews.flatMap((k) => k.verses ?? []),
-          SCENES[path.id]?.[s.id]?.weather,
+          SCENES[path.id]?.[s.id],
         ),
       ),
     };
@@ -264,11 +269,12 @@ const withSound = (sound?: StopSound) => (sound ? { sound } : {});
 /**
  * A stop's sound: the music and the sound of the scene its first verse plays
  * under when the chapter is read aloud (data/audio/beds.json), so the board
- * and Read agree; a stop with weather (a storm, the sea) has that sound.
+ * and Read agree; a stop with weather (a storm, the sea) has that sound, and
+ * a stop's own sound or music (content/path-scenes.json) comes before both.
  */
 export function stopSound(
   verses: string[],
-  weather?: PathScene["weather"],
+  look?: Pick<PathScene, "weather" | "sound" | "music">,
 ): StopSound | undefined {
   let music: BedClip | undefined;
   let scene: BedClip | undefined;
@@ -289,8 +295,11 @@ export function stopSound(
     draft = status !== "approved";
     break;
   }
-  const weathered = weather && bedClip(weather);
-  if (weathered) scene = weathered;
+  const own = (id?: string) => (id ? bedClip(id) : undefined);
+  scene = own(look?.sound) ?? own(look?.weather) ?? scene;
+  music = own(look?.music) ?? music;
+  // A stop's own pick is not yet heard in place either.
+  if (look?.sound || look?.music) draft = true;
   const pieces = Object.fromEntries(
     [music?.id, ...(music?.list ?? []).map((c) => c.id)].flatMap((id) => {
       const p = id && clipPiece(id);

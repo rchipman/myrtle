@@ -3,6 +3,11 @@
   "title": "The Whole Story",
   "summary": "The Bible's grand story in order, one short step at a time, from creation through Israel's kings and exile to the birth, death and rising of Jesus, then on to the early church and Revelation.",
   "kind": "whole-story",
+  "structure": {
+    "name": "Promise and fulfillment",
+    "why": "God makes promises to Noah, Abraham, Israel and David, and the story is how he keeps them. Each covenant, a binding promise, builds on the one before, and Christians see them all meet in Jesus."
+  },
+  "lesson": "The Bible tells one story about one God. He makes promises to Noah, Abraham, Israel and David, and he keeps them, though his people often break their side. At Sinai he says who he is: compassionate, gracious, slow to anger, abounding in loving devotion, and not blind to wrong. The flood, the conquest and the exile are in the story, and they are hard. Christians believe this same God is seen most clearly in Jesus, and that the story ends with God at home with his people.",
   "scene": "scene-creation",
   "arcs": [
     {
@@ -93,6 +98,9 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:001.The_Creation_of_Light.jpg",
         "focus": [0.3, 0.2],
         "status": "draft"
+      },
+      "bridge": {
+        "after": "Genesis shows God walking in the garden with the people he made, and this stop ends with them outside it. He clothes them before they go, and he does not stop speaking to them. The rest of the Bible tells how God goes about bringing people back to himself."
       }
     },
     {
@@ -183,6 +191,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edward_Hicks,_American_-_Noah's_Ark_-_Google_Art_Project.jpg",
         "focus": [0.6, 0.4],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Outside the garden, the harm spreads from one family to the whole earth. Genesis says God sees the violence and is grieved to his heart. What follows is one of the hardest stories in the Bible, and it is also where the Bible first uses the word covenant, a binding promise.",
+        "after": "The flood kills nearly everything that breathes, and Genesis does not soften that. When the water goes down, God binds himself by a promise to Noah and to every living creature that a flood will never again destroy the earth. People have not changed, as Babel shows, so the next promise starts small, with one family."
       }
     },
     {
@@ -285,6 +297,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tissot_The_Caravan_of_Abraham.jpg",
         "focus": [0.35, 0.7],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "The nations are scattered, and God seems far off. Then he speaks to one man, Abram, and makes a promise wide enough for all of them: a land, a family, and a blessing that will reach every family on earth.",
+        "after": "Abraham holds a promise he cannot yet see. On Moriah God asks him for his son, then stops his hand and provides a ram in the boy's place. Every stop from here shows this promise being carried, put at risk, or kept."
       }
     },
     {
@@ -354,6 +370,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tissot_Jacob_and_Rachel_at_the_Well.jpg",
         "focus": [0.5, 0.18],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "The promise passes from Abraham to Isaac, and then to the twin who should not have had it. Jacob cheats his brother and runs. On the road God meets him in a dream, repeats the promise anyway, and says he will be with Jacob wherever he goes.",
+        "after": "Jacob limps away from the Jabbok with a blessing and a new name, Israel. God has kept hold of a man who did little to deserve it, and the story will show that again and again. The promise now rests on his sons, twelve in the end, who are about to tear the family apart."
       }
     },
     {
@@ -433,6 +453,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tissot_Joseph_Makes_Himself_Known_to_His_Brethren.jpg",
         "focus": [0.42, 0.3],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Twelve brothers carry the promise now, and they are jealous of one another. They sell Joseph as a slave into Egypt. Genesis keeps saying one thing about him there: the Lord was with Joseph.",
+        "after": "Joseph tells his brothers that what they meant for harm, God meant for good, to keep many people alive. The family is safe, but it is in Egypt and not in the land God promised. Joseph dies asking that his bones be carried home when God keeps his word."
       }
     },
     {
@@ -541,6 +565,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lodewijk_de_Deyster_-_Moses_defends_the_daughters_of_Jethro.jpg",
         "focus": [0.45, 0.35],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Four hundred years pass, and the family has become a people, as God said it would. They are also slaves, and the promise of a land looks forgotten. Exodus says God hears their groaning and remembers his covenant with Abraham, Isaac and Jacob.",
+        "after": "At the burning bush God gives Moses his name and promises to be with him. He calls himself the God of Abraham, Isaac and Jacob: the same God, keeping the same word. Now that word has to face Pharaoh."
       }
     },
     {
@@ -630,6 +658,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crossing_the_Red_Sea,_Roslin,_1266.jpg",
         "focus": [0.6, 0.3],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "God has said he will bring his people out, and Pharaoh has said no. The plagues end with the death of Egypt's firstborn, a terrible night that Exodus tells plainly. Israel's households are passed over under the blood of a lamb.",
+        "after": "On the far shore the people sing that God leads the people he has redeemed with loving devotion. They are free, and a pillar of cloud and fire goes ahead of them. A rescued people still has to learn who rescued them, and that happens at a mountain."
       }
     },
     {
@@ -640,7 +672,7 @@
       "when": "Three months after Egypt",
       "recap": "Last time, Israel crossed the sea and Miriam led the song. Now the people walk into the desert, and soon they complain of thirst and hunger. God sends manna each morning. In the third month after leaving Egypt they reach Mount Sinai and camp in front of it, and the story follows Moses up the mountain.",
       "world": "The covenant at Sinai follows the shape of treaties between great kings and lesser ones in the ancient Near East. Like them, it opens with who the king is and what he has done, then sets out what he asks. A bull or calf was a familiar picture of divine power in Egypt and Canaan, which helps explain the golden calf. Some compare Deuteronomy with Hittite treaties, others with Assyrian ones from the 600s BC, so when that book was written is debated.",
-      "ideas": ["ten-words", "golden-calf"],
+      "ideas": ["ten-words", "golden-calf", "goodness-passes-by"],
       "seeIt": {
         "place": "mount-sinai",
         "ref": "Exod 19:1-2",
@@ -650,7 +682,11 @@
         "kind": "fact",
         "id": "where-is-sinai"
       },
-      "quizzes": ["ten-words-quiz", "golden-calf-quiz"],
+      "quizzes": [
+        "ten-words-quiz",
+        "golden-calf-quiz",
+        "goodness-passes-by-quiz"
+      ],
       "reflect": "The Ten Commandments begin with what God has already done. Why might rules start with a rescue?",
       "stamp": {
         "place": "SINAI"
@@ -714,6 +750,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cosimo_Rosselli_le_Tavole_della_Legge.jpg",
         "focus": [0.42, 0.55],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "God brings the people to the mountain where he first spoke to Moses, as he said he would. Here the promise made to one family becomes a covenant with a nation: he will be their God, and they will be his people.",
+        "after": "While Moses is on the mountain, the people break the covenant with a golden calf. God neither ends the story nor acts as if nothing happened. He tells Moses who he is: compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness, forgiving, yet not leaving the guilty unpunished. The Bible keeps returning to these words, and God has a tent made so he can live among his people."
       }
     },
     {
@@ -811,6 +851,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stoning_of_Moses,_Joshua_and_Caleb_MET_sf24-144-1.jpg",
         "focus": [0.5, 0.45],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "God now lives in a tent among his people, and the cloud leads them to the edge of the land promised to Abraham. All that is left is to walk in.",
+        "after": "When the people refuse, Moses prays God's own words back to him: slow to anger and abounding in loving devotion. God forgives and the promise holds, but that generation dies in the desert and their children inherit it. On the plains of Moab, Moses tells those children to love the Lord with all their heart, because he is the faithful God who keeps his covenant."
       }
     },
     {
@@ -903,6 +947,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Fouquet._La_Prise_de_J%C3%A9richo_par_Josu%C3%A9_(enluminure,_d%C3%A9tails).jpg",
         "focus": [0.5, 0.4],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "The land was promised to Abraham when he owned none of it. Now his descendants cross the Jordan to receive it. The way in is by war, and this is one of the hardest parts of the Bible to read.",
+        "after": "The book of Joshua says Israel killed everyone in Jericho, men and women, young and old, and spared only Rahab and her family. The Bible gives its own reasons, and readers in every age have still found it hard. Joshua ends by saying that not one of God's good promises had failed, and by asking the people whether they will keep their side."
       }
     },
     {
@@ -976,6 +1024,10 @@
         "focus": [0.5, 0.6],
         "alt": "A sketch of Gideon in the winepress.",
         "status": "draft"
+      },
+      "bridge": {
+        "before": "God has kept his promise of a land. The covenant asked something of Israel as well, and the next generation forgets it.",
+        "after": "Each time the people cry out, God is moved by their groaning and sends someone to save them. That is what slow to anger looks like across many lifetimes. Judges still ends in bloodshed, and with the line that there was no king and everyone did what was right in their own eyes."
       }
     },
     {
@@ -1083,6 +1135,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samuel_zalft_Saul_tot_koning,_RP-P-OB-45.852.jpg",
         "focus": [0.4, 0.5],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Judges closed by saying there was no king. Now the elders ask for one, and God tells Samuel that he himself is the king they are turning down. He gives them what they ask for all the same.",
+        "after": "Saul looked like a king and failed. David is chosen while he is still the youngest son, out with the sheep, because the Lord looks at the heart. The promise is about to gather itself into this one family from Bethlehem."
       }
     },
     {
@@ -1189,7 +1245,11 @@
           "section": "world"
         }
       ],
-      "status": "draft"
+      "status": "draft",
+      "bridge": {
+        "before": "David is king in Jerusalem and wants to build God a house in place of the tent. God turns the offer around. He will build David a house: a family whose throne will last forever.",
+        "after": "David abuses his power: he takes Bathsheba and has her husband killed, and the prophet Nathan names it to his face. David is forgiven and the promise is not taken back, but the child dies and the harm runs through his family for years. Psalm 103, which carries David's name in its heading, uses the words from Sinai: compassionate and gracious, slow to anger, abounding in loving devotion."
+      }
     },
     {
       "id": "wisdom-and-a-temple",
@@ -1291,6 +1351,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:084.The_Judgment_of_Solomon.jpg",
         "focus": [0.45, 0.2],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "The promise to David has two parts: a son on his throne, and a house for God's name. Solomon is the son, and he begins well.",
+        "after": "The cloud that filled the tent at Sinai fills the temple, and God lives among his people in the land he promised. Solomon prays to the God who keeps his covenant of loving devotion, and says that even the highest heaven cannot hold him. Nothing since the garden has looked so much like God and people at home together, and it does not last."
       }
     },
     {
@@ -1377,6 +1441,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steniging_van_Adoniram_Geschiedenis_van_Jerobeam_en_Rechabeam_(serietitel)_Historia_Roboam_et_Jeroboam_(serietitel)_Thesaurus_sacrarum_historiarum_veteris_testamenti,_elegantissimis_imaginibus_expressum_excellentissim,_RP-P-1995-26-30.jpg",
         "focus": [0.7, 0.45],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Solomon's heart turns to other gods, and after him the kingdom tears in two. For David's sake God leaves his family one tribe and a throne in Jerusalem, like a lamp he will not put out.",
+        "after": "On Carmel God answers with fire, and the people say that the Lord is God. Most of the kings go on as before, and God keeps sending prophets. One of them, Jonah, is sent to Nineveh, a great city of Assyria, and is angry when God spares it: he says he knew all along that God was gracious and compassionate, slow to anger."
       }
     },
     {
@@ -1492,6 +1560,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clay_Tablet_with_Cuneiform_Script_Announcing_Nebuchadnezzar's_Capture_of_Jerusalem.jpg",
         "focus": [0.5, 0.5],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "For nearly three hundred years God warns Israel and Judah through his prophets, telling them to turn back. The book of Joel puts the call in the old words: return to the Lord, because he is gracious and compassionate, slow to anger. Slow to anger does not mean never.",
+        "after": "Samaria falls to Assyria and then Jerusalem to Babylon; many are killed, the temple is burned, and most of the survivors are marched away. Before the end, the prophet Ezekiel sees God's glory rise and leave the temple. The land, the king and the house all seem lost, and still the prophet Jeremiah speaks of a new covenant written on hearts, and Lamentations says among the ruins that God's mercies never fail."
       }
     },
     {
@@ -1595,6 +1667,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raphael_-_Ezekiel's_Vision.jpg",
         "focus": [0.5, 0.15],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "The people are in Babylon with no land, no temple and no king on David's throne. The question is whether the promise, and the God who made it, stayed behind in the ruins.",
+        "after": "God is in Babylon too. A fourth figure walks in the furnace with the three friends, and Ezekiel sees God's glory beside a river far from Jerusalem. In the valley of dry bones God promises to bring his people home and put his Spirit in them, and later in the same chapter to set his dwelling place among them forever."
       }
     },
     {
@@ -1694,6 +1770,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:108.Nehemiah_Views_the_Ruins_of_Jerusalem's_Walls.jpg",
         "focus": [0.35, 0.4],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Jeremiah had said the exile would last about seventy years. The book of Ezra opens by saying that the Lord stirred the spirit of Cyrus so that Jeremiah's word would come true.",
+        "after": "The people are home, and in a long prayer in Nehemiah 9 they call God by the Sinai words again: gracious and compassionate, slow to anger and rich in loving devotion. Much is still missing. A foreign empire rules, no son of David is king, and Ezra does not say that the cloud filled this temple as it filled Solomon's, so the Old Testament closes with the promises open and the people waiting."
       }
     },
     {
@@ -1833,6 +1913,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gherardo_delle_Notti_o_Gheritt_van_Hontorst_-_Adorazione_del_Bambino_-_Google_Art_Project.jpg",
         "focus": [0.55, 0.7],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Four hundred years pass, nearly all of them under foreign rulers, and the promises to Abraham and David are still open. In Luke, the angel's message and Mary's song name them both: the throne of David, and the mercy promised to Abraham.",
+        "after": "John says the Word became flesh and made his dwelling among us, full of grace and truth. He adds that no one has ever seen God, and that the Son has made him known. In John's telling, the God who lived in a tent and then a temple is now among his people as one of them."
       }
     },
     {
@@ -1912,6 +1996,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Calling_of_Saint_Peter_and_Saint_Andrew_(Vocation_de_Saint_Pierre_et_Saint_Andr%C3%A9)_-_James_Tissot_-_overall.jpg",
         "focus": [0.35, 0.4],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "The child grows up out of sight in Nazareth. When he steps forward it is at the Jordan, the river Israel once crossed to enter the land.",
+        "after": "At the river a voice calls Jesus the beloved Son. In Galilee he announces that the time is fulfilled and God's kingdom has come near, and fishermen leave their nets to go with him. What kind of king he is, and what he shows about God, is the next thing to see."
       }
     },
     {
@@ -1992,6 +2080,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl_Bloch_-_The_Sermon_on_the_Mount.jpg",
         "focus": [0.68, 0.3],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Jesus has said the kingdom is near, and the crowds want to know what it is like. He tells them he has not come to do away with the Law or the Prophets but to fulfill them.",
+        "after": "Jesus tells people to love their enemies because that is what their Father is like: he sends sun and rain on the good and the evil alike. His story of a father who runs to meet a lost son gives the God of Sinai, compassionate and slow to anger, in a picture anyone can hold. The God he describes is the one Moses met."
       }
     },
     {
@@ -2059,6 +2151,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrega_de_las_llaves_a_San_Pedro_(Perugino).jpg",
         "focus": [0.45, 0.7],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "People have heard Jesus teach and watched what he does, and their guesses are all names from the old story: Elijah, one of the prophets, John the Baptist. Now he asks his own friends.",
+        "after": "Peter calls him the Christ, the anointed king promised to David's line. At once Jesus begins to say that this king will suffer, be killed and rise again. At the tomb of Lazarus he weeps, and then he calls a dead man out; the road now turns toward Jerusalem."
       }
     },
     {
@@ -2162,6 +2258,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christ_carrying_the_Cross,_by_Pieter_Bruegel_(I).jpg",
         "focus": [0.47, 0.5],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "It is Passover, the feast of the lamb and of the night Israel left Egypt. At the table in John's Gospel, Jesus says that whoever has seen him has seen the Father. In Luke he takes the cup and calls it the new covenant in his blood, words Christians hear as Jeremiah's promise of a new covenant.",
+        "after": "Jesus is crucified, and the Gospels say the curtain of the temple was torn in two. Christians see both halves of the Sinai words held together at the cross: wrong is not waved away, and mercy is given at God's own cost. Christian traditions explain how in different ways, and all of them put this at the center."
       }
     },
     {
@@ -2259,6 +2359,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Resurrection_of_Christ_and_Women_at_the_Tomb_(Cell_8)_-_WGA00542.jpg",
         "focus": [0.5, 0.2],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "The one Peter called the Christ is dead and buried, and his followers have scattered. They had hoped he was the king promised to David's line, and if the story ends here, that hope ends with it.",
+        "after": "The risen Jesus tells his followers that everything written about him in the Law, the Prophets and the Psalms had to be fulfilled. He sends them to all nations, the same nations promised a blessing through Abraham, and says he will be with them always. A story that began with one family for the sake of every family now turns outward."
       }
     },
     {
@@ -2365,6 +2469,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_(Venice)_-_Discesa_dello_Spirito_Santo_di_Tiziano_(1555).jpg",
         "focus": [0.5, 0.45],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Jesus has said he will be with his followers, and he has told them to wait in Jerusalem for what the Father promised.",
+        "after": "Peter tells the crowd this is what the prophet Joel spoke of, God's Spirit poured out on all people, and the promise is for them, their children and all who are far off. God's presence, which filled a tent and a temple, now rests on ordinary men and women too. Stephen tells the council the Most High does not live in houses made by hands; he is stoned, praying the Lord not to hold it against his killers."
       }
     },
     {
@@ -2456,6 +2564,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Vision_of_Cornelius_the_Centurion_-_Walters_372492.jpg",
         "focus": [0.45, 0.5],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Persecution scatters the believers, and the news goes with them. So far nearly all of them are Jews, and the promise to Abraham spoke of every family on earth.",
+        "after": "The man who hunted the church is chosen to carry Jesus' name to the nations. The Spirit falls on a Roman soldier's household while Peter is still speaking, and Peter says he now sees that God shows no favoritism. The promise to Abraham, blessing for all peoples, is being kept in the open."
       }
     },
     {
@@ -2567,6 +2679,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_St._Paul_in_Prison.jpg",
         "focus": [0.6, 0.3],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "If the nations are coming in, must they become Jews first? The church meets in Jerusalem and says no. Paul travels from city to city with one message: what God promised to the ancestors, he has fulfilled by raising Jesus.",
+        "after": "Acts ends with Paul in Rome under guard, teaching about Jesus without hindrance. Paul writes that all God's promises find their Yes in Christ. The letter to the Colossians calls Jesus the image of the invisible God, and Hebrews calls him the exact representation of God's nature."
       }
     },
     {
@@ -2738,6 +2854,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_-_Adoration_of_the_Mystic_Lamb.jpg",
         "focus": [0.5, 0.32],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "Most scholars place John's vision about a generation after Jesus, when the temple in Jerusalem had been destroyed and the churches were small and under pressure. It is fair to ask whether the promise is still being kept.",
+        "after": "John is told to look for the Lion of Judah, the Root of David, and what he sees is a Lamb that looks as if it had been killed, standing at the throne. The promise to David and the Passover lamb meet in one figure, and he walks among the lampstands that stand for the churches. Christians read Revelation in several ways, and they share this picture at its center."
       }
     },
     {
@@ -2818,6 +2938,10 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dore_nwe_jeruzalem_grt.jpg",
         "focus": [0.35, 0.5],
         "status": "draft"
+      },
+      "bridge": {
+        "before": "One thing from the first page is still missing: God living with people as he did in the garden. John's vision ends there.",
+        "after": "A voice from the throne says that God's dwelling is now with people, and that they will be his people and he will be their God, the covenant words from Sinai. The city has no temple, because God and the Lamb are its temple, and the tree of life grows again with leaves for the healing of the nations. The garden's door is open, and the promise that began with one family has reached them all."
       }
     }
   ],

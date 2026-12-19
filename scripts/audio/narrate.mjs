@@ -1,0 +1,288 @@
+#!/usr/bin/env node
+// Voice a path's narration in the Whole Story voice (Gemini Flash TTS,
+// Sulafat) through the Gemini Batch API (half price). One clip per spoken
+// line; a line is re-voiced only when its words change.
+//
+// What is spoken, per stop: the narration file's lines (content/paths/
+// narration/<path>.json: welcome, arcIntro, picture, leadIns, quizIntro,
+// explorerRecap, handoff), plus, read straight from the path so they never
+// drift from the page: the bridge before and after, the Reflect question,
+// and each idea's deck text (its body). Per path: the award, arc awards and
+// the closing lesson.
+//
+// Usage:
+//   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
+//   node --env-file=.env scripts/audio/narrate.mjs submit <path> [--only <prefix>]
+//   node --env-file=.env scripts/audio/narrate.mjs fetch <path> <batches/ID>
+//
+// Output: public/audio/paths/<path>/<key>.mp3 and the manifest
+// data/audio/narration/<path>.json ({ key: { src, hash, ms, text } }).
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdtempSync, rmSync } from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+const API = "https://generativelanguage.googleapis.com/v1beta";
+const MODEL = "gemini-3.8-flash-tts";
+const VOICE = "Sulafat";
+const STYLE =
+  "Read this aloud as the narrator of a Bible story path: warm and unhurried, between a grandmother telling a story and a lively teacher. Plain and clear, never preachy.";
+// ~2.5 words a second spoken; 25 audio tokens a second; Batch at $4.50/M
+// (half the $9/M list price through 2026-12-31).
+const WORDS_PER_SEC = 2.5;
+const USD_PER_SEC = (25 * 4.5) / 1e6;
+
+const read = (p) => JSON.parse(readFileSync(p, "utf8"));
+const [cmd, pathId, ...rest] = process.argv.slice(2);
+if (!cmd || !pathId) {
+  console.error("usage: narrate.mjs lines|submit|fetch <path> [...]");
+  process.exit(1);
+}
+
+/** Markdown and reference shorthand out, for the ear. */
+export function spoken(text) {
+  return text
+    .replace(/\*\*(.+?)\*\*/g, "$1")
+    .replace(/\*(.+?)\*/g, "$1")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const slug = (s) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+function ideaFile(id) {
+  for (const book of readdirBooks()) {
+    const f = `content/books/${book}/ideas/${id}.json`;
+    if (existsSync(f)) return f;
+  }
+  return null;
+}
+let books;
+function readdirBooks() {
+  books ??= execFileSync("ls", ["content/books"], { encoding: "utf8" })
+    .split("\n")
+    .filter(Boolean);
+  return books;
+}
+
+/** Every line the path speaks, keyed `<stop>/<part>`, `_path/<part>`, `_idea/<id>`. */
+function lines() {
+  const p = read(`content/paths/${pathId}.json`);
+  const n = read(`content/paths/narration/${pathId}.json`);
+  const out = [];
+  const add = (key, text) => text && out.push({ key, text: spoken(text) });
+  add("_path/award", n.award);
+  for (const [arc, t] of Object.entries(n.arcAwards ?? {}))
+    add(`_path/arc-${arc}`, t);
+  add("_path/lesson", p.lesson);
+  const stops = [...p.sessions, ...(p.sideStops ?? [])];
+  const ideas = new Set();
+  for (const s of stops) {
+    const say = n.stops?.[s.id] ?? {};
+    for (const part of ["welcome", "arcIntro", "picture"])
+      add(`${s.id}/${slug(part)}`, say[part]);
+    add(`${s.id}/bridge-before`, s.bridge?.before);
+    for (const [ref, t] of Object.entries(say.leadIns ?? {}))
+      add(`${s.id}/lead-in-${slug(ref)}`, t);
+    for (const part of ["quizIntro", "explorerRecap"])
+      add(`${s.id}/${slug(part)}`, say[part]);
+    add(`${s.id}/bridge-after`, s.bridge?.after);
+    add(`${s.id}/reflect`, s.reflect);
+    add(`${s.id}/handoff`, say.handoff);
+    for (const id of s.ideas ?? []) ideas.add(id);
+  }
+  for (const id of ideas) {
+    const f = ideaFile(id);
+    if (!f) throw new Error(`idea ${id} not found`);
+    const idea = read(f);
+    add(`_idea/${id}`, [idea.title + ".", ...(idea.body ?? [])].join(" "));
+  }
+  return out;
+}
+
+const hash = (t) =>
+  createHash("sha256")
+    .update(`${MODEL}|${VOICE}|${STYLE}|${t}`)
+    .digest("hex")
+    .slice(0, 16);
+const manifestFile = `data/audio/narration/${pathId}.json`;
+const manifest = () => (existsSync(manifestFile) ? read(manifestFile) : {});
+
+function todo(only) {
+  const m = manifest();
+  return lines().filter(
+    (l) =>
+      (!only || l.key.startsWith(only)) &&
+      (m[l.key]?.hash !== hash(l.text) ||
+        !existsSync(path.join("public", m[l.key].src))),
+  );
+}
+
+function estimate(ls) {
+  const words = ls.reduce((a, l) => a + l.text.split(" ").length, 0);
+  const secs = words / WORDS_PER_SEC;
+  return { words, minutes: Math.round(secs / 60), usd: secs * USD_PER_SEC };
+}
+
+const key = process.env.GEMINI_API_KEY;
+const headers = { "Content-Type": "application/json", "x-goog-api-key": key };
+
+async function submit() {
+  const only = rest[rest.indexOf("--only") + 1] ?? null;
+  const ls = todo(rest.includes("--only") ? only : null);
+  if (!ls.length)
+    return console.log("Nothing to voice: every clip is current.");
+  if (/pro/i.test(MODEL)) throw new Error("Myrtle voices on Flash only.");
+  const requests = ls.map((l) => ({
+    request: {
+      contents: [{ parts: [{ text: `${STYLE}\n\n${l.text}` }] }],
+      generationConfig: {
+        responseModalities: ["AUDIO"],
+        speechConfig: {
+          voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE } },
+        },
+      },
+    },
+    metadata: { key: l.key },
+  }));
+  const res = await fetch(`${API}/models/${MODEL}:batchGenerateContent`, {
+    method: "POST",
+    headers,
+    body: JSON.stringify({
+      batch: {
+        display_name: `myrtle-narration-${pathId}`,
+        input_config: { requests: { requests } },
+      },
+    }),
+  });
+  const job = await res.json();
+  if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
+  const e = estimate(ls);
+  console.log(
+    `${job.name}: ${ls.length} clips, ~${e.minutes} min, ~$${e.usd.toFixed(2)}`,
+  );
+  console.log(
+    `then: node --env-file=.env scripts/audio/narrate.mjs fetch ${pathId} ${job.name}`,
+  );
+}
+
+async function fetchBatch() {
+  const name = rest[0];
+  let job;
+  for (;;) {
+    job = await (await fetch(`${API}/${name}`, { headers })).json();
+    const state = job.metadata?.state ?? job.state ?? "";
+    if (/SUCCEEDED/.test(state)) break;
+    if (/FAILED|CANCELLED|EXPIRED/.test(state))
+      throw new Error(`${name}: ${state}`);
+    console.log(new Date().toISOString().slice(11, 19), state);
+    await new Promise((r) => setTimeout(r, 60_000));
+  }
+  const out = job.response ?? job.metadata?.output ?? {};
+  let list = out.inlinedResponses ?? [];
+  if (!Array.isArray(list)) list = list.inlinedResponses ?? [];
+  const byKey = new Map(lines().map((l) => [l.key, l]));
+  const m = manifest();
+  const tmp = mkdtempSync(
+    path.join(process.env.CLAUDE_JOB_DIR ?? os.tmpdir(), "narrate-"),
+  );
+  const dir = `public/audio/paths/${pathId}`;
+  let saved = 0;
+  for (const r of list) {
+    const k = r.metadata?.key;
+    const part = r.response?.candidates?.[0]?.content?.parts?.find(
+      (p) => p.inlineData ?? p.inline_data,
+    );
+    const data = part && (part.inlineData ?? part.inline_data);
+    if (!k || !data) {
+      console.error(
+        `${k}: no audio`,
+        JSON.stringify(r.error ?? r).slice(0, 200),
+      );
+      continue;
+    }
+    const rate = Number(/rate=(\d+)/.exec(data.mimeType ?? "")?.[1] ?? 24000);
+    const pcm = path.join(tmp, "clip.pcm");
+    writeFileSync(pcm, Buffer.from(data.data, "base64"));
+    const file = `${dir}/${k.replace("/", "--")}.mp3`;
+    mkdirSync(path.dirname(file), { recursive: true });
+    execFileSync("ffmpeg", [
+      "-y",
+      "-loglevel",
+      "error",
+      "-f",
+      "s16le",
+      "-ar",
+      String(rate),
+      "-ac",
+      "1",
+      "-i",
+      pcm,
+      "-af",
+      "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,loudnorm=I=-16:TP=-1.5",
+      "-ar",
+      "24000",
+      "-ac",
+      "1",
+      "-b:a",
+      "48k",
+      file,
+    ]);
+    const ms = Math.round(
+      Number(
+        execFileSync(
+          "ffprobe",
+          [
+            "-v",
+            "error",
+            "-show_entries",
+            "format=duration",
+            "-of",
+            "csv=p=0",
+            file,
+          ],
+          { encoding: "utf8" },
+        ),
+      ) * 1000,
+    );
+    const line = byKey.get(k);
+    m[k] = {
+      src: `/${file.replace(/^public\//, "")}`,
+      hash: line ? hash(line.text) : "",
+      ms,
+      text: line?.text ?? "",
+    };
+    saved++;
+  }
+  rmSync(tmp, { recursive: true, force: true });
+  const sorted = Object.fromEntries(
+    Object.entries(m).sort(([a], [b]) => a.localeCompare(b)),
+  );
+  mkdirSync(path.dirname(manifestFile), { recursive: true });
+  writeFileSync(manifestFile, JSON.stringify(sorted, null, 1) + "\n");
+  console.log(`saved ${saved} of ${list.length} clips; ${manifestFile}`);
+}
+
+if (cmd === "lines") {
+  const all = lines();
+  const t = todo(null);
+  const e = estimate(t);
+  console.log(
+    `${all.length} lines, ${t.length} to voice: ${e.words} words, ~${e.minutes} min of audio, ~$${e.usd.toFixed(2)} on Batch`,
+  );
+  if (rest.includes("--list"))
+    for (const l of t) console.log(l.key, "|", l.text.slice(0, 90));
+} else if (!key) {
+  console.error("Set GEMINI_API_KEY (node --env-file=.env). Never commit it.");
+  process.exit(1);
+} else if (cmd === "submit") await submit();
+else if (cmd === "fetch") await fetchBatch();
+else throw new Error(`unknown command ${cmd}`);
