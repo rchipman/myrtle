@@ -338,6 +338,8 @@ export function ListenButton({
       if (a.currentTime >= to) stop();
     };
     a.onended = stop;
+    // a clip that fails lets go of the sound, the way an ended one does
+    a.onerror = stop;
     const go = () => {
       a.currentTime = from;
       void a.play().catch(stop);

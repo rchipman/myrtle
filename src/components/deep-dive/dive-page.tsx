@@ -82,11 +82,19 @@ export function DivePage({
   const award = journeyAwards().find(
     (a) => a.rule.type === "deep-dive-complete" && a.rule.dive === dive.id,
   );
-  const sectionRefs = dive.sections.map((s) => ({
-    id: s.id,
-    title: s.title,
-    questions: s.questions.map((q) => q.id),
-  }));
+  const sectionRefs = dive.sections.map((s) => {
+    // a section on another sitting's page is linked there, not as an anchor
+    const home = sittings?.find((x) => x.sections.includes(s.id));
+    return {
+      id: s.id,
+      title: s.title,
+      questions: s.questions.map((q) => q.id),
+      href:
+        home && home.id !== sitting?.id
+          ? `${base}/${home.id}#${s.id}`
+          : `#${s.id}`,
+    };
+  });
 
   // Chip every section's prose in one pass, so each person, place or term is
   // marked once on the page (at its first appearance), not once per section.

@@ -14,7 +14,13 @@ import { PANEL_RAISED } from "@/lib/ui";
  * latest answer to each question), so a miss can always be put right.
  */
 
-export type DiveSectionRef = { id: string; title: string; questions: string[] };
+export type DiveSectionRef = {
+  id: string;
+  title: string;
+  questions: string[];
+  /** Where the section is: an anchor here, or another sitting's page. */
+  href?: string;
+};
 
 export type DiveAwardView = {
   title: string;
@@ -149,7 +155,7 @@ export function DiveFinish({
               <ul className="mt-3 space-y-1 text-sm">
                 {left.map((s) => (
                   <li key={s.id}>
-                    <a href={`#${s.id}`} className="link-underline">
+                    <a href={s.href ?? `#${s.id}`} className="link-underline">
                       {s.title}
                     </a>
                     <span className="text-ink-muted">

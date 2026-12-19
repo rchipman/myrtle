@@ -98,11 +98,13 @@ export function DiveTree({ insert }: { insert: Tree }) {
   const open = insert.people.find((p) => p.id === openId) ?? root;
   const kids = (id: string) => insert.people.filter((p) => p.parent === id);
 
-  const Node = ({ id }: { id: string }) => {
+  // a plain function, not a component made in render: a component would
+  // remount the whole tree on every press and drop the keyboard's focus
+  const node = (id: string) => {
     const p = insert.people.find((x) => x.id === id)!;
     const c = kids(id);
     return (
-      <li className="relative">
+      <li key={id} className="relative">
         <button
           type="button"
           onClick={() => setOpenId(id)}
@@ -118,9 +120,7 @@ export function DiveTree({ insert }: { insert: Tree }) {
         </button>
         {c.length > 0 && (
           <ul className="mt-2 ml-3 space-y-2 border-l border-rule-strong pl-4">
-            {c.map((k) => (
-              <Node key={k.id} id={k.id} />
-            ))}
+            {c.map((k) => node(k.id))}
           </ul>
         )}
       </li>
@@ -131,9 +131,7 @@ export function DiveTree({ insert }: { insert: Tree }) {
     <div className={cn(PANEL_RAISED, "my-8 p-4 font-ui sm:p-5")}>
       <p className="type-kicker text-ink">{insert.title}</p>
       <div className="mt-4 grid gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-        <ul>
-          <Node id={root.id} />
-        </ul>
+        <ul>{node(root.id)}</ul>
         <div aria-live="polite" className="sm:border-l sm:border-rule sm:pl-5">
           <p className="font-read text-xl leading-tight font-medium">
             {open.name}
