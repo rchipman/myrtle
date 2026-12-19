@@ -221,5 +221,18 @@
     "storage": {
       "myrtle:atlas-show": "{\"places\":true,\"journeys\":false,\"powers\":true,\"world\":true,\"hidden\":[\"war\"]}"
     }
+  },
+  {
+    "name": "ruth-earned",
+    "group": "Paths",
+    "shows": "Women of the Bible's first four stops done, Ruth's cards earned, so a Ruth checkpoint opens on Go further",
+    "path": "/path/ruth-chooses",
+    "recipe": {
+      "mode": "explorer",
+      "days": 3,
+      "paths": {
+        "women-of-the-bible": 4
+      }
+    }
   }
 ]

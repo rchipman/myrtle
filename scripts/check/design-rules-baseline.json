@@ -444,6 +444,10 @@
       "count": 2,
       "why": "from before the rule; move it to a type-* step"
     },
+    "src/components/myrtle/read-it-in-scripture.tsx | lone-outlined-button": {
+      "count": 1,
+      "why": "the idea page's Read it in Scripture was made quieter than a filled pill in its design review (7b5cc031); the check saw it once the variant stopped being chosen at runtime (read-it-in-scripture-placement). Filling it is a visible change, for the review with Rob"
+    },
     "src/components/path/check-runner.tsx | lone-outlined-button": {
       "count": 3,
       "why": "three equal ways to put a miss right, all outlined: equal chips may stay outlined, but the leading one may want filling; a visible change, for the review with Rob"

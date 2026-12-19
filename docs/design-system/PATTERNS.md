@@ -221,7 +221,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/open-on-hash.tsx`: `OpenOnHash`. Opens the folds around a linked element. Nothing to see.
 - `myrtle/ornament.tsx`: `Sprig`, `SprigDivider`, `RuledHeading`. The small sprig, a sprig divider and a ruled heading.
 - `myrtle/outside-picture.tsx`: `OutsidePicture`, `PictureCredit`. An outside picture, rounded and credited.
-- `myrtle/read-it-in-scripture.tsx`: `ReadItInScripture`. The button that opens the Bible reader at an idea's passage (the Ruth pilot).
+- `myrtle/read-it-in-scripture.tsx`: `ReadItInScripture`, `ReadItInScriptureButton`, `OtherPassages`. The button that opens the Bible reader at an idea's passage (the Ruth pilot): with its help line on an idea page, alone in a Path step footer's centre, and the passages after the first as reader links.
 - `myrtle/passage-reader.tsx`: `PassageReader`. Read the full passage, inline, as a `QuoteBlock` (Listen, translation, gold words, notes, numbers, headings).
 - `myrtle/picture-lightbox.tsx`: `PictureLightbox`. A picture expanded to the whole screen.
 - `myrtle/place-map.tsx`: `PlaceMap`. A small map of a place in its era.

@@ -69,6 +69,8 @@ export function useReviewShown() {
 
 const PRIMARY = `${buttonClass()} whitespace-nowrap`;
 const QUIET = buttonClass("quiet");
+/** A footer button's words: hidden on a phone beside a side action. */
+const ARROW_ONLY = "max-sm:group-has-[[data-side-action]]/foot:sr-only";
 
 /**
  * A Path session, one step at a time, on a card like an idea's
@@ -295,15 +297,18 @@ export function SessionSteps({
         onBack={onBack}
         scroller={scroller}
         footer={
-          <div className="grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
+          // Back flush left, the card's one side action in the centre; on a
+          // phone a side action (data-side-action) leaves Back and Continue
+          // their arrows, labels kept for screen readers (Rob, 2026-12-18).
+          <div className="group/foot grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
             {index > 0 || backInside ? (
               <button
                 type="button"
                 onClick={() => (backInside ? turn(-1) : go(index - 1))}
-                className={QUIET}
+                className={`${QUIET} min-w-11 justify-self-start`}
               >
                 <ArrowLeft aria-hidden className="size-4" />
-                Back
+                <span className={ARROW_ONLY}>Back</span>
               </button>
             ) : (
               <p className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
@@ -319,7 +324,7 @@ export function SessionSteps({
                 onClick={() => turn(1)}
                 className={`${PRIMARY} justify-self-end`}
               >
-                <span>
+                <span className={ARROW_ONLY}>
                   {flow!.label}
                   {flow!.sub && (
                     <span className="text-on-ink/70 tabular-nums">
@@ -336,7 +341,7 @@ export function SessionSteps({
                 onClick={() => go(index + 1)}
                 className={`${PRIMARY} justify-self-end`}
               >
-                <span>
+                <span className={ARROW_ONLY}>
                   Continue
                   <span className="max-sm:sr-only">: {after.label}</span>
                 </span>

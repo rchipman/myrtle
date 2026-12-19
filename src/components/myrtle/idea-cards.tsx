@@ -28,7 +28,7 @@ import { ProseText } from "./prose-text";
 import { QuoteBlock, QuoteStack } from "./quote-block";
 import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
-import { ReadItInScripture } from "./read-it-in-scripture";
+import { OtherPassages } from "./read-it-in-scripture";
 import { SourcesList } from "./sources-list";
 import { evidenceOrder, type Notes } from "@/lib/content/footnotes";
 
@@ -401,12 +401,14 @@ function GoFurther({
             )}
           </section>
         )}
-        {scriptureReader && idea.whereToRead.length > 0 && (
+        {/* Read it in Scripture is in the step's footer; the passages
+        after the first stay reachable here. */}
+        {scriptureReader && idea.whereToRead.length > 1 && (
           <section aria-labelledby={h("where-to-read")}>
             <h3 id={h("where-to-read")} className={head}>
-              Read the passage
+              More passages
             </h3>
-            <ReadItInScripture refs={idea.whereToRead} onPath />
+            <OtherPassages refs={idea.whereToRead} />
           </section>
         )}
       </div>

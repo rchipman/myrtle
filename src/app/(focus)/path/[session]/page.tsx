@@ -31,8 +31,10 @@ import {
   SessionCheck,
   CardsWhenReviewSkipped,
   SessionFrame,
+  WhenEarned,
   type ReviewPoolItem,
 } from "@/components/path/session-parts";
+import { ReadItInScriptureButton } from "@/components/myrtle/read-it-in-scripture";
 import {
   SessionSteps,
   type SessionStep,
@@ -302,6 +304,13 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         // (Rob, 2026-12-13).
         title: <CheckpointTitle session={session.id} idea={k.id} />,
         crumb: `Idea ${i + 1} of ${ideas.length} · Checkpoint`,
+        // Read it in Scripture in the footer's centre once Go further is
+        // open, not at the end of its long scroll (Rob, 2026-12-18).
+        foot: k.book === "ruth" && (
+          <WhenEarned session={session.id} idea={k.id}>
+            <ReadItInScriptureButton refs={k.whereToRead} />
+          </WhenEarned>
+        ),
         content: (
           <IdeaCheckpoint
             session={session.id}

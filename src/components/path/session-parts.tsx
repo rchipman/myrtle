@@ -62,6 +62,20 @@ const stepOf = (p: ReturnType<typeof usePathProgress>, session: string) =>
   p?.sessions.find((x) => x.id === session) ??
   p?.sideStops.find((x) => x.id === session);
 
+/** Its children once this idea's card is earned on this stop, as Go further opens. */
+export function WhenEarned({
+  session,
+  idea,
+  children,
+}: {
+  session: string;
+  idea: string;
+  children: ReactNode;
+}) {
+  const p = usePathProgress();
+  return stepOf(p, session)?.collected.includes(idea) ? children : null;
+}
+
 /* ---------- the way back ---------- */
 
 /**
