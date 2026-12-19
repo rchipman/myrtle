@@ -1,3 +1,4 @@
+import { NavSkeleton } from "@/components/myrtle/nav-skeleton";
 import { DepthDefaults } from "@/components/path/depth-defaults";
 import { PathProvider } from "@/components/path/path-context";
 import { Celebrations } from "@/components/progress/celebration";
@@ -21,7 +22,7 @@ export default function FocusLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <main id="main" className="min-h-dvh px-6 md:px-12">
-          {children}
+          <NavSkeleton>{children}</NavSkeleton>
         </main>
         <DepthDefaults />
         <Celebrations />

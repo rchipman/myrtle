@@ -50,12 +50,13 @@
     "test:e2e": "playwright test",
     "test:e2e:live": "BASE_URL=https://myrtlebible.org playwright test",
     "check:speed": "node scripts/tfl-kit/check-speed.mjs",
-    "check:pages": "node scripts/tfl-kit/check-pages.mjs",
+    "check:pages": "node scripts/tfl-kit/check-pages.mjs && node scripts/check/first-html.mjs",
     "check:design-pages": "node scripts/check/design-pages.mjs",
     "check:deps": "node scripts/tfl-kit/check-deps.mjs",
     "check:tests": "node scripts/tfl-kit/check-tests.mjs",
     "check:path-pictures": "tsx --conditions=react-server scripts/check/path-pictures.ts",
-    "check:named-scholars": "tsx scripts/check/named-scholars.ts"
+    "check:named-scholars": "tsx scripts/check/named-scholars.ts",
+    "check:first-html": "node scripts/check/first-html.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

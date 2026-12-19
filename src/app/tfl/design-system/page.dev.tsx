@@ -262,7 +262,7 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "skeletons",
     "Loading skeletons",
     "one recipe",
-    "Atoms and molecules in skeleton.tsx, one organism per page type in skeletons.tsx; every client wait and every route's loading.tsx draws one.",
+    "Atoms and molecules in skeleton.tsx, one organism per page type in skeletons.tsx; every client wait and every followed link's wait (nav-skeleton.tsx) draws one.",
   ],
   [
     "close",

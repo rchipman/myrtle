@@ -74,7 +74,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 
 ### Empty and loading states
 
-- **Waiting for a page**: its page type's skeleton (`ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`, myrtle/skeletons.tsx), built from the atoms in myrtle/skeleton.tsx. Pages: every route's loading.tsx. Specimen: #skeletons.
+- **Waiting for a page**: its page type's skeleton (`ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`, myrtle/skeletons.tsx), built from the atoms in myrtle/skeleton.tsx. Pages: every followed link that is still loading, through `NavSkeleton` (myrtle/nav-skeleton.tsx; no route has a loading.tsx, so the page is in its first HTML). Specimen: #skeletons.
 - **Waiting for the reader's progress**: `Loading` (myrtle/loading.tsx), the one loading line. Pages: /journey and progress panels. Specimen: #small.
 - **Nothing here**: `LostPage` (shell/lost-page.tsx) for a page that is gone; an empty list says so in one muted line with the way to fill it, in the panel it would fill. Pages: 404, empty lists. Specimen: #shell.
 
@@ -209,6 +209,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/support-note.tsx`: `SupportNote`, `SupportLine` (its line alone, for the specimen). The one quiet "Enjoying Myrtle?" line, under the caption of a finished book's stamp or a walked path (rules in src/lib/support-note.ts).
 - `myrtle/link.tsx`: `Link`. Myrtle's link, prefetching on intent.
 - `myrtle/loading.tsx`: `Loading`. The one loading line.
+- `myrtle/nav-skeleton.tsx`: `NavSkeleton`, `LinkPending`, `skeletonFor`. The page type's skeleton while a followed link loads.
 - `myrtle/mark-glyph.tsx`: `MarkGlyph`. A marked name's glyph.
 - `myrtle/mention-button.tsx`: `MentionEntries`, `MentionButton`. A name in the reader's prose that opens its panel entry.
 - `myrtle/mention-chip.tsx`: `MentionChip`, `MentionCards`. A name in idea prose with a dashed underline and hover card.

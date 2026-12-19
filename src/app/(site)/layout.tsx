@@ -1,3 +1,4 @@
+import { NavSkeleton } from "@/components/myrtle/nav-skeleton";
 import { ContinuePill } from "@/components/path/continue-pill";
 import { DepthDefaults } from "@/components/path/depth-defaults";
 import { PathProvider } from "@/components/path/path-context";
@@ -19,7 +20,7 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
           id="main"
           className={cn(CONTAINER, "pt-(--space-6) lg:pt-(--space-7)")}
         >
-          {children}
+          <NavSkeleton>{children}</NavSkeleton>
         </main>
         {/* Sticky, not fixed (Rob, 2026-12-08): it floats at the foot of the
             screen and comes to rest in its own gutter between the page's last

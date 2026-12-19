@@ -2,6 +2,7 @@
 
 import NextLink from "next/link";
 import { useState, type ComponentProps } from "react";
+import { LinkPending } from "./nav-skeleton";
 
 /**
  * Myrtle's link: next/link that prefetches on intent, not on sight
@@ -17,6 +18,7 @@ import { useState, type ComponentProps } from "react";
  */
 export default function Link({
   prefetch,
+  children,
   onMouseEnter,
   onTouchStart,
   onFocus,
@@ -31,7 +33,10 @@ export default function Link({
         onMouseEnter={onMouseEnter}
         onTouchStart={onTouchStart}
         onFocus={onFocus}
-      />
+      >
+        {children}
+        <LinkPending href={rest.href} />
+      </NextLink>
     );
   }
   return (
@@ -50,6 +55,9 @@ export default function Link({
         setIntent(true);
         onFocus?.(e);
       }}
-    />
+    >
+      {children}
+      <LinkPending href={rest.href} />
+    </NextLink>
   );
 }
