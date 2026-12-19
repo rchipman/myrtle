@@ -605,8 +605,9 @@ export const PortraitAsset = z.object({
   /**
    * A real face (Rob, 2026-12-09): the sketch was drawn from a likeness made
    * in the person's lifetime, or a close copy. The caption says which, as
-   * "Face after ..."; url is the source's Commons page, licence its licence
-   * (docs/plans/likenesses.md).
+   * "Face after ..."; url is the source's Commons page, author its photographer,
+   * licence its licence (docs/plans/likenesses.md). A sketch after a BY-SA
+   * photo is shared under that licence too (r2-art-credits).
    */
   likeness: z
     .object({
@@ -614,7 +615,12 @@ export const PortraitAsset = z.object({
       name: z.string().min(2),
       caption: z.string().min(10),
       url: z.string().url(),
+      /** The photographer, from the Commons page; CC BY and BY-SA need it. */
+      author: z.string().min(2).optional(),
       licence: z.string().min(3),
+    })
+    .refine((l) => !/CC BY/.test(l.licence) || l.author, {
+      message: "a CC BY or BY-SA likeness names its photographer (author)",
     })
     .optional(),
   /**

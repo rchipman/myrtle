@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { Pause, Play } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { creditLine } from "@/lib/credit";
 
 export type HeroPainting = {
   src: string;
@@ -123,7 +124,7 @@ export function HeroPaintings({
           painting, in white (Rob, 2026-12-09: not legible on mobile) */}
       <div className="absolute right-(--space-4) bottom-(--space-3) left-(--space-4) flex items-center justify-end gap-2 font-ui text-xs text-ink-muted lg:text-white lg:[text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">
         <p className="min-w-0 truncate">
-          {shown.title} · {shown.credit}
+          {shown.title} · {creditLine(shown.credit)}
         </p>
         {paintings.length > 1 && !reduced && (
           <button

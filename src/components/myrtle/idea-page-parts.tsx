@@ -7,6 +7,7 @@ import type { CardImage } from "@/lib/idea-cards";
 import { cn } from "@/lib/cn";
 import { ReadingSurface } from "./reading-surface";
 import { ArtSwap } from "./art-swap";
+import { creditLine } from "@/lib/credit";
 
 /**
  * One page of an idea card: the words first, at the top; the picture below
@@ -116,7 +117,7 @@ export function PagePicture({
                   href={pic.sourceUrl}
                   className="link-underline hover:text-ink"
                 >
-                  {pic.credit}
+                  {creditLine(pic.credit)}
                 </a>
               </>
             )}

@@ -41,6 +41,7 @@ import { atlasBookHref } from "@/lib/atlas-href";
 import { BORDER_YEARS, bordersUrl } from "@/lib/borders";
 import type { EraId } from "@/lib/story";
 import { CloseButton } from "@/components/myrtle/close-button";
+import { creditLine } from "@/lib/credit";
 
 /** Each era's borders, fetched once. */
 const realms = new Map<EraId, Promise<GeoJSON.FeatureCollection>>();
@@ -470,7 +471,7 @@ export function ChapterMap({
             <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent px-3 pt-6 pb-2 type-ui-caption text-white/90">
               <span className="line-clamp-2">{shown.title}.</span>
               <span className="text-white/75">
-                {shown.credit}, via{" "}
+                {creditLine(shown.credit)}, via{" "}
                 <a
                   href={shown.sourceUrl}
                   target="_blank"

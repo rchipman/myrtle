@@ -42,6 +42,7 @@ import {
   STORIES,
 } from "@/lib/scene-kind";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { licenceUrl } from "@/lib/credit";
 
 export const metadata: Metadata = {
   title: "Generated art",
@@ -737,6 +738,7 @@ function MedallionList(
             {p.likeness && (
               <p className="type-ui-caption text-ink-muted">
                 {p.likeness.caption} (
+                {p.likeness.author && <>photo: {p.likeness.author}, </>}
                 <a
                   href={p.likeness.url}
                   target="_blank"
@@ -745,7 +747,13 @@ function MedallionList(
                 >
                   Wikimedia Commons
                 </a>
-                , {p.likeness.licence})
+                , <Licence licence={p.likeness.licence} />)
+                {p.likeness.licence.includes("BY-SA") && (
+                  <>
+                    . This sketch is shared under{" "}
+                    <Licence licence={p.likeness.licence} /> too.
+                  </>
+                )}
               </p>
             )}
             <Uses uses={p.uses} />
@@ -943,5 +951,21 @@ function Where({ uses }: { uses: Use[] }) {
         ))}
       </dl>
     </details>
+  );
+}
+
+/** A likeness's licence, linked to its deed when it is Creative Commons. */
+function Licence({ licence }: { licence: string }) {
+  const url = licenceUrl(licence);
+  if (!url) return <>{licence}</>;
+  return (
+    <a
+      href={url}
+      target="_blank"
+      rel="noreferrer noopener license"
+      className="link-underline"
+    >
+      {licence}
+    </a>
   );
 }

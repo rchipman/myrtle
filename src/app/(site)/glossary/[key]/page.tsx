@@ -62,6 +62,7 @@ import { cn } from "@/lib/cn";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { EventSheetPage } from "@/components/myrtle/event-sheet";
 import { eventSheetByKey, eventSheetKeys } from "@/lib/content/event-sheet";
+import { licenceUrl } from "@/lib/credit";
 
 /**
  * An entry's one sheet (docs/plans/one-sheets.md, Rob, 2026-12-08: "a glossary
@@ -620,6 +621,7 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                 {likeness && (
                   <p className="mt-2 type-ui-caption text-ink-muted">
                     {likeness.caption} (
+                    {likeness.author && <>photo: {likeness.author}, </>}
                     <a
                       href={likeness.url}
                       target="_blank"
@@ -628,7 +630,23 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
                     >
                       Wikimedia Commons
                     </a>
-                    , {likeness.licence}). A sketch, not a photograph.
+                    ,{" "}
+                    {licenceUrl(likeness.licence) ? (
+                      <a
+                        href={licenceUrl(likeness.licence)}
+                        target="_blank"
+                        rel="noreferrer noopener license"
+                        className="link-underline"
+                      >
+                        {likeness.licence}
+                      </a>
+                    ) : (
+                      likeness.licence
+                    )}
+                    ). A sketch, not a photograph
+                    {likeness.licence.includes("BY-SA") &&
+                      `, shared under ${likeness.licence} too`}
+                    .
                   </p>
                 )}
               </div>

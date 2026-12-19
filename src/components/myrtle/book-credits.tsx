@@ -1,5 +1,6 @@
 import type { OpenBook } from "@/lib/content/shelf";
 import { ArtSwap } from "./art-swap";
+import { creditLine } from "@/lib/credit";
 
 /** The book's cover and fact pictures, credited at the foot of its page. */
 export function BookCredits({ book }: { book: OpenBook }) {
@@ -20,7 +21,7 @@ export function BookCredits({ book }: { book: OpenBook }) {
                     href={pic.sourceUrl}
                     className="link-underline hover:text-ink"
                   >
-                    {pic.credit}
+                    {creditLine(pic.credit)}
                   </a>
                 </>
               )}

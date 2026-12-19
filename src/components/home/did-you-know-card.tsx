@@ -20,6 +20,7 @@ import { cn } from "@/lib/cn";
 import { useProgress } from "@/lib/progress/hooks";
 import type { ProgressState } from "@/lib/progress/model";
 import { CARD } from "@/lib/ui";
+import { creditLine } from "@/lib/credit";
 
 export type DidYouKnowView = {
   id: string;
@@ -281,7 +282,9 @@ export function DidYouKnowCard({
                 >
                   {pic.title}
                 </a>
-                <span className="min-w-0 break-words">· {pic.credit}</span>
+                <span className="min-w-0 break-words">
+                  · {creditLine(pic.credit)}
+                </span>
               </>
             )}
           </ArtSwap>

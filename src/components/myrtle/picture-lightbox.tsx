@@ -17,6 +17,7 @@ import { MODAL_BACKDROP } from "@/components/progress/modal-chrome";
 import { sourceName } from "@/lib/source-name";
 import { useHideNudity } from "@/lib/prefs";
 import { shownPicture, type SwapFields } from "@/components/myrtle/art-swap";
+import { creditLine } from "@/lib/credit";
 
 export type LightboxPicture = {
   src: string;
@@ -83,7 +84,7 @@ export function PictureLightbox({
         {(img.title || img.credit) && (
           <p className="mx-auto max-w-3xl shrink-0 px-6 pb-6 text-center type-ui-caption text-white/80">
             {img.title && <span className="text-white">{img.title}.</span>}{" "}
-            {img.credit}
+            {img.credit && creditLine(img.credit)}
             {img.sourceUrl && (
               <>
                 , via{" "}

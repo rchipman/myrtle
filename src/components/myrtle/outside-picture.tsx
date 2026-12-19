@@ -4,6 +4,7 @@ import { cn } from "@/lib/cn";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { sourceName } from "@/lib/source-name";
 import { ArtSwap } from "@/components/myrtle/art-swap";
+import { creditParts } from "@/lib/credit";
 
 export { sourceName };
 
@@ -57,14 +58,35 @@ export function OutsidePicture({
   );
 }
 
-/** A credit that already ends "via <source>" (131 world-event credits do)
- *  loses it, since the caption links the source itself. */
+/** A credit that already says "via <source>" (131 world-event credits do,
+ *  some before a closing "cropped") loses it, since the caption links the
+ *  source itself. */
 function withoutVia(credit: string, source: string) {
-  const tail = `, via ${source}`;
+  const via = `, via ${source}`;
   const c = credit.trim().replace(/\.$/, "");
-  return c.toLowerCase().endsWith(tail.toLowerCase())
-    ? c.slice(0, -tail.length)
-    : credit;
+  const at = c.toLowerCase().indexOf(via.toLowerCase());
+  return at < 0 ? credit : c.slice(0, at) + c.slice(at + via.length);
+}
+
+/** A credit with its CC licence linked to the deed, and "cropped" if the
+ *  record doesn't say how the picture was changed (src/lib/credit.ts). */
+function Credit({ credit }: { credit: string }) {
+  const parts = creditParts(credit);
+  if (!parts) return <>{credit}</>;
+  return (
+    <>
+      {parts.before}
+      <a
+        href={parts.url}
+        className="link-underline hover:text-ink"
+        target="_blank"
+        rel="noopener noreferrer license"
+      >
+        {parts.licence}
+      </a>
+      {parts.after}
+    </>
+  );
 }
 
 /** An outside picture's museum label, credit and source, as its caption says them. */
@@ -74,7 +96,8 @@ export function PictureCredit({ img }: { img: BookArtImage }) {
       {(pic) => (
         <>
           <span className="text-ink">{pic.title}.</span>{" "}
-          {withoutVia(pic.credit, sourceName(pic.sourceUrl))}, via{" "}
+          <Credit credit={withoutVia(pic.credit, sourceName(pic.sourceUrl))} />,
+          via{" "}
           <a
             href={pic.sourceUrl}
             className="link-underline hover:text-ink"

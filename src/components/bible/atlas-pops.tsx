@@ -15,6 +15,7 @@ import { ArtSwap } from "@/components/myrtle/art-swap";
 import { cn } from "@/lib/cn";
 import { MINI_POP, type MiniPop } from "@/lib/mini-reader";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { creditLine } from "@/lib/credit";
 
 const KIND: Record<MiniPop["kind"], string> = {
   scene: "Scene",
@@ -198,7 +199,7 @@ export function AtlasPops({
                 {p.image && (
                   <p className="mt-0.5 text-xs leading-snug text-ink-muted">
                     {p.image.title}
-                    {p.image.credit && ` · ${p.image.credit}`}
+                    {p.image.credit && ` · ${creditLine(p.image.credit)}`}
                   </p>
                 )}
               </div>

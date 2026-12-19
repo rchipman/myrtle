@@ -118,6 +118,7 @@ import {
 } from "@/lib/borders";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { CloseButton } from "@/components/myrtle/close-button";
+import { creditLine } from "@/lib/credit";
 
 type Pinned = AtlasPlaceLite & { at: NonNullable<AtlasPlaceLite["at"]> };
 /** Anything framed on the map: a place's pin or a world event's. */
@@ -2478,7 +2479,7 @@ function EventPin({
             Elsewhere in the world
             {image && (
               <ArtSwap img={image}>
-                {(pic) => <> · Picture: {pic.credit}</>}
+                {(pic) => <> · Picture: {creditLine(pic.credit)}</>}
               </ArtSwap>
             )}
           </p>
