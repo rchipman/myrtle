@@ -16,6 +16,7 @@ const MAIN = [
   { href: "/sources", label: "Our sources" },
   { href: "/report", label: "Report a problem" },
   { href: "/how-we-built-this", label: "How we built this" },
+  { href: "/groups", label: "Use with a group" },
   { href: "/support", label: "Keep Myrtle free" },
 ];
 
