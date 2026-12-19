@@ -25,7 +25,9 @@ const TUNE_MS = 7000;
 
 const one = (clip?: BedClip): Bed[] => (clip ? [{ from: 1, to: 1, clip }] : []);
 
-export function useBoardSound(sound: StopSound | undefined) {
+/** `paused`: a stop's narration is paused, so its beds fall quiet with it
+ * (the board never pauses). */
+export function useBoardSound(sound: StopSound | undefined, paused = false) {
   const mix = soundCtl.useSound().mix;
   const [started, setStarted] = useState(false);
 
@@ -33,14 +35,14 @@ export function useBoardSound(sound: StopSound | undefined) {
     kind: "music",
     beds: one(sound?.music),
     verse: 1,
-    playing: started,
+    playing: started && !paused,
     level: mix.music,
   });
   const scene = useSoundBed({
     kind: "sound",
     beds: one(sound?.scene),
     verse: 1,
-    playing: started,
+    playing: started && !paused,
     level: mix.sound,
   });
 
@@ -78,6 +80,11 @@ export function useBoardSound(sound: StopSound | undefined) {
 
   return {
     mix,
+    /** Keep the beds going for the next stop's page. */
+    handOff: () => {
+      music.handOff();
+      scene.handOff();
+    },
     setLevel,
     start,
     started,

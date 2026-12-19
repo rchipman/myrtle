@@ -22,6 +22,9 @@ import { buttonClass } from "@/components/myrtle/button";
 import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
+import { StopNarrator, type RoadStop } from "./stop-narrator";
+import type { StopScript } from "@/lib/content/stop-narration";
+import type { StopSound } from "@/lib/content/path-stops";
 
 export type SessionStep = {
   /** The step's anchor ("where", "read-1", "check"…), kept in the URL hash. */
@@ -93,7 +96,10 @@ export function SessionSteps({
   title,
   overline,
   session,
+  narration,
 }: {
+  /** Where the path is narrated: the stop read aloud from its foot bar. */
+  narration?: { script: StopScript; sound?: StopSound; road: RoadStop[] };
   /** The stop's id: a deck that arrives from the board slides up. */
   session?: string;
   steps: SessionStep[];
@@ -317,7 +323,21 @@ export function SessionSteps({
                 {overline}
               </p>
             )}
-            <span className="justify-self-center type-ui-caption">
+            <span className="flex min-w-0 items-center gap-x-2 justify-self-center type-ui-caption sm:gap-x-4">
+              {narration && session && (
+                <StopNarrator
+                  script={narration.script}
+                  sound={narration.sound}
+                  road={narration.road}
+                  stepIds={steps.map((st) => st.id)}
+                  index={index}
+                  go={go}
+                  flow={flow}
+                  turn={turn}
+                  session={session}
+                  label={title}
+                />
+              )}
               {here.foot}
             </span>
             {waiting ? null : moreInside ? (

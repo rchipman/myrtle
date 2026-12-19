@@ -48,6 +48,8 @@ export function GoOnButton({ go }: { go: GoOn }) {
     <button
       type="button"
       onClick={start}
+      // the stop's narrator carries on through it (stop-narrator.tsx)
+      data-go-on={go.to.id}
       onPointerEnter={() => router.prefetch(go.boardHref)}
       className={`${buttonClass()} whitespace-nowrap`}
     >

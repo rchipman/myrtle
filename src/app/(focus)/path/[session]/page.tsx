@@ -55,7 +55,8 @@ import {
   sessionIds,
   visiblePaths,
 } from "@/lib/content/paths";
-import { linkLabel } from "@/lib/content/path-stops";
+import { linkLabel, pathStops, stopSound } from "@/lib/content/path-stops";
+import { stopScript } from "@/lib/content/stop-narration";
 import { pathHref } from "@/lib/path-href";
 import { bodySources, ideaSources } from "@/lib/content/idea-sources";
 import { SourcesList } from "@/components/myrtle/sources-list";
@@ -689,6 +690,36 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       : []),
   ];
 
+  // Read aloud where the path is narrated (whole-story-touchstone): the
+  // stop's script, its beds as on the board, and the road as a queue.
+  const arcAfter = path.sessions[n]?.arc;
+  const script = stopScript({
+    path: path.id,
+    stop: session.id,
+    arc: session.arc,
+    arcEnds: !side && !!session.arc && arcAfter !== session.arc,
+    last: !side && n === path.sessions.length,
+    ideas: ideas.map((k) => ({
+      id: k.id,
+      verses: k.verses,
+      whereToRead: k.whereToRead,
+    })),
+    seeRef: session.seeIt?.ref,
+  });
+  const narration = script && {
+    script,
+    sound:
+      pathStops(path.id).find((s) => s.id === session.id)?.sound ??
+      stopSound(ideas.flatMap((k) => k.verses ?? [])),
+    road: side
+      ? []
+      : path.sessions.map((s) => ({
+          id: s.id,
+          label: s.title,
+          href: `/path/${s.id}`,
+        })),
+  };
+
   // The session's own path, for its progress (the layout hands down the main one).
   return (
     <PathProvider path={pathIndex(path.id)}>
@@ -702,6 +733,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           <SessionSteps
             session={session.id}
             steps={steps}
+            narration={narration}
             backHref={pathHref(path.id)}
             backLabel={path.title}
             title={session.title}
