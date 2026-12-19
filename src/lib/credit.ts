@@ -1,8 +1,8 @@
 /**
  * Outside pictures' credit lines (r2-art-credits, 2026-12-19). A CC BY or
  * BY-SA picture is resized and usually cropped for the page, and the licence
- * asks that changes be indicated, so its credit says "cropped" when the record
- * doesn't already (review finding 33: in the component, not per record). The
+ * asks that changes be indicated, so its credit says "adapted" (true of a
+ * resized file shown whole in the lightbox too) when the record doesn't already (review finding 33: in the component, not per record). The
  * licence is found in the credit so a caption can link its deed.
  */
 
@@ -18,16 +18,16 @@ export function licenceUrl(licence: string): string | undefined {
   return `https://creativecommons.org/licenses/${m[1] ? "by-sa" : "by"}/${m[2]}/${port}`;
 }
 
-/** The credit with ", cropped" at its end when it has a CC licence and doesn't
+/** The credit with ", adapted" at its end when it has a CC licence and doesn't
  *  say how the picture was changed (as the records that do say it, at the end). */
 export function creditLine(credit: string): string {
   if (!CC.test(credit) || CHANGE_NOTED.test(credit)) return credit;
-  return `${credit.trim().replace(/\.$/, "")}, cropped`;
+  return `${credit.trim().replace(/\.$/, "")}, adapted`;
 }
 
 /**
  * The credit split around its licence, for a caption that links the deed:
- * text before, the licence and its url, and text after (with "cropped").
+ * text before, the licence and its url, and text after (with "adapted").
  */
 export function creditParts(
   credit: string,

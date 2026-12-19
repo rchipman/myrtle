@@ -2,12 +2,12 @@ import { describe, expect, it } from "vitest";
 import { creditLine, creditParts, licenceUrl } from "./credit";
 
 describe("credit lines", () => {
-  it("says cropped on a CC credit that doesn't", () => {
+  it("says adapted on a CC credit that doesn't", () => {
     expect(creditLine("Photo: Zde, CC BY-SA 4.0")).toBe(
-      "Photo: Zde, CC BY-SA 4.0, cropped",
+      "Photo: Zde, CC BY-SA 4.0, adapted",
     );
     expect(creditLine("CC BY 2.0, momo, via Wikimedia Commons")).toBe(
-      "CC BY 2.0, momo, via Wikimedia Commons, cropped",
+      "CC BY 2.0, momo, via Wikimedia Commons, adapted",
     );
   });
 
@@ -34,7 +34,7 @@ describe("credit lines", () => {
       before: "Photo: Lassi, ",
       licence: "CC BY-SA 4.0",
       url: "https://creativecommons.org/licenses/by-sa/4.0/",
-      after: ", cropped",
+      after: ", adapted",
     });
   });
 });

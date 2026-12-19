@@ -3,7 +3,7 @@ import type { BookArtImage } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { sourceName } from "@/lib/source-name";
-import { ArtSwap } from "@/components/myrtle/art-swap";
+import { ArtSwap, type Swappable } from "@/components/myrtle/art-swap";
 import { creditParts } from "@/lib/credit";
 
 export { sourceName };
@@ -90,7 +90,11 @@ function Credit({ credit }: { credit: string }) {
 }
 
 /** An outside picture's museum label, credit and source, as its caption says them. */
-export function PictureCredit({ img }: { img: BookArtImage }) {
+export function PictureCredit({
+  img,
+}: {
+  img: Swappable & { title: string; credit: string; sourceUrl: string };
+}) {
   return (
     <ArtSwap img={img}>
       {(pic) => (

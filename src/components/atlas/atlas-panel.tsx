@@ -8,6 +8,7 @@
  */
 import { HoverFacts } from "@/components/myrtle/hover-facts";
 import { ArtSwap } from "@/components/myrtle/art-swap";
+import { PictureCredit } from "@/components/myrtle/outside-picture";
 import Link from "@/components/myrtle/link";
 import {
   ArrowLeft,
@@ -769,21 +770,7 @@ export function EventDetail({
             )}
           </ArtSwap>
           <figcaption className="mt-1 type-ui-caption text-ink-muted">
-            <ArtSwap img={e.image}>
-              {(pic) => (
-                <>
-                  {pic.title}.{" "}
-                  <a
-                    href={pic.sourceUrl}
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    className="link-underline"
-                  >
-                    {pic.credit}
-                  </a>
-                </>
-              )}
-            </ArtSwap>
+            <PictureCredit img={e.image} />
           </figcaption>
         </figure>
       )}

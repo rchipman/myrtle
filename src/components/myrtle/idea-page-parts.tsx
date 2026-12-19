@@ -7,7 +7,7 @@ import type { CardImage } from "@/lib/idea-cards";
 import { cn } from "@/lib/cn";
 import { ReadingSurface } from "./reading-surface";
 import { ArtSwap } from "./art-swap";
-import { creditLine } from "@/lib/credit";
+import { PictureCredit } from "@/components/myrtle/outside-picture";
 
 /**
  * One page of an idea card: the words first, at the top; the picture below
@@ -109,19 +109,7 @@ export function PagePicture({
           <PictureLightbox img={img} />
         </div>
         <figcaption className="mt-1.5 type-ui-caption text-pretty text-ink-muted">
-          <ArtSwap img={img}>
-            {(pic) => (
-              <>
-                {pic.title} ·{" "}
-                <a
-                  href={pic.sourceUrl}
-                  className="link-underline hover:text-ink"
-                >
-                  {creditLine(pic.credit)}
-                </a>
-              </>
-            )}
-          </ArtSwap>
+          <PictureCredit img={img} />
         </figcaption>
       </figure>
     );
