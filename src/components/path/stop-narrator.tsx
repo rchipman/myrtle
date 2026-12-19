@@ -260,6 +260,8 @@ export function StopNarrator({
     if (el.readyState >= 1) seek();
     else el.addEventListener("loadedmetadata", seek, { once: true });
     const tick = () => {
+      // a late tick after the part ended must not set the next part's start
+      if (ended) return;
       const t = el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0);
       intoRef.current = Math.max(0, t);
       setInto(intoRef.current);

@@ -6,7 +6,7 @@ import { useEffect, useRef, type MouseEvent } from "react";
 import { buttonClass } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
-import { reducedMotion, startTravel } from "@/lib/path-travel";
+import { reducedMotion, startTravel, takeTravel } from "@/lib/path-travel";
 
 export type GoOn = {
   /** This stop and the next, by id, and where the board is. */
@@ -31,7 +31,14 @@ export function GoOnButton({ go }: { go: GoOn }) {
   useEffect(
     () => () => {
       sliding.current?.cancel();
-      window.clearTimeout(timer.current);
+      // a stop kept aside and brought back (browser Back) takes taps again
+      sliding.current = null;
+      // left mid-slide: the move never happened, so no board may act on it
+      if (timer.current) {
+        window.clearTimeout(timer.current);
+        timer.current = 0;
+        takeTravel();
+      }
     },
     [],
   );
@@ -51,7 +58,10 @@ export function GoOnButton({ go }: { go: GoOn }) {
         fill: "forwards",
       },
     );
-    timer.current = window.setTimeout(() => router.push(go.boardHref), DOWN_MS);
+    timer.current = window.setTimeout(() => {
+      timer.current = 0;
+      router.push(go.boardHref);
+    }, DOWN_MS);
   };
   return (
     <button
