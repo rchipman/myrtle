@@ -5,7 +5,10 @@ import {
   bookTitle,
   breadcrumbs,
   describe,
+  diveTitle,
   entityTitle,
+  ideaTitle,
+  pathTitle,
   idQualifier,
   eraTitle,
   jsonLd,
@@ -48,6 +51,22 @@ group("article", () => {
       }),
     );
     expect(a.image).toBeUndefined();
+  });
+  it("carries the content's dates when it has them", () => {
+    const a = parse(
+      article({
+        headline: "H",
+        description: "D",
+        path: "/x",
+        dates: { published: "2026-11-30", modified: "2026-12-18" },
+      }),
+    );
+    expect(a.datePublished).toBe("2026-11-30");
+    expect(a.dateModified).toBe("2026-12-18");
+    const none = parse(
+      article({ headline: "H", description: "D", path: "/x" }),
+    );
+    expect(none.datePublished).toBeUndefined();
   });
 });
 
@@ -94,6 +113,35 @@ group("search titles", () => {
     expect(eraTitle("The Age of the Patriarchs and Judges Long")).toBe(
       "The Age of the Patriarchs and Judges Long",
     );
+  });
+
+  it("gives one page each subject, with no product words (round 2)", () => {
+    expect(diveTitle("Abraham")).toBe("Abraham in the Bible: the full story");
+    expect(entityTitle("person", "Abraham", undefined, { dive: true })).toBe(
+      "Abraham in the Bible: quick facts",
+    );
+    expect(entityTitle("place", "Babylon", undefined, { onMap: true })).toBe(
+      "Babylon in the Bible: where it was, on a map",
+    );
+    expect(
+      entityTitle("place", "Kibroth-hattaavah", undefined, { onMap: true }),
+    ).toBe("Kibroth-hattaavah in the Bible: map");
+    expect(pathTitle("The Christmas Story", 13)).toBe(
+      "The Christmas Story in the Bible, in 13 steps",
+    );
+    expect(pathTitle("Abraham: the friend of God", 8)).toBe(
+      "Abraham: the friend of God, in 8 steps",
+    );
+    expect(pathTitle("How We Got the Bible", 11)).toBe(
+      "How We Got the Bible, in 11 steps",
+    );
+    expect(ideaTitle("Balaam's donkey", "Numbers 22")).toBe(
+      "Balaam's donkey (Numbers 22): what it means",
+    );
+    expect(
+      ideaTitle("A good world, and people made in God's image", "Genesis 1–2"),
+    ).toBe("A good world, and people made in God's image (Genesis 1–2)");
+    expect(ideaTitle("Untethered")).toBe("Untethered");
   });
 
   it("tells two sheets of one name apart by their ids", () => {

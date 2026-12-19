@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { article, breadcrumbs, canonical, describe, eraTitle } from "@/lib/seo";
+import { contentDates } from "@/lib/content-dates";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
@@ -106,6 +107,7 @@ export default async function EraDoorPage({
           headline: door.title,
           description: describe(door.dek),
           path: `/eras/${door.era}`,
+          dates: contentDates(["content/era-doors.json"]),
         })}
       />
       <script

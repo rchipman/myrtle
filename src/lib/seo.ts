@@ -44,6 +44,8 @@ export function article(a: {
   path: string;
   /** a painting with nudity gives its swap, or no image (nudity-in-art) */
   image?: { src: string; nudity?: true; swap?: { src: string } };
+  /** commit days of its content files (contentDates in lib/content-dates) */
+  dates?: { published?: string; modified?: string };
 }) {
   const abs = (p: string) => (p.startsWith("/") ? `${SITE_URL}${p}` : p);
   const src = a.image?.nudity ? a.image.swap?.src : a.image?.src;
@@ -53,6 +55,8 @@ export function article(a: {
     description: a.description,
     url: abs(a.path),
     ...(src && { image: abs(src) }),
+    ...(a.dates?.published && { datePublished: a.dates.published }),
+    ...(a.dates?.modified && { dateModified: a.dates.modified }),
     inLanguage: "en",
     isPartOf: WEBSITE,
     publisher: { "@type": "Organization", name: "Myrtle", url: SITE_URL },
@@ -100,14 +104,60 @@ const TITLE_TAILS: Record<string, string> = {
 };
 const TITLE_ROOM = 52;
 
+/**
+ * Round 2 (seo-titles-round-2): one page targets each subject. Where a deep
+ * dive exists it owns "X in the Bible" (diveTitle) and the sheet steps back
+ * to quick facts, linking up to it; a place we can pin says it has a map.
+ */
 export function entityTitle(
   kind: string,
   name: string,
   qualifier?: string,
+  opts: { dive?: boolean; onMap?: boolean } = {},
 ): string {
   const base = `${qualifier ? `${name} (${qualifier})` : name} in the Bible`;
-  const tail = TITLE_TAILS[kind];
+  const tail = opts.dive
+    ? "quick facts"
+    : kind === "place" && opts.onMap
+      ? "where it was, on a map"
+      : TITLE_TAILS[kind];
   const full = tail ? `${base}: ${tail}` : base;
+  if (full.length <= TITLE_ROOM) return full;
+  // a long name still keeps the map, in the shorter form
+  const short = tail === "where it was, on a map" ? `${base}: map` : base;
+  return short.length <= TITLE_ROOM ? short : base;
+}
+
+/** A deep dive owns its subject's search: "Abraham in the Bible: the full story". */
+export function diveTitle(name: string): string {
+  const full = `${name} in the Bible: the full story`;
+  return full.length <= TITLE_ROOM ? full : `${name} in the Bible`;
+}
+
+/**
+ * A path, as a searcher would ask for it: "The Christmas Story in the
+ * Bible, in 13 steps". A title that already says what it is ("Abraham: the
+ * friend of God", "How We Got the Bible") isn't given "in the Bible".
+ */
+export function pathTitle(title: string, steps: number): string {
+  const base =
+    title.includes(":") || /\bBible\b/.test(title)
+      ? title
+      : `${title} in the Bible`;
+  const full = `${base}, in ${steps} steps`;
+  return full.length <= TITLE_ROOM ? full : base;
+}
+
+/**
+ * A key idea names its passage, the way it is searched ("Balaam's donkey
+ * Numbers 22"): "Balaam's donkey (Numbers 22): what it means". The passage
+ * is the chapter or chapters of the idea's first place to read; the tail
+ * goes when it would not fit, the passage never does.
+ */
+export function ideaTitle(title: string, passage?: string): string {
+  if (!passage) return title;
+  const base = `${title} (${passage})`;
+  const full = `${base}: what it means`;
   return full.length <= TITLE_ROOM ? full : base;
 }
 

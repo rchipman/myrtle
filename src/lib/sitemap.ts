@@ -1,5 +1,5 @@
 import "server-only";
-import lastmod from "../../data/lastmod.json";
+import { modifiedOn } from "@/lib/content-dates";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS } from "@/lib/bible/books";
 import { eraDoorIds } from "@/lib/content/era-door";
@@ -159,18 +159,6 @@ function entries(kind: SitemapKind): Entry[] {
   }
 }
 
-const DATES = lastmod as Record<string, string>;
-
-/** The newest of the files' last commit days, if any is dated. */
-function newest(files: string[]): string | undefined {
-  let best: string | undefined;
-  for (const f of files) {
-    const d = DATES[f];
-    if (d && (!best || d > best)) best = d;
-  }
-  return best;
-}
-
 /** One kind's pages with their dates, each path once, in a stable order. */
 export function sitemapPages(kind: SitemapKind) {
   const seen = new Set<string>();
@@ -178,7 +166,7 @@ export function sitemapPages(kind: SitemapKind) {
   for (const e of entries(kind)) {
     if (seen.has(e.path)) continue;
     seen.add(e.path);
-    out.push({ url: `${SITE_URL}${e.path}`, lastmod: newest(e.files) });
+    out.push({ url: `${SITE_URL}${e.path}`, lastmod: modifiedOn(e.files) });
   }
   return out;
 }

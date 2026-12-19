@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonical, describe } from "@/lib/seo";
+import { canonical, describe, pathTitle } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { PathBoard } from "@/components/path/path-board";
 import { PathProvider } from "@/components/path/path-context";
@@ -20,7 +20,7 @@ export async function generateMetadata({
   const path = visiblePath((await params).path);
   return path
     ? {
-        title: `${path.title} · The Path`,
+        title: pathTitle(path.title, path.sessions.length),
         description: describe(path.summary),
         ...canonical(pathHref(path.id)),
       }

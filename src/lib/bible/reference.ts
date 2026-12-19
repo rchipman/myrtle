@@ -169,6 +169,22 @@ export function formatRef(ref: ParsedRef | string): string {
   return parts.join("").slice(2);
 }
 
+/**
+ * The chapter or chapters a reference opens in, as a search title names a
+ * passage: "Num 22:1-41" gives "Numbers 22", "Gen 11:27-12:9" "Genesis
+ * 11–12", "Jude 3" just "Jude". Its first range only; undefined if invalid.
+ */
+export function chapterLabel(ref: string): string | undefined {
+  const r = parseRef(ref)?.ranges[0];
+  if (!r) return undefined;
+  const { start: s, end: e } = r;
+  const book = name(s.book);
+  if (singleChapter(s.book)) return book;
+  return s.book !== e.book || s.chapter === e.chapter
+    ? `${book} ${s.chapter}`
+    : `${book} ${s.chapter}–${e.chapter}`;
+}
+
 /** Sort key for ordering references canonically. */
 export const verseKey = (v: VerseId) =>
   bookIndex(v.book) * 1e6 + v.chapter * 1e3 + v.verse;

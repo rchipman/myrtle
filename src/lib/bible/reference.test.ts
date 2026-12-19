@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { expandRef, formatRef, isValidRef, parseRef } from "./reference";
+import {
+  chapterLabel,
+  expandRef,
+  formatRef,
+  isValidRef,
+  parseRef,
+} from "./reference";
 
 describe("parseRef", () => {
   it.each([
@@ -66,5 +72,15 @@ describe("formatRef", () => {
     ["Rom 8:28; 1 Cor 13:4", "Romans 8:28; 1 Corinthians 13:4"],
   ])("%s → %s", (input, out) => {
     expect(formatRef(input)).toBe(out);
+  });
+});
+
+describe("chapterLabel", () => {
+  it("names the chapter or chapters a passage opens in", () => {
+    expect(chapterLabel("Num 22:1-41")).toBe("Numbers 22");
+    expect(chapterLabel("Gen 11:27-12:9")).toBe("Genesis 11–12");
+    expect(chapterLabel("Jude 3")).toBe("Jude");
+    expect(chapterLabel("Ruth 1:16-17; 4:13")).toBe("Ruth 1");
+    expect(chapterLabel("not a ref")).toBeUndefined();
   });
 });

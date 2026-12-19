@@ -106,6 +106,10 @@ export async function generateMetadata({
           )
             ? idQualifier(e.id, e.name)
             : undefined,
+          {
+            dive: !!diveFor(e.kind, e.id),
+            onMap: !!atlasHref(e, e.kind),
+          },
         ),
         description: describe(e.summary),
         ...canonical(`/glossary/${key}`),

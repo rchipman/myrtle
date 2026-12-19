@@ -1,4 +1,5 @@
-import { article, breadcrumbs, describe } from "@/lib/seo";
+import { article, breadcrumbs, describe, diveTitle } from "@/lib/seo";
+import { contentDates } from "@/lib/content-dates";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
@@ -122,10 +123,13 @@ export function DivePage({
     <div className="pb-16">
       <script
         {...article({
-          headline: `${subject.name} · Deep dive`,
+          headline: sitting
+            ? `${sitting.title} · ${subject.name} in the Bible`
+            : diveTitle(subject.name),
           description: describe(dive.dek),
           path: sitting ? `${base}/${sitting.id}` : base,
           image: (sitting ?? dive).hero?.image,
+          dates: contentDates([`content/deep-dives/${dive.id}.json`]),
         })}
       />
       <script

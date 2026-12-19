@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { canonical, describe } from "@/lib/seo";
+import { canonical, describe, diveTitle } from "@/lib/seo";
 import { DivePage, findDive } from "@/components/deep-dive/dive-page";
 import { visibleDives } from "@/lib/content/site-content";
 
@@ -16,7 +16,7 @@ export async function generateMetadata({
   const found = findDive((await params).id);
   return found
     ? {
-        title: `${found.subject.name} · Deep dive`,
+        title: diveTitle(found.subject.name),
         description: describe(found.dive.dek),
         ...canonical(`/deep-dives/${found.dive.id}`),
       }

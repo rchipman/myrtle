@@ -5,10 +5,16 @@ import { FocusBar } from "@/components/shell/focus-bar";
 import { visiblePath } from "@/lib/content/paths";
 import { PathBoard } from "@/components/path/path-board";
 
-export const metadata: Metadata = {
-  title: "The Path",
-  ...canonical("/path"),
-};
+/** No product words in a search title (seo-titles-round-2). */
+export function generateMetadata(): Metadata {
+  const steps = visiblePath()?.sessions.length;
+  return {
+    title: steps
+      ? `The whole story of the Bible, in ${steps} steps`
+      : "The whole story of the Bible",
+    ...canonical("/path"),
+  };
+}
 
 /**
  * The guided path's front door, full screen like a game board: every session

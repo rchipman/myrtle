@@ -4,10 +4,12 @@
 set -e
 # The sitemap's lastmod dates come from git, which Vercel's shallow clone
 # lacks: refresh them here on the full history and commit them when they moved
-# (seo-sitemap-split, 2026-12-18).
+# (seo-sitemap-split, 2026-12-18); the first commit days give datePublished
+# (seo-titles-round-2). An untracked published.json is added the first time.
 node scripts/content/lastmod.mjs
-if ! git diff --quiet -- data/lastmod.json; then
-  git commit --quiet -m "Sitemap dates refreshed for the release (data/lastmod.json, build:main)" -- data/lastmod.json
+git add data/lastmod.json data/published.json
+if ! git diff --cached --quiet -- data/lastmod.json data/published.json; then
+  git commit --quiet -m "Content dates refreshed for the release (data/lastmod.json, data/published.json, build:main)" -- data/lastmod.json data/published.json
 fi
 sha=$(git rev-parse HEAD)
 # The status must move with each release: mark what shipped, list what's next

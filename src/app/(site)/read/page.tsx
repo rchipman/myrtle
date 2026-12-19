@@ -42,7 +42,8 @@ import { cn } from "@/lib/cn";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 
 export const metadata: Metadata = {
-  title: "Read",
+  // the page for "books of the Bible in order" (seo-titles-round-2)
+  title: "The 66 books of the Bible, each summarized",
   ...canonical("/read"),
   description:
     "Every book of the Bible, its arcs and its big ideas, boiled down.",

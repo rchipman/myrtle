@@ -20,7 +20,7 @@ export async function generateMetadata({
   const s = found?.dive.sittings?.find((x) => x.id === sitting);
   return found && s
     ? {
-        title: `${s.title} · ${found.subject.name} · Deep dive`,
+        title: `${s.title} · ${found.subject.name} in the Bible`,
         description: describe(s.question),
         ...canonical(`/deep-dives/${id}/${sitting}`),
       }

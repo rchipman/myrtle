@@ -1,5 +1,12 @@
 import type { Metadata } from "next";
-import { article, breadcrumbs, canonical, describe } from "@/lib/seo";
+import {
+  article,
+  breadcrumbs,
+  canonical,
+  describe,
+  ideaTitle,
+} from "@/lib/seo";
+import { contentDates } from "@/lib/content-dates";
 import Image from "next/image";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
@@ -18,7 +25,7 @@ import { ViewRecorder } from "@/components/progress/reading";
 import { ArrowLeft, ChevronDown, Library } from "lucide-react";
 import { BookJump } from "@/components/myrtle/book-jump";
 import { verseLink } from "@/lib/bible/verse-link";
-import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { chapterLabel, formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { ideaCardArt } from "@/lib/card-art";
 import { arcsWithIdeas, neighbours } from "@/lib/content/read";
@@ -82,7 +89,10 @@ export async function generateMetadata({
   const found = find(p.book, p.idea);
   return found
     ? {
-        title: `${found.idea.title} · ${found.book.title}`,
+        title: ideaTitle(
+          found.idea.title,
+          found.idea.whereToRead[0] && chapterLabel(found.idea.whereToRead[0]),
+        ),
         description: describe(stripEmphasis(found.idea.body[0])),
         ...canonical(`/read/${found.book.id}/${found.idea.id}`),
       }
@@ -147,10 +157,16 @@ export default async function Page({
     <div className="relative isolate pb-16">
       <script
         {...article({
-          headline: `${idea.title} · ${book.title}`,
+          headline: ideaTitle(
+            idea.title,
+            idea.whereToRead[0] && chapterLabel(idea.whereToRead[0]),
+          ),
           description: describe(stripEmphasis(idea.body[0])),
           path: `${base}/${idea.id}`,
           image: neighbourArt(book.id, idea.id),
+          dates: contentDates([
+            `content/books/${book.id}/ideas/${idea.id}.json`,
+          ]),
         })}
       />
       <script
