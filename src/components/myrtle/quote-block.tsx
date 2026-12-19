@@ -122,11 +122,14 @@ export function QuoteBlock({
   quote,
   alternate,
   bare = false,
+  open = false,
   className,
 }: {
   quote: QuoteView;
   /** Older form of `quote.alt`. */
   alternate?: QuoteView;
+  /** No closing rule: whatever holds it draws that line (a Disclosure). */
+  open?: boolean;
   /**
    * No rule, book mark or reference: the words and their controls alone, for
    * a page that frames and names each passage itself, like the echoes page
@@ -146,7 +149,11 @@ export function QuoteBlock({
     );
   return (
     <figure
-      className={cn("relative border-b border-rule pt-6 pb-4 pl-6", className)}
+      className={cn(
+        "relative pt-6 pl-6",
+        open ? "pb-0" : "border-b border-rule pb-4",
+        className,
+      )}
     >
       <VerseRule />
       <Passage quote={alt ? { ...quote, alt } : quote} />
@@ -162,16 +169,23 @@ export function QuoteBlock({
  */
 export function QuoteStack({
   quotes,
+  open = false,
   className,
 }: {
   quotes: QuoteView[];
+  /** No closing rule: whatever holds it draws that line (a Disclosure). */
+  open?: boolean;
   className?: string;
 }) {
   if (quotes.length === 1)
-    return <QuoteBlock quote={quotes[0]} className={className} />;
+    return <QuoteBlock quote={quotes[0]} open={open} className={className} />;
   return (
     <figure
-      className={cn("relative border-b border-rule pt-6 pb-4 pl-6", className)}
+      className={cn(
+        "relative pt-6 pl-6",
+        open ? "pb-0" : "border-b border-rule pb-4",
+        className,
+      )}
     >
       <VerseRule />
       {quotes.map((q, i) => (

@@ -16,6 +16,7 @@ export function Disclosure({
   defaultOpen = false,
   depth,
   flat = false,
+  ruled = false,
 }: {
   title: ReactNode;
   /** Small muted text after the title, e.g. "3 claims". */
@@ -31,6 +32,13 @@ export function Disclosure({
   /** No panel of its own: inside a slide, which is the card already (never a
    * card within a card, Rob 2026-12-17). A hairline above and below instead. */
   flat?: boolean;
+  /**
+   * The content draws its own rule on its top edge (a quote's book divider):
+   * it takes the place of the line under the header, and the content's own
+   * closing rule is the disclosure's bottom line, so no two rules stack
+   * (Rob, 2026-12-18).
+   */
+  ruled?: boolean;
 }) {
   return (
     <details
@@ -59,7 +67,12 @@ export function Disclosure({
           </span>
         )}
       </summary>
-      <div className={cn("border-t border-rule py-4", !flat && "px-4")}>
+      <div
+        className={cn(
+          ruled ? "pb-4" : "border-t border-rule py-4",
+          !flat && "px-4",
+        )}
+      >
         {children}
       </div>
     </details>

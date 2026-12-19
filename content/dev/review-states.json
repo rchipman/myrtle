@@ -234,5 +234,18 @@
         "women-of-the-bible": 4
       }
     }
+  },
+  {
+    "name": "abraham-laughter-earned",
+    "group": "Paths",
+    "shows": "Abraham's first six stops done, so the laugh in the tent's checkpoint opens on Go further, its three passages stacked",
+    "path": "/path/laughter-in-the-tent#check-1",
+    "recipe": {
+      "mode": "explorer",
+      "days": 3,
+      "paths": {
+        "abraham": 6
+      }
+    }
   }
 ]
