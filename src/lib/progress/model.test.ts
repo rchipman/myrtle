@@ -111,6 +111,15 @@ describe("stored progress", () => {
     expect(state.lastViewed).toBeNull();
     expect(state.seen).toEqual({});
   });
+  it("refuses a backslash path that a browser resolves off-site", () => {
+    for (const href of ["/\\evil.example", "/read\\..\\x"]) {
+      const raw = JSON.stringify({
+        ...GOOD,
+        lastViewed: { ...GOOD.lastViewed, href },
+      });
+      expect(parseStored(raw).state.lastViewed).toBeNull();
+    }
+  });
 });
 
 describe("merge", () => {

@@ -225,7 +225,11 @@ export function StopNarrator({
       return () => window.clearTimeout(t);
     }
     const from = intoRef.current;
+    // pause() fires one more timeupdate: a part ends once, never skips the next
+    let ended = false;
     const onEnd = () => {
+      if (ended) return;
+      ended = true;
       intoRef.current = 0;
       setInto(0);
       setPart((n) => n + 1);

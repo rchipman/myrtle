@@ -27,8 +27,17 @@ export function GoOnButton({ go }: { go: GoOn }) {
   const router = useRouter();
   const sliding = useRef<Animation | null>(null);
   // Leaving (or the router keeping this stop aside): the deck comes back up.
-  useEffect(() => () => sliding.current?.cancel(), []);
+  const timer = useRef(0);
+  useEffect(
+    () => () => {
+      sliding.current?.cancel();
+      window.clearTimeout(timer.current);
+    },
+    [],
+  );
   const start = (e: MouseEvent<HTMLButtonElement>) => {
+    // a second tap while the deck slides down goes nowhere twice
+    if (sliding.current) return;
     // Without storage the board couldn't know where to go: go straight there.
     if (!startTravel({ from: go.from, to: go.to.id }))
       return router.push(`/path/${go.to.id}`);
@@ -42,7 +51,7 @@ export function GoOnButton({ go }: { go: GoOn }) {
         fill: "forwards",
       },
     );
-    window.setTimeout(() => router.push(go.boardHref), DOWN_MS);
+    timer.current = window.setTimeout(() => router.push(go.boardHref), DOWN_MS);
   };
   return (
     <button

@@ -133,7 +133,10 @@ export function SessionSteps({
     [allSteps, skipped],
   );
   const reviewShown = steps.some((s) => s.id === "review");
-  const [index, setIndex] = useState(0);
+  const [wanted, setIndex] = useState(0);
+  // The records can arrive after the hash set the step (a reload on
+  // #reflect), shortening the list under it: never point past the end.
+  const index = Math.min(wanted, Math.max(0, steps.length - 1));
   // Arriving from the board (the move to the next stop): the deck slides up.
   useLayoutEffect(() => {
     if (!session || !takeDeckUp(session) || reducedMotion()) return;

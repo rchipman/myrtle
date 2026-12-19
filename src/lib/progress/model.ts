@@ -57,7 +57,9 @@ export const ViewRecord = z.object({
   kind: z.enum(["idea", "book", "page"]),
   id: z.string().check(z.minLength(1), z.maxLength(120)),
   title: z.string().check(z.minLength(1), z.maxLength(200)),
-  href: z.string().check(z.regex(/^\/(?!\/)[^\s]*$/, "must be a site path")),
+  href: z
+    .string()
+    .check(z.regex(/^\/(?![/\\])[^\s\\]*$/, "must be a site path")),
   at: At,
 });
 export type ViewRecord = z.infer<typeof ViewRecord>;
