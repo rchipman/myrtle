@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { latestRead } from "./latest-read";
+import { latestRead, nextIdea } from "./latest-read";
 import { EMPTY_PROGRESS, type ProgressState } from "./model";
 
 const state = (s: Partial<ProgressState>): ProgressState => ({
@@ -89,5 +89,41 @@ describe("latestRead", () => {
       }),
     );
     expect(r).toEqual({ kind: "idea", book: "ruth", idea: "boaz", at: 4 });
+  });
+});
+
+describe("nextIdea", () => {
+  const ideas = [1, 2, 3, 4, 5, 6, 7].map((n) => ({ id: `i${n}` }));
+  const read = (...n: number[]) => new Set(n.map((x) => `i${x}`));
+
+  it("keeps the idea opened last while it is unread", () => {
+    expect(nextIdea(ideas, "i5", read(1, 2))).toEqual({
+      idea: { id: "i5" },
+      allRead: false,
+    });
+  });
+
+  it("goes on to the next unread after the one opened last", () => {
+    expect(nextIdea(ideas, "i5", read(5, 6)).idea).toEqual({ id: "i7" });
+    expect(nextIdea(ideas, "i2", read(2, 3)).idea).toEqual({ id: "i4" });
+  });
+
+  it("wraps to an unread idea earlier in the book", () => {
+    expect(nextIdea(ideas, "i5", read(1, 5, 6, 7))).toEqual({
+      idea: { id: "i2" },
+      allRead: false,
+    });
+  });
+
+  it("stays on the idea opened last when every idea is read", () => {
+    expect(nextIdea(ideas, "i5", read(1, 2, 3, 4, 5, 6, 7))).toEqual({
+      idea: { id: "i5" },
+      allRead: true,
+    });
+  });
+
+  it("starts at the first unread idea when none was opened", () => {
+    expect(nextIdea(ideas, undefined, read(1, 2)).idea).toEqual({ id: "i3" });
+    expect(nextIdea(ideas, "gone", read()).idea).toEqual({ id: "i1" });
   });
 });

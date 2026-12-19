@@ -71,3 +71,23 @@ export function latestRead(p: ProgressState): LatestRead | null {
   }
   return best;
 }
+
+/**
+ * The idea the continue card points at (continue-card-wraparound): the one
+ * opened last while it is unread; once it is read, the next unread after it,
+ * wrapping to the start of the book; the one opened last only when every
+ * idea is read. With no idea opened, the book's first unread idea.
+ */
+export function nextIdea<T extends { id: string }>(
+  ideas: readonly T[],
+  current: string | undefined,
+  credited: ReadonlySet<string>,
+): { idea: T | undefined; allRead: boolean } {
+  const unread = (i: T) => !credited.has(i.id);
+  const allRead = !ideas.some(unread);
+  const at = current ? ideas.findIndex((i) => i.id === current) : -1;
+  if (at < 0) return { idea: ideas.find(unread) ?? ideas[0], allRead };
+  if (unread(ideas[at])) return { idea: ideas[at], allRead };
+  const after = [...ideas.slice(at + 1), ...ideas.slice(0, at)].find(unread);
+  return { idea: after ?? ideas[at], allRead };
+}

@@ -19,7 +19,11 @@ import {
   useJourneyData,
   useProgress,
 } from "@/lib/progress/hooks";
-import { latestRead, type LatestRead } from "@/lib/progress/latest-read";
+import {
+  latestRead,
+  nextIdea,
+  type LatestRead,
+} from "@/lib/progress/latest-read";
 import type { ProgressState } from "@/lib/progress/model";
 import { chaptersRead } from "@/lib/progress/rules";
 import { CARD } from "@/lib/ui";
@@ -146,18 +150,12 @@ export function ContinueCard({
     );
   }
 
-  // a key idea: the one opened last, or the next unread after it once read
+  // a key idea: the one opened last, or the next unread (wrapping) once read
   const ideas = book.ideas;
   const credited = new Set(
     state.reads.filter((r) => !r.session).map((r) => r.idea),
   );
-  const at = latest.idea ? ideas.findIndex((i) => i.id === latest.idea) : -1;
-  const next =
-    at < 0
-      ? (ideas.find((i) => !credited.has(i.id)) ?? ideas[0])
-      : credited.has(ideas[at].id)
-        ? (ideas.slice(at + 1).find((i) => !credited.has(i.id)) ?? ideas[at])
-        : ideas[at];
+  const { idea: next, allRead } = nextIdea(ideas, latest.idea, credited);
   const n = next ? ideas.indexOf(next) + 1 : 0;
   const ideasRead = ideas.filter((i) => credited.has(i.id)).length;
   const base = `/read/${book.id ?? book.slug}`;
@@ -171,7 +169,11 @@ export function ContinueCard({
         .filter(Boolean)
         .join(" · ")}
       object={<DeckButton book={book.slug} width={68} />}
-      note={`Read each key idea and answer its questions to collect its card.`}
+      note={
+        allRead
+          ? `Every key idea of ${book.name} read.`
+          : `Read each key idea and answer its questions to collect its card.`
+      }
       href={next ? `${base}/${next.id}` : base}
       more={{ href: base, label: `All ${ideas.length} ideas` }}
     />
