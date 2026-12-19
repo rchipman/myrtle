@@ -177,9 +177,11 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/chart-locator.tsx`: `ChartLocator`. A small locator chart: where a region sits.
 - `myrtle/chart-rose.tsx`: `Rose`. A small engraved compass rose.
 - `myrtle/chip-hover-card.tsx`: `ChipHoverCard`. The hover card beside a chip.
+- `myrtle/chip-sheet.tsx`: `ChipSheet`. A chip's tap sheet, drawn on first open so its card is not in the page's HTML.
 - `myrtle/claim-line.tsx`: `ClaimLine`. One claim with its certainty and passage.
 - `myrtle/close-button.tsx`: `CloseButton`. The one X.
 - `myrtle/cover-fan.tsx`: `CoverFan`. Up to three book covers fanned.
+- `myrtle/date-cards.tsx`: `DateCards`. A date chip's hover card and sheet, drawn in the browser.
 - `myrtle/date-chip.tsx`: `DateChip`, `DatedText`. A date in the prose with its Then & Now underline.
 - `myrtle/deck.tsx`: `Deck`. A book's deck back, its painting or a monogram.
 - `myrtle/disclosure.tsx`: `Disclosure`. The one fold: native details and summary.
@@ -213,7 +215,8 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/nav-skeleton.tsx`: `NavSkeleton`, `LinkPending`, `skeletonFor`. The page type's skeleton while a followed link loads.
 - `myrtle/mark-glyph.tsx`: `MarkGlyph`. A marked name's glyph.
 - `myrtle/mention-button.tsx`: `MentionEntries`, `MentionButton`. A name in the reader's prose that opens its panel entry.
-- `myrtle/mention-chip.tsx`: `MentionChip`, `MentionCards`. A name in idea prose with a dashed underline and hover card.
+- `myrtle/mention-cards.tsx`: `MentionCards`. A name's hover card and sheet, drawn in the browser from its view.
+- `myrtle/mention-chip.tsx`: `MentionChip`, `placeMap`. A name in idea prose with a dashed underline and hover card.
 - `myrtle/mention-entry.tsx`: `MentionEntry`. A name's entry in the reader's side panel.
 - `myrtle/meta-bar.tsx`: `MetaBar`. The hairline under a count caption.
 - `myrtle/mode-setting.tsx`: `ModeSetting`. Explorer or Scholar, on Settings.

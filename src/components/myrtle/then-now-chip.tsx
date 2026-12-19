@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "@/components/myrtle/link";
+import { ChipSheet } from "./chip-sheet";
 import {
   Clock,
   Coins,
@@ -135,15 +138,7 @@ export function ThenNowChip({
         <span className="sr-only"> (Then and Now)</span>
       </button>
       <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>
-      <span
-        id={popId}
-        popover="auto"
-        role="dialog"
-        aria-labelledby={`${popId}-h`}
-        className="context-sheet border-rule bg-surface-raised font-ui text-ink"
-      >
-        {card(`${popId}-h`)}
-      </span>
+      <ChipSheet popId={popId}>{card(`${popId}-h`)}</ChipSheet>
     </>
   );
 }

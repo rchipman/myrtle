@@ -19,7 +19,7 @@ import {
 import { MapPin } from "lucide-react";
 import type { ReactNode } from "react";
 import { SheetRail, type RailGroup } from "@/components/myrtle/sheet-rail";
-import { todayLinks } from "@/components/myrtle/mention-entry";
+import { todayLinks } from "@/lib/today-links";
 import { Thumb } from "@/components/world/elsewhere-map";
 import { getPortrait } from "@/lib/art";
 import { glossaryKey } from "@/lib/glossary";

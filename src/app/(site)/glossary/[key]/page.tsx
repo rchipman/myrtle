@@ -18,7 +18,7 @@ import { verseLink } from "@/lib/bible/verse-link";
 import { ideaPageArt } from "@/lib/idea-art";
 import { sheetTypeOf } from "@/lib/one-sheet";
 import { ClaimLine } from "@/components/myrtle/claim-line";
-import { todayLinks } from "@/components/myrtle/mention-entry";
+import { todayLinks } from "@/lib/today-links";
 import { SheetAtlas } from "@/components/myrtle/sheet-atlas";
 import { Portrait } from "@/components/myrtle/portrait";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";

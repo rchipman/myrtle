@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
 import type { ChapterBlock, ChapterVerse } from "@/lib/content/bible-chapter";
 import { DropCapInitial, splitDropCap } from "./drop-cap";
-import { MentionCards, type MentionView } from "./mention-chip";
+import { placeMap, type MentionView } from "./mention-chip";
+import { MentionCards } from "./mention-cards";
 import { MentionButton, MentionEntries } from "./mention-button";
 import { GlossChip } from "./gloss-chip";
-import { MentionEntry } from "./mention-entry";
 import { TextNoteMark } from "./text-note";
 
 type Said = NonNullable<ChapterVerse["speech"]>[number];
@@ -147,17 +147,22 @@ export function ChapterMentions({
             const view = views.get(p.id);
             if (view) used.set(p.id, view);
           }
+  const maps = new Map(
+    [...used].map(([id, view]) => [id, placeMap(view, mentionPop(scope, id))]),
+  );
   const entries = Object.fromEntries(
-    [...used.values()].map((view) => [
-      view.key,
-      <MentionEntry key={view.key} view={view} />,
-    ]),
+    [...used].map(([id, view]) => [view.key, { view, placeMap: maps.get(id) }]),
   );
   return (
     <MentionEntries entries={entries}>
       {children}
       {[...used].map(([id, view]) => (
-        <MentionCards key={id} view={view} popId={mentionPop(scope, id)} />
+        <MentionCards
+          key={id}
+          view={view}
+          popId={mentionPop(scope, id)}
+          map={maps.get(id)}
+        />
       ))}
     </MentionEntries>
   );

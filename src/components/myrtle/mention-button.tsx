@@ -5,17 +5,23 @@ import { MarkGlyph } from "./mark-glyph";
 import { recordOpen } from "@/lib/progress/store";
 import { createContext, use, type ReactNode } from "react";
 import { panelIsColumn, useReaderPanel } from "@/components/bible/reader-shell";
+import type { MentionView } from "./mention-chip";
+import { MentionEntry } from "./mention-entry";
+
+/** What a name's panel entry is drawn from: its view, and its place map if any. */
+export type MentionEntryData = { view: MentionView; placeMap?: ReactNode };
 
 /**
  * The panel entries of the names in a chapter, each once, by glossary key:
- * the chips look theirs up here instead of each carrying its own copy.
+ * the chips look theirs up here instead of each carrying its own copy. The
+ * entry is drawn from its view when the panel opens it (seo-html-weight).
  */
-const Entries = createContext<Record<string, ReactNode>>({});
+const Entries = createContext<Record<string, MentionEntryData>>({});
 export function MentionEntries({
   entries,
   children,
 }: {
-  entries: Record<string, ReactNode>;
+  entries: Record<string, MentionEntryData>;
   children: ReactNode;
 }) {
   return <Entries value={entries}>{children}</Entries>;
@@ -29,7 +35,8 @@ export function MentionEntries({
 export function MentionButton({
   popId,
   mention,
-  entry,
+  view,
+  placeMap,
   map,
   mark,
   children,
@@ -38,7 +45,9 @@ export function MentionButton({
   /** Its glossary key. */
   mention: string;
   /** What the panel shows for it (else its entry in MentionEntries). */
-  entry?: ReactNode;
+  view?: MentionView;
+  /** The place's still map, drawn on the server, for the panel entry. */
+  placeMap?: ReactNode;
   /** The place's index id, when it can go on the chapter's map. */
   map?: string;
   /** Its glyph after the words (lib/marks.ts). */
@@ -47,7 +56,7 @@ export function MentionButton({
 }) {
   const panel = useReaderPanel();
   const entries = use(Entries);
-  const node = entry ?? entries[mention];
+  const data = view ? { view, placeMap } : entries[mention];
   return (
     <button
       type="button"
@@ -57,10 +66,14 @@ export function MentionButton({
       className="mention-chip"
       onClick={(e) => {
         recordOpen("glossary", mention);
-        if (!panel || !panelIsColumn() || !node) return;
+        if (!panel || !panelIsColumn() || !data) return;
         // the panel takes it: no sheet
         e.preventDefault();
-        panel.show({ key: mention, node, ...(map && { map }) });
+        panel.show({
+          key: mention,
+          node: <MentionEntry view={data.view} map={data.placeMap} />,
+          ...(map && { map }),
+        });
       }}
     >
       {children}

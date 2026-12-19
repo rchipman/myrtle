@@ -1,12 +1,8 @@
 import { useId, type ReactNode } from "react";
 import { CalendarDays } from "lucide-react";
-import { findDates, yearsAgo } from "@/lib/then-now";
+import { findDates } from "@/lib/then-now";
 import { eventsAround } from "@/lib/world-events";
-import { SheetClose } from "./then-now-chip";
-import { AroundThisTime } from "./around-this-time";
-import { ChipHoverCard } from "./chip-hover-card";
-
-const count = (n: number) => n.toLocaleString("en");
+import { DateCards } from "./date-cards";
 
 /**
  * This year, read once when the module loads (at build) rather than during a
@@ -32,39 +28,6 @@ export function DateChip({
   popId: string;
   now?: number;
 }) {
-  const { era, near, far } = yearsAgo(text, now);
-  const events = eventsAround(text, popId);
-  // h: the sheet's heading id; none for the hover card, which has no close button
-  const card = (h?: string) => (
-    <>
-      <span className="flex items-start gap-1.5">
-        <CalendarDays
-          aria-hidden
-          className="mt-0.5 size-4 shrink-0 text-ink-muted"
-          strokeWidth={1.75}
-        />
-        <span className="sr-only">Date: </span>
-        <span
-          id={h}
-          className="block min-w-0 flex-1 font-reading text-base leading-tight font-medium"
-        >
-          {text}
-        </span>
-        {h && <SheetClose popId={popId} />}
-      </span>
-      <span className="mt-2 block font-reading text-lg leading-snug text-ink">
-        About {near === far ? count(near) : `${count(near)} to ${count(far)}`}{" "}
-        years ago
-      </span>
-      <span className="mt-2 block leading-snug text-ink-muted">
-        {era === "AD"
-          ? "AD, “in the year of the Lord,” counts years from the traditional year of Jesus' birth."
-          : "BC, “before Christ,” counts back from the traditional year of Jesus' birth, so larger numbers are longer ago."}{" "}
-        There is no year 0.
-      </span>
-      {events.length > 0 && <AroundThisTime events={events} preview={!h} />}
-    </>
-  );
   return (
     <>
       <button
@@ -81,16 +44,12 @@ export function DateChip({
         />
         <span className="sr-only"> (date)</span>
       </button>
-      <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>
-      <span
-        id={popId}
-        popover="auto"
-        role="dialog"
-        aria-labelledby={`${popId}-h`}
-        className="context-sheet border-rule bg-surface-raised font-ui text-ink"
-      >
-        {card(`${popId}-h`)}
-      </span>
+      <DateCards
+        text={text}
+        popId={popId}
+        now={now}
+        events={eventsAround(text, popId)}
+      />
     </>
   );
 }

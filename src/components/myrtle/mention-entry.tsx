@@ -1,10 +1,13 @@
+"use client";
+
 import Link from "@/components/myrtle/link";
+import type { ReactNode } from "react";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import { MapLink } from "@/components/bible/map-link";
 import { KIND_LABEL } from "@/lib/entity-kind";
+import { todayLinks } from "@/lib/today-links";
 import type { MentionView } from "./mention-chip";
 import { HoverFacts } from "./hover-facts";
-import { PlaceMap } from "./place-map";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
 
@@ -15,33 +18,19 @@ const heading = "type-ui-heading text-ink";
 const link = "font-medium text-ink link-underline";
 
 /**
- * The place as it looks today, in Google Maps (Rob, 2026-12-08: "a street
- * view or link to google maps ... to see what that area is like today where
- * feasible"): the satellite view and Street View at the point. Plain links
- * with Google's public URL scheme, no key and nothing sent until the reader
- * clicks; only where the spot is certain or likely, never for a guess.
- */
-export const todayLinks = (lat: number, lon: number) => {
-  const at = `${lat.toFixed(5)},${lon.toFixed(5)}`;
-  return [
-    {
-      label: "Satellite view",
-      href: `https://www.google.com/maps/@?api=1&map_action=map&center=${at}&zoom=15&basemap=satellite`,
-    },
-    {
-      label: "Street View",
-      href: `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${at}`,
-    },
-  ];
-};
-
-/**
  * A name's entry in the reader's side panel (Rob, 2026-12-07: "a brief
  * summary and ... a set of links 'elsewhere in genesis' and 'elsewhere in the
  * bible' (list the books) and then if there are deep dives or paths include
- * those as well"). Server-rendered with the chapter; the panel shows it.
+ * those as well"). Drawn in the browser when the panel opens it.
  */
-export function MentionEntry({ view }: { view: MentionView }) {
+export function MentionEntry({
+  view,
+  map,
+}: {
+  view: MentionView;
+  /** The place's still map, drawn on the server (MentionChip's placeMap). */
+  map?: ReactNode;
+}) {
   const where = view.where;
   const more = where ? where.books.length - BOOKS_SHOWN : 0;
   const book = (b: NonNullable<typeof where>["books"][number]) => (
@@ -90,14 +79,7 @@ export function MentionEntry({ view }: { view: MentionView }) {
         <OriginalName original={view.original} className="mt-2" />
       )}
       <HoverFacts facts={view.facts} className="mt-3" />
-      {view.map?.spot && (
-        <PlaceMap
-          id={`entry-${view.key}`}
-          name={view.name}
-          spot={view.map.spot}
-          className="mt-3"
-        />
-      )}
+      {map && <div className="mt-3">{map}</div>}
       {(view.glossary !== false || view.map) && (
         <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5">
           {view.glossary !== false && (
