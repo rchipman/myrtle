@@ -24,7 +24,7 @@ node scripts/check/status.mjs || exit 1
 npx tsx scripts/art/slim-portraits.ts --check || exit 1
 # Art leaves git (art-out-of-git, Rob 2026-12-15): new source images go to the
 # data root (scripts/art/art-root.mjs), listed in scripts/art/data-manifest.json.
-added_art=$(git diff --cached --name-only --diff-filter=A -- docs/art | grep -iE '\.(png|jpe?g|webp|gif|tiff?|avif)$')
+added_art=$(git diff --cached --name-only -z --diff-filter=A -- docs/art | tr '\0' '\n' | grep -iE '\.(png|jpe?g|webp|gif|tiff?|avif)$')
 if [ -n "$added_art" ]; then
   echo "pre-commit: new images under docs/art stay out of git. Move them to the data root" >&2
   echo "(node scripts/art/move-to-data-root.mjs --go), run npm run art:manifest, and unstage:" >&2
@@ -32,6 +32,13 @@ if [ -n "$added_art" ]; then
   exit 1
 fi
 # When the files that name source art change, every named path must resolve.
-if git diff --cached --name-only | grep -qE '^(scripts/art/prompts\.json|content/art/(portraits|scenes)\.json|scripts/art/data-manifest\.json)$'; then
+# The check reads the working tree, so those files must match what is staged.
+art_namers="scripts/art/prompts.json content/art/portraits.json content/art/scenes.json scripts/art/data-manifest.json"
+if git diff --cached --name-only -- $art_namers | grep -q .; then
+  if git diff --name-only -- $art_namers | grep -q .; then
+    echo "pre-commit: stage or drop the unstaged changes to these before committing art paths:" >&2
+    git diff --name-only -- $art_namers >&2
+    exit 1
+  fi
   node scripts/art/manifest.mjs --check || exit 1
 fi

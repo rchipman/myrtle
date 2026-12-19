@@ -22,11 +22,11 @@ import { dataFiles } from "./manifest.mjs";
 
 const go = process.argv.includes("--go");
 const tracked = new Set(
-  execFileSync("git", ["ls-files", "docs/art"], {
+  execFileSync("git", ["ls-files", "-z", "docs/art"], {
     cwd: repoRoot,
     encoding: "utf8",
   })
-    .split("\n")
+    .split("\0")
     .filter(Boolean),
 );
 // dataFiles leaves unnamed candidates out of the manifest; here they are the bulk.

@@ -66,6 +66,10 @@ export function dataFiles(dir, named = new Set()) {
   return out.sort().map((r) => `docs/art/${r}`);
 }
 
+/** @param {string} file */
+const sha256 = (file) =>
+  createHash("sha256").update(readFileSync(file)).digest("hex");
+
 /**
  * The manifest of the data root's art.
  * @param {Record<string, string | undefined>} [env]
@@ -77,20 +81,15 @@ export function buildManifest(env = process.env, named = new Set()) {
     note: "Source art on the data root (scripts/art/art-root.mjs), not in git. Written by scripts/art/manifest.mjs.",
     files: dataFiles(dir, named).map((p) => {
       const abs = path.join(dir, p.slice("docs/art/".length));
-      const buf = readFileSync(abs);
-      return {
-        path: p,
-        bytes: buf.length,
-        sha256: createHash("sha256").update(buf).digest("hex"),
-      };
+      return { path: p, bytes: statSync(abs).size, sha256: sha256(abs) };
     }),
   };
 }
 
 /**
  * Problems: named paths found nowhere, and manifest entries that the data
- * root lacks or has at another size, and data-root files the manifest lacks.
- * @param {{ named: Set<string>, manifest: { files: { path: string, bytes: number }[] }, env?: Record<string, string | undefined>, root?: string }} args
+ * root lacks or holds with other contents, and data-root files the manifest lacks.
+ * @param {{ named: Set<string>, manifest: { files: { path: string, bytes: number, sha256: string }[] }, env?: Record<string, string | undefined>, root?: string }} args
  */
 export function check({ named, manifest, env = process.env, root = repoRoot }) {
   const errors = [];
@@ -102,8 +101,8 @@ export function check({ named, manifest, env = process.env, root = repoRoot }) {
   for (const p of dataFiles(dir, named)) {
     const f = listed.get(p);
     if (!f) errors.push(`${p}: on the data root, missing from ${MANIFEST}`);
-    else if (statSync(path.join(dir, p.slice(9))).size !== f.bytes)
-      errors.push(`${p}: its size differs from ${MANIFEST}`);
+    else if (sha256(path.join(dir, p.slice(9))) !== f.sha256)
+      errors.push(`${p}: its contents differ from ${MANIFEST}`);
     listed.delete(p);
   }
   for (const p of listed.keys())

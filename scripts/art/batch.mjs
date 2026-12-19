@@ -47,6 +47,10 @@ for i, r in enumerate(lst):
         print(f"{name}: no image", json.dumps(r.get("error") or r)[:300], file=sys.stderr)
         continue
     f = os.path.join(sys.argv[2], name + ".png")
+    # candidates are shared by every checkout, and some are prompt references: never overwrite
+    n = 2
+    while os.path.exists(f):
+        f = os.path.join(sys.argv[2], f"{name}-{n}.png"); n += 1
     open(f, "wb").write(base64.b64decode(part["data"]))
     print("saved", f)
 stats = job.get("metadata", {}).get("batchStats")

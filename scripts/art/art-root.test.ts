@@ -108,7 +108,7 @@ describe("manifest", () => {
   it("--check names missing art and a stale manifest", () => {
     put(path.join(data, "art/reference/a.png"), "abc");
     const manifest = buildManifest(env);
-    put(path.join(data, "art/reference/a.png"), "abcd");
+    put(path.join(data, "art/reference/a.png"), "xyz"); // same size
     put(path.join(data, "art/scenes/new.png"));
     manifest.files.push({
       path: "docs/art/reference/gone.png",
@@ -122,7 +122,7 @@ describe("manifest", () => {
       root: repo,
     }).join("\n");
     expect(errs).toMatch(/nowhere\.png: on neither/);
-    expect(errs).toMatch(/a\.png: its size differs/);
+    expect(errs).toMatch(/a\.png: its contents differ/);
     expect(errs).toMatch(/new\.png: on the data root, missing from/);
     expect(errs).toMatch(/gone\.png: in .*missing from the data root/);
   });
