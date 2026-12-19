@@ -180,6 +180,7 @@ export function FixedFace({
       )}
       <div
         ref={body}
+        data-card-body
         onScroll={(e) => {
           const el = e.currentTarget;
           setAtEnd(el.scrollTop + el.clientHeight >= el.scrollHeight - 2);
