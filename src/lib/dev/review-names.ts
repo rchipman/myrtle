@@ -40,5 +40,11 @@ export function pageName(path = "/") {
   if (m) return `${bookName(m[1])} ${m[2]}`;
   m = p.match(/^\/(?:read|bible)\/([a-z0-9-]+)$/);
   if (m) return bookName(m[1]);
+  // a Path stop by its id: /path/ruth-chooses → the Ruth chooses stop
+  m = p.match(/^\/path\/([a-z0-9-]+)$/);
+  if (m) {
+    const words = m[1].replace(/-/g, " ");
+    return `the ${words.charAt(0).toUpperCase()}${words.slice(1)} stop`;
+  }
   return p;
 }
