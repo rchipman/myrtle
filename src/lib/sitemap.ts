@@ -62,6 +62,8 @@ const SECTIONS = [
   "/roadmap",
   "/support",
   "/how-we-built-this",
+  "/privacy",
+  "/terms",
 ];
 
 const ENTITY_DIR: Record<string, string> = {

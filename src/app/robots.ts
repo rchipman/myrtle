@@ -6,7 +6,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/journey/", "/api/", "/tfl/"],
+      // /journey stays crawlable so crawlers see its noindex
+      disallow: ["/api/", "/tfl/"],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
   };

@@ -107,6 +107,7 @@ export default async function EraDoorPage({
           headline: door.title,
           description: describe(door.dek),
           path: `/eras/${door.era}`,
+          image: door.cover?.image,
           dates: contentDates(["content/era-doors.json"]),
         })}
       />

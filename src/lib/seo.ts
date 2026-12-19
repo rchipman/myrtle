@@ -37,6 +37,9 @@ export const WEBSITE = {
   url: SITE_URL,
 } as const;
 
+/** Myrtle as the author and publisher of its own pages. */
+const MYRTLE = { "@type": "Organization", name: "Myrtle", url: SITE_URL };
+
 /** A written page (a key idea, a deep dive) as a schema.org Article. */
 export function article(a: {
   headline: string;
@@ -59,7 +62,8 @@ export function article(a: {
     ...(a.dates?.modified && { dateModified: a.dates.modified }),
     inLanguage: "en",
     isPartOf: WEBSITE,
-    publisher: { "@type": "Organization", name: "Myrtle", url: SITE_URL },
+    author: MYRTLE,
+    publisher: MYRTLE,
   });
 }
 
@@ -270,7 +274,7 @@ export function place(p: {
     name: p.name,
     description: p.description,
     url: `${SITE_URL}${p.path}`,
+    // no isPartOf: schema.org gives it to CreativeWork, not Place
     ...geo,
-    isPartOf: WEBSITE,
   });
 }
