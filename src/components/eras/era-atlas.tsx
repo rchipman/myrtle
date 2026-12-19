@@ -3,7 +3,7 @@
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Map as MlMap } from "maplibre-gl";
 import Link from "@/components/myrtle/link";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/components/myrtle/nav-skeleton";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useNearView } from "@/lib/use-near-view";
 import Image from "next/image";

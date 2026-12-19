@@ -13,7 +13,7 @@
  * has got (Rob, 2026-12-07).
  */
 import Link from "@/components/myrtle/link";
-import { useRouter } from "next/navigation";
+import { useRouter } from "./nav-skeleton";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import {
   useCallback,

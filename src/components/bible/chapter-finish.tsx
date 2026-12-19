@@ -14,7 +14,7 @@
  * card…" in the panel turns this off.
  */
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/components/myrtle/nav-skeleton";
 import { BookOpenCheck, Headphones } from "lucide-react";
 import { ButtonLink } from "@/components/myrtle/button";
 import { cn } from "@/lib/cn";

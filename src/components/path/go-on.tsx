@@ -1,7 +1,7 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/components/myrtle/nav-skeleton";
 import { useEffect, useRef, type MouseEvent } from "react";
 import { buttonClass } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";

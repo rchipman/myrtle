@@ -1,5 +1,5 @@
 "use client";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/components/myrtle/nav-skeleton";
 import { useEffect } from "react";
 import { useCameFrom } from "./came-from";
 

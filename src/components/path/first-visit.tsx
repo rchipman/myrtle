@@ -12,7 +12,7 @@
  * alone it waits without a timer (a question, not news), and it asks at most
  * twice: the second time it rises counts as closing it.
  */
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/components/myrtle/nav-skeleton";
 import {
   useCallback,
   useEffect,

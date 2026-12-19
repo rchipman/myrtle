@@ -50,7 +50,7 @@
     "test:e2e": "playwright test",
     "test:e2e:live": "BASE_URL=https://myrtlebible.org playwright test",
     "check:speed": "node scripts/tfl-kit/check-speed.mjs",
-    "check:pages": "node scripts/tfl-kit/check-pages.mjs && node scripts/check/first-html.mjs",
+    "check:pages": "node scripts/check/first-html.mjs && node scripts/tfl-kit/check-pages.mjs",
     "check:design-pages": "node scripts/check/design-pages.mjs",
     "check:deps": "node scripts/tfl-kit/check-deps.mjs",
     "check:tests": "node scripts/tfl-kit/check-tests.mjs",

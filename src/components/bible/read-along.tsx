@@ -13,7 +13,7 @@
  * belongs to the verse, and whoever is speaking shows at the bottom left.
  * The verse menu's "Play from here" (verse-menu.tsx) starts it at a verse.
  */
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/components/myrtle/nav-skeleton";
 import { Segmented } from "@/components/myrtle/segmented";
 import { GodMark } from "@/components/myrtle/god-mark";
 import {

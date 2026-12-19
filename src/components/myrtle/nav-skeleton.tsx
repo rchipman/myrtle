@@ -1,7 +1,13 @@
 "use client";
 
 import { useLinkStatus } from "next/link";
-import { useEffect, useSyncExternalStore, type ReactNode } from "react";
+import { usePathname, useRouter as useNextRouter } from "next/navigation";
+import {
+  useEffect,
+  useMemo,
+  useSyncExternalStore,
+  type ReactNode,
+} from "react";
 import { cn } from "@/lib/cn";
 import {
   ArticleSkeleton,
@@ -24,13 +30,25 @@ import {
  * per page type, the same 150ms grace (the Skeleton's own fade-in).
  */
 
-/** The path of the link being followed, while Next is still fetching it. */
-let pending: string | null = null;
+/**
+ * The page being fetched and the page the reader was on when it was asked
+ * for. The skeleton shows only while the reader is still on `from`: the
+ * render that commits the new page has a new pathname, so the page arrives
+ * visible in that same commit, measurable for Next's scroll to a #hash
+ * (Codex, fe3873c7), and a stale entry (a router.push nobody clears) draws
+ * nothing once the reader has moved.
+ */
+type Pending = { path: string; from: string };
+let pending: Pending | null = null;
 const listeners = new Set<() => void>();
-function setPending(next: string | null) {
-  if (next === pending) return;
+function setPending(next: Pending | null) {
+  if (next?.path === pending?.path && next?.from === pending?.from) return;
   pending = next;
   for (const l of listeners) l();
+}
+function startPending(path: string) {
+  const from = window.location.pathname;
+  if (path !== from) setPending({ path, from });
 }
 function subscribe(l: () => void) {
   listeners.add(l);
@@ -58,14 +76,43 @@ export function LinkPending({ href }: { href: unknown }) {
   const path = pathOf(href);
   useEffect(() => {
     if (!path || !isPending) return;
-    setPending(path);
+    startPending(path);
     // Cleared when the link stops pending, or when the page it was on is
     // replaced by the one it led to (the link unmounts in that same commit).
     return () => {
-      if (pending === path) setPending(null);
+      if (pending?.path === path) setPending(null);
     };
   }, [isPending, path]);
   return null;
+}
+
+/**
+ * next/navigation's useRouter, with push and replace drawing the same
+ * skeleton a followed link does: the shelf, the deck's Go on and the map's
+ * pins navigate by script, past Link (Codex, fe3873c7). Use it in place of
+ * Next's wherever a page navigates by script.
+ */
+export function useRouter() {
+  const router = useNextRouter();
+  return useMemo(
+    () => ({
+      ...router,
+      push: (href: string, options?: Parameters<typeof router.push>[1]) => {
+        const path = pathOf(href);
+        if (path) startPending(path);
+        router.push(href, options);
+      },
+      replace: (
+        href: string,
+        options?: Parameters<typeof router.replace>[1],
+      ) => {
+        const path = pathOf(href);
+        if (path) startPending(path);
+        router.replace(href, options);
+      },
+    }),
+    [router],
+  );
 }
 
 const FLOW = (label: string) => (
@@ -180,7 +227,13 @@ export function NavSkeleton({ children }: { children: ReactNode }) {
     () => pending,
     () => null,
   );
-  const skeleton = target ? skeletonFor(target) : null;
+  const pathname = usePathname();
+  const waiting = target && target.from === pathname ? target.path : null;
+  // A wait that began on a page the reader has left is over.
+  useEffect(() => {
+    if (pending && pending.from !== pathname) setPending(null);
+  }, [pathname]);
+  const skeleton = waiting ? skeletonFor(waiting) : null;
   return (
     <>
       {skeleton}

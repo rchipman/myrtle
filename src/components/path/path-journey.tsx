@@ -54,7 +54,7 @@ import type {
   PathStop,
   SideStopCard,
 } from "@/lib/content/path-stops";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/components/myrtle/nav-skeleton";
 import {
   useJourney,
   useProgress,
