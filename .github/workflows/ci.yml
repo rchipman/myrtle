@@ -1,9 +1,10 @@
 name: CI
 
+# On main only (no-prs-single-dev): no pull requests here, and every push to
+# dev is gated by the local hooks (.githooks/pre-push runs npm run check).
 on:
   push:
     branches: [main]
-  pull_request:
 
 permissions:
   contents: read
