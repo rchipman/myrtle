@@ -58,6 +58,7 @@ function Medallion({
           src={src}
           alt=""
           width={160}
+          loading="eager"
           height={160}
           className="size-full rounded-full object-cover"
           style={
@@ -126,13 +127,13 @@ export default function Page() {
             aria-label="Start"
             className={cn(
               PANEL_INSET,
-              "flex max-w-2xl items-center gap-6 p-(--space-5)",
+              "flex max-w-2xl flex-col items-start gap-5 p-(--space-5) sm:flex-row sm:items-center sm:gap-6",
             )}
           >
             <Medallion
               src={opener?.src}
               focus={opener?.focus}
-              className="hidden size-22 sm:block"
+              className="size-16 sm:size-22"
             />
             <div className="min-w-0 space-y-4">
               <div className="flex flex-wrap items-center gap-3">
@@ -143,7 +144,7 @@ export default function Page() {
               </div>
               <p className="font-ui text-sm text-ink-muted">
                 Send your group this page:{" "}
-                <span className="font-semibold break-all text-ink">
+                <span className="font-semibold whitespace-nowrap text-ink">
                   {SITE_URL.replace(/^https:\/\//, "")}
                   {HREF}
                 </span>

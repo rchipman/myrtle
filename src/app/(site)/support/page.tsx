@@ -16,6 +16,8 @@ import { GrowingSprig } from "@/components/myrtle/growing-sprig";
 import { SectionHeading } from "@/components/myrtle/section-heading";
 import { PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { MAIN_PATH } from "@/lib/path-href";
+import { visiblePath } from "@/lib/content/paths";
 import { LEGAL_LINK } from "../legal-page";
 
 export const metadata: Metadata = {
@@ -64,6 +66,17 @@ const HELP: Array<{ icon: LucideIcon; body: React.ReactNode }> = [
   },
 ];
 
+/** The group row, linked to /groups while The Whole Story (its plan) shows. */
+const GROUP_ROW = (
+  <>
+    Share it with your church, small group or homeschool group;{" "}
+    <Link href="/groups" className={LEGAL_LINK}>
+      Use Myrtle with a group
+    </Link>{" "}
+    has a plan for Lent.
+  </>
+);
+
 function Ring({ icon: Icon }: { icon: LucideIcon }) {
   return (
     <span className="flex size-11 shrink-0 items-center justify-center rounded-full border border-rule-strong text-ink">
@@ -84,6 +97,7 @@ function Ring({ icon: Icon }: { icon: LucideIcon }) {
  * sponsors, come later.
  */
 export default function Page() {
+  const groups = visiblePath(MAIN_PATH) !== null;
   return (
     <article className="space-y-14 py-6">
       <SideSketch
@@ -148,7 +162,9 @@ export default function Page() {
           {HELP.map((h, i) => (
             <li key={i} className="flex items-center gap-4">
               <Ring icon={h.icon} />
-              <p className="font-ui text-ink-muted">{h.body}</p>
+              <p className="font-ui text-ink-muted">
+                {groups && h.icon === Users ? GROUP_ROW : h.body}
+              </p>
             </li>
           ))}
         </ul>
