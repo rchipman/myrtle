@@ -191,16 +191,15 @@ export function stopScript({
     script[`read-${i + 1}`] = [
       ...clip(`_idea/${k.id}`),
       ...leadInto(`read-${i + 1}`),
+      // the Explorer's recap of the whole stop, once every idea is read
+      ...(i === ideas.length - 1
+        ? say("explorerrecap", { mode: "explorer" })
+        : []),
     ];
-    // the Explorer's recap once, at the first checkpoint; the Scholar's
-    // opening there too, then the questions wait for answers
+    // the Scholar's opening at the first checkpoint, then the questions
+    // wait for answers
     script[`check-${i + 1}`] =
-      i === 0
-        ? [
-            ...say("explorerrecap", { mode: "explorer" }),
-            ...say("quizintro", { mode: "scholar" }),
-          ]
-        : [];
+      i === 0 ? say("quizintro", { mode: "scholar" }) : [];
   });
   return script;
 }

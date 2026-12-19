@@ -129,7 +129,8 @@ export function StopNarrator({
   useEffect(() => {
     soundCtl.playing(player.current!, playing);
   }, [playing]);
-  const goOnRef = useRef<() => void>(() => {});
+  // a stop with no road after it (a side stop) just ends
+  const goOnRef = useRef<() => void>(() => setPlaying(false));
   useEffect(() => {
     const at = road.findIndex((s) => s.id === session);
     if (at < 0) return;
@@ -166,6 +167,9 @@ export function StopNarrator({
       if (el.src !== src) el.src = src;
       void el.play().catch(() => {});
     }
+    // one voice at a time: whatever else was playing stops
+    const now = soundCtl.getSound().now;
+    if (now?.playing && !ours(now)) soundCtl.toggle();
     soundCtl.claim(player.current!);
     setPlaying(true);
   }
@@ -192,11 +196,19 @@ export function StopNarrator({
 
   const mix = soundCtl.useSound();
   const voiceLevel = soundCtl.level("voice", mix);
+  const ours = (now: NonNullable<typeof mix.now>) =>
+    now.source === "path" && now.label === label;
+  // and when something else starts (a quote's Listen), the stop pauses
+  const elsewhere = !!mix.now && !ours(mix.now);
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- following the controller, an outside store
+    if (elsewhere) setPlaying(false);
+  }, [elsewhere]);
 
   function nextStep() {
     const id = stepIds[index];
     // the Scholar answers the questions before going on
-    if (scholar && id.startsWith("check-") && parts.length) {
+    if (scholar && id.startsWith("check-") && flow?.wait) {
       setPlaying(false);
       return;
     }
@@ -277,12 +289,24 @@ export function StopNarrator({
     ? (before - lengths.slice(0, index).reduce((a, b) => a + b, 0) + into) /
       lengths[index]
     : 0;
+  // turned toward the card the voice is on, each time that card changes, so
+  // a back as well as an on; a card the reader turns by hand stays put
+  const cards = flow?.count ?? 0;
+  const want =
+    cards > 1 ? Math.min(cards - 1, Math.floor(stepDone * cards)) : -1;
+  const target = useRef<{ step: number; want: number; reached: boolean }>(null);
   useEffect(() => {
     if (!playing || !stepIds[index]?.startsWith("read-")) return;
-    if (!flow?.count || flow.count < 2 || flow.at === undefined) return;
-    const want = Math.min(flow.count - 1, Math.floor(stepDone * flow.count));
+    if (want < 0 || flow?.at === undefined) return;
+    const t = target.current;
+    if (!t || t.step !== index || t.want !== want)
+      target.current = { step: index, want, reached: false };
+    const aim = target.current!;
+    if (aim.reached) return;
     if (flow.at < want && flow.more) turn(1);
-  }, [playing, index, stepIds, flow, stepDone, turn]);
+    else if (flow.at > want && flow.back) turn(-1);
+    else aim.reached = true;
+  }, [playing, index, stepIds, flow, want, turn]);
 
   function restart(to: number) {
     intoRef.current = 0;
