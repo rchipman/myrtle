@@ -110,5 +110,6 @@ export function covered(m: LedgerMonth): boolean {
 export function coveredPercent(m: LedgerMonth): number {
   const cost = monthCost(m);
   if (cost === 0) return 100;
-  return Math.floor((m.cameInCents / cost) * 100);
+  // Multiply first: 2900 / 10000 * 100 is 28.999… in floating point.
+  return Math.floor((m.cameInCents * 100) / cost);
 }

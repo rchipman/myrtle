@@ -61,6 +61,11 @@ describe("totals", () => {
     expect(covered(month("2026-12", [3656], 3656))).toBe(true);
   });
 
+  it("keeps an exact whole percent", () => {
+    expect(coveredPercent(month("2026-12", [10000], 2900))).toBe(29);
+    expect(coveredPercent(month("2026-12", [10000], 5700))).toBe(57);
+  });
+
   it("names the month", () => {
     expect(monthName("2026-12")).toBe("December 2026");
     expect(monthName("2027-01")).toBe("January 2027");
