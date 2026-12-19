@@ -16,7 +16,7 @@
  * voice speaks (the stop's narrator, a quote's Listen, any player on the
  * controller); back on the board they rise to full.
  */
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   handOffBeds,
   useSoundBed,
@@ -38,29 +38,42 @@ export const UNDER_VOICE = 0.3;
 
 const one = (clip?: BedClip): Bed[] => (clip ? [{ from: 1, to: 1, clip }] : []);
 
-/** A Path page: the board (/path, /paths/<id>) or a stop (/path/<stop>). */
-const onPath = (p: string) =>
-  p === "/path" || p.startsWith("/path/") || p.startsWith("/paths/");
+/** A page that takes the beds up: a board (/path, /paths/<id>) or a stop
+ * (/path/<stop>), never a path's test. */
+const takesBeds = (p: string) =>
+  /^\/path(\/(?!test$)[^/]+)?$/.test(p) || /^\/paths\/[^/]+$/.test(p);
+
+/** When the board or a stop last handed its beds on to the next of them. */
+let handedAt = 0;
+/** How long the next page has to take them (as sound-bed's hand-off). */
+const HANDED_MS = 9000;
 
 /** `deck`: the stop's page, where the beds sit under the reading. */
 export function useBoardSound(sound: StopSound | undefined, deck = false) {
-  const { mix, now, layers } = soundCtl.useSound();
+  const { mix, now } = soundCtl.useSound();
   const [started, setStarted] = useState(false);
-  // beds already playing as the page shows (the board or a stop before it,
-  // after the reader's tap): carry them on. Next keeps a page it leaves
-  // mounted but hidden, so this is checked whenever the page shows, not only
-  // when it is made.
-  if (!started && (layers.music || layers.sound)) setStarted(true);
+  const playing = useRef(false);
+  useEffect(() => {
+    playing.current = started;
+  }, [started]);
 
-  // Leaving for the board or the next stop, the beds wait for that page to
-  // take them up rather than fade (declared before the beds, so it runs
-  // before they let go). The address has already changed by then.
-  useEffect(
-    () => () => {
-      if (onPath(location.pathname)) handOffBeds();
-    },
-    [],
-  );
+  // Leaving for the board or the next stop with the beds on, they wait for
+  // that page to take them up rather than fade (declared before the beds,
+  // so it runs before they let go). The address has already changed by
+  // then. Next keeps a page it leaves mounted but hidden, and these effects
+  // run again whenever it shows, so the board takes the beds back too.
+  useEffect(() => {
+    if (handedAt && Date.now() - handedAt < HANDED_MS) {
+      handedAt = 0;
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- taken up only as the page shows
+      setStarted(true);
+    }
+    return () => {
+      if (!playing.current || !takesBeds(location.pathname)) return;
+      handOffBeds();
+      handedAt = Date.now();
+    };
+  }, []);
 
   const duck = !deck ? 1 : now?.playing ? UNDER_VOICE : UNDER_DECK;
   const music = useSoundBed({

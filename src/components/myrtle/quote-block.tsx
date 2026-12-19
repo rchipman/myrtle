@@ -1,8 +1,12 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useContext, useEffect, useId, useRef, useState } from "react";
 import { Headphones, Pause } from "lucide-react";
-import { useSoundBed, type Bed } from "@/components/bible/sound-bed";
+import {
+  BedsHosted,
+  useSoundBed,
+  type Bed,
+} from "@/components/bible/sound-bed";
 import * as soundCtl from "@/lib/sound/controller";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
@@ -312,11 +316,13 @@ export function ListenButton({
   const [playing, setPlaying] = useState(false);
   // the shared levels, followed while it plays (a mute or a slider moved elsewhere)
   const sounds = soundCtl.useSound();
+  // on a Path stop whose beds are on, the voice alone (path-sound-under-deck)
+  const hosted = useContext(BedsHosted);
   const layer = (kind: "music" | "sound") => ({
     kind,
     beds: listen.beds,
     verse: listen.verse,
-    playing,
+    playing: playing && !hosted,
     level: sounds.mix[kind],
   });
   const music = useSoundBed(layer("music"));

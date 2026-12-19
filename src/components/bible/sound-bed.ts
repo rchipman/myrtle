@@ -15,7 +15,7 @@
  * Safari on iPhone ignores an audio element's volume; where Web Audio is
  * missing they fall back to the element's own volume.
  */
-import { useEffect, useRef, useState } from "react";
+import { createContext, useEffect, useRef, useState } from "react";
 import { audioContext, setLayer, useSound } from "@/lib/sound/controller";
 
 export type BedKind = "music" | "sound";
@@ -73,6 +73,11 @@ export function handOffBeds() {
   for (const kind of ["music", "sound"] as const)
     if (lastClip[kind]) handing[kind] = Date.now() + HANDOFF_MS;
 }
+
+/** A page whose own beds are playing (a Path stop's deck): a quote's Listen
+ * inside it speaks over them, ducking them, rather than bringing its own. */
+export const BedsHosted = createContext(false);
+
 /**
  * So a long stretch doesn't wear one piece thin (Rob, 2026-12-08: "we dont
  * want one song to repeat more than 3 times maybe before it fades to

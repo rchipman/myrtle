@@ -26,6 +26,7 @@ import { StopNarrator, type RoadStop } from "./stop-narrator";
 import { useBoardSound } from "./board-sound";
 import { SoundMix } from "@/components/bible/sound-mix";
 import { MusicNote } from "@/components/bible/music-note";
+import { BedsHosted } from "@/components/bible/sound-bed";
 import type { StopScript } from "@/lib/content/stop-narration";
 import type { StopSound } from "@/lib/content/path-stops";
 
@@ -276,222 +277,224 @@ export function SessionSteps({
 
   return (
     <ReviewShown.Provider value={reviewShown}>
-      <FocusCard
-        className="session-focus"
-        // on a path the passport is the award, not a book's deck (Rob,
-        // 2026-12-13); a session outside a path keeps the deck
-        corner={path ? <PathPassportButton /> : undefined}
-        deck={here.book ?? steps.find((st) => st.book)?.book}
-        label={title}
-        caption={
-          <span className="flex min-w-0 items-center gap-1.5">
-            {/* On a phone the step alone: the session's name is a step away. */}
-            <span className="min-w-0 shrink-[3] truncate max-sm:hidden">
-              {index === 0 ? backLabel : title}
+      <BedsHosted.Provider value={beds.started && (beds.music || beds.scene)}>
+        <FocusCard
+          className="session-focus"
+          // on a path the passport is the award, not a book's deck (Rob,
+          // 2026-12-13); a session outside a path keeps the deck
+          corner={path ? <PathPassportButton /> : undefined}
+          deck={here.book ?? steps.find((st) => st.book)?.book}
+          label={title}
+          caption={
+            <span className="flex min-w-0 items-center gap-1.5">
+              {/* On a phone the step alone: the session's name is a step away. */}
+              <span className="min-w-0 shrink-[3] truncate max-sm:hidden">
+                {index === 0 ? backLabel : title}
+              </span>
+              <ChevronRight
+                aria-hidden
+                className="size-3 shrink-0 max-sm:hidden"
+              />
+              <span className="min-w-0 truncate text-ink">
+                {here.crumb ?? here.label}
+              </span>
+              {here.mark}
             </span>
-            <ChevronRight
-              aria-hidden
-              className="size-3 shrink-0 max-sm:hidden"
-            />
-            <span className="min-w-0 truncate text-ink">
-              {here.crumb ?? here.label}
-            </span>
-            {here.mark}
-          </span>
-        }
-        status={`${here.label} · ${index + 1} of ${total}`}
-        leave={{
-          href: backHref,
-          label: `Leave this step: back to ${backLabel}`,
-        }}
-        progress={{
-          count: total,
-          at: index,
-          label: "Parts of this step",
-          part:
-            flow?.count && flow.count > 1 && flow.at !== undefined
-              ? { at: flow.at, count: flow.count }
-              : undefined,
-          select: {
-            go,
-            name: (i) =>
-              `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
-          },
-          marked: (i) => !!steps[i].quiz,
-        }}
-        backdrop={backdrop}
-        onForward={onForward}
-        onBack={onBack}
-        scroller={scroller}
-        footer={
-          // Back flush left, the card's one side action in the centre; on a
-          // phone a side action (data-side-action) leaves Back and Continue
-          // their arrows, labels kept for screen readers (Rob, 2026-12-18).
-          <div className="group/foot grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
-            {index > 0 || backInside ? (
-              <button
-                type="button"
-                onClick={() => (backInside ? turn(-1) : go(index - 1))}
-                className={`${QUIET} -ml-3 min-w-11 justify-self-start`}
-              >
-                <ArrowLeft aria-hidden className="size-4" />
-                <span className={ARROW_ONLY}>Back</span>
-              </button>
-            ) : (
-              <p className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
-                {overline}
-              </p>
-            )}
-            <span className="flex min-w-0 items-center gap-x-2 justify-self-center type-ui-caption sm:gap-x-4">
-              {narration && session && (
-                <StopNarrator
-                  script={narration.script}
-                  beds={beds}
-                  road={narration.road}
-                  stepIds={steps.map((st) => st.id)}
-                  index={index}
-                  go={go}
-                  flow={flow}
-                  turn={turn}
-                  session={session}
-                  label={title}
-                />
+          }
+          status={`${here.label} · ${index + 1} of ${total}`}
+          leave={{
+            href: backHref,
+            label: `Leave this step: back to ${backLabel}`,
+          }}
+          progress={{
+            count: total,
+            at: index,
+            label: "Parts of this step",
+            part:
+              flow?.count && flow.count > 1 && flow.at !== undefined
+                ? { at: flow.at, count: flow.count }
+                : undefined,
+            select: {
+              go,
+              name: (i) =>
+                `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
+            },
+            marked: (i) => !!steps[i].quiz,
+          }}
+          backdrop={backdrop}
+          onForward={onForward}
+          onBack={onBack}
+          scroller={scroller}
+          footer={
+            // Back flush left, the card's one side action in the centre; on a
+            // phone a side action (data-side-action) leaves Back and Continue
+            // their arrows, labels kept for screen readers (Rob, 2026-12-18).
+            <div className="group/foot grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
+              {index > 0 || backInside ? (
+                <button
+                  type="button"
+                  onClick={() => (backInside ? turn(-1) : go(index - 1))}
+                  className={`${QUIET} -ml-3 min-w-11 justify-self-start`}
+                >
+                  <ArrowLeft aria-hidden className="size-4" />
+                  <span className={ARROW_ONLY}>Back</span>
+                </button>
+              ) : (
+                <p className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
+                  {overline}
+                </p>
               )}
-              {!narration && (beds.music || beds.scene) && (
-                // a stop not read aloud: the levels alone, as on the board
-                <span className="flex items-center font-ui" data-side-action>
-                  <SoundMix
-                    id="stop-sound"
-                    heading="Under the stop"
-                    voice={false}
-                    end
-                    mix={beds.mix}
-                    onLevel={beds.setLevel}
-                    music={beds.music}
-                    sound={beds.scene}
-                    draft={beds.draft}
-                    playing={beds.started}
-                    className="size-11"
+              <span className="flex min-w-0 items-center gap-x-2 justify-self-center type-ui-caption sm:gap-x-4">
+                {narration && session && (
+                  <StopNarrator
+                    script={narration.script}
+                    beds={beds}
+                    road={narration.road}
+                    stepIds={steps.map((st) => st.id)}
+                    index={index}
+                    go={go}
+                    flow={flow}
+                    turn={turn}
+                    session={session}
+                    label={title}
                   />
-                </span>
+                )}
+                {!narration && (beds.music || beds.scene) && (
+                  // a stop not read aloud: the levels alone, as on the board
+                  <span className="flex items-center font-ui" data-side-action>
+                    <SoundMix
+                      id="stop-sound"
+                      heading="Under the stop"
+                      voice={false}
+                      end
+                      mix={beds.mix}
+                      onLevel={beds.setLevel}
+                      music={beds.music}
+                      sound={beds.scene}
+                      draft={beds.draft}
+                      playing={beds.started}
+                      className="size-11"
+                    />
+                  </span>
+                )}
+                {!narration && beds.note && (
+                  <MusicNote
+                    piece={beds.note.piece}
+                    shown={beds.note.shown}
+                    className="pointer-events-none fixed bottom-20 left-4 sm:absolute"
+                  />
+                )}
+                {here.foot}
+              </span>
+              {waiting ? null : moreInside ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    beds.start();
+                    turn(1);
+                  }}
+                  className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
+                >
+                  <span className={ARROW_ONLY}>
+                    {flow!.label}
+                    {flow!.sub && (
+                      <span className="text-on-ink/70 tabular-nums">
+                        {" "}
+                        · {flow!.sub}
+                      </span>
+                    )}
+                  </span>
+                  <ArrowRight aria-hidden className="size-4" />
+                </button>
+              ) : after ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    beds.start();
+                    go(index + 1);
+                  }}
+                  className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
+                >
+                  <span className={ARROW_ONLY}>
+                    Continue
+                    <span className="max-sm:sr-only">: {after.label}</span>
+                  </span>
+                  <ArrowRight aria-hidden className="size-4" />
+                </button>
+              ) : (
+                <span className="justify-self-end">{here.action}</span>
               )}
-              {!narration && beds.note && (
-                <MusicNote
-                  piece={beds.note.piece}
-                  shown={beds.note.shown}
-                  className="pointer-events-none fixed bottom-20 left-4 sm:absolute"
-                />
-              )}
-              {here.foot}
-            </span>
-            {waiting ? null : moreInside ? (
-              <button
-                type="button"
-                onClick={() => {
-                  beds.start();
-                  turn(1);
-                }}
-                className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
-              >
-                <span className={ARROW_ONLY}>
-                  {flow!.label}
-                  {flow!.sub && (
-                    <span className="text-on-ink/70 tabular-nums">
-                      {" "}
-                      · {flow!.sub}
-                    </span>
-                  )}
-                </span>
-                <ArrowRight aria-hidden className="size-4" />
-              </button>
-            ) : after ? (
-              <button
-                type="button"
-                onClick={() => {
-                  beds.start();
-                  go(index + 1);
-                }}
-                className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
-              >
-                <span className={ARROW_ONLY}>
-                  Continue
-                  <span className="max-sm:sr-only">: {after.label}</span>
-                </span>
-                <ArrowRight aria-hidden className="size-4" />
-              </button>
-            ) : (
-              <span className="justify-self-end">{here.action}</span>
-            )}
-          </div>
-        }
-      >
-        {/* Centred in the card when the step is shorter than the card. */}
-        <div className="flex min-h-full flex-col">
-          {/* The first step's lead runs the card's full width from under the
+            </div>
+          }
+        >
+          {/* Centred in the card when the step is shorter than the card. */}
+          <div className="flex min-h-full flex-col">
+            {/* The first step's lead runs the card's full width from under the
           progress bar (Rob, 2026-12-13: "bleed it into the top of the step
           and be full width with a max height"). */}
-          {index === 0 && steps[0].lead && (
-            <div className="shrink-0">{steps[0].lead}</div>
-          )}
-          {here.pin && (
-            <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-2) sm:px-7 md:px-0">
-              {here.pin}
-            </div>
-          )}
-          {/* A pinned step starts from the top, so no gap opens under its pin. */}
-          <div
-            className={cn(
-              "mx-auto flex w-full max-w-2xl flex-1 flex-col px-5 pb-10 sm:px-7 md:px-0",
-              here.pin ? "justify-start" : "justify-center",
+            {index === 0 && steps[0].lead && (
+              <div className="shrink-0">{steps[0].lead}</div>
             )}
-          >
-            <header className="pt-(--space-3)">
-              <h1
-                className={cn(
-                  "text-balance",
-                  index === 0 ? "text-center type-headline-m" : "sr-only",
-                )}
-              >
-                {title}
-              </h1>
-            </header>
-
-            {steps.map((s, i) => (
-              <section
-                key={s.id}
-                ref={(el) => {
-                  sections.current[i] = el;
-                }}
-                id={s.id}
-                data-step
-                hidden={i !== index}
-                aria-labelledby={`${s.id}-h`}
-                className={cn("step-in", index === 0 && "pt-(--space-4)")}
-              >
-                <h2
-                  id={`${s.id}-h`}
-                  ref={(el) => {
-                    headings.current[i] = el;
-                  }}
-                  tabIndex={-1}
+            {here.pin && (
+              <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-2) sm:px-7 md:px-0">
+                {here.pin}
+              </div>
+            )}
+            {/* A pinned step starts from the top, so no gap opens under its pin. */}
+            <div
+              className={cn(
+                "mx-auto flex w-full max-w-2xl flex-1 flex-col px-5 pb-10 sm:px-7 md:px-0",
+                here.pin ? "justify-start" : "justify-center",
+              )}
+            >
+              <header className="pt-(--space-3)">
+                <h1
                   className={cn(
-                    "type-headline-m text-balance outline-none",
-                    s.quietTitle && "sr-only",
+                    "text-balance",
+                    index === 0 ? "text-center type-headline-m" : "sr-only",
                   )}
                 >
-                  {s.title}
-                </h2>
-                <div className={s.quietTitle ? undefined : "mt-(--space-5)"}>
-                  {s.content}
-                </div>
-              </section>
-            ))}
-            <p aria-live="polite" className="sr-only">
-              Part {index + 1} of {total}: {here.label}
-            </p>
+                  {title}
+                </h1>
+              </header>
+
+              {steps.map((s, i) => (
+                <section
+                  key={s.id}
+                  ref={(el) => {
+                    sections.current[i] = el;
+                  }}
+                  id={s.id}
+                  data-step
+                  hidden={i !== index}
+                  aria-labelledby={`${s.id}-h`}
+                  className={cn("step-in", index === 0 && "pt-(--space-4)")}
+                >
+                  <h2
+                    id={`${s.id}-h`}
+                    ref={(el) => {
+                      headings.current[i] = el;
+                    }}
+                    tabIndex={-1}
+                    className={cn(
+                      "type-headline-m text-balance outline-none",
+                      s.quietTitle && "sr-only",
+                    )}
+                  >
+                    {s.title}
+                  </h2>
+                  <div className={s.quietTitle ? undefined : "mt-(--space-5)"}>
+                    {s.content}
+                  </div>
+                </section>
+              ))}
+              <p aria-live="polite" className="sr-only">
+                Part {index + 1} of {total}: {here.label}
+              </p>
+            </div>
           </div>
-        </div>
-      </FocusCard>
+        </FocusCard>
+      </BedsHosted.Provider>
     </ReviewShown.Provider>
   );
 }
