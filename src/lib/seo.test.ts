@@ -132,6 +132,9 @@ group("search titles", () => {
     expect(pathTitle("Abraham: the friend of God", 8)).toBe(
       "Abraham: the friend of God, in 8 steps",
     );
+    expect(pathTitle("Jesus in the Old Testament", 16)).toBe(
+      "Jesus in the Old Testament, in 16 steps",
+    );
     expect(pathTitle("How We Got the Bible", 11)).toBe(
       "How We Got the Bible, in 11 steps",
     );

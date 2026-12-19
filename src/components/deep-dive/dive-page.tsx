@@ -119,6 +119,8 @@ export function DivePage({
     getContent().sources.map((x) => [x.id, x]),
   );
 
+  const dates = contentDates([`content/deep-dives/${dive.id}.json`]);
+
   return (
     <div className="pb-16">
       <script
@@ -129,7 +131,9 @@ export function DivePage({
           description: describe(dive.dek),
           path: sitting ? `${base}/${sitting.id}` : base,
           image: (sitting ?? dive).hero?.image,
-          dates: contentDates([`content/deep-dives/${dive.id}.json`]),
+          // a sitting may be newer than its dive's file, whose first commit
+          // is all we know, so a sitting gives its last change only
+          dates: sitting ? { modified: dates.modified } : dates,
         })}
       />
       <script

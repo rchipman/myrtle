@@ -137,11 +137,12 @@ export function diveTitle(name: string): string {
 /**
  * A path, as a searcher would ask for it: "The Christmas Story in the
  * Bible, in 13 steps". A title that already says what it is ("Abraham: the
- * friend of God", "How We Got the Bible") isn't given "in the Bible".
+ * friend of God", "How We Got the Bible", "Jesus in the Old Testament") isn't
+ * given "in the Bible".
  */
 export function pathTitle(title: string, steps: number): string {
   const base =
-    title.includes(":") || /\bBible\b/.test(title)
+    title.includes(":") || /\b(Bible|Testament)\b/.test(title)
       ? title
       : `${title} in the Bible`;
   const full = `${base}, in ${steps} steps`;
