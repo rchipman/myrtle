@@ -1005,13 +1005,24 @@ function YourData({ data }: { data: JourneyData }) {
   }
 
   function undo() {
+    const out = undoImport();
     setMessage(
-      undoImport()
+      out === "undone"
         ? {
             error: false,
             text: "Import undone. This browser has its progress from before.",
           }
-        : { error: true, text: "There's no import to undo." },
+        : out === "changed"
+          ? {
+              error: true,
+              text: "Your progress has changed since the import, so it can't be undone without losing that.",
+            }
+          : out === "not-saved"
+            ? {
+                error: true,
+                text: "This browser couldn't save the progress from before, so it lasts only until you close this page. Download your progress to keep it.",
+              }
+            : { error: true, text: "There's no import to undo." },
     );
   }
 

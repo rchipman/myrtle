@@ -50,6 +50,8 @@ const CHANGE_EVENT = "myrtle-progress-change";
 
 let memoryRaw: string | null = null;
 let storageBroken = false;
+/** The last write didn't fit: this page view's copy is newer than the store's. */
+let unsaved = false;
 let cachedRaw: string | null | undefined;
 let cached: ProgressState = EMPTY_PROGRESS;
 let cachedCorrupt = false;
@@ -57,7 +59,7 @@ let cachedCorrupt = false;
 const hasWindow = () => typeof window !== "undefined";
 
 function readRaw(): string | null {
-  if (storageBroken || !hasWindow()) return memoryRaw;
+  if (storageBroken || unsaved || !hasWindow()) return memoryRaw;
   try {
     return localStorage.getItem(PROGRESS_KEY);
   } catch {
@@ -101,6 +103,7 @@ function write(next: ProgressState): boolean {
     } catch (e) {
       if (!isQuotaError(e)) storageBroken = true;
     }
+    unsaved = !saved;
   }
   window.dispatchEvent(new Event(CHANGE_EVENT));
   return saved;
@@ -124,7 +127,7 @@ export function lastViewedOnSite(
 
 /** False once the browser has refused to store progress (private mode, blocked or full storage). */
 export function progressIsSaved(): boolean {
-  return !storageBroken;
+  return !storageBroken && !unsaved;
 }
 
 export function subscribeProgress(onChange: () => void) {
@@ -410,9 +413,50 @@ export function markSeen(keys: string[], at: number = Date.now()) {
   }));
 }
 
-/** This browser's progress as it was before the last import, for Undo import. */
+/**
+ * This browser's progress as it was before the last import, for Undo import,
+ * with the progress the import made: Undo only runs while that is unchanged.
+ */
 export const IMPORT_BACKUP_KEY = "myrtle-progress-before-import";
 let memoryBackup: string | null = null;
+
+type ImportBackup = { before: string; after: string };
+
+/**
+ * The reader's own work in a state, for telling whether it changed since an
+ * import. Celebrations shown and the last page opened are left out: the page
+ * marks a new award seen the moment an import earns it.
+ */
+const work = (p: ProgressState) =>
+  serialize({ ...p, seen: {}, lastViewed: null });
+
+function readBackup(): ImportBackup | null {
+  let raw = memoryBackup;
+  if (!storageBroken) {
+    try {
+      raw = localStorage.getItem(IMPORT_BACKUP_KEY) ?? raw;
+    } catch {
+      // Blocked storage: the page view's copy is all there is.
+    }
+  }
+  try {
+    const v = raw === null ? null : JSON.parse(raw);
+    return typeof v?.before === "string" && typeof v?.after === "string"
+      ? v
+      : null;
+  } catch {
+    return null;
+  }
+}
+
+function clearBackup() {
+  memoryBackup = null;
+  try {
+    localStorage.removeItem(IMPORT_BACKUP_KEY);
+  } catch {
+    // Nothing to clear.
+  }
+}
 
 /**
  * What an import did: `saved`; `no-room` when there wasn't room to keep the
@@ -423,19 +467,25 @@ export type ImportOutcome = "saved" | "no-room" | "not-saved";
 
 function importWith(next: (p: ProgressState) => ProgressState): ImportOutcome {
   if (!hasWindow()) return "not-saved";
-  const before = serialize(getProgress());
+  const now = getProgress();
+  const imported = next(now);
+  const backup = JSON.stringify({
+    before: serialize(now),
+    // As a read will see it, so Undo can tell whether anything changed since.
+    after: work(parseStored(serialize(imported)).state),
+  } satisfies ImportBackup);
   if (!storageBroken) {
     try {
       // The last import's copy goes first, to make room for this one.
       localStorage.removeItem(IMPORT_BACKUP_KEY);
-      localStorage.setItem(IMPORT_BACKUP_KEY, before);
+      localStorage.setItem(IMPORT_BACKUP_KEY, backup);
     } catch (e) {
       if (isQuotaError(e)) return "no-room";
       storageBroken = true;
     }
   }
-  memoryBackup = before;
-  return write(next(getProgress())) ? "saved" : "not-saved";
+  memoryBackup = backup;
+  return write(imported) ? "saved" : "not-saved";
 }
 
 /** Adds an imported copy to what's here (records are combined, nothing is lost). */
@@ -452,26 +502,23 @@ export function replaceProgress(incoming: ProgressState): ImportOutcome {
   return out;
 }
 
-/** Puts back the progress from before the last import. False if there is none. */
-export function undoImport(): boolean {
-  if (!hasWindow()) return false;
-  let raw = memoryBackup;
-  if (!storageBroken) {
-    try {
-      raw = localStorage.getItem(IMPORT_BACKUP_KEY) ?? raw;
-    } catch {
-      // Blocked storage: the page view's copy is all there is.
-    }
-  }
-  if (raw === null) return false;
-  write(parseStored(raw).state);
-  memoryBackup = null;
-  try {
-    localStorage.removeItem(IMPORT_BACKUP_KEY);
-  } catch {
-    // Nothing to clear.
-  }
-  return true;
+/**
+ * What Undo import did: `undone`; `none` with no import to undo; `changed`
+ * when progress has moved on since the import (here or in another tab), so
+ * putting the old copy back would lose it; `not-saved` when the browser
+ * refused the old copy (it lasts for this page view, and Undo can run again).
+ */
+export type UndoOutcome = "undone" | "none" | "changed" | "not-saved";
+
+/** Puts back the progress from before the last import. */
+export function undoImport(): UndoOutcome {
+  if (!hasWindow()) return "none";
+  const backup = readBackup();
+  if (!backup) return "none";
+  if (work(getProgress()) !== backup.after) return "changed";
+  if (!write(parseStored(backup.before).state)) return "not-saved";
+  clearBackup();
+  return "undone";
 }
 
 /** Everything this browser has stored, as a downloadable JSON file's text. */
@@ -485,6 +532,7 @@ export function _resetStoreForTests() {
   memoryRaw = null;
   memoryBackup = null;
   storageBroken = false;
+  unsaved = false;
   cachedRaw = undefined;
   cached = EMPTY_PROGRESS;
   cachedCorrupt = false;

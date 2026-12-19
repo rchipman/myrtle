@@ -9,7 +9,7 @@
  * cloud copy, or an imported file) merge by union: see `mergeProgress`.
  */
 import { z } from "zod/mini";
-import { DAY_RE } from "./dates";
+import { DAY_RE, localDay } from "./dates";
 
 export const PROGRESS_KEY = "myrtle-progress";
 export const PROGRESS_VERSION = 1;
@@ -382,9 +382,11 @@ export function parseStored(
 /** A record dated further ahead than this is a wrong clock or a forged file. */
 export const MAX_AHEAD_MS = 86_400_000;
 
-/** Every `at` in a state: its records, celebrations, last view and mode. */
-function allTimes(s: ProgressState): number[] {
-  const lists = [
+/** Every list of timestamped records in a state. */
+function recordLists(
+  s: ProgressState,
+): Array<Array<{ at: number; day?: string }>> {
+  return [
     s.reads,
     s.answers,
     s.milestones,
@@ -394,9 +396,13 @@ function allTimes(s: ProgressState): number[] {
     s.takes,
     s.echoes,
     s.uses,
-  ] as Array<Array<{ at: number }>>;
+  ];
+}
+
+/** Every `at` in a state: its records, celebrations, last view and mode. */
+function allTimes(s: ProgressState): number[] {
   return [
-    ...lists.flatMap((l) => l.map((r) => r.at)),
+    ...recordLists(s).flatMap((l) => l.map((r) => r.at)),
     ...Object.values(s.seen),
     ...(s.lastViewed ? [s.lastViewed.at] : []),
     ...(s.mode ? [s.mode.at] : []),
@@ -404,14 +410,44 @@ function allTimes(s: ProgressState): number[] {
 }
 
 /**
+ * The latest calendar day a record may carry: tomorrow in UTC, which is on or
+ * after today in every time zone.
+ */
+const maxDay = (now: number) =>
+  new Date(now + MAX_AHEAD_MS).toISOString().slice(0, 10);
+
+/** True when any record's time or calendar day is more than a day ahead. */
+function hasFuture(s: ProgressState, now: number): boolean {
+  const limit = now + MAX_AHEAD_MS;
+  const last = maxDay(now);
+  return (
+    allTimes(s).some((at) => at > limit) ||
+    recordLists(s).some((l) =>
+      l.some((r) => r.day !== undefined && r.day > last),
+    )
+  );
+}
+
+/**
  * Brings anything dated more than a day ahead back to now, so a record from a
- * wrong clock can't outrank every later edit for good ("latest wins").
+ * wrong clock can't outrank every later edit for good ("latest wins"), nor
+ * keep a review waiting for a day years off. Future times keep their order a
+ * millisecond apart, so two answers to one question stay two answers.
  */
 function clampFuture(s: ProgressState, now: number): ProgressState {
+  if (!hasFuture(s, now)) return s;
   const limit = now + MAX_AHEAD_MS;
-  if (allTimes(s).every((at) => at <= limit)) return s;
-  const fix = <T extends { at: number }>(r: T): T =>
-    r.at > limit ? { ...r, at: now } : r;
+  const last = maxDay(now);
+  const ahead = [...new Set(allTimes(s).filter((at) => at > limit))].sort(
+    (a, b) => a - b,
+  );
+  const moved = new Map(ahead.map((at, i) => [at, now + i]));
+  const time = (at: number) => moved.get(at) ?? at;
+  const fix = <T extends { at: number; day?: string }>(r: T): T => {
+    const at = time(r.at);
+    const day = r.day !== undefined && r.day > last ? localDay(at) : r.day;
+    return at === r.at && day === r.day ? r : { ...r, at, day };
+  };
   return normalize({
     ...s,
     reads: s.reads.map(fix),
@@ -426,7 +462,7 @@ function clampFuture(s: ProgressState, now: number): ProgressState {
     lastViewed: s.lastViewed && fix(s.lastViewed),
     mode: s.mode && fix(s.mode),
     seen: Object.fromEntries(
-      Object.entries(s.seen).map(([k, at]) => [k, at > limit ? now : at]),
+      Object.entries(s.seen).map(([k, at]) => [k, time(at)]),
     ),
   });
 }
@@ -589,11 +625,11 @@ export function toExportFile(state: ProgressState, now: number): string {
 }
 
 /**
- * Limits, so a hostile file can't fill storage or hang the page. A browser
- * gives a site about 5 MB in all, shared with every other Myrtle setting and
- * the copy kept for Undo import, so a progress file stays well under it.
+ * Limits, so a hostile file can't hang the page. A browser keeps about 5
+ * million characters for a site, and the download is that store written out
+ * with indents, so the cap sits well above any file Myrtle could have made.
  */
-export const MAX_IMPORT_BYTES = 2_000_000;
+export const MAX_IMPORT_BYTES = 12_000_000;
 const MAX_RECORDS = 100_000;
 
 export type ImportResult =
@@ -660,7 +696,7 @@ export function parseImportFile(
         "Some of the records in this file are damaged, so it wasn't imported.",
     };
   const state = normalize(r.data);
-  if (allTimes(state).some((at) => at > now + MAX_AHEAD_MS))
+  if (hasFuture(state, now))
     return {
       ok: false,
       error:

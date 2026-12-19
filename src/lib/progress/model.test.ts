@@ -12,6 +12,7 @@ import {
   normalize,
   isSiteHref,
   MAX_AHEAD_MS,
+  MAX_IMPORT_BYTES,
   type ProgressState,
 } from "./model";
 import {
@@ -24,6 +25,7 @@ import {
   undoImport,
   getProgress,
   markChapter,
+  markSeen,
   removeMark,
   setMode,
   saveMark,
@@ -534,8 +536,34 @@ describe("import hardening (2026-12-18 security review)", () => {
       normalize({ ...s, chapters: [...s.chapters, later] }).chapters[0].read,
     ).toBe(true);
   });
+  it("refuses a file whose calendar day is far ahead", () => {
+    const r = parseImportFile(
+      file({ answers: [{ ...ANSWER, at: NOW, day: "2031-01-01" }] }),
+      NOW,
+    );
+    expect(r.ok).toBe(false);
+  });
+  it("keeps two answers from a wrong clock as two, in order, dated today", () => {
+    const raw = JSON.stringify({
+      ...GOOD,
+      answers: [
+        { ...ANSWER, at: 9e15, day: "2255-03-01", correct: false },
+        { ...ANSWER, at: 9e15 + 60_000, day: "2255-03-01", correct: true },
+      ],
+    });
+    const a = parseStored(raw, NOW).state.answers;
+    expect(a).toHaveLength(2);
+    expect(a.map((r) => r.at).sort((x, y) => x - y)).toEqual([NOW, NOW + 1]);
+    expect(a.find((r) => r.at === NOW + 1)?.correct).toBe(true);
+    for (const r of a) expect(r.day <= "2026-12-20").toBe(true);
+  });
+  it("lets a file as big as Myrtle's own download through", () => {
+    expect(MAX_IMPORT_BYTES).toBeGreaterThan(5_000_000 * 1.5);
+  });
   it("refuses a too-large file and caps every list", () => {
-    expect(parseImportFile("x".repeat(2_000_001), NOW).ok).toBe(false);
+    expect(parseImportFile("x".repeat(MAX_IMPORT_BYTES + 1), NOW).ok).toBe(
+      false,
+    );
     // Small enough to fit under the size limit, too many to read.
     const seen = Object.fromEntries(
       Array.from({ length: 100_001 }, (_, i) => [`a:${i}`, 1]),
@@ -591,10 +619,43 @@ describe("import, undo and a full store", () => {
     expect(replaceProgress({ ...EMPTY_PROGRESS, reads: [READ] })).toBe("saved");
     expect(getProgress().answers).toHaveLength(0);
     expect(data.has(IMPORT_BACKUP_KEY)).toBe(true);
-    expect(undoImport()).toBe(true);
+    expect(undoImport()).toBe("undone");
     expect(getProgress()).toEqual(before);
     expect(data.has(IMPORT_BACKUP_KEY)).toBe(false);
-    expect(undoImport()).toBe(false);
+    expect(undoImport()).toBe("none");
+  });
+  it("still undoes after an award the import earned is marked seen", () => {
+    replaceProgress({ ...EMPTY_PROGRESS, reads: [READ] });
+    markSeen(["station:eden"]);
+    expect(undoImport()).toBe("undone");
+  });
+  it("won't undo once progress has moved on since the import", () => {
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    replaceProgress({ ...EMPTY_PROGRESS, reads: [READ] });
+    recordQuizAnswer({ ...ANSWER, q: "later", at: 6000 });
+    expect(undoImport()).toBe("changed");
+    expect(getProgress().answers).toHaveLength(1);
+    expect(getProgress().reads).toHaveLength(1);
+  });
+  it("keeps the copy when Undo can't save, so nothing is lost", () => {
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    replaceProgress({ ...EMPTY_PROGRESS, reads: [READ] });
+    full = true;
+    expect(undoImport()).toBe("not-saved");
+    expect(getProgress().answers).toHaveLength(1);
+    expect(progressIsSaved()).toBe(false);
+    expect(data.has(IMPORT_BACKUP_KEY)).toBe(true);
+  });
+  it("keeps this page view's progress when the store is full", () => {
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    full = true;
+    recordQuizAnswer({ ...ANSWER, q: "next", at: 6000 });
+    expect(getProgress().answers).toHaveLength(2);
+    expect(progressIsSaved()).toBe(false);
+    full = false;
+    recordQuizAnswer({ ...ANSWER, q: "third", at: 7000 });
+    expect(JSON.parse(data.get(PROGRESS_KEY)!).answers).toHaveLength(3);
+    expect(progressIsSaved()).toBe(true);
   });
   it("undoes a Combine too", () => {
     recordQuizAnswer({ ...ANSWER, at: 5000 });
@@ -624,8 +685,12 @@ describe("import, undo and a full store", () => {
     expect(combineProgress({ ...EMPTY_PROGRESS, reads: [READ] })).toBe(
       "not-saved",
     );
-    expect(progressIsSaved()).toBe(true);
+    expect(progressIsSaved()).toBe(false);
+    expect(getProgress().reads).toHaveLength(1);
     recordQuizAnswer({ ...ANSWER, at: 5000 });
-    expect(JSON.parse(data.get(PROGRESS_KEY)!).answers).toHaveLength(1);
+    const stored = JSON.parse(data.get(PROGRESS_KEY)!);
+    expect(stored.answers).toHaveLength(1);
+    expect(stored.reads).toHaveLength(1);
+    expect(progressIsSaved()).toBe(true);
   });
 });
