@@ -305,3 +305,27 @@ machine: first chapter after start 768 ms, chapter 312, key idea 124,
 glossary 569, reference 412. Accept a change on purpose with
 `npm run check:speed -- --update`. Plain Node with no project imports, so
 the TFL kit can carry it (status tfl-kit-speed).
+
+## First paint on a phone, 2026-12-19 (lcp-pictures)
+
+Lighthouse 12, mobile, a local production build of dev. "Throttled" is devtools
+throttling (the page really loads on slow 4G and a 4x slower CPU); "simulated" is
+Lighthouse's default estimate, which charges every byte fetched before the paint.
+
+| Page | Throttled LCP before | after | Simulated LCP before | after | Score before | after |
+| --- | --- | --- | --- | --- | --- | --- |
+| Home | 2.76 s | 1.96–2.02 s | 5.45 s | 5.49 s | 88 | 95 |
+| John 3 | 2.66 s | 1.97–2.04 s | 5.80 s | 5.34 s | 92 | 97 |
+| Ruth (book) | 3.02 s | 2.33–2.40 s | 5.87 s | 5.36 s | 89 | 94–95 |
+
+Live before, throttled: 2.76 / 2.97 / 3.55 s. No page shifts its layout (CLS 0).
+
+What held first paint: four preloaded font files (181 KB) went at high priority
+beside the render-blocking stylesheet, which then finished at about 2.5 s. Only
+EB Garamond's upright stays preloaded: with it off too, John 3's text reflowed
+when it arrived (CLS 0.48). Geist, IM Fell and Garamond's italic now load on use.
+The book page's background sketch, its phone LCP, is asked for at 32rem below
+64rem wide (`sizes`), so a 3x phone fetches 1920 wide, not 3840.
+
+The simulated figure stays above 2.5 s: it counts the page's scripts and HTML
+(the seo-html-weight item) and is not a measure of what a reader waits for.

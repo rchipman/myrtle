@@ -11,10 +11,19 @@ import {
   IM_Fell_French_Canon,
 } from "next/font/google";
 
+/*
+ * What is preloaded (lcp-pictures, 2026-12-19): only EB Garamond's upright,
+ * the reading face. On a phone's connection every preloaded face is fetched
+ * at high priority beside the render-blocking stylesheet, and four of them
+ * (181 KB) held first paint to about 2.6 s. Garamond stays: swapping it in
+ * late reflows a chapter's text (a layout shift of 0.48 on John 3). The
+ * others swap in from their size-matched fallbacks without moving anything.
+ */
 export const geist = Geist({
   subsets: ["latin"],
   variable: "--font-geist",
   display: "swap",
+  preload: false,
 });
 export const geistMono = Geist_Mono({
   subsets: ["latin"],
@@ -24,9 +33,20 @@ export const geistMono = Geist_Mono({
 });
 export const garamond = EB_Garamond({
   subsets: ["latin"],
-  style: ["normal", "italic"],
+  style: ["normal"],
   variable: "--font-garamond",
   display: "swap",
+});
+/**
+ * Garamond's italic, not preloaded (lcp-pictures). Same family, "EB
+ * Garamond", so `var(--font-garamond)` in italic finds it, as with IM Fell's.
+ */
+export const garamondItalic = EB_Garamond({
+  subsets: ["latin"],
+  style: ["italic"],
+  variable: "--font-garamond-italic",
+  display: "swap",
+  preload: false,
 });
 export const imFell = IM_Fell_English({
   subsets: ["latin"],
@@ -34,6 +54,7 @@ export const imFell = IM_Fell_English({
   style: ["normal"],
   variable: "--font-im-fell",
   display: "swap",
+  preload: false,
 });
 /**
  * The italic of the same face, not preloaded: no page sets it in its first
@@ -71,6 +92,7 @@ export const fontVariables = [
   geist,
   geistMono,
   garamond,
+  garamondItalic,
   imFell,
   imFellItalic,
   imFellCanon,

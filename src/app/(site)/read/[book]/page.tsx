@@ -206,12 +206,15 @@ export default async function BookOverviewPage({
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/2 -z-10 -mt-(--space-6) h-[36rem] w-screen -translate-x-1/2 opacity-35 mask-b-from-40% mask-b-to-100% lg:-mt-(--space-7) dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
       >
-        {/* cropped to cover 36rem of height, so wider than a phone */}
+        {/* cropped to cover 36rem of height, so wider than a phone. Below
+            64rem it is asked for at half that width: a faint, masked sketch
+            needs no more than one pixel per screen pixel, and on a phone it
+            is the page's LCP (lcp-pictures: 1920 wide was 67 KB) */}
         <Image
           src={bookSketchSrc(book.id)}
           alt=""
           fill
-          sizes="max(100vw, 64rem)"
+          sizes="(min-width: 64rem) 100vw, 32rem"
           // the page's largest picture on a phone (its LCP): fetched first
           // from a preload link, not lazily (2026-12-13)
           preload
