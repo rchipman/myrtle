@@ -20,6 +20,7 @@ import { useSyncExternalStore } from "react";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { usePath, usePathProgress } from "./path-context";
 import { useProgress } from "@/lib/progress/hooks";
+import { lastViewedOnSite } from "@/lib/progress/store";
 import { cn } from "@/lib/cn";
 import { clearReturn, returnHref, useReturn } from "@/lib/path-return";
 
@@ -105,7 +106,7 @@ export function ContinuePill() {
 
   let label: string | null = null;
   let href: string | null = null;
-  const last = progress.lastViewed;
+  const last = lastViewedOnSite(progress);
   const onStory =
     last?.href.startsWith("/path/") &&
     path?.sessions.some((s) => last.href === `/path/${s.id}`);

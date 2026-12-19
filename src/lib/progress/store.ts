@@ -18,6 +18,7 @@ import {
   echoId,
   PROGRESS_KEY,
   mergeProgress,
+  isSiteHref,
   normalize,
   parseStored,
   serialize,
@@ -77,11 +78,18 @@ export function getProgress(): ProgressState {
   return cached;
 }
 
-function write(next: ProgressState) {
-  if (!hasWindow()) return;
+/** A full store refuses one write; the next may fit, so it doesn't latch. */
+const isQuotaError = (e: unknown) =>
+  e instanceof DOMException &&
+  (e.name === "QuotaExceededError" || e.name === "NS_ERROR_DOM_QUOTA_REACHED");
+
+/** Saves `next`. False when the browser didn't keep it (it lasts for this page view). */
+function write(next: ProgressState): boolean {
+  if (!hasWindow()) return false;
   getProgress();
   const raw = serialize(next);
   memoryRaw = raw;
+  let saved = false;
   if (!storageBroken) {
     try {
       if (cachedCorrupt && cachedRaw) {
@@ -89,15 +97,29 @@ function write(next: ProgressState) {
           localStorage.setItem(CORRUPT_BACKUP_KEY, cachedRaw);
       }
       localStorage.setItem(PROGRESS_KEY, raw);
-    } catch {
-      storageBroken = true;
+      saved = true;
+    } catch (e) {
+      if (!isQuotaError(e)) storageBroken = true;
     }
   }
   window.dispatchEvent(new Event(CHANGE_EVENT));
+  return saved;
 }
 
 function update(fn: (s: ProgressState) => ProgressState) {
   write(fn(getProgress()));
+}
+
+/**
+ * The last thing opened, for a Continue link: only when its link stays on
+ * this site, whatever an imported file claimed.
+ */
+export function lastViewedOnSite(
+  p: ProgressState | null | undefined,
+): ViewRecord | null {
+  const last = p?.lastViewed;
+  if (!last || !hasWindow()) return null;
+  return isSiteHref(last.href, window.location.origin) ? last : null;
 }
 
 /** False once the browser has refused to store progress (private mode, blocked or full storage). */
@@ -388,16 +410,68 @@ export function markSeen(keys: string[], at: number = Date.now()) {
   }));
 }
 
+/** This browser's progress as it was before the last import, for Undo import. */
+export const IMPORT_BACKUP_KEY = "myrtle-progress-before-import";
+let memoryBackup: string | null = null;
+
+/**
+ * What an import did: `saved`; `no-room` when there wasn't room to keep the
+ * copy for Undo (nothing was imported); `not-saved` when the browser refused
+ * the imported progress (it lasts for this page view only).
+ */
+export type ImportOutcome = "saved" | "no-room" | "not-saved";
+
+function importWith(next: (p: ProgressState) => ProgressState): ImportOutcome {
+  if (!hasWindow()) return "not-saved";
+  const before = serialize(getProgress());
+  if (!storageBroken) {
+    try {
+      // The last import's copy goes first, to make room for this one.
+      localStorage.removeItem(IMPORT_BACKUP_KEY);
+      localStorage.setItem(IMPORT_BACKUP_KEY, before);
+    } catch (e) {
+      if (isQuotaError(e)) return "no-room";
+      storageBroken = true;
+    }
+  }
+  memoryBackup = before;
+  return write(next(getProgress())) ? "saved" : "not-saved";
+}
+
 /** Adds an imported copy to what's here (records are combined, nothing is lost). */
-export function combineProgress(incoming: ProgressState) {
-  update((p) => mergeProgress(p, incoming));
-  count("progress_imported", { how: "combine" });
+export function combineProgress(incoming: ProgressState): ImportOutcome {
+  const out = importWith((p) => mergeProgress(p, incoming));
+  if (out !== "no-room") count("progress_imported", { how: "combine" });
+  return out;
 }
 
 /** Replaces this browser's progress with an imported copy. */
-export function replaceProgress(incoming: ProgressState) {
-  write(normalize(incoming));
-  count("progress_imported", { how: "replace" });
+export function replaceProgress(incoming: ProgressState): ImportOutcome {
+  const out = importWith(() => normalize(incoming));
+  if (out !== "no-room") count("progress_imported", { how: "replace" });
+  return out;
+}
+
+/** Puts back the progress from before the last import. False if there is none. */
+export function undoImport(): boolean {
+  if (!hasWindow()) return false;
+  let raw = memoryBackup;
+  if (!storageBroken) {
+    try {
+      raw = localStorage.getItem(IMPORT_BACKUP_KEY) ?? raw;
+    } catch {
+      // Blocked storage: the page view's copy is all there is.
+    }
+  }
+  if (raw === null) return false;
+  write(parseStored(raw).state);
+  memoryBackup = null;
+  try {
+    localStorage.removeItem(IMPORT_BACKUP_KEY);
+  } catch {
+    // Nothing to clear.
+  }
+  return true;
 }
 
 /** Everything this browser has stored, as a downloadable JSON file's text. */
@@ -409,6 +483,7 @@ export function exportProgress(now: number = Date.now()): string {
 /** For tests only. */
 export function _resetStoreForTests() {
   memoryRaw = null;
+  memoryBackup = null;
   storageBroken = false;
   cachedRaw = undefined;
   cached = EMPTY_PROGRESS;

@@ -28,9 +28,12 @@ const config = (phase: string): NextConfig => ({
   // live site (Rob, 2026-12-13): its pages are named page.dev.tsx and
   // route.dev.ts, which only the dev server treats as routes. The studio
   // hub's review copy (a production build Rob reviews on, hub-review-builds)
-  // keeps them too: it builds with TFL_REVIEW_BUILD=1, never on Vercel.
+  // keeps them too: it builds with TFL_REVIEW_BUILD=1, never on Vercel, and
+  // a Vercel build leaves them out even if that flag were set there, since
+  // /tfl/state would replace a visitor's progress.
   pageExtensions:
-    phase === PHASE_DEVELOPMENT_SERVER || process.env.TFL_REVIEW_BUILD === "1"
+    phase === PHASE_DEVELOPMENT_SERVER ||
+    (process.env.TFL_REVIEW_BUILD === "1" && !process.env.VERCEL)
       ? ["dev.tsx", "dev.ts", "tsx", "ts", "jsx", "js"]
       : ["tsx", "ts", "jsx", "js"],
   /* config options here */

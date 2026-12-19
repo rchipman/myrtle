@@ -7,7 +7,7 @@
  *   recordIdeaRead(idea, book)        credit a read (useReadCredit calls it)
  *   recordQuizAnswer({quiz, q, book, idea?, choice, correct})
  *   recordView({kind, id, title, href})
- *   markSeen(keys), combineProgress(state), replaceProgress(state)
+ *   markSeen(keys), combineProgress(state), replaceProgress(state), undoImport()
  * Reading:
  *   useProgress()                     state, or null before hydration
  *   useToday(), useJourney(data)      derived summary, or null before hydration

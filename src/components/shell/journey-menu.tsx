@@ -26,6 +26,7 @@ import { useLastChapter } from "@/lib/last-chapter";
 import { listenTo } from "@/lib/mini-reader";
 import { useProgress, type useJourney } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
+import { lastViewedOnSite } from "@/lib/progress/store";
 import { JOURNEY } from "@/lib/story";
 import { cn } from "@/lib/cn";
 import { Segmented } from "@/components/myrtle/segmented";
@@ -178,7 +179,7 @@ function PickUp({ onNavigate }: { onNavigate: () => void }) {
       href: `/path/${session.id}`,
       icon: <Footprints aria-hidden className="size-4" />,
     });
-  const last = progress?.lastViewed;
+  const last = lastViewedOnSite(progress);
   if (last && !last.id.startsWith("path/"))
     rows.push({
       kind: last.kind === "idea" ? "Key idea" : "Reading",

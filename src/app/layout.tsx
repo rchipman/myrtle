@@ -67,7 +67,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CameFromRecorder />
         {/* The review state in force (/tfl/state); never on the live site. */}
         {(process.env.NODE_ENV !== "production" ||
-          process.env.TFL_REVIEW_BUILD === "1") && <ReviewStateBar />}
+          (process.env.TFL_REVIEW_BUILD === "1" && !process.env.VERCEL)) && (
+          <ReviewStateBar />
+        )}
         {children}
         <MiniReader />
         <TipLayer />

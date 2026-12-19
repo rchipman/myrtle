@@ -64,6 +64,15 @@ export const ViewRecord = z.object({
 });
 export type ViewRecord = z.infer<typeof ViewRecord>;
 
+/** True when `href` opens a page on `origin` (the site), never another site. */
+export function isSiteHref(href: string, origin: string): boolean {
+  try {
+    return new URL(href, origin).origin === origin;
+  } catch {
+    return false;
+  }
+}
+
 /**
  * One sitting of a milestone review ("station:ur", "cards:10", "book:ruth").
  * Kept for every sitting, passed or not: the latest pass opens the way on,
@@ -215,7 +224,24 @@ export const UseRecord = z.union([
 ]);
 export type UseRecord = z.infer<typeof UseRecord>;
 
-const Seen = z.record(z.string().check(z.maxLength(80)), At);
+/**
+ * A celebration key is always "kind:id" ("station:ur", "seal:ruth:gold",
+ * "opened:ruth:2"), so no key can be a name every object inherits
+ * ("constructor", "__proto__"), which would break the merge.
+ */
+export const SEEN_KEY_RE = /^[a-z]+(?::[a-z0-9][a-z0-9_.-]*)+$/;
+const SeenKey = z.string().check(z.maxLength(80), z.regex(SEEN_KEY_RE));
+const Seen = z.record(SeenKey, At);
+
+/** The entries of a stored `seen` map that are valid, the rest dropped. */
+function keepValidSeen(v: unknown): Record<string, number> {
+  if (!isObject(v)) return {};
+  const out: Record<string, number> = {};
+  for (const [k, at] of Object.entries(v))
+    if (SeenKey.safeParse(k).success && At.safeParse(at).success)
+      out[k] = at as number;
+  return out;
+}
 
 export const ProgressState = z.object({
   v: z.literal(PROGRESS_VERSION),
@@ -309,9 +335,13 @@ function keepValid<T>(schema: z.ZodMiniType<T>, list: unknown): T[] {
 /**
  * Reads the stored value. Never throws: unreadable JSON or an unknown version
  * is a fresh start (`corrupt: true`), and a single bad record is dropped
- * rather than losing the rest.
+ * rather than losing the rest: a bad celebration key drops that key alone,
+ * and anything dated more than a day after `now` is brought back to `now`.
  */
-export function parseStored(raw: string | null | undefined): {
+export function parseStored(
+  raw: string | null | undefined,
+  now: number = Date.now(),
+): {
   state: ProgressState;
   corrupt: boolean;
 } {
@@ -325,26 +355,80 @@ export function parseStored(raw: string | null | undefined): {
   if (!isObject(v) || v.v !== PROGRESS_VERSION)
     return { state: EMPTY_PROGRESS, corrupt: true };
   const lastViewed = ViewRecord.safeParse(v.lastViewed);
-  const seen = Seen.safeParse(v.seen);
   const mode = ModeRecord.safeParse(v.mode);
   return {
-    state: normalize({
-      v: PROGRESS_VERSION,
-      reads: keepValid(ReadRecord, v.reads),
-      answers: keepValid(AnswerRecord, v.answers),
-      milestones: keepValid(MilestoneRecord, v.milestones),
-      reflections: keepValid(ReflectionRecord, v.reflections),
-      chapters: keepValid(ChapterRecord, v.chapters),
-      marks: keepValid(MarkRecord, v.marks),
-      takes: keepValid(TakeRecord, v.takes),
-      echoes: keepValid(EchoRecord, v.echoes),
-      uses: keepValid(UseRecord, v.uses),
-      lastViewed: lastViewed.success ? lastViewed.data : null,
-      mode: mode.success ? mode.data : null,
-      seen: seen.success ? seen.data : {},
-    }),
+    state: clampFuture(
+      normalize({
+        v: PROGRESS_VERSION,
+        reads: keepValid(ReadRecord, v.reads),
+        answers: keepValid(AnswerRecord, v.answers),
+        milestones: keepValid(MilestoneRecord, v.milestones),
+        reflections: keepValid(ReflectionRecord, v.reflections),
+        chapters: keepValid(ChapterRecord, v.chapters),
+        marks: keepValid(MarkRecord, v.marks),
+        takes: keepValid(TakeRecord, v.takes),
+        echoes: keepValid(EchoRecord, v.echoes),
+        uses: keepValid(UseRecord, v.uses),
+        lastViewed: lastViewed.success ? lastViewed.data : null,
+        mode: mode.success ? mode.data : null,
+        seen: keepValidSeen(v.seen),
+      }),
+      now,
+    ),
     corrupt: false,
   };
+}
+
+/** A record dated further ahead than this is a wrong clock or a forged file. */
+export const MAX_AHEAD_MS = 86_400_000;
+
+/** Every `at` in a state: its records, celebrations, last view and mode. */
+function allTimes(s: ProgressState): number[] {
+  const lists = [
+    s.reads,
+    s.answers,
+    s.milestones,
+    s.reflections,
+    s.chapters,
+    s.marks,
+    s.takes,
+    s.echoes,
+    s.uses,
+  ] as Array<Array<{ at: number }>>;
+  return [
+    ...lists.flatMap((l) => l.map((r) => r.at)),
+    ...Object.values(s.seen),
+    ...(s.lastViewed ? [s.lastViewed.at] : []),
+    ...(s.mode ? [s.mode.at] : []),
+  ];
+}
+
+/**
+ * Brings anything dated more than a day ahead back to now, so a record from a
+ * wrong clock can't outrank every later edit for good ("latest wins").
+ */
+function clampFuture(s: ProgressState, now: number): ProgressState {
+  const limit = now + MAX_AHEAD_MS;
+  if (allTimes(s).every((at) => at <= limit)) return s;
+  const fix = <T extends { at: number }>(r: T): T =>
+    r.at > limit ? { ...r, at: now } : r;
+  return normalize({
+    ...s,
+    reads: s.reads.map(fix),
+    answers: s.answers.map(fix),
+    milestones: s.milestones.map(fix),
+    reflections: s.reflections.map(fix),
+    chapters: s.chapters.map(fix),
+    marks: s.marks.map(fix),
+    takes: s.takes.map(fix),
+    echoes: s.echoes.map(fix),
+    uses: s.uses.map(fix),
+    lastViewed: s.lastViewed && fix(s.lastViewed),
+    mode: s.mode && fix(s.mode),
+    seen: Object.fromEntries(
+      Object.entries(s.seen).map(([k, at]) => [k, at > limit ? now : at]),
+    ),
+  });
 }
 
 export function serialize(state: ProgressState): string {
@@ -468,7 +552,7 @@ export function mergeProgress(
 ): ProgressState {
   const seen: Record<string, number> = { ...a.seen };
   for (const [k, at] of Object.entries(b.seen))
-    seen[k] = k in seen ? Math.min(seen[k], at) : at;
+    seen[k] = Object.hasOwn(seen, k) ? Math.min(seen[k], at) : at;
   const lastViewed =
     !a.lastViewed || (b.lastViewed && b.lastViewed.at > a.lastViewed.at)
       ? b.lastViewed
@@ -504,8 +588,12 @@ export function toExportFile(state: ProgressState, now: number): string {
   );
 }
 
-/** Generous limits, so a hostile file can't fill storage or hang the page. */
-const MAX_IMPORT_BYTES = 5_000_000;
+/**
+ * Limits, so a hostile file can't fill storage or hang the page. A browser
+ * gives a site about 5 MB in all, shared with every other Myrtle setting and
+ * the copy kept for Undo import, so a progress file stays well under it.
+ */
+export const MAX_IMPORT_BYTES = 2_000_000;
 const MAX_RECORDS = 100_000;
 
 export type ImportResult =
@@ -522,7 +610,10 @@ export type ImportResult =
  * file must be a valid Myrtle progress file, or nothing is imported. The
  * error is plain English for the reader.
  */
-export function parseImportFile(text: string): ImportResult {
+export function parseImportFile(
+  text: string,
+  now: number = Date.now(),
+): ImportResult {
   if (text.length > MAX_IMPORT_BYTES)
     return {
       ok: false,
@@ -545,15 +636,20 @@ export function parseImportFile(text: string): ImportResult {
       error: "This progress file is from a version of Myrtle we can't read.",
     };
   const p = v.progress;
+  const lists = [
+    "reads",
+    "answers",
+    "milestones",
+    "reflections",
+    "chapters",
+    "marks",
+    "takes",
+    "echoes",
+    "uses",
+  ];
   if (
-    (Array.isArray(p.reads) && p.reads.length > MAX_RECORDS) ||
-    (Array.isArray(p.answers) && p.answers.length > MAX_RECORDS) ||
-    (Array.isArray(p.milestones) && p.milestones.length > MAX_RECORDS) ||
-    (Array.isArray(p.reflections) && p.reflections.length > MAX_RECORDS) ||
-    (Array.isArray(p.chapters) && p.chapters.length > MAX_RECORDS) ||
-    (Array.isArray(p.marks) && p.marks.length > MAX_RECORDS) ||
-    (Array.isArray(p.echoes) && p.echoes.length > MAX_RECORDS) ||
-    (Array.isArray(p.uses) && p.uses.length > MAX_RECORDS)
+    lists.some((k) => Array.isArray(p[k]) && p[k].length > MAX_RECORDS) ||
+    (isObject(p.seen) && Object.keys(p.seen).length > MAX_RECORDS)
   )
     return { ok: false, error: "This file has too many records." };
   const r = ProgressState.safeParse(p);
@@ -564,6 +660,12 @@ export function parseImportFile(text: string): ImportResult {
         "Some of the records in this file are damaged, so it wasn't imported.",
     };
   const state = normalize(r.data);
+  if (allTimes(state).some((at) => at > now + MAX_AHEAD_MS))
+    return {
+      ok: false,
+      error:
+        "Some records in this file are dated in the future, so it wasn't imported. Check the date and time on the device that saved it.",
+    };
   return {
     ok: true,
     state,

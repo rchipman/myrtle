@@ -61,6 +61,7 @@ import {
 import { journeySummary } from "@/lib/progress/milestones";
 import {
   liveMarks,
+  MAX_IMPORT_BYTES,
   parseImportFile,
   type ImportResult,
   type ProgressState,
@@ -76,8 +77,11 @@ import {
   combineProgress,
   exportProgress,
   getProgress,
+  lastViewedOnSite,
   markSeen,
   replaceProgress,
+  undoImport,
+  type ImportOutcome,
 } from "@/lib/progress/store";
 import { useReaderName } from "@/lib/prefs";
 import { CARD, PANEL_RAISED } from "@/lib/ui";
@@ -236,9 +240,9 @@ export function JourneyView({
         /* Rob, 2026-12-15: one Settings page, reached from the badge menu,
            with a left nav to jump between short sections (one sticky line
            on phones) instead of one long scroll */
-        <div className="mt-8 grid items-start gap-(--space-5) lg:grid-cols-[11rem_minmax(0,1fr)]">
+        <div className="mt-8 grid grid-cols-[minmax(0,1fr)] items-start gap-(--space-5) lg:grid-cols-[11rem_minmax(0,1fr)]">
           <SettingsNav sections={SETTINGS_SECTIONS} />
-          <div className="grid max-w-2xl gap-(--space-5)">
+          <div className="grid max-w-2xl grid-cols-[minmax(0,1fr)] gap-(--space-5)">
             <SettingsPanel id="appearance" title="Appearance">
               <div className="mb-(--space-2)">
                 <Preview />
@@ -292,7 +296,7 @@ function Hub({
   title: string;
   paths: PathInfo[];
 }) {
-  const last = j.progress.lastViewed;
+  const last = lastViewedOnSite(j.progress);
   const byIdea = new Map(faces.map((f) => [f.idea, f]));
   const newest = [...j.cards]
     .filter((c) => byIdea.has(c.idea))
@@ -881,7 +885,9 @@ function downloadProgress() {
   a.href = url;
   a.download = `myrtle-progress-${localDay(now)}.json`;
   a.click();
-  URL.revokeObjectURL(url);
+  // Some browsers start the download after click() returns: revoking at
+  // once can cancel it.
+  setTimeout(() => URL.revokeObjectURL(url), 60_000);
 }
 
 /** One group of settings on the Settings page, as a card. */
@@ -919,9 +925,12 @@ function SettingsPanel({
 function YourData({ data }: { data: JourneyData }) {
   const input = useRef<HTMLInputElement>(null);
   const [pending, setPending] = useState<Pending | null>(null);
+  // Replace asks twice: it removes this browser's progress.
+  const [confirmReplace, setConfirmReplace] = useState(false);
   const [message, setMessage] = useState<{
     error: boolean;
     text: string;
+    undo?: boolean;
   } | null>(null);
 
   function download() {
@@ -932,8 +941,17 @@ function YourData({ data }: { data: JourneyData }) {
   async function choose(file: File | undefined) {
     if (!file) return;
     setPending(null);
-    const r = parseImportFile(await file.text());
+    setConfirmReplace(false);
     if (input.current) input.current.value = "";
+    // Checked before reading, so a huge file is never loaded.
+    if (file.size > MAX_IMPORT_BYTES) {
+      setMessage({
+        error: true,
+        text: "This file is too large to be a progress file.",
+      });
+      return;
+    }
+    const r = parseImportFile(await file.text());
     if (!r.ok) setMessage({ error: true, text: r.error });
     else {
       setMessage(null);
@@ -943,8 +961,19 @@ function YourData({ data }: { data: JourneyData }) {
 
   function apply(mode: "combine" | "replace") {
     if (!pending) return;
-    if (mode === "combine") combineProgress(pending.state);
-    else replaceProgress(pending.state);
+    const outcome: ImportOutcome =
+      mode === "combine"
+        ? combineProgress(pending.state)
+        : replaceProgress(pending.state);
+    setConfirmReplace(false);
+    if (outcome === "no-room") {
+      setPending(null);
+      setMessage({
+        error: true,
+        text: "There isn't room in this browser to keep a copy of your progress before importing, so nothing was imported. Download my progress first, then try again.",
+      });
+      return;
+    }
     // What the imported file had already reached isn't celebrated again.
     const s = getProgress();
     const today = localDay(Date.now());
@@ -957,13 +986,33 @@ function YourData({ data }: { data: JourneyData }) {
     );
     markSeen(reachedKeys(sum, data.stations));
     setPending(null);
-    setMessage({
-      error: false,
-      text:
-        mode === "combine"
-          ? "Imported. The file's progress was added to this browser's."
-          : "Imported. This browser now has the file's progress.",
-    });
+    setMessage(
+      outcome === "not-saved"
+        ? {
+            error: true,
+            text: "This browser wouldn't save the imported progress (its storage may be full or blocked). It lasts until you close this page.",
+            undo: true,
+          }
+        : {
+            error: false,
+            text:
+              mode === "combine"
+                ? "Imported. The file's progress was added to this browser's."
+                : "Imported. This browser now has the file's progress.",
+            undo: true,
+          },
+    );
+  }
+
+  function undo() {
+    setMessage(
+      undoImport()
+        ? {
+            error: false,
+            text: "Import undone. This browser has its progress from before.",
+          }
+        : { error: true, text: "There's no import to undo." },
+    );
   }
 
   const plural = (n: number, one: string, many: string) =>
@@ -1017,15 +1066,37 @@ function YourData({ data }: { data: JourneyData }) {
               Combine keeps everything from both. Replace removes this
               browser&apos;s progress first.
             </p>
-            <div className="mt-4 flex flex-wrap gap-3">
-              <Button onClick={() => apply("combine")}>Combine</Button>
-              <Button variant="secondary" onClick={() => apply("replace")}>
-                Replace
-              </Button>
-              <Button variant="secondary" onClick={() => setPending(null)}>
-                Cancel
-              </Button>
-            </div>
+            {confirmReplace ? (
+              <>
+                <p className="mt-3 text-sm font-semibold">
+                  Replace removes everything this browser has: your reading,
+                  answers, notes and awards here. Replace it with the
+                  file&apos;s progress?
+                </p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  <Button onClick={() => apply("replace")}>Yes, replace</Button>
+                  <Button
+                    variant="secondary"
+                    onClick={() => setConfirmReplace(false)}
+                  >
+                    Back
+                  </Button>
+                </div>
+              </>
+            ) : (
+              <div className="mt-4 flex flex-wrap gap-3">
+                <Button onClick={() => apply("combine")}>Combine</Button>
+                <Button
+                  variant="secondary"
+                  onClick={() => setConfirmReplace(true)}
+                >
+                  Replace
+                </Button>
+                <Button variant="secondary" onClick={() => setPending(null)}>
+                  Cancel
+                </Button>
+              </div>
+            )}
           </div>
         )}
 
@@ -1034,6 +1105,18 @@ function YourData({ data }: { data: JourneyData }) {
           className={cn("mt-4 text-sm", message?.error && "font-semibold")}
         >
           {message?.text}
+          {message?.undo && (
+            <>
+              {" "}
+              <button
+                type="button"
+                onClick={undo}
+                className="link-underline font-semibold text-ink"
+              >
+                Undo import
+              </button>
+            </>
+          )}
         </p>
       </div>
     </section>

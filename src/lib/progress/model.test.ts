@@ -10,11 +10,18 @@ import {
   liveMarks,
   liveEchoes,
   normalize,
+  isSiteHref,
+  MAX_AHEAD_MS,
   type ProgressState,
 } from "./model";
 import {
   CORRUPT_BACKUP_KEY,
+  IMPORT_BACKUP_KEY,
   _resetStoreForTests,
+  combineProgress,
+  progressIsSaved,
+  replaceProgress,
+  undoImport,
   getProgress,
   markChapter,
   removeMark,
@@ -466,5 +473,159 @@ describe("saved echoes", () => {
     const got = parseStored(JSON.stringify(old));
     expect(got.corrupt).toBe(false);
     expect(got.state.echoes).toEqual([]);
+  });
+});
+
+describe("import hardening (2026-12-18 security review)", () => {
+  const NOW = Date.UTC(2026, 11, 19);
+  const file = (p: Partial<ProgressState> & Record<string, unknown>) =>
+    JSON.stringify({ kind: "myrtle-progress", progress: { ...GOOD, ...p } });
+
+  it("refuses a celebration key every object inherits, and merges by own keys", () => {
+    for (const k of ["constructor", "toString", "__proto__x", "x"]) {
+      const r = parseImportFile(file({ seen: { [k]: 5 } }), NOW);
+      expect(r.ok).toBe(false);
+    }
+    const here = { ...EMPTY_PROGRESS, seen: { "station:ur": 9 } };
+    const there = {
+      ...EMPTY_PROGRESS,
+      seen: { "station:ur": 4, "seal:ruth:gold": 7 },
+    };
+    expect(mergeProgress(here, there).seen).toEqual({
+      "station:ur": 4,
+      "seal:ruth:gold": 7,
+    });
+  });
+  it("keeps the good celebration keys of a stored map, not none", () => {
+    const raw = JSON.stringify({
+      ...GOOD,
+      seen: { constructor: null, "station:ur": 4000, "opened:ruth:2": 20 },
+    });
+    expect(parseStored(raw, NOW).state.seen).toEqual({
+      "station:ur": 4000,
+      "opened:ruth:2": 20,
+    });
+  });
+  it("refuses a file with a record dated more than a day ahead", () => {
+    const ahead = NOW + MAX_AHEAD_MS + 1;
+    const r = parseImportFile(
+      file({ chapters: [{ ...CHAPTER, read: false, at: ahead }] }),
+      NOW,
+    );
+    expect(r.ok).toBe(false);
+    expect(r.ok ? "" : r.error).toMatch(/future/);
+    expect(
+      parseImportFile(file({ seen: { "station:ur": ahead } }), NOW).ok,
+    ).toBe(false);
+    expect(
+      parseImportFile(file({ reads: [{ ...READ, at: NOW + 1000 }] }), NOW).ok,
+    ).toBe(true);
+  });
+  it("brings a stored record from a wrong clock back to now", () => {
+    const raw = JSON.stringify({
+      ...GOOD,
+      chapters: [{ ...CHAPTER, read: false, at: 9e15 }],
+    });
+    const s = parseStored(raw, NOW).state;
+    expect(s.chapters[0].at).toBe(NOW);
+    // so a later mark wins again
+    const later = { ...CHAPTER, read: true, at: NOW + 5 };
+    expect(
+      normalize({ ...s, chapters: [...s.chapters, later] }).chapters[0].read,
+    ).toBe(true);
+  });
+  it("refuses a too-large file and caps every list", () => {
+    expect(parseImportFile("x".repeat(2_000_001), NOW).ok).toBe(false);
+    // Small enough to fit under the size limit, too many to read.
+    const seen = Object.fromEntries(
+      Array.from({ length: 100_001 }, (_, i) => [`a:${i}`, 1]),
+    );
+    expect(parseImportFile(file({ seen }), NOW)).toMatchObject({
+      ok: false,
+      error: expect.stringMatching(/too many/),
+    });
+  });
+  it("only counts a link on this site as one", () => {
+    const o = "https://myrtlebible.org";
+    expect(isSiteHref("/read/ruth/loyal", o)).toBe(true);
+    expect(isSiteHref("/\\evil.example/x", o)).toBe(false);
+    expect(isSiteHref("//evil.example/x", o)).toBe(false);
+    expect(isSiteHref("https://evil.example/", o)).toBe(false);
+  });
+});
+
+describe("import, undo and a full store", () => {
+  let data: Map<string, string>;
+  let full = false;
+  beforeEach(() => {
+    data = new Map();
+    full = false;
+    const g = globalThis as Record<string, unknown>;
+    g.localStorage = {
+      getItem: (k: string) => data.get(k) ?? null,
+      setItem: (k: string, v: string) => {
+        if (full) throw new DOMException("full", "QuotaExceededError");
+        data.set(k, v);
+      },
+      removeItem: (k: string) => void data.delete(k),
+    };
+    g.window = {
+      dispatchEvent: () => true,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    };
+    g.Event = class {
+      constructor(public type: string) {}
+    };
+    _resetStoreForTests();
+  });
+  afterEach(() => {
+    const g = globalThis as Record<string, unknown>;
+    delete g.localStorage;
+    delete g.window;
+  });
+
+  it("keeps a copy before Replace, and Undo import puts it back", () => {
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    const before = getProgress();
+    expect(replaceProgress({ ...EMPTY_PROGRESS, reads: [READ] })).toBe("saved");
+    expect(getProgress().answers).toHaveLength(0);
+    expect(data.has(IMPORT_BACKUP_KEY)).toBe(true);
+    expect(undoImport()).toBe(true);
+    expect(getProgress()).toEqual(before);
+    expect(data.has(IMPORT_BACKUP_KEY)).toBe(false);
+    expect(undoImport()).toBe(false);
+  });
+  it("undoes a Combine too", () => {
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    expect(combineProgress({ ...EMPTY_PROGRESS, reads: [READ] })).toBe("saved");
+    expect(getProgress().reads).toHaveLength(1);
+    undoImport();
+    expect(getProgress().reads).toHaveLength(0);
+    expect(getProgress().answers).toHaveLength(1);
+  });
+  it("imports nothing when there's no room for the copy", () => {
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    full = true;
+    expect(replaceProgress(EMPTY_PROGRESS)).toBe("no-room");
+    expect(getProgress().answers).toHaveLength(1);
+  });
+  it("says when the import wasn't saved, and a full store doesn't latch", () => {
+    let calls = 0;
+    const g = globalThis as {
+      localStorage: { setItem: (k: string, v: string) => void };
+    };
+    g.localStorage.setItem = (k, v) => {
+      calls++;
+      if (k === PROGRESS_KEY && calls < 3)
+        throw new DOMException("full", "QuotaExceededError");
+      data.set(k, v);
+    };
+    expect(combineProgress({ ...EMPTY_PROGRESS, reads: [READ] })).toBe(
+      "not-saved",
+    );
+    expect(progressIsSaved()).toBe(true);
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    expect(JSON.parse(data.get(PROGRESS_KEY)!).answers).toHaveLength(1);
   });
 });
