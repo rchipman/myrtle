@@ -1484,6 +1484,12 @@ export function validate(
                 `${iat}.people.${k}.spouse`,
                 "set spouse on the one who married in only",
               );
+            if (p.parent && x.people.find((q) => q.id === p.parent)?.spouse)
+              err(
+                d.file,
+                `${iat}.people.${k}.parent`,
+                "a child hangs under the parent born into the tree, not the one who married in",
+              );
             p.refs.forEach((r, m) =>
               ref(d.file, `${iat}.people.${k}.refs.${m}`, r),
             );

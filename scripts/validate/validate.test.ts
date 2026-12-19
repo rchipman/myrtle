@@ -725,12 +725,15 @@ describe("content validator", () => {
         person("orpah", { spouse: "chilion" }),
         person("boaz", { parent: "elimelech", spouse: "naomi" }),
         person("obed", { spouse: "naomi" }),
+        person("kilion", { parent: "naomi" }),
       ]),
       "journey/awards.json": [AWARD],
     }).join("\n");
     expect(treeErrs).toMatch(/spouse: unknown "chilion"/);
     expect(treeErrs).toMatch(/set parent or spouse, not both/);
     expect(treeErrs).toMatch(/set spouse on the one who married in only/);
+    // the tree draws a spouse's button only, so a child under them would vanish
+    expect(treeErrs).toMatch(/people\.7\.parent.*married in/);
   });
 
   it("checks journey stations and awards", () => {
