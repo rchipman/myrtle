@@ -609,7 +609,7 @@ function ReflectionForm({
           setText(e.target.value);
           setStatus("");
         }}
-        className="mt-(--space-3) block w-full max-w-2xl rounded-md border border-rule-strong bg-surface p-(--space-3) font-reading text-lg leading-relaxed text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        className={`mt-(--space-3) block w-full max-w-2xl rounded-md border border-rule-strong bg-surface p-(--space-3) font-reading text-lg leading-relaxed text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus ${aside ? "max-sm:h-28" : ""}`}
       />
       <div className="mt-(--space-3) flex items-center gap-(--space-4)">
         <Button type="submit" disabled={!changed}>
@@ -760,16 +760,18 @@ function ReflectCards({
         : "All collected. They're on your shelf in My Journey."
       : has === 0
         ? n === 1
-          ? "Not collected yet. Tap it to look."
-          : "None collected yet. Tap one to look."
-        : `${capital(word(has))} of ${word(n)} collected. Tap one to look.`;
+          ? "Not collected yet. Tap to open it."
+          : "None collected yet. Tap one to open it."
+        : `${capital(word(has))} of ${word(n)} collected. Tap one to open it.`;
   return (
     <section
       data-reflect-cards=""
       aria-labelledby={id}
-      className="mt-(--space-5) flex items-center gap-(--space-4) border-t border-rule pt-(--space-4) sm:mt-(--space-3) sm:flex-col sm:border-0 sm:pt-0 sm:text-center"
+      className="mt-(--space-4) flex items-center gap-(--space-4) border-t border-rule pt-(--space-3) sm:mt-(--space-3) sm:flex-col sm:border-0 sm:pt-0 sm:text-center"
     >
-      <div className="relative h-32 w-[140px] shrink-0 sm:h-[186px] sm:w-[200px]">
+      <div
+        className={`relative w-[140px] shrink-0 sm:w-[200px] ${fan.length > 1 ? "h-32 sm:h-[186px]" : "h-[116px] sm:h-[164px]"}`}
+      >
         <div className="absolute top-1 left-0 flex w-[200px] origin-top-left scale-70 justify-center sm:scale-100">
           {order.map((i, k) => {
             const f = fan[i];
