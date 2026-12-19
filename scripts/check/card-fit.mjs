@@ -24,13 +24,20 @@ const cards = await page.$$eval("[data-card]", (els) =>
     const body = e.querySelector("[data-card-body]");
     return {
       id: e.getAttribute("data-card"),
-      hidden: body ? Math.max(0, body.scrollHeight - body.clientHeight) : 0,
+      hidden: body ? Math.max(0, body.scrollHeight - body.clientHeight) : null,
     };
   }),
 );
 await browser.close();
 if (!cards.length) {
   console.error(`No cards on ${url}: is the page up?`);
+  process.exit(1);
+}
+const blind = cards.filter((c) => c.hidden === null);
+if (blind.length) {
+  console.error(
+    `${blind.length} cards have no [data-card-body] to measure, e.g. ${blind[0].id}`,
+  );
   process.exit(1);
 }
 const scroll = cards
