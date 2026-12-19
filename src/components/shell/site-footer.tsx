@@ -2,6 +2,8 @@ import Link from "@/components/myrtle/link";
 import { MyrtleMarkSmall } from "@/components/myrtle/brand";
 import { cn } from "@/lib/cn";
 import { CONTAINER } from "@/lib/ui";
+import { MAIN_PATH } from "@/lib/path-href";
+import { visiblePath } from "@/lib/content/paths";
 
 /**
  * Two rows, in order of use to a reader (Rob, 2026-12-14: "some are more
@@ -16,7 +18,6 @@ const MAIN = [
   { href: "/sources", label: "Our sources" },
   { href: "/report", label: "Report a problem" },
   { href: "/how-we-built-this", label: "How we built this" },
-  { href: "/groups", label: "Use with a group" },
   { href: "/support", label: "Keep Myrtle free" },
 ];
 
@@ -28,14 +29,20 @@ const MORE = [
   { href: "/terms", label: "Terms" },
 ];
 
+/** Use with a group walks The Whole Story, so it shows only while the path does. */
+const GROUPS = { href: "/groups", label: "Use with a group" };
+
 export function SiteFooter() {
+  const main = visiblePath(MAIN_PATH)
+    ? [...MAIN.slice(0, -1), GROUPS, ...MAIN.slice(-1)]
+    : MAIN;
   return (
     <footer className="mt-(--space-7) border-t border-rule lg:mt-(--space-8)">
       <div className={cn(CONTAINER, "space-y-5 py-8")}>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <MyrtleMarkSmall size={24} />
           <ul className="flex flex-wrap gap-x-6 gap-y-2 font-ui text-sm text-ink">
-            {MAIN.map((l) => (
+            {main.map((l) => (
               <li key={l.href}>
                 <Link
                   href={l.href}

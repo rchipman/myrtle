@@ -10,7 +10,7 @@ import {
   visibleFourGospels,
 } from "@/lib/content/four-gospels";
 import { isVisible } from "@/lib/content/load";
-import { pathHref } from "@/lib/path-href";
+import { MAIN_PATH, pathHref } from "@/lib/path-href";
 import { visiblePaths } from "@/lib/content/paths";
 import {
   getContent,
@@ -63,7 +63,6 @@ const SECTIONS = [
   "/sources",
   "/beyond",
   "/roadmap",
-  "/groups",
   "/support",
   "/how-we-built-this",
   "/privacy",
@@ -85,6 +84,12 @@ function entries(kind: SitemapKind): Entry[] {
       const out: Entry[] = SECTIONS.filter((path) => !paths.has(path)).map(
         (path) => ({ path, files: [] }),
       );
+      // The group page walks the main path, so it is listed with it.
+      if (paths.has(pathHref(MAIN_PATH)))
+        out.push({
+          path: "/groups",
+          files: ["content/paths/whole-story.json"],
+        });
       out.push({
         path: "/about/hard-stories",
         files: ["content/hard-chapters.json"],

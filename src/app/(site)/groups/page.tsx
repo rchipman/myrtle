@@ -94,7 +94,7 @@ export default function Page() {
     asked: byId.get(w.ask),
   }));
   const { ashWednesday, easter } = lentDates(YEAR);
-  const beforeEaster = weeks
+  const throughEaster = weeks
     .filter((w) => !w.after)
     .reduce((n, w) => n + w.stops.length, 0);
   const sideStops = path.sideStops.map((s) => s.title);
@@ -160,7 +160,7 @@ export default function Page() {
                 <Ring icon={Footprints} />
                 <div>
                   <h3 className={PANEL_HEADING}>
-                    {beforeEaster} stops before Easter
+                    {throughEaster} stops, through Easter Sunday
                   </h3>
                   <p className="mt-1 font-ui text-sm text-ink-muted">
                     The Whole Story walks the Bible in order. A stop takes about
